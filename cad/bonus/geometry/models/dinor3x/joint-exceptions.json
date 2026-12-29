@@ -1,74 +1,74 @@
 [
-  {
-    "model": "dinor3x/model.ldr",
-    "finding": "solid-plastic",
-    "placements": [
-      83,
-      82
-    ],
-    "reason": "The axle with stop runs through the open middle hole of the grey pin holder, as drawn on DINOR3X PDF page 20. The holder's bounding stem axis crosses this empty hole."
-  },
-  {
-    "model": "dinor3x/model.ldr",
-    "finding": "solid-plastic",
-    "placements": [
-      85,
-      82
-    ],
-    "reason": "The axle with stop runs through the open middle hole of the grey pin holder, as drawn on DINOR3X PDF page 20. The holder's bounding stem axis crosses this empty hole."
-  },
-  {
-    "model": "dinor3x/model.ldr",
-    "finding": "solid-plastic",
-    "placements": [
-      88,
-      87
-    ],
-    "reason": "The axle with stop runs through the open middle hole of the grey pin holder, as drawn on DINOR3X PDF page 20. The holder's bounding stem axis crosses this empty hole."
-  },
-  {
-    "model": "dinor3x/model.ldr",
-    "finding": "solid-plastic",
-    "placements": [
-      90,
-      87
-    ],
-    "reason": "The axle with stop runs through the open middle hole of the grey pin holder, as drawn on DINOR3X PDF page 20. The holder's bounding stem axis crosses this empty hole."
-  },
-  {
-    "model": "dinor3x/model.ldr",
-    "finding": "solid-plastic",
-    "placements": [
-      233,
-      232
-    ],
-    "reason": "The end of the 3L axle enters the hollow stop of the red pin. DINOR3X PDF page 75 shows this joint. The red pin's bounding axis spans the hollow end."
-  },
-  {
-    "model": "dinor3x/model.ldr",
-    "finding": "solid-plastic",
-    "placements": [
-      236,
-      232
-    ],
-    "reason": "The end of the 3L axle enters the hollow stop of the red pin. DINOR3X PDF page 75 shows this joint. The red pin's bounding axis spans the hollow end."
-  },
-  {
-    "model": "dinor3x/model.ldr",
-    "finding": "crooked",
-    "placements": [
-      254,
-      247
-    ],
-    "reason": "The long blue pin of the 7L beam stands in the slot between the two bends of the double-bent beam, as drawn on DINOR3X PDF page 78. The slot is no round hole, so the pin sits between its two ends."
-  },
-  {
-    "model": "dinor3x/model.ldr",
-    "finding": "crooked",
-    "placements": [
-      254,
-      255
-    ],
-    "reason": "The long blue pin of the 7L beam stands in the slot between the two bends of the double-bent beam, as drawn on DINOR3X PDF page 78. The slot is no round hole, so the pin sits between its two ends."
-  }
+ {
+  "model": "dinor3x/model.ldr",
+  "finding": "solid-plastic",
+  "placements": [
+   83,
+   82
+  ],
+  "reason": "The axle with stop runs through the open middle hole of the grey pin holder, as drawn on DINOR3X PDF page 20. The holder's bounding stem axis crosses this empty hole."
+ },
+ {
+  "model": "dinor3x/model.ldr",
+  "finding": "solid-plastic",
+  "placements": [
+   85,
+   82
+  ],
+  "reason": "The axle with stop runs through the open middle hole of the grey pin holder, as drawn on DINOR3X PDF page 20. The holder's bounding stem axis crosses this empty hole."
+ },
+ {
+  "model": "dinor3x/model.ldr",
+  "finding": "solid-plastic",
+  "placements": [
+   88,
+   87
+  ],
+  "reason": "The axle with stop runs through the open middle hole of the grey pin holder, as drawn on DINOR3X PDF page 20. The holder's bounding stem axis crosses this empty hole."
+ },
+ {
+  "model": "dinor3x/model.ldr",
+  "finding": "solid-plastic",
+  "placements": [
+   90,
+   87
+  ],
+  "reason": "The axle with stop runs through the open middle hole of the grey pin holder, as drawn on DINOR3X PDF page 20. The holder's bounding stem axis crosses this empty hole."
+ },
+ {
+  "model": "dinor3x/model.ldr",
+  "finding": "solid-plastic",
+  "placements": [
+   231,
+   230
+  ],
+  "reason": "The end of the 3L axle enters the hollow stop of the red pin. DINOR3X PDF page 75 shows this joint. The red pin's bounding axis spans the hollow end."
+ },
+ {
+  "model": "dinor3x/model.ldr",
+  "finding": "solid-plastic",
+  "placements": [
+   234,
+   230
+  ],
+  "reason": "The end of the 3L axle enters the hollow stop of the red pin. DINOR3X PDF page 75 shows this joint. The red pin's bounding axis spans the hollow end."
+ },
+ {
+  "model": "dinor3x/model.ldr",
+  "finding": "crooked",
+  "placements": [
+   252,
+   245
+  ],
+  "reason": "The long blue pin of the 7L beam stands in the slot between the two bends of the double-bent beam, as drawn on DINOR3X PDF page 78. The slot is no round hole, so the pin sits between its two ends."
+ },
+ {
+  "model": "dinor3x/model.ldr",
+  "finding": "crooked",
+  "placements": [
+   252,
+   253
+  ],
+  "reason": "The long blue pin of the 7L beam stands in the slot between the two bends of the double-bent beam, as drawn on DINOR3X PDF page 78. The slot is no round hole, so the pin sits between its two ends."
+ }
 ]

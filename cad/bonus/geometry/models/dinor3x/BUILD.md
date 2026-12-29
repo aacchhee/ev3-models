@@ -14,7 +14,7 @@ LEGO MINDSTORMS EV3 · 31313 · Lasse S. Lauesen · [PDF](https://www.lego.com/c
 
 [Rear · Bakfra · Сзади · Rückseite](dinor3x-rear.png) · [Underside · Underside · Снизу · Unterseite](dinor3x-underside.png)
 
-**429** × LDraw · ID : [Colour / Farge / Цвет / Farbe](https://library.ldraw.org/colours)
+**427** × LDraw · ID : [Colour / Farge / Цвет / Farbe](https://library.ldraw.org/colours)
 
 ## 1 / 164
 
@@ -510,33 +510,37 @@ LEGO MINDSTORMS EV3 · 31313 · Lasse S. Lauesen · [PDF](https://www.lego.com/c
 
 [PDF 27](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf#page=27) · 1 × `32556a:19` · 1 × `60483:0` · 1 × `99008:19`
 
-**EN** · Turn the model around. Point the inner crank back and the 2L beam down. Push the tan axle through both beams into the hub, then add the tan pin.
+**EN** · Point the inner crank back. In detail 1, push the long end of the tan axle through the rail into the hub. Fit the 2L crank pointing down and insert the tan pin from outside.
 
-**NB** · Snu modellen. La den indre sveiven peke bakover og 2L-bjelken ned. Skyv den beige akselen gjennom begge bjelkene inn i navet og sett inn den beige pinnen.
+**NB** · La den indre sveiven peke bakover. På bilde 1 skyver du den lange enden av den beige akselen gjennom sidebjelken og inn i navet. Sett 2L-sveiven på med armen ned og skyv den beige pinnen inn fra utsiden.
 
-**RU** · Поверните модель. Направьте внутренний кривошип назад, а балку 2L вниз. Введите бежевую ось через обе балки в ступицу и вставьте бежевый штифт.
+**RU** · Направьте внутренний кривошип назад. На рисунке 1 вставьте длинный конец бежевой оси через боковую балку в ступицу. Наденьте кривошип 2L концом вниз и вставьте бежевый штифт снаружи.
 
-**DE** · Drehe das Modell um. Richte die innere Kurbel nach hinten und den 2L-Träger nach unten. Schiebe die beige Achse durch beide Träger in die Nabe und setze den beigen Stift ein.
+**DE** · Richte die innere Kurbel nach hinten. Schiebe wie in Bild 1 das lange Ende der beigen Achse durch den Seitenträger in die Nabe. Setze die 2L-Kurbel nach unten auf und stecke den beigen Stift von außen ein.
 
 ![DINOR3X · 34](steps/dinor3x-34.png)
 
 ![DINOR3X · 34a](steps/dinor3x-34a.png)
 
+![DINOR3X · 34b](steps/dinor3x-34b.png)
+
 ## 35 / 164
 
 [PDF 28](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf#page=28) · 1 × `32556a:19` · 1 × `60483:0` · 1 × `99008:19`
 
-**EN** · Turn the model around. Do the same on the right: inner crank straight back, outer crank straight down. The two sides now stand the same.
+**EN** · Point the inner crank back. In detail 1, push the long end of the tan axle through the rail into the hub. Fit the 2L crank pointing down and insert the tan pin from outside.
 
-**NB** · Snu modellen. Gjør det samme på høyre side: indre sveiv rett bakover, ytre sveiv rett ned. De to sidene står nå likt.
+**NB** · La den indre sveiven peke bakover. På bilde 1 skyver du den lange enden av den beige akselen gjennom sidebjelken og inn i navet. Sett 2L-sveiven på med armen ned og skyv den beige pinnen inn fra utsiden.
 
-**RU** · Поверните модель. То же сделайте справа: внутренний кривошип прямо назад, наружный прямо вниз. Теперь обе стороны стоят одинаково.
+**RU** · Направьте внутренний кривошип назад. На рисунке 1 вставьте длинный конец бежевой оси через боковую балку в ступицу. Наденьте кривошип 2L концом вниз и вставьте бежевый штифт снаружи.
 
-**DE** · Drehe das Modell um. Mache rechts dasselbe: innere Kurbel gerade nach hinten, äußere Kurbel gerade nach unten. Beide Seiten stehen jetzt gleich.
+**DE** · Richte die innere Kurbel nach hinten. Schiebe wie in Bild 1 das lange Ende der beigen Achse durch den Seitenträger in die Nabe. Setze die 2L-Kurbel nach unten auf und stecke den beigen Stift von außen ein.
 
 ![DINOR3X · 35](steps/dinor3x-35.png)
 
 ![DINOR3X · 35a](steps/dinor3x-35a.png)
+
+![DINOR3X · 35b](steps/dinor3x-35b.png)
 
 ## 36 / 164
 
@@ -626,13 +630,13 @@ LEGO MINDSTORMS EV3 · 31313 · Lasse S. Lauesen · [PDF](https://www.lego.com/c
 
 [PDF 33](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf#page=33) · 1 × `32316:0` · 1 × `32524:0`
 
-**EN** · Fit a 5L beam, with its two lowest holes. Press the end of the 7L beam onto the last pin.
+**EN** · Fit a 5L beam, with its two lowest holes. Press the end of the 7L beam onto the last pin. Hold the loose 7L beam until step 44 locks it.
 
-**NB** · Fest en 5L-bjelke, med de to nederste hullene. Trykk enden av 7L-bjelken på den siste pinnen.
+**NB** · Fest en 5L-bjelke, med de to nederste hullene. Trykk enden av 7L-bjelken på den siste pinnen. Hold den løse 7L-bjelken til du fester den i trinn 44.
 
-**RU** · Установите балку 5L, двумя нижними отверстиями. Наденьте конец балки 7L на последний штифт.
+**RU** · Установите балку 5L, двумя нижними отверстиями. Наденьте конец балки 7L на последний штифт. Придерживайте свободную балку 7L до крепления на шаге 44.
 
-**DE** · Befestige einen 5L-Träger, mit den zwei untersten Löchern. Drücke das Ende des 7L-Trägers auf den letzten Stift.
+**DE** · Befestige einen 5L-Träger, mit den zwei untersten Löchern. Drücke das Ende des 7L-Trägers auf den letzten Stift. Halte den losen 7L-Träger bis zur Befestigung in Schritt 44.
 
 ![DINOR3X · 42](steps/dinor3x-42.png)
 
@@ -640,13 +644,13 @@ LEGO MINDSTORMS EV3 · 31313 · Lasse S. Lauesen · [PDF](https://www.lego.com/c
 
 [PDF 34](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf#page=34) · 3 × `2780:0`
 
-**EN** · Turn the leg around. Push black pins into hole 3 of the 5L beam and into hole 5 of the 7L beam, counted from the foot. Push a third black pin into its top hole.
+**EN** · Turn the leg around. Push black pins into hole 3 of the 5L beam and into hole 5 of the 7L beam, counted from the foot. Push the last black pin into the top hole of the 5L beam.
 
-**NB** · Snu beinet. Skyv svarte pinner inn i hull 3 i 5L-bjelken og i hull 5 i 7L-bjelken, talt fra foten. Skyv en tredje svart pinne inn i det øverste hullet i den.
+**NB** · Snu beinet. Skyv svarte pinner inn i hull 3 i 5L-bjelken og i hull 5 i 7L-bjelken, talt fra foten. Skyv den siste svarte pinnen inn i det øverste hullet i 5L-bjelken.
 
-**RU** · Поверните ногу. Вставьте чёрные штифты в отверстие 3 балки 5L и в отверстие 5 балки 7L, считая от стопы. Вставьте третий чёрный штифт в её верхнее отверстие.
+**RU** · Поверните ногу. Вставьте чёрные штифты в отверстие 3 балки 5L и в отверстие 5 балки 7L, считая от стопы. Вставьте последний чёрный штифт в верхнее отверстие балки 5L.
 
-**DE** · Drehe das Bein um. Stecke schwarze Stifte in Loch 3 des 5L-Trägers und in Loch 5 des 7L-Trägers, vom Fuß aus gezählt. Stecke einen dritten schwarzen Stift in sein oberstes Loch.
+**DE** · Drehe das Bein um. Stecke schwarze Stifte in Loch 3 des 5L-Trägers und in Loch 5 des 7L-Trägers, vom Fuß aus gezählt. Stecke den letzten schwarzen Stift ins oberste Loch des 5L-Trägers.
 
 ![DINOR3X · 43](steps/dinor3x-43.png)
 
@@ -696,6 +700,8 @@ LEGO MINDSTORMS EV3 · 31313 · Lasse S. Lauesen · [PDF](https://www.lego.com/c
 
 ![DINOR3X · 46](steps/dinor3x-46.png)
 
+![DINOR3X · 46a](steps/dinor3x-46a.png)
+
 ## 47 / 164
 
 [PDF 38](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf#page=38) · 1 × `2736:71` · 1 × `32271:0` · 1 × `43093:1` · 1 × `60483:0`
@@ -740,6 +746,8 @@ LEGO MINDSTORMS EV3 · 31313 · Lasse S. Lauesen · [PDF](https://www.lego.com/c
 
 ![DINOR3X · 49a](steps/dinor3x-49a.png)
 
+![DINOR3X · 49b](steps/dinor3x-49b.png)
+
 ## 50 / 164
 
 [PDF 40](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf#page=40) · 1 × `32293:0`
@@ -772,13 +780,13 @@ LEGO MINDSTORMS EV3 · 31313 · Lasse S. Lauesen · [PDF](https://www.lego.com/c
 
 [PDF 42](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf#page=42) · 1 × `32271:0` · 1 × `32524:0`
 
-**EN** · Fit a long bent beam, with holes 2 and 3 of its long arm, the bend at the top. Press the end of the 7L beam onto the last pin.
+**EN** · Fit a long bent beam, with holes 2 and 3 of its long arm, the bend at the top. Press the end of the 7L beam onto the last pin. Hold the loose 7L beam until step 54 locks it.
 
-**NB** · Fest en lang bøyd bjelke, med hull 2 og 3 i den lange armen og bøyen øverst. Trykk enden av 7L-bjelken på den siste pinnen.
+**NB** · Fest en lang bøyd bjelke, med hull 2 og 3 i den lange armen og bøyen øverst. Trykk enden av 7L-bjelken på den siste pinnen. Hold den løse 7L-bjelken til du fester den i trinn 54.
 
-**RU** · Установите длинную изогнутую балку, отверстиями 2 и 3 длинного плеча, изгибом вверх. Наденьте конец балки 7L на последний штифт.
+**RU** · Установите длинную изогнутую балку, отверстиями 2 и 3 длинного плеча, изгибом вверх. Наденьте конец балки 7L на последний штифт. Придерживайте свободную балку 7L до крепления на шаге 54.
 
-**DE** · Befestige einen langen gebogenen Träger, mit Loch 2 und 3 des langen Arms, die Biegung oben. Drücke das Ende des 7L-Trägers auf den letzten Stift.
+**DE** · Befestige einen langen gebogenen Träger, mit Loch 2 und 3 des langen Arms, die Biegung oben. Drücke das Ende des 7L-Trägers auf den letzten Stift. Halte den losen 7L-Träger bis zur Befestigung in Schritt 54.
 
 ![DINOR3X · 52](steps/dinor3x-52.png)
 
@@ -786,27 +794,27 @@ LEGO MINDSTORMS EV3 · 31313 · Lasse S. Lauesen · [PDF](https://www.lego.com/c
 
 [PDF 43](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf#page=43) · 2 × `2780:0` · 1 × `3673:71`
 
-**EN** · Turn the leg around. Push black pins into hole 4 of the bent beam and into hole 5 of the 7L beam, counted from the foot. Push the grey pin into its hole 6.
+**EN** · Turn the leg around. Push black pins into hole 4 of the bent beam and into hole 5 of the 7L beam, counted from the foot. Push the grey pin into hole 6 of the bent beam from the foot.
 
-**NB** · Snu beinet. Skyv svarte pinner inn i hull 4 i den bøyde bjelken og i hull 5 i 7L-bjelken, talt fra foten. Skyv den grå pinnen inn i hull 6 i den.
+**NB** · Snu beinet. Skyv svarte pinner inn i hull 4 i den bøyde bjelken og i hull 5 i 7L-bjelken, talt fra foten. Skyv den grå pinnen inn i hull 6 på den bøyde bjelken, telt fra foten.
 
-**RU** · Поверните ногу. Вставьте чёрные штифты в отверстие 4 изогнутой балки и в отверстие 5 балки 7L, считая от стопы. Вставьте серый штифт в её отверстие 6.
+**RU** · Поверните ногу. Вставьте чёрные штифты в отверстие 4 изогнутой балки и в отверстие 5 балки 7L, считая от стопы. Вставьте серый штифт в отверстие 6 изогнутой балки, считая от стопы.
 
-**DE** · Drehe das Bein um. Stecke schwarze Stifte in Loch 4 des gebogenen Trägers und in Loch 5 des 7L-Trägers, vom Fuß aus gezählt. Stecke den grauen Stift in sein Loch 6.
+**DE** · Drehe das Bein um. Stecke schwarze Stifte in Loch 4 des gebogenen Trägers und in Loch 5 des 7L-Trägers, vom Fuß aus gezählt. Stecke den grauen Stift in Loch 6 des gebogenen Trägers, vom Fuß aus gezählt.
 
 ![DINOR3X · 53](steps/dinor3x-53.png)
 
 ## 54 / 164
 
-[PDF 44](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf#page=44) · 1 × `32123a:14` · 1 × `32271:0` · 1 × `32523:0` · 1 × `4519:71`
+[PDF 44](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf#page=44) · 1 × `32271:0` · 1 × `32523:0` · 1 × `6587:28`
 
-**EN** · Fit the 3L beam on the lower pins. Insert the axle with its half bush from inside the top hole. Slide the long arm onto the axle.
+**EN** · Fit the 3L beam on the lower pins. From inside, push the plain end of the studded 3L axle through the top of the 7L beam. Slide the long arm on, leaving the joint free to turn.
 
-**NB** · Fest 3L-bjelken på de nederste pinnene. Før akselen med halvbøssingen innenfra gjennom det øverste hullet. Skyv den lange armen inn på akselen.
+**NB** · Sett 3L-bjelken på de nederste pinnene. Skyv den glatte enden av 3L-akselen med knott fra innsiden gjennom toppen av 7L-bjelken. Skyv den lange armen på slik at leddet kan dreie fritt.
 
-**RU** · Наденьте балку 3L на нижние штифты. Изнутри вставьте ось с полувтулкой в верхнее отверстие. Наденьте длинное плечо на ось.
+**RU** · Наденьте балку 3L на нижние штифты. Изнутри вставьте гладкий конец оси 3L с выступом в верхнее отверстие балки 7L. Наденьте длинный рычаг так, чтобы шарнир свободно вращался.
 
-**DE** · Setze den 3L-Träger auf die unteren Stifte. Schiebe die Achse mit der Halbbuchse von innen durch das oberste Loch. Schiebe den langen Arm auf die Achse.
+**DE** · Setze den 3L-Träger auf die unteren Stifte. Schiebe das glatte Ende der 3L-Achse mit Noppe von innen durch das oberste Loch des 7L-Trägers. Schiebe den langen Arm so auf, dass sich das Gelenk frei dreht.
 
 ![DINOR3X · 54](steps/dinor3x-54.png)
 
@@ -942,13 +950,13 @@ LEGO MINDSTORMS EV3 · 31313 · Lasse S. Lauesen · [PDF](https://www.lego.com/c
 
 [PDF 51](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf#page=51) · 1 × `32316:0` · 1 × `32524:0`
 
-**EN** · Fit a 5L beam, with its two lowest holes. Press the end of the 7L beam onto the last pin.
+**EN** · Fit a 5L beam, with its two lowest holes. Press the end of the 7L beam onto the last pin. Hold the loose 7L beam until step 66 locks it.
 
-**NB** · Fest en 5L-bjelke, med de to nederste hullene. Trykk enden av 7L-bjelken på den siste pinnen.
+**NB** · Fest en 5L-bjelke, med de to nederste hullene. Trykk enden av 7L-bjelken på den siste pinnen. Hold den løse 7L-bjelken til du fester den i trinn 66.
 
-**RU** · Установите балку 5L, двумя нижними отверстиями. Наденьте конец балки 7L на последний штифт.
+**RU** · Установите балку 5L, двумя нижними отверстиями. Наденьте конец балки 7L на последний штифт. Придерживайте свободную балку 7L до крепления на шаге 66.
 
-**DE** · Befestige einen 5L-Träger, mit den zwei untersten Löchern. Drücke das Ende des 7L-Trägers auf den letzten Stift.
+**DE** · Befestige einen 5L-Träger, mit den zwei untersten Löchern. Drücke das Ende des 7L-Trägers auf den letzten Stift. Halte den losen 7L-Träger bis zur Befestigung in Schritt 66.
 
 ![DINOR3X · 64](steps/dinor3x-64.png)
 
@@ -956,13 +964,13 @@ LEGO MINDSTORMS EV3 · 31313 · Lasse S. Lauesen · [PDF](https://www.lego.com/c
 
 [PDF 52](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf#page=52) · 3 × `2780:0`
 
-**EN** · Turn the leg around. Push black pins into hole 3 of the 5L beam and into hole 5 of the 7L beam, counted from the foot. Push a third black pin into its top hole.
+**EN** · Turn the leg around. Push black pins into hole 3 of the 5L beam and into hole 5 of the 7L beam, counted from the foot. Push the last black pin into the top hole of the 5L beam.
 
-**NB** · Snu beinet. Skyv svarte pinner inn i hull 3 i 5L-bjelken og i hull 5 i 7L-bjelken, talt fra foten. Skyv en tredje svart pinne inn i det øverste hullet i den.
+**NB** · Snu beinet. Skyv svarte pinner inn i hull 3 i 5L-bjelken og i hull 5 i 7L-bjelken, talt fra foten. Skyv den siste svarte pinnen inn i det øverste hullet i 5L-bjelken.
 
-**RU** · Поверните ногу. Вставьте чёрные штифты в отверстие 3 балки 5L и в отверстие 5 балки 7L, считая от стопы. Вставьте третий чёрный штифт в её верхнее отверстие.
+**RU** · Поверните ногу. Вставьте чёрные штифты в отверстие 3 балки 5L и в отверстие 5 балки 7L, считая от стопы. Вставьте последний чёрный штифт в верхнее отверстие балки 5L.
 
-**DE** · Drehe das Bein um. Stecke schwarze Stifte in Loch 3 des 5L-Trägers und in Loch 5 des 7L-Trägers, vom Fuß aus gezählt. Stecke einen dritten schwarzen Stift in sein oberstes Loch.
+**DE** · Drehe das Bein um. Stecke schwarze Stifte in Loch 3 des 5L-Trägers und in Loch 5 des 7L-Trägers, vom Fuß aus gezählt. Stecke den letzten schwarzen Stift ins oberste Loch des 5L-Trägers.
 
 ![DINOR3X · 65](steps/dinor3x-65.png)
 
@@ -1011,6 +1019,8 @@ LEGO MINDSTORMS EV3 · 31313 · Lasse S. Lauesen · [PDF](https://www.lego.com/c
 **DE** · Drücke die weiße Verkleidung von innen auf den roten und den schwarzen Stift. Ihr breites Ende zeigt nach oben und vorn.
 
 ![DINOR3X · 68](steps/dinor3x-68.png)
+
+![DINOR3X · 68a](steps/dinor3x-68a.png)
 
 ## 69 / 164
 
@@ -1086,13 +1096,13 @@ LEGO MINDSTORMS EV3 · 31313 · Lasse S. Lauesen · [PDF](https://www.lego.com/c
 
 [PDF 60](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf#page=60) · 1 × `32271:0` · 1 × `32524:0`
 
-**EN** · Fit a long bent beam, with holes 2 and 3 of its long arm, the bend at the top. Press the end of the 7L beam onto the last pin.
+**EN** · Fit a long bent beam, with holes 2 and 3 of its long arm, the bend at the top. Press the end of the 7L beam onto the last pin. Hold the loose 7L beam until step 76 locks it.
 
-**NB** · Fest en lang bøyd bjelke, med hull 2 og 3 i den lange armen og bøyen øverst. Trykk enden av 7L-bjelken på den siste pinnen.
+**NB** · Fest en lang bøyd bjelke, med hull 2 og 3 i den lange armen og bøyen øverst. Trykk enden av 7L-bjelken på den siste pinnen. Hold den løse 7L-bjelken til du fester den i trinn 76.
 
-**RU** · Установите длинную изогнутую балку, отверстиями 2 и 3 длинного плеча, изгибом вверх. Наденьте конец балки 7L на последний штифт.
+**RU** · Установите длинную изогнутую балку, отверстиями 2 и 3 длинного плеча, изгибом вверх. Наденьте конец балки 7L на последний штифт. Придерживайте свободную балку 7L до крепления на шаге 76.
 
-**DE** · Befestige einen langen gebogenen Träger, mit Loch 2 und 3 des langen Arms, die Biegung oben. Drücke das Ende des 7L-Trägers auf den letzten Stift.
+**DE** · Befestige einen langen gebogenen Träger, mit Loch 2 und 3 des langen Arms, die Biegung oben. Drücke das Ende des 7L-Trägers auf den letzten Stift. Halte den losen 7L-Träger bis zur Befestigung in Schritt 76.
 
 ![DINOR3X · 74](steps/dinor3x-74.png)
 
@@ -1100,27 +1110,27 @@ LEGO MINDSTORMS EV3 · 31313 · Lasse S. Lauesen · [PDF](https://www.lego.com/c
 
 [PDF 61](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf#page=61) · 2 × `2780:0` · 1 × `3673:71`
 
-**EN** · Turn the leg around. Push black pins into hole 4 of the bent beam and into hole 5 of the 7L beam, counted from the foot. Push the grey pin into its hole 6.
+**EN** · Turn the leg around. Push black pins into hole 4 of the bent beam and into hole 5 of the 7L beam, counted from the foot. Push the grey pin into hole 6 of the bent beam from the foot.
 
-**NB** · Snu beinet. Skyv svarte pinner inn i hull 4 i den bøyde bjelken og i hull 5 i 7L-bjelken, talt fra foten. Skyv den grå pinnen inn i hull 6 i den.
+**NB** · Snu beinet. Skyv svarte pinner inn i hull 4 i den bøyde bjelken og i hull 5 i 7L-bjelken, talt fra foten. Skyv den grå pinnen inn i hull 6 på den bøyde bjelken, telt fra foten.
 
-**RU** · Поверните ногу. Вставьте чёрные штифты в отверстие 4 изогнутой балки и в отверстие 5 балки 7L, считая от стопы. Вставьте серый штифт в её отверстие 6.
+**RU** · Поверните ногу. Вставьте чёрные штифты в отверстие 4 изогнутой балки и в отверстие 5 балки 7L, считая от стопы. Вставьте серый штифт в отверстие 6 изогнутой балки, считая от стопы.
 
-**DE** · Drehe das Bein um. Stecke schwarze Stifte in Loch 4 des gebogenen Trägers und in Loch 5 des 7L-Trägers, vom Fuß aus gezählt. Stecke den grauen Stift in sein Loch 6.
+**DE** · Drehe das Bein um. Stecke schwarze Stifte in Loch 4 des gebogenen Trägers und in Loch 5 des 7L-Trägers, vom Fuß aus gezählt. Stecke den grauen Stift in Loch 6 des gebogenen Trägers, vom Fuß aus gezählt.
 
 ![DINOR3X · 75](steps/dinor3x-75.png)
 
 ## 76 / 164
 
-[PDF 62](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf#page=62) · 1 × `32123a:14` · 1 × `32271:0` · 1 × `32523:0` · 1 × `4519:71`
+[PDF 62](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf#page=62) · 1 × `32271:0` · 1 × `32523:0` · 1 × `6587:28`
 
-**EN** · Fit the 3L beam on the lower pins. Insert the axle with its half bush from inside the top hole. Slide the long arm onto the axle.
+**EN** · Fit the 3L beam on the lower pins. From inside, push the plain end of the studded 3L axle through the top of the 7L beam. Slide the long arm on, leaving the joint free to turn.
 
-**NB** · Fest 3L-bjelken på de nederste pinnene. Før akselen med halvbøssingen innenfra gjennom det øverste hullet. Skyv den lange armen inn på akselen.
+**NB** · Sett 3L-bjelken på de nederste pinnene. Skyv den glatte enden av 3L-akselen med knott fra innsiden gjennom toppen av 7L-bjelken. Skyv den lange armen på slik at leddet kan dreie fritt.
 
-**RU** · Наденьте балку 3L на нижние штифты. Изнутри вставьте ось с полувтулкой в верхнее отверстие. Наденьте длинное плечо на ось.
+**RU** · Наденьте балку 3L на нижние штифты. Изнутри вставьте гладкий конец оси 3L с выступом в верхнее отверстие балки 7L. Наденьте длинный рычаг так, чтобы шарнир свободно вращался.
 
-**DE** · Setze den 3L-Träger auf die unteren Stifte. Schiebe die Achse mit der Halbbuchse von innen durch das oberste Loch. Schiebe den langen Arm auf die Achse.
+**DE** · Setze den 3L-Träger auf die unteren Stifte. Schiebe das glatte Ende der 3L-Achse mit Noppe von innen durch das oberste Loch des 7L-Trägers. Schiebe den langen Arm so auf, dass sich das Gelenk frei dreht.
 
 ![DINOR3X · 76](steps/dinor3x-76.png)
 
@@ -1296,6 +1306,8 @@ LEGO MINDSTORMS EV3 · 31313 · Lasse S. Lauesen · [PDF](https://www.lego.com/c
 
 ![DINOR3X · 87a](steps/dinor3x-87a.png)
 
+![DINOR3X · 87b](steps/dinor3x-87b.png)
+
 ## 88 / 164
 
 [PDF 73](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf#page=73) · 1 × `2780:0` · 1 × `32054:4` · 1 × `32140:0`
@@ -1311,6 +1323,8 @@ LEGO MINDSTORMS EV3 · 31313 · Lasse S. Lauesen · [PDF](https://www.lego.com/c
 ![DINOR3X · 88](steps/dinor3x-88.png)
 
 ![DINOR3X · 88a](steps/dinor3x-88a.png)
+
+![DINOR3X · 88b](steps/dinor3x-88b.png)
 
 ## 89 / 164
 
@@ -1432,6 +1446,10 @@ LEGO MINDSTORMS EV3 · 31313 · Lasse S. Lauesen · [PDF](https://www.lego.com/c
 
 ![DINOR3X · 96](steps/dinor3x-96.png)
 
+![DINOR3X · 96a](steps/dinor3x-96a.png)
+
+![DINOR3X · 96b](steps/dinor3x-96b.png)
+
 ## 97 / 164
 
 [PDF 78](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf#page=78) · 1 × `32524:0` · 1 × `3713:4` · 1 × `41239:0` · 1 × `6558:1`
@@ -1448,6 +1466,8 @@ LEGO MINDSTORMS EV3 · 31313 · Lasse S. Lauesen · [PDF](https://www.lego.com/c
 
 ![DINOR3X · 97a](steps/dinor3x-97a.png)
 
+![DINOR3X · 97b](steps/dinor3x-97b.png)
+
 ## 98 / 164
 
 [PDF 78](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf#page=78) · 1 × `32009:0`
@@ -1463,6 +1483,8 @@ LEGO MINDSTORMS EV3 · 31313 · Lasse S. Lauesen · [PDF](https://www.lego.com/c
 ![DINOR3X · 98](steps/dinor3x-98.png)
 
 ![DINOR3X · 98a](steps/dinor3x-98a.png)
+
+![DINOR3X · 98b](steps/dinor3x-98b.png)
 
 ## 99 / 164
 
@@ -1526,15 +1548,17 @@ LEGO MINDSTORMS EV3 · 31313 · Lasse S. Lauesen · [PDF](https://www.lego.com/c
 
 [PDF 82](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf#page=82) · 1 × `4519:71` · 4 × `6558:1`
 
-**EN** · Centre the 3L axle at the bend. Push the blue pins in from the left, long end first. Use the hole above the axle and holes 1, 4 and 6 from the top of the middle beam.
+**EN** · Centre the 3L axle in the cross hole at the end of the bent beam, one stud on each side. Push the blue pins in from the left, long end first. Use the hole above the axle and holes 1, 4 and 6 from the top of the middle beam.
 
-**NB** · Sentrer 3L-akselen ved knekken. Sett inn de blå pinnene fra venstre, lang ende først. Bruk hullet over akselen og hull 1, 4 og 6 ovenfra i midtbjelken.
+**NB** · Sentrer 3L-akselen i krysshullet i enden av den bøyde bjelken med én knott på hver side. Sett inn de blå pinnene fra venstre, lang ende først. Bruk hullet over akselen og hull 1, 4 og 6 ovenfra i midtbjelken.
 
-**RU** · Вставьте ось 3L в изгиб и выровняйте её. Вставьте синие штифты слева длинным концом. Используйте отверстие над осью и отверстия 1, 4 и 6 сверху в средней балке.
+**RU** · Вставьте ось 3L в крестовое отверстие на конце изогнутой балки, оставив по одному модулю с каждой стороны. Вставьте синие штифты слева длинным концом. Используйте отверстие над осью и отверстия 1, 4 и 6 сверху в средней балке.
 
-**DE** · Setze die 3L-Achse mittig am Knick ein. Stecke die blauen Stifte von links ein, langes Ende zuerst. Nimm das Loch über der Achse und Loch 1, 4 und 6 von oben im mittleren Träger.
+**DE** · Setze die 3L-Achse mittig ins Kreuzloch am Ende des gebogenen Trägers, auf jeder Seite steht eine Noppe über. Stecke die blauen Stifte von links ein, langes Ende zuerst. Nimm das Loch über der Achse und Loch 1, 4 und 6 von oben im mittleren Träger.
 
 ![DINOR3X · 103](steps/dinor3x-103.png)
+
+![DINOR3X · 103a](steps/dinor3x-103a.png)
 
 ## 104 / 164
 
@@ -1816,6 +1840,10 @@ LEGO MINDSTORMS EV3 · 31313 · Lasse S. Lauesen · [PDF](https://www.lego.com/c
 
 ![DINOR3X · 122](steps/dinor3x-122.png)
 
+![DINOR3X · 122a](steps/dinor3x-122a.png)
+
+![DINOR3X · 122b](steps/dinor3x-122b.png)
+
 ## 123 / 164
 
 [PDF 100](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf#page=100) · 2 × `2780:0` · 2 × `41669:4` · 1 × `4519:71`
@@ -1831,6 +1859,8 @@ LEGO MINDSTORMS EV3 · 31313 · Lasse S. Lauesen · [PDF](https://www.lego.com/c
 ![DINOR3X · 123](steps/dinor3x-123.png)
 
 ![DINOR3X · 123a](steps/dinor3x-123a.png)
+
+![DINOR3X · 123b](steps/dinor3x-123b.png)
 
 ## 124 / 164
 
@@ -1862,6 +1892,8 @@ LEGO MINDSTORMS EV3 · 31313 · Lasse S. Lauesen · [PDF](https://www.lego.com/c
 
 ![DINOR3X · 125a](steps/dinor3x-125a.png)
 
+![DINOR3X · 125b](steps/dinor3x-125b.png)
+
 ## 126 / 164
 
 [PDF 103](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf#page=103) · 1 × `32073:71` · 1 × `63869:71` · 1 × `6558:1`
@@ -1875,6 +1907,8 @@ LEGO MINDSTORMS EV3 · 31313 · Lasse S. Lauesen · [PDF](https://www.lego.com/c
 **DE** · Halte den grauen Kreuzblock zwischen die Ohren des Motors. Schiebe eine 5L-Achse durch die mittleren Kreuzlöcher der Ohren und den Block. Stecke einen langen blauen Stift, langes Ende zuerst, von vorn in das mittlere Loch des Blocks.
 
 ![DINOR3X · 126](steps/dinor3x-126.png)
+
+![DINOR3X · 126a](steps/dinor3x-126a.png)
 
 ## 127 / 164
 
@@ -1972,19 +2006,21 @@ LEGO MINDSTORMS EV3 · 31313 · Lasse S. Lauesen · [PDF](https://www.lego.com/c
 
 [PDF 109](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf#page=109) · 1 × `32073:71` · 2 × `32184:4` · 1 × `32316:0` · 1 × `3706:0`
 
-**EN** · Hold the red blocks on either side of the 5L beam. Insert the 5L axle through the upper ends and hole 3. Push the 6L axle through the lower ends.
+**EN** · Hold the red blocks against both sides of the 5L beam. Centre the upper 5L axle in hole 3, one stud out on each side. Centre the lower 6L axle with 1½ studs out on each side.
 
-**NB** · Hold de røde blokkene på hver side av 5L-bjelken. Sett inn 5L-akselen gjennom de øvre endene og hull 3. Skyv 6L-akselen gjennom de nedre endene.
+**NB** · Hold de røde blokkene på hver side av 5L-bjelken. Sentrer den øvre 5L-akselen i hull 3 med én knott ut på hver side. Sentrer den nedre 6L-akselen med 1½ knott ut på hver side.
 
-**RU** · Держите красные блоки по бокам балки 5L. Введите ось 5L через верхние концы и отверстие 3. Проденьте ось 6L через нижние концы.
+**RU** · Прижмите красные блоки к балке 5L с обеих сторон. Вставьте верхнюю ось 5L в отверстие 3, оставив по одному модулю с обеих сторон. На нижней оси 6L оставьте по 1½ модуля с обеих сторон.
 
-**DE** · Halte die roten Blöcke beidseits des 5L-Trägers. Führe die 5L-Achse durch die oberen Enden und Loch 3. Schiebe die 6L-Achse durch die unteren Enden.
+**DE** · Halte die roten Blöcke an beide Seiten des 5L-Trägers. Zentriere die obere 5L-Achse in Loch 3 mit einer Noppe Überstand je Seite. Lass die untere 6L-Achse auf beiden Seiten 1½ Noppen überstehen.
 
 ![DINOR3X · 133](steps/dinor3x-133.png)
 
 ![DINOR3X · 133a](steps/dinor3x-133a.png)
 
 ![DINOR3X · 133b](steps/dinor3x-133b.png)
+
+![DINOR3X · 133c](steps/dinor3x-133c.png)
 
 ## 134 / 164
 
@@ -2015,6 +2051,8 @@ LEGO MINDSTORMS EV3 · 31313 · Lasse S. Lauesen · [PDF](https://www.lego.com/c
 **DE** · Setze beide weißen Krallen auf den dritten Stift, die Spitzen nach oben. Schließe mit einem zweiten 3L-Träger.
 
 ![DINOR3X · 135](steps/dinor3x-135.png)
+
+![DINOR3X · 135a](steps/dinor3x-135a.png)
 
 ## 136 / 164
 
@@ -2080,13 +2118,13 @@ LEGO MINDSTORMS EV3 · 31313 · Lasse S. Lauesen · [PDF](https://www.lego.com/c
 
 [PDF 113](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf#page=113) · 2 × `32192:4` · 1 × `4519:71`
 
-**EN** · Put a red angle connector on each side of the middle snout beam, above the red teeth. Push a 3L axle through both connectors and hole 2 of the beam. The free ends of the connectors point up and back.
+**EN** · Centre the 3L axle in hole 2 from the rear end of the middle 5L beam. Leave one stud on each side. Slide the red elbows onto the ends with their open sockets pointing up and back.
 
-**NB** · Sett et rødt vinkelstykke på hver side av den midterste snutebjelken, over de røde tennene. Skyv en 3L-aksel gjennom begge vinkelstykkene og hull 2 i bjelken. De ledige endene av vinkelstykkene peker opp og bakover.
+**NB** · Sentrer 3L-akselen i hull 2 fra bakenden av den midtre 5L-bjelken. La én knott stikke ut på hver side. Skyv de røde vinkelstykkene inn på endene med de åpne hullene opp og bakover.
 
-**RU** · Поставьте по красному угловому соединителю с каждой стороны средней балки морды, над красными зубами. Проденьте ось 3L через оба соединителя и отверстие 2 балки. Свободные концы соединителей смотрят вверх и назад.
+**RU** · Вставьте ось 3L в отверстие 2 средней балки 5L, считая от заднего конца. Оставьте по одному модулю с каждой стороны. Наденьте красные уголки на концы оси свободными гнёздами вверх и назад.
 
-**DE** · Setze auf jede Seite des mittleren Schnauzenträgers einen roten Winkelverbinder, über die roten Zähne. Schiebe eine 3L-Achse durch beide Verbinder und Loch 2 des Trägers. Die freien Enden der Verbinder zeigen nach oben und hinten.
+**DE** · Stecke die 3L-Achse in Loch 2 des mittleren 5L-Trägers, vom hinteren Ende aus gezählt. Lass auf beiden Seiten eine Noppe überstehen. Schiebe die roten Winkelverbinder auf die Enden, die freien Öffnungen zeigen nach oben und hinten.
 
 ![DINOR3X · 140](steps/dinor3x-140.png)
 
@@ -2110,19 +2148,25 @@ LEGO MINDSTORMS EV3 · 31313 · Lasse S. Lauesen · [PDF](https://www.lego.com/c
 
 ![DINOR3X · 141](steps/dinor3x-141.png)
 
+![DINOR3X · 141a](steps/dinor3x-141a.png)
+
 ## 142 / 164
 
 [PDF 115](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf#page=115) · 1 × `2780:0` · 1 × `32348:0` · 1 × `3713:4` · 1 × `41678:4` · 1 × `43093:1` · 1 × `98568:4`
 
-**EN** · Push the blade axle through the split block and bush. Pin the block to hole 4 at the bend. Insert the blue axle pin cross end first.
+**EN** · Slide the red bush into the gap in the split block. Push the blade axle through both sides and the bush. Pin the block at hole 4 of the bend and insert the blue pin cross end first.
 
-**NB** · Skyv bladakselen gjennom den delte blokken og bøssingen. Fest blokken i hull 4 ved bøyen med en pinne. Sett inn den blå akselpinnen med kryssenden først.
+**NB** · Skyv den røde bøssingen inn i spalten i blokken. Skyv bladakselen gjennom begge veggene og bøssingen. Fest blokken i hull 4 i bøyen og sett inn den blå pinnen med kryssenden først.
 
-**RU** · Введите ось лезвия через раздвоенный блок и втулку. Закрепите блок штифтом в отверстии 4 на изгибе. Вставьте синий осевой штифт крестовым концом.
+**RU** · Вставьте красную втулку в зазор между стенками блока. Проденьте ось лезвия через обе стенки и втулку. Закрепите блок в отверстии 4 на сгибе и вставьте синий штифт крестовым концом вперёд.
 
-**DE** · Schiebe die Klingenachse durch den geteilten Block und die Buchse. Befestige den Block mit dem Stift in Loch 4 am Knick. Stecke den blauen Achsstift mit dem Kreuzende zuerst ein.
+**DE** · Schiebe die rote Buchse in den Spalt des Blocks. Schiebe die Klingenachse durch beide Wände und die Buchse. Befestige den Block an Loch 4 im Knick und stecke den blauen Stift mit dem Kreuzende zuerst ein.
 
 ![DINOR3X · 142](steps/dinor3x-142.png)
+
+![DINOR3X · 142a](steps/dinor3x-142a.png)
+
+![DINOR3X · 142b](steps/dinor3x-142b.png)
 
 ## 143 / 164
 
@@ -2204,15 +2248,19 @@ LEGO MINDSTORMS EV3 · 31313 · Lasse S. Lauesen · [PDF](https://www.lego.com/c
 
 [PDF 118](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf#page=118) · 1 × `2780:0` · 1 × `32348:0` · 1 × `3713:4` · 1 × `41678:4` · 1 × `43093:1` · 1 × `98568:4`
 
-**EN** · Push the blade axle through the split block and bush. Pin the block to hole 4 at the bend. Insert the blue axle pin cross end first.
+**EN** · Slide the red bush into the gap in the split block. Push the blade axle through both sides and the bush. Pin the block at hole 4 of the bend and insert the blue pin cross end first.
 
-**NB** · Skyv bladakselen gjennom den delte blokken og bøssingen. Fest blokken i hull 4 ved bøyen med en pinne. Sett inn den blå akselpinnen med kryssenden først.
+**NB** · Skyv den røde bøssingen inn i spalten i blokken. Skyv bladakselen gjennom begge veggene og bøssingen. Fest blokken i hull 4 i bøyen og sett inn den blå pinnen med kryssenden først.
 
-**RU** · Введите ось лезвия через раздвоенный блок и втулку. Закрепите блок штифтом в отверстии 4 на изгибе. Вставьте синий осевой штифт крестовым концом.
+**RU** · Вставьте красную втулку в зазор между стенками блока. Проденьте ось лезвия через обе стенки и втулку. Закрепите блок в отверстии 4 на сгибе и вставьте синий штифт крестовым концом вперёд.
 
-**DE** · Schiebe die Klingenachse durch den geteilten Block und die Buchse. Befestige den Block mit dem Stift in Loch 4 am Knick. Stecke den blauen Achsstift mit dem Kreuzende zuerst ein.
+**DE** · Schiebe die rote Buchse in den Spalt des Blocks. Schiebe die Klingenachse durch beide Wände und die Buchse. Befestige den Block an Loch 4 im Knick und stecke den blauen Stift mit dem Kreuzende zuerst ein.
 
 ![DINOR3X · 148](steps/dinor3x-148.png)
+
+![DINOR3X · 148a](steps/dinor3x-148a.png)
+
+![DINOR3X · 148b](steps/dinor3x-148b.png)
 
 ## 149 / 164
 
@@ -2420,13 +2468,13 @@ LEGO MINDSTORMS EV3 · 31313 · Lasse S. Lauesen · [PDF](https://www.lego.com/c
 
 [PDF 68](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf#page=68)
 
-**EN** · Turn the model around. Press the latches and unplug all five cables from the EV3. Move the loose ends aside.
+**EN** · Press the latches and pull all five plugs straight out of the EV3. At ports 1 and 4, pull about 11 mm, then lift. Hold the loose ends clear of the EV3.
 
-**NB** · Snu modellen. Trykk på låsene og trekk alle fem kablene ut av EV3. Legg de løse endene til side.
+**NB** · Trykk inn låsene og trekk alle fem pluggene rett ut av EV3. Ved port 1 og 4 trekker du omtrent 11 mm ut og løfter så opp. Hold de løse endene unna EV3.
 
-**RU** · Поверните модель. Нажмите на защёлки и отсоедините все пять кабелей от EV3. Отведите свободные концы в стороны.
+**RU** · Нажмите защёлки и вытяните все пять штекеров из EV3 прямо. В портах 1 и 4 вытяните штекеры примерно на 11 мм и поднимите. Отведите свободные концы от EV3.
 
-**DE** · Drehe das Modell um. Drücke die Riegel und ziehe alle fünf Kabel aus dem EV3. Lege die losen Enden zur Seite.
+**DE** · Drücke die Laschen und ziehe alle fünf Stecker gerade aus dem EV3. Ziehe die Stecker an 1 und 4 etwa 11 mm heraus und hebe sie dann an. Halte die losen Enden vom EV3 fern.
 
 ![DINOR3X · 162](steps/dinor3x-162.png)
 
@@ -2438,15 +2486,17 @@ LEGO MINDSTORMS EV3 · 31313 · Lasse S. Lauesen · [PDF](https://www.lego.com/c
 
 [PDF 67](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf#page=67)
 
-**EN** · Turn the model around. Lift the EV3 straight off the four pins. Keep the cables clear.
+**EN** · Keep the unplugged leads clear. Lift the EV3 just above the four pins, about three holes. Slide it to the robot’s right under the crest.
 
-**NB** · Snu modellen. Løft EV3 rett opp fra de fire pinnene. Hold kablene unna.
+**NB** · Hold de løse kablene unna. Løft EV3 rett over de fire pinnene, omtrent tre hull opp. Skyv den mot robotens høyre side under kammen.
 
-**RU** · Поверните модель. Снимите EV3 с четырёх штифтов строго вверх. Отведите кабели в стороны.
+**RU** · Отведите свободные провода в сторону. Поднимите EV3 над четырьмя штифтами примерно на три отверстия. Сдвиньте его вправо по ходу робота под гребнем.
 
-**DE** · Drehe das Modell um. Hebe den EV3 gerade von den vier Stiften ab. Halte die Kabel zur Seite.
+**DE** · Halte die losen Kabel zur Seite. Hebe den EV3 knapp über die vier Stifte, etwa drei Löcher hoch. Schiebe ihn unter dem Kamm zur rechten Seite des Roboters.
 
 ![DINOR3X · 163](steps/dinor3x-163.png)
+
+![DINOR3X · 163a](steps/dinor3x-163a.png)
 
 ## 164 / 164
 
@@ -2464,7 +2514,7 @@ LEGO MINDSTORMS EV3 · 31313 · Lasse S. Lauesen · [PDF](https://www.lego.com/c
 
 ## Inventory · Deleliste · Детали · Teileliste
 
-4 × `2736:71` · 93 × `2780:0` · 4 × `32009:0` · 2 × `32013:4` · 2 × `32034:4` · 2 × `32039:71` · 10 × `32054:4` · 9 × `32062:4` · 9 × `32073:71` · 8 × `32123a:14` · 8 × `32140:0` · 13 × `32184:4` · 2 × `32192:4` · 1 × `32198a:19` · 2 × `32209:72` · 11 × `32271:0` · 4 × `32278:0` · 1 × `32291:4` · 4 × `32293:0` · 9 × `32316:0` · 4 × `32348:0` · 12 × `32523:0` · 6 × `32524:0` · 6 × `32526:0` · 4 × `32556a:19` · 4 × `3673:71` · 2 × `3706:0` · 9 × `3713:4` · 8 × `40490:0` · 3 × `41239:0` · 6 × `41669:4` · 4 × `41669:15` · 3 × `41678:4` · 2 × `4185a:71` · 5 × `42003:4` · 28 × `43093:1` · 17 × `4519:71` · 3 × `48989:71` · 2 × `55013:72` · 2 × `59443:4` · 8 × `60483:0` · 4 × `60484:0` · 1 × `60485:71` · 1 × `61070:15` · 1 × `61071:15` · 2 × `63869:71` · 2 × `64178:71` · 2 × `64179:71` · 3 × `64391:15` · 3 × `64393:15` · 3 × `64681:15` · 3 × `64683:15` · 8 × `6536:4` · 28 × `6558:1` · 2 × `6575a:0` · 1 × `6589:19` · 6 × `6628:0` · 4 × `87082:71` · 1 × `87408:0` · 2 × `92907:71` · 1 × `95646:15` · 1 × `95648:15` · 1 × `95654:15` · 2 × `95658:15` · 2 × `98347:15` · 6 × `98568:4` · 2 × `99008:19` · 1 × `99455:15`
+4 × `2736:71` · 93 × `2780:0` · 4 × `32009:0` · 2 × `32013:4` · 2 × `32034:4` · 2 × `32039:71` · 10 × `32054:4` · 9 × `32062:4` · 9 × `32073:71` · 6 × `32123a:14` · 8 × `32140:0` · 13 × `32184:4` · 2 × `32192:4` · 1 × `32198a:19` · 2 × `32209:72` · 11 × `32271:0` · 4 × `32278:0` · 1 × `32291:4` · 4 × `32293:0` · 9 × `32316:0` · 4 × `32348:0` · 12 × `32523:0` · 6 × `32524:0` · 6 × `32526:0` · 4 × `32556a:19` · 4 × `3673:71` · 2 × `3706:0` · 9 × `3713:4` · 8 × `40490:0` · 3 × `41239:0` · 6 × `41669:4` · 4 × `41669:15` · 3 × `41678:4` · 2 × `4185a:71` · 5 × `42003:4` · 28 × `43093:1` · 15 × `4519:71` · 3 × `48989:71` · 2 × `55013:72` · 2 × `59443:4` · 8 × `60483:0` · 4 × `60484:0` · 1 × `60485:71` · 1 × `61070:15` · 1 × `61071:15` · 2 × `63869:71` · 2 × `64178:71` · 2 × `64179:71` · 3 × `64391:15` · 3 × `64393:15` · 3 × `64681:15` · 3 × `64683:15` · 8 × `6536:4` · 28 × `6558:1` · 2 × `6575a:0` · 2 × `6587:28` · 1 × `6589:19` · 6 × `6628:0` · 4 × `87082:71` · 1 × `87408:0` · 2 × `92907:71` · 1 × `95646:15` · 1 × `95648:15` · 1 × `95654:15` · 2 × `95658:15` · 2 × `98347:15` · 6 × `98568:4` · 2 × `99008:19` · 1 × `99455:15`
 
 [DINOR3X](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf) design, building and programming instructions ©2013 Lasse S. Lauesen, made for The LEGO Group · [Collection](https://robotsquare.com/2013/08/01/lego-mindstorms-ev3-bonus-models/) · [LDraw](https://library.ldraw.org/documentation/licenses-and-legal/legal-information)
 

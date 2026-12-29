@@ -278,7 +278,7 @@
 0 STEP
 0 // 33 | PDF 26-26 | Turn the model around. Press this beam on from the right. It goes onto the two blue pins of the right motor, the two black pins of the box and the front axle.
 0 STEP
-0 // 34 | PDF 27-27 | Turn the model around. Point the inner crank back and the 2L beam down. Push the tan axle through both beams into the hub, then add the tan pin.
+0 // 34 | PDF 27-27 | Point the inner crank back. In detail 1, push the long end of the tan axle through the rail into the hub. Fit the 2L crank pointing down and insert the tan pin from outside.
 0 !BRICKSTUDIO ID 105
 1 0 -120 0 0 0 1 0 0 0 1 1 0 0 60483.dat
 0 !BRICKSTUDIO ID 106
@@ -286,7 +286,7 @@
 0 !BRICKSTUDIO ID 107
 1 19 -140 20 0 -1 0 0 0 1 0 0 0 -1 32556a.dat
 0 STEP
-0 // 35 | PDF 28-28 | Turn the model around. Do the same on the right: inner crank straight back, outer crank straight down. The two sides now stand the same.
+0 // 35 | PDF 28-28 | Point the inner crank back. In detail 1, push the long end of the tan axle through the rail into the hub. Fit the 2L crank pointing down and insert the tan pin from outside.
 0 !BRICKSTUDIO ID 108
 1 0 120 0 0 0 1 0 0 0 1 1 0 0 60483.dat
 0 !BRICKSTUDIO ID 109
@@ -346,13 +346,13 @@
 0 !BRICKSTUDIO ID 130
 1 0 130 211.465966 214.661323 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // 42 | PDF 33-33 | Fit a 5L beam, with its two lowest holes. Press the end of the 7L beam onto the last pin.
+0 // 42 | PDF 33-33 | Fit a 5L beam, with its two lowest holes. Press the end of the 7L beam onto the last pin. Hold the loose 7L beam until step 44 locks it.
 0 !BRICKSTUDIO ID 131
 1 0 120 152.165849 223.798944 0 1 0 0.152294 0 0.988335 0.988335 0 -0.152294 32524.dat
 0 !BRICKSTUDIO ID 132
 1 0 120 133.82795 186.870345 0 1 0 -0.098606 0 0.995127 0.995127 0 0.098606 32316.dat
 0 STEP
-0 // 43 | PDF 34-34 | Turn the leg around. Push black pins into hole 3 of the 5L beam and into hole 5 of the 7L beam, counted from the foot. Push a third black pin into its top hole.
+0 // 43 | PDF 34-34 | Turn the leg around. Push black pins into hole 3 of the 5L beam and into hole 5 of the 7L beam, counted from the foot. Push the last black pin into the top hole of the 5L beam.
 0 !BRICKSTUDIO ID 133
 1 0 130 94.022886 182.926122 1 0 0 0 1 0 0 0 1 2780.dat
 0 !BRICKSTUDIO ID 134
@@ -410,13 +410,13 @@
 0 !BRICKSTUDIO ID 152
 1 0 130 212.214928 -213.481779 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // 52 | PDF 42-42 | Fit a long bent beam, with holes 2 and 3 of its long arm, the bend at the top. Press the end of the 7L beam onto the last pin.
+0 // 52 | PDF 42-42 | Fit a long bent beam, with holes 2 and 3 of its long arm, the bend at the top. Press the end of the 7L beam onto the last pin. Hold the loose 7L beam until step 54 locks it.
 0 !BRICKSTUDIO ID 153
 1 0 120 152.9209 -222.658833 0 -1 0 0.152951 0 0.988234 -0.988234 0 0.152951 32524.dat
 0 !BRICKSTUDIO ID 154
 1 0 120 194.269965 -191.619064 0 -1 0 0.097944 0 -0.995192 0.995192 0 0.097944 32271.dat
 0 STEP
-0 // 53 | PDF 43-43 | Turn the leg around. Push black pins into hole 4 of the bent beam and into hole 5 of the 7L beam, counted from the foot. Push the grey pin into its hole 6.
+0 // 53 | PDF 43-43 | Turn the leg around. Push black pins into hole 4 of the bent beam and into hole 5 of the 7L beam, counted from the foot. Push the grey pin into hole 6 of the bent beam from the foot.
 0 !BRICKSTUDIO ID 155
 1 71 130 94.75077 -181.824685 1 0 0 0 1 0 0 0 1 3673.dat
 0 !BRICKSTUDIO ID 156
@@ -424,15 +424,13 @@
 0 !BRICKSTUDIO ID 157
 1 0 130 133.156224 -225.717851 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // 54 | PDF 44-44 | Fit the 3L beam on the lower pins. Insert the axle with its half bush from inside the top hole. Slide the long arm onto the axle.
+0 // 54 | PDF 44-44 | Fit the 3L beam on the lower pins. From inside, push the plain end of the studded 3L axle through the top of the 7L beam. Slide the long arm on, leaving the joint free to turn.
 0 !BRICKSTUDIO ID 158
 1 0 140 133.857336 -205.730144 0 -1 0 -0.999385 0 -0.035056 0.035056 0 -0.999385 32523.dat
 0 !BRICKSTUDIO ID 159
 1 0 140 93.626873 -231.835887 0 -1 0 0.372597 0 -0.927993 0.927993 0 0.372597 32271.dat
-0 !BRICKSTUDIO ID 160
-1 71 125 93.626873 -231.835887 1 0 0 0 1 0 0 0 1 4519.dat
-0 !BRICKSTUDIO ID 161
-1 14 105 93.626873 -231.835887 0 0 1 1 0 0 0 1 0 32123a.dat
+0 !BRICKSTUDIO ID 430
+1 28 138 93.626873 -231.835887 -1 0 0 0 -0.927993 0.372597 0 0.372597 0.927993 6587.dat
 0 STEP
 0 // 55 | PDF 45-45 | Insert the ball axle from outside into the long arm. Put a black pin at the bend. Press the 2L beam onto the pin.
 0 !BRICKSTUDIO ID 162
@@ -492,13 +490,13 @@
 0 !BRICKSTUDIO ID 181
 1 0 -130 211.465966 214.661323 -1 0 0 0 1 0 0 0 -1 2780.dat
 0 STEP
-0 // 64 | PDF 51-51 | Fit a 5L beam, with its two lowest holes. Press the end of the 7L beam onto the last pin.
+0 // 64 | PDF 51-51 | Fit a 5L beam, with its two lowest holes. Press the end of the 7L beam onto the last pin. Hold the loose 7L beam until step 66 locks it.
 0 !BRICKSTUDIO ID 182
 1 0 -120 152.165849 223.798944 0 1 0 0.152294 0 0.988335 0.988335 0 -0.152294 32524.dat
 0 !BRICKSTUDIO ID 183
 1 0 -120 133.82795 186.870345 0 1 0 -0.098606 0 0.995127 0.995127 0 0.098606 32316.dat
 0 STEP
-0 // 65 | PDF 52-52 | Turn the leg around. Push black pins into hole 3 of the 5L beam and into hole 5 of the 7L beam, counted from the foot. Push a third black pin into its top hole.
+0 // 65 | PDF 52-52 | Turn the leg around. Push black pins into hole 3 of the 5L beam and into hole 5 of the 7L beam, counted from the foot. Push the last black pin into the top hole of the 5L beam.
 0 !BRICKSTUDIO ID 184
 1 0 -130 94.022886 182.926122 -1 0 0 0 1 0 0 0 -1 2780.dat
 0 !BRICKSTUDIO ID 185
@@ -556,13 +554,13 @@
 0 !BRICKSTUDIO ID 203
 1 0 -130 212.214928 -213.481779 -1 0 0 0 1 0 0 0 -1 2780.dat
 0 STEP
-0 // 74 | PDF 60-60 | Fit a long bent beam, with holes 2 and 3 of its long arm, the bend at the top. Press the end of the 7L beam onto the last pin.
+0 // 74 | PDF 60-60 | Fit a long bent beam, with holes 2 and 3 of its long arm, the bend at the top. Press the end of the 7L beam onto the last pin. Hold the loose 7L beam until step 76 locks it.
 0 !BRICKSTUDIO ID 204
 1 0 -120 152.9209 -222.658833 0 -1 0 0.152951 0 0.988234 -0.988234 0 0.152951 32524.dat
 0 !BRICKSTUDIO ID 205
 1 0 -120 194.269965 -191.619064 0 -1 0 0.097944 0 -0.995192 0.995192 0 0.097944 32271.dat
 0 STEP
-0 // 75 | PDF 61-61 | Turn the leg around. Push black pins into hole 4 of the bent beam and into hole 5 of the 7L beam, counted from the foot. Push the grey pin into its hole 6.
+0 // 75 | PDF 61-61 | Turn the leg around. Push black pins into hole 4 of the bent beam and into hole 5 of the 7L beam, counted from the foot. Push the grey pin into hole 6 of the bent beam from the foot.
 0 !BRICKSTUDIO ID 206
 1 71 -130 94.75077 -181.824685 -1 0 0 0 1 0 0 0 -1 3673.dat
 0 !BRICKSTUDIO ID 207
@@ -570,15 +568,13 @@
 0 !BRICKSTUDIO ID 208
 1 0 -130 133.156224 -225.717851 -1 0 0 0 1 0 0 0 -1 2780.dat
 0 STEP
-0 // 76 | PDF 62-62 | Fit the 3L beam on the lower pins. Insert the axle with its half bush from inside the top hole. Slide the long arm onto the axle.
+0 // 76 | PDF 62-62 | Fit the 3L beam on the lower pins. From inside, push the plain end of the studded 3L axle through the top of the 7L beam. Slide the long arm on, leaving the joint free to turn.
 0 !BRICKSTUDIO ID 209
 1 0 -140 133.857336 -205.730144 0 -1 0 -0.999385 0 -0.035056 0.035056 0 -0.999385 32523.dat
 0 !BRICKSTUDIO ID 210
 1 0 -140 93.626873 -231.835887 0 -1 0 0.372597 0 -0.927993 0.927993 0 0.372597 32271.dat
-0 !BRICKSTUDIO ID 211
-1 71 -125 93.626873 -231.835887 -1 0 0 0 1 0 0 0 -1 4519.dat
-0 !BRICKSTUDIO ID 212
-1 14 -105 93.626873 -231.835887 0 0 1 1 0 0 0 1 0 32123a.dat
+0 !BRICKSTUDIO ID 431
+1 28 -138 93.626873 -231.835887 1 0 0 0 0.927993 0.372597 0 -0.372597 0.927993 6587.dat
 0 STEP
 0 // 77 | PDF 63-63 | Insert the ball axle from outside into the long arm. Put a black pin at the bend. Press the 2L beam onto the pin.
 0 !BRICKSTUDIO ID 213
@@ -732,7 +728,7 @@
 0 !BRICKSTUDIO ID 262
 1 15 60 -60 -220 0 -1 0 -0.541327 0 0.840812 -0.840812 0 -0.541327 64681.dat
 0 STEP
-0 // 103 | PDF 82-82 | Centre the 3L axle at the bend. Push the blue pins in from the left, long end first. Use the hole above the axle and holes 1, 4 and 6 from the top of the middle beam.
+0 // 103 | PDF 82-82 | Centre the 3L axle in the cross hole at the end of the bent beam, one stud on each side. Push the blue pins in from the left, long end first. Use the hole above the axle and holes 1, 4 and 6 from the top of the middle beam.
 0 !BRICKSTUDIO ID 263
 1 71 0 -72 -296 1 0 0 0 1 0 0 0 1 4519.dat
 0 !BRICKSTUDIO ID 264
@@ -984,7 +980,7 @@
 0 !BRICKSTUDIO ID 358
 1 1 0 -20 300 1 0 0 0 1 0 0 0 1 6558.dat
 0 STEP
-0 // 133 | PDF 109-109 | Hold the red blocks on either side of the 5L beam. Insert the 5L axle through the upper ends and hole 3. Push the 6L axle through the lower ends.
+0 // 133 | PDF 109-109 | Hold the red blocks against both sides of the 5L beam. Centre the upper 5L axle in hole 3, one stud out on each side. Centre the lower 6L axle with 1½ studs out on each side.
 0 !BRICKSTUDIO ID 359
 1 0 0 -14.832397 339.664794 0 1 0 0.99162 0 -0.12919 -0.12919 0 -0.99162 32316.dat
 0 !BRICKSTUDIO ID 360
@@ -1038,7 +1034,7 @@
 0 !BRICKSTUDIO ID 378
 1 0 50 -20 240 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // 140 | PDF 113-113 | Put a red angle connector on each side of the middle snout beam, above the red teeth. Push a 3L axle through both connectors and hole 2 of the beam. The free ends of the connectors point up and back.
+0 // 140 | PDF 113-113 | Centre the 3L axle in hole 2 from the rear end of the middle 5L beam. Leave one stud on each side. Slide the red elbows onto the ends with their open sockets pointing up and back.
 0 !BRICKSTUDIO ID 379
 1 4 -40 -17.416198 319.832397 0 0 -1 -0.99162 0.12919 0 0.12919 0.99162 0 32192.dat
 0 !BRICKSTUDIO ID 380
@@ -1052,7 +1048,7 @@
 0 !BRICKSTUDIO ID 383
 1 0 55 10.167603 302.583802 0 0 1 0.87081 0.49162 0 -0.49162 0.87081 0 6575a.dat
 0 STEP
-0 // 142 | PDF 115-115 | Push the blade axle through the split block and bush. Pin the block to hole 4 at the bend. Insert the blue axle pin cross end first.
+0 // 142 | PDF 115-115 | Slide the red bush into the gap in the split block. Push the blade axle through both sides and the bush. Pin the block at hole 4 of the bend and insert the blue pin cross end first.
 0 !BRICKSTUDIO ID 384
 1 4 60 -70.117527 215.446579 0 -1 0 -0.587785 0 -0.809017 0.809017 0 -0.587785 41678.dat
 0 !BRICKSTUDIO ID 385
@@ -1106,7 +1102,7 @@
 0 !BRICKSTUDIO ID 404
 1 0 -55 10.167603 302.583802 0 0 -1 -0.87081 0.49162 0 0.49162 0.87081 0 6575a.dat
 0 STEP
-0 // 148 | PDF 118-118 | Push the blade axle through the split block and bush. Pin the block to hole 4 at the bend. Insert the blue axle pin cross end first.
+0 // 148 | PDF 118-118 | Slide the red bush into the gap in the split block. Push the blade axle through both sides and the bush. Pin the block at hole 4 of the bend and insert the blue pin cross end first.
 0 !BRICKSTUDIO ID 405
 1 4 -60 -70.117527 215.446579 0 -1 0 -0.587785 0 -0.809017 0.809017 0 -0.587785 41678.dat
 0 !BRICKSTUDIO ID 406
@@ -1184,8 +1180,8 @@
 0 STEP
 0 // 161 | PDF 87-87 | Pull the two black 5L beams off sideways. Leave the black pins in the EV3.
 0 STEP
-0 // 162 | PDF 68-68 | Turn the model around. Press the latches and unplug all five cables from the EV3. Move the loose ends aside.
+0 // 162 | PDF 68-68 | Press the latches and pull all five plugs straight out of the EV3. At ports 1 and 4, pull about 11 mm, then lift. Hold the loose ends clear of the EV3.
 0 STEP
-0 // 163 | PDF 67-67 | Turn the model around. Lift the EV3 straight off the four pins. Keep the cables clear.
+0 // 163 | PDF 67-67 | Keep the unplugged leads clear. Lift the EV3 just above the four pins, about three holes. Slide it to the robot’s right under the crest.
 0 STEP
 0 // 164 | PDF 67-67 | Open the lid and replace all 6 AA batteries. Put everything back in reverse order. Check the cables against steps 83 to 86 and 156.
