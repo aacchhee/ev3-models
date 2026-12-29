@@ -129,6 +129,21 @@ def joints(library, rows, loose=pull.joints):
 pull.joints = joints
 
 
+def pulled(library, rows, moves, shifted=pull.pull):
+    """Aim arrows only at holes and pins that a moving part really joins, not at others on the same line."""
+    way = np.zeros((len(rows), 3))
+    for ids, vector in moves:
+        way[ids] = vector
+    pull.joints = lambda *of: (j for j in joints(*of) if np.any(way[j[0]] != way[j[1]]))
+    try:
+        return shifted(library, rows, moves)
+    finally:
+        pull.joints = joints
+
+
+pull.pull = pulled
+
+
 def cable_parts(step):
     result = []
     for key in step.get('routes',[]):
@@ -155,6 +170,20 @@ def plate(index, temp):
     print(index,step['id'],draw.REPORT.get(index),flush=True)
     if 'detail' in step:
         image = section(image, step['detail'], step['eye'])
+    if step['id'] == 'brick-seat':
+        # The whole robot is wide, so the second view stands below it.
+        detail = image.crop((818, 274, 1382, 846))
+        for edge in ((545, 6, 557, 565), (6, 552, 557, 565), (80, 6, 557, 14), (6, 80, 14, 565)):
+            detail.paste('white', edge)  # Remove the outline along the cut.
+        wide = draw.auto(temp/'plate.png', index, old, groups, step['eye'], whole=True, view=False, boxparts=[], W=1400, H=1120)
+        number = wide.crop((0, 0, 170, 120))
+        wide.paste('white', (0, 0, 170, 120))
+        drawn = np.asarray(wide).min(axis=2) < 250
+        top, low = np.flatnonzero(drawn.any(axis=1))[0] - 20, np.flatnonzero(drawn[:, 800:].any(axis=1))[-1] + 20
+        image = Image.new('RGB', (1400, low - top + detail.height), 'white')
+        image.paste(wide, (0, -top))
+        image.paste(number, (0, 0))
+        image.paste(detail, (820, low - top))
     return image
 
 def prop(name, rings, colour):

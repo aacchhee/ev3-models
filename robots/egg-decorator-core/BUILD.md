@@ -18,7 +18,7 @@ Practise on a plastic or hard-boiled egg.
 
 Übe mit einem Plastik- oder hart gekochten Ei.
 
-### 1 / 86
+### 1 / 87
 
 ![1](guide/1.webp)
 
@@ -38,7 +38,7 @@ Practise on a plastic or hard-boiled egg.
 
 1. Schiebe den langen blauen Stift von vorn ein, das lange Ende zuerst.
 
-### 2 / 86
+### 2 / 87
 
 ![2](guide/2.webp)
 
@@ -58,7 +58,7 @@ Practise on a plastic or hard-boiled egg.
 
 1. Drücke den weißen gebogenen Balken von hinten auf den Stift.
 
-### 3 / 86
+### 3 / 87
 
 ![3](guide/3.webp)
 
@@ -78,7 +78,7 @@ Practise on a plastic or hard-boiled egg.
 
 1. Schiebe zwei lange Stifte durch den weißen Winkel, das lange Ende zuerst.
 
-### 4 / 86
+### 4 / 87
 
 ![4](guide/4.webp)
 
@@ -98,7 +98,7 @@ Practise on a plastic or hard-boiled egg.
 
 1. Schiebe zwei schwarze Stifte von vorn ein.
 
-### 5 / 86
+### 5 / 87
 
 ![5](guide/5.webp)
 
@@ -122,7 +122,7 @@ Practise on a plastic or hard-boiled egg.
 1. Drücke den Winkel an den gebogenen Balken.
 2. Beide können sich noch drehen. Schritt 8 hält sie.
 
-### 6 / 86
+### 6 / 87
 
 ![6](guide/6.webp)
 
@@ -142,7 +142,7 @@ Practise on a plastic or hard-boiled egg.
 
 1. Schiebe die Achse von vorn durch den weißen Balken, bis sie hinten bündig ist.
 
-### 7 / 86
+### 7 / 87
 
 ![7](guide/7.webp)
 
@@ -162,7 +162,7 @@ Practise on a plastic or hard-boiled egg.
 
 1. Schiebe die graue Buchse bis an den weißen Balken.
 
-### 8 / 86
+### 8 / 87
 
 ![8](guide/8.webp)
 
@@ -186,7 +186,7 @@ Practise on a plastic or hard-boiled egg.
 1. Drücke den zweiten gebogenen Balken auf die Achse und alle drei blauen Stifte.
 2. Der Motor kann sich noch drehen. Schritt 17 hält ihn.
 
-### 9 / 86
+### 9 / 87
 
 ![9](guide/9.webp)
 
@@ -206,7 +206,7 @@ Practise on a plastic or hard-boiled egg.
 
 1. Schiebe das große schwarze Zahnrad bis an den weißen Balken.
 
-### 10 / 86
+### 10 / 87
 
 ![10](guide/10.webp)
 
@@ -226,7 +226,7 @@ Practise on a plastic or hard-boiled egg.
 
 1. Schiebe zwei schwarze Stifte in die Löcher links und rechts der Achse.
 
-### 11 / 86
+### 11 / 87
 
 ![11](guide/11.webp)
 
@@ -246,7 +246,7 @@ Practise on a plastic or hard-boiled egg.
 
 1. Drücke auf jeden Stift einen schwarzen Block mit dem runden Loch.
 
-### 12 / 86
+### 12 / 87
 
 ![12](guide/12.webp)
 
@@ -266,7 +266,7 @@ Practise on a plastic or hard-boiled egg.
 
 1. Schiebe den grauen Block auf die mittlere Achse, zwischen die schwarzen Blöcke.
 
-### 13 / 86
+### 13 / 87
 
 ![13](guide/13.webp)
 
@@ -286,7 +286,7 @@ Practise on a plastic or hard-boiled egg.
 
 1. Schiebe die Achse von der Seite durch alle drei Blöcke. Auf jeder Seite steht sie ein Loch weit über.
 
-### 14 / 86
+### 14 / 87
 
 ![14](guide/14.webp)
 
@@ -306,7 +306,7 @@ Practise on a plastic or hard-boiled egg.
 
 1. Schiebe zwei blaue Stifte mit dem Kreuzende von außen ein.
 
-### 15 / 86
+### 15 / 87
 
 ![15](guide/15.webp)
 
@@ -330,7 +330,7 @@ Practise on a plastic or hard-boiled egg.
 1. Drehe die rote Nabe, bis ihr Kreuz zur Achse passt.
 2. Schiebe die Achse von vorn ein, bis sie hinten mit der Nabe bündig ist.
 
-### 16 / 86
+### 16 / 87
 
 ![16](guide/16.webp)
 
@@ -354,7 +354,7 @@ Practise on a plastic or hard-boiled egg.
 1. Schiebe das kleine schwarze Zahnrad ein, bis es ins große greift.
 2. Schiebe die graue Buchse bis an das Zahnrad.
 
-### 17 / 86
+### 17 / 87
 
 ![17](guide/17.webp)
 
@@ -378,7 +378,7 @@ Practise on a plastic or hard-boiled egg.
 1. Schiebe den grauen Balken auf beide Achsen.
 2. Sichere ihn mit einer Buchse auf der oberen Achse.
 
-### 18 / 86
+### 18 / 87
 
 ![18](guide/18.webp)
 
@@ -398,7 +398,7 @@ Practise on a plastic or hard-boiled egg.
 
 1. Nimm den mittleren Motor. Schiebe von jeder Seite zwei schwarze Stifte ein.
 
-### 19 / 86
+### 19 / 87
 
 ![19](guide/19.webp)
 
@@ -418,7 +418,7 @@ Practise on a plastic or hard-boiled egg.
 
 1. Drücke einen grauen Balken auf die beiden linken Stifte, das längere Ende nach unten.
 
-### 20 / 86
+### 20 / 87
 
 ![20](guide/20.webp)
 
@@ -442,7 +442,7 @@ Practise on a plastic or hard-boiled egg.
 1. Schiebe zwei schwarze Stifte vorn in den Motor.
 2. Drücke den gelben Balken darauf.
 
-### 21 / 86
+### 21 / 87
 
 ![21](guide/21.webp)
 
@@ -466,7 +466,7 @@ Practise on a plastic or hard-boiled egg.
 1. Schiebe die Achse durch den gelben Balken in den Motor.
 2. Drücke das beige Zahnrad auf, Zähne zu dir, bündig mit dem Achsende.
 
-### 22 / 86
+### 22 / 87
 
 ![22](guide/22.webp)
 
@@ -486,7 +486,7 @@ Practise on a plastic or hard-boiled egg.
 
 1. Schiebe die Achse in das zweite Loch eines weißen Winkels, außen bündig.
 
-### 23 / 86
+### 23 / 87
 
 ![23](guide/23.webp)
 
@@ -510,7 +510,7 @@ Practise on a plastic or hard-boiled egg.
 1. Schiebe eine Buchse auf, dann ein beiges Zahnrad mit den Zähnen nach außen.
 2. Beide können noch gleiten. Schritt 24 legt die Lage des Zahnrads fest.
 
-### 24 / 86
+### 24 / 87
 
 ![24](guide/24.webp)
 
@@ -538,7 +538,7 @@ Practise on a plastic or hard-boiled egg.
 2. Drücke den weißen Winkel darauf.
 3. Die beiden beigen Zahnräder müssen ineinandergreifen.
 
-### 25 / 86
+### 25 / 87
 
 ![25](guide/25.webp)
 
@@ -562,7 +562,7 @@ Practise on a plastic or hard-boiled egg.
 1. Schiebe zwei schwarze Stifte in den weißen Winkel, links und rechts der Achse.
 2. Drücke das schwarze T darauf, der Steg zeigt nach oben.
 
-### 26 / 86
+### 26 / 87
 
 ![26](guide/26.webp)
 
@@ -586,7 +586,7 @@ Practise on a plastic or hard-boiled egg.
 1. Schiebe den Heber von links auf den blauen Stift und die Achse.
 2. Er ist noch lose. Schritt 27 hält ihn.
 
-### 27 / 86
+### 27 / 87
 
 ![27](guide/27.webp)
 
@@ -610,31 +610,31 @@ Practise on a plastic or hard-boiled egg.
 1. Drücke einen grauen Balken auf die zwei schwarzen Stifte, den blauen Stift und die Achse.
 2. Schiebe von außen zwei schwarze Stifte hinein.
 
-### 28 / 86
+### 28 / 87
 
 ![28](guide/28.webp)
 
 **EN**
 
-1. Slide the small black gear onto the free end of the axle.
+1. Slide the small black gear onto the free end of the axle, level with the grey beam.
 2. Press the second white angle onto the axle and both pins.
 
 **NB**
 
-1. Skyv det lille svarte tannhjulet på den frie enden av akslingen.
+1. Skyv det lille svarte tannhjulet på den frie enden av akslingen, jevnt med den grå bjelken.
 2. Trykk den andre hvite vinkelen på akslingen og begge pinnene.
 
 **RU**
 
-1. Наденьте малую чёрную шестерню на свободный конец оси.
+1. Наденьте малую чёрную шестерню на свободный конец оси вровень с серой балкой.
 2. Наденьте второй белый уголок на ось и оба штифта.
 
 **DE**
 
-1. Schiebe das kleine schwarze Zahnrad auf das freie Achsende.
+1. Schiebe das kleine schwarze Zahnrad auf das freie Achsende, bündig mit dem grauen Balken.
 2. Drücke den zweiten weißen Winkel auf die Achse und beide Stifte.
 
-### 29 / 86
+### 29 / 87
 
 ![29](guide/29.webp)
 
@@ -654,7 +654,7 @@ Practise on a plastic or hard-boiled egg.
 
 1. Nimm den anderen großen Motor. Schiebe zwei schwarze Stifte von der Seite ein.
 
-### 30 / 86
+### 30 / 87
 
 ![30](guide/30.webp)
 
@@ -674,27 +674,31 @@ Practise on a plastic or hard-boiled egg.
 
 1. Schiebe die Achse in das Kreuzloch. Auf jeder Seite steht sie ein Loch weit über.
 
-### 31 / 86
+### 31 / 87
 
 ![31](guide/31.webp)
 
 **EN**
 
 1. Press two red angles onto the pins and the axle.
+2. One of them can still turn. Step 33 holds it.
 
 **NB**
 
 1. Trykk to røde vinkler på pinnene og akslingen.
+2. Den ene kan fortsatt dreie. Trinn 33 holder den.
 
 **RU**
 
 1. Наденьте два красных уголка на штифты и ось.
+2. Один из них пока может поворачиваться. Его закрепит шаг 33.
 
 **DE**
 
 1. Drücke zwei rote Winkel auf die Stifte und die Achse.
+2. Einer kann sich noch drehen. Schritt 33 hält ihn.
 
-### 32 / 86
+### 32 / 87
 
 ![32](guide/32.webp)
 
@@ -714,7 +718,7 @@ Practise on a plastic or hard-boiled egg.
 
 1. Schiebe zwei blaue Stifte mit dem Kreuzende in die untersten Löcher.
 
-### 33 / 86
+### 33 / 87
 
 ![33](guide/33.webp)
 
@@ -734,7 +738,7 @@ Practise on a plastic or hard-boiled egg.
 
 1. Drücke die kurze Seite des Rahmens auf beide blauen Stifte.
 
-### 34 / 86
+### 34 / 87
 
 ![34](guide/34.webp)
 
@@ -754,7 +758,7 @@ Practise on a plastic or hard-boiled egg.
 
 1. Schiebe vier schwarze Stifte von oben in die Ecken.
 
-### 35 / 86
+### 35 / 87
 
 ![35](guide/35.webp)
 
@@ -774,27 +778,31 @@ Practise on a plastic or hard-boiled egg.
 
 1. Drücke zwei lange weiße Balken auf die Stifte.
 
-### 36 / 86
+### 36 / 87
 
 ![36](guide/36.webp)
 
 **EN**
 
 1. Press the motor and base onto the two black pins from the front.
+2. The base can still tilt. Step 52 holds it.
 
 **NB**
 
 1. Trykk motoren med bunnrammen på de to svarte pinnene forfra.
+2. Bunnrammen kan fortsatt vippe. Trinn 52 holder den.
 
 **RU**
 
 1. Наденьте мотор с основанием спереди на два чёрных штифта.
+2. Основание пока может наклоняться. Его закрепит шаг 52.
 
 **DE**
 
 1. Drücke den Motor mit dem Unterbau von vorn auf die beiden schwarzen Stifte.
+2. Der Unterbau kann noch kippen. Schritt 52 hält ihn.
 
-### 37 / 86
+### 37 / 87
 
 ![37](guide/37.webp)
 
@@ -814,7 +822,7 @@ Practise on a plastic or hard-boiled egg.
 
 1. Stecke zwei graue Eckblöcke in den Rahmen. Die freien Zapfen zeigen nach unten.
 
-### 38 / 86
+### 38 / 87
 
 ![38](guide/38.webp)
 
@@ -834,7 +842,7 @@ Practise on a plastic or hard-boiled egg.
 
 1. Schiebe zwei blaue Stifte mit dem runden Ende in die schmale Seite des Rahmens.
 
-### 39 / 86
+### 39 / 87
 
 ![39](guide/39.webp)
 
@@ -854,7 +862,7 @@ Practise on a plastic or hard-boiled egg.
 
 1. Drücke auf jeden Stift einen grauen Block mit dem Kreuzloch.
 
-### 40 / 86
+### 40 / 87
 
 ![40](guide/40.webp)
 
@@ -882,7 +890,7 @@ Practise on a plastic or hard-boiled egg.
 2. Fädle dabei eine Halbbuchse, die Schnecke und noch eine Halbbuchse auf.
 3. Stoppe, wenn die Achse mit dem unteren Block bündig ist.
 
-### 41 / 86
+### 41 / 87
 
 ![41](guide/41.webp)
 
@@ -906,7 +914,7 @@ Practise on a plastic or hard-boiled egg.
 1. Schiebe eine graue Buchse bis auf den Block.
 2. Drücke den schwarzen Drehknopf darüber auf.
 
-### 42 / 86
+### 42 / 87
 
 ![42](guide/42.webp)
 
@@ -926,7 +934,7 @@ Practise on a plastic or hard-boiled egg.
 
 1. Schiebe drei Stifte von oben in den Rahmen. Das Kreuzende des blauen Stifts zeigt nach oben.
 
-### 43 / 86
+### 43 / 87
 
 ![43](guide/43.webp)
 
@@ -946,7 +954,7 @@ Practise on a plastic or hard-boiled egg.
 
 1. Drücke die vier Zapfen des Turms von oben in die langen Balken.
 
-### 44 / 86
+### 44 / 87
 
 ![44](guide/44.webp)
 
@@ -966,7 +974,7 @@ Practise on a plastic or hard-boiled egg.
 
 1. Schiebe zwei lange Stifte ins Ende des Armmotors, das kurze Ende zuerst.
 
-### 45 / 86
+### 45 / 87
 
 ![45](guide/45.webp)
 
@@ -990,7 +998,7 @@ Practise on a plastic or hard-boiled egg.
 1. Schiebe den gelben Balken auf beide Stifte, dann den langen grauen Balken.
 2. Schiebe einen schwarzen Stift in das freie Ende.
 
-### 46 / 86
+### 46 / 87
 
 ![46](guide/46.webp)
 
@@ -1010,7 +1018,7 @@ Practise on a plastic or hard-boiled egg.
 
 1. Schiebe einen schwarzen Stift von hinten in den weißen Winkel.
 
-### 47 / 86
+### 47 / 87
 
 ![47](guide/47.webp)
 
@@ -1030,7 +1038,7 @@ Practise on a plastic or hard-boiled egg.
 
 1. Drücke das runde Loch des schwarzen Blocks auf den Stift.
 
-### 48 / 86
+### 48 / 87
 
 ![48](guide/48.webp)
 
@@ -1054,7 +1062,7 @@ Practise on a plastic or hard-boiled egg.
 1. Setze den zweiten Rahmen um den schwarzen Block.
 2. Schiebe die Achse durch Rahmen, Winkel und Block, bis ihr Ende mit dem Block bündig ist.
 
-### 49 / 86
+### 49 / 87
 
 ![49](guide/49.webp)
 
@@ -1078,7 +1086,7 @@ Practise on a plastic or hard-boiled egg.
 1. Schiebe zwei schwarze Stifte von vorn in den weißen Winkel.
 2. Drücke den roten Balken darauf.
 
-### 50 / 86
+### 50 / 87
 
 ![50](guide/50.webp)
 
@@ -1098,7 +1106,7 @@ Practise on a plastic or hard-boiled egg.
 
 1. Schiebe drei Stifte von oben in diesen Rahmen. Das Kreuzende des blauen Stifts zeigt nach oben.
 
-### 51 / 86
+### 51 / 87
 
 ![51](guide/51.webp)
 
@@ -1122,7 +1130,7 @@ Practise on a plastic or hard-boiled egg.
 1. Drücke den Rahmen auf den schwarzen Stift des grauen Balkens.
 2. Er kann noch kippen. Schritt 52 hält ihn.
 
-### 52 / 86
+### 52 / 87
 
 ![52](guide/52.webp)
 
@@ -1142,7 +1150,7 @@ Practise on a plastic or hard-boiled egg.
 
 1. Drücke zwei rote Winkel von oben auf die Stifte beider Rahmen. Die kurzen Seiten zeigen zueinander.
 
-### 53 / 86
+### 53 / 87
 
 ![53](guide/53.webp)
 
@@ -1170,7 +1178,7 @@ Practise on a plastic or hard-boiled egg.
 2. Drehe ein wenig am Drehknopf, bis die Zähne in die Schnecke gleiten.
 3. Der weiße Winkel kippt jetzt, wenn du am Drehknopf drehst.
 
-### 54 / 86
+### 54 / 87
 
 ![54](guide/54.webp)
 
@@ -1190,7 +1198,7 @@ Practise on a plastic or hard-boiled egg.
 
 1. Schiebe vier beige Stifte mit dem runden Ende gleichmäßig verteilt in den Rand.
 
-### 55 / 86
+### 55 / 87
 
 ![55](guide/55.webp)
 
@@ -1214,7 +1222,7 @@ Practise on a plastic or hard-boiled egg.
 1. Schiebe einen blauen Stift mit dem Kreuzende von hinten in die Mitte.
 2. Drücke das graue Rohr auf den Stift.
 
-### 56 / 86
+### 56 / 87
 
 ![56](guide/56.webp)
 
@@ -1238,7 +1246,7 @@ Practise on a plastic or hard-boiled egg.
 1. Schiebe einen beigen Stift mit dem runden Ende in das graue Rohr. Er muss sich leicht drehen.
 2. Drücke die rote Hülse auf das Kreuzende.
 
-### 57 / 86
+### 57 / 87
 
 ![57](guide/57.webp)
 
@@ -1258,7 +1266,7 @@ Practise on a plastic or hard-boiled egg.
 
 1. Schiebe die Achse in die rote Hülse, bis sie in der Mitte anstößt.
 
-### 58 / 86
+### 58 / 87
 
 ![58](guide/58.webp)
 
@@ -1282,7 +1290,7 @@ Practise on a plastic or hard-boiled egg.
 1. Schiebe die Achse von der Eiseite durch beide Rahmen bis an den roten Balken.
 2. Sie muss leicht gleiten und sich drehen.
 
-### 59 / 86
+### 59 / 87
 
 ![59](guide/59.webp)
 
@@ -1306,7 +1314,7 @@ Practise on a plastic or hard-boiled egg.
 1. Schiebe die Achse von außen durch die rote Nabe.
 2. Auf der Eiseite steht sie ein Loch weit über.
 
-### 60 / 86
+### 60 / 87
 
 ![60](guide/60.webp)
 
@@ -1326,7 +1334,7 @@ Practise on a plastic or hard-boiled egg.
 
 1. Schiebe acht blaue Stifte mit dem runden Ende ein, zwei an jeder Seite des Zahnrads.
 
-### 61 / 86
+### 61 / 87
 
 ![61](guide/61.webp)
 
@@ -1346,7 +1354,7 @@ Practise on a plastic or hard-boiled egg.
 
 1. Schiebe auf jeden Stift eine gelbe Halbbuchse bis ans Zahnrad.
 
-### 62 / 86
+### 62 / 87
 
 ![62](guide/62.webp)
 
@@ -1366,7 +1374,7 @@ Practise on a plastic or hard-boiled egg.
 
 1. Drücke auf jedes Stiftpaar einen schwarzen Gummiblock.
 
-### 63 / 86
+### 63 / 87
 
 ![63](guide/63.webp)
 
@@ -1386,7 +1394,7 @@ Practise on a plastic or hard-boiled egg.
 
 1. Schiebe diese Schale auf die Achse bis an den Motor.
 
-### 64 / 86
+### 64 / 87
 
 ![64](guide/64.webp)
 
@@ -1406,7 +1414,7 @@ Practise on a plastic or hard-boiled egg.
 
 1. Schiebe drei lange blaue Stifte in die lange Seite eines grauen Winkels, das kurze Ende zuerst.
 
-### 65 / 86
+### 65 / 87
 
 ![65](guide/65.webp)
 
@@ -1426,7 +1434,7 @@ Practise on a plastic or hard-boiled egg.
 
 1. Schiebe drei weitere lange Stifte in einen grauen Balken mit 5 Löchern, das kurze Ende zuerst.
 
-### 66 / 86
+### 66 / 87
 
 ![66](guide/66.webp)
 
@@ -1450,7 +1458,7 @@ Practise on a plastic or hard-boiled egg.
 1. Verbinde beide Teile mit zwei Balken mit 7 Löchern.
 2. Die beiden vorderen Stifte bleiben frei. Dort liegt später der Filzstift an.
 
-### 67 / 86
+### 67 / 87
 
 ![67](guide/67.webp)
 
@@ -1470,7 +1478,7 @@ Practise on a plastic or hard-boiled egg.
 
 1. Drücke den zweiten grauen Winkel und den zweiten Balken mit 5 Löchern auf.
 
-### 68 / 86
+### 68 / 87
 
 ![68](guide/68.webp)
 
@@ -1494,7 +1502,7 @@ Practise on a plastic or hard-boiled egg.
 1. Schiebe einen schwarzen Stift in den linken Winkel, direkt über dem untersten Loch.
 2. Drücke das runde Loch eines schwarzen Blocks darauf. Das Kreuzloch liegt unten.
 
-### 69 / 86
+### 69 / 87
 
 ![69](guide/69.webp)
 
@@ -1518,31 +1526,31 @@ Practise on a plastic or hard-boiled egg.
 1. Schiebe die Achse von links durch die untersten Löcher.
 2. Links steht sie zwei Löcher weit über, rechts drei.
 
-### 70 / 86
+### 70 / 87
 
 ![70](guide/70.webp)
 
 **EN**
 
-1. Slide a black gear and a bush onto the right end.
-2. Slide a bush onto the left end.
+1. On the right, slide a black gear up to the grey angle, then a bush.
+2. On the left, slide a bush up to the black block.
 
 **NB**
 
-1. Skyv et svart tannhjul og en bøssing på høyre ende.
-2. Skyv en bøssing på venstre ende.
+1. Skyv et svart tannhjul inn til den grå vinkelen på høyre side, så en bøssing.
+2. Skyv en bøssing inn til den svarte klossen på venstre side.
 
 **RU**
 
-1. Наденьте справа чёрную шестерню и втулку.
-2. Слева наденьте втулку.
+1. Справа наденьте чёрную шестерню вплотную к серому уголку, затем втулку.
+2. Слева наденьте втулку вплотную к чёрному блоку.
 
 **DE**
 
-1. Schiebe rechts ein schwarzes Zahnrad und eine Buchse auf.
-2. Schiebe links eine Buchse auf.
+1. Schiebe rechts ein schwarzes Zahnrad bis an den grauen Winkel, dann eine Buchse.
+2. Schiebe links eine Buchse bis an den schwarzen Block.
 
-### 71 / 86
+### 71 / 87
 
 ![71](guide/71.webp)
 
@@ -1566,7 +1574,7 @@ Practise on a plastic or hard-boiled egg.
 1. Schiebe die Achse von rechts in das oberste Loch des schwarzen T.
 2. Drehe das untere Zahnrad ein wenig, bis die Zähne greifen.
 
-### 72 / 86
+### 72 / 87
 
 ![72](guide/72.webp)
 
@@ -1590,7 +1598,7 @@ Practise on a plastic or hard-boiled egg.
 1. Schiebe zwei schwarze Stifte in den rechten weißen Winkel.
 2. Drücke das zweite schwarze T auf die Stifte und die Achse.
 
-### 73 / 86
+### 73 / 87
 
 ![73](guide/73.webp)
 
@@ -1614,7 +1622,7 @@ Practise on a plastic or hard-boiled egg.
 1. Stelle das Modell zur Seite.
 2. Setze den Akku in den EV3-Stein, oder sechs AA-Batterien und den Deckel.
 
-### 74 / 86
+### 74 / 87
 
 ![74](guide/74.webp)
 
@@ -1634,7 +1642,7 @@ Practise on a plastic or hard-boiled egg.
 
 1. Schiebe zwei graue Doppelstifte und einen schwarzen Stift in die Seite des EV3-Steins.
 
-### 75 / 86
+### 75 / 87
 
 ![75](guide/75.webp)
 
@@ -1654,7 +1662,7 @@ Practise on a plastic or hard-boiled egg.
 
 1. Drücke den roten Winkel auf die beiden grauen Stifte und das schwarze T auf den schwarzen Stift.
 
-### 76 / 86
+### 76 / 87
 
 ![76](guide/76.webp)
 
@@ -1678,33 +1686,61 @@ Practise on a plastic or hard-boiled egg.
 1. Schiebe zwei schwarze Stifte in den roten Winkel.
 2. Drücke den grauen Verbinder in die beiden äußeren Löcher des T.
 
-### 77 / 86
+### 77 / 87
 
 ![77](guide/77.webp)
 
 **EN**
 
-1. Slide the EV3 under the medium motor from behind.
+1. Turn the EV3 over.
+2. Push four black pins into the corner holes on the USB side.
+3. Press a blue beam onto each pair. These two feet keep the robot level.
+
+**NB**
+
+1. Snu EV3-klossen opp ned.
+2. Skyv fire svarte pinner inn i hjørnehullene på siden med USB-porten.
+3. Trykk en blå bjelke på hvert par. Disse to føttene holder roboten i vater.
+
+**RU**
+
+1. Переверните блок EV3 вверх дном.
+2. Вставьте четыре чёрных штифта в угловые отверстия со стороны USB.
+3. Наденьте на каждую пару синюю балку. На этих двух ножках робот стоит ровно.
+
+**DE**
+
+1. Drehe den EV3-Stein um.
+2. Schiebe vier schwarze Stifte in die Ecklöcher auf der USB-Seite.
+3. Drücke auf jedes Paar einen blauen Balken. Auf diesen zwei Füßen steht der Roboter gerade.
+
+### 78 / 87
+
+![78](guide/78.webp)
+
+**EN**
+
+1. Turn the EV3 up again and slide it under the medium motor from behind.
 2. Press all four pins into the white beam and the arm motor.
 
 **NB**
 
-1. Skyv EV3-klossen inn under den mellomstore motoren bakfra.
+1. Snu EV3-klossen opp igjen og skyv den inn under den mellomstore motoren bakfra.
 2. Trykk alle fire pinnene inn i den hvite bjelken og armmotoren.
 
 **RU**
 
-1. Подведите блок EV3 сзади под средний мотор.
+1. Переверните блок EV3 обратно и подведите его сзади под средний мотор.
 2. Вставьте все четыре штифта в белую балку и мотор рычага.
 
 **DE**
 
-1. Schiebe den EV3-Stein von hinten unter den mittleren Motor.
+1. Drehe den EV3-Stein wieder um und schiebe ihn von hinten unter den mittleren Motor.
 2. Drücke alle vier Stifte in den weißen Balken und den Armmotor.
 
-### 78 / 86
+### 79 / 87
 
-![78](guide/78.webp)
+![79](guide/79.webp)
 
 **EN**
 
@@ -1730,9 +1766,9 @@ Practise on a plastic or hard-boiled egg.
 2. Führe es hinten um den EV3-Stein.
 3. Die Farben zeigen nur den Weg. Die echten Kabel sind schwarz.
 
-### 79 / 86
+### 80 / 87
 
-![79](guide/79.webp)
+![80](guide/80.webp)
 
 **EN**
 
@@ -1741,7 +1777,7 @@ Practise on a plastic or hard-boiled egg.
 
 **NB**
 
-1. Bruk en 25 cm kabel fra den mellomstore motoren til port B.
+1. Bruk en kabel på 25 cm fra den mellomstore motoren til port B.
 2. La sløyfen være fri. Den beveger seg med armen.
 
 **RU**
@@ -1754,9 +1790,9 @@ Practise on a plastic or hard-boiled egg.
 1. Verbinde den mittleren Motor über ein 25-cm-Kabel mit Anschluss B.
 2. Lass die Schlaufe frei. Sie bewegt sich mit dem Arm.
 
-### 80 / 86
+### 81 / 87
 
-![80](guide/80.webp)
+![81](guide/81.webp)
 
 **EN**
 
@@ -1765,7 +1801,7 @@ Practise on a plastic or hard-boiled egg.
 
 **NB**
 
-1. Bruk en 25 cm kabel fra armmotoren til port C.
+1. Bruk en kabel på 25 cm fra armmotoren til port C.
 2. La sløyfen stå ut til siden for roboten.
 
 **RU**
@@ -1778,9 +1814,9 @@ Practise on a plastic or hard-boiled egg.
 1. Verbinde den Armmotor über ein 25-cm-Kabel mit Anschluss C.
 2. Lass die Schlaufe seitlich vom Roboter abstehen.
 
-### 81 / 86
+### 82 / 87
 
-![81](guide/81.webp)
+![82](guide/82.webp)
 
 **EN**
 
@@ -1802,37 +1838,37 @@ Practise on a plastic or hard-boiled egg.
 1. Drehe am Drehknopf, bis sich der rote Balken von der Achse entfernt.
 2. Schiebe die graue Schale von Hand zum Turm zurück.
 
-### 82 / 86
+### 83 / 87
 
-![82](guide/82.webp)
+![83](guide/83.webp)
 
 **EN**
 
-1. Hold a plastic or hard-boiled egg between the cups, 50 to 58 mm long.
+1. Hold a plastic or hard-boiled egg between the cups, 50 to 57 mm long.
 2. Turn the knob back until the egg no longer wobbles, then stop.
 3. Never squeeze the shell.
 
 **NB**
 
-1. Hold et plastegg eller et hardkokt egg mellom skålene, 50 til 58 mm langt.
+1. Hold et plastegg eller et hardkokt egg mellom skålene, 50 til 57 mm langt.
 2. Drei knotten tilbake til egget ikke vakler lenger, og stopp der.
 3. Klem aldri på skallet.
 
 **RU**
 
-1. Держите между чашками пластиковое или сваренное вкрутую яйцо длиной 50–58 мм.
+1. Держите между чашками пластиковое или сваренное вкрутую яйцо длиной 50–57 мм.
 2. Вращайте ручку обратно, пока яйцо не перестанет качаться, и остановитесь.
 3. Никогда не сдавливайте скорлупу.
 
 **DE**
 
-1. Halte ein Plastik- oder hart gekochtes Ei zwischen die Schalen, 50 bis 58 mm lang.
+1. Halte ein Plastik- oder hart gekochtes Ei zwischen die Schalen, 50 bis 57 mm lang.
 2. Drehe den Knopf zurück, bis das Ei nicht mehr wackelt, dann stopp.
 3. Quetsche nie die Schale.
 
-### 83 / 86
+### 84 / 87
 
-![83](guide/83.webp)
+![84](guide/84.webp)
 
 **EN**
 
@@ -1858,9 +1894,9 @@ Practise on a plastic or hard-boiled egg.
 2. Lege ein Gummiband um den Filzstift und beide senkrechten Balken, direkt über den unteren Balken.
 3. Lege ein zweites direkt unter die oberen Balken.
 
-### 84 / 86
+### 85 / 87
 
-![84](guide/84.webp)
+![85](guide/85.webp)
 
 **EN**
 
@@ -1869,7 +1905,7 @@ Practise on a plastic or hard-boiled egg.
 
 **NB**
 
-1. Drei armen for hånd til pennen står rett over midten av egget.
+1. Drei armen for hånd til pennen står loddrett over midten av egget.
 2. Skyv pennen ned til spissen så vidt berører skallet.
 
 **RU**
@@ -1882,9 +1918,9 @@ Practise on a plastic or hard-boiled egg.
 1. Drehe den Arm von Hand, bis der Filzstift senkrecht über der Mitte des Eis steht.
 2. Schiebe den Filzstift nach unten, bis die Spitze die Schale gerade berührt.
 
-### 85 / 86
+### 86 / 87
 
-![85](guide/85.webp)
+![86](guide/86.webp)
 
 **EN**
 
@@ -1910,9 +1946,9 @@ Practise on a plastic or hard-boiled egg.
 2. Öffne die Datei in Brick Studio und starte sie.
 3. Der Bildschirm fragt nach Arm und Spitze. Stimmt beides, drücke die mittlere Taste. Der Filzstift hebt sich.
 
-### 86 / 86
+### 87 / 87
 
-![86](guide/86.webp)
+![87](guide/87.webp)
 
 **EN**
 

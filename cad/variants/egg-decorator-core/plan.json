@@ -871,19 +871,19 @@
    ],
    "text": [
     [
-     "Slide the small black gear onto the free end of the axle.",
+     "Slide the small black gear onto the free end of the axle, level with the grey beam.",
      "Press the second white angle onto the axle and both pins."
     ],
     [
-     "Skyv det lille svarte tannhjulet på den frie enden av akslingen.",
+     "Skyv det lille svarte tannhjulet på den frie enden av akslingen, jevnt med den grå bjelken.",
      "Trykk den andre hvite vinkelen på akslingen og begge pinnene."
     ],
     [
-     "Наденьте малую чёрную шестерню на свободный конец оси.",
+     "Наденьте малую чёрную шестерню на свободный конец оси вровень с серой балкой.",
      "Наденьте второй белый уголок на ось и оба штифта."
     ],
     [
-     "Schiebe das kleine schwarze Zahnrad auf das freie Achsende.",
+     "Schiebe das kleine schwarze Zahnrad auf das freie Achsende, bündig mit dem grauen Balken.",
      "Drücke den zweiten weißen Winkel auf die Achse und beide Stifte."
     ]
    ]
@@ -964,16 +964,20 @@
    ],
    "text": [
     [
-     "Press two red angles onto the pins and the axle."
+     "Press two red angles onto the pins and the axle.",
+     "One of them can still turn. Step 33 holds it."
     ],
     [
-     "Trykk to røde vinkler på pinnene og akslingen."
+     "Trykk to røde vinkler på pinnene og akslingen.",
+     "Den ene kan fortsatt dreie. Trinn 33 holder den."
     ],
     [
-     "Наденьте два красных уголка на штифты и ось."
+     "Наденьте два красных уголка на штифты и ось.",
+     "Один из них пока может поворачиваться. Его закрепит шаг 33."
     ],
     [
-     "Drücke zwei rote Winkel auf die Stifte und die Achse."
+     "Drücke zwei rote Winkel auf die Stifte und die Achse.",
+     "Einer kann sich noch drehen. Schritt 33 hält ihn."
     ]
    ]
   },
@@ -1096,16 +1100,20 @@
    ],
    "text": [
     [
-     "Press the motor and base onto the two black pins from the front."
+     "Press the motor and base onto the two black pins from the front.",
+     "The base can still tilt. Step 52 holds it."
     ],
     [
-     "Trykk motoren med bunnrammen på de to svarte pinnene forfra."
+     "Trykk motoren med bunnrammen på de to svarte pinnene forfra.",
+     "Bunnrammen kan fortsatt vippe. Trinn 52 holder den."
     ],
     [
-     "Наденьте мотор с основанием спереди на два чёрных штифта."
+     "Наденьте мотор с основанием спереди на два чёрных штифта.",
+     "Основание пока может наклоняться. Его закрепит шаг 52."
     ],
     [
-     "Drücke den Motor mit dem Unterbau von vorn auf die beiden schwarzen Stifte."
+     "Drücke den Motor mit dem Unterbau von vorn auf die beiden schwarzen Stifte.",
+     "Der Unterbau kann noch kippen. Schritt 52 hält ihn."
     ]
    ]
   },
@@ -2136,20 +2144,20 @@
    ],
    "text": [
     [
-     "Slide a black gear and a bush onto the right end.",
-     "Slide a bush onto the left end."
+     "On the right, slide a black gear up to the grey angle, then a bush.",
+     "On the left, slide a bush up to the black block."
     ],
     [
-     "Skyv et svart tannhjul og en bøssing på høyre ende.",
-     "Skyv en bøssing på venstre ende."
+     "Skyv et svart tannhjul inn til den grå vinkelen på høyre side, så en bøssing.",
+     "Skyv en bøssing inn til den svarte klossen på venstre side."
     ],
     [
-     "Наденьте справа чёрную шестерню и втулку.",
-     "Слева наденьте втулку."
+     "Справа наденьте чёрную шестерню вплотную к серому уголку, затем втулку.",
+     "Слева наденьте втулку вплотную к чёрному блоку."
     ],
     [
-     "Schiebe rechts ein schwarzes Zahnrad und eine Buchse auf.",
-     "Schiebe links eine Buchse auf."
+     "Schiebe rechts ein schwarzes Zahnrad bis an den grauen Winkel, dann eine Buchse.",
+     "Schiebe links eine Buchse bis an den schwarzen Block."
     ]
    ]
   },
@@ -2330,32 +2338,70 @@
    ]
   },
   {
+   "id": "brick-feet",
+   "refs": [181, 182, 183, 184, 185, 186],
+   "only": [1, 2, 6, 7, 4, 8, 5, 9, 180],
+   "eye": [0.48, 0.75, 0.8],
+   "pull": [
+    [
+     [183, 184, 185, 186],
+     [0, 60, 0]
+    ],
+    [
+     [181, 182],
+     [0, 110, 0]
+    ]
+   ],
+   "text": [
+    [
+     "Turn the EV3 over.",
+     "Push four black pins into the corner holes on the USB side.",
+     "Press a blue beam onto each pair. These two feet keep the robot level."
+    ],
+    [
+     "Snu EV3-klossen opp ned.",
+     "Skyv fire svarte pinner inn i hjørnehullene på siden med USB-porten.",
+     "Trykk en blå bjelke på hvert par. Disse to føttene holder roboten i vater."
+    ],
+    [
+     "Переверните блок EV3 вверх дном.",
+     "Вставьте четыре чёрных штифта в угловые отверстия со стороны USB.",
+     "Наденьте на каждую пару синюю балку. На этих двух ножках робот стоит ровно."
+    ],
+    [
+     "Drehe den EV3-Stein um.",
+     "Schiebe vier schwarze Stifte in die Ecklöcher auf der USB-Seite.",
+     "Drücke auf jedes Paar einen blauen Balken. Auf diesen zwei Füßen steht der Roboter gerade."
+    ]
+   ]
+  },
+  {
    "id": "brick-seat",
    "refs": [],
-   "join": [1, 2, 6, 7, 4, 8, 5, 9, 180],
+   "join": [1, 2, 6, 7, 4, 8, 5, 9, 180, 181, 182, 183, 184, 185, 186],
    "whole": true,
    "eye": [-0.74, -0.5, 0.46],
    "pull": [
     [
-     [1, 2, 6, 7, 4, 8, 5, 9, 180],
+     [1, 2, 6, 7, 4, 8, 5, 9, 180, 181, 182, 183, 184, 185, 186],
      [0, 0, 107]
     ]
    ],
    "text": [
     [
-     "Slide the EV3 under the medium motor from behind.",
+     "Turn the EV3 up again and slide it under the medium motor from behind.",
      "Press all four pins into the white beam and the arm motor."
     ],
     [
-     "Skyv EV3-klossen inn under den mellomstore motoren bakfra.",
+     "Snu EV3-klossen opp igjen og skyv den inn under den mellomstore motoren bakfra.",
      "Trykk alle fire pinnene inn i den hvite bjelken og armmotoren."
     ],
     [
-     "Подведите блок EV3 сзади под средний мотор.",
+     "Переверните блок EV3 обратно и подведите его сзади под средний мотор.",
      "Вставьте все четыре штифта в белую балку и мотор рычага."
     ],
     [
-     "Schiebe den EV3-Stein von hinten unter den mittleren Motor.",
+     "Drehe den EV3-Stein wieder um und schiebe ihn von hinten unter den mittleren Motor.",
      "Drücke alle vier Stifte in den weißen Balken und den Armmotor."
     ]
    ]
@@ -2403,7 +2449,7 @@
      "Leave the loop free. It moves with the arm."
     ],
     [
-     "Bruk en 25 cm kabel fra den mellomstore motoren til port B.",
+     "Bruk en kabel på 25 cm fra den mellomstore motoren til port B.",
      "La sløyfen være fri. Den beveger seg med armen."
     ],
     [
@@ -2434,7 +2480,7 @@
      "Let the loop stand out to the side of the robot."
     ],
     [
-     "Bruk en 25 cm kabel fra armmotoren til port C.",
+     "Bruk en kabel på 25 cm fra armmotoren til port C.",
      "La sløyfen stå ut til siden for roboten."
     ],
     [
@@ -2497,22 +2543,22 @@
    "pull": [],
    "text": [
     [
-     "Hold a plastic or hard-boiled egg between the cups, 50 to 58 mm long.",
+     "Hold a plastic or hard-boiled egg between the cups, 50 to 57 mm long.",
      "Turn the knob back until the egg no longer wobbles, then stop.",
      "Never squeeze the shell."
     ],
     [
-     "Hold et plastegg eller et hardkokt egg mellom skålene, 50 til 58 mm langt.",
+     "Hold et plastegg eller et hardkokt egg mellom skålene, 50 til 57 mm langt.",
      "Drei knotten tilbake til egget ikke vakler lenger, og stopp der.",
      "Klem aldri på skallet."
     ],
     [
-     "Держите между чашками пластиковое или сваренное вкрутую яйцо длиной 50–58 мм.",
+     "Держите между чашками пластиковое или сваренное вкрутую яйцо длиной 50–57 мм.",
      "Вращайте ручку обратно, пока яйцо не перестанет качаться, и остановитесь.",
      "Никогда не сдавливайте скорлупу."
     ],
     [
-     "Halte ein Plastik- oder hart gekochtes Ei zwischen die Schalen, 50 bis 58 mm lang.",
+     "Halte ein Plastik- oder hart gekochtes Ei zwischen die Schalen, 50 bis 57 mm lang.",
      "Drehe den Knopf zurück, bis das Ei nicht mehr wackelt, dann stopp.",
      "Quetsche nie die Schale."
     ]
@@ -2577,7 +2623,7 @@
      "Slide the pen down until its tip just touches the shell."
     ],
     [
-     "Drei armen for hånd til pennen står rett over midten av egget.",
+     "Drei armen for hånd til pennen står loddrett over midten av egget.",
      "Skyv pennen ned til spissen så vidt berører skallet."
     ],
     [
@@ -2678,7 +2724,7 @@
   }
  ],
  "cover": {
-  "refs": [10, 11, 12, 13, 14, 15, 16, 18, 19, 29, 30, 17, 20, 21, 23, 22, 24, 25, 26, 27, 28, 34, 33, 32, 31, 162, 35, 37, 38, 40, 41, 36, 42, 43, 44, 49, 50, 153, 51, 54, 52, 46, 156, 159, 165, 163, 39, 48, 158, 53, 155, 55, 56, 57, 58, 59, 61, 60, 62, 63, 64, 65, 67, 68, 66, 69, 70, 71, 72, 88, 90, 87, 89, 91, 93, 92, 94, 95, 96, 75, 80, 81, 85, 86, 177, 82, 83, 99, 101, 100, 73, 98, 103, 104, 102, 76, 77, 79, 74, 78, 97, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 106, 105, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 167, 140, 143, 147, 171, 141, 144, 149, 169, 170, 168, 172, 174, 173, 151, 150, 176, 175, 161, 166, 164, 1, 2, 6, 7, 4, 8, 5, 9, 180],
+  "refs": [10, 11, 12, 13, 14, 15, 16, 18, 19, 29, 30, 17, 20, 21, 23, 22, 24, 25, 26, 27, 28, 34, 33, 32, 31, 162, 35, 37, 38, 40, 41, 36, 42, 43, 44, 49, 50, 153, 51, 54, 52, 46, 156, 159, 165, 163, 39, 48, 158, 53, 155, 55, 56, 57, 58, 59, 61, 60, 62, 63, 64, 65, 67, 68, 66, 69, 70, 71, 72, 88, 90, 87, 89, 91, 93, 92, 94, 95, 96, 75, 80, 81, 85, 86, 177, 82, 83, 99, 101, 100, 73, 98, 103, 104, 102, 76, 77, 79, 74, 78, 97, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 106, 105, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 167, 140, 143, 147, 171, 141, 144, 149, 169, 170, 168, 172, 174, 173, 151, 150, 176, 175, 161, 166, 164, 1, 2, 6, 7, 4, 8, 5, 9, 180, 181, 182, 183, 184, 185, 186],
   "eye": [0.5, -0.55, -1],
   "routes": [
    "A",

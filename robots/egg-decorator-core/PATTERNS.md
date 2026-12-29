@@ -14,7 +14,7 @@ The port letters stand together at the top of the program. Change them there if 
 
 ## Before every start
 
-Practise on a plastic or hard-boiled egg, 50 to 58 mm long. Use a round felt pen, 8 to 15 mm thick, and two rubber bands.
+Practise on a plastic or hard-boiled egg, 50 to 57 mm long. Use a round felt pen, 8 to 15 mm thick, and two rubber bands.
 
 1. Turn the arm by hand until the pen stands upright over the middle of the egg.
 2. Let the tip just touch the shell. Slide the pen, or lower the lifted pen by hand after an earlier run.

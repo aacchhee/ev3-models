@@ -271,10 +271,10 @@
     },
     {
       "text": [
-        "Slide the small black gear onto the free end of the axle.\nPress the second white angle onto the axle and both pins.",
-        "Skyv det lille svarte tannhjulet på den frie enden av akslingen.\nTrykk den andre hvite vinkelen på akslingen og begge pinnene.",
-        "Наденьте малую чёрную шестерню на свободный конец оси.\nНаденьте второй белый уголок на ось и оба штифта.",
-        "Schiebe das kleine schwarze Zahnrad auf das freie Achsende.\nDrücke den zweiten weißen Winkel auf die Achse und beide Stifte."
+        "Slide the small black gear onto the free end of the axle, level with the grey beam.\nPress the second white angle onto the axle and both pins.",
+        "Skyv det lille svarte tannhjulet på den frie enden av akslingen, jevnt med den grå bjelken.\nTrykk den andre hvite vinkelen på akslingen og begge pinnene.",
+        "Наденьте малую чёрную шестерню на свободный конец оси вровень с серой балкой.\nНаденьте второй белый уголок на ось и оба штифта.",
+        "Schiebe das kleine schwarze Zahnrad auf das freie Achsende, bündig mit dem grauen Balken.\nDrücke den zweiten weißen Winkel auf die Achse und beide Stifte."
       ],
       "parts": "32270-0:1 32526-15:1"
     },
@@ -298,10 +298,10 @@
     },
     {
       "text": [
-        "Press two red angles onto the pins and the axle.",
-        "Trykk to røde vinkler på pinnene og akslingen.",
-        "Наденьте два красных уголка на штифты и ось.",
-        "Drücke zwei rote Winkel auf die Stifte und die Achse."
+        "Press two red angles onto the pins and the axle.\nOne of them can still turn. Step 33 holds it.",
+        "Trykk to røde vinkler på pinnene og akslingen.\nDen ene kan fortsatt dreie. Trinn 33 holder den.",
+        "Наденьте два красных уголка на штифты и ось.\nОдин из них пока может поворачиваться. Его закрепит шаг 33.",
+        "Drücke zwei rote Winkel auf die Stifte und die Achse.\nEiner kann sich noch drehen. Schritt 33 hält ihn."
       ],
       "parts": "32140-4:2"
     },
@@ -343,10 +343,10 @@
     },
     {
       "text": [
-        "Press the motor and base onto the two black pins from the front.",
-        "Trykk motoren med bunnrammen på de to svarte pinnene forfra.",
-        "Наденьте мотор с основанием спереди на два чёрных штифта.",
-        "Drücke den Motor mit dem Unterbau von vorn auf die beiden schwarzen Stifte."
+        "Press the motor and base onto the two black pins from the front.\nThe base can still tilt. Step 52 holds it.",
+        "Trykk motoren med bunnrammen på de to svarte pinnene forfra.\nBunnrammen kan fortsatt vippe. Trinn 52 holder den.",
+        "Наденьте мотор с основанием спереди на два чёрных штифта.\nОснование пока может наклоняться. Его закрепит шаг 52.",
+        "Drücke den Motor mit dem Unterbau von vorn auf die beiden schwarzen Stifte.\nDer Unterbau kann noch kippen. Schritt 52 hält ihn."
       ],
       "parts": ""
     },
@@ -649,10 +649,10 @@
     },
     {
       "text": [
-        "Slide a black gear and a bush onto the right end.\nSlide a bush onto the left end.",
-        "Skyv et svart tannhjul og en bøssing på høyre ende.\nSkyv en bøssing på venstre ende.",
-        "Наденьте справа чёрную шестерню и втулку.\nСлева наденьте втулку.",
-        "Schiebe rechts ein schwarzes Zahnrad und eine Buchse auf.\nSchiebe links eine Buchse auf."
+        "On the right, slide a black gear up to the grey angle, then a bush.\nOn the left, slide a bush up to the black block.",
+        "Skyv et svart tannhjul inn til den grå vinkelen på høyre side, så en bøssing.\nSkyv en bøssing inn til den svarte klossen på venstre side.",
+        "Справа наденьте чёрную шестерню вплотную к серому уголку, затем втулку.\nСлева наденьте втулку вплотную к чёрному блоку.",
+        "Schiebe rechts ein schwarzes Zahnrad bis an den grauen Winkel, dann eine Buchse.\nSchiebe links eine Buchse bis an den schwarzen Block."
       ],
       "parts": "32269-0:1 3713-71:2"
     },
@@ -712,10 +712,19 @@
     },
     {
       "text": [
-        "Slide the EV3 under the medium motor from behind.\nPress all four pins into the white beam and the arm motor.",
-        "Skyv EV3-klossen inn under den mellomstore motoren bakfra.\nTrykk alle fire pinnene inn i den hvite bjelken og armmotoren.",
-        "Подведите блок EV3 сзади под средний мотор.\nВставьте все четыре штифта в белую балку и мотор рычага.",
-        "Schiebe den EV3-Stein von hinten unter den mittleren Motor.\nDrücke alle vier Stifte in den weißen Balken und den Armmotor."
+        "Turn the EV3 over.\nPush four black pins into the corner holes on the USB side.\nPress a blue beam onto each pair. These two feet keep the robot level.",
+        "Snu EV3-klossen opp ned.\nSkyv fire svarte pinner inn i hjørnehullene på siden med USB-porten.\nTrykk en blå bjelke på hvert par. Disse to føttene holder roboten i vater.",
+        "Переверните блок EV3 вверх дном.\nВставьте четыре чёрных штифта в угловые отверстия со стороны USB.\nНаденьте на каждую пару синюю балку. На этих двух ножках робот стоит ровно.",
+        "Drehe den EV3-Stein um.\nSchiebe vier schwarze Stifte in die Ecklöcher auf der USB-Seite.\nDrücke auf jedes Paar einen blauen Balken. Auf diesen zwei Füßen steht der Roboter gerade."
+      ],
+      "parts": "32523-1:2 2780-0:4"
+    },
+    {
+      "text": [
+        "Turn the EV3 up again and slide it under the medium motor from behind.\nPress all four pins into the white beam and the arm motor.",
+        "Snu EV3-klossen opp igjen og skyv den inn under den mellomstore motoren bakfra.\nTrykk alle fire pinnene inn i den hvite bjelken og armmotoren.",
+        "Переверните блок EV3 обратно и подведите его сзади под средний мотор.\nВставьте все четыре штифта в белую балку и мотор рычага.",
+        "Drehe den EV3-Stein wieder um und schiebe ihn von hinten unter den mittleren Motor.\nDrücke alle vier Stifte in den weißen Balken und den Armmotor."
       ],
       "parts": ""
     },
@@ -731,7 +740,7 @@
     {
       "text": [
         "Use a 25 cm cable from the medium motor to port B.\nLeave the loop free. It moves with the arm.",
-        "Bruk en 25 cm kabel fra den mellomstore motoren til port B.\nLa sløyfen være fri. Den beveger seg med armen.",
+        "Bruk en kabel på 25 cm fra den mellomstore motoren til port B.\nLa sløyfen være fri. Den beveger seg med armen.",
         "Соедините средний мотор с портом B кабелем 25 см.\nОставьте петлю свободной. Она движется вместе с рычагом.",
         "Verbinde den mittleren Motor über ein 25-cm-Kabel mit Anschluss B.\nLass die Schlaufe frei. Sie bewegt sich mit dem Arm."
       ],
@@ -740,7 +749,7 @@
     {
       "text": [
         "Use a 25 cm cable from the arm motor to port C.\nLet the loop stand out to the side of the robot.",
-        "Bruk en 25 cm kabel fra armmotoren til port C.\nLa sløyfen stå ut til siden for roboten.",
+        "Bruk en kabel på 25 cm fra armmotoren til port C.\nLa sløyfen stå ut til siden for roboten.",
         "Соедините мотор рычага с портом C кабелем 25 см.\nОтведите петлю в сторону от робота.",
         "Verbinde den Armmotor über ein 25-cm-Kabel mit Anschluss C.\nLass die Schlaufe seitlich vom Roboter abstehen."
       ],
@@ -757,10 +766,10 @@
     },
     {
       "text": [
-        "Hold a plastic or hard-boiled egg between the cups, 50 to 58 mm long.\nTurn the knob back until the egg no longer wobbles, then stop.\nNever squeeze the shell.",
-        "Hold et plastegg eller et hardkokt egg mellom skålene, 50 til 58 mm langt.\nDrei knotten tilbake til egget ikke vakler lenger, og stopp der.\nKlem aldri på skallet.",
-        "Держите между чашками пластиковое или сваренное вкрутую яйцо длиной 50–58 мм.\nВращайте ручку обратно, пока яйцо не перестанет качаться, и остановитесь.\nНикогда не сдавливайте скорлупу.",
-        "Halte ein Plastik- oder hart gekochtes Ei zwischen die Schalen, 50 bis 58 mm lang.\nDrehe den Knopf zurück, bis das Ei nicht mehr wackelt, dann stopp.\nQuetsche nie die Schale."
+        "Hold a plastic or hard-boiled egg between the cups, 50 to 57 mm long.\nTurn the knob back until the egg no longer wobbles, then stop.\nNever squeeze the shell.",
+        "Hold et plastegg eller et hardkokt egg mellom skålene, 50 til 57 mm langt.\nDrei knotten tilbake til egget ikke vakler lenger, og stopp der.\nKlem aldri på skallet.",
+        "Держите между чашками пластиковое или сваренное вкрутую яйцо длиной 50–57 мм.\nВращайте ручку обратно, пока яйцо не перестанет качаться, и остановитесь.\nНикогда не сдавливайте скорлупу.",
+        "Halte ein Plastik- oder hart gekochtes Ei zwischen die Schalen, 50 bis 57 mm lang.\nDrehe den Knopf zurück, bis das Ei nicht mehr wackelt, dann stopp.\nQuetsche nie die Schale."
       ],
       "parts": ""
     },
@@ -776,7 +785,7 @@
     {
       "text": [
         "Turn the arm by hand until the pen stands upright over the middle of the egg.\nSlide the pen down until its tip just touches the shell.",
-        "Drei armen for hånd til pennen står rett over midten av egget.\nSkyv pennen ned til spissen så vidt berører skallet.",
+        "Drei armen for hånd til pennen står loddrett over midten av egget.\nSkyv pennen ned til spissen så vidt berører skallet.",
         "Рукой поверните рычаг, чтобы фломастер стоял вертикально над серединой яйца.\nОпустите фломастер, чтобы кончик едва касался скорлупы.",
         "Drehe den Arm von Hand, bis der Filzstift senkrecht über der Mitte des Eis steht.\nSchiebe den Filzstift nach unten, bis die Spitze die Schale gerade berührt."
       ],

@@ -16,7 +16,7 @@ python tools/inventory.py --check
 
 Use `--only worm-shaft,pen-height` to redraw selected steps or `--cover` for the overview. For faster rendering first build the optional filter with `python cad/variants/native_pixels.py` and set `EV3_NATIVE_PIXELS=1`.
 
-The EV3 assembly counts as one piece, including its battery. Count each of the three leads separately from the 162 physical pieces. The egg, bands and pen are separate reference shapes. The large arm motor has two LDraw references with one centre, the fixed case 99550c01 and the hub 99617c01. Count one 95658 in the tray. The hub and its axle turn together by 15° from the library rest position, half a tooth of the 12-tooth pinion.
+The EV3 assembly counts as one piece, including its battery. Count each of the three leads separately from the 168 physical pieces. The egg, bands and pen are separate reference shapes. The large arm motor has two LDraw references with one centre, the fixed case 99550c01 and the hub 99617c01. Count one 95658 in the tray. The hub and its axle turn together by 15° from the library rest position, half a tooth of the 12-tooth pinion.
 
 | Movement | Gears | Motor | Result |
 | --- | --- | --- | --- |

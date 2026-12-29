@@ -333,7 +333,7 @@ egg-decorator-core:
   base:
     - ["Core Set 45544", "Grunnsett 45544", "Базовый набор 45544", "Basis-Set 45544"]
   materials:
-    - ["1 plastic or hard-boiled egg, 50 to 58 mm long", "1 plastegg eller hardkokt egg, 50 til 58 mm langt", "1 пластиковое или сваренное вкрутую яйцо длиной 50–58 мм", "1 Plastik- oder hart gekochtes Ei, 50 bis 58 mm lang"]
+    - ["1 plastic or hard-boiled egg, 50 to 57 mm long", "1 plastegg eller hardkokt egg, 50 til 57 mm langt", "1 пластиковое или сваренное вкрутую яйцо длиной 50–57 мм", "1 Plastik- oder hart gekochtes Ei, 50 bis 57 mm lang"]
     - ["1 round felt pen, 8 to 15 mm thick", "1 rund tusjpenn, 8 til 15 mm tykk", "1 круглый фломастер толщиной 8–15 мм", "1 runder Filzstift, 8 bis 15 mm dick"]
     - ["2 rubber bands, about 5 cm long when flat", "2 gummistrikker, ca. 5 cm lange når de ligger flatt", "2 резинки длиной около 5 см в сложенном виде", "2 Gummibänder, flach gelegt etwa 5 cm lang"]
   details:
