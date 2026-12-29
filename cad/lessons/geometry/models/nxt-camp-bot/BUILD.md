@@ -364,25 +364,25 @@
 
 **EN**
 
-1. Turn the motor sockets towards you.
+1. Turn the cable sockets of the motors towards you.
 2. Slide the grey blocks between the motors, above the large frame.
 3. Press the two black pins and two blue pins into the backs of the motors.
 
 **NB**
 
-1. Snu motorkontaktene mot deg.
+1. Snu kabelkontaktene på motorene mot deg.
 2. Skyv de grå blokkene mellom motorene, over den store rammen.
 3. Trykk de to svarte og de to blå pinnene inn bak på motorene.
 
 **RU**
 
-1. Поверните моторы гнёздами к себе.
-2. Вставьте серые блоки между моторами над большой рамой.
+1. Поверните моторы разъёмами для кабеля к себе.
+2. Вставьте серые соединители между моторами над большой рамой.
 3. Вдавите два чёрных и два синих штифта в заднюю часть моторов.
 
 **DE**
 
-1. Drehe die Motorbuchsen zu dir.
+1. Drehe die Kabelbuchsen der Motoren zu dir.
 2. Schiebe die grauen Blöcke über dem großen Rahmen zwischen die Motoren.
 3. Drücke die zwei schwarzen und zwei blauen Stifte hinten in die Motoren.
 
@@ -390,28 +390,28 @@
 
 ![15](../../../../../studio/guides/lessons/cad-tracked/nxt-camp-bot-step-15.png)
 
-## Tower for the brick · Tårn til klossen · Стойка для блока · Turm für den Stein
+## Tower for the EV3 brick · Tårn til EV3-klossen · Стойка для блока EV3 · Turm für den EV3-Stein
 
 ### 16 / 37
 
 **EN**
 
-1. Build the tower for the brick on the table.
+1. Build the tower for the EV3 brick on the table.
 2. Press two more grey blocks together in the same way.
 
 **NB**
 
-1. Bygg tårnet til klossen på bordet.
+1. Bygg tårnet til EV3-klossen på bordet.
 2. Trykk sammen to nye grå blokker på samme måte.
 
 **RU**
 
-1. Соберите на столе стойку для блока.
+1. Соберите на столе стойку для блока EV3.
 2. Соедините так же ещё два серых соединителя.
 
 **DE**
 
-1. Baue den Turm für den Stein auf dem Tisch.
+1. Baue den Turm für den EV3-Stein auf dem Tisch.
 2. Drücke zwei weitere graue Blöcke genauso zusammen.
 
 48989-71 × 2
@@ -488,7 +488,7 @@
 
 1. Правый мотор скрыт на рисунке. Не снимайте его.
 2. Опустите стойку между моторами перед чёрными штифтами.
-3. Сдвиньте её назад на штифты и выступы. Используйте отверстия 2 и 3 снизу.
+3. Сдвиньте её назад на штифты и штыри. Используйте отверстия 2 и 3 снизу.
 
 **DE**
 
@@ -500,13 +500,13 @@
 
 ![19](../../../../../studio/guides/lessons/cad-tracked/nxt-camp-bot-step-19.png)
 
-## Brick, arms and wheels · Kloss, armer og hjul · Блок, рычаги и колёса · Stein, Arme und Räder
+## EV3 brick, arms and wheels · EV3-kloss, armer og hjul · Блок EV3, рычаги и колёса · EV3-Stein, Arme und Räder
 
 ### 20 / 37
 
 **EN**
 
-1. Fit the rechargeable battery or 6 AA batteries in the EV3.
+1. Fit the rechargeable battery or 6 AA batteries in the EV3 brick.
 2. Look at the underside. Ports 1 to 4 are at the back.
 3. Push a blue axle pin into each side, round end first. Use the middle hole of the front three.
 
@@ -518,14 +518,14 @@
 
 **RU**
 
-1. Установите в EV3 аккумулятор или 6 батареек AA.
+1. Установите в блок EV3 аккумулятор или 6 батареек AA.
 2. Посмотрите снизу. Порты с 1 по 4 сзади.
 3. С каждой стороны вставьте синий штифт с осью круглым концом вперёд в среднее из трёх передних отверстий.
 
 **DE**
 
 1. Setze den Akku oder 6 AA-Batterien in den EV3-Stein ein.
-2. Schau von unten auf den Stein. Die Anschlüsse 1 bis 4 sind hinten.
+2. Schau von unten auf den EV3-Stein. Die Anschlüsse 1 bis 4 sind hinten.
 3. Stecke jeden blauen Achsstift mit dem runden Ende zuerst ins mittlere der drei vorderen Seitenlöcher.
 
 95646c01-15 × 1 43093-1 × 2
@@ -536,22 +536,22 @@
 
 **EN**
 
-1. Lower the brick onto the two upright pegs of the tower, with the two inner holes at the back of its underside.
+1. Lower the EV3 brick onto the two upright pegs of the tower, with the two inner holes at the back of its underside.
 2. Support the front with your hand until the next step.
 
 **NB**
 
-1. Senk klossen ned på de to tappene som peker opp fra tårnet, inn i de to innerste hullene bak på undersiden.
-2. Støtt klossen foran med hånden til neste trinn.
+1. Senk EV3-klossen ned på de to tappene som peker opp fra tårnet, inn i de to innerste hullene bak på undersiden.
+2. Støtt EV3-klossen foran med hånden til neste trinn.
 
 **RU**
 
-1. Опустите блок на два штыря, торчащих вверх из стойки: они входят в два внутренних отверстия у заднего края нижней стороны.
-2. До следующего шага поддерживайте блок спереди рукой.
+1. Опустите блок EV3 на два штыря, торчащих вверх из стойки: они входят в два внутренних отверстия у заднего края нижней стороны.
+2. До следующего шага поддерживайте блок EV3 спереди рукой.
 
 **DE**
 
-1. Senke den Stein mit den zwei inneren Löchern hinten an seiner Unterseite auf die zwei Zapfen, die oben aus dem Turm ragen.
+1. Senke den EV3-Stein mit den zwei inneren Löchern hinten an seiner Unterseite auf die zwei Zapfen, die oben aus dem Turm ragen.
 2. Stütze ihn bis zum nächsten Schritt vorn mit der Hand.
 
 
@@ -726,7 +726,7 @@
 **DE**
 
 1. Führe jedes freie Ende auf seiner Seite nach vorn.
-2. Lege die Kabel außen um die gebogenen Arme und hoch über die Reifen.
+2. Lege die Kabel außen um die geknickten Arme und hoch über die Reifen.
 
 
 
@@ -751,8 +751,8 @@
 
 **DE**
 
-1. Verbinde den linken Motor mit Port B.
-2. Verbinde den rechten Motor mit Port C.
+1. Verbinde den linken Motor mit Anschluss B.
+2. Verbinde den rechten Motor mit Anschluss C.
 
 
 
@@ -786,7 +786,7 @@
 
 **EN**
 
-1. Switch off the EV3.
+1. Switch off the EV3 brick.
 2. Press the latches and unplug both cables at B and C.
 3. Leave them plugged into the motors.
 
@@ -798,7 +798,7 @@
 
 **RU**
 
-1. Выключите EV3.
+1. Выключите блок EV3.
 2. Нажмите на защёлки и выньте штекеры из портов B и C.
 3. Оставьте кабели подключёнными к моторам.
 
@@ -816,7 +816,7 @@
 
 **EN**
 
-1. Move both loose ends behind the robot to free the bent arms.
+1. Move both free ends behind the robot, so that nothing blocks the bent arms.
 
 **NB**
 
@@ -828,7 +828,7 @@
 
 **DE**
 
-1. Lege beide freien Enden hinter den Roboter, damit die gebogenen Arme frei sind.
+1. Lege beide freien Enden hinter den Roboter, damit die geknickten Arme frei sind.
 
 
 
@@ -886,19 +886,19 @@
 
 **EN**
 
-1. Lift the brick off the tower.
+1. Lift the EV3 brick off the tower.
 
 **NB**
 
-1. Løft klossen av tårnet.
+1. Løft EV3-klossen av tårnet.
 
 **RU**
 
-1. Поднимите блок со стойки.
+1. Поднимите блок EV3 со стойки.
 
 **DE**
 
-1. Hebe den Stein vom Turm.
+1. Hebe den EV3-Stein vom Turm.
 
 
 
@@ -908,27 +908,27 @@
 
 **EN**
 
-1. Turn the EV3 over. Press both catches and lift off the battery or lid.
-2. Fit the rechargeable battery or 6 fresh AA batteries. Match the + and − signs.
-3. Close the lid if you use AA batteries.
+1. Turn the EV3 brick over. The picture shows the lid for AA batteries.
+2. Press the two catches and take off the lid or the rechargeable battery.
+3. Fit the charged battery, or 6 new AA batteries by the + and − marks, and close the lid.
 
 **NB**
 
-1. Snu EV3-klossen. Trykk på begge låsene og løft av batteriet eller lokket.
-2. Sett inn det oppladbare batteriet eller 6 nye AA-batterier. Følg merkene + og −.
-3. Lukk lokket hvis du bruker AA-batterier.
+1. Snu EV3-klossen. Bildet viser lokket til AA-batterier.
+2. Trykk på de to låsene og ta av lokket eller det oppladbare batteriet.
+3. Sett inn det ladede batteriet, eller 6 nye AA-batterier etter merkene + og −, og lukk lokket.
 
 **RU**
 
-1. Переверните EV3. Нажмите на обе защёлки и снимите аккумулятор или крышку.
-2. Установите аккумулятор или 6 новых батареек AA по меткам + и −.
-3. Если выбрали батарейки AA, закройте крышку.
+1. Переверните блок EV3. На рисунке показана крышка для батареек AA.
+2. Нажмите на две защёлки и снимите крышку или аккумулятор.
+3. Вставьте заряженный аккумулятор или 6 новых батареек AA по меткам + и − и закройте крышку.
 
 **DE**
 
-1. Drehe den EV3-Stein um. Drücke beide Laschen und nimm den Akku oder Deckel ab.
-2. Setze den Akku oder 6 neue AA-Batterien ein. Beachte die Zeichen + und −.
-3. Schließe bei AA-Batterien den Deckel.
+1. Drehe den EV3-Stein um. Das Bild zeigt den Deckel für AA-Batterien.
+2. Drücke die beiden Rasten und nimm den Deckel oder den Akku ab.
+3. Setze den geladenen Akku oder 6 neue AA-Batterien nach den Zeichen + und − ein und schließe den Deckel.
 
 
 

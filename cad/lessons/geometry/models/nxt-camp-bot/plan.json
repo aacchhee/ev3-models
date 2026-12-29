@@ -79,6 +79,40 @@
      "Stecke zwei schwarze Stifte in jede Längsseite des großen grauen Rahmens.",
      "Nimm das mittlere Seitenloch und das nächste nach hinten."
     ]
+   ],
+   "pull": [
+    [
+     [
+      8
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      7,
+      54
+     ],
+     [
+      -45,
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      9,
+      53
+     ],
+     [
+      45,
+      0,
+      0
+     ]
+    ]
    ]
   },
   {
@@ -690,22 +724,22 @@
    ],
    "text": [
     [
-     "Turn the motor sockets towards you.",
+     "Turn the cable sockets of the motors towards you.",
      "Slide the grey blocks between the motors, above the large frame.",
      "Press the two black pins and two blue pins into the backs of the motors."
     ],
     [
-     "Snu motorkontaktene mot deg.",
+     "Snu kabelkontaktene på motorene mot deg.",
      "Skyv de grå blokkene mellom motorene, over den store rammen.",
      "Trykk de to svarte og de to blå pinnene inn bak på motorene."
     ],
     [
-     "Поверните моторы гнёздами к себе.",
-     "Вставьте серые блоки между моторами над большой рамой.",
+     "Поверните моторы разъёмами для кабеля к себе.",
+     "Вставьте серые соединители между моторами над большой рамой.",
      "Вдавите два чёрных и два синих штифта в заднюю часть моторов."
     ],
     [
-     "Drehe die Motorbuchsen zu dir.",
+     "Drehe die Kabelbuchsen der Motoren zu dir.",
      "Schiebe die grauen Blöcke über dem großen Rahmen zwischen die Motoren.",
      "Drücke die zwei schwarzen und zwei blauen Stifte hinten in die Motoren."
     ]
@@ -713,10 +747,10 @@
   },
   {
    "chapter": [
-    "Tower for the brick",
-    "Tårn til klossen",
-    "Стойка для блока",
-    "Turm für den Stein"
+    "Tower for the EV3 brick",
+    "Tårn til EV3-klossen",
+    "Стойка для блока EV3",
+    "Turm für den EV3-Stein"
    ],
    "refs": [
     23,
@@ -725,19 +759,19 @@
    "only": [],
    "text": [
     [
-     "Build the tower for the brick on the table.",
+     "Build the tower for the EV3 brick on the table.",
      "Press two more grey blocks together in the same way."
     ],
     [
-     "Bygg tårnet til klossen på bordet.",
+     "Bygg tårnet til EV3-klossen på bordet.",
      "Trykk sammen to nye grå blokker på samme måte."
     ],
     [
-     "Соберите на столе стойку для блока.",
+     "Соберите на столе стойку для блока EV3.",
      "Соедините так же ещё два серых соединителя."
     ],
     [
-     "Baue den Turm für den Stein auf dem Tisch.",
+     "Baue den Turm für den EV3-Stein auf dem Tisch.",
      "Drücke zwei weitere graue Blöcke genauso zusammen."
     ]
    ],
@@ -868,7 +902,7 @@
     [
      "Правый мотор скрыт на рисунке. Не снимайте его.",
      "Опустите стойку между моторами перед чёрными штифтами.",
-     "Сдвиньте её назад на штифты и выступы. Используйте отверстия 2 и 3 снизу."
+     "Сдвиньте её назад на штифты и штыри. Используйте отверстия 2 и 3 снизу."
     ],
     [
      "Der rechte Motor ist im Bild ausgeblendet. Lass ihn dran.",
@@ -905,10 +939,10 @@
   },
   {
    "chapter": [
-    "Brick, arms and wheels",
-    "Kloss, armer og hjul",
-    "Блок, рычаги и колёса",
-    "Stein, Arme und Räder"
+    "EV3 brick, arms and wheels",
+    "EV3-kloss, armer og hjul",
+    "Блок EV3, рычаги и колёса",
+    "EV3-Stein, Arme und Räder"
    ],
    "refs": [
     25,
@@ -919,7 +953,7 @@
    "below": true,
    "text": [
     [
-     "Fit the rechargeable battery or 6 AA batteries in the EV3.",
+     "Fit the rechargeable battery or 6 AA batteries in the EV3 brick.",
      "Look at the underside. Ports 1 to 4 are at the back.",
      "Push a blue axle pin into each side, round end first. Use the middle hole of the front three."
     ],
@@ -929,13 +963,13 @@
      "Skyv en blå akselpinne inn på hver side, rund ende først. Bruk det midterste av de tre fremste hullene."
     ],
     [
-     "Установите в EV3 аккумулятор или 6 батареек AA.",
+     "Установите в блок EV3 аккумулятор или 6 батареек AA.",
      "Посмотрите снизу. Порты с 1 по 4 сзади.",
      "С каждой стороны вставьте синий штифт с осью круглым концом вперёд в среднее из трёх передних отверстий."
     ],
     [
      "Setze den Akku oder 6 AA-Batterien in den EV3-Stein ein.",
-     "Schau von unten auf den Stein. Die Anschlüsse 1 bis 4 sind hinten.",
+     "Schau von unten auf den EV3-Stein. Die Anschlüsse 1 bis 4 sind hinten.",
      "Stecke jeden blauen Achsstift mit dem runden Ende zuerst ins mittlere der drei vorderen Seitenlöcher."
     ]
    ]
@@ -975,19 +1009,19 @@
    ],
    "text": [
     [
-     "Lower the brick onto the two upright pegs of the tower, with the two inner holes at the back of its underside.",
+     "Lower the EV3 brick onto the two upright pegs of the tower, with the two inner holes at the back of its underside.",
      "Support the front with your hand until the next step."
     ],
     [
-     "Senk klossen ned på de to tappene som peker opp fra tårnet, inn i de to innerste hullene bak på undersiden.",
-     "Støtt klossen foran med hånden til neste trinn."
+     "Senk EV3-klossen ned på de to tappene som peker opp fra tårnet, inn i de to innerste hullene bak på undersiden.",
+     "Støtt EV3-klossen foran med hånden til neste trinn."
     ],
     [
-     "Опустите блок на два штыря, торчащих вверх из стойки: они входят в два внутренних отверстия у заднего края нижней стороны.",
-     "До следующего шага поддерживайте блок спереди рукой."
+     "Опустите блок EV3 на два штыря, торчащих вверх из стойки: они входят в два внутренних отверстия у заднего края нижней стороны.",
+     "До следующего шага поддерживайте блок EV3 спереди рукой."
     ],
     [
-     "Senke den Stein mit den zwei inneren Löchern hinten an seiner Unterseite auf die zwei Zapfen, die oben aus dem Turm ragen.",
+     "Senke den EV3-Stein mit den zwei inneren Löchern hinten an seiner Unterseite auf die zwei Zapfen, die oben aus dem Turm ragen.",
      "Stütze ihn bis zum nächsten Schritt vorn mit der Hand."
     ]
    ]
@@ -1166,9 +1200,10 @@
    "detail": {
     "axis": 12,
     "show": [
-     11,
+     15,
+     14,
      13,
-     14
+     11
     ],
     "eye": [
      0,
@@ -1176,8 +1211,7 @@
      0
     ],
     "overhang": 14,
-    "width": 77,
-    "hub": 14
+    "width": 120
    }
   },
   {
@@ -1260,7 +1294,7 @@
     ],
     [
      "Führe jedes freie Ende auf seiner Seite nach vorn.",
-     "Lege die Kabel außen um die gebogenen Arme und hoch über die Reifen."
+     "Lege die Kabel außen um die geknickten Arme und hoch über die Reifen."
     ]
    ],
    "routes": [
@@ -1301,8 +1335,8 @@
      "Подключите правый мотор к порту C."
     ],
     [
-     "Verbinde den linken Motor mit Port B.",
-     "Verbinde den rechten Motor mit Port C."
+     "Verbinde den linken Motor mit Anschluss B.",
+     "Verbinde den rechten Motor mit Anschluss C."
     ]
    ],
    "routes": [
@@ -1385,7 +1419,7 @@
    ],
    "text": [
     [
-     "Switch off the EV3.",
+     "Switch off the EV3 brick.",
      "Press the latches and unplug both cables at B and C.",
      "Leave them plugged into the motors."
     ],
@@ -1395,7 +1429,7 @@
      "La dem være koblet til motorene."
     ],
     [
-     "Выключите EV3.",
+     "Выключите блок EV3.",
      "Нажмите на защёлки и выньте штекеры из портов B и C.",
      "Оставьте кабели подключёнными к моторам."
     ],
@@ -1452,7 +1486,7 @@
    ],
    "text": [
     [
-     "Move both loose ends behind the robot to free the bent arms."
+     "Move both free ends behind the robot, so that nothing blocks the bent arms."
     ],
     [
      "Flytt begge de løse endene bak roboten så de bøyde armene er frie."
@@ -1461,7 +1495,7 @@
      "Отведите оба свободных конца назад, чтобы освободить изогнутые рычаги."
     ],
     [
-     "Lege beide freien Enden hinter den Roboter, damit die gebogenen Arme frei sind."
+     "Lege beide freien Enden hinter den Roboter, damit die geknickten Arme frei sind."
     ]
    ]
   },
@@ -1555,7 +1589,7 @@
       19
      ],
      [
-      110,
+      100,
       0,
       0
      ],
@@ -1566,7 +1600,7 @@
       49
      ],
      [
-      -110,
+      -100,
       0,
       0
      ],
@@ -1610,9 +1644,21 @@
       70
      ],
      [
-      123,
+      141,
       -230,
       70
+     ]
+    ],
+    [
+     [
+      74,
+      -70,
+      20
+     ],
+     [
+      141,
+      -70,
+      20
      ]
     ],
     [
@@ -1622,9 +1668,21 @@
       70
      ],
      [
-      -203,
+      -221,
       -230,
       70
+     ]
+    ],
+    [
+     [
+      -154,
+      -70,
+      20
+     ],
+     [
+      -221,
+      -70,
+      20
      ]
     ]
    ]
@@ -1653,16 +1711,16 @@
    ],
    "text": [
     [
-     "Lift the brick off the tower."
+     "Lift the EV3 brick off the tower."
     ],
     [
-     "Løft klossen av tårnet."
+     "Løft EV3-klossen av tårnet."
     ],
     [
-     "Поднимите блок со стойки."
+     "Поднимите блок EV3 со стойки."
     ],
     [
-     "Hebe den Stein vom Turm."
+     "Hebe den EV3-Stein vom Turm."
     ]
    ],
    "away": [
@@ -1719,27 +1777,52 @@
     0.7,
     0.72
    ],
-   "arrows": [],
+   "arrows": [
+    [
+     [
+      -78,
+      -150,
+      80
+     ],
+     [
+      -78,
+      -64,
+      80
+     ]
+    ],
+    [
+     [
+      -78,
+      -150,
+      -40
+     ],
+     [
+      -78,
+      -64,
+      -40
+     ]
+    ]
+   ],
    "text": [
     [
-     "Turn the EV3 over. Press both catches and lift off the battery or lid.",
-     "Fit the rechargeable battery or 6 fresh AA batteries. Match the + and − signs.",
-     "Close the lid if you use AA batteries."
+     "Turn the EV3 brick over. The picture shows the lid for AA batteries.",
+     "Press the two catches and take off the lid or the rechargeable battery.",
+     "Fit the charged battery, or 6 new AA batteries by the + and − marks, and close the lid."
     ],
     [
-     "Snu EV3-klossen. Trykk på begge låsene og løft av batteriet eller lokket.",
-     "Sett inn det oppladbare batteriet eller 6 nye AA-batterier. Følg merkene + og −.",
-     "Lukk lokket hvis du bruker AA-batterier."
+     "Snu EV3-klossen. Bildet viser lokket til AA-batterier.",
+     "Trykk på de to låsene og ta av lokket eller det oppladbare batteriet.",
+     "Sett inn det ladede batteriet, eller 6 nye AA-batterier etter merkene + og −, og lukk lokket."
     ],
     [
-     "Переверните EV3. Нажмите на обе защёлки и снимите аккумулятор или крышку.",
-     "Установите аккумулятор или 6 новых батареек AA по меткам + и −.",
-     "Если выбрали батарейки AA, закройте крышку."
+     "Переверните блок EV3. На рисунке показана крышка для батареек AA.",
+     "Нажмите на две защёлки и снимите крышку или аккумулятор.",
+     "Вставьте заряженный аккумулятор или 6 новых батареек AA по меткам + и − и закройте крышку."
     ],
     [
-     "Drehe den EV3-Stein um. Drücke beide Laschen und nimm den Akku oder Deckel ab.",
-     "Setze den Akku oder 6 neue AA-Batterien ein. Beachte die Zeichen + und −.",
-     "Schließe bei AA-Batterien den Deckel."
+     "Drehe den EV3-Stein um. Das Bild zeigt den Deckel für AA-Batterien.",
+     "Drücke die beiden Rasten und nimm den Deckel oder den Akku ab.",
+     "Setze den geladenen Akku oder 6 neue AA-Batterien nach den Zeichen + und − ein und schließe den Deckel."
     ]
    ]
   },
@@ -2059,5 +2142,8 @@
    "B",
    "C"
   ]
+ },
+ "lid": {
+  "pull": 125
  }
 }
