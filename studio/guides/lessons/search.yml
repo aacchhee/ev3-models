@@ -8,3 +8,7 @@
   robots: [bobb3e, driving-bas3, triple-torque, flipper-sumo]
 - words: animal dyr животное животные tier tiere
   robots: [puppy, r3ptar, spik3r, roost3r, east3r-bunny, dinor3x]
+- words: sweets vending coin token mynt søtsaker конфеты монета жетон münze bonbon
+  robots: [ev3ram-candy-machine]
+- words: time worm gears hands tid visere snekkedrev время стрелки часы Zeit Uhrzeiger Schneckengetriebe
+  robots: [ev3ram-clock-2]

@@ -1,0 +1,10153 @@
+{
+  "format": "lessons",
+  "source": "model.ldr",
+  "reader": {
+    "kit": 31313,
+    "designer": "EV3 Robots and More",
+    "source": "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-clock-2-0/",
+    "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "name": "EV3 Clock 2.0",
+    "lesson": "ev3ram-clock-2",
+    "ports": {
+      "A": "medium",
+      "B": "large",
+      "1": "touch"
+    },
+    "optional": "",
+    "boxed": true,
+    "credit": [
+      "Design by EV3 Robots and More · © 2017 EV3 Robots and More · Redrawn by Brick Studio with the bracket one hole further left, longer pins and four feet · LDraw.org (CC BY 2.0 and 4.0) · CC BY-NC-SA 4.0",
+      "Design av EV3 Robots and More · © 2017 EV3 Robots and More · Tegnet på nytt av Brick Studio med festet ett hull lenger til venstre, lengre stifter og fire føtter · LDraw.org (CC BY 2.0 og 4.0) · CC BY-NC-SA 4.0",
+      "Автор модели EV3 Robots and More · © 2017 EV3 Robots and More · Перерисовано Brick Studio. Крепление сдвинуто на одно отверстие влево, штифты длиннее, добавлены четыре опоры · LDraw.org (CC BY 2.0 и 4.0) · CC BY-NC-SA 4.0",
+      "Entwurf von EV3 Robots and More · © 2017 EV3 Robots and More · Neu gezeichnet von Brick Studio mit dem Halter ein Loch weiter links, längeren Stiften und vier Füßen · LDraw.org (CC BY 2.0 und 4.0) · CC BY-NC-SA 4.0"
+    ],
+    "use": [
+      [
+        "Start with both hands at twelve. Press the centre button for a 50-second run.",
+        "Begynn med begge viserne på tolv. Trykk på midtknappen for å kjøre i 50 sekunder.",
+        "Установите обе стрелки на двенадцать. Нажмите центральную кнопку для запуска на 50 секунд.",
+        "Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste."
+      ]
+    ],
+    "extra": [
+      [
+        "Change the batteries",
+        "Bytt batterier",
+        "Замена батареек",
+        "Batterien wechseln"
+      ]
+    ]
+  },
+  "cover": {
+    "eye": [
+      -0.56,
+      -0.38,
+      -1
+    ],
+    "refs": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201,
+      202,
+      203,
+      204,
+      205,
+      206,
+      207,
+      208,
+      209,
+      210,
+      211,
+      212,
+      213,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225,
+      226,
+      227,
+      228,
+      229,
+      230,
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      237,
+      238,
+      239,
+      240,
+      241,
+      242,
+      243,
+      244,
+      245,
+      246,
+      247,
+      248,
+      249
+    ],
+    "routes": [
+      "A",
+      "B",
+      "1"
+    ]
+  },
+  "routes": {
+    "A": {
+      "plugs": [
+        244,
+        245
+      ],
+      "cm": 25,
+      "points": [
+        [
+          62,
+          -150,
+          206
+        ],
+        [
+          62,
+          -150,
+          245
+        ],
+        [
+          94,
+          -164,
+          310
+        ],
+        [
+          100,
+          -280,
+          320
+        ],
+        [
+          67,
+          -371,
+          294
+        ],
+        [
+          14,
+          -371,
+          233
+        ],
+        [
+          2,
+          -327,
+          233
+        ],
+        [
+          2,
+          -294,
+          233
+        ]
+      ],
+      "colour": 901
+    },
+    "A-free": {
+      "plugs": [
+        244,
+        245
+      ],
+      "cm": 25,
+      "points": [
+        [
+          62,
+          -150,
+          250
+        ],
+        [
+          62,
+          -150,
+          295
+        ],
+        [
+          104,
+          -243,
+          358
+        ],
+        [
+          72,
+          -327,
+          325
+        ],
+        [
+          67,
+          -409,
+          286
+        ],
+        [
+          2,
+          -395,
+          233
+        ],
+        [
+          2,
+          -338,
+          233
+        ]
+      ],
+      "colour": 901,
+      "moves": [
+        [
+          0.0,
+          0.0,
+          44.0
+        ],
+        [
+          0.0,
+          -44.0,
+          0.0011
+        ]
+      ]
+    },
+    "B": {
+      "plugs": [
+        246,
+        247
+      ],
+      "cm": 25,
+      "points": [
+        [
+          -120,
+          -111,
+          274
+        ],
+        [
+          -120,
+          -111,
+          318
+        ],
+        [
+          -147,
+          -147,
+          338
+        ],
+        [
+          -131,
+          -283,
+          340
+        ],
+        [
+          -87,
+          -374,
+          325
+        ],
+        [
+          -20,
+          -373,
+          278
+        ],
+        [
+          2,
+          -330,
+          261
+        ],
+        [
+          2,
+          -294,
+          261
+        ]
+      ],
+      "colour": 902
+    },
+    "B-free": {
+      "plugs": [
+        246,
+        247
+      ],
+      "cm": 25,
+      "points": [
+        [
+          -120,
+          -111,
+          318
+        ],
+        [
+          -120,
+          -111,
+          362
+        ],
+        [
+          -146,
+          -255,
+          403
+        ],
+        [
+          -137,
+          -326,
+          368
+        ],
+        [
+          -50,
+          -404,
+          280
+        ],
+        [
+          2,
+          -377,
+          261
+        ],
+        [
+          2,
+          -338,
+          261
+        ]
+      ],
+      "colour": 902,
+      "moves": [
+        [
+          0.0,
+          0.0,
+          44.0
+        ],
+        [
+          0.0,
+          -44.0,
+          0.0011
+        ]
+      ]
+    },
+    "1": {
+      "plugs": [
+        248,
+        249
+      ],
+      "cm": 25,
+      "points": [
+        [
+          -26,
+          -176,
+          410
+        ],
+        [
+          -26,
+          -150,
+          410
+        ],
+        [
+          -75,
+          -123,
+          446
+        ],
+        [
+          -141,
+          -53,
+          408
+        ],
+        [
+          -145,
+          6,
+          297
+        ],
+        [
+          -68,
+          33,
+          230
+        ],
+        [
+          -12,
+          32,
+          233
+        ],
+        [
+          2,
+          14,
+          233
+        ],
+        [
+          2,
+          -6,
+          233
+        ]
+      ],
+      "colour": 904
+    },
+    "1-free": {
+      "plugs": [
+        248,
+        249
+      ],
+      "cm": 25,
+      "points": [
+        [
+          -26,
+          -132,
+          410
+        ],
+        [
+          -26,
+          -126,
+          410
+        ],
+        [
+          -114,
+          -48,
+          455
+        ],
+        [
+          -175,
+          39,
+          379
+        ],
+        [
+          -47,
+          45,
+          230
+        ],
+        [
+          -5,
+          52,
+          232
+        ],
+        [
+          2,
+          42,
+          233
+        ],
+        [
+          2,
+          36,
+          233
+        ]
+      ],
+      "colour": 904,
+      "moves": [
+        [
+          0.0,
+          44.0,
+          0.0
+        ],
+        [
+          0,
+          42,
+          0
+        ]
+      ]
+    },
+    "A-out": {
+      "plugs": [
+        244,
+        245
+      ],
+      "cm": 25,
+      "points": [
+        [
+          62,
+          -150,
+          206
+        ],
+        [
+          62,
+          -150,
+          212
+        ],
+        [
+          76,
+          -191,
+          330
+        ],
+        [
+          96,
+          -339,
+          419
+        ],
+        [
+          45,
+          -390,
+          430
+        ],
+        [
+          2,
+          -359,
+          428
+        ],
+        [
+          2,
+          -294,
+          428
+        ]
+      ],
+      "colour": 901,
+      "moves": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          195
+        ]
+      ]
+    }
+  },
+  "steps": [
+    {
+      "id": "fit-1",
+      "refs": [
+        1
+      ],
+      "text": [
+        [
+          "1 × Frame 5 × 7"
+        ],
+        [
+          "1 × Ramme 5 × 7"
+        ],
+        [
+          "1 × Рама 5 × 7"
+        ],
+        [
+          "1 × Rahmen 5 × 7"
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "page": 2,
+      "sourceStep": 1,
+      "chapter": [
+        "Drive frame",
+        "Drivramme",
+        "Рама привода",
+        "Antriebsrahmen"
+      ]
+    },
+    {
+      "id": "fit-2-3",
+      "refs": [
+        2,
+        3
+      ],
+      "text": [
+        [
+          "Push both pins in halfway."
+        ],
+        [
+          "Skyv begge stiftene halvveis inn."
+        ],
+        [
+          "Вставьте оба штифта наполовину."
+        ],
+        [
+          "Stecke beide Stifte halb ein."
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "page": 2,
+      "sourceStep": 1
+    },
+    {
+      "id": "fit-4",
+      "refs": [
+        4
+      ],
+      "text": [
+        [
+          "Push the pin in halfway."
+        ],
+        [
+          "Skyv stiften halvveis inn."
+        ],
+        [
+          "Вставьте штифт наполовину."
+        ],
+        [
+          "Stecke den Stift halb ein."
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "page": 2,
+      "sourceStep": 1
+    },
+    {
+      "id": "fit-5-6",
+      "refs": [
+        5,
+        6
+      ],
+      "text": [
+        [
+          "Push the short end in first."
+        ],
+        [
+          "Skyv den korte enden inn først."
+        ],
+        [
+          "Вставьте короткий конец первым."
+        ],
+        [
+          "Stecke das kurze Ende zuerst ein."
+        ]
+      ],
+      "eye": [
+        0.38456859039161023,
+        -0.8829475928589269,
+        -0.26927782595088773
+      ],
+      "page": 2,
+      "sourceStep": 1
+    },
+    {
+      "id": "fit-7",
+      "refs": [
+        7
+      ],
+      "text": [
+        [
+          "1 × Beam 7L"
+        ],
+        [
+          "1 × Bjelke 7L"
+        ],
+        [
+          "1 × Балка 7L"
+        ],
+        [
+          "1 × Balken 7L"
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        1
+      ],
+      "page": 3,
+      "sourceStep": 2
+    },
+    {
+      "id": "fit-8",
+      "refs": [
+        8
+      ],
+      "text": [
+        [
+          "Push the pin in halfway."
+        ],
+        [
+          "Skyv stiften halvveis inn."
+        ],
+        [
+          "Вставьте штифт наполовину."
+        ],
+        [
+          "Stecke den Stift halb ein."
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        1
+      ],
+      "page": 3,
+      "sourceStep": 2
+    },
+    {
+      "id": "fit-9",
+      "refs": [
+        9
+      ],
+      "text": [
+        [
+          "Push the long end in first."
+        ],
+        [
+          "Skyv den lange enden inn først."
+        ],
+        [
+          "Вставьте длинный конец первым."
+        ],
+        [
+          "Stecke das lange Ende zuerst ein."
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        1
+      ],
+      "page": 3,
+      "sourceStep": 2
+    },
+    {
+      "id": "fit-10",
+      "refs": [
+        10
+      ],
+      "text": [
+        [
+          "1 × Frame 5 × 11"
+        ],
+        [
+          "1 × Ramme 5 × 11"
+        ],
+        [
+          "1 × Рама 5 × 11"
+        ],
+        [
+          "1 × Rahmen 5 × 11"
+        ]
+      ],
+      "eye": [
+        0.5648625214636235,
+        -0.17364817766693036,
+        0.8067072841115989
+      ],
+      "page": 4,
+      "sourceStep": 3
+    },
+    {
+      "id": "fit-11-12",
+      "refs": [
+        11,
+        12
+      ],
+      "text": [
+        [
+          "Push both pins in halfway."
+        ],
+        [
+          "Skyv begge stiftene halvveis inn."
+        ],
+        [
+          "Вставьте оба штифта наполовину."
+        ],
+        [
+          "Stecke beide Stifte halb ein."
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        1
+      ],
+      "page": 4,
+      "sourceStep": 3
+    },
+    {
+      "id": "fit-13",
+      "refs": [
+        13
+      ],
+      "text": [
+        [
+          "1 × Beam 5L"
+        ],
+        [
+          "1 × Bjelke 5L"
+        ],
+        [
+          "1 × Балка 5L"
+        ],
+        [
+          "1 × Balken 5L"
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        1
+      ],
+      "page": 5,
+      "sourceStep": 4
+    },
+    {
+      "id": "fit-14-15",
+      "refs": [
+        14,
+        15
+      ],
+      "text": [
+        [
+          "Push both pins in halfway."
+        ],
+        [
+          "Skyv begge stiftene halvveis inn."
+        ],
+        [
+          "Вставьте оба штифта наполовину."
+        ],
+        [
+          "Stecke beide Stifte halb ein."
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        1
+      ],
+      "page": 5,
+      "sourceStep": 4
+    },
+    {
+      "id": "fit-16",
+      "refs": [
+        16
+      ],
+      "text": [
+        [
+          "1 × Beam 5L"
+        ],
+        [
+          "1 × Bjelke 5L"
+        ],
+        [
+          "1 × Балка 5L"
+        ],
+        [
+          "1 × Balken 5L"
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        1
+      ],
+      "page": 6,
+      "sourceStep": 5
+    },
+    {
+      "id": "fit-17",
+      "refs": [
+        17
+      ],
+      "text": [
+        [
+          "Push the short end into the frame from behind."
+        ],
+        [
+          "Skyv den korte enden inn i rammen bakfra."
+        ],
+        [
+          "Вставьте короткий конец в раму сзади."
+        ],
+        [
+          "Stecke das kurze Ende von hinten in den Rahmen."
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        -1
+      ],
+      "page": 6,
+      "sourceStep": 5
+    },
+    {
+      "id": "fit-18-19",
+      "refs": [
+        18,
+        19
+      ],
+      "text": [
+        [
+          "Push both pins in halfway."
+        ],
+        [
+          "Skyv begge stiftene halvveis inn."
+        ],
+        [
+          "Вставьте оба штифта наполовину."
+        ],
+        [
+          "Stecke beide Stifte halb ein."
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        1
+      ],
+      "page": 6,
+      "sourceStep": 5
+    },
+    {
+      "id": "fit-20",
+      "refs": [
+        20
+      ],
+      "text": [
+        [
+          "1 × Beam 5L"
+        ],
+        [
+          "1 × Bjelke 5L"
+        ],
+        [
+          "1 × Балка 5L"
+        ],
+        [
+          "1 × Balken 5L"
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        -1
+      ],
+      "page": 7,
+      "sourceStep": 6
+    },
+    {
+      "id": "fit-21",
+      "refs": [
+        21
+      ],
+      "text": [
+        [
+          "1 × Beam 3L"
+        ],
+        [
+          "1 × Bjelke 3L"
+        ],
+        [
+          "1 × Балка 3L"
+        ],
+        [
+          "1 × Balken 3L"
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        -1
+      ],
+      "page": 7,
+      "sourceStep": 6
+    },
+    {
+      "id": "fit-22",
+      "refs": [
+        22
+      ],
+      "text": [
+        [
+          "Push the short end in first."
+        ],
+        [
+          "Skyv den korte enden inn først."
+        ],
+        [
+          "Вставьте короткий конец первым."
+        ],
+        [
+          "Stecke das kurze Ende zuerst ein."
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        -1
+      ],
+      "page": 7,
+      "sourceStep": 6
+    },
+    {
+      "id": "fit-23",
+      "refs": [
+        23
+      ],
+      "text": [
+        [
+          "1 × Beam 3L"
+        ],
+        [
+          "1 × Bjelke 3L"
+        ],
+        [
+          "1 × Балка 3L"
+        ],
+        [
+          "1 × Balken 3L"
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        -1
+      ],
+      "page": 8,
+      "sourceStep": 6
+    },
+    {
+      "id": "fit-24",
+      "refs": [
+        24
+      ],
+      "text": [
+        [
+          "Push the short end in first."
+        ],
+        [
+          "Skyv den korte enden inn først."
+        ],
+        [
+          "Вставьте короткий конец первым."
+        ],
+        [
+          "Stecke das kurze Ende zuerst ein."
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        -1
+      ],
+      "page": 8,
+      "sourceStep": 6
+    },
+    {
+      "id": "fit-25",
+      "refs": [
+        25
+      ],
+      "text": [
+        [
+          "1 × Cross block 1 × 2"
+        ],
+        [
+          "1 × Krysskobling 1 × 2"
+        ],
+        [
+          "1 × Блок 1 × 2"
+        ],
+        [
+          "1 × Kreuzblock 1 × 2"
+        ]
+      ],
+      "eye": [
+        -0.88,
+        -0.35,
+        -1
+      ],
+      "page": 9,
+      "sourceStep": 7
+    },
+    {
+      "id": "fit-26-27",
+      "refs": [
+        26,
+        27
+      ],
+      "text": [
+        [
+          "Push both pins in halfway."
+        ],
+        [
+          "Skyv begge stiftene halvveis inn."
+        ],
+        [
+          "Вставьте оба штифта наполовину."
+        ],
+        [
+          "Stecke beide Stifte halb ein."
+        ]
+      ],
+      "eye": [
+        -0.88,
+        -0.35,
+        -1
+      ],
+      "page": 9,
+      "sourceStep": 7
+    },
+    {
+      "id": "fit-29",
+      "refs": [
+        29
+      ],
+      "text": [
+        [
+          "1 × Cross block, one axle hole"
+        ],
+        [
+          "1 × Krysskobling med ett akselhull"
+        ],
+        [
+          "1 × Блок с одним отверстием для оси"
+        ],
+        [
+          "1 × Kreuzblock mit einem Achsloch"
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [],
+      "page": 11,
+      "sourceStep": 8,
+      "chapter": [
+        "Worm gears",
+        "Snekkedrev",
+        "Червячные передачи",
+        "Schneckengetriebe"
+      ]
+    },
+    {
+      "id": "fit-30",
+      "refs": [
+        30
+      ],
+      "text": [
+        [
+          "Push the cross end in first."
+        ],
+        [
+          "Skyv kryssenden inn først."
+        ],
+        [
+          "Вставьте крестообразный конец первым."
+        ],
+        [
+          "Stecke das Kreuzende zuerst ein."
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        29
+      ],
+      "page": 11,
+      "sourceStep": 8
+    },
+    {
+      "id": "fit-31",
+      "refs": [
+        31
+      ],
+      "text": [
+        [
+          "1 × Axle 8L with stop"
+        ],
+        [
+          "1 × Aksling 8L med stopp"
+        ],
+        [
+          "1 × Ось 8L с упором"
+        ],
+        [
+          "1 × Achse 8L mit Anschlag"
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        29,
+        30
+      ],
+      "page": 11,
+      "sourceStep": 8,
+      "detail": {
+        "kind": "cutaway",
+        "axis": 31,
+        "show": [
+          29
+        ],
+        "eye": [
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "fit-32",
+      "refs": [
+        32
+      ],
+      "text": [
+        [
+          "1 × Half bush"
+        ],
+        [
+          "1 × Halvhylse"
+        ],
+        [
+          "1 × Полувтулка"
+        ],
+        [
+          "1 × Halbbuchse"
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        29,
+        30,
+        31
+      ],
+      "page": 11,
+      "sourceStep": 8
+    },
+    {
+      "id": "fit-33",
+      "refs": [
+        33
+      ],
+      "text": [
+        [
+          "1 × Worm 2L"
+        ],
+        [
+          "1 × Snekke 2L"
+        ],
+        [
+          "1 × Червяк 2L"
+        ],
+        [
+          "1 × Schnecke 2L"
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        29,
+        30,
+        31,
+        32
+      ],
+      "page": 11,
+      "sourceStep": 8
+    },
+    {
+      "id": "fit-34",
+      "refs": [
+        34
+      ],
+      "text": [
+        [
+          "1 × Half bush"
+        ],
+        [
+          "1 × Halvhylse"
+        ],
+        [
+          "1 × Полувтулка"
+        ],
+        [
+          "1 × Halbbuchse"
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        29,
+        30,
+        31,
+        32,
+        33
+      ],
+      "page": 11,
+      "sourceStep": 8
+    },
+    {
+      "id": "fit-35",
+      "refs": [
+        35
+      ],
+      "text": [
+        [
+          "1 × Bush"
+        ],
+        [
+          "1 × Hylse"
+        ],
+        [
+          "1 × Втулка"
+        ],
+        [
+          "1 × Buchse"
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "page": 11,
+      "sourceStep": 8
+    },
+    {
+      "id": "join-29-35",
+      "refs": [],
+      "text": [
+        [
+          "Press the pin into the marked hole."
+        ],
+        [
+          "Trykk stiften inn i det merkede hullet."
+        ],
+        [
+          "Вставьте штифт в отмеченное отверстие."
+        ],
+        [
+          "Drücke den Stift ins markierte Loch."
+        ]
+      ],
+      "eye": [
+        -0.62,
+        -0.44,
+        1
+      ],
+      "join": [
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "page": 12,
+      "sourceStep": 9
+    },
+    {
+      "id": "fit-28",
+      "refs": [
+        28
+      ],
+      "text": [
+        [
+          "Slide the T beam along the axle and onto both pins."
+        ],
+        [
+          "Skyv T-bjelken langs akslingen og inn på begge stiftene."
+        ],
+        [
+          "Наденьте Т-образную балку на ось и оба штифта."
+        ],
+        [
+          "Schiebe den T-Balken über die Achse auf beide Stifte."
+        ]
+      ],
+      "eye": [
+        -0.62,
+        -0.44,
+        1
+      ],
+      "page": 10,
+      "sourceStep": 9
+    },
+    {
+      "id": "fit-36",
+      "refs": [
+        36
+      ],
+      "text": [
+        [
+          "Slide in the 7L axle. Leave four holes on this side and two on the other."
+        ],
+        [
+          "Skyv inn 7L-akslingen. La fire hull stikke ut på denne siden og to på den andre."
+        ],
+        [
+          "Вставьте ось 7L. Оставьте четыре деления с этой стороны и два с другой."
+        ],
+        [
+          "Schiebe die 7L-Achse ein. Lass hier vier und auf der anderen Seite zwei Lochbreiten frei."
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "page": 13,
+      "sourceStep": 10,
+      "detail": {
+        "kind": "cutaway",
+        "axis": 36,
+        "show": [
+          16
+        ],
+        "eye": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "fit-37",
+      "refs": [
+        37
+      ],
+      "text": [
+        [
+          "Slide the red bush onto the short end of the axle."
+        ],
+        [
+          "Skyv den røde hylsen på den korte enden av akslingen."
+        ],
+        [
+          "Наденьте красную втулку на короткий конец оси."
+        ],
+        [
+          "Schiebe die rote Buchse auf das kurze Achsenende."
+        ]
+      ],
+      "eye": [
+        -0.42,
+        -0.72,
+        1
+      ],
+      "page": 13,
+      "sourceStep": 10
+    },
+    {
+      "id": "fit-38",
+      "refs": [
+        38
+      ],
+      "text": [
+        [
+          "Turn the loose worm gently to mesh the 24-tooth gear."
+        ],
+        [
+          "Drei den løse snekken forsiktig til tannhjulet med 24 tenner griper inn."
+        ],
+        [
+          "Осторожно поверните свободный червяк до зацепления с шестернёй с 24 зубьями."
+        ],
+        [
+          "Drehe die lose Schnecke vorsichtig, bis das 24er-Rad greift."
+        ]
+      ],
+      "eye": [
+        -0.05831857499239703,
+        -0.7431448254773944,
+        -0.6665843623856095
+      ],
+      "page": 13,
+      "sourceStep": 10,
+      "pull": [
+        [
+          [
+            38
+          ],
+          [
+            0,
+            0,
+            88
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "fit-39-40",
+      "refs": [
+        39,
+        40
+      ],
+      "text": [
+        [
+          "2 × Bush"
+        ],
+        [
+          "2 × Hylse"
+        ],
+        [
+          "2 × Втулка"
+        ],
+        [
+          "2 × Buchse"
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "page": 14,
+      "sourceStep": 10,
+      "second": [
+        0.7424038765061041,
+        -0.573576436351046,
+        0.34618861305875415
+      ],
+      "pull": [
+        [
+          [
+            39,
+            40
+          ],
+          [
+            0,
+            0,
+            -111
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "fit-41",
+      "refs": [
+        41
+      ],
+      "text": [
+        [
+          "1 × Beam 9L"
+        ],
+        [
+          "1 × Bjelke 9L"
+        ],
+        [
+          "1 × Балка 9L"
+        ],
+        [
+          "1 × Balken 9L"
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [],
+      "page": 15,
+      "sourceStep": 11
+    },
+    {
+      "id": "fit-42-43",
+      "refs": [
+        42,
+        43
+      ],
+      "text": [
+        [
+          "Push the round end in first."
+        ],
+        [
+          "Skyv den runde enden inn først."
+        ],
+        [
+          "Вставьте круглый конец первым."
+        ],
+        [
+          "Stecke das runde Ende zuerst ein."
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        41
+      ],
+      "page": 15,
+      "sourceStep": 11
+    },
+    {
+      "id": "fit-44",
+      "refs": [
+        44
+      ],
+      "text": [
+        [
+          "1 × Cross block, two axle holes"
+        ],
+        [
+          "1 × Krysskobling med to akselhull"
+        ],
+        [
+          "1 × Блок с двумя отверстиями для осей"
+        ],
+        [
+          "1 × Kreuzblock mit zwei Achslöchern"
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        41,
+        42,
+        43
+      ],
+      "page": 15,
+      "sourceStep": 11
+    },
+    {
+      "id": "fit-45",
+      "refs": [
+        45
+      ],
+      "text": [
+        [
+          "1 × Axle 8L with stop"
+        ],
+        [
+          "1 × Aksling 8L med stopp"
+        ],
+        [
+          "1 × Ось 8L с упором"
+        ],
+        [
+          "1 × Achse 8L mit Anschlag"
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        41,
+        42,
+        43,
+        44
+      ],
+      "page": 15,
+      "sourceStep": 11,
+      "detail": {
+        "kind": "cutaway",
+        "axis": 45,
+        "show": [
+          41,
+          44
+        ],
+        "eye": [
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "fit-46",
+      "refs": [
+        46
+      ],
+      "text": [
+        [
+          "1 × Bush"
+        ],
+        [
+          "1 × Hylse"
+        ],
+        [
+          "1 × Втулка"
+        ],
+        [
+          "1 × Buchse"
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        1
+      ],
+      "only": [
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "page": 16,
+      "sourceStep": 12
+    },
+    {
+      "id": "fit-47",
+      "refs": [
+        47
+      ],
+      "text": [
+        [
+          "1 × Worm 2L"
+        ],
+        [
+          "1 × Snekke 2L"
+        ],
+        [
+          "1 × Червяк 2L"
+        ],
+        [
+          "1 × Schnecke 2L"
+        ]
+      ],
+      "eye": [
+        -0.34618861305875404,
+        -0.5735764363510462,
+        0.7424038765061042
+      ],
+      "only": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "page": 16,
+      "sourceStep": 12
+    },
+    {
+      "id": "fit-48",
+      "refs": [
+        48
+      ],
+      "text": [
+        [
+          "1 × Bush"
+        ],
+        [
+          "1 × Hylse"
+        ],
+        [
+          "1 × Втулка"
+        ],
+        [
+          "1 × Buchse"
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        1
+      ],
+      "only": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ],
+      "page": 16,
+      "sourceStep": 12
+    },
+    {
+      "id": "join-41-48",
+      "refs": [],
+      "text": [
+        [
+          "Join the two units at the marked holes."
+        ],
+        [
+          "Sett sammen de to delene ved de merkede hullene."
+        ],
+        [
+          "Соедините узлы по отмеченным отверстиям."
+        ],
+        [
+          "Verbinde die Baugruppen an den markierten Löchern."
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        -1
+      ],
+      "join": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48
+      ],
+      "page": 17,
+      "sourceStep": 13
+    },
+    {
+      "id": "fit-49-50",
+      "refs": [
+        49,
+        50
+      ],
+      "text": [
+        [
+          "Push both pins in halfway."
+        ],
+        [
+          "Skyv begge stiftene halvveis inn."
+        ],
+        [
+          "Вставьте оба штифта наполовину."
+        ],
+        [
+          "Stecke beide Stifte halb ein."
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        -1
+      ],
+      "page": 18,
+      "sourceStep": 14
+    },
+    {
+      "id": "fit-52",
+      "refs": [
+        52
+      ],
+      "text": [
+        [
+          "1 × Frame 5 × 11"
+        ],
+        [
+          "1 × Ramme 5 × 11"
+        ],
+        [
+          "1 × Рама 5 × 11"
+        ],
+        [
+          "1 × Rahmen 5 × 11"
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [],
+      "page": 19,
+      "sourceStep": 15,
+      "chapter": [
+        "Hands",
+        "Visere",
+        "Стрелки",
+        "Zeiger"
+      ]
+    },
+    {
+      "id": "fit-61-62",
+      "refs": [
+        61,
+        62
+      ],
+      "text": [
+        [
+          "Push both pins in halfway."
+        ],
+        [
+          "Skyv begge stiftene halvveis inn."
+        ],
+        [
+          "Вставьте оба штифта наполовину."
+        ],
+        [
+          "Stecke beide Stifte halb ein."
+        ]
+      ],
+      "eye": [
+        -0.07139380484326947,
+        -0.573576436351046,
+        -0.8160349234517084
+      ],
+      "only": [
+        52
+      ],
+      "page": 22,
+      "sourceStep": 18,
+      "pull": [
+        [
+          [
+            61,
+            62
+          ],
+          [
+            0,
+            56,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "fit-64",
+      "refs": [
+        64
+      ],
+      "text": [
+        [
+          "Fit the grey base inside the frame. Slide it up onto both pins."
+        ],
+        [
+          "Legg den grå sokkelen i rammen. Skyv den opp på begge stiftene."
+        ],
+        [
+          "Вставьте серое основание в раму. Сдвиньте его вверх на оба штифта."
+        ],
+        [
+          "Setze die graue Basis in den Rahmen. Schiebe sie nach oben auf beide Stifte."
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        52,
+        61,
+        62
+      ],
+      "page": 22,
+      "sourceStep": 18,
+      "second": [
+        0.040917142753508155,
+        -0.8829475928589269,
+        0.4676850817521505
+      ],
+      "pull": [
+        [
+          [
+            64
+          ],
+          [
+            0,
+            36,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "fit-53",
+      "refs": [
+        53
+      ],
+      "text": [
+        [
+          "Hold the red block in the frame until the two axles lock it."
+        ],
+        [
+          "Hold den røde klossen i rammen til de to akslingene låser den."
+        ],
+        [
+          "Держите красный блок в раме до установки двух осей."
+        ],
+        [
+          "Halte den roten Block im Rahmen, bis die beiden Achsen ihn sichern."
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        52,
+        61,
+        62,
+        64
+      ],
+      "page": 19,
+      "sourceStep": 15,
+      "slide": [
+        [
+          [
+            53
+          ],
+          [
+            0,
+            0,
+            -65
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "fit-54",
+      "refs": [
+        54
+      ],
+      "text": [
+        [
+          "Hold the red block in the frame until the two axles lock it."
+        ],
+        [
+          "Hold den røde klossen i rammen til de to akslingene låser den."
+        ],
+        [
+          "Держите красный блок в раме до установки двух осей."
+        ],
+        [
+          "Halte den roten Block im Rahmen, bis die beiden Achsen ihn sichern."
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        52,
+        61,
+        62,
+        64,
+        53
+      ],
+      "page": 19,
+      "sourceStep": 15,
+      "slide": [
+        [
+          [
+            54
+          ],
+          [
+            0,
+            0,
+            -65
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "fit-55",
+      "refs": [
+        55
+      ],
+      "text": [
+        [
+          "Hold the red block in the frame until the two axles lock it."
+        ],
+        [
+          "Hold den røde klossen i rammen til de to akslingene låser den."
+        ],
+        [
+          "Держите красный блок в раме до установки двух осей."
+        ],
+        [
+          "Halte den roten Block im Rahmen, bis die beiden Achsen ihn sichern."
+        ]
+      ],
+      "eye": [
+        0.4161977407267835,
+        -0.17364817766693036,
+        -0.89253893528903
+      ],
+      "only": [
+        52,
+        61,
+        62,
+        64,
+        53,
+        54
+      ],
+      "page": 19,
+      "sourceStep": 15,
+      "slide": [
+        [
+          [
+            55
+          ],
+          [
+            0,
+            0,
+            -65
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "fit-56",
+      "refs": [
+        56
+      ],
+      "text": [
+        [
+          "1 × Axle 5L"
+        ],
+        [
+          "1 × Aksling 5L"
+        ],
+        [
+          "1 × Ось 5L"
+        ],
+        [
+          "1 × Achse 5L"
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        52,
+        61,
+        62,
+        64,
+        53,
+        54,
+        55
+      ],
+      "page": 19,
+      "sourceStep": 15,
+      "detail": {
+        "kind": "cutaway",
+        "axis": 56,
+        "show": [
+          52,
+          53,
+          54,
+          55
+        ],
+        "eye": [
+          0,
+          0,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "fit-57",
+      "refs": [
+        57
+      ],
+      "text": [
+        [
+          "Thread the second 5L axle parallel to the first. Keep the centre hole open for the 7L axle."
+        ],
+        [
+          "Sett den andre 5L-akslingen parallelt med den første. La midthullet være åpent for 7L-akslingen."
+        ],
+        [
+          "Проденьте вторую ось 5L параллельно первой. Оставьте среднее отверстие для оси 7L."
+        ],
+        [
+          "Schiebe die zweite 5L-Achse parallel zur ersten ein. Halte das mittlere Loch für die 7L-Achse frei."
+        ]
+      ],
+      "eye": [
+        0.3461886130587542,
+        -0.573576436351046,
+        -0.7424038765061041
+      ],
+      "only": [
+        52,
+        61,
+        62,
+        64,
+        53,
+        54,
+        55,
+        56
+      ],
+      "page": 20,
+      "sourceStep": 16,
+      "detail": {
+        "kind": "cutaway",
+        "axis": 57,
+        "show": [
+          52,
+          53,
+          54,
+          55
+        ],
+        "eye": [
+          0,
+          0,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "join-52-57",
+      "refs": [],
+      "text": [
+        [
+          "Check the three blocks. Both axles must reach the other side."
+        ],
+        [
+          "Sjekk de tre klossene. Begge akslingene må nå den andre siden."
+        ],
+        [
+          "Проверьте три блока. Обе оси должны дойти до другой стороны."
+        ],
+        [
+          "Prüfe die drei Blöcke. Beide Achsen müssen bis zur anderen Seite reichen."
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [],
+      "join": [
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        61,
+        62,
+        64
+      ],
+      "page": 21,
+      "sourceStep": 17
+    },
+    {
+      "id": "fit-58-59",
+      "refs": [
+        58,
+        59
+      ],
+      "text": [
+        [
+          "Push both pins in halfway."
+        ],
+        [
+          "Skyv begge stiftene halvveis inn."
+        ],
+        [
+          "Вставьте оба штифта наполовину."
+        ],
+        [
+          "Stecke beide Stifte halb ein."
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        52,
+        61,
+        62,
+        64,
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "page": 21,
+      "sourceStep": 17
+    },
+    {
+      "id": "fit-60",
+      "refs": [
+        60
+      ],
+      "text": [
+        [
+          "1 × L beam 3 × 5"
+        ],
+        [
+          "1 × L-bjelke 3 × 5"
+        ],
+        [
+          "1 × Г-балка 3 × 5"
+        ],
+        [
+          "1 × L-Balken 3 × 5"
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        52,
+        61,
+        62,
+        64,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "page": 21,
+      "sourceStep": 17
+    },
+    {
+      "id": "fit-63",
+      "refs": [
+        63
+      ],
+      "text": [
+        [
+          "Clip the toothed half into the grey base. It must turn freely."
+        ],
+        [
+          "Klikk tannkransen inn i den grå sokkelen. Den skal gå lett rundt."
+        ],
+        [
+          "Защёлкните зубчатую половину на серой основе. Проверьте вращение."
+        ],
+        [
+          "Raste den Zahnkranz in der grauen Basis ein. Er muss sich frei drehen."
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        64
+      ],
+      "page": 22,
+      "sourceStep": 18,
+      "slide": [
+        [
+          [
+            63
+          ],
+          [
+            0,
+            0,
+            -70
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "fit-65",
+      "refs": [
+        65
+      ],
+      "text": [
+        [
+          "Slide the axle through the centre of the turntable and the L beam behind it."
+        ],
+        [
+          "Skyv akslingen gjennom midten av dreieskiven og L-bjelken bak den."
+        ],
+        [
+          "Вставьте ось в центр поворотного круга и в Г-образную балку за ним."
+        ],
+        [
+          "Schiebe die Achse durch die Mitte der Drehscheibe und den L-Balken dahinter."
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64
+      ],
+      "page": 22,
+      "sourceStep": 18,
+      "second": [
+        -0.5481197040951914,
+        -0.7431448254773942,
+        0.3837975486487285
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 65,
+        "show": [
+          63,
+          64
+        ],
+        "eye": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "fit-66",
+      "refs": [
+        66
+      ],
+      "text": [
+        [
+          "Slide the gear onto the back end of the axle, behind the L beam."
+        ],
+        [
+          "Skyv tannhjulet på den bakre enden av akslingen, bak L-bjelken."
+        ],
+        [
+          "Наденьте шестерню на задний конец оси за Г-образной балкой."
+        ],
+        [
+          "Schiebe das Zahnrad hinter dem L-Balken auf das hintere Achsenende."
+        ]
+      ],
+      "eye": [
+        0.49,
+        0.64,
+        0.92
+      ],
+      "only": [
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65
+      ],
+      "page": 23,
+      "sourceStep": 19,
+      "pull": [
+        [
+          [
+            66
+          ],
+          [
+            0,
+            0,
+            88
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "fit-67-68",
+      "refs": [
+        67,
+        68
+      ],
+      "text": [
+        [
+          "Push the long end in first."
+        ],
+        [
+          "Skyv den lange enden inn først."
+        ],
+        [
+          "Вставьте длинный конец первым."
+        ],
+        [
+          "Stecke das lange Ende zuerst ein."
+        ]
+      ],
+      "eye": [
+        0.3461886130587542,
+        -0.573576436351046,
+        -0.7424038765061041
+      ],
+      "only": [
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66
+      ],
+      "page": 23,
+      "sourceStep": 19
+    },
+    {
+      "id": "fit-69",
+      "refs": [
+        69
+      ],
+      "text": [
+        [
+          "1 × Beam 7L"
+        ],
+        [
+          "1 × Bjelke 7L"
+        ],
+        [
+          "1 × Балка 7L"
+        ],
+        [
+          "1 × Balken 7L"
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68
+      ],
+      "page": 24,
+      "sourceStep": 20
+    },
+    {
+      "id": "fit-70-71",
+      "refs": [
+        70,
+        71
+      ],
+      "text": [
+        [
+          "Push the short end in first."
+        ],
+        [
+          "Skyv den korte enden inn først."
+        ],
+        [
+          "Вставьте короткий конец первым."
+        ],
+        [
+          "Stecke das kurze Ende zuerst ein."
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69
+      ],
+      "page": 24,
+      "sourceStep": 20
+    },
+    {
+      "id": "fit-72",
+      "refs": [
+        72
+      ],
+      "text": [
+        [
+          "1 × Beam 5L"
+        ],
+        [
+          "1 × Bjelke 5L"
+        ],
+        [
+          "1 × Балка 5L"
+        ],
+        [
+          "1 × Balken 5L"
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71
+      ],
+      "page": 24,
+      "sourceStep": 20
+    },
+    {
+      "id": "fit-73",
+      "refs": [
+        73
+      ],
+      "text": [
+        [
+          "1 × Beam 7L"
+        ],
+        [
+          "1 × Bjelke 7L"
+        ],
+        [
+          "1 × Балка 7L"
+        ],
+        [
+          "1 × Balken 7L"
+        ]
+      ],
+      "eye": [
+        0.3289899283371656,
+        0.8191520442889918,
+        0.46984631039295427
+      ],
+      "only": [
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72
+      ],
+      "page": 25,
+      "sourceStep": 21
+    },
+    {
+      "id": "fit-74-75",
+      "refs": [
+        74,
+        75
+      ],
+      "text": [
+        [
+          "Push both pins in halfway."
+        ],
+        [
+          "Skyv begge stiftene halvveis inn."
+        ],
+        [
+          "Вставьте оба штифта наполовину."
+        ],
+        [
+          "Stecke beide Stifte halb ein."
+        ]
+      ],
+      "eye": [
+        -0.67,
+        0.56,
+        1
+      ],
+      "only": [
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73
+      ],
+      "page": 25,
+      "sourceStep": 21
+    },
+    {
+      "id": "fit-76-77",
+      "refs": [
+        76,
+        77
+      ],
+      "text": [
+        [
+          "Push both pins in halfway."
+        ],
+        [
+          "Skyv begge stiftene halvveis inn."
+        ],
+        [
+          "Вставьте оба штифта наполовину."
+        ],
+        [
+          "Stecke beide Stifte halb ein."
+        ]
+      ],
+      "eye": [
+        -0.67,
+        0.56,
+        1
+      ],
+      "only": [
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75
+      ],
+      "page": 25,
+      "sourceStep": 21
+    },
+    {
+      "id": "fit-78",
+      "refs": [
+        78
+      ],
+      "text": [
+        [
+          "1 × Elbow 6"
+        ],
+        [
+          "1 × Vinkelkobling 6"
+        ],
+        [
+          "1 × Уголок 6"
+        ],
+        [
+          "1 × Winkelverbinder 6"
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [],
+      "page": 26,
+      "sourceStep": 22
+    },
+    {
+      "id": "fit-79",
+      "refs": [
+        79
+      ],
+      "text": [
+        [
+          "1 × Notched axle 2L"
+        ],
+        [
+          "1 × Aksling 2L med spor"
+        ],
+        [
+          "1 × Ось 2L с пазами"
+        ],
+        [
+          "1 × Achse 2L mit Kerben"
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        78
+      ],
+      "page": 26,
+      "sourceStep": 22
+    },
+    {
+      "id": "fit-80",
+      "refs": [
+        80
+      ],
+      "text": [
+        [
+          "1 × Connector 2"
+        ],
+        [
+          "1 × Kobling 2"
+        ],
+        [
+          "1 × Соединитель 2"
+        ],
+        [
+          "1 × Verbinder 2"
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        78,
+        79
+      ],
+      "page": 26,
+      "sourceStep": 22,
+      "second": [
+        -0.08080939750840484,
+        0.37460659341591207,
+        -0.9236556400757018
+      ]
+    },
+    {
+      "id": "fit-81",
+      "refs": [
+        81
+      ],
+      "text": [
+        [
+          "1 × Notched axle 2L"
+        ],
+        [
+          "1 × Aksling 2L med spor"
+        ],
+        [
+          "1 × Ось 2L с пазами"
+        ],
+        [
+          "1 × Achse 2L mit Kerben"
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        78,
+        79,
+        80
+      ],
+      "page": 26,
+      "sourceStep": 22
+    },
+    {
+      "id": "fit-82",
+      "refs": [
+        82
+      ],
+      "text": [
+        [
+          "1 × Connector 2"
+        ],
+        [
+          "1 × Kobling 2"
+        ],
+        [
+          "1 × Соединитель 2"
+        ],
+        [
+          "1 × Verbinder 2"
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        78,
+        79,
+        80,
+        81
+      ],
+      "page": 26,
+      "sourceStep": 22,
+      "second": [
+        -0.08080939750840484,
+        0.37460659341591207,
+        -0.9236556400757018
+      ]
+    },
+    {
+      "id": "join-78-82",
+      "refs": [],
+      "text": [
+        [
+          "Slide the red hand onto the centre axle."
+        ],
+        [
+          "Skyv den røde viseren på akslingen i midten."
+        ],
+        [
+          "Наденьте красную стрелку на центральную ось."
+        ],
+        [
+          "Schiebe den roten Zeiger auf die mittlere Achse."
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77
+      ],
+      "join": [
+        78,
+        79,
+        80,
+        81,
+        82
+      ],
+      "page": 27,
+      "sourceStep": 23,
+      "second": [
+        0.7424038765061041,
+        -0.573576436351046,
+        0.34618861305875415
+      ]
+    },
+    {
+      "id": "join-52-82",
+      "refs": [],
+      "text": [
+        [
+          "Guide the red block onto the 7L axle. Line up both pins. Turn the worm until it meshes."
+        ],
+        [
+          "Skyv den røde klossen på 7L-akslingen. Rett inn begge stiftene. Drei snekken til den griper inn."
+        ],
+        [
+          "Наденьте красный блок на ось 7L. Совместите оба штифта с отверстиями. Поверните червяк до зацепления."
+        ],
+        [
+          "Schiebe den roten Block auf die 7L-Achse. Richte beide Stifte aus. Drehe die Schnecke, bis sie eingreift."
+        ]
+      ],
+      "eye": [
+        0.61,
+        -0.52,
+        -1
+      ],
+      "join": [
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82
+      ],
+      "page": 28,
+      "sourceStep": 24,
+      "pull": [
+        [
+          [
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82
+          ],
+          [
+            0,
+            0,
+            -89
+          ]
+        ]
+      ],
+      "second": [
+        -0.742,
+        -0.574,
+        -0.346
+      ]
+    },
+    {
+      "id": "fit-51",
+      "refs": [
+        51
+      ],
+      "text": [
+        [
+          "1 × L beam 3 × 5"
+        ],
+        [
+          "1 × L-bjelke 3 × 5"
+        ],
+        [
+          "1 × Г-балка 3 × 5"
+        ],
+        [
+          "1 × L-Balken 3 × 5"
+        ]
+      ],
+      "eye": [
+        0.67,
+        0.56,
+        -1
+      ],
+      "page": 18,
+      "sourceStep": 25
+    },
+    {
+      "id": "fit-83",
+      "refs": [
+        83
+      ],
+      "text": [
+        [
+          "Turn the black hand a quarter turn for room. Fit the 20-tooth gear. The picture shows the start."
+        ],
+        [
+          "Drei den svarte viseren en kvart omdreining for å få plass. Sett på tannhjulet med 20 tenner. Bildet viser starten."
+        ],
+        [
+          "Поверните чёрную стрелку на четверть оборота. Поставьте шестерню с 20 зубьями. На рисунке начальное положение."
+        ],
+        [
+          "Drehe den schwarzen Zeiger für mehr Platz um eine Vierteldrehung. Stecke das Zahnrad mit 20 Zähnen auf. Das Bild zeigt die Startposition."
+        ]
+      ],
+      "eye": [
+        0.67,
+        0.56,
+        -1
+      ],
+      "page": 29,
+      "sourceStep": 25
+    },
+    {
+      "id": "fit-84",
+      "refs": [
+        84
+      ],
+      "text": [
+        [
+          "1 × L beam 3 × 5"
+        ],
+        [
+          "1 × L-bjelke 3 × 5"
+        ],
+        [
+          "1 × Г-балка 3 × 5"
+        ],
+        [
+          "1 × L-Balken 3 × 5"
+        ]
+      ],
+      "eye": [
+        0.67,
+        0.56,
+        -1
+      ],
+      "page": 29,
+      "sourceStep": 25
+    },
+    {
+      "id": "fit-85",
+      "refs": [
+        85
+      ],
+      "text": [
+        [
+          "1 × Connector 1"
+        ],
+        [
+          "1 × Kobling 1"
+        ],
+        [
+          "1 × Соединитель 1"
+        ],
+        [
+          "1 × Verbinder 1"
+        ]
+      ],
+      "eye": [
+        0.67,
+        0.56,
+        -1
+      ],
+      "page": 30,
+      "sourceStep": 25
+    },
+    {
+      "id": "fit-86",
+      "refs": [
+        86
+      ],
+      "text": [
+        [
+          "Push the cross end in first."
+        ],
+        [
+          "Skyv kryssenden inn først."
+        ],
+        [
+          "Вставьте крестообразный конец первым."
+        ],
+        [
+          "Stecke das Kreuzende zuerst ein."
+        ]
+      ],
+      "eye": [
+        0.67,
+        0.56,
+        -1
+      ],
+      "page": 30,
+      "sourceStep": 25
+    },
+    {
+      "id": "fit-87",
+      "refs": [
+        87
+      ],
+      "text": [
+        [
+          "1 × Connector 1"
+        ],
+        [
+          "1 × Kobling 1"
+        ],
+        [
+          "1 × Соединитель 1"
+        ],
+        [
+          "1 × Verbinder 1"
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        -1
+      ],
+      "page": 31,
+      "sourceStep": 26
+    },
+    {
+      "id": "fit-88",
+      "refs": [
+        88
+      ],
+      "text": [
+        [
+          "Push the cross end in first."
+        ],
+        [
+          "Skyv kryssenden inn først."
+        ],
+        [
+          "Вставьте крестообразный конец первым."
+        ],
+        [
+          "Stecke das Kreuzende zuerst ein."
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        -1
+      ],
+      "page": 31,
+      "sourceStep": 26
+    },
+    {
+      "id": "fit-89-90",
+      "refs": [
+        89,
+        90
+      ],
+      "text": [
+        [
+          "Push both pins in halfway."
+        ],
+        [
+          "Skyv begge stiftene halvveis inn."
+        ],
+        [
+          "Вставьте оба штифта наполовину."
+        ],
+        [
+          "Stecke beide Stifte halb ein."
+        ]
+      ],
+      "eye": [
+        -0.7424038765061042,
+        -0.5735764363510462,
+        -0.346188613058754
+      ],
+      "page": 32,
+      "sourceStep": 26
+    },
+    {
+      "id": "fit-91",
+      "refs": [
+        91
+      ],
+      "text": [
+        [
+          "Fit the end holes of the black beam over the two pins between the uprights."
+        ],
+        [
+          "Sett endehullene i den svarte bjelken på stiftene mellom stolpene."
+        ],
+        [
+          "Наденьте чёрную балку крайними отверстиями на штифты между стойками."
+        ],
+        [
+          "Stecke die Endlöcher des schwarzen Balkens auf die Stifte zwischen den Stützen."
+        ]
+      ],
+      "eye": [
+        -0.7424038765061042,
+        -0.5735764363510462,
+        -0.346188613058754
+      ],
+      "page": 32,
+      "sourceStep": 26,
+      "slide": [
+        [
+          [
+            91
+          ],
+          [
+            -20,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "fit-92-93",
+      "refs": [
+        92,
+        93
+      ],
+      "text": [
+        [
+          "1 × Medium motor"
+        ],
+        [
+          "1 × Mellomstor motor"
+        ],
+        [
+          "1 × Средний мотор"
+        ],
+        [
+          "1 × Mittlerer Motor"
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [],
+      "page": 33,
+      "sourceStep": 27,
+      "chapter": [
+        "Minute motor A",
+        "Minuttmotor A",
+        "Мотор минут A",
+        "Minutenmotor A"
+      ]
+    },
+    {
+      "id": "fit-94",
+      "refs": [
+        94
+      ],
+      "text": [
+        [
+          "Push the cross end in first."
+        ],
+        [
+          "Skyv kryssenden inn først."
+        ],
+        [
+          "Вставьте крестообразный конец первым."
+        ],
+        [
+          "Stecke das Kreuzende zuerst ein."
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        1
+      ],
+      "only": [
+        92,
+        93
+      ],
+      "page": 34,
+      "sourceStep": 28
+    },
+    {
+      "id": "fit-95",
+      "refs": [
+        95
+      ],
+      "text": [
+        [
+          "Build this connector separately."
+        ],
+        [
+          "Bygg denne koblingen for seg."
+        ],
+        [
+          "Соберите этот соединитель отдельно."
+        ],
+        [
+          "Baue diesen Verbinder separat."
+        ]
+      ],
+      "eye": [
+        -0.6710100716628344,
+        -0.5735764363510462,
+        0.4698463103929542
+      ],
+      "only": [],
+      "page": 34,
+      "sourceStep": 28
+    },
+    {
+      "id": "fit-96",
+      "refs": [
+        96
+      ],
+      "text": [
+        [
+          "Push the cross end in first."
+        ],
+        [
+          "Skyv kryssenden inn først."
+        ],
+        [
+          "Вставьте крестообразный конец первым."
+        ],
+        [
+          "Stecke das Kreuzende zuerst ein."
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        1
+      ],
+      "only": [
+        95
+      ],
+      "page": 34,
+      "sourceStep": 28
+    },
+    {
+      "id": "fit-97",
+      "refs": [
+        97
+      ],
+      "text": [
+        [
+          "Push the pin in halfway."
+        ],
+        [
+          "Skyv stiften halvveis inn."
+        ],
+        [
+          "Вставьте штифт наполовину."
+        ],
+        [
+          "Stecke den Stift halb ein."
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        1
+      ],
+      "only": [
+        95,
+        96
+      ],
+      "page": 34,
+      "sourceStep": 28
+    },
+    {
+      "id": "fitting-95",
+      "refs": [],
+      "eye": [
+        -0.67,
+        -0.65,
+        1
+      ],
+      "text": [
+        [
+          "Push the round end into the motor."
+        ],
+        [
+          "Skyv den runde enden inn i motoren."
+        ],
+        [
+          "Вставьте круглый конец в мотор."
+        ],
+        [
+          "Drücke das runde Ende in den Motor."
+        ]
+      ],
+      "join": [
+        95,
+        96,
+        97
+      ],
+      "only": [
+        92,
+        93,
+        94
+      ],
+      "page": 34,
+      "pull": [
+        [
+          [
+            95,
+            96,
+            97
+          ],
+          [
+            0,
+            68,
+            0
+          ]
+        ]
+      ],
+      "second": [
+        -0.656,
+        0.375,
+        0.656
+      ]
+    },
+    {
+      "id": "fit-98",
+      "refs": [
+        98
+      ],
+      "text": [
+        [
+          "1 × Connector 1"
+        ],
+        [
+          "1 × Kobling 1"
+        ],
+        [
+          "1 × Соединитель 1"
+        ],
+        [
+          "1 × Verbinder 1"
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        1
+      ],
+      "only": [
+        92,
+        93,
+        94,
+        95,
+        96,
+        97
+      ],
+      "page": 35,
+      "sourceStep": 29
+    },
+    {
+      "id": "fit-99",
+      "refs": [
+        99
+      ],
+      "text": [
+        [
+          "Push the cross end in first."
+        ],
+        [
+          "Skyv kryssenden inn først."
+        ],
+        [
+          "Вставьте крестообразный конец первым."
+        ],
+        [
+          "Stecke das Kreuzende zuerst ein."
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        1
+      ],
+      "only": [
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98
+      ],
+      "page": 35,
+      "sourceStep": 29
+    },
+    {
+      "id": "fit-100",
+      "refs": [
+        100
+      ],
+      "text": [
+        [
+          "1 × Frame 5 × 7"
+        ],
+        [
+          "1 × Ramme 5 × 7"
+        ],
+        [
+          "1 × Рама 5 × 7"
+        ],
+        [
+          "1 × Rahmen 5 × 7"
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [],
+      "page": 36,
+      "sourceStep": 30
+    },
+    {
+      "id": "fit-101-102",
+      "refs": [
+        101,
+        102
+      ],
+      "text": [
+        [
+          "Push both pins in halfway."
+        ],
+        [
+          "Skyv begge stiftene halvveis inn."
+        ],
+        [
+          "Вставьте оба штифта наполовину."
+        ],
+        [
+          "Stecke beide Stifte halb ein."
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        100
+      ],
+      "page": 36,
+      "sourceStep": 30,
+      "second": [
+        0.7424038765061041,
+        -0.573576436351046,
+        0.34618861305875415
+      ]
+    },
+    {
+      "id": "fit-103-104",
+      "refs": [
+        103,
+        104
+      ],
+      "text": [
+        [
+          "Push the short end in first."
+        ],
+        [
+          "Skyv den korte enden inn først."
+        ],
+        [
+          "Вставьте короткий конец первым."
+        ],
+        [
+          "Stecke das kurze Ende zuerst ein."
+        ]
+      ],
+      "eye": [
+        0.8160349234517084,
+        -0.573576436351046,
+        -0.07139380484326971
+      ],
+      "only": [
+        100,
+        101,
+        102
+      ],
+      "page": 36,
+      "sourceStep": 30
+    },
+    {
+      "id": "fit-105",
+      "refs": [
+        105
+      ],
+      "text": [
+        [
+          "1 × Right-angle cross block"
+        ],
+        [
+          "1 × Rettvinklet krysskobling"
+        ],
+        [
+          "1 × Угловой блок"
+        ],
+        [
+          "1 × Winkelblock"
+        ]
+      ],
+      "eye": [
+        -0.38379754864872856,
+        -0.7431448254773942,
+        -0.5481197040951914
+      ],
+      "only": [
+        100,
+        101,
+        102,
+        103,
+        104
+      ],
+      "page": 37,
+      "sourceStep": 31
+    },
+    {
+      "id": "fit-106",
+      "refs": [
+        106
+      ],
+      "text": [
+        [
+          "1 × Right-angle cross block"
+        ],
+        [
+          "1 × Rettvinklet krysskobling"
+        ],
+        [
+          "1 × Угловой блок"
+        ],
+        [
+          "1 × Winkelblock"
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105
+      ],
+      "page": 37,
+      "sourceStep": 31
+    },
+    {
+      "id": "fit-107-108",
+      "refs": [
+        107,
+        108
+      ],
+      "text": [
+        [
+          "2 × Notched axle 2L"
+        ],
+        [
+          "2 × Aksling 2L med spor"
+        ],
+        [
+          "2 × Ось 2L с пазами"
+        ],
+        [
+          "2 × Achse 2L mit Kerben"
+        ]
+      ],
+      "eye": [
+        0.3461886130587542,
+        -0.573576436351046,
+        -0.7424038765061041
+      ],
+      "only": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106
+      ],
+      "page": 37,
+      "sourceStep": 31
+    },
+    {
+      "id": "fit-109",
+      "refs": [
+        109
+      ],
+      "text": [
+        [
+          "1 × Beam 5L"
+        ],
+        [
+          "1 × Bjelke 5L"
+        ],
+        [
+          "1 × Балка 5L"
+        ],
+        [
+          "1 × Balken 5L"
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108
+      ],
+      "page": 37,
+      "sourceStep": 31
+    },
+    {
+      "id": "join-100-109",
+      "refs": [],
+      "text": [
+        [
+          "Join the completed frame to the medium motor. Align the blue pin from the elbow with its frame hole."
+        ],
+        [
+          "Fest den ferdige rammen på motoren. Rett inn den blå stiften fra vinkelkoblingen med hullet i rammen."
+        ],
+        [
+          "Соедините готовую раму со средним мотором. Совместите синий штифт уголка с отверстием рамы."
+        ],
+        [
+          "Setze den fertigen Rahmen an den Motor. Richte den blauen Stift des Winkelverbinders am Rahmenloch aus."
+        ]
+      ],
+      "eye": [
+        -0.67,
+        0.56,
+        1
+      ],
+      "only": [
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99
+      ],
+      "join": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109
+      ],
+      "page": 38,
+      "sourceStep": 32,
+      "second": [
+        -0.714180282262391,
+        0.6156614753256583,
+        -0.3330277349222512
+      ]
+    },
+    {
+      "id": "fit-110",
+      "refs": [
+        110
+      ],
+      "text": [
+        [
+          "Push the short end in first."
+        ],
+        [
+          "Skyv den korte enden inn først."
+        ],
+        [
+          "Вставьте короткий конец первым."
+        ],
+        [
+          "Stecke das kurze Ende zuerst ein."
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        1
+      ],
+      "only": [
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109
+      ],
+      "page": 39,
+      "sourceStep": 33
+    },
+    {
+      "id": "fit-111-112",
+      "refs": [
+        111,
+        112
+      ],
+      "text": [
+        [
+          "Push both pins in halfway."
+        ],
+        [
+          "Skyv begge stiftene halvveis inn."
+        ],
+        [
+          "Вставьте оба штифта наполовину."
+        ],
+        [
+          "Stecke beide Stifte halb ein."
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        1
+      ],
+      "only": [
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110
+      ],
+      "page": 39,
+      "sourceStep": 33
+    },
+    {
+      "id": "fit-113",
+      "refs": [
+        113
+      ],
+      "text": [
+        [
+          "Push the pin in halfway."
+        ],
+        [
+          "Skyv stiften halvveis inn."
+        ],
+        [
+          "Вставьте штифт наполовину."
+        ],
+        [
+          "Stecke den Stift halb ein."
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        1
+      ],
+      "only": [
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112
+      ],
+      "page": 39,
+      "sourceStep": 33
+    },
+    {
+      "id": "fit-114",
+      "refs": [
+        114
+      ],
+      "text": [
+        [
+          "1 × Beam 7L"
+        ],
+        [
+          "1 × Bjelke 7L"
+        ],
+        [
+          "1 × Балка 7L"
+        ],
+        [
+          "1 × Balken 7L"
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        1
+      ],
+      "only": [
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113
+      ],
+      "page": 39,
+      "sourceStep": 33
+    },
+    {
+      "id": "fit-115",
+      "refs": [
+        115
+      ],
+      "text": [
+        [
+          "Build the top link separately."
+        ],
+        [
+          "Bygg den øvre koblingen for seg."
+        ],
+        [
+          "Соберите верхний узел отдельно."
+        ],
+        [
+          "Baue die obere Verbindung separat."
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        1
+      ],
+      "only": [],
+      "page": 40,
+      "sourceStep": 34
+    },
+    {
+      "id": "fit-116",
+      "refs": [
+        116
+      ],
+      "text": [
+        [
+          "Push the pin in halfway."
+        ],
+        [
+          "Skyv stiften halvveis inn."
+        ],
+        [
+          "Вставьте штифт наполовину."
+        ],
+        [
+          "Stecke den Stift halb ein."
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        1
+      ],
+      "only": [
+        115
+      ],
+      "page": 40,
+      "sourceStep": 34
+    },
+    {
+      "id": "fit-117",
+      "refs": [
+        117
+      ],
+      "text": [
+        [
+          "1 × Notched axle 2L"
+        ],
+        [
+          "1 × Aksling 2L med spor"
+        ],
+        [
+          "1 × Ось 2L с пазами"
+        ],
+        [
+          "1 × Achse 2L mit Kerben"
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        1
+      ],
+      "only": [
+        115,
+        116
+      ],
+      "page": 40,
+      "sourceStep": 34
+    },
+    {
+      "id": "fit-118",
+      "refs": [
+        118
+      ],
+      "text": [
+        [
+          "1 × Connector 2"
+        ],
+        [
+          "1 × Kobling 2"
+        ],
+        [
+          "1 × Соединитель 2"
+        ],
+        [
+          "1 × Verbinder 2"
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        1
+      ],
+      "only": [
+        115,
+        116,
+        117
+      ],
+      "page": 40,
+      "sourceStep": 34,
+      "second": [
+        -0.7424038765061042,
+        -0.5735764363510462,
+        -0.346188613058754
+      ]
+    },
+    {
+      "id": "fit-119",
+      "refs": [
+        119
+      ],
+      "text": [
+        [
+          "Push the cross end in first."
+        ],
+        [
+          "Skyv kryssenden inn først."
+        ],
+        [
+          "Вставьте крестообразный конец первым."
+        ],
+        [
+          "Stecke das Kreuzende zuerst ein."
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        1
+      ],
+      "only": [
+        115,
+        116,
+        117,
+        118
+      ],
+      "page": 40,
+      "sourceStep": 34
+    },
+    {
+      "id": "upper-link",
+      "refs": [],
+      "eye": [
+        -0.67,
+        -0.65,
+        1
+      ],
+      "text": [
+        [
+          "Lower this link onto the blue pin and the black beam."
+        ],
+        [
+          "Senk koblingen ned på den blå stiften og den svarte bjelken."
+        ],
+        [
+          "Опустите этот узел на синий штифт и чёрную балку."
+        ],
+        [
+          "Senke diese Baugruppe auf den blauen Stift und den schwarzen Balken."
+        ]
+      ],
+      "join": [
+        115,
+        116,
+        117,
+        118,
+        119
+      ],
+      "only": [
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114
+      ],
+      "page": 40,
+      "pull": [
+        [
+          [
+            115,
+            116,
+            117,
+            118,
+            119
+          ],
+          [
+            0,
+            -82,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "fit-120",
+      "refs": [
+        120
+      ],
+      "text": [
+        [
+          "Build this connector separately."
+        ],
+        [
+          "Bygg denne koblingen for seg."
+        ],
+        [
+          "Соберите этот соединитель отдельно."
+        ],
+        [
+          "Baue diesen Verbinder separat."
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [],
+      "page": 41,
+      "sourceStep": 35
+    },
+    {
+      "id": "fit-121",
+      "refs": [
+        121
+      ],
+      "text": [
+        [
+          "Push the cross end in first."
+        ],
+        [
+          "Skyv kryssenden inn først."
+        ],
+        [
+          "Вставьте крестообразный конец первым."
+        ],
+        [
+          "Stecke das Kreuzende zuerst ein."
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        120
+      ],
+      "page": 41,
+      "sourceStep": 35
+    },
+    {
+      "id": "fit-122",
+      "refs": [
+        122
+      ],
+      "text": [
+        [
+          "Push the pin in halfway."
+        ],
+        [
+          "Skyv stiften halvveis inn."
+        ],
+        [
+          "Вставьте штифт наполовину."
+        ],
+        [
+          "Stecke den Stift halb ein."
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        120,
+        121
+      ],
+      "page": 41,
+      "sourceStep": 35
+    },
+    {
+      "id": "fitting-120",
+      "refs": [],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "text": [
+        [
+          "Push the round end into the motor."
+        ],
+        [
+          "Skyv den runde enden inn i motoren."
+        ],
+        [
+          "Вставьте круглый конец в мотор."
+        ],
+        [
+          "Drücke das runde Ende in den Motor."
+        ]
+      ],
+      "join": [
+        120,
+        121,
+        122
+      ],
+      "only": [
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119
+      ],
+      "page": 41,
+      "pull": [
+        [
+          [
+            120,
+            121,
+            122
+          ],
+          [
+            0,
+            -68,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "fit-123-124",
+      "refs": [
+        123,
+        124
+      ],
+      "text": [
+        [
+          "Push the round end in first."
+        ],
+        [
+          "Skyv den runde enden inn først."
+        ],
+        [
+          "Вставьте круглый конец первым."
+        ],
+        [
+          "Stecke das runde Ende zuerst ein."
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122
+      ],
+      "page": 42,
+      "sourceStep": 36
+    },
+    {
+      "id": "fit-125",
+      "refs": [
+        125
+      ],
+      "text": [
+        [
+          "1 × Axle 3L"
+        ],
+        [
+          "1 × Aksling 3L"
+        ],
+        [
+          "1 × Ось 3L"
+        ],
+        [
+          "1 × Achse 3L"
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124
+      ],
+      "page": 42,
+      "sourceStep": 36,
+      "detail": {
+        "kind": "cutaway",
+        "axis": 125,
+        "show": [
+          92,
+          93
+        ],
+        "eye": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "fit-126",
+      "refs": [
+        126
+      ],
+      "text": [
+        [
+          "1 × Double joint"
+        ],
+        [
+          "1 × Dobbeltledd"
+        ],
+        [
+          "1 × Двойной шарнир"
+        ],
+        [
+          "1 × Doppelgelenk"
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125
+      ],
+      "page": 42,
+      "sourceStep": 36,
+      "second": [
+        0.7424038765061041,
+        -0.573576436351046,
+        0.34618861305875415
+      ]
+    },
+    {
+      "id": "fit-127",
+      "refs": [
+        127
+      ],
+      "text": [
+        [
+          "1 × Bevel gear 12T"
+        ],
+        [
+          "1 × Konisk tannhjul 12T"
+        ],
+        [
+          "1 × Коническая шестерня 12T"
+        ],
+        [
+          "1 × Kegelrad 12Z"
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126
+      ],
+      "page": 43,
+      "sourceStep": 37
+    },
+    {
+      "id": "fit-128",
+      "refs": [
+        128
+      ],
+      "text": [
+        [
+          "Hold the bevel gear beside the small one. The teeth face each other."
+        ],
+        [
+          "Hold tannhjulet ved siden av det lille. Tennene skal møtes."
+        ],
+        [
+          "Держите коническую шестерню рядом с малой. Зубья направлены друг к другу."
+        ],
+        [
+          "Halte das Kegelrad neben das kleine Rad. Die Zähne zeigen zueinander."
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127
+      ],
+      "page": 43,
+      "sourceStep": 37
+    },
+    {
+      "id": "fit-129-130",
+      "refs": [
+        129,
+        130
+      ],
+      "text": [
+        [
+          "Hold two half bushes in the outer gap until the axle goes through."
+        ],
+        [
+          "Hold to halve hylser i det ytre gapet til akslingen går gjennom."
+        ],
+        [
+          "Держите две полувтулки во внешнем зазоре до установки оси."
+        ],
+        [
+          "Halte zwei halbe Buchsen außen in der Lücke, bis die Achse durchgeht."
+        ]
+      ],
+      "eye": [
+        0.3461886130587542,
+        -0.573576436351046,
+        -0.7424038765061041
+      ],
+      "only": [
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128
+      ],
+      "page": 44,
+      "sourceStep": 37
+    },
+    {
+      "id": "fit-131",
+      "refs": [
+        131
+      ],
+      "text": [
+        [
+          "Place the last half bush beside the gear. Line up all four cross holes."
+        ],
+        [
+          "Legg den siste halve hylsen inntil tannhjulet. Rett inn alle fire krysshullene."
+        ],
+        [
+          "Поставьте последнюю полувтулку рядом с шестернёй. Совместите все четыре крестообразных отверстия."
+        ],
+        [
+          "Lege die letzte halbe Buchse ans Zahnrad. Richte alle vier Kreuzlöcher aus."
+        ]
+      ],
+      "eye": [
+        0.3461886130587542,
+        -0.573576436351046,
+        -0.7424038765061041
+      ],
+      "only": [
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130
+      ],
+      "page": 44,
+      "sourceStep": 37
+    },
+    {
+      "id": "join-92-131",
+      "refs": [],
+      "text": [
+        [
+          "Slide the motor unit onto the axle through the bevel gear and three bushes. Press in both black pins."
+        ],
+        [
+          "Skyv motorenheten på akslingen gjennom det koniske tannhjulet og tre hylser. Trykk inn begge svarte stiftene."
+        ],
+        [
+          "Наденьте узел мотора на ось через коническую шестерню и три втулки. Вдавите оба чёрных штифта."
+        ],
+        [
+          "Schiebe die Motoreinheit über das Kegelrad und drei Buchsen auf die Achse. Drücke beide schwarzen Stifte ein."
+        ]
+      ],
+      "eye": [
+        0.3837975486487285,
+        -0.7431448254773942,
+        0.5481197040951914
+      ],
+      "join": [
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131
+      ],
+      "page": 45,
+      "sourceStep": 38,
+      "second": [
+        -0.391844828931057,
+        -0.374606593415912,
+        0.8403139474085363
+      ]
+    },
+    {
+      "id": "fit-132",
+      "refs": [
+        132
+      ],
+      "text": [
+        [
+          "Start a separate unit with this blue pin."
+        ],
+        [
+          "Begynn en ny del med denne blå stiften."
+        ],
+        [
+          "Начните отдельный узел с этого синего штифта."
+        ],
+        [
+          "Beginne eine eigene Baugruppe mit diesem blauen Stift."
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [],
+      "page": 46,
+      "sourceStep": 39,
+      "chapter": [
+        "Hour motor B",
+        "Timemotor B",
+        "Мотор часов B",
+        "Stundenmotor B"
+      ]
+    },
+    {
+      "id": "fit-133",
+      "refs": [
+        133
+      ],
+      "text": [
+        [
+          "1 × Beam 3L"
+        ],
+        [
+          "1 × Bjelke 3L"
+        ],
+        [
+          "1 × Балка 3L"
+        ],
+        [
+          "1 × Balken 3L"
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        132
+      ],
+      "page": 46,
+      "sourceStep": 39
+    },
+    {
+      "id": "fit-134",
+      "refs": [
+        134
+      ],
+      "text": [
+        [
+          "1 × Beam 3L"
+        ],
+        [
+          "1 × Bjelke 3L"
+        ],
+        [
+          "1 × Балка 3L"
+        ],
+        [
+          "1 × Balken 3L"
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        132,
+        133
+      ],
+      "page": 46,
+      "sourceStep": 39
+    },
+    {
+      "id": "fit-135",
+      "refs": [
+        135
+      ],
+      "text": [
+        [
+          "Push the short end in first."
+        ],
+        [
+          "Skyv den korte enden inn først."
+        ],
+        [
+          "Вставьте короткий конец первым."
+        ],
+        [
+          "Stecke das kurze Ende zuerst ein."
+        ]
+      ],
+      "eye": [
+        -0.38379754864872856,
+        -0.7431448254773942,
+        -0.5481197040951914
+      ],
+      "only": [
+        132,
+        133,
+        134
+      ],
+      "page": 46,
+      "sourceStep": 39
+    },
+    {
+      "id": "fit-136",
+      "refs": [
+        136
+      ],
+      "text": [
+        [
+          "1 × Double bend 3 × 3.8 × 7"
+        ],
+        [
+          "1 × Dobbeltbøyd bjelke 3 × 3,8 × 7"
+        ],
+        [
+          "1 × Дважды согнутая балка 3 × 3,8 × 7"
+        ],
+        [
+          "1 × Doppelwinkelbalken 3 × 3,8 × 7"
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        132,
+        133,
+        134,
+        135
+      ],
+      "page": 47,
+      "sourceStep": 40
+    },
+    {
+      "id": "fit-137",
+      "refs": [
+        137
+      ],
+      "text": [
+        [
+          "1 × Beam 3L"
+        ],
+        [
+          "1 × Bjelke 3L"
+        ],
+        [
+          "1 × Балка 3L"
+        ],
+        [
+          "1 × Balken 3L"
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        132,
+        133,
+        134,
+        135,
+        136
+      ],
+      "page": 47,
+      "sourceStep": 40
+    },
+    {
+      "id": "fit-138",
+      "refs": [
+        138
+      ],
+      "text": [
+        [
+          "1 × Axle 4L with stop"
+        ],
+        [
+          "1 × Aksling 4L med stopp"
+        ],
+        [
+          "1 × Ось 4L с упором"
+        ],
+        [
+          "1 × Achse 4L mit Anschlag"
+        ]
+      ],
+      "eye": [
+        -0.34618861305875404,
+        -0.5735764363510462,
+        0.7424038765061042
+      ],
+      "only": [
+        132,
+        133,
+        134,
+        135,
+        136,
+        137
+      ],
+      "page": 48,
+      "sourceStep": 41
+    },
+    {
+      "id": "fit-139-140",
+      "refs": [
+        139,
+        140
+      ],
+      "text": [
+        [
+          "Push the short end in first."
+        ],
+        [
+          "Skyv den korte enden inn først."
+        ],
+        [
+          "Вставьте короткий конец первым."
+        ],
+        [
+          "Stecke das kurze Ende zuerst ein."
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        1
+      ],
+      "only": [
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138
+      ],
+      "page": 48,
+      "sourceStep": 41
+    },
+    {
+      "id": "fit-141",
+      "refs": [
+        141
+      ],
+      "text": [
+        [
+          "Slide the axle in until it is flush on the far side. Leave two hole widths beside the pins."
+        ],
+        [
+          "Skyv akslingen inn til den flukter på baksiden. La to hullbredder stå igjen ved stiftene."
+        ],
+        [
+          "Вставьте ось заподлицо с обратной стороной. Рядом со штифтами оставьте два деления."
+        ],
+        [
+          "Schiebe die Achse hinten bündig ein. Lass neben den Stiften zwei Lochbreiten frei."
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        1
+      ],
+      "only": [
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140
+      ],
+      "page": 48,
+      "sourceStep": 41
+    },
+    {
+      "id": "fit-142-143",
+      "refs": [
+        142,
+        143
+      ],
+      "text": [
+        [
+          "Press the two marked holes onto the blue pins. Leave the grey axle free."
+        ],
+        [
+          "Trykk de to merkede hullene på de blå stiftene. La den grå akslingen være fri."
+        ],
+        [
+          "Наденьте мотор отмеченными отверстиями на синие штифты. Оставьте серую ось свободной."
+        ],
+        [
+          "Drücke die markierten Löcher auf die blauen Stifte. Lass die graue Achse frei."
+        ]
+      ],
+      "eye": [
+        0.54,
+        0.69,
+        0.81
+      ],
+      "only": [
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141
+      ],
+      "page": 49,
+      "sourceStep": 42,
+      "second": [
+        0.64,
+        0.41,
+        -0.8
+      ]
+    },
+    {
+      "id": "fit-144",
+      "refs": [
+        144
+      ],
+      "text": [
+        [
+          "Fit the black beam over both pins and the axle."
+        ],
+        [
+          "Sett den svarte bjelken på begge stiftene og akslingen."
+        ],
+        [
+          "Наденьте чёрную балку на оба штифта и ось."
+        ],
+        [
+          "Stecke den schwarzen Balken auf beide Stifte und die Achse."
+        ]
+      ],
+      "eye": [
+        0.86,
+        0.53,
+        0.65
+      ],
+      "only": [
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143
+      ],
+      "page": 50,
+      "sourceStep": 42
+    },
+    {
+      "id": "fit-145-146",
+      "refs": [
+        145,
+        146
+      ],
+      "text": [
+        [
+          "Push both pins in halfway."
+        ],
+        [
+          "Skyv begge stiftene halvveis inn."
+        ],
+        [
+          "Вставьте оба штифта наполовину."
+        ],
+        [
+          "Stecke beide Stifte halb ein."
+        ]
+      ],
+      "eye": [
+        -0.4161977407267832,
+        -0.17364817766693036,
+        0.8925389352890302
+      ],
+      "only": [
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144
+      ],
+      "page": 51,
+      "sourceStep": 42
+    },
+    {
+      "id": "fit-147",
+      "refs": [
+        147
+      ],
+      "text": [
+        [
+          "1 × Cross block 3 × 2"
+        ],
+        [
+          "1 × Krysskobling 3 × 2"
+        ],
+        [
+          "1 × Блок 3 × 2"
+        ],
+        [
+          "1 × Kreuzblock 3 × 2"
+        ]
+      ],
+      "eye": [
+        0.67,
+        0.56,
+        1
+      ],
+      "only": [
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146
+      ],
+      "page": 52,
+      "sourceStep": 43
+    },
+    {
+      "id": "fit-148",
+      "refs": [
+        148
+      ],
+      "text": [
+        [
+          "Slide in the axle. Leave one hole width on each side."
+        ],
+        [
+          "Skyv inn akslingen. La én hullbredde stå igjen på hver side."
+        ],
+        [
+          "Вставьте ось. Оставьте по одному делению с каждой стороны."
+        ],
+        [
+          "Schiebe die Achse ein. Lass auf jeder Seite eine Lochbreite frei."
+        ]
+      ],
+      "eye": [
+        0.67,
+        0.56,
+        1
+      ],
+      "only": [
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147
+      ],
+      "page": 53,
+      "sourceStep": 43,
+      "detail": {
+        "kind": "cutaway",
+        "axis": 148,
+        "show": [
+          147
+        ],
+        "eye": [
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "fit-149",
+      "refs": [
+        149
+      ],
+      "text": [
+        [
+          "1 × Cross block, two axle holes"
+        ],
+        [
+          "1 × Krysskobling med to akselhull"
+        ],
+        [
+          "1 × Блок с двумя отверстиями для осей"
+        ],
+        [
+          "1 × Kreuzblock mit zwei Achslöchern"
+        ]
+      ],
+      "eye": [
+        0.67,
+        0.56,
+        1
+      ],
+      "only": [
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148
+      ],
+      "page": 54,
+      "sourceStep": 43
+    },
+    {
+      "id": "fit-150",
+      "refs": [
+        150
+      ],
+      "text": [
+        [
+          "Push the axle in until it is flush with the left side of the red block."
+        ],
+        [
+          "Skyv akslingen inn til den flukter med venstre side av den røde klossen."
+        ],
+        [
+          "Вставьте ось заподлицо с левой стороной красного блока."
+        ],
+        [
+          "Schiebe die Achse ein, bis sie links am roten Block bündig ist."
+        ]
+      ],
+      "eye": [
+        0.67,
+        0.56,
+        1
+      ],
+      "only": [
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149
+      ],
+      "page": 54,
+      "sourceStep": 43
+    },
+    {
+      "id": "fit-151",
+      "refs": [
+        151
+      ],
+      "text": [
+        [
+          "1 × Cross block, two axle holes"
+        ],
+        [
+          "1 × Krysskobling med to akselhull"
+        ],
+        [
+          "1 × Блок с двумя отверстиями для осей"
+        ],
+        [
+          "1 × Kreuzblock mit zwei Achslöchern"
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        1
+      ],
+      "only": [
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150
+      ],
+      "page": 55,
+      "sourceStep": 44
+    },
+    {
+      "id": "fit-152",
+      "refs": [
+        152
+      ],
+      "text": [
+        [
+          "Push the round end in first."
+        ],
+        [
+          "Skyv den runde enden inn først."
+        ],
+        [
+          "Вставьте круглый конец первым."
+        ],
+        [
+          "Stecke das runde Ende zuerst ein."
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        1
+      ],
+      "only": [
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151
+      ],
+      "page": 56,
+      "sourceStep": 44
+    },
+    {
+      "id": "fit-153",
+      "refs": [
+        153
+      ],
+      "text": [
+        [
+          "1 × Axle connector"
+        ],
+        [
+          "1 × Akselkobling"
+        ],
+        [
+          "1 × Муфта оси"
+        ],
+        [
+          "1 × Achsverbinder"
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        1
+      ],
+      "only": [
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152
+      ],
+      "page": 57,
+      "sourceStep": 44
+    },
+    {
+      "id": "fit-154",
+      "refs": [
+        154
+      ],
+      "text": [
+        [
+          "Push the cross end in first."
+        ],
+        [
+          "Skyv kryssenden inn først."
+        ],
+        [
+          "Вставьте крестообразный конец первым."
+        ],
+        [
+          "Stecke das Kreuzende zuerst ein."
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        1
+      ],
+      "only": [
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153
+      ],
+      "page": 58,
+      "sourceStep": 45
+    },
+    {
+      "id": "fit-155-156",
+      "refs": [
+        155,
+        156
+      ],
+      "text": [
+        [
+          "Push both pins in halfway."
+        ],
+        [
+          "Skyv begge stiftene halvveis inn."
+        ],
+        [
+          "Вставьте оба штифта наполовину."
+        ],
+        [
+          "Stecke beide Stifte halb ein."
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        1
+      ],
+      "only": [
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154
+      ],
+      "page": 59,
+      "sourceStep": 45
+    },
+    {
+      "id": "fit-157",
+      "refs": [
+        157
+      ],
+      "text": [
+        [
+          "Keep the long arm upright. Fit the corner hole and the next hole over the pins."
+        ],
+        [
+          "Hold den lange armen opp. Sett hjørnehullet og neste hull på stiftene."
+        ],
+        [
+          "Направьте длинную часть вверх. Наденьте угловое и соседнее отверстия на штифты."
+        ],
+        [
+          "Halte den langen Arm aufrecht. Stecke das Eckloch und das nächste Loch auf die Stifte."
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        1
+      ],
+      "only": [
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156
+      ],
+      "page": 60,
+      "sourceStep": 45
+    },
+    {
+      "id": "fit-158",
+      "refs": [
+        158
+      ],
+      "text": [
+        [
+          "Push the long end in first."
+        ],
+        [
+          "Skyv den lange enden inn først."
+        ],
+        [
+          "Вставьте длинный конец первым."
+        ],
+        [
+          "Stecke das lange Ende zuerst ein."
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        1
+      ],
+      "only": [
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157
+      ],
+      "page": 61,
+      "sourceStep": 46
+    },
+    {
+      "id": "fit-159",
+      "refs": [
+        159
+      ],
+      "text": [
+        [
+          "1 × Beam 2L"
+        ],
+        [
+          "1 × Bjelke 2L"
+        ],
+        [
+          "1 × Балка 2L"
+        ],
+        [
+          "1 × Balken 2L"
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        1
+      ],
+      "only": [
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158
+      ],
+      "page": 62,
+      "sourceStep": 46
+    },
+    {
+      "id": "fit-160",
+      "refs": [
+        160
+      ],
+      "text": [
+        [
+          "Slide the axle in until it is flush with the front of the 2L beam."
+        ],
+        [
+          "Skyv akslingen inn til den flukter med forsiden av 2L-bjelken."
+        ],
+        [
+          "Вставьте ось заподлицо с передней стороной балки 2L."
+        ],
+        [
+          "Schiebe die Achse vorne bündig in den 2L-Balken."
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        1
+      ],
+      "only": [
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159
+      ],
+      "page": 63,
+      "sourceStep": 46
+    },
+    {
+      "id": "fit-161",
+      "refs": [
+        161
+      ],
+      "text": [
+        [
+          "1 × Cross block 3 × 2"
+        ],
+        [
+          "1 × Krysskobling 3 × 2"
+        ],
+        [
+          "1 × Блок 3 × 2"
+        ],
+        [
+          "1 × Kreuzblock 3 × 2"
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        1
+      ],
+      "only": [
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160
+      ],
+      "page": 64,
+      "sourceStep": 47
+    },
+    {
+      "id": "fit-162",
+      "refs": [
+        162
+      ],
+      "text": [
+        [
+          "1 × Beam 2L"
+        ],
+        [
+          "1 × Bjelke 2L"
+        ],
+        [
+          "1 × Балка 2L"
+        ],
+        [
+          "1 × Balken 2L"
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        1
+      ],
+      "only": [
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161
+      ],
+      "page": 65,
+      "sourceStep": 47
+    },
+    {
+      "id": "fit-163-164",
+      "refs": [
+        163,
+        164
+      ],
+      "text": [
+        [
+          "Push the long end in first."
+        ],
+        [
+          "Skyv den lange enden inn først."
+        ],
+        [
+          "Вставьте длинный конец первым."
+        ],
+        [
+          "Stecke das lange Ende zuerst ein."
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        1
+      ],
+      "only": [
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162
+      ],
+      "page": 66,
+      "sourceStep": 47
+    },
+    {
+      "id": "fit-165",
+      "refs": [
+        165
+      ],
+      "text": [
+        [
+          "Fit the rechargeable pack or six AA cells first. See the close-up for the pins."
+        ],
+        [
+          "Sett inn batteripakken eller seks AA-batterier først. Se stiftene i nærbildet."
+        ],
+        [
+          "Сначала вставьте аккумулятор или шесть батареек AA. Штифты видны крупным планом."
+        ],
+        [
+          "Setze zuerst den Akku oder sechs AA-Batterien ein. Das Detail zeigt die Stifte."
+        ]
+      ],
+      "eye": [
+        -0.83,
+        -0.43,
+        1
+      ],
+      "page": 68,
+      "sourceStep": 48,
+      "second": [
+        -0.7424038765061042,
+        -0.5735764363510462,
+        -0.346188613058754
+      ]
+    },
+    {
+      "id": "join-132-164",
+      "refs": [],
+      "text": [
+        [
+          "Join the two units at the marked holes."
+        ],
+        [
+          "Sett sammen de to delene ved de merkede hullene."
+        ],
+        [
+          "Соедините узлы по отмеченным отверстиям."
+        ],
+        [
+          "Verbinde die Baugruppen an den markierten Löchern."
+        ]
+      ],
+      "eye": [
+        -1,
+        -0.4,
+        0.71
+      ],
+      "join": [
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164
+      ],
+      "page": 67,
+      "sourceStep": 49,
+      "second": [
+        0.3837975486487285,
+        -0.7431448254773942,
+        0.5481197040951914
+      ]
+    },
+    {
+      "id": "fit-166",
+      "refs": [
+        166
+      ],
+      "text": [
+        [
+          "1 × Four-pin block"
+        ],
+        [
+          "1 × Kloss med fire stifter"
+        ],
+        [
+          "1 × Блок с четырьмя штифтами"
+        ],
+        [
+          "1 × Vierstiftblock"
+        ]
+      ],
+      "eye": [
+        -1,
+        -0.4,
+        0.71
+      ],
+      "page": 69,
+      "sourceStep": 49,
+      "slide": [
+        [
+          [
+            166
+          ],
+          [
+            -65,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "fit-167",
+      "refs": [
+        167
+      ],
+      "text": [
+        [
+          "1 × Four-pin block"
+        ],
+        [
+          "1 × Kloss med fire stifter"
+        ],
+        [
+          "1 × Блок с четырьмя штифтами"
+        ],
+        [
+          "1 × Vierstiftblock"
+        ]
+      ],
+      "eye": [
+        -1,
+        -0.4,
+        0.71
+      ],
+      "page": 70,
+      "sourceStep": 49,
+      "slide": [
+        [
+          [
+            167
+          ],
+          [
+            -65,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "fit-168",
+      "refs": [
+        168
+      ],
+      "text": [
+        [
+          "1 × Beam 3L"
+        ],
+        [
+          "1 × Bjelke 3L"
+        ],
+        [
+          "1 × Балка 3L"
+        ],
+        [
+          "1 × Balken 3L"
+        ]
+      ],
+      "eye": [
+        -0.67,
+        0.56,
+        1
+      ],
+      "page": 71,
+      "sourceStep": 50,
+      "slide": [
+        [
+          [
+            168
+          ],
+          [
+            0,
+            -56,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "fit-169",
+      "refs": [
+        169
+      ],
+      "text": [
+        [
+          "1 × Beam 3L"
+        ],
+        [
+          "1 × Bjelke 3L"
+        ],
+        [
+          "1 × Балка 3L"
+        ],
+        [
+          "1 × Balken 3L"
+        ]
+      ],
+      "eye": [
+        -0.67,
+        0.56,
+        1
+      ],
+      "page": 71,
+      "sourceStep": 50,
+      "slide": [
+        [
+          [
+            169
+          ],
+          [
+            0,
+            56,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "fit-170",
+      "refs": [
+        170
+      ],
+      "text": [
+        [
+          "1 × Cross block, one axle hole"
+        ],
+        [
+          "1 × Krysskobling med ett akselhull"
+        ],
+        [
+          "1 × Блок с одним отверстием для оси"
+        ],
+        [
+          "1 × Kreuzblock mit einem Achsloch"
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [],
+      "page": 72,
+      "sourceStep": 51,
+      "chapter": [
+        "Stand and touch sensor",
+        "Stativ og trykksensor",
+        "Подставка и датчик касания",
+        "Ständer und Berührungssensor"
+      ]
+    },
+    {
+      "id": "fit-171",
+      "refs": [
+        171
+      ],
+      "text": [
+        [
+          "Push the axle in until it is flush on the right."
+        ],
+        [
+          "Skyv akslingen inn til den flukter på høyre side."
+        ],
+        [
+          "Вставьте ось заподлицо с правой стороной."
+        ],
+        [
+          "Schiebe die Achse rechts bündig ein."
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        170
+      ],
+      "page": 72,
+      "sourceStep": 51
+    },
+    {
+      "id": "fit-172",
+      "refs": [
+        172
+      ],
+      "text": [
+        [
+          "1 × Cross block, one axle hole"
+        ],
+        [
+          "1 × Krysskobling med ett akselhull"
+        ],
+        [
+          "1 × Блок с одним отверстием для оси"
+        ],
+        [
+          "1 × Kreuzblock mit einem Achsloch"
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        170,
+        171
+      ],
+      "page": 72,
+      "sourceStep": 51
+    },
+    {
+      "id": "fit-173",
+      "refs": [
+        173
+      ],
+      "text": [
+        [
+          "1 × Cross block, one axle hole"
+        ],
+        [
+          "1 × Krysskobling med ett akselhull"
+        ],
+        [
+          "1 × Блок с одним отверстием для оси"
+        ],
+        [
+          "1 × Kreuzblock mit einem Achsloch"
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        170,
+        171,
+        172
+      ],
+      "page": 72,
+      "sourceStep": 51
+    },
+    {
+      "id": "fit-174-175",
+      "refs": [
+        174,
+        175
+      ],
+      "text": [
+        [
+          "Push both long ends through the middle block from behind."
+        ],
+        [
+          "Skyv begge lange endene gjennom den midterste klossen bakfra."
+        ],
+        [
+          "Вставьте оба штифта сзади в средний блок длинными концами вперёд."
+        ],
+        [
+          "Schiebe beide langen Enden von hinten durch den mittleren Block."
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        170,
+        171,
+        172,
+        173
+      ],
+      "page": 72,
+      "sourceStep": 51
+    },
+    {
+      "id": "fit-176",
+      "refs": [
+        176
+      ],
+      "text": [
+        [
+          "Push the pin in halfway."
+        ],
+        [
+          "Skyv stiften halvveis inn."
+        ],
+        [
+          "Вставьте штифт наполовину."
+        ],
+        [
+          "Stecke den Stift halb ein."
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        170,
+        171,
+        172,
+        173,
+        174,
+        175
+      ],
+      "page": 72,
+      "sourceStep": 51
+    },
+    {
+      "id": "fit-177-178",
+      "refs": [
+        177,
+        178
+      ],
+      "text": [
+        [
+          "Push both long ends through the left block from behind."
+        ],
+        [
+          "Skyv begge lange endene gjennom den venstre klossen bakfra."
+        ],
+        [
+          "Вставьте оба штифта сзади в левый блок длинными концами вперёд."
+        ],
+        [
+          "Schiebe beide langen Enden von hinten durch den linken Block."
+        ]
+      ],
+      "eye": [
+        0.47,
+        -0.574,
+        -0.671
+      ],
+      "only": [
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176
+      ],
+      "page": 72,
+      "sourceStep": 51
+    },
+    {
+      "id": "fit-179",
+      "refs": [
+        179
+      ],
+      "text": [
+        [
+          "Fit the lower blue pins and the black pin into the marked holes. Leave the corner empty."
+        ],
+        [
+          "Sett de nederste blå stiftene og den svarte i de merkede hullene. La hjørnet stå tomt."
+        ],
+        [
+          "Вставьте нижние синие и чёрный штифты в отмеченные отверстия. Оставьте угол пустым."
+        ],
+        [
+          "Stecke die unteren blauen Stifte und den schwarzen in die markierten Löcher. Lass die Ecke frei."
+        ]
+      ],
+      "eye": [
+        0.671,
+        -0.574,
+        -0.47
+      ],
+      "only": [
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178
+      ],
+      "page": 72,
+      "sourceStep": 51
+    },
+    {
+      "id": "fit-180",
+      "refs": [
+        180
+      ],
+      "text": [
+        [
+          "1 × L beam 2 × 4"
+        ],
+        [
+          "1 × L-bjelke 2 × 4"
+        ],
+        [
+          "1 × Г-балка 2 × 4"
+        ],
+        [
+          "1 × L-Balken 2 × 4"
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179
+      ],
+      "page": 72,
+      "sourceStep": 51
+    },
+    {
+      "id": "fit-181-182",
+      "refs": [
+        181,
+        182
+      ],
+      "text": [
+        [
+          "Push both pins in halfway."
+        ],
+        [
+          "Skyv begge stiftene halvveis inn."
+        ],
+        [
+          "Вставьте оба штифта наполовину."
+        ],
+        [
+          "Stecke beide Stifte halb ein."
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180
+      ],
+      "page": 72,
+      "sourceStep": 51
+    },
+    {
+      "id": "fit-183",
+      "refs": [
+        183
+      ],
+      "text": [
+        [
+          "Push the pin in halfway."
+        ],
+        [
+          "Skyv stiften halvveis inn."
+        ],
+        [
+          "Вставьте штифт наполовину."
+        ],
+        [
+          "Stecke den Stift halb ein."
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182
+      ],
+      "page": 72,
+      "sourceStep": 51
+    },
+    {
+      "id": "join-170-183",
+      "refs": [],
+      "text": [
+        [
+          "Join the two units at the marked holes."
+        ],
+        [
+          "Sett sammen de to delene ved de merkede hullene."
+        ],
+        [
+          "Соедините узлы по отмеченным отверстиям."
+        ],
+        [
+          "Verbinde die Baugruppen an den markierten Löchern."
+        ]
+      ],
+      "eye": [
+        0.8403139474085362,
+        0.374606593415912,
+        0.39184482893105715
+      ],
+      "join": [
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183
+      ],
+      "page": 73,
+      "sourceStep": 52,
+      "second": [
+        0.924,
+        0.375,
+        0.081
+      ]
+    },
+    {
+      "id": "fit-184-185",
+      "refs": [
+        184,
+        185
+      ],
+      "text": [
+        [
+          "1 × Touch sensor"
+        ],
+        [
+          "1 × Trykksensor"
+        ],
+        [
+          "1 × Датчик касания"
+        ],
+        [
+          "1 × Berührungssensor"
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [],
+      "page": 74,
+      "sourceStep": 53
+    },
+    {
+      "id": "fit-186-187",
+      "refs": [
+        186,
+        187
+      ],
+      "text": [
+        [
+          "Push the short end in first."
+        ],
+        [
+          "Skyv den korte enden inn først."
+        ],
+        [
+          "Вставьте короткий конец первым."
+        ],
+        [
+          "Stecke das kurze Ende zuerst ein."
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        184,
+        185
+      ],
+      "page": 74,
+      "sourceStep": 53
+    },
+    {
+      "id": "fit-188",
+      "refs": [
+        188
+      ],
+      "text": [
+        [
+          "1 × Beam 3L"
+        ],
+        [
+          "1 × Bjelke 3L"
+        ],
+        [
+          "1 × Балка 3L"
+        ],
+        [
+          "1 × Balken 3L"
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        184,
+        185,
+        186,
+        187
+      ],
+      "page": 74,
+      "sourceStep": 53
+    },
+    {
+      "id": "join-184-188",
+      "refs": [],
+      "text": [
+        [
+          "Join the two units at the marked holes."
+        ],
+        [
+          "Sett sammen de to delene ved de merkede hullene."
+        ],
+        [
+          "Соедините узлы по отмеченным отверстиям."
+        ],
+        [
+          "Verbinde die Baugruppen an den markierten Löchern."
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        1
+      ],
+      "join": [
+        184,
+        185,
+        186,
+        187,
+        188
+      ],
+      "page": 75,
+      "sourceStep": 54
+    },
+    {
+      "id": "fit-189",
+      "refs": [
+        189
+      ],
+      "text": [
+        [
+          "1 × Beam 15L"
+        ],
+        [
+          "1 × Bjelke 15L"
+        ],
+        [
+          "1 × Балка 15L"
+        ],
+        [
+          "1 × Balken 15L"
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [],
+      "page": 76,
+      "sourceStep": 55,
+      "chapter": [
+        "Dial",
+        "Urskive",
+        "Циферблат",
+        "Zifferblatt"
+      ]
+    },
+    {
+      "id": "fit-190-191",
+      "refs": [
+        190,
+        191
+      ],
+      "text": [
+        [
+          "From behind, push the pins halfway into holes 1 and 6 from the left."
+        ],
+        [
+          "Trykk stiftene halvveis inn bakfra i hull 1 og 6 fra venstre."
+        ],
+        [
+          "Вставьте штифты сзади до половины в отверстия 1 и 6 слева."
+        ],
+        [
+          "Drücke die Stifte von hinten halb in Loch 1 und 6 von links."
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        189
+      ],
+      "page": 76,
+      "sourceStep": 55
+    },
+    {
+      "id": "fit-192",
+      "refs": [
+        192
+      ],
+      "text": [
+        [
+          "Push the long end in first."
+        ],
+        [
+          "Skyv den lange enden inn først."
+        ],
+        [
+          "Вставьте длинный конец первым."
+        ],
+        [
+          "Stecke das lange Ende zuerst ein."
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        189,
+        190,
+        191
+      ],
+      "page": 76,
+      "sourceStep": 55
+    },
+    {
+      "id": "fit-193",
+      "refs": [
+        193
+      ],
+      "text": [
+        [
+          "Push the pin halfway into the fifth hole from the right."
+        ],
+        [
+          "Trykk stiften halvveis inn i det femte hullet fra høyre."
+        ],
+        [
+          "Вставьте штифт до половины в пятое отверстие справа."
+        ],
+        [
+          "Drücke den Stift halb ins fünfte Loch von rechts."
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        189,
+        190,
+        191,
+        192
+      ],
+      "page": 76,
+      "sourceStep": 55
+    },
+    {
+      "id": "fit-194",
+      "refs": [
+        194
+      ],
+      "text": [
+        [
+          "1 × Double bend 3 × 3.8 × 7"
+        ],
+        [
+          "1 × Dobbeltbøyd bjelke 3 × 3,8 × 7"
+        ],
+        [
+          "1 × Дважды согнутая балка 3 × 3,8 × 7"
+        ],
+        [
+          "1 × Doppelwinkelbalken 3 × 3,8 × 7"
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        189,
+        190,
+        191,
+        192,
+        193
+      ],
+      "page": 76,
+      "sourceStep": 55
+    },
+    {
+      "id": "fit-195",
+      "refs": [
+        195
+      ],
+      "text": [
+        [
+          "1 × Double bend 3 × 3.8 × 7"
+        ],
+        [
+          "1 × Dobbeltbøyd bjelke 3 × 3,8 × 7"
+        ],
+        [
+          "1 × Дважды согнутая балка 3 × 3,8 × 7"
+        ],
+        [
+          "1 × Doppelwinkelbalken 3 × 3,8 × 7"
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        189,
+        190,
+        191,
+        192,
+        193,
+        194
+      ],
+      "page": 76,
+      "sourceStep": 55
+    },
+    {
+      "id": "fit-196",
+      "refs": [
+        196
+      ],
+      "text": [
+        [
+          "1 × Beam 15L"
+        ],
+        [
+          "1 × Bjelke 15L"
+        ],
+        [
+          "1 × Балка 15L"
+        ],
+        [
+          "1 × Balken 15L"
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [],
+      "page": 77,
+      "sourceStep": 56
+    },
+    {
+      "id": "fit-197-198",
+      "refs": [
+        197,
+        198
+      ],
+      "text": [
+        [
+          "Count from the top. Push the pins halfway into holes 1 and 2."
+        ],
+        [
+          "Tell ovenfra. Trykk stiftene halvveis inn i hull 1 og 2."
+        ],
+        [
+          "Считайте сверху. Вставьте штифты до половины в отверстия 1 и 2."
+        ],
+        [
+          "Zähle von oben. Drücke die Stifte halb in Loch 1 und 2."
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        196
+      ],
+      "page": 77,
+      "sourceStep": 56
+    },
+    {
+      "id": "fit-199-200",
+      "refs": [
+        199,
+        200
+      ],
+      "text": [
+        [
+          "Count from the top. Push the pins halfway into holes 6 and 15."
+        ],
+        [
+          "Tell ovenfra. Trykk stiftene halvveis inn i hull 6 og 15."
+        ],
+        [
+          "Считайте сверху. Вставьте штифты до половины в отверстия 6 и 15."
+        ],
+        [
+          "Zähle von oben. Drücke die Stifte halb in Loch 6 und 15."
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        196,
+        197,
+        198
+      ],
+      "page": 77,
+      "sourceStep": 56
+    },
+    {
+      "id": "fit-201-202",
+      "refs": [
+        201,
+        202
+      ],
+      "text": [
+        [
+          "Count from the top. Push the pins halfway into holes 10 and 14."
+        ],
+        [
+          "Tell ovenfra. Trykk stiftene halvveis inn i hull 10 og 14."
+        ],
+        [
+          "Считайте сверху. Вставьте штифты до половины в отверстия 10 и 14."
+        ],
+        [
+          "Zähle von oben. Drücke die Stifte halb in Loch 10 und 14."
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "page": 77,
+      "sourceStep": 56
+    },
+    {
+      "id": "fit-203",
+      "refs": [
+        203
+      ],
+      "text": [
+        [
+          "1 × Beam 9L"
+        ],
+        [
+          "1 × Bjelke 9L"
+        ],
+        [
+          "1 × Балка 9L"
+        ],
+        [
+          "1 × Balken 9L"
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202
+      ],
+      "page": 77,
+      "sourceStep": 56
+    },
+    {
+      "id": "fit-204",
+      "refs": [
+        204
+      ],
+      "text": [
+        [
+          "1 × Beam 15L"
+        ],
+        [
+          "1 × Bjelke 15L"
+        ],
+        [
+          "1 × Балка 15L"
+        ],
+        [
+          "1 × Balken 15L"
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [],
+      "page": 77,
+      "sourceStep": 57
+    },
+    {
+      "id": "fit-205-206",
+      "refs": [
+        205,
+        206
+      ],
+      "text": [
+        [
+          "Count from the top. Push the pins halfway into holes 1 and 2."
+        ],
+        [
+          "Tell ovenfra. Trykk stiftene halvveis inn i hull 1 og 2."
+        ],
+        [
+          "Считайте сверху. Вставьте штифты до половины в отверстия 1 и 2."
+        ],
+        [
+          "Zähle von oben. Drücke die Stifte halb in Loch 1 und 2."
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        204
+      ],
+      "page": 77,
+      "sourceStep": 57
+    },
+    {
+      "id": "fit-207-208",
+      "refs": [
+        207,
+        208
+      ],
+      "text": [
+        [
+          "Count from the top. Push the pins halfway into holes 6 and 15."
+        ],
+        [
+          "Tell ovenfra. Trykk stiftene halvveis inn i hull 6 og 15."
+        ],
+        [
+          "Считайте сверху. Вставьте штифты до половины в отверстия 6 и 15."
+        ],
+        [
+          "Zähle von oben. Drücke die Stifte halb in Loch 6 und 15."
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        204,
+        205,
+        206
+      ],
+      "page": 77,
+      "sourceStep": 57
+    },
+    {
+      "id": "fit-209-210",
+      "refs": [
+        209,
+        210
+      ],
+      "text": [
+        [
+          "Count from the top. Push the pins halfway into holes 10 and 14."
+        ],
+        [
+          "Tell ovenfra. Trykk stiftene halvveis inn i hull 10 og 14."
+        ],
+        [
+          "Считайте сверху. Вставьте штифты до половины в отверстия 10 и 14."
+        ],
+        [
+          "Zähle von oben. Drücke die Stifte halb in Loch 10 und 14."
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        204,
+        205,
+        206,
+        207,
+        208
+      ],
+      "page": 77,
+      "sourceStep": 57
+    },
+    {
+      "id": "fit-211",
+      "refs": [
+        211
+      ],
+      "text": [
+        [
+          "1 × Beam 9L"
+        ],
+        [
+          "1 × Bjelke 9L"
+        ],
+        [
+          "1 × Балка 9L"
+        ],
+        [
+          "1 × Balken 9L"
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210
+      ],
+      "page": 77,
+      "sourceStep": 57
+    },
+    {
+      "id": "join-196-211",
+      "refs": [],
+      "text": [
+        [
+          "Fit both uprights to the base with two pins each."
+        ],
+        [
+          "Fest begge stolpene til sokkelen med to stifter hver."
+        ],
+        [
+          "Установите обе стойки на основание, по два штифта на каждую."
+        ],
+        [
+          "Befestige beide Stützen mit je zwei Stiften an der Basis."
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195
+      ],
+      "join": [
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211
+      ],
+      "page": 78,
+      "sourceStep": 58
+    },
+    {
+      "id": "fit-212",
+      "refs": [
+        212
+      ],
+      "text": [
+        [
+          "Turn the frame so the free pin is at bottom left. Fit the double bend."
+        ],
+        [
+          "Snu rammen så den ledige stiften er nederst til venstre. Sett på den dobbeltbøyde bjelken."
+        ],
+        [
+          "Поверните раму свободным штифтом вниз влево. Поставьте дважды согнутую балку."
+        ],
+        [
+          "Drehe den Rahmen, bis der freie Stift unten links ist. Stecke den Doppelwinkelbalken auf."
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        1
+      ],
+      "only": [
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211
+      ],
+      "page": 79,
+      "sourceStep": 59
+    },
+    {
+      "id": "fit-213",
+      "refs": [
+        213
+      ],
+      "text": [
+        [
+          "1 × Double bend 3 × 3.8 × 7"
+        ],
+        [
+          "1 × Dobbeltbøyd bjelke 3 × 3,8 × 7"
+        ],
+        [
+          "1 × Дважды согнутая балка 3 × 3,8 × 7"
+        ],
+        [
+          "1 × Doppelwinkelbalken 3 × 3,8 × 7"
+        ]
+      ],
+      "eye": [
+        -0.565,
+        -0.174,
+        0.807
+      ],
+      "only": [
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212
+      ],
+      "page": 79,
+      "sourceStep": 59
+    },
+    {
+      "id": "fit-214-215",
+      "refs": [
+        214,
+        215
+      ],
+      "text": [
+        [
+          "Turn back so the free pin is at bottom right. Press both pins halfway in."
+        ],
+        [
+          "Snu tilbake så den ledige stiften er nederst til høyre. Trykk begge stiftene halvveis inn."
+        ],
+        [
+          "Разверните раму обратно свободным штифтом вниз вправо. Вставьте оба штифта до половины."
+        ],
+        [
+          "Drehe den Rahmen zurück, bis der freie Stift unten rechts ist. Drücke beide Stifte halb ein."
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213
+      ],
+      "page": 80,
+      "sourceStep": 60
+    },
+    {
+      "id": "fit-216-217",
+      "refs": [
+        216,
+        217
+      ],
+      "text": [
+        [
+          "Push both pins in halfway."
+        ],
+        [
+          "Skyv begge stiftene halvveis inn."
+        ],
+        [
+          "Вставьте оба штифта наполовину."
+        ],
+        [
+          "Stecke beide Stifte halb ein."
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215
+      ],
+      "page": 80,
+      "sourceStep": 60
+    },
+    {
+      "id": "fit-218",
+      "refs": [
+        218
+      ],
+      "text": [
+        [
+          "1 × Beam 15L"
+        ],
+        [
+          "1 × Bjelke 15L"
+        ],
+        [
+          "1 × Балка 15L"
+        ],
+        [
+          "1 × Balken 15L"
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217
+      ],
+      "page": 81,
+      "sourceStep": 60
+    },
+    {
+      "id": "fit-219",
+      "refs": [
+        219
+      ],
+      "text": [
+        [
+          "Push the round end in first."
+        ],
+        [
+          "Skyv den runde enden inn først."
+        ],
+        [
+          "Вставьте круглый конец первым."
+        ],
+        [
+          "Stecke das runde Ende zuerst ein."
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218
+      ],
+      "page": 82,
+      "sourceStep": 61
+    },
+    {
+      "id": "fit-220",
+      "refs": [
+        220
+      ],
+      "text": [
+        [
+          "1 × Bush"
+        ],
+        [
+          "1 × Hylse"
+        ],
+        [
+          "1 × Втулка"
+        ],
+        [
+          "1 × Buchse"
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219
+      ],
+      "page": 82,
+      "sourceStep": 61
+    },
+    {
+      "id": "fit-221",
+      "refs": [
+        221
+      ],
+      "text": [
+        [
+          "Push the round end in first."
+        ],
+        [
+          "Skyv den runde enden inn først."
+        ],
+        [
+          "Вставьте круглый конец первым."
+        ],
+        [
+          "Stecke das runde Ende zuerst ein."
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220
+      ],
+      "page": 82,
+      "sourceStep": 61
+    },
+    {
+      "id": "fit-222",
+      "refs": [
+        222
+      ],
+      "text": [
+        [
+          "1 × Bush"
+        ],
+        [
+          "1 × Hylse"
+        ],
+        [
+          "1 × Втулка"
+        ],
+        [
+          "1 × Buchse"
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221
+      ],
+      "page": 82,
+      "sourceStep": 61
+    },
+    {
+      "id": "fit-223",
+      "refs": [
+        223
+      ],
+      "text": [
+        [
+          "Push the round end in first."
+        ],
+        [
+          "Skyv den runde enden inn først."
+        ],
+        [
+          "Вставьте круглый конец первым."
+        ],
+        [
+          "Stecke das runde Ende zuerst ein."
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222
+      ],
+      "page": 83,
+      "sourceStep": 62
+    },
+    {
+      "id": "fit-224",
+      "refs": [
+        224
+      ],
+      "text": [
+        [
+          "1 × Bush"
+        ],
+        [
+          "1 × Hylse"
+        ],
+        [
+          "1 × Втулка"
+        ],
+        [
+          "1 × Buchse"
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223
+      ],
+      "page": 83,
+      "sourceStep": 62
+    },
+    {
+      "id": "fit-225",
+      "refs": [
+        225
+      ],
+      "text": [
+        [
+          "Push the round end in first."
+        ],
+        [
+          "Skyv den runde enden inn først."
+        ],
+        [
+          "Вставьте круглый конец первым."
+        ],
+        [
+          "Stecke das runde Ende zuerst ein."
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224
+      ],
+      "page": 83,
+      "sourceStep": 62
+    },
+    {
+      "id": "fit-226",
+      "refs": [
+        226
+      ],
+      "text": [
+        [
+          "1 × Bush"
+        ],
+        [
+          "1 × Hylse"
+        ],
+        [
+          "1 × Втулка"
+        ],
+        [
+          "1 × Buchse"
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224,
+        225
+      ],
+      "page": 83,
+      "sourceStep": 62
+    },
+    {
+      "id": "fit-227-228",
+      "refs": [
+        227,
+        228
+      ],
+      "text": [
+        [
+          "Keep the red collar on the side shown."
+        ],
+        [
+          "Hold den røde kragen på siden som er vist."
+        ],
+        [
+          "Оставьте красную втулку с показанной стороны."
+        ],
+        [
+          "Lass die rote Buchse auf der gezeigten Seite."
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224,
+        225,
+        226
+      ],
+      "page": 84,
+      "sourceStep": 63
+    },
+    {
+      "id": "fit-229-230",
+      "refs": [
+        229,
+        230
+      ],
+      "text": [
+        [
+          "Keep the red collar on the side shown."
+        ],
+        [
+          "Hold den røde kragen på siden som er vist."
+        ],
+        [
+          "Оставьте красную втулку с показанной стороны."
+        ],
+        [
+          "Lass die rote Buchse auf der gezeigten Seite."
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224,
+        225,
+        226,
+        227,
+        228
+      ],
+      "page": 84,
+      "sourceStep": 63
+    },
+    {
+      "id": "fit-231-232",
+      "refs": [
+        231,
+        232
+      ],
+      "text": [
+        [
+          "Keep the red collar on the side shown."
+        ],
+        [
+          "Hold den røde kragen på siden som er vist."
+        ],
+        [
+          "Оставьте красную втулку с показанной стороны."
+        ],
+        [
+          "Lass die rote Buchse auf der gezeigten Seite."
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230
+      ],
+      "page": 84,
+      "sourceStep": 63
+    },
+    {
+      "id": "fit-233-234",
+      "refs": [
+        233,
+        234
+      ],
+      "text": [
+        [
+          "Keep the red collar on the side shown."
+        ],
+        [
+          "Hold den røde kragen på siden som er vist."
+        ],
+        [
+          "Оставьте красную втулку с показанной стороны."
+        ],
+        [
+          "Lass die rote Buchse auf der gezeigten Seite."
+        ]
+      ],
+      "eye": [
+        -0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230,
+        231,
+        232
+      ],
+      "page": 84,
+      "sourceStep": 63
+    },
+    {
+      "id": "fit-235-236",
+      "refs": [
+        235,
+        236
+      ],
+      "text": [
+        [
+          "Turn the frame over. Push both cross ends in first."
+        ],
+        [
+          "Snu rammen opp ned. Skyv kryssendene inn først."
+        ],
+        [
+          "Переверните раму. Сначала вставьте крестообразные концы."
+        ],
+        [
+          "Drehe den Rahmen um. Stecke beide Kreuzenden zuerst ein."
+        ]
+      ],
+      "eye": [
+        -0.67,
+        0.56,
+        1
+      ],
+      "only": [
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230,
+        231,
+        232,
+        233,
+        234
+      ],
+      "page": 85,
+      "sourceStep": 64
+    },
+    {
+      "id": "join-189-236",
+      "refs": [],
+      "text": [
+        [
+          "Join the two units at the marked holes."
+        ],
+        [
+          "Sett sammen de to delene ved de merkede hullene."
+        ],
+        [
+          "Соедините узлы по отмеченным отверстиям."
+        ],
+        [
+          "Verbinde die Baugruppen an den markierten Löchern."
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "join": [
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230,
+        231,
+        232,
+        233,
+        234,
+        235,
+        236
+      ],
+      "page": 86,
+      "sourceStep": 65,
+      "second": [
+        0.7424038765061041,
+        -0.573576436351046,
+        0.34618861305875415
+      ]
+    },
+    {
+      "id": "fit-237-238",
+      "refs": [
+        237,
+        238
+      ],
+      "text": [
+        [
+          "Add four feet for the cable and charging plug. Start with two pins."
+        ],
+        [
+          "Sett på fire føtter for kabelen og ladepluggen. Begynn med to stifter."
+        ],
+        [
+          "Для кабеля и зарядки нужны четыре опоры. Начните с двух штифтов."
+        ],
+        [
+          "Befestige vier Füße für Kabel und Ladestecker. Beginne mit zwei Stiften."
+        ]
+      ],
+      "eye": [
+        0.76,
+        -0.4,
+        -1
+      ],
+      "chapter": [
+        "Feet",
+        "Føtter",
+        "Ножки",
+        "Füße"
+      ]
+    },
+    {
+      "id": "fit-239",
+      "refs": [
+        239
+      ],
+      "text": [
+        [
+          "Push the pin in halfway."
+        ],
+        [
+          "Skyv stiften halvveis inn."
+        ],
+        [
+          "Вставьте штифт наполовину."
+        ],
+        [
+          "Stecke den Stift halb ein."
+        ]
+      ],
+      "eye": [
+        0.3918448289310572,
+        -0.374606593415912,
+        -0.8403139474085362
+      ]
+    },
+    {
+      "id": "fit-240",
+      "refs": [
+        240
+      ],
+      "text": [
+        [
+          "1 × L beam 2 × 4"
+        ],
+        [
+          "1 × L-bjelke 2 × 4"
+        ],
+        [
+          "1 × Г-балка 2 × 4"
+        ],
+        [
+          "1 × L-Balken 2 × 4"
+        ]
+      ],
+      "eye": [
+        0.76,
+        -0.4,
+        -1
+      ]
+    },
+    {
+      "id": "fit-241",
+      "refs": [
+        241
+      ],
+      "text": [
+        [
+          "1 × L beam 2 × 4"
+        ],
+        [
+          "1 × L-bjelke 2 × 4"
+        ],
+        [
+          "1 × Г-балка 2 × 4"
+        ],
+        [
+          "1 × L-Balken 2 × 4"
+        ]
+      ],
+      "eye": [
+        0.76,
+        -0.4,
+        -1
+      ]
+    },
+    {
+      "id": "fit-242",
+      "refs": [
+        242
+      ],
+      "text": [
+        [
+          "1 × Beam 5L"
+        ],
+        [
+          "1 × Bjelke 5L"
+        ],
+        [
+          "1 × Балка 5L"
+        ],
+        [
+          "1 × Balken 5L"
+        ]
+      ],
+      "eye": [
+        0.76,
+        -0.4,
+        1
+      ]
+    },
+    {
+      "id": "fit-243",
+      "refs": [
+        243
+      ],
+      "text": [
+        [
+          "1 × Beam 5L"
+        ],
+        [
+          "1 × Bjelke 5L"
+        ],
+        [
+          "1 × Балка 5L"
+        ],
+        [
+          "1 × Balken 5L"
+        ]
+      ],
+      "eye": [
+        0.76,
+        -0.4,
+        1
+      ]
+    },
+    {
+      "id": "plug-a",
+      "refs": [
+        244,
+        245
+      ],
+      "text": [
+        [
+          "25 cm · Minute hand → A"
+        ],
+        [
+          "25 cm · Minuttviser → A"
+        ],
+        [
+          "25 cm · Минутная стрелка → A"
+        ],
+        [
+          "25 cm · Minutenzeiger → A"
+        ]
+      ],
+      "eye": [
+        0.3837975486487285,
+        -0.7431448254773942,
+        0.5481197040951914
+      ],
+      "slide": [
+        [
+          [
+            244
+          ],
+          [
+            0.0,
+            0.0,
+            44.0
+          ],
+          [
+            [
+              61.996,
+              -150.0,
+              192.0
+            ]
+          ]
+        ],
+        [
+          [
+            245
+          ],
+          [
+            0.0,
+            -44.0,
+            0.0011
+          ],
+          [
+            [
+              1.995,
+              -280.004,
+              233.007
+            ]
+          ]
+        ]
+      ],
+      "cables": {
+        "11145": 1
+      },
+      "routes": [
+        "A-free"
+      ],
+      "fixedRoutes": [],
+      "tags": {
+        "A": [
+          2.0,
+          -338.0,
+          233.0011
+        ]
+      },
+      "chapter": [
+        "Connect the cables",
+        "Koble til kablene",
+        "Подключите кабели",
+        "Kabel anschließen"
+      ]
+    },
+    {
+      "id": "plug-b",
+      "refs": [
+        246,
+        247
+      ],
+      "text": [
+        [
+          "25 cm · Hour hand → B"
+        ],
+        [
+          "25 cm · Timeviser → B"
+        ],
+        [
+          "25 cm · Часовая стрелка → B"
+        ],
+        [
+          "25 cm · Stundenzeiger → B"
+        ]
+      ],
+      "eye": [
+        -0.76,
+        -0.64,
+        1
+      ],
+      "slide": [
+        [
+          [
+            246
+          ],
+          [
+            0.0,
+            0.0,
+            44.0
+          ],
+          [
+            [
+              -120.001,
+              -111.001,
+              259.999
+            ]
+          ]
+        ],
+        [
+          [
+            247
+          ],
+          [
+            0.0,
+            -44.0,
+            0.0011
+          ],
+          [
+            [
+              1.996,
+              -280.004,
+              261.007
+            ]
+          ]
+        ]
+      ],
+      "cables": {
+        "11145": 1
+      },
+      "routes": [
+        "A",
+        "B-free"
+      ],
+      "fixedRoutes": [
+        "A"
+      ],
+      "tags": {
+        "B": [
+          2.0,
+          -338.0,
+          261.0011
+        ]
+      }
+    },
+    {
+      "id": "plug-1",
+      "refs": [
+        248,
+        249
+      ],
+      "text": [
+        [
+          "25 cm · Touch sensor → 1"
+        ],
+        [
+          "25 cm · Trykksensor → 1"
+        ],
+        [
+          "25 cm · Датчик касания → 1"
+        ],
+        [
+          "25 cm · Berührungssensor → 1"
+        ]
+      ],
+      "eye": [
+        -0.5,
+        0.75,
+        1
+      ],
+      "slide": [
+        [
+          [
+            248
+          ],
+          [
+            0.0,
+            44.0,
+            0.0
+          ],
+          [
+            [
+              -26.004,
+              -189.986,
+              410.0
+            ]
+          ]
+        ],
+        [
+          [
+            249
+          ],
+          [
+            0,
+            42,
+            0
+          ],
+          [
+            [
+              1.995,
+              -20.004,
+              233
+            ]
+          ]
+        ]
+      ],
+      "cables": {
+        "11145": 1
+      },
+      "routes": [
+        "A",
+        "B",
+        "1-free"
+      ],
+      "fixedRoutes": [
+        "A",
+        "B"
+      ],
+      "tags": {
+        "1": [
+          2,
+          36,
+          233
+        ]
+      }
+    },
+    {
+      "id": "release-1",
+      "refs": [],
+      "text": [
+        [
+          "Press the catches. Remove both ends of cable 1."
+        ],
+        [
+          "Trykk inn låsene. Ta ut begge ender av kabel 1."
+        ],
+        [
+          "Прижмите защёлки. Отсоедините оба конца кабеля 1."
+        ],
+        [
+          "Drücke die Rastnasen. Löse beide Enden von Kabel 1."
+        ]
+      ],
+      "eye": [
+        -0.5,
+        0.75,
+        1
+      ],
+      "off": [
+        [
+          [
+            248
+          ],
+          [
+            0.0,
+            44.0,
+            0.0
+          ],
+          [
+            [
+              -26.004,
+              -189.986,
+              410.0
+            ]
+          ]
+        ],
+        [
+          [
+            249
+          ],
+          [
+            0,
+            42,
+            0
+          ],
+          [
+            [
+              1.995,
+              -20.004,
+              233
+            ]
+          ]
+        ]
+      ],
+      "routes": [
+        "A",
+        "B",
+        "1-free"
+      ],
+      "fixedRoutes": [
+        "A",
+        "B"
+      ],
+      "tags": {
+        "1": [
+          2,
+          36,
+          233
+        ]
+      },
+      "chapter": [
+        "Change the batteries",
+        "Bytt batterier",
+        "Замена батареек",
+        "Batterien wechseln"
+      ],
+      "optional": 1
+    },
+    {
+      "id": "release-b",
+      "refs": [],
+      "text": [
+        [
+          "Press the catches. Remove both ends of cable B."
+        ],
+        [
+          "Trykk inn låsene. Ta ut begge ender av kabel B."
+        ],
+        [
+          "Прижмите защёлки. Отсоедините оба конца кабеля B."
+        ],
+        [
+          "Drücke die Rastnasen. Löse beide Enden von Kabel B."
+        ]
+      ],
+      "eye": [
+        -0.76,
+        -0.64,
+        1
+      ],
+      "off": [
+        [
+          [
+            246
+          ],
+          [
+            0.0,
+            0.0,
+            44.0
+          ],
+          [
+            [
+              -120.001,
+              -111.001,
+              259.999
+            ]
+          ]
+        ],
+        [
+          [
+            247
+          ],
+          [
+            0.0,
+            -44.0,
+            0.0011
+          ],
+          [
+            [
+              1.996,
+              -280.004,
+              261.007
+            ]
+          ]
+        ]
+      ],
+      "routes": [
+        "A",
+        "B-free"
+      ],
+      "fixedRoutes": [
+        "A"
+      ],
+      "tags": {
+        "B": [
+          2.0,
+          -338.0,
+          261.0011
+        ]
+      },
+      "optional": 1
+    },
+    {
+      "id": "release-a",
+      "refs": [],
+      "text": [
+        [
+          "Leave cable A plugged in at both ends."
+        ],
+        [
+          "La kabel A stå i begge endene."
+        ],
+        [
+          "Кабель A оставьте подключённым с обоих концов."
+        ],
+        [
+          "Lass Kabel A an beiden Enden eingesteckt."
+        ]
+      ],
+      "eye": [
+        0.48,
+        -0.74,
+        0.89
+      ],
+      "routes": [
+        "A"
+      ],
+      "fixedRoutes": [],
+      "tags": {
+        "A": [
+          2,
+          -302,
+          233
+        ]
+      },
+      "optional": 1,
+      "away": [
+        3
+      ]
+    },
+    {
+      "id": "switch-stand",
+      "refs": [],
+      "text": [
+        [
+          "Support the clock. Pull off the touch sensor and then the rear stand."
+        ],
+        [
+          "Støtt klokken. Ta av trykksensoren og så det bakre stativet."
+        ],
+        [
+          "Придерживайте часы. Снимите датчик касания, затем заднюю подставку."
+        ],
+        [
+          "Stütze die Uhr. Ziehe zuerst den Berührungssensor und dann die hintere Stütze ab."
+        ]
+      ],
+      "eye": [
+        0.565,
+        -0.174,
+        0.807
+      ],
+      "off": [
+        [
+          [
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178,
+            179,
+            180,
+            181,
+            182,
+            183,
+            184,
+            185,
+            186,
+            187,
+            188,
+            242,
+            243
+          ],
+          [
+            0,
+            0,
+            150
+          ]
+        ]
+      ],
+      "optional": 1,
+      "routes": [
+        "A"
+      ],
+      "fixedRoutes": [
+        "A"
+      ]
+    },
+    {
+      "id": "lower-blocks",
+      "refs": [],
+      "text": [
+        [
+          "Pull the two lower blocks and their beams off together."
+        ],
+        [
+          "Trekk av begge de nedre klossene sammen med bjelkene."
+        ],
+        [
+          "Снимите оба нижних блока вместе с балками."
+        ],
+        [
+          "Ziehe die beiden unteren Blöcke mit ihren Balken ab."
+        ]
+      ],
+      "eye": [
+        -0.87,
+        -0.43,
+        1
+      ],
+      "off": [
+        [
+          [
+            166,
+            167,
+            168,
+            169
+          ],
+          [
+            -145,
+            0,
+            0
+          ]
+        ]
+      ],
+      "optional": 1,
+      "routes": [
+        "A"
+      ],
+      "fixedRoutes": [
+        "A"
+      ]
+    },
+    {
+      "id": "motor-support",
+      "refs": [],
+      "text": [
+        [
+          "Pull the large motor and support off the axle together."
+        ],
+        [
+          "Trekk den store motoren og festet av akslingen sammen."
+        ],
+        [
+          "Снимите с оси большой мотор вместе с опорой."
+        ],
+        [
+          "Ziehe den großen Motor mit der Halterung von der Achse."
+        ]
+      ],
+      "eye": [
+        -0.391844828931057,
+        -0.374606593415912,
+        0.8403139474085363
+      ],
+      "off": [
+        [
+          [
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155,
+            156,
+            157,
+            158,
+            159,
+            160,
+            161,
+            162,
+            163,
+            164
+          ],
+          [
+            -215,
+            0,
+            0
+          ]
+        ]
+      ],
+      "optional": 1,
+      "second": [
+        0.3837975486487285,
+        -0.7431448254773942,
+        0.5481197040951914
+      ],
+      "routes": [
+        "A"
+      ],
+      "fixedRoutes": [
+        "A"
+      ]
+    },
+    {
+      "id": "free-brick",
+      "refs": [],
+      "text": [
+        [
+          "Hold the frame. Pull the EV3 straight back.",
+          "If cable A gets tight, take it out of the EV3."
+        ],
+        [
+          "Hold rammen. Trekk EV3 rett bakover.",
+          "Hvis kabel A strammer, trekker du den ut av EV3."
+        ],
+        [
+          "Держите раму. Потяните EV3 назад.",
+          "Если кабель A натянется, отсоедините его от EV3."
+        ],
+        [
+          "Halte den Rahmen und ziehe den EV3 nach hinten.",
+          "Wenn Kabel A spannt, zieh es aus dem EV3."
+        ]
+      ],
+      "eye": [
+        -1,
+        -0.5,
+        0.45
+      ],
+      "off": [
+        [
+          [
+            165,
+            245
+          ],
+          [
+            0,
+            0,
+            195
+          ]
+        ]
+      ],
+      "optional": 1,
+      "second": [
+        0.5481197040951913,
+        -0.7431448254773942,
+        -0.38379754864872856
+      ],
+      "routes": [
+        "A-out"
+      ],
+      "fixedRoutes": [],
+      "closeup": false
+    },
+    {
+      "id": "lid",
+      "refs": [],
+      "text": [
+        [
+          "Squeeze both tabs. Lift off the AA lid.",
+          "Cable A is not shown in these pictures."
+        ],
+        [
+          "Klem inn begge låsene. Løft av AA-lokket.",
+          "Kabel A vises ikke på disse bildene."
+        ],
+        [
+          "Сожмите обе защёлки. Снимите крышку отсека AA.",
+          "Кабель A на этих рисунках не показан."
+        ],
+        [
+          "Drücke beide Laschen zusammen. Hebe den Batteriedeckel ab.",
+          "Kabel A fehlt auf diesen Bildern."
+        ]
+      ],
+      "eye": [
+        -0.87,
+        -0.43,
+        1
+      ],
+      "restore": "plug-1",
+      "draw": [
+        165
+      ],
+      "optional": 1
+    },
+    {
+      "id": "remove-aa",
+      "refs": [],
+      "text": [
+        [
+          "Take out all six cells."
+        ],
+        [
+          "Ta ut alle seks batteriene."
+        ],
+        [
+          "Выньте все шесть батареек."
+        ],
+        [
+          "Nimm alle sechs Batterien heraus."
+        ]
+      ],
+      "eye": [
+        -0.87,
+        -0.43,
+        1
+      ],
+      "draw": [
+        165
+      ],
+      "optional": 1
+    },
+    {
+      "id": "replace-aa",
+      "refs": [],
+      "text": [
+        [
+          "Match the + and − ends as shown."
+        ],
+        [
+          "Snu + og − som vist."
+        ],
+        [
+          "Совместите полюса + и − по рисунку."
+        ],
+        [
+          "Achte auf + und − wie im Bild."
+        ]
+      ],
+      "eye": [
+        -0.87,
+        -0.43,
+        1
+      ],
+      "draw": [
+        165
+      ],
+      "optional": 1
+    },
+    {
+      "id": "close-lid",
+      "refs": [],
+      "text": [
+        [
+          "Clip the lid shut. Put everything back in reverse order."
+        ],
+        [
+          "Klikk lokket på plass. Sett alt tilbake i omvendt rekkefølge."
+        ],
+        [
+          "Защёлкните крышку. Соберите всё в обратном порядке."
+        ],
+        [
+          "Raste den Deckel ein. Baue alles in umgekehrter Reihenfolge zusammen."
+        ]
+      ],
+      "eye": [
+        -0.87,
+        -0.43,
+        1
+      ],
+      "draw": [
+        165
+      ],
+      "optional": 1
+    }
+  ],
+  "finished": "plug-1"
+}
