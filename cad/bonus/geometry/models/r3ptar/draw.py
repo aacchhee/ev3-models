@@ -32,7 +32,20 @@ def main():
     out = opts.output.resolve()
     out.mkdir(parents=True, exist_ok=True)
     data = step_plan.reader(plan, source)
-    link = data['url']
+    link = data['source']
+    numbers = {frame.step['id']: n for n, frame in enumerate(steps, 1)}
+    table = {name: {**lead, 'ways': [(numbers[key], way) for key, way in lead['ways']]}
+             for name, lead in plan.get('leads', {}).items()}
+    import cables
+    leads = cables.Leads(library, table)
+    plugs = {}
+    if opts.check and not opts.only and set(parts) == set(range(1, len(parts) + 1)):
+        placed = {i: n for n, frame in enumerate(steps, 1) for i in frame.step['refs']}
+        check = [(placed[i], parts[i]) for i in sorted(parts)]
+        gone = [(numbers[key], len(steps), removed)
+                for key, removed in plan.get('removed', {}).items()]
+        if faults := leads.check(check, len(steps), gone):
+            raise ValueError(faults)
     credit = ('Original design by LEGO. Redrawn by Brick Studio. Guide redesign and drawings: '
               'Andrey Chesnokov. CC BY-SA 4.0. LDraw.org parts CC BY 2.0 and 4.0.')
     if opts.images or opts.check:
@@ -47,7 +60,9 @@ def main():
         if 'second' in step:
             angles.append(step['second'])
         section = step.get('detail')
-        row['page'] = page
+        row['pages'] = [page, page]
+        if 'cables' in step:
+            row['cables'] = step['cables']
         row['parts'] = {k: int(v) for k, v in (entry.split(':') for entry in row['parts'].split())}
         row['pictures'] = [f'steps/r3ptar-{n:02}{tag}.png'
                            for tag in ('', 'a', 'b')[:len(angles) + bool(section)]]
@@ -63,20 +78,43 @@ def main():
             errors.append(f'{n} {label}: {exc}')
             continue
         arrows.extend(step.get('arrows', []))
-        if not arrows:
+        if not arrows and not any(n == k for lead in table.values() for k, _ in lead['ways']):
             errors.append(f'{n} {label}: no arrows')
         if not (opts.images or opts.check):
             continue
         unseen = None
         split = count + len(step['refs'])
         for eye, name in zip(angles, row['pictures']):
+            routes = {}
+            for port, lead in table.items():
+                device = lead['device']
+                way, _ = leads.way(port, n)
+                if way and device in order and way['ends'] == 'device':
+                    shift = [a-b for a,b in zip(moved[order.index(device)][2], parts[device][2])]
+                    routes[port] = {**lead, 'ways': [(k, {**path, 'points':
+                        [[x+y for x,y in zip(point, shift)] for point in path['points']]})
+                        for k, path in lead['ways']]}
+                else:
+                    routes[port] = lead
+            current = cables.Leads(library, routes)
+            cords = current.picture(n, dict(zip(order, moved)), eye=eye)
+            leads.shapes.update(current.shapes)
             marks, _, missed, alternatives = holes.look(
                 library, seats, moved, list(range(count, split)), list(range(split, len(order))),
-                eye, suggest=opts.suggest)
+                eye, suggest=opts.suggest, others=[t for *_, solids in cords for t in solids])
             if alternatives:
                 print(n, alternatives[0], flush=True)
             unseen = missed if unseen is None else missed & unseen
-            jobs.append([name, eye, moved, count, 1200, page, arrows, step.get('closeup', 0), marks, bool(step.get('closeup'))])
+            faded, fresh, lines, tags, tracking = [], [], [], [], []
+            for port, cord, new, paths, labels, _ in cords:
+                (fresh if new else faded).append(cord)
+                tags.extend((txt, at, key + len(lines) if key >= 0 else key) for txt, at, key in labels)
+                lines.extend(paths)
+                tracking.extend((n, port, k) for k in range(len(paths)))
+            plugs[name] = tracking
+            jobs.append([name, eye, moved[:count]+faded+moved[count:]+fresh, count+len(faded),
+                         1200, page, arrows+lines, step.get('closeup', 0), marks,
+                         bool(step.get('closeup')), len(lines), tags])
         if unseen:
             errors.append(f'{n} {label}: hidden {sorted((tag, order[i]) for tag, i, *_ in unseen)}')
         if section and opts.images:
@@ -90,11 +128,21 @@ def main():
     if opts.images:
         with TemporaryDirectory() as temp:
             prepare.BUILD = Path(temp)
-            prepare.geometry({row[0] for row in parts.values()})
+            prepare.geometry({row[0] for row in parts.values()} | {'933c01'})
+            mesh = prepare.BUILD / 'cad.json'
+            mesh.write_text(json.dumps(json.loads(mesh.read_text()) | leads.shapes))
             job = dict(mesh=str(prepare.BUILD / 'cad.json'), dest=str(out), author='LEGO',
                        url=link, jobs=jobs, details={}, credit=credit, outline=True, draft=True)
             subprocess.run(['node', str(HERE.parent / 'bonus.cjs')], text=True,
                            input=json.dumps(job), check=True)
+            shown = {}
+            for name, (areas, labels) in json.loads((out / 'plugs.json').read_text()).items():
+                if labels:
+                    cables.annotate(out / name, labels)
+                for key, size in zip(plugs[name], areas, strict=True):
+                    shown[key] = max(size, shown.get(key, 0))
+            errors += [f'{n} port {k} plug {i} visible area {v}'
+                       for (n, k, i), v in shown.items() if v < 150]
     if errors:
         print(*errors, sep='\n')
         sys.exit(1)
