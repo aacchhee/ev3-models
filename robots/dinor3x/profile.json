@@ -14,9 +14,8 @@
         "A": "medium",
         "B": "large",
         "C": "large",
-        "1": "touch",
-        "3": "color",
-        "4": "infrared"
+        "4": "infrared",
+        "1": "touch"
       },
       "optional": ""
     }

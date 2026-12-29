@@ -2,9 +2,9 @@
 
 Original guide only
 
-[LDraw model](../../cad/dinor3x/geometry/models/dinor3x/model.ldr)
+[LDraw model](../../cad/bonus/geometry/models/dinor3x/model.ldr)
 
-[Build notes](../../cad/dinor3x/geometry/models/dinor3x/BUILD.md)
+[Build notes](../../cad/bonus/geometry/models/dinor3x/BUILD.md)
 
 Source · [Lasse Lauesen](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf)
 
