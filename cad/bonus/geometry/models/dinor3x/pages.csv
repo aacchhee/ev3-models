@@ -81,10 +81,10 @@ step,page,parts_box,holes,note
 80,65,same,same,LEGO 30
 81,66,same,same,LEGO 31
 82,67,same,same,LEGO 32
-83,68,same,same,"LEGO 33, part 1 of 2, the leads are drawn as arrows"
-84,68,same,same,"LEGO 33, part 2 of 2, the leads are drawn as arrows"
+83,68,same,same,"LEGO 33, part 1 of 2, cable B runs to the left of the grey frame"
+84,68,same,same,"LEGO 33, part 2 of 2, cable C runs to the right of the grey frame"
 85,69-70,same,same,"LEGO 34 and 35, LEGO 35 only shows which way the robot walks"
-86,71,same,same,"LEGO 36, the lead is drawn as an arrow"
+86,71,same,same,"LEGO 36, cable A goes through the grey frame"
 87,72,same,same,LEGO 37
 88,73,same,same,LEGO 38
 89,74,same,same,LEGO 39
@@ -155,5 +155,5 @@ step,page,parts_box,holes,note
 154,122,same,same,"LEGO 58, part 1 of 2"
 155,122,same,same,"LEGO 58, part 2 of 2"
 156,123,same,same,LEGO 59
-157,124,same,same,LEGO 60
+157,124,same,same,"LEGO 60, white panel tips turned up about 5 degrees for the plug latches"
 158,125,same,same,"LEGO 61, finished robot, the test in the text is ours"

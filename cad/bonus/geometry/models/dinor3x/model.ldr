@@ -4,7 +4,7 @@
 0 // https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf
 0 // PDF SHA256 35ff3d945fb15da75587e1b0204fefe45018c138ef3ffc936cb904192a438814
 0 // See CREDITS.md for scope and inferences.
-0 // 1 | PDF 2-2 | Stand a 9L beam upright. From the left push long blue pins, short end first, into holes 1 and 3 from the bottom and a blue axle pin, round end first, into hole 4 from the top. From the right push black pins into holes 5 and 6 from the top.
+0 // 1 | PDF 2-2 | Left, holes 1 and 3 from below, blue pins short end first. Left, hole 4 from above, axle pin round end first. Right, holes 5 and 6 from above, black pins.
 1 0 20 60 -100 0 1 0 0 0 1 1 0 0 40490.dat
 1 1 0 140 -100 -1 0 0 0 1 0 0 0 -1 6558.dat
 1 1 0 100 -100 -1 0 0 0 1 0 0 0 -1 6558.dat
@@ -56,7 +56,7 @@
 0 STEP
 0 // 11 | PDF 8-8 | Turn the model around. Press the other motor onto the two pins on the right. Both cranks stand at the same angle and point back.
 0 STEP
-0 // 12 | PDF 9-9 | Lay a 5×7 frame between the upper motor ears. On each side push in, from front to back, a long blue pin, short end first, a blue axle pin, cross end first, and a red pin with stop.
+0 // 12 | PDF 9-9 | Fit the frame between the motor tabs. On each side insert the long blue pin long end first. Add the axle pin cross end first, then the red pin.
 1 71 0 0 -160 0 0 -1 0 1 0 1 0 0 64179.dat
 1 1 -80 0 -140 1 0 0 0 1 0 0 0 1 6558.dat
 1 1 -90 0 -160 1 0 0 0 1 0 0 0 1 43093.dat
@@ -152,7 +152,7 @@
 0 // 28 | PDF 21-21 | Press the second 5×11 frame onto the upright pins from above.
 1 71 0 -20 80 0 0 -1 0 1 0 1 0 0 64178.dat
 0 STEP
-0 // 29 | PDF 22-22 | Swing the red and black blocks up between the frames. Push a 5L axle from behind through the upper frame and the blocks on each side. Push a long blue pin, short end first, into the middle hole of the upper front bar.
+0 // 29 | PDF 22-22 | Swing the red and black blocks up between the frames. Push a 5L axle from behind through the upper frame and the blocks on each side. Push a long blue pin, long end first, into the middle hole of the upper front bar.
 1 71 -80 -20 80 0 0 -1 0 1 0 1 0 0 32073.dat
 1 71 80 -20 80 0 0 -1 0 1 0 1 0 0 32073.dat
 1 1 0 -20 120 0 0 1 0 1 0 -1 0 0 6558.dat
@@ -174,7 +174,7 @@
 0 STEP
 0 // 33 | PDF 26-26 | Turn the model around. Press this beam on from the right. It goes onto the two blue pins of the right motor, the two black pins of the box and the front axle.
 0 STEP
-0 // 34 | PDF 27-27 | Turn the model around. Turn the left hub until its inner crank points straight back. Push a tan 4L axle through the cross hole of a 2L beam and through the long beam into the hub, so that the 2L beam points straight down. Push a long tan pin into its free hole.
+0 // 34 | PDF 27-27 | Turn the model around. Point the inner crank back and the 2L beam down. Push the tan axle through both beams into the hub, then add the tan pin.
 1 0 -120 0 0 0 1 0 0 0 1 1 0 0 60483.dat
 1 19 -90 0 0 -1 0 0 0 1 0 0 0 -1 99008.dat
 1 19 -140 20 0 -1 0 0 0 1 0 0 0 -1 32556a.dat
@@ -192,7 +192,7 @@
 1 0 60 -50 -120 0 0 1 1 0 0 0 1 0 2780.dat
 1 0 60 -50 120 0 0 1 1 0 0 0 1 0 2780.dat
 0 STEP
-0 // 37 | PDF 30-30 | Build the first rocker on the table. Join the end of the long arm of a 3×5 L beam to the end of a 9L beam with a grey pin. Push a black ball pin into the other end of the 9L beam, the ball outwards.
+0 // 37 | PDF 30-30 | Build the first rocker on the table. Join the long arm to the 9L beam with the grey pin. Insert the ball pin from outside at the other end.
 1 0 120 -56.972158 -63.837974 0 -1 0 -0.702025 0 0.712152 -0.712152 0 -0.702025 32526.dat
 1 71 130 -56.972158 -63.837974 1 0 0 0 1 0 0 0 1 3673.dat
 1 0 140 4.605568 -12.767595 0 -1 0 0.63838 0 0.769722 -0.769722 0 0.63838 40490.dat
@@ -200,7 +200,7 @@
 0 STEP
 0 // 38 | PDF 30-30 | Slide the corner of the L beam onto the rear axle on the right side. Hole 6 of the 9L beam, counted from the grey pin, goes onto the tan crank pin.
 0 STEP
-0 // 39 | PDF 31-31 | Build the second rocker on the table. Push a long tan pin into the end of the long arm of a 3×5 L beam. Slide on a 3L beam and then a 9L beam, joined by a black pin in hole 3 of both. Push a black ball pin into the free end, the ball outwards.
+0 // 39 | PDF 31-31 | Join the long arm, 3L and 9L beams with the tan pin. Link both straight beams at hole 3 with a black pin. Insert the ball pin from outside.
 1 0 120 -56.972158 63.837974 0 1 0 -0.702025 0 0.712152 0.712152 0 0.702025 32526.dat
 1 19 140 -56.972158 63.837974 1 0 0 0 1 0 0 0 1 32556a.dat
 1 0 140 -41.577726 51.070379 0 1 0 0.63838 0 0.769722 0.769722 0 -0.63838 32523.dat
@@ -210,13 +210,13 @@
 0 STEP
 0 // 40 | PDF 31-31 | Slide the corner of this L beam onto the front axle on the right side. Hole 6 of the 9L beam goes onto the same crank pin, outside the first rocker. The two rockers cross.
 0 STEP
-0 // 41 | PDF 32-32 | Build the front right leg on the table. Push a blue axle pin, cross end first, into the cross hole of a 2×4 L beam. Push black pins into the hole beside it and into the end of the short arm.
+0 // 41 | PDF 32-32 | Build the front right leg on the table. Insert the blue axle pin cross end first. Add the black pins beside it and at the short end.
 1 0 140 153.730482 188.842457 0 1 0 -0.098606 0 0.995127 0.995127 0 0.098606 32140.dat
 1 1 130 153.730482 188.842457 1 0 0 0 1 0 0 0 1 43093.dat
 1 0 130 173.633014 190.814568 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 130 211.465966 214.661323 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // 42 | PDF 33-33 | Press a 5L beam onto the blue and the black pin, with its two lowest holes. Press the end of a 7L beam onto the third pin.
+0 // 42 | PDF 33-33 | Fit a 5L beam, with its two lowest holes. Press the end of the 7L beam onto the last pin.
 1 0 120 152.165849 223.798944 0 1 0 0.152294 0 0.988335 0.988335 0 -0.152294 32524.dat
 1 0 120 133.82795 186.870345 0 1 0 -0.098606 0 0.995127 0.995127 0 0.098606 32316.dat
 0 STEP
@@ -225,13 +225,13 @@
 1 0 130 133.82795 186.870345 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 130 132.399144 226.844818 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // 44 | PDF 35-35 | Press a 3L beam onto the two lower black pins. Push a 3L axle with a yellow half bush from the inside through the top hole of the 7L beam. Press a long bent beam onto the axle with the cross hole of its long arm.
+0 // 44 | PDF 35-35 | Fit the 3L beam on the lower pins. Insert the axle with its half bush from inside the top hole. Slide the long arm onto the axle.
 1 0 140 133.113547 206.857582 0 1 0 -0.999362 0 -0.03572 -0.03572 0 0.999362 32523.dat
 1 0 140 92.865732 232.936566 0 1 0 0.381001 0 -0.924575 -0.924575 0 -0.381001 32271.dat
 1 71 125 92.865732 232.936566 1 0 0 0 1 0 0 0 1 4519.dat
 1 14 105 92.865732 232.936566 0 0 1 1 0 0 0 1 0 32123a.dat
 0 STEP
-0 // 45 | PDF 36-36 | Turn the leg back. Push a blue axle pin, cross end first, into the end cross hole of the upper bent beam. Push a black pin into hole 5 from the axle. Push a red pin with stop from the outside through the hole at the bend.
+0 // 45 | PDF 36-36 | Turn the leg back and insert the blue axle pin cross end first. Fit the black pin in hole 5 from the axle. Insert the red pin from outside at the bend.
 1 1 130 -28.081013 148.486079 1 0 0 0 1 0 0 0 1 43093.dat
 1 0 130 18.899751 202.456514 1 0 0 0 1 0 0 0 1 2780.dat
 1 4 140 -18.08324 187.216487 -1 0 0 0 1 0 0 0 -1 32054.dat
@@ -239,7 +239,7 @@
 0 // 46 | PDF 37-37 | Press the white panel onto the red and the black pin from the inside. Its wide end points up and forward.
 1 15 120 0.408256 194.8365 1 0 0 0 0.381001 0.924575 0 -0.924575 0.381001 61071.dat
 0 STEP
-0 // 47 | PDF 38-38 | Prepare a third long bent beam. Push a grey ball axle into the cross hole of its long arm, the ball outwards. Push a blue axle pin, cross end first, into the cross hole of its short arm and press the round hole of a 2L beam onto it.
+0 // 47 | PDF 38-38 | Insert the ball axle from outside into the long arm. Insert the blue axle pin cross end first into the short arm. Press the 2L beam onto the pin.
 1 0 140 112.050045 191.587621 0 1 0 0.433075 0 -0.901358 -0.901358 0 -0.433075 32271.dat
 1 71 150 112.050045 191.587621 -1 0 0 0 1 0 0 0 -1 2736.dat
 1 1 150 -3.887096 100.381374 -1 0 0 0 1 0 0 0 -1 43093.dat
@@ -252,13 +252,13 @@
 0 // 50 | PDF 40-40 | Snap the ball link onto the grey ball of the leg and the black ball of the inner rocker. Turn the crank by hand through one full turn. The leg must move freely.
 1 0 160 66.183295 38.302784 0 -0.999922 0.012499 0.95803 0.003583 0.286645 -0.286667 0.011974 0.957955 32293.dat
 0 STEP
-0 // 51 | PDF 41-41 | Build the rear right leg on the table. Push a blue axle pin, cross end first, into the cross hole of a 2×4 L beam. Push black pins into the hole beside it and into the end of the short arm.
+0 // 51 | PDF 41-41 | Build the rear right leg on the table. Insert the blue axle pin cross end first. Add the black pins beside it and at the short end.
 1 0 140 154.462287 -187.701312 0 -1 0 -0.097944 0 0.995192 -0.995192 0 -0.097944 32140.dat
 1 1 130 154.462287 -187.701312 1 0 0 0 1 0 0 0 1 43093.dat
 1 0 130 174.366126 -189.660188 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 130 212.214928 -213.481779 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // 52 | PDF 42-42 | Press a long bent beam onto the blue and the black pin, with holes 2 and 3 of its long arm, the bend at the top. Press the end of a 7L beam onto the third pin.
+0 // 52 | PDF 42-42 | Fit a long bent beam, with holes 2 and 3 of its long arm, the bend at the top. Press the end of the 7L beam onto the last pin.
 1 0 120 152.9209 -222.658833 0 -1 0 0.152951 0 0.988234 -0.988234 0 0.152951 32524.dat
 1 0 120 194.269965 -191.619064 0 -1 0 0.097944 0 -0.995192 0.995192 0 0.097944 32271.dat
 0 STEP
@@ -267,13 +267,13 @@
 1 0 130 134.558448 -185.742436 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 130 133.156224 -225.717851 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // 54 | PDF 44-44 | Press a 3L beam onto the two lower black pins. Push a 3L axle with a yellow half bush from the inside through the top hole of the 7L beam. Press a long bent beam onto the axle with the cross hole of its long arm.
+0 // 54 | PDF 44-44 | Fit the 3L beam on the lower pins. Insert the axle with its half bush from inside the top hole. Slide the long arm onto the axle.
 1 0 140 133.857336 -205.730144 0 -1 0 -0.999385 0 -0.035056 0.035056 0 -0.999385 32523.dat
 1 0 140 93.626873 -231.835887 0 -1 0 0.372597 0 -0.927993 0.927993 0 0.372597 32271.dat
 1 71 125 93.626873 -231.835887 1 0 0 0 1 0 0 0 1 4519.dat
 1 14 105 93.626873 -231.835887 0 0 1 1 0 0 0 1 0 32123a.dat
 0 STEP
-0 // 55 | PDF 45-45 | Prepare a third long bent beam. Push a grey ball axle into the cross hole of its long arm, the ball outwards. Push a black pin into the hole at the bend and press the round hole of a 2L beam onto it.
+0 // 55 | PDF 45-45 | Insert the ball axle from outside into the long arm. Put a black pin at the bend. Press the 2L beam onto the pin.
 1 0 140 112.877772 -190.275235 0 -1 0 0.422528 0 -0.90635 0.90635 0 0.422528 32271.dat
 1 71 150 112.877772 -190.275235 -1 0 0 0 1 0 0 0 -1 2736.dat
 1 0 150 4.115761 -139.571932 -1 0 0 0 1 0 0 0 -1 2780.dat
@@ -287,7 +287,7 @@
 0 // 58 | PDF 47-47 | Snap the ball link onto the grey ball of the leg and the black ball of the outer rocker. Turn the crank by hand through one full turn. The leg must move freely.
 1 0 180 66.183295 -38.302784 0 -0.993652 -0.1125 -0.955896 -0.033042 0.29184 -0.293705 0.107538 -0.949828 32293.dat
 0 STEP
-0 // 59 | PDF 48-48 | Build the first rocker on the table. Join the end of the long arm of a 3×5 L beam to the end of a 9L beam with a grey pin. Push a black ball pin into the other end of the 9L beam, the ball outwards.
+0 // 59 | PDF 48-48 | Build the first rocker on the table. Join the long arm to the 9L beam with the grey pin. Insert the ball pin from outside at the other end.
 1 0 -120 -56.972158 -63.837974 0 -1 0 -0.702025 0 0.712152 -0.712152 0 -0.702025 32526.dat
 1 71 -130 -56.972158 -63.837974 -1 0 0 0 1 0 0 0 -1 3673.dat
 1 0 -140 4.605568 -12.767595 0 -1 0 0.63838 0 0.769722 -0.769722 0 0.63838 40490.dat
@@ -295,7 +295,7 @@
 0 STEP
 0 // 60 | PDF 48-48 | Turn the model around. Slide the corner of the L beam onto the rear axle on the left side. Hole 6 of the 9L beam, counted from the grey pin, goes onto the tan crank pin.
 0 STEP
-0 // 61 | PDF 49-49 | Build the second rocker on the table. Push a long tan pin into the end of the long arm of a 3×5 L beam. Slide on a 3L beam and then a 9L beam, joined by a black pin in hole 3 of both. Push a black ball pin into the free end, the ball outwards.
+0 // 61 | PDF 49-49 | Join the long arm, 3L and 9L beams with the tan pin. Link both straight beams at hole 3 with a black pin. Insert the ball pin from outside.
 1 0 -120 -56.972158 63.837974 0 1 0 -0.702025 0 0.712152 0.712152 0 0.702025 32526.dat
 1 19 -140 -56.972158 63.837974 -1 0 0 0 1 0 0 0 -1 32556a.dat
 1 0 -140 -41.577726 51.070379 0 1 0 0.63838 0 0.769722 0.769722 0 -0.63838 32523.dat
@@ -305,13 +305,13 @@
 0 STEP
 0 // 62 | PDF 49-49 | Slide the corner of this L beam onto the front axle on the left side. Hole 6 of the 9L beam goes onto the same crank pin, outside the first rocker. The two rockers cross.
 0 STEP
-0 // 63 | PDF 50-50 | Build the front left leg on the table. Push a blue axle pin, cross end first, into the cross hole of a 2×4 L beam. Push black pins into the hole beside it and into the end of the short arm.
+0 // 63 | PDF 50-50 | Build the front left leg on the table. Insert the blue axle pin cross end first. Add the black pins beside it and at the short end.
 1 0 -140 153.730482 188.842457 0 1 0 -0.098606 0 0.995127 0.995127 0 0.098606 32140.dat
 1 1 -130 153.730482 188.842457 -1 0 0 0 1 0 0 0 -1 43093.dat
 1 0 -130 173.633014 190.814568 -1 0 0 0 1 0 0 0 -1 2780.dat
 1 0 -130 211.465966 214.661323 -1 0 0 0 1 0 0 0 -1 2780.dat
 0 STEP
-0 // 64 | PDF 51-51 | Press a 5L beam onto the blue and the black pin, with its two lowest holes. Press the end of a 7L beam onto the third pin.
+0 // 64 | PDF 51-51 | Fit a 5L beam, with its two lowest holes. Press the end of the 7L beam onto the last pin.
 1 0 -120 152.165849 223.798944 0 1 0 0.152294 0 0.988335 0.988335 0 -0.152294 32524.dat
 1 0 -120 133.82795 186.870345 0 1 0 -0.098606 0 0.995127 0.995127 0 0.098606 32316.dat
 0 STEP
@@ -320,13 +320,13 @@
 1 0 -130 133.82795 186.870345 -1 0 0 0 1 0 0 0 -1 2780.dat
 1 0 -130 132.399144 226.844818 -1 0 0 0 1 0 0 0 -1 2780.dat
 0 STEP
-0 // 66 | PDF 53-53 | Press a 3L beam onto the two lower black pins. Push a 3L axle with a yellow half bush from the inside through the top hole of the 7L beam. Press a long bent beam onto the axle with the cross hole of its long arm.
+0 // 66 | PDF 53-53 | Fit the 3L beam on the lower pins. Insert the axle with its half bush from inside the top hole. Slide the long arm onto the axle.
 1 0 -140 133.113547 206.857582 0 1 0 -0.999362 0 -0.03572 -0.03572 0 0.999362 32523.dat
 1 0 -140 92.865732 232.936566 0 1 0 0.381001 0 -0.924575 -0.924575 0 -0.381001 32271.dat
 1 71 -125 92.865732 232.936566 -1 0 0 0 1 0 0 0 -1 4519.dat
 1 14 -105 92.865732 232.936566 0 0 1 1 0 0 0 1 0 32123a.dat
 0 STEP
-0 // 67 | PDF 54-54 | Turn the leg back. Push a blue axle pin, cross end first, into the end cross hole of the upper bent beam. Push a black pin into hole 5 from the axle. Push a red pin with stop from the outside through the hole at the bend.
+0 // 67 | PDF 54-54 | Turn the leg back and insert the blue axle pin cross end first. Fit the black pin in hole 5 from the axle. Insert the red pin from outside at the bend.
 1 1 -130 -28.081013 148.486079 -1 0 0 0 1 0 0 0 -1 43093.dat
 1 0 -130 18.899751 202.456514 -1 0 0 0 1 0 0 0 -1 2780.dat
 1 4 -140 -18.08324 187.216487 1 0 0 0 1 0 0 0 1 32054.dat
@@ -334,7 +334,7 @@
 0 // 68 | PDF 55-55 | Press the white panel onto the red and the black pin from the inside. Its wide end points up and forward.
 1 15 -120 0.408256 194.8365 1 0 0 0 0.381001 0.924575 0 -0.924575 0.381001 61070.dat
 0 STEP
-0 // 69 | PDF 56-56 | Prepare a third long bent beam. Push a grey ball axle into the cross hole of its long arm, the ball outwards. Push a blue axle pin, cross end first, into the cross hole of its short arm and press the round hole of a 2L beam onto it.
+0 // 69 | PDF 56-56 | Insert the ball axle from outside into the long arm. Insert the blue axle pin cross end first into the short arm. Press the 2L beam onto the pin.
 1 0 -140 112.050045 191.587621 0 1 0 0.433075 0 -0.901358 -0.901358 0 -0.433075 32271.dat
 1 71 -150 112.050045 191.587621 1 0 0 0 1 0 0 0 1 2736.dat
 1 1 -150 -3.887096 100.381374 1 0 0 0 1 0 0 0 1 43093.dat
@@ -347,13 +347,13 @@
 0 // 72 | PDF 58-58 | Snap the ball link onto the grey ball of the leg and the black ball of the inner rocker. Turn the crank by hand through one full turn. The leg must move freely.
 1 0 -160 66.183295 38.302784 0 0.999922 -0.012499 -0.95803 0.003583 0.286645 0.286667 0.011974 0.957955 32293.dat
 0 STEP
-0 // 73 | PDF 59-59 | Build the rear left leg on the table. Push a blue axle pin, cross end first, into the cross hole of a 2×4 L beam. Push black pins into the hole beside it and into the end of the short arm.
+0 // 73 | PDF 59-59 | Build the rear left leg on the table. Insert the blue axle pin cross end first. Add the black pins beside it and at the short end.
 1 0 -140 154.462287 -187.701312 0 -1 0 -0.097944 0 0.995192 -0.995192 0 -0.097944 32140.dat
 1 1 -130 154.462287 -187.701312 -1 0 0 0 1 0 0 0 -1 43093.dat
 1 0 -130 174.366126 -189.660188 -1 0 0 0 1 0 0 0 -1 2780.dat
 1 0 -130 212.214928 -213.481779 -1 0 0 0 1 0 0 0 -1 2780.dat
 0 STEP
-0 // 74 | PDF 60-60 | Press a long bent beam onto the blue and the black pin, with holes 2 and 3 of its long arm, the bend at the top. Press the end of a 7L beam onto the third pin.
+0 // 74 | PDF 60-60 | Fit a long bent beam, with holes 2 and 3 of its long arm, the bend at the top. Press the end of the 7L beam onto the last pin.
 1 0 -120 152.9209 -222.658833 0 -1 0 0.152951 0 0.988234 -0.988234 0 0.152951 32524.dat
 1 0 -120 194.269965 -191.619064 0 -1 0 0.097944 0 -0.995192 0.995192 0 0.097944 32271.dat
 0 STEP
@@ -362,13 +362,13 @@
 1 0 -130 134.558448 -185.742436 -1 0 0 0 1 0 0 0 -1 2780.dat
 1 0 -130 133.156224 -225.717851 -1 0 0 0 1 0 0 0 -1 2780.dat
 0 STEP
-0 // 76 | PDF 62-62 | Press a 3L beam onto the two lower black pins. Push a 3L axle with a yellow half bush from the inside through the top hole of the 7L beam. Press a long bent beam onto the axle with the cross hole of its long arm.
+0 // 76 | PDF 62-62 | Fit the 3L beam on the lower pins. Insert the axle with its half bush from inside the top hole. Slide the long arm onto the axle.
 1 0 -140 133.857336 -205.730144 0 -1 0 -0.999385 0 -0.035056 0.035056 0 -0.999385 32523.dat
 1 0 -140 93.626873 -231.835887 0 -1 0 0.372597 0 -0.927993 0.927993 0 0.372597 32271.dat
 1 71 -125 93.626873 -231.835887 -1 0 0 0 1 0 0 0 -1 4519.dat
 1 14 -105 93.626873 -231.835887 0 0 1 1 0 0 0 1 0 32123a.dat
 0 STEP
-0 // 77 | PDF 63-63 | Prepare a third long bent beam. Push a grey ball axle into the cross hole of its long arm, the ball outwards. Push a black pin into the hole at the bend and press the round hole of a 2L beam onto it.
+0 // 77 | PDF 63-63 | Insert the ball axle from outside into the long arm. Put a black pin at the bend. Press the 2L beam onto the pin.
 1 0 -140 112.877772 -190.275235 0 -1 0 0.422528 0 -0.90635 0.90635 0 0.422528 32271.dat
 1 71 -150 112.877772 -190.275235 1 0 0 0 1 0 0 0 1 2736.dat
 1 0 -150 4.115761 -139.571932 1 0 0 0 1 0 0 0 1 2780.dat
@@ -382,37 +382,37 @@
 0 // 80 | PDF 65-65 | Snap the ball link onto the grey ball of the leg and the black ball of the outer rocker. Turn the crank by hand through one full turn. The leg must move freely.
 1 0 -180 66.183295 -38.302784 0 0.993652 0.1125 0.955896 -0.033042 0.29184 0.293705 0.107538 -0.949828 32293.dat
 0 STEP
-0 // 81 | PDF 66-66 | Turn the model around. Push two red pins with stop, one hole deep, into the lower corner holes of a 5×7 frame. Stand the frame in front of the two T beams, the stops towards the head. Push the red pins home into the T beams.
+0 // 81 | PDF 66-66 | Turn the model around. Push the red pins one hole into the lower corners of the frame. Stand it in front of the T beams and push both pins home.
 1 71 0 -80 -200 1 0 0 0 0 -1 0 1 0 64179.dat
 1 4 -40 -20 -200 0 0 1 0 1 0 -1 0 0 32054.dat
 1 4 40 -20 -200 0 0 1 0 1 0 -1 0 0 32054.dat
 0 STEP
-0 // 82 | PDF 67-67 | Press the EV3 onto the four upright pins of the long beams. The screen is at the head end, the sensor sockets face the grey frame.
+0 // 82 | PDF 67-67 | Fit the rechargeable battery or 6 AA batteries. Face the screen towards the head. Press the EV3 down onto all four pins.
 1 15 0 -140 0 1 0 0 0 1 0 0 0 1 95646.dat
 0 STEP
-0 // 83 | PDF 68-68 | Plug a 35 cm cable into port B. Lead it over the EV3 and down through the grey frame to the left large motor.
+0 // 83 | PDF 68-68 | Run a 35 cm cable from B over the EV3. Pass it beside the grey frame to the left motor. The new cable is black.
 0 STEP
-0 // 84 | PDF 68-68 | Plug a 35 cm cable into port C. Lead it over the EV3 and down through the grey frame to the right large motor.
+0 // 84 | PDF 68-68 | Run a 35 cm cable from C over the EV3. Pass it beside the grey frame to the right motor. The new cable is black.
 0 STEP
-0 // 85 | PDF 69-70 | Plug a 25 cm cable into the touch sensor below the robot. Lead it out behind the left motor and up to port 1, the port nearest the USB side.
+0 // 85 | PDF 69-70 | Plug a 25 cm cable into the touch sensor under the robot. Run it up through the grey frame to port 1, nearest the USB side.
 0 STEP
-0 // 86 | PDF 71-71 | Turn the model around. Plug the 50 cm cable into port A. Lead it over the EV3, down behind the motors and forward under the belly. Leave the plug free under the front box, it belongs to the jaw motor.
+0 // 86 | PDF 71-71 | Turn the model around. Run the 50 cm cable from A over the EV3 and down through the grey frame. Leave the plug under the belly for step 154.
 0 STEP
-0 // 87 | PDF 72-72 | Turn the model around. Push a black pin from the inside into the end of the short arm of a 2×4 L beam. Hold the L beam inside the right post of the grey frame, cross hole at the top, short arm at the bottom and pointing back. Push a red pin with stop from the outside through the post into hole 3 of the L beam.
+0 // 87 | PDF 72-72 | Turn the model around. Insert the black pin from outside the short arm. Hold the beam inside the right post and push the red pin through the post into hole 3.
 1 0 20 -120 -200 0 -1 0 0 0 1 -1 0 0 32140.dat
 1 4 40 -80 -200 -1 0 0 0 1 0 0 0 -1 32054.dat
 1 0 30 -60 -220 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // 88 | PDF 73-73 | Turn the model around. Push a black pin from the inside into the end of the short arm of a 2×4 L beam. Hold the L beam inside the left post of the grey frame, cross hole at the top, short arm at the bottom and pointing back. Push a red pin with stop from the outside through the post into hole 3 of the L beam.
+0 // 88 | PDF 73-73 | Turn the model around. Insert the black pin from outside the short arm. Hold the beam inside the left post and push the red pin through the post into hole 3.
 1 0 -20 -120 -200 0 -1 0 0 0 1 -1 0 0 32140.dat
 1 4 -40 -80 -200 1 0 0 0 1 0 0 0 1 32054.dat
 1 0 -30 -60 -220 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // 89 | PDF 74-74 | Turn the model around. Hold a 4×4 bent beam between the two L beams, its bend at the top. Push a 9L axle from the right through the grey frame, both L beams and the bent beam. It sticks out equally on both sides.
+0 // 89 | PDF 74-74 | Turn the model around. Hold the bent beam between the L beams, bend up. Slide the 9L axle through from the right and centre it.
 1 0 0 -120 -200 0 1 0 1 0 0 0 0 -1 32348.dat
 1 71 0 -120 -200 1 0 0 0 1 0 0 0 1 60485.dat
 0 STEP
-0 // 90 | PDF 75-75 | Build the red bridge on the table. Push a 3L axle through a red 1×2 cross block. Put the stop of a red pin on each axle end. Press a red 1×3 cross block onto each pin and push a blue axle pin, cross end first, into its lower cross hole.
+0 // 90 | PDF 75-75 | Centre a 3L axle in the red 1×2 block. Fit a red pin by its stop and a 1×3 block on each end. Insert the blue axle pins cross end first.
 1 4 0 -140 -220 1 0 0 0 0 1 0 -1 0 6536.dat
 1 71 0 -140 -220 1 0 0 0 1 0 0 0 1 4519.dat
 1 4 -40 -140 -220 -1 0 0 0 1 0 0 0 -1 32054.dat
@@ -424,7 +424,7 @@
 0 STEP
 0 // 91 | PDF 75-75 | Press the two blue pins from behind into the posts of the grey frame, into hole 3 from the top. The red bridge lies behind the top of the frame.
 0 STEP
-0 // 92 | PDF 76-76 | Prepare a 13L beam for the right side of the tail. Push long blue pins, short end first, from the left into holes 3 and 5 from the top. Push black pins from the left into holes 10 and 13.
+0 // 92 | PDF 76-76 | Prepare a 13L beam for the right side of the tail. Push long blue pins, long end first, from the left into holes 3 and 5 from the top. Push black pins from the left into holes 10 and 13.
 1 0 40 40.897481 -284.959205 0 1 0 0.541327 0 0.840812 0.840812 0 -0.541327 41239.dat
 1 1 40 -26.367506 -241.653068 1 0 0 0 1 0 0 0 1 6558.dat
 1 1 40 7.264987 -263.306137 1 0 0 0 1 0 0 0 1 6558.dat
@@ -440,13 +440,13 @@
 0 STEP
 0 // 95 | PDF 77-77 | Press this unit from the left onto the two long blue pins, with holes 1 and 3 of the 5L beam. Keep the cables in front of it.
 0 STEP
-0 // 96 | PDF 78-78 | Build the tail tip. Take a double-bent beam. Push a 5L axle through its upper end cross hole, a long blue pin through hole 7 at the first bend and a 3L axle through its lower end cross hole.
+0 // 96 | PDF 78-78 | Insert the 5L axle at the top and the 3L axle at the bottom. Push the blue pin into hole 7 at the bend, short end first.
 1 0 -20 209.059949 -393.224548 0 -1 0 -0.541327 0 0.840812 -0.840812 0 -0.541327 32009.dat
 1 71 0 74.529974 -306.612274 1 0 0 0 1 0 0 0 1 32073.dat
 1 1 0 175.427455 -371.571479 1 0 0 0 1 0 0 0 1 6558.dat
 1 71 0 165.753812 -460.489535 1 0 0 0 1 0 0 0 1 4519.dat
 0 STEP
-0 // 97 | PDF 78-78 | Slide a red bush onto the 5L axle. Hang the end hole of a 13L beam on the blue pin. Push a long blue pin through the end hole of a 7L beam. Put hole 4 of the 7L beam on the 3L axle and the blue pin into the slot between the bends.
+0 // 97 | PDF 78-78 | Slide the bush onto the 5L axle. Fit the 13L beam on the blue pin. Push a blue pin through the slot, short end first. Fit the 7L beam on this pin, hole 4 on the 3L axle.
 1 4 0 74.529974 -306.612274 0 0 1 1 0 0 0 1 0 3713.dat
 1 0 0 59.713728 -339.78574 0 1 0 0.264881 0 0.964281 0.964281 0 -0.264881 41239.dat
 1 0 0 165.753812 -460.489535 0 1 0 0.961744 0 -0.273951 -0.273951 0 -0.961744 32524.dat
@@ -463,14 +463,14 @@
 1 0 -30 91.346221 -317.438808 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 -30 141.794962 -349.918411 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // 101 | PDF 80-80 | Close the left side with a second 13L beam. Hole 1 goes onto the black pin behind the grey frame, holes 3, 5, 10 and 13 onto the pins and hole 9 onto the axle.
+0 // 101 | PDF 80-80 | Fit the left 13L beam. Hole 1 goes on the black pin and hole 9 on the axle. Use holes 3, 5, 10 and 13 for the other pins.
 1 0 -40 40.897481 -284.959205 0 1 0 0.541327 0 0.840812 0.840812 0 -0.541327 41239.dat
 0 STEP
 0 // 102 | PDF 81-81 | Press a long white panel onto the two long blue pins on each side of the tail. The tips point down.
 1 15 -60 -60 -220 0 1 0 0.541327 0 0.840812 0.840812 0 -0.541327 64393.dat
 1 15 60 -60 -220 0 -1 0 -0.541327 0 0.840812 -0.840812 0 -0.541327 64681.dat
 0 STEP
-0 // 103 | PDF 82-82 | Push a 3L axle through the lower end hole of the bent beam and a long blue pin through the hole above it. Push long blue pins through holes 1, 4 and 6 from the top of the middle 13L beam. All stick out equally on both sides.
+0 // 103 | PDF 82-82 | Centre the 3L axle at the bend. Push the blue pins in from the left, long end first. Use the hole above the axle and holes 1, 4 and 6 from the top of the middle beam.
 1 71 0 -72 -296 1 0 0 0 1 0 0 0 1 4519.dat
 1 1 0 -88 -284 1 0 0 0 1 0 0 0 1 6558.dat
 1 1 0 -56 -308 1 0 0 0 1 0 0 0 1 6558.dat
@@ -485,7 +485,7 @@
 1 15 -20 -120 -260 0 1 0 0.6 0 0.8 0.8 0 -0.6 64391.dat
 1 15 20 -120 -260 0 -1 0 -0.6 0 0.8 -0.8 0 -0.6 64683.dat
 0 STEP
-0 // 106 | PDF 85-85 | Slide the cross hole of a red 1×2 cross block onto the left end of the 9L axle. Push three black pins into the left side of the EV3. Push two blue axle pins, round end first, into the two outer holes on top of the grey frame.
+0 // 106 | PDF 85-85 | Slide the red 1×2 block onto the left end of the axle. Fit three black pins on the EV3. Insert both blue axle pins from above, round end first.
 1 4 -60 -120 -200 1 0 0 0 0 -1 0 1 0 6536.dat
 1 0 -90 -120 -80 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 -90 -140 -40 1 0 0 0 1 0 0 0 1 2780.dat
@@ -502,7 +502,7 @@
 0 // 108 | PDF 87-87 | Press a 5L beam onto the blue pin and the lowest black pin in the EV3.
 1 0 -100 -120 -120 0 1 0 1 0 0 0 0 -1 32316.dat
 0 STEP
-0 // 109 | PDF 88-88 | Build the flank on the table. Push two long blue pins, short end first, into the short white panel. Slide the red 1×3 cross block and the long panel onto them. Fix a red tooth outside the joint with a red 2L axle.
+0 // 109 | PDF 88-88 | Insert both blue pins into the short panel, short end first. Add the red block and the long panel. Secure the red tooth with the 2L axle.
 1 4 -100 -120 0 -1 0 0 0 -1 0 0 0 1 42003.dat
 1 1 -100 -140 0 0 0 1 0 1 0 -1 0 0 6558.dat
 1 1 -100 -120 0 0 0 1 0 1 0 -1 0 0 6558.dat
@@ -526,7 +526,7 @@
 0 // 113 | PDF 91-91 | Press a 5L beam onto the blue pin and the lowest black pin in the EV3.
 1 0 100 -120 -120 0 1 0 1 0 0 0 0 -1 32316.dat
 0 STEP
-0 // 114 | PDF 92-92 | Build the flank on the table. Push two long blue pins, short end first, into the long white panel. Slide the red 1×3 cross block and the short panel onto them. Fix a red tooth outside the joint with a red 2L axle.
+0 // 114 | PDF 92-92 | Insert both blue pins into the long panel, short end first. Add the red block and the short panel. Secure the red tooth with the 2L axle.
 1 4 100 -120 0 -1 0 0 0 -1 0 0 0 1 42003.dat
 1 1 100 -140 0 0 0 -1 0 1 0 1 0 0 6558.dat
 1 1 100 -120 0 0 0 -1 0 1 0 1 0 0 6558.dat
@@ -581,7 +581,7 @@
 1 4 20 15.571343 400.663053 1 0 0 0 0.849249 0.527992 0 -0.527992 0.849249 6536.dat
 1 0 20 27.276405 381.610716 0 0 -1 0.527992 0.849249 0 0.849249 -0.527992 0 6628.dat
 0 STEP
-0 // 125 | PDF 102-102 | Push two black pins into the bar of each black T beam from the inner side and one into the end of its stem from the outer side. Press the T beams onto the motor, stems forward along the fork.
+0 // 125 | PDF 102-102 | Insert two black pins from inside each T beam. Insert the third from outside at the end of the stem. Fit both beams with the stems forward.
 1 0 -40 60 240 0 1 0 1 0 0 0 0 -1 60484.dat
 1 0 -30 40 200 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 -30 80 200 1 0 0 0 1 0 0 0 1 2780.dat
@@ -596,7 +596,7 @@
 1 71 0 20 160 1 0 0 0 1 0 0 0 1 32073.dat
 1 1 0 0 160 0 0 1 0 1 0 -1 0 0 6558.dat
 0 STEP
-0 // 127 | PDF 104-104 | Put a red 1×3 cross block behind the grey block and a red 3L cross block in front of it, both upright on the blue pin. Push a 3L axle through the ears and the lower cross hole of each red block.
+0 // 127 | PDF 104-104 | Stand the red blocks on the blue pin, 1×3 behind and 3L in front. Push both 3L axles through the motor tabs and lower cross holes.
 1 4 0 0 140 1 0 0 0 -1 0 0 0 -1 42003.dat
 1 4 0 0 180 1 0 0 0 1 0 0 0 1 32184.dat
 1 71 0 20 140 1 0 0 0 1 0 0 0 1 4519.dat
@@ -626,7 +626,7 @@
 1 1 0 -20 240 1 0 0 0 1 0 0 0 1 6558.dat
 1 1 0 -20 300 1 0 0 0 1 0 0 0 1 6558.dat
 0 STEP
-0 // 133 | PDF 109-109 | Build the snout on the table. Hold a red 3L cross block on each side of a 5L beam. Push a 5L axle through the upper ends of the blocks and hole 3 of the beam. Push a black 6L axle through the lower ends of the blocks.
+0 // 133 | PDF 109-109 | Hold the red blocks on either side of the 5L beam. Insert the 5L axle through the upper ends and hole 3. Push the 6L axle through the lower ends.
 1 0 0 -14.832397 339.664794 0 1 0 0.99162 0 -0.12919 -0.12919 0 -0.99162 32316.dat
 1 4 -20 2.583802 329.832397 1 0 0 0 0.87081 0.49162 0 -0.49162 0.87081 32184.dat
 1 4 20 2.583802 329.832397 1 0 0 0 0.87081 0.49162 0 -0.49162 0.87081 32184.dat
@@ -644,7 +644,7 @@
 1 15 5 -7.080992 399.161985 -1 0 0 0 0.460553 0.887632 0 0.887632 -0.460553 98347.dat
 1 0 -20 -9.664794 379.329588 0 1 0 0.99162 0 -0.12919 -0.12919 0 -0.99162 32523.dat
 0 STEP
-0 // 136 | PDF 109-109 | Turn the head around. Press a red tooth onto each end of the 5L axle, tips down. Push the snout in from the right: the end hole of the 5L beam onto the front blue pin, the 6L axle into the hole at the lower bend of the left cheek.
+0 // 136 | PDF 109-109 | Turn the head around. Fit the red teeth pointing down. From the right, press the snout onto the front pin and the 6L axle into the lower bend.
 1 4 -40 -14.832397 339.664794 0 1 0 0.87081 0 -0.49162 -0.49162 0 -0.87081 41669.dat
 1 4 40 -14.832397 339.664794 0 -1 0 -0.87081 0 -0.49162 0.49162 0 -0.87081 41669.dat
 0 STEP
@@ -669,7 +669,7 @@
 1 0 60 60 240 0 1 0 0 0 -1 -1 0 0 32526.dat
 1 0 55 10.167603 302.583802 0 0 1 0.87081 0.49162 0 -0.49162 0.87081 0 6575a.dat
 0 STEP
-0 // 142 | PDF 115-115 | Build a blade arm on the table. Hold a red bush between the ears of a red split block and push the axle of a red blade through them. Push a black pin through hole 4 at the bend of a 4×4 bent beam into the block. Push a blue axle pin, cross end first, into the lower cross hole of the beam.
+0 // 142 | PDF 115-115 | Push the blade axle through the split block and bush. Pin the block to hole 4 at the bend. Insert the blue axle pin cross end first.
 1 4 60 -70.117527 215.446579 0 -1 0 -0.587785 0 -0.809017 0.809017 0 -0.587785 41678.dat
 1 4 60 -70.117527 215.446579 1 0 0 0 0.809017 -0.587785 0 0.587785 0.809017 3713.dat
 1 4 60 -70.117527 215.446579 0 1 0 0.809017 0 0.587785 0.587785 0 -0.809017 98568.dat
@@ -679,7 +679,7 @@
 0 STEP
 0 // 143 | PDF 115-115 | Press the blue pin into the right L beam, into the hole between the two black pins and the lower end. The arm must swing easily up and down.
 0 STEP
-0 // 144 | PDF 116-116 | Build the crest bar on the table. Hold a red 1×2 cross block between the ears of a red split block and push a red 2L axle through them. Push a black pin from the front into the cross block and two into the split block.
+0 // 144 | PDF 116-116 | Place the 1×2 block inside the split block. Push the 2L axle through both. From the front insert one black pin above and two below.
 1 4 0 -116.270083 238.874084 1 0 0 0 -0.660918 -0.750458 0 0.750458 -0.660918 41678.dat
 1 4 0 -116.270083 238.874084 1 0 0 0 -0.750458 0.660918 0 -0.660918 -0.750458 6536.dat
 1 4 0 -116.270083 238.874084 1 0 0 0 0.750458 -0.660918 0 0.660918 0.750458 32062.dat
@@ -687,7 +687,7 @@
 1 0 -10 -107.870092 259.597021 0 0 -1 -0.660918 0.750458 0 0.750458 0.660918 0 2780.dat
 1 0 10 -107.870092 259.597021 0 0 -1 -0.660918 0.750458 0 0.750458 0.660918 0 2780.dat
 0 STEP
-0 // 145 | PDF 116-116 | Press the red block with two round holes and one cross hole onto the two lower pins. Push a 3L axle through its cross hole and a red joiner onto each end. Push a 3L axle into each joiner and slide a red 1×2 cross block onto each axle.
+0 // 145 | PDF 116-116 | Fit the red block on the lower pins. Centre a 3L axle and add a joiner at each end. Fit a 3L axle and a 1×2 block on each side.
 1 4 0 -99.470101 280.319959 1 0 0 0 -0.750458 0.660918 0 -0.660918 -0.750458 32291.dat
 1 71 0 -99.470101 280.319959 1 0 0 0 0.750458 -0.660918 0 0.660918 0.750458 4519.dat
 1 4 -30 -99.470101 280.319959 0 0 1 0.750458 -0.660918 0 0.660918 0.750458 0 59443.dat
@@ -702,7 +702,7 @@
 0 // 147 | PDF 117-117 | Turn the head around. Press the second black cam onto the left end of the lower 6L axle, at the same angle as the first one.
 1 0 -55 10.167603 302.583802 0 0 -1 -0.87081 0.49162 0 0.49162 0.87081 0 6575a.dat
 0 STEP
-0 // 148 | PDF 118-118 | Build a blade arm on the table. Hold a red bush between the ears of a red split block and push the axle of a red blade through them. Push a black pin through hole 4 at the bend of a 4×4 bent beam into the block. Push a blue axle pin, cross end first, into the lower cross hole of the beam.
+0 // 148 | PDF 118-118 | Push the blade axle through the split block and bush. Pin the block to hole 4 at the bend. Insert the blue axle pin cross end first.
 1 4 -60 -70.117527 215.446579 0 -1 0 -0.587785 0 -0.809017 0.809017 0 -0.587785 41678.dat
 1 4 -60 -70.117527 215.446579 1 0 0 0 0.809017 -0.587785 0 0.587785 0.809017 3713.dat
 1 4 -60 -70.117527 215.446579 0 -1 0 -0.809017 0 0.587785 -0.587785 0 -0.809017 98568.dat
@@ -712,7 +712,7 @@
 0 STEP
 0 // 149 | PDF 118-118 | Press the left arm on. Its blue pin goes into the left L beam, its free cross hole onto the end of the crest bar. The crest must swing easily.
 0 STEP
-0 // 150 | PDF 119-119 | Prepare a 4×4 bent beam. Push a red 2L axle into each end cross hole. Push black pins into the two holes next to the bend on each arm. The hole at the bend stays free.
+0 // 150 | PDF 119-119 | Put a 2L axle in each end of the bent beam. Fit two black pins on each arm. Leave the bend free.
 1 0 53.665631 -124.360693 258.39918 -0.447214 0 -0.894427 0.67123 0.660918 -0.335615 0.591143 -0.750458 -0.295571 32348.dat
 1 4 -53.665631 -130.96987 265.903765 0 0.447214 -0.894427 -0.660918 0.67123 0.335615 0.750458 0.591143 0.295571 32062.dat
 1 0 -17.888544 -144.394478 254.08091 0 0 -1 -0.660918 0.750458 0 0.750458 0.660918 0 2780.dat
@@ -737,14 +737,26 @@
 1 4 20.978714 -158.140938 255.299793 0 0.951057 -0.309017 -0.660918 0.231904 0.713728 0.750458 0.204235 0.62857 98568.dat
 1 4 43.657195 -148.911634 263.427906 0 0.615661 -0.788011 -0.660918 0.591369 0.462028 0.750458 0.52081 0.406902 98568.dat
 0 STEP
-0 // 154 | PDF 122-122 | Hold the head in front of the robot. Plug the free end of the 50 cm cable into the back of the jaw motor.
+0 // 154 | PDF 122-122 | Turn the model around. Hold the head in front of the robot. Plug the free end of the 50 cm cable into the back of the jaw motor.
 0 STEP
-0 // 155 | PDF 122-122 | Press the head on from the front. The long blue pin of the box goes into the red block, the two short blue pins of the head go into the lower frame. The cable must not be pinched.
+0 // 155 | PDF 122-122 | Turn the model around. Push the long blue pin into the red block and the blue axle pins into the lower frame. Keep cable A clear.
 0 STEP
 0 // 156 | PDF 123-123 | Plug a 25 cm cable into the back of the infrared sensor. Lead it over the EV3 to port 4, the sensor port farthest from the USB side.
 0 STEP
-0 // 157 | PDF 124-124 | Turn the model around. Press the last two white panels onto the free ends of the red pins at the top of the grey frame, one on each side. They slope over the rear corners of the EV3.
-1 15 -60 -161.502077 -163.985174 0 1 0 0.93358 0 0.358368 0.358368 0 -0.93358 64391.dat
-1 15 60 -161.502077 -163.985174 0 -1 0 -0.93358 0 0.358368 -0.358368 0 -0.93358 64683.dat
+0 // 157 | PDF 124-124 | Turn the model around. Press a short white panel onto each red pin at the top of the grey frame. Tilt the tips up slightly to clear the plugs in 1 and 4.
+1 15 -60 -166.302269 -166.072357 0 1 0 0.898794 0 0.438371 0.438371 0 -0.898794 64391.dat
+1 15 60 -166.302269 -166.072357 0 -1 0 -0.898794 0 0.438371 -0.438371 0 -0.898794 64683.dat
 0 STEP
 0 // 158 | PDF 125-125 | DINOR3X is finished. Turn both cranks and move the jaw by hand. Nothing may rub, and no cable may touch a leg.
+0 STEP
+0 // 159 | PDF 124-124 | Turn the model around. Switch off the EV3. Pull the two short top panels sideways off the red pins.
+0 STEP
+0 // 160 | PDF 88-88 | Pull both white sides off the EV3. Keep each pair of panels together.
+0 STEP
+0 // 161 | PDF 87-87 | Pull the two black 5L beams off sideways. Leave the black pins in the EV3.
+0 STEP
+0 // 162 | PDF 68-68 | Turn the model around. Press the latches and unplug all five cables from the EV3. Move the loose ends aside.
+0 STEP
+0 // 163 | PDF 67-67 | Turn the model around. Lift the EV3 straight off the four pins. Keep the cables clear.
+0 STEP
+0 // 164 | PDF 67-67 | Open the lid and replace all 6 AA batteries. Put everything back in reverse order. Check the cables against steps 83 to 86 and 156.
