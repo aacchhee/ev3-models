@@ -143,8 +143,12 @@ def check_leads(names, plan, parts, solids, shell):
               f"{edge:.1f} mm on edge, {gap:.1f} mm from the parts")
 
 
-def routed(rows, names):
-    return rows + [[f"cord-{name}", 0] for name in names]
+def routed(rows, names, routes=None):
+    def colour(name):
+        route = (routes or {}).get(name)
+        return route.get("colour", 0) if isinstance(route, dict) else 0
+
+    return rows + [[f"cord-{name}", colour(name)] for name in names]
 
 
 def annotate(pixels, labels):
@@ -201,3 +205,30 @@ def visibility(library, jobs, plan):
             print(n, step["id"], len(rings), "mouths,", len(tips), "tips")
     if failed:
         raise SystemExit(f"Check visibility at {failed}")
+
+
+class WalkerLibrary(LessonLibrary):
+    """Additional gear and joint geometry used when drawing I'm Possible Too."""
+
+    @cache
+    def holes(self, part):
+        holes = super().holes(part)
+        if part == "3648b.dat":
+            # A cross made of faces, as in tools/socket_marks.py.
+            return [*holes, (np.array([0., 0, -10]), np.array([0., 0, 10]))]
+        if part == "92906.dat":
+            # The inner cross primitives here describe an axle, not a socket.
+            return []
+        if part == "42610.dat":
+            # Include the recess up to each rim of the pulley.
+            return [(np.array([0., 0, -10]), np.array([0., 0, 10]))]
+        return holes
+
+    @cache
+    def pin_axes(self, part):
+        if part == "48989.dat":
+            return [placed(np.array([[0, 0, 0], [0, -20, 0]]), matrix)
+                    for name, matrix in self.refs(part) if name == "connect.dat"]
+        if part == "92906.dat":
+            return [np.array([[0., 0, -10], [0., 0, -50]])]
+        return super().pin_axes(part)

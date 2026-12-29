@@ -99,6 +99,7 @@ def generate(robot, tmp, library, check, draft=None, only=()):
     # ARROWS = {"05a": [(from, ..., to), ...]} adds arrows that pull.py can't find by itself.
     pulls, extra = source.get("PULL", {}), source.get("ARROWS", {})
     # ZOOM = {"05a": 80} frames the coloured parts and arrows of that picture with 80 LDU around them.
+    # [80, 80, 80, 10] gives the left, right, top and bottom apart, where one side would stay empty paper.
     zoom = source.get("ZOOM", {})
     # CLOSE = {"05a": 80} does the same around the arrows and marks alone, for a unit too large to fit.
     close = source.get("CLOSE", {})
@@ -116,6 +117,7 @@ def generate(robot, tmp, library, check, draft=None, only=()):
     gone, off, extras = source.get("GONE", []), source.get("OFF", ()), source.get("EXTRA", [])
     bare = source.get("BARE", ())
     # LID = {"124": (#n, 90)} opens EV3 brick #n in that picture. The lid for AA batteries is drawn this far below it.
+    # A third number moves the two arrows from x = -90 to that x. The press tabs are at 90.
     lids = source.get("LID", {})
     cables = source.get("CABLES", {})  # {step: {length: count}}
     # MARKS = True puts a green ring or cross on every hole that takes a part. Each one has to show in a picture
@@ -227,12 +229,12 @@ def generate(robot, tmp, library, check, draft=None, only=()):
             apart.update((a,b) for a,b in pairs if a in shown and b in shown and
                          math.dist(offset(shown[a],shown[b]),offset(parts[a-1],parts[b-1])) > .1)
         if label in lids:
-            brick, way = lids[label]
+            brick, way, side = (*lids[label], -90)[:3]
             pid, colour, at, m = rows[order.index(brick)]
             spot = lambda x, y, z: [a+m[3*k]*x+m[3*k+1]*y+m[3*k+2]*z for k,a in enumerate(at)]
             rows = [["99141c01",*row[1:]] if i == brick else row for i,row in zip(order,rows)]
             vivid.append(["99143",71,spot(0,90+way,0),m])
-            arrows += [(spot(-90,96,z),spot(-90,70+way,z)) for z in (-90,90)]
+            arrows += [(spot(side,96,z),spot(side,70+way,z)) for z in (-90,90)]
         cords = leads.picture(n, dict(zip(order,rows)), n in off, view) if leads and joints and wired else []
         for _,row,new,*_ in cords:
             (vivid if new or not prior else faint).append(row)
@@ -476,6 +478,8 @@ def generate(robot, tmp, library, check, draft=None, only=()):
                                **{"optional": k for k,(first,_) in enumerate(extras,1)
                                   if first <= n < [*extras,(len(steps)+1,)][k][0]})
                           for n,(step,(_,rows)) in enumerate(zip(steps,groups),1)])
+        if "credit" in site:  # Names the changes to the design in four languages. Without it the site shows its usual line.
+            reader["credit"] = site["credit"]
         if extras:
             reader["extra"] = [title for _,title in extras]
         (tmp / "reader.json").write_bytes((json.dumps(reader,ensure_ascii=False,indent=1)+"\n").encode())

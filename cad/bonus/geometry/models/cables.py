@@ -10,6 +10,9 @@ Each way holds from its step on until the next one. It has
     until    last step whose parts are in its way, when the later ones are still on the table
     named    True for port letters although nothing moves, to compare the cables
     fold     True when a part close behind a plug makes the cable turn right there, more sharply than elsewhere
+    carry    how far behind a plug the cable comes along when a picture pulls that plug out, in LDU, one length or one
+             for each end. The shift fades out over it. Without it a cable that turns back runs through its own plug.
+    pulled   {points, flat} of its own for pictures with a plug pulled out, where parts are in the way of carry
     away     True when it belongs to a unit as drawn in its first step, moved by PULL and POSE
 A picture shows a cable when it shows part #by, the device when left out. In the step where a way begins the cable has
 its full colour, plugs that go in now are pulled out with an arrow, and these or a loose one carry the port letter.
@@ -89,15 +92,24 @@ class Leads:
 
     def curve(self, name, way, rows, out=(0, 0)):
         """Centreline, cross-sections and the poses of both plugs. rows are the drawn parts by #n."""
+        if any(out):
+            way = way | way.get("pulled", {})
         lead, points, plugs = self.table[name], np.array(way["points"], float), []
         level = np.broadcast_to(way.get("level", [0, -1, 0]), (2, 3))
-        for end, line, up, away in zip(ENDS, (points[::-1], points), level, out):
+        along = np.r_[0, np.linalg.norm(np.diff(points, axis=0), axis=1).cumsum()]
+        moved = points.copy()
+        carry = np.broadcast_to(way.get("carry", 0), 2)
+        for end, line, up, away, length in zip(ENDS, (points[::-1], points), level, out, carry):
             if end in way["ends"]:
                 pose = self.seat(rows[lead[end]], name if end == "brick" else None)
             else:
                 pose = ribbon.loose(line, up)
+            if away and length:
+                behind = along if end == "device" else along[-1]-along
+                fade = (1+np.cos(np.pi*np.minimum(behind/length, 1)))/2
+                moved += away * fade[:, None] * pose[:3, 2]
             plugs.append(pose @ shifted(away))
-        return *ribbon.cable(points, *plugs, way.get("flat", {}), 2 if way.get("fold") else 6), plugs
+        return *ribbon.cable(moved, *plugs, way.get("flat", {}), 2 if way.get("fold") else 6), plugs
 
     def shape(self, rings, plugs):
         lines = [*ribbon.quads(rings), *(

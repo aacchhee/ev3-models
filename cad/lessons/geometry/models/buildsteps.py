@@ -59,6 +59,8 @@ In a drawing the parts that are in place are pale. New ones have their full colo
 Green circles mark round holes and green crosses mark cross-shaped sockets. Small holes get a close-up, with the whole robot small in a corner.
 "alone": true in a step keeps its view as it is, without a second one.
 "secondFocus": [[x, y, z]] in a step names points that its second view must show too, such as the pins under a unit that comes down.
+"rings": [[[x, y, z], [x, y, z]]] adds a ring, its centre and the way it faces, for an open hole that gets none by itself.
+"secondCrop": [[x, y, z]] frames the second view on these points alone, "secondWhole": true shows the whole robot in it.
 Writes model.ldr (staged), steps/MODEL-step-NN.png, BUILD.md and public.yml (chapters for ev3lessons.yml).
 """
 import argparse, json, math, re, struct, subprocess, sys, zlib
@@ -138,14 +140,14 @@ def tray(parts, cables={}):
 
 
 # Cables and sections of a legacy plan. The model's own script draws them.
-LEADS = {"routes", "fixedRoutes", "tags", "sockets", "detail", "carried", "pale"}
+LEADS = {"routes", "fixedRoutes", "tags", "sockets", "detail", "details", "lid", "carried", "pale", "tools"}
 
 
 def check(plan, total, without=()):
     done, loose = [], set()
     for n, step in enumerate(plan, 1):
         refs, join, only = step["refs"], step.get("join", []), step.get("only")
-        extra = set(step) - {"chapter", "refs", "only", "join", "away", "draw", "cables", "eye", "pull", "slide", "plugs", "plugPull", "arrows", "text", "note", "below", "unplug", "off", "back", "again", "turned", "page", "own", "stay", "flip", "side", "alone", "over"} - LEADS
+        extra = set(step) - {"chapter", "refs", "only", "join", "away", "draw", "cables", "eye", "pull", "slide", "plugs", "plugPull", "arrows", "text", "note", "below", "unplug", "off", "back", "again", "turned", "page", "own", "stay", "flip", "side", "alone", "over", "secondFocus", "secondCrop", "secondWhole", "rings"} - LEADS
         assert not extra, (n, extra)
         assert not set(refs) & set(done) and len(set(refs)) == len(refs), (n, "part used twice", sorted(set(refs) & set(done)))
         assert set(join) <= loose, (n, "joins parts that are not in a separate group", sorted(set(join)-loose))
@@ -206,6 +208,8 @@ def pictures(plan, parts, name):
             part, color, at, turn = parts[r-1]
             return [part, color, [a+b for a, b in zip(at, short.get(r, (0, 0, 0)))], turn]
         shown = [put(r) for r in before] + [plug(parts, w) for w in plugs if owner(w) in before]
+        if "id" in step and step.get("lid"):
+            shown = [put(step["lid"])]
         fresh = [plug(parts, w) for w in moving]
         plugs += step.get("plugs", [])
         if not step.get("own", True): continue
@@ -220,6 +224,12 @@ def pulled(library, job, step):
     from pull import pull, stopped  # noqa: PLC0415
     n, file, eye, rows, before, new = job
     place, home = {r: before+i for i, r in enumerate(new)}, rows
+    if "id" in step and step.get("lid"):
+        # The brick lies on its face with the catches released.
+        _, _, at, turn = next(row for row in rows if row[0] in ("95646", "95646c01"))
+        offset = np.reshape(turn, (3, 3)) @ [0, 150, 0]
+        opened = [["99141c01", 71, at, turn], ["99143", 71, np.add(at, offset).tolist(), turn]]
+        return n, file, eye, opened, 1, ["lid"], step.get("arrows", []), None
     if not new:  # Nothing goes on, the drawing shows the robot in full colour, or pale behind arrows that show the way of the cables.
         return n, file, eye, rows, len(rows) if step.get("arrows") else 0, new, step.get("arrows", []), None
     bodies = groups(library, rows, [place[r] for r in step["join"] if r in place], WITHIN-{"933c01"}, WHOLE) if step.get("join") else []
@@ -634,6 +644,8 @@ def main():
     import prepare  # noqa: PLC0415
     if stable:
         from lesson import LessonLibrary as Library, add_routes, routed
+        if a.model == "im-possible-too":
+            from lesson import WalkerLibrary as Library
     library = Library(a.draw / "ldraw-library.zip")
     prepare.BUILD = a.draw.resolve()
     if a.views or a.look:
@@ -649,17 +661,25 @@ def main():
     if a.check: return
     cover = book.get("cover") if stable and (not wanted or 0 in wanted) else None
     full = [parts[r-1] for r in cover["refs"]] if cover else []
-    prepare.geometry({p[0] for j in jobs for p in j[3]} | {p[0] for p in full}, prefix=a.model+"-")
+    required = {p[0] for j in jobs for p in j[3]} | {p[0] for p in full}
+    if stable and book.get("sockets"):
+        required.update(parts[int(owner.split(":")[0])-1][0]
+                        for pair in book["sockets"].values() for owner in pair)
+        required.add("933c01")
+    prepare.geometry(required, prefix=a.model+"-")
     source = prepare.BUILD / f"{a.model}-cad.json"
     if stable:
         add_routes(source, book.get("routes", {}), book.get("routeEnds"), {ref+1: row for ref, row in parts.items()}, book.get("flat"))
     if cover:
-        full = routed(full, cover.get("routes", []))
+        full = routed(full, cover.get("routes", []), book.get("routes"))
         render([[str(folder / f"{a.model}.png"), cover["eye"], full, 0, False, [], False, [], None, 720]], source)
     if a.views:
         return pick(plan, [j[:7] for j in jobs], folder, prepare.BUILD / f"{a.model}-cad.json", known if a.keep else {})
     (folder / "steps").mkdir(exist_ok=True)
     if jobs:
+        if stable and book.get("sockets"):
+            from lead_views import socket_panels
+            socket_panels(book, parts, source, folder / "steps", {job[0] for job in jobs})
         draw(jobs, plan, parts, sights, known, library, folder/"steps", source, book.get("routes", {}))
 
 
@@ -704,6 +724,8 @@ def draw(jobs, plan, parts, sights, known, library, folder, source, routes=None)
         down, rings, focus = bool(step.get("flip")), [], None
         if more:
             view = check_view(library, more[0], more[1], more[2], arrows, [eye, second], search=False)
+            for name in ("rings", "rings2"):
+                view[name] = [*view[name], *step.get("rings", [])]
             rings = view["rings"]
             points = [r[0] for r in rings]+[p for arrow in arrows for p in arrow]
             if new and rings and before and not step.get("turned") and step.get("closeup", True):
@@ -718,6 +740,8 @@ def draw(jobs, plan, parts, sights, known, library, folder, source, routes=None)
                 about += (middle+130*np.concatenate([np.eye(3), -np.eye(3)])).tolist()  # Enough of the robot to know the place.
                 if step.get("secondWhole"):
                     about = None
+                elif step.get("secondCrop"):
+                    about = step["secondCrop"]
                 extra.setdefault(n, []).append(("second", [str(folder/file.replace(".png", "-second.png")), second, rows, before, bool(new), arrows, down, view["rings2"], about, 560]))
             if focus:
                 extra.setdefault(n, []).append(("whole", [str(folder/file.replace(".png", "-whole.png")), eye, rows, before, bool(new), [], down, [], None, 300]))
@@ -731,9 +755,9 @@ def draw(jobs, plan, parts, sights, known, library, folder, source, routes=None)
             from lesson import routed
             # Fade cables that stay as they are in this step.
             fixed = step.get("fixedRoutes", [])
-            rows = routed(rows[:before], fixed) + rows[before:]
+            rows = routed(rows[:before], fixed, routes) + rows[before:]
             before += len(fixed)
-            rows = routed(rows, [route for route in step["routes"] if route not in fixed])
+            rows = routed(rows, [route for route in step["routes"] if route not in fixed], routes)
             if not new and step.get("away"):
                 before = len(rows) - len(step["routes"]) + len(fixed)
             # Keep the same cable poses and fading in a second view or a locator.
@@ -763,9 +787,18 @@ def draw(jobs, plan, parts, sights, known, library, folder, source, routes=None)
             said = ", close-up"+("" if corner(folder/file, picture, found["grid"]) else " without room for the whole robot")
         panels = [framed(read(small["second"])[0])] if "second" in small else []
         if "right" in small: panels += compare(small["right"], small["wrong"])
-        if detail := plan[n-1].get("detail"):
+        step = plan[n-1]
+        for detail in ([step["detail"]] if step.get("detail") else []) + step.get("details", []):
             from cutaway import cutaway
-            panels.append(framed(cutaway(library, parts, detail)))
+            # A partly inserted shaft must stop at the same depth in both pictures.
+            section = parts
+            if step.get("stay"):
+                section = parts.copy()
+                for ids, vector in step["stay"]:
+                    for ref in ids:
+                        name, colour, at, turn = parts[ref-1]
+                        section[ref-1] = [name, colour, np.add(at, vector).tolist(), turn]
+            panels.append(framed(cutaway(library, section, detail)))
         panels += [framed(p) for p in plan[n-1].get("panels", [])]
         if panels: beside(folder/file, panels)
         for path in small.values(): path.unlink(missing_ok=True)

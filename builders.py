@@ -6,6 +6,33 @@ from robot import Robot, _PORTS, brick_method, command
 from robotsquare import Rac3r
 
 
+CLOCK_PORTS = {"minutes": "A", "hours": "B", "switch": "1"}
+
+
+class ClockTwo(Mechanism):
+    """Start with both hands at twelve."""
+
+    @command
+    def fifty_seconds(self):
+        """At 50 seconds the two exact targets both fall on whole motor degrees."""
+        self.motor(CLOCK_PORTS["minutes"], degrees=200, speed=10)
+        self.motor(CLOCK_PORTS["hours"], degrees=14, speed=-8)
+
+
+CANDY_PORTS = {"crank": "D", "switch": "1", "chute": "4"}
+
+
+class CandyMachine(Mechanism):
+    """Start with the slider just clear of the two red stops."""
+
+    @command
+    def dispense(self):
+        """One push and return. A full turn would jam the crank."""
+        self.motor(CANDY_PORTS["crank"], degrees=50, speed=8)
+        self.wait(0.3)
+        self.motor(CANDY_PORTS["crank"], degrees=50, speed=-8)
+
+
 CORE_PORTS = {"egg": "A", "pen": "B", "arm": "C"}
 
 
@@ -151,6 +178,11 @@ class LavaR3x(Mechanism):
 
 
 BUILDERS = {
+    "ev3ram-candy-machine": Model(31313, "EV3 Candy Machine", CandyMachine,
+                                  "ev3ram-candy-machine", {"D": "large", "1": "touch", "4": "color"},
+                                  roles=CANDY_PORTS),
+    "ev3ram-clock-2": Model(31313, "EV3 Clock 2.0", ClockTwo, "ev3ram-clock-2",
+                                  {"A": "medium", "B": "large", "1": "touch"}, roles=CLOCK_PORTS),
     "egg-decorator-core": Model(45544, "Egg Decorator Core", EggDecoratorCore,
                                 "egg-decorator-core", {"A": "large", "B": "medium", "C": "large"},
                                 roles=CORE_PORTS),

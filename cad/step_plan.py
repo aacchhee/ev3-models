@@ -50,6 +50,7 @@ LESSON_KEYS = {
     "id", "refs", "text", "eye", "pull", "only", "join", "away", "draw",
     "detail", "routes", "tags", "arrows", "optional", "chapter", "sourceStep", "second",
     "secondWhole", "fixedRoutes", "restore", "closeup", "flip", "slide", "turned", "off", "side", "cables", "page",
+    "stay", "back", "secondFocus", "over", "lid", "sockets",
 }
 
 
@@ -57,7 +58,7 @@ def resolve(plan, parts):
     """Build towards the finished assembly. A separate module stays loose until joined."""
     lessons = plan.get("format") == "lessons"
     keys = LESSON_KEYS if lessons else STEP_KEYS
-    placed, loose, used, names, frames = [], set(), set(), set(), []
+    placed, loose, used, names, frames, waiting = [], set(), set(), set(), [], set()
     for number, step in enumerate(plan["steps"], 1):
         name = step.get("id")
         if not isinstance(name, str):
@@ -153,13 +154,19 @@ def resolve(plan, parts):
         pulled = [i for ids, _ in pulls for i in ids]
         require(len(before) == len(set(before)), "duplicate earlier part")
         if lessons:
-            for key in ("slide", "off"):
+            for key in ("slide", "off", "stay", "back"):
                 for ids, vector, *extra in step.get(key, []):
                     require(len(vector) == 3 and all(map(isfinite, vector)), "invalid slide")
                     require(len(extra) <= 1 and all(len(v) == 3 and all(map(isfinite, v))
                                                   for targets in extra for v in targets), "invalid targets")
                     if key == "slide":
                         pulled.extend(ids)
+            # An axle under "stay" goes in part of the way. A later step pushes it home under "back".
+            partial = {i for ids, _ in step.get("stay", []) for i in ids}
+            require(partial <= moving, "only moving parts can stay halfway")
+            home = {i for ids, *_ in step.get("back", []) for i in ids}
+            require(waiting <= used and home <= waiting & set(before), "only a part that stayed out can go home")
+            waiting = (waiting - home) | partial
             require(set(pulled) <= moving and len(pulled) == len(set(pulled)), "invalid pull")
             require(set(step.get("turned", [])) <= (moving | set(before)), "unknown comparison part")
         else:
@@ -179,8 +186,8 @@ def resolve(plan, parts):
             require(set(ids + detail.get("pins", []) + detail.get("parts", [])) <= visible,
                     "detail refers to a part outside the drawing")
         frames.append(Frame(step, before, pulls, assembled))
-    if loose or parts != used:
-        raise ValueError(f"Unjoined parts {sorted(loose)}, unused parts {sorted(parts - used)}")
+    if loose or waiting or parts != used:
+        raise ValueError(f"Unjoined parts {sorted(loose)}, parts left halfway {sorted(waiting)}, unused parts {sorted(parts - used)}")
     return frames
 
 

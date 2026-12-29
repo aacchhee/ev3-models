@@ -634,7 +634,7 @@ class Porter(Mechanism):
 
 
 class ImPossibleToo(Mechanism):
-    """The first 120 degrees each way only lean the robot over. The rest swings the lifted foot."""
+    """The gears in the feet divide by three, so both soles turn 80 degrees and back."""
 
     @command
     def advance_crank(self):
@@ -740,7 +740,7 @@ def _builds():
     yield Model(31313, "Wytch3", Wytch3, "wytch3", {**tool, "4": "infrared"}, "A")
     yield Model("45544 + 45560", "Seesaw", Seesaw, "seesaw", BASE)
     yield Model(31313, "Porter Robot", Porter, "porter", {"A": "medium", "D": "large", "4": "infrared"})
-    yield Model("EV3", "I'm Possible Too", ImPossibleToo, "im-possible-too", {"A": "medium"})
+    yield Model("EV3", "I'm Possible Too", ImPossibleToo, "im-possible-too", {"A": "medium", "4": "infrared"}, "4")
     yield Model(31313, "Roost3r", Roost3r, "roost3r", {"B": "large", "4": "infrared"})
     yield Model(31313, "East3r Bunny", East3rBunny, "east3r-bunny", tool)
 
