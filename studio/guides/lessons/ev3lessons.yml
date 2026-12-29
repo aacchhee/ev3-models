@@ -90,7 +90,7 @@ droidbot-2:
           plate: droidbot-2-drive-leads-p29
           hint: ""
           tray: 11145-0:2
-          text: ["Plug a 25 cm cable into each drive motor.\nMark the left cable B and the right cable C.\nKeep both plugs above the rear bar.", "Koble en kabel på 25 cm til hver drivmotor.\nMerk venstre kabel B og høyre kabel C.\nHold begge pluggene over den bakre bjelken.", "К каждому приводному мотору подключите кабель 25 см.\nПометьте левый кабель B, правый C.\nОба штекера должны проходить над задней балкой.", "Verbinde jeden Fahrmotor mit einem 25 cm langen Kabel.\nKennzeichne das linke Kabel mit B und das rechte mit C.\nHalte beide Stecker über dem hinteren Balken."]
+          text: ["Plug a 25 cm cable into each drive motor.\nMark the left cable B and the right cable C.\nKeep both loose plugs above the rear bar.", "Koble en kabel på 25 cm til hver drivmotor.\nMerk venstre kabel B og høyre kabel C.\nHold begge de løse pluggene over den bakre bjelken.", "К каждому приводному мотору подключите кабель 25 см.\nПометьте левый кабель B, правый C.\nДержите оба свободных штекера над задней балкой.", "Verbinde jeden Fahrmotor mit einem 25 cm langen Kabel.\nKennzeichne das linke Kabel mit B und das rechte mit C.\nHalte beide losen Stecker über dem hinteren Balken."]
         -
           plate: droidbot-2-first-brace-p31
           tray: 32009-15:1 6558-1:1
