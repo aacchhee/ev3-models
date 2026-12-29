@@ -74,7 +74,7 @@ class Robot:
             moved = {"to": self.book["out"], **moved}
         first, inner = self.pose(route["from"], moved.get("from", (0, 0, 0))), np.array(route["points"][state], float)
         points = [ribbon.tail(first), *inner]
-        if state == "loose":
+        if state == "loose" or state.startswith("loose-"):
             last = ribbon.loose(np.array(points), route.get("level", (0, -1, 0)))
         else:
             last = self.pose(route["to"], moved.get("to", (0, 0, 0)))
