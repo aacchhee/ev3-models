@@ -4392,6 +4392,9 @@
         "touch",
         "colour"
       ],
+      "fixedRoutes": [
+        "colour"
+      ],
       "tags": [
         [
           "1",

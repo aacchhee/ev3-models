@@ -239,7 +239,7 @@ This adaptation changes the build order and reserves input 1 for the left colour
 
 1. Plug a 25 cm cable into each drive motor.
 2. Mark the left cable B and the right cable C.
-3. Keep both plugs above the rear bar.
+3. Keep both loose plugs above the rear bar.
 
 ![Step 22](../../studio/guides/lessons/cad-tracked/droidbot-2-drive-leads-p29.png)
 

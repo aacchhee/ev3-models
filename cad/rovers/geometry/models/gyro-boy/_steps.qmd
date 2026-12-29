@@ -8460,7 +8460,7 @@
 
 ## 173 · Colour sensor arm
 
-1. Insert the 35 cm cable from 1 straight into the sensor, stopping at any resistance.
+1. Hold the arm still and push the 35 cm cable from 1 straight into the sensor until the latch clicks.
 2. Leave a loop behind the arm, clear of the wheel.
 3. Move the arm slightly and check that the cable stays slack and the panel stays put.
 
@@ -8470,7 +8470,7 @@
 
 ## 173 · Arm med fargesensor
 
-1. Sett kabelen på 35 cm fra 1 rett inn i sensoren og stopp ved motstand.
+1. Hold armen i ro og skyv kabelen på 35 cm fra 1 rett inn i sensoren til låsen klikker på plass.
 2. La en løkke ligge bak armen, unna hjulet.
 3. Beveg armen litt og sjekk at kabelen er slakk og panelet sitter fast.
 
@@ -8480,7 +8480,7 @@
 
 ## 173 · Рука с датчиком цвета
 
-1. Вставьте штекер кабеля 35 см от порта 1 прямо в датчик и остановитесь при сопротивлении.
+1. Придерживайте руку и вставьте штекер кабеля 35 см от порта 1 прямо в датчик до щелчка фиксатора.
 2. Оставьте петлю позади руки подальше от колеса.
 3. Слегка покачайте руку и проверьте, что кабель не натягивается, а панель остаётся на месте.
 
@@ -8490,7 +8490,7 @@
 
 ## 173 · Arm mit Farbsensor
 
-1. Stecke das 35 cm lange Kabel von 1 gerade in den Sensor und halte bei Widerstand an.
+1. Halte den Arm fest und stecke das 35 cm lange Kabel von 1 gerade in den Sensor, bis die Rastnase klickt.
 2. Lass hinter dem Arm eine Schlaufe frei und halte sie vom Rad fern.
 3. Bewege den Arm leicht und prüfe, ob das Kabel locker und die Verkleidung fest bleibt.
 
@@ -9746,7 +9746,7 @@
 
 ## 199 · Ultrasonic arm and stand
 
-1. Insert the 35 cm cable from 4 straight into the sensor, stopping at any resistance.
+1. Hold the arm still and push the 35 cm cable from 4 straight into the sensor until the latch clicks.
 2. Leave a loop behind the arm, clear of the wheel.
 3. Move the arm slightly and check that the cable stays slack and the panel stays put.
 
@@ -9756,7 +9756,7 @@
 
 ## 199 · Ultralydarm og stativ
 
-1. Sett kabelen på 35 cm fra 4 rett inn i sensoren og stopp ved motstand.
+1. Hold armen i ro og skyv kabelen på 35 cm fra 4 rett inn i sensoren til låsen klikker på plass.
 2. La en løkke ligge bak armen, unna hjulet.
 3. Beveg armen litt og sjekk at kabelen er slakk og panelet sitter fast.
 
@@ -9766,7 +9766,7 @@
 
 ## 199 · Рука с ультразвуковым датчиком и подставка
 
-1. Вставьте штекер кабеля 35 см от порта 4 прямо в датчик и остановитесь при сопротивлении.
+1. Придерживайте руку и вставьте штекер кабеля 35 см от порта 4 прямо в датчик до щелчка фиксатора.
 2. Оставьте петлю позади руки подальше от колеса.
 3. Слегка покачайте руку и проверьте, что кабель не натягивается, а панель остаётся на месте.
 
@@ -9776,7 +9776,7 @@
 
 ## 199 · Ultraschallarm und Ständer
 
-1. Stecke das 35 cm lange Kabel von 4 gerade in den Sensor und halte bei Widerstand an.
+1. Halte den Arm fest und stecke das 35 cm lange Kabel von 4 gerade in den Sensor, bis die Rastnase klickt.
 2. Lass hinter dem Arm eine Schlaufe frei und halte sie vom Rad fern.
 3. Bewege den Arm leicht und prüfe, ob das Kabel locker und die Verkleidung fest bleibt.
 
@@ -9800,8 +9800,8 @@
 
 ## 200 · Ultrasonic arm and stand
 
-1. Insert the 50 cm cable straight into the medium motor and stop at any resistance.
-2. Loop it behind the EV3 and under the rear guard, clear of the red button and wheels.
+1. Push the 50 cm cable straight into the medium motor until the latch clicks.
+2. Loop it behind the EV3 and under the rubber link from step 110, clear of the red button and wheels.
 3. Plug into C with both cable ends straight.
 
 :::
@@ -9810,8 +9810,8 @@
 
 ## 200 · Ultralydarm og stativ
 
-1. Sett kabelen på 50 cm rett inn i den mellomstore motoren og stopp ved motstand.
-2. Legg en løkke bak EV3 og under den bakre bøylen, unna den røde knappen og hjulene.
+1. Skyv kabelen på 50 cm rett inn i den mellomstore motoren til låsen klikker på plass.
+2. Legg en løkke bak EV3 og under gummileddet fra trinn 110, unna den røde knappen og hjulene.
 3. Koble til C med begge kabelendene rette.
 
 :::
@@ -9820,8 +9820,8 @@
 
 ## 200 · Рука с ультразвуковым датчиком и подставка
 
-1. Вставьте штекер кабеля 50 см прямо в средний мотор и остановитесь при сопротивлении.
-2. Заведите петлю за EV3 и под заднюю скобу, в стороне от красной кнопки и колёс.
+1. Вставьте штекер кабеля 50 см прямо в средний мотор до щелчка фиксатора.
+2. Заведите петлю за EV3 и под резиновое звено из шага 110, в стороне от красной кнопки и колёс.
 3. Подключите кабель к C без перегибов у штекеров.
 
 :::
@@ -9830,8 +9830,8 @@
 
 ## 200 · Ultraschallarm und Ständer
 
-1. Stecke das 50 cm lange Kabel gerade in den mittleren Motor und halte bei Widerstand an.
-2. Führe die Schlaufe hinter den EV3 und unter den hinteren Bügel, weg vom roten Knopf und den Rädern.
+1. Stecke das 50 cm lange Kabel gerade in den mittleren Motor, bis die Rastnase klickt.
+2. Führe die Schlaufe hinter den EV3 und unter das Gummiglied aus Schritt 110, weg vom roten Knopf und den Rädern.
 3. Schließe C an und halte beide Kabelenden gerade.
 
 :::

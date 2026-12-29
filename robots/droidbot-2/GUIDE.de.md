@@ -239,7 +239,7 @@ Diese Anpassung ändert die Baureihenfolge und reserviert Eingang 1 für den lin
 
 1. Verbinde jeden Fahrmotor mit einem 25 cm langen Kabel.
 2. Kennzeichne das linke Kabel mit B und das rechte mit C.
-3. Halte beide Stecker über dem hinteren Balken.
+3. Halte beide losen Stecker über dem hinteren Balken.
 
 ![Schritt 22](../../studio/guides/lessons/cad-tracked/droidbot-2-drive-leads-p29.png)
 

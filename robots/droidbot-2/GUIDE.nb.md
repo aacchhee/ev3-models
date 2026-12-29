@@ -239,7 +239,7 @@ Denne tilpasningen endrer byggerekkefølgen og bruker inngang 1 til venstre farg
 
 1. Koble en kabel på 25 cm til hver drivmotor.
 2. Merk venstre kabel B og høyre kabel C.
-3. Hold begge pluggene over den bakre bjelken.
+3. Hold begge de løse pluggene over den bakre bjelken.
 
 ![Trinn 22](../../studio/guides/lessons/cad-tracked/droidbot-2-drive-leads-p29.png)
 
