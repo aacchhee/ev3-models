@@ -1,12 +1,24 @@
 {
+ "format": "lessons",
  "source": "model.ldr",
  "front": [
   0,
   0,
   1
  ],
+ "reader": {
+  "credit": [
+   "Design by Stu Nicholls · © 2020 EV3Lessons.com · Redrawn by Brick Studio with the EV3 one hole higher on two extra beams · LDraw.org (CC BY 2.0 / 4.0) · CC BY-NC-SA 4.0",
+   "Design av Stu Nicholls · © 2020 EV3Lessons.com · Tegnet på nytt av Brick Studio med EV3 én hulldeling høyere på to ekstra bjelker · LDraw.org (CC BY 2.0 / 4.0) · CC BY-NC-SA 4.0",
+   "Автор модели Stu Nicholls · © 2020 EV3Lessons.com · Новые рисунки Brick Studio. Блок EV3 на двух дополнительных балках на одно отверстие выше · LDraw.org (CC BY 2.0 / 4.0) · CC BY-NC-SA 4.0",
+   "Entwurf von Stu Nicholls · © 2020 EV3Lessons.com · Neu gezeichnet von Brick Studio mit dem EV3 auf zwei zusätzlichen Balken ein Loch höher · LDraw.org (CC BY 2.0 / 4.0) · CC BY-NC-SA 4.0"
+  ],
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "pages": 60
+ },
  "steps": [
   {
+   "id": "motor",
    "chapter": [
     "Single-motor drive",
     "Drift med én motor",
@@ -48,6 +60,7 @@
    ]
   },
   {
+   "id": "lug-pins",
    "refs": [
     3,
     4,
@@ -80,15 +93,16 @@
    ]
   },
   {
+   "id": "red-connectors",
    "refs": [
     8,
     9
    ],
    "page": 3,
    "eye": [
-    -0.8,
-    -0.6,
-    1
+    -0.47,
+    -0.574,
+    0.671
    ],
    "text": [
     [
@@ -110,6 +124,7 @@
    ]
   },
   {
+   "id": "rear-long-beam",
    "refs": [
     10
    ],
@@ -135,6 +150,7 @@
    ]
   },
   {
+   "id": "rear-blue-pins",
    "refs": [
     11,
     12
@@ -161,6 +177,7 @@
    ]
   },
   {
+   "id": "rear-seven",
    "refs": [
     13
    ],
@@ -186,6 +203,7 @@
    ]
   },
   {
+   "id": "rear-five",
    "refs": [
     14
    ],
@@ -211,6 +229,7 @@
    ]
   },
   {
+   "id": "motor-axle",
    "refs": [
     15
    ],
@@ -233,9 +252,27 @@
     [
      "Schiebe die 7L-Achse durch das mittlere Loch in den Motor."
     ]
-   ]
+   ],
+   "detail": {
+    "kind": "cutaway",
+    "axis": 15,
+    "show": [
+     1,
+     10,
+     13,
+     14
+    ],
+    "eye": [
+     0,
+     -1,
+     0
+    ],
+    "width": 50,
+    "overhang": 16
+   }
   },
   {
+   "id": "long-axles",
    "refs": [
     16,
     17,
@@ -244,34 +281,51 @@
    ],
    "page": 7,
    "eye": [
-    -0.8,
-    -0.6,
-    1
+    -0.47,
+    -0.574,
+    0.671
    ],
    "text": [
     [
      "Push a 9L axle into each of the holes 1, 3, 5 and 7 of the grey 7-hole beam.",
      "The two inner ones stop right behind this beam.",
-     "Push the two outer ones only so far that all four front ends are level."
+     "Align all four front ends."
     ],
     [
      "Skyv en 9L-aksling inn i hvert av hullene 1, 3, 5 og 7 på den grå bjelken med 7 hull.",
      "De to innerste stopper rett bak denne bjelken.",
-     "Skyv de to ytterste bare så langt inn at alle de fire endene foran er like langt ute."
+     "La alle fire endene foran flukte."
     ],
     [
      "В отверстия 1, 3, 5 и 7 серой балки на 7 отверстий вставьте по оси 9L.",
      "Две внутренние оси останавливаются сразу за этой балкой.",
-     "Две крайние вставьте лишь настолько, чтобы все четыре передних конца были на одном уровне."
+     "Выровняйте все четыре передних конца."
     ],
     [
      "Schiebe in die Löcher 1, 3, 5 und 7 des grauen 7-Loch-Balkens je eine 9L-Achse.",
      "Die zwei inneren stoppen direkt hinter diesem Balken.",
-     "Schiebe die zwei äußeren nur so weit hinein, dass alle vier vorderen Enden gleich weit herausstehen."
+     "Richte alle vier Enden vorn bündig aus."
     ]
-   ]
+   ],
+   "detail": {
+    "kind": "cutaway",
+    "axis": 16,
+    "show": [
+     10,
+     13,
+     14
+    ],
+    "eye": [
+     0,
+     -1,
+     0
+    ],
+    "width": 50,
+    "overhang": 16
+   }
   },
   {
+   "id": "first-bearings",
    "refs": [
     18,
     21
@@ -284,24 +338,25 @@
    ],
    "text": [
     [
-     "Slide a black 3-hole beam onto each outer axle by its inner end hole.",
+     "Slide a black 3-hole beam onto each outer axle by its inner end hole, up to the grey beam.",
      "The beams point outwards."
     ],
     [
-     "Skyv en svart bjelke med 3 hull inn på hver av de ytterste akslingene med det innerste endehullet.",
+     "Skyv en svart bjelke med 3 hull inn på hver av de ytterste akslingene med det innerste endehullet, helt inn til den grå bjelken.",
      "Bjelkene peker utover."
     ],
     [
-     "На каждую крайнюю ось наденьте чёрную балку на 3 отверстия её ближним к середине отверстием.",
+     "На каждую крайнюю ось наденьте чёрную балку на 3 отверстия её ближним к середине отверстием вплотную к серой балке.",
      "Балки направлены наружу."
     ],
     [
-     "Schiebe auf jede äußere Achse einen schwarzen 3-Loch-Balken mit dem inneren Endloch.",
+     "Schiebe auf jede äußere Achse einen schwarzen 3-Loch-Balken mit dem inneren Endloch, bis an den grauen Balken.",
      "Die Balken zeigen nach außen."
     ]
    ]
   },
   {
+   "id": "gears",
    "refs": [
     22,
     23,
@@ -311,30 +366,30 @@
    ],
    "page": 9,
    "eye": [
-    -0.8,
-    -0.6,
+    -0.24,
+    -0.65,
     1
    ],
    "text": [
     [
-     "Put an 8-tooth gear on each of the three middle axles and a 24-tooth gear on each outer axle.",
-     "Turn the small gears a little until all the teeth mesh.",
-     "The outer axles can slide back while you push. Push them forward again until the four long axles are level in front."
+     "Fit 8-tooth gears on the three middle axles and 24-tooth gears on the outer two.",
+     "Turn the gears until they mesh.",
+     "Realign the four long axles at the front."
     ],
     [
-     "Sett et tannhjul med 8 tenner på hver av de tre akslingene i midten og et med 24 tenner på hver av de ytterste.",
-     "Drei litt på de små tannhjulene til alle tennene griper i hverandre.",
-     "De ytterste akslingene kan gli bakover mens du skyver. Skyv dem frem igjen til de fire lange akslingene er like langt ute foran."
+     "Sett tannhjul med 8 tenner på de tre midterste akslingene og 24 tenner på de to ytterste.",
+     "Drei til tennene griper i hverandre.",
+     "Rett inn de fire lange akslingene foran igjen."
     ],
     [
-     "На три средние оси наденьте шестерни на 8 зубьев, на крайние оси шестерни на 24 зуба.",
-     "Немного поверните малые шестерни, чтобы все зубья вошли в зацепление.",
-     "Крайние оси могут сдвинуться назад. Верните их вперёд, чтобы передние концы четырёх длинных осей были на одном уровне."
+     "Наденьте шестерни на 8 зубьев на три средние оси, а на 24 зуба на две крайние.",
+     "Поверните шестерни до зацепления.",
+     "Снова выровняйте спереди четыре длинные оси."
     ],
     [
-     "Setze auf die drei mittleren Achsen je ein Zahnrad mit 8 Zähnen und auf die äußeren je eines mit 24 Zähnen.",
-     "Drehe die kleinen Zahnräder ein wenig, bis alle Zähne ineinandergreifen.",
-     "Die äußeren Achsen können dabei zurückrutschen. Schiebe sie wieder vor, bis die vier langen Achsen vorn gleich weit herausstehen."
+     "Stecke Zahnräder mit 8 Zähnen auf die drei mittleren Achsen und mit 24 Zähnen auf die beiden äußeren.",
+     "Drehe, bis die Zähne ineinandergreifen.",
+     "Richte die vier langen Achsen vorn wieder bündig aus."
     ]
    ],
    "pull": [
@@ -349,12 +404,29 @@
      [
       0,
       0,
-      155
+      200
      ]
     ]
-   ]
+   ],
+   "detail": {
+    "kind": "cutaway",
+    "axis": 16,
+    "show": [
+     13,
+     14,
+     23
+    ],
+    "eye": [
+     0,
+     -1,
+     0
+    ],
+    "width": 50,
+    "overhang": 16
+   }
   },
   {
+   "id": "second-bearings",
    "refs": [
     27,
     28,
@@ -368,24 +440,25 @@
    ],
    "text": [
     [
-     "Slide one grey 3-hole beam onto the three middle axles.",
+     "Slide one grey 3-hole beam onto the three middle axles, up to the gears.",
      "Slide one onto each outer axle, again by its inner end hole."
     ],
     [
-     "Skyv en grå bjelke med 3 hull inn på de tre akslingene i midten.",
+     "Skyv en grå bjelke med 3 hull inn på de tre akslingene i midten, helt inn til tannhjulene.",
      "Skyv en på hver av de ytterste, igjen med det innerste endehullet."
     ],
     [
-     "Наденьте серую балку на 3 отверстия на три средние оси.",
+     "Наденьте серую балку на 3 отверстия на три средние оси вплотную к шестерням.",
      "На крайние оси наденьте ещё по одной, снова ближним к середине отверстием."
     ],
     [
-     "Schiebe einen grauen 3-Loch-Balken auf die drei mittleren Achsen.",
+     "Schiebe einen grauen 3-Loch-Balken auf die drei mittleren Achsen, bis an die Zahnräder.",
      "Schiebe auf jede äußere Achse noch einen, wieder mit dem inneren Endloch."
     ]
    ]
   },
   {
+   "id": "third-seven",
    "refs": [
     30
    ],
@@ -397,20 +470,21 @@
    ],
    "text": [
     [
-     "Slide a grey 7-hole beam onto all five axles."
+     "Slide a grey 7-hole beam onto all five axles, up to the 3-hole beams."
     ],
     [
-     "Skyv en grå bjelke med 7 hull inn på alle fem akslingene."
+     "Skyv en grå bjelke med 7 hull inn på alle fem akslingene, helt inn til bjelkene med 3 hull."
     ],
     [
-     "Наденьте серую балку на 7 отверстий на все пять осей."
+     "Наденьте серую балку на 7 отверстий на все пять осей вплотную к балкам на 3 отверстия."
     ],
     [
-     "Schiebe einen grauen 7-Loch-Balken auf alle fünf Achsen."
+     "Schiebe einen grauen 7-Loch-Balken auf alle fünf Achsen, bis an die 3-Loch-Balken."
     ]
    ]
   },
   {
+   "id": "bushes",
    "refs": [
     31,
     32,
@@ -425,20 +499,40 @@
    ],
    "text": [
     [
-     "Slide a grey bush onto each of the four long axles."
+     "Slide a grey bush up to the beam on each long axle."
     ],
     [
-     "Skyv en grå bøssing inn på hver av de fire lange akslingene."
+     "Skyv en grå bøssing helt inn til bjelken på hver lang aksling."
     ],
     [
-     "На каждую из четырёх длинных осей наденьте серую втулку."
+     "На каждую длинную ось наденьте серую втулку вплотную к балке."
     ],
     [
-     "Schiebe auf jede der vier langen Achsen eine graue Buchse."
+     "Schiebe auf jede lange Achse eine graue Buchse, bis an den Balken."
     ]
-   ]
+   ],
+   "detail": {
+    "kind": "cutaway",
+    "axis": 17,
+    "show": [
+     13,
+     18,
+     24,
+     27,
+     30,
+     31
+    ],
+    "eye": [
+     0,
+     -1,
+     0
+    ],
+    "width": 50,
+    "overhang": 16
+   }
   },
   {
+   "id": "fourth-seven",
    "refs": [
     35
    ],
@@ -450,20 +544,21 @@
    ],
    "text": [
     [
-     "Slide another grey 7-hole beam onto the four long axles."
+     "Slide another grey 7-hole beam onto the four long axles, up to the bushes."
     ],
     [
-     "Skyv en ny grå bjelke med 7 hull inn på de fire lange akslingene."
+     "Skyv en ny grå bjelke med 7 hull inn på de fire lange akslingene, helt inn til bøssingene."
     ],
     [
-     "Наденьте на четыре длинные оси ещё одну серую балку на 7 отверстий."
+     "Наденьте на четыре длинные оси ещё одну серую балку на 7 отверстий вплотную к втулкам."
     ],
     [
-     "Schiebe noch einen grauen 7-Loch-Balken auf die vier langen Achsen."
+     "Schiebe noch einen grauen 7-Loch-Balken auf die vier langen Achsen, bis an die Buchsen."
     ]
    ]
   },
   {
+   "id": "front-five",
    "refs": [
     36,
     37,
@@ -477,24 +572,25 @@
    ],
    "text": [
     [
-     "Slide a grey 5-hole beam onto the two inner long axles with holes 2 and 4.",
-     "Slide a black 3-hole beam onto each outer axle by its inner end hole."
+     "Slide a grey 5-hole beam onto the two inner long axles with holes 2 and 4, up to the 7-hole beam.",
+     "Slide a black 3-hole beam onto each outer axle by its inner end hole, just as far."
     ],
     [
-     "Skyv en grå bjelke med 5 hull inn på de to innerste lange akslingene med hull 2 og 4.",
-     "Skyv en svart bjelke med 3 hull inn på hver av de ytterste akslingene med det innerste endehullet."
+     "Skyv en grå bjelke med 5 hull inn på de to innerste lange akslingene med hull 2 og 4, helt inn til bjelken med 7 hull.",
+     "Skyv en svart bjelke med 3 hull inn på hver av de ytterste akslingene med det innerste endehullet, like langt inn."
     ],
     [
-     "Наденьте серую балку на 5 отверстий отверстиями 2 и 4 на две внутренние длинные оси.",
-     "На каждую крайнюю ось наденьте чёрную балку на 3 отверстия ближним к середине отверстием."
+     "Наденьте серую балку на 5 отверстий отверстиями 2 и 4 на две внутренние длинные оси вплотную к балке на 7 отверстий.",
+     "На каждую крайнюю ось наденьте чёрную балку на 3 отверстия ближним к середине отверстием, так же глубоко."
     ],
     [
-     "Schiebe einen grauen 5-Loch-Balken mit den Löchern 2 und 4 auf die beiden inneren langen Achsen.",
-     "Schiebe auf jede äußere Achse einen schwarzen 3-Loch-Balken mit dem inneren Endloch."
+     "Schiebe einen grauen 5-Loch-Balken mit den Löchern 2 und 4 auf die beiden inneren langen Achsen, bis an den 7-Loch-Balken.",
+     "Schiebe auf jede äußere Achse einen schwarzen 3-Loch-Balken mit dem inneren Endloch, genauso weit."
     ]
    ]
   },
   {
+   "id": "middle-pin",
    "refs": [
     39
    ],
@@ -520,6 +616,7 @@
    ]
   },
   {
+   "id": "fifth-seven",
    "refs": [
     40
    ],
@@ -545,6 +642,7 @@
    ]
   },
   {
+   "id": "front-pins",
    "refs": [
     41,
     42
@@ -571,6 +669,7 @@
    ]
   },
   {
+   "id": "front-long-beam",
    "refs": [
     43
    ],
@@ -596,6 +695,7 @@
    ]
   },
   {
+   "id": "four-pin-connector",
    "refs": [
     44
    ],
@@ -607,20 +707,16 @@
    ],
    "text": [
     [
-     "Press the grey connector with four pins into holes 4 and 6 of the black beam.",
-     "Its other two pins point forward."
+     "Press the grey connector with four pins into holes 4 and 6 of the black beam."
     ],
     [
-     "Trykk den grå koblingen med fire pinner inn i hull 4 og 6 på den svarte bjelken.",
-     "De to andre pinnene peker fremover."
+     "Trykk den grå koblingen med fire pinner inn i hull 4 og 6 på den svarte bjelken."
     ],
     [
-     "Вставьте серый соединитель с четырьмя штифтами в отверстия 4 и 6 чёрной балки.",
-     "Два других его штифта направлены вперёд."
+     "Вставьте серый соединитель с четырьмя штифтами в отверстия 4 и 6 чёрной балки."
     ],
     [
-     "Drücke den grauen Verbinder mit vier Stiften in die Löcher 4 und 6 des schwarzen Balkens.",
-     "Seine beiden anderen Stifte zeigen nach vorn."
+     "Drücke den grauen Verbinder mit vier Stiften in die Löcher 4 und 6 des schwarzen Balkens."
     ]
    ],
    "slide": [
@@ -649,6 +745,7 @@
    ]
   },
   {
+   "id": "front-short-beam",
    "chapter": [
     "Frame",
     "Ramme",
@@ -704,6 +801,7 @@
    ]
   },
   {
+   "id": "upright-pins",
    "refs": [
     46,
     47
@@ -730,6 +828,7 @@
    ]
   },
   {
+   "id": "first-raised-beam",
    "refs": [
     48
    ],
@@ -755,6 +854,7 @@
    ]
   },
   {
+   "id": "raised-pins",
    "refs": [
     49,
     50,
@@ -787,6 +887,7 @@
    ]
   },
   {
+   "id": "second-raised-beam",
    "refs": [
     53
    ],
@@ -798,24 +899,21 @@
    ],
    "text": [
     [
-     "Press another black 9-hole beam on top.",
-     "The two outer blue pins stick up through it."
+     "Press another black 9-hole beam on top."
     ],
     [
-     "Trykk en svart bjelke til med 9 hull oppå.",
-     "De to ytterste blå pinnene stikker opp gjennom den."
+     "Trykk en svart bjelke til med 9 hull oppå."
     ],
     [
-     "Наденьте сверху ещё одну чёрную балку на 9 отверстий.",
-     "Два крайних синих штифта выступают над ней."
+     "Наденьте сверху ещё одну чёрную балку на 9 отверстий."
     ],
     [
-     "Drücke noch einen schwarzen 9-Loch-Balken darauf.",
-     "Die beiden äußeren blauen Stifte ragen oben heraus."
+     "Drücke noch einen schwarzen 9-Loch-Balken darauf."
     ]
    ]
   },
   {
+   "id": "rear-upright-pins",
    "refs": [
     54,
     55
@@ -831,7 +929,7 @@
      "At the back, push a blue axle pin into the cross hole of each red connector from above, cross end first."
     ],
     [
-     "Bak skyver du en blå akselpinne ovenfra ned i krysshullet på hver røde kobling, med kryssenden først."
+     "Bak skyver du en blå akselpinne ovenfra ned i krysshullet på hver rød kobling, med kryssenden først."
     ],
     [
      "Сзади вставьте сверху в крестовое отверстие каждого красного соединителя синий штифт с осью крестовым концом."
@@ -842,6 +940,7 @@
    ]
   },
   {
+   "id": "rail-pins",
    "refs": [
     65,
     69,
@@ -856,9 +955,9 @@
    "page": 23,
    "flip": true,
    "eye": [
-    -0.8,
-    0.6,
-    1
+    -0.532,
+    0.375,
+    0.76
    ],
    "text": [
     [
@@ -880,6 +979,7 @@
    ]
   },
   {
+   "id": "rail-ties",
    "refs": [
     56,
     59,
@@ -898,8 +998,8 @@
    "page": 23,
    "flip": true,
    "eye": [
-    -0.8,
-    0.6,
+    -0.17,
+    1.8,
     1
    ],
    "text": [
@@ -918,6 +1018,7 @@
    ]
   },
   {
+   "id": "mount-rails",
    "refs": [],
    "join": [
     65,
@@ -934,9 +1035,9 @@
    ],
    "page": 23,
    "eye": [
-    -0.8,
-    -0.6,
-    1
+    -0.384,
+    -0.743,
+    0.548
    ],
    "text": [
     [
@@ -946,7 +1047,7 @@
     ],
     [
      "Snu rammen, så de hvite bjelkene er øverst.",
-     "Trykk den på de fire blå pinnene med hull 3 og det siste hullet på hver hvite bjelke.",
+     "Trykk den på de fire blå pinnene med hull 3 og det siste hullet på hver hvit bjelke.",
      "Enden med fire ledige hull peker fremover, enden med tre mot motoren."
     ],
     [
@@ -962,11 +1063,12 @@
    ]
   },
   {
+   "id": "brick-pins",
    "refs": [
-    66,
-    67,
-    70,
-    71
+    232,
+    233,
+    234,
+    235
    ],
    "page": 23,
    "eye": [
@@ -976,20 +1078,25 @@
    ],
    "text": [
     [
-     "Push a black pin into holes 2 and 14 of each white beam for the EV3 brick."
+     "Count from the front of each white beam.",
+     "Push long blue pins into holes 2 and 14, short end first."
     ],
     [
-     "Skyv en svart pinne ned i hull 2 og 14 på hver hvite bjelke til EV3-klossen."
+     "Tell fra forsiden av hver hvit bjelke.",
+     "Skyv lange blå pinner inn i hull 2 og 14, kort ende først."
     ],
     [
-     "В отверстия 2 и 14 каждой белой балки вставьте чёрные штифты для блока EV3."
+     "Считайте от переднего конца каждой белой балки.",
+     "Вставьте длинные синие штифты в отверстия 2 и 14 коротким концом вперёд."
     ],
     [
-     "Stecke für den EV3-Stein in die Löcher 2 und 14 jedes weißen Balkens einen schwarzen Stift."
+     "Zähle bei beiden weißen Balken von vorn.",
+     "Stecke lange blaue Stifte mit dem kurzen Ende zuerst in die Löcher 2 und 14."
     ]
    ]
   },
   {
+   "id": "drive-units",
    "chapter": [
     "Drive for the feet",
     "Drift til føttene",
@@ -1012,9 +1119,9 @@
    ],
    "page": 27,
    "eye": [
-    -0.8,
-    -0.4,
-    1
+    -0.656,
+    -0.375,
+    0.656
    ],
    "text": [
     [
@@ -1069,9 +1176,25 @@
       0
      ]
     ]
-   ]
+   ],
+   "detail": {
+    "kind": "cutaway",
+    "axis": 83,
+    "show": [
+     82,
+     84
+    ],
+    "eye": [
+     1,
+     0,
+     0
+    ],
+    "width": 50,
+    "overhang": 16
+   }
   },
   {
+   "id": "left-axle",
    "refs": [
     85,
     87
@@ -1101,24 +1224,24 @@
    ],
    "text": [
     [
-     "Hold a drive unit behind the left black 3-hole beam at the front, with a beige gear between its arms.",
-     "The teeth of the beige gear point back.",
-     "Push the long black 12L axle from the front through the outer hole of the black beam, the unit and the gear."
+     "Hold the drive unit behind the front left black 3-hole beam.",
+     "Fit a beige gear between its arms, teeth facing back.",
+     "Push a black 12L axle through the outer hole, drive unit and gear from the front."
     ],
     [
-     "Hold en drivenhet bak den venstre svarte bjelken med 3 hull foran, med et beige tannhjul mellom armene.",
-     "Tennene på det beige tannhjulet peker bakover.",
-     "Skyv den lange svarte 12L-akslingen forfra gjennom det ytterste hullet i den svarte bjelken, enheten og tannhjulet."
+     "Hold drivenheten bak den fremre venstre svarte bjelken med 3 hull.",
+     "Sett et beige tannhjul mellom armene med tennene bakover.",
+     "Skyv en svart 12L-aksling forfra gjennom ytterhullet, drivenheten og tannhjulet."
     ],
     [
-     "Поднесите узел привода к передней левой чёрной балке на 3 отверстия сзади, с бежевой шестернёй между плечами.",
-     "Зубья бежевой шестерни смотрят назад.",
-     "Спереди проденьте длинную чёрную ось 12L через крайнее наружное отверстие чёрной балки, узел и шестерню."
+     "Держите привод за передней левой чёрной балкой на 3 отверстия.",
+     "Вставьте бежевую шестерню между плечами зубьями назад.",
+     "Спереди проденьте чёрную ось 12L через крайнее отверстие, привод и шестерню."
     ],
     [
-     "Halte eine Antriebseinheit hinter den vorderen linken schwarzen 3-Loch-Balken, mit einem beigen Zahnrad zwischen den Armen.",
-     "Die Zähne des beigen Zahnrads zeigen nach hinten.",
-     "Schiebe die lange schwarze 12L-Achse von vorn durch das äußere Loch des schwarzen Balkens, die Einheit und das Zahnrad."
+     "Halte den Antrieb hinter den vorderen linken schwarzen 3-Loch-Balken.",
+     "Setze ein beiges Zahnrad zwischen die Arme, mit den Zähnen nach hinten.",
+     "Schiebe eine schwarze 12L-Achse von vorn durch Außenloch, Antrieb und Zahnrad."
     ]
    ],
    "slide": [
@@ -1159,9 +1282,27 @@
       ]
      ]
     ]
-   ]
+   ],
+   "detail": {
+    "kind": "cutaway",
+    "axis": 85,
+    "show": [
+     37,
+     82,
+     87,
+     27
+    ],
+    "eye": [
+     0,
+     -1,
+     0
+    ],
+    "width": 50,
+    "overhang": 36
+   }
   },
   {
+   "id": "left-gear",
    "refs": [
     86
    ],
@@ -1238,9 +1379,34 @@
      "Schiebe die Achse weiter durch den grauen Balken, dieses Zahnrad und den schwarzen Balken dahinter.",
      "Jetzt steht sie vorn und hinten 20 mm heraus."
     ]
+   ],
+   "detail": {
+    "kind": "cutaway",
+    "axis": 85,
+    "show": [
+     18,
+     86,
+     27,
+     82,
+     87,
+     37
+    ],
+    "eye": [
+     0,
+     -1,
+     0
+    ],
+    "width": 50,
+    "overhang": 16
+   },
+   "second": [
+    -0.25488700224417876,
+    -0.17364817766693036,
+    0.9512512425641978
    ]
   },
   {
+   "id": "right-axle",
    "refs": [
     97,
     99
@@ -1271,23 +1437,19 @@
    "text": [
     [
      "Do the same on the right side with the second drive unit and a beige gear.",
-     "The teeth of the beige gear point back here too.",
-     "In the author's picture the legs and the sensor are already on the robot. We fit them in steps 54–58 and 77–82."
+     "The teeth of the beige gear point back here too."
     ],
     [
      "Gjør det samme på høyre side med den andre drivenheten og et beige tannhjul.",
-     "Også her peker tennene på det beige tannhjulet bakover.",
-     "På bildet fra forfatteren sitter beina og sensoren allerede på roboten. Vi monterer dem i trinn 54–58 og 77–82."
+     "Også her peker tennene på det beige tannhjulet bakover."
     ],
     [
      "Сделайте то же справа со вторым узлом привода и бежевой шестернёй.",
-     "Здесь зубья бежевой шестерни тоже смотрят назад.",
-     "На рисунке автора ноги и датчик уже стоят на роботе. Мы поставим их в шагах 54–58 и 77–82."
+     "Здесь зубья бежевой шестерни тоже смотрят назад."
     ],
     [
      "Mache rechts dasselbe mit der zweiten Antriebseinheit und einem beigen Zahnrad.",
-     "Auch hier zeigen die Zähne des beigen Zahnrads nach hinten.",
-     "Auf dem Bild des Autors sind Beine und Sensor schon am Roboter. Wir bauen sie in den Schritten 54–58 und 77–82 an."
+     "Auch hier zeigen die Zähne des beigen Zahnrads nach hinten."
     ]
    ],
    "slide": [
@@ -1328,9 +1490,27 @@
       ]
      ]
     ]
-   ]
+   ],
+   "detail": {
+    "kind": "cutaway",
+    "axis": 97,
+    "show": [
+     38,
+     94,
+     99,
+     29
+    ],
+    "eye": [
+     0,
+     -1,
+     0
+    ],
+    "width": 50,
+    "overhang": 36
+   }
   },
   {
+   "id": "right-gear",
    "refs": [
     98
    ],
@@ -1403,9 +1583,34 @@
      "Schiebe die Achse weiter durch den grauen Balken, ein Zahnrad mit 8 Zähnen und den schwarzen Balken dahinter.",
      "Auch hier steht sie an beiden Enden 20 mm heraus."
     ]
+   ],
+   "detail": {
+    "kind": "cutaway",
+    "axis": 97,
+    "show": [
+     21,
+     98,
+     29,
+     94,
+     99,
+     38
+    ],
+    "eye": [
+     0,
+     -1,
+     0
+    ],
+    "width": 50,
+    "overhang": 16
+   },
+   "second": [
+    0.0858316511774313,
+    -0.17364817766693036,
+    0.981060262190407
    ]
   },
   {
+   "id": "sole-pins",
    "chapter": [
     "Turntable feet",
     "Føtter med dreieskiver",
@@ -1434,9 +1639,9 @@
    ],
    "page": 32,
    "eye": [
-    -0.8,
-    -0.6,
-    1
+    -0.606,
+    -0.743,
+    0.283
    ],
    "text": [
     [
@@ -1462,6 +1667,7 @@
    ]
   },
   {
+   "id": "sole-seven",
    "refs": [
     115,
     121,
@@ -1491,9 +1697,9 @@
    ],
    "page": 33,
    "eye": [
-    -0.8,
-    -0.6,
-    1
+    -0.47,
+    -0.574,
+    0.671
    ],
    "text": [
     [
@@ -1515,6 +1721,7 @@
    ]
   },
   {
+   "id": "sole-outer-pins",
    "refs": [
     116,
     117,
@@ -1577,9 +1784,15 @@
      "Stecke schwarze Stifte in die Löcher 3 und 5 beider Balken.",
      "Mache das an beiden Füßen."
     ]
+   ],
+   "second": [
+    0.346,
+    -0.574,
+    0.742
    ]
   },
   {
+   "id": "sole-three",
    "refs": [
     118,
     124,
@@ -1651,6 +1864,7 @@
    ]
   },
   {
+   "id": "turntables",
    "refs": [
     138,
     139,
@@ -1750,9 +1964,15 @@
       ]
      ]
     ]
+   ],
+   "second": [
+    -0.532,
+    0.375,
+    0.76
    ]
   },
   {
+   "id": "turntable-pins",
    "refs": [
     140,
     141,
@@ -1825,27 +2045,44 @@
    "text": [
     [
      "On each short side, push two long blue pins, long end first, through the two outer holes of the frame into the turntable.",
-     "Their short ends stick out.",
      "Do this on both feet."
     ],
     [
      "På hver kortside skyver du to lange blå pinner, med den lange enden først, gjennom de to ytterste hullene i rammen og inn i dreieskiven.",
-     "De korte endene stikker ut.",
      "Gjør dette på begge føttene."
     ],
     [
      "С каждой короткой стороны вставьте два длинных синих штифта длинным концом вперёд через два крайних отверстия рамы в поворотный круг.",
-     "Короткие концы выступают наружу.",
      "Сделайте так на обеих стопах."
     ],
     [
      "Stecke an jeder kurzen Seite zwei lange blaue Stifte, das lange Ende voran, durch die zwei äußeren Löcher des Rahmens in den Drehteller.",
-     "Ihre kurzen Enden schauen heraus.",
      "Mache das an beiden Füßen."
     ]
-   ]
+   ],
+   "second": [
+    -0.742,
+    -0.574,
+    -0.346
+   ],
+   "detail": {
+    "kind": "cutaway",
+    "axis": 140,
+    "show": [
+     112,
+     138
+    ],
+    "eye": [
+     0,
+     -1,
+     0
+    ],
+    "width": 50,
+    "overhang": 16
+   }
   },
   {
+   "id": "sole-ends",
    "refs": [
     142,
     145,
@@ -1917,9 +2154,9 @@
    ],
    "page": 37,
    "eye": [
-    -0.8,
-    -0.6,
-    1
+    -0.122,
+    -0.883,
+    0.453
    ],
    "text": [
     [
@@ -1941,6 +2178,7 @@
    ]
   },
   {
+   "id": "upper-frames",
    "refs": [
     154,
     160
@@ -2063,6 +2301,7 @@
    ]
   },
   {
+   "id": "beige-pins",
    "refs": [
     155,
     157,
@@ -2150,27 +2389,48 @@
    "text": [
     [
      "On both short sides, push a smooth beige pin through the middle hole of the frame, long end first.",
-     "It goes into the black half of the turntable. One hole length sticks out.",
+     "It goes into the black half of the turntable.",
      "Do this on both feet."
     ],
     [
      "På begge kortsidene skyver du en glatt beige pinne gjennom det midterste hullet på rammen, med den lange enden først.",
-     "Den går inn i den svarte halvdelen av dreieskiven. En hullengde stikker ut.",
+     "Den går inn i den svarte halvdelen av dreieskiven.",
      "Gjør dette på begge føttene."
     ],
     [
      "С обеих коротких сторон проденьте через среднее отверстие рамы гладкий бежевый штифт длинным концом вперёд.",
-     "Он входит в чёрную половину поворотного круга. Снаружи остаётся длина одного отверстия.",
+     "Он входит в чёрную половину поворотного круга.",
      "Сделайте так на обеих стопах."
     ],
     [
      "Stecke an beiden kurzen Seiten einen glatten beigen Stift durch das mittlere Loch des Rahmens, das lange Ende voran.",
-     "Er geht in die schwarze Hälfte des Drehtellers. Eine Lochlänge steht heraus.",
+     "Er geht in die schwarze Hälfte des Drehtellers.",
      "Mache das an beiden Füßen."
     ]
-   ]
+   ],
+   "second": [
+    -0.742,
+    -0.574,
+    -0.346
+   ],
+   "detail": {
+    "kind": "cutaway",
+    "axis": 155,
+    "show": [
+     154,
+     139
+    ],
+    "eye": [
+     0,
+     -1,
+     0
+    ],
+    "width": 50,
+    "overhang": 16
+   }
   },
   {
+   "id": "stop-axles",
    "refs": [
     156,
     158,
@@ -2295,9 +2555,24 @@
      "Das Teil für den nächsten Schritt muss davor noch Platz haben.",
      "Mache das an beiden Füßen."
     ]
-   ]
+   ],
+   "detail": {
+    "kind": "cutaway",
+    "axis": 156,
+    "show": [
+     154
+    ],
+    "eye": [
+     0,
+     -1,
+     0
+    ],
+    "width": 50,
+    "overhang": 16
+   }
   },
   {
+   "id": "cross-blocks",
    "refs": [
     159,
     165
@@ -2444,9 +2719,26 @@
      "Schiebe beide Achsen bis zum Anschlag durch seine Kreuzlöcher.",
      "Mache das an beiden Füßen."
     ]
-   ]
+   ],
+   "detail": {
+    "kind": "cutaway",
+    "axis": 156,
+    "show": [
+     154,
+     139,
+     159
+    ],
+    "eye": [
+     0,
+     -1,
+     0
+    ],
+    "width": 50,
+    "overhang": 16
+   }
   },
   {
+   "id": "lower-joints",
    "refs": [
     166,
     168
@@ -2582,6 +2874,7 @@
    ]
   },
   {
+   "id": "ring-gears",
    "refs": [
     167,
     169
@@ -2678,28 +2971,28 @@
    "page": 41,
    "flip": true,
    "eye": [
-    -0.5,
-    1.1,
-    0.7
+    -0.52,
+    0.819,
+    0.242
    ],
    "text": [
     [
-     "Hold the joint half in place and turn the foot over. Push an 8-tooth gear onto the axle that sticks out.",
+     "Hold the joint half in place and turn the foot over. Push an 8-tooth gear onto the axle that sticks out, up to the black cross block.",
      "It is not in the centre. Its teeth mesh with the teeth inside the ring.",
      "Do this on both feet."
     ],
     [
-     "Hold leddhalvdelen på plass og snu foten. Skyv et tannhjul med 8 tenner inn på akslingen som stikker ut.",
+     "Hold leddhalvdelen på plass og snu foten. Skyv et tannhjul med 8 tenner inn på akslingen som stikker ut, helt inn til den svarte kryssblokken.",
      "Det sitter ikke i midten. Tennene griper inn i tennene på innsiden av ringen.",
      "Gjør dette på begge føttene."
     ],
     [
-     "Придерживая половину шарнира, переверните стопу. Наденьте на выступающую ось шестерню на 8 зубьев.",
+     "Придерживая половину шарнира, переверните стопу. Наденьте на выступающую ось шестерню на 8 зубьев вплотную к чёрному крестовому блоку.",
      "Она стоит не по центру. Её зубья входят в зацепление с зубьями внутри кольца.",
      "Сделайте так на обеих стопах."
     ],
     [
-     "Halte die Gelenkhälfte fest und drehe den Fuß um. Stecke ein Zahnrad mit 8 Zähnen auf die Achse, die heraussteht.",
+     "Halte die Gelenkhälfte fest und drehe den Fuß um. Stecke ein Zahnrad mit 8 Zähnen auf die Achse, die heraussteht, bis an den schwarzen Kreuzblock.",
      "Es sitzt nicht in der Mitte. Seine Zähne greifen in die Zähne im Ring.",
      "Mache das an beiden Füßen."
     ]
@@ -2725,6 +3018,7 @@
    ]
   },
   {
+   "id": "rear-legs",
    "chapter": [
     "Outer legs",
     "Ytre bein",
@@ -2754,27 +3048,28 @@
    "text": [
     [
      "Take a grey 11-hole beam for a rear leg. Push a black ball into hole 4 and a black pin into hole 7.",
-     "Is the ball loose? A black pin with a ball does the job too.",
+     "Is the ball loose? A black pin with a ball (6628) does the job too.",
      "Make two of these."
     ],
     [
      "Ta en grå bjelke med 11 hull til et bakbein. Skyv en svart kule inn i hull 4 og en svart pinne inn i hull 7.",
-     "Sitter kulen løst? En svart pinne med kule går også.",
+     "Sitter kulen løst? En svart pinne med kule (6628) går også.",
      "Lag to slike."
     ],
     [
      "Возьмите серую балку на 11 отверстий для задней ноги. В отверстие 4 вставьте чёрный шарик, а в отверстие 7 чёрный штифт.",
-     "Шарик выпадает? Подойдёт и чёрный штифт с шариком.",
+     "Шарик выпадает? Подойдёт и чёрный штифт с шариком (6628).",
      "Соберите две такие детали."
     ],
     [
      "Nimm einen grauen 11-Loch-Balken für ein hinteres Bein. Stecke eine schwarze Kugel in Loch 4 und einen schwarzen Stift in Loch 7.",
-     "Sitzt die Kugel locker? Ein schwarzer Stift mit Kugel geht auch.",
+     "Sitzt die Kugel locker? Ein schwarzer Stift mit Kugel (6628) geht auch.",
      "Baue zwei davon."
     ]
    ]
   },
   {
+   "id": "rear-wheels",
    "refs": [
     110,
     111
@@ -2795,34 +3090,48 @@
    ],
    "page": 31,
    "eye": [
-    -0.8,
-    -0.6,
+    -0.25,
+    -0.2,
     1
    ],
    "text": [
     [
      "Press a small grey wheel onto the black pin.",
-     "Do this on both legs.",
-     "In the author's picture the legs and the sensor are already on the robot. We fit them in steps 54–58 and 77–82."
+     "Do this on both legs."
     ],
     [
      "Trykk et lite grått hjul på den svarte pinnen.",
-     "Gjør dette på begge beina.",
-     "På bildet fra forfatteren sitter beina og sensoren allerede på roboten. Vi monterer dem i trinn 54–58 og 77–82."
+     "Gjør dette på begge beina."
     ],
     [
      "Наденьте на чёрный штифт маленькое серое колесо.",
-     "Сделайте так на обеих ногах.",
-     "На рисунке автора ноги и датчик уже стоят на роботе. Мы поставим их в шагах 54–58 и 77–82."
+     "Сделайте так на обеих ногах."
     ],
     [
      "Drücke ein kleines graues Rad auf den schwarzen Stift.",
-     "Mache das an beiden Beinen.",
-     "Auf dem Bild des Autors sind Beine und Sensor schon am Roboter. Wir bauen sie in den Schritten 54–58 und 77–82 an."
+     "Mache das an beiden Beinen."
+    ]
+   ],
+   "second": [
+    0.26,
+    -0.2,
+    -1
+   ],
+   "pull": [
+    [
+     [
+      110
+     ],
+     [
+      0,
+      0,
+      115
+     ]
     ]
    ]
   },
   {
+   "id": "upper-joints",
    "refs": [
     170,
     171
@@ -2838,22 +3147,22 @@
     [
      "Lay the robot upside down on its white beams.",
      "Push a light grey joint half onto each upright axle, ball end up.",
-     "The author puts it into the foot. There it can fall out."
+     "Stop after 8 mm: four holes of the axle stay visible above the black U-shaped beam."
     ],
     [
      "Legg roboten opp ned på de hvite bjelkene.",
      "Skyv en lysegrå leddhalvdel ned på hver av de loddrette akslingene, med kulen opp.",
-     "Forfatteren setter den i foten. Der kan den falle ut."
+     "Stopp etter 8 mm: Fire hull av akslingen er fortsatt synlige over den svarte U-formede bjelken."
     ],
     [
      "Положите робота вверх дном на белые балки.",
      "На каждую вертикальную ось наденьте светло-серую половину шарнира шариком вверх.",
-     "Автор вставляет её в стопу, но там она может выпасть."
+     "Остановитесь через 8 мм: над чёрной П-образной балкой остаётся виден участок оси длиной в четыре отверстия."
     ],
     [
      "Lege den Roboter kopfüber auf seine weißen Balken.",
      "Stecke auf jede senkrechte Achse eine hellgraue Gelenkhälfte, die Kugel nach oben.",
-     "Der Autor setzt sie in den Fuß. Dort kann sie herausfallen."
+     "Höre nach 8 mm auf: Über dem schwarzen U-Balken bleiben vier Löcher der Achse sichtbar."
     ]
    ],
    "slide": [
@@ -2891,9 +3200,31 @@
       ]
      ]
     ]
-   ]
+   ],
+   "second": [
+    -0.532,
+    -0.375,
+    0.76
+   ],
+   "detail": {
+    "kind": "cutaway",
+    "axis": 83,
+    "show": [
+     82,
+     84,
+     170
+    ],
+    "eye": [
+     1,
+     0,
+     0
+    ],
+    "width": 50,
+    "overhang": 46
+   }
   },
   {
+   "id": "left-foot",
    "refs": [],
    "join": [
     112,
@@ -2935,24 +3266,24 @@
    ],
    "text": [
     [
-     "Turn a foot upside down, with the joint on the side away from the motor.",
-     "Set it on the left axle. The ball goes into the dark grey joint half, its two side knobs into the slots.",
-     "Keep hold of the foot up to step 58, or it tips over."
+     "Turn a foot upside down over the left axle, joint away from the motor.",
+     "Slide the ball all the way into the joint, both knobs in the slots.",
+     "Hold the foot through step 58."
     ],
     [
-     "Snu en fot opp ned, med leddet på siden lengst fra motoren.",
-     "Sett den på den venstre akslingen. Kulen går inn i den mørkegrå leddhalvdelen, med de to knottene på siden i sporene.",
-     "Hold foten til og med trinn 58, ellers velter den."
+     "Snu foten over venstre aksling med leddet lengst fra motoren.",
+     "Skyv kulen helt inn i leddet med begge knottene i sporene.",
+     "Hold foten til og med trinn 58."
     ],
     [
-     "Переверните одну стопу так, чтобы шарнир был с дальней от мотора стороны.",
-     "Поставьте её на левую ось. Шарик входит в тёмно-серую половину шарнира, а два боковых выступа в её пазы.",
-     "Придерживайте стопу до шага 58 включительно, иначе она опрокинется."
+     "Переверните стопу над левой осью, шарниром дальше от мотора.",
+     "Вставьте шарик в шарнир до упора, чтобы оба выступа попали в пазы.",
+     "Придерживайте стопу до шага 58 включительно."
     ],
     [
-     "Drehe einen Fuß um, das Gelenk auf der Seite, die vom Motor weg zeigt.",
-     "Setze ihn auf die linke Achse. Die Kugel geht in die dunkelgraue Gelenkhälfte, ihre zwei seitlichen Zapfen in die Schlitze.",
-     "Halte den Fuß bis einschließlich Schritt 58 fest, sonst kippt er um."
+     "Drehe den Fuß über der linken Achse um, das Gelenk vom Motor weg.",
+     "Schiebe die Kugel ganz ins Gelenk, beide Zapfen in die Schlitze.",
+     "Halte den Fuß bis einschließlich Schritt 58 fest."
     ]
    ],
    "slide": [
@@ -2990,7 +3321,7 @@
      ],
      [
       0,
-      130,
+      92,
       0
      ],
      [
@@ -3001,9 +3332,34 @@
       ]
      ]
     ]
-   ]
+   ],
+   "second": [
+    -1,
+    -0.8,
+    0.38
+   ],
+   "detail": {
+    "kind": "cutaway",
+    "axis": 83,
+    "show": [
+     166,
+     170
+    ],
+    "eye": [
+     1,
+     0,
+     0
+    ],
+    "width": 44,
+    "window": [
+     24,
+     124
+    ],
+    "overhang": 0
+   }
   },
   {
+   "id": "left-rear-leg",
    "refs": [
     89,
     90
@@ -3024,19 +3380,19 @@
    "text": [
     [
      "At the back, slide a rear leg onto the long axle and the beige pin. The end nearer the ball goes on the axle. Ball and wheel point inwards.",
-     "Push a grey bush and a yellow half bush onto the axle."
+     "Push a grey bush and a yellow half bush onto the axle, up to the leg."
     ],
     [
      "Skyv et bakbein inn på den lange akslingen og den beige pinnen bak. Enden nærmest kulen skal på akslingen. Kulen og hjulet peker innover.",
-     "Skyv en grå bøssing og en gul halvbøssing inn på akslingen."
+     "Skyv en grå bøssing og en gul halvbøssing inn på akslingen, helt inn til beinet."
     ],
     [
      "Сзади наденьте заднюю ногу на длинную ось и бежевый штифт. На ось идёт тот конец, который ближе к шарику. Шарик и колесо смотрят внутрь.",
-     "Наденьте на ось серую втулку и жёлтую полувтулку."
+     "Наденьте на ось вплотную к ноге серую втулку и жёлтую полувтулку."
     ],
     [
      "Schiebe hinten ein hinteres Bein auf die lange Achse und den beigen Stift. Auf die Achse kommt das Ende, das näher an der Kugel ist. Kugel und Rad zeigen nach innen.",
-     "Stecke eine graue Buchse und eine gelbe Halbbuchse auf die Achse."
+     "Stecke eine graue Buchse und eine gelbe Halbbuchse bis an das Bein auf die Achse."
     ]
    ],
    "pull": [
@@ -3050,7 +3406,7 @@
      [
       0,
       0,
-      -70
+      -115
      ]
     ],
     [
@@ -3060,7 +3416,7 @@
      [
       0,
       0,
-      -115
+      -160
      ]
     ],
     [
@@ -3070,12 +3426,13 @@
      [
       0,
       0,
-      -145
+      -190
      ]
     ]
    ]
   },
   {
+   "id": "left-front-leg",
    "refs": [
     91,
     92,
@@ -3091,19 +3448,23 @@
    "text": [
     [
      "Slide a grey 11-hole beam onto the front end of the axle and the front beige pin. This is the front leg.",
-     "Push a grey bush and a yellow half bush onto the axle here too."
+     "Push a grey bush and a yellow half bush onto the axle here too, up to the leg.",
+     "Check the joint on the axle: the ball must sit all the way inside the dark grey half. If not, slide the light grey half towards the foot."
     ],
     [
      "Skyv en grå bjelke med 11 hull inn på den fremre enden av akslingen og den fremre beige pinnen. Dette er frambeinet.",
-     "Skyv en grå bøssing og en gul halvbøssing inn på akslingen her også."
+     "Skyv en grå bøssing og en gul halvbøssing inn på akslingen her også, helt inn til beinet.",
+     "Sjekk leddet på akslingen: Kulen skal ligge helt inne i den mørkegrå halvdelen. Hvis ikke, skyver du den lysegrå halvdelen mot foten."
     ],
     [
      "Спереди наденьте на ось и на передний бежевый штифт серую балку на 11 отверстий. Это передняя нога.",
-     "Здесь тоже наденьте на ось серую втулку и жёлтую полувтулку."
+     "Здесь тоже наденьте на ось вплотную к ноге серую втулку и жёлтую полувтулку.",
+     "Проверьте шарнир на оси: шарик должен целиком сидеть в тёмно-серой половине. Если нет, сдвиньте светло-серую половину к стопе."
     ],
     [
      "Schiebe einen grauen 11-Loch-Balken auf das vordere Ende der Achse und den vorderen beigen Stift. Das ist das vordere Bein.",
-     "Stecke auch hier eine graue Buchse und eine gelbe Halbbuchse auf die Achse."
+     "Stecke auch hier eine graue Buchse und eine gelbe Halbbuchse bis an das Bein auf die Achse.",
+     "Prüfe das Gelenk auf der Achse: Die Kugel muss ganz in der dunkelgrauen Hälfte sitzen. Wenn nicht, schiebe die hellgraue Hälfte zum Fuß."
     ]
    ],
    "pull": [
@@ -3114,7 +3475,7 @@
      [
       0,
       0,
-      70
+      115
      ]
     ],
     [
@@ -3124,7 +3485,7 @@
      [
       0,
       0,
-      115
+      160
      ]
     ],
     [
@@ -3134,12 +3495,32 @@
      [
       0,
       0,
-      145
+      190
      ]
     ]
-   ]
+   ],
+   "detail": {
+    "kind": "cutaway",
+    "axis": 83,
+    "show": [
+     166,
+     170
+    ],
+    "eye": [
+     1,
+     0,
+     0
+    ],
+    "width": 44,
+    "window": [
+     24,
+     124
+    ],
+    "overhang": 0
+   }
   },
   {
+   "id": "right-foot",
    "refs": [],
    "join": [
     125,
@@ -3236,7 +3617,7 @@
      ],
      [
       0,
-      130,
+      92,
       0
      ],
      [
@@ -3247,9 +3628,15 @@
       ]
      ]
     ]
+   ],
+   "second": [
+    1,
+    -0.8,
+    0.38
    ]
   },
   {
+   "id": "right-rear-leg",
    "refs": [
     101,
     102
@@ -3270,19 +3657,23 @@
    "text": [
     [
      "Add the second rear leg, a grey bush and a yellow half bush.",
-     "Here too the end nearer the ball goes on the axle, and ball and wheel point inwards."
+     "Slide the end nearest the ball onto the axle. The ball and wheel face inward.",
+     "Check this joint too, as in step 55."
     ],
     [
      "Sett på det andre bakbeinet, en grå bøssing og en gul halvbøssing.",
-     "Også her skal enden nærmest kulen på akslingen. Kulen og hjulet peker innover."
+     "Også her skal enden nærmest kulen på akslingen. Kulen og hjulet peker innover.",
+     "Sjekk dette leddet også, som i trinn 55."
     ],
     [
      "Наденьте вторую заднюю ногу, серую втулку и жёлтую полувтулку.",
-     "И здесь на ось идёт конец, который ближе к шарику. Шарик и колесо смотрят внутрь."
+     "И здесь на ось идёт конец, который ближе к шарику. Шарик и колесо смотрят внутрь.",
+     "Проверьте и этот шарнир, как в шаге 55."
     ],
     [
      "Setze das zweite hintere Bein, eine graue Buchse und eine gelbe Halbbuchse auf.",
-     "Auch hier kommt das Ende auf die Achse, das näher an der Kugel ist. Kugel und Rad zeigen nach innen."
+     "Auch hier kommt das Ende auf die Achse, das näher an der Kugel ist. Kugel und Rad zeigen nach innen.",
+     "Prüfe auch dieses Gelenk wie in Schritt 55."
     ]
    ],
    "pull": [
@@ -3296,7 +3687,7 @@
      [
       0,
       0,
-      -70
+      -115
      ]
     ],
     [
@@ -3306,7 +3697,7 @@
      [
       0,
       0,
-      -115
+      -160
      ]
     ],
     [
@@ -3316,12 +3707,13 @@
      [
       0,
       0,
-      -145
+      -190
      ]
     ]
    ]
   },
   {
+   "id": "right-front-leg",
    "refs": [
     103,
     104,
@@ -3364,7 +3756,7 @@
      [
       0,
       0,
-      70
+      115
      ]
     ],
     [
@@ -3374,7 +3766,7 @@
      [
       0,
       0,
-      115
+      160
      ]
     ],
     [
@@ -3384,12 +3776,13 @@
      [
       0,
       0,
-      145
+      190
      ]
     ]
    ]
   },
   {
+   "id": "bar-axles",
    "chapter": [
     "Bars and inner legs",
     "Stenger og indre bein",
@@ -3416,27 +3809,28 @@
    "text": [
     [
      "The robot needs two equal bars. Build them side by side: do every step twice.",
-     "Push a grey 3L axle into the end of a straight black connector.",
+     "Push the end of a straight black connector onto a grey 3L axle.",
      "The connector is marked with a 2."
     ],
     [
      "Roboten trenger to like stenger. Bygg dem ved siden av hverandre: Gjør hvert trinn to ganger.",
-     "Skyv en grå 3L-aksling inn i enden av en rett svart kobling.",
+     "Skyv enden av en rett svart kobling inn på en grå 3L-aksling.",
      "Koblingen er merket med tallet 2."
     ],
     [
      "Роботу нужны две одинаковые планки. Собирайте их рядом: каждый шаг делайте дважды.",
-     "Вставьте серую ось 3L в конец прямого чёрного соединителя.",
+     "Наденьте прямой чёрный соединитель концом на серую ось 3L.",
      "На нём стоит цифра 2."
     ],
     [
      "Der Roboter braucht zwei gleiche Stangen. Baue sie nebeneinander: Mache jeden Schritt zweimal.",
-     "Schiebe eine graue 3L-Achse in das Ende eines geraden schwarzen Verbinders.",
+     "Schiebe einen geraden schwarzen Verbinder mit dem Ende auf eine graue 3L-Achse.",
      "Auf ihm steht eine 2."
     ]
    ]
   },
   {
+   "id": "bar-pins",
    "refs": [
     173,
     181
@@ -3460,28 +3854,29 @@
    ],
    "text": [
     [
-     "Slide the black pin with a hole across onto the axle.",
+     "Slide the black pin with a hole across onto the axle, up to the straight connector.",
      "Turn it so that it points the same way as the round hole in the straight connector.",
-     "Do this on both bars."
+     "Do this on both bars. No such pin? Use a grey bush (3713). By calculation, the bar also holds with its two other black pins."
     ],
     [
-     "Skyv den svarte pinnen med tverrhull inn på akslingen.",
+     "Skyv den svarte pinnen med tverrhull inn på akslingen, helt inn til den rette koblingen.",
      "Vri den slik at den peker samme vei som det runde hullet i den rette koblingen.",
-     "Gjør dette på begge stengene."
+     "Gjør dette på begge stengene. Har du ikke pinnen, bruk en grå bøssing (3713). Etter beregningen holder stangen også med de to andre svarte pinnene."
     ],
     [
-     "Наденьте на ось чёрный штифт с поперечным отверстием.",
+     "Наденьте на ось чёрный штифт с поперечным отверстием вплотную к прямому соединителю.",
      "Поверните его так, чтобы он смотрел туда же, куда круглое отверстие прямого соединителя.",
-     "Сделайте так на обеих планках."
+     "Сделайте так на обеих планках. Нет такого штифта? Возьмите серую втулку (3713). По расчёту планка держится и на двух других чёрных штифтах."
     ],
     [
-     "Schiebe den schwarzen Stift mit Querloch auf die Achse.",
+     "Schiebe den schwarzen Stift mit Querloch auf die Achse, bis an den geraden Verbinder.",
      "Drehe ihn so, dass er in dieselbe Richtung zeigt wie das runde Loch im geraden Verbinder.",
-     "Mache das an beiden Stangen."
+     "Mache das an beiden Stangen. Kein solcher Stift da? Nimm eine graue Buchse (3713). Nach der Berechnung hält die Stange auch mit den zwei anderen schwarzen Stiften."
     ]
    ]
   },
   {
+   "id": "bar-ends",
    "refs": [
     177,
     185
@@ -3502,9 +3897,9 @@
    ],
    "page": 47,
    "eye": [
-    -1,
-    -0.7,
-    0.8
+    -0.742,
+    -0.574,
+    -0.346
    ],
    "text": [
     [
@@ -3530,6 +3925,7 @@
    ]
   },
   {
+   "id": "bar-side-pins",
    "refs": [
     175,
     178,
@@ -3580,6 +3976,7 @@
    ]
   },
   {
+   "id": "bar-grey-pins",
    "refs": [
     176,
     179,
@@ -3633,9 +4030,15 @@
      "Stecke in jedes Ende der Stange einen grauen Stift, das Kreuzende zuerst.",
      "Mache das an beiden Stangen."
     ]
+   ],
+   "second": [
+    -0.742,
+    -0.574,
+    -0.346
    ]
   },
   {
+   "id": "mount-bars",
    "refs": [],
    "join": [
     172,
@@ -3669,7 +4072,7 @@
       179
      ],
      [
-      34,
+      28,
       0,
       0
      ],
@@ -3683,6 +4086,11 @@
        -54,
        200,
        140
+      ],
+      [
+       -54,
+       200,
+       100
       ]
      ]
     ],
@@ -3698,7 +4106,7 @@
       187
      ],
      [
-      -34,
+      -28,
       0,
       0
      ],
@@ -3712,6 +4120,11 @@
        54,
        200,
        140
+      ],
+      [
+       54,
+       200,
+       100
       ]
      ]
     ]
@@ -3723,24 +4136,26 @@
    ],
    "text": [
     [
-     "Press one bar onto the inner side of each foot's upper frame with its three black pins.",
-     "The grey pins point forward and back."
+     "Press one bar onto the inner side of each foot's upper frame with its three black pins."
     ],
     [
-     "Trykk en stang på innsiden av den øvre rammen på hver fot med de tre svarte pinnene.",
-     "De grå pinnene peker fremover og bakover."
+     "Trykk en stang på innsiden av den øvre rammen på hver fot med de tre svarte pinnene."
     ],
     [
-     "Прижмите по одной планке тремя чёрными штифтами к внутренней стороне верхней рамы каждой стопы.",
-     "Серые штифты направлены вперёд и назад."
+     "Прижмите по одной планке тремя чёрными штифтами к внутренней стороне верхней рамы каждой стопы."
     ],
     [
-     "Drücke je eine Stange mit ihren drei schwarzen Stiften innen an den oberen Rahmen jedes Fußes.",
-     "Die grauen Stifte zeigen nach vorn und hinten."
+     "Drücke je eine Stange mit ihren drei schwarzen Stiften innen an den oberen Rahmen jedes Fußes."
     ]
+   ],
+   "second": [
+    -0.346,
+    -0.574,
+    0.742
    ]
   },
   {
+   "id": "inner-elbows",
    "refs": [
     188,
     189,
@@ -3790,6 +4205,7 @@
    ]
   },
   {
+   "id": "inner-beams",
    "refs": [
     200,
     202,
@@ -3846,6 +4262,7 @@
    ]
   },
   {
+   "id": "inner-top-pins",
    "refs": [
     204,
     205,
@@ -3896,24 +4313,29 @@
    ],
    "text": [
     [
-     "On the side without the L-beam, push a black pin into the top hole and a blue axle pin into the hole below it, round end first.",
-     "Do this on all four legs."
+     "Use the side without the L-beam on all four legs.",
+     "Push a black pin into the top hole.",
+     "Push a blue axle pin into the next hole, round end first."
     ],
     [
-     "På siden uten L-bjelken skyver du en svart pinne inn i det øverste hullet og en blå akselpinne inn i hullet under, med den runde enden først.",
-     "Gjør dette på alle fire beina."
+     "Bruk siden uten L-bjelke på alle fire bein.",
+     "Skyv en svart pinne inn i øverste hull.",
+     "Skyv en blå akselpinne inn i neste hull, rund ende først."
     ],
     [
-     "С той стороны, где нет Г-образной балки, вставьте в верхнее отверстие чёрный штифт, а в отверстие под ним синий штифт с осью, круглым концом вперёд.",
-     "Сделайте так на всех четырёх ногах."
+     "На всех четырёх ногах работайте со стороны без Г-образной балки.",
+     "Вставьте чёрный штифт в верхнее отверстие.",
+     "В следующее отверстие вставьте синий штифт с осью круглым концом вперёд."
     ],
     [
-     "Stecke auf der Seite ohne L-Balken in das oberste Loch einen schwarzen Stift und in das Loch darunter einen blauen Achsstift, das runde Ende voran.",
-     "Mache das an allen vier Beinen."
+     "Nutze an allen vier Beinen die Seite ohne L-Balken.",
+     "Stecke einen schwarzen Stift ins oberste Loch.",
+     "Stecke einen blauen Achsstift ins nächste Loch, das runde Ende zuerst."
     ]
    ]
   },
   {
+   "id": "rear-long-pins",
    "refs": [
     227,
     228
@@ -3968,24 +4390,25 @@
    ],
    "text": [
     [
-     "Take one leg of each kind. These are the rear legs.",
+     "Take one leg of each kind for the back.",
      "Push a long blue pin into hole 3 from the top, short end first. It goes in on the side of the L-beam."
     ],
     [
-     "Ta ett bein av hvert slag. Dette er bakbeina.",
+     "Ta ett bein av hvert slag til bakbeina.",
      "Skyv en lang blå pinne inn i hull 3 ovenfra, med den korte enden først. Den går inn på siden med L-bjelken."
     ],
     [
-     "Возьмите по одной ноге каждого вида. Это задние ноги.",
-     "В третье отверстие сверху вставьте длинный синий штифт коротким концом вперёд, с той стороны, где Г-образная балка."
+     "Возьмите для задних ног по одной ноге каждого вида.",
+     "Считайте сверху со стороны Г-образной балки. В третье отверстие вставьте длинный синий штифт коротким концом вперёд."
     ],
     [
-     "Nimm von jeder Sorte ein Bein. Das sind die hinteren Beine.",
+     "Nimm für hinten je ein Bein von jeder Sorte.",
      "Stecke in Loch 3 von oben einen langen blauen Stift, das kurze Ende voran. Er kommt auf der Seite des L-Balkens hinein."
     ]
    ]
   },
   {
+   "id": "front-black-pins",
    "refs": [
     224,
     225
@@ -4056,6 +4479,7 @@
    ]
   },
   {
+   "id": "mount-rear-legs",
    "refs": [],
    "join": [
     188,
@@ -4082,23 +4506,23 @@
    "text": [
     [
      "Press the two rear legs onto the grey pins at the back, with the end hole of the short side of the L-beam.",
-     "The L-beams are on the inside, their short sides point towards each other. The long blue pins point forward.",
-     "The legs still swing. Steps 72 and 73 fix them."
+     "The L-beams are on the inside, their short sides point towards each other.",
+     "The legs swing until steps 72 and 73."
     ],
     [
      "Trykk de to bakbeina på de grå pinnene bak, med endehullet på kortsiden av L-bjelken.",
-     "L-bjelkene er på innsiden, og kortsidene peker mot hverandre. De lange blå pinnene peker fremover.",
-     "Beina svinger fortsatt. Trinn 72 og 73 fester dem."
+     "L-bjelkene er på innsiden, og kortsidene peker mot hverandre.",
+     "Beina svinger fram til trinn 72 og 73."
     ],
     [
      "Наденьте две задние ноги на серые штифты сзади: крайним отверстием короткой стороны Г-образной балки.",
-     "Г-образные балки находятся внутри, их короткие стороны смотрят друг на друга. Длинные синие штифты смотрят вперёд.",
-     "Ноги пока качаются. Их закрепят шаги 72 и 73."
+     "Г-образные балки находятся внутри, их короткие стороны смотрят друг на друга.",
+     "Ноги будут качаться до шагов 72 и 73."
     ],
     [
      "Drücke die zwei hinteren Beine hinten auf die grauen Stifte, mit dem Endloch der kurzen Seite des L-Balkens.",
-     "Die L-Balken sind innen, ihre kurzen Seiten zeigen zueinander. Die langen blauen Stifte zeigen nach vorn.",
-     "Die Beine schwingen noch. Die Schritte 72 und 73 befestigen sie."
+     "Die L-Balken sind innen, ihre kurzen Seiten zeigen zueinander.",
+     "Die Beine schwingen bis zu den Schritten 72 und 73."
     ]
    ],
    "pull": [
@@ -4128,6 +4552,7 @@
    ]
   },
   {
+   "id": "mount-front-legs",
    "refs": [],
    "join": [
     191,
@@ -4196,6 +4621,7 @@
    ]
   },
   {
+   "id": "rear-elbows",
    "refs": [
     206,
     207,
@@ -4206,34 +4632,40 @@
    ],
    "page": 53,
    "eye": [
-    0.5,
-    -0.25,
-    -1
+    0.24,
+    -0.375,
+    -0.896
    ],
    "text": [
     [
      "Push two black pins into the last two holes at each end of the rear black 9-hole beam.",
-     "Press a grey L-beam onto the pins on each side. It joins the black beam to the top of the leg.",
+     "Press a grey L-beam onto the pins on each side.",
      "Its cross hole goes onto the blue pin."
     ],
     [
      "Skyv to svarte pinner inn i de to siste hullene i hver ende av den bakre svarte bjelken med 9 hull.",
-     "Trykk en grå L-bjelke på pinnene på hver side. Den binder den svarte bjelken til toppen av beinet.",
+     "Trykk en grå L-bjelke på pinnene på hver side.",
      "Krysshullet går inn på den blå pinnen."
     ],
     [
      "В два последних отверстия с каждого конца задней чёрной балки на 9 отверстий вставьте по чёрному штифту.",
-     "С каждой стороны наденьте на штифты серую Г-образную балку. Она соединяет чёрную балку с верхом ноги.",
+     "С каждой стороны наденьте на штифты серую Г-образную балку.",
      "Крестовое отверстие надевается на синий штифт."
     ],
     [
      "Stecke in die letzten zwei Löcher an jedem Ende des hinteren schwarzen 9-Loch-Balkens je einen schwarzen Stift.",
-     "Drücke auf jeder Seite einen grauen L-Balken auf die Stifte. Er verbindet den schwarzen Balken mit dem oberen Ende des Beins.",
+     "Drücke auf jeder Seite einen grauen L-Balken auf die Stifte.",
      "Das Kreuzloch kommt auf den blauen Stift."
     ]
+   ],
+   "second": [
+    -0.4,
+    0.54,
+    -1
    ]
   },
   {
+   "id": "front-elbows",
    "refs": [
     210,
     211,
@@ -4265,17 +4697,23 @@
      "Stecke in die letzten zwei Löcher an jedem Ende des vorderen schwarzen 9-Loch-Balkens je einen schwarzen Stift.",
      "Drücke auf jeder Seite genauso einen grauen L-Balken auf die Stifte."
     ]
+   ],
+   "second": [
+    -0.452,
+    0.616,
+    0.646
    ]
   },
   {
+   "id": "front-crossbar",
    "refs": [
     226
    ],
    "page": 56,
    "eye": [
-    -0.7,
-    -0.35,
-    1
+    -0.807,
+    -0.174,
+    -0.565
    ],
    "text": [
     [
@@ -4294,9 +4732,15 @@
      "Drücke einen schwarzen 7-Loch-Balken mit den Endlöchern auf die zwei inneren Stifte der vorderen Beine.",
      "Führe ihn von der Seite zwischen den vorderen und hinteren Beinen ein."
     ]
+   ],
+   "second": [
+    0.84,
+    0.24,
+    -0.7
    ]
   },
   {
+   "id": "rear-crossbar",
    "refs": [
     229
    ],
@@ -4323,42 +4767,50 @@
      "Schiebe einen schwarzen 7-Loch-Balken mit den Endlöchern auf die zwei langen blauen Stifte der hinteren Beine.",
      "Führe ihn von der Seite zwischen den vorderen und hinteren Beinen ein."
     ]
+   ],
+   "second": [
+    0.65561799,
+    -0.37460659,
+    -0.65561799
    ]
   },
   {
+   "id": "rear-stop",
    "refs": [
     230
    ],
    "page": 58,
    "eye": [
-    0.7,
-    -0.35,
-    -1
+    0.55,
+    -0.276,
+    -0.787
    ],
    "text": [
     [
      "Slide the black 11-hole beam onto the blue pins with holes 3 and 9, also from the side.",
-     "Its ends lie between the ball and the small wheel of each outer rear leg.",
-     "They stop the leg when the robot leans."
+     "Its ends lie between the ball and the small wheel of each outer rear leg."
     ],
     [
      "Skyv den svarte bjelken med 11 hull på de blå pinnene med hull 3 og 9, også fra siden.",
-     "Endene ligger mellom kulen og det lille hjulet på hvert ytre bakbein.",
-     "De stopper beinet når roboten lener seg."
+     "Endene ligger mellom kulen og det lille hjulet på hvert ytre bakbein."
     ],
     [
      "Наденьте на синие штифты чёрную балку на 11 отверстий отверстиями 3 и 9, тоже сбоку.",
-     "Её концы находятся между шариком и маленьким колесом каждой наружной задней ноги.",
-     "Они останавливают ногу, когда робот наклоняется."
+     "Её концы находятся между шариком и маленьким колесом каждой наружной задней ноги."
     ],
     [
      "Schiebe den schwarzen 11-Loch-Balken mit den Löchern 3 und 9 auf die blauen Stifte, auch von der Seite.",
-     "Seine Enden liegen zwischen der Kugel und dem kleinen Rad jedes äußeren hinteren Beins.",
-     "Sie stoppen das Bein, wenn sich der Roboter neigt."
+     "Seine Enden liegen zwischen der Kugel und dem kleinen Rad jedes äußeren hinteren Beins."
     ]
+   ],
+   "second": [
+    -0.392,
+    0.375,
+    -0.84
    ]
   },
   {
+   "id": "sensor-pins",
    "chapter": [
     "Sensor",
     "Sensor",
@@ -4391,15 +4843,16 @@
    ]
   },
   {
+   "id": "sensor-joiners",
    "refs": [
     73,
     76
    ],
    "page": 24,
    "eye": [
-    -0.8,
-    -0.6,
-    1
+    -0.61,
+    -1,
+    -0.75
    ],
    "text": [
     [
@@ -4414,9 +4867,15 @@
     [
      "Schiebe auf jeden blauen Stift vorn einen schwarzen Achsverbinder."
     ]
+   ],
+   "second": [
+    -0.548119704,
+    -0.743144825,
+    -0.38379755
    ]
   },
   {
+   "id": "sensor-axles",
    "refs": [
     74,
     77
@@ -4443,6 +4902,7 @@
    ]
   },
   {
+   "id": "sensor-angles",
    "refs": [
     75,
     78
@@ -4470,25 +4930,31 @@
      "Schiebe auf jede rote Achse einen roten Winkelverbinder.",
      "Die freien Enden zeigen nach vorn und unten."
     ]
+   ],
+   "second": [
+    -0.84031395,
+    -0.37460659,
+    -0.39184483
    ]
   },
   {
+   "id": "sensor-mount-pins",
    "refs": [
     79,
     80
    ],
    "page": 28,
    "eye": [
-    -0.8,
-    -0.6,
-    1
+    -0.392,
+    -0.375,
+    0.84
    ],
    "text": [
     [
      "Push a blue axle pin into each red angle connector, cross end first."
     ],
     [
-     "Skyv en blå akselpinne inn i hver røde vinkelkobling, med kryssenden først."
+     "Skyv en blå akselpinne inn i hver rød vinkelkobling, med kryssenden først."
     ],
     [
      "В каждый красный угловой соединитель вставьте синий штифт с осью, крестовым концом вперёд."
@@ -4496,17 +4962,23 @@
     [
      "Stecke in jeden roten Winkelverbinder einen blauen Achsstift, das Kreuzende voran."
     ]
+   ],
+   "second": [
+    -0.36,
+    0.5,
+    0.85
    ]
   },
   {
+   "id": "sensor",
    "refs": [
     81
    ],
    "page": 28,
    "eye": [
-    -0.8,
-    -0.6,
-    1
+    -0.122,
+    -0.883,
+    0.453
    ],
    "text": [
     [
@@ -4524,55 +4996,200 @@
    ]
   },
   {
+   "id": "plug-devices",
+   "refs": [
+    238
+   ],
+   "eye": [
+    -0.75,
+    -0.7,
+    -1
+   ],
+   "text": [
+    [
+     "Plug a 35 cm cable into the motor.",
+     "Lay it forwards between the white beams."
+    ],
+    [
+     "Sett en kabel på 35 cm i motoren.",
+     "Legg den fremover mellom de hvite bjelkene."
+    ],
+    [
+     "Подключите кабель 35 см к мотору.",
+     "Проложите его вперёд между белыми балками."
+    ],
+    [
+     "Stecke ein 35-cm-Kabel in den Motor.",
+     "Lege es zwischen den weißen Balken nach vorn."
+    ]
+   ],
    "chapter": [
     "EV3 and cables",
     "EV3 og kabler",
     "EV3 и кабели",
     "EV3 und Kabel"
    ],
-   "refs": [],
    "page": 58,
-   "plugs": [
-    "1",
-    "81"
-   ],
    "cables": {
-    "11146": 1,
-    "11145": 1
+    "11146": 1
    },
-   "eye": [
-    -0.8,
-    -0.6,
-    1
+   "routes": [
+    "A-loose"
    ],
-   "text": [
+   "pull": [
     [
-     "Plug a 35 cm cable into the motor.",
-     "Lay it forwards between the white beams.",
-     "Our program does not need the sensor. For a program of your own, plug a 25 cm cable into it and lay it backwards between the beams."
-    ],
+     [
+      238
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   ],
+   "tags": {
+    "A": [
+     -20,
+     -80,
+     160
+    ]
+   },
+   "sockets": [
     [
-     "Sett en kabel på 35 cm i motoren.",
-     "Legg den fremover mellom de hvite bjelkene.",
-     "Programmet vårt trenger ikke sensoren. Vil du bruke den i et eget program, setter du en kabel på 25 cm i den og legger den bakover mellom bjelkene."
-    ],
-    [
-     "Подключите к мотору кабель 35 см.",
-     "Проложите его вперёд между белыми балками.",
-     "Нашей программе датчик не нужен. Для своей программы подключите к нему кабель 25 см и проложите его назад между балками."
-    ],
-    [
-     "Stecke ein 35-cm-Kabel in den Motor.",
-     "Lege es zwischen den weißen Balken nach vorn.",
-     "Unser Programm braucht den Sensor nicht. Für ein eigenes Programm stecke ein 25-cm-Kabel hinein und lege es zwischen den Balken nach hinten."
+     [
+      "1"
+     ],
+     [
+      -1,
+      0.6,
+      -0.7
+     ]
     ]
    ]
   },
   {
+   "id": "sensor-lead",
+   "refs": [
+    240
+   ],
+   "eye": [
+    0.84031,
+    -0.37461,
+    -0.39184
+   ],
+   "text": [
+    [
+     "For the infrared sensor, use a 25 cm cable.",
+     "Lay it backwards beside the motor cable.",
+     "Our program works without this cable."
+    ],
+    [
+     "Bruk en kabel på 25 cm til den infrarøde sensoren.",
+     "Legg den bakover ved siden av motorkabelen.",
+     "Programmet vårt virker uten denne kabelen."
+    ],
+    [
+     "Для инфракрасного датчика возьмите кабель 25 см.",
+     "Проложите его назад рядом с кабелем мотора.",
+     "Наша программа работает и без этого кабеля."
+    ],
+    [
+     "Nimm ein 25-cm-Kabel für den Infrarotsensor.",
+     "Lege es neben dem Motorkabel nach hinten.",
+     "Unser Programm läuft auch ohne dieses Kabel."
+    ]
+   ],
+   "page": 58,
+   "cables": {
+    "11145": 1
+   },
+   "routes": [
+    "A-loose",
+    "4-loose"
+   ],
+   "fixedRoutes": [
+    "A-loose"
+   ],
+   "pull": [
+    [
+     [
+      240
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   ],
+   "tags": {
+    "4": [
+     15,
+     -60,
+     150
+    ]
+   },
+   "sockets": [
+    [
+     [
+      "81"
+     ],
+     [
+      1,
+      -1,
+      -0.4
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "support-beams",
+   "refs": [
+    236,
+    237
+   ],
+   "eye": [
+    -0.7,
+    -1.3,
+    0.5
+   ],
+   "text": [
+    [
+     "Press two grey 5-hole beams across the white beams.",
+     "Keep both cables underneath.",
+     "These extra beams raise the EV3 one hole above the original design."
+    ],
+    [
+     "Trykk to grå bjelker med 5 hull på tvers av de hvite bjelkene.",
+     "La begge kablene ligge under.",
+     "Disse ekstra bjelkene løfter EV3 ett hull høyere enn i originalen."
+    ],
+    [
+     "Прижмите две серые балки на 5 отверстий поперёк белых.",
+     "Оба кабеля должны лежать под ними.",
+     "На этих дополнительных балках EV3 на одно отверстие выше, чем у автора."
+    ],
+    [
+     "Drücke zwei graue 5-Loch-Balken quer auf die weißen Balken.",
+     "Lass beide Kabel darunter.",
+     "Mit diesen zusätzlichen Balken sitzt der EV3 ein Loch höher als im Original."
+    ]
+   ],
+   "routes": [
+    "A-loose",
+    "4-loose"
+   ],
+   "fixedRoutes": [
+    "A-loose",
+    "4-loose"
+   ]
+  },
+  {
+   "id": "brick",
    "refs": [
     231
    ],
-   "page": 59,
    "eye": [
     -0.8,
     -0.6,
@@ -4580,34 +5197,186 @@
    ],
    "text": [
     [
-     "Put six AA batteries into the EV3 first. The rechargeable battery is too thick here.",
-     "Press it onto the four black pins on the white beams, with the display at the sensor end.",
-     "To change the batteries later, lift the EV3 off again."
+     "Fit the rechargeable battery or six AA batteries.",
+     "Turn the screen towards the sensor.",
+     "Press the EV3 onto the four blue pins."
     ],
     [
-     "Sett først seks AA-batterier i EV3. Det oppladbare batteriet er for tykt her.",
-     "Trykk den på de fire svarte pinnene på de hvite bjelkene, med skjermen i enden med sensoren.",
-     "Når batteriene skal byttes, løfter du EV3 av igjen."
+     "Sett inn det oppladbare batteriet eller seks AA-batterier.",
+     "Vend skjermen mot sensoren.",
+     "Trykk EV3 ned på de fire blå pinnene."
     ],
     [
-     "Сначала вставьте в блок EV3 шесть батареек AA. Аккумулятор здесь не подойдёт: он слишком толстый.",
-     "Наденьте его на четыре чёрных штифта на белых балках так, чтобы экран был со стороны датчика.",
-     "Чтобы заменить батарейки, снова снимите блок EV3."
+     "Установите аккумулятор или шесть батареек AA.",
+     "Поверните экран к датчику.",
+     "Наденьте EV3 на четыре синих штифта."
     ],
     [
-     "Lege zuerst sechs AA-Batterien in den EV3-Stein. Der Akku ist hier zu dick.",
-     "Drücke ihn auf die vier schwarzen Stifte auf den weißen Balken, das Display auf der Seite mit dem Sensor.",
-     "Zum Batteriewechsel nimmst du den EV3-Stein wieder ab."
+     "Setze den Akku oder sechs AA-Batterien ein.",
+     "Drehe den Bildschirm zum Sensor.",
+     "Drücke den EV3 auf die vier blauen Stifte."
+    ]
+   ],
+   "routes": [
+    "A-loose",
+    "4-loose"
+   ],
+   "fixedRoutes": [
+    "A-loose",
+    "4-loose"
+   ],
+   "page": 59,
+   "second": [
+    0.5318108111446445,
+    0.374606593415912,
+    0.7595045499001312
+   ]
+  },
+  {
+   "id": "plug-brick",
+   "refs": [
+    239
+   ],
+   "eye": [
+    -0.8,
+    -0.6,
+    1
+   ],
+   "text": [
+    [
+     "Plug the motor cable into A, latch up."
+    ],
+    [
+     "Sett motorkabelen i A med låsetappen opp."
+    ],
+    [
+     "Вставьте кабель мотора в A защёлкой вверх."
+    ],
+    [
+     "Stecke das Motorkabel in A, mit der Lasche nach oben."
+    ]
+   ],
+   "page": 59,
+   "routes": [
+    "A-fit",
+    "4-loose"
+   ],
+   "fixedRoutes": [
+    "4-loose"
+   ],
+   "slide": [
+    [
+     [
+      239
+     ],
+     [
+      0,
+      0,
+      50
+     ],
+     [
+      [
+       -57,
+       -162,
+       250
+      ]
+     ]
+    ]
+   ],
+   "tags": {
+    "A": [
+     -57,
+     -162,
+     315
+    ]
+   },
+   "sockets": [
+    [
+     [
+      "231:A"
+     ],
+     [
+      -1,
+      -0.6,
+      0.7
+     ]
     ]
    ]
   },
   {
-   "refs": [],
-   "page": 59,
-   "plugs": [
-    "231:A",
-    "231:4"
+   "id": "plug-sensor",
+   "refs": [
+    241
    ],
+   "eye": [
+    0.8,
+    -0.6,
+    -1
+   ],
+   "text": [
+    [
+     "If you use the sensor, plug its cable into 4, latch up."
+    ],
+    [
+     "Bruker du sensoren, setter du kabelen i 4 med låsetappen opp."
+    ],
+    [
+     "Если используете датчик, вставьте его кабель в порт 4 защёлкой вверх."
+    ],
+    [
+     "Wenn du den Sensor nutzt, stecke sein Kabel in 4, mit der Lasche nach oben."
+    ]
+   ],
+   "page": 59,
+   "routes": [
+    "A",
+    "4-fit"
+   ],
+   "fixedRoutes": [
+    "A"
+   ],
+   "slide": [
+    [
+     [
+      241
+     ],
+     [
+      0,
+      0,
+      -45
+     ],
+     [
+      [
+       58,
+       -162,
+       -10
+      ]
+     ]
+    ]
+   ],
+   "tags": {
+    "4": [
+     58,
+     -162,
+     -68
+    ]
+   },
+   "sockets": [
+    [
+     [
+      "231:4"
+     ],
+     [
+      1,
+      -0.6,
+      -0.7
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "walker",
+   "refs": [],
    "eye": [
     -0.8,
     -0.6,
@@ -4615,26 +5384,910 @@
    ],
    "text": [
     [
-     "Plug the motor cable into port A. The author's picture shows port C, but our program uses A.",
-     "If you use the sensor, its cable goes into port 4 at the back.",
-     "If the walker heads off to one side, nothing is wrong: the first step turns further than the next ones."
+     "Keep both cables clear of the legs and gears."
     ],
     [
-     "Sett motorkabelen i port A. Bildet fra forfatteren viser port C, men programmet vårt bruker A.",
-     "Bruker du sensoren, skal kabelen i port 4 bak.",
-     "Går roboten litt på skrå, er det ingen feil: Det første skrittet svinger mer enn de neste."
+     "Pass på at kablene går klar av beina og tannhjulene."
     ],
     [
-     "Подключите кабель мотора к порту A. На рисунке автора показан порт C, но наша программа использует A.",
-     "Если вы используете датчик, подключите его кабель к порту 4 сзади.",
-     "Если робот идёт немного наискосок, это не ошибка: при первом шаге он поворачивается сильнее, чем потом."
+     "Кабели не должны задевать ноги и шестерни."
     ],
     [
-     "Stecke das Motorkabel in Anschluss A. Das Bild des Autors zeigt Anschluss C, aber unser Programm nutzt A.",
-     "Nutzt du den Sensor, kommt sein Kabel hinten in Anschluss 4.",
-     "Läuft der Roboter etwas schräg, ist das kein Fehler: Beim ersten Schritt dreht er sich weiter als danach."
+     "Halte beide Kabel von den Beinen und Zahnrädern fern."
+    ]
+   ],
+   "routes": [
+    "A",
+    "4"
+   ],
+   "tags": {
+    "4": [
+     0,
+     -24,
+     340
+    ],
+    "A": [
+     -57,
+     -120,
+     300
+    ]
+   },
+   "page": 59
+  },
+  {
+   "id": "unplug",
+   "refs": [],
+   "eye": [
+    -1,
+    -0.8,
+    0.35
+   ],
+   "text": [
+    [
+     "Switch off the EV3.",
+     "Press the catches and unplug A and, if fitted, 4."
+    ],
+    [
+     "Slå av EV3.",
+     "Trykk på låsetappene og trekk ut A og eventuelt 4."
+    ],
+    [
+     "Выключите EV3.",
+     "Нажмите защёлки и выньте штекеры из A и из 4, если он подключён."
+    ],
+    [
+     "Schalte den EV3 aus.",
+     "Drücke die Laschen und ziehe die Stecker aus A und gegebenenfalls 4."
+    ]
+   ],
+   "chapter": [
+    "Change the batteries",
+    "Bytt batterier",
+    "Замена батареек",
+    "Batterien wechseln"
+   ],
+   "off": [
+    [
+     [
+      239
+     ],
+     [
+      0,
+      0,
+      50
+     ],
+     [
+      [
+       -57,
+       -162,
+       250
+      ]
+     ]
+    ],
+    [
+     [
+      241
+     ],
+     [
+      0,
+      0,
+      -45
+     ],
+     [
+      [
+       58,
+       -162,
+       -10
+      ]
+     ]
+    ]
+   ],
+   "routes": [
+    "A-fit",
+    "4-fit"
+   ],
+   "tags": {
+    "4": [
+     58,
+     -162,
+     -70
+    ],
+    "A": [
+     -57,
+     -162,
+     315
+    ]
+   },
+   "sockets": [
+    [
+     [
+      "231:A"
+     ],
+     [
+      -1,
+      -0.6,
+      0.7
+     ]
+    ],
+    [
+     [
+      "231:4"
+     ],
+     [
+      1,
+      -0.6,
+      -0.7
+     ]
     ]
    ]
+  },
+  {
+   "id": "lift",
+   "refs": [],
+   "eye": [
+    -0.8,
+    -0.6,
+    1
+   ],
+   "text": [
+    [
+     "Hold the white beams and lift the EV3 straight up."
+    ],
+    [
+     "Hold de hvite bjelkene og løft EV3 rett opp."
+    ],
+    [
+     "Держите белые балки и поднимите EV3 прямо вверх."
+    ],
+    [
+     "Halte die weißen Balken fest und hebe den EV3 gerade hoch."
+    ]
+   ],
+   "off": [
+    [
+     [
+      231
+     ],
+     [
+      0,
+      -150,
+      0
+     ],
+     [
+      [
+       -40,
+       -45,
+       240
+      ],
+      [
+       40,
+       -45,
+       240
+      ]
+     ]
+    ]
+   ],
+   "routes": [
+    "A-loose",
+    "4-loose"
+   ],
+   "fixedRoutes": [
+    "A-loose",
+    "4-loose"
+   ],
+   "second": [
+    0.41,
+    0.44,
+    0.9
+   ]
+  },
+  {
+   "id": "lid",
+   "refs": [],
+   "eye": [
+    -0.85,
+    0.7,
+    0.72
+   ],
+   "text": [
+    [
+     "Turn the EV3 over and press both catches.",
+     "Remove the lid or the rechargeable battery.",
+     "Fit a charged battery or six AA batteries as marked + and −."
+    ],
+    [
+     "Snu EV3 og trykk på begge låsene.",
+     "Ta av lokket eller det oppladbare batteriet.",
+     "Sett inn et ladet batteri eller seks AA-batterier etter merkene + og −."
+    ],
+    [
+     "Переверните EV3 и нажмите обе защёлки.",
+     "Снимите крышку или аккумулятор.",
+     "Вставьте заряженный аккумулятор или шесть батареек AA по меткам + и −."
+    ],
+    [
+     "Drehe den EV3 um und drücke beide Laschen.",
+     "Nimm den Deckel oder den Akku ab.",
+     "Setze einen geladenen Akku oder sechs AA-Batterien nach den Zeichen + und − ein."
+    ]
+   ],
+   "lid": 231,
+   "flip": true
+  },
+  {
+   "id": "refit",
+   "refs": [],
+   "eye": [
+    0.8,
+    -0.7,
+    -1
+   ],
+   "text": [
+    [
+     "Put everything back in reverse order.",
+     "The motor goes to A and the sensor to 4."
+    ],
+    [
+     "Sett alt tilbake i omvendt rekkefølge.",
+     "Motoren skal i A og sensoren i 4."
+    ],
+    [
+     "Соберите всё в обратном порядке.",
+     "Мотор подключите к A, а датчик к 4."
+    ],
+    [
+     "Setze alles in umgekehrter Reihenfolge wieder ein.",
+     "Der Motor gehört an A und der Sensor an 4."
+    ]
+   ],
+   "restore": "walker",
+   "routes": [
+    "A",
+    "4"
+   ],
+   "tags": {
+    "4": [
+     58,
+     -135,
+     -70
+    ],
+    "A": [
+     -50,
+     -54,
+     -65
+    ]
+   }
   }
- ]
+ ],
+ "routes": {
+  "A": {
+   "plugs": [
+    238,
+    239
+   ],
+   "cm": 35,
+   "points": [
+    [
+     0.0,
+     0.0,
+     -196.0
+    ],
+    [
+     -6.2,
+     9.0,
+     -185.7
+    ],
+    [
+     -0.3,
+     -60.8,
+     -238.0
+    ],
+    [
+     -3.9,
+     -67.2,
+     -39.5
+    ],
+    [
+     -6.8,
+     -59.9,
+     111.5
+    ],
+    [
+     -41.5,
+     -110.1,
+     319.8
+    ],
+    [
+     -73.0,
+     -127.5,
+     271.8
+    ],
+    [
+     -57.0,
+     -162.0,
+     264.0
+    ]
+   ],
+   "flat": {
+    "3": [
+     -0.932,
+     -0.157,
+     0.327
+    ]
+   },
+   "colour": 901
+  },
+  "4": {
+   "plugs": [
+    240,
+    241
+   ],
+   "cm": 25,
+   "points": [
+    [
+     0.0,
+     -14.0,
+     314.0
+    ],
+    [
+     -44.1,
+     -42.2,
+     317.5
+    ],
+    [
+     10.5,
+     -63.8,
+     178.1
+    ],
+    [
+     16.3,
+     -58.9,
+     23.6
+    ],
+    [
+     28.2,
+     -84.0,
+     -68.2
+    ],
+    [
+     15.9,
+     -203.1,
+     -29.7
+    ],
+    [
+     58.0,
+     -162.0,
+     -24.0
+    ]
+   ],
+   "flat": {
+    "2": [
+     0.998,
+     -0.008,
+     -0.069
+    ],
+    "4": [
+     0.951,
+     0.309,
+     0.029
+    ]
+   },
+   "colour": 902
+  },
+  "A-fit": {
+   "plugs": [
+    238,
+    239
+   ],
+   "cm": 35,
+   "points": [
+    [
+     0.0,
+     0.0,
+     -196.0
+    ],
+    [
+     -12.2,
+     11.5,
+     -172.1
+    ],
+    [
+     -4.9,
+     -64.9,
+     -218.2
+    ],
+    [
+     -8.1,
+     -70.8,
+     -60.3
+    ],
+    [
+     -10.8,
+     -60.3,
+     120.5
+    ],
+    [
+     -46.2,
+     -121.1,
+     357.5
+    ],
+    [
+     -80.0,
+     -133.4,
+     284.9
+    ],
+    [
+     -57.0,
+     -162.0,
+     314.0
+    ]
+   ],
+   "flat": {
+    "3": [
+     -0.248,
+     -0.312,
+     -0.917
+    ]
+   },
+   "moves": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     50.0
+    ]
+   ],
+   "colour": 901
+  },
+  "4-fit": {
+   "plugs": [
+    240,
+    241
+   ],
+   "cm": 25,
+   "points": [
+    [
+     0.0,
+     -14.0,
+     314.0
+    ],
+    [
+     -48.5,
+     -19.3,
+     301.7
+    ],
+    [
+     12.7,
+     -63.4,
+     174.9
+    ],
+    [
+     15.9,
+     -59.8,
+     21.1
+    ],
+    [
+     43.2,
+     -115.1,
+     -95.5
+    ],
+    [
+     11.2,
+     -201.3,
+     -70.8
+    ],
+    [
+     58.0,
+     -162.0,
+     -69.0
+    ]
+   ],
+   "flat": {
+    "2": [
+     0.688,
+     0.154,
+     -0.709
+    ],
+    "4": [
+     0.243,
+     0.944,
+     0.225
+    ]
+   },
+   "moves": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     -45.0
+    ]
+   ],
+   "colour": 902
+  },
+  "A-loose": {
+   "plugs": [
+    238
+   ],
+   "cm": 35,
+   "points": [
+    [
+     0.0,
+     0.0,
+     -196.0
+    ],
+    [
+     -12.2,
+     11.5,
+     -172.1
+    ],
+    [
+     -4.9,
+     -64.9,
+     -218.2
+    ],
+    [
+     -8.1,
+     -70.8,
+     -60.3
+    ],
+    [
+     -10.8,
+     -60.3,
+     120.5
+    ],
+    [
+     -46.2,
+     -121.1,
+     357.5
+    ],
+    [
+     -80.0,
+     -133.4,
+     284.9
+    ],
+    [
+     -57.0,
+     -162.0,
+     314.0
+    ]
+   ],
+   "flat": {
+    "3": [
+     -0.248,
+     -0.312,
+     -0.917
+    ]
+   },
+   "colour": 901
+  },
+  "4-loose": {
+   "plugs": [
+    240
+   ],
+   "cm": 25,
+   "points": [
+    [
+     0.0,
+     -14.0,
+     314.0
+    ],
+    [
+     -48.5,
+     -19.3,
+     301.7
+    ],
+    [
+     12.7,
+     -63.4,
+     174.9
+    ],
+    [
+     15.9,
+     -59.8,
+     21.1
+    ],
+    [
+     43.2,
+     -115.1,
+     -95.5
+    ],
+    [
+     11.2,
+     -201.3,
+     -70.8
+    ],
+    [
+     58.0,
+     -162.0,
+     -69.0
+    ]
+   ],
+   "flat": {
+    "2": [
+     0.688,
+     0.154,
+     -0.709
+    ],
+    "4": [
+     0.243,
+     0.944,
+     0.225
+    ]
+   },
+   "colour": 902
+  }
+ },
+ "sockets": {
+  "A": [
+   "1",
+   "231:A"
+  ],
+  "4": [
+   "81",
+   "231:4"
+  ]
+ },
+ "routeEnds": {
+  "A-loose": "1 0 -57.3 -162 300.0 -1 0 0 0 -1 0 0 0 1 933c01.dat",
+  "4-loose": "1 0 57.6 -162 -55.0 1 0 0 0 -1 0 0 0 -1 933c01.dat"
+ },
+ "finished": "walker",
+ "cover": {
+  "refs": [
+   1,
+   2,
+   5,
+   3,
+   4,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   19,
+   20,
+   18,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   65,
+   69,
+   57,
+   58,
+   60,
+   61,
+   63,
+   64,
+   56,
+   59,
+   62,
+   232,
+   233,
+   234,
+   235,
+   82,
+   83,
+   84,
+   94,
+   95,
+   96,
+   85,
+   87,
+   86,
+   97,
+   99,
+   98,
+   112,
+   113,
+   114,
+   119,
+   120,
+   125,
+   126,
+   127,
+   132,
+   133,
+   115,
+   121,
+   128,
+   134,
+   116,
+   117,
+   122,
+   123,
+   129,
+   130,
+   135,
+   136,
+   118,
+   124,
+   131,
+   137,
+   138,
+   139,
+   146,
+   147,
+   140,
+   141,
+   143,
+   144,
+   148,
+   149,
+   151,
+   152,
+   142,
+   145,
+   150,
+   153,
+   154,
+   160,
+   155,
+   157,
+   161,
+   163,
+   156,
+   158,
+   162,
+   164,
+   159,
+   165,
+   166,
+   168,
+   167,
+   169,
+   88,
+   106,
+   107,
+   100,
+   108,
+   109,
+   110,
+   111,
+   170,
+   171,
+   89,
+   90,
+   91,
+   92,
+   93,
+   101,
+   102,
+   103,
+   104,
+   105,
+   172,
+   174,
+   180,
+   182,
+   173,
+   181,
+   177,
+   185,
+   175,
+   178,
+   183,
+   186,
+   176,
+   179,
+   184,
+   187,
+   188,
+   189,
+   190,
+   194,
+   195,
+   196,
+   191,
+   192,
+   193,
+   197,
+   198,
+   199,
+   200,
+   202,
+   201,
+   203,
+   204,
+   205,
+   212,
+   213,
+   208,
+   209,
+   216,
+   217,
+   227,
+   228,
+   224,
+   225,
+   206,
+   207,
+   214,
+   215,
+   220,
+   222,
+   210,
+   211,
+   218,
+   219,
+   221,
+   223,
+   226,
+   229,
+   230,
+   68,
+   72,
+   73,
+   76,
+   74,
+   77,
+   75,
+   78,
+   79,
+   80,
+   81,
+   238,
+   240,
+   236,
+   237,
+   231,
+   239,
+   241
+  ],
+  "routes": [
+   "A",
+   "4"
+  ],
+  "eye": [
+   -0.8,
+   -0.6,
+   1
+  ]
+ }
 }

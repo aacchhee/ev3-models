@@ -1,13 +1,13 @@
-0 NXTBot - Brick Studio cover assembly
+0 NXTBot - Brick Studio building guide
 0 Name: model.ldr
 0 Author: Brick Studio, after Tim, Team Cassapeia
 0 // Original design (c) 2020 EV3Lessons.com
 0 // https://ev3lessons.com/RobotDesigns/instructions/NXTBot.lxf
 0 // Adaptation under CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/
-0 // LXF placements converted to LDraw for cad-covers/nxtbot.png with simplified colours.
+0 // LXF placements converted to LDraw for the building guide with simplified colours.
 0 // Part shapes remain under the LDraw library terms https://library.ldraw.org/
-0 // Reference pose only. No flexible cable runs or physical fit verification.
-0 // Includes the ten NXT plug ends. LDraw flags touch button 55968 as 'Needs Work'.
+0 // Reference placements. The step drawings include flat cables from plan.json.
+0 // The EV3 adaptation replaces the NXT brick, sensors and cable ends.
 1 0 -110 -10 -80 0 0 -1 0 1 0 1 0 0 2780.dat
 1 1 -50 130 -70 0 0 -1 0 1 0 1 0 0 6558.dat
 1 47 -123.09 67.09 -50.42 0 0 -1 0 -1 0 -1 0 0 933c01.dat

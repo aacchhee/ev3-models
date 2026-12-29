@@ -11,9 +11,11 @@
       "kit": "EV3",
       "lesson": "im-possible-too",
       "ports": {
-        "A": "medium"
+        "A": "medium",
+        "4": "infrared"
       },
-      "optional": ""
+      "optional": "4",
+      "fitted": "4"
     }
   ]
 }

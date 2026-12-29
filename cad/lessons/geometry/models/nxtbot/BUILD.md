@@ -2,33 +2,29 @@
 
 ## Motors · Motorer · Моторы · Motoren
 
-### 1 / 70
+### 1 / 74
 
 **EN**
 
-1. The orange hubs are at the front, left and right are the robot's own, seen from behind.
-2. Press a grey corner block onto each end of a light grey 7-hole beam: its pegs go into the first and third hole from the end.
+1. Fit a grey corner block at each end of a light grey 7-hole beam. Use holes 1 and 3 from each end.
 
 **NB**
 
-1. De oransje navene er foran, og venstre og høyre er robotens egne, sett bakfra.
-2. Trykk en grå hjørneblokk på hver ende av en lysegrå 7-hulls bjelke: Tappene går inn i det første og det tredje hullet fra enden.
+1. Sett en grå hjørneblokk i hver ende av en lysegrå bjelke med 7 hull. Bruk hull 1 og 3 fra hver ende.
 
 **RU**
 
-1. Оранжевые ступицы находятся спереди, лево и право указаны для самого робота, если смотреть сзади.
-2. Наденьте на каждый конец светло-серой балки на 7 отверстий серый угловой соединитель: его штыри входят в первое и третье отверстия от края.
+1. По краям светло-серой балки на 7 отверстий поставьте серые угловые соединители. Займите отверстия 1 и 3 с каждого края.
 
 **DE**
 
-1. Die orangen Naben sind vorn, links und rechts gelten vom Roboter aus, von hinten gesehen.
-2. Drücke auf jedes Ende eines hellgrauen Balkens mit 7 Löchern einen grauen Eckblock: Seine Zapfen gehen in das erste und das dritte Loch vom Ende.
+1. Setze je einen grauen Eckblock an jedes Ende des hellgrauen 7-Loch-Balkens. Nimm Loch 1 und 3 von jedem Ende.
 
 32524-151 × 1 55615-71 × 2
 
 ![1](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-01.png)
 
-### 2 / 70
+### 2 / 74
 
 **EN**
 
@@ -58,7 +54,7 @@
 
 ![2](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-02.png)
 
-### 3 / 70
+### 3 / 74
 
 **EN**
 
@@ -84,7 +80,7 @@
 
 ![3](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-03.png)
 
-### 4 / 70
+### 4 / 74
 
 **EN**
 
@@ -110,37 +106,37 @@
 
 ![4](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-04.png)
 
-### 5 / 70
+### 5 / 74
 
 **EN**
 
-1. Push a grey axle, 5 holes long, into the lowest hole of the L-beam.
-2. Slide on a bush, the small grey wheel and a second bush.
-3. The axle is still loose, hold it until step 8.
+1. Push the grey 5-hole axle into the lowest hole of the L-beam.
+2. Slide on a bush, the small wheel and another bush. Leave one hole of axle free.
+3. Hold the axle until step 8.
 
 **NB**
 
-1. Skyv en grå, 5 hull lang aksling inn i det nederste hullet på L-bjelken.
-2. Skyv på en bøssing, det lille grå hjulet og en bøssing til.
-3. Akslingen sitter fortsatt løst, hold den til trinn 8.
+1. Skyv den grå akslingen på 5 hull inn i det nederste hullet i L-bjelken.
+2. Skyv på en hylse, det lille hjulet og en hylse til. La ett hull av akslingen være fritt.
+3. Hold akslingen til trinn 8.
 
 **RU**
 
-1. Вставьте серую ось длиной 5 отверстий в самое нижнее отверстие Г-образной балки.
-2. Наденьте втулку, маленькое серое колесо и вторую втулку.
-3. Ось пока не закреплена, придерживайте её до шага 8.
+1. Вставьте серую ось длиной 5 отверстий в нижнее отверстие Г-образной балки.
+2. Наденьте втулку, маленькое колесо и ещё втулку. Оставьте свободным одно деление оси.
+3. Держите ось до шага 8.
 
 **DE**
 
-1. Schiebe eine graue, 5 Löcher lange Achse in das unterste Loch des L-Balkens.
-2. Schiebe eine Buchse, das kleine graue Rad und eine zweite Buchse auf.
-3. Die Achse sitzt noch lose, halte sie bis Schritt 8 fest.
+1. Schiebe die graue 5er-Achse ins unterste Loch des L-Balkens.
+2. Schiebe eine Buchse, das kleine Rad und noch eine Buchse auf. Lass ein Loch der Achse frei.
+3. Halte die Achse bis Schritt 8 fest.
 
 32073-71 × 1 6590-71 × 2 42610-71 × 1
 
 ![5](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-05.png)
 
-### 6 / 70
+### 6 / 74
 
 **EN**
 
@@ -162,67 +158,63 @@
 
 ![6](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-06.png)
 
-### 7 / 70
+### 7 / 74
 
 **EN**
 
-1. Slide the second L-beam with its lowest hole onto the axle.
-2. Both pins point out to the left.
-3. Hold this second beam, it is still loose.
+1. Slide the lowest hole of the second L-beam onto the axle from the left.
+2. Hold the beam against the bush until step 8.
 
 **NB**
 
-1. Skyv den andre L-bjelken inn på akslingen med det nederste hullet.
-2. Begge pinnene peker ut mot venstre.
-3. Hold denne andre bjelken, den sitter fortsatt løst.
+1. Skyv det nederste hullet i den andre L-bjelken inn på akslingen fra venstre.
+2. Hold bjelken mot hylsen til trinn 8.
 
 **RU**
 
-1. Наденьте вторую Г-образную балку нижним отверстием на ось.
-2. Оба штифта смотрят влево наружу.
-3. Придерживайте эту вторую балку, она пока не закреплена.
+1. Слева наденьте вторую Г-образную балку нижним отверстием на ось.
+2. Прижмите балку к втулке до шага 8.
 
 **DE**
 
-1. Schiebe den zweiten L-Balken mit dem untersten Loch auf die Achse.
-2. Beide Stifte zeigen nach links außen.
-3. Halte diesen zweiten Balken fest, er sitzt noch lose.
+1. Schiebe das unterste Loch des zweiten L-Balkens von links auf die Achse.
+2. Halte den Balken bis Schritt 8 an die Buchse.
 
 
 
 ![7](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-07.png)
 
-### 8 / 70
+### 8 / 74
 
 **EN**
 
 1. Press the left motor on from the left, straight towards the right one.
-2. Line up all four points at once: the two grey pegs in the upper holes, the blue and the black pin in the low holes at the back.
+2. Line up the two grey pegs above and the blue and black pins below at the back.
 3. The small wheel must still turn.
 
 **NB**
 
 1. Trykk den venstre motoren på fra venstre, rett mot den høyre.
-2. Sikt inn alle fire punktene samtidig: de to grå tappene i de øverste hullene, den blå og den svarte pinnen i de nederste hullene bak.
+2. Rett inn de to grå tappene oppe og den blå og den svarte pinnen nede bak.
 3. Det lille hjulet må fortsatt kunne snurre.
 
 **RU**
 
 1. Наденьте левый мотор слева, двигая его прямо к правому.
-2. Совместите сразу четыре точки: два серых штыря с верхними отверстиями, синий и чёрный штифты с нижними отверстиями сзади.
+2. Совместите отверстия с двумя серыми штырями сверху и с синим и чёрным штифтами сзади внизу.
 3. Маленькое колесо должно по-прежнему вращаться.
 
 **DE**
 
 1. Drücke den linken Motor von links gerade auf den rechten zu.
-2. Richte alle vier Punkte gleichzeitig aus: die zwei grauen Zapfen an den oberen Löchern, den blauen und den schwarzen Stift an den unteren Löchern hinten.
+2. Richte die zwei grauen Zapfen oben und den blauen und den schwarzen Stift hinten unten aus.
 3. Das kleine Rad muss sich weiter drehen lassen.
 
 53787-151 × 1
 
 ![8](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-08.png)
 
-### 9 / 70
+### 9 / 74
 
 **EN**
 
@@ -244,7 +236,7 @@
 
 ![9](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-09.png)
 
-### 10 / 70
+### 10 / 74
 
 **EN**
 
@@ -272,37 +264,37 @@
 
 ## Rear touch sensor · Trykksensor bak · Задний датчик касания · Hinterer Berührungssensor
 
-### 11 / 70
+### 11 / 74
 
 **EN**
 
 1. Build the rear on the table.
-2. Press a grey corner block onto the inner side of each of two light grey 7-hole beams, into the first and third hole from the rear end.
+2. Fit a grey corner block inside each light grey 7-hole beam. Use holes 1 and 3 from the back.
 3. The two free pegs of each block point backwards.
 
 **NB**
 
 1. Bygg bakdelen på bordet.
-2. Trykk en grå hjørneblokk på innsiden av hver av to lysegrå 7-hulls bjelker, i det første og det tredje hullet fra den bakre enden.
+2. Sett en grå hjørneblokk på innsiden av hver lysegrå bjelke med 7 hull. Bruk hull 1 og 3 bakfra.
 3. De to ledige tappene på hver blokk peker bakover.
 
 **RU**
 
 1. Соберите заднюю часть на столе.
-2. На внутреннюю сторону каждой из двух светло-серых балок на 7 отверстий наденьте серый угловой соединитель: в первое и третье отверстия от заднего конца.
+2. На каждую светло-серую балку на 7 отверстий поставьте серый угловой соединитель изнутри. Займите отверстия 1 и 3 сзади.
 3. Два свободных штыря каждого соединителя смотрят назад.
 
 **DE**
 
 1. Baue das Heck auf dem Tisch.
-2. Drücke innen an zwei hellgraue Balken mit 7 Löchern je einen grauen Eckblock, in das erste und das dritte Loch vom hinteren Ende.
+2. Setze je einen grauen Eckblock innen an die hellgrauen 7-Loch-Balken. Nimm Loch 1 und 3 von hinten.
 3. Die zwei freien Zapfen jedes Blocks zeigen nach hinten.
 
 32524-151 × 2 55615-71 × 2
 
 ![11](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-11.png)
 
-### 12 / 70
+### 12 / 74
 
 **EN**
 
@@ -328,7 +320,7 @@
 
 ![12](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-12.png)
 
-### 13 / 70
+### 13 / 74
 
 **EN**
 
@@ -354,29 +346,33 @@
 
 ![13](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-13.png)
 
-### 14 / 70
+### 14 / 74
 
 **EN**
 
-1. Push the short ends of two long blue pins from below into the second hole from each end of a light grey 13-hole beam.
+1. Find the second hole from each end of the light grey 13-hole beam.
+2. Push a long blue pin into each from below, short end first.
 
 **NB**
 
-1. Skyv de korte endene av to lange blå pinner nedenfra inn i det andre hullet fra hver ende av en lysegrå 13-hulls bjelke.
+1. Finn det andre hullet fra hver ende av den lysegrå bjelken med 13 hull.
+2. Trykk en lang blå pinne inn i hvert hull nedenfra, kort ende først.
 
 **RU**
 
-1. Вставьте снизу короткие концы двух длинных синих штифтов во второе отверстие от каждого конца светло-серой балки на 13 отверстий.
+1. Найдите второе отверстие с каждого конца светло-серой балки на 13 отверстий.
+2. Вставьте в каждое отверстие снизу длинный синий штифт коротким концом вперёд.
 
 **DE**
 
-1. Stecke die kurzen Enden von zwei langen blauen Stiften von unten in das zweite Loch von jedem Ende eines hellgrauen Balkens mit 13 Löchern.
+1. Suche das zweite Loch von jedem Ende des hellgrauen 13-Loch-Balkens.
+2. Drücke je einen langen blauen Stift von unten hinein, kurzes Ende zuerst.
 
 41239-151 × 1 6558-1 × 2
 
 ![14](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-14.png)
 
-### 15 / 70
+### 15 / 74
 
 **EN**
 
@@ -388,7 +384,7 @@
 
 **RU**
 
-1. Наденьте балку на четыре штыря, торчащих вверх.
+1. Наденьте балку на четыре штыря, которые смотрят вверх.
 
 **DE**
 
@@ -398,7 +394,7 @@
 
 ![15](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-15.png)
 
-### 16 / 70
+### 16 / 74
 
 **EN**
 
@@ -424,7 +420,7 @@
 
 ![16](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-16.png)
 
-### 17 / 70
+### 17 / 74
 
 **EN**
 
@@ -446,59 +442,59 @@
 
 ![17](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-17.png)
 
-### 18 / 70
+### 18 / 74
 
 **EN**
 
-1. Press the foot of a touch sensor onto them, with its two outer holes.
-2. The orange button points backwards and sticks out behind the beam.
+1. Press the two outer holes of the touch sensor onto the pins.
+2. The red button faces the back.
 
 **NB**
 
-1. Trykk foten på en trykksensor ned på dem, med de to ytterste hullene.
-2. Den oransje knappen peker bakover og stikker ut bak bjelken.
+1. Trykk de to ytterste hullene i trykksensoren på pinnene.
+2. Den røde knappen vender bakover.
 
 **RU**
 
-1. Наденьте на них лапку датчика касания двумя крайними отверстиями.
-2. Оранжевая кнопка смотрит назад и выступает за балку.
+1. Наденьте датчик касания крайними отверстиями на штифты.
+2. Красная кнопка смотрит назад.
 
 **DE**
 
-1. Drücke den Fuß eines Berührungssensors mit den zwei äußeren Löchern darauf.
-2. Die orange Taste zeigt nach hinten und steht hinter dem Balken vor.
+1. Drücke den Berührungssensor mit den beiden äußeren Löchern auf die Stifte.
+2. Der rote Knopf zeigt nach hinten.
 
-53793-151 × 1
+95648-15 × 1
 
 ![18](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-18.png)
 
-### 19 / 70
+### 19 / 74
 
 **EN**
 
-1. Plug a 20, 25 or 35 cm cable into this touch sensor now.
-2. Later the motors and the brick are in the way.
+1. Plug a 25 cm cable into the rear touch sensor.
+2. Turn the latch to the robot’s right. Leave the other end free.
 
 **NB**
 
-1. Sett en kabel på 20, 25 eller 35 cm i denne trykksensoren nå.
-2. Senere er motorene og klossen i veien.
+1. Sett en kabel på 25 cm i den bakre trykksensoren.
+2. Vend låsetappen mot høyre side av roboten. La den andre enden være fri.
 
 **RU**
 
-1. Сейчас подключите к этому датчику касания кабель 20, 25 или 35 см.
-2. Потом моторы и блок будут мешать.
+1. Вставьте кабель 25 см в задний датчик касания.
+2. Поверните защёлку к правой стороне робота. Оставьте второй конец свободным.
 
 **DE**
 
-1. Stecke jetzt ein 20-, 25- oder 35-cm-Kabel in diesen Berührungssensor.
-2. Später sind die Motoren und der Stein im Weg.
+1. Stecke ein 25-cm-Kabel in den hinteren Berührungssensor.
+2. Die Rastnase zeigt zur rechten Seite des Roboters. Lass das andere Ende frei.
 
-55804-0 × 1
+11145-0 × 1
 
 ![19](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-19.png)
 
-### 20 / 70
+### 20 / 74
 
 **EN**
 
@@ -524,27 +520,23 @@
 
 ![20](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-20.png)
 
-### 21 / 70
+### 21 / 74
 
 **EN**
 
-1. Push two long blue pins from the outside through each motor and beam, long end first, in the middle and the rear of the three low holes.
-2. The short ends stick out.
+1. Use the middle and rear holes of each lower row. Push the long blue pins in from outside, long end first.
 
 **NB**
 
-1. Skyv to lange blå pinner utenfra gjennom hver motor og bjelke med den lange enden først, i det midterste og det bakerste av de tre nederste hullene.
-2. De korte endene stikker ut.
+1. Bruk det midterste og det bakerste hullet i hver nedre rad. Skyv inn de lange blå pinnene utenfra, lang ende først.
 
 **RU**
 
-1. Вставьте снаружи через каждый мотор и балку два длинных синих штифта длинным концом вперёд: в среднее и заднее из трёх нижних отверстий.
-2. Короткие концы остаются снаружи.
+1. В каждом нижнем ряду выберите среднее и заднее отверстия. Вставьте снаружи длинные синие штифты длинным концом вперёд.
 
 **DE**
 
-1. Stecke von außen je zwei lange blaue Stifte, das lange Ende voran, durch Motor und Balken: in das mittlere und das hintere der drei unteren Löcher.
-2. Die kurzen Enden stehen heraus.
+1. Nimm in jeder unteren Reihe das mittlere und das hintere Loch. Drücke die langen blauen Stifte von außen hinein, langes Ende zuerst.
 
 6558-1 × 4
 
@@ -552,33 +544,33 @@
 
 ## Colour sensor · Fargesensor · Датчик цвета · Farbsensor
 
-### 22 / 70
+### 22 / 74
 
 **EN**
 
-1. Set the robot aside and build the holder for the colour sensor, shown here from behind on the left.
+1. Set the robot aside. Build the colour sensor holder.
 2. Join two grey blocks with four pegs: the flat-lying pegs of one go into the side holes of the other.
 
 **NB**
 
-1. Sett roboten til side og bygg holderen til fargesensoren, her vist skrått bakfra fra venstre.
+1. Legg roboten til side. Bygg holderen til fargesensoren.
 2. Sett sammen to grå blokker med fire tapper: De vannrette tappene på den ene går inn i sidehullene på den andre.
 
 **RU**
 
-1. Отложите робота и соберите держатель датчика цвета, здесь он показан сзади слева.
+1. Отложите робота. Соберите держатель датчика цвета.
 2. Соедините два серых соединителя с четырьмя штырями: горизонтальные штыри одного входят в боковые отверстия другого.
 
 **DE**
 
-1. Stelle den Roboter beiseite und baue den Halter für den Farbsensor, hier von hinten links gezeigt.
+1. Lege den Roboter beiseite. Baue den Farbsensorhalter.
 2. Verbinde zwei graue Blöcke mit vier Zapfen: Die waagerechten Zapfen des einen gehen in die Seitenlöcher des anderen.
 
 48989-71 × 2
 
 ![22](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-22.png)
 
-### 23 / 70
+### 23 / 74
 
 **EN**
 
@@ -590,7 +582,7 @@
 
 **RU**
 
-1. На два штыря, торчащих вверх, наденьте тёмно-серую Г-образную балку 3 на 5 отверстий: вторым и четвёртым отверстиями от конца длинного плеча.
+1. На два штыря, которые смотрят вверх, наденьте тёмно-серую Г-образную балку 3 на 5 отверстий: вторым и четвёртым отверстиями от конца длинного плеча.
 
 **DE**
 
@@ -600,7 +592,7 @@
 
 ![23](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-23.png)
 
-### 24 / 70
+### 24 / 74
 
 **EN**
 
@@ -626,7 +618,7 @@
 
 ![24](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-24.png)
 
-### 25 / 70
+### 25 / 74
 
 **EN**
 
@@ -652,99 +644,87 @@
 
 ![25](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-25.png)
 
-### 26 / 70
+### 26 / 74
 
 **EN**
 
-1. Push two black pins into the outer holes of the short arm from the robot's right and press the colour sensor onto them, lens down and cable socket up.
-2. For the task Count the stripes you need the EV3 colour sensor here.
-3. By our calculation, not tested, it fits on the same two pins.
+1. Push two black pins into the outer holes of the short arm from the right.
+2. Press on the colour sensor, lens down and socket up.
 
 **NB**
 
-1. Skyv to svarte pinner inn i de ytterste hullene på den korte armen fra robotens høyre side, og trykk fargesensoren på dem med linsen ned og kabelkontakten opp.
-2. Til oppgaven Tell stripene trenger du fargesensoren til EV3 her.
-3. Etter våre beregninger, som ikke er testet, passer den på de samme to pinnene.
+1. Skyv to svarte pinner inn fra høyre i de ytterste hullene på den korte armen.
+2. Trykk på fargesensoren med linsen ned og kontakten opp.
 
 **RU**
 
-1. С правой стороны робота вставьте в крайние отверстия короткого плеча два чёрных штифта и наденьте на них датчик цвета линзой вниз, разъёмом вверх.
-2. Для задания «Посчитай полоски» здесь нужен датчик цвета EV3.
-3. По нашим расчётам, не проверенным на деле, он встаёт на те же два штифта.
+1. Вставьте справа два чёрных штифта в крайние отверстия короткого плеча.
+2. Наденьте датчик цвета линзой вниз, разъёмом вверх.
 
 **DE**
 
-1. Stecke von der rechten Seite des Roboters her zwei schwarze Stifte in die äußeren Löcher des kurzen Arms und drücke den Farbsensor darauf, die Linse nach unten, die Kabelbuchse nach oben.
-2. Für die Aufgabe „Streifen zählen“ brauchst du hier den Farbsensor des EV3.
-3. Nach unserer Berechnung, nicht erprobt, passt er auf dieselben zwei Stifte.
+1. Drücke zwei schwarze Stifte von rechts in die äußeren Löcher des kurzen Arms.
+2. Drücke den Farbsensor auf, Linse unten und Buchse oben.
 
-2780-0 × 2 64892-151 × 1
+2780-0 × 2 95650-15 × 1
 
 ![26](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-26.png)
 
-### 27 / 70
+### 27 / 74
 
 **EN**
 
-1. Turn the robot upright again. Lower the group onto the corner block at the right motor.
-2. The two pegs on its underside go into the corner hole and the front hole.
-3. The colour sensor stands between the orange hubs, at the front.
+1. Plug a 25 cm cable into the colour sensor. The latch faces the front.
+2. Leave the other end free. Set the holder aside.
 
 **NB**
 
-1. Snu roboten rett vei igjen. Senk delen ned på hjørneblokken ved den høyre motoren.
-2. De to tappene på undersiden går ned i hjørnehullet og det forreste hullet.
-3. Fargesensoren står helt foran mellom de oransje navene.
+1. Sett en kabel på 25 cm i fargesensoren. Låsetappen vender fremover.
+2. La den andre enden være fri. Legg holderen til side.
 
 **RU**
 
-1. Снова переверните робота. Опустите эту часть на угловой соединитель у правого мотора.
-2. Два штыря снизу входят в угловое и переднее отверстия.
-3. Датчик цвета стоит спереди между оранжевыми ступицами.
+1. Вставьте кабель 25 см в датчик цвета защёлкой вперёд.
+2. Оставьте второй конец свободным. Отложите держатель.
 
 **DE**
 
-1. Drehe den Roboter wieder richtig herum. Senke die Gruppe auf den Eckblock am rechten Motor.
-2. Die zwei Zapfen an ihrer Unterseite gehen in das Eckloch und das vordere Loch.
-3. Der Farbsensor steht vorn zwischen den orangen Naben.
+1. Stecke ein 25-cm-Kabel in den Farbsensor. Die Rastnase zeigt nach vorn.
+2. Lass das andere Ende frei. Lege den Halter beiseite.
 
-
+11145-0 × 1
 
 ![27](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-27.png)
 
 ## Front touch sensor and brick · Trykksensor foran og kloss · Передний датчик касания и блок · Vorderer Berührungssensor und Stein
 
-### 28 / 70
+### 28 / 74
 
 **EN**
 
-1. Set the robot aside. The front group starts with a light grey 7-hole beam.
+1. Start the front holder with a light grey 7-hole beam.
 2. Push the short ends of two long blue pins into the first and third hole from the rear, from above.
-3. If your NXT has the rechargeable battery, use two black pins instead of these two: the battery is 8 mm thicker and would hit the long ones. The EV3 battery fits beside the long pins.
 
 **NB**
 
-1. Sett roboten til side. Frontdelen starter med en lysegrå 7-hulls bjelke.
+1. Begynn holderen foran med en lysegrå bjelke med 7 hull.
 2. Skyv de korte endene av to lange blå pinner ned i det første og det tredje hullet bakfra.
-3. Har NXT-klossen din det oppladbare batteriet, bruker du to svarte pinner i stedet for disse to: Batteriet er 8 mm tykkere og ville støtt mot de lange. EV3-batteriet får plass ved siden av de lange pinnene.
 
 **RU**
 
-1. Отложите робота. Передняя часть начинается со светло-серой балки на 7 отверстий.
+1. Для переднего держателя возьмите светло-серую балку на 7 отверстий.
 2. Сверху вставьте короткие концы двух длинных синих штифтов в первое и третье отверстия сзади.
-3. Если в вашем блоке NXT стоит аккумулятор, вместо этих двух возьмите два чёрных штифта: аккумулятор на 8 мм толще и упёрся бы в длинные. Аккумулятор EV3 помещается рядом с длинными штифтами.
 
 **DE**
 
-1. Stelle den Roboter beiseite. Die Frontgruppe beginnt mit einem hellgrauen Balken mit 7 Löchern.
+1. Beginne den vorderen Halter mit einem hellgrauen 7-Loch-Balken.
 2. Stecke die kurzen Enden von zwei langen blauen Stiften von oben in das erste und das dritte Loch von hinten.
-3. Hat dein NXT den Akku, nimm statt dieser zwei Stifte zwei schwarze: Der Akku ist 8 mm dicker und würde an die langen stoßen. Der EV3-Akku passt neben die langen Stifte.
 
 32524-151 × 1 6558-1 × 2
 
 ![28](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-28.png)
 
-### 29 / 70
+### 29 / 74
 
 **EN**
 
@@ -766,55 +746,59 @@
 
 ![29](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-29.png)
 
-### 30 / 70
+### 30 / 74
 
 **EN**
 
-1. Shown from below. Press the foot of the second touch sensor onto the two lower pins, orange button to the front.
+1. Look from below. Press the front touch sensor onto both pins, red button forwards.
 
 **NB**
 
-1. Vist nedenfra. Trykk foten på den andre trykksensoren på de to pinnene som peker ned, med den oransje knappen forover.
+1. Se nedenfra. Trykk den fremre trykksensoren på begge pinnene med den røde knappen fremover.
 
 **RU**
 
-1. Вид снизу. Наденьте лапку второго датчика касания на два нижних штифта, оранжевой кнопкой вперёд.
+1. Вид снизу. Наденьте передний датчик касания на оба штифта красной кнопкой вперёд.
 
 **DE**
 
-1. Von unten gezeigt. Drücke den Fuß des zweiten Berührungssensors auf die zwei unteren Stifte, die orange Taste nach vorn.
+1. Schau von unten. Drücke den vorderen Berührungssensor auf beide Stifte, roter Knopf nach vorn.
 
-53793-151 × 1
+95648-15 × 1
 
 ![30](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-30.png)
 
-### 31 / 70
+### 31 / 74
 
 **EN**
 
-1. Shown from below. Push the round end of a blue axle pin into the free middle hole.
-2. Press a small dark grey L-beam on: its cross hole on the axle pin, the next hole on the long blue pin.
+1. From below, push the red 2-hole axle into the middle cross hole of the sensor.
+2. Slide the small L-beam onto the axle and the blue pin.
+3. Press until the axle is level with the beam.
 
 **NB**
 
-1. Vist nedenfra. Skyv den runde enden av en blå akselpinne inn i det ledige midterste hullet.
-2. Trykk på en liten mørkegrå L-bjelke: krysshullet på akselpinnen og det neste hullet på den lange blå pinnen.
+1. Skyv den røde akslingen på 2 hull inn i det midterste krysshullet i sensoren nedenfra.
+2. Skyv den lille L-bjelken på akslingen og den blå pinnen.
+3. Trykk til akslingen er i flukt med bjelken.
 
 **RU**
 
-1. Вид снизу. Вставьте круглый конец синего осевого штифта в свободное среднее отверстие.
-2. Наденьте маленькую тёмно-серую Г-образную балку: крестовым отверстием на осевой штифт, следующим отверстием на длинный синий штифт.
+1. Снизу вставьте красную ось длиной 2 отверстия в среднее крестовое отверстие датчика.
+2. Наденьте маленькую Г-образную балку на ось и синий штифт.
+3. Вдавите ось заподлицо с балкой.
 
 **DE**
 
-1. Von unten gezeigt. Stecke das runde Ende eines blauen Achsstifts in das freie mittlere Loch.
-2. Drücke einen kleinen dunkelgrauen L-Balken auf: das Kreuzloch auf den Achsstift, das nächste Loch auf den langen blauen Stift.
+1. Schiebe die rote 2er-Achse von unten ins mittlere Kreuzloch des Sensors.
+2. Schiebe den kleinen L-Balken auf die Achse und den blauen Stift.
+3. Drücke die Achse bündig zum Balken hinein.
 
-43093-1 × 1 32140-72 × 1
+32062-4 × 1 32140-72 × 1
 
 ![31](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-31.png)
 
-### 32 / 70
+### 32 / 74
 
 **EN**
 
@@ -828,7 +812,7 @@
 
 **RU**
 
-1. Наденьте на два штифта, торчащих вверх, тёмно-серую Г-образную балку 3 на 5 отверстий: вторым и четвёртым отверстиями от конца длинного плеча.
+1. Наденьте на два штифта, которые смотрят вверх, тёмно-серую Г-образную балку 3 на 5 отверстий: вторым и четвёртым отверстиями от конца длинного плеча.
 2. Короткое плечо смотрит вправо, позади датчика и выше него.
 
 **DE**
@@ -840,7 +824,7 @@
 
 ![32](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-32.png)
 
-### 33 / 70
+### 33 / 74
 
 **EN**
 
@@ -862,141 +846,153 @@
 
 ![33](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-33.png)
 
-### 34 / 70
+### 34 / 74
 
 **EN**
 
-1. Plug a 25 or 35 cm cable into this touch sensor now.
-2. Later the brick covers the socket.
+1. Plug a 25 cm cable into the front touch sensor.
+2. Turn the latch to the robot’s right. Leave the other end free.
 
 **NB**
 
-1. Sett en kabel på 25 eller 35 cm i denne trykksensoren nå.
-2. Senere dekker klossen kontakten.
+1. Sett en kabel på 25 cm i den fremre trykksensoren.
+2. Vend låsetappen mot høyre side av roboten. La den andre enden være fri.
 
 **RU**
 
-1. Сейчас подключите к этому датчику касания кабель 25 или 35 см.
-2. Потом разъём закроет блок.
+1. Вставьте кабель 25 см в передний датчик касания.
+2. Поверните защёлку к правой стороне робота. Оставьте второй конец свободным.
 
 **DE**
 
-1. Stecke jetzt ein 25- oder 35-cm-Kabel in diesen Berührungssensor.
-2. Später verdeckt der Stein die Buchse.
+1. Stecke ein 25-cm-Kabel in den vorderen Berührungssensor.
+2. Drehe die Rastnase zur rechten Seite des Roboters. Lass das andere Ende frei.
 
-11146-0 × 1
+11145-0 × 1
 
 ![34](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-34.png)
 
-### 35 / 70
+### 35 / 74
 
 **EN**
 
-1. Shown from below. Put charged batteries in the brick first.
-2. Press the sensor group on under ports A and B. The two blue pins from the dark grey 3-hole beam go into the outer holes of the front left group of three.
-3. The other two pins only reach up to the underside of the brick.
+1. Fit the rechargeable battery or six AA batteries in the EV3 brick.
+2. Turn it over. Find the three holes under ports C and D.
+3. Press the two blue pins on the colour sensor holder into the outer holes.
 
 **NB**
 
-1. Vist nedenfra. Sett ladede batterier i klossen først.
-2. Trykk på sensordelen under portene A og B. De to blå pinnene fra den mørkegrå 3-hulls bjelken går inn i de ytterste hullene i gruppen på tre foran til venstre.
-3. De to andre pinnene når bare opp til undersiden av klossen.
+1. Sett det oppladbare batteriet eller seks AA-batterier i EV3-klossen.
+2. Snu den. Finn de tre hullene under port C og D.
+3. Trykk de to blå pinnene på holderen til fargesensoren inn i de ytterste hullene.
 
 **RU**
 
-1. Вид снизу. Сначала вставьте в блок заряженные батареи.
-2. Прижмите часть с датчиком под портами A и B. Два синих штифта из тёмно-серой балки на 3 отверстия входят в крайние отверстия передней левой группы из трёх.
-3. Два других штифта только доходят до дна блока.
+1. Установите в блок EV3 аккумулятор или шесть батареек AA.
+2. Переверните блок. Найдите три отверстия под портами C и D.
+3. Вставьте два синих штифта держателя датчика цвета в крайние отверстия.
 
 **DE**
 
-1. Von unten gezeigt. Setze zuerst geladene Batterien in den Stein ein.
-2. Drücke die Sensorgruppe unter den Anschlüssen A und B an. Die zwei blauen Stifte aus dem dunkelgrauen Balken mit 3 Löchern gehen in die äußeren Löcher der vorderen linken Dreiergruppe.
-3. Die zwei anderen Stifte reichen nur bis an die Unterseite des Steins.
+1. Setze den Akku oder sechs AA-Batterien in den EV3-Stein ein.
+2. Drehe ihn um. Suche die drei Löcher unter den Anschlüssen C und D.
+3. Drücke die beiden blauen Stifte des Farbsensorhalters in die äußeren Löcher.
 
-53788-151 × 1
+95646c01-15 × 1
 
 ![35](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-35.png)
 
-### 36 / 70
+### 36 / 74
 
 **EN**
 
-1. Plug a 35 cm cable into each motor and one into the top of the colour sensor.
+1. Now use the three holes under ports A and B.
+2. Press the two blue pins on the front touch sensor holder into the outer holes.
+3. Run both cables back under the brick.
 
 **NB**
 
-1. Sett en kabel på 35 cm i hver motor og en i toppen av fargesensoren.
+1. Bruk nå de tre hullene under port A og B.
+2. Trykk de to blå pinnene på holderen til den fremre trykksensoren inn i de ytterste hullene.
+3. Før begge kablene bakover under klossen.
 
 **RU**
 
-1. Подключите по кабелю 35 см к каждому мотору и один такой же сверху к датчику цвета.
+1. Теперь найдите три отверстия под портами A и B.
+2. Вставьте два синих штифта держателя переднего датчика касания в крайние отверстия.
+3. Проведите оба кабеля назад под блоком.
 
 **DE**
 
-1. Stecke in jeden Motor ein 35-cm-Kabel und eines oben in den Farbsensor.
+1. Nimm jetzt die drei Löcher unter den Anschlüssen A und B.
+2. Drücke die zwei blauen Stifte am Halter des vorderen Berührungssensors in die äußeren Löcher.
+3. Führe beide Kabel unter dem Stein nach hinten.
 
-11146-0 × 3
+
 
 ![36](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-36.png)
 
-### 37 / 70
+### 37 / 74
 
 **EN**
 
-1. Lead the two motor cables forwards between the motors and out in the middle at the front.
-2. Lead the cables of the colour sensor and the rear touch sensor backwards, over the rear touch sensor.
+1. Turn the robot upright.
+2. Plug a 35 cm cable into each motor, latch up.
+3. Bring each cable forwards over its own motor, along the outside.
 
 **NB**
 
-1. Før de to motorkablene forover mellom motorene og ut midt foran.
-2. Før kablene fra fargesensoren og den bakre trykksensoren bakover, over den bakre trykksensoren.
+1. Snu roboten riktig vei.
+2. Sett en kabel på 35 cm i hver motor med låsetappen opp.
+3. Før hver kabel frem over motoren langs yttersiden.
 
 **RU**
 
-1. Проведите два кабеля моторов вперёд между моторами и выведите спереди посередине.
-2. Кабели датчика цвета и заднего датчика касания проведите назад, поверх заднего датчика касания.
+1. Поставьте робота прямо.
+2. Вставьте в каждый мотор кабель 35 см защёлкой вверх.
+3. Проведите каждый кабель вперёд над своим мотором по внешнему краю.
 
 **DE**
 
-1. Führe die zwei Motorkabel zwischen den Motoren nach vorn und in der Mitte heraus.
-2. Führe die Kabel des Farbsensors und des hinteren Berührungssensors nach hinten, über den hinteren Berührungssensor hinweg.
+1. Stelle den Roboter aufrecht.
+2. Stecke je ein 35-cm-Kabel in jeden Motor, Rastnase nach oben.
+3. Führe jedes Kabel außen über seinen Motor nach vorn.
 
-
+11146-0 × 2
 
 ![37](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-37.png)
 
-### 38 / 70
+### 38 / 74
 
 **EN**
 
-1. The drawing shows the left arm from the front.
-2. Join the long end of a dark grey double-bent beam to the outer side of an L-beam, 3 by 5 holes.
-3. A black pin goes into the lowest hole of the L-beam. A blue axle pin goes into the hole above it, its cross end in the cross hole of the double-bent beam.
+1. Left arm, front view. Join the long end of a double-bent beam to the outside of a 3 by 5 L-beam.
+2. Use a black pin at the bottom.
+3. Above it, fit a blue axle pin, cross end in the cross hole.
 
 **NB**
 
-1. Tegningen viser venstre arm forfra.
-2. Fest den lange enden av en mørkegrå dobbeltbøyd bjelke til utsiden av en L-bjelke på 3 ganger 5 hull.
-3. En svart pinne går i det nederste hullet på L-bjelken. En blå akselpinne går i hullet over, med kryssenden i krysshullet på den dobbeltbøyde bjelken.
+1. Venstre arm sett forfra. Fest den lange enden av en dobbeltbøyd bjelke utenpå en L-bjelke på 3 ganger 5 hull.
+2. Bruk en svart pinne nederst.
+3. Sett en blå akselpinne over den med kryssenden i krysshullet.
 
 **RU**
 
-1. На рисунке левый рычаг показан спереди.
-2. Соедините длинный конец тёмно-серой дважды изогнутой балки с наружной стороной Г-образной балки 3 на 5 отверстий.
-3. Чёрный штифт идёт в самое нижнее отверстие Г-образной балки. Синий осевой штифт идёт в отверстие над ним, крестовым концом в крестовое отверстие изогнутой балки.
+1. Левый рычаг спереди. Снаружи приложите длинный конец дважды изогнутой балки к Г-образной балке 3 на 5.
+2. В нижнее отверстие вставьте чёрный штифт.
+3. Выше поставьте синий осевой штифт крестовым концом в крестовое отверстие.
 
 **DE**
 
-1. Die Zeichnung zeigt den linken Arm von vorn.
-2. Verbinde das lange Ende eines dunkelgrauen, doppelt geknickten Balkens mit der Außenseite eines L-Balkens, 3 mal 5 Löcher.
-3. Ein schwarzer Stift kommt in das unterste Loch des L-Balkens. Ein blauer Achsstift kommt in das Loch darüber, sein Kreuzende in das Kreuzloch des geknickten Balkens.
+1. Linker Arm von vorn. Lege das lange Ende eines doppelt geknickten Balkens außen an einen 3-mal-5-L-Balken.
+2. Nimm unten einen schwarzen Stift.
+3. Setze darüber einen blauen Achsstift mit dem Kreuzende ins Kreuzloch.
 
 32009-72 × 1 32526-72 × 1 2780-0 × 1 43093-1 × 1
 
 ![38](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-38.png)
 
-### 39 / 70
+### 39 / 74
 
 **EN**
 
@@ -1008,7 +1004,7 @@
 
 **RU**
 
-1. Соберите вторую такую деталь зеркально.
+1. Соберите второй рычаг зеркально первому.
 
 **DE**
 
@@ -1018,33 +1014,29 @@
 
 ![39](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-39.png)
 
-### 40 / 70
+### 40 / 74
 
 **EN**
 
-1. All other pins point inwards, towards the robot.
-2. At the top, push two black pins into the short arm of each L-beam, in the front hole and the middle hole.
+1. At the top, push two black pins into the short arm of each L-beam, in the front hole and the middle hole.
 
 **NB**
 
-1. Alle de andre pinnene peker innover, mot roboten.
-2. Øverst skyver du to svarte pinner inn i den korte armen på hver L-bjelke, i det forreste og det midterste hullet.
+1. Øverst skyver du to svarte pinner inn i den korte armen på hver L-bjelke, i det forreste og det midterste hullet.
 
 **RU**
 
-1. Все остальные штифты смотрят внутрь, к роботу.
-2. Вверху вставьте в короткое плечо каждой Г-образной балки два чёрных штифта: в переднее и среднее отверстия.
+1. Вверху вставьте в короткое плечо каждой Г-образной балки два чёрных штифта: в переднее и среднее отверстия.
 
 **DE**
 
-1. Alle anderen Stifte zeigen nach innen, zum Roboter.
-2. Stecke oben in den kurzen Arm jedes L-Balkens zwei schwarze Stifte, in das vordere und das mittlere Loch.
+1. Stecke oben in den kurzen Arm jedes L-Balkens zwei schwarze Stifte, in das vordere und das mittlere Loch.
 
 2780-0 × 4
 
 ![40](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-40.png)
 
-### 41 / 70
+### 41 / 74
 
 **EN**
 
@@ -1056,77 +1048,77 @@
 
 **RU**
 
-1. Внизу вставьте крестовый конец синего осевого штифта в крестовое отверстие каждой изогнутой балки.
+1. Внизу вставьте крестовый конец синего осевого штифта в крестовое отверстие каждой дважды изогнутой балки.
 
 **DE**
 
-1. Stecke unten das Kreuzende eines blauen Achsstifts in das Kreuzloch jedes geknickten Balkens.
+1. Stecke unten das Kreuzende eines blauen Achsstifts in das Kreuzloch jedes doppelt geknickten Balkens.
 
 43093-1 × 2
 
 ![41](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-41.png)
 
-### 42 / 70
+### 42 / 74
 
 **EN**
 
-1. Lead the cable of the front touch sensor backwards under the brick.
-2. Lower the brick straight down, sensor ports at the back. The two blue pins beside the colour sensor go into the outer holes of the front right group of three.
-3. Do not pinch a cable. Support the back of the brick with your hand for the next steps.
+1. Turn the brick screen up. Lower it with both sensors between the orange hubs.
+2. Press the two pegs into the corner and front holes on the right motor’s corner block.
+3. Keep the cables clear. Support the back of the brick until step 45.
 
 **NB**
 
-1. Før kabelen fra den fremre trykksensoren bakover under klossen.
-2. Senk klossen rett ned med sensorportene bak. De to blå pinnene ved fargesensoren går inn i de ytterste hullene i gruppen på tre foran til høyre.
-3. Ikke klem noen kabel. Støtt klossen bak med hånden i de neste trinnene.
+1. Snu klossen med skjermen opp. Senk den med begge sensorene mellom de oransje navene.
+2. Trykk tappene inn i hjørnehullet og det fremste hullet på hjørneblokken ved høyre motor.
+3. Pass på kablene. Støtt klossen bak til trinn 45.
 
 **RU**
 
-1. Проведите кабель переднего датчика касания назад под блоком.
-2. Опустите блок прямо вниз, порты датчиков сзади. Два синих штифта у датчика цвета входят в крайние отверстия передней правой группы из трёх.
-3. Не зажмите кабели. На следующих шагах поддерживайте блок сзади рукой.
+1. Поверните блок экраном вверх. Опустите его с обоими датчиками между оранжевыми ступицами.
+2. Вставьте два штыря в угловое и переднее отверстия углового соединителя правого мотора.
+3. Не зажмите кабели. Поддерживайте блок сзади до шага 45.
 
 **DE**
 
-1. Führe das Kabel des vorderen Berührungssensors unter dem Stein nach hinten.
-2. Senke den Stein gerade ab, die Sensoranschlüsse hinten. Die zwei blauen Stifte am Farbsensor gehen in die äußeren Löcher der vorderen rechten Dreiergruppe.
-3. Klemme kein Kabel ein. Stütze den Stein in den nächsten Schritten hinten mit der Hand.
+1. Drehe den Stein mit dem Bildschirm nach oben. Senke ihn mit beiden Sensoren zwischen den orangefarbenen Naben ab.
+2. Drücke beide Zapfen in das Eckloch und das vordere Loch am Eckblock des rechten Motors.
+3. Klemme keine Kabel ein. Stütze den Stein hinten bis Schritt 45.
 
 
 
 ![42](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-42.png)
 
-### 43 / 70
+### 43 / 74
 
 **EN**
 
 1. Push a black pin into each end hole of a light grey 9-hole beam.
 2. Press it on upright from the left.
-3. The upper pin goes into the front hole of the top row on the side of the brick, the lower pin into the middle one of the three upper motor holes.
+3. Use the front top hole on the brick and the middle top hole on the motor.
 
 **NB**
 
 1. Skyv en svart pinne inn i hvert endehull på en lysegrå 9-hulls bjelke.
 2. Trykk den loddrett på fra venstre.
-3. Den øverste pinnen går inn i det forreste hullet i den øverste raden på siden av klossen, den nederste i det midterste av de tre øverste motorhullene.
+3. Bruk det fremste hullet øverst på klossen og det midterste øverst på motoren.
 
 **RU**
 
 1. Вставьте по чёрному штифту в крайние отверстия светло-серой балки на 9 отверстий.
 2. Прижмите её вертикально слева.
-3. Верхний штифт входит в переднее отверстие верхнего ряда на боку блока, нижний в среднее из трёх верхних отверстий мотора.
+3. На блоке займите переднее отверстие верхнего ряда, на моторе среднее верхнее.
 
 **DE**
 
 1. Stecke in jedes Endloch eines hellgrauen Balkens mit 9 Löchern einen schwarzen Stift.
 2. Drücke ihn senkrecht von links an.
-3. Der obere Stift geht in das vorderste Loch der oberen Reihe an der Seite des Steins, der untere in das mittlere der drei oberen Motorlöcher.
+3. Nimm am Stein das vordere obere Loch und am Motor das mittlere obere Loch.
 
 2780-0 × 2 40490-151 × 1
 
 ![43](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-43.png)
 
-### 44 / 70
+### 44 / 74
 
 **EN**
 
@@ -1148,37 +1140,37 @@
 
 ![44](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-44.png)
 
-### 45 / 70
+### 45 / 74
 
 **EN**
 
-1. At the top, the two black pins go into the two rear holes of the top row on the brick.
-2. At the bottom, the blue axle pin goes into the front one of the three low motor holes, and the two holes beside it go onto the long blue pins.
-3. Press one arm on from each side. Now the brick is held at the back too.
+1. Press one arm onto each side. The black pins go in the two rear top holes of the brick.
+2. Fit the blue axle pin in the front lower hole of the motor.
+3. Press the next two holes onto the long blue pins.
 
 **NB**
 
-1. Øverst går de to svarte pinnene inn i de to bakerste hullene i den øverste raden på klossen.
-2. Nederst går den blå akselpinnen inn i det forreste av de tre nederste motorhullene, og de to hullene ved siden av går inn på de lange blå pinnene.
-3. Trykk på én arm fra hver side. Nå er klossen festet bak også.
+1. Trykk på én arm på hver side. De svarte pinnene går i de to bakerste hullene øverst på klossen.
+2. Sett den blå akselpinnen i motorens fremste hull nederst.
+3. Trykk de to neste hullene på de lange blå pinnene.
 
 **RU**
 
-1. Вверху два чёрных штифта входят в два задних отверстия верхнего ряда на блоке.
-2. Внизу синий осевой штифт входит в переднее из трёх нижних отверстий мотора, а два соседних отверстия надеваются на длинные синие штифты.
-3. Прижмите по рычагу с каждой стороны. Теперь блок закреплён и сзади.
+1. Прижмите рычаги с обеих сторон. Чёрные штифты входят в два задних отверстия верхнего ряда блока.
+2. Синий осевой штифт входит в переднее нижнее отверстие мотора.
+3. Наденьте два соседних отверстия на длинные синие штифты.
 
 **DE**
 
-1. Oben gehen die zwei schwarzen Stifte in die zwei hintersten Löcher der oberen Reihe am Stein.
-2. Unten geht der blaue Achsstift in das vorderste der drei unteren Motorlöcher, und die zwei Löcher daneben kommen auf die langen blauen Stifte.
-3. Drücke von jeder Seite einen Arm an. Jetzt ist der Stein auch hinten befestigt.
+1. Drücke auf jeder Seite einen Arm an. Die schwarzen Stifte gehen oben in die beiden hinteren Löcher des Steins.
+2. Stecke den blauen Achsstift unten ins vordere Motorloch.
+3. Drücke die beiden Nachbarlöcher auf die langen blauen Stifte.
 
 
 
 ![45](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-45.png)
 
-### 46 / 70
+### 46 / 74
 
 **EN**
 
@@ -1204,27 +1196,31 @@
 
 ![46](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-46.png)
 
-### 47 / 70
+### 47 / 74
 
 **EN**
 
-1. Connect the front touch sensor to port 1, the rear touch sensor to port 2 and the colour sensor to port 3.
-2. Tuck loose cable under the brick, away from the small wheel and the orange hubs.
+1. Latches up. Connect the colour sensor to port 3.
+2. Pass the rear touch cable through loop 3 to port 2. Plug the front one into port 1.
+3. No loop may stick out past a red button.
 
 **NB**
 
-1. Koble den fremre trykksensoren til port 1, den bakre til port 2 og fargesensoren til port 3.
-2. Stikk løs kabel inn under klossen, unna det lille hjulet og de oransje navene.
+1. Låsetappene opp. Koble fargesensoren til port 3.
+2. Før kabelen fra den bakre trykksensoren gjennom løkke 3 til port 2. Koble den fremre til port 1.
+3. Ingen løkke må stikke ut forbi en rød knapp.
 
 **RU**
 
-1. Подключите передний датчик касания к порту 1, задний к порту 2, датчик цвета к порту 3.
-2. Уберите лишний кабель под блок, подальше от маленького колеса и оранжевых ступиц.
+1. Защёлки вверх. Подключите датчик цвета к порту 3.
+2. Через петлю кабеля 3 проведите кабель заднего датчика касания в порт 2. Передний подключите к порту 1.
+3. Ни одна петля не должна выступать за красную кнопку.
 
 **DE**
 
-1. Verbinde den vorderen Berührungssensor mit Anschluss 1, den hinteren mit 2 und den Farbsensor mit 3.
-2. Schiebe loses Kabel unter den Stein, weg vom kleinen Rad und den orangen Naben.
+1. Rastnasen nach oben. Schließe den Farbsensor an Anschluss 3 an.
+2. Führe das Kabel des hinteren Berührungssensors durch Schlaufe 3 zu Anschluss 2. Stecke das vordere in Anschluss 1.
+3. Keine Schlaufe darf über einen roten Knopf hinausragen.
 
 
 
@@ -1232,37 +1228,37 @@
 
 ## Frame and wheels · Ramme og hjul · Рама и колёса · Rahmen und Räder
 
-### 48 / 70
+### 48 / 74
 
 **EN**
 
 1. Make two of these beams for the frame.
 2. Push a black pin into each end hole of a light grey 11-hole beam.
-3. Push the round end of a blue axle pin into the third and the seventh hole from the front.
+3. Push the round ends of blue axle pins into holes 3 and 7 from the right in the drawing.
 
 **NB**
 
 1. Lag to slike bjelker til rammen.
 2. Skyv en svart pinne inn i hvert endehull på en lysegrå 11-hulls bjelke.
-3. Skyv den runde enden av en blå akselpinne inn i det tredje og det sjuende hullet forfra.
+3. Sett de runde endene av blå akselpinner i hull 3 og 7 fra høyre på tegningen.
 
 **RU**
 
 1. Соберите две такие балки для рамы.
 2. В каждое крайнее отверстие светло-серой балки на 11 отверстий вставьте чёрный штифт.
-3. В третье и седьмое отверстия спереди вставьте круглый конец синего осевого штифта.
+3. Вставьте синие осевые штифты круглыми концами в отверстия 3 и 7 справа на рисунке.
 
 **DE**
 
 1. Baue zwei solche Balken für den Rahmen.
 2. Stecke in jedes Endloch eines hellgrauen Balkens mit 11 Löchern einen schwarzen Stift.
-3. Stecke das runde Ende eines blauen Achsstifts in das dritte und das siebte Loch von vorn.
+3. Stecke blaue Achsstifte mit dem runden Ende in Loch 3 und 7 von rechts im Bild.
 
 32525-151 × 2 2780-0 × 4 43093-1 × 4
 
 ![48](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-48.png)
 
-### 49 / 70
+### 49 / 74
 
 **EN**
 
@@ -1292,7 +1288,7 @@
 
 ![49](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-49.png)
 
-### 50 / 70
+### 50 / 74
 
 **EN**
 
@@ -1314,33 +1310,37 @@
 
 ![50](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-50.png)
 
-### 51 / 70
+### 51 / 74
 
 **EN**
 
-1. Now shown from above. The front corners are the two that reach further past the 11-hole beams.
-2. Put the 13-hole beam on the same side as the 11-hole beams, with the pins through the holes beside the bends of the two front corners.
+1. View from above. The longer corners are at the front.
+2. Fit the 13-hole beam on the same side as the 11-hole beams.
+3. Use the holes beside the two front bends.
 
 **NB**
 
-1. Nå vist ovenfra. De fremre hjørnene er de to som stikker lengst ut forbi 11-hulls bjelkene.
-2. Sett 13-hulls bjelken på samme side som 11-hulls bjelkene, med pinnene gjennom hullene ved bøyen i de to fremre hjørnene.
+1. Sett ovenfra. De lengste hjørnene er foran.
+2. Fest bjelken med 13 hull på samme side som bjelkene med 11 hull.
+3. Bruk hullene ved de to fremre bøyene.
 
 **RU**
 
-1. Теперь вид сверху. Передние углы те, что дальше выступают за балки на 11 отверстий.
-2. Приложите балку на 13 отверстий с той же стороны, где балки на 11 отверстий, и проденьте штифты в отверстия у сгиба двух передних углов.
+1. Вид сверху. Более длинные углы находятся спереди.
+2. Поставьте балку на 13 отверстий с той же стороны, что и балки на 11.
+3. Вставьте штифты в отверстия у двух передних сгибов.
 
 **DE**
 
-1. Jetzt von oben gezeigt. Die vorderen Ecken sind die zwei, die weiter über die Balken mit 11 Löchern hinausragen.
-2. Setze den Balken mit 13 Löchern auf dieselbe Seite wie die Balken mit 11 Löchern, die Stifte durch die Löcher am Knick der zwei vorderen Ecken.
+1. Ansicht von oben. Die längeren Ecken sind vorn.
+2. Setze den 13-Loch-Balken auf dieselbe Seite wie die 11-Loch-Balken.
+3. Nimm die Löcher an den beiden vorderen Knicken.
 
 
 
 ![51](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-51.png)
 
-### 52 / 70
+### 52 / 74
 
 **EN**
 
@@ -1362,7 +1362,7 @@
 
 ![52](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-52.png)
 
-### 53 / 70
+### 53 / 74
 
 **EN**
 
@@ -1384,7 +1384,7 @@
 
 ![53](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-53.png)
 
-### 54 / 70
+### 54 / 74
 
 **EN**
 
@@ -1406,7 +1406,7 @@
 
 ![54](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-54.png)
 
-### 55 / 70
+### 55 / 74
 
 **EN**
 
@@ -1432,7 +1432,7 @@
 
 ![55](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-55.png)
 
-### 56 / 70
+### 56 / 74
 
 **EN**
 
@@ -1454,37 +1454,37 @@
 
 ![56](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-56.png)
 
-### 57 / 70
+### 57 / 74
 
 **EN**
 
-1. Turn the frame over too and press it onto the underside of the robot, open side at the back.
-2. The two black pins at the front go into the dark grey beam below the front sensor.
-3. At the back, the black pins go into the ends of the rear beam and the long blue pins through the corners.
+1. Turn the frame over. Press it on, open end at the back.
+2. Fit the front pins under the front sensor.
+3. At the back, fit the black pins into the end holes and the blue pins through the corners.
 
 **NB**
 
-1. Snu rammen også, og trykk den på undersiden av roboten med den åpne siden bak.
-2. De to svarte pinnene foran går inn i den mørkegrå bjelken under den fremre sensoren.
-3. Bak går de svarte pinnene inn i endene av den bakre bjelken og de lange blå pinnene gjennom hjørnene.
+1. Snu rammen. Trykk den på med åpningen bak.
+2. Fest pinnene foran under den fremre sensoren.
+3. Bak går de svarte pinnene inn i endehullene og de blå gjennom hjørnene.
 
 **RU**
 
-1. Раму тоже переверните и наденьте на нижнюю сторону робота, открытой стороной назад.
-2. Два чёрных штифта спереди входят в тёмно-серую балку под передним датчиком.
-3. Сзади чёрные штифты входят в концы задней балки, а длинные синие штифты проходят через углы.
+1. Переверните раму. Прижмите её открытой стороной назад.
+2. Вставьте передние штифты под передним датчиком.
+3. Сзади вставьте чёрные штифты в крайние отверстия, синие пропустите через углы.
 
 **DE**
 
-1. Drehe auch den Rahmen um und drücke ihn auf die Unterseite des Roboters, die offene Seite hinten.
-2. Die zwei schwarzen Stifte vorn gehen in den dunkelgrauen Balken unter dem vorderen Sensor.
-3. Hinten gehen die schwarzen Stifte in die Enden des hinteren Balkens und die langen blauen Stifte durch die Ecken.
+1. Drehe den Rahmen um. Drücke ihn mit der Öffnung nach hinten an.
+2. Die vorderen Stifte kommen unter den vorderen Sensor.
+3. Hinten gehen die schwarzen Stifte in die Endlöcher und die blauen durch die Ecken.
 
 
 
 ![57](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-57.png)
 
-### 58 / 70
+### 58 / 74
 
 **EN**
 
@@ -1514,7 +1514,7 @@
 
 ![58](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-58.png)
 
-### 59 / 70
+### 59 / 74
 
 **EN**
 
@@ -1536,29 +1536,29 @@
 
 ![59](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-59.png)
 
-### 60 / 70
+### 60 / 74
 
 **EN**
 
-1. Turn the robot upright and lay a booklet about 2 mm thick under the front of the frame, the wheels reach lower than the frame.
+1. Turn the robot upright. Slip a booklet about 2 mm thick under the front of the frame.
 2. Lay a grey bush in the deep side of the right wheel.
 3. Lower the wheel from above between the right orange hub and the grey block, deep side out.
 
 **NB**
 
-1. Snu roboten rett vei, og legg et hefte på omtrent 2 mm under rammen foran, for hjulene går lavere enn rammen.
-2. Legg en grå bøssing i den dype siden av det høyre hjulet.
+1. Snu roboten riktig vei. Legg et hefte på omtrent 2 mm under rammen foran.
+2. Legg en grå hylse i den dype siden av det høyre hjulet.
 3. Senk hjulet ovenfra ned mellom det høyre oransje navet og den grå blokken, med den dype siden ut.
 
 **RU**
 
-1. Переверните робота, поставьте его на стол и подложите спереди под раму тетрадь толщиной около 2 мм: колёса опускаются ниже рамы.
+1. Поставьте робота прямо. Под передний край рамы подложите тетрадь толщиной около 2 мм.
 2. Вложите серую втулку в глубокую сторону правого колеса.
 3. Опустите колесо сверху между правой оранжевой ступицей и серым соединителем, глубокой стороной наружу.
 
 **DE**
 
-1. Stelle den Roboter wieder auf und lege vorn ein etwa 2 mm dickes Heft unter den Rahmen, denn die Räder reichen tiefer als der Rahmen.
+1. Stelle den Roboter aufrecht. Schiebe vorn ein etwa 2 mm dickes Heft unter den Rahmen.
 2. Lege eine graue Buchse in die tiefe Seite des rechten Rades.
 3. Senke das Rad von oben zwischen die rechte orange Nabe und den grauen Block, die tiefe Seite nach außen.
 
@@ -1566,7 +1566,7 @@
 
 ![60](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-60.png)
 
-### 61 / 70
+### 61 / 74
 
 **EN**
 
@@ -1577,7 +1577,7 @@
 **NB**
 
 1. Ta en svart aksling som er 6 hull lang.
-2. Skyv den inn utenfra: gjennom det bakre sidehullet i blokken, bøssingen og hjulet og inn i navet.
+2. Skyv den inn utenfra: gjennom det bakre sidehullet i blokken, hylsen og hjulet og inn i navet.
 3. Stopp når den er jevn med blokken.
 
 **RU**
@@ -1596,29 +1596,29 @@
 
 ![61](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-61.png)
 
-### 62 / 70
+### 62 / 74
 
 **EN**
 
-1. Lay a grey bush in the left wheel and lower it into place in the same way.
+1. Put a bush in the deep side of the left wheel. Lower the wheel into place, deep side out.
 
 **NB**
 
-1. Legg en grå bøssing i det venstre hjulet og senk det på plass på samme måte.
+1. Legg en hylse i den dype siden på venstre hjul. Senk hjulet på plass med den dype siden ut.
 
 **RU**
 
-1. Вложите серую втулку в левое колесо и так же опустите его на место.
+1. Вложите втулку в глубокую сторону левого колеса. Опустите колесо на место глубокой стороной наружу.
 
 **DE**
 
-1. Lege eine graue Buchse in das linke Rad und senke es genauso ein.
+1. Lege eine Buchse in die tiefe Seite des linken Rads. Setze das Rad mit der tiefen Seite nach außen von oben ein.
 
 6590-71 × 1
 
 ![62](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-62.png)
 
-### 63 / 70
+### 63 / 74
 
 **EN**
 
@@ -1640,61 +1640,61 @@
 
 ![63](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-63.png)
 
-### 64 / 70
+### 64 / 74
 
 **EN**
 
 1. With the power off, turn both wheels by hand.
-2. The tyres have only about 1 mm of room. If one rubs, press the 9-hole beam beside it firmly against the motor.
-3. If the right orange hub rubs on the colour sensor, press the sensor firmly onto its pins.
+2. If a tyre rubs, press the nearby 9-hole beam against the motor.
+3. If the hub rubs, push the colour sensor firmly onto its pins.
 
 **NB**
 
 1. Drei begge hjulene for hånd med strømmen av.
-2. Dekkene har bare omtrent 1 mm klaring. Hvis et dekk gnisser, trykker du 9-hulls bjelken ved siden av godt inn mot motoren.
-3. Hvis det høyre oransje navet gnisser mot fargesensoren, trykker du sensoren godt inn på pinnene.
+2. Gnisser dekket? Trykk bjelken med 9 hull inntil motoren.
+3. Gnisser navet? Trykk fargesensoren godt inn på pinnene.
 
 **RU**
 
 1. При выключенном питании поверните оба колеса рукой.
-2. Зазор у шин всего около 1 мм. Если шина задевает, плотно прижмите к мотору соседнюю балку на 9 отверстий.
-3. Если правая оранжевая ступица трётся о датчик цвета, плотно насадите датчик на штифты.
+2. Если шина задевает балку на 9 отверстий, прижмите балку к мотору.
+3. Если ступица задевает датчик цвета, плотнее наденьте его на штифты.
 
 **DE**
 
 1. Drehe beide Räder bei ausgeschaltetem Strom von Hand.
-2. Die Reifen haben nur etwa 1 mm Platz. Wenn einer schleift, drücke den Balken mit 9 Löchern daneben fest an den Motor.
-3. Wenn die rechte orange Nabe am Farbsensor reibt, drücke den Sensor fest auf seine Stifte.
+2. Schleift der Reifen? Drücke den 9-Loch-Balken an den Motor.
+3. Schleift die Nabe? Drücke den Farbsensor fest auf die Stifte.
 
 
 
 ![64](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-64.png)
 
-### 65 / 70
+### 65 / 74
 
 **EN**
 
-1. Press both orange buttons, each must spring back.
-2. The buttons only feel things that are at least 4 cm high and straight in front or behind.
-3. The frame sits only about 2 mm above the floor, so drive on a smooth, flat surface.
+1. Press both red buttons. Each must spring back.
+2. Each button reaches about 4 mm past the frame.
+3. Drive on a smooth, flat floor. There is less than 2 mm under the frame.
 
 **NB**
 
-1. Trykk på begge de oransje knappene, begge må fjære tilbake.
-2. Knappene merker bare ting som er minst 4 cm høye og står rett foran eller rett bak.
-3. Rammen er bare omtrent 2 mm over gulvet, så kjør på et glatt og flatt underlag.
+1. Trykk på begge de røde knappene. Begge må sprette ut igjen.
+2. Hver knapp går omtrent 4 mm utenfor rammen.
+3. Kjør på et glatt, flatt gulv. Det er under 2 mm under rammen.
 
 **RU**
 
-1. Нажмите обе оранжевые кнопки, каждая должна вернуться назад.
-2. Кнопки чувствуют только предметы высотой от 4 см прямо спереди или сзади.
-3. Рама находится всего примерно в 2 мм над полом, поэтому ездите по гладкой ровной поверхности.
+1. Нажмите обе красные кнопки. Они должны вернуться в исходное положение.
+2. Каждая кнопка выступает за раму примерно на 4 мм.
+3. Ездите по ровному гладкому полу. Под рамой меньше 2 мм.
 
 **DE**
 
-1. Drücke beide orangen Tasten, jede muss zurückfedern.
-2. Die Tasten spüren nur Dinge, die mindestens 4 cm hoch sind und genau davor oder dahinter stehen.
-3. Der Rahmen liegt nur etwa 2 mm über dem Boden, fahre deshalb auf glattem, ebenem Untergrund.
+1. Drücke beide roten Knöpfe. Beide müssen zurückfedern.
+2. Jeder Knopf ragt etwa 4 mm über den Rahmen hinaus.
+3. Fahre auf glattem, ebenem Boden. Unter dem Rahmen sind weniger als 2 mm Platz.
 
 
 
@@ -1702,37 +1702,59 @@
 
 ## Change the batteries · Bytt batterier · Замена батареек · Batterien wechseln
 
-### 66 / 70
+### 66 / 74
 
 **EN**
 
-1. To change the batteries later, reach between the orange hubs from below.
-2. Push both black axles outwards with a 3-hole axle, then pull them out.
-3. Take off the wheels and put the two bushes aside.
+1. Switch off the EV3 brick. Take a grey 3-hole axle from the set.
+2. Reach between the orange hubs from below. Push the grey axle two holes deep into each hub, so that you can still hold its end.
+3. The black axle now sticks out of the wheel. Pull it out, then take the grey axle out again.
 
 **NB**
 
-1. Når du skal bytte batterier senere, stikker du fingrene inn mellom de oransje navene nedenfra.
-2. Skyv begge de svarte akslingene utover med en 3 hull lang aksling, og trekk dem ut.
-3. Ta av hjulene, og legg de to bøssingene til side.
+1. Slå av EV3-klossen. Ta en grå aksling på 3 hull fra settet.
+2. Stikk hånden inn mellom de oransje navene nedenfra. Skyv den grå akslingen to hull inn i hvert nav, så du fortsatt kan holde i enden.
+3. Nå stikker den svarte akslingen ut av hjulet. Trekk den ut, og ta så ut den grå igjen.
 
 **RU**
 
-1. Чтобы позже заменить батарейки, просуньте пальцы снизу между оранжевыми ступицами.
-2. Вытолкните обе чёрные оси наружу осью длиной 3 отверстия и вытащите их.
-3. Снимите колёса и отложите две втулки.
+1. Выключите блок EV3. Возьмите из набора серую ось длиной 3 отверстия.
+2. Просуньте руку снизу между оранжевыми ступицами. Вставляйте серую ось в каждую ступицу на два отверстия, чтобы её конец можно было держать.
+3. Чёрная ось теперь выступает из колеса. Вытащите её, затем выньте серую ось.
 
 **DE**
 
-1. Zum Batteriewechsel greifst du später von unten zwischen die orangen Naben.
-2. Schiebe beide schwarzen Achsen mit einer 3 Löcher langen Achse nach außen und ziehe sie heraus.
-3. Nimm die Räder ab und lege die zwei Buchsen beiseite.
+1. Schalte den EV3-Stein aus. Nimm eine graue 3er-Achse aus dem Set.
+2. Greife von unten zwischen die orangefarbenen Naben. Schiebe die graue Achse zwei Löcher tief in jede Nabe, sodass du ihr Ende noch halten kannst.
+3. Die schwarze Achse ragt nun aus dem Rad. Ziehe sie heraus und nimm dann die graue wieder heraus.
 
 
 
 ![66](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-66.png)
 
-### 67 / 70
+### 67 / 74
+
+**EN**
+
+1. Lift out both wheels and put the two bushes aside.
+
+**NB**
+
+1. Løft ut begge hjulene og legg de to hylsene til side.
+
+**RU**
+
+1. Выньте оба колеса и отложите две втулки.
+
+**DE**
+
+1. Hebe beide Räder heraus und lege die zwei Buchsen beiseite.
+
+
+
+![67](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-67.png)
+
+### 68 / 74
 
 **EN**
 
@@ -1752,9 +1774,9 @@
 
 
 
-![67](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-67.png)
+![68](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-68.png)
 
-### 68 / 70
+### 69 / 74
 
 **EN**
 
@@ -1774,9 +1796,9 @@
 
 
 
-![68](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-68.png)
+![69](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-69.png)
 
-### 69 / 70
+### 70 / 74
 
 **EN**
 
@@ -1796,34 +1818,104 @@
 
 
 
-![69](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-69.png)
+![70](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-70.png)
 
-### 70 / 70
+### 71 / 74
 
 **EN**
 
-1. Unplug the five cables at the brick.
-2. Hold both front sensors down and lift the brick straight up.
-3. Change the batteries, then put everything back in the opposite order. Steps 46 and 47 show the ports.
+1. Press the latches to unplug the cables at the EV3 brick.
+2. Unplug 1, 2 and 3 in that order, then C and B.
 
 **NB**
 
-1. Trekk de fem kablene ut av klossen.
-2. Hold begge sensorene foran nede, og løft klossen rett opp.
-3. Bytt batteriene, og sett alt tilbake i motsatt rekkefølge. Trinn 46 og 47 viser portene.
+1. Trykk på låsetappene for å trekke kablene ut av EV3-klossen.
+2. Trekk ut 1, 2 og 3 i den rekkefølgen, så C og B.
 
 **RU**
 
-1. Отключите от блока все пять кабелей.
-2. Придержите оба передних датчика и поднимите блок прямо вверх.
-3. Замените батарейки и соберите всё в обратном порядке. Порты показаны на шагах 46 и 47.
+1. Чтобы вынуть кабели из блока EV3, нажимайте на защёлки.
+2. Отключите по порядку 1, 2 и 3, затем C и B.
 
 **DE**
 
-1. Ziehe die fünf Kabel aus dem Stein.
-2. Halte beide vorderen Sensoren unten fest und hebe den Stein gerade nach oben.
-3. Wechsle die Batterien und baue alles in umgekehrter Reihenfolge wieder an. Schritt 46 und 47 zeigen die Anschlüsse.
+1. Drücke die Rastnasen, um die Kabel vom EV3-Stein abzuziehen.
+2. Ziehe zuerst 1, 2 und 3 in dieser Reihenfolge ab, dann C und B.
 
 
 
-![70](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-70.png)
+![71](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-71.png)
+
+### 72 / 74
+
+**EN**
+
+1. Hold both front sensors down. Lift the EV3 brick straight up.
+
+**NB**
+
+1. Hold begge sensorene foran nede. Løft EV3-klossen rett opp.
+
+**RU**
+
+1. Придержите оба передних датчика. Поднимите блок EV3 прямо вверх.
+
+**DE**
+
+1. Halte die beiden vorderen Sensoren unten. Hebe den EV3-Stein gerade hoch.
+
+
+
+![72](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-72.png)
+
+### 73 / 74
+
+**EN**
+
+1. Turn the EV3 brick over and press both catches.
+2. Remove the rechargeable battery or the AA lid shown here.
+3. Fit a charged battery or six fresh AA batteries. Match + and − and close the lid.
+
+**NB**
+
+1. Snu EV3-klossen og trykk inn begge låsetappene.
+2. Ta av det oppladbare batteriet eller AA-lokket som er vist her.
+3. Sett inn et ladet batteri eller seks nye AA-batterier. Følg + og − og lukk lokket.
+
+**RU**
+
+1. Переверните блок EV3 и нажмите обе защёлки.
+2. Снимите аккумулятор или показанную здесь крышку отсека AA.
+3. Установите заряженный аккумулятор или шесть новых батареек AA по знакам + и −. Закройте крышку.
+
+**DE**
+
+1. Drehe den EV3-Stein um und drücke beide Laschen.
+2. Nimm den Akku oder den abgebildeten AA-Deckel ab.
+3. Setze den geladenen Akku oder sechs neue AA-Batterien ein. Beachte + und − und schließe den Deckel.
+
+
+
+![73](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-73.png)
+
+### 74 / 74
+
+**EN**
+
+1. Put everything back in reverse order. Steps 46 and 47 show the ports.
+
+**NB**
+
+1. Sett alt på plass i motsatt rekkefølge. Trinn 46 og 47 viser portene.
+
+**RU**
+
+1. Соберите всё в обратном порядке. Порты показаны на шагах 46 и 47.
+
+**DE**
+
+1. Baue alles in umgekehrter Reihenfolge wieder an. Die Schritte 46 und 47 zeigen die Anschlüsse.
+
+
+
+![74](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-74.png)
