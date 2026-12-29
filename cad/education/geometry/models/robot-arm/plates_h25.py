@@ -111,6 +111,13 @@ def protect_header(image, inset, busy, size=None):
 draw.inset = protect_header
 
 
+def faded(plate, cables):
+    """Draw the leads that nobody touches in a step pale, like the parts in place."""
+    def view(file, number, old, new, eye, **options):
+        return plate(file, number, [*old, *((cable, 906, np.eye(4)) for cable in cables)], new, eye, **options)
+    return view
+
+
 def tray(step, pieces):
     """A complete large motor comes from the kit with its rotating hub."""
     result = []
@@ -533,7 +540,8 @@ def render(file, n, frame, plan, pieces):
     if name in plan["sections"]:
         options["W"] = 1440
     if "routes" in step:
-        options["cables"] = [(leads.route(plan["routes"][k], pieces, name == "base-leads"), 906) for k in step["routes"]]
+        options["cables"] = [(leads.route(plan["routes"][k], pieces, name == "base-leads"), 906) for k in step["routes"]
+                             if k not in step.get("fixedRoutes", [])]
     if "previous" in step.get("detail", {}):
         options["cables"].extend((leads.route(plan["routes"][k], pieces), 72)
                                  for k in step["detail"]["previous"])
@@ -571,7 +579,7 @@ def render(file, n, frame, plan, pieces):
     elif groups:
         # For an axle that exits an enclosed stack, look along the axle
         # from the far end. An oblique return view points into the case.
-        selector, marks = draw.plan, draw.marks
+        selector, marks, plate = draw.plan, draw.marks, draw.step
         hand = latches(plan["tilt"][name]) if name == "stage-02" else step.get("arrows", [])
         covered = step.get("detail", {}).get("covered", [])
         if covered:
@@ -587,11 +595,14 @@ def render(file, n, frame, plan, pieces):
                     raise ValueError(f"Hidden axle in {name}")
                 return first, far, hidden & unseen
             draw.plan = end_view
+        if "fixedRoutes" in step:
+            draw.step = faded(plate, [draw.tube(f"{name}-{k}", leads.route(plan["routes"][k], pieces))
+                                      for k in step["fixedRoutes"]])
         try:
             im = draw.auto(file, n, old, groups, eye, hand=hand,
                            whole=step.get("whole", False), **options)
         finally:
-            draw.plan, draw.marks = selector, marks
+            draw.plan, draw.marks, draw.step = selector, marks, plate
         print(n, name, draw.REPORT[n], flush=True)
     else:
         im = draw.step(file, n, old, [], eye, **options)

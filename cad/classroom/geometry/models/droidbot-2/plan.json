@@ -2175,6 +2175,10 @@
         "leftDrive",
         "rightDrive"
       ],
+      "fixedRoutes": [
+        "tool",
+        "gyro"
+      ],
       "tags": [
         [
           "B",

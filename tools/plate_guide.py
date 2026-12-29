@@ -66,9 +66,9 @@ def packing_list(key, name, columns):
     if key == TRACK:
         lines.extend(['Choose one complete build. All five builds include the chassis and two continuous rubber tracks. '
                       'Add the last column only for Mission 5 with the spinner. '
-                      'The Mission 5 column includes the handheld beacon. It stays off the robot.', ''])
+                      'The Mission 5 column includes the infrared remote. It stays off the robot.', ''])
 
-    lines += ['For remote control use one infrared beacon (72156) from the set and two AAA batteries.', '',
+    lines += ['For remote control use one infrared remote (72156), also called the beacon, from the set and two AAA batteries.', '',
               '| Design | Part | ' + ' | '.join(columns) + ' |', '|---|---|' + '---:|' * len(columns)]
     with ZipFile(used_parts()) as library:
         def part_name(part):

@@ -16,7 +16,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 Home-Set 31313
 
-Für die Fernsteuerung brauchst du den Infrarotsender (72156) aus dem Set und zwei AAA-Batterien.
+Für die Fernsteuerung brauchst du die Infrarot-Fernbedienung (72156), auch Infrarotsender genannt, aus dem Set und zwei AAA-Batterien.
 
 - [1 · Mittelbalken](#schritt-1)
 - [18 · Antriebsmotoren](#schritt-18)

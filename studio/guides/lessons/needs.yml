@@ -27,6 +27,8 @@ compact-bot:
 cor3:
   base:
     - ["Core Set 45544 with rechargeable battery. A strip of tape to label one lead. Switch off. Build one tool at a time.", "Grunnsett 45544 med oppladbart batteri. En teipbit til å merke én kabel. Slå av. Bygg ett verktøy om gangen.", "Базовый набор 45544 с аккумулятором. Кусочек скотча для метки на проводе. Выключите питание. Собирайте по одной насадке.", "Basis-Set 45544 mit Akku. Ein Klebestreifen zum Markieren eines Kabels. Strom aus. Baue jeweils ein Werkzeug."]
+  cables:
+    - ["Leave earlier leads plugged in, even where a drawing leaves them out.", "La kablene du har koblet til før, stå i, også når tegningen ikke viser dem.", "Не отключайте уже подключённые провода, даже если их нет на рисунке.", "Lass schon angeschlossene Kabel stecken, auch wenn eine Zeichnung sie weglässt."]
   details:
     - ["To keep all three tools assembled, add both items below.", "For å ha alle tre verktøyene ferdigbygd trenger du begge tilleggene nedenfor.", "Чтобы оставить все три насадки в сборе, добавьте обе позиции ниже.", "Damit alle drei Werkzeuge zusammengebaut bleiben, brauchst du zusätzlich beide folgenden Posten."]
     - ["6 half bushes (32123)", "6 halvbøssinger (32123)", "6 полувтулок (32123)", "6 halbe Buchsen (32123)"]
@@ -137,7 +139,7 @@ flipper-sumo:
   base:
     - ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
   code:
-    - ["Remote control uses the infrared beacon (72156) from the set and two AAA batteries.", "Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-batterier.", "Для дистанционного управления нужны инфракрасный пульт (72156) из набора и две батарейки AAA.", "Für die Fernsteuerung brauchst du den Infrarotsender (72156) aus dem Set und zwei AAA-Batterien."]
+    - ["Remote control uses the infrared remote (72156), also called the beacon, from the set and two AAA batteries.", "Fjernstyring krever den infrarøde fjernkontrollen (72156), også kalt IR-senderen, fra settet og to AAA-batterier.", "Для дистанционного управления нужны две батарейки AAA и ИК-пульт (72156) из набора, его ещё называют маяком.", "Für die Fernsteuerung brauchst du die Infrarot-Fernbedienung (72156), auch Infrarotsender genannt, aus dem Set und zwei AAA-Batterien."]
 four-wheel-sumo:
   devices:
     - ["2 NXT motors. Large EV3 motors do not fit.", "2 NXT-motorer. Store EV3-motorer passer ikke.", "2 мотора NXT. Большие моторы EV3 не подходят.", "2 NXT-Motoren. Große EV3-Motoren passen nicht."]
@@ -145,6 +147,8 @@ four-wheel-sumo:
     - ["Most frame parts are in Core 45544 + Expansion 45560 or 2 Core Sets. See steps 3 and 23 for substitutes.", "De fleste rammedelene finnes i grunnsett 45544 + utvidelsessett 45560 eller 2 grunnsett. Se alternativer i trinn 3 og 23.", "Большинство деталей рамы есть в наборах 45544 и 45560 или в двух базовых. Замены показаны на шагах 3 и 23.", "Die meisten Rahmenteile findest du im Basis-Set 45544 mit Ergänzungsset 45560 oder in 2 Basis-Sets. Ersatz zeigen die Schritte 3 und 23."]
   wheels:
     - ["4 rims (56145) with 56 mm tyres (55976). Smaller tyres would let the light sensor touch the floor.", "4 felger (56145) med 56 mm dekk (55976). Med mindre dekk ville lyssensoren ta i gulvet.", "4 диска (56145) с шинами диаметром 56 мм (55976). С шинами меньшего диаметра датчик света заденет пол.", "4 Felgen (56145) mit 56-mm-Reifen (55976). Bei kleineren Reifen würde der Lichtsensor den Boden berühren."]
+  cables:
+    - ["Leave earlier cables plugged in, even where a drawing leaves them out.", "La kablene du har koblet til før, stå i, også når tegningen ikke viser dem.", "Не отключайте уже подключённые кабели, даже если их нет на рисунке.", "Lass schon angeschlossene Kabel stecken, auch wenn eine Zeichnung sie weglässt."]
   code:
     - ["Use the EV3 brick, colour sensor and ultrasonic sensor. They should fit in the NXT positions by calculation.", "Bruk EV3-kloss, fargesensor og ultralydsensor fra EV3. Etter beregningene passer de der NXT-delene sitter.", "Используйте блок, датчик цвета и ультразвуковой датчик EV3. По расчётам они встанут на места деталей NXT.", "Verwende EV3-Stein, EV3-Farbsensor und EV3-Ultraschallsensor. Rechnerisch passen sie an die Stellen der NXT-Teile."]
 gyro-boy:
@@ -169,6 +173,8 @@ im-possible-too:
     - ["2 turntables (48168 + 48452)", "2 dreieskiver (48168 + 48452)", "2 поворотных круга (48168 + 48452)", "2 Drehteller (48168 + 48452)"]
     - ["2 joints (32494 + 92906)", "2 ledd (32494 + 92906)", "2 шарнира (32494 + 92906)", "2 Gelenke (32494 + 92906)"]
     - ["2 pins with a round side hole (15100) or 2 grey bushes (3713)", "2 pinner med tverrhull (15100) eller 2 grå bøssinger (3713)", "2 штифта с поперечным отверстием (15100) или 2 серые втулки (3713)", "2 Stifte mit Querloch (15100) oder 2 graue Buchsen (3713)"]
+  cables:
+    - ["Leave earlier cables plugged in, even where a drawing leaves them out.", "La kablene du har koblet til før, stå i, også når tegningen ikke viser dem.", "Не отключайте уже подключённые кабели, даже если их нет на рисунке.", "Lass schon angeschlossene Kabel stecken, auch wenn eine Zeichnung sie weglässt."]
   details:
     - ["The last page of the original PDF shows all parts.", "Siste side i den originale PDF-en viser alle delene.", "Все детали показаны на последней странице исходного PDF.", "Die letzte Seite der Original-PDF zeigt alle Teile."]
 nxt-camp-bot:
@@ -176,6 +182,8 @@ nxt-camp-bot:
     - ["2 NXT motors or 2 large EV3 motors", "2 NXT-motorer eller 2 store EV3-motorer", "2 мотора NXT или 2 больших мотора EV3", "2 NXT-Motoren oder 2 große EV3-Motoren"]
   alternatives:
     - ["With the substitutions in steps 10 and 25, Core Set 45544 should suffice. This is a calculation only.", "Med byttene i trinn 10 og 25 skal grunnsett 45544 holde. Dette er bare beregnet.", "По расчётам, с заменами на шагах 10 и 25 хватит базового набора 45544. Сборку не проверяли.", "Mit dem Ersatz in den Schritten 10 und 25 sollte das Basis-Set 45544 reichen. Das ist nur rechnerisch geprüft."]
+  cables:
+    - ["Leave earlier cables plugged in, even where a drawing leaves them out.", "La kablene du har koblet til før, stå i, også når tegningen ikke viser dem.", "Не отключайте уже подключённые кабели, даже если их нет на рисунке.", "Lass schon angeschlossene Kabel stecken, auch wenn eine Zeichnung sie weglässt."]
   code:
     - ["Use the EV3 brick in place of the NXT brick.", "Bruk EV3-klossen i stedet for NXT-klossen.", "Используйте блок EV3 вместо блока NXT.", "Verwende den EV3-Stein anstelle des NXT-Steins."]
 nxt-driving-base:
@@ -183,6 +191,8 @@ nxt-driving-base:
     - ["LEGO NXT Education 9797", "LEGO NXT Education 9797", "LEGO NXT Education 9797", "LEGO NXT Education 9797"]
   fit:
     - ["Large EV3 motors do not fit the frame.", "Store EV3-motorer passer ikke i rammen.", "Большие моторы EV3 не помещаются в раму.", "Große EV3-Motoren passen nicht in den Rahmen."]
+  cables:
+    - ["Leave earlier cables plugged in, even where a drawing leaves them out.", "La kablene du har koblet til før, stå i, også når tegningen ikke viser dem.", "Не отключайте уже подключённые кабели, даже если их нет на рисунке.", "Lass schon angeschlossene Kabel stecken, auch wenn eine Zeichnung sie weglässt."]
   code:
     - ["Fit the EV3 brick in place of the NXT brick in steps 35–36.", "Monter EV3-klossen i stedet for NXT-klossen i trinn 35–36.", "На шагах 35–36 установите блок EV3 вместо блока NXT.", "Setze in den Schritten 35–36 den EV3-Stein anstelle des NXT-Steins ein."]
   details:
@@ -204,6 +214,8 @@ nxtbot:
     - ["1 small grey wheel (42610)", "1 lite grått hjul (42610)", "1 маленькое серое колесо (42610)", "1 kleines graues Rad (42610)"]
   fit:
     - ["Large EV3 motors and wider wheels do not fit.", "Store EV3-motorer og bredere hjul passer ikke.", "Большие моторы EV3 и более широкие колёса не подходят.", "Große EV3-Motoren und breitere Räder passen nicht."]
+  cables:
+    - ["Leave earlier cables plugged in, even where a drawing leaves them out.", "La kablene du har koblet til før, stå i, også når tegningen ikke viser dem.", "Не отключайте уже подключённые кабели, даже если их нет на рисунке.", "Lass schon angeschlossene Kabel stecken, auch wenn eine Zeichnung sie weglässt."]
   code:
     - ["Use the EV3 brick. Count the stripes also uses an EV3 colour sensor. Their fit is calculated only.", "Bruk EV3-klossen. Tell stripene bruker også en EV3-fargesensor. Vi har bare beregnet at begge passer.", "Используйте блок EV3. Для задания «Посчитайте полоски» нужен и датчик цвета EV3. Совместимость проверена только расчётом.", "Verwende den EV3-Stein. Für „Streifen zählen“ brauchst du auch einen EV3-Farbsensor. Die Passform ist nur rechnerisch geprüft."]
   details:
@@ -286,7 +298,7 @@ track3r:
   cables:
     - ["Coloured lines show black cables. Leave earlier cables plugged in, even where a drawing shows them in full colour or leaves them out.", "Fargede linjer viser svarte kabler. La kablene du har koblet til før, stå i, også når tegningen viser dem i full farge eller ikke viser dem.", "Цветные линии показывают чёрные кабели. Не отключайте уже подключённые кабели, даже если на рисунке они яркие или их нет.", "Farbige Linien zeigen schwarze Kabel. Lass schon angeschlossene Kabel stecken, auch wenn eine Zeichnung sie kräftig zeigt oder weglässt."]
   code:
-    - ["Remote control uses the infrared remote (72156), also called the beacon, from the set and two AAA batteries.", "Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-batterier.", "Для дистанционного управления нужны инфракрасный пульт (72156) из набора и две батарейки AAA.", "Für die Fernsteuerung brauchst du die Fernbedienung (72156, auch Infrarotsender genannt) aus dem Set und zwei AAA-Batterien."]
+    - ["Remote control uses the infrared remote (72156), also called the beacon, from the set and two AAA batteries.", "Fjernstyring krever den infrarøde fjernkontrollen (72156), også kalt IR-senderen, fra settet og to AAA-batterier.", "Для дистанционного управления нужны две батарейки AAA и ИК-пульт (72156) из набора, его ещё называют маяком.", "Für die Fernsteuerung brauchst du die Infrarot-Fernbedienung (72156), auch Infrarotsender genannt, aus dem Set und zwei AAA-Batterien."]
 track3r-spinner:
   base:
     - ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
@@ -295,7 +307,7 @@ track3r-spinner:
   cables:
     - ["Coloured lines show black cables. Leave earlier cables plugged in, even where a drawing shows them in full colour or leaves them out.", "Fargede linjer viser svarte kabler. La kablene du har koblet til før, stå i, også når tegningen viser dem i full farge eller ikke viser dem.", "Цветные линии показывают чёрные кабели. Не отключайте уже подключённые кабели, даже если на рисунке они яркие или их нет.", "Farbige Linien zeigen schwarze Kabel. Lass schon angeschlossene Kabel stecken, auch wenn eine Zeichnung sie kräftig zeigt oder weglässt."]
   code:
-    - ["Remote control uses the infrared remote (72156), also called the beacon, from the set and two AAA batteries.", "Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-batterier.", "Для дистанционного управления нужны инфракрасный пульт (72156) из набора и две батарейки AAA.", "Für die Fernsteuerung brauchst du die Fernbedienung (72156, auch Infrarotsender genannt) aus dem Set und zwei AAA-Batterien."]
+    - ["Remote control uses the infrared remote (72156), also called the beacon, from the set and two AAA batteries.", "Fjernstyring krever den infrarøde fjernkontrollen (72156), også kalt IR-senderen, fra settet og to AAA-batterier.", "Для дистанционного управления нужны две батарейки AAA и ИК-пульт (72156) из набора, его ещё называют маяком.", "Für die Fernsteuerung brauchst du die Infrarot-Fernbedienung (72156), auch Infrarotsender genannt, aus dem Set und zwei AAA-Batterien."]
 simple-sugo-standard:
   base:
     - ["Core Set 45544 covers the base and flag.", "Grunnsett 45544 holder til basen og flagget.", "Базового набора 45544 хватит для основы и флага.", "Basis-Set 45544 reicht für Grundmodell und Flagge."]

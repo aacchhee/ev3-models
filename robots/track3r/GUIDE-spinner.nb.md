@@ -24,7 +24,7 @@ Roboten for oppdrag 1 er ferdig i trinn 126. Til oppdrag 5 fortsetter du til tri
 
 Fargede linjer viser svarte kabler. La kablene du har koblet til før, stå i, også når tegningen viser dem i full farge eller ikke viser dem.
 
-Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-batterier.
+Fjernstyring krever den infrarøde fjernkontrollen (72156), også kalt IR-senderen, fra settet og to AAA-batterier.
 
 - [1 · Understell](#trinn-1)
 - [17 · Venstre belte](#trinn-17)

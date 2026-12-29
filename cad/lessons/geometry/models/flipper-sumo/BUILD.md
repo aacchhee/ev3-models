@@ -12,19 +12,19 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **Base set** · Home Set 31313
 
-**For the programs** · Remote control uses the infrared beacon (72156) from the set and two AAA batteries.
+**For the programs** · Remote control uses the infrared remote (72156), also called the beacon, from the set and two AAA batteries.
 
 **Startsett** · Home-sett 31313
 
-**Til programmene** · Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-batterier.
+**Til programmene** · Fjernstyring krever den infrarøde fjernkontrollen (72156), også kalt IR-senderen, fra settet og to AAA-batterier.
 
 **Основной набор** · Домашний набор 31313
 
-**Для программ** · Для дистанционного управления нужны инфракрасный пульт (72156) из набора и две батарейки AAA.
+**Для программ** · Для дистанционного управления нужны две батарейки AAA и ИК-пульт (72156) из набора, его ещё называют маяком.
 
 **Ausgangsset** · Home-Set 31313
 
-**Für die Programme** · Für die Fernsteuerung brauchst du den Infrarotsender (72156) aus dem Set und zwei AAA-Batterien.
+**Für die Programme** · Für die Fernsteuerung brauchst du die Infrarot-Fernbedienung (72156), auch Infrarotsender genannt, aus dem Set und zwei AAA-Batterien.
 
 ## Centre beam · Midtbjelke · Центральная балка · Mittelbalken
 

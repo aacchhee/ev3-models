@@ -7272,6 +7272,10 @@
     "C",
     "1"
    ],
+   "fixedRoutes": [
+    "C",
+    "1"
+   ],
    "detail": {
     "kind": "orientation",
     "parts": [
