@@ -99,6 +99,7 @@ def generate(robot, tmp, library, check, draft=None, only=()):
     # ARROWS = {"05a": [(from, ..., to), ...]} adds arrows that pull.py can't find by itself.
     pulls, extra = source.get("PULL", {}), source.get("ARROWS", {})
     # ZOOM = {"05a": 80} frames the coloured parts and arrows of that picture with 80 LDU around them.
+    # [80, 80, 80, 10] gives the left, right, top and bottom apart, where one side would stay empty paper.
     zoom = source.get("ZOOM", {})
     # CLOSE = {"05a": 80} does the same around the arrows and marks alone, for a unit too large to fit.
     close = source.get("CLOSE", {})
@@ -476,6 +477,8 @@ def generate(robot, tmp, library, check, draft=None, only=()):
                                **{"optional": k for k,(first,_) in enumerate(extras,1)
                                   if first <= n < [*extras,(len(steps)+1,)][k][0]})
                           for n,(step,(_,rows)) in enumerate(zip(steps,groups),1)])
+        if "credit" in site:  # Names the changes to the design in four languages. Without it the site shows its usual line.
+            reader["credit"] = site["credit"]
         if extras:
             reader["extra"] = [title for _,title in extras]
         (tmp / "reader.json").write_bytes((json.dumps(reader,ensure_ascii=False,indent=1)+"\n").encode())
