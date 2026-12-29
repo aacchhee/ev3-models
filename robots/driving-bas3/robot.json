@@ -4,5 +4,6 @@
     "driving-bas3"
   ],
   "guide": "illustrated",
-  "model": "cad/classroom/geometry/models/driving-bas3/model.ldr"
+  "model": "cad/classroom/geometry/models/driving-bas3/model.ldr",
+  "plan": "cad/classroom/geometry/models/driving-bas3/plan.json"
 }
