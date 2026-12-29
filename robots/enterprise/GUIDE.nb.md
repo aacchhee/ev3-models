@@ -719,6 +719,8 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 ![Trinn 67](../../studio/guides/lessons/cad/enterprise-67-d1.png)
 
+![Trinn 67](../../studio/guides/lessons/cad/enterprise-67-d2.png)
+
 ![Trinn 67](../../studio/guides/lessons/cad/enterprise-67.png)
 
 ### Trinn 68
@@ -962,6 +964,8 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 ![Trinn 89](../../studio/guides/lessons/cad/enterprise-89-d1.png)
 
+![Trinn 89](../../studio/guides/lessons/cad/enterprise-89-d2.png)
+
 ![Trinn 89](../../studio/guides/lessons/cad/enterprise-89.png)
 
 ### Trinn 90
@@ -1013,6 +1017,8 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 ![Trinn 94](../../studio/guides/lessons/cad/enterprise-94-d1.png)
 
+![Trinn 94](../../studio/guides/lessons/cad/enterprise-94-d2.png)
+
 ![Trinn 94](../../studio/guides/lessons/cad/enterprise-94.png)
 
 ## Fargesensorer
@@ -1045,6 +1051,8 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 3. Én fargesensor → 101. To → 98.
 
 ![Trinn 97](../../studio/guides/lessons/cad/enterprise-97-d1.png)
+
+![Trinn 97](../../studio/guides/lessons/cad/enterprise-97-d2.png)
 
 ![Trinn 97](../../studio/guides/lessons/cad/enterprise-97.png)
 

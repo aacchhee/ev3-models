@@ -31,9 +31,9 @@ selection, the generator updates the numbered plates, all three covers,
 the captions in `studio/guides/lessons/_enterprise.qmd` and the Enterprise entries
 in `studio/guides/cad/plates.json` and `step-parts.json`. Use `--reader-only` to
 update captions and indexes without rendering. A scratch build places the indexes
-in the `cad` folder next to the chosen lessons directory. The plug close-ups of a
-step share one strip. `separate` in the plan names the steps where each close-up is
-a picture of its own, with their number.
+in the `cad` folder next to the chosen lessons directory. Each plug close-up is a
+picture of its own. `separate` in the plan gives their number in the steps with more
+than one.
 
 ```sh
 python "$d/generate.py"

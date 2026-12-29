@@ -719,6 +719,8 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 ![Schritt 67](../../studio/guides/lessons/cad/enterprise-67-d1.png)
 
+![Schritt 67](../../studio/guides/lessons/cad/enterprise-67-d2.png)
+
 ![Schritt 67](../../studio/guides/lessons/cad/enterprise-67.png)
 
 ### Schritt 68
@@ -962,6 +964,8 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 ![Schritt 89](../../studio/guides/lessons/cad/enterprise-89-d1.png)
 
+![Schritt 89](../../studio/guides/lessons/cad/enterprise-89-d2.png)
+
 ![Schritt 89](../../studio/guides/lessons/cad/enterprise-89.png)
 
 ### Schritt 90
@@ -1013,6 +1017,8 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 ![Schritt 94](../../studio/guides/lessons/cad/enterprise-94-d1.png)
 
+![Schritt 94](../../studio/guides/lessons/cad/enterprise-94-d2.png)
+
 ![Schritt 94](../../studio/guides/lessons/cad/enterprise-94.png)
 
 ## Farbsensoren
@@ -1045,6 +1051,8 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 3. Ein Farbsensor → 101. Zwei → 98.
 
 ![Schritt 97](../../studio/guides/lessons/cad/enterprise-97-d1.png)
+
+![Schritt 97](../../studio/guides/lessons/cad/enterprise-97-d2.png)
 
 ![Schritt 97](../../studio/guides/lessons/cad/enterprise-97.png)
 

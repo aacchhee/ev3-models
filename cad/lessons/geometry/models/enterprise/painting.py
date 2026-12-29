@@ -293,14 +293,9 @@ def connections(frame):
             ink.rounded_rectangle((590, 10, 660, 80), 12, fill='#' + draw.PAL[route['colour']])
             ink.text((625, 45), port, font=draw.F(48), fill='white', anchor='mm')
         panels.append(framed(panel))
-    if count := plan['separate'].get(key):
-        if count != len(panels):
-            raise ValueError(f'{key} has {len(panels)} close-ups')
-        return panels
-    full = Image.new('RGB', (sum(p.width for p in panels), panels[0].height), 'white')
-    for i, panel in enumerate(panels):
-        full.paste(panel, (i*panel.width, 0))
-    return [full]
+    if plan['separate'].get(key, 1) != len(panels):
+        raise ValueError(f'{key} has {len(panels)} close-ups')
+    return panels
 
 
 def render(n, folder):

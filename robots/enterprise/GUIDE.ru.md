@@ -719,6 +719,8 @@
 
 ![Шаг 67](../../studio/guides/lessons/cad/enterprise-67-d1.png)
 
+![Шаг 67](../../studio/guides/lessons/cad/enterprise-67-d2.png)
+
 ![Шаг 67](../../studio/guides/lessons/cad/enterprise-67.png)
 
 ### Шаг 68
@@ -962,6 +964,8 @@
 
 ![Шаг 89](../../studio/guides/lessons/cad/enterprise-89-d1.png)
 
+![Шаг 89](../../studio/guides/lessons/cad/enterprise-89-d2.png)
+
 ![Шаг 89](../../studio/guides/lessons/cad/enterprise-89.png)
 
 ### Шаг 90
@@ -1013,6 +1017,8 @@
 
 ![Шаг 94](../../studio/guides/lessons/cad/enterprise-94-d1.png)
 
+![Шаг 94](../../studio/guides/lessons/cad/enterprise-94-d2.png)
+
 ![Шаг 94](../../studio/guides/lessons/cad/enterprise-94.png)
 
 ## Датчики цвета
@@ -1045,6 +1051,8 @@
 3. Один датчик цвета → 101. Два → 98.
 
 ![Шаг 97](../../studio/guides/lessons/cad/enterprise-97-d1.png)
+
+![Шаг 97](../../studio/guides/lessons/cad/enterprise-97-d2.png)
 
 ![Шаг 97](../../studio/guides/lessons/cad/enterprise-97.png)
 

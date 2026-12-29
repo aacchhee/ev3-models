@@ -26,9 +26,9 @@ compact-bot:
     - ["Core 45544 and Home 31313 both include the large motor.", "Både 45544 og 31313 har den store motoren.", "Большой мотор есть в наборах 45544 и 31313.", "Den großen Motor gibt es in 45544 und 31313."]
 cor3:
   base:
-    - ["Core Set 45544 with rechargeable battery. A strip of tape to label one lead. Switch off. Build one tool at a time.", "Grunnsett 45544 med oppladbart batteri. En teipbit til å merke én kabel. Slå av. Bygg ett verktøy om gangen.", "Базовый набор 45544 с аккумулятором. Кусочек скотча для метки на проводе. Выключите питание. Собирайте по одной насадке.", "Basis-Set 45544 mit Akku. Ein Klebestreifen zum Markieren eines Kabels. Strom aus. Baue jeweils ein Werkzeug."]
+    - ["Core Set 45544 with rechargeable battery. A strip of tape to label one lead. Switch off. Build one tool at a time.", "Grunnsett 45544 med oppladbart batteri. En teipbit til å merke én kabel. Slå av. Bygg ett verktøy om gangen.", "Базовый набор 45544 с аккумулятором. Кусочек скотча для метки на кабеле. Выключите питание. Собирайте по одной насадке.", "Basis-Set 45544 mit Akku. Ein Klebestreifen zum Markieren eines Kabels. Strom aus. Baue jeweils ein Werkzeug."]
   cables:
-    - ["Leave earlier leads plugged in, even where a drawing leaves them out.", "La kablene du har koblet til før, stå i, også når tegningen ikke viser dem.", "Не отключайте уже подключённые провода, даже если их нет на рисунке.", "Lass schon angeschlossene Kabel stecken, auch wenn eine Zeichnung sie weglässt."]
+    - ["Leave earlier leads plugged in, even where a drawing leaves them out.", "La kablene du har koblet til før, stå i, også når tegningen ikke viser dem.", "Не отключайте уже подключённые кабели, даже если их нет на рисунке.", "Lass schon angeschlossene Kabel stecken, auch wenn eine Zeichnung sie weglässt."]
   details:
     - ["To keep all three tools assembled, add both items below.", "For å ha alle tre verktøyene ferdigbygd trenger du begge tilleggene nedenfor.", "Чтобы оставить все три насадки в сборе, добавьте обе позиции ниже.", "Damit alle drei Werkzeuge zusammengebaut bleiben, brauchst du zusätzlich beide folgenden Posten."]
     - ["6 half bushes (32123)", "6 halvbøssinger (32123)", "6 полувтулок (32123)", "6 halbe Buchsen (32123)"]
