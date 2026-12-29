@@ -12,7 +12,7 @@ robot = leads.Robot("four-wheel-sumo")
 BOOK, PARTS = robot.book, robot.parts
 LIBRARY = leads.Library(ROOT / "ldraw/used-parts.zip")
 SHELL = LIBRARY.triangles(leads.PLUG + ".dat")
-MAIN = robot.upto(58)
+MAIN = robot.upto(59)
 
 
 def require(condition, *message):
@@ -95,8 +95,8 @@ if __name__ == "__main__":
     state("motors", MAIN, ["B", "C", "3-loose", "4-loose"])
     state("loose", MAIN, [k+"-loose" for k in "43BC"])
     for k in "43BC":
-        plug(55, BOOK["leads"][k]["from"], MAIN-{69,78,79,68,67,71,70}, [i+"-loose" for i in "43BC" if i!=k and k!="3"])
-        plug(59 if k in "BC" else 60, "69:"+k, MAIN, [i for i in "43BC" if i!=k])
+        plug(55 if k in "34" else 56, BOOK["leads"][k]["from"], MAIN-{69,78,79,68,67,71,70}, [i+"-loose" for i in "43BC" if i!=k and k!="3"])
+        plug(60 if k in "BC" else 61, "69:"+k, MAIN, [i for i in "43BC" if i!=k])
     for key in "34BC":
         _, rings, ends = robot.lead(key+"-loose")
         scene = ribbon.scene(body(rings,ends))

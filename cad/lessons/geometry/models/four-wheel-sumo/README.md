@@ -23,7 +23,7 @@ python tools/routine-check/battery.py "$d/four-wheel-sumo/model.ldr"
 The plan refers to type-1 rows of author.ldr, counted from 1. It includes
 the EV3 replacements, changes to wheel spacing, captions, cutaways and
 cable paths. Camera choices also use views.json and sights.json.
-Use `--only 55 59 60 cover` on the drawing command to select views.
+Use `--only 55 56 60 61 cover` on the drawing command to select views.
 Copy step PNGs from build/four-wheel-sumo into studio/guides/lessons/cad-tracked
 and cover.png into cad-covers as four-wheel-sumo.png. Copy public.yml into
 the four-wheel-sumo entry in ev3lessons.yml and change steps/ in the picture
