@@ -754,6 +754,11 @@ function showCourse() {
   select.onchange=()=>choose(select.selectedIndex);
   el('stepPrev').onclick=()=>select.selectedIndex ? choose(select.selectedIndex-1,false,true) : start.onclick();
   el('stepNext').onclick=()=>choose(select.selectedIndex+1,false,true);
+  // A screen reader hears the same words as the list shows: notes where we have only short notes.
+  select.setAttribute('aria-label',t(onlyNotes() ? 'note' : 'step'));
+  el('stepPrev').setAttribute('aria-label',t(onlyNotes() ? 'prevNote' : 'prevStep'));
+  el('stepNext').setAttribute('aria-label',t(onlyNotes() ? 'nextNote' : 'nextStep'));
+  el('printStep').textContent=t(onlyNotes() ? 'printNote' : 'printStep');
   // The overview holds what is true of the whole robot. No step repeats it.
   function introduce() {
     introducing=true;
@@ -766,7 +771,8 @@ function showCourse() {
     start.setAttribute('aria-current','step');
     revealChapter();
     const at=progress.get(section) || 0, first=el('startBuild');
-    first.textContent=at ? t('continueBuild')+' · '+select.options[at].text : t(onlyNotes() ? 'showNotes' : 'startBuild');
+    first.textContent=at ? t(onlyNotes() ? 'continueNotes' : 'continueBuild')+' · '+select.options[at].text
+      : t(onlyNotes() ? 'showNotes' : 'startBuild');
     first.onclick=()=>choose(at,true);
     // With only short notes of ours, the original guide is the first and main button.
     const original=el('originalGuide'), source=onlyNotes() && guides.get(sourceId());
@@ -1318,7 +1324,7 @@ function openReport(kind) {
   // The title stays in English, so all reports sort together.
   const fill=()=>{
     const rows=[...el('reportTicks').querySelectorAll('input')].map(box=>'- ['+(box.checked?'x':' ')+'] '+t(box.value));
-    const at=el('reportStep').hidden ? '' : step.value ? ' · step '+step.value : ' · overview';
+    const at=el('reportStep').hidden ? '' : step.value ? (onlyNotes() ? ' · note ' : ' · step ')+step.value : ' · overview';
     const body=['**'+name+'**'+(at&&' · '+(step.value ? word+' '+step.value : t('about'))),'',...rows,'',t('reportPhoto'),'',el('modelDirectory').href,'',
       '`'+(version===section ? section : version+' · '+section)+' · '+editions[guide]+' · '+colourOf(version)+'`'].join('\n');
     const url=new URL('https://github.com/aacchhee/ev3-models/issues/new');
@@ -1437,13 +1443,10 @@ function translate() {
   }
   el('overview').textContent=t('overview');
   el('toSteps').textContent=t('toSteps');
-  el('printStep').textContent=t('printStep');
   el('printPage').textContent=t('printPage');
-  el('stepNumber').setAttribute('aria-label',t('step'));
   el('stepPrev').textContent=t('stepBack');
   el('stepNext').textContent=t('stepForward');
-  for (const [id,key] of [['stepNext','nextStep'],['stepPrev','prevStep'],['closeDetail','close']])
-    el(id).setAttribute('aria-label',t(key));
+  el('closeDetail').setAttribute('aria-label',t('close'));
   el('jump').setAttribute('aria-label',t('page'));
   el('lens').querySelector('p').textContent=t('lens');
   el('lens').querySelector('div').setAttribute('aria-label',t('magnify'));
