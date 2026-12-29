@@ -546,7 +546,7 @@ LEGO MINDSTORMS EV3 · 31313 · Lasse S. Lauesen · [PDF](https://www.lego.com/c
 
 **NB** · Trykk to 15L-bjelker på de fire stående pinnene, med hull 1 og 11 bakfra. Skyv svarte pinner ned i hull 3 og 15 i hver bjelke. Den fremre enden er hull 15.
 
-**RU** · Наденьте две балки 15L на четыре вертикальных штифта отверстиями 1 и 11 сзади. В отверстия 3 и 15 каждой балки вставьте чёрные штифты. Передний конец — отверстие 15.
+**RU** · Наденьте две балки 15L на четыре вертикальных штифта отверстиями 1 и 11 сзади. В отверстия 3 и 15 каждой балки вставьте чёрные штифты. На переднем конце находится отверстие 15.
 
 **DE** · Drücke zwei 15L-Träger auf die vier aufrechten Stifte, mit Loch 1 und 11 von hinten. Stecke schwarze Stifte in Loch 3 und 15 jedes Trägers. Das vordere Ende ist Loch 15.
 
