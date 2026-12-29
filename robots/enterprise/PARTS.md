@@ -6,7 +6,7 @@ Use the EV3 rechargeable battery (95656) from Core Set 45544, or the AA lid (991
 
 Choose **one** of the first three columns. Each includes the drive base. Add only the attachments you have not counted already.
 
-One Home Set 31313 supplies Base or Range. For Dual, add one colour sensor (95650) from a Core Set 45544 or another 31313. The optional gyro (99380) comes from 45544. The left colour sensor and touch sensor share port 1 and a 25 cm lead. Connect only one at a time.
+One Home Set 31313 supplies Base or Range. For Dual, add one colour sensor (95650) from a Core Set 45544 or another 31313. The optional gyro (99380) comes from 45544. The left colour sensor and touch sensor share port 1 and a 25 cm cable. Connect only one at a time.
 
 The base uses 84 pieces through printed step 17, including two small L-beams and their four pins. The cover notes give 82. The original uses 117 pieces with all attachments. The new gyro mount adds one piece for a total of 118.
 
@@ -49,7 +49,7 @@ The base uses 84 pieces through printed step 17, including two small L-beams and
 | | **Pieces** | 84 | 90 | 90 | 9 | 6 | 7 | 6 | 3 | 3 |
 | | **Cables** | 2 | 3 | 4 | 1 | 1 | 1 | 1 | 1 | 1 |
 
-With the medium motor, gyro and infrared sensor fitted, use one row below. Each row includes the base and all the leads.
+With the medium motor, gyro and infrared sensor fitted, use one row below. Each row includes the base and all the cables.
 
 | Colour sensors | Touch | Pieces | 25 cm | 35 cm | 50 cm |
 |---|---|---:|---:|---:|---:|

@@ -2599,7 +2599,10 @@
    "parts": [
     216,
     220,
-    159
+    159,
+    217,
+    218,
+    221
    ],
    "shaft": 219,
    "eye": [
@@ -2613,7 +2616,10 @@
    "parts": [
     252,
     256,
-    153
+    153,
+    253,
+    254,
+    257
    ],
    "shaft": 255,
    "eye": [
@@ -2742,7 +2748,10 @@
    "parts": [
     235,
     236,
-    237
+    237,
+    232,
+    233,
+    234
    ],
    "shaft": 238,
    "eye": [
@@ -2772,7 +2781,10 @@
    "parts": [
     271,
     272,
-    273
+    273,
+    268,
+    269,
+    270
    ],
    "shaft": 274,
    "eye": [
@@ -2871,26 +2883,69 @@
   "colour-hand-seat": {
    "type": "fit",
    "parts": [
+    228,
+    229,
+    230,
+    231,
+    232,
+    233,
+    234,
+    235,
+    236,
     237,
+    238,
+    239,
+    240,
+    241,
+    242,
+    243,
     244
    ],
    "new": [
+    240,
+    241,
+    242,
+    243,
     244
-   ],
-   "eye": [
-    -0.36,
-    0.2263,
-    -0.9051
-   ],
-   "face": [
-    0.8,
-    -0.424264,
-    -0.424264
    ],
    "up": [
     -0.48,
     -0.876812,
     -0.028284
+   ],
+   "views": [
+    {
+     "eye": [
+      0.8,
+      -0.424264,
+      -0.424264
+     ],
+     "centre": [
+      285.8,
+      -247.2,
+      -22.0
+     ],
+     "span": [
+      47,
+      43
+     ]
+    },
+    {
+     "eye": [
+      0.36,
+      -0.2263,
+      0.9051
+     ],
+     "centre": [
+      276.0,
+      -243.2,
+      -16.0
+     ],
+     "span": [
+      30,
+      30
+     ]
+    }
    ]
   },
   "range-ring": {
@@ -2912,26 +2967,69 @@
   "range-hand-seat": {
    "type": "fit",
    "parts": [
+    264,
+    265,
+    266,
+    267,
+    268,
+    269,
+    270,
+    271,
+    272,
     273,
+    274,
+    275,
+    276,
+    277,
+    278,
+    279,
     280
    ],
    "new": [
+    276,
+    277,
+    278,
+    279,
     280
-   ],
-   "eye": [
-    0.36,
-    0.2263,
-    -0.9051
-   ],
-   "face": [
-    -0.8,
-    -0.424264,
-    -0.424264
    ],
    "up": [
     0.48,
     -0.876812,
     -0.028284
+   ],
+   "views": [
+    {
+     "eye": [
+      -0.8,
+      -0.424264,
+      -0.424264
+     ],
+     "centre": [
+      -285.8,
+      -247.2,
+      -22.0
+     ],
+     "span": [
+      47,
+      43
+     ]
+    },
+    {
+     "eye": [
+      -0.36,
+      -0.2263,
+      0.9051
+     ],
+     "centre": [
+      -276.0,
+      -243.2,
+      -16.0
+     ],
+     "span": [
+      30,
+      30
+     ]
+    }
    ]
   },
   "arm-lead": {
@@ -21134,25 +21232,25 @@
     "text": [
      [
       "Follow these steps only to change AA batteries.",
-      "The rechargeable battery is charged in the finished robot. If the tread link from step 101 is in the way, unclip it and clip it back on afterwards.",
+      "The rechargeable battery is charged in the finished robot, as the overview explains.",
       "Switch off the EV3.",
       "Unplug A, C, D, 2 and 3 from it."
      ],
      [
       "Følg disse trinnene bare når du skal bytte AA-batterier.",
-      "Det oppladbare batteriet lades i den ferdige roboten. Er belteleddet fra trinn 101 i veien, klipser du det av og setter det på igjen etterpå.",
+      "Det oppladbare batteriet lades i den ferdige roboten, slik oversikten forklarer.",
       "Slå av EV3.",
       "Trekk ut A, C, D, 2 og 3 fra EV3."
      ],
      [
       "Эти шаги нужны только для замены батареек AA.",
-      "Аккумулятор заряжают прямо в готовом роботе. Если мешает звено гусеницы из шага 101, отстегните его, а после зарядки пристегните обратно.",
+      "Аккумулятор заряжают прямо в готовом роботе, как описано в обзоре.",
       "Выключите EV3.",
       "Отсоедините от него A, C, D, 2 и 3."
      ],
      [
       "Folge diesen Schritten nur, um AA-Batterien zu wechseln.",
-      "Der Akku wird im fertigen Roboter geladen. Ist das Kettenglied aus Schritt 101 im Weg, klipse es ab und danach wieder an.",
+      "Der Akku wird im fertigen Roboter geladen, wie im Überblick erklärt.",
       "Schalte den EV3 aus.",
       "Ziehe A, C, D, 2 und 3 vom EV3 ab."
      ]

@@ -108,6 +108,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 ### Trinn 7
 
 1. Trykk bjelken inn bakfra, under kabelkontaktene.
+2. Venstre og høyre gjelder alltid sett bakfra, som på dette bildet.
 
 ![Trinn 7](../../studio/guides/lessons/cad/enterprise-7.png)
 
@@ -193,9 +194,9 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 <img src="trays/brace-pins-left.png" alt="1× 43093, 1× 2780" width="212">
 
-1. Snu støtten.
+1. Snu den bøyde støtten.
 2. Sett den blå kryssenden inn øverst og en svart pinne to hull lenger ned.
-3. Ha denne støtten klar til trinn 20.
+3. Ha den bøyde støtten klar til trinn 20.
 
 ![Trinn 16](../../studio/guides/lessons/cad/enterprise-16-d1.png)
 
@@ -223,7 +224,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 <img src="trays/mount-brick.png" alt="1× 95646" width="106">
 
-1. Sett i batteripakken ovenfra eller seks AA med lokk.
+1. Sett i det oppladbare batteriet ovenfra eller seks AA-batterier med lokk.
 2. Få hjelp til å holde EV3 med skjermen opp ut trinn 20.
 3. Skyv EV3 på begge pinnene fra høyre med portene 1–4 frem.
 
@@ -231,7 +232,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 ### Trinn 20
 
-1. Rett støtten fra 16 mot to hull på EV3 og to på motoren.
+1. Rett den bøyde støtten fra 16 mot to hull på EV3 og to på motoren.
 2. Trykk alle fire inn samtidig fra venstre.
 3. Slipp EV3 når alle fire pinnene er på plass.
 
@@ -315,9 +316,9 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 <img src="trays/brace-pins-right.png" alt="1× 43093, 1× 2780" width="212">
 
-1. Snu støtten.
+1. Snu den bøyde støtten.
 2. Sett den blå kryssenden inn øverst og en svart pinne to hull lenger ned.
-3. Ha denne støtten klar til trinn 30.
+3. Ha den bøyde støtten klar til trinn 30.
 
 ![Trinn 29](../../studio/guides/lessons/cad/enterprise-29-d1.png)
 
@@ -444,7 +445,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 ### Trinn 41
 
-1. Vri den røde koblingen så den passer til akselenden.
+1. Vri den røde koblingen så den passer til enden av akslingen.
 2. Trykk akslingen og begge pinnene inn samtidig fra høyre.
 3. Sjekk at rullen går fritt.
 
@@ -498,7 +499,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 ### Trinn 46
 
-1. Vri den røde koblingen så den passer til akselenden.
+1. Vri den røde koblingen så den passer til enden av akslingen.
 2. Trykk akslingen og begge pinnene inn samtidig fra venstre.
 3. Sjekk at rullen går fritt.
 
@@ -627,7 +628,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 <img src="trays/drive-spacer-right.png" alt="1× 32123a" width="106">
 
-1. Skyv en gul halv bøssing på akslingen.
+1. Skyv en gul halv bøssing på akslingen, helt inn til det røde navet.
 
 ![Trinn 58](../../studio/guides/lessons/cad/enterprise-58.png)
 
@@ -653,7 +654,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 <img src="trays/cap-right.png" alt="1× 32123a" width="106">
 
-1. Sett en gul halv bøssing i fordypningen.
+1. Sett en gul halv bøssing i den dype åpningen.
 2. La det være litt slark så hjulet ikke gnisser.
 
 ![Trinn 61](../../studio/guides/lessons/cad/enterprise-61-d1.png)
@@ -675,7 +676,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 <img src="trays/drive-spacer-left.png" alt="1× 32123a" width="106">
 
-1. Skyv en gul halv bøssing på akslingen.
+1. Skyv en gul halv bøssing på akslingen, helt inn til det røde navet.
 
 ![Trinn 63](../../studio/guides/lessons/cad/enterprise-63.png)
 
@@ -701,7 +702,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 <img src="trays/cap-left.png" alt="1× 32123a" width="106">
 
-1. Sett en gul halv bøssing i fordypningen.
+1. Sett en gul halv bøssing i den dype åpningen.
 2. La det være litt slark så hjulet ikke gnisser.
 
 ![Trinn 66](../../studio/guides/lessons/cad/enterprise-66-d1.png)
@@ -726,7 +727,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 <img src="trays/drive-right.png" alt="1× 25 cm" width="106">
 
-1. Kryss kablene bak klossen.
+1. Kryss kablene bak EV3.
 2. Koble høyre motor til C med begge pluggene bakfra.
 3. Legg begge kablene i løkker unna rullene og hjulene.
 
@@ -758,7 +759,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 <img src="trays/gyro-mount.png" alt="1× 99380, 1× 4519 (3)" width="212">
 
-1. Skyv den grå 3L-akselen inn i krysshullet.
+1. Skyv den grå 3L-akslingen inn i krysshullet.
 2. La én knott stikke ut på hver side.
 
 ![Trinn 71](../../studio/guides/lessons/cad/enterprise-71-d1.png)
@@ -769,7 +770,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 <img src="trays/gyro-arms.png" alt="2× 32039" width="106">
 
-1. Trykk en grå kobling på hver ende av akselen.
+1. Trykk en grå kobling på hver ende av akslingen.
 2. La begge krysshullene peke bort fra kabelkontakten.
 
 ![Trinn 72](../../studio/guides/lessons/cad/enterprise-72-d1.png)
@@ -791,8 +792,8 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 <img src="trays/gyro-pins.png" alt="1× 32523, 2× 6587 (3)" width="212">
 
 1. Snu roboten opp ned.
-2. Hold trehullsbjelken bak stangen og støtt begge de løse akslene til 75.
-3. Sett inn begge akslene forfra. La det være en halv knott under hvert hode.
+2. Hold trehullsbjelken bak stangen og støtt begge de løse akslingene til 75.
+3. Sett inn begge akslingene forfra. La det være en halv knott under hvert hode.
 
 ![Trinn 74](../../studio/guides/lessons/cad/enterprise-74-d1.png)
 
@@ -803,8 +804,8 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 ### Trinn 75
 
 1. Senk gyroen bak rammen med pilene mot EV3.
-2. Rett inn begge krysshullene bakfra mot akseltuppene.
-3. Trykk begge akslene inn forfra til de stopper mot rammen.
+2. Rett inn begge krysshullene bakfra mot endene av akslingene.
+3. Trykk begge akslingene inn forfra til de stopper mot rammen.
 
 ![Trinn 75](../../studio/guides/lessons/cad/enterprise-75-d1.png)
 
@@ -1097,7 +1098,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 1. Sammenlign med din versjon i oversikten.
 2. Drei hvert hjul for å sjekke at kablene går klar.
-3. Løft hjulene og test. Sett bakfra er B til venstre og C til høyre.
+3. Løft hjulene og test. Sett bakfra driver motor B venstre hjul og motor C høyre hjul.
 
 ![Trinn 101](../../studio/guides/lessons/cad/enterprise-101-d1.png)
 
@@ -1107,7 +1108,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 ### Trinn 102
 
-1. Lad batteripakken forfra, under portene 2 og 3.
+1. Lad det oppladbare batteriet forfra, under portene 2 og 3.
 2. Fortsett bare for å bytte AA-batterier.
 3. Slå av EV3.
 
@@ -1179,8 +1180,8 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 ### Trinn 110
 
-1. Ta ut de gamle AA-batteriene (etter montering av pakken → 112).
-2. Sett inn batteripakken ovenfra i stedet for lokket.
+1. Ta ut de gamle AA-batteriene (etter montering av det oppladbare batteriet → 112).
+2. Sett inn det oppladbare batteriet ovenfra i stedet for lokket.
 3. Eller sett inn seks nye AA-batterier ovenfra etter + og −.
 
 ![Trinn 110](../../studio/guides/lessons/cad/enterprise-110.png)

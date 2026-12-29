@@ -102,6 +102,9 @@ def publication(plan, doc):
           'including the pack. Reserve four 25 cm, two 35 cm and one 50 cm cable.',
           'The drawings use coloured lines to distinguish the black cables.',
           'From step 66 a helper holds the robot upright while you work.',
+          'Charge the pack in the finished robot, through the socket below ports 1 to 4.',
+          'Push cables 2 and 3 aside first. If the hanging tread link from step 101 is',
+          'in the way, unclip it and clip it back on afterwards.',
           '', f'![Gyro Boy]({LINK}cover.webp)', '', doc['credit'][0], '',
           f'[LEGO guide]({manual}) · [Credits](CREDITS.md) · [Drawing licence]({doc["license"]})',
           '· [Parts](PARTS.md) · [Rebuild and check](README.md)', '']

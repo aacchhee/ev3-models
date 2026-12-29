@@ -144,6 +144,16 @@ def plugs(spec, parts, dest, plan, W, H):
                      focus=(lo, hi), arrows=arrows, W=W, H=H, tags=spec.get('tags', []))
 
 
+def cropped(items, view, up, height=560, edge=8):
+    """A window onto the finished joint. The edge keeps outlines from wrapping round the crop."""
+    middle = (draw.camera(view['eye'], up) @ view['centre'])[:2]
+    span = np.array(view['span'], float)
+    zoom = height / (2 * span[1])
+    W, H = (np.rint(2 * span * zoom) + 2 * edge).astype(int)
+    pixels, _ = draw.raster(items, view['eye'], W, H, (*(middle - span - edge / zoom), zoom), 2, up)
+    return Image.fromarray(pixels[edge:-edge, edge:-edge].astype(np.uint8))
+
+
 def section(spec, parts, dest, plan):
     """Section through the final seated axle, or a pair of contrasting rim views.
 
@@ -241,9 +251,10 @@ def section(spec, parts, dest, plan):
                           W=1000, H=665, rings=rings, arrows=arrows)
         size = image.size
     elif spec['type'] == 'fit':
+        # Look between the fork's prongs, then through the aligned cross socket. Draw all
+        # parts in place by now, so that a filled hole never looks free, and crop to the joint.
         items = [(*parts[k], k in spec['new']) for k in spec['parts']]
-        # Look between the fork's prongs, then through the aligned cross socket.
-        return [framed(draw.straight(items, spec[view], 415, 364, up=spec['up'])) for view in ('face', 'eye')]
+        return [framed(cropped(items, view, spec['up'])) for view in spec['views']]
     elif spec['type'] == 'turned':
         # The pins fit either way round. Compare the seated part with a half turn about them.
         name, colour, matrix = parts[spec['new']]

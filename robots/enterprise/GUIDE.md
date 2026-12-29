@@ -108,6 +108,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 ### Step 7
 
 1. Press the beam in from the rear, below the cable sockets.
+2. Left and right are always as seen from the rear, like in this picture.
 
 ![Step 7](../../studio/guides/lessons/cad/enterprise-7.png)
 
@@ -193,9 +194,9 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 <img src="trays/brace-pins-left.png" alt="1× 43093, 1× 2780" width="212">
 
-1. Turn the brace over.
+1. Turn the bent support over.
 2. Insert the blue cross end at the top and a black pin two holes lower.
-3. Keep this brace ready for step 20.
+3. Keep the bent support ready for step 20.
 
 ![Step 16](../../studio/guides/lessons/cad/enterprise-16-d1.png)
 
@@ -213,8 +214,8 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 <img src="trays/gyro-lead.png" alt="1× 50 cm" width="106">
 
-1. Only for gyro 99380. Purple marks its black lead.
-2. From above, lay the 50 cm lead flat between the motors.
+1. Only for gyro 99380. Purple marks its black cable.
+2. From above, lay the 50 cm cable flat between the motors.
 3. Leave the front plug free until 73 and the rear plug until 76.
 
 ![Step 18](../../studio/guides/lessons/cad/enterprise-18.png)
@@ -223,7 +224,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 <img src="trays/mount-brick.png" alt="1× 95646" width="106">
 
-1. Fit the pack from above or six AA cells with the lid.
+1. Fit the rechargeable battery from above or six AA batteries with the lid.
 2. Have your helper hold the EV3 screen up through step 20.
 3. Slide it onto both pins from the right, ports 1–4 forward.
 
@@ -231,7 +232,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 ### Step 20
 
-1. Align the brace from 16 with two holes each on EV3 and motor.
+1. Align the bent support from 16 with two holes each on EV3 and motor.
 2. Press all four in together from the left.
 3. Release the EV3 once all four pins are seated.
 
@@ -315,9 +316,9 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 <img src="trays/brace-pins-right.png" alt="1× 43093, 1× 2780" width="212">
 
-1. Turn the brace over.
+1. Turn the bent support over.
 2. Insert the blue cross end at the top and a black pin two holes lower.
-3. Keep this brace ready for step 30.
+3. Keep the bent support ready for step 30.
 
 ![Step 29](../../studio/guides/lessons/cad/enterprise-29-d1.png)
 
@@ -358,7 +359,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 ### Step 33
 
-1. From behind, fit the short connector onto the right blue peg.
+1. From behind, fit the short connector onto the right blue pin.
 2. The long connector and axle stay loose until step 41.
 3. Keep the robot level until then.
 
@@ -392,7 +393,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 ### Step 36
 
-1. From behind, fit the short connector onto the left blue peg.
+1. From behind, fit the short connector onto the left blue pin.
 2. The long connector and axle stay loose until step 46.
 3. Keep the robot level until then.
 
@@ -524,7 +525,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 1. Turn the robot over.
 2. Press the frame into the underside below ports 1–4.
-3. Keep earlier parts and leads in place even when hidden.
+3. Keep earlier parts and cables in place even when hidden.
 
 ![Step 48](../../studio/guides/lessons/cad/enterprise-48.png)
 
@@ -542,7 +543,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 ### Step 50
 
-1. Slide the rail in from the front through the frame, clear of any gyro lead.
+1. Slide the rail in from the front through the frame, clear of any gyro cable.
 2. Align blue with the motor and black with the frame.
 3. Press the rail outwards from the centre.
 
@@ -583,7 +584,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 ### Step 54
 
-1. Slide the rail in from the front through the frame, clear of any gyro lead.
+1. Slide the rail in from the front through the frame, clear of any gyro cable.
 2. Align blue with the motor and black with the frame.
 3. Press the rail outwards from the centre.
 
@@ -627,7 +628,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 <img src="trays/drive-spacer-right.png" alt="1× 32123a" width="106">
 
-1. Slide a yellow half bush onto the axle.
+1. Slide a yellow half bush onto the axle, up to the red hub.
 
 ![Step 58](../../studio/guides/lessons/cad/enterprise-58.png)
 
@@ -675,7 +676,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 <img src="trays/drive-spacer-left.png" alt="1× 32123a" width="106">
 
-1. Slide a yellow half bush onto the axle.
+1. Slide a yellow half bush onto the axle, up to the red hub.
 
 ![Step 63](../../studio/guides/lessons/cad/enterprise-63.png)
 
@@ -712,7 +713,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 <img src="trays/drive-left.png" alt="1× 25 cm" width="106">
 
-1. Colours show the routes of the black leads.
+1. Colours show the routes of the black cables.
 2. Match each latch to its notch.
 3. Connect the left motor to B, both plugs from behind.
 
@@ -726,9 +727,9 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 <img src="trays/drive-right.png" alt="1× 25 cm" width="106">
 
-1. Cross the leads behind the brick.
+1. Cross the cables behind the EV3.
 2. Connect the right motor to C, both plugs from behind.
-3. Loop both leads clear of the rollers and wheels.
+3. Loop both cables clear of the rollers and wheels.
 
 ![Step 68](../../studio/guides/lessons/cad/enterprise-68-d1.png)
 
@@ -749,7 +750,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 ### Step 70
 
 1. Use your route from 69 plus chosen extras, in order.
-2. Gyro 71–76 (lead from 18) · Medium motor 77–84.
+2. Gyro 71–76 (cable from 18) · Medium motor 77–84.
 3. Touch 85–89 · Infrared 90–94 · Colour 95–97 or 95–100 → 101.
 
 ![Step 70](../../studio/guides/lessons/cad/enterprise-70.png)
@@ -778,7 +779,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 ### Step 73
 
-1. Use the front end of the 50 cm lead from step 18.
+1. Use the front end of the 50 cm cable from step 18.
 2. Plug it into the gyro from behind.
 3. To unplug it later, remove the gyro first.
 
@@ -817,7 +818,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 ### Step 76
 
 1. Stand the robot upright on a flat surface.
-2. Loop the lead along the speaker side, clear of the screen and buttons.
+2. Loop the cable along the speaker side, clear of the screen and buttons.
 3. With the robot still, plug into port 2 from the front.
 
 ![Step 76](../../studio/guides/lessons/cad/enterprise-76-d1.png)
@@ -881,7 +882,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 <img src="trays/tool-plug.png" alt="1× 35 cm" width="106">
 
-1. Plug the 35 cm lead into the motor from behind.
+1. Plug the 35 cm cable into the motor from behind.
 2. Keep the rear plug free until step 84.
 
 ![Step 82](../../studio/guides/lessons/cad/enterprise-82-d1.png)
@@ -1059,7 +1060,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 <img src="trays/left-pins.png" alt="1× 95650, 1× 43093, 1× 2780" width="318">
 
-1. If fitted, remove the touch lead for reuse in 100.
+1. If fitted, remove the touch cable for reuse in 100.
 2. Hold the colour sensor with the lens down.
 3. Fit both pins, blue cross end above black.
 
@@ -1097,7 +1098,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 1. Compare your build with your version in Overview.
 2. Spin each wheel to check cable clearance.
-3. Lift the wheels and test. Seen from behind, B is left and C is right.
+3. Lift the wheels and test. Seen from behind, motor B turns the left wheel and motor C the right one.
 
 ![Step 101](../../studio/guides/lessons/cad/enterprise-101-d1.png)
 
@@ -1107,16 +1108,16 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 ### Step 102
 
-1. Charge the pack from the front, below ports 2 and 3.
-2. Continue only to replace AA cells.
+1. Charge the rechargeable battery from the front, below ports 2 and 3.
+2. Continue only to replace AA batteries.
 3. Switch off the EV3.
 
 ![Step 102](../../studio/guides/lessons/cad/enterprise-102.png)
 
 ### Step 103
 
-1. Leave all leads connected where they reach.
-2. Note the EV3 port of any tight lead.
+1. Leave all cables connected where they reach.
+2. Note the EV3 port of any tight cable.
 3. Unplug only those at the EV3 until 117, latch pressed.
 
 ![Step 103](../../studio/guides/lessons/cad/enterprise-103-d1.png)
@@ -1163,7 +1164,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 1. Lift the EV3 straight up.
 2. Leave the two black pins in the front frame.
-3. Keep any gyro lead between the motors until 112.
+3. Keep any gyro cable between the motors until 112.
 
 ![Step 108](../../studio/guides/lessons/cad/enterprise-108-d1.png)
 
@@ -1179,9 +1180,9 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 ### Step 110
 
-1. Remove the old AA cells (after fitting the pack → 112).
-2. Fit the pack from above in place of the lid.
-3. Or fit six new AA cells from above, matching + and −.
+1. Remove the old AA batteries (after fitting the rechargeable battery → 112).
+2. Fit the rechargeable battery from above in place of the lid.
+3. Or fit six new AA batteries from above, matching + and −.
 
 ![Step 110](../../studio/guides/lessons/cad/enterprise-110.png)
 
@@ -1195,7 +1196,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 ### Step 112
 
 1. Refit in reverse order, steps 108 to 103.
-2. Keep any gyro lead flat between the motors.
+2. Keep any gyro cable flat between the motors.
 3. Lower the EV3 onto both pins, ports 1–4 over the hubs.
 
 ![Step 112](../../studio/guides/lessons/cad/enterprise-112-d1.png)

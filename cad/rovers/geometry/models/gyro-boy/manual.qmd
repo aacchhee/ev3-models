@@ -72,6 +72,8 @@ footer {font-size: .88rem; margin-top: 1rem; border-top: 1px solid #c9d0d4; padd
 
 Use one 45544 set with its rechargeable pack. Reserve four 25 cm, two 35 cm and one 50 cm cable. Start with the stand. Keep the EV3 off. From step 66 a helper holds the robot upright. Coloured lines show where the black cables go. Leave earlier cables plugged in, even where a drawing leaves them out.
 
+Charge the battery in the finished robot, through the socket below ports 1 to 4. To charge, push cables 2 and 3 aside. If the hanging tread link from step 101 is in the way, unclip it. Clip it back on afterwards.
+
 :::
 
 ::: {lang=nb}
@@ -79,6 +81,8 @@ Use one 45544 set with its rechargeable pack. Reserve four 25 cm, two 35 cm and 
 ## Før du begynner
 
 Bruk ett sett 45544 med batteripakken. Legg av fire kabler på 25 cm, to på 35 cm og én på 50 cm. Begynn med stativet. Hold EV3 avslått. Fra trinn 66 holder en hjelper roboten oppreist. Fargede linjer viser hvor de svarte kablene skal gå. La kablene du har koblet til før, stå i, også når tegningen ikke viser dem.
+
+Lad batteriet i den ferdige roboten, i kontakten under port 1 til 4. Skyv kabel 2 og 3 til side når du skal lade. Er det hengende belteleddet fra trinn 101 i veien, klipser du det av. Klips det på igjen etterpå.
 
 :::
 
@@ -88,6 +92,8 @@ Bruk ett sett 45544 med batteripakken. Legg av fire kabler på 25 cm, to på 35 
 
 Возьмите набор 45544 с аккумулятором. Отложите четыре кабеля по 25 см, два по 35 см и один на 50 см. Начните с подставки. Оставьте EV3 выключенным. Начиная с шага 66 помощник держит робота вертикально. Цветные линии показывают путь чёрных кабелей. Не отключайте уже подключённые кабели, даже если их нет на рисунке.
 
+Заряжайте аккумулятор прямо в готовом роботе через гнездо под портами 1–4. Для зарядки отведите в сторону кабели 2 и 3. Если мешает свисающее звено гусеницы из шага 101, отстегните его. После зарядки пристегните его обратно.
+
 :::
 
 ::: {lang=de}
@@ -95,6 +101,8 @@ Bruk ett sett 45544 med batteripakken. Legg av fire kabler på 25 cm, to på 35 
 ## Vor dem Bau
 
 Verwende ein Set 45544 mit Akku. Lege vier Kabel mit 25 cm, zwei mit 35 cm und eins mit 50 cm bereit. Beginne mit dem Ständer. Lass den EV3 ausgeschaltet. Ab Schritt 66 hält dein Helfer den Roboter aufrecht. Farbige Linien zeigen den Verlauf der schwarzen Kabel. Lass schon angeschlossene Kabel stecken, auch wenn eine Zeichnung sie weglässt.
+
+Lade den Akku im fertigen Roboter, die Buchse liegt unter den Anschlüssen 1 bis 4. Schiebe zum Laden die Kabel 2 und 3 zur Seite. Ist das hängende Kettenglied aus Schritt 101 im Weg, klipse es ab. Klipse es danach wieder an.
 
 :::
 
