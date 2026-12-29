@@ -522,7 +522,10 @@ html:not(.side) #workshop>#references{order:6}
 .side #workshop>#feedback{grid-column:2;grid-row:5;align-self:end;min-width:0}
 .side #workshop>#feedback button{flex:1 1 auto}
 #report{width:min(94vw,30rem);max-height:95dvh;border:0;border-radius:1rem;padding:1rem;color:#192846}
+/* A zoomed page zooms the window with it, so its height shrinks by as much and it scrolls. */
+:root:not(.narrow-guide) #report{max-height:calc(95dvh / var(--zoom))}
 #report::backdrop{background:#0f1938b8}
+#reportForm{min-width:0;margin:0;padding:0;border:0}
 #report h2{flex:1;margin:0;font-size:1.2rem;line-height:1.25}
 #closeReport{font-size:1.35rem;line-height:1}
 #report label{display:flex;align-items:center;gap:.6rem;min-height:2.75rem}
