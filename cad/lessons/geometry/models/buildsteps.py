@@ -222,7 +222,7 @@ def pulled(library, job, step):
     from pull import pull, stopped  # noqa: PLC0415
     n, file, eye, rows, before, new = job
     place, home = {r: before+i for i, r in enumerate(new)}, rows
-    if step.get("lid"):
+    if "id" in step and step.get("lid"):
         # The brick lies on its face with the catches released.
         _, _, at, turn = next(row for row in rows if row[0] in ("95646", "95646c01"))
         offset = np.reshape(turn, (3, 3)) @ [0, 150, 0]
