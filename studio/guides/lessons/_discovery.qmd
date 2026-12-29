@@ -417,7 +417,7 @@
 [[Lower the touch sensor into the opening in the tool frame, button forward.<br>Hold both pins just behind the front bar, level with its holes.<br>Hold cables B and C back and guide the free plug out on the USB side.]{lang="en"}
 [Senk trykksensoren ned i åpningen i verktøyrammen med knappen fremover.<br>Hold begge pinnene like bak tverrbjelken foran, på høyde med hullene.<br>Hold kablene B og C unna, og før den frie pluggen ut på USB-siden.]{lang="nb"}
 [Опустите датчик касания в проём рамы привода инструмента, кнопкой вперёд.<br>Держите оба штифта сразу за передней перекладиной, напротив её отверстий.<br>Отведите кабели B и C назад и выведите свободный штекер со стороны USB.]{lang="ru"}
-[Senke den Berührungssensor in die Öffnung des Rahmens, mit dem Knopf nach vorn.<br>Halte beide Stifte direkt hinter dem vorderen Steg, auf Höhe seiner Löcher.<br>Halte die Kabel B und C zurück und führe den freien Stecker auf der USB-Seite heraus.]{lang="de"}]{.step data-step="78" data-page="6"}
+[Senke den Berührungssensor in die Öffnung des Werkzeugrahmens, mit dem Knopf nach vorn.<br>Halte beide Stifte direkt hinter dem vorderen Steg, auf Höhe seiner Löcher.<br>Halte die Kabel B und C zurück und führe den freien Stecker auf der USB-Seite heraus.]{lang="de"}]{.step data-step="78" data-page="6"}
 
 [[Slide the touch sensor forward. Both pins go into the front bar from behind.<br>Stop when the pin ends are level with the front of the bar.]{lang="en"}
 [Skyv trykksensoren fremover. Begge pinnene går inn i tverrbjelken bakfra.<br>Stopp når endene på pinnene er i flukt med forsiden av bjelken.]{lang="nb"}
@@ -609,7 +609,7 @@
 
 [[Lift the EV3 straight off all six pins. Its red beams and any gyro stay on it.<br>Guide any cable in port 3 outwards, away from the case.<br>Have a helper hold both sections on their sides, 5 cm apart, without pulling the cables.]{lang="en"}
 [Løft EV3 rett av de seks pinnene. De røde bjelkene og en eventuell gyrosensor blir sittende på.<br>Før en eventuell kabel i port 3 ut fra kabinettet.<br>Be noen holde delene på siden med 5 cm mellomrom uten å stramme kablene.]{lang="nb"}
-[Снимите EV3 с шести штифтов. Красные балки и гироскоп, если он есть, остаются на блоке.<br>Отведите кабель порта 3 от корпуса, если он подключён.<br>Попросите помощника держать части на боку в 5 см друг от друга, не натягивая кабели.]{lang="ru"}
+[Снимите EV3 с шести штифтов строго вверх. Красные балки и гироскоп, если он есть, остаются на блоке.<br>Отведите кабель порта 3 от корпуса, если он подключён.<br>Попросите помощника держать части на боку в 5 см друг от друга, не натягивая кабели.]{lang="ru"}
 [Hebe den EV3 gerade von allen sechs Stiften ab. Die roten Balken und ein angebauter Gyrosensor bleiben dran.<br>Führe ein angeschlossenes Kabel an Anschluss 3 vom Gehäuse weg.<br>Lass jemanden die Teile seitlich mit 5 cm Abstand halten, ohne die Kabel zu spannen.]{lang="de"}]{.step data-step="113" data-page="0"}
 
 [[Press in both catches on the speaker side and lift off the cover.<br>Fit the rechargeable battery or insert six AA batteries as marked and close the cover.<br>Refit everything in reverse order and check that the wheels spin freely.]{lang="en"}

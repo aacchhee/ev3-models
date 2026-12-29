@@ -100,7 +100,7 @@ def routes(parts, plan, solids, shell):
     # Loose ends are shown before installation and again during battery
     # service. The same motor leads stay attached at their motor sockets.
     names = {"ready": [], "loose": [], "unplug": []}
-    free = steps["route-cables"]["routes"]
+    free = steps["route-right-cable"]["routes"]
     require(free == steps["fit-ev3"]["routes"], "Moved leads while lowering the brick")
     unplug = steps["release-ev3"]["off"]
     lift = steps["batteries"]["off"][0]

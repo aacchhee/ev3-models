@@ -1170,12 +1170,12 @@
      "Rammen ligger løst til den bakre bjelken binder motorene sammen i trinn 62."
     ],
     [
-     "Положите средний мотор с вилками на стол выступами вверх.",
+     "Положите центральный мотор с вилками на стол выступами вверх.",
      "Опустите раму на выступы сверху мотора.",
      "Рама останется незакреплённой, пока задняя балка не соединит моторы на шаге 62."
     ],
     [
-     "Lege den mittleren Motor samt Gabeln mit den Laschen nach oben auf den Tisch.",
+     "Lege den Motor in der Mitte samt Gabeln auf den Tisch, die Laschen nach oben.",
      "Senke den Rahmen über die Laschen oben am Motor.",
      "Der Rahmen bleibt lose, bis der hintere Balken die Motoren in Schritt 62 verbindet."
     ]
@@ -5183,12 +5183,12 @@
     ],
     [
      "Подключите к крайним моторам по кабелю длиной 35 см.",
-     "К среднему мотору подключите кабель длиной 25 см.",
+     "К центральному мотору подключите кабель длиной 25 см.",
      "На шагах 87 и 88 штекеры моторов показаны без кабелей."
     ],
     [
      "Stecke je ein 35 cm langes Kabel in die beiden äußeren Motoren.",
-     "Stecke ein 25 cm langes Kabel in den mittleren Motor.",
+     "Stecke ein 25 cm langes Kabel in den Motor in der Mitte.",
      "In Schritt 87 und 88 siehst du die Motorstecker ohne Kabel."
     ]
    ],
@@ -5235,12 +5235,12 @@
      "Koble høyre motor til C."
     ],
     [
-     "Подключите средний мотор к A.",
+     "Подключите центральный мотор к A.",
      "Подключите левый мотор к B.",
      "Подключите правый мотор к C."
     ],
     [
-     "Verbinde den mittleren Motor mit A.",
+     "Verbinde den Motor in der Mitte mit A.",
      "Verbinde den linken Motor mit B.",
      "Verbinde den rechten Motor mit C."
     ]

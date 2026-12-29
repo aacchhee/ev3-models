@@ -1,4 +1,4 @@
-"""Write a plan.json from short step lines.
+"""Write the first plan.json of a guide from short step lines. A finished plan.json is the source, edit that one.
 
 p = Plan('compact-bot')
 p.s([53, 54], '1.4', ('en', 'nb', 'ru', 'de'), unit='A', eye=(1, -.5, 1), ...)
@@ -46,7 +46,7 @@ class Plan:
         d.update({a:([b] if a=='plugs' and not isinstance(b,(list,tuple)) else b) for a,b in k.items()})
         if eye: d['eye']=list(eye)
         d['text']=[list(x) for x in zip(*map(s.line,text))]; s.st.append(d); return d
-    # After an audit: done() ends the first writing, then the step numbers are those that the auditor saw until save().
+    # After a check: done() ends the first writing, then the step numbers are those of the checked version until save().
     def done(s):
         assert not s.units,s.units
         for x in s.st: terms(s.m,x['text'])
@@ -57,9 +57,9 @@ class Plan:
         for l in range(4): t[l][i-1:i]=[x[l] for x in new]
     def before(s,n,i,t):
         for l in range(4): s.st[n-1]['text'][l].insert(i-1,t[l])
-    def report(s,audit=''):
-        "the corrected texts of an audit report, read by tools/reporttexts.py: {place: [line, line ...]}"
-        return {k:[tuple(l) for l in v] for k,v in json.loads((W/'texts'/f'{s.m}{audit}.json').read_text(encoding='utf8')).items()}
+    def report(s,round=''):
+        "corrected texts from texts/MODEL.json beside this file: {place: [line, line ...]}"
+        return {k:[tuple(l) for l in v] for k,v in json.loads((W/'texts'/f'{s.m}{round}.json').read_text(encoding='utf8')).items()}
     def first(s,n,t):
         "put these words in front of line 1"
         for l in range(4): s.st[n-1]['text'][l][0]=t[l]+' '+s.st[n-1]['text'][l][0]
@@ -76,7 +76,7 @@ class Plan:
             else: s.st[n-1][a]=b
     def cut(s,n,*parts): s.cuts[n]=parts  # step n becomes these: (dict of what to draw, line, line ...), a number = that line of the old step
     def next(s):
-        "do the cuts; from here the numbers are those of the new steps, which the next auditor sees"
+        "do the cuts; from here the numbers are those of the new steps"
         if not hasattr(s,'final'): s.done()
         for n in sorted(s.cuts,reverse=True):
             old=s.st[n-1]; new=[]

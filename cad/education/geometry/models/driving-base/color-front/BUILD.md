@@ -14,7 +14,7 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 1. Choose one position for this colour sensor mount.
 2. Slide the axle into the cross hole.
-3. Leave two hole spacings outside.
+3. Leave two studs outside.
 
 ![Colour sensor forward step 73](../../../../../../robots/driving-base/guide/73.webp)
 

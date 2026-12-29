@@ -86,7 +86,7 @@
           plate: droidbot-2-drive-leads-p29
           hint: ""
           tray: 11145-0:2
-          text: ["Plug a 25 cm cable into each drive motor.\nMark the left cable B and the right cable C.\nKeep both plugs above the rear frame.", "Koble en kabel på 25 cm til hver drivmotor.\nMerk venstre kabel B og høyre kabel C.\nHold begge pluggene over bakrammen.", "К каждому приводному мотору подключите кабель 25 см.\nПометьте левый кабель B, правый C.\nОба штекера должны проходить над задней рамой.", "Verbinde jeden Fahrmotor mit einem 25 cm langen Kabel.\nKennzeichne das linke Kabel mit B und das rechte mit C.\nHalte beide Stecker über dem Heckrahmen."]
+          text: ["Plug a 25 cm cable into each drive motor.\nMark the left cable B and the right cable C.\nKeep both plugs above the rear bar.", "Koble en kabel på 25 cm til hver drivmotor.\nMerk venstre kabel B og høyre kabel C.\nHold begge pluggene over den bakre bjelken.", "К каждому приводному мотору подключите кабель 25 см.\nПометьте левый кабель B, правый C.\nОба штекера должны проходить над задней балкой.", "Verbinde jeden Fahrmotor mit einem 25 cm langen Kabel.\nKennzeichne das linke Kabel mit B und das rechte mit C.\nHalte beide Stecker über dem hinteren Balken."]
         -
           plate: droidbot-2-first-brace-p31
           tray: 32009-15:1 6558-1:1
@@ -193,7 +193,7 @@
         - page: 76
           plate: droidbot-2-line-up-sonar-p76
           hint: ""
-          text: ["Keep the robot upside down. Some fitted parts are hidden here.\nPass the plug between the hubs, then between the motors under the large frame.\nLower the red bracket behind the motor, one stud forward of the holes.", "La roboten ligge opp ned. Noen monterte deler er skjult her.\nFør pluggen mellom navene og videre mellom motorene under den store rammen.\nSenk den røde vinkelen bak motoren, én knott foran hullene.", "Оставьте робота дном вверх. Некоторые установленные детали здесь скрыты.\nПроведите штекер между ступицами, затем между моторами под большой рамой.\nОпустите красный уголок за мотором на один модуль впереди отверстий.", "Lass den Roboter umgedreht liegen. Einige schon eingebaute Teile sind hier ausgeblendet.\nFühre den Stecker zwischen den Naben durch, dann zwischen den Motoren unter dem großen Rahmen hindurch.\nSenke den roten Winkel hinter dem Motor eine Noppe vor den Löchern ab."]
+          text: ["Keep the robot upside down. Some fitted parts are hidden here.\nPass the plug between the hubs, then between the motors under the large frame.\nLower the red bracket between the two red hubs, one stud forward of the holes.", "La roboten ligge opp ned. Noen monterte deler er skjult her.\nFør pluggen mellom navene og videre mellom motorene under den store rammen.\nSenk den røde vinkelen mellom de to røde navene, én knott foran hullene.", "Оставьте робота дном вверх. Некоторые установленные детали здесь скрыты.\nПроведите штекер между ступицами, затем между моторами под большой рамой.\nОпустите красный уголок между двумя красными ступицами, на один модуль впереди отверстий.", "Lass den Roboter umgedreht liegen. Einige schon eingebaute Teile sind hier ausgeblendet.\nFühre den Stecker zwischen den Naben durch, dann zwischen den Motoren unter dem großen Rahmen hindurch.\nSenke den roten Winkel zwischen den zwei roten Naben ab, eine Noppe vor den Löchern."]
         - page: 77
           plate: droidbot-2-mount-sonar-p77
           hint: ""

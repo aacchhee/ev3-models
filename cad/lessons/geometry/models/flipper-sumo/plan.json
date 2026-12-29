@@ -5984,6 +5984,39 @@
    "optional": 1
   },
   {
+   "id": "turn-over",
+   "sourceStep": "check",
+   "refs": [],
+   "eye": [
+    1,
+    0.3,
+    -0.62
+   ],
+   "text": [
+    [
+     "Put a box or book at least 3 cm high on the table.",
+     "Turn the robot upside down. Lay the EV3 on the box, screen down.",
+     "Let the infrared sensor and its cable hang over the edge."
+    ],
+    [
+     "Legg en eske eller bok som er minst 3 cm høy på bordet.",
+     "Snu roboten opp ned. Legg EV3 på esken med skjermen ned.",
+     "La IR-sensoren og kabelen dens henge utenfor kanten."
+    ],
+    [
+     "Положите на стол коробку или книгу толщиной не меньше 3 см.",
+     "Переверните робота. Положите EV3 на коробку экраном вниз.",
+     "ИК-датчик и его кабель должны свисать за край."
+    ],
+    [
+     "Lege eine Schachtel oder ein Buch auf den Tisch, mindestens 3 cm hoch.",
+     "Drehe den Roboter um. Lege den EV3 mit dem Display nach unten darauf.",
+     "Lass den Infrarotsensor und sein Kabel über die Kante hängen."
+    ]
+   ],
+   "optional": 1
+  },
+  {
    "id": "lift-brick",
    "sourceStep": "check",
    "refs": [],
@@ -5994,23 +6027,23 @@
    ],
    "text": [
     [
-     "Turn the robot upside down. Lay the EV3 screen down on a box or book at least 3 cm high. The infrared sensor must hang over the edge.",
-     "Keep a hand on the EV3 and the cables free. The helper lifts the chassis with its six pins straight up 7 cm and holds it until 110.",
+     "Keep a hand on the EV3 and the cables free.",
+     "The helper lifts the chassis with its six pins straight up 7 cm and holds it until 111.",
      "If a cable tightens, lower the chassis. Unplug only that cable (103–106) and try again."
     ],
     [
-     "Snu roboten opp ned. Legg EV3 med skjermen ned på en eske eller bok som er minst 3 cm høy. IR-sensoren skal henge utenfor kanten.",
-     "Hold en hånd på EV3 og kablene fri. Hjelperen løfter understellet med de seks tappene 7 cm rett opp og holder det til 110.",
+     "Hold en hånd på EV3 og kablene fri.",
+     "Hjelperen løfter understellet med de seks tappene 7 cm rett opp og holder det til 111.",
      "Strammes en kabel? Senk understellet. Løsne bare den pluggen (103–106) og prøv igjen."
     ],
     [
-     "Переверните робота. Положите EV3 экраном вниз на коробку или книгу толщиной не меньше 3 см. ИК-датчик должен висеть за краем.",
-     "Придерживайте EV3 рукой и не прижимайте кабели. Помощник поднимает шасси с шестью штифтами прямо вверх на 7 см и держит до шага 110.",
+     "Придерживайте EV3 рукой и не прижимайте кабели.",
+     "Помощник поднимает шасси с шестью штифтами прямо вверх на 7 см и держит до шага 111.",
      "Кабель натянулся? Опустите шасси. Отсоедините только этот штекер (103–106) и повторите."
     ],
     [
-     "Drehe den Roboter um. Lege den EV3 mit dem Display nach unten auf eine Schachtel oder ein Buch, mindestens 3 cm hoch. Der Infrarotsensor muss über die Kante ragen.",
-     "Halte den EV3 mit einer Hand fest und die Kabel frei. Der Helfer hebt das Fahrgestell mit den sechs Stiften 7 cm gerade an und hält es bis 110.",
+     "Halte den EV3 mit einer Hand fest und die Kabel frei.",
+     "Der Helfer hebt das Fahrgestell mit den sechs Stiften 7 cm gerade an und hält es bis 111.",
      "Spannt ein Kabel, senkt das Fahrgestell. Löst nur diesen Stecker (103–106) und versucht es erneut."
     ]
    ],
@@ -7154,6 +7187,9 @@
     "port": "A",
     "connected": ""
    },
+   "turn-over": {
+    "action": "turn"
+   },
    "lift-brick": {
     "action": "module",
     "out": true
@@ -7350,6 +7386,18 @@
      19
     ]
    ]
-  }
+  },
+  "box": [
+   [
+    -265,
+    -393,
+    -58
+   ],
+   [
+    -27,
+    -293,
+    135
+   ]
+  ]
  }
 }

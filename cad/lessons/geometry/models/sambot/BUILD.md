@@ -224,7 +224,7 @@ Anderson Harayashiki Moreira · [PDF](https://ev3lessons.com/RobotDesigns/instru
 
 **EN** · Fit the tyres to the black rims. Push each wheel up to the red hub with the deep recess facing out. One stud of axle should show inside each recess.
 
-**NB** · Sett dekkene på de svarte felgene. Trykk hvert hjul inntil det røde navet med den dype fordypningen ut. En tapplengde av akslingen skal synes i hver fordypning.
+**NB** · Sett dekkene på de svarte felgene. Trykk hvert hjul inntil det røde navet med den dype fordypningen ut. Én knott av akslingen skal synes i hver fordypning.
 
 **RU** · Наденьте шины на чёрные диски. Наденьте каждое колесо до красной ступицы глубоким углублением наружу. В каждом углублении должен выступать конец оси длиной в одно деление.
 

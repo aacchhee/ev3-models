@@ -1467,9 +1467,9 @@ Für die Fernsteuerung brauchst du die Fernbedienung (72156, auch Infrarotsender
 
 *Baue diese Baugruppe separat.*
 
-1. Schiebe den Block mit dem oberen Loch auf das freie Achsende.
-2. Halte den losen Block bis Schritt 135 senkrecht.
-3. Der nächste Winkel verhindert, dass der Block abrutscht.
+1. Schiebe den Verbinder mit dem oberen Loch auf das freie Achsende.
+2. Halte den losen Verbinder bis Schritt 135 senkrecht.
+3. Der nächste Winkel verhindert, dass der Verbinder abrutscht.
 
 ![Schritt 133](../../studio/guides/lessons/cad-tracked/track3r-step-245.png)
 
@@ -1608,7 +1608,7 @@ Für die Fernsteuerung brauchst du die Fernbedienung (72156, auch Infrarotsender
 
 1. Lege den Arm vor jedem Start waagerecht über den Motor.
 2. Halte die Hände aus dem gesamten Schwenkbereich.
-3. Blick auf die Motorwelle, A langsam 175° im Uhrzeigersinn und zurück.
+3. Teste A langsam 175° im Uhrzeigersinn und zurück, mit Blick auf die Motornabe.
 
 ![Schritt 147](../../studio/guides/lessons/cad-tracked/track3r-step-259.png)
 

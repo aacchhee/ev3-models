@@ -1172,19 +1172,19 @@ Remote control uses the infrared beacon (72156) from the set and two AAA batteri
 
 *Seen from the front.*
 
-1. Turn the robot upside down. Lay the EV3 screen down on a box or book at least 3 cm high. The infrared sensor must hang over the edge.
-2. Keep a hand on the EV3 and the cables free. The helper lifts the chassis with its six pins straight up 7 cm and holds it until 110.
-3. If a cable tightens, lower the chassis. Unplug only that cable (103–106) and try again.
+1. Put a box or book at least 3 cm high on the table.
+2. Turn the robot upside down. Lay the EV3 on the box, screen down.
+3. Let the infrared sensor and its cable hang over the edge.
 
 ![Step 107](../../studio/guides/lessons/cad-tracked/flipper-sumo-step-107.png)
 
 ### Step 108
 
-*Seen from the robot's left side.*
+*Seen from the front.*
 
-1. Press both catches. Lift the lid about 5 cm, clear of the black side beams.
-2. Slide the lid out sideways between the EV3 and the chassis.
-3. Take out all six old AA cells.
+1. Keep a hand on the EV3 and the cables free.
+2. The helper lifts the chassis with its six pins straight up 7 cm and holds it until 111.
+3. If a cable tightens, lower the chassis. Unplug only that cable (103–106) and try again.
 
 ![Step 108](../../studio/guides/lessons/cad-tracked/flipper-sumo-step-108.png)
 
@@ -1192,13 +1192,23 @@ Remote control uses the infrared beacon (72156) from the set and two AAA batteri
 
 *Seen from the robot's left side.*
 
-1. Slide the pack in sideways with its socket at the numbered ports.
-2. Or fit six new AA cells matching + and − and slide the lid in from the side.
-3. Press down until both catches click.
+1. Press both catches. Lift the lid about 5 cm, clear of the black side beams.
+2. Slide the lid out sideways between the EV3 and the chassis.
+3. Take out all six old AA cells.
 
 ![Step 109](../../studio/guides/lessons/cad-tracked/flipper-sumo-step-109.png)
 
 ### Step 110
+
+*Seen from the robot's left side.*
+
+1. Slide the pack in sideways with its socket at the numbered ports.
+2. Or fit six new AA cells matching + and − and slide the lid in from the side.
+3. Press down until both catches click.
+
+![Step 110](../../studio/guides/lessons/cad-tracked/flipper-sumo-step-110.png)
+
+### Step 111
 
 *Seen from the front.*
 
@@ -1206,4 +1216,4 @@ Remote control uses the infrared beacon (72156) from the set and two AAA batteri
 2. Press together. Stand the robot upright.
 3. Refit loose plugs, latches up. A–C from behind, 3 from the front. Check 101.
 
-![Step 110](../../studio/guides/lessons/cad-tracked/flipper-sumo-step-110.png)
+![Step 111](../../studio/guides/lessons/cad-tracked/flipper-sumo-step-111.png)

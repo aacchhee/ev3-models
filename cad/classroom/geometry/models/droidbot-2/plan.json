@@ -2146,22 +2146,22 @@
         [
           "Plug a 25 cm cable into each drive motor.",
           "Mark the left cable B and the right cable C.",
-          "Keep both plugs above the rear frame."
+          "Keep both plugs above the rear bar."
         ],
         [
           "Koble en kabel på 25 cm til hver drivmotor.",
           "Merk venstre kabel B og høyre kabel C.",
-          "Hold begge pluggene over bakrammen."
+          "Hold begge pluggene over den bakre bjelken."
         ],
         [
           "К каждому приводному мотору подключите кабель 25 см.",
           "Пометьте левый кабель B, правый C.",
-          "Оба штекера должны проходить над задней рамой."
+          "Оба штекера должны проходить над задней балкой."
         ],
         [
           "Verbinde jeden Fahrmotor mit einem 25 cm langen Kabel.",
           "Kennzeichne das linke Kabel mit B und das rechte mit C.",
-          "Halte beide Stecker über dem Heckrahmen."
+          "Halte beide Stecker über dem hinteren Balken."
         ]
       ],
       "eye": [
@@ -3944,22 +3944,22 @@
         [
           "Keep the robot upside down. Some fitted parts are hidden here.",
           "Pass the plug between the hubs, then between the motors under the large frame.",
-          "Lower the red bracket behind the motor, one stud forward of the holes."
+          "Lower the red bracket between the two red hubs, one stud forward of the holes."
         ],
         [
           "La roboten ligge opp ned. Noen monterte deler er skjult her.",
           "Før pluggen mellom navene og videre mellom motorene under den store rammen.",
-          "Senk den røde vinkelen bak motoren, én knott foran hullene."
+          "Senk den røde vinkelen mellom de to røde navene, én knott foran hullene."
         ],
         [
           "Оставьте робота дном вверх. Некоторые установленные детали здесь скрыты.",
           "Проведите штекер между ступицами, затем между моторами под большой рамой.",
-          "Опустите красный уголок за мотором на один модуль впереди отверстий."
+          "Опустите красный уголок между двумя красными ступицами, на один модуль впереди отверстий."
         ],
         [
           "Lass den Roboter umgedreht liegen. Einige schon eingebaute Teile sind hier ausgeblendet.",
           "Führe den Stecker zwischen den Naben durch, dann zwischen den Motoren unter dem großen Rahmen hindurch.",
-          "Senke den roten Winkel hinter dem Motor eine Noppe vor den Löchern ab."
+          "Senke den roten Winkel zwischen den zwei roten Naben ab, eine Noppe vor den Löchern."
         ]
       ],
       "eye": [

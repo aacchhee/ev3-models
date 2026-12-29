@@ -239,7 +239,7 @@ Denne tilpasningen endrer byggerekkefølgen og bruker inngang 1 til venstre farg
 
 1. Koble en kabel på 25 cm til hver drivmotor.
 2. Merk venstre kabel B og høyre kabel C.
-3. Hold begge pluggene over bakrammen.
+3. Hold begge pluggene over den bakre bjelken.
 
 ![Trinn 22](../../studio/guides/lessons/cad-tracked/droidbot-2-drive-leads-p29.png)
 
@@ -517,7 +517,7 @@ Denne tilpasningen endrer byggerekkefølgen og bruker inngang 1 til venstre farg
 
 1. La roboten ligge opp ned. Noen monterte deler er skjult her.
 2. Før pluggen mellom navene og videre mellom motorene under den store rammen.
-3. Senk den røde vinkelen bak motoren, én knott foran hullene.
+3. Senk den røde vinkelen mellom de to røde navene, én knott foran hullene.
 
 ![Trinn 53](../../studio/guides/lessons/cad-tracked/droidbot-2-line-up-sonar-p76.png)
 

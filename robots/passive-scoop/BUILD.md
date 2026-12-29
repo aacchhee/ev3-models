@@ -20,7 +20,7 @@ The two fixed arms can push an upright wheel. The sensor above them looks for ta
 - The ultrasonic sensor sits high on an arch and looks over the arms. It can miss low objects.
 - It turns on the spot, because a steel ball holds up the back.
 
-Use the rechargeable battery. Charge it in the EV3 below ports 1–4. To change the six backup AA batteries, remove the rear beam, move both motors apart and lift off the scoop. Leave all cables connected.
+Use the rechargeable battery. Charge it in the EV3 below ports 1–4. To change the six backup AA batteries, remove the rear beam and both grey elbows, move the motors apart and lift off the scoop. Leave all cables connected.
 
 Try a stack at least 40 mm high and under 70 mm wide. A flat tyre can slip under the arms.
 
@@ -40,7 +40,7 @@ De to faste armene kan skyve et stående hjul. Sensoren over dem ser etter høye
 - Ultralydsensoren sitter høyt på en bue og ser over armene. Den kan overse lave ting.
 - Den snur på stedet fordi en stålkule bærer bakenden.
 
-Bruk det oppladbare batteriet. Lad det i EV3-en under portene 1–4. For å bytte de seks AA-batteriene tar du av den bakre bjelken, trekker motorene fra hverandre og løfter av skuffen. La alle kablene sitte i.
+Bruk det oppladbare batteriet. Lad det i EV3-en under portene 1–4. For å bytte de seks AA-batteriene tar du av den bakre bjelken og begge de grå vinkelklossene, trekker motorene fra hverandre og løfter av skuffen. La alle kablene sitte i.
 
 Prøv en stabel som er minst 40 mm høy og under 70 mm bred. Et flattliggende dekk kan gli under armene.
 
@@ -60,7 +60,7 @@ Skyv ting bare forover, og sving forsiktig. De glir ut når roboten rygger.
 - Ультразвуковой датчик стоит на высокой арке и смотрит поверх лап. Низкие предметы он может не заметить.
 - Он разворачивается на месте: сзади его держит стальной шарик.
 
-Используйте аккумулятор. Заряжайте его прямо в EV3 через гнездо под портами 1–4. Для замены шести запасных батареек AA снимите заднюю балку, раздвиньте моторы и снимите лапы. Оставьте все кабели подключёнными.
+Используйте аккумулятор. Заряжайте его прямо в EV3 через гнездо под портами 1–4. Для замены шести запасных батареек AA снимите заднюю балку и оба серых угловых соединителя, раздвиньте моторы и снимите лапы. Оставьте все кабели подключёнными.
 
 Попробуйте стопку высотой от 40 мм и шириной меньше 70 мм. Лежащая плашмя шина может проскользнуть под лапами.
 
@@ -77,10 +77,10 @@ Skyv ting bare forover, og sving forsiktig. De glir ut når roboten rygger.
 Die beiden festen Arme können ein aufrecht stehendes Rad schieben. Der Sensor darüber erkennt hohe Hindernisse.
 
 - Zwei feste Arme schieben ein stehendes Rad. Sie brauchen keinen eigenen Motor.
-- Der Ultraschallsensor sitzt hoch auf einem Turm und schaut über die Arme. Niedrige Dinge kann er übersehen.
+- Der Ultraschallsensor sitzt hoch auf einem Bogen und schaut über die Arme. Niedrige Dinge kann er übersehen.
 - Er dreht auf der Stelle, denn hinten trägt ihn eine Stahlkugel.
 
-Nimm den Akku. Lade ihn im EV3 unter den Anschlüssen 1–4. Zum Wechseln der sechs AA-Batterien nimm den hinteren Balken ab, ziehe die Motoren auseinander und hebe die Schaufel ab. Lass alle Kabel eingesteckt.
+Nimm den Akku. Lade ihn im EV3 unter den Anschlüssen 1–4. Zum Wechseln der sechs AA-Batterien nimm den hinteren Balken und beide grauen Winkelverbinder ab, ziehe die Motoren auseinander und hebe die Schaufel ab. Lass alle Kabel eingesteckt.
 
 Probiere einen Stapel ab 40 mm Höhe und unter 70 mm Breite. Ein flach liegender Reifen kann unter den Armen durchrutschen.
 

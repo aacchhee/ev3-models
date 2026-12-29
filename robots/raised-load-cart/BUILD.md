@@ -14,7 +14,7 @@
 
 **What it can do**
 
-A moving load makes starts and stops an experiment in inertia.
+A load makes starts and stops an experiment in inertia.
 
 - The EV3 is the load. Tall supports hold it high above the wheels.
 - When it brakes hard, it can tip forward. Two small rollers at the front catch it.
@@ -65,7 +65,7 @@ Start sakte, for hard bremsing kan vippe vognen frem på rullene.
 Груз позволяет исследовать инерцию при старте и остановке.
 
 - Грузом служит сам EV3. Высокие опоры держат его над колёсами.
-- При резком торможении она может наклониться вперёд. Её подхватят два маленьких ролика.
+- При резком торможении она может наклониться вперёд. Спереди её подхватят два маленьких ролика.
 - Она разворачивается на месте: сзади её держит стальной шарик.
 
 Лучше использовать аккумулятор. Заряжайте его прямо на тележке через гнездо под портами 1–4. Для замены шести запасных батареек AA снимите верхнюю часть вместе с EV3.
@@ -89,7 +89,7 @@ Start sakte, for hard bremsing kan vippe vognen frem på rullene.
 Mit einer Ladung werden Anfahren und Bremsen zum Versuch über Trägheit.
 
 - Der EV3 selbst ist die Ladung. Hohe Stützen halten ihn weit über den Rädern.
-- Beim starken Bremsen kann er nach vorn kippen. Zwei kleine Rollen fangen ihn auf.
+- Beim starken Bremsen kann er nach vorn kippen. Zwei kleine Rollen vorn fangen ihn auf.
 - Er dreht auf der Stelle, denn hinten trägt ihn eine Stahlkugel.
 
 Nutze am besten den Akku. Lade ihn am Wagen unter den Anschlüssen 1–4. Wenn du ersatzweise sechs AA-Batterien verwendest, hebe zum Wechseln das EV3-Oberteil ab.

@@ -771,7 +771,7 @@ Einen einzelnen Farbsensor montierst du rechts. An Eingang 1 kommt der Berührun
 
 ### Schritt 78
 
-1. Senke den Berührungssensor in die Öffnung des Rahmens, mit dem Knopf nach vorn.
+1. Senke den Berührungssensor in die Öffnung des Werkzeugrahmens, mit dem Knopf nach vorn.
 2. Halte beide Stifte direkt hinter dem vorderen Steg, auf Höhe seiner Löcher.
 3. Halte die Kabel B und C zurück und führe den freien Stecker auf der USB-Seite heraus.
 

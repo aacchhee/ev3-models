@@ -1,4 +1,4 @@
-"""precheck.py YML MODELDIR MODEL... : routine checks of a step guide before an audit (style guide rules 1, 2.6 and 5.5).
+"""precheck.py YML MODELDIR MODEL... : routine checks of a step guide before somebody reads it (style guide rules 1, 2.6 and 5.5).
 
 YML       lessons/ev3lessons.yml of the site; MODELDIR/MODEL/model.ldr holds the 3D model with one 0 STEP per step
 Reports steps with more than 3 lines, long lines, different numbers of lines in the four

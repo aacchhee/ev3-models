@@ -3182,13 +3182,13 @@
 
 ![H25 · 194](../../../../../studio/guides/lessons/cad-tracked/robot-arm-194.png)
 
-**EN** · 1. With the gripper empty, an adult tips the robot and holds it by the EV3 and motor A until step 196.<br>2. A helper pulls the white beam straight off, together with its two red feet.<br>3. If a pin comes along, leave it in the beam.
+**EN** · 1. With the gripper empty, an adult tips the robot and holds it by the EV3 and motor A until step 196.<br>2. A helper pulls the white beam under the numbered ports straight off, together with its two red feet.<br>3. If a pin comes along, leave it in the beam.
 
-**NB** · 1. Med tom klo vipper en voksen roboten og holder den i EV3 og motor A til trinn 196.<br>2. En hjelper drar den hvite bjelken rett av sammen med de to røde føttene.<br>3. Hvis en pinne følger med, skal den bli sittende i bjelken.
+**NB** · 1. Med tom klo vipper en voksen roboten og holder den i EV3 og motor A til trinn 196.<br>2. En hjelper drar den hvite bjelken under tallportene rett av sammen med de to røde føttene.<br>3. Hvis en pinne følger med, skal den bli sittende i bjelken.
 
-**RU** · 1. При пустом захвате взрослый наклоняет робота и держит его за EV3 и мотор A до шага 196.<br>2. Помощник без перекоса снимает белую балку вместе с двумя красными ножками.<br>3. Если вместе с балкой вышел штифт, оставьте его в ней.
+**RU** · 1. При пустом захвате взрослый наклоняет робота и держит его за EV3 и мотор A до шага 196.<br>2. Помощник без перекоса снимает белую балку под цифровыми портами вместе с двумя красными ножками.<br>3. Если вместе с балкой вышел штифт, оставьте его в ней.
 
-**DE** · 1. Bei leerem Greifer kippt ein Erwachsener den Roboter und hält ihn bis Schritt 196 am EV3 und an Motor A.<br>2. Ein Helfer zieht den weißen Balken mit den beiden roten Füßen gerade ab.<br>3. Kommt ein Stift mit, lass ihn im Balken stecken.
+**DE** · 1. Bei leerem Greifer kippt ein Erwachsener den Roboter und hält ihn bis Schritt 196 am EV3 und an Motor A.<br>2. Ein Helfer zieht den weißen Balken unter den Zahlenanschlüssen mit den beiden roten Füßen gerade ab.<br>3. Kommt ein Stift mit, lass ihn im Balken stecken.
 
 <a id="step-195"></a>
 
@@ -3210,10 +3210,10 @@
 
 ![H25 · 196](../../../../../studio/guides/lessons/cad-tracked/robot-arm-196.png)
 
-**EN** · 1. Push the white beam and its two red feet back on, as in step 194.<br>2. Set the robot down on all eight feet.<br>3. Before the next test, start again at step 184.
+**EN** · 1. Push the white beam and its two red feet back on under the numbered ports, as in step 194.<br>2. Set the robot down on all eight feet.<br>3. Before the next test, start again at step 184.
 
-**NB** · 1. Trykk den hvite bjelken med de to røde føttene på igjen, som i trinn 194.<br>2. Sett roboten ned på alle åtte føttene.<br>3. Før neste test begynner du igjen på trinn 184.
+**NB** · 1. Trykk den hvite bjelken med de to røde føttene på igjen under tallportene, som i trinn 194.<br>2. Sett roboten ned på alle åtte føttene.<br>3. Før neste test begynner du igjen på trinn 184.
 
-**RU** · 1. Установите белую балку с двумя красными ножками обратно, как на шаге 194.<br>2. Поставьте робота на все восемь ножек.<br>3. Перед следующей проверкой начните снова с шага 184.
+**RU** · 1. Установите белую балку с двумя красными ножками обратно под цифровые порты, как на шаге 194.<br>2. Поставьте робота на все восемь ножек.<br>3. Перед следующей проверкой начните снова с шага 184.
 
-**DE** · 1. Drücke den weißen Balken mit den beiden roten Füßen wieder auf, wie in Schritt 194.<br>2. Stell den Roboter auf alle acht Füße.<br>3. Beginne vor dem nächsten Test wieder bei Schritt 184.
+**DE** · 1. Drücke den weißen Balken mit den beiden roten Füßen wieder unter die Zahlenanschlüsse, wie in Schritt 194.<br>2. Stell den Roboter auf alle acht Füße.<br>3. Beginne vor dem nächsten Test wieder bei Schritt 184.

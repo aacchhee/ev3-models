@@ -596,13 +596,13 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **RU**
 
-1. Положите средний мотор с вилками на стол выступами вверх.
+1. Положите центральный мотор с вилками на стол выступами вверх.
 2. Опустите раму на выступы сверху мотора.
 3. Рама останется незакреплённой, пока задняя балка не соединит моторы на шаге 62.
 
 **DE**
 
-1. Lege den mittleren Motor samt Gabeln mit den Laschen nach oben auf den Tisch.
+1. Lege den Motor in der Mitte samt Gabeln auf den Tisch, die Laschen nach oben.
 2. Senke den Rahmen über die Laschen oben am Motor.
 3. Der Rahmen bleibt lose, bis der hintere Balken die Motoren in Schritt 62 verbindet.
 
@@ -2419,13 +2419,13 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 **RU**
 
 1. Подключите к крайним моторам по кабелю длиной 35 см.
-2. К среднему мотору подключите кабель длиной 25 см.
+2. К центральному мотору подключите кабель длиной 25 см.
 3. На шагах 87 и 88 штекеры моторов показаны без кабелей.
 
 **DE**
 
 1. Stecke je ein 35 cm langes Kabel in die beiden äußeren Motoren.
-2. Stecke ein 25 cm langes Kabel in den mittleren Motor.
+2. Stecke ein 25 cm langes Kabel in den Motor in der Mitte.
 3. In Schritt 87 und 88 siehst du die Motorstecker ohne Kabel.
 
 ### 88 / 94
@@ -2446,13 +2446,13 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **RU**
 
-1. Подключите средний мотор к A.
+1. Подключите центральный мотор к A.
 2. Подключите левый мотор к B.
 3. Подключите правый мотор к C.
 
 **DE**
 
-1. Verbinde den mittleren Motor mit A.
+1. Verbinde den Motor in der Mitte mit A.
 2. Verbinde den linken Motor mit B.
 3. Verbinde den rechten Motor mit C.
 

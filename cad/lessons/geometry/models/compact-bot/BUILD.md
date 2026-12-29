@@ -52,7 +52,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 ## Middle motor and ball · Midtmotor og kule · Центральный мотор и шар · Motor in der Mitte und Kugel
 
-### 1 / 63
+### 1 / 64
 
 | <img src="../../../../../studio/guides/own/parts/95658-15.webp" alt="95658-15" width="72"> | <img src="../../../../../studio/guides/own/parts/87083-72.webp" alt="87083-72" width="72"> |
 |:---:|:---:|
@@ -80,11 +80,11 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 **DE**
 
-1. Drehe die rote Nabe des mittleren Motors zu dir.
+1. Drehe die rote Nabe des Motors in der Mitte zu dir.
 2. Schiebe die 4L-Achse von der rechten Roboterseite ein, bis der Anschlag die Nabe berührt.
 3. Schritt 3 sichert die Achse.
 
-### 2 / 63
+### 2 / 64
 
 | <img src="../../../../../studio/guides/own/parts/2780-0.webp" alt="2780-0" width="72"> |
 |:---:|
@@ -108,7 +108,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 1. Stecke von der rechten Roboterseite je einen schwarzen Stift vor und hinter der Achse ein.
 
-### 3 / 63
+### 3 / 64
 
 | <img src="../../../../../studio/guides/own/parts/32523-0.webp" alt="32523-0" width="72"> |
 |:---:|
@@ -136,7 +136,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 1. Drücke den schwarzen Balken mit 3 Löchern auf die zwei Stifte.
 2. Er verdeckt den Anschlag, so kann die Achse nicht herausrutschen.
 
-### 4 / 63
+### 4 / 64
 
 | <img src="../../../../../studio/guides/own/parts/42003-72.webp" alt="42003-72" width="72"> | <img src="../../../../../studio/guides/own/parts/6558-1.webp" alt="6558-1" width="72"> |
 |:---:|:---:|
@@ -164,7 +164,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 1. Halte den dunkelgrauen Block mit dem Kreuzloch nach vorn.
 2. Stecke von der linken Roboterseite einen langen blauen Stift mit dem kurzen Ende zuerst ins mittlere Loch.
 
-### 5 / 63
+### 5 / 64
 
 | <img src="../../../../../studio/guides/own/parts/42003-72.webp" alt="42003-72" width="72"> |
 |:---:|
@@ -196,7 +196,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 2. Drücke den zweiten Block von der linken Roboterseite auf.
 3. Die Blöcke lassen sich bis Schritt 6 noch drehen.
 
-### 6 / 63
+### 6 / 64
 
 | <img src="../../../../../studio/guides/own/parts/4519-71.webp" alt="4519-71" width="72"> |
 |:---:|
@@ -208,27 +208,27 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 1. From the robot’s left, push the 3L axle into the block’s rear hole.
 2. Turn the axle to fit the cross hole in the motor bracket.
-3. Push it through to the far side of the second block.
+3. Push it through to the far side of the right block.
 
 **NB**
 
 1. Skyv 3L-akslingen inn i det bakre hullet i blokken fra robotens venstre side.
 2. Vri akslingen så den passer i krysshullet i motorbraketten.
-3. Skyv den helt gjennom den andre blokken.
+3. Skyv den helt gjennom den høyre blokken.
 
 **RU**
 
 1. С левой стороны робота вставьте ось 3L в заднее отверстие блока.
 2. Поверните ось, чтобы она вошла в крестообразное отверстие кронштейна мотора.
-3. Продвиньте ось до дальнего края второго блока.
+3. Продвиньте ось до дальнего края правого блока.
 
 **DE**
 
 1. Schiebe die 3L-Achse von der linken Roboterseite ins hintere Loch des Blocks.
 2. Drehe sie passend zum Kreuzloch der Motorhalterung.
-3. Schiebe sie bis zur Außenseite des zweiten Blocks durch.
+3. Schiebe sie bis zur Außenseite des rechten Blocks durch.
 
-### 7 / 63
+### 7 / 64
 
 | <img src="../../../../../studio/guides/own/parts/41239-71.webp" alt="41239-71" width="72"> | <img src="../../../../../studio/guides/own/parts/55013-72.webp" alt="55013-72" width="72"> |
 |:---:|:---:|
@@ -260,7 +260,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 2. Schiebe je eine 8L-Achse bis zum Anschlag ins letzte Loch eines grauen Balkens mit 13 Löchern.
 3. Die Achsen können noch rutschen, bis du in Schritt 21 und 23 die Buchsen aufsteckst.
 
-### 8 / 63
+### 8 / 64
 
 | <img src="../../../../../studio/guides/own/parts/2780-0.webp" alt="2780-0" width="72"> |
 |:---:|
@@ -288,7 +288,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 1. Stecke in jeden Balken zwei schwarze Stifte, in die Löcher 8 und 10, auf der Seite, auf der die Achse herausragt.
 2. Das Loch mit der Achse ist Nummer 1.
 
-### 9 / 63
+### 9 / 64
 
 | <img src="../../../../../studio/guides/own/parts/2780-0.webp" alt="2780-0" width="72"> |
 |:---:|
@@ -320,7 +320,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 2. Zähle wieder von der Achse aus.
 3. Stecke in jeden Balken vier schwarze Stifte, in die Löcher 3, 5, 11 und 13.
 
-### 10 / 63
+### 10 / 64
 
 ![10](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-10.png)
 
@@ -348,7 +348,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 2. Drücke den Träger rechts an den Motor in der Mitte.
 3. Stifte 3 und 5 kommen in die äußeren Löcher der unteren Halterung.
 
-### 11 / 63
+### 11 / 64
 
 | <img src="../../../../../studio/guides/own/parts/32524-71.webp" alt="32524-71" width="72"> | <img src="../../../../../studio/guides/own/parts/6558-1.webp" alt="6558-1" width="72"> |
 |:---:|:---:|
@@ -380,7 +380,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 2. Zähle am grauen Balken mit 7 Löchern von hinten.
 3. Stecke von der linken Roboterseite zwei lange blaue Stifte mit den kurzen Enden zuerst in Loch 1 und 3.
 
-### 12 / 63
+### 12 / 64
 
 | <img src="../../../../../studio/guides/own/parts/92911-72.webp" alt="92911-72" width="72"> |
 |:---:|
@@ -408,7 +408,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 1. Schiebe die Schale mit der Öffnung nach unten auf den Stiften bis an den Balken.
 2. Für Schritt 13 bleibt von jedem Stift eine Lochlänge frei.
 
-### 13 / 63
+### 13 / 64
 
 | <img src="../../../../../studio/guides/own/parts/32524-71.webp" alt="32524-71" width="72"> |
 |:---:|
@@ -432,7 +432,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 1. Drücke von der anderen Seite einen zweiten Balken mit 7 Löchern auf die blauen Stifte.
 
-### 14 / 63
+### 14 / 64
 
 | <img src="../../../../../studio/guides/own/parts/99948-494.webp" alt="99948-494" width="72"> |
 |:---:|
@@ -460,7 +460,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 1. Drücke die Stahlkugel aus dem Set von unten in die Schale, bis sie einrastet.
 2. Sie muss frei rollen.
 
-### 15 / 63
+### 15 / 64
 
 ![15](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-15.png)
 
@@ -488,7 +488,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 2. Sie kommen in das erste und dritte Loch von vorn.
 3. Die Kugel sitzt ganz hinten.
 
-### 16 / 63
+### 16 / 64
 
 ![16](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-16.png)
 
@@ -518,7 +518,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 ## The two drive motors · De to drivmotorene · Два приводных мотора · Die zwei Antriebsmotoren
 
-### 17 / 63
+### 17 / 64
 
 | <img src="../../../../../studio/guides/own/parts/40490-71.webp" alt="40490-71" width="72"> | <img src="../../../../../studio/guides/own/parts/2780-0.webp" alt="2780-0" width="72"> |
 |:---:|:---:|
@@ -546,7 +546,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 1. Baue auf dem Tisch zwei obere Balken.
 2. Stecke auf einer Seite eines grauen Balkens mit 9 Löchern vier schwarze Stifte in die Löcher 1, 2, 6 und 8 von vorn.
 
-### 18 / 63
+### 18 / 64
 
 | <img src="../../../../../studio/guides/own/parts/42003-72.webp" alt="42003-72" width="72"> |
 |:---:|
@@ -578,7 +578,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 2. Drücke auf die zwei vorderen Stifte jedes Balkens einen dunkelgrauen Kreuzblock.
 3. Sein senkrechtes Kreuzloch steht vorn heraus.
 
-### 19 / 63
+### 19 / 64
 
 | <img src="../../../../../studio/guides/own/parts/95658-15.webp" alt="95658-15" width="72"> |
 |:---:|
@@ -610,7 +610,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 2. Drücke die beiden hinteren Stifte jedes Balkens von innen in die äußeren Löcher der oberen Halterung.
 3. Stütze die Motoren beim Einbau in Schritt 20 und 22 ab.
 
-### 20 / 63
+### 20 / 64
 
 ![20](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-20.png)
 
@@ -638,7 +638,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 2. Drehe die rote Nabe etwas, bis ihr Kreuzloch auf die Achse passt.
 3. Drücke den Motor ganz an den Balken.
 
-### 21 / 63
+### 21 / 64
 
 | <img src="../../../../../studio/guides/own/parts/6590-71.webp" alt="6590-71" width="72"> |
 |:---:|
@@ -666,7 +666,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 1. Ziehe die Achse nach außen, bis ihr Anschlag am Balken anliegt.
 2. Halte sie dort fest und schiebe eine graue Buchse auf, bis zur Nabe.
 
-### 22 / 63
+### 22 / 64
 
 ![22](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-22.png)
 
@@ -690,7 +690,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 1. Schiebe den rechten Motor genauso auf die Achse und die zwei Stifte des rechten Balkens.
 2. Drücke den Motor ganz an den Balken.
 
-### 23 / 63
+### 23 / 64
 
 | <img src="../../../../../studio/guides/own/parts/6590-71.webp" alt="6590-71" width="72"> |
 |:---:|
@@ -720,7 +720,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 ## Crossbeams · Tverrbjelker · Поперечные балки · Querbalken
 
-### 24 / 63
+### 24 / 64
 
 | <img src="../../../../../studio/guides/own/parts/2780-0.webp" alt="2780-0" width="72"> |
 |:---:|
@@ -748,7 +748,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 1. Stecke hinten in jeden Antriebsmotor zwei schwarze Stifte, unter der Kabelbuchse.
 2. Nimm die zwei äußeren Löcher der unteren Reihe.
 
-### 25 / 63
+### 25 / 64
 
 | <img src="../../../../../studio/guides/own/parts/32525-71.webp" alt="32525-71" width="72"> |
 |:---:|
@@ -776,7 +776,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 1. Drücke einen grauen Balken mit 11 Löchern mit den Löchern 1, 3, 9 und 11 auf die vier Stifte.
 2. Er liegt auf den langen Balken und verbindet die beiden Motoren.
 
-### 26 / 63
+### 26 / 64
 
 | <img src="../../../../../studio/guides/own/parts/43093-1.webp" alt="43093-1" width="72"> |
 |:---:|
@@ -800,7 +800,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 1. Stecke von oben einen blauen Achsstift mit dem Kreuzende zuerst in jedes Kreuzloch.
 
-### 27 / 63
+### 27 / 64
 
 | <img src="../../../../../studio/guides/own/parts/32278-15.webp" alt="32278-15" width="72"> |
 |:---:|
@@ -830,7 +830,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 ## Rear frame · Ramme bak · Задняя рама · Hinterer Rahmen
 
-### 28 / 63
+### 28 / 64
 
 | <img src="../../../../../studio/guides/own/parts/55615-71.webp" alt="55615-71" width="72"> | <img src="../../../../../studio/guides/own/parts/6558-1.webp" alt="6558-1" width="72"> |
 |:---:|:---:|
@@ -858,7 +858,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 1. Baue die Seitenträger auf dem Tisch, zuerst den linken.
 2. Stecke von der Seite mit den zwei Stiften einen langen blauen Stift mit dem kurzen Ende zuerst ins Loch dazwischen.
 
-### 29 / 63
+### 29 / 64
 
 | <img src="../../../../../studio/guides/own/parts/32525-71.webp" alt="32525-71" width="72"> |
 |:---:|
@@ -869,24 +869,24 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 **EN**
 
 1. From the outside, press the grey 11-hole beam onto the three pins using holes 1, 2 and 3 from the rear.
-2. One hole’s length of the blue pin sticks out for step 51.
+2. One hole’s length of the blue pin sticks out for step 52.
 
 **NB**
 
 1. Trykk den grå bjelken med 11 hull på de tre pinnene utenfra i hull 1, 2 og 3 bakfra.
-2. Den blå pinnen stikker ut én hullengde til trinn 51.
+2. Den blå pinnen stikker ut én hullengde til trinn 52.
 
 **RU**
 
 1. Снаружи наденьте серую балку на 11 отверстий на три штифта через отверстия 1, 2 и 3, считая сзади.
-2. Синий штифт выступает на одно отверстие для шага 51.
+2. Синий штифт выступает на одно отверстие для шага 52.
 
 **DE**
 
 1. Drücke den grauen Balken mit 11 Löchern von außen mit Loch 1, 2 und 3 von hinten auf die drei Stifte.
-2. Der blaue Stift steht für Schritt 51 eine Lochlänge über.
+2. Der blaue Stift steht für Schritt 52 eine Lochlänge über.
 
-### 30 / 63
+### 30 / 64
 
 | <img src="../../../../../studio/guides/own/parts/55615-71.webp" alt="55615-71" width="72"> | <img src="../../../../../studio/guides/own/parts/32525-71.webp" alt="32525-71" width="72"> |
 |:---:|:---:|
@@ -910,7 +910,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 1. Drücke die zweite Ecke ohne blauen Stift in die Löcher 1 und 3 des rechten Balkens.
 
-### 31 / 63
+### 31 / 64
 
 | <img src="../../../../../studio/guides/own/parts/2780-0.webp" alt="2780-0" width="72"> |
 |:---:|
@@ -934,7 +934,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 1. Stecke auf der Innenseite jedes Balkens zwei schwarze Stifte in die Löcher 9 und 11 von hinten.
 
-### 32 / 63
+### 32 / 64
 
 | <img src="../../../../../studio/guides/own/parts/2780-0.webp" alt="2780-0" width="72"> |
 |:---:|
@@ -958,7 +958,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 1. Stecke auf der Außenseite jedes Balkens einen schwarzen Stift in Loch 4 von hinten.
 
-### 33 / 63
+### 33 / 64
 
 ![33](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-33.png)
 
@@ -986,7 +986,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 2. Die zwei vorderen Stifte jedes Balkens kommen in die zwei äußeren Löcher der Halterung unter dem Motor.
 3. Die Eckstücke zeigen hinten zueinander.
 
-### 34 / 63
+### 34 / 64
 
 | <img src="../../../../../studio/guides/own/parts/41239-71.webp" alt="41239-71" width="72"> |
 |:---:|
@@ -1016,7 +1016,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 ## Brick and legs · EV3-klossen og beina · Блок EV3, ножки и опоры · EV3-Stein und Beine
 
-### 35 / 63
+### 35 / 64
 
 | <img src="../../../../../studio/guides/own/parts/32526-15.webp" alt="32526-15" width="72"> | <img src="../../../../../studio/guides/own/parts/2780-0.webp" alt="2780-0" width="72"> | <img src="../../../../../studio/guides/own/parts/43093-1.webp" alt="43093-1" width="72"> |
 |:---:|:---:|:---:|
@@ -1048,7 +1048,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 2. Stecke von innen einen schwarzen Stift ins oberste Loch.
 3. Stecke von derselben Seite einen blauen Achsstift mit dem runden Ende zuerst ins Loch darunter.
 
-### 36 / 63
+### 36 / 64
 
 | <img src="../../../../../studio/guides/own/parts/32526-15.webp" alt="32526-15" width="72"> | <img src="../../../../../studio/guides/own/parts/2780-0.webp" alt="2780-0" width="72"> | <img src="../../../../../studio/guides/own/parts/43093-1.webp" alt="43093-1" width="72"> | <img src="../../../../../studio/guides/own/parts/6558-1.webp" alt="6558-1" width="72"> |
 |:---:|:---:|:---:|:---:|
@@ -1060,27 +1060,27 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 1. Mirror the left support for the right side, inserting both pins from the inside again.
 2. From the same side, push a long blue pin into the last hole of the short arm, short end first.
-3. Set both supports aside for steps 51 and 53.
+3. Set both supports aside for steps 52 and 54.
 
 **NB**
 
 1. Speilvend venstre støtte for høyre side og sett pinnene inn fra innsiden.
 2. Skyv inn en lang blå pinne fra samme side i det siste hullet på den korte armen, kort ende først.
-3. Spar støttene til trinn 51 og 53.
+3. Spar støttene til trinn 52 og 54.
 
 **RU**
 
 1. Соберите правую опору зеркально левой, снова вставляя оба штифта изнутри.
 2. С той же стороны вставьте длинный синий штифт коротким концом в крайнее отверстие короткого плеча.
-3. Отложите обе опоры до шагов 51 и 53.
+3. Отложите обе опоры до шагов 52 и 54.
 
 **DE**
 
 1. Baue die rechte Stütze spiegelbildlich zur linken und stecke beide Stifte wieder von innen ein.
 2. Stecke von derselben Seite einen langen blauen Stift mit dem kurzen Ende zuerst ins letzte Loch des kurzen Arms.
-3. Lege beide Stützen für Schritt 51 und 53 beiseite.
+3. Lege beide Stützen für Schritt 52 und 54 beiseite.
 
-### 37 / 63
+### 37 / 64
 
 | <img src="../../../../../studio/guides/own/parts/95646-15.webp" alt="95646-15" width="72"> | <img src="../../../../../studio/guides/own/parts/2780-0.webp" alt="2780-0" width="72"> |
 |:---:|:---:|
@@ -1112,7 +1112,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 2. Blick von hinten, Bildschirm oben, Ports A–D vorn.
 3. Stecke von links schwarze Stifte in Loch 2 und 3 der oberen vorderen Reihe, von vorn gezählt.
 
-### 38 / 63
+### 38 / 64
 
 | <img src="../../../../../studio/guides/own/parts/32523-4.webp" alt="32523-4" width="72"> | <img src="../../../../../studio/guides/own/parts/6558-1.webp" alt="6558-1" width="72"> |
 |:---:|:---:|
@@ -1144,7 +1144,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 2. Sonst schiebe von links zwei lange blaue Stifte mit den langen Enden zuerst durch die beiden hinteren Löcher des roten Balkens.
 3. Nimm die obere hintere Reihe und geh zu Schritt 42.
 
-### 39 / 63
+### 39 / 64
 
 | <img src="../../../../../studio/guides/own/parts/2780-0.webp" alt="2780-0" width="72"> | <img src="../../../../../studio/guides/own/parts/6558-1.webp" alt="6558-1" width="72"> |
 |:---:|:---:|
@@ -1176,7 +1176,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 2. Stecke von links einen schwarzen Stift in Loch 1.
 3. Stecke von derselben Seite einen langen blauen Stift mit dem kurzen Ende zuerst in Loch 3.
 
-### 40 / 63
+### 40 / 64
 
 | <img src="../../../../../studio/guides/own/parts/99380-15.webp" alt="99380-15" width="72"> |
 |:---:|
@@ -1208,7 +1208,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 2. Die Pfeile zeigen nach oben, die Kabelbuchse nach hinten.
 3. Der blaue Stift steht für Schritt 42 eine Lochlänge über.
 
-### 41 / 63
+### 41 / 64
 
 | <img src="../../../../../studio/guides/own/parts/43093-1.webp" alt="43093-1" width="72"> |
 |:---:|
@@ -1232,7 +1232,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 1. Stecke von links einen blauen Achsstift mit dem Kreuzende zuerst ins mittlere Loch des Gyrosensors.
 
-### 42 / 63
+### 42 / 64
 
 | <img src="../../../../../studio/guides/own/parts/32009-15.webp" alt="32009-15" width="72"> |
 |:---:|
@@ -1264,7 +1264,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 2. Setze beide weißen linken Beine mit den kurzen Enden zueinander an.
 3. Drücke die runden Löcher auf die Stifte, vorn auf die schwarzen und hinten auf die blauen.
 
-### 43 / 63
+### 43 / 64
 
 | <img src="../../../../../studio/guides/own/parts/2780-0.webp" alt="2780-0" width="72"> |
 |:---:|
@@ -1292,7 +1292,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 1. Drehe den Stein, sodass du seine rechte Seite siehst.
 2. Stecke in der vorderen Gruppe wieder schwarze Stifte in Loch 2 und 3 von vorn.
 
-### 44 / 63
+### 44 / 64
 
 | <img src="../../../../../studio/guides/own/parts/32523-4.webp" alt="32523-4" width="72"> | <img src="../../../../../studio/guides/own/parts/6558-1.webp" alt="6558-1" width="72"> |
 |:---:|:---:|
@@ -1320,7 +1320,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 1. Halte den roten Balken mit 3 Löchern an die hintere Gruppe.
 2. Schiebe von rechts zwei lange blaue Stifte mit den langen Enden zuerst durch die beiden hinteren Löcher in den Stein.
 
-### 45 / 63
+### 45 / 64
 
 | <img src="../../../../../studio/guides/own/parts/32009-15.webp" alt="32009-15" width="72"> |
 |:---:|
@@ -1348,7 +1348,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 1. Drücke die zwei rechten Beine genauso auf.
 2. Das Vorderbein kommt auf die schwarzen Stifte, das Hinterbein auf die blauen.
 
-### 46 / 63
+### 46 / 64
 
 | <img src="../../../../../studio/guides/own/parts/11145-0.webp" alt="11145-0" width="72"> |
 |:---:|
@@ -1358,29 +1358,29 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 **EN**
 
-1. With the latch up, plug a 25 cm cable into the middle motor. It goes to port A in step 58.
+1. With the latch up, plug a 25 cm cable into the middle motor. It goes to port A in step 59.
 2. Leave the free end behind the motor for now.
 3. Steps 46 and 47 show the plugs without the cables.
 
 **NB**
 
-1. Sett en kabel på 25 cm i midtmotoren med låsetappen opp. Den skal i port A i trinn 58.
+1. Sett en kabel på 25 cm i midtmotoren med låsetappen opp. Den skal i port A i trinn 59.
 2. La den frie enden ligge bak motoren foreløpig.
 3. Trinn 46 og 47 viser pluggene uten kablene.
 
 **RU**
 
-1. Вставьте кабель 25 см в центральный мотор защёлкой вверх. На шаге 58 он пойдёт в порт A.
+1. Вставьте кабель 25 см в центральный мотор защёлкой вверх. На шаге 59 он пойдёт в порт A.
 2. Пока оставьте свободный конец позади мотора.
 3. На шагах 46 и 47 штекеры показаны без кабелей.
 
 **DE**
 
-1. Stecke ein 25-cm-Kabel mit der Rastnase nach oben in den Motor in der Mitte. In Schritt 58 kommt es in Port A.
+1. Stecke ein 25-cm-Kabel mit der Rastnase nach oben in den Motor in der Mitte. In Schritt 59 kommt es in Port A.
 2. Lass das freie Ende zunächst hinter dem Motor liegen.
 3. In Schritt 46 und 47 siehst du die Stecker ohne Kabel.
 
-### 47 / 63
+### 47 / 64
 
 | <img src="../../../../../studio/guides/own/parts/11145-0.webp" alt="11145-0" width="72"> |
 |:---:|
@@ -1408,97 +1408,125 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 1. Stecke in jeden Antriebsmotor ein 25-cm-Kabel mit der Rastnase nach oben.
 2. Das Kabel vom linken Motor ist B. Das Kabel vom rechten Motor ist C.
 
-### 48 / 63
+### 48 / 64
 
 ![48](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-48.png)
 
 **EN**
 
-1. Run A from the middle motor and B from the left motor forward over the left motor. Run C over the right motor.
-2. A passes under B, then lies to the left of it. Lay the cables flat, not on top of the middle motor and clear of the wheels.
-3. Leave the plugs loose at the front until step 58. From the robot’s left they are A, B and C.
+1. Run A from the middle motor and B from the left motor forward over the left motor.
+2. A passes under B, then lies to the left of it.
+3. The next step adds C.
 
 **NB**
 
-1. Legg A fra midtmotoren og B fra venstre motor fremover over venstre motor. Legg C over høyre motor.
-2. A går under B og ligger så til venstre for den. Legg kablene flatt, ikke oppå midtmotoren og unna hjulene.
-3. La pluggene være løse foran til trinn 58. Fra robotens venstre side er de A, B og C.
+1. Legg A fra midtmotoren og B fra venstre motor fremover over venstre motor.
+2. A går under B og ligger så til venstre for den.
+3. C kommer i neste trinn.
 
 **RU**
 
-1. Проведите A от центрального мотора и B от левого мотора вперёд поверх левого мотора. C проведите поверх правого.
-2. A проходит под B, а дальше лежит левее. Уложите кабели плашмя, не на центральный мотор и в стороне от колёс.
-3. До шага 58 оставьте штекеры спереди свободными. С левой стороны робота они идут так: A, B, C.
+1. Проведите A от центрального мотора и B от левого мотора вперёд поверх левого мотора.
+2. A проходит под B, а дальше лежит левее.
+3. C будет на следующем шаге.
 
 **DE**
 
-1. Führe A vom mittleren Motor und B vom linken Motor über den linken Motor nach vorn. Führe C über den rechten Motor.
-2. A läuft unter B durch und liegt dann links davon. Lege die Kabel flach, nicht auf den mittleren Motor und fern von den Rädern.
-3. Lass die Stecker bis Schritt 58 vorn lose. Von der linken Seite des Roboters aus sind es A, B und C.
+1. Führe A vom Motor in der Mitte und B vom linken Motor über den linken Motor nach vorn.
+2. A läuft unter B durch und liegt dann links davon.
+3. C folgt im nächsten Schritt.
 
-### 49 / 63
+### 49 / 64
 
 ![49](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-49.png)
 
 **EN**
 
-1. Lower the brick with ports A–D forward and the cables between the legs.
-2. Fit the front legs outside the motor brackets without pinching the cables.
-3. Hold the brick for steps 50–53 (cables hidden in steps 50–58).
+1. Run C from the right motor forward over that motor.
+2. Lay all three cables flat, not on top of the middle motor and clear of the wheels.
+3. Leave the plugs loose at the front until step 59. From the robot’s left they are A, B and C.
 
 **NB**
 
-1. Senk klossen med portene A–D forover og kablene mellom beina.
-2. Sett forbeina utenpå motorbrakettene uten å klemme kablene.
-3. Hold klossen fast i trinn 50–53 (kablene er skjult i trinn 50–58).
+1. Legg C fra høyre motor fremover over den motoren.
+2. Legg alle tre kablene flatt, ikke oppå midtmotoren og unna hjulene.
+3. La pluggene være løse foran til trinn 59. Fra robotens venstre side er de A, B og C.
 
 **RU**
 
-1. Опустите блок портами A–D вперёд, оставив кабели между ножками.
-2. Поставьте передние ножки снаружи кронштейнов моторов, не прижав кабели.
-3. Придерживайте блок на шагах 50–53 (кабели не показаны на шагах 50–58).
+1. Проведите C от правого мотора вперёд поверх него.
+2. Уложите все три кабеля плашмя, не на центральный мотор и в стороне от колёс.
+3. До шага 59 оставьте штекеры спереди свободными. С левой стороны робота они идут так: A, B, C.
 
 **DE**
 
-1. Senke den Stein mit den Ports A–D nach vorn und den Kabeln zwischen den Beinen ab.
-2. Setze die Vorderbeine außen an die Motorhalterungen, ohne die Kabel einzuklemmen.
-3. Halte den Stein bei Schritt 50–53 fest (Kabel in Schritt 50–58 ausgeblendet).
+1. Führe C vom rechten Motor über diesen Motor nach vorn.
+2. Lege alle drei Kabel flach, nicht auf den Motor in der Mitte und fern von den Rädern.
+3. Lass die Stecker bis Schritt 59 vorn lose. Von der linken Seite des Roboters aus sind es A, B und C.
 
-### 50 / 63
-
-| <img src="../../../../../studio/guides/own/parts/6587-28.webp" alt="6587-28" width="72"> |
-|:---:|
-| **1×**<br>![3](../badges/3.svg) |
+### 50 / 64
 
 ![50](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-50.png)
 
 **EN**
 
+1. Lower the brick with ports A–D forward and the cables between the legs.
+2. Fit the front legs outside the motor brackets without pinching the cables.
+3. Hold the brick for steps 51–54 (cables hidden in steps 51–59).
+
+**NB**
+
+1. Senk klossen med portene A–D forover og kablene mellom beina.
+2. Sett forbeina utenpå motorbrakettene uten å klemme kablene.
+3. Hold klossen fast i trinn 51–54 (kablene er skjult i trinn 51–59).
+
+**RU**
+
+1. Опустите блок портами A–D вперёд, оставив кабели между ножками.
+2. Поставьте передние ножки снаружи кронштейнов моторов, не прижав кабели.
+3. Придерживайте блок на шагах 51–54 (кабели не показаны на шагах 51–59).
+
+**DE**
+
+1. Senke den Stein mit den Ports A–D nach vorn und den Kabeln zwischen den Beinen ab.
+2. Setze die Vorderbeine außen an die Motorhalterungen, ohne die Kabel einzuklemmen.
+3. Halte den Stein bei Schritt 51–54 fest (Kabel in Schritt 51–59 ausgeblendet).
+
+### 51 / 64
+
+| <img src="../../../../../studio/guides/own/parts/6587-28.webp" alt="6587-28" width="72"> |
+|:---:|
+| **1×**<br>![3](../badges/3.svg) |
+
+![51](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-51.png)
+
+**EN**
+
 1. Push a dark tan 3-long axle with a stud into the left front leg from outside.
 2. It goes through the bottom hole of the leg, the motor bracket and the grey beam.
-3. Leave the stud outside for removal in step 61.
+3. Leave the stud outside for removal in step 62.
 
 **NB**
 
 1. Skyv en mørkebeige aksling med lengde 3 og knott inn i det venstre forbeinet utenfra.
 2. Den går gjennom det nederste hullet i beinet, braketten på motoren og den grå bjelken.
-3. La knotten være på utsiden så du kan trekke ut akslingen i trinn 61.
+3. La knotten være på utsiden så du kan trekke ut akslingen i trinn 62.
 
 **RU**
 
 1. Вставьте снаружи в левую переднюю ножку тёмно-бежевую ось длиной 3 с шипом.
 2. Она проходит через нижнее отверстие ножки, кронштейн мотора и серую балку.
-3. Оставьте шип снаружи, чтобы извлечь ось на шаге 61.
+3. Оставьте шип снаружи, чтобы извлечь ось на шаге 62.
 
 **DE**
 
 1. Schiebe von außen eine dunkelbeige 3er-Achse mit Noppe in das linke Vorderbein.
 2. Sie geht durch das unterste Loch des Beins, die Motorhalterung und den grauen Balken.
-3. Lass die Noppe außen, damit du die Achse in Schritt 61 herausziehen kannst.
+3. Lass die Noppe außen, damit du die Achse in Schritt 62 herausziehen kannst.
 
-### 51 / 63
+### 52 / 64
 
-![51](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-51.png)
+![52](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-52.png)
 
 **EN**
 
@@ -1520,13 +1548,13 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 1. Drücke von außen den linken L-Balken an.
 2. Seine zwei Stifte kommen in das hintere Bein, die zwei Stifte des Seitenbalkens in seinen kurzen Arm.
 
-### 52 / 63
+### 53 / 64
 
 | <img src="../../../../../studio/guides/own/parts/6587-28.webp" alt="6587-28" width="72"> |
 |:---:|
 | **1×**<br>![3](../badges/3.svg) |
 
-![52](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-52.png)
+![53](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-53.png)
 
 **EN**
 
@@ -1544,9 +1572,9 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 1. Schiebe die zweite dunkelbeige Achse von außen mit dem Ende ohne Noppe zuerst ins rechte Vorderbein.
 
-### 53 / 63
+### 54 / 64
 
-![53](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-53.png)
+![54](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-54.png)
 
 **EN**
 
@@ -1574,13 +1602,13 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 ## Wheels and cables · Hjul og kabler · Колёса и кабели · Räder und Kabel
 
-### 54 / 63
+### 55 / 64
 
 | <img src="../../../../../studio/guides/own/parts/56908-71.webp" alt="56908-71" width="72"> | <img src="../../../../../studio/guides/own/parts/41897-0.webp" alt="41897-0" width="72"> |
 |:---:|:---:|
 | **2×** | **2×** |
 
-![54](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-54.png)
+![55](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-55.png)
 
 **EN**
 
@@ -1602,69 +1630,69 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 1. Ziehe je einen Reifen auf die grauen Felgen.
 2. Die Kreuzöffnung zeigt an beiden Rädern nach außen.
 
-### 55 / 63
-
-![55](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-55.png)
-
-**EN**
-
-1. Push the left wheel onto its axle up to the grey bush.
-2. Almost one hole’s length of axle sticks out.
-3. The wheel stays loose until step 57.
-
-**NB**
-
-1. Skyv venstre hjul inn på akslingen helt til den grå bøssingen.
-2. Akslingen stikker ut nesten én hullengde.
-3. Hjulet sitter løst til trinn 57.
-
-**RU**
-
-1. Наденьте левое колесо на ось до серой втулки.
-2. Ось выступает почти на одно отверстие.
-3. До шага 57 колесо ещё не закреплено.
-
-**DE**
-
-1. Schiebe das linke Rad auf die Achse bis an die graue Buchse.
-2. Die Achse steht fast eine Lochlänge über.
-3. Bis Schritt 57 sitzt das Rad noch lose.
-
-### 56 / 63
+### 56 / 64
 
 ![56](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-56.png)
 
 **EN**
 
+1. Push the left wheel onto its axle up to the grey bush.
+2. Almost one hole’s length of axle sticks out.
+3. The wheel stays loose until step 58.
+
+**NB**
+
+1. Skyv venstre hjul inn på akslingen helt til den grå bøssingen.
+2. Akslingen stikker ut nesten én hullengde.
+3. Hjulet sitter løst til trinn 58.
+
+**RU**
+
+1. Наденьте левое колесо на ось до серой втулки.
+2. Ось выступает почти на одно отверстие.
+3. До шага 58 колесо ещё не закреплено.
+
+**DE**
+
+1. Schiebe das linke Rad auf die Achse bis an die graue Buchse.
+2. Die Achse steht fast eine Lochlänge über.
+3. Bis Schritt 58 sitzt das Rad noch lose.
+
+### 57 / 64
+
+![57](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-57.png)
+
+**EN**
+
 1. Push the right wheel up to its grey bush too.
 2. Almost one hole’s length of axle sticks out.
-3. Step 57 secures both wheels.
+3. Step 58 secures both wheels.
 
 **NB**
 
 1. Skyv også høyre hjul helt inn til den grå bøssingen.
 2. Akslingen stikker ut nesten én hullengde.
-3. Trinn 57 låser begge hjulene.
+3. Trinn 58 låser begge hjulene.
 
 **RU**
 
 1. Наденьте правое колесо тоже до серой втулки.
 2. Ось выступает почти на одно отверстие.
-3. На шаге 57 вы закрепите оба колеса.
+3. На шаге 58 вы закрепите оба колеса.
 
 **DE**
 
 1. Schiebe auch das rechte Rad bis an die graue Buchse.
 2. Die Achse steht fast eine Lochlänge über.
-3. Schritt 57 sichert beide Räder.
+3. Schritt 58 sichert beide Räder.
 
-### 57 / 63
+### 58 / 64
 
 | <img src="../../../../../studio/guides/own/parts/32123b-14.webp" alt="32123b-14" width="72"> |
 |:---:|
 | **2×** |
 
-![57](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-57.png)
+![58](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-58.png)
 
 **EN**
 
@@ -1686,9 +1714,9 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 1. Schiebe auf jede Achse eine gelbe Halbbuchse bis zur Felge.
 2. Drehe bei ausgeschaltetem EV3 beide Räder von Hand und prüfe, ob sie frei an Beinen und Balken vorbeilaufen.
 
-### 58 / 63
+### 59 / 64
 
-![58](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-58.png)
+![59](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-59.png)
 
 **EN**
 
@@ -1710,45 +1738,45 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 **DE**
 
-1. Halte die Rastnasen oben und stecke das Kabel des mittleren Motors in Port A.
+1. Halte die Rastnasen oben und stecke das Kabel vom Motor in der Mitte in Port A.
 2. Verbinde den linken Motor mit Port B.
 3. Verbinde den rechten Motor mit Port C.
 
-### 59 / 63
+### 60 / 64
 
 | <img src="../../../../../studio/guides/own/parts/11145-0.webp" alt="11145-0" width="72"> |
 |:---:|
 | **1×**<br>25 cm |
 
-![59](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-59.png)
+![60](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-60.png)
 
 **EN**
 
-1. Without a gyro, continue at step 60.
+1. Without a gyro, continue at step 61.
 2. Connect the gyro to port 2 with a 25 cm cable.
 3. Keep the loop high behind the brick, clear of the ball and charging socket.
 
 **NB**
 
-1. Uten gyro går du til trinn 60.
+1. Uten gyro går du til trinn 61.
 2. Koble gyroen til port 2 med en kabel på 25 cm.
 3. Hold løkken høyt bak klossen, unna kulen og ladekontakten.
 
 **RU**
 
-1. Без гироскопа перейдите к шагу 60.
+1. Без гироскопа перейдите к шагу 61.
 2. Подключите гироскоп к порту 2 кабелем 25 см.
 3. Уложите петлю повыше за блоком, подальше от шара и разъёма зарядки.
 
 **DE**
 
-1. Ohne Gyrosensor geht es bei Schritt 60 weiter.
+1. Ohne Gyrosensor geht es bei Schritt 61 weiter.
 2. Verbinde den Gyrosensor über ein 25-cm-Kabel mit Port 2.
 3. Halte die Schlaufe hoch hinter dem Stein, weg von Kugel und Ladebuchse.
 
-### 60 / 63
+### 61 / 64
 
-![60](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-60.png)
+![61](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-61.png)
 
 **EN**
 
@@ -1776,9 +1804,9 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 ## Change the batteries · Bytt batterier · Замена батареек · Batterien wechseln
 
-### 61 / 63
+### 62 / 64
 
-![61](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-61.png)
+![62](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-62.png)
 
 **EN**
 
@@ -1804,9 +1832,9 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 2. Ziehe beide Achsen der Vorderbeine an den Noppen heraus.
 3. Halte den Stein beim Abziehen beider L-Balken fest.
 
-### 62 / 63
+### 63 / 64
 
-![62](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-62.png)
+![63](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-63.png)
 
 **EN**
 
@@ -1828,30 +1856,30 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 1. Hebe den Stein mit allen vier Beinen und dem Gyrosensor oder dem roten Abstandhalter gerade hoch.
 2. Lege den Stein zur Seite und wechsle den Akku oder die 6 AA-Batterien.
 
-### 63 / 63
+### 64 / 64
 
-![63](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-63.png)
+![64](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-64.png)
 
 **EN**
 
-1. Reverse the removal steps to refit the brick and supports, as shown in steps 48–53.
-2. Reconnect A, B and C as in step 58.
-3. If fitted, check the gyro cable against step 59.
+1. Reverse the removal steps to refit the brick and supports, as shown in steps 48–54.
+2. Reconnect A, B and C as in step 59.
+3. If fitted, check the gyro cable against step 60.
 
 **NB**
 
-1. Følg trinnene for demontering i omvendt rekkefølge og fest klossen og støttene som vist i trinn 48–53.
-2. Koble til A, B og C igjen som i trinn 58.
-3. Har du gyro, sjekk kabelen mot trinn 59.
+1. Følg trinnene for demontering i omvendt rekkefølge og fest klossen og støttene som vist i trinn 48–54.
+2. Koble til A, B og C igjen som i trinn 59.
+3. Har du gyro, sjekk kabelen mot trinn 60.
 
 **RU**
 
-1. Установите блок и опоры в обратном порядке, как показано на шагах 48–53.
-2. Подключите кабели A, B и C, как в шаге 58.
-3. Если есть гироскоп, проверьте его кабель по шагу 59.
+1. Установите блок и опоры в обратном порядке, как показано на шагах 48–54.
+2. Подключите кабели A, B и C, как в шаге 59.
+3. Если есть гироскоп, проверьте его кабель по шагу 60.
 
 **DE**
 
-1. Setze den Stein und die Stützen in umgekehrter Reihenfolge wieder ein wie in Schritt 48–53.
-2. Schließe A, B und C wie in Schritt 58 wieder an.
-3. Prüfe bei eingebautem Gyrosensor das Kabel anhand von Schritt 59.
+1. Setze den Stein und die Stützen in umgekehrter Reihenfolge wieder ein wie in Schritt 48–54.
+2. Schließe A, B und C wie in Schritt 59 wieder an.
+3. Prüfe bei eingebautem Gyrosensor das Kabel anhand von Schritt 60.
