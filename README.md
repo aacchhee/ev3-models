@@ -47,5 +47,6 @@ API entries without steps of ours carry a white mark. People build them from the
 lists external designs and a separate group of our own works in progress.
 
 Our original drawings use [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
-[Drawing credits and exceptions](DRAWINGS.md) cover EV3Lessons adaptations,
-external manuals and LDraw parts.
+[Drawing credits and exceptions](DRAWINGS.md) cover EV3Lessons and
+EV3 Robots and More adaptations (CC BY-NC-SA 4.0), external manuals and
+LDraw parts.

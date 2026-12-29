@@ -22,6 +22,8 @@
 | [EL3CTRIC GUITAR](../../robots/el3ctric-guitar) | [Daniele Benedettelli](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EL3CTRIC%20GUITAR.pdf) · [YouTube](https://www.youtube.com/watch?v=lEtl3NJTLMQ) | `el3ctric-guitar` |
 | [Endeavour](../../robots/endeavour) | [Seshan brothers](https://ev3lessons.com/RobotDesigns/instructions/Endeavour.lxf) | `endeavour` |
 | [Enterprise](../../robots/enterprise) | [Seshan brothers](https://ev3lessons.com/RobotDesigns/instructions/Enterprise.pdf) | `enterprise`, `enterprise-range`, `enterprise-dual` |
+| [EV3 Candy Machine](../../robots/ev3ram-candy-machine) | [EV3 Robots and More](https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-sweet-machine/) | `ev3ram-candy-machine` |
+| [EV3 Clock 2.0](../../robots/ev3ram-clock-2) | [EV3 Robots and More](https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-clock-2-0/) | `ev3ram-clock-2` |
 | [EV3D4](../../robots/ev3d4) | [Vassilis Chryssanthakopoulos](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf) · [YouTube](https://www.youtube.com/watch?v=LOcPcsER4_w) | `ev3d4` |
 | [EV3MEG](../../robots/ev3meg) | [Martijn Boogaarts](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf) · [YouTube](https://www.youtube.com/watch?v=2YFsItxF64U) | `ev3meg` |
 | [EV3RSTORM](../../robots/ev3rstorm) | [LEGO](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf) · [YouTube](https://www.youtube.com/watch?v=1daurLuLv8Y) | `ev3rstorm` |

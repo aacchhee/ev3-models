@@ -129,7 +129,7 @@ enterprise-dual:
   devices:
     - ["1 colour sensor (95650)", "1 fargesensor (95650)", "1 датчик цвета (95650)", "1 Farbsensor (95650)"]
   source:
-    - ["Core 45544 and Home 31313 each include 1 colour sensor.", "Grunnsett 45544 og Home-sett 31313 har én fargesensor hver.", "В базовом наборе 45544 и домашнем 31313 по одному датчику цвета.", "Basis-Set 45544 und Home-Set 31313 enthalten je einen Farbsensor."]
+    - ["Core Set 45544 and Home Set 31313 each include 1 colour sensor.", "Grunnsett 45544 og Home-sett 31313 har én fargesensor hver.", "В базовом наборе 45544 и домашнем наборе 31313 по одному датчику цвета.", "Basis-Set 45544 und Home-Set 31313 enthalten je einen Farbsensor."]
   options:
     - ["Optional gyro sensor (99380) from Core Set 45544.", "Valgfri gyrosensor (99380) fra grunnsett 45544.", "По желанию добавьте гироскоп (99380) из базового набора 45544.", "Optionaler Gyrosensor (99380) aus dem Basis-Set 45544."]
     - ["The touch sensor (95648) can stay on the robot, but without a cable. The left colour sensor uses port 1.", "Trykksensoren (95648) kan sitte på roboten, men uten kabel. Venstre fargesensor bruker port 1.", "Датчик касания (95648) можно оставить на роботе, но без кабеля: порт 1 занимает левый датчик цвета.", "Der Berührungssensor (95648) kann am Roboter bleiben, aber ohne Kabel. Der linke Farbsensor belegt Anschluss 1."]
@@ -141,16 +141,20 @@ flipper-sumo:
   code:
     - ["Remote control uses the infrared remote (72156), also called the beacon, from the set and two AAA batteries.", "Fjernstyring krever den infrarøde fjernkontrollen (72156), også kalt IR-senderen, fra settet og to AAA-batterier.", "Для дистанционного управления нужны две батарейки AAA и ИК-пульт (72156) из набора, его ещё называют маяком.", "Für die Fernsteuerung brauchst du die Infrarot-Fernbedienung (72156), auch Infrarotsender genannt, aus dem Set und zwei AAA-Batterien."]
 four-wheel-sumo:
+  base:
+    - ["Core Set 45544 + the parts below", "Grunnsett 45544 + delene nedenfor", "Базовый набор 45544 + детали ниже", "Basis-Set 45544 + folgende Teile"]
   devices:
-    - ["2 NXT motors. Large EV3 motors do not fit.", "2 NXT-motorer. Store EV3-motorer passer ikke.", "2 мотора NXT. Большие моторы EV3 не подходят.", "2 NXT-Motoren. Große EV3-Motoren passen nicht."]
+    - ["2 NXT motors (53787). Large EV3 motors do not fit.", "2 NXT-motorer (53787). Store EV3-motorer passer ikke.", "2 мотора NXT (53787). Большие моторы EV3 не подходят.", "2 NXT-Motoren (53787). Große EV3-Motoren passen nicht."]
   frame:
-    - ["Most frame parts are in Core 45544 + Expansion 45560 or 2 Core Sets. See steps 3 and 23 for substitutes.", "De fleste rammedelene finnes i grunnsett 45544 + utvidelsessett 45560 eller 2 grunnsett. Se alternativer i trinn 3 og 23.", "Большинство деталей рамы есть в наборах 45544 и 45560 или в двух базовых. Замены показаны на шагах 3 и 23.", "Die meisten Rahmenteile findest du im Basis-Set 45544 mit Ergänzungsset 45560 oder in 2 Basis-Sets. Ersatz zeigen die Schritte 3 und 23."]
+    - ["4 black connectors (32039) and 2 double pins (32138)", "4 svarte koblinger (32039) og 2 dobbelpinner (32138)", "4 чёрных соединителя (32039) и 2 двойных штифта (32138)", "4 schwarze Verbinder (32039) und 2 Doppelstifte (32138)"]
+    - ["2 gears with 40 teeth (3649) and 2 axles with a stop, 4 holes long (87083)", "2 tannhjul med 40 tenner (3649) og 2 akslinger med stopper, 4 hull lange (87083)", "2 шестерни с 40 зубьями (3649) и 2 оси с упором длиной 4 отверстия (87083)", "2 Zahnräder mit 40 Zähnen (3649) und 2 Achsen mit Anschlag, 4 Löcher lang (87083)"]
   wheels:
-    - ["4 rims (56145) with 56 mm tyres (55976). Smaller tyres would let the light sensor touch the floor.", "4 felger (56145) med 56 mm dekk (55976). Med mindre dekk ville lyssensoren ta i gulvet.", "4 диска (56145) с шинами диаметром 56 мм (55976). С шинами меньшего диаметра датчик света заденет пол.", "4 Felgen (56145) mit 56-mm-Reifen (55976). Bei kleineren Reifen würde der Lichtsensor den Boden berühren."]
+    - ["4 rims (56145) and 4 big tyres (55976)", "4 felger (56145) og 4 store dekk (55976)", "4 диска (56145) и 4 большие шины (55976)", "4 Felgen (56145) und 4 große Reifen (55976)"]
+  start:
+    - ["Left and right are the robot's own, seen from behind.", "Venstre og høyre er robotens egne, sett bakfra.", "Лево и право указаны для самого робота, если смотреть сзади.", "Links und rechts gelten für den Roboter selbst, von hinten gesehen."]
   cables:
-    - ["Leave earlier cables plugged in, even where a drawing leaves them out.", "La kablene du har koblet til før, stå i, også når tegningen ikke viser dem.", "Не отключайте уже подключённые кабели, даже если их нет на рисунке.", "Lass schon angeschlossene Kabel stecken, auch wenn eine Zeichnung sie weglässt."]
-  code:
-    - ["Use the EV3 brick, colour sensor and ultrasonic sensor. They should fit in the NXT positions by calculation.", "Bruk EV3-kloss, fargesensor og ultralydsensor fra EV3. Etter beregningene passer de der NXT-delene sitter.", "Используйте блок, датчик цвета и ультразвуковой датчик EV3. По расчётам они встанут на места деталей NXT.", "Verwende EV3-Stein, EV3-Farbsensor und EV3-Ultraschallsensor. Rechnerisch passen sie an die Stellen der NXT-Teile."]
+    - ["Use the cables from set 45544. Take two 35 cm cables for motors B and C and two 25 cm cables for sensors 3 and 4.", "Bruk kablene fra sett 45544. Ta to på 35 cm til motor B og C og to på 25 cm til sensor 3 og 4.", "Возьмите кабели из набора 45544. Два по 35 см для моторов B и C и два по 25 см для датчиков 3 и 4.", "Nimm die Kabel aus Set 45544. Du brauchst zwei mit 35 cm für die Motoren B und C und zwei mit 25 cm für die Sensoren 3 und 4."]
+    - ["Coloured lines show black cables. The sign on a cable names its port.", "Fargede linjer viser svarte kabler. Skiltet på en kabel viser porten.", "Цветные линии показывают чёрные кабели. Знак на кабеле называет его порт.", "Farbige Linien zeigen schwarze Kabel. Das Schild am Kabel nennt den Anschluss."]
 gyro-boy:
   base:
     - ["Core Set 45544 with its rechargeable battery", "Grunnsett 45544 med oppladbart batteri", "Базовый набор 45544 с аккумулятором", "Basis-Set 45544 mit Akku"]
@@ -166,6 +170,10 @@ homi3: ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313"
 im-possible-too:
   sets:
     - ["Core Set 45544 + Home Set 31313 + the parts below", "Grunnsett 45544 + Home-sett 31313 + delene nedenfor", "Базовый набор 45544 + домашний набор 31313 + детали ниже", "Basis-Set 45544 + Home-Set 31313 + folgende Teile"]
+    - ["From Home Set 31313, add the infrared sensor (95654) and these parts to 45544.", "Fra Home-sett 31313 trenger du den infrarøde sensoren (95654) og disse delene i tillegg til 45544.", "К набору 45544 добавьте инфракрасный датчик (95654) и эти детали из набора 31313.", "Ergänze 45544 mit dem Infrarotsensor (95654) und diesen Teilen aus dem Home-Set 31313."]
+    - ["2 × 2736, 2 × 32140, 2 × 32192, 4 × 32316", "2 × 2736, 2 × 32140, 2 × 32192, 4 × 32316", "2 × 2736, 2 × 32140, 2 × 32192, 4 × 32316", "2 × 2736, 2 × 32140, 2 × 32192, 4 × 32316"]
+    - ["6 × 32524, 1 × 32525, 2 × 40490, 2 × 42610", "6 × 32524, 1 × 32525, 2 × 40490, 2 × 42610", "6 × 32524, 1 × 32525, 2 × 40490, 2 × 42610", "6 × 32524, 1 × 32525, 2 × 40490, 2 × 42610"]
+    - ["1 × 60485, 1 × 64179, 2 × 87083, 1 × 87408", "1 × 60485, 1 × 64179, 2 × 87083, 1 × 87408", "1 × 60485, 1 × 64179, 2 × 87083, 1 × 87408", "1 × 60485, 1 × 64179, 2 × 87083, 1 × 87408"]
   drive:
     - ["1 axle of length 9 (60485) and 1 double connector (87408). A second Home Set can supply both.", "1 aksling på 9 (60485) og 1 dobbel kobling (87408). Et ekstra Home-sett har begge.", "1 ось длиной 9 (60485) и 1 двойной соединитель (87408). Обе детали можно взять из второго домашнего набора.", "1 9er-Achse (60485) und 1 Doppelverbinder (87408). Beide gibt es in einem zweiten Home-Set."]
     - ["3 8-tooth gears (10928), 7 in total", "3 tannhjul med 8 tenner (10928), 7 i alt", "3 шестерни на 8 зубьев (10928), всего 7", "3 Zahnräder mit 8 Zähnen (10928), insgesamt 7"]
@@ -174,29 +182,39 @@ im-possible-too:
     - ["2 joints (32494 + 92906)", "2 ledd (32494 + 92906)", "2 шарнира (32494 + 92906)", "2 Gelenke (32494 + 92906)"]
     - ["2 pins with a round side hole (15100) or 2 grey bushes (3713)", "2 pinner med tverrhull (15100) eller 2 grå bøssinger (3713)", "2 штифта с поперечным отверстием (15100) или 2 серые втулки (3713)", "2 Stifte mit Querloch (15100) oder 2 graue Buchsen (3713)"]
   cables:
-    - ["Leave earlier cables plugged in, even where a drawing leaves them out.", "La kablene du har koblet til før, stå i, også når tegningen ikke viser dem.", "Не отключайте уже подключённые кабели, даже если их нет на рисунке.", "Lass schon angeschlossene Kabel stecken, auch wenn eine Zeichnung sie weglässt."]
+    - ["35 cm from the motor to A. For the infrared sensor use 25 cm to port 4.", "35 cm fra motoren til A. Bruk 25 cm fra den infrarøde sensoren til port 4.", "35 см от мотора к A. Для инфракрасного датчика возьмите 25 см до порта 4.", "35 cm vom Motor zu A. Für den Infrarotsensor nimm 25 cm zu Anschluss 4."]
+    - ["The colours show the paths. Both cables are black.", "Fargene viser veien. Begge kablene er svarte.", "Цвета показывают путь. Оба кабеля чёрные.", "Die Farben zeigen den Verlauf. Beide Kabel sind schwarz."]
   details:
-    - ["The last page of the original PDF shows all parts.", "Siste side i den originale PDF-en viser alle delene.", "Все детали показаны на последней странице исходного PDF.", "Die letzte Seite der Original-PDF zeigt alle Teile."]
+    - ["If a ball with axle (2736) is loose in step 50, use a black pin with a ball (6628). Set 31313 has both.", "Sitter en kule med aksling (2736) løst i trinn 50, bruker du en svart pinne med kule (6628). Sett 31313 har begge.", "Если шарик с осью (2736) выпадает в шаге 50, возьмите чёрный штифт с шариком (6628). В наборе 31313 есть обе детали.", "Sitzt eine Kugel mit Achse (2736) in Schritt 50 locker, nimm einen schwarzen Stift mit Kugel (6628). Set 31313 enthält beide."]
+    - ["Two extra 5-hole beams (32316) from these sets raise the EV3 one hole higher than in the original.", "To ekstra bjelker med 5 hull (32316) fra disse settene løfter EV3 ett hull høyere enn i originalen.", "Две дополнительные балки на 5 отверстий (32316) из этих наборов поднимают EV3 на одно отверстие выше, чем у автора.", "Zwei zusätzliche 5-Loch-Balken (32316) aus diesen Sets heben den EV3 ein Loch höher als im Original."]
 nxt-camp-bot:
+  base:
+    - ["Core Set 45544 + the parts below", "Grunnsett 45544 + delene nedenfor", "Базовый набор 45544 + детали ниже", "Basis-Set 45544 + folgende Teile"]
   devices:
-    - ["2 NXT motors or 2 large EV3 motors", "2 NXT-motorer eller 2 store EV3-motorer", "2 мотора NXT или 2 больших мотора EV3", "2 NXT-Motoren oder 2 große EV3-Motoren"]
-  alternatives:
-    - ["With the substitutions in steps 10 and 25, Core Set 45544 should suffice. This is a calculation only.", "Med byttene i trinn 10 og 25 skal grunnsett 45544 holde. Dette er bare beregnet.", "По расчётам, с заменами на шагах 10 и 25 хватит базового набора 45544. Сборку не проверяли.", "Mit dem Ersatz in den Schritten 10 und 25 sollte das Basis-Set 45544 reichen. Das ist nur rechnerisch geprüft."]
+    - ["2 NXT motors (53787)", "2 NXT-motorer (53787)", "2 мотора NXT (53787)", "2 NXT-Motoren (53787)"]
+  frame:
+    - ["For the feet, 2 round bricks (6143) and 2 dishes (2654)", "Til føttene, 2 runde klosser (6143) og 2 skåler (2654)", "Для опор нужны 2 круглых кирпичика (6143) и 2 тарелки (2654)", "Für die Füße 2 runde Steine (6143) und 2 Schalen (2654)"]
+  wheels:
+    - ["2 rims (56145) and 2 tyres (44309)", "2 felger (56145) og 2 dekk (44309)", "2 диска (56145) и 2 шины (44309)", "2 Felgen (56145) und 2 Reifen (44309)"]
+  start:
+    - ["Left and right are the robot’s own, seen from behind. The wheels are at the front.", "Venstre og høyre er robotens egne, sett bakfra. Hjulene er foran.", "Лево и право указаны для робота, если смотреть сзади. Колёса спереди.", "Links und rechts gelten vom Roboter aus, von hinten gesehen. Die Räder sind vorn."]
+    - ["The tower is close to the charging socket. If the plug catches, lift off the EV3 brick as in steps 31 to 35.", "Tårnet står nær ladekontakten. Hvis pluggen tar borti, løft av EV3-klossen som i trinn 31 til 35.", "Стойка расположена рядом с гнездом зарядки. Если штекер задевает стойку, снимите блок EV3, как на шагах 31–35.", "Der Turm steht dicht an der Ladebuchse. Falls der Stecker anstößt, hebe den EV3-Stein wie in Schritt 31 bis 35 ab."]
   cables:
-    - ["Leave earlier cables plugged in, even where a drawing leaves them out.", "La kablene du har koblet til før, stå i, også når tegningen ikke viser dem.", "Не отключайте уже подключённые кабели, даже если их нет на рисунке.", "Lass schon angeschlossene Kabel stecken, auch wenn eine Zeichnung sie weglässt."]
-  code:
-    - ["Use the EV3 brick in place of the NXT brick.", "Bruk EV3-klossen i stedet for NXT-klossen.", "Используйте блок EV3 вместо блока NXT.", "Verwende den EV3-Stein anstelle des NXT-Steins."]
+    - ["Two black 35 cm cables. Blue marks the route to B and orange the route to C.", "To svarte kabler på 35 cm. Blått viser veien til B og oransje veien til C.", "Два чёрных кабеля по 35 см. Синим показан путь к порту B, оранжевым к порту C.", "Zwei schwarze Kabel mit je 35 cm Länge. Blau zeigt den Weg zu B und Orange den Weg zu C."]
 nxt-driving-base:
   base:
-    - ["LEGO NXT Education 9797", "LEGO NXT Education 9797", "LEGO NXT Education 9797", "LEGO NXT Education 9797"]
-  fit:
-    - ["Large EV3 motors do not fit the frame.", "Store EV3-motorer passer ikke i rammen.", "Большие моторы EV3 не помещаются в раму.", "Große EV3-Motoren passen nicht in den Rahmen."]
+    - ["Core Set 45544 + the parts below", "Grunnsett 45544 + delene nedenfor", "Базовый набор 45544 + детали ниже", "Basis-Set 45544 + folgende Teile"]
+  devices:
+    - ["2 NXT motors (53787). Large EV3 motors do not fit.", "2 NXT-motorer (53787). Store EV3-motorer passer ikke.", "2 мотора NXT (53787). Большие моторы EV3 не подходят.", "2 NXT-Motoren (53787). Große EV3-Motoren passen nicht."]
+  frame:
+    - ["2 axles with a stop, 5½ holes long (59426)", "2 akslinger med stopper, 5½ hull lange (59426)", "2 оси с упором длиной 5½ отверстий (59426)", "2 Achsen mit Anschlag, 5½ Löcher lang (59426)"]
+  wheels:
+    - ["2 rims (56145) and 2 big tyres (55976)", "2 felger (56145) og 2 store dekk (55976)", "2 диска (56145) и 2 большие шины (55976)", "2 Felgen (56145) und 2 große Reifen (55976)"]
+  start:
+    - ["Left and right are the robot's own, seen from behind.", "Venstre og høyre er robotens egne, sett bakfra.", "Лево и право указаны для самого робота, если смотреть сзади.", "Links und rechts gelten für den Roboter selbst, von hinten gesehen."]
   cables:
-    - ["Leave earlier cables plugged in, even where a drawing leaves them out.", "La kablene du har koblet til før, stå i, også når tegningen ikke viser dem.", "Не отключайте уже подключённые кабели, даже если их нет на рисунке.", "Lass schon angeschlossene Kabel stecken, auch wenn eine Zeichnung sie weglässt."]
-  code:
-    - ["Fit the EV3 brick in place of the NXT brick in steps 35–36.", "Monter EV3-klossen i stedet for NXT-klossen i trinn 35–36.", "На шагах 35–36 установите блок EV3 вместо блока NXT.", "Setze in den Schritten 35–36 den EV3-Stein anstelle des NXT-Steins ein."]
-  details:
-    - ["The last page of the original PDF lists the parts.", "Delelisten står på siste side i den originale PDF-en.", "Список деталей есть на последней странице исходного PDF.", "Die Teileliste steht auf der letzten Seite der Original-PDF."]
+    - ["Use two 35 cm cables from set 45544. Plug the left motor into B and the right motor into C.", "Bruk to kabler på 35 cm fra sett 45544. Koble venstre motor til B og høyre motor til C.", "Возьмите два кабеля по 35 см из набора 45544. Подключите левый мотор к B, правый к C.", "Nimm zwei 35 cm lange Kabel aus Set 45544. Schließe den linken Motor an B und den rechten an C an."]
+    - ["Coloured lines show black cables. The sign on a cable names its port.", "Fargede linjer viser svarte kabler. Skiltet på en kabel viser porten.", "Цветные линии показывают чёрные кабели. Знак на кабеле называет его порт.", "Farbige Linien zeigen schwarze Kabel. Das Schild am Kabel nennt den Anschluss."]
 nxt-rov3r:
   devices:
     - ["LEGO NXT motors and sensors", "Motorer og sensorer fra LEGO NXT", "Моторы и датчики LEGO NXT", "Motoren und Sensoren von LEGO NXT"]
@@ -206,7 +224,7 @@ nxtbot:
   base:
     - ["Core Set 45544 + the parts below", "Grunnsett 45544 + delene nedenfor", "Базовый набор 45544 + детали ниже", "Basis-Set 45544 + folgende Teile"]
   devices:
-    - ["2 NXT motors and 2 NXT touch sensors", "2 NXT-motorer og 2 NXT-trykksensorer", "2 мотора NXT и 2 датчика касания NXT", "2 NXT-Motoren und 2 NXT-Berührungssensoren"]
+    - ["2 NXT motors (53787)", "2 NXT-motorer (53787)", "2 мотора NXT (53787)", "2 NXT-Motoren (53787)"]
   frame:
     - ["2 double-bent beams (32009) and 1 seven-hole beam (32524)", "2 dobbeltbøyde bjelker (32009) og 1 bjelke med 7 hull (32524)", "2 дважды изогнутые балки (32009) и 1 балка на 7 отверстий (32524)", "2 doppelt geknickte Balken (32009) und 1 Balken mit 7 Löchern (32524)"]
   wheels:
@@ -214,10 +232,11 @@ nxtbot:
     - ["1 small grey wheel (42610)", "1 lite grått hjul (42610)", "1 маленькое серое колесо (42610)", "1 kleines graues Rad (42610)"]
   fit:
     - ["Large EV3 motors and wider wheels do not fit.", "Store EV3-motorer og bredere hjul passer ikke.", "Большие моторы EV3 и более широкие колёса не подходят.", "Große EV3-Motoren und breitere Räder passen nicht."]
+  start:
+    - ["The orange hubs are at the front. Left and right are the robot’s own, seen from behind.", "De oransje navene er foran. Venstre og høyre er robotens egne, sett bakfra.", "Оранжевые ступицы спереди. Левая и правая стороны указаны по ходу робота.", "Die orangefarbenen Naben sind vorn. Links und rechts gelten für den Roboter, von hinten gesehen."]
   cables:
-    - ["Leave earlier cables plugged in, even where a drawing leaves them out.", "La kablene du har koblet til før, stå i, også når tegningen ikke viser dem.", "Не отключайте уже подключённые кабели, даже если их нет на рисунке.", "Lass schon angeschlossene Kabel stecken, auch wenn eine Zeichnung sie weglässt."]
-  code:
-    - ["Use the EV3 brick. Count the stripes also uses an EV3 colour sensor. Their fit is calculated only.", "Bruk EV3-klossen. Tell stripene bruker også en EV3-fargesensor. Vi har bare beregnet at begge passer.", "Используйте блок EV3. Для задания «Посчитайте полоски» нужен и датчик цвета EV3. Совместимость проверена только расчётом.", "Verwende den EV3-Stein. Für „Streifen zählen“ brauchst du auch einen EV3-Farbsensor. Die Passform ist nur rechnerisch geprüft."]
+    - ["3 cables of 25 cm for the sensors and 2 of 35 cm for the motors, all in set 45544.", "3 kabler på 25 cm til sensorene og 2 på 35 cm til motorene, alle i sett 45544.", "3 кабеля по 25 см для датчиков и 2 по 35 см для моторов. Все есть в наборе 45544.", "3 Kabel mit 25 cm für die Sensoren und 2 mit 35 cm für die Motoren, alle im Set 45544."]
+    - ["The colours show the paths of the black cables. The labels show the ports.", "Fargene viser veien for de svarte kablene. Merkene viser portene.", "Цвета показывают путь чёрных кабелей. Метки обозначают порты.", "Die Farben zeigen den Verlauf der schwarzen Kabel. Die Schilder zeigen die Anschlüsse."]
   details:
     - ["NXT Education 9797 lacks the narrow wheels.", "NXT Education 9797 har ikke de smale hjulene.", "В наборе NXT Education 9797 нет узких колёс.", "Die schmalen Räder fehlen im NXT Education 9797."]
     - ["Home 31313 and Expansion 45560 both include the extra beams and small grey wheel.", "Både Home-sett 31313 og utvidelsessett 45560 har de ekstra bjelkene og det lille grå hjulet.", "Дополнительные балки и маленькое серое колесо есть и в домашнем наборе 31313, и в ресурсном 45560.", "Die zusätzlichen Balken und das kleine graue Rad gibt es im Home-Set 31313 und im Ergänzungsset 45560."]
@@ -252,6 +271,13 @@ quadcopter/controller:
     - ["A display model. It needs no batteries, cables or tools.", "En utstillingsmodell. Den trenger verken batterier, kabler eller verktøy.", "Модель для показа. Батарейки, кабели и инструменты не нужны.", "Ein Ausstellungsmodell. Es braucht keine Batterien, Kabel oder Werkzeuge."]
     - ["Follow the new drawings. The original pages are for comparison.", "Følg de nye tegningene. Originalsidene er til sammenligning.", "Собирайте по новым рисункам. Страницы оригинала даны для сравнения.", "Folge den neuen Zeichnungen. Die Originalseiten dienen zum Vergleich."]
 rac3r: ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
+el3ctric-guitar:
+  base:
+    - ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
+  cables:
+    - ["Three black 25 cm cables. In the drawings, red goes to 1, yellow to 4 and blue to D.", "Tre svarte kabler på 25 cm. På tegningene går rød til 1, gul til 4 og blå til D.", "Три чёрных кабеля по 25 см. На рисунках красный идёт к 1, жёлтый к 4, синий к D.", "Drei schwarze Kabel mit je 25 cm. Auf den Bildern führt Rot zu 1, Gelb zu 4 und Blau zu D."]
+  start:
+    - ["Some close-ups leave out other parts and cables.", "Noen nærbilder utelater andre deler og kabler.", "На некоторых крупных планах другие детали и кабели скрыты.", "Einige Nahansichten blenden andere Teile und Kabel aus."]
 robodoz3r: ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
 robot-arm:
   base:
@@ -365,3 +391,22 @@ egg-decorator-core:
   details:
     - ["Use one 35 cm cable and two 25 cm cables. Colours help you trace the black cables.", "Bruk én kabel på 35 cm og to på 25 cm. Fargene hjelper deg å følge de svarte kablene.", "Нужны один кабель 35 см и два по 25 см. Цвета помогают проследить путь чёрных кабелей.", "Nimm ein Kabel mit 35 cm und zwei mit 25 cm. Die Farben zeigen den Verlauf der schwarzen Kabel."]
     - ["Take the egg out before you tip or carry the machine.", "Ta ut egget før du vipper eller bærer maskinen.", "Прежде чем наклонить или перенести машину, выньте яйцо.", "Nimm das Ei heraus, bevor du die Maschine kippst oder trägst."]
+ev3ram-candy-machine:
+  base:
+    - ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
+  details:
+    - ["Two 25 cm cables and one 35 cm cable. The colours show the paths of the black cables.", "To kabler på 25 cm og én på 35 cm. Fargene viser hvor de svarte kablene går.", "Два кабеля по 25 см и один на 35 см. Цвета показывают путь чёрных кабелей.", "Zwei Kabel mit 25 cm und eines mit 35 cm. Die Farben zeigen den Verlauf der schwarzen Kabel."]
+    - ["The model alone cannot tell us which sweets or coins will work. Try the touch sensor with the machine empty first.", "Modellen alene viser ikke hvilke søtsaker og mynter som virker. Prøv trykksensoren med tom automat først.", "По одной модели нельзя определить, какие конфеты и монеты подойдут. Сначала нажмите датчик касания на пустом автомате.", "Welche Süßigkeiten und Münzen funktionieren, lässt sich am Modell allein nicht bestimmen. Probiere zuerst den Berührungssensor am leeren Automaten aus."]
+ev3ram-clock-2:
+  base:
+    - ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
+  parts:
+    - ["1 extra 28-tooth turntable, both halves (99009 and 99010)", "1 ekstra dreieskive med 28 tenner, begge halvdeler (99009 og 99010)", "1 дополнительный поворотный круг с 28 зубьями, обе половины (99009 и 99010)", "1 zusätzlicher Drehkranz mit 28 Zähnen, beide Hälften (99009 und 99010)"]
+    - ["1 extra red bush (6590)", "1 ekstra rød hylse (6590)", "1 дополнительная красная втулка (6590)", "1 zusätzliche rote Buchse (6590)"]
+  cables:
+    - ["A, B, 1 · 25 cm", "A, B, 1 · 25 cm", "A, B, 1 · 25 см", "A, B, 1 · 25 cm"]
+    - ["The coloured lines show black cables. Press each plug in until it clicks.", "De fargede linjene viser svarte kabler. Trykk inn hver plugg til den klikker.", "Цветные линии обозначают чёрные кабели. Вставляйте штекеры до щелчка.", "Die farbigen Linien zeigen schwarze Kabel. Drücke jeden Stecker ein, bis er einrastet."]
+  details:
+    - ["Fit the rechargeable battery first. Six AA cells also fit.", "Sett først i det oppladbare batteriet. Det er også plass til seks AA-batterier.", "Сначала установите аккумулятор. Подойдут и шесть батареек AA.", "Setze zuerst den Akku ein. Sechs AA-Batterien passen auch."]
+    - ["Charge the battery in place. For six AA cells, follow Change the batteries.", "Lad batteriet i roboten. Følg Bytt batterier for seks AA-batterier.", "Заряжайте аккумулятор на месте. Для шести батареек AA откройте раздел «Замена батареек».", "Lade den Akku im Modell. Für sechs AA-Batterien folge dem Abschnitt Batterien wechseln."]
+    - ["Hold the EV3 while you take off the large motor.", "Hold fast EV3 mens du tar av den store motoren.", "Придерживайте EV3, снимая большой мотор.", "Halte den EV3 fest, während du den großen Motor abnimmst."]

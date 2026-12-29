@@ -16,6 +16,7 @@ driving-base: core
 droidbot-2: core-colour
 droidbot-jr: home
 east3r-bunny: home
+el3ctric-guitar: home
 endeavour: core
 enterprise: home
 enterprise-range: home
@@ -52,3 +53,5 @@ upright-rover-core: core
 raised-load-cart: core
 passive-scoop: core
 egg-decorator-core: core
+ev3ram-candy-machine: home
+ev3ram-clock-2: home-plus
