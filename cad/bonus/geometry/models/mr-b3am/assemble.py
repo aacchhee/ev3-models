@@ -804,8 +804,8 @@ for z in (-60,-20,20,60):
 stage(42, 42, [1,-.4,-.8], """
 Fit the sensor frame to the wall. The elbow pins go in the top corners. The grey pins go in the four middle holes where the frames meet.
 Fest sensorrammen til veggen. Pinnene i vinkelstykkene går i de øvre hjørnene. De grå går i de fire midthullene der rammene møtes.
-Прикрепите раму датчика к стенке. Штифты уголков входят в верхние углы, серые штифты в четыре средних отверстия на стыке рам.
-Drücke den Sensorrahmen auf die Wand. Die Stifte der Winkel kommen oben in die Ecken, die grauen in die vier mittleren Löcher an der Naht der Rahmen.
+Прикрепите раму датчика к стенке. Штифты уголков входят в верхние углы. Серые штифты входят в четыре средних отверстия на стыке рам.
+Drücke den Sensorrahmen auf die Wand. Die Stifte der Winkel kommen oben in die Ecken. Die grauen kommen in die vier mittleren Löcher am Rahmenstoß.
 """)
 dock(x=130)
 
@@ -1029,10 +1029,10 @@ def bearing(y, down):
 
 # Pages 53–56. The vertical shaft.
 stage(53, 53, GEARS, """
-Build on the table. Fit the bush on the 6L axle. Leave 2L free below. Fit blue axle pins in two joiners, cross end first. Add one at each end.
+Build on the table. Fit the bush on the 6L axle, leaving 2L free below. Fit blue axle pins in two joiners, cross end first. Fit a joiner at each end.
 Bygg på bordet. Sett bøssingen på 6L-akselen med 2L fritt under. Sett blå akselpinner i to koblinger, kryssenden først. Tre én kobling på hver ende.
-На столе наденьте втулку на ось 6L, оставив снизу 2L. Вставьте синие осевые штифты в два соединителя крестовым концом. Наденьте соединители на концы оси.
-Baue auf dem Tisch. Setze die Buchse auf die 6L-Achse. Lass unten 2L frei. Setze blaue Achsstifte in zwei Verbinder, Kreuzende zuerst. Je einer kommt auf jedes Ende.
+Собирайте на столе. Наденьте втулку на ось 6L, оставив снизу 2L. Вставьте синие осевые штифты в два соединителя крестовым концом. Наденьте соединители на концы оси.
+Baue auf dem Tisch. Stecke die Buchse auf die 6L-Achse und lass unten 2L frei. Setze blaue Achsstifte in zwei Verbinder, Kreuzende zuerst. Je einer kommt auf jedes Ende.
 """, BOX)
 put(3706, black, -160, -150, 0, yaw('yxZ'))
 put(3713, red, -160, -140, 0, yaw('xZy'))
@@ -1281,7 +1281,7 @@ Baue eine Führung auf dem Tisch. Schiebe eine 3L-Achse bündig bis zur Rücksei
 """, """
 Fit two black pins in the short arm of the L beam. Fit the beam on the 3L axle, short arm up. Push the red pin onto the axle, wide end first.
 Sett to svarte pinner i den korte armen. Sett vinkelbjelken på 3L-akselen, kort arm opp. Trykk den røde pinnen på akselen, bred ende først.
-Вставьте два чёрных штифта в короткое плечо угловой балки. Наденьте её на ось 3L коротким плечом вверх, затем красный штифт широким концом.
+Вставьте два чёрных штифта в короткое плечо угловой балки. Наденьте её на ось 3L коротким плечом вверх. Наденьте красный штифт широким концом.
 Setze zwei schwarze Stifte in den kurzen Arm. Stecke den Winkelträger auf die 3L-Achse, kurzer Arm oben. Stecke den roten Stift mit dem breiten Ende auf.
 """, """
 Fit a 2L axle in the lower cross hole of the long bent beam. Press the red block onto it, pointing up. Add a blue axle pin at the top, cross end first.
@@ -1344,7 +1344,7 @@ Baue die andere Führung als Spiegelbild. Die 3L-Achse und die beige 4L-Achse ko
 """, """
 Put two black pins in the short arm of the L beam. Fit the beam on the 3L axle, short arm up. Push the red pin onto the axle, wide end first.
 Sett to svarte pinner i den korte armen. Sett vinkelbjelken på 3L-akselen, kort arm opp. Trykk den røde pinnen på akselen, bred ende først.
-Вставьте два чёрных штифта в короткое плечо угловой балки. Наденьте её на ось 3L коротким плечом вверх, затем красный штифт широким концом.
+Вставьте два чёрных штифта в короткое плечо угловой балки. Наденьте её на ось 3L коротким плечом вверх. Наденьте красный штифт широким концом.
 Setze zwei schwarze Stifte in den kurzen Arm. Stecke den Winkelträger auf die 3L-Achse, kurzer Arm oben. Stecke den roten Stift mit dem breiten Ende auf.
 """, """
 Fit a 2L axle in the lower cross hole of the long bent beam. Press a red block onto it. Add a blue axle pin at the top, cross end first.
@@ -1386,9 +1386,9 @@ bar(7, 200, 0, 0, 'zyX')
 
 stage(76, 76, [1,.35,-.8], """
 Face the open side. Push the beam up. Fit its blue pins through the red joiner and the two end holes of the long bottom beam.
-Snu den åpne siden mot deg. Skyv bjelken opp med de blå pinnene gjennom den røde koblingen og de siste to hullene i den lange bjelken nederst.
+Snu den åpne siden mot deg. Skyv bjelken opp. Før de blå pinnene gjennom den røde koblingen og de siste to hullene i den lange bjelken nederst.
 Поверните робота открытой стороной к себе. Поднимите балку. Вставьте синие штифты в красный соединитель и два крайних отверстия длинной нижней балки.
-Drehe die offene Seite zu dir. Schiebe den Träger hoch, die blauen Stifte durch den roten Verbinder und die letzten zwei Löcher des langen unteren Trägers.
+Drehe die offene Seite zu dir. Schiebe den Träger hoch. Führe die blauen Stifte durch den roten Verbinder und die letzten zwei Löcher des langen unteren Trägers.
 """)
 dock(y=90)
 near(200)
@@ -1444,7 +1444,7 @@ pose([count()-1, count()], lambda pos, m: ((pos[0]-40, pos[1], pos[2]+75), m))
 stage(79, 79, [.4,-.7,-1], """
 Fit the L beam on pin 1, short arm up and out. Fit the bent beam on pin 2, axle in hole 6. Push the 6L axle into hole 7, long end first.
 Sett vinkelbjelken på pinne 1, kort arm opp og ut. Sett den bøyde bjelken på pinne 2, aksel i hull 6. Sett 6L-akselen i hull 7, lang ende først.
-На штифт 1 наденьте угловую балку коротким плечом вверх и наружу, на штифт 2 изогнутую, ось в отверстие 6. Вставьте ось 6L в отверстие 7 длинным концом.
+На штифт 1 наденьте угловую балку коротким плечом вверх и наружу. На штифт 2 наденьте изогнутую, ось вставьте в отверстие 6. Вставьте ось 6L в отверстие 7 длинным концом.
 Setze den Winkelträger auf Stift 1, kurzer Arm oben nach außen. Setze den gebogenen auf Stift 2, Achse in Loch 6. Stecke die 6L-Achse in Loch 7, langes Ende zuerst.
 """, True)
 dock(x=95)
@@ -1468,7 +1468,7 @@ stage(81, 81, GEARS, """
 Turn the foot round. Fit the red block on both axles. From the top, add pins in holes 1 and 3 on the L beam and 5 and 7 on the bent beam.
 Snu foten. Sett en rød kloss på begge akslene. Tell ovenfra og sett pinner i hull 1 og 3 i vinkelbjelken og 5 og 7 i den bøyde bjelken.
 Поверните опору. Наденьте красный блок на обе оси. Вставьте штифты в отверстия 1 и 3 угловой балки и 5 и 7 изогнутой балки, считая сверху.
-Drehe den Fuß um. Stecke den roten Block auf beide Achsen. Zähle von oben. Setze Stifte in Loch 1 und 3 am Winkelträger und 5 und 7 am gebogenen Träger.
+Drehe den Fuß um. Stecke den roten Block auf beide Achsen. Setze von oben gezählt Stifte in Loch 1 und 3 am Winkelträger und 5 und 7 am gebogenen Träger.
 """, True)
 way(x=-75)
 put(32184, red, 300, 0, 0, 'xZy')
@@ -1542,8 +1542,8 @@ for s in sides:
 stage(84, 84, OPEN, """
 Fit a beam to each foot. Keep the red stops outside. The blue pin goes into hole 3 from the top, the black one into hole 2 from the bottom.
 Sett en bjelke på hver fot. Hold de røde stopperne på utsiden. Den blå pinnen går i hull 3 ovenfra, den svarte i hull 2 nedenfra.
-Закрепите по балке на каждой опоре, красными упорами наружу. Синий штифт входит в отверстие 3 сверху, чёрный в отверстие 2 снизу.
-Setze auf jeden Fuß einen Träger, die roten Anschläge außen. Der blaue Stift kommt in Loch 3 von oben, der schwarze in Loch 2 von unten.
+Закрепите по балке на каждой опоре. Красные упоры оставьте снаружи. Синий штифт входит в отверстие 3 сверху, чёрный в отверстие 2 снизу.
+Setze auf jeden Fuß einen Träger. Die roten Anschläge bleiben außen. Der blaue Stift kommt in Loch 3 von oben, der schwarze in Loch 2 von unten.
 """)
 for i, s in enumerate(sides):
     pulled().append((range(count()-5+3*i, count()-2+3*i), (-65*s,0,0)))
