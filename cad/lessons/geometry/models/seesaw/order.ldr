@@ -54,7 +54,7 @@
 1 71 50 24.949403 -382.622288 1 0 0 0 1 0 0 0 1 3673.dat
 1 0 50 16.632935 -421.748192 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // Step 10. Put the first hole of a 7-hole beam on the lower grey pin of the back beam. Push a grey pin into its last hole, from the outside. Do the same on the other side.
+0 // Step 10. Put the first hole of a 7-hole beam on the lower grey pin of the back beam. Push a grey pin into its last hole, from the outside. Do the same on the other side. Both beams still swing loosely. Step 14 holds them.
 1 71 -60 -47.525299 -441.311144 0 -1 0 0.978148 0 0.207912 -0.207912 0 0.978148 32524.dat
 1 71 -70 -35.050597 -382.622288 1 0 0 0 1 0 0 0 1 3673.dat
 1 71 60 -47.525299 -441.311144 0 -1 0 0.978148 0 0.207912 -0.207912 0 0.978148 32524.dat
@@ -229,7 +229,7 @@
 1 71 0 40 -120 0 0 1 0 1 0 -1 0 0 32524.dat
 1 71 0 40 120 0 0 1 0 1 0 -1 0 0 32524.dat
 0 STEP
-0 // Step 32. Put charged batteries in the EV3 first. The lid is out of reach later. Press the EV3 down onto the four blue pins, screen up.
+0 // Step 32. Put the rechargeable battery or six AA batteries into the EV3 first. The lid is out of reach later. Press the EV3 down onto the four blue pins, screen up.
 1 15 0 -60 0 -1 0 0 0 1 0 0 0 -1 95646.dat
 0 STEP
 0 // Step 33. Push the cross end of a blue axle pin into the end hole of the short arm of a white bent beam. Push a long blue pin through the hole nearest the bend, until it sticks out on both sides. Make two of these.
