@@ -731,6 +731,8 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 ![Step 68](../../studio/guides/lessons/cad/enterprise-68-d1.png)
 
+![Step 68](../../studio/guides/lessons/cad/enterprise-68-d2.png)
+
 ![Step 68](../../studio/guides/lessons/cad/enterprise-68.png)
 
 ### Step 69
@@ -747,7 +749,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 1. Use your route from 69 plus chosen extras, in order.
 2. Gyro 71–76 (lead from 18) · Medium motor 77–84.
-3. Touch 85–89 · IR 90–94 · Colour 95–97 or 95–100 → 101.
+3. Touch 85–89 · Infrared 90–94 · Colour 95–97 or 95–100 → 101.
 
 ![Step 70](../../studio/guides/lessons/cad/enterprise-70.png)
 
@@ -767,7 +769,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 <img src="trays/gyro-arms.png" alt="2× 32039" width="106">
 
 1. Press a grey connector onto each end of the axle.
-2. Point both sockets away from the cable port.
+2. Point both cross holes away from the cable socket.
 
 ![Step 72](../../studio/guides/lessons/cad/enterprise-72-d1.png)
 
@@ -815,7 +817,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 1. Stand the robot upright on a flat surface.
 2. Loop the lead along the left edge, clear of the screen and buttons.
-3. With the robot still, plug into 2 from the front.
+3. With the robot still, plug into port 2 from the front.
 
 ![Step 76](../../studio/guides/lessons/cad/enterprise-76-d1.png)
 
@@ -913,7 +915,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 <img src="trays/touch-block.png" alt="1× 32140, 2× 2780" width="212">
 
-1. No touch → IR 90, colour 95 or finish 101.
+1. No touch → infrared 90, colour 95 or finish 101.
 2. With two colour sensors, fit touch only through 88.
 3. From the left, fit two pins in the short arm, one at the corner.
 
@@ -956,7 +958,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 1. Two colour sensors → skip 89, leave touch unplugged.
 2. Plug into the touch sensor from behind.
-3. Plug the other end into 1 from the front.
+3. Plug the other end into port 1 from the front.
 
 ![Step 89](../../studio/guides/lessons/cad/enterprise-89-d1.png)
 
@@ -1006,7 +1008,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 <img src="trays/range-cable.png" alt="1× 35 cm" width="106">
 
 1. Plug into the infrared sensor from behind.
-2. Plug into 4 from the front, clear of the window.
+2. Plug into port 4 from the front, clear of the window.
 3. Colour sensors → 95. Otherwise → 101.
 
 ![Step 94](../../studio/guides/lessons/cad/enterprise-94-d1.png)
@@ -1039,7 +1041,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 <img src="trays/colour-right-cable.png" alt="1× 25 cm" width="106">
 
 1. Plug into the right colour sensor from above.
-2. Plug the other end into 3 from the front.
+2. Plug the other end into port 3 from the front.
 3. One colour sensor → 101. Two → 98.
 
 ![Step 97](../../studio/guides/lessons/cad/enterprise-97-d1.png)
@@ -1070,11 +1072,15 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 <img src="trays/colour-left-cable.png" alt="1× 25 cm" width="106">
 
-1. Slide the plug in from the left, under any IR sensor.
+1. Slide the plug in from the left, under any infrared sensor.
 2. Press it straight down into the left colour sensor.
-3. Plug the other end into 1 from the front.
+3. Plug the other end into port 1 from the front.
 
 ![Step 100](../../studio/guides/lessons/cad/enterprise-100-d1.png)
+
+![Step 100](../../studio/guides/lessons/cad/enterprise-100-d2.png)
+
+![Step 100](../../studio/guides/lessons/cad/enterprise-100-d3.png)
 
 ![Step 100](../../studio/guides/lessons/cad/enterprise-100.png)
 
@@ -1094,7 +1100,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 ### Step 102
 
-1. Charge the pack from the front, below inputs 2 and 3.
+1. Charge the pack from the front, below ports 2 and 3.
 2. Continue only to replace AA cells.
 3. Switch off the EV3.
 
@@ -1211,7 +1217,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 ### Step 115
 
-1. Align the bent support from the left with any IR sensor.
+1. Align the bent support from the left with any infrared sensor.
 2. Press two pins into the EV3 and two into the motor together.
 3. Check that the left roller spins freely.
 

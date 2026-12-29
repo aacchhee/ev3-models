@@ -238,25 +238,25 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 **EN**
 
-1. Make two rails on the table.
+1. Make two long beams on the table.
 2. Push an 8L axle through the end hole of each grey 13-hole beam until the stop touches the beam.
 3. The axles can slide until you fit the bushes in steps 21 and 23.
 
 **NB**
 
-1. Lag to skinner på bordet.
+1. Lag to lange bjelker på bordet.
 2. Skyv en 8L-aksling gjennom det ytterste hullet i hver grå bjelke med 13 hull til stoppkanten møter bjelken.
 3. Akslingene kan gli til du setter på bøssingene i trinn 21 og 23.
 
 **RU**
 
-1. Соберите две направляющие на столе.
+1. Соберите две длинные балки на столе.
 2. Вставьте ось 8L в крайнее отверстие каждой серой балки на 13 отверстий до упора.
 3. Оси могут сдвигаться, пока вы не наденете втулки на шагах 21 и 23.
 
 **DE**
 
-1. Baue zwei Schienen auf dem Tisch.
+1. Baue zwei lange Balken auf dem Tisch.
 2. Schiebe je eine 8L-Achse bis zum Anschlag ins letzte Loch eines grauen Balkens mit 13 Löchern.
 3. Die Achsen können noch rutschen, bis du in Schritt 21 und 23 die Buchsen aufsteckst.
 
@@ -326,26 +326,26 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 **EN**
 
-1. Point one rail’s axle to the right at the front.
-2. Press the rail against the middle motor’s right side.
+1. Point the axle of one long beam to the right at the front.
+2. Press the beam against the middle motor’s right side.
 3. Pins 3 and 5 enter the outer holes of the lower bracket.
 
 **NB**
 
-1. La akslingen på én bjelke peke mot høyre foran.
+1. La akslingen på én lang bjelke peke mot høyre foran.
 2. Trykk bjelken mot høyre side av midtmotoren.
 3. Pinnene 3 og 5 går i de ytterste hullene på den nedre braketten.
 
 **RU**
 
-1. Спереди направьте ось одной балки вправо.
+1. Спереди направьте ось одной длинной балки вправо.
 2. Прижмите балку к центральному мотору справа.
 3. Штифты 3 и 5 входят в крайние отверстия нижнего кронштейна.
 
 **DE**
 
-1. Die Achse eines Trägers zeigt vorn nach rechts.
-2. Drücke den Träger rechts an den Motor in der Mitte.
+1. Die Achse eines langen Balkens zeigt vorn nach rechts.
+2. Drücke den Balken rechts an den Motor in der Mitte.
 3. Stifte 3 und 5 kommen in die äußeren Löcher der unteren Halterung.
 
 ### 11 / 64
@@ -855,7 +855,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 **DE**
 
-1. Baue die Seitenträger auf dem Tisch, zuerst den linken.
+1. Baue die Seitenbalken auf dem Tisch, zuerst den linken.
 2. Stecke von der Seite mit den zwei Stiften einen langen blauen Stift mit dem kurzen Ende zuerst ins Loch dazwischen.
 
 ### 29 / 64

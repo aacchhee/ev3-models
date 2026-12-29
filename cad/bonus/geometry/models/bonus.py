@@ -115,6 +115,8 @@ def generate(robot, tmp, library, check, draft=None, only=()):
     # EXTRA = [(109, titles)] gives the steps from there on a section of their own on the website.
     gone, off, extras = source.get("GONE", []), source.get("OFF", ()), source.get("EXTRA", [])
     bare = source.get("BARE", ())
+    # LID = {"124": (#n, 90)} opens EV3 brick #n in that picture. The lid for AA batteries is drawn this far below it.
+    lids = source.get("LID", {})
     cables = source.get("CABLES", {})  # {step: {length: count}}
     # MARKS = True puts a green ring or cross on every hole that takes a part. Each one has to show in a picture
     # of its step. UNSEEN = {step: {"hole": count}} accepts connections that no view can show.
@@ -224,6 +226,13 @@ def generate(robot, tmp, library, check, draft=None, only=()):
             shown = dict(zip(order,rows))
             apart.update((a,b) for a,b in pairs if a in shown and b in shown and
                          math.dist(offset(shown[a],shown[b]),offset(parts[a-1],parts[b-1])) > .1)
+        if label in lids:
+            brick, way = lids[label]
+            pid, colour, at, m = rows[order.index(brick)]
+            spot = lambda x, y, z: [a+m[3*k]*x+m[3*k+1]*y+m[3*k+2]*z for k,a in enumerate(at)]
+            rows = [["99141c01",*row[1:]] if i == brick else row for i,row in zip(order,rows)]
+            vivid.append(["99143",71,spot(0,90+way,0),m])
+            arrows += [(spot(-90,96,z),spot(-90,70+way,z)) for z in (-90,90)]
         cords = leads.picture(n, dict(zip(order,rows)), n in off, view) if leads and joints and wired else []
         for _,row,new,*_ in cords:
             (vivid if new or not prior else faint).append(row)
@@ -339,8 +348,8 @@ def generate(robot, tmp, library, check, draft=None, only=()):
             letter = ascii_lowercase[len(names[n])-1]
             cuts.append((f"steps/{robot}-{n:02}{letter}.png",detail,steps[n-1][0],n))
             names[n].append(cuts[-1][0])
-    if unknown := {*pulls, *extra, *zoom, *close, *poses} - {Path(job[0]).stem.removeprefix(robot+"-") for job in jobs}:
-        raise ValueError(("PULL, ARROWS, ZOOM or POSE for no picture", sorted(unknown)))
+    if unknown := {*pulls, *extra, *zoom, *close, *poses, *lids} - {Path(job[0]).stem.removeprefix(robot+"-") for job in jobs}:
+        raise ValueError(("PULL, ARROWS, ZOOM, POSE or LID for no picture", sorted(unknown)))
     for n in sorted(needed):
         missing = Counter(what[0] for what in needed[n]-covered_by[n] if what[0] != "part")
         if missing != Counter(unseen.get(n, {})):
@@ -369,7 +378,7 @@ def generate(robot, tmp, library, check, draft=None, only=()):
         prepare.BUILD = tmp
         # Only read the pinned parts cache. All intermediate data is unique to this run.
         (tmp / "ldraw-library.zip").write_bytes((library / "ldraw-library.zip").read_bytes())
-        prepare.geometry({r[0] for r in parts} | ({"933c01"} if leads else set()),prefix=robot+"-")
+        prepare.geometry({r[0] for r in parts} | ({"933c01"} if leads else set()) | ({"99141c01","99143"} if lids else set()),prefix=robot+"-")
         mesh = tmp / (robot+"-cad.json")
         if props or leads:
             shapes = {f"{prop}.dat": block(rings) if isinstance(rings[0], tuple) and len(rings) == 2 else turned(rings) for prop,(*_,rings) in props.items()}

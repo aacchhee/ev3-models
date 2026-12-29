@@ -111,7 +111,7 @@ under unplug or move are drawn in colour, plugs under stay remain in the EV3.
 2. Check both wheels turn without rubbing. Check the two knob-wheel pairs mesh.
    The arms must clear the tyres and the leads must stay slack as the shoulders
    move. Keep the touch button, screen and keys accessible.
-3. Check the loop from C passes under the rear guard without touching the
+3. Check the loop from C passes under the rubber link without touching the
    red button. Move both arms gently through a short arc and make sure the
    black panels stay in place. Check that the rechargeable pack clears both
    motor leads and that each plug sits straight in its socket.

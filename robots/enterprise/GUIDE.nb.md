@@ -731,6 +731,8 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 ![Trinn 68](../../studio/guides/lessons/cad/enterprise-68-d1.png)
 
+![Trinn 68](../../studio/guides/lessons/cad/enterprise-68-d2.png)
+
 ![Trinn 68](../../studio/guides/lessons/cad/enterprise-68.png)
 
 ### Trinn 69
@@ -747,7 +749,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 1. Følg ruten fra 69 med valgte tillegg i nummerrekkefølge.
 2. Gyro 71–76 (kabel fra 18) · Mellomstor motor 77–84.
-3. Trykk 85–89 · IR 90–94 · Farge 95–97 eller 95–100 → 101.
+3. Trykk 85–89 · Infrarød 90–94 · Farge 95–97 eller 95–100 → 101.
 
 ![Trinn 70](../../studio/guides/lessons/cad/enterprise-70.png)
 
@@ -767,7 +769,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 <img src="trays/gyro-arms.png" alt="2× 32039" width="106">
 
 1. Trykk en grå kobling på hver ende av akselen.
-2. La begge hullene peke bort fra kabelkontakten.
+2. La begge krysshullene peke bort fra kabelkontakten.
 
 ![Trinn 72](../../studio/guides/lessons/cad/enterprise-72-d1.png)
 
@@ -815,7 +817,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 1. Sett roboten på hjulene på et flatt underlag.
 2. Før kabelen i en bue langs venstre kant, uten å dekke skjermen eller knappene.
-3. Sett pluggen i 2 forfra mens roboten står i ro.
+3. Sett pluggen i port 2 forfra mens roboten står i ro.
 
 ![Trinn 76](../../studio/guides/lessons/cad/enterprise-76-d1.png)
 
@@ -913,7 +915,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 <img src="trays/touch-block.png" alt="1× 32140, 2× 2780" width="212">
 
-1. Uten trykksensor → IR 90, farge 95 eller sluttkontroll 101.
+1. Uten trykksensor → infrarød 90, farge 95 eller sluttkontroll 101.
 2. Med to fargesensorer følger du bare 85–88 for trykksensoren.
 3. Sett inn to pinner i den korte armen fra venstre, én i hjørnet.
 
@@ -1006,7 +1008,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 <img src="trays/range-cable.png" alt="1× 35 cm" width="106">
 
 1. Sett pluggen inn i den infrarøde sensoren bakfra.
-2. Sett den andre pluggen i 4 forfra, unna vinduet.
+2. Sett den andre pluggen i port 4 forfra, unna vinduet.
 3. Fargesensorer → 95. Ellers → 101.
 
 ![Trinn 94](../../studio/guides/lessons/cad/enterprise-94-d1.png)
@@ -1039,7 +1041,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 <img src="trays/colour-right-cable.png" alt="1× 25 cm" width="106">
 
 1. Sett pluggen i høyre fargesensor ovenfra.
-2. Sett den andre enden i 3 forfra.
+2. Sett den andre enden i port 3 forfra.
 3. Én fargesensor → 101. To → 98.
 
 ![Trinn 97](../../studio/guides/lessons/cad/enterprise-97-d1.png)
@@ -1070,11 +1072,15 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 <img src="trays/colour-left-cable.png" alt="1× 25 cm" width="106">
 
-1. Skyv pluggen inn fra venstre under eventuell IR-sensor.
+1. Skyv pluggen inn fra venstre under eventuell infrarød sensor.
 2. Trykk den rett ned i venstre fargesensor.
-3. Sett den andre enden i 1 forfra.
+3. Sett den andre enden i port 1 forfra.
 
 ![Trinn 100](../../studio/guides/lessons/cad/enterprise-100-d1.png)
+
+![Trinn 100](../../studio/guides/lessons/cad/enterprise-100-d2.png)
+
+![Trinn 100](../../studio/guides/lessons/cad/enterprise-100-d3.png)
 
 ![Trinn 100](../../studio/guides/lessons/cad/enterprise-100.png)
 
@@ -1094,7 +1100,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 ### Trinn 102
 
-1. Lad batteripakken forfra, under inngang 2 og 3.
+1. Lad batteripakken forfra, under portene 2 og 3.
 2. Fortsett bare for å bytte AA-batterier.
 3. Slå av EV3.
 
@@ -1211,7 +1217,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 ### Trinn 115
 
-1. Rett inn den bøyde støtten fra venstre med eventuell IR-sensor.
+1. Rett inn den bøyde støtten fra venstre med eventuell infrarød sensor.
 2. Trykk to pinner inn i EV3-klossen og to i motoren samtidig.
 3. Sjekk at venstre rulle går fritt.
 

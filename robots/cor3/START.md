@@ -31,7 +31,7 @@ The program does not notice a wheel or tool motor that turns the wrong way. Watc
 
 For wrong motion, rubbing or a stall press **Back** immediately. The firmware stops the program. The example does not poll Back. Stay clear until everything settles. Power off before returning the arm to the start mark.
 
-Select **File Navigation → PyRBF → COR3**. Holding **Enter** to open it can start motion immediately. It reads Enter once. Releasing it does **not** stop the motors.
+Select **File Navigation → PyRBF → COR3**. Hold **Enter** while you start it. Motion can begin immediately. The program reads Enter once. Releasing it does **not** stop the motors.
 
 ## Norsk bokmål
 

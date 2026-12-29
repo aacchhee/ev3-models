@@ -149,7 +149,7 @@ def document(key, original):
                    'Tool': groups[23], 'Touch': groups[19], 'Gyro': groups[22],
                    'Range unit': groups[20], 'Right colour': groups[21], 'Left colour': groups[24]}
         text.extend(['Choose **one** of the first three columns. Each includes the drive base. Add only the attachments you have not counted already.', '',
-                     'One Home Set 31313 supplies Base or Range. For Dual, add one colour sensor (95650) from a Core Set 45544 or another 31313. The optional gyro (99380) comes from 45544. The left colour sensor and touch sensor share input 1 and a 25 cm lead. Connect only one at a time.', '',
+                     'One Home Set 31313 supplies Base or Range. For Dual, add one colour sensor (95650) from a Core Set 45544 or another 31313. The optional gyro (99380) comes from 45544. The left colour sensor and touch sensor share port 1 and a 25 cm lead. Connect only one at a time.', '',
                      'The base uses 84 pieces through printed step 17, including two small L-beams and their four pins. The cover notes give 82. The original uses 117 pieces with all attachments. The new gyro mount adds one piece for a total of 118.', ''])
     elif key == 'discovery':
         base = sum((groups[n] for n in range(1, 14)), Counter())

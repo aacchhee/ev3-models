@@ -16,7 +16,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 **273** × LDraw · ID : [Colour / Farge / Цвет / Farbe](https://library.ldraw.org/colours)
 
-## 1 / 124
+## 1 / 125
 
 [PDF 2](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=2) · 3 × `32184:4` · 6 × `43093:1`
 
@@ -30,7 +30,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 1](steps/plott3r-01.png)
 
-## 2 / 124
+## 2 / 125
 
 [PDF 2](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=2) · 1 × `32278:0`
 
@@ -44,7 +44,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 2](steps/plott3r-02.png)
 
-## 3 / 124
+## 3 / 125
 
 [PDF 2](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=2) · 1 × `32270:0` · 1 × `87083:72`
 
@@ -60,7 +60,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 3a](steps/plott3r-03a.png)
 
-## 4 / 124
+## 4 / 125
 
 [PDF 2](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=2) · 2 × `2780:0`
 
@@ -74,7 +74,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 4](steps/plott3r-04.png)
 
-## 5 / 124
+## 5 / 125
 
 [PDF 3](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=3) · 1 × `44294:71` · 1 × `59443:4`
 
@@ -90,7 +90,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 5a](steps/plott3r-05a.png)
 
-## 6 / 124
+## 6 / 125
 
 [PDF 3](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=3) · 1 × `32073:71` · 1 × `3713:4`
 
@@ -106,7 +106,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 6a](steps/plott3r-06a.png)
 
-## 7 / 124
+## 7 / 125
 
 [PDF 3](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=3) · 1 × `44309:0` · 1 × `56145:0`
 
@@ -122,7 +122,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 7a](steps/plott3r-07a.png)
 
-## 8 / 124
+## 8 / 125
 
 [PDF 3](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=3) · 1 × `3713:4` · 1 × `44309:0` · 1 × `56145:0`
 
@@ -136,7 +136,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 8](steps/plott3r-08.png)
 
-## 9 / 124
+## 9 / 125
 
 [PDF 3](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=3) · 1 × `3713:4`
 
@@ -154,7 +154,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 9b](steps/plott3r-09b.png)
 
-## 10 / 124
+## 10 / 125
 
 [PDF 4](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=4)
 
@@ -168,7 +168,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 10](steps/plott3r-10.png)
 
-## 11 / 124
+## 11 / 125
 
 [PDF 5](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=5) · 3 × `32184:4` · 6 × `43093:1`
 
@@ -182,7 +182,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 11](steps/plott3r-11.png)
 
-## 12 / 124
+## 12 / 125
 
 [PDF 5](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=5) · 1 × `32278:0`
 
@@ -196,7 +196,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 12](steps/plott3r-12.png)
 
-## 13 / 124
+## 13 / 125
 
 [PDF 5](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=5) · 2 × `2780:0`
 
@@ -210,7 +210,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 13](steps/plott3r-13.png)
 
-## 14 / 124
+## 14 / 125
 
 [PDF 6](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=6) · 1 × `44294:71` · 1 × `59443:4`
 
@@ -226,7 +226,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 14a](steps/plott3r-14a.png)
 
-## 15 / 124
+## 15 / 125
 
 [PDF 6](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=6) · 1 × `32073:71` · 1 × `3713:4`
 
@@ -242,7 +242,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 15a](steps/plott3r-15a.png)
 
-## 16 / 124
+## 16 / 125
 
 [PDF 6](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=6) · 1 × `44309:0` · 1 × `56145:0`
 
@@ -258,7 +258,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 16a](steps/plott3r-16a.png)
 
-## 17 / 124
+## 17 / 125
 
 [PDF 6](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=6) · 1 × `3713:4` · 1 × `44309:0` · 1 × `56145:0`
 
@@ -272,7 +272,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 17](steps/plott3r-17.png)
 
-## 18 / 124
+## 18 / 125
 
 [PDF 6](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=6) · 1 × `3713:4`
 
@@ -290,7 +290,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 18b](steps/plott3r-18b.png)
 
-## 19 / 124
+## 19 / 125
 
 [PDF 7](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=7)
 
@@ -304,7 +304,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 19](steps/plott3r-19.png)
 
-## 20 / 124
+## 20 / 125
 
 [PDF 8](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=8) · 2 × `64178:71`
 
@@ -320,7 +320,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 20a](steps/plott3r-20a.png)
 
-## 21 / 124
+## 21 / 125
 
 [PDF 9](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=9) · 2 × `32498:0`
 
@@ -336,7 +336,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 21a](steps/plott3r-21a.png)
 
-## 22 / 124
+## 22 / 125
 
 [PDF 9](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=9) · 1 × `2780:0` · 1 × `32054:4` · 1 × `32316:0`
 
@@ -354,7 +354,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 22b](steps/plott3r-22b.png)
 
-## 23 / 124
+## 23 / 125
 
 [PDF 10](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=10) · 2 × `32054:4` · 1 × `41239:0`
 
@@ -372,7 +372,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 23b](steps/plott3r-23b.png)
 
-## 24 / 124
+## 24 / 125
 
 [PDF 11](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=11) · 1 × `32054:4` · 1 × `32316:0` · 1 × `40490:0` · 2 × `6558:1`
 
@@ -388,7 +388,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 24a](steps/plott3r-24a.png)
 
-## 25 / 124
+## 25 / 125
 
 [PDF 12](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=12) · 4 × `2780:0`
 
@@ -402,7 +402,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 25](steps/plott3r-25.png)
 
-## 26 / 124
+## 26 / 125
 
 [PDF 13](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=13) · 2 × `32316:0`
 
@@ -416,7 +416,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 26](steps/plott3r-26.png)
 
-## 27 / 124
+## 27 / 125
 
 [PDF 14](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=14) · 2 × `2780:0` · 2 × `43093:1`
 
@@ -430,7 +430,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 27](steps/plott3r-27.png)
 
-## 28 / 124
+## 28 / 125
 
 [PDF 15](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=15) · 2 × `32271:0`
 
@@ -444,7 +444,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 28](steps/plott3r-28.png)
 
-## 29 / 124
+## 29 / 125
 
 [PDF 16](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=16) · 2 × `2780:0` · 2 × `43093:1`
 
@@ -458,7 +458,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 29](steps/plott3r-29.png)
 
-## 30 / 124
+## 30 / 125
 
 [PDF 17](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=17) · 2 × `32271:0`
 
@@ -472,7 +472,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 30](steps/plott3r-30.png)
 
-## 31 / 124
+## 31 / 125
 
 [PDF 18](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=18) · 4 × `2780:0`
 
@@ -486,7 +486,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 31](steps/plott3r-31.png)
 
-## 32 / 124
+## 32 / 125
 
 [PDF 19](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=19) · 2 × `32278:0`
 
@@ -500,7 +500,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 32](steps/plott3r-32.png)
 
-## 33 / 124
+## 33 / 125
 
 [PDF 20](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=20) · 2 × `32293:0` · 4 × `6628:0`
 
@@ -514,7 +514,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 33](steps/plott3r-33.png)
 
-## 34 / 124
+## 34 / 125
 
 [PDF 20](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=20)
 
@@ -528,7 +528,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 34](steps/plott3r-34.png)
 
-## 35 / 124
+## 35 / 125
 
 [PDF 21](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=21)
 
@@ -542,7 +542,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 35](steps/plott3r-35.png)
 
-## 36 / 124
+## 36 / 125
 
 [PDF 22](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=22) · 1 × `2780:0` · 1 × `48989:71`
 
@@ -556,7 +556,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 36](steps/plott3r-36.png)
 
-## 37 / 124
+## 37 / 125
 
 [PDF 22](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=22) · 1 × `32525:4` · 1 × `48989:71`
 
@@ -570,7 +570,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 37](steps/plott3r-37.png)
 
-## 38 / 124
+## 38 / 125
 
 [PDF 22](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=22) · 2 × `2780:0`
 
@@ -584,7 +584,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 38](steps/plott3r-38.png)
 
-## 39 / 124
+## 39 / 125
 
 [PDF 22](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=22) · 2 × `32523:0`
 
@@ -598,7 +598,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 39](steps/plott3r-39.png)
 
-## 40 / 124
+## 40 / 125
 
 [PDF 23](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=23)
 
@@ -612,7 +612,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 40](steps/plott3r-40.png)
 
-## 41 / 124
+## 41 / 125
 
 [PDF 24](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=24) · 1 × `42003:4` · 1 × `43093:1`
 
@@ -626,7 +626,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 41](steps/plott3r-41.png)
 
-## 42 / 124
+## 42 / 125
 
 [PDF 24](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=24) · 1 × `40490:0` · 4 × `6558:1`
 
@@ -640,7 +640,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 42](steps/plott3r-42.png)
 
-## 43 / 124
+## 43 / 125
 
 [PDF 24](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=24) · 1 × `42003:4` · 1 × `43093:1`
 
@@ -654,7 +654,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 43](steps/plott3r-43.png)
 
-## 44 / 124
+## 44 / 125
 
 [PDF 24](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=24) · 2 × `42003:4` · 2 × `43093:1`
 
@@ -668,7 +668,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 44](steps/plott3r-44.png)
 
-## 45 / 124
+## 45 / 125
 
 [PDF 25](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=25)
 
@@ -684,7 +684,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 45a](steps/plott3r-45a.png)
 
-## 46 / 124
+## 46 / 125
 
 [PDF 26](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=26) · 2 × `43093:1` · 1 × `48989:71` · 2 × `60483:0`
 
@@ -698,7 +698,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 46](steps/plott3r-46.png)
 
-## 47 / 124
+## 47 / 125
 
 [PDF 26](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=26) · 2 × `2780:0` · 1 × `32525:4` · 1 × `48989:71`
 
@@ -712,7 +712,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 47](steps/plott3r-47.png)
 
-## 48 / 124
+## 48 / 125
 
 [PDF 26](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=26) · 2 × `32523:0`
 
@@ -726,7 +726,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 48](steps/plott3r-48.png)
 
-## 49 / 124
+## 49 / 125
 
 [PDF 27](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=27)
 
@@ -740,7 +740,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 49](steps/plott3r-49.png)
 
-## 50 / 124
+## 50 / 125
 
 [PDF 28](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=28) · 1 × `6536:4` · 1 × `6587:28` · 1 × `95658:15`
 
@@ -754,7 +754,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 50](steps/plott3r-50.png)
 
-## 51 / 124
+## 51 / 125
 
 [PDF 28](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=28) · 1 × `32269:0` · 1 × `87083:72`
 
@@ -770,7 +770,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 51a](steps/plott3r-51a.png)
 
-## 52 / 124
+## 52 / 125
 
 [PDF 28](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=28) · 1 × `48989:71`
 
@@ -784,7 +784,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 52](steps/plott3r-52.png)
 
-## 53 / 124
+## 53 / 125
 
 [PDF 29–30](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=29)
 
@@ -804,7 +804,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 53c](steps/plott3r-53c.png)
 
-## 54 / 124
+## 54 / 125
 
 [PDF 31](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=31) · 4 × `2780:0` · 1 × `32316:0`
 
@@ -818,7 +818,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 54](steps/plott3r-54.png)
 
-## 55 / 124
+## 55 / 125
 
 [PDF 31](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=31) · 4 × `2780:0` · 1 × `32525:4`
 
@@ -832,7 +832,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 55](steps/plott3r-55.png)
 
-## 56 / 124
+## 56 / 125
 
 [PDF 31](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=31) · 2 × `32009:0`
 
@@ -846,7 +846,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 56](steps/plott3r-56.png)
 
-## 57 / 124
+## 57 / 125
 
 [PDF 31](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=31)
 
@@ -864,7 +864,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 57b](steps/plott3r-57b.png)
 
-## 58 / 124
+## 58 / 125
 
 [PDF 32](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=32) · 1 × `3673:71` · 1 × `95658:15`
 
@@ -878,7 +878,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 58](steps/plott3r-58.png)
 
-## 59 / 124
+## 59 / 125
 
 [PDF 32](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=32) · 1 × `62462:71` · 1 × `87082:71`
 
@@ -894,7 +894,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 59a](steps/plott3r-59a.png)
 
-## 60 / 124
+## 60 / 125
 
 [PDF 32](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=32) · 1 × `32034:4` · 1 × `87082:71`
 
@@ -908,7 +908,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 60](steps/plott3r-60.png)
 
-## 61 / 124
+## 61 / 125
 
 [PDF 32](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=32) · 2 × `2780:0` · 1 × `48989:71`
 
@@ -922,7 +922,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 61](steps/plott3r-61.png)
 
-## 62 / 124
+## 62 / 125
 
 [PDF 33](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=33) · 1 × `40490:0`
 
@@ -936,7 +936,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 62](steps/plott3r-62.png)
 
-## 63 / 124
+## 63 / 125
 
 [PDF 33](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=33) · 2 × `2780:0`
 
@@ -950,7 +950,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 63](steps/plott3r-63.png)
 
-## 64 / 124
+## 64 / 125
 
 [PDF 33](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=33) · 1 × `48989:71`
 
@@ -964,7 +964,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 64](steps/plott3r-64.png)
 
-## 65 / 124
+## 65 / 125
 
 [PDF 33](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=33) · 1 × `4519:71`
 
@@ -980,7 +980,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 65a](steps/plott3r-65a.png)
 
-## 66 / 124
+## 66 / 125
 
 [PDF 33](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=33) · 1 × `32269:0`
 
@@ -996,7 +996,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 66a](steps/plott3r-66a.png)
 
-## 67 / 124
+## 67 / 125
 
 [PDF 34–35](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=34)
 
@@ -1014,7 +1014,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 67b](steps/plott3r-67b.png)
 
-## 68 / 124
+## 68 / 125
 
 [PDF 36](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=36) · 4 × `2780:0` · 1 × `32316:0`
 
@@ -1028,7 +1028,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 68](steps/plott3r-68.png)
 
-## 69 / 124
+## 69 / 125
 
 [PDF 36](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=36) · 4 × `2780:0` · 1 × `32525:4`
 
@@ -1042,7 +1042,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 69](steps/plott3r-69.png)
 
-## 70 / 124
+## 70 / 125
 
 [PDF 36](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=36) · 2 × `32009:0`
 
@@ -1056,7 +1056,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 70](steps/plott3r-70.png)
 
-## 71 / 124
+## 71 / 125
 
 [PDF 36](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=36)
 
@@ -1074,7 +1074,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 71b](steps/plott3r-71b.png)
 
-## 72 / 124
+## 72 / 125
 
 [PDF 37](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=37) · 4 × `2780:0` · 2 × `40490:0`
 
@@ -1088,7 +1088,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 72](steps/plott3r-72.png)
 
-## 73 / 124
+## 73 / 125
 
 [PDF 37](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=37) · 4 × `2780:0`
 
@@ -1102,7 +1102,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 73](steps/plott3r-73.png)
 
-## 74 / 124
+## 74 / 125
 
 [PDF 37](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=37) · 1 × `32524:0`
 
@@ -1116,7 +1116,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 74](steps/plott3r-74.png)
 
-## 75 / 124
+## 75 / 125
 
 [PDF 37](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=37)
 
@@ -1132,7 +1132,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 75a](steps/plott3r-75a.png)
 
-## 76 / 124
+## 76 / 125
 
 [PDF 38](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=38) · 1 × `32062:4` · 1 × `6589:19` · 1 × `99455:15`
 
@@ -1148,7 +1148,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 76a](steps/plott3r-76a.png)
 
-## 77 / 124
+## 77 / 125
 
 [PDF 38](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=38) · 5 × `2780:0`
 
@@ -1164,7 +1164,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 77a](steps/plott3r-77a.png)
 
-## 78 / 124
+## 78 / 125
 
 [PDF 38](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=38) · 2 × `2780:0` · 1 × `40490:0`
 
@@ -1178,7 +1178,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 78](steps/plott3r-78.png)
 
-## 79 / 124
+## 79 / 125
 
 [PDF 38](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=38) · 1 × `32316:0`
 
@@ -1192,7 +1192,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 79](steps/plott3r-79.png)
 
-## 80 / 124
+## 80 / 125
 
 [PDF 38](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=38) · 1 × `2780:0` · 1 × `48989:71`
 
@@ -1206,7 +1206,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 80](steps/plott3r-80.png)
 
-## 81 / 124
+## 81 / 125
 
 [PDF 38](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=38) · 2 × `2780:0` · 1 × `32316:0`
 
@@ -1220,7 +1220,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 81](steps/plott3r-81.png)
 
-## 82 / 124
+## 82 / 125
 
 [PDF 38](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=38) · 1 × `40490:0`
 
@@ -1234,7 +1234,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 82](steps/plott3r-82.png)
 
-## 83 / 124
+## 83 / 125
 
 [PDF 39](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=39) · 1 × `87083:72`
 
@@ -1248,7 +1248,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 83](steps/plott3r-83.png)
 
-## 84 / 124
+## 84 / 125
 
 [PDF 39](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=39) · 1 × `2780:0` · 1 × `48989:71`
 
@@ -1262,7 +1262,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 84](steps/plott3r-84.png)
 
-## 85 / 124
+## 85 / 125
 
 [PDF 39](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=39) · 2 × `2780:0` · 1 × `32316:0`
 
@@ -1276,7 +1276,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 85](steps/plott3r-85.png)
 
-## 86 / 124
+## 86 / 125
 
 [PDF 39](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=39) · 1 × `32140:0` · 1 × `6628:0`
 
@@ -1290,7 +1290,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 86](steps/plott3r-86.png)
 
-## 87 / 124
+## 87 / 125
 
 [PDF 39](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=39) · 1 × `32269:0` · 1 × `32498:0` · 1 × `87083:72`
 
@@ -1306,7 +1306,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 87a](steps/plott3r-87a.png)
 
-## 88 / 124
+## 88 / 125
 
 [PDF 40](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=40) · 1 × `64179:71`
 
@@ -1322,7 +1322,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 88a](steps/plott3r-88a.png)
 
-## 89 / 124
+## 89 / 125
 
 [PDF 41](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=41)
 
@@ -1338,7 +1338,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 89a](steps/plott3r-89a.png)
 
-## 90 / 124
+## 90 / 125
 
 [PDF 42](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=42)
 
@@ -1354,7 +1354,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 90a](steps/plott3r-90a.png)
 
-## 91 / 124
+## 91 / 125
 
 [PDF 43](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=43) · 1 × `40490:0`
 
@@ -1370,7 +1370,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 91a](steps/plott3r-91a.png)
 
-## 92 / 124
+## 92 / 125
 
 [PDF 44–45](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=44)
 
@@ -1386,7 +1386,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 92a](steps/plott3r-92a.png)
 
-## 93 / 124
+## 93 / 125
 
 [PDF 46](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=46) · 1 × `32034:4` · 2 × `32073:71`
 
@@ -1402,7 +1402,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 93a](steps/plott3r-93a.png)
 
-## 94 / 124
+## 94 / 125
 
 [PDF 46](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=46) · 1 × `32009:0` · 2 × `3713:4`
 
@@ -1418,7 +1418,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 94a](steps/plott3r-94a.png)
 
-## 95 / 124
+## 95 / 125
 
 [PDF 46](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=46) · 1 × `32034:4` · 2 × `32073:71`
 
@@ -1436,7 +1436,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 95b](steps/plott3r-95b.png)
 
-## 96 / 124
+## 96 / 125
 
 [PDF 46](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=46) · 1 × `32009:0` · 2 × `6536:4`
 
@@ -1452,7 +1452,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 96a](steps/plott3r-96a.png)
 
-## 97 / 124
+## 97 / 125
 
 [PDF 47–48](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=47)
 
@@ -1468,7 +1468,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 97a](steps/plott3r-97a.png)
 
-## 98 / 124
+## 98 / 125
 
 [PDF 49](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=49) · 1 × `41239:0` · 2 × `60484:0` · 4 × `6558:1`
 
@@ -1482,7 +1482,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 98](steps/plott3r-98.png)
 
-## 99 / 124
+## 99 / 125
 
 [PDF 49](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=49) · 1 × `41239:0`
 
@@ -1496,7 +1496,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 99](steps/plott3r-99.png)
 
-## 100 / 124
+## 100 / 125
 
 [PDF 49](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=49) · 2 × `42003:4` · 2 × `6558:1`
 
@@ -1510,7 +1510,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 100](steps/plott3r-100.png)
 
-## 101 / 124
+## 101 / 125
 
 [PDF 49](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=49) · 2 × `87082:71`
 
@@ -1524,7 +1524,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 101](steps/plott3r-101.png)
 
-## 102 / 124
+## 102 / 125
 
 [PDF 49](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=49) · 2 × `2780:0` · 2 × `42003:4`
 
@@ -1538,7 +1538,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 102](steps/plott3r-102.png)
 
-## 103 / 124
+## 103 / 125
 
 [PDF 50](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=50) · 2 × `32184:4` · 2 × `41678:4` · 1 × `55013:72`
 
@@ -1554,7 +1554,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 103a](steps/plott3r-103a.png)
 
-## 104 / 124
+## 104 / 125
 
 [PDF 50](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=50) · 2 × `41678:4` · 1 × `55013:72`
 
@@ -1570,7 +1570,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 104a](steps/plott3r-104a.png)
 
-## 105 / 124
+## 105 / 125
 
 [PDF 50](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=50) · 2 × `32073:71` · 2 × `92907:71`
 
@@ -1584,7 +1584,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 105](steps/plott3r-105.png)
 
-## 106 / 124
+## 106 / 125
 
 [PDF 50](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=50) · 2 × `32184:4`
 
@@ -1600,7 +1600,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 106a](steps/plott3r-106a.png)
 
-## 107 / 124
+## 107 / 125
 
 [PDF 51](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=51) · 1 × `32005:0` · 1 × `6628:0`
 
@@ -1614,7 +1614,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 107](steps/plott3r-107.png)
 
-## 108 / 124
+## 108 / 125
 
 [PDF 51](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=51)
 
@@ -1628,7 +1628,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 108](steps/plott3r-108.png)
 
-## 109 / 124
+## 109 / 125
 
 [PDF 52](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=52)
 
@@ -1642,7 +1642,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 109](steps/plott3r-109.png)
 
-## 110 / 124
+## 110 / 125
 
 [PDF 52](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=52)
 
@@ -1656,7 +1656,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 110](steps/plott3r-110.png)
 
-## 111 / 124
+## 111 / 125
 
 [PDF 53](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=53) · 6 × `2780:0` · 2 × `6558:1` · 1 × `95646:15`
 
@@ -1670,7 +1670,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 111](steps/plott3r-111.png)
 
-## 112 / 124
+## 112 / 125
 
 [PDF 53](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=53) · 4 × `32140:0`
 
@@ -1684,7 +1684,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 112](steps/plott3r-112.png)
 
-## 113 / 124
+## 113 / 125
 
 [PDF 54](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=54) · 4 × `2780:0`
 
@@ -1698,7 +1698,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 113](steps/plott3r-113.png)
 
-## 114 / 124
+## 114 / 125
 
 [PDF 55](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=55)
 
@@ -1716,7 +1716,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 114b](steps/plott3r-114b.png)
 
-## 115 / 124
+## 115 / 125
 
 [PDF 56](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=56) · 1 × 50 cm
 
@@ -1734,7 +1734,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 115b](steps/plott3r-115b.png)
 
-## 116 / 124
+## 116 / 125
 
 [PDF 57](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=57) · 1 × 25 cm
 
@@ -1748,7 +1748,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 116](steps/plott3r-116.png)
 
-## 117 / 124
+## 117 / 125
 
 [PDF 58](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=58) · 1 × 35 cm
 
@@ -1762,7 +1762,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 117](steps/plott3r-117.png)
 
-## 118 / 124
+## 118 / 125
 
 [PDF 58](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=58)
 
@@ -1776,7 +1776,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 118](steps/plott3r-118.png)
 
-## 119 / 124
+## 119 / 125
 
 [PDF 59](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=59)
 
@@ -1792,7 +1792,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 119a](steps/plott3r-119a.png)
 
-## 120 / 124
+## 120 / 125
 
 [PDF 59](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=59)
 
@@ -1806,7 +1806,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 120](steps/plott3r-120.png)
 
-## 121 / 124
+## 121 / 125
 
 [PDF 59](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=59)
 
@@ -1820,7 +1820,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 121](steps/plott3r-121.png)
 
-## 122 / 124
+## 122 / 125
 
 [PDF 59](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=59)
 
@@ -1834,21 +1834,39 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 122](steps/plott3r-122.png)
 
-## 123 / 124
+## 123 / 125
 
 [PDF 59](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=59)
 
-**EN** · Tip the robot onto its gear side, so that the EV3 is on top, and hold it. Now the battery lid faces you. Open it and put in six new AA batteries, or the rechargeable battery. Close it.
+**EN** · Tip the robot onto its gear side, so that the EV3 is on top. It does not stand like this by itself. Hold it until step 125.
 
-**NB** · Vipp roboten over på siden med tannhjulene, slik at EV3 er øverst, og hold den. Nå vender batterilokket mot deg. Åpne det, og sett i seks nye AA-batterier eller det oppladbare batteriet. Lukk igjen.
+**NB** · Vipp roboten over på siden med tannhjulene, slik at EV3 er øverst. Den står ikke støtt slik. Hold den til trinn 125.
 
-**RU** · Положите робота на сторону с шестернями, чтобы EV3 был сверху, и придерживайте его. Теперь крышка батарейного отсека обращена к вам. Откройте её и вставьте шесть новых батареек AA или аккумулятор. Закройте отсек.
+**RU** · Положите робота на сторону с шестернями, чтобы EV3 был сверху. Сам он так не стоит. Придерживайте его до шага 125.
 
-**DE** · Kippe den Roboter auf die Seite mit den Zahnrädern, sodass der EV3 oben ist, und halte ihn fest. Jetzt zeigt der Batteriedeckel zu dir. Öffne ihn und setze sechs neue AA-Batterien oder den Akku ein. Schließe das Fach.
+**DE** · Kippe den Roboter auf die Seite mit den Zahnrädern, sodass der EV3 oben ist. So steht er nicht von allein. Halte ihn bis Schritt 125 fest.
 
 ![PLOTT3R (BANNER PRINT3R) · 123](steps/plott3r-123.png)
 
-## 124 / 124
+![PLOTT3R (BANNER PRINT3R) · 123a](steps/plott3r-123a.png)
+
+## 124 / 125
+
+[PDF 59](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=59)
+
+**EN** · Press the two tabs beside the loudspeaker and take the battery lid off. Put in six new AA batteries, or the rechargeable battery. Put the lid back on. The rechargeable battery needs no lid.
+
+**NB** · Klem på de to tappene ved høyttaleren, og ta batterilokket av. Sett i seks nye AA-batterier eller det oppladbare batteriet. Sett lokket på igjen. Det oppladbare batteriet trenger ikke lokk.
+
+**RU** · Нажмите на два язычка у динамика и снимите крышку батарейного отсека. Вставьте шесть новых батареек AA или аккумулятор. Верните крышку на место. Аккумулятору крышка не нужна.
+
+**DE** · Drücke auf die zwei Laschen am Lautsprecher und nimm den Batteriedeckel ab. Setze sechs neue AA-Batterien oder den Akku ein. Setze den Deckel wieder auf. Der Akku braucht keinen Deckel.
+
+![PLOTT3R (BANNER PRINT3R) · 124](steps/plott3r-124.png)
+
+![PLOTT3R (BANNER PRINT3R) · 124a](steps/plott3r-124a.png)
+
+## 125 / 125
 
 [PDF 59](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=59)
 
@@ -1860,7 +1878,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Setze alles in umgekehrter Reihenfolge wieder zusammen. Stelle den Roboter auf die Füße. Setze den Schlitten auf die roten Träger und raste die Stange auf der Kurbel ein, wie in Schritt 109. Schiebe das Papier ein und stelle den Stift ein wie in Schritt 118.
 
-![PLOTT3R (BANNER PRINT3R) · 124](steps/plott3r-124.png)
+![PLOTT3R (BANNER PRINT3R) · 125](steps/plott3r-125.png)
 
 ## Inventory · Deleliste · Детали · Teileliste
 
