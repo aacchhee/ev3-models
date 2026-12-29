@@ -4,9 +4,9 @@ Count a motor or sensor once, including its moving parts. Match shape and length
 
 Use the EV3 rechargeable battery (95656) from Core Set 45544, or the AA lid (99143) supplied with 31313 and six AA batteries. These power choices are separate from the build totals.
 
-Choose one complete build. All five builds include the chassis and two continuous rubber tracks. Add the last column only for Mission 5 with the spinner. The Mission 5 column includes the handheld beacon. It stays off the robot.
+Choose one complete build. All five builds include the chassis and two continuous rubber tracks. Add the last column only for Mission 5 with the spinner. The Mission 5 column includes the infrared remote. It stays off the robot.
 
-For remote control use one infrared beacon (72156) from the set and two AAA batteries.
+For remote control use one infrared remote (72156), also called the beacon, from the set and two AAA batteries.
 
 | Design | Part | Base | Ball | Claw | Hammer | Spinner | Mission 5 |
 |---|---|---:|---:|---:|---:|---:|---:|
