@@ -1,286 +1,453 @@
-0 EV3D4 | LEGO MINDSTORMS EV3 31313 | static review
+0 EV3D4 | LEGO MINDSTORMS EV3 31313 | static model
 0 Name: model.ldr
 0 // Design by Vassilis Chryssanthakopoulos
 0 // https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf
 0 // PDF SHA256 c21862e51b9eb8dbe4928cfd69cbf3030f2f5132354c906e3c52c11c18db7dca
 0 // See CREDITS.md for scope and inferences.
 0 // 1 | PDF 2-2 | Lay the grey frame flat. Count the holes of each long side from the same short end. Put black pins into holes 1 and 5 from above and into hole 2 from outside.
+0 !BRICKSTUDIO ID 1
 1 71 0 -222.233996 247.81455 1 0 0 0 -0.465153 0.88523 0 -0.88523 -0.465153 64179.dat
+0 !BRICKSTUDIO ID 2
 1 0 -40 -164.468657 228.757647 0 1 0 -0.465153 0 -0.88523 -0.88523 0 0.465153 2780.dat
+0 !BRICKSTUDIO ID 3
 1 0 -40 -235.287064 265.969919 0 1 0 -0.465153 0 -0.88523 -0.88523 0 0.465153 2780.dat
+0 !BRICKSTUDIO ID 4
 1 0 -50 -186.824792 229.208414 1 0 0 0 -0.465153 0.88523 0 -0.88523 -0.465153 2780.dat
+0 !BRICKSTUDIO ID 5
 1 0 40 -164.468657 228.757647 0 1 0 -0.465153 0 -0.88523 -0.88523 0 0.465153 2780.dat
+0 !BRICKSTUDIO ID 6
 1 0 40 -235.287064 265.969919 0 1 0 -0.465153 0 -0.88523 -0.88523 0 0.465153 2780.dat
+0 !BRICKSTUDIO ID 7
 1 0 50 -186.824792 229.208414 1 0 0 0 -0.465153 0.88523 0 -0.88523 -0.465153 2780.dat
 0 STEP
 0 // 2 | PDF 3-3 | Put four grey pins with a hole into the other end of the frame. Two go into the corners from below. Two go into hole 6 of the long sides from outside, counted as before.
+0 !BRICKSTUDIO ID 8
 1 71 -40 -284.65087 258.019152 0 1 0 -0.465153 0 -0.88523 -0.88523 0 0.465153 87082.dat
+0 !BRICKSTUDIO ID 9
 1 71 -60 -257.6432 266.420686 1 0 0 0 -0.465153 0.88523 0 -0.88523 -0.465153 87082.dat
+0 !BRICKSTUDIO ID 10
 1 71 40 -284.65087 258.019152 0 1 0 -0.465153 0 -0.88523 -0.88523 0 0.465153 87082.dat
+0 !BRICKSTUDIO ID 11
 1 71 60 -257.6432 266.420686 1 0 0 0 -0.465153 0.88523 0 -0.88523 -0.465153 87082.dat
 0 STEP
 0 // 3 | PDF 4-4 | Press a red 11L beam onto the two upright pins on each side, with holes 1 and 5. The long end reaches past the frame. Put a red pin with stop into hole 9 from above and a black pin into hole 10 from below.
+0 !BRICKSTUDIO ID 12
 1 4 -40 -142.112521 228.30688 1 0 0 0 -0.465153 0.88523 0 -0.88523 -0.465153 32525.dat
+0 !BRICKSTUDIO ID 13
 1 4 -40 -88.998715 200.397677 0 1 0 -0.465153 0 -0.88523 -0.88523 0 0.465153 32054.dat
+0 !BRICKSTUDIO ID 14
 1 0 -40 -75.945647 182.242308 0 1 0 -0.465153 0 -0.88523 -0.88523 0 0.465153 2780.dat
+0 !BRICKSTUDIO ID 15
 1 4 40 -142.112521 228.30688 1 0 0 0 -0.465153 0.88523 0 -0.88523 -0.465153 32525.dat
+0 !BRICKSTUDIO ID 16
 1 4 40 -88.998715 200.397677 0 1 0 -0.465153 0 -0.88523 -0.88523 0 0.465153 32054.dat
+0 !BRICKSTUDIO ID 17
 1 0 40 -75.945647 182.242308 0 1 0 -0.465153 0 -0.88523 -0.88523 0 0.465153 2780.dat
 0 STEP
 0 // 4 | PDF 5-5 | Turn the model over. Lay the medium motor between the red beams, its red hub at the end with the grey pins. Push a long blue pin, long end first, through hole 4 of each long side into the motor.
+0 !BRICKSTUDIO ID 18
 1 15 0 -265.593967 315.784491 1 0 0 0 -0.465153 0.88523 0 -0.88523 -0.465153 99455.dat
+0 !BRICKSTUDIO ID 19
 1 1 -40 -222.233996 247.81455 1 0 0 0 -0.465153 0.88523 0 -0.88523 -0.465153 6558.dat
+0 !BRICKSTUDIO ID 20
 1 1 40 -222.233996 247.81455 -1 0 0 0 -0.465153 -0.88523 0 -0.88523 0.465153 6558.dat
 0 STEP
 0 // 5 | PDF 6-6 | Turn the model back. Press a grey block with four pins upright onto each side of the motor, in front of the red beam. Put a black pin from outside into the hole of the grey pin below it.
+0 !BRICKSTUDIO ID 21
 1 71 -40 -256.741666 311.132958 0 0 -1 0.88523 -0.465153 0 -0.465153 -0.88523 0 48989.dat
+0 !BRICKSTUDIO ID 22
 1 0 -50 -284.65087 258.019152 1 0 0 0 -0.465153 0.88523 0 -0.88523 -0.465153 2780.dat
+0 !BRICKSTUDIO ID 23
 1 71 40 -256.741666 311.132958 0 0 -1 0.88523 -0.465153 0 -0.465153 -0.88523 0 48989.dat
+0 !BRICKSTUDIO ID 24
 1 0 50 -284.65087 258.019152 1 0 0 0 -0.465153 0.88523 0 -0.88523 -0.465153 2780.dat
 0 STEP
 0 // 6 | PDF 7-7 | Press a large L beam onto the three pins on each side, long arm down, short arm towards the red beam. Put two black pins into the front of each grey block.
+0 !BRICKSTUDIO ID 25
 1 0 -60 -284.65087 258.019152 0 -1 0 0.88523 0 0.465153 -0.465153 0 0.88523 32526.dat
+0 !BRICKSTUDIO ID 26
 1 0 -40 -256.290899 333.489093 0 1 0 0.88523 0 -0.465153 -0.465153 0 -0.88523 2780.dat
+0 !BRICKSTUDIO ID 27
 1 0 -40 -274.897035 298.07989 0 1 0 0.88523 0 -0.465153 -0.465153 0 -0.88523 2780.dat
+0 !BRICKSTUDIO ID 28
 1 0 60 -284.65087 258.019152 0 -1 0 0.88523 0 0.465153 -0.465153 0 0.88523 32526.dat
+0 !BRICKSTUDIO ID 29
 1 0 40 -256.290899 333.489093 0 1 0 0.88523 0 -0.465153 -0.465153 0 -0.88523 2780.dat
+0 !BRICKSTUDIO ID 30
 1 0 40 -274.897035 298.07989 0 1 0 0.88523 0 -0.465153 -0.465153 0 -0.88523 2780.dat
 0 STEP
 0 // 7 | PDF 8-8 | Put two long tan pins into the face of the motor, level with the red hub. Put two long blue pins into the holes below. All four go in with the short end, up to the collar.
+0 !BRICKSTUDIO ID 31
 1 19 -20 -274.446268 320.436025 0 1 0 -0.88523 0 0.465153 0.465153 0 0.88523 32556.dat
+0 !BRICKSTUDIO ID 32
 1 1 -20 -293.052404 285.026822 0 1 0 -0.88523 0 0.465153 0.465153 0 0.88523 6558.dat
+0 !BRICKSTUDIO ID 33
 1 19 20 -274.446268 320.436025 0 1 0 -0.88523 0 0.465153 0.465153 0 0.88523 32556.dat
+0 !BRICKSTUDIO ID 34
 1 1 20 -293.052404 285.026822 0 1 0 -0.88523 0 0.465153 0.465153 0 0.88523 6558.dat
 0 STEP
 0 // 8 | PDF 9-9 | Press an upright 5L beam onto the two black pins on each side, with holes 1 and 3 from the top.
+0 !BRICKSTUDIO ID 35
 1 0 -40 -283.749336 302.731424 1 0 0 0 0.88523 0.465153 0 -0.465153 0.88523 32316.dat
+0 !BRICKSTUDIO ID 36
 1 0 40 -283.749336 302.731424 1 0 0 0 0.88523 0.465153 0 -0.465153 0.88523 32316.dat
 0 STEP
 0 // 9 | PDF 10-10 | Build the nose on the table. Push two long blue pins, short end first, into the side of a long white panel. Slide a 9L beam onto them with holes 3 and 5, then the mirror-image panel.
+0 !BRICKSTUDIO ID 37
 1 15 -20 -228.832462 364.246763 0 1 0 0.465153 0 0.88523 0.88523 0 -0.465153 64681.dat
+0 !BRICKSTUDIO ID 38
 1 1 0 -193.423258 345.640627 1 0 0 0 -0.465153 0.88523 0 -0.88523 -0.465153 6558.dat
+0 !BRICKSTUDIO ID 39
 1 1 0 -158.014055 327.034491 1 0 0 0 -0.465153 0.88523 0 -0.88523 -0.465153 6558.dat
+0 !BRICKSTUDIO ID 40
 1 0 0 -158.014055 327.034491 0 1 0 -0.465153 0 -0.88523 -0.88523 0 0.465153 40490.dat
+0 !BRICKSTUDIO ID 41
 1 15 20 -228.832462 364.246763 0 -1 0 -0.465153 0 0.88523 -0.88523 0 -0.465153 64393.dat
 0 STEP
 0 // 10 | PDF 10-10 | Put three black pins into the thick end of each panel. Press a large L beam onto the two lower pins of each panel, the long arms down in the middle. Press a 3L beam across both panels onto the two upper pins.
+0 !BRICKSTUDIO ID 42
 1 0 -20 -237.684763 368.898297 0 1 0 0.88523 0 -0.465153 -0.465153 0 -0.88523 2780.dat
+0 !BRICKSTUDIO ID 43
 1 0 -20 -246.987831 351.193695 0 1 0 0.88523 0 -0.465153 -0.465153 0 -0.88523 2780.dat
+0 !BRICKSTUDIO ID 44
 1 0 -60 -246.987831 351.193695 0 1 0 0.88523 0 -0.465153 -0.465153 0 -0.88523 2780.dat
+0 !BRICKSTUDIO ID 45
 1 0 -20 -293.052404 285.026822 -1 0 0 0 -0.88523 0.465153 0 0.465153 0.88523 32526.dat
+0 !BRICKSTUDIO ID 46
 1 0 20 -237.684763 368.898297 0 1 0 0.88523 0 -0.465153 -0.465153 0 -0.88523 2780.dat
+0 !BRICKSTUDIO ID 47
 1 0 20 -246.987831 351.193695 0 1 0 0.88523 0 -0.465153 -0.465153 0 -0.88523 2780.dat
+0 !BRICKSTUDIO ID 48
 1 0 60 -246.987831 351.193695 0 1 0 0.88523 0 -0.465153 -0.465153 0 -0.88523 2780.dat
+0 !BRICKSTUDIO ID 49
 1 0 20 -293.052404 285.026822 1 0 0 0 0.88523 0.465153 0 -0.465153 0.88523 32526.dat
+0 !BRICKSTUDIO ID 50
 1 0 0 -246.537064 373.549831 0 0 1 -0.465153 0.88523 0 -0.88523 -0.465153 0 32523.dat
 0 STEP
 0 // 11 | PDF 10-10 | Slide the nose over the front of the motor. The two long arms go onto the tan and blue pins with their lower holes 3 and 5, counted from the top.
 0 STEP
 0 // 12 | PDF 11-11 | Press a short bent beam onto the tan and the blue pin on each side, with holes 2 and 4. Hole 4 is the bend. The lower arms point outwards.
+0 !BRICKSTUDIO ID 51
 1 0 -20 -282.847802 347.443695 -1 0 0 0 0.88523 -0.465153 0 -0.465153 -0.88523 32348.dat
+0 !BRICKSTUDIO ID 52
 1 0 20 -282.847802 347.443695 1 0 0 0 -0.88523 -0.465153 0 0.465153 -0.88523 32348.dat
 0 STEP
 0 // 13 | PDF 12-12 | Stand the model up, the red beams down. Plug a 25 cm cable into the medium motor from below. Lead it up in front of the grey frame, the free end stays above.
 0 STEP
 0 // 14 | PDF 13-13 | Start the centre foot with a long bent beam. Push a grey 3L axle halfway through each cross hole at the ends. Push long blue pins, long end first and up to the collar, through holes 2, 5 and 7. Hole 7 is the bend.
+0 !BRICKSTUDIO ID 53
 1 0 0 0 0 0 1 0 -0.987276 0 -0.159015 -0.159015 0 0.987276 32271.dat
+0 !BRICKSTUDIO ID 54
 1 1 0 -3.180307 19.745522 -1 0 0 0 0.987276 0.159015 0 0.159015 -0.987276 6558.dat
+0 !BRICKSTUDIO ID 55
 1 1 0 -12.721228 78.982089 -1 0 0 0 0.987276 0.159015 0 0.159015 -0.987276 6558.dat
+0 !BRICKSTUDIO ID 56
 1 1 0 -19.081841 118.473133 -1 0 0 0 0.987276 0.159015 0 0.159015 -0.987276 6558.dat
+0 !BRICKSTUDIO ID 57
 1 71 0 0 0 1 0 0 0 0.987276 -0.159015 0 0.159015 0.987276 4519.dat
+0 !BRICKSTUDIO ID 58
 1 71 0 -54.491045 137.079269 1 0 0 0 0.88523 0.465153 0 -0.465153 0.88523 4519.dat
 0 STEP
 0 // 15 | PDF 14-14 | Slide a white blade onto each end of the front blue pin, pointing up and back. Push a red bush onto each end of the front axle.
+0 !BRICKSTUDIO ID 59
 1 15 -15 -3.180307 19.745522 -1 0 0 0 0.893765 0.448535 0 0.448535 -0.893765 98347.dat
+0 !BRICKSTUDIO ID 60
 1 4 -20 0 0 0 0 -1 -0.159015 0.987276 0 0.987276 0.159015 0 3713.dat
+0 !BRICKSTUDIO ID 61
 1 15 15 -3.180307 19.745522 -1 0 0 0 0.893765 0.448535 0 0.448535 -0.893765 98347.dat
+0 !BRICKSTUDIO ID 62
 1 4 20 0 0 0 0 -1 -0.159015 0.987276 0 0.987276 0.159015 0 3713.dat
 0 STEP
 0 // 16 | PDF 15-15 | Slide a second white blade onto each end of the same blue pin. Press a red block with two round holes onto each end of the rear blue pin, with its end hole. Its cross hole hangs down at the back.
+0 !BRICKSTUDIO ID 63
 1 15 -25 -3.180307 19.745522 -1 0 0 0 0.893765 0.448535 0 0.448535 -0.893765 98347.dat
+0 !BRICKSTUDIO ID 64
 1 4 -20 0.663681 121.65344 0 0 -1 0.159015 -0.987276 0 -0.987276 -0.159015 0 42003.dat
+0 !BRICKSTUDIO ID 65
 1 15 25 -3.180307 19.745522 -1 0 0 0 0.893765 0.448535 0 0.448535 -0.893765 98347.dat
+0 !BRICKSTUDIO ID 66
 1 4 20 0.663681 121.65344 0 0 1 -0.159015 -0.987276 0 0.987276 -0.159015 0 42003.dat
 0 STEP
 0 // 17 | PDF 16-16 | Press a short white panel onto the middle blue pin on each side. Its thin edge points forward and down.
+0 !BRICKSTUDIO ID 67
 1 15 -40 23.58951 105.088225 -1 0 0 0 0.987276 0.159015 0 0.159015 -0.987276 64683.dat
+0 !BRICKSTUDIO ID 68
 1 15 40 23.58951 105.088225 -1 0 0 0 0.987276 0.159015 0 0.159015 -0.987276 64391.dat
 0 STEP
 0 // 18 | PDF 17-17 | Turn the foot upside down. Push a tan 3L axle with stud from behind through the cross hole of each red block into the panel, up to the stud.
+0 !BRICKSTUDIO ID 69
 1 19 -20 23.271479 107.062777 0 1 0 -0.159015 0 0.987276 0.987276 0 0.159015 6587.dat
+0 !BRICKSTUDIO ID 70
 1 19 20 23.271479 107.062777 0 1 0 -0.159015 0 0.987276 0.987276 0 0.159015 6587.dat
 0 STEP
 0 // 19 | PDF 18-18 | Build the wheel holder on the table. Push a grey 3L axle halfway through each cross hole of a red 3L cross block.
+0 !BRICKSTUDIO ID 71
 1 4 0 16.565215 22.925829 0 1 0 -0.159015 0 0.987276 0.987276 0 0.159015 32184.dat
+0 !BRICKSTUDIO ID 72
 1 71 -20 16.565215 22.925829 0 1 0 -0.159015 0 0.987276 0.987276 0 0.159015 4519.dat
+0 !BRICKSTUDIO ID 73
 1 71 20 16.565215 22.925829 0 1 0 -0.159015 0 0.987276 0.987276 0 0.159015 4519.dat
 0 STEP
 0 // 20 | PDF 19-19 | Press a straight red connector onto each end of a grey pin with a hole. Push both connectors onto the two axle ends on the same side.
+0 !BRICKSTUDIO ID 74
 1 71 0 10.204601 62.416874 1 0 0 0 0.987276 -0.159015 0 0.159015 0.987276 87082.dat
+0 !BRICKSTUDIO ID 75
 1 4 -20 10.204601 62.416874 1 0 0 0 0.987276 -0.159015 0 0.159015 0.987276 32034.dat
+0 !BRICKSTUDIO ID 76
 1 4 20 10.204601 62.416874 1 0 0 0 0.987276 -0.159015 0 0.159015 0.987276 32034.dat
 0 STEP
 0 // 21 | PDF 20-20 | Push a long blue pin through the round hole of a 2L beam. Press the round hole of a small red cross block onto each end. Push both cross holes onto the free axle ends.
+0 !BRICKSTUDIO ID 77
 1 1 0 39.491044 6.360614 -1 0 0 0 0.987276 0.159015 0 0.159015 -0.987276 6558.dat
+0 !BRICKSTUDIO ID 78
 1 0 0 19.745522 3.180307 0 1 0 -0.159015 0 0.987276 0.987276 0 0.159015 60483.dat
+0 !BRICKSTUDIO ID 79
 1 4 -20 19.745522 3.180307 0 0 -1 -0.159015 0.987276 0 0.987276 0.159015 0 6536.dat
+0 !BRICKSTUDIO ID 80
 1 4 20 19.745522 3.180307 0 0 -1 -0.159015 0.987276 0 0.987276 0.159015 0 6536.dat
 0 STEP
 0 // 22 | PDF 21-21 | Push a blue axle pin, cross end first, into the free end of each straight red connector.
+0 !BRICKSTUDIO ID 81
 1 1 -20 5.434141 92.035157 0 1 0 0.159015 0 -0.987276 -0.987276 0 -0.159015 43093.dat
+0 !BRICKSTUDIO ID 82
 1 1 20 5.434141 92.035157 0 1 0 0.159015 0 -0.987276 -0.987276 0 -0.159015 43093.dat
 0 STEP
 0 // 23 | PDF 22-22 | Slide the holder into the foot from the toe end. The two blue pins go into the round middle holes of the red blocks.
 0 STEP
 0 // 24 | PDF 23-23 | Push a red 3L cross block with both cross holes onto the ends of the two tan axles.
+0 !BRICKSTUDIO ID 83
 1 4 0 26.769817 85.342703 0 1 0 -0.159015 0 0.987276 0.987276 0 0.159015 32184.dat
 0 STEP
 0 // 25 | PDF 24-24 | Hold a small grey wheel hub between the prongs of a grey fork block. Push a red 2L axle through all three. Put a grey pin into the round hole of the block.
+0 !BRICKSTUDIO ID 84
 1 71 0 36.310738 26.106136 1 0 0 0 -0.159015 -0.987276 0 0.987276 -0.159015 92907.dat
+0 !BRICKSTUDIO ID 85
 1 71 0 26.437976 24.515983 0 1 0 0.987276 0 0.159015 0.159015 0 -0.987276 3673.dat
+0 !BRICKSTUDIO ID 86
 1 71 0 52.875953 49.031965 0 0 -1 -0.159015 0.987276 0 0.987276 0.159015 0 42610.dat
+0 !BRICKSTUDIO ID 87
 1 4 0 52.875953 49.031965 1 0 0 0 0.987276 -0.159015 0 0.159015 0.987276 32062.dat
 0 STEP
 0 // 26 | PDF 24-24 | Press the grey pin into the middle hole of the front red cross block. The wheel points towards the heel and turns freely.
 0 STEP
 0 // 27 | PDF 25-25 | Turn the foot upright. Slide a red block with two round holes onto the left end of the upper axle with its middle hole, cross hole up. Push a black 6L axle through its lower hole and the bent beam, until both ends stick out equally.
+0 !BRICKSTUDIO ID 88
 1 4 -20 -54.491045 137.079269 0 0 -1 0.465153 0.88523 0 0.88523 -0.465153 0 42003.dat
+0 !BRICKSTUDIO ID 89
 1 0 0 -36.786443 127.776201 1 0 0 0 0.88523 0.465153 0 -0.465153 0.88523 3706.dat
 0 STEP
 0 // 28 | PDF 26-26 | Slide a second red block onto the right ends of both axles. Push a yellow half bush onto each end of the 6L axle, up to the red blocks.
+0 !BRICKSTUDIO ID 90
 1 4 20 -54.491045 137.079269 0 0 -1 0.465153 0.88523 0 0.88523 -0.465153 0 42003.dat
+0 !BRICKSTUDIO ID 91
 1 14 -35 -36.786443 127.776201 0 0 -1 0.465153 0.88523 0 0.88523 -0.465153 0 32123b.dat
+0 !BRICKSTUDIO ID 92
 1 14 35 -36.786443 127.776201 0 0 -1 0.465153 0.88523 0 0.88523 -0.465153 0 32123b.dat
 0 STEP
 0 // 29 | PDF 27-27 | Push a blue axle pin, cross end first, into the top hole of each red block from the front. Push a grey axle connector with its cross hole onto each end of the 6L axle, open end up. Put a red 2L axle into the top of each.
+0 !BRICKSTUDIO ID 93
 1 1 -20 -76.847181 137.530036 0 1 0 0.465153 0 0.88523 0.88523 0 -0.465153 43093.dat
+0 !BRICKSTUDIO ID 94
 1 71 -50 -54.491045 137.079269 1 0 0 0 0.465153 -0.88523 0 0.88523 0.465153 32039.dat
+0 !BRICKSTUDIO ID 95
 1 4 -50 -63.343346 141.730803 0 1 0 0.88523 0 -0.465153 -0.465153 0 -0.88523 32062.dat
+0 !BRICKSTUDIO ID 96
 1 1 20 -76.847181 137.530036 0 1 0 0.465153 0 0.88523 0.88523 0 -0.465153 43093.dat
+0 !BRICKSTUDIO ID 97
 1 71 50 -54.491045 137.079269 1 0 0 0 0.465153 -0.88523 0 0.88523 0.465153 32039.dat
+0 !BRICKSTUDIO ID 98
 1 4 50 -63.343346 141.730803 0 1 0 0.88523 0 -0.465153 -0.465153 0 -0.88523 32062.dat
 0 STEP
 0 // 30 | PDF 28-28 | Turn the model so that you see its right side. Push a grey double pin with its cross hole onto each red axle. Its pins point forward and back.
+0 !BRICKSTUDIO ID 99
 1 71 -50 -72.195647 146.382337 0 1 0 0.465153 0 0.88523 0.88523 0 -0.465153 32138.dat
+0 !BRICKSTUDIO ID 100
 1 71 50 -72.195647 146.382337 0 1 0 0.465153 0 0.88523 0.88523 0 -0.465153 32138.dat
 0 STEP
 0 // 31 | PDF 29-29 | Press a small L beam from behind onto each grey double pin, with its corner and its short arm. The long arms point up and stand on the inside.
+0 !BRICKSTUDIO ID 101
 1 0 -40 -116.006385 191.996143 -1 0 0 0 0.465153 0.88523 0 0.88523 -0.465153 32140.dat
+0 !BRICKSTUDIO ID 102
 1 0 40 -116.006385 191.996143 1 0 0 0 -0.465153 0.88523 0 -0.88523 -0.465153 32140.dat
 0 STEP
 0 // 32 | PDF 30-31 | Hold the foot in front of the red beams. Press the free holes of the two L beams onto the lower pins, the red ones in hole 2 and the black ones in hole 3 from the top. The cable stays between the L beams.
 0 STEP
 0 // 33 | PDF 32-32 | Stand the left motor hub down, back towards you. From the left, fit a long blue pin at the top, long end first, and an axle pin in the middle, cross first. From the right, fit a long blue pin below, short end first.
+0 !BRICKSTUDIO ID 103
 1 15 -140 28.875952 278.535777 1 0 0 0 0.429092 0.903261 0 -0.903261 0.429092 95658.dat
+0 !BRICKSTUDIO ID 104
 1 1 -140 -69.130432 298.404061 -1 0 0 0 0.903261 0.429092 0 0.429092 -0.903261 6558.dat
+0 !BRICKSTUDIO ID 105
 1 1 -130 -51.065216 306.985902 -1 0 0 0 0.903261 0.429092 0 0.429092 -0.903261 43093.dat
+0 !BRICKSTUDIO ID 106
 1 1 -160 -33.000001 315.567742 -1 0 0 0 0.903261 0.429092 0 0.429092 -0.903261 6558.dat
 0 STEP
 0 // 34 | PDF 33-33 | Press an upright 3L beam onto the pins on each side. Put a black pin into the bottom hole of the left beam.
+0 !BRICKSTUDIO ID 107
 1 0 -120 -51.065216 306.985902 0 1 0 -0.429092 0 0.903261 0.903261 0 0.429092 32523.dat
+0 !BRICKSTUDIO ID 108
 1 0 -160 -51.065216 306.985902 0 1 0 -0.429092 0 0.903261 0.903261 0 0.429092 32523.dat
+0 !BRICKSTUDIO ID 109
 1 0 -110 -33.000001 315.567742 1 0 0 0 0.903261 -0.429092 0 0.429092 0.903261 2780.dat
 0 STEP
 0 // 35 | PDF 34-34 | Press a grey block with four pins into the two holes at the top of the motor. Press a 3L beam onto its upper pins and put a blue axle pin, round end first, into the middle hole. Push a small red connector onto the cross end, so that its round hole points left and right.
+0 !BRICKSTUDIO ID 110
 1 71 -140 -212.750621 274.461608 0 1 0 -0.429092 0 0.903261 0.903261 0 0.429092 48989.dat
+0 !BRICKSTUDIO ID 111
 1 0 -140 -230.815837 265.879767 0 0 1 0.429092 0.903261 0 -0.903261 0.429092 0 32523.dat
+0 !BRICKSTUDIO ID 112
 1 1 -140 -239.848445 261.588847 0 1 0 -0.903261 0 -0.429092 -0.429092 0 0.903261 43093.dat
+0 !BRICKSTUDIO ID 113
 1 4 -140 -266.946268 248.716086 1 0 0 0 -0.429092 -0.903261 0 0.903261 -0.429092 32013.dat
 0 STEP
 0 // 36 | PDF 35-35 | Build the wheel unit on the table. Push a dark grey 4L axle with stop through the round middle hole of a red 3L cross block, up to the stop. Slide a yellow half bush on from the other side.
+0 !BRICKSTUDIO ID 114
 1 4 -200 28.875952 278.535777 0 0 1 0.998815 -0.048677 0 0.048677 0.998815 0 32184.dat
+0 !BRICKSTUDIO ID 115
 1 72 -172 28.875952 278.535777 -1 0 0 0 0.998815 0.048677 0 0.048677 -0.998815 87083.dat
+0 !BRICKSTUDIO ID 116
 1 14 -185 28.875952 278.535777 0 0 -1 -0.048677 0.998815 0 0.998815 0.048677 0 32123b.dat
 0 STEP
 0 // 37 | PDF 36-36 | Push a blue axle pin, cross end first, into each end hole of the red block from above.
+0 !BRICKSTUDIO ID 117
 1 1 -200 19.861346 258.072716 0 1 0 0.998815 0 0.048677 0.048677 0 -0.998815 43093.dat
+0 !BRICKSTUDIO ID 118
 1 1 -200 17.914267 298.025299 0 1 0 0.998815 0 0.048677 0.048677 0 -0.998815 43093.dat
 0 STEP
 0 // 38 | PDF 37-37 | Pull the black rubber tyre over the grey pulley wheel. Push the wheel onto the axle, up to the yellow half bush.
+0 !BRICKSTUDIO ID 119
 1 71 -175 28.875952 278.535777 0 0 -1 -0.048677 0.998815 0 0.998815 0.048677 0 4185a.dat
+0 !BRICKSTUDIO ID 120
 1 0 -175 28.875952 278.535777 0 0 -1 -0.048677 0.998815 0 0.998815 0.048677 0 2815.dat
 0 STEP
 0 // 39 | PDF 38-38 | Press a short white panel from above onto the two blue pins, the thick end towards you. Put three black pins into the three holes above each other in the thick end.
+0 !BRICKSTUDIO ID 121
 1 15 -200 5.979043 337.491112 -1 0 0 0 0.998815 0.048677 0 0.048677 -0.998815 64683.dat
+0 !BRICKSTUDIO ID 122
 1 0 -180 -34.460309 345.53218 0 1 0 -0.048677 0 0.998815 0.998815 0 0.048677 2780.dat
+0 !BRICKSTUDIO ID 123
 1 0 -180 -14.484018 346.505719 0 1 0 -0.048677 0 0.998815 0.998815 0 0.048677 2780.dat
+0 !BRICKSTUDIO ID 124
 1 0 -180 5.492274 347.479258 0 1 0 -0.048677 0 0.998815 0.998815 0 0.048677 2780.dat
 0 STEP
 0 // 40 | PDF 39-39 | Press a red fork block onto the middle and the lower black pin. Its fork points to the left.
+0 !BRICKSTUDIO ID 125
 1 4 -160 -4.982642 356.980634 0 0 1 0.998815 -0.048677 0 0.048677 0.998815 0 41678.dat
 0 STEP
 0 // 41 | PDF 40-40 | Hold the long arm of a small L beam between the prongs of the fork, with its cross hole. The short arm points away from you. Push a tan 4L axle from below through all three, until its top end is level with the fork.
+0 !BRICKSTUDIO ID 126
 1 0 -160 -4.982642 356.980634 0 0 1 0.048677 0.998815 0 -0.998815 0.048677 0 32140.dat
+0 !BRICKSTUDIO ID 127
 1 19 -160 14.99365 357.954174 0 1 0 0.998815 0 0.048677 0.048677 0 -0.998815 99008.dat
 0 STEP
 0 // 42 | PDF 41-41 | Press the round hole of a small red connector onto the top black pin, its cross end to the left. Push a grey 5L axle into the cross end.
+0 !BRICKSTUDIO ID 128
 1 4 -180 -34.947079 355.520326 0 0 -1 -0.048677 0.998815 0 0.998815 0.048677 0 32013.dat
+0 !BRICKSTUDIO ID 129
 1 71 -120 -34.947079 355.520326 1 0 0 0 0.998815 -0.048677 0 0.048677 0.998815 32073.dat
 0 STEP
 0 // 43 | PDF 42-42 | Push a red bush and a 2L beam onto the 5L axle, the beam with its cross hole. The other end of the beam points away from you. From below, push a small grey wheel hub and a black knob wheel onto the tan axle.
+0 !BRICKSTUDIO ID 130
 1 4 -140 -34.947079 355.520326 0 0 -1 -0.048677 0.998815 0 0.998815 0.048677 0 3713.dat
+0 !BRICKSTUDIO ID 131
 1 0 -120 -34.947079 355.520326 0 -1 0 -0.998815 0 0.048677 -0.048677 0 -0.998815 60483.dat
+0 !BRICKSTUDIO ID 132
 1 71 -160 24.981795 358.440943 1 0 0 0 -0.048677 -0.998815 0 0.998815 -0.048677 42610.dat
+0 !BRICKSTUDIO ID 133
 1 0 -160 44.958087 359.414482 1 0 0 0 -0.048677 -0.998815 0 0.998815 -0.048677 32072.dat
 0 STEP
 0 // 44 | PDF 43-43 | Turn the motor around, its socket towards you. Push the wheel unit on from the left. The dark axle goes into the red hub, the round hole of the panel onto the lower long blue pin.
 0 STEP
 0 // 45 | PDF 44-44 | On the short arm, fit a 5L axle in the cross hole and a long blue pin beside it, short end first. Fit three 2L beams, cross holes on the axle. Add the white tooth, tip up.
+0 !BRICKSTUDIO ID 134
 1 0 -100 -34.947079 355.520326 0 1 0 0.998815 0 0.048677 0.048677 0 -0.998815 32271.dat
+0 !BRICKSTUDIO ID 135
 1 71 -140 4.02447 213.24869 1 0 0 0 0.828258 0.560347 0 -0.560347 0.828258 32073.dat
+0 !BRICKSTUDIO ID 136
 1 1 -120 -12.540687 224.455633 -1 0 0 0 0.998815 0.048677 0 0.048677 -0.998815 6558.dat
+0 !BRICKSTUDIO ID 137
 1 0 -120 4.02447 213.24869 0 1 0 -0.560347 0 -0.828258 -0.828258 0 0.560347 60483.dat
+0 !BRICKSTUDIO ID 138
 1 0 -140 4.02447 213.24869 0 1 0 -0.560347 0 -0.828258 -0.828258 0 0.560347 60483.dat
+0 !BRICKSTUDIO ID 139
 1 0 -160 4.02447 213.24869 0 1 0 -0.560347 0 -0.828258 -0.828258 0 0.560347 60483.dat
+0 !BRICKSTUDIO ID 140
 1 15 -180 4.02447 213.24869 0 1 0 0.560347 0 0.828258 0.828258 0 -0.560347 41669.dat
 0 STEP
 0 // 46 | PDF 44-44 | Turn the model a little and push the arm on from the right. The end hole of the long arm goes onto the grey 5L axle, hole 3 onto the black pin. The 2L beams pass in front of the motor.
 0 STEP
 0 // 47 | PDF 45-45 | Push a red tooth onto the end of the grey 5L axle. Its tip lies along the bent beam.
+0 !BRICKSTUDIO ID 141
 1 4 -80 -34.947079 355.520326 0 -1 0 0.998815 0 -0.048677 0.048677 0 0.998815 41669.dat
 0 STEP
 0 // 48 | PDF 46-46 | Plug a 25 cm cable into the motor. Lead it down in front of the motor and up again on the right. The free end stays above.
 0 STEP
 0 // 49 | PDF 47-47 | Put the long arm of a double bent beam into the slot at the front of the motor. The other end bends over the top of the motor, the cable passes beneath it. Push two long blue pins, long end first, from the right through the motor into holes 2 and 4, counted from the bottom.
+0 !BRICKSTUDIO ID 142
 1 0 -140 -224.037065 158.390008 0 -1 0 -0.429092 0 -0.903261 0.903261 0 -0.429092 32009.dat
+0 !BRICKSTUDIO ID 143
 1 1 -120 -133.710987 201.299211 -1 0 0 0 0.903261 0.429092 0 0.429092 -0.903261 6558.dat
+0 !BRICKSTUDIO ID 144
 1 1 -120 -97.580556 218.462893 -1 0 0 0 0.903261 0.429092 0 0.429092 -0.903261 6558.dat
 0 STEP
 0 // 50 | PDF 48-48 | From the right, put black pins in the red connector and hole 6 from below. Fit a long blue pin one hole below the top, short end first. Insert 3L axles flush at the top and halfway at the bottom.
+0 !BRICKSTUDIO ID 145
 1 0 -130 -266.946268 248.716086 1 0 0 0 0.903261 -0.429092 0 0.429092 0.903261 2780.dat
+0 !BRICKSTUDIO ID 146
 1 0 -130 -169.841418 184.13553 1 0 0 0 0.903261 -0.429092 0 0.429092 0.903261 2780.dat
+0 !BRICKSTUDIO ID 147
 1 1 -120 -249.782587 212.585655 1 0 0 0 0.903261 -0.429092 0 0.429092 0.903261 6558.dat
+0 !BRICKSTUDIO ID 148
 1 71 -120 -258.364427 230.65087 1 0 0 0 0.903261 -0.429092 0 0.429092 0.903261 4519.dat
+0 !BRICKSTUDIO ID 149
 1 71 -140 -79.515341 227.044733 1 0 0 0 0.903261 -0.429092 0 0.429092 0.903261 4519.dat
 0 STEP
 0 // 51 | PDF 49-49 | Fit holes 2 to 4 of a short bent beam over the blue pin, axle and black pin. Hole 4 is the bend. Fit black pins in the next two holes past the bend.
+0 !BRICKSTUDIO ID 150
 1 0 -120 -241.200746 194.520439 0 -1 0 0.903261 0 -0.429092 0.429092 0 0.903261 32348.dat
+0 !BRICKSTUDIO ID 151
 1 0 -110 -257.6432 266.420688 1 0 0 0 0.903261 -0.429092 0 0.429092 0.903261 2780.dat
+0 !BRICKSTUDIO ID 152
 1 0 -110 -248.340132 284.125289 1 0 0 0 0.903261 -0.429092 0 0.429092 0.903261 2780.dat
 0 STEP
 0 // 52 | PDF 50-50 | Push the cross hole of a small red cross block onto the near end of the lower 3L axle, its round hole towards you. Push a red bush onto the far end.
+0 !BRICKSTUDIO ID 153
 1 4 -120 -79.515341 227.044733 1 0 0 0 0.429092 0.903261 0 -0.903261 0.429092 6536.dat
+0 !BRICKSTUDIO ID 154
 1 4 -160 -79.515341 227.044733 0 0 -1 -0.429092 0.903261 0 0.903261 0.429092 0 3713.dat
 0 STEP
 0 // 53 | PDF 51-51 | Push a grey ball pin into the cross hole of a red block with two round holes. Put a black pin into its end hole. Press the middle hole onto the black pin of the bent beam, the ball below and towards you.
+0 !BRICKSTUDIO ID 155
 1 4 -120 -169.841418 184.13553 0 0 1 -0.429092 -0.903261 0 0.903261 -0.429092 0 42003.dat
+0 !BRICKSTUDIO ID 156
 1 0 -110 -187.906634 175.55369 1 0 0 0 0.903261 -0.429092 0 0.429092 0.903261 2780.dat
+0 !BRICKSTUDIO ID 157
 1 71 -120 -143.194362 174.652155 0 0 -1 -0.429092 0.903261 0 0.903261 0.429092 0 2736.dat
 0 STEP
 0 // 54 | PDF 52-52 | Press a 5L beam onto the two black pins of the short bent beam, with holes 3 and 4 from the back. Put a black pin into the front hole. Put a long blue pin, short end first, into the rear hole.
+0 !BRICKSTUDIO ID 158
 1 0 -100 -248.340132 284.125288 0 1 0 0.88523 0 -0.465153 -0.465153 0 -0.88523 32316.dat
+0 !BRICKSTUDIO ID 159
 1 0 -90 -266.946268 248.716084 1 0 0 0 -0.465153 0.88523 0 -0.88523 -0.465153 2780.dat
+0 !BRICKSTUDIO ID 160
 1 1 -80 -229.733996 319.534491 1 0 0 0 -0.465153 0.88523 0 -0.88523 -0.465153 6558.dat
 0 STEP
 0 // 55 | PDF 53-53 | Press a second 5L beam onto these two pins.
+0 !BRICKSTUDIO ID 161
 1 0 -80 -248.340132 284.125288 0 1 0 0.88523 0 -0.465153 -0.465153 0 -0.88523 32316.dat
 0 STEP
 0 // 56 | PDF 54-54 | On the long arm, fit a blue axle pin in hole 1, cross first, and a long blue pin in hole 3, short end first. Add the 3L beam and a blue axle pin in its middle, round end first. Press the bent beam’s short arm onto both pins.
+0 !BRICKSTUDIO ID 162
 1 0 -100 -224.037065 158.390008 0 -1 0 -0.429092 0 -0.903261 0.903261 0 -0.429092 32009.dat
+0 !BRICKSTUDIO ID 163
 1 1 -90 -79.515341 227.044733 -1 0 0 0 0.903261 0.429092 0 0.429092 -0.903261 43093.dat
+0 !BRICKSTUDIO ID 164
 1 1 -80 -115.645772 209.881052 1 0 0 0 0.903261 -0.429092 0 0.429092 0.903261 6558.dat
+0 !BRICKSTUDIO ID 165
 1 0 -80 -97.580556 218.462893 0 1 0 -0.429092 0 0.903261 0.903261 0 0.429092 32523.dat
+0 !BRICKSTUDIO ID 166
 1 1 -70 -97.580556 218.462893 1 0 0 0 0.903261 -0.429092 0 0.429092 0.903261 43093.dat
+0 !BRICKSTUDIO ID 167
 1 0 -60 -239.938598 257.11762 0 1 0 0.465153 0 0.88523 0.88523 0 -0.465153 32271.dat
 0 STEP
 0 // 57 | PDF 54-54 | Push these beams from the right onto the free pins and the axle, in line with the first double bent beam. Lead the cable out between the two beams, its free end stays above.
@@ -288,116 +455,181 @@
 0 // 58 | PDF 55-56 | Push the leg from the left onto the pins at the side of the grey frame. The long blue pin of the leg goes into the grey pin with the hole. Keep both free cable ends above.
 0 STEP
 0 // 59 | PDF 57-57 | Stand the right motor hub down, back towards you. From the right, fit a long blue pin at the top, long end first, and an axle pin in the middle, cross first. From the left, fit a long blue pin below, short end first.
+0 !BRICKSTUDIO ID 168
 1 15 140 28.875952 278.535777 1 0 0 0 0.429092 0.903261 0 -0.903261 0.429092 95658.dat
+0 !BRICKSTUDIO ID 169
 1 1 140 -69.130432 298.404061 1 0 0 0 0.903261 -0.429092 0 0.429092 0.903261 6558.dat
+0 !BRICKSTUDIO ID 170
 1 1 130 -51.065216 306.985902 1 0 0 0 0.903261 -0.429092 0 0.429092 0.903261 43093.dat
+0 !BRICKSTUDIO ID 171
 1 1 160 -33.000001 315.567742 1 0 0 0 0.903261 -0.429092 0 0.429092 0.903261 6558.dat
 0 STEP
 0 // 60 | PDF 58-58 | Press an upright 3L beam onto the pins on each side. Put a black pin into the bottom hole of the right beam.
+0 !BRICKSTUDIO ID 172
 1 0 120 -51.065216 306.985902 0 1 0 -0.429092 0 0.903261 0.903261 0 0.429092 32523.dat
+0 !BRICKSTUDIO ID 173
 1 0 160 -51.065216 306.985902 0 1 0 -0.429092 0 0.903261 0.903261 0 0.429092 32523.dat
+0 !BRICKSTUDIO ID 174
 1 0 110 -33.000001 315.567742 1 0 0 0 0.903261 -0.429092 0 0.429092 0.903261 2780.dat
 0 STEP
 0 // 61 | PDF 59-59 | Press a grey block with four pins into the two holes at the top of the motor. Press a 3L beam onto its upper pins and put a blue axle pin, round end first, into the middle hole. Push a small red connector onto the cross end, so that its round hole points left and right.
+0 !BRICKSTUDIO ID 175
 1 71 140 -212.750621 274.461608 0 1 0 -0.429092 0 0.903261 0.903261 0 0.429092 48989.dat
+0 !BRICKSTUDIO ID 176
 1 0 140 -230.815837 265.879767 0 0 1 0.429092 0.903261 0 -0.903261 0.429092 0 32523.dat
+0 !BRICKSTUDIO ID 177
 1 1 140 -239.848445 261.588847 0 1 0 -0.903261 0 -0.429092 -0.429092 0 0.903261 43093.dat
+0 !BRICKSTUDIO ID 178
 1 4 140 -266.946268 248.716086 1 0 0 0 -0.429092 -0.903261 0 0.903261 -0.429092 32013.dat
 0 STEP
 0 // 62 | PDF 60-60 | Build the wheel unit on the table. Push a dark grey 4L axle with stop through the round middle hole of a red 3L cross block, up to the stop. Slide a yellow half bush on from the other side.
+0 !BRICKSTUDIO ID 179
 1 4 200 28.875952 278.535777 0 0 1 0.998815 -0.048677 0 0.048677 0.998815 0 32184.dat
+0 !BRICKSTUDIO ID 180
 1 72 172 28.875952 278.535777 1 0 0 0 0.998815 -0.048677 0 0.048677 0.998815 87083.dat
+0 !BRICKSTUDIO ID 181
 1 14 185 28.875952 278.535777 0 0 -1 -0.048677 0.998815 0 0.998815 0.048677 0 32123b.dat
 0 STEP
 0 // 63 | PDF 61-61 | Push a blue axle pin, cross end first, into each end hole of the red block from above.
+0 !BRICKSTUDIO ID 182
 1 1 200 19.861346 258.072716 0 1 0 0.998815 0 0.048677 0.048677 0 -0.998815 43093.dat
+0 !BRICKSTUDIO ID 183
 1 1 200 17.914267 298.025299 0 1 0 0.998815 0 0.048677 0.048677 0 -0.998815 43093.dat
 0 STEP
 0 // 64 | PDF 62-62 | Pull the black rubber tyre over the grey pulley wheel. Push the wheel onto the axle, up to the yellow half bush.
+0 !BRICKSTUDIO ID 184
 1 71 175 28.875952 278.535777 0 0 -1 -0.048677 0.998815 0 0.998815 0.048677 0 4185a.dat
+0 !BRICKSTUDIO ID 185
 1 0 175 28.875952 278.535777 0 0 -1 -0.048677 0.998815 0 0.998815 0.048677 0 2815.dat
 0 STEP
 0 // 65 | PDF 63-63 | Press a short white panel from above onto the two blue pins, the thick end towards you. Put three black pins into the three holes above each other in the thick end.
+0 !BRICKSTUDIO ID 186
 1 15 200 5.979043 337.491112 -1 0 0 0 0.998815 0.048677 0 0.048677 -0.998815 64391.dat
+0 !BRICKSTUDIO ID 187
 1 0 180 -34.460309 345.53218 0 1 0 -0.048677 0 0.998815 0.998815 0 0.048677 2780.dat
+0 !BRICKSTUDIO ID 188
 1 0 180 -14.484018 346.505719 0 1 0 -0.048677 0 0.998815 0.998815 0 0.048677 2780.dat
+0 !BRICKSTUDIO ID 189
 1 0 180 5.492274 347.479258 0 1 0 -0.048677 0 0.998815 0.998815 0 0.048677 2780.dat
 0 STEP
 0 // 66 | PDF 64-64 | Press a red fork block onto the middle and the lower black pin. Its fork points to the right.
+0 !BRICKSTUDIO ID 190
 1 4 160 -4.982642 356.980634 0 0 -1 0.998815 0.048677 0 0.048677 -0.998815 0 41678.dat
 0 STEP
 0 // 67 | PDF 65-65 | Hold the long arm of a small L beam between the prongs of the fork, with its cross hole. The short arm points away from you. Push a tan 4L axle from below through all three, until its top end is level with the fork.
+0 !BRICKSTUDIO ID 191
 1 0 160 -4.982642 356.980634 0 0 -1 0.048677 -0.998815 0 -0.998815 -0.048677 0 32140.dat
+0 !BRICKSTUDIO ID 192
 1 19 160 14.99365 357.954174 0 1 0 0.998815 0 0.048677 0.048677 0 -0.998815 99008.dat
 0 STEP
 0 // 68 | PDF 66-66 | Press the round hole of a small red connector onto the top black pin, its cross end to the right. Push a grey 5L axle into the cross end.
+0 !BRICKSTUDIO ID 193
 1 4 180 -34.947079 355.520326 0 0 1 0.048677 0.998815 0 -0.998815 0.048677 0 32013.dat
+0 !BRICKSTUDIO ID 194
 1 71 120 -34.947079 355.520326 1 0 0 0 0.998815 -0.048677 0 0.048677 0.998815 32073.dat
 0 STEP
 0 // 69 | PDF 67-67 | Push a red bush and a 2L beam onto the 5L axle, the beam with its cross hole. The other end of the beam points away from you. From below, push a small grey wheel hub and a black knob wheel onto the tan axle.
+0 !BRICKSTUDIO ID 195
 1 4 140 -34.947079 355.520326 0 0 -1 -0.048677 0.998815 0 0.998815 0.048677 0 3713.dat
+0 !BRICKSTUDIO ID 196
 1 0 120 -34.947079 355.520326 0 -1 0 -0.998815 0 0.048677 -0.048677 0 -0.998815 60483.dat
+0 !BRICKSTUDIO ID 197
 1 71 160 24.981795 358.440943 1 0 0 0 -0.048677 -0.998815 0 0.998815 -0.048677 42610.dat
+0 !BRICKSTUDIO ID 198
 1 0 160 44.958087 359.414482 1 0 0 0 -0.048677 -0.998815 0 0.998815 -0.048677 32072.dat
 0 STEP
 0 // 70 | PDF 68-68 | Turn the motor around, its socket towards you. Push the wheel unit on from the right. The dark axle goes into the red hub, the round hole of the panel onto the lower long blue pin.
 0 STEP
 0 // 71 | PDF 69-69 | On the short arm, fit a 5L axle in the cross hole and a long blue pin beside it, short end first. Fit three 2L beams, cross holes on the axle. Add the white tooth, tip up.
+0 !BRICKSTUDIO ID 199
 1 0 100 -34.947079 355.520326 0 1 0 0.998815 0 0.048677 0.048677 0 -0.998815 32271.dat
+0 !BRICKSTUDIO ID 200
 1 71 140 4.02447 213.24869 1 0 0 0 0.828258 0.560347 0 -0.560347 0.828258 32073.dat
+0 !BRICKSTUDIO ID 201
 1 1 120 -12.540687 224.455633 1 0 0 0 0.998815 -0.048677 0 0.048677 0.998815 6558.dat
+0 !BRICKSTUDIO ID 202
 1 0 120 4.02447 213.24869 0 1 0 -0.560347 0 -0.828258 -0.828258 0 0.560347 60483.dat
+0 !BRICKSTUDIO ID 203
 1 0 140 4.02447 213.24869 0 1 0 -0.560347 0 -0.828258 -0.828258 0 0.560347 60483.dat
+0 !BRICKSTUDIO ID 204
 1 0 160 4.02447 213.24869 0 1 0 -0.560347 0 -0.828258 -0.828258 0 0.560347 60483.dat
+0 !BRICKSTUDIO ID 205
 1 15 180 4.02447 213.24869 0 1 0 0.560347 0 0.828258 0.828258 0 -0.560347 41669.dat
 0 STEP
 0 // 72 | PDF 69-69 | Turn the model a little and push the arm on from the left. The end hole of the long arm goes onto the grey 5L axle, hole 3 onto the black pin. The 2L beams pass in front of the motor.
 0 STEP
 0 // 73 | PDF 70-70 | Push a red tooth onto the end of the grey 5L axle. Its tip lies along the bent beam.
+0 !BRICKSTUDIO ID 206
 1 4 80 -34.947079 355.520326 0 -1 0 0.998815 0 -0.048677 0.048677 0 0.998815 41669.dat
 0 STEP
 0 // 74 | PDF 71-71 | Plug a 25 cm cable into the motor. Lead it down in front of the motor and up again on the left. The free end stays above.
 0 STEP
 0 // 75 | PDF 72-72 | Put the long arm of a double bent beam into the slot at the front of the motor. The other end bends over the top of the motor, the cable passes beneath it. Push two long blue pins, long end first, from the left through the motor into holes 2 and 4, counted from the bottom.
+0 !BRICKSTUDIO ID 207
 1 0 140 -224.037065 158.390008 0 -1 0 -0.429092 0 -0.903261 0.903261 0 -0.429092 32009.dat
+0 !BRICKSTUDIO ID 208
 1 1 120 -133.710987 201.299211 1 0 0 0 0.903261 -0.429092 0 0.429092 0.903261 6558.dat
+0 !BRICKSTUDIO ID 209
 1 1 120 -97.580556 218.462893 1 0 0 0 0.903261 -0.429092 0 0.429092 0.903261 6558.dat
 0 STEP
 0 // 76 | PDF 73-73 | From the left, put black pins in the red connector and hole 6 from below. Fit a long blue pin one hole below the top, short end first. Insert 3L axles flush at the top and halfway at the bottom.
+0 !BRICKSTUDIO ID 210
 1 0 130 -266.946268 248.716086 1 0 0 0 0.903261 -0.429092 0 0.429092 0.903261 2780.dat
+0 !BRICKSTUDIO ID 211
 1 0 130 -169.841418 184.13553 1 0 0 0 0.903261 -0.429092 0 0.429092 0.903261 2780.dat
+0 !BRICKSTUDIO ID 212
 1 1 120 -249.782587 212.585655 -1 0 0 0 0.903261 0.429092 0 0.429092 -0.903261 6558.dat
+0 !BRICKSTUDIO ID 213
 1 71 120 -258.364427 230.65087 1 0 0 0 0.903261 -0.429092 0 0.429092 0.903261 4519.dat
+0 !BRICKSTUDIO ID 214
 1 71 140 -79.515341 227.044733 1 0 0 0 0.903261 -0.429092 0 0.429092 0.903261 4519.dat
 0 STEP
 0 // 77 | PDF 74-74 | Fit holes 2 to 4 of a short bent beam over the blue pin, axle and black pin. Hole 4 is the bend. Fit black pins in the next two holes past the bend.
+0 !BRICKSTUDIO ID 215
 1 0 120 -241.200746 194.520439 0 -1 0 0.903261 0 -0.429092 0.429092 0 0.903261 32348.dat
+0 !BRICKSTUDIO ID 216
 1 0 110 -257.6432 266.420688 1 0 0 0 0.903261 -0.429092 0 0.429092 0.903261 2780.dat
+0 !BRICKSTUDIO ID 217
 1 0 110 -248.340132 284.125289 1 0 0 0 0.903261 -0.429092 0 0.429092 0.903261 2780.dat
 0 STEP
 0 // 78 | PDF 75-75 | Push the cross hole of a small red cross block onto the near end of the lower 3L axle, its round hole towards you. Push a red bush onto the far end.
+0 !BRICKSTUDIO ID 218
 1 4 120 -79.515341 227.044733 1 0 0 0 0.429092 0.903261 0 -0.903261 0.429092 6536.dat
+0 !BRICKSTUDIO ID 219
 1 4 160 -79.515341 227.044733 0 0 -1 -0.429092 0.903261 0 0.903261 0.429092 0 3713.dat
 0 STEP
 0 // 79 | PDF 76-76 | Push a grey ball pin into the cross hole of a red block with two round holes. Put a black pin into its end hole. Press the middle hole onto the black pin of the bent beam, the ball below and towards you.
+0 !BRICKSTUDIO ID 220
 1 4 120 -169.841418 184.13553 0 0 1 -0.429092 -0.903261 0 0.903261 -0.429092 0 42003.dat
+0 !BRICKSTUDIO ID 221
 1 0 110 -187.906634 175.55369 1 0 0 0 0.903261 -0.429092 0 0.429092 0.903261 2780.dat
+0 !BRICKSTUDIO ID 222
 1 71 120 -143.194362 174.652155 0 0 -1 -0.429092 0.903261 0 0.903261 0.429092 0 2736.dat
 0 STEP
 0 // 80 | PDF 77-77 | Press a 5L beam onto the two black pins of the short bent beam, with holes 3 and 4 from the back. Put a black pin into the front hole. Put a long blue pin, short end first, into the rear hole.
+0 !BRICKSTUDIO ID 223
 1 0 100 -248.340132 284.125288 0 1 0 0.88523 0 -0.465153 -0.465153 0 -0.88523 32316.dat
+0 !BRICKSTUDIO ID 224
 1 0 90 -266.946268 248.716084 1 0 0 0 -0.465153 0.88523 0 -0.88523 -0.465153 2780.dat
+0 !BRICKSTUDIO ID 225
 1 1 80 -229.733996 319.534491 -1 0 0 0 -0.465153 -0.88523 0 -0.88523 0.465153 6558.dat
 0 STEP
 0 // 81 | PDF 78-78 | Press a second 5L beam onto these two pins.
+0 !BRICKSTUDIO ID 226
 1 0 80 -248.340132 284.125288 0 1 0 0.88523 0 -0.465153 -0.465153 0 -0.88523 32316.dat
 0 STEP
 0 // 82 | PDF 79-79 | On the long arm, fit a blue axle pin in hole 1, cross first, and a long blue pin in hole 3, short end first. Add the 3L beam and a blue axle pin in its middle, round end first. Press the bent beam’s short arm onto both pins.
+0 !BRICKSTUDIO ID 227
 1 0 100 -224.037065 158.390008 0 -1 0 -0.429092 0 -0.903261 0.903261 0 -0.429092 32009.dat
+0 !BRICKSTUDIO ID 228
 1 1 90 -79.515341 227.044733 1 0 0 0 0.903261 -0.429092 0 0.429092 0.903261 43093.dat
+0 !BRICKSTUDIO ID 229
 1 1 80 -115.645772 209.881052 -1 0 0 0 0.903261 0.429092 0 0.429092 -0.903261 6558.dat
+0 !BRICKSTUDIO ID 230
 1 0 80 -97.580556 218.462893 0 1 0 -0.429092 0 0.903261 0.903261 0 0.429092 32523.dat
+0 !BRICKSTUDIO ID 231
 1 1 70 -97.580556 218.462893 -1 0 0 0 0.903261 0.429092 0 0.429092 -0.903261 43093.dat
+0 !BRICKSTUDIO ID 232
 1 0 60 -239.938598 257.11762 0 1 0 0.465153 0 0.88523 0.88523 0 -0.465153 32271.dat
 0 STEP
 0 // 83 | PDF 79-79 | Push these beams from the left onto the free pins and the axle, in line with the first double bent beam. Lead the cable out between the two beams, its free end stays above.
@@ -405,173 +637,277 @@
 0 // 84 | PDF 80-80 | Push the second leg on from the other side in the same way. All three free cable ends stay above.
 0 STEP
 0 // 85 | PDF 81-81 | Hold a 13L beam under the two small red cross blocks of the legs. Push a red pin with stop from above through each block into the end holes of the beam.
+0 !BRICKSTUDIO ID 233
 1 4 -120 -70.9335 208.979518 0 1 0 0.903261 0 0.429092 0.429092 0 -0.903261 32054.dat
+0 !BRICKSTUDIO ID 234
 1 4 120 -70.9335 208.979518 0 1 0 0.903261 0 0.429092 0.429092 0 -0.903261 32054.dat
+0 !BRICKSTUDIO ID 235
 1 0 0 -52.868285 217.561359 0 0 -1 -0.429092 0.903261 0 0.903261 0.429092 0 41239.dat
 0 STEP
 0 // 86 | PDF 82-82 | Fit the rechargeable pack or six AA cells. Keep all three plugs above the EV3. Press it onto the two top pins and six lower pins, screen up.
+0 !BRICKSTUDIO ID 236
 1 15 0 -224.938598 113.677735 1 0 0 0 0.465153 -0.88523 0 0.88523 0.465153 95646.dat
 0 STEP
 0 // 87 | PDF 82-82 | Plug the cable of the medium motor into port A. Plug the cable of the left leg into port B and the cable of the right leg into port C, seen facing the screen. Port D stays empty.
 0 STEP
 0 // 88 | PDF 83-83 | Build the head. Hold the infrared sensor with its black face up and its holes towards you. Push a grey 3L axle halfway through the middle hole. Push a long blue pin, long end first, from the left through the hole above and the hole below.
+0 !BRICKSTUDIO ID 237
 1 15 0 -391.780015 269.125288 1 0 0 0 0.88523 0.465153 0 -0.465153 0.88523 95654.dat
+0 !BRICKSTUDIO ID 238
 1 71 0 -391.780015 269.125288 1 0 0 0 0.88523 0.465153 0 -0.465153 0.88523 4519.dat
+0 !BRICKSTUDIO ID 239
 1 1 0 -401.083083 251.420686 1 0 0 0 0.88523 0.465153 0 -0.465153 0.88523 6558.dat
+0 !BRICKSTUDIO ID 240
 1 1 0 -382.476947 286.82989 1 0 0 0 0.88523 0.465153 0 -0.465153 0.88523 6558.dat
 0 STEP
 0 // 89 | PDF 84-84 | Push a long blue pin, short end first, through the middle hole of a red block with two round holes. Slide the round hole of a small red cross block onto the long end. Press this pair from the left onto the upper blue pin, and a second small red cross block onto the lower one.
+0 !BRICKSTUDIO ID 241
 1 1 0 -410.386151 233.716084 1 0 0 0 0.88523 0.465153 0 -0.465153 0.88523 6558.dat
+0 !BRICKSTUDIO ID 242
 1 4 0 -419.689219 216.011482 0 0 1 0.88523 0.465153 0 -0.465153 0.88523 0 6536.dat
+0 !BRICKSTUDIO ID 243
 1 4 -20 -410.386151 233.716084 0 0 1 0.88523 0.465153 0 -0.465153 0.88523 0 42003.dat
+0 !BRICKSTUDIO ID 244
 1 4 -20 -364.772345 277.526822 0 0 1 0.465153 -0.88523 0 0.88523 0.465153 0 6536.dat
 0 STEP
 0 // 90 | PDF 85-85 | Press the same two red blocks onto the blue pins on the right.
+0 !BRICKSTUDIO ID 245
 1 4 20 -410.386151 233.716084 0 0 1 0.88523 0.465153 0 -0.465153 0.88523 0 42003.dat
+0 !BRICKSTUDIO ID 246
 1 4 20 -364.772345 277.526822 0 0 1 0.465153 -0.88523 0 0.88523 0.465153 0 6536.dat
 0 STEP
 0 // 91 | PDF 86-86 | Push a blue axle pin, cross end first, from above into the cross hole of each lower red block.
+0 !BRICKSTUDIO ID 247
 1 1 -20 -369.423879 268.674521 0 1 0 0.465153 0 0.88523 0.88523 0 -0.465153 43093.dat
+0 !BRICKSTUDIO ID 248
 1 1 20 -369.423879 268.674521 0 1 0 0.465153 0 0.88523 0.88523 0 -0.465153 43093.dat
 0 STEP
 0 // 92 | PDF 87-87 | Prepare the touch sensor on the table. Hold a red fork block over its foot and lock it with a red 2L axle through the outer cross hole. Push a grey 3L axle halfway through the middle hole of the foot.
+0 !BRICKSTUDIO ID 249
 1 15 -68.284271 -378.62349 294.163376 0.707107 0 0.707107 -0.328913 0.88523 0.328913 -0.625952 -0.465153 0.625952 95648.dat
+0 !BRICKSTUDIO ID 250
 1 4 -82.426407 -385.201752 281.644332 0.707107 0 0.707107 -0.328913 0.88523 0.328913 -0.625952 -0.465153 0.625952 41678.dat
+0 !BRICKSTUDIO ID 251
 1 4 -82.426407 -385.201752 281.644332 0.707107 0 0.707107 -0.328913 0.88523 0.328913 -0.625952 -0.465153 0.625952 32062.dat
+0 !BRICKSTUDIO ID 252
 1 71 -68.284271 -378.62349 294.163376 0.707107 0 0.707107 -0.328913 0.88523 0.328913 -0.625952 -0.465153 0.625952 4519.dat
 0 STEP
 0 // 93 | PDF 87-87 | Push a red angle connector onto the inner end of the 3L axle and a red bush onto the outer end. Push a red pin with stop into the round hole of the connector, but only until its end is flush. Push a grey 3L axle into its stop.
+0 !BRICKSTUDIO ID 253
 1 4 -40 -391.780015 269.125288 0 0 -1 0.88523 -0.465153 0 -0.465153 -0.88523 0 32192.dat
+0 !BRICKSTUDIO ID 254
 1 4 -40 -391.780015 269.125288 0 1 0 0.88523 0 -0.465153 -0.465153 0 -0.88523 32054.dat
+0 !BRICKSTUDIO ID 255
 1 71 -40 -427.189219 287.731424 0 1 0 0.88523 0 -0.465153 -0.465153 0 -0.88523 4519.dat
+0 !BRICKSTUDIO ID 256
 1 4 -82.426407 -372.045228 306.68242 0.707107 0 -0.707107 0.328913 0.88523 0.328913 0.625952 -0.465153 0.625952 3713.dat
 0 STEP
 0 // 94 | PDF 87-87 | Push the free cross end of the angle connector from the left onto the grey 3L axle of the infrared sensor.
 0 STEP
 0 // 95 | PDF 88-88 | Prepare the colour sensor on the table. Hold a red fork block over its foot and lock it with a red 2L axle through the outer cross hole. Push a grey 3L axle halfway through the middle hole of the foot.
+0 !BRICKSTUDIO ID 257
 1 15 68.284271 -378.62349 294.163376 0.707107 0 -0.707107 0.328913 0.88523 0.328913 0.625952 -0.465153 0.625952 95650.dat
+0 !BRICKSTUDIO ID 258
 1 4 82.426407 -385.201752 281.644332 0.707107 0 -0.707107 0.328913 0.88523 0.328913 0.625952 -0.465153 0.625952 41678.dat
+0 !BRICKSTUDIO ID 259
 1 4 82.426407 -385.201752 281.644332 0.707107 0 -0.707107 0.328913 0.88523 0.328913 0.625952 -0.465153 0.625952 32062.dat
+0 !BRICKSTUDIO ID 260
 1 71 68.284271 -378.62349 294.163376 0.707107 0 -0.707107 0.328913 0.88523 0.328913 0.625952 -0.465153 0.625952 4519.dat
 0 STEP
 0 // 96 | PDF 88-88 | Push a red angle connector onto the inner end of the 3L axle and a red bush onto the outer end. Push a red pin with stop into the round hole of the connector, but only until its end is flush. Push a grey 3L axle into its stop.
+0 !BRICKSTUDIO ID 261
 1 4 40 -391.780015 269.125288 0 0 1 -0.88523 -0.465153 0 0.465153 -0.88523 0 32192.dat
+0 !BRICKSTUDIO ID 262
 1 4 40 -391.780015 269.125288 0 1 0 0.88523 0 -0.465153 -0.465153 0 -0.88523 32054.dat
+0 !BRICKSTUDIO ID 263
 1 71 40 -427.189219 287.731424 0 1 0 0.88523 0 -0.465153 -0.465153 0 -0.88523 4519.dat
+0 !BRICKSTUDIO ID 264
 1 4 82.426407 -372.045228 306.68242 -0.707107 0 -0.707107 0.328913 0.88523 -0.328913 0.625952 -0.465153 -0.625952 3713.dat
 0 STEP
 0 // 97 | PDF 88-88 | Push the free cross end of the angle connector from the right onto the grey 3L axle of the infrared sensor.
 0 STEP
 0 // 98 | PDF 89-89 | Lay a grey frame on the table. Count the holes of its long sides from the lower short side. Put blue axle pins, round end first, from outside into holes 2 and 4. Put two long blue pins, long end first, from inside through the outer holes of the lower side.
+0 !BRICKSTUDIO ID 265
 1 71 0 -346.166209 312.936025 1 0 0 0 0.88523 0.465153 0 -0.465153 0.88523 64179.dat
+0 !BRICKSTUDIO ID 266
 1 1 -50 -346.166209 312.936025 -1 0 0 0 0.88523 -0.465153 0 -0.465153 -0.88523 43093.dat
+0 !BRICKSTUDIO ID 267
 1 1 -50 -327.560073 348.345229 -1 0 0 0 0.88523 -0.465153 0 -0.465153 -0.88523 43093.dat
+0 !BRICKSTUDIO ID 268
 1 1 -20 -318.257005 366.049831 0 1 0 0.465153 0 0.88523 0.88523 0 -0.465153 6558.dat
+0 !BRICKSTUDIO ID 269
 1 1 50 -346.166209 312.936025 1 0 0 0 0.88523 0.465153 0 -0.465153 0.88523 43093.dat
+0 !BRICKSTUDIO ID 270
 1 1 50 -327.560073 348.345229 1 0 0 0 0.88523 0.465153 0 -0.465153 0.88523 43093.dat
+0 !BRICKSTUDIO ID 271
 1 1 20 -318.257005 366.049831 0 1 0 0.465153 0 0.88523 0.88523 0 -0.465153 6558.dat
 0 STEP
 0 // 99 | PDF 89-89 | Push a red 3L cross block onto the two cross ends on each side. Put a red pin with stop through its middle hole, the stop towards you. Press a 3L beam from inside onto the two long blue pins.
+0 !BRICKSTUDIO ID 272
 1 4 -60 -336.863141 330.640627 1 0 0 0 0.465153 -0.88523 0 0.88523 0.465153 32184.dat
+0 !BRICKSTUDIO ID 273
 1 4 -60 -336.863141 330.640627 0 1 0 -0.88523 0 0.465153 0.465153 0 0.88523 32054.dat
+0 !BRICKSTUDIO ID 274
 1 4 60 -336.863141 330.640627 1 0 0 0 0.465153 -0.88523 0 0.88523 0.465153 32184.dat
+0 !BRICKSTUDIO ID 275
 1 4 60 -336.863141 330.640627 0 1 0 -0.88523 0 0.465153 0.465153 0 0.88523 32054.dat
+0 !BRICKSTUDIO ID 276
 1 0 0 -327.560073 348.345229 0 0 1 0.88523 0.465153 0 -0.465153 0.88523 0 32523.dat
 0 STEP
 0 // 100 | PDF 89-89 | Press the frame from above onto the two blue axle pins of the sensor unit, with the outer holes of its upper short side.
 0 STEP
 0 // 101 | PDF 90-90 | Join two T beams with two black pins through the ends of their crossbars. Lay them on the middle red block, the crossbars at the frame. Push a tan 3L axle with stud through the end holes of both stems into the red block, up to the stud.
+0 !BRICKSTUDIO ID 277
 1 0 0 -401.984617 206.708414 1 0 0 0 0.88523 0.465153 0 -0.465153 0.88523 60484.dat
+0 !BRICKSTUDIO ID 278
 1 0 -20 -374.52618 237.466084 0 1 0 0.88523 0 -0.465153 -0.465153 0 -0.88523 2780.dat
+0 !BRICKSTUDIO ID 279
 1 0 20 -374.52618 237.466084 0 1 0 0.88523 0 -0.465153 -0.465153 0 -0.88523 2780.dat
+0 !BRICKSTUDIO ID 280
 1 0 0 -384.280015 197.405346 1 0 0 0 0.88523 0.465153 0 -0.465153 0.88523 60484.dat
+0 !BRICKSTUDIO ID 281
 1 19 0 -401.984617 206.708414 0 1 0 0.88523 0 -0.465153 -0.465153 0 -0.88523 6587.dat
 0 STEP
 0 // 102 | PDF 91-91 | Build the crossbeam on the table. Push the short end of a dark 5.5L axle with stop into a cross hole of a red 3L cross block. Push a long blue pin through the middle hole of the block. Press a red block with two round holes onto each end of the pin, with its middle hole.
+0 !BRICKSTUDIO ID 282
 1 4 0 -346.166209 312.936025 0 0 1 0.88523 0.465153 0 -0.465153 0.88523 0 32184.dat
+0 !BRICKSTUDIO ID 283
 1 72 0 -378.468956 352.502837 0 1 0 -0.88523 0 0.465153 0.465153 0 0.88523 32209.dat
+0 !BRICKSTUDIO ID 284
 1 1 0 -346.166209 312.936025 1 0 0 0 0.88523 0.465153 0 -0.465153 0.88523 6558.dat
+0 !BRICKSTUDIO ID 285
 1 4 -20 -346.166209 312.936025 0 0 -1 0.88523 -0.465153 0 -0.465153 -0.88523 0 42003.dat
+0 !BRICKSTUDIO ID 286
 1 4 20 -346.166209 312.936025 0 0 -1 0.88523 -0.465153 0 -0.465153 -0.88523 0 42003.dat
 0 STEP
 0 // 103 | PDF 91-91 | Insert blue axle pins cross first into both red blocks from above. Fit the 11L beam over both pins and the axle at holes 5 to 7. Fit long blue pins long end first in holes 1 and 11, red stop pins from below in 2 and 10.
+0 !BRICKSTUDIO ID 287
 1 1 -20 -345.715442 335.292161 0 1 0 0.88523 0 -0.465153 -0.465153 0 -0.88523 43093.dat
+0 !BRICKSTUDIO ID 288
 1 1 20 -345.715442 335.292161 0 1 0 0.88523 0 -0.465153 -0.465153 0 -0.88523 43093.dat
+0 !BRICKSTUDIO ID 289
 1 4 0 -354.567743 339.943695 0 0 1 -0.465153 0.88523 0 -0.88523 -0.465153 0 32525.dat
+0 !BRICKSTUDIO ID 290
 1 1 -100 -354.567743 339.943695 0 1 0 0.88523 0 -0.465153 -0.465153 0 -0.88523 6558.dat
+0 !BRICKSTUDIO ID 291
 1 4 -80 -354.567743 339.943695 0 1 0 -0.88523 0 0.465153 0.465153 0 0.88523 32054.dat
+0 !BRICKSTUDIO ID 292
 1 1 100 -354.567743 339.943695 0 1 0 0.88523 0 -0.465153 -0.465153 0 -0.88523 6558.dat
+0 !BRICKSTUDIO ID 293
 1 4 80 -354.567743 339.943695 0 1 0 -0.88523 0 0.465153 0.465153 0 0.88523 32054.dat
 0 STEP
 0 // 104 | PDF 91-92 | Turn the head around. Press the crossbeam onto the two red pins beside the frame, with holes 3 and 9. Now push the two upright 3L axles down until the red pins below them sit in the corners of the frame.
 0 STEP
 0 // 105 | PDF 93-93 | Build the turning gear on the table. Push a dark 5.5L axle with stop, long end first, through an end hole of a 5L beam and the large black gear. Press a grey block with four pins onto the beam with holes 3 and 5. Put a long blue pin, short end first, into hole 2.
+0 !BRICKSTUDIO ID 294
 1 0 0 -301.453938 312.034491 1 0 0 0 0.88523 0.465153 0 -0.465153 0.88523 32316.dat
+0 !BRICKSTUDIO ID 295
 1 0 0 -337.764675 285.928356 1 0 0 0 0.465153 -0.88523 0 0.88523 0.465153 32498.dat
+0 !BRICKSTUDIO ID 296
 1 72 0 -343.961286 289.184429 0 1 0 -0.88523 0 0.465153 0.465153 0 0.88523 32209.dat
+0 !BRICKSTUDIO ID 297
 1 1 0 -293.052404 285.026822 0 1 0 0.88523 0 -0.465153 -0.465153 0 -0.88523 6558.dat
+0 !BRICKSTUDIO ID 298
 1 71 0 -274.446268 320.436025 1 0 0 0 0.465153 -0.88523 0 0.88523 0.465153 48989.dat
 0 STEP
 0 // 106 | PDF 93-93 | Hold the small black gear against the beam, so that it meshes with the large one. Push a dark grey 4L axle with stop from the gear side through the gear, hole 4 of the beam and the grey block, up to the stop.
+0 !BRICKSTUDIO ID 299
 1 0 0 -309.855471 339.042161 1 0 0 0 0.465153 -0.88523 0 0.88523 0.465153 32270.dat
+0 !BRICKSTUDIO ID 300
 1 72 0 -285.069029 326.017866 0 1 0 -0.88523 0 0.465153 0.465153 0 0.88523 87083.dat
 0 STEP
 0 // 107 | PDF 93-93 | Turn the head back. Push the long axle of the turning gear into the free cross hole in the middle of the head. The head now turns on this axle.
 0 STEP
 0 // 108 | PDF 94-94 | Build the left jaw on the table. Push a red 2L axle halfway into one end of a red angle connector and a red tooth onto the axle. Put a black pin into the round hole of the connector.
+0 !BRICKSTUDIO ID 301
 1 4 -60 -419.689219 216.011482 0 0 -1 0.88523 -0.465153 0 -0.465153 -0.88523 0 32192.dat
+0 !BRICKSTUDIO ID 302
 1 4 -81.213203 -409.821825 234.790048 0.707107 0 0.707107 -0.328913 0.88523 0.328913 -0.625952 -0.465153 0.625952 32062.dat
+0 !BRICKSTUDIO ID 303
 1 4 -88.284271 -406.532694 241.04957 0 -0.707107 -0.707107 -0.88523 0.328913 -0.328913 0.465153 0.625952 -0.625952 41669.dat
+0 !BRICKSTUDIO ID 304
 1 0 -60 -410.836918 211.359948 0 1 0 0.88523 0 -0.465153 -0.465153 0 -0.88523 2780.dat
 0 STEP
 0 // 109 | PDF 94-94 | Press a double bent beam onto this black pin, with hole 3 of its short arm. Push a grey 3L axle through the end hole of this arm and put black pins into holes 3 and 7 of the long arm, counted from its end. Press a second double bent beam onto all three.
+0 !BRICKSTUDIO ID 305
 1 0 -100 -401.984617 206.708414 1 0 0 0 -0.88523 -0.465153 0 0.465153 -0.88523 32009.dat
+0 !BRICKSTUDIO ID 306
 1 71 -20 -401.984617 206.708414 0 1 0 0.88523 0 -0.465153 -0.465153 0 -0.88523 4519.dat
+0 !BRICKSTUDIO ID 307
 1 0 -100 -374.52618 237.466084 0 1 0 0.88523 0 -0.465153 -0.465153 0 -0.88523 2780.dat
+0 !BRICKSTUDIO ID 308
 1 0 -100 -337.313908 308.284491 0 1 0 0.88523 0 -0.465153 -0.465153 0 -0.88523 2780.dat
+0 !BRICKSTUDIO ID 309
 1 0 -100 -384.280015 197.405346 1 0 0 0 -0.88523 -0.465153 0 0.465153 -0.88523 32009.dat
 0 STEP
 0 // 110 | PDF 94-94 | Press the jaw onto the head. The grey axle goes into the cross hole of the left red block, hole 2 of the long arm onto the long blue pin of the crossbeam.
 0 STEP
 0 // 111 | PDF 95-95 | Build the right jaw on the table. Push a red 2L axle halfway into one end of a red angle connector and a red tooth onto the axle. Put a black pin into the round hole of the connector.
+0 !BRICKSTUDIO ID 310
 1 4 60 -419.689219 216.011482 0 0 1 -0.88523 -0.465153 0 0.465153 -0.88523 0 32192.dat
+0 !BRICKSTUDIO ID 311
 1 4 81.213203 -409.821825 234.790048 0.707107 0 -0.707107 0.328913 0.88523 0.328913 0.625952 -0.465153 0.625952 32062.dat
+0 !BRICKSTUDIO ID 312
 1 4 88.284271 -406.532694 241.04957 0 -0.707107 0.707107 -0.88523 -0.328913 -0.328913 0.465153 -0.625952 -0.625952 41669.dat
+0 !BRICKSTUDIO ID 313
 1 0 60 -410.836918 211.359948 0 1 0 0.88523 0 -0.465153 -0.465153 0 -0.88523 2780.dat
 0 STEP
 0 // 112 | PDF 95-95 | Press a double bent beam onto this black pin, with hole 3 of its short arm. Push a grey 3L axle through the end hole of this arm and put black pins into holes 3 and 7 of the long arm, counted from its end. Press a second double bent beam onto all three.
+0 !BRICKSTUDIO ID 314
 1 0 100 -401.984617 206.708414 -1 0 0 0 0.88523 -0.465153 0 -0.465153 -0.88523 32009.dat
+0 !BRICKSTUDIO ID 315
 1 71 20 -401.984617 206.708414 0 1 0 0.88523 0 -0.465153 -0.465153 0 -0.88523 4519.dat
+0 !BRICKSTUDIO ID 316
 1 0 100 -374.52618 237.466084 0 1 0 0.88523 0 -0.465153 -0.465153 0 -0.88523 2780.dat
+0 !BRICKSTUDIO ID 317
 1 0 100 -337.313908 308.284491 0 1 0 0.88523 0 -0.465153 -0.465153 0 -0.88523 2780.dat
+0 !BRICKSTUDIO ID 318
 1 0 100 -384.280015 197.405346 -1 0 0 0 0.88523 -0.465153 0 -0.465153 -0.88523 32009.dat
 0 STEP
 0 // 113 | PDF 95-95 | Press the jaw onto the head. The grey axle goes into the cross hole of the right red block, hole 2 of the long arm onto the long blue pin of the crossbeam.
 0 STEP
 0 // 114 | PDF 96-96 | Face the sensor sockets. Fit a T beam over the red and blue pins at each end, crossbar outside. Press a grey block into both ends of each crossbar. Add the white covers, long sides towards you.
+0 !BRICKSTUDIO ID 319
 1 0 -60 -372.272345 349.246763 0 0 -1 0.465153 0.88523 0 0.88523 -0.465153 0 60484.dat
+0 !BRICKSTUDIO ID 320
 1 71 -100 -389.976947 358.549831 1 0 0 0 0.465153 -0.88523 0 0.88523 0.465153 48989.dat
+0 !BRICKSTUDIO ID 321
 1 15 -100 -407.681549 367.852899 0 1 0 0.88523 0 -0.465153 -0.465153 0 -0.88523 61071.dat
+0 !BRICKSTUDIO ID 322
 1 0 60 -372.272345 349.246763 0 0 1 0.465153 -0.88523 0 0.88523 0.465153 0 60484.dat
+0 !BRICKSTUDIO ID 323
 1 71 100 -389.976947 358.549831 1 0 0 0 0.465153 -0.88523 0 0.88523 0.465153 48989.dat
+0 !BRICKSTUDIO ID 324
 1 15 100 -407.681549 367.852899 0 -1 0 -0.88523 0 -0.465153 0.465153 0 -0.88523 61070.dat
 0 STEP
 0 // 115 | PDF 97-97 | Build the neck guard on the table. Push two long blue pins, short end first, into the side of a short white panel. Slide the long arm of a small L beam onto them, then the mirror-image panel.
+0 !BRICKSTUDIO ID 325
 1 15 -20 -281.946268 392.155967 0 1 0 -0.465153 0 -0.88523 -0.88523 0 0.465153 64391.dat
+0 !BRICKSTUDIO ID 326
 1 1 0 -317.355472 410.762103 1 0 0 0 0.88523 0.465153 0 -0.465153 0.88523 6558.dat
+0 !BRICKSTUDIO ID 327
 1 1 0 -335.060073 420.065171 1 0 0 0 0.88523 0.465153 0 -0.465153 0.88523 6558.dat
+0 !BRICKSTUDIO ID 328
 1 0 0 -281.946268 392.155967 0 1 0 -0.465153 0 -0.88523 -0.88523 0 0.465153 32140.dat
+0 !BRICKSTUDIO ID 329
 1 15 20 -281.946268 392.155967 0 -1 0 0.465153 0 -0.88523 0.88523 0 0.465153 64683.dat
 0 STEP
 0 // 116 | PDF 97-97 | Put two black pins into the thick end of each panel, one near the L beam and one in the outer corner. Press a 7L beam onto the two outer pins and a 3L beam onto the two inner pins.
+0 !BRICKSTUDIO ID 330
 1 0 -20 -273.093967 387.504433 0 1 0 0.88523 0 -0.465153 -0.465153 0 -0.88523 2780.dat
+0 !BRICKSTUDIO ID 331
 1 0 -60 -282.397035 369.799831 0 1 0 0.88523 0 -0.465153 -0.465153 0 -0.88523 2780.dat
+0 !BRICKSTUDIO ID 332
 1 0 20 -273.093967 387.504433 0 1 0 0.88523 0 -0.465153 -0.465153 0 -0.88523 2780.dat
+0 !BRICKSTUDIO ID 333
 1 0 60 -282.397035 369.799831 0 1 0 0.88523 0 -0.465153 -0.465153 0 -0.88523 2780.dat
+0 !BRICKSTUDIO ID 334
 1 0 0 -273.544734 365.148297 0 0 1 -0.465153 0.88523 0 -0.88523 -0.465153 0 32524.dat
+0 !BRICKSTUDIO ID 335
 1 0 0 -264.241666 382.852899 0 0 1 -0.465153 0.88523 0 -0.88523 -0.465153 0 32523.dat
 0 STEP
 0 // 117 | PDF 97-97 | Turn the head around. Press a grey block with four pins between the panels into their inner holes. Push the neck guard with the two free holes of this block onto the long blue pins of the frame.
+0 !BRICKSTUDIO ID 336
 1 71 0 -308.953938 383.754433 0 1 0 0.465153 0 0.88523 0.88523 0 -0.465153 48989.dat
 0 STEP
 0 // 118 | PDF 98-98 | Plug a 35 cm cable into the touch sensor and another into the colour sensor. Lead both cables down behind the head, between the head and the neck guard.
@@ -579,18 +915,29 @@
 0 // 119 | PDF 99-99 | Plug the 50 cm cable into the infrared sensor. Lead it down between the other two cables.
 0 STEP
 0 // 120 | PDF 100-100 | Build the crown on the table. Push a grey double pin and, in the hole beside it, a grey 3L axle into the side of a long white panel. Slide a red bush onto the axle, then press on the mirror-image panel.
+0 !BRICKSTUDIO ID 337
 1 15 -20 -402.128481 421.417472 0 1 0 0.88523 0 -0.465153 -0.465153 0 -0.88523 64393.dat
+0 !BRICKSTUDIO ID 338
 1 71 0 -425.386151 377.155967 1 0 0 0 0.465153 -0.88523 0 0.88523 0.465153 32138.dat
+0 !BRICKSTUDIO ID 339
 1 71 0 -439.340753 350.599064 1 0 0 0 0.88523 0.465153 0 -0.465153 0.88523 4519.dat
+0 !BRICKSTUDIO ID 340
 1 4 0 -439.340753 350.599064 0 0 -1 0.465153 0.88523 0 0.88523 -0.465153 0 3713.dat
+0 !BRICKSTUDIO ID 341
 1 15 20 -402.128481 421.417472 0 -1 0 -0.88523 0 -0.465153 0.465153 0 -0.88523 64681.dat
 0 STEP
 0 // 121 | PDF 100-100 | Push a black ball pin into the lower hole at the thick end of each panel. Push a blue axle pin, round end first, into the hole above it. Push a white tooth onto each cross end, its tip pointing up and outwards.
+0 !BRICKSTUDIO ID 342
 1 0 -40 -379.772345 420.966705 0 1 0 -0.465153 0 -0.88523 -0.88523 0 0.465153 6628.dat
+0 !BRICKSTUDIO ID 343
 1 1 -20 -397.476947 430.269772 0 0.927184 0.374607 0.465153 -0.331613 0.820771 0.88523 0.17425 -0.431283 43093.dat
+0 !BRICKSTUDIO ID 344
 1 15 -20 -392.825413 439.122073 -0.374607 0 0.927184 -0.820771 -0.465153 -0.331613 0.431283 -0.88523 0.17425 41669.dat
+0 !BRICKSTUDIO ID 345
 1 0 40 -379.772345 420.966705 0 1 0 -0.465153 0 -0.88523 -0.88523 0 0.465153 6628.dat
+0 !BRICKSTUDIO ID 346
 1 1 20 -397.476947 430.269772 0 0.927184 -0.374607 0.465153 0.331613 0.820771 0.88523 -0.17425 -0.431283 43093.dat
+0 !BRICKSTUDIO ID 347
 1 15 20 -392.825413 439.122073 -0.374607 0 -0.927184 0.820771 -0.465153 -0.331613 -0.431283 -0.88523 0.17425 41669.dat
 0 STEP
 0 // 122 | PDF 100-101 | Press the crown from above onto the upright dark axle of the head. The axle goes into the cross hole of the grey double pin. All three cables come out behind it.
@@ -602,69 +949,113 @@
 0 // 125 | PDF 104-104 | Keep the wires clear of the wheels. Turn the head gently about 7° each way. Stop if a wire pulls tight.
 0 STEP
 0 // 126 | PDF 105-105 | Start the controller. Push two black pins into each side of the infrared beacon, into the two holes nearest the black window.
+0 !BRICKSTUDIO ID 348
 1 15 -420 -63 150 1 0 0 0 1 0 0 0 1 72156.dat
+0 !BRICKSTUDIO ID 349
 1 0 -470 -63 110 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 350
 1 0 -470 -63 130 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 351
 1 0 -370 -63 110 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 352
 1 0 -370 -63 130 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
 0 // 127 | PDF 106-106 | Build two equal barrels on the table. Line up a yellow half bush, a red block with two round holes side by side and a grey tube. Push a dark 8L axle with stop from the bush through all of them, up to the stop.
+0 !BRICKSTUDIO ID 353
 1 14 -480 -43 135 1 0 0 0 1 0 0 0 1 32123b.dat
+0 !BRICKSTUDIO ID 354
 1 4 -480 -43 120 0 0 1 0 -1 0 1 0 0 32291.dat
+0 !BRICKSTUDIO ID 355
 1 71 -480 -43 90 0 1 0 0 0 1 1 0 0 62462.dat
+0 !BRICKSTUDIO ID 356
 1 72 -480 -43 62 0 1 0 0 0 1 1 0 0 55013.dat
+0 !BRICKSTUDIO ID 357
 1 14 -360 -43 135 1 0 0 0 1 0 0 0 1 32123b.dat
+0 !BRICKSTUDIO ID 358
 1 4 -360 -43 120 0 0 1 0 -1 0 1 0 0 32291.dat
+0 !BRICKSTUDIO ID 359
 1 71 -360 -43 90 0 1 0 0 0 1 1 0 0 62462.dat
+0 !BRICKSTUDIO ID 360
 1 72 -360 -43 62 0 1 0 0 0 1 1 0 0 55013.dat
 0 STEP
 0 // 128 | PDF 106-106 | Slide a yellow half bush, a grey worm gear and another yellow half bush onto the free end of each axle. Push them together up to the tube.
+0 !BRICKSTUDIO ID 361
 1 14 -480 -43 65 1 0 0 0 1 0 0 0 1 32123b.dat
+0 !BRICKSTUDIO ID 362
 1 71 -480 -43 40 1 0 0 0 1 0 0 0 1 4716.dat
+0 !BRICKSTUDIO ID 363
 1 14 -480 -43 15 1 0 0 0 1 0 0 0 1 32123b.dat
+0 !BRICKSTUDIO ID 364
 1 14 -360 -43 65 1 0 0 0 1 0 0 0 1 32123b.dat
+0 !BRICKSTUDIO ID 365
 1 71 -360 -43 40 1 0 0 0 1 0 0 0 1 4716.dat
+0 !BRICKSTUDIO ID 366
 1 14 -360 -43 15 1 0 0 0 1 0 0 0 1 32123b.dat
 0 STEP
 0 // 129 | PDF 106-106 | Press the red block of each barrel onto the two black pins at the side of the beacon. The worm gears point to the front.
 0 STEP
 0 // 130 | PDF 107-107 | For the left panel, join two grey four-pin blocks crosswise at the end holes. Fit a grey T block on the two lower pins. Insert an 8L stop axle from the front and add the red tooth, tip out.
+0 !BRICKSTUDIO ID 367
 1 71 -360 -63 170 0 0 1 1 0 0 0 1 0 48989.dat
+0 !BRICKSTUDIO ID 368
 1 71 -360 -43 170 1 0 0 0 0 -1 0 1 0 48989.dat
+0 !BRICKSTUDIO ID 369
 1 71 -340 -23 170 0 -1 0 0 0 -1 1 0 0 63869.dat
+0 !BRICKSTUDIO ID 370
 1 72 -340 -23 238 0 1 0 0 0 -1 -1 0 0 55013.dat
+0 !BRICKSTUDIO ID 371
 1 4 -340 -23 190 0 0 -1 -1 0 0 0 1 0 41669.dat
 0 STEP
 0 // 131 | PDF 107-107 | Slide the 20-tooth gear up to the red tooth. Fit the white panel on the outer pins, tip forward. Put a black pin low in the thick end. Start the 36-tooth gear on the axle.
+0 !BRICKSTUDIO ID 372
 1 0 -340 -23 210 1 0 0 0 1 0 0 0 1 32269.dat
+0 !BRICKSTUDIO ID 373
 1 15 -340 -63 230 0 -1 0 -1 0 0 0 0 -1 64681.dat
+0 !BRICKSTUDIO ID 374
 1 0 -340 -43 240 0 1 0 0 0 1 1 0 0 2780.dat
+0 !BRICKSTUDIO ID 375
 1 0 -340 -23 250 0 -1 0 1 0 0 0 0 1 32498.dat
 0 STEP
 0 // 132 | PDF 107-107 | Press the two inner pins of the grey block from the left into the side of the beacon, into the rear free holes.
 0 STEP
 0 // 133 | PDF 108-108 | For the right panel, join two grey four-pin blocks crosswise at the end holes. Fit a grey T block on the two lower pins. Insert an 8L stop axle from the front and add the red tooth, tip out.
+0 !BRICKSTUDIO ID 376
 1 71 -480 -63 170 0 0 1 1 0 0 0 1 0 48989.dat
+0 !BRICKSTUDIO ID 377
 1 71 -480 -43 170 1 0 0 0 0 -1 0 1 0 48989.dat
+0 !BRICKSTUDIO ID 378
 1 71 -500 -23 170 0 1 0 0 0 -1 -1 0 0 63869.dat
+0 !BRICKSTUDIO ID 379
 1 72 -500 -23 238 0 1 0 0 0 -1 -1 0 0 55013.dat
+0 !BRICKSTUDIO ID 380
 1 4 -500 -23 190 0 0 1 1 0 0 0 1 0 41669.dat
 0 STEP
 0 // 134 | PDF 108-108 | Slide the 20-tooth gear up to the red tooth. Fit the white panel on the outer pins, tip forward. Put a black pin low in the thick end. Start the 36-tooth gear on the axle.
+0 !BRICKSTUDIO ID 381
 1 0 -500 -23 210 1 0 0 0 1 0 0 0 1 32269.dat
+0 !BRICKSTUDIO ID 382
 1 15 -500 -63 230 0 1 0 1 0 0 0 0 -1 64393.dat
+0 !BRICKSTUDIO ID 383
 1 0 -500 -43 240 0 1 0 0 0 1 1 0 0 2780.dat
+0 !BRICKSTUDIO ID 384
 1 0 -500 -23 250 0 -1 0 1 0 0 0 0 1 32498.dat
 0 STEP
 0 // 135 | PDF 108-108 | Press the two inner pins of the grey block from the right into the side of the beacon, into the rear free holes.
 0 STEP
 0 // 136 | PDF 109-109 | Build the rear beam on the table. Put black pins into holes 1 and 9 of a 9L beam and black ball pins into holes 4 and 6. Put a blue axle pin, round end first, into the middle hole and push a black knob wheel onto its cross end.
+0 !BRICKSTUDIO ID 385
 1 0 -420 -3 230 0 0 1 1 0 0 0 1 0 40490.dat
+0 !BRICKSTUDIO ID 386
 1 0 -500 -3 240 0 1 0 0 0 1 1 0 0 2780.dat
+0 !BRICKSTUDIO ID 387
 1 0 -440 -3 240 0 1 0 0 0 -1 -1 0 0 6628.dat
+0 !BRICKSTUDIO ID 388
 1 0 -340 -3 240 0 1 0 0 0 1 1 0 0 2780.dat
+0 !BRICKSTUDIO ID 389
 1 0 -400 -3 240 0 1 0 0 0 -1 -1 0 0 6628.dat
+0 !BRICKSTUDIO ID 390
 1 1 -420 -3 240 0 0.707107 -0.707107 0 0.707107 0.707107 1 0 0 43093.dat
+0 !BRICKSTUDIO ID 391
 1 0 -420 -3 250 0.707107 -0.707107 0 0.707107 0.707107 0 0 0 1 32072.dat
 0 STEP
 0 // 137 | PDF 109-109 | Hold the rear beam under the two axles, close to the ends of the panels, the knob wheel to the back. Its two black pins point to the large gears.
@@ -672,81 +1063,125 @@
 0 // 138 | PDF 110-110 | Push both large gears forward. A hole of each gear goes onto the pin of the panel above the axle, another onto the pin of the rear beam below it. This holds the rear beam.
 0 STEP
 0 // 139 | PDF 111-111 | Slide a black wheel rim onto each axle, up to the large gear.
+0 !BRICKSTUDIO ID 392
 1 0 -500 -23 285 1 0 0 0 1 0 0 0 1 56145.dat
+0 !BRICKSTUDIO ID 393
 1 0 -340 -23 285 1 0 0 0 1 0 0 0 1 56145.dat
 0 STEP
 0 // 140 | PDF 112-112 | Push a dark grey gear with 24 teeth onto the end of each axle, up to the rim.
+0 !BRICKSTUDIO ID 394
 1 72 -500 -23 315 1 0 0 0 1 0 0 0 1 3648b.dat
+0 !BRICKSTUDIO ID 395
 1 72 -340 -23 315 1 0 0 0 1 0 0 0 1 3648b.dat
 0 STEP
 0 // 141 | PDF 113-113 | Build the grip on the table. Lay a long bent beam down, the short arm to the right and down. Put a black pin into the hole at the bend from the near side.
+0 !BRICKSTUDIO ID 396
 1 0 -380 -3 210 0 1 0 1 0 0 0 0 -1 32271.dat
+0 !BRICKSTUDIO ID 397
 1 0 -390 -3 90 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
 0 // 142 | PDF 114-114 | Press a 5L beam onto this pin with its second hole from the right. Both beams are parallel.
+0 !BRICKSTUDIO ID 398
 1 0 -400 -3 110 0 1 0 1 0 0 0 0 -1 32316.dat
 0 STEP
 0 // 143 | PDF 115-115 | Hold a small grey wheel hub between two red 3L cross blocks. Push a grey 3L axle through one end of the blocks and the hub, and a grey 5L axle through the other end. Push the 5L axle into the end hole of the short arm.
+0 !BRICKSTUDIO ID 399
 1 4 -400 41 82 1 0 0 0 0.6 -0.8 0 0.8 0.6 32184.dat
+0 !BRICKSTUDIO ID 400
 1 71 -420 53 98 0 0 -1 -0.8 0.6 0 0.6 0.8 0 42610.dat
+0 !BRICKSTUDIO ID 401
 1 4 -440 41 82 1 0 0 0 0.6 -0.8 0 0.8 0.6 32184.dat
+0 !BRICKSTUDIO ID 402
 1 71 -420 29 66 1 0 0 0 0.6 -0.8 0 0.8 0.6 32073.dat
+0 !BRICKSTUDIO ID 403
 1 71 -420 53 98 1 0 0 0 0.6 -0.8 0 0.8 0.6 4519.dat
 0 STEP
 0 // 144 | PDF 116-116 | Fit the blue axle pin into the red connector from the left, cross first. Add the grey pin. Push the long blue pin through, long end first. Press both into the 5L beam, grey in the middle.
+0 !BRICKSTUDIO ID 404
 1 4 -420 -3 70 1 0 0 0 1 0 0 0 1 32034.dat
+0 !BRICKSTUDIO ID 405
 1 1 -420 -3 100 0 1 0 0 0 -1 -1 0 0 43093.dat
+0 !BRICKSTUDIO ID 406
 1 71 -420 -3 110 1 0 0 0 0 -1 0 1 0 87082.dat
+0 !BRICKSTUDIO ID 407
 1 1 -420 -3 70 1 0 0 0 1 0 0 0 1 6558.dat
 0 STEP
 0 // 145 | PDF 117-117 | Push a grey 5L axle halfway through each cross hole of a red 3L cross block. Put a black pin into its middle hole from below. Push both axles into the long bent beam, holes 3 and 5 from the left.
+0 !BRICKSTUDIO ID 408
 1 4 -420 -3 150 1 0 0 0 0 -1 0 1 0 32184.dat
+0 !BRICKSTUDIO ID 409
 1 71 -420 -3 170 1 0 0 0 1 0 0 0 1 32073.dat
+0 !BRICKSTUDIO ID 410
 1 71 -420 -3 130 1 0 0 0 1 0 0 0 1 32073.dat
+0 !BRICKSTUDIO ID 411
 1 0 -420 7 150 0 1 0 1 0 0 0 0 -1 2780.dat
 0 STEP
 0 // 146 | PDF 118-118 | Fit a black pin in the centre of the red 3L block from above, 3L axles at both ends. Slide them into holes 2 and 4 from behind. Inside the grip, fit the red connector on the left axle, black pin below.
+0 !BRICKSTUDIO ID 412
 1 4 -360 -3 170 1 0 0 0 0 -1 0 1 0 32184.dat
+0 !BRICKSTUDIO ID 413
 1 71 -380 -3 190 1 0 0 0 1 0 0 0 1 4519.dat
+0 !BRICKSTUDIO ID 414
 1 71 -380 -3 150 1 0 0 0 1 0 0 0 1 4519.dat
+0 !BRICKSTUDIO ID 415
 1 0 -360 -13 170 0 1 0 1 0 0 0 0 -1 2780.dat
+0 !BRICKSTUDIO ID 416
 1 4 -420 -3 190 0 0 1 1 0 0 0 1 0 32034.dat
+0 !BRICKSTUDIO ID 417
 1 0 -420 7 190 0 1 0 1 0 0 0 0 -1 2780.dat
 0 STEP
 0 // 147 | PDF 119-119 | Push two grey ball pins from below into the cross holes beside the middle of a black gear with 36 teeth. Press the gear from below onto the two black pins.
+0 !BRICKSTUDIO ID 418
 1 0 -420 17 170 0 1 0 0 0 1 1 0 0 32498.dat
+0 !BRICKSTUDIO ID 419
 1 71 -440 27 170 0 -1 0 -1 0 0 0 0 -1 2736.dat
+0 !BRICKSTUDIO ID 420
 1 71 -400 27 170 0 -1 0 -1 0 0 0 0 -1 2736.dat
 0 STEP
 0 // 148 | PDF 120-120 | Press a second 5L beam onto the long blue pin, the grey pin and the axle on the near side. Put a black pin into its second hole from the right.
+0 !BRICKSTUDIO ID 421
 1 0 -440 -3 110 0 1 0 1 0 0 0 0 -1 32316.dat
+0 !BRICKSTUDIO ID 422
 1 0 -450 -3 90 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
 0 // 149 | PDF 121-121 | Press the second long bent beam onto the axle ends and the black pin. The lowest axle goes into the end hole of its short arm.
+0 !BRICKSTUDIO ID 423
 1 0 -460 -3 210 0 1 0 1 0 0 0 0 -1 32271.dat
 0 STEP
 0 // 150 | PDF 122-122 | Build the second red cross block like the one in step 146, with a black pin on top and two grey 3L axles. Push it into holes 2 and 4 from the left on the near side.
+0 !BRICKSTUDIO ID 424
 1 4 -480 -3 170 1 0 0 0 0 -1 0 1 0 32184.dat
+0 !BRICKSTUDIO ID 425
 1 71 -460 -3 190 1 0 0 0 1 0 0 0 1 4519.dat
+0 !BRICKSTUDIO ID 426
 1 71 -460 -3 150 1 0 0 0 1 0 0 0 1 4519.dat
+0 !BRICKSTUDIO ID 427
 1 0 -480 -13 170 0 1 0 1 0 0 0 0 -1 2780.dat
 0 STEP
 0 // 151 | PDF 123-123 | Turn the controller over, so that you see its underside. Press the two upright black pins of the grip into the middle holes of the grey T blocks. The free end of the red connector points to the front.
 0 STEP
 0 // 152 | PDF 124-124 | Push a grey 7L axle into the free end of the red connector. Slide a yellow half bush on, up to the connector.
+0 !BRICKSTUDIO ID 428
 1 71 -420 -3 -10 0 1 0 0 0 1 1 0 0 44294.dat
+0 !BRICKSTUDIO ID 429
 1 14 -420 -3 35 1 0 0 0 1 0 0 0 1 32123b.dat
 0 STEP
 0 // 153 | PDF 125-125 | Slide a black wheel rim onto the axle, up to the half bush.
+0 !BRICKSTUDIO ID 430
 1 0 -420 -3 30 1 0 0 0 1 0 0 0 1 56145.dat
 0 STEP
 0 // 154 | PDF 126-126 | Slide a grey pulley wheel and the black gear with 20 teeth onto the axle, up to the rim.
+0 !BRICKSTUDIO ID 431
 1 71 -420 -3 5 1 0 0 0 1 0 0 0 1 4185a.dat
+0 !BRICKSTUDIO ID 432
 1 0 -420 -3 -10 1 0 0 0 1 0 0 0 1 32269.dat
 0 STEP
 0 // 155 | PDF 127-127 | Slide the larger tan bevel gear, the black gear with 12 teeth and the small tan bevel gear onto the axle, up to the black gear. The end of the axle stays free.
+0 !BRICKSTUDIO ID 433
 1 19 -420 -3 -23 1 0 0 0 1 0 0 0 1 32198a.dat
+0 !BRICKSTUDIO ID 434
 1 0 -420 -3 -40 1 0 0 0 1 0 0 0 1 32270.dat
+0 !BRICKSTUDIO ID 435
 1 19 -420 -3 -53 -1 0 0 0 1 0 0 0 -1 6589.dat
 0 STEP
 0 // 156 | PDF 128-128 | Turn the controller upright and compare it with the picture. The buttons stay free between the two panels.
