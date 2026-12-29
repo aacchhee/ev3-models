@@ -1,0 +1,9 @@
+{
+  "name": "Egg Decorator Core",
+  "api": [
+    "egg-decorator-core"
+  ],
+  "guide": "illustrated",
+  "model": "cad/variants/egg-decorator-core/model.ldr",
+  "boxedGuide": true
+}
