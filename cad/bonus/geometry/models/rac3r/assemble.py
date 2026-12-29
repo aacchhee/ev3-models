@@ -327,10 +327,10 @@ with out(y=60):
     p(59443,4,-40,30,-90,'xz')
 
 stage(8, (
-    "One end of the grey double pin points to the front, the other to the rear. Push the red bush up until it touches the pin. Both blue pins go in with the axle end first.|"
-    "Den ene enden av den grå dobbeltpinnen peker fremover, den andre bakover. Skyv den røde bøssingen opp til den når pinnen. Begge de blå pinnene settes inn med akselenden først.|"
-    "Один конец серого двойного штифта смотрит вперёд, другой назад. Сдвиньте красную втулку вверх вплотную к нему. Оба синих штифта вставьте осевым концом.|"
-    "Ein Ende des grauen Doppelstifts zeigt nach vorn, das andere nach hinten. Schiebe die rote Buchse hoch, bis sie den Stift berührt. Beide blauen Stifte kommen mit dem Achsende zuerst hinein."), over(.53,.37,-.76))
+    "One end of the grey double pin points to the front, the other to the rear. Push it up to the black fork, then the red bush up to the pin. Both blue pins go in with the axle end first.|"
+    "Den ene enden av den grå dobbeltpinnen peker fremover, den andre bakover. Skyv den opp til den svarte gaffelen, og så den røde bøssingen opp til pinnen. Begge de blå pinnene settes inn med akselenden først.|"
+    "Один конец серого двойного штифта смотрит вперёд, другой назад. Сдвиньте его вверх вплотную к чёрной вилке, затем красную втулку вплотную к штифту. Оба синих штифта вставьте осевым концом.|"
+    "Ein Ende des grauen Doppelstifts zeigt nach vorn, das andere nach hinten. Schiebe ihn hoch bis an die schwarze Gabel, dann die rote Buchse bis an den Stift. Beide blauen Stifte kommen mit dem Achsende zuerst hinein."), over(.53,.37,-.76))
 with out(y=50):
     pin(-40,50,-90,'Yx',43093)
 with out(y=-50):
@@ -775,10 +775,10 @@ def dash(y):
     return turned((0,y,0),-DASH,'x')
 
 cab = stage(22, (
-    "Build the cab on the table. Push the axles down through the end holes of the 9L beam until the stops touch it.|"
-    "Bygg førerhuset på bordet. Skyv akslene ned gjennom endehullene på 9L-bjelken til stoppen ligger inntil den.|"
-    "Соберите кабину на столе. Вставьте оси сверху в крайние отверстия балки 9L до упора.|"
-    "Baue das Fahrerhaus auf dem Tisch. Schiebe die Achsen von oben durch die Endlöcher des 9L-Trägers, bis die Anschläge aufliegen."), [.6,-.3,-1], alone=0)
+    "Build the cab on the table. Push the axles down through the end holes of the 9L beam until the stops touch it. Push a yellow half bush up each axle to the beam.|"
+    "Bygg førerhuset på bordet. Skyv akslene ned gjennom endehullene på 9L-bjelken til stoppen ligger inntil den. Skyv en gul halvbøssing opp på hver aksel til bjelken.|"
+    "Соберите кабину на столе. Вставьте оси сверху в крайние отверстия балки 9L до упора. Снизу наденьте на каждую ось жёлтую полувтулку вплотную к балке.|"
+    "Baue das Fahrerhaus auf dem Tisch. Schiebe die Achsen von oben durch die Endlöcher des 9L-Trägers, bis die Anschläge aufliegen. Schiebe auf jede Achse von unten eine gelbe Halbbuchse bis an den Träger."), [.6,-.3,-1], alone=0)
 # The dashboard turns on the two pins through the red blocks.
 HINGE = (0,-108,-66), -DASH, 'x'
 beam(9,0,-138,-86,'Zy')
@@ -1117,10 +1117,10 @@ for s in sides:
 
 # ---- pages 30 to 32
 stage(30, (
-    "Turn the rear towards you. Plug the sensor cable into port 4. It is the lowest port on the left.|"
-    "Snu baksiden mot deg. Koble sensorkabelen til port 4. Det er den nederste porten til venstre.|"
-    "Разверните машину задней частью к себе. Подключите кабель датчика к порту 4. Это самый нижний порт слева.|"
-    "Drehe das Heck zu dir. Stecke das Sensorkabel in Anschluss 4. Das ist der unterste Anschluss links."), [.9,-.6,1])
+    "Turn the rear towards you. Lead the sensor cable from between the motors over the left motor to port 4. It is the lowest port on the left.|"
+    "Snu baksiden mot deg. Før sensorkabelen fra mellomrommet mellom motorene over venstre motor til port 4. Det er den nederste porten til venstre.|"
+    "Разверните машину задней частью к себе. Проведите кабель датчика из промежутка между моторами над левым мотором к порту 4. Это самый нижний порт слева.|"
+    "Drehe das Heck zu dir. Führe das Sensorkabel zwischen den Motoren heraus und über den linken Motor zu Anschluss 4. Das ist der unterste Anschluss links."), [.9,-.6,1])
 pull([sensor, brick])
 
 stage(31, (
@@ -1190,10 +1190,10 @@ stage(32, (
 pull(BLOCK)
 
 stage(32, (
-    f"Press the roof onto the EV3 as in step {feet-1}. Lead the sensor cable to the left and the three motor cables to the right. Press the EV3 into the grey frame, no cable may be pinched.|"
-    f"Trykk taket på EV3 som i trinn {feet-1}. Legg sensorkabelen til venstre og de tre motorkablene til høyre. Trykk EV3 inn i den grå rammen, ingen kabel må komme i klem.|"
-    f"Прижмите крышу к EV3, как в шаге {feet-1}. Отведите кабель датчика влево, а три кабеля моторов вправо. Вдавите EV3 в серую раму, не защемите кабели.|"
-    f"Drücke das Dach auf den EV3 wie in Schritt {feet-1}. Lege das Sensorkabel nach links und die drei Motorkabel nach rechts. Drücke den EV3 in den grauen Rahmen und klemme kein Kabel ein."), [.8,-.5,1])
+    f"Press the roof onto the EV3 as in step {feet-1}. Lay the sensor cable out to the back between the motors and the three motor cables to the right. Press the EV3 into the grey frame, no cable may be pinched.|"
+    f"Trykk taket på EV3 som i trinn {feet-1}. Legg sensorkabelen ut bakover mellom motorene og de tre motorkablene til høyre. Trykk EV3 inn i den grå rammen, ingen kabel må komme i klem.|"
+    f"Прижмите крышу к EV3, как в шаге {feet-1}. Выведите кабель датчика назад между моторами, а три кабеля моторов вправо. Вдавите EV3 в серую раму, не защемите кабели.|"
+    f"Drücke das Dach auf den EV3 wie in Schritt {feet-1}. Lege das Sensorkabel zwischen den Motoren nach hinten heraus und die drei Motorkabel nach rechts. Drücke den EV3 in den grauen Rahmen und klemme kein Kabel ein."), [.8,-.5,1])
 pull(top,y=-130)
 
 stage(32, (
@@ -1225,7 +1225,7 @@ ZOOM |= {'24': 40, '28': 40, '29': 40, '75': 120, '76': 120}
 section(SECTIONS, 6, 21, 1, 19, 22, 23, width=90)
 section(SECTIONS, 7, 20, 1, 19, 24, 25, 26, width=90)
 section(SECTIONS, 13, 41, 39, 38, 40, eye=(0,0,-1), width=90, turn=1)
-section(SECTIONS, 18, 41, 39, 38, 40, 60, 61, eye=(0,0,-1), width=90, turn=1)
+section(SECTIONS, 18, 41, 25, 39, 38, 40, 60, 61, eye=(0,0,-1), width=90, turn=1)
 section(SECTIONS, 33, 104, 109, 99, 105, 111, eye=(0,0,-1), width=90)
 section(SECTIONS, 49, 145, 150, 146, 152, eye=(0,0,-1), width=90)
 section(SECTIONS, 50, 145, 150, 72, 137, 146, 152, eye=(0,0,-1), width=90)
@@ -1250,23 +1250,23 @@ def SWEEP(step):
 # Ways of the flat cables from the device to the EV3 with their first step, see cables.py.
 LEADS = {
     "4": dict(cm=25, device=164, brick=264, ways=[
-        (56, dict(ends="device", points=[(0, -34, -70), (-17.1, -22.2, -50.4), (-32.7, -39.8, 1.6),
-            (-44.9, -37.4, 42.5), (14.2, -42.7, 70.5), (48.4, -39.9, 71.9), (99.9, -46.9, 60.2), (252.2, -93.9, 52.2),
-            (236.2, -115.3, 81.6), (188.7, -126.9, 96.3)],
-            flat={2: (0.72, -0.31, -0.62), 3: (-0.2, -0.69, -0.7), 4: (-0.08, -0.82, 0.57), 5: (0.09, -0.7, 0.71),
-                  6: (0.22, -0.03, 0.98), 7: (0.34, 0.52, 0.79)},
-            level=[[0.0, 1.0, 0.0], [0.0, 0.0, 1.0]])),
-        (90, dict(ends="device brick", points=[(0, -34, -70), (-17.6, -22.1, -50.6), (-31.7, -40, 2.9),
-            (-44.1, -37.3, 42.2), (15, -43.1, 70), (52.7, -39.1, 74.1), (94.4, -43.9, 66.5), (217.7, -103, 71.3),
-            (198.7, 47.2, 167.1), (130, -123, 92)],
-            flat={2: (0.73, -0.35, -0.58), 3: (-0.12, -0.87, -0.48), 4: (-0.2, -0.72, 0.66), 5: (0.42, -0.54, 0.73),
-                  6: (-0.05, 0.06, 1), 7: (0.22, 0.1, 0.97)})),
-        (93, dict(ends="device", points=[(0, -34, -70), (-2, -34.2, -50.7), (-31.7, -40, 2.9), (-44.1, -37.3, 42.2),
-            (15, -43.1, 70), (47.9, -39.8, 71), (94.4, -43.9, 66.5), (256.8, -113.2, 60), (222.7, -128, 104.8),
-            (188.5, -122.8, 95.2)],
-            flat={2: (0.75, -0.65, -0.12), 3: (-0.26, -0.57, -0.78), 4: (-0.29, -0.73, 0.62), 5: (0.51, -0.3, 0.81),
-                  6: (-0.44, -0.19, 0.88), 7: (0.37, 0.32, 0.87)},
-            level=[[0.0, 1.0, 0.0], [0.0, 0.0, 1.0]])),
+        (56, dict(ends="device", points=[(0, -34, -70), (5.5, -11.2, -123.4), (-17.9, -80.4, -2.9),
+            (-22, -80.1, 23.3), (-18.5, -45.9, 62.1), (-11.3, -39.4, 94.3), (6.4, -46.5, 162.4), (23.3, -65.6, 201.7),
+            (57.3, -90.3, 237.6), (109, -110.2, 254.2), (189.9, -130, 263.9)],
+            flat={2: (0.96, -0.25, -0.11), 3: (0.53, 0.24, 0.81), 4: (1, 0.07, 0.03), 5: (0.78, 0.21, 0.59),
+                  6: (0.87, -0.38, 0.3), 7: (0.61, -0.75, 0.26), 8: (-0.3, -0.86, -0.42)},
+            level=[[0, 1, 0], [0, -1, 0]])),
+        (90, dict(ends="device brick", points=[(0, -34, -70), (98.2, -58.6, -48.4), (0.2, -83.2, 4.6),
+            (-0.8, -65.7, 41.4), (5, -56.9, 45.9), (8.3, -40.5, 111.4), (14.5, -66.6, 172.9), (60.9, -79.7, 166.8),
+            (187.3, -92.1, 144.1), (175.6, -121.7, 98.4), (115, -108.6, 94.2), (130, -123, 92)],
+            flat={2: (0.94, -0.01, 0.35), 3: (0.64, -0.7, 0.32), 4: (0.71, -0.7, 0.07), 5: (0.99, -0.1, 0.01),
+                  6: (-0.03, 1, -0.07), 7: (1, 0.03, -0.03), 8: (-0.38, 0.88, 0.3), 9: (-0.65, 0.14, -0.74)})),
+        (93, dict(ends="device", points=[(0, -34, -70), (4.8, -11.3, -123.6), (-14.3, -81.6, -0.8),
+            (-21.3, -80.8, 23.4), (-18.5, -45.9, 62.3), (-12.3, -39.3, 92.8), (6.5, -47.4, 156.2),
+            (25.7, -67.2, 200.3), (57.7, -89.5, 237.6), (104.5, -110, 260.3), (182, -133.3, 283.7)],
+            flat={2: (0.98, -0.12, -0.16), 3: (0.5, 0.12, 0.86), 4: (1, 0.06, 0.05), 5: (0.76, 0.2, 0.61),
+                  6: (0.82, -0.39, 0.41), 7: (0.53, -0.85, -0.04), 8: (-0.36, -0.88, -0.3)},
+            level=[[0, 1, 0], [0, -1, 0]])),
     ]),
     "B": dict(cm=25, device=72, brick=264, ways=[
         (91, dict(ends="device brick", points=[(80, -19, 100), (192.5, -33.7, 64.8), (101.3, -46.6, 44),
@@ -1312,3 +1312,4 @@ LEADS = {
 }
 for port, step, since in (("4", 99, 90), ("B", 99, 91), ("C", 99, 91), ("A", 99, 92)):  # The same way again.
     LEADS[port]["ways"].append((step, dict(LEADS[port]["ways"])[since]))
+# End of the ways.

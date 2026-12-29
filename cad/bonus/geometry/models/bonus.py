@@ -79,6 +79,14 @@ def turned(rings, sides=32):
     return lines
 
 
+def block(corners):
+    """LDraw quads of a straight block between two corners, such as a strip of paper."""
+    ends = list(zip(*corners))
+    return ["4 16 "+" ".join(f"{v:g}" for a,b in ((0,0),(1,0),(1,1),(0,1))
+                              for v in [dict([(axis,ends[axis][side]),((axis+1)%3,ends[(axis+1)%3][a]),((axis+2)%3,ends[(axis+2)%3][b])])[i] for i in range(3)])
+            for axis in range(3) for side in (0,1)]
+
+
 def generate(robot, tmp, library, check, draft=None, only=()):
     folder = HERE / robot
     catalogue = json.loads((HERE.parents[3] / "studio/guides/catalogue.json").read_text(encoding="utf8"))
@@ -98,6 +106,7 @@ def generate(robot, tmp, library, check, draft=None, only=()):
     # swings down. move(position, matrix) returns both. PULL starts from there.
     poses = source.get("POSE", {})
     # PROPS = {"pen": (step, colour, (x, y, z), rings)} draws a thing that is no LEGO part from that step on,
+    # a round one from its rings or a straight one, such as a strip of paper, from two corners,
     # wherever the part before that step shows. It is in no count and not in model.ldr. PULL can name it.
     props = source.get("PROPS", {})
     # GONE = [(112, 116, ids)] leaves parts out of the pictures of these steps. OFF = {110} turns the arrows of PULL
@@ -362,7 +371,7 @@ def generate(robot, tmp, library, check, draft=None, only=()):
         prepare.geometry({r[0] for r in parts} | ({"933c01"} if leads else set()),prefix=robot+"-")
         mesh = tmp / (robot+"-cad.json")
         if props or leads:
-            shapes = {f"{prop}.dat": turned(rings) for prop,(*_,rings) in props.items()}
+            shapes = {f"{prop}.dat": block(rings) if isinstance(rings[0], tuple) and len(rings) == 2 else turned(rings) for prop,(*_,rings) in props.items()}
             shapes |= leads.shapes if leads else {}
             mesh.write_text(json.dumps(json.loads(mesh.read_text(encoding="utf8"))|shapes),encoding="utf8")
         data = dict(mesh=str(mesh),dest=str(tmp),author=author,url=url,jobs=jobs,

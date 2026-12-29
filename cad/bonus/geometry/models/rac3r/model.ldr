@@ -94,7 +94,7 @@
 1 4 -40 -40 -90 0 1 0 0 0 1 1 0 0 32034.dat
 1 4 -40 30 -90 1 0 0 0 0 -1 0 1 0 59443.dat
 0 STEP
-0 // 18 | PDF 8-8 | One end of the grey double pin points to the front, the other to the rear. Push the red bush up until it touches the pin. Both blue pins go in with the axle end first.
+0 // 18 | PDF 8-8 | One end of the grey double pin points to the front, the other to the rear. Push it up to the black fork, then the red bush up to the pin. Both blue pins go in with the axle end first.
 1 1 -40 50 -90 0 1 0 -1 0 0 0 0 1 43093.dat
 1 1 -40 -70 -90 0 1 0 1 0 0 0 0 -1 43093.dat
 1 0 -40 -40 -100 0 1 0 0 0 1 1 0 0 2780.dat
@@ -295,7 +295,7 @@
 1 14 52.990381 -100 -97.5 -0.5 0 0.866025 0 1 0 -0.866025 0 -0.5 32123b.dat
 1 14 27.009619 -100 -97.5 -0.5 0 -0.866025 0 1 0 0.866025 0 -0.5 32123b.dat
 0 STEP
-0 // 60 | PDF 22-22 | Build the cab on the table. Push the axles down through the end holes of the 9L beam until the stops touch it.
+0 // 60 | PDF 22-22 | Build the cab on the table. Push the axles down through the end holes of the 9L beam until the stops touch it. Push a yellow half bush up each axle to the beam.
 1 0 0 -143.541097 -72.06881 0 0 1 -0.406737 0.913545 0 -0.913545 -0.406737 0 40490.dat
 1 72 -80 -116.134733 -84.270909 0 1 0 -0.913545 0 0.406737 0.406737 0 0.913545 87083.dat
 1 14 -80 -129.837915 -78.16986 1 0 0 0 0.406737 -0.913545 0 0.913545 0.406737 32123b.dat
@@ -458,7 +458,7 @@
 1 0 -101 -160 -130 0 1 0 -0.6 0 -0.8 -0.8 0 0.6 32005.dat
 1 0 101 -160 -130 0 1 0 -0.6 0 -0.8 -0.8 0 0.6 32005.dat
 0 STEP
-0 // 90 | PDF 30-30 | Turn the rear towards you. Plug the sensor cable into port 4. It is the lowest port on the left.
+0 // 90 | PDF 30-30 | Turn the rear towards you. Lead the sensor cable from between the motors over the left motor to port 4. It is the lowest port on the left.
 0 STEP
 0 // 91 | PDF 31-31 | Look at the truck from behind. Plug a 25 cm cable into each large motor from the front (small picture from below). Lead the cable of the left motor under the EV3 to port B on the right. Lead the cable of the right motor up beside it to port C.
 0 STEP
@@ -474,6 +474,6 @@
 0 STEP
 0 // 97 | PDF 32-32 | Now the battery lid is free. Open it and put in six new AA batteries, or the rechargeable battery. Close it.
 0 STEP
-0 // 98 | PDF 32-32 | Press the roof onto the EV3 as in step 85. Lead the sensor cable to the left and the three motor cables to the right. Press the EV3 into the grey frame, no cable may be pinched.
+0 // 98 | PDF 32-32 | Press the roof onto the EV3 as in step 85. Lay the sensor cable out to the back between the motors and the three motor cables to the right. Press the EV3 into the grey frame, no cable may be pinched.
 0 STEP
 0 // 99 | PDF 32-32 | Snap each link onto its grey ball again. Plug in the cables as in steps 90 to 92, cable 4 on the left and cables A, B and C on the right.

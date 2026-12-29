@@ -174,10 +174,10 @@
   },
   {
    "text": [
-    "One end of the grey double pin points to the front, the other to the rear.\nPush the red bush up until it touches the pin.\nBoth blue pins go in with the axle end first.",
-    "Den ene enden av den grå dobbeltpinnen peker fremover, den andre bakover.\nSkyv den røde bøssingen opp til den når pinnen.\nBegge de blå pinnene settes inn med akselenden først.",
-    "Один конец серого двойного штифта смотрит вперёд, другой назад.\nСдвиньте красную втулку вверх вплотную к нему.\nОба синих штифта вставьте осевым концом.",
-    "Ein Ende des grauen Doppelstifts zeigt nach vorn, das andere nach hinten.\nSchiebe die rote Buchse hoch, bis sie den Stift berührt.\nBeide blauen Stifte kommen mit dem Achsende zuerst hinein."
+    "One end of the grey double pin points to the front, the other to the rear.\nPush it up to the black fork, then the red bush up to the pin.\nBoth blue pins go in with the axle end first.",
+    "Den ene enden av den grå dobbeltpinnen peker fremover, den andre bakover.\nSkyv den opp til den svarte gaffelen, og så den røde bøssingen opp til pinnen.\nBegge de blå pinnene settes inn med akselenden først.",
+    "Один конец серого двойного штифта смотрит вперёд, другой назад.\nСдвиньте его вверх вплотную к чёрной вилке, затем красную втулку вплотную к штифту.\nОба синих штифта вставьте осевым концом.",
+    "Ein Ende des grauen Doppelstifts zeigt nach vorn, das andere nach hinten.\nSchiebe ihn hoch bis an die schwarze Gabel, dann die rote Buchse bis an den Stift.\nBeide blauen Stifte kommen mit dem Achsende zuerst hinein."
    ],
    "parts": "2780-0:1 3713-4:1 43093-1:2 87082-71:1",
    "detail": 2
@@ -573,10 +573,10 @@
   },
   {
    "text": [
-    "Build the cab on the table.\nPush the axles down through the end holes of the 9L beam until the stops touch it.",
-    "Bygg førerhuset på bordet.\nSkyv akslene ned gjennom endehullene på 9L-bjelken til stoppen ligger inntil den.",
-    "Соберите кабину на столе.\nВставьте оси сверху в крайние отверстия балки 9L до упора.",
-    "Baue das Fahrerhaus auf dem Tisch.\nSchiebe die Achsen von oben durch die Endlöcher des 9L-Trägers, bis die Anschläge aufliegen."
+    "Build the cab on the table.\nPush the axles down through the end holes of the 9L beam until the stops touch it.\nPush a yellow half bush up each axle to the beam.",
+    "Bygg førerhuset på bordet.\nSkyv akslene ned gjennom endehullene på 9L-bjelken til stoppen ligger inntil den.\nSkyv en gul halvbøssing opp på hver aksel til bjelken.",
+    "Соберите кабину на столе.\nВставьте оси сверху в крайние отверстия балки 9L до упора.\nСнизу наденьте на каждую ось жёлтую полувтулку вплотную к балке.",
+    "Baue das Fahrerhaus auf dem Tisch.\nSchiebe die Achsen von oben durch die Endlöcher des 9L-Trägers, bis die Anschläge aufliegen.\nSchiebe auf jede Achse von unten eine gelbe Halbbuchse bis an den Träger."
    ],
    "parts": "32123b-14:2 40490-0:1 87083-72:2",
    "detail": 1
@@ -856,10 +856,10 @@
   },
   {
    "text": [
-    "Turn the rear towards you.\nPlug the sensor cable into port 4.\nIt is the lowest port on the left.",
-    "Snu baksiden mot deg.\nKoble sensorkabelen til port 4.\nDet er den nederste porten til venstre.",
-    "Разверните машину задней частью к себе.\nПодключите кабель датчика к порту 4.\nЭто самый нижний порт слева.",
-    "Drehe das Heck zu dir.\nStecke das Sensorkabel in Anschluss 4.\nDas ist der unterste Anschluss links."
+    "Turn the rear towards you.\nLead the sensor cable from between the motors over the left motor to port 4.\nIt is the lowest port on the left.",
+    "Snu baksiden mot deg.\nFør sensorkabelen fra mellomrommet mellom motorene over venstre motor til port 4.\nDet er den nederste porten til venstre.",
+    "Разверните машину задней частью к себе.\nПроведите кабель датчика из промежутка между моторами над левым мотором к порту 4.\nЭто самый нижний порт слева.",
+    "Drehe das Heck zu dir.\nFühre das Sensorkabel zwischen den Motoren heraus und über den linken Motor zu Anschluss 4.\nDas ist der unterste Anschluss links."
    ],
    "parts": ""
   },
@@ -936,10 +936,10 @@
   },
   {
    "text": [
-    "Press the roof onto the EV3 as in step 85.\nLead the sensor cable to the left and the three motor cables to the right.\nPress the EV3 into the grey frame, no cable may be pinched.",
-    "Trykk taket på EV3 som i trinn 85.\nLegg sensorkabelen til venstre og de tre motorkablene til høyre.\nTrykk EV3 inn i den grå rammen, ingen kabel må komme i klem.",
-    "Прижмите крышу к EV3, как в шаге 85.\nОтведите кабель датчика влево, а три кабеля моторов вправо.\nВдавите EV3 в серую раму, не защемите кабели.",
-    "Drücke das Dach auf den EV3 wie in Schritt 85.\nLege das Sensorkabel nach links und die drei Motorkabel nach rechts.\nDrücke den EV3 in den grauen Rahmen und klemme kein Kabel ein."
+    "Press the roof onto the EV3 as in step 85.\nLay the sensor cable out to the back between the motors and the three motor cables to the right.\nPress the EV3 into the grey frame, no cable may be pinched.",
+    "Trykk taket på EV3 som i trinn 85.\nLegg sensorkabelen ut bakover mellom motorene og de tre motorkablene til høyre.\nTrykk EV3 inn i den grå rammen, ingen kabel må komme i klem.",
+    "Прижмите крышу к EV3, как в шаге 85.\nВыведите кабель датчика назад между моторами, а три кабеля моторов вправо.\nВдавите EV3 в серую раму, не защемите кабели.",
+    "Drücke das Dach auf den EV3 wie in Schritt 85.\nLege das Sensorkabel zwischen den Motoren nach hinten heraus und die drei Motorkabel nach rechts.\nDrücke den EV3 in den grauen Rahmen und klemme kein Kabel ein."
    ],
    "parts": "",
    "detail": 1,

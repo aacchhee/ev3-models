@@ -238,7 +238,10 @@ def annotate(file, tags):
     image = image.convert("RGB")
     draw, size = ImageDraw.Draw(image), max(image.size)//55
     font = ImageFont.truetype("DejaVuSans-Bold.ttf", round(size*1.3))
+    inside = {letter for letter, at in tags if all(0 <= v <= side for v, side in zip(at, image.size))}
     for letter, (x, y) in tags:
+        if letter in inside and not all(0 <= v <= side for v, side in zip((x, y), image.size)):
+            continue  # The other end of this cable is beside a close-up, a letter without its plug would mislead.
         x, y = (min(max(v, size+2), side-size-2) for v, side in zip((x, y), image.size))
         draw.rounded_rectangle([x-size, y-size, x+size, y+size], radius=size//4, fill="white", outline="#253541", width=2)
         draw.text((x, y), letter, font=font, anchor="mm", fill="#253541")
