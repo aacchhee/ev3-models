@@ -107,6 +107,8 @@ DEMOS = {
     "sambot": Demo(el.sambot, EV3L, "Face the nearer reading", {2: (30, (350,)), 4: (30, (600,))}),
     "four-wheel-sumo": Demo(el.four_wheel_sumo, EV3L, "Edge before range",
                              {3: (29, (65,)), 4: (30, (400,))}),
+    "flipper-sumo-core": Demo(el.flipper_sumo_core, EV3L, "Find an opponent and guard the bright edge",
+                              {3: (29, (20, 20, 20)), 4: (30, (2550, 70, 50))}, buttons=(2,)),
     "flipper-sumo": Demo(el.flipper_sumo, EV3L, "Guard the flipper with a floor reading",
                          {3: (29, (30,)), **ir((9,))}),
     "quadcopter": Demo(el.quadcopter, EV3L, "Mix pitch and roll on screen only",

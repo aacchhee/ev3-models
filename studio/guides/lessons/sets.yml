@@ -55,3 +55,4 @@ passive-scoop: core
 egg-decorator-core: core
 ev3ram-candy-machine: home
 ev3ram-clock-2: home-plus
+flipper-sumo-core: core

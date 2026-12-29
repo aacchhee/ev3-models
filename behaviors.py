@@ -544,7 +544,7 @@ _GROUPS = {
     Bumper: "cyberbot domabot", Escape: "nxt-rov3r nxtbot",
     Route: "nxt-driving-base nxt-camp-bot fll-drive fll-tracks fll-reverse",
     Aim: "sambot",
-    Edge: "four-wheel-sumo flipper-sumo fll-ring", Mixer: "quadcopter", Spin: "wytch3",
+    Edge: "four-wheel-sumo flipper-sumo flipper-sumo-core fll-ring", Mixer: "quadcopter", Spin: "wytch3",
     BalanceBeam: "seesaw", Barrow: "porter", Crank: "im-possible-too roost3r", Rabbit: "east3r-bunny",
     Racer: "rac3r", Dozer: "robodoz3r", Loader: "bobb3e", Dino: "dinosaur", Droid: "droid",
     Light: "ev3meg fll-line fll-dual fll-light", Dog: "kraz3", Feeder: "mr-b3am",

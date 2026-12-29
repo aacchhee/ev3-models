@@ -29,6 +29,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [EV3RSTORM](robots/ev3rstorm) | Original guide only | — |
 | [EXPLOR3R](robots/explor3r) | Original guide only | — |
 | [Flipper Sumo](robots/flipper-sumo) | Illustrated | [LDraw](cad/lessons/geometry/models/flipper-sumo/model.ldr) |
+| [Flipper Sumo Core](robots/flipper-sumo-core) | Illustrated | [LDraw](cad/lessons/geometry/models/flipper-sumo-core/model.ldr) |
 | [Four-wheel Sumo](robots/four-wheel-sumo) | Illustrated | [LDraw](cad/lessons/geometry/models/four-wheel-sumo/model.ldr) |
 | [GRIPP3R](robots/gripp3r) | Original guide only | — |
 | [Gyro Boy](robots/gyro-boy) | Illustrated | [LDraw](cad/rovers/geometry/models/gyro-boy/model.ldr) |
