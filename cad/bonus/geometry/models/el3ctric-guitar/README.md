@@ -22,8 +22,8 @@ in the same place. Leave the charging socket on the opposite edge clear.
 ## Editing and drawing
 
 Edit [model.ldr](model.ldr) and [plan.json](plan.json) together using the
-[step plan conventions](../../../../../STEP-PLANS.md). The model preserves the
-piece numbers of the [mechanism](../../../../mechanisms/geometry/models/el3ctric-guitar).
+[step plan conventions](../../../../../STEP-PLANS.md). Keep the piece
+numbers in both files the same.
 The slider sits four holes closer to the tip while the neck is assembled.
 The stand is independent. Its placement under the guitar is a view in
 step 180. The rubber band is relaxed in the parts list and LDraw model.
