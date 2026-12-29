@@ -16,7 +16,7 @@
 1 0 120 -80 160 0 1 0 0 0 1 1 0 0 32526.dat
 1 0 110 -80 160 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // 3 | PDF 4-4 | Press the long arm of a bent beam onto the blue and the black pin, holes 2 and 6 from below. The bend leans towards hole 1 of the rail. From the other side, push a red pin with stop through the short arm, one hole before its end.
+0 // 3 | PDF 4-4 | Fit the bent beam on both pins at holes 2 and 6 from below. Bend it towards the front wheel. Insert the red pin from the other side, one hole from the tip.
 1 0 100 20 160 0 -1 0 0 0 -1 1 0 0 32271.dat
 1 4 100 -112 176 -1 0 0 0 -1 0 0 0 1 32054.dat
 0 STEP
@@ -119,7 +119,7 @@
 1 0 40 0 170 0 1 0 0 0 1 1 0 0 2780.dat
 1 71 0 0 220 0 0 1 0 1 0 -1 0 0 64179.dat
 0 STEP
-0 // 27 | PDF 24-24 | Press the short sides of both frames onto the three free pins at the rail: two on the grey block and the black one in the tube.
+0 // 27 | PDF 24-24 | Press both short frame sides onto the rail. Use both pins on the grey block and the black pin in the tube.
 0 STEP
 0 // 28 | PDF 25-25 | Push four black pins into a 7L beam: two down into holes 2 and 4, two up into holes 5 and 6. Press the white panel onto the upper pins.
 1 0 80 -20 100 1 0 0 0 1 0 0 0 1 32524.dat
@@ -204,7 +204,7 @@
 1 0 20 -140 0 0 0 1 0.707107 -0.707107 0 0.707107 0.707107 0 32072.dat
 1 4 -10 -140 0 0 0 1 0.707107 -0.707107 0 0.707107 0.707107 0 59443.dat
 0 STEP
-0 // 47 | PDF 38-38 | The second motor is a mirror image of the first. Lay a large motor on the table as shown. Lay a 7L beam between its lugs. Push a long blue pin through the front lug into hole 4 of the beam, long end first.
+0 // 47 | PDF 38-38 | Mirror the first motor. Lay a 7L beam between the lugs. Push a long blue pin through the front lug into hole 4, long end first.
 1 15 -80 0 0 -1 0 0 0 0 1 0 1 0 95658.dat
 1 0 -80 -180 0 0 1 0 0 0 1 1 0 0 32524.dat
 1 1 -100 -180 0 1 0 0 0 1 0 0 0 1 6558.dat
@@ -240,7 +240,7 @@
 0 STEP
 0 // 56 | PDF 45-45 | Push the axle from outside through the 9L beam, the motor and the red block into the free half of the red joiner. The small gear meshes with the big one above it. Turn one big gear by hand, the other must follow.
 0 STEP
-0 // 57 | PDF 46-46 | The second rear post is a mirror image of the first. Start the rear post on the table. Push a grey 4L axle with stop through hole 3 of a double-bent beam, counted from below. From the other side, push a long blue pin into hole 2, short end first.
+0 // 57 | PDF 46-46 | Mirror the first rear post. Push the 4L stop axle through hole 3 from below. From the other side, fit a long blue pin in hole 2, short end first.
 1 0 -160 -200 -60 0 -1 0 0 0 -1 1 0 0 32009.dat
 1 72 -130 -80 -60 -1 0 0 0 -1 0 0 0 1 87083.dat
 1 1 -140 -60 -60 1 0 0 0 1 0 0 0 1 6558.dat
@@ -277,7 +277,7 @@
 0 STEP
 0 // 64 | PDF 52-52 | Press the post onto the second motor from outside. The two red pins go through the motor into the grey frame, the two black pins into the 9L beam. The gear axle goes into the second hole from the upper end.
 0 STEP
-0 // 65 | PDF 53-53 | Turn the back of the robot to you. Push a black pin into hole 3 and a blue axle pin, cross end first, into the end hole of two double-bent beams. Press them onto the grey frame from behind, one to each side, the bends around the red blocks.
+0 // 65 | PDF 53-53 | Face the rear. On both bent beams, put a black pin in hole 3 and a blue axle pin in the end hole, cross end first. Press them onto the frame around the red blocks.
 1 0 180 -20 -80 0 0 1 -1 0 0 0 -1 0 32009.dat
 1 0 60 -20 -70 0 1 0 0 0 1 1 0 0 2780.dat
 1 1 20 -20 -70 0 -1 0 0 0 1 -1 0 0 43093.dat
@@ -285,7 +285,7 @@
 1 0 -60 -20 -70 0 1 0 0 0 1 1 0 0 2780.dat
 1 1 -20 -20 -70 0 -1 0 0 0 1 -1 0 0 43093.dat
 0 STEP
-0 // 66 | PDF 54-54 | The second rail is a mirror image of the first. Push pins into a 15L beam, all from the same side. Black pins go into holes 4 and 15. Long blue pins go into holes 6, 10 and 11, short end first.
+0 // 66 | PDF 54-54 | Mirror the first rail. Put black pins in holes 4 and 15 of a 15L beam. On the same side, insert long blue pins in holes 6, 10 and 11, short end first.
 1 0 -140 0 120 0 1 0 -1 0 0 0 0 1 32278.dat
 1 0 -130 0 200 -1 0 0 0 -1 0 0 0 1 2780.dat
 1 0 -130 0 -20 -1 0 0 0 -1 0 0 0 1 2780.dat
@@ -297,7 +297,7 @@
 1 0 -120 -80 160 0 1 0 0 0 1 1 0 0 32526.dat
 1 0 -110 -80 160 -1 0 0 0 -1 0 0 0 1 2780.dat
 0 STEP
-0 // 68 | PDF 56-56 | Press the long arm of a bent beam onto the blue and the black pin, holes 2 and 6 from below. The bend leans towards hole 1 of the rail. From the other side, push a red pin with stop through the short arm, one hole before its end.
+0 // 68 | PDF 56-56 | Fit the bent beam on both pins at holes 2 and 6 from below. Bend it towards the front wheel. Insert the red pin from the other side, one hole from the tip.
 1 0 -100 20 160 0 -1 0 0 0 -1 1 0 0 32271.dat
 1 4 -100 -112 176 1 0 0 0 1 0 0 0 1 32054.dat
 0 STEP
@@ -393,7 +393,7 @@
 0 STEP
 0 // 88 | PDF 70-70 | Turn the back of the robot to you. Lower the motor between the two large motors, red hub down. The hub goes onto the 7L axle, the two long blue pins of the gearbox into the round holes beside it.
 0 STEP
-0 // 89 | PDF 71-71 | Build the rear cover on the table. Push four black pins into a long white panel without a sticker, two at the wide end and two in holes 1 and 3 of its side.
+0 // 89 | PDF 71-71 | Start the rear cover with a long white panel without a sticker. Put two black pins in the wide end and two in side holes 1 and 3.
 1 15 40 -40 -120 0 -1 0 0 0 -1 1 0 0 64393.dat
 1 0 30 -80 -120 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 30 -120 -120 1 0 0 0 1 0 0 0 1 2780.dat
@@ -405,7 +405,7 @@
 1 71 0 -120 -120 0 0 1 0 1 0 -1 0 0 48989.dat
 1 71 0 -200 -120 0 0 1 0 1 0 -1 0 0 48989.dat
 0 STEP
-0 // 91 | PDF 71-71 | Push three black pins from above into the grey blocks: two into the block at the wide end, one into the nearer hole of the other. Press a second 9L beam onto the free pins, level with the first.
+0 // 91 | PDF 71-71 | Insert two black pins from above at the wide end. Put a third in the nearer hole of the other block. Press on a second 9L beam beside the first.
 1 0 0 -100 -110 0 1 0 0 0 1 1 0 0 2780.dat
 1 0 0 -140 -110 0 1 0 0 0 1 1 0 0 2780.dat
 1 0 0 -180 -110 0 1 0 0 0 1 1 0 0 2780.dat
@@ -425,7 +425,7 @@
 0 STEP
 0 // 95 | PDF 72-72 | Plug a 25 cm cable into the medium motor from above. Let it hang forward over the gearbox and leave the other end free for now.
 0 STEP
-0 // 96 | PDF 73-73 | Build the neck on the table. Push two long blue pins into a bent beam: one into hole 4 of its long arm, one into the round hole of its short arm. They stick out equally on both sides.
+0 // 96 | PDF 73-73 | Start the neck with a bent beam. Centre a long blue pin in hole 4 of the long arm. Centre another in the round hole of the short arm.
 1 0 0 -372 -4 0 1 0 0.8 0 0.6 0.6 0 -0.8 32271.dat
 1 1 0 -336 -52 1 0 0 0 0.8 -0.6 0 0.6 0.8 6558.dat
 1 1 0 -280 -100 1 0 0 0 1 0 0 0 1 6558.dat
@@ -439,7 +439,7 @@
 0 // 98 | PDF 75-75 | Press a second bent beam onto the far end of the upper blue pin, with hole 2 counted from the end of its long arm. Its short arm hangs down at the front.
 1 0 20 -324 -68 0 -1 0 0.8 0 -0.6 0.6 0 0.8 32271.dat
 0 STEP
-0 // 99 | PDF 76-76 | Push a blue axle pin, cross end first, into the end hole of the short arm of a bent beam. Push a black pin into the hole next to it. From the other side, push a 3L axle into the end hole of the long arm. Add a short red joiner and a long blue pin from below, short end first.
+0 // 99 | PDF 76-76 | Fit a blue axle pin in the short arm’s end, cross end first, and a black pin beside it. From the other side, fit a 3L axle in the long arm’s end. Add the red joiner and insert the blue pin from below, short end first.
 1 0 40 -240 -20 0 -1 0 0 0 -1 1 0 0 32271.dat
 1 0 30 -372 -4 1 0 0 0 0.8 -0.6 0 0.6 0.8 2780.dat
 1 1 30 -384 12 1 0 0 0 0.8 -0.6 0 0.6 0.8 43093.dat
@@ -498,14 +498,14 @@
 1 0 -180 -263.746042 89.552682 0 1 0 0.732424 0 0.680849 0.680849 0 -0.732424 2780.dat
 1 15 -100 -271.070283 82.744195 0 0 -1 -0.680849 0.732424 0 0.732424 0.680849 0 64683.dat
 0 STEP
-0 // 112 | PDF 83-83 | Close the battery lid of the EV3. Press one shoulder onto each side at the end with ports A to D. The two pins go into the upper row of holes next to the screen.
+0 // 112 | PDF 83-83 | Fit the rechargeable pack or six AA cells. Press both shoulders on by ports A to D. Use the row next to the screen.
 1 15 0 -197.827875 150.829066 -1 0 0 0 0.680849 -0.732424 0 -0.732424 -0.680849 95646.dat
 0 STEP
-0 // 113 | PDF 84-84 | Hold the EV3 in front of the robot, ports 1 to 4 down. Plug the cable of the colour sensor into port 3 and the cable of the infrared sensor into port 4.
+0 // 113 | PDF 84-84 | Slide the EV3 in between the uprights, screen forward. Keep the sensor leads clear. Its side holes stand behind the four red pins.
 0 STEP
-0 // 114 | PDF 84-84 | Slide the EV3 in between the uprights, screen forward. Lay both cables under it. Its side holes stand behind the four red pins.
+0 // 114 | PDF 84-84 | Push the four red pins home. The two lower ones go into the EV3, the two upper ones into the shoulders.
 0 STEP
-0 // 115 | PDF 84-84 | Push the four red pins home. The two lower ones go into the EV3, the two upper ones into the shoulders.
+0 // 115 | PDF 84-84 | Lift the front to reach the lower sockets. Connect the colour sensor to port 3 and the infrared sensor to port 4.
 0 STEP
 0 // 116 | PDF 84-84 | Plug the cable of the medium motor into port A at the top end of the EV3.
 0 STEP
@@ -539,7 +539,7 @@
 0 // 124 | PDF 92-92 | Press a split grey block from above onto the black pin. Its two legs reach down on both sides of the beam.
 1 71 288 -200 64 -0.8 -0.6 0 0 0 -1 0.6 -0.8 0 92907.dat
 0 STEP
-0 // 125 | PDF 93-93 | Push a grey ball into one end of each of two long red blocks. Hold one block on top of the split block with its ball down, the other under the beam with its ball up. Push a grey 3L axle down through all of them.
+0 // 125 | PDF 93-93 | Fit a grey ball in each long red block. Hold one above the split block and one under the beam, balls facing each other. Push a 3L axle down through all layers.
 1 4 275.315215 -200 93.219116 0 0.954239 0.299044 1 0 0 0 0.299044 -0.954239 32184.dat
 1 71 256.23043 -190 87.238232 0 0.299044 0.954239 -1 0 0 0 -0.954239 0.299044 2736.dat
 1 4 313.484785 -160 105.180884 0 0.954239 0.299044 1 0 0 0 0.299044 -0.954239 32184.dat
@@ -550,7 +550,7 @@
 1 0 332.56957 -182 111.161768 -0.997146 -0.00151 -0.075487 0 -0.9998 0.019999 -0.075502 0.019942 0.996946 32005.dat
 1 0 325.020597 -170 210.860336 0 0.383809 0.923413 1 0 0 0 0.923413 -0.383809 6628.dat
 0 STEP
-0 // 127 | PDF 95-95 | Push a long blue pin from above into the corner hole of a small 2x4 L beam, short end first. Hold the L beam from below against the end of the bent beam, its short arm towards the black link. Push two grey 3L axles down through the last two holes of both.
+0 // 127 | PDF 95-95 | Insert the long blue pin from above into the 2×4 corner, short end first. Hold it below the bent beam, short arm towards the black link. Push two 3L axles down through the last two holes.
 1 0 288.8 -160 118.4 0.96 0 -0.28 0 1 0 0.28 0 0.96 32140.dat
 1 71 288.8 -180 118.4 0 -0.28 0.96 1 0 0 0 0.96 0.28 4519.dat
 1 71 283.2 -180 137.6 0 -0.28 0.96 1 0 0 0 0.96 0.28 4519.dat
@@ -580,9 +580,9 @@
 0 // 133 | PDF 100-100 | Press one end of a long black link from below onto the grey ball that points down. Its other end stays free and points back towards the shoulder.
 1 0 180 -118 -40 -0.857827 -0.192724 0.476434 0 -0.927027 -0.374995 0.513938 -0.321681 0.795229 32293.dat
 0 STEP
-0 // 134 | PDF 101-101 | Hold the arm at the side with port A, hand to the front. Press its two blue pins into the big gear, above and below the gear's axle. Press the free end of the long link from below onto the grey ball of the rear post.
+0 // 134 | PDF 101-101 | Hold the arm by port A, hand forwards. Press the blue pins into the big gear above and below its axle. Clip the long link onto the rear ball from below.
 0 STEP
-0 // 135 | PDF 102-102 | The second arm is a mirror image of the first, but the order is a little different. Build the first arm on the table. Push a red 2L axle halfway into one end of a long red joiner. Push a blue axle pin into the other end, cross end first.
+0 // 135 | PDF 102-102 | Build the opposite arm. Fit a red 2L axle halfway into one end of a long red joiner. Push a blue axle pin into the other end, cross end first.
 1 4 -180 -180 0 0 0 -1 1 0 0 0 -1 0 32034.dat
 1 1 -150 -180 0 -1 0 0 0 -1 0 0 0 1 43093.dat
 1 4 -210 -180 0 -1 0 0 0 -1 0 0 0 1 32062.dat
@@ -605,7 +605,7 @@
 1 1 -264 -190 32 0 0.6 -0.8 1 0 0 0 -0.8 -0.6 43093.dat
 1 0 -288 -190 64 0 0.6 -0.8 1 0 0 0 -0.8 -0.6 2780.dat
 0 STEP
-0 // 140 | PDF 107-107 | Press a split grey block from above onto the black pin. Push a grey ball into one end of a long red block and hold the block under the beam, ball up. Push a grey 3L axle down through the beam into the red block.
+0 // 140 | PDF 107-107 | Press the split grey block onto the pin from above. Hold the long red block under the beam with a grey ball facing up. Push a 3L axle down through both.
 1 71 -288 -200 64 -0.8 0.6 0 0 0 -1 -0.6 -0.8 0 92907.dat
 1 4 -313.484785 -160 105.180884 0 0.954239 -0.299044 1 0 0 0 -0.299044 -0.954239 32184.dat
 1 71 -332.56957 -170 111.161768 0 -0.299044 -0.954239 1 0 0 0 -0.954239 0.299044 2736.dat
@@ -632,7 +632,7 @@
 1 71 -288.8 -180 118.4 0 -0.28 -0.96 1 0 0 0 -0.96 0.28 4519.dat
 1 71 -283.2 -180 137.6 0 -0.28 -0.96 1 0 0 0 -0.96 0.28 4519.dat
 0 STEP
-0 // 146 | PDF 113-113 | Push a long blue pin from above into the corner hole of the L beam, short end first. Press a second bent beam onto it with hole 2 of its long arm, the bend towards the first jaw. Push a grey 3L axle down through its end hole into the L beam.
+0 // 146 | PDF 113-113 | Push a long blue pin down into the corner, short end first. Fit the long arm on it at hole 2, bend towards the first jaw. Push a 3L axle down through the end hole into the L beam.
 1 1 -272 -180 176 0 0.28 -0.96 -1 0 0 0 0.96 0.28 6558.dat
 1 0 -277.6 -180 156.8 -0.96 0 0.28 0 -1 0 0.28 0 0.96 32271.dat
 1 71 -277.6 -180 156.8 0 -0.28 -0.96 1 0 0 0 -0.96 0.28 4519.dat
@@ -649,6 +649,16 @@
 0 // 149 | PDF 116-116 | Press one end of a long black link from below onto the grey ball that points down. Its other end stays free and points back towards the shoulder.
 1 0 -180 -118 -40 0.857827 -0.192724 -0.476434 0 0.927027 -0.374995 0.513938 0.321681 0.795229 32293.dat
 0 STEP
-0 // 150 | PDF 117-117 | Hold the second arm at the side with port D, hand to the front. Press its two blue pins into the big gear, above and below the gear's axle. Press the free end of the long link from below onto the grey ball of the rear post.
+0 // 150 | PDF 117-117 | Hold the arm by port D, hand forwards. Press the blue pins into the big gear above and below its axle. Clip the long link onto the rear ball from below.
 0 STEP
-0 // 151 | PDF 118-118 | Your EV3MEG is ready. Turn one big gear slowly by hand: both arms must move and both hands must open and close without jamming. No cable may touch a gear or a wheel. Design and original building instructions by Martyn Boogaarts.
+0 // 151 | PDF 118-118 | Turn one big gear slowly. Both arms should move and both hands should open and close. Keep cables clear of gears and wheels.
+0 STEP
+0 // 152 | PDF 118-118 | Switch off the EV3. Press the latches and unplug A, B and C at the top.
+0 STEP
+0 // 153 | PDF 118-118 | Lift the front. Unplug 3 and 4 at the EV3.
+0 STEP
+0 // 154 | PDF 118-118 | Hold the EV3. Pull both red pins on each side out by one hole.
+0 STEP
+0 // 155 | PDF 118-118 | Lift the EV3 forwards with both shoulders attached. Leave the arms in place.
+0 STEP
+0 // 156 | PDF 118-118 | Open the lid and replace all six AA cells. Close the lid. Put everything back in reverse order.

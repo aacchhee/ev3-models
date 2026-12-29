@@ -81,10 +81,10 @@
   },
   {
    "text": [
-    "Press the long arm of a bent beam onto the blue and the black pin, holes 2 and 6 from below. The bend leans towards hole 1 of the rail. From the other side, push a red pin with stop through the short arm, one hole before its end.",
-    "Trykk den lange armen på en bøyd bjelke på den blå og den svarte pinnen, hull 2 og 6 nedenfra. Bøyen heller mot hull 1 i skinnen. Skyv en rød pinne med stopp fra den andre siden gjennom den korte armen, ett hull før enden.",
-    "Наденьте длинное плечо изогнутой балки на синий и чёрный штифты, отверстия 2 и 6 снизу. Изгиб наклонён к отверстию 1 длинной балки. С другой стороны проденьте красный штифт с упором через короткое плечо, на одно отверстие раньше конца.",
-    "Drücke den langen Arm eines gebogenen Trägers auf den blauen und den schwarzen Stift, Loch 2 und 6 von unten. Der Knick neigt sich zu Loch 1 der Schiene. Stecke von der anderen Seite einen roten Stift mit Anschlag durch den kurzen Arm, ein Loch vor dem Ende."
+    "Fit the bent beam on both pins at holes 2 and 6 from below. Bend it towards the front wheel. Insert the red pin from the other side, one hole from the tip.",
+    "Sett den bøyde bjelken på pinnene i hull 2 og 6 nedenfra. Vend bøyen mot forhjulet. Sett den røde pinnen inn fra motsatt side i nest ytterste hull.",
+    "Наденьте изогнутую балку на штифты отверстиями 2 и 6 снизу. Изгиб направьте к переднему колесу. С другой стороны вставьте красный штифт в предпоследнее отверстие.",
+    "Stecke den gebogenen Träger mit Loch 2 und 6 von unten auf die Stifte. Die Biegung zeigt zum Vorderrad. Stecke den roten Stift von der Gegenseite ins vorletzte Loch."
    ],
    "pages": [
     4,
@@ -134,7 +134,8 @@
     "3706-0": 1
    },
    "pictures": [
-    "steps/ev3meg-05.png"
+    "steps/ev3meg-05.png",
+    "steps/ev3meg-05a.png"
    ]
   },
   {
@@ -154,7 +155,8 @@
     "56145-0": 1
    },
    "pictures": [
-    "steps/ev3meg-06.png"
+    "steps/ev3meg-06.png",
+    "steps/ev3meg-06a.png"
    ]
   },
   {
@@ -215,7 +217,8 @@
     "6536-4": 1
    },
    "pictures": [
-    "steps/ev3meg-09.png"
+    "steps/ev3meg-09.png",
+    "steps/ev3meg-09a.png"
    ]
   },
   {
@@ -231,7 +234,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3meg-10.png"
+    "steps/ev3meg-10.png",
+    "steps/ev3meg-10a.png"
    ]
   },
   {
@@ -250,7 +254,8 @@
     "42003-4": 2
    },
    "pictures": [
-    "steps/ev3meg-11.png"
+    "steps/ev3meg-11.png",
+    "steps/ev3meg-11a.png"
    ]
   },
   {
@@ -288,7 +293,8 @@
     "32054-4": 2
    },
    "pictures": [
-    "steps/ev3meg-13.png"
+    "steps/ev3meg-13.png",
+    "steps/ev3meg-13a.png"
    ]
   },
   {
@@ -361,7 +367,8 @@
     "32209-72": 1
    },
    "pictures": [
-    "steps/ev3meg-17.png"
+    "steps/ev3meg-17.png",
+    "steps/ev3meg-17a.png"
    ]
   },
   {
@@ -379,7 +386,8 @@
     "6536-4": 1
    },
    "pictures": [
-    "steps/ev3meg-18.png"
+    "steps/ev3meg-18.png",
+    "steps/ev3meg-18a.png"
    ]
   },
   {
@@ -435,7 +443,8 @@
     "40490-0": 1
    },
    "pictures": [
-    "steps/ev3meg-21.png"
+    "steps/ev3meg-21.png",
+    "steps/ev3meg-21a.png"
    ]
   },
   {
@@ -453,7 +462,8 @@
     "32498-0": 1
    },
    "pictures": [
-    "steps/ev3meg-22.png"
+    "steps/ev3meg-22.png",
+    "steps/ev3meg-22a.png"
    ]
   },
   {
@@ -469,7 +479,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3meg-23.png"
+    "steps/ev3meg-23.png",
+    "steps/ev3meg-23a.png"
    ]
   },
   {
@@ -490,7 +501,8 @@
     "56145-0": 1
    },
    "pictures": [
-    "steps/ev3meg-24.png"
+    "steps/ev3meg-24.png",
+    "steps/ev3meg-24a.png"
    ]
   },
   {
@@ -506,7 +518,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3meg-25.png"
+    "steps/ev3meg-25.png",
+    "steps/ev3meg-25a.png"
    ]
   },
   {
@@ -530,10 +543,10 @@
   },
   {
    "text": [
-    "Press the short sides of both frames onto the three free pins at the rail: two on the grey block and the black one in the tube.",
-    "Trykk kortsidene av begge rammene på de tre ledige pinnene ved skinnen: to på den grå blokken og den svarte i røret.",
-    "Наденьте короткие стороны обеих рам на три свободных штифта у длинной балки: два на сером блоке и чёрный в трубке.",
-    "Drücke die kurzen Seiten beider Rahmen auf die drei freien Stifte an der Schiene: zwei am grauen Block und den schwarzen im Rohr."
+    "Press both short frame sides onto the rail. Use both pins on the grey block and the black pin in the tube.",
+    "Trykk kortsidene av rammene på bjelken. Bruk begge pinnene på den grå klossen og den svarte i røret.",
+    "Прижмите короткие стороны рам к балке. Используйте два штифта серого блока и чёрный штифт в трубке.",
+    "Drücke die kurzen Rahmenseiten an den Träger. Nimm beide Stifte am grauen Block und den schwarzen im Rohr."
    ],
    "pages": [
     24,
@@ -632,7 +645,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3meg-32.png"
+    "steps/ev3meg-32.png",
+    "steps/ev3meg-32a.png"
    ]
   },
   {
@@ -669,7 +683,8 @@
     "32526-0": 1
    },
    "pictures": [
-    "steps/ev3meg-34.png"
+    "steps/ev3meg-34.png",
+    "steps/ev3meg-34a.png"
    ]
   },
   {
@@ -689,7 +704,8 @@
     "44294-71": 1
    },
    "pictures": [
-    "steps/ev3meg-35.png"
+    "steps/ev3meg-35.png",
+    "steps/ev3meg-35a.png"
    ]
   },
   {
@@ -708,7 +724,8 @@
     "3648b-72": 1
    },
    "pictures": [
-    "steps/ev3meg-36.png"
+    "steps/ev3meg-36.png",
+    "steps/ev3meg-36a.png"
    ]
   },
   {
@@ -726,7 +743,8 @@
     "32073-71": 1
    },
    "pictures": [
-    "steps/ev3meg-37.png"
+    "steps/ev3meg-37.png",
+    "steps/ev3meg-37a.png"
    ]
   },
   {
@@ -745,7 +763,8 @@
     "6558-1": 2
    },
    "pictures": [
-    "steps/ev3meg-38.png"
+    "steps/ev3meg-38.png",
+    "steps/ev3meg-38a.png"
    ]
   },
   {
@@ -763,7 +782,9 @@
     "32184-4": 5
    },
    "pictures": [
-    "steps/ev3meg-39.png"
+    "steps/ev3meg-39.png",
+    "steps/ev3meg-39a.png",
+    "steps/ev3meg-39b.png"
    ]
   },
   {
@@ -801,7 +822,8 @@
     "60484-0": 1
    },
    "pictures": [
-    "steps/ev3meg-41.png"
+    "steps/ev3meg-41.png",
+    "steps/ev3meg-41a.png"
    ]
   },
   {
@@ -819,7 +841,8 @@
     "32072-0": 1
    },
    "pictures": [
-    "steps/ev3meg-42.png"
+    "steps/ev3meg-42.png",
+    "steps/ev3meg-42a.png"
    ]
   },
   {
@@ -837,7 +860,8 @@
     "42003-4": 2
    },
    "pictures": [
-    "steps/ev3meg-43.png"
+    "steps/ev3meg-43.png",
+    "steps/ev3meg-43a.png"
    ]
   },
   {
@@ -853,7 +877,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3meg-44.png"
+    "steps/ev3meg-44.png",
+    "steps/ev3meg-44a.png"
    ]
   },
   {
@@ -872,7 +897,8 @@
     "55013-72": 1
    },
    "pictures": [
-    "steps/ev3meg-45.png"
+    "steps/ev3meg-45.png",
+    "steps/ev3meg-45a.png"
    ]
   },
   {
@@ -891,15 +917,16 @@
     "59443-4": 1
    },
    "pictures": [
-    "steps/ev3meg-46.png"
+    "steps/ev3meg-46.png",
+    "steps/ev3meg-46a.png"
    ]
   },
   {
    "text": [
-    "The second motor is a mirror image of the first. Lay a large motor on the table as shown. Lay a 7L beam between its lugs. Push a long blue pin through the front lug into hole 4 of the beam, long end first.",
-    "Den andre motoren er speilvendt av den første. Legg en stor motor på bordet som vist. Legg en 7L-bjelke mellom festeørene. Skyv en lang blå pinne gjennom det fremre øret inn i hull 4 i bjelken, den lange enden først.",
-    "Второй мотор зеркален первому. Положите большой мотор на стол, как показано. Положите между проушинами балку 7L. Проденьте длинный синий штифт длинным концом через переднюю проушину в отверстие 4 балки.",
-    "Der zweite Motor ist spiegelbildlich zum ersten. Lege einen großen Motor wie gezeigt auf den Tisch. Lege einen 7L-Träger zwischen seine Laschen. Stecke einen langen blauen Stift mit dem langen Ende zuerst durch die vordere Lasche in Loch 4 des Trägers."
+    "Mirror the first motor. Lay a 7L beam between the lugs. Push a long blue pin through the front lug into hole 4, long end first.",
+    "Speilvend den første motoren. Legg en 7L-bjelke mellom festene. Skyv en lang blå pinne gjennom det fremre festet inn i hull 4, lang ende først.",
+    "Положите второй мотор зеркально первому. Поместите балку 7L между ушками. Через переднее ушко вставьте длинный синий штифт в отверстие 4 длинным концом вперёд.",
+    "Lege den zweiten Motor spiegelbildlich hin. Lege einen 7L-Träger zwischen die Laschen. Schiebe den langen blauen Stift mit dem langen Ende zuerst durch die vordere Lasche in Loch 4."
    ],
    "pages": [
     38,
@@ -947,7 +974,8 @@
     "6536-4": 1
    },
    "pictures": [
-    "steps/ev3meg-49.png"
+    "steps/ev3meg-49.png",
+    "steps/ev3meg-49a.png"
    ]
   },
   {
@@ -1003,7 +1031,8 @@
     "40490-0": 1
    },
    "pictures": [
-    "steps/ev3meg-52.png"
+    "steps/ev3meg-52.png",
+    "steps/ev3meg-52a.png"
    ]
   },
   {
@@ -1021,7 +1050,8 @@
     "32498-0": 1
    },
    "pictures": [
-    "steps/ev3meg-53.png"
+    "steps/ev3meg-53.png",
+    "steps/ev3meg-53a.png"
    ]
   },
   {
@@ -1057,7 +1087,8 @@
     "55013-72": 1
    },
    "pictures": [
-    "steps/ev3meg-55.png"
+    "steps/ev3meg-55.png",
+    "steps/ev3meg-55a.png"
    ]
   },
   {
@@ -1078,10 +1109,10 @@
   },
   {
    "text": [
-    "The second rear post is a mirror image of the first. Start the rear post on the table. Push a grey 4L axle with stop through hole 3 of a double-bent beam, counted from below. From the other side, push a long blue pin into hole 2, short end first.",
-    "Den andre bakstolpen er speilvendt av den første. Begynn på bakstolpen på bordet. Skyv en grå 4L-aksel med stopp gjennom hull 3 i en dobbeltbøyd bjelke, talt nedenfra. Skyv en lang blå pinne inn i hull 2 fra den andre siden, den korte enden først.",
-    "Вторая задняя стойка зеркальна первой. Начните на столе заднюю стойку. Проденьте серую ось 4L с упором через отверстие 3 дважды изогнутой балки, считая снизу. С другой стороны вставьте в отверстие 2 длинный синий штифт коротким концом.",
-    "Die zweite hintere Stütze ist spiegelbildlich zur ersten. Beginne auf dem Tisch mit der hinteren Stütze. Schiebe eine graue 4L-Achse mit Anschlag durch Loch 3 eines doppelt gebogenen Trägers, von unten gezählt. Stecke von der anderen Seite einen langen blauen Stift in Loch 2, kurzes Ende zuerst."
+    "Mirror the first rear post. Push the 4L stop axle through hole 3 from below. From the other side, fit a long blue pin in hole 2, short end first.",
+    "Speilvend den første bakre stolpen. Skyv 4L-akselen med stopp gjennom hull 3 nedenfra. Sett en lang blå pinne i hull 2 fra motsatt side, kort ende først.",
+    "Соберите заднюю стойку зеркально первой. Вставьте ось 4L с упором в третье отверстие снизу. С другой стороны вставьте длинный синий штифт во второе отверстие коротким концом вперёд.",
+    "Baue die hintere Stütze spiegelbildlich. Schiebe die 4L-Achse mit Anschlag durch das dritte Loch von unten. Stecke von der Gegenseite einen langen blauen Stift mit dem kurzen Ende zuerst in Loch 2."
    ],
    "pages": [
     46,
@@ -1093,7 +1124,8 @@
     "87083-72": 1
    },
    "pictures": [
-    "steps/ev3meg-57.png"
+    "steps/ev3meg-57.png",
+    "steps/ev3meg-57a.png"
    ]
   },
   {
@@ -1134,7 +1166,8 @@
     "6536-4": 1
    },
    "pictures": [
-    "steps/ev3meg-59.png"
+    "steps/ev3meg-59.png",
+    "steps/ev3meg-59a.png"
    ]
   },
   {
@@ -1150,7 +1183,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3meg-60.png"
+    "steps/ev3meg-60.png",
+    "steps/ev3meg-60a.png"
    ]
   },
   {
@@ -1169,7 +1203,8 @@
     "42003-4": 2
    },
    "pictures": [
-    "steps/ev3meg-61.png"
+    "steps/ev3meg-61.png",
+    "steps/ev3meg-61a.png"
    ]
   },
   {
@@ -1207,7 +1242,8 @@
     "32054-4": 2
    },
    "pictures": [
-    "steps/ev3meg-63.png"
+    "steps/ev3meg-63.png",
+    "steps/ev3meg-63a.png"
    ]
   },
   {
@@ -1223,15 +1259,16 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3meg-64.png"
+    "steps/ev3meg-64.png",
+    "steps/ev3meg-64a.png"
    ]
   },
   {
    "text": [
-    "Turn the back of the robot to you. Push a black pin into hole 3 and a blue axle pin, cross end first, into the end hole of two double-bent beams. Press them onto the grey frame from behind, one to each side, the bends around the red blocks.",
-    "Snu baksiden av roboten mot deg. Skyv en svart pinne inn i hull 3 og en blå akselpinne, kryssenden først, inn i endehullet på to dobbeltbøyde bjelker. Trykk dem på den grå rammen bakfra, én til hver side, med bøyene rundt de røde klossene.",
-    "Поверните робота к себе задней стороной. В две дважды изогнутые балки вставьте по чёрному штифту в отверстие 3 и по синему осевому штифту крестовым концом в крайнее отверстие. Сзади наденьте их на серую раму, по одной в каждую сторону, изгибами вокруг красных блоков.",
-    "Drehe die Rückseite des Roboters zu dir. Stecke in zwei doppelt gebogene Träger je einen schwarzen Stift in Loch 3 und einen blauen Achsstift, Kreuzende zuerst, in das Endloch. Drücke sie von hinten an den grauen Rahmen, einen zu jeder Seite, die Knicke um die roten Blöcke."
+    "Face the rear. On both bent beams, put a black pin in hole 3 and a blue axle pin in the end hole, cross end first. Press them onto the frame around the red blocks.",
+    "Snu baksiden mot deg. Sett en svart pinne i hull 3 på hver bøyd bjelke og en blå akselpinne i endehullet, kryssenden først. Trykk bjelkene på rammen rundt de røde klossene.",
+    "Поверните модель задней стороной к себе. На обеих балках вставьте чёрный штифт в отверстие 3, синий осевой в крайнее, крестовым концом вперёд. Наденьте балки на раму вокруг красных блоков.",
+    "Drehe die Rückseite zu dir. Stecke in beide Träger einen schwarzen Stift in Loch 3 und einen blauen Achsstift mit dem Kreuzende zuerst ins Endloch. Drücke sie um die roten Blöcke auf den Rahmen."
    ],
    "pages": [
     53,
@@ -1243,15 +1280,16 @@
     "43093-1": 2
    },
    "pictures": [
-    "steps/ev3meg-65.png"
+    "steps/ev3meg-65.png",
+    "steps/ev3meg-65a.png"
    ]
   },
   {
    "text": [
-    "The second rail is a mirror image of the first. Push pins into a 15L beam, all from the same side. Black pins go into holes 4 and 15. Long blue pins go into holes 6, 10 and 11, short end first.",
-    "Den andre skinnen er speilvendt av den første. Skyv pinner inn i en 15L-bjelke, alle fra samme side. Svarte pinner skal i hull 4 og 15. Lange blå pinner skal i hull 6, 10 og 11, den korte enden først.",
-    "Вторая длинная балка зеркальна первой. Вставьте штифты в балку 15L, все с одной стороны. Чёрные штифты идут в отверстия 4 и 15. Длинные синие идут в отверстия 6, 10 и 11 коротким концом.",
-    "Die zweite Schiene ist spiegelbildlich zur ersten. Stecke Stifte in einen 15L-Träger, alle von derselben Seite. Schwarze Stifte kommen in Loch 4 und 15. Lange blaue Stifte kommen in Loch 6, 10 und 11, kurzes Ende zuerst."
+    "Mirror the first rail. Put black pins in holes 4 and 15 of a 15L beam. On the same side, insert long blue pins in holes 6, 10 and 11, short end first.",
+    "Speilvend den første siden. Sett svarte pinner i hull 4 og 15 på en 15L-bjelke. Fra samme side setter du lange blå pinner i hull 6, 10 og 11, kort ende først.",
+    "Соберите вторую сторону зеркально. Вставьте чёрные штифты в отверстия 4 и 15 балки 15L. С той же стороны вставьте длинные синие штифты в отверстия 6, 10 и 11 коротким концом вперёд.",
+    "Baue die zweite Seite spiegelbildlich. Stecke schwarze Stifte in Loch 4 und 15 des 15L-Trägers. Stecke von derselben Seite lange blaue Stifte mit dem kurzen Ende zuerst in Loch 6, 10 und 11."
    ],
    "pages": [
     54,
@@ -1287,10 +1325,10 @@
   },
   {
    "text": [
-    "Press the long arm of a bent beam onto the blue and the black pin, holes 2 and 6 from below. The bend leans towards hole 1 of the rail. From the other side, push a red pin with stop through the short arm, one hole before its end.",
-    "Trykk den lange armen på en bøyd bjelke på den blå og den svarte pinnen, hull 2 og 6 nedenfra. Bøyen heller mot hull 1 i skinnen. Skyv en rød pinne med stopp fra den andre siden gjennom den korte armen, ett hull før enden.",
-    "Наденьте длинное плечо изогнутой балки на синий и чёрный штифты, отверстия 2 и 6 снизу. Изгиб наклонён к отверстию 1 длинной балки. С другой стороны проденьте красный штифт с упором через короткое плечо, на одно отверстие раньше конца.",
-    "Drücke den langen Arm eines gebogenen Trägers auf den blauen und den schwarzen Stift, Loch 2 und 6 von unten. Der Knick neigt sich zu Loch 1 der Schiene. Stecke von der anderen Seite einen roten Stift mit Anschlag durch den kurzen Arm, ein Loch vor dem Ende."
+    "Fit the bent beam on both pins at holes 2 and 6 from below. Bend it towards the front wheel. Insert the red pin from the other side, one hole from the tip.",
+    "Sett den bøyde bjelken på pinnene i hull 2 og 6 nedenfra. Vend bøyen mot forhjulet. Sett den røde pinnen inn fra motsatt side i nest ytterste hull.",
+    "Наденьте изогнутую балку на штифты отверстиями 2 и 6 снизу. Изгиб направьте к переднему колесу. С другой стороны вставьте красный штифт в предпоследнее отверстие.",
+    "Stecke den gebogenen Träger mit Loch 2 und 6 von unten auf die Stifte. Die Biegung zeigt zum Vorderrad. Stecke den roten Stift von der Gegenseite ins vorletzte Loch."
    ],
    "pages": [
     56,
@@ -1340,7 +1378,8 @@
     "3706-0": 1
    },
    "pictures": [
-    "steps/ev3meg-70.png"
+    "steps/ev3meg-70.png",
+    "steps/ev3meg-70a.png"
    ]
   },
   {
@@ -1360,7 +1399,8 @@
     "56145-0": 1
    },
    "pictures": [
-    "steps/ev3meg-71.png"
+    "steps/ev3meg-71.png",
+    "steps/ev3meg-71a.png"
    ]
   },
   {
@@ -1376,7 +1416,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3meg-72.png"
+    "steps/ev3meg-72.png",
+    "steps/ev3meg-72a.png"
    ]
   },
   {
@@ -1397,7 +1438,8 @@
     "56145-0": 1
    },
    "pictures": [
-    "steps/ev3meg-73.png"
+    "steps/ev3meg-73.png",
+    "steps/ev3meg-73a.png"
    ]
   },
   {
@@ -1413,7 +1455,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3meg-74.png"
+    "steps/ev3meg-74.png",
+    "steps/ev3meg-74a.png"
    ]
   },
   {
@@ -1451,7 +1494,8 @@
     "48989-71": 1
    },
    "pictures": [
-    "steps/ev3meg-76.png"
+    "steps/ev3meg-76.png",
+    "steps/ev3meg-76a.png"
    ]
   },
   {
@@ -1486,7 +1530,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3meg-78.png"
+    "steps/ev3meg-78.png",
+    "steps/ev3meg-78a.png"
    ]
   },
   {
@@ -1506,7 +1551,8 @@
     "95650-15": 1
    },
    "pictures": [
-    "steps/ev3meg-79.png"
+    "steps/ev3meg-79.png",
+    "steps/ev3meg-79a.png"
    ]
   },
   {
@@ -1522,7 +1568,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3meg-80.png"
+    "steps/ev3meg-80.png",
+    "steps/ev3meg-80a.png"
    ]
   },
   {
@@ -1561,7 +1608,9 @@
     "99455-15": 1
    },
    "pictures": [
-    "steps/ev3meg-82.png"
+    "steps/ev3meg-82.png",
+    "steps/ev3meg-82a.png",
+    "steps/ev3meg-82b.png"
    ]
   },
   {
@@ -1579,7 +1628,9 @@
     "60483-0": 2
    },
    "pictures": [
-    "steps/ev3meg-83.png"
+    "steps/ev3meg-83.png",
+    "steps/ev3meg-83a.png",
+    "steps/ev3meg-83b.png"
    ]
   },
   {
@@ -1615,7 +1666,8 @@
     "2780-0": 2
    },
    "pictures": [
-    "steps/ev3meg-85.png"
+    "steps/ev3meg-85.png",
+    "steps/ev3meg-85a.png"
    ]
   },
   {
@@ -1670,15 +1722,18 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3meg-88.png"
+    "steps/ev3meg-88.png",
+    "steps/ev3meg-88a.png",
+    "steps/ev3meg-88b.png",
+    "steps/ev3meg-88c.png"
    ]
   },
   {
    "text": [
-    "Build the rear cover on the table. Push four black pins into a long white panel without a sticker, two at the wide end and two in holes 1 and 3 of its side.",
-    "Bygg bakdekselet på bordet. Skyv fire svarte pinner inn i et langt hvitt panel uten klistremerke, to i den brede enden og to i hull 1 og 3 på siden.",
-    "Соберите заднюю крышку на столе. Вставьте четыре чёрных штифта в длинную белую панель без наклейки, два в широкий конец и два в отверстия 1 и 3 сбоку.",
-    "Baue die hintere Abdeckung auf dem Tisch. Stecke vier schwarze Stifte in eine lange weiße Verkleidung ohne Aufkleber, zwei in das breite Ende und zwei in Loch 1 und 3 der Seite."
+    "Start the rear cover with a long white panel without a sticker. Put two black pins in the wide end and two in side holes 1 and 3.",
+    "Start bakdekselet med et langt hvitt panel uten klistremerke. Sett to svarte pinner i den brede enden og to i hull 1 og 3 på siden.",
+    "Возьмите длинную белую панель без наклейки. Вставьте два чёрных штифта в широкий конец и два в боковые отверстия 1 и 3.",
+    "Nimm eine lange weiße Verkleidung ohne Aufkleber. Stecke zwei schwarze Stifte ins breite Ende und zwei in die seitlichen Löcher 1 und 3."
    ],
    "pages": [
     71,
@@ -1713,10 +1768,10 @@
   },
   {
    "text": [
-    "Push three black pins from above into the grey blocks: two into the block at the wide end, one into the nearer hole of the other. Press a second 9L beam onto the free pins, level with the first.",
-    "Skyv tre svarte pinner ovenfra inn i de grå blokkene: to i blokken ved den brede enden, én i det nærmeste hullet i den andre. Trykk en 9L-bjelke til på de ledige pinnene, på linje med den første.",
-    "Вставьте сверху в серые блоки три чёрных штифта: два в блок у широкого конца, один в ближнее отверстие другого. Наденьте на свободные штифты вторую балку 9L вровень с первой.",
-    "Stecke von oben drei schwarze Stifte in die grauen Blöcke: zwei in den Block am breiten Ende, einen in das nähere Loch des anderen. Drücke einen zweiten 9L-Träger auf die freien Stifte, bündig mit dem ersten."
+    "Insert two black pins from above at the wide end. Put a third in the nearer hole of the other block. Press on a second 9L beam beside the first.",
+    "Sett to svarte pinner ovenfra i den brede enden. Sett en tredje i nærmeste hull på den andre klossen. Trykk på en 9L-bjelke ved siden av den første.",
+    "Вставьте сверху два чёрных штифта в широкий конец. Третий вставьте в ближнее отверстие другого блока. Наденьте вторую балку 9L рядом с первой.",
+    "Stecke zwei schwarze Stifte von oben ins breite Ende. Stecke den dritten ins nähere Loch des anderen Blocks. Drücke einen zweiten 9L-Träger neben den ersten."
    ],
    "pages": [
     71,
@@ -1780,7 +1835,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3meg-94.png"
+    "steps/ev3meg-94.png",
+    "steps/ev3meg-94a.png"
    ]
   },
   {
@@ -1804,10 +1860,10 @@
   },
   {
    "text": [
-    "Build the neck on the table. Push two long blue pins into a bent beam: one into hole 4 of its long arm, one into the round hole of its short arm. They stick out equally on both sides.",
-    "Bygg halsen på bordet. Skyv to lange blå pinner inn i en bøyd bjelke: én i hull 4 på den lange armen, én i det runde hullet på den korte armen. De stikker like langt ut på begge sider.",
-    "Соберите шею на столе. Вставьте два длинных синих штифта в изогнутую балку: один в отверстие 4 длинного плеча, другой в круглое отверстие короткого плеча. Они одинаково выступают с обеих сторон.",
-    "Baue den Hals auf dem Tisch. Stecke zwei lange blaue Stifte in einen gebogenen Träger: einen in Loch 4 des langen Arms, einen in das runde Loch des kurzen Arms. Sie stehen auf beiden Seiten gleich weit heraus."
+    "Start the neck with a bent beam. Centre a long blue pin in hole 4 of the long arm. Centre another in the round hole of the short arm.",
+    "Begynn halsen med en bøyd bjelke. Sett en lang blå pinne midt i hull 4 på den lange armen. Sentrer en til i det runde hullet på den korte armen.",
+    "Начните шею с изогнутой балки. Вставьте длинный синий штифт до середины в отверстие 4 длинного плеча. Так же вставьте второй в круглое отверстие короткого плеча.",
+    "Beginne den Hals mit einem gebogenen Träger. Schiebe einen langen blauen Stift mittig in Loch 4 des langen Arms. Schiebe einen zweiten mittig ins runde Loch des kurzen Arms."
    ],
    "pages": [
     73,
@@ -1837,7 +1893,8 @@
     "43093-1": 2
    },
    "pictures": [
-    "steps/ev3meg-97.png"
+    "steps/ev3meg-97.png",
+    "steps/ev3meg-97a.png"
    ]
   },
   {
@@ -1855,15 +1912,16 @@
     "32271-0": 1
    },
    "pictures": [
-    "steps/ev3meg-98.png"
+    "steps/ev3meg-98.png",
+    "steps/ev3meg-98a.png"
    ]
   },
   {
    "text": [
-    "Push a blue axle pin, cross end first, into the end hole of the short arm of a bent beam. Push a black pin into the hole next to it. From the other side, push a 3L axle into the end hole of the long arm. Add a short red joiner and a long blue pin from below, short end first.",
-    "Skyv en blå akselpinne, kryssenden først, inn i endehullet på den korte armen av en bøyd bjelke. Skyv en svart pinne inn i hullet ved siden av. Skyv en 3L-aksel fra den andre siden inn i endehullet på den lange armen. Sett på en kort rød kobling og en lang blå pinne nedenfra, den korte enden først.",
-    "Вставьте синий осевой штифт крестовым концом в крайнее отверстие короткого плеча изогнутой балки. Вставьте чёрный штифт в соседнее отверстие. С другой стороны вставьте ось 3L в крайнее отверстие длинного плеча. Наденьте короткий красный соединитель и вставьте снизу длинный синий штифт коротким концом.",
-    "Stecke einen blauen Achsstift mit dem Kreuzende zuerst in das Endloch des kurzen Arms eines gebogenen Trägers. Stecke einen schwarzen Stift in das Loch daneben. Schiebe von der anderen Seite eine 3L-Achse in das Endloch des langen Arms. Setze einen kurzen roten Verbinder und von unten einen langen blauen Stift an, kurzes Ende zuerst."
+    "Fit a blue axle pin in the short arm’s end, cross end first, and a black pin beside it. From the other side, fit a 3L axle in the long arm’s end. Add the red joiner and insert the blue pin from below, short end first.",
+    "Sett en blå akselpinne i enden av den korte armen, kryssenden først, og en svart pinne ved siden av. Sett en 3L-aksel i den lange enden fra motsatt side. Sett på den røde skjøten og skyv den blå pinnen inn nedenfra, kort ende først.",
+    "В конец короткого плеча вставьте синий осевой штифт крестовым концом вперёд, рядом чёрный. С другой стороны вставьте ось 3L в конец длинного плеча. Наденьте красный соединитель и вставьте снизу синий штифт коротким концом вперёд.",
+    "Stecke den blauen Achsstift mit dem Kreuzende zuerst ins kurze Armende und einen schwarzen Stift daneben. Stecke die 3L-Achse von der Gegenseite ins lange Armende. Setze den roten Verbinder auf und stecke den blauen Stift von unten mit dem kurzen Ende zuerst ein."
    ],
    "pages": [
     76,
@@ -1878,7 +1936,8 @@
     "6558-1": 1
    },
    "pictures": [
-    "steps/ev3meg-99.png"
+    "steps/ev3meg-99.png",
+    "steps/ev3meg-99a.png"
    ]
   },
   {
@@ -1894,7 +1953,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3meg-100.png"
+    "steps/ev3meg-100.png",
+    "steps/ev3meg-100a.png"
    ]
   },
   {
@@ -1931,7 +1991,9 @@
     "95654-15": 1
    },
    "pictures": [
-    "steps/ev3meg-102.png"
+    "steps/ev3meg-102.png",
+    "steps/ev3meg-102a.png",
+    "steps/ev3meg-102b.png"
    ]
   },
   {
@@ -1968,7 +2030,9 @@
     "32271-0": 1
    },
    "pictures": [
-    "steps/ev3meg-104.png"
+    "steps/ev3meg-104.png",
+    "steps/ev3meg-104a.png",
+    "steps/ev3meg-104b.png"
    ]
   },
   {
@@ -1992,7 +2056,8 @@
     "6558-1": 1
    },
    "pictures": [
-    "steps/ev3meg-105.png"
+    "steps/ev3meg-105.png",
+    "steps/ev3meg-105a.png"
    ]
   },
   {
@@ -2008,7 +2073,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3meg-106.png"
+    "steps/ev3meg-106.png",
+    "steps/ev3meg-106a.png"
    ]
   },
   {
@@ -2043,7 +2109,9 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3meg-108.png"
+    "steps/ev3meg-108.png",
+    "steps/ev3meg-108a.png",
+    "steps/ev3meg-108b.png"
    ]
   },
   {
@@ -2099,15 +2167,16 @@
     "64683-15": 1
    },
    "pictures": [
-    "steps/ev3meg-111.png"
+    "steps/ev3meg-111.png",
+    "steps/ev3meg-111a.png"
    ]
   },
   {
    "text": [
-    "Close the battery lid of the EV3. Press one shoulder onto each side at the end with ports A to D. The two pins go into the upper row of holes next to the screen.",
-    "Lukk batteridekselet på EV3. Trykk en skulder på hver side ved enden med port A til D. De to pinnene går inn i den øvre hullraden ved siden av skjermen.",
-    "Закройте батарейный отсек EV3. С каждой стороны у торца с портами A–D наденьте плечо. Два штифта входят в верхний ряд отверстий рядом с экраном.",
-    "Schließe den Batteriedeckel des EV3. Drücke an jede Seite am Ende mit den Anschlüssen A bis D eine Schulter. Die zwei Stifte kommen in die obere Lochreihe neben dem Display."
+    "Fit the rechargeable pack or six AA cells. Press both shoulders on by ports A to D. Use the row next to the screen.",
+    "Sett i batteripakken eller seks AA-batterier. Trykk på begge skuldrene ved port A til D. Bruk raden ved skjermen.",
+    "Вставьте аккумулятор или шесть батареек AA. Прижмите оба плеча у портов A–D. Используйте ряд у экрана.",
+    "Setze den Akku oder sechs AA-Batterien ein. Drücke beide Schultern bei den Anschlüssen A bis D an. Nimm die Lochreihe am Display."
    ],
    "pages": [
     83,
@@ -2117,15 +2186,16 @@
     "95646-15": 1
    },
    "pictures": [
-    "steps/ev3meg-112.png"
+    "steps/ev3meg-112.png",
+    "steps/ev3meg-112a.png"
    ]
   },
   {
    "text": [
-    "Hold the EV3 in front of the robot, ports 1 to 4 down. Plug the cable of the colour sensor into port 3 and the cable of the infrared sensor into port 4.",
-    "Hold EV3 foran roboten med port 1 til 4 ned. Koble kabelen fra fargesensoren til port 3 og kabelen fra den infrarøde sensoren til port 4.",
-    "Держите EV3 перед роботом портами 1–4 вниз. Вставьте кабель датчика цвета в порт 3, а кабель инфракрасного датчика в порт 4.",
-    "Halte den EV3 vor den Roboter, Anschlüsse 1 bis 4 nach unten. Stecke das Kabel des Farbsensors in Anschluss 3 und das Kabel des Infrarotsensors in Anschluss 4."
+    "Slide the EV3 in between the uprights, screen forward. Keep the sensor leads clear. Its side holes stand behind the four red pins.",
+    "Skyv EV3 inn mellom stolpene med skjermen frem. Hold sensorkablene unna. Sidehullene står rett bak de fire røde pinnene.",
+    "Вдвиньте EV3 между стойками экраном вперёд. Отведите кабели датчиков в сторону. Его боковые отверстия стоят напротив четырёх красных штифтов.",
+    "Schiebe den EV3 zwischen die Stützen, Display nach vorn. Halte die Sensorkabel frei. Seine seitlichen Löcher stehen hinter den vier roten Stiften."
    ],
    "pages": [
     84,
@@ -2134,22 +2204,6 @@
    "parts": {},
    "pictures": [
     "steps/ev3meg-113.png"
-   ]
-  },
-  {
-   "text": [
-    "Slide the EV3 in between the uprights, screen forward. Lay both cables under it. Its side holes stand behind the four red pins.",
-    "Skyv EV3 inn mellom stolpene med skjermen frem. Legg begge kablene under den. Sidehullene står rett bak de fire røde pinnene.",
-    "Вдвиньте EV3 между стойками экраном вперёд. Оба кабеля проложите под ним. Его боковые отверстия стоят напротив четырёх красных штифтов.",
-    "Schiebe den EV3 zwischen die Stützen, Display nach vorn. Lege beide Kabel darunter. Seine seitlichen Löcher stehen hinter den vier roten Stiften."
-   ],
-   "pages": [
-    84,
-    84
-   ],
-   "parts": {},
-   "pictures": [
-    "steps/ev3meg-114.png"
    ]
   },
   {
@@ -2165,8 +2219,26 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3meg-115.png",
-    "steps/ev3meg-115a.png"
+    "steps/ev3meg-114.png",
+    "steps/ev3meg-114a.png",
+    "steps/ev3meg-114b.png",
+    "steps/ev3meg-114c.png"
+   ]
+  },
+  {
+   "text": [
+    "Lift the front to reach the lower sockets. Connect the colour sensor to port 3 and the infrared sensor to port 4.",
+    "Løft fronten for å nå de nedre kontaktene. Koble fargesensoren til port 3 og IR-sensoren til port 4.",
+    "Приподнимите переднюю часть модели. Подключите датчик цвета к порту 3, а ИК-датчик к порту 4.",
+    "Hebe die Vorderseite an. Schließe den Farbsensor an Anschluss 3 und den Infrarotsensor an Anschluss 4 an."
+   ],
+   "pages": [
+    84,
+    84
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/ev3meg-115.png"
    ]
   },
   {
@@ -2240,7 +2312,8 @@
     "43093-1": 1
    },
    "pictures": [
-    "steps/ev3meg-119.png"
+    "steps/ev3meg-119.png",
+    "steps/ev3meg-119a.png"
    ]
   },
   {
@@ -2259,7 +2332,8 @@
     "32192-4": 1
    },
    "pictures": [
-    "steps/ev3meg-120.png"
+    "steps/ev3meg-120.png",
+    "steps/ev3meg-120a.png"
    ]
   },
   {
@@ -2278,7 +2352,8 @@
     "4519-71": 1
    },
    "pictures": [
-    "steps/ev3meg-121.png"
+    "steps/ev3meg-121.png",
+    "steps/ev3meg-121a.png"
    ]
   },
   {
@@ -2297,7 +2372,8 @@
     "43093-1": 2
    },
    "pictures": [
-    "steps/ev3meg-122.png"
+    "steps/ev3meg-122.png",
+    "steps/ev3meg-122a.png"
    ]
   },
   {
@@ -2340,10 +2416,10 @@
   },
   {
    "text": [
-    "Push a grey ball into one end of each of two long red blocks. Hold one block on top of the split block with its ball down, the other under the beam with its ball up. Push a grey 3L axle down through all of them.",
-    "Skyv en grå kule inn i den ene enden av to lange røde klosser. Hold den ene klossen oppå den delte klossen med kulen ned, den andre under bjelken med kulen opp. Skyv en grå 3L-aksel ned gjennom alle sammen.",
-    "Вставьте по серому шару в один конец двух длинных красных блоков. Держите один блок на раздвоенном блоке шаром вниз, другой под балкой шаром вверх. Сверху проденьте через все детали серую ось 3L.",
-    "Stecke je eine graue Kugel in ein Ende von zwei langen roten Blöcken. Halte einen Block mit der Kugel nach unten auf den gespaltenen Block, den anderen mit der Kugel nach oben unter den Träger. Schiebe eine graue 3L-Achse von oben durch alle Teile."
+    "Fit a grey ball in each long red block. Hold one above the split block and one under the beam, balls facing each other. Push a 3L axle down through all layers.",
+    "Sett en grå kule i hver lange røde kloss. Hold én over den delte klossen og én under bjelken, med kulene mot hverandre. Skyv en 3L-aksel ned gjennom alle lagene.",
+    "Вставьте серый шарик в каждый длинный красный блок. Держите один над разрезным блоком, другой под балкой, шариками друг к другу. Вставьте ось 3L сверху через все слои.",
+    "Setze je eine graue Kugel in die langen roten Blöcke. Halte einen über den geteilten Block und einen unter den Träger, Kugeln zueinander. Schiebe eine 3L-Achse von oben durch alle Teile."
    ],
    "pages": [
     93,
@@ -2355,7 +2431,8 @@
     "4519-71": 1
    },
    "pictures": [
-    "steps/ev3meg-125.png"
+    "steps/ev3meg-125.png",
+    "steps/ev3meg-125a.png"
    ]
   },
   {
@@ -2379,10 +2456,10 @@
   },
   {
    "text": [
-    "Push a long blue pin from above into the corner hole of a small 2x4 L beam, short end first. Hold the L beam from below against the end of the bent beam, its short arm towards the black link. Push two grey 3L axles down through the last two holes of both.",
-    "Skyv en lang blå pinne ovenfra inn i hjørnehullet på en liten 2x4-vinkelbjelke, den korte enden først. Hold vinkelbjelken nedenfra mot enden av den bøyde bjelken, med den korte armen mot det svarte staget. Skyv to grå 3L-aksler ned gjennom de to siste hullene i begge.",
-    "Вставьте сверху длинный синий штифт коротким концом в угловое отверстие маленькой угловой балки 2×4. Приложите угловую балку снизу к концу изогнутой балки, коротким плечом к чёрной тяге. Сверху проденьте две серые оси 3L через два последних отверстия обеих балок.",
-    "Stecke einen langen blauen Stift mit dem kurzen Ende zuerst von oben in das Eckloch eines kleinen 2x4-Winkelträgers. Halte den Winkelträger von unten an das Ende des gebogenen Trägers, sein kurzer Arm zeigt zur schwarzen Stange. Schiebe zwei graue 3L-Achsen von oben durch die letzten zwei Löcher von beiden."
+    "Insert the long blue pin from above into the 2×4 corner, short end first. Hold it below the bent beam, short arm towards the black link. Push two 3L axles down through the last two holes.",
+    "Sett den lange blå pinnen ovenfra i hjørnet på 2×4-bjelken, kort ende først. Hold den under den bøyde bjelken, kort arm mot den svarte lenken. Skyv to 3L-aksler ned i de to siste hullene.",
+    "Вставьте сверху длинный синий штифт в угол балки 2×4 коротким концом вперёд. Держите её под изогнутой балкой коротким плечом к чёрной тяге. Вставьте сверху две оси 3L в последние два отверстия.",
+    "Stecke den langen blauen Stift von oben mit dem kurzen Ende zuerst in die 2×4-Ecke. Halte sie unter den gebogenen Träger, kurzer Arm zur schwarzen Stange. Schiebe zwei 3L-Achsen von oben durch die letzten beiden Löcher."
    ],
    "pages": [
     95,
@@ -2394,7 +2471,8 @@
     "6558-1": 1
    },
    "pictures": [
-    "steps/ev3meg-127.png"
+    "steps/ev3meg-127.png",
+    "steps/ev3meg-127a.png"
    ]
   },
   {
@@ -2450,7 +2528,8 @@
     "4519-71": 1
    },
    "pictures": [
-    "steps/ev3meg-130.png"
+    "steps/ev3meg-130.png",
+    "steps/ev3meg-130a.png"
    ]
   },
   {
@@ -2469,7 +2548,8 @@
     "6587-28": 1
    },
    "pictures": [
-    "steps/ev3meg-131.png"
+    "steps/ev3meg-131.png",
+    "steps/ev3meg-131a.png"
    ]
   },
   {
@@ -2488,7 +2568,8 @@
     "4519-71": 1
    },
    "pictures": [
-    "steps/ev3meg-132.png"
+    "steps/ev3meg-132.png",
+    "steps/ev3meg-132a.png"
    ]
   },
   {
@@ -2511,10 +2592,10 @@
   },
   {
    "text": [
-    "Hold the arm at the side with port A, hand to the front. Press its two blue pins into the big gear, above and below the gear's axle. Press the free end of the long link from below onto the grey ball of the rear post.",
-    "Hold armen på siden med port A, med hånden fremover. Trykk de to blå pinnene inn i det store tannhjulet, over og under akselen i tannhjulet. Trykk den ledige enden av det lange staget nedenfra på den grå kulen på bakstolpen.",
-    "Держите руку со стороны порта A, захватом вперёд. Вставьте два синих штифта в большую шестерню над её осью и под ней. Снизу наденьте свободный конец длинной тяги на серый шар задней стойки.",
-    "Halte den Arm an die Seite mit Anschluss A, Hand nach vorn. Drücke seine zwei blauen Stifte in das große Zahnrad, über und unter dessen Achse. Drücke das freie Ende der langen Stange von unten auf die graue Kugel der hinteren Stütze."
+    "Hold the arm by port A, hand forwards. Press the blue pins into the big gear above and below its axle. Clip the long link onto the rear ball from below.",
+    "Hold armen ved port A med hånden frem. Trykk de blå pinnene i det store tannhjulet over og under akselen. Klikk den lange lenken på den bakre kulen nedenfra.",
+    "Держите руку у порта A кистью вперёд. Вставьте синие штифты в большую шестерню над и под осью. Защёлкните длинную тягу на заднем шарике снизу.",
+    "Halte den Arm an Anschluss A, Hand nach vorn. Drücke die blauen Stifte über und unter der Achse ins große Zahnrad. Klicke die lange Stange von unten auf die hintere Kugel."
    ],
    "pages": [
     101,
@@ -2528,10 +2609,10 @@
   },
   {
    "text": [
-    "The second arm is a mirror image of the first, but the order is a little different. Build the first arm on the table. Push a red 2L axle halfway into one end of a long red joiner. Push a blue axle pin into the other end, cross end first.",
-    "Den andre armen er speilvendt av den første, men rekkefølgen er litt annerledes. Bygg den første armen på bordet. Skyv en rød 2L-aksel halvveis inn i den ene enden av en lang rød kobling. Skyv en blå akselpinne inn i den andre enden, kryssenden først.",
-    "Вторая рука зеркальна первой, но порядок немного другой. Соберите первую руку на столе. Вставьте красную ось 2L до середины в один конец длинного красного соединителя. В другой конец вставьте синий осевой штифт крестовым концом.",
-    "Der zweite Arm ist spiegelbildlich zum ersten, aber die Reihenfolge ist etwas anders. Baue den ersten Arm auf dem Tisch. Schiebe eine rote 2L-Achse halb in ein Ende eines langen roten Verbinders. Stecke in das andere Ende einen blauen Achsstift, Kreuzende zuerst."
+    "Build the opposite arm. Fit a red 2L axle halfway into one end of a long red joiner. Push a blue axle pin into the other end, cross end first.",
+    "Bygg den andre armen. Skyv en rød 2L-aksel halvveis inn i en lang rød skjøt. Sett en blå akselpinne i den andre enden, kryssenden først.",
+    "Соберите вторую руку. Вставьте красную ось 2L до середины в длинный красный соединитель. С другого конца вставьте синий осевой штифт крестовым концом вперёд.",
+    "Baue den anderen Arm. Schiebe eine rote 2L-Achse halb in einen langen roten Verbinder. Stecke den blauen Achsstift mit dem Kreuzende zuerst ins andere Ende."
    ],
    "pages": [
     102,
@@ -2543,7 +2624,8 @@
     "43093-1": 1
    },
    "pictures": [
-    "steps/ev3meg-135.png"
+    "steps/ev3meg-135.png",
+    "steps/ev3meg-135a.png"
    ]
   },
   {
@@ -2562,7 +2644,8 @@
     "32192-4": 1
    },
    "pictures": [
-    "steps/ev3meg-136.png"
+    "steps/ev3meg-136.png",
+    "steps/ev3meg-136a.png"
    ]
   },
   {
@@ -2581,7 +2664,8 @@
     "4519-71": 1
    },
    "pictures": [
-    "steps/ev3meg-137.png"
+    "steps/ev3meg-137.png",
+    "steps/ev3meg-137a.png"
    ]
   },
   {
@@ -2600,7 +2684,8 @@
     "43093-1": 2
    },
    "pictures": [
-    "steps/ev3meg-138.png"
+    "steps/ev3meg-138.png",
+    "steps/ev3meg-138a.png"
    ]
   },
   {
@@ -2625,10 +2710,10 @@
   },
   {
    "text": [
-    "Press a split grey block from above onto the black pin. Push a grey ball into one end of a long red block and hold the block under the beam, ball up. Push a grey 3L axle down through the beam into the red block.",
-    "Trykk en delt grå kloss på den svarte pinnen ovenfra. Skyv en grå kule inn i den ene enden av en lang rød kloss, og hold klossen under bjelken med kulen opp. Skyv en grå 3L-aksel ned gjennom bjelken og inn i den røde klossen.",
-    "Сверху наденьте на чёрный штифт раздвоенный серый блок. Вставьте серый шар в один конец длинного красного блока и держите блок под балкой шаром вверх. Сверху проденьте серую ось 3L через балку в красный блок.",
-    "Drücke einen gespaltenen grauen Block von oben auf den schwarzen Stift. Stecke eine graue Kugel in ein Ende eines langen roten Blocks und halte den Block mit der Kugel nach oben unter den Träger. Schiebe eine graue 3L-Achse von oben durch den Träger in den roten Block."
+    "Press the split grey block onto the pin from above. Hold the long red block under the beam with a grey ball facing up. Push a 3L axle down through both.",
+    "Trykk den delte grå klossen på pinnen ovenfra. Hold den lange røde klossen under bjelken med en grå kule opp. Skyv en 3L-aksel ned gjennom begge.",
+    "Прижмите разрезной серый блок к штифту сверху. Держите длинный красный блок под балкой серым шариком вверх. Проденьте сверху ось 3L через обе детали.",
+    "Drücke den geteilten grauen Block von oben auf den Stift. Halte den langen roten Block unter den Träger, graue Kugel nach oben. Schiebe eine 3L-Achse von oben durch beide Teile."
    ],
    "pages": [
     107,
@@ -2641,7 +2726,8 @@
     "92907-71": 1
    },
    "pictures": [
-    "steps/ev3meg-140.png"
+    "steps/ev3meg-140.png",
+    "steps/ev3meg-140a.png"
    ]
   },
   {
@@ -2660,7 +2746,8 @@
     "32184-4": 1
    },
    "pictures": [
-    "steps/ev3meg-141.png"
+    "steps/ev3meg-141.png",
+    "steps/ev3meg-141a.png"
    ]
   },
   {
@@ -2735,15 +2822,16 @@
     "4519-71": 2
    },
    "pictures": [
-    "steps/ev3meg-145.png"
+    "steps/ev3meg-145.png",
+    "steps/ev3meg-145a.png"
    ]
   },
   {
    "text": [
-    "Push a long blue pin from above into the corner hole of the L beam, short end first. Press a second bent beam onto it with hole 2 of its long arm, the bend towards the first jaw. Push a grey 3L axle down through its end hole into the L beam.",
-    "Skyv en lang blå pinne ovenfra inn i hjørnehullet på vinkelbjelken, den korte enden først. Trykk en ny bøyd bjelke på den med hull 2 på den lange armen, med bøyen mot den første kjeven. Skyv en grå 3L-aksel ned gjennom endehullet og inn i vinkelbjelken.",
-    "Вставьте сверху длинный синий штифт коротким концом в угловое отверстие угловой балки. Наденьте на него вторую изогнутую балку вторым отверстием длинного плеча, изгибом к первой губке. Вставьте сверху серую ось 3L через крайнее отверстие в угловую балку.",
-    "Stecke einen langen blauen Stift mit dem kurzen Ende zuerst von oben in das Eckloch des Winkelträgers. Drücke einen zweiten gebogenen Träger mit Loch 2 seines langen Arms darauf, Knick zur ersten Backe. Schiebe eine graue 3L-Achse von oben durch sein Endloch in den Winkelträger."
+    "Push a long blue pin down into the corner, short end first. Fit the long arm on it at hole 2, bend towards the first jaw. Push a 3L axle down through the end hole into the L beam.",
+    "Skyv en lang blå pinne ned i hjørnet, kort ende først. Trykk den lange armen på i hull 2, bøyen mot den første kjeven. Skyv en 3L-aksel ned gjennom endehullet i L-bjelken.",
+    "Вставьте сверху в угол длинный синий штифт коротким концом вперёд. Наденьте длинное плечо вторым отверстием, изгибом к первой губке. Через крайнее отверстие вставьте ось 3L сверху в Г-образную балку.",
+    "Drücke einen langen blauen Stift mit dem kurzen Ende zuerst von oben in die Ecke. Stecke den langen Arm mit Loch 2 auf, Biegung zur ersten Backe. Schiebe eine 3L-Achse von oben durchs Endloch in den L-Träger."
    ],
    "pages": [
     113,
@@ -2755,7 +2843,8 @@
     "6558-1": 1
    },
    "pictures": [
-    "steps/ev3meg-146.png"
+    "steps/ev3meg-146.png",
+    "steps/ev3meg-146a.png"
    ]
   },
   {
@@ -2774,7 +2863,8 @@
     "4519-71": 1
    },
    "pictures": [
-    "steps/ev3meg-147.png"
+    "steps/ev3meg-147.png",
+    "steps/ev3meg-147a.png"
    ]
   },
   {
@@ -2793,7 +2883,8 @@
     "6587-28": 1
    },
    "pictures": [
-    "steps/ev3meg-148.png"
+    "steps/ev3meg-148.png",
+    "steps/ev3meg-148a.png"
    ]
   },
   {
@@ -2816,10 +2907,10 @@
   },
   {
    "text": [
-    "Hold the second arm at the side with port D, hand to the front. Press its two blue pins into the big gear, above and below the gear's axle. Press the free end of the long link from below onto the grey ball of the rear post.",
-    "Hold den andre armen på siden med port D, med hånden fremover. Trykk de to blå pinnene inn i det store tannhjulet, over og under akselen i tannhjulet. Trykk den ledige enden av det lange staget nedenfra på den grå kulen på bakstolpen.",
-    "Держите вторую руку со стороны порта D, захватом вперёд. Вставьте два синих штифта в большую шестерню над её осью и под ней. Снизу наденьте свободный конец длинной тяги на серый шар задней стойки.",
-    "Halte den zweiten Arm an die Seite mit Anschluss D, Hand nach vorn. Drücke seine zwei blauen Stifte in das große Zahnrad, über und unter dessen Achse. Drücke das freie Ende der langen Stange von unten auf die graue Kugel der hinteren Stütze."
+    "Hold the arm by port D, hand forwards. Press the blue pins into the big gear above and below its axle. Clip the long link onto the rear ball from below.",
+    "Hold armen ved port D med hånden frem. Trykk de blå pinnene i det store tannhjulet over og under akselen. Klikk den lange lenken på den bakre kulen nedenfra.",
+    "Держите руку у порта D кистью вперёд. Вставьте синие штифты в большую шестерню над и под осью. Защёлкните длинную тягу на заднем шарике снизу.",
+    "Halte den Arm an Anschluss D, Hand nach vorn. Drücke die blauen Stifte über und unter der Achse ins große Zahnrad. Klicke die lange Stange von unten auf die hintere Kugel."
    ],
    "pages": [
     117,
@@ -2833,10 +2924,10 @@
   },
   {
    "text": [
-    "Your EV3MEG is ready. Turn one big gear slowly by hand: both arms must move and both hands must open and close without jamming. No cable may touch a gear or a wheel. Design and original building instructions by Martyn Boogaarts.",
-    "Din EV3MEG er ferdig. Drei det ene store tannhjulet langsomt for hånd: begge armene skal bevege seg, og begge hendene skal åpne og lukke seg uten å sette seg fast. Ingen kabel skal berøre et tannhjul eller et hjul. Konstruksjon og original byggeveiledning av Martyn Boogaarts.",
-    "Ваш EV3MEG готов. Медленно поверните рукой одну большую шестерню: обе руки должны двигаться, а оба захвата открываться и закрываться без заеданий. Кабели не должны касаться шестерён и колёс. Конструкция и оригинальная инструкция: Martyn Boogaarts.",
-    "Dein EV3MEG ist fertig. Drehe ein großes Zahnrad langsam von Hand: Beide Arme müssen sich bewegen und beide Hände ohne Klemmen öffnen und schließen. Kein Kabel darf ein Zahnrad oder ein Rad berühren. Entwurf und Originalbauanleitung von Martyn Boogaarts."
+    "Turn one big gear slowly. Both arms should move and both hands should open and close. Keep cables clear of gears and wheels.",
+    "Drei ett stort tannhjul sakte. Begge armene skal bevege seg og begge hendene åpne og lukke seg. Hold kablene unna tannhjul og hjul.",
+    "Медленно поверните большую шестерню. Обе руки должны двигаться, а кисти открываться и закрываться. Отведите кабели от шестерён и колёс.",
+    "Drehe ein großes Zahnrad langsam. Beide Arme sollen sich bewegen und beide Hände öffnen und schließen. Halte Kabel von Zahnrädern und Rädern fern."
    ],
    "pages": [
     118,
@@ -2846,6 +2937,100 @@
    "pictures": [
     "steps/ev3meg-151.png"
    ]
+  },
+  {
+   "text": [
+    "Switch off the EV3. Press the latches and unplug A, B and C at the top.",
+    "Slå av EV3. Trykk inn låsene og trekk ut A, B og C øverst.",
+    "Выключите EV3. Нажмите защёлки и выньте штекеры A, B и C сверху.",
+    "Schalte den EV3 aus. Drücke die Rastnasen und ziehe oben A, B und C ab."
+   ],
+   "pages": [
+    118,
+    118
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/ev3meg-152.png"
+   ],
+   "optional": 1
+  },
+  {
+   "text": [
+    "Lift the front. Unplug 3 and 4 at the EV3.",
+    "Løft fronten. Trekk ut 3 og 4 på EV3.",
+    "Приподнимите переднюю часть. Выньте штекеры 3 и 4 из EV3.",
+    "Hebe die Vorderseite an. Ziehe 3 und 4 am EV3 ab."
+   ],
+   "pages": [
+    118,
+    118
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/ev3meg-153.png"
+   ],
+   "optional": 1
+  },
+  {
+   "text": [
+    "Hold the EV3. Pull both red pins on each side out by one hole.",
+    "Hold EV3. Trekk begge røde pinner på hver side ett hull ut.",
+    "Придерживайте EV3. С каждой стороны вытяните оба красных штифта на одно отверстие.",
+    "Halte den EV3 fest. Ziehe beide roten Stifte auf jeder Seite um ein Loch heraus."
+   ],
+   "pages": [
+    118,
+    118
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/ev3meg-154.png",
+    "steps/ev3meg-154a.png"
+   ],
+   "optional": 1
+  },
+  {
+   "text": [
+    "Lift the EV3 forwards with both shoulders attached. Leave the arms in place.",
+    "Løft EV3 fremover med begge skuldrene på. La armene sitte.",
+    "Поднимите EV3 вперёд вместе с плечами. Руки оставьте на месте.",
+    "Hebe den EV3 mit beiden Schultern nach vorne heraus. Lass die Arme am Roboter."
+   ],
+   "pages": [
+    118,
+    118
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/ev3meg-155.png"
+   ],
+   "optional": 1
+  },
+  {
+   "text": [
+    "Open the lid and replace all six AA cells. Close the lid. Put everything back in reverse order.",
+    "Åpne lokket og bytt alle seks AA-batteriene. Lukk lokket. Sett alt tilbake i omvendt rekkefølge.",
+    "Откройте крышку и замените все шесть батареек AA. Закройте крышку. Соберите всё в обратном порядке.",
+    "Öffne den Deckel und wechsle alle sechs AA-Batterien. Schließe den Deckel. Baue alles in umgekehrter Reihenfolge wieder ein."
+   ],
+   "pages": [
+    118,
+    118
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/ev3meg-156.png"
+   ],
+   "optional": 1
   }
+ ],
+ "extra": [
+  [
+   "Change the batteries",
+   "Bytt batterier",
+   "Замена батареек",
+   "Batterien wechseln"
+  ]
  ]
 }

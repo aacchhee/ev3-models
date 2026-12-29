@@ -11,12 +11,14 @@
       "kit": 31313,
       "lesson": "ev3meg",
       "ports": {
+        "A": "medium",
         "B": "large",
         "C": "large",
         "3": "color",
         "4": "infrared"
       },
-      "optional": "",
+      "optional": "A",
+      "fitted": "A",
       "drive": [
         "C",
         "B"

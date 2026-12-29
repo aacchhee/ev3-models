@@ -4,6 +4,7 @@
   "api": [
     "ev3meg"
   ],
-  "guide": "incomplete",
+  "guide": "illustrated",
+  "fitted": "A",
   "model": "cad/bonus/geometry/models/ev3meg/model.ldr"
 }
