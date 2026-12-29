@@ -75,11 +75,11 @@
         - plate: cyberbot-step-18
           tray: 48989-71:1 4519-71:1 4185a-72:1 32123a-71:1
           hint: moduleView
-          text: ["Push a grey axle 3 holes long through the lower round hole of a grey block with four pegs.\nSlide on the grey wheel and a half bush.", "Skyv en grå aksling på 3 hull gjennom det nederste runde hullet i en grå blokk med fire tapper.\nSett på det grå hjulet og en halvbøssing.", "Вставьте серую ось длиной 3 отверстия в нижнее круглое отверстие серого соединителя с четырьмя штырями.\nНаденьте серое колесо и полувтулку.", "Schiebe eine graue Achse, 3 Löcher lang, durch das untere runde Loch eines grauen Blocks mit vier Zapfen.\nSetze das graue Rad und eine Halbbuchse auf."]
+          text: ["Push a grey axle 3 holes long through the lower round hole of a grey block with four pegs, until it is level with the block.\nSlide the grey wheel and a half bush onto the axle, up to the block.\nOne hole of the axle still sticks out.", "Skyv en grå aksling på 3 hull gjennom det nederste runde hullet i en grå blokk med fire tapper, til den er jevn med blokken.\nSkyv det grå hjulet og en halvbøssing inn på akslingen, helt inn til blokken.\nEtt hull av akslingen stikker fortsatt ut.", "Вставьте серую ось длиной 3 отверстия в нижнее круглое отверстие серого соединителя с четырьмя штырями, вровень с соединителем.\nНаденьте на ось серое колесо и полувтулку вплотную к соединителю.\nОсь ещё выступает на одно отверстие.", "Schiebe eine graue Achse, 3 Löcher lang, durch das untere runde Loch eines grauen Blocks mit vier Zapfen, bis sie mit dem Block abschließt.\nSchiebe das graue Rad und eine Halbbuchse auf die Achse, bis an den Block.\nEin Loch der Achse steht noch heraus."]
         - plate: cyberbot-step-19
           tray: 48989-71:1
           hint: moduleView
-          text: ["Slide a second block onto the axle with its lower hole.\nThe wheel must turn freely.", "Sett en blokk til på akslingen med det nederste hullet.\nHjulet skal snurre fritt.", "Наденьте на ось второй соединитель нижним отверстием.\nКолесо должно свободно вращаться.", "Setze einen zweiten Block mit dem unteren Loch auf die Achse.\nDas Rad muss sich frei drehen."]
+          text: ["Slide a second block onto the axle with its lower hole, up to the half bush.\nThe wheel must turn freely.", "Skyv en blokk til inn på akslingen med det nederste hullet, helt inn til halvbøssingen.\nHjulet skal snurre fritt.", "Наденьте на ось второй соединитель нижним отверстием вплотную к полувтулке.\nКолесо должно свободно вращаться.", "Schiebe einen zweiten Block mit dem unteren Loch auf die Achse, bis an die Halbbuchse.\nDas Rad muss sich frei drehen."]
         - plate: cyberbot-step-20
           tray: 32523-72:2
           hint: moduleView
@@ -225,7 +225,7 @@
         - plate: cyberbot-step-55
           tray: 6590-71:1
           hint: fromFront
-          text: ["Push the wheel onto the axle, with the deep side of the rim facing outwards.\nLock it with a second grey bush.\nHub, axle, bushes and wheel turn together.", "Skyv hjulet inn på akslingen, med den dype siden av felgen utover.\nLås det med en grå bøssing til.\nNav, aksling, bøssinger og hjul går rundt sammen.", "Наденьте колесо на ось глубокой стороной диска наружу.\nЗакрепите его второй серой втулкой.\nСтупица, ось, втулки и колесо вращаются вместе.", "Schiebe das Rad auf die Achse, die tiefe Seite der Felge zeigt nach außen.\nSichere es mit einer zweiten grauen Buchse.\nNabe, Achse, Buchsen und Rad drehen sich zusammen."]
+          text: ["Push the wheel onto the axle up to the bush, with the deep side of the rim facing outwards.\nLock it with a second grey bush.\nHub, axle, bushes and wheel turn together.", "Skyv hjulet inn på akslingen helt inn til bøssingen, med den dype siden av felgen utover.\nLås det med en grå bøssing til.\nNav, aksling, bøssinger og hjul går rundt sammen.", "Наденьте колесо на ось вплотную к втулке, глубокой стороной диска наружу.\nЗакрепите его второй серой втулкой.\nСтупица, ось, втулки и колесо вращаются вместе.", "Schiebe das Rad auf der Achse bis an die Buchse, die tiefe Seite der Felge zeigt nach außen.\nSichere es mit einer zweiten grauen Buchse.\nNabe, Achse, Buchsen und Rad drehen sich zusammen."]
         - plate: cyberbot-step-56
           tray: 44294-71:1 6590-71:1
           hint: fromBehind

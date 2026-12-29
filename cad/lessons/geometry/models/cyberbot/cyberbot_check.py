@@ -141,6 +141,11 @@ def main():
     state("39 EV3 brick", upto(39), [*RESTS, "B-loose", "C-loose"])
     state("45 ports B and C", upto(39), [*RESTS, "B", "C"])
     state("44 front motor", FRONT, ["A-loose"])
+    for name in ("A-loose", "A"):  # Between the inner faces of the bent beams, as far up as the beams reach.
+        rings = leads.lead(BOOK, PARTS, name)[1]
+        side = rings[..., 2][rings[..., 1] > -41]
+        print(f"44 front motor: {name} goes up {.4*(side.min()+20):.1f} mm from the right and {.4*(40-side.max()):.1f} mm from the left bent beam")
+        require(side.min() > -20 and side.max() < 40, "44 front motor", name)
     full = tuple(TURNING)
     ready = state("59 finished", MAIN, ["1", "4", "B", "C", "A"], turning=full)
     charging(ready, MAIN)
@@ -154,9 +159,9 @@ def main():
     waiting = {name: leads.lead(BOOK, PARTS, name)[1:] for name in [*RESTS, "B", "C"]}
     robot = ribbon.scene(solids(upto(45) - FRONT) + [t for rings, plugs in waiting.values() for t in body(rings, plugs)])
     unit, (_, rings, _) = ribbon.scene(solids(FRONT)), leads.lead(BOOK, PARTS, "A-loose")
-    gap = min(min(ribbon.gap(robot, rings - [0, lift, 0]), *(ribbon.gap(unit, other + [0, lift, 0]) for other, _ in waiting.values()))
-              for lift in range(0, 71, 5))
-    print(f"46 front motor: {gap:.2f} mm between the cables, the motor and the robot on the way down")
+    ways = [(0, -lift, 0) for lift in range(0, 71, 5)] + [(ahead, -24, 0) for ahead in range(10, 151, 10)]
+    gap = min(min(ribbon.gap(robot, rings + way), *(ribbon.gap(unit, other - way) for other, _ in waiting.values())) for way in np.array(ways))
+    print(f"46 front motor: {gap:.2f} mm between the cables, the motor and the robot on the way back and down")
     require(gap > .5, "46 front motor")
     seats = ((28, "79", {76, 77, 78, 79, 81}, ()), (28, "81", {76, 77, 78, 79, 81}, ()), (35, "13", early, RESTS), (35, "21", early, RESTS),
              (44, "91", FRONT, ()), (45, "26:B", upto(39), RESTS), (45, "26:C", upto(39), RESTS), (47, "26:A", upto(47), [*RESTS, "B", "C"]),

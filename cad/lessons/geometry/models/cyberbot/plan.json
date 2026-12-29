@@ -606,22 +606,41 @@
    ],
    "text": [
     [
-     "Push a grey axle 3 holes long through the lower round hole of a grey block with four pegs.",
-     "Slide on the grey wheel and a half bush."
+     "Push a grey axle 3 holes long through the lower round hole of a grey block with four pegs, until it is level with the block.",
+     "Slide the grey wheel and a half bush onto the axle, up to the block.",
+     "One hole of the axle still sticks out."
     ],
     [
-     "Skyv en grå aksling på 3 hull gjennom det nederste runde hullet i en grå blokk med fire tapper.",
-     "Sett på det grå hjulet og en halvbøssing."
+     "Skyv en grå aksling på 3 hull gjennom det nederste runde hullet i en grå blokk med fire tapper, til den er jevn med blokken.",
+     "Skyv det grå hjulet og en halvbøssing inn på akslingen, helt inn til blokken.",
+     "Ett hull av akslingen stikker fortsatt ut."
     ],
     [
-     "Вставьте серую ось длиной 3 отверстия в нижнее круглое отверстие серого соединителя с четырьмя штырями.",
-     "Наденьте серое колесо и полувтулку."
+     "Вставьте серую ось длиной 3 отверстия в нижнее круглое отверстие серого соединителя с четырьмя штырями, вровень с соединителем.",
+     "Наденьте на ось серое колесо и полувтулку вплотную к соединителю.",
+     "Ось ещё выступает на одно отверстие."
     ],
     [
-     "Schiebe eine graue Achse, 3 Löcher lang, durch das untere runde Loch eines grauen Blocks mit vier Zapfen.",
-     "Setze das graue Rad und eine Halbbuchse auf."
+     "Schiebe eine graue Achse, 3 Löcher lang, durch das untere runde Loch eines grauen Blocks mit vier Zapfen, bis sie mit dem Block abschließt.",
+     "Schiebe das graue Rad und eine Halbbuchse auf die Achse, bis an den Block.",
+     "Ein Loch der Achse steht noch heraus."
     ]
-   ]
+   ],
+   "detail": {
+    "axis": 46,
+    "show": [
+     48,
+     49,
+     47
+    ],
+    "eye": [
+     -1,
+     0,
+     0
+    ],
+    "overhang": 12,
+    "width": 70
+   }
   },
   {
    "refs": [
@@ -654,19 +673,19 @@
    ],
    "text": [
     [
-     "Slide a second block onto the axle with its lower hole.",
+     "Slide a second block onto the axle with its lower hole, up to the half bush.",
      "The wheel must turn freely."
     ],
     [
-     "Sett en blokk til på akslingen med det nederste hullet.",
+     "Skyv en blokk til inn på akslingen med det nederste hullet, helt inn til halvbøssingen.",
      "Hjulet skal snurre fritt."
     ],
     [
-     "Наденьте на ось второй соединитель нижним отверстием.",
+     "Наденьте на ось второй соединитель нижним отверстием вплотную к полувтулке.",
      "Колесо должно свободно вращаться."
     ],
     [
-     "Setze einen zweiten Block mit dem unteren Loch auf die Achse.",
+     "Schiebe einen zweiten Block mit dem unteren Loch auf die Achse, bis an die Halbbuchse.",
      "Das Rad muss sich frei drehen."
     ]
    ]
@@ -1888,7 +1907,7 @@
      ],
      [
       [
-       60,
+       80,
        -20,
        -50
       ],
@@ -2389,22 +2408,22 @@
    ],
    "text": [
     [
-     "Push the wheel onto the axle, with the deep side of the rim facing outwards.",
+     "Push the wheel onto the axle up to the bush, with the deep side of the rim facing outwards.",
      "Lock it with a second grey bush.",
      "Hub, axle, bushes and wheel turn together."
     ],
     [
-     "Skyv hjulet inn på akslingen, med den dype siden av felgen utover.",
+     "Skyv hjulet inn på akslingen helt inn til bøssingen, med den dype siden av felgen utover.",
      "Lås det med en grå bøssing til.",
      "Nav, aksling, bøssinger og hjul går rundt sammen."
     ],
     [
-     "Наденьте колесо на ось глубокой стороной диска наружу.",
+     "Наденьте колесо на ось вплотную к втулке, глубокой стороной диска наружу.",
      "Закрепите его второй серой втулкой.",
      "Ступица, ось, втулки и колесо вращаются вместе."
     ],
     [
-     "Schiebe das Rad auf die Achse, die tiefe Seite der Felge zeigt nach außen.",
+     "Schiebe das Rad auf der Achse bis an die Buchse, die tiefe Seite der Felge zeigt nach außen.",
      "Sichere es mit einer zweiten grauen Buchse.",
      "Nabe, Achse, Buchsen und Rad drehen sich zusammen."
     ]
@@ -4270,44 +4289,54 @@
     ],
     "loose": [
      [
-      108.5,
-      35.3,
-      27.5
+      145.2,
+      29.1,
+      -17.3
      ],
      [
-      111.4,
-      48.0,
-      18.7
+      115.0,
+      43.0,
+      13.8
      ],
      [
-      88.9,
-      27.2,
-      32.3
+      87.1,
+      15.2,
+      2.1
      ],
      [
-      130.5,
-      -57.6,
-      90.3
+      101.7,
+      -35.2,
+      11.5
      ],
      [
-      89.0,
-      -205.0,
-      81.8
+      100.8,
+      -60.5,
+      62.3
      ],
      [
-      39.3,
-      -221.8,
-      65.8
+      117.6,
+      -74.0,
+      77.1
      ],
      [
-      -7.6,
-      -223.4,
-      61.1
+      121.4,
+      -162.0,
+      85.4
      ],
      [
-      -62.7,
-      -212.6,
-      54.1
+      58.0,
+      -209.9,
+      40.6
+     ],
+     [
+      33.1,
+      -209.2,
+      36.6
+     ],
+     [
+      -59.5,
+      -216.4,
+      54.8
      ]
     ],
     "out": [

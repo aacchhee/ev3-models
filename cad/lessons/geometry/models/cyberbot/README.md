@@ -17,6 +17,7 @@ steps 70–74 show the colour sensor build.
 in the drawings, the two sockets and the points that it passes. `loose` is the
 path while the end at the EV3 brick is still free, `out` the path with the
 EV3 brick beside the motor. The real cables are black. All six are in set 45544.
+Cable A goes up between the two bent beams of the front motor in every step.
 
 | Port | Cable | Colour in the drawings | Step |
 | --- | --- | --- | --- |
