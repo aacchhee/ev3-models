@@ -511,7 +511,15 @@ function printSheet() {
   if (about) {
     const [picture]=el('portrait').children;
     if (picture) figure.append(box('printPicture',paper(picture.firstElementChild)));
-    words.append(paper(el('summary')),paper(el('facts')));
+    const facts=paper(el('facts'));
+    words.append(paper(el('summary')),facts);
+    // On the screen the mark of a guide that is not checked stands beside its name. Paper gets it with the facts.
+    if (!el('unchecked').hidden) {
+      facts.append(versionMark(version,true));
+      const warning=paper(el('unchecked'));
+      warning.className='warning';
+      words.append(warning);
+    }
     if (!el('abilities').hidden) words.append(box('',...paper(el('abilities')).children));
     if (!el('needs').hidden) {
       const needs=paper(el('needs'));
