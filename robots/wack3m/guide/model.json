@@ -239,8 +239,7 @@
     "Наденьте дважды изогнутую балку на ось и синий штифт, нижним концом на ось.\nНаденьте на ось красную балку 11L крайним отверстием.\nНаденьте на конец оси прямой красный соединитель.",
     "Drücke einen doppelt gebogenen Träger auf die Achse und den blauen Stift, den Fuß auf die Achse.\nSchiebe einen roten 11L-Träger mit dem Endloch auf die Achse.\nSchiebe einen geraden roten Verbinder auf das Achsende."
    ],
-   "parts": "32009-0:1 32034-4:1 32525-4:1",
-   "detail": 1
+   "parts": "32009-0:1 32034-4:1 32525-4:1"
   },
   {
    "text": [
@@ -250,7 +249,7 @@
     "Schiebe die Einheit von der Seite an.\nDer doppelt gebogene Träger kommt auf die zwei Stifte am Hebel, der rote Verbinder auf die 6L-Achse.\nDer blaue Stift hinten steckt in Loch 3 des roten 11L-Trägers, vom freien Ende gezählt."
    ],
    "parts": "",
-   "detail": 1
+   "detail": 2
   },
   {
    "text": [
@@ -542,7 +541,7 @@
     "Schiebe den Rahmen von der Seite an das Modell.\nDie 6L-Achse mit dem roten Endverbinder geht durch das obere Kreuzloch des doppelt gebogenen Trägers.\nDie zwei langen blauen Stifte sitzen vorn."
    ],
    "parts": "",
-   "detail": 1
+   "detail": 2
   },
   {
    "text": [
@@ -701,8 +700,7 @@
     "Наденьте спереди с этой стороны дважды изогнутую балку: четыре штифта и ось 9L внизу.\nНаденьте до половины по красной муфте на каждый конец оси.",
     "Drücke vorn auf dieser Seite einen doppelt gebogenen Träger auf: vier Stifte und unten die 9L-Achse.\nSchiebe auf jedes Ende der Achse eine rote Hülse bis zur Hälfte."
    ],
-   "parts": "32009-0:1 59443-4:2",
-   "detail": 1
+   "parts": "32009-0:1 59443-4:2"
   },
   {
    "text": [
@@ -751,7 +749,7 @@
     "Schiebe die Einheit an, ihre 6L-Achse durch den Rahmen in den geraden roten Verbinder.\nDer lange rote Stift kommt in den hinteren doppelt gebogenen Träger."
    ],
    "parts": "",
-   "detail": 1
+   "detail": 2
   },
   {
    "text": [
@@ -903,7 +901,7 @@
     "Drehe das Modell wieder richtig herum.\nSchiebe die Brücke von hinten unter dem Motor an.\nIhre zwei beigen Achsen kommen in die Kreuzlöcher der zwei roten Kreuzblöcke."
    ],
    "parts": "",
-   "detail": 1
+   "detail": 2
   },
   {
    "text": [
@@ -913,7 +911,7 @@
     "Schiebe das erste Feld seitlich an die Mitte.\nRichte zuerst vier Stellen aus: oben die 7L-Achse und den langen blauen Stift, unten die 3L-Achse und die 6L-Achse.\nDrücke dann beide Teile gleichmäßig zusammen."
    ],
    "parts": "",
-   "detail": 1
+   "detail": 4
   },
   {
    "text": [
@@ -1038,8 +1036,7 @@
     "Вставьте синий осевой штифт круглым концом в отверстие 3 балки 9L, считая от оси.\nНаденьте дважды изогнутую балку на ось и этот штифт.\nВставьте длинный красный штифт через её второе снизу отверстие в маленькую Г-образную балку.",
     "Stecke einen blauen Achsstift, rundes Ende zuerst, in Loch 3 des 9L-Trägers, von der Achse gezählt.\nDrücke einen doppelt gebogenen Träger auf die Achse und diesen Stift.\nSchiebe einen langen roten Stift durch sein zweites Loch von unten in den kleinen L-Träger."
    ],
-   "parts": "32009-0:1 32054-4:1 43093-1:1",
-   "detail": 1
+   "parts": "32009-0:1 32054-4:1 43093-1:1"
   },
   {
    "text": [
@@ -1223,7 +1220,7 @@
     "Drehe das Modell wieder richtig herum.\nSchiebe das zweite Feld an die andere Seite der Mitte.\nWie zuvor müssen die 7L-Achse, der lange blaue Stift, die 3L-Achse und die 6L-Achse fluchten."
    ],
    "parts": "",
-   "detail": 2
+   "detail": 5
   },
   {
    "text": [
@@ -1627,7 +1624,8 @@
     "Вставьте две оси 3L узла с панелями в вертикальную балку, в отверстия 1 и 3 сверху.\nПанели смотрят вниз.",
     "Schiebe die zwei 3L-Achsen der Verkleidungseinheit in den senkrechten Träger, in die Löcher 1 und 3 von oben.\nDie Verkleidungen zeigen nach unten."
    ],
-   "parts": ""
+   "parts": "",
+   "detail": 1
   },
   {
    "text": [

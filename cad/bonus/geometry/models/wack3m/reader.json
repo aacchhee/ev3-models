@@ -512,8 +512,7 @@
     "32525-4": 1
    },
    "pictures": [
-    "steps/wack3m-24.png",
-    "steps/wack3m-24a.png"
+    "steps/wack3m-24.png"
    ]
   },
   {
@@ -530,7 +529,8 @@
    "parts": {},
    "pictures": [
     "steps/wack3m-25.png",
-    "steps/wack3m-25a.png"
+    "steps/wack3m-25a.png",
+    "steps/wack3m-25b.png"
    ]
   },
   {
@@ -1131,7 +1131,8 @@
    "parts": {},
    "pictures": [
     "steps/wack3m-55.png",
-    "steps/wack3m-55a.png"
+    "steps/wack3m-55a.png",
+    "steps/wack3m-55b.png"
    ]
   },
   {
@@ -1458,8 +1459,7 @@
     "59443-4": 2
    },
    "pictures": [
-    "steps/wack3m-72.png",
-    "steps/wack3m-72a.png"
+    "steps/wack3m-72.png"
    ]
   },
   {
@@ -1557,7 +1557,8 @@
    "parts": {},
    "pictures": [
     "steps/wack3m-77.png",
-    "steps/wack3m-77a.png"
+    "steps/wack3m-77a.png",
+    "steps/wack3m-77b.png"
    ]
   },
   {
@@ -1859,7 +1860,8 @@
    "parts": {},
    "pictures": [
     "steps/wack3m-93.png",
-    "steps/wack3m-93a.png"
+    "steps/wack3m-93a.png",
+    "steps/wack3m-93b.png"
    ]
   },
   {
@@ -1876,7 +1878,10 @@
    "parts": {},
    "pictures": [
     "steps/wack3m-94.png",
-    "steps/wack3m-94a.png"
+    "steps/wack3m-94a.png",
+    "steps/wack3m-94b.png",
+    "steps/wack3m-94c.png",
+    "steps/wack3m-94d.png"
    ]
   },
   {
@@ -2133,8 +2138,7 @@
     "43093-1": 1
    },
    "pictures": [
-    "steps/wack3m-107.png",
-    "steps/wack3m-107a.png"
+    "steps/wack3m-107.png"
    ]
   },
   {
@@ -2504,7 +2508,10 @@
    "pictures": [
     "steps/wack3m-126.png",
     "steps/wack3m-126a.png",
-    "steps/wack3m-126b.png"
+    "steps/wack3m-126b.png",
+    "steps/wack3m-126c.png",
+    "steps/wack3m-126d.png",
+    "steps/wack3m-126e.png"
    ]
   },
   {
@@ -3322,7 +3329,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/wack3m-169.png"
+    "steps/wack3m-169.png",
+    "steps/wack3m-169a.png"
    ]
   },
   {
