@@ -13,6 +13,7 @@ import batteries
 import count_guide
 from guidefiles import Titles
 from checks import verify
+from finish import detail_files
 from step_plan import load, reader
 
 SAVED = ROOT / 'robots/gyro-boy/guide'
@@ -38,7 +39,7 @@ def data(plan, parts):
     doc = reader(plan, parts)
     for step, row in zip(plan['steps'], doc['steps'], strict=True):
         if step['id'] in plan['sections']:
-            row['detail'] = 1
+            row['detail'] = plan['separate'].get(step['id'], 1)
         row['page'], *extra = source_pages(plan['pages'][step['id']])
         if extra:
             row['extraPages'] = extra
@@ -101,6 +102,9 @@ def publication(plan, doc):
           'including the pack. Reserve four 25 cm, two 35 cm and one 50 cm cable.',
           'The drawings use coloured lines to distinguish the black cables.',
           'From step 66 a helper holds the robot upright while you work.',
+          'Charge the pack in the finished robot, through the socket below ports 1 to 4.',
+          'Push cables 2 and 3 aside first. If the hanging tread link from step 101 is',
+          'in the way, unclip it and clip it back on afterwards.',
           '', f'![Gyro Boy]({LINK}cover.webp)', '', doc['credit'][0], '',
           f'[LEGO guide]({manual}) · [Credits](CREDITS.md) · [Drawing licence]({doc["license"]})',
           '· [Parts](PARTS.md) · [Rebuild and check](README.md)', '']
@@ -116,8 +120,9 @@ def publication(plan, doc):
             chapter = last['title']
             md.extend([f'## {chapter[0]}', '', 'These steps are our own. They add no parts.', ''])
         image = f'![{i}]({LINK}{i}.webp)'
-        if row.get('detail'):
-            image += f'\n\n![{i} · +]({LINK}{i}-d.webp)'
+        files = detail_files(i, row.get('detail', 0))
+        for j, file in enumerate(files, 1):
+            image += f'\n\n![{i} · +{j if len(files) > 1 else ""}]({LINK}{file})'
         links = [f'[LEGO {page}]({manual}#page={page})'
                  for page in [row['page'], *row.get('extraPages', [])] if page]
         source = [' · '.join(links), ''] if links else []
@@ -147,8 +152,7 @@ def routine_inputs(folder, plan, parts, doc):
             lines.extend(parts[key] for key in step['refs'])
             tray = {k: int(n) for k, n in (x.split(':') for x in entry['parts'].split())}
             pictures = [str(SAVED / f'{i+1}.webp')]
-            if entry.get('detail'):
-                pictures.append(str(SAVED / f'{i+1}-d.webp'))
+            pictures.extend(str(SAVED / file) for file in detail_files(i+1, entry.get('detail', 0)))
             boxes.append(dict(text=entry['text'], parts=tray, pictures=pictures))
         exceptions = []
         for e in json.loads((HERE / 'joint-exceptions.json').read_text()):
@@ -185,7 +189,7 @@ def main():
         if doc != json.loads((SAVED / 'model.json').read_text(encoding='utf8')):
             raise ValueError('Reader differs from plan')
         files = {'model.json', 'cover.webp'} | {f'{i}.webp' for i in range(1, len(doc['steps'])+1)}
-        files.update(f'{i}-d.webp' for i, s in enumerate(doc['steps'], 1) if s.get('detail'))
+        files.update(file for i, s in enumerate(doc['steps'], 1) for file in detail_files(i, s.get('detail', 0)))
         if {p.name for p in SAVED.iterdir()} != files:
             raise ValueError('Reader pictures do not match step list')
     elif not args.only:

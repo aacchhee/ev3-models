@@ -1178,23 +1178,27 @@
 
 **EN**
 
-1. Hold the front motor one hole too high, slide it back over the sensors and press it down: the four lower pegs go into the corner connectors.
+1. Slide the front motor back over the sensors, one hole too high.
 2. Hold both sensors from below with your other hand.
+3. Press the motor down: the four lower pegs go into the corner connectors.
 
 **NB**
 
-1. Hold frontmotoren ett hull for høyt, skyv den bakover over sensorene og trykk den ned: De fire nederste tappene går inn i hjørnekoblingene.
+1. Skyv frontmotoren bakover over sensorene, ett hull for høyt.
 2. Hold begge sensorene nedenfra med den andre hånden.
+3. Trykk motoren ned: De fire nederste tappene går inn i hjørnekoblingene.
 
 **RU**
 
-1. Держите передний мотор на одно отверстие выше, сдвиньте его назад над датчиками и нажмите вниз: четыре нижних штыря входят в угловые соединители.
+1. Сдвиньте передний мотор назад над датчиками, держа его на одно отверстие выше.
 2. Другой рукой поддержите снизу оба датчика.
+3. Нажмите на мотор вниз: четыре нижних штыря войдут в угловые соединители.
 
 **DE**
 
-1. Halte den vorderen Motor ein Loch zu hoch, schiebe ihn über den Sensoren nach hinten und drücke ihn nach unten: Die vier unteren Zapfen gehen in die Eckverbinder.
-2. Halte dabei mit der anderen Hand beide Sensoren von unten.
+1. Schiebe den vorderen Motor ein Loch zu hoch über den Sensoren nach hinten.
+2. Halte mit der anderen Hand beide Sensoren von unten.
+3. Drücke den Motor nach unten: Die vier unteren Zapfen gehen in die Eckverbinder.
 
 
 

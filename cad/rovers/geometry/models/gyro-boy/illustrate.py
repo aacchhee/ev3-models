@@ -16,7 +16,7 @@ import leads
 from lead_tray import add_leads
 from step_plan import load
 from generate import select_steps
-from finish import trim
+from finish import detail_files, framed, trim
 
 
 def moulded(library, rows):
@@ -137,15 +137,28 @@ def plugs(spec, parts, dest, plan, W, H):
         items.append((name, route['colour'], np.eye(4), np.zeros(3)))
         # From the tip of the housing to just outside the socket mouth.
         arrows.append((pose[:3, 3] + (spec['pull'] - 21) * out, pose[:3, 3] + 10 * out))
-        ends += [pose[:3, 3] - 12 * out, pose[:3, 3] + (spec['pull'] + 40) * out]
+        ends += [pose[:3, 3] - 12 * out, pose[:3, 3] + (spec['pull'] + spec.get('tail', 40)) * out]
     flat = np.array(ends) @ draw.camera(spec['eye']).T
     lo, hi = flat[:, :2].min(0) - spec['margin'], flat[:, :2].max(0) + spec['margin']
     return draw.step(dest, None, [parts[k] for k in spec['parts']], items, spec['eye'], boxparts=[],
                      focus=(lo, hi), arrows=arrows, W=W, H=H, tags=spec.get('tags', []))
 
 
+def cropped(items, view, up, height=560, edge=8):
+    """A window onto the finished joint. The edge keeps outlines from wrapping round the crop."""
+    middle = (draw.camera(view['eye'], up) @ view['centre'])[:2]
+    span = np.array(view['span'], float)
+    zoom = height / (2 * span[1])
+    W, H = (np.rint(2 * span * zoom) + 2 * edge).astype(int)
+    pixels, _ = draw.raster(items, view['eye'], W, H, (*(middle - span - edge / zoom), zoom), 2, up)
+    return Image.fromarray(pixels[edge:-edge, edge:-edge].astype(np.uint8))
+
+
 def section(spec, parts, dest, plan):
-    """Section through the final seated axle, or a pair of contrasting rim views."""
+    """Section through the final seated axle, or a pair of contrasting rim views.
+
+    Different views come back as pictures of their own, right and wrong ways in one picture.
+    """
     size = (860, 388)
     image = Image.new('RGB', size, 'white')
     if spec['type'] in ('loop', 'parked'):
@@ -164,15 +177,13 @@ def section(spec, parts, dest, plan):
                               boxparts=[], cables=wires(plan, parts, ['C']),
                               focus=(middle-span, middle+span), W=850, H=550)
             if 'ends' in spec:
-                # Both plugs of the 50 cm lead below its return loop.
-                sheet = Image.new('RGB', (850, 960), 'white')
-                sheet.paste(image)
+                # The return loop, then both plugs of the 50 cm lead close up. A third picture
+                # would narrow the drawing in every step of the guide.
+                pair = Image.new('RGB', (960, 440), 'white')
                 for i, view in enumerate(spec['ends']):
-                    sheet.paste(plugs({**spec, **view}, parts, dest, plan, 415, 390), (435*i, 570))
-                lines = ImageDraw.Draw(sheet)
-                lines.line((24, 560, 826, 560), fill=(201, 216, 229), width=3)
-                lines.line((425, 582, 425, 936), fill=(201, 216, 229), width=3)
-                image = sheet
+                    pair.paste(plugs({**spec, **view}, parts, dest, plan, 470, 440), (490*i, 0))
+                ImageDraw.Draw(pair).line((480, 0, 480, 440), fill=(201, 216, 229), width=3)
+                return [framed(image), framed(pair)]
         size = image.size
     elif spec['type'] == 'plug':
         image = plugs(spec, parts, dest, plan, 1000, 640)
@@ -240,11 +251,10 @@ def section(spec, parts, dest, plan):
                           W=1000, H=665, rings=rings, arrows=arrows)
         size = image.size
     elif spec['type'] == 'fit':
+        # Look between the fork's prongs, then through the aligned cross socket. Draw all
+        # parts in place by now, so that a filled hole never looks free, and crop to the joint.
         items = [(*parts[k], k in spec['new']) for k in spec['parts']]
-        # Look between the fork's prongs, then through the aligned cross socket.
-        for i, view in enumerate(('face', 'eye')):
-            inset = draw.straight(items, spec[view], 415, 364, up=spec['up'])
-            image.paste(inset, (12 + 420*i, 12))
+        return [framed(cropped(items, view, spec['up'])) for view in spec['views']]
     elif spec['type'] == 'turned':
         # The pins fit either way round. Compare the seated part with a half turn about them.
         name, colour, matrix = parts[spec['new']]
@@ -356,10 +366,7 @@ def section(spec, parts, dest, plan):
                 rings.append(((90*side, 0, z), axis, key))
             hub = draw.step(dest, None, [motor], [], axis, boxparts=[], rings=rings,
                             focus=([-33, -33], [33, 33]), W=508, H=508)
-            holder = Image.new('RGB', (1384, 532), 'white')
-            holder.paste(image, (0, 72))
-            holder.paste(hub, (864, 12))
-            image, size = holder, holder.size
+            return [framed(image), framed(hub)]
         if spec.get('compare'):
             # Compare the two ends in the same projection as the seated pins.
             holder = Image.new('RGB', (size[0]+360, size[1]), 'white')
@@ -382,7 +389,7 @@ def section(spec, parts, dest, plan):
             image, size = holder, holder.size
     ImageDraw.Draw(image).rounded_rectangle((2, 2, size[0]-3, size[1]-3), 14,
                                            outline=(120, 200, 165), width=4)
-    image.save(dest, quality=91, method=4)
+    return [image]
 
 
 def wrist_ends(part):
@@ -427,7 +434,11 @@ def render(folder, numbers):
         frame = frames[n - 1]
         step = frame.step
         if spec := plan['sections'].get(step['id']):
-            section(spec, parts, folder / f'{n}-d.webp', plan)
+            views = section(spec, parts, folder / f'{n}-d.webp', plan)
+            if len(views) != plan['separate'].get(step['id'], 1):
+                raise ValueError(f'{step["id"]} has {len(views)} close-ups')
+            for file, view in zip(detail_files(n, len(views)), views):
+                view.save(folder / file, quality=91, method=4)
         if sections_only:
             continue
         dest = folder / f'{n}.webp'

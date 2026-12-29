@@ -5,6 +5,9 @@ Build the stand separately. Count 48 pieces for the stand and 235 for the robot,
 including the pack. Reserve four 25 cm, two 35 cm and one 50 cm cable.
 The drawings use coloured lines to distinguish the black cables.
 From step 66 a helper holds the robot upright while you work.
+Charge the pack in the finished robot, through the socket below ports 1 to 4.
+Push cables 2 and 3 aside first. If the hanging tread link from step 101 is
+in the way, unclip it and clip it back on afterwards.
 
 ![Gyro Boy](../../../../../robots/gyro-boy/guide/cover.webp)
 
@@ -462,7 +465,9 @@ Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC 
 
 ![48](../../../../../robots/gyro-boy/guide/48.webp)
 
-![48 · +](../../../../../robots/gyro-boy/guide/48-d.webp)
+![48 · +1](../../../../../robots/gyro-boy/guide/48-d.webp)
+
+![48 · +2](../../../../../robots/gyro-boy/guide/48-d2.webp)
 
 1. Turn the red hub so two round holes sit directly left and right of the cross.
 2. Align both pins and the axle.
@@ -620,7 +625,9 @@ Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC 
 
 ![64](../../../../../robots/gyro-boy/guide/64.webp)
 
-![64 · +](../../../../../robots/gyro-boy/guide/64-d.webp)
+![64 · +1](../../../../../robots/gyro-boy/guide/64-d.webp)
+
+![64 · +2](../../../../../robots/gyro-boy/guide/64-d2.webp)
 
 1. Turn the red hub so two round holes sit directly left and right of the cross.
 2. Align both pins and the axle.
@@ -1689,7 +1696,9 @@ Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC 
 
 ![169](../../../../../robots/gyro-boy/guide/169.webp)
 
-![169 · +](../../../../../robots/gyro-boy/guide/169-d.webp)
+![169 · +1](../../../../../robots/gyro-boy/guide/169-d.webp)
+
+![169 · +2](../../../../../robots/gyro-boy/guide/169-d2.webp)
 
 1. Lower the sensor fork from above, one prong on each side of the short beam.
 2. Align both holes with the free cross hole.
@@ -1948,7 +1957,9 @@ Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC 
 
 ![195](../../../../../robots/gyro-boy/guide/195.webp)
 
-![195 · +](../../../../../robots/gyro-boy/guide/195-d.webp)
+![195 · +1](../../../../../robots/gyro-boy/guide/195-d.webp)
+
+![195 · +2](../../../../../robots/gyro-boy/guide/195-d2.webp)
 
 1. Lower the sensor fork from above, one prong on each side of the short beam.
 2. Align both holes with the free cross hole.
@@ -2001,7 +2012,9 @@ Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC 
 
 ![200](../../../../../robots/gyro-boy/guide/200.webp)
 
-![200 · +](../../../../../robots/gyro-boy/guide/200-d.webp)
+![200 · +1](../../../../../robots/gyro-boy/guide/200-d.webp)
+
+![200 · +2](../../../../../robots/gyro-boy/guide/200-d2.webp)
 
 1. Push the 50 cm cable straight into the medium motor until the latch clicks.
 2. Loop it behind the EV3 and under the rubber link from step 110, clear of the red button and wheels.
@@ -2041,10 +2054,12 @@ These steps are our own. They add no parts.
 
 ![203](../../../../../robots/gyro-boy/guide/203.webp)
 
-![203 · +](../../../../../robots/gyro-boy/guide/203-d.webp)
+![203 · +1](../../../../../robots/gyro-boy/guide/203-d.webp)
+
+![203 · +2](../../../../../robots/gyro-boy/guide/203-d2.webp)
 
 1. Follow these steps only to change AA batteries.
-2. The rechargeable battery is charged in the finished robot. If the tread link from step 101 is in the way, unclip it and clip it back on afterwards.
+2. The rechargeable battery is charged in the finished robot, as the overview explains.
 3. Switch off the EV3.
 4. Unplug A, C, D, 2 and 3 from it.
 

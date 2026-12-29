@@ -517,7 +517,7 @@
     "Drehe die rote Nabe, bis zwei runde Löcher direkt links und rechts neben dem Kreuz liegen.\nRichte beide Stifte und die Achse aus.\nDrücke das Rad an und prüfe, ob es frei läuft."
    ],
    "parts": "",
-   "detail": 1,
+   "detail": 2,
    "page": 27
   },
   {
@@ -683,7 +683,7 @@
     "Drehe die rote Nabe, bis zwei runde Löcher direkt links und rechts neben dem Kreuz liegen.\nRichte beide Stifte und die Achse aus.\nDrücke das Rad an und prüfe, ob es frei läuft."
    ],
    "parts": "",
-   "detail": 1,
+   "detail": 2,
    "page": 37
   },
   {
@@ -1815,7 +1815,7 @@
     "Senke die Sensorgabel von oben mit je einer Zinke auf jeder Seite des kurzen Balkens.\nRichte beide Löcher am freien Kreuzloch aus."
    ],
    "parts": "",
-   "detail": 1,
+   "detail": 2,
    "page": 96
   },
   {
@@ -2102,7 +2102,7 @@
     "Senke die Sensorgabel von oben mit je einer Zinke auf jeder Seite des kurzen Balkens.\nRichte beide Löcher am freien Kreuzloch aus."
    ],
    "parts": "",
-   "detail": 1,
+   "detail": 2,
    "page": 112
   },
   {
@@ -2158,7 +2158,7 @@
     "Stecke das 50 cm lange Kabel gerade in den mittleren Motor, bis die Rastnase klickt.\nFühre die Schlaufe hinter den EV3 und unter das Gummiglied aus Schritt 110, weg vom roten Knopf und den Rädern.\nSchließe C an und halte beide Kabelenden gerade."
    ],
    "parts": "",
-   "detail": 1,
+   "detail": 2,
    "page": 116
   },
   {
@@ -2188,15 +2188,15 @@
   },
   {
    "text": [
-    "Follow these steps only to change AA batteries.\nThe rechargeable battery is charged in the finished robot. If the tread link from step 101 is in the way, unclip it and clip it back on afterwards.\nSwitch off the EV3.\nUnplug A, C, D, 2 and 3 from it.",
-    "Følg disse trinnene bare når du skal bytte AA-batterier.\nDet oppladbare batteriet lades i den ferdige roboten. Er belteleddet fra trinn 101 i veien, klipser du det av og setter det på igjen etterpå.\nSlå av EV3.\nTrekk ut A, C, D, 2 og 3 fra EV3.",
-    "Эти шаги нужны только для замены батареек AA.\nАккумулятор заряжают прямо в готовом роботе. Если мешает звено гусеницы из шага 101, отстегните его, а после зарядки пристегните обратно.\nВыключите EV3.\nОтсоедините от него A, C, D, 2 и 3.",
-    "Folge diesen Schritten nur, um AA-Batterien zu wechseln.\nDer Akku wird im fertigen Roboter geladen. Ist das Kettenglied aus Schritt 101 im Weg, klipse es ab und danach wieder an.\nSchalte den EV3 aus.\nZiehe A, C, D, 2 und 3 vom EV3 ab."
+    "Follow these steps only to change AA batteries.\nThe rechargeable battery is charged in the finished robot, as the overview explains.\nSwitch off the EV3.\nUnplug A, C, D, 2 and 3 from it.",
+    "Følg disse trinnene bare når du skal bytte AA-batterier.\nDet oppladbare batteriet lades i den ferdige roboten, slik oversikten forklarer.\nSlå av EV3.\nTrekk ut A, C, D, 2 og 3 fra EV3.",
+    "Эти шаги нужны только для замены батареек AA.\nАккумулятор заряжают прямо в готовом роботе, как описано в обзоре.\nВыключите EV3.\nОтсоедините от него A, C, D, 2 и 3.",
+    "Folge diesen Schritten nur, um AA-Batterien zu wechseln.\nDer Akku wird im fertigen Roboter geladen, wie im Überblick erklärt.\nSchalte den EV3 aus.\nZiehe A, C, D, 2 und 3 vom EV3 ab."
    ],
    "parts": "",
    "optional": 1,
    "page": 0,
-   "detail": 1
+   "detail": 2
   },
   {
    "text": [
