@@ -138,7 +138,7 @@ def tray(parts, cables={}):
 
 
 # Cables and sections of a legacy plan. The model's own script draws them.
-LEADS = {"routes", "fixedRoutes", "tags", "sockets", "detail", "carried", "pale"}
+LEADS = {"routes", "fixedRoutes", "tags", "sockets", "detail", "details", "lid", "carried", "pale"}
 
 
 def check(plan, total, without=()):
@@ -654,7 +654,7 @@ def main():
     if stable:
         add_routes(source, book.get("routes", {}), book.get("routeEnds"), {ref+1: row for ref, row in parts.items()}, book.get("flat"))
     if cover:
-        full = routed(full, cover.get("routes", []))
+        full = routed(full, cover.get("routes", []), book.get("routes"))
         render([[str(folder / f"{a.model}.png"), cover["eye"], full, 0, False, [], False, [], None, 720]], source)
     if a.views:
         return pick(plan, [j[:7] for j in jobs], folder, prepare.BUILD / f"{a.model}-cad.json", known if a.keep else {})
@@ -731,9 +731,9 @@ def draw(jobs, plan, parts, sights, known, library, folder, source, routes=None)
             from lesson import routed
             # Fade cables that stay as they are in this step.
             fixed = step.get("fixedRoutes", [])
-            rows = routed(rows[:before], fixed) + rows[before:]
+            rows = routed(rows[:before], fixed, routes) + rows[before:]
             before += len(fixed)
-            rows = routed(rows, [route for route in step["routes"] if route not in fixed])
+            rows = routed(rows, [route for route in step["routes"] if route not in fixed], routes)
             if not new and step.get("away"):
                 before = len(rows) - len(step["routes"]) + len(fixed)
             # Keep the same cable poses and fading in a second view or a locator.
@@ -763,7 +763,8 @@ def draw(jobs, plan, parts, sights, known, library, folder, source, routes=None)
             said = ", close-up"+("" if corner(folder/file, picture, found["grid"]) else " without room for the whole robot")
         panels = [framed(read(small["second"])[0])] if "second" in small else []
         if "right" in small: panels += compare(small["right"], small["wrong"])
-        if detail := plan[n-1].get("detail"):
+        step = plan[n-1]
+        for detail in ([step["detail"]] if step.get("detail") else []) + step.get("details", []):
             from cutaway import cutaway
             panels.append(framed(cutaway(library, parts, detail)))
         panels += [framed(p) for p in plan[n-1].get("panels", [])]
