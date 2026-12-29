@@ -11839,9 +11839,9 @@
       "page": 90,
       "refs": [],
       "eye": [
-        -0.83,
-        -0.76,
-        -1
+        0.75,
+        -0.62,
+        -0.9
       ],
       "text": [
         [
@@ -11851,7 +11851,7 @@
         ],
         [
           "Sett den røde bryteren på kanal 1 for eksempelprogrammet.",
-          "Hold fjernkontrollen bak roboten med den svarte enden mot sensoren.",
+          "Hold fjernkontrollen bak roboten med den svarte enden mot den bakre sensoren.",
           "Hold hendene unna de roterende armene."
         ],
         [
