@@ -948,10 +948,10 @@ def lead(page, eye, length, text):
 
 for s, port, page in ((-1, 'B', 68), (1, 'C', 68)):
     lead(page, RL, '35 cm', words("""
-Run a 35 cm cable from {0} over the EV3. Pass it beside the grey frame to the {1} motor. The new cable is black.
-Før en 35 cm-kabel fra {0} over EV3. Før den langs den grå rammen til {1} motor. Den nye kabelen er svart.
-Проведите кабель 35 см от {0} над EV3. Проложите его рядом с серой рамой к {1} мотору. Новый кабель выделен чёрным.
-Führe ein 35-cm-Kabel von {0} über den EV3. Führe es neben dem grauen Rahmen zum {1} Motor. Das neue Kabel ist schwarz.
+Run a 35 cm cable from {0} over the EV3. Pass it beside the grey frame to the {1} motor. Connected cables look pale or are left out.
+Før en 35 cm-kabel fra {0} over EV3. Før den langs den grå rammen til {1} motor. Tilkoblede kabler er bleke eller skjult.
+Проведите кабель 35 см от {0} над EV3. Проложите его рядом с серой рамой к {1} мотору. Подключённые кабели показаны бледно или скрыты.
+Führe ein 35-cm-Kabel von {0} über den EV3. Führe es neben dem grauen Rahmen zum {1} Motor. Angeschlossene Kabel sind blass oder ausgeblendet.
 """, (port,)*4, {1: ('right', 'høyre', 'правому', 'rechten'), -1: ('left', 'venstre', 'левому', 'linken')}[s]))
 lead(69, [-1, -.35, -.45], '25 cm', """
 Plug a 25 cm cable into the touch sensor under the robot. Run it up through the grey frame to port 1, nearest the USB side.
@@ -1088,10 +1088,10 @@ pin(0, *low(14), 'x', 6558)
 pin(0, *low(16, 4), 'x', 4519, G)
 
 stage(78, 78, RR, """
-Slide the bush onto the 5L axle. Fit the 13L beam on the blue pin. Push a blue pin through the slot, short end first. Fit the 7L beam on this pin, hole 4 on the 3L axle.
-Skyv bøssingen på 5L-akselen. Sett 13L-bjelken på den blå pinnen. Skyv en blå pinne gjennom sporet, kort ende først. Sett 7L-bjelken på denne pinnen, hull 4 på 3L-akselen.
-Наденьте втулку на ось 5L. Наденьте балку 13L на синий штифт. Вставьте в прорезь синий штифт коротким концом. Наденьте на него балку 7L, отверстием 4 на ось 3L.
-Schiebe die Buchse auf die 5L-Achse. Setze den 13L-Träger auf den blauen Stift. Schiebe einen blauen Stift durch den Schlitz, kurzes Ende zuerst. Setze den 7L-Träger auf diesen Stift, Loch 4 auf die 3L-Achse.
+Fit the bush on the 5L axle and the 13L beam on the blue pin. Push a blue pin through the slot, short end first. Fit the 7L beam on this pin, hole 4 on the 3L axle.
+Sett bøssingen på 5L-akselen og 13L-bjelken på den blå pinnen. Skyv en blå pinne gjennom sporet, kort ende først. Sett 7L-bjelken på denne pinnen, hull 4 på 3L-akselen.
+Наденьте втулку на ось 5L и балку 13L на синий штифт. Вставьте в прорезь синий штифт коротким концом. Наденьте на него балку 7L, отверстием 4 на ось 3L.
+Stecke die Buchse auf die 5L-Achse und den 13L-Träger auf den blauen Stift. Schiebe einen blauen Stift durch den Schlitz, kurzes Ende zuerst. Setze den 7L-Träger auf diesen Stift, Loch 4 auf die 3L-Achse.
 """, MORE)
 way(112)
 place(3713, R, 0, *low(8), 'yz')
@@ -1970,7 +1970,7 @@ Trykk på låsene og trekk alle fem kablene ut av EV3. Legg de løse endene til 
 Drücke die Riegel und ziehe alle fünf Kabel aus dem EV3. Lege die losen Enden zur Seite.
 """)
 reverse_view(162, [.41, -.77, -.49], 80)
-# Hide the crest so all three motor plug latches are visible.
+# Show the three motor plugs from below, clear of the crest.
 DETAILS[162].append(([.04, .67, .63], [brick-1, 22, 26, 303], count(), count()))
 CLOSE["162b"] = 80
 stage(67, 67, RR, """
@@ -2077,5 +2077,5 @@ reverse_view(85, [-.6, 1.4, -.7], 80)
 reverse_view(86, [.41, .77, .49], 0)
 reverse_view(156, [1, -.55, -1], 80)
 # Show both ends of the infrared cable without the side panels and legs.
-DETAILS[156].append(([1, -.38, -.48], [brick-1, 372], count(), count()))
+DETAILS[156].append(([1, -.12, -.18], [brick-1, 372], count(), count()))
 CLOSE["156b"] = 75

@@ -1220,13 +1220,13 @@ LEGO MINDSTORMS EV3 · 31313 · Lasse S. Lauesen · [PDF](https://www.lego.com/c
 
 [PDF 68](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf#page=68) · 1 × 35 cm
 
-**EN** · Run a 35 cm cable from B over the EV3. Pass it beside the grey frame to the left motor. The new cable is black.
+**EN** · Run a 35 cm cable from B over the EV3. Pass it beside the grey frame to the left motor. Connected cables look pale or are left out.
 
-**NB** · Før en 35 cm-kabel fra B over EV3. Før den langs den grå rammen til venstre motor. Den nye kabelen er svart.
+**NB** · Før en 35 cm-kabel fra B over EV3. Før den langs den grå rammen til venstre motor. Tilkoblede kabler er bleke eller skjult.
 
-**RU** · Проведите кабель 35 см от B над EV3. Проложите его рядом с серой рамой к левому мотору. Новый кабель выделен чёрным.
+**RU** · Проведите кабель 35 см от B над EV3. Проложите его рядом с серой рамой к левому мотору. Подключённые кабели показаны бледно или скрыты.
 
-**DE** · Führe ein 35-cm-Kabel von B über den EV3. Führe es neben dem grauen Rahmen zum linken Motor. Das neue Kabel ist schwarz.
+**DE** · Führe ein 35-cm-Kabel von B über den EV3. Führe es neben dem grauen Rahmen zum linken Motor. Angeschlossene Kabel sind blass oder ausgeblendet.
 
 ![DINOR3X · 83](steps/dinor3x-83.png)
 
@@ -1236,13 +1236,13 @@ LEGO MINDSTORMS EV3 · 31313 · Lasse S. Lauesen · [PDF](https://www.lego.com/c
 
 [PDF 68](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf#page=68) · 1 × 35 cm
 
-**EN** · Run a 35 cm cable from C over the EV3. Pass it beside the grey frame to the right motor. The new cable is black.
+**EN** · Run a 35 cm cable from C over the EV3. Pass it beside the grey frame to the right motor. Connected cables look pale or are left out.
 
-**NB** · Før en 35 cm-kabel fra C over EV3. Før den langs den grå rammen til høyre motor. Den nye kabelen er svart.
+**NB** · Før en 35 cm-kabel fra C over EV3. Før den langs den grå rammen til høyre motor. Tilkoblede kabler er bleke eller skjult.
 
-**RU** · Проведите кабель 35 см от C над EV3. Проложите его рядом с серой рамой к правому мотору. Новый кабель выделен чёрным.
+**RU** · Проведите кабель 35 см от C над EV3. Проложите его рядом с серой рамой к правому мотору. Подключённые кабели показаны бледно или скрыты.
 
-**DE** · Führe ein 35-cm-Kabel von C über den EV3. Führe es neben dem grauen Rahmen zum rechten Motor. Das neue Kabel ist schwarz.
+**DE** · Führe ein 35-cm-Kabel von C über den EV3. Führe es neben dem grauen Rahmen zum rechten Motor. Angeschlossene Kabel sind blass oder ausgeblendet.
 
 ![DINOR3X · 84](steps/dinor3x-84.png)
 
@@ -1436,13 +1436,13 @@ LEGO MINDSTORMS EV3 · 31313 · Lasse S. Lauesen · [PDF](https://www.lego.com/c
 
 [PDF 78](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf#page=78) · 1 × `32524:0` · 1 × `3713:4` · 1 × `41239:0` · 1 × `6558:1`
 
-**EN** · Slide the bush onto the 5L axle. Fit the 13L beam on the blue pin. Push a blue pin through the slot, short end first. Fit the 7L beam on this pin, hole 4 on the 3L axle.
+**EN** · Fit the bush on the 5L axle and the 13L beam on the blue pin. Push a blue pin through the slot, short end first. Fit the 7L beam on this pin, hole 4 on the 3L axle.
 
-**NB** · Skyv bøssingen på 5L-akselen. Sett 13L-bjelken på den blå pinnen. Skyv en blå pinne gjennom sporet, kort ende først. Sett 7L-bjelken på denne pinnen, hull 4 på 3L-akselen.
+**NB** · Sett bøssingen på 5L-akselen og 13L-bjelken på den blå pinnen. Skyv en blå pinne gjennom sporet, kort ende først. Sett 7L-bjelken på denne pinnen, hull 4 på 3L-akselen.
 
-**RU** · Наденьте втулку на ось 5L. Наденьте балку 13L на синий штифт. Вставьте в прорезь синий штифт коротким концом. Наденьте на него балку 7L, отверстием 4 на ось 3L.
+**RU** · Наденьте втулку на ось 5L и балку 13L на синий штифт. Вставьте в прорезь синий штифт коротким концом. Наденьте на него балку 7L, отверстием 4 на ось 3L.
 
-**DE** · Schiebe die Buchse auf die 5L-Achse. Setze den 13L-Träger auf den blauen Stift. Schiebe einen blauen Stift durch den Schlitz, kurzes Ende zuerst. Setze den 7L-Träger auf diesen Stift, Loch 4 auf die 3L-Achse.
+**DE** · Stecke die Buchse auf die 5L-Achse und den 13L-Träger auf den blauen Stift. Schiebe einen blauen Stift durch den Schlitz, kurzes Ende zuerst. Setze den 7L-Träger auf diesen Stift, Loch 4 auf die 3L-Achse.
 
 ![DINOR3X · 97](steps/dinor3x-97.png)
 

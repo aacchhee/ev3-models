@@ -390,9 +390,9 @@
 0 // 82 | PDF 67-67 | Fit the rechargeable battery or 6 AA batteries. Face the screen towards the head. Press the EV3 down onto all four pins.
 1 15 0 -140 0 1 0 0 0 1 0 0 0 1 95646.dat
 0 STEP
-0 // 83 | PDF 68-68 | Run a 35 cm cable from B over the EV3. Pass it beside the grey frame to the left motor. The new cable is black.
+0 // 83 | PDF 68-68 | Run a 35 cm cable from B over the EV3. Pass it beside the grey frame to the left motor. Connected cables look pale or are left out.
 0 STEP
-0 // 84 | PDF 68-68 | Run a 35 cm cable from C over the EV3. Pass it beside the grey frame to the right motor. The new cable is black.
+0 // 84 | PDF 68-68 | Run a 35 cm cable from C over the EV3. Pass it beside the grey frame to the right motor. Connected cables look pale or are left out.
 0 STEP
 0 // 85 | PDF 69-70 | Plug a 25 cm cable into the touch sensor under the robot. Run it up through the grey frame to port 1, nearest the USB side.
 0 STEP
@@ -446,7 +446,7 @@
 1 1 0 175.427455 -371.571479 1 0 0 0 1 0 0 0 1 6558.dat
 1 71 0 165.753812 -460.489535 1 0 0 0 1 0 0 0 1 4519.dat
 0 STEP
-0 // 97 | PDF 78-78 | Slide the bush onto the 5L axle. Fit the 13L beam on the blue pin. Push a blue pin through the slot, short end first. Fit the 7L beam on this pin, hole 4 on the 3L axle.
+0 // 97 | PDF 78-78 | Fit the bush on the 5L axle and the 13L beam on the blue pin. Push a blue pin through the slot, short end first. Fit the 7L beam on this pin, hole 4 on the 3L axle.
 1 4 0 74.529974 -306.612274 0 0 1 1 0 0 0 1 0 3713.dat
 1 0 0 59.713728 -339.78574 0 1 0 0.264881 0 0.964281 0.964281 0 -0.264881 41239.dat
 1 0 0 165.753812 -460.489535 0 1 0 0.961744 0 -0.273951 -0.273951 0 -0.961744 32524.dat
