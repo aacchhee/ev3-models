@@ -3,8 +3,8 @@
     "model": "droidbot-model-c/model.ldr",
     "finding": "solid-plastic",
     "placements": [
-      199,
-      202
+      177,
+      178
     ],
     "reason": "DroidBot Model C v1.01 base PDF pp. 94-96, layout rows 195/198. The bush end of 32054 has an open axle bore at X=100, Y=-60, Z=10 to 30 LDU. The coaxial 3L axle 4519 spans Z=-29.5 to 29.5. The pin core test crosses this empty bore."
   },
@@ -12,8 +12,8 @@
     "model": "droidbot-model-c/model.ldr",
     "finding": "solid-plastic",
     "placements": [
-      204,
-      202
+      180,
+      178
     ],
     "reason": "DroidBot Model C v1.01 base PDF pp. 94-96, layout rows 200/198. The bush end of 32054 has an open axle bore at X=100, Y=-60, Z=-30 to -10 LDU. The coaxial 3L axle 4519 spans Z=-29.5 to 29.5. The pin core test crosses this empty bore."
   }

@@ -1,5 +1,10 @@
 {
   "name": "DroidBot Model C",
-  "guide": "candidate",
-  "model": "cad/licensed/geometry/models/droidbot-model-c/model.ldr"
+  "guide": "illustrated",
+  "model": "cad/licensed/geometry/models/droidbot-model-c/model.ldr",
+  "api": [
+    "droidbot-model-c"
+  ],
+  "plan": "cad/licensed/geometry/models/droidbot-model-c/plan.json",
+  "boxedGuide": true
 }
