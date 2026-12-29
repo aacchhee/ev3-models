@@ -35,6 +35,19 @@ def charging_view():
         geometry(ids | {"95656"}, prefix=prefix)
 
     class ServiceLeads(cables.Leads):
+        def curve(self, name, way, rows, out=(0, 0)):
+            # Let the first bend follow the detached plug in the exploded motor views.
+            # With the plug seated, keep the measured route exactly as specified.
+            if name in "ABC" and any(out):
+                points = np.array(way["points"], float)
+                for end, line, travel in zip(cables.ENDS, (points, points[::-1]), out):
+                    if travel:
+                        pose = self.seat(rows[self.table[name][end]], name if end == "brick" else None)
+                        shift = travel * pose[:3, 2]
+                        line[:4] += np.array([1., 1., .9, .4])[:, None] * shift
+                way = dict(way, points=points)
+            return super().curve(name, way, rows, out)
+
         def picture(self, n, rows, *args, **kwargs):
             if n == 160:
                 # Same origin as 95646, with 95656 in place of its AA lid.
@@ -44,7 +57,17 @@ def charging_view():
                 ]
                 assert rows[236][0] == "95646"
                 rows[236][0] = "ev3-pack"
-            return super().picture(n, rows, *args, **kwargs)
+            leads = super().picture(n, rows, *args, **kwargs)
+            if n == 118:
+                # The two cables cross behind their plugs. Label each housing at its own socket.
+                for port, _, _, _, tags, _ in leads:
+                    if port in ("1", "3"):
+                        pose = self.seat(rows[self.table[port]["device"]])
+                        for i, (name, _, arrow) in enumerate(tags):
+                            if arrow >= 0:
+                                at = pose[:3, 3] + cables.OUT * pose[:3, 2]
+                                tags[i] = (name, tuple(at.tolist()), arrow)
+            return leads
 
     bonus.prepare.geometry = parts_with_pack
     cables.Leads = ServiceLeads

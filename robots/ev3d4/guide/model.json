@@ -446,8 +446,7 @@
     "В крестовое отверстие короткого плеча вставьте ось 5L, рядом длинный синий штифт коротким концом.\nНаденьте три балки 2L крестовыми отверстиями на ось.\nДобавьте белый зуб остриём вверх.",
     "Setze am kurzen Arm eine 5L-Achse ins Kreuzloch und daneben einen langen blauen Stift mit dem kurzen Ende ein.\nStecke drei 2L-Träger mit den Kreuzlöchern auf die Achse.\nSetze den weißen Zahn mit der Spitze nach oben auf."
    ],
-   "parts": "32073-71:1 32271-0:1 41669-15:1 60483-0:3 6558-1:1",
-   "detail": 1
+   "parts": "32073-71:1 32271-0:1 41669-15:1 60483-0:3 6558-1:1"
   },
   {
    "text": [
@@ -456,7 +455,8 @@
     "Немного поверните модель и наденьте рычаг справа.\nКрайнее отверстие длинного плеча садится на серую ось 5L, отверстие 3 наденьте на чёрный штифт.\nБалки 2L проходят перед мотором.",
     "Drehe das Modell ein wenig und schiebe den Arm von rechts an.\nDas Endloch des langen Arms kommt auf die graue 5L-Achse, Loch 3 auf den schwarzen Stift.\nDie 2L-Träger liegen vor dem Motor."
    ],
-   "parts": ""
+   "parts": "",
+   "detail": 1
   },
   {
    "text": [
@@ -550,8 +550,7 @@
     "На длинном плече вставьте в отверстие 1 синий осевой штифт крестовым концом, в 3 длинный синий штифт коротким концом.\nНаденьте балку 3L и вставьте в середину синий осевой штифт круглым концом.\nНаденьте короткое плечо изогнутой балки на оба штифта.",
     "Stecke am langen Arm den blauen Achsstift mit dem Kreuzende in Loch 1 und den langen blauen Stift mit dem kurzen Ende in Loch 3.\nSetze den 3L-Träger auf und stecke mittig einen blauen Achsstift mit dem runden Ende ein.\nDrücke den kurzen Arm des gebogenen Trägers auf beide Stifte."
    ],
-   "parts": "32009-0:1 32271-0:1 32523-0:1 43093-1:2 6558-1:1",
-   "detail": 1
+   "parts": "32009-0:1 32271-0:1 32523-0:1 43093-1:2 6558-1:1"
   },
   {
    "text": [
@@ -561,7 +560,7 @@
     "Schiebe diese Träger von rechts auf die freien Stifte und die Achse, in einer Linie mit dem ersten doppelt gebogenen Träger.\nFühre das Kabel zwischen den beiden Trägern heraus, das freie Ende bleibt oben."
    ],
    "parts": "",
-   "detail": 1
+   "detail": 2
   },
   {
    "text": [
@@ -697,8 +696,7 @@
     "В крестовое отверстие короткого плеча вставьте ось 5L, рядом длинный синий штифт коротким концом.\nНаденьте три балки 2L крестовыми отверстиями на ось.\nДобавьте белый зуб остриём вверх.",
     "Setze am kurzen Arm eine 5L-Achse ins Kreuzloch und daneben einen langen blauen Stift mit dem kurzen Ende ein.\nStecke drei 2L-Träger mit den Kreuzlöchern auf die Achse.\nSetze den weißen Zahn mit der Spitze nach oben auf."
    ],
-   "parts": "32073-71:1 32271-0:1 41669-15:1 60483-0:3 6558-1:1",
-   "detail": 1
+   "parts": "32073-71:1 32271-0:1 41669-15:1 60483-0:3 6558-1:1"
   },
   {
    "text": [
@@ -707,7 +705,8 @@
     "Немного поверните модель и наденьте рычаг слева.\nКрайнее отверстие длинного плеча садится на серую ось 5L, отверстие 3 наденьте на чёрный штифт.\nБалки 2L проходят перед мотором.",
     "Drehe das Modell ein wenig und schiebe den Arm von links an.\nDas Endloch des langen Arms kommt auf die graue 5L-Achse, Loch 3 auf den schwarzen Stift.\nDie 2L-Träger liegen vor dem Motor."
    ],
-   "parts": ""
+   "parts": "",
+   "detail": 1
   },
   {
    "text": [
@@ -801,8 +800,7 @@
     "На длинном плече вставьте в отверстие 1 синий осевой штифт крестовым концом, в 3 длинный синий штифт коротким концом.\nНаденьте балку 3L и вставьте в середину синий осевой штифт круглым концом.\nНаденьте короткое плечо изогнутой балки на оба штифта.",
     "Stecke am langen Arm den blauen Achsstift mit dem Kreuzende in Loch 1 und den langen blauen Stift mit dem kurzen Ende in Loch 3.\nSetze den 3L-Träger auf und stecke mittig einen blauen Achsstift mit dem runden Ende ein.\nDrücke den kurzen Arm des gebogenen Trägers auf beide Stifte."
    ],
-   "parts": "32009-0:1 32271-0:1 32523-0:1 43093-1:2 6558-1:1",
-   "detail": 1
+   "parts": "32009-0:1 32271-0:1 32523-0:1 43093-1:2 6558-1:1"
   },
   {
    "text": [
@@ -812,7 +810,7 @@
     "Schiebe diese Träger von links auf die freien Stifte und die Achse, in einer Linie mit dem ersten doppelt gebogenen Träger.\nFühre das Kabel zwischen den beiden Trägern heraus, das freie Ende bleibt oben."
    ],
    "parts": "",
-   "detail": 1
+   "detail": 2
   },
   {
    "text": [
@@ -906,7 +904,7 @@
     "Schiebe einen roten Winkelverbinder auf das innere Ende der 3L-Achse und eine rote Buchse auf das äußere.\nSchiebe einen roten Stift mit Anschlag in das runde Loch des Verbinders, aber nur bis sein Ende bündig ist.\nSchiebe eine graue 3L-Achse in seinen Anschlag."
    ],
    "parts": "32054-4:1 32192-4:1 3713-4:1 4519-71:1",
-   "detail": 2
+   "detail": 1
   },
   {
    "text": [
@@ -915,7 +913,8 @@
     "Наденьте свободный крестовый конец углового соединителя слева на серую ось 3L инфракрасного датчика.",
     "Schiebe das freie Kreuzende des Winkelverbinders von links auf die graue 3L-Achse des Infrarotsensors."
    ],
-   "parts": ""
+   "parts": "",
+   "detail": 1
   },
   {
    "text": [
@@ -935,7 +934,7 @@
     "Schiebe einen roten Winkelverbinder auf das innere Ende der 3L-Achse und eine rote Buchse auf das äußere.\nSchiebe einen roten Stift mit Anschlag in das runde Loch des Verbinders, aber nur bis sein Ende bündig ist.\nSchiebe eine graue 3L-Achse in seinen Anschlag."
    ],
    "parts": "32054-4:1 32192-4:1 3713-4:1 4519-71:1",
-   "detail": 2
+   "detail": 1
   },
   {
    "text": [
@@ -945,7 +944,7 @@
     "Schiebe das freie Kreuzende des Winkelverbinders von rechts auf die graue 3L-Achse des Infrarotsensors."
    ],
    "parts": "",
-   "detail": 1
+   "detail": 2
   },
   {
    "text": [
@@ -1043,7 +1042,7 @@
     "Drehe den Kopf zurück.\nSchiebe die lange Achse des Drehgetriebes in das freie Kreuzloch in der Mitte des Kopfs.\nDer Kopf dreht sich jetzt auf dieser Achse."
    ],
    "parts": "",
-   "detail": 1
+   "detail": 2
   },
   {
    "text": [
@@ -1073,7 +1072,7 @@
     "Drücke die Kieferseite auf den Kopf.\nDie graue Achse kommt in das Kreuzloch des linken roten Blocks, Loch 2 des langen Arms auf den langen blauen Stift des Querträgers."
    ],
    "parts": "",
-   "detail": 2
+   "detail": 3
   },
   {
    "text": [
@@ -1103,7 +1102,7 @@
     "Drücke die Kieferseite auf den Kopf.\nDie graue Achse kommt in das Kreuzloch des rechten roten Blocks, Loch 2 des langen Arms auf den langen blauen Stift des Querträgers."
    ],
    "parts": "",
-   "detail": 1
+   "detail": 2
   },
   {
    "text": [
@@ -1168,8 +1167,7 @@
     "Соберите гребень на столе.\nВставьте в боковую сторону длинной белой панели серый двойной штифт, а в соседнее отверстие вставьте серую ось 3L.\nНаденьте на ось красную втулку, затем наденьте зеркальную панель.",
     "Baue den Kamm auf dem Tisch.\nSchiebe einen grauen Doppelstift und in das Loch daneben eine graue 3L-Achse in die Seite einer langen weißen Verkleidung.\nSchiebe eine rote Buchse auf die Achse und drücke dann die spiegelbildliche Verkleidung auf."
    ],
-   "parts": "32138-71:1 3713-4:1 4519-71:1 64393-15:1 64681-15:1",
-   "detail": 1
+   "parts": "32138-71:1 3713-4:1 4519-71:1 64393-15:1 64681-15:1"
   },
   {
    "text": [
@@ -1188,7 +1186,8 @@
     "Наденьте гребень сверху на вертикальную тёмную ось головы.\nОсь входит в крестовое отверстие серого двойного штифта.\nВсе три кабеля выходят позади него.",
     "Drücke den Kamm von oben auf die senkrechte dunkle Achse des Kopfs.\nDie Achse kommt in das Kreuzloch des grauen Doppelstifts.\nAlle drei Kabel kommen dahinter heraus."
    ],
-   "parts": ""
+   "parts": "",
+   "detail": 1
   },
   {
    "text": [

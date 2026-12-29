@@ -726,8 +726,6 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 45](steps/ev3d4-45.png)
 
-![EV3D4 · 45a](steps/ev3d4-45a.png)
-
 ## 46 / 161
 
 [PDF 44](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=44)
@@ -741,6 +739,8 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 **DE** · Drehe das Modell ein wenig und schiebe den Arm von rechts an. Das Endloch des langen Arms kommt auf die graue 5L-Achse, Loch 3 auf den schwarzen Stift. Die 2L-Träger liegen vor dem Motor.
 
 ![EV3D4 · 46](steps/ev3d4-46.png)
+
+![EV3D4 · 46a](steps/ev3d4-46a.png)
 
 ## 47 / 161
 
@@ -892,8 +892,6 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 56](steps/ev3d4-56.png)
 
-![EV3D4 · 56a](steps/ev3d4-56a.png)
-
 ## 57 / 161
 
 [PDF 54](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=54)
@@ -909,6 +907,8 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 ![EV3D4 · 57](steps/ev3d4-57.png)
 
 ![EV3D4 · 57a](steps/ev3d4-57a.png)
+
+![EV3D4 · 57b](steps/ev3d4-57b.png)
 
 ## 58 / 161
 
@@ -1130,8 +1130,6 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 71](steps/ev3d4-71.png)
 
-![EV3D4 · 71a](steps/ev3d4-71a.png)
-
 ## 72 / 161
 
 [PDF 69](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=69)
@@ -1145,6 +1143,8 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 **DE** · Drehe das Modell ein wenig und schiebe den Arm von links an. Das Endloch des langen Arms kommt auf die graue 5L-Achse, Loch 3 auf den schwarzen Stift. Die 2L-Träger liegen vor dem Motor.
 
 ![EV3D4 · 72](steps/ev3d4-72.png)
+
+![EV3D4 · 72a](steps/ev3d4-72a.png)
 
 ## 73 / 161
 
@@ -1296,8 +1296,6 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 82](steps/ev3d4-82.png)
 
-![EV3D4 · 82a](steps/ev3d4-82a.png)
-
 ## 83 / 161
 
 [PDF 79](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=79)
@@ -1313,6 +1311,8 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 ![EV3D4 · 83](steps/ev3d4-83.png)
 
 ![EV3D4 · 83a](steps/ev3d4-83a.png)
+
+![EV3D4 · 83b](steps/ev3d4-83b.png)
 
 ## 84 / 161
 
@@ -1462,8 +1462,6 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 93a](steps/ev3d4-93a.png)
 
-![EV3D4 · 93b](steps/ev3d4-93b.png)
-
 ## 94 / 161
 
 [PDF 87](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=87)
@@ -1477,6 +1475,8 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 **DE** · Schiebe das freie Kreuzende des Winkelverbinders von links auf die graue 3L-Achse des Infrarotsensors.
 
 ![EV3D4 · 94](steps/ev3d4-94.png)
+
+![EV3D4 · 94a](steps/ev3d4-94a.png)
 
 ## 95 / 161
 
@@ -1512,8 +1512,6 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 96a](steps/ev3d4-96a.png)
 
-![EV3D4 · 96b](steps/ev3d4-96b.png)
-
 ## 97 / 161
 
 [PDF 88](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=88)
@@ -1529,6 +1527,8 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 ![EV3D4 · 97](steps/ev3d4-97.png)
 
 ![EV3D4 · 97a](steps/ev3d4-97a.png)
+
+![EV3D4 · 97b](steps/ev3d4-97b.png)
 
 ## 98 / 161
 
@@ -1686,6 +1686,8 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 107a](steps/ev3d4-107a.png)
 
+![EV3D4 · 107b](steps/ev3d4-107b.png)
+
 ## 108 / 161
 
 [PDF 94](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=94) · 1 × `2780:0` · 1 × `32062:4` · 1 × `32192:4` · 1 × `41669:4`
@@ -1738,6 +1740,8 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 110b](steps/ev3d4-110b.png)
 
+![EV3D4 · 110c](steps/ev3d4-110c.png)
+
 ## 111 / 161
 
 [PDF 95](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=95) · 1 × `2780:0` · 1 × `32062:4` · 1 × `32192:4` · 1 × `41669:4`
@@ -1787,6 +1791,8 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 ![EV3D4 · 113](steps/ev3d4-113.png)
 
 ![EV3D4 · 113a](steps/ev3d4-113a.png)
+
+![EV3D4 · 113b](steps/ev3d4-113b.png)
 
 ## 114 / 161
 
@@ -1890,8 +1896,6 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 120](steps/ev3d4-120.png)
 
-![EV3D4 · 120a](steps/ev3d4-120a.png)
-
 ## 121 / 161
 
 [PDF 100](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=100) · 2 × `41669:15` · 2 × `43093:1` · 2 × `6628:0`
@@ -1921,6 +1925,8 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 **DE** · Drücke den Kamm von oben auf die senkrechte dunkle Achse des Kopfs. Die Achse kommt in das Kreuzloch des grauen Doppelstifts. Alle drei Kabel kommen dahinter heraus.
 
 ![EV3D4 · 122](steps/ev3d4-122.png)
+
+![EV3D4 · 122a](steps/ev3d4-122a.png)
 
 ## 123 / 161
 
