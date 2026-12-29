@@ -262,6 +262,12 @@
       "Базовый набор 45544 с аккумулятором. Кусочек скотча для метки на проводе. Выключите питание. Собирайте по одной насадке.",
       "Basis-Set 45544 mit Akku. Ein Klebestreifen zum Markieren eines Kabels. Strom aus. Baue jeweils ein Werkzeug."
     ],
+    "cables": [
+      "Leave earlier leads plugged in, even where a drawing leaves them out.",
+      "La kablene du har koblet til før, stå i, også når tegningen ikke viser dem.",
+      "Не отключайте уже подключённые провода, даже если их нет на рисунке.",
+      "Lass schon angeschlossene Kabel stecken, auch wenn eine Zeichnung sie weglässt."
+    ],
     "view": [
       "Route colours identify cables in the drawings. Loose loops are shortened in the intermediate views. Leave earlier parts and cables attached when a close-up hides them. The new forks replace the original dispenser. The collector and hook have different mounts.",
       "Fargene skiller kablene på tegningene. Løse sløyfer er forkortet i mellomtrinnene. La monterte deler og kabler sitte i nærbildene. De nye gaflene erstatter den opprinnelige dispenseren. Samler og krok har andre fester.",
@@ -1423,9 +1429,11 @@
       "tool"
     ],
     "wire-right": [
+      "tool",
       "left"
     ],
     "wire-colour": [
+      "touch",
       "right"
     ],
     "battery-button-beam": [
@@ -3942,6 +3950,10 @@
         "colour-hold",
         "tool-in"
       ],
+      "fixedRoutes": [
+        "colour-hold",
+        "tool-in"
+      ],
       "tags": [
         [
           "1",
@@ -4095,6 +4107,11 @@
         60
       ],
       "routes": [
+        "touch-laid",
+        "colour-hold",
+        "tool-in"
+      ],
+      "fixedRoutes": [
         "touch-laid",
         "colour-hold",
         "tool-in"
@@ -8735,6 +8752,9 @@
       ],
       "routes": [
         "tool-in"
+      ],
+      "fixedRoutes": [
+        "tool-in"
       ]
     },
     {
@@ -8923,8 +8943,8 @@
             -225,
             78
           ],
-          0,
-          0,
+          44,
+          -30,
           901
         ]
       ]
