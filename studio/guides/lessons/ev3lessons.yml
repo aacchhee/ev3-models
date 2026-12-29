@@ -2322,7 +2322,7 @@ nxtbot:
           text: ["Find the second hole from each end of the light grey 13-hole beam.\nPush a long blue pin into each from below, short end first.", "Finn det andre hullet fra hver ende av den lysegrå bjelken med 13 hull.\nTrykk en lang blå pinne inn i hvert hull nedenfra, kort ende først.", "Найдите второе отверстие с каждого конца светло-серой балки на 13 отверстий.\nВставьте в каждое отверстие снизу длинный синий штифт коротким концом вперёд.", "Suche das zweite Loch von jedem Ende des hellgrauen 13-Loch-Balkens.\nDrücke je einen langen blauen Stift von unten hinein, kurzes Ende zuerst."]
         - plate: nxtbot-step-15
           hint: moduleView
-          text: ["Press the beam onto the four upright pegs.", "Trykk bjelken ned på de fire tappene som peker opp.", "Наденьте балку на четыре штыря, сверху.", "Drücke den Balken auf die vier Zapfen, die nach oben zeigen."]
+          text: ["Press the beam onto the four upright pegs.", "Trykk bjelken ned på de fire tappene som peker opp.", "Наденьте балку на четыре штыря, которые смотрят вверх.", "Drücke den Balken auf die vier Zapfen, die nach oben zeigen."]
         - plate: nxtbot-step-16
           tray: 2780-0:2 32526-72:1
           hint: moduleView
@@ -2355,7 +2355,7 @@ nxtbot:
         - plate: nxtbot-step-23
           tray: 32526-72:1
           hint: moduleView
-          text: ["Press a dark grey L-beam, 3 by 5 holes, onto the two upright pegs, with the second and fourth hole from the end of its long arm.", "Trykk en mørkegrå L-bjelke på 3 ganger 5 hull ned på de to tappene som peker opp, med det andre og det fjerde hullet fra enden av den lange armen.", "На два штыря, сверху, наденьте тёмно-серую Г-образную балку 3 на 5 отверстий: вторым и четвёртым отверстиями от конца длинного плеча.", "Drücke einen dunkelgrauen L-Balken, 3 mal 5 Löcher, auf die zwei oberen Zapfen, mit dem zweiten und vierten Loch vom Ende des langen Arms."]
+          text: ["Press a dark grey L-beam, 3 by 5 holes, onto the two upright pegs, with the second and fourth hole from the end of its long arm.", "Trykk en mørkegrå L-bjelke på 3 ganger 5 hull ned på de to tappene som peker opp, med det andre og det fjerde hullet fra enden av den lange armen.", "На два штыря, которые смотрят вверх, наденьте тёмно-серую Г-образную балку 3 на 5 отверстий: вторым и четвёртым отверстиями от конца длинного плеча.", "Drücke einen dunkelgrauen L-Balken, 3 mal 5 Löcher, auf die zwei oberen Zapfen, mit dem zweiten und vierten Loch vom Ende des langen Arms."]
         - plate: nxtbot-step-24
           tray: 6558-1:2 32523-72:1
           hint: moduleView
@@ -2393,7 +2393,7 @@ nxtbot:
         - plate: nxtbot-step-32
           tray: 32526-72:1
           hint: moduleView
-          text: ["Slide a dark grey L-beam, 3 by 5 holes, over the two upright pins, with the second and fourth hole from the end of its long arm.\nThe short arm points to the right, behind the sensor and above it.", "Skyv en mørkegrå L-bjelke på 3 ganger 5 hull ned over de to pinnene som peker opp, med det andre og det fjerde hullet fra enden av den lange armen.\nDen korte armen peker mot høyre, bak og over sensoren.", "Наденьте на два штифта, сверху, тёмно-серую Г-образную балку 3 на 5 отверстий: вторым и четвёртым отверстиями от конца длинного плеча.\nКороткое плечо смотрит вправо, позади датчика и выше него.", "Schiebe einen dunkelgrauen L-Balken, 3 mal 5 Löcher, über die zwei nach oben zeigenden Stifte, mit dem zweiten und vierten Loch vom Ende des langen Arms.\nDer kurze Arm zeigt nach rechts, hinter dem Sensor und über ihm."]
+          text: ["Slide a dark grey L-beam, 3 by 5 holes, over the two upright pins, with the second and fourth hole from the end of its long arm.\nThe short arm points to the right, behind the sensor and above it.", "Skyv en mørkegrå L-bjelke på 3 ganger 5 hull ned over de to pinnene som peker opp, med det andre og det fjerde hullet fra enden av den lange armen.\nDen korte armen peker mot høyre, bak og over sensoren.", "Наденьте на два штифта, которые смотрят вверх, тёмно-серую Г-образную балку 3 на 5 отверстий: вторым и четвёртым отверстиями от конца длинного плеча.\nКороткое плечо смотрит вправо, позади датчика и выше него.", "Schiebe einen dunkelgrauen L-Balken, 3 mal 5 Löcher, über die zwei nach oben zeigenden Stifte, mit dem zweiten und vierten Loch vom Ende des langen Arms.\nDer kurze Arm zeigt nach rechts, hinter dem Sensor und über ihm."]
         - plate: nxtbot-step-33
           tray: 6558-1:2 32523-72:1
           hint: moduleView
