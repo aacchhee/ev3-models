@@ -7,6 +7,7 @@ import numpy as np
 from PIL import Image, ImageDraw
 
 import leads
+from finish import detail_files, framed
 from leads import draw
 
 BRICK, PACK, LID = 205, 283, '99143'
@@ -51,7 +52,7 @@ def number(plan, name):
 def rows(plan):
     """Reader entries after the building steps, without a parts tray or a LEGO page."""
     return [dict(text=['\n'.join(t) for t in s['text']], parts='', optional=1, page=0,
-                 **({'detail': 1} if 'plugs' in s else {})) for s in plan['batteries']['steps']]
+                 **({'detail': len(s['plugs'])} if 'plugs' in s else {})) for s in plan['batteries']['steps']]
 
 
 def wires(plan, parts, step):
@@ -87,16 +88,11 @@ def plugs(view, parts, dest, plan, W, H):
                      focus=(lo, hi), arrows=arrows, W=W, H=H, tags=view['tags'])
 
 
-def detail(step, parts, dest, plan):
-    """The two rows of ports side by side."""
-    W, H = 640, 560
-    sheet = Image.new('RGB', (2*W + 30, H + 24), 'white')
-    for i, view in enumerate(step['plugs']):
-        sheet.paste(plugs(view, parts, dest, plan, W, H), (12 + i*(W + 6), 12))
-    pen = ImageDraw.Draw(sheet)
-    pen.line((W + 15, 24, W + 15, H), fill=(201, 216, 229), width=3)
-    pen.rounded_rectangle((2, 2, sheet.width-3, sheet.height-3), 14, outline=(120, 200, 165), width=4)
-    sheet.save(dest, quality=91, method=4)
+def detail(step, parts, folder, plan, n):
+    """One picture for each row of ports."""
+    files = [folder / name for name in detail_files(n, len(step['plugs']))]
+    for dest, view in zip(files, step['plugs']):
+        framed(plugs(view, parts, dest, plan, 640, 560)).save(dest, quality=91, method=4)
 
 
 def ways(fixed, unit, offset, gap):
@@ -150,7 +146,7 @@ def render(folder, plan, parts, n, finish):
     step = plan['batteries']['steps'][n - len(plan['steps']) - 1]
     if 'plugs' in step:
         draw.tube = leads.register
-        detail(step, parts, folder / f'{n}-d.webp', plan)
+        detail(step, parts, folder, plan, n)
     dest = folder / f'{n}.webp'
     picture(plan, parts, step, dest).save(dest, quality=91, method=4)
     finish(dest)
