@@ -48,6 +48,7 @@ MODEL/plan.json    {"fix": {"57": ["why", "1 1 170 ..."]}   optional: our correc
     "back": [[[refs], [x, y, z]]] optional: parts that came off and go on again, drawn like new ones,
     "again": [..]                 optional: parts of this step that the reader has already, such as pins that just came out. Not in the tray,
     "arrows": [[[x,y,z], [x,y,z]]] optional: more arrows, from the part to its seat, for joints that geometry/pull.py does not know,
+    "over": true                  optional: draw the arrows over the parts that are in place, where one of those would hide an arrow,
     "stay": [[[refs], [x, y, z]]] optional: parts that go only part of the way in. They are drawn this far from their place until a step has them under "back",
     "side": true                  optional, for a group on the table: its text speaks of the robot's left and right, so say from which side it is seen,
     "flip": true                  optional: the robot lies upside down in the drawing. Give an eye with y positive,
@@ -144,7 +145,7 @@ def check(plan, total, without=()):
     done, loose = [], set()
     for n, step in enumerate(plan, 1):
         refs, join, only = step["refs"], step.get("join", []), step.get("only")
-        extra = set(step) - {"chapter", "refs", "only", "join", "away", "draw", "cables", "eye", "pull", "slide", "plugs", "plugPull", "arrows", "text", "note", "below", "unplug", "off", "back", "again", "turned", "page", "own", "stay", "flip", "side", "alone"} - LEADS
+        extra = set(step) - {"chapter", "refs", "only", "join", "away", "draw", "cables", "eye", "pull", "slide", "plugs", "plugPull", "arrows", "text", "note", "below", "unplug", "off", "back", "again", "turned", "page", "own", "stay", "flip", "side", "alone", "over"} - LEADS
         assert not extra, (n, extra)
         assert not set(refs) & set(done) and len(set(refs)) == len(refs), (n, "part used twice", sorted(set(refs) & set(done)))
         assert set(join) <= loose, (n, "joins parts that are not in a separate group", sorted(set(join)-loose))
@@ -665,8 +666,8 @@ def main():
 def render(tasks, source):
     """tasks: [file, eye, rows, before, new parts there?, arrows, upside down?, rings, focus, size] for renderer.cjs."""
     script = ("process.env.EV3_CAD_SOURCE=process.argv[1];const{render}=require(process.argv[2]);"
-              "for(const [file,eye,rows,before,fresh,arrows,down,rings,focus,size,tags] of JSON.parse(require('fs').readFileSync(0,'utf8')))"
-              "{const s=render(rows,eye,size,file,2,[0,down?1:-1,0],before,{outline:fresh?'all':false,seams:true,arrows,rings,focus,tags});"
+              "for(const [file,eye,rows,before,fresh,arrows,down,rings,focus,size,tags,over] of JSON.parse(require('fs').readFileSync(0,'utf8')))"
+              "{const s=render(rows,eye,size,file,2,[0,down?1:-1,0],before,{outline:fresh?'all':false,seams:true,arrows,rings,focus,tags,...(over?{over}:{})});"
               "console.log(JSON.stringify({parts:[...s],heads:s.heads,grid:s.grid,size:s.size,scale:s.scale,labels:s.labels}))}")
     out = subprocess.run(["node", "-e", script, str(source), str(HERE.parents[1] / "renderer.cjs")], input=json.dumps(tasks), text=True, check=True, capture_output=True)
     return [json.loads(line) for line in out.stdout.splitlines()]
@@ -747,7 +748,7 @@ def draw(jobs, plan, parts, sights, known, library, folder, source, routes=None)
                 for kind, panel in extra[n]:
                     if kind == "second":
                         panel[8] = (np.array(ends)[:, None, :] + reach).reshape(-1, 3).tolist()
-        tasks.append([str(folder/file), eye, rows, before, bool(new), arrows, down, rings, focus, 1200, step.get("tags")])
+        tasks.append([str(folder/file), eye, rows, before, bool(new), arrows, down, rings, focus, 1200, step.get("tags"), step.get("over", False)])
     out = render(tasks, source)
     if extra: render([task for step in extra.values() for _, task in step], source)
     for (n, file, _, _, _, new, arrows, _), task, found in zip(jobs, tasks, out, strict=True):
