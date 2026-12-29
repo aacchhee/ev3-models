@@ -5,7 +5,7 @@
 0 !LICENSE CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/
 0 // Source https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-sweet-machine/
 0 // https://drive.google.com/file/d/1wy4q-LMF9SzTzr3VtAFwtBXCMbaI4p-K/view SHA256 8a5685ccdb664560a008ca7b2373b09f34f4fb962ae2d883a7f049f2d0e304b0
-0 // Nested submodels expanded. Source placements and provenance in geometry.json.
+0 // Nested submodels expanded. Source files, checks and corrections in SOURCES.md, build order and changes in plan.json.
 0 // automat.ldr 1
 0 !BRICKSTUDIO ID 1
 1 0 -65.2889 -12.0794 -109.999 -0.000077 0 -1 -1 0.000289 0.000077 0.000289 1 0 32271.dat
