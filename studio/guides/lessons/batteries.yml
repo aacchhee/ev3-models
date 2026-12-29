@@ -25,7 +25,7 @@ open:
   text:
     - ["Best with the rechargeable battery. You charge it in the finished robot, through the socket below ports 1 to 4.", "Det oppladbare batteriet passer best. Du lader det i den ferdige roboten, i kontakten under port 1 til 4.", "Лучше всего подходит аккумулятор. Его можно заряжать прямо в роботе через гнездо под портами 1–4.", "Am besten passt der Akku. Du lädst ihn im fertigen Roboter, die Buchse liegt unter den Anschlüssen 1 bis 4."]
     - ["6 AA batteries also fit. The battery lid stays free.", "6 AA-batterier passer også. Batterilokket er lett å komme til.", "6 батареек AA тоже подходят. Крышка батарейного отсека остаётся свободной.", "6 AA-Batterien passen auch. Der Batteriedeckel bleibt frei zugänglich."]
-  robots: [simple-sugo]
+  robots: [simple-sugo, droidbot-model-c]
 candy:
   text:
     - ["Use the rechargeable battery. Charge it in the machine below ports 1 to 4.", "Bruk det oppladbare batteriet. Lad det i automaten under port 1 til 4.", "Используйте аккумулятор. Заряжайте его прямо в автомате через гнездо под портами 1–4.", "Nimm den Akku. Lade ihn im Automaten über die Buchse unter den Anschlüssen 1 bis 4."]
@@ -46,6 +46,7 @@ aa:
   robots: [porter]
 # What to do first on this robot before the charging plug goes in.
 charging:
+  droidbot-model-c: ["Plug the charger through the gap between the two grey beams on the numbered side.", "Sett ladepluggen i åpningen mellom de to grå bjelkene på siden med tall.", "Вставьте штекер зарядки между двумя серыми балками со стороны цифр.", "Stecke den Ladestecker auf der Zahlenseite zwischen die beiden grauen Balken."]
   driving-base: ["With the gyro sensor fitted, take off its mast before you plug in the charger.", "Er gyrosensoren montert, tar du av masten dens før du setter i laderen.", "Если установлен гироскоп, снимите его стойку, прежде чем подключать зарядку.", "Ist der Gyrosensor montiert, nimm seinen Mast ab, bevor du das Ladegerät einsteckst."]
   gyro-boy: ["To charge, push cables 2 and 3 aside. If the hanging tread link from step 101 is in the way, unclip it. Clip it back on afterwards.", "Skyv kabel 2 og 3 til side når du skal lade. Er det hengende belteleddet fra trinn 101 i veien, klipser du det av. Klips det på igjen etterpå.", "Для зарядки отведите в сторону кабели 2 и 3. Если мешает свисающее звено гусеницы из шага 101, отстегните его. После зарядки пристегните его обратно.", "Schiebe zum Laden die Kabel 2 und 3 zur Seite. Ist das hängende Kettenglied aus Schritt 101 im Weg, klipse es ab. Klipse es danach wieder an."]
   upright-rover-core: ["To charge the battery, switch off the EV3 and rest the rover on its motors.", "Slå av EV3-en og legg roveren på motorene når du skal lade batteriet.", "Для зарядки аккумулятора выключите EV3 и положите ровер на моторы.", "Schalte zum Laden des Akkus den EV3 aus und lege den Rover auf die Motoren."]

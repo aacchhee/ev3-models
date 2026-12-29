@@ -85,3 +85,7 @@ incomplete:
   colour: white
   text: ["We have a program and only short notes for this robot. Build it from the original guide.", "Vi har et program og bare korte notater til denne roboten. Bygg den etter originalveiledningen.", "Для этого робота у нас есть программа и только короткие подсказки. Собирайте по оригинальной инструкции.", "Für diesen Roboter haben wir ein Programm und nur kurze Hinweise. Baue ihn nach der Originalanleitung."]
   models: [balanc3r, balanc3r-remote, dinor3x, domabot, egg-decorator, ev3d4, ev3meg, ev3rstorm, explor3r, explor3r-remote, gripp3r, mr-b3am, r3ptar, spik3r, wack3m]
+model-c-base:
+  colour: red
+  text: ["We redrew the base with shorter motor guides and a gap for the charging plug. Nobody has built it from these steps yet.", "Vi tegnet basen på nytt med kortere motorføringer og plass til ladepluggen. Ingen har bygd den etter disse trinnene ennå.", "Мы заново нарисовали базу, укоротили направляющие моторов и оставили место для штекера зарядки. По этим шагам её пока не собирали.", "Wir haben die Basis mit kürzeren Motorführungen und Platz für den Ladestecker neu gezeichnet. Noch hat sie niemand nach diesen Schritten gebaut."]
+  models: [droidbot-model-c]

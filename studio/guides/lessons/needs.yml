@@ -398,6 +398,18 @@ egg-decorator-core:
   details:
     - ["Use one 35 cm cable and two 25 cm cables. Colours help you trace the black cables.", "Bruk én kabel på 35 cm og to på 25 cm. Fargene hjelper deg å følge de svarte kablene.", "Нужны один кабель 35 см и два по 25 см. Цвета помогают проследить путь чёрных кабелей.", "Nimm ein Kabel mit 35 cm und zwei mit 25 cm. Die Farben zeigen den Verlauf der schwarzen Kabel."]
     - ["Take the egg out before you tip or carry the machine.", "Ta ut egget før du vipper eller bærer maskinen.", "Прежде чем наклонить или перенести машину, выньте яйцо.", "Nimm das Ei heraus, bevor du die Maschine kippst oder trägst."]
+droidbot-model-c:
+  base:
+    - ["Core Set 45544 + the parts below", "Grunnsett 45544 + delene nedenfor", "Базовый набор 45544 + детали ниже", "Basis-Set 45544 + folgende Teile"]
+  devices:
+    - ["1 medium motor (99455)", "1 mellomstor motor (99455)", "1 средний мотор (99455)", "1 mittlerer Motor (99455)"]
+    - ["1 colour sensor (95650)", "1 fargesensor (95650)", "1 датчик цвета (95650)", "1 Farbsensor (95650)"]
+    - ["1 cable, 25 cm (11145)", "1 kabel på 25 cm (11145)", "1 кабель 25 см (11145)", "1 Kabel, 25 cm (11145)"]
+  details:
+    - ["All three extras come in Core 45544 and Home 31313.", "Alle tre delene finnes i 45544 og 31313.", "Все три детали есть в наборах 45544 и 31313.", "Alle drei Teile gibt es in 45544 und 31313."]
+    - ["Use 5 × 25 cm, 2 × 35 cm and 1 × 50 cm in all. The colours trace the cables.", "Bruk i alt 5 × 25 cm, 2 × 35 cm og 1 × 50 cm. Fargene viser kablene.", "Всего нужно 5 × 25 см, 2 × 35 см и 1 × 50 см. Цвета показывают путь кабелей.", "Insgesamt brauchst du 5 × 25 cm, 2 × 35 cm und 1 × 50 cm. Die Farben zeigen die Kabelwege."]
+    - ["Build the base without the attachment. Some close views leave out earlier parts and cables. Numbered details show the holes in the order the pin or axle passes through them.", "Bygg understellet uten tilleggsutstyret. Noen nærbilder utelater tidligere deler og kabler. Nummererte nærbilder viser hullene i den rekkefølgen pinnen eller akslingen går gjennom dem.", "Соберите базу без насадки. На некоторых крупных планах прежние детали и кабели скрыты. Номера на крупных планах показывают, в каком порядке штифт или ось проходит через отверстия.", "Baue das Fahrgestell ohne Aufsatz. Manche Nahansichten blenden frühere Teile und Kabel aus. Die Zahlen in den Nahansichten zeigen die Reihenfolge, in der der Stift oder die Achse durch die Löcher geht."]
+    - ["The base uses 3-hole motor guides instead of 5-hole guides. We omitted both rear pins, split the rail with one extra pin for charging and added eight cables.", "Understellet har motorføringer med 3 hull i stedet for 5. Vi sløyfet begge de bakre pinnene, delte skinnen med én ekstra pinne for lading og la til åtte kabler.", "Направляющие моторов на базе имеют 3 отверстия вместо 5. Мы не ставили два задних штифта, разделили балку для зарядки, добавили один штифт и восемь кабелей.", "Die Motorführungen haben 3 statt 5 Löcher. Wir ließen beide hinteren Stifte weg, teilten die Schiene für den Ladestecker und ergänzten einen Stift und acht Kabel."]
 ev3ram-candy-machine:
   base:
     - ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]

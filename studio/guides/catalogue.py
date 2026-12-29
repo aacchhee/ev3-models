@@ -52,6 +52,8 @@ def sources():
         modules={"45544": base + "Ed-v1p1.pdf"})
     add("ev3ram-candy-machine", "EV3 Robots and More", "EV3 Robots and More",
         "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-sweet-machine/")
+    add("droidbot-model-c", "FLL Tutorials", "Sanjay and Arvind Seshan / FLL Tutorials",
+        "https://flltutorials.com/en/robotgame/building/one%20kit%20build/2018/06/18/DroidBot-Model-C.html")
     add("egg-decorator", "YouTube", "Filipp Sudanov",
         "https://www.youtube.com/watch?v=1yc62Ku6-4I", "video")
     add("egg-decorator-core", "YouTube", "Filipp Sudanov",

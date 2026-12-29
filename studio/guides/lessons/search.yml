@@ -14,3 +14,5 @@
   robots: [ev3ram-clock-2]
 - words: gitar гитара gitarre
   robots: [el3ctric-guitar]
+- words: "FLL Seshan gyroscope bumper støtfanger gyro гироскоп бампер Kreisel Stoßstange"
+  robots: [droidbot-model-c]
