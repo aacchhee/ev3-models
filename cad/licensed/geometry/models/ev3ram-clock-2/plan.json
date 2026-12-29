@@ -632,63 +632,6 @@
           0
         ]
       ]
-    },
-    "A-out": {
-      "plugs": [
-        244,
-        245
-      ],
-      "cm": 25,
-      "points": [
-        [
-          62,
-          -150,
-          206
-        ],
-        [
-          62,
-          -150,
-          212
-        ],
-        [
-          76,
-          -191,
-          330
-        ],
-        [
-          96,
-          -339,
-          419
-        ],
-        [
-          45,
-          -390,
-          430
-        ],
-        [
-          2,
-          -359,
-          428
-        ],
-        [
-          2,
-          -294,
-          428
-        ]
-      ],
-      "colour": 901,
-      "moves": [
-        [
-          0,
-          0,
-          0
-        ],
-        [
-          0,
-          0,
-          195
-        ]
-      ]
     }
   },
   "steps": [
@@ -2166,7 +2109,7 @@
           "Hold the red block in the frame until the two axles lock it."
         ],
         [
-          "Hold den røde klossen i rammen til de to akslingene låser den."
+          "Hold den røde krysskoblingen i rammen til de to akslingene låser den."
         ],
         [
           "Держите красный блок в раме до установки двух осей."
@@ -2211,7 +2154,7 @@
           "Hold the red block in the frame until the two axles lock it."
         ],
         [
-          "Hold den røde klossen i rammen til de to akslingene låser den."
+          "Hold den røde krysskoblingen i rammen til de to akslingene låser den."
         ],
         [
           "Держите красный блок в раме до установки двух осей."
@@ -2257,7 +2200,7 @@
           "Hold the red block in the frame until the two axles lock it."
         ],
         [
-          "Hold den røde klossen i rammen til de to akslingene låser den."
+          "Hold den røde krysskoblingen i rammen til de to akslingene låser den."
         ],
         [
           "Держите красный блок в раме до установки двух осей."
@@ -2405,7 +2348,7 @@
           "Check the three blocks. Both axles must reach the other side."
         ],
         [
-          "Sjekk de tre klossene. Begge akslingene må nå den andre siden."
+          "Sjekk de tre krysskoblingene. Begge akslingene må nå den andre siden."
         ],
         [
           "Проверьте три блока. Обе оси должны дойти до другой стороны."
@@ -2526,7 +2469,7 @@
           "Klikk tannkransen inn i den grå sokkelen. Den skal gå lett rundt."
         ],
         [
-          "Защёлкните зубчатую половину на серой основе. Проверьте вращение."
+          "Защёлкните зубчатую половину на сером основании. Проверьте вращение."
         ],
         [
           "Raste den Zahnkranz in der grauen Basis ein. Er muss sich frei drehen."
@@ -2579,10 +2522,10 @@
           "Skyv akslingen gjennom midten av dreieskiven og L-bjelken bak den."
         ],
         [
-          "Вставьте ось в центр поворотного круга и в Г-образную балку за ним."
+          "Вставьте ось в центр поворотного круга и в Г-балку за ним."
         ],
         [
-          "Schiebe die Achse durch die Mitte der Drehscheibe und den L-Balken dahinter."
+          "Schiebe die Achse durch die Mitte des Drehkranzes und den L-Balken dahinter."
         ]
       ],
       "eye": [
@@ -2639,7 +2582,7 @@
           "Skyv tannhjulet på den bakre enden av akslingen, bak L-bjelken."
         ],
         [
-          "Наденьте шестерню на задний конец оси за Г-образной балкой."
+          "Наденьте шестерню на задний конец оси за Г-балкой."
         ],
         [
           "Schiebe das Zahnrad hinter dem L-Balken auf das hintere Achsenende."
@@ -3262,7 +3205,7 @@
           "Guide the red block onto the 7L axle. Line up both pins. Turn the worm until it meshes."
         ],
         [
-          "Skyv den røde klossen på 7L-akslingen. Rett inn begge stiftene. Drei snekken til den griper inn."
+          "Skyv den røde krysskoblingen på 7L-akslingen. Rett inn begge stiftene. Drei snekken til den griper inn."
         ],
         [
           "Наденьте красный блок на ось 7L. Совместите оба штифта с отверстиями. Поверните червяк до зацепления."
@@ -3411,7 +3354,19 @@
         -1
       ],
       "page": 29,
-      "sourceStep": 25
+      "sourceStep": 25,
+      "pull": [
+        [
+          [
+            83
+          ],
+          [
+            0,
+            0,
+            -95
+          ]
+        ]
+      ]
     },
     {
       "id": "fit-84",
@@ -3611,6 +3566,33 @@
             -20,
             0,
             0
+          ],
+          []
+        ]
+      ],
+      "arrows": [
+        [
+          [
+            -28,
+            -264,
+            -57
+          ],
+          [
+            12,
+            -264,
+            -57
+          ]
+        ],
+        [
+          [
+            -28,
+            -264,
+            -3
+          ],
+          [
+            12,
+            -264,
+            -3
           ]
         ]
       ]
@@ -3688,16 +3670,16 @@
       ],
       "text": [
         [
-          "Build this connector separately."
+          "Build this cross block separately."
         ],
         [
-          "Bygg denne koblingen for seg."
+          "Bygg denne krysskoblingen for seg."
         ],
         [
-          "Соберите этот соединитель отдельно."
+          "Соберите этот блок отдельно."
         ],
         [
-          "Baue diesen Verbinder separat."
+          "Baue diesen Kreuzblock separat."
         ]
       ],
       "eye": [
@@ -4394,13 +4376,13 @@
           "Build the top link separately."
         ],
         [
-          "Bygg den øvre koblingen for seg."
+          "Bygg den øvre delen for seg."
         ],
         [
           "Соберите верхний узел отдельно."
         ],
         [
-          "Baue die obere Verbindung separat."
+          "Baue die obere Baugruppe separat."
         ]
       ],
       "eye": [
@@ -4556,7 +4538,7 @@
           "Lower this link onto the blue pin and the black beam."
         ],
         [
-          "Senk koblingen ned på den blå stiften og den svarte bjelken."
+          "Senk denne delen ned på den blå stiften og den svarte bjelken."
         ],
         [
           "Опустите этот узел на синий штифт и чёрную балку."
@@ -4622,16 +4604,16 @@
       ],
       "text": [
         [
-          "Build this connector separately."
+          "Build this cross block separately."
         ],
         [
-          "Bygg denne koblingen for seg."
+          "Bygg denne krysskoblingen for seg."
         ],
         [
-          "Соберите этот соединитель отдельно."
+          "Соберите этот блок отдельно."
         ],
         [
-          "Baue diesen Verbinder separat."
+          "Baue diesen Kreuzblock separat."
         ]
       ],
       "eye": [
@@ -5121,13 +5103,13 @@
           "Hold two half bushes in the outer gap until the axle goes through."
         ],
         [
-          "Hold to halve hylser i det ytre gapet til akslingen går gjennom."
+          "Hold to halvhylser i det ytre gapet til akslingen går gjennom."
         ],
         [
           "Держите две полувтулки во внешнем зазоре до установки оси."
         ],
         [
-          "Halte zwei halbe Buchsen außen in der Lücke, bis die Achse durchgeht."
+          "Halte zwei Halbbuchsen außen in der Lücke, bis die Achse durchgeht."
         ]
       ],
       "eye": [
@@ -5187,13 +5169,13 @@
           "Place the last half bush beside the gear. Line up all four cross holes."
         ],
         [
-          "Legg den siste halve hylsen inntil tannhjulet. Rett inn alle fire krysshullene."
+          "Legg den siste halvhylsen inntil tannhjulet. Rett inn alle fire krysshullene."
         ],
         [
           "Поставьте последнюю полувтулку рядом с шестернёй. Совместите все четыре крестообразных отверстия."
         ],
         [
-          "Lege die letzte halbe Buchse ans Zahnrad. Richte alle vier Kreuzlöcher aus."
+          "Lege die letzte Halbbuchse ans Zahnrad. Richte alle vier Kreuzlöcher aus."
         ]
       ],
       "eye": [
@@ -5250,16 +5232,16 @@
       "refs": [],
       "text": [
         [
-          "Slide the motor unit onto the axle through the bevel gear and three bushes. Press in both black pins."
+          "Slide the motor unit onto the axle through the bevel gear and three half bushes. Press in both black pins."
         ],
         [
-          "Skyv motorenheten på akslingen gjennom det koniske tannhjulet og tre hylser. Trykk inn begge svarte stiftene."
+          "Skyv motorenheten på akslingen gjennom det koniske tannhjulet og tre halvhylser. Trykk inn begge svarte stiftene."
         ],
         [
-          "Наденьте узел мотора на ось через коническую шестерню и три втулки. Вдавите оба чёрных штифта."
+          "Наденьте узел мотора на ось через коническую шестерню и три полувтулки. Вдавите оба чёрных штифта."
         ],
         [
-          "Schiebe die Motoreinheit über das Kegelrad und drei Buchsen auf die Achse. Drücke beide schwarzen Stifte ein."
+          "Schiebe die Motoreinheit über das Kegelrad und drei Halbbuchsen auf die Achse. Drücke beide schwarzen Stifte ein."
         ]
       ],
       "eye": [
@@ -5907,7 +5889,7 @@
           "Push the axle in until it is flush with the left side of the red block."
         ],
         [
-          "Skyv akslingen inn til den flukter med venstre side av den røde klossen."
+          "Skyv akslingen inn til den flukter med venstre side av den røde krysskoblingen."
         ],
         [
           "Вставьте ось заподлицо с левой стороной красного блока."
@@ -6602,10 +6584,10 @@
       ],
       "text": [
         [
-          "Fit the rechargeable pack or six AA cells first. See the close-up for the pins."
+          "Fit the rechargeable battery or six AA cells first. See the close-up for the pins."
         ],
         [
-          "Sett inn batteripakken eller seks AA-batterier først. Se stiftene i nærbildet."
+          "Sett inn det oppladbare batteriet eller seks AA-batterier først. Se stiftene i nærbildet."
         ],
         [
           "Сначала вставьте аккумулятор или шесть батареек AA. Штифты видны крупным планом."
@@ -6986,7 +6968,7 @@
           "Push both long ends through the middle block from behind."
         ],
         [
-          "Skyv begge lange endene gjennom den midterste klossen bakfra."
+          "Skyv begge lange endene gjennom den midterste krysskoblingen bakfra."
         ],
         [
           "Вставьте оба штифта сзади в средний блок длинными концами вперёд."
@@ -7007,7 +6989,12 @@
         173
       ],
       "page": 72,
-      "sourceStep": 51
+      "sourceStep": 51,
+      "second": [
+        0.8,
+        -0.5,
+        0.75
+      ]
     },
     {
       "id": "fit-176",
@@ -7055,7 +7042,7 @@
           "Push both long ends through the left block from behind."
         ],
         [
-          "Skyv begge lange endene gjennom den venstre klossen bakfra."
+          "Skyv begge lange endene gjennom den venstre krysskoblingen bakfra."
         ],
         [
           "Вставьте оба штифта сзади в левый блок длинными концами вперёд."
@@ -7079,7 +7066,25 @@
         176
       ],
       "page": 72,
-      "sourceStep": 51
+      "sourceStep": 51,
+      "pull": [
+        [
+          [
+            177,
+            178
+          ],
+          [
+            0,
+            0,
+            60
+          ]
+        ]
+      ],
+      "second": [
+        0.8,
+        -0.5,
+        0.75
+      ]
     },
     {
       "id": "fit-179",
@@ -7943,16 +7948,16 @@
       "refs": [],
       "text": [
         [
-          "Fit both uprights to the base with two pins each."
+          "Fit both uprights to the bottom of the dial with two pins each."
         ],
         [
-          "Fest begge stolpene til sokkelen med to stifter hver."
+          "Fest begge stolpene nederst på urskiven med to stifter hver."
         ],
         [
-          "Установите обе стойки на основание, по два штифта на каждую."
+          "Установите обе стойки на нижнюю часть циферблата, по два штифта на каждую."
         ],
         [
-          "Befestige beide Stützen mit je zwei Stiften an der Basis."
+          "Befestige beide Stützen mit je zwei Stiften am unteren Teil des Zifferblatts."
         ]
       ],
       "eye": [
@@ -8779,10 +8784,10 @@
           "Hold den røde kragen på siden som er vist."
         ],
         [
-          "Оставьте красную втулку с показанной стороны."
+          "Оставьте красный буртик с показанной стороны."
         ],
         [
-          "Lass die rote Buchse auf der gezeigten Seite."
+          "Lass den roten Kragen auf der gezeigten Seite."
         ]
       ],
       "eye": [
@@ -8847,10 +8852,10 @@
           "Hold den røde kragen på siden som er vist."
         ],
         [
-          "Оставьте красную втулку с показанной стороны."
+          "Оставьте красный буртик с показанной стороны."
         ],
         [
-          "Lass die rote Buchse auf der gezeigten Seite."
+          "Lass den roten Kragen auf der gezeigten Seite."
         ]
       ],
       "eye": [
@@ -8917,10 +8922,10 @@
           "Hold den røde kragen på siden som er vist."
         ],
         [
-          "Оставьте красную втулку с показанной стороны."
+          "Оставьте красный буртик с показанной стороны."
         ],
         [
-          "Lass die rote Buchse auf der gezeigten Seite."
+          "Lass den roten Kragen auf der gezeigten Seite."
         ]
       ],
       "eye": [
@@ -8989,10 +8994,10 @@
           "Hold den røde kragen på siden som er vist."
         ],
         [
-          "Оставьте красную втулку с показанной стороны."
+          "Оставьте красный буртик с показанной стороны."
         ],
         [
-          "Lass die rote Buchse auf der gezeigten Seite."
+          "Lass den roten Kragen auf der gezeigten Seite."
         ]
       ],
       "eye": [
@@ -9376,7 +9381,7 @@
           "25 cm · Minuttviser → A"
         ],
         [
-          "25 cm · Минутная стрелка → A"
+          "25 см · Минутная стрелка → A"
         ],
         [
           "25 cm · Minutenzeiger → A"
@@ -9458,7 +9463,7 @@
           "25 cm · Timeviser → B"
         ],
         [
-          "25 cm · Часовая стрелка → B"
+          "25 см · Часовая стрелка → B"
         ],
         [
           "25 cm · Stundenzeiger → B"
@@ -9537,7 +9542,7 @@
           "25 cm · Trykksensor → 1"
         ],
         [
-          "25 cm · Датчик касания → 1"
+          "25 см · Датчик касания → 1"
         ],
         [
           "25 cm · Berührungssensor → 1"
@@ -9632,17 +9637,11 @@
             248
           ],
           [
-            0.0,
-            44.0,
-            0.0
+            0,
+            44,
+            0
           ],
-          [
-            [
-              -26.004,
-              -189.986,
-              410.0
-            ]
-          ]
+          []
         ],
         [
           [
@@ -9653,13 +9652,7 @@
             42,
             0
           ],
-          [
-            [
-              1.995,
-              -20.004,
-              233
-            ]
-          ]
+          []
         ]
       ],
       "routes": [
@@ -9684,7 +9677,33 @@
         "Замена батареек",
         "Batterien wechseln"
       ],
-      "optional": 1
+      "optional": 1,
+      "arrows": [
+        [
+          [
+            4,
+            -165,
+            410
+          ],
+          [
+            4,
+            -90,
+            410
+          ]
+        ],
+        [
+          [
+            32,
+            0,
+            233
+          ],
+          [
+            32,
+            75,
+            233
+          ]
+        ]
+      ]
     },
     {
       "id": "release-b",
@@ -9714,34 +9733,22 @@
             246
           ],
           [
-            0.0,
-            0.0,
-            44.0
+            0,
+            0,
+            44
           ],
-          [
-            [
-              -120.001,
-              -111.001,
-              259.999
-            ]
-          ]
+          []
         ],
         [
           [
             247
           ],
           [
-            0.0,
-            -44.0,
-            0.0011
+            0,
+            -44,
+            0
           ],
-          [
-            [
-              1.996,
-              -280.004,
-              261.007
-            ]
-          ]
+          []
         ]
       ],
       "routes": [
@@ -9758,61 +9765,53 @@
           261.0011
         ]
       },
-      "optional": 1
-    },
-    {
-      "id": "release-a",
-      "refs": [],
-      "text": [
-        [
-          "Leave cable A plugged in at both ends."
-        ],
-        [
-          "La kabel A stå i begge endene."
-        ],
-        [
-          "Кабель A оставьте подключённым с обоих концов."
-        ],
-        [
-          "Lass Kabel A an beiden Enden eingesteckt."
-        ]
-      ],
-      "eye": [
-        0.48,
-        -0.74,
-        0.89
-      ],
-      "routes": [
-        "A"
-      ],
-      "fixedRoutes": [],
-      "tags": {
-        "A": [
-          2,
-          -302,
-          233
-        ]
-      },
       "optional": 1,
-      "away": [
-        3
+      "arrows": [
+        [
+          [
+            -120,
+            -141,
+            285
+          ],
+          [
+            -120,
+            -141,
+            360
+          ]
+        ],
+        [
+          [
+            32,
+            -305,
+            261
+          ],
+          [
+            32,
+            -380,
+            261
+          ]
+        ]
       ]
     },
     {
-      "id": "switch-stand",
+      "id": "release-switch",
       "refs": [],
       "text": [
         [
-          "Support the clock. Pull off the touch sensor and then the rear stand."
+          "Pull off the touch sensor with its beam.",
+          "Leave the rear stand on."
         ],
         [
-          "Støtt klokken. Ta av trykksensoren og så det bakre stativet."
+          "Trekk av trykksensoren med bjelken.",
+          "La det bakre stativet stå på."
         ],
         [
-          "Придерживайте часы. Снимите датчик касания, затем заднюю подставку."
+          "Снимите датчик касания вместе с балкой.",
+          "Заднюю подставку не снимайте."
         ],
         [
-          "Stütze die Uhr. Ziehe zuerst den Berührungssensor und dann die hintere Stütze ab."
+          "Ziehe den Berührungssensor mit seinem Balken ab.",
+          "Lass den hinteren Ständer dran."
         ]
       ],
       "eye": [
@@ -9823,27 +9822,11 @@
       "off": [
         [
           [
-            170,
-            171,
-            172,
-            173,
-            174,
-            175,
-            176,
-            177,
-            178,
-            179,
-            180,
-            181,
-            182,
-            183,
             184,
             185,
             186,
             187,
-            188,
-            242,
-            243
+            188
           ],
           [
             0,
@@ -9910,15 +9893,19 @@
       "refs": [],
       "text": [
         [
+          "Hold the EV3.",
           "Pull the large motor and support off the axle together."
         ],
         [
+          "Hold fast EV3.",
           "Trekk den store motoren og festet av akslingen sammen."
         ],
         [
+          "Придерживайте EV3.",
           "Снимите с оси большой мотор вместе с опорой."
         ],
         [
+          "Halte den EV3 fest.",
           "Ziehe den großen Motor mit der Halterung von der Achse."
         ]
       ],
@@ -9982,57 +9969,7 @@
       ],
       "fixedRoutes": [
         "A"
-      ]
-    },
-    {
-      "id": "free-brick",
-      "refs": [],
-      "text": [
-        [
-          "Hold the frame. Pull the EV3 straight back.",
-          "If cable A gets tight, take it out of the EV3."
-        ],
-        [
-          "Hold rammen. Trekk EV3 rett bakover.",
-          "Hvis kabel A strammer, trekker du den ut av EV3."
-        ],
-        [
-          "Держите раму. Потяните EV3 назад.",
-          "Если кабель A натянется, отсоедините его от EV3."
-        ],
-        [
-          "Halte den Rahmen und ziehe den EV3 nach hinten.",
-          "Wenn Kabel A spannt, zieh es aus dem EV3."
-        ]
       ],
-      "eye": [
-        -1,
-        -0.5,
-        0.45
-      ],
-      "off": [
-        [
-          [
-            165,
-            245
-          ],
-          [
-            0,
-            0,
-            195
-          ]
-        ]
-      ],
-      "optional": 1,
-      "second": [
-        0.5481197040951913,
-        -0.7431448254773942,
-        -0.38379754864872856
-      ],
-      "routes": [
-        "A-out"
-      ],
-      "fixedRoutes": [],
       "closeup": false
     },
     {
@@ -10040,32 +9977,30 @@
       "refs": [],
       "text": [
         [
-          "Squeeze both tabs. Lift off the AA lid.",
-          "Cable A is not shown in these pictures."
+          "Press both tabs and lift the lid."
         ],
         [
-          "Klem inn begge låsene. Løft av AA-lokket.",
-          "Kabel A vises ikke på disse bildene."
+          "Trykk på begge tappene og løft av lokket."
         ],
         [
-          "Сожмите обе защёлки. Снимите крышку отсека AA.",
-          "Кабель A на этих рисунках не показан."
+          "Нажмите на обе защёлки и снимите крышку."
         ],
         [
-          "Drücke beide Laschen zusammen. Hebe den Batteriedeckel ab.",
-          "Kabel A fehlt auf diesen Bildern."
+          "Drücke beide Laschen und hebe den Deckel ab."
         ]
       ],
       "eye": [
-        -0.87,
-        -0.43,
-        1
+        -0.8,
+        -0.5,
+        0.9
       ],
-      "restore": "plug-1",
-      "draw": [
-        165
+      "optional": 1,
+      "routes": [
+        "A"
       ],
-      "optional": 1
+      "fixedRoutes": [
+        "A"
+      ]
     },
     {
       "id": "remove-aa",
@@ -10085,9 +10020,9 @@
         ]
       ],
       "eye": [
-        -0.87,
-        -0.43,
-        1
+        -0.8,
+        -0.5,
+        0.9
       ],
       "draw": [
         165
@@ -10112,9 +10047,9 @@
         ]
       ],
       "eye": [
-        -0.87,
-        -0.43,
-        1
+        -0.8,
+        -0.5,
+        0.9
       ],
       "draw": [
         165
@@ -10139,14 +10074,66 @@
         ]
       ],
       "eye": [
-        -0.87,
-        -0.43,
-        1
+        -0.8,
+        -0.5,
+        0.9
       ],
-      "draw": [
-        165
+      "optional": 1,
+      "restore": "plug-1",
+      "away": [
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        166,
+        167,
+        168,
+        169,
+        184,
+        185,
+        186,
+        187,
+        188,
+        246,
+        247,
+        248,
+        249
       ],
-      "optional": 1
+      "routes": [
+        "A"
+      ],
+      "fixedRoutes": [
+        "A"
+      ]
     }
   ],
   "finished": "plug-1"

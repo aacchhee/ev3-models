@@ -457,7 +457,7 @@
     {
       "text": [
         "Hold the red block in the frame until the two axles lock it.",
-        "Hold den røde klossen i rammen til de to akslingene låser den.",
+        "Hold den røde krysskoblingen i rammen til de to akslingene låser den.",
         "Держите красный блок в раме до установки двух осей.",
         "Halte den roten Block im Rahmen, bis die beiden Achsen ihn sichern."
       ],
@@ -466,7 +466,7 @@
     {
       "text": [
         "Hold the red block in the frame until the two axles lock it.",
-        "Hold den røde klossen i rammen til de to akslingene låser den.",
+        "Hold den røde krysskoblingen i rammen til de to akslingene låser den.",
         "Держите красный блок в раме до установки двух осей.",
         "Halte den roten Block im Rahmen, bis die beiden Achsen ihn sichern."
       ],
@@ -475,7 +475,7 @@
     {
       "text": [
         "Hold the red block in the frame until the two axles lock it.",
-        "Hold den røde klossen i rammen til de to akslingene låser den.",
+        "Hold den røde krysskoblingen i rammen til de to akslingene låser den.",
         "Держите красный блок в раме до установки двух осей.",
         "Halte den roten Block im Rahmen, bis die beiden Achsen ihn sichern."
       ],
@@ -504,7 +504,7 @@
     {
       "text": [
         "Check the three blocks. Both axles must reach the other side.",
-        "Sjekk de tre klossene. Begge akslingene må nå den andre siden.",
+        "Sjekk de tre krysskoblingene. Begge akslingene må nå den andre siden.",
         "Проверьте три блока. Обе оси должны дойти до другой стороны.",
         "Prüfe die drei Blöcke. Beide Achsen müssen bis zur anderen Seite reichen."
       ],
@@ -532,7 +532,7 @@
       "text": [
         "Clip the toothed half into the grey base. It must turn freely.",
         "Klikk tannkransen inn i den grå sokkelen. Den skal gå lett rundt.",
-        "Защёлкните зубчатую половину на серой основе. Проверьте вращение.",
+        "Защёлкните зубчатую половину на сером основании. Проверьте вращение.",
         "Raste den Zahnkranz in der grauen Basis ein. Er muss sich frei drehen."
       ],
       "parts": "99010-0:1"
@@ -541,8 +541,8 @@
       "text": [
         "Slide the axle through the centre of the turntable and the L beam behind it.",
         "Skyv akslingen gjennom midten av dreieskiven og L-bjelken bak den.",
-        "Вставьте ось в центр поворотного круга и в Г-образную балку за ним.",
-        "Schiebe die Achse durch die Mitte der Drehscheibe und den L-Balken dahinter."
+        "Вставьте ось в центр поворотного круга и в Г-балку за ним.",
+        "Schiebe die Achse durch die Mitte des Drehkranzes und den L-Balken dahinter."
       ],
       "parts": "32073-71:1",
       "detail": 2
@@ -551,7 +551,7 @@
       "text": [
         "Slide the gear onto the back end of the axle, behind the L beam.",
         "Skyv tannhjulet på den bakre enden av akslingen, bak L-bjelken.",
-        "Наденьте шестерню на задний конец оси за Г-образной балкой.",
+        "Наденьте шестерню на задний конец оси за Г-балкой.",
         "Schiebe das Zahnrad hinter dem L-Balken auf das hintere Achsenende."
       ],
       "parts": "3648b-72:1"
@@ -679,7 +679,7 @@
     {
       "text": [
         "Guide the red block onto the 7L axle. Line up both pins. Turn the worm until it meshes.",
-        "Skyv den røde klossen på 7L-akslingen. Rett inn begge stiftene. Drei snekken til den griper inn.",
+        "Skyv den røde krysskoblingen på 7L-akslingen. Rett inn begge stiftene. Drei snekken til den griper inn.",
         "Наденьте красный блок на ось 7L. Совместите оба штифта с отверстиями. Поверните червяк до зацепления.",
         "Schiebe den roten Block auf die 7L-Achse. Richte beide Stifte aus. Drehe die Schnecke, bis sie eingreift."
       ],
@@ -787,10 +787,10 @@
     },
     {
       "text": [
-        "Build this connector separately.",
-        "Bygg denne koblingen for seg.",
-        "Соберите этот соединитель отдельно.",
-        "Baue diesen Verbinder separat."
+        "Build this cross block separately.",
+        "Bygg denne krysskoblingen for seg.",
+        "Соберите этот блок отдельно.",
+        "Baue diesen Kreuzblock separat."
       ],
       "parts": "6536-4:1"
     },
@@ -953,9 +953,9 @@
     {
       "text": [
         "Build the top link separately.",
-        "Bygg den øvre koblingen for seg.",
+        "Bygg den øvre delen for seg.",
         "Соберите верхний узел отдельно.",
-        "Baue die obere Verbindung separat."
+        "Baue die obere Baugruppe separat."
       ],
       "parts": "32013-4:1"
     },
@@ -999,7 +999,7 @@
     {
       "text": [
         "Lower this link onto the blue pin and the black beam.",
-        "Senk koblingen ned på den blå stiften og den svarte bjelken.",
+        "Senk denne delen ned på den blå stiften og den svarte bjelken.",
         "Опустите этот узел на синий штифт и чёрную балку.",
         "Senke diese Baugruppe auf den blauen Stift und den schwarzen Balken."
       ],
@@ -1007,10 +1007,10 @@
     },
     {
       "text": [
-        "Build this connector separately.",
-        "Bygg denne koblingen for seg.",
-        "Соберите этот соединитель отдельно.",
-        "Baue diesen Verbinder separat."
+        "Build this cross block separately.",
+        "Bygg denne krysskoblingen for seg.",
+        "Соберите этот блок отдельно.",
+        "Baue diesen Kreuzblock separat."
       ],
       "parts": "6536-4:1"
     },
@@ -1091,27 +1091,27 @@
     {
       "text": [
         "Hold two half bushes in the outer gap until the axle goes through.",
-        "Hold to halve hylser i det ytre gapet til akslingen går gjennom.",
+        "Hold to halvhylser i det ytre gapet til akslingen går gjennom.",
         "Держите две полувтулки во внешнем зазоре до установки оси.",
-        "Halte zwei halbe Buchsen außen in der Lücke, bis die Achse durchgeht."
+        "Halte zwei Halbbuchsen außen in der Lücke, bis die Achse durchgeht."
       ],
       "parts": "32123a-14:2"
     },
     {
       "text": [
         "Place the last half bush beside the gear. Line up all four cross holes.",
-        "Legg den siste halve hylsen inntil tannhjulet. Rett inn alle fire krysshullene.",
+        "Legg den siste halvhylsen inntil tannhjulet. Rett inn alle fire krysshullene.",
         "Поставьте последнюю полувтулку рядом с шестернёй. Совместите все четыре крестообразных отверстия.",
-        "Lege die letzte halbe Buchse ans Zahnrad. Richte alle vier Kreuzlöcher aus."
+        "Lege die letzte Halbbuchse ans Zahnrad. Richte alle vier Kreuzlöcher aus."
       ],
       "parts": "32123a-14:1"
     },
     {
       "text": [
-        "Slide the motor unit onto the axle through the bevel gear and three bushes. Press in both black pins.",
-        "Skyv motorenheten på akslingen gjennom det koniske tannhjulet og tre hylser. Trykk inn begge svarte stiftene.",
-        "Наденьте узел мотора на ось через коническую шестерню и три втулки. Вдавите оба чёрных штифта.",
-        "Schiebe die Motoreinheit über das Kegelrad und drei Buchsen auf die Achse. Drücke beide schwarzen Stifte ein."
+        "Slide the motor unit onto the axle through the bevel gear and three half bushes. Press in both black pins.",
+        "Skyv motorenheten på akslingen gjennom det koniske tannhjulet og tre halvhylser. Trykk inn begge svarte stiftene.",
+        "Наденьте узел мотора на ось через коническую шестерню и три полувтулки. Вдавите оба чёрных штифта.",
+        "Schiebe die Motoreinheit über das Kegelrad und drei Halbbuchsen auf die Achse. Drücke beide schwarzen Stifte ein."
       ],
       "parts": "",
       "detail": 1
@@ -1256,7 +1256,7 @@
     {
       "text": [
         "Push the axle in until it is flush with the left side of the red block.",
-        "Skyv akslingen inn til den flukter med venstre side av den røde klossen.",
+        "Skyv akslingen inn til den flukter med venstre side av den røde krysskoblingen.",
         "Вставьте ось заподлицо с левой стороной красного блока.",
         "Schiebe die Achse ein, bis sie links am roten Block bündig ist."
       ],
@@ -1372,8 +1372,8 @@
     },
     {
       "text": [
-        "Fit the rechargeable pack or six AA cells first. See the close-up for the pins.",
-        "Sett inn batteripakken eller seks AA-batterier først. Se stiftene i nærbildet.",
+        "Fit the rechargeable battery or six AA cells first. See the close-up for the pins.",
+        "Sett inn det oppladbare batteriet eller seks AA-batterier først. Se stiftene i nærbildet.",
         "Сначала вставьте аккумулятор или шесть батареек AA. Штифты видны крупным планом.",
         "Setze zuerst den Akku oder sechs AA-Batterien ein. Das Detail zeigt die Stifte."
       ],
@@ -1465,11 +1465,12 @@
     {
       "text": [
         "Push both long ends through the middle block from behind.",
-        "Skyv begge lange endene gjennom den midterste klossen bakfra.",
+        "Skyv begge lange endene gjennom den midterste krysskoblingen bakfra.",
         "Вставьте оба штифта сзади в средний блок длинными концами вперёд.",
         "Schiebe beide langen Enden von hinten durch den mittleren Block."
       ],
-      "parts": "6558-1:2"
+      "parts": "6558-1:2",
+      "detail": 1
     },
     {
       "text": [
@@ -1483,11 +1484,12 @@
     {
       "text": [
         "Push both long ends through the left block from behind.",
-        "Skyv begge lange endene gjennom den venstre klossen bakfra.",
+        "Skyv begge lange endene gjennom den venstre krysskoblingen bakfra.",
         "Вставьте оба штифта сзади в левый блок длинными концами вперёд.",
         "Schiebe beide langen Enden von hinten durch den linken Block."
       ],
-      "parts": "6558-1:2"
+      "parts": "6558-1:2",
+      "detail": 1
     },
     {
       "text": [
@@ -1717,10 +1719,10 @@
     },
     {
       "text": [
-        "Fit both uprights to the base with two pins each.",
-        "Fest begge stolpene til sokkelen med to stifter hver.",
-        "Установите обе стойки на основание, по два штифта на каждую.",
-        "Befestige beide Stützen mit je zwei Stiften an der Basis."
+        "Fit both uprights to the bottom of the dial with two pins each.",
+        "Fest begge stolpene nederst på urskiven med to stifter hver.",
+        "Установите обе стойки на нижнюю часть циферблата, по два штифта на каждую.",
+        "Befestige beide Stützen mit je zwei Stiften am unteren Teil des Zifferblatts."
       ],
       "parts": ""
     },
@@ -1845,8 +1847,8 @@
       "text": [
         "Keep the red collar on the side shown.",
         "Hold den røde kragen på siden som er vist.",
-        "Оставьте красную втулку с показанной стороны.",
-        "Lass die rote Buchse auf der gezeigten Seite."
+        "Оставьте красный буртик с показанной стороны.",
+        "Lass den roten Kragen auf der gezeigten Seite."
       ],
       "parts": "32054-4:2"
     },
@@ -1854,8 +1856,8 @@
       "text": [
         "Keep the red collar on the side shown.",
         "Hold den røde kragen på siden som er vist.",
-        "Оставьте красную втулку с показанной стороны.",
-        "Lass die rote Buchse auf der gezeigten Seite."
+        "Оставьте красный буртик с показанной стороны.",
+        "Lass den roten Kragen auf der gezeigten Seite."
       ],
       "parts": "32054-4:2"
     },
@@ -1863,8 +1865,8 @@
       "text": [
         "Keep the red collar on the side shown.",
         "Hold den røde kragen på siden som er vist.",
-        "Оставьте красную втулку с показанной стороны.",
-        "Lass die rote Buchse auf der gezeigten Seite."
+        "Оставьте красный буртик с показанной стороны.",
+        "Lass den roten Kragen auf der gezeigten Seite."
       ],
       "parts": "32054-4:2"
     },
@@ -1872,8 +1874,8 @@
       "text": [
         "Keep the red collar on the side shown.",
         "Hold den røde kragen på siden som er vist.",
-        "Оставьте красную втулку с показанной стороны.",
-        "Lass die rote Buchse auf der gezeigten Seite."
+        "Оставьте красный буртик с показанной стороны.",
+        "Lass den roten Kragen auf der gezeigten Seite."
       ],
       "parts": "32054-4:2"
     },
@@ -1954,7 +1956,7 @@
       "text": [
         "25 cm · Minute hand → A",
         "25 cm · Minuttviser → A",
-        "25 cm · Минутная стрелка → A",
+        "25 см · Минутная стрелка → A",
         "25 cm · Minutenzeiger → A"
       ],
       "parts": "11145-0:1"
@@ -1963,7 +1965,7 @@
       "text": [
         "25 cm · Hour hand → B",
         "25 cm · Timeviser → B",
-        "25 cm · Часовая стрелка → B",
+        "25 см · Часовая стрелка → B",
         "25 cm · Stundenzeiger → B"
       ],
       "parts": "11145-0:1"
@@ -1972,7 +1974,7 @@
       "text": [
         "25 cm · Touch sensor → 1",
         "25 cm · Trykksensor → 1",
-        "25 cm · Датчик касания → 1",
+        "25 см · Датчик касания → 1",
         "25 cm · Berührungssensor → 1"
       ],
       "parts": "11145-0:1"
@@ -1999,20 +2001,10 @@
     },
     {
       "text": [
-        "Leave cable A plugged in at both ends.",
-        "La kabel A stå i begge endene.",
-        "Кабель A оставьте подключённым с обоих концов.",
-        "Lass Kabel A an beiden Enden eingesteckt."
-      ],
-      "parts": "",
-      "optional": 1
-    },
-    {
-      "text": [
-        "Support the clock. Pull off the touch sensor and then the rear stand.",
-        "Støtt klokken. Ta av trykksensoren og så det bakre stativet.",
-        "Придерживайте часы. Снимите датчик касания, затем заднюю подставку.",
-        "Stütze die Uhr. Ziehe zuerst den Berührungssensor und dann die hintere Stütze ab."
+        "Pull off the touch sensor with its beam.\nLeave the rear stand on.",
+        "Trekk av trykksensoren med bjelken.\nLa det bakre stativet stå på.",
+        "Снимите датчик касания вместе с балкой.\nЗаднюю подставку не снимайте.",
+        "Ziehe den Berührungssensor mit seinem Balken ab.\nLass den hinteren Ständer dran."
       ],
       "parts": "",
       "optional": 1
@@ -2029,10 +2021,10 @@
     },
     {
       "text": [
-        "Pull the large motor and support off the axle together.",
-        "Trekk den store motoren og festet av akslingen sammen.",
-        "Снимите с оси большой мотор вместе с опорой.",
-        "Ziehe den großen Motor mit der Halterung von der Achse."
+        "Hold the EV3.\nPull the large motor and support off the axle together.",
+        "Hold fast EV3.\nTrekk den store motoren og festet av akslingen sammen.",
+        "Придерживайте EV3.\nСнимите с оси большой мотор вместе с опорой.",
+        "Halte den EV3 fest.\nZiehe den großen Motor mit der Halterung von der Achse."
       ],
       "parts": "",
       "detail": 1,
@@ -2040,21 +2032,10 @@
     },
     {
       "text": [
-        "Hold the frame. Pull the EV3 straight back.\nIf cable A gets tight, take it out of the EV3.",
-        "Hold rammen. Trekk EV3 rett bakover.\nHvis kabel A strammer, trekker du den ut av EV3.",
-        "Держите раму. Потяните EV3 назад.\nЕсли кабель A натянется, отсоедините его от EV3.",
-        "Halte den Rahmen und ziehe den EV3 nach hinten.\nWenn Kabel A spannt, zieh es aus dem EV3."
-      ],
-      "parts": "",
-      "detail": 1,
-      "optional": 1
-    },
-    {
-      "text": [
-        "Squeeze both tabs. Lift off the AA lid.\nCable A is not shown in these pictures.",
-        "Klem inn begge låsene. Løft av AA-lokket.\nKabel A vises ikke på disse bildene.",
-        "Сожмите обе защёлки. Снимите крышку отсека AA.\nКабель A на этих рисунках не показан.",
-        "Drücke beide Laschen zusammen. Hebe den Batteriedeckel ab.\nKabel A fehlt auf diesen Bildern."
+        "Press both tabs and lift the lid.",
+        "Trykk på begge tappene og løft av lokket.",
+        "Нажмите на обе защёлки и снимите крышку.",
+        "Drücke beide Laschen und hebe den Deckel ab."
       ],
       "parts": "",
       "optional": 1
