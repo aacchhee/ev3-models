@@ -16,7 +16,7 @@ redrawn:
 lego-pages:
   colour: yellow
   text: ["We redrew LEGO's guide page by page in small steps, and an independent check passed. Nobody has built this version from our drawings yet.", "Vi har tegnet LEGOs veiledning på nytt, side for side i små trinn, og en uavhengig kontroll er bestått. Ingen har bygd denne versjonen etter tegningene våre ennå.", "Мы перерисовали инструкцию LEGO страница за страницей, маленькими шагами. Независимая проверка пройдена. По нашим рисункам ещё никто не собирал эту версию.", "Wir haben die Anleitung von LEGO Seite für Seite in kleinen Schritten neu gezeichnet, und eine unabhängige Prüfung ist bestanden. Noch hat niemand diese Version nach unseren Zeichnungen gebaut."]
-  models: []
+  models: [rac3r]
 author-pages:
   colour: yellow
   text: ["We drew the author's guide again in small steps, and an independent check passed. Nobody has built this version from our drawings yet.", "Vi har tegnet forfatterens veiledning på nytt i små trinn, og en uavhengig kontroll er bestått. Ingen har bygd denne versjonen etter tegningene våre ennå.", "Мы перерисовали инструкцию автора маленькими шагами. Независимая проверка пройдена. По нашим рисункам ещё никто не собирал эту версию.", "Wir haben die Anleitung des Autors in kleinen Schritten neu gezeichnet, und eine unabhängige Prüfung ist bestanden. Noch hat niemand diese Version nach unseren Zeichnungen gebaut."]
@@ -24,11 +24,11 @@ author-pages:
 checked:
   colour: yellow
   text: ["Our instructions are complete and passed all checks and independent reviews. Nobody has built this version from them yet.", "Veiledningen vår er komplett og har bestått alle kontroller og uavhengige gjennomganger. Ingen har bygd denne versjonen etter den ennå.", "Наша инструкция полная и прошла все проверки, включая независимую. По ней ещё никто не собирал эту версию.", "Unsere Anleitung ist vollständig und hat alle Prüfungen einschließlich der unabhängigen Begutachtung bestanden. Noch hat niemand diese Version danach gebaut."]
-  models: [sambot, discovery, discovery-range, discovery-dual, endeavour, droidbot-2, compact-bot, triple-torque, color-sorter, gyro-boy, quadcopter, cor3, wytch3, droidbot-jr, robot-arm, puppy, upright-rover-core, raised-load-cart, passive-scoop, enterprise, enterprise-range, enterprise-dual, flipper-sumo, track3r, track3r-ball, track3r-claw, track3r-hammer, track3r-spinner, driving-base]
+  models: [sambot, discovery, discovery-range, discovery-dual, endeavour, droidbot-2, compact-bot, triple-torque, color-sorter, gyro-boy, quadcopter, cor3, wytch3, droidbot-jr, robot-arm, puppy, upright-rover-core, raised-load-cart, passive-scoop, enterprise, enterprise-range, enterprise-dual, flipper-sumo, track3r, track3r-ball, track3r-claw, track3r-hammer, track3r-spinner, driving-base, cyberbot, seesaw, egg-decorator-core]
 changed:
   colour: yellow
   text: ["This is LEGO's robot, but we moved two beams so the rechargeable battery fits. The steps passed an independent check. Nobody has built this version from them yet.", "Dette er LEGOs robot, men vi har flyttet to bjelker så det oppladbare batteriet får plass. Trinnene har bestått en uavhengig kontroll. Ingen har bygd denne versjonen etter dem ennå.", "Это робот LEGO, но мы сдвинули две балки, чтобы поместился аккумулятор. Шаги прошли независимую проверку. По ним ещё никто не собирал эту версию.", "Das ist der Roboter von LEGO, aber wir haben zwei Balken versetzt, damit der Akku passt. Die Schritte haben eine unabhängige Prüfung bestanden. Noch hat niemand diese Version danach gebaut."]
-  models: []
+  models: [robodoz3r]
 raised:
   colour: yellow
   text: ["This is LEGO's robot, but the EV3 sits one hole higher so the rechargeable battery fits. The steps passed an independent check. Nobody has built this version from them yet.", "Dette er LEGOs robot, men EV3 sitter ett hull høyere så det oppladbare batteriet får plass. Trinnene har bestått en uavhengig kontroll. Ingen har bygd denne versjonen etter dem ennå.", "Это робот LEGO, но блок EV3 стоит на одно отверстие выше, чтобы поместился аккумулятор. Шаги прошли независимую проверку. По ним ещё никто не собирал эту версию.", "Das ist der Roboter von LEGO, aber der EV3 sitzt ein Loch höher, damit der Akku passt. Die Schritte haben eine unabhängige Prüfung bestanden. Noch hat niemand diese Version danach gebaut."]
@@ -36,7 +36,7 @@ raised:
 review-pending:
   colour: red
   text: ["We still need to verify all the steps in this version.", "Vi må fortsatt kontrollere alle trinnene i denne versjonen.", "Проверка всех шагов этой версии ещё не завершена.", "Die Prüfung aller Schritte dieser Version ist noch nicht abgeschlossen."]
-  models: [rac3r, robodoz3r, nxt-camp-bot, four-wheel-sumo, cyberbot, nxtbot, seesaw, nxt-driving-base, im-possible-too, egg-decorator-core]
+  models: [nxt-camp-bot, four-wheel-sumo, nxtbot, nxt-driving-base, im-possible-too]
 mistakes:
   colour: red
   text: ["Our check found mistakes in our drawings or texts. Follow the author's own pages until the next version.", "Kontrollen vår fant feil i tegningene eller tekstene våre. Følg forfatterens egne sider til neste versjon.", "При проверке нашлись ошибки в наших рисунках или текстах. До следующей версии собирайте по страницам автора.", "Unsere Kontrolle fand Fehler in unseren Zeichnungen oder Texten. Folge bis zur nächsten Version den Seiten des Autors."]
