@@ -6,7 +6,7 @@ vehicles:
 machines:
   name: [Working machines, Maskiner, Рабочие машины, Maschinen]
   cover: bobb3e
-  robots: [bobb3e, robot-arm, gripp3r, driving-bas3, robodoz3r, color-sorter, plott3r, quadcopter, seesaw, mr-b3am, wack3m, sh3ll-game, el3ctric-guitar, egg-decorator, egg-decorator-core, ev3ram-candy-machine]
+  robots: [bobb3e, robot-arm, gripp3r, driving-bas3, robodoz3r, color-sorter, plott3r, quadcopter, seesaw, mr-b3am, wack3m, sh3ll-game, el3ctric-guitar, egg-decorator, egg-decorator-core, ev3ram-candy-machine, ev3ram-clock-2]
 characters:
   name: [Characters, Figurer, Персонажи, Figuren]
   cover: gyro-boy

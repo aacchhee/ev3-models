@@ -56,6 +56,8 @@ def sources():
         "https://www.youtube.com/watch?v=1yc62Ku6-4I", "video")
     add("egg-decorator-core", "YouTube", "Filipp Sudanov",
         "https://www.youtube.com/watch?v=1yc62Ku6-4I", "video")
+    add("ev3ram-clock-2", "EV3 Robots and More", "EV3 Robots and More",
+        "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-clock-2-0/")
     # Independent designs have their own API and drawings. Link the inspiration
     # without inheriting its profile, wiring or instruction licence.
     for key in sorted(PROFILES):
@@ -125,6 +127,8 @@ def catalogue():
                     str(layout.second_edge): "wireColourRight",
                     layout.flag_motor: "wireFlagCable",
                 }
+            if profile["id"] == "ev3ram-clock-2":
+                profile["roles"] = {"A": "wireClockTwoA", "B": "wireClockTwoB", "1": "wireClockTwo1"}
             if profile["id"] == "egg-decorator-core":
                 profile["roles"] = {"A": "wireEgg", "B": "wirePen", "C": "wireSweep"}
             if profile["id"] == "compact-bot":

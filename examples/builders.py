@@ -1,6 +1,7 @@
 """A finite offline challenge for each additional build."""
 
-from builders import CandyMachine, EggDecorator, EggDecoratorCore, FormulaEV3, LavaR3x, Sk3tchBot, Snatch3r
+from builders import (
+    CandyMachine, ClockTwo, EggDecorator, EggDecoratorCore, FormulaEV3, LavaR3x, Sk3tchBot, Snatch3r)
 from robot import brick_lesson
 
 
@@ -76,7 +77,16 @@ def walk(r):
         r.look(-15)
 
 
+@brick_lesson(robot=ClockTwo)
+def fifty_seconds(r):
+    while not r.button(2):
+        r.wait(0.05)
+    r.fifty_seconds()
+
+
 def cases(demo):
+    yield "ev3ram-clock-2", demo(fifty_seconds, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-clock-2-0/",
+                                 "Advance the hands by 50 seconds", buttons=(2,))
     book = "https://robotsquare.com/books/ev3discovery/"
     yield "ev3ram-candy-machine", demo(
         candy, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-sweet-machine/",

@@ -32,10 +32,10 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [EL3CTRIC GUITAR](robots/el3ctric-guitar) | Original guide only | [LDraw](cad/mechanisms/geometry/models/el3ctric-guitar/model.ldr) |
 | [Endeavour](robots/endeavour) | Illustrated | [LDraw](cad/lessons/geometry/models/endeavour/model.ldr) |
 | [Enterprise](robots/enterprise) | Illustrated | [LDraw](cad/lessons/geometry/models/enterprise/assembly.ldr) |
-| [EV3 Candy Machine](robots/ev3ram-candy-machine) | Candidate | [LDraw](cad/licensed/geometry/models/ev3ram-candy-machine/model.ldr) |
+| [EV3 Candy Machine](robots/ev3ram-candy-machine) | Illustrated | [LDraw](cad/licensed/geometry/models/ev3ram-candy-machine/model.ldr) |
 | [EV3 Card Dispenser](robots/ev3ram-card-dispenser) | Candidate | [LDraw](cad/licensed/geometry/models/ev3ram-card-dispenser/model.ldr) |
 | [EV3 Card Shuffler](robots/ev3ram-card-shuffler) | Candidate | [LDraw](cad/licensed/geometry/models/ev3ram-card-shuffler/model.ldr) |
-| [EV3 Clock 2.0](robots/ev3ram-clock-2) | Candidate | [LDraw](cad/licensed/geometry/models/ev3ram-clock-2/model.ldr) |
+| [EV3 Clock 2.0](robots/ev3ram-clock-2) | Illustrated | [LDraw](cad/licensed/geometry/models/ev3ram-clock-2/model.ldr) |
 | [EV3D4](robots/ev3d4) | Original guide only | [LDraw](cad/ev3d4/geometry/models/ev3d4/model.ldr) |
 | [EV3MEG](robots/ev3meg) | Original guide only | [LDraw](cad/ev3meg/geometry/models/ev3meg/model.ldr) |
 | [EV3RSTORM](robots/ev3rstorm) | Original guide only | [LDraw](cad/rovers/geometry/models/ev3rstorm/model.ldr) |

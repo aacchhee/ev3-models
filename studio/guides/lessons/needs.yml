@@ -390,3 +390,16 @@ ev3ram-candy-machine:
   details:
     - ["Two 25 cm cables and one 35 cm cable. The colours show the paths of the black cables.", "To kabler på 25 cm og én på 35 cm. Fargene viser hvor de svarte kablene går.", "Два кабеля по 25 см и один на 35 см. Цвета показывают путь чёрных кабелей.", "Zwei Kabel mit 25 cm und eines mit 35 cm. Die Farben zeigen den Verlauf der schwarzen Kabel."]
     - ["The model alone cannot tell us which sweets or coins will work. Try the switch with the machine empty first.", "Modellen alene viser ikke hvilke søtsaker og mynter som virker. Prøv knappen med tom automat først.", "По одной модели нельзя определить, какие конфеты и монеты подойдут. Сначала нажмите кнопку на пустом автомате.", "Welche Süßigkeiten und Münzen funktionieren, lässt sich am Modell allein nicht bestimmen. Probiere zuerst den Taster am leeren Automaten aus."]
+ev3ram-clock-2:
+  base:
+    - ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
+  parts:
+    - ["1 extra 28-tooth turntable, both halves (99009 and 99010)", "1 ekstra dreieskive med 28 tenner, begge halvdeler (99009 og 99010)", "1 дополнительный поворотный круг с 28 зубьями, обе половины (99009 и 99010)", "1 zusätzlicher Drehkranz mit 28 Zähnen, beide Hälften (99009 und 99010)"]
+    - ["1 extra red bush (6590)", "1 ekstra rød hylse (6590)", "1 дополнительная красная втулка (6590)", "1 zusätzliche rote Buchse (6590)"]
+  cables:
+    - ["A, B, 1 · 25 cm", "A, B, 1 · 25 cm", "A, B, 1 · 25 cm", "A, B, 1 · 25 cm"]
+    - ["The coloured lines show black cables. Press each plug in until it clicks.", "De fargede linjene viser svarte kabler. Trykk inn hver plugg til den klikker.", "Цветные линии обозначают чёрные кабели. Вставляйте штекеры до щелчка.", "Die farbigen Linien zeigen schwarze Kabel. Drücke jeden Stecker ein, bis er einrastet."]
+  details:
+    - ["Fit the rechargeable battery first. Six AA cells also fit.", "Sett først i det oppladbare batteriet. Det er også plass til seks AA-batterier.", "Сначала установите аккумулятор. Подойдут и шесть батареек AA.", "Setze zuerst den Akku ein. Sechs AA-Batterien passen auch."]
+    - ["Charge the battery in place. For six AA cells, follow Change the batteries.", "Lad batteriet i roboten. Følg Bytt batterier for seks AA-batterier.", "Заряжайте аккумулятор на месте. Для шести батареек AA откройте раздел «Замена батареек».", "Lade den Akku im Modell. Für sechs AA-Zellen folge dem Abschnitt Batterien wechseln."]
+    - ["Support the clock while removing the rear motor.", "Støtt klokken mens du tar av motoren bak.", "Придерживайте часы, снимая задний мотор.", "Stütze die Uhr beim Abnehmen des hinteren Motors."]
