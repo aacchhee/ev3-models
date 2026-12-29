@@ -508,11 +508,10 @@ html:not(.side) #workshop>#references{order:6}
 #sure summary::-webkit-details-marker{display:none}
 #sure summary:hover,#sure[open] summary{background:#eef2f8}
 #statusLabel{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-#why{position:absolute;z-index:3;inset:100% auto auto 0;width:min(100%,26rem);margin:0;padding:.6rem .75rem;
+/* The name of a robot can be short. The explanation of the mark under it still takes enough width for whole words. */
+#why{position:absolute;z-index:3;inset:100% auto auto 0;width:min(100%,26rem);min-width:min(90vw,20rem);margin:0;padding:.6rem .75rem;
   border:1px solid #cbd4e3;border-radius:.65rem;background:white;box-shadow:0 .3rem 1rem #19284626;font-size:.9rem}
 #sure:not([open]) #why{display:none}
-/* On a phone the name leaves little width. The explanation of the mark takes enough for whole words. */
-.narrow-guide #why{min-width:min(90vw,20rem)}
 #modelDirectory{display:inline-flex;align-items:center;gap:.3rem;vertical-align:bottom}
 #modelDirectory svg{flex:none}
 #feedback{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .55rem;margin-top:.9rem;padding:.65rem .8rem;border-radius:.85rem;background:#e6f5f0}
@@ -640,10 +639,20 @@ html:not(.side) #drawings .lead{order:-1}
 #drawings .lead{grid-template-rows:auto 1fr;gap:.18rem}
 #drawings .lead>b{margin-inline:.15rem}
 .side #drawings>.lead{align-self:start}
-/* In a guide with drawings of ours, an upright tablet gives a whole page the height of a drawing, so the box keeps
-   its size. Where only some pages of a photo guide have a drawing of ours, phones show the others without that line. */
+/* On an upright tablet an author's page that leads, whole or cut to its drawings, is as high as --lead, so the box keeps
+   its size from step to step. Without drawings of ours it is as high there at any zoom as at 100 %. */
 @media(min-width:581px) and (orientation:portrait){
-  html:not(.wide) #drawings .lead.drawing.sheetPreview>img{height:var(--lead)}
+  html:not(.wide) #workshop:not(.shared) #drawings:has(>.lead.sheetPreview){--lead:calc(clamp(15rem,calc(var(--screen) - 27rem),46rem) / var(--zoom))}
+  html:not(.wide) #drawings .lead.sheetPreview>img{height:var(--lead)}
+  html:not(.wide) #drawings .lead.sheetPreview>.panes{min-height:var(--lead);align-content:center}
+  html:not(.wide) #drawings .lead.sheetPreview>.panes:not(.many,.split){display:grid;align-items:center}
+}
+/* The author's slides are 4 wide and 3 high. Where a guide is made of them, alone or in turns with drawings of ours,
+   pages and drawings are as high as a slide where that is less than --lead, as on an upright tablet or a zoomed
+   computer. So the box keeps its size and the words stay as high up as under a slide. */
+@media(min-width:581px) and (min-height:30rem){
+  .slides #drawings .lead{container-type:inline-size}
+  html:root .slides #drawings .lead>img,html:root .slides #drawings .lead.sheetPreview>.panes{height:min(var(--lead),75cqw);min-height:0}
 }
 /* A missing picture. */
 .missing{display:grid;place-items:center;min-height:8rem;padding:1rem;text-align:center;color:#435b79}
@@ -732,6 +741,8 @@ h2+.grid{margin-top:0}
   #printSheet .printNotes ol{list-style-type:upper-alpha}
   #printSheet summary{list-style:none;font-weight:700}
   .printHead{display:flex;justify-content:space-between;align-items:baseline;gap:5mm;padding-bottom:1.5mm;border-bottom:1.5px solid}
+  #printSheet .printHead h1{margin-right:auto}
+  .printHead .mark{font-size:10pt;white-space:nowrap}
   .printHead b{font-size:15pt;white-space:nowrap}
   .printMain,.printFigure{flex:1 1 auto;display:flex;flex-direction:column;gap:3mm;min-width:0}
   .printPicture{flex:1 1 0;min-height:24vh;position:relative;container-type:size}
