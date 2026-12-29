@@ -40,7 +40,7 @@ def publish(source, dest):
             if not (ROOT/'studio/guides/own/parts'/(part+'.webp')).is_file():
                 raise ValueError(part)
         item = dict(text=step['text'], parts=' '.join(f'{k}:{n}' for k,n in counts.items()))
-        item["pages"] = step["pages"]
+        item["page"] = step["pages"][0]
         if details:
             item['detail'] = len(details)
         if 'optional' in spec:

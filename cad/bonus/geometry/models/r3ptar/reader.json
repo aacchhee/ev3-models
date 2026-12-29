@@ -1819,10 +1819,10 @@
   },
   {
    "text": [
-    "Push the 4L axle down through both red sockets and the crossbar. The drive should swing freely.",
-    "Skyv 4L-akselen ned gjennom begge røde holdere og tverrbjelken. Drivverket skal svinge fritt.",
-    "Вставь ось 4L через оба красных крепления и поперечину. Привод должен свободно поворачиваться.",
-    "Schiebe die 4L-Achse durch beide roten Aufnahmen und die Querstrebe. Der Antrieb soll frei schwenken."
+    "Hold the loose cable aside. Push the 4L axle down through both red sockets and the crossbar. The drive should swing freely.",
+    "Hold den løse kabelen til side. Skyv 4L-akselen ned gjennom begge røde holdere og tverrbjelken. Drivverket skal svinge fritt.",
+    "Отведи свободный кабель в сторону. Вставь ось 4L через оба красных крепления и поперечину. Привод должен свободно поворачиваться.",
+    "Halte das lose Kabel zur Seite. Schiebe die 4L-Achse durch beide roten Aufnahmen und die Querstrebe. Der Antrieb soll frei schwenken."
    ],
    "parts": {
     "87083-72": 1
@@ -2597,7 +2597,7 @@
    "text": [
     "Connect the medium motor to A with a 35 cm cable. Follow the orange line around the EV3. Keep the wheels free.",
     "Koble den mellomstore motoren til A med en 35 cm kabel. Følg den oransje linjen rundt EV3-klossen. Hold hjulene fri.",
-    "Соедини средний мотор с портом A кабелем 35 см. Проведи его по оранжевой линии вокруг EV3, подальше от колёс.",
+    "Соедини средний мотор с портом A кабелем 35 см. Проведи его по оранжевой линии вокруг EV3. Не задень колёса.",
     "Verbinde den mittleren Motor über ein 35-cm-Kabel mit A. Folge der orangen Linie um den EV3. Halte die Räder frei."
    ],
    "parts": {},
@@ -2870,7 +2870,8 @@
     "35 cm": 1
    },
    "pictures": [
-    "steps/r3ptar-155.png"
+    "steps/r3ptar-155.png",
+    "steps/r3ptar-155a.png"
    ]
   },
   {
@@ -2999,10 +3000,10 @@
   },
   {
    "text": [
-    "Thread the white tooth onto the red blade. Push the blade into the red socket alongside the beam.",
-    "Tre den hvite tannen på det røde bladet. Trykk bladet inn i den røde holderen langs bjelken.",
-    "Надень белый зуб на красное лезвие. Вставь лезвие в красное гнездо вдоль балки.",
-    "Schiebe den weißen Zahn auf die rote Klinge. Drücke die Klinge längs des Balkens in die rote Aufnahme."
+    "Hold the white tooth between the two red ears. Slide the blade through the top ear and into the tooth.",
+    "Hold den hvite tannen mellom de røde ørene. Skyv bladet gjennom det øverste øret og inn i tannen.",
+    "Зажми белый зуб между красными выступами. Продень лезвие через верхний выступ в зуб.",
+    "Halte den weißen Zahn zwischen die beiden roten Laschen. Schiebe die Klinge durch die obere Lasche in den Zahn."
    ],
    "parts": {
     "98568p02-4": 1,
@@ -3755,7 +3756,7 @@
    "text": [
     "Centre a blue pin in the third hole from the top, long end first.",
     "Sentrer en blå pinne i tredje hull ovenfra, lang ende først.",
-    "Вставь синий штифт в третье отверстие сверху длинным концом вперёд. Выровняй по центру.",
+    "Вставь синий штифт в третье отверстие сверху длинным концом вперёд и выровняй по центру.",
     "Setze einen blauen Stift mit dem langen Ende zuerst mittig ins dritte Loch von oben."
    ],
    "parts": {
@@ -4448,10 +4449,10 @@
   },
   {
    "text": [
-    "Support the head. Pull the red locking pin out of the neck and put it aside.",
-    "Støtt hodet. Trekk den røde låsepinnen ut av halsen og legg den til side.",
-    "Придержи голову. Вытащи красный стопорный штифт из шеи и отложи его.",
-    "Stütze den Kopf. Ziehe den roten Sicherungsstift aus dem Hals und lege ihn beiseite."
+    "Support the head. Pull the red locking pin out of the neck and put it aside. Check that the neck moves freely and the cables clear the gears.",
+    "Støtt hodet. Trekk den røde låsepinnen ut av halsen og legg den til side. Sjekk at halsen kan bevege seg fritt og at kablene går klar av tannhjulene.",
+    "Придержи голову. Вытащи красный стопорный штифт из шеи и отложи его. Проверь, что шея движется свободно и кабели не касаются шестерён.",
+    "Stütze den Kopf. Ziehe den roten Sicherungsstift aus dem Hals und lege ihn beiseite. Prüfe, ob sich der Hals frei bewegt und die Kabel die Zahnräder nicht berühren."
    ],
    "parts": {},
    "pages": [
@@ -4464,10 +4465,10 @@
   },
   {
    "text": [
-    "Set R3PTAR on its wheels. Check that the cables clear the gears and the neck can move freely.",
-    "Sett R3PTAR på hjulene. Se etter at kablene går klar av tannhjulene og at halsen kan bevege seg fritt.",
-    "Поставь R3PTAR на колёса. Проверь, что кабели не касаются шестерён и шея свободно двигается.",
-    "Stelle R3PTAR auf die Räder. Prüfe, ob die Kabel von den Zahnrädern fernbleiben und der Hals sich frei bewegen kann."
+    "Centre the steering before each run. Alternate short taps to the left and right, never holding a button or repeating a turn. Stop if a cable pulls tight.",
+    "Rett opp styringen før hver tur. Trykk kort mot venstre og høyre annenhver gang, uten å holde knappen inne eller svinge samme vei to ganger på rad. Stopp hvis en kabel strammes.",
+    "Перед каждым запуском выровняй рулевой узел. Чередуй короткие повороты влево и вправо, не удерживая кнопку и не повторяя поворот в ту же сторону. Если кабель натянулся, останови робота.",
+    "Stelle die Lenkung vor jedem Start gerade. Tippe abwechselnd links und rechts, ohne die Taste festzuhalten oder zweimal in dieselbe Richtung zu lenken. Halte an, wenn sich ein Kabel spannt."
    ],
    "parts": {},
    "pages": [

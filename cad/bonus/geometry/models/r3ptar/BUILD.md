@@ -19,11 +19,13 @@ The steering and neck assembly sits two holes (16 mm) farther forward than in LE
 
 Keep the cables clear of the gears, wheels and moving beams. Leave a little slack at each joint. The handheld infrared beacon needs no cable.
 
+Before each run, centre the steering. One steering command turns motor A through 15° and the front through about 9°. A held button can trigger several turns. Tap left and right alternately, without holding a button or turning twice in the same direction. Stop if any cable pulls tight.
+
 ## Draw the steps
 
 The editable inputs are [model.ldr](model.ldr) and [plan.json](plan.json). The plan uses stable part IDs and shows the two large motor assemblies, including the turned hub of the neck motor. Assemble the model with the hub in the orientation shown.
 
-From the repository root, use the [guide environment](../../../../../tools/README.md) and [LDraw archive](../../../../../ldraw/README.md).
+Use the [guide tools](../../../../../tools/README.md) with the [LDraw archive](../../../../../ldraw/README.md) from release 2026-11. These drawings use Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0, Open3D CPU 0.19.0, Pillow 13.0.0, DejaVu Sans Bold and Node.js 24.22.3. Run from the repository root.
 
 ```sh
 guide=cad/bonus/geometry/models/r3ptar
@@ -32,4 +34,15 @@ python -B "$guide/draw.py" --output /tmp/r3ptar --check --images
 python -B "$guide/site.py" /tmp/r3ptar /tmp/r3ptar/guide
 ```
 
-Pass `--only 80 81` to `draw.py` to draw just the battery and the first side of the EV3 frame.
+For a preview, add `--only 80 81` to the drawing command to show just the battery and the first side of the EV3 frame. Publish only from a complete render.
+
+After a complete render, copy the step pictures and reader data to the model folder and the WebP files and model.json to the robot folder. Step 244 supplies the cover. The numbered files are main views, with `-d` and `-d2` for extra views.
+
+```sh
+cp /tmp/r3ptar/steps/*.png "$guide/steps/"
+cp /tmp/r3ptar/reader.json "$guide/"
+cp /tmp/r3ptar/guide/* robots/r3ptar/guide/
+python tools/routine-check/routine.py "$guide/model.ldr" --library ldraw/used-parts.zip --sets 31313
+python ldraw/check.py cad
+python tools/inventory.py --check
+```

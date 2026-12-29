@@ -545,7 +545,7 @@
       22
      ],
      [
-      74.0,
+      117,
       0.0,
       0.0
      ]
@@ -1047,7 +1047,7 @@
       26
      ],
      [
-      65.0,
+      115,
       0.0,
       0.0
      ]
@@ -1099,7 +1099,7 @@
       27
      ],
      [
-      65.0,
+      115,
       0.0,
       0.0
      ]
@@ -2009,7 +2009,7 @@
       59
      ],
      [
-      75.0,
+      110,
       0.0,
       0.0
      ]
@@ -2019,7 +2019,7 @@
       60
      ],
      [
-      145,
+      180,
       0,
       0
      ]
@@ -3445,9 +3445,9 @@
       351
      ],
      [
-      -0.0,
-      -57.0,
-      -0.0
+      0,
+      -102.0,
+      0
      ]
     ]
    ],
@@ -3496,9 +3496,9 @@
       100
      ],
      [
-      -0.0,
-      -75.0,
-      -0.0
+      0,
+      -120.0,
+      0
      ]
     ]
    ],
@@ -3555,9 +3555,9 @@
       99
      ],
      [
-      -0.0,
-      -80.0,
-      -0.0
+      0,
+      -125.0,
+      0
      ]
     ]
    ]
@@ -3605,9 +3605,9 @@
       105
      ],
      [
-      -0.0,
-      -58.0,
-      -0.0
+      0,
+      -103.0,
+      0
      ]
     ]
    ]
@@ -3661,9 +3661,9 @@
       102
      ],
      [
-      -0.0,
-      -57.0,
-      -0.0
+      0,
+      -102.0,
+      0
      ]
     ]
    ]
@@ -3717,9 +3717,9 @@
       103
      ],
      [
-      -0.0,
-      -58.0,
-      -0.0
+      0,
+      -103.0,
+      0
      ]
     ]
    ]
@@ -3775,9 +3775,9 @@
       104
      ],
      [
-      -54.0,
-      -0.0,
-      -0.0
+      -99.0,
+      0,
+      0
      ]
     ]
    ]
@@ -3941,9 +3941,9 @@
     112
    ],
    "eye": [
-    1,
+    -0.48,
     -0.65,
-    -0.7
+    -1
    ],
    "text": [
     [
@@ -3966,9 +3966,9 @@
       112
      ],
      [
-      -80.0,
-      -0.0,
-      -0.0
+      -105,
+      0,
+      0
      ]
     ]
    ]
@@ -4550,9 +4550,9 @@
       354
      ],
      [
-      -0.0,
-      -57.0,
-      -0.0
+      0,
+      -102.0,
+      0
      ]
     ]
    ]
@@ -4595,9 +4595,9 @@
       129
      ],
      [
-      -0.0,
-      -75.0,
-      -0.0
+      0,
+      -120.0,
+      0
      ]
     ]
    ],
@@ -4654,9 +4654,9 @@
       128
      ],
      [
-      -0.0,
-      -80.0,
-      -0.0
+      0,
+      -125.0,
+      0
      ]
     ]
    ]
@@ -4704,9 +4704,9 @@
       134
      ],
      [
-      -0.0,
-      -58.0,
-      -0.0
+      0,
+      -103.0,
+      0
      ]
     ]
    ]
@@ -4760,9 +4760,9 @@
       131
      ],
      [
-      -0.0,
-      -57.0,
-      -0.0
+      0,
+      -102.0,
+      0
      ]
     ]
    ]
@@ -4816,9 +4816,9 @@
       132
      ],
      [
-      -0.0,
-      -58.0,
-      -0.0
+      0,
+      -103.0,
+      0
      ]
     ]
    ]
@@ -4874,9 +4874,9 @@
       133
      ],
      [
-      54.0,
-      0.0,
-      0.0
+      99.0,
+      0,
+      0
      ]
     ]
    ]
@@ -5776,22 +5776,22 @@
     146
    ],
    "eye": [
-    1,
-    -0.5,
-    -0.2
+    -0.85,
+    -0.55,
+    0.32
    ],
    "text": [
     [
-     "Push the 4L axle down through both red sockets and the crossbar. The drive should swing freely."
+     "Hold the loose cable aside. Push the 4L axle down through both red sockets and the crossbar. The drive should swing freely."
     ],
     [
-     "Skyv 4L-akselen ned gjennom begge røde holdere og tverrbjelken. Drivverket skal svinge fritt."
+     "Hold den løse kabelen til side. Skyv 4L-akselen ned gjennom begge røde holdere og tverrbjelken. Drivverket skal svinge fritt."
     ],
     [
-     "Вставь ось 4L через оба красных крепления и поперечину. Привод должен свободно поворачиваться."
+     "Отведи свободный кабель в сторону. Вставь ось 4L через оба красных крепления и поперечину. Привод должен свободно поворачиваться."
     ],
     [
-     "Schiebe die 4L-Achse durch beide roten Aufnahmen und die Querstrebe. Der Antrieb soll frei schwenken."
+     "Halte das lose Kabel zur Seite. Schiebe die 4L-Achse durch beide roten Aufnahmen und die Querstrebe. Der Antrieb soll frei schwenken."
     ]
    ],
    "closeup": 106,
@@ -6243,9 +6243,9 @@
       148
      ],
      [
-      -72.0,
-      -0.0,
-      -0.0
+      -120,
+      0,
+      0
      ]
     ]
    ]
@@ -6299,7 +6299,7 @@
       162
      ],
      [
-      62.0,
+      95,
       0.0,
       0.0
      ]
@@ -6309,7 +6309,7 @@
       161
      ],
      [
-      136.0,
+      210,
       0.0,
       0.0
      ]
@@ -6328,7 +6328,21 @@
      -1,
      0
     ]
-   }
+   },
+   "arrows": [
+    [
+     [
+      163,
+      -20,
+      280
+     ],
+     [
+      93,
+      -20,
+      280
+     ]
+    ]
+   ]
   },
   {
    "id": "motor-bar",
@@ -6987,7 +7001,7 @@
       184
      ],
      [
-      -62.0,
+      -95,
       -0.0,
       -0.0
      ]
@@ -6997,7 +7011,7 @@
       183
      ],
      [
-      -136.0,
+      -210,
       -0.0,
       -0.0
      ]
@@ -7016,7 +7030,21 @@
      -1,
      0
     ]
-   }
+   },
+   "arrows": [
+    [
+     [
+      -163,
+      -20,
+      280
+     ],
+     [
+      -93,
+      -20,
+      280
+     ]
+    ]
+   ]
   },
   {
    "id": "other-end",
@@ -8132,16 +8160,16 @@
      "Koble den mellomstore motoren til A med en 35 cm kabel. Følg den oransje linjen rundt EV3-klossen. Hold hjulene fri."
     ],
     [
-     "Соедини средний мотор с портом A кабелем 35 см. Проведи его по оранжевой линии вокруг EV3, подальше от колёс."
+     "Соедини средний мотор с портом A кабелем 35 см. Проведи его по оранжевой линии вокруг EV3. Не задень колёса."
     ],
     [
      "Verbinde den mittleren Motor über ein 35-cm-Kabel mit A. Folge der orangen Linie um den EV3. Halte die Räder frei."
     ]
    ],
    "second": [
-    0.85,
-    -0.47,
-    0.39
+    0.65,
+    -0.91,
+    -0.58
    ],
    "closeup": 116,
    "cables": {
@@ -8448,7 +8476,7 @@
       223
      ],
      [
-      -57.0,
+      -87.0,
       -0.0,
       -0.0
      ]
@@ -8459,7 +8487,7 @@
       230
      ],
      [
-      57.0,
+      87.0,
       0.0,
       0.0
      ]
@@ -8624,7 +8652,7 @@
       227
      ],
      [
-      -68.0,
+      -98.0,
       -0.0,
       -0.0
      ]
@@ -8634,7 +8662,7 @@
       234
      ],
      [
-      68.0,
+      98.0,
       0.0,
       0.0
      ]
@@ -8684,7 +8712,7 @@
       228
      ],
      [
-      -87.0,
+      -117.0,
       -0.0,
       -0.0
      ]
@@ -8694,7 +8722,7 @@
       235
      ],
      [
-      87.0,
+      117.0,
       0.0,
       0.0
      ]
@@ -8746,7 +8774,7 @@
       226
      ],
      [
-      -83.0,
+      -113.0,
       -0.0,
       -0.0
      ]
@@ -8756,7 +8784,7 @@
       233
      ],
      [
-      83.0,
+      113.0,
       0.0,
       0.0
      ]
@@ -8995,9 +9023,9 @@
    "page": 65,
    "refs": [],
    "eye": [
-    0.51,
-    -0.71,
-    0.47
+    0.74,
+    -1,
+    -0.43
    ],
    "text": [
     [
@@ -9164,9 +9192,9 @@
       251
      ],
      [
-      74.0,
-      0.0,
-      0.0
+      117,
+      0,
+      0
      ]
     ]
    ]
@@ -9185,16 +9213,16 @@
    ],
    "text": [
     [
-     "Thread the white tooth onto the red blade. Push the blade into the red socket alongside the beam."
+     "Hold the white tooth between the two red ears. Slide the blade through the top ear and into the tooth."
     ],
     [
-     "Tre den hvite tannen på det røde bladet. Trykk bladet inn i den røde holderen langs bjelken."
+     "Hold den hvite tannen mellom de røde ørene. Skyv bladet gjennom det øverste øret og inn i tannen."
     ],
     [
-     "Надень белый зуб на красное лезвие. Вставь лезвие в красное гнездо вдоль балки."
+     "Зажми белый зуб между красными выступами. Продень лезвие через верхний выступ в зуб."
     ],
     [
-     "Schiebe den weißen Zahn auf die rote Klinge. Drücke die Klinge längs des Balkens in die rote Aufnahme."
+     "Halte den weißen Zahn zwischen die beiden roten Laschen. Schiebe die Klinge durch die obere Lasche in den Zahn."
     ]
    ],
    "closeup": 121,
@@ -9207,22 +9235,12 @@
    "pull": [
     [
      [
-      253
-     ],
-     [
-      0.0,
-      -55.11466,
-      9.91838
-     ]
-    ],
-    [
-     [
       252
      ],
      [
       0.0,
-      -131.88151,
-      23.73327
+      -96.45066,
+      17.35716
      ]
     ]
    ]
@@ -11081,9 +11099,9 @@
    "page": 81,
    "refs": [],
    "eye": [
-    1,
-    -0.52,
-    0.45
+    0.85,
+    -0.13,
+    0.72
    ],
    "text": [
     [
@@ -11120,9 +11138,9 @@
       298
      ],
      [
-      83.0,
-      0.0,
-      0.0
+      128,
+      0,
+      0
      ]
     ]
    ]
@@ -11239,7 +11257,7 @@
      "Sentrer en blå pinne i tredje hull ovenfra, lang ende først."
     ],
     [
-     "Вставь синий штифт в третье отверстие сверху длинным концом вперёд. Выровняй по центру."
+     "Вставь синий штифт в третье отверстие сверху длинным концом вперёд и выровняй по центру."
     ],
     [
      "Setze einen blauen Stift mit dem langen Ende zuerst mittig ins dritte Loch von oben."
@@ -11252,9 +11270,9 @@
       300
      ],
      [
-      -66.0,
-      -0.0,
-      -0.0
+      -83,
+      0,
+      0
      ]
     ]
    ]
@@ -11297,7 +11315,7 @@
       301
      ],
      [
-      -73,
+      -103,
       0,
       0
      ]
@@ -11307,7 +11325,7 @@
       302
      ],
      [
-      73,
+      103,
       0,
       0
      ]
@@ -11355,7 +11373,7 @@
       289
      ],
      [
-      -73.0,
+      -103.0,
       -0.0,
       -0.0
      ]
@@ -11366,7 +11384,7 @@
       292
      ],
      [
-      73.0,
+      103.0,
       0.0,
       0.0
      ]
@@ -11408,9 +11426,9 @@
       317
      ],
      [
-      77.0,
-      0.0,
-      0.0
+      105,
+      0,
+      0
      ]
     ]
    ],
@@ -11984,9 +12002,9 @@
       325
      ],
      [
-      79.0,
-      0.0,
-      0.0
+      128,
+      0,
+      0
      ]
     ]
    ],
@@ -12048,7 +12066,7 @@
       320
      ],
      [
-      -69.0,
+      -99.0,
       -0.0,
       -0.0
      ]
@@ -12059,7 +12077,7 @@
       327
      ],
      [
-      69.0,
+      99.0,
       0.0,
       0.0
      ]
@@ -13016,7 +13034,7 @@
       346
      ],
      [
-      -82.0,
+      -112.0,
       -0.0,
       -0.0
      ]
@@ -13026,7 +13044,7 @@
       341
      ],
      [
-      82.0,
+      112.0,
       0.0,
       0.0
      ]
@@ -13044,16 +13062,16 @@
    ],
    "text": [
     [
-     "Support the head. Pull the red locking pin out of the neck and put it aside."
+     "Support the head. Pull the red locking pin out of the neck and put it aside. Check that the neck moves freely and the cables clear the gears."
     ],
     [
-     "Støtt hodet. Trekk den røde låsepinnen ut av halsen og legg den til side."
+     "Støtt hodet. Trekk den røde låsepinnen ut av halsen og legg den til side. Sjekk at halsen kan bevege seg fritt og at kablene går klar av tannhjulene."
     ],
     [
-     "Придержи голову. Вытащи красный стопорный штифт из шеи и отложи его."
+     "Придержи голову. Вытащи красный стопорный штифт из шеи и отложи его. Проверь, что шея движется свободно и кабели не касаются шестерён."
     ],
     [
-     "Stütze den Kopf. Ziehe den roten Sicherungsstift aus dem Hals und lege ihn beiseite."
+     "Stütze den Kopf. Ziehe den roten Sicherungsstift aus dem Hals und lege ihn beiseite. Prüfe, ob sich der Hals frei bewegt und die Kabel die Zahnräder nicht berühren."
     ]
    ],
    "off": [
@@ -13081,16 +13099,16 @@
    ],
    "text": [
     [
-     "Set R3PTAR on its wheels. Check that the cables clear the gears and the neck can move freely."
+     "Centre the steering before each run. Alternate short taps to the left and right, never holding a button or repeating a turn. Stop if a cable pulls tight."
     ],
     [
-     "Sett R3PTAR på hjulene. Se etter at kablene går klar av tannhjulene og at halsen kan bevege seg fritt."
+     "Rett opp styringen før hver tur. Trykk kort mot venstre og høyre annenhver gang, uten å holde knappen inne eller svinge samme vei to ganger på rad. Stopp hvis en kabel strammes."
     ],
     [
-     "Поставь R3PTAR на колёса. Проверь, что кабели не касаются шестерён и шея свободно двигается."
+     "Перед каждым запуском выровняй рулевой узел. Чередуй короткие повороты влево и вправо, не удерживая кнопку и не повторяя поворот в ту же сторону. Если кабель натянулся, останови робота."
     ],
     [
-     "Stelle R3PTAR auf die Räder. Prüfe, ob die Kabel von den Zahnrädern fernbleiben und der Hals sich frei bewegen kann."
+     "Stelle die Lenkung vor jedem Start gerade. Tippe abwechselnd links und rechts, ohne die Taste festzuhalten oder zweimal in dieselbe Richtung zu lenken. Halte an, wenn sich ein Kabel spannt."
     ]
    ]
   },
@@ -13267,20 +13285,20 @@
        [
         0,
         -58,
-        475
+        465
        ],
        [
-        23,
+        26,
         -58,
-        496
+        490
        ],
        [
-        66,
+        65,
         -58,
-        478
+        462
        ],
        [
-        106,
+        94,
         -79,
         367
        ],
@@ -13583,15 +13601,7 @@
  "paired": [
   "rear-panel-cover",
   "remove-cover",
-  "restore-cover",
-  "bracket-pins",
-  "motor-pads",
-  "motor-blue",
-  "motor-spacers",
-  "jaw-links",
-  "fangs",
-  "upper-panel-pins",
-  "visors"
+  "restore-cover"
  ],
  "lift": [
   [
@@ -13683,6 +13693,15 @@
     -0.72
    ],
    "zoom": 90
+  },
+  "neck-lead": {
+   "port": "D",
+   "eye": [
+    1,
+    0.41,
+    -0.29
+   ],
+   "zoom": 155
   }
  }
 }

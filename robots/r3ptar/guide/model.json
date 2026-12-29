@@ -16,10 +16,7 @@
     "Schiebe beide Achsen von innen bündig in den Balken."
    ],
    "parts": "32271-0:1 4519-71:2",
-   "pages": [
-    4,
-    4
-   ],
+   "page": 4,
    "detail": 1
   },
   {
@@ -30,10 +27,7 @@
     "Drücke den grauen Block in Loch 2 und 4 vom geraden Ende aus."
    ],
    "parts": "48989-71:1",
-   "pages": [
-    5,
-    5
-   ]
+   "page": 5
   },
   {
    "text": [
@@ -43,10 +37,7 @@
     "Drücke das runde Ende von oben hinein."
    ],
    "parts": "43093-1:1",
-   "pages": [
-    5,
-    5
-   ]
+   "page": 5
   },
   {
    "text": [
@@ -56,10 +47,7 @@
     "Schiebe die graue Aufnahme auf die Achse am Knick."
    ],
    "parts": "32039-71:1",
-   "pages": [
-    5,
-    5
-   ]
+   "page": 5
   },
   {
    "text": [
@@ -69,10 +57,7 @@
     "Schiebe den roten Block auf die andere Achse."
    ],
    "parts": "41678-4:1",
-   "pages": [
-    6,
-    6
-   ]
+   "page": 6
   },
   {
    "text": [
@@ -82,10 +67,7 @@
     "Drücke den zweiten Winkelbalken seitlich an."
    ],
    "parts": "32271-0:1",
-   "pages": [
-    6,
-    6
-   ]
+   "page": 6
   },
   {
    "text": [
@@ -95,10 +77,7 @@
     "Drücke den weißen Zahn von oben auf das blaue Achsende."
    ],
    "parts": "41669-15:1",
-   "pages": [
-    7,
-    7
-   ]
+   "page": 7
   },
   {
    "text": [
@@ -108,10 +87,7 @@
     "Stecke die Klinge in die graue Aufnahme."
    ],
    "parts": "98568p02-4:1",
-   "pages": [
-    7,
-    7
-   ]
+   "page": 7
   },
   {
    "text": [
@@ -121,10 +97,7 @@
     "Beginne einen neuen Abschnitt. Drücke beide blauen Stifte von innen mit dem kurzen Ende zuerst hinein."
    ],
    "parts": "32271-0:1 6558-1:2",
-   "pages": [
-    8,
-    8
-   ]
+   "page": 8
   },
   {
    "text": [
@@ -134,10 +107,7 @@
     "Schiebe die Achse von innen bündig ein. Setze den grauen Block daneben."
    ],
    "parts": "4519-71:1 48989-71:1",
-   "pages": [
-    8,
-    8
-   ],
+   "page": 8,
    "detail": 1
   },
   {
@@ -148,10 +118,7 @@
     "Schiebe Loch 2 und 3 des mittleren Balkens über die Stifte."
    ],
    "parts": "32271-0:1",
-   "pages": [
-    9,
-    9
-   ]
+   "page": 9
   },
   {
    "text": [
@@ -161,10 +128,7 @@
     "Drücke das runde Ende von oben hinein."
    ],
    "parts": "43093-1:1",
-   "pages": [
-    9,
-    9
-   ]
+   "page": 9
   },
   {
    "text": [
@@ -174,10 +138,7 @@
     "Drücke den weißen Zahn von oben auf das blaue Achsende."
    ],
    "parts": "41669-15:1",
-   "pages": [
-    9,
-    9
-   ]
+   "page": 9
   },
   {
    "text": [
@@ -187,10 +148,7 @@
     "Schiebe den roten Block auf die andere Achse."
    ],
    "parts": "41678-4:1",
-   "pages": [
-    10,
-    10
-   ]
+   "page": 10
   },
   {
    "text": [
@@ -200,10 +158,7 @@
     "Drücke den zweiten Winkelbalken seitlich an."
    ],
    "parts": "32271-0:1",
-   "pages": [
-    10,
-    10
-   ]
+   "page": 10
   },
   {
    "text": [
@@ -213,10 +168,7 @@
     "Schiebe das graue Gelenk über das Ende. Drücke beide roten Achsen von der Seite hinein."
    ],
    "parts": "92907-71:1 32062-4:2",
-   "pages": [
-    11,
-    11
-   ]
+   "page": 11
   },
   {
    "text": [
@@ -226,10 +178,7 @@
     "Schiebe die rote Gabel über das graue Gelenk."
    ],
    "parts": "",
-   "pages": [
-    11,
-    11
-   ]
+   "page": 11
   },
   {
    "text": [
@@ -239,10 +188,7 @@
     "Schiebe die kurze rote Achse von oben hinein."
    ],
    "parts": "32062-4:1",
-   "pages": [
-    11,
-    11
-   ]
+   "page": 11
   },
   {
    "text": [
@@ -252,10 +198,7 @@
     "Schiebe die Achse von innen bündig ins Kreuzloch."
    ],
    "parts": "32140-0:1 4519-71:1",
-   "pages": [
-    12,
-    12
-   ],
+   "page": 12,
    "detail": 1
   },
   {
@@ -266,10 +209,7 @@
     "Drücke alle drei Stifte von innen mit dem kurzen Ende zuerst hinein."
    ],
    "parts": "6558-1:3",
-   "pages": [
-    12,
-    12
-   ]
+   "page": 12
   },
   {
    "text": [
@@ -279,10 +219,7 @@
     "Setze die roten Blöcke mit den Kreuzlöchern übereinander auf."
    ],
    "parts": "42003-4:2",
-   "pages": [
-    13,
-    13
-   ]
+   "page": 13
   },
   {
    "text": [
@@ -292,10 +229,7 @@
     "Setze den 13er-Balken auf den oberen Stift neben dem roten Block.\nDer Balken schwenkt noch bis Schritt 25."
    ],
    "parts": "41239-0:1",
-   "pages": [
-    13,
-    13
-   ]
+   "page": 13
   },
   {
    "text": [
@@ -305,10 +239,7 @@
     "Schiebe Loch 2 des 15er-Balkens über die Achse.\nDer Balken schwenkt noch bis Schritt 25."
    ],
    "parts": "32278-0:1",
-   "pages": [
-    14,
-    14
-   ]
+   "page": 14
   },
   {
    "text": [
@@ -318,10 +249,7 @@
     "Drücke den zweiten L-Balken auf alle vier Enden."
    ],
    "parts": "32140-0:1",
-   "pages": [
-    14,
-    14
-   ]
+   "page": 14
   },
   {
    "text": [
@@ -331,10 +259,7 @@
     "Schiebe das graue Gelenk über das Ende. Drücke beide roten Achsen von der Seite hinein."
    ],
    "parts": "92907-71:1 32062-4:2",
-   "pages": [
-    15,
-    15
-   ]
+   "page": 15
   },
   {
    "text": [
@@ -344,10 +269,7 @@
     "Schiebe die blauen Stifte mit dem kurzen Ende zuerst in die äußeren Löcher von Verkleidung 3."
    ],
    "parts": "64683-15:1 6558-1:2",
-   "pages": [
-    15,
-    15
-   ]
+   "page": 15
   },
   {
    "text": [
@@ -357,10 +279,7 @@
     "Drücke beide Stifte in den 13er-Balken."
    ],
    "parts": "",
-   "pages": [
-    15,
-    15
-   ]
+   "page": 15
   },
   {
    "text": [
@@ -370,10 +289,7 @@
     "Drücke Verkleidung 4 von der anderen Seite auf beide blauen Stifte."
    ],
    "parts": "64391-15:1",
-   "pages": [
-    16,
-    16
-   ],
+   "page": 16,
    "detail": 1
   },
   {
@@ -384,10 +300,7 @@
     "Schiebe das graue Gelenk zwischen die roten Laschen."
    ],
    "parts": "",
-   "pages": [
-    17,
-    17
-   ]
+   "page": 17
   },
   {
    "text": [
@@ -397,10 +310,7 @@
     "Schiebe die kurze rote Achse von oben hinein."
    ],
    "parts": "32062-4:1",
-   "pages": [
-    17,
-    17
-   ]
+   "page": 17
   },
   {
    "text": [
@@ -410,10 +320,7 @@
     "Beginne am Kreuzloch des langen Arms. Lass ein Loch zwischen den schwarzen Stiften frei."
    ],
    "parts": "32009-0:1 2780-0:2",
-   "pages": [
-    18,
-    18
-   ]
+   "page": 18
   },
   {
    "text": [
@@ -423,10 +330,7 @@
     "Drehe den Balken um. Stecke das blaue Achsende ins Kreuzloch und den schwarzen Stift zwischen die beiden anderen."
    ],
    "parts": "43093-1:1 2780-0:1",
-   "pages": [
-    18,
-    18
-   ]
+   "page": 18
   },
   {
    "text": [
@@ -436,10 +340,7 @@
     "Drücke von jeder Seite eine rote Achse hinein. Lass das runde Loch frei."
    ],
    "parts": "32034-4:1 32062-4:2",
-   "pages": [
-    19,
-    19
-   ],
+   "page": 19,
    "detail": 1
   },
   {
@@ -450,10 +351,7 @@
     "Stecke die blauen Achsenden in den zweiten Verbinder."
    ],
    "parts": "32034-4:1 43093-1:2",
-   "pages": [
-    19,
-    19
-   ],
+   "page": 19,
    "detail": 1
   },
   {
@@ -464,10 +362,7 @@
     "Setze beide Verbinder von innen ein. Die roten Achsen gehören über die blauen Stifte."
    ],
    "parts": "",
-   "pages": [
-    19,
-    19
-   ]
+   "page": 19
   },
   {
    "text": [
@@ -477,10 +372,7 @@
     "Drücke den 9er-Balken mit Loch 1 und 3 auf die Stifte."
    ],
    "parts": "40490-0:1",
-   "pages": [
-    19,
-    19
-   ]
+   "page": 19
   },
   {
    "text": [
@@ -490,10 +382,7 @@
     "Schiebe die gelbe Halbbuchse auf die 7L-Achse. Lass eine Lochbreite überstehen."
    ],
    "parts": "44294-71:1 32123b-14:1",
-   "pages": [
-    20,
-    20
-   ],
+   "page": 20,
    "detail": 1
   },
   {
@@ -504,10 +393,7 @@
     "Zieh den Reifen auf die Felge. Schiebe das Rad vom langen Ende bis zur gelben Buchse."
    ],
    "parts": "4185a-71:1 2815-0:1",
-   "pages": [
-    20,
-    20
-   ]
+   "page": 20
   },
   {
    "text": [
@@ -517,10 +403,7 @@
     "Schiebe das lange Ende durch die rote Nabe eines großen Motors."
    ],
    "parts": "95658-15:1",
-   "pages": [
-    21,
-    21
-   ],
+   "page": 21,
    "detail": 1
   },
   {
@@ -531,10 +414,7 @@
     "Stecke das zweite Rad mit Reifen auf. Schiebe zuletzt die gelbe Halbbuchse auf."
    ],
    "parts": "4185a-71:1 2815-0:1 32123b-14:1",
-   "pages": [
-    21,
-    21
-   ]
+   "page": 21
   },
   {
    "text": [
@@ -544,10 +424,7 @@
     "Stecke das 25-cm-Kabel in den großen Motor. Die blaue Linie zeigt den Weg zu B. Lass diesen Stecker frei."
    ],
    "parts": "11145-0:1",
-   "pages": [
-    22,
-    22
-   ],
+   "page": 22,
    "detail": 1
   },
   {
@@ -558,10 +435,7 @@
     "Führe die Achse ins letzte Loch des 9er-Balkens. Drücke beide schwarzen Stifte in den Motor."
    ],
    "parts": "",
-   "pages": [
-    22,
-    22
-   ],
+   "page": 22,
    "detail": 1
   },
   {
@@ -572,10 +446,7 @@
     "Beginne am Kreuzloch des langen Arms. Lass ein Loch zwischen den schwarzen Stiften frei."
    ],
    "parts": "32009-0:1 2780-0:2",
-   "pages": [
-    23,
-    23
-   ]
+   "page": 23
   },
   {
    "text": [
@@ -585,10 +456,7 @@
     "Drehe den Balken um. Stecke das blaue Achsende ins Kreuzloch und den schwarzen Stift zwischen die beiden anderen."
    ],
    "parts": "43093-1:1 2780-0:1",
-   "pages": [
-    23,
-    23
-   ]
+   "page": 23
   },
   {
    "text": [
@@ -598,10 +466,7 @@
     "Drücke den 9er-Balken mit Loch 1 und 3 auf die Stifte."
    ],
    "parts": "40490-0:1",
-   "pages": [
-    23,
-    23
-   ]
+   "page": 23
   },
   {
    "text": [
@@ -611,10 +476,7 @@
     "Richte die Achse und die vier Stifte aus. Drücke die beiden Seiten zusammen."
    ],
    "parts": "",
-   "pages": [
-    23,
-    23
-   ],
+   "page": 23,
    "detail": 1
   },
   {
@@ -625,10 +487,7 @@
     "Schiebe die 3L-Achse bündig ins Kreuzloch des kurzen Arms."
    ],
    "parts": "32009-0:1 4519-71:1",
-   "pages": [
-    24,
-    24
-   ],
+   "page": 24,
    "detail": 1
   },
   {
@@ -639,10 +498,7 @@
     "Drücke fünf blaue Stifte von innen mit dem kurzen Ende zuerst hinein. Lass das letzte Loch frei."
    ],
    "parts": "6558-1:5",
-   "pages": [
-    24,
-    24
-   ]
+   "page": 24
   },
   {
    "text": [
@@ -652,10 +508,7 @@
     "Stecke den roten Block auf die 3L-Achse. Das Kreuzloch zeigt nach oben."
    ],
    "parts": "42003-4:1",
-   "pages": [
-    24,
-    24
-   ]
+   "page": 24
   },
   {
    "text": [
@@ -665,10 +518,7 @@
     "Drücke die beiden hinteren Stifte in die obere Motorhalterung."
    ],
    "parts": "",
-   "pages": [
-    24,
-    24
-   ]
+   "page": 24
   },
   {
    "text": [
@@ -678,10 +528,7 @@
     "Richte die 3L-Achse mittig im mittleren runden Loch aus."
    ],
    "parts": "42003-4:1 4519-71:1",
-   "pages": [
-    25,
-    25
-   ],
+   "page": 25,
    "detail": 1
   },
   {
@@ -692,10 +539,7 @@
     "Drücke je eine rote Buchse auf die Enden."
    ],
    "parts": "3713-4:2",
-   "pages": [
-    25,
-    25
-   ],
+   "page": 25,
    "detail": 1
   },
   {
@@ -706,10 +550,7 @@
     "Drücke den roten Block auf den blauen Stift über der kurzen Achse."
    ],
    "parts": "",
-   "pages": [
-    25,
-    25
-   ]
+   "page": 25
   },
   {
    "text": [
@@ -719,10 +560,7 @@
     "Schiebe die 5L-Achse bis zum Anschlag in die rote Aufnahme."
    ],
    "parts": "32013-4:1 32073-71:1",
-   "pages": [
-    26,
-    26
-   ],
+   "page": 26,
    "detail": 1
   },
   {
@@ -733,10 +571,7 @@
     "Schiebe den kurzen Balken auf die Achse. Drücke das kurze Ende des blauen Stifts ins runde Loch."
    ],
    "parts": "60483-0:1 6558-1:1",
-   "pages": [
-    26,
-    26
-   ]
+   "page": 26
   },
   {
    "text": [
@@ -746,10 +581,7 @@
     "Schiebe den 5er-Balken über beide Enden."
    ],
    "parts": "32316-0:1",
-   "pages": [
-    26,
-    26
-   ]
+   "page": 26
   },
   {
    "text": [
@@ -759,10 +591,7 @@
     "Setze den zweiten kurzen Balken und die rote Aufnahme auf."
    ],
    "parts": "60483-0:1 32013-4:1",
-   "pages": [
-    26,
-    26
-   ]
+   "page": 26
   },
   {
    "text": [
@@ -772,10 +601,7 @@
     "Drücke je einen schwarzen Stift von oben in die roten Aufnahmen."
    ],
    "parts": "2780-0:2",
-   "pages": [
-    26,
-    26
-   ]
+   "page": 26
   },
   {
    "text": [
@@ -785,10 +611,7 @@
     "Setze den langen Balken auf die beiden freien blauen Stifte."
    ],
    "parts": "",
-   "pages": [
-    26,
-    26
-   ]
+   "page": 26
   },
   {
    "text": [
@@ -798,10 +621,7 @@
     "Drücke den Winkelbalken auf alle freien Enden."
    ],
    "parts": "32009-0:1",
-   "pages": [
-    27,
-    27
-   ]
+   "page": 27
   },
   {
    "text": [
@@ -811,10 +631,7 @@
     "Schiebe die beiden roten Blöcke am Schwanz zwischen die Antriebshalter."
    ],
    "parts": "",
-   "pages": [
-    28,
-    28
-   ]
+   "page": 28
   },
   {
    "text": [
@@ -824,10 +641,7 @@
     "Schiebe die dunkelgraue Achse von oben durch alle vier Öffnungen. Der Schwanz soll seitlich schwenken."
    ],
    "parts": "87083-72:1",
-   "pages": [
-    28,
-    28
-   ],
+   "page": 28,
    "detail": 1
   },
   {
@@ -838,10 +652,7 @@
     "Stecke je einen schwarzen Stift in die Endlöcher des roten 11er-Balkens.\nDie beiden Balken rücken die Lenkung zwei Löcher vor, damit der Ladestecker passt. Der EV3 bleibt an seinem Platz."
    ],
    "parts": "32525-4:1 2780-0:2",
-   "pages": [
-    29,
-    29
-   ]
+   "page": 29
   },
   {
    "text": [
@@ -851,10 +662,7 @@
     "Schiebe zwei 3L-Achsen in Loch 3 und 7. Zähle von hinten."
    ],
    "parts": "4519-71:2",
-   "pages": [
-    29,
-    29
-   ],
+   "page": 29,
    "detail": 1
   },
   {
@@ -865,10 +673,7 @@
     "Die Knicke zeigen nach innen. Schiebe jedes Endloch über eine Achse und drücke die Balken auf die Stifte."
    ],
    "parts": "32009-0:2",
-   "pages": [
-    29,
-    29
-   ]
+   "page": 29
   },
   {
    "text": [
@@ -878,10 +683,7 @@
     "Sichere die Achsen mit roten Buchsen. Sie ersetzen den oberen roten Verbinder."
    ],
    "parts": "3713-4:2",
-   "pages": [
-    30,
-    30
-   ]
+   "page": 30
   },
   {
    "text": [
@@ -891,10 +693,7 @@
     "Lass zwischen der hinteren Buchse und dem ersten Stiftpaar drei Löcher frei. An der vorderen Buchse bleibt ein Loch frei."
    ],
    "parts": "2780-0:4",
-   "pages": [
-    30,
-    30
-   ]
+   "page": 30
   },
   {
    "text": [
@@ -904,10 +703,7 @@
     "Drücke die roten Verbinder auf die Stifte. Beide Kreuzlöcher zeigen zur Mitte des Balkens."
    ],
    "parts": "42003-4:2",
-   "pages": [
-    30,
-    30
-   ]
+   "page": 30
   },
   {
    "text": [
@@ -917,10 +713,7 @@
     "Drücke die blauen Stifte von innen mit den Kreuzenden zuerst hinein."
    ],
    "parts": "43093-1:2",
-   "pages": [
-    31,
-    31
-   ]
+   "page": 31
   },
   {
    "text": [
@@ -930,10 +723,7 @@
     "Schiebe das kleine Kegelrad auf die 3L-Achse. Lass eine halbe Lochbreite über die Zähne hinausragen."
    ],
    "parts": "4519-71:1 6589-19:1",
-   "pages": [
-    31,
-    31
-   ],
+   "page": 31,
    "detail": 1
   },
   {
@@ -944,10 +734,7 @@
     "Führe die Achse durchs runde Loch. Die Zähne zeigen in die Gabel."
    ],
    "parts": "87408-0:1",
-   "pages": [
-    32,
-    32
-   ]
+   "page": 32
   },
   {
    "text": [
@@ -957,10 +744,7 @@
     "Schiebe das große Zahnrad mit den Zähnen nach oben in die Gabel. Halte es am kleinen Zahnrad fest."
    ],
    "parts": "32198a-19:1",
-   "pages": [
-    32,
-    32
-   ]
+   "page": 32
   },
   {
    "text": [
@@ -970,10 +754,7 @@
     "Drücke den blauen Stift mit dem langen Ende zuerst ins runde Loch. Richte ihn mittig aus."
    ],
    "parts": "6536-4:1 6558-1:1",
-   "pages": [
-    32,
-    32
-   ]
+   "page": 32
   },
   {
    "text": [
@@ -983,10 +764,7 @@
     "Schiebe auf jedes Ende eine graue Hülse."
    ],
    "parts": "62462-71:2",
-   "pages": [
-    32,
-    32
-   ],
+   "page": 32,
    "detail": 1
   },
   {
@@ -997,10 +775,7 @@
     "Schiebe den roten Block in den Spalt über dem großen Zahnrad. Richte die Löcher aus."
    ],
    "parts": "",
-   "pages": [
-    32,
-    32
-   ]
+   "page": 32
   },
   {
    "text": [
@@ -1010,10 +785,7 @@
     "Schiebe den dünnen Balken in die letzte Lücke. Richte das mittlere Loch am oberen Gabelauge aus."
    ],
    "parts": "6632-71:1",
-   "pages": [
-    33,
-    33
-   ]
+   "page": 33
   },
   {
    "text": [
@@ -1023,10 +795,7 @@
     "Schiebe die schwarze 6L-Achse durch alle Schichten. Lass oben 1½ Lochbreiten herausstehen. Setze rechts die rote Achse ein."
    ],
    "parts": "3706-0:1 32062-4:1",
-   "pages": [
-    33,
-    33
-   ],
+   "page": 33,
    "detail": 1
   },
   {
@@ -1037,10 +806,7 @@
     "Drücke beide blauen Stifte mit den Kreuzenden zuerst in die Gabel."
    ],
    "parts": "43093-1:2",
-   "pages": [
-    33,
-    33
-   ]
+   "page": 33
   },
   {
    "text": [
@@ -1050,10 +816,7 @@
     "Schiebe die rote Achse ins Endloch. Die grauen Hülsen liegen hinter dem Knick."
    ],
    "parts": "",
-   "pages": [
-    33,
-    33
-   ]
+   "page": 33
   },
   {
    "text": [
@@ -1063,10 +826,7 @@
     "Setze den EV3-Akku ein. Bei sechs AA-Batterien beachte die Markierungen + und − und setze den grauen Deckel auf."
    ],
    "parts": "95646-15:1",
-   "pages": [
-    34,
-    34
-   ],
+   "page": 34,
    "detail": 1
   },
   {
@@ -1077,10 +837,7 @@
     "Richte die Anschlüsse 1 bis 4 zu den Zahnrädern aus. Drücke die Stifte in die unteren Seitenlöcher."
    ],
    "parts": "",
-   "pages": [
-    34,
-    34
-   ]
+   "page": 34
   },
   {
    "text": [
@@ -1090,10 +847,7 @@
     "Stecke je einen schwarzen Stift in die Endlöcher des roten 11er-Balkens."
    ],
    "parts": "32525-4:1 2780-0:2",
-   "pages": [
-    35,
-    35
-   ]
+   "page": 35
   },
   {
    "text": [
@@ -1103,10 +857,7 @@
     "Schiebe zwei 3L-Achsen in Loch 3 und 7. Zähle von hinten."
    ],
    "parts": "4519-71:2",
-   "pages": [
-    35,
-    35
-   ],
+   "page": 35,
    "detail": 1
   },
   {
@@ -1117,10 +868,7 @@
     "Die Knicke zeigen nach innen. Schiebe jedes Endloch über eine Achse und drücke die Balken auf die Stifte."
    ],
    "parts": "32009-0:2",
-   "pages": [
-    35,
-    35
-   ]
+   "page": 35
   },
   {
    "text": [
@@ -1130,10 +878,7 @@
     "Sichere die Achsen mit roten Buchsen. Sie ersetzen den oberen roten Verbinder."
    ],
    "parts": "3713-4:2",
-   "pages": [
-    36,
-    36
-   ]
+   "page": 36
   },
   {
    "text": [
@@ -1143,10 +888,7 @@
     "Lass zwischen der hinteren Buchse und dem ersten Stiftpaar drei Löcher frei. An der vorderen Buchse bleibt ein Loch frei."
    ],
    "parts": "2780-0:4",
-   "pages": [
-    36,
-    36
-   ]
+   "page": 36
   },
   {
    "text": [
@@ -1156,10 +898,7 @@
     "Drücke die roten Verbinder auf die Stifte. Beide Kreuzlöcher zeigen zur Mitte des Balkens."
    ],
    "parts": "42003-4:2",
-   "pages": [
-    36,
-    36
-   ]
+   "page": 36
   },
   {
    "text": [
@@ -1169,10 +908,7 @@
     "Drücke die blauen Stifte von innen mit den Kreuzenden zuerst hinein."
    ],
    "parts": "43093-1:2",
-   "pages": [
-    37,
-    37
-   ]
+   "page": 37
   },
   {
    "text": [
@@ -1182,10 +918,7 @@
     "Schiebe das geknickte Ende unter den dünnen Balken. Drücke beide Stifte in den EV3."
    ],
    "parts": "",
-   "pages": [
-    37,
-    37
-   ]
+   "page": 37
   },
   {
    "text": [
@@ -1195,10 +928,7 @@
     "Drücke die zweite rote Achse von oben durch beide Balken."
    ],
    "parts": "32062-4:1",
-   "pages": [
-    37,
-    37
-   ]
+   "page": 37
   },
   {
    "text": [
@@ -1208,10 +938,7 @@
     "Drücke die grauen Verbinder in die beiden äußeren Lochpaare. Lass in der Mitte drei Löcher frei."
    ],
    "parts": "32524-0:1 32138-71:2",
-   "pages": [
-    38,
-    38
-   ]
+   "page": 38
   },
   {
    "text": [
@@ -1221,10 +948,7 @@
     "Drehe den EV3 um. Drücke die vier Stifte in die Knicke. Die Achse geht durch die Mitte."
    ],
    "parts": "",
-   "pages": [
-    38,
-    38
-   ]
+   "page": 38
   },
   {
    "text": [
@@ -1234,10 +958,7 @@
     "Setze hinten die kurzen grauen Achsen mittig in die Endlöcher."
    ],
    "parts": "4519-71:2",
-   "pages": [
-    38,
-    38
-   ]
+   "page": 38
   },
   {
    "text": [
@@ -1247,10 +968,7 @@
     "Drücke in jedes Endloch eines 7er-Balkens einen schwarzen Stift."
    ],
    "parts": "32524-0:1 2780-0:2",
-   "pages": [
-    39,
-    39
-   ]
+   "page": 39
   },
   {
    "text": [
@@ -1260,10 +978,7 @@
     "Drücke neben jedem schwarzen Stift einen blauen von oben mit dem kurzen Ende zuerst hinein."
    ],
    "parts": "6558-1:2",
-   "pages": [
-    39,
-    39
-   ]
+   "page": 39
   },
   {
    "text": [
@@ -1273,10 +988,7 @@
     "Schiebe den hinteren Balken auf die Achsen und drücke alle vier Stifte von unten fest."
    ],
    "parts": "",
-   "pages": [
-    39,
-    39
-   ]
+   "page": 39
   },
   {
    "text": [
@@ -1286,10 +998,7 @@
     "Drücke den 5er-Balken über die blauen Stifte und die Achsen."
    ],
    "parts": "32316-0:1",
-   "pages": [
-    39,
-    39
-   ]
+   "page": 39
   },
   {
    "text": [
@@ -1299,23 +1008,17 @@
     "Schiebe die hintere Querstrebe zwischen die roten Aufnahmen am Antrieb."
    ],
    "parts": "",
-   "pages": [
-    40,
-    40
-   ]
+   "page": 40
   },
   {
    "text": [
-    "Push the 4L axle down through both red sockets and the crossbar. The drive should swing freely.",
-    "Skyv 4L-akselen ned gjennom begge røde holdere og tverrbjelken. Drivverket skal svinge fritt.",
-    "Вставь ось 4L через оба красных крепления и поперечину. Привод должен свободно поворачиваться.",
-    "Schiebe die 4L-Achse durch beide roten Aufnahmen und die Querstrebe. Der Antrieb soll frei schwenken."
+    "Hold the loose cable aside. Push the 4L axle down through both red sockets and the crossbar. The drive should swing freely.",
+    "Hold den løse kabelen til side. Skyv 4L-akselen ned gjennom begge røde holdere og tverrbjelken. Drivverket skal svinge fritt.",
+    "Отведи свободный кабель в сторону. Вставь ось 4L через оба красных крепления и поперечину. Привод должен свободно поворачиваться.",
+    "Halte das lose Kabel zur Seite. Schiebe die 4L-Achse durch beide roten Aufnahmen und die Querstrebe. Der Antrieb soll frei schwenken."
    ],
    "parts": "87083-72:1",
-   "pages": [
-    40,
-    40
-   ],
+   "page": 40,
    "detail": 1
   },
   {
@@ -1326,10 +1029,7 @@
     "Lege das freie Ende über den Antrieb. Stecke es in B und lass eine Schlaufe für das Gelenk frei."
    ],
    "parts": "",
-   "pages": [
-    40,
-    40
-   ],
+   "page": 40,
    "detail": 1
   },
   {
@@ -1340,10 +1040,7 @@
     "Baue den Lenkrahmen auf dem Tisch.\nDrücke schwarze Stifte in beide Endlöcher des 3er-Balkens."
    ],
    "parts": "32523-0:1 2780-0:2",
-   "pages": [
-    41,
-    41
-   ]
+   "page": 41
   },
   {
    "text": [
@@ -1353,10 +1050,7 @@
     "Drücke den 5er-Balken auf beide Stifte. Lass an einem Ende zwei Löcher frei."
    ],
    "parts": "32316-0:1",
-   "pages": [
-    41,
-    41
-   ]
+   "page": 41
   },
   {
    "text": [
@@ -1366,10 +1060,7 @@
     "Setze den schwarzen Stift ans freie Ende und den blauen daneben. Der beige kommt mittig in den kürzeren Balken. Beide langen Stifte mit dem kurzen Ende zuerst einsetzen."
    ],
    "parts": "2780-0:1 6558-1:1 32556-19:1",
-   "pages": [
-    41,
-    41
-   ]
+   "page": 41
   },
   {
    "text": [
@@ -1379,10 +1070,7 @@
     "Ziehe einen kleinen Reifen auf die graue Felge. Schiebe das Rad auf den beigefarbenen Stift."
    ],
    "parts": "42610-71:1 50951-0:1",
-   "pages": [
-    42,
-    42
-   ]
+   "page": 42
   },
   {
    "text": [
@@ -1392,10 +1080,7 @@
     "Drücke den L-Balken auf den blauen und den schwarzen Stift. Der kurze Arm zeigt nach oben."
    ],
    "parts": "32526-0:1",
-   "pages": [
-    42,
-    42
-   ]
+   "page": 42
   },
   {
    "text": [
@@ -1405,10 +1090,7 @@
     "Setze schwarze Stifte in die Mitte und oben in den langen Arm. Stecke den blauen unter den oberen Stift, kurzes Ende zuerst."
    ],
    "parts": "2780-0:2 6558-1:1",
-   "pages": [
-    42,
-    42
-   ]
+   "page": 42
   },
   {
    "text": [
@@ -1418,10 +1100,7 @@
     "Stecke den Winkelbalken auf die langen Stifte und den unteren schwarzen Stift. Der kurze Arm zeigt am Rad nach oben."
    ],
    "parts": "32009-0:1",
-   "pages": [
-    42,
-    42
-   ]
+   "page": 42
   },
   {
    "text": [
@@ -1431,10 +1110,7 @@
     "Drücke den oberen Balken auf die letzten beiden Stifte."
    ],
    "parts": "32009-0:1",
-   "pages": [
-    43,
-    43
-   ]
+   "page": 43
   },
   {
    "text": [
@@ -1444,10 +1120,7 @@
     "Lass diese Felge ohne Reifen. Schiebe die beigefarbene Achse von außen durch Felge und beide Balken."
    ],
    "parts": "42610-71:1 6587-19:1",
-   "pages": [
-    43,
-    43
-   ],
+   "page": 43,
    "detail": 1
   },
   {
@@ -1458,10 +1131,7 @@
     "Drücke in jedes Ende des roten Verbinders einen blauen Stift mit dem Kreuzende zuerst."
    ],
    "parts": "32034-4:1 43093-1:2",
-   "pages": [
-    44,
-    44
-   ],
+   "page": 44,
    "detail": 1
   },
   {
@@ -1472,10 +1142,7 @@
     "Drücke ein Ende ins Loch neben dem beigefarbenen Radstift. Drehe das runde Loch nach oben."
    ],
    "parts": "",
-   "pages": [
-    44,
-    44
-   ]
+   "page": 44
   },
   {
    "text": [
@@ -1485,10 +1152,7 @@
     "Drücke den schwarzen Stift von innen ins zweite runde Loch vom Knick aus."
    ],
    "parts": "2780-0:1",
-   "pages": [
-    44,
-    44
-   ]
+   "page": 44
   },
   {
    "text": [
@@ -1498,10 +1162,7 @@
     "Richte die Kabelbuchse über dem roten Verbinder aus. Drücke den mittleren Motor auf den schwarzen und den blauen Stift."
    ],
    "parts": "99455-15:1",
-   "pages": [
-    44,
-    44
-   ]
+   "page": 44
   },
   {
    "text": [
@@ -1511,10 +1172,7 @@
     "Baue die andere Seite. Setze den beigen Stift am Knick und den blauen zwei Löcher weiter ein, kurze Enden zuerst."
    ],
    "parts": "32009-0:1 32556-19:1 6558-1:1",
-   "pages": [
-    45,
-    45
-   ]
+   "page": 45
   },
   {
    "text": [
@@ -1524,10 +1182,7 @@
     "Setze die zweite kleine Felge mit Reifen auf den beigefarbenen Stift."
    ],
    "parts": "42610-71:1 50951-0:1",
-   "pages": [
-    45,
-    45
-   ]
+   "page": 45
   },
   {
    "text": [
@@ -1537,10 +1192,7 @@
     "Drücke einen schwarzen Stift ins dritte Loch vom freien Ende aus. Drücke den L-Balken auf diesen und den blauen Stift."
    ],
    "parts": "32526-0:1 2780-0:1",
-   "pages": [
-    45,
-    45
-   ],
+   "page": 45,
    "detail": 1
   },
   {
@@ -1551,10 +1203,7 @@
     "Drücke einen schwarzen Stift von innen ins obere Loch des kurzen Arms."
    ],
    "parts": "2780-0:1",
-   "pages": [
-    45,
-    45
-   ],
+   "page": 45,
    "detail": 1
   },
   {
@@ -1565,10 +1214,7 @@
     "Drücke den 5er-Balken auf beide langen Stifte. Setze zuerst einen schwarzen Stift ins freie Ende."
    ],
    "parts": "32316-0:1 2780-0:1",
-   "pages": [
-    46,
-    46
-   ]
+   "page": 46
   },
   {
    "text": [
@@ -1578,10 +1224,7 @@
     "Drücke den blauen Stift mit dem kurzen Ende zuerst durch den kurzen Arm."
    ],
    "parts": "6558-1:1",
-   "pages": [
-    46,
-    46
-   ]
+   "page": 46
   },
   {
    "text": [
@@ -1591,10 +1234,7 @@
     "Drücke den oberen Balken auf beide Stifte. Setze den schwarzen Stift von innen ein."
    ],
    "parts": "32009-0:1 2780-0:1",
-   "pages": [
-    46,
-    46
-   ]
+   "page": 46
   },
   {
    "text": [
@@ -1604,10 +1244,7 @@
     "Lass diese Felge ohne Reifen. Schiebe die beigefarbene Achse von außen durch Felge und beide Balken."
    ],
    "parts": "42610-71:1 6587-19:1",
-   "pages": [
-    47,
-    47
-   ],
+   "page": 47,
    "detail": 1
   },
   {
@@ -1618,10 +1255,7 @@
     "Setze je einen schwarzen Stift neben den beigefarbenen Radstift."
    ],
    "parts": "2780-0:2",
-   "pages": [
-    47,
-    47
-   ]
+   "page": 47
   },
   {
    "text": [
@@ -1631,10 +1265,7 @@
     "Drücke den 3er-Balken auf beide schwarzen Stifte."
    ],
    "parts": "32523-0:1",
-   "pages": [
-    48,
-    48
-   ]
+   "page": 48
   },
   {
    "text": [
@@ -1644,10 +1275,7 @@
     "Drücke den Rahmen auf Motor und roten Verbinder. Beide Reifen sollen frei drehen."
    ],
    "parts": "",
-   "pages": [
-    48,
-    48
-   ],
+   "page": 48,
    "detail": 1
   },
   {
@@ -1658,10 +1286,7 @@
     "Richte den Motor an der grauen Achse und den beiden blauen Stiften aus. Schiebe den Rahmen gerade auf alle drei."
    ],
    "parts": "",
-   "pages": [
-    49,
-    49
-   ],
+   "page": 49,
    "detail": 1
   },
   {
@@ -1672,10 +1297,7 @@
     "Setze zwei graue Doppelstifte in den kurzen Arm. Richte beide runden Löcher nach oben aus."
    ],
    "parts": "32140-0:1 87082-71:2",
-   "pages": [
-    50,
-    50
-   ]
+   "page": 50
   },
   {
    "text": [
@@ -1685,10 +1307,7 @@
     "Schiebe die 3L-Achse durchs Kreuzloch. Setze den blauen Stift ein Loch näher an den grauen ein, kurzes Ende zuerst."
    ],
    "parts": "6558-1:1 4519-71:1",
-   "pages": [
-    50,
-    50
-   ],
+   "page": 50,
    "detail": 1
   },
   {
@@ -1699,10 +1318,7 @@
     "Schiebe einen zweiten Winkelbalken auf Stift und Achse. Der kurze Arm zeigt nach oben."
    ],
    "parts": "32140-0:1",
-   "pages": [
-    50,
-    50
-   ]
+   "page": 50
   },
   {
    "text": [
@@ -1712,10 +1328,7 @@
     "Drücke den dritten Winkelbalken auf alle vier Enden."
    ],
    "parts": "32140-0:1",
-   "pages": [
-    50,
-    50
-   ]
+   "page": 50
   },
   {
    "text": [
@@ -1725,10 +1338,7 @@
     "Senke die grauen Hülsen über die schwarze Achse. Setze das lange Ende zwischen die Seitenbalken."
    ],
    "parts": "",
-   "pages": [
-    50,
-    50
-   ],
+   "page": 50,
    "detail": 1
   },
   {
@@ -1739,10 +1349,7 @@
     "Führe die 5L-Achse durch beide Seiten und den Mittelbalken. Richte sie mittig aus, bevor du die Lenkung drehst."
    ],
    "parts": "32073-71:1",
-   "pages": [
-    50,
-    50
-   ],
+   "page": 50,
    "detail": 1
   },
   {
@@ -1753,10 +1360,7 @@
     "Setze den blauen Stift ins Kreuzloch. Drücke den schwarzen Stift am anderen Ende von der Seite hinein."
    ],
    "parts": "42003-4:1 43093-1:1 2780-0:1",
-   "pages": [
-    51,
-    51
-   ]
+   "page": 51
   },
   {
    "text": [
@@ -1766,10 +1370,7 @@
     "Drücke den schwarzen Stift in den oberen Balken. Der blaue Stift zeigt nach oben."
    ],
    "parts": "",
-   "pages": [
-    51,
-    51
-   ]
+   "page": 51
   },
   {
    "text": [
@@ -1779,10 +1380,7 @@
     "Setze den blauen Stift ins Kreuzloch. Drücke den schwarzen Stift am anderen Ende von der Seite hinein."
    ],
    "parts": "42003-4:1 43093-1:1 2780-0:1",
-   "pages": [
-    51,
-    51
-   ]
+   "page": 51
   },
   {
    "text": [
@@ -1792,10 +1390,7 @@
     "Drücke den schwarzen Stift in den oberen Balken. Der blaue Stift zeigt nach oben."
    ],
    "parts": "",
-   "pages": [
-    51,
-    51
-   ]
+   "page": 51
   },
   {
    "text": [
@@ -1805,10 +1400,7 @@
     "Stecke einen schwarzen Stift in jedes Loch des 5er-Balkens."
    ],
    "parts": "32316-0:1 2780-0:5",
-   "pages": [
-    52,
-    52
-   ]
+   "page": 52
   },
   {
    "text": [
@@ -1818,10 +1410,7 @@
     "Stecke die kurze Aufnahme auf den mittleren Stift. Das Kreuzloch liegt oben."
    ],
    "parts": "60483-0:1",
-   "pages": [
-    52,
-    52
-   ]
+   "page": 52
   },
   {
    "text": [
@@ -1831,10 +1420,7 @@
     "Drücke die rote Klinge mit der glatten Kante nach unten ins obere Loch."
    ],
    "parts": "98568p02-4:1",
-   "pages": [
-    52,
-    52
-   ]
+   "page": 52
   },
   {
    "text": [
@@ -1844,10 +1430,7 @@
     "Drücke beide weißen Platten auf die übrigen Stifte. Die schmalen Spitzen folgen der Klinge."
    ],
    "parts": "64681-15:1 64393-15:1",
-   "pages": [
-    52,
-    52
-   ],
+   "page": 52,
    "detail": 1
   },
   {
@@ -1858,24 +1441,18 @@
     "Senke die Platten auf beide blauen Stifte. Die rote Klinge zeigt zum EV3."
    ],
    "parts": "",
-   "pages": [
-    53,
-    53
-   ],
+   "page": 53,
    "detail": 1
   },
   {
    "text": [
     "Connect the medium motor to A with a 35 cm cable. Follow the orange line around the EV3. Keep the wheels free.",
     "Koble den mellomstore motoren til A med en 35 cm kabel. Følg den oransje linjen rundt EV3-klossen. Hold hjulene fri.",
-    "Соедини средний мотор с портом A кабелем 35 см. Проведи его по оранжевой линии вокруг EV3, подальше от колёс.",
+    "Соедини средний мотор с портом A кабелем 35 см. Проведи его по оранжевой линии вокруг EV3. Не задень колёса.",
     "Verbinde den mittleren Motor über ein 35-cm-Kabel mit A. Folge der orangen Linie um den EV3. Halte die Räder frei."
    ],
    "parts": "11146-0:1",
-   "pages": [
-    54,
-    54
-   ],
+   "page": 54,
    "detail": 2
   },
   {
@@ -1886,10 +1463,7 @@
     "Stecke einen schwarzen Stift in jedes Loch des 5er-Balkens."
    ],
    "parts": "32316-0:1 2780-0:5",
-   "pages": [
-    55,
-    55
-   ]
+   "page": 55
   },
   {
    "text": [
@@ -1899,10 +1473,7 @@
     "Stecke die kurze Aufnahme auf den mittleren Stift. Das Kreuzloch liegt oben."
    ],
    "parts": "60483-0:1",
-   "pages": [
-    55,
-    55
-   ]
+   "page": 55
   },
   {
    "text": [
@@ -1912,10 +1483,7 @@
     "Drücke die rote Klinge mit der glatten Kante nach unten ins obere Loch."
    ],
    "parts": "98568p02-4:1",
-   "pages": [
-    55,
-    55
-   ]
+   "page": 55
   },
   {
    "text": [
@@ -1925,10 +1493,7 @@
     "Drücke beide weißen Platten auf die übrigen Stifte. Die schmalen Spitzen folgen der Klinge."
    ],
    "parts": "64681-15:1 64393-15:1",
-   "pages": [
-    55,
-    55
-   ],
+   "page": 55,
    "detail": 1
   },
   {
@@ -1939,10 +1504,7 @@
     "Drücke die Platten auf die zwei schwarzen Stifte hinter dem EV3. Halte das Antriebskabel zur Seite."
    ],
    "parts": "",
-   "pages": [
-    56,
-    56
-   ],
+   "page": 56,
    "detail": 1
   },
   {
@@ -1953,10 +1515,7 @@
     "Setze zwei blaue Stifte mit den Kreuzenden zuerst in jede obere Ecke. Nutze die beiden Kreuzlöcher dort, wo die schwarzen Balken zusammentreffen."
    ],
    "parts": "43093-1:4",
-   "pages": [
-    60,
-    60
-   ],
+   "page": 60,
    "detail": 1
   },
   {
@@ -1967,10 +1526,7 @@
     "Drücke einen blauen Stift von innen mit dem Kreuzende zuerst in den langen Arm."
    ],
    "parts": "32348-0:1 43093-1:1",
-   "pages": [
-    61,
-    61
-   ]
+   "page": 61
   },
   {
    "text": [
@@ -1980,10 +1536,7 @@
     "Drücke den Winkelbalken auf beide blauen Stifte. Der kurze Arm steigt nach vorne an."
    ],
    "parts": "",
-   "pages": [
-    61,
-    61
-   ]
+   "page": 61
   },
   {
    "text": [
@@ -1993,10 +1546,7 @@
     "Hebe die weiße Abdeckung hinter dem EV3 von den beiden schwarzen Stiften. Lass sie zusammengebaut."
    ],
    "parts": "",
-   "pages": [
-    61,
-    61
-   ],
+   "page": 61,
    "detail": 1
   },
   {
@@ -2007,10 +1557,7 @@
     "Stecke schwarze Stifte auf beiden Seiten des großen Motorfußes in die Löcher nahe der roten Nabe."
    ],
    "parts": "2780-0:2 95658-15:1",
-   "pages": [
-    62,
-    62
-   ],
+   "page": 62,
    "detail": 1
   },
   {
@@ -2021,10 +1568,7 @@
     "Setze blaue Stifte mit den kurzen Enden zuerst in die anderen Endlöcher. Lass die mittleren Löcher frei."
    ],
    "parts": "6558-1:2",
-   "pages": [
-    62,
-    62
-   ],
+   "page": 62,
    "detail": 1
   },
   {
@@ -2035,10 +1579,7 @@
     "Drücke auf jeder Seite einen 3er-Balken auf die Stifte."
    ],
    "parts": "32523-0:2",
-   "pages": [
-    62,
-    62
-   ],
+   "page": 62,
    "detail": 1
   },
   {
@@ -2049,10 +1590,7 @@
     "Richte die graue 7L-Achse mittig in den beiden mittleren Löchern aus."
    ],
    "parts": "44294-71:1",
-   "pages": [
-    63,
-    63
-   ],
+   "page": 63,
    "detail": 1
   },
   {
@@ -2063,10 +1601,8 @@
     "Drehe den Motor um. Stecke ein 35-cm-Kabel ein. Folge der gelben Linie zurück zum Gehäuse."
    ],
    "parts": "11146-0:1",
-   "pages": [
-    63,
-    63
-   ]
+   "page": 63,
+   "detail": 1
   },
   {
    "text": [
@@ -2076,10 +1612,7 @@
     "Schiebe den Motor auf die erste Stütze. Führe das Kabel zwischen Motor und schwarzem Rand der weißen Abdeckung."
    ],
    "parts": "",
-   "pages": [
-    64,
-    64
-   ],
+   "page": 64,
    "detail": 1
   },
   {
@@ -2090,10 +1623,7 @@
     "Führe das Kabel im Bogen über die Seite des EV3. Stecke es in D und halte das Display frei."
    ],
    "parts": "",
-   "pages": [
-    64,
-    64
-   ],
+   "page": 64,
    "detail": 1
   },
   {
@@ -2104,10 +1634,7 @@
     "Drücke einen blauen Stift von innen mit dem Kreuzende zuerst in den langen Arm."
    ],
    "parts": "32348-0:1 43093-1:1",
-   "pages": [
-    65,
-    65
-   ]
+   "page": 65
   },
   {
    "text": [
@@ -2117,10 +1644,7 @@
     "Setze die zweite Stütze auf die blauen Stifte und die graue Achse. Richte die Achse mittig zwischen den Stützen aus."
    ],
    "parts": "",
-   "pages": [
-    65,
-    65
-   ],
+   "page": 65,
    "detail": 1
   },
   {
@@ -2131,10 +1655,7 @@
     "Drücke die weiße Abdeckung wieder auf die zwei schwarzen Stifte. Halte beide Kabel aus dem Spalt."
    ],
    "parts": "",
-   "pages": [
-    65,
-    65
-   ],
+   "page": 65,
    "detail": 1
   },
   {
@@ -2145,10 +1666,7 @@
     "Baue den Hals auf dem Tisch. Stecke zwei blaue Stifte mit dem kurzen Ende zuerst in die ersten beiden Löcher eines 15er-Balkens."
    ],
    "parts": "32278-0:1 6558-1:2",
-   "pages": [
-    66,
-    66
-   ]
+   "page": 66
   },
   {
    "text": [
@@ -2158,23 +1676,17 @@
     "Drücke das rote Teil auf beide Stifte. Das Kreuzloch verläuft längs des Balkens."
    ],
    "parts": "41678-4:1",
-   "pages": [
-    66,
-    66
-   ]
+   "page": 66
   },
   {
    "text": [
-    "Thread the white tooth onto the red blade. Push the blade into the red socket alongside the beam.",
-    "Tre den hvite tannen på det røde bladet. Trykk bladet inn i den røde holderen langs bjelken.",
-    "Надень белый зуб на красное лезвие. Вставь лезвие в красное гнездо вдоль балки.",
-    "Schiebe den weißen Zahn auf die rote Klinge. Drücke die Klinge längs des Balkens in die rote Aufnahme."
+    "Hold the white tooth between the two red ears. Slide the blade through the top ear and into the tooth.",
+    "Hold den hvite tannen mellom de røde ørene. Skyv bladet gjennom det øverste øret og inn i tannen.",
+    "Зажми белый зуб между красными выступами. Продень лезвие через верхний выступ в зуб.",
+    "Halte den weißen Zahn zwischen die beiden roten Laschen. Schiebe die Klinge durch die obere Lasche in den Zahn."
    ],
    "parts": "98568p02-4:1 41669-15:1",
-   "pages": [
-    66,
-    66
-   ]
+   "page": 66
   },
   {
    "text": [
@@ -2184,10 +1696,7 @@
     "Drücke den zweiten 15er-Balken auf beide Stifte. Die Enden müssen bündig sein."
    ],
    "parts": "32278-0:1",
-   "pages": [
-    67,
-    67
-   ]
+   "page": 67
   },
   {
    "text": [
@@ -2197,10 +1706,7 @@
     "Drehe den Hals um. Schiebe den roten Stift halb ins dritte Loch vom freien Ende. Lass den Spalt zwischen den Balken frei."
    ],
    "parts": "32054-4:1",
-   "pages": [
-    67,
-    67
-   ],
+   "page": 67,
    "detail": 1
   },
   {
@@ -2211,10 +1717,7 @@
     "Drehe den Hals zurück. Drücke die schwarzen Stifte in die nächsten beiden Löcher neben den blauen Enden."
    ],
    "parts": "2780-0:2",
-   "pages": [
-    67,
-    67
-   ]
+   "page": 67
   },
   {
    "text": [
@@ -2224,10 +1727,7 @@
     "Stecke schwarze Stifte in Loch 1 und 3 des 7er-Balkens."
    ],
    "parts": "32524-0:1 2780-0:2",
-   "pages": [
-    67,
-    67
-   ]
+   "page": 67
   },
   {
    "text": [
@@ -2237,10 +1737,7 @@
     "Drücke die letzten beiden Löcher auf die schwarzen Stifte. Die unteren Stifte zeigen zum Motor."
    ],
    "parts": "",
-   "pages": [
-    67,
-    67
-   ]
+   "page": 67
   },
   {
    "text": [
@@ -2250,10 +1747,7 @@
     "Drehe die rote Nabe passend zu den beiden Stiften. Drücke den Hals mit der roten Klinge nach vorne auf die Nabe."
    ],
    "parts": "",
-   "pages": [
-    68,
-    68
-   ],
+   "page": 68,
    "detail": 1
   },
   {
@@ -2264,10 +1758,7 @@
     "Setze zwei Stifte in die gleichen Löcher der anderen Seite."
    ],
    "parts": "2780-0:2",
-   "pages": [
-    69,
-    69
-   ]
+   "page": 69
   },
   {
    "text": [
@@ -2277,10 +1768,7 @@
     "Stecke schwarze Stifte in Loch 1 und 3 des 7er-Balkens."
    ],
    "parts": "32524-0:1 2780-0:2",
-   "pages": [
-    69,
-    69
-   ]
+   "page": 69
   },
   {
    "text": [
@@ -2290,10 +1778,7 @@
     "Drücke den Balken auf den Hals und beide unteren Stifte in die rote Nabe."
    ],
    "parts": "",
-   "pages": [
-    69,
-    69
-   ]
+   "page": 69
   },
   {
    "text": [
@@ -2303,10 +1788,7 @@
     "Drücke das Kreuzende eines blauen Stifts in den roten Verbinder."
    ],
    "parts": "32013-4:1 43093-1:1",
-   "pages": [
-    70,
-    70
-   ]
+   "page": 70
   },
   {
    "text": [
@@ -2316,10 +1798,7 @@
     "Schiebe das obere Loch der weißen Platte über den blauen Stift."
    ],
    "parts": "64683-15:1",
-   "pages": [
-    70,
-    70
-   ]
+   "page": 70
   },
   {
    "text": [
@@ -2329,10 +1808,7 @@
     "Stecke je einen schwarzen Stift in den roten Verbinder und die Platte. Beide zeigen nach innen."
    ],
    "parts": "2780-0:2",
-   "pages": [
-    70,
-    70
-   ]
+   "page": 70
   },
   {
    "text": [
@@ -2342,10 +1818,7 @@
     "Drücke den 5er-Balken mit Loch 1 und 4 auf die Stifte. Das letzte Loch ragt über die weiße Platte hinaus."
    ],
    "parts": "32316-0:1",
-   "pages": [
-    71,
-    71
-   ]
+   "page": 71
   },
   {
    "text": [
@@ -2355,10 +1828,7 @@
     "Stecke den beigefarbenen Stift neben den roten Verbinder. Setze die blauen Stifte mit dem kurzen Ende zuerst in die beiden übrigen Löcher."
    ],
    "parts": "6558-1:2 32556-19:1",
-   "pages": [
-    71,
-    71
-   ]
+   "page": 71
   },
   {
    "text": [
@@ -2368,10 +1838,7 @@
     "Drücke die beiden blauen Stifte durch den Motorhalter. Der beigefarbene Stift bleibt über dem Motor."
    ],
    "parts": "",
-   "pages": [
-    72,
-    72
-   ]
+   "page": 72
   },
   {
    "text": [
@@ -2381,10 +1848,7 @@
     "Setze die graue Achse am geraden Ende ein. Setze von dort aus blaue Stifte mit den kurzen Enden zuerst in Loch 2, 5 und 7."
    ],
    "parts": "32271-0:1 6558-1:3 4519-71:1",
-   "pages": [
-    73,
-    73
-   ],
+   "page": 73,
    "detail": 1
   },
   {
@@ -2395,10 +1859,7 @@
     "Drücke den geraden 9er-Balken auf die beiden unteren Stifte. Das lange Ende weist nach unten."
    ],
    "parts": "40490-0:1",
-   "pages": [
-    73,
-    73
-   ]
+   "page": 73
   },
   {
    "text": [
@@ -2408,10 +1869,7 @@
     "Schiebe den geraden 5er-Balken auf die Achse und den oberen Stift. Lass zwischen den geraden Balken zwei Plätze frei."
    ],
    "parts": "32316-0:1",
-   "pages": [
-    73,
-    73
-   ]
+   "page": 73
   },
   {
    "text": [
@@ -2421,10 +1879,7 @@
     "Lege die Knicke übereinander. Drücke den zweiten Winkelbalken auf die Achse und alle drei Stifte."
    ],
    "parts": "32271-0:1",
-   "pages": [
-    73,
-    73
-   ]
+   "page": 73
   },
   {
    "text": [
@@ -2434,10 +1889,7 @@
     "Drücke das freie Ende des 9er-Balkens auf den beigefarbenen Stift. Die Strebe muss frei schwenken."
    ],
    "parts": "",
-   "pages": [
-    73,
-    73
-   ]
+   "page": 73
   },
   {
    "text": [
@@ -2447,10 +1899,7 @@
     "Drücke das Kreuzende eines blauen Stifts in den roten Verbinder."
    ],
    "parts": "32013-4:1 43093-1:1",
-   "pages": [
-    74,
-    74
-   ]
+   "page": 74
   },
   {
    "text": [
@@ -2460,10 +1909,7 @@
     "Schiebe das obere Loch der weißen Platte über den blauen Stift."
    ],
    "parts": "64391-15:1",
-   "pages": [
-    74,
-    74
-   ]
+   "page": 74
   },
   {
    "text": [
@@ -2473,10 +1919,7 @@
     "Stecke je einen schwarzen Stift in den roten Verbinder und die Platte. Beide zeigen nach innen."
    ],
    "parts": "2780-0:2",
-   "pages": [
-    75,
-    75
-   ]
+   "page": 75
   },
   {
    "text": [
@@ -2486,10 +1929,7 @@
     "Drücke den 5er-Balken mit Loch 1 und 4 auf die Stifte. Das letzte Loch ragt über die weiße Platte hinaus."
    ],
    "parts": "32316-0:1",
-   "pages": [
-    75,
-    75
-   ]
+   "page": 75
   },
   {
    "text": [
@@ -2499,10 +1939,7 @@
     "Drücke die zweite Platte auf alle drei Stifte. Beide weißen Platten sollen gleich geneigt sein."
    ],
    "parts": "",
-   "pages": [
-    76,
-    76
-   ]
+   "page": 76
   },
   {
    "text": [
@@ -2512,10 +1949,7 @@
     "Schiebe den dritten 15er-Balken von oben zwischen die Halsbalken. Richte das Endloch am roten Stift aus."
    ],
    "parts": "32278-0:1",
-   "pages": [
-    77,
-    77
-   ]
+   "page": 77
   },
   {
    "text": [
@@ -2525,10 +1959,7 @@
     "Schiebe den roten Stift in den mittleren Balken. Du ziehst ihn später wieder heraus."
    ],
    "parts": "",
-   "pages": [
-    77,
-    77
-   ],
+   "page": 77,
    "detail": 1
   },
   {
@@ -2539,10 +1970,7 @@
     "Baue die Kopfstütze auf dem Tisch. Stecke blaue Stifte mit dem kurzen Ende zuerst in Loch 1 und 3 eines 11er-Balkens."
    ],
    "parts": "41239-0:1 6558-1:2",
-   "pages": [
-    78,
-    78
-   ]
+   "page": 78
   },
   {
    "text": [
@@ -2552,10 +1980,7 @@
     "Schiebe den langen Arm über die Stifte. Der kurze Arm ragt über das Ende des Balkens."
    ],
    "parts": "32526-0:1",
-   "pages": [
-    78,
-    78
-   ]
+   "page": 78
   },
   {
    "text": [
@@ -2565,10 +1990,7 @@
     "Drücke den zweiten 11er-Balken auf die blauen Stifte. Richte die langen Enden aus."
    ],
    "parts": "41239-0:1",
-   "pages": [
-    78,
-    78
-   ]
+   "page": 78
   },
   {
    "text": [
@@ -2578,10 +2000,7 @@
     "Setze die langen Enden um den kurzen geraden Balken. Richte die Endlöcher aus. Halte sie bis zum Einsetzen der Achse fest."
    ],
    "parts": "",
-   "pages": [
-    78,
-    78
-   ]
+   "page": 78
   },
   {
    "text": [
@@ -2591,10 +2010,7 @@
     "Schiebe zwei graue 5L-Achsen bündig in den roten Verbinder."
    ],
    "parts": "32184-4:1 32073-71:2",
-   "pages": [
-    78,
-    78
-   ],
+   "page": 78,
    "detail": 1
   },
   {
@@ -2605,10 +2021,7 @@
     "Führe eine Achse durch die Halsbalken und die andere durch die Kopfstütze. Schiebe beide ganz hinein."
    ],
    "parts": "",
-   "pages": [
-    79,
-    79
-   ]
+   "page": 79
   },
   {
    "text": [
@@ -2618,10 +2031,7 @@
     "Drücke den zweiten roten Verbinder auf beide Enden. Prüfe, ob der Hals schwenken kann."
    ],
    "parts": "32184-4:1",
-   "pages": [
-    80,
-    80
-   ],
+   "page": 80,
    "detail": 1
   },
   {
@@ -2632,10 +2042,7 @@
     "Drücke den beigen Stift mit dem kurzen Ende zuerst ins Endloch eines 7er-Balkens."
    ],
    "parts": "32524-0:1 32556-19:1",
-   "pages": [
-    81,
-    81
-   ]
+   "page": 81
   },
   {
    "text": [
@@ -2645,10 +2052,7 @@
     "Zähle vom beigen Stift aus. Setze blaue Stifte von derselben Seite mit dem kurzen Ende zuerst in Loch 5 und 6."
    ],
    "parts": "6558-1:2",
-   "pages": [
-    81,
-    81
-   ]
+   "page": 81
   },
   {
    "text": [
@@ -2658,10 +2062,7 @@
     "Schiebe eine 3L-Achse bündig in die schwarze Aufnahme."
    ],
    "parts": "60483-0:1 4519-71:1",
-   "pages": [
-    81,
-    81
-   ],
+   "page": 81,
    "detail": 1
   },
   {
@@ -2672,10 +2073,7 @@
     "Schiebe den roten Block und danach die rote Spitze auf. Richte die Spitze längs des Blocks aus."
    ],
    "parts": "42003-4:1 41669-4:1",
-   "pages": [
-    81,
-    81
-   ]
+   "page": 81
   },
   {
    "text": [
@@ -2685,10 +2083,7 @@
     "Schiebe den roten Block über die blauen Stifte. Die Spitze zeigt vom beigefarbenen Stift weg."
    ],
    "parts": "",
-   "pages": [
-    81,
-    81
-   ]
+   "page": 81
   },
   {
    "text": [
@@ -2698,10 +2093,7 @@
     "Schiebe den beigefarbenen Stift durch das fünfte Loch von oben im langen Mittelbalken."
    ],
    "parts": "",
-   "pages": [
-    82,
-    82
-   ]
+   "page": 82
   },
   {
    "text": [
@@ -2711,23 +2103,17 @@
     "Drücke den zweiten 7er-Balken auf alle drei Stifte."
    ],
    "parts": "32524-0:1",
-   "pages": [
-    82,
-    82
-   ]
+   "page": 82
   },
   {
    "text": [
     "Centre a blue pin in the third hole from the top, long end first.",
     "Sentrer en blå pinne i tredje hull ovenfra, lang ende først.",
-    "Вставь синий штифт в третье отверстие сверху длинным концом вперёд. Выровняй по центру.",
+    "Вставь синий штифт в третье отверстие сверху длинным концом вперёд и выровняй по центру.",
     "Setze einen blauen Stift mit dem langen Ende zuerst mittig ins dritte Loch von oben."
    ],
    "parts": "6558-1:1",
-   "pages": [
-    83,
-    83
-   ]
+   "page": 83
   },
   {
    "text": [
@@ -2737,10 +2123,7 @@
     "Drücke auf jeder Kieferseite neben dem beigen Gelenk einen grauen Stift von außen hinein."
    ],
    "parts": "3673-71:2",
-   "pages": [
-    83,
-    83
-   ],
+   "page": 83,
    "detail": 1
   },
   {
@@ -2751,10 +2134,7 @@
     "Schiebe je zwei weiße Zähne auf die Enden des blauen Stifts. Neige die Spitzen zur Zunge."
    ],
    "parts": "98347-15:4",
-   "pages": [
-    84,
-    84
-   ],
+   "page": 84,
    "detail": 1
   },
   {
@@ -2765,10 +2145,7 @@
     "Richte auf dem Tisch eine 3L- und eine 5L-Achse mittig in einem roten Verbinder aus."
    ],
    "parts": "32184-4:1 4519-71:1 32073-71:1",
-   "pages": [
-    85,
-    85
-   ],
+   "page": 85,
    "detail": 1
   },
   {
@@ -2779,10 +2156,7 @@
     "Schiebe den 9er-Balken über beide Achsen, die lange ins Endloch. Schiebe einen roten Zahn auf die lange Achse."
    ],
    "parts": "40490-0:1 41669-4:1",
-   "pages": [
-    85,
-    85
-   ]
+   "page": 85
   },
   {
    "text": [
@@ -2792,10 +2166,7 @@
     "Zähle vom Zahn aus. Setze blaue Stifte von innen mit den kurzen Enden zuerst in Loch 4 und 6."
    ],
    "parts": "6558-1:2",
-   "pages": [
-    86,
-    86
-   ]
+   "page": 86
   },
   {
    "text": [
@@ -2805,10 +2176,7 @@
     "Drücke den Infrarotsensor auf beide Stifte. Seine dunklen Linsen zeigen zum roten Zahn."
    ],
    "parts": "95654-15:1",
-   "pages": [
-    86,
-    86
-   ]
+   "page": 86
   },
   {
    "text": [
@@ -2818,10 +2186,7 @@
     "Drücke den zweiten 9er-Balken auf beide Achsen und blauen Stifte. Setze den zweiten roten Zahn auf."
    ],
    "parts": "40490-0:1 41669-4:1",
-   "pages": [
-    87,
-    87
-   ]
+   "page": 87
   },
   {
    "text": [
@@ -2831,10 +2196,7 @@
     "Stecke über den Balken auf jeder Seite des Sensors einen schwarzen Stift ein."
    ],
    "parts": "2780-0:2",
-   "pages": [
-    87,
-    87
-   ]
+   "page": 87
   },
   {
    "text": [
@@ -2844,10 +2206,7 @@
     "Setze den Kopf über beide senkrechten Balken. Richte die hinteren Löcher an den Gelenken aus. Halte den Kopf, bis beide Achsen sitzen."
    ],
    "parts": "",
-   "pages": [
-    88,
-    88
-   ]
+   "page": 88
   },
   {
    "text": [
@@ -2857,10 +2216,7 @@
     "Drücke eine rote Buchse auf die 5L-Achse. Schiebe sie durch beide Balken und das oberste Halsloch."
    ],
    "parts": "32073-71:1 3713-4:1",
-   "pages": [
-    88,
-    88
-   ]
+   "page": 88
   },
   {
    "text": [
@@ -2870,10 +2226,7 @@
     "Setze die zweite rote Buchse auf. Der Kopf muss sich noch frei neigen lassen."
    ],
    "parts": "3713-4:1",
-   "pages": [
-    88,
-    88
-   ],
+   "page": 88,
    "detail": 1
   },
   {
@@ -2884,10 +2237,7 @@
     "Schiebe die 5L-Achse bündig ins Kreuzloch am langen Ende."
    ],
    "parts": "32348-0:1 32073-71:1",
-   "pages": [
-    89,
-    89
-   ],
+   "page": 89,
    "detail": 1
   },
   {
@@ -2898,10 +2248,7 @@
     "Richte die Achse an den hinteren Kopflöchern und dem inneren L-Balken aus. Stecke das andere Ende auf den grauen Stift des Kiefers."
    ],
    "parts": "",
-   "pages": [
-    89,
-    89
-   ]
+   "page": 89
   },
   {
    "text": [
@@ -2911,10 +2258,7 @@
     "Drücke den anderen Winkelbalken auf die Achse und den zweiten grauen Stift."
    ],
    "parts": "32348-0:1",
-   "pages": [
-    89,
-    89
-   ],
+   "page": 89,
    "detail": 1
   },
   {
@@ -2925,10 +2269,7 @@
     "Drücke zwei schwarze Stifte in jeden 11er-Balken. Zähle Loch 2 und 4 von oben."
    ],
    "parts": "2780-0:4",
-   "pages": [
-    90,
-    90
-   ],
+   "page": 90,
    "detail": 1
   },
   {
@@ -2939,10 +2280,7 @@
     "Setze einen blauen Stift mit dem langen Ende zuerst mittig in den L-Balken über den beiden schwarzen Balken."
    ],
    "parts": "6558-1:1",
-   "pages": [
-    90,
-    90
-   ]
+   "page": 90
   },
   {
    "text": [
@@ -2952,10 +2290,7 @@
     "Stecke die Klinge in die rote Aufnahme. Die gezahnte Kante zeigt nach außen."
    ],
    "parts": "6536-4:1 98568p02-4:1",
-   "pages": [
-    91,
-    91
-   ]
+   "page": 91
   },
   {
    "text": [
@@ -2965,10 +2300,7 @@
     "Drücke die Aufnahme auf den blauen Stift. Neige die Klinge an der Halsrückseite nach unten."
    ],
    "parts": "",
-   "pages": [
-    91,
-    91
-   ]
+   "page": 91
   },
   {
    "text": [
@@ -2978,10 +2310,7 @@
     "Stecke die Klinge in die rote Aufnahme. Die gezahnte Kante zeigt nach außen."
    ],
    "parts": "6536-4:1 98568p02-4:1",
-   "pages": [
-    91,
-    91
-   ]
+   "page": 91
   },
   {
    "text": [
@@ -2991,10 +2320,7 @@
     "Drücke die Aufnahme auf den blauen Stift. Neige die Klinge an der Halsrückseite nach unten."
    ],
    "parts": "",
-   "pages": [
-    91,
-    91
-   ]
+   "page": 91
   },
   {
    "text": [
@@ -3004,10 +2330,7 @@
     "Stecke das Kreuzende des blauen Stifts in den roten Zahn."
    ],
    "parts": "43093-1:1 41669-4:1",
-   "pages": [
-    92,
-    92
-   ]
+   "page": 92
   },
   {
    "text": [
@@ -3017,10 +2340,7 @@
     "Drücke die weiße Verkleidung auf das runde Ende. Drehe den Zahn zum Kiefer."
    ],
    "parts": "64393-15:1",
-   "pages": [
-    92,
-    92
-   ]
+   "page": 92
   },
   {
    "text": [
@@ -3030,10 +2350,7 @@
     "Drücke die Verkleidung mit dem schmalen Ende nach unten auf beide schwarzen Stifte."
    ],
    "parts": "",
-   "pages": [
-    92,
-    92
-   ]
+   "page": 92
   },
   {
    "text": [
@@ -3043,10 +2360,7 @@
     "Stecke das Kreuzende des blauen Stifts in den roten Zahn."
    ],
    "parts": "43093-1:1 41669-4:1",
-   "pages": [
-    93,
-    93
-   ]
+   "page": 93
   },
   {
    "text": [
@@ -3056,10 +2370,7 @@
     "Drücke die weiße Verkleidung auf das runde Ende. Drehe den Zahn zum Kiefer."
    ],
    "parts": "64681-15:1",
-   "pages": [
-    93,
-    93
-   ]
+   "page": 93
   },
   {
    "text": [
@@ -3069,10 +2380,7 @@
     "Drücke die Verkleidung mit dem schmalen Ende nach unten auf beide schwarzen Stifte."
    ],
    "parts": "",
-   "pages": [
-    93,
-    93
-   ]
+   "page": 93
   },
   {
    "text": [
@@ -3082,10 +2390,7 @@
     "Verbinde den Infrarotsensor über ein 50-cm-Kabel mit Anschluss 4. Lege es flach zwischen die Winkelbalken. Lass eine Schlaufe für die Kopfbewegung."
    ],
    "parts": "11147-0:1",
-   "pages": [
-    94,
-    94
-   ],
+   "page": 94,
    "detail": 2
   },
   {
@@ -3096,10 +2401,7 @@
     "Schiebe eine 3L-Achse quer über das Kabel. Halte das Kabel flach zwischen Achse und geradem Balken."
    ],
    "parts": "4519-71:1",
-   "pages": [
-    94,
-    94
-   ],
+   "page": 94,
    "detail": 1
   },
   {
@@ -3110,10 +2412,7 @@
     "Schiebe eine rote 2L-Achse zur Hälfte in einen roten Verbinder."
    ],
    "parts": "32184-4:1 32062-4:1",
-   "pages": [
-    95,
-    95
-   ],
+   "page": 95,
    "detail": 1
   },
   {
@@ -3124,10 +2423,7 @@
     "Setze einen zweiten Verbinder neben den ersten. Richte beide Enden aus."
    ],
    "parts": "32184-4:1",
-   "pages": [
-    95,
-    95
-   ]
+   "page": 95
   },
   {
    "text": [
@@ -3137,10 +2433,7 @@
     "Drücke am anderen Ende den blauen Stift mit dem Kreuzende zuerst in den äußeren Verbinder."
    ],
    "parts": "43093-1:1",
-   "pages": [
-    95,
-    95
-   ]
+   "page": 95
   },
   {
    "text": [
@@ -3150,10 +2443,7 @@
     "Drücke den inneren Verbinder auf den schwarzen Stift hinten am Sensor. Halte den blauen Stift über der roten Achse."
    ],
    "parts": "",
-   "pages": [
-    95,
-    95
-   ]
+   "page": 95
   },
   {
    "text": [
@@ -3163,10 +2453,7 @@
     "Schiebe eine rote 2L-Achse zur Hälfte in einen roten Verbinder."
    ],
    "parts": "32184-4:1 32062-4:1",
-   "pages": [
-    95,
-    95
-   ],
+   "page": 95,
    "detail": 1
   },
   {
@@ -3177,10 +2464,7 @@
     "Setze einen zweiten Verbinder neben den ersten. Richte beide Enden aus."
    ],
    "parts": "32184-4:1",
-   "pages": [
-    95,
-    95
-   ]
+   "page": 95
   },
   {
    "text": [
@@ -3190,10 +2474,7 @@
     "Drücke am anderen Ende den blauen Stift mit dem Kreuzende zuerst in den äußeren Verbinder."
    ],
    "parts": "43093-1:1",
-   "pages": [
-    95,
-    95
-   ]
+   "page": 95
   },
   {
    "text": [
@@ -3203,10 +2484,7 @@
     "Drücke den inneren Verbinder auf den schwarzen Stift hinten am Sensor. Halte den blauen Stift über der roten Achse."
    ],
    "parts": "",
-   "pages": [
-    95,
-    95
-   ]
+   "page": 95
   },
   {
    "text": [
@@ -3216,37 +2494,28 @@
     "Drücke beide weißen Schalen auf die blauen Stifte. Neige die Oberkanten parallel zur Oberseite des Sensors."
    ],
    "parts": "61071-15:1 61070-15:1",
-   "pages": [
-    96,
-    96
-   ],
+   "page": 96,
    "detail": 1
   },
   {
    "text": [
-    "Support the head. Pull the red locking pin out of the neck and put it aside.",
-    "Støtt hodet. Trekk den røde låsepinnen ut av halsen og legg den til side.",
-    "Придержи голову. Вытащи красный стопорный штифт из шеи и отложи его.",
-    "Stütze den Kopf. Ziehe den roten Sicherungsstift aus dem Hals und lege ihn beiseite."
+    "Support the head. Pull the red locking pin out of the neck and put it aside. Check that the neck moves freely and the cables clear the gears.",
+    "Støtt hodet. Trekk den røde låsepinnen ut av halsen og legg den til side. Sjekk at halsen kan bevege seg fritt og at kablene går klar av tannhjulene.",
+    "Придержи голову. Вытащи красный стопорный штифт из шеи и отложи его. Проверь, что шея движется свободно и кабели не касаются шестерён.",
+    "Stütze den Kopf. Ziehe den roten Sicherungsstift aus dem Hals und lege ihn beiseite. Prüfe, ob sich der Hals frei bewegt und die Kabel die Zahnräder nicht berühren."
    ],
    "parts": "",
-   "pages": [
-    97,
-    97
-   ]
+   "page": 97
   },
   {
    "text": [
-    "Set R3PTAR on its wheels. Check that the cables clear the gears and the neck can move freely.",
-    "Sett R3PTAR på hjulene. Se etter at kablene går klar av tannhjulene og at halsen kan bevege seg fritt.",
-    "Поставь R3PTAR на колёса. Проверь, что кабели не касаются шестерён и шея свободно двигается.",
-    "Stelle R3PTAR auf die Räder. Prüfe, ob die Kabel von den Zahnrädern fernbleiben und der Hals sich frei bewegen kann."
+    "Centre the steering before each run. Alternate short taps to the left and right, never holding a button or repeating a turn. Stop if a cable pulls tight.",
+    "Rett opp styringen før hver tur. Trykk kort mot venstre og høyre annenhver gang, uten å holde knappen inne eller svinge samme vei to ganger på rad. Stopp hvis en kabel strammes.",
+    "Перед каждым запуском выровняй рулевой узел. Чередуй короткие повороты влево и вправо, не удерживая кнопку и не повторяя поворот в ту же сторону. Если кабель натянулся, останови робота.",
+    "Stelle die Lenkung vor jedem Start gerade. Tippe abwechselnd links und rechts, ohne die Taste festzuhalten oder zweimal in dieselbe Richtung zu lenken. Halte an, wenn sich ein Kabel spannt."
    ],
    "parts": "",
-   "pages": [
-    98,
-    98
-   ]
+   "page": 98
   },
   {
    "text": [
@@ -3256,10 +2525,7 @@
     "Halte die Infrarotfernsteuerung in der Hand. Sie braucht zwei AAA-Batterien. Richte sie auf die dunklen Linsen am Kopf."
    ],
    "parts": "72156-15:1",
-   "pages": [
-    101,
-    101
-   ],
+   "page": 101,
    "optional": 1
   }
  ],

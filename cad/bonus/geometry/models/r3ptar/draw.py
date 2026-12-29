@@ -59,6 +59,21 @@ def main():
     table = {name: {**lead, 'ways': [(numbers[key], way) for key, way in lead['ways']]}
              for name, lead in plan.get('leads', {}).items()}
     import cables
+    import numpy as np
+
+    class Plugs(cables.Leads):
+        def curve(self, name, way, rows, out=(0, 0)):
+            # In a close-up pull the first bend out with the plug. This
+            # keeps the flat cord behind the latch in the exploded view.
+            points = np.array(way['points'], dtype=float)
+            for end, line, distance in zip(cables.ENDS, (points, points[::-1]), out):
+                if distance:
+                    host = rows[self.table[name][end]]
+                    plug = self.seat(host, name if end == 'brick' else None)
+                    for point, weight in zip(line, (1, 1, 1, .94, .55, .16)):
+                        point += weight * distance * plug[:3, 2]
+            return super().curve(name, {**way, 'points': points}, rows, out)
+
     leads = cables.Leads(library, table)
     plugs = {}
     if opts.check and not opts.only and set(parts) == set(range(1, len(parts) + 1)):
@@ -154,7 +169,7 @@ def main():
                         for k, path in lead['ways']]}
                 else:
                     routes[port] = lead
-            current = cables.Leads(library, routes)
+            current = Plugs(library, routes)
             cords = current.picture(n, dict(zip(order, moved)), eye=eye)
             leads.shapes.update(current.shapes)
             marks, _, missed, alternatives = holes.look(
