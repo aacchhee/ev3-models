@@ -24,7 +24,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Driving Bas3](robots/driving-bas3) | Illustrated | [LDraw](cad/classroom/geometry/models/driving-bas3/model.ldr) |
 | [DroidBot 2.0](robots/droidbot-2) | Illustrated | [LDraw](cad/classroom/geometry/models/droidbot-2/model.ldr) |
 | [DroidBot Jr](robots/droidbot-jr) | Illustrated | [LDraw](cad/lessons/geometry/models/droidbot-jr/model.ldr) |
-| [DroidBot Model C](robots/droidbot-model-c) | Candidate | [LDraw](cad/licensed/geometry/models/droidbot-model-c/model.ldr) |
+| [DroidBot Model C](robots/droidbot-model-c) | Illustrated | [LDraw](cad/licensed/geometry/models/droidbot-model-c/model.ldr) |
 | [Dual-colour pen plotter](robots/hss-dual-colour-plotter) | Candidate | [LDraw](cad/licensed/geometry/models/hss-dual-colour-plotter/model.ldr) |
 | [East3r Bunny](robots/east3r-bunny) | Illustrated | [LDraw](cad/classroom/geometry/models/east3r-bunny/model.ldr) |
 | [Egg Decorator](robots/egg-decorator) | Original guide only | [LDraw](cad/mechanisms/geometry/models/egg-decorator/model.ldr) |

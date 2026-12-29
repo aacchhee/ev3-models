@@ -50,6 +50,8 @@ def sources():
     base = "https://mindcuber.com/mindcub3r/MindCub3r-"
     add("mindcub3r", "MindCuber", "David Gilday", base + "v1p0.pdf",
         modules={"45544": base + "Ed-v1p1.pdf"})
+    add("droidbot-model-c", "FLL Tutorials", "Sanjay and Arvind Seshan / FLL Tutorials",
+        "https://flltutorials.com/en/robotgame/building/one%20kit%20build/2018/06/18/DroidBot-Model-C.html")
     add("egg-decorator", "YouTube", "Filipp Sudanov",
         "https://www.youtube.com/watch?v=1yc62Ku6-4I", "video")
     add("egg-decorator-core", "YouTube", "Filipp Sudanov",

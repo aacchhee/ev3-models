@@ -6,6 +6,25 @@ from robot import Robot, _PORTS, brick_method, command
 from robotsquare import Rac3r
 
 
+MODEL_C_PORTS = {"left_motor": "B", "right_motor": "C", "left_tool": "D", "right_tool": "A",
+                 "left_floor": "1", "right_floor": "3", "gyro": "2", "bumper": "4"}
+
+
+class DroidBotModelC(Robot):
+    """Drive toward the front bumper with negative shaft speed."""
+
+    ratio = -1
+
+    def __init__(self):
+        super().__init__(MODEL_C_PORTS["left_motor"] + MODEL_C_PORTS["right_motor"])
+
+    @command
+    def try_sockets(self):
+        """Leave both upward facing hubs empty for this short test."""
+        self.motor(MODEL_C_PORTS["left_tool"], degrees=45, speed=10)
+        self.motor(MODEL_C_PORTS["right_tool"], degrees=45, speed=-10)
+
+
 CORE_PORTS = {"egg": "A", "pen": "B", "arm": "C"}
 
 
@@ -151,6 +170,9 @@ class LavaR3x(Mechanism):
 
 
 BUILDERS = {
+    "droidbot-model-c": Model(45544, "DroidBot Model C", DroidBotModelC, "droidbot-model-c",
+                              {"A": "medium", **BASE, "D": "medium", "1": "color", "2": "gyro",
+                               "3": "color", "4": "touch"}, roles=MODEL_C_PORTS),
     "egg-decorator-core": Model(45544, "Egg Decorator Core", EggDecoratorCore,
                                 "egg-decorator-core", {"A": "large", "B": "medium", "C": "large"},
                                 roles=CORE_PORTS),

@@ -1,7 +1,14 @@
 """A finite offline challenge for each additional build."""
 
-from builders import EggDecorator, EggDecoratorCore, FormulaEV3, LavaR3x, Sk3tchBot, Snatch3r
+from builders import DroidBotModelC, EggDecorator, EggDecoratorCore, FormulaEV3, LavaR3x, Sk3tchBot, Snatch3r
 from robot import brick_lesson
+
+
+@brick_lesson(robot=DroidBotModelC)
+def test_sockets(r):
+    while not r.button(2):
+        r.wait(0.1)
+    r.try_sockets()
 
 
 @brick_lesson(robot=EggDecoratorCore)
@@ -69,6 +76,8 @@ def walk(r):
 
 
 def cases(demo):
+    yield "droidbot-model-c", demo(test_sockets, "https://flltutorials.com/en/robotgame/building/one%20kit%20build/2018/06/18/DroidBot-Model-C.html",
+                                "Turn the two empty sockets in opposite directions", buttons=(2,))
     book = "https://robotsquare.com/books/ev3discovery/"
     yield "egg-decorator-core", demo(three_dots, "https://www.youtube.com/watch?v=1yc62Ku6-4I",
                                       "Draw three dots one eighth of a turn apart", buttons=(2,))

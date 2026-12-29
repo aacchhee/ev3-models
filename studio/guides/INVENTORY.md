@@ -16,6 +16,7 @@
 | [Driving Bas3](../../robots/driving-bas3) | [Ahmad Sahar](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf) | `driving-bas3` |
 | [DroidBot 2.0](../../robots/droidbot-2) | [Seshan brothers](https://ev3lessons.com/RobotDesigns/instructions/droidbot2instructions.pdf) | `droidbot-2` |
 | [DroidBot Jr](../../robots/droidbot-jr) | [Seshan brothers](https://ev3lessons.com/RobotDesigns/instructions/DroidJR.pdf) | `droidbot-jr` |
+| [DroidBot Model C](../../robots/droidbot-model-c) | [Sanjay and Arvind Seshan / FLL Tutorials](https://flltutorials.com/en/robotgame/building/one%20kit%20build/2018/06/18/DroidBot-Model-C.html) | `droidbot-model-c` |
 | [East3r Bunny](../../robots/east3r-bunny) | [Ahmad Sahar](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf) | `east3r-bunny` |
 | [Egg Decorator](../../robots/egg-decorator) | [Filipp Sudanov](https://www.youtube.com/watch?v=1yc62Ku6-4I) | `egg-decorator` |
 | [Egg Decorator Core](../../robots/egg-decorator-core) | [Filipp Sudanov](https://www.youtube.com/watch?v=1yc62Ku6-4I) | `egg-decorator-core` |

@@ -8,3 +8,5 @@
   robots: [bobb3e, driving-bas3, triple-torque, flipper-sumo]
 - words: animal dyr животное животные tier tiere
   robots: [puppy, r3ptar, spik3r, roost3r, east3r-bunny, dinor3x]
+- words: "FLL Seshan gyroscope bumper støtfanger gyro гироскоп бампер Kreisel Stoßstange"
+  robots: [droidbot-model-c]

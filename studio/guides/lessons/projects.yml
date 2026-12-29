@@ -646,3 +646,6 @@ robots:
   - models: ["egg-decorator-core"]
     summary: ["Draw stripes, waves, zigzags or dots on an egg.", "Tegn striper, bølger, sikksakk eller prikker på et egg.", "Украсьте яйцо полосками, волнами, зигзагами или точками.", "Zeichne Streifen, Wellen, Zickzack oder Punkte auf ein Ei."]
     projects: ["egg","spiral","cycle"]
+  - models: ["droidbot-model-c"]
+    summary: ["Put a light box 5 cm ahead. Leave the red sockets empty. Press and release the centre button. At a touch, the robot backs up and turns both sockets. With no touch, it stops after about 9 cm.", "Sett en lett eske 5 cm foran roboten. La de røde uttakene stå tomme. Trykk på midtknappen og slipp den. Ved treff rygger roboten og dreier begge uttakene. Ellers stopper den etter omtrent 9 cm.", "Поставьте лёгкую коробку в 5 см перед роботом. Оставьте красные гнёзда пустыми. Нажмите и отпустите центральную кнопку. При касании робот отъедет назад и повернёт оба гнезда. Без касания он остановится примерно через 9 см.", "Stelle einen leichten Karton 5 cm vor den Roboter. Lass die roten Aufnahmen frei. Drücke die Mitteltaste und lass sie los. Bei Kontakt fährt der Roboter zurück und dreht beide Aufnahmen. Sonst hält er nach etwa 9 cm an."]
+    projects: ["initial","square","dock"]
