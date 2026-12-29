@@ -63,9 +63,9 @@ def section(spec):
 
 def orientation(spec, ids, shifts):
     """Right and wrong way round, side by side. `gap` brings the turned part closer to its
-    place than the step does, `width` narrows each view to match."""
-    w = spec.get('width', 504)
-    panels = Image.new('RGB', (2*w+42,540), 'white')
+    place than the step does, `width` and `height` size each view to match."""
+    w, h = spec.get('width', 504), spec.get('height', 447)
+    panels = Image.new('RGB', (2*w+42,h+93), 'white')
     for col, degrees in enumerate((0, spec['degrees'])):
         items = []
         for key in spec['refs']:
@@ -80,7 +80,7 @@ def orientation(spec, ids, shifts):
                 centre = (v.min(axis=0)+v.max(axis=0))/2+shift
                 pose = g.rotation(degrees,spec['axis'],centre) @ pose
             items.append((name, colour, pose, True))
-        panel = draw.straight(items, spec['eye'], w, 447)
+        panel = draw.straight(items, spec['eye'], w, h)
         panels.paste(panel, (10+col*(w+21),82))
         draw.tick(panels, not col, (w//2-20+col*(w+21),15))
     return trim(panels)
