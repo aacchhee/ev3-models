@@ -49,10 +49,10 @@
  "steps": [
   {
    "text": [
-    "Stand the medium motor on its cable socket. Push two blue pins, round end first, into the top holes on one side. Slide a red double block onto them. Push a third blue pin, cross end first, into the cross hole of the tab below.",
-    "Still den mellomstore motoren på kabelkontakten. Skyv to blå pinner inn i hullene øverst på den ene siden med den runde enden først. Skyv en rød dobbeltkloss på dem. Skyv en tredje blå pinne inn i krysshullet i festet under med kryssenden først.",
-    "Поставьте средний мотор на гнездо кабеля. С одной стороны вставьте в верхние отверстия два синих штифта круглым концом. Наденьте на них красный двойной блок. Третий синий штифт вставьте крестовым концом в крестовое отверстие ушка ниже.",
-    "Stelle den mittleren Motor auf die Kabelbuchse. Stecke auf einer Seite zwei blaue Stifte mit dem runden Ende in die oberen Löcher. Schiebe einen roten Doppelblock darauf. Stecke einen dritten blauen Stift mit dem Kreuzende in das Kreuzloch der Lasche darunter."
+    "Point the motor socket down. Fit the top pins round end first and add the red block. Push the lower pin in cross end first.",
+    "Vend motorkontakten ned. Sett inn de øvre pinnene med rund ende først og fest den røde klossen. Sett inn den nedre pinnen med kryssenden først.",
+    "Поверните мотор гнездом вниз. Вставьте верхние штифты круглым концом и наденьте красный блок. Нижний штифт вставьте крестовым концом.",
+    "Drehe die Motorbuchse nach unten. Setze die oberen Stifte mit dem runden Ende zuerst ein und stecke den roten Block darauf. Schiebe den unteren Stift mit dem Kreuzende zuerst ein."
    ],
    "pages": [
     2,
@@ -83,15 +83,16 @@
     "43093-1": 3
    },
    "pictures": [
-    "steps/kraz3-02.png"
+    "steps/kraz3-02.png",
+    "steps/kraz3-02a.png"
    ]
   },
   {
    "text": [
-    "Build the left large motor on the table. Left and right are as you look at the display. Push the tan 4L axle through the upper hole of the lower tab, smooth part in the tab. Slide a red double block onto its inner end.",
-    "Bygg den venstre store motoren på bordet. Venstre og høyre gjelder når du ser mot skjermen. Skyv den lysebrune 4L-akselen gjennom det øverste hullet i det nedre festet med den glatte delen i festet. Skyv en rød dobbeltkloss på den indre enden.",
-    "Соберите на столе левый большой мотор. Левая и правая сторона указаны, если смотреть на экран. Проденьте бежевую ось 4L через верхнее отверстие нижнего ушка, гладкая часть в ушке. Наденьте на её внутренний конец красный двойной блок.",
-    "Baue den linken großen Motor auf dem Tisch. Links und rechts gelten beim Blick auf das Display. Schiebe die beige 4L-Achse durch das obere Loch der unteren Lasche, glatter Teil in der Lasche. Schiebe einen roten Doppelblock auf ihr inneres Ende."
+    "Build the left motor as seen from the display. Slide the tan axle through the upper hole of the lower tab, smooth section inside. Fit the block on the inner end.",
+    "Bygg venstre motor sett mot skjermen. Skyv den lysebrune akselen gjennom øvre hull i nedre feste, med den glatte delen i hullet. Sett klossen på innsiden.",
+    "Соберите левый мотор со стороны экрана. Проденьте бежевую ось через верхнее отверстие нижнего ушка гладкой частью в отверстие. Наденьте блок изнутри.",
+    "Baue den linken Motor vom Display aus gesehen. Schiebe die beige Achse durch das obere Loch der unteren Lasche, glatter Teil im Loch. Stecke den Block innen auf."
    ],
    "pages": [
     4,
@@ -103,7 +104,8 @@
     "99008-19": 1
    },
    "pictures": [
-    "steps/kraz3-03.png"
+    "steps/kraz3-03.png",
+    "steps/kraz3-03a.png"
    ]
   },
   {
@@ -127,10 +129,10 @@
   },
   {
    "text": [
-    "Turn the motor around. Push a blue pin, cross end first, into the cross hole of a long red block. Fix the block between the upper tabs with a red stop pin from the inner side. Push another blue pin into the cross hole below.",
-    "Snu motoren. Skyv en blå pinne inn i krysshullet i en lang rød kloss med kryssenden først. Fest klossen mellom de øvre festene med en rød stoppepinne fra innsiden. Skyv en blå pinne til inn i krysshullet under.",
-    "Поверните мотор. Вставьте синий штифт крестовым концом в крестовое отверстие длинного красного блока. Закрепите блок между верхними ушками красным штифтом с упором с внутренней стороны. Ещё один синий штифт вставьте в крестовое отверстие ниже.",
-    "Drehe den Motor um. Stecke einen blauen Stift mit dem Kreuzende in das Kreuzloch eines langen roten Blocks. Befestige den Block zwischen den oberen Laschen mit einem roten Anschlagstift von der Innenseite. Stecke einen weiteren blauen Stift in das Kreuzloch darunter."
+    "Turn the motor and fit the blue pin cross end first into the red block. Secure the block with the red pin from inside. Fit the lower blue pin cross end first.",
+    "Snu motoren og sett den blå pinnen i den røde klossen med kryssenden først. Fest klossen med den røde pinnen innenfra. Sett den nedre blå pinnen inn med kryssenden først.",
+    "Поверните мотор и вставьте синий штифт в красный блок крестовым концом. Закрепите блок красным штифтом изнутри. Нижний синий штифт вставьте крестовым концом.",
+    "Drehe den Motor und stecke den blauen Stift mit dem Kreuzende zuerst in den roten Block. Befestige den Block von innen mit dem roten Stift. Schiebe den unteren blauen Stift mit dem Kreuzende zuerst ein."
    ],
    "pages": [
     6,
@@ -142,7 +144,8 @@
     "43093-1": 2
    },
    "pictures": [
-    "steps/kraz3-05.png"
+    "steps/kraz3-05.png",
+    "steps/kraz3-05a.png"
    ]
   },
   {
@@ -158,7 +161,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/kraz3-06.png"
+    "steps/kraz3-06.png",
+    "steps/kraz3-06a.png"
    ]
   },
   {
@@ -178,7 +182,8 @@
     "99008-19": 1
    },
    "pictures": [
-    "steps/kraz3-07.png"
+    "steps/kraz3-07.png",
+    "steps/kraz3-07a.png"
    ]
   },
   {
@@ -202,10 +207,10 @@
   },
   {
    "text": [
-    "Turn the motor around. Push a blue pin, cross end first, into the cross hole of the second long red block. Fix the block between the upper tabs with a red stop pin from the inner side. Push another blue pin into the cross hole below.",
-    "Snu motoren. Skyv en blå pinne inn i krysshullet i den andre lange røde klossen med kryssenden først. Fest klossen mellom de øvre festene med en rød stoppepinne fra innsiden. Skyv en blå pinne til inn i krysshullet under.",
-    "Поверните мотор. Вставьте синий штифт крестовым концом в крестовое отверстие второго длинного красного блока. Закрепите блок между верхними ушками красным штифтом с упором с внутренней стороны. Ещё один синий штифт вставьте в крестовое отверстие ниже.",
-    "Drehe den Motor um. Stecke einen blauen Stift mit dem Kreuzende in das Kreuzloch des zweiten langen roten Blocks. Befestige den Block zwischen den oberen Laschen mit einem roten Anschlagstift von der Innenseite. Stecke einen weiteren blauen Stift in das Kreuzloch darunter."
+    "Turn the motor and fit the blue pin cross end first into the red block. Secure the block with the red pin from inside. Fit the lower blue pin cross end first.",
+    "Snu motoren og sett den blå pinnen i den røde klossen med kryssenden først. Fest klossen med den røde pinnen innenfra. Sett den nedre blå pinnen inn med kryssenden først.",
+    "Поверните мотор и вставьте синий штифт в красный блок крестовым концом. Закрепите блок красным штифтом изнутри. Нижний синий штифт вставьте крестовым концом.",
+    "Drehe den Motor und stecke den blauen Stift mit dem Kreuzende zuerst in den roten Block. Befestige den Block von innen mit dem roten Stift. Schiebe den unteren blauen Stift mit dem Kreuzende zuerst ein."
    ],
    "pages": [
     11,
@@ -217,7 +222,8 @@
     "43093-1": 2
    },
    "pictures": [
-    "steps/kraz3-09.png"
+    "steps/kraz3-09.png",
+    "steps/kraz3-09a.png"
    ]
   },
   {
@@ -233,15 +239,16 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/kraz3-10.png"
+    "steps/kraz3-10.png",
+    "steps/kraz3-10a.png"
    ]
   },
   {
    "text": [
-    "Build the left track on the table, seen from the inner side. Push four black pins into holes 1, 3, 5 and 10 of a red 11L beam. Hole 1 is at the rear. Push a long blue pin into hole 7, short end first.",
-    "Bygg det venstre beltet på bordet, sett fra innsiden. Skyv fire svarte pinner inn i hull 1, 3, 5 og 10 i en rød 11L-bjelke. Hull 1 er bak. Skyv en lang blå pinne inn i hull 7 med den korte enden først.",
-    "Соберите на столе левую гусеницу, вид с внутренней стороны. Вставьте четыре чёрных штифта в отверстия 1, 3, 5 и 10 красной балки 11L. Отверстие 1 находится сзади. В отверстие 7 вставьте длинный синий штифт коротким концом.",
-    "Baue die linke Kette auf dem Tisch, von der Innenseite gesehen. Stecke vier schwarze Stifte in Loch 1, 3, 5 und 10 eines roten 11L-Trägers. Loch 1 ist hinten. Stecke einen langen blauen Stift mit dem kurzen Ende in Loch 7."
+    "Build the left track, counting holes from the rear. Fit black pins in holes 1, 3, 5 and 10. Fit the blue pin in hole 7, short end first.",
+    "Bygg venstre belte og tell hullene bakfra. Sett svarte pinner i hull 1, 3, 5 og 10. Sett den blå i hull 7 med kort ende først.",
+    "Соберите левую гусеницу, считая отверстия сзади. Вставьте чёрные штифты в отверстия 1, 3, 5 и 10. В отверстие 7 вставьте синий штифт коротким концом.",
+    "Baue die linke Kette und zähle von hinten. Stecke schwarze Stifte in Loch 1, 3, 5 und 10. Stecke den blauen mit dem kurzen Ende zuerst in Loch 7."
    ],
    "pages": [
     14,
@@ -291,7 +298,8 @@
     "6558-1": 2
    },
    "pictures": [
-    "steps/kraz3-13.png"
+    "steps/kraz3-13.png",
+    "steps/kraz3-13a.png"
    ]
   },
   {
@@ -334,10 +342,10 @@
   },
   {
    "text": [
-    "Turn the frame around. Push three axles in from the outer side, stops outside. The 8L with stop goes into hole 2 of the red beam, the 6L into hole 11. The 4L with stop goes into hole 2 of the upright, counted from the top.",
-    "Snu rammen. Skyv inn tre aksler fra utsiden med stoppene ytterst. 8L med stopp skal i hull 2 i den røde bjelken, 6L i hull 11. 4L med stopp skal i hull 2 i den stående bjelken, talt ovenfra.",
-    "Поверните раму. Вставьте снаружи три оси, упоры остаются снаружи. Ось 8L с упором идёт в отверстие 2 красной балки, 6L в отверстие 11. Ось 4L с упором идёт в отверстие 2 стойки, считая сверху.",
-    "Drehe den Rahmen um. Schiebe drei Achsen von außen ein, Anschläge außen. Die 8L mit Anschlag kommt in Loch 2 des roten Trägers, die 6L in Loch 11. Die 4L mit Anschlag kommt in Loch 2 des stehenden Trägers, von oben gezählt."
+    "From outside, slide the 8L axle into hole 2 and the 6L into hole 11. Fit the 4L in the second hole from the top. Push both stops up to the beams.",
+    "Skyv 8L-akselen utenfra inn i hull 2 og 6L-akselen i hull 11. Sett 4L-akselen i andre hull ovenfra. Skyv begge stoppene inntil bjelkene.",
+    "Снаружи вставьте ось 8L в отверстие 2, а ось 6L в отверстие 11. Вставьте ось 4L во второе отверстие сверху. Прижмите оба упора к балкам.",
+    "Schiebe die 8L-Achse von außen in Loch 2 und die 6L-Achse in Loch 11. Stecke die 4L-Achse ins zweite Loch von oben. Schiebe beide Anschläge bis an die Träger."
    ],
    "pages": [
     19,
@@ -349,15 +357,16 @@
     "87083-72": 1
    },
    "pictures": [
-    "steps/kraz3-16.png"
+    "steps/kraz3-16.png",
+    "steps/kraz3-16a.png"
    ]
   },
   {
    "text": [
-    "Turn the frame around. Pull the thin rubber ring onto the grey wheel. Slide the black rims onto the two lower axles and the grey wheel onto the upper one. Push the grey pin from the outer side into the top hole of the upright.",
-    "Snu rammen. Trekk den tynne gummiringen på det grå hjulet. Skyv de svarte felgene på de to nederste akslene og det grå hjulet på den øverste. Skyv den grå pinnen inn i det øverste hullet i den stående bjelken fra utsiden.",
-    "Поверните раму. Наденьте тонкое резиновое кольцо на серое колесо. На две нижние оси наденьте чёрные диски, на верхнюю серое колесо. Снаружи вставьте серый штифт в верхнее отверстие стойки.",
-    "Drehe den Rahmen um. Ziehe den dünnen Gummiring auf das graue Rad. Schiebe die schwarzen Felgen auf die zwei unteren Achsen und das graue Rad auf die obere. Stecke den grauen Stift von außen in das oberste Loch des stehenden Trägers."
+    "Turn the frame and stretch the ring over the grey wheel. Slide the black rims on below and the grey wheel above. Push the grey pin in from outside at the top.",
+    "Snu rammen og trekk ringen over det grå hjulet. Skyv på de svarte felgene nederst og det grå hjulet øverst. Sett inn den grå pinnen utenfra i øverste hull.",
+    "Переверните раму и натяните кольцо на серое колесо. Наденьте чёрные обода внизу, серое колесо вверху. Вставьте серый штифт снаружи в верхнее отверстие.",
+    "Drehe den Rahmen und ziehe den Ring über das graue Rad. Schiebe unten die schwarzen Felgen auf und oben das graue Rad. Stecke den grauen Stift oben von außen ein."
    ],
    "pages": [
     20,
@@ -388,7 +397,8 @@
     "32123a-14": 3
    },
    "pictures": [
-    "steps/kraz3-18.png"
+    "steps/kraz3-18.png",
+    "steps/kraz3-18a.png"
    ]
   },
   {
@@ -432,10 +442,10 @@
   },
   {
    "text": [
-    "Push a blue pin, cross end first, into the cross hole in the short arm of the second double-bent beam. Push black pins into the hole beside it and into hole 2 of the long arm. Press the beam onto the front end, long arm up.",
-    "Skyv en blå pinne inn i krysshullet i den korte armen på den andre dobbeltbøyde bjelken med kryssenden først. Skyv svarte pinner inn i hullet ved siden av og i hull 2 i den lange armen. Trykk bjelken på fremenden med den lange armen opp.",
-    "Вставьте синий штифт крестовым концом в крестовое отверстие короткого плеча второй дважды изогнутой балки. Вставьте чёрные штифты в соседнее отверстие и в отверстие 2 длинного плеча. Наденьте балку спереди длинным плечом вверх.",
-    "Stecke einen blauen Stift mit dem Kreuzende in das Kreuzloch im kurzen Arm des zweiten doppelt gebogenen Trägers. Stecke schwarze Stifte in das Loch daneben und in Loch 2 des langen Arms. Drücke den Träger auf das vordere Ende, langer Arm nach oben."
+    "Push the blue pin into the short arm, cross end first. Fit the black pins beside it and in hole 2 of the long arm. Attach the beam at the front, long arm up.",
+    "Sett den blå pinnen i den korte armen med kryssenden først. Sett svarte pinner ved siden av og i hull 2 i den lange armen. Fest bjelken foran med den lange armen opp.",
+    "Вставьте синий штифт в короткое плечо крестовым концом. Чёрные штифты вставьте рядом с ним и в отверстие 2 длинного плеча. Закрепите балку спереди длинным плечом вверх.",
+    "Schiebe den blauen Stift mit dem Kreuzende zuerst in den kurzen Arm. Stecke schwarze Stifte daneben und in Loch 2 des langen Arms. Befestige den Träger vorn, langer Arm nach oben."
    ],
    "pages": [
     24,
@@ -448,7 +458,8 @@
    },
    "pictures": [
     "steps/kraz3-21.png",
-    "steps/kraz3-21a.png"
+    "steps/kraz3-21a.png",
+    "steps/kraz3-21b.png"
    ]
   },
   {
@@ -505,7 +516,8 @@
     "50951-0": 1
    },
    "pictures": [
-    "steps/kraz3-24.png"
+    "steps/kraz3-24.png",
+    "steps/kraz3-24a.png"
    ]
   },
   {
@@ -521,7 +533,9 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/kraz3-25.png"
+    "steps/kraz3-25.png",
+    "steps/kraz3-25a.png",
+    "steps/kraz3-25b.png"
    ]
   },
   {
@@ -539,15 +553,16 @@
     "87083-72": 1
    },
    "pictures": [
-    "steps/kraz3-26.png"
+    "steps/kraz3-26.png",
+    "steps/kraz3-26a.png"
    ]
   },
   {
    "text": [
-    "Build the right track as a mirror image of the left one. Push four black pins into holes 1, 3, 5 and 10 of a red 11L beam. Hole 1 is at the rear. Push a long blue pin into hole 7, short end first.",
-    "Bygg det høyre beltet som et speilbilde av det venstre. Skyv fire svarte pinner inn i hull 1, 3, 5 og 10 i en rød 11L-bjelke. Hull 1 er bak. Skyv en lang blå pinne inn i hull 7 med den korte enden først.",
-    "Соберите правую гусеницу зеркально к левой. Вставьте четыре чёрных штифта в отверстия 1, 3, 5 и 10 красной балки 11L. Отверстие 1 находится сзади. В отверстие 7 вставьте длинный синий штифт коротким концом.",
-    "Baue die rechte Kette als Spiegelbild der linken. Stecke vier schwarze Stifte in Loch 1, 3, 5 und 10 eines roten 11L-Trägers. Loch 1 ist hinten. Stecke einen langen blauen Stift mit dem kurzen Ende in Loch 7."
+    "Build the right track on the table as a mirror image, counting from the rear. Fit black pins in holes 1, 3, 5 and 10. Fit the blue pin in hole 7, short end first.",
+    "Bygg høyre belte speilvendt på bordet og tell bakfra. Sett svarte pinner i hull 1, 3, 5 og 10. Sett den blå i hull 7 med kort ende først.",
+    "На столе соберите правую гусеницу зеркально, считая сзади. Вставьте чёрные штифты в отверстия 1, 3, 5 и 10. В отверстие 7 вставьте синий штифт коротким концом.",
+    "Baue die rechte Kette spiegelverkehrt auf dem Tisch und zähle von hinten. Stecke schwarze Stifte in Loch 1, 3, 5 und 10. Stecke den blauen mit dem kurzen Ende zuerst in Loch 7."
    ],
    "pages": [
     30,
@@ -578,7 +593,8 @@
     "32526-0": 1
    },
    "pictures": [
-    "steps/kraz3-28.png"
+    "steps/kraz3-28.png",
+    "steps/kraz3-28a.png"
    ]
   },
   {
@@ -597,7 +613,8 @@
     "6558-1": 2
    },
    "pictures": [
-    "steps/kraz3-29.png"
+    "steps/kraz3-29.png",
+    "steps/kraz3-29a.png"
    ]
   },
   {
@@ -640,10 +657,10 @@
   },
   {
    "text": [
-    "Turn the frame around. Push three axles in from the outer side, stops outside. The 8L with stop goes into hole 2 of the red beam, the 6L into hole 11. The 4L with stop goes into hole 2 of the upright, counted from the top.",
-    "Snu rammen. Skyv inn tre aksler fra utsiden med stoppene ytterst. 8L med stopp skal i hull 2 i den røde bjelken, 6L i hull 11. 4L med stopp skal i hull 2 i den stående bjelken, talt ovenfra.",
-    "Поверните раму. Вставьте снаружи три оси, упоры остаются снаружи. Ось 8L с упором идёт в отверстие 2 красной балки, 6L в отверстие 11. Ось 4L с упором идёт в отверстие 2 стойки, считая сверху.",
-    "Drehe den Rahmen um. Schiebe drei Achsen von außen ein, Anschläge außen. Die 8L mit Anschlag kommt in Loch 2 des roten Trägers, die 6L in Loch 11. Die 4L mit Anschlag kommt in Loch 2 des stehenden Trägers, von oben gezählt."
+    "From outside, slide the 8L axle into hole 2 and the 6L into hole 11. Fit the 4L in the second hole from the top. Push both stops up to the beams.",
+    "Skyv 8L-akselen utenfra inn i hull 2 og 6L-akselen i hull 11. Sett 4L-akselen i andre hull ovenfra. Skyv begge stoppene inntil bjelkene.",
+    "Снаружи вставьте ось 8L в отверстие 2, а ось 6L в отверстие 11. Вставьте ось 4L во второе отверстие сверху. Прижмите оба упора к балкам.",
+    "Schiebe die 8L-Achse von außen in Loch 2 und die 6L-Achse in Loch 11. Stecke die 4L-Achse ins zweite Loch von oben. Schiebe beide Anschläge bis an die Träger."
    ],
    "pages": [
     35,
@@ -655,15 +672,16 @@
     "87083-72": 1
    },
    "pictures": [
-    "steps/kraz3-32.png"
+    "steps/kraz3-32.png",
+    "steps/kraz3-32a.png"
    ]
   },
   {
    "text": [
-    "Turn the frame around. Pull the thin rubber ring onto the grey wheel. Slide the black rims onto the two lower axles and the grey wheel onto the upper one. Push the grey pin from the outer side into the top hole of the upright.",
-    "Snu rammen. Trekk den tynne gummiringen på det grå hjulet. Skyv de svarte felgene på de to nederste akslene og det grå hjulet på den øverste. Skyv den grå pinnen inn i det øverste hullet i den stående bjelken fra utsiden.",
-    "Поверните раму. Наденьте тонкое резиновое кольцо на серое колесо. На две нижние оси наденьте чёрные диски, на верхнюю серое колесо. Снаружи вставьте серый штифт в верхнее отверстие стойки.",
-    "Drehe den Rahmen um. Ziehe den dünnen Gummiring auf das graue Rad. Schiebe die schwarzen Felgen auf die zwei unteren Achsen und das graue Rad auf die obere. Stecke den grauen Stift von außen in das oberste Loch des stehenden Trägers."
+    "Turn the frame and stretch the ring over the grey wheel. Slide the black rims on below and the grey wheel above. Push the grey pin in from outside at the top.",
+    "Snu rammen og trekk ringen over det grå hjulet. Skyv på de svarte felgene nederst og det grå hjulet øverst. Sett inn den grå pinnen utenfra i øverste hull.",
+    "Переверните раму и натяните кольцо на серое колесо. Наденьте чёрные обода внизу, серое колесо вверху. Вставьте серый штифт снаружи в верхнее отверстие.",
+    "Drehe den Rahmen und ziehe den Ring über das graue Rad. Schiebe unten die schwarzen Felgen auf und oben das graue Rad. Stecke den grauen Stift oben von außen ein."
    ],
    "pages": [
     36,
@@ -694,7 +712,8 @@
     "32123a-14": 3
    },
    "pictures": [
-    "steps/kraz3-34.png"
+    "steps/kraz3-34.png",
+    "steps/kraz3-34a.png"
    ]
   },
   {
@@ -733,15 +752,16 @@
     "41239-0": 1
    },
    "pictures": [
-    "steps/kraz3-36.png"
+    "steps/kraz3-36.png",
+    "steps/kraz3-36a.png"
    ]
   },
   {
    "text": [
-    "Push a blue pin, cross end first, into the cross hole in the short arm of the second double-bent beam. Push black pins into the hole beside it and into hole 2 of the long arm. Press the beam onto the front end, long arm up.",
-    "Skyv en blå pinne inn i krysshullet i den korte armen på den andre dobbeltbøyde bjelken med kryssenden først. Skyv svarte pinner inn i hullet ved siden av og i hull 2 i den lange armen. Trykk bjelken på fremenden med den lange armen opp.",
-    "Вставьте синий штифт крестовым концом в крестовое отверстие короткого плеча второй дважды изогнутой балки. Вставьте чёрные штифты в соседнее отверстие и в отверстие 2 длинного плеча. Наденьте балку спереди длинным плечом вверх.",
-    "Stecke einen blauen Stift mit dem Kreuzende in das Kreuzloch im kurzen Arm des zweiten doppelt gebogenen Trägers. Stecke schwarze Stifte in das Loch daneben und in Loch 2 des langen Arms. Drücke den Träger auf das vordere Ende, langer Arm nach oben."
+    "Push the blue pin into the short arm, cross end first. Fit the black pins beside it and in hole 2 of the long arm. Attach the beam at the front, long arm up.",
+    "Sett den blå pinnen i den korte armen med kryssenden først. Sett svarte pinner ved siden av og i hull 2 i den lange armen. Fest bjelken foran med den lange armen opp.",
+    "Вставьте синий штифт в короткое плечо крестовым концом. Чёрные штифты вставьте рядом с ним и в отверстие 2 длинного плеча. Закрепите балку спереди длинным плечом вверх.",
+    "Schiebe den blauen Stift mit dem Kreuzende zuerst in den kurzen Arm. Stecke schwarze Stifte daneben und in Loch 2 des langen Arms. Befestige den Träger vorn, langer Arm nach oben."
    ],
    "pages": [
     40,
@@ -811,7 +831,8 @@
     "50951-0": 1
    },
    "pictures": [
-    "steps/kraz3-40.png"
+    "steps/kraz3-40.png",
+    "steps/kraz3-40a.png"
    ]
   },
   {
@@ -827,7 +848,9 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/kraz3-41.png"
+    "steps/kraz3-41.png",
+    "steps/kraz3-41a.png",
+    "steps/kraz3-41b.png"
    ]
   },
   {
@@ -845,15 +868,16 @@
     "87083-72": 1
    },
    "pictures": [
-    "steps/kraz3-42.png"
+    "steps/kraz3-42.png",
+    "steps/kraz3-42a.png"
    ]
   },
   {
    "text": [
-    "Put a grey connector over each end of a 15L beam. Push two red 2L axles through the connector and the last two holes of the beam. Push a red stop pin a little way into the round hole of each connector, head outwards.",
-    "Sett en grå kobling over hver ende av en 15L-bjelke. Skyv to røde 2L-aksler gjennom koblingen og de to siste hullene i bjelken. Skyv en rød stoppepinne et lite stykke inn i det runde hullet i hver kobling med hodet utover.",
-    "Наденьте на каждый конец балки 15L серый соединитель. Проденьте через соединитель и два последних отверстия балки две красные оси 2L. В круглое отверстие каждого соединителя немного вставьте красный штифт с упором, упором наружу.",
-    "Setze über jedes Ende eines 15L-Trägers einen grauen Verbinder. Schiebe zwei rote 2L-Achsen durch den Verbinder und die zwei letzten Löcher des Trägers. Stecke in das runde Loch jedes Verbinders ein Stück weit einen roten Anschlagstift, Kopf nach außen."
+    "On the table, fit the grey connectors over the ends of the 15L beam. Fix each with two red axles. Start the red pins from outside, only halfway.",
+    "Legg 15L-bjelken på bordet og sett grå koblinger på endene. Fest hver med to røde aksler. Sett de røde pinnene halvveis inn utenfra.",
+    "На столе наденьте серые соединители на концы балки 15L. Закрепите каждый двумя красными осями. Снаружи вставьте красные штифты до середины.",
+    "Stecke auf dem Tisch die grauen Verbinder auf die Enden des 15L-Trägers. Befestige jeden mit zwei roten Achsen. Schiebe die roten Stifte von außen nur halb hinein."
    ],
    "pages": [
     46,
@@ -866,15 +890,16 @@
     "92907-71": 2
    },
    "pictures": [
-    "steps/kraz3-43.png"
+    "steps/kraz3-43.png",
+    "steps/kraz3-43a.png"
    ]
   },
   {
    "text": [
-    "Turn the front to you. Lower the beam from above between the two tracks, onto the two inner red beams. The grey connectors hang down on the outer side of these beams.",
-    "Snu fremsiden mot deg. Senk bjelken ovenfra mellom de to beltene, ned på de to indre røde bjelkene. De grå koblingene henger ned på utsiden av disse bjelkene.",
-    "Поверните модель передом к себе. Опустите балку сверху между двумя гусеницами на две внутренние красные балки. Серые соединители свисают с наружной стороны этих балок.",
-    "Drehe die Vorderseite zu dir. Senke den Träger von oben zwischen die zwei Ketten auf die zwei inneren roten Träger. Die grauen Verbinder hängen an der Außenseite dieser Träger herab."
+    "Slide the beam sideways through the space inside the left track, grey connectors down. Centre it between the tracks. Lower it onto the two inner red beams.",
+    "Skyv bjelken sidelengs gjennom åpningen i venstre belte, med de grå koblingene ned. Sentrer den mellom beltene. Senk den ned på de to indre røde bjelkene.",
+    "Продвиньте балку сбоку через проём в левой гусенице серыми соединителями вниз. Выровняйте её по центру между гусеницами. Опустите на две внутренние красные балки.",
+    "Schiebe den Träger von der Seite durch die Öffnung in der linken Kette, graue Verbinder nach unten. Richte ihn mittig zwischen den Ketten aus. Lege ihn auf die beiden inneren roten Träger."
    ],
    "pages": [
     48,
@@ -882,7 +907,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/kraz3-44.png"
+    "steps/kraz3-44.png",
+    "steps/kraz3-44a.png"
    ]
   },
   {
@@ -898,15 +924,16 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/kraz3-45.png"
+    "steps/kraz3-45.png",
+    "steps/kraz3-45a.png"
    ]
   },
   {
    "text": [
-    "Stand a grey frame on its long side. Push four black pins into the end holes of the top edge from behind, two on each side. Leave the middle hole empty.",
-    "Sett en grå ramme på langsiden. Skyv fire svarte pinner inn i de ytterste hullene i den øvre kanten bakfra, to på hver side. La midthullet være tomt.",
-    "Поставьте серую раму на длинную сторону. Сзади вставьте в крайние отверстия верхнего края четыре чёрных штифта, по два с каждой стороны. Среднее отверстие оставьте пустым.",
-    "Stelle einen grauen Rahmen auf die lange Seite. Stecke von hinten vier schwarze Stifte in die äußeren Löcher der oberen Kante, zwei auf jeder Seite. Das mittlere Loch bleibt leer."
+    "Stand the grey frame on the table on its long side. Push four black pins in from behind along the top. Skip the middle hole.",
+    "Sett den grå rammen på langsiden på bordet. Skyv fire svarte pinner inn bakfra øverst. Hopp over midthullet.",
+    "Поставьте серую рамку длинной стороной на стол. Вставьте четыре чёрных штифта сзади в верхний ряд. Пропустите среднее отверстие.",
+    "Stelle den grauen Rahmen auf der langen Seite auf den Tisch. Stecke oben vier schwarze Stifte von hinten ein. Lass das mittlere Loch frei."
    ],
    "pages": [
     50,
@@ -922,10 +949,10 @@
   },
   {
    "text": [
-    "Push two long blue pins through the top edge from below, so that one third sticks out above and one third below. Push two black pins into the bottom edge from below.",
-    "Skyv to lange blå pinner nedenfra gjennom den øvre kanten, slik at en tredel stikker ut over og en tredel under. Skyv to svarte pinner inn i den nedre kanten nedenfra.",
-    "Проденьте снизу через верхний край два длинных синих штифта так, чтобы треть выступала сверху и треть снизу. Снизу вставьте в нижний край два чёрных штифта.",
-    "Stecke von unten zwei lange blaue Stifte durch die obere Kante, sodass ein Drittel oben und ein Drittel unten heraussteht. Stecke von unten zwei schwarze Stifte in die untere Kante."
+    "Lay the frame flat on the table and start two blue pins short end first in the lower holes. Push the long ends up into the top edge until the collars touch it. Fit two black pins from below.",
+    "Legg rammen flatt på bordet og sett kortendene av to blå pinner i de nedre hullene. Skyv langendene opp i den øvre kanten til kragene stopper. Sett to svarte pinner inn nedenfra.",
+    "Положите рамку плашмя на стол и вставьте короткие концы двух синих штифтов в нижние отверстия. Поднимите штифты и введите длинные концы в верхнюю перекладину до ободков. Снизу вставьте два чёрных штифта.",
+    "Lege den Rahmen flach auf den Tisch und setze zwei blaue Stifte mit dem kurzen Ende in die unteren Löcher. Schiebe die langen Enden bis zum Kragen nach oben in den oberen Steg. Stecke von unten zwei schwarze Stifte ein."
    ],
    "pages": [
     51,
@@ -936,7 +963,9 @@
     "6558-1": 2
    },
    "pictures": [
-    "steps/kraz3-47.png"
+    "steps/kraz3-47.png",
+    "steps/kraz3-47a.png",
+    "steps/kraz3-47b.png"
    ]
   },
   {
@@ -974,7 +1003,8 @@
     "63869-71": 2
    },
    "pictures": [
-    "steps/kraz3-49.png"
+    "steps/kraz3-49.png",
+    "steps/kraz3-49a.png"
    ]
   },
   {
@@ -992,7 +1022,8 @@
     "60484-0": 2
    },
    "pictures": [
-    "steps/kraz3-50.png"
+    "steps/kraz3-50.png",
+    "steps/kraz3-50a.png"
    ]
   },
   {
@@ -1027,7 +1058,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/kraz3-52.png"
+    "steps/kraz3-52.png",
+    "steps/kraz3-52a.png"
    ]
   },
   {
@@ -1043,7 +1075,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/kraz3-53.png"
+    "steps/kraz3-53.png",
+    "steps/kraz3-53a.png"
    ]
   },
   {
@@ -1062,15 +1095,16 @@
     "64179-71": 1
    },
    "pictures": [
-    "steps/kraz3-54.png"
+    "steps/kraz3-54.png",
+    "steps/kraz3-54a.png"
    ]
   },
   {
    "text": [
-    "Hold a yellow half bush, a black gear with 20 teeth and another half bush inside the frame. Push a black 6L axle through the middle hole of the left side and through all three. The axle sticks out three studs on the outside.",
-    "Hold en gul halvbøssing, et svart tannhjul med 20 tenner og en halvbøssing til inne i rammen. Skyv en svart 6L-aksel gjennom midthullet i venstre side og gjennom alle tre. Akselen stikker tre hull ut på utsiden.",
-    "Держите внутри рамы жёлтую полувтулку, чёрную шестерню на 20 зубьев и ещё одну полувтулку. Проденьте чёрную ось 6L через среднее отверстие левой стороны и через все три детали. Снаружи ось выступает на три модуля.",
-    "Halte im Rahmen eine gelbe Halbbuchse, ein schwarzes Zahnrad mit 20 Zähnen und noch eine Halbbuchse. Schiebe eine schwarze 6L-Achse durch das mittlere Loch der linken Seite und durch alle drei. Die Achse steht außen drei Löcher weit heraus."
+    "Hold the 20-tooth gear between the yellow half bushes. Slide the 6L axle through the middle hole from the left and through all three parts. Leave three holes free outside.",
+    "Hold tannhjulet med 20 tenner mellom de gule halvbøssingene. Skyv 6L-akselen fra venstre gjennom midthullet og alle tre delene. La tre hull være frie på utsiden.",
+    "Держите шестерню на 20 зубьев между жёлтыми полувтулками. Слева проденьте ось 6L через среднее отверстие и все три детали. Снаружи оставьте три деления оси.",
+    "Halte das Zahnrad mit 20 Zähnen zwischen den gelben Halbbuchsen. Schiebe die 6L-Achse von links durch das mittlere Loch und alle drei Teile. Lass außen drei Löcher frei."
    ],
    "pages": [
     60,
@@ -1082,7 +1116,9 @@
     "3706-0": 1
    },
    "pictures": [
-    "steps/kraz3-55.png"
+    "steps/kraz3-55.png",
+    "steps/kraz3-55a.png",
+    "steps/kraz3-55b.png"
    ]
   },
   {
@@ -1102,15 +1138,17 @@
     "3706-0": 1
    },
    "pictures": [
-    "steps/kraz3-56.png"
+    "steps/kraz3-56.png",
+    "steps/kraz3-56a.png",
+    "steps/kraz3-56b.png"
    ]
   },
   {
    "text": [
-    "Hold the tan gear with its teeth down on both black gears and a yellow half bush below it. Push a black 6L axle down through the middle hole of the top edge and both parts, level with the bottom of the half bush.",
-    "Hold det lysebrune tannhjulet med tennene ned på begge de svarte tannhjulene og en gul halvbøssing under. Skyv en svart 6L-aksel ned gjennom midthullet i den øvre kanten og begge delene, jevnt med undersiden av halvbøssingen.",
-    "Держите бежевую шестерню зубьями вниз на обеих чёрных шестернях, а под ней жёлтую полувтулку. Проденьте сверху через среднее отверстие верхнего края и обе детали чёрную ось 6L вровень с низом полувтулки.",
-    "Halte das beige Zahnrad mit den Zähnen nach unten auf beide schwarzen Zahnräder und darunter eine gelbe Halbbuchse. Schiebe eine schwarze 6L-Achse von oben durch das mittlere Loch der oberen Kante und beide Teile, bündig mit der Unterseite der Halbbuchse."
+    "Hold the tan gear teeth down, half bush underneath. Push the axle down through the middle hole until flush with the bush. Hold it there for step 58.",
+    "Hold det lysebrune tannhjulet med tennene ned og halvbøssingen under. Skyv akselen ned gjennom midthullet til den er i flukt med bøssingen. Hold den der til trinn 58.",
+    "Держите бежевую шестерню зубьями вниз, а полувтулку под ней. Вставьте ось сверху через среднее отверстие вровень с полувтулкой. Придержите её до шага 58.",
+    "Halte das beige Zahnrad mit den Zähnen nach unten, die Halbbuchse darunter. Schiebe die Achse von oben durchs mittlere Loch bis zur Unterkante der Buchse. Halte sie dort bis Schritt 58."
    ],
    "pages": [
     62,
@@ -1122,7 +1160,9 @@
     "3706-0": 1
    },
    "pictures": [
-    "steps/kraz3-57.png"
+    "steps/kraz3-57.png",
+    "steps/kraz3-57a.png",
+    "steps/kraz3-57b.png"
    ]
   },
   {
@@ -1141,7 +1181,9 @@
     "59443-4": 1
    },
    "pictures": [
-    "steps/kraz3-58.png"
+    "steps/kraz3-58.png",
+    "steps/kraz3-58a.png",
+    "steps/kraz3-58b.png"
    ]
   },
   {
@@ -1197,7 +1239,8 @@
     "87408-0": 1
    },
    "pictures": [
-    "steps/kraz3-61.png"
+    "steps/kraz3-61.png",
+    "steps/kraz3-61a.png"
    ]
   },
   {
@@ -1217,7 +1260,8 @@
     "6589-19": 1
    },
    "pictures": [
-    "steps/kraz3-62.png"
+    "steps/kraz3-62.png",
+    "steps/kraz3-62a.png"
    ]
   },
   {
@@ -1241,10 +1285,10 @@
   },
   {
    "text": [
-    "Push four black pins into holes 1, 3, 4 and 5 of a 5L beam. Press the white panel onto the pins in holes 4 and 5, its tip pointing forward.",
-    "Skyv fire svarte pinner inn i hull 1, 3, 4 og 5 i en 5L-bjelke. Trykk det hvite panelet på pinnene i hull 4 og 5 med spissen forover.",
-    "Вставьте в отверстия 1, 3, 4 и 5 балки 5L четыре чёрных штифта. На штифты в отверстиях 4 и 5 наденьте белую панель остриём вперёд.",
-    "Stecke vier schwarze Stifte in Loch 1, 3, 4 und 5 eines 5L-Trägers. Drücke auf die Stifte in Loch 4 und 5 die weiße Verkleidung, Spitze nach vorn."
+    "On the table, fit black pins in holes 1, 3, 4 and 5. Attach the panel to pins 4 and 5, tip forward.",
+    "Sett svarte pinner i hull 1, 3, 4 og 5 på bordet. Trykk panelet på pinne 4 og 5 med spissen frem.",
+    "На столе вставьте чёрные штифты в отверстия 1, 3, 4 и 5. Наденьте панель на штифты 4 и 5 остриём вперёд.",
+    "Stecke auf dem Tisch schwarze Stifte in Loch 1, 3, 4 und 5. Drücke die Verkleidung auf Stift 4 und 5, Spitze nach vorn."
    ],
    "pages": [
     69,
@@ -1292,7 +1336,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/kraz3-66.png"
+    "steps/kraz3-66.png",
+    "steps/kraz3-66a.png"
    ]
   },
   {
@@ -1308,15 +1353,17 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/kraz3-67.png"
+    "steps/kraz3-67.png",
+    "steps/kraz3-67a.png",
+    "steps/kraz3-67b.png"
    ]
   },
   {
    "text": [
-    "Turn the model around. Take two dark tan 3L axles with stop. On each side push one from the inside of the rear frame through its middle hole and the end hole of the L beam. The stops stay inside.",
-    "Snu modellen. Ta to mørkebeige 3L-aksler med stopp. Skyv en på hver side fra innsiden av den bakre rammen gjennom midthullet og endehullet i vinkelbjelken. Stoppene blir på innsiden.",
-    "Поверните модель. Возьмите две тёмно-бежевые оси 3L с упором. С каждой стороны проденьте по одной изнутри задней рамы через её среднее отверстие и крайнее отверстие угловой балки. Упоры остаются внутри.",
-    "Drehe das Modell um. Nimm zwei dunkelbeige 3L-Achsen mit Anschlag. Schiebe auf jeder Seite eine von der Innenseite des hinteren Rahmens durch sein mittleres Loch und das Endloch des Winkelträgers. Die Anschläge bleiben innen."
+    "Turn the model around. From inside, slide each 3L axle through the middle hole of the rear frame and the end of the L beam. Push up to the stop.",
+    "Snu modellen. Skyv hver 3L-aksel innenfra gjennom midthullet i den bakre rammen og enden på vinkelbjelken. Skyv helt til stoppen.",
+    "Поверните модель. Изнутри проденьте каждую ось 3L через среднее отверстие задней рамки и конец угловой балки. Задвиньте до упора.",
+    "Drehe das Modell um. Schiebe jede 3L-Achse von innen durch das mittlere Loch des hinteren Rahmens und das Ende des Winkelträgers. Schiebe sie bis zum Anschlag ein."
    ],
    "pages": [
     72,
@@ -1326,7 +1373,9 @@
     "6587-28": 2
    },
    "pictures": [
-    "steps/kraz3-68.png"
+    "steps/kraz3-68.png",
+    "steps/kraz3-68a.png",
+    "steps/kraz3-68b.png"
    ]
   },
   {
@@ -1346,7 +1395,10 @@
     "6536-4": 2
    },
    "pictures": [
-    "steps/kraz3-69.png"
+    "steps/kraz3-69.png",
+    "steps/kraz3-69a.png",
+    "steps/kraz3-69b.png",
+    "steps/kraz3-69c.png"
    ]
   },
   {
@@ -1364,7 +1416,9 @@
     "32184-4": 1
    },
    "pictures": [
-    "steps/kraz3-70.png"
+    "steps/kraz3-70.png",
+    "steps/kraz3-70a.png",
+    "steps/kraz3-70b.png"
    ]
   },
   {
@@ -1422,10 +1476,10 @@
   },
   {
    "text": [
-    "Build the head on the table. Push a grey 3L axle through the front hole of the tab under the infrared sensor and a long blue pin through the hole behind it. Both stick out on both sides.",
-    "Bygg hodet på bordet. Skyv en grå 3L-aksel gjennom det fremre hullet i festet under IR-sensoren og en lang blå pinne gjennom hullet bak. Begge stikker ut på begge sider.",
-    "Соберите голову на столе. Проденьте серую ось 3L через переднее отверстие ушка под инфракрасным датчиком, а длинный синий штифт через отверстие за ним. Оба выступают с двух сторон.",
-    "Baue den Kopf auf dem Tisch. Schiebe eine graue 3L-Achse durch das vordere Loch der Lasche unter dem Infrarotsensor und einen langen blauen Stift durch das Loch dahinter. Beide stehen auf beiden Seiten heraus."
+    "Build the head on the table. Centre a grey axle in the front hole under the infrared sensor. Centre the long blue pin in the hole behind it.",
+    "Bygg hodet på bordet. Sentrer en grå aksel i fremste hull under IR-sensoren. Sentrer den lange blå pinnen i hullet bak.",
+    "Соберите голову на столе. Выровняйте серую ось по центру переднего отверстия под ИК-датчиком. Выровняйте длинный синий штифт в отверстии сзади.",
+    "Baue den Kopf auf dem Tisch. Setze eine graue Achse mittig ins vordere Loch unter dem Infrarotsensor. Setze den langen blauen Stift mittig ins Loch dahinter."
    ],
    "pages": [
     78,
@@ -1437,7 +1491,8 @@
     "95654-15": 1
    },
    "pictures": [
-    "steps/kraz3-74.png"
+    "steps/kraz3-74.png",
+    "steps/kraz3-74a.png"
    ]
   },
   {
@@ -1456,7 +1511,8 @@
     "48989-71": 1
    },
    "pictures": [
-    "steps/kraz3-75.png"
+    "steps/kraz3-75.png",
+    "steps/kraz3-75a.png"
    ]
   },
   {
@@ -1495,7 +1551,8 @@
     "32073-71": 1
    },
    "pictures": [
-    "steps/kraz3-77.png"
+    "steps/kraz3-77.png",
+    "steps/kraz3-77a.png"
    ]
   },
   {
@@ -1535,15 +1592,16 @@
     "6536-4": 2
    },
    "pictures": [
-    "steps/kraz3-79.png"
+    "steps/kraz3-79.png",
+    "steps/kraz3-79a.png"
    ]
   },
   {
    "text": [
-    "Hold a long red block, cross hole up, between the two short blocks and push a grey 3L axle through all three. From behind, slide a double block, a 5L beam and another double block onto the axles. Push black pins into both ends of the 5L beam from the front.",
-    "Hold en lang rød kloss med krysshullet opp mellom de to korte klossene, og skyv en grå 3L-aksel gjennom alle tre. Skyv en dobbeltkloss, en 5L-bjelke og en dobbeltkloss til på akslene bakfra. Skyv svarte pinner inn i begge ender av 5L-bjelken forfra.",
-    "Держите длинный красный блок крестовым отверстием вверх между двумя короткими и проденьте через все три серую ось 3L. Сзади наденьте на оси двойной блок, балку 5L и ещё один двойной блок. Спереди вставьте чёрные штифты в оба конца балки 5L.",
-    "Halte einen langen roten Block, Kreuzloch oben, zwischen die zwei kurzen Blöcke und schiebe eine graue 3L-Achse durch alle drei. Schiebe von hinten einen Doppelblock, einen 5L-Träger und noch einen Doppelblock auf die Achsen. Stecke von vorn schwarze Stifte in beide Enden des 5L-Trägers."
+    "Fit the long block between the short ones, cross hole up, with the grey axle. From behind add a double block, beam and double block. Pin both ends from the front.",
+    "Fest den lange klossen mellom de korte med grå aksel, krysshullet opp. Tre på dobbeltkloss, bjelke og dobbeltkloss bakfra. Sett pinner i begge ender forfra.",
+    "Серой осью закрепите длинный блок между короткими крестовым отверстием вверх. Сзади наденьте двойной блок, балку и двойной блок. Спереди вставьте штифты в оба конца.",
+    "Befestige den langen Block mit der grauen Achse zwischen den kurzen, Kreuzloch oben. Schiebe von hinten Doppelblock, Träger und Doppelblock auf. Stecke von vorn Stifte in beide Enden."
    ],
    "pages": [
     83,
@@ -1557,7 +1615,8 @@
     "4519-71": 1
    },
    "pictures": [
-    "steps/kraz3-80.png"
+    "steps/kraz3-80.png",
+    "steps/kraz3-80a.png"
    ]
   },
   {
@@ -1576,7 +1635,8 @@
     "42003-4": 2
    },
    "pictures": [
-    "steps/kraz3-81.png"
+    "steps/kraz3-81.png",
+    "steps/kraz3-81a.png"
    ]
   },
   {
@@ -1592,7 +1652,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/kraz3-82.png"
+    "steps/kraz3-82.png",
+    "steps/kraz3-82a.png"
    ]
   },
   {
@@ -1608,15 +1669,17 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/kraz3-83.png"
+    "steps/kraz3-83.png",
+    "steps/kraz3-83a.png",
+    "steps/kraz3-83b.png"
    ]
   },
   {
    "text": [
-    "Build the left cheek. Push black pins into the two upper front holes of the white panel. Push the red blade into the hollow end of a red stop pin. This pin goes from behind through the middle hole of the curved panel, the panel onto the upper black pin.",
-    "Bygg det venstre kinnet. Skyv svarte pinner inn i de to øverste hullene foran på det hvite panelet. Skyv det røde bladet inn i den hule enden på en rød stoppepinne. Denne pinnen går bakfra gjennom midthullet i det buede panelet, og panelet går på den øverste svarte pinnen.",
-    "Соберите левую щеку. Вставьте чёрные штифты в два верхних отверстия спереди на белой панели. Вставьте красное лезвие в полый конец красного штифта с упором. Этот штифт проходит сзади через среднее отверстие изогнутой панели, а панель садится на верхний чёрный штифт.",
-    "Baue die linke Wange. Stecke schwarze Stifte in die zwei oberen Löcher vorn an der weißen Verkleidung. Stecke die rote Klinge in das hohle Ende eines roten Anschlagstifts. Dieser Stift geht von hinten durch das mittlere Loch der gebogenen Verkleidung, und sie kommt auf den oberen schwarzen Stift."
+    "Fit black pins in the upper front holes. Push the blade into the hollow red pin and insert it from behind through the middle hole. Press the curved panel onto the upper black pin.",
+    "Sett svarte pinner i de øverste hullene foran. Skyv bladet inn i den hule røde pinnen og sett pinnen i midthullet bakfra. Trykk det buede panelet på øvre svarte pinne.",
+    "Вставьте чёрные штифты в верхние передние отверстия. Вставьте лезвие в полый красный штифт, а штифт сзади в среднее отверстие. Наденьте изогнутую панель на верхний чёрный штифт.",
+    "Stecke schwarze Stifte in die oberen vorderen Löcher. Schiebe die Klinge in den hohlen roten Stift und diesen von hinten durchs mittlere Loch. Drücke die gebogene Verkleidung auf den oberen schwarzen Stift."
    ],
    "pages": [
     85,
@@ -1630,7 +1693,8 @@
     "98568-4": 1
    },
    "pictures": [
-    "steps/kraz3-84.png"
+    "steps/kraz3-84.png",
+    "steps/kraz3-84a.png"
    ]
   },
   {
@@ -1665,15 +1729,16 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/kraz3-86.png"
+    "steps/kraz3-86.png",
+    "steps/kraz3-86a.png"
    ]
   },
   {
    "text": [
-    "Build the right cheek as a mirror image. Two black pins go into the panel. The blade goes into the stop end of the red pin. This pin goes through the curved panel from behind, and the curved panel goes onto the upper black pin.",
-    "Bygg det høyre kinnet som et speilbilde. To svarte pinner går inn i panelet. Bladet går inn i stoppenden på den røde pinnen. Denne pinnen går gjennom det buede panelet bakfra, og det buede panelet går på den øverste svarte pinnen.",
-    "Соберите правую щеку зеркально. Два чёрных штифта входят в панель. Лезвие входит в конец красного штифта с упором. Этот штифт проходит сзади через изогнутую панель, а она садится на верхний чёрный штифт.",
-    "Baue die rechte Wange als Spiegelbild. Zwei schwarze Stifte gehen in die Verkleidung. Die Klinge geht in das Anschlagende des roten Stifts. Dieser Stift geht von hinten durch die gebogene Verkleidung, und sie kommt auf den oberen schwarzen Stift."
+    "Mirror the left cheek from step 84. Insert the red pin with its blade from behind.",
+    "Speilvend venstre kinn fra trinn 84. Sett inn den røde pinnen med bladet bakfra.",
+    "Соберите щёку зеркально по шагу 84. Вставьте красный штифт с лезвием сзади.",
+    "Baue die linke Wange aus Schritt 84 spiegelverkehrt. Stecke den roten Stift mit der Klinge von hinten ein."
    ],
    "pages": [
     86,
@@ -1687,7 +1752,8 @@
     "98568-4": 1
    },
    "pictures": [
-    "steps/kraz3-87.png"
+    "steps/kraz3-87.png",
+    "steps/kraz3-87a.png"
    ]
   },
   {
@@ -1722,7 +1788,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/kraz3-89.png"
+    "steps/kraz3-89.png",
+    "steps/kraz3-89a.png"
    ]
   },
   {
@@ -1738,15 +1805,16 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/kraz3-90.png"
+    "steps/kraz3-90.png",
+    "steps/kraz3-90a.png"
    ]
   },
   {
    "text": [
-    "Push a grey ball with axle into one end of a red joiner and a grey 3L axle into the other. Snap a short black link onto the ball and a black ball pin into its lower end, pin pointing inwards.",
-    "Skyv en grå kule med aksel inn i den ene enden av en rød kobling og en grå 3L-aksel inn i den andre. Klikk en kort svart stang på kulen og en svart kulepinne inn i den nederste enden med pinnen innover.",
-    "Вставьте в один конец красной муфты серый шарик с осью, а в другой серую ось 3L. Защёлкните на шарике короткую чёрную тягу, а в её нижний конец чёрный шаровой штифт, штифтом внутрь.",
-    "Stecke eine graue Kugel mit Achse in ein Ende eines roten Verbinders und eine graue 3L-Achse in das andere. Raste eine kurze schwarze Stange auf die Kugel und in ihr unteres Ende einen schwarzen Kugelstift, Stift nach innen."
+    "Push a grey ball axle into one end of a red joiner and a grey 3L axle into the other. Snap the short link onto the ball. Snap a black ball pin into its lower end, ball first.",
+    "Trykk en grå kuleaksel i den ene enden av en rød kobling og en grå 3L-aksel i den andre. Klikk den korte stangen på kulen. Klikk en svart kulepinne inn nederst med kulen først.",
+    "Вставьте серую ось с шариком в один конец красной муфты, а серую ось 3L в другой. Защёлкните короткую тягу на шарике. В нижний конец тяги вставьте чёрный штифт шариком вперёд.",
+    "Stecke eine graue Kugelachse in ein Ende einer roten Muffe und eine graue 3L-Achse in das andere. Drücke die kurze Stange auf die Kugel. Drücke den schwarzen Kugelstift mit der Kugel zuerst ins untere Ende."
    ],
    "pages": [
     89,
@@ -1760,7 +1828,8 @@
     "6628-0": 1
    },
    "pictures": [
-    "steps/kraz3-91.png"
+    "steps/kraz3-91.png",
+    "steps/kraz3-91a.png"
    ]
   },
   {
@@ -1776,7 +1845,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/kraz3-92.png"
+    "steps/kraz3-92.png",
+    "steps/kraz3-92a.png"
    ]
   },
   {
@@ -1797,7 +1867,8 @@
     "6628-0": 1
    },
    "pictures": [
-    "steps/kraz3-93.png"
+    "steps/kraz3-93.png",
+    "steps/kraz3-93a.png"
    ]
   },
   {
@@ -1813,7 +1884,9 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/kraz3-94.png"
+    "steps/kraz3-94.png",
+    "steps/kraz3-94a.png",
+    "steps/kraz3-94b.png"
    ]
   },
   {
@@ -1848,7 +1921,8 @@
     "3713-4": 1
    },
    "pictures": [
-    "steps/kraz3-96.png"
+    "steps/kraz3-96.png",
+    "steps/kraz3-96a.png"
    ]
   },
   {
@@ -1864,7 +1938,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/kraz3-97.png"
+    "steps/kraz3-97.png",
+    "steps/kraz3-97a.png"
    ]
   },
   {
@@ -1883,7 +1958,8 @@
     "25 cm": 1
    },
    "pictures": [
-    "steps/kraz3-98.png"
+    "steps/kraz3-98.png",
+    "steps/kraz3-98a.png"
    ]
   },
   {
@@ -1902,15 +1978,16 @@
     "25 cm": 1
    },
    "pictures": [
-    "steps/kraz3-99.png"
+    "steps/kraz3-99.png",
+    "steps/kraz3-99a.png"
    ]
   },
   {
    "text": [
-    "Plug the third 25 cm cable into the top of the right large motor. Lead it down beside the motor and up again at the front. Its free end is for port C.",
-    "Koble den tredje 25 cm-kabelen til toppen av den høyre store motoren. Før den ned ved siden av motoren og opp igjen foran. Den ledige enden er til port C.",
-    "Подключите третий кабель 25 см сверху к правому большому мотору. Проведите его вниз рядом с мотором и спереди снова вверх. Свободный конец для порта C.",
-    "Stecke das dritte 25-cm-Kabel oben in den rechten großen Motor. Führe es neben dem Motor nach unten und vorn wieder hoch. Das freie Ende ist für Anschluss C."
+    "Plug a 25 cm cable into the right motor. Loop it past the neck towards port C.",
+    "Koble en 25 cm-kabel til høyre motor. Før den i en bue forbi halsen mot port C.",
+    "Подключите кабель 25 см к правому мотору. Обведите его вокруг шеи к порту C.",
+    "Stecke ein 25-cm-Kabel in den rechten Motor. Führe es im Bogen am Hals vorbei zu Anschluss C."
    ],
    "pages": [
     93,
@@ -1921,15 +1998,16 @@
     "25 cm": 1
    },
    "pictures": [
-    "steps/kraz3-100.png"
+    "steps/kraz3-100.png",
+    "steps/kraz3-100a.png"
    ]
   },
   {
    "text": [
-    "Turn the model around. Plug the 50 cm cable into the back of the infrared sensor. Leave a loop for the head and lead the cable down between the two large motors, then forward under the robot. The free end is for port 4.",
-    "Snu modellen. Koble 50 cm-kabelen til baksiden av IR-sensoren. La det være en bue til hodet, og før kabelen ned mellom de to store motorene og så forover under roboten. Den ledige enden er til port 4.",
-    "Поверните модель. Подключите кабель 50 см сзади к инфракрасному датчику. Оставьте петлю для движения головы и проведите кабель вниз между двумя большими моторами, затем вперёд под роботом. Свободный конец для порта 4.",
-    "Drehe das Modell um. Stecke das 50-cm-Kabel hinten in den Infrarotsensor. Lass eine Schlaufe für den Kopf und führe das Kabel zwischen den zwei großen Motoren nach unten, dann nach vorn unter den Roboter. Das freie Ende ist für Anschluss 4."
+    "Push the 50 cm cable into the infrared sensor until it clicks. Leave a loop for the head. Lead it between the motors and under the robot towards port 4.",
+    "Skyv pluggen på 50 cm-kabelen inn i IR-sensoren til det klikker. La den danne en bue så hodet kan bevege seg. Før kabelen mellom motorene og under roboten mot port 4.",
+    "Вставьте штекер кабеля 50 см в ИК-датчик до щелчка. Оставьте петлю для движения головы. Проведите кабель между моторами и под роботом к порту 4.",
+    "Stecke das 50-cm-Kabel in den Infrarotsensor, bis der Stecker einrastet. Lass eine Schlaufe für den Kopf. Führe das Kabel zwischen den Motoren unter den Roboter zu Anschluss 4."
    ],
    "pages": [
     94,
@@ -1940,15 +2018,16 @@
     "50 cm": 1
    },
    "pictures": [
-    "steps/kraz3-101.png"
+    "steps/kraz3-101.png",
+    "steps/kraz3-101a.png"
    ]
   },
   {
    "text": [
-    "Put the batteries into the EV3. Stand it upright, ports A to D on top, and turn its back to you.",
-    "Sett batteriene i EV3-en. Still den på høykant med portene A til D øverst, og snu baksiden mot deg.",
-    "Вставьте батарейки в EV3. Поставьте его вертикально портами A–D вверх и поверните к себе задней стороной.",
-    "Lege die Batterien in den EV3 ein. Stelle ihn aufrecht, Anschlüsse A bis D oben, und drehe die Rückseite zu dir."
+    "Fit the rechargeable battery or 6 AA batteries. Turn the back of the EV3 towards you, ports A to D at the top.",
+    "Sett inn det oppladbare batteriet eller 6 AA-batterier. Snu baksiden av EV3-en mot deg med portene A til D øverst.",
+    "Установите аккумулятор или 6 батареек AA. Поверните EV3 задней стороной к себе, портами A–D вверх.",
+    "Setze den Akku oder 6 AA-Batterien ein. Drehe die Rückseite des EV3 zu dir, Anschlüsse A bis D oben."
    ],
    "pages": [
     95,
@@ -1963,10 +2042,10 @@
   },
   {
    "text": [
-    "Push black pins into a 5L beam, holes 1 and 2 from the front, holes 3 and 5 from behind. Press the long white panel onto the rear pins, tip pointing back. Push a blue pin, round end first, into its upper corner and press a red tooth onto it.",
-    "Skyv svarte pinner inn i en 5L-bjelke, i hull 1 og 2 forfra og i hull 3 og 5 bakfra. Trykk det lange hvite panelet på de bakre pinnene med spissen bakover. Skyv en blå pinne inn i det øvre hjørnet med den runde enden først, og trykk en rød tann på den.",
-    "Вставьте чёрные штифты в балку 5L, в отверстия 1 и 2 спереди, в отверстия 3 и 5 сзади. На задние штифты наденьте длинную белую панель остриём назад. В её верхний угол вставьте синий штифт круглым концом и наденьте на него красный зуб.",
-    "Stecke schwarze Stifte in einen 5L-Träger, in Loch 1 und 2 von vorn, in Loch 3 und 5 von hinten. Drücke auf die hinteren Stifte die lange weiße Verkleidung, Spitze nach hinten. Stecke in ihre obere Ecke einen blauen Stift mit dem runden Ende und drücke einen roten Zahn darauf."
+    "Fit black pins in holes 1 and 2 from the front, 3 and 5 from behind. Add the panel, tip back. Fit the blue pin round end first, then the red tooth.",
+    "Sett svarte pinner i hull 1 og 2 forfra, 3 og 5 bakfra. Fest panelet med spissen bakover. Sett den blå pinnen inn med rund ende først, så den røde tannen.",
+    "Вставьте чёрные штифты спереди в отверстия 1 и 2, сзади в 3 и 5. Наденьте панель остриём назад. Вставьте синий штифт круглым концом и наденьте красный зуб.",
+    "Stecke schwarze Stifte von vorn in Loch 1 und 2, von hinten in 3 und 5. Befestige die Verkleidung mit der Spitze nach hinten. Stecke den blauen Stift mit dem runden Ende zuerst ein, dann den roten Zahn."
    ],
    "pages": [
     96,
@@ -1980,7 +2059,8 @@
     "64393-15": 1
    },
    "pictures": [
-    "steps/kraz3-103.png"
+    "steps/kraz3-103.png",
+    "steps/kraz3-103a.png"
    ]
   },
   {
@@ -2002,7 +2082,8 @@
     "64681-15": 1
    },
    "pictures": [
-    "steps/kraz3-104.png"
+    "steps/kraz3-104.png",
+    "steps/kraz3-104a.png"
    ]
   },
   {
@@ -2018,7 +2099,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/kraz3-105.png"
+    "steps/kraz3-105.png",
+    "steps/kraz3-105a.png"
    ]
   },
   {
@@ -2052,7 +2134,8 @@
     "32054-4": 2
    },
    "pictures": [
-    "steps/kraz3-107.png"
+    "steps/kraz3-107.png",
+    "steps/kraz3-107a.png"
    ]
   },
   {
@@ -2068,7 +2151,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/kraz3-108.png"
+    "steps/kraz3-108.png",
+    "steps/kraz3-108a.png"
    ]
   },
   {
@@ -2084,15 +2168,16 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/kraz3-109.png"
+    "steps/kraz3-109.png",
+    "steps/kraz3-109a.png"
    ]
   },
   {
    "text": [
-    "Build the left arm. Push a long blue pin into hole 1 of a 13L beam, it sticks out on both sides. Push a black pin into hole 3. Push a red stop pin into hole 11, head on the side of the black pin.",
-    "Bygg den venstre armen. Skyv en lang blå pinne inn i hull 1 i en 13L-bjelke, den stikker ut på begge sider. Skyv en svart pinne inn i hull 3. Skyv en rød stoppepinne inn i hull 11 med hodet på samme side som den svarte.",
-    "Соберите левую руку. Вставьте в отверстие 1 балки 13L длинный синий штифт, он выступает с двух сторон. В отверстие 3 вставьте чёрный штифт. В отверстие 11 вставьте красный штифт с упором, упор с той же стороны, что и чёрный штифт.",
-    "Baue den linken Arm. Stecke einen langen blauen Stift in Loch 1 eines 13L-Trägers, er steht auf beiden Seiten heraus. Stecke einen schwarzen Stift in Loch 3. Stecke einen roten Anschlagstift in Loch 11, Kopf auf der Seite des schwarzen Stifts."
+    "Centre the long blue pin in hole 1. Fit the black pin in hole 3. Push the red pin into hole 11 from the same side as the black one.",
+    "Sentrer den lange blå pinnen i hull 1. Sett den svarte i hull 3. Skyv den røde inn i hull 11 fra samme side som den svarte.",
+    "Выровняйте длинный синий штифт по центру отверстия 1. Вставьте чёрный штифт в отверстие 3. Вставьте красный в отверстие 11 с той же стороны, что и чёрный.",
+    "Setze den langen blauen Stift mittig in Loch 1. Stecke den schwarzen in Loch 3. Stecke den roten von derselben Seite wie den schwarzen in Loch 11."
    ],
    "pages": [
     98,
@@ -2110,10 +2195,10 @@
   },
   {
    "text": [
-    "Press the long bent beam onto the blue and the black pin, its short arm pointing forward and up. Push a blue pin into the hole between them, round end first. Push a red 2L axle into the cross hole at the tip, one stud out on the inner side.",
-    "Trykk den lange bøyde bjelken på den blå og den svarte pinnen med den korte armen skrått opp og forover. Skyv en blå pinne inn i hullet mellom dem med den runde enden først. Skyv en rød 2L-aksel inn i krysshullet ytterst, ett hull ut på innsiden.",
-    "Наденьте на синий и чёрный штифты длинную изогнутую балку коротким плечом вперёд и вверх. В отверстие между ними вставьте синий штифт круглым концом. В крестовое отверстие на конце вставьте красную ось 2L, с внутренней стороны она выступает на модуль.",
-    "Drücke den langen gebogenen Träger auf den blauen und den schwarzen Stift, kurzer Arm schräg nach vorn oben. Stecke in das Loch dazwischen einen blauen Stift mit dem runden Ende. Stecke in das Kreuzloch an der Spitze eine rote 2L-Achse, sie steht innen ein Loch weit heraus."
+    "Attach the bent beam with its short arm up and forward. Insert the blue pin between the pins, round end first. Centre the red axle in the tip.",
+    "Fest den bøyde bjelken med den korte armen opp og frem. Sett den blå pinnen mellom pinnene med rund ende først. Sentrer den røde akselen i spissen.",
+    "Закрепите изогнутую балку коротким плечом вверх и вперёд. Между штифтами вставьте синий штифт круглым концом. Выровняйте красную ось по центру на конце балки.",
+    "Befestige den gebogenen Träger mit dem kurzen Arm nach vorn oben. Stecke den blauen Stift dazwischen, rundes Ende zuerst. Setze die rote Achse mittig in die Spitze."
    ],
    "pages": [
     99,
@@ -2130,10 +2215,10 @@
   },
   {
    "text": [
-    "Press a short red block onto the red axle on the inner side. Press the short bent beam with its end cross hole onto the blue pin. Push a red 2L axle into its other cross hole from the outside. Push a black pin from the inner side into the second hole below it.",
-    "Trykk en kort rød kloss på den røde akselen på innsiden. Trykk den korte bøyde bjelken med krysshullet i enden på den blå pinnen. Skyv en rød 2L-aksel inn i det andre krysshullet fra utsiden. Skyv en svart pinne fra innsiden inn i det andre hullet under.",
-    "С внутренней стороны наденьте на красную ось короткий красный блок. Крайним крестовым отверстием наденьте на синий штифт короткую изогнутую балку. В её другое крестовое отверстие снаружи вставьте красную ось 2L. Во второе отверстие под ним вставьте изнутри чёрный штифт.",
-    "Drücke innen auf die rote Achse einen kurzen roten Block. Drücke den kurzen gebogenen Träger mit dem Kreuzloch am Ende auf den blauen Stift. Schiebe in sein anderes Kreuzloch von außen eine rote 2L-Achse. Stecke in das zweite Loch darunter von innen einen schwarzen Stift."
+    "Fit the red block inside and the bent beam on the blue pin. Insert the red axle from outside. From inside, fit the black pin two holes below it.",
+    "Fest den røde klossen på innsiden og den bøyde bjelken på den blå pinnen. Skyv inn den røde akselen utenfra. Sett inn den svarte pinnen innenfra to hull lenger ned.",
+    "Изнутри наденьте красный блок, а на синий штифт изогнутую балку. Вставьте красную ось снаружи. На два отверстия ниже вставьте чёрный штифт изнутри.",
+    "Setze den roten Block innen und den gebogenen Träger auf den blauen Stift. Schiebe die rote Achse von außen ein. Stecke den schwarzen Stift zwei Löcher tiefer von innen ein."
    ],
    "pages": [
     100,
@@ -2146,7 +2231,8 @@
     "6536-4": 1
    },
    "pictures": [
-    "steps/kraz3-112.png"
+    "steps/kraz3-112.png",
+    "steps/kraz3-112a.png"
    ]
   },
   {
@@ -2185,7 +2271,8 @@
     "95648-15": 1
    },
    "pictures": [
-    "steps/kraz3-114.png"
+    "steps/kraz3-114.png",
+    "steps/kraz3-114a.png"
    ]
   },
   {
@@ -2201,15 +2288,16 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/kraz3-115.png"
+    "steps/kraz3-115.png",
+    "steps/kraz3-115a.png"
    ]
   },
   {
    "text": [
-    "Push a black ball pin into a round hole of the grey 24-tooth gear and snap a long black link onto it. Slide the gear onto the side axle with the ball pin at the top rear. Snap the other end of the link onto the ball on the hand.",
-    "Skyv en svart kulepinne inn i et rundt hull i det grå tannhjulet med 24 tenner, og klikk en lang svart stang på den. Skyv tannhjulet på sideakselen med kulepinnen øverst bak. Klikk den andre enden av stangen på kulen på hånden.",
-    "Вставьте в круглое отверстие серой шестерни на 24 зуба чёрный шаровой штифт и защёлкните на нём длинную чёрную тягу. Наденьте шестерню на боковую ось так, чтобы шаровой штифт был вверху сзади. Другой конец тяги защёлкните на шарике кисти.",
-    "Stecke in ein rundes Loch des grauen Zahnrads mit 24 Zähnen einen schwarzen Kugelstift und raste eine lange schwarze Stange darauf. Schiebe das Zahnrad so auf die Seitenachse, dass der Kugelstift oben hinten steht. Raste das andere Ende der Stange auf die Kugel an der Hand."
+    "Fit the ball pin in a round hole in the gear. Slide the gear onto the axle, ball at the top rear. Snap the link onto both balls.",
+    "Sett kulepinnen i et rundt hull i tannhjulet. Skyv tannhjulet på akselen med kulen øverst bak. Klikk stangen på begge kulene.",
+    "Вставьте шаровой штифт в круглое отверстие шестерни. Наденьте шестерню на ось шариком вверх и назад. Защёлкните тягу на обоих шариках.",
+    "Stecke den Kugelstift in ein rundes Loch des Zahnrads. Schiebe das Zahnrad auf die Achse, Kugel hinten oben. Drücke die Stange auf beide Kugeln."
    ],
    "pages": [
     105,
@@ -2221,15 +2309,16 @@
     "6628-0": 1
    },
    "pictures": [
-    "steps/kraz3-116.png"
+    "steps/kraz3-116.png",
+    "steps/kraz3-116a.png"
    ]
   },
   {
    "text": [
-    "Plug the 35 cm cable into the touch sensor. Leave some slack for the hand and lead the cable down between the two large motors, then forward under the EV3 to port 1.",
-    "Koble 35 cm-kabelen til trykksensoren. La det være litt slakk til hånden, og før kabelen ned mellom de to store motorene og så forover under EV3-en til port 1.",
-    "Подключите кабель 35 см к датчику касания. Оставьте запас для движения кисти, проведите кабель вниз между двумя большими моторами и вперёд под EV3 к порту 1.",
-    "Stecke das 35-cm-Kabel in den Berührungssensor. Lass etwas Spiel für die Hand und führe das Kabel zwischen den zwei großen Motoren nach unten, dann nach vorn unter den EV3 zu Anschluss 1."
+    "Plug the 35 cm cable into the touch sensor. Loop it outside the left arm so the hand can move. Keep it clear of the track and plug it into port 1 underneath.",
+    "Koble 35 cm-kabelen til trykksensoren. Lag en løkke utenfor venstre arm så hånden kan bevege seg. Hold kabelen unna beltet og koble den til port 1 på undersiden.",
+    "Подключите кабель 35 см к датчику касания. Оставьте свободную петлю снаружи левой руки, чтобы кисть двигалась. Проведите кабель мимо гусеницы к порту 1 снизу.",
+    "Stecke das 35-cm-Kabel in den Berührungssensor. Lass außen am linken Arm eine Schlaufe für die Hand. Halte das Kabel von der Kette fern und stecke es unten in Anschluss 1."
    ],
    "pages": [
     106,
@@ -2240,15 +2329,16 @@
     "35 cm": 1
    },
    "pictures": [
-    "steps/kraz3-117.png"
+    "steps/kraz3-117.png",
+    "steps/kraz3-117a.png"
    ]
   },
   {
    "text": [
-    "Build the right arm as a mirror image. Push a long blue pin into hole 1 of a 13L beam, a black pin into hole 3 and a red stop pin into hole 11. The head of the red pin is on the same side as the black pin.",
-    "Bygg den høyre armen som et speilbilde. Skyv en lang blå pinne inn i hull 1 i en 13L-bjelke, en svart pinne i hull 3 og en rød stoppepinne i hull 11. Hodet på den røde pinnen er på samme side som den svarte pinnen.",
-    "Соберите правую руку зеркально. Вставьте в отверстие 1 балки 13L длинный синий штифт, в отверстие 3 чёрный, в отверстие 11 красный с упором. Упор красного штифта с той же стороны, что и чёрный штифт.",
-    "Baue den rechten Arm als Spiegelbild. Stecke einen langen blauen Stift in Loch 1 eines 13L-Trägers, einen schwarzen Stift in Loch 3 und einen roten Anschlagstift in Loch 11. Der Kopf des roten Stifts ist auf derselben Seite wie der schwarze Stift."
+    "Mirror the left arm from step 110. Centre the blue pin in hole 1. Fit black and red pins in holes 3 and 11 from the same side.",
+    "Speilvend venstre arm fra trinn 110. Sentrer den blå pinnen i hull 1. Sett den svarte og den røde i hull 3 og 11 fra samme side.",
+    "Соберите руку зеркально по шагу 110. Выровняйте синий штифт по центру отверстия 1. С одной стороны вставьте чёрный и красный штифты в отверстия 3 и 11.",
+    "Baue den linken Arm aus Schritt 110 spiegelverkehrt. Setze den blauen Stift mittig in Loch 1. Stecke den schwarzen und den roten von derselben Seite in Loch 3 und 11."
    ],
    "pages": [
     107,
@@ -2286,10 +2376,10 @@
   },
   {
    "text": [
-    "Press a short red block onto the red axle on the inner side. Press the short bent beam with its end cross hole onto the blue pin. Push a red 2L axle into its other cross hole and a black pin from the inner side into the second hole below it.",
-    "Trykk en kort rød kloss på den røde akselen på innsiden. Trykk den korte bøyde bjelken med krysshullet i enden på den blå pinnen. Skyv en rød 2L-aksel inn i det andre krysshullet og en svart pinne fra innsiden i det andre hullet under.",
-    "С внутренней стороны наденьте на красную ось короткий красный блок. Крайним крестовым отверстием наденьте на синий штифт короткую изогнутую балку. В её другое крестовое отверстие вставьте красную ось 2L, а во второе отверстие под ним изнутри чёрный штифт.",
-    "Drücke innen auf die rote Achse einen kurzen roten Block. Drücke den kurzen gebogenen Träger mit dem Kreuzloch am Ende auf den blauen Stift. Schiebe in sein anderes Kreuzloch eine rote 2L-Achse und in das zweite Loch darunter von innen einen schwarzen Stift."
+    "Fit the red block inside and the bent beam on the blue pin. Insert the red axle from outside. From inside, fit the black pin two holes below it.",
+    "Fest den røde klossen på innsiden og den bøyde bjelken på den blå pinnen. Skyv inn den røde akselen utenfra. Sett inn den svarte pinnen innenfra to hull lenger ned.",
+    "Изнутри наденьте красный блок, а на синий штифт изогнутую балку. Вставьте красную ось снаружи. На два отверстия ниже вставьте чёрный штифт изнутри.",
+    "Setze den roten Block innen und den gebogenen Träger auf den blauen Stift. Schiebe die rote Achse von außen ein. Stecke den schwarzen Stift zwei Löcher tiefer von innen ein."
    ],
    "pages": [
     109,
@@ -2302,7 +2392,8 @@
     "6536-4": 1
    },
    "pictures": [
-    "steps/kraz3-120.png"
+    "steps/kraz3-120.png",
+    "steps/kraz3-120a.png"
    ]
   },
   {
@@ -2322,7 +2413,8 @@
     "6628-0": 1
    },
    "pictures": [
-    "steps/kraz3-121.png"
+    "steps/kraz3-121.png",
+    "steps/kraz3-121a.png"
    ]
   },
   {
@@ -2338,7 +2430,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/kraz3-122.png"
+    "steps/kraz3-122.png",
+    "steps/kraz3-122a.png"
    ]
   },
   {
@@ -2358,7 +2451,8 @@
     "6628-0": 1
    },
    "pictures": [
-    "steps/kraz3-123.png"
+    "steps/kraz3-123.png",
+    "steps/kraz3-123a.png"
    ]
   },
   {
@@ -2400,10 +2494,10 @@
   },
   {
    "text": [
-    "Turn the yoke around. Press a 3×5 L beam onto each grey block, the long arm along the block. The short arms are at the outer ends and point forward. Push black pins from below into both end holes of each short arm.",
-    "Snu bakstykket. Trykk en 3×5-vinkelbjelke på hver grå kloss med den lange armen langs klossen. De korte armene er ytterst og peker forover. Skyv svarte pinner nedenfra inn i begge endehullene i hver korte arm.",
-    "Поверните перемычку. На каждый серый блок наденьте угловую балку 3×5 длинным плечом вдоль блока. Короткие плечи находятся снаружи и смотрят вперёд. Снизу вставьте чёрные штифты в оба крайних отверстия каждого короткого плеча.",
-    "Drehe das Joch um. Drücke auf jeden grauen Block einen 3×5-Winkelträger, langer Arm entlang des Blocks. Die kurzen Arme sind außen und zeigen nach vorn. Stecke von unten schwarze Stifte in beide Endlöcher jedes kurzen Arms."
+    "Turn the yoke and attach the L beams. Point their short arms forward. Insert black pins from below in the last two holes of each short arm.",
+    "Snu bakstykket og fest vinkelbjelkene. La de korte armene peke frem. Sett svarte pinner nedenfra i de to siste hullene på hver korte arm.",
+    "Поверните перемычку и закрепите угловые балки. Направьте короткие плечи вперёд. Вставьте чёрные штифты снизу в два последних отверстия каждого короткого плеча.",
+    "Drehe das Joch und befestige die Winkelträger. Richte die kurzen Arme nach vorn. Stecke schwarze Stifte von unten in die letzten beiden Löcher jedes kurzen Arms."
    ],
    "pages": [
     115,
@@ -2433,15 +2527,16 @@
     "64683-15": 1
    },
    "pictures": [
-    "steps/kraz3-127.png"
+    "steps/kraz3-127.png",
+    "steps/kraz3-127a.png"
    ]
   },
   {
    "text": [
-    "Press the yoke from above onto the backs of the two large motors. The four black pins go into the holes behind the cable sockets. The cables to the head and the hand run up in front of the yoke.",
-    "Trykk bakstykket ovenfra på bakkanten av de to store motorene. De fire svarte pinnene går inn i hullene bak kabelkontaktene. Kablene til hodet og hånden går opp foran bakstykket.",
-    "Наденьте перемычку сверху на заднюю часть двух больших моторов. Четыре чёрных штифта входят в отверстия позади гнёзд кабелей. Кабели к голове и кисти идут вверх перед перемычкой.",
-    "Drücke das Joch von oben hinten auf die zwei großen Motoren. Die vier schwarzen Stifte gehen in die Löcher hinter den Kabelbuchsen. Die Kabel zu Kopf und Hand laufen vor dem Joch nach oben."
+    "Press the yoke onto the backs of both large motors. The four pins go into the holes behind the sockets. Keep the head cable in front of the yoke.",
+    "Trykk bakstykket på bakkanten av begge de store motorene. De fire pinnene går i hullene bak kontaktene. Hold kabelen til hodet foran bakstykket.",
+    "Наденьте перемычку на оба больших мотора сзади. Четыре штифта входят в отверстия за гнёздами. Оставьте кабель головы перед перемычкой.",
+    "Drücke das Joch hinten auf beide großen Motoren. Die vier Stifte kommen in die Löcher hinter den Buchsen. Lass das Kabel zum Kopf vor dem Joch."
    ],
    "pages": [
     117,
@@ -2491,7 +2586,8 @@
     "25 cm": 1
    },
    "pictures": [
-    "steps/kraz3-130.png"
+    "steps/kraz3-130.png",
+    "steps/kraz3-130a.png"
    ]
   },
   {
@@ -2512,10 +2608,10 @@
   },
   {
    "text": [
-    "Turn the front to you and tip the model back a little. Lead the cable of the colour sensor forward past the leg of the left motor and plug it from below into port 3. Port 2 stays empty. No cable may touch the tracks, gears or floor.",
-    "Snu fremsiden mot deg og vipp modellen litt bakover. Før kabelen fra fargesensoren forover forbi beinet på den venstre motoren, og koble den nedenfra til port 3. Port 2 er tom. Ingen kabel skal berøre beltene, tannhjulene eller gulvet.",
-    "Поверните модель передом к себе и слегка наклоните её назад. Проведите кабель датчика цвета вперёд мимо нижней части левого мотора и снизу подключите его к порту 3. Порт 2 остаётся пустым. Кабели не должны касаться гусениц, шестерён и пола.",
-    "Drehe die Vorderseite zu dir und kippe das Modell ein wenig nach hinten. Führe das Kabel des Farbsensors am Bein des linken Motors vorbei nach vorn und stecke es von unten in Anschluss 3. Anschluss 2 bleibt leer. Kein Kabel darf Ketten, Zahnräder oder Boden berühren."
+    "Tip the robot back. Connect the colour sensor to port 3 from below. Keep all cables clear of the tracks, gears and floor.",
+    "Vipp roboten bakover. Koble fargesensoren til port 3 nedenfra. Hold alle kabler unna belter, tannhjul og gulv.",
+    "Наклоните робота назад. Подключите датчик цвета снизу к порту 3. Кабели не должны касаться гусениц, шестерён и пола.",
+    "Kippe den Roboter nach hinten. Schließe den Farbsensor von unten an Anschluss 3 an. Halte alle Kabel von Ketten, Zahnrädern und Boden fern."
    ],
    "pages": [
     119,
@@ -2523,7 +2619,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/kraz3-132.png"
+    "steps/kraz3-132.png",
+    "steps/kraz3-132a.png"
    ]
   },
   {
@@ -2542,15 +2639,16 @@
     "72156-15": 1
    },
    "pictures": [
-    "steps/kraz3-133.png"
+    "steps/kraz3-133.png",
+    "steps/kraz3-133a.png"
    ]
   },
   {
    "text": [
-    "Push four black pins into the long bent beam, two into holes 2 and 3 of the long arm and two at the bend. Press a long red block onto the pins at the bend. Push a blue pin into its cross hole, cross end first.",
-    "Skyv fire svarte pinner inn i den lange bøyde bjelken, to i hull 2 og 3 i den lange armen og to ved bøyen. Trykk en lang rød kloss på pinnene ved bøyen. Skyv en blå pinne inn i krysshullet med kryssenden først.",
-    "Вставьте в длинную изогнутую балку четыре чёрных штифта: два в отверстия 2 и 3 длинного плеча и два у изгиба. На штифты у изгиба наденьте длинный красный блок. В его крестовое отверстие вставьте синий штифт крестовым концом.",
-    "Stecke vier schwarze Stifte in den langen gebogenen Träger, zwei in Loch 2 und 3 des langen Arms und zwei an der Biegung. Drücke auf die Stifte an der Biegung einen langen roten Block. Stecke einen blauen Stift mit dem Kreuzende in sein Kreuzloch."
+    "Fit black pins in holes 2 and 3 and two at the bend. Press the red block onto the bend. Insert the blue pin cross end first.",
+    "Sett svarte pinner i hull 2 og 3 og to i bøyen. Trykk den røde klossen på bøyen. Sett inn den blå pinnen med kryssenden først.",
+    "Вставьте чёрные штифты в отверстия 2 и 3 и ещё два на сгибе. Наденьте красный блок на сгиб. Вставьте синий штифт крестовым концом.",
+    "Stecke schwarze Stifte in Loch 2 und 3 und zwei in den Knick. Drücke den roten Block auf den Knick. Stecke den blauen Stift mit dem Kreuzende zuerst ein."
    ],
    "pages": [
     122,
@@ -2600,15 +2698,16 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/kraz3-136.png"
+    "steps/kraz3-136.png",
+    "steps/kraz3-136a.png"
    ]
   },
   {
    "text": [
-    "Build the left leg. Slide a small grey wheel onto a dark tan 3L axle, up to the stop. Push the axle from the outside through the cross hole in the short arm of a double-bent beam. Press a black cam onto its end.",
-    "Bygg det venstre beinet. Skyv et lite grått hjul på en mørkebeige 3L-aksel, helt inn til stoppen. Skyv akselen fra utsiden gjennom krysshullet i den korte armen på en dobbeltbøyd bjelke. Trykk en svart kam på enden.",
-    "Соберите левую ножку. Наденьте на тёмно-бежевую ось 3L до упора малое серое колесо. Снаружи проденьте ось через крестовое отверстие короткого плеча дважды изогнутой балки. Наденьте на её конец чёрный кулачок.",
-    "Baue das linke Bein. Schiebe ein kleines graues Rad auf eine dunkelbeige 3L-Achse bis zum Anschlag. Schiebe die Achse von außen durch das Kreuzloch im kurzen Arm eines doppelt gebogenen Trägers. Drücke eine schwarze Nockenscheibe auf ihr Ende."
+    "Slide the wheel up to the axle stop. Insert the axle from outside through the short arm. Press the cam onto the inner end.",
+    "Skyv hjulet inntil stoppen på akselen. Sett akselen gjennom den korte armen utenfra. Trykk kammen på den indre enden.",
+    "Сдвиньте колесо до упора на оси. Вставьте ось снаружи через короткое плечо. Наденьте кулачок на внутренний конец.",
+    "Schiebe das Rad bis zum Anschlag auf die Achse. Stecke die Achse von außen durch den kurzen Arm. Drücke die Nockenscheibe auf das innere Ende."
    ],
    "pages": [
     123,
@@ -2621,7 +2720,9 @@
     "6587-28": 1
    },
    "pictures": [
-    "steps/kraz3-137.png"
+    "steps/kraz3-137.png",
+    "steps/kraz3-137a.png",
+    "steps/kraz3-137b.png"
    ]
   },
   {
@@ -2661,7 +2762,9 @@
     "6587-28": 1
    },
    "pictures": [
-    "steps/kraz3-139.png"
+    "steps/kraz3-139.png",
+    "steps/kraz3-139a.png",
+    "steps/kraz3-139b.png"
    ]
   },
   {
@@ -2716,7 +2819,8 @@
     "4519-71": 1
    },
    "pictures": [
-    "steps/kraz3-142.png"
+    "steps/kraz3-142.png",
+    "steps/kraz3-142a.png"
    ]
   },
   {
@@ -2736,7 +2840,8 @@
     "98568-4": 2
    },
    "pictures": [
-    "steps/kraz3-143.png"
+    "steps/kraz3-143.png",
+    "steps/kraz3-143a.png"
    ]
   },
   {
@@ -2752,8 +2857,123 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/kraz3-144.png"
+    "steps/kraz3-144.png",
+    "steps/kraz3-144a.png"
    ]
+  },
+  {
+   "text": [
+    "Switch off the EV3. Press the catches and unplug A, B and C at the top.",
+    "Slå av EV3-en. Trykk inn låsene og trekk ut A, B og C øverst.",
+    "Выключите EV3. Нажмите защёлки и отсоедините кабели A, B и C сверху.",
+    "Schalte den EV3 aus. Drücke die Laschen und ziehe oben A, B und C ab."
+   ],
+   "pages": [
+    97,
+    97
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/kraz3-145.png",
+    "steps/kraz3-145a.png"
+   ],
+   "optional": 1
+  },
+  {
+   "text": [
+    "Tip the robot back. Unplug 1, 3 and 4 at the bottom.",
+    "Vipp roboten bakover. Trekk ut 1, 3 og 4 nederst.",
+    "Наклоните робота назад. Отсоедините снизу кабели 1, 3 и 4.",
+    "Kippe den Roboter nach hinten. Ziehe unten 1, 3 und 4 ab."
+   ],
+   "pages": [
+    97,
+    97
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/kraz3-146.png",
+    "steps/kraz3-146a.png"
+   ],
+   "optional": 1
+  },
+  {
+   "text": [
+    "Slide each arm and its gear off together. Keep the links on the balls. Rest the left arm beside the robot without pulling its cable.",
+    "Skyv av hver arm sammen med tannhjulet. La stengene sitte på kulene. Legg venstre arm ved roboten uten å dra i kabelen.",
+    "Снимите каждую руку вместе с шестернёй. Оставьте тяги на шариках. Положите левую руку рядом, не натягивая кабель.",
+    "Ziehe jeden Arm mit seinem Zahnrad ab. Lass die Stangen auf den Kugeln. Lege den linken Arm daneben, ohne am Kabel zu ziehen."
+   ],
+   "pages": [
+    105,
+    112
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/kraz3-147.png",
+    "steps/kraz3-147a.png"
+   ],
+   "optional": 1
+  },
+  {
+   "text": [
+    "Hold the EV3. Pull the two lower red pins out to the sides.",
+    "Hold EV3-en. Trekk de to nederste røde pinnene ut til sidene.",
+    "Придержите EV3. Вытяните два нижних красных штифта в стороны.",
+    "Halte den EV3 fest. Ziehe die beiden unteren roten Stifte seitlich heraus."
+   ],
+   "pages": [
+    97,
+    97
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/kraz3-148.png",
+    "steps/kraz3-148a.png"
+   ],
+   "optional": 1
+  },
+  {
+   "text": [
+    "Pull the EV3 straight forwards. Leave both white wings on.",
+    "Trekk EV3-en rett frem. La begge de hvite vingene sitte på.",
+    "Потяните EV3 прямо вперёд. Оставьте оба белых крыла на месте.",
+    "Ziehe den EV3 gerade nach vorn. Lass beide weißen Flügel dran."
+   ],
+   "pages": [
+    97,
+    97
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/kraz3-149.png"
+   ],
+   "optional": 1
+  },
+  {
+   "text": [
+    "Open the lid and change all 6 AA batteries. Put everything back in reverse order. Match the gears to steps 116 and 123.",
+    "Åpne lokket og bytt alle 6 AA-batteriene. Sett alt tilbake i motsatt rekkefølge. Still tannhjulene som i trinn 116 og 123.",
+    "Откройте крышку и замените все 6 батареек AA. Соберите всё в обратном порядке. Установите шестерни как в шагах 116 и 123.",
+    "Öffne den Deckel und wechsle alle 6 AA-Batterien. Baue alles in umgekehrter Reihenfolge zusammen. Richte die Zahnräder wie in Schritt 116 und 123 aus."
+   ],
+   "pages": [
+    95,
+    95
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/kraz3-150.png"
+   ],
+   "optional": 1
   }
+ ],
+ "extra": [
+  [
+   "Change the batteries",
+   "Bytt batterier",
+   "Замена батареек",
+   "Batterien wechseln"
+  ]
  ]
 }
