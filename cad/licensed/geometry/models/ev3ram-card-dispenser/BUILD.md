@@ -6,7 +6,7 @@ The 312 final placements are in `model.ldr`. The 237 actions, four sets of capti
 
 ## Regenerate
 
-Run from the repository root with the [CAD dependencies](../../../../README.md) and the preserved LDraw archive. Versions used were Python 3.12, NumPy 2.3.5, SciPy 1.17.0, Open3D 0.20.0 and Pillow 13.0.0. SHA-256 for `ldraw/used-parts.zip` was `c2c3f2aa7c0560c88dee0352a78010e8d2954fbc54d166ca879fdf64a1e32ffb`.
+Run from the repository root with the [CAD dependencies](../../../../README.md) and the preserved LDraw archive. Versions used were Python 3.12, NumPy 2.3.5, SciPy 1.17.0, Open3D 0.19.0 and Pillow 13.0.0. SHA-256 for `ldraw/used-parts.zip` was `c2c3f2aa7c0560c88dee0352a78010e8d2954fbc54d166ca879fdf64a1e32ffb`.
 
 ```sh
 m=cad/licensed/geometry/models/ev3ram-card-dispenser
@@ -20,6 +20,11 @@ python "$m/generate.py" --check
 Output goes to `robots/ev3ram-card-dispenser/guide`. Use `--cover` for the cover alone, or `--only 188,lightjoin-271,228` to redraw selected plates and their close-ups. Rebuild the data after editing the plan. The renderer uses the shared sockets and visibility checks and follows both the separate and the moulded pins. The optional compiled pixel path and raster acceleration may give small edge differences.
 
 ## Geometry
+
+The five three-hole spacers on the chute and the side rails are aligned to the two pin centres on each beam. The long sides of the bent beams follow a 4 to 3 slope. The two red links on each side remain parallel. The coupling in step 132 takes the long ends from below. In step 151 the loose five-hole beam takes the long end from above before the pair joins the support in step 153. In each case the collar rests on the entry face. The shorter end stays outside for the next connection.
+
+The wiring at steps 230–233 follows page 104. Step 234 and the three service steps are additions. To skip the first deal, hold the touch sensor through the pause and release when the next turn begins.
+
 
 The lower motor turns about the vertical through X = −230 and Z = 10. Its four hub holes receive two blue pins and two moulded pins. Leave the central through hole free all the way through placements 203, 204, 207, 208 and 218 for axle 61. Join the magazine to the hub at step 228.
 

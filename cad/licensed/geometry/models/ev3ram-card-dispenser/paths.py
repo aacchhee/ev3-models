@@ -30,11 +30,10 @@ def check():
         length = np.linalg.norm(d)
         if length:
             overlap,a,b,at = world.path(ids,others,d/length,reach=length)
-            if overlap>350:
+            # A blue pin collar adds just 224 LDU³ when pushed through a beam.
+            if overlap>195:
                 blockers.append(n)
                 print(n, 'contact',a,b,at,overlap)
-            elif overlap>195:
-                print(n, 'close',a,b,at,overlap)
         else:
             best = min((world.path(ids,others,v,reach=140)[0],name) for name,v in insert.DIRS.items())
             print(n, 'loose',ids[:2],best)

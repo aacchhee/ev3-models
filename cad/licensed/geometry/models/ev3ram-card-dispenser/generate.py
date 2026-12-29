@@ -269,6 +269,47 @@ def sockets(old, groups, detail, temp):
     return sheet
 
 
+def section(detail):
+    """One through-axis section at final depth. Preserve the insertion side."""
+    ax = detail['axle']
+    vertical = abs(parts[ax][2][1, 0]) > .9
+    pic = cutaway(ax, detail['parts'], [0,0,-1], 44)
+    if vertical:
+        pic = pic.rotate(-90 if parts[ax][2][1,0] > 0 else 90, expand=True)
+    pic = pic.resize((pic.width*2, pic.height*2), Image.Resampling.LANCZOS)
+    canvas = Image.new('RGB', (pic.width+26,pic.height+26), 'white')
+    canvas.paste(pic,(13,13))
+    ImageDraw.Draw(canvas).rounded_rectangle((3,3,canvas.width-4,canvas.height-4),14,outline='#849caa',width=4)
+    return canvas
+
+
+def compare(detail):
+    """Two views of the same piece. The right-hand view shows a common error."""
+    key = detail['compare']
+    ids, eye = detail['parts'], np.array(detail['eye'])
+    out = Image.new('RGB',(920,596),'white')
+    for wrong in (False,True):
+        items=[]
+        for i in ids:
+            d,c,m = installed(i)
+            if wrong and i == ids[-1]:
+                axis, deg = ('y',180) if key=='rim' else ('x',90 if key=='tooth' else 180)
+                m = assembly.rotation(deg,axis,m[:3,3]) @ m
+            items.append((d,c,m,i==ids[-1] or key=='tooth' and d=='41669'))
+        pic = draw.straight(items,eye,432,474)
+        if key=='cam':
+            # The shaft goes through the centre of the cam, not the hole near the point.
+            pen=ImageDraw.Draw(pic)
+            for width,colour in [(32,'white'),(20,draw.GREEN)]:
+                for x,y in [(38,0),(0,38)]:
+                    pen.line((216-x,237-y,216+x,237+y),fill=colour,width=width)
+        x=460*int(wrong)
+        out.paste(pic,(x+14,16))
+        ImageDraw.Draw(out).rounded_rectangle((x+6,6,x+453,589),18,outline='#b9cbd6',width=4)
+        draw.tick(out,not wrong,(x+200,504))
+    return out
+
+
 def plate(index, temp):
     global PLACED
     frame = frames[index-1]
@@ -291,6 +332,11 @@ def plate(index, temp):
     raster = draw.raster
 
     def wired(items, *args, **kwargs):
+        if step.get('fixed') and len(items) == len(frame.assembled):
+            # A newly supplied support stays still but keeps its full colour.
+            for fixed in step['fixed']:
+                index = frame.before.index(fixed)
+                items[index] = (*items[index][:3], True)
         picture = raster(items + faded if len(items)>1 else items, *args, **kwargs)
         return picture
 
@@ -304,6 +350,12 @@ def plate(index, temp):
     print(index,step['id'],draw.REPORT.get(index),flush=True)
     if 'detail' in step:
         detail = step['detail']
+        if 'compare' in detail:
+            save(compare(detail),f'{index}-d')
+            return image
+        if detail.get('section'):
+            save(section(detail),f'{index}-d')
+            return image
         if 'side' in detail:
             save(sockets(old,groups,detail,temp),f'{index}-d')
             return image

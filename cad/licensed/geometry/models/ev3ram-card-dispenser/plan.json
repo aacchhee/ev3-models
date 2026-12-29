@@ -1516,16 +1516,16 @@
    "refs": [],
    "text": [
     [
-     "Lower the whole unit onto the pins."
+     "Lower the panel’s two pins into the marked holes."
     ],
     [
-     "Senk hele enheten ned på pinnene."
+     "Senk de to pinnene på panelet ned i de merkede hullene."
     ],
     [
-     "Опустите весь узел на штифты."
+     "Опустите два штифта панели в отмеченные отверстия."
     ],
     [
-     "Setze die ganze Einheit auf die Stifte."
+     "Senke die beiden Stifte der Verkleidung in die markierten Löcher."
     ]
    ],
    "eye": [
@@ -1733,20 +1733,24 @@
    "refs": [],
    "text": [
     [
-     "Lower the blue pin into the red beam.",
+     "Start at the corner by the panels from step 38.",
+     "Lower the blue pin into hole 3 of the black end beam.",
      "The panel can still turn."
     ],
     [
-     "Sett den blå pinnen ned i den røde bjelken.",
+     "Start ved hjørnet nær panelene fra trinn 38.",
+     "Senk den blå pinnen ned i hull 3 på den svarte endebjelken.",
      "Panelet kan fortsatt dreie."
     ],
     [
-     "Вставьте синий штифт в красную балку.",
-     "Панель остаётся подвижной."
+     "Начните с угла у панелей из шага 38.",
+     "Опустите синий штифт в отверстие 3 чёрной торцевой балки.",
+     "Панель может поворачиваться."
     ],
     [
-     "Stecke den blauen Stift in den roten Balken.",
-     "Die Verkleidung kann sich noch drehen."
+     "Beginne an der Ecke bei den Verkleidungen aus Schritt 38.",
+     "Senke den blauen Stift in Loch 3 des schwarzen Querbalkens.",
+     "Die Verkleidung bleibt drehbar."
     ]
    ],
    "eye": [
@@ -4092,16 +4096,20 @@
    ],
    "text": [
     [
-     "Push the cross end into the cross hole."
+     "Push both red axles into the cross holes.",
+     "Leave 1 stud sticking out on the side you push from."
     ],
     [
-     "Skyv kryssenden inn i krysshullet."
+     "Skyv begge de røde akslingene inn i krysshullene.",
+     "La 1 knott stikke ut på siden du skyver fra."
     ],
     [
-     "Вставьте крестовой конец в крестовое отверстие."
+     "Вставьте обе красные оси в крестообразные отверстия.",
+     "Со стороны, откуда вставляете, оставьте выступ длиной 1 модуль."
     ],
     [
-     "Schiebe das Kreuzende in das Kreuzloch."
+     "Schiebe beide roten Achsen in die Kreuzlöcher.",
+     "Lass auf der Seite, von der du schiebst, 1 Noppe überstehen."
     ]
    ],
    "eye": [
@@ -4127,7 +4135,15 @@
       0
      ]
     ]
-   ]
+   ],
+   "detail": {
+    "kind": "orientation",
+    "axle": 137,
+    "parts": [
+     136
+    ],
+    "section": true
+   }
   },
   {
    "id": "whiteteeth-138",
@@ -4138,19 +4154,19 @@
    "text": [
     [
      "Point the white tooth down.",
-     "Tilt the red one towards the exit."
+     "Point the red tip down and back towards the bend."
     ],
     [
-     "Vend den hvite tannen ned.",
-     "Vipp den røde mot utløpet."
+     "La den hvite tannen peke ned.",
+     "La den røde spissen peke ned og bakover mot knekken."
     ],
     [
      "Направьте белый зубец вниз.",
-     "Красный наклоните к выходу."
+     "Направьте красный кончик вниз и назад, к изгибу балки."
     ],
     [
-     "Richte den weißen Zahn nach unten.",
-     "Neige den roten zum Auswurf."
+     "Die weiße Spitze zeigt nach unten.",
+     "Die rote Spitze zeigt nach unten und zurück zum Knick."
     ]
    ],
    "eye": [
@@ -4178,7 +4194,23 @@
       0
      ]
     ]
-   ]
+   ],
+   "detail": {
+    "kind": "orientation",
+    "compare": "tooth",
+    "parts": [
+     136,
+     137,
+     138,
+     139,
+     140
+    ],
+    "eye": [
+     1,
+     0,
+     0
+    ]
+   }
   },
   {
    "id": "pinhole-142",
@@ -4393,16 +4425,20 @@
    ],
    "text": [
     [
-     "Push the cross end into the cross hole."
+     "Push the red axle into the cross hole.",
+     "Leave 1 stud sticking out on the side you push from."
     ],
     [
-     "Skyv kryssenden inn i krysshullet."
+     "Skyv den røde akslingen inn i krysshullet.",
+     "La 1 knott stikke ut på siden du skyver fra."
     ],
     [
-     "Вставьте крестовой конец в крестовое отверстие."
+     "Вставьте красную ось в крестообразное отверстие.",
+     "Со стороны, откуда вставляете, оставьте выступ длиной 1 модуль."
     ],
     [
-     "Schiebe das Kreuzende in das Kreuzloch."
+     "Schiebe die rote Achse ins Kreuzloch.",
+     "Lass auf der Seite, von der du schiebst, 1 Noppe überstehen."
     ]
    ],
    "eye": [
@@ -4438,7 +4474,15 @@
       0
      ]
     ]
-   ]
+   ],
+   "detail": {
+    "kind": "orientation",
+    "axle": 148,
+    "parts": [
+     147
+    ],
+    "section": true
+   }
   },
   {
    "id": "teeth-149",
@@ -4729,16 +4773,20 @@
    ],
    "text": [
     [
-     "Push the cross end into the cross hole."
+     "Push both red axles into the cross holes.",
+     "Leave 1 stud sticking out on the side you push from."
     ],
     [
-     "Skyv kryssenden inn i krysshullet."
+     "Skyv begge de røde akslingene inn i krysshullene.",
+     "La 1 knott stikke ut på siden du skyver fra."
     ],
     [
-     "Вставьте крестовой конец в крестовое отверстие."
+     "Вставьте обе красные оси в крестообразные отверстия.",
+     "Со стороны, откуда вставляете, оставьте выступ длиной 1 модуль."
     ],
     [
-     "Schiebe das Kreuzende in das Kreuzloch."
+     "Schiebe beide roten Achsen in die Kreuzlöcher.",
+     "Lass auf der Seite, von der du schiebst, 1 Noppe überstehen."
     ]
    ],
    "eye": [
@@ -4764,7 +4812,15 @@
       0
      ]
     ]
-   ]
+   ],
+   "detail": {
+    "kind": "orientation",
+    "axle": 154,
+    "parts": [
+     153
+    ],
+    "section": true
+   }
   },
   {
    "id": "whiteteeth-155",
@@ -4775,19 +4831,19 @@
    "text": [
     [
      "Point the white tooth down.",
-     "Tilt the red one towards the exit."
+     "Point the red tip down and back towards the bend."
     ],
     [
-     "Vend den hvite tannen ned.",
-     "Vipp den røde mot utløpet."
+     "La den hvite tannen peke ned.",
+     "La den røde spissen peke ned og bakover mot knekken."
     ],
     [
      "Направьте белый зубец вниз.",
-     "Красный наклоните к выходу."
+     "Направьте красный кончик вниз и назад, к изгибу балки."
     ],
     [
-     "Richte den weißen Zahn nach unten.",
-     "Neige den roten zum Auswurf."
+     "Die weiße Spitze zeigt nach unten.",
+     "Die rote Spitze zeigt nach unten und zurück zum Knick."
     ]
    ],
    "eye": [
@@ -4815,7 +4871,23 @@
       0
      ]
     ]
-   ]
+   ],
+   "detail": {
+    "kind": "orientation",
+    "compare": "tooth",
+    "parts": [
+     153,
+     154,
+     155,
+     156,
+     157
+    ],
+    "eye": [
+     -1,
+     0,
+     0
+    ]
+   }
   },
   {
    "id": "pinhole-159",
@@ -5030,16 +5102,20 @@
    ],
    "text": [
     [
-     "Push the cross end into the cross hole."
+     "Push the red axle into the cross hole.",
+     "Leave 1 stud sticking out on the side you push from."
     ],
     [
-     "Skyv kryssenden inn i krysshullet."
+     "Skyv den røde akslingen inn i krysshullet.",
+     "La 1 knott stikke ut på siden du skyver fra."
     ],
     [
-     "Вставьте крестовой конец в крестовое отверстие."
+     "Вставьте красную ось в крестообразное отверстие.",
+     "Со стороны, откуда вставляете, оставьте выступ длиной 1 модуль."
     ],
     [
-     "Schiebe das Kreuzende in das Kreuzloch."
+     "Schiebe die rote Achse ins Kreuzloch.",
+     "Lass auf der Seite, von der du schiebst, 1 Noppe überstehen."
     ]
    ],
    "eye": [
@@ -5075,7 +5151,15 @@
       0
      ]
     ]
-   ]
+   ],
+   "detail": {
+    "kind": "orientation",
+    "axle": 165,
+    "parts": [
+     164
+    ],
+    "section": true
+   }
   },
   {
    "id": "teeth-166",
@@ -7308,21 +7392,25 @@
    ],
    "text": [
     [
-     "Push the short end in first."
+     "Push both long ends up from below until the collars touch the red pieces.",
+     "Leave 1 stud above and 1 below."
     ],
     [
-     "Skyv den korte enden inn først."
+     "Skyv begge de lange endene opp nedenfra til kragene møter de røde delene.",
+     "La 1 knott stikke opp og 1 ned."
     ],
     [
-     "Вставьте коротким концом вперёд."
+     "Вставьте оба штифта длинными концами снизу до упора буртиков в красные детали.",
+     "Сверху и снизу должно выступать по 1 модулю."
     ],
     [
-     "Schiebe das kurze Ende zuerst hinein."
+     "Schiebe beide langen Enden von unten ein, bis die Ringe an den roten Teilen anliegen.",
+     "Oben und unten steht je 1 Noppe über."
     ]
    ],
    "eye": [
     0.67,
-    -0.65,
+    0.65,
     -1
    ],
    "only": [
@@ -7337,11 +7425,19 @@
      ],
      [
       0,
-      -82,
+      82,
       0
      ]
     ]
-   ]
+   ],
+   "detail": {
+    "kind": "orientation",
+    "axle": 195,
+    "parts": [
+     194
+    ],
+    "section": true
+   }
   },
   {
    "id": "block-197",
@@ -8388,20 +8484,78 @@
   {
    "id": "long-221",
    "refs": [
+    223,
     221
    ],
    "text": [
     [
-     "Push the long end in first."
+     "Take a separate black 5-hole beam.",
+     "Push the long end down through hole 2 from either end.",
+     "Stop at the collar."
     ],
     [
-     "Skyv den lange enden inn først."
+     "Ta en løs svart bjelke med 5 hull.",
+     "Skyv den lange enden ned gjennom hull 2 fra en av endene.",
+     "Stopp ved kragen."
     ],
     [
-     "Вставьте длинным концом вперёд."
+     "Возьмите отдельную чёрную балку с 5 отверстиями.",
+     "Вставьте длинный конец сверху в отверстие 2 от любого края.",
+     "Остановитесь у буртика."
     ],
     [
-     "Schiebe das lange Ende zuerst hinein."
+     "Nimm einen losen schwarzen Balken mit 5 Löchern.",
+     "Schiebe das lange Ende von oben durch Loch 2 von einem Ende aus.",
+     "Schiebe bis zum Ring."
+    ]
+   ],
+   "eye": [
+    -0.67,
+    -0.65,
+    -1
+   ],
+   "only": [],
+   "pull": [
+    [
+     [
+      221
+     ],
+     [
+      0,
+      -82,
+      0
+     ]
+    ]
+   ],
+   "fixed": [
+    223
+   ],
+   "detail": {
+    "kind": "orientation",
+    "axle": 221,
+    "parts": [
+     223
+    ],
+    "section": true
+   }
+  },
+  {
+   "id": "pins-222",
+   "refs": [
+    222
+   ],
+   "text": [
+    [
+     "On the support, push the black pin down into hole 2 from the free end."
+    ],
+    [
+     "På støtten skyver du den svarte pinnen ned i hull 2 fra den frie enden."
+    ],
+    [
+     "Вставьте чёрный штифт сверху в отверстие 2 от свободного конца балки опоры."
+    ],
+    [
+     "Drücke am Träger den schwarzen Stift von oben in Loch 2 vom freien Ende."
     ]
    ],
    "eye": [
@@ -8442,74 +8596,6 @@
    "pull": [
     [
      [
-      221
-     ],
-     [
-      0,
-      -82,
-      0
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "pins-222",
-   "refs": [
-    222
-   ],
-   "text": [
-    [
-     "Press the pin into the marked hole."
-    ],
-    [
-     "Trykk pinnen inn i det merkede hullet."
-    ],
-    [
-     "Вставьте штифт в отмеченное отверстие."
-    ],
-    [
-     "Drücke den Stift in das markierte Loch."
-    ]
-   ],
-   "eye": [
-    -0.67,
-    -0.65,
-    -1
-   ],
-   "only": [
-    193,
-    194,
-    195,
-    196,
-    197,
-    198,
-    199,
-    200,
-    201,
-    202,
-    203,
-    204,
-    205,
-    206,
-    207,
-    208,
-    209,
-    210,
-    211,
-    212,
-    213,
-    214,
-    215,
-    216,
-    217,
-    218,
-    219,
-    220,
-    221
-   ],
-   "pull": [
-    [
-     [
       222
      ],
      [
@@ -8522,21 +8608,23 @@
   },
   {
    "id": "beam-223",
-   "refs": [
-    223
-   ],
+   "refs": [],
    "text": [
     [
-     "Press the beam onto the pins."
+     "Lower the blue pin into the end hole of the support.",
+     "Press the short end of the beam onto the black pin."
     ],
     [
-     "Trykk bjelken på pinnene."
+     "Senk den blå pinnen ned i endehullet på støtten.",
+     "Trykk den korte enden av bjelken ned på den svarte pinnen."
     ],
     [
-     "Наденьте балку на штифты."
+     "Опустите синий штифт в крайнее отверстие опоры.",
+     "Нажмите на короткий конец балки, чтобы он сел на чёрный штифт."
     ],
     [
-     "Drücke den Balken auf die Stifte."
+     "Senke den blauen Stift ins letzte Loch des Trägers.",
+     "Drücke das kurze Balkenende auf den schwarzen Stift."
     ]
    ],
    "eye": [
@@ -8573,13 +8661,13 @@
     218,
     219,
     220,
-    221,
     222
    ],
    "pull": [
     [
      [
-      223
+      223,
+      221
      ],
      [
       0,
@@ -8587,6 +8675,10 @@
       0
      ]
     ]
+   ],
+   "join": [
+    223,
+    221
    ]
   },
   {
@@ -12094,16 +12186,20 @@
    ],
    "text": [
     [
-     "Push the cross end into the cross hole."
+     "Slide the red axles into the cross holes.",
+     "Leave half a stud sticking out on each side."
     ],
     [
-     "Skyv kryssenden inn i krysshullet."
+     "Skyv de røde akslingene inn i krysshullene.",
+     "La en halv knott stikke ut på hver side."
     ],
     [
-     "Вставьте крестовой конец в крестовое отверстие."
+     "Вставьте красные оси в крестообразные отверстия.",
+     "Оставьте с каждой стороны по половине модуля."
     ],
     [
-     "Schiebe das Kreuzende in das Kreuzloch."
+     "Schiebe die roten Achsen in die Kreuzlöcher.",
+     "Lass auf beiden Seiten je eine halbe Noppe überstehen."
     ]
    ],
    "eye": [
@@ -12289,7 +12385,15 @@
       0
      ]
     ]
-   ]
+   ],
+   "detail": {
+    "kind": "orientation",
+    "axle": 254,
+    "parts": [
+     252
+    ],
+    "section": true
+   }
   },
   {
    "id": "cams-253",
@@ -12299,16 +12403,20 @@
    ],
    "text": [
     [
-     "Fit both cams with the narrow end up."
+     "Point the narrow ends up.",
+     "Press each cam’s centre hole onto the inner axle end."
     ],
     [
-     "Sett begge kammer med den smale enden opp."
+     "La de smale endene peke opp.",
+     "Trykk midthullet i hver kam på den indre akselenden."
     ],
     [
-     "Установите оба кулачка узким концом вверх."
+     "Направьте узкие концы вверх.",
+     "Наденьте каждый кулачок центральным отверстием на внутренний конец оси."
     ],
     [
-     "Stecke beide Nocken mit der schmalen Seite nach oben auf."
+     "Die schmalen Enden zeigen nach oben.",
+     "Drücke jede Nocke mit dem mittleren Loch auf das innere Achsende."
     ]
    ],
    "eye": [
@@ -12496,7 +12604,19 @@
       0
      ]
     ]
-   ]
+   ],
+   "detail": {
+    "kind": "orientation",
+    "compare": "cam",
+    "parts": [
+     253
+    ],
+    "eye": [
+     -1,
+     0,
+     0
+    ]
+   }
   },
   {
    "id": "bush-257",
@@ -12506,16 +12626,16 @@
    ],
    "text": [
     [
-     "Fit the yellow half bushes."
+     "Push the yellow half bushes onto the outer ends up to the red connectors."
     ],
     [
-     "Sett på de gule halvbøssingene."
+     "Skyv de gule halvforingene inn på ytterendene helt til de røde koblingene."
     ],
     [
-     "Установите жёлтые полувтулки."
+     "Наденьте жёлтые полувтулки на наружные концы до упора в красные соединители."
     ],
     [
-     "Setze die gelben Halbbuchsen ein."
+     "Schiebe die gelben Halbbuchsen von außen bis an die roten Verbinder."
     ]
    ],
    "eye": [
@@ -12705,7 +12825,17 @@
       0
      ]
     ]
-   ]
+   ],
+   "detail": {
+    "kind": "orientation",
+    "axle": 254,
+    "parts": [
+     252,
+     253,
+     258
+    ],
+    "section": true
+   }
   },
   {
    "id": "hold-259",
@@ -19568,16 +19698,16 @@
    ],
    "text": [
     [
-     "Face the ring of small holes outwards."
+     "Face the smooth side out and the ribs towards the motor."
     ],
     [
-     "Vend ringen med små hull utover."
+     "Vend den glatte siden ut og ribbene mot motoren."
     ],
     [
-     "Поверните кольцо мелких отверстий наружу."
+     "Поверните обод гладкой стороной наружу, рёбрами к мотору."
     ],
     [
-     "Der Ring aus kleinen Löchern zeigt nach außen."
+     "Richte die glatte Seite nach außen und die Rippen zum Motor."
     ]
    ],
    "eye": [
@@ -19597,7 +19727,19 @@
       0
      ]
     ]
-   ]
+   ],
+   "detail": {
+    "kind": "rim",
+    "compare": "rim",
+    "parts": [
+     308
+    ],
+    "eye": [
+     -1,
+     0,
+     0.2
+    ]
+   }
   },
   {
    "id": "tyre-309",
@@ -20188,16 +20330,16 @@
    ],
    "text": [
     [
-     "Face the ring of small holes outwards."
+     "Face the smooth side out and the ribs towards the motor."
     ],
     [
-     "Vend ringen med små hull utover."
+     "Vend den glatte siden ut og ribbene mot motoren."
     ],
     [
-     "Поверните кольцо мелких отверстий наружу."
+     "Поверните обод гладкой стороной наружу, рёбрами к мотору."
     ],
     [
-     "Der Ring aus kleinen Löchern zeigt nach außen."
+     "Richte die glatte Seite nach außen und die Rippen zum Motor."
     ]
    ],
    "eye": [
@@ -20217,7 +20359,19 @@
       0
      ]
     ]
-   ]
+   ],
+   "detail": {
+    "kind": "rim",
+    "compare": "rim",
+    "parts": [
+     311
+    ],
+    "eye": [
+     1,
+     0,
+     0.2
+    ]
+   }
   },
   {
    "id": "tyre-312",
@@ -21509,22 +21663,22 @@
     [
      "Centre the chute and load two cards.",
      "Press the centre button.",
-     "Turn no more than 8° either way."
+     "To skip, hold the touch sensor through the pause until the next turn starts."
     ],
     [
      "Rett opp kortsjakten og legg i to kort.",
      "Trykk på midtknappen.",
-     "Drei høyst 8° hver vei."
+     "For å stå over, hold trykksensoren inne gjennom pausen til neste dreining starter."
     ],
     [
      "Выровняйте лоток и вложите две карты.",
      "Нажмите центральную кнопку.",
-     "Поворачивайте не более чем на 8° в каждую сторону."
+     "Чтобы пропустить ход, держите датчик касания нажатым всю паузу до начала следующего поворота."
     ],
     [
      "Stelle die Rutsche gerade und lege zwei Karten ein.",
      "Drücke die Mitteltaste.",
-     "Schwenke höchstens 8° zu jeder Seite."
+     "Zum Aussetzen halte den Berührungssensor über die Pause bis zum nächsten Schwenk gedrückt."
     ]
    ],
    "eye": [
@@ -22437,29 +22591,21 @@
    103
   ],
   "connectc-72": [
-   103
+   104
   ],
   "connect2-72": [
-   103
+   104
   ],
   "connect1-72": [
-   103
+   104
   ],
   "connectd-72": [
-   103
+   104
   ],
-  "deal-72": [
-   103
-  ],
-  "lift-72": [
-   103
-  ],
-  "lid-72": [
-   103
-  ],
-  "return-72": [
-   103
-  ]
+  "deal-72": [],
+  "lift-72": [],
+  "lid-72": [],
+  "return-72": []
  },
  "routes": {
   "C": {
@@ -23327,10 +23473,10 @@
   "boxed": true,
   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "credit": [
-   "Original design by EV3 Robots and More. Redrawn by Brick Studio with a raised colour sensor, an open shaft hole and new cable routes. CC BY-NC-SA 4.0. Parts from LDraw.org, CC BY 2.0 and 4.0.",
-   "Originalmodell av EV3 Robots and More. Tegnet på nytt av Brick Studio med hevet fargesensor, åpent akselhull og nye kabelføringer. CC BY-NC-SA 4.0. Deler fra LDraw.org, CC BY 2.0 og 4.0.",
-   "Оригинал EV3 Robots and More. Brick Studio перерисовала модель, подняла датчик цвета, освободила отверстие для оси и проложила кабели. CC BY-NC-SA 4.0. Детали LDraw.org, CC BY 2.0 и 4.0.",
-   "Original von EV3 Robots and More. Von Brick Studio mit höherem Farbsensor, freiem Achsloch und neuen Kabelwegen neu gezeichnet. CC BY-NC-SA 4.0. Teile von LDraw.org, CC BY 2.0 und 4.0."
+   "© 2018 EV3 Robots and More · Redrawn by Brick Studio. We left the shaft hole open, raised the colour sensor, moved the 7-hole beam back and rerouted the cables. Parts from LDraw.org, CC BY 2.0 and 4.0. · CC BY-NC-SA 4.0",
+   "© 2018 EV3 Robots and More · Tegnet på nytt av Brick Studio. Vi lot akselhullet stå åpent, hevet fargesensoren, flyttet bjelken med 7 hull bakover og la kablene på nytt. Deler fra LDraw.org, CC BY 2.0 og 4.0. · CC BY-NC-SA 4.0",
+   "© 2018 EV3 Robots and More · Рисунки выполнены заново в Brick Studio. Мы оставили отверстие для оси свободным, подняли датчик цвета, сдвинули балку с 7 отверстиями назад и изменили прокладку кабелей. Детали LDraw.org, CC BY 2.0 и 4.0. · CC BY-NC-SA 4.0",
+   "© 2018 EV3 Robots and More · Neu gezeichnet von Brick Studio. Wir ließen das Achsloch frei, setzten den Farbsensor höher, verschoben den Balken mit 7 Löchern nach hinten und verlegten die Kabel neu. Teile von LDraw.org, CC BY 2.0 und 4.0. · CC BY-NC-SA 4.0"
   ],
   "use": [
    [
@@ -23354,5 +23500,11 @@
     "Batterien wechseln"
    ]
   ]
+ },
+ "additions": {
+  "deal-72": "Operating the dispenser",
+  "lift-72": "Battery service",
+  "lid-72": "Battery service",
+  "return-72": "Battery service"
  }
 }

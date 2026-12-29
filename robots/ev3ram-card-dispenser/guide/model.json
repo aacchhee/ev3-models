@@ -13,10 +13,10 @@
   "boxed": true,
   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "credit": [
-    "Original design by EV3 Robots and More. Redrawn by Brick Studio with a raised colour sensor, an open shaft hole and new cable routes. CC BY-NC-SA 4.0. Parts from LDraw.org, CC BY 2.0 and 4.0.",
-    "Originalmodell av EV3 Robots and More. Tegnet på nytt av Brick Studio med hevet fargesensor, åpent akselhull og nye kabelføringer. CC BY-NC-SA 4.0. Deler fra LDraw.org, CC BY 2.0 og 4.0.",
-    "Оригинал EV3 Robots and More. Brick Studio перерисовала модель, подняла датчик цвета, освободила отверстие для оси и проложила кабели. CC BY-NC-SA 4.0. Детали LDraw.org, CC BY 2.0 и 4.0.",
-    "Original von EV3 Robots and More. Von Brick Studio mit höherem Farbsensor, freiem Achsloch und neuen Kabelwegen neu gezeichnet. CC BY-NC-SA 4.0. Teile von LDraw.org, CC BY 2.0 und 4.0."
+    "© 2018 EV3 Robots and More · Redrawn by Brick Studio. We left the shaft hole open, raised the colour sensor, moved the 7-hole beam back and rerouted the cables. Parts from LDraw.org, CC BY 2.0 and 4.0. · CC BY-NC-SA 4.0",
+    "© 2018 EV3 Robots and More · Tegnet på nytt av Brick Studio. Vi lot akselhullet stå åpent, hevet fargesensoren, flyttet bjelken med 7 hull bakover og la kablene på nytt. Deler fra LDraw.org, CC BY 2.0 og 4.0. · CC BY-NC-SA 4.0",
+    "© 2018 EV3 Robots and More · Рисунки выполнены заново в Brick Studio. Мы оставили отверстие для оси свободным, подняли датчик цвета, сдвинули балку с 7 отверстиями назад и изменили прокладку кабелей. Детали LDraw.org, CC BY 2.0 и 4.0. · CC BY-NC-SA 4.0",
+    "© 2018 EV3 Robots and More · Neu gezeichnet von Brick Studio. Wir ließen das Achsloch frei, setzten den Farbsensor höher, verschoben den Balken mit 7 Löchern nach hinten und verlegten die Kabel neu. Teile von LDraw.org, CC BY 2.0 und 4.0. · CC BY-NC-SA 4.0"
   ],
   "use": [
     [
@@ -380,10 +380,10 @@
     },
     {
       "text": [
-        "Lower the whole unit onto the pins.",
-        "Senk hele enheten ned på pinnene.",
-        "Опустите весь узел на штифты.",
-        "Setze die ganze Einheit auf die Stifte."
+        "Lower the panel’s two pins into the marked holes.",
+        "Senk de to pinnene på panelet ned i de merkede hullene.",
+        "Опустите два штифта панели в отмеченные отверстия.",
+        "Senke die beiden Stifte der Verkleidung in die markierten Löcher."
       ],
       "parts": ""
     },
@@ -425,10 +425,10 @@
     },
     {
       "text": [
-        "Lower the blue pin into the red beam.\nThe panel can still turn.",
-        "Sett den blå pinnen ned i den røde bjelken.\nPanelet kan fortsatt dreie.",
-        "Вставьте синий штифт в красную балку.\nПанель остаётся подвижной.",
-        "Stecke den blauen Stift in den roten Balken.\nDie Verkleidung kann sich noch drehen."
+        "Start at the corner by the panels from step 38.\nLower the blue pin into hole 3 of the black end beam.\nThe panel can still turn.",
+        "Start ved hjørnet nær panelene fra trinn 38.\nSenk den blå pinnen ned i hull 3 på den svarte endebjelken.\nPanelet kan fortsatt dreie.",
+        "Начните с угла у панелей из шага 38.\nОпустите синий штифт в отверстие 3 чёрной торцевой балки.\nПанель может поворачиваться.",
+        "Beginne an der Ecke bei den Verkleidungen aus Schritt 38.\nSenke den blauen Stift in Loch 3 des schwarzen Querbalkens.\nDie Verkleidung bleibt drehbar."
       ],
       "parts": ""
     },
@@ -861,21 +861,23 @@
     },
     {
       "text": [
-        "Push the cross end into the cross hole.",
-        "Skyv kryssenden inn i krysshullet.",
-        "Вставьте крестовой конец в крестовое отверстие.",
-        "Schiebe das Kreuzende in das Kreuzloch."
+        "Push both red axles into the cross holes.\nLeave 1 stud sticking out on the side you push from.",
+        "Skyv begge de røde akslingene inn i krysshullene.\nLa 1 knott stikke ut på siden du skyver fra.",
+        "Вставьте обе красные оси в крестообразные отверстия.\nСо стороны, откуда вставляете, оставьте выступ длиной 1 модуль.",
+        "Schiebe beide roten Achsen in die Kreuzlöcher.\nLass auf der Seite, von der du schiebst, 1 Noppe überstehen."
       ],
-      "parts": "32062-4:2"
+      "parts": "32062-4:2",
+      "detail": 1
     },
     {
       "text": [
-        "Point the white tooth down.\nTilt the red one towards the exit.",
-        "Vend den hvite tannen ned.\nVipp den røde mot utløpet.",
-        "Направьте белый зубец вниз.\nКрасный наклоните к выходу.",
-        "Richte den weißen Zahn nach unten.\nNeige den roten zum Auswurf."
+        "Point the white tooth down.\nPoint the red tip down and back towards the bend.",
+        "La den hvite tannen peke ned.\nLa den røde spissen peke ned og bakover mot knekken.",
+        "Направьте белый зубец вниз.\nНаправьте красный кончик вниз и назад, к изгибу балки.",
+        "Die weiße Spitze zeigt nach unten.\nDie rote Spitze zeigt nach unten und zurück zum Knick."
       ],
-      "parts": "41669-15:1 41669-4:1"
+      "parts": "41669-15:1 41669-4:1",
+      "detail": 1
     },
     {
       "text": [
@@ -915,12 +917,13 @@
     },
     {
       "text": [
-        "Push the cross end into the cross hole.",
-        "Skyv kryssenden inn i krysshullet.",
-        "Вставьте крестовой конец в крестовое отверстие.",
-        "Schiebe das Kreuzende in das Kreuzloch."
+        "Push the red axle into the cross hole.\nLeave 1 stud sticking out on the side you push from.",
+        "Skyv den røde akslingen inn i krysshullet.\nLa 1 knott stikke ut på siden du skyver fra.",
+        "Вставьте красную ось в крестообразное отверстие.\nСо стороны, откуда вставляете, оставьте выступ длиной 1 модуль.",
+        "Schiebe die rote Achse ins Kreuzloch.\nLass auf der Seite, von der du schiebst, 1 Noppe überstehen."
       ],
-      "parts": "32062-4:1"
+      "parts": "32062-4:1",
+      "detail": 1
     },
     {
       "text": [
@@ -969,21 +972,23 @@
     },
     {
       "text": [
-        "Push the cross end into the cross hole.",
-        "Skyv kryssenden inn i krysshullet.",
-        "Вставьте крестовой конец в крестовое отверстие.",
-        "Schiebe das Kreuzende in das Kreuzloch."
+        "Push both red axles into the cross holes.\nLeave 1 stud sticking out on the side you push from.",
+        "Skyv begge de røde akslingene inn i krysshullene.\nLa 1 knott stikke ut på siden du skyver fra.",
+        "Вставьте обе красные оси в крестообразные отверстия.\nСо стороны, откуда вставляете, оставьте выступ длиной 1 модуль.",
+        "Schiebe beide roten Achsen in die Kreuzlöcher.\nLass auf der Seite, von der du schiebst, 1 Noppe überstehen."
       ],
-      "parts": "32062-4:2"
+      "parts": "32062-4:2",
+      "detail": 1
     },
     {
       "text": [
-        "Point the white tooth down.\nTilt the red one towards the exit.",
-        "Vend den hvite tannen ned.\nVipp den røde mot utløpet.",
-        "Направьте белый зубец вниз.\nКрасный наклоните к выходу.",
-        "Richte den weißen Zahn nach unten.\nNeige den roten zum Auswurf."
+        "Point the white tooth down.\nPoint the red tip down and back towards the bend.",
+        "La den hvite tannen peke ned.\nLa den røde spissen peke ned og bakover mot knekken.",
+        "Направьте белый зубец вниз.\nНаправьте красный кончик вниз и назад, к изгибу балки.",
+        "Die weiße Spitze zeigt nach unten.\nDie rote Spitze zeigt nach unten und zurück zum Knick."
       ],
-      "parts": "41669-15:1 41669-4:1"
+      "parts": "41669-15:1 41669-4:1",
+      "detail": 1
     },
     {
       "text": [
@@ -1023,12 +1028,13 @@
     },
     {
       "text": [
-        "Push the cross end into the cross hole.",
-        "Skyv kryssenden inn i krysshullet.",
-        "Вставьте крестовой конец в крестовое отверстие.",
-        "Schiebe das Kreuzende in das Kreuzloch."
+        "Push the red axle into the cross hole.\nLeave 1 stud sticking out on the side you push from.",
+        "Skyv den røde akslingen inn i krysshullet.\nLa 1 knott stikke ut på siden du skyver fra.",
+        "Вставьте красную ось в крестообразное отверстие.\nСо стороны, откуда вставляете, оставьте выступ длиной 1 модуль.",
+        "Schiebe die rote Achse ins Kreuzloch.\nLass auf der Seite, von der du schiebst, 1 Noppe überstehen."
       ],
-      "parts": "32062-4:1"
+      "parts": "32062-4:1",
+      "detail": 1
     },
     {
       "text": [
@@ -1230,12 +1236,13 @@
     },
     {
       "text": [
-        "Push the short end in first.",
-        "Skyv den korte enden inn først.",
-        "Вставьте коротким концом вперёд.",
-        "Schiebe das kurze Ende zuerst hinein."
+        "Push both long ends up from below until the collars touch the red pieces.\nLeave 1 stud above and 1 below.",
+        "Skyv begge de lange endene opp nedenfra til kragene møter de røde delene.\nLa 1 knott stikke opp og 1 ned.",
+        "Вставьте оба штифта длинными концами снизу до упора буртиков в красные детали.\nСверху и снизу должно выступать по 1 модулю.",
+        "Schiebe beide langen Enden von unten ein, bis die Ringe an den roten Teilen anliegen.\nOben und unten steht je 1 Noppe über."
       ],
-      "parts": "6558-1:2"
+      "parts": "6558-1:2",
+      "detail": 1
     },
     {
       "text": [
@@ -1405,30 +1412,31 @@
     },
     {
       "text": [
-        "Push the long end in first.",
-        "Skyv den lange enden inn først.",
-        "Вставьте длинным концом вперёд.",
-        "Schiebe das lange Ende zuerst hinein."
+        "Take a separate black 5-hole beam.\nPush the long end down through hole 2 from either end.\nStop at the collar.",
+        "Ta en løs svart bjelke med 5 hull.\nSkyv den lange enden ned gjennom hull 2 fra en av endene.\nStopp ved kragen.",
+        "Возьмите отдельную чёрную балку с 5 отверстиями.\nВставьте длинный конец сверху в отверстие 2 от любого края.\nОстановитесь у буртика.",
+        "Nimm einen losen schwarzen Balken mit 5 Löchern.\nSchiebe das lange Ende von oben durch Loch 2 von einem Ende aus.\nSchiebe bis zum Ring."
       ],
-      "parts": "6558-1:1"
+      "parts": "32316-0:1 6558-1:1",
+      "detail": 1
     },
     {
       "text": [
-        "Press the pin into the marked hole.",
-        "Trykk pinnen inn i det merkede hullet.",
-        "Вставьте штифт в отмеченное отверстие.",
-        "Drücke den Stift in das markierte Loch."
+        "On the support, push the black pin down into hole 2 from the free end.",
+        "På støtten skyver du den svarte pinnen ned i hull 2 fra den frie enden.",
+        "Вставьте чёрный штифт сверху в отверстие 2 от свободного конца балки опоры.",
+        "Drücke am Träger den schwarzen Stift von oben in Loch 2 vom freien Ende."
       ],
       "parts": "2780-0:1"
     },
     {
       "text": [
-        "Press the beam onto the pins.",
-        "Trykk bjelken på pinnene.",
-        "Наденьте балку на штифты.",
-        "Drücke den Balken auf die Stifte."
+        "Lower the blue pin into the end hole of the support.\nPress the short end of the beam onto the black pin.",
+        "Senk den blå pinnen ned i endehullet på støtten.\nTrykk den korte enden av bjelken ned på den svarte pinnen.",
+        "Опустите синий штифт в крайнее отверстие опоры.\nНажмите на короткий конец балки, чтобы он сел на чёрный штифт.",
+        "Senke den blauen Stift ins letzte Loch des Trägers.\nDrücke das kurze Balkenende auf den schwarzen Stift."
       ],
-      "parts": "32316-0:1"
+      "parts": ""
     },
     {
       "text": [
@@ -1631,30 +1639,33 @@
     },
     {
       "text": [
-        "Push the cross end into the cross hole.",
-        "Skyv kryssenden inn i krysshullet.",
-        "Вставьте крестовой конец в крестовое отверстие.",
-        "Schiebe das Kreuzende in das Kreuzloch."
+        "Slide the red axles into the cross holes.\nLeave half a stud sticking out on each side.",
+        "Skyv de røde akslingene inn i krysshullene.\nLa en halv knott stikke ut på hver side.",
+        "Вставьте красные оси в крестообразные отверстия.\nОставьте с каждой стороны по половине модуля.",
+        "Schiebe die roten Achsen in die Kreuzlöcher.\nLass auf beiden Seiten je eine halbe Noppe überstehen."
       ],
-      "parts": "32062-4:2"
+      "parts": "32062-4:2",
+      "detail": 1
     },
     {
       "text": [
-        "Fit both cams with the narrow end up.",
-        "Sett begge kammer med den smale enden opp.",
-        "Установите оба кулачка узким концом вверх.",
-        "Stecke beide Nocken mit der schmalen Seite nach oben auf."
+        "Point the narrow ends up.\nPress each cam’s centre hole onto the inner axle end.",
+        "La de smale endene peke opp.\nTrykk midthullet i hver kam på den indre akselenden.",
+        "Направьте узкие концы вверх.\nНаденьте каждый кулачок центральным отверстием на внутренний конец оси.",
+        "Die schmalen Enden zeigen nach oben.\nDrücke jede Nocke mit dem mittleren Loch auf das innere Achsende."
       ],
-      "parts": "6575-0:2"
+      "parts": "6575-0:2",
+      "detail": 1
     },
     {
       "text": [
-        "Fit the yellow half bushes.",
-        "Sett på de gule halvbøssingene.",
-        "Установите жёлтые полувтулки.",
-        "Setze die gelben Halbbuchsen ein."
+        "Push the yellow half bushes onto the outer ends up to the red connectors.",
+        "Skyv de gule halvforingene inn på ytterendene helt til de røde koblingene.",
+        "Наденьте жёлтые полувтулки на наружные концы до упора в красные соединители.",
+        "Schiebe die gelben Halbbuchsen von außen bis an die roten Verbinder."
       ],
-      "parts": "32123a-14:2"
+      "parts": "32123a-14:2",
+      "detail": 1
     },
     {
       "text": [
@@ -2030,12 +2041,13 @@
     },
     {
       "text": [
-        "Face the ring of small holes outwards.",
-        "Vend ringen med små hull utover.",
-        "Поверните кольцо мелких отверстий наружу.",
-        "Der Ring aus kleinen Löchern zeigt nach außen."
+        "Face the smooth side out and the ribs towards the motor.",
+        "Vend den glatte siden ut og ribbene mot motoren.",
+        "Поверните обод гладкой стороной наружу, рёбрами к мотору.",
+        "Richte die glatte Seite nach außen und die Rippen zum Motor."
       ],
-      "parts": "56145-0:1"
+      "parts": "56145-0:1",
+      "detail": 1
     },
     {
       "text": [
@@ -2067,12 +2079,13 @@
     },
     {
       "text": [
-        "Face the ring of small holes outwards.",
-        "Vend ringen med små hull utover.",
-        "Поверните кольцо мелких отверстий наружу.",
-        "Der Ring aus kleinen Löchern zeigt nach außen."
+        "Face the smooth side out and the ribs towards the motor.",
+        "Vend den glatte siden ut og ribbene mot motoren.",
+        "Поверните обод гладкой стороной наружу, рёбрами к мотору.",
+        "Richte die glatte Seite nach außen und die Rippen zum Motor."
       ],
-      "parts": "56145-0:1"
+      "parts": "56145-0:1",
+      "detail": 1
     },
     {
       "text": [
@@ -2163,10 +2176,10 @@
     },
     {
       "text": [
-        "Centre the chute and load two cards.\nPress the centre button.\nTurn no more than 8° either way.",
-        "Rett opp kortsjakten og legg i to kort.\nTrykk på midtknappen.\nDrei høyst 8° hver vei.",
-        "Выровняйте лоток и вложите две карты.\nНажмите центральную кнопку.\nПоворачивайте не более чем на 8° в каждую сторону.",
-        "Stelle die Rutsche gerade und lege zwei Karten ein.\nDrücke die Mitteltaste.\nSchwenke höchstens 8° zu jeder Seite."
+        "Centre the chute and load two cards.\nPress the centre button.\nTo skip, hold the touch sensor through the pause until the next turn starts.",
+        "Rett opp kortsjakten og legg i to kort.\nTrykk på midtknappen.\nFor å stå over, hold trykksensoren inne gjennom pausen til neste dreining starter.",
+        "Выровняйте лоток и вложите две карты.\nНажмите центральную кнопку.\nЧтобы пропустить ход, держите датчик касания нажатым всю паузу до начала следующего поворота.",
+        "Stelle die Rutsche gerade und lege zwei Karten ein.\nDrücke die Mitteltaste.\nZum Aussetzen halte den Berührungssensor über die Pause bis zum nächsten Schwenk gedrückt."
       ],
       "parts": ""
     },

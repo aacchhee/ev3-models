@@ -2,13 +2,13 @@
 
 [EV3 Robots and More](https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-card-dispenser/) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) · [LDraw](../../ldraw/AUTHORS.md)
 
-Original design by EV3 Robots and More. Redrawn by Brick Studio with a raised colour sensor, an open shaft hole and new cable routes. CC BY-NC-SA 4.0. Parts from LDraw.org, CC BY 2.0 and 4.0.
+© 2018 EV3 Robots and More · Redrawn by Brick Studio. We left the shaft hole open, raised the colour sensor, moved the 7-hole beam back and rerouted the cables. Parts from LDraw.org, CC BY 2.0 and 4.0. · CC BY-NC-SA 4.0
 
-Originalmodell av EV3 Robots and More. Tegnet på nytt av Brick Studio med hevet fargesensor, åpent akselhull og nye kabelføringer. CC BY-NC-SA 4.0. Deler fra LDraw.org, CC BY 2.0 og 4.0.
+© 2018 EV3 Robots and More · Tegnet på nytt av Brick Studio. Vi lot akselhullet stå åpent, hevet fargesensoren, flyttet bjelken med 7 hull bakover og la kablene på nytt. Deler fra LDraw.org, CC BY 2.0 og 4.0. · CC BY-NC-SA 4.0
 
-Оригинал EV3 Robots and More. Brick Studio перерисовала модель, подняла датчик цвета, освободила отверстие для оси и проложила кабели. CC BY-NC-SA 4.0. Детали LDraw.org, CC BY 2.0 и 4.0.
+© 2018 EV3 Robots and More · Рисунки выполнены заново в Brick Studio. Мы оставили отверстие для оси свободным, подняли датчик цвета, сдвинули балку с 7 отверстиями назад и изменили прокладку кабелей. Детали LDraw.org, CC BY 2.0 и 4.0. · CC BY-NC-SA 4.0
 
-Original von EV3 Robots and More. Von Brick Studio mit höherem Farbsensor, freiem Achsloch und neuen Kabelwegen neu gezeichnet. CC BY-NC-SA 4.0. Teile von LDraw.org, CC BY 2.0 und 4.0.
+© 2018 EV3 Robots and More · Neu gezeichnet von Brick Studio. Wir ließen das Achsloch frei, setzten den Farbsensor höher, verschoben den Balken mit 7 Löchern nach hinten und verlegten die Kabel neu. Teile von LDraw.org, CC BY 2.0 und 4.0. · CC BY-NC-SA 4.0
 
 C turns the chute. D feeds the cards. Use 1 for colour and 2 for touch.
 
@@ -772,19 +772,19 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 
 **EN**
 
-1. Lower the whole unit onto the pins.
+1. Lower the panel’s two pins into the marked holes.
 
 **NB**
 
-1. Senk hele enheten ned på pinnene.
+1. Senk de to pinnene på panelet ned i de merkede hullene.
 
 **RU**
 
-1. Опустите весь узел на штифты.
+1. Опустите два штифта панели в отмеченные отверстия.
 
 **DE**
 
-1. Setze die ganze Einheit auf die Stifte.
+1. Senke die beiden Stifte der Verkleidung in die markierten Löcher.
 
 ### 39 / 237
 
@@ -872,23 +872,27 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 
 **EN**
 
-1. Lower the blue pin into the red beam.
-2. The panel can still turn.
+1. Start at the corner by the panels from step 38.
+2. Lower the blue pin into hole 3 of the black end beam.
+3. The panel can still turn.
 
 **NB**
 
-1. Sett den blå pinnen ned i den røde bjelken.
-2. Panelet kan fortsatt dreie.
+1. Start ved hjørnet nær panelene fra trinn 38.
+2. Senk den blå pinnen ned i hull 3 på den svarte endebjelken.
+3. Panelet kan fortsatt dreie.
 
 **RU**
 
-1. Вставьте синий штифт в красную балку.
-2. Панель остаётся подвижной.
+1. Начните с угла у панелей из шага 38.
+2. Опустите синий штифт в отверстие 3 чёрной торцевой балки.
+3. Панель может поворачиваться.
 
 **DE**
 
-1. Stecke den blauen Stift in den roten Balken.
-2. Die Verkleidung kann sich noch drehen.
+1. Beginne an der Ecke bei den Verkleidungen aus Schritt 38.
+2. Senke den blauen Stift in Loch 3 des schwarzen Querbalkens.
+3. Die Verkleidung bleibt drehbar.
 
 ### 44 / 237
 
@@ -1864,19 +1868,23 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 
 **EN**
 
-1. Push the cross end into the cross hole.
+1. Push both red axles into the cross holes.
+2. Leave 1 stud sticking out on the side you push from.
 
 **NB**
 
-1. Skyv kryssenden inn i krysshullet.
+1. Skyv begge de røde akslingene inn i krysshullene.
+2. La 1 knott stikke ut på siden du skyver fra.
 
 **RU**
 
-1. Вставьте крестовой конец в крестовое отверстие.
+1. Вставьте обе красные оси в крестообразные отверстия.
+2. Со стороны, откуда вставляете, оставьте выступ длиной 1 модуль.
 
 **DE**
 
-1. Schiebe das Kreuzende in das Kreuzloch.
+1. Schiebe beide roten Achsen in die Kreuzlöcher.
+2. Lass auf der Seite, von der du schiebst, 1 Noppe überstehen.
 
 ### 92 / 237
 
@@ -1885,22 +1893,22 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 **EN**
 
 1. Point the white tooth down.
-2. Tilt the red one towards the exit.
+2. Point the red tip down and back towards the bend.
 
 **NB**
 
-1. Vend den hvite tannen ned.
-2. Vipp den røde mot utløpet.
+1. La den hvite tannen peke ned.
+2. La den røde spissen peke ned og bakover mot knekken.
 
 **RU**
 
 1. Направьте белый зубец вниз.
-2. Красный наклоните к выходу.
+2. Направьте красный кончик вниз и назад, к изгибу балки.
 
 **DE**
 
-1. Richte den weißen Zahn nach unten.
-2. Neige den roten zum Auswurf.
+1. Die weiße Spitze zeigt nach unten.
+2. Die rote Spitze zeigt nach unten und zurück zum Knick.
 
 ### 93 / 237
 
@@ -1988,19 +1996,23 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 
 **EN**
 
-1. Push the cross end into the cross hole.
+1. Push the red axle into the cross hole.
+2. Leave 1 stud sticking out on the side you push from.
 
 **NB**
 
-1. Skyv kryssenden inn i krysshullet.
+1. Skyv den røde akslingen inn i krysshullet.
+2. La 1 knott stikke ut på siden du skyver fra.
 
 **RU**
 
-1. Вставьте крестовой конец в крестовое отверстие.
+1. Вставьте красную ось в крестообразное отверстие.
+2. Со стороны, откуда вставляете, оставьте выступ длиной 1 модуль.
 
 **DE**
 
-1. Schiebe das Kreuzende in das Kreuzloch.
+1. Schiebe die rote Achse ins Kreuzloch.
+2. Lass auf der Seite, von der du schiebst, 1 Noppe überstehen.
 
 ### 98 / 237
 
@@ -2108,19 +2120,23 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 
 **EN**
 
-1. Push the cross end into the cross hole.
+1. Push both red axles into the cross holes.
+2. Leave 1 stud sticking out on the side you push from.
 
 **NB**
 
-1. Skyv kryssenden inn i krysshullet.
+1. Skyv begge de røde akslingene inn i krysshullene.
+2. La 1 knott stikke ut på siden du skyver fra.
 
 **RU**
 
-1. Вставьте крестовой конец в крестовое отверстие.
+1. Вставьте обе красные оси в крестообразные отверстия.
+2. Со стороны, откуда вставляете, оставьте выступ длиной 1 модуль.
 
 **DE**
 
-1. Schiebe das Kreuzende in das Kreuzloch.
+1. Schiebe beide roten Achsen in die Kreuzlöcher.
+2. Lass auf der Seite, von der du schiebst, 1 Noppe überstehen.
 
 ### 104 / 237
 
@@ -2129,22 +2145,22 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 **EN**
 
 1. Point the white tooth down.
-2. Tilt the red one towards the exit.
+2. Point the red tip down and back towards the bend.
 
 **NB**
 
-1. Vend den hvite tannen ned.
-2. Vipp den røde mot utløpet.
+1. La den hvite tannen peke ned.
+2. La den røde spissen peke ned og bakover mot knekken.
 
 **RU**
 
 1. Направьте белый зубец вниз.
-2. Красный наклоните к выходу.
+2. Направьте красный кончик вниз и назад, к изгибу балки.
 
 **DE**
 
-1. Richte den weißen Zahn nach unten.
-2. Neige den roten zum Auswurf.
+1. Die weiße Spitze zeigt nach unten.
+2. Die rote Spitze zeigt nach unten und zurück zum Knick.
 
 ### 105 / 237
 
@@ -2232,19 +2248,23 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 
 **EN**
 
-1. Push the cross end into the cross hole.
+1. Push the red axle into the cross hole.
+2. Leave 1 stud sticking out on the side you push from.
 
 **NB**
 
-1. Skyv kryssenden inn i krysshullet.
+1. Skyv den røde akslingen inn i krysshullet.
+2. La 1 knott stikke ut på siden du skyver fra.
 
 **RU**
 
-1. Вставьте крестовой конец в крестовое отверстие.
+1. Вставьте красную ось в крестообразное отверстие.
+2. Со стороны, откуда вставляете, оставьте выступ длиной 1 модуль.
 
 **DE**
 
-1. Schiebe das Kreuzende in das Kreuzloch.
+1. Schiebe die rote Achse ins Kreuzloch.
+2. Lass auf der Seite, von der du schiebst, 1 Noppe überstehen.
 
 ### 110 / 237
 
@@ -2696,19 +2716,23 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 
 **EN**
 
-1. Push the short end in first.
+1. Push both long ends up from below until the collars touch the red pieces.
+2. Leave 1 stud above and 1 below.
 
 **NB**
 
-1. Skyv den korte enden inn først.
+1. Skyv begge de lange endene opp nedenfra til kragene møter de røde delene.
+2. La 1 knott stikke opp og 1 ned.
 
 **RU**
 
-1. Вставьте коротким концом вперёд.
+1. Вставьте оба штифта длинными концами снизу до упора буртиков в красные детали.
+2. Сверху и снизу должно выступать по 1 модулю.
 
 **DE**
 
-1. Schiebe das kurze Ende zuerst hinein.
+1. Schiebe beide langen Enden von unten ein, bis die Ringe an den roten Teilen anliegen.
+2. Oben und unten steht je 1 Noppe über.
 
 ### 133 / 237
 
@@ -3092,19 +3116,27 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 
 **EN**
 
-1. Push the long end in first.
+1. Take a separate black 5-hole beam.
+2. Push the long end down through hole 2 from either end.
+3. Stop at the collar.
 
 **NB**
 
-1. Skyv den lange enden inn først.
+1. Ta en løs svart bjelke med 5 hull.
+2. Skyv den lange enden ned gjennom hull 2 fra en av endene.
+3. Stopp ved kragen.
 
 **RU**
 
-1. Вставьте длинным концом вперёд.
+1. Возьмите отдельную чёрную балку с 5 отверстиями.
+2. Вставьте длинный конец сверху в отверстие 2 от любого края.
+3. Остановитесь у буртика.
 
 **DE**
 
-1. Schiebe das lange Ende zuerst hinein.
+1. Nimm einen losen schwarzen Balken mit 5 Löchern.
+2. Schiebe das lange Ende von oben durch Loch 2 von einem Ende aus.
+3. Schiebe bis zum Ring.
 
 ### 152 / 237
 
@@ -3112,19 +3144,19 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 
 **EN**
 
-1. Press the pin into the marked hole.
+1. On the support, push the black pin down into hole 2 from the free end.
 
 **NB**
 
-1. Trykk pinnen inn i det merkede hullet.
+1. På støtten skyver du den svarte pinnen ned i hull 2 fra den frie enden.
 
 **RU**
 
-1. Вставьте штифт в отмеченное отверстие.
+1. Вставьте чёрный штифт сверху в отверстие 2 от свободного конца балки опоры.
 
 **DE**
 
-1. Drücke den Stift in das markierte Loch.
+1. Drücke am Träger den schwarzen Stift von oben in Loch 2 vom freien Ende.
 
 ### 153 / 237
 
@@ -3132,19 +3164,23 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 
 **EN**
 
-1. Press the beam onto the pins.
+1. Lower the blue pin into the end hole of the support.
+2. Press the short end of the beam onto the black pin.
 
 **NB**
 
-1. Trykk bjelken på pinnene.
+1. Senk den blå pinnen ned i endehullet på støtten.
+2. Trykk den korte enden av bjelken ned på den svarte pinnen.
 
 **RU**
 
-1. Наденьте балку на штифты.
+1. Опустите синий штифт в крайнее отверстие опоры.
+2. Нажмите на короткий конец балки, чтобы он сел на чёрный штифт.
 
 **DE**
 
-1. Drücke den Balken auf die Stifte.
+1. Senke den blauen Stift ins letzte Loch des Trägers.
+2. Drücke das kurze Balkenende auf den schwarzen Stift.
 
 ### 154 / 237
 
@@ -3600,19 +3636,23 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 
 **EN**
 
-1. Push the cross end into the cross hole.
+1. Slide the red axles into the cross holes.
+2. Leave half a stud sticking out on each side.
 
 **NB**
 
-1. Skyv kryssenden inn i krysshullet.
+1. Skyv de røde akslingene inn i krysshullene.
+2. La en halv knott stikke ut på hver side.
 
 **RU**
 
-1. Вставьте крестовой конец в крестовое отверстие.
+1. Вставьте красные оси в крестообразные отверстия.
+2. Оставьте с каждой стороны по половине модуля.
 
 **DE**
 
-1. Schiebe das Kreuzende in das Kreuzloch.
+1. Schiebe die roten Achsen in die Kreuzlöcher.
+2. Lass auf beiden Seiten je eine halbe Noppe überstehen.
 
 ### 177 / 237
 
@@ -3620,19 +3660,23 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 
 **EN**
 
-1. Fit both cams with the narrow end up.
+1. Point the narrow ends up.
+2. Press each cam’s centre hole onto the inner axle end.
 
 **NB**
 
-1. Sett begge kammer med den smale enden opp.
+1. La de smale endene peke opp.
+2. Trykk midthullet i hver kam på den indre akselenden.
 
 **RU**
 
-1. Установите оба кулачка узким концом вверх.
+1. Направьте узкие концы вверх.
+2. Наденьте каждый кулачок центральным отверстием на внутренний конец оси.
 
 **DE**
 
-1. Stecke beide Nocken mit der schmalen Seite nach oben auf.
+1. Die schmalen Enden zeigen nach oben.
+2. Drücke jede Nocke mit dem mittleren Loch auf das innere Achsende.
 
 ### 178 / 237
 
@@ -3640,19 +3684,19 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 
 **EN**
 
-1. Fit the yellow half bushes.
+1. Push the yellow half bushes onto the outer ends up to the red connectors.
 
 **NB**
 
-1. Sett på de gule halvbøssingene.
+1. Skyv de gule halvforingene inn på ytterendene helt til de røde koblingene.
 
 **RU**
 
-1. Установите жёлтые полувтулки.
+1. Наденьте жёлтые полувтулки на наружные концы до упора в красные соединители.
 
 **DE**
 
-1. Setze die gelben Halbbuchsen ein.
+1. Schiebe die gelben Halbbuchsen von außen bis an die roten Verbinder.
 
 ### 179 / 237
 
@@ -4500,19 +4544,19 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 
 **EN**
 
-1. Face the ring of small holes outwards.
+1. Face the smooth side out and the ribs towards the motor.
 
 **NB**
 
-1. Vend ringen med små hull utover.
+1. Vend den glatte siden ut og ribbene mot motoren.
 
 **RU**
 
-1. Поверните кольцо мелких отверстий наружу.
+1. Поверните обод гладкой стороной наружу, рёбрами к мотору.
 
 **DE**
 
-1. Der Ring aus kleinen Löchern zeigt nach außen.
+1. Richte die glatte Seite nach außen und die Rippen zum Motor.
 
 ### 221 / 237
 
@@ -4580,19 +4624,19 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 
 **EN**
 
-1. Face the ring of small holes outwards.
+1. Face the smooth side out and the ribs towards the motor.
 
 **NB**
 
-1. Vend ringen med små hull utover.
+1. Vend den glatte siden ut og ribbene mot motoren.
 
 **RU**
 
-1. Поверните кольцо мелких отверстий наружу.
+1. Поверните обод гладкой стороной наружу, рёбрами к мотору.
 
 **DE**
 
-1. Der Ring aus kleinen Löchern zeigt nach außen.
+1. Richte die glatte Seite nach außen und die Rippen zum Motor.
 
 ### 225 / 237
 
@@ -4810,25 +4854,25 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 
 1. Centre the chute and load two cards.
 2. Press the centre button.
-3. Turn no more than 8° either way.
+3. To skip, hold the touch sensor through the pause until the next turn starts.
 
 **NB**
 
 1. Rett opp kortsjakten og legg i to kort.
 2. Trykk på midtknappen.
-3. Drei høyst 8° hver vei.
+3. For å stå over, hold trykksensoren inne gjennom pausen til neste dreining starter.
 
 **RU**
 
 1. Выровняйте лоток и вложите две карты.
 2. Нажмите центральную кнопку.
-3. Поворачивайте не более чем на 8° в каждую сторону.
+3. Чтобы пропустить ход, держите датчик касания нажатым всю паузу до начала следующего поворота.
 
 **DE**
 
 1. Stelle die Rutsche gerade und lege zwei Karten ein.
 2. Drücke die Mitteltaste.
-3. Schwenke höchstens 8° zu jeder Seite.
+3. Zum Aussetzen halte den Berührungssensor über die Pause bis zum nächsten Schwenk gedrückt.
 
 ## Change the batteries · Bytt batterier · Замена батареек · Batterien wechseln
 
