@@ -1246,10 +1246,10 @@ for letter in ("", "a"):
 
 # Change the batteries: our own steps, with the fewest parts to take off. The lid is underneath and nothing covers it.
 # The carriage only lies on the red beams, so it comes off before the printer is tipped.
-FINISHED, LAST = len(STEPS), len(STEPS)+5
+FINISHED, LAST = len(STEPS), len(STEPS)+6
 EXTRA = [(FINISHED+1, ["Change the batteries", "Bytt batterier", "Замена батареек", "Batterien wechseln"])]
 CARRIAGE, LINK = range(carriage, block), block-1  # The link hangs on the carriage.
-GONE = [(FINISHED+2, LAST, ["pen", "paper"]), (FINISHED+4, FINISHED+4, CARRIAGE)]
+GONE = [(FINISHED+2, LAST, ["pen", "paper"]), (FINISHED+4, FINISHED+5, CARRIAGE)]
 stage(59, 59,
       "Follow these steps only to change AA batteries. The rechargeable battery is charged in the finished robot. Switch off the EV3, all cables stay plugged in. Pull the pen straight up and take out the paper.",
       "Følg disse trinnene bare når du skal bytte AA-batterier. Det oppladbare batteriet lades i den ferdige roboten. Slå av EV3, alle kablene blir sittende. Trekk tusjen rett opp og ta ut papiret.",
@@ -1275,12 +1275,28 @@ pull(0, -150, 0, CARRIAGE)
 for x in (-130, 10):
     arrow((x, -136, -20), (x, -220, -20))
 stage(59, 59,
-      "Tip the robot onto its gear side, so that the EV3 is on top, and hold it. Now the battery lid faces you. Open it and put in six new AA batteries, or the rechargeable battery. Close it.",
-      "Vipp roboten over på siden med tannhjulene, slik at EV3 er øverst, og hold den. Nå vender batterilokket mot deg. Åpne det, og sett i seks nye AA-batterier eller det oppladbare batteriet. Lukk igjen.",
-      "Положите робота на сторону с шестернями, чтобы EV3 был сверху, и придерживайте его. Теперь крышка батарейного отсека обращена к вам. Откройте её и вставьте шесть новых батареек AA или аккумулятор. Закройте отсек.",
-      "Kippe den Roboter auf die Seite mit den Zahnrädern, sodass der EV3 oben ist, und halte ihn fest. Jetzt zeigt der Batteriedeckel zu dir. Öffne ihn und setze sechs neue AA-Batterien oder den Akku ein. Schließe das Fach.",
-      [.25, .85, -.45, 1, 0, 0])
+      f"Tip the robot onto its gear side, so that the EV3 is on top. It does not stand like this by itself. Hold it until step {LAST}.",
+      f"Vipp roboten over på siden med tannhjulene, slik at EV3 er øverst. Den står ikke støtt slik. Hold den til trinn {LAST}.",
+      f"Положите робота на сторону с шестернями, чтобы EV3 был сверху. Сам он так не стоит. Придерживайте его до шага {LAST}.",
+      f"Kippe den Roboter auf die Seite mit den Zahnrädern, sodass der EV3 oben ist. So steht er nicht von allein. Halte ihn bis Schritt {LAST} fest.",
+      [.3, -.35, -.9])
 show(block)
+arc(0, -40, -250, 330, 150, 40, lambda a: (cos(a), -sin(a), 0))
+TIPPED = [.25, .85, -.45, 1, 0, 0]  # The gear side is down.
+DETAILS[len(STEPS)] = [(TIPPED, range(count()), count(), count())]
+show(block, label=f"{len(STEPS)}a")
+stage(59, 59,
+      "Press the two tabs beside the loudspeaker and take the battery lid off. Put in six new AA batteries, or the rechargeable battery. Put the lid back on. The rechargeable battery needs no lid.",
+      "Klem på de to tappene ved høyttaleren, og ta batterilokket av. Sett i seks nye AA-batterier eller det oppladbare batteriet. Sett lokket på igjen. Det oppladbare batteriet trenger ikke lokk.",
+      "Нажмите на два язычка у динамика и снимите крышку батарейного отсека. Вставьте шесть новых батареек AA или аккумулятор. Верните крышку на место. Аккумулятору крышка не нужна.",
+      "Drücke auf die zwei Laschen am Lautsprecher und nimm den Batteriedeckel ab. Setze sechs neue AA-Batterien oder den Akku ein. Setze den Deckel wieder auf. Der Akku braucht keinen Deckel.", [.35, .62, -.7, 1, 0, 0])
+show(block)
+LID = {f"{len(STEPS)}": (block, 130)}
+ZOOM[f"{len(STEPS)}"] = 70
+# The closed EV3 on its own. The two tabs are on the side of the loudspeaker, which faces the robot.
+DETAILS[len(STEPS)] = [([-.6, .75, -.35, 1, 0, 0], [block-1], count(), count())]
+show(block, label=f"{len(STEPS)}a")
+ARROWS[f"{len(STEPS)}a"] = [((170, 122, z), (251, 122, z)) for z in (-210, -110)]
 stage(59, 59,
       f"Put everything back in reverse order. Stand the robot on its feet. Set the carriage on the red beams and snap the link onto the crank, as in step {CARRIAGE_ON}. Slide in the paper and set the pen as in step {PEN_SET}.",
       f"Sett alt på plass igjen i omvendt rekkefølge. Still roboten på beina. Sett vognen på de røde bjelkene og klikk staget på sveiven, som i trinn {CARRIAGE_ON}. Skyv inn papiret og still tusjen som i trinn {PEN_SET}.",
