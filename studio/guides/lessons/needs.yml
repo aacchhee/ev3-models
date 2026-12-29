@@ -145,6 +145,8 @@ four-wheel-sumo:
     - ["Most frame parts are in Core 45544 + Expansion 45560 or 2 Core Sets. See steps 3 and 23 for substitutes.", "De fleste rammedelene finnes i grunnsett 45544 + utvidelsessett 45560 eller 2 grunnsett. Se alternativer i trinn 3 og 23.", "Большинство деталей рамы есть в наборах 45544 и 45560 или в двух базовых. Замены показаны на шагах 3 и 23.", "Die meisten Rahmenteile findest du im Basis-Set 45544 mit Ergänzungsset 45560 oder in 2 Basis-Sets. Ersatz zeigen die Schritte 3 und 23."]
   wheels:
     - ["4 rims (56145) with 56 mm tyres (55976). Smaller tyres would let the light sensor touch the floor.", "4 felger (56145) med 56 mm dekk (55976). Med mindre dekk ville lyssensoren ta i gulvet.", "4 диска (56145) с шинами диаметром 56 мм (55976). С шинами меньшего диаметра датчик света заденет пол.", "4 Felgen (56145) mit 56-mm-Reifen (55976). Bei kleineren Reifen würde der Lichtsensor den Boden berühren."]
+  cables:
+    - ["Leave earlier cables plugged in, even where a drawing leaves them out.", "La kablene du har koblet til før, stå i, også når tegningen ikke viser dem.", "Не отключайте уже подключённые кабели, даже если их нет на рисунке.", "Lass schon angeschlossene Kabel stecken, auch wenn eine Zeichnung sie weglässt."]
   code:
     - ["Use the EV3 brick, colour sensor and ultrasonic sensor. They should fit in the NXT positions by calculation.", "Bruk EV3-kloss, fargesensor og ultralydsensor fra EV3. Etter beregningene passer de der NXT-delene sitter.", "Используйте блок, датчик цвета и ультразвуковой датчик EV3. По расчётам они встанут на места деталей NXT.", "Verwende EV3-Stein, EV3-Farbsensor und EV3-Ultraschallsensor. Rechnerisch passen sie an die Stellen der NXT-Teile."]
 gyro-boy:
