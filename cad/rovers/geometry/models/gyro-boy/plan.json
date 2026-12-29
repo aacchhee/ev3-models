@@ -16049,22 +16049,22 @@
    "text": [
     [
      "Lay A and D against the motors, inside the posts and over the red bars.",
-     "Keep the stand in place, even when hidden, and drape 2 and 3 over the front guide.",
+     "Keep the stand in place, even when hidden, and drape 2 and 3 over the front tread links.",
      "Spread 1 and 4 on the table, clear of the wheels."
     ],
     [
      "Legg A og D inntil motorene, innenfor stolpene og over de røde stengene.",
-     "La stativet stå selv når det er skjult, og legg 2 og 3 over føringen foran.",
+     "La stativet stå selv når det er skjult, og legg 2 og 3 over belteleddene foran.",
      "Legg 1 og 4 ut på bordet, unna hjulene."
     ],
     [
      "Уложите A и D вдоль моторов между стойками, перекинув концы через красные перекладины.",
-     "Не убирайте подставку, даже если её не видно, и перекиньте 2 и 3 через переднюю направляющую.",
+     "Не убирайте подставку, даже если её не видно, и перекиньте 2 и 3 через передние звенья гусеницы.",
      "Разведите 1 и 4 на столе подальше от колёс."
     ],
     [
      "Lege A und D an die Motoren, zwischen die Pfosten und über die roten Stangen.",
-     "Lass den verdeckten Ständer stehen und lege 2 und 3 über die vordere Führung.",
+     "Lass den verdeckten Ständer stehen und lege 2 und 3 über die vorderen Kettenglieder.",
      "Breite 1 und 4 auf dem Tisch aus, weg von den Rädern."
     ]
    ],
@@ -16242,19 +16242,19 @@
    "text": [
     [
      "Connect the gyro to 2 and the touch sensor to 3.",
-     "Keep both loops above the front guide, between cables 1 and 4."
+     "Keep both loops above the front tread links, between cables 1 and 4."
     ],
     [
      "Koble gyrosensoren til 2 og trykksensoren til 3.",
-     "Hold begge løkkene over den fremre føringen mellom kablene 1 og 4."
+     "Hold begge løkkene over belteleddene foran, mellom kablene 1 og 4."
     ],
     [
      "Подключите гиродатчик к 2, датчик касания к 3.",
-     "Расположите обе петли над передней направляющей между кабелями 1 и 4."
+     "Расположите обе петли над передними звеньями гусеницы между кабелями 1 и 4."
     ],
     [
      "Verbinde den Gyrosensor mit 2 und den Berührungssensor mit 3.",
-     "Halte beide Schlaufen über der vorderen Führung zwischen den Kabeln 1 und 4."
+     "Halte beide Schlaufen über den vorderen Kettengliedern zwischen den Kabeln 1 und 4."
     ]
    ],
    "pull": [],
@@ -20581,6 +20581,36 @@
    "3-rest": 0,
    "D-rest": 0,
    "A-rest": 0
+  },
+  "colour-wire": {
+   "A": 0,
+   "D": 0,
+   "2": 0,
+   "3": 0,
+   "4-rest": 0
+  },
+  "range-wire": {
+   "A": 0,
+   "D": 0,
+   "2": 0,
+   "3": 0,
+   "1": 0
+  },
+  "arm-lead": {
+   "A": 0,
+   "D": 0,
+   "2": 0,
+   "3": 0,
+   "1": 0,
+   "4": 0
+  },
+  "park-stand": {
+   "A": 0,
+   "D": 0,
+   "2": 0,
+   "3": 0,
+   "1": 0,
+   "4": 0
   }
  },
  "closeViews": {
