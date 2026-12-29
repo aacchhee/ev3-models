@@ -185,6 +185,8 @@ nxt-driving-base:
     - ["LEGO NXT Education 9797", "LEGO NXT Education 9797", "LEGO NXT Education 9797", "LEGO NXT Education 9797"]
   fit:
     - ["Large EV3 motors do not fit the frame.", "Store EV3-motorer passer ikke i rammen.", "Большие моторы EV3 не помещаются в раму.", "Große EV3-Motoren passen nicht in den Rahmen."]
+  cables:
+    - ["Leave earlier cables plugged in, even where a drawing leaves them out.", "La kablene du har koblet til før, stå i, også når tegningen ikke viser dem.", "Не отключайте уже подключённые кабели, даже если их нет на рисунке.", "Lass schon angeschlossene Kabel stecken, auch wenn eine Zeichnung sie weglässt."]
   code:
     - ["Fit the EV3 brick in place of the NXT brick in steps 35–36.", "Monter EV3-klossen i stedet for NXT-klossen i trinn 35–36.", "На шагах 35–36 установите блок EV3 вместо блока NXT.", "Setze in den Schritten 35–36 den EV3-Stein anstelle des NXT-Steins ein."]
   details:
