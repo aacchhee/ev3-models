@@ -326,4 +326,4 @@ egg-decorator-core: ["Egg Decorator Core", "Eggdekoratør Core", "Раскрас
 ev3ram-clock-2: ["EV3 Clock 2.0", "EV3 Klokke 2.0", "EV3 Часы 2.0", "EV3 Uhr 2.0"]
 wireClockTwoA: ["Minute hand", "Minuttviser", "Минутная стрелка", "Minutenzeiger"]
 wireClockTwoB: ["Hour hand", "Timeviser", "Часовая стрелка", "Stundenzeiger"]
-wireClockTwo1: ["Switch", "Bryter", "Кнопка", "Taster"]
+wireClockTwo1: ["Touch sensor", "Trykksensor", "Датчик касания", "Berührungssensor"]

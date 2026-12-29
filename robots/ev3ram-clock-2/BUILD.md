@@ -2,13 +2,13 @@
 
 [EV3 Robots and More](https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-clock-2-0/) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) · [LDraw](../../ldraw/AUTHORS.md)
 
-Design by EV3 Robots and More. Redrawn by Brick Studio. Bracket moved one hole left, longer pins and four feet added. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).
+Design by EV3 Robots and More · © 2017 EV3 Robots and More · Redrawn by Brick Studio with the bracket one hole further left, longer pins and four feet · LDraw.org (CC BY 2.0 and 4.0) · CC BY-NC-SA 4.0
 
-Modell av EV3 Robots and More. Tegnet på nytt av Brick Studio. Festet er flyttet ett hull til venstre. Lengre stifter og fire føtter er lagt til. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).
+Design av EV3 Robots and More · © 2017 EV3 Robots and More · Tegnet på nytt av Brick Studio med festet ett hull lenger til venstre, lengre stifter og fire føtter · LDraw.org (CC BY 2.0 og 4.0) · CC BY-NC-SA 4.0
 
-Модель EV3 Robots and More. Новые иллюстрации Brick Studio. Крепление сдвинуто на одно отверстие влево. Установлены длинные штифты и четыре опоры. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).
+Автор модели EV3 Robots and More · © 2017 EV3 Robots and More · Перерисовано Brick Studio. Крепление сдвинуто на одно отверстие влево, штифты длиннее, добавлены четыре опоры · LDraw.org (CC BY 2.0 и 4.0) · CC BY-NC-SA 4.0
 
-Modell von EV3 Robots and More. Neu gezeichnet von Brick Studio. Halter um ein Loch nach links versetzt, längere Stifte und vier Füße ergänzt. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).
+Entwurf von EV3 Robots and More · © 2017 EV3 Robots and More · Neu gezeichnet von Brick Studio mit dem Halter ein Loch weiter links, längeren Stiften und vier Füßen · LDraw.org (CC BY 2.0 und 4.0) · CC BY-NC-SA 4.0
 
 Start with both hands at twelve. Press the centre button for a 50-second run.
 
@@ -116,7 +116,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **DE**
 
-1. 1 × Träger 7L
+1. 1 × Balken 7L
 
 ### 6 / 224
 
@@ -216,7 +216,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **DE**
 
-1. 1 × Träger 5L
+1. 1 × Balken 5L
 
 ### 11 / 224
 
@@ -256,7 +256,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **DE**
 
-1. 1 × Träger 5L
+1. 1 × Balken 5L
 
 ### 13 / 224
 
@@ -316,7 +316,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **DE**
 
-1. 1 × Träger 5L
+1. 1 × Balken 5L
 
 ### 16 / 224
 
@@ -336,7 +336,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **DE**
 
-1. 1 × Träger 3L
+1. 1 × Balken 3L
 
 ### 17 / 224
 
@@ -376,7 +376,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **DE**
 
-1. 1 × Träger 3L
+1. 1 × Balken 3L
 
 ### 19 / 224
 
@@ -488,7 +488,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **NB**
 
-1. 1 × Aksel 8L med stopp
+1. 1 × Aksling 8L med stopp
 
 **RU**
 
@@ -528,7 +528,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **NB**
 
-1. 1 × Snekkeskrue 2L
+1. 1 × Snekke 2L
 
 **RU**
 
@@ -628,15 +628,15 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **NB**
 
-1. Skyv inn akslingen på 7. La fire hull stikke ut på denne siden og to på den andre.
+1. Skyv inn 7L-akslingen. La fire hull stikke ut på denne siden og to på den andre.
 
 **RU**
 
-1. Вставьте ось длиной 7. Оставьте четыре деления с этой стороны и два с другой.
+1. Вставьте ось 7L. Оставьте четыре деления с этой стороны и два с другой.
 
 **DE**
 
-1. Schiebe die 7er-Achse ein. Lass hier vier und auf der anderen Seite zwei Lochbreiten frei.
+1. Schiebe die 7L-Achse ein. Lass hier vier und auf der anderen Seite zwei Lochbreiten frei.
 
 ### 32 / 224
 
@@ -716,7 +716,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **DE**
 
-1. 1 × Träger 9L
+1. 1 × Balken 9L
 
 ### 36 / 224
 
@@ -768,7 +768,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **NB**
 
-1. 1 × Aksel 8L med stopp
+1. 1 × Aksling 8L med stopp
 
 **RU**
 
@@ -808,7 +808,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **NB**
 
-1. 1 × Snekkeskrue 2L
+1. 1 × Snekke 2L
 
 **RU**
 
@@ -948,11 +948,11 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **NB**
 
-1. Hold den røde blokken i rammen til de to akslingene låser den.
+1. Hold den røde klossen i rammen til de to akslingene låser den.
 
 **RU**
 
-1. Держите красный блок в рамке до установки двух осей.
+1. Держите красный блок в раме до установки двух осей.
 
 **DE**
 
@@ -968,11 +968,11 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **NB**
 
-1. Hold den røde blokken i rammen til de to akslingene låser den.
+1. Hold den røde klossen i rammen til de to akslingene låser den.
 
 **RU**
 
-1. Держите красный блок в рамке до установки двух осей.
+1. Держите красный блок в раме до установки двух осей.
 
 **DE**
 
@@ -988,11 +988,11 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **NB**
 
-1. Hold den røde blokken i rammen til de to akslingene låser den.
+1. Hold den røde klossen i rammen til de to akslingene låser den.
 
 **RU**
 
-1. Держите красный блок в рамке до установки двух осей.
+1. Держите красный блок в раме до установки двух осей.
 
 **DE**
 
@@ -1008,7 +1008,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **NB**
 
-1. 1 × Aksel 5L
+1. 1 × Aksling 5L
 
 **RU**
 
@@ -1028,7 +1028,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **NB**
 
-1. Sett den andre 5L-akselen parallelt med den første. La midthullet være åpent for 7L-akselen.
+1. Sett den andre 5L-akslingen parallelt med den første. La midthullet være åpent for 7L-akslingen.
 
 **RU**
 
@@ -1096,7 +1096,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **DE**
 
-1. 1 × L-Träger 3 × 5
+1. 1 × L-Balken 3 × 5
 
 ### 55 / 224
 
@@ -1196,7 +1196,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **DE**
 
-1. 1 × Träger 7L
+1. 1 × Balken 7L
 
 ### 60 / 224
 
@@ -1236,7 +1236,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **DE**
 
-1. 1 × Träger 5L
+1. 1 × Balken 5L
 
 ### 62 / 224
 
@@ -1256,7 +1256,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **DE**
 
-1. 1 × Träger 7L
+1. 1 × Balken 7L
 
 ### 63 / 224
 
@@ -1328,7 +1328,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **NB**
 
-1. 1 × Aksel 2L med spor
+1. 1 × Aksling 2L med spor
 
 **RU**
 
@@ -1368,7 +1368,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **NB**
 
-1. 1 × Aksel 2L med spor
+1. 1 × Aksling 2L med spor
 
 **RU**
 
@@ -1428,15 +1428,15 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **NB**
 
-1. Skyv den røde klossen på akslingen på 7. Rett inn begge stiftene. Drei snekken til den griper inn.
+1. Skyv den røde klossen på 7L-akslingen. Rett inn begge stiftene. Drei snekken til den griper inn.
 
 **RU**
 
-1. Наденьте красный блок на ось длиной 7. Совместите оба штифта с отверстиями. Поверните червяк до зацепления.
+1. Наденьте красный блок на ось 7L. Совместите оба штифта с отверстиями. Поверните червяк до зацепления.
 
 **DE**
 
-1. Schiebe den roten Block auf die 7er-Achse. Richte beide Stifte aus. Drehe die Schnecke, bis sie eingreift.
+1. Schiebe den roten Block auf die 7L-Achse. Richte beide Stifte aus. Drehe die Schnecke, bis sie eingreift.
 
 ### 72 / 224
 
@@ -1456,7 +1456,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **DE**
 
-1. 1 × L-Träger 3 × 5
+1. 1 × L-Balken 3 × 5
 
 ### 73 / 224
 
@@ -1496,7 +1496,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **DE**
 
-1. 1 × L-Träger 3 × 5
+1. 1 × L-Balken 3 × 5
 
 ### 75 / 224
 
@@ -1888,7 +1888,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **NB**
 
-1. 2 × Aksel 2L med spor
+1. 2 × Aksling 2L med spor
 
 **RU**
 
@@ -1916,7 +1916,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **DE**
 
-1. 1 × Träger 5L
+1. 1 × Balken 5L
 
 ### 96 / 224
 
@@ -2016,7 +2016,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **DE**
 
-1. 1 × Träger 7L
+1. 1 × Balken 7L
 
 ### 101 / 224
 
@@ -2068,7 +2068,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **NB**
 
-1. 1 × Aksel 2L med spor
+1. 1 × Aksling 2L med spor
 
 **RU**
 
@@ -2248,7 +2248,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **NB**
 
-1. 1 × Aksel 3L
+1. 1 × Aksling 3L
 
 **RU**
 
@@ -2368,7 +2368,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **NB**
 
-1. Skyv motorenheten på akslingen gjennom vinkelhjulet og tre hylser. Trykk inn begge svarte stiftene.
+1. Skyv motorenheten på akslingen gjennom det koniske tannhjulet og tre hylser. Trykk inn begge svarte stiftene.
 
 **RU**
 
@@ -2416,7 +2416,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **DE**
 
-1. 1 × Träger 3L
+1. 1 × Balken 3L
 
 ### 121 / 224
 
@@ -2436,7 +2436,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **DE**
 
-1. 1 × Träger 3L
+1. 1 × Balken 3L
 
 ### 122 / 224
 
@@ -2476,7 +2476,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **DE**
 
-1. 1 × Doppelwinkelträger 3 × 3,8 × 7
+1. 1 × Doppelwinkelbalken 3 × 3,8 × 7
 
 ### 124 / 224
 
@@ -2496,7 +2496,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **DE**
 
-1. 1 × Träger 3L
+1. 1 × Balken 3L
 
 ### 125 / 224
 
@@ -2508,7 +2508,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **NB**
 
-1. 1 × Aksel 4L med stopp
+1. 1 × Aksling 4L med stopp
 
 **RU**
 
@@ -2644,19 +2644,19 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **EN**
 
-1. 1 × Axle 3L
+1. Slide in the axle. Leave one hole width on each side.
 
 **NB**
 
-1. 1 × Aksel 3L
+1. Skyv inn akslingen. La én hullbredde stå igjen på hver side.
 
 **RU**
 
-1. 1 × Ось 3L
+1. Вставьте ось. Оставьте по одному делению с каждой стороны.
 
 **DE**
 
-1. 1 × Achse 3L
+1. Schiebe die Achse ein. Lass auf jeder Seite eine Lochbreite frei.
 
 ### 133 / 224
 
@@ -2856,7 +2856,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **DE**
 
-1. 1 × Träger 2L
+1. 1 × Balken 2L
 
 ### 143 / 224
 
@@ -2868,15 +2868,15 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **NB**
 
-1. Skyv akslingen inn til den flukter med forsiden av bjelken på 2.
+1. Skyv akslingen inn til den flukter med forsiden av 2L-bjelken.
 
 **RU**
 
-1. Вставьте ось заподлицо с передней стороной балки на 2 отверстия.
+1. Вставьте ось заподлицо с передней стороной балки 2L.
 
 **DE**
 
-1. Schiebe die Achse vorne bündig in den 2er-Balken.
+1. Schiebe die Achse vorne bündig in den 2L-Balken.
 
 ### 144 / 224
 
@@ -2916,7 +2916,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **DE**
 
-1. 1 × Träger 2L
+1. 1 × Balken 2L
 
 ### 146 / 224
 
@@ -2988,7 +2988,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **NB**
 
-1. 1 × Blokk med fire stifter
+1. 1 × Kloss med fire stifter
 
 **RU**
 
@@ -3008,7 +3008,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **NB**
 
-1. 1 × Blokk med fire stifter
+1. 1 × Kloss med fire stifter
 
 **RU**
 
@@ -3036,7 +3036,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **DE**
 
-1. 1 × Träger 3L
+1. 1 × Balken 3L
 
 ### 152 / 224
 
@@ -3056,7 +3056,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **DE**
 
-1. 1 × Träger 3L
+1. 1 × Balken 3L
 
 ### 153 / 224
 
@@ -3236,7 +3236,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **DE**
 
-1. 1 × L-Träger 2 × 4
+1. 1 × L-Balken 2 × 4
 
 ### 162 / 224
 
@@ -3356,7 +3356,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **DE**
 
-1. 1 × Träger 3L
+1. 1 × Balken 3L
 
 ### 168 / 224
 
@@ -3396,7 +3396,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **DE**
 
-1. 1 × Träger 15L
+1. 1 × Balken 15L
 
 ### 170 / 224
 
@@ -3476,7 +3476,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **DE**
 
-1. 1 × Doppelwinkelträger 3 × 3,8 × 7
+1. 1 × Doppelwinkelbalken 3 × 3,8 × 7
 
 ### 174 / 224
 
@@ -3496,7 +3496,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **DE**
 
-1. 1 × Doppelwinkelträger 3 × 3,8 × 7
+1. 1 × Doppelwinkelbalken 3 × 3,8 × 7
 
 ### 175 / 224
 
@@ -3516,7 +3516,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **DE**
 
-1. 1 × Träger 15L
+1. 1 × Balken 15L
 
 ### 176 / 224
 
@@ -3596,7 +3596,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **DE**
 
-1. 1 × Träger 9L
+1. 1 × Balken 9L
 
 ### 180 / 224
 
@@ -3616,7 +3616,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **DE**
 
-1. 1 × Träger 15L
+1. 1 × Balken 15L
 
 ### 181 / 224
 
@@ -3696,7 +3696,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **DE**
 
-1. 1 × Träger 9L
+1. 1 × Balken 9L
 
 ### 185 / 224
 
@@ -3724,19 +3724,19 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **EN**
 
-1. Turn the frame so the spare pin is at bottom left. Fit the bent beam.
+1. Turn the frame so the free pin is at bottom left. Fit the double bend.
 
 **NB**
 
-1. Snu rammen så den ledige stiften er nederst til venstre. Sett på vinkelbjelken.
+1. Snu rammen så den ledige stiften er nederst til venstre. Sett på den dobbeltbøyde bjelken.
 
 **RU**
 
-1. Поверните раму свободным штифтом вниз влево. Поставьте изогнутую балку.
+1. Поверните раму свободным штифтом вниз влево. Поставьте дважды согнутую балку.
 
 **DE**
 
-1. Drehe den Rahmen, bis der freie Stift unten links ist. Stecke den Winkelbalken auf.
+1. Drehe den Rahmen, bis der freie Stift unten links ist. Stecke den Doppelwinkelbalken auf.
 
 ### 187 / 224
 
@@ -3756,7 +3756,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **DE**
 
-1. 1 × Doppelwinkelträger 3 × 3,8 × 7
+1. 1 × Doppelwinkelbalken 3 × 3,8 × 7
 
 ### 188 / 224
 
@@ -3816,7 +3816,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **DE**
 
-1. 1 × Träger 15L
+1. 1 × Balken 15L
 
 ### 191 / 224
 
@@ -4156,7 +4156,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **DE**
 
-1. 1 × L-Träger 2 × 4
+1. 1 × L-Balken 2 × 4
 
 ### 208 / 224
 
@@ -4176,7 +4176,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **DE**
 
-1. 1 × L-Träger 2 × 4
+1. 1 × L-Balken 2 × 4
 
 ### 209 / 224
 
@@ -4196,7 +4196,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **DE**
 
-1. 1 × Träger 5L
+1. 1 × Balken 5L
 
 ### 210 / 224
 
@@ -4216,7 +4216,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **DE**
 
-1. 1 × Träger 5L
+1. 1 × Balken 5L
 
 ### 211 / 224
 
@@ -4326,19 +4326,19 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **EN**
 
-1. Press the catches. Remove both ends of cable A.
+1. Leave cable A plugged in at both ends.
 
 **NB**
 
-1. Trykk inn låsene. Ta ut begge ender av kabel A.
+1. La kabel A stå i begge endene.
 
 **RU**
 
-1. Прижмите защёлки. Отсоедините оба конца кабеля A.
+1. Кабель A оставьте подключённым с обоих концов.
 
 **DE**
 
-1. Drücke die Rastnasen. Löse beide Enden von Kabel A.
+1. Lass Kabel A an beiden Enden eingesteckt.
 
 ### 217 / 224
 
@@ -4350,7 +4350,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **NB**
 
-1. Støtt klokken. Ta av berøringssensoren og så det bakre stativet.
+1. Støtt klokken. Ta av trykksensoren og så det bakre stativet.
 
 **RU**
 
@@ -4370,7 +4370,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **NB**
 
-1. Trekk av begge de nedre blokkene sammen med bjelkene.
+1. Trekk av begge de nedre klossene sammen med bjelkene.
 
 **RU**
 
@@ -4407,18 +4407,22 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 **EN**
 
 1. Hold the frame. Pull the EV3 straight back.
+2. If cable A gets tight, take it out of the EV3.
 
 **NB**
 
 1. Hold rammen. Trekk EV3 rett bakover.
+2. Hvis kabel A strammer, trekker du den ut av EV3.
 
 **RU**
 
 1. Держите раму. Потяните EV3 назад.
+2. Если кабель A натянется, отсоедините его от EV3.
 
 **DE**
 
 1. Halte den Rahmen und ziehe den EV3 nach hinten.
+2. Wenn Kabel A spannt, zieh es aus dem EV3.
 
 ### 221 / 224
 
@@ -4427,18 +4431,22 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 **EN**
 
 1. Squeeze both tabs. Lift off the AA lid.
+2. Cable A is not shown in these pictures.
 
 **NB**
 
 1. Klem inn begge låsene. Løft av AA-lokket.
+2. Kabel A vises ikke på disse bildene.
 
 **RU**
 
 1. Сожмите обе защёлки. Снимите крышку отсека AA.
+2. Кабель A на этих рисунках не показан.
 
 **DE**
 
 1. Drücke beide Laschen zusammen. Hebe den Batteriedeckel ab.
+2. Kabel A fehlt auf diesen Bildern.
 
 ### 222 / 224
 

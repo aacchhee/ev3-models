@@ -16,10 +16,10 @@
     "optional": "",
     "boxed": true,
     "credit": [
-      "Design by EV3 Robots and More. Redrawn by Brick Studio. Bracket moved one hole left, longer pins and four feet added. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).",
-      "Modell av EV3 Robots and More. Tegnet på nytt av Brick Studio. Festet er flyttet ett hull til venstre. Lengre stifter og fire føtter er lagt til. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).",
-      "Модель EV3 Robots and More. Новые иллюстрации Brick Studio. Крепление сдвинуто на одно отверстие влево. Установлены длинные штифты и четыре опоры. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).",
-      "Modell von EV3 Robots and More. Neu gezeichnet von Brick Studio. Halter um ein Loch nach links versetzt, längere Stifte und vier Füße ergänzt. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0)."
+      "Design by EV3 Robots and More · © 2017 EV3 Robots and More · Redrawn by Brick Studio with the bracket one hole further left, longer pins and four feet · LDraw.org (CC BY 2.0 and 4.0) · CC BY-NC-SA 4.0",
+      "Design av EV3 Robots and More · © 2017 EV3 Robots and More · Tegnet på nytt av Brick Studio med festet ett hull lenger til venstre, lengre stifter og fire føtter · LDraw.org (CC BY 2.0 og 4.0) · CC BY-NC-SA 4.0",
+      "Автор модели EV3 Robots and More · © 2017 EV3 Robots and More · Перерисовано Brick Studio. Крепление сдвинуто на одно отверстие влево, штифты длиннее, добавлены четыре опоры · LDraw.org (CC BY 2.0 и 4.0) · CC BY-NC-SA 4.0",
+      "Entwurf von EV3 Robots and More · © 2017 EV3 Robots and More · Neu gezeichnet von Brick Studio mit dem Halter ein Loch weiter links, längeren Stiften und vier Füßen · LDraw.org (CC BY 2.0 und 4.0) · CC BY-NC-SA 4.0"
     ],
     "use": [
       [
@@ -360,44 +360,39 @@
       "cm": 25,
       "points": [
         [
-          62.0,
-          -150.0,
-          250.0
+          62,
+          -150,
+          250
         ],
         [
-          62.0,
-          -150.0,
-          289.0
+          62,
+          -150,
+          295
         ],
         [
-          94.0,
-          -164.0,
-          310.0
+          104,
+          -243,
+          358
         ],
         [
-          100.0,
-          -280.0,
-          320.0
+          72,
+          -327,
+          325
         ],
         [
-          67.0,
-          -371.0,
-          294.0
+          67,
+          -409,
+          286
         ],
         [
-          14.0,
-          -371.0,
-          233.0
+          2,
+          -395,
+          233
         ],
         [
-          2.0,
-          -371.0,
-          233.0011
-        ],
-        [
-          2.0,
-          -338.0,
-          233.0011
+          2,
+          -338,
+          233
         ]
       ],
       "colour": 901,
@@ -472,44 +467,39 @@
       "cm": 25,
       "points": [
         [
-          -120.0,
-          -111.0,
-          318.0
+          -120,
+          -111,
+          318
         ],
         [
-          -120.0,
-          -111.0,
-          362.0
+          -120,
+          -111,
+          362
         ],
         [
-          -147.0,
-          -147.0,
-          338.0
+          -146,
+          -255,
+          403
         ],
         [
-          -131.0,
-          -283.0,
-          340.0
+          -137,
+          -326,
+          368
         ],
         [
-          -87.0,
-          -374.0,
-          325.0
+          -50,
+          -404,
+          280
         ],
         [
-          -20.0,
-          -373.0,
-          278.0
+          2,
+          -377,
+          261
         ],
         [
-          2.0,
-          -374.0,
-          261.0011
-        ],
-        [
-          2.0,
-          -338.0,
-          261.0011
+          2,
+          -338,
+          261
         ]
       ],
       "colour": 902,
@@ -589,49 +579,44 @@
       "cm": 25,
       "points": [
         [
-          -26.0,
-          -132.0,
-          410.0
+          -26,
+          -132,
+          410
         ],
         [
-          -26.0,
-          -106.0,
-          410.0
+          -26,
+          -126,
+          410
         ],
         [
-          -75.0,
-          -123.0,
-          446.0
+          -114,
+          -48,
+          455
         ],
         [
-          -141.0,
-          -53.0,
-          408.0
+          -175,
+          39,
+          379
         ],
         [
-          -145.0,
-          6.0,
-          297.0
+          -47,
+          45,
+          230
         ],
         [
-          -68.0,
-          33.0,
-          230.0
+          -5,
+          52,
+          232
         ],
         [
-          -12.0,
-          32.0,
-          233.0
+          2,
+          42,
+          233
         ],
         [
-          2.0,
-          58.0,
-          232.9989
-        ],
-        [
-          2.0,
-          38.0,
-          232.9989
+          2,
+          36,
+          233
         ]
       ],
       "colour": 904,
@@ -642,9 +627,66 @@
           0.0
         ],
         [
-          0.0,
-          44.0,
-          -0.0011
+          0,
+          42,
+          0
+        ]
+      ]
+    },
+    "A-out": {
+      "plugs": [
+        244,
+        245
+      ],
+      "cm": 25,
+      "points": [
+        [
+          62,
+          -150,
+          206
+        ],
+        [
+          62,
+          -150,
+          212
+        ],
+        [
+          76,
+          -191,
+          330
+        ],
+        [
+          96,
+          -339,
+          419
+        ],
+        [
+          45,
+          -390,
+          430
+        ],
+        [
+          2,
+          -359,
+          428
+        ],
+        [
+          2,
+          -294,
+          428
+        ]
+      ],
+      "colour": 901,
+      "moves": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          195
         ]
       ]
     }
@@ -782,7 +824,7 @@
           "1 × Балка 7L"
         ],
         [
-          "1 × Träger 7L"
+          "1 × Balken 7L"
         ]
       ],
       "eye": [
@@ -918,7 +960,7 @@
           "1 × Балка 5L"
         ],
         [
-          "1 × Träger 5L"
+          "1 × Balken 5L"
         ]
       ],
       "eye": [
@@ -973,7 +1015,7 @@
           "1 × Балка 5L"
         ],
         [
-          "1 × Träger 5L"
+          "1 × Balken 5L"
         ]
       ],
       "eye": [
@@ -1055,7 +1097,7 @@
           "1 × Балка 5L"
         ],
         [
-          "1 × Träger 5L"
+          "1 × Balken 5L"
         ]
       ],
       "eye": [
@@ -1082,7 +1124,7 @@
           "1 × Балка 3L"
         ],
         [
-          "1 × Träger 3L"
+          "1 × Balken 3L"
         ]
       ],
       "eye": [
@@ -1136,7 +1178,7 @@
           "1 × Балка 3L"
         ],
         [
-          "1 × Träger 3L"
+          "1 × Balken 3L"
         ]
       ],
       "eye": [
@@ -1144,7 +1186,7 @@
         -0.65,
         -1
       ],
-      "page": 7,
+      "page": 8,
       "sourceStep": 6
     },
     {
@@ -1171,7 +1213,7 @@
         -0.65,
         -1
       ],
-      "page": 7,
+      "page": 8,
       "sourceStep": 6
     },
     {
@@ -1303,7 +1345,7 @@
           "1 × Axle 8L with stop"
         ],
         [
-          "1 × Aksel 8L med stopp"
+          "1 × Aksling 8L med stopp"
         ],
         [
           "1 × Ось 8L с упором"
@@ -1378,7 +1420,7 @@
           "1 × Worm 2L"
         ],
         [
-          "1 × Snekkeskrue 2L"
+          "1 × Snekke 2L"
         ],
         [
           "1 × Червяк 2L"
@@ -1501,7 +1543,7 @@
         34,
         35
       ],
-      "page": 10,
+      "page": 12,
       "sourceStep": 9
     },
     {
@@ -1541,13 +1583,13 @@
           "Slide in the 7L axle. Leave four holes on this side and two on the other."
         ],
         [
-          "Skyv inn akslingen på 7. La fire hull stikke ut på denne siden og to på den andre."
+          "Skyv inn 7L-akslingen. La fire hull stikke ut på denne siden og to på den andre."
         ],
         [
-          "Вставьте ось длиной 7. Оставьте четыре деления с этой стороны и два с другой."
+          "Вставьте ось 7L. Оставьте четыре деления с этой стороны и два с другой."
         ],
         [
-          "Schiebe die 7er-Achse ein. Lass hier vier und auf der anderen Seite zwei Lochbreiten frei."
+          "Schiebe die 7L-Achse ein. Lass hier vier und auf der anderen Seite zwei Lochbreiten frei."
         ]
       ],
       "eye": [
@@ -1661,7 +1703,7 @@
         -0.65,
         -1
       ],
-      "page": 13,
+      "page": 14,
       "sourceStep": 10,
       "second": [
         0.7424038765061041,
@@ -1698,7 +1740,7 @@
           "1 × Балка 9L"
         ],
         [
-          "1 × Träger 9L"
+          "1 × Balken 9L"
         ]
       ],
       "eye": [
@@ -1783,7 +1825,7 @@
           "1 × Axle 8L with stop"
         ],
         [
-          "1 × Aksel 8L med stopp"
+          "1 × Aksling 8L med stopp"
         ],
         [
           "1 × Ось 8L с упором"
@@ -1863,7 +1905,7 @@
           "1 × Worm 2L"
         ],
         [
-          "1 × Snekkeskrue 2L"
+          "1 × Snekke 2L"
         ],
         [
           "1 × Червяк 2L"
@@ -2124,10 +2166,10 @@
           "Hold the red block in the frame until the two axles lock it."
         ],
         [
-          "Hold den røde blokken i rammen til de to akslingene låser den."
+          "Hold den røde klossen i rammen til de to akslingene låser den."
         ],
         [
-          "Держите красный блок в рамке до установки двух осей."
+          "Держите красный блок в раме до установки двух осей."
         ],
         [
           "Halte den roten Block im Rahmen, bis die beiden Achsen ihn sichern."
@@ -2169,10 +2211,10 @@
           "Hold the red block in the frame until the two axles lock it."
         ],
         [
-          "Hold den røde blokken i rammen til de to akslingene låser den."
+          "Hold den røde klossen i rammen til de to akslingene låser den."
         ],
         [
-          "Держите красный блок в рамке до установки двух осей."
+          "Держите красный блок в раме до установки двух осей."
         ],
         [
           "Halte den roten Block im Rahmen, bis die beiden Achsen ihn sichern."
@@ -2215,10 +2257,10 @@
           "Hold the red block in the frame until the two axles lock it."
         ],
         [
-          "Hold den røde blokken i rammen til de to akslingene låser den."
+          "Hold den røde klossen i rammen til de to akslingene låser den."
         ],
         [
-          "Держите красный блок в рамке до установки двух осей."
+          "Держите красный блок в раме до установки двух осей."
         ],
         [
           "Halte den roten Block im Rahmen, bis die beiden Achsen ihn sichern."
@@ -2262,7 +2304,7 @@
           "1 × Axle 5L"
         ],
         [
-          "1 × Aksel 5L"
+          "1 × Aksling 5L"
         ],
         [
           "1 × Ось 5L"
@@ -2313,7 +2355,7 @@
           "Thread the second 5L axle parallel to the first. Keep the centre hole open for the 7L axle."
         ],
         [
-          "Sett den andre 5L-akselen parallelt med den første. La midthullet være åpent for 7L-akselen."
+          "Sett den andre 5L-akslingen parallelt med den første. La midthullet være åpent for 7L-akslingen."
         ],
         [
           "Проденьте вторую ось 5L параллельно первой. Оставьте среднее отверстие для оси 7L."
@@ -2447,7 +2489,7 @@
           "1 × Г-балка 3 × 5"
         ],
         [
-          "1 × L-Träger 3 × 5"
+          "1 × L-Balken 3 × 5"
         ]
       ],
       "eye": [
@@ -2700,7 +2742,7 @@
           "1 × Балка 7L"
         ],
         [
-          "1 × Träger 7L"
+          "1 × Balken 7L"
         ]
       ],
       "eye": [
@@ -2794,7 +2836,7 @@
           "1 × Балка 5L"
         ],
         [
-          "1 × Träger 5L"
+          "1 × Balken 5L"
         ]
       ],
       "eye": [
@@ -2843,7 +2885,7 @@
           "1 × Балка 7L"
         ],
         [
-          "1 × Träger 7L"
+          "1 × Balken 7L"
         ]
       ],
       "eye": [
@@ -3021,7 +3063,7 @@
           "1 × Notched axle 2L"
         ],
         [
-          "1 × Aksel 2L med spor"
+          "1 × Aksling 2L med spor"
         ],
         [
           "1 × Ось 2L с пазами"
@@ -3087,7 +3129,7 @@
           "1 × Notched axle 2L"
         ],
         [
-          "1 × Aksel 2L med spor"
+          "1 × Aksling 2L med spor"
         ],
         [
           "1 × Ось 2L с пазами"
@@ -3220,13 +3262,13 @@
           "Guide the red block onto the 7L axle. Line up both pins. Turn the worm until it meshes."
         ],
         [
-          "Skyv den røde klossen på akslingen på 7. Rett inn begge stiftene. Drei snekken til den griper inn."
+          "Skyv den røde klossen på 7L-akslingen. Rett inn begge stiftene. Drei snekken til den griper inn."
         ],
         [
-          "Наденьте красный блок на ось длиной 7. Совместите оба штифта с отверстиями. Поверните червяк до зацепления."
+          "Наденьте красный блок на ось 7L. Совместите оба штифта с отверстиями. Поверните червяк до зацепления."
         ],
         [
-          "Schiebe den roten Block auf die 7er-Achse. Richte beide Stifte aus. Drehe die Schnecke, bis sie eingreift."
+          "Schiebe den roten Block auf die 7L-Achse. Richte beide Stifte aus. Drehe die Schnecke, bis sie eingreift."
         ]
       ],
       "eye": [
@@ -3312,9 +3354,9 @@
         ]
       ],
       "second": [
-        -0.58,
-        0.35,
-        1
+        -0.742,
+        -0.574,
+        -0.346
       ]
     },
     {
@@ -3333,7 +3375,7 @@
           "1 × Г-балка 3 × 5"
         ],
         [
-          "1 × L-Träger 3 × 5"
+          "1 × L-Balken 3 × 5"
         ]
       ],
       "eye": [
@@ -3368,7 +3410,7 @@
         0.56,
         -1
       ],
-      "page": 18,
+      "page": 29,
       "sourceStep": 25
     },
     {
@@ -3387,7 +3429,7 @@
           "1 × Г-балка 3 × 5"
         ],
         [
-          "1 × L-Träger 3 × 5"
+          "1 × L-Balken 3 × 5"
         ]
       ],
       "eye": [
@@ -3395,7 +3437,7 @@
         0.56,
         -1
       ],
-      "page": 18,
+      "page": 29,
       "sourceStep": 25
     },
     {
@@ -3422,7 +3464,7 @@
         0.56,
         -1
       ],
-      "page": 18,
+      "page": 30,
       "sourceStep": 25
     },
     {
@@ -3449,7 +3491,7 @@
         0.56,
         -1
       ],
-      "page": 18,
+      "page": 30,
       "sourceStep": 25
     },
     {
@@ -3531,7 +3573,7 @@
         -0.5735764363510462,
         -0.346188613058754
       ],
-      "page": 31,
+      "page": 32,
       "sourceStep": 26
     },
     {
@@ -3558,7 +3600,7 @@
         -0.5735764363510462,
         -0.346188613058754
       ],
-      "page": 31,
+      "page": 32,
       "sourceStep": 26,
       "slide": [
         [
@@ -3774,6 +3816,11 @@
             0
           ]
         ]
+      ],
+      "second": [
+        -0.656,
+        0.375,
+        0.656
       ]
     },
     {
@@ -4024,7 +4071,7 @@
           "2 × Notched axle 2L"
         ],
         [
-          "2 × Aksel 2L med spor"
+          "2 × Aksling 2L med spor"
         ],
         [
           "2 × Ось 2L с пазами"
@@ -4066,7 +4113,7 @@
           "1 × Балка 5L"
         ],
         [
-          "1 × Träger 5L"
+          "1 × Balken 5L"
         ]
       ],
       "eye": [
@@ -4302,7 +4349,7 @@
           "1 × Балка 7L"
         ],
         [
-          "1 × Träger 7L"
+          "1 × Balken 7L"
         ]
       ],
       "eye": [
@@ -4362,7 +4409,7 @@
         1
       ],
       "only": [],
-      "page": 39,
+      "page": 40,
       "sourceStep": 34
     },
     {
@@ -4392,7 +4439,7 @@
       "only": [
         115
       ],
-      "page": 39,
+      "page": 40,
       "sourceStep": 34
     },
     {
@@ -4405,7 +4452,7 @@
           "1 × Notched axle 2L"
         ],
         [
-          "1 × Aksel 2L med spor"
+          "1 × Aksling 2L med spor"
         ],
         [
           "1 × Ось 2L с пазами"
@@ -4423,7 +4470,7 @@
         115,
         116
       ],
-      "page": 39,
+      "page": 40,
       "sourceStep": 34
     },
     {
@@ -4455,7 +4502,7 @@
         116,
         117
       ],
-      "page": 39,
+      "page": 40,
       "sourceStep": 34,
       "second": [
         -0.7424038765061042,
@@ -4493,7 +4540,7 @@
         117,
         118
       ],
-      "page": 39,
+      "page": 40,
       "sourceStep": 34
     },
     {
@@ -4550,7 +4597,7 @@
         113,
         114
       ],
-      "page": 39,
+      "page": 40,
       "pull": [
         [
           [
@@ -4801,7 +4848,7 @@
           "1 × Axle 3L"
         ],
         [
-          "1 × Aksel 3L"
+          "1 × Aksling 3L"
         ],
         [
           "1 × Ось 3L"
@@ -5127,7 +5174,7 @@
         127,
         128
       ],
-      "page": 43,
+      "page": 44,
       "sourceStep": 37
     },
     {
@@ -5195,7 +5242,7 @@
         129,
         130
       ],
-      "page": 43,
+      "page": 44,
       "sourceStep": 37
     },
     {
@@ -5206,7 +5253,7 @@
           "Slide the motor unit onto the axle through the bevel gear and three bushes. Press in both black pins."
         ],
         [
-          "Skyv motorenheten på akslingen gjennom vinkelhjulet og tre hylser. Trykk inn begge svarte stiftene."
+          "Skyv motorenheten på akslingen gjennom det koniske tannhjulet og tre hylser. Trykk inn begge svarte stiftene."
         ],
         [
           "Наденьте узел мотора на ось через коническую шестерню и три втулки. Вдавите оба чёрных штифта."
@@ -5320,7 +5367,7 @@
           "1 × Балка 3L"
         ],
         [
-          "1 × Träger 3L"
+          "1 × Balken 3L"
         ]
       ],
       "eye": [
@@ -5350,7 +5397,7 @@
           "1 × Балка 3L"
         ],
         [
-          "1 × Träger 3L"
+          "1 × Balken 3L"
         ]
       ],
       "eye": [
@@ -5413,7 +5460,7 @@
           "1 × Дважды согнутая балка 3 × 3,8 × 7"
         ],
         [
-          "1 × Doppelwinkelträger 3 × 3,8 × 7"
+          "1 × Doppelwinkelbalken 3 × 3,8 × 7"
         ]
       ],
       "eye": [
@@ -5446,7 +5493,7 @@
           "1 × Балка 3L"
         ],
         [
-          "1 × Träger 3L"
+          "1 × Balken 3L"
         ]
       ],
       "eye": [
@@ -5474,7 +5521,7 @@
           "1 × Axle 4L with stop"
         ],
         [
-          "1 × Aksel 4L med stopp"
+          "1 × Aksling 4L med stopp"
         ],
         [
           "1 × Ось 4L с упором"
@@ -5657,7 +5704,7 @@
         142,
         143
       ],
-      "page": 49,
+      "page": 50,
       "sourceStep": 42
     },
     {
@@ -5700,7 +5747,7 @@
         143,
         144
       ],
-      "page": 49,
+      "page": 51,
       "sourceStep": 42
     },
     {
@@ -5754,16 +5801,16 @@
       ],
       "text": [
         [
-          "1 × Axle 3L"
+          "Slide in the axle. Leave one hole width on each side."
         ],
         [
-          "1 × Aksel 3L"
+          "Skyv inn akslingen. La én hullbredde stå igjen på hver side."
         ],
         [
-          "1 × Ось 3L"
+          "Вставьте ось. Оставьте по одному делению с каждой стороны."
         ],
         [
-          "1 × Achse 3L"
+          "Schiebe die Achse ein. Lass auf jeder Seite eine Lochbreite frei."
         ]
       ],
       "eye": [
@@ -5789,8 +5836,20 @@
         146,
         147
       ],
-      "page": 52,
-      "sourceStep": 43
+      "page": 53,
+      "sourceStep": 43,
+      "detail": {
+        "kind": "cutaway",
+        "axis": 148,
+        "show": [
+          147
+        ],
+        "eye": [
+          0,
+          0,
+          1
+        ]
+      }
     },
     {
       "id": "fit-149",
@@ -5835,7 +5894,7 @@
         147,
         148
       ],
-      "page": 52,
+      "page": 54,
       "sourceStep": 43
     },
     {
@@ -5882,7 +5941,7 @@
         148,
         149
       ],
-      "page": 52,
+      "page": 54,
       "sourceStep": 43
     },
     {
@@ -5979,7 +6038,7 @@
         150,
         151
       ],
-      "page": 55,
+      "page": 56,
       "sourceStep": 44
     },
     {
@@ -6029,7 +6088,7 @@
         151,
         152
       ],
-      "page": 55,
+      "page": 57,
       "sourceStep": 44
     },
     {
@@ -6133,7 +6192,7 @@
         153,
         154
       ],
-      "page": 58,
+      "page": 59,
       "sourceStep": 45
     },
     {
@@ -6187,7 +6246,7 @@
         155,
         156
       ],
-      "page": 58,
+      "page": 60,
       "sourceStep": 45
     },
     {
@@ -6261,7 +6320,7 @@
           "1 × Балка 2L"
         ],
         [
-          "1 × Träger 2L"
+          "1 × Balken 2L"
         ]
       ],
       "eye": [
@@ -6298,7 +6357,7 @@
         157,
         158
       ],
-      "page": 61,
+      "page": 62,
       "sourceStep": 46
     },
     {
@@ -6311,13 +6370,13 @@
           "Slide the axle in until it is flush with the front of the 2L beam."
         ],
         [
-          "Skyv akslingen inn til den flukter med forsiden av bjelken på 2."
+          "Skyv akslingen inn til den flukter med forsiden av 2L-bjelken."
         ],
         [
-          "Вставьте ось заподлицо с передней стороной балки на 2 отверстия."
+          "Вставьте ось заподлицо с передней стороной балки 2L."
         ],
         [
-          "Schiebe die Achse vorne bündig in den 2er-Balken."
+          "Schiebe die Achse vorne bündig in den 2L-Balken."
         ]
       ],
       "eye": [
@@ -6355,7 +6414,7 @@
         158,
         159
       ],
-      "page": 61,
+      "page": 63,
       "sourceStep": 46
     },
     {
@@ -6432,7 +6491,7 @@
           "1 × Балка 2L"
         ],
         [
-          "1 × Träger 2L"
+          "1 × Balken 2L"
         ]
       ],
       "eye": [
@@ -6472,7 +6531,7 @@
         160,
         161
       ],
-      "page": 64,
+      "page": 65,
       "sourceStep": 47
     },
     {
@@ -6533,7 +6592,7 @@
         161,
         162
       ],
-      "page": 64,
+      "page": 66,
       "sourceStep": 47
     },
     {
@@ -6560,7 +6619,7 @@
         -0.43,
         1
       ],
-      "page": 36,
+      "page": 68,
       "sourceStep": 48,
       "second": [
         -0.7424038765061042,
@@ -6643,7 +6702,7 @@
           "1 × Four-pin block"
         ],
         [
-          "1 × Blokk med fire stifter"
+          "1 × Kloss med fire stifter"
         ],
         [
           "1 × Блок с четырьмя штифтами"
@@ -6657,7 +6716,7 @@
         -0.4,
         0.71
       ],
-      "page": 67,
+      "page": 69,
       "sourceStep": 49,
       "slide": [
         [
@@ -6682,7 +6741,7 @@
           "1 × Four-pin block"
         ],
         [
-          "1 × Blokk med fire stifter"
+          "1 × Kloss med fire stifter"
         ],
         [
           "1 × Блок с четырьмя штифтами"
@@ -6696,7 +6755,7 @@
         -0.4,
         0.71
       ],
-      "page": 67,
+      "page": 70,
       "sourceStep": 49,
       "slide": [
         [
@@ -6727,7 +6786,7 @@
           "1 × Балка 3L"
         ],
         [
-          "1 × Träger 3L"
+          "1 × Balken 3L"
         ]
       ],
       "eye": [
@@ -6766,7 +6825,7 @@
           "1 × Балка 3L"
         ],
         [
-          "1 × Träger 3L"
+          "1 × Balken 3L"
         ]
       ],
       "eye": [
@@ -6817,10 +6876,10 @@
       "page": 72,
       "sourceStep": 51,
       "chapter": [
-        "Stand and switch",
-        "Stativ og bryter",
-        "Подставка и кнопка",
-        "Ständer und Taster"
+        "Stand and touch sensor",
+        "Stativ og trykksensor",
+        "Подставка и датчик касания",
+        "Ständer und Berührungssensor"
       ]
     },
     {
@@ -7006,9 +7065,9 @@
         ]
       ],
       "eye": [
-        0.3461886130587542,
-        -0.573576436351046,
-        -0.7424038765061041
+        0.47,
+        -0.574,
+        -0.671
       ],
       "only": [
         170,
@@ -7042,9 +7101,9 @@
         ]
       ],
       "eye": [
-        0.67,
-        -0.65,
-        -1
+        0.671,
+        -0.574,
+        -0.47
       ],
       "only": [
         170,
@@ -7076,7 +7135,7 @@
           "1 × Г-балка 2 × 4"
         ],
         [
-          "1 × L-Träger 2 × 4"
+          "1 × L-Balken 2 × 4"
         ]
       ],
       "eye": [
@@ -7221,7 +7280,12 @@
         183
       ],
       "page": 73,
-      "sourceStep": 52
+      "sourceStep": 52,
+      "second": [
+        0.924,
+        0.375,
+        0.081
+      ]
     },
     {
       "id": "fit-184-185",
@@ -7300,7 +7364,7 @@
           "1 × Балка 3L"
         ],
         [
-          "1 × Träger 3L"
+          "1 × Balken 3L"
         ]
       ],
       "eye": [
@@ -7365,7 +7429,7 @@
           "1 × Балка 15L"
         ],
         [
-          "1 × Träger 15L"
+          "1 × Balken 15L"
         ]
       ],
       "eye": [
@@ -7495,7 +7559,7 @@
           "1 × Дважды согнутая балка 3 × 3,8 × 7"
         ],
         [
-          "1 × Doppelwinkelträger 3 × 3,8 × 7"
+          "1 × Doppelwinkelbalken 3 × 3,8 × 7"
         ]
       ],
       "eye": [
@@ -7529,7 +7593,7 @@
           "1 × Дважды согнутая балка 3 × 3,8 × 7"
         ],
         [
-          "1 × Doppelwinkelträger 3 × 3,8 × 7"
+          "1 × Doppelwinkelbalken 3 × 3,8 × 7"
         ]
       ],
       "eye": [
@@ -7564,7 +7628,7 @@
           "1 × Балка 15L"
         ],
         [
-          "1 × Träger 15L"
+          "1 × Balken 15L"
         ]
       ],
       "eye": [
@@ -7691,7 +7755,7 @@
           "1 × Балка 9L"
         ],
         [
-          "1 × Träger 9L"
+          "1 × Balken 9L"
         ]
       ],
       "eye": [
@@ -7727,7 +7791,7 @@
           "1 × Балка 15L"
         ],
         [
-          "1 × Träger 15L"
+          "1 × Balken 15L"
         ]
       ],
       "eye": [
@@ -7854,7 +7918,7 @@
           "1 × Балка 9L"
         ],
         [
-          "1 × Träger 9L"
+          "1 × Balken 9L"
         ]
       ],
       "eye": [
@@ -7933,16 +7997,16 @@
       ],
       "text": [
         [
-          "Turn the frame so the spare pin is at bottom left. Fit the bent beam."
+          "Turn the frame so the free pin is at bottom left. Fit the double bend."
         ],
         [
-          "Snu rammen så den ledige stiften er nederst til venstre. Sett på vinkelbjelken."
+          "Snu rammen så den ledige stiften er nederst til venstre. Sett på den dobbeltbøyde bjelken."
         ],
         [
-          "Поверните раму свободным штифтом вниз влево. Поставьте изогнутую балку."
+          "Поверните раму свободным штифтом вниз влево. Поставьте дважды согнутую балку."
         ],
         [
-          "Drehe den Rahmen, bis der freie Stift unten links ist. Stecke den Winkelbalken auf."
+          "Drehe den Rahmen, bis der freie Stift unten links ist. Stecke den Doppelwinkelbalken auf."
         ]
       ],
       "eye": [
@@ -7994,13 +8058,13 @@
           "1 × Дважды согнутая балка 3 × 3,8 × 7"
         ],
         [
-          "1 × Doppelwinkelträger 3 × 3,8 × 7"
+          "1 × Doppelwinkelbalken 3 × 3,8 × 7"
         ]
       ],
       "eye": [
-        -0.67,
-        -0.65,
-        1
+        -0.565,
+        -0.174,
+        0.807
       ],
       "only": [
         189,
@@ -8159,7 +8223,7 @@
           "1 × Балка 15L"
         ],
         [
-          "1 × Träger 15L"
+          "1 × Balken 15L"
         ]
       ],
       "eye": [
@@ -8198,7 +8262,7 @@
         216,
         217
       ],
-      "page": 80,
+      "page": 81,
       "sourceStep": 60
     },
     {
@@ -9214,7 +9278,7 @@
           "1 × Г-балка 2 × 4"
         ],
         [
-          "1 × L-Träger 2 × 4"
+          "1 × L-Balken 2 × 4"
         ]
       ],
       "eye": [
@@ -9239,7 +9303,7 @@
           "1 × Г-балка 2 × 4"
         ],
         [
-          "1 × L-Träger 2 × 4"
+          "1 × L-Balken 2 × 4"
         ]
       ],
       "eye": [
@@ -9264,7 +9328,7 @@
           "1 × Балка 5L"
         ],
         [
-          "1 × Träger 5L"
+          "1 × Balken 5L"
         ]
       ],
       "eye": [
@@ -9289,7 +9353,7 @@
           "1 × Балка 5L"
         ],
         [
-          "1 × Träger 5L"
+          "1 × Balken 5L"
         ]
       ],
       "eye": [
@@ -9507,15 +9571,15 @@
             249
           ],
           [
-            0.0,
-            44.0,
-            -0.0011
+            0,
+            42,
+            0
           ],
           [
             [
               1.995,
               -20.004,
-              233.0
+              233
             ]
           ]
         ]
@@ -9534,9 +9598,9 @@
       ],
       "tags": {
         "1": [
-          2.0,
-          38.0,
-          232.9989
+          2,
+          36,
+          233
         ]
       }
     },
@@ -9585,15 +9649,15 @@
             249
           ],
           [
-            0.0,
-            44.0,
-            -0.0011
+            0,
+            42,
+            0
           ],
           [
             [
               1.995,
               -20.004,
-              233.0
+              233
             ]
           ]
         ]
@@ -9609,9 +9673,9 @@
       ],
       "tags": {
         "1": [
-          2.0,
-          38.0,
-          232.9989
+          2,
+          36,
+          233
         ]
       },
       "chapter": [
@@ -9701,16 +9765,16 @@
       "refs": [],
       "text": [
         [
-          "Press the catches. Remove both ends of cable A."
+          "Leave cable A plugged in at both ends."
         ],
         [
-          "Trykk inn låsene. Ta ut begge ender av kabel A."
+          "La kabel A stå i begge endene."
         ],
         [
-          "Прижмите защёлки. Отсоедините оба конца кабеля A."
+          "Кабель A оставьте подключённым с обоих концов."
         ],
         [
-          "Drücke die Rastnasen. Löse beide Enden von Kabel A."
+          "Lass Kabel A an beiden Enden eingesteckt."
         ]
       ],
       "eye": [
@@ -9718,54 +9782,21 @@
         -0.74,
         0.89
       ],
-      "off": [
-        [
-          [
-            244
-          ],
-          [
-            0.0,
-            0.0,
-            44.0
-          ],
-          [
-            [
-              61.996,
-              -150.0,
-              192.0
-            ]
-          ]
-        ],
-        [
-          [
-            245
-          ],
-          [
-            0.0,
-            -44.0,
-            0.0011
-          ],
-          [
-            [
-              1.995,
-              -280.004,
-              233.007
-            ]
-          ]
-        ]
-      ],
       "routes": [
-        "A-free"
+        "A"
       ],
       "fixedRoutes": [],
       "tags": {
         "A": [
-          2.0,
-          -338.0,
-          233.0011
+          2,
+          -302,
+          233
         ]
       },
-      "optional": 1
+      "optional": 1,
+      "away": [
+        3
+      ]
     },
     {
       "id": "switch-stand",
@@ -9775,7 +9806,7 @@
           "Support the clock. Pull off the touch sensor and then the rear stand."
         ],
         [
-          "Støtt klokken. Ta av berøringssensoren og så det bakre stativet."
+          "Støtt klokken. Ta av trykksensoren og så det bakre stativet."
         ],
         [
           "Придерживайте часы. Снимите датчик касания, затем заднюю подставку."
@@ -9785,9 +9816,9 @@
         ]
       ],
       "eye": [
-        -0.87,
-        -0.43,
-        1
+        0.565,
+        -0.174,
+        0.807
       ],
       "off": [
         [
@@ -9821,7 +9852,13 @@
           ]
         ]
       ],
-      "optional": 1
+      "optional": 1,
+      "routes": [
+        "A"
+      ],
+      "fixedRoutes": [
+        "A"
+      ]
     },
     {
       "id": "lower-blocks",
@@ -9831,7 +9868,7 @@
           "Pull the two lower blocks and their beams off together."
         ],
         [
-          "Trekk av begge de nedre blokkene sammen med bjelkene."
+          "Trekk av begge de nedre klossene sammen med bjelkene."
         ],
         [
           "Снимите оба нижних блока вместе с балками."
@@ -9860,7 +9897,13 @@
           ]
         ]
       ],
-      "optional": 1
+      "optional": 1,
+      "routes": [
+        "A"
+      ],
+      "fixedRoutes": [
+        "A"
+      ]
     },
     {
       "id": "motor-support",
@@ -9933,6 +9976,12 @@
         0.3837975486487285,
         -0.7431448254773942,
         0.5481197040951914
+      ],
+      "routes": [
+        "A"
+      ],
+      "fixedRoutes": [
+        "A"
       ]
     },
     {
@@ -9940,27 +9989,32 @@
       "refs": [],
       "text": [
         [
-          "Hold the frame. Pull the EV3 straight back."
+          "Hold the frame. Pull the EV3 straight back.",
+          "If cable A gets tight, take it out of the EV3."
         ],
         [
-          "Hold rammen. Trekk EV3 rett bakover."
+          "Hold rammen. Trekk EV3 rett bakover.",
+          "Hvis kabel A strammer, trekker du den ut av EV3."
         ],
         [
-          "Держите раму. Потяните EV3 назад."
+          "Держите раму. Потяните EV3 назад.",
+          "Если кабель A натянется, отсоедините его от EV3."
         ],
         [
-          "Halte den Rahmen und ziehe den EV3 nach hinten."
+          "Halte den Rahmen und ziehe den EV3 nach hinten.",
+          "Wenn Kabel A spannt, zieh es aus dem EV3."
         ]
       ],
       "eye": [
-        0.5481197040951913,
-        -0.7431448254773942,
-        -0.38379754864872856
+        -1,
+        -0.5,
+        0.45
       ],
       "off": [
         [
           [
-            165
+            165,
+            245
           ],
           [
             0,
@@ -9971,26 +10025,35 @@
       ],
       "optional": 1,
       "second": [
-        -0.34618861305875404,
-        -0.5735764363510462,
-        0.7424038765061042
-      ]
+        0.5481197040951913,
+        -0.7431448254773942,
+        -0.38379754864872856
+      ],
+      "routes": [
+        "A-out"
+      ],
+      "fixedRoutes": [],
+      "closeup": false
     },
     {
       "id": "lid",
       "refs": [],
       "text": [
         [
-          "Squeeze both tabs. Lift off the AA lid."
+          "Squeeze both tabs. Lift off the AA lid.",
+          "Cable A is not shown in these pictures."
         ],
         [
-          "Klem inn begge låsene. Løft av AA-lokket."
+          "Klem inn begge låsene. Løft av AA-lokket.",
+          "Kabel A vises ikke på disse bildene."
         ],
         [
-          "Сожмите обе защёлки. Снимите крышку отсека AA."
+          "Сожмите обе защёлки. Снимите крышку отсека AA.",
+          "Кабель A на этих рисунках не показан."
         ],
         [
-          "Drücke beide Laschen zusammen. Hebe den Batteriedeckel ab."
+          "Drücke beide Laschen zusammen. Hebe den Batteriedeckel ab.",
+          "Kabel A fehlt auf diesen Bildern."
         ]
       ],
       "eye": [

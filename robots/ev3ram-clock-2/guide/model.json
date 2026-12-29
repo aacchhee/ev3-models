@@ -13,10 +13,10 @@
   "optional": "",
   "boxed": true,
   "credit": [
-    "Design by EV3 Robots and More. Redrawn by Brick Studio. Bracket moved one hole left, longer pins and four feet added. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).",
-    "Modell av EV3 Robots and More. Tegnet på nytt av Brick Studio. Festet er flyttet ett hull til venstre. Lengre stifter og fire føtter er lagt til. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).",
-    "Модель EV3 Robots and More. Новые иллюстрации Brick Studio. Крепление сдвинуто на одно отверстие влево. Установлены длинные штифты и четыре опоры. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).",
-    "Modell von EV3 Robots and More. Neu gezeichnet von Brick Studio. Halter um ein Loch nach links versetzt, längere Stifte und vier Füße ergänzt. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0)."
+    "Design by EV3 Robots and More · © 2017 EV3 Robots and More · Redrawn by Brick Studio with the bracket one hole further left, longer pins and four feet · LDraw.org (CC BY 2.0 and 4.0) · CC BY-NC-SA 4.0",
+    "Design av EV3 Robots and More · © 2017 EV3 Robots and More · Tegnet på nytt av Brick Studio med festet ett hull lenger til venstre, lengre stifter og fire føtter · LDraw.org (CC BY 2.0 og 4.0) · CC BY-NC-SA 4.0",
+    "Автор модели EV3 Robots and More · © 2017 EV3 Robots and More · Перерисовано Brick Studio. Крепление сдвинуто на одно отверстие влево, штифты длиннее, добавлены четыре опоры · LDraw.org (CC BY 2.0 и 4.0) · CC BY-NC-SA 4.0",
+    "Entwurf von EV3 Robots and More · © 2017 EV3 Robots and More · Neu gezeichnet von Brick Studio mit dem Halter ein Loch weiter links, längeren Stiften und vier Füßen · LDraw.org (CC BY 2.0 und 4.0) · CC BY-NC-SA 4.0"
   ],
   "use": [
     [
@@ -76,7 +76,7 @@
         "1 × Beam 7L",
         "1 × Bjelke 7L",
         "1 × Балка 7L",
-        "1 × Träger 7L"
+        "1 × Balken 7L"
       ],
       "parts": "32524-0:1"
     },
@@ -121,7 +121,7 @@
         "1 × Beam 5L",
         "1 × Bjelke 5L",
         "1 × Балка 5L",
-        "1 × Träger 5L"
+        "1 × Balken 5L"
       ],
       "parts": "32316-0:1"
     },
@@ -139,7 +139,7 @@
         "1 × Beam 5L",
         "1 × Bjelke 5L",
         "1 × Балка 5L",
-        "1 × Träger 5L"
+        "1 × Balken 5L"
       ],
       "parts": "32316-0:1"
     },
@@ -166,7 +166,7 @@
         "1 × Beam 5L",
         "1 × Bjelke 5L",
         "1 × Балка 5L",
-        "1 × Träger 5L"
+        "1 × Balken 5L"
       ],
       "parts": "32316-0:1"
     },
@@ -175,7 +175,7 @@
         "1 × Beam 3L",
         "1 × Bjelke 3L",
         "1 × Балка 3L",
-        "1 × Träger 3L"
+        "1 × Balken 3L"
       ],
       "parts": "32523-0:1"
     },
@@ -193,7 +193,7 @@
         "1 × Beam 3L",
         "1 × Bjelke 3L",
         "1 × Балка 3L",
-        "1 × Träger 3L"
+        "1 × Balken 3L"
       ],
       "parts": "32523-0:1"
     },
@@ -245,7 +245,7 @@
     {
       "text": [
         "1 × Axle 8L with stop",
-        "1 × Aksel 8L med stopp",
+        "1 × Aksling 8L med stopp",
         "1 × Ось 8L с упором",
         "1 × Achse 8L mit Anschlag"
       ],
@@ -264,7 +264,7 @@
     {
       "text": [
         "1 × Worm 2L",
-        "1 × Snekkeskrue 2L",
+        "1 × Snekke 2L",
         "1 × Червяк 2L",
         "1 × Schnecke 2L"
       ],
@@ -309,9 +309,9 @@
     {
       "text": [
         "Slide in the 7L axle. Leave four holes on this side and two on the other.",
-        "Skyv inn akslingen på 7. La fire hull stikke ut på denne siden og to på den andre.",
-        "Вставьте ось длиной 7. Оставьте четыре деления с этой стороны и два с другой.",
-        "Schiebe die 7er-Achse ein. Lass hier vier und auf der anderen Seite zwei Lochbreiten frei."
+        "Skyv inn 7L-akslingen. La fire hull stikke ut på denne siden og to på den andre.",
+        "Вставьте ось 7L. Оставьте четыре деления с этой стороны и два с другой.",
+        "Schiebe die 7L-Achse ein. Lass hier vier und auf der anderen Seite zwei Lochbreiten frei."
       ],
       "parts": "44294-71:1",
       "detail": 1
@@ -349,7 +349,7 @@
         "1 × Beam 9L",
         "1 × Bjelke 9L",
         "1 × Балка 9L",
-        "1 × Träger 9L"
+        "1 × Balken 9L"
       ],
       "parts": "40490-0:1"
     },
@@ -374,7 +374,7 @@
     {
       "text": [
         "1 × Axle 8L with stop",
-        "1 × Aksel 8L med stopp",
+        "1 × Aksling 8L med stopp",
         "1 × Ось 8L с упором",
         "1 × Achse 8L mit Anschlag"
       ],
@@ -393,7 +393,7 @@
     {
       "text": [
         "1 × Worm 2L",
-        "1 × Snekkeskrue 2L",
+        "1 × Snekke 2L",
         "1 × Червяк 2L",
         "1 × Schnecke 2L"
       ],
@@ -457,8 +457,8 @@
     {
       "text": [
         "Hold the red block in the frame until the two axles lock it.",
-        "Hold den røde blokken i rammen til de to akslingene låser den.",
-        "Держите красный блок в рамке до установки двух осей.",
+        "Hold den røde klossen i rammen til de to akslingene låser den.",
+        "Держите красный блок в раме до установки двух осей.",
         "Halte den roten Block im Rahmen, bis die beiden Achsen ihn sichern."
       ],
       "parts": "32184-4:1"
@@ -466,8 +466,8 @@
     {
       "text": [
         "Hold the red block in the frame until the two axles lock it.",
-        "Hold den røde blokken i rammen til de to akslingene låser den.",
-        "Держите красный блок в рамке до установки двух осей.",
+        "Hold den røde klossen i rammen til de to akslingene låser den.",
+        "Держите красный блок в раме до установки двух осей.",
         "Halte den roten Block im Rahmen, bis die beiden Achsen ihn sichern."
       ],
       "parts": "32184-4:1"
@@ -475,8 +475,8 @@
     {
       "text": [
         "Hold the red block in the frame until the two axles lock it.",
-        "Hold den røde blokken i rammen til de to akslingene låser den.",
-        "Держите красный блок в рамке до установки двух осей.",
+        "Hold den røde klossen i rammen til de to akslingene låser den.",
+        "Держите красный блок в раме до установки двух осей.",
         "Halte den roten Block im Rahmen, bis die beiden Achsen ihn sichern."
       ],
       "parts": "32184-4:1"
@@ -484,7 +484,7 @@
     {
       "text": [
         "1 × Axle 5L",
-        "1 × Aksel 5L",
+        "1 × Aksling 5L",
         "1 × Ось 5L",
         "1 × Achse 5L"
       ],
@@ -494,7 +494,7 @@
     {
       "text": [
         "Thread the second 5L axle parallel to the first. Keep the centre hole open for the 7L axle.",
-        "Sett den andre 5L-akselen parallelt med den første. La midthullet være åpent for 7L-akselen.",
+        "Sett den andre 5L-akslingen parallelt med den første. La midthullet være åpent for 7L-akslingen.",
         "Проденьте вторую ось 5L параллельно первой. Оставьте среднее отверстие для оси 7L.",
         "Schiebe die zweite 5L-Achse parallel zur ersten ein. Halte das mittlere Loch für die 7L-Achse frei."
       ],
@@ -524,7 +524,7 @@
         "1 × L beam 3 × 5",
         "1 × L-bjelke 3 × 5",
         "1 × Г-балка 3 × 5",
-        "1 × L-Träger 3 × 5"
+        "1 × L-Balken 3 × 5"
       ],
       "parts": "32526-0:1"
     },
@@ -570,7 +570,7 @@
         "1 × Beam 7L",
         "1 × Bjelke 7L",
         "1 × Балка 7L",
-        "1 × Träger 7L"
+        "1 × Balken 7L"
       ],
       "parts": "32524-0:1"
     },
@@ -588,7 +588,7 @@
         "1 × Beam 5L",
         "1 × Bjelke 5L",
         "1 × Балка 5L",
-        "1 × Träger 5L"
+        "1 × Balken 5L"
       ],
       "parts": "32316-0:1"
     },
@@ -597,7 +597,7 @@
         "1 × Beam 7L",
         "1 × Bjelke 7L",
         "1 × Балка 7L",
-        "1 × Träger 7L"
+        "1 × Balken 7L"
       ],
       "parts": "32524-0:1"
     },
@@ -631,7 +631,7 @@
     {
       "text": [
         "1 × Notched axle 2L",
-        "1 × Aksel 2L med spor",
+        "1 × Aksling 2L med spor",
         "1 × Ось 2L с пазами",
         "1 × Achse 2L mit Kerben"
       ],
@@ -650,7 +650,7 @@
     {
       "text": [
         "1 × Notched axle 2L",
-        "1 × Aksel 2L med spor",
+        "1 × Aksling 2L med spor",
         "1 × Ось 2L с пазами",
         "1 × Achse 2L mit Kerben"
       ],
@@ -679,9 +679,9 @@
     {
       "text": [
         "Guide the red block onto the 7L axle. Line up both pins. Turn the worm until it meshes.",
-        "Skyv den røde klossen på akslingen på 7. Rett inn begge stiftene. Drei snekken til den griper inn.",
-        "Наденьте красный блок на ось длиной 7. Совместите оба штифта с отверстиями. Поверните червяк до зацепления.",
-        "Schiebe den roten Block auf die 7er-Achse. Richte beide Stifte aus. Drehe die Schnecke, bis sie eingreift."
+        "Skyv den røde klossen på 7L-akslingen. Rett inn begge stiftene. Drei snekken til den griper inn.",
+        "Наденьте красный блок на ось 7L. Совместите оба штифта с отверстиями. Поверните червяк до зацепления.",
+        "Schiebe den roten Block auf die 7L-Achse. Richte beide Stifte aus. Drehe die Schnecke, bis sie eingreift."
       ],
       "parts": "",
       "detail": 1
@@ -691,7 +691,7 @@
         "1 × L beam 3 × 5",
         "1 × L-bjelke 3 × 5",
         "1 × Г-балка 3 × 5",
-        "1 × L-Träger 3 × 5"
+        "1 × L-Balken 3 × 5"
       ],
       "parts": "32526-0:1"
     },
@@ -709,7 +709,7 @@
         "1 × L beam 3 × 5",
         "1 × L-bjelke 3 × 5",
         "1 × Г-балка 3 × 5",
-        "1 × L-Träger 3 × 5"
+        "1 × L-Balken 3 × 5"
       ],
       "parts": "32526-0:1"
     },
@@ -819,7 +819,8 @@
         "Вставьте круглый конец в мотор.",
         "Drücke das runde Ende in den Motor."
       ],
-      "parts": ""
+      "parts": "",
+      "detail": 1
     },
     {
       "text": [
@@ -888,7 +889,7 @@
     {
       "text": [
         "2 × Notched axle 2L",
-        "2 × Aksel 2L med spor",
+        "2 × Aksling 2L med spor",
         "2 × Ось 2L с пазами",
         "2 × Achse 2L mit Kerben"
       ],
@@ -899,7 +900,7 @@
         "1 × Beam 5L",
         "1 × Bjelke 5L",
         "1 × Балка 5L",
-        "1 × Träger 5L"
+        "1 × Balken 5L"
       ],
       "parts": "32316-0:1"
     },
@@ -945,7 +946,7 @@
         "1 × Beam 7L",
         "1 × Bjelke 7L",
         "1 × Балка 7L",
-        "1 × Träger 7L"
+        "1 × Balken 7L"
       ],
       "parts": "32524-0:1"
     },
@@ -970,7 +971,7 @@
     {
       "text": [
         "1 × Notched axle 2L",
-        "1 × Aksel 2L med spor",
+        "1 × Aksling 2L med spor",
         "1 × Ось 2L с пазами",
         "1 × Achse 2L mit Kerben"
       ],
@@ -1052,7 +1053,7 @@
     {
       "text": [
         "1 × Axle 3L",
-        "1 × Aksel 3L",
+        "1 × Aksling 3L",
         "1 × Ось 3L",
         "1 × Achse 3L"
       ],
@@ -1108,7 +1109,7 @@
     {
       "text": [
         "Slide the motor unit onto the axle through the bevel gear and three bushes. Press in both black pins.",
-        "Skyv motorenheten på akslingen gjennom vinkelhjulet og tre hylser. Trykk inn begge svarte stiftene.",
+        "Skyv motorenheten på akslingen gjennom det koniske tannhjulet og tre hylser. Trykk inn begge svarte stiftene.",
         "Наденьте узел мотора на ось через коническую шестерню и три втулки. Вдавите оба чёрных штифта.",
         "Schiebe die Motoreinheit über das Kegelrad und drei Buchsen auf die Achse. Drücke beide schwarzen Stifte ein."
       ],
@@ -1129,7 +1130,7 @@
         "1 × Beam 3L",
         "1 × Bjelke 3L",
         "1 × Балка 3L",
-        "1 × Träger 3L"
+        "1 × Balken 3L"
       ],
       "parts": "32523-0:1"
     },
@@ -1138,7 +1139,7 @@
         "1 × Beam 3L",
         "1 × Bjelke 3L",
         "1 × Балка 3L",
-        "1 × Träger 3L"
+        "1 × Balken 3L"
       ],
       "parts": "32523-0:1"
     },
@@ -1156,7 +1157,7 @@
         "1 × Double bend 3 × 3.8 × 7",
         "1 × Dobbeltbøyd bjelke 3 × 3,8 × 7",
         "1 × Дважды согнутая балка 3 × 3,8 × 7",
-        "1 × Doppelwinkelträger 3 × 3,8 × 7"
+        "1 × Doppelwinkelbalken 3 × 3,8 × 7"
       ],
       "parts": "32009-0:1"
     },
@@ -1165,14 +1166,14 @@
         "1 × Beam 3L",
         "1 × Bjelke 3L",
         "1 × Балка 3L",
-        "1 × Träger 3L"
+        "1 × Balken 3L"
       ],
       "parts": "32523-0:1"
     },
     {
       "text": [
         "1 × Axle 4L with stop",
-        "1 × Aksel 4L med stopp",
+        "1 × Aksling 4L med stopp",
         "1 × Ось 4L с упором",
         "1 × Achse 4L mit Anschlag"
       ],
@@ -1235,12 +1236,13 @@
     },
     {
       "text": [
-        "1 × Axle 3L",
-        "1 × Aksel 3L",
-        "1 × Ось 3L",
-        "1 × Achse 3L"
+        "Slide in the axle. Leave one hole width on each side.",
+        "Skyv inn akslingen. La én hullbredde stå igjen på hver side.",
+        "Вставьте ось. Оставьте по одному делению с каждой стороны.",
+        "Schiebe die Achse ein. Lass auf jeder Seite eine Lochbreite frei."
       ],
-      "parts": "4519-71:1"
+      "parts": "4519-71:1",
+      "detail": 1
     },
     {
       "text": [
@@ -1328,16 +1330,16 @@
         "1 × Beam 2L",
         "1 × Bjelke 2L",
         "1 × Балка 2L",
-        "1 × Träger 2L"
+        "1 × Balken 2L"
       ],
       "parts": "60483-0:1"
     },
     {
       "text": [
         "Slide the axle in until it is flush with the front of the 2L beam.",
-        "Skyv akslingen inn til den flukter med forsiden av bjelken på 2.",
-        "Вставьте ось заподлицо с передней стороной балки на 2 отверстия.",
-        "Schiebe die Achse vorne bündig in den 2er-Balken."
+        "Skyv akslingen inn til den flukter med forsiden av 2L-bjelken.",
+        "Вставьте ось заподлицо с передней стороной балки 2L.",
+        "Schiebe die Achse vorne bündig in den 2L-Balken."
       ],
       "parts": "4519-71:1"
     },
@@ -1355,7 +1357,7 @@
         "1 × Beam 2L",
         "1 × Bjelke 2L",
         "1 × Балка 2L",
-        "1 × Träger 2L"
+        "1 × Balken 2L"
       ],
       "parts": "60483-0:1"
     },
@@ -1391,7 +1393,7 @@
     {
       "text": [
         "1 × Four-pin block",
-        "1 × Blokk med fire stifter",
+        "1 × Kloss med fire stifter",
         "1 × Блок с четырьмя штифтами",
         "1 × Vierstiftblock"
       ],
@@ -1400,7 +1402,7 @@
     {
       "text": [
         "1 × Four-pin block",
-        "1 × Blokk med fire stifter",
+        "1 × Kloss med fire stifter",
         "1 × Блок с четырьмя штифтами",
         "1 × Vierstiftblock"
       ],
@@ -1411,7 +1413,7 @@
         "1 × Beam 3L",
         "1 × Bjelke 3L",
         "1 × Балка 3L",
-        "1 × Träger 3L"
+        "1 × Balken 3L"
       ],
       "parts": "32523-0:1"
     },
@@ -1420,7 +1422,7 @@
         "1 × Beam 3L",
         "1 × Bjelke 3L",
         "1 × Балка 3L",
-        "1 × Träger 3L"
+        "1 × Balken 3L"
       ],
       "parts": "32523-0:1"
     },
@@ -1501,7 +1503,7 @@
         "1 × L beam 2 × 4",
         "1 × L-bjelke 2 × 4",
         "1 × Г-балка 2 × 4",
-        "1 × L-Träger 2 × 4"
+        "1 × L-Balken 2 × 4"
       ],
       "parts": "32140-0:1"
     },
@@ -1530,7 +1532,8 @@
         "Соедините узлы по отмеченным отверстиям.",
         "Verbinde die Baugruppen an den markierten Löchern."
       ],
-      "parts": ""
+      "parts": "",
+      "detail": 1
     },
     {
       "text": [
@@ -1555,7 +1558,7 @@
         "1 × Beam 3L",
         "1 × Bjelke 3L",
         "1 × Балка 3L",
-        "1 × Träger 3L"
+        "1 × Balken 3L"
       ],
       "parts": "32523-0:1"
     },
@@ -1573,7 +1576,7 @@
         "1 × Beam 15L",
         "1 × Bjelke 15L",
         "1 × Балка 15L",
-        "1 × Träger 15L"
+        "1 × Balken 15L"
       ],
       "parts": "32278-0:1"
     },
@@ -1609,7 +1612,7 @@
         "1 × Double bend 3 × 3.8 × 7",
         "1 × Dobbeltbøyd bjelke 3 × 3,8 × 7",
         "1 × Дважды согнутая балка 3 × 3,8 × 7",
-        "1 × Doppelwinkelträger 3 × 3,8 × 7"
+        "1 × Doppelwinkelbalken 3 × 3,8 × 7"
       ],
       "parts": "32009-0:1"
     },
@@ -1618,7 +1621,7 @@
         "1 × Double bend 3 × 3.8 × 7",
         "1 × Dobbeltbøyd bjelke 3 × 3,8 × 7",
         "1 × Дважды согнутая балка 3 × 3,8 × 7",
-        "1 × Doppelwinkelträger 3 × 3,8 × 7"
+        "1 × Doppelwinkelbalken 3 × 3,8 × 7"
       ],
       "parts": "32009-0:1"
     },
@@ -1627,7 +1630,7 @@
         "1 × Beam 15L",
         "1 × Bjelke 15L",
         "1 × Балка 15L",
-        "1 × Träger 15L"
+        "1 × Balken 15L"
       ],
       "parts": "32278-0:1"
     },
@@ -1663,7 +1666,7 @@
         "1 × Beam 9L",
         "1 × Bjelke 9L",
         "1 × Балка 9L",
-        "1 × Träger 9L"
+        "1 × Balken 9L"
       ],
       "parts": "40490-0:1"
     },
@@ -1672,7 +1675,7 @@
         "1 × Beam 15L",
         "1 × Bjelke 15L",
         "1 × Балка 15L",
-        "1 × Träger 15L"
+        "1 × Balken 15L"
       ],
       "parts": "32278-0:1"
     },
@@ -1708,7 +1711,7 @@
         "1 × Beam 9L",
         "1 × Bjelke 9L",
         "1 × Балка 9L",
-        "1 × Träger 9L"
+        "1 × Balken 9L"
       ],
       "parts": "40490-0:1"
     },
@@ -1723,10 +1726,10 @@
     },
     {
       "text": [
-        "Turn the frame so the spare pin is at bottom left. Fit the bent beam.",
-        "Snu rammen så den ledige stiften er nederst til venstre. Sett på vinkelbjelken.",
-        "Поверните раму свободным штифтом вниз влево. Поставьте изогнутую балку.",
-        "Drehe den Rahmen, bis der freie Stift unten links ist. Stecke den Winkelbalken auf."
+        "Turn the frame so the free pin is at bottom left. Fit the double bend.",
+        "Snu rammen så den ledige stiften er nederst til venstre. Sett på den dobbeltbøyde bjelken.",
+        "Поверните раму свободным штифтом вниз влево. Поставьте дважды согнутую балку.",
+        "Drehe den Rahmen, bis der freie Stift unten links ist. Stecke den Doppelwinkelbalken auf."
       ],
       "parts": "32009-0:1"
     },
@@ -1735,7 +1738,7 @@
         "1 × Double bend 3 × 3.8 × 7",
         "1 × Dobbeltbøyd bjelke 3 × 3,8 × 7",
         "1 × Дважды согнутая балка 3 × 3,8 × 7",
-        "1 × Doppelwinkelträger 3 × 3,8 × 7"
+        "1 × Doppelwinkelbalken 3 × 3,8 × 7"
       ],
       "parts": "32009-0:1"
     },
@@ -1762,7 +1765,7 @@
         "1 × Beam 15L",
         "1 × Bjelke 15L",
         "1 × Балка 15L",
-        "1 × Träger 15L"
+        "1 × Balken 15L"
       ],
       "parts": "32278-0:1"
     },
@@ -1916,7 +1919,7 @@
         "1 × L beam 2 × 4",
         "1 × L-bjelke 2 × 4",
         "1 × Г-балка 2 × 4",
-        "1 × L-Träger 2 × 4"
+        "1 × L-Balken 2 × 4"
       ],
       "parts": "32140-0:1"
     },
@@ -1925,7 +1928,7 @@
         "1 × L beam 2 × 4",
         "1 × L-bjelke 2 × 4",
         "1 × Г-балка 2 × 4",
-        "1 × L-Träger 2 × 4"
+        "1 × L-Balken 2 × 4"
       ],
       "parts": "32140-0:1"
     },
@@ -1934,7 +1937,7 @@
         "1 × Beam 5L",
         "1 × Bjelke 5L",
         "1 × Балка 5L",
-        "1 × Träger 5L"
+        "1 × Balken 5L"
       ],
       "parts": "32316-0:1"
     },
@@ -1943,7 +1946,7 @@
         "1 × Beam 5L",
         "1 × Bjelke 5L",
         "1 × Балка 5L",
-        "1 × Träger 5L"
+        "1 × Balken 5L"
       ],
       "parts": "32316-0:1"
     },
@@ -1996,10 +1999,10 @@
     },
     {
       "text": [
-        "Press the catches. Remove both ends of cable A.",
-        "Trykk inn låsene. Ta ut begge ender av kabel A.",
-        "Прижмите защёлки. Отсоедините оба конца кабеля A.",
-        "Drücke die Rastnasen. Löse beide Enden von Kabel A."
+        "Leave cable A plugged in at both ends.",
+        "La kabel A stå i begge endene.",
+        "Кабель A оставьте подключённым с обоих концов.",
+        "Lass Kabel A an beiden Enden eingesteckt."
       ],
       "parts": "",
       "optional": 1
@@ -2007,7 +2010,7 @@
     {
       "text": [
         "Support the clock. Pull off the touch sensor and then the rear stand.",
-        "Støtt klokken. Ta av berøringssensoren og så det bakre stativet.",
+        "Støtt klokken. Ta av trykksensoren og så det bakre stativet.",
         "Придерживайте часы. Снимите датчик касания, затем заднюю подставку.",
         "Stütze die Uhr. Ziehe zuerst den Berührungssensor und dann die hintere Stütze ab."
       ],
@@ -2017,7 +2020,7 @@
     {
       "text": [
         "Pull the two lower blocks and their beams off together.",
-        "Trekk av begge de nedre blokkene sammen med bjelkene.",
+        "Trekk av begge de nedre klossene sammen med bjelkene.",
         "Снимите оба нижних блока вместе с балками.",
         "Ziehe die beiden unteren Blöcke mit ihren Balken ab."
       ],
@@ -2037,10 +2040,10 @@
     },
     {
       "text": [
-        "Hold the frame. Pull the EV3 straight back.",
-        "Hold rammen. Trekk EV3 rett bakover.",
-        "Держите раму. Потяните EV3 назад.",
-        "Halte den Rahmen und ziehe den EV3 nach hinten."
+        "Hold the frame. Pull the EV3 straight back.\nIf cable A gets tight, take it out of the EV3.",
+        "Hold rammen. Trekk EV3 rett bakover.\nHvis kabel A strammer, trekker du den ut av EV3.",
+        "Держите раму. Потяните EV3 назад.\nЕсли кабель A натянется, отсоедините его от EV3.",
+        "Halte den Rahmen und ziehe den EV3 nach hinten.\nWenn Kabel A spannt, zieh es aus dem EV3."
       ],
       "parts": "",
       "detail": 1,
@@ -2048,10 +2051,10 @@
     },
     {
       "text": [
-        "Squeeze both tabs. Lift off the AA lid.",
-        "Klem inn begge låsene. Løft av AA-lokket.",
-        "Сожмите обе защёлки. Снимите крышку отсека AA.",
-        "Drücke beide Laschen zusammen. Hebe den Batteriedeckel ab."
+        "Squeeze both tabs. Lift off the AA lid.\nCable A is not shown in these pictures.",
+        "Klem inn begge låsene. Løft av AA-lokket.\nKabel A vises ikke på disse bildene.",
+        "Сожмите обе защёлки. Снимите крышку отсека AA.\nКабель A на этих рисунках не показан.",
+        "Drücke beide Laschen zusammen. Hebe den Batteriedeckel ab.\nKabel A fehlt auf diesen Bildern."
       ],
       "parts": "",
       "optional": 1

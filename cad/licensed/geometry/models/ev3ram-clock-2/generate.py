@@ -144,6 +144,7 @@ def main():
     if not a.render:
         return
     prepare.BUILD = ROOT / "build/lib"
+    prepare.BUILD.mkdir(parents=True, exist_ok=True)
     prepare.geometry({row[0] for row in parts.values()} | {"99141c01", "99143"}, prefix=HERE.name+"-")
     src = prepare.BUILD / f"{HERE.name}-cad.json"
     routes = plan.get("routes", {})
