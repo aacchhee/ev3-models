@@ -1,0 +1,85 @@
+[
+  {
+    "op": "start",
+    "args": [],
+    "body": [
+      {
+        "op": "wait_button",
+        "args": [
+          "center",
+          "pressed"
+        ]
+      },
+      {
+        "op": "repeat",
+        "args": [
+          2
+        ],
+        "body": [
+          {
+            "op": "if",
+            "args": [
+              {
+                "op": "not",
+                "args": [
+                  {
+                    "op": "pressed",
+                    "args": [
+                      4,
+                      "pressed"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "body": [
+              {
+                "op": "motor_at",
+                "args": [
+                  "A",
+                  245,
+                  "degrees",
+                  -15
+                ]
+              }
+            ]
+          },
+          {
+            "op": "if",
+            "args": [
+              {
+                "op": "not",
+                "args": [
+                  {
+                    "op": "pressed",
+                    "args": [
+                      4,
+                      "pressed"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "body": [
+              {
+                "op": "motor_at",
+                "args": [
+                  "D",
+                  245,
+                  "degrees",
+                  -15
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "op": "motor_stop",
+        "args": [
+          "AD"
+        ]
+      }
+    ]
+  }
+]
