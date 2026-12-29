@@ -107,7 +107,9 @@ class EnterpriseBuild(TestCase):
     def test_dual_shows_both_sensors_and_reuses_input_one(self):
         pair = self.steps['colour-left-cable']
         self.assertEqual(pair['routes'], ['right','left'])
-        self.assertEqual(pair['tags'], pair['routes'])
+        # The right cable stays plugged in from its own step, so it is pale and has no label.
+        self.assertEqual(pair['fixedRoutes'], ['right'])
+        self.assertEqual(pair['tags'], ['left'])
         self.assertFalse({72,118}.intersection(pair.get('away', [])))
         complete = self.plan['comparisons']['final']
         self.assertCountEqual(complete['routes'], ['A','B','C','range','gyro','left','right'])

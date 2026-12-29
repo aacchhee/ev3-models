@@ -59,7 +59,7 @@ class DroidBot2(_StripeReadings, Inputs, _ModularBase):
 
 @dataclass(frozen=True, kw_only=True)
 class Cor3Wiring:
-    """Left and right are seen from behind the brick facing the tool."""
+    """Seen from behind the brick, left is the button side and right the colour side."""
 
     left_motor: str = "B"
     right_motor: str = "C"
