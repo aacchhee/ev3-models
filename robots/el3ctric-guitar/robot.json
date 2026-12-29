@@ -4,6 +4,8 @@
   "api": [
     "el3ctric-guitar"
   ],
-  "guide": "incomplete",
-  "model": "cad/mechanisms/geometry/models/el3ctric-guitar/model.ldr"
+  "guide": "illustrated",
+  "model": "cad/bonus/geometry/models/el3ctric-guitar/model.ldr",
+  "fitted": "D",
+  "plan": "cad/bonus/geometry/models/el3ctric-guitar/plan.json"
 }

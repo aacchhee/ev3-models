@@ -1,0 +1,379 @@
+el3ctric-guitar:
+  - title: ["EL3CTRIC GUITAR", "EL3CTRIC GUITAR", "EL3CTRIC GUITAR", "EL3CTRIC GUITAR"]
+    steps:
+      - plate: el3ctric-guitar-01
+        text: ["Count from one end of a 15L beam. Push long blue pins into holes 1 and 8, short end first.", "Tell fra enden av en 15L-bjelke. Sett lange blå pinner i hull 1 og 8 med den korte enden først.", "Считайте от края балки 15L. Вставьте длинные синие штифты в отверстия 1 и 8 коротким концом.", "Zähle vom Ende eines 15L-Trägers. Stecke lange blaue Stifte mit dem kurzen Ende voran in Loch 1 und 8."]
+      - plate: el3ctric-guitar-02
+        text: ["Count from the same end. Push four more blue pins into holes 9, 11, 12 and 14, short end first.", "Tell fra samme ende. Sett fire blå pinner til i hull 9, 11, 12 og 14 med den korte enden først.", "Считайте от того же края. Вставьте ещё четыре синих штифта в отверстия 9, 11, 12 и 14 коротким концом.", "Zähle vom gleichen Ende. Stecke vier weitere blaue Stifte mit dem kurzen Ende voran in Loch 9, 11, 12 und 14."]
+      - plate: el3ctric-guitar-03
+        text: ["Turn the beam over. Push a black pin into hole 4 from the other side.", "Snu bjelken. Sett en svart pinne i hull 4 fra den andre siden.", "Переверните балку. С другой стороны вставьте чёрный штифт в отверстие 4.", "Drehe den Träger um. Stecke von der anderen Seite einen schwarzen Stift in Loch 4."]
+      - plate: el3ctric-guitar-04
+        text: ["Turn back to the blue pins. Press the 13L beam onto pins 1 and 8 of the 15L beam.", "Snu tilbake til de blå pinnene. Trykk 13L-bjelken på pinnene i hull 1 og 8 på 15L-bjelken.", "Поверните балку синими штифтами к себе. Наденьте балку 13L на штифты в отверстиях 1 и 8 балки 15L.", "Drehe die blauen Stifte zu dir. Drücke den 13L-Träger auf die Stifte in Loch 1 und 8 des 15L-Trägers."]
+      - plate: el3ctric-guitar-05
+        text: ["Fit the short arm of the L to the next two pins. Point the long arm down.", "Sett den korte armen på vinkelbjelken på de to neste pinnene. La den lange armen peke ned.", "Наденьте короткую сторону уголка на следующие два штифта. Направьте длинную сторону вниз.", "Drücke den kurzen L-Schenkel auf die nächsten zwei Stifte. Der lange Schenkel zeigt nach unten."]
+      - plate: el3ctric-guitar-06
+        text: ["From the free end of the 13L beam, use holes 1 and 5. Push the blue pins in long end first.", "Bruk hull 1 og 5 fra den frie enden av 13L-bjelken. Skyv inn de blå pinnene med den lange enden først.", "От свободного конца балки 13L отсчитайте отверстия 1 и 5. Вставьте синие штифты длинным концом.", "Nimm Loch 1 und 5 vom freien Ende des 13L-Trägers. Schiebe die blauen Stifte mit dem langen Ende voran ein."]
+      - plate: el3ctric-guitar-07
+        text: ["Aim the black window along the neck. Press the two round holes onto the last two pins.", "Rett det svarte vinduet langs halsen. Trykk de to runde hullene på de to siste pinnene.", "Направьте чёрное окошко вдоль грифа. Наденьте два круглых отверстия на последние два штифта.", "Richte das schwarze Fenster am Hals entlang aus. Drücke die zwei runden Löcher auf die letzten beiden Stifte."]
+      - plate: el3ctric-guitar-08
+        text: ["Fit a second 15L beam onto all six blue pins.", "Trykk en ny 15L-bjelke på alle seks blå pinner.", "Наденьте вторую балку 15L на все шесть синих штифтов.", "Drücke einen zweiten 15L-Träger auf alle sechs blauen Stifte."]
+      - plate: el3ctric-guitar-09
+        text: ["Push a black pin in opposite the first black pin.", "Sett inn en svart pinne rett overfor den første svarte pinnen.", "Вставьте чёрный штифт точно напротив первого чёрного штифта.", "Stecke einen schwarzen Stift genau gegenüber dem ersten schwarzen Stift ein."]
+      - plate: el3ctric-guitar-10
+        text: ["On the table, put a grey 3L axle in each cross hole. Leave two holes of each axle sticking out.", "Legg delen på bordet og sett en grå 3L-aksel i hvert krysshull. La to hull av hver aksel stikke ut.", "На столе вставьте серые оси 3L в оба крестообразных отверстия. Снаружи должно остаться по два деления.", "Lege das Teil auf den Tisch und stecke eine graue 3L-Achse in jedes Kreuzloch. Je zwei Löcher der Achsen stehen heraus."]
+      - plate: el3ctric-guitar-11
+        text: ["Press a blue pin into the short arm, short end first.", "Sett en blå pinne i den korte armen med den korte enden først.", "Вставьте синий штифт в короткое плечо коротким концом вперёд.", "Stecke einen blauen Stift mit dem kurzen Ende voran in den kurzen Arm."]
+      - plate: el3ctric-guitar-12
+        text: ["Fit another beside the other axle, short end first.", "Fest en ny ved den andre akselen med den korte enden først.", "Вставьте второй штифт рядом с другой осью коротким концом вперёд.", "Setze den zweiten Stift neben die andere Achse mit dem kurzen Ende voran ein."]
+      - plate: el3ctric-guitar-13
+        text: ["Push the 9L beam onto the axle and pin at the long end.", "Trykk 9L-bjelken på akselen og pinnen i den lange enden.", "Наденьте балку 9L на ось и штифт длинного конца.", "Schiebe den 9L-Träger am langen Ende auf Achse und Stift."]
+      - plate: el3ctric-guitar-14
+        text: ["Slide the axle and pin through the upright below the sensor.", "Tre akselen og pinnen gjennom bjelken under sensoren.", "Проденьте ось и штифт через стойку под датчиком.", "Schiebe Achse und Stift durch die Stütze unter dem Sensor."]
+      - plate: el3ctric-guitar-15
+        text: ["Fit the second bent beam over both axles and both pins.", "Trykk den andre knekkbjelken på begge aksler og begge pinner.", "Наденьте вторую изогнутую балку на обе оси и оба штифта.", "Drücke den zweiten Knickträger auf die beiden Achsen und Stifte."]
+      - plate: el3ctric-guitar-16
+        text: ["Insert the 7L axle through the middle of the sensor mount. Centre the 9L axle in the end hole and the 7L axle in its hole.", "Tre 7L-akselen gjennom midten av sensorfestet. Sett 9L-akselen i endehullet og sentrer begge akslene.", "Проденьте ось 7L через середину крепления датчика. Вставьте ось 9L в крайнее отверстие и выровняйте обе оси по центру.", "Führe die 7L-Achse durch die Mitte der Sensorhalterung. Stecke die 9L-Achse ins Endloch und richte beide Achsen mittig aus."]
+      - plate: el3ctric-guitar-17
+        text: ["Slide a red block with two cross holes onto both axles, up to the beam.", "Tre en rød kloss med to krysshull på begge akslene helt inn til bjelken.", "Наденьте красный блок с двумя крестами на обе оси до балки.", "Schiebe einen roten Block mit zwei Kreuzlöchern auf beide Achsen bis an den Träger."]
+      - plate: el3ctric-guitar-18
+        text: ["Slide another red block against the first one.", "Skyv en ny rød kloss inntil den første.", "Придвиньте ещё один красный блок к первому.", "Schiebe einen zweiten roten Block bis an den ersten."]
+      - plate: el3ctric-guitar-19
+        text: ["Fit a red block with one cross hole onto the longer axle. Turn the two round holes down.", "Tre en rød kloss med ett krysshull på den lengste akselen. Vri de to runde hullene ned.", "Наденьте красный блок с одним крестом на более длинную ось. Поверните два круглых отверстия вниз.", "Stecke einen roten Block mit einem Kreuzloch auf die längere Achse. Drehe die zwei runden Löcher nach unten."]
+      - plate: el3ctric-guitar-20
+        text: ["Push two black pins into the round holes from the cable side.", "Sett to svarte pinner i de runde hullene fra kabelsiden.", "Вставьте два чёрных штифта в круглые отверстия со стороны разъёма.", "Stecke von der Kabelseite zwei schwarze Stifte in die runden Löcher."]
+      - plate: el3ctric-guitar-21
+        text: ["Slide a red block with two cross holes onto both axles, up to the beam.", "Tre en rød kloss med to krysshull på begge akslene helt inn til bjelken.", "Наденьте красный блок с двумя крестами на обе оси до балки.", "Schiebe einen roten Block mit zwei Kreuzlöchern auf beide Achsen bis an den Träger."]
+      - plate: el3ctric-guitar-22
+        text: ["Slide another red block against the first one.", "Skyv en ny rød kloss inntil den første.", "Придвиньте ещё один красный блок к первому.", "Schiebe einen zweiten roten Block bis an den ersten."]
+      - plate: el3ctric-guitar-23
+        text: ["Fit a red block with one cross hole onto the longer axle. Turn the two round holes down.", "Tre en rød kloss med ett krysshull på den lengste akselen. Vri de to runde hullene ned.", "Наденьте красный блок с одним крестом на более длинную ось. Поверните два круглых отверстия вниз.", "Stecke einen roten Block mit einem Kreuzloch auf die längere Achse. Drehe die zwei runden Löcher nach unten."]
+      - plate: el3ctric-guitar-24
+        text: ["Push two black pins into the round holes from the cable side.", "Sett to svarte pinner i de runde hullene fra kabelsiden.", "Вставьте два чёрных штифта в круглые отверстия со стороны разъёма.", "Stecke von der Kabelseite zwei schwarze Stifte in die runden Löcher."]
+      - plate: el3ctric-guitar-25
+        text: ["Plug a 25 cm cable into the infrared sensor. Leave the other end loose for step 32.", "Sett en 25 cm kabel i IR-sensoren. La den andre enden være løs til trinn 32.", "Подключите кабель 25 см к ИК-датчику. Оставьте второй конец свободным до шага 32.", "Stecke ein 25 cm langes Kabel in den Infrarotsensor. Lass das andere Ende bis Schritt 32 frei."]
+      - plate: el3ctric-guitar-26
+        text: ["Fit the charged rechargeable battery or six AA batteries. Lay the EV3 screen down on the table.", "Sett inn det oppladede batteriet eller seks AA-batterier. Legg EV3 med skjermen ned på bordet.", "Установите заряженный аккумулятор или шесть батареек AA. Положите EV3 экраном вниз на стол.", "Setze den geladenen Akku oder sechs AA-Batterien ein. Lege den EV3 mit dem Display nach unten auf den Tisch."]
+      - plate: el3ctric-guitar-27
+        text: ["Count only round holes from the USB side. Push black pins into holes 2 and 6 at each end.", "Tell bare runde hull fra USB-siden. Sett svarte pinner i hull 2 og 6 i hver ende.", "Считайте только круглые отверстия со стороны USB. Вставьте чёрные штифты в отверстия 2 и 6 с обоих концов.", "Zähle von der USB-Seite nur runde Löcher. Stecke an beiden Enden schwarze Stifte in Loch 2 und 6."]
+      - plate: el3ctric-guitar-28
+        text: ["Press on the two bent beams. Both short arms turn out at the speaker end.", "Trykk på begge knekkbjelkene. Begge korte armer vender utover ved høyttaleren.", "Установите две изогнутые балки. У динамика короткие концы смотрят наружу.", "Drücke die beiden Knickträger auf. Beide kurzen Schenkel zeigen beim Lautsprecher nach außen."]
+      - plate: el3ctric-guitar-29
+        text: ["Press a blue axle pin into each tip, cross end first.", "Sett en blå akselpinne i hver spiss med kryssenden først.", "Вставьте в каждый конец синий осевой штифт крестом вперёд.", "Stecke in jede Spitze einen blauen Achsstift mit dem Kreuzende voran."]
+      - plate: el3ctric-guitar-30
+        text: ["Slide a grey sleeve over each round end until it clicks.", "Trykk en grå hylse på hver rund ende til det klikker.", "Наденьте серые втулки на круглые концы до щелчка.", "Drücke je eine graue Hülse auf das runde Ende, bis es klickt."]
+      - plate: el3ctric-guitar-31
+        text: ["Face the USB side toward the neck. Keep the cable above the EV3 and press in the four pins.", "Vend USB-siden mot halsen. Hold kabelen over EV3 og trykk inn de fire pinnene.", "Поверните EV3 стороной USB к грифу. Поднимите кабель над EV3 и вдавите четыре штифта.", "Drehe die USB-Seite zum Hals. Halte das Kabel über dem EV3 und drücke die vier Stifte ein."]
+      - plate: el3ctric-guitar-32
+        text: ["Loop the cable outside the buttons. Plug it into port 4.", "Legg kabelen i en bue utenom knappene. Sett den i port 4.", "Проложите кабель в обход кнопок. Подключите его к порту 4.", "Führe das Kabel in einem Bogen an den Tasten vorbei. Stecke es in Anschluss 4."]
+      - plate: el3ctric-guitar-33
+        text: ["Build the switch on the table. Press a grey four-pin block into holes 1 and 3 of a 5L beam.", "Bygg bryteren på bordet. Trykk en grå blokk med fire pinner i hull 1 og 3 på en 5L-bjelke.", "Соберите выключатель на столе. Вставьте серый блок с четырьмя штифтами в отверстия 1 и 3 балки 5L.", "Baue den Schalter auf dem Tisch. Drücke einen grauen Vierstiftblock in Loch 1 und 3 eines 5L-Trägers."]
+      - plate: el3ctric-guitar-34
+        text: ["Push two black pins into the grey block from the same side.", "Sett to svarte pinner i den grå blokken fra samme side.", "Вставьте два чёрных штифта в серый блок с одной стороны.", "Stecke zwei schwarze Stifte von derselben Seite in den grauen Block."]
+      - plate: el3ctric-guitar-35
+        text: ["Fit another 5L beam level with the first.", "Fest en ny 5L-bjelke kant i kant med den første.", "Установите вторую балку 5L вровень с первой.", "Drücke einen zweiten 5L-Träger bündig zum ersten auf."]
+      - plate: el3ctric-guitar-36
+        text: ["Push the grey double pin into the bottom two holes.", "Trykk den grå dobbeltpinnen inn i de to nederste hullene.", "Вставьте серый двойной штифт в два нижних отверстия.", "Drücke den grauen Doppelstift in die zwei untersten Löcher."]
+      - plate: el3ctric-guitar-37
+        text: ["Fit the third 5L beam onto the double pin.", "Fest den tredje 5L-bjelken på dobbeltpinnen.", "Наденьте третью балку 5L на двойной штифт.", "Drücke den dritten 5L-Träger auf den Doppelstift."]
+      - plate: el3ctric-guitar-38
+        text: ["Press another four-pin block into the first and third holes from the top.", "Sett en ny blokk med fire pinner i første og tredje hull ovenfra.", "Вставьте ещё один блок с четырьмя штифтами в первое и третье отверстия сверху.", "Drücke einen weiteren Vierstiftblock von oben ins erste und dritte Loch."]
+      - plate: el3ctric-guitar-39
+        text: ["Fit a 7L beam one hole higher than the 5L beams.", "Sett en 7L-bjelke ett hull høyere enn 5L-bjelkene.", "Установите балку 7L на одно отверстие выше балок 5L.", "Setze einen 7L-Träger ein Loch höher als die 5L-Träger."]
+      - plate: el3ctric-guitar-40
+        text: ["Fit a four-pin block at the top of the 7L beam.", "Fest en blokk med fire pinner øverst på 7L-bjelken.", "Сверху на балку 7L установите блок с четырьмя штифтами.", "Drücke einen Vierstiftblock oben auf den 7L-Träger."]
+      - plate: el3ctric-guitar-41
+        text: ["Push long blue pins into holes 5 and 7 from the top, short end first.", "Sett lange blå pinner i hull 5 og 7 ovenfra med den korte enden først.", "Вставьте длинные синие штифты в отверстия 5 и 7 сверху коротким концом.", "Stecke lange blaue Stifte mit dem kurzen Ende voran von oben in Loch 5 und 7."]
+      - plate: el3ctric-guitar-42
+        text: ["Fit the touch sensor over both blue pins. The red button points up.", "Tre trykksensoren på begge blå pinner. Den røde knappen peker opp.", "Наденьте датчик касания на оба синих штифта. Красная кнопка смотрит вверх.", "Drücke den Berührungssensor auf beide blauen Stifte. Der rote Knopf zeigt nach oben."]
+      - plate: el3ctric-guitar-43
+        text: ["Fit a second 7L beam over all four pins.", "Trykk en ny 7L-bjelke på alle fire pinnene.", "Наденьте вторую балку 7L на все четыре штифта.", "Drücke einen zweiten 7L-Träger auf alle vier Stifte."]
+      - plate: el3ctric-guitar-44
+        text: ["Put the pin with a hole in the second hole from the top. Fit the four-pin block below it.", "Sett pinnen med hull i det andre hullet ovenfra. Fest blokken med fire pinner under den.", "Вставьте штифт с ушком во второе отверстие сверху. Под ним закрепите блок с четырьмя штифтами.", "Stecke den Stift mit Loch ins zweite Loch von oben. Drücke den Vierstiftblock darunter."]
+      - plate: el3ctric-guitar-45
+        text: ["Push two black pins in from the side with the other black pins.", "Skyv inn to svarte pinner fra siden med de andre svarte pinnene.", "Вставьте два чёрных штифта со стороны остальных чёрных штифтов.", "Stecke zwei schwarze Stifte von der Seite mit den anderen schwarzen Stiften ein."]
+      - plate: el3ctric-guitar-46
+        text: ["Push the black ball pin in from the button side.", "Sett den svarte kulepinnen inn fra knappsiden.", "Вставьте чёрный штифт с шариком со стороны кнопки.", "Schiebe den schwarzen Kugelstift von der Knopfseite ein."]
+      - plate: el3ctric-guitar-47
+        text: ["Fit the last 5L beam over the three grey pins.", "Trykk den siste 5L-bjelken på de tre grå pinnene.", "Наденьте последнюю балку 5L на три серых штифта.", "Drücke den letzten 5L-Träger auf die drei grauen Stifte."]
+      - plate: el3ctric-guitar-48
+        text: ["Start the trigger on the table. Push a black ball pin through the round hole in a red block.", "Start med spaken på bordet. Trykk en svart kulepinne gjennom det runde hullet i en rød kloss.", "Начните собирать рычаг на столе. Вставьте чёрный штифт с шариком в круглое отверстие красного блока.", "Beginne den Hebel auf dem Tisch. Drücke einen schwarzen Kugelstift ins runde Loch eines roten Blocks."]
+      - plate: el3ctric-guitar-49
+        text: ["Fit the grey ball axle and the red 2L axle from the same side.", "Sett inn den grå kuleakselen og den røde 2L-akselen fra samme side.", "Вставьте серую ось с шариком и красную ось 2L с одной стороны.", "Schiebe die graue Kugelachse und die rote 2L-Achse von derselben Seite ein."]
+      - plate: el3ctric-guitar-50
+        text: ["Slide the narrow ends of both cams onto the red axle. Line up the centres.", "Tre de smale endene av begge kammene på den røde akselen. Rett inn midthullene.", "Наденьте оба кулачка узкими концами на красную ось. Совместите центральные отверстия.", "Schiebe beide Nocken mit den schmalen Enden auf die rote Achse. Richte die Mittellöcher aus."]
+      - plate: el3ctric-guitar-51
+        text: ["Push the dark grey 4L axle through the centres up to its stop.", "Skyv den mørkegrå 4L-akselen gjennom midthullene helt til stopperen.", "Проденьте тёмно-серую ось 4L через центры до упора.", "Schiebe die dunkelgraue 4L-Achse bis zum Anschlag durch die Mitte."]
+      - plate: el3ctric-guitar-52
+        text: ["Slide a red block onto the pivot against the cams. Point it away from the red axle.", "Tre en rød kloss på akselen inntil kammene. La den peke bort fra den røde akselen.", "Наденьте красный блок на ось до кулачков. Направьте его от красной оси.", "Schiebe einen roten Block auf die Achse bis an die Nocken. Drehe ihn von der roten Achse weg."]
+      - plate: el3ctric-guitar-53
+        text: ["Insert a 5L axle from the side without cams. Stop when its tip is flush with the red block.", "Sett en 5L-aksel inn fra siden uten kammer. Stopp når spissen er i flukt med den røde klossen.", "Вставьте ось 5L со стороны без кулачков. Остановитесь, когда конец будет вровень с красным блоком.", "Schiebe eine 5L-Achse von der Seite ohne Nocken ein. Halte an, wenn die Spitze bündig mit dem roten Block ist."]
+      - plate: el3ctric-guitar-54
+        text: ["Slide the pivot through the top grey hole. The cams rest on the red button.", "Skyv akselen gjennom det øverste grå hullet. Kammene hviler på den røde knappen.", "Вставьте ось в верхнее серое отверстие. Кулачки лежат на красной кнопке.", "Schiebe die Achse durch das oberste graue Loch. Die Nocken liegen auf dem roten Knopf."]
+      - plate: el3ctric-guitar-55
+        text: ["Slide the second red block over both axles up to the grey block.", "Tre den andre røde klossen på begge akslene helt inn til den grå blokken.", "Наденьте второй красный блок на обе оси до серого блока.", "Schiebe den zweiten roten Block auf beide Achsen bis zum grauen Block."]
+      - plate: el3ctric-guitar-56
+        text: ["Stretch the red band around the two balls facing you. Seat it behind the grey ball and the lower black ball.", "Strekk den røde strikken rundt de to kulene mot deg. Legg den bak den grå kulen og den nederste svarte kulen.", "Натяните красную резинку на два шарика перед вами. Заведите её за серый шарик и нижний чёрный шарик.", "Spanne das rote Gummiband um die zwei Kugeln vor dir. Lege es hinter die graue und die untere schwarze Kugel."]
+      - plate: el3ctric-guitar-57
+        text: ["Press all four black pins into the speaker side. Check that the lever springs back.", "Trykk alle fire svarte pinner inn på høyttalersiden. Sjekk at spaken fjærer tilbake.", "Вставьте четыре чёрных штифта со стороны динамика. Проверьте, возвращается ли рычаг.", "Drücke alle vier schwarzen Stifte an der Lautsprecherseite ein. Prüfe, ob der Hebel zurückfedert."]
+      - plate: el3ctric-guitar-58
+        text: ["Start the motor frame on the table. Push two black pins into each short end.", "Bygg motorrammen på bordet. Sett to svarte pinner i hver kortside.", "Соберите раму мотора на столе. Вставьте по два чёрных штифта в каждый короткий торец.", "Baue den Motorrahmen auf dem Tisch. Stecke je zwei schwarze Stifte in die kurzen Seiten."]
+      - plate: el3ctric-guitar-59
+        text: ["Put two black pins in the corner holes at one end.", "Sett to svarte pinner i hjørnehullene i den ene enden.", "Вставьте два чёрных штифта в угловые отверстия с одного конца.", "Stecke zwei schwarze Stifte an einem Ende in die Ecklöcher."]
+      - plate: el3ctric-guitar-60
+        text: ["Push two blue pins through the top edge, long end first. Centre both pins.", "Sett to blå pinner i den øvre kanten med den lange enden først. Sentrer begge.", "Вставьте два синих штифта в верхний край длинным концом вперёд. Выровняйте их по центру.", "Stecke zwei blaue Stifte mit dem langen Ende voran in den oberen Rand. Richte beide mittig aus."]
+      - plate: el3ctric-guitar-61
+        text: ["Fit the red blocks onto the black pins. Point both cross holes toward the blue pins.", "Trykk de røde klossene på de svarte pinnene. Vend begge krysshull mot de blå pinnene.", "Наденьте красные блоки на чёрные штифты. Направьте оба креста к синим штифтам.", "Drücke die roten Blöcke auf die schwarzen Stifte. Beide Kreuzlöcher zeigen zu den blauen Stiften."]
+      - plate: el3ctric-guitar-62
+        text: ["Slide the motor through the frame, socket first. Hold its tab between the red blocks until step 63.", "Skyv motoren gjennom rammen med kontakten først. Hold festet mellom de røde klossene til trinn 63.", "Проденьте мотор в раму разъёмом вперёд. До шага 63 держите выступ между красными блоками.", "Führe den Motor mit der Buchse voran durch den Rahmen. Halte die Lasche bis Schritt 63 zwischen den roten Blöcken."]
+      - plate: el3ctric-guitar-63
+        text: ["Slide a grey 5L axle through both red blocks and the middle hole of the motor tab. Make both ends flush.", "Tre en grå 5L-aksel gjennom begge røde klosser og midthullet i motorfestet. Ingen ende skal stikke ut.", "Проденьте серую ось 5L через оба красных блока и среднее отверстие крепления мотора. Выровняйте концы заподлицо.", "Schiebe eine graue 5L-Achse durch beide roten Blöcke und das mittlere Loch der Motorlasche. Beide Enden schließen bündig ab."]
+      - plate: el3ctric-guitar-64
+        text: ["On the table, press two grey four-pin blocks together at right angles.", "På bordet trykker du to grå blokker med fire pinner sammen i rett vinkel.", "На столе соедините под прямым углом два серых блока с четырьмя штифтами.", "Drücke auf dem Tisch zwei graue Vierstiftblöcke im rechten Winkel zusammen."]
+      - plate: el3ctric-guitar-65
+        text: ["Push black pins into the two outer holes.", "Skyv svarte pinner inn i de to ytterste hullene.", "Вставьте чёрные штифты в два крайних отверстия.", "Drücke schwarze Stifte in die beiden äußeren Löcher."]
+      - plate: el3ctric-guitar-66
+        text: ["Press a 3L beam onto both black pins.", "Trykk en 3L-bjelke på begge svarte pinner.", "Наденьте балку 3L на оба чёрных штифта.", "Drücke einen 3L-Träger auf beide schwarzen Stifte."]
+      - plate: el3ctric-guitar-67
+        text: ["Turn it over. Push a black pin into the middle hole.", "Snu delen. Sett en svart pinne i midthullet.", "Переверните узел. Вставьте чёрный штифт в среднее отверстие.", "Drehe das Teil um. Drücke einen schwarzen Stift ins mittlere Loch."]
+      - plate: el3ctric-guitar-68
+        text: ["Push the two grey pins into the motor below the red hub.", "Trykk de to grå pinnene inn i motoren under det røde navet.", "Вставьте два серых штифта в мотор под красной ступицей.", "Drücke die beiden grauen Stifte unter der roten Nabe in den Motor."]
+      - plate: el3ctric-guitar-69
+        text: ["Push the round end of a blue axle pin into the middle hole below the frame.", "Sett den runde enden av en blå akselpinne i midthullet under rammen.", "Вставьте синий осевой штифт круглым концом в среднее отверстие снизу рамы.", "Drücke das runde Ende eines blauen Achsstifts unten ins mittlere Rahmenloch."]
+      - plate: el3ctric-guitar-70
+        text: ["Press on the L beam. Its cross hole goes on the blue pin.", "Trykk på vinkelbjelken. Krysshullet går på den blå pinnen.", "Установите уголок. Наденьте крест на синий штифт.", "Drücke den L-Träger auf. Das Kreuzloch kommt auf den blauen Stift."]
+      - plate: el3ctric-guitar-71
+        text: ["Start the handle on the table. Fit two grey 3L axles in the red block, flush on one side.", "Begynn med håndtaket på bordet. Sett to grå 3L-aksler i den røde klossen i flukt med den ene siden.", "Начните собирать рукоятку на столе. Вставьте в красный блок две серые оси 3L заподлицо с одной стороны.", "Beginne den Griff auf dem Tisch. Stecke zwei graue 3L-Achsen auf einer Seite bündig in den roten Block."]
+      - plate: el3ctric-guitar-72
+        text: ["Slide both bent beams against the red block. The bends point in opposite directions.", "Tre begge knekkbjelkene inn til den røde klossen. Knekkene vender motsatt vei.", "Наденьте обе изогнутые балки до красного блока. Изгибы направлены в разные стороны.", "Schiebe beide Knickträger bis an den roten Block. Die Knicke zeigen in entgegengesetzte Richtungen."]
+      - plate: el3ctric-guitar-73
+        text: ["Slide the second red block onto both axles up to the beams.", "Skyv den andre røde klossen langs begge akslene helt inn til bjelkene.", "Наденьте второй красный блок на обе оси до балок.", "Schiebe den zweiten roten Block auf beide Achsen bis an die Träger."]
+      - plate: el3ctric-guitar-74
+        text: ["Push one black pin into each centre hole from the inside of the bend.", "Sett en svart pinne i hvert midthull fra innsiden av knekken.", "С внутренней стороны изгиба вставьте по чёрному штифту в средние отверстия.", "Stecke von der Innenseite des Knicks je einen schwarzen Stift ins Mittelloch."]
+      - plate: el3ctric-guitar-75
+        text: ["Fit a 3L beam across the black pins.", "Trykk en 3L-bjelke på de svarte pinnene.", "Наденьте балку 3L на чёрные штифты.", "Drücke einen 3L-Träger auf die schwarzen Stifte."]
+      - plate: el3ctric-guitar-76
+        text: ["Insert the third 3L axle through the short bent beam. Leave one hole on each side.", "Før den tredje 3L-akselen gjennom den korte knekkbjelken. La ett hull stå ut på hver side.", "Вставьте третью ось 3L в короткую изогнутую балку. Оставьте по одному делению с каждой стороны.", "Stecke die dritte 3L-Achse durch den kurzen Knickträger. Auf jeder Seite steht ein Loch über."]
+      - plate: el3ctric-guitar-77
+        text: ["Turn the red hub to match the axle. Fit the handle and raise its tip slightly.", "Drei det røde navet så akselen passer. Sett på håndtaket og løft spissen litt.", "Поверните красную ступицу по оси. Вставьте рукоятку и слегка поднимите её конец.", "Drehe die rote Nabe passend zur Achse. Setze den Griff ein und hebe die Spitze leicht an."]
+      - plate: el3ctric-guitar-78
+        text: ["Press the T onto the axle and both grey pins.", "Trykk T-bjelken på akselen og begge grå pinner.", "Наденьте Т-балку на ось и оба серых штифта.", "Drücke den T-Träger auf die Achse und beide grauen Stifte."]
+      - plate: el3ctric-guitar-79
+        text: ["Push the white panel onto the two upper pins above the hub.", "Trykk det hvite panelet på de to øverste pinnene over navet.", "Наденьте белую панель на два верхних штифта над ступицей.", "Drücke die weiße Verkleidung auf die beiden oberen Stifte über der Nabe."]
+      - plate: el3ctric-guitar-80
+        text: ["Fit the other panel above the socket. Both round openings face up.", "Fest det andre panelet over kontakten. Begge runde åpninger vender opp.", "Поставьте вторую панель над разъёмом. Оба круглых отверстия смотрят вверх.", "Drücke die andere Verkleidung über der Buchse auf. Beide runden Öffnungen zeigen nach oben."]
+      - plate: el3ctric-guitar-81
+        text: ["Support the motor. Push the two frame pins into the middle grey block.", "Støtt motoren. Skyv de to rammepinnene inn i den midterste grå klossen.", "Придерживайте мотор. Вставьте оба штифта рамы в средний серый блок.", "Halte den Motor fest. Drücke die beiden Rahmenstifte in den mittleren grauen Block."]
+      - plate: el3ctric-guitar-82
+        text: ["Turn the guitar over. Hold a bent beam against the frame and the 9L beam on the side of ports A to D.", "Snu gitaren. Hold en knekkbjelke mot rammen og 9L-bjelken på siden med port A til D.", "Переверните гитару. Со стороны портов A–D прижмите изогнутую балку к раме и балке 9L.", "Drehe die Gitarre um. Halte einen Knickträger auf der Seite der Anschlüsse A bis D an Rahmen und 9L-Träger."]
+      - plate: el3ctric-guitar-83
+        text: ["Place the second beam against the first on the same side. This leaves room for the touch sensor plug. Hold both beams in place.", "Legg den andre bjelken inntil den første på samme side. Da får pluggen til trykksensoren plass. Hold begge bjelkene fast.", "Прижмите вторую балку к первой с той же стороны. Так останется место для штекера датчика касания. Придерживайте обе балки.", "Lege den zweiten Träger auf derselben Seite an den ersten. So bleibt Platz für den Stecker des Berührungssensors. Halte beide Träger fest."]
+      - plate: el3ctric-guitar-84
+        text: ["Use two grey 5L axles in place of the blue pins. Pass one through the frame and one through the 9L beam. Centre both axles.", "Bruk to grå 5L-aksler i stedet for de blå pinnene. Før én gjennom rammen og én gjennom 9L-bjelken. Sentrer begge.", "Вместо синих штифтов возьмите две серые оси 5L. Вставьте одну в раму, другую в балку 9L. Выровняйте обе по центру.", "Nimm zwei graue 5L-Achsen statt der blauen Stifte. Schiebe eine durch den Rahmen und eine durch den 9L-Träger. Richte beide mittig aus."]
+      - plate: el3ctric-guitar-85
+        text: ["Slide the grey 3L axle through all three beams until flush.", "Skyv den grå 3L-akselen gjennom alle tre bjelkene til endene er i flukt.", "Проденьте серую ось 3L через все три балки заподлицо.", "Schiebe die graue 3L-Achse bündig durch alle drei Träger."]
+      - plate: el3ctric-guitar-86
+        text: ["Push a red bush onto each 5L axle on this side. Hold the axles steady.", "Trykk en rød hylse på hver 5L-aksel på denne siden. Hold akslene på plass.", "Наденьте красную втулку на каждую ось 5L с этой стороны. Придерживайте оси.", "Schiebe auf dieser Seite eine rote Buchse auf jede 5L-Achse. Halte die Achsen fest."]
+      - plate: el3ctric-guitar-87
+        text: ["Press two more red bushes onto the other ends. Make all four ends flush.", "Trykk to røde hylser på de andre endene. Alle fire ender skal være i flukt med hylsene.", "Наденьте ещё две красные втулки с другой стороны. Выровняйте все четыре конца осей заподлицо со втулками.", "Drücke zwei weitere rote Buchsen auf die anderen Enden. Alle vier Enden schließen bündig mit den Buchsen ab."]
+      - plate: el3ctric-guitar-88
+        text: ["Start the rim on the table. Stand two 5L axles in a red block, flush underneath.", "Bygg kanten på bordet. Sett to 5L-aksler i en rød kloss i flukt med undersiden.", "Соберите обод на столе. Вставьте две оси 5L в красный блок заподлицо снизу.", "Baue den Rand auf dem Tisch. Stecke zwei 5L-Achsen unten bündig in einen roten Block."]
+      - plate: el3ctric-guitar-89
+        text: ["Slide the long ends of two bent beams down to the red block. Turn both tips the same way.", "Skyv de lange endene av to knekkbjelker ned til den røde klossen. Vend spissene samme vei.", "Наденьте две изогнутые балки длинными концами до красного блока. Поверните концы в одну сторону.", "Schiebe die langen Enden zweier Knickträger bis zum roten Block. Drehe beide Spitzen in dieselbe Richtung."]
+      - plate: el3ctric-guitar-90
+        text: ["Count from each axle as hole 1. Push black pins into holes 2 and 4 from below.", "Tell hver aksel som hull 1. Sett svarte pinner i hull 2 og 4 nedenfra.", "Считайте от каждой оси как от отверстия 1. Снизу вставьте чёрные штифты в отверстия 2 и 4.", "Zähle jede Achse als Loch 1. Stecke von unten schwarze Stifte in Loch 2 und 4."]
+      - plate: el3ctric-guitar-91
+        text: ["Press the 3L beam onto one pair. Leave the other pair free for step 109.", "Trykk 3L-bjelken på det ene paret. La det andre paret være ledig til trinn 109.", "Установите балку 3L на одну пару. Оставьте вторую пару свободной до шага 109.", "Drücke den 3L-Träger auf ein Paar. Lass das andere Paar bis Schritt 109 frei."]
+      - plate: el3ctric-guitar-92
+        text: ["Slide the middle red block down to the beams.", "Skyv den midterste røde klossen ned til bjelkene.", "Сдвиньте средний красный блок до балок.", "Schiebe den mittleren roten Block bis an die Träger."]
+      - plate: el3ctric-guitar-93
+        text: ["Fit two more bent beams to match the first pair.", "Fest to knekkbjelker til samme vei som det første paret.", "Добавьте ещё две изогнутые балки в том же направлении.", "Setze zwei weitere Knickträger wie das erste Paar auf."]
+      - plate: el3ctric-guitar-94
+        text: ["Push the last red block onto both axle tips.", "Trykk den siste røde klossen på begge akselspissene.", "Наденьте последний красный блок на концы осей.", "Drücke den letzten roten Block auf beide Achsenden."]
+      - plate: el3ctric-guitar-95
+        text: ["Plug a 25 cm cable into the motor before closing the rim. Pass it under the back braces to port D.", "Sett en 25 cm kabel i motoren før du lukker kanten. Før den under de bakre støttene til port D.", "Подключите кабель 25 см к мотору до установки обода. Проведите кабель под задними опорами к порту D.", "Stecke vor dem Schließen des Randes ein 25 cm langes Kabel in den Motor. Führe es unter den hinteren Streben zu Anschluss D."]
+      - plate: el3ctric-guitar-96
+        text: ["Build the side by ports 1 to 4 on the table. Push the blue axle pin in cross end first at the long end.", "Bygg siden ved port 1 til 4 på bordet. Sett inn den blå akselpinnen med kryssenden først i den lange enden.", "На столе соберите боковину со стороны портов 1–4. В длинный конец вставьте синий осевой штифт крестом вперёд.", "Baue die Seite bei den Anschlüssen 1 bis 4 auf dem Tisch. Stecke den blauen Achsstift mit dem Kreuzende voran ins lange Ende."]
+      - plate: el3ctric-guitar-97
+        text: ["Count the blue pin as hole 1. Push the grey double pin into holes 4 and 5 from above.", "Tell den blå pinnen som hull 1. Trykk den grå dobbeltpinnen i hull 4 og 5 ovenfra.", "Считайте синий штифт отверстием 1. Сверху вставьте серый двойной штифт в отверстия 4 и 5.", "Zähle den blauen Stift als Loch 1. Drücke den grauen Doppelstift von oben in Loch 4 und 5."]
+      - plate: el3ctric-guitar-98
+        text: ["Press the matching beam onto the grey pins.", "Trykk en lik bjelke på de grå pinnene.", "Наденьте такую же балку на серые штифты.", "Drücke den passenden Träger auf die grauen Stifte."]
+      - plate: el3ctric-guitar-99
+        text: ["Push the red 2L axle halfway into the long end.", "Skyv den røde 2L-akselen halvveis inn i den lange enden.", "Вставьте красную ось 2L до половины в длинный конец.", "Drücke die rote 2L-Achse halb ins lange Ende."]
+      - plate: el3ctric-guitar-100
+        text: ["Slide the white tooth against the beam. Point it away from the bend, hollow side up.", "Skyv den hvite tannen inntil bjelken. Vend den bort fra knekken med hulrommet opp.", "Сдвиньте белый зуб до балки. Направьте его от изгиба выемкой вверх.", "Schiebe den weißen Zahn bis an den Träger. Drehe ihn vom Knick weg, mit der Vertiefung nach oben."]
+      - plate: el3ctric-guitar-101
+        text: ["Push the blue pin into the grey sleeve. Hold the free end until step 108.", "Trykk den blå pinnen inn i den grå hylsen. Hold den frie enden til trinn 108.", "Вставьте синий штифт в серую втулку. Поддерживайте свободный конец до шага 108.", "Drücke den blauen Stift in die graue Hülse. Halte das freie Ende bis Schritt 108 fest."]
+      - plate: el3ctric-guitar-102
+        text: ["Build the side by ports A to D on the table. Push the blue axle pin in cross end first at the long end.", "Bygg siden ved port A til D på bordet. Sett inn den blå akselpinnen med kryssenden først i den lange enden.", "На столе соберите боковину со стороны портов A–D. В длинный конец вставьте синий осевой штифт крестом вперёд.", "Baue die Seite bei den Anschlüssen A bis D auf dem Tisch. Stecke den blauen Achsstift mit dem Kreuzende voran ins lange Ende."]
+      - plate: el3ctric-guitar-103
+        text: ["Count the blue pin as hole 1. Push the grey double pin into holes 4 and 5 from above.", "Tell den blå pinnen som hull 1. Trykk den grå dobbeltpinnen i hull 4 og 5 ovenfra.", "Считайте синий штифт отверстием 1. Сверху вставьте серый двойной штифт в отверстия 4 и 5.", "Zähle den blauen Stift als Loch 1. Drücke den grauen Doppelstift von oben in Loch 4 und 5."]
+      - plate: el3ctric-guitar-104
+        text: ["Press the matching beam onto the grey pins.", "Trykk en lik bjelke på de grå pinnene.", "Наденьте такую же балку на серые штифты.", "Drücke den passenden Träger auf die grauen Stifte."]
+      - plate: el3ctric-guitar-105
+        text: ["Push the red 2L axle halfway into the long end.", "Skyv den røde 2L-akselen halvveis inn i den lange enden.", "Вставьте красную ось 2L до половины в длинный конец.", "Drücke die rote 2L-Achse halb ins lange Ende."]
+      - plate: el3ctric-guitar-106
+        text: ["Slide the white tooth against the beam. Point it away from the bend, hollow side up.", "Skyv den hvite tannen inntil bjelken. Vend den bort fra knekken med hulrommet opp.", "Сдвиньте белый зуб до балки. Направьте его от изгиба выемкой вверх.", "Schiebe den weißen Zahn bis an den Träger. Drehe ihn vom Knick weg, mit der Vertiefung nach oben."]
+      - plate: el3ctric-guitar-107
+        text: ["Push the blue pin into the grey sleeve. Hold the free end until step 108.", "Trykk den blå pinnen inn i den grå hylsen. Hold den frie enden til trinn 108.", "Вставьте синий штифт в серую втулку. Поддерживайте свободный конец до шага 108.", "Drücke den blauen Stift in die graue Hülse. Halte das freie Ende bis Schritt 108 fest."]
+      - plate: el3ctric-guitar-108
+        text: ["Guide both ends between the side beams. Press the red blocks onto the frame pins. Keep the two black pins by the motor.", "Før begge ender mellom sidebjelkene. Trykk de røde klossene på rammepinnene. Hold de to svarte pinnene ved motoren.", "Введите оба конца между боковыми балками. Наденьте красные блоки на штифты рамы. Два чёрных штифта должны быть у мотора.", "Führe beide Enden zwischen die Seitenträger. Drücke die roten Blöcke auf die Rahmenstifte. Die beiden schwarzen Stifte liegen beim Motor."]
+      - plate: el3ctric-guitar-109
+        text: ["Push the T onto both black pins and the grey motor pin from below.", "Trykk T-bjelken på begge svarte pinner og den grå motorpinnen nedenfra.", "Снизу наденьте Т-балку на два чёрных штифта и серый штифт у мотора.", "Drücke den T-Träger von unten auf beide schwarzen Stifte und den grauen Stift am Motor."]
+      - plate: el3ctric-guitar-110
+        text: ["Align all four holes. Push the dark 4L axle in from above up to the stop.", "Rett inn alle fire hull. Skyv den mørke 4L-akselen inn ovenfra til stopperen.", "Совместите четыре отверстия. Вставьте тёмную ось 4L сверху до упора.", "Richte alle vier Löcher aus. Schiebe die dunkle 4L-Achse von oben bis zum Anschlag ein."]
+      - plate: el3ctric-guitar-111
+        text: ["Align all four holes. Push the dark 4L axle in from above up to the stop.", "Rett inn alle fire hull. Skyv den mørke 4L-akselen inn ovenfra til stopperen.", "Совместите четыре отверстия. Вставьте тёмную ось 4L сверху до упора.", "Richte alle vier Löcher aus. Schiebe die dunkle 4L-Achse von oben bis zum Anschlag ein."]
+      - plate: el3ctric-guitar-112
+        text: ["Start the short wing on the table. Push black pins into the end holes.", "Bygg den korte vingen på bordet. Sett svarte pinner i endehullene.", "Соберите короткое крыло на столе. Вставьте чёрные штифты в крайние отверстия.", "Baue den kurzen Flügel auf dem Tisch. Drücke schwarze Stifte in die Endlöcher."]
+      - plate: el3ctric-guitar-113
+        text: ["Press the matching white panel onto both pins.", "Trykk det andre hvite panelet på begge pinnene.", "Наденьте вторую белую панель на оба штифта.", "Drücke die passende weiße Verkleidung auf beide Stifte."]
+      - plate: el3ctric-guitar-114
+        text: ["From inside the wing, push both blue pins into the middle pair of holes. Put the long ends in first.", "Trykk de to blå pinnene inn i de to midterste hullene fra innsiden av vingen. Før de lange endene inn først.", "Изнутри крыла вставьте оба синих штифта в два средних отверстия. Вводите их длинным концом вперёд.", "Drücke beide blauen Stifte von der Innenseite des Flügels in die zwei mittleren Löcher. Stecke die langen Enden zuerst hinein."]
+      - plate: el3ctric-guitar-115
+        text: ["Press a red block onto the pins inside the wing. Keep the cross hole clear of the white panel.", "Trykk en rød kloss på pinnene inni vingen. La krysshullet gå klar av det hvite panelet.", "Наденьте красный блок на штифты внутри крыла. Крестовое отверстие должно быть свободно от белой панели.", "Drücke einen roten Block innen auf die Stifte. Lasse das Kreuzloch neben der weißen Verkleidung frei."]
+      - plate: el3ctric-guitar-116
+        text: ["Press the second red block onto the pins from outside. Turn both blocks the same way.", "Trykk den andre røde klossen på pinnene fra utsiden. Vend krysshullet samme vei som på den første.", "Снаружи наденьте второй красный блок на штифты. Поверните его крестовым отверстием в ту же сторону, что и первый.", "Drücke den zweiten roten Block von außen auf die Stifte. Drehe das Kreuzloch zur selben Seite wie beim ersten Block."]
+      - plate: el3ctric-guitar-117
+        text: ["Slide the red 2L axle halfway into the block inside the wing. Push the blue axle pin into the other block, cross end first.", "Skyv den røde 2L-akselen halvveis inn i klossen inni vingen. Trykk den blå akselpinnen i den andre klossen med kryssenden først.", "Вставьте красную ось 2L наполовину в блок внутри крыла. В другой блок вставьте синий штифт с осью крестообразным концом вперёд.", "Schiebe die rote 2L-Achse halb in den Block im Flügel. Drücke den blauen Achsstift mit dem Kreuzende voran in den anderen Block."]
+      - plate: el3ctric-guitar-118
+        text: ["Push the bent beam onto the red axle and the blue pin.", "Trykk knekkbjelken på den røde akselen og den blå pinnen.", "Наденьте изогнутую балку на красную ось и синий штифт.", "Drücke den Knickträger auf die rote Achse und den blauen Stift."]
+      - plate: el3ctric-guitar-119
+        text: ["Push two black pins into the round holes past the bend.", "Sett to svarte pinner i de runde hullene etter knekken.", "Вставьте два чёрных штифта в круглые отверстия за изгибом.", "Drücke zwei schwarze Stifte in die runden Löcher hinter dem Knick."]
+      - plate: el3ctric-guitar-120
+        text: ["Fit the short wing beside ports A to D. Push both pins up into the red blocks.", "Fest den korte vingen ved port A til D. Trykk begge pinnene opp i de røde klossene.", "Поставьте короткое крыло у портов A–D. Снизу вставьте оба штифта в красные блоки.", "Setze den kurzen Flügel bei den Anschlüssen A bis D ein. Drücke beide Stifte von unten in die roten Blöcke."]
+      - plate: el3ctric-guitar-121
+        text: ["Start the long wing on the table. Push black pins into the end holes.", "Bygg den lange vingen på bordet. Sett svarte pinner i endehullene.", "Соберите длинное крыло на столе. Вставьте чёрные штифты в крайние отверстия.", "Baue den langen Flügel auf dem Tisch. Drücke schwarze Stifte in die Endlöcher."]
+      - plate: el3ctric-guitar-122
+        text: ["Press the matching white panel onto both pins.", "Trykk det andre hvite panelet på begge pinnene.", "Наденьте вторую белую панель на оба штифта.", "Drücke die passende weiße Verkleidung auf beide Stifte."]
+      - plate: el3ctric-guitar-123
+        text: ["From inside the wing, push both blue pins into the middle pair of holes. Put the long ends in first.", "Trykk de to blå pinnene inn i de to midterste hullene fra innsiden av vingen. Før de lange endene inn først.", "Изнутри крыла вставьте оба синих штифта в два средних отверстия. Вводите их длинным концом вперёд.", "Drücke beide blauen Stifte von der Innenseite des Flügels in die zwei mittleren Löcher. Stecke die langen Enden zuerst hinein."]
+      - plate: el3ctric-guitar-124
+        text: ["Press a red block onto the pins inside the wing. Keep the cross hole clear of the white panel.", "Trykk en rød kloss på pinnene inni vingen. La krysshullet gå klar av det hvite panelet.", "Наденьте красный блок на штифты внутри крыла. Крестовое отверстие должно быть свободно от белой панели.", "Drücke einen roten Block innen auf die Stifte. Lasse das Kreuzloch neben der weißen Verkleidung frei."]
+      - plate: el3ctric-guitar-125
+        text: ["Press the second red block onto the pins from outside. Turn both blocks the same way.", "Trykk den andre røde klossen på pinnene fra utsiden. Vend krysshullet samme vei som på den første.", "Снаружи наденьте второй красный блок на штифты. Поверните его крестовым отверстием в ту же сторону, что и первый.", "Drücke den zweiten roten Block von außen auf die Stifte. Drehe das Kreuzloch zur selben Seite wie beim ersten Block."]
+      - plate: el3ctric-guitar-126
+        text: ["Slide the red 2L axle halfway into the block inside the wing. Push the blue axle pin into the other block, cross end first.", "Skyv den røde 2L-akselen halvveis inn i klossen inni vingen. Trykk den blå akselpinnen i den andre klossen med kryssenden først.", "Вставьте красную ось 2L наполовину в блок внутри крыла. В другой блок вставьте синий штифт с осью крестообразным концом вперёд.", "Schiebe die rote 2L-Achse halb in den Block im Flügel. Drücke den blauen Achsstift mit dem Kreuzende voran in den anderen Block."]
+      - plate: el3ctric-guitar-127
+        text: ["Push the bent beam onto the red axle and the blue pin.", "Trykk knekkbjelken på den røde akselen og den blå pinnen.", "Наденьте изогнутую балку на красную ось и синий штифт.", "Drücke den Knickträger auf die rote Achse und den blauen Stift."]
+      - plate: el3ctric-guitar-128
+        text: ["Push two black pins into the round holes past the bend.", "Sett to svarte pinner i de runde hullene etter knekken.", "Вставьте два чёрных штифта в круглые отверстия за изгибом.", "Drücke zwei schwarze Stifte in die runden Löcher hinter dem Knick."]
+      - plate: el3ctric-guitar-129
+        text: ["Fit the long wing beside ports 1 to 4. Push both pins up into the red blocks.", "Fest den lange vingen ved port 1 til 4. Trykk begge pinnene opp i de røde klossene.", "Поставьте длинное крыло у портов 1–4. Снизу вставьте оба штифта в красные блоки.", "Setze den langen Flügel bei den Anschlüssen 1 bis 4 ein. Drücke beide Stifte von unten in die roten Blöcke."]
+      - plate: el3ctric-guitar-130
+        text: ["Build the neck on the table. Push long blue pins into holes 3, 7, 9 and 13 of a 13L beam, short end first.", "Bygg halsen på bordet. Sett lange blå pinner i hull 3, 7, 9 og 13 på en 13L-bjelke med den korte enden først.", "Соберите гриф на столе. Вставьте длинные синие штифты в отверстия 3, 7, 9 и 13 балки 13L коротким концом.", "Baue den Hals auf dem Tisch. Stecke lange blaue Stifte mit dem kurzen Ende voran in Loch 3, 7, 9 und 13 eines 13L-Trägers."]
+      - plate: el3ctric-guitar-131
+        text: ["Count from the free end of a red 11L beam. Push blue pins into holes 5, 7, 10 and 11, long end first.", "Tell fra den frie enden av en rød 11L-bjelke. Sett blå pinner i hull 5, 7, 10 og 11 med den lange enden først.", "Считайте от свободного конца красной балки 11L. Вставьте синие штифты в отверстия 5, 7, 10 и 11 длинным концом.", "Zähle vom freien Ende eines roten 11L-Trägers. Stecke blaue Stifte mit dem langen Ende voran in Loch 5, 7, 10 und 11."]
+      - plate: el3ctric-guitar-132
+        text: ["Join the last two red holes to the first two black holes.", "Fest de to siste røde hullene til de to første svarte hullene.", "Соедините два последних красных отверстия с двумя первыми чёрными.", "Verbinde die zwei letzten roten Löcher mit den zwei ersten schwarzen."]
+      - plate: el3ctric-guitar-133
+        text: ["Slide a 5L beam onto the next two pins up to the black beam.", "Skyv en 5L-bjelke på de neste to pinnene inntil den svarte bjelken.", "Наденьте балку 5L на два следующих штифта до чёрной балки.", "Schiebe einen 5L-Träger auf die nächsten zwei Stifte bis zum schwarzen Träger."]
+      - plate: el3ctric-guitar-134
+        text: ["Slide the end of a 13L beam over the remaining pair. Leave one hole between the beams.", "Skyv enden av en 13L-bjelke på det siste paret. La ett hull stå fritt mellom bjelkene.", "Наденьте конец балки 13L на последнюю пару. Оставьте между балками одно отверстие.", "Schiebe das Ende eines 13L-Trägers über das letzte Paar. Lass ein Loch zwischen den Trägern frei."]
+      - plate: el3ctric-guitar-135
+        text: ["Hold the red bush in the gap. Push the grey 3L axle through the bush and the beam. Stop when the end is flush with the beam.", "Hold den røde hylsen i åpningen. Før den grå 3L-akselen gjennom hylsen og bjelken. Stopp når enden flukter med bjelken.", "Удерживайте красную втулку в зазоре. Проденьте серую ось 3L через втулку и балку. Остановитесь, когда конец оси будет вровень с балкой.", "Halte die rote Buchse in die Lücke. Schiebe die graue 3L-Achse durch die Buchse und den Träger. Halte an, wenn das Ende bündig mit dem Träger abschließt."]
+      - plate: el3ctric-guitar-136
+        text: ["Fit a second 13L beam exactly opposite the first one.", "Fest en ny 13L-bjelke rett overfor den første.", "Установите вторую балку 13L точно напротив первой.", "Setze einen zweiten 13L-Träger genau gegenüber dem ersten auf."]
+      - plate: el3ctric-guitar-137
+        text: ["Count from the free end of the middle 13L beam. Push blue pins into holes 1, 5, 6 and 8, long end first.", "Tell fra den frie enden av den midterste 13L-bjelken. Sett blå pinner i hull 1, 5, 6 og 8 med den lange enden først.", "Считайте от свободного конца средней балки 13L. Вставьте синие штифты в отверстия 1, 5, 6 и 8 длинным концом.", "Zähle vom freien Ende des mittleren 13L-Trägers. Stecke blaue Stifte mit dem langen Ende voran in Loch 1, 5, 6 und 8."]
+      - plate: el3ctric-guitar-138
+        text: ["Fit a 3L beam beside the 13L beam.", "Fest en 3L-bjelke ved siden av 13L-bjelken.", "Рядом с балкой 13L установите балку 3L.", "Setze einen 3L-Träger neben den 13L-Träger."]
+      - plate: el3ctric-guitar-139
+        text: ["Fit another 3L beam on the opposite side.", "Fest en ny 3L-bjelke på motsatt side.", "На другой стороне установите ещё одну балку 3L.", "Setze auf der Gegenseite einen weiteren 3L-Träger ein."]
+      - plate: el3ctric-guitar-140
+        text: ["Press a 15L beam onto the last pair beside the 3L beam.", "Trykk en 15L-bjelke på det siste paret ved 3L-bjelken.", "Наденьте балку 15L на последнюю пару рядом с балкой 3L.", "Drücke einen 15L-Träger neben dem 3L-Träger auf das letzte Paar."]
+      - plate: el3ctric-guitar-141
+        text: ["From the free end, push blue pins into holes 6 and 10, short end first.", "Tell fra den frie enden og sett blå pinner i hull 6 og 10 med den korte enden først.", "От свободного конца вставьте синие штифты в отверстия 6 и 10 коротким концом.", "Zähle vom freien Ende und stecke blaue Stifte mit dem kurzen Ende voran in Loch 6 und 10."]
+      - plate: el3ctric-guitar-142
+        text: ["Slide a 5L beam against the 15L beam.", "Skyv en 5L-bjelke inntil 15L-bjelken.", "Сдвиньте балку 5L до балки 15L.", "Schiebe einen 5L-Träger an den 15L-Träger."]
+      - plate: el3ctric-guitar-143
+        text: ["Build the slider on the table. Fit a black pin at each end of a 5L beam.", "Bygg glideren på bordet. Sett en svart pinne i hver ende av en 5L-bjelke.", "Соберите ползунок на столе. Вставьте по чёрному штифту в концы балки 5L.", "Baue den Schieber auf dem Tisch. Stecke je einen schwarzen Stift in die Enden eines 5L-Trägers."]
+      - plate: el3ctric-guitar-144
+        text: ["Push an L beam onto each pin. Point the short arms outwards.", "Trykk en vinkelbjelke på hver pinne. Vend de korte armene utover.", "Наденьте на каждый штифт уголок. Разверните короткие стороны наружу.", "Drücke einen L-Träger auf jeden Stift. Drehe die kurzen Schenkel nach außen."]
+      - plate: el3ctric-guitar-145
+        text: ["Insert both blue axle pins, cross end first.", "Skyv inn begge blå akselpinner med kryssenden først.", "Вставьте оба синих осевых штифта крестом вперёд.", "Schiebe beide blauen Achsstifte mit dem Kreuzende voran ein."]
+      - plate: el3ctric-guitar-146
+        text: ["Push four long blue pins in from above, long end first. Centre the pins.", "Sett fire lange blå pinner inn ovenfra med den lange enden først. Sentrer pinnene.", "Сверху вставьте четыре длинных синих штифта длинным концом. Выровняйте штифты по центру.", "Stecke vier lange blaue Stifte von oben mit dem langen Ende voran ein. Richte die Stifte mittig aus."]
+      - plate: el3ctric-guitar-147
+        text: ["Press a 7L beam onto all four long pins.", "Trykk en 7L-bjelke på alle fire lange pinner.", "Наденьте балку 7L на четыре длинных штифта.", "Drücke einen 7L-Träger auf alle vier langen Stifte."]
+      - plate: el3ctric-guitar-148
+        text: ["Add a second 7L beam from below.", "Fest en ny 7L-bjelke nedenfra.", "Снизу установите вторую балку 7L.", "Setze von unten einen zweiten 7L-Träger auf."]
+      - plate: el3ctric-guitar-149
+        text: ["Fit a 5L beam onto the two axle pins.", "Trykk en 5L-bjelke på de to akselpinnene.", "Наденьте балку 5L на два осевых штифта.", "Drücke einen 5L-Träger auf die zwei Achsstifte."]
+      - plate: el3ctric-guitar-150
+        text: ["Leave the middle holes free. Set one black pin on each side of both holes.", "La midthullene stå åpne. Sett en svart pinne på hver side av begge hullene.", "Оставьте средние отверстия свободными. Вставьте по чёрному штифту с обеих сторон каждого отверстия.", "Lass die Mittellöcher frei. Setze neben jedes Mittelloch auf beiden Seiten je einen schwarzen Stift."]
+      - plate: el3ctric-guitar-151
+        text: ["On the table, fit a black pin in the end of the white panel.", "Sett en svart pinne i enden av det hvite panelet på bordet.", "На столе вставьте чёрный штифт в торец белой панели.", "Stecke auf dem Tisch einen schwarzen Stift ins Ende der weißen Verkleidung."]
+      - plate: el3ctric-guitar-152
+        text: ["Press on the matching panel to form a white arch.", "Trykk på det andre panelet til en hvit bue.", "Установите вторую панель, чтобы получилась белая арка.", "Drücke die passende Verkleidung zu einem weißen Bogen auf."]
+      - plate: el3ctric-guitar-153
+        text: ["Press the arch down on the four black pins.", "Trykk buen ned på de fire svarte pinnene.", "Наденьте арку сверху на четыре чёрных штифта.", "Drücke den Bogen auf die vier schwarzen Stifte."]
+      - plate: el3ctric-guitar-154
+        text: ["Slide the slider over the red end, white arch up. Move it just past the red bush.", "Tre glideren over den røde enden med den hvite buen opp. Skyv den rett forbi den røde bøssingen.", "Наденьте ползунок на красный конец белой аркой вверх. Сдвиньте его чуть дальше красной втулки.", "Schiebe den Schieber mit dem weißen Bogen oben über das rote Ende. Schiebe ihn knapp an der roten Buchse vorbei."]
+      - plate: el3ctric-guitar-155
+        text: ["Press the long white panel onto the red beam with its point toward the tip.", "Fest det lange hvite panelet på den røde bjelken med spissen mot enden.", "Установите длинную белую панель на красную балку остриём к концу.", "Drücke die lange weiße Verkleidung mit der Spitze zum Ende auf den roten Träger."]
+      - plate: el3ctric-guitar-156
+        text: ["Fit the matching panel from the other side.", "Fest det andre panelet fra motsatt side.", "С другой стороны установите вторую панель.", "Drücke die passende Verkleidung von der anderen Seite auf."]
+      - plate: el3ctric-guitar-157
+        text: ["Turn the white arch toward the infrared window. Fit the open end over the two blue pins by the neck.", "Vend den hvite buen mot IR-vinduet. Tre den åpne enden på de to blå pinnene ved halsen.", "Поверните белую арку к ИК-окошку. Наденьте открытый конец на два синих штифта у грифа.", "Drehe den weißen Bogen zum Infrarotfenster. Drücke das offene Ende auf die zwei blauen Stifte am Hals."]
+      - plate: el3ctric-guitar-158
+        text: ["Press the last 15L beam onto the six blue pins. Slide the slider gently along the neck.", "Trykk den siste 15L-bjelken på de seks blå pinnene. Skyv glideren forsiktig langs halsen.", "Наденьте последнюю балку 15L на шесть синих штифтов. Плавно переместите ползунок вдоль грифа.", "Drücke den letzten 15L-Träger auf die sechs blauen Stifte. Bewege den Schieber vorsichtig am Hals entlang."]
+      - plate: el3ctric-guitar-159
+        text: ["Plug a 25 cm cable into the touch sensor and port 1. Keep the charging socket clear.", "Sett en 25 cm kabel i trykksensoren og port 1. Hold ladekontakten fri.", "Подключите кабель 25 см к датчику касания и порту 1. Не закрывайте разъём зарядки.", "Verbinde den Berührungssensor über ein 25 cm langes Kabel mit Anschluss 1. Halte die Ladebuchse frei."]
+      - plate: el3ctric-guitar-160
+        text: ["Check the cables at 1, 4 and D. Move the slider and tap the lever to show the fret in the silent exercise.", "Sjekk kablene i 1, 4 og D. Flytt glideren og trykk på spaken for å vise båndet i den lydløse øvelsen.", "Проверьте кабели в портах 1, 4 и D. Сдвиньте ползунок и нажмите рычаг, чтобы увидеть лад в упражнении без звука.", "Prüfe die Kabel an 1, 4 und D. Bewege den Schieber und drücke den Hebel, um in der lautlosen Übung den Bund zu sehen."]
+      - plate: el3ctric-guitar-161
+        text: ["Start the stand with a large grey frame. Put black pins at both ends and in the middle of one long side.", "Start stativet med en stor grå ramme. Sett svarte pinner i endene og i midten av én langside.", "Для подставки возьмите большую серую раму. Вставьте чёрные штифты по краям и в середине длинной стороны.", "Beginne den Ständer mit einem großen grauen Rahmen. Stecke schwarze Stifte in die Enden und die Mitte einer Längsseite."]
+      - plate: el3ctric-guitar-162
+        text: ["Match those pins on the other long side.", "Sett like pinner i den andre langsiden.", "Повторите на другой длинной стороне.", "Wiederhole dies an der anderen Längsseite."]
+      - plate: el3ctric-guitar-163
+        text: ["Fit a bent beam on the front and middle pins. Point the short end up.", "Fest en vinklet bjelke på fremre og midtre pinne. Vend den korte enden opp.", "Наденьте угловую балку на передний и средний штифты. Короткий конец направьте вверх.", "Drücke einen Winkelträger auf den vorderen und den mittleren Stift. Drehe das kurze Ende nach oben."]
+      - plate: el3ctric-guitar-164
+        text: ["Push the cross ends of two blue pins into the end holes.", "Sett kryssendene av to blå pinner i endehullene.", "Вставьте крестообразные концы двух синих штифтов в крайние отверстия.", "Stecke die Kreuzenden zweier blauer Stifte in die Endlöcher."]
+      - plate: el3ctric-guitar-165
+        text: ["Push the round end into the hole between the bend and the tip.", "Sett den runde enden i hullet mellom knekken og spissen.", "Вставьте круглый конец в отверстие между сгибом и концом балки.", "Stecke das runde Ende in das Loch zwischen Knick und Spitze."]
+      - plate: el3ctric-guitar-166
+        text: ["Fit another bent beam over both blue ends at the front. Turn its long arm up.", "Fest en ny vinklet bjelke på begge blå ender foran. Vend den lange armen opp.", "Наденьте вторую угловую балку на оба синих конца спереди. Направьте длинное плечо вверх.", "Setze einen Winkelträger vorne auf beide blauen Enden. Drehe den langen Arm nach oben."]
+      - plate: el3ctric-guitar-167
+        text: ["Fit the other foot on the two pins opposite.", "Fest den andre foten på de to pinnene på motsatt side.", "Наденьте вторую опору на два штифта с другой стороны.", "Drücke den anderen Fuß gegenüber auf die zwei Stifte."]
+      - plate: el3ctric-guitar-168
+        text: ["Fit two blue pins in the end holes, cross ends first.", "Sett to blå pinner i endehullene med kryssenden først.", "Вставьте два синих штифта в крайние отверстия крестом вперёд.", "Stecke zwei blaue Stifte mit den Kreuzenden voran in die Endlöcher."]
+      - plate: el3ctric-guitar-169
+        text: ["Add the third blue pin, round end first.", "Sett inn den tredje blå pinnen med den runde enden først.", "Вставьте третий синий штифт круглым концом вперёд.", "Stecke den dritten blauen Stift mit dem runden Ende voran ein."]
+      - plate: el3ctric-guitar-170
+        text: ["Fit the matching upright on the two front pins.", "Fest den andre stolpen på de to fremre pinnene.", "Наденьте вторую стойку на два передних штифта.", "Drücke die zweite Stütze auf die zwei vorderen Stifte."]
+      - plate: el3ctric-guitar-171
+        text: ["Fit a red 11L beam on a rear pin. Lean it slightly back.", "Sett en rød 11L-bjelke på en bakre pinne. Vipp den litt bakover.", "Наденьте красную балку 11L на задний штифт. Слегка отклоните её назад.", "Drücke einen roten 11L-Träger auf einen hinteren Stift. Neige ihn leicht nach hinten."]
+      - plate: el3ctric-guitar-172
+        text: ["Count down from the top. Insert two black pins from inside in holes 1 and 6.", "Tell fra toppen. Sett to svarte pinner innenfra i hull 1 og 6.", "Считайте сверху. Вставьте два чёрных штифта изнутри в отверстия 1 и 6.", "Zähle von oben. Stecke zwei schwarze Stifte von innen in Loch 1 und 6."]
+      - plate: el3ctric-guitar-173
+        text: ["Press a black pin into hole 7 from outside.", "Sett en svart pinne utenfra i hull 7.", "Вставьте чёрный штифт снаружи в отверстие 7.", "Stecke einen schwarzen Stift von außen in Loch 7."]
+      - plate: el3ctric-guitar-174
+        text: ["Fit the large grey frame to the two inside pins.", "Fest den store grå rammen på de to innvendige pinnene.", "Наденьте большую серую раму на два внутренних штифта.", "Setze den großen grauen Rahmen auf die beiden inneren Stifte."]
+      - plate: el3ctric-guitar-175
+        text: ["Fit two black pins opposite the first pair.", "Sett to svarte pinner rett overfor det første paret.", "Вставьте два чёрных штифта напротив первой пары.", "Setze zwei schwarze Stifte gegenüber dem ersten Paar ein."]
+      - plate: el3ctric-guitar-176
+        text: ["Line up all three pins with the other red beam. Press them in together.", "Rett inn alle tre pinnene mot den andre røde bjelken. Trykk dem inn samtidig.", "Совместите все три штифта со второй красной балкой. Нажмите на них одновременно.", "Richte den zweiten roten Träger an allen drei Stiften aus. Drücke sie zusammen hinein."]
+      - plate: el3ctric-guitar-177
+        text: ["Fit a black pin in hole 7 from the top.", "Sett en svart pinne i hull 7 fra toppen.", "Вставьте чёрный штифт в седьмое отверстие сверху.", "Stecke einen schwarzen Stift ins siebte Loch von oben."]
+      - plate: el3ctric-guitar-178
+        text: ["Connect the blue and black pins with a 7L beam. Adjust the angle of the back to match.", "Koble den blå og den svarte pinnen med en 7L-bjelke. Juster vinkelen på ryggen til den passer.", "Соедините синий и чёрный штифты балкой 7L. Подберите наклон спинки.", "Verbinde den blauen und den schwarzen Stift mit einem 7L-Träger. Passe die Neigung der Lehne an."]
+      - plate: el3ctric-guitar-179
+        text: ["Press the second brace onto the other side.", "Trykk den andre støtten på motsatt side.", "Наденьте второй раскос с другой стороны.", "Drücke die zweite Strebe auf die andere Seite."]
+      - plate: el3ctric-guitar-180
+        text: ["Stand the guitar between the two pairs of uprights. Keep the leads outside the stand.", "Sett gitaren mellom de to stolpeparene. Hold kablene utenfor stativet.", "Поставьте гитару между двумя парами стоек. Оставьте кабели снаружи подставки.", "Stelle die Gitarre zwischen die beiden Stützenpaare. Halte die Kabel außerhalb des Ständers."]
+      - plate: el3ctric-guitar-181
+        text: ["Take the guitar off the stand and switch it off. Release the plug at D and move the cable aside.", "Ta gitaren av stativet og slå den av. Løsne pluggen i D og flytt kabelen til side.", "Снимите гитару с подставки и выключите её. Выньте штекер из D и отведите кабель в сторону.", "Nimm die Gitarre vom Ständer und schalte sie aus. Ziehe den Stecker aus D und lege das Kabel zur Seite."]
+      - plate: el3ctric-guitar-182
+        text: ["Unplug the touch sensor cable at port 1. Keep port 4 connected.", "Trekk trykksensorkabelen ut av port 1. La kabelen i port 4 stå.", "Выньте кабель датчика касания из порта 1. Оставьте кабель в порту 4.", "Ziehe das Kabel des Berührungssensors aus Anschluss 1. Lasse Anschluss 4 verbunden."]
+      - plate: el3ctric-guitar-183
+        text: ["Turn the guitar over. Pull off the two short bent rails with their grey sleeves.", "Snu gitaren. Trekk av de to korte knekkbjelkene med de grå hylsene.", "Переверните гитару. Снимите две короткие угловые балки вместе с серыми втулками.", "Drehe die Gitarre um. Ziehe die beiden kurzen Winkelträger mit den grauen Hülsen ab."]
+      - plate: el3ctric-guitar-184
+        text: ["At the neck, pull off the bent beam on the side of port 1. Leave the pins and axles in place.", "Trekk av knekkbjelken ved halsen på siden med port 1. La pinnene og akslene sitte.", "У грифа снимите изогнутую балку со стороны порта 1. Оставьте штифты и оси на месте.", "Ziehe am Hals den Knickträger auf der Seite von Anschluss 1 ab. Lasse die Stifte und Achsen sitzen."]
+      - plate: el3ctric-guitar-185
+        text: ["Pull the opposite beam away with the two axles and two pins. Hold the 9L beam steady.", "Trekk den motsatte bjelken ut med begge akslene og begge pinnene. Hold 9L-bjelken fast.", "Снимите вторую балку вместе с двумя осями и двумя штифтами. Придерживайте балку 9L.", "Ziehe den gegenüberliegenden Träger mit beiden Achsen und beiden Stiften ab. Halte den 9L-Träger fest."]
+      - plate: el3ctric-guitar-186
+        text: ["Support the motor and the EV3. Pull the motor section straight away from the neck until all four pins come free.", "Støtt motoren og EV3. Trekk motordelen rett bort fra halsen til alle fire pinner løsner.", "Поддерживайте мотор и EV3. Потяните часть с мотором вдоль грифа, пока не выйдут все четыре штифта.", "Stütze Motor und EV3. Ziehe das Motorteil gerade vom Hals weg, bis alle vier Stifte frei sind."]
+      - plate: el3ctric-guitar-187
+        text: ["Press both tabs and lift the lid. Replace the six AA cells following the polarity marks. Click the lid back on.", "Trykk på begge tappene og løft av lokket. Bytt de seks AA-batteriene etter merkingen. Klikk lokket på igjen.", "Нажмите на обе защёлки и снимите крышку. Замените шесть батареек AA по схеме полярности. Защёлкните крышку.", "Drücke beide Laschen und hebe den Deckel ab. Tausche die sechs AA-Zellen gemäß den Polzeichen. Raste den Deckel wieder ein."]
+      - plate: el3ctric-guitar-188
+        text: ["Refit the parts in reverse order from step 186 to 183. Connect the touch cable to 1 and the motor cable to D.", "Sett delene tilbake i omvendt rekkefølge fra trinn 186 til 183. Koble trykksensoren til 1 og motoren til D.", "Верните детали в обратном порядке от шага 186 до 183. Подключите датчик касания к 1, а мотор к D.", "Setze die Teile in umgekehrter Reihenfolge von Schritt 186 bis 183 ein. Schließe den Berührungssensor an 1 und den Motor an D an."]
