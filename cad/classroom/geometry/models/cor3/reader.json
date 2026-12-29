@@ -43,19 +43,19 @@
   "start": [
     "Core Set 45544 with rechargeable battery. A strip of tape to label one lead. Switch off. Build one tool at a time.",
     "Grunnsett 45544 med oppladbart batteri. En teipbit til å merke én kabel. Slå av. Bygg ett verktøy om gangen.",
-    "Базовый набор 45544 с аккумулятором. Кусочек скотча для метки на проводе. Выключите питание. Собирайте по одной насадке.",
+    "Базовый набор 45544 с аккумулятором. Кусочек скотча для метки на кабеле. Выключите питание. Собирайте по одной насадке.",
     "Basis-Set 45544 mit Akku. Ein Klebestreifen zum Markieren eines Kabels. Strom aus. Baue jeweils ein Werkzeug."
   ],
   "cables": [
     "Leave earlier leads plugged in, even where a drawing leaves them out.",
     "La kablene du har koblet til før, stå i, også når tegningen ikke viser dem.",
-    "Не отключайте уже подключённые провода, даже если их нет на рисунке.",
+    "Не отключайте уже подключённые кабели, даже если их нет на рисунке.",
     "Lass schon angeschlossene Kabel stecken, auch wenn eine Zeichnung sie weglässt."
   ],
   "view": [
     "Route colours identify cables in the drawings. Loose loops are shortened in the intermediate views. Leave earlier parts and cables attached when a close-up hides them. The new forks replace the original dispenser. The collector and hook have different mounts.",
     "Fargene skiller kablene på tegningene. Løse sløyfer er forkortet i mellomtrinnene. La monterte deler og kabler sitte i nærbildene. De nye gaflene erstatter den opprinnelige dispenseren. Samler og krok har andre fester.",
-    "Цвета различают кабели на схемах. На промежуточных шагах свободные петли показаны короче. На крупных планах оставляйте все детали и провода на месте. Новые вилки заменяют дозатор. Крепления сборщика и крюка изменены.",
+    "Цвета различают кабели на схемах. На промежуточных шагах свободные петли показаны короче. На крупных планах оставляйте все детали и кабели на месте. Новые вилки заменяют дозатор. Крепления сборщика и крюка изменены.",
     "Farben unterscheiden die Kabel in den Zeichnungen. Lose Schlaufen sind in den Zwischenschritten verkürzt dargestellt. Lass verdeckte Teile und Kabel in Nahansichten montiert. Die neuen Gabeln ersetzen den Spender. Sammler und Haken haben andere Halterungen."
   ],
   "spares": [
@@ -447,7 +447,7 @@
       "text": [
         "Power off. Colours trace the black leads, numbers name their EV3 ports.\nPlug 25 cm into the button, latch down, and let the lead hang.\nPlug 50 cm into the colour sensor, latch to the front, and loop it above.",
         "Strøm av. Fargene skiller de svarte kablene, tallene er portene på EV3.\nKoble 25 cm til knappen med låsetappen ned, og la kabelen henge.\nKoble 50 cm til fargesensoren med låsetappen frem, og legg kabelen i en løkke over den.",
-        "Питание выключено. Цвета различают чёрные провода, цифры обозначают порты EV3.\nПодключите к кнопке провод 25 см защёлкой вниз и дайте ему свисать.\nПодключите к датчику цвета провод 50 см защёлкой вперёд и уложите петлёй сверху.",
+        "Питание выключено. Цвета различают чёрные кабели, цифры обозначают порты EV3.\nПодключите к кнопке кабель 25 см защёлкой вниз и дайте ему свисать.\nПодключите к датчику цвета кабель 50 см защёлкой вперёд и уложите петлёй сверху.",
         "Strom aus. Farben unterscheiden die schwarzen Kabel, Zahlen nennen den EV3-Anschluss.\nStecke 25 cm mit der Rastnase nach unten am Taster ein und lass das Kabel hängen.\nStecke 50 cm mit der Rastnase nach vorn am Farbsensor ein und lege oben eine Schlaufe."
       ],
       "parts": {},
@@ -461,7 +461,7 @@
       "text": [
         "Plug the other 25 cm lead into the medium motor, latch up.\nMark this lead A with a strip of tape and loop it up on the button side.\nLeave all three ends loose, even when hidden later.",
         "Koble den andre kabelen på 25 cm til den mellomstore motoren med låsetappen opp.\nMerk kabelen A med en teipbit og legg løkken opp på knappsiden.\nLa alle tre endene være løse også når de ikke vises senere.",
-        "Вставьте второй провод 25 см в средний мотор защёлкой вверх.\nПометьте провод буквой A на кусочке скотча и поднимите петлю со стороны кнопки.\nОставьте все три конца свободными, даже когда их не видно на рисунках.",
+        "Вставьте второй кабель 25 см в средний мотор защёлкой вверх.\nПометьте кабель буквой A на кусочке скотча и поднимите петлю со стороны кнопки.\nОставьте все три конца свободными, даже когда их не видно на рисунках.",
         "Stecke das zweite 25-cm-Kabel mit der Rastnase nach oben in den mittleren Motor.\nMarkiere das Kabel mit einem Klebestreifen als A und lege die Schlaufe auf der Tasterseite nach oben.\nLass alle drei Enden frei, auch wenn sie später ausgeblendet sind."
       ],
       "parts": {},
@@ -475,7 +475,7 @@
       "text": [
         "Lay the colour side flat on the table, white L-beams down and both free blue pins up.\nLower the medium motor unit onto it, with the two side holes beside the gear on these pins.\nLet leads 1, 4 and A lie loose beside it.",
         "Legg fargesiden flatt på bordet med de hvite L-bjelkene ned og begge de frie blå pinnene opp.\nSenk delen med den mellomstore motoren ned på den, med de to sidehullene ved tannhjulet på pinnene.\nLa kabel 1, 4 og A ligge løst ved siden av.",
-        "Положите боковину со стороны датчика цвета плашмя на стол, белыми уголками вниз, обоими свободными синими штифтами вверх.\nОпустите на неё узел со средним мотором, двумя боковыми отверстиями у шестерни на эти штифты.\nПровода 1, 4 и A пусть свободно лежат рядом.",
+        "Положите боковину со стороны датчика цвета плашмя на стол, белыми уголками вниз, обоими свободными синими штифтами вверх.\nОпустите на неё узел со средним мотором, двумя боковыми отверстиями у шестерни на эти штифты.\nКабели 1, 4 и A пусть свободно лежат рядом.",
         "Lege die Farbseite flach auf den Tisch, die weißen Winkel nach unten, beide freien blauen Stifte nach oben.\nSenke die Baugruppe mit dem mittleren Motor darauf, die beiden Seitenlöcher am Zahnrad auf diese Stifte.\nLass die Kabel 1, 4 und A lose daneben liegen."
       ],
       "parts": {},
@@ -669,7 +669,7 @@
       "text": [
         "Go back to the first side, still lying flat.\nLay lead 1 between the medium motor and the three bushes.\nLet its free end stick out at the rear. Leads 4 and A stay outside.",
         "Gå tilbake til den første siden, som fortsatt ligger flatt.\nLegg kabel 1 mellom den mellomstore motoren og de tre bøssingene.\nLa den frie enden stikke ut bak. Kabel 4 og A skal være utenfor.",
-        "Вернитесь к первой боковине, которая всё ещё лежит плашмя.\nПроложите провод 1 между средним мотором и тремя втулками.\nСвободный конец пусть выходит сзади. Провода 4 и A остаются снаружи.",
+        "Вернитесь к первой боковине, которая всё ещё лежит плашмя.\nПроложите кабель 1 между средним мотором и тремя втулками.\nСвободный конец пусть выходит сзади. Кабели 4 и A остаются снаружи.",
         "Nimm wieder die erste Seite, die noch flach liegt.\nLege Kabel 1 zwischen den mittleren Motor und die drei Buchsen.\nLass das freie Ende hinten herausstehen. Die Kabel 4 und A bleiben außen."
       ],
       "parts": {},
@@ -713,7 +713,7 @@
       "text": [
         "Leave the base on the table and keep the leads clear.\nPinch both half bushes together with their crosses aligned.\nHold them between the bottom holes of the two black T pieces.",
         "La understellet stå på bordet og hold kablene unna.\nKlem halvbøssingene sammen med korsene på linje.\nHold dem mellom de nederste hullene i de svarte T-delene.",
-        "Оставьте основание на столе и уберите провода в сторону.\nЗажмите пальцами обе полувтулки, совместив кресты.\nДержите их между нижними отверстиями чёрных Т-деталей.",
+        "Оставьте основание на столе и уберите кабели в сторону.\nЗажмите пальцами обе полувтулки, совместив кресты.\nДержите их между нижними отверстиями чёрных Т-деталей.",
         "Lass das Fahrgestell auf dem Tisch stehen und halte die Kabel frei.\nHalte die Halbbuchsen mit ausgerichteten Kreuzen zusammen.\nHalte sie zwischen die unteren Löcher der schwarzen T-Stücke."
       ],
       "parts": {
@@ -1037,7 +1037,7 @@
       "text": [
         "Set the base upright with the rear facing you.\nClick 35 cm leads into both large motors, latch up.\nCurve them outwards beyond the rigid plugs.",
         "Sett understellet riktig vei med bakenden mot deg.\nKlikk kabler på 35 cm inn i begge store motorer med låsetappen opp.\nBøy dem utover etter de stive pluggene.",
-        "Поставьте основание задней стороной к себе, шариком вниз.\nВставьте провода 35 см в оба больших мотора защёлкой вверх до щелчка.\nОтведите их в стороны, не сгибая штекеры.",
+        "Поставьте основание задней стороной к себе, шариком вниз.\nВставьте кабели 35 см в оба больших мотора защёлкой вверх до щелчка.\nОтведите их в стороны, не сгибая штекеры.",
         "Stelle das Fahrgestell aufrecht mit dem Heck zu dir.\nLass 35-cm-Kabel mit der Rastnase nach oben in beide großen Motoren einrasten.\nFühre sie erst hinter den festen Steckern nach außen."
       ],
       "parts": {},
@@ -1133,7 +1133,7 @@
       "text": [
         "Feed only lead 1 up through the opening behind the 5L axle.\nCheck that the plugs of leads B and C sit straight.\nPress the short blue ends into the top rear motor holes.",
         "Før bare kabel 1 opp gjennom åpningen bak 5L-akselen.\nKjenn at pluggene på kabel B og C sitter rett.\nTrykk de korte blå endene inn i de øverste hullene bak på motorene.",
-        "Проведите вверх через проём за осью 5L только провод 1.\nПроверьте, что штекеры проводов B и C стоят прямо.\nВставьте короткие синие концы в верхние задние отверстия моторов.",
+        "Проведите вверх через проём за осью 5L только кабель 1.\nПроверьте, что штекеры кабелей B и C стоят прямо.\nВставьте короткие синие концы в верхние задние отверстия моторов.",
         "Führe nur Kabel 1 durch die Öffnung hinter der 5L-Achse nach oben.\nPrüfe, ob die Stecker von Kabel B und C gerade sitzen.\nDrücke die kurzen blauen Enden in die oberen hinteren Motorlöcher."
       ],
       "parts": {},
@@ -1521,7 +1521,7 @@
       "text": [
         "With power off, fit the charged rechargeable EV3 battery, or else six AA batteries.\nLay lead A across the button-side motor with its loop outside.\nLower the brick onto both tan pins with the letters forward.",
         "Sett inn det ladede EV3-batteriet med strømmen av, eller seks AA-batterier hvis du ikke har det.\nLegg kabel A på tvers over motoren på knappsiden med løkken utenfor.\nSenk EV3-klossen ned på de beige pinnene med bokstavene foran.",
-        "Установите заряженный аккумулятор EV3 без включения питания, а если его нет, шесть батареек AA.\nПроложите провод A поперёк мотора со стороны кнопки, петлёй наружу.\nОпустите блок на оба бежевых штифта буквами вперёд.",
+        "Установите заряженный аккумулятор EV3 без включения питания, а если его нет, шесть батареек AA.\nПроложите кабель A поперёк мотора со стороны кнопки, петлёй наружу.\nОпустите блок на оба бежевых штифта буквами вперёд.",
         "Setze bei ausgeschaltetem EV3 den geladenen Akku ein, oder sechs AA-Batterien, wenn du keinen hast.\nLege Kabel A quer über den Motor der Tasterseite, die Schlaufe außen.\nSenke den Stein mit den Buchstaben nach vorn auf die beigen Stifte."
       ],
       "parts": {
@@ -1571,7 +1571,7 @@
       "text": [
         "Keep power off, using the colours to trace each lead.\nRun lead A up behind the button-side beam and over its top end.\nPlug into A, latch up towards the screen. Leave D empty.",
         "La strømmen være av og følg fargene for hver kabel.\nFør kabel A opp bak bjelken på knappsiden og over toppen av den.\nSett den i A med låsetappen opp mot skjermen. La D stå tom.",
-        "Не включая питание, следите за проводами по цветам.\nПоднимите провод A позади балки со стороны кнопки и проведите над её верхним концом.\nПодключите к A защёлкой вверх, к экрану. Порт D оставьте свободным.",
+        "Не включая питание, следите за кабелями по цветам.\nПоднимите кабель A позади балки со стороны кнопки и проведите над её верхним концом.\nПодключите к A защёлкой вверх, к экрану. Порт D оставьте свободным.",
         "Lass den Strom aus und verfolge die Kabel anhand der Farben.\nFühre Kabel A hinter dem Balken der Tasterseite nach oben und über sein oberes Ende.\nStecke es mit der Rastnase nach oben zum Bildschirm in A. Lass D frei."
       ],
       "parts": {},
@@ -1585,7 +1585,7 @@
       "text": [
         "Connect the large motor on the button side to B.\nRoute B up along the brick and over lead A.\nLatch up in every EV3 port. To unplug, press the latch and pull the plug, not the lead.",
         "Koble den store motoren på knappsiden til B.\nFør B opp langs klossen og over kabel A.\nLåsetappen opp i alle EV3-porter. For å løsne trykker du inn tappen og drar i pluggen, ikke i kabelen.",
-        "Подключите большой мотор со стороны кнопки к B.\nПроложите провод B вверх вдоль блока, поверх провода A.\nВо всех портах EV3 защёлка сверху. Чтобы отключить, нажмите защёлку и тяните за штекер, а не за провод.",
+        "Подключите большой мотор со стороны кнопки к B.\nПроложите кабель B вверх вдоль блока, поверх кабеля A.\nВо всех портах EV3 защёлка сверху. Чтобы отключить, нажмите защёлку и тяните за штекер, а не за кабель.",
         "Schließe den großen Motor auf der Tasterseite an B an.\nFühre B am Stein entlang nach oben und über Kabel A.\nRastnase in jedem EV3-Anschluss nach oben. Zum Lösen die Rastnase drücken und am Stecker ziehen, nicht am Kabel."
       ],
       "parts": {},
@@ -1599,7 +1599,7 @@
       "text": [
         "Connect the large motor on the colour side to C.\nTuck the spare length of B and C beside the brick, clear of the wheels.",
         "Koble den store motoren på fargesiden til C.\nLegg den ekstra lengden av B og C inntil klossen, klar av hjulene.",
-        "Подключите большой мотор со стороны датчика цвета к C.\nУложите запас проводов B и C вдоль блока, подальше от колёс.",
+        "Подключите большой мотор со стороны датчика цвета к C.\nУложите запас кабелей B и C вдоль блока, подальше от колёс.",
         "Schließe den großen Motor auf der Farbseite an C an.\nLege die Überlänge von B und C neben den Stein, fern von den Rädern."
       ],
       "parts": {},
@@ -1612,8 +1612,8 @@
     {
       "text": [
         "Take the button lead that comes up behind the brick.\nPlug it into 1, latch up.\nTuck the slack above the rear frame. If it pulls tight, free it at the bushes between the motors.",
-        "Ta knappledningen som kommer opp bak klossen.\nSett den i 1 med låsetappen opp.\nLegg slakken over rammen bak. Strammer den, løsner du den ved bøssingene mellom motorene.",
-        "Возьмите провод кнопки, который выходит вверх за блоком.\nПодключите его к 1 защёлкой вверх.\nУложите запас над задней рамкой. Если провод натянут, освободите его у втулок между моторами.",
+        "Ta kabelen fra knappen, den som kommer opp bak klossen.\nSett den i 1 med låsetappen opp.\nLegg slakken over rammen bak. Strammer den, løsner du den ved bøssingene mellom motorene.",
+        "Возьмите кабель кнопки, который выходит вверх за блоком.\nПодключите его к 1 защёлкой вверх.\nУложите запас над задней рамкой. Если кабель натянут, освободите его у втулок между моторами.",
         "Nimm das Tasterkabel, das hinter dem Stein nach oben kommt.\nStecke es mit der Rastnase nach oben in 1.\nLege den Rest über den hinteren Rahmen. Spannt es, löse es an den Buchsen zwischen den Motoren."
       ],
       "parts": {},
@@ -1627,7 +1627,7 @@
       "text": [
         "Run the colour sensor lead over the red sleeve, along the brick and under lead C.\nLoop the spare length behind the brick, above the frame, and plug into 4.\nIf it touches the arm, gears or floor, pull more lead to the back.",
         "Før kabelen fra fargesensoren over den røde hylsen, langs klossen og under kabel C.\nLegg resten i en løkke bak klossen, over rammen, og koble til 4.\nBerører den armen, tannhjulene eller gulvet, trekker du mer kabel bakover.",
-        "Проведите провод датчика цвета над красной муфтой, вдоль блока и под проводом C.\nУложите запас петлёй за блоком, над рамкой, и подключите к 4.\nЕсли провод касается плеча насадки, шестерён или пола, подтяните его назад.",
+        "Проведите кабель датчика цвета над красной муфтой, вдоль блока и под кабелем C.\nУложите запас петлёй за блоком, над рамкой, и подключите к 4.\nЕсли кабель касается плеча насадки, шестерён или пола, подтяните его назад.",
         "Führe das Kabel des Farbsensors über die rote Hülse, am Stein entlang und unter Kabel C hindurch.\nLege den Rest als Schlaufe hinter den Stein über den Rahmen und stecke es in 4.\nBerührt es Arm, Zahnräder oder Boden, ziehe mehr Kabel nach hinten."
       ],
       "parts": {},
@@ -1641,7 +1641,7 @@
       "text": [
         "Move every lead clear of the wheels and gears.\nRoll the robot one full wheel turn on the floor.\nGently turn a red sleeve. Nothing may rub.",
         "Legg alle kablene unna hjulene og tannhjulene.\nRull roboten én hel hjulomdreining på gulvet.\nVri forsiktig på en rød hylse. Ingenting skal subbe.",
-        "Отведите все провода от колёс и шестерён.\nПрокатите робота по полу на полный оборот колёс.\nОсторожно поверните красную муфту. Ничто не должно тереться.",
+        "Отведите все кабели от колёс и шестерён.\nПрокатите робота по полу на полный оборот колёс.\nОсторожно поверните красную муфту. Ничто не должно тереться.",
         "Lege alle Kabel von den Rädern und Zahnrädern weg.\nRolle den Roboter eine volle Radumdrehung über den Boden.\nDrehe vorsichtig eine rote Hülse. Nichts darf schleifen."
       ],
       "parts": {},
@@ -1669,7 +1669,7 @@
       "text": [
         "Follow these steps only to change AA batteries. The rechargeable battery is charged in the finished robot.\nSwitch off the EV3. The tool can stay on.\nUnplug leads A, B, C, 1 and 4 at the EV3. Press each latch and pull the plug.",
         "Følg disse trinnene bare når du skal bytte AA-batterier. Det oppladbare batteriet lades i den ferdige roboten.\nSlå av EV3. Verktøyet kan sitte på.\nTrekk ut kabel A, B, C, 1 og 4 ved EV3. Trykk inn hver låsetapp og dra i pluggen.",
-        "Эти шаги нужны только для замены батареек AA. Аккумулятор заряжают прямо в готовом роботе.\nВыключите EV3. Насадку можно не снимать.\nОтключите провода A, B, C, 1 и 4 от EV3. Нажмите на каждую защёлку и тяните за штекер.",
+        "Эти шаги нужны только для замены батареек AA. Аккумулятор заряжают прямо в готовом роботе.\nВыключите EV3. Насадку можно не снимать.\nОтключите кабели A, B, C, 1 и 4 от EV3. Нажмите на каждую защёлку и тяните за штекер.",
         "Folge diesen Schritten nur, wenn du AA-Batterien wechselst. Der Akku wird im fertigen Roboter geladen.\nSchalte den EV3 aus. Das Werkzeug kann dranbleiben.\nZiehe die Kabel A, B, C, 1 und 4 am EV3 ab. Drücke jede Rastnase und ziehe am Stecker."
       ],
       "parts": {},
@@ -1714,7 +1714,7 @@
       "text": [
         "Hold the rear frame down and lift the brick straight up off both tan pins.\nThe rest of the robot stays together on its wheels. Keep the leads clear.",
         "Hold rammen bak nede og løft klossen rett opp av de to beige pinnene.\nResten av roboten blir stående på hjulene. Hold kablene unna.",
-        "Придерживайте заднюю рамку и снимите блок с обоих бежевых штифтов прямо вверх.\nОстальная часть робота остаётся стоять на колёсах. Отведите провода в сторону.",
+        "Придерживайте заднюю рамку и снимите блок с обоих бежевых штифтов прямо вверх.\nОстальная часть робота остаётся стоять на колёсах. Отведите кабели в сторону.",
         "Halte den hinteren Rahmen unten und hebe den Stein gerade nach oben von beiden beigen Stiften.\nDer Rest des Roboters bleibt auf den Rädern stehen. Halte die Kabel frei."
       ],
       "parts": {},
@@ -1744,7 +1744,7 @@
       "text": [
         "Put everything back in reverse order, from step 143 to step 140.\nStart with the brick: lower it onto both tan pins with the letters forward.\nThen fit both beams and plug in the leads. Compare them with step 97.",
         "Sett alt på plass igjen i omvendt rekkefølge, fra trinn 143 til trinn 140.\nBegynn med klossen: Senk den ned på de to beige pinnene med bokstavene foran.\nSett så på begge bjelkene og koble til kablene. Sammenlign dem med trinn 97.",
-        "Соберите всё в обратном порядке, от шага 143 до шага 140.\nНачните с блока: опустите его на оба бежевых штифта буквами вперёд.\nЗатем наденьте обе балки и подключите провода. Сверьте их с шагом 97.",
+        "Соберите всё в обратном порядке, от шага 143 до шага 140.\nНачните с блока: опустите его на оба бежевых штифта буквами вперёд.\nЗатем наденьте обе балки и подключите кабели. Сверьте их с шагом 97.",
         "Setze alles in umgekehrter Reihenfolge wieder zusammen, von Schritt 143 bis Schritt 140.\nBeginne mit dem Stein: Senke ihn mit den Buchstaben nach vorn auf beide beigen Stifte.\nStecke dann beide Balken auf und schließe die Kabel an. Vergleiche sie mit Schritt 97."
       ],
       "parts": {},
