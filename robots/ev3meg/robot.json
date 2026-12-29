@@ -5,5 +5,5 @@
     "ev3meg"
   ],
   "guide": "incomplete",
-  "model": "cad/ev3meg/geometry/models/ev3meg/model.ldr"
+  "model": "cad/bonus/geometry/models/ev3meg/model.ldr"
 }
