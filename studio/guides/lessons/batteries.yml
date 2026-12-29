@@ -2,6 +2,7 @@
 # Checked on the 3D models with tools/routine-check/battery.py. A new robot belongs in both or open.
 # both = the charger reaches the robot as it is, but the AA lid is covered. lift = the same, and the EV3 comes off on its own. open = the lid is free too.
 # behind = like both, but the EV3 lies on its screen, so the socket is above the ports and faces the back.
+# under = both fit and no part is in the way, but the AA lid faces the table.
 # show = a model to look at, both fit and the lid is free.
 # aa = no room for the rechargeable battery. See "Batteries" in BUILDING-GUIDE-RULES.md.
 both:
