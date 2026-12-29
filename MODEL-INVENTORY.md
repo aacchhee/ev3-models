@@ -28,6 +28,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Dual-colour pen plotter](robots/hss-dual-colour-plotter) | Candidate | [LDraw](cad/licensed/geometry/models/hss-dual-colour-plotter/model.ldr) |
 | [East3r Bunny](robots/east3r-bunny) | Illustrated | [LDraw](cad/classroom/geometry/models/east3r-bunny/model.ldr) |
 | [Egg Decorator](robots/egg-decorator) | Original guide only | [LDraw](cad/mechanisms/geometry/models/egg-decorator/model.ldr) |
+| [Egg Decorator Core](robots/egg-decorator-core) | Illustrated | [LDraw](cad/variants/egg-decorator-core/model.ldr) |
 | [EL3CTRIC GUITAR](robots/el3ctric-guitar) | Original guide only | [LDraw](cad/mechanisms/geometry/models/el3ctric-guitar/model.ldr) |
 | [Endeavour](robots/endeavour) | Illustrated | [LDraw](cad/lessons/geometry/models/endeavour/model.ldr) |
 | [Enterprise](robots/enterprise) | Illustrated | [LDraw](cad/lessons/geometry/models/enterprise/assembly.ldr) |

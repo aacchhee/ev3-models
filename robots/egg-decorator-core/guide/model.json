@@ -1,0 +1,813 @@
+{
+  "name": "Egg Decorator Core",
+  "designer": "Filipp Sudanov",
+  "kit": 45544,
+  "lesson": "egg-decorator-core",
+  "ports": {
+    "A": "large",
+    "B": "medium",
+    "C": "large"
+  },
+  "optional": "",
+  "boxed": true,
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "credit": [
+    "Adapted from a design by Filipp Sudanov, after RoboCamp. Redrawn by Brick Studio, CC BY-SA 4.0, with parts from LDraw.org (CC BY 2.0 and 4.0).",
+    "Tilpasset fra en modell av Filipp Sudanov, etter RoboCamp. Tegnet på nytt av Brick Studio, CC BY-SA 4.0, med deler fra LDraw.org (CC BY 2.0 og 4.0).",
+    "По модели Filipp Sudanov на основе RoboCamp. Перерисовано Brick Studio, CC BY-SA 4.0, с деталями LDraw.org (CC BY 2.0 и 4.0).",
+    "Nach einem Modell von Filipp Sudanov, angelehnt an RoboCamp. Neu gezeichnet von Brick Studio, CC BY-SA 4.0, mit Teilen von LDraw.org (CC BY 2.0 und 4.0)."
+  ],
+  "use": [
+    [
+      "Practise on a plastic or hard-boiled egg.",
+      "Øv med et plastegg eller et hardkokt egg.",
+      "Потренируйтесь на пластиковом или сваренном вкрутую яйце.",
+      "Übe mit einem Plastik- oder hart gekochten Ei."
+    ]
+  ],
+  "steps": [
+    {
+      "text": [
+        "Push the long blue pin in from the front, long end first.",
+        "Skyv den lange blå pinnen inn forfra, med den lange enden først.",
+        "Вставьте длинный синий штифт спереди, длинным концом вперёд.",
+        "Schiebe den langen blauen Stift von vorn ein, das lange Ende zuerst."
+      ],
+      "parts": "95658-15:1 6558-1:1"
+    },
+    {
+      "text": [
+        "Press the white bent beam onto the pin from behind.",
+        "Trykk den hvite bøyde bjelken på pinnen bakfra.",
+        "Наденьте белую изогнутую балку на штифт сзади.",
+        "Drücke den weißen gebogenen Balken von hinten auf den Stift."
+      ],
+      "parts": "32009-15:1"
+    },
+    {
+      "text": [
+        "Push two long pins through the white angle, long end first.",
+        "Skyv to lange pinner gjennom den hvite vinkelen, med den lange enden først.",
+        "Вставьте два длинных штифта в белый уголок длинным концом вперёд.",
+        "Schiebe zwei lange Stifte durch den weißen Winkel, das lange Ende zuerst."
+      ],
+      "parts": "32526-15:1 6558-1:2"
+    },
+    {
+      "text": [
+        "Push two black pins in from the front.",
+        "Skyv to svarte pinner inn forfra.",
+        "Вставьте два чёрных штифта спереди.",
+        "Schiebe zwei schwarze Stifte von vorn ein."
+      ],
+      "parts": "2780-0:2"
+    },
+    {
+      "text": [
+        "Press the angle onto the bent beam.\nBoth can still turn. Step 8 holds them.",
+        "Trykk vinkelen på den bøyde bjelken.\nBegge kan fortsatt dreie. Trinn 8 holder dem.",
+        "Прижмите уголок к изогнутой балке.\nПока они могут поворачиваться. Их закрепит шаг 8.",
+        "Drücke den Winkel an den gebogenen Balken.\nBeide können sich noch drehen. Schritt 8 hält sie."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Slide the axle through the white beam from the front until its end is level with the back.",
+        "Skyv akslingen gjennom den hvite bjelken forfra til enden er jevn med baksiden.",
+        "Вставьте ось спереди в белую балку вровень с её задней стороной.",
+        "Schiebe die Achse von vorn durch den weißen Balken, bis sie hinten bündig ist."
+      ],
+      "parts": "44294-71:1"
+    },
+    {
+      "text": [
+        "Slide the grey bush up to the white beam.",
+        "Skyv den grå bøssingen helt inn til den hvite bjelken.",
+        "Придвиньте серую втулку вплотную к белой балке.",
+        "Schiebe die graue Buchse bis an den weißen Balken."
+      ],
+      "parts": "3713-71:1"
+    },
+    {
+      "text": [
+        "Press the second bent beam onto the axle and all three blue pins.\nThe motor can still turn. Step 17 holds it.",
+        "Trykk den andre bøyde bjelken på akslingen og alle tre blå pinner.\nMotoren kan fortsatt dreie. Trinn 17 holder den.",
+        "Наденьте вторую изогнутую балку на ось и все три синих штифта.\nМотор пока может поворачиваться. Его закрепит шаг 17.",
+        "Drücke den zweiten gebogenen Balken auf die Achse und alle drei blauen Stifte.\nDer Motor kann sich noch drehen. Schritt 17 hält ihn."
+      ],
+      "parts": "32009-15:1"
+    },
+    {
+      "text": [
+        "Slide the big black gear up to the white beam.",
+        "Skyv det store svarte tannhjulet helt inn til den hvite bjelken.",
+        "Придвиньте большую чёрную шестерню вплотную к белой балке.",
+        "Schiebe das große schwarze Zahnrad bis an den weißen Balken."
+      ],
+      "parts": "32498-0:1"
+    },
+    {
+      "text": [
+        "Push two black pins into the holes on either side of the axle.",
+        "Skyv to svarte pinner inn i hullene på hver side av akslingen.",
+        "Вставьте два чёрных штифта в отверстия по обе стороны от оси.",
+        "Schiebe zwei schwarze Stifte in die Löcher links und rechts der Achse."
+      ],
+      "parts": "2780-0:2"
+    },
+    {
+      "text": [
+        "Press a black block onto each pin, with the round hole on the pin.",
+        "Trykk en svart kloss på hver pinne, med det runde hullet på pinnen.",
+        "Наденьте на каждый штифт чёрный блок круглым отверстием.",
+        "Drücke auf jeden Stift einen schwarzen Block mit dem runden Loch."
+      ],
+      "parts": "32184-0:2"
+    },
+    {
+      "text": [
+        "Slide the grey block onto the middle axle, between the black blocks.",
+        "Skyv den grå klossen på den midterste akslingen, mellom de svarte klossene.",
+        "Наденьте серый блок на среднюю ось между чёрными блоками.",
+        "Schiebe den grauen Block auf die mittlere Achse, zwischen die schwarzen Blöcke."
+      ],
+      "parts": "6536-71:1"
+    },
+    {
+      "text": [
+        "Push the axle through all three blocks from the side. It sticks out by one hole on each side.",
+        "Skyv akslingen gjennom alle tre klossene fra siden. Den stikker ut ett hull på hver side.",
+        "Проденьте ось сбоку через все три блока. С каждой стороны она выступает на одно отверстие.",
+        "Schiebe die Achse von der Seite durch alle drei Blöcke. Auf jeder Seite steht sie ein Loch weit über."
+      ],
+      "parts": "32073-71:1"
+    },
+    {
+      "text": [
+        "Push the cross ends of two blue pins in from the outside.",
+        "Skyv kryssendene på to blå pinner inn utenfra.",
+        "Вставьте два синих штифта снаружи крестовыми концами.",
+        "Schiebe zwei blaue Stifte mit dem Kreuzende von außen ein."
+      ],
+      "parts": "43093-1:2"
+    },
+    {
+      "text": [
+        "Turn the red hub until its cross lines up with the axle.\nSlide the axle in from the front until it is level with the back of the hub.",
+        "Drei det røde navet til krysset passer med akslingen.\nSkyv akslingen inn forfra til den er jevn med baksiden av navet.",
+        "Поверните красную ступицу так, чтобы её крест совпал с осью.\nВставьте ось спереди вровень с задней стороной ступицы.",
+        "Drehe die rote Nabe, bis ihr Kreuz zur Achse passt.\nSchiebe die Achse von vorn ein, bis sie hinten mit der Nabe bündig ist."
+      ],
+      "parts": "3706-0:1"
+    },
+    {
+      "text": [
+        "Slide the small black gear in until its teeth meet the big gear.\nSlide the grey bush up to it.",
+        "Skyv det lille svarte tannhjulet inn til tennene griper i det store.\nSkyv den grå bøssingen helt inntil.",
+        "Наденьте малую чёрную шестерню до зацепления с большой.\nПридвиньте к ней серую втулку.",
+        "Schiebe das kleine schwarze Zahnrad ein, bis es ins große greift.\nSchiebe die graue Buchse bis an das Zahnrad."
+      ],
+      "parts": "32270-0:1 3713-71:1"
+    },
+    {
+      "text": [
+        "Slide the grey beam onto both axles.\nLock it with a bush on the upper axle.",
+        "Skyv den grå bjelken på begge akslingene.\nLås den med en bøssing på den øverste akslingen.",
+        "Наденьте серую балку на обе оси.\nЗакрепите её втулкой на верхней оси.",
+        "Schiebe den grauen Balken auf beide Achsen.\nSichere ihn mit einer Buchse auf der oberen Achse."
+      ],
+      "parts": "32316-71:1 3713-71:1"
+    },
+    {
+      "text": [
+        "Take the medium motor. Push two black pins in from each side.",
+        "Ta den mellomstore motoren. Skyv to svarte pinner inn fra hver side.",
+        "Возьмите средний мотор. Вставьте по два чёрных штифта с каждой стороны.",
+        "Nimm den mittleren Motor. Schiebe von jeder Seite zwei schwarze Stifte ein."
+      ],
+      "parts": "99455-71:1 2780-0:4"
+    },
+    {
+      "text": [
+        "Press a grey beam onto the two pins on the left, with the longer end pointing down.",
+        "Trykk en grå bjelke på de to pinnene til venstre, med den lengste enden ned.",
+        "Наденьте серую балку на два штифта слева длинным концом вниз.",
+        "Drücke einen grauen Balken auf die beiden linken Stifte, das längere Ende nach unten."
+      ],
+      "parts": "32524-71:1"
+    },
+    {
+      "text": [
+        "Push two black pins into the front of the motor.\nPress the yellow beam onto them.",
+        "Skyv to svarte pinner inn i fronten på motoren.\nTrykk den gule bjelken på dem.",
+        "Вставьте два чёрных штифта в мотор спереди.\nНаденьте на них жёлтую балку.",
+        "Schiebe zwei schwarze Stifte vorn in den Motor.\nDrücke den gelben Balken darauf."
+      ],
+      "parts": "2780-0:2 32523-14:1"
+    },
+    {
+      "text": [
+        "Push the axle through the yellow beam into the motor.\nPress the tan gear onto it, teeth towards you, level with the end of the axle.",
+        "Skyv akslingen gjennom den gule bjelken inn i motoren.\nTrykk det beige tannhjulet på med tennene mot deg, jevnt med enden av akslingen.",
+        "Вставьте ось через жёлтую балку в мотор.\nНаденьте бежевую шестерню зубьями к себе вровень с концом оси.",
+        "Schiebe die Achse durch den gelben Balken in den Motor.\nDrücke das beige Zahnrad auf, Zähne zu dir, bündig mit dem Achsende."
+      ],
+      "parts": "4519-71:1 6589-19:1"
+    },
+    {
+      "text": [
+        "Push the axle into the second hole of a white angle, level with its outer face.",
+        "Skyv akslingen inn i det andre hullet på en hvit vinkel, jevnt med yttersiden.",
+        "Вставьте ось во второе отверстие белого уголка вровень с наружной стороной.",
+        "Schiebe die Achse in das zweite Loch eines weißen Winkels, außen bündig."
+      ],
+      "parts": "32526-15:1 44294-71:1"
+    },
+    {
+      "text": [
+        "Slide on a bush, then a tan gear with its teeth facing outwards.\nThey can still slide. Step 24 sets the gear.",
+        "Skyv på en bøssing, så et beige tannhjul med tennene utover.\nDe kan fortsatt gli. Trinn 24 plasserer tannhjulet.",
+        "Наденьте втулку, затем бежевую шестерню зубьями наружу.\nОни пока могут скользить. Место шестерни задаст шаг 24.",
+        "Schiebe eine Buchse auf, dann ein beiges Zahnrad mit den Zähnen nach außen.\nBeide können noch gleiten. Schritt 24 legt die Lage des Zahnrads fest."
+      ],
+      "parts": "3713-71:1 6589-19:1"
+    },
+    {
+      "text": [
+        "Push two black pins into the left beam from outside.\nPress the white angle onto them.\nThe two tan gears must mesh.",
+        "Skyv to svarte pinner inn i den venstre bjelken utenfra.\nTrykk den hvite vinkelen på dem.\nDe to beige tannhjulene må gripe i hverandre.",
+        "Вставьте два чёрных штифта в левую балку снаружи.\nНаденьте на них белый уголок.\nОбе бежевые шестерни должны войти в зацепление.",
+        "Schiebe zwei schwarze Stifte von außen in den linken Balken.\nDrücke den weißen Winkel darauf.\nDie beiden beigen Zahnräder müssen ineinandergreifen."
+      ],
+      "parts": "2780-0:2"
+    },
+    {
+      "text": [
+        "Push two black pins into the white angle, on either side of the axle.\nPress the black T onto them, pointing up.",
+        "Skyv to svarte pinner inn i den hvite vinkelen, på hver side av akslingen.\nTrykk den svarte T-en på dem, så den peker opp.",
+        "Вставьте два чёрных штифта в белый уголок по обе стороны от оси.\nНаденьте на них чёрную Т-образную деталь ножкой вверх.",
+        "Schiebe zwei schwarze Stifte in den weißen Winkel, links und rechts der Achse.\nDrücke das schwarze T darauf, der Steg zeigt nach oben."
+      ],
+      "parts": "2780-0:2 60484-0:1"
+    },
+    {
+      "text": [
+        "Slide the lift onto the blue pin and the axle from the left.\nIt is still loose. Step 27 holds it.",
+        "Skyv løfteren på den blå pinnen og akslingen fra venstre.\nDen er fortsatt løs. Trinn 27 holder den.",
+        "Наденьте подъёмник слева на синий штифт и ось.\nОн пока не закреплён. Его удержит шаг 27.",
+        "Schiebe den Heber von links auf den blauen Stift und die Achse.\nEr ist noch lose. Schritt 27 hält ihn."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Press a grey beam onto the two black pins, the blue pin and the axle.\nPush two black pins into it from outside.",
+        "Trykk en grå bjelke på de to svarte pinnene, den blå pinnen og akslingen.\nSkyv to svarte pinner inn i den utenfra.",
+        "Наденьте серую балку на два чёрных штифта, синий штифт и ось.\nВставьте в неё снаружи два чёрных штифта.",
+        "Drücke einen grauen Balken auf die zwei schwarzen Stifte, den blauen Stift und die Achse.\nSchiebe von außen zwei schwarze Stifte hinein."
+      ],
+      "parts": "32524-71:1 2780-0:2"
+    },
+    {
+      "text": [
+        "Slide the small black gear onto the free end of the axle, level with the grey beam.\nPress the second white angle onto the axle and both pins.",
+        "Skyv det lille svarte tannhjulet på den frie enden av akslingen, jevnt med den grå bjelken.\nTrykk den andre hvite vinkelen på akslingen og begge pinnene.",
+        "Наденьте малую чёрную шестерню на свободный конец оси вровень с серой балкой.\nНаденьте второй белый уголок на ось и оба штифта.",
+        "Schiebe das kleine schwarze Zahnrad auf das freie Achsende, bündig mit dem grauen Balken.\nDrücke den zweiten weißen Winkel auf die Achse und beide Stifte."
+      ],
+      "parts": "32270-0:1 32526-15:1"
+    },
+    {
+      "text": [
+        "Take the other large motor. Push two black pins in from the side.",
+        "Ta den andre store motoren. Skyv to svarte pinner inn fra siden.",
+        "Возьмите второй большой мотор. Вставьте два чёрных штифта сбоку.",
+        "Nimm den anderen großen Motor. Schiebe zwei schwarze Stifte von der Seite ein."
+      ],
+      "parts": "95658-15:1 2780-0:2"
+    },
+    {
+      "text": [
+        "Push the axle into the cross hole. It sticks out by one hole on each side.",
+        "Skyv akslingen inn i krysshullet. Den stikker ut ett hull på hver side.",
+        "Вставьте ось в крестовое отверстие. С каждой стороны она выступает на одно отверстие.",
+        "Schiebe die Achse in das Kreuzloch. Auf jeder Seite steht sie ein Loch weit über."
+      ],
+      "parts": "4519-71:1"
+    },
+    {
+      "text": [
+        "Press two red angles onto the pins and the axle.\nOne of them can still turn. Step 33 holds it.",
+        "Trykk to røde vinkler på pinnene og akslingen.\nDen ene kan fortsatt dreie. Trinn 33 holder den.",
+        "Наденьте два красных уголка на штифты и ось.\nОдин из них пока может поворачиваться. Его закрепит шаг 33.",
+        "Drücke zwei rote Winkel auf die Stifte und die Achse.\nEiner kann sich noch drehen. Schritt 33 hält ihn."
+      ],
+      "parts": "32140-4:2"
+    },
+    {
+      "text": [
+        "Push the cross ends of two blue pins into the lowest holes.",
+        "Skyv kryssendene på to blå pinner inn i de nederste hullene.",
+        "Вставьте два синих штифта крестовыми концами в нижние отверстия.",
+        "Schiebe zwei blaue Stifte mit dem Kreuzende in die untersten Löcher."
+      ],
+      "parts": "43093-1:2"
+    },
+    {
+      "text": [
+        "Press the short side of the frame onto both blue pins.",
+        "Trykk kortsiden av rammen på begge blå pinner.",
+        "Наденьте раму короткой стороной на оба синих штифта.",
+        "Drücke die kurze Seite des Rahmens auf beide blauen Stifte."
+      ],
+      "parts": "64179-71:1"
+    },
+    {
+      "text": [
+        "Push four black pins down into the corners.",
+        "Skyv fire svarte pinner ned i hjørnene.",
+        "Вставьте четыре чёрных штифта сверху по углам.",
+        "Schiebe vier schwarze Stifte von oben in die Ecken."
+      ],
+      "parts": "2780-0:4"
+    },
+    {
+      "text": [
+        "Press two long white beams onto the pins.",
+        "Trykk to lange hvite bjelker på pinnene.",
+        "Наденьте на штифты две длинные белые балки.",
+        "Drücke zwei lange weiße Balken auf die Stifte."
+      ],
+      "parts": "32278-15:2"
+    },
+    {
+      "text": [
+        "Press the motor and base onto the two black pins from the front.\nThe base can still tilt. Step 52 holds it.",
+        "Trykk motoren med bunnrammen på de to svarte pinnene forfra.\nBunnrammen kan fortsatt vippe. Trinn 52 holder den.",
+        "Наденьте мотор с основанием спереди на два чёрных штифта.\nОснование пока может наклоняться. Его закрепит шаг 52.",
+        "Drücke den Motor mit dem Unterbau von vorn auf die beiden schwarzen Stifte.\nDer Unterbau kann noch kippen. Schritt 52 hält ihn."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Push two grey corner blocks into the frame. The pins on the other side point down.",
+        "Skyv to grå hjørneklosser inn i rammen. Tappene på den andre siden peker ned.",
+        "Вставьте два серых угловых блока в раму. Свободные штифты смотрят вниз.",
+        "Stecke zwei graue Eckblöcke in den Rahmen. Die freien Zapfen zeigen nach unten."
+      ],
+      "parts": "64179-71:1 55615-71:2"
+    },
+    {
+      "text": [
+        "Push the round ends of two blue pins into the narrow side of the frame.",
+        "Skyv de runde endene på to blå pinner inn i smalsiden av rammen.",
+        "Вставьте два синих штифта круглыми концами в узкую сторону рамы.",
+        "Schiebe zwei blaue Stifte mit dem runden Ende in die schmale Seite des Rahmens."
+      ],
+      "parts": "43093-1:2"
+    },
+    {
+      "text": [
+        "Press a grey block onto each pin, with the cross hole on the pin.",
+        "Trykk en grå kloss på hver pinne, med krysshullet på pinnen.",
+        "Наденьте на каждый штифт серый блок крестовым отверстием.",
+        "Drücke auf jeden Stift einen grauen Block mit dem Kreuzloch."
+      ],
+      "parts": "6536-71:2"
+    },
+    {
+      "text": [
+        "Slide the axle in from the top.\nOn the way, thread a half bush, the worm gear and another half bush.\nStop when the axle is level with the lower block.",
+        "Skyv akslingen inn ovenfra.\nTre på en halvbøssing, snekken og en halvbøssing til på veien.\nStopp når akslingen er jevn med den nederste klossen.",
+        "Вставьте ось сверху.\nПо пути наденьте полувтулку, червяк и вторую полувтулку.\nОстановитесь, когда ось окажется вровень с нижним блоком.",
+        "Schiebe die Achse von oben ein.\nFädle dabei eine Halbbuchse, die Schnecke und noch eine Halbbuchse auf.\nStoppe, wenn die Achse mit dem unteren Block bündig ist."
+      ],
+      "parts": "3707-0:1 32123b-14:2 4716-71:1"
+    },
+    {
+      "text": [
+        "Slide a grey bush down to the block.\nPress the black knob on top of it.",
+        "Skyv en grå bøssing ned til klossen.\nTrykk den svarte knotten på over den.",
+        "Опустите серую втулку до блока.\nНаденьте над ней чёрную ручку.",
+        "Schiebe eine graue Buchse bis auf den Block.\nDrücke den schwarzen Drehknopf darüber auf."
+      ],
+      "parts": "3713-71:1 32072-0:1"
+    },
+    {
+      "text": [
+        "Push three pins down into the top of the frame. The cross end of the blue pin points up.",
+        "Skyv tre pinner ned i toppen av rammen. Kryssenden på den blå pinnen peker opp.",
+        "Вставьте три штифта сверху в раму. Крестовый конец синего штифта смотрит вверх.",
+        "Schiebe drei Stifte von oben in den Rahmen. Das Kreuzende des blauen Stifts zeigt nach oben."
+      ],
+      "parts": "43093-1:1 2780-0:2"
+    },
+    {
+      "text": [
+        "Press the four pins of the tower down into the long beams.",
+        "Trykk de fire tappene på tårnet ned i de lange bjelkene.",
+        "Вставьте четыре штифта башни сверху в длинные балки.",
+        "Drücke die vier Zapfen des Turms von oben in die langen Balken."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Push two long pins into the end of the arm motor, short end first.",
+        "Skyv to lange pinner inn i enden av armmotoren, med den korte enden først.",
+        "Вставьте два длинных штифта в торец мотора рычага коротким концом вперёд.",
+        "Schiebe zwei lange Stifte ins Ende des Armmotors, das kurze Ende zuerst."
+      ],
+      "parts": "6558-1:2"
+    },
+    {
+      "text": [
+        "Slide the yellow beam onto both pins, then the long grey beam.\nPush a black pin into the free end.",
+        "Skyv den gule bjelken på begge pinnene, så den lange grå bjelken.\nSkyv en svart pinne inn i den frie enden.",
+        "Наденьте на оба штифта жёлтую балку, затем длинную серую.\nВставьте чёрный штифт в свободный конец.",
+        "Schiebe den gelben Balken auf beide Stifte, dann den langen grauen Balken.\nSchiebe einen schwarzen Stift in das freie Ende."
+      ],
+      "parts": "32523-14:1 40490-71:1 2780-0:1"
+    },
+    {
+      "text": [
+        "Push a black pin into the white angle from behind.",
+        "Skyv en svart pinne inn i den hvite vinkelen bakfra.",
+        "Вставьте чёрный штифт в белый уголок сзади.",
+        "Schiebe einen schwarzen Stift von hinten in den weißen Winkel."
+      ],
+      "parts": "32526-15:1 2780-0:1"
+    },
+    {
+      "text": [
+        "Press the round hole of the black block onto the pin.",
+        "Trykk det runde hullet på den svarte klossen på pinnen.",
+        "Наденьте чёрный блок на штифт круглым отверстием.",
+        "Drücke das runde Loch des schwarzen Blocks auf den Stift."
+      ],
+      "parts": "60483-0:1"
+    },
+    {
+      "text": [
+        "Put the second frame around the black block.\nPush the axle through the frame, the angle and the block until its end is level with the block.",
+        "Sett den andre rammen rundt den svarte klossen.\nSkyv akslingen gjennom rammen, vinkelen og klossen til enden er jevn med klossen.",
+        "Расположите вторую раму вокруг чёрного блока.\nПроденьте ось через раму, уголок и блок вровень с блоком.",
+        "Setze den zweiten Rahmen um den schwarzen Block.\nSchiebe die Achse durch Rahmen, Winkel und Block, bis ihr Ende mit dem Block bündig ist."
+      ],
+      "parts": "64179-71:1 3705-0:1"
+    },
+    {
+      "text": [
+        "Push two black pins into the white angle from the front.\nPress the red beam onto them.",
+        "Skyv to svarte pinner inn i den hvite vinkelen forfra.\nTrykk den røde bjelken på dem.",
+        "Вставьте два чёрных штифта в белый уголок спереди.\nНаденьте на них красную балку.",
+        "Schiebe zwei schwarze Stifte von vorn in den weißen Winkel.\nDrücke den roten Balken darauf."
+      ],
+      "parts": "2780-0:2 32523-4:1"
+    },
+    {
+      "text": [
+        "Push three pins down into the top of this frame. The cross end of the blue pin points up.",
+        "Skyv tre pinner ned i toppen av denne rammen. Kryssenden på den blå pinnen peker opp.",
+        "Вставьте три штифта сверху в эту раму. Крестовый конец синего штифта смотрит вверх.",
+        "Schiebe drei Stifte von oben in diesen Rahmen. Das Kreuzende des blauen Stifts zeigt nach oben."
+      ],
+      "parts": "2780-0:2 43093-1:1"
+    },
+    {
+      "text": [
+        "Press the frame onto the black pin of the grey beam.\nIt can still tilt. Step 52 holds it.",
+        "Trykk rammen på den svarte pinnen i den grå bjelken.\nDen kan fortsatt vippe. Trinn 52 holder den.",
+        "Наденьте раму на чёрный штифт серой балки.\nОна пока может наклоняться. Её закрепит шаг 52.",
+        "Drücke den Rahmen auf den schwarzen Stift des grauen Balkens.\nEr kann noch kippen. Schritt 52 hält ihn."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Press two red angles down onto the pins of both frames. The short sides face each other.",
+        "Trykk to røde vinkler ned på pinnene i begge rammene. Kortsidene vender mot hverandre.",
+        "Наденьте сверху два красных уголка на штифты обеих рам. Короткие стороны обращены друг к другу.",
+        "Drücke zwei rote Winkel von oben auf die Stifte beider Rahmen. Die kurzen Seiten zeigen zueinander."
+      ],
+      "parts": "32140-4:2"
+    },
+    {
+      "text": [
+        "Slide the grey gear onto the axle up to the frame.\nTurn the knob a little until the teeth slip into the worm gear.\nThe white angle now tilts when you turn the knob.",
+        "Skyv det grå tannhjulet på akslingen inn til rammen.\nDrei litt på knotten til tennene glir inn i snekken.\nDen hvite vinkelen vipper nå når du dreier på knotten.",
+        "Наденьте серую шестерню на ось до рамы.\nСлегка поверните ручку, чтобы зубья вошли в червяк.\nТеперь при вращении ручки белый уголок наклоняется.",
+        "Schiebe das graue Zahnrad auf die Achse bis an den Rahmen.\nDrehe ein wenig am Drehknopf, bis die Zähne in die Schnecke gleiten.\nDer weiße Winkel kippt jetzt, wenn du am Drehknopf drehst."
+      ],
+      "parts": "3648b-72:1"
+    },
+    {
+      "text": [
+        "Push the round ends of four tan pins into the rim, evenly spaced.",
+        "Skyv de runde endene på fire beige pinner inn i kanten, jevnt fordelt.",
+        "Вставьте четыре бежевых штифта круглыми концами по ободу через равные промежутки.",
+        "Schiebe vier beige Stifte mit dem runden Ende gleichmäßig verteilt in den Rand."
+      ],
+      "parts": "3649-71:1 3749-19:4"
+    },
+    {
+      "text": [
+        "Push the cross end of a blue pin into the centre from behind.\nPress the grey tube onto the pin.",
+        "Skyv kryssenden på en blå pinne inn i midten bakfra.\nTrykk det grå røret på pinnen.",
+        "Вставьте синий штифт крестовым концом в центр сзади.\nНаденьте на штифт серую трубку.",
+        "Schiebe einen blauen Stift mit dem Kreuzende von hinten in die Mitte.\nDrücke das graue Rohr auf den Stift."
+      ],
+      "parts": "43093-1:1 62462-71:1"
+    },
+    {
+      "text": [
+        "Push the round end of a tan pin into the grey tube. It must turn freely.\nPress the red sleeve onto its cross end.",
+        "Skyv den runde enden på en beige pinne inn i det grå røret. Den må gå lett rundt.\nTrykk den røde hylsen på kryssenden.",
+        "Вставьте бежевый штифт круглым концом в серую трубку. Он должен свободно вращаться.\nНаденьте красную муфту на его крестовый конец.",
+        "Schiebe einen beigen Stift mit dem runden Ende in das graue Rohr. Er muss sich leicht drehen.\nDrücke die rote Hülse auf das Kreuzende."
+      ],
+      "parts": "3749-19:1 59443-4:1"
+    },
+    {
+      "text": [
+        "Push the axle into the red sleeve until it stops halfway.",
+        "Skyv akslingen inn i den røde hylsen til den stopper halvveis.",
+        "Вставьте ось в красную муфту до упора в середине.",
+        "Schiebe die Achse in die rote Hülse, bis sie in der Mitte anstößt."
+      ],
+      "parts": "44294-71:1"
+    },
+    {
+      "text": [
+        "Slide the axle through both frames from the egg side, up to the red beam.\nIt must slide and turn freely.",
+        "Skyv akslingen gjennom begge rammene fra eggsiden, helt inn til den røde bjelken.\nDen må gli og gå lett rundt.",
+        "Проденьте ось через обе рамы со стороны яйца до красной балки.\nОна должна свободно скользить и вращаться.",
+        "Schiebe die Achse von der Eiseite durch beide Rahmen bis an den roten Balken.\nSie muss leicht gleiten und sich drehen."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Push the axle through the red hub from outside.\nIt sticks out by one hole on the egg side.",
+        "Skyv akslingen gjennom det røde navet utenfra.\nDen stikker ut ett hull på eggsiden.",
+        "Вставьте ось в красную ступицу снаружи.\nСо стороны яйца она выступает на одно отверстие.",
+        "Schiebe die Achse von außen durch die rote Nabe.\nAuf der Eiseite steht sie ein Loch weit über."
+      ],
+      "parts": "3706-0:1"
+    },
+    {
+      "text": [
+        "Push the round ends of eight blue pins in, two on each side of the gear.",
+        "Skyv de runde endene på åtte blå pinner inn, to på hver side av tannhjulet.",
+        "Вставьте восемь синих штифтов круглыми концами, по два с каждой стороны шестерни.",
+        "Schiebe acht blaue Stifte mit dem runden Ende ein, zwei an jeder Seite des Zahnrads."
+      ],
+      "parts": "3649-71:1 43093-1:8"
+    },
+    {
+      "text": [
+        "Slide a yellow half bush onto each pin, up to the gear.",
+        "Skyv en gul halvbøssing på hver pinne, helt inn til tannhjulet.",
+        "Наденьте на каждый штифт жёлтую полувтулку вплотную к шестерне.",
+        "Schiebe auf jeden Stift eine gelbe Halbbuchse bis ans Zahnrad."
+      ],
+      "parts": "32123b-14:8"
+    },
+    {
+      "text": [
+        "Press a black rubber block onto each pair of pins.",
+        "Trykk en svart gummikloss på hvert par pinner.",
+        "Наденьте на каждую пару штифтов чёрный резиновый блок.",
+        "Drücke auf jedes Stiftpaar einen schwarzen Gummiblock."
+      ],
+      "parts": "45590-0:4"
+    },
+    {
+      "text": [
+        "Slide this cup onto the axle, up to the motor.",
+        "Skyv denne skålen på akslingen, helt inn til motoren.",
+        "Наденьте эту чашку на ось вплотную к мотору.",
+        "Schiebe diese Schale auf die Achse bis an den Motor."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Push three long blue pins into the long side of a grey angle, short end first.",
+        "Skyv tre lange blå pinner inn i langsiden av en grå vinkel, med den korte enden først.",
+        "Вставьте три длинных синих штифта в длинную сторону серого уголка коротким концом вперёд.",
+        "Schiebe drei lange blaue Stifte in die lange Seite eines grauen Winkels, das kurze Ende zuerst."
+      ],
+      "parts": "32526-71:1 6558-1:3"
+    },
+    {
+      "text": [
+        "Push three more long pins into a 5-hole grey beam, short end first.",
+        "Skyv tre lange pinner til inn i en grå bjelke med 5 hull, med den korte enden først.",
+        "Вставьте ещё три длинных штифта в серую балку на 5 отверстий коротким концом вперёд.",
+        "Schiebe drei weitere lange Stifte in einen grauen Balken mit 5 Löchern, das kurze Ende zuerst."
+      ],
+      "parts": "32316-71:1 6558-1:3"
+    },
+    {
+      "text": [
+        "Press two 7-hole beams onto the pins to join both parts.\nThe two front pins stay free. The pen will rest against them.",
+        "Trykk to bjelker med 7 hull på pinnene så begge delene henger sammen.\nDe to fremste pinnene forblir frie. Pennen skal ligge mot dem.",
+        "Соедините обе части двумя балками на 7 отверстий.\nДва передних штифта остаются свободными. К ним прижмётся фломастер.",
+        "Verbinde beide Teile mit zwei Balken mit 7 Löchern.\nDie beiden vorderen Stifte bleiben frei. Dort liegt später der Filzstift an."
+      ],
+      "parts": "32524-71:2"
+    },
+    {
+      "text": [
+        "Press on the second grey angle and the second 5-hole beam.",
+        "Trykk på den andre grå vinkelen og den andre bjelken med 5 hull.",
+        "Наденьте второй серый уголок и вторую балку на 5 отверстий.",
+        "Drücke den zweiten grauen Winkel und den zweiten Balken mit 5 Löchern auf."
+      ],
+      "parts": "32526-71:1 32316-71:1"
+    },
+    {
+      "text": [
+        "Push a black pin into the left angle, just above the lowest hole.\nPress the round hole of a black block onto it. The cross hole points down.",
+        "Skyv en svart pinne inn i den venstre vinkelen, rett over det nederste hullet.\nTrykk det runde hullet på en svart kloss på den. Krysshullet skal være nederst.",
+        "Вставьте чёрный штифт в левый уголок над самым нижним отверстием.\nНаденьте на него чёрный блок круглым отверстием. Крестовое отверстие внизу.",
+        "Schiebe einen schwarzen Stift in den linken Winkel, direkt über dem untersten Loch.\nDrücke das runde Loch eines schwarzen Blocks darauf. Das Kreuzloch liegt unten."
+      ],
+      "parts": "2780-0:1 60483-0:1"
+    },
+    {
+      "text": [
+        "Slide the axle through the lowest holes from the left.\nIt sticks out by two holes on the left and three on the right.",
+        "Skyv akslingen gjennom de nederste hullene fra venstre.\nDen stikker ut to hull til venstre og tre til høyre.",
+        "Проденьте ось слева через нижние отверстия.\nСлева она выступает на два отверстия, справа на три.",
+        "Schiebe die Achse von links durch die untersten Löcher.\nLinks steht sie zwei Löcher weit über, rechts drei."
+      ],
+      "parts": "60485-71:1"
+    },
+    {
+      "text": [
+        "On the right, slide a black gear up to the grey angle, then a bush.\nOn the left, slide a bush up to the black block.",
+        "Skyv et svart tannhjul inn til den grå vinkelen på høyre side, så en bøssing.\nSkyv en bøssing inn til den svarte klossen på venstre side.",
+        "Справа наденьте чёрную шестерню вплотную к серому уголку, затем втулку.\nСлева наденьте втулку вплотную к чёрному блоку.",
+        "Schiebe rechts ein schwarzes Zahnrad bis an den grauen Winkel, dann eine Buchse.\nSchiebe links eine Buchse bis an den schwarzen Block."
+      ],
+      "parts": "32269-0:1 3713-71:2"
+    },
+    {
+      "text": [
+        "Slide the axle into the top hole of the black T from the right.\nTurn the lower gear a little until the teeth mesh.",
+        "Skyv akslingen inn i det øverste hullet på den svarte T-en fra høyre.\nDrei litt på det nederste tannhjulet til tennene griper.",
+        "Вставьте ось справа в верхнее отверстие чёрной Т-образной детали.\nСлегка поверните нижнюю шестерню до зацепления зубьев.",
+        "Schiebe die Achse von rechts in das oberste Loch des schwarzen T.\nDrehe das untere Zahnrad ein wenig, bis die Zähne greifen."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Push two black pins into the right white angle.\nPress the second black T onto the pins and the axle.",
+        "Skyv to svarte pinner inn i den høyre hvite vinkelen.\nTrykk den andre svarte T-en på pinnene og akslingen.",
+        "Вставьте два чёрных штифта в правый белый уголок.\nНаденьте вторую чёрную Т-образную деталь на штифты и ось.",
+        "Schiebe zwei schwarze Stifte in den rechten weißen Winkel.\nDrücke das zweite schwarze T auf die Stifte und die Achse."
+      ],
+      "parts": "2780-0:2 60484-0:1"
+    },
+    {
+      "text": [
+        "Set the model aside.\nPut the rechargeable battery into the EV3, or six AA batteries and the lid.",
+        "Sett modellen til side.\nSett ladebatteriet i EV3-klossen, eller seks AA-batterier og lokket.",
+        "Отложите модель в сторону.\nУстановите в блок EV3 аккумулятор или шесть батареек AA с крышкой.",
+        "Stelle das Modell zur Seite.\nSetze den Akku in den EV3-Stein, oder sechs AA-Batterien und den Deckel."
+      ],
+      "parts": "95646c01-15:1"
+    },
+    {
+      "text": [
+        "Push two grey double pins and one black pin into the side of the EV3.",
+        "Skyv to grå dobbeltpinner og én svart pinne inn i siden på EV3-klossen.",
+        "Вставьте сбоку в блок EV3 два серых двойных штифта и один чёрный.",
+        "Schiebe zwei graue Doppelstifte und einen schwarzen Stift in die Seite des EV3-Steins."
+      ],
+      "parts": "2780-0:1 87082-71:2"
+    },
+    {
+      "text": [
+        "Press the red angle onto the two grey pins and the black T onto the black pin.",
+        "Trykk den røde vinkelen på de to grå pinnene og den svarte T-en på den svarte pinnen.",
+        "Наденьте красный уголок на два серых штифта, а чёрную Т-образную деталь на чёрный.",
+        "Drücke den roten Winkel auf die beiden grauen Stifte und das schwarze T auf den schwarzen Stift."
+      ],
+      "parts": "60484-0:1 32140-4:1"
+    },
+    {
+      "text": [
+        "Push two black pins into the red angle.\nPress the grey connector into the two outer holes of the T.",
+        "Skyv to svarte pinner inn i den røde vinkelen.\nTrykk den grå koblingen inn i de to ytterste hullene på T-en.",
+        "Вставьте два чёрных штифта в красный уголок.\nВставьте серый соединитель в два крайних отверстия Т-образной детали.",
+        "Schiebe zwei schwarze Stifte in den roten Winkel.\nDrücke den grauen Verbinder in die beiden äußeren Löcher des T."
+      ],
+      "parts": "48989-71:1 2780-0:2"
+    },
+    {
+      "text": [
+        "Turn the EV3 over.\nPush four black pins into the corner holes on the USB side.\nPress a blue beam onto each pair. These two feet keep the robot level.",
+        "Snu EV3-klossen opp ned.\nSkyv fire svarte pinner inn i hjørnehullene på siden med USB-porten.\nTrykk en blå bjelke på hvert par. Disse to føttene holder roboten i vater.",
+        "Переверните блок EV3 вверх дном.\nВставьте четыре чёрных штифта в угловые отверстия со стороны USB.\nНаденьте на каждую пару синюю балку. На этих двух ножках робот стоит ровно.",
+        "Drehe den EV3-Stein um.\nSchiebe vier schwarze Stifte in die Ecklöcher auf der USB-Seite.\nDrücke auf jedes Paar einen blauen Balken. Auf diesen zwei Füßen steht der Roboter gerade."
+      ],
+      "parts": "32523-1:2 2780-0:4"
+    },
+    {
+      "text": [
+        "Turn the EV3 up again and slide it under the medium motor from behind.\nPress all four pins into the white beam and the arm motor.",
+        "Snu EV3-klossen opp igjen og skyv den inn under den mellomstore motoren bakfra.\nTrykk alle fire pinnene inn i den hvite bjelken og armmotoren.",
+        "Переверните блок EV3 обратно и подведите его сзади под средний мотор.\nВставьте все четыре штифта в белую балку и мотор рычага.",
+        "Drehe den EV3-Stein wieder um und schiebe ihn von hinten unter den mittleren Motor.\nDrücke alle vier Stifte in den weißen Balken und den Armmotor."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Use the 35 cm cable from the egg motor to port A.\nLay it around the back of the EV3.\nThe colours only show the way. The real cables are black.",
+        "Bruk kabelen på 35 cm fra eggmotoren til port A.\nLegg den rundt baksiden av EV3-klossen.\nFargene viser bare veien. De ekte kablene er svarte.",
+        "Соедините мотор яйца с портом A кабелем 35 см.\nПроложите его за блоком EV3.\nЦвета лишь показывают путь. Настоящие кабели чёрные.",
+        "Verbinde den Eimotor über das 35-cm-Kabel mit Anschluss A.\nFühre es hinten um den EV3-Stein.\nDie Farben zeigen nur den Weg. Die echten Kabel sind schwarz."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Use a 25 cm cable from the medium motor to port B.\nLeave the loop free. It moves with the arm.",
+        "Bruk en kabel på 25 cm fra den mellomstore motoren til port B.\nLa sløyfen være fri. Den beveger seg med armen.",
+        "Соедините средний мотор с портом B кабелем 25 см.\nОставьте петлю свободной. Она движется вместе с рычагом.",
+        "Verbinde den mittleren Motor über ein 25-cm-Kabel mit Anschluss B.\nLass die Schlaufe frei. Sie bewegt sich mit dem Arm."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Use a 25 cm cable from the arm motor to port C.\nLet the loop stand out to the side of the robot.",
+        "Bruk en kabel på 25 cm fra armmotoren til port C.\nLa sløyfen stå ut til siden for roboten.",
+        "Соедините мотор рычага с портом C кабелем 25 см.\nОтведите петлю в сторону от робота.",
+        "Verbinde den Armmotor über ein 25-cm-Kabel mit Anschluss C.\nLass die Schlaufe seitlich vom Roboter abstehen."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Turn the knob until the red beam moves away from the axle.\nPush the grey cup back towards the tower by hand.",
+        "Drei på knotten til den røde bjelken går bort fra akslingen.\nSkyv den grå skålen mot tårnet for hånd.",
+        "Поворачивайте ручку, пока красная балка не отойдёт от оси.\nРукой отодвиньте серую чашку к башне.",
+        "Drehe am Drehknopf, bis sich der rote Balken von der Achse entfernt.\nSchiebe die graue Schale von Hand zum Turm zurück."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Hold a plastic or hard-boiled egg between the cups, 50 to 57 mm long.\nTurn the knob back until the egg no longer wobbles, then stop.\nNever squeeze the shell.",
+        "Hold et plastegg eller et hardkokt egg mellom skålene, 50 til 57 mm langt.\nDrei knotten tilbake til egget ikke vakler lenger, og stopp der.\nKlem aldri på skallet.",
+        "Держите между чашками пластиковое или сваренное вкрутую яйцо длиной 50–57 мм.\nВращайте ручку обратно, пока яйцо не перестанет качаться, и остановитесь.\nНикогда не сдавливайте скорлупу.",
+        "Halte ein Plastik- oder hart gekochtes Ei zwischen die Schalen, 50 bis 57 mm lang.\nDrehe den Knopf zurück, bis das Ei nicht mehr wackelt, dann stopp.\nQuetsche nie die Schale."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Hold a felt pen, 8 to 15 mm thick, against the ends of the four grey beams, tip down.\nLoop one rubber band around the pen and both upright beams, just above the lower beams.\nLoop another one just below the upper beams.",
+        "Hold en tusjpenn, 8 til 15 mm tykk, mot endene av de fire grå bjelkene, med spissen ned.\nLegg en strikk rundt pennen og begge de stående bjelkene, rett over de nederste bjelkene.\nLegg en til rett under de øverste bjelkene.",
+        "Приложите фломастер толщиной 8–15 мм к концам четырёх серых балок, кончиком вниз.\nНаденьте резинку на фломастер и обе стойки сразу над нижними балками.\nНаденьте вторую сразу под верхними балками.",
+        "Halte einen Filzstift, 8 bis 15 mm dick, an die Enden der vier grauen Balken, Spitze nach unten.\nLege ein Gummiband um den Filzstift und beide senkrechten Balken, direkt über den unteren Balken.\nLege ein zweites direkt unter die oberen Balken."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Turn the arm by hand until the pen stands upright over the middle of the egg.\nSlide the pen down until its tip just touches the shell.",
+        "Drei armen for hånd til pennen står loddrett over midten av egget.\nSkyv pennen ned til spissen så vidt berører skallet.",
+        "Рукой поверните рычаг, чтобы фломастер стоял вертикально над серединой яйца.\nОпустите фломастер, чтобы кончик едва касался скорлупы.",
+        "Drehe den Arm von Hand, bis der Filzstift senkrecht über der Mitte des Eis steht.\nSchiebe den Filzstift nach unten, bis die Spitze die Schale gerade berührt."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Download patterns.py from Model files at the bottom of this page.\nOpen it in Brick Studio and start it.\nThe screen asks for the arm and the tip. When both are right, press the centre button. The pen lifts.",
+        "Last ned patterns.py fra Modellfiler nederst på denne siden.\nÅpne den i Brick Studio og start den.\nSkjermen spør om armen og spissen. Trykk på midtknappen når begge står riktig. Pennen løfter seg.",
+        "Скачайте patterns.py: ссылка «Файлы модели» внизу этой страницы.\nОткройте файл в Brick Studio и запустите.\nЭкран спросит про рычаг и кончик. Если оба на месте, нажмите центральную кнопку. Фломастер поднимется.",
+        "Lade patterns.py herunter, unter Modelldateien am Ende dieser Seite.\nÖffne die Datei in Brick Studio und starte sie.\nDer Bildschirm fragt nach Arm und Spitze. Stimmt beides, drücke die mittlere Taste. Der Filzstift hebt sich."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Choose a pattern with the left and right buttons.\nPress the centre button to draw it.\nHold Down to stop early. Press Back only when the pen is up.",
+        "Velg et mønster med venstre og høyre knapp.\nTrykk på midtknappen for å tegne det.\nHold ned-knappen inne for å stoppe før tiden. Trykk bare på tilbakeknappen når pennen er oppe.",
+        "Выберите узор кнопками влево и вправо.\nНажмите центральную кнопку, чтобы его нарисовать.\nЧтобы остановиться раньше, удерживайте кнопку вниз. Кнопку «Назад» нажимайте, только когда фломастер поднят.",
+        "Wähle mit der linken und rechten Taste ein Muster.\nDrücke die mittlere Taste, um es zu zeichnen.\nZum Abbrechen halte die untere Taste gedrückt. Drücke Zurück nur, wenn der Filzstift oben ist."
+      ],
+      "parts": ""
+    }
+  ]
+}

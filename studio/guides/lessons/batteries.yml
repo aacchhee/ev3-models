@@ -25,6 +25,11 @@ open:
     - ["Best with the rechargeable battery. You charge it in the finished robot, through the socket below ports 1 to 4.", "Det oppladbare batteriet passer best. Du lader det i den ferdige roboten, i kontakten under port 1 til 4.", "Лучше всего подходит аккумулятор. Его можно заряжать прямо в роботе через гнездо под портами 1–4.", "Am besten passt der Akku. Du lädst ihn im fertigen Roboter, die Buchse liegt unter den Anschlüssen 1 bis 4."]
     - ["6 AA batteries also fit. The battery lid stays free.", "6 AA-batterier passer også. Batterilokket er lett å komme til.", "6 батареек AA тоже подходят. Крышка батарейного отсека остаётся свободной.", "6 AA-Batterien passen auch. Der Batteriedeckel bleibt frei zugänglich."]
   robots: [simple-sugo]
+under:
+  text:
+    - ["Best with the rechargeable battery. You charge it in the finished robot, through the socket below ports 1 to 4.", "Det oppladbare batteriet passer best. Du lader det i den ferdige roboten, i kontakten under port 1 til 4.", "Лучше всего подходит аккумулятор. Его можно заряжать прямо в роботе через гнездо под портами 1–4.", "Am besten passt der Akku. Du lädst ihn im fertigen Roboter, die Buchse liegt unter den Anschlüssen 1 bis 4."]
+    - ["6 AA batteries also fit. The lid is underneath: take out the pen and tip the robot on its side to change them.", "6 AA-batterier passer også. Lokket er på undersiden: Ta ut tusjen og legg roboten på siden når du bytter dem.", "6 батареек AA тоже подходят. Крышка находится снизу: для замены выньте фломастер и положите робота набок.", "6 AA-Batterien passen auch. Der Deckel liegt unten: Nimm zum Wechseln den Stift heraus und lege den Roboter auf die Seite."]
+  robots: [egg-decorator-core]
 show:
   text:
     - ["You can build it and show it without batteries. The program on the EV3 needs them. The rechargeable battery and 6 AA batteries both fit.", "Du kan bygge den og vise den fram uten batterier. Programmet på EV3 trenger dem. Både det oppladbare batteriet og 6 AA-batterier passer.", "Собрать и показывать модель можно без батареек. Они нужны для программы на EV3. Подходят и аккумулятор, и 6 батареек AA.", "Zum Bauen und Zeigen brauchst du keine Batterien. Das Programm auf dem EV3 braucht welche. Der Akku und 6 AA-Batterien passen beide."]

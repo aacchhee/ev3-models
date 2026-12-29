@@ -343,3 +343,13 @@ passive-scoop:
     - ["Core Set 45544", "Grunnsett 45544", "Базовый набор 45544", "Basis-Set 45544"]
   cables:
     - ["Coloured lines show black cables. Leave earlier cables plugged in, even where a drawing leaves them out.", "Fargede linjer viser svarte kabler. La kablene du har koblet til før, stå i, også når tegningen ikke viser dem.", "Цветные линии показывают чёрные кабели. Не отключайте уже подключённые кабели, даже если их нет на рисунке.", "Farbige Linien zeigen schwarze Kabel. Lass schon angeschlossene Kabel stecken, auch wenn eine Zeichnung sie weglässt."]
+egg-decorator-core:
+  base:
+    - ["Core Set 45544", "Grunnsett 45544", "Базовый набор 45544", "Basis-Set 45544"]
+  materials:
+    - ["1 plastic or hard-boiled egg, 50 to 57 mm long", "1 plastegg eller hardkokt egg, 50 til 57 mm langt", "1 пластиковое или сваренное вкрутую яйцо длиной 50–57 мм", "1 Plastik- oder hart gekochtes Ei, 50 bis 57 mm lang"]
+    - ["1 round felt pen, 8 to 15 mm thick", "1 rund tusjpenn, 8 til 15 mm tykk", "1 круглый фломастер толщиной 8–15 мм", "1 runder Filzstift, 8 bis 15 mm dick"]
+    - ["2 rubber bands, about 5 cm long when flat", "2 gummistrikker, ca. 5 cm lange når de ligger flatt", "2 резинки длиной около 5 см в сложенном виде", "2 Gummibänder, flach gelegt etwa 5 cm lang"]
+  details:
+    - ["Use one 35 cm cable and two 25 cm cables. Colours help you trace the black cables.", "Bruk én kabel på 35 cm og to på 25 cm. Fargene hjelper deg å følge de svarte kablene.", "Нужны один кабель 35 см и два по 25 см. Цвета помогают проследить путь чёрных кабелей.", "Nimm ein Kabel mit 35 cm und zwei mit 25 cm. Die Farben zeigen den Verlauf der schwarzen Kabel."]
+    - ["Take the egg out before you tip or carry the machine.", "Ta ut egget før du vipper eller bærer maskinen.", "Прежде чем наклонить или перенести машину, выньте яйцо.", "Nimm das Ei heraus, bevor du die Maschine kippst oder trägst."]

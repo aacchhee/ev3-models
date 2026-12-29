@@ -643,3 +643,6 @@ robots:
   - models: ["egg-decorator"]
     summary: ["A pen travels along a turning egg to draw repeating patterns.","En penn beveger seg langs et roterende egg og tegner mønstre.","Перо рисует повторяющиеся узоры на вращающемся яйце.","Ein Stift zeichnet wiederkehrende Muster auf ein rotierendes Ei."]
     projects: ["egg","spiral","cycle"]
+  - models: ["egg-decorator-core"]
+    summary: ["Draw stripes, waves, zigzags or dots on an egg.", "Tegn striper, bølger, sikksakk eller prikker på et egg.", "Украсьте яйцо полосками, волнами, зигзагами или точками.", "Zeichne Streifen, Wellen, Zickzack oder Punkte auf ein Ei."]
+    projects: ["egg","spiral","cycle"]
