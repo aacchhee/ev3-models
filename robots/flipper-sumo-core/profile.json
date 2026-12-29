@@ -1,0 +1,27 @@
+{
+  "id": "flipper-sumo-core",
+  "group": "EV3Lessons",
+  "author": "David Luders",
+  "url": "https://ev3lessons.com/RobotDesigns/instructions/Flipper.lxf",
+  "kind": "model",
+  "profiles": [
+    {
+      "id": "flipper-sumo-core",
+      "name": "Flipper Sumo Core",
+      "kit": 45544,
+      "lesson": "flipper-sumo-core",
+      "ports": {
+        "A": "medium",
+        "B": "large",
+        "C": "large",
+        "3": "color",
+        "4": "ultrasonic"
+      },
+      "optional": "",
+      "drive": [
+        "B",
+        "C"
+      ]
+    }
+  ]
+}
