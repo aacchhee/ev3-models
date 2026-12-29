@@ -1,5 +1,9 @@
 {
   "name": "EV3 Candy Machine",
-  "guide": "candidate",
-  "model": "cad/licensed/geometry/models/ev3ram-candy-machine/model.ldr"
+  "guide": "illustrated",
+  "model": "cad/licensed/geometry/models/ev3ram-candy-machine/model.ldr",
+  "api": [
+    "ev3ram-candy-machine"
+  ],
+  "boxedGuide": true
 }
