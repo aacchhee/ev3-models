@@ -1,6 +1,7 @@
 """Render this guide with the 24-tooth gear sockets and the charging pack."""
 
 import argparse
+import json
 from functools import cache
 from pathlib import Path
 import sys
@@ -33,12 +34,28 @@ def charging_view():
 
     def parts_with_pack(ids, *, prefix):
         geometry(ids | {"95656"}, prefix=prefix)
+        # The official assembly has a stationary casing and a freely turning
+        # output. The pinion and 4L shaft are indexed together by half a tooth.
+        # The medium motor's local Z points against their positive axis.
+        file = bonus.prepare.BUILD / f"{prefix}cad.json"
+        mesh = json.loads(file.read_text(encoding="utf8"))
+        rows = mesh["99455.dat"]
+        for i, row in enumerate(rows):
+            if row.endswith(" 99543.dat"):
+                a = np.radians(-15)
+                c, s = np.cos(a), np.sin(a)
+                rows[i] = f"1 4 0 0 0 {c} {-s} 0 {s} {c} 0 0 0 1 99543.dat"
+                break
+        else:
+            raise ValueError("No motor rotor")
+        file.write_text(json.dumps(mesh), encoding="utf8")
 
     class ServiceLeads(cables.Leads):
         def curve(self, name, way, rows, out=(0, 0)):
-            # Let the first bend follow the detached plug in the exploded motor views.
-            # With the plug seated, keep the measured route exactly as specified.
-            if name in "ABC" and any(out):
+            # Release the latch and withdraw just beyond the socket mouth.
+            # Carry the nearby bend with the plug to keep a straight exit.
+            if any(out):
+                out = [18 if x else 0 for x in out]
                 points = np.array(way["points"], float)
                 for end, line, travel in zip(cables.ENDS, (points, points[::-1]), out):
                     if travel:
@@ -48,25 +65,32 @@ def charging_view():
                 way = dict(way, points=points)
             return super().curve(name, way, rows, out)
 
-        def picture(self, n, rows, *args, **kwargs):
-            if n == 160:
-                # Same origin as 95646, with 95656 in place of its AA lid.
+        def picture(self, n, rows, off=False, eye=None, seated=False):
+            leads = super().picture(n, rows, off, eye, seated)
+            if n == 164 and not seated:
+                # The EV3 stays mounted during charging.
                 self.shapes["ev3-pack.dat"] = [
                     "1 16 0 0 0 1 0 0 0 1 0 0 0 1 99141c01.dat",
                     "1 71 0 90 0 1 0 0 0 1 0 0 0 1 95656.dat",
                 ]
-                assert rows[236][0] == "95646"
-                rows[236][0] = "ev3-pack"
-            leads = super().picture(n, rows, *args, **kwargs)
-            if n == 118:
-                # The two cables cross behind their plugs. Label each housing at its own socket.
-                for port, _, _, _, tags, _ in leads:
-                    if port in ("1", "3"):
-                        pose = self.seat(rows[self.table[port]["device"]])
-                        for i, (name, _, arrow) in enumerate(tags):
-                            if arrow >= 0:
-                                at = pose[:3, 3] + cables.OUT * pose[:3, 2]
-                                tags[i] = (name, tuple(at.tolist()), arrow)
+                rows[242][0] = "ev3-pack"
+            for port, _, _, arrows, tags, _ in leads:
+                if not arrows:
+                    continue
+                end = "brick" if n in (90, 127, 165, 166) else "device"
+                pose = self.seat(rows[self.table[port][end]], port if end == "brick" else None)
+                axis = pose[:3, 2]
+                side = pose[:3, 1] * (-21 if end == "brick" else 21)
+                if n in (48, 74):
+                    side = np.array([21 if port == "B" else -21, 0., 0.])
+                elif n in (90, 166) and eye is not None and abs(eye[0]) < .4:
+                    side = 21 * pose[:3, 1] + np.array([14., 0., 0.])
+                base = pose[:3, 3] + side
+                arrow = [(base + axis * offset).tolist() for offset in (40, 3)]
+                arrows[0] = arrow[::-1] if off else arrow
+                for i, (key, _, j) in enumerate(tags):
+                    if j >= 0:
+                        tags[i] = (key, tuple((pose[:3, 3] + 16 * axis).tolist()), j)
             return leads
 
     bonus.prepare.geometry = parts_with_pack
@@ -93,9 +117,12 @@ if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--render", type=Path, required=True, metavar="LIBRARY_DIR")
     cli.add_argument("--check", action="store_true")
+    cli.add_argument("--draft", type=Path)
+    cli.add_argument("pictures", nargs="*")
     options = cli.parse_args()
     bonus.Library = GearLibrary
     charging_view()
     colour_routes()
     with TemporaryDirectory() as temp:
-        bonus.generate(HERE.name, Path(temp), options.render, options.check)
+        bonus.generate(HERE.name, Path(temp), options.render, options.check,
+                       options.draft.resolve() if options.draft else None, options.pictures)
