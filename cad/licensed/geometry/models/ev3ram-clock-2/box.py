@@ -83,7 +83,7 @@ def page(source, number, step, reader, destination):
         save(image, destination, reader)
         return
     if step["id"] in {"remove-aa", "replace-aa"}:
-        image = cells(step["id"] == "remove-aa")
+        image = cells(step["id"] == "remove-aa", left=True)
     image = separate(image, step, number, destination, reader)
     tray = reader["steps"][number-1]["parts"].split()
     entries = []

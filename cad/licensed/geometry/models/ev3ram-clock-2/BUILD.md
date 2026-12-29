@@ -15,4 +15,4 @@ python cad/licensed/geometry/models/ev3ram-clock-2/generate.py --package --outpu
 python cad/licensed/geometry/models/ev3ram-clock-2/generate.py --check --output robots/ev3ram-clock-2/guide
 ```
 
-Charge the battery in place. For six AA cells, follow Change the batteries. Support the clock while removing the rear motor.
+Charge the battery in place. For six AA cells, follow Change the batteries. Hold the EV3 while you take off the large motor.

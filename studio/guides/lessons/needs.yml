@@ -404,9 +404,9 @@ ev3ram-clock-2:
     - ["1 extra 28-tooth turntable, both halves (99009 and 99010)", "1 ekstra dreieskive med 28 tenner, begge halvdeler (99009 og 99010)", "1 дополнительный поворотный круг с 28 зубьями, обе половины (99009 и 99010)", "1 zusätzlicher Drehkranz mit 28 Zähnen, beide Hälften (99009 und 99010)"]
     - ["1 extra red bush (6590)", "1 ekstra rød hylse (6590)", "1 дополнительная красная втулка (6590)", "1 zusätzliche rote Buchse (6590)"]
   cables:
-    - ["A, B, 1 · 25 cm", "A, B, 1 · 25 cm", "A, B, 1 · 25 cm", "A, B, 1 · 25 cm"]
+    - ["A, B, 1 · 25 cm", "A, B, 1 · 25 cm", "A, B, 1 · 25 см", "A, B, 1 · 25 cm"]
     - ["The coloured lines show black cables. Press each plug in until it clicks.", "De fargede linjene viser svarte kabler. Trykk inn hver plugg til den klikker.", "Цветные линии обозначают чёрные кабели. Вставляйте штекеры до щелчка.", "Die farbigen Linien zeigen schwarze Kabel. Drücke jeden Stecker ein, bis er einrastet."]
   details:
     - ["Fit the rechargeable battery first. Six AA cells also fit.", "Sett først i det oppladbare batteriet. Det er også plass til seks AA-batterier.", "Сначала установите аккумулятор. Подойдут и шесть батареек AA.", "Setze zuerst den Akku ein. Sechs AA-Batterien passen auch."]
-    - ["Charge the battery in place. For six AA cells, follow Change the batteries.", "Lad batteriet i roboten. Følg Bytt batterier for seks AA-batterier.", "Заряжайте аккумулятор на месте. Для шести батареек AA откройте раздел «Замена батареек».", "Lade den Akku im Modell. Für sechs AA-Zellen folge dem Abschnitt Batterien wechseln."]
-    - ["Support the clock while removing the rear motor.", "Støtt klokken mens du tar av motoren bak.", "Придерживайте часы, снимая задний мотор.", "Stütze die Uhr beim Abnehmen des hinteren Motors."]
+    - ["Charge the battery in place. For six AA cells, follow Change the batteries.", "Lad batteriet i roboten. Følg Bytt batterier for seks AA-batterier.", "Заряжайте аккумулятор на месте. Для шести батареек AA откройте раздел «Замена батареек».", "Lade den Akku im Modell. Für sechs AA-Batterien folge dem Abschnitt Batterien wechseln."]
+    - ["Hold the EV3 while you take off the large motor.", "Hold fast EV3 mens du tar av den store motoren.", "Придерживайте EV3, снимая большой мотор.", "Halte den EV3 fest, während du den großen Motor abnimmst."]

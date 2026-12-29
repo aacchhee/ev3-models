@@ -18,7 +18,7 @@ Begynn med begge viserne på tolv. Trykk på midtknappen for å kjøre i 50 seku
 
 Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste.
 
-### 1 / 224
+### 1 / 222
 
 ![1](guide/1.webp)
 
@@ -38,7 +38,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Rahmen 5 × 7
 
-### 2 / 224
+### 2 / 222
 
 ![2](guide/2.webp)
 
@@ -58,7 +58,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke beide Stifte halb ein.
 
-### 3 / 224
+### 3 / 222
 
 ![3](guide/3.webp)
 
@@ -78,7 +78,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke den Stift halb ein.
 
-### 4 / 224
+### 4 / 222
 
 ![4](guide/4.webp)
 
@@ -98,7 +98,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke das kurze Ende zuerst ein.
 
-### 5 / 224
+### 5 / 222
 
 ![5](guide/5.webp)
 
@@ -118,7 +118,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Balken 7L
 
-### 6 / 224
+### 6 / 222
 
 ![6](guide/6.webp)
 
@@ -138,7 +138,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke den Stift halb ein.
 
-### 7 / 224
+### 7 / 222
 
 ![7](guide/7.webp)
 
@@ -158,7 +158,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke das lange Ende zuerst ein.
 
-### 8 / 224
+### 8 / 222
 
 ![8](guide/8.webp)
 
@@ -178,7 +178,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Rahmen 5 × 11
 
-### 9 / 224
+### 9 / 222
 
 ![9](guide/9.webp)
 
@@ -198,7 +198,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke beide Stifte halb ein.
 
-### 10 / 224
+### 10 / 222
 
 ![10](guide/10.webp)
 
@@ -218,7 +218,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Balken 5L
 
-### 11 / 224
+### 11 / 222
 
 ![11](guide/11.webp)
 
@@ -238,7 +238,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke beide Stifte halb ein.
 
-### 12 / 224
+### 12 / 222
 
 ![12](guide/12.webp)
 
@@ -258,7 +258,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Balken 5L
 
-### 13 / 224
+### 13 / 222
 
 ![13](guide/13.webp)
 
@@ -278,7 +278,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke das kurze Ende von hinten in den Rahmen.
 
-### 14 / 224
+### 14 / 222
 
 ![14](guide/14.webp)
 
@@ -298,7 +298,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke beide Stifte halb ein.
 
-### 15 / 224
+### 15 / 222
 
 ![15](guide/15.webp)
 
@@ -318,7 +318,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Balken 5L
 
-### 16 / 224
+### 16 / 222
 
 ![16](guide/16.webp)
 
@@ -338,7 +338,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Balken 3L
 
-### 17 / 224
+### 17 / 222
 
 ![17](guide/17.webp)
 
@@ -358,7 +358,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke das kurze Ende zuerst ein.
 
-### 18 / 224
+### 18 / 222
 
 ![18](guide/18.webp)
 
@@ -378,7 +378,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Balken 3L
 
-### 19 / 224
+### 19 / 222
 
 ![19](guide/19.webp)
 
@@ -398,7 +398,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke das kurze Ende zuerst ein.
 
-### 20 / 224
+### 20 / 222
 
 ![20](guide/20.webp)
 
@@ -418,7 +418,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Kreuzblock 1 × 2
 
-### 21 / 224
+### 21 / 222
 
 ![21](guide/21.webp)
 
@@ -438,7 +438,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke beide Stifte halb ein.
 
-### 22 / 224
+### 22 / 222
 
 ![22](guide/22.webp)
 
@@ -458,7 +458,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Kreuzblock mit einem Achsloch
 
-### 23 / 224
+### 23 / 222
 
 ![23](guide/23.webp)
 
@@ -478,7 +478,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke das Kreuzende zuerst ein.
 
-### 24 / 224
+### 24 / 222
 
 ![24](guide/24.webp)
 
@@ -498,7 +498,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Achse 8L mit Anschlag
 
-### 25 / 224
+### 25 / 222
 
 ![25](guide/25.webp)
 
@@ -518,7 +518,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Halbbuchse
 
-### 26 / 224
+### 26 / 222
 
 ![26](guide/26.webp)
 
@@ -538,7 +538,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Schnecke 2L
 
-### 27 / 224
+### 27 / 222
 
 ![27](guide/27.webp)
 
@@ -558,7 +558,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Halbbuchse
 
-### 28 / 224
+### 28 / 222
 
 ![28](guide/28.webp)
 
@@ -578,7 +578,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Buchse
 
-### 29 / 224
+### 29 / 222
 
 ![29](guide/29.webp)
 
@@ -598,7 +598,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Drücke den Stift ins markierte Loch.
 
-### 30 / 224
+### 30 / 222
 
 ![30](guide/30.webp)
 
@@ -618,7 +618,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Schiebe den T-Balken über die Achse auf beide Stifte.
 
-### 31 / 224
+### 31 / 222
 
 ![31](guide/31.webp)
 
@@ -638,7 +638,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Schiebe die 7L-Achse ein. Lass hier vier und auf der anderen Seite zwei Lochbreiten frei.
 
-### 32 / 224
+### 32 / 222
 
 ![32](guide/32.webp)
 
@@ -658,7 +658,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Schiebe die rote Buchse auf das kurze Achsenende.
 
-### 33 / 224
+### 33 / 222
 
 ![33](guide/33.webp)
 
@@ -678,7 +678,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Drehe die lose Schnecke vorsichtig, bis das 24er-Rad greift.
 
-### 34 / 224
+### 34 / 222
 
 ![34](guide/34.webp)
 
@@ -698,7 +698,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 2 × Buchse
 
-### 35 / 224
+### 35 / 222
 
 ![35](guide/35.webp)
 
@@ -718,7 +718,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Balken 9L
 
-### 36 / 224
+### 36 / 222
 
 ![36](guide/36.webp)
 
@@ -738,7 +738,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke das runde Ende zuerst ein.
 
-### 37 / 224
+### 37 / 222
 
 ![37](guide/37.webp)
 
@@ -758,7 +758,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Kreuzblock mit zwei Achslöchern
 
-### 38 / 224
+### 38 / 222
 
 ![38](guide/38.webp)
 
@@ -778,7 +778,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Achse 8L mit Anschlag
 
-### 39 / 224
+### 39 / 222
 
 ![39](guide/39.webp)
 
@@ -798,7 +798,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Buchse
 
-### 40 / 224
+### 40 / 222
 
 ![40](guide/40.webp)
 
@@ -818,7 +818,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Schnecke 2L
 
-### 41 / 224
+### 41 / 222
 
 ![41](guide/41.webp)
 
@@ -838,7 +838,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Buchse
 
-### 42 / 224
+### 42 / 222
 
 ![42](guide/42.webp)
 
@@ -858,7 +858,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Verbinde die Baugruppen an den markierten Löchern.
 
-### 43 / 224
+### 43 / 222
 
 ![43](guide/43.webp)
 
@@ -878,7 +878,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke beide Stifte halb ein.
 
-### 44 / 224
+### 44 / 222
 
 ![44](guide/44.webp)
 
@@ -898,7 +898,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Rahmen 5 × 11
 
-### 45 / 224
+### 45 / 222
 
 ![45](guide/45.webp)
 
@@ -918,7 +918,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke beide Stifte halb ein.
 
-### 46 / 224
+### 46 / 222
 
 ![46](guide/46.webp)
 
@@ -938,7 +938,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Setze die graue Basis in den Rahmen. Schiebe sie nach oben auf beide Stifte.
 
-### 47 / 224
+### 47 / 222
 
 ![47](guide/47.webp)
 
@@ -948,7 +948,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **NB**
 
-1. Hold den røde klossen i rammen til de to akslingene låser den.
+1. Hold den røde krysskoblingen i rammen til de to akslingene låser den.
 
 **RU**
 
@@ -958,7 +958,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Halte den roten Block im Rahmen, bis die beiden Achsen ihn sichern.
 
-### 48 / 224
+### 48 / 222
 
 ![48](guide/48.webp)
 
@@ -968,7 +968,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **NB**
 
-1. Hold den røde klossen i rammen til de to akslingene låser den.
+1. Hold den røde krysskoblingen i rammen til de to akslingene låser den.
 
 **RU**
 
@@ -978,7 +978,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Halte den roten Block im Rahmen, bis die beiden Achsen ihn sichern.
 
-### 49 / 224
+### 49 / 222
 
 ![49](guide/49.webp)
 
@@ -988,7 +988,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **NB**
 
-1. Hold den røde klossen i rammen til de to akslingene låser den.
+1. Hold den røde krysskoblingen i rammen til de to akslingene låser den.
 
 **RU**
 
@@ -998,7 +998,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Halte den roten Block im Rahmen, bis die beiden Achsen ihn sichern.
 
-### 50 / 224
+### 50 / 222
 
 ![50](guide/50.webp)
 
@@ -1018,7 +1018,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Achse 5L
 
-### 51 / 224
+### 51 / 222
 
 ![51](guide/51.webp)
 
@@ -1038,7 +1038,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Schiebe die zweite 5L-Achse parallel zur ersten ein. Halte das mittlere Loch für die 7L-Achse frei.
 
-### 52 / 224
+### 52 / 222
 
 ![52](guide/52.webp)
 
@@ -1048,7 +1048,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **NB**
 
-1. Sjekk de tre klossene. Begge akslingene må nå den andre siden.
+1. Sjekk de tre krysskoblingene. Begge akslingene må nå den andre siden.
 
 **RU**
 
@@ -1058,7 +1058,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Prüfe die drei Blöcke. Beide Achsen müssen bis zur anderen Seite reichen.
 
-### 53 / 224
+### 53 / 222
 
 ![53](guide/53.webp)
 
@@ -1078,7 +1078,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke beide Stifte halb ein.
 
-### 54 / 224
+### 54 / 222
 
 ![54](guide/54.webp)
 
@@ -1098,7 +1098,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × L-Balken 3 × 5
 
-### 55 / 224
+### 55 / 222
 
 ![55](guide/55.webp)
 
@@ -1112,13 +1112,13 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **RU**
 
-1. Защёлкните зубчатую половину на серой основе. Проверьте вращение.
+1. Защёлкните зубчатую половину на сером основании. Проверьте вращение.
 
 **DE**
 
 1. Raste den Zahnkranz in der grauen Basis ein. Er muss sich frei drehen.
 
-### 56 / 224
+### 56 / 222
 
 ![56](guide/56.webp)
 
@@ -1132,13 +1132,13 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **RU**
 
-1. Вставьте ось в центр поворотного круга и в Г-образную балку за ним.
+1. Вставьте ось в центр поворотного круга и в Г-балку за ним.
 
 **DE**
 
-1. Schiebe die Achse durch die Mitte der Drehscheibe und den L-Balken dahinter.
+1. Schiebe die Achse durch die Mitte des Drehkranzes und den L-Balken dahinter.
 
-### 57 / 224
+### 57 / 222
 
 ![57](guide/57.webp)
 
@@ -1152,13 +1152,13 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **RU**
 
-1. Наденьте шестерню на задний конец оси за Г-образной балкой.
+1. Наденьте шестерню на задний конец оси за Г-балкой.
 
 **DE**
 
 1. Schiebe das Zahnrad hinter dem L-Balken auf das hintere Achsenende.
 
-### 58 / 224
+### 58 / 222
 
 ![58](guide/58.webp)
 
@@ -1178,7 +1178,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke das lange Ende zuerst ein.
 
-### 59 / 224
+### 59 / 222
 
 ![59](guide/59.webp)
 
@@ -1198,7 +1198,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Balken 7L
 
-### 60 / 224
+### 60 / 222
 
 ![60](guide/60.webp)
 
@@ -1218,7 +1218,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke das kurze Ende zuerst ein.
 
-### 61 / 224
+### 61 / 222
 
 ![61](guide/61.webp)
 
@@ -1238,7 +1238,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Balken 5L
 
-### 62 / 224
+### 62 / 222
 
 ![62](guide/62.webp)
 
@@ -1258,7 +1258,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Balken 7L
 
-### 63 / 224
+### 63 / 222
 
 ![63](guide/63.webp)
 
@@ -1278,7 +1278,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke beide Stifte halb ein.
 
-### 64 / 224
+### 64 / 222
 
 ![64](guide/64.webp)
 
@@ -1298,7 +1298,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke beide Stifte halb ein.
 
-### 65 / 224
+### 65 / 222
 
 ![65](guide/65.webp)
 
@@ -1318,7 +1318,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Winkelverbinder 6
 
-### 66 / 224
+### 66 / 222
 
 ![66](guide/66.webp)
 
@@ -1338,7 +1338,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Achse 2L mit Kerben
 
-### 67 / 224
+### 67 / 222
 
 ![67](guide/67.webp)
 
@@ -1358,7 +1358,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Verbinder 2
 
-### 68 / 224
+### 68 / 222
 
 ![68](guide/68.webp)
 
@@ -1378,7 +1378,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Achse 2L mit Kerben
 
-### 69 / 224
+### 69 / 222
 
 ![69](guide/69.webp)
 
@@ -1398,7 +1398,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Verbinder 2
 
-### 70 / 224
+### 70 / 222
 
 ![70](guide/70.webp)
 
@@ -1418,7 +1418,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Schiebe den roten Zeiger auf die mittlere Achse.
 
-### 71 / 224
+### 71 / 222
 
 ![71](guide/71.webp)
 
@@ -1428,7 +1428,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **NB**
 
-1. Skyv den røde klossen på 7L-akslingen. Rett inn begge stiftene. Drei snekken til den griper inn.
+1. Skyv den røde krysskoblingen på 7L-akslingen. Rett inn begge stiftene. Drei snekken til den griper inn.
 
 **RU**
 
@@ -1438,7 +1438,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Schiebe den roten Block auf die 7L-Achse. Richte beide Stifte aus. Drehe die Schnecke, bis sie eingreift.
 
-### 72 / 224
+### 72 / 222
 
 ![72](guide/72.webp)
 
@@ -1458,7 +1458,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × L-Balken 3 × 5
 
-### 73 / 224
+### 73 / 222
 
 ![73](guide/73.webp)
 
@@ -1478,7 +1478,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Drehe den schwarzen Zeiger für mehr Platz um eine Vierteldrehung. Stecke das Zahnrad mit 20 Zähnen auf. Das Bild zeigt die Startposition.
 
-### 74 / 224
+### 74 / 222
 
 ![74](guide/74.webp)
 
@@ -1498,7 +1498,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × L-Balken 3 × 5
 
-### 75 / 224
+### 75 / 222
 
 ![75](guide/75.webp)
 
@@ -1518,7 +1518,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Verbinder 1
 
-### 76 / 224
+### 76 / 222
 
 ![76](guide/76.webp)
 
@@ -1538,7 +1538,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke das Kreuzende zuerst ein.
 
-### 77 / 224
+### 77 / 222
 
 ![77](guide/77.webp)
 
@@ -1558,7 +1558,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Verbinder 1
 
-### 78 / 224
+### 78 / 222
 
 ![78](guide/78.webp)
 
@@ -1578,7 +1578,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke das Kreuzende zuerst ein.
 
-### 79 / 224
+### 79 / 222
 
 ![79](guide/79.webp)
 
@@ -1598,7 +1598,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke beide Stifte halb ein.
 
-### 80 / 224
+### 80 / 222
 
 ![80](guide/80.webp)
 
@@ -1618,7 +1618,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke die Endlöcher des schwarzen Balkens auf die Stifte zwischen den Stützen.
 
-### 81 / 224
+### 81 / 222
 
 ![81](guide/81.webp)
 
@@ -1638,7 +1638,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Mittlerer Motor
 
-### 82 / 224
+### 82 / 222
 
 ![82](guide/82.webp)
 
@@ -1658,27 +1658,27 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke das Kreuzende zuerst ein.
 
-### 83 / 224
+### 83 / 222
 
 ![83](guide/83.webp)
 
 **EN**
 
-1. Build this connector separately.
+1. Build this cross block separately.
 
 **NB**
 
-1. Bygg denne koblingen for seg.
+1. Bygg denne krysskoblingen for seg.
 
 **RU**
 
-1. Соберите этот соединитель отдельно.
+1. Соберите этот блок отдельно.
 
 **DE**
 
-1. Baue diesen Verbinder separat.
+1. Baue diesen Kreuzblock separat.
 
-### 84 / 224
+### 84 / 222
 
 ![84](guide/84.webp)
 
@@ -1698,7 +1698,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke das Kreuzende zuerst ein.
 
-### 85 / 224
+### 85 / 222
 
 ![85](guide/85.webp)
 
@@ -1718,7 +1718,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke den Stift halb ein.
 
-### 86 / 224
+### 86 / 222
 
 ![86](guide/86.webp)
 
@@ -1738,7 +1738,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Drücke das runde Ende in den Motor.
 
-### 87 / 224
+### 87 / 222
 
 ![87](guide/87.webp)
 
@@ -1758,7 +1758,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Verbinder 1
 
-### 88 / 224
+### 88 / 222
 
 ![88](guide/88.webp)
 
@@ -1778,7 +1778,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke das Kreuzende zuerst ein.
 
-### 89 / 224
+### 89 / 222
 
 ![89](guide/89.webp)
 
@@ -1798,7 +1798,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Rahmen 5 × 7
 
-### 90 / 224
+### 90 / 222
 
 ![90](guide/90.webp)
 
@@ -1818,7 +1818,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke beide Stifte halb ein.
 
-### 91 / 224
+### 91 / 222
 
 ![91](guide/91.webp)
 
@@ -1838,7 +1838,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke das kurze Ende zuerst ein.
 
-### 92 / 224
+### 92 / 222
 
 ![92](guide/92.webp)
 
@@ -1858,7 +1858,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Winkelblock
 
-### 93 / 224
+### 93 / 222
 
 ![93](guide/93.webp)
 
@@ -1878,7 +1878,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Winkelblock
 
-### 94 / 224
+### 94 / 222
 
 ![94](guide/94.webp)
 
@@ -1898,7 +1898,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 2 × Achse 2L mit Kerben
 
-### 95 / 224
+### 95 / 222
 
 ![95](guide/95.webp)
 
@@ -1918,7 +1918,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Balken 5L
 
-### 96 / 224
+### 96 / 222
 
 ![96](guide/96.webp)
 
@@ -1938,7 +1938,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Setze den fertigen Rahmen an den Motor. Richte den blauen Stift des Winkelverbinders am Rahmenloch aus.
 
-### 97 / 224
+### 97 / 222
 
 ![97](guide/97.webp)
 
@@ -1958,7 +1958,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke das kurze Ende zuerst ein.
 
-### 98 / 224
+### 98 / 222
 
 ![98](guide/98.webp)
 
@@ -1978,7 +1978,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke beide Stifte halb ein.
 
-### 99 / 224
+### 99 / 222
 
 ![99](guide/99.webp)
 
@@ -1998,7 +1998,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke den Stift halb ein.
 
-### 100 / 224
+### 100 / 222
 
 ![100](guide/100.webp)
 
@@ -2018,7 +2018,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Balken 7L
 
-### 101 / 224
+### 101 / 222
 
 ![101](guide/101.webp)
 
@@ -2028,7 +2028,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **NB**
 
-1. Bygg den øvre koblingen for seg.
+1. Bygg den øvre delen for seg.
 
 **RU**
 
@@ -2036,9 +2036,9 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **DE**
 
-1. Baue die obere Verbindung separat.
+1. Baue die obere Baugruppe separat.
 
-### 102 / 224
+### 102 / 222
 
 ![102](guide/102.webp)
 
@@ -2058,7 +2058,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke den Stift halb ein.
 
-### 103 / 224
+### 103 / 222
 
 ![103](guide/103.webp)
 
@@ -2078,7 +2078,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Achse 2L mit Kerben
 
-### 104 / 224
+### 104 / 222
 
 ![104](guide/104.webp)
 
@@ -2098,7 +2098,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Verbinder 2
 
-### 105 / 224
+### 105 / 222
 
 ![105](guide/105.webp)
 
@@ -2118,7 +2118,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke das Kreuzende zuerst ein.
 
-### 106 / 224
+### 106 / 222
 
 ![106](guide/106.webp)
 
@@ -2128,7 +2128,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **NB**
 
-1. Senk koblingen ned på den blå stiften og den svarte bjelken.
+1. Senk denne delen ned på den blå stiften og den svarte bjelken.
 
 **RU**
 
@@ -2138,27 +2138,27 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Senke diese Baugruppe auf den blauen Stift und den schwarzen Balken.
 
-### 107 / 224
+### 107 / 222
 
 ![107](guide/107.webp)
 
 **EN**
 
-1. Build this connector separately.
+1. Build this cross block separately.
 
 **NB**
 
-1. Bygg denne koblingen for seg.
+1. Bygg denne krysskoblingen for seg.
 
 **RU**
 
-1. Соберите этот соединитель отдельно.
+1. Соберите этот блок отдельно.
 
 **DE**
 
-1. Baue diesen Verbinder separat.
+1. Baue diesen Kreuzblock separat.
 
-### 108 / 224
+### 108 / 222
 
 ![108](guide/108.webp)
 
@@ -2178,7 +2178,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke das Kreuzende zuerst ein.
 
-### 109 / 224
+### 109 / 222
 
 ![109](guide/109.webp)
 
@@ -2198,7 +2198,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke den Stift halb ein.
 
-### 110 / 224
+### 110 / 222
 
 ![110](guide/110.webp)
 
@@ -2218,7 +2218,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Drücke das runde Ende in den Motor.
 
-### 111 / 224
+### 111 / 222
 
 ![111](guide/111.webp)
 
@@ -2238,7 +2238,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke das runde Ende zuerst ein.
 
-### 112 / 224
+### 112 / 222
 
 ![112](guide/112.webp)
 
@@ -2258,7 +2258,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Achse 3L
 
-### 113 / 224
+### 113 / 222
 
 ![113](guide/113.webp)
 
@@ -2278,7 +2278,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Doppelgelenk
 
-### 114 / 224
+### 114 / 222
 
 ![114](guide/114.webp)
 
@@ -2298,7 +2298,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Kegelrad 12Z
 
-### 115 / 224
+### 115 / 222
 
 ![115](guide/115.webp)
 
@@ -2318,7 +2318,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Halte das Kegelrad neben das kleine Rad. Die Zähne zeigen zueinander.
 
-### 116 / 224
+### 116 / 222
 
 ![116](guide/116.webp)
 
@@ -2328,7 +2328,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **NB**
 
-1. Hold to halve hylser i det ytre gapet til akslingen går gjennom.
+1. Hold to halvhylser i det ytre gapet til akslingen går gjennom.
 
 **RU**
 
@@ -2336,9 +2336,9 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **DE**
 
-1. Halte zwei halbe Buchsen außen in der Lücke, bis die Achse durchgeht.
+1. Halte zwei Halbbuchsen außen in der Lücke, bis die Achse durchgeht.
 
-### 117 / 224
+### 117 / 222
 
 ![117](guide/117.webp)
 
@@ -2348,7 +2348,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **NB**
 
-1. Legg den siste halve hylsen inntil tannhjulet. Rett inn alle fire krysshullene.
+1. Legg den siste halvhylsen inntil tannhjulet. Rett inn alle fire krysshullene.
 
 **RU**
 
@@ -2356,29 +2356,29 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **DE**
 
-1. Lege die letzte halbe Buchse ans Zahnrad. Richte alle vier Kreuzlöcher aus.
+1. Lege die letzte Halbbuchse ans Zahnrad. Richte alle vier Kreuzlöcher aus.
 
-### 118 / 224
+### 118 / 222
 
 ![118](guide/118.webp)
 
 **EN**
 
-1. Slide the motor unit onto the axle through the bevel gear and three bushes. Press in both black pins.
+1. Slide the motor unit onto the axle through the bevel gear and three half bushes. Press in both black pins.
 
 **NB**
 
-1. Skyv motorenheten på akslingen gjennom det koniske tannhjulet og tre hylser. Trykk inn begge svarte stiftene.
+1. Skyv motorenheten på akslingen gjennom det koniske tannhjulet og tre halvhylser. Trykk inn begge svarte stiftene.
 
 **RU**
 
-1. Наденьте узел мотора на ось через коническую шестерню и три втулки. Вдавите оба чёрных штифта.
+1. Наденьте узел мотора на ось через коническую шестерню и три полувтулки. Вдавите оба чёрных штифта.
 
 **DE**
 
-1. Schiebe die Motoreinheit über das Kegelrad und drei Buchsen auf die Achse. Drücke beide schwarzen Stifte ein.
+1. Schiebe die Motoreinheit über das Kegelrad und drei Halbbuchsen auf die Achse. Drücke beide schwarzen Stifte ein.
 
-### 119 / 224
+### 119 / 222
 
 ![119](guide/119.webp)
 
@@ -2398,7 +2398,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Beginne eine eigene Baugruppe mit diesem blauen Stift.
 
-### 120 / 224
+### 120 / 222
 
 ![120](guide/120.webp)
 
@@ -2418,7 +2418,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Balken 3L
 
-### 121 / 224
+### 121 / 222
 
 ![121](guide/121.webp)
 
@@ -2438,7 +2438,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Balken 3L
 
-### 122 / 224
+### 122 / 222
 
 ![122](guide/122.webp)
 
@@ -2458,7 +2458,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke das kurze Ende zuerst ein.
 
-### 123 / 224
+### 123 / 222
 
 ![123](guide/123.webp)
 
@@ -2478,7 +2478,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Doppelwinkelbalken 3 × 3,8 × 7
 
-### 124 / 224
+### 124 / 222
 
 ![124](guide/124.webp)
 
@@ -2498,7 +2498,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Balken 3L
 
-### 125 / 224
+### 125 / 222
 
 ![125](guide/125.webp)
 
@@ -2518,7 +2518,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Achse 4L mit Anschlag
 
-### 126 / 224
+### 126 / 222
 
 ![126](guide/126.webp)
 
@@ -2538,7 +2538,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke das kurze Ende zuerst ein.
 
-### 127 / 224
+### 127 / 222
 
 ![127](guide/127.webp)
 
@@ -2558,7 +2558,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Schiebe die Achse hinten bündig ein. Lass neben den Stiften zwei Lochbreiten frei.
 
-### 128 / 224
+### 128 / 222
 
 ![128](guide/128.webp)
 
@@ -2578,7 +2578,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Drücke die markierten Löcher auf die blauen Stifte. Lass die graue Achse frei.
 
-### 129 / 224
+### 129 / 222
 
 ![129](guide/129.webp)
 
@@ -2598,7 +2598,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke den schwarzen Balken auf beide Stifte und die Achse.
 
-### 130 / 224
+### 130 / 222
 
 ![130](guide/130.webp)
 
@@ -2618,7 +2618,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke beide Stifte halb ein.
 
-### 131 / 224
+### 131 / 222
 
 ![131](guide/131.webp)
 
@@ -2638,7 +2638,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Kreuzblock 3 × 2
 
-### 132 / 224
+### 132 / 222
 
 ![132](guide/132.webp)
 
@@ -2658,7 +2658,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Schiebe die Achse ein. Lass auf jeder Seite eine Lochbreite frei.
 
-### 133 / 224
+### 133 / 222
 
 ![133](guide/133.webp)
 
@@ -2678,7 +2678,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Kreuzblock mit zwei Achslöchern
 
-### 134 / 224
+### 134 / 222
 
 ![134](guide/134.webp)
 
@@ -2688,7 +2688,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **NB**
 
-1. Skyv akslingen inn til den flukter med venstre side av den røde klossen.
+1. Skyv akslingen inn til den flukter med venstre side av den røde krysskoblingen.
 
 **RU**
 
@@ -2698,7 +2698,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Schiebe die Achse ein, bis sie links am roten Block bündig ist.
 
-### 135 / 224
+### 135 / 222
 
 ![135](guide/135.webp)
 
@@ -2718,7 +2718,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Kreuzblock mit zwei Achslöchern
 
-### 136 / 224
+### 136 / 222
 
 ![136](guide/136.webp)
 
@@ -2738,7 +2738,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke das runde Ende zuerst ein.
 
-### 137 / 224
+### 137 / 222
 
 ![137](guide/137.webp)
 
@@ -2758,7 +2758,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Achsverbinder
 
-### 138 / 224
+### 138 / 222
 
 ![138](guide/138.webp)
 
@@ -2778,7 +2778,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke das Kreuzende zuerst ein.
 
-### 139 / 224
+### 139 / 222
 
 ![139](guide/139.webp)
 
@@ -2798,7 +2798,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke beide Stifte halb ein.
 
-### 140 / 224
+### 140 / 222
 
 ![140](guide/140.webp)
 
@@ -2818,7 +2818,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Halte den langen Arm aufrecht. Stecke das Eckloch und das nächste Loch auf die Stifte.
 
-### 141 / 224
+### 141 / 222
 
 ![141](guide/141.webp)
 
@@ -2838,7 +2838,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke das lange Ende zuerst ein.
 
-### 142 / 224
+### 142 / 222
 
 ![142](guide/142.webp)
 
@@ -2858,7 +2858,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Balken 2L
 
-### 143 / 224
+### 143 / 222
 
 ![143](guide/143.webp)
 
@@ -2878,7 +2878,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Schiebe die Achse vorne bündig in den 2L-Balken.
 
-### 144 / 224
+### 144 / 222
 
 ![144](guide/144.webp)
 
@@ -2898,7 +2898,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Kreuzblock 3 × 2
 
-### 145 / 224
+### 145 / 222
 
 ![145](guide/145.webp)
 
@@ -2918,7 +2918,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Balken 2L
 
-### 146 / 224
+### 146 / 222
 
 ![146](guide/146.webp)
 
@@ -2938,17 +2938,17 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke das lange Ende zuerst ein.
 
-### 147 / 224
+### 147 / 222
 
 ![147](guide/147.webp)
 
 **EN**
 
-1. Fit the rechargeable pack or six AA cells first. See the close-up for the pins.
+1. Fit the rechargeable battery or six AA cells first. See the close-up for the pins.
 
 **NB**
 
-1. Sett inn batteripakken eller seks AA-batterier først. Se stiftene i nærbildet.
+1. Sett inn det oppladbare batteriet eller seks AA-batterier først. Se stiftene i nærbildet.
 
 **RU**
 
@@ -2958,7 +2958,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Setze zuerst den Akku oder sechs AA-Batterien ein. Das Detail zeigt die Stifte.
 
-### 148 / 224
+### 148 / 222
 
 ![148](guide/148.webp)
 
@@ -2978,7 +2978,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Verbinde die Baugruppen an den markierten Löchern.
 
-### 149 / 224
+### 149 / 222
 
 ![149](guide/149.webp)
 
@@ -2998,7 +2998,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Vierstiftblock
 
-### 150 / 224
+### 150 / 222
 
 ![150](guide/150.webp)
 
@@ -3018,7 +3018,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Vierstiftblock
 
-### 151 / 224
+### 151 / 222
 
 ![151](guide/151.webp)
 
@@ -3038,7 +3038,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Balken 3L
 
-### 152 / 224
+### 152 / 222
 
 ![152](guide/152.webp)
 
@@ -3058,7 +3058,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Balken 3L
 
-### 153 / 224
+### 153 / 222
 
 ![153](guide/153.webp)
 
@@ -3078,7 +3078,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Kreuzblock mit einem Achsloch
 
-### 154 / 224
+### 154 / 222
 
 ![154](guide/154.webp)
 
@@ -3098,7 +3098,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Schiebe die Achse rechts bündig ein.
 
-### 155 / 224
+### 155 / 222
 
 ![155](guide/155.webp)
 
@@ -3118,7 +3118,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Kreuzblock mit einem Achsloch
 
-### 156 / 224
+### 156 / 222
 
 ![156](guide/156.webp)
 
@@ -3138,7 +3138,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Kreuzblock mit einem Achsloch
 
-### 157 / 224
+### 157 / 222
 
 ![157](guide/157.webp)
 
@@ -3148,7 +3148,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **NB**
 
-1. Skyv begge lange endene gjennom den midterste klossen bakfra.
+1. Skyv begge lange endene gjennom den midterste krysskoblingen bakfra.
 
 **RU**
 
@@ -3158,7 +3158,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Schiebe beide langen Enden von hinten durch den mittleren Block.
 
-### 158 / 224
+### 158 / 222
 
 ![158](guide/158.webp)
 
@@ -3178,7 +3178,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke den Stift halb ein.
 
-### 159 / 224
+### 159 / 222
 
 ![159](guide/159.webp)
 
@@ -3188,7 +3188,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **NB**
 
-1. Skyv begge lange endene gjennom den venstre klossen bakfra.
+1. Skyv begge lange endene gjennom den venstre krysskoblingen bakfra.
 
 **RU**
 
@@ -3198,7 +3198,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Schiebe beide langen Enden von hinten durch den linken Block.
 
-### 160 / 224
+### 160 / 222
 
 ![160](guide/160.webp)
 
@@ -3218,7 +3218,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke die unteren blauen Stifte und den schwarzen in die markierten Löcher. Lass die Ecke frei.
 
-### 161 / 224
+### 161 / 222
 
 ![161](guide/161.webp)
 
@@ -3238,7 +3238,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × L-Balken 2 × 4
 
-### 162 / 224
+### 162 / 222
 
 ![162](guide/162.webp)
 
@@ -3258,7 +3258,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke beide Stifte halb ein.
 
-### 163 / 224
+### 163 / 222
 
 ![163](guide/163.webp)
 
@@ -3278,7 +3278,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke den Stift halb ein.
 
-### 164 / 224
+### 164 / 222
 
 ![164](guide/164.webp)
 
@@ -3298,7 +3298,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Verbinde die Baugruppen an den markierten Löchern.
 
-### 165 / 224
+### 165 / 222
 
 ![165](guide/165.webp)
 
@@ -3318,7 +3318,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Berührungssensor
 
-### 166 / 224
+### 166 / 222
 
 ![166](guide/166.webp)
 
@@ -3338,7 +3338,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke das kurze Ende zuerst ein.
 
-### 167 / 224
+### 167 / 222
 
 ![167](guide/167.webp)
 
@@ -3358,7 +3358,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Balken 3L
 
-### 168 / 224
+### 168 / 222
 
 ![168](guide/168.webp)
 
@@ -3378,7 +3378,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Verbinde die Baugruppen an den markierten Löchern.
 
-### 169 / 224
+### 169 / 222
 
 ![169](guide/169.webp)
 
@@ -3398,7 +3398,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Balken 15L
 
-### 170 / 224
+### 170 / 222
 
 ![170](guide/170.webp)
 
@@ -3418,7 +3418,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Drücke die Stifte von hinten halb in Loch 1 und 6 von links.
 
-### 171 / 224
+### 171 / 222
 
 ![171](guide/171.webp)
 
@@ -3438,7 +3438,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke das lange Ende zuerst ein.
 
-### 172 / 224
+### 172 / 222
 
 ![172](guide/172.webp)
 
@@ -3458,7 +3458,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Drücke den Stift halb ins fünfte Loch von rechts.
 
-### 173 / 224
+### 173 / 222
 
 ![173](guide/173.webp)
 
@@ -3478,7 +3478,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Doppelwinkelbalken 3 × 3,8 × 7
 
-### 174 / 224
+### 174 / 222
 
 ![174](guide/174.webp)
 
@@ -3498,7 +3498,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Doppelwinkelbalken 3 × 3,8 × 7
 
-### 175 / 224
+### 175 / 222
 
 ![175](guide/175.webp)
 
@@ -3518,7 +3518,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Balken 15L
 
-### 176 / 224
+### 176 / 222
 
 ![176](guide/176.webp)
 
@@ -3538,7 +3538,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Zähle von oben. Drücke die Stifte halb in Loch 1 und 2.
 
-### 177 / 224
+### 177 / 222
 
 ![177](guide/177.webp)
 
@@ -3558,7 +3558,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Zähle von oben. Drücke die Stifte halb in Loch 6 und 15.
 
-### 178 / 224
+### 178 / 222
 
 ![178](guide/178.webp)
 
@@ -3578,7 +3578,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Zähle von oben. Drücke die Stifte halb in Loch 10 und 14.
 
-### 179 / 224
+### 179 / 222
 
 ![179](guide/179.webp)
 
@@ -3598,7 +3598,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Balken 9L
 
-### 180 / 224
+### 180 / 222
 
 ![180](guide/180.webp)
 
@@ -3618,7 +3618,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Balken 15L
 
-### 181 / 224
+### 181 / 222
 
 ![181](guide/181.webp)
 
@@ -3638,7 +3638,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Zähle von oben. Drücke die Stifte halb in Loch 1 und 2.
 
-### 182 / 224
+### 182 / 222
 
 ![182](guide/182.webp)
 
@@ -3658,7 +3658,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Zähle von oben. Drücke die Stifte halb in Loch 6 und 15.
 
-### 183 / 224
+### 183 / 222
 
 ![183](guide/183.webp)
 
@@ -3678,7 +3678,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Zähle von oben. Drücke die Stifte halb in Loch 10 und 14.
 
-### 184 / 224
+### 184 / 222
 
 ![184](guide/184.webp)
 
@@ -3698,27 +3698,27 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Balken 9L
 
-### 185 / 224
+### 185 / 222
 
 ![185](guide/185.webp)
 
 **EN**
 
-1. Fit both uprights to the base with two pins each.
+1. Fit both uprights to the bottom of the dial with two pins each.
 
 **NB**
 
-1. Fest begge stolpene til sokkelen med to stifter hver.
+1. Fest begge stolpene nederst på urskiven med to stifter hver.
 
 **RU**
 
-1. Установите обе стойки на основание, по два штифта на каждую.
+1. Установите обе стойки на нижнюю часть циферблата, по два штифта на каждую.
 
 **DE**
 
-1. Befestige beide Stützen mit je zwei Stiften an der Basis.
+1. Befestige beide Stützen mit je zwei Stiften am unteren Teil des Zifferblatts.
 
-### 186 / 224
+### 186 / 222
 
 ![186](guide/186.webp)
 
@@ -3738,7 +3738,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Drehe den Rahmen, bis der freie Stift unten links ist. Stecke den Doppelwinkelbalken auf.
 
-### 187 / 224
+### 187 / 222
 
 ![187](guide/187.webp)
 
@@ -3758,7 +3758,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Doppelwinkelbalken 3 × 3,8 × 7
 
-### 188 / 224
+### 188 / 222
 
 ![188](guide/188.webp)
 
@@ -3778,7 +3778,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Drehe den Rahmen zurück, bis der freie Stift unten rechts ist. Drücke beide Stifte halb ein.
 
-### 189 / 224
+### 189 / 222
 
 ![189](guide/189.webp)
 
@@ -3798,7 +3798,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke beide Stifte halb ein.
 
-### 190 / 224
+### 190 / 222
 
 ![190](guide/190.webp)
 
@@ -3818,7 +3818,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Balken 15L
 
-### 191 / 224
+### 191 / 222
 
 ![191](guide/191.webp)
 
@@ -3838,7 +3838,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke das runde Ende zuerst ein.
 
-### 192 / 224
+### 192 / 222
 
 ![192](guide/192.webp)
 
@@ -3858,7 +3858,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Buchse
 
-### 193 / 224
+### 193 / 222
 
 ![193](guide/193.webp)
 
@@ -3878,7 +3878,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke das runde Ende zuerst ein.
 
-### 194 / 224
+### 194 / 222
 
 ![194](guide/194.webp)
 
@@ -3898,7 +3898,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Buchse
 
-### 195 / 224
+### 195 / 222
 
 ![195](guide/195.webp)
 
@@ -3918,7 +3918,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke das runde Ende zuerst ein.
 
-### 196 / 224
+### 196 / 222
 
 ![196](guide/196.webp)
 
@@ -3938,7 +3938,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Buchse
 
-### 197 / 224
+### 197 / 222
 
 ![197](guide/197.webp)
 
@@ -3958,7 +3958,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke das runde Ende zuerst ein.
 
-### 198 / 224
+### 198 / 222
 
 ![198](guide/198.webp)
 
@@ -3978,7 +3978,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Buchse
 
-### 199 / 224
+### 199 / 222
 
 ![199](guide/199.webp)
 
@@ -3992,13 +3992,13 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **RU**
 
-1. Оставьте красную втулку с показанной стороны.
+1. Оставьте красный буртик с показанной стороны.
 
 **DE**
 
-1. Lass die rote Buchse auf der gezeigten Seite.
+1. Lass den roten Kragen auf der gezeigten Seite.
 
-### 200 / 224
+### 200 / 222
 
 ![200](guide/200.webp)
 
@@ -4012,13 +4012,13 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **RU**
 
-1. Оставьте красную втулку с показанной стороны.
+1. Оставьте красный буртик с показанной стороны.
 
 **DE**
 
-1. Lass die rote Buchse auf der gezeigten Seite.
+1. Lass den roten Kragen auf der gezeigten Seite.
 
-### 201 / 224
+### 201 / 222
 
 ![201](guide/201.webp)
 
@@ -4032,13 +4032,13 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **RU**
 
-1. Оставьте красную втулку с показанной стороны.
+1. Оставьте красный буртик с показанной стороны.
 
 **DE**
 
-1. Lass die rote Buchse auf der gezeigten Seite.
+1. Lass den roten Kragen auf der gezeigten Seite.
 
-### 202 / 224
+### 202 / 222
 
 ![202](guide/202.webp)
 
@@ -4052,13 +4052,13 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **RU**
 
-1. Оставьте красную втулку с показанной стороны.
+1. Оставьте красный буртик с показанной стороны.
 
 **DE**
 
-1. Lass die rote Buchse auf der gezeigten Seite.
+1. Lass den roten Kragen auf der gezeigten Seite.
 
-### 203 / 224
+### 203 / 222
 
 ![203](guide/203.webp)
 
@@ -4078,7 +4078,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Drehe den Rahmen um. Stecke beide Kreuzenden zuerst ein.
 
-### 204 / 224
+### 204 / 222
 
 ![204](guide/204.webp)
 
@@ -4098,7 +4098,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Verbinde die Baugruppen an den markierten Löchern.
 
-### 205 / 224
+### 205 / 222
 
 ![205](guide/205.webp)
 
@@ -4118,7 +4118,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Befestige vier Füße für Kabel und Ladestecker. Beginne mit zwei Stiften.
 
-### 206 / 224
+### 206 / 222
 
 ![206](guide/206.webp)
 
@@ -4138,7 +4138,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Stecke den Stift halb ein.
 
-### 207 / 224
+### 207 / 222
 
 ![207](guide/207.webp)
 
@@ -4158,7 +4158,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × L-Balken 2 × 4
 
-### 208 / 224
+### 208 / 222
 
 ![208](guide/208.webp)
 
@@ -4178,7 +4178,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × L-Balken 2 × 4
 
-### 209 / 224
+### 209 / 222
 
 ![209](guide/209.webp)
 
@@ -4198,7 +4198,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Balken 5L
 
-### 210 / 224
+### 210 / 222
 
 ![210](guide/210.webp)
 
@@ -4218,7 +4218,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. 1 × Balken 5L
 
-### 211 / 224
+### 211 / 222
 
 ![211](guide/211.webp)
 
@@ -4232,13 +4232,13 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **RU**
 
-1. 25 cm · Минутная стрелка → A
+1. 25 см · Минутная стрелка → A
 
 **DE**
 
 1. 25 cm · Minutenzeiger → A
 
-### 212 / 224
+### 212 / 222
 
 ![212](guide/212.webp)
 
@@ -4252,13 +4252,13 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **RU**
 
-1. 25 cm · Часовая стрелка → B
+1. 25 см · Часовая стрелка → B
 
 **DE**
 
 1. 25 cm · Stundenzeiger → B
 
-### 213 / 224
+### 213 / 222
 
 ![213](guide/213.webp)
 
@@ -4272,7 +4272,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **RU**
 
-1. 25 cm · Датчик касания → 1
+1. 25 см · Датчик касания → 1
 
 **DE**
 
@@ -4280,7 +4280,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 ## Change the batteries · Bytt batterier · Замена батареек · Batterien wechseln
 
-### 214 / 224
+### 214 / 222
 
 ![214](guide/214.webp)
 
@@ -4300,7 +4300,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Drücke die Rastnasen. Löse beide Enden von Kabel 1.
 
-### 215 / 224
+### 215 / 222
 
 ![215](guide/215.webp)
 
@@ -4320,49 +4320,33 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Drücke die Rastnasen. Löse beide Enden von Kabel B.
 
-### 216 / 224
+### 216 / 222
 
 ![216](guide/216.webp)
 
 **EN**
 
-1. Leave cable A plugged in at both ends.
+1. Pull off the touch sensor with its beam.
+2. Leave the rear stand on.
 
 **NB**
 
-1. La kabel A stå i begge endene.
+1. Trekk av trykksensoren med bjelken.
+2. La det bakre stativet stå på.
 
 **RU**
 
-1. Кабель A оставьте подключённым с обоих концов.
+1. Снимите датчик касания вместе с балкой.
+2. Заднюю подставку не снимайте.
 
 **DE**
 
-1. Lass Kabel A an beiden Enden eingesteckt.
+1. Ziehe den Berührungssensor mit seinem Balken ab.
+2. Lass den hinteren Ständer dran.
 
-### 217 / 224
+### 217 / 222
 
 ![217](guide/217.webp)
-
-**EN**
-
-1. Support the clock. Pull off the touch sensor and then the rear stand.
-
-**NB**
-
-1. Støtt klokken. Ta av trykksensoren og så det bakre stativet.
-
-**RU**
-
-1. Придерживайте часы. Снимите датчик касания, затем заднюю подставку.
-
-**DE**
-
-1. Stütze die Uhr. Ziehe zuerst den Berührungssensor und dann die hintere Stütze ab.
-
-### 218 / 224
-
-![218](guide/218.webp)
 
 **EN**
 
@@ -4380,77 +4364,53 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Ziehe die beiden unteren Blöcke mit ihren Balken ab.
 
-### 219 / 224
+### 218 / 222
+
+![218](guide/218.webp)
+
+**EN**
+
+1. Hold the EV3.
+2. Pull the large motor and support off the axle together.
+
+**NB**
+
+1. Hold fast EV3.
+2. Trekk den store motoren og festet av akslingen sammen.
+
+**RU**
+
+1. Придерживайте EV3.
+2. Снимите с оси большой мотор вместе с опорой.
+
+**DE**
+
+1. Halte den EV3 fest.
+2. Ziehe den großen Motor mit der Halterung von der Achse.
+
+### 219 / 222
 
 ![219](guide/219.webp)
 
 **EN**
 
-1. Pull the large motor and support off the axle together.
+1. Press both tabs and lift the lid.
 
 **NB**
 
-1. Trekk den store motoren og festet av akslingen sammen.
+1. Trykk på begge tappene og løft av lokket.
 
 **RU**
 
-1. Снимите с оси большой мотор вместе с опорой.
+1. Нажмите на обе защёлки и снимите крышку.
 
 **DE**
 
-1. Ziehe den großen Motor mit der Halterung von der Achse.
+1. Drücke beide Laschen und hebe den Deckel ab.
 
-### 220 / 224
+### 220 / 222
 
 ![220](guide/220.webp)
-
-**EN**
-
-1. Hold the frame. Pull the EV3 straight back.
-2. If cable A gets tight, take it out of the EV3.
-
-**NB**
-
-1. Hold rammen. Trekk EV3 rett bakover.
-2. Hvis kabel A strammer, trekker du den ut av EV3.
-
-**RU**
-
-1. Держите раму. Потяните EV3 назад.
-2. Если кабель A натянется, отсоедините его от EV3.
-
-**DE**
-
-1. Halte den Rahmen und ziehe den EV3 nach hinten.
-2. Wenn Kabel A spannt, zieh es aus dem EV3.
-
-### 221 / 224
-
-![221](guide/221.webp)
-
-**EN**
-
-1. Squeeze both tabs. Lift off the AA lid.
-2. Cable A is not shown in these pictures.
-
-**NB**
-
-1. Klem inn begge låsene. Løft av AA-lokket.
-2. Kabel A vises ikke på disse bildene.
-
-**RU**
-
-1. Сожмите обе защёлки. Снимите крышку отсека AA.
-2. Кабель A на этих рисунках не показан.
-
-**DE**
-
-1. Drücke beide Laschen zusammen. Hebe den Batteriedeckel ab.
-2. Kabel A fehlt auf diesen Bildern.
-
-### 222 / 224
-
-![222](guide/222.webp)
 
 **EN**
 
@@ -4468,9 +4428,9 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Nimm alle sechs Batterien heraus.
 
-### 223 / 224
+### 221 / 222
 
-![223](guide/223.webp)
+![221](guide/221.webp)
 
 **EN**
 
@@ -4488,9 +4448,9 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 1. Achte auf + und − wie im Bild.
 
-### 224 / 224
+### 222 / 222
 
-![224](guide/224.webp)
+![222](guide/222.webp)
 
 **EN**
 

@@ -39,15 +39,98 @@ class ModelLibrary(lesson.LessonLibrary):
         return super().pin_axes(part)
 
 
-def service_picture(src, file, opening):
-    """Draw the two release tabs from the battery side of the EV3."""
-    body = ["99141c01", 15, [0, 0, 0]]
-    cover = ["99143", 71, [0, 168, 0]]
-    arrows = [[[90, 106, z], [90, 161, z]] for z in (-90, 90)]
+def sight(rows, library):
+    """Tell which points can be seen from a camera past all the parts of a drawing."""
+    from open3d.core import Tensor
+    from cutaway import scene
+    solids = scene(np.concatenate([library.triangles(name+".dat") @ np.reshape(turn, (3, 3)).T + at
+                                   for name, _, at, turn in rows]))
+
+    def seen(points, eye):
+        eye = np.array(eye, float) / np.linalg.norm(eye)
+        rays = np.column_stack([points + .05*eye, np.broadcast_to(eye, np.shape(points))])
+        return ~np.isfinite(solids.cast_rays(Tensor(rays.astype(np.float32)))["t_hit"].numpy())
+    return seen
+
+
+def head_seen(seen, eye, tip, along, head):
+    """The share of an arrowhead that no part hides, on its middle line and at both corners of its base."""
+    side = np.cross(along, eye)
+    side *= .4*head / np.linalg.norm(side)
+    middle = [tip - k*along for k in np.linspace(.05, 1, 8)*head]
+    return seen(np.array([*middle, tip - head*along - side, tip - head*along + side]), eye).mean()
+
+
+def pulled(library, job, step, tries=4):
+    """Pull the parts of a step apart like the lessons. End an arrow in the open gap where a part would hide its head."""
+    result = b.pulled(library, job, step)
+    n, file, eye, rows, before, new, arrows, more = result
+    if not more or not arrows or step.get("arrows") or step.get("off"):
+        return result
+    from sight import look
+    second = step.get("second")
+    found = look(library, *more, arrows, [eye, second], search=False)
+    # Without a ring in the picture the renderer draws the arrows over the parts in place.
+    views = [(sight(rows if rings else rows[before:], library), view)
+             for view, rings in ((eye, found["rings"]), (second, found["rings2"])) if view]
+    seen, further, ends = views[0][0], 0, []
+    # The renderer draws arrows for the size of the picture, up to 2.5 units thick with a head seven times as long.
+    head = min(17.5, .0277*max(b.span(b.box(library, rows), eye)))
+    for start, end in np.array(arrows, float):
+        length = np.linalg.norm(end-start)
+        along = (end-start) / length
+        ends.append(end)
+        if max(head_seen(free, view, end, along, head) for free, view in views) > .55:
+            continue
+        def open_gap(seen):
+            return next((k for k in range(1, 150) if head_seen(seen, eye, end - k*along, along, head) == 1), None)
+        back = open_gap(seen)
+        if back is None or back > length:
+            # Even the gap is hidden. Pull so far that the arrow comes out behind the parts in place.
+            back = open_gap(sight(rows[:before], library)) if before else None
+            if back is None or not tries:
+                print(f"step {n}: no room for an arrowhead")
+            else:
+                further = max(further, 15, np.ceil(back + 3.5*head - length))
+            continue
+        tip = end - back*along
+        ends[-1] = tip - .15*head*along
+        line = seen(np.array([ends[-1] - k*along for k in range(1, 60)]), eye)
+        shown = min(np.argmin(np.append(line, False)), (ends[-1]-start) @ along)
+        further = max(further, np.ceil(3.5*head - shown))
+    if further > 0 and tries and not step.get("slide"):
+        apart = {}
+        for ref, shift in zip(new, more[1][before:], strict=True):
+            if np.any(np.abs(shift) > .1):
+                apart.setdefault(tuple(shift), []).append(ref)
+        wider = [[refs, (np.array(way) * (1 + further/np.linalg.norm(way))).tolist()] for way, refs in apart.items()]
+        again = pulled(library, job, {**step, "pull": wider}, tries-1)
+        if len(again[6]) == len(arrows):
+            return again
+    arrows = [[start, end if np.allclose(end, tip) else tip.tolist()]
+              for (start, end), tip in zip(arrows, ends, strict=True)]
+    return n, file, eye, rows, before, new, arrows, more
+
+
+def service_picture(library, src, file, rows, eye, cables, opening):
+    """Draw the battery lid with its two tabs in front of the EV3 as it stands in the clock."""
+    brick = next(row for row in rows if row[0] == "95646")
+    _, _, seat, turn = brick
+    turned = np.reshape(turn, (3, 3))
+    place = lambda point: (turned @ point + seat).tolist()
+    body = ["99141c01", 15, seat, turn]
+    lid = ["99143", 71, place([0, 168, 0]), turn]
+    arrows = [[place([90, 106, z]), place([90, 161, z])] for z in (-90, 90)]
     if not opening:
         arrows = [[b, a] for a, b in arrows]
-    b.render([[str(file), [1, 1.6, .7], [body, cover], 1, True,
-               arrows, True, [], None, 1200]], src)
+    before = lesson.routed([row for row in rows if row is not brick] + [body], cables)
+    focus = b.box(library, [body, lid])
+    focus = [*focus.tolist(), *(focus - [0, 0, 130]).tolist()]  # Leaves a free corner for the whole clock.
+    small = file.with_name(file.stem+"-whole.png")
+    found = b.render([[str(file), eye, [*before, lid], len(before), True, arrows, False, [], focus, 1200],
+                      [str(small), eye, [*before, lid], len(before), True, [], False, [], None, 300]], src)
+    b.corner(file, b.read(small)[0], found[0]["grid"])
+    small.unlink()
 
 
 def credited_render(tasks, source):
@@ -101,7 +184,7 @@ def main():
         b.look(ROOT / "ldraw/used-parts.zip", jobs, steps, {}, out)
         return
     if a.visibility:
-        jobs = [b.pulled(library, j, steps[j[0]-1]) for j in jobs]
+        jobs = [pulled(library, j, steps[j[0]-1]) for j in jobs]
         return lesson.visibility(library, jobs, steps)
     if a.check or a.render or a.package:
         data = dict(plan["reader"], steps=[])
@@ -164,11 +247,11 @@ def main():
         b.render([[str(image), cover["eye"], rows, 0, False, [], False, [], None, 1200]], src)
         webp(image, "cover")
     for j in range(0, len(jobs), 8):
-        batch = [b.pulled(library, item, steps[item[0]-1]) for item in jobs[j:j+8]]
+        batch = [pulled(library, item, steps[item[0]-1]) for item in jobs[j:j+8]]
         b.draw(batch, steps, parts, {}, {}, library, out, src, routes)
-        for n, filename, *_ in batch:
+        for n, filename, _, rows, *_ in batch:
             if steps[n-1]["id"] in {"lid", "close-lid"}:
-                service_picture(src, out / filename, steps[n-1]["id"] == "lid")
+                service_picture(library, src, out / filename, rows, steps[n-1]["eye"], steps[n-1]["routes"], steps[n-1]["id"] == "lid")
             webp(out / filename, n)
 
 

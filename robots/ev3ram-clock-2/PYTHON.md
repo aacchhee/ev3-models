@@ -10,6 +10,6 @@ Press the centre button. Every ten seconds the EV3 moves both hands to their tar
 
 Charge the battery in place. For six AA cells, follow Change the batteries.
 
-Support the clock while removing the rear motor.
+Hold the EV3 while you take off the large motor.
 
 Open [the blocks](blocks.json) or [the Python lesson](lesson.py) in Brick Studio. Try Simulate before connecting the EV3.

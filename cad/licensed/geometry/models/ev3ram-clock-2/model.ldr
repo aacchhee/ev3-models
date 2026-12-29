@@ -5,7 +5,7 @@
 0 // Source https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-clock-2-0/
 0 // https://drive.google.com/file/d/1OpEmacCY7Az0dVwb5P-0wjLqdEPqcgbL/view SHA256 55f550a5bb6e0e06e97fc500d448be7afb147bda669118071f0d348928237455
 0 // See plan.json for the build sequence, changes and ribbon cable paths.
-0 // Nested submodels expanded. Source placements and provenance in geometry.json.
+0 // Nested submodels expanded. Source files, checks and corrections in SOURCES.md.
 0 // getriebe.ldr 1
 0 !BRICKSTUDIO ID 1
 1 71 -19.9992 -10.0003 -29.9997 1 0 0 0 1 0 0 0 1 64179.dat
