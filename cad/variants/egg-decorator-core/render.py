@@ -318,13 +318,38 @@ def menu():
     return sheet
 
 
+def clamped():
+    """Placements with the reference egg between the cups. The model stores the cup 12.3 LDU further in."""
+    slide, lever, worm = range(127, 137), range(97, 105), range(91, 97)
+    shift = np.eye(4)
+    shift[0, 3] = 12.3
+    moves = [(slide, shift), (lever, turn((0, 0, 1), (200, 40, 0), 11.5)), (worm, turn((0, 1, 0), (160, 0, -20), 24*11.5))]
+    result = dict(parts)
+    for ids, move in moves:
+        for i in ids:
+            result[i] = (*parts[i][:2], move @ parts[i][2])
+    return result
+
+
+def turn(axis, centre, degrees):
+    """Rotation about an axis through a point."""
+    x, y, z = axis
+    k = np.array([[0, -z, y], [z, 0, -x], [-y, x, 0]], float)
+    a = np.radians(degrees)
+    m = np.eye(4)
+    m[:3, :3] += np.sin(a)*k + (1 - np.cos(a))*k@k
+    m[:3, 3] = centre - m[:3, :3] @ np.array(centre, float)
+    return m
+
+
 def wiring(step):
     leads = cable_parts(step)
     k = step['id']
     if k == 'pattern-menu':
         return menu()
     wire = k.startswith('cable-')
-    items = [(*parts[i],not wire) for i in plan['cover']['refs']]
+    placed = parts if wire or k == 'open-cups' else clamped()
+    items = [(*placed[i],not wire) for i in plan['cover']['refs']]
     if not wire:
         items.extend(supplies(k not in ('open-cups', 'practice-egg'), k!='open-cups'))
         if k=='start-program':
@@ -364,7 +389,8 @@ def wiring(step):
 
 def cover():
     spec = plan['cover']
-    items = [(*parts[i],True) for i in spec['refs']]
+    placed = clamped()
+    items = [(*placed[i],True) for i in spec['refs']]
     return draw.straight(items+cable_parts(spec)+supplies(),spec['eye'],1500,1180)
 
 def generate():

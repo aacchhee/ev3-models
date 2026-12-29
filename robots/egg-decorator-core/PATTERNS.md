@@ -10,7 +10,7 @@ It passed simulator tests as Python and as Blocks. Nobody has tried it on a buil
 | B | Medium, lifts the pen | 25 cm | 12 up, −4 on the egg | tip about 5 mm above the shell |
 | C | Large, swings the arm | 25 cm | −36 to 36 | tip about 8 mm to each side |
 
-The port letters stand together at the top of the program. Change them there if you use other sockets.
+The port letters stand together at the top of the program. To use other sockets, change them there in Python. In Blocks, every motor block has its own letter, so change it on each block that uses that motor.
 
 ## Before every start
 
