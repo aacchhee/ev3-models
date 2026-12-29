@@ -53,7 +53,7 @@
           page: 8
           tray: 32523-0:2
           hint: fromFront
-          text: ["Slide a black 3-hole beam onto each outer axle by its inner end hole.\nThe beams point outwards.", "Skyv en svart bjelke med 3 hull inn på hver av de ytterste akslingene med det innerste endehullet.\nBjelkene peker utover.", "На каждую крайнюю ось наденьте чёрную балку на 3 отверстия её ближним к середине отверстием.\nБалки направлены наружу.", "Schiebe auf jede äußere Achse einen schwarzen 3-Loch-Balken mit dem inneren Endloch.\nDie Balken zeigen nach außen."]
+          text: ["Slide a black 3-hole beam onto each outer axle by its inner end hole, up to the grey beam.\nThe beams point outwards.", "Skyv en svart bjelke med 3 hull inn på hver av de ytterste akslingene med det innerste endehullet, helt inn til den grå bjelken.\nBjelkene peker utover.", "На каждую крайнюю ось наденьте чёрную балку на 3 отверстия её ближним к середине отверстием вплотную к серой балке.\nБалки направлены наружу.", "Schiebe auf jede äußere Achse einen schwarzen 3-Loch-Balken mit dem inneren Endloch, bis an den grauen Balken.\nDie Balken zeigen nach außen."]
         - plate: im-possible-too-step-11
           page: 9
           tray: 10928-72:3 3648b-72:2
@@ -63,27 +63,27 @@
           page: 10
           tray: 32523-71:3
           hint: fromFront
-          text: ["Slide one grey 3-hole beam onto the three middle axles.\nSlide one onto each outer axle, again by its inner end hole.", "Skyv en grå bjelke med 3 hull inn på de tre akslingene i midten.\nSkyv en på hver av de ytterste, igjen med det innerste endehullet.", "Наденьте серую балку на 3 отверстия на три средние оси.\nНа крайние оси наденьте ещё по одной, снова ближним к середине отверстием.", "Schiebe einen grauen 3-Loch-Balken auf die drei mittleren Achsen.\nSchiebe auf jede äußere Achse noch einen, wieder mit dem inneren Endloch."]
+          text: ["Slide one grey 3-hole beam onto the three middle axles, up to the gears.\nSlide one onto each outer axle, again by its inner end hole.", "Skyv en grå bjelke med 3 hull inn på de tre akslingene i midten, helt inn til tannhjulene.\nSkyv en på hver av de ytterste, igjen med det innerste endehullet.", "Наденьте серую балку на 3 отверстия на три средние оси вплотную к шестерням.\nНа крайние оси наденьте ещё по одной, снова ближним к середине отверстием.", "Schiebe einen grauen 3-Loch-Balken auf die drei mittleren Achsen, bis an die Zahnräder.\nSchiebe auf jede äußere Achse noch einen, wieder mit dem inneren Endloch."]
         - plate: im-possible-too-step-13
           page: 11
           tray: 32524-71:1
           hint: fromFront
-          text: ["Slide a grey 7-hole beam onto all five axles.", "Skyv en grå bjelke med 7 hull inn på alle fem akslingene.", "Наденьте серую балку на 7 отверстий на все пять осей.", "Schiebe einen grauen 7-Loch-Balken auf alle fünf Achsen."]
+          text: ["Slide a grey 7-hole beam onto all five axles, up to the 3-hole beams.", "Skyv en grå bjelke med 7 hull inn på alle fem akslingene, helt inn til bjelkene med 3 hull.", "Наденьте серую балку на 7 отверстий на все пять осей вплотную к балкам на 3 отверстия.", "Schiebe einen grauen 7-Loch-Balken auf alle fünf Achsen, bis an die 3-Loch-Balken."]
         - plate: im-possible-too-step-14
           page: 12
           tray: 3713-71:4
           hint: fromFront
-          text: ["Slide a grey bush up to the beam on each long axle.", "Skyv en grå bøssing helt inn til bjelken på hver lange aksling.", "На каждой длинной оси сдвиньте серую втулку до балки.", "Schiebe auf jeder langen Achse eine graue Buchse bis zum Balken."]
+          text: ["Slide a grey bush up to the beam on each long axle.", "Skyv en grå bøssing helt inn til bjelken på hver lang aksling.", "На каждой длинной оси сдвиньте серую втулку до балки.", "Schiebe auf jeder langen Achse eine graue Buchse bis zum Balken."]
         - plate: im-possible-too-step-15
           page: 13
           tray: 32524-71:1
           hint: fromFront
-          text: ["Slide another grey 7-hole beam onto the four long axles.", "Skyv en ny grå bjelke med 7 hull inn på de fire lange akslingene.", "Наденьте на четыре длинные оси ещё одну серую балку на 7 отверстий.", "Schiebe noch einen grauen 7-Loch-Balken auf die vier langen Achsen."]
+          text: ["Slide another grey 7-hole beam onto the four long axles, up to the bushes.", "Skyv en ny grå bjelke med 7 hull inn på de fire lange akslingene, helt inn til bøssingene.", "Наденьте на четыре длинные оси ещё одну серую балку на 7 отверстий вплотную к втулкам.", "Schiebe noch einen grauen 7-Loch-Balken auf die vier langen Achsen, bis an die Buchsen."]
         - plate: im-possible-too-step-16
           page: 14
           tray: 32316-71:1 32523-0:2
           hint: fromFront
-          text: ["Slide a grey 5-hole beam onto the two inner long axles with holes 2 and 4.\nSlide a black 3-hole beam onto each outer axle by its inner end hole.", "Skyv en grå bjelke med 5 hull inn på de to innerste lange akslingene med hull 2 og 4.\nSkyv en svart bjelke med 3 hull inn på hver av de ytterste akslingene med det innerste endehullet.", "Наденьте серую балку на 5 отверстий отверстиями 2 и 4 на две внутренние длинные оси.\nНа каждую крайнюю ось наденьте чёрную балку на 3 отверстия ближним к середине отверстием.", "Schiebe einen grauen 5-Loch-Balken mit den Löchern 2 und 4 auf die beiden inneren langen Achsen.\nSchiebe auf jede äußere Achse einen schwarzen 3-Loch-Balken mit dem inneren Endloch."]
+          text: ["Slide a grey 5-hole beam onto the two inner long axles with holes 2 and 4, up to the 7-hole beam.\nSlide a black 3-hole beam onto each outer axle by its inner end hole, just as far.", "Skyv en grå bjelke med 5 hull inn på de to innerste lange akslingene med hull 2 og 4, helt inn til bjelken med 7 hull.\nSkyv en svart bjelke med 3 hull inn på hver av de ytterste akslingene med det innerste endehullet, like langt inn.", "Наденьте серую балку на 5 отверстий отверстиями 2 и 4 на две внутренние длинные оси вплотную к балке на 7 отверстий.\nНа каждую крайнюю ось наденьте чёрную балку на 3 отверстия ближним к середине отверстием, так же глубоко.", "Schiebe einen grauen 5-Loch-Balken mit den Löchern 2 und 4 auf die beiden inneren langen Achsen, bis an den 7-Loch-Balken.\nSchiebe auf jede äußere Achse einen schwarzen 3-Loch-Balken mit dem inneren Endloch, genauso weit."]
         - plate: im-possible-too-step-17
           page: 14
           tray: 2780-0:1
@@ -140,7 +140,7 @@
           page: 22
           tray: 43093-1:2
           hint: fromFront
-          text: ["At the back, push a blue axle pin into the cross hole of each red connector from above, cross end first.", "Bak skyver du en blå akselpinne ovenfra ned i krysshullet på hver røde kobling, med kryssenden først.", "Сзади вставьте сверху в крестовое отверстие каждого красного соединителя синий штифт с осью крестовым концом.", "Stecke hinten von oben in das Kreuzloch jedes roten Verbinders einen blauen Achsstift, das Kreuzende zuerst."]
+          text: ["At the back, push a blue axle pin into the cross hole of each red connector from above, cross end first.", "Bak skyver du en blå akselpinne ovenfra ned i krysshullet på hver rød kobling, med kryssenden først.", "Сзади вставьте сверху в крестовое отверстие каждого красного соединителя синий штифт с осью крестовым концом.", "Stecke hinten von oben in das Kreuzloch jedes roten Verbinders einen blauen Achsstift, das Kreuzende zuerst."]
         - plate: im-possible-too-step-28
           page: 23
           tray: 32278-15:2 2780-0:6
@@ -154,12 +154,12 @@
         - plate: im-possible-too-step-30
           page: 23
           hint: fromFront
-          text: ["Turn the frame over, so that the white beams are on top.\nPress it onto the four blue pins with hole 3 and the last hole of each white beam.\nThe end with four free holes points forward, the end with three towards the motor.", "Snu rammen, så de hvite bjelkene er øverst.\nTrykk den på de fire blå pinnene med hull 3 og det siste hullet på hver hvite bjelke.\nEnden med fire ledige hull peker fremover, enden med tre mot motoren.", "Переверните раму белыми балками вверх.\nНаденьте её на четыре синих штифта третьим и последним отверстиями каждой белой балки.\nКонец с четырьмя свободными отверстиями смотрит вперёд, конец с тремя смотрит на мотор.", "Drehe den Rahmen um, sodass die weißen Balken oben sind.\nDrücke ihn mit Loch 3 und dem letzten Loch jedes weißen Balkens auf die vier blauen Stifte.\nDas Ende mit vier freien Löchern zeigt nach vorn, das Ende mit drei zum Motor."]
+          text: ["Turn the frame over, so that the white beams are on top.\nPress it onto the four blue pins with hole 3 and the last hole of each white beam.\nThe end with four free holes points forward, the end with three towards the motor.", "Snu rammen, så de hvite bjelkene er øverst.\nTrykk den på de fire blå pinnene med hull 3 og det siste hullet på hver hvit bjelke.\nEnden med fire ledige hull peker fremover, enden med tre mot motoren.", "Переверните раму белыми балками вверх.\nНаденьте её на четыре синих штифта третьим и последним отверстиями каждой белой балки.\nКонец с четырьмя свободными отверстиями смотрит вперёд, конец с тремя смотрит на мотор.", "Drehe den Rahmen um, sodass die weißen Balken oben sind.\nDrücke ihn mit Loch 3 und dem letzten Loch jedes weißen Balkens auf die vier blauen Stifte.\nDas Ende mit vier freien Löchern zeigt nach vorn, das Ende mit drei zum Motor."]
         - plate: im-possible-too-step-31
           page: 23
           tray: 6558-1:4
           hint: fromFront
-          text: ["Count from the front of each white beam.\nPush long blue pins into holes 2 and 14, short end first.", "Tell fra forsiden av hver hvite bjelke.\nSkyv lange blå pinner inn i hull 2 og 14, kort ende først.", "Считайте от переднего конца каждой белой балки.\nВставьте длинные синие штифты в отверстия 2 и 14 коротким концом вперёд.", "Zähle bei beiden weißen Balken von vorn.\nStecke lange blaue Stifte mit dem kurzen Ende zuerst in die Löcher 2 und 14."]
+          text: ["Count from the front of each white beam.\nPush long blue pins into holes 2 and 14, short end first.", "Tell fra forsiden av hver hvit bjelke.\nSkyv lange blå pinner inn i hull 2 og 14, kort ende først.", "Считайте от переднего конца каждой белой балки.\nВставьте длинные синие штифты в отверстия 2 и 14 коротким концом вперёд.", "Zähle bei beiden weißen Balken von vorn.\nStecke lange blaue Stifte mit dem kurzen Ende zuerst in die Löcher 2 und 14."]
     - title: ["Drive for the feet", "Drift til føttene", "Привод ног", "Antrieb für die Füße"]
       steps:
         - plate: im-possible-too-step-32
@@ -253,14 +253,14 @@
           page: 41
           tray: 10928-72:2
           hint: moduleView
-          text: ["Hold the joint half in place and turn the foot over. Push an 8-tooth gear onto the axle that sticks out.\nIt is not in the centre. Its teeth mesh with the teeth inside the ring.\nDo this on both feet.", "Hold leddhalvdelen på plass og snu foten. Skyv et tannhjul med 8 tenner inn på akslingen som stikker ut.\nDet sitter ikke i midten. Tennene griper inn i tennene på innsiden av ringen.\nGjør dette på begge føttene.", "Придерживая половину шарнира, переверните стопу. Наденьте на выступающую ось шестерню на 8 зубьев.\nОна стоит не по центру. Её зубья входят в зацепление с зубьями внутри кольца.\nСделайте так на обеих стопах.", "Halte die Gelenkhälfte fest und drehe den Fuß um. Stecke ein Zahnrad mit 8 Zähnen auf die Achse, die heraussteht.\nEs sitzt nicht in der Mitte. Seine Zähne greifen in die Zähne im Ring.\nMache das an beiden Füßen."]
+          text: ["Hold the joint half in place and turn the foot over. Push an 8-tooth gear onto the axle that sticks out, up to the black cross block.\nIt is not in the centre. Its teeth mesh with the teeth inside the ring.\nDo this on both feet.", "Hold leddhalvdelen på plass og snu foten. Skyv et tannhjul med 8 tenner inn på akslingen som stikker ut, helt inn til den svarte kryssblokken.\nDet sitter ikke i midten. Tennene griper inn i tennene på innsiden av ringen.\nGjør dette på begge føttene.", "Придерживая половину шарнира, переверните стопу. Наденьте на выступающую ось шестерню на 8 зубьев вплотную к чёрному крестовому блоку.\nОна стоит не по центру. Её зубья входят в зацепление с зубьями внутри кольца.\nСделайте так на обеих стопах.", "Halte die Gelenkhälfte fest und drehe den Fuß um. Stecke ein Zahnrad mit 8 Zähnen auf die Achse, die heraussteht, bis an den schwarzen Kreuzblock.\nEs sitzt nicht in der Mitte. Seine Zähne greifen in die Zähne im Ring.\nMache das an beiden Füßen."]
     - title: ["Outer legs", "Ytre bein", "Наружные ноги", "Äußere Beine"]
       steps:
         - plate: im-possible-too-step-50
           page: 30
           tray: 32525-71:2 2736-0:2 2780-0:2
           hint: moduleView
-          text: ["Take a grey 11-hole beam for a rear leg. Push a black ball into hole 4 and a black pin into hole 7.\nIs the ball loose? A black pin with a ball does the job too.\nMake two of these.", "Ta en grå bjelke med 11 hull til et bakbein. Skyv en svart kule inn i hull 4 og en svart pinne inn i hull 7.\nSitter kulen løst? En svart pinne med kule går også.\nLag to slike.", "Возьмите серую балку на 11 отверстий для задней ноги. В отверстие 4 вставьте чёрный шарик, а в отверстие 7 чёрный штифт.\nШарик выпадает? Подойдёт и чёрный штифт с шариком.\nСоберите две такие детали.", "Nimm einen grauen 11-Loch-Balken für ein hinteres Bein. Stecke eine schwarze Kugel in Loch 4 und einen schwarzen Stift in Loch 7.\nSitzt die Kugel locker? Ein schwarzer Stift mit Kugel geht auch.\nBaue zwei davon."]
+          text: ["Take a grey 11-hole beam for a rear leg. Push a black ball into hole 4 and a black pin into hole 7.\nIs the ball loose? A black pin with a ball (6628) does the job too.\nMake two of these.", "Ta en grå bjelke med 11 hull til et bakbein. Skyv en svart kule inn i hull 4 og en svart pinne inn i hull 7.\nSitter kulen løst? En svart pinne med kule (6628) går også.\nLag to slike.", "Возьмите серую балку на 11 отверстий для задней ноги. В отверстие 4 вставьте чёрный шарик, а в отверстие 7 чёрный штифт.\nШарик выпадает? Подойдёт и чёрный штифт с шариком (6628).\nСоберите две такие детали.", "Nimm einen grauen 11-Loch-Balken für ein hinteres Bein. Stecke eine schwarze Kugel in Loch 4 und einen schwarzen Stift in Loch 7.\nSitzt die Kugel locker? Ein schwarzer Stift mit Kugel (6628) geht auch.\nBaue zwei davon."]
         - plate: im-possible-too-step-51
           page: 31
           tray: 42610-71:2
@@ -270,21 +270,21 @@
           page: 42
           tray: 32494-71:2
           hint: fromFront upsideDown secondFront
-          text: ["Lay the robot upside down on its white beams.\nPush a light grey joint half onto each upright axle, ball end up.", "Legg roboten opp ned på de hvite bjelkene.\nSkyv en lysegrå leddhalvdel ned på hver av de loddrette akslingene, med kulen opp.", "Положите робота вверх дном на белые балки.\nНа каждую вертикальную ось наденьте светло-серую половину шарнира шариком вверх.", "Lege den Roboter kopfüber auf seine weißen Balken.\nStecke auf jede senkrechte Achse eine hellgraue Gelenkhälfte, die Kugel nach oben."]
+          text: ["Lay the robot upside down on its white beams.\nPush a light grey joint half onto each upright axle, ball end up.\nStop after 8 mm: four holes of the axle stay visible above the black U-shaped beam.", "Legg roboten opp ned på de hvite bjelkene.\nSkyv en lysegrå leddhalvdel ned på hver av de loddrette akslingene, med kulen opp.\nStopp etter 8 mm: Fire hull av akslingen er fortsatt synlige over den svarte U-formede bjelken.", "Положите робота вверх дном на белые балки.\nНа каждую вертикальную ось наденьте светло-серую половину шарнира шариком вверх.\nОстановитесь через 8 мм: над чёрной П-образной балкой остаётся виден участок оси длиной в четыре отверстия.", "Lege den Roboter kopfüber auf seine weißen Balken.\nStecke auf jede senkrechte Achse eine hellgraue Gelenkhälfte, die Kugel nach oben.\nHöre nach 8 mm auf: Über dem schwarzen U-Balken bleiben vier Löcher der Achse sichtbar."]
         - plate: im-possible-too-step-53
           page: 43
           hint: fromFront sameSide upsideDown secondLeft
-          text: ["Turn a foot upside down over the left axle, joint away from the motor.\nSlide the ball into the joint with both knobs in the slots.\nHold the foot through step 58.", "Snu foten over venstre aksling med leddet lengst fra motoren.\nSkyv kulen inn i leddet med begge knottene i sporene.\nHold foten til og med trinn 58.", "Переверните стопу над левой осью, шарниром дальше от мотора.\nВставьте шарик в шарнир так, чтобы оба выступа попали в пазы.\nПридерживайте стопу до шага 58 включительно.", "Drehe den Fuß über der linken Achse um, das Gelenk vom Motor weg.\nSchiebe die Kugel ins Gelenk, beide Zapfen in die Schlitze.\nHalte den Fuß bis einschließlich Schritt 58 fest."]
+          text: ["Turn a foot upside down over the left axle, joint away from the motor.\nSlide the ball all the way into the joint, both knobs in the slots.\nHold the foot through step 58.", "Snu foten over venstre aksling med leddet lengst fra motoren.\nSkyv kulen helt inn i leddet med begge knottene i sporene.\nHold foten til og med trinn 58.", "Переверните стопу над левой осью, шарниром дальше от мотора.\nВставьте шарик в шарнир до упора, чтобы оба выступа попали в пазы.\nПридерживайте стопу до шага 58 включительно.", "Drehe den Fuß über der linken Achse um, das Gelenk vom Motor weg.\nSchiebe die Kugel ganz ins Gelenk, beide Zapfen in die Schlitze.\nHalte den Fuß bis einschließlich Schritt 58 fest."]
         - plate: im-possible-too-step-54
           page: 43
           tray: 3713-71:1 32123a-14:1
           hint: fromBehind upsideDown
-          text: ["At the back, slide a rear leg onto the long axle and the beige pin. The end nearer the ball goes on the axle. Ball and wheel point inwards.\nPush a grey bush and a yellow half bush onto the axle.", "Skyv et bakbein inn på den lange akslingen og den beige pinnen bak. Enden nærmest kulen skal på akslingen. Kulen og hjulet peker innover.\nSkyv en grå bøssing og en gul halvbøssing inn på akslingen.", "Сзади наденьте заднюю ногу на длинную ось и бежевый штифт. На ось идёт тот конец, который ближе к шарику. Шарик и колесо смотрят внутрь.\nНаденьте на ось серую втулку и жёлтую полувтулку.", "Schiebe hinten ein hinteres Bein auf die lange Achse und den beigen Stift. Auf die Achse kommt das Ende, das näher an der Kugel ist. Kugel und Rad zeigen nach innen.\nStecke eine graue Buchse und eine gelbe Halbbuchse auf die Achse."]
+          text: ["At the back, slide a rear leg onto the long axle and the beige pin. The end nearer the ball goes on the axle. Ball and wheel point inwards.\nPush a grey bush and a yellow half bush onto the axle, up to the leg.", "Skyv et bakbein inn på den lange akslingen og den beige pinnen bak. Enden nærmest kulen skal på akslingen. Kulen og hjulet peker innover.\nSkyv en grå bøssing og en gul halvbøssing inn på akslingen, helt inn til beinet.", "Сзади наденьте заднюю ногу на длинную ось и бежевый штифт. На ось идёт тот конец, который ближе к шарику. Шарик и колесо смотрят внутрь.\nНаденьте на ось вплотную к ноге серую втулку и жёлтую полувтулку.", "Schiebe hinten ein hinteres Bein auf die lange Achse und den beigen Stift. Auf die Achse kommt das Ende, das näher an der Kugel ist. Kugel und Rad zeigen nach innen.\nStecke eine graue Buchse und eine gelbe Halbbuchse bis an das Bein auf die Achse."]
         - plate: im-possible-too-step-55
           page: 43
           tray: 32525-71:1 3713-71:1 32123a-14:1
           hint: fromFront upsideDown
-          text: ["Slide a grey 11-hole beam onto the front end of the axle and the front beige pin. This is the front leg.\nPush a grey bush and a yellow half bush onto the axle here too.", "Skyv en grå bjelke med 11 hull inn på den fremre enden av akslingen og den fremre beige pinnen. Dette er frambeinet.\nSkyv en grå bøssing og en gul halvbøssing inn på akslingen her også.", "Спереди наденьте на ось и на передний бежевый штифт серую балку на 11 отверстий. Это передняя нога.\nЗдесь тоже наденьте на ось серую втулку и жёлтую полувтулку.", "Schiebe einen grauen 11-Loch-Balken auf das vordere Ende der Achse und den vorderen beigen Stift. Das ist das vordere Bein.\nStecke auch hier eine graue Buchse und eine gelbe Halbbuchse auf die Achse."]
+          text: ["Slide a grey 11-hole beam onto the front end of the axle and the front beige pin. This is the front leg.\nPush a grey bush and a yellow half bush onto the axle here too, up to the leg.\nCheck the joint on the axle: the ball must sit all the way inside the dark grey half. If not, slide the light grey half towards the foot.", "Skyv en grå bjelke med 11 hull inn på den fremre enden av akslingen og den fremre beige pinnen. Dette er frambeinet.\nSkyv en grå bøssing og en gul halvbøssing inn på akslingen her også, helt inn til beinet.\nSjekk leddet på akslingen: Kulen skal ligge helt inne i den mørkegrå halvdelen. Hvis ikke, skyver du den lysegrå halvdelen mot foten.", "Спереди наденьте на ось и на передний бежевый штифт серую балку на 11 отверстий. Это передняя нога.\nЗдесь тоже наденьте на ось вплотную к ноге серую втулку и жёлтую полувтулку.\nПроверьте шарнир на оси: шарик должен целиком сидеть в тёмно-серой половине. Если нет, сдвиньте светло-серую половину к стопе.", "Schiebe einen grauen 11-Loch-Balken auf das vordere Ende der Achse und den vorderen beigen Stift. Das ist das vordere Bein.\nStecke auch hier eine graue Buchse und eine gelbe Halbbuchse bis an das Bein auf die Achse.\nPrüfe das Gelenk auf der Achse: Die Kugel muss ganz in der dunkelgrauen Hälfte sitzen. Wenn nicht, schiebe die hellgraue Hälfte zum Fuß."]
         - plate: im-possible-too-step-56
           page: 44
           hint: fromFront sameSide upsideDown secondRight
@@ -293,7 +293,7 @@
           page: 44
           tray: 3713-71:1 32123a-14:1
           hint: fromBehind upsideDown
-          text: ["Add the second rear leg, a grey bush and a yellow half bush.\nSlide the end nearest the ball onto the axle. The ball and wheel face inward.", "Sett på det andre bakbeinet, en grå bøssing og en gul halvbøssing.\nOgså her skal enden nærmest kulen på akslingen. Kulen og hjulet peker innover.", "Наденьте вторую заднюю ногу, серую втулку и жёлтую полувтулку.\nИ здесь на ось идёт конец, который ближе к шарику. Шарик и колесо смотрят внутрь.", "Setze das zweite hintere Bein, eine graue Buchse und eine gelbe Halbbuchse auf.\nAuch hier kommt das Ende auf die Achse, das näher an der Kugel ist. Kugel und Rad zeigen nach innen."]
+          text: ["Add the second rear leg, a grey bush and a yellow half bush.\nSlide the end nearest the ball onto the axle. The ball and wheel face inward.\nCheck this joint too, as in step 55.", "Sett på det andre bakbeinet, en grå bøssing og en gul halvbøssing.\nOgså her skal enden nærmest kulen på akslingen. Kulen og hjulet peker innover.\nSjekk dette leddet også, som i trinn 55.", "Наденьте вторую заднюю ногу, серую втулку и жёлтую полувтулку.\nИ здесь на ось идёт конец, который ближе к шарику. Шарик и колесо смотрят внутрь.\nПроверьте и этот шарнир, как в шаге 55.", "Setze das zweite hintere Bein, eine graue Buchse und eine gelbe Halbbuchse auf.\nAuch hier kommt das Ende auf die Achse, das näher an der Kugel ist. Kugel und Rad zeigen nach innen.\nPrüfe auch dieses Gelenk wie in Schritt 55."]
         - plate: im-possible-too-step-58
           page: 44
           tray: 32525-71:1 3713-71:1 32123a-14:1
@@ -305,12 +305,12 @@
           page: 45
           tray: 4519-71:2 32034-0:2
           hint: moduleView
-          text: ["The robot needs two equal bars. Build them side by side: do every step twice.\nPush a grey 3L axle into the end of a straight black connector.\nThe connector is marked with a 2.", "Roboten trenger to like stenger. Bygg dem ved siden av hverandre: Gjør hvert trinn to ganger.\nSkyv en grå 3L-aksling inn i enden av en rett svart kobling.\nKoblingen er merket med tallet 2.", "Роботу нужны две одинаковые планки. Собирайте их рядом: каждый шаг делайте дважды.\nВставьте серую ось 3L в конец прямого чёрного соединителя.\nНа нём стоит цифра 2.", "Der Roboter braucht zwei gleiche Stangen. Baue sie nebeneinander: Mache jeden Schritt zweimal.\nSchiebe eine graue 3L-Achse in das Ende eines geraden schwarzen Verbinders.\nAuf ihm steht eine 2."]
+          text: ["The robot needs two equal bars. Build them side by side: do every step twice.\nPush the end of a straight black connector onto a grey 3L axle.\nThe connector is marked with a 2.", "Roboten trenger to like stenger. Bygg dem ved siden av hverandre: Gjør hvert trinn to ganger.\nSkyv enden av en rett svart kobling inn på en grå 3L-aksling.\nKoblingen er merket med tallet 2.", "Роботу нужны две одинаковые планки. Собирайте их рядом: каждый шаг делайте дважды.\nНаденьте прямой чёрный соединитель концом на серую ось 3L.\nНа нём стоит цифра 2.", "Der Roboter braucht zwei gleiche Stangen. Baue sie nebeneinander: Mache jeden Schritt zweimal.\nSchiebe einen geraden schwarzen Verbinder mit dem Ende auf eine graue 3L-Achse.\nAuf ihm steht eine 2."]
         - plate: im-possible-too-step-60
           page: 46
           tray: 15100-0:2
           hint: moduleView
-          text: ["Slide the black pin with a hole across onto the axle.\nTurn it so that it points the same way as the round hole in the straight connector.\nDo this on both bars.", "Skyv den svarte pinnen med tverrhull inn på akslingen.\nVri den slik at den peker samme vei som det runde hullet i den rette koblingen.\nGjør dette på begge stengene.", "Наденьте на ось чёрный штифт с поперечным отверстием.\nПоверните его так, чтобы он смотрел туда же, куда круглое отверстие прямого соединителя.\nСделайте так на обеих планках.", "Schiebe den schwarzen Stift mit Querloch auf die Achse.\nDrehe ihn so, dass er in dieselbe Richtung zeigt wie das runde Loch im geraden Verbinder.\nMache das an beiden Stangen."]
+          text: ["Slide the black pin with a hole across onto the axle, up to the straight connector.\nTurn it so that it points the same way as the round hole in the straight connector.\nDo this on both bars.", "Skyv den svarte pinnen med tverrhull inn på akslingen, helt inn til den rette koblingen.\nVri den slik at den peker samme vei som det runde hullet i den rette koblingen.\nGjør dette på begge stengene.", "Наденьте на ось чёрный штифт с поперечным отверстием вплотную к прямому соединителю.\nПоверните его так, чтобы он смотрел туда же, куда круглое отверстие прямого соединителя.\nСделайте так на обеих планках.", "Schiebe den schwarzen Stift mit Querloch auf die Achse, bis an den geraden Verbinder.\nDrehe ihn so, dass er in dieselbe Richtung zeigt wie das runde Loch im geraden Verbinder.\nMache das an beiden Stangen."]
         - plate: im-possible-too-step-61
           page: 47
           tray: 32034-0:2
@@ -387,7 +387,7 @@
           page: 58
           tray: 32525-0:1
           hint: fromBehind secondBelow
-          text: ["Slide the black 11-hole beam onto the blue pins with holes 3 and 9, also from the side.\nIts ends lie between the ball and the small wheel of each outer rear leg.\nThey stop the leg when the robot leans.", "Skyv den svarte bjelken med 11 hull på de blå pinnene med hull 3 og 9, også fra siden.\nEndene ligger mellom kulen og det lille hjulet på hvert ytre bakbein.\nDe stopper beinet når roboten lener seg.", "Наденьте на синие штифты чёрную балку на 11 отверстий отверстиями 3 и 9, тоже сбоку.\nЕё концы находятся между шариком и маленьким колесом каждой наружной задней ноги.\nОни останавливают ногу, когда робот наклоняется.", "Schiebe den schwarzen 11-Loch-Balken mit den Löchern 3 und 9 auf die blauen Stifte, auch von der Seite.\nSeine Enden liegen zwischen der Kugel und dem kleinen Rad jedes äußeren hinteren Beins.\nSie stoppen das Bein, wenn sich der Roboter neigt."]
+          text: ["Slide the black 11-hole beam onto the blue pins with holes 3 and 9, also from the side.\nIts ends lie between the ball and the small wheel of each outer rear leg.", "Skyv den svarte bjelken med 11 hull på de blå pinnene med hull 3 og 9, også fra siden.\nEndene ligger mellom kulen og det lille hjulet på hvert ytre bakbein.", "Наденьте на синие штифты чёрную балку на 11 отверстий отверстиями 3 и 9, тоже сбоку.\nЕё концы находятся между шариком и маленьким колесом каждой наружной задней ноги.", "Schiebe den schwarzen 11-Loch-Balken mit den Löchern 3 und 9 auf die blauen Stifte, auch von der Seite.\nSeine Enden liegen zwischen der Kugel und dem kleinen Rad jedes äußeren hinteren Beins."]
     - title: ["Sensor", "Sensor", "Датчик", "Sensor"]
       steps:
         - plate: im-possible-too-step-77
@@ -414,7 +414,7 @@
           page: 28
           tray: 43093-1:2
           hint: fromFront secondBelow
-          text: ["Push a blue axle pin into each red angle connector, cross end first.", "Skyv en blå akselpinne inn i hver røde vinkelkobling, med kryssenden først.", "В каждый красный угловой соединитель вставьте синий штифт с осью, крестовым концом вперёд.", "Stecke in jeden roten Winkelverbinder einen blauen Achsstift, das Kreuzende voran."]
+          text: ["Push a blue axle pin into each red angle connector, cross end first.", "Skyv en blå akselpinne inn i hver rød vinkelkobling, med kryssenden først.", "В каждый красный угловой соединитель вставьте синий штифт с осью, крестовым концом вперёд.", "Stecke in jeden roten Winkelverbinder einen blauen Achsstift, das Kreuzende voran."]
         - plate: im-possible-too-step-82
           page: 28
           tray: 95654-15:1

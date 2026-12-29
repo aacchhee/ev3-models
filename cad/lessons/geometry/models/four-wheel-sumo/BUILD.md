@@ -2,7 +2,7 @@
 
 ## Lower frame · Nedre ramme · Нижняя рама · Unterer Rahmen
 
-### 1 / 66
+### 1 / 67
 
 **EN**
 
@@ -28,7 +28,7 @@
 
 ![1](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-01.png)
 
-### 2 / 66
+### 2 / 67
 
 **EN**
 
@@ -50,7 +50,7 @@
 
 ![2](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-02.png)
 
-### 3 / 66
+### 3 / 67
 
 **EN**
 
@@ -72,7 +72,7 @@
 
 ![3](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-03.png)
 
-### 4 / 66
+### 4 / 67
 
 **EN**
 
@@ -94,7 +94,7 @@
 
 ![4](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-04.png)
 
-### 5 / 66
+### 5 / 67
 
 **EN**
 
@@ -124,7 +124,7 @@
 
 ![5](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-05.png)
 
-### 6 / 66
+### 6 / 67
 
 **EN**
 
@@ -134,7 +134,7 @@
 
 **NB**
 
-1. Skyv fire svarte pinner ned i hver lange bjelke ovenfra.
+1. Skyv fire svarte pinner ned i hver lang bjelke ovenfra.
 2. Bruk de to første hullene foran.
 3. Bak bruker du det siste hullet og det tredje hullet fra enden.
 
@@ -154,7 +154,7 @@
 
 ![6](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-06.png)
 
-### 7 / 66
+### 7 / 67
 
 **EN**
 
@@ -176,7 +176,7 @@
 
 ![7](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-07.png)
 
-### 8 / 66
+### 8 / 67
 
 **EN**
 
@@ -200,7 +200,7 @@
 
 ## Motors · Motorer · Моторы · Motoren
 
-### 9 / 66
+### 9 / 67
 
 **EN**
 
@@ -226,7 +226,7 @@
 
 ![9](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-09.png)
 
-### 10 / 66
+### 10 / 67
 
 **EN**
 
@@ -248,7 +248,7 @@
 
 ![10](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-10.png)
 
-### 11 / 66
+### 11 / 67
 
 **EN**
 
@@ -274,7 +274,7 @@
 
 ![11](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-11.png)
 
-### 12 / 66
+### 12 / 67
 
 **EN**
 
@@ -304,7 +304,7 @@
 
 ![12](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-12.png)
 
-### 13 / 66
+### 13 / 67
 
 **EN**
 
@@ -326,7 +326,7 @@
 
 ![13](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-13.png)
 
-### 14 / 66
+### 14 / 67
 
 **EN**
 
@@ -348,7 +348,7 @@
 
 ![14](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-14.png)
 
-### 15 / 66
+### 15 / 67
 
 **EN**
 
@@ -370,7 +370,7 @@
 
 ![15](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-15.png)
 
-### 16 / 66
+### 16 / 67
 
 **EN**
 
@@ -402,7 +402,7 @@
 
 ## Front with sensors · Front med sensorer · Передняя часть с датчиками · Vorderteil mit Sensoren
 
-### 17 / 66
+### 17 / 67
 
 **EN**
 
@@ -424,7 +424,7 @@
 
 ![17](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-17.png)
 
-### 18 / 66
+### 18 / 67
 
 **EN**
 
@@ -440,9 +440,9 @@
 
 **RU**
 
-1. Держите тёмно-серый блок крестовым отверстием вверх. Вставьте длинный синий штифт в нижнее отверстие коротким концом вперёд.
+1. Держите тёмно-серый соединитель крестовым отверстием вверх. Вставьте длинный синий штифт в нижнее отверстие коротким концом вперёд.
 2. Вставьте серую ось длиной 3 отверстия в среднее отверстие на одно деление.
-3. Наденьте датчик цвета EV3 на ось и штифт линзой вниз. Добавьте второй блок.
+3. Наденьте датчик цвета EV3 на ось и штифт линзой вниз. Добавьте второй соединитель.
 
 **DE**
 
@@ -454,7 +454,7 @@
 
 ![18](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-18.png)
 
-### 19 / 66
+### 19 / 67
 
 **EN**
 
@@ -476,7 +476,7 @@
 
 ![19](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-19.png)
 
-### 20 / 66
+### 20 / 67
 
 **EN**
 
@@ -506,7 +506,7 @@
 
 ![20](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-20.png)
 
-### 21 / 66
+### 21 / 67
 
 **EN**
 
@@ -536,7 +536,7 @@
 
 ![21](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-21.png)
 
-### 22 / 66
+### 22 / 67
 
 **EN**
 
@@ -558,7 +558,7 @@
 
 ![22](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-22.png)
 
-### 23 / 66
+### 23 / 67
 
 **EN**
 
@@ -584,7 +584,7 @@
 
 ![23](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-23.png)
 
-### 24 / 66
+### 24 / 67
 
 **EN**
 
@@ -614,7 +614,7 @@
 
 ![24](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-24.png)
 
-### 25 / 66
+### 25 / 67
 
 **EN**
 
@@ -644,7 +644,7 @@
 
 ![25](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-25.png)
 
-### 26 / 66
+### 26 / 67
 
 **EN**
 
@@ -666,7 +666,7 @@
 
 ![26](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-26.png)
 
-### 27 / 66
+### 27 / 67
 
 **EN**
 
@@ -688,7 +688,7 @@
 
 ![27](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-27.png)
 
-### 28 / 66
+### 28 / 67
 
 **EN**
 
@@ -710,7 +710,7 @@
 
 ![28](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-28.png)
 
-### 29 / 66
+### 29 / 67
 
 **EN**
 
@@ -732,7 +732,7 @@
 
 ![29](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-29.png)
 
-### 30 / 66
+### 30 / 67
 
 **EN**
 
@@ -758,29 +758,29 @@
 
 ![30](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-30.png)
 
-### 31 / 66
+### 31 / 67
 
 **EN**
 
-1. Put a book about 5 mm thick under the rear part of the lower frame only. The colour sensor hangs lower than the frame, in front of the book.
+1. Put a book about 5 mm thick under the rear part of the lower frame only. The colour sensor then hangs free in front of the book.
 2. Lower the front onto the motors from above.
 3. The colour sensor goes down between the two orange hubs. Hold the front until the next step is done.
 
 **NB**
 
-1. Legg en omtrent 5 mm tykk bok bare under den bakre delen av den nedre rammen. Fargesensoren henger lavere enn rammen, foran boka.
+1. Legg en omtrent 5 mm tykk bok bare under den bakre delen av den nedre rammen. Da henger fargesensoren fritt foran boka.
 2. Senk fronten ned på motorene ovenfra.
 3. Fargesensoren går ned mellom de to oransje navene. Hold fronten til neste trinn er ferdig.
 
 **RU**
 
-1. Подложите книгу толщиной около 5 мм только под заднюю часть нижней рамы. Датчик цвета опустится ниже рамы, перед книгой.
+1. Подложите книгу толщиной около 5 мм только под заднюю часть нижней рамы. Тогда датчик цвета свободно висит перед книгой.
 2. Опустите переднюю часть сверху на моторы.
 3. Датчик цвета проходит между двумя оранжевыми ступицами. Держите переднюю часть, пока не закончите следующий шаг.
 
 **DE**
 
-1. Lege ein etwa 5 mm dickes Buch nur unter den hinteren Teil des unteren Rahmens. Der Farbsensor hängt tiefer als der Rahmen, vor dem Buch.
+1. Lege ein etwa 5 mm dickes Buch nur unter den hinteren Teil des unteren Rahmens. Dann hängt der Farbsensor frei vor dem Buch.
 2. Senke das Vorderteil von oben auf die Motoren.
 3. Der Farbsensor kommt zwischen die zwei orangen Naben. Halte das Vorderteil, bis der nächste Schritt fertig ist.
 
@@ -788,7 +788,7 @@
 
 ![31](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-31.png)
 
-### 32 / 66
+### 32 / 67
 
 **EN**
 
@@ -820,7 +820,7 @@
 
 ## Side towers · Sidetårn · Боковые стойки · Seitentürme
 
-### 33 / 66
+### 33 / 67
 
 **EN**
 
@@ -850,7 +850,7 @@
 
 ![33](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-33.png)
 
-### 34 / 66
+### 34 / 67
 
 **EN**
 
@@ -872,7 +872,7 @@
 
 ![34](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-34.png)
 
-### 35 / 66
+### 35 / 67
 
 **EN**
 
@@ -898,33 +898,37 @@
 
 ![35](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-35.png)
 
-### 36 / 66
+### 36 / 67
 
 **EN**
 
 1. Press two grey blocks with four pegs onto each 11-hole beam: into the second and the fourth hole from the front, and into the second and the fourth hole from the back.
 2. Put a small grey block between them with its round hole over the seventh hole from the front.
+3. The small block is still loose. Step 37 holds it.
 
 **NB**
 
 1. Trykk to grå blokker med fire tapper ned på hver 11-hulls bjelke: i det andre og fjerde hullet forfra, og i det andre og fjerde hullet bakfra.
 2. Sett en liten grå blokk mellom dem, med det runde hullet over det sjuende hullet forfra.
+3. Den lille blokken er fortsatt løs. Trinn 37 holder den fast.
 
 **RU**
 
 1. Вставьте в каждую балку на 11 отверстий два серых соединителя с четырьмя штырями: во второе и четвёртое отверстия спереди и во второе и четвёртое сзади.
 2. Поставьте между ними маленький серый соединитель круглым отверстием над седьмым отверстием спереди.
+3. Маленький соединитель пока не закреплён. Его удержит шаг 37.
 
 **DE**
 
 1. Drücke auf jeden Balken mit 11 Löchern zwei graue Blöcke mit vier Zapfen: in das zweite und vierte Loch von vorn und in das zweite und vierte Loch von hinten.
 2. Setze dazwischen einen kleinen grauen Block, sein rundes Loch über dem siebten Loch von vorn.
+3. Der kleine Block ist noch lose. Schritt 37 hält ihn fest.
 
 48989-71 × 4 6536-71 × 2
 
 ![36](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-36.png)
 
-### 37 / 66
+### 37 / 67
 
 **EN**
 
@@ -954,7 +958,7 @@
 
 ![37](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-37.png)
 
-### 38 / 66
+### 38 / 67
 
 **EN**
 
@@ -969,7 +973,7 @@
 **RU**
 
 1. Вставьте в каждую стойку снаружи четыре чёрных штифта.
-2. Они входят в два верхних боковых отверстия передней и задней части рамы.
+2. Они входят в два верхних боковых отверстия передней и задней сторон рамы.
 
 **DE**
 
@@ -980,33 +984,37 @@
 
 ![38](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-38.png)
 
-### 39 / 66
+### 39 / 67
 
 **EN**
 
 1. On each tower, one black pin goes into the inner hole of each block with pegs, also from the outside.
 2. A red axle, 2 holes long, goes into the cross hole between them.
+3. Push the axle in until it is level with the block on the inside. One hole of it sticks out.
 
 **NB**
 
 1. På hvert tårn går én svart pinne inn i det innerste hullet på hver blokk med tapper, også utenfra.
 2. En rød, 2 hull lang aksling går inn i krysshullet mellom dem.
+3. Skyv akslingen inn til den er jevn med blokken på innsiden. Ett hull av den stikker ut.
 
 **RU**
 
 1. На каждой стойке вставьте по одному чёрному штифту во внутреннее отверстие каждого соединителя со штырями, тоже снаружи.
 2. Красная ось длиной 2 отверстия входит в крестовое отверстие между ними.
+3. Вставьте ось так, чтобы изнутри она была вровень с соединителем. Снаружи выступает участок длиной в одно отверстие.
 
 **DE**
 
 1. An jedem Turm kommt je ein schwarzer Stift in das innere Loch jedes Blocks mit Zapfen, ebenfalls von außen.
 2. Eine rote, 2 Löcher lange Achse kommt in das Kreuzloch dazwischen.
+3. Schiebe die Achse hinein, bis sie innen mit dem Block abschließt. Außen steht sie ein Loch weit heraus.
 
 2780-0 × 4 32062-4 × 2
 
 ![39](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-39.png)
 
-### 40 / 66
+### 40 / 67
 
 **EN**
 
@@ -1036,7 +1044,7 @@
 
 ![40](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-40.png)
 
-### 41 / 66
+### 41 / 67
 
 **EN**
 
@@ -1062,7 +1070,7 @@
 
 ![41](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-41.png)
 
-### 42 / 66
+### 42 / 67
 
 **EN**
 
@@ -1094,7 +1102,7 @@
 
 ## Gears and wheels · Tannhjul og hjul · Шестерни и колёса · Zahnräder und Räder
 
-### 43 / 66
+### 43 / 67
 
 **EN**
 
@@ -1124,7 +1132,7 @@
 
 ![43](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-43.png)
 
-### 44 / 66
+### 44 / 67
 
 **EN**
 
@@ -1154,33 +1162,33 @@
 
 ![44](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-44.png)
 
-### 45 / 66
+### 45 / 67
 
 **EN**
 
-1. Slide a large gear onto each black axle.
+1. Slide a large gear onto each black axle, up to the beam.
 2. Slide a small gear onto the dark grey axle between them.
 
 **NB**
 
-1. Sett et stort tannhjul på hver svarte aksling.
+1. Sett et stort tannhjul på hver svart aksling, helt inn til bjelken.
 2. Sett et lite tannhjul på den mørkegrå akslingen mellom dem.
 
 **RU**
 
-1. На каждую чёрную ось наденьте большую шестерню.
+1. На каждую чёрную ось наденьте большую шестерню вплотную к балке.
 2. На тёмно-серую ось между ними наденьте маленькую шестерню.
 
 **DE**
 
-1. Setze auf jede schwarze Achse ein großes Zahnrad.
+1. Setze auf jede schwarze Achse ein großes Zahnrad, bis an den Balken.
 2. Setze auf die dunkelgraue Achse dazwischen ein kleines Zahnrad.
 
 3649-71 × 2 3648b-72 × 1
 
 ![45](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-45.png)
 
-### 46 / 66
+### 46 / 67
 
 **EN**
 
@@ -1210,7 +1218,7 @@
 
 ![46](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-46.png)
 
-### 47 / 66
+### 47 / 67
 
 **EN**
 
@@ -1232,7 +1240,7 @@
 
 ![47](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-47.png)
 
-### 48 / 66
+### 48 / 67
 
 **EN**
 
@@ -1262,7 +1270,7 @@
 
 ![48](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-48.png)
 
-### 49 / 66
+### 49 / 67
 
 **EN**
 
@@ -1292,7 +1300,7 @@
 
 ![49](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-49.png)
 
-### 50 / 66
+### 50 / 67
 
 **EN**
 
@@ -1314,7 +1322,7 @@
 
 ![50](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-50.png)
 
-### 51 / 66
+### 51 / 67
 
 **EN**
 
@@ -1340,7 +1348,7 @@
 
 ![51](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-51.png)
 
-### 52 / 66
+### 52 / 67
 
 **EN**
 
@@ -1370,7 +1378,7 @@
 
 ![52](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-52.png)
 
-### 53 / 66
+### 53 / 67
 
 **EN**
 
@@ -1392,7 +1400,7 @@
 
 ![53](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-53.png)
 
-### 54 / 66
+### 54 / 67
 
 **EN**
 
@@ -1424,67 +1432,93 @@
 
 ## Brick and cables · Kloss og kabler · Блок и кабели · Stein und Kabel
 
-### 55 / 66
+### 55 / 67
 
 **EN**
 
-1. Plug a 25 cm cable into the colour sensor first, then another into the ultrasonic sensor.
-2. Run both back between the motors. Keep the colour sensor cable underneath.
-3. Plug a 35 cm cable into each motor, latch up. Loop it forwards over the tower on that side.
+1. Plug a 25 cm cable into the colour sensor.
+2. Then plug another 25 cm cable into the ultrasonic sensor.
+3. Lay both backwards between the motors, the colour sensor cable underneath.
 
 **NB**
 
-1. Sett først en 25 cm kabel i fargesensoren og så en til i ultralydsensoren.
-2. Før begge bakover mellom motorene. Legg kabelen fra fargesensoren nederst.
-3. Sett en 35 cm kabel i hver motor med låsen opp. Før den fram over tårnet på samme side.
+1. Sett en 25 cm kabel i fargesensoren.
+2. Sett så en 25 cm kabel til i ultralydsensoren.
+3. Legg begge bakover mellom motorene, med kabelen fra fargesensoren nederst.
 
 **RU**
 
-1. Сначала подключите кабель 25 см к датчику цвета, затем второй такой же к ультразвуковому датчику.
-2. Проведите оба назад между моторами. Кабель датчика цвета положите снизу.
-3. Вставьте в каждый мотор кабель 35 см защёлкой вверх. Проведите его вперёд над башней с той же стороны.
+1. Подключите кабель 25 см к датчику цвета.
+2. Затем подключите второй кабель 25 см к ультразвуковому датчику.
+3. Проложите оба назад между моторами, кабель датчика цвета снизу.
 
 **DE**
 
-1. Stecke zuerst ein 25-cm-Kabel in den Farbsensor, dann ein zweites in den Ultraschallsensor.
-2. Führe beide zwischen den Motoren nach hinten. Das Kabel des Farbsensors liegt unten.
-3. Stecke ein 35-cm-Kabel mit der Rastnase nach oben in jeden Motor. Führe es über den Turm derselben Seite nach vorn.
+1. Stecke ein 25-cm-Kabel in den Farbsensor.
+2. Stecke dann ein zweites 25-cm-Kabel in den Ultraschallsensor.
+3. Lege beide zwischen den Motoren nach hinten, das Kabel des Farbsensors unten.
 
-11145-0 × 2 11146-0 × 2
+11145-0 × 2
 
 ![55](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-55.png)
 
-### 56 / 66
+### 56 / 67
+
+**EN**
+
+1. Plug a 35 cm cable into each motor, latch up.
+2. Loop it forwards over the tower on that side.
+
+**NB**
+
+1. Sett en 35 cm kabel i hver motor med låsen opp.
+2. Før den fram over tårnet på samme side.
+
+**RU**
+
+1. Вставьте в каждый мотор кабель 35 см защёлкой вверх.
+2. Проведите его вперёд над стойкой с той же стороны.
+
+**DE**
+
+1. Stecke ein 35-cm-Kabel mit der Rastnase nach oben in jeden Motor.
+2. Führe es über den Turm derselben Seite nach vorn.
+
+11146-0 × 2
+
+![56](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-56.png)
+
+### 57 / 67
 
 **EN**
 
 1. Fit the rechargeable battery or six AA cells in the EV3 brick.
 2. Lower it between the towers with ports 1 to 4 at the back. Keep the cables clear.
-3. The EV3 sits one hole higher than on the original robot to make room for the battery.
+3. It does not rest on anything yet. Hold it until step 59 is done.
 
 **NB**
 
 1. Sett det oppladbare batteriet eller seks AA-batterier i EV3-klossen.
 2. Senk klossen mellom tårnene med portene 1 til 4 bak. Pass på kablene.
-3. EV3-klossen sitter ett hull høyere enn på originalen for å gi plass til batteriet.
+3. Den hviler ikke på noe ennå. Hold den til trinn 59 er ferdig.
 
 **RU**
 
 1. Установите в блок EV3 аккумулятор или шесть батареек AA.
-2. Опустите блок между башнями портами 1–4 назад. Не зажмите кабели.
-3. Блок EV3 стоит на одно отверстие выше, чем в исходной модели, чтобы поместился аккумулятор.
+2. Опустите блок между стойками портами 1–4 назад. Не зажмите кабели.
+3. Он пока ни на что не опирается. Держите его, пока не закончите шаг 59.
 
 **DE**
 
 1. Setze den Akku oder sechs AA-Batterien in den EV3-Stein ein.
 2. Senke den Stein zwischen die Türme, die Anschlüsse 1 bis 4 nach hinten. Klemme keine Kabel ein.
-3. Der EV3-Stein sitzt ein Loch höher als beim Original. So hat der Akku Platz.
+3. Er liegt noch nirgends auf. Halte ihn, bis Schritt 59 fertig ist.
 
 95646c01-15 × 1
 
-![56](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-56.png)
+![57](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-57.png)
 
-### 57 / 66
+### 58 / 67
 
 **EN**
 
@@ -1493,13 +1527,13 @@
 
 **NB**
 
-1. Rett inn det midterste hullet i hver loddrette rad på EV3-klossen mot blokken ved siden av.
+1. Rett inn det midterste hullet i hver loddrett rad på EV3-klossen mot blokken ved siden av.
 2. Skyv en svart pinne med stopper gjennom hver fremre blokk og inn i EV3-klossen, lang ende først.
 
 **RU**
 
-1. Совместите среднее отверстие каждого вертикального ряда на EV3 с отверстием в соседнем блоке.
-2. Вставьте чёрный штифт с упором через каждый передний блок в EV3 длинным концом вперёд.
+1. Совместите среднее отверстие каждого вертикального ряда на EV3 с отверстием в соседнем соединителе.
+2. Вставьте чёрный штифт с упором через каждый передний соединитель в блок EV3 длинным концом вперёд.
 
 **DE**
 
@@ -1508,9 +1542,9 @@
 
 32054-0 × 2
 
-![57](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-57.png)
+![58](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-58.png)
 
-### 58 / 66
+### 59 / 67
 
 **EN**
 
@@ -1534,9 +1568,9 @@
 
 6590-71 × 2 87083-72 × 2
 
-![58](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-58.png)
+![59](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-59.png)
 
-### 59 / 66
+### 60 / 67
 
 **EN**
 
@@ -1556,9 +1590,9 @@
 
 
 
-![59](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-59.png)
+![60](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-60.png)
 
-### 60 / 66
+### 61 / 67
 
 **EN**
 
@@ -1582,11 +1616,11 @@
 
 
 
-![60](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-60.png)
+![61](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-61.png)
 
 ## Change the batteries · Bytt batterier · Замена батареек · Batterien wechseln
 
-### 61 / 66
+### 62 / 67
 
 **EN**
 
@@ -1601,7 +1635,7 @@
 **RU**
 
 1. Выключите EV3. Нажмите на защёлки и выньте все четыре штекера из блока.
-2. Оставьте другие концы на месте. Положите кабели моторов поверх башен.
+2. Оставьте другие концы на месте. Положите кабели моторов поверх стоек.
 
 **DE**
 
@@ -1610,9 +1644,9 @@
 
 
 
-![61](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-61.png)
+![62](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-62.png)
 
-### 62 / 66
+### 63 / 67
 
 **EN**
 
@@ -1632,9 +1666,9 @@
 
 
 
-![62](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-62.png)
+![63](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-63.png)
 
-### 63 / 66
+### 64 / 67
 
 **EN**
 
@@ -1654,9 +1688,9 @@
 
 
 
-![63](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-63.png)
+![64](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-64.png)
 
-### 64 / 66
+### 65 / 67
 
 **EN**
 
@@ -1684,31 +1718,35 @@
 
 
 
-![64](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-64.png)
+![65](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-65.png)
 
-### 65 / 66
+### 66 / 67
 
 **EN**
 
-1. Lower the EV3 as in step 56. Fit both pins, then the axles with their bushes as in steps 57 and 58.
+1. Lower the EV3 as in step 57 and hold it.
+2. Fit both pins, then the axles with their bushes as in steps 58 and 59.
 
 **NB**
 
-1. Senk EV3-klossen som i trinn 56. Sett inn pinnene og så akslingene med bøssingene som i trinn 57 og 58.
+1. Senk EV3-klossen som i trinn 57, og hold den.
+2. Sett inn pinnene og så akslingene med bøssingene som i trinn 58 og 59.
 
 **RU**
 
-1. Опустите блок EV3 как на шаге 56. Установите штифты, затем оси со втулками как на шагах 57 и 58.
+1. Опустите блок EV3, как на шаге 57, и держите его.
+2. Установите штифты, затем оси со втулками, как на шагах 58 и 59.
 
 **DE**
 
-1. Senke den EV3 wie in Schritt 56 ab. Setze beide Stifte und dann die Achsen mit den Buchsen wie in Schritt 57 und 58 ein.
+1. Senke den EV3 wie in Schritt 57 ab und halte ihn fest.
+2. Setze beide Stifte und dann die Achsen mit den Buchsen wie in Schritt 58 und 59 ein.
 
 
 
-![65](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-65.png)
+![66](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-66.png)
 
-### 66 / 66
+### 67 / 67
 
 **EN**
 
@@ -1736,4 +1774,4 @@
 
 
 
-![66](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-66.png)
+![67](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-67.png)
