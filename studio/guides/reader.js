@@ -926,8 +926,12 @@ function askForReport() {
   const box=el('feedback'), steps=el('stepNumber');
   const done=!el('workshop').hidden && !el('instructions').hidden && steps.selectedIndex===steps.dataset.built-1;
   box.classList.toggle('done',done);
-  if (done) el('references').before(box);
-  else el('attribution').before(box);
+  // Moving an element takes the focus from it, so a box that is in its place stays, and a moved one gets it back.
+  const next=el(done ? 'references' : 'attribution');
+  if (box.nextElementSibling===next) return;
+  const focused=box.contains(document.activeElement) && document.activeElement;
+  next.before(box);
+  if (focused) focused.focus({preventScroll:true});
 }
 function about(steps) {
   const whole=section===guide, own=supplements[section];
