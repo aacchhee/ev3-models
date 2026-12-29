@@ -34,7 +34,7 @@ class Drawings(leads.Robot):
         self.library.cords[f"cord-{name}.dat"] = surface(rings)
         return [f"cord-{name}", 72 if pale else self.colour(name), list(map(float, shift)), [1, 0, 0, 0, 1, 0, 0, 0, 1]]
 
-    def open_sockets(self, sockets, eye, off):
+    def open_sockets(self, sockets, eye, off, folder=None):
         """A close-up of sockets, with each plug in front of its own one."""
         rows, arrows, tags, area, seen = [], [], {}, [], set()
         for where in sockets:
@@ -62,7 +62,8 @@ class Drawings(leads.Robot):
         height = max(np.ptp(along)+30, width/1.4)
         middle = (across.min()+across.max())/2*right + (along.min()+along.max())/2*up + area.mean(0) @ front*front
         focus = [(middle + x*width/2*right + y*height/2*up).tolist() for x in (-1, 1) for y in (-1, 1)]
-        return [str(OUT / f"{OUT.name}.png"), eye, rows, len(seen), True, arrows, False, [], focus, 560, tags]
+        folder = folder or OUT
+        return [str(folder / f"{folder.name}.png"), eye, rows, len(seen), True, arrows, False, [], focus, 560, tags]
 
     def open_brick(self, job):
         """The EV3 brick for AA batteries with its lid taken off."""
@@ -117,6 +118,35 @@ def annotate(pixels, labels):
         pen.rounded_rectangle([x-half, y-half, x+half, y+half], radius=half//2, fill=INK[annotate.colours[key]], outline="white", width=2)
         pen.text((x, y), key, font=font, anchor="mm", fill="white")
     return np.asarray(image)
+
+
+def socket_panels(book, parts, source, folder, wanted):
+    """Use stable part IDs to draw the same socket details as the legacy plans."""
+    class Panels(Drawings):
+        def __init__(self):
+            self.parts, self.cords = parts, {}
+            self.book = {"leads": {
+                key: {"from": first, "to": last, "colour": book["routes"][key]["colour"]}
+                for key, (first, last) in book["sockets"].items()}}
+
+        def cord(self, name, rings, plugs):
+            self.cords[f"cord-{name}.dat"] = list(leads.drawn(rings, plugs))
+            return [f"cord-{name}", self.colour(name), [0, 0, 0], np.eye(3).ravel().tolist()]
+
+    show = Panels()
+    panels = [(step, show.open_sockets(sockets, eye, bool(step.get("off")), folder))
+              for n, step in enumerate(book["steps"], 1) if n in wanted
+              for sockets, eye in step.get("sockets", [])]
+    if not panels:
+        return
+    data = json.loads(source.read_bytes())
+    source.write_text(json.dumps({**data, **show.cords}), encoding="utf8")
+    annotate.colours = {key: route["colour"] for key, route in show.book["leads"].items()}
+    for step, task in panels:
+        task[0] = str(folder / source.name.replace("-cad.json", ".png"))
+        labels = build.render([task], source)[0]["labels"]
+        step.setdefault("panels", []).append(annotate(build.read(Path(task[0]))[0], labels))
+        Path(task[0]).unlink()
 
 
 def main():
