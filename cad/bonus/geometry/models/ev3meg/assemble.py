@@ -1149,7 +1149,7 @@ Trykk en tredje bøyd bjelke på fra denne siden: den lange armen på de to lang
 Drücke einen dritten gebogenen Träger auf die vordere Seite: den langen Arm auf die zwei langen blauen Stifte, den kurzen Arm auf die 3L-Achse. Beide äußeren Halsträger sehen gleich aus.
 """, True)
 turns[:] = neck
-way(-100)
+way(-60)
 put(32271,black,-1,-15,-3,'yXz')
 turns.clear()
 stage(80, 80, FRONT, """
@@ -1169,7 +1169,7 @@ Trykk stolpen på den nærmeste halsbjelken, i de to hullene bak bøyen. Den rø
 Вставьте стойку в ближнюю балку шеи, в два отверстия за изгибом. Красный соединитель при этом надевается на ось первой стойки.
 Drücke die Stütze an den vorderen Halsträger, in die zwei Löcher hinter dem Knick. Der rote Verbinder nimmt dabei die Achse der ersten Stütze auf.
 """, True)
-dock(-100)
+dock(-60)
 stage(81, 81, FRONT, """
 Press a 13L beam from below onto the two long blue pins and the black pin, holes 3, 7 and 11. Push a red pin with stop from above into holes 2 and 12.
 Trykk en 13L-bjelke nedenfra på de to lange blå pinnene og den svarte pinnen, hull 3, 7 og 11. Skyv en rød pinne med stopp ovenfra inn i hull 2 og 12.
@@ -1705,7 +1705,7 @@ again(globals(), 97, [-0.66, 0.37, 0.66], close=65)
 again(globals(), 98, [-0.42, -0.17, 0.89], close=65)
 again(globals(), 100, [0.35, -0.57, 0.74], close=65)
 again(globals(), 102, [-.66, .37, .66], close=65)
-again(globals(), 106, [0.47, -0.57, 0.67], close=65)
+again(globals(), 106, [.53, .37, .76], close=65)
 again(globals(), 108, [-.67, -.74, -.06], close=65)
 again(globals(), 111, [0.39, 0.37, 0.84], close=65)
 again(globals(), 112, [0.39, 0.37, 0.84], close=65)
@@ -1858,7 +1858,7 @@ LEADS = {
 }
 
 # Look along the shaft and at the far shoulder before pressing the frame home.
-again(globals(), 104, [-.92, -.37, .08], close=65)
+again(globals(), 104, [-.82, -.57, -.07], close=65)
 again(globals(), 108, [.67, -.74, -.06], close=65)
 
 # Look up at the sensor plugs and down at the motor latches.
@@ -1870,3 +1870,16 @@ CLOSE.update({'154': 70, '154a': 70})
 # Show the second gear's cross under the 7L beam, isolating the socket and axle.
 DETAILS[37] = [([.8, -.82, .4], [83], 85, 86)]
 PULL["37a"] = [([86], (0, -110, 0))]
+
+# Show the sensor ports without the crossbeam in front of the latches.
+for n in (115, 153):
+    eye = [-.3, 1, .18] if n == 115 else [.11, 1, -.56]
+    DETAILS[n] = [(eye, [190, 247, 272], 273, 273)]
+    CLOSE[f"{n}a"] = 58
+
+# The infrared sensor hides the three motor latches in the overall view.
+DETAILS[152] = [([.1, -1, .45], [42, 108, 194, 272], 273, 273)]
+CLOSE["152a"] = 65
+again(globals(), 81, [.6, -1, -.2], close=55)
+STEPS[105] = (*STEPS[105][:4], [-.33, -.88, .33])
+STEPS[103] = (*STEPS[103][:4], [-.82, -.57, -.07])

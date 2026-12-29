@@ -783,7 +783,8 @@
     "Вставьте кабель 25 см в датчик цвета сверху.\nПроложите его назад над серыми рамами, другой конец пока оставьте свободным.",
     "Stecke ein 25-cm-Kabel oben in den Farbsensor.\nLege es nach hinten über die grauen Rahmen und lass das andere Ende vorerst frei."
    ],
-   "parts": "11145-0:1"
+   "parts": "11145-0:1",
+   "detail": 1
   },
   {
    "text": [
@@ -1106,7 +1107,8 @@
     "Приподнимите переднюю часть модели.\nПодключите датчик цвета к порту 3, а ИК-датчик к порту 4.",
     "Hebe die Vorderseite an.\nSchließe den Farbsensor an Anschluss 3 und den Infrarotsensor an Anschluss 4 an."
    ],
-   "parts": ""
+   "parts": "",
+   "detail": 1
   },
   {
    "text": [
@@ -1461,6 +1463,7 @@
     "Schalte den EV3 aus.\nDrücke die Rastnasen und ziehe oben A, B und C ab."
    ],
    "parts": "",
+   "detail": 1,
    "optional": 1
   },
   {
@@ -1471,6 +1474,7 @@
     "Hebe die Vorderseite an.\nZiehe 3 und 4 am EV3 ab."
    ],
    "parts": "",
+   "detail": 1,
    "optional": 1
   },
   {

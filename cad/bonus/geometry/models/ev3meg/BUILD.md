@@ -1246,6 +1246,8 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![EV3MEG · 81](steps/ev3meg-81.png)
 
+![EV3MEG · 81a](steps/ev3meg-81a.png)
+
 ## 82 / 156
 
 [PDF 64](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=64) · 1 × `32184:4` · 2 × `4519:71` · 1 × `99455:15`
@@ -1773,6 +1775,8 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 **DE** · Hebe die Vorderseite an. Schließe den Farbsensor an Anschluss 3 und den Infrarotsensor an Anschluss 4 an.
 
 ![EV3MEG · 115](steps/ev3meg-115.png)
+
+![EV3MEG · 115a](steps/ev3meg-115a.png)
 
 ## 116 / 156
 
@@ -2334,6 +2338,8 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![EV3MEG · 152](steps/ev3meg-152.png)
 
+![EV3MEG · 152a](steps/ev3meg-152a.png)
+
 ## 153 / 156
 
 [PDF 118](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=118)
@@ -2347,6 +2353,8 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 **DE** · Hebe die Vorderseite an. Ziehe 3 und 4 am EV3 ab.
 
 ![EV3MEG · 153](steps/ev3meg-153.png)
+
+![EV3MEG · 153a](steps/ev3meg-153a.png)
 
 ## 154 / 156
 

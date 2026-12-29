@@ -1589,7 +1589,8 @@
     "25 cm": 1
    },
    "pictures": [
-    "steps/ev3meg-81.png"
+    "steps/ev3meg-81.png",
+    "steps/ev3meg-81a.png"
    ]
   },
   {
@@ -2239,7 +2240,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3meg-115.png"
+    "steps/ev3meg-115.png",
+    "steps/ev3meg-115a.png"
    ]
   },
   {
@@ -2952,7 +2954,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3meg-152.png"
+    "steps/ev3meg-152.png",
+    "steps/ev3meg-152a.png"
    ],
    "optional": 1
   },
@@ -2969,7 +2972,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3meg-153.png"
+    "steps/ev3meg-153.png",
+    "steps/ev3meg-153a.png"
    ],
    "optional": 1
   },
