@@ -7,7 +7,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 GUIDES = ROOT / "studio/guides"
 URL = "https://github.com/aacchhee/ev3-models"
-STATES = {"illustrated": "Illustrated", "incomplete": "Red · incomplete steps",
+STATES = {"illustrated": "Illustrated", "incomplete": "Original guide only",
           "work-in-progress": "Work in progress", "candidate": "Candidate"}
 
 
@@ -61,7 +61,7 @@ def vehicle_steps(source, guide):
         elif line.startswith("  text: "):
             reason = line.split(": ", 1)[1]
         elif line.startswith("  models: ") and robot in line.partition("[")[2].partition("]")[0].split(", "):
-            mark = {"red": "🔴", "yellow": "🟡", "green": "🟢"}[colour]
+            mark = {"red": "🔴", "yellow": "🟡", "green": "🟢", "white": "⚪"}[colour]
             reasons = json.loads(reason)
             break
     else:

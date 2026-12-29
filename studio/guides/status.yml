@@ -1,28 +1,26 @@
 # One reason per profile ID, even when several versions use the same guide.
 # See BUILDING-GUIDE-RULES.md, section 4. Use the current version's evidence.
-# Green requires exact manual agreement or a successful real build from these steps.
-# Yellow requires our complete, error-free, independently checked steps and no build yet.
-# Otherwise use red. Translations are en, nb, ru and de.
-author:
-  colour: green
-  text: ["These are the author's own pages, with our short notes.", "Dette er forfatterens egne sider med korte notater fra oss.", "Это страницы самого автора с нашими короткими подсказками.", "Das sind die Seiten des Autors mit kurzen Hinweisen von uns."]
-  models: [homi3, simple-sugo, porter]
-redrawn:
-  colour: green
-  text: ["Our drawings follow the author's guide and 3D model.", "Tegningene våre følger forfatterens veiledning og 3D-modell.", "Наши рисунки повторяют инструкцию и 3D-модель автора.", "Unsere Zeichnungen folgen der Anleitung und dem 3D-Modell des Autors."]
-  models: []
-lego-pages:
-  colour: green
-  text: ["We redrew LEGO's guide page by page in small steps, and a second check found no errors.", "Vi har tegnet LEGOs veiledning på nytt, side for side i små trinn. En ny kontroll fant ingen feil.", "Мы перерисовали инструкцию LEGO страница за страницей, маленькими шагами. Повторная проверка ошибок не нашла.", "Wir haben die Anleitung von LEGO Seite für Seite in kleinen Schritten neu gezeichnet. Eine zweite Prüfung fand keine Fehler."]
-  models: []
-author-pages:
-  colour: green
-  text: ["We drew the author's guide again in small steps. A second check found no errors.", "Vi har tegnet forfatterens veiledning på nytt i små trinn. En ny kontroll fant ingen feil.", "Мы перерисовали инструкцию автора маленькими шагами. Повторная проверка ошибок не нашла.", "Wir haben die Anleitung des Autors in kleinen Schritten neu gezeichnet. Eine zweite Prüfung fand keine Fehler."]
-  models: []
+# green: somebody built this version with real bricks from these steps. An official guide alone is not enough.
+# yellow: our complete, error-free, independently checked steps. Nobody has built this version from them yet.
+# red: there are steps, but checks or fixes remain. The text says which.
+# white: we have a program. People build from LEGO's or the author's own guide.
+# Translations are en, nb, ru and de.
 built:
   colour: green
   text: ["Somebody has built this model with these steps.", "Noen har bygd denne modellen med disse trinnene.", "Эту модель уже собрали по этим шагам.", "Dieses Modell wurde mit diesen Schritten schon gebaut."]
   models: [simple-sugo-standard, bobb3e]
+redrawn:
+  colour: yellow
+  text: ["Our drawings follow the author's guide and 3D model. Nobody has built this version from them yet.", "Tegningene våre følger forfatterens veiledning og 3D-modell. Ingen har bygd denne versjonen etter dem ennå.", "Наши рисунки повторяют инструкцию и 3D-модель автора. По ним ещё никто не собирал эту версию.", "Unsere Zeichnungen folgen der Anleitung und dem 3D-Modell des Autors. Noch hat niemand diese Version danach gebaut."]
+  models: []
+lego-pages:
+  colour: yellow
+  text: ["We redrew LEGO's guide page by page in small steps, and an independent check passed. Nobody has built this version from our drawings yet.", "Vi har tegnet LEGOs veiledning på nytt, side for side i små trinn, og en uavhengig kontroll er bestått. Ingen har bygd denne versjonen etter tegningene våre ennå.", "Мы перерисовали инструкцию LEGO страница за страницей, маленькими шагами. Независимая проверка пройдена. По нашим рисункам ещё никто не собирал эту версию.", "Wir haben die Anleitung von LEGO Seite für Seite in kleinen Schritten neu gezeichnet, und eine unabhängige Prüfung ist bestanden. Noch hat niemand diese Version nach unseren Zeichnungen gebaut."]
+  models: []
+author-pages:
+  colour: yellow
+  text: ["We drew the author's guide again in small steps, and an independent check passed. Nobody has built this version from our drawings yet.", "Vi har tegnet forfatterens veiledning på nytt i små trinn, og en uavhengig kontroll er bestått. Ingen har bygd denne versjonen etter tegningene våre ennå.", "Мы перерисовали инструкцию автора маленькими шагами. Независимая проверка пройдена. По нашим рисункам ещё никто не собирал эту версию.", "Wir haben die Anleitung des Autors in kleinen Schritten neu gezeichnet, und eine unabhängige Prüfung ist bestanden. Noch hat niemand diese Version nach unseren Zeichnungen gebaut."]
+  models: []
 checked:
   colour: yellow
   text: ["Our instructions are complete and passed all checks and independent reviews. Nobody has built this version from them yet.", "Veiledningen vår er komplett og har bestått alle kontroller og uavhengige gjennomganger. Ingen har bygd denne versjonen etter den ennå.", "Наша инструкция полная и прошла все проверки, включая независимую. По ней ещё никто не собирал эту версию.", "Unsere Anleitung ist vollständig und hat alle Prüfungen einschließlich der unabhängigen Begutachtung bestanden. Noch hat niemand diese Version danach gebaut."]
@@ -38,22 +36,10 @@ raised:
 review-pending:
   colour: red
   text: ["We still need to verify all the steps in this version.", "Vi må fortsatt kontrollere alle trinnene i denne versjonen.", "Проверка всех шагов этой версии ещё не завершена.", "Die Prüfung aller Schritte dieser Version ist noch nicht abgeschlossen."]
-  models: [nxt-camp-bot, four-wheel-sumo, cyberbot, nxtbot, seesaw, nxt-driving-base, im-possible-too, rac3r, robodoz3r]
+  models: [rac3r, robodoz3r, nxt-camp-bot, four-wheel-sumo, cyberbot, nxtbot, seesaw, nxt-driving-base, im-possible-too]
 mistakes:
   colour: red
   text: ["Our check found mistakes in our drawings or texts. Follow the author's own pages until the next version.", "Kontrollen vår fant feil i tegningene eller tekstene våre. Følg forfatterens egne sider til neste versjon.", "При проверке нашлись ошибки в наших рисунках или текстах. До следующей версии собирайте по страницам автора.", "Unsere Kontrolle fand Fehler in unseren Zeichnungen oder Texten. Folge bis zur nächsten Version den Seiten des Autors."]
-  models: []
-finished:
-  colour: red
-  text: ["The pictures show only the finished robot. Drawings of each step are coming.", "Bildene viser bare den ferdige roboten. Tegninger av hvert trinn kommer.", "На рисунках пока только готовый робот. Рисунки каждого шага появятся позже.", "Die Bilder zeigen nur den fertigen Roboter. Zeichnungen für jeden Schritt folgen."]
-  models: []
-photos:
-  colour: red
-  text: ["Some joints are hard to see in the author's photos.", "Noen koblinger er vanskelige å se på forfatterens bilder.", "На фотографиях автора видны не все соединения.", "Einige Verbindungen sind auf den Fotos des Autors schwer zu erkennen."]
-  models: [driving-bas3, nxt-rov3r, roost3r, east3r-bunny]
-picture:
-  colour: red
-  text: ["Our 3D picture is not fully checked. Build from LEGO's own guide.", "3D-bildet vårt er ikke ferdig kontrollert. Bygg etter LEGOs egen veiledning.", "Наш 3D-рисунок проверен не полностью. Собирайте по инструкции LEGO.", "Unser 3D-Bild ist noch nicht ganz geprüft. Baue nach der Anleitung von LEGO."]
   models: []
 lego:
   colour: red
@@ -79,7 +65,23 @@ small:
   colour: red
   text: ["We checked this design. A few texts or fastenings still need small fixes.", "Vi har kontrollert denne konstruksjonen. Noen tekster eller fester trenger fortsatt små rettelser.", "Мы проверили эту конструкцию. Осталось немного исправить тексты или крепления.", "Wir haben diese Konstruktion geprüft. Einige Texte oder Befestigungen brauchen noch kleine Korrekturen."]
   models: []
+author:
+  colour: white
+  text: ["These are the author's own pages, with our short notes.", "Dette er forfatterens egne sider med korte notater fra oss.", "Это страницы самого автора с нашими короткими подсказками.", "Das sind die Seiten des Autors mit kurzen Hinweisen von uns."]
+  models: [homi3, simple-sugo, porter]
+finished:
+  colour: white
+  text: ["The pictures show only the finished robot. Drawings of each step are coming.", "Bildene viser bare den ferdige roboten. Tegninger av hvert trinn kommer.", "На рисунках пока только готовый робот. Рисунки каждого шага появятся позже.", "Die Bilder zeigen nur den fertigen Roboter. Zeichnungen für jeden Schritt folgen."]
+  models: []
+photos:
+  colour: white
+  text: ["Some joints are hard to see in the author's photos.", "Noen koblinger er vanskelige å se på forfatterens bilder.", "На фотографиях автора видны не все соединения.", "Einige Verbindungen sind auf den Fotos des Autors schwer zu erkennen."]
+  models: [driving-bas3, nxt-rov3r, roost3r, east3r-bunny]
+picture:
+  colour: white
+  text: ["Our 3D picture is not fully checked. Build from LEGO's own guide.", "3D-bildet vårt er ikke ferdig kontrollert. Bygg etter LEGOs egen veiledning.", "Наш 3D-рисунок проверен не полностью. Собирайте по инструкции LEGO.", "Unser 3D-Bild ist noch nicht ganz geprüft. Baue nach der Anleitung von LEGO."]
+  models: []
 incomplete:
-  colour: red
-  text: ["The Python API is available. Our building steps are incomplete. Use the original instructions.", "Python-API-et er tilgjengelig. Byggetrinnene våre er ufullstendige. Bruk originalveiledningen.", "Python API доступен. Наши шаги сборки пока неполные. Используйте инструкцию автора.", "Die Python-API ist verfügbar. Unsere Bauanleitung ist noch unvollständig. Bitte verwende die Originalanleitung."]
+  colour: white
+  text: ["We have a program for this robot, but no building steps of our own. Build it from the original guide.", "Vi har et program til denne roboten, men ingen egne byggetrinn. Bygg den etter originalveiledningen.", "У нас есть программа для этого робота, но нет своих шагов сборки. Собирайте по оригинальной инструкции.", "Wir haben ein Programm für diesen Roboter, aber keine eigenen Bauschritte. Baue ihn nach der Originalanleitung."]
   models: [balanc3r, balanc3r-remote, dinor3x, domabot, egg-decorator, el3ctric-guitar, ev3d4, ev3meg, ev3rstorm, explor3r, explor3r-remote, gripp3r, kraz3, mr-b3am, r3ptar, sh3ll-game, spik3r, wack3m]

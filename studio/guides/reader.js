@@ -125,8 +125,10 @@ const pagesFor = key=>sheets.get(key) || bundled.get(key) || book?.sections.get(
 const hasPictures = key=>book?.keys.has(key) || sheets.has(key) || bundled.has(key) || !!supplements[key]?.cover || !!supplements[key]?.own;
 // A shared drawing can cover versions with different checks and build reports.
 const colourOf=id=>reasons[status[id]].colour;
-const markOf=id=>t(status[id]==='built' ? 'realBuild' : colourOf(id)==='green' ? 'official' : colourOf(id));
-const rank=id=>({green:2, yellow:1, red:0})[colourOf(id)];
+const markOf=id=>t(colourOf(id));
+// The four marks, best first.
+const COLOURS=['green','yellow','red','white'];
+const rank=id=>-COLOURS.indexOf(colourOf(id));
 function versionMark(id,withText=false) {
   const mark=node('span',withText ? markOf(id) : '');
   mark.className='mark';
@@ -672,6 +674,7 @@ function showCourse() {
   el('workshop').hidden = !course;
   el('toSteps').hidden = !course;
   showCredits(course);
+  askForReport();
   if (!course) return;
   // Translate a step only when it is shown. Chapter names also appear in the navigation.
   for (const item of courses.values()) {
@@ -739,6 +742,7 @@ function showCourse() {
     closePages();
     el('about').hidden=false;
     el('workshop').hidden=true;
+    askForReport();
     el('guideWiring').open=false;
     for (const button of buttons) button.removeAttribute('aria-current');
     start.setAttribute('aria-current','step');
@@ -774,6 +778,7 @@ function showCourse() {
       if (s.parentElement.hidden!==hide) s.parentElement.hidden=hide;
     }
     select.selectedIndex=position;
+    askForReport();
     el('stepNext').disabled=position===route.length-1;
     const page=Number(step.dataset.page);
     sourceLink(page,step.dataset.extraPages);
@@ -916,6 +921,14 @@ function fitCloseUps(strip) {
   closeUpRoom=new ResizeObserver(fit);
   closeUpRoom.observe(strip);
 }
+// The question stands at the last building step, where the robot is finished. Elsewhere it waits below the guide.
+function askForReport() {
+  const box=el('feedback'), steps=el('stepNumber');
+  const done=!el('workshop').hidden && !el('instructions').hidden && steps.selectedIndex===steps.dataset.built-1;
+  box.classList.toggle('done',done);
+  if (done) el('references').before(box);
+  else el('attribution').before(box);
+}
 function about(steps) {
   const whole=section===guide, own=supplements[section];
   const shown=whole || own?.own || own?.cover ? section : guide;
@@ -923,7 +936,10 @@ function about(steps) {
   if (old?.src.startsWith('blob:')) URL.revokeObjectURL(old.src);
   el('portrait').replaceChildren(...(hasPictures(shown) ? [cataloguePicture(shown,whole && version)] : []));
   const facts=[whole && levels[guide] && t('level-'+levels[guide].level), t('steps').replace('#',steps), kitLabel(version)].filter(Boolean);
-  el('facts').replaceChildren(node('span',facts.join(' · ')),versionMark(version,true));
+  const unchecked=colourOf(version)==='red';
+  el('facts').replaceChildren(node('span',facts.join(' · ')),...unchecked ? [] : [versionMark(version,true)]);
+  el('unchecked').hidden=!unchecked;
+  el('unchecked').textContent=t('unchecked');
   const rows=whole && (overviews[version] || overviews[guide]) || [];
   el('abilities').hidden=!rows.length;
   el('abilitiesTitle').textContent=t('abilities');
@@ -976,6 +992,8 @@ const filters=['kit','level','colour'].map(el);
 // Keep the precise part on each card and group it with the matching set's extras.
 const setFilter=kit=>kit.replace(/-colour$/, '-plus');
 const kitLabel=id=>sets[id]?.map(kit=>t('short-'+kit)).join(' / ');
+// Without a checked parts list, the set number of the original guide has to do.
+const setOf=p=>kitLabel(p.id) || (/^\d+$/.test(p.kit) ? 'LEGO '+p.kit : '');
 // One card: the robot, how hard it is and which set it takes. The mark says how sure we are of the guide.
 function card(item,fitting) {
   const shown=fitting.guide || item.id, ready=hasPictures(shown);
@@ -986,9 +1004,8 @@ function card(item,fitting) {
   title.append(node('b',profileName(item.profiles[0])),versionMark(fitting.id));
   if (ready) button.append(cataloguePicture(shown));
   button.append(title);
-  const set=kitLabel(fitting.id);
-  button.append(node('small',status[fitting.id]==='incomplete' ? t('partial') :
-    [levels[shown] && t('level-'+levels[shown].level),set].filter(Boolean).join(' · ')));
+  const set=setOf(fitting);
+  button.append(node('small',[levels[shown] && t('level-'+levels[shown].level),set].filter(Boolean).join(' · ')));
   button.onclick=()=>{
     selected=item;
     version=fitting.id;
@@ -1021,7 +1038,7 @@ function drawCards() {
       (!level || levels[p.guide || item.id]?.level===level) && (!colour || colourOf(p.id)===colour))
       .sort((a,b)=>rank(b.id)-rank(a.id))[0];
     if (!fitting) continue;
-    const words=[item.group,item.author,introductions[item.id].summary[locale],introductions[item.id].summary[0],kinds[kindOf[item.id]].name[locale],...item.profiles.flatMap(p=>
+    const words=[item.group,item.author,introductions[item.id].summary[locale],introductions[item.id].summary[0],kinds[kindOf[item.id]].name[locale],search[item.id],...item.profiles.flatMap(p=>
       [p.name,profileName(p),...(variants[p.id]?.name || []),p.id,p.lesson,p.kit,...Object.values(p.ports).map(t)])].join(' ').toLowerCase();
     if (!term.every(w=>words.includes(w))) continue;
     found[kindOf[item.id]].cards.push([item,fitting]);
@@ -1092,6 +1109,7 @@ function selectTab(active) {
     el(tab.getAttribute('aria-controls')).hidden=tab!==active;
   }
   el('chapters').hidden=active!==el('buildTab');
+  askForReport();
   if (active===el('buildTab')) revealChapter();
 }
 for (const tab of tabs) {
@@ -1225,15 +1243,15 @@ function introduction(id) {
     return li;
   }));
 }
-// A yellow or red guide asks for the one thing we cannot do here: somebody building it.
+// Every guide asks for the one thing we cannot do here: somebody building it. A proven one can still have a fault.
 function sure() {
   const reason=reasons[status[version]];
   el('sure').hidden=!reason;
-  el('feedback').hidden=!reason || reason.colour==='green';
   if (!reason) return;
   el('statusLabel').textContent=markOf(version);
   el('mark').dataset.colour=reason.colour;
   el('why').textContent=reason.text[locale];
+  el('finished').textContent=t('finished');
   el('builtIt').textContent=t('builtIt');
   el('problem').textContent=t('problem');
 }
@@ -1359,6 +1377,7 @@ function turn(n) {
   el('pages').textContent = '/ '+pages.length;
   el('prev').disabled = current===1;
   el('next').disabled = current===pages.length;
+  askForReport();
   try {localStorage.setItem('guide-page-'+section,current);} catch {}
 }
 function translate() {
@@ -1402,7 +1421,7 @@ function translate() {
   options('level',[['',t('level')],...['easy','medium','hard'].map(level=>[level,t('level-'+level)])],el('level').value);
   options('kit',[['',t('kit')],...['core','core-plus','home','home-plus','two','more'].map(set=>[set,t('set-'+set)])],el('kit').value);
   el('colour').setAttribute('aria-label',t('colours'));
-  options('colour',[['',t('checked')],...['green','yellow','red'].map(c=>[c,t(c)])],el('colour').value);
+  options('colour',[['',t('checked')],...COLOURS.map(c=>[c,t(c)])],el('colour').value);
   // Do not recreate hidden cards and re-request their pictures while reading.
   if (!selected) drawCards();
   else {

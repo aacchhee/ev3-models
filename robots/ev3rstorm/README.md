@@ -1,6 +1,6 @@
 # EV3RSTORM
 
-Red · incomplete steps
+Original guide only
 
 [LDraw model](../../cad/rovers/geometry/models/ev3rstorm/model.ldr)
 

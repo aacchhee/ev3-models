@@ -1,6 +1,6 @@
 # WACK3M
 
-Red · incomplete steps
+Original guide only
 
 [LDraw model](../../cad/bonus/geometry/models/wack3m/model.ldr)
 

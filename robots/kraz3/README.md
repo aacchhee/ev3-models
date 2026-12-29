@@ -1,6 +1,6 @@
 # KRAZ3
 
-Red · incomplete steps
+Original guide only
 
 [LDraw model](../../cad/kraz3/geometry/models/kraz3/model.ldr)
 

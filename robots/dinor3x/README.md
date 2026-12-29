@@ -1,6 +1,6 @@
 # DINOR3X
 
-Red · incomplete steps
+Original guide only
 
 [LDraw model](../../cad/dinor3x/geometry/models/dinor3x/model.ldr)
 

@@ -1,6 +1,6 @@
 # EV3D4
 
-Red · incomplete steps
+Original guide only
 
 [LDraw model](../../cad/ev3d4/geometry/models/ev3d4/model.ldr)
 

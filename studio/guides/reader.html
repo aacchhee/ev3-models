@@ -78,6 +78,7 @@
     <div id="aboutText">
       <p id="summary"></p>
       <p id="facts"></p>
+      <p id="unchecked" hidden></p>
       <section id="abilities" hidden aria-labelledby="abilitiesTitle"><h2 id="abilitiesTitle"></h2><ul id="features"></ul></section>
       <section id="needs" hidden aria-labelledby="needsTitle"><h2 id="needsTitle"></h2><div id="partsList"></div></section>
     </div>
@@ -136,6 +137,11 @@
       <p id="partSets"></p>
     </div>
   </dialog>
+  <section id="feedback" aria-labelledby="finished">
+    <h2 id="finished"></h2>
+    <button id="builtIt" type="button" aria-haspopup="dialog"></button>
+    <button id="problem" type="button" aria-haspopup="dialog"></button>
+  </section>
   <aside id="attribution">
     <span id="credits"><span id="creditText"></span><a id="link" class="source" target="_blank" rel="noopener noreferrer"></a><span id="changes"></span><span id="sourcePages"></span></span>
     <a id="licence" href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC-SA 4.0</a>
@@ -151,10 +157,6 @@
       </svg>
     </a>
   </aside>
-  <footer id="feedback" hidden>
-    <button id="builtIt" type="button" aria-haspopup="dialog"></button>
-    <button id="problem" type="button" aria-haspopup="dialog"></button>
-  </footer>
 </section>
 </main>
 <script>/*DATA*/</script>

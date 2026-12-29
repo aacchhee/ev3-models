@@ -1,6 +1,6 @@
 # EL3CTRIC GUITAR
 
-Red · incomplete steps
+Original guide only
 
 [LDraw model](../../cad/mechanisms/geometry/models/el3ctric-guitar/model.ldr)
 

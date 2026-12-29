@@ -1,6 +1,6 @@
 # R3PTAR
 
-Red · incomplete steps
+Original guide only
 
 [LDraw model](../../cad/rovers/geometry/models/r3ptar/model.ldr)
 

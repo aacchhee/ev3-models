@@ -1,6 +1,6 @@
 # BALANC3R
 
-Red · incomplete steps
+Original guide only
 
 [LDraw model](../../cad/projects/geometry/models/balanc3r/model.ldr)
 

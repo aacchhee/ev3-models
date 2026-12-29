@@ -1,6 +1,6 @@
 # SPIK3R
 
-Red · incomplete steps
+Original guide only
 
 [LDraw model](../../cad/rovers/geometry/models/spik3r/model.ldr)
 

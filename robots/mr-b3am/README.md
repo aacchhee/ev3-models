@@ -1,6 +1,6 @@
 # MR B3AM
 
-Red · incomplete steps
+Original guide only
 
 [LDraw model](../../cad/bonus/geometry/models/mr-b3am/model.ldr)
 

@@ -1,6 +1,6 @@
 # Egg Decorator
 
-Red · incomplete steps
+Original guide only
 
 [LDraw model](../../cad/mechanisms/geometry/models/egg-decorator/model.ldr)
 

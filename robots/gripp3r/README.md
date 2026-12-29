@@ -1,6 +1,6 @@
 # GRIPP3R
 
-Red · incomplete steps
+Original guide only
 
 [LDraw model](../../cad/rovers/geometry/models/gripp3r/model.ldr)
 

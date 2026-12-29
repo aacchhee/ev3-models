@@ -1,6 +1,6 @@
 # DomaBot
 
-Red · incomplete steps
+Original guide only
 
 [LDraw model](../../cad/projects/geometry/models/domabot/model.ldr)
 

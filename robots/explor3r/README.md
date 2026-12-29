@@ -1,6 +1,6 @@
 # EXPLOR3R
 
-Red · incomplete steps
+Original guide only
 
 [LDraw model](../../cad/projects/geometry/models/explor3r/model.ldr)
 

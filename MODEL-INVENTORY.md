@@ -4,7 +4,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 
 | Robot | Instructions | CAD |
 |---|---|---|
-| [BALANC3R](robots/balanc3r) | Red · incomplete steps | [LDraw](cad/projects/geometry/models/balanc3r/model.ldr) |
+| [BALANC3R](robots/balanc3r) | Original guide only | [LDraw](cad/projects/geometry/models/balanc3r/model.ldr) |
 | [Ball Caster Rover](robots/ball-caster-rover) | Work in progress | [LDraw](cad/rovers/geometry/models/fll-370/model.ldr) |
 | [Ball Ramp Carrier](robots/ball-ramp-carrier) | Work in progress | [LDraw](cad/machines/geometry/models/fll-17/model.ldr) |
 | [Bevel-wing Bird](robots/bevel-wing-bird) | Work in progress | [LDraw](cad/animals/geometry/models/fll-646/model.ldr) |
@@ -18,44 +18,44 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Curve Gauge](robots/curve-gauge) | Work in progress | [LDraw](cad/chassis/geometry/models/fll-757/model.ldr) |
 | [CyberBot](robots/cyberbot) | Illustrated | [LDraw](cad/lessons/geometry/models/cyberbot/model.ldr) |
 | [Desert Walker](robots/desert-walker) | Work in progress | [LDraw](cad/animals/geometry/models/fll-416/model.ldr) |
-| [DINOR3X](robots/dinor3x) | Red · incomplete steps | [LDraw](cad/dinor3x/geometry/models/dinor3x/model.ldr) |
+| [DINOR3X](robots/dinor3x) | Original guide only | [LDraw](cad/dinor3x/geometry/models/dinor3x/model.ldr) |
 | [Discovery](robots/discovery) | Illustrated | [LDraw](cad/lessons/geometry/models/discovery/assembly.ldr) |
-| [DomaBot](robots/domabot) | Red · incomplete steps | [LDraw](cad/projects/geometry/models/domabot/model.ldr) |
+| [DomaBot](robots/domabot) | Original guide only | [LDraw](cad/projects/geometry/models/domabot/model.ldr) |
 | [Driving Bas3](robots/driving-bas3) | Illustrated | [LDraw](cad/classroom/geometry/models/driving-bas3/model.ldr) |
 | [DroidBot 2.0](robots/droidbot-2) | Illustrated | [LDraw](cad/classroom/geometry/models/droidbot-2/model.ldr) |
 | [DroidBot Jr](robots/droidbot-jr) | Illustrated | [LDraw](cad/lessons/geometry/models/droidbot-jr/model.ldr) |
 | [DroidBot Model C](robots/droidbot-model-c) | Candidate | [LDraw](cad/licensed/geometry/models/droidbot-model-c/model.ldr) |
 | [Dual-colour pen plotter](robots/hss-dual-colour-plotter) | Candidate | [LDraw](cad/licensed/geometry/models/hss-dual-colour-plotter/model.ldr) |
 | [East3r Bunny](robots/east3r-bunny) | Illustrated | [LDraw](cad/classroom/geometry/models/east3r-bunny/model.ldr) |
-| [Egg Decorator](robots/egg-decorator) | Red · incomplete steps | [LDraw](cad/mechanisms/geometry/models/egg-decorator/model.ldr) |
-| [EL3CTRIC GUITAR](robots/el3ctric-guitar) | Red · incomplete steps | [LDraw](cad/mechanisms/geometry/models/el3ctric-guitar/model.ldr) |
+| [Egg Decorator](robots/egg-decorator) | Original guide only | [LDraw](cad/mechanisms/geometry/models/egg-decorator/model.ldr) |
+| [EL3CTRIC GUITAR](robots/el3ctric-guitar) | Original guide only | [LDraw](cad/mechanisms/geometry/models/el3ctric-guitar/model.ldr) |
 | [Endeavour](robots/endeavour) | Illustrated | [LDraw](cad/lessons/geometry/models/endeavour/model.ldr) |
 | [Enterprise](robots/enterprise) | Illustrated | [LDraw](cad/lessons/geometry/models/enterprise/assembly.ldr) |
 | [EV3 Candy Machine](robots/ev3ram-candy-machine) | Candidate | [LDraw](cad/licensed/geometry/models/ev3ram-candy-machine/model.ldr) |
 | [EV3 Card Dispenser](robots/ev3ram-card-dispenser) | Candidate | [LDraw](cad/licensed/geometry/models/ev3ram-card-dispenser/model.ldr) |
 | [EV3 Card Shuffler](robots/ev3ram-card-shuffler) | Candidate | [LDraw](cad/licensed/geometry/models/ev3ram-card-shuffler/model.ldr) |
 | [EV3 Clock 2.0](robots/ev3ram-clock-2) | Candidate | [LDraw](cad/licensed/geometry/models/ev3ram-clock-2/model.ldr) |
-| [EV3D4](robots/ev3d4) | Red · incomplete steps | [LDraw](cad/ev3d4/geometry/models/ev3d4/model.ldr) |
-| [EV3MEG](robots/ev3meg) | Red · incomplete steps | [LDraw](cad/ev3meg/geometry/models/ev3meg/model.ldr) |
-| [EV3RSTORM](robots/ev3rstorm) | Red · incomplete steps | [LDraw](cad/rovers/geometry/models/ev3rstorm/model.ldr) |
-| [EXPLOR3R](robots/explor3r) | Red · incomplete steps | [LDraw](cad/projects/geometry/models/explor3r/model.ldr) |
+| [EV3D4](robots/ev3d4) | Original guide only | [LDraw](cad/ev3d4/geometry/models/ev3d4/model.ldr) |
+| [EV3MEG](robots/ev3meg) | Original guide only | [LDraw](cad/ev3meg/geometry/models/ev3meg/model.ldr) |
+| [EV3RSTORM](robots/ev3rstorm) | Original guide only | [LDraw](cad/rovers/geometry/models/ev3rstorm/model.ldr) |
+| [EXPLOR3R](robots/explor3r) | Original guide only | [LDraw](cad/projects/geometry/models/explor3r/model.ldr) |
 | [Flipper Sumo](robots/flipper-sumo) | Illustrated | [LDraw](cad/lessons/geometry/models/flipper-sumo/model.ldr) |
 | [Four-wheel Sumo](robots/four-wheel-sumo) | Illustrated | [LDraw](cad/lessons/geometry/models/four-wheel-sumo/model.ldr) |
 | [Frame Clock](robots/frame-clock) | Work in progress | [LDraw](cad/machines/geometry/models/fll-978/model.ldr) |
 | [Frame Clock, core + one extra frame](robots/frame-clock-home) | Work in progress | [LDraw](cad/variants/frame-clock-home/model.ldr) |
 | [Geared Mantis](robots/geared-mantis) | Work in progress | [LDraw](cad/animals/geometry/models/fll-680/model.ldr) |
 | [Geared Rim Rover](robots/geared-rim-rover) | Work in progress | [LDraw](cad/rovers/geometry/models/fll-412/model.ldr) |
-| [GRIPP3R](robots/gripp3r) | Red · incomplete steps | [LDraw](cad/rovers/geometry/models/gripp3r/model.ldr) |
+| [GRIPP3R](robots/gripp3r) | Original guide only | [LDraw](cad/rovers/geometry/models/gripp3r/model.ldr) |
 | [Gyro Boy](robots/gyro-boy) | Illustrated | [LDraw](cad/rovers/geometry/models/gyro-boy/model.ldr) |
 | [HOMI3](robots/homi3) | Illustrated | [LDraw](cad/classroom/geometry/models/homi3/model.ldr) |
 | [I'm Possible Too](robots/im-possible-too) | Illustrated | [LDraw](cad/lessons/geometry/models/im-possible-too/model.ldr) |
-| [KRAZ3](robots/kraz3) | Red · incomplete steps | [LDraw](cad/kraz3/geometry/models/kraz3/model.ldr) |
+| [KRAZ3](robots/kraz3) | Original guide only | [LDraw](cad/kraz3/geometry/models/kraz3/model.ldr) |
 | [Locking Frame Carrier](robots/locking-frame-carrier) | Work in progress | [LDraw](cad/vehicles/geometry/models/fll-975/model.ldr) |
 | [Long Frame](robots/long-frame) | Work in progress | [LDraw](cad/chassis/geometry/models/fll-406/model.ldr) |
 | [Low Tower Crane](robots/low-tower-crane) | Work in progress | [LDraw](cad/machines/geometry/models/fll-576/model.ldr) |
 | [Medium Motor Chassis](robots/fllt-medium-motor-chassis) | Candidate | [LDraw](cad/licensed/geometry/models/fllt-medium-motor-chassis/model.ldr) |
 | [Medium Motor Robot](robots/fllt-medium-motor-robot) | Candidate | [LDraw](cad/licensed/geometry/models/fllt-medium-motor-robot/model.ldr) |
-| [MR B3AM](robots/mr-b3am) | Red · incomplete steps | [LDraw](cad/bonus/geometry/models/mr-b3am/model.ldr) |
+| [MR B3AM](robots/mr-b3am) | Original guide only | [LDraw](cad/bonus/geometry/models/mr-b3am/model.ldr) |
 | [NXT Camp Bot](robots/nxt-camp-bot) | Illustrated | [LDraw](cad/lessons/geometry/models/nxt-camp-bot/model.ldr) |
 | [NXT Driving Base](robots/nxt-driving-base) | Illustrated | [LDraw](cad/lessons/geometry/models/nxt-driving-base/model.ldr) |
 | [NXT Rov3r](robots/nxt-rov3r) | Illustrated | [LDraw](cad/classroom/geometry/models/nxt-rov3r/model.ldr) |
@@ -73,7 +73,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Porter Robot](robots/porter) | Illustrated | [LDraw](cad/classroom/geometry/models/porter/model.ldr) |
 | [Puppy](robots/puppy) | Illustrated | [LDraw](cad/rovers/geometry/models/puppy/model.ldr) |
 | [Quadcopter](robots/quadcopter) | Illustrated | [LDraw](cad/classroom/geometry/models/quadcopter/model.ldr) |
-| [R3PTAR](robots/r3ptar) | Red · incomplete steps | [LDraw](cad/rovers/geometry/models/r3ptar/model.ldr) |
+| [R3PTAR](robots/r3ptar) | Original guide only | [LDraw](cad/rovers/geometry/models/r3ptar/model.ldr) |
 | [RAC3R](robots/rac3r) | Illustrated | [LDraw](cad/bonus/geometry/models/rac3r/model.ldr) |
 | [Raised-load Cart](robots/raised-load-cart) | Illustrated | [LDraw](cad/vehicles/geometry/models/fll-360/model.ldr) |
 | [Relay Rover](robots/relay-rover) | Work in progress | [LDraw](cad/vehicles/geometry/models/fll-626/model.ldr) |
@@ -87,14 +87,14 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [SamBot](robots/sambot) | Illustrated | [LDraw](cad/lessons/geometry/models/sambot/model.ldr) |
 | [Sample Lab](robots/sample-lab) | Work in progress | [LDraw](cad/machines/geometry/models/fll-748/model.ldr) |
 | [Seesaw](robots/seesaw) | Illustrated | [LDraw](cad/lessons/geometry/models/seesaw/model.ldr) |
-| [SH3LL Game](robots/sh3ll-game) | Red · incomplete steps | [LDraw](cad/projects/geometry/models/sh3ll-game/model.ldr) |
+| [SH3LL Game](robots/sh3ll-game) | Original guide only | [LDraw](cad/projects/geometry/models/sh3ll-game/model.ldr) |
 | [Short Reach](robots/short-reach) | Work in progress | [LDraw](cad/machines/geometry/models/fll-976/model.ldr) |
 | [Simple EV3 chassis](robots/techmonkey-simple-chassis) | Candidate | [LDraw](cad/licensed/geometry/models/techmonkey-simple-chassis/model.ldr) |
 | [Simple SuGo Bot](robots/simple-sugo) | Illustrated | [LDraw](cad/classroom/geometry/models/simple-sugo/model.ldr) |
 | [Simple SuGO with standard parts](robots/simple-sugo-standard) | Illustrated | [LDraw](cad/variants/simple-sugo-standard/model.ldr) |
 | [Six-foot Crawler](robots/six-foot-crawler) | Work in progress | [LDraw](cad/animals/geometry/models/fll-372/model.ldr) |
 | [Snow Scout](robots/snow-scout) | Work in progress | [LDraw](cad/animals/geometry/models/fll-431/model.ldr) |
-| [SPIK3R](robots/spik3r) | Red · incomplete steps | [LDraw](cad/rovers/geometry/models/spik3r/model.ldr) |
+| [SPIK3R](robots/spik3r) | Original guide only | [LDraw](cad/rovers/geometry/models/spik3r/model.ldr) |
 | [Three Arm](robots/three-arm) | Work in progress | [LDraw](cad/chassis/geometry/models/fll-625/model.ldr) |
 | [Three-axis Grabber](robots/three-axis-grabber) | Work in progress | [LDraw](cad/animals/geometry/models/fll-715/model.ldr) |
 | [Three-finger Collector](robots/three-finger-collector) | Work in progress | [LDraw](cad/vehicles/geometry/models/fll-429/model.ldr) |
@@ -114,7 +114,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Upright Rover](robots/upright-rover) | Work in progress | [LDraw](cad/vehicles/geometry/models/fll-377/model.ldr) |
 | [Upright Rover, one core set](robots/upright-rover-core) | Illustrated | [LDraw](cad/variants/upright-rover-core/model.ldr) |
 | [Volume Meter](robots/volume-meter) | Work in progress | [LDraw](cad/machines/geometry/models/fll-761/model.ldr) |
-| [WACK3M](robots/wack3m) | Red · incomplete steps | [LDraw](cad/bonus/geometry/models/wack3m/model.ldr) |
+| [WACK3M](robots/wack3m) | Original guide only | [LDraw](cad/bonus/geometry/models/wack3m/model.ldr) |
 | [Wytch3](robots/wytch3) | Illustrated | [LDraw](cad/classroom/geometry/models/wytch3/model.ldr) |
 
 [Work in progress](https://github.com/aacchhee/ev3-models/tree/development/robots) · [More proprietary robots](https://aacchhee.github.io/brickstudio/editor/proprietary.html)

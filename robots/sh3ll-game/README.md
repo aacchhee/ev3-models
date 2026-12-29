@@ -1,6 +1,6 @@
 # SH3LL Game
 
-Red · incomplete steps
+Original guide only
 
 [LDraw model](../../cad/projects/geometry/models/sh3ll-game/model.ldr)
 

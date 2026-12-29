@@ -1,6 +1,6 @@
 # EV3MEG
 
-Red · incomplete steps
+Original guide only
 
 [LDraw model](../../cad/ev3meg/geometry/models/ev3meg/model.ldr)
 
