@@ -694,6 +694,8 @@ Page 15 of the author's guide.
 
 
 
+Page 20 of the author's guide.
+
 ![23](../../../../../studio/guides/lessons/cad-tracked/nxt-driving-base-step-23.png)
 
 ### 24 / 41
@@ -719,6 +721,8 @@ Page 15 of the author's guide.
 2. Drücke beide Seiten zusammen, bis beide Muffen an den Stützen anliegen.
 
 
+
+Page 16 of the author's guide.
 
 ![24](../../../../../studio/guides/lessons/cad-tracked/nxt-driving-base-step-24.png)
 

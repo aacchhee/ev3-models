@@ -109,9 +109,11 @@
           hint: moduleView fromFront mirrored
           text: ["Do the same on the left side.", "Gjør det samme på venstre side.", "Сделайте то же самое слева.", "Mache links das Gleiche."]
         - plate: nxt-driving-base-step-23
+          page: 20
           hint: fromFront mirrored
           text: ["Press the EV3 brick onto the right post.\nThe blue axle pin goes into the top hole, the black pin into the third hole from the top.\nHold the EV3 brick until the left side is on.", "Trykk EV3-klossen på den høyre stolpen.\nDen blå akselpinnen går i det øverste hullet, den svarte pinnen i det tredje hullet ovenfra.\nHold EV3-klossen til venstre side er på plass.", "Прижмите блок EV3 к правой стойке.\nСиний штифт с осью входит в верхнее отверстие, чёрный штифт в третье сверху.\nПридерживайте блок EV3, пока не поставите левую сторону.", "Drücke den EV3-Stein an die rechte Stütze.\nDer blaue Achsstift kommt in das oberste Loch, der schwarze Stift in das dritte Loch von oben.\nHalte den EV3-Stein, bis die linke Seite dran ist."]
         - plate: nxt-driving-base-step-24
+          page: 16
           hint: fromFront mirrored secondBehind
           text: ["Bring the left side up from the left. Its post goes onto the free end of the cross axle and onto both pins of the EV3 brick.\nPress the two sides together until both sleeves touch the posts.", "Sett på venstre side fra venstre. Stolpen går inn på den frie enden av tverrakslingen og på begge pinnene i EV3-klossen.\nTrykk de to sidene sammen til begge hylsene ligger inntil stolpene.", "Подведите левую сторону слева. Её стойка надевается на свободный конец поперечной оси и на оба штифта блока EV3.\nСожмите обе стороны, пока обе муфты не упрутся в стойки.", "Setze die linke Seite von links an. Ihre Stütze kommt auf das freie Ende der Querachse und auf beide Stifte des EV3-Steins.\nDrücke beide Seiten zusammen, bis beide Muffen an den Stützen anliegen."]
     - title: ["Rear beam and wheels", "Bakre bjelke og hjul", "Задняя балка и колёса", "Hinterer Balken und Räder"]
