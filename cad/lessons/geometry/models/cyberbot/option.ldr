@@ -11,16 +11,27 @@
 0 // LDraw flags NXT touch button 55968 as 'Needs Work'.
 0 // Building order by Brick Studio, not by the original designer. Not built with real parts.
 0 // The robot with the option of steps 60 to 69, without the parts that come off for it.
-0 // Added by Brick Studio, part 109: the author's loose colour sensor module, both L-beams turned over and moved one hole along the sensor so that the lens is 5 mm above the floor, in a place we chose
-0 // Added by Brick Studio, part 110: the author's loose colour sensor module, both L-beams turned over and moved one hole along the sensor so that the lens is 5 mm above the floor, in a place we chose
-0 // Added by Brick Studio, part 111: the author's loose colour sensor module, both L-beams turned over and moved one hole along the sensor so that the lens is 5 mm above the floor, in a place we chose
-0 // Added by Brick Studio, part 112: the author's loose colour sensor module, both L-beams turned over and moved one hole along the sensor so that the lens is 5 mm above the floor, in a place we chose
-0 // Added by Brick Studio, part 113: the author's loose colour sensor module, both L-beams turned over and moved one hole along the sensor so that the lens is 5 mm above the floor, in a place we chose
+0 // Changed by Brick Studio, part 26 of the author's file: the EV3 brick instead of the NXT brick, on the same upper pins
+0 // Changed by Brick Studio, part 30 of the author's file: the left wheel with its axle and bushes moved 4 LDraw units in, so that the bush touches the hub as on the right side
+0 // Changed by Brick Studio, part 31 of the author's file: the left wheel with its axle and bushes moved 4 LDraw units in, so that the bush touches the hub as on the right side
+0 // Changed by Brick Studio, part 32 of the author's file: the left wheel with its axle and bushes moved 4 LDraw units in, so that the bush touches the hub as on the right side
+0 // Changed by Brick Studio, part 33 of the author's file: the left wheel with its axle and bushes moved 4 LDraw units in, so that the bush touches the hub as on the right side
+0 // Changed by Brick Studio, part 34 of the author's file: the left wheel with its axle and bushes moved 4 LDraw units in, so that the bush touches the hub as on the right side
+0 // Changed by Brick Studio, part 79 of the author's file: the EV3 touch sensor instead of the NXT one, on the same pegs
+0 // Changed by Brick Studio, part 81 of the author's file: the EV3 ultrasonic sensor instead of the NXT one, on the same pegs
+0 // Left out by Brick Studio, part 19 of the author's file: the EV3 brick has no hole for the lower black pin
+0 // Left out by Brick Studio, part 20 of the author's file: the EV3 brick has no hole for the lower black pin
+0 // Left out by Brick Studio, part 80 of the author's file: the button belongs to the EV3 touch sensor
+0 // Added by Brick Studio, part 109: the EV3 colour sensor instead of the one in the author's loose module, both L-beams turned over and moved one hole along the sensor so that the lens is 8 mm above the floor, in a place we chose
+0 // Added by Brick Studio, part 110: the author's loose colour sensor module, both L-beams turned over and moved one hole along the sensor so that the lens is 8 mm above the floor, in a place we chose
+0 // Added by Brick Studio, part 111: the author's loose colour sensor module, both L-beams turned over and moved one hole along the sensor so that the lens is 8 mm above the floor, in a place we chose
+0 // Added by Brick Studio, part 112: the author's loose colour sensor module, both L-beams turned over and moved one hole along the sensor so that the lens is 8 mm above the floor, in a place we chose
+0 // Added by Brick Studio, part 113: the author's loose colour sensor module, both L-beams turned over and moved one hole along the sensor so that the lens is 8 mm above the floor, in a place we chose
 0 // Added by Brick Studio, part 114: a black pin of the front motor, used again for the colour sensor
 0 // Added by Brick Studio, part 115: a black pin of the front motor, used again for the colour sensor
 0 // Added by Brick Studio, part 116: a black pin of the front motor, used again for the colour sensor
 0 // Added by Brick Studio, part 117: a black pin of the front motor, used again for the colour sensor
-0 // Step 1. Left and right are the robot's own, seen from behind. Turn the underside of the grey 5 by 7 frame towards you. Push a black pin into each of the two middle holes of each long side.
+0 // Step 1. Turn the underside of the grey 5 by 7 frame towards you. Push a black pin into each of the two middle holes of each long side.
 1 71 -60 -10 10 1 0 0 0 1 0 0 0 1 64179.dat
 1 0 -20 0 30 0 0 1 -1 0 0 0 -1 0 2780.dat
 1 0 -100 0 30 0 0 1 -1 0 0 0 -1 0 2780.dat
@@ -89,16 +100,16 @@
 1 0 -140 -110 -99.99 0 0 1 0 1 0 -1 0 0 2780.dat
 1 0 -140 -150 -99.99 0 0 1 0 1 0 -1 0 0 2780.dat
 0 STEP
-0 // Step 17. Press the bottom hole of a grey 9-hole beam onto the front blue pin.
+0 // Step 17. Press the bottom hole of a grey 9-hole beam onto the front blue pin. The beam is still loose. Step 36 holds it.
 1 71 -40 -90 -89.99 -1 0 0 0 0 -1 0 -1 0 40490.dat
 0 STEP
-0 // Step 18. Push a grey axle 3 holes long through the lower round hole of a grey block with four pegs. Slide on the grey wheel and a half bush.
+0 // Step 18. Push a grey axle 3 holes long through the lower round hole of a grey block with four pegs, until it is level with the block. Slide the grey wheel and a half bush onto the axle, up to the block. One hole of the axle still sticks out.
 1 71 -260 50 -10.01 0 0 1 0 -1 0 1 0 0 48989.dat
 1 71 -260 70 11.99 0 0 1 0 1 0 -1 0 0 4519.dat
 1 72 -260 70 4.99 1 0 0 0 1 0 0 0 1 4185a.dat
 1 71 -260 70 14.99 1 0 0 0 1 0 0 0 1 32123a.dat
 0 STEP
-0 // Step 19. Slide a second block onto the axle with its lower hole. The wheel must turn freely.
+0 // Step 19. Slide a second block onto the axle with its lower hole, up to the half bush. The wheel must turn freely.
 1 71 -260 50 29.99 0 0 1 0 -1 0 1 0 0 48989.dat
 0 STEP
 0 // Step 20. Press a dark grey 3-hole beam upright onto the rear pegs of each block.
@@ -129,27 +140,24 @@
 1 71 40 -10 70 0 0 1 1 0 0 0 1 0 55615.dat
 1 71 40 -10 -50 0 0 1 -1 0 0 0 -1 0 55615.dat
 0 STEP
-0 // Step 27. Seen from behind, the touch sensor goes on the left pegs and the ultrasonic sensor on the right pegs. The three holes of each sensor are on top, the orange parts face forwards. An EV3 touch or ultrasonic sensor fits here too (calculated, not built). Our program reads only the EV3 ultrasonic sensor, but both kinds of touch sensor.
-1 151 60 -10 90 0 0 -1 0 -1 0 -1 0 0 53793c00.dat
-1 25 150 30 90 0 -1 0 -1 0 0 0 0 -1 55968.dat
-1 151 60 -10 -70 0 0 -1 0 -1 0 -1 0 0 53792.dat
+0 // Step 27. Seen from behind, the touch sensor goes on the left pegs and the ultrasonic sensor on the right pegs. The three holes of each sensor are on top. The button and the eyes face forwards. An NXT touch sensor fits here too (calculated, not built).
+1 15 60 -10 90 0 0 -1 0 -1 0 -1 0 0 95648.dat
+1 15 60 -10 -70 0 0 -1 0 -1 0 -1 0 0 95652.dat
 0 STEP
-0 // Step 31. Put charged batteries in the brick first. In the finished robot you cannot open the lid without taking the brick out. The edge with the letters A, B and C is the front. An EV3 brick fits too (calculated, not built). It has no hole for the lower black pin of the next steps: leave that pin out on both sides.
-1 151 -100 -80 10.01 0 0 1 0 1 0 -1 0 0 53788.dat
+0 // Step 31. Put the rechargeable battery or six AA batteries into the EV3 brick now. On the finished robot, the lid only opens after you take the EV3 brick out. The edge with the letters A to D is the front.
+1 15 -100 -170 10.01 0 0 1 0 1 0 -1 0 0 95646c01.dat
 0 STEP
-0 // Step 32. On the right side, push the round end of a blue axle pin into the third top hole from the back and a black pin two holes below it.
+0 // Step 32. On the right side, push the round end of a blue axle pin into the third top hole from the back.
 1 1 -140 -170 -79.99 0 -1 0 0 0 1 -1 0 0 43093.dat
-1 0 -140 -130 -79.99 0 0 1 0 1 0 -1 0 0 2780.dat
 0 STEP
-0 // Step 33. Push another black pin into the second top hole from the front.
+0 // Step 33. Push a black pin into the second top hole from the front.
 1 0 -40 -170 -79.99 0 0 1 0 1 0 -1 0 0 2780.dat
 0 STEP
 0 // Step 34. Do the same on the left side.
 1 1 -140 -170 99.99 0 1 0 0 0 1 1 0 0 43093.dat
-1 0 -140 -130 99.99 0 0 1 0 1 0 -1 0 0 2780.dat
 1 0 -40 -170 99.99 0 0 1 0 1 0 -1 0 0 2780.dat
 0 STEP
-0 // Step 37. Keep holding the brick and close the left side like the right one. The dark grey bent beam goes on the two blue axle pins, the rear blue pin and the lower black pin.
+0 // Step 37. Keep holding the EV3 brick and close the left side like the right one. The dark grey bent beam goes on the two blue axle pins and the rear blue pin.
 1 72 -140 -10 109.99 1 0 0 0 0 1 0 -1 0 32009.dat
 0 STEP
 0 // Step 38. The grey 9-hole beam goes on the front blue pin and the black pin at the top.
@@ -197,26 +205,26 @@
 0 // Step 54. Make two wheels: press each big tyre onto a grey rim. No big tyres (55976)? Two wheels of a core set 45544 (rim 56908, tyre 41897) fit too (calculated, not tested).
 1 71 -20 30 -141.99 0 -1 0 -1 0 0 0 0 -1 56145.dat
 1 0 -20 30 -142.24 1 0 0 0 1 0 0 0 1 55976.dat
-1 71 -20 30 165.99 0 1 0 -1 0 0 0 0 1 56145.dat
-1 0 -20 30 166.24 -1 0 0 0 1 0 0 0 -1 55976.dat
+1 71 -20 30 161.99 0 1 0 -1 0 0 0 0 1 56145.dat
+1 0 -20 30 162.24 -1 0 0 0 1 0 0 0 -1 55976.dat
 0 STEP
-0 // Step 55. Push the wheel onto the axle, with the deep side of the rim facing outwards. Lock it with a second grey bush. Hub, axle, bushes and wheel turn together.
+0 // Step 55. Push the wheel onto the axle up to the bush, with the deep side of the rim facing outwards. Lock it with a second grey bush. Hub, axle, bushes and wheel turn together.
 1 71 -20 30 -155.99 0 -1 0 -1 0 0 0 0 -1 6590.dat
 0 STEP
 0 // Step 56. Do the same on the left side: first the axle and a bush.
-1 71 -20 30 133.99 0 0 -1 0 1 0 1 0 0 44294.dat
-1 71 -20 30 133.99 0 1 0 -1 0 0 0 0 1 6590.dat
+1 71 -20 30 129.99 0 0 -1 0 1 0 1 0 0 44294.dat
+1 71 -20 30 129.99 0 1 0 -1 0 0 0 0 1 6590.dat
 0 STEP
 0 // Step 58. Fit the left wheel and its bush.
-1 71 -20 30 179.99 0 1 0 -1 0 0 0 0 1 6590.dat
+1 71 -20 30 175.99 0 1 0 -1 0 0 0 0 1 6590.dat
 0 STEP
 0 // Step 63. Take a dark grey L-beam of 3 by 5 holes and hold it with the short arm on top. Push the short ends of two long blue pins into the long arm, in the second and fourth holes (the corner is the first).
 1 72 160 50 -10 -1 0 0 0 0 -1 0 -1 0 32526.dat
 1 1 160 -10 10 0 0 -1 0 1 0 1 0 0 6558.dat
 1 1 160 30 10 0 0 -1 0 1 0 1 0 0 6558.dat
 0 STEP
-0 // Step 64. Slide on the colour sensor with its first and third holes, lens down, then the second L-beam. For the program on this site use the EV3 colour sensor. It goes on the same two pins (calculated, not built).
-1 151 160 10 10 0 -1 0 0 0 -1 1 0 0 64892.dat
+0 // Step 64. Slide on the colour sensor with its first and third holes, lens down, then the second L-beam. The cable socket is on top.
+1 15 160 10 10 0 -1 0 0 0 -1 1 0 0 95650.dat
 1 72 160 50 30 -1 0 0 0 0 -1 0 -1 0 32526.dat
 0 STEP
 0 // Step 65. Take the four black pins of the front motor. Push two from the outside into the short arm of each L-beam, in the corner hole and the end hole.

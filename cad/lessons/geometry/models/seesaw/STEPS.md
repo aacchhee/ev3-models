@@ -278,25 +278,25 @@ Page 4 of the author's guide.
 
 1. Put the first hole of a 7-hole beam on the lower grey pin of the back beam.
 2. Push a grey pin into its last hole, from the outside.
-3. Do the same on the other side.
+3. Do the same on the other side. Both beams still swing loosely. Step 14 holds them.
 
 **NB**
 
 1. Sett det første hullet på en bjelke med 7 hull på den nederste grå pinnen på ryggbjelken.
 2. Skyv en grå pinne inn i det siste hullet, utenfra.
-3. Gjør det samme på den andre siden.
+3. Gjør det samme på den andre siden. Begge bjelkene henger fortsatt løst. Trinn 14 holder dem fast.
 
 **RU**
 
 1. Наденьте балку на 7 отверстий первым отверстием на нижний серый штифт задней балки.
 2. В последнее отверстие вставьте снаружи серый штифт.
-3. С другой стороны сделайте так же.
+3. С другой стороны сделайте так же. Обе балки пока болтаются. Их закрепит шаг 14.
 
 **DE**
 
 1. Stecke einen 7-Loch-Balken mit dem ersten Loch auf den unteren grauen Stift des hinteren Balkens.
 2. Stecke von außen einen grauen Stift in das letzte Loch.
-3. Mache es auf der anderen Seite genauso.
+3. Mache es auf der anderen Seite genauso. Beide Balken hängen noch lose. Schritt 14 hält sie fest.
 
 32524-71 × 2 3673-71 × 2
 
@@ -338,21 +338,25 @@ Page 4 of the author's guide.
 
 1. Hang one beam on each side: its third hole goes on the grey pin of the lower beam.
 2. The end with two pins side by side is at the top. All black pins point outwards.
+3. These two beams also still swing. Step 14 holds them.
 
 **NB**
 
 1. Heng en bjelke på hver side: det tredje hullet går på den grå pinnen på den nederste bjelken.
 2. Enden med to pinner ved siden av hverandre er øverst. Alle de svarte pinnene peker utover.
+3. Disse to bjelkene svinger også fortsatt. Trinn 14 holder dem fast.
 
 **RU**
 
 1. Повесьте с каждой стороны по балке: третье отверстие садится на серый штифт нижней балки.
 2. Конец с двумя штифтами рядом находится сверху. Все чёрные штифты смотрят наружу.
+3. Эти две балки тоже пока качаются. Их закрепит шаг 14.
 
 **DE**
 
 1. Hänge auf jeder Seite einen Balken ein: Das dritte Loch kommt auf den grauen Stift des unteren Balkens.
 2. Das Ende mit zwei Stiften nebeneinander ist oben. Alle schwarzen Stifte zeigen nach außen.
+3. Auch diese zwei Balken schwingen noch. Schritt 14 hält sie fest.
 
 
 
@@ -566,22 +570,22 @@ Page 6 of the author's guide.
 
 **EN**
 
-1. Push a red joiner onto each end of the axle.
+1. Push a red joiner onto each end of the axle, up to the L-beam.
 2. Push a blue axle pin into each joiner, cross end first.
 
 **NB**
 
-1. Skyv et rødt mellomstykke på hver ende av akslingen.
+1. Skyv et rødt mellomstykke på hver ende av akslingen, helt inn til L-bjelken.
 2. Skyv en blå akselpinne inn i hvert mellomstykke, med kryssenden først.
 
 **RU**
 
-1. На каждый конец оси наденьте красный соединитель.
+1. На каждый конец оси наденьте красный соединитель вплотную к Г-образной балке.
 2. В каждый соединитель вставьте синий штифт с осью, крестовым концом внутрь.
 
 **DE**
 
-1. Stecke auf jedes Ende der Achse einen roten Verbinder.
+1. Stecke auf jedes Ende der Achse einen roten Verbinder, bis an den L-Balken.
 2. Stecke in jeden Verbinder einen blauen Achsstift, mit dem Kreuzende voran.
 
 59443-4 × 2 43093-1 × 2
@@ -904,22 +908,22 @@ Page 10 of the author's guide.
 
 **EN**
 
-1. Put charged batteries in the EV3 first. The lid is out of reach later.
+1. Put the rechargeable battery or six AA batteries into the EV3 first. The lid is out of reach later.
 2. Press the EV3 down onto the four blue pins, screen up.
 
 **NB**
 
-1. Sett ladede batterier i EV3 først. Du kommer ikke til lokket senere.
+1. Sett det oppladbare batteriet eller seks AA-batterier i EV3 først. Du kommer ikke til lokket senere.
 2. Trykk EV3 ned på de fire blå pinnene, med skjermen opp.
 
 **RU**
 
-1. Сначала вставьте в EV3 заряженные батареи. Потом до крышки не добраться.
+1. Сначала вставьте в EV3 аккумулятор или шесть батареек AA. Потом до крышки не добраться.
 2. Наденьте EV3 сверху на четыре синих штифта, экраном вверх.
 
 **DE**
 
-1. Setze zuerst geladene Akkus in den EV3 ein. An den Deckel kommst du später nicht mehr.
+1. Setze zuerst den Akku oder sechs AA-Batterien in den EV3 ein. An den Deckel kommst du später nicht mehr.
 2. Drücke den EV3 von oben auf die vier blauen Stifte, Bildschirm nach oben.
 
 95646-15 × 1
@@ -1140,25 +1144,25 @@ Page 14 of the author's guide.
 
 1. Push a grey bush onto one end of a 5L axle.
 2. Push the axle through the first post, the middle hole and the second post.
-3. Push the second bush onto the other end. The riders are left out of the drawing.
+3. Push the second bush onto the other end, until both bushes touch the posts. The riders are left out of the drawing.
 
 **NB**
 
 1. Skyv en grå bøssing på den ene enden av en 5L-aksling.
 2. Skyv akslingen gjennom den første stolpen, midthullet og den andre stolpen.
-3. Skyv den andre bøssingen på den andre enden. Figurene er utelatt på tegningen.
+3. Skyv den andre bøssingen på den andre enden, til begge bøssingene ligger inntil stolpene. Figurene er utelatt på tegningen.
 
 **RU**
 
 1. На один конец оси 5L наденьте серую втулку.
 2. Проденьте ось через первую стойку, среднее отверстие и вторую стойку.
-3. На другой конец наденьте вторую втулку. Фигурки на рисунке не показаны.
+3. На другой конец наденьте вторую втулку, чтобы обе втулки касались стоек. Фигурки на рисунке не показаны.
 
 **DE**
 
 1. Stecke eine graue Buchse auf ein Ende einer 5L-Achse.
 2. Schiebe die Achse durch den ersten Pfosten, das mittlere Loch und den zweiten Pfosten.
-3. Stecke die zweite Buchse auf das andere Ende. Die Figuren sind auf der Zeichnung weggelassen.
+3. Stecke die zweite Buchse auf das andere Ende, bis beide Buchsen die Pfosten berühren. Die Figuren sind auf der Zeichnung weggelassen.
 
 32073-71 × 1 3713-71 × 2
 
@@ -1173,28 +1177,28 @@ Page 14 of the author's guide.
 **EN**
 
 1. Connect the motor of the rider by the screen to port B with a 25 cm cable.
-2. Connect the other motor to port C with a 35 cm cable. Too tight? Take a 50 cm cable.
-3. Lead the cables along the sides, away from the legs and the stand.
+2. Connect the other motor to port C with a 50 cm cable. Lead it past the loudspeaker, clear of the legs.
+3. At the motors the latch faces the EV3. At the EV3 both latches point up.
 
 **NB**
 
 1. Koble motoren til figuren ved skjermen til port B med en kabel på 25 cm.
-2. Koble den andre motoren til port C med en kabel på 35 cm. For stram? Bruk en på 50 cm.
-3. Legg kablene langs sidene, unna beina og stativet.
+2. Koble den andre motoren til port C med en kabel på 50 cm. Legg den forbi høyttaleren, unna beina.
+3. Ved motorene vender låsetappen mot EV3. Ved EV3 peker begge låsetappene opp.
 
 **RU**
 
 1. Мотор фигурки у экрана подключите к порту B кабелем 25 см.
-2. Другой мотор подключите к порту C кабелем 35 см. Слишком натянут? Возьмите кабель 50 см.
-3. Проведите кабели по бокам, подальше от ног и подставки.
+2. Другой мотор подключите к порту C кабелем 50 см. Проведите его мимо динамика, подальше от ног.
+3. У моторов защёлка смотрит на EV3. У EV3 обе защёлки смотрят вверх.
 
 **DE**
 
 1. Verbinde den Motor der Figur am Bildschirm mit Anschluss B, mit einem 25-cm-Kabel.
-2. Verbinde den anderen Motor mit Anschluss C, mit einem 35-cm-Kabel. Zu straff? Nimm eines mit 50 cm.
-3. Führe die Kabel an den Seiten entlang, weg von den Beinen und dem Ständer.
+2. Verbinde den anderen Motor mit Anschluss C, mit einem 50-cm-Kabel. Führe es am Lautsprecher vorbei, weg von den Beinen.
+3. An den Motoren zeigt die Rastnase zum EV3. Am EV3 zeigen beide Rastnasen nach oben.
 
-11145-0 × 1 11146-0 × 1
+11145-0 × 1 11147-0 × 1
 
 Page 15 of the author's guide.
 
@@ -1268,27 +1272,27 @@ Page 16 of the author's guide.
 
 **EN**
 
-1. Switch off and charge in place below ports 1–4.
-2. For replacement, have a helper hold the seesaw level as you lift the EV3 straight up 6 cm off four pins.
-3. If a cable tightens, stop, press its latch and unplug it.
+1. Follow these steps only to change AA batteries. The rechargeable battery is charged in the finished robot.
+2. Switch off the EV3. A helper holds the seesaw level.
+3. Lift the EV3 straight up off the four blue pins, about 6 cm. Leave both cables plugged in.
 
 **NB**
 
-1. Slå av og lad på plass under portene 1–4.
-2. Ved bytte holder en hjelper vippen vannrett mens du løfter EV3-en rett opp 6 cm fra fire pinner.
-3. Strammes en kabel, så stopp, trykk inn låsetappen og trekk ut pluggen.
+1. Følg disse trinnene bare når du skal bytte AA-batterier. Det oppladbare batteriet lades i den ferdige roboten.
+2. Slå av EV3. En hjelper holder vippen vannrett.
+3. Løft EV3 rett opp fra de fire blå pinnene, omtrent 6 cm. La begge kablene stå i.
 
 **RU**
 
-1. Выключите EV3 и заряжайте его на месте через разъём под портами 1–4.
-2. Для замены помощник держит качели горизонтально, а вы поднимаете EV3 вертикально на 6 см с четырёх штифтов.
-3. Если кабель натянется, остановитесь, нажмите на защёлку и выньте штекер.
+1. Эти шаги нужны только для замены батареек AA. Аккумулятор заряжается прямо в готовом роботе.
+2. Выключите EV3. Помощник держит качели горизонтально.
+3. Поднимите EV3 с четырёх синих штифтов вертикально вверх, примерно на 6 см. Оба кабеля не отключайте.
 
 **DE**
 
-1. Schalte aus und lade direkt unter den Anschlüssen 1–4.
-2. Zum Wechsel hält jemand die Wippe waagerecht, während du den EV3 gerade 6 cm von vier Stiften abhebst.
-3. Bei Kabelzug halte an, drücke die Rastnase und ziehe den Stecker ab.
+1. Folge diesen Schritten nur, um AA-Batterien zu wechseln. Der Akku wird im fertigen Roboter geladen.
+2. Schalte den EV3 aus. Jemand hält die Wippe waagerecht.
+3. Hebe den EV3 gerade von den vier blauen Stiften ab, etwa 6 cm. Beide Kabel bleiben eingesteckt.
 
 
 
@@ -1298,27 +1302,27 @@ Page 16 of the author's guide.
 
 **EN**
 
-1. Hold the brick up and release the catches underneath, as shown on the AA lid.
-2. Remove the lid or pack and clip in a charged EV3 pack.
-3. Alternatively fit six matching AA cells following + and − and snap the lid shut.
+1. Turn the EV3 on its side in your hand, loudspeaker up. The cables stay plugged in.
+2. Press the two tabs beside the loudspeaker and take the battery lid off.
+3. Put in six new AA batteries as drawn and close the lid. The rechargeable battery also fits and needs no lid.
 
 **NB**
 
-1. Hold klossen oppe og løsne låsetappene under, som vist på AA-dekselet.
-2. Ta av dekselet eller pakken og klikk inn en oppladet EV3-batteripakke.
-3. Som reserve setter du i seks like AA-batterier etter merkene + og − og lukker dekselet.
+1. Snu EV3 på siden i hånden, med høyttaleren opp. Kablene står fortsatt i.
+2. Klem på de to tappene ved høyttaleren, og ta batterilokket av.
+3. Sett i seks nye AA-batterier som på tegningen, og sett lokket på. Det oppladbare batteriet passer også og trenger ikke lokk.
 
 **RU**
 
-1. Держите блок на весу и отожмите нижние защёлки, показанные на крышке AA.
-2. Снимите крышку или аккумулятор и защёлкните заряженный аккумулятор EV3.
-3. Для запасного варианта вставьте шесть одинаковых батареек AA по меткам + и − и защёлкните крышку.
+1. Поверните EV3 в руках набок, динамиком вверх. Кабели остаются подключёнными.
+2. Нажмите на два язычка у динамика и снимите крышку батарейного отсека.
+3. Вставьте шесть новых батареек AA, как на рисунке, и закройте крышку. Аккумулятор тоже подходит, крышка ему не нужна.
 
 **DE**
 
-1. Halte den EV3 hoch und löse unten die Rastnasen wie am abgebildeten AA-Deckel.
-2. Entferne Deckel oder Akku und raste einen geladenen EV3-Akku ein.
-3. Setze ersatzweise sechs gleiche AA-Batterien gemäß + und − ein und schließe den Deckel.
+1. Drehe den EV3 in der Hand auf die Seite, den Lautsprecher nach oben. Die Kabel bleiben eingesteckt.
+2. Drücke auf die zwei Laschen am Lautsprecher und nimm den Batteriedeckel ab.
+3. Setze sechs neue AA-Batterien wie gezeichnet ein und schließe den Deckel. Der Akku passt auch und braucht keinen Deckel.
 
 
 
@@ -1328,27 +1332,27 @@ Page 16 of the author's guide.
 
 **EN**
 
-1. Keep cables clear, screen up and ports A–D towards the rider with the shorter cable.
-2. Press straight down onto all four blue pins until flush.
-3. Connect the rider by the screen to B and the other to C, then repeat steps 41–42.
+1. Turn the EV3 back, screen up. Ports A to D point towards the rider with the 25 cm cable.
+2. Press it straight down onto the four blue pins. No cable lies under it.
+3. Compare both cables with step 42.
 
 **NB**
 
-1. Hold kablene unna, skjermen opp og portene A–D mot figuren med kortest kabel.
-2. Trykk rett ned på alle fire blå pinner til klossen ligger tett inntil.
-3. Koble figuren ved skjermen til B og den andre til C og gjenta trinn 41–42.
+1. Snu EV3 tilbake med skjermen opp. Port A til D peker mot figuren med kabelen på 25 cm.
+2. Trykk den rett ned på de fire blå pinnene. Ingen kabel ligger under.
+3. Sammenlign begge kablene med trinn 42.
 
 **RU**
 
-1. Отведите кабели и держите блок экраном вверх, портами A–D к фигурке с коротким кабелем.
-2. Насадите блок сверху до упора на все четыре синих штифта.
-3. Подключите фигурку у экрана к B, вторую к C и повторите шаги 41–42.
+1. Поверните EV3 обратно экраном вверх. Порты A–D смотрят на фигурку с кабелем 25 см.
+2. Наденьте его сверху на четыре синих штифта. Под ним не должно быть кабелей.
+3. Сравните оба кабеля с рисунком шага 42.
 
 **DE**
 
-1. Halte Kabel fern, Display nach oben und Anschlüsse A–D zur Figur mit kürzerem Kabel.
-2. Drücke den Baustein von oben bündig auf alle vier blauen Stifte.
-3. Verbinde die Figur am Display mit B und die andere mit C und wiederhole Schritte 41–42.
+1. Drehe den EV3 zurück, Bildschirm nach oben. Die Anschlüsse A bis D zeigen zur Figur mit dem 25-cm-Kabel.
+2. Drücke ihn gerade auf die vier blauen Stifte. Kein Kabel liegt darunter.
+3. Vergleiche beide Kabel mit Schritt 42.
 
 
 
