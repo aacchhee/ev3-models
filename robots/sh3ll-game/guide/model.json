@@ -1,6 +1,11 @@
 {
  "designer": "Ricardo Oliveira",
- "credit": "Ricardo Oliveira · LEGO",
+ "credit": [
+  "© 2013 Ricardo Oliveira for The LEGO Group. Redrawn by Brick Studio. Revised gear and claw assembly, EV3 tilt, wiring and battery access. LDraw.org · CC BY 2.0 / 4.0.",
+  "© 2013 Ricardo Oliveira for The LEGO Group. Tegnet på nytt av Brick Studio. Endret montering av tannhjul og klo, helning på EV3, kabling og tilgang til batteriet. LDraw.org · CC BY 2.0 / 4.0.",
+  "© 2013 Ricardo Oliveira для LEGO Group. Новые рисунки Brick Studio. Изменены сборка шестерён и захвата, наклон блока EV3, прокладка проводов и доступ к батарее. LDraw.org · CC BY 2.0 / 4.0.",
+  "© 2013 Ricardo Oliveira für die LEGO Gruppe. Neu gezeichnet von Brick Studio. Geänderte Montage von Zahnrädern und Greifer, Neigung des EV3, Kabelführung und Batteriezugang. LDraw.org · CC BY 2.0 / 4.0."
+ ],
  "extra": [
   [
    "Change the batteries",
@@ -154,32 +159,33 @@
   },
   {
    "text": [
-    "Fit the small tan gear between the arms.\nFace its teeth forwards.",
-    "Sett det lille beige tannhjulet mellom armene.\nVend tennene fremover.",
-    "Надень маленькую бежевую шестерню между рожками вилки.\nНаправь зубья вперёд.",
-    "Setze das kleine beige Zahnrad zwischen die Arme.\nDie Zähne zeigen nach vorn."
+    "Fit the small tan gear between the arms.\nFace its teeth forwards.\nPush it up to the fork.",
+    "Sett det lille beige tannhjulet mellom armene.\nVend tennene fremover.\nSkyv det helt inn til gaffelen.",
+    "Надень маленькую бежевую шестерню между рожками вилки.\nНаправь зубья вперёд.\nПридвиньте её вплотную к вилке.",
+    "Setze das kleine beige Zahnrad zwischen die Arme.\nDie Zähne zeigen nach vorn.\nSchiebe es bis an die Gabel."
    ],
    "parts": "6589-19:1",
    "detail": 1
   },
   {
    "text": [
-    "Hold the large tan gear inside the fork.\nSlide the 8L axle through the red connector, fork and gear up to the stop.",
-    "Hold det store beige tannhjulet i gaffelen.\nSkyv 8L-akselen gjennom det røde leddet, gaffelen og tannhjulet til stopp.",
-    "Держи большую бежевую шестерню в вилке.\nПродень ось 8L через красный соединитель, вилку и шестерню до упора.",
-    "Halte das große beige Zahnrad in der Gabel.\nSchiebe die 8L-Achse bis zum Anschlag durch roten Verbinder, Gabel und Zahnrad."
+    "Hold the large tan gear inside the fork with its teeth facing the small gear.\nSlide the 8L axle through the red connector, fork and gear.\nStop when the tip is flush with the outside of the fork.",
+    "Hold det store beige tannhjulet i gaffelen med tennene mot det lille hjulet.\nSkyv 8L-akselen gjennom den røde koblingen, gaffelen og tannhjulet.\nStopp når enden er i flukt med utsiden av gaffelen.",
+    "Держите большую бежевую шестерню в вилке зубьями к малой.\nПроденьте ось 8L через красный соединитель, вилку и шестерню.\nОстановитесь, когда кончик оси будет вровень с внешней стороной вилки.",
+    "Halte das große beige Zahnrad in der Gabel, die Zähne zum kleinen Zahnrad.\nSchiebe die 8L-Achse durch den roten Verbinder, die Gabel und das Zahnrad.\nHalte an, sobald die Spitze mit der Außenseite der Gabel bündig ist."
    ],
    "parts": "32198a-19:1 55013-72:1",
    "detail": 1
   },
   {
    "text": [
-    "Slide the black 20-tooth gear up to the fork.\nCheck that the gears turn.",
-    "Skyv det svarte tannhjulet med 20 tenner inntil gaffelen.\nSjekk at hjulene går rundt.",
-    "Придвинь чёрную шестерню с 20 зубьями к вилке.\nПроверь вращение шестерён.",
-    "Schiebe das schwarze Zahnrad mit 20 Zähnen bis zur Gabel.\nPrüfe, ob die Räder drehen."
+    "Lower the black 20-tooth gear against the outside of the fork.\nAlign the cross hole and push the 8L axle in to its stop.\nCheck that the gears turn freely.",
+    "Senk det svarte tannhjulet med 20 tenner ned langs utsiden av gaffelen.\nRett inn krysshullet og skyv 8L-akselen helt inn til stoppen.\nSjekk at tannhjulene går lett rundt.",
+    "Опустите чёрную шестерню с 20 зубьями снаружи вплотную к вилке.\nСовместите крестообразное отверстие и вдвиньте ось 8L до упора.\nПроверьте, легко ли вращаются шестерни.",
+    "Setze das schwarze Zahnrad mit 20 Zähnen von oben außen an die Gabel.\nRichte das Kreuzloch aus und schiebe die 8L-Achse bis zum Anschlag hinein.\nPrüfe, ob sich die Zahnräder leicht drehen."
    ],
-   "parts": "32269-0:1"
+   "parts": "32269-0:1",
+   "detail": 2
   },
   {
    "text": [
@@ -221,12 +227,13 @@
   },
   {
    "text": [
-    "Push a 5L axle into each tip.\nTurn the axles to match the crosses.",
-    "Skyv en 5L-aksel inn i hver spiss.\nVri akslene så de passer i kryssene.",
-    "Вставь ось 5L в каждый конец.\nПоверни оси по форме крестовых отверстий.",
-    "Schiebe je eine 5L-Achse in die Spitzen.\nDrehe die Achsen passend zu den Kreuzlöchern."
+    "Push a 5L axle into each bent tip until flush on the far side.\nLeave four hole widths on this side.",
+    "Skyv en 5L-aksel inn i hver bøyde spiss til enden flukter med baksiden.\nLa fire hullbredder stikke ut på denne siden.",
+    "Вставьте по оси 5L в концы изогнутых балок заподлицо с дальней стороной.\nС этой стороны оставьте по четыре ширины отверстия.",
+    "Schiebe je eine 5L-Achse in die abgewinkelten Spitzen, bis sie auf der Rückseite bündig ist.\nLass auf dieser Seite vier Lochbreiten überstehen."
    ],
-   "parts": "32073-71:2"
+   "parts": "32073-71:2",
+   "detail": 1
   },
   {
    "text": [
@@ -258,10 +265,10 @@
   },
   {
    "text": [
-    "Keep the claw open.\nSlide hole 3 of the long beam onto the 8L axle.",
-    "Hold kloen åpen.\nTre hull 3 i den lange bjelken på 8L-akselen.",
-    "Оставь захват открытым.\nНадень длинную балку третьим отверстием на ось 8L.",
-    "Halte den Greifer offen.\nSchiebe Loch 3 des langen Balkens auf die 8L-Achse."
+    "Close the jaws and hold the 9L beam upright with its four empty holes at the bottom.\nSlide hole 3 from the bottom onto the 8L axle.\nMesh the gears and hold the beam upright through step 30.",
+    "Lukk kloa og hold 9L-bjelken loddrett med de fire tomme hullene nederst.\nSkyv hull 3 nedenfra inn på 8L-akselen.\nLa tannhjulene gripe inn i hverandre og hold bjelken loddrett til og med trinn 30.",
+    "Сомкните захват и держите балку 9L вертикально, четырьмя свободными отверстиями вниз.\nНаденьте её третьим отверстием снизу на ось 8L.\nСцепите шестерни и держите балку вертикально до конца шага 30.",
+    "Schließe die Backen und halte den 9L-Träger senkrecht mit den vier freien Löchern unten.\nSchiebe Loch 3 von unten auf die 8L-Achse.\nLass die Zahnräder ineinandergreifen und halte den Träger bis zum Ende von Schritt 30 senkrecht."
    ],
    "parts": "",
    "detail": 1
@@ -296,10 +303,10 @@
   },
   {
    "text": [
-    "Turn the black gear gently.\nCheck that both jaws move.",
-    "Drei det svarte tannhjulet forsiktig.\nSjekk at begge kjevene beveger seg.",
-    "Осторожно поверни чёрную шестерню.\nПроверь ход обеих губок.",
-    "Drehe das schwarze Zahnrad vorsichtig.\nPrüfe, ob sich beide Backen bewegen."
+    "Swing the beam down, letting the gears turn.\nTurn the black gear gently to close and reopen the jaws.\nStop before the bent beam touches the red bush.",
+    "Sving bjelken ned og la tannhjulene gå rundt.\nDrei forsiktig på det svarte tannhjulet for å lukke og åpne kloa.\nStopp før den bøyde bjelken treffer den røde bøssingen.",
+    "Опустите балку, давая шестерням вращаться.\nПлавно поверните чёрную шестерню, чтобы закрыть и снова открыть захват.\nОстановитесь, прежде чем изогнутая балка коснётся красной втулки.",
+    "Schwenke den Träger nach unten und lass die Zahnräder mitdrehen.\nDrehe das schwarze Zahnrad behutsam, um die Backen zu schließen und wieder zu öffnen.\nHalte an, bevor der gebogene Träger die rote Buchse berührt."
    ],
    "parts": ""
   },
@@ -341,10 +348,10 @@
   },
   {
    "text": [
-    "Slide the end of the long beam between the tabs.\nLine up the middle holes with the end hole.",
-    "Skyv enden av den lange bjelken mellom festene.\nRett inn midthullene mot endehullet.",
-    "Вдвинь конец длинной балки между выступами.\nСовмести средние отверстия с крайним отверстием балки.",
-    "Schiebe das Ende des langen Balkens zwischen die Laschen.\nRichte beide Mittellöcher am Endloch aus."
+    "Slide the end of the long beam between the tabs.\nLine up the middle holes with the end hole.\nSupport the motor until the tan pin secures it in step 38.",
+    "Skyv enden av den lange bjelken mellom festene.\nRett inn midthullene mot endehullet.\nStøtt motoren til den beige pinnen låser den i trinn 38.",
+    "Вдвинь конец длинной балки между выступами.\nСовмести средние отверстия с крайним отверстием балки.\nПридерживайте мотор, пока не закрепите его бежевым штифтом на шаге 38.",
+    "Schiebe das Ende des langen Balkens zwischen die Laschen.\nRichte beide Mittellöcher am Endloch aus.\nStütze den Motor, bis der beige Stift ihn in Schritt 38 sichert."
    ],
    "parts": "",
    "detail": 1
@@ -600,10 +607,10 @@
   },
   {
    "text": [
-    "Slide the end of the long beam between the tabs.\nLine up the middle holes with the end hole.",
-    "Skyv enden av den lange bjelken mellom festene.\nRett inn midthullene mot endehullet.",
-    "Вдвинь конец длинной балки между выступами.\nСовмести средние отверстия с крайним отверстием балки.",
-    "Schiebe das Ende des langen Balkens zwischen die Laschen.\nRichte beide Mittellöcher am Endloch aus."
+    "Slide the end of the long beam between the tabs.\nLine up the middle holes with the end hole.\nSupport the motor until the tan pin secures it in step 65.",
+    "Skyv enden av den lange bjelken mellom festene.\nRett inn midthullene mot endehullet.\nStøtt motoren til den beige pinnen låser den i trinn 65.",
+    "Вдвинь конец длинной балки между выступами.\nСовмести средние отверстия с крайним отверстием балки.\nПридерживайте мотор, пока не закрепите его бежевым штифтом на шаге 65.",
+    "Schiebe das Ende des langen Balkens zwischen die Laschen.\nRichte beide Mittellöcher am Endloch aus.\nStütze den Motor, bis der beige Stift ihn in Schritt 65 sichert."
    ],
    "parts": "",
    "detail": 1
@@ -878,10 +885,10 @@
   },
   {
    "text": [
-    "Hold a tall panel beside the beam.\nTuck its bottom edge under the blue pin.",
-    "Hold et høyt panel ved siden av bjelken.\nFør den nedre kanten under den blå pinnen.",
-    "Приложи высокую панель к балке.\nЗаведи нижний край под синий штифт.",
-    "Halte die hohe Verkleidung neben den Balken.\nSchiebe den unteren Rand unter den blauen Stift."
+    "Hold a tall panel beside the beam.\nTuck its bottom edge under the blue pin.\nHold the panel until you join it to the upright in step 97.",
+    "Hold et høyt panel ved siden av bjelken.\nFør den nedre kanten under den blå pinnen.\nHold panelet til du fester det til stolpen i trinn 97.",
+    "Приложи высокую панель к балке.\nЗаведи нижний край под синий штифт.\nПридерживайте панель, пока не прикрепите её к стойке на шаге 97.",
+    "Halte die hohe Verkleidung neben den Balken.\nSchiebe den unteren Rand unter den blauen Stift.\nHalte das Paneel fest, bis du es in Schritt 97 am Pfosten befestigst."
    ],
    "parts": "64393-15:1"
   },
@@ -943,10 +950,10 @@
   },
   {
    "text": [
-    "Hold a tall panel beside the beam.\nTuck its bottom edge under the blue pin.",
-    "Hold et høyt panel ved siden av bjelken.\nFør den nedre kanten under den blå pinnen.",
-    "Приложи высокую панель к балке.\nЗаведи нижний край под синий штифт.",
-    "Halte die hohe Verkleidung neben den Balken.\nSchiebe den unteren Rand unter den blauen Stift."
+    "Hold a tall panel beside the beam.\nTuck its bottom edge under the blue pin.\nHold the panel until you join it to the upright in step 104.",
+    "Hold et høyt panel ved siden av bjelken.\nFør den nedre kanten under den blå pinnen.\nHold panelet til du fester det til stolpen i trinn 104.",
+    "Приложи высокую панель к балке.\nЗаведи нижний край под синий штифт.\nПридерживайте панель, пока не прикрепите её к стойке на шаге 104.",
+    "Halte die hohe Verkleidung neben den Balken.\nSchiebe den unteren Rand unter den blauen Stift.\nHalte das Paneel fest, bis du es in Schritt 104 am Pfosten befestigst."
    ],
    "parts": "64681-15:1"
   },
@@ -1468,5 +1475,6 @@
    "detail": 1,
    "optional": 1
   }
- ]
+ ],
+ "license": "https://creativecommons.org/licenses/by-sa/4.0/"
 }

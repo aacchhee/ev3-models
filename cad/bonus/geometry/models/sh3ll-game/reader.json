@@ -318,10 +318,10 @@
   },
   {
    "text": [
-    "Fit the small tan gear between the arms. Face its teeth forwards.",
-    "Sett det lille beige tannhjulet mellom armene. Vend tennene fremover.",
-    "Надень маленькую бежевую шестерню между рожками вилки. Направь зубья вперёд.",
-    "Setze das kleine beige Zahnrad zwischen die Arme. Die Zähne zeigen nach vorn."
+    "Fit the small tan gear between the arms. Face its teeth forwards. Push it up to the fork.",
+    "Sett det lille beige tannhjulet mellom armene. Vend tennene fremover. Skyv det helt inn til gaffelen.",
+    "Надень маленькую бежевую шестерню между рожками вилки. Направь зубья вперёд. Придвиньте её вплотную к вилке.",
+    "Setze das kleine beige Zahnrad zwischen die Arme. Die Zähne zeigen nach vorn. Schiebe es bis an die Gabel."
    ],
    "pages": [
     7,
@@ -337,10 +337,10 @@
   },
   {
    "text": [
-    "Hold the large tan gear inside the fork. Slide the 8L axle through the red connector, fork and gear up to the stop.",
-    "Hold det store beige tannhjulet i gaffelen. Skyv 8L-akselen gjennom det røde leddet, gaffelen og tannhjulet til stopp.",
-    "Держи большую бежевую шестерню в вилке. Продень ось 8L через красный соединитель, вилку и шестерню до упора.",
-    "Halte das große beige Zahnrad in der Gabel. Schiebe die 8L-Achse bis zum Anschlag durch roten Verbinder, Gabel und Zahnrad."
+    "Hold the large tan gear inside the fork with its teeth facing the small gear. Slide the 8L axle through the red connector, fork and gear. Stop when the tip is flush with the outside of the fork.",
+    "Hold det store beige tannhjulet i gaffelen med tennene mot det lille hjulet. Skyv 8L-akselen gjennom den røde koblingen, gaffelen og tannhjulet. Stopp når enden er i flukt med utsiden av gaffelen.",
+    "Держите большую бежевую шестерню в вилке зубьями к малой. Проденьте ось 8L через красный соединитель, вилку и шестерню. Остановитесь, когда кончик оси будет вровень с внешней стороной вилки.",
+    "Halte das große beige Zahnrad in der Gabel, die Zähne zum kleinen Zahnrad. Schiebe die 8L-Achse durch den roten Verbinder, die Gabel und das Zahnrad. Halte an, sobald die Spitze mit der Außenseite der Gabel bündig ist."
    ],
    "pages": [
     8,
@@ -357,10 +357,10 @@
   },
   {
    "text": [
-    "Slide the black 20-tooth gear up to the fork. Check that the gears turn.",
-    "Skyv det svarte tannhjulet med 20 tenner inntil gaffelen. Sjekk at hjulene går rundt.",
-    "Придвинь чёрную шестерню с 20 зубьями к вилке. Проверь вращение шестерён.",
-    "Schiebe das schwarze Zahnrad mit 20 Zähnen bis zur Gabel. Prüfe, ob die Räder drehen."
+    "Lower the black 20-tooth gear against the outside of the fork. Align the cross hole and push the 8L axle in to its stop. Check that the gears turn freely.",
+    "Senk det svarte tannhjulet med 20 tenner ned langs utsiden av gaffelen. Rett inn krysshullet og skyv 8L-akselen helt inn til stoppen. Sjekk at tannhjulene går lett rundt.",
+    "Опустите чёрную шестерню с 20 зубьями снаружи вплотную к вилке. Совместите крестообразное отверстие и вдвиньте ось 8L до упора. Проверьте, легко ли вращаются шестерни.",
+    "Setze das schwarze Zahnrad mit 20 Zähnen von oben außen an die Gabel. Richte das Kreuzloch aus und schiebe die 8L-Achse bis zum Anschlag hinein. Prüfe, ob sich die Zahnräder leicht drehen."
    ],
    "pages": [
     9,
@@ -370,7 +370,9 @@
     "32269-0": 1
    },
    "pictures": [
-    "steps/sh3ll-game-18.png"
+    "steps/sh3ll-game-18.png",
+    "steps/sh3ll-game-18a.png",
+    "steps/sh3ll-game-18b.png"
    ]
   },
   {
@@ -450,10 +452,10 @@
   },
   {
    "text": [
-    "Push a 5L axle into each tip. Turn the axles to match the crosses.",
-    "Skyv en 5L-aksel inn i hver spiss. Vri akslene så de passer i kryssene.",
-    "Вставь ось 5L в каждый конец. Поверни оси по форме крестовых отверстий.",
-    "Schiebe je eine 5L-Achse in die Spitzen. Drehe die Achsen passend zu den Kreuzlöchern."
+    "Push a 5L axle into each bent tip until flush on the far side. Leave four hole widths on this side.",
+    "Skyv en 5L-aksel inn i hver bøyde spiss til enden flukter med baksiden. La fire hullbredder stikke ut på denne siden.",
+    "Вставьте по оси 5L в концы изогнутых балок заподлицо с дальней стороной. С этой стороны оставьте по четыре ширины отверстия.",
+    "Schiebe je eine 5L-Achse in die abgewinkelten Spitzen, bis sie auf der Rückseite bündig ist. Lass auf dieser Seite vier Lochbreiten überstehen."
    ],
    "pages": [
     10,
@@ -463,7 +465,8 @@
     "32073-71": 2
    },
    "pictures": [
-    "steps/sh3ll-game-23.png"
+    "steps/sh3ll-game-23.png",
+    "steps/sh3ll-game-23a.png"
    ]
   },
   {
@@ -525,10 +528,10 @@
   },
   {
    "text": [
-    "Keep the claw open. Slide hole 3 of the long beam onto the 8L axle.",
-    "Hold kloen åpen. Tre hull 3 i den lange bjelken på 8L-akselen.",
-    "Оставь захват открытым. Надень длинную балку третьим отверстием на ось 8L.",
-    "Halte den Greifer offen. Schiebe Loch 3 des langen Balkens auf die 8L-Achse."
+    "Close the jaws and hold the 9L beam upright with its four empty holes at the bottom. Slide hole 3 from the bottom onto the 8L axle. Mesh the gears and hold the beam upright through step 30.",
+    "Lukk kloa og hold 9L-bjelken loddrett med de fire tomme hullene nederst. Skyv hull 3 nedenfra inn på 8L-akselen. La tannhjulene gripe inn i hverandre og hold bjelken loddrett til og med trinn 30.",
+    "Сомкните захват и держите балку 9L вертикально, четырьмя свободными отверстиями вниз. Наденьте её третьим отверстием снизу на ось 8L. Сцепите шестерни и держите балку вертикально до конца шага 30.",
+    "Schließe die Backen und halte den 9L-Träger senkrecht mit den vier freien Löchern unten. Schiebe Loch 3 von unten auf die 8L-Achse. Lass die Zahnräder ineinandergreifen und halte den Träger bis zum Ende von Schritt 30 senkrecht."
    ],
    "pages": [
     10,
@@ -597,10 +600,10 @@
   },
   {
    "text": [
-    "Turn the black gear gently. Check that both jaws move.",
-    "Drei det svarte tannhjulet forsiktig. Sjekk at begge kjevene beveger seg.",
-    "Осторожно поверни чёрную шестерню. Проверь ход обеих губок.",
-    "Drehe das schwarze Zahnrad vorsichtig. Prüfe, ob sich beide Backen bewegen."
+    "Swing the beam down, letting the gears turn. Turn the black gear gently to close and reopen the jaws. Stop before the bent beam touches the red bush.",
+    "Sving bjelken ned og la tannhjulene gå rundt. Drei forsiktig på det svarte tannhjulet for å lukke og åpne kloa. Stopp før den bøyde bjelken treffer den røde bøssingen.",
+    "Опустите балку, давая шестерням вращаться. Плавно поверните чёрную шестерню, чтобы закрыть и снова открыть захват. Остановитесь, прежде чем изогнутая балка коснётся красной втулки.",
+    "Schwenke den Träger nach unten und lass die Zahnräder mitdrehen. Drehe das schwarze Zahnrad behutsam, um die Backen zu schließen und wieder zu öffnen. Halte an, bevor der gebogene Träger die rote Buchse berührt."
    ],
    "pages": [
     13,
@@ -685,10 +688,10 @@
   },
   {
    "text": [
-    "Slide the end of the long beam between the tabs. Line up the middle holes with the end hole.",
-    "Skyv enden av den lange bjelken mellom festene. Rett inn midthullene mot endehullet.",
-    "Вдвинь конец длинной балки между выступами. Совмести средние отверстия с крайним отверстием балки.",
-    "Schiebe das Ende des langen Balkens zwischen die Laschen. Richte beide Mittellöcher am Endloch aus."
+    "Slide the end of the long beam between the tabs. Line up the middle holes with the end hole. Support the motor until the tan pin secures it in step 38.",
+    "Skyv enden av den lange bjelken mellom festene. Rett inn midthullene mot endehullet. Støtt motoren til den beige pinnen låser den i trinn 38.",
+    "Вдвинь конец длинной балки между выступами. Совмести средние отверстия с крайним отверстием балки. Придерживайте мотор, пока не закрепите его бежевым штифтом на шаге 38.",
+    "Schiebe das Ende des langen Balkens zwischen die Laschen. Richte beide Mittellöcher am Endloch aus. Stütze den Motor, bis der beige Stift ihn in Schritt 38 sichert."
    ],
    "pages": [
     14,
@@ -1191,10 +1194,10 @@
   },
   {
    "text": [
-    "Slide the end of the long beam between the tabs. Line up the middle holes with the end hole.",
-    "Skyv enden av den lange bjelken mellom festene. Rett inn midthullene mot endehullet.",
-    "Вдвинь конец длинной балки между выступами. Совмести средние отверстия с крайним отверстием балки.",
-    "Schiebe das Ende des langen Balkens zwischen die Laschen. Richte beide Mittellöcher am Endloch aus."
+    "Slide the end of the long beam between the tabs. Line up the middle holes with the end hole. Support the motor until the tan pin secures it in step 65.",
+    "Skyv enden av den lange bjelken mellom festene. Rett inn midthullene mot endehullet. Støtt motoren til den beige pinnen låser den i trinn 65.",
+    "Вдвинь конец длинной балки между выступами. Совмести средние отверстия с крайним отверстием балки. Придерживайте мотор, пока не закрепите его бежевым штифтом на шаге 65.",
+    "Schiebe das Ende des langen Balkens zwischen die Laschen. Richte beide Mittellöcher am Endloch aus. Stütze den Motor, bis der beige Stift ihn in Schritt 65 sichert."
    ],
    "pages": [
     22,
@@ -1735,10 +1738,10 @@
   },
   {
    "text": [
-    "Hold a tall panel beside the beam. Tuck its bottom edge under the blue pin.",
-    "Hold et høyt panel ved siden av bjelken. Før den nedre kanten under den blå pinnen.",
-    "Приложи высокую панель к балке. Заведи нижний край под синий штифт.",
-    "Halte die hohe Verkleidung neben den Balken. Schiebe den unteren Rand unter den blauen Stift."
+    "Hold a tall panel beside the beam. Tuck its bottom edge under the blue pin. Hold the panel until you join it to the upright in step 97.",
+    "Hold et høyt panel ved siden av bjelken. Før den nedre kanten under den blå pinnen. Hold panelet til du fester det til stolpen i trinn 97.",
+    "Приложи высокую панель к балке. Заведи нижний край под синий штифт. Придерживайте панель, пока не прикрепите её к стойке на шаге 97.",
+    "Halte die hohe Verkleidung neben den Balken. Schiebe den unteren Rand unter den blauen Stift. Halte das Paneel fest, bis du es in Schritt 97 am Pfosten befestigst."
    ],
    "pages": [
     32,
@@ -1866,10 +1869,10 @@
   },
   {
    "text": [
-    "Hold a tall panel beside the beam. Tuck its bottom edge under the blue pin.",
-    "Hold et høyt panel ved siden av bjelken. Før den nedre kanten under den blå pinnen.",
-    "Приложи высокую панель к балке. Заведи нижний край под синий штифт.",
-    "Halte die hohe Verkleidung neben den Balken. Schiebe den unteren Rand unter den blauen Stift."
+    "Hold a tall panel beside the beam. Tuck its bottom edge under the blue pin. Hold the panel until you join it to the upright in step 104.",
+    "Hold et høyt panel ved siden av bjelken. Før den nedre kanten under den blå pinnen. Hold panelet til du fester det til stolpen i trinn 104.",
+    "Приложи высокую панель к балке. Заведи нижний край под синий штифт. Придерживайте панель, пока не прикрепите её к стойке на шаге 104.",
+    "Halte die hohe Verkleidung neben den Balken. Schiebe den unteren Rand unter den blauen Stift. Halte das Paneel fest, bis du es in Schritt 104 am Pfosten befestigst."
    ],
    "pages": [
     32,

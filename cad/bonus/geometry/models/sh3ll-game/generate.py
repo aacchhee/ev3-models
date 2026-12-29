@@ -51,12 +51,41 @@ def drawing_options(enabled):
                         line[1] = tuple(space*a + (1-space)*b for a, b in zip(*line))
             return pictures
 
+    import sections
+    draw_section = sections.draw
+
+    def cup(library, parts, detail, file, fields):
+        # The rim has its axis along local Z. Present the same triangles
+        # along local X to frame the tyre around the inserted rim.
+        i = detail['axis'] - 1
+        name, colour, at, matrix = parts[i]
+        if name != '56145':
+            return draw_section(library, parts, detail, file, fields)
+
+        class Rim:
+            def male(self, part):
+                return part == '56145.dat'
+
+            def pin_axis(self, part):
+                return np.array([[-25, 0, 0], [25, 0, 0]])
+
+            def triangles(self, part):
+                shape = library.triangles(part)
+                return shape[..., [2, 0, 1]] if part == '56145.dat' else shape
+
+        rows = parts.copy()
+        axes = np.reshape(matrix, (3, 3))[:, [2, 0, 1]]
+        rows[i] = name, colour, at, axes.ravel()
+        return draw_section(Rim(), rows, detail, file, fields)
+
+    sections.draw = cup
     original = cables.Leads, bonus.Library
     try:
         cables.Leads, bonus.Library = Leads, Library
         yield
     finally:
         cables.Leads, bonus.Library = original
+        sections.draw = draw_section
 
 
 def generate(work, args):

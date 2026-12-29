@@ -244,13 +244,13 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 [PDF 7](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=7) · 1 × `6589:19`
 
-**EN** · Fit the small tan gear between the arms. Face its teeth forwards.
+**EN** · Fit the small tan gear between the arms. Face its teeth forwards. Push it up to the fork.
 
-**NB** · Sett det lille beige tannhjulet mellom armene. Vend tennene fremover.
+**NB** · Sett det lille beige tannhjulet mellom armene. Vend tennene fremover. Skyv det helt inn til gaffelen.
 
-**RU** · Надень маленькую бежевую шестерню между рожками вилки. Направь зубья вперёд.
+**RU** · Надень маленькую бежевую шестерню между рожками вилки. Направь зубья вперёд. Придвиньте её вплотную к вилке.
 
-**DE** · Setze das kleine beige Zahnrad zwischen die Arme. Die Zähne zeigen nach vorn.
+**DE** · Setze das kleine beige Zahnrad zwischen die Arme. Die Zähne zeigen nach vorn. Schiebe es bis an die Gabel.
 
 ![SH3LL Game (EV3 GAME) · 16](steps/sh3ll-game-16.png)
 
@@ -260,13 +260,13 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 [PDF 8](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=8) · 1 × `32198a:19` · 1 × `55013:72`
 
-**EN** · Hold the large tan gear inside the fork. Slide the 8L axle through the red connector, fork and gear up to the stop.
+**EN** · Hold the large tan gear inside the fork with its teeth facing the small gear. Slide the 8L axle through the red connector, fork and gear. Stop when the tip is flush with the outside of the fork.
 
-**NB** · Hold det store beige tannhjulet i gaffelen. Skyv 8L-akselen gjennom det røde leddet, gaffelen og tannhjulet til stopp.
+**NB** · Hold det store beige tannhjulet i gaffelen med tennene mot det lille hjulet. Skyv 8L-akselen gjennom den røde koblingen, gaffelen og tannhjulet. Stopp når enden er i flukt med utsiden av gaffelen.
 
-**RU** · Держи большую бежевую шестерню в вилке. Продень ось 8L через красный соединитель, вилку и шестерню до упора.
+**RU** · Держите большую бежевую шестерню в вилке зубьями к малой. Проденьте ось 8L через красный соединитель, вилку и шестерню. Остановитесь, когда кончик оси будет вровень с внешней стороной вилки.
 
-**DE** · Halte das große beige Zahnrad in der Gabel. Schiebe die 8L-Achse bis zum Anschlag durch roten Verbinder, Gabel und Zahnrad.
+**DE** · Halte das große beige Zahnrad in der Gabel, die Zähne zum kleinen Zahnrad. Schiebe die 8L-Achse durch den roten Verbinder, die Gabel und das Zahnrad. Halte an, sobald die Spitze mit der Außenseite der Gabel bündig ist.
 
 ![SH3LL Game (EV3 GAME) · 17](steps/sh3ll-game-17.png)
 
@@ -276,15 +276,19 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 [PDF 9](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=9) · 1 × `32269:0`
 
-**EN** · Slide the black 20-tooth gear up to the fork. Check that the gears turn.
+**EN** · Lower the black 20-tooth gear against the outside of the fork. Align the cross hole and push the 8L axle in to its stop. Check that the gears turn freely.
 
-**NB** · Skyv det svarte tannhjulet med 20 tenner inntil gaffelen. Sjekk at hjulene går rundt.
+**NB** · Senk det svarte tannhjulet med 20 tenner ned langs utsiden av gaffelen. Rett inn krysshullet og skyv 8L-akselen helt inn til stoppen. Sjekk at tannhjulene går lett rundt.
 
-**RU** · Придвинь чёрную шестерню с 20 зубьями к вилке. Проверь вращение шестерён.
+**RU** · Опустите чёрную шестерню с 20 зубьями снаружи вплотную к вилке. Совместите крестообразное отверстие и вдвиньте ось 8L до упора. Проверьте, легко ли вращаются шестерни.
 
-**DE** · Schiebe das schwarze Zahnrad mit 20 Zähnen bis zur Gabel. Prüfe, ob die Räder drehen.
+**DE** · Setze das schwarze Zahnrad mit 20 Zähnen von oben außen an die Gabel. Richte das Kreuzloch aus und schiebe die 8L-Achse bis zum Anschlag hinein. Prüfe, ob sich die Zahnräder leicht drehen.
 
 ![SH3LL Game (EV3 GAME) · 18](steps/sh3ll-game-18.png)
+
+![SH3LL Game (EV3 GAME) · 18a](steps/sh3ll-game-18a.png)
+
+![SH3LL Game (EV3 GAME) · 18b](steps/sh3ll-game-18b.png)
 
 ## 19 / 155
 
@@ -350,15 +354,17 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 [PDF 10](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=10) · 2 × `32073:71`
 
-**EN** · Push a 5L axle into each tip. Turn the axles to match the crosses.
+**EN** · Push a 5L axle into each bent tip until flush on the far side. Leave four hole widths on this side.
 
-**NB** · Skyv en 5L-aksel inn i hver spiss. Vri akslene så de passer i kryssene.
+**NB** · Skyv en 5L-aksel inn i hver bøyde spiss til enden flukter med baksiden. La fire hullbredder stikke ut på denne siden.
 
-**RU** · Вставь ось 5L в каждый конец. Поверни оси по форме крестовых отверстий.
+**RU** · Вставьте по оси 5L в концы изогнутых балок заподлицо с дальней стороной. С этой стороны оставьте по четыре ширины отверстия.
 
-**DE** · Schiebe je eine 5L-Achse in die Spitzen. Drehe die Achsen passend zu den Kreuzlöchern.
+**DE** · Schiebe je eine 5L-Achse in die abgewinkelten Spitzen, bis sie auf der Rückseite bündig ist. Lass auf dieser Seite vier Lochbreiten überstehen.
 
 ![SH3LL Game (EV3 GAME) · 23](steps/sh3ll-game-23.png)
+
+![SH3LL Game (EV3 GAME) · 23a](steps/sh3ll-game-23a.png)
 
 ## 24 / 155
 
@@ -410,13 +416,13 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 [PDF 10](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=10)
 
-**EN** · Keep the claw open. Slide hole 3 of the long beam onto the 8L axle.
+**EN** · Close the jaws and hold the 9L beam upright with its four empty holes at the bottom. Slide hole 3 from the bottom onto the 8L axle. Mesh the gears and hold the beam upright through step 30.
 
-**NB** · Hold kloen åpen. Tre hull 3 i den lange bjelken på 8L-akselen.
+**NB** · Lukk kloa og hold 9L-bjelken loddrett med de fire tomme hullene nederst. Skyv hull 3 nedenfra inn på 8L-akselen. La tannhjulene gripe inn i hverandre og hold bjelken loddrett til og med trinn 30.
 
-**RU** · Оставь захват открытым. Надень длинную балку третьим отверстием на ось 8L.
+**RU** · Сомкните захват и держите балку 9L вертикально, четырьмя свободными отверстиями вниз. Наденьте её третьим отверстием снизу на ось 8L. Сцепите шестерни и держите балку вертикально до конца шага 30.
 
-**DE** · Halte den Greifer offen. Schiebe Loch 3 des langen Balkens auf die 8L-Achse.
+**DE** · Schließe die Backen und halte den 9L-Träger senkrecht mit den vier freien Löchern unten. Schiebe Loch 3 von unten auf die 8L-Achse. Lass die Zahnräder ineinandergreifen und halte den Träger bis zum Ende von Schritt 30 senkrecht.
 
 ![SH3LL Game (EV3 GAME) · 27](steps/sh3ll-game-27.png)
 
@@ -470,13 +476,13 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 [PDF 13](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=13)
 
-**EN** · Turn the black gear gently. Check that both jaws move.
+**EN** · Swing the beam down, letting the gears turn. Turn the black gear gently to close and reopen the jaws. Stop before the bent beam touches the red bush.
 
-**NB** · Drei det svarte tannhjulet forsiktig. Sjekk at begge kjevene beveger seg.
+**NB** · Sving bjelken ned og la tannhjulene gå rundt. Drei forsiktig på det svarte tannhjulet for å lukke og åpne kloa. Stopp før den bøyde bjelken treffer den røde bøssingen.
 
-**RU** · Осторожно поверни чёрную шестерню. Проверь ход обеих губок.
+**RU** · Опустите балку, давая шестерням вращаться. Плавно поверните чёрную шестерню, чтобы закрыть и снова открыть захват. Остановитесь, прежде чем изогнутая балка коснётся красной втулки.
 
-**DE** · Drehe das schwarze Zahnrad vorsichtig. Prüfe, ob sich beide Backen bewegen.
+**DE** · Schwenke den Träger nach unten und lass die Zahnräder mitdrehen. Drehe das schwarze Zahnrad behutsam, um die Backen zu schließen und wieder zu öffnen. Halte an, bevor der gebogene Träger die rote Buchse berührt.
 
 ![SH3LL Game (EV3 GAME) · 31](steps/sh3ll-game-31.png)
 
@@ -540,13 +546,13 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 [PDF 14](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=14)
 
-**EN** · Slide the end of the long beam between the tabs. Line up the middle holes with the end hole.
+**EN** · Slide the end of the long beam between the tabs. Line up the middle holes with the end hole. Support the motor until the tan pin secures it in step 38.
 
-**NB** · Skyv enden av den lange bjelken mellom festene. Rett inn midthullene mot endehullet.
+**NB** · Skyv enden av den lange bjelken mellom festene. Rett inn midthullene mot endehullet. Støtt motoren til den beige pinnen låser den i trinn 38.
 
-**RU** · Вдвинь конец длинной балки между выступами. Совмести средние отверстия с крайним отверстием балки.
+**RU** · Вдвинь конец длинной балки между выступами. Совмести средние отверстия с крайним отверстием балки. Придерживайте мотор, пока не закрепите его бежевым штифтом на шаге 38.
 
-**DE** · Schiebe das Ende des langen Balkens zwischen die Laschen. Richte beide Mittellöcher am Endloch aus.
+**DE** · Schiebe das Ende des langen Balkens zwischen die Laschen. Richte beide Mittellöcher am Endloch aus. Stütze den Motor, bis der beige Stift ihn in Schritt 38 sichert.
 
 ![SH3LL Game (EV3 GAME) · 36](steps/sh3ll-game-36.png)
 
@@ -948,13 +954,13 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 [PDF 22](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=22)
 
-**EN** · Slide the end of the long beam between the tabs. Line up the middle holes with the end hole.
+**EN** · Slide the end of the long beam between the tabs. Line up the middle holes with the end hole. Support the motor until the tan pin secures it in step 65.
 
-**NB** · Skyv enden av den lange bjelken mellom festene. Rett inn midthullene mot endehullet.
+**NB** · Skyv enden av den lange bjelken mellom festene. Rett inn midthullene mot endehullet. Støtt motoren til den beige pinnen låser den i trinn 65.
 
-**RU** · Вдвинь конец длинной балки между выступами. Совмести средние отверстия с крайним отверстием балки.
+**RU** · Вдвинь конец длинной балки между выступами. Совмести средние отверстия с крайним отверстием балки. Придерживайте мотор, пока не закрепите его бежевым штифтом на шаге 65.
 
-**DE** · Schiebe das Ende des langen Balkens zwischen die Laschen. Richte beide Mittellöcher am Endloch aus.
+**DE** · Schiebe das Ende des langen Balkens zwischen die Laschen. Richte beide Mittellöcher am Endloch aus. Stütze den Motor, bis der beige Stift ihn in Schritt 65 sichert.
 
 ![SH3LL Game (EV3 GAME) · 64](steps/sh3ll-game-64.png)
 
@@ -1386,13 +1392,13 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 [PDF 32](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=32) · 1 × `64393:15`
 
-**EN** · Hold a tall panel beside the beam. Tuck its bottom edge under the blue pin.
+**EN** · Hold a tall panel beside the beam. Tuck its bottom edge under the blue pin. Hold the panel until you join it to the upright in step 97.
 
-**NB** · Hold et høyt panel ved siden av bjelken. Før den nedre kanten under den blå pinnen.
+**NB** · Hold et høyt panel ved siden av bjelken. Før den nedre kanten under den blå pinnen. Hold panelet til du fester det til stolpen i trinn 97.
 
-**RU** · Приложи высокую панель к балке. Заведи нижний край под синий штифт.
+**RU** · Приложи высокую панель к балке. Заведи нижний край под синий штифт. Придерживайте панель, пока не прикрепите её к стойке на шаге 97.
 
-**DE** · Halte die hohe Verkleidung neben den Balken. Schiebe den unteren Rand unter den blauen Stift.
+**DE** · Halte die hohe Verkleidung neben den Balken. Schiebe den unteren Rand unter den blauen Stift. Halte das Paneel fest, bis du es in Schritt 97 am Pfosten befestigst.
 
 ![SH3LL Game (EV3 GAME) · 94](steps/sh3ll-game-94.png)
 
@@ -1488,13 +1494,13 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 [PDF 32](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=32) · 1 × `64681:15`
 
-**EN** · Hold a tall panel beside the beam. Tuck its bottom edge under the blue pin.
+**EN** · Hold a tall panel beside the beam. Tuck its bottom edge under the blue pin. Hold the panel until you join it to the upright in step 104.
 
-**NB** · Hold et høyt panel ved siden av bjelken. Før den nedre kanten under den blå pinnen.
+**NB** · Hold et høyt panel ved siden av bjelken. Før den nedre kanten under den blå pinnen. Hold panelet til du fester det til stolpen i trinn 104.
 
-**RU** · Приложи высокую панель к балке. Заведи нижний край под синий штифт.
+**RU** · Приложи высокую панель к балке. Заведи нижний край под синий штифт. Придерживайте панель, пока не прикрепите её к стойке на шаге 104.
 
-**DE** · Halte die hohe Verkleidung neben den Balken. Schiebe den unteren Rand unter den blauen Stift.
+**DE** · Halte die hohe Verkleidung neben den Balken. Schiebe den unteren Rand unter den blauen Stift. Halte das Paneel fest, bis du es in Schritt 104 am Pfosten befestigst.
 
 ![SH3LL Game (EV3 GAME) · 101](steps/sh3ll-game-101.png)
 

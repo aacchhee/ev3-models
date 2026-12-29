@@ -92,3 +92,15 @@ def pivot(angle):
 
 POSE = {f'{number[name]:02}': [(ids([136]), pivot(spec['tip']))]
         for name, spec in plan['drawings'].items() if spec.get('tip')}
+
+
+def upright(ref):
+    """Hold the closed jaws above the drive axle until the retaining pin is in."""
+    pose = plan['upright'][str(ref)]
+    return lambda at, matrix: (pose[:3], pose[3:])
+
+
+for label in ('mount-claw', 'claw-bush', 'centre-elbow', 'lock-elbows'):
+    refs = [int(r) for r in plan['upright'] if step_of[int(r)] <= number[label]]
+    for suffix in ('', 'a') if label == 'mount-claw' else ('',):
+        POSE[f'{number[label]:02}{suffix}'] = [(ids([ref]), upright(ref)) for ref in refs]
