@@ -6,7 +6,7 @@
 
 **Adult only.** Use the original LEGO EV3 firmware. If any check fails or the stop is uncertain, keep power off and skip the motor test.
 
-1. Power off. Trace each cable by hand. The scan checks types and cannot tell the two large motors apart. **A medium tool · B large left · C large right · 1 bumper · 4 floor colour**. Leave D empty before power and through launch.
+1. Power off. Trace each cable by hand. The scan checks types and cannot tell the two large motors apart. **A medium tool · B large on the button side · C large on the colour side · 1 bumper · 4 floor colour**. The bumper sits on the button side, the colour sensor on the colour side. Leave D empty before power and through launch.
 2. Steps 112 / 128 / 136. Return the empty tool to the start mark, 34° forward of vertical. Clear the level floor in both directions. The bumper is sampled only twice.
 3. Switch on and open **Brick Apps → Port View**. Check the ports. Press **Back**, the small button just below the screen on the left. Confirm the menu returns without motion. This checks the button only.
 
@@ -37,7 +37,7 @@ Select **File Navigation → PyRBF → COR3**. Holding **Enter** to open it can 
 
 **Kun voksne.** Bruk original LEGO EV3-fastvare. Ved feil eller usikker stopp skal strømmen være av. Hopp over motortesten.
 
-1. Slå av. Følg hver kabel for hånd. Skanningen sjekker typer, men skiller ikke de to store motorene. **A mellomstor verktøy · B stor venstre · C stor høyre · 1 støtfanger · 4 gulvfarge**. La D stå tom før du slår på og under start.
+1. Slå av. Følg hver kabel for hånd. Skanningen sjekker typer, men skiller ikke de to store motorene fra hverandre. **A mellomstor verktøy · B stor på knappsiden · C stor på fargesiden · 1 støtfanger · 4 gulvfarge**. Støtfangeren sitter på knappsiden, fargesensoren på fargesiden. La D stå tom før du slår på og under start.
 2. Trinn 112 / 128 / 136. Still det tomme verktøyet på startmerket, 34° frem fra loddrett. Rydd flatt gulv foran og bak. Støtfangeren leses bare to ganger.
 3. Slå på og åpne **Brick Apps → Port View**. Sjekk portene. Trykk på **Back**, den lille knappen rett under skjermen til venstre. Menyen skal komme tilbake uten bevegelse. Dette tester bare knappen.
 
@@ -68,7 +68,7 @@ Velg **File Navigation → PyRBF → COR3**. Hold **Enter** inne ved start. Beve
 
 **Только для взрослого.** Нужна штатная прошивка LEGO EV3. Если что-то не совпадает или остановка вызывает сомнения, выключите питание и пропустите проверку моторов.
 
-1. При выключенном питании проследите каждый кабель. Проверка типов не различает два больших мотора. **A средний насадка · B большой слева · C большой справа · 1 бампер · 4 цвет пола**. Оставьте D свободным до включения и при запуске.
+1. При выключенном питании проследите каждый кабель. Проверка типов не различает два больших мотора. **A средний насадка · B большой со стороны кнопки · C большой со стороны датчика цвета · 1 бампер · 4 цвет пола**. Со стороны кнопки стоит бампер, с другой стороны датчик цвета. Оставьте D свободным до включения и при запуске.
 2. Шаги 112 / 128 / 136. Верните пустую насадку к стартовой метке, 34° вперёд от вертикали. Освободите ровный пол спереди и сзади. Бампер проверяется лишь дважды.
 3. Включите EV3 и откройте **Brick Apps → Port View**. Проверьте порты. Нажмите **Back**, маленькую кнопку слева под экраном. Должно открыться меню без движения моторов. Так проверяется только кнопка.
 
@@ -99,7 +99,7 @@ python -m examples.send_checked --usb cor3 BRICK_ID
 
 **Nur für Erwachsene.** Verwende die Originalfirmware von LEGO EV3. Bei Fehlern oder unsicherem Stopp schalte aus und überspringe den Motortest.
 
-1. Verfolge bei ausgeschaltetem EV3 jedes Kabel. Der Scan prüft die Typen, kann die beiden großen Motoren aber nicht unterscheiden. **A mittel Werkzeug · B groß links · C groß rechts · 1 Stoßfänger · 4 Bodenfarbe**. Lass D vor dem Einschalten und beim Start frei.
+1. Verfolge bei ausgeschaltetem EV3 jedes Kabel. Der Scan prüft die Typen, kann die beiden großen Motoren aber nicht unterscheiden. **A mittel Werkzeug · B groß auf der Tasterseite · C groß auf der Farbseite · 1 Stoßfänger · 4 Bodenfarbe**. Der Stoßfänger sitzt auf der Tasterseite, der Farbsensor auf der Farbseite. Lass D vor dem Einschalten und beim Start frei.
 2. Schritte 112 / 128 / 136. Leeres Werkzeug auf die Startmarke stellen, 34° nach vorn aus der Senkrechten. Ebene Fläche vorne und hinten freihalten. Nur zwei Tasterabfragen.
 3. Schalte ein und öffne **Brick Apps → Port View**. Prüfe die Anschlüsse. Drücke **Back**, die kleine Taste links unter dem Bildschirm. Das Menü muss ohne Bewegung wieder erscheinen. Das prüft nur die Taste.
 

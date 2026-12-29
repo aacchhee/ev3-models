@@ -22,7 +22,7 @@ Home-sett 31313
 
 Fargede linjer viser svarte kabler. La kablene du har koblet til før, stå i, også når tegningen viser dem i full farge eller ikke viser dem.
 
-Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-batterier.
+Fjernstyring krever den infrarøde fjernkontrollen (72156), også kalt IR-senderen, fra settet og to AAA-batterier.
 
 - [1 · Understell](#trinn-1)
 - [17 · Venstre belte](#trinn-17)
@@ -192,7 +192,7 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-
 
 *Sett forfra.*
 
-1. Senk bjelkene på tappene med endehullene først.
+1. Senk bjelkene ned på tappene gjennom endehullene.
 2. La én knott stikke opp av hvert hull.
 
 ![Trinn 15](../../studio/guides/lessons/cad-tracked/track3r-step-15.png)

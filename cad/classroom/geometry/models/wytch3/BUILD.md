@@ -6,7 +6,7 @@
 
 **EN** · A witch rides a motor broom on tracks. Start with loose pieces and build the chassis first, then the broom and the rider. Every joint has its own drawing.
 
-Home Set 31313 · Rechargeable EV3 battery (95656, not in set 31313) or 6 AA batteries · The infrared beacon with 2 AAA batteries, to steer the witch. The figure uses 12 yellow half bushes (32123), the set has 11. Use a red bush for one eye. Slide it on until it touches the red block. It then holds on 4 mm of the axle, like a half bush. We have not built this.
+Home Set 31313 · Rechargeable EV3 battery (95656, not in set 31313) or 6 AA batteries · The infrared remote (72156), also called the beacon, with 2 AAA batteries, to steer the witch. The figure uses 12 yellow half bushes (32123), the set has 11. Use a red bush for one eye. Slide it on until it touches the red block. It then holds on 4 mm of the axle, like a half bush. We have not built this.
 
 Earlier parts are pale and new parts have their full colour. A green circle marks a round hole and a green cross a cross-shaped hole. A green frame shows the same step from another side. The cables of the set are black. Their colours in the drawings tell the routes apart.
 
@@ -14,7 +14,7 @@ Design by Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R c
 
 **NB** · En heks rir på en motorkost på belter. Begynn med løse deler. Bygg først understellet, så kosten og rytteren. Hver kobling har sin egen tegning.
 
-Home-sett 31313 · Oppladbart EV3-batteri (95656, følger ikke med sett 31313) eller 6 AA-batterier · Fjernkontrollen (IR) med 2 AAA-batterier, til å styre heksa. Figuren har 12 gule halvbøssinger (32123), settet har 11. Bruk en rød bøssing til ett øye. Skyv den inn til den berører den røde blokken. Da sitter den på 4 mm av akselen, som en halvbøssing. Vi har ikke bygd dette.
+Home-sett 31313 · Oppladbart EV3-batteri (95656, følger ikke med sett 31313) eller 6 AA-batterier · Den infrarøde fjernkontrollen (72156), også kalt IR-senderen, med 2 AAA-batterier, til å styre heksa. Figuren har 12 gule halvbøssinger (32123), settet har 11. Bruk en rød bøssing til ett øye. Skyv den inn til den berører den røde blokken. Da sitter den på 4 mm av akselen, som en halvbøssing. Vi har ikke bygd dette.
 
 Tidligere deler er bleke, nye deler har full farge. En grønn sirkel viser et rundt hull og et grønt kryss et krysshull. En grønn ramme viser samme trinn fra en annen side. Kablene i settet er svarte. Fargene på tegningene skiller bare kablene fra hverandre.
 
@@ -22,7 +22,7 @@ Design av Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R-u
 
 **RU** · Ведьма летит на моторной метле с гусеницами. Начните с отдельных деталей. Сначала соберите шасси, затем метлу и фигурку. У каждого соединения есть свой рисунок.
 
-Домашний набор 31313 · Аккумулятор EV3 (95656, в набор 31313 не входит) или 6 батареек AA · ИК-маяк с 2 батарейками AAA, чтобы управлять ведьмой. В модели 12 жёлтых полувтулок (32123), а в наборе 11. Для одного глаза возьмите красную втулку. Наденьте её до упора в красный блок. Она держится на 4 мм оси, как и полувтулка. Мы это ещё не собирали.
+Домашний набор 31313 · Аккумулятор EV3 (95656, в набор 31313 не входит) или 6 батареек AA · ИК-пульт (72156), его ещё называют маяком, с 2 батарейками AAA, чтобы управлять ведьмой. В модели 12 жёлтых полувтулок (32123), а в наборе 11. Для одного глаза возьмите красную втулку. Наденьте её до упора в красный блок. Она держится на 4 мм оси, как и полувтулка. Мы это ещё не собирали.
 
 Установленные детали бледные, новые цветные. Зелёный круг отмечает круглое отверстие, зелёный крест — крестовое. В зелёной рамке тот же шаг с другой стороны. Все кабели в наборе чёрные. Цвета на рисунках помогают их различать.
 
@@ -30,7 +30,7 @@ Design av Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R-u
 
 **DE** · Eine Hexe reitet auf einem Motorbesen mit Ketten. Beginne mit losen Teilen. Baue zuerst das Fahrgestell, dann den Besen und die Reiterin. Jede Verbindung hat eine eigene Zeichnung.
 
-Home-Set 31313 · EV3-Akku (95656, nicht im Set 31313) oder 6 AA-Batterien · Die Infrarot-Fernsteuerung mit 2 AAA-Batterien, um die Hexe zu steuern. Das Modell braucht 12 gelbe Halbbuchsen (32123), das Set hat 11. Nimm für ein Auge eine rote Buchse. Schiebe sie bis an den roten Block. Sie sitzt dann auf 4 mm der Achse, wie eine Halbbuchse. Wir haben das nicht gebaut.
+Home-Set 31313 · EV3-Akku (95656, nicht im Set 31313) oder 6 AA-Batterien · Die Infrarot-Fernbedienung (72156), auch Infrarotsender genannt, mit 2 AAA-Batterien, um die Hexe zu steuern. Das Modell braucht 12 gelbe Halbbuchsen (32123), das Set hat 11. Nimm für ein Auge eine rote Buchse. Schiebe sie bis an den roten Block. Sie sitzt dann auf 4 mm der Achse, wie eine Halbbuchse. Wir haben das nicht gebaut.
 
 Bereits verbaute Teile sind blass, neue Teile kräftig gezeichnet. Ein grüner Kreis zeigt ein rundes Loch, ein grünes Kreuz ein Kreuzloch. Ein grüner Rahmen zeigt denselben Schritt von einer anderen Seite. Die Kabel im Set sind schwarz. Die Farben in den Zeichnungen unterscheiden nur die Kabel.
 

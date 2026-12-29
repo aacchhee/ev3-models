@@ -438,7 +438,7 @@ def render(folder, numbers):
             options['cables'] = wires(plan, parts, step['routes'])
         if muted := plan['mutedRoutes'].get(step['id']):
             # Transport an attached lead with its subassembly during a join.
-            draw.PAL.update({907: '97acbd', 908: 'ea8a84', 909: '79a7dc', 910: 'e5a06d'})
+            draw.PAL.update({907: '97acbd', 908: 'ea8a84', 909: '79a7dc', 910: 'e5a06d', 911: 'b59acb'})
             # Unnumbered second views reuse cable names across steps.
             draw.coloured.cache_clear()
             offsets = {k: np.asarray(o) for keys, o in frame.pull for k in keys}
@@ -447,7 +447,7 @@ def render(folder, numbers):
                 colour = 907
                 if route in ('gyro', 'touch', '2-lift', '3-lift', 'D-free', 'A-rest', 'D-rest',
                              '2-rest', '3-rest') and step['id'] not in ('seat-ev3', 'drive-ports'):
-                    colour = {4: 908, 901: 909, 902: 910}[plan['routes'][route]['colour']]
+                    colour = {4: 908, 901: 909, 902: 910, 903: 911}[plan['routes'][route]['colour']]
                 options.setdefault('cables', []).extend(wires(plan, parts, [route], colour, offset))
         options['tags'] = step.get('tags', [])
         moving = None

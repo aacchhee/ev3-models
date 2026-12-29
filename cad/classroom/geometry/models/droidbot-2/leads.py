@@ -72,7 +72,12 @@ def render(path, n, frame, parts, routes, info):
             raise ValueError(f'Step {n} needs both latch contacts')
     for key, start, stop, gap in info['spans']:
         route = routes[key]
-        new.append(span(key, pulled(route, (-gap, 0, 0)), parts, start, stop, (-gap, 0, 0)))
+        cable = span(key, pulled(route, (-gap, 0, 0)), parts, start, stop, (-gap, 0, 0))
+        if key in step.get('fixedRoutes', []):
+            # Plugged in before and not touched in this step, so faded like the earlier parts.
+            old.append(cable[:3])
+        else:
+            new.append(cable)
         if gap:
             # The plug slides in along +X, into the mouth of the socket.
             end = (keyed_leads.ends(route, parts)[0] @ [0, -2, 9, 1])[:3]

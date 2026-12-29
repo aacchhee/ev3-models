@@ -1025,7 +1025,7 @@
      139
     ]
    ],
-   "colour": 901,
+   "colour": 903,
    "flat": {
     "8": [
      1,
@@ -1102,7 +1102,7 @@
      139
     ]
    ],
-   "colour": 904
+   "colour": 905
   },
   "4": {
    "points": [
@@ -1172,7 +1172,7 @@
      139
     ]
    ],
-   "colour": 902
+   "colour": 906
   },
   "gyro": {
    "points": [
@@ -1322,7 +1322,7 @@
      -182
     ]
    ],
-   "colour": 901
+   "colour": 903
   },
   "D-free": {
    "points": [
@@ -1477,7 +1477,7 @@
      -182.2
     ]
    ],
-   "colour": 904,
+   "colour": 905,
    "level": [
     -0.0,
     -0.8,
@@ -1584,7 +1584,7 @@
      -182.2
     ]
    ],
-   "colour": 902,
+   "colour": 906,
    "level": [
     -0.0,
     -0.8,
@@ -1948,7 +1948,7 @@
      162.8
     ]
    ],
-   "colour": 901,
+   "colour": 903,
    "flat": {
     "8": [
      1,
@@ -2035,7 +2035,7 @@
      121.3
     ]
    ],
-   "colour": 904,
+   "colour": 905,
    "level": [
     0,
     -1,
@@ -2122,7 +2122,7 @@
      121.3
     ]
    ],
-   "colour": 902,
+   "colour": 906,
    "level": [
     0,
     -1,
@@ -2311,7 +2311,7 @@
      -90
     ]
    ],
-   "colour": 901,
+   "colour": 903,
    "flat": {
     "8": [
      1,
@@ -2500,7 +2500,7 @@
      330
     ]
    ],
-   "colour": 901,
+   "colour": 903,
    "flat": {
     "8": [
      1,
@@ -3996,7 +3996,7 @@
      ],
      -16,
      62,
-     901
+     903
     ],
     [
      "2",
@@ -4290,7 +4290,7 @@
      ],
      64,
      0,
-     901
+     903
     ]
    ]
   },
@@ -4431,7 +4431,7 @@
      ],
      66,
      0,
-     901
+     903
     ]
    ]
   },
@@ -4580,7 +4580,7 @@
      ],
      66,
      0,
-     901
+     903
     ]
    ]
   },
@@ -4735,7 +4735,7 @@
      ],
      -66,
      0,
-     901
+     903
     ]
    ]
   },
@@ -4896,7 +4896,7 @@
      ],
      -76,
      0,
-     901
+     903
     ]
    ]
   },
@@ -5102,7 +5102,7 @@
      ],
      -6,
      -60,
-     901
+     903
     ]
    ]
   },
@@ -12473,7 +12473,7 @@
      ],
      62,
      18,
-     901
+     903
     ]
    ]
   },
@@ -12614,7 +12614,7 @@
      ],
      -58,
      0,
-     901
+     903
     ]
    ]
   },
@@ -12912,7 +12912,7 @@
      ],
      40,
      62,
-     901
+     903
     ]
    ]
   },
@@ -13092,7 +13092,7 @@
      ],
      90,
      0,
-     901
+     903
     ]
    ]
   },
@@ -13207,7 +13207,7 @@
      ],
      58,
      26,
-     901
+     903
     ]
    ]
   },
@@ -13340,7 +13340,7 @@
      ],
      62,
      0,
-     901
+     903
     ]
    ]
   },
@@ -16023,7 +16023,7 @@
      ],
      0,
      47,
-     904
+     905
     ],
     [
      "4",
@@ -16034,7 +16034,7 @@
      ],
      0,
      47,
-     902
+     906
     ]
    ]
   },
@@ -16049,22 +16049,22 @@
    "text": [
     [
      "Lay A and D against the motors, inside the posts and over the red bars.",
-     "Keep the stand in place, even when hidden, and drape 2 and 3 over the front guide.",
+     "Keep the stand in place, even when hidden, and drape 2 and 3 over the front tread links.",
      "Spread 1 and 4 on the table, clear of the wheels."
     ],
     [
      "Legg A og D inntil motorene, innenfor stolpene og over de røde stengene.",
-     "La stativet stå selv når det er skjult, og legg 2 og 3 over føringen foran.",
+     "La stativet stå selv når det er skjult, og legg 2 og 3 over belteleddene foran.",
      "Legg 1 og 4 ut på bordet, unna hjulene."
     ],
     [
      "Уложите A и D вдоль моторов между стойками, перекинув концы через красные перекладины.",
-     "Не убирайте подставку, даже если её не видно, и перекиньте 2 и 3 через переднюю направляющую.",
+     "Не убирайте подставку, даже если её не видно, и перекиньте 2 и 3 через передние звенья гусеницы.",
      "Разведите 1 и 4 на столе подальше от колёс."
     ],
     [
      "Lege A und D an die Motoren, zwischen die Pfosten und über die roten Stangen.",
-     "Lass den verdeckten Ständer stehen und lege 2 und 3 über die vordere Führung.",
+     "Lass den verdeckten Ständer stehen und lege 2 und 3 über die vorderen Kettenglieder.",
      "Breite 1 und 4 auf dem Tisch aus, weg von den Rädern."
     ]
    ],
@@ -16118,7 +16118,7 @@
      ],
      53,
      0,
-     901
+     903
     ]
    ]
   },
@@ -16242,19 +16242,19 @@
    "text": [
     [
      "Connect the gyro to 2 and the touch sensor to 3.",
-     "Keep both loops above the front guide, between cables 1 and 4."
+     "Keep both loops above the front tread links, between cables 1 and 4."
     ],
     [
      "Koble gyrosensoren til 2 og trykksensoren til 3.",
-     "Hold begge løkkene over den fremre føringen mellom kablene 1 og 4."
+     "Hold begge løkkene over belteleddene foran, mellom kablene 1 og 4."
     ],
     [
      "Подключите гиродатчик к 2, датчик касания к 3.",
-     "Расположите обе петли над передней направляющей между кабелями 1 и 4."
+     "Расположите обе петли над передними звеньями гусеницы между кабелями 1 и 4."
     ],
     [
      "Verbinde den Gyrosensor mit 2 und den Berührungssensor mit 3.",
-     "Halte beide Schlaufen über der vorderen Führung zwischen den Kabeln 1 und 4."
+     "Halte beide Schlaufen über den vorderen Kettengliedern zwischen den Kabeln 1 und 4."
     ]
    ],
    "pull": [],
@@ -16283,7 +16283,7 @@
      ],
      24,
      -60,
-     901
+     903
     ],
     [
      "1",
@@ -16294,7 +16294,7 @@
      ],
      0,
      -60,
-     904
+     905
     ],
     [
      "4",
@@ -16305,7 +16305,7 @@
      ],
      0,
      -60,
-     902
+     906
     ]
    ]
   },
@@ -18297,7 +18297,7 @@
      ],
      0,
      -60,
-     904
+     905
     ]
    ]
   },
@@ -20111,7 +20111,7 @@
      ],
      0,
      -60,
-     902
+     906
     ]
    ]
   },
@@ -20358,7 +20358,7 @@
      ],
      38,
      10,
-     904
+     905
     ],
     [
      "2",
@@ -20380,7 +20380,7 @@
      ],
      -26,
      40,
-     901
+     903
     ],
     [
      "4",
@@ -20391,7 +20391,7 @@
      ],
      40,
      14,
-     902
+     906
     ]
    ]
   }
@@ -20581,6 +20581,36 @@
    "3-rest": 0,
    "D-rest": 0,
    "A-rest": 0
+  },
+  "colour-wire": {
+   "A": 0,
+   "D": 0,
+   "2": 0,
+   "3": 0,
+   "4-rest": 0
+  },
+  "range-wire": {
+   "A": 0,
+   "D": 0,
+   "2": 0,
+   "3": 0,
+   "1": 0
+  },
+  "arm-lead": {
+   "A": 0,
+   "D": 0,
+   "2": 0,
+   "3": 0,
+   "1": 0,
+   "4": 0
+  },
+  "park-stand": {
+   "A": 0,
+   "D": 0,
+   "2": 0,
+   "3": 0,
+   "1": 0,
+   "4": 0
   }
  },
  "closeViews": {
@@ -20716,7 +20746,7 @@
       139
      ]
     ],
-    "colour": 902
+    "colour": 906
    },
    "C-rest": {
     "points": [
@@ -20884,7 +20914,7 @@
       139
      ]
     ],
-    "colour": 904
+    "colour": 905
    },
    "4-out": {
     "at": "out",
@@ -20955,7 +20985,7 @@
       139
      ]
     ],
-    "colour": 902
+    "colour": 906
    },
    "1-table": {
     "at": "table",
@@ -21021,7 +21051,7 @@
       240
      ]
     ],
-    "colour": 904
+    "colour": 905
    },
    "4-table": {
     "at": "table",
@@ -21087,7 +21117,7 @@
       240
      ]
     ],
-    "colour": 902
+    "colour": 906
    }
   },
   "steps": [
@@ -21195,7 +21225,7 @@
       ],
       62,
       2,
-      901
+      903
      ]
     ],
     "plugs": [
@@ -21287,7 +21317,7 @@
         ],
         0,
         40,
-        901
+        903
        ]
       ],
       "stay": [
@@ -21358,7 +21388,7 @@
       ],
       40,
       0,
-      902
+      906
      ]
     ],
     "arrows": [

@@ -777,10 +777,10 @@
     },
     {
       "text": [
-        "Choose one position for this colour sensor mount.\nSlide the axle into the cross hole.\nLeave two hole spacings outside.",
-        "Velg én stilling for denne holderen til fargesensoren.\nTre akselen inn i krysshullet.\nLa to hullavstander stikke ut.",
-        "Выберите одно положение крепления датчика цвета.\nВставьте ось в крестовое отверстие.\nСнаружи ось выступает на два шага отверстий.",
-        "Wähle eine Position für diese Farbsensorhalterung.\nSchiebe die Achse ins Kreuzloch.\nLass zwei Lochabstände überstehen."
+        "On this mount the colour sensor looks down at the floor.\nSlide the axle into the cross hole.\nLeave two studs outside.",
+        "På denne holderen ser fargesensoren ned på gulvet.\nTre akselen inn i krysshullet.\nLa to knotter stikke ut.",
+        "На этом креплении датчик цвета смотрит вниз, на пол.\nВставьте ось в крестовое отверстие.\nОставьте снаружи длину в два модуля.",
+        "An dieser Halterung schaut der Farbsensor nach unten auf den Boden.\nSchiebe die Achse ins Kreuzloch.\nLass zwei Noppen überstehen."
       ],
       "parts": "4519-71:1 60483-0:1",
       "optional": 1,
@@ -857,10 +857,10 @@
     },
     {
       "text": [
-        "Choose one position for this colour sensor mount.\nSlide the axle into the cross hole.\nLeave two hole spacings outside.",
-        "Velg én stilling for denne holderen til fargesensoren.\nTre akselen inn i krysshullet.\nLa to hullavstander stikke ut.",
-        "Выберите одно положение крепления датчика цвета.\nВставьте ось в крестовое отверстие.\nСнаружи ось выступает на два шага отверстий.",
-        "Wähle eine Position für diese Farbsensorhalterung.\nSchiebe die Achse ins Kreuzloch.\nLass zwei Lochabstände überstehen."
+        "On this mount the colour sensor looks forward.\nSlide the axle into the cross hole.\nLeave two studs outside.",
+        "På denne holderen ser fargesensoren fremover.\nTre akselen inn i krysshullet.\nLa to knotter stikke ut.",
+        "На этом креплении датчик цвета смотрит вперёд.\nВставьте ось в крестовое отверстие.\nОставьте снаружи длину в два модуля.",
+        "An dieser Halterung schaut der Farbsensor nach vorn.\nSchiebe die Achse ins Kreuzloch.\nLass zwei Noppen überstehen."
       ],
       "parts": "4519-71:1 60483-0:1",
       "optional": 2,

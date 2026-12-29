@@ -14,6 +14,7 @@ MODEL/author.ldr   the author's placements, converted from the LXF. Part numbers
                    and the building order goes into order.ldr and STEPS.md, so model.ldr and BUILD.md stay as they are.
 MODEL/plan.json    {"fix": {"57": ["why", "1 1 170 ..."]}   optional: our correction of a row that cannot be built as the author placed it.
                                                           For another part the reason must say "instead of",
+                   "without": {"19": "why"}              optional: parts of the author that our version leaves out,
                    "add": [["why", "1 1 170 ..."]]       optional: parts of ours that the author's file lacks. Their numbers go on after his,
                    "finished": 37                        optional: the last step of the author's robot. The steps after it swap parts
                                   for an option of ours. They go into option.ldr, and the author's picture stands at this step.
@@ -47,6 +48,7 @@ MODEL/plan.json    {"fix": {"57": ["why", "1 1 170 ..."]}   optional: our correc
     "back": [[[refs], [x, y, z]]] optional: parts that came off and go on again, drawn like new ones,
     "again": [..]                 optional: parts of this step that the reader has already, such as pins that just came out. Not in the tray,
     "arrows": [[[x,y,z], [x,y,z]]] optional: more arrows, from the part to its seat, for joints that geometry/pull.py does not know,
+    "over": true                  optional: draw the arrows over the parts that are in place, where one of those would hide an arrow,
     "stay": [[[refs], [x, y, z]]] optional: parts that go only part of the way in. They are drawn this far from their place until a step has them under "back",
     "side": true                  optional, for a group on the table: its text speaks of the robot's left and right, so say from which side it is seen,
     "flip": true                  optional: the robot lies upside down in the drawing. Give an eye with y positive,
@@ -56,6 +58,7 @@ MODEL/plan.json    {"fix": {"57": ["why", "1 1 170 ..."]}   optional: our correc
 In a drawing the parts that are in place are pale. New ones have their full colour, are pulled back from their seat and have green arrows.
 Green circles mark round holes and green crosses mark cross-shaped sockets. Small holes get a close-up, with the whole robot small in a corner.
 "alone": true in a step keeps its view as it is, without a second one.
+"secondFocus": [[x, y, z]] in a step names points that its second view must show too, such as the pins under a unit that comes down.
 Writes model.ldr (staged), steps/MODEL-step-NN.png, BUILD.md and public.yml (chapters for ev3lessons.yml).
 """
 import argparse, json, math, re, struct, subprocess, sys, zlib
@@ -134,11 +137,15 @@ def tray(parts, cables={}):
     return " ".join(f"{k}:{n}" for k, n in count.items())
 
 
-def check(plan, total):
+# Cables and sections of a legacy plan. The model's own script draws them.
+LEADS = {"routes", "fixedRoutes", "tags", "sockets", "detail", "carried", "pale"}
+
+
+def check(plan, total, without=()):
     done, loose = [], set()
     for n, step in enumerate(plan, 1):
         refs, join, only = step["refs"], step.get("join", []), step.get("only")
-        extra = set(step) - {"chapter", "refs", "only", "join", "away", "draw", "cables", "eye", "pull", "slide", "plugs", "plugPull", "arrows", "text", "note", "below", "unplug", "off", "back", "again", "turned", "page", "own", "stay", "flip", "side", "alone"}
+        extra = set(step) - {"chapter", "refs", "only", "join", "away", "draw", "cables", "eye", "pull", "slide", "plugs", "plugPull", "arrows", "text", "note", "below", "unplug", "off", "back", "again", "turned", "page", "own", "stay", "flip", "side", "alone", "over"} - LEADS
         assert not extra, (n, extra)
         assert not set(refs) & set(done) and len(set(refs)) == len(refs), (n, "part used twice", sorted(set(refs) & set(done)))
         assert set(join) <= loose, (n, "joins parts that are not in a separate group", sorted(set(join)-loose))
@@ -158,7 +165,8 @@ def check(plan, total):
         eye = step.get("eye", [1, 0, 1])
         assert len(eye) == 3 and (eye[0] or eye[2]) and all(map(math.isfinite, eye)), (n, "eye")
     assert not loose, ("separate groups that never join", sorted(loose))
-    assert sorted(done) == list(range(1, total+1)), ("missing", sorted(set(range(1, total+1))-set(done)))
+    used = sorted(set(range(1, total+1))-set(without))
+    assert sorted(done) == used, ("missing", sorted(set(used)-set(done)))
     assert "chapter" in plan[0]
 
 
@@ -503,11 +511,13 @@ def main():
             assert (line.split()[14] == lines[int(ref)-1].split()[14] or "instead of" in why) and line != lines[int(ref)-1], ref
             lines[int(ref)-1] = line
             notes.append(f"0 // Changed by Brick Studio, part {ref} of the author's file: {why}")
+        without = {int(ref): why for ref, why in book.get("without", {}).items()}
+        notes += [f"0 // Left out by Brick Studio, part {ref} of the author's file: {why}" for ref, why in without.items()]
         for why, line in book.get("add", []):
             lines.append(line)
             notes.append(f"0 // Added by Brick Studio, part {len(lines)}: {why}")
         parts = [piece(line) for line in lines]
-        check(plan, len(parts))
+        check(plan, len(parts), without)
         ours = source.name == "model.ldr"
         model, build_file = ("order.ldr", "STEPS.md") if ours else ("model.ldr", "BUILD.md")
         head = [line for line in source.read_text(encoding="utf-8-sig").splitlines() if line.startswith("0") and not (ours and re.match(r"0 (STEP|//)", line))]
@@ -602,7 +612,7 @@ def main():
         return views
 
     sights = texts()
-    print(f"{a.model}: {len(plan)} steps, {len(parts)} parts, all used once")
+    print(f"{a.model}: {len(plan)} steps, {len(parts)-(0 if stable else len(without))} parts, all used once")
     if not a.draw: return
     wanted = None
     if a.only:
@@ -656,8 +666,8 @@ def main():
 def render(tasks, source):
     """tasks: [file, eye, rows, before, new parts there?, arrows, upside down?, rings, focus, size] for renderer.cjs."""
     script = ("process.env.EV3_CAD_SOURCE=process.argv[1];const{render}=require(process.argv[2]);"
-              "for(const [file,eye,rows,before,fresh,arrows,down,rings,focus,size,tags] of JSON.parse(require('fs').readFileSync(0,'utf8')))"
-              "{const s=render(rows,eye,size,file,2,[0,down?1:-1,0],before,{outline:fresh?'all':false,seams:true,arrows,rings,focus,tags});"
+              "for(const [file,eye,rows,before,fresh,arrows,down,rings,focus,size,tags,over] of JSON.parse(require('fs').readFileSync(0,'utf8')))"
+              "{const s=render(rows,eye,size,file,2,[0,down?1:-1,0],before,{outline:fresh?'all':false,seams:true,arrows,rings,focus,tags,...(over?{over}:{})});"
               "console.log(JSON.stringify({parts:[...s],heads:s.heads,grid:s.grid,size:s.size,scale:s.scale,labels:s.labels}))}")
     out = subprocess.run(["node", "-e", script, str(source), str(HERE.parents[1] / "renderer.cjs")], input=json.dumps(tasks), text=True, check=True, capture_output=True)
     return [json.loads(line) for line in out.stdout.splitlines()]
@@ -703,7 +713,7 @@ def draw(jobs, plan, parts, sights, known, library, folder, source, routes=None)
                     focus = points
             if second:
                 about = view["need"]+[p for arrow in arrows for p in arrow
-                                      if not view["need"] or min(np.linalg.norm(np.array(arrow[1])-q) for q in np.array(view["need"])) < 60]
+                                      if not view["need"] or min(np.linalg.norm(np.array(arrow[1])-q) for q in np.array(view["need"])) < 60] + step.get("secondFocus", [])
                 middle = np.mean(about, 0)
                 about += (middle+130*np.concatenate([np.eye(3), -np.eye(3)])).tolist()  # Enough of the robot to know the place.
                 if step.get("secondWhole"):
@@ -738,7 +748,7 @@ def draw(jobs, plan, parts, sights, known, library, folder, source, routes=None)
                 for kind, panel in extra[n]:
                     if kind == "second":
                         panel[8] = (np.array(ends)[:, None, :] + reach).reshape(-1, 3).tolist()
-        tasks.append([str(folder/file), eye, rows, before, bool(new), arrows, down, rings, focus, 1200, step.get("tags")])
+        tasks.append([str(folder/file), eye, rows, before, bool(new), arrows, down, rings, focus, 1200, step.get("tags"), step.get("over", False)])
     out = render(tasks, source)
     if extra: render([task for step in extra.values() for _, task in step], source)
     for (n, file, _, _, _, new, arrows, _), task, found in zip(jobs, tasks, out, strict=True):
@@ -756,6 +766,7 @@ def draw(jobs, plan, parts, sights, known, library, folder, source, routes=None)
         if detail := plan[n-1].get("detail"):
             from cutaway import cutaway
             panels.append(framed(cutaway(library, parts, detail)))
+        panels += [framed(p) for p in plan[n-1].get("panels", [])]
         if panels: beside(folder/file, panels)
         for path in small.values(): path.unlink(missing_ok=True)
         own = {*plan[n-1]["refs"], *(f"plug {w}" for w in plan[n-1].get("plugs", []))} if len(plan[n-1]["refs"]) < 20 else ()

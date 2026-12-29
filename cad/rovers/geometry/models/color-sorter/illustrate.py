@@ -68,7 +68,13 @@ def render(directory, plan, rows, frames, chosen, cover):
         return pull
 
     def picture(file, number, old, groups, spec):
-        routes = [plan['routes'][name] for name in spec.get('routes', [])]
+        fixed = spec.get('fixedRoutes', [])
+        if groups and fixed or not set(fixed) <= set(spec.get('routes', [])):
+            raise ValueError(f"Check the pale leads of {spec['id']}")
+        # Leads that nobody touches in this step are pale like the parts in place.
+        old = old + [(insets.ribbon(name, wiring.Lead(plan['routes'][name])), plan['routes'][name]['colour'], np.eye(4))
+                     for name in fixed]
+        routes = [plan['routes'][name] for name in spec.get('routes', []) if name not in fixed]
         # Leads already in the EV3 travel with it into the frame.
         offset = spec['pull'][0][1] if spec.get('id') == 'tilt' else [0, 0, 0]
         opts = dict(boxparts=[parts[i][:2] for i in spec.get('refs', [])] if number else [],

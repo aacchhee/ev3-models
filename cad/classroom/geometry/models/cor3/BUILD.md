@@ -692,7 +692,7 @@ Originalentwurf von Michael Buss Andersen · © 2020 EV3Lessons.com. Anpassung v
 **RU**
 
 1. Вставьте второй провод 25 см в средний мотор защёлкой вверх.
-2. Пометьте кабель буквой A на кусочке скотча и поднимите петлю со стороны кнопки.
+2. Пометьте провод буквой A на кусочке скотча и поднимите петлю со стороны кнопки.
 3. Оставьте все три конца свободными, даже когда их не видно на рисунках.
 
 **DE**
@@ -3124,36 +3124,36 @@ Originalentwurf von Michael Buss Andersen · © 2020 EV3Lessons.com. Anpassung v
 **EN**
 
 1. Empty tool, clear level floor. Keep power off.
-2. Trace A to the medium tool motor, B to the left large motor and C to the right one.
+2. Trace A to the medium tool motor, B to the large motor on the button side and C to the one on the colour side.
 3. Have an adult follow the setup link and test Back in Port View.
 
 **NB**
 
 1. Tomt verktøy og fritt, flatt gulv. La strømmen være av.
-2. Følg A til den mellomstore verktøymotoren, B til den store motoren til venstre og C til den til høyre.
+2. Følg A til den mellomstore verktøymotoren, B til den store motoren på knappsiden og C til den på fargesiden.
 3. La en voksen følge oppsettslenken og prøve Back i Port View.
 
 **RU**
 
 1. Пустая насадка, ровный свободный пол. Пока не включайте питание.
-2. Проследите кабели от A к среднему мотору насадки, от B и C к левому и правому большим моторам.
+2. Проследите провода: A к среднему мотору насадки, B к большому мотору со стороны кнопки, C к большому со стороны датчика цвета.
 3. Взрослый выполняет подготовку по ссылке и проверяет Back в Port View.
 
 **DE**
 
 1. Leeres Werkzeug, freie ebene Fläche. Strom zunächst aus.
-2. Verfolge A zum mittleren Werkzeugmotor, B zum großen Motor links und C zum großen Motor rechts.
+2. Verfolge A zum mittleren Werkzeugmotor, B zum großen Motor auf der Tasterseite und C zu dem auf der Farbseite.
 3. Ein Erwachsener folgt dem Link zur Einrichtung und prüft Back in Port View.
 
 [EV3 · START](../../../../../robots/cor3/START.md)
 
-A scan cannot tell left from right.
+A scan cannot tell the two large motors apart.
 
-En skanning skiller ikke venstre fra høyre.
+En skanning skiller ikke de to store motorene fra hverandre.
 
-Проверка не различает левый и правый моторы.
+Проверка не различает два больших мотора.
 
-Der Scan erkennt links und rechts nicht.
+Der Scan kann die beiden großen Motoren nicht unterscheiden.
 
 ### 114
 
@@ -3592,36 +3592,36 @@ Bei Klemmen oder falscher Bewegung sofort Back drücken. Der Stoßfänger wird n
 **EN**
 
 1. Empty tool, clear level floor. Keep power off.
-2. Trace A to the medium tool motor, B to the left large motor and C to the right one.
+2. Trace A to the medium tool motor, B to the large motor on the button side and C to the one on the colour side.
 3. Have an adult follow the setup link and test Back in Port View.
 
 **NB**
 
 1. Tomt verktøy og fritt, flatt gulv. La strømmen være av.
-2. Følg A til den mellomstore verktøymotoren, B til den store motoren til venstre og C til den til høyre.
+2. Følg A til den mellomstore verktøymotoren, B til den store motoren på knappsiden og C til den på fargesiden.
 3. La en voksen følge oppsettslenken og prøve Back i Port View.
 
 **RU**
 
 1. Пустая насадка, ровный свободный пол. Пока не включайте питание.
-2. Проследите кабели от A к среднему мотору насадки, от B и C к левому и правому большим моторам.
+2. Проследите провода: A к среднему мотору насадки, B к большому мотору со стороны кнопки, C к большому со стороны датчика цвета.
 3. Взрослый выполняет подготовку по ссылке и проверяет Back в Port View.
 
 **DE**
 
 1. Leeres Werkzeug, freie ebene Fläche. Strom zunächst aus.
-2. Verfolge A zum mittleren Werkzeugmotor, B zum großen Motor links und C zum großen Motor rechts.
+2. Verfolge A zum mittleren Werkzeugmotor, B zum großen Motor auf der Tasterseite und C zu dem auf der Farbseite.
 3. Ein Erwachsener folgt dem Link zur Einrichtung und prüft Back in Port View.
 
 [EV3 · START](../../../../../robots/cor3/START.md)
 
-A scan cannot tell left from right.
+A scan cannot tell the two large motors apart.
 
-En skanning skiller ikke venstre fra høyre.
+En skanning skiller ikke de to store motorene fra hverandre.
 
-Проверка не различает левый и правый моторы.
+Проверка не различает два больших мотора.
 
-Der Scan erkennt links und rechts nicht.
+Der Scan kann die beiden großen Motoren nicht unterscheiden.
 
 ### 130
 
@@ -3846,36 +3846,36 @@ Bei Klemmen oder falscher Bewegung sofort Back drücken. Der Stoßfänger wird n
 **EN**
 
 1. Empty tool, clear level floor. Keep power off.
-2. Trace A to the medium tool motor, B to the left large motor and C to the right one.
+2. Trace A to the medium tool motor, B to the large motor on the button side and C to the one on the colour side.
 3. Have an adult follow the setup link and test Back in Port View.
 
 **NB**
 
 1. Tomt verktøy og fritt, flatt gulv. La strømmen være av.
-2. Følg A til den mellomstore verktøymotoren, B til den store motoren til venstre og C til den til høyre.
+2. Følg A til den mellomstore verktøymotoren, B til den store motoren på knappsiden og C til den på fargesiden.
 3. La en voksen følge oppsettslenken og prøve Back i Port View.
 
 **RU**
 
 1. Пустая насадка, ровный свободный пол. Пока не включайте питание.
-2. Проследите кабели от A к среднему мотору насадки, от B и C к левому и правому большим моторам.
+2. Проследите провода: A к среднему мотору насадки, B к большому мотору со стороны кнопки, C к большому со стороны датчика цвета.
 3. Взрослый выполняет подготовку по ссылке и проверяет Back в Port View.
 
 **DE**
 
 1. Leeres Werkzeug, freie ebene Fläche. Strom zunächst aus.
-2. Verfolge A zum mittleren Werkzeugmotor, B zum großen Motor links und C zum großen Motor rechts.
+2. Verfolge A zum mittleren Werkzeugmotor, B zum großen Motor auf der Tasterseite und C zu dem auf der Farbseite.
 3. Ein Erwachsener folgt dem Link zur Einrichtung und prüft Back in Port View.
 
 [EV3 · START](../../../../../robots/cor3/START.md)
 
-A scan cannot tell left from right.
+A scan cannot tell the two large motors apart.
 
-En skanning skiller ikke venstre fra høyre.
+En skanning skiller ikke de to store motorene fra hverandre.
 
-Проверка не различает левый и правый моторы.
+Проверка не различает два больших мотора.
 
-Der Scan erkennt links und rechts nicht.
+Der Scan kann die beiden großen Motoren nicht unterscheiden.
 
 ### 138
 

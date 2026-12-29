@@ -17,8 +17,9 @@ def load(path):
 
 def illustrated_steps(name, source, guide):
     """Keep the four sets of captions with the numbered, boxed drawings on GitHub."""
+    terms = "CC BY-SA 4.0" if guide["license"] == "https://creativecommons.org/licenses/by-sa/4.0/" else "CC BY-NC-SA 4.0"
     lines = ["# " + name, "", f"[{source['author']}]({source['url']}) · "
-             f"[CC BY-NC-SA 4.0]({guide['license']}) · [LDraw](../../ldraw/AUTHORS.md)", ""]
+             f"[{terms}]({guide['license']}) · [LDraw](../../ldraw/AUTHORS.md)", ""]
     for credit in guide["credit"]:
         lines.extend([credit, ""])
     for translated in guide["use"][:1]:
@@ -182,6 +183,8 @@ def documents():
             sources.append(f"| [{name}](../../robots/{key}) | {credit} | {ids} |")
             page += [f"Source · {credit}", "", f"[Python profiles](profile.json) · {ids}",
                      "", f"[Report a problem]({URL}/issues/new?title=%5B{key}%5D%20&body={URL}/tree/main/robots/{key})", ""]
+        if (folder / "patterns.py").is_file() and (folder / "PATTERNS.md").is_file():
+            page += ["[Pattern controls](PATTERNS.md) · [Brick Studio program](patterns.py)", ""]
         guide = folder / "guide/model.json"
         if guide.exists():
             data = load(guide)
@@ -191,7 +194,11 @@ def documents():
             if r.get("boxedGuide"):
                 if not data.get("boxed"):
                     raise ValueError(f"Expected a parts box on every picture for {key}")
-                yield folder / "BUILD.md", illustrated_steps(name, catalogue[key], data)
+                files = []
+                if (folder / "patterns.py").is_file():  # The last steps send the reader to this file.
+                    files = ["**Model files · Modellfiler · Файлы модели · Modelldateien** · "
+                             "[patterns.py](patterns.py) · [PATTERNS.md](PATTERNS.md)", ""]
+                yield folder / "BUILD.md", illustrated_steps(name, catalogue[key], data) + files
                 page[4:4] = ["[Illustrated building instructions · EN / NB / RU / DE](BUILD.md)", ""]
             page += ["[Step descriptions and parts](guide/model.json)", ""]
             if (folder / "guide/cover.webp").exists():

@@ -100,7 +100,7 @@ def routes(parts, plan, solids, shell):
     # Loose ends are shown before installation and again during battery
     # service. The same motor leads stay attached at their motor sockets.
     names = {"ready": [], "loose": [], "unplug": []}
-    free = steps["route-cables"]["routes"]
+    free = steps["route-right-cable"]["routes"]
     require(free == steps["fit-ev3"]["routes"], "Moved leads while lowering the brick")
     unplug = steps["release-ev3"]["off"]
     lift = steps["batteries"]["off"][0]
@@ -111,11 +111,14 @@ def routes(parts, plan, solids, shell):
             "Stationary gyro lead")
     if 36 in parts:
         require({31, 32, 36} <= set(lift[0]), "Gyro must stay with the brick")
-        fixed, lifted = plan["routes"]["2"], plan["routes"]["lifted-2"]
-        require(lifted == {**fixed, "points": np.add(fixed["points"], lift[1]).tolist(), "moves": [lift[1]] * 2},
-                "Gyro lead must move with the brick")
+        fixed = plan["routes"]["2"]
+        for key, shift, message in (("lifted-2", lift[1], "Gyro lead must move with the brick"),
+                                    ("fit-2", [-80, 0, 0], "Gyro lead must end in its two pulled-out plugs")):
+            moved = {**fixed, "points": np.add(fixed["points"], shift).round(6).tolist(), "moves": [shift] * 2}
+            require(plan["routes"][key] == moved, message)
+        require("fit-2" in steps["gyro-cable"]["routes"], "Missing gyro lead")
     else:
-        require(not {"2", "lifted-2"}.intersection(plan["routes"]), "Gyro lead on spacer build")
+        require(not {"2", "fit-2", "lifted-2"}.intersection(plan["routes"]), "Gyro lead on spacer build")
         require({110, 111, 112} <= set(lift[0]), "Spacer must stay with the brick")
     by_index = {ref-1: p for ref, p in parts.items()}
     for port, (device, start, end) in CABLES.items():

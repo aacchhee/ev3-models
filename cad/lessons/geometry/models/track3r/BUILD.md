@@ -444,7 +444,7 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 **NB**
 
-1. Senk bjelkene på tappene med endehullene først.
+1. Senk bjelkene ned på tappene gjennom endehullene.
 2. La én knott stikke opp av hvert hull.
 
 **RU**
@@ -3938,7 +3938,7 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 **NB**
 
 1. Sett den røde bryteren på kanal 1 for eksempelprogrammet.
-2. Hold fjernkontrollen bak roboten med den svarte enden mot sensoren.
+2. Hold fjernkontrollen bak roboten med den svarte enden mot den bakre sensoren.
 3. Hold hendene unna de roterende armene.
 
 **RU**
@@ -4895,27 +4895,27 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 **EN**
 
-1. On level ground with power off, turn the top peg by hand from 5° to 15°.
+1. On level ground with power off, turn the top pin by hand from 5° to 15°.
 2. If a jaw scrapes or sticks, press all pins of the arms and the claw fully in. Run no program until both jaws move freely.
-3. Reset to 5° right of vertical only with the EV3 and the remote off.
+3. Reset to 5° clockwise from vertical only with the EV3 and the remote off.
 
 **NB**
 
 1. På flatt gulv med strømmen av, drei øverste tapp fra 5° til 15° for hånd.
 2. Skraper en kjeve, eller sitter den fast? Trykk alle tappene i armene og kloen helt inn. Kjør ikke noe program før begge går fritt.
-3. Still tilbake til 5° mot høyre bare med EV3 og fjernkontrollen av.
+3. Still tilbake til 5° med klokken fra loddrett bare med EV3 og fjernkontrollen av.
 
 **RU**
 
 1. На ровном полу без питания поверните верхний штифт рукой с 5° до 15°.
 2. Если губка трётся или заедает, вдавите до упора все штифты рычагов и клешни. Не запускайте программу, пока обе губки не ходят свободно.
-3. Возвращайте штифт на 5° вправо только при выключенных EV3 и пульте.
+3. Возвращайте штифт на 5° по часовой стрелке от вертикали только при выключенных EV3 и пульте.
 
 **DE**
 
 1. Drehe den oberen Stift auf ebenem Boden ohne Strom von Hand von 5° auf 15°.
 2. Schleift oder klemmt eine Greifbacke? Drücke alle Stifte der Arme und des Greifers ganz ein. Starte kein Programm, bis beide frei laufen.
-3. Stelle nur bei ausgeschaltetem EV3 und ausgeschalteter Fernbedienung auf 5° rechts zurück.
+3. Stelle nur bei ausgeschaltetem EV3 und ausgeschalteter Fernbedienung auf 5° im Uhrzeigersinn neben der Senkrechten zurück.
 
 ### 178 · LEGO p. 90
 
@@ -4951,27 +4951,27 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 **EN**
 
-1. Start the program with the top peg at 5° and fingers clear.
+1. Start the program with the top pin at 5° and fingers clear.
 2. Press the top grey button on the remote at once. A turns 10° clockwise.
-3. Press again right away to reopen. The program ends after about one second without a signal.
+3. Press it again at once to reopen. The program ends about one second after the start.
 
 **NB**
 
 1. Start programmet med øvre tapp på 5°. Hold fingrene unna.
 2. Trykk straks på den øvre grå knappen på fjernkontrollen. A dreier 10° med klokken.
-3. Trykk igjen med en gang for å åpne. Programmet slutter etter omtrent ett sekund uten signal.
+3. Trykk igjen med en gang for å åpne. Programmet slutter omtrent ett sekund etter start.
 
 **RU**
 
 1. Уберите пальцы. Запустите программу с верхним штифтом на 5°.
 2. Сразу нажмите верхнюю серую кнопку пульта. A повернётся на 10° по часовой стрелке.
-3. Тут же нажмите снова, чтобы раскрыть клешню. Без сигнала программа закончится примерно через секунду.
+3. Тут же нажмите снова, чтобы раскрыть клешню. Программа закончится примерно через секунду после запуска.
 
 **DE**
 
 1. Halte die Finger fern. Starte das Programm mit dem oberen Stift bei 5°.
 2. Drücke sofort die obere graue Taste der Fernbedienung. A dreht sich 10° im Uhrzeigersinn.
-3. Drücke zum Öffnen gleich nochmal. Ohne Signal endet das Programm nach etwa einer Sekunde.
+3. Drücke zum Öffnen gleich nochmal. Das Programm endet etwa eine Sekunde nach dem Start.
 
 <a id="ball-rail"></a>
 
@@ -6805,9 +6805,9 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 **DE**
 
-1. Schiebe den Block mit dem oberen Loch auf das freie Achsende.
-2. Halte den losen Block bis Schritt 135 senkrecht.
-3. Der nächste Winkel verhindert, dass der Block abrutscht.
+1. Schiebe den Verbinder mit dem oberen Loch auf das freie Achsende.
+2. Halte den losen Verbinder bis Schritt 135 senkrecht.
+3. Der nächste Winkel verhindert, dass der Verbinder abrutscht.
 
 ### 246 · LEGO p. 77
 
@@ -7163,7 +7163,7 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 1. Lege den Arm vor jedem Start waagerecht über den Motor.
 2. Halte die Hände aus dem gesamten Schwenkbereich.
-3. Blick auf die Motorwelle, A langsam 175° im Uhrzeigersinn und zurück.
+3. Teste A langsam 175° im Uhrzeigersinn und zurück, mit Blick auf die Motornabe.
 
 <a id="battery-stop"></a>
 

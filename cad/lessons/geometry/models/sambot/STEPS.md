@@ -991,25 +991,25 @@ Page 29 of the author's guide.
 **EN**
 
 1. Push the arm onto the right T-beam from outside.
-2. Only a custom program powers the middle motor.
+2. Only a custom program powers the motor in the middle.
 3. For that option, plug an extra 25 cm cable into it now and leave it behind the motors until step 66.
 
 **NB**
 
 1. Trykk armen på høyre T-bjelke utenfra.
-2. Bare et eget program driver den midterste motoren.
+2. Bare et eget program driver motoren i midten.
 3. Da kobler du til en ekstra kabel på 25 cm nå og legger den bak motorene til trinn 66.
 
 **RU**
 
 1. Снаружи наденьте рычаг на правую Т-образную балку.
-2. Только своя программа включает средний мотор.
+2. Только своя программа включает мотор посередине.
 3. Для неё подключите к нему дополнительный кабель 25 см и оставьте кабель за моторами до шага 66.
 
 **DE**
 
 1. Drücke den Arm von außen auf den rechten T-Balken.
-2. Nur ein eigenes Programm treibt den mittleren Motor an.
+2. Nur ein eigenes Programm treibt den Motor in der Mitte an.
 3. Stecke dafür jetzt ein zusätzliches 25-cm-Kabel ein und lasse es bis Schritt 66 hinter den Motoren.
 
 
@@ -1490,25 +1490,25 @@ Page 45 of the author's guide.
 
 1. Push each wheel up to the red hub with the deep recess facing out.
 2. One stud of axle should show inside each recess.
-3. The left wheel also turns the middle motor.
+3. The left wheel also turns the motor in the middle.
 
 **NB**
 
 1. Trykk hvert hjul inntil det røde navet med den dype fordypningen ut.
-2. En tapplengde av akslingen skal synes i hver fordypning.
-3. Venstre hjul dreier også den midterste motoren.
+2. Én knott av akslingen skal synes i hver fordypning.
+3. Venstre hjul dreier også motoren i midten.
 
 **RU**
 
 1. Наденьте каждое колесо до красной ступицы глубоким углублением наружу.
 2. В каждом углублении должен выступать конец оси длиной в одно деление.
-3. Левое колесо вращает и средний мотор.
+3. Левое колесо вращает и мотор посередине.
 
 **DE**
 
 1. Drücke jedes Rad bis an die rote Nabe, die tiefe Mulde nach außen.
 2. In jeder Mulde soll die Achse eine Noppe weit herausragen.
-3. Das linke Rad dreht auch den mittleren Motor.
+3. Das linke Rad dreht auch den Motor in der Mitte.
 
 
 

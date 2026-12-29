@@ -24,7 +24,7 @@ Roboten for oppdrag 1 er ferdig i trinn 126. Til oppdrag 5 fortsetter du til tri
 
 Fargede linjer viser svarte kabler. La kablene du har koblet til før, stå i, også når tegningen viser dem i full farge eller ikke viser dem.
 
-Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-batterier.
+Fjernstyring krever den infrarøde fjernkontrollen (72156), også kalt IR-senderen, fra settet og to AAA-batterier.
 
 - [1 · Understell](#trinn-1)
 - [17 · Venstre belte](#trinn-17)
@@ -196,7 +196,7 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-
 
 *Sett forfra.*
 
-1. Senk bjelkene på tappene med endehullene først.
+1. Senk bjelkene ned på tappene gjennom endehullene.
 2. La én knott stikke opp av hvert hull.
 
 ![Trinn 15](../../studio/guides/lessons/cad-tracked/track3r-step-15.png)
@@ -1545,10 +1545,10 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-
 
 ### Trinn 141
 
-*Sett forfra.*
+*Sett bakfra.*
 
 1. Sett den røde bryteren på kanal 1 for eksempelprogrammet.
-2. Hold fjernkontrollen bak roboten med den svarte enden mot sensoren.
+2. Hold fjernkontrollen bak roboten med den svarte enden mot den bakre sensoren.
 3. Hold hendene unna de roterende armene.
 
 ![Trinn 141](../../studio/guides/lessons/cad-tracked/track3r-step-142.png)

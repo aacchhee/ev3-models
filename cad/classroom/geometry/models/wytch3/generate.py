@@ -233,7 +233,8 @@ def render(plan, parts, frames, numbers, dest, cover):
                 with outwards(step):
                     image = draw.auto(scratch, number, earlier, groups, step['eye'],
                                       hand=hand, whole=step.get('whole', False),
-                                      view=not step.get('alone'), **opts)
+                                      view=not step.get('alone'),
+                                      arrow_gap=plan['arrowGaps'].get(step['id'], 0), **opts)
                 print('Visibility', number, *draw.REPORT[number], flush=True)
                 if ('+ second view' in draw.REPORT[number]) != (step['id'] in plan['secondViews']):
                     print('Update secondViews for', step['id'], flush=True)

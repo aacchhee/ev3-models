@@ -128,21 +128,21 @@
       "part": 118,
       "port": "3",
       "cm": 25,
-      "colour": 901,
+      "colour": 906,
       "via": [[280, -169, -20], [330, -220, -15], [411, -257, -18], [445, -287, 28], [395, -281, 92], [314, -254, 88], [256, -256, 79]]
     },
     "left": {
       "part": 72,
       "port": "1",
       "cm": 25,
-      "colour": 902,
+      "colour": 907,
       "via": [[281, -154, 126], [308, -174, 94], [384, -173, 80], [440, -187, 36], [408, -198, -28], [334, -205, -58], [277, -241, -23], [246, -256, 3]]
     },
     "touch": {
       "part": 107,
       "port": "1",
       "cm": 25,
-      "colour": 902,
+      "colour": 907,
       "via": [[95, -220, -80], [55, -245, -100], [67, -291, -128], [140, -315, -137], [232, -307, -108], [278, -283, -63], [263, -257, -6]]
     }
   },
@@ -822,6 +822,7 @@
       "pull": [],
       "text": [["Cross the leads behind the brick.", "Connect the right motor to C, both plugs from behind.", "Loop both leads clear of the rollers and wheels."], ["Kryss kablene bak klossen.", "Koble høyre motor til C med begge pluggene bakfra.", "Legg begge kablene i løkker unna rullene og hjulene."], ["Перекрестите кабели за блоком.", "Подключите правый мотор к C, оба штекера сзади.", "Уложите оба кабеля петлями в стороне от роликов и колёс."], ["Kreuze die Kabel hinter dem Stein.", "Verbinde den rechten Motor mit C, beide Stecker von hinten.", "Lege beide Kabel in Schlaufen fern von Rollen und Rädern."]],
       "routes": ["B", "C"],
+      "fixedRoutes": ["B"],
       "tags": ["C"]
     },
     {
@@ -1105,7 +1106,8 @@
       "text": [["Slide the plug in from the left, under any IR sensor.", "Press it straight down into the left colour sensor.", "Plug the other end into 1 from the front."], ["Skyv pluggen inn fra venstre under eventuell IR-sensor.", "Trykk den rett ned i venstre fargesensor.", "Sett den andre enden i 1 forfra."], ["Подведите штекер слева под ИК-датчиком, если он есть.", "Вставьте штекер прямо сверху в левый датчик цвета.", "Вставьте другой конец спереди во вход 1."], ["Schiebe den Stecker von links unter den IR-Sensor, falls montiert.", "Drücke ihn senkrecht in den linken Farbsensor.", "Stecke das andere Ende von vorn in Anschluss 1."]],
       "away": [110, 111, 112, 113, 114, 115, 12, 13, 15, 16, 17, 18, 20, 21, 109, 10, 14, 104, 105, 106, 107, 31, 32, 33, 34, 35, 36, 122],
       "routes": ["right", "left"],
-      "tags": ["right", "left"]
+      "fixedRoutes": ["right"],
+      "tags": ["left"]
     },
     {
       "id": "final",

@@ -22,7 +22,7 @@
       "device": 203,
       "port": "3",
       "mm": 250,
-      "colour": 905,
+      "colour": 906,
       "loose": "port",
       "points": [
         [139.3, -101.7, 169.5],
@@ -39,7 +39,7 @@
       "device": 203,
       "port": "3",
       "mm": 250,
-      "colour": 905,
+      "colour": 906,
       "points": [
         [139.1, -83.5, 158.1],
         [136.5, -91.1, 114.9],
@@ -57,10 +57,10 @@
       "id": "color-down-01",
       "refs": [201, 202],
       "text": [
-        ["Choose one position for this colour sensor mount.", "Slide the axle into the cross hole.", "Leave two hole spacings outside."],
-        ["Velg én stilling for denne holderen til fargesensoren.", "Tre akselen inn i krysshullet.", "La to hullavstander stikke ut."],
-        ["Выберите одно положение крепления датчика цвета.", "Вставьте ось в крестовое отверстие.", "Снаружи ось выступает на два шага отверстий."],
-        ["Wähle eine Position für diese Farbsensorhalterung.", "Schiebe die Achse ins Kreuzloch.", "Lass zwei Lochabstände überstehen."]
+        ["On this mount the colour sensor looks down at the floor.", "Slide the axle into the cross hole.", "Leave two studs outside."],
+        ["På denne holderen ser fargesensoren ned på gulvet.", "Tre akselen inn i krysshullet.", "La to knotter stikke ut."],
+        ["На этом креплении датчик цвета смотрит вниз, на пол.", "Вставьте ось в крестовое отверстие.", "Оставьте снаружи длину в два модуля."],
+        ["An dieser Halterung schaut der Farbsensor nach unten auf den Boden.", "Schiebe die Achse ins Kreuzloch.", "Lass zwei Noppen überstehen."]
       ],
       "eye": [1, -0.56, 0.84],
       "optional": 1,
@@ -184,7 +184,7 @@
           [19.0, -196.583746, -224.777289],
           0,
           -66,
-          905
+          906
         ]
       ]
     },

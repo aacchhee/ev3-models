@@ -187,7 +187,7 @@ the loose stand pads and the later shoulder frames. The wheel and arm
 check compares swept radii about parallel axes.
 
 At step 140, keep A and D against the motors and drape them over the rear
-bars. Rest 2 and 3 over the front guide and spread 1 and 4 on the table.
+bars. Rest 2 and 3 over the front tread links and spread 1 and 4 on the table.
 Watch the edge of the battery as you slide the EV3 into place at step 141.
 Stop if a cable catches.
 

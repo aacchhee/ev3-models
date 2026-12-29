@@ -1596,11 +1596,11 @@ Remote control uses the infrared remote (72156), also called the beacon, from th
 
 ### Step 145
 
-*Seen from the front. The robot's left side is on the right in the picture.*
+*Seen from the front.*
 
-1. On level ground with power off, turn the top peg by hand from 5° to 15°.
+1. On level ground with power off, turn the top pin by hand from 5° to 15°.
 2. If a jaw scrapes or sticks, press all pins of the arms and the claw fully in. Run no program until both jaws move freely.
-3. Reset to 5° right of vertical only with the EV3 and the remote off.
+3. Reset to 5° clockwise from vertical only with the EV3 and the remote off.
 
 ![Step 145](../../studio/guides/lessons/cad-tracked/track3r-step-177.png)
 
@@ -1616,11 +1616,11 @@ Remote control uses the infrared remote (72156), also called the beacon, from th
 
 ### Step 147
 
-*Seen from the front. The robot's left side is on the right in the picture.*
+*Seen from the front.*
 
-1. Start the program with the top peg at 5° and fingers clear.
+1. Start the program with the top pin at 5° and fingers clear.
 2. Press the top grey button on the remote at once. A turns 10° clockwise.
-3. Press again right away to reopen. The program ends after about one second without a signal.
+3. Press it again at once to reopen. The program ends about one second after the start.
 
 ![Step 147](../../studio/guides/lessons/cad-tracked/track3r-step-179.png)
 

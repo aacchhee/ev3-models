@@ -24,7 +24,7 @@ Für Mission 1 ist der Roboter in Schritt 126 fertig. Für Mission 5 baust du bi
 
 Farbige Linien zeigen schwarze Kabel. Lass schon angeschlossene Kabel stecken, auch wenn eine Zeichnung sie kräftig zeigt oder weglässt.
 
-Für die Fernsteuerung brauchst du die Fernbedienung (72156, auch Infrarotsender genannt) aus dem Set und zwei AAA-Batterien.
+Für die Fernsteuerung brauchst du die Infrarot-Fernbedienung (72156), auch Infrarotsender genannt, aus dem Set und zwei AAA-Batterien.
 
 - [1 · Fahrgestell](#schritt-1)
 - [17 · Linke Kette](#schritt-17)
@@ -1545,7 +1545,7 @@ Für die Fernsteuerung brauchst du die Fernbedienung (72156, auch Infrarotsender
 
 ### Schritt 141
 
-*Von vorn gesehen.*
+*Von hinten gesehen.*
 
 1. Stelle den roten Schieber für das Beispielprogramm auf Kanal 1.
 2. Halte die Fernbedienung hinter den Roboter, das schwarze Ende zum hinteren Sensor.

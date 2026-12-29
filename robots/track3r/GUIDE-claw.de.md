@@ -22,7 +22,7 @@ Home-Set 31313
 
 Farbige Linien zeigen schwarze Kabel. Lass schon angeschlossene Kabel stecken, auch wenn eine Zeichnung sie kräftig zeigt oder weglässt.
 
-Für die Fernsteuerung brauchst du die Fernbedienung (72156, auch Infrarotsender genannt) aus dem Set und zwei AAA-Batterien.
+Für die Fernsteuerung brauchst du die Infrarot-Fernbedienung (72156), auch Infrarotsender genannt, aus dem Set und zwei AAA-Batterien.
 
 - [1 · Fahrgestell](#schritt-1)
 - [17 · Linke Kette](#schritt-17)
@@ -1596,11 +1596,11 @@ Für die Fernsteuerung brauchst du die Fernbedienung (72156, auch Infrarotsender
 
 ### Schritt 145
 
-*Von vorn gesehen. Die linke Seite des Roboters ist im Bild rechts.*
+*Von vorn gesehen.*
 
 1. Drehe den oberen Stift auf ebenem Boden ohne Strom von Hand von 5° auf 15°.
 2. Schleift oder klemmt eine Greifbacke? Drücke alle Stifte der Arme und des Greifers ganz ein. Starte kein Programm, bis beide frei laufen.
-3. Stelle nur bei ausgeschaltetem EV3 und ausgeschalteter Fernbedienung auf 5° rechts zurück.
+3. Stelle nur bei ausgeschaltetem EV3 und ausgeschalteter Fernbedienung auf 5° im Uhrzeigersinn neben der Senkrechten zurück.
 
 ![Schritt 145](../../studio/guides/lessons/cad-tracked/track3r-step-177.png)
 
@@ -1616,11 +1616,11 @@ Für die Fernsteuerung brauchst du die Fernbedienung (72156, auch Infrarotsender
 
 ### Schritt 147
 
-*Von vorn gesehen. Die linke Seite des Roboters ist im Bild rechts.*
+*Von vorn gesehen.*
 
 1. Halte die Finger fern. Starte das Programm mit dem oberen Stift bei 5°.
 2. Drücke sofort die obere graue Taste der Fernbedienung. A dreht sich 10° im Uhrzeigersinn.
-3. Drücke zum Öffnen gleich nochmal. Ohne Signal endet das Programm nach etwa einer Sekunde.
+3. Drücke zum Öffnen gleich nochmal. Das Programm endet etwa eine Sekunde nach dem Start.
 
 ![Schritt 147](../../studio/guides/lessons/cad-tracked/track3r-step-179.png)
 

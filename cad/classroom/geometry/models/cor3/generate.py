@@ -92,9 +92,13 @@ def drawing_views():
         # COR3 counts and labels its leads in its own tray. Pass the fitted
         # meshes as coloured objects, including the two plugs on each lead.
         objects = list(new)
-        for route, colour in cables:
+        earlier = list(earlier)
+        for route, colour, pale in cables:
             part = fitted(f'cable{next(serial)}', route)
-            objects.append((part, colour, np.eye(4), np.zeros(3)))
+            if pale:
+                earlier.append((part, colour, np.eye(4)))
+            else:
+                objects.append((part, colour, np.eye(4), np.zeros(3)))
         if flush_axle is not None:
             # Coaxial but separate joints. A beam cannot slide onto an end
             # that stops flush inside the preceding beam.
@@ -150,11 +154,16 @@ def render(plan, parts, frames, numbers, dest, cover):
             for name in plan['crossed'].get(step['id'], []):
                 part = draw.tube('crossed-' + name, lead(routes, name, parts_upright))
                 earlier.append((part, routes[name]['colour'], np.eye(4)))
+            fixed = step.get('fixedRoutes', [])
+            if not set(fixed) <= set(step.get('routes', [])):
+                raise ValueError('Faded leads must be among the routes of ' + step['id'])
             for name in step.get('routes', []):
                 spec = routes[name]
                 main = routes[spec['lead']] if 'lead' in spec else spec
                 cable = lead(routes, name, parts_upright, unrolled.get(main['device'], (0, 0, 0)))
-                cables.append((cable if roll is None else rolled_lead(cable, roll), main['colour']))
+                cable = cable if roll is None else rolled_lead(cable, roll)
+                # Leads that are plugged in and not touched here are pale like the build.
+                cables.append((cable, main['colour'], name in fixed))
                 if spec.get('first') == step['id']:
                     tray.append(spec)
             opts = dict(boxparts=[items[i][:2] for i in step['refs']], cables=cables,
@@ -796,7 +805,8 @@ def main():
     notes = meta.read_text(encoding='utf8')
     start = notes.index('\ncor3:') + 1
     end = notes.index('\ncyberbot:', start)
-    equipment = ('cor3:\n  base:\n    - ' + packed(data['start']) + '\n  details:\n' +
+    equipment = ('cor3:\n  base:\n    - ' + packed(data['start']) + '\n  cables:\n    - ' + packed(data['cables']) +
+                 '\n  details:\n' +
                  '\n'.join('    - ' + packed(line) for line in data['spares']))
     docs = {
         HERE / 'stock.csv': stock(plan, data),

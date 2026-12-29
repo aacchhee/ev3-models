@@ -16,7 +16,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 Home-Set 31313
 
-Für die Fernsteuerung brauchst du den Infrarotsender (72156) aus dem Set und zwei AAA-Batterien.
+Für die Fernsteuerung brauchst du die Infrarot-Fernbedienung (72156), auch Infrarotsender genannt, aus dem Set und zwei AAA-Batterien.
 
 - [1 · Mittelbalken](#schritt-1)
 - [18 · Antriebsmotoren](#schritt-18)
@@ -1172,19 +1172,19 @@ Für die Fernsteuerung brauchst du den Infrarotsender (72156) aus dem Set und zw
 
 *Von vorn gesehen.*
 
-1. Drehe den Roboter um. Lege den EV3 mit dem Display nach unten auf eine Schachtel oder ein Buch, mindestens 3 cm hoch. Der Infrarotsensor muss über die Kante ragen.
-2. Halte den EV3 mit einer Hand fest und die Kabel frei. Der Helfer hebt das Fahrgestell mit den sechs Stiften 7 cm gerade an und hält es bis 110.
-3. Spannt ein Kabel, senkt das Fahrgestell. Löst nur diesen Stecker (103–106) und versucht es erneut.
+1. Lege eine Schachtel oder ein Buch auf den Tisch, mindestens 3 cm hoch.
+2. Drehe den Roboter um. Lege den EV3 mit dem Display nach unten darauf.
+3. Lass den Infrarotsensor und sein Kabel über die Kante hängen.
 
 ![Schritt 107](../../studio/guides/lessons/cad-tracked/flipper-sumo-step-107.png)
 
 ### Schritt 108
 
-*Von der linken Seite des Roboters gesehen.*
+*Von vorn gesehen.*
 
-1. Drücke beide Rasten. Hebe den Deckel etwa 5 cm an, bis er über den Seitenbalken liegt.
-2. Schiebe den Deckel seitlich zwischen EV3 und Fahrgestell heraus.
-3. Nimm alle sechs alten AA-Zellen heraus.
+1. Halte den EV3 mit einer Hand fest und die Kabel frei.
+2. Der Helfer hebt das Fahrgestell mit den sechs Stiften 7 cm gerade an und hält es bis 111.
+3. Spannt ein Kabel, senkt das Fahrgestell. Löst nur diesen Stecker (103–106) und versucht es erneut.
 
 ![Schritt 108](../../studio/guides/lessons/cad-tracked/flipper-sumo-step-108.png)
 
@@ -1192,13 +1192,23 @@ Für die Fernsteuerung brauchst du den Infrarotsender (72156) aus dem Set und zw
 
 *Von der linken Seite des Roboters gesehen.*
 
-1. Schiebe den Akku seitlich ein. Die Ladebuchse zeigt zu den nummerierten Anschlüssen.
-2. Oder setze sechs neue AA-Zellen nach + und − ein und schiebe den Deckel seitlich ein.
-3. Drücke nach unten, bis beide Rasten einrasten.
+1. Drücke beide Rasten. Hebe den Deckel etwa 5 cm an, bis er über den Seitenbalken liegt.
+2. Schiebe den Deckel seitlich zwischen EV3 und Fahrgestell heraus.
+3. Nimm alle sechs alten AA-Zellen heraus.
 
 ![Schritt 109](../../studio/guides/lessons/cad-tracked/flipper-sumo-step-109.png)
 
 ### Schritt 110
+
+*Von der linken Seite des Roboters gesehen.*
+
+1. Schiebe den Akku seitlich ein. Die Ladebuchse zeigt zu den nummerierten Anschlüssen.
+2. Oder setze sechs neue AA-Zellen nach + und − ein und schiebe den Deckel seitlich ein.
+3. Drücke nach unten, bis beide Rasten einrasten.
+
+![Schritt 110](../../studio/guides/lessons/cad-tracked/flipper-sumo-step-110.png)
+
+### Schritt 111
 
 *Von vorn gesehen.*
 
@@ -1206,4 +1216,4 @@ Für die Fernsteuerung brauchst du den Infrarotsender (72156) aus dem Set und zw
 2. Drückt die Teile zusammen. Stellt den Roboter auf die Räder.
 3. Stecke lose Stecker mit Lasche oben ein. A–C von hinten, 3 von vorn. Prüfe wie in 101.
 
-![Schritt 110](../../studio/guides/lessons/cad-tracked/flipper-sumo-step-110.png)
+![Schritt 111](../../studio/guides/lessons/cad-tracked/flipper-sumo-step-111.png)

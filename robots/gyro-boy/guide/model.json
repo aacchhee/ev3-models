@@ -1491,10 +1491,10 @@
   },
   {
    "text": [
-    "Lay A and D against the motors, inside the posts and over the red bars.\nKeep the stand in place, even when hidden, and drape 2 and 3 over the front guide.\nSpread 1 and 4 on the table, clear of the wheels.",
-    "Legg A og D inntil motorene, innenfor stolpene og over de røde stengene.\nLa stativet stå selv når det er skjult, og legg 2 og 3 over føringen foran.\nLegg 1 og 4 ut på bordet, unna hjulene.",
-    "Уложите A и D вдоль моторов между стойками, перекинув концы через красные перекладины.\nНе убирайте подставку, даже если её не видно, и перекиньте 2 и 3 через переднюю направляющую.\nРазведите 1 и 4 на столе подальше от колёс.",
-    "Lege A und D an die Motoren, zwischen die Pfosten und über die roten Stangen.\nLass den verdeckten Ständer stehen und lege 2 und 3 über die vordere Führung.\nBreite 1 und 4 auf dem Tisch aus, weg von den Rädern."
+    "Lay A and D against the motors, inside the posts and over the red bars.\nKeep the stand in place, even when hidden, and drape 2 and 3 over the front tread links.\nSpread 1 and 4 on the table, clear of the wheels.",
+    "Legg A og D inntil motorene, innenfor stolpene og over de røde stengene.\nLa stativet stå selv når det er skjult, og legg 2 og 3 over belteleddene foran.\nLegg 1 og 4 ut på bordet, unna hjulene.",
+    "Уложите A и D вдоль моторов между стойками, перекинув концы через красные перекладины.\nНе убирайте подставку, даже если её не видно, и перекиньте 2 и 3 через передние звенья гусеницы.\nРазведите 1 и 4 на столе подальше от колёс.",
+    "Lege A und D an die Motoren, zwischen die Pfosten und über die roten Stangen.\nLass den verdeckten Ständer stehen und lege 2 und 3 über die vorderen Kettenglieder.\nBreite 1 und 4 auf dem Tisch aus, weg von den Rädern."
    ],
    "parts": "",
    "detail": 1,
@@ -1527,10 +1527,10 @@
   },
   {
    "text": [
-    "Connect the gyro to 2 and the touch sensor to 3.\nKeep both loops above the front guide, between cables 1 and 4.",
-    "Koble gyrosensoren til 2 og trykksensoren til 3.\nHold begge løkkene over den fremre føringen mellom kablene 1 og 4.",
-    "Подключите гиродатчик к 2, датчик касания к 3.\nРасположите обе петли над передней направляющей между кабелями 1 и 4.",
-    "Verbinde den Gyrosensor mit 2 und den Berührungssensor mit 3.\nHalte beide Schlaufen über der vorderen Führung zwischen den Kabeln 1 und 4."
+    "Connect the gyro to 2 and the touch sensor to 3.\nKeep both loops above the front tread links, between cables 1 and 4.",
+    "Koble gyrosensoren til 2 og trykksensoren til 3.\nHold begge løkkene over belteleddene foran, mellom kablene 1 og 4.",
+    "Подключите гиродатчик к 2, датчик касания к 3.\nРасположите обе петли над передними звеньями гусеницы между кабелями 1 и 4.",
+    "Verbinde den Gyrosensor mit 2 und den Berührungssensor mit 3.\nHalte beide Schlaufen über den vorderen Kettengliedern zwischen den Kabeln 1 und 4."
    ],
    "parts": "",
    "detail": 1,

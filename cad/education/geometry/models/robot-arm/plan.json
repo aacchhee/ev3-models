@@ -7272,6 +7272,10 @@
     "C",
     "1"
    ],
+   "fixedRoutes": [
+    "C",
+    "1"
+   ],
    "detail": {
     "kind": "orientation",
     "parts": [
@@ -15524,22 +15528,22 @@
    "text": [
     [
      "With the gripper empty, an adult tips the robot and holds it by the EV3 and motor A until step 196.",
-     "A helper pulls the white beam straight off, together with its two red feet.",
+     "A helper pulls the white beam under the numbered ports straight off, together with its two red feet.",
      "If a pin comes along, leave it in the beam."
     ],
     [
      "Med tom klo vipper en voksen roboten og holder den i EV3 og motor A til trinn 196.",
-     "En hjelper drar den hvite bjelken rett av sammen med de to røde føttene.",
+     "En hjelper drar den hvite bjelken under tallportene rett av sammen med de to røde føttene.",
      "Hvis en pinne følger med, skal den bli sittende i bjelken."
     ],
     [
      "При пустом захвате взрослый наклоняет робота и держит его за EV3 и мотор A до шага 196.",
-     "Помощник без перекоса снимает белую балку вместе с двумя красными ножками.",
+     "Помощник без перекоса снимает белую балку под цифровыми портами вместе с двумя красными ножками.",
      "Если вместе с балкой вышел штифт, оставьте его в ней."
     ],
     [
      "Bei leerem Greifer kippt ein Erwachsener den Roboter und hält ihn bis Schritt 196 am EV3 und an Motor A.",
-     "Ein Helfer zieht den weißen Balken mit den beiden roten Füßen gerade ab.",
+     "Ein Helfer zieht den weißen Balken unter den Zahlenanschlüssen mit den beiden roten Füßen gerade ab.",
      "Kommt ein Stift mit, lass ihn im Balken stecken."
     ]
    ],
@@ -15636,22 +15640,22 @@
    "pull": [],
    "text": [
     [
-     "Push the white beam and its two red feet back on, as in step 194.",
+     "Push the white beam and its two red feet back on under the numbered ports, as in step 194.",
      "Set the robot down on all eight feet.",
      "Before the next test, start again at step 184."
     ],
     [
-     "Trykk den hvite bjelken med de to røde føttene på igjen, som i trinn 194.",
+     "Trykk den hvite bjelken med de to røde føttene på igjen under tallportene, som i trinn 194.",
      "Sett roboten ned på alle åtte føttene.",
      "Før neste test begynner du igjen på trinn 184."
     ],
     [
-     "Установите белую балку с двумя красными ножками обратно, как на шаге 194.",
+     "Установите белую балку с двумя красными ножками обратно под цифровые порты, как на шаге 194.",
      "Поставьте робота на все восемь ножек.",
      "Перед следующей проверкой начните снова с шага 184."
     ],
     [
-     "Drücke den weißen Balken mit den beiden roten Füßen wieder auf, wie in Schritt 194.",
+     "Drücke den weißen Balken mit den beiden roten Füßen wieder unter die Zahlenanschlüsse, wie in Schritt 194.",
      "Stell den Roboter auf alle acht Füße.",
      "Beginne vor dem nächsten Test wieder bei Schritt 184."
     ]
