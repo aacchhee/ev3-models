@@ -805,22 +805,26 @@ Page 19 of the author's guide.
 **EN**
 
 1. Slide each wheel onto its long black axle, with the deep side of the rim facing outwards.
-2. Leave a gap of 2 mm to the 3-hole beam, so that the tyre does not rub on the yellow half bush.
+2. Stop when 1 mm is left between the tyre and the yellow half bush. The edge of the rim is now level with the outside of the 3-hole beam.
+3. Both wheels are still loose. Step 29 holds them.
 
 **NB**
 
 1. Skyv hvert hjul inn på den lange svarte akslingen, med den dype siden av felgen utover.
-2. La det være 2 mm luft til bjelken med 3 hull, så dekket ikke gnisser mot den gule halvbøssingen.
+2. Stopp når det er 1 mm igjen mellom dekket og den gule halvbøssingen. Kanten av felgen er nå jevn med utsiden av bjelken med 3 hull.
+3. Begge hjulene er fortsatt løse. Trinn 29 holder dem fast.
 
 **RU**
 
 1. Наденьте каждое колесо на длинную чёрную ось глубокой стороной диска наружу.
-2. Оставьте зазор 2 мм до балки на 3 отверстия, чтобы шина не тёрлась о жёлтую полувтулку.
+2. Остановитесь, когда между шиной и жёлтой полувтулкой останется 1 мм. Край диска теперь вровень с наружной стороной балки на 3 отверстия.
+3. Оба колеса пока не закреплены. Их закрепит шаг 29.
 
 **DE**
 
 1. Schiebe jedes Rad auf seine lange schwarze Achse, die tiefe Seite der Felge zeigt nach außen.
-2. Lass 2 mm Abstand zum Balken mit 3 Löchern, damit der Reifen nicht an der gelben Halbbuchse schleift.
+2. Höre auf, wenn zwischen dem Reifen und der gelben Halbbuchse noch 1 mm frei ist. Der Rand der Felge ist jetzt mit der Außenseite des Balkens mit 3 Löchern bündig.
+3. Beide Räder sind noch lose. Schritt 29 hält sie fest.
 
 
 
@@ -833,25 +837,25 @@ Page 19 of the author's guide.
 **EN**
 
 1. Push the cross hole at the end of a grey lever onto each axle, with the peg of the lever facing outwards.
-2. Stop when the lever is level with the end of the axle. It now touches the rim and holds the wheel.
+2. Stop when the lever touches the tyre. The axle now ends 3 mm inside the lever. The lever holds the wheel.
 3. Turn both wheels. The tyres must not rub anywhere.
 
 **NB**
 
 1. Skyv krysshullet ytterst på en grå spak inn på hver aksling, med tappen på spaken utover.
-2. Stopp når spaken er jevn med enden av akslingen. Nå ligger den mot felgen og holder hjulet.
+2. Stopp når spaken ligger inntil dekket. Akslingen slutter nå 3 mm inne i spaken. Spaken holder hjulet.
 3. Drei på begge hjulene. Dekkene må ikke gnisse noe sted.
 
 **RU**
 
-1. На каждую ось наденьте серый рычаг крестовым отверстием на конце, штырём рычага наружу.
-2. Остановитесь, когда рычаг будет вровень с концом оси. Теперь он касается диска и держит колесо.
+1. На каждую ось наденьте серый рычажок крестовым отверстием на конце, штырём наружу.
+2. Остановитесь, когда рычажок коснётся шины. Конец оси теперь на 3 мм глубже его наружной стороны. Рычажок держит колесо.
 3. Поверните оба колеса. Шины нигде не должны тереться.
 
 **DE**
 
 1. Schiebe das Kreuzloch am Ende eines grauen Hebels auf jede Achse, der Zapfen des Hebels zeigt nach außen.
-2. Höre auf, wenn der Hebel mit dem Ende der Achse bündig ist. Jetzt berührt er die Felge und hält das Rad.
+2. Höre auf, wenn der Hebel den Reifen berührt. Die Achse endet jetzt 3 mm tief im Hebel. Der Hebel hält das Rad.
 3. Drehe beide Räder. Die Reifen dürfen nirgends schleifen.
 
 33299b-71 × 2
@@ -1047,6 +1051,8 @@ Page 24 of the author's guide.
 1. Drehe bei ausgeschaltetem Strom beide Räder von Hand. Nichts darf reiben oder ein Kabel berühren.
 
 
+
+Page 24 of the author's guide.
 
 ![36](../../../../../studio/guides/lessons/cad-tracked/nxt-driving-base-step-36.png)
 

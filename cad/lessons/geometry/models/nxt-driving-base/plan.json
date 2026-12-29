@@ -1346,36 +1346,45 @@
     {
      "axis": 29,
      "show": [
+      58,
       28,
+      33,
+      34,
       37,
       38,
-      57
+      57,
+      32,
+      36
      ],
      "eye": [
       0,
-      -1,
-      0
+      0.7071,
+      -0.7071
      ],
      "overhang": 10,
-     "width": 100
+     "width": 148
     }
    ],
    "text": [
     [
      "Slide each wheel onto its long black axle, with the deep side of the rim facing outwards.",
-     "Leave a gap of 2 mm to the 3-hole beam, so that the tyre does not rub on the yellow half bush."
+     "Stop when 1 mm is left between the tyre and the yellow half bush. The edge of the rim is now level with the outside of the 3-hole beam.",
+     "Both wheels are still loose. Step 29 holds them."
     ],
     [
      "Skyv hvert hjul inn på den lange svarte akslingen, med den dype siden av felgen utover.",
-     "La det være 2 mm luft til bjelken med 3 hull, så dekket ikke gnisser mot den gule halvbøssingen."
+     "Stopp når det er 1 mm igjen mellom dekket og den gule halvbøssingen. Kanten av felgen er nå jevn med utsiden av bjelken med 3 hull.",
+     "Begge hjulene er fortsatt løse. Trinn 29 holder dem fast."
     ],
     [
      "Наденьте каждое колесо на длинную чёрную ось глубокой стороной диска наружу.",
-     "Оставьте зазор 2 мм до балки на 3 отверстия, чтобы шина не тёрлась о жёлтую полувтулку."
+     "Остановитесь, когда между шиной и жёлтой полувтулкой останется 1 мм. Край диска теперь вровень с наружной стороной балки на 3 отверстия.",
+     "Оба колеса пока не закреплены. Их закрепит шаг 29."
     ],
     [
      "Schiebe jedes Rad auf seine lange schwarze Achse, die tiefe Seite der Felge zeigt nach außen.",
-     "Lass 2 mm Abstand zum Balken mit 3 Löchern, damit der Reifen nicht an der gelben Halbbuchse schleift."
+     "Höre auf, wenn zwischen dem Reifen und der gelben Halbbuchse noch 1 mm frei ist. Der Rand der Felge ist jetzt mit der Außenseite des Balkens mit 3 Löchern bündig.",
+     "Beide Räder sind noch lose. Schritt 29 hält sie fest."
     ]
    ]
   },
@@ -1394,6 +1403,7 @@
     {
      "axis": 29,
      "show": [
+      58,
       28,
       37,
       38,
@@ -1405,29 +1415,29 @@
       -1,
       0
      ],
-     "overhang": 10,
-     "width": 100
+     "overhang": 32,
+     "width": 148
     }
    ],
    "text": [
     [
      "Push the cross hole at the end of a grey lever onto each axle, with the peg of the lever facing outwards.",
-     "Stop when the lever is level with the end of the axle. It now touches the rim and holds the wheel.",
+     "Stop when the lever touches the tyre. The axle now ends 3 mm inside the lever. The lever holds the wheel.",
      "Turn both wheels. The tyres must not rub anywhere."
     ],
     [
      "Skyv krysshullet ytterst på en grå spak inn på hver aksling, med tappen på spaken utover.",
-     "Stopp når spaken er jevn med enden av akslingen. Nå ligger den mot felgen og holder hjulet.",
+     "Stopp når spaken ligger inntil dekket. Akslingen slutter nå 3 mm inne i spaken. Spaken holder hjulet.",
      "Drei på begge hjulene. Dekkene må ikke gnisse noe sted."
     ],
     [
-     "На каждую ось наденьте серый рычаг крестовым отверстием на конце, штырём рычага наружу.",
-     "Остановитесь, когда рычаг будет вровень с концом оси. Теперь он касается диска и держит колесо.",
+     "На каждую ось наденьте серый рычажок крестовым отверстием на конце, штырём наружу.",
+     "Остановитесь, когда рычажок коснётся шины. Конец оси теперь на 3 мм глубже его наружной стороны. Рычажок держит колесо.",
      "Поверните оба колеса. Шины нигде не должны тереться."
     ],
     [
      "Schiebe das Kreuzloch am Ende eines grauen Hebels auf jede Achse, der Zapfen des Hebels zeigt nach außen.",
-     "Höre auf, wenn der Hebel mit dem Ende der Achse bündig ist. Jetzt berührt er die Felge und hält das Rad.",
+     "Höre auf, wenn der Hebel den Reifen berührt. Die Achse endet jetzt 3 mm tief im Hebel. Der Hebel hält das Rad.",
      "Drehe beide Räder. Die Reifen dürfen nirgends schleifen."
     ]
    ]
@@ -1676,6 +1686,7 @@
   },
   {
    "refs": [],
+   "page": 24,
    "routes": [
     "B",
     "C"
@@ -2025,7 +2036,32 @@
     0.7,
     0.72
    ],
-   "arrows": [],
+   "arrows": [
+    [
+     [
+      -38,
+      -120,
+      -10
+     ],
+     [
+      -38,
+      -34,
+      -10
+     ]
+    ],
+    [
+     [
+      -38,
+      -120,
+      -130
+     ],
+     [
+      -38,
+      -34,
+      -130
+     ]
+    ]
+   ],
    "lid": true,
    "text": [
     [
@@ -2280,5 +2316,8 @@
     ]
    ]
   }
- ]
+ ],
+ "lid": {
+  "pull": 125
+ }
 }

@@ -1,5 +1,5 @@
 # Picture stem and name in English, Norwegian Bokmål, Russian and German.
-# The yellow rim is also numbered 20896.
+# The yellow rim is also numbered 20896. The axle with a stop 59426 has the older number 32209.
 10928-72: [Reinforced 8-tooth gear, Forsterket tannhjul med 8 tenner, Усиленная шестерня с 8 зубьями, Verstärktes Zahnrad mit 8 Zähnen]
 15100-0: [Friction pin with a side hole, Friksjonspinne med tverrhull, Штифт с трением и поперечным отверстием, Reibungsstift mit Querloch]
 2654-4: [Round dish, Rund skål, Круглая тарелка, Runde Schale]
@@ -8,7 +8,6 @@
 32009-72: [Beam with two bends, Bjelke med to bøyer, Балка с двумя изгибами, Doppelt abgewinkelter Balken]
 32123-14: ["Half bush", "Halvbøssing", "Полувтулка", "Halbe Buchse"]
 32140-4: ["2 × 4 bent beam", "2 × 4 vinkelbjelke", "Угловая балка 2 × 4", "Winkelbalken 2 × 4"]
-32209-72: [5½L axle with stop, 5½L-aksling med stopper, Ось 5½L с упором, 5½L-Achse mit Anschlag]
 32192-4: [Angle connector 4 (135°), Vinkelkobling 4 (135°), Угловой соединитель 4 (135°), Winkelverbinder 4 (135°)]
 32316-71: [5-hole beam, Bjelke med 5 hull, Балка на 5 отверстий, Balken mit 5 Löchern]
 32494-71: [Ball end of the drive joint, Kule til drivleddet, Шаровая часть приводного шарнира, Kugelkopf des Antriebsgelenks]
@@ -34,6 +33,7 @@
 56145-0: [Rim with 6 pairs of spokes, Felg med 6 par eiker, Диск с 6 парами спиц, Felge mit 6 Doppelspeichen]
 56898-0: [Narrow treaded tyre, Smalt dekk med mønster, Узкая шина с протектором, Schmaler Profilreifen]
 56904-71: [Narrow rim with 6 spokes, Smal felg med 6 eiker, Узкий диск с 6 спицами, Schmale Felge mit 6 Speichen]
+59426-72: [5½L axle with stop, 5½L-aksling med stopper, Ось 5½L с упором, 5½L-Achse mit Anschlag]
 60485-71: [9L axle, 9L-aksling, Ось 9L, 9L-Achse]
 6143-0: [Round brick, Rund kloss, Круглый кирпичик, Runder Stein]
 64179-71: [Open 5 × 7 frame, Åpen ramme 5 × 7, Открытая рама 5 × 7, Offener Rahmen 5 × 7]

@@ -197,7 +197,7 @@ nxt-camp-bot:
     - ["2 rims (56145) and 2 tyres (44309)", "2 felger (56145) og 2 dekk (44309)", "2 диска (56145) и 2 шины (44309)", "2 Felgen (56145) und 2 Reifen (44309)"]
   start:
     - ["Left and right are the robot’s own, seen from behind. The wheels are at the front.", "Venstre og høyre er robotens egne, sett bakfra. Hjulene er foran.", "Лево и право указаны для робота, если смотреть сзади. Колёса спереди.", "Links und rechts gelten vom Roboter aus, von hinten gesehen. Die Räder sind vorn."]
-    - ["The tower is close to the charging socket. If the plug catches, lift off the EV3 as in steps 31 to 35.", "Tårnet står nær ladekontakten. Hvis pluggen tar borti, løft av EV3-klossen som i trinn 31 til 35.", "Стойка расположена рядом с гнездом зарядки. Если штекер задевает стойку, снимите блок EV3, как на шагах 31–35.", "Der Turm steht dicht an der Ladebuchse. Falls der Stecker anstößt, hebe den EV3-Stein wie in Schritt 31 bis 35 ab."]
+    - ["The tower is close to the charging socket. If the plug catches, lift off the EV3 brick as in steps 31 to 35.", "Tårnet står nær ladekontakten. Hvis pluggen tar borti, løft av EV3-klossen som i trinn 31 til 35.", "Стойка расположена рядом с гнездом зарядки. Если штекер задевает стойку, снимите блок EV3, как на шагах 31–35.", "Der Turm steht dicht an der Ladebuchse. Falls der Stecker anstößt, hebe den EV3-Stein wie in Schritt 31 bis 35 ab."]
   cables:
     - ["Two black 35 cm cables. Blue marks the route to B and orange the route to C.", "To svarte kabler på 35 cm. Blått viser veien til B og oransje veien til C.", "Два чёрных кабеля по 35 см. Синим показан путь к порту B, оранжевым к порту C.", "Zwei schwarze Kabel mit je 35 cm Länge. Blau zeigt den Weg zu B und Orange den Weg zu C."]
 nxt-driving-base:
@@ -206,7 +206,7 @@ nxt-driving-base:
   devices:
     - ["2 NXT motors (53787). Large EV3 motors do not fit.", "2 NXT-motorer (53787). Store EV3-motorer passer ikke.", "2 мотора NXT (53787). Большие моторы EV3 не подходят.", "2 NXT-Motoren (53787). Große EV3-Motoren passen nicht."]
   frame:
-    - ["2 axles with a stop, 5½ holes long (32209)", "2 akslinger med stopper, 5½ hull lange (32209)", "2 оси с упором длиной 5½ отверстий (32209)", "2 Achsen mit Anschlag, 5½ Löcher lang (32209)"]
+    - ["2 axles with a stop, 5½ holes long (59426)", "2 akslinger med stopper, 5½ hull lange (59426)", "2 оси с упором длиной 5½ отверстий (59426)", "2 Achsen mit Anschlag, 5½ Löcher lang (59426)"]
   wheels:
     - ["2 rims (56145) and 2 big tyres (55976)", "2 felger (56145) og 2 store dekk (55976)", "2 диска (56145) и 2 большие шины (55976)", "2 Felgen (56145) und 2 große Reifen (55976)"]
   start:
