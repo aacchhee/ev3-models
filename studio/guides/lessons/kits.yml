@@ -1690,28 +1690,6 @@ sh3ll-game:
         - page: 42
           text: ["Fit the two grey gears. Make three cups from tyres and hubs and line them up as shown. Set the red ball aside.", "Fest de to grå tannhjulene. Lag tre kopper av dekk og nav og sett dem på rekke som vist. Legg den røde kulen til side.", "Поставьте две серые шестерни. Соберите три стаканчика из шин и дисков и поставьте их в ряд по рисунку. Отложите красный шарик.", "Setze die beiden grauen Zahnräder ein. Baue drei Becher aus Reifen und Felgen und stelle sie wie gezeigt auf. Lege die rote Kugel beiseite."]
 
-el3ctric-guitar:
-  credit: ["Daniele Benedettelli · LEGO · 31313", "Daniele Benedettelli · LEGO · 31313", "Daniele Benedettelli · LEGO · 31313", "Daniele Benedettelli · LEGO · 31313"]
-  chapters:
-    - title: ["Guitar body", "Gitarkropp", "Корпус гитары", "Gitarrenkorpus"]
-      steps:
-        - page: 2
-          text: ["Join the long black beams with blue pins. Mount the infrared sensor looking along the neck.", "Fest de lange svarte bjelkene med blå pinner. Monter IR-sensoren slik at den ser langs halsen.", "Соедините длинные чёрные балки синими штифтами. Направьте ИК-датчик вдоль грифа.", "Verbinde die langen schwarzen Balken mit blauen Stiften. Setze den Infrarotsensor mit Blick entlang des Halses ein."]
-        - page: 9
-          text: ["Attach the EV3 to the short neck section. Build the touch button in its black bracket and fit it beside the brick.", "Fest EV3 til den korte halsdelen. Bygg trykknappen i den svarte holderen og fest den ved klossen.", "Прикрепите EV3 к короткой части грифа. Соберите кнопку в чёрном держателе и закрепите рядом с блоком.", "Befestige den EV3 am kurzen Halsstück. Baue den Taster in den schwarzen Halter und stecke ihn neben den Stein."]
-        - page: 15
-          text: ["Fit the medium motor into the rectangular frame. Add the bent lever and attach this assembly under the body.", "Sett den mellomstore motoren inn i den rektangulære rammen. Fest den bøyde spaken og monter enheten under kroppen.", "Поставьте средний мотор в прямоугольную раму. Добавьте изогнутый рычаг и закрепите узел под корпусом.", "Setze den mittleren Motor in den rechteckigen Rahmen. Ergänze den gebogenen Hebel und befestige die Einheit unter dem Korpus."]
-        - page: 21
-          text: ["Build the curved black outline in sections. Add the white pointed panels on opposite sides.", "Bygg den svarte buede kanten i deler. Fest de spisse hvite platene på hver sin side.", "Соберите чёрную окантовку из отдельных секций. Поставьте по бокам заострённые белые панели.", "Baue die gebogene schwarze Umrandung in Abschnitten. Montiere die spitzen weißen Platten an beiden Seiten."]
-    - title: ["Neck and stand", "Hals og stativ", "Гриф и подставка", "Hals und Ständer"]
-      steps:
-        - page: 33
-          text: ["Extend the neck with the red and black beams. Keep the two long edges straight and parallel.", "Forleng halsen med de røde og svarte bjelkene. Hold langsidene rette og parallelle.", "Удлините гриф красными и чёрными балками. Обе длинные стороны должны быть прямыми и параллельными.", "Verlängere den Hals mit roten und schwarzen Balken. Halte die langen Kanten gerade und parallel."]
-        - page: 39
-          text: ["Build the sliding collar and slip it onto the neck before connecting the neck to the body. Follow the two cable drawings.", "Bygg skyvestykket og tre det på halsen før du fester halsen til kroppen. Følg de to kabeltegningene.", "Соберите ползунок и наденьте на гриф перед соединением с корпусом. Подключите кабели по двум рисункам.", "Baue den Schieber und schiebe ihn vor dem Verbinden mit dem Korpus auf den Hals. Folge den beiden Kabelbildern."]
-        - page: 44
-          text: ["Build the separate stand on its grey base. Add the red uprights and rest the guitar between the black arms.", "Bygg stativet for seg på den grå sokkelen. Sett på de røde støttene og la gitaren hvile mellom de svarte armene.", "Соберите отдельную подставку на сером основании. Установите красные стойки и поставьте гитару между чёрными опорами.", "Baue den separaten Ständer auf seinem grauen Sockel. Ergänze die roten Stützen und stelle die Gitarre zwischen die schwarzen Arme."]
-
 explor3r:
   credit: ["Laurens Valk · Robotsquare", "Laurens Valk · Robotsquare", "Laurens Valk · Robotsquare", "Laurens Valk · Robotsquare"]
   chapters:
