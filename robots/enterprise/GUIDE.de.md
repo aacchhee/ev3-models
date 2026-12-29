@@ -53,9 +53,8 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 <img src="trays/lock-1.png" alt="2× 32054" width="106">
 
-1. Links und rechts gelten für den aufrechten Roboter von hinten.
-2. Schiebe beide roten Stifte von links durch die Laschen in den Rahmen.
-3. Drücke bis zum breiten Bund.
+1. Schiebe beide roten Stifte von außen durch die Laschen in den Rahmen.
+2. Drücke bis zum breiten Bund.
 
 ![Schritt 2](../../studio/guides/lessons/cad/enterprise-2-d1.png)
 
@@ -65,7 +64,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 <img src="trays/lock-2.png" alt="2× 32054" width="106">
 
-1. Schiebe beide roten Stifte von rechts durch die Laschen in den Rahmen.
+1. Mach dasselbe mit zwei roten Stiften auf der anderen Seite.
 2. Drücke bis zum breiten Bund.
 
 ![Schritt 3](../../studio/guides/lessons/cad/enterprise-3-d1.png)
@@ -77,7 +76,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 <img src="trays/blue-1.png" alt="1× 43093" width="106">
 
 1. Nimm den roten Stift an der Kabelbuchse.
-2. Stecke das blaue Kreuzende von links hinein.
+2. Stecke das blaue Kreuzende von außen hinein.
 3. Das runde Ende steht heraus.
 
 ![Schritt 4](../../studio/guides/lessons/cad/enterprise-4-d1.png)
@@ -88,8 +87,8 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 <img src="trays/blue-2.png" alt="1× 43093" width="106">
 
-1. Nimm den roten Stift an der Kabelbuchse.
-2. Stecke das blaue Kreuzende von rechts hinein.
+1. Nimm auf der anderen Seite den roten Stift an der Kabelbuchse.
+2. Stecke das blaue Kreuzende von außen hinein.
 3. Das runde Ende steht heraus.
 
 ![Schritt 5](../../studio/guides/lessons/cad/enterprise-5-d1.png)
@@ -129,7 +128,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 <img src="trays/upright-left.png" alt="1× 40490 (9), 2× 2780" width="212">
 
 1. Nimm einen Balken mit neun Löchern.
-2. Stecke von rechts schwarze Stifte in die obersten zwei Löcher.
+2. Stecke schwarze Stifte in die obersten zwei Löcher.
 
 ![Schritt 9](../../studio/guides/lessons/cad/enterprise-9.png)
 
@@ -138,7 +137,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 <img src="trays/elbow-left.png" alt="1× 32526" width="106">
 
 1. Der kurze Schenkel zeigt nach vorne zu den roten Naben.
-2. Drücke den langen Schenkel von rechts auf beide Stifte.
+2. Drücke den langen Schenkel auf beide Stifte.
 
 ![Schritt 10](../../studio/guides/lessons/cad/enterprise-10.png)
 
@@ -146,7 +145,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 <img src="trays/top-left.png" alt="2× 2780" width="106">
 
-1. Stecke von rechts zwei schwarze Stifte in den kurzen Schenkel.
+1. Stecke zwei schwarze Stifte in den kurzen Schenkel.
 2. Lass das Eckloch frei.
 3. Lege die Strebe bis Schritt 17 beiseite.
 
@@ -165,7 +164,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 <img src="trays/block-back-left.png" alt="1× 2780" width="106">
 
 1. Wende den Balken.
-2. Stecke den zweiten Stift von rechts neben den ersten.
+2. Stecke den zweiten Stift neben den ersten.
 
 ![Schritt 13](../../studio/guides/lessons/cad/enterprise-13.png)
 
@@ -173,7 +172,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 <img src="trays/long-pin-left.png" alt="1× 6558" width="106">
 
-1. Schiebe das lange blaue Ende von rechts bis zum Bund hinein.
+1. Schiebe das lange blaue Ende bis zum Bund hinein.
 2. Auf jeder Seite steht eine Noppenlänge über.
 
 ![Schritt 14](../../studio/guides/lessons/cad/enterprise-14-d1.png)
@@ -194,8 +193,8 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 <img src="trays/brace-pins-left.png" alt="1× 43093, 1× 2780" width="212">
 
-1. Stecke das blaue Kreuzende oben von rechts ein.
-2. Stecke von rechts einen schwarzen Stift zwei Löcher tiefer ein.
+1. Drehe die Stütze um.
+2. Stecke das blaue Kreuzende oben ein und einen schwarzen Stift zwei Löcher tiefer.
 3. Lege diese Stütze für Schritt 20 bereit.
 
 ![Schritt 16](../../studio/guides/lessons/cad/enterprise-16-d1.png)
@@ -243,7 +242,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 <img src="trays/upright-right.png" alt="1× 40490 (9), 2× 2780" width="212">
 
 1. Nimm einen Balken mit neun Löchern.
-2. Stecke von links schwarze Stifte in die obersten zwei Löcher.
+2. Stecke schwarze Stifte in die obersten zwei Löcher.
 
 ![Schritt 21](../../studio/guides/lessons/cad/enterprise-21.png)
 
@@ -252,7 +251,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 <img src="trays/elbow-right.png" alt="1× 32526" width="106">
 
 1. Der kurze Schenkel zeigt nach vorne zu den roten Naben.
-2. Drücke den langen Schenkel von links auf beide Stifte.
+2. Drücke den langen Schenkel auf beide Stifte.
 
 ![Schritt 22](../../studio/guides/lessons/cad/enterprise-22.png)
 
@@ -260,7 +259,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 <img src="trays/top-right.png" alt="2× 2780" width="106">
 
-1. Stecke von links zwei schwarze Stifte in den kurzen Schenkel.
+1. Stecke zwei schwarze Stifte in den kurzen Schenkel.
 2. Lass das Eckloch frei.
 3. Lege die Strebe bis Schritt 24 beiseite.
 
@@ -287,7 +286,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 <img src="trays/block-back-right.png" alt="1× 2780" width="106">
 
 1. Wende den Balken.
-2. Stecke den zweiten Stift von links neben den ersten.
+2. Stecke den zweiten Stift neben den ersten.
 
 ![Schritt 26](../../studio/guides/lessons/cad/enterprise-26.png)
 
@@ -295,7 +294,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 <img src="trays/long-pin-right.png" alt="1× 6558" width="106">
 
-1. Schiebe das lange blaue Ende von links bis zum Bund hinein.
+1. Schiebe das lange blaue Ende bis zum Bund hinein.
 2. Auf jeder Seite steht eine Noppenlänge über.
 
 ![Schritt 27](../../studio/guides/lessons/cad/enterprise-27-d1.png)
@@ -316,8 +315,8 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 <img src="trays/brace-pins-right.png" alt="1× 43093, 1× 2780" width="212">
 
-1. Stecke das blaue Kreuzende oben von links ein.
-2. Stecke von links einen schwarzen Stift zwei Löcher tiefer ein.
+1. Drehe die Stütze um.
+2. Stecke das blaue Kreuzende oben ein und einen schwarzen Stift zwei Löcher tiefer.
 3. Lege diese Stütze für Schritt 30 bereit.
 
 ![Schritt 29](../../studio/guides/lessons/cad/enterprise-29-d1.png)
@@ -337,7 +336,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 <img src="trays/rear-link-right.png" alt="1× 32013, 1× 32062" width="212">
 
-1. Schiebe die 2L-Achse von rechts halb in das runde Loch.
+1. Schiebe die 2L-Achse halb in das runde Loch.
 2. Lass das Kreuzloch frei.
 3. Achte bis Schritt 41 darauf, dass die lose Achse nicht herausfällt.
 
@@ -349,7 +348,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 <img src="trays/link-right.png" alt="1× 32034" width="106">
 
-1. Drücke den langen roten Verbinder von rechts auf die Achse.
+1. Drücke den langen roten Verbinder auf die Achse.
 2. Das runde Loch im langen Verbinder zeigt nach oben.
 3. Die Achse kann bis Schritt 41 herausrutschen.
 
@@ -371,7 +370,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 <img src="trays/rear-link-left.png" alt="1× 32013, 1× 32062" width="212">
 
-1. Schiebe die 2L-Achse von links halb in das runde Loch.
+1. Schiebe die 2L-Achse halb in das runde Loch.
 2. Lass das Kreuzloch frei.
 3. Achte bis Schritt 46 darauf, dass die lose Achse nicht herausfällt.
 
@@ -383,7 +382,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 <img src="trays/link-left.png" alt="1× 32034" width="106">
 
-1. Drücke den langen roten Verbinder von links auf die Achse.
+1. Drücke den langen roten Verbinder auf die Achse.
 2. Das runde Loch im langen Verbinder zeigt nach oben.
 3. Die Achse kann bis Schritt 46 herausrutschen.
 
@@ -533,8 +532,8 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 <img src="trays/rail-right.png" alt="1× 40490 (9), 1× 43093, 1× 2780" width="318">
 
-1. Stecke das runde blaue Ende von rechts in Loch 2 des Neunerbalkens.
-2. Stecke den schwarzen Stift von rechts in Loch 7 vom selben Ende aus.
+1. Stecke das runde blaue Ende in Loch 2 des Neunerbalkens.
+2. Stecke den schwarzen Stift in Loch 7, vom selben Ende gezählt.
 3. Lass den Roboter auf dem Kopf stehen.
 
 ![Schritt 49](../../studio/guides/lessons/cad/enterprise-49-d1.png)
@@ -545,7 +544,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 1. Schiebe den Balken von vorn durch den Rahmen, ohne das Gyrokabel einzuklemmen.
 2. Richte Blau am Motor und Schwarz am Rahmen aus.
-3. Drücke den Balken von der Mitte nach rechts.
+3. Drücke den Balken von der Mitte nach außen.
 
 ![Schritt 50](../../studio/guides/lessons/cad/enterprise-50-d1.png)
 
@@ -558,7 +557,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 <img src="trays/bracket-right.png" alt="1× 32140, 2× 2780" width="212">
 
 1. Nimm das Eckloch und sein Nachbarloch am kurzen Schenkel.
-2. Stecke zwei schwarze Stifte von links ein.
+2. Stecke zwei schwarze Stifte ein.
 
 ![Schritt 51](../../studio/guides/lessons/cad/enterprise-51.png)
 
@@ -566,7 +565,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 1. Stelle den Roboter aufrecht.
 2. Der lange Schenkel zeigt zum Boden.
-3. Stecke den Winkel von rechts in die zwei vorderen Löcher.
+3. Stecke den Winkel von außen in die zwei vorderen Löcher.
 
 ![Schritt 52](../../studio/guides/lessons/cad/enterprise-52.png)
 
@@ -574,8 +573,8 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 <img src="trays/rail-left.png" alt="1× 40490 (9), 1× 43093, 1× 2780" width="318">
 
-1. Stecke das runde blaue Ende von links in Loch 2 des Neunerbalkens.
-2. Stecke den schwarzen Stift von links in Loch 7 vom selben Ende aus.
+1. Stecke das runde blaue Ende in Loch 2 des Neunerbalkens.
+2. Stecke den schwarzen Stift in Loch 7, vom selben Ende gezählt.
 3. Drehe den Roboter auf den Kopf.
 
 ![Schritt 53](../../studio/guides/lessons/cad/enterprise-53-d1.png)
@@ -586,7 +585,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 1. Schiebe den Balken von vorn durch den Rahmen, ohne das Gyrokabel einzuklemmen.
 2. Richte Blau am Motor und Schwarz am Rahmen aus.
-3. Drücke den Balken von der Mitte nach links.
+3. Drücke den Balken von der Mitte nach außen.
 
 ![Schritt 54](../../studio/guides/lessons/cad/enterprise-54-d1.png)
 
@@ -599,7 +598,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 <img src="trays/bracket-left.png" alt="1× 32140, 2× 2780" width="212">
 
 1. Nimm das Eckloch und sein Nachbarloch am kurzen Schenkel.
-2. Stecke zwei schwarze Stifte von rechts ein.
+2. Stecke zwei schwarze Stifte ein.
 
 ![Schritt 55](../../studio/guides/lessons/cad/enterprise-55.png)
 
@@ -607,7 +606,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 1. Stelle den Roboter aufrecht.
 2. Der lange Schenkel zeigt zum Boden.
-3. Stecke den Winkel von links in die zwei vorderen Löcher.
+3. Stecke den Winkel von außen in die zwei vorderen Löcher.
 
 ![Schritt 56](../../studio/guides/lessons/cad/enterprise-56.png)
 
@@ -617,7 +616,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 <img src="trays/drive-axles.png" alt="1× 32073 (5)" width="106">
 
-1. Schiebe die hellgraue 5L-Achse von rechts in die rote Nabe.
+1. Schiebe die hellgraue 5L-Achse von außen in die rote Nabe.
 2. Lass zwei Noppenlängen herausstehen.
 
 ![Schritt 57](../../studio/guides/lessons/cad/enterprise-57-d1.png)
@@ -628,7 +627,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 <img src="trays/drive-spacer-right.png" alt="1× 32123a" width="106">
 
-1. Schiebe eine gelbe Halbbuchse von rechts auf die Achse.
+1. Schiebe eine gelbe Halbbuchse auf die Achse.
 
 ![Schritt 58](../../studio/guides/lessons/cad/enterprise-58.png)
 
@@ -636,7 +635,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 <img src="trays/tyre-right.png" alt="1× 56145, 1× 44309" width="212">
 
-1. Ziehe den Reifen von rechts über die Felge.
+1. Ziehe den Reifen über die Felge.
 2. Prüfe, ob beide Ränder gleichmäßig sitzen.
 
 ![Schritt 59](../../studio/guides/lessons/cad/enterprise-59.png)
@@ -644,7 +643,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 ### Schritt 60
 
 1. Die tiefe Öffnung zeigt nach außen.
-2. Schiebe das Rad von rechts bis an die gelbe Halbbuchse.
+2. Schiebe das Rad bis an die gelbe Halbbuchse.
 
 ![Schritt 60](../../studio/guides/lessons/cad/enterprise-60-d1.png)
 
@@ -654,7 +653,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 <img src="trays/cap-right.png" alt="1× 32123a" width="106">
 
-1. Setze von rechts eine gelbe Halbbuchse in die Vertiefung.
+1. Setze eine gelbe Halbbuchse in die Vertiefung.
 2. Lass etwas Spiel, damit das Rad nicht schleift.
 
 ![Schritt 61](../../studio/guides/lessons/cad/enterprise-61-d1.png)
@@ -665,7 +664,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 <img src="trays/drive-axle-left.png" alt="1× 32073 (5)" width="106">
 
-1. Schiebe die hellgraue 5L-Achse von links in die rote Nabe.
+1. Schiebe die hellgraue 5L-Achse von außen in die andere rote Nabe.
 2. Lass zwei Noppenlängen herausstehen.
 
 ![Schritt 62](../../studio/guides/lessons/cad/enterprise-62-d1.png)
@@ -676,7 +675,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 <img src="trays/drive-spacer-left.png" alt="1× 32123a" width="106">
 
-1. Schiebe eine gelbe Halbbuchse von links auf die Achse.
+1. Schiebe eine gelbe Halbbuchse auf die Achse.
 
 ![Schritt 63](../../studio/guides/lessons/cad/enterprise-63.png)
 
@@ -684,7 +683,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 <img src="trays/tyre-left.png" alt="1× 56145, 1× 44309" width="212">
 
-1. Ziehe den Reifen von links über die Felge.
+1. Ziehe den Reifen über die Felge.
 2. Prüfe, ob beide Ränder gleichmäßig sitzen.
 
 ![Schritt 64](../../studio/guides/lessons/cad/enterprise-64.png)
@@ -692,7 +691,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 ### Schritt 65
 
 1. Die tiefe Öffnung zeigt nach außen.
-2. Schiebe das Rad von links bis an die gelbe Halbbuchse.
+2. Schiebe das Rad bis an die gelbe Halbbuchse.
 
 ![Schritt 65](../../studio/guides/lessons/cad/enterprise-65-d1.png)
 
@@ -702,7 +701,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 <img src="trays/cap-left.png" alt="1× 32123a" width="106">
 
-1. Setze von links eine gelbe Halbbuchse in die Vertiefung.
+1. Setze eine gelbe Halbbuchse in die Vertiefung.
 2. Lass etwas Spiel, damit das Rad nicht schleift.
 
 ![Schritt 66](../../studio/guides/lessons/cad/enterprise-66-d1.png)
@@ -759,7 +758,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 <img src="trays/gyro-mount.png" alt="1× 99380, 1× 4519 (3)" width="212">
 
-1. Schiebe die graue 3L-Achse von rechts ins Kreuzloch.
+1. Schiebe die graue 3L-Achse ins Kreuzloch.
 2. Lass auf jeder Seite eine Noppe frei.
 
 ![Schritt 71](../../studio/guides/lessons/cad/enterprise-71-d1.png)
@@ -818,7 +817,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 ### Schritt 76
 
 1. Stelle den Roboter auf ebener Fläche auf die Räder.
-2. Führe das Kabel links im Bogen am Display und an den Tasten vorbei.
+2. Führe das Kabel im Bogen an der Lautsprecherseite entlang, ohne Display und Tasten zu verdecken.
 3. Stecke den Stecker bei stillstehendem Roboter von vorn in Anschluss 2.
 
 ![Schritt 76](../../studio/guides/lessons/cad/enterprise-76-d1.png)
@@ -830,8 +829,8 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 <img src="trays/tool-mount.png" alt="1× 99455, 1× 43093, 1× 2780" width="318">
 
 1. Die rote Nabe des mittleren Motors zeigt nach vorn.
-2. Stecke den schwarzen Stift von rechts dicht an der Nabe ein.
-3. Stecke daneben das blaue Kreuzende von rechts ein.
+2. Stecke den schwarzen Stift dicht an der Nabe ein.
+3. Stecke daneben das blaue Kreuzende ein.
 
 ![Schritt 77](../../studio/guides/lessons/cad/enterprise-77-d1.png)
 
@@ -842,7 +841,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 <img src="trays/tool-arm-right.png" alt="1× 42003" width="106">
 
 1. Das freie Ende zeigt zur Kabelbuchse.
-2. Drücke den roten Verbinder von rechts auf beide Stifte.
+2. Drücke den roten Verbinder auf beide Stifte.
 
 ![Schritt 78](../../studio/guides/lessons/cad/enterprise-78.png)
 
@@ -850,9 +849,9 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 <img src="trays/tool-pins-left.png" alt="1× 43093, 1× 2780" width="212">
 
-1. Die rote Nabe des mittleren Motors zeigt nach vorn.
-2. Stecke den schwarzen Stift von links dicht an der Nabe ein.
-3. Stecke daneben das blaue Kreuzende von links ein.
+1. Drehe den mittleren Motor um, sodass du die andere Seite siehst.
+2. Stecke den schwarzen Stift dicht an der Nabe ein.
+3. Stecke daneben das blaue Kreuzende ein.
 
 ![Schritt 79](../../studio/guides/lessons/cad/enterprise-79-d1.png)
 
@@ -863,7 +862,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 <img src="trays/tool-arm-left.png" alt="1× 42003" width="106">
 
 1. Das freie Ende zeigt zur Kabelbuchse.
-2. Drücke den roten Verbinder von links auf beide Stifte.
+2. Drücke den roten Verbinder auf beide Stifte.
 
 ![Schritt 80](../../studio/guides/lessons/cad/enterprise-80.png)
 
@@ -919,7 +918,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 1. Ohne Berührungssensor → Infrarot 90, Farbe 95 oder Abschluss 101.
 2. Bei zwei Farbsensoren baue den Berührungssensor nur bis Schritt 88.
-3. Stecke von links zwei Stifte in den kurzen Arm, einen ins Eckloch.
+3. Stecke zwei Stifte in den kurzen Arm, einen ins Eckloch.
 
 ![Schritt 85](../../studio/guides/lessons/cad/enterprise-85.png)
 
@@ -928,8 +927,8 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 <img src="trays/touch-pins.png" alt="1× 43093, 1× 2780" width="212">
 
 1. Wende den Balken.
-2. Stecke neben der Ecke einen schwarzen Stift von rechts ein.
-3. Stecke das blaue Kreuzende von rechts in das letzte Loch.
+2. Stecke neben der Ecke einen schwarzen Stift ein.
+3. Stecke das blaue Kreuzende in das letzte Loch.
 
 ![Schritt 86](../../studio/guides/lessons/cad/enterprise-86-d1.png)
 
@@ -940,7 +939,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 <img src="trays/touch-sensor.png" alt="1× 95648" width="106">
 
 1. Der rote Taster zeigt nach vorne.
-2. Drücke den Berührungssensor von rechts auf beide Stifte.
+2. Drücke den Berührungssensor auf beide Stifte.
 3. Teste später mit einem schmalen Gegenstand, der den Taster erreicht.
 
 ![Schritt 87](../../studio/guides/lessons/cad/enterprise-87-d1.png)
@@ -973,7 +972,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 <img src="trays/range-block.png" alt="1× 32140, 2× 2780" width="212">
 
 1. Ohne Infrarotsensor → Farbe 95 oder Abschluss 101.
-2. Stecke von rechts zwei Stifte in den kurzen Arm, einen ins Eckloch.
+2. Stecke zwei Stifte in den kurzen Arm, einen ins Eckloch.
 
 ![Schritt 90](../../studio/guides/lessons/cad/enterprise-90.png)
 
@@ -982,8 +981,8 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 <img src="trays/range-pins.png" alt="1× 43093, 1× 2780" width="212">
 
 1. Wende den Balken.
-2. Stecke neben der Ecke einen schwarzen Stift von links ein.
-3. Stecke das blaue Kreuzende von links in das letzte Loch.
+2. Stecke neben der Ecke einen schwarzen Stift ein.
+3. Stecke das blaue Kreuzende in das letzte Loch.
 
 ![Schritt 91](../../studio/guides/lessons/cad/enterprise-91-d1.png)
 
@@ -994,7 +993,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 <img src="trays/range-sensor.png" alt="1× 95654" width="106">
 
 1. Das dunkle Fenster zeigt nach vorne.
-2. Drücke den Infrarotsensor von links auf beide Stifte.
+2. Drücke den Infrarotsensor auf beide Stifte.
 
 ![Schritt 92](../../studio/guides/lessons/cad/enterprise-92-d1.png)
 
@@ -1028,8 +1027,8 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 <img src="trays/right-pins.png" alt="1× 95650, 1× 43093, 1× 2780" width="318">
 
 1. Halte den Farbsensor mit der Linse nach unten.
-2. Stecke den schwarzen Stift von links ein.
-3. Stecke darüber das blaue Kreuzende von links ein.
+2. Stecke den schwarzen Stift ein.
+3. Stecke darüber das blaue Kreuzende ein.
 
 ![Schritt 95](../../studio/guides/lessons/cad/enterprise-95-d1.png)
 
@@ -1046,7 +1045,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 <img src="trays/colour-right-cable.png" alt="1× 25 cm" width="106">
 
-1. Stecke das Kabel von oben in den rechten Farbsensor.
+1. Stecke das Kabel von oben in den Farbsensor.
 2. Stecke das andere Ende von vorn in Anschluss 3.
 3. Ein Farbsensor → 101. Zwei → 98.
 
@@ -1062,7 +1061,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 1. Nimm das Kabel des Berührungssensors, falls angeschlossen, für Schritt 100 ab.
 2. Halte den Farbsensor mit der Linse nach unten.
-3. Stecke beide Stifte von rechts ein, blaues Kreuzende oben.
+3. Stecke beide Stifte ein, blaues Kreuzende oben.
 
 ![Schritt 98](../../studio/guides/lessons/cad/enterprise-98-d1.png)
 
@@ -1080,8 +1079,8 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 <img src="trays/colour-left-cable.png" alt="1× 25 cm" width="106">
 
-1. Schiebe den Stecker von links unter den Infrarotsensor, falls montiert.
-2. Drücke ihn senkrecht in den linken Farbsensor.
+1. Führe den Stecker seitlich über den Farbsensor.
+2. Drücke ihn senkrecht in den Sensor.
 3. Stecke das andere Ende von vorn in Anschluss 1.
 
 ![Schritt 100](../../studio/guides/lessons/cad/enterprise-100-d1.png)
@@ -1098,7 +1097,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 1. Vergleiche dein Modell mit deiner Version in der Übersicht.
 2. Drehe jedes Rad zur Kontrolle des Abstands zu den Kabeln.
-3. Prüfe bei angehobenen Rädern B links und C rechts.
+3. Hebe die Räder an und teste. Von hinten gesehen ist B links und C rechts.
 
 ![Schritt 101](../../studio/guides/lessons/cad/enterprise-101-d1.png)
 

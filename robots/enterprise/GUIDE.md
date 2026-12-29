@@ -53,9 +53,8 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 <img src="trays/lock-1.png" alt="2× 32054" width="106">
 
-1. Read left and right from behind the upright robot.
-2. From the left, push both red pins through the tabs into the frame.
-3. Stop at the wide collars.
+1. Push both red pins through the tabs into the frame from outside.
+2. Stop at the wide collars.
 
 ![Step 2](../../studio/guides/lessons/cad/enterprise-2-d1.png)
 
@@ -65,7 +64,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 <img src="trays/lock-2.png" alt="2× 32054" width="106">
 
-1. From the right, push both red pins through the tabs into the frame.
+1. Do the same with two red pins on the other side.
 2. Stop at the wide collars.
 
 ![Step 3](../../studio/guides/lessons/cad/enterprise-3-d1.png)
@@ -77,7 +76,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 <img src="trays/blue-1.png" alt="1× 43093" width="106">
 
 1. Use the red pin nearest the cable socket.
-2. Insert the blue cross end from the left.
+2. Insert the blue cross end from outside.
 3. Leave the round end sticking out.
 
 ![Step 4](../../studio/guides/lessons/cad/enterprise-4-d1.png)
@@ -88,8 +87,8 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 <img src="trays/blue-2.png" alt="1× 43093" width="106">
 
-1. Use the red pin nearest the cable socket.
-2. Insert the blue cross end from the right.
+1. On the other side, use the red pin nearest the cable socket.
+2. Insert the blue cross end from outside.
 3. Leave the round end sticking out.
 
 ![Step 5](../../studio/guides/lessons/cad/enterprise-5-d1.png)
@@ -129,7 +128,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 <img src="trays/upright-left.png" alt="1× 40490 (9), 2× 2780" width="212">
 
 1. Start a nine-hole upright.
-2. From the right, put black pins in the top two holes.
+2. Put black pins in the top two holes.
 
 ![Step 9](../../studio/guides/lessons/cad/enterprise-9.png)
 
@@ -138,7 +137,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 <img src="trays/elbow-left.png" alt="1× 32526" width="106">
 
 1. Point the short arm forward, towards the red hubs.
-2. Press the long arm onto both pins from the right.
+2. Press the long arm onto both pins.
 
 ![Step 10](../../studio/guides/lessons/cad/enterprise-10.png)
 
@@ -146,7 +145,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 <img src="trays/top-left.png" alt="2× 2780" width="106">
 
-1. From the right, fit two black pins in the short arm.
+1. Fit two black pins in the short arm.
 2. Leave the corner free.
 3. Set this upright aside until step 17.
 
@@ -165,7 +164,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 <img src="trays/block-back-left.png" alt="1× 2780" width="106">
 
 1. Turn the beam over.
-2. Fit the next pin beside the first from the right.
+2. Fit the next pin beside the first.
 
 ![Step 13](../../studio/guides/lessons/cad/enterprise-13.png)
 
@@ -173,7 +172,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 <img src="trays/long-pin-left.png" alt="1× 6558" width="106">
 
-1. Insert the long blue end from the right up to the collar.
+1. Insert the long blue end up to the collar.
 2. One stud sticks out on each side.
 
 ![Step 14](../../studio/guides/lessons/cad/enterprise-14-d1.png)
@@ -194,8 +193,8 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 <img src="trays/brace-pins-left.png" alt="1× 43093, 1× 2780" width="212">
 
-1. Insert the blue cross end at the top from the right.
-2. From the right, fit a black pin two holes lower.
+1. Turn the brace over.
+2. Insert the blue cross end at the top and a black pin two holes lower.
 3. Keep this brace ready for step 20.
 
 ![Step 16](../../studio/guides/lessons/cad/enterprise-16-d1.png)
@@ -243,7 +242,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 <img src="trays/upright-right.png" alt="1× 40490 (9), 2× 2780" width="212">
 
 1. Start a nine-hole upright.
-2. From the left, put black pins in the top two holes.
+2. Put black pins in the top two holes.
 
 ![Step 21](../../studio/guides/lessons/cad/enterprise-21.png)
 
@@ -252,7 +251,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 <img src="trays/elbow-right.png" alt="1× 32526" width="106">
 
 1. Point the short arm forward, towards the red hubs.
-2. Press the long arm onto both pins from the left.
+2. Press the long arm onto both pins.
 
 ![Step 22](../../studio/guides/lessons/cad/enterprise-22.png)
 
@@ -260,7 +259,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 <img src="trays/top-right.png" alt="2× 2780" width="106">
 
-1. From the left, fit two black pins in the short arm.
+1. Fit two black pins in the short arm.
 2. Leave the corner free.
 3. Set this upright aside until step 24.
 
@@ -287,7 +286,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 <img src="trays/block-back-right.png" alt="1× 2780" width="106">
 
 1. Turn the beam over.
-2. Fit the next pin beside the first from the left.
+2. Fit the next pin beside the first.
 
 ![Step 26](../../studio/guides/lessons/cad/enterprise-26.png)
 
@@ -295,7 +294,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 <img src="trays/long-pin-right.png" alt="1× 6558" width="106">
 
-1. Insert the long blue end from the left up to the collar.
+1. Insert the long blue end up to the collar.
 2. One stud sticks out on each side.
 
 ![Step 27](../../studio/guides/lessons/cad/enterprise-27-d1.png)
@@ -316,8 +315,8 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 <img src="trays/brace-pins-right.png" alt="1× 43093, 1× 2780" width="212">
 
-1. Insert the blue cross end at the top from the left.
-2. From the left, fit a black pin two holes lower.
+1. Turn the brace over.
+2. Insert the blue cross end at the top and a black pin two holes lower.
 3. Keep this brace ready for step 30.
 
 ![Step 29](../../studio/guides/lessons/cad/enterprise-29-d1.png)
@@ -337,7 +336,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 <img src="trays/rear-link-right.png" alt="1× 32013, 1× 32062" width="212">
 
-1. Slide the 2L axle halfway into the round hole from the right.
+1. Slide the 2L axle halfway into the round hole.
 2. Leave the cross socket free.
 3. Hold the loose axle in place until step 41.
 
@@ -349,7 +348,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 <img src="trays/link-right.png" alt="1× 32034" width="106">
 
-1. Press the long red connector onto the axle from the right.
+1. Press the long red connector onto the axle.
 2. The round hole in the long connector faces up.
 3. The axle can still slip out until step 41.
 
@@ -371,7 +370,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 <img src="trays/rear-link-left.png" alt="1× 32013, 1× 32062" width="212">
 
-1. Slide the 2L axle halfway into the round hole from the left.
+1. Slide the 2L axle halfway into the round hole.
 2. Leave the cross socket free.
 3. Hold the loose axle in place until step 46.
 
@@ -383,7 +382,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 <img src="trays/link-left.png" alt="1× 32034" width="106">
 
-1. Press the long red connector onto the axle from the left.
+1. Press the long red connector onto the axle.
 2. The round hole in the long connector faces up.
 3. The axle can still slip out until step 46.
 
@@ -533,8 +532,8 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 <img src="trays/rail-right.png" alt="1× 40490 (9), 1× 43093, 1× 2780" width="318">
 
-1. From the right, fit the round blue end in hole 2 of the 9L beam.
-2. From the right, fit the black pin in hole 7 from the same end.
+1. Fit the round blue end in hole 2 of the 9L beam.
+2. Fit the black pin in hole 7, counted from the same end.
 3. Keep the robot upside down.
 
 ![Step 49](../../studio/guides/lessons/cad/enterprise-49-d1.png)
@@ -545,7 +544,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 1. Slide the rail in from the front through the frame, clear of any gyro lead.
 2. Align blue with the motor and black with the frame.
-3. Press outwards from the centre to the right.
+3. Press the rail outwards from the centre.
 
 ![Step 50](../../studio/guides/lessons/cad/enterprise-50-d1.png)
 
@@ -558,7 +557,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 <img src="trays/bracket-right.png" alt="1× 32140, 2× 2780" width="212">
 
 1. Use the corner and next hole on the short arm.
-2. Insert two black pins from the left.
+2. Insert two black pins.
 
 ![Step 51](../../studio/guides/lessons/cad/enterprise-51.png)
 
@@ -566,7 +565,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 1. Set the robot upright.
 2. Point the long arm towards the floor.
-3. Fit the bracket in the two front holes from the right.
+3. Fit the bracket in the two front holes from outside.
 
 ![Step 52](../../studio/guides/lessons/cad/enterprise-52.png)
 
@@ -574,8 +573,8 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 <img src="trays/rail-left.png" alt="1× 40490 (9), 1× 43093, 1× 2780" width="318">
 
-1. From the left, fit the round blue end in hole 2 of the 9L beam.
-2. From the left, fit the black pin in hole 7 from the same end.
+1. Fit the round blue end in hole 2 of the 9L beam.
+2. Fit the black pin in hole 7, counted from the same end.
 3. Turn the robot upside down.
 
 ![Step 53](../../studio/guides/lessons/cad/enterprise-53-d1.png)
@@ -586,7 +585,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 1. Slide the rail in from the front through the frame, clear of any gyro lead.
 2. Align blue with the motor and black with the frame.
-3. Press outwards from the centre to the left.
+3. Press the rail outwards from the centre.
 
 ![Step 54](../../studio/guides/lessons/cad/enterprise-54-d1.png)
 
@@ -599,7 +598,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 <img src="trays/bracket-left.png" alt="1× 32140, 2× 2780" width="212">
 
 1. Use the corner and next hole on the short arm.
-2. Insert two black pins from the right.
+2. Insert two black pins.
 
 ![Step 55](../../studio/guides/lessons/cad/enterprise-55.png)
 
@@ -607,7 +606,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 1. Set the robot upright.
 2. Point the long arm towards the floor.
-3. Fit the bracket in the two front holes from the left.
+3. Fit the bracket in the two front holes from outside.
 
 ![Step 56](../../studio/guides/lessons/cad/enterprise-56.png)
 
@@ -617,8 +616,8 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 <img src="trays/drive-axles.png" alt="1× 32073 (5)" width="106">
 
-1. Slide the light grey 5L axle into the red hub from the right.
-2. Leave two studs outside.
+1. Slide the light grey 5L axle into the red hub from outside.
+2. Leave two studs sticking out.
 
 ![Step 57](../../studio/guides/lessons/cad/enterprise-57-d1.png)
 
@@ -628,7 +627,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 <img src="trays/drive-spacer-right.png" alt="1× 32123a" width="106">
 
-1. Slide a yellow half bush onto the axle from the right.
+1. Slide a yellow half bush onto the axle.
 
 ![Step 58](../../studio/guides/lessons/cad/enterprise-58.png)
 
@@ -636,7 +635,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 <img src="trays/tyre-right.png" alt="1× 56145, 1× 44309" width="212">
 
-1. Stretch the tyre over the rim from the right.
+1. Stretch the tyre over the rim.
 2. Seat both edges evenly.
 
 ![Step 59](../../studio/guides/lessons/cad/enterprise-59.png)
@@ -644,7 +643,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 ### Step 60
 
 1. Face the deep recess outwards.
-2. Press the wheel up to the yellow half bush from the right.
+2. Press the wheel up to the yellow half bush.
 
 ![Step 60](../../studio/guides/lessons/cad/enterprise-60-d1.png)
 
@@ -654,7 +653,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 <img src="trays/cap-right.png" alt="1× 32123a" width="106">
 
-1. Fit a yellow half bush in the recess from the right.
+1. Fit a yellow half bush in the recess.
 2. Leave a little play so the wheel does not rub.
 
 ![Step 61](../../studio/guides/lessons/cad/enterprise-61-d1.png)
@@ -665,8 +664,8 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 <img src="trays/drive-axle-left.png" alt="1× 32073 (5)" width="106">
 
-1. Slide the light grey 5L axle into the red hub from the left.
-2. Leave two studs outside.
+1. Slide the light grey 5L axle into the other red hub from outside.
+2. Leave two studs sticking out.
 
 ![Step 62](../../studio/guides/lessons/cad/enterprise-62-d1.png)
 
@@ -676,7 +675,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 <img src="trays/drive-spacer-left.png" alt="1× 32123a" width="106">
 
-1. Slide a yellow half bush onto the axle from the left.
+1. Slide a yellow half bush onto the axle.
 
 ![Step 63](../../studio/guides/lessons/cad/enterprise-63.png)
 
@@ -684,7 +683,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 <img src="trays/tyre-left.png" alt="1× 56145, 1× 44309" width="212">
 
-1. Stretch the tyre over the rim from the left.
+1. Stretch the tyre over the rim.
 2. Seat both edges evenly.
 
 ![Step 64](../../studio/guides/lessons/cad/enterprise-64.png)
@@ -692,7 +691,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 ### Step 65
 
 1. Face the deep recess outwards.
-2. Press the wheel up to the yellow half bush from the left.
+2. Press the wheel up to the yellow half bush.
 
 ![Step 65](../../studio/guides/lessons/cad/enterprise-65-d1.png)
 
@@ -702,7 +701,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 <img src="trays/cap-left.png" alt="1× 32123a" width="106">
 
-1. Fit a yellow half bush in the recess from the left.
+1. Fit a yellow half bush in the recess.
 2. Leave a little play so the wheel does not rub.
 
 ![Step 66](../../studio/guides/lessons/cad/enterprise-66-d1.png)
@@ -759,7 +758,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 <img src="trays/gyro-mount.png" alt="1× 99380, 1× 4519 (3)" width="212">
 
-1. Push the grey 3L axle into the cross hole from the right.
+1. Push the grey 3L axle into the cross hole.
 2. Leave one stud on each side.
 
 ![Step 71](../../studio/guides/lessons/cad/enterprise-71-d1.png)
@@ -818,7 +817,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 ### Step 76
 
 1. Stand the robot upright on a flat surface.
-2. Loop the lead along the left edge, clear of the screen and buttons.
+2. Loop the lead along the speaker side, clear of the screen and buttons.
 3. With the robot still, plug into port 2 from the front.
 
 ![Step 76](../../studio/guides/lessons/cad/enterprise-76-d1.png)
@@ -830,8 +829,8 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 <img src="trays/tool-mount.png" alt="1× 99455, 1× 43093, 1× 2780" width="318">
 
 1. Face the medium motor’s red hub forward.
-2. From the right, fit the black pin nearest the hub.
-3. Insert the blue cross end beside it from the right.
+2. Fit the black pin nearest the hub.
+3. Insert the blue cross end beside it.
 
 ![Step 77](../../studio/guides/lessons/cad/enterprise-77-d1.png)
 
@@ -842,7 +841,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 <img src="trays/tool-arm-right.png" alt="1× 42003" width="106">
 
 1. Point the free end of the red connector towards the socket.
-2. Press the red connector onto both pins from the right.
+2. Press the red connector onto both pins.
 
 ![Step 78](../../studio/guides/lessons/cad/enterprise-78.png)
 
@@ -850,9 +849,9 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 <img src="trays/tool-pins-left.png" alt="1× 43093, 1× 2780" width="212">
 
-1. Face the medium motor’s red hub forward.
-2. From the left, fit the black pin nearest the hub.
-3. Insert the blue cross end beside it from the left.
+1. Turn the medium motor round to see its other side.
+2. Fit the black pin nearest the hub.
+3. Insert the blue cross end beside it.
 
 ![Step 79](../../studio/guides/lessons/cad/enterprise-79-d1.png)
 
@@ -863,7 +862,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 <img src="trays/tool-arm-left.png" alt="1× 42003" width="106">
 
 1. Point the free end of the red connector towards the socket.
-2. Press the red connector onto both pins from the left.
+2. Press the red connector onto both pins.
 
 ![Step 80](../../studio/guides/lessons/cad/enterprise-80.png)
 
@@ -919,7 +918,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 1. No touch → infrared 90, colour 95 or finish 101.
 2. With two colour sensors, fit touch only through 88.
-3. From the left, fit two pins in the short arm, one at the corner.
+3. Fit two pins in the short arm, one at the corner.
 
 ![Step 85](../../studio/guides/lessons/cad/enterprise-85.png)
 
@@ -928,8 +927,8 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 <img src="trays/touch-pins.png" alt="1× 43093, 1× 2780" width="212">
 
 1. Turn the beam over.
-2. Insert a black pin by the corner from the right.
-3. Insert the blue cross end at the far tip from the right.
+2. Insert a black pin by the corner.
+3. Insert the blue cross end at the far tip.
 
 ![Step 86](../../studio/guides/lessons/cad/enterprise-86-d1.png)
 
@@ -940,7 +939,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 <img src="trays/touch-sensor.png" alt="1× 95648" width="106">
 
 1. The red button faces forward.
-2. Press the touch sensor onto both pins from the right.
+2. Press the touch sensor onto both pins.
 3. For testing later, use a narrow target that reaches the button.
 
 ![Step 87](../../studio/guides/lessons/cad/enterprise-87-d1.png)
@@ -973,7 +972,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 <img src="trays/range-block.png" alt="1× 32140, 2× 2780" width="212">
 
 1. Without infrared → colour 95 or finish 101.
-2. From the right, fit two pins in the short arm, one at the corner.
+2. Fit two pins in the short arm, one at the corner.
 
 ![Step 90](../../studio/guides/lessons/cad/enterprise-90.png)
 
@@ -982,8 +981,8 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 <img src="trays/range-pins.png" alt="1× 43093, 1× 2780" width="212">
 
 1. Turn the beam over.
-2. Insert a black pin by the corner from the left.
-3. Insert the blue cross end at the far tip from the left.
+2. Insert a black pin by the corner.
+3. Insert the blue cross end at the far tip.
 
 ![Step 91](../../studio/guides/lessons/cad/enterprise-91-d1.png)
 
@@ -994,7 +993,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 <img src="trays/range-sensor.png" alt="1× 95654" width="106">
 
 1. The dark window faces forward.
-2. Press the infrared sensor onto both pins from the left.
+2. Press the infrared sensor onto both pins.
 
 ![Step 92](../../studio/guides/lessons/cad/enterprise-92-d1.png)
 
@@ -1028,8 +1027,8 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 <img src="trays/right-pins.png" alt="1× 95650, 1× 43093, 1× 2780" width="318">
 
 1. Hold the colour sensor with the lens down.
-2. Insert the black pin from the left.
-3. Insert the blue cross end above it from the left.
+2. Insert the black pin.
+3. Insert the blue cross end above it.
 
 ![Step 95](../../studio/guides/lessons/cad/enterprise-95-d1.png)
 
@@ -1046,7 +1045,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 <img src="trays/colour-right-cable.png" alt="1× 25 cm" width="106">
 
-1. Plug into the right colour sensor from above.
+1. Plug into the colour sensor from above.
 2. Plug the other end into port 3 from the front.
 3. One colour sensor → 101. Two → 98.
 
@@ -1062,7 +1061,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 1. If fitted, remove the touch lead for reuse in 100.
 2. Hold the colour sensor with the lens down.
-3. Fit both pins from the right, blue cross end above black.
+3. Fit both pins, blue cross end above black.
 
 ![Step 98](../../studio/guides/lessons/cad/enterprise-98-d1.png)
 
@@ -1080,8 +1079,8 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 <img src="trays/colour-left-cable.png" alt="1× 25 cm" width="106">
 
-1. Slide the plug in from the left, under any infrared sensor.
-2. Press it straight down into the left colour sensor.
+1. Bring the plug in sideways above the colour sensor.
+2. Press it straight down into the sensor.
 3. Plug the other end into port 1 from the front.
 
 ![Step 100](../../studio/guides/lessons/cad/enterprise-100-d1.png)
@@ -1098,7 +1097,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 1. Compare your build with your version in Overview.
 2. Spin each wheel to check cable clearance.
-3. Test B on the left and C on the right with the wheels raised.
+3. Lift the wheels and test. Seen from behind, B is left and C is right.
 
 ![Step 101](../../studio/guides/lessons/cad/enterprise-101-d1.png)
 
@@ -1225,7 +1224,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 ### Step 115
 
-1. Align the bent support from the left with any infrared sensor.
+1. Bring the bent support in from the left, together with the infrared sensor if it is fitted.
 2. Press two pins into the EV3 and two into the motor together.
 3. Check that the left roller spins freely.
 
@@ -1233,7 +1232,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 ### Step 116
 
-1. Align the bent support from the right with any touch sensor.
+1. Bring the bent support in from the right, together with the touch sensor if it is fitted.
 2. Press two pins into the EV3 and two into the motor together.
 3. Check that the right roller spins freely.
 

@@ -53,9 +53,8 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 <img src="trays/lock-1.png" alt="2× 32054" width="106">
 
-1. Se roboten bakfra i normal stilling for å finne venstre og høyre.
-2. Skyv begge røde pinnene fra venstre gjennom festene inn i rammen.
-3. Stopp ved de brede kragene.
+1. Skyv begge de røde pinnene utenfra gjennom festene og inn i rammen.
+2. Stopp ved de brede kragene.
 
 ![Trinn 2](../../studio/guides/lessons/cad/enterprise-2-d1.png)
 
@@ -65,7 +64,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 <img src="trays/lock-2.png" alt="2× 32054" width="106">
 
-1. Skyv begge røde pinnene fra høyre gjennom festene inn i rammen.
+1. Gjør det samme med to røde pinner på den andre siden.
 2. Stopp ved de brede kragene.
 
 ![Trinn 3](../../studio/guides/lessons/cad/enterprise-3-d1.png)
@@ -77,7 +76,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 <img src="trays/blue-1.png" alt="1× 43093" width="106">
 
 1. Bruk den røde pinnen nærmest kabelkontakten.
-2. Sett inn den blå kryssenden fra venstre.
+2. Sett inn den blå kryssenden utenfra.
 3. La den runde enden stikke ut.
 
 ![Trinn 4](../../studio/guides/lessons/cad/enterprise-4-d1.png)
@@ -88,8 +87,8 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 <img src="trays/blue-2.png" alt="1× 43093" width="106">
 
-1. Bruk den røde pinnen nærmest kabelkontakten.
-2. Sett inn den blå kryssenden fra høyre.
+1. Bruk den røde pinnen nærmest kabelkontakten på den andre siden.
+2. Sett inn den blå kryssenden utenfra.
 3. La den runde enden stikke ut.
 
 ![Trinn 5](../../studio/guides/lessons/cad/enterprise-5-d1.png)
@@ -129,7 +128,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 <img src="trays/upright-left.png" alt="1× 40490 (9), 2× 2780" width="212">
 
 1. Ta en bjelke med ni hull.
-2. Sett svarte pinner i de to øverste hullene fra høyre.
+2. Sett svarte pinner i de to øverste hullene.
 
 ![Trinn 9](../../studio/guides/lessons/cad/enterprise-9.png)
 
@@ -138,7 +137,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 <img src="trays/elbow-left.png" alt="1× 32526" width="106">
 
 1. La den korte armen peke frem mot de røde navene.
-2. Trykk den lange armen på begge pinnene fra høyre.
+2. Trykk den lange armen på begge pinnene.
 
 ![Trinn 10](../../studio/guides/lessons/cad/enterprise-10.png)
 
@@ -146,7 +145,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 <img src="trays/top-left.png" alt="2× 2780" width="106">
 
-1. Sett to svarte pinner i den korte armen fra høyre.
+1. Sett to svarte pinner i den korte armen.
 2. La hjørnet være ledig.
 3. Legg stolpen til side til trinn 17.
 
@@ -165,7 +164,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 <img src="trays/block-back-left.png" alt="1× 2780" width="106">
 
 1. Snu bjelken.
-2. Sett neste pinne inn fra høyre ved siden av den første.
+2. Sett neste pinne ved siden av den første.
 
 ![Trinn 13](../../studio/guides/lessons/cad/enterprise-13.png)
 
@@ -173,7 +172,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 <img src="trays/long-pin-left.png" alt="1× 6558" width="106">
 
-1. Skyv den lange blå enden inn fra høyre til kragen.
+1. Skyv den lange blå enden inn til kragen.
 2. Én knott stikker ut på hver side.
 
 ![Trinn 14](../../studio/guides/lessons/cad/enterprise-14-d1.png)
@@ -194,8 +193,8 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 <img src="trays/brace-pins-left.png" alt="1× 43093, 1× 2780" width="212">
 
-1. Sett den blå kryssenden inn øverst fra høyre.
-2. Sett en svart pinne to hull lenger ned fra høyre.
+1. Snu støtten.
+2. Sett den blå kryssenden inn øverst og en svart pinne to hull lenger ned.
 3. Ha denne støtten klar til trinn 20.
 
 ![Trinn 16](../../studio/guides/lessons/cad/enterprise-16-d1.png)
@@ -243,7 +242,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 <img src="trays/upright-right.png" alt="1× 40490 (9), 2× 2780" width="212">
 
 1. Ta en bjelke med ni hull.
-2. Sett svarte pinner i de to øverste hullene fra venstre.
+2. Sett svarte pinner i de to øverste hullene.
 
 ![Trinn 21](../../studio/guides/lessons/cad/enterprise-21.png)
 
@@ -252,7 +251,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 <img src="trays/elbow-right.png" alt="1× 32526" width="106">
 
 1. La den korte armen peke frem mot de røde navene.
-2. Trykk den lange armen på begge pinnene fra venstre.
+2. Trykk den lange armen på begge pinnene.
 
 ![Trinn 22](../../studio/guides/lessons/cad/enterprise-22.png)
 
@@ -260,7 +259,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 <img src="trays/top-right.png" alt="2× 2780" width="106">
 
-1. Sett to svarte pinner i den korte armen fra venstre.
+1. Sett to svarte pinner i den korte armen.
 2. La hjørnet være ledig.
 3. Legg stolpen til side til trinn 24.
 
@@ -287,7 +286,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 <img src="trays/block-back-right.png" alt="1× 2780" width="106">
 
 1. Snu bjelken.
-2. Sett neste pinne inn fra venstre ved siden av den første.
+2. Sett neste pinne ved siden av den første.
 
 ![Trinn 26](../../studio/guides/lessons/cad/enterprise-26.png)
 
@@ -295,7 +294,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 <img src="trays/long-pin-right.png" alt="1× 6558" width="106">
 
-1. Skyv den lange blå enden inn fra venstre til kragen.
+1. Skyv den lange blå enden inn til kragen.
 2. Én knott stikker ut på hver side.
 
 ![Trinn 27](../../studio/guides/lessons/cad/enterprise-27-d1.png)
@@ -316,8 +315,8 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 <img src="trays/brace-pins-right.png" alt="1× 43093, 1× 2780" width="212">
 
-1. Sett den blå kryssenden inn øverst fra venstre.
-2. Sett en svart pinne to hull lenger ned fra venstre.
+1. Snu støtten.
+2. Sett den blå kryssenden inn øverst og en svart pinne to hull lenger ned.
 3. Ha denne støtten klar til trinn 30.
 
 ![Trinn 29](../../studio/guides/lessons/cad/enterprise-29-d1.png)
@@ -337,7 +336,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 <img src="trays/rear-link-right.png" alt="1× 32013, 1× 32062" width="212">
 
-1. Skyv 2L-akslingen halvveis inn i det runde hullet fra høyre.
+1. Skyv 2L-akslingen halvveis inn i det runde hullet.
 2. La krysshullet stå fritt.
 3. Pass på den løse akslingen til trinn 41.
 
@@ -349,7 +348,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 <img src="trays/link-right.png" alt="1× 32034" width="106">
 
-1. Skyv den lange røde koblingen på akslingen fra høyre.
+1. Skyv den lange røde koblingen på akslingen.
 2. Det runde hullet i den lange koblingen vender opp.
 3. Akslingen kan fortsatt gli ut til trinn 41.
 
@@ -371,7 +370,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 <img src="trays/rear-link-left.png" alt="1× 32013, 1× 32062" width="212">
 
-1. Skyv 2L-akslingen halvveis inn i det runde hullet fra venstre.
+1. Skyv 2L-akslingen halvveis inn i det runde hullet.
 2. La krysshullet stå fritt.
 3. Pass på den løse akslingen til trinn 46.
 
@@ -383,7 +382,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 <img src="trays/link-left.png" alt="1× 32034" width="106">
 
-1. Skyv den lange røde koblingen på akslingen fra venstre.
+1. Skyv den lange røde koblingen på akslingen.
 2. Det runde hullet i den lange koblingen vender opp.
 3. Akslingen kan fortsatt gli ut til trinn 46.
 
@@ -533,8 +532,8 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 <img src="trays/rail-right.png" alt="1× 40490 (9), 1× 43093, 1× 2780" width="318">
 
-1. Sett den runde blå enden fra høyre i hull 2 på nihullsbjelken.
-2. Sett inn svart pinne fra høyre i hull 7, telt fra samme ende.
+1. Sett den runde blå enden i hull 2 på nihullsbjelken.
+2. Sett inn den svarte pinnen i hull 7, telt fra samme ende.
 3. La roboten ligge opp ned.
 
 ![Trinn 49](../../studio/guides/lessons/cad/enterprise-49-d1.png)
@@ -545,7 +544,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 1. Skyv bjelken inn forfra gjennom rammen uten å klemme gyrokabelen.
 2. Rett blå pinne mot motoren og svart mot rammen.
-3. Trykk utover fra midten mot høyre.
+3. Trykk bjelken utover fra midten.
 
 ![Trinn 50](../../studio/guides/lessons/cad/enterprise-50-d1.png)
 
@@ -558,7 +557,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 <img src="trays/bracket-right.png" alt="1× 32140, 2× 2780" width="212">
 
 1. Bruk hjørnet og nabohullet i den korte armen.
-2. Sett inn to svarte pinner fra venstre.
+2. Sett inn to svarte pinner.
 
 ![Trinn 51](../../studio/guides/lessons/cad/enterprise-51.png)
 
@@ -566,7 +565,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 1. Snu roboten riktig vei.
 2. La den lange armen peke mot gulvet.
-3. Sett vinkelen i de to fremste hullene fra høyre.
+3. Sett vinkelen utenfra i de to fremste hullene.
 
 ![Trinn 52](../../studio/guides/lessons/cad/enterprise-52.png)
 
@@ -574,8 +573,8 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 <img src="trays/rail-left.png" alt="1× 40490 (9), 1× 43093, 1× 2780" width="318">
 
-1. Sett den runde blå enden fra venstre i hull 2 på nihullsbjelken.
-2. Sett inn svart pinne fra venstre i hull 7, telt fra samme ende.
+1. Sett den runde blå enden i hull 2 på nihullsbjelken.
+2. Sett inn den svarte pinnen i hull 7, telt fra samme ende.
 3. Snu roboten opp ned.
 
 ![Trinn 53](../../studio/guides/lessons/cad/enterprise-53-d1.png)
@@ -586,7 +585,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 1. Skyv bjelken inn forfra gjennom rammen uten å klemme gyrokabelen.
 2. Rett blå pinne mot motoren og svart mot rammen.
-3. Trykk utover fra midten mot venstre.
+3. Trykk bjelken utover fra midten.
 
 ![Trinn 54](../../studio/guides/lessons/cad/enterprise-54-d1.png)
 
@@ -599,7 +598,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 <img src="trays/bracket-left.png" alt="1× 32140, 2× 2780" width="212">
 
 1. Bruk hjørnet og nabohullet i den korte armen.
-2. Sett inn to svarte pinner fra høyre.
+2. Sett inn to svarte pinner.
 
 ![Trinn 55](../../studio/guides/lessons/cad/enterprise-55.png)
 
@@ -607,7 +606,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 1. Snu roboten riktig vei.
 2. La den lange armen peke mot gulvet.
-3. Sett vinkelen i de to fremste hullene fra venstre.
+3. Sett vinkelen utenfra i de to fremste hullene.
 
 ![Trinn 56](../../studio/guides/lessons/cad/enterprise-56.png)
 
@@ -617,7 +616,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 <img src="trays/drive-axles.png" alt="1× 32073 (5)" width="106">
 
-1. Skyv den lysegrå 5L-akslingen inn i det røde navet fra høyre.
+1. Skyv den lysegrå 5L-akslingen inn i det røde navet utenfra.
 2. La to knotter stikke ut.
 
 ![Trinn 57](../../studio/guides/lessons/cad/enterprise-57-d1.png)
@@ -628,7 +627,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 <img src="trays/drive-spacer-right.png" alt="1× 32123a" width="106">
 
-1. Skyv en gul halv bøssing på akslingen fra høyre.
+1. Skyv en gul halv bøssing på akslingen.
 
 ![Trinn 58](../../studio/guides/lessons/cad/enterprise-58.png)
 
@@ -636,7 +635,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 <img src="trays/tyre-right.png" alt="1× 56145, 1× 44309" width="212">
 
-1. Tre dekket over felgen fra høyre.
+1. Tre dekket over felgen.
 2. Sjekk at begge kantene sitter jevnt.
 
 ![Trinn 59](../../studio/guides/lessons/cad/enterprise-59.png)
@@ -644,7 +643,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 ### Trinn 60
 
 1. Vend den dype åpningen utover.
-2. Skyv hjulet fra høyre inn til den gule halve bøssingen.
+2. Skyv hjulet inn til den gule halve bøssingen.
 
 ![Trinn 60](../../studio/guides/lessons/cad/enterprise-60-d1.png)
 
@@ -654,7 +653,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 <img src="trays/cap-right.png" alt="1× 32123a" width="106">
 
-1. Sett en gul halv bøssing i fordypningen fra høyre.
+1. Sett en gul halv bøssing i fordypningen.
 2. La det være litt slark så hjulet ikke gnisser.
 
 ![Trinn 61](../../studio/guides/lessons/cad/enterprise-61-d1.png)
@@ -665,7 +664,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 <img src="trays/drive-axle-left.png" alt="1× 32073 (5)" width="106">
 
-1. Skyv den lysegrå 5L-akslingen inn i det røde navet fra venstre.
+1. Skyv den lysegrå 5L-akslingen inn i det andre røde navet utenfra.
 2. La to knotter stikke ut.
 
 ![Trinn 62](../../studio/guides/lessons/cad/enterprise-62-d1.png)
@@ -676,7 +675,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 <img src="trays/drive-spacer-left.png" alt="1× 32123a" width="106">
 
-1. Skyv en gul halv bøssing på akslingen fra venstre.
+1. Skyv en gul halv bøssing på akslingen.
 
 ![Trinn 63](../../studio/guides/lessons/cad/enterprise-63.png)
 
@@ -684,7 +683,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 <img src="trays/tyre-left.png" alt="1× 56145, 1× 44309" width="212">
 
-1. Tre dekket over felgen fra venstre.
+1. Tre dekket over felgen.
 2. Sjekk at begge kantene sitter jevnt.
 
 ![Trinn 64](../../studio/guides/lessons/cad/enterprise-64.png)
@@ -692,7 +691,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 ### Trinn 65
 
 1. Vend den dype åpningen utover.
-2. Skyv hjulet fra venstre inn til den gule halve bøssingen.
+2. Skyv hjulet inn til den gule halve bøssingen.
 
 ![Trinn 65](../../studio/guides/lessons/cad/enterprise-65-d1.png)
 
@@ -702,7 +701,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 <img src="trays/cap-left.png" alt="1× 32123a" width="106">
 
-1. Sett en gul halv bøssing i fordypningen fra venstre.
+1. Sett en gul halv bøssing i fordypningen.
 2. La det være litt slark så hjulet ikke gnisser.
 
 ![Trinn 66](../../studio/guides/lessons/cad/enterprise-66-d1.png)
@@ -759,7 +758,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 <img src="trays/gyro-mount.png" alt="1× 99380, 1× 4519 (3)" width="212">
 
-1. Skyv den grå 3L-akselen inn i krysshullet fra høyre.
+1. Skyv den grå 3L-akselen inn i krysshullet.
 2. La én knott stikke ut på hver side.
 
 ![Trinn 71](../../studio/guides/lessons/cad/enterprise-71-d1.png)
@@ -818,7 +817,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 ### Trinn 76
 
 1. Sett roboten på hjulene på et flatt underlag.
-2. Før kabelen i en bue langs venstre kant, uten å dekke skjermen eller knappene.
+2. Før kabelen i en bue langs siden med høyttaleren, uten å dekke skjermen eller knappene.
 3. Sett pluggen i port 2 forfra mens roboten står i ro.
 
 ![Trinn 76](../../studio/guides/lessons/cad/enterprise-76-d1.png)
@@ -830,8 +829,8 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 <img src="trays/tool-mount.png" alt="1× 99455, 1× 43093, 1× 2780" width="318">
 
 1. Vend det røde navet på den mellomstore motoren frem.
-2. Sett inn svart pinne fra høyre nærmest navet.
-3. Sett den blå kryssenden inn ved siden av fra høyre.
+2. Sett inn den svarte pinnen nærmest navet.
+3. Sett den blå kryssenden inn ved siden av.
 
 ![Trinn 77](../../studio/guides/lessons/cad/enterprise-77-d1.png)
 
@@ -842,7 +841,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 <img src="trays/tool-arm-right.png" alt="1× 42003" width="106">
 
 1. Den frie enden peker mot kabelkontakten.
-2. Trykk den røde koblingen på begge pinnene fra høyre.
+2. Trykk den røde koblingen på begge pinnene.
 
 ![Trinn 78](../../studio/guides/lessons/cad/enterprise-78.png)
 
@@ -850,9 +849,9 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 <img src="trays/tool-pins-left.png" alt="1× 43093, 1× 2780" width="212">
 
-1. Vend det røde navet på den mellomstore motoren frem.
-2. Sett inn svart pinne fra venstre nærmest navet.
-3. Sett den blå kryssenden inn ved siden av fra venstre.
+1. Snu den mellomstore motoren så du ser den andre siden.
+2. Sett inn den svarte pinnen nærmest navet.
+3. Sett den blå kryssenden inn ved siden av.
 
 ![Trinn 79](../../studio/guides/lessons/cad/enterprise-79-d1.png)
 
@@ -863,7 +862,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 <img src="trays/tool-arm-left.png" alt="1× 42003" width="106">
 
 1. Den frie enden peker mot kabelkontakten.
-2. Trykk den røde koblingen på begge pinnene fra venstre.
+2. Trykk den røde koblingen på begge pinnene.
 
 ![Trinn 80](../../studio/guides/lessons/cad/enterprise-80.png)
 
@@ -919,7 +918,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 1. Uten trykksensor → infrarød 90, farge 95 eller sluttkontroll 101.
 2. Med to fargesensorer følger du bare 85–88 for trykksensoren.
-3. Sett inn to pinner i den korte armen fra venstre, én i hjørnet.
+3. Sett to pinner i den korte armen, én i hjørnet.
 
 ![Trinn 85](../../studio/guides/lessons/cad/enterprise-85.png)
 
@@ -928,8 +927,8 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 <img src="trays/touch-pins.png" alt="1× 43093, 1× 2780" width="212">
 
 1. Snu bjelken.
-2. Sett en svart pinne ved hjørnet fra høyre.
-3. Sett den blå kryssenden i det ytterste hullet fra høyre.
+2. Sett en svart pinne ved hjørnet.
+3. Sett den blå kryssenden i det ytterste hullet.
 
 ![Trinn 86](../../studio/guides/lessons/cad/enterprise-86-d1.png)
 
@@ -940,7 +939,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 <img src="trays/touch-sensor.png" alt="1× 95648" width="106">
 
 1. Den røde knappen vender frem.
-2. Trykk trykksensoren på begge pinnene fra høyre.
+2. Trykk trykksensoren på begge pinnene.
 3. Bruk senere et smalt mål som når knappen.
 
 ![Trinn 87](../../studio/guides/lessons/cad/enterprise-87-d1.png)
@@ -973,7 +972,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 <img src="trays/range-block.png" alt="1× 32140, 2× 2780" width="212">
 
 1. Uten infrarød sensor → farge 95 eller sluttkontroll 101.
-2. Sett inn to pinner i den korte armen fra høyre, én i hjørnet.
+2. Sett to pinner i den korte armen, én i hjørnet.
 
 ![Trinn 90](../../studio/guides/lessons/cad/enterprise-90.png)
 
@@ -982,8 +981,8 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 <img src="trays/range-pins.png" alt="1× 43093, 1× 2780" width="212">
 
 1. Snu bjelken.
-2. Sett en svart pinne ved hjørnet fra venstre.
-3. Sett den blå kryssenden i det ytterste hullet fra venstre.
+2. Sett en svart pinne ved hjørnet.
+3. Sett den blå kryssenden i det ytterste hullet.
 
 ![Trinn 91](../../studio/guides/lessons/cad/enterprise-91-d1.png)
 
@@ -994,7 +993,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 <img src="trays/range-sensor.png" alt="1× 95654" width="106">
 
 1. Det mørke vinduet vender frem.
-2. Trykk den infrarøde sensoren på begge pinnene fra venstre.
+2. Trykk den infrarøde sensoren på begge pinnene.
 
 ![Trinn 92](../../studio/guides/lessons/cad/enterprise-92-d1.png)
 
@@ -1028,8 +1027,8 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 <img src="trays/right-pins.png" alt="1× 95650, 1× 43093, 1× 2780" width="318">
 
 1. Hold fargesensoren med linsen ned.
-2. Sett den svarte pinnen inn fra venstre.
-3. Sett den blå kryssenden over den svarte pinnen fra venstre.
+2. Sett inn den svarte pinnen.
+3. Sett den blå kryssenden inn over den svarte pinnen.
 
 ![Trinn 95](../../studio/guides/lessons/cad/enterprise-95-d1.png)
 
@@ -1046,7 +1045,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 <img src="trays/colour-right-cable.png" alt="1× 25 cm" width="106">
 
-1. Sett pluggen i høyre fargesensor ovenfra.
+1. Sett pluggen i fargesensoren ovenfra.
 2. Sett den andre enden i port 3 forfra.
 3. Én fargesensor → 101. To → 98.
 
@@ -1062,7 +1061,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 1. Ta av eventuell trykksensorkabel for bruk i trinn 100.
 2. Hold fargesensoren med linsen ned.
-3. Sett begge pinnene inn fra høyre med blå kryssende over svart pinne.
+3. Sett inn begge pinnene med blå kryssende over svart pinne.
 
 ![Trinn 98](../../studio/guides/lessons/cad/enterprise-98-d1.png)
 
@@ -1080,8 +1079,8 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 <img src="trays/colour-left-cable.png" alt="1× 25 cm" width="106">
 
-1. Skyv pluggen inn fra venstre under eventuell infrarød sensor.
-2. Trykk den rett ned i venstre fargesensor.
+1. Før pluggen inn fra siden over fargesensoren.
+2. Trykk den rett ned i sensoren.
 3. Sett den andre enden i port 1 forfra.
 
 ![Trinn 100](../../studio/guides/lessons/cad/enterprise-100-d1.png)
@@ -1098,7 +1097,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 1. Sammenlign med din versjon i oversikten.
 2. Drei hvert hjul for å sjekke at kablene går klar.
-3. Test B til venstre og C til høyre med hjulene løftet.
+3. Løft hjulene og test. Sett bakfra er B til venstre og C til høyre.
 
 ![Trinn 101](../../studio/guides/lessons/cad/enterprise-101-d1.png)
 
@@ -1225,7 +1224,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 ### Trinn 115
 
-1. Rett inn den bøyde støtten fra venstre med eventuell infrarød sensor.
+1. Sett den bøyde støtten på fra venstre, sammen med den infrarøde sensoren hvis den er montert.
 2. Trykk to pinner inn i EV3-klossen og to i motoren samtidig.
 3. Sjekk at venstre rulle går fritt.
 
@@ -1233,7 +1232,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 ### Trinn 116
 
-1. Rett inn den bøyde støtten fra høyre med eventuell trykksensor.
+1. Sett den bøyde støtten på fra høyre, sammen med trykksensoren hvis den er montert.
 2. Trykk to pinner inn i EV3-klossen og to i motoren samtidig.
 3. Sjekk at høyre rulle går fritt.
 

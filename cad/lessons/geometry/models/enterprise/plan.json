@@ -283,28 +283,28 @@
       "refs": [57, 80],
       "eye": [-0.42, 0.85, 1],
       "pull": [[[57, 80], [0, 0, 110]]],
-      "text": [["Read left and right from behind the upright robot.", "From the left, push both red pins through the tabs into the frame.", "Stop at the wide collars."], ["Se roboten bakfra i normal stilling for å finne venstre og høyre.", "Skyv begge røde pinnene fra venstre gjennom festene inn i rammen.", "Stopp ved de brede kragene."], ["Лево и право даны для робота на колёсах, вид сзади.", "Вставьте оба красных штифта слева через выступы в раму.", "Продвиньте их до широких упоров."], ["Links und rechts gelten für den aufrechten Roboter von hinten.", "Schiebe beide roten Stifte von links durch die Laschen in den Rahmen.", "Drücke bis zum breiten Bund."]]
+      "text": [["Push both red pins through the tabs into the frame from outside.", "Stop at the wide collars."], ["Skyv begge de røde pinnene utenfra gjennom festene og inn i rammen.", "Stopp ved de brede kragene."], ["Вставьте оба красных штифта снаружи через выступы в раму.", "Продвиньте их до широких упоров."], ["Schiebe beide roten Stifte von außen durch die Laschen in den Rahmen.", "Drücke bis zum breiten Bund."]]
     },
     {
       "id": "lock-2",
       "refs": [54, 55],
       "eye": [-0.42, 0.85, -1],
       "pull": [[[54, 55], [0, 0, -110]]],
-      "text": [["From the right, push both red pins through the tabs into the frame.", "Stop at the wide collars."], ["Skyv begge røde pinnene fra høyre gjennom festene inn i rammen.", "Stopp ved de brede kragene."], ["Вставьте оба красных штифта справа через выступы в раму.", "Продвиньте их до широких упоров."], ["Schiebe beide roten Stifte von rechts durch die Laschen in den Rahmen.", "Drücke bis zum breiten Bund."]]
+      "text": [["Do the same with two red pins on the other side.", "Stop at the wide collars."], ["Gjør det samme med to røde pinner på den andre siden.", "Stopp ved de brede kragene."], ["Повторите это с двумя красными штифтами с другой стороны.", "Продвиньте их до широких упоров."], ["Mach dasselbe mit zwei roten Stiften auf der anderen Seite.", "Drücke bis zum breiten Bund."]]
     },
     {
       "id": "blue-1",
       "refs": [58],
       "eye": [-0.78, 0.56, 1],
       "pull": [[[58], [0, 0, 70]]],
-      "text": [["Use the red pin nearest the cable socket.", "Insert the blue cross end from the left.", "Leave the round end sticking out."], ["Bruk den røde pinnen nærmest kabelkontakten.", "Sett inn den blå kryssenden fra venstre.", "La den runde enden stikke ut."], ["Найдите красный штифт у разъёма кабеля.", "Вставьте синий штифт слева крестовым концом вперёд.", "Круглый конец остаётся снаружи."], ["Nimm den roten Stift an der Kabelbuchse.", "Stecke das blaue Kreuzende von links hinein.", "Das runde Ende steht heraus."]]
+      "text": [["Use the red pin nearest the cable socket.", "Insert the blue cross end from outside.", "Leave the round end sticking out."], ["Bruk den røde pinnen nærmest kabelkontakten.", "Sett inn den blå kryssenden utenfra.", "La den runde enden stikke ut."], ["Найдите красный штифт у разъёма кабеля.", "Вставьте синий штифт снаружи крестовым концом вперёд.", "Круглый конец остаётся снаружи."], ["Nimm den roten Stift an der Kabelbuchse.", "Stecke das blaue Kreuzende von außen hinein.", "Das runde Ende steht heraus."]]
     },
     {
       "id": "blue-2",
       "refs": [56],
       "eye": [-0.78, 0.56, -1],
       "pull": [[[56], [0, 0, -70]]],
-      "text": [["Use the red pin nearest the cable socket.", "Insert the blue cross end from the right.", "Leave the round end sticking out."], ["Bruk den røde pinnen nærmest kabelkontakten.", "Sett inn den blå kryssenden fra høyre.", "La den runde enden stikke ut."], ["Найдите красный штифт у разъёма кабеля.", "Вставьте синий штифт справа крестовым концом вперёд.", "Круглый конец остаётся снаружи."], ["Nimm den roten Stift an der Kabelbuchse.", "Stecke das blaue Kreuzende von rechts hinein.", "Das runde Ende steht heraus."]]
+      "text": [["On the other side, use the red pin nearest the cable socket.", "Insert the blue cross end from outside.", "Leave the round end sticking out."], ["Bruk den røde pinnen nærmest kabelkontakten på den andre siden.", "Sett inn den blå kryssenden utenfra.", "La den runde enden stikke ut."], ["С другой стороны найдите красный штифт у разъёма кабеля.", "Вставьте синий штифт снаружи крестовым концом вперёд.", "Круглый конец остаётся снаружи."], ["Nimm auf der anderen Seite den roten Stift an der Kabelbuchse.", "Stecke das blaue Kreuzende von außen hinein.", "Das runde Ende steht heraus."]]
     },
     {
       "id": "beam-pins",
@@ -335,7 +335,7 @@
       "refs": [81, 92, 96],
       "eye": [0.62, -0.45, -1],
       "pull": [[[81], [0, 0, 0]], [[92, 96], [0, 0, -92]]],
-      "text": [["Start a nine-hole upright.", "From the right, put black pins in the top two holes."], ["Ta en bjelke med ni hull.", "Sett svarte pinner i de to øverste hullene fra høyre."], ["Возьмите стойку с девятью отверстиями.", "Вставьте чёрные штифты справа в два верхних отверстия."], ["Nimm einen Balken mit neun Löchern.", "Stecke von rechts schwarze Stifte in die obersten zwei Löcher."]],
+      "text": [["Start a nine-hole upright.", "Put black pins in the top two holes."], ["Ta en bjelke med ni hull.", "Sett svarte pinner i de to øverste hullene."], ["Возьмите стойку с девятью отверстиями.", "Вставьте чёрные штифты в два верхних отверстия."], ["Nimm einen Balken mit neun Löchern.", "Stecke schwarze Stifte in die obersten zwei Löcher."]],
       "only": []
     },
     {
@@ -343,7 +343,7 @@
       "refs": [93],
       "eye": [0.62, -0.45, -1],
       "pull": [[[93], [0, 0, -92]]],
-      "text": [["Point the short arm forward, towards the red hubs.", "Press the long arm onto both pins from the right."], ["La den korte armen peke frem mot de røde navene.", "Trykk den lange armen på begge pinnene fra høyre."], ["Направьте короткое плечо вперёд, к красным ступицам.", "Наденьте длинное плечо справа на оба штифта."], ["Der kurze Schenkel zeigt nach vorne zu den roten Naben.", "Drücke den langen Schenkel von rechts auf beide Stifte."]],
+      "text": [["Point the short arm forward, towards the red hubs.", "Press the long arm onto both pins."], ["La den korte armen peke frem mot de røde navene.", "Trykk den lange armen på begge pinnene."], ["Направьте короткое плечо вперёд, к красным ступицам.", "Наденьте длинное плечо на оба штифта."], ["Der kurze Schenkel zeigt nach vorne zu den roten Naben.", "Drücke den langen Schenkel auf beide Stifte."]],
       "only": [81, 92, 96]
     },
     {
@@ -351,7 +351,7 @@
       "refs": [94, 95],
       "eye": [0.62, -0.45, -1],
       "pull": [[[94, 95], [0, 0, -92]]],
-      "text": [["From the right, fit two black pins in the short arm.", "Leave the corner free.", "Set this upright aside until step 17."], ["Sett to svarte pinner i den korte armen fra høyre.", "La hjørnet være ledig.", "Legg stolpen til side til trinn 17."], ["Вставьте справа два чёрных штифта в короткое плечо.", "Оставьте угол свободным.", "Отложите стойку до шага 17."], ["Stecke von rechts zwei schwarze Stifte in den kurzen Schenkel.", "Lass das Eckloch frei.", "Lege die Strebe bis Schritt 17 beiseite."]],
+      "text": [["Fit two black pins in the short arm.", "Leave the corner free.", "Set this upright aside until step 17."], ["Sett to svarte pinner i den korte armen.", "La hjørnet være ledig.", "Legg stolpen til side til trinn 17."], ["Вставьте два чёрных штифта в короткое плечо.", "Оставьте угол свободным.", "Отложите стойку до шага 17."], ["Stecke zwei schwarze Stifte in den kurzen Schenkel.", "Lass das Eckloch frei.", "Lege die Strebe bis Schritt 17 beiseite."]],
       "only": [81, 92, 96, 93]
     },
     {
@@ -367,7 +367,7 @@
       "refs": [78],
       "eye": [0.62, -0.45, -1],
       "pull": [[[78], [0, 0, -87]]],
-      "text": [["Turn the beam over.", "Fit the next pin beside the first from the right."], ["Snu bjelken.", "Sett neste pinne inn fra høyre ved siden av den første."], ["Переверните балку.", "Вставьте второй штифт справа рядом с первым."], ["Wende den Balken.", "Stecke den zweiten Stift von rechts neben den ersten."]],
+      "text": [["Turn the beam over.", "Fit the next pin beside the first."], ["Snu bjelken.", "Sett neste pinne ved siden av den første."], ["Переверните балку.", "Вставьте второй штифт рядом с первым."], ["Wende den Balken.", "Stecke den zweiten Stift neben den ersten."]],
       "only": [77, 79]
     },
     {
@@ -375,7 +375,7 @@
       "refs": [76],
       "eye": [0.62, -0.45, -1],
       "pull": [[[76], [0, 0, -110]]],
-      "text": [["Insert the long blue end from the right up to the collar.", "One stud sticks out on each side."], ["Skyv den lange blå enden inn fra høyre til kragen.", "Én knott stikker ut på hver side."], ["Вставьте длинный конец синего штифта справа до буртика.", "С каждой стороны выступает одно деление."], ["Schiebe das lange blaue Ende von rechts bis zum Bund hinein.", "Auf jeder Seite steht eine Noppenlänge über."]],
+      "text": [["Insert the long blue end up to the collar.", "One stud sticks out on each side."], ["Skyv den lange blå enden inn til kragen.", "Én knott stikker ut på hver side."], ["Вставьте длинный конец синего штифта до буртика.", "С каждой стороны выступает одно деление."], ["Schiebe das lange blaue Ende bis zum Bund hinein.", "Auf jeder Seite steht eine Noppenlänge über."]],
       "only": [77, 79, 78]
     },
     {
@@ -391,7 +391,7 @@
       "refs": [27, 29],
       "eye": [0.62, -0.45, -1],
       "pull": [[[27, 29], [0, 0, -67]]],
-      "text": [["Insert the blue cross end at the top from the right.", "From the right, fit a black pin two holes lower.", "Keep this brace ready for step 20."], ["Sett den blå kryssenden inn øverst fra høyre.", "Sett en svart pinne to hull lenger ned fra høyre.", "Ha denne støtten klar til trinn 20."], ["Вставьте синий крестовой конец справа в верхнее отверстие.", "Вставьте чёрный штифт справа через одно отверстие ниже.", "Подготовьте эту опору к шагу 20."], ["Stecke das blaue Kreuzende oben von rechts ein.", "Stecke von rechts einen schwarzen Stift zwei Löcher tiefer ein.", "Lege diese Stütze für Schritt 20 bereit."]],
+      "text": [["Turn the brace over.", "Insert the blue cross end at the top and a black pin two holes lower.", "Keep this brace ready for step 20."], ["Snu støtten.", "Sett den blå kryssenden inn øverst og en svart pinne to hull lenger ned.", "Ha denne støtten klar til trinn 20."], ["Переверните опору.", "Вставьте синий крестовой конец в верхнее отверстие, а чёрный штифт через одно отверстие ниже.", "Подготовьте эту опору к шагу 20."], ["Drehe die Stütze um.", "Stecke das blaue Kreuzende oben ein und einen schwarzen Stift zwei Löcher tiefer.", "Lege diese Stütze für Schritt 20 bereit."]],
       "only": [77, 79, 78, 76, 26]
     },
     {
@@ -434,7 +434,7 @@
       "refs": [40, 39, 98],
       "eye": [0.62, -0.45, 1],
       "pull": [[[40], [0, 0, 0]], [[39, 98], [0, 0, 92]]],
-      "text": [["Start a nine-hole upright.", "From the left, put black pins in the top two holes."], ["Ta en bjelke med ni hull.", "Sett svarte pinner i de to øverste hullene fra venstre."], ["Возьмите стойку с девятью отверстиями.", "Вставьте чёрные штифты слева в два верхних отверстия."], ["Nimm einen Balken mit neun Löchern.", "Stecke von links schwarze Stifte in die obersten zwei Löcher."]],
+      "text": [["Start a nine-hole upright.", "Put black pins in the top two holes."], ["Ta en bjelke med ni hull.", "Sett svarte pinner i de to øverste hullene."], ["Возьмите стойку с девятью отверстиями.", "Вставьте чёрные штифты в два верхних отверстия."], ["Nimm einen Balken mit neun Löchern.", "Stecke schwarze Stifte in die obersten zwei Löcher."]],
       "only": []
     },
     {
@@ -442,7 +442,7 @@
       "refs": [38],
       "eye": [0.62, -0.45, 1],
       "pull": [[[38], [0, 0, 92]]],
-      "text": [["Point the short arm forward, towards the red hubs.", "Press the long arm onto both pins from the left."], ["La den korte armen peke frem mot de røde navene.", "Trykk den lange armen på begge pinnene fra venstre."], ["Направьте короткое плечо вперёд, к красным ступицам.", "Наденьте длинное плечо слева на оба штифта."], ["Der kurze Schenkel zeigt nach vorne zu den roten Naben.", "Drücke den langen Schenkel von links auf beide Stifte."]],
+      "text": [["Point the short arm forward, towards the red hubs.", "Press the long arm onto both pins."], ["La den korte armen peke frem mot de røde navene.", "Trykk den lange armen på begge pinnene."], ["Направьте короткое плечо вперёд, к красным ступицам.", "Наденьте длинное плечо на оба штифта."], ["Der kurze Schenkel zeigt nach vorne zu den roten Naben.", "Drücke den langen Schenkel auf beide Stifte."]],
       "only": [40, 39, 98]
     },
     {
@@ -450,7 +450,7 @@
       "refs": [37, 99],
       "eye": [0.62, -0.45, 1],
       "pull": [[[37, 99], [0, 0, 92]]],
-      "text": [["From the left, fit two black pins in the short arm.", "Leave the corner free.", "Set this upright aside until step 24."], ["Sett to svarte pinner i den korte armen fra venstre.", "La hjørnet være ledig.", "Legg stolpen til side til trinn 24."], ["Вставьте слева два чёрных штифта в короткое плечо.", "Оставьте угол свободным.", "Отложите стойку до шага 24."], ["Stecke von links zwei schwarze Stifte in den kurzen Schenkel.", "Lass das Eckloch frei.", "Lege die Strebe bis Schritt 24 beiseite."]],
+      "text": [["Fit two black pins in the short arm.", "Leave the corner free.", "Set this upright aside until step 24."], ["Sett to svarte pinner i den korte armen.", "La hjørnet være ledig.", "Legg stolpen til side til trinn 24."], ["Вставьте два чёрных штифта в короткое плечо.", "Оставьте угол свободным.", "Отложите стойку до шага 24."], ["Stecke zwei schwarze Stifte in den kurzen Schenkel.", "Lass das Eckloch frei.", "Lege die Strebe bis Schritt 24 beiseite."]],
       "only": [40, 39, 98, 38]
     },
     {
@@ -475,7 +475,7 @@
       "refs": [103],
       "eye": [0.62, -0.45, 1],
       "pull": [[[103], [0, 0, 87]]],
-      "text": [["Turn the beam over.", "Fit the next pin beside the first from the left."], ["Snu bjelken.", "Sett neste pinne inn fra venstre ved siden av den første."], ["Переверните балку.", "Вставьте второй штифт слева рядом с первым."], ["Wende den Balken.", "Stecke den zweiten Stift von links neben den ersten."]],
+      "text": [["Turn the beam over.", "Fit the next pin beside the first."], ["Snu bjelken.", "Sett neste pinne ved siden av den første."], ["Переверните балку.", "Вставьте второй штифт рядом с первым."], ["Wende den Balken.", "Stecke den zweiten Stift neben den ersten."]],
       "only": [101, 100]
     },
     {
@@ -483,7 +483,7 @@
       "refs": [102],
       "eye": [0.62, -0.45, 1],
       "pull": [[[102], [0, 0, 110]]],
-      "text": [["Insert the long blue end from the left up to the collar.", "One stud sticks out on each side."], ["Skyv den lange blå enden inn fra venstre til kragen.", "Én knott stikker ut på hver side."], ["Вставьте длинный конец синего штифта слева до буртика.", "С каждой стороны выступает одно деление."], ["Schiebe das lange blaue Ende von links bis zum Bund hinein.", "Auf jeder Seite steht eine Noppenlänge über."]],
+      "text": [["Insert the long blue end up to the collar.", "One stud sticks out on each side."], ["Skyv den lange blå enden inn til kragen.", "Én knott stikker ut på hver side."], ["Вставьте длинный конец синего штифта до буртика.", "С каждой стороны выступает одно деление."], ["Schiebe das lange blaue Ende bis zum Bund hinein.", "Auf jeder Seite steht eine Noppenlänge über."]],
       "only": [101, 100, 103]
     },
     {
@@ -499,7 +499,7 @@
       "refs": [25, 28],
       "eye": [0.62, -0.45, 1],
       "pull": [[[25, 28], [0, 0, 67]]],
-      "text": [["Insert the blue cross end at the top from the left.", "From the left, fit a black pin two holes lower.", "Keep this brace ready for step 30."], ["Sett den blå kryssenden inn øverst fra venstre.", "Sett en svart pinne to hull lenger ned fra venstre.", "Ha denne støtten klar til trinn 30."], ["Вставьте синий крестовой конец слева в верхнее отверстие.", "Вставьте чёрный штифт слева через одно отверстие ниже.", "Подготовьте эту опору к шагу 30."], ["Stecke das blaue Kreuzende oben von links ein.", "Stecke von links einen schwarzen Stift zwei Löcher tiefer ein.", "Lege diese Stütze für Schritt 30 bereit."]],
+      "text": [["Turn the brace over.", "Insert the blue cross end at the top and a black pin two holes lower.", "Keep this brace ready for step 30."], ["Snu støtten.", "Sett den blå kryssenden inn øverst og en svart pinne to hull lenger ned.", "Ha denne støtten klar til trinn 30."], ["Переверните опору.", "Вставьте синий крестовой конец в верхнее отверстие, а чёрный штифт через одно отверстие ниже.", "Подготовьте эту опору к шагу 30."], ["Drehe die Stütze um.", "Stecke das blaue Kreuzende oben ein und einen schwarzen Stift zwei Löcher tiefer.", "Lege diese Stütze für Schritt 30 bereit."]],
       "only": [101, 100, 103, 102, 24]
     },
     {
@@ -516,7 +516,7 @@
       "refs": [49, 47],
       "eye": [0.62, -0.47, -1],
       "pull": [[[49], [0, 0, 0]], [[47], [0, 0, -62]]],
-      "text": [["Slide the 2L axle halfway into the round hole from the right.", "Leave the cross socket free.", "Hold the loose axle in place until step 41."], ["Skyv 2L-akslingen halvveis inn i det runde hullet fra høyre.", "La krysshullet stå fritt.", "Pass på den løse akslingen til trinn 41."], ["Вставьте ось 2L справа наполовину в круглое отверстие.", "Оставьте крестообразное отверстие свободным.", "Следите, чтобы ось не выпала до шага 41."], ["Schiebe die 2L-Achse von rechts halb in das runde Loch.", "Lass das Kreuzloch frei.", "Achte bis Schritt 41 darauf, dass die lose Achse nicht herausfällt."]],
+      "text": [["Slide the 2L axle halfway into the round hole.", "Leave the cross socket free.", "Hold the loose axle in place until step 41."], ["Skyv 2L-akslingen halvveis inn i det runde hullet.", "La krysshullet stå fritt.", "Pass på den løse akslingen til trinn 41."], ["Вставьте ось 2L наполовину в круглое отверстие.", "Оставьте крестообразное отверстие свободным.", "Следите, чтобы ось не выпала до шага 41."], ["Schiebe die 2L-Achse halb in das runde Loch.", "Lass das Kreuzloch frei.", "Achte bis Schritt 41 darauf, dass die lose Achse nicht herausfällt."]],
       "only": []
     },
     {
@@ -524,7 +524,7 @@
       "refs": [46],
       "eye": [0.7424, -0.57358, 0.34619],
       "pull": [[[46], [0, 0, -63]]],
-      "text": [["Press the long red connector onto the axle from the right.", "The round hole in the long connector faces up.", "The axle can still slip out until step 41."], ["Skyv den lange røde koblingen på akslingen fra høyre.", "Det runde hullet i den lange koblingen vender opp.", "Akslingen kan fortsatt gli ut til trinn 41."], ["Наденьте длинный красный соединитель на ось справа.", "Круглое отверстие длинного соединителя смотрит вверх.", "До шага 41 ось может выскользнуть."], ["Drücke den langen roten Verbinder von rechts auf die Achse.", "Das runde Loch im langen Verbinder zeigt nach oben.", "Die Achse kann bis Schritt 41 herausrutschen."]],
+      "text": [["Press the long red connector onto the axle.", "The round hole in the long connector faces up.", "The axle can still slip out until step 41."], ["Skyv den lange røde koblingen på akslingen.", "Det runde hullet i den lange koblingen vender opp.", "Akslingen kan fortsatt gli ut til trinn 41."], ["Наденьте длинный красный соединитель на ось.", "Круглое отверстие длинного соединителя смотрит вверх.", "До шага 41 ось может выскользнуть."], ["Drücke den langen roten Verbinder auf die Achse.", "Das runde Loch im langen Verbinder zeigt nach oben.", "Die Achse kann bis Schritt 41 herausrutschen."]],
       "only": [49, 47]
     },
     {
@@ -541,7 +541,7 @@
       "refs": [90, 88],
       "eye": [0.62, -0.47, 1],
       "pull": [[[90], [0, 0, 0]], [[88], [0, 0, 62]]],
-      "text": [["Slide the 2L axle halfway into the round hole from the left.", "Leave the cross socket free.", "Hold the loose axle in place until step 46."], ["Skyv 2L-akslingen halvveis inn i det runde hullet fra venstre.", "La krysshullet stå fritt.", "Pass på den løse akslingen til trinn 46."], ["Вставьте ось 2L слева наполовину в круглое отверстие.", "Оставьте крестообразное отверстие свободным.", "Следите, чтобы ось не выпала до шага 46."], ["Schiebe die 2L-Achse von links halb in das runde Loch.", "Lass das Kreuzloch frei.", "Achte bis Schritt 46 darauf, dass die lose Achse nicht herausfällt."]],
+      "text": [["Slide the 2L axle halfway into the round hole.", "Leave the cross socket free.", "Hold the loose axle in place until step 46."], ["Skyv 2L-akslingen halvveis inn i det runde hullet.", "La krysshullet stå fritt.", "Pass på den løse akslingen til trinn 46."], ["Вставьте ось 2L наполовину в круглое отверстие.", "Оставьте крестообразное отверстие свободным.", "Следите, чтобы ось не выпала до шага 46."], ["Schiebe die 2L-Achse halb in das runde Loch.", "Lass das Kreuzloch frei.", "Achte bis Schritt 46 darauf, dass die lose Achse nicht herausfällt."]],
       "only": []
     },
     {
@@ -549,7 +549,7 @@
       "refs": [87],
       "eye": [0.7424, -0.57358, -0.34619],
       "pull": [[[87], [0, 0, 63]]],
-      "text": [["Press the long red connector onto the axle from the left.", "The round hole in the long connector faces up.", "The axle can still slip out until step 46."], ["Skyv den lange røde koblingen på akslingen fra venstre.", "Det runde hullet i den lange koblingen vender opp.", "Akslingen kan fortsatt gli ut til trinn 46."], ["Наденьте длинный красный соединитель на ось слева.", "Круглое отверстие длинного соединителя смотрит вверх.", "До шага 46 ось может выскользнуть."], ["Drücke den langen roten Verbinder von links auf die Achse.", "Das runde Loch im langen Verbinder zeigt nach oben.", "Die Achse kann bis Schritt 46 herausrutschen."]],
+      "text": [["Press the long red connector onto the axle.", "The round hole in the long connector faces up.", "The axle can still slip out until step 46."], ["Skyv den lange røde koblingen på akslingen.", "Det runde hullet i den lange koblingen vender opp.", "Akslingen kan fortsatt gli ut til trinn 46."], ["Наденьте длинный красный соединитель на ось.", "Круглое отверстие длинного соединителя смотрит вверх.", "До шага 46 ось может выскользнуть."], ["Drücke den langen roten Verbinder auf die Achse.", "Das runde Loch im langen Verbinder zeigt nach oben.", "Die Achse kann bis Schritt 46 herausrutschen."]],
       "only": [90, 88]
     },
     {
@@ -665,7 +665,7 @@
       "refs": [8, 7, 9],
       "eye": [0.64, -0.5, -1],
       "pull": [[[8], [0, 0, 0]], [[7], [0, 0, -69]], [[9], [0, 0, -69]]],
-      "text": [["From the right, fit the round blue end in hole 2 of the 9L beam.", "From the right, fit the black pin in hole 7 from the same end.", "Keep the robot upside down."], ["Sett den runde blå enden fra høyre i hull 2 på nihullsbjelken.", "Sett inn svart pinne fra høyre i hull 7, telt fra samme ende.", "La roboten ligge opp ned."], ["Вставьте круглый синий конец справа в отверстие 2 балки 9L.", "Вставьте чёрный штифт справа в отверстие 7 от того же края.", "Оставьте робота перевёрнутым."], ["Stecke das runde blaue Ende von rechts in Loch 2 des Neunerbalkens.", "Stecke den schwarzen Stift von rechts in Loch 7 vom selben Ende aus.", "Lass den Roboter auf dem Kopf stehen."]],
+      "text": [["Fit the round blue end in hole 2 of the 9L beam.", "Fit the black pin in hole 7, counted from the same end.", "Keep the robot upside down."], ["Sett den runde blå enden i hull 2 på nihullsbjelken.", "Sett inn den svarte pinnen i hull 7, telt fra samme ende.", "La roboten ligge opp ned."], ["Вставьте круглый синий конец в отверстие 2 балки 9L.", "Вставьте чёрный штифт в отверстие 7, считая от того же края.", "Оставьте робота перевёрнутым."], ["Stecke das runde blaue Ende in Loch 2 des Neunerbalkens.", "Stecke den schwarzen Stift in Loch 7, vom selben Ende gezählt.", "Lass den Roboter auf dem Kopf stehen."]],
       "only": []
     },
     {
@@ -673,7 +673,7 @@
       "refs": [],
       "eye": [0.77914, 0.33503, 0.52981],
       "pull": [[[8, 7, 9], [0, 0, 48]]],
-      "text": [["Slide the rail in from the front through the frame, clear of any gyro lead.", "Align blue with the motor and black with the frame.", "Press outwards from the centre to the right."], ["Skyv bjelken inn forfra gjennom rammen uten å klemme gyrokabelen.", "Rett blå pinne mot motoren og svart mot rammen.", "Trykk utover fra midten mot høyre."], ["Вдвиньте балку спереди через раму, не зажимая кабель гироскопа.", "Направьте синий штифт к мотору, чёрный к раме.", "Прижмите балку от центра вправо."], ["Schiebe den Balken von vorn durch den Rahmen, ohne das Gyrokabel einzuklemmen.", "Richte Blau am Motor und Schwarz am Rahmen aus.", "Drücke den Balken von der Mitte nach rechts."]],
+      "text": [["Slide the rail in from the front through the frame, clear of any gyro lead.", "Align blue with the motor and black with the frame.", "Press the rail outwards from the centre."], ["Skyv bjelken inn forfra gjennom rammen uten å klemme gyrokabelen.", "Rett blå pinne mot motoren og svart mot rammen.", "Trykk bjelken utover fra midten."], ["Вдвиньте балку спереди через раму, не зажимая кабель гироскопа.", "Направьте синий штифт к мотору, чёрный к раме.", "Прижмите балку от центра наружу."], ["Schiebe den Balken von vorn durch den Rahmen, ohne das Gyrokabel einzuklemmen.", "Richte Blau am Motor und Schwarz am Rahmen aus.", "Drücke den Balken von der Mitte nach außen."]],
       "join": [8, 7, 9],
       "whole": true
     },
@@ -682,7 +682,7 @@
       "refs": [120, 116, 75],
       "eye": [0.5, -0.53, 1],
       "pull": [[[120], [0, 0, 0]], [[116, 75], [0, 0, 62]]],
-      "text": [["Use the corner and next hole on the short arm.", "Insert two black pins from the left."], ["Bruk hjørnet og nabohullet i den korte armen.", "Sett inn to svarte pinner fra venstre."], ["Найдите угловое и соседнее отверстия на коротком плече.", "Вставьте два чёрных штифта слева."], ["Nimm das Eckloch und sein Nachbarloch am kurzen Schenkel.", "Stecke zwei schwarze Stifte von links ein."]],
+      "text": [["Use the corner and next hole on the short arm.", "Insert two black pins."], ["Bruk hjørnet og nabohullet i den korte armen.", "Sett inn to svarte pinner."], ["Найдите угловое и соседнее отверстия на коротком плече.", "Вставьте два чёрных штифта."], ["Nimm das Eckloch und sein Nachbarloch am kurzen Schenkel.", "Stecke zwei schwarze Stifte ein."]],
       "only": []
     },
     {
@@ -690,7 +690,7 @@
       "refs": [],
       "eye": [0.46985, -0.57358, -0.67101],
       "pull": [[[120, 116, 75], [0, 0, -74]]],
-      "text": [["Set the robot upright.", "Point the long arm towards the floor.", "Fit the bracket in the two front holes from the right."], ["Snu roboten riktig vei.", "La den lange armen peke mot gulvet.", "Sett vinkelen i de to fremste hullene fra høyre."], ["Поставьте робота рамой вниз.", "Направьте длинное плечо к полу.", "Вставьте уголок справа в два передних отверстия."], ["Stelle den Roboter aufrecht.", "Der lange Schenkel zeigt zum Boden.", "Stecke den Winkel von rechts in die zwei vorderen Löcher."]],
+      "text": [["Set the robot upright.", "Point the long arm towards the floor.", "Fit the bracket in the two front holes from outside."], ["Snu roboten riktig vei.", "La den lange armen peke mot gulvet.", "Sett vinkelen utenfra i de to fremste hullene."], ["Поставьте робота рамой вниз.", "Направьте длинное плечо к полу.", "Вставьте уголок снаружи в два передних отверстия."], ["Stelle den Roboter aufrecht.", "Der lange Schenkel zeigt zum Boden.", "Stecke den Winkel von außen in die zwei vorderen Löcher."]],
       "join": [120, 116, 75],
       "whole": true
     },
@@ -699,7 +699,7 @@
       "refs": [67, 61, 68],
       "eye": [0.64, -0.5, 1],
       "pull": [[[67], [0, 0, 0]], [[61], [0, 0, 69]], [[68], [0, 0, 69]]],
-      "text": [["From the left, fit the round blue end in hole 2 of the 9L beam.", "From the left, fit the black pin in hole 7 from the same end.", "Turn the robot upside down."], ["Sett den runde blå enden fra venstre i hull 2 på nihullsbjelken.", "Sett inn svart pinne fra venstre i hull 7, telt fra samme ende.", "Snu roboten opp ned."], ["Вставьте круглый синий конец слева в отверстие 2 балки 9L.", "Вставьте чёрный штифт слева в отверстие 7 от того же края.", "Переверните робота."], ["Stecke das runde blaue Ende von links in Loch 2 des Neunerbalkens.", "Stecke den schwarzen Stift von links in Loch 7 vom selben Ende aus.", "Drehe den Roboter auf den Kopf."]],
+      "text": [["Fit the round blue end in hole 2 of the 9L beam.", "Fit the black pin in hole 7, counted from the same end.", "Turn the robot upside down."], ["Sett den runde blå enden i hull 2 på nihullsbjelken.", "Sett inn den svarte pinnen i hull 7, telt fra samme ende.", "Snu roboten opp ned."], ["Вставьте круглый синий конец в отверстие 2 балки 9L.", "Вставьте чёрный штифт в отверстие 7, считая от того же края.", "Переверните робота."], ["Stecke das runde blaue Ende in Loch 2 des Neunerbalkens.", "Stecke den schwarzen Stift in Loch 7, vom selben Ende gezählt.", "Drehe den Roboter auf den Kopf."]],
       "only": []
     },
     {
@@ -707,7 +707,7 @@
       "refs": [],
       "eye": [0.7595, 0.37461, -0.53181],
       "pull": [[[67, 61, 68], [0, 0, -48]]],
-      "text": [["Slide the rail in from the front through the frame, clear of any gyro lead.", "Align blue with the motor and black with the frame.", "Press outwards from the centre to the left."], ["Skyv bjelken inn forfra gjennom rammen uten å klemme gyrokabelen.", "Rett blå pinne mot motoren og svart mot rammen.", "Trykk utover fra midten mot venstre."], ["Вдвиньте балку спереди через раму, не зажимая кабель гироскопа.", "Направьте синий штифт к мотору, чёрный к раме.", "Прижмите балку от центра влево."], ["Schiebe den Balken von vorn durch den Rahmen, ohne das Gyrokabel einzuklemmen.", "Richte Blau am Motor und Schwarz am Rahmen aus.", "Drücke den Balken von der Mitte nach links."]],
+      "text": [["Slide the rail in from the front through the frame, clear of any gyro lead.", "Align blue with the motor and black with the frame.", "Press the rail outwards from the centre."], ["Skyv bjelken inn forfra gjennom rammen uten å klemme gyrokabelen.", "Rett blå pinne mot motoren og svart mot rammen.", "Trykk bjelken utover fra midten."], ["Вдвиньте балку спереди через раму, не зажимая кабель гироскопа.", "Направьте синий штифт к мотору, чёрный к раме.", "Прижмите балку от центра наружу."], ["Schiebe den Balken von vorn durch den Rahmen, ohne das Gyrokabel einzuklemmen.", "Richte Blau am Motor und Schwarz am Rahmen aus.", "Drücke den Balken von der Mitte nach außen."]],
       "join": [67, 61, 68],
       "whole": true
     },
@@ -716,7 +716,7 @@
       "refs": [73, 74, 69],
       "eye": [0.5, -0.53, -1],
       "pull": [[[73], [0, 0, 0]], [[74, 69], [0, 0, -62]]],
-      "text": [["Use the corner and next hole on the short arm.", "Insert two black pins from the right."], ["Bruk hjørnet og nabohullet i den korte armen.", "Sett inn to svarte pinner fra høyre."], ["Найдите угловое и соседнее отверстия на коротком плече.", "Вставьте два чёрных штифта справа."], ["Nimm das Eckloch und sein Nachbarloch am kurzen Schenkel.", "Stecke zwei schwarze Stifte von rechts ein."]],
+      "text": [["Use the corner and next hole on the short arm.", "Insert two black pins."], ["Bruk hjørnet og nabohullet i den korte armen.", "Sett inn to svarte pinner."], ["Найдите угловое и соседнее отверстия на коротком плече.", "Вставьте два чёрных штифта."], ["Nimm das Eckloch und sein Nachbarloch am kurzen Schenkel.", "Stecke zwei schwarze Stifte ein."]],
       "only": []
     },
     {
@@ -724,7 +724,7 @@
       "refs": [],
       "eye": [0.67101, -0.57358, 0.46985],
       "pull": [[[73, 74, 69], [0, 0, 74]]],
-      "text": [["Set the robot upright.", "Point the long arm towards the floor.", "Fit the bracket in the two front holes from the left."], ["Snu roboten riktig vei.", "La den lange armen peke mot gulvet.", "Sett vinkelen i de to fremste hullene fra venstre."], ["Поставьте робота рамой вниз.", "Направьте длинное плечо к полу.", "Вставьте уголок слева в два передних отверстия."], ["Stelle den Roboter aufrecht.", "Der lange Schenkel zeigt zum Boden.", "Stecke den Winkel von links in die zwei vorderen Löcher."]],
+      "text": [["Set the robot upright.", "Point the long arm towards the floor.", "Fit the bracket in the two front holes from outside."], ["Snu roboten riktig vei.", "La den lange armen peke mot gulvet.", "Sett vinkelen utenfra i de to fremste hullene."], ["Поставьте робота рамой вниз.", "Направьте длинное плечо к полу.", "Вставьте уголок снаружи в два передних отверстия."], ["Stelle den Roboter aufrecht.", "Der lange Schenkel zeigt zum Boden.", "Stecke den Winkel von außen in die zwei vorderen Löcher."]],
       "join": [73, 74, 69],
       "whole": true
     },
@@ -733,21 +733,21 @@
       "refs": [2],
       "eye": [0.61, -0.48, -1],
       "pull": [[[2], [0, 0, -138]]],
-      "text": [["Slide the light grey 5L axle into the red hub from the right.", "Leave two studs outside."], ["Skyv den lysegrå 5L-akslingen inn i det røde navet fra høyre.", "La to knotter stikke ut."], ["Вставьте светло-серую ось 5L справа в красную ступицу.", "Оставьте снаружи два деления."], ["Schiebe die hellgraue 5L-Achse von rechts in die rote Nabe.", "Lass zwei Noppenlängen herausstehen."]]
+      "text": [["Slide the light grey 5L axle into the red hub from outside.", "Leave two studs sticking out."], ["Skyv den lysegrå 5L-akslingen inn i det røde navet utenfra.", "La to knotter stikke ut."], ["Вставьте светло-серую ось 5L снаружи в красную ступицу.", "Два деления оси должны торчать наружу."], ["Schiebe die hellgraue 5L-Achse von außen in die rote Nabe.", "Lass zwei Noppenlängen herausstehen."]]
     },
     {
       "id": "drive-spacer-right",
       "refs": [3],
       "eye": [0.61, -0.48, -1],
       "pull": [[[3], [0, 0, -94]]],
-      "text": [["Slide a yellow half bush onto the axle from the right."], ["Skyv en gul halv bøssing på akslingen fra høyre."], ["Наденьте на ось жёлтую полувтулку справа."], ["Schiebe eine gelbe Halbbuchse von rechts auf die Achse."]]
+      "text": [["Slide a yellow half bush onto the axle."], ["Skyv en gul halv bøssing på akslingen."], ["Наденьте на ось жёлтую полувтулку."], ["Schiebe eine gelbe Halbbuchse auf die Achse."]]
     },
     {
       "id": "tyre-right",
       "refs": [4, 6],
       "eye": [0.8, -0.64, -0.8],
       "pull": [[[4], [0, 0, 0]], [[6], [0, 0, -185]]],
-      "text": [["Stretch the tyre over the rim from the right.", "Seat both edges evenly."], ["Tre dekket over felgen fra høyre.", "Sjekk at begge kantene sitter jevnt."], ["Натяните шину на обод справа.", "Равномерно расправьте оба края."], ["Ziehe den Reifen von rechts über die Felge.", "Prüfe, ob beide Ränder gleichmäßig sitzen."]],
+      "text": [["Stretch the tyre over the rim.", "Seat both edges evenly."], ["Tre dekket over felgen.", "Sjekk at begge kantene sitter jevnt."], ["Натяните шину на обод.", "Равномерно расправьте оба края."], ["Ziehe den Reifen über die Felge.", "Prüfe, ob beide Ränder gleichmäßig sitzen."]],
       "only": [],
       "arrows": [[[150, -54, -187], [150, -54, -113]]]
     },
@@ -756,7 +756,7 @@
       "refs": [],
       "eye": [0.7424, -0.57358, 0.34619],
       "pull": [[[4, 6], [0, 0, -116]]],
-      "text": [["Face the deep recess outwards.", "Press the wheel up to the yellow half bush from the right."], ["Vend den dype åpningen utover.", "Skyv hjulet fra høyre inn til den gule halve bøssingen."], ["Глубокая выемка смотрит наружу.", "Надвиньте колесо справа до жёлтой полувтулки."], ["Die tiefe Öffnung zeigt nach außen.", "Schiebe das Rad von rechts bis an die gelbe Halbbuchse."]],
+      "text": [["Face the deep recess outwards.", "Press the wheel up to the yellow half bush."], ["Vend den dype åpningen utover.", "Skyv hjulet inn til den gule halve bøssingen."], ["Глубокая выемка смотрит наружу.", "Надвиньте колесо до жёлтой полувтулки."], ["Die tiefe Öffnung zeigt nach außen.", "Schiebe das Rad bis an die gelbe Halbbuchse."]],
       "join": [4, 6],
       "whole": true
     },
@@ -765,28 +765,28 @@
       "refs": [5],
       "eye": [0.61, -0.48, -1],
       "pull": [[[5], [0, 0, -82]]],
-      "text": [["Fit a yellow half bush in the recess from the right.", "Leave a little play so the wheel does not rub."], ["Sett en gul halv bøssing i fordypningen fra høyre.", "La det være litt slark så hjulet ikke gnisser."], ["Вставьте жёлтую полувтулку справа в углубление.", "Оставьте небольшой зазор, чтобы колесо не тёрлось."], ["Setze von rechts eine gelbe Halbbuchse in die Vertiefung.", "Lass etwas Spiel, damit das Rad nicht schleift."]]
+      "text": [["Fit a yellow half bush in the recess.", "Leave a little play so the wheel does not rub."], ["Sett en gul halv bøssing i fordypningen.", "La det være litt slark så hjulet ikke gnisser."], ["Вставьте жёлтую полувтулку в углубление.", "Оставьте небольшой зазор, чтобы колесо не тёрлось."], ["Setze eine gelbe Halbbuchse in die Vertiefung.", "Lass etwas Spiel, damit das Rad nicht schleift."]]
     },
     {
       "id": "drive-axle-left",
       "refs": [62],
       "eye": [0.61, -0.48, 1],
       "pull": [[[62], [0, 0, 138]]],
-      "text": [["Slide the light grey 5L axle into the red hub from the left.", "Leave two studs outside."], ["Skyv den lysegrå 5L-akslingen inn i det røde navet fra venstre.", "La to knotter stikke ut."], ["Вставьте светло-серую ось 5L слева в красную ступицу.", "Оставьте снаружи два деления."], ["Schiebe die hellgraue 5L-Achse von links in die rote Nabe.", "Lass zwei Noppenlängen herausstehen."]]
+      "text": [["Slide the light grey 5L axle into the other red hub from outside.", "Leave two studs sticking out."], ["Skyv den lysegrå 5L-akslingen inn i det andre røde navet utenfra.", "La to knotter stikke ut."], ["Вставьте светло-серую ось 5L снаружи в другую красную ступицу.", "Два деления оси должны торчать наружу."], ["Schiebe die hellgraue 5L-Achse von außen in die andere rote Nabe.", "Lass zwei Noppenlängen herausstehen."]]
     },
     {
       "id": "drive-spacer-left",
       "refs": [63],
       "eye": [0.61, -0.48, 1],
       "pull": [[[63], [0, 0, 94]]],
-      "text": [["Slide a yellow half bush onto the axle from the left."], ["Skyv en gul halv bøssing på akslingen fra venstre."], ["Наденьте на ось жёлтую полувтулку слева."], ["Schiebe eine gelbe Halbbuchse von links auf die Achse."]]
+      "text": [["Slide a yellow half bush onto the axle."], ["Skyv en gul halv bøssing på akslingen."], ["Наденьте на ось жёлтую полувтулку."], ["Schiebe eine gelbe Halbbuchse auf die Achse."]]
     },
     {
       "id": "tyre-left",
       "refs": [64, 65],
       "eye": [0.8, -0.64, 0.8],
       "pull": [[[64], [0, 0, 0]], [[65], [0, 0, 185]]],
-      "text": [["Stretch the tyre over the rim from the left.", "Seat both edges evenly."], ["Tre dekket over felgen fra venstre.", "Sjekk at begge kantene sitter jevnt."], ["Натяните шину на обод слева.", "Равномерно расправьте оба края."], ["Ziehe den Reifen von links über die Felge.", "Prüfe, ob beide Ränder gleichmäßig sitzen."]],
+      "text": [["Stretch the tyre over the rim.", "Seat both edges evenly."], ["Tre dekket over felgen.", "Sjekk at begge kantene sitter jevnt."], ["Натяните шину на обод.", "Равномерно расправьте оба края."], ["Ziehe den Reifen über die Felge.", "Prüfe, ob beide Ränder gleichmäßig sitzen."]],
       "only": [],
       "arrows": [[[150, -54, 307], [150, -54, 233]]]
     },
@@ -795,7 +795,7 @@
       "refs": [],
       "eye": [0.7424, -0.57358, -0.34619],
       "pull": [[[64, 65], [0, 0, 116]]],
-      "text": [["Face the deep recess outwards.", "Press the wheel up to the yellow half bush from the left."], ["Vend den dype åpningen utover.", "Skyv hjulet fra venstre inn til den gule halve bøssingen."], ["Глубокая выемка смотрит наружу.", "Надвиньте колесо слева до жёлтой полувтулки."], ["Die tiefe Öffnung zeigt nach außen.", "Schiebe das Rad von links bis an die gelbe Halbbuchse."]],
+      "text": [["Face the deep recess outwards.", "Press the wheel up to the yellow half bush."], ["Vend den dype åpningen utover.", "Skyv hjulet inn til den gule halve bøssingen."], ["Глубокая выемка смотрит наружу.", "Надвиньте колесо до жёлтой полувтулки."], ["Die tiefe Öffnung zeigt nach außen.", "Schiebe das Rad bis an die gelbe Halbbuchse."]],
       "join": [64, 65],
       "whole": true
     },
@@ -804,7 +804,7 @@
       "refs": [66],
       "eye": [0.61, -0.48, 1],
       "pull": [[[66], [0, 0, 82]]],
-      "text": [["Fit a yellow half bush in the recess from the left.", "Leave a little play so the wheel does not rub."], ["Sett en gul halv bøssing i fordypningen fra venstre.", "La det være litt slark så hjulet ikke gnisser."], ["Вставьте жёлтую полувтулку слева в углубление.", "Оставьте небольшой зазор, чтобы колесо не тёрлось."], ["Setze von links eine gelbe Halbbuchse in die Vertiefung.", "Lass etwas Spiel, damit das Rad nicht schleift."]]
+      "text": [["Fit a yellow half bush in the recess.", "Leave a little play so the wheel does not rub."], ["Sett en gul halv bøssing i fordypningen.", "La det være litt slark så hjulet ikke gnisser."], ["Вставьте жёлтую полувтулку в углубление.", "Оставьте небольшой зазор, чтобы колесо не тёрлось."], ["Setze eine gelbe Halbbuchse in die Vertiefung.", "Lass etwas Spiel, damit das Rad nicht schleift."]]
     },
     {
       "id": "drive-left",
@@ -846,7 +846,7 @@
       "refs": [113, 112],
       "eye": [0.62, -0.46, -1],
       "pull": [[[113], [0, 0, 0]], [[112], [0, 0, -82]]],
-      "text": [["Push the grey 3L axle into the cross hole from the right.", "Leave one stud on each side."], ["Skyv den grå 3L-akselen inn i krysshullet fra høyre.", "La én knott stikke ut på hver side."], ["Справа вставьте серую ось 3L в крестообразное отверстие.", "Оставьте по одному делению с каждой стороны."], ["Schiebe die graue 3L-Achse von rechts ins Kreuzloch.", "Lass auf jeder Seite eine Noppe frei."]],
+      "text": [["Push the grey 3L axle into the cross hole.", "Leave one stud on each side."], ["Skyv den grå 3L-akselen inn i krysshullet.", "La én knott stikke ut på hver side."], ["Вставьте серую ось 3L в крестообразное отверстие.", "Оставьте по одному делению с каждой стороны."], ["Schiebe die graue 3L-Achse ins Kreuzloch.", "Lass auf jeder Seite eine Noppe frei."]],
       "only": []
     },
     {
@@ -889,7 +889,7 @@
       "refs": [],
       "eye": [0.72, -0.52, 1],
       "pull": [],
-      "text": [["Stand the robot upright on a flat surface.", "Loop the lead along the left edge, clear of the screen and buttons.", "With the robot still, plug into port 2 from the front."], ["Sett roboten på hjulene på et flatt underlag.", "Før kabelen i en bue langs venstre kant, uten å dekke skjermen eller knappene.", "Sett pluggen i port 2 forfra mens roboten står i ro."], ["Поставьте робота на колёса на ровную поверхность.", "Проложите кабель дугой слева, не закрывая экран и кнопки.", "Не двигая робота, вставьте штекер в порт 2 спереди."], ["Stelle den Roboter auf ebener Fläche auf die Räder.", "Führe das Kabel links im Bogen am Display und an den Tasten vorbei.", "Stecke den Stecker bei stillstehendem Roboter von vorn in Anschluss 2."]],
+      "text": [["Stand the robot upright on a flat surface.", "Loop the lead along the speaker side, clear of the screen and buttons.", "With the robot still, plug into port 2 from the front."], ["Sett roboten på hjulene på et flatt underlag.", "Før kabelen i en bue langs siden med høyttaleren, uten å dekke skjermen eller knappene.", "Sett pluggen i port 2 forfra mens roboten står i ro."], ["Поставьте робота на колёса на ровную поверхность.", "Проложите кабель дугой вдоль стороны с динамиком, не закрывая экран и кнопки.", "Не двигая робота, вставьте штекер в порт 2 спереди."], ["Stelle den Roboter auf ebener Fläche auf die Räder.", "Führe das Kabel im Bogen an der Lautsprecherseite entlang, ohne Display und Tasten zu verdecken.", "Stecke den Stecker bei stillstehendem Roboter von vorn in Anschluss 2."]],
       "routes": ["gyro"],
       "tags": ["gyro"]
     },
@@ -898,7 +898,7 @@
       "refs": [12, 18, 109],
       "eye": [0.53, 0.56, -1],
       "pull": [[[12], [0, 0, 0]], [[18], [0, 0, -72]], [[109], [0, 0, -72]]],
-      "text": [["Face the medium motor’s red hub forward.", "From the right, fit the black pin nearest the hub.", "Insert the blue cross end beside it from the right."], ["Vend det røde navet på den mellomstore motoren frem.", "Sett inn svart pinne fra høyre nærmest navet.", "Sett den blå kryssenden inn ved siden av fra høyre."], ["Направьте красную ступицу среднего мотора вперёд.", "Вставьте чёрный штифт справа ближе к ступице.", "Вставьте рядом синий крестовой конец справа."], ["Die rote Nabe des mittleren Motors zeigt nach vorn.", "Stecke den schwarzen Stift von rechts dicht an der Nabe ein.", "Stecke daneben das blaue Kreuzende von rechts ein."]],
+      "text": [["Face the medium motor’s red hub forward.", "Fit the black pin nearest the hub.", "Insert the blue cross end beside it."], ["Vend det røde navet på den mellomstore motoren frem.", "Sett inn den svarte pinnen nærmest navet.", "Sett den blå kryssenden inn ved siden av."], ["Направьте красную ступицу среднего мотора вперёд.", "Вставьте чёрный штифт ближе к ступице.", "Вставьте рядом синий крестовой конец."], ["Die rote Nabe des mittleren Motors zeigt nach vorn.", "Stecke den schwarzen Stift dicht an der Nabe ein.", "Stecke daneben das blaue Kreuzende ein."]],
       "only": []
     },
     {
@@ -906,7 +906,7 @@
       "refs": [20],
       "eye": [0.53, 0.56, -1],
       "pull": [[[20], [0, 0, -82]]],
-      "text": [["Point the free end of the red connector towards the socket.", "Press the red connector onto both pins from the right."], ["Den frie enden peker mot kabelkontakten.", "Trykk den røde koblingen på begge pinnene fra høyre."], ["Свободный конец направьте к разъёму.", "Наденьте красный соединитель справа на оба штифта."], ["Das freie Ende zeigt zur Kabelbuchse.", "Drücke den roten Verbinder von rechts auf beide Stifte."]],
+      "text": [["Point the free end of the red connector towards the socket.", "Press the red connector onto both pins."], ["Den frie enden peker mot kabelkontakten.", "Trykk den røde koblingen på begge pinnene."], ["Свободный конец направьте к разъёму.", "Наденьте красный соединитель на оба штифта."], ["Das freie Ende zeigt zur Kabelbuchse.", "Drücke den roten Verbinder auf beide Stifte."]],
       "only": [12, 18, 109]
     },
     {
@@ -914,7 +914,7 @@
       "refs": [17, 13],
       "eye": [0.53, 0.56, 1],
       "pull": [[[17], [0, 0, 72]], [[13], [0, 0, 72]]],
-      "text": [["Face the medium motor’s red hub forward.", "From the left, fit the black pin nearest the hub.", "Insert the blue cross end beside it from the left."], ["Vend det røde navet på den mellomstore motoren frem.", "Sett inn svart pinne fra venstre nærmest navet.", "Sett den blå kryssenden inn ved siden av fra venstre."], ["Направьте красную ступицу среднего мотора вперёд.", "Вставьте чёрный штифт слева ближе к ступице.", "Вставьте рядом синий крестовой конец слева."], ["Die rote Nabe des mittleren Motors zeigt nach vorn.", "Stecke den schwarzen Stift von links dicht an der Nabe ein.", "Stecke daneben das blaue Kreuzende von links ein."]],
+      "text": [["Turn the medium motor round to see its other side.", "Fit the black pin nearest the hub.", "Insert the blue cross end beside it."], ["Snu den mellomstore motoren så du ser den andre siden.", "Sett inn den svarte pinnen nærmest navet.", "Sett den blå kryssenden inn ved siden av."], ["Поверните средний мотор другой стороной к себе.", "Вставьте чёрный штифт ближе к ступице.", "Вставьте рядом синий крестовой конец."], ["Drehe den mittleren Motor um, sodass du die andere Seite siehst.", "Stecke den schwarzen Stift dicht an der Nabe ein.", "Stecke daneben das blaue Kreuzende ein."]],
       "only": [12, 18, 109, 20]
     },
     {
@@ -922,7 +922,7 @@
       "refs": [15],
       "eye": [0.53, 0.56, 1],
       "pull": [[[15], [0, 0, 82]]],
-      "text": [["Point the free end of the red connector towards the socket.", "Press the red connector onto both pins from the left."], ["Den frie enden peker mot kabelkontakten.", "Trykk den røde koblingen på begge pinnene fra venstre."], ["Свободный конец направьте к разъёму.", "Наденьте красный соединитель слева на оба штифта."], ["Das freie Ende zeigt zur Kabelbuchse.", "Drücke den roten Verbinder von links auf beide Stifte."]],
+      "text": [["Point the free end of the red connector towards the socket.", "Press the red connector onto both pins."], ["Den frie enden peker mot kabelkontakten.", "Trykk den røde koblingen på begge pinnene."], ["Свободный конец направьте к разъёму.", "Наденьте красный соединитель на оба штифта."], ["Das freie Ende zeigt zur Kabelbuchse.", "Drücke den roten Verbinder auf beide Stifte."]],
       "only": [12, 18, 109, 20, 17, 13]
     },
     {
@@ -969,7 +969,7 @@
       "refs": [106, 10, 104],
       "eye": [0.57, -0.5, 1],
       "pull": [[[106], [0, 0, 0]], [[10, 104], [0, 0, 72]]],
-      "text": [["No touch → infrared 90, colour 95 or finish 101.", "With two colour sensors, fit touch only through 88.", "From the left, fit two pins in the short arm, one at the corner."], ["Uten trykksensor → infrarød 90, farge 95 eller sluttkontroll 101.", "Med to fargesensorer følger du bare 85–88 for trykksensoren.", "Sett inn to pinner i den korte armen fra venstre, én i hjørnet."], ["Без датчика касания → инфракрасный 90, цвет 95 или проверка 101.", "С двумя датчиками цвета соберите узел касания по шаг 88 включительно.", "Слева вставьте два штифта в короткое плечо, один на углу."], ["Ohne Berührungssensor → Infrarot 90, Farbe 95 oder Abschluss 101.", "Bei zwei Farbsensoren baue den Berührungssensor nur bis Schritt 88.", "Stecke von links zwei Stifte in den kurzen Arm, einen ins Eckloch."]],
+      "text": [["No touch → infrared 90, colour 95 or finish 101.", "With two colour sensors, fit touch only through 88.", "Fit two pins in the short arm, one at the corner."], ["Uten trykksensor → infrarød 90, farge 95 eller sluttkontroll 101.", "Med to fargesensorer følger du bare 85–88 for trykksensoren.", "Sett to pinner i den korte armen, én i hjørnet."], ["Без датчика касания → инфракрасный 90, цвет 95 или проверка 101.", "С двумя датчиками цвета соберите узел касания по шаг 88 включительно.", "Вставьте два штифта в короткое плечо, один на углу."], ["Ohne Berührungssensor → Infrarot 90, Farbe 95 oder Abschluss 101.", "Bei zwei Farbsensoren baue den Berührungssensor nur bis Schritt 88.", "Stecke zwei Stifte in den kurzen Arm, einen ins Eckloch."]],
       "only": []
     },
     {
@@ -977,7 +977,7 @@
       "refs": [105, 14],
       "eye": [0.6, -0.55, -1],
       "pull": [[[105], [0, 0, -67]], [[14], [0, 0, -67]]],
-      "text": [["Turn the beam over.", "Insert a black pin by the corner from the right.", "Insert the blue cross end at the far tip from the right."], ["Snu bjelken.", "Sett en svart pinne ved hjørnet fra høyre.", "Sett den blå kryssenden i det ytterste hullet fra høyre."], ["Переверните балку.", "Вставьте чёрный штифт справа рядом с углом.", "Вставьте синий крестовой конец справа в крайнее отверстие."], ["Wende den Balken.", "Stecke neben der Ecke einen schwarzen Stift von rechts ein.", "Stecke das blaue Kreuzende von rechts in das letzte Loch."]],
+      "text": [["Turn the beam over.", "Insert a black pin by the corner.", "Insert the blue cross end at the far tip."], ["Snu bjelken.", "Sett en svart pinne ved hjørnet.", "Sett den blå kryssenden i det ytterste hullet."], ["Переверните балку.", "Вставьте чёрный штифт рядом с углом.", "Вставьте синий крестовой конец в крайнее отверстие."], ["Wende den Balken.", "Stecke neben der Ecke einen schwarzen Stift ein.", "Stecke das blaue Kreuzende in das letzte Loch."]],
       "only": [106, 10, 104]
     },
     {
@@ -985,7 +985,7 @@
       "refs": [107],
       "eye": [0.80671, -0.17365, -0.56486],
       "pull": [[[107], [0, 0, -93]]],
-      "text": [["The red button faces forward.", "Press the touch sensor onto both pins from the right.", "For testing later, use a narrow target that reaches the button."], ["Den røde knappen vender frem.", "Trykk trykksensoren på begge pinnene fra høyre.", "Bruk senere et smalt mål som når knappen."], ["Красная кнопка смотрит вперёд.", "Наденьте датчик касания справа на оба штифта.", "Для проверки позже возьмите узкий предмет, достающий до кнопки."], ["Der rote Taster zeigt nach vorne.", "Drücke den Berührungssensor von rechts auf beide Stifte.", "Teste später mit einem schmalen Gegenstand, der den Taster erreicht."]],
+      "text": [["The red button faces forward.", "Press the touch sensor onto both pins.", "For testing later, use a narrow target that reaches the button."], ["Den røde knappen vender frem.", "Trykk trykksensoren på begge pinnene.", "Bruk senere et smalt mål som når knappen."], ["Красная кнопка смотрит вперёд.", "Наденьте датчик касания на оба штифта.", "Для проверки позже возьмите узкий предмет, достающий до кнопки."], ["Der rote Taster zeigt nach vorne.", "Drücke den Berührungssensor auf beide Stifte.", "Teste später mit einem schmalen Gegenstand, der den Taster erreicht."]],
       "only": [106, 10, 104, 105, 14]
     },
     {
@@ -1013,7 +1013,7 @@
       "refs": [33, 31, 36],
       "eye": [0.57, -0.5, -1],
       "pull": [[[33], [0, 0, 0]], [[31, 36], [0, 0, -72]]],
-      "text": [["Without infrared → colour 95 or finish 101.", "From the right, fit two pins in the short arm, one at the corner."], ["Uten infrarød sensor → farge 95 eller sluttkontroll 101.", "Sett inn to pinner i den korte armen fra høyre, én i hjørnet."], ["Без инфракрасного датчика → цвет 95 или проверка 101.", "Справа вставьте два штифта в короткое плечо, один на углу."], ["Ohne Infrarotsensor → Farbe 95 oder Abschluss 101.", "Stecke von rechts zwei Stifte in den kurzen Arm, einen ins Eckloch."]],
+      "text": [["Without infrared → colour 95 or finish 101.", "Fit two pins in the short arm, one at the corner."], ["Uten infrarød sensor → farge 95 eller sluttkontroll 101.", "Sett to pinner i den korte armen, én i hjørnet."], ["Без инфракрасного датчика → цвет 95 или проверка 101.", "Вставьте два штифта в короткое плечо, один на углу."], ["Ohne Infrarotsensor → Farbe 95 oder Abschluss 101.", "Stecke zwei Stifte in den kurzen Arm, einen ins Eckloch."]],
       "only": []
     },
     {
@@ -1021,7 +1021,7 @@
       "refs": [32, 35],
       "eye": [0.6, -0.55, 1],
       "pull": [[[32], [0, 0, 67]], [[35], [0, 0, 67]]],
-      "text": [["Turn the beam over.", "Insert a black pin by the corner from the left.", "Insert the blue cross end at the far tip from the left."], ["Snu bjelken.", "Sett en svart pinne ved hjørnet fra venstre.", "Sett den blå kryssenden i det ytterste hullet fra venstre."], ["Переверните балку.", "Вставьте чёрный штифт слева рядом с углом.", "Вставьте синий крестовой конец слева в крайнее отверстие."], ["Wende den Balken.", "Stecke neben der Ecke einen schwarzen Stift von links ein.", "Stecke das blaue Kreuzende von links in das letzte Loch."]],
+      "text": [["Turn the beam over.", "Insert a black pin by the corner.", "Insert the blue cross end at the far tip."], ["Snu bjelken.", "Sett en svart pinne ved hjørnet.", "Sett den blå kryssenden i det ytterste hullet."], ["Переверните балку.", "Вставьте чёрный штифт рядом с углом.", "Вставьте синий крестовой конец в крайнее отверстие."], ["Wende den Balken.", "Stecke neben der Ecke einen schwarzen Stift ein.", "Stecke das blaue Kreuzende in das letzte Loch."]],
       "only": [33, 31, 36]
     },
     {
@@ -1029,7 +1029,7 @@
       "refs": [34],
       "eye": [-0.56486, -0.17365, 0.80671],
       "pull": [[[34], [0, 0, 93]]],
-      "text": [["The dark window faces forward.", "Press the infrared sensor onto both pins from the left."], ["Det mørke vinduet vender frem.", "Trykk den infrarøde sensoren på begge pinnene fra venstre."], ["Тёмное окно смотрит вперёд.", "Наденьте инфракрасный датчик слева на оба штифта."], ["Das dunkle Fenster zeigt nach vorne.", "Drücke den Infrarotsensor von links auf beide Stifte."]],
+      "text": [["The dark window faces forward.", "Press the infrared sensor onto both pins."], ["Det mørke vinduet vender frem.", "Trykk den infrarøde sensoren på begge pinnene."], ["Тёмное окно смотрит вперёд.", "Наденьте инфракрасный датчик на оба штифта."], ["Das dunkle Fenster zeigt nach vorne.", "Drücke den Infrarotsensor auf beide Stifte."]],
       "only": [33, 31, 36, 32, 35]
     },
     {
@@ -1057,7 +1057,7 @@
       "refs": [118, 119, 117],
       "eye": [0.39184, -0.37461, 0.84031],
       "pull": [[[118], [0, 0, 0]], [[119], [0, 0, 67]], [[117], [0, 0, 67]]],
-      "text": [["Hold the colour sensor with the lens down.", "Insert the black pin from the left.", "Insert the blue cross end above it from the left."], ["Hold fargesensoren med linsen ned.", "Sett den svarte pinnen inn fra venstre.", "Sett den blå kryssenden over den svarte pinnen fra venstre."], ["Держите датчик цвета линзой вниз.", "Вставьте чёрный штифт слева.", "Вставьте синий крестовой конец слева над чёрным штифтом."], ["Halte den Farbsensor mit der Linse nach unten.", "Stecke den schwarzen Stift von links ein.", "Stecke darüber das blaue Kreuzende von links ein."]],
+      "text": [["Hold the colour sensor with the lens down.", "Insert the black pin.", "Insert the blue cross end above it."], ["Hold fargesensoren med linsen ned.", "Sett inn den svarte pinnen.", "Sett den blå kryssenden inn over den svarte pinnen."], ["Держите датчик цвета линзой вниз.", "Вставьте чёрный штифт.", "Вставьте синий крестовой конец над чёрным штифтом."], ["Halte den Farbsensor mit der Linse nach unten.", "Stecke den schwarzen Stift ein.", "Stecke darüber das blaue Kreuzende ein."]],
       "only": []
     },
     {
@@ -1075,7 +1075,7 @@
       "refs": [],
       "eye": [0.7, -1.3, -1],
       "pull": [],
-      "text": [["Plug into the right colour sensor from above.", "Plug the other end into port 3 from the front.", "One colour sensor → 101. Two → 98."], ["Sett pluggen i høyre fargesensor ovenfra.", "Sett den andre enden i port 3 forfra.", "Én fargesensor → 101. To → 98."], ["Вставьте штекер сверху в правый датчик цвета.", "Вставьте другой конец спереди в порт 3.", "Один датчик цвета → 101. Два → 98."], ["Stecke das Kabel von oben in den rechten Farbsensor.", "Stecke das andere Ende von vorn in Anschluss 3.", "Ein Farbsensor → 101. Zwei → 98."]],
+      "text": [["Plug into the colour sensor from above.", "Plug the other end into port 3 from the front.", "One colour sensor → 101. Two → 98."], ["Sett pluggen i fargesensoren ovenfra.", "Sett den andre enden i port 3 forfra.", "Én fargesensor → 101. To → 98."], ["Вставьте штекер сверху в датчик цвета.", "Вставьте другой конец спереди в порт 3.", "Один датчик цвета → 101. Два → 98."], ["Stecke das Kabel von oben in den Farbsensor.", "Stecke das andere Ende von vorn in Anschluss 3.", "Ein Farbsensor → 101. Zwei → 98."]],
       "away": [110, 111, 112, 113, 114, 115, 12, 13, 15, 16, 17, 18, 20, 21, 109, 10, 14, 104, 105, 106, 107, 31, 32, 33, 34, 35, 36, 122],
       "routes": ["right"],
       "tags": ["right"]
@@ -1085,7 +1085,7 @@
       "refs": [72, 71, 70],
       "eye": [0.39184, -0.37461, -0.84031],
       "pull": [[[72], [0, 0, 0]], [[71], [0, 0, -67]], [[70], [0, 0, -67]]],
-      "text": [["If fitted, remove the touch lead for reuse in 100.", "Hold the colour sensor with the lens down.", "Fit both pins from the right, blue cross end above black."], ["Ta av eventuell trykksensorkabel for bruk i trinn 100.", "Hold fargesensoren med linsen ned.", "Sett begge pinnene inn fra høyre med blå kryssende over svart pinne."], ["Снимите кабель датчика касания для шага 100, если он подключён.", "Держите датчик цвета линзой вниз.", "Вставьте оба штифта справа, синий крестовой конец над чёрным."], ["Nimm das Kabel des Berührungssensors, falls angeschlossen, für Schritt 100 ab.", "Halte den Farbsensor mit der Linse nach unten.", "Stecke beide Stifte von rechts ein, blaues Kreuzende oben."]],
+      "text": [["If fitted, remove the touch lead for reuse in 100.", "Hold the colour sensor with the lens down.", "Fit both pins, blue cross end above black."], ["Ta av eventuell trykksensorkabel for bruk i trinn 100.", "Hold fargesensoren med linsen ned.", "Sett inn begge pinnene med blå kryssende over svart pinne."], ["Снимите кабель датчика касания для шага 100, если он подключён.", "Держите датчик цвета линзой вниз.", "Вставьте оба штифта, синий крестовой конец над чёрным."], ["Nimm das Kabel des Berührungssensors, falls angeschlossen, für Schritt 100 ab.", "Halte den Farbsensor mit der Linse nach unten.", "Stecke beide Stifte ein, blaues Kreuzende oben."]],
       "only": []
     },
     {
@@ -1103,7 +1103,7 @@
       "refs": [],
       "eye": [0.7, -1.6, 1],
       "pull": [],
-      "text": [["Slide the plug in from the left, under any infrared sensor.", "Press it straight down into the left colour sensor.", "Plug the other end into port 1 from the front."], ["Skyv pluggen inn fra venstre under eventuell infrarød sensor.", "Trykk den rett ned i venstre fargesensor.", "Sett den andre enden i port 1 forfra."], ["Подведите штекер слева под инфракрасным датчиком, если он есть.", "Вставьте штекер прямо сверху в левый датчик цвета.", "Вставьте другой конец спереди в порт 1."], ["Schiebe den Stecker von links unter den Infrarotsensor, falls montiert.", "Drücke ihn senkrecht in den linken Farbsensor.", "Stecke das andere Ende von vorn in Anschluss 1."]],
+      "text": [["Bring the plug in sideways above the colour sensor.", "Press it straight down into the sensor.", "Plug the other end into port 1 from the front."], ["Før pluggen inn fra siden over fargesensoren.", "Trykk den rett ned i sensoren.", "Sett den andre enden i port 1 forfra."], ["Подведите штекер сбоку над датчиком цвета.", "Вставьте его в датчик прямо сверху.", "Вставьте другой конец спереди в порт 1."], ["Führe den Stecker seitlich über den Farbsensor.", "Drücke ihn senkrecht in den Sensor.", "Stecke das andere Ende von vorn in Anschluss 1."]],
       "away": [110, 111, 112, 113, 114, 115, 12, 13, 15, 16, 17, 18, 20, 21, 109, 10, 14, 104, 105, 106, 107, 31, 32, 33, 34, 35, 36, 122],
       "routes": ["right", "left"],
       "fixedRoutes": ["right"],
@@ -1114,7 +1114,7 @@
       "refs": [],
       "eye": [0.98, -0.52, -0.8],
       "pull": [],
-      "text": [["Compare your build with your version in Overview.", "Spin each wheel to check cable clearance.", "Test B on the left and C on the right with the wheels raised."], ["Sammenlign med din versjon i oversikten.", "Drei hvert hjul for å sjekke at kablene går klar.", "Test B til venstre og C til høyre med hjulene løftet."], ["Сравните робота со своей версией в обзоре.", "Прокрутите колёса, чтобы проверить зазор до кабелей.", "На весу проверьте моторы, B слева и C справа."], ["Vergleiche dein Modell mit deiner Version in der Übersicht.", "Drehe jedes Rad zur Kontrolle des Abstands zu den Kabeln.", "Prüfe bei angehobenen Rädern B links und C rechts."]],
+      "text": [["Compare your build with your version in Overview.", "Spin each wheel to check cable clearance.", "Lift the wheels and test. Seen from behind, B is left and C is right."], ["Sammenlign med din versjon i oversikten.", "Drei hvert hjul for å sjekke at kablene går klar.", "Løft hjulene og test. Sett bakfra er B til venstre og C til høyre."], ["Сравните робота со своей версией в обзоре.", "Прокрутите колёса, чтобы проверить зазор до кабелей.", "Приподнимите колёса и проверьте моторы. Если смотреть сзади, B слева, C справа."], ["Vergleiche dein Modell mit deiner Version in der Übersicht.", "Drehe jedes Rad zur Kontrolle des Abstands zu den Kabeln.", "Hebe die Räder an und teste. Von hinten gesehen ist B links und C rechts."]],
       "routes": ["B", "C"],
       "draw": [59, 1, 52, 57, 80, 54, 55, 58, 56, 50, 51, 53, 48, 89, 81, 92, 96, 93, 94, 95, 23, 77, 79, 78, 76, 26, 27, 29, 40, 39, 98, 38, 37, 99, 101, 100, 103, 102, 24, 25, 28, 49, 47, 46, 90, 88, 87, 42, 41, 97, 43, 44, 45, 83, 82, 91, 84, 85, 86, 19, 22, 30, 8, 7, 9, 120, 116, 75, 67, 61, 68, 73, 74, 69, 2, 3, 4, 6, 5, 62, 63, 64, 65, 66],
       "tags": []
@@ -1236,7 +1236,7 @@
       "refs": [],
       "eye": [-0.33, -0.88, 0.33],
       "pull": [],
-      "text": [["Align the bent support from the left with any infrared sensor.", "Press two pins into the EV3 and two into the motor together.", "Check that the left roller spins freely."], ["Rett inn den bøyde støtten fra venstre med eventuell infrarød sensor.", "Trykk to pinner inn i EV3-klossen og to i motoren samtidig.", "Sjekk at venstre rulle går fritt."], ["Подведите опору слева вместе с инфракрасным датчиком, если он есть.", "Одновременно вставьте два штифта в блок EV3 и два в мотор.", "Проверьте, что левый ролик свободно вращается."], ["Setze die Stütze samt Infrarotsensor, falls vorhanden, von links an.", "Drücke gleichzeitig zwei Stifte in den EV3 und zwei in den Motor.", "Prüfe, ob sich die linke Rolle frei dreht."]],
+      "text": [["Bring the bent support in from the left, together with the infrared sensor if it is fitted.", "Press two pins into the EV3 and two into the motor together.", "Check that the left roller spins freely."], ["Sett den bøyde støtten på fra venstre, sammen med den infrarøde sensoren hvis den er montert.", "Trykk to pinner inn i EV3-klossen og to i motoren samtidig.", "Sjekk at venstre rulle går fritt."], ["Подведите опору слева вместе с инфракрасным датчиком, если он есть.", "Одновременно вставьте два штифта в блок EV3 и два в мотор.", "Проверьте, что левый ролик свободно вращается."], ["Setze die Stütze samt Infrarotsensor, falls vorhanden, von links an.", "Drücke gleichzeitig zwei Stifte in den EV3 und zwei in den Motor.", "Prüfe, ob sich die linke Rolle frei dreht."]],
       "whole": true,
       "optional": 1
     },
@@ -1245,7 +1245,7 @@
       "refs": [],
       "eye": [-0.53, -0.38, -0.76],
       "pull": [],
-      "text": [["Align the bent support from the right with any touch sensor.", "Press two pins into the EV3 and two into the motor together.", "Check that the right roller spins freely."], ["Rett inn den bøyde støtten fra høyre med eventuell trykksensor.", "Trykk to pinner inn i EV3-klossen og to i motoren samtidig.", "Sjekk at høyre rulle går fritt."], ["Подведите опору справа вместе с датчиком касания, если он есть.", "Одновременно вставьте два штифта в блок EV3 и два в мотор.", "Проверьте, что правый ролик свободно вращается."], ["Setze die Stütze samt Berührungssensor, falls vorhanden, von rechts an.", "Drücke gleichzeitig zwei Stifte in den EV3 und zwei in den Motor.", "Prüfe, ob sich die rechte Rolle frei dreht."]],
+      "text": [["Bring the bent support in from the right, together with the touch sensor if it is fitted.", "Press two pins into the EV3 and two into the motor together.", "Check that the right roller spins freely."], ["Sett den bøyde støtten på fra høyre, sammen med trykksensoren hvis den er montert.", "Trykk to pinner inn i EV3-klossen og to i motoren samtidig.", "Sjekk at høyre rulle går fritt."], ["Подведите опору справа вместе с датчиком касания, если он есть.", "Одновременно вставьте два штифта в блок EV3 и два в мотор.", "Проверьте, что правый ролик свободно вращается."], ["Setze die Stütze samt Berührungssensor, falls vorhanden, von rechts an.", "Drücke gleichzeitig zwei Stifte in den EV3 und zwei in den Motor.", "Prüfe, ob sich die rechte Rolle frei dreht."]],
       "whole": true,
       "optional": 1
     },
