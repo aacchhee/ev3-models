@@ -1,14 +1,13 @@
 from studio import classroom, ClassroomRobot
 
 
-BASE = "C"
-ROLLERS = "D"
-CARD = 1
-SKIP = 2
-
-
 @classroom
 def lesson(robot: ClassroomRobot):
+    BASE = "C"
+    ROLLERS = "D"
+    CARD = 1
+    SKIP = 2
+
     # Start with the chute straight ahead. Never wind the cables around the base.
     robot.clear()
     robot.write("Centre the chute", 1)

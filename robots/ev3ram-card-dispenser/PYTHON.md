@@ -17,4 +17,4 @@ For the model, check that the chute points straight ahead. Slide two flat cards 
 | CARD | Colour sensor | 1 | 35 cm |
 | SKIP | Touch sensor | 2 | 25 cm |
 
-The four assignments are together at the top of the file. Keep the physical routing above with the specified leads. For a different setup in Python, change the constants and match the profile roles `base`, `rollers`, `card`, `skip`. The [robot class](../../builders.py) offers `feed_card()` and `deal_pair(spread=8)`. Its spread is limited to 1–8°.
+The four assignments are together at the start of the lesson function. Keep the physical routing above with the specified leads. For a different setup in Python, change the constants and match the profile roles `base`, `rollers`, `card`, `skip`. The [robot class](../../builders.py) offers `feed_card()` and `deal_pair(spread=8)`. Its spread is limited to 1–8°.

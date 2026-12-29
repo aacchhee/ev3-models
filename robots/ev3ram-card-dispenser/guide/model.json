@@ -97,19 +97,19 @@
     },
     {
       "text": [
-        "Lay the crossbar between the two red extensions.",
-        "Legg tverrbjelken mellom de to røde forlengelsene.",
-        "Положите поперечину между двумя красными балками.",
-        "Lege den Querbalken zwischen die beiden roten Verlängerungen."
+        "Lay the crossbar between the two red extensions.\nKeep all three pieces flat and loose until the beams join them in steps 13 and 14.",
+        "Legg tverrbjelken mellom de to røde forlengelsene.\nLa alle tre delene ligge flatt og løst til bjelkene binder dem sammen i trinn 13 og 14.",
+        "Положите поперечину между двумя красными балками.\nОставьте все три детали лежать на столе. Их соединят балки на шагах 13 и 14.",
+        "Lege den Querbalken zwischen die beiden roten Verlängerungen.\nLass alle drei Teile flach und lose liegen, bis die Balken sie in den Schritten 13 und 14 verbinden."
       ],
       "parts": "41239-0:1 32525-4:2"
     },
     {
       "text": [
-        "Lay the last crossbar across the open end.",
-        "Legg den siste tverrbjelken over den åpne enden.",
-        "Замкните рамку последней поперечиной.",
-        "Schließe den Rahmen mit dem letzten Querbalken."
+        "Lay the last crossbar across the open end.\nKeep the pieces loose while you fit the pins.\nThe beams in steps 13 and 14 join them.",
+        "Legg den siste tverrbjelken ved den åpne enden.\nLa delene ligge løst mens du setter i pinnene.\nBjelkene i trinn 13 og 14 binder dem sammen.",
+        "Положите последнюю поперечную балку у открытого края.\nПока ставите штифты, оставьте детали лежать отдельно.\nБалки на шагах 13 и 14 соединят их.",
+        "Lege den letzten Querbalken ans offene Ende.\nLass die Teile beim Einstecken der Stifte lose liegen.\nDie Balken in den Schritten 13 und 14 verbinden sie."
       ],
       "parts": "41239-0:1"
     },
@@ -544,10 +544,10 @@
     },
     {
       "text": [
-        "Hold the red bush between the second holes from the bottom.",
-        "Hold den røde bøssingen mellom hullene som er nummer to nedenfra.",
-        "Удерживайте красную втулку между вторыми отверстиями снизу.",
-        "Halte die rote Buchse zwischen die jeweils zweiten Löcher von unten."
+        "Hold the red bush between the second holes from the bottom.\nKeep it there until the axle goes through in step 57.",
+        "Hold den røde bøssingen mellom hullene som er nummer to nedenfra.\nHold den der til akslingen går gjennom i trinn 57.",
+        "Удерживайте красную втулку между вторыми отверстиями снизу.\nДержите её, пока не проденете ось на шаге 57.",
+        "Halte die rote Buchse zwischen die jeweils zweiten Löcher von unten.\nHalte sie dort, bis die Achse in Schritt 57 durchgesteckt ist."
       ],
       "parts": "6590-4:1"
     },
@@ -927,10 +927,10 @@
     },
     {
       "text": [
-        "Point the upper white tooth towards the motor.",
-        "Vend den øverste hvite tannen mot motoren.",
-        "Направьте верхний белый зубец к мотору.",
-        "Richte den oberen weißen Zahn zum Motor."
+        "Point the white tooth along the short arm, away from the bend.",
+        "La den hvite tannen peke langs den korte armen, bort fra knekken.",
+        "Направьте белый зубец вдоль короткого плеча в сторону от изгиба.",
+        "Die weiße Spitze zeigt am kurzen Arm entlang vom Knick weg."
       ],
       "parts": "41669-15:1"
     },
@@ -1038,10 +1038,10 @@
     },
     {
       "text": [
-        "Point the upper white tooth towards the motor.",
-        "Vend den øverste hvite tannen mot motoren.",
-        "Направьте верхний белый зубец к мотору.",
-        "Richte den oberen weißen Zahn zum Motor."
+        "Point the white tooth along the short arm, away from the bend.",
+        "La den hvite tannen peke langs den korte armen, bort fra knekken.",
+        "Направьте белый зубец вдоль короткого плеча в сторону от изгиба.",
+        "Die weiße Spitze zeigt am kurzen Arm entlang vom Knick weg."
       ],
       "parts": "41669-15:1"
     },
@@ -1056,10 +1056,10 @@
     },
     {
       "text": [
-        "Hold the chute against the motor.\nJoin both sides with the long blue pins.",
-        "Hold kortsjakten mot motoren.\nFest begge sider med de lange blå pinnene.",
-        "Прижмите лоток к мотору.\nЗакрепите с обеих сторон длинными синими штифтами.",
-        "Halte die Rutsche am Motor.\nVerbinde beide Seiten mit den langen blauen Stiften."
+        "Hold the chute against the motor without pinning it yet.\nThe first blue pin goes in at step 113 and the other at step 119.",
+        "Hold kortsjakten mot motoren uten å sette i pinner ennå.\nDen første blå pinnen settes inn i trinn 113 og den andre i trinn 119.",
+        "Придерживайте лоток у мотора. Штифты пока не вставляйте.\nПервый синий штифт понадобится на шаге 113, второй на шаге 119.",
+        "Halte die Rutsche an den Motor. Stecke noch keine Stifte ein.\nDer erste blaue Stift kommt in Schritt 113 dazu, der zweite in Schritt 119."
       ],
       "parts": ""
     },
@@ -1246,10 +1246,10 @@
     },
     {
       "text": [
-        "Hold the red connector against the two ends.",
-        "Hold den røde koblingen mot begge endene.",
-        "Придерживайте красный соединитель у обоих концов.",
-        "Halte den roten Verbinder an die beiden Enden."
+        "Hold the red connector against the two ends.\nKeep holding it until both axles are in at step 134.",
+        "Hold den røde koblingen mot begge endene.\nHold den på plass til du har satt inn begge akslingene i trinn 134.",
+        "Придерживайте красный соединитель у обоих концов.\nУдерживайте его, пока не вставите обе оси на шаге 134.",
+        "Halte den roten Verbinder an die beiden Enden.\nHalte ihn fest, bis beide Achsen in Schritt 134 sitzen."
       ],
       "parts": "32184-4:1"
     },
@@ -1265,10 +1265,10 @@
     },
     {
       "text": [
-        "Hold the red connector against the two ends.",
-        "Hold den røde koblingen mot begge endene.",
-        "Придерживайте красный соединитель у обоих концов.",
-        "Halte den roten Verbinder an die beiden Enden."
+        "Hold the red connector against the two ends.\nKeep holding it until both axles are in at step 136.",
+        "Hold den røde koblingen mot begge endene.\nHold den på plass til du har satt inn begge akslingene i trinn 136.",
+        "Придерживайте красный соединитель у обоих концов.\nУдерживайте его, пока не вставите обе оси на шаге 136.",
+        "Halte den roten Verbinder an die beiden Enden.\nHalte ihn fest, bis beide Achsen in Schritt 136 sitzen."
       ],
       "parts": "32184-4:1"
     },
@@ -1284,10 +1284,10 @@
     },
     {
       "text": [
-        "Hold the grey block between the blue pins.\nKeep the centre hole open.",
-        "Hold den grå klossen mellom de blå pinnene.\nLa midthullet stå åpent.",
-        "Придерживайте серый блок между синими штифтами.\nОставьте среднее отверстие пустым.",
-        "Halte den grauen Block zwischen den blauen Stiften.\nLass das mittlere Loch frei."
+        "Hold the grey block between the blue pins until the sleeves go on in step 139.\nKeep the centre hole open.",
+        "Hold den grå klossen mellom de blå pinnene til du setter på hylsene i trinn 139.\nLa midthullet stå åpent.",
+        "Удерживайте серый блок между синими штифтами до установки втулок на шаге 139.\nОставьте центральное отверстие свободным.",
+        "Halte den grauen Block zwischen den blauen Stiften, bis die Hülsen in Schritt 139 sitzen.\nLass das mittlere Loch frei."
       ],
       "parts": "48989-71:1"
     },
@@ -1311,10 +1311,10 @@
     },
     {
       "text": [
-        "Hold the seven-hole beam between the sleeves.\nAlign hole 2 over the open shaft hole.",
-        "Hold sjuhullsbjelken mellom hylsene.\nRett hull 2 inn over det åpne akselhullet.",
-        "Держите балку с семью отверстиями между втулками.\nСовместите второе отверстие с отверстием для оси.",
-        "Halte den Siebenlochbalken zwischen die Hülsen.\nRichte Loch 2 über dem freien Achsloch aus."
+        "Hold the seven-hole beam between the sleeves.\nCount from the end nearest the sleeves. Line up hole 2 with the shaft hole.\nHold the beam until the grey block sits over it in step 141.",
+        "Hold sjuhullsbjelken mellom hylsene.\nTell fra enden nærmest hylsene. Legg hull 2 rett over akselhullet.\nHold bjelken til den grå klossen sitter over den i trinn 141.",
+        "Держите балку с семью отверстиями между втулками.\nСчитайте от конца у втулок. Совместите отверстие 2 с отверстием для оси.\nУдерживайте балку до установки над ней серого блока на шаге 141.",
+        "Halte den Siebenlochbalken zwischen die Hülsen.\nZähle vom Ende bei den Hülsen. Richte Loch 2 über dem Achsloch aus.\nHalte den Balken fest, bis der graue Block in Schritt 141 darüber sitzt."
       ],
       "parts": "32524-0:1"
     },
@@ -1347,10 +1347,10 @@
     },
     {
       "text": [
-        "Hold the second red connector against the grey block.",
-        "Hold den andre røde koblingen mot den grå klossen.",
-        "Придерживайте второй красный соединитель у серого блока.",
-        "Halte den zweiten roten Verbinder an den grauen Block."
+        "Hold the second red connector against the grey block.\nKeep holding it until both axles are in at step 145.",
+        "Hold den andre røde koblingen mot den grå klossen.\nHold den på plass til du har satt inn begge akslingene i trinn 145.",
+        "Придерживайте второй красный соединитель у серого блока.\nУдерживайте его, пока не вставите обе оси на шаге 145.",
+        "Halte den zweiten roten Verbinder an den grauen Block.\nHalte ihn fest, bis beide Achsen in Schritt 145 sitzen."
       ],
       "parts": "32184-4:1"
     },
@@ -1513,10 +1513,10 @@
     },
     {
       "text": [
-        "Hold the frame as shown.",
-        "Hold rammen som vist.",
-        "Держите рамку как на рисунке.",
-        "Halte den Rahmen wie im Bild."
+        "Hold the frame here until the two pins go in at step 163.",
+        "Hold rammen her til du setter i de to pinnene i trinn 163.",
+        "Придерживайте рамку, пока не вставите два штифта на шаге 163.",
+        "Halte den Rahmen hier fest, bis die beiden Stifte in Schritt 163 sitzen."
       ],
       "parts": "64179-71:1"
     },

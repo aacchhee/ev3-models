@@ -254,16 +254,20 @@
    ],
    "text": [
     [
-     "Lay the crossbar between the two red extensions."
+     "Lay the crossbar between the two red extensions.",
+     "Keep all three pieces flat and loose until the beams join them in steps 13 and 14."
     ],
     [
-     "Legg tverrbjelken mellom de to røde forlengelsene."
+     "Legg tverrbjelken mellom de to røde forlengelsene.",
+     "La alle tre delene ligge flatt og løst til bjelkene binder dem sammen i trinn 13 og 14."
     ],
     [
-     "Положите поперечину между двумя красными балками."
+     "Положите поперечину между двумя красными балками.",
+     "Оставьте все три детали лежать на столе. Их соединят балки на шагах 13 и 14."
     ],
     [
-     "Lege den Querbalken zwischen die beiden roten Verlängerungen."
+     "Lege den Querbalken zwischen die beiden roten Verlängerungen.",
+     "Lass alle drei Teile flach und lose liegen, bis die Balken sie in den Schritten 13 und 14 verbinden."
     ]
    ],
    "eye": [
@@ -293,16 +297,24 @@
    ],
    "text": [
     [
-     "Lay the last crossbar across the open end."
+     "Lay the last crossbar across the open end.",
+     "Keep the pieces loose while you fit the pins.",
+     "The beams in steps 13 and 14 join them."
     ],
     [
-     "Legg den siste tverrbjelken over den åpne enden."
+     "Legg den siste tverrbjelken ved den åpne enden.",
+     "La delene ligge løst mens du setter i pinnene.",
+     "Bjelkene i trinn 13 og 14 binder dem sammen."
     ],
     [
-     "Замкните рамку последней поперечиной."
+     "Положите последнюю поперечную балку у открытого края.",
+     "Пока ставите штифты, оставьте детали лежать отдельно.",
+     "Балки на шагах 13 и 14 соединят их."
     ],
     [
-     "Schließe den Rahmen mit dem letzten Querbalken."
+     "Lege den letzten Querbalken ans offene Ende.",
+     "Lass die Teile beim Einstecken der Stifte lose liegen.",
+     "Die Balken in den Schritten 13 und 14 verbinden sie."
     ]
    ],
    "eye": [
@@ -2256,16 +2268,20 @@
    ],
    "text": [
     [
-     "Hold the red bush between the second holes from the bottom."
+     "Hold the red bush between the second holes from the bottom.",
+     "Keep it there until the axle goes through in step 57."
     ],
     [
-     "Hold den røde bøssingen mellom hullene som er nummer to nedenfra."
+     "Hold den røde bøssingen mellom hullene som er nummer to nedenfra.",
+     "Hold den der til akslingen går gjennom i trinn 57."
     ],
     [
-     "Удерживайте красную втулку между вторыми отверстиями снизу."
+     "Удерживайте красную втулку между вторыми отверстиями снизу.",
+     "Держите её, пока не проденете ось на шаге 57."
     ],
     [
-     "Halte die rote Buchse zwischen die jeweils zweiten Löcher von unten."
+     "Halte die rote Buchse zwischen die jeweils zweiten Löcher von unten.",
+     "Halte sie dort, bis die Achse in Schritt 57 durchgesteckt ist."
     ]
    ],
    "eye": [
@@ -4491,16 +4507,16 @@
    ],
    "text": [
     [
-     "Point the upper white tooth towards the motor."
+     "Point the white tooth along the short arm, away from the bend."
     ],
     [
-     "Vend den øverste hvite tannen mot motoren."
+     "La den hvite tannen peke langs den korte armen, bort fra knekken."
     ],
     [
-     "Направьте верхний белый зубец к мотору."
+     "Направьте белый зубец вдоль короткого плеча в сторону от изгиба."
     ],
     [
-     "Richte den oberen weißen Zahn zum Motor."
+     "Die weiße Spitze zeigt am kurzen Arm entlang vom Knick weg."
     ]
    ],
    "eye": [
@@ -5168,16 +5184,16 @@
    ],
    "text": [
     [
-     "Point the upper white tooth towards the motor."
+     "Point the white tooth along the short arm, away from the bend."
     ],
     [
-     "Vend den øverste hvite tannen mot motoren."
+     "La den hvite tannen peke langs den korte armen, bort fra knekken."
     ],
     [
-     "Направьте верхний белый зубец к мотору."
+     "Направьте белый зубец вдоль короткого плеча в сторону от изгиба."
     ],
     [
-     "Richte den oberen weißen Zahn zum Motor."
+     "Die weiße Spitze zeigt am kurzen Arm entlang vom Knick weg."
     ]
    ],
    "eye": [
@@ -5342,20 +5358,20 @@
    "refs": [],
    "text": [
     [
-     "Hold the chute against the motor.",
-     "Join both sides with the long blue pins."
+     "Hold the chute against the motor without pinning it yet.",
+     "The first blue pin goes in at step 113 and the other at step 119."
     ],
     [
-     "Hold kortsjakten mot motoren.",
-     "Fest begge sider med de lange blå pinnene."
+     "Hold kortsjakten mot motoren uten å sette i pinner ennå.",
+     "Den første blå pinnen settes inn i trinn 113 og den andre i trinn 119."
     ],
     [
-     "Прижмите лоток к мотору.",
-     "Закрепите с обеих сторон длинными синими штифтами."
+     "Придерживайте лоток у мотора. Штифты пока не вставляйте.",
+     "Первый синий штифт понадобится на шаге 113, второй на шаге 119."
     ],
     [
-     "Halte die Rutsche am Motor.",
-     "Verbinde beide Seiten mit den langen blauen Stiften."
+     "Halte die Rutsche an den Motor. Stecke noch keine Stifte ein.",
+     "Der erste blaue Stift kommt in Schritt 113 dazu, der zweite in Schritt 119."
     ]
    ],
    "eye": [
@@ -7446,16 +7462,20 @@
    ],
    "text": [
     [
-     "Hold the red connector against the two ends."
+     "Hold the red connector against the two ends.",
+     "Keep holding it until both axles are in at step 134."
     ],
     [
-     "Hold den røde koblingen mot begge endene."
+     "Hold den røde koblingen mot begge endene.",
+     "Hold den på plass til du har satt inn begge akslingene i trinn 134."
     ],
     [
-     "Придерживайте красный соединитель у обоих концов."
+     "Придерживайте красный соединитель у обоих концов.",
+     "Удерживайте его, пока не вставите обе оси на шаге 134."
     ],
     [
-     "Halte den roten Verbinder an die beiden Enden."
+     "Halte den roten Verbinder an die beiden Enden.",
+     "Halte ihn fest, bis beide Achsen in Schritt 134 sitzen."
     ]
    ],
    "eye": [
@@ -7545,16 +7565,20 @@
    ],
    "text": [
     [
-     "Hold the red connector against the two ends."
+     "Hold the red connector against the two ends.",
+     "Keep holding it until both axles are in at step 136."
     ],
     [
-     "Hold den røde koblingen mot begge endene."
+     "Hold den røde koblingen mot begge endene.",
+     "Hold den på plass til du har satt inn begge akslingene i trinn 136."
     ],
     [
-     "Придерживайте красный соединитель у обоих концов."
+     "Придерживайте красный соединитель у обоих концов.",
+     "Удерживайте его, пока не вставите обе оси на шаге 136."
     ],
     [
-     "Halte den roten Verbinder an die beiden Enden."
+     "Halte den roten Verbinder an die beiden Enden.",
+     "Halte ihn fest, bis beide Achsen in Schritt 136 sitzen."
     ]
    ],
    "eye": [
@@ -7650,19 +7674,19 @@
    ],
    "text": [
     [
-     "Hold the grey block between the blue pins.",
+     "Hold the grey block between the blue pins until the sleeves go on in step 139.",
      "Keep the centre hole open."
     ],
     [
-     "Hold den grå klossen mellom de blå pinnene.",
+     "Hold den grå klossen mellom de blå pinnene til du setter på hylsene i trinn 139.",
      "La midthullet stå åpent."
     ],
     [
-     "Придерживайте серый блок между синими штифтами.",
-     "Оставьте среднее отверстие пустым."
+     "Удерживайте серый блок между синими штифтами до установки втулок на шаге 139.",
+     "Оставьте центральное отверстие свободным."
     ],
     [
-     "Halte den grauen Block zwischen den blauen Stiften.",
+     "Halte den grauen Block zwischen den blauen Stiften, bis die Hülsen in Schritt 139 sitzen.",
      "Lass das mittlere Loch frei."
     ]
    ],
@@ -7811,19 +7835,23 @@
    "text": [
     [
      "Hold the seven-hole beam between the sleeves.",
-     "Align hole 2 over the open shaft hole."
+     "Count from the end nearest the sleeves. Line up hole 2 with the shaft hole.",
+     "Hold the beam until the grey block sits over it in step 141."
     ],
     [
      "Hold sjuhullsbjelken mellom hylsene.",
-     "Rett hull 2 inn over det åpne akselhullet."
+     "Tell fra enden nærmest hylsene. Legg hull 2 rett over akselhullet.",
+     "Hold bjelken til den grå klossen sitter over den i trinn 141."
     ],
     [
      "Держите балку с семью отверстиями между втулками.",
-     "Совместите второе отверстие с отверстием для оси."
+     "Считайте от конца у втулок. Совместите отверстие 2 с отверстием для оси.",
+     "Удерживайте балку до установки над ней серого блока на шаге 141."
     ],
     [
      "Halte den Siebenlochbalken zwischen die Hülsen.",
-     "Richte Loch 2 über dem freien Achsloch aus."
+     "Zähle vom Ende bei den Hülsen. Richte Loch 2 über dem Achsloch aus.",
+     "Halte den Balken fest, bis der graue Block in Schritt 141 darüber sitzt."
     ]
    ],
    "eye": [
@@ -8032,16 +8060,20 @@
    ],
    "text": [
     [
-     "Hold the second red connector against the grey block."
+     "Hold the second red connector against the grey block.",
+     "Keep holding it until both axles are in at step 145."
     ],
     [
-     "Hold den andre røde koblingen mot den grå klossen."
+     "Hold den andre røde koblingen mot den grå klossen.",
+     "Hold den på plass til du har satt inn begge akslingene i trinn 145."
     ],
     [
-     "Придерживайте второй красный соединитель у серого блока."
+     "Придерживайте второй красный соединитель у серого блока.",
+     "Удерживайте его, пока не вставите обе оси на шаге 145."
     ],
     [
-     "Halte den zweiten roten Verbinder an den grauen Block."
+     "Halte den zweiten roten Verbinder an den grauen Block.",
+     "Halte ihn fest, bis beide Achsen in Schritt 145 sitzen."
     ]
    ],
    "eye": [
@@ -9462,16 +9494,16 @@
    ],
    "text": [
     [
-     "Hold the frame as shown."
+     "Hold the frame here until the two pins go in at step 163."
     ],
     [
-     "Hold rammen som vist."
+     "Hold rammen her til du setter i de to pinnene i trinn 163."
     ],
     [
-     "Держите рамку как на рисунке."
+     "Придерживайте рамку, пока не вставите два штифта на шаге 163."
     ],
     [
-     "Halte den Rahmen wie im Bild."
+     "Halte den Rahmen hier fest, bis die beiden Stifte in Schritt 163 sitzen."
     ]
    ],
    "eye": [

@@ -145,18 +145,22 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 **EN**
 
 1. Lay the crossbar between the two red extensions.
+2. Keep all three pieces flat and loose until the beams join them in steps 13 and 14.
 
 **NB**
 
 1. Legg tverrbjelken mellom de to røde forlengelsene.
+2. La alle tre delene ligge flatt og løst til bjelkene binder dem sammen i trinn 13 og 14.
 
 **RU**
 
 1. Положите поперечину между двумя красными балками.
+2. Оставьте все три детали лежать на столе. Их соединят балки на шагах 13 и 14.
 
 **DE**
 
 1. Lege den Querbalken zwischen die beiden roten Verlängerungen.
+2. Lass alle drei Teile flach und lose liegen, bis die Balken sie in den Schritten 13 und 14 verbinden.
 
 ### 8 / 237
 
@@ -165,18 +169,26 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 **EN**
 
 1. Lay the last crossbar across the open end.
+2. Keep the pieces loose while you fit the pins.
+3. The beams in steps 13 and 14 join them.
 
 **NB**
 
-1. Legg den siste tverrbjelken over den åpne enden.
+1. Legg den siste tverrbjelken ved den åpne enden.
+2. La delene ligge løst mens du setter i pinnene.
+3. Bjelkene i trinn 13 og 14 binder dem sammen.
 
 **RU**
 
-1. Замкните рамку последней поперечиной.
+1. Положите последнюю поперечную балку у открытого края.
+2. Пока ставите штифты, оставьте детали лежать отдельно.
+3. Балки на шагах 13 и 14 соединят их.
 
 **DE**
 
-1. Schließe den Rahmen mit dem letzten Querbalken.
+1. Lege den letzten Querbalken ans offene Ende.
+2. Lass die Teile beim Einstecken der Stifte lose liegen.
+3. Die Balken in den Schritten 13 und 14 verbinden sie.
 
 ### 9 / 237
 
@@ -1157,18 +1169,22 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 **EN**
 
 1. Hold the red bush between the second holes from the bottom.
+2. Keep it there until the axle goes through in step 57.
 
 **NB**
 
 1. Hold den røde bøssingen mellom hullene som er nummer to nedenfra.
+2. Hold den der til akslingen går gjennom i trinn 57.
 
 **RU**
 
 1. Удерживайте красную втулку между вторыми отверстиями снизу.
+2. Держите её, пока не проденете ось на шаге 57.
 
 **DE**
 
 1. Halte die rote Buchse zwischen die jeweils zweiten Löcher von unten.
+2. Halte sie dort, bis die Achse in Schritt 57 durchgesteckt ist.
 
 ### 57 / 237
 
@@ -2020,19 +2036,19 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 
 **EN**
 
-1. Point the upper white tooth towards the motor.
+1. Point the white tooth along the short arm, away from the bend.
 
 **NB**
 
-1. Vend den øverste hvite tannen mot motoren.
+1. La den hvite tannen peke langs den korte armen, bort fra knekken.
 
 **RU**
 
-1. Направьте верхний белый зубец к мотору.
+1. Направьте белый зубец вдоль короткого плеча в сторону от изгиба.
 
 **DE**
 
-1. Richte den oberen weißen Zahn zum Motor.
+1. Die weiße Spitze zeigt am kurzen Arm entlang vom Knick weg.
 
 ### 99 / 237
 
@@ -2272,19 +2288,19 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 
 **EN**
 
-1. Point the upper white tooth towards the motor.
+1. Point the white tooth along the short arm, away from the bend.
 
 **NB**
 
-1. Vend den øverste hvite tannen mot motoren.
+1. La den hvite tannen peke langs den korte armen, bort fra knekken.
 
 **RU**
 
-1. Направьте верхний белый зубец к мотору.
+1. Направьте белый зубец вдоль короткого плеча в сторону от изгиба.
 
 **DE**
 
-1. Richte den oberen weißen Zahn zum Motor.
+1. Die weiße Spitze zeigt am kurzen Arm entlang vom Knick weg.
 
 ### 111 / 237
 
@@ -2312,23 +2328,23 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 
 **EN**
 
-1. Hold the chute against the motor.
-2. Join both sides with the long blue pins.
+1. Hold the chute against the motor without pinning it yet.
+2. The first blue pin goes in at step 113 and the other at step 119.
 
 **NB**
 
-1. Hold kortsjakten mot motoren.
-2. Fest begge sider med de lange blå pinnene.
+1. Hold kortsjakten mot motoren uten å sette i pinner ennå.
+2. Den første blå pinnen settes inn i trinn 113 og den andre i trinn 119.
 
 **RU**
 
-1. Прижмите лоток к мотору.
-2. Закрепите с обеих сторон длинными синими штифтами.
+1. Придерживайте лоток у мотора. Штифты пока не вставляйте.
+2. Первый синий штифт понадобится на шаге 113, второй на шаге 119.
 
 **DE**
 
-1. Halte die Rutsche am Motor.
-2. Verbinde beide Seiten mit den langen blauen Stiften.
+1. Halte die Rutsche an den Motor. Stecke noch keine Stifte ein.
+2. Der erste blaue Stift kommt in Schritt 113 dazu, der zweite in Schritt 119.
 
 ### 113 / 237
 
@@ -2741,18 +2757,22 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 **EN**
 
 1. Hold the red connector against the two ends.
+2. Keep holding it until both axles are in at step 134.
 
 **NB**
 
 1. Hold den røde koblingen mot begge endene.
+2. Hold den på plass til du har satt inn begge akslingene i trinn 134.
 
 **RU**
 
 1. Придерживайте красный соединитель у обоих концов.
+2. Удерживайте его, пока не вставите обе оси на шаге 134.
 
 **DE**
 
 1. Halte den roten Verbinder an die beiden Enden.
+2. Halte ihn fest, bis beide Achsen in Schritt 134 sitzen.
 
 ### 134 / 237
 
@@ -2781,18 +2801,22 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 **EN**
 
 1. Hold the red connector against the two ends.
+2. Keep holding it until both axles are in at step 136.
 
 **NB**
 
 1. Hold den røde koblingen mot begge endene.
+2. Hold den på plass til du har satt inn begge akslingene i trinn 136.
 
 **RU**
 
 1. Придерживайте красный соединитель у обоих концов.
+2. Удерживайте его, пока не вставите обе оси на шаге 136.
 
 **DE**
 
 1. Halte den roten Verbinder an die beiden Enden.
+2. Halte ihn fest, bis beide Achsen in Schritt 136 sitzen.
 
 ### 136 / 237
 
@@ -2820,22 +2844,22 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 
 **EN**
 
-1. Hold the grey block between the blue pins.
+1. Hold the grey block between the blue pins until the sleeves go on in step 139.
 2. Keep the centre hole open.
 
 **NB**
 
-1. Hold den grå klossen mellom de blå pinnene.
+1. Hold den grå klossen mellom de blå pinnene til du setter på hylsene i trinn 139.
 2. La midthullet stå åpent.
 
 **RU**
 
-1. Придерживайте серый блок между синими штифтами.
-2. Оставьте среднее отверстие пустым.
+1. Удерживайте серый блок между синими штифтами до установки втулок на шаге 139.
+2. Оставьте центральное отверстие свободным.
 
 **DE**
 
-1. Halte den grauen Block zwischen den blauen Stiften.
+1. Halte den grauen Block zwischen den blauen Stiften, bis die Hülsen in Schritt 139 sitzen.
 2. Lass das mittlere Loch frei.
 
 ### 138 / 237
@@ -2889,22 +2913,26 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 **EN**
 
 1. Hold the seven-hole beam between the sleeves.
-2. Align hole 2 over the open shaft hole.
+2. Count from the end nearest the sleeves. Line up hole 2 with the shaft hole.
+3. Hold the beam until the grey block sits over it in step 141.
 
 **NB**
 
 1. Hold sjuhullsbjelken mellom hylsene.
-2. Rett hull 2 inn over det åpne akselhullet.
+2. Tell fra enden nærmest hylsene. Legg hull 2 rett over akselhullet.
+3. Hold bjelken til den grå klossen sitter over den i trinn 141.
 
 **RU**
 
 1. Держите балку с семью отверстиями между втулками.
-2. Совместите второе отверстие с отверстием для оси.
+2. Считайте от конца у втулок. Совместите отверстие 2 с отверстием для оси.
+3. Удерживайте балку до установки над ней серого блока на шаге 141.
 
 **DE**
 
 1. Halte den Siebenlochbalken zwischen die Hülsen.
-2. Richte Loch 2 über dem freien Achsloch aus.
+2. Zähle vom Ende bei den Hülsen. Richte Loch 2 über dem Achsloch aus.
+3. Halte den Balken fest, bis der graue Block in Schritt 141 darüber sitzt.
 
 ### 141 / 237
 
@@ -2973,18 +3001,22 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 **EN**
 
 1. Hold the second red connector against the grey block.
+2. Keep holding it until both axles are in at step 145.
 
 **NB**
 
 1. Hold den andre røde koblingen mot den grå klossen.
+2. Hold den på plass til du har satt inn begge akslingene i trinn 145.
 
 **RU**
 
 1. Придерживайте второй красный соединитель у серого блока.
+2. Удерживайте его, пока не вставите обе оси на шаге 145.
 
 **DE**
 
 1. Halte den zweiten roten Verbinder an den grauen Block.
+2. Halte ihn fest, bis beide Achsen in Schritt 145 sitzen.
 
 ### 145 / 237
 
@@ -3356,19 +3388,19 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 
 **EN**
 
-1. Hold the frame as shown.
+1. Hold the frame here until the two pins go in at step 163.
 
 **NB**
 
-1. Hold rammen som vist.
+1. Hold rammen her til du setter i de to pinnene i trinn 163.
 
 **RU**
 
-1. Держите рамку как на рисунке.
+1. Придерживайте рамку, пока не вставите два штифта на шаге 163.
 
 **DE**
 
-1. Halte den Rahmen wie im Bild.
+1. Halte den Rahmen hier fest, bis die beiden Stifte in Schritt 163 sitzen.
 
 ### 163 / 237
 
