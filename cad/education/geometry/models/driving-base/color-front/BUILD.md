@@ -12,7 +12,7 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ### 73 · [PDF page 2](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt4e905d4d328957d7/5f8801d9d041c37a4af70688/ev3-color-sensor-forward-driving-base.pdf?locale=en-us#page=2)
 
-1. Choose one position for this colour sensor mount.
+1. On this mount the colour sensor looks forward.
 2. Slide the axle into the cross hole.
 3. Leave two studs outside.
 
