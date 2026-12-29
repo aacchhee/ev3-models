@@ -1,5 +1,9 @@
 {
   "name": "Rudolph the Reindeer",
-  "guide": "candidate",
-  "model": "cad/licensed/geometry/models/ev3ram-rudolph/model.ldr"
+  "guide": "illustrated",
+  "model": "cad/licensed/geometry/models/ev3ram-rudolph/model.ldr",
+  "api": [
+    "ev3ram-rudolph"
+  ],
+  "boxedGuide": true
 }

@@ -1,0 +1,2002 @@
+{
+  "kit": 31313,
+  "designer": "EV3 Robots and More",
+  "source": "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-rudolpf-the-rendeer/",
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "name": "Rudolph the Reindeer",
+  "lesson": "ev3ram-rudolph",
+  "ports": {
+    "A": "large",
+    "B": "medium",
+    "D": "large",
+    "1": "touch",
+    "4": "infrared"
+  },
+  "optional": "",
+  "boxed": true,
+  "credit": [
+    "Design by EV3 Robots and More. Redrawn by Brick Studio. Rear uprights lowered one hole. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).",
+    "Modell av EV3 Robots and More. Tegnet på nytt av Brick Studio. Bakstolpene er senket ett hull. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).",
+    "Модель EV3 Robots and More. Новые иллюстрации Brick Studio. Задние стойки опущены на одно отверстие. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).",
+    "Modell von EV3 Robots and More. Neu gezeichnet von Brick Studio. Hintere Stützen um ein Loch versetzt, nach unten. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0)."
+  ],
+  "use": [
+    [
+      "Keep clear of the antlers. Press the centre button for one nod.",
+      "Hold avstand til geviret. Trykk på midtknappen for ett nikk.",
+      "Не касайтесь рогов. Для одного кивка нажмите центральную кнопку.",
+      "Halte Abstand zum Geweih. Drücke für ein Nicken die Mitteltaste."
+    ]
+  ],
+  "extra": [
+    [
+      "Change the batteries",
+      "Bytt batterier",
+      "Замена батареек",
+      "Batterien wechseln"
+    ]
+  ],
+  "steps": [
+    {
+      "text": [
+        "Set the remote aside. Put two AAA cells in it.",
+        "Legg fjernkontrollen til side. Sett inn to AAA-batterier.",
+        "Вставьте две батарейки AAA в пульт и отложите его.",
+        "Lege zwei AAA-Batterien in die Fernsteuerung ein und lege sie beiseite."
+      ],
+      "parts": "72156-15:1"
+    },
+    {
+      "text": [
+        "1 × Beam 11L",
+        "1 × Bjelke 11L",
+        "1 × Балка 11L",
+        "1 × Träger 11L"
+      ],
+      "parts": "32525-4:1"
+    },
+    {
+      "text": [
+        "Push the pin in halfway.",
+        "Skyv stiften halvveis inn.",
+        "Вставьте штифт наполовину.",
+        "Stecke den Stift halb ein."
+      ],
+      "parts": "2780-0:1"
+    },
+    {
+      "text": [
+        "Push both pins in halfway.",
+        "Skyv begge stiftene halvveis inn.",
+        "Вставьте оба штифта наполовину.",
+        "Stecke beide Stifte halb ein."
+      ],
+      "parts": "2780-0:2"
+    },
+    {
+      "text": [
+        "Push the pin in halfway.",
+        "Skyv stiften halvveis inn.",
+        "Вставьте штифт наполовину.",
+        "Stecke den Stift halb ein."
+      ],
+      "parts": "2780-0:1"
+    },
+    {
+      "text": [
+        "Push the short end in first.",
+        "Skyv den korte enden inn først.",
+        "Вставьте короткий конец первым.",
+        "Stecke das kurze Ende zuerst ein."
+      ],
+      "parts": "6558-1:1"
+    },
+    {
+      "text": [
+        "1 × Beam 3L",
+        "1 × Bjelke 3L",
+        "1 × Балка 3L",
+        "1 × Träger 3L"
+      ],
+      "parts": "32523-0:1"
+    },
+    {
+      "text": [
+        "Push both pins in halfway.",
+        "Skyv begge stiftene halvveis inn.",
+        "Вставьте оба штифта наполовину.",
+        "Stecke beide Stifte halb ein."
+      ],
+      "parts": "2780-0:2"
+    },
+    {
+      "text": [
+        "Push the pin in halfway.",
+        "Skyv stiften halvveis inn.",
+        "Вставьте штифт наполовину.",
+        "Stecke den Stift halb ein."
+      ],
+      "parts": "2780-0:1"
+    },
+    {
+      "text": [
+        "Push the short end in first.",
+        "Skyv den korte enden inn først.",
+        "Вставьте короткий конец первым.",
+        "Stecke das kurze Ende zuerst ein."
+      ],
+      "parts": "6558-1:1"
+    },
+    {
+      "text": [
+        "1 × Beam 3L",
+        "1 × Bjelke 3L",
+        "1 × Балка 3L",
+        "1 × Träger 3L"
+      ],
+      "parts": "32523-0:1"
+    },
+    {
+      "text": [
+        "Push the pin in halfway.",
+        "Skyv stiften halvveis inn.",
+        "Вставьте штифт наполовину.",
+        "Stecke den Stift halb ein."
+      ],
+      "parts": "2780-0:1"
+    },
+    {
+      "text": [
+        "1 × Beam 9L",
+        "1 × Bjelke 9L",
+        "1 × Балка 9L",
+        "1 × Träger 9L"
+      ],
+      "parts": "40490-0:1"
+    },
+    {
+      "text": [
+        "Push both pins in halfway.",
+        "Skyv begge stiftene halvveis inn.",
+        "Вставьте оба штифта наполовину.",
+        "Stecke beide Stifte halb ein."
+      ],
+      "parts": "2780-0:2"
+    },
+    {
+      "text": [
+        "1 × Beam 11L",
+        "1 × Bjelke 11L",
+        "1 × Балка 11L",
+        "1 × Träger 11L"
+      ],
+      "parts": "32525-4:1"
+    },
+    {
+      "text": [
+        "Push both pins in halfway.",
+        "Skyv begge stiftene halvveis inn.",
+        "Вставьте оба штифта наполовину.",
+        "Stecke beide Stifte halb ein."
+      ],
+      "parts": "2780-0:2"
+    },
+    {
+      "text": [
+        "Push the pin in halfway.",
+        "Skyv stiften halvveis inn.",
+        "Вставьте штифт наполовину.",
+        "Stecke den Stift halb ein."
+      ],
+      "parts": "2780-0:1"
+    },
+    {
+      "text": [
+        "Push the pin in halfway.",
+        "Skyv stiften halvveis inn.",
+        "Вставьте штифт наполовину.",
+        "Stecke den Stift halb ein."
+      ],
+      "parts": "2780-0:1"
+    },
+    {
+      "text": [
+        "1 × Beam 7L",
+        "1 × Bjelke 7L",
+        "1 × Балка 7L",
+        "1 × Träger 7L"
+      ],
+      "parts": "32524-0:1"
+    },
+    {
+      "text": [
+        "Push the long end in first.",
+        "Skyv den lange enden inn først.",
+        "Вставьте длинный конец первым.",
+        "Stecke das lange Ende zuerst ein."
+      ],
+      "parts": "6558-1:1"
+    },
+    {
+      "text": [
+        "Push the long end in first.",
+        "Skyv den lange enden inn først.",
+        "Вставьте длинный конец первым.",
+        "Stecke das lange Ende zuerst ein."
+      ],
+      "parts": "6558-1:1"
+    },
+    {
+      "text": [
+        "Push both pins in halfway.",
+        "Skyv begge stiftene halvveis inn.",
+        "Вставьте оба штифта наполовину.",
+        "Stecke beide Stifte halb ein."
+      ],
+      "parts": "2780-0:2"
+    },
+    {
+      "text": [
+        "1 × Long pin with pin hole",
+        "1 × Lang stift med hull",
+        "1 × Длинный штифт с отверстием",
+        "1 × Langer Stift mit Loch"
+      ],
+      "parts": "87082-71:1"
+    },
+    {
+      "text": [
+        "1 × Long pin with pin hole",
+        "1 × Lang stift med hull",
+        "1 × Длинный штифт с отверстием",
+        "1 × Langer Stift mit Loch"
+      ],
+      "parts": "87082-71:1"
+    },
+    {
+      "text": [
+        "Push the short end in first.",
+        "Skyv den korte enden inn først.",
+        "Вставьте короткий конец первым.",
+        "Stecke das kurze Ende zuerst ein."
+      ],
+      "parts": "6558-1:2"
+    },
+    {
+      "text": [
+        "1 × Beam 5L",
+        "1 × Bjelke 5L",
+        "1 × Балка 5L",
+        "1 × Träger 5L"
+      ],
+      "parts": "32316-0:1"
+    },
+    {
+      "text": [
+        "Stand the two rails side by side. The white panels will hold them together.",
+        "Still de to skinnene ved siden av hverandre. De hvite panelene holder dem sammen.",
+        "Поставьте две рейки рядом. Белые панели скрепят их.",
+        "Stelle beide Schienen nebeneinander. Die weißen Verkleidungen halten sie zusammen."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "1 × Beam 5L",
+        "1 × Bjelke 5L",
+        "1 × Балка 5L",
+        "1 × Träger 5L"
+      ],
+      "parts": "32316-0:1"
+    },
+    {
+      "text": [
+        "Push both pins in halfway.",
+        "Skyv begge stiftene halvveis inn.",
+        "Вставьте оба штифта наполовину.",
+        "Stecke beide Stifte halb ein."
+      ],
+      "parts": "2780-0:2"
+    },
+    {
+      "text": [
+        "1 × Panel 6",
+        "1 × Panel 6",
+        "1 × Панель 6",
+        "1 × Verkleidung 6"
+      ],
+      "parts": "64393-15:1"
+    },
+    {
+      "text": [
+        "Join the two units at the marked holes.",
+        "Sett sammen de to delene ved de merkede hullene.",
+        "Соедините узлы по отмеченным отверстиям.",
+        "Verbinde die Baugruppen an den markierten Löchern."
+      ],
+      "parts": "",
+      "detail": 1
+    },
+    {
+      "text": [
+        "1 × Beam 5L",
+        "1 × Bjelke 5L",
+        "1 × Балка 5L",
+        "1 × Träger 5L"
+      ],
+      "parts": "32316-0:1"
+    },
+    {
+      "text": [
+        "Push both pins in halfway.",
+        "Skyv begge stiftene halvveis inn.",
+        "Вставьте оба штифта наполовину.",
+        "Stecke beide Stifte halb ein."
+      ],
+      "parts": "2780-0:2"
+    },
+    {
+      "text": [
+        "1 × Panel 5",
+        "1 × Panel 5",
+        "1 × Панель 5",
+        "1 × Verkleidung 5"
+      ],
+      "parts": "64681-15:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Seat this side on the blue and grey pins at the other end of the two crossbars.",
+        "Sett denne siden på blå og grå pinne i motsatt ende av tverrbjelkene.",
+        "Посадите вторую боковину на синий и серый штифты с противоположной стороны.",
+        "Stecke diese Seite am anderen Ende der Querbalken auf den blauen und den grauen Stift."
+      ],
+      "parts": "",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Push both pins in halfway.",
+        "Skyv begge stiftene halvveis inn.",
+        "Вставьте оба штифта наполовину.",
+        "Stecke beide Stifte halb ein."
+      ],
+      "parts": "2780-0:2"
+    },
+    {
+      "text": [
+        "1 × Frame 5 × 7",
+        "1 × Ramme 5 × 7",
+        "1 × Рама 5 × 7",
+        "1 × Rahmen 5 × 7"
+      ],
+      "parts": "64179-71:1"
+    },
+    {
+      "text": [
+        "Lower the motor into the frame. Line up the two pairs of holes.",
+        "Senk motoren ned i rammen. Rett inn begge hullparene.",
+        "Опустите мотор в раму. Совместите обе пары отверстий.",
+        "Senke den Motor in den Rahmen. Richte beide Lochpaare aus."
+      ],
+      "parts": "99455-71:1"
+    },
+    {
+      "text": [
+        "Keep the red collar on the side shown.",
+        "Hold den røde kragen på siden som er vist.",
+        "Оставьте красную втулку с показанной стороны.",
+        "Lass die rote Buchse auf der gezeigten Seite."
+      ],
+      "parts": "32054-4:2",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Keep the red collar on the side shown.",
+        "Hold den røde kragen på siden som er vist.",
+        "Оставьте красную втулку с показанной стороны.",
+        "Lass die rote Buchse auf der gezeigten Seite."
+      ],
+      "parts": "32054-4:1"
+    },
+    {
+      "text": [
+        "Keep the red collar on the side shown.",
+        "Hold den røde kragen på siden som er vist.",
+        "Оставьте красную втулку с показанной стороны.",
+        "Lass die rote Buchse auf der gezeigten Seite."
+      ],
+      "parts": "32054-4:1"
+    },
+    {
+      "text": [
+        "1 × Beam 5L",
+        "1 × Bjelke 5L",
+        "1 × Балка 5L",
+        "1 × Träger 5L"
+      ],
+      "parts": "32316-0:1"
+    },
+    {
+      "text": [
+        "Push both pins in halfway.",
+        "Skyv begge stiftene halvveis inn.",
+        "Вставьте оба штифта наполовину.",
+        "Stecke beide Stifte halb ein."
+      ],
+      "parts": "2780-0:2"
+    },
+    {
+      "text": [
+        "Push both pins in halfway.",
+        "Skyv begge stiftene halvveis inn.",
+        "Вставьте оба штифта наполовину.",
+        "Stecke beide Stifte halb ein."
+      ],
+      "parts": "2780-0:2"
+    },
+    {
+      "text": [
+        "1 × Beam 5L",
+        "1 × Bjelke 5L",
+        "1 × Балка 5L",
+        "1 × Träger 5L"
+      ],
+      "parts": "32316-0:1"
+    },
+    {
+      "text": [
+        "Push both pins in halfway.",
+        "Skyv begge stiftene halvveis inn.",
+        "Вставьте оба штифта наполовину.",
+        "Stecke beide Stifte halb ein."
+      ],
+      "parts": "2780-0:2"
+    },
+    {
+      "text": [
+        "1 × Frame 5 × 7",
+        "1 × Ramme 5 × 7",
+        "1 × Рама 5 × 7",
+        "1 × Rahmen 5 × 7"
+      ],
+      "parts": "64179-71:1"
+    },
+    {
+      "text": [
+        "Hold the gear in the opening until the axle is in.",
+        "Hold tannhjulet i åpningen til akslingen er på plass.",
+        "Держите шестерню в проёме до установки оси.",
+        "Halte das Zahnrad in der Öffnung, bis die Achse sitzt."
+      ],
+      "parts": "32269-0:1"
+    },
+    {
+      "text": [
+        "1 × Axle with stud 3L",
+        "1 × Aksel med knott 3L",
+        "1 × Ось со штифтом 3L",
+        "1 × Achse mit Noppe 3L"
+      ],
+      "parts": "6587-28:1"
+    },
+    {
+      "text": [
+        "Hold the first L beam beside the frame.",
+        "Hold den første L-bjelken ved rammen.",
+        "Придержите первую Г-образную балку у рамы.",
+        "Halte den ersten L-Balken neben den Rahmen."
+      ],
+      "parts": "32526-0:1"
+    },
+    {
+      "text": [
+        "Push the short end in first.",
+        "Skyv den korte enden inn først.",
+        "Вставьте короткий конец первым.",
+        "Stecke das kurze Ende zuerst ein."
+      ],
+      "parts": "6558-1:2"
+    },
+    {
+      "text": [
+        "Push the short end in first.",
+        "Skyv den korte enden inn først.",
+        "Вставьте короткий конец первым.",
+        "Stecke das kurze Ende zuerst ein."
+      ],
+      "parts": "6558-1:1"
+    },
+    {
+      "text": [
+        "1 × Cross block, one axle hole",
+        "1 × Krysskobling med ett akselhull",
+        "1 × Блок с одним отверстием для оси",
+        "1 × Kreuzblock mit einem Achsloch"
+      ],
+      "parts": "42003-4:1"
+    },
+    {
+      "text": [
+        "1 × Touch sensor",
+        "1 × Trykksensor",
+        "1 × Датчик касания",
+        "1 × Berührungssensor"
+      ],
+      "parts": "95648-71:1"
+    },
+    {
+      "text": [
+        "1 × L beam 3 × 5",
+        "1 × L-bjelke 3 × 5",
+        "1 × Г-балка 3 × 5",
+        "1 × L-Träger 3 × 5"
+      ],
+      "parts": "32526-0:1"
+    },
+    {
+      "text": [
+        "1 × Axle 3L",
+        "1 × Aksel 3L",
+        "1 × Ось 3L",
+        "1 × Achse 3L"
+      ],
+      "parts": "4519-71:1"
+    },
+    {
+      "text": [
+        "Push both pins in halfway.",
+        "Skyv begge stiftene halvveis inn.",
+        "Вставьте оба штифта наполовину.",
+        "Stecke beide Stifte halb ein."
+      ],
+      "parts": "2780-0:2"
+    },
+    {
+      "text": [
+        "Slide the small gear in before the beam. Mesh it with the large gear.",
+        "Sett inn det lille tannhjulet før bjelken. La det gripe inn i det store.",
+        "Вставьте малую шестерню перед балкой. Сцепите её с большой.",
+        "Setze das kleine Zahnrad vor dem Balken ein. Es greift in das große Rad."
+      ],
+      "parts": "32270-0:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "1 × Beam 5L",
+        "1 × Bjelke 5L",
+        "1 × Балка 5L",
+        "1 × Träger 5L"
+      ],
+      "parts": "32316-0:1"
+    },
+    {
+      "text": [
+        "1 × Axle 4L with stop",
+        "1 × Aksel 4L med stopp",
+        "1 × Ось 4L с упором",
+        "1 × Achse 4L mit Anschlag"
+      ],
+      "parts": "87083-72:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "1 × Bush",
+        "1 × Hylse",
+        "1 × Втулка",
+        "1 × Buchse"
+      ],
+      "parts": "6590-4:1"
+    },
+    {
+      "text": [
+        "Push the pin in halfway.",
+        "Skyv stiften halvveis inn.",
+        "Вставьте штифт наполовину.",
+        "Stecke den Stift halb ein."
+      ],
+      "parts": "2780-0:1"
+    },
+    {
+      "text": [
+        "1 × Cross block 1 × 2",
+        "1 × Krysskobling 1 × 2",
+        "1 × Блок 1 × 2",
+        "1 × Kreuzblock 1 × 2"
+      ],
+      "parts": "6536-4:1"
+    },
+    {
+      "text": [
+        "1 × Notched axle 2L",
+        "1 × Aksel 2L med spor",
+        "1 × Ось 2L с пазами",
+        "1 × Achse 2L mit Kerben"
+      ],
+      "parts": "32062-4:1"
+    },
+    {
+      "text": [
+        "Push the pin in halfway.",
+        "Skyv stiften halvveis inn.",
+        "Вставьте штифт наполовину.",
+        "Stecke den Stift halb ein."
+      ],
+      "parts": "2780-0:1"
+    },
+    {
+      "text": [
+        "1 × Cross block 1 × 2",
+        "1 × Krysskobling 1 × 2",
+        "1 × Блок 1 × 2",
+        "1 × Kreuzblock 1 × 2"
+      ],
+      "parts": "6536-4:1"
+    },
+    {
+      "text": [
+        "Push the cross end in first.",
+        "Skyv kryssenden inn først.",
+        "Вставьте крестообразный конец первым.",
+        "Stecke das Kreuzende zuerst ein."
+      ],
+      "parts": "43093-1:1"
+    },
+    {
+      "text": [
+        "Fit the first long bent beam over the blue and red ends. Its long arm rises past the sensor.",
+        "Tre den første lange vinkelbjelken på de blå og røde endene. Den lange armen går opp forbi sensoren.",
+        "Наденьте первую длинную угловую балку на синий и красный концы. Длинное плечо поднимается выше датчика.",
+        "Setze den ersten langen Winkelbalken auf das blaue und rote Ende. Sein langer Arm ragt über den Sensor."
+      ],
+      "parts": "32271-0:1"
+    },
+    {
+      "text": [
+        "Push the pin in halfway.",
+        "Skyv stiften halvveis inn.",
+        "Вставьте штифт наполовину.",
+        "Stecke den Stift halb ein."
+      ],
+      "parts": "2780-0:1"
+    },
+    {
+      "text": [
+        "1 × Cross block 1 × 2",
+        "1 × Krysskobling 1 × 2",
+        "1 × Блок 1 × 2",
+        "1 × Kreuzblock 1 × 2"
+      ],
+      "parts": "6536-4:1"
+    },
+    {
+      "text": [
+        "1 × Notched axle 2L",
+        "1 × Aksel 2L med spor",
+        "1 × Ось 2L с пазами",
+        "1 × Achse 2L mit Kerben"
+      ],
+      "parts": "32062-4:1"
+    },
+    {
+      "text": [
+        "Push the pin in halfway.",
+        "Skyv stiften halvveis inn.",
+        "Вставьте штифт наполовину.",
+        "Stecke den Stift halb ein."
+      ],
+      "parts": "2780-0:1"
+    },
+    {
+      "text": [
+        "1 × Cross block 1 × 2",
+        "1 × Krysskobling 1 × 2",
+        "1 × Блок 1 × 2",
+        "1 × Kreuzblock 1 × 2"
+      ],
+      "parts": "6536-4:1"
+    },
+    {
+      "text": [
+        "Push the cross end in first.",
+        "Skyv kryssenden inn først.",
+        "Вставьте крестообразный конец первым.",
+        "Stecke das Kreuzende zuerst ein."
+      ],
+      "parts": "43093-1:1"
+    },
+    {
+      "text": [
+        "Press the matching bent beam onto those ends. Check that the two long arms are on opposite sides of the sensor.",
+        "Trykk den andre vinkelbjelken på endene. Kontroller at de lange armene står på hver sin side av sensoren.",
+        "Установите парную угловую балку. Проверьте, что длинные плечи расположены по разным сторонам датчика.",
+        "Drücke den zweiten Winkelbalken auf die Enden. Prüfe die Lage der langen Arme beiderseits des Sensors."
+      ],
+      "parts": "32271-0:1"
+    },
+    {
+      "text": [
+        "Hold the gear between the tips of the two bent beams.",
+        "Hold tannhjulet mellom endene på de to bøyde bjelkene.",
+        "Держите шестерню между концами двух изогнутых балок.",
+        "Halte das Zahnrad zwischen die Enden der beiden gebogenen Balken."
+      ],
+      "parts": "32269-0:1"
+    },
+    {
+      "text": [
+        "1 × Notched axle 2L",
+        "1 × Aksel 2L med spor",
+        "1 × Ось 2L с пазами",
+        "1 × Achse 2L mit Kerben"
+      ],
+      "parts": "32062-4:1"
+    },
+    {
+      "text": [
+        "Push the round end in first.",
+        "Skyv den runde enden inn først.",
+        "Вставьте круглый конец первым.",
+        "Stecke das runde Ende zuerst ein."
+      ],
+      "parts": "43093-1:1"
+    },
+    {
+      "text": [
+        "Slide the tan eye onto the cross end.",
+        "Skyv det beige øyet på kryssenden.",
+        "Наденьте бежевый глаз на крестообразный конец.",
+        "Stecke das beige Auge auf das Kreuzende."
+      ],
+      "parts": "6589-19:1"
+    },
+    {
+      "text": [
+        "Push the round end in first.",
+        "Skyv den runde enden inn først.",
+        "Вставьте круглый конец первым.",
+        "Stecke das runde Ende zuerst ein."
+      ],
+      "parts": "43093-1:1"
+    },
+    {
+      "text": [
+        "Slide the tan eye onto the cross end.",
+        "Skyv det beige øyet på kryssenden.",
+        "Наденьте бежевый глаз на крестообразный конец.",
+        "Stecke das beige Auge auf das Kreuzende."
+      ],
+      "parts": "6589-19:1"
+    },
+    {
+      "text": [
+        "1 × Half bush",
+        "1 × Halvhylse",
+        "1 × Полувтулка",
+        "1 × Halbbuchse"
+      ],
+      "parts": "32123a-14:1"
+    },
+    {
+      "text": [
+        "Push the round end in first.",
+        "Skyv den runde enden inn først.",
+        "Вставьте круглый конец первым.",
+        "Stecke das runde Ende zuerst ein."
+      ],
+      "parts": "43093-1:1"
+    },
+    {
+      "text": [
+        "Push the cross end in first.",
+        "Skyv kryssenden inn først.",
+        "Вставьте крестообразный конец первым.",
+        "Stecke das Kreuzende zuerst ein."
+      ],
+      "parts": "43093-1:1"
+    },
+    {
+      "text": [
+        "1 × Bent beam 4 × 4",
+        "1 × Vinklet bjelke 4 × 4",
+        "1 × Изогнутая балка 4 × 4",
+        "1 × Winkelträger 4 × 4"
+      ],
+      "parts": "32348-0:1"
+    },
+    {
+      "text": [
+        "Push the pin in halfway.",
+        "Skyv stiften halvveis inn.",
+        "Вставьте штифт наполовину.",
+        "Stecke den Stift halb ein."
+      ],
+      "parts": "2780-0:1"
+    },
+    {
+      "text": [
+        "Push the black pin in halfway from the back.",
+        "Trykk den svarte stiften halvveis inn bakfra.",
+        "Вставьте чёрный штифт сзади наполовину.",
+        "Drücke den schwarzen Stift von hinten halb ein."
+      ],
+      "parts": "2780-0:1"
+    },
+    {
+      "text": [
+        "Push the black pin in halfway from the back.",
+        "Trykk den svarte stiften halvveis inn bakfra.",
+        "Вставьте чёрный штифт сзади наполовину.",
+        "Drücke den schwarzen Stift von hinten halb ein."
+      ],
+      "parts": "2780-0:1"
+    },
+    {
+      "text": [
+        "1 × Bent beam 4 × 4",
+        "1 × Vinklet bjelke 4 × 4",
+        "1 × Изогнутая балка 4 × 4",
+        "1 × Winkelträger 4 × 4"
+      ],
+      "parts": "32348-0:1"
+    },
+    {
+      "text": [
+        "1 × Bent beam 3 × 7",
+        "1 × Vinkelbjelke 3 × 7",
+        "1 × Изогнутая балка 3 × 7",
+        "1 × Winkelträger 3 × 7"
+      ],
+      "parts": "32271-0:1"
+    },
+    {
+      "text": [
+        "1 × Half bush",
+        "1 × Halvhylse",
+        "1 × Полувтулка",
+        "1 × Halbbuchse"
+      ],
+      "parts": "32123a-14:1"
+    },
+    {
+      "text": [
+        "Push the round end in first.",
+        "Skyv den runde enden inn først.",
+        "Вставьте круглый конец первым.",
+        "Stecke das runde Ende zuerst ein."
+      ],
+      "parts": "43093-1:1"
+    },
+    {
+      "text": [
+        "Push the cross end in first.",
+        "Skyv kryssenden inn først.",
+        "Вставьте крестообразный конец первым.",
+        "Stecke das Kreuzende zuerst ein."
+      ],
+      "parts": "43093-1:1"
+    },
+    {
+      "text": [
+        "1 × Bent beam 4 × 4",
+        "1 × Vinklet bjelke 4 × 4",
+        "1 × Изогнутая балка 4 × 4",
+        "1 × Winkelträger 4 × 4"
+      ],
+      "parts": "32348-0:1"
+    },
+    {
+      "text": [
+        "Push the black pin in halfway from the back.",
+        "Trykk den svarte stiften halvveis inn bakfra.",
+        "Вставьте чёрный штифт сзади наполовину.",
+        "Drücke den schwarzen Stift von hinten halb ein."
+      ],
+      "parts": "2780-0:1"
+    },
+    {
+      "text": [
+        "Push the black pin in halfway from the back.",
+        "Trykk den svarte stiften halvveis inn bakfra.",
+        "Вставьте чёрный штифт сзади наполовину.",
+        "Drücke den schwarzen Stift von hinten halb ein."
+      ],
+      "parts": "2780-0:1"
+    },
+    {
+      "text": [
+        "Push the black pin in halfway from the back.",
+        "Trykk den svarte stiften halvveis inn bakfra.",
+        "Вставьте чёрный штифт сзади наполовину.",
+        "Drücke den schwarzen Stift von hinten halb ein."
+      ],
+      "parts": "2780-0:1"
+    },
+    {
+      "text": [
+        "1 × Bent beam 4 × 4",
+        "1 × Vinklet bjelke 4 × 4",
+        "1 × Изогнутая балка 4 × 4",
+        "1 × Winkelträger 4 × 4"
+      ],
+      "parts": "32348-0:1"
+    },
+    {
+      "text": [
+        "1 × Bent beam 3 × 7",
+        "1 × Vinkelbjelke 3 × 7",
+        "1 × Изогнутая балка 3 × 7",
+        "1 × Winkelträger 3 × 7"
+      ],
+      "parts": "32271-0:1"
+    },
+    {
+      "text": [
+        "Join the two units at the marked holes.",
+        "Sett sammen de to delene ved de merkede hullene.",
+        "Соедините узлы по отмеченным отверстиям.",
+        "Verbinde die Baugruppen an den markierten Löchern."
+      ],
+      "parts": "",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit the rechargeable pack or six AA cells first.",
+        "Sett først inn den oppladbare batteripakken eller seks AA-batterier.",
+        "Сначала установите аккумулятор или шесть батареек AA.",
+        "Setze zuerst den Akku oder sechs AA-Batterien ein."
+      ],
+      "parts": "95646-15:1"
+    },
+    {
+      "text": [
+        "Push the short end in first.",
+        "Skyv den korte enden inn først.",
+        "Вставьте короткий конец первым.",
+        "Stecke das kurze Ende zuerst ein."
+      ],
+      "parts": "6558-1:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Push the pin in halfway.",
+        "Skyv stiften halvveis inn.",
+        "Вставьте штифт наполовину.",
+        "Stecke den Stift halb ein."
+      ],
+      "parts": "2780-0:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Push the short end in first.",
+        "Skyv den korte enden inn først.",
+        "Вставьте короткий конец первым.",
+        "Stecke das kurze Ende zuerst ein."
+      ],
+      "parts": "6558-1:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Push the pin in halfway.",
+        "Skyv stiften halvveis inn.",
+        "Вставьте штифт наполовину.",
+        "Stecke den Stift halb ein."
+      ],
+      "parts": "2780-0:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit the inner 7-hole beam first, next to the EV3.",
+        "Fest den innerste bjelken med 7 hull først, ved EV3.",
+        "Сначала установите внутреннюю балку с 7 отверстиями рядом с EV3.",
+        "Befestige zuerst den inneren 7er-Balken am EV3."
+      ],
+      "parts": "32524-0:1"
+    },
+    {
+      "text": [
+        "Push the pin in halfway.",
+        "Skyv stiften halvveis inn.",
+        "Вставьте штифт наполовину.",
+        "Stecke den Stift halb ein."
+      ],
+      "parts": "2780-0:1"
+    },
+    {
+      "text": [
+        "1 × Beam 7L",
+        "1 × Bjelke 7L",
+        "1 × Балка 7L",
+        "1 × Träger 7L"
+      ],
+      "parts": "32524-0:1"
+    },
+    {
+      "text": [
+        "Push the long end in first.",
+        "Skyv den lange enden inn først.",
+        "Вставьте длинный конец первым.",
+        "Stecke das lange Ende zuerst ein."
+      ],
+      "parts": "6558-1:2",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Press each black pin halfway in.",
+        "Trykk hver svart stift halvveis inn.",
+        "Вставьте каждый чёрный штифт наполовину.",
+        "Drücke jeden schwarzen Stift halb ein."
+      ],
+      "parts": "2780-0:2",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Press each black pin halfway in.",
+        "Trykk hver svart stift halvveis inn.",
+        "Вставьте каждый чёрный штифт наполовину.",
+        "Drücke jeden schwarzen Stift halb ein."
+      ],
+      "parts": "2780-0:2"
+    },
+    {
+      "text": [
+        "Build the pair of white panels separately.",
+        "Bygg de to hvite panelene for seg.",
+        "Соберите пару белых панелей отдельно.",
+        "Baue die beiden weißen Verkleidungen separat."
+      ],
+      "parts": "64391-15:1"
+    },
+    {
+      "text": [
+        "Press each black pin halfway in.",
+        "Trykk hver svart stift halvveis inn.",
+        "Вставьте каждый чёрный штифт наполовину.",
+        "Drücke jeden schwarzen Stift halb ein."
+      ],
+      "parts": "2780-0:2"
+    },
+    {
+      "text": [
+        "Press each black pin halfway in.",
+        "Trykk hver svart stift halvveis inn.",
+        "Вставьте каждый чёрный штифт наполовину.",
+        "Drücke jeden schwarzen Stift halb ein."
+      ],
+      "parts": "2780-0:1"
+    },
+    {
+      "text": [
+        "1 × Panel 3",
+        "1 × Panel 3",
+        "1 × Панель 3",
+        "1 × Verkleidung 3"
+      ],
+      "parts": "64683-15:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Press this pair onto all four pins of the EV3.",
+        "Trykk paret på alle fire stiftene på EV3.",
+        "Наденьте эту пару на четыре штифта EV3.",
+        "Drücke das Paar auf alle vier Stifte des EV3."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Press each black pin halfway in.",
+        "Trykk hver svart stift halvveis inn.",
+        "Вставьте каждый чёрный штифт наполовину.",
+        "Drücke jeden schwarzen Stift halb ein."
+      ],
+      "parts": "2780-0:2",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Press each black pin halfway in.",
+        "Trykk hver svart stift halvveis inn.",
+        "Вставьте каждый чёрный штифт наполовину.",
+        "Drücke jeden schwarzen Stift halb ein."
+      ],
+      "parts": "2780-0:2"
+    },
+    {
+      "text": [
+        "Build the pair of white panels separately.",
+        "Bygg de to hvite panelene for seg.",
+        "Соберите пару белых панелей отдельно.",
+        "Baue die beiden weißen Verkleidungen separat."
+      ],
+      "parts": "64391-15:1"
+    },
+    {
+      "text": [
+        "Press each black pin halfway in.",
+        "Trykk hver svart stift halvveis inn.",
+        "Вставьте каждый чёрный штифт наполовину.",
+        "Drücke jeden schwarzen Stift halb ein."
+      ],
+      "parts": "2780-0:3",
+      "detail": 1
+    },
+    {
+      "text": [
+        "1 × Panel 3",
+        "1 × Panel 3",
+        "1 × Панель 3",
+        "1 × Verkleidung 3"
+      ],
+      "parts": "64683-15:1"
+    },
+    {
+      "text": [
+        "Press this pair onto all four pins of the EV3.",
+        "Trykk paret på alle fire stiftene på EV3.",
+        "Наденьте эту пару на четыре штифта EV3.",
+        "Drücke das Paar auf alle vier Stifte des EV3."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Keep the EV3 separate until you have wired the head motor.",
+        "Hold EV3 løs til du har koblet til hodemotoren.",
+        "Отложите EV3 до подключения мотора головы.",
+        "Lass den EV3 getrennt, bis du den Kopfmotor angeschlossen hast."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "1 × Beam 3L",
+        "1 × Bjelke 3L",
+        "1 × Балка 3L",
+        "1 × Träger 3L"
+      ],
+      "parts": "32523-0:1"
+    },
+    {
+      "text": [
+        "Push the long end in first.",
+        "Skyv den lange enden inn først.",
+        "Вставьте длинный конец первым.",
+        "Stecke das lange Ende zuerst ein."
+      ],
+      "parts": "6558-1:2"
+    },
+    {
+      "text": [
+        "1 × T beam 3 × 3",
+        "1 × T-bjelke 3 × 3",
+        "1 × Т-балка 3 × 3",
+        "1 × T-Träger 3 × 3"
+      ],
+      "parts": "60484-0:1"
+    },
+    {
+      "text": [
+        "1 × T beam 3 × 3",
+        "1 × T-bjelke 3 × 3",
+        "1 × Т-балка 3 × 3",
+        "1 × T-Träger 3 × 3"
+      ],
+      "parts": "60484-0:1"
+    },
+    {
+      "text": [
+        "1 × Beam 3L",
+        "1 × Bjelke 3L",
+        "1 × Балка 3L",
+        "1 × Träger 3L"
+      ],
+      "parts": "32523-0:1"
+    },
+    {
+      "text": [
+        "Push the long end in first.",
+        "Skyv den lange enden inn først.",
+        "Вставьте длинный конец первым.",
+        "Stecke das lange Ende zuerst ein."
+      ],
+      "parts": "6558-1:1"
+    },
+    {
+      "text": [
+        "Push the pin in halfway.",
+        "Skyv stiften halvveis inn.",
+        "Вставьте штифт наполовину.",
+        "Stecke den Stift halb ein."
+      ],
+      "parts": "2780-0:1"
+    },
+    {
+      "text": [
+        "1 × Beam 3L",
+        "1 × Bjelke 3L",
+        "1 × Балка 3L",
+        "1 × Träger 3L"
+      ],
+      "parts": "32523-0:1"
+    },
+    {
+      "text": [
+        "Push the long end in first.",
+        "Skyv den lange enden inn først.",
+        "Вставьте длинный конец первым.",
+        "Stecke das lange Ende zuerst ein."
+      ],
+      "parts": "6558-1:1"
+    },
+    {
+      "text": [
+        "Push the pin in halfway.",
+        "Skyv stiften halvveis inn.",
+        "Вставьте штифт наполовину.",
+        "Stecke den Stift halb ein."
+      ],
+      "parts": "2780-0:1"
+    },
+    {
+      "text": [
+        "Hold the infrared sensor between the two long beams in the next steps.",
+        "Hold den infrarøde sensoren mellom de to lange bjelkene i de neste trinnene.",
+        "На следующих шагах держите ИК-датчик между двумя длинными балками.",
+        "Halte den Infrarotsensor bei den nächsten Schritten zwischen die langen Balken."
+      ],
+      "parts": "95654-71:1"
+    },
+    {
+      "text": [
+        "Push the long end in first.",
+        "Skyv den lange enden inn først.",
+        "Вставьте длинный конец первым.",
+        "Stecke das lange Ende zuerst ein."
+      ],
+      "parts": "6558-1:1"
+    },
+    {
+      "text": [
+        "1 × Beam 11L",
+        "1 × Bjelke 11L",
+        "1 × Балка 11L",
+        "1 × Träger 11L"
+      ],
+      "parts": "32525-4:1"
+    },
+    {
+      "text": [
+        "1 × Beam 11L",
+        "1 × Bjelke 11L",
+        "1 × Балка 11L",
+        "1 × Träger 11L"
+      ],
+      "parts": "32525-4:1"
+    },
+    {
+      "text": [
+        "1 × Axle 3L",
+        "1 × Aksel 3L",
+        "1 × Ось 3L",
+        "1 × Achse 3L"
+      ],
+      "parts": "4519-71:1"
+    },
+    {
+      "text": [
+        "Push both pins in halfway.",
+        "Skyv begge stiftene halvveis inn.",
+        "Вставьте оба штифта наполовину.",
+        "Stecke beide Stifte halb ein."
+      ],
+      "parts": "2780-0:2"
+    },
+    {
+      "text": [
+        "1 × Frame 5 × 11",
+        "1 × Ramme 5 × 11",
+        "1 × Рама 5 × 11",
+        "1 × Rahmen 5 × 11"
+      ],
+      "parts": "64178-71:1"
+    },
+    {
+      "text": [
+        "Push the long end in first.",
+        "Skyv den lange enden inn først.",
+        "Вставьте длинный конец первым.",
+        "Stecke das lange Ende zuerst ein."
+      ],
+      "parts": "6558-1:2",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Push both pins in halfway.",
+        "Skyv begge stiftene halvveis inn.",
+        "Вставьте оба штифта наполовину.",
+        "Stecke beide Stifte halb ein."
+      ],
+      "parts": "2780-0:2"
+    },
+    {
+      "text": [
+        "Push both pins in halfway.",
+        "Skyv begge stiftene halvveis inn.",
+        "Вставьте оба штифта наполовину.",
+        "Stecke beide Stifte halb ein."
+      ],
+      "parts": "2780-0:2",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Push both pins in halfway.",
+        "Skyv begge stiftene halvveis inn.",
+        "Вставьте оба штифта наполовину.",
+        "Stecke beide Stifte halb ein."
+      ],
+      "parts": "2780-0:2"
+    },
+    {
+      "text": [
+        "Push both pins in halfway.",
+        "Skyv begge stiftene halvveis inn.",
+        "Вставьте оба штифта наполовину.",
+        "Stecke beide Stifte halb ein."
+      ],
+      "parts": "2780-0:2"
+    },
+    {
+      "text": [
+        "Place this brace inside the frame. Hold it until the pin is in.",
+        "Legg staget inni rammen. Hold det til stiften er på plass.",
+        "Вставьте распорку внутрь рамы. Держите её до установки штифта.",
+        "Lege die Strebe in den Rahmen. Halte sie fest, bis der Stift sitzt."
+      ],
+      "parts": "40490-0:1"
+    },
+    {
+      "text": [
+        "Place this brace inside the frame. Hold it until the pin is in.",
+        "Legg staget inni rammen. Hold det til stiften er på plass.",
+        "Вставьте распорку внутрь рамы. Держите её до установки штифта.",
+        "Lege die Strebe in den Rahmen. Halte sie fest, bis der Stift sitzt."
+      ],
+      "parts": "40490-0:1"
+    },
+    {
+      "text": [
+        "Push the long end in first.",
+        "Skyv den lange enden inn først.",
+        "Вставьте длинный конец первым.",
+        "Stecke das lange Ende zuerst ein."
+      ],
+      "parts": "6558-1:1"
+    },
+    {
+      "text": [
+        "Push the long end in first.",
+        "Skyv den lange enden inn først.",
+        "Вставьте длинный конец первым.",
+        "Stecke das lange Ende zuerst ein."
+      ],
+      "parts": "6558-1:1"
+    },
+    {
+      "text": [
+        "Push the short end in first.",
+        "Skyv den korte enden inn først.",
+        "Вставьте короткий конец первым.",
+        "Stecke das kurze Ende zuerst ein."
+      ],
+      "parts": "6558-1:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Push the short end in first.",
+        "Skyv den korte enden inn først.",
+        "Вставьте короткий конец первым.",
+        "Stecke das kurze Ende zuerst ein."
+      ],
+      "parts": "6558-1:1"
+    },
+    {
+      "text": [
+        "Lower this 13-hole beam one hole to clear the battery.",
+        "Senk bjelken med 13 hull ett hull for å gi plass til batteriet.",
+        "Опустите балку с 13 отверстиями на одно отверстие, чтобы поместился аккумулятор.",
+        "Setze den 13er-Balken für den Akku um ein Loch tiefer."
+      ],
+      "parts": "41239-0:1"
+    },
+    {
+      "text": [
+        "Lower this 13-hole beam one hole to clear the battery.",
+        "Senk bjelken med 13 hull ett hull for å gi plass til batteriet.",
+        "Опустите балку с 13 отверстиями на одно отверстие, чтобы поместился аккумулятор.",
+        "Setze den 13er-Balken für den Akku um ein Loch tiefer."
+      ],
+      "parts": "41239-0:1"
+    },
+    {
+      "text": [
+        "Push the short end in first.",
+        "Skyv den korte enden inn først.",
+        "Вставьте короткий конец первым.",
+        "Stecke das kurze Ende zuerst ein."
+      ],
+      "parts": "6558-1:2",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Push the short end in first.",
+        "Skyv den korte enden inn først.",
+        "Вставьте короткий конец первым.",
+        "Stecke das kurze Ende zuerst ein."
+      ],
+      "parts": "6558-1:1"
+    },
+    {
+      "text": [
+        "Push the short end in first.",
+        "Skyv den korte enden inn først.",
+        "Вставьте короткий конец первым.",
+        "Stecke das kurze Ende zuerst ein."
+      ],
+      "parts": "6558-1:1"
+    },
+    {
+      "text": [
+        "1 × T beam 3 × 3",
+        "1 × T-bjelke 3 × 3",
+        "1 × Т-балка 3 × 3",
+        "1 × T-Träger 3 × 3"
+      ],
+      "parts": "60484-0:1"
+    },
+    {
+      "text": [
+        "Press each black pin halfway in.",
+        "Trykk hver svart stift halvveis inn.",
+        "Вставьте каждый чёрный штифт наполовину.",
+        "Drücke jeden schwarzen Stift halb ein."
+      ],
+      "parts": "2780-0:1"
+    },
+    {
+      "text": [
+        "1 × Beam 3L",
+        "1 × Bjelke 3L",
+        "1 × Балка 3L",
+        "1 × Träger 3L"
+      ],
+      "parts": "32523-0:1"
+    },
+    {
+      "text": [
+        "1 × T beam 3 × 3",
+        "1 × T-bjelke 3 × 3",
+        "1 × Т-балка 3 × 3",
+        "1 × T-Träger 3 × 3"
+      ],
+      "parts": "60484-0:1"
+    },
+    {
+      "text": [
+        "Press each black pin halfway in.",
+        "Trykk hver svart stift halvveis inn.",
+        "Вставьте каждый чёрный штифт наполовину.",
+        "Drücke jeden schwarzen Stift halb ein."
+      ],
+      "parts": "2780-0:1"
+    },
+    {
+      "text": [
+        "1 × Beam 3L",
+        "1 × Bjelke 3L",
+        "1 × Балка 3L",
+        "1 × Träger 3L"
+      ],
+      "parts": "32523-0:1"
+    },
+    {
+      "text": [
+        "1 × Beam 7L",
+        "1 × Bjelke 7L",
+        "1 × Балка 7L",
+        "1 × Träger 7L"
+      ],
+      "parts": "32524-0:1"
+    },
+    {
+      "text": [
+        "1 × Beam 7L",
+        "1 × Bjelke 7L",
+        "1 × Балка 7L",
+        "1 × Träger 7L"
+      ],
+      "parts": "32524-0:1"
+    },
+    {
+      "text": [
+        "Hold the thin beam inside the leg. Line up the round hole.",
+        "Hold den tynne bjelken på innsiden av beinet. Rett inn det runde hullet.",
+        "Держите тонкую балку с внутренней стороны ноги. Совместите круглое отверстие.",
+        "Halte den dünnen Balken innen ans Bein. Richte das runde Loch aus."
+      ],
+      "parts": "60483-0:1"
+    },
+    {
+      "text": [
+        "Hold the thin beam inside the leg. Line up the round hole.",
+        "Hold den tynne bjelken på innsiden av beinet. Rett inn det runde hullet.",
+        "Держите тонкую балку с внутренней стороны ноги. Совместите круглое отверстие.",
+        "Halte den dünnen Balken innen ans Bein. Richte das runde Loch aus."
+      ],
+      "parts": "60483-0:1"
+    },
+    {
+      "text": [
+        "Push the long end in first.",
+        "Skyv den lange enden inn først.",
+        "Вставьте длинный конец первым.",
+        "Stecke das lange Ende zuerst ein."
+      ],
+      "parts": "6558-1:2",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Push the cross end in first.",
+        "Skyv kryssenden inn først.",
+        "Вставьте крестообразный конец первым.",
+        "Stecke das Kreuzende zuerst ein."
+      ],
+      "parts": "43093-1:1"
+    },
+    {
+      "text": [
+        "Push the cross end in first.",
+        "Skyv kryssenden inn først.",
+        "Вставьте крестообразный конец первым.",
+        "Stecke das Kreuzende zuerst ein."
+      ],
+      "parts": "43093-1:1"
+    },
+    {
+      "text": [
+        "Fit one black 3-hole beam on each side.",
+        "Sett på en svart bjelke med 3 hull på hver side.",
+        "С каждой стороны установите чёрную балку с тремя отверстиями.",
+        "Stecke auf jede Seite einen schwarzen 3er-Balken."
+      ],
+      "parts": "32523-0:2"
+    },
+    {
+      "text": [
+        "Push both pins in halfway.",
+        "Skyv begge stiftene halvveis inn.",
+        "Вставьте оба штифта наполовину.",
+        "Stecke beide Stifte halb ein."
+      ],
+      "parts": "2780-0:2"
+    },
+    {
+      "text": [
+        "Push both pins in halfway.",
+        "Skyv begge stiftene halvveis inn.",
+        "Вставьте оба штифта наполовину.",
+        "Stecke beide Stifte halb ein."
+      ],
+      "parts": "2780-0:2"
+    },
+    {
+      "text": [
+        "1 × Beam 15L",
+        "1 × Bjelke 15L",
+        "1 × Балка 15L",
+        "1 × Träger 15L"
+      ],
+      "parts": "32278-0:1"
+    },
+    {
+      "text": [
+        "Fit the opposite 15L rail onto the other nine ends. Check both 9L braces still pivot freely.",
+        "Fest den andre 15L-skinnen på de ni endene på motsatt side. Sjekk at begge 9L-stagene kan svinge.",
+        "Поставьте вторую рейку 15L на девять концов с другой стороны. Проверьте подвижность обеих распорок 9L.",
+        "Stecke die zweite 15L-Schiene auf die neun Enden der Gegenseite. Prüfe, ob beide 9L-Streben frei schwenken."
+      ],
+      "parts": "32278-0:1"
+    },
+    {
+      "text": [
+        "Push both pins in halfway.",
+        "Skyv begge stiftene halvveis inn.",
+        "Вставьте оба штифта наполовину.",
+        "Stecke beide Stifte halb ein."
+      ],
+      "parts": "2780-0:2"
+    },
+    {
+      "text": [
+        "Fit the marked hole onto the black pin. Point the cable socket up.",
+        "Sett det merkede hullet på den svarte stiften. La kabelkontakten vende opp.",
+        "Наденьте отмеченное отверстие на чёрный штифт. Направьте разъём вверх.",
+        "Stecke das markierte Loch auf den schwarzen Stift. Die Kabelbuchse zeigt nach oben."
+      ],
+      "parts": "95658-71:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Hold the pulley against the outside of the motor.",
+        "Hold hjulet mot utsiden av motoren.",
+        "Прижмите шкив к внешней стороне мотора.",
+        "Halte die Scheibe außen an den Motor."
+      ],
+      "parts": "4185-71:1"
+    },
+    {
+      "text": [
+        "Stretch the rubber ring into the pulley groove.",
+        "Strekk gummiringen inn i sporet på hjulet.",
+        "Натяните резиновое кольцо на канавку шкива.",
+        "Spanne den Gummiring in die Rille der Scheibe."
+      ],
+      "parts": "2815-0:1"
+    },
+    {
+      "text": [
+        "Slide the axle through the red hub. Stop at the collar.",
+        "Skyv akslingen gjennom det røde navet til kragen stopper den.",
+        "Проденьте ось через красную ступицу до упора.",
+        "Schiebe die Achse bis zum Anschlag durch die rote Nabe."
+      ],
+      "parts": "87083-72:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "1 × Half bush",
+        "1 × Halvhylse",
+        "1 × Полувтулка",
+        "1 × Halbbuchse"
+      ],
+      "parts": "32123a-14:1"
+    },
+    {
+      "text": [
+        "Fit the marked hole onto the black pin. Point the cable socket up.",
+        "Sett det merkede hullet på den svarte stiften. La kabelkontakten vende opp.",
+        "Наденьте отмеченное отверстие на чёрный штифт. Направьте разъём вверх.",
+        "Stecke das markierte Loch auf den schwarzen Stift. Die Kabelbuchse zeigt nach oben."
+      ],
+      "parts": "95658-71:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Hold the pulley against the outside of the motor.",
+        "Hold hjulet mot utsiden av motoren.",
+        "Прижмите шкив к внешней стороне мотора.",
+        "Halte die Scheibe außen an den Motor."
+      ],
+      "parts": "4185-71:1"
+    },
+    {
+      "text": [
+        "Stretch the rubber ring into the pulley groove.",
+        "Strekk gummiringen inn i sporet på hjulet.",
+        "Натяните резиновое кольцо на канавку шкива.",
+        "Spanne den Gummiring in die Rille der Scheibe."
+      ],
+      "parts": "2815-0:1"
+    },
+    {
+      "text": [
+        "Slide the axle through the red hub. Stop at the collar.",
+        "Skyv akslingen gjennom det røde navet til kragen stopper den.",
+        "Проденьте ось через красную ступицу до упора.",
+        "Schiebe die Achse bis zum Anschlag durch die rote Nabe."
+      ],
+      "parts": "87083-72:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Slip the beam into the motor fork. Line it up with the two holes.",
+        "Skyv bjelken inn i motorgaffelen. Rett den inn mot de to hullene.",
+        "Вставьте балку в вилку мотора. Совместите два отверстия.",
+        "Schiebe den Balken in die Motorgabel. Richte ihn an beiden Löchern aus."
+      ],
+      "parts": "32316-0:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Slip the beam into the motor fork. Line it up with the two holes.",
+        "Skyv bjelken inn i motorgaffelen. Rett den inn mot de to hullene.",
+        "Вставьте балку в вилку мотора. Совместите два отверстия.",
+        "Schiebe den Balken in die Motorgabel. Richte ihn an beiden Löchern aus."
+      ],
+      "parts": "32316-0:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Keep the red collar on the side shown.",
+        "Hold den røde kragen på siden som er vist.",
+        "Оставьте красную втулку с показанной стороны.",
+        "Lass die rote Buchse auf der gezeigten Seite."
+      ],
+      "parts": "32054-4:2",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Slide the axle through the fork and the black beam. Both ends should be flush.",
+        "Skyv akslingen gjennom gaffelen og den svarte bjelken. Begge endene skal flukte med sidene.",
+        "Вставьте ось через вилку и чёрную балку. Оба конца должны быть заподлицо с боковыми гранями.",
+        "Schiebe die Achse durch die Gabel und den schwarzen Balken. Beide Enden sollen bündig sein."
+      ],
+      "parts": "4519-71:1"
+    },
+    {
+      "text": [
+        "Slide the axle through the fork and the black beam. Both ends should be flush.",
+        "Skyv akslingen gjennom gaffelen og den svarte bjelken. Begge endene skal flukte med sidene.",
+        "Вставьте ось через вилку и чёрную балку. Оба конца должны быть заподлицо с боковыми гранями.",
+        "Schiebe die Achse durch die Gabel und den schwarzen Balken. Beide Enden sollen bündig sein."
+      ],
+      "parts": "4519-71:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Keep the red collar on the side shown.",
+        "Hold den røde kragen på siden som er vist.",
+        "Оставьте красную втулку с показанной стороны.",
+        "Lass die rote Buchse auf der gezeigten Seite."
+      ],
+      "parts": "32054-4:2",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Keep the red collar on the side shown.",
+        "Hold den røde kragen på siden som er vist.",
+        "Оставьте красную втулку с показанной стороны.",
+        "Lass die rote Buchse auf der gezeigten Seite."
+      ],
+      "parts": "32054-4:2",
+      "detail": 1
+    },
+    {
+      "text": [
+        "35 cm · Left front leg → A\nPlug in the motor only. Leave the other end free.",
+        "35 cm · Venstre forbein → A\nKoble bare til motoren. La den andre enden være løs.",
+        "35 cm · Левая передняя нога → A\nПодключите только мотор. Оставьте второй конец свободным.",
+        "35 cm · Linkes Vorderbein → A\nSchließe nur den Motor an. Lass das andere Ende frei."
+      ],
+      "parts": "11146-0:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "35 cm · Right front leg → D\nPlug in the motor only. Leave the other end free.",
+        "35 cm · Høyre forbein → D\nKoble bare til motoren. La den andre enden være løs.",
+        "35 cm · Правая передняя нога → D\nПодключите только мотор. Оставьте второй конец свободным.",
+        "35 cm · Rechtes Vorderbein → D\nSchließe nur den Motor an. Lass das andere Ende frei."
+      ],
+      "parts": "11146-0:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "50 cm · Head → B\nPlug in the motor only. Leave the other end free.",
+        "50 cm · Hode → B\nKoble bare til motoren. La den andre enden være løs.",
+        "50 cm · Голова → B\nПодключите только мотор. Оставьте второй конец свободным.",
+        "50 cm · Kopf → B\nSchließe nur den Motor an. Lass das andere Ende frei."
+      ],
+      "parts": "11147-0:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Place the EV3 behind the head. Lower both onto the leg frame. Keep the leads outside.",
+        "Sett EV3 bak hodet. Senk begge ned på beinrammen. Hold kablene utenfor.",
+        "Поставьте EV3 за головой. Опустите их на раму ног. Оставьте кабели снаружи.",
+        "Setze den EV3 hinter den Kopf. Senke beide auf das Beingestell. Halte die Kabel außen."
+      ],
+      "parts": "",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Click the free plug into A.",
+        "Sett den løse pluggen i A.",
+        "Вставьте свободный штекер в порт A.",
+        "Stecke das freie Ende in A."
+      ],
+      "parts": "",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Click the free plug into D.",
+        "Sett den løse pluggen i D.",
+        "Вставьте свободный штекер в порт D.",
+        "Stecke das freie Ende in D."
+      ],
+      "parts": "",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Click the free plug into B.",
+        "Sett den løse pluggen i B.",
+        "Вставьте свободный штекер в порт B.",
+        "Stecke das freie Ende in B."
+      ],
+      "parts": "",
+      "detail": 1
+    },
+    {
+      "text": [
+        "25 cm · Touch sensor → 1",
+        "25 cm · Trykksensor → 1",
+        "25 cm · Датчик касания → 1",
+        "25 cm · Berührungssensor → 1"
+      ],
+      "parts": "11145-0:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "25 cm · IR sensor → 4",
+        "25 cm · IR-sensor → 4",
+        "25 cm · ИК-датчик → 4",
+        "25 cm · IR-Sensor → 4"
+      ],
+      "parts": "11145-0:1"
+    },
+    {
+      "text": [
+        "Press the catches. Remove both ends of cable 4.",
+        "Trykk inn låsene. Ta ut begge ender av kabel 4.",
+        "Прижмите защёлки. Отсоедините оба конца кабеля 4.",
+        "Drücke die Rastnasen. Löse beide Enden von Kabel 4."
+      ],
+      "parts": "",
+      "optional": 1
+    },
+    {
+      "text": [
+        "Press the catches. Remove both ends of cable 1.",
+        "Trykk inn låsene. Ta ut begge ender av kabel 1.",
+        "Прижмите защёлки. Отсоедините оба конца кабеля 1.",
+        "Drücke die Rastnasen. Löse beide Enden von Kabel 1."
+      ],
+      "parts": "",
+      "optional": 1
+    },
+    {
+      "text": [
+        "Unplug B at the EV3 only. Lay the lead aside.",
+        "Trekk ut B bare på EV3. Legg kabelen til side.",
+        "Выньте штекер B только из EV3. Отведите кабель в сторону.",
+        "Ziehe B nur am EV3 ab. Lege das Kabel zur Seite."
+      ],
+      "parts": "",
+      "detail": 1,
+      "optional": 1
+    },
+    {
+      "text": [
+        "Unplug D at the EV3 only. Lay the lead aside.",
+        "Trekk ut D bare på EV3. Legg kabelen til side.",
+        "Выньте штекер D только из EV3. Отведите кабель в сторону.",
+        "Ziehe D nur am EV3 ab. Lege das Kabel zur Seite."
+      ],
+      "parts": "",
+      "optional": 1
+    },
+    {
+      "text": [
+        "Unplug A at the EV3 only. Lay the lead aside.",
+        "Trekk ut A bare på EV3. Legg kabelen til side.",
+        "Выньте штекер A только из EV3. Отведите кабель в сторону.",
+        "Ziehe A nur am EV3 ab. Lege das Kabel zur Seite."
+      ],
+      "parts": "",
+      "optional": 1
+    },
+    {
+      "text": [
+        "Support the EV3. Pull the side panel straight off.",
+        "Støtt EV3. Trekk sideplaten rett av.",
+        "Придерживайте EV3. Снимите боковую панель.",
+        "Stütze den EV3. Ziehe die Seitenplatte gerade ab."
+      ],
+      "parts": "",
+      "optional": 1
+    },
+    {
+      "text": [
+        "Support the EV3. Pull the side panel straight off.",
+        "Støtt EV3. Trekk sideplaten rett av.",
+        "Придерживайте EV3. Снимите боковую панель.",
+        "Stütze den EV3. Ziehe die Seitenplatte gerade ab."
+      ],
+      "parts": "",
+      "optional": 1
+    },
+    {
+      "text": [
+        "Lift the EV3 straight off the pins.",
+        "Løft EV3 rett opp fra stiftene.",
+        "Снимите EV3 со штифтов движением вверх.",
+        "Hebe den EV3 gerade von den Stiften ab."
+      ],
+      "parts": "",
+      "detail": 1,
+      "optional": 1
+    },
+    {
+      "text": [
+        "Squeeze both tabs. Lift off the AA lid.",
+        "Klem inn begge låsene. Løft av AA-lokket.",
+        "Сожмите обе защёлки. Снимите крышку отсека AA.",
+        "Drücke beide Laschen zusammen. Hebe den Batteriedeckel ab."
+      ],
+      "parts": "",
+      "optional": 1
+    },
+    {
+      "text": [
+        "Take out all six cells.",
+        "Ta ut alle seks batteriene.",
+        "Выньте все шесть батареек.",
+        "Nimm alle sechs Batterien heraus."
+      ],
+      "parts": "",
+      "optional": 1
+    },
+    {
+      "text": [
+        "Match the + and − ends as shown.",
+        "Snu + og − som vist.",
+        "Совместите полюса + и − по рисунку.",
+        "Achte auf + und − wie im Bild."
+      ],
+      "parts": "",
+      "optional": 1
+    },
+    {
+      "text": [
+        "Clip the lid shut. Put everything back in reverse order.",
+        "Klikk lokket på plass. Sett alt tilbake i omvendt rekkefølge.",
+        "Защёлкните крышку. Соберите всё в обратном порядке.",
+        "Raste den Deckel ein. Baue alles in umgekehrter Reihenfolge zusammen."
+      ],
+      "parts": "",
+      "optional": 1
+    }
+  ]
+}
