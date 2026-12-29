@@ -1864,7 +1864,7 @@ Practise on a plastic or hard-boiled egg.
 
 1. Halte ein Plastik- oder hart gekochtes Ei zwischen die Schalen, 50 bis 57 mm lang.
 2. Drehe den Knopf zurück, bis das Ei nicht mehr wackelt, dann stopp.
-3. Quetsche nie die Schale.
+3. Quetsche nie die Eierschale.
 
 ### 84 / 87
 
@@ -1916,7 +1916,7 @@ Practise on a plastic or hard-boiled egg.
 **DE**
 
 1. Drehe den Arm von Hand, bis der Filzstift senkrecht über der Mitte des Eis steht.
-2. Schiebe den Filzstift nach unten, bis die Spitze die Schale gerade berührt.
+2. Schiebe den Filzstift nach unten, bis die Spitze die Eierschale gerade berührt.
 
 ### 86 / 87
 
@@ -1973,3 +1973,5 @@ Practise on a plastic or hard-boiled egg.
 1. Wähle mit der linken und rechten Taste ein Muster.
 2. Drücke die mittlere Taste, um es zu zeichnen.
 3. Zum Abbrechen halte die untere Taste gedrückt. Drücke Zurück nur, wenn der Filzstift oben ist.
+
+**Model files · Modellfiler · Файлы модели · Modelldateien** · [patterns.py](patterns.py) · [PATTERNS.md](PATTERNS.md)
