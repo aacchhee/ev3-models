@@ -14,7 +14,6 @@ MODELS = {
     "nxt-driving-base": ("NXT Driving Base", "NXTBase.pdf", "Muhannad Al-Khodari, roboticarena.net", [-.82,-.65,1]),
     "simple-sugo": ("Simple SuGo Bot", "EV3SuGo.pdf", "Phil Malone, GEARS", [-.81,-.68,1]),
     "sambot": ("SamBot", "SamBot.pdf", "Anderson Harayashiki Moreira", [-.8,-.52,1]),
-    "im-possible-too": ("I'm Possible Too", "impossible-too.pdf", "Stu Nicholls", [-.92,-.57,1]),
     "cor3": ("COR3", "COR3.pdf", "Michael Buss Andersen", [.85,-.57,1]),
     "homi3": ("HOMI3", "HOMI.pdf", "Markus Böge, Team SAPfinity", [.95,-.55,1]),
     "quadcopter": ("Quadcopter", "Quadcopter.pdf", "Sanjay Seshan & Arvind Seshan", [-1,-1.25,-.55]),
