@@ -135,3 +135,8 @@ Source · [Ralph Hempel](https://www.lego.com/cdn/product-assets/product.bi.addi
 [Step 117](guide/117.webp)
 [Step 118](guide/118.webp)
 [Step 119](guide/119.webp)
+[Step 120](guide/120.webp)
+[Step 121](guide/121.webp)
+[Step 122](guide/122.webp)
+[Step 123](guide/123.webp)
+[Step 124](guide/124.webp)

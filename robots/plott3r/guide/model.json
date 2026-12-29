@@ -1,6 +1,14 @@
 {
  "designer": "Ralph Hempel",
  "credit": "Ralph Hempel · LEGO",
+ "extra": [
+  [
+   "Change the batteries",
+   "Bytt batterier",
+   "Замена батареек",
+   "Batterien wechseln"
+  ]
+ ],
  "steps": [
   {
    "text": [
@@ -604,7 +612,8 @@
     "Вставьте ось 3L в красную ступицу.\nОсь выступает наружу на длину одного отверстия.",
     "Schiebe eine 3L-Achse in die rote Nabe.\nSie ragt ein Loch weit heraus."
    ],
-   "parts": "4519-71:1"
+   "parts": "4519-71:1",
+   "detail": 1
   },
   {
    "text": [
@@ -1114,6 +1123,56 @@
    ],
    "parts": "",
    "detail": 1
+  },
+  {
+   "text": [
+    "Follow these steps only to change AA batteries.\nThe rechargeable battery is charged in the finished robot.\nSwitch off the EV3, all cables stay plugged in.\nPull the pen straight up and take out the paper.",
+    "Følg disse trinnene bare når du skal bytte AA-batterier.\nDet oppladbare batteriet lades i den ferdige roboten.\nSlå av EV3, alle kablene blir sittende.\nTrekk tusjen rett opp og ta ut papiret.",
+    "Эти шаги нужны только для замены батареек AA.\nАккумулятор заряжается прямо в готовом роботе.\nВыключите EV3, все кабели остаются подключёнными.\nВытяните фломастер прямо вверх и уберите бумагу.",
+    "Folge diesen Schritten nur, um AA-Batterien zu wechseln.\nDer Akku wird im fertigen Roboter geladen.\nSchalte den EV3 aus, alle Kabel bleiben stecken.\nZiehe den Stift gerade nach oben heraus und nimm das Papier heraus."
+   ],
+   "parts": "",
+   "optional": 1
+  },
+  {
+   "text": [
+    "Turn the side without gears towards you.\nUnsnap the end of the short link from the ball of the crank, straight up.",
+    "Snu siden uten tannhjul mot deg.\nLøft enden av det korte staget rett opp av kulen på sveiven.",
+    "Поверните робота стороной без шестерён к себе.\nСнимите конец короткой тяги с шарика кривошипа, потянув прямо вверх.",
+    "Drehe die Seite ohne Zahnräder zu dir.\nZiehe das Ende der kurzen Stange gerade nach oben von der Kugel der Kurbel."
+   ],
+   "parts": "",
+   "optional": 1
+  },
+  {
+   "text": [
+    "Lift the pen carriage with its link straight up off the red beams.\nNothing else holds it.",
+    "Løft pennevognen med staget rett opp fra de røde bjelkene.\nIngenting annet holder den.",
+    "Снимите каретку вместе с тягой с красных балок прямо вверх.\nБольше её ничего не держит.",
+    "Hebe den Stiftschlitten mit seiner Stange gerade von den roten Trägern ab.\nSonst hält ihn nichts."
+   ],
+   "parts": "",
+   "optional": 1
+  },
+  {
+   "text": [
+    "Tip the robot onto its gear side, so that the EV3 is on top, and hold it.\nNow the battery lid faces you.\nOpen it and put in six new AA batteries, or the rechargeable battery.\nClose it.",
+    "Vipp roboten over på siden med tannhjulene, slik at EV3 er øverst, og hold den.\nNå vender batterilokket mot deg.\nÅpne det, og sett i seks nye AA-batterier eller det oppladbare batteriet.\nLukk igjen.",
+    "Положите робота на сторону с шестернями, чтобы EV3 был сверху, и придерживайте его.\nТеперь крышка батарейного отсека обращена к вам.\nОткройте её и вставьте шесть новых батареек AA или аккумулятор.\nЗакройте отсек.",
+    "Kippe den Roboter auf die Seite mit den Zahnrädern, sodass der EV3 oben ist, und halte ihn fest.\nJetzt zeigt der Batteriedeckel zu dir.\nÖffne ihn und setze sechs neue AA-Batterien oder den Akku ein.\nSchließe das Fach."
+   ],
+   "parts": "",
+   "optional": 1
+  },
+  {
+   "text": [
+    "Put everything back in reverse order.\nStand the robot on its feet.\nSet the carriage on the red beams and snap the link onto the crank, as in step 109.\nSlide in the paper and set the pen as in step 118.",
+    "Sett alt på plass igjen i omvendt rekkefølge.\nStill roboten på beina.\nSett vognen på de røde bjelkene og klikk staget på sveiven, som i trinn 109.\nSkyv inn papiret og still tusjen som i trinn 118.",
+    "Соберите всё в обратном порядке.\nПоставьте робота на ноги.\nПоставьте каретку на красные балки и защёлкните тягу на кривошипе, как в шаге 109.\nВставьте бумагу и отрегулируйте фломастер, как в шаге 118.",
+    "Setze alles in umgekehrter Reihenfolge wieder zusammen.\nStelle den Roboter auf die Füße.\nSetze den Schlitten auf die roten Träger und raste die Stange auf der Kurbel ein, wie in Schritt 109.\nSchiebe das Papier ein und stelle den Stift ein wie in Schritt 118."
+   ],
+   "parts": "",
+   "optional": 1
   }
  ]
 }

@@ -109,7 +109,7 @@ def generate(robot, tmp, library, check, draft=None, only=()):
     # a round one from its rings or a straight one, such as a strip of paper, from two corners,
     # wherever the part before that step shows. It is in no count and not in model.ldr. PULL can name it.
     props = source.get("PROPS", {})
-    # GONE = [(112, 116, ids)] leaves parts out of the pictures of these steps. OFF = {110} turns the arrows of PULL
+    # GONE = [(112, 116, ids)] leaves parts and PROPS out of the pictures of these steps. OFF = {110} turns the arrows of PULL
     # around, away from the robot. Both are for steps at the end that take the model apart, such as to change the
     # batteries. BARE = {110} leaves out the second arrows on the far side of the parts that come off.
     # EXTRA = [(109, titles)] gives the steps from there on a section of their own on the website.
@@ -202,7 +202,8 @@ def generate(robot, tmp, library, check, draft=None, only=()):
         n = int(re.match(r"\d+",label)[0])
         faint, vivid = [], []
         for prop,(step,colour,pos,_) in props.items():
-            if n >= step and starts[step-1] in order:
+            if n >= step and starts[step-1] in order and not any(
+                    prop in ids for since,until,ids in gone if since <= n <= until):
                 ways = [way for ids,way in pulls.get(label,[]) if prop in ids]
                 row = [prop,colour,[sum(v) for v in zip(pos,*ways)],[1,0,0,0,1,0,0,0,1]]
                 (vivid if ways or n == step else faint).append(row)
