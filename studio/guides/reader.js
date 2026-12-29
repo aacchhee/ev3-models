@@ -506,20 +506,22 @@ function printSheet() {
   const about=!el('about').hidden;
   if (el('detail').hidden || el('instructions').hidden || !paging && !about && el('workshop').hidden) return;
   const module=el('module'), steps=el('stepNumber');
+  // On the screen the mark of a guide stands beside its name. A printed step or page gets it in the head, the overview
+  // with its facts. The warning of a guide that is not checked goes on both.
   const head=box('printHead',
     node('h1',el('title').textContent+(module.hidden ? '' : ' · '+module.selectedOptions[0].text)),
+    !about && versionMark(version,true),
     node('b',about ? t('about') : paging ? t('page')+' '+current+' / '+pagesFor(section).length : steps.selectedOptions[0].text));
+  const warning=!el('unchecked').hidden && paper(el('unchecked'));
+  if (warning) warning.className='warning';
   const figure=box('printFigure'), words=box('printWords');
   if (about) {
     const [picture]=el('portrait').children;
     if (picture) figure.append(box('printPicture',paper(picture.firstElementChild)));
     const facts=paper(el('facts'));
     words.append(paper(el('summary')),facts);
-    // On the screen the mark of a guide that is not checked stands beside its name. Paper gets it with the facts.
-    if (!el('unchecked').hidden) {
+    if (warning) {
       facts.append(versionMark(version,true));
-      const warning=paper(el('unchecked'));
-      warning.className='warning';
       words.append(warning);
     }
     if (!el('shortNotes').hidden) words.append(paper(el('shortNotes')));
@@ -551,7 +553,7 @@ function printSheet() {
   const last=paging ? current===pagesFor(section).length : !about && steps.selectedIndex===Number(steps.dataset.built)-1;
   if (last && !el('guideWiring').hidden)
     words.append(box('printPorts',node('h2',el('wiring').textContent),paper(el('ports'))));
-  const sheet=box('',head,box('printMain',figure,words),printCredits());
+  const sheet=box('',head,!about && warning,box('printMain',figure,words),printCredits());
   sheet.id='printSheet';
   document.body.append(sheet);
 }
