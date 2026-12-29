@@ -143,8 +143,12 @@ def check_leads(names, plan, parts, solids, shell):
               f"{edge:.1f} mm on edge, {gap:.1f} mm from the parts")
 
 
-def routed(rows, names):
-    return rows + [[f"cord-{name}", 0] for name in names]
+def routed(rows, names, routes=None):
+    def colour(name):
+        route = (routes or {}).get(name)
+        return route.get("colour", 0) if isinstance(route, dict) else 0
+
+    return rows + [[f"cord-{name}", colour(name)] for name in names]
 
 
 def annotate(pixels, labels):

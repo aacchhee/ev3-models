@@ -57,6 +57,17 @@ class StepPlan(TestCase):
         split["steps"][at:at+2] = [original]
         self.assertEqual(resolve(split, set(self.rows)), self.frames)
 
+    def test_partial_axle(self):
+        common = {"eye": [1, -1, 1], "text": [["Fit the axle."]] * 4}
+        start = dict(common, id="start", refs=[1], chapter=["Axle"] * 4, stay=[[[1], [0, 0, 50]]])
+        finish = dict(common, id="finish", refs=[], back=[[[1], [0, 0, 50]]])
+        plan = {"format": "lessons", "steps": [start, finish]}
+        self.assertEqual(resolve(plan, {1})[-1].assembled, [1])
+        for steps in ([start], [dict(start, stay=[]), finish],
+                      [start, dict(finish, back=[[[1], [0, 0]]])]):
+            with self.assertRaises(ValueError):
+                resolve(dict(plan, steps=steps), {1})
+
     def test_invalid_references(self):
         for key, value in (("id", "drive-motors"), ("join", [111]), ("refs", [129, 129, 131]),
                            ("refs", [129, 130, 300]), ("pull", []), ("text", [[], [], [], []])):
