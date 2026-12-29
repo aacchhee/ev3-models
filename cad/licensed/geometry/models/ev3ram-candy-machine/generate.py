@@ -161,7 +161,7 @@ def pegs(design):
 
 PLACED = 0  # The first rows of a step are parts from earlier steps.
 # Here a hole or a pin end would cover an arrowhead, so the plan places the arrows in the open gaps.
-OPEN_GAPS = {'fit-1', 'fit-268'}
+OPEN_GAPS = {'fit-1', 'fit-108', 'fit-229', 'fit-238', 'fit-247', 'fit-268', 'fit-277'}
 PLANNED = False
 
 
