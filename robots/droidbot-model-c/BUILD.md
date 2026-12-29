@@ -124,19 +124,27 @@ Baue das Fahrgestell ohne Aufsatz. Manche Nahansichten blenden frühere Teile un
 
 **EN**
 
-1. Stand both motors with their red hubs facing out.
+1. Stand the large motors with their red hubs facing out.
+2. Lay the middle of a 35 cm cable flat between them, one plug in front and one behind.
+3. Press the motors onto the pins without trapping cable 4.
 
 **NB**
 
-1. Sett begge motorene med de røde navene fra hverandre.
+1. Sett de store motorene med de røde navene utover.
+2. Legg midten av en 35 cm kabel flatt mellom dem, med én plugg foran og én bak.
+3. Trykk motorene på pinnene uten å klemme kabel 4.
 
 **RU**
 
-1. Поставьте моторы красными ступицами наружу.
+1. Поставьте большие моторы красными ступицами наружу.
+2. Проложите середину кабеля 35 см плашмя между ними, один штекер спереди, другой сзади.
+3. Наденьте моторы на штифты, не зажав кабель 4.
 
 **DE**
 
-1. Stelle die Motoren mit den roten Naben nach außen auf.
+1. Stelle die großen Motoren mit den roten Naben nach außen auf.
+2. Lege die Mitte eines 35-cm-Kabels flach dazwischen, einen Stecker vorn und einen hinten.
+3. Drücke die Motoren auf die Stifte, ohne Kabel 4 einzuklemmen.
 
 ### 7 / 198
 
@@ -304,19 +312,23 @@ Baue das Fahrgestell ohne Aufsatz. Manche Nahansichten blenden frühere Teile un
 
 **EN**
 
-1. Push all four black pins into the EV3 together.
+1. Keep the rear plug of cable 4 above the EV3.
+2. Push all four black pins into the EV3 together.
 
 **NB**
 
-1. Trykk alle fire svarte pinnene inn i EV3-en samtidig.
+1. Hold den bakre pluggen på kabel 4 over EV3-en.
+2. Trykk alle fire svarte pinnene inn i EV3-en samtidig.
 
 **RU**
 
-1. Вставьте все четыре чёрных штифта в блок EV3 одновременно.
+1. Держите задний штекер кабеля 4 над блоком EV3.
+2. Вставьте все четыре чёрных штифта в блок EV3 одновременно.
 
 **DE**
 
-1. Drücke alle vier schwarzen Stifte zusammen in den EV3.
+1. Halte den hinteren Stecker von Kabel 4 über dem EV3.
+2. Drücke alle vier schwarzen Stifte zusammen in den EV3.
 
 ### 16 / 198
 
@@ -1212,19 +1224,19 @@ Baue das Fahrgestell ohne Aufsatz. Manche Nahansichten blenden frühere Teile un
 
 **EN**
 
-1. Push the grey block onto the blue pin.
+1. Push the grey block onto both blue pins.
 
 **NB**
 
-1. Trykk den grå klossen på den blå pinnen.
+1. Trykk den grå klossen på begge de blå pinnene.
 
 **RU**
 
-1. Наденьте серый блок на синий штифт.
+1. Наденьте серый блок на оба синих штифта.
 
 **DE**
 
-1. Drücke den grauen Block auf den blauen Stift.
+1. Drücke den grauen Block auf beide blauen Stifte.
 
 ### 61 / 198
 
@@ -1336,19 +1348,19 @@ Baue das Fahrgestell ohne Aufsatz. Manche Nahansichten blenden frühere Teile un
 
 **EN**
 
-1. Push the grey block onto the blue pin.
+1. Push the grey block onto both blue pins.
 
 **NB**
 
-1. Trykk den grå klossen på den blå pinnen.
+1. Trykk den grå klossen på begge de blå pinnene.
 
 **RU**
 
-1. Наденьте серый блок на синий штифт.
+1. Наденьте серый блок на оба синих штифта.
 
 **DE**
 
-1. Drücke den grauen Block auf den blauen Stift.
+1. Drücke den grauen Block auf beide blauen Stifte.
 
 ### 67 / 198
 
@@ -2372,19 +2384,23 @@ Baue das Fahrgestell ohne Aufsatz. Manche Nahansichten blenden frühere Teile un
 
 **EN**
 
-1. Slide the frame over the arm one hole high. Lower it onto the rail.
+1. Slide the frame over the arm one hole high.
+2. Lower it onto the rail.
 
 **NB**
 
-1. Skyv rammen over armen ett hull høyere. Senk den på skinnen.
+1. Skyv rammen over armen ett hull høyere.
+2. Senk den på skinnen.
 
 **RU**
 
-1. Надвиньте рамку на рычаг на одно отверстие выше. Опустите на балку.
+1. Надвиньте рамку на рычаг на одно отверстие выше.
+2. Опустите на балку.
 
 **DE**
 
-1. Schiebe den Rahmen ein Loch höher über den Arm. Drücke ihn auf die Schiene.
+1. Schiebe den Rahmen ein Loch höher über den Arm.
+2. Drücke ihn auf die Schiene.
 
 ### 118 / 198
 
@@ -2512,19 +2528,23 @@ Baue das Fahrgestell ohne Aufsatz. Manche Nahansichten blenden frühere Teile un
 
 **EN**
 
-1. Slide the frame over the arm one hole high. Lower it onto the rail.
+1. Slide the frame over the arm one hole high.
+2. Lower it onto the rail.
 
 **NB**
 
-1. Skyv rammen over armen ett hull høyere. Senk den på skinnen.
+1. Skyv rammen over armen ett hull høyere.
+2. Senk den på skinnen.
 
 **RU**
 
-1. Надвиньте рамку на рычаг на одно отверстие выше. Опустите на балку.
+1. Надвиньте рамку на рычаг на одно отверстие выше.
+2. Опустите на балку.
 
 **DE**
 
-1. Schiebe den Rahmen ein Loch höher über den Arm. Drücke ihn auf die Schiene.
+1. Schiebe den Rahmen ein Loch höher über den Arm.
+2. Drücke ihn auf die Schiene.
 
 ### 125 / 198
 
@@ -2693,18 +2713,22 @@ Baue das Fahrgestell ohne Aufsatz. Manche Nahansichten blenden frühere Teile un
 **EN**
 
 1. Hold the grey block over the motor holes.
+2. The pins in step 134 will hold it.
 
 **NB**
 
 1. Hold den grå klossen over motorhullene.
+2. Pinnene i trinn 134 holder den på plass.
 
 **RU**
 
 1. Совместите серый блок с отверстиями мотора.
+2. Штифты на шаге 134 закрепят его.
 
 **DE**
 
 1. Halte den grauen Block über die Motorlöcher.
+2. Die Stifte in Schritt 134 halten ihn fest.
 
 ### 134 / 198
 
@@ -2733,18 +2757,22 @@ Baue das Fahrgestell ohne Aufsatz. Manche Nahansichten blenden frühere Teile un
 **EN**
 
 1. Hold the grey block over the motor holes.
+2. The pins in step 136 will hold it.
 
 **NB**
 
 1. Hold den grå klossen over motorhullene.
+2. Pinnene i trinn 136 holder den på plass.
 
 **RU**
 
 1. Совместите серый блок с отверстиями мотора.
+2. Штифты на шаге 136 закрепят его.
 
 **DE**
 
 1. Halte den grauen Block über die Motorlöcher.
+2. Die Stifte in Schritt 136 halten ihn fest.
 
 ### 136 / 198
 
@@ -2923,7 +2951,7 @@ Baue das Fahrgestell ohne Aufsatz. Manche Nahansichten blenden frühere Teile un
 **RU**
 
 1. Вместо серой балки на пять отверстий возьмите синюю на три.
-2. Уберите задний чёрный штифт для штекера.
+2. Дополнительный задний штифт не нужен, здесь будет штекер.
 
 **DE**
 
@@ -2937,22 +2965,26 @@ Baue das Fahrgestell ohne Aufsatz. Manche Nahansichten blenden frühere Teile un
 **EN**
 
 1. Swing the foot forward two holes.
-2. Start the top pin. Gently pull the foot down as you swing it back past the plug.
+2. Start the top pin.
+3. Gently pull the foot down as you swing it back past the plug.
 
 **NB**
 
 1. Sving foten to hull fram.
-2. Sett inn den øverste pinnen litt. Trekk foten forsiktig ned mens du svinger den tilbake forbi pluggen.
+2. Sett inn den øverste pinnen litt.
+3. Trekk foten forsiktig ned mens du svinger den tilbake forbi pluggen.
 
 **RU**
 
 1. Отведите низ на два отверстия вперёд.
-2. Слегка вставьте верхний штифт. Осторожно тяните низ стойки вниз и поверните её обратно мимо штекера.
+2. Слегка вставьте верхний штифт.
+3. Осторожно тяните низ стойки вниз и поверните её обратно мимо штекера.
 
 **DE**
 
 1. Schwenke den Fuß zwei Löcher vor.
-2. Stecke den oberen Stift leicht ein. Ziehe den Fuß beim Zurückschwenken am Stecker vorbei vorsichtig nach unten.
+2. Stecke den oberen Stift leicht ein.
+3. Ziehe den Fuß beim Zurückschwenken am Stecker vorbei vorsichtig nach unten.
 
 ### 146 / 198
 
@@ -3291,7 +3323,7 @@ Baue das Fahrgestell ohne Aufsatz. Manche Nahansichten blenden frühere Teile un
 **RU**
 
 1. Вместо серой балки на пять отверстий возьмите синюю на три.
-2. Уберите задний чёрный штифт для штекера.
+2. Дополнительный задний штифт не нужен, здесь будет штекер.
 
 **DE**
 
@@ -3305,22 +3337,26 @@ Baue das Fahrgestell ohne Aufsatz. Manche Nahansichten blenden frühere Teile un
 **EN**
 
 1. Swing the foot forward two holes.
-2. Start the top pin. Gently pull the foot down as you swing it back past the plug.
+2. Start the top pin.
+3. Gently pull the foot down as you swing it back past the plug.
 
 **NB**
 
 1. Sving foten to hull fram.
-2. Sett inn den øverste pinnen litt. Trekk foten forsiktig ned mens du svinger den tilbake forbi pluggen.
+2. Sett inn den øverste pinnen litt.
+3. Trekk foten forsiktig ned mens du svinger den tilbake forbi pluggen.
 
 **RU**
 
 1. Отведите низ на два отверстия вперёд.
-2. Слегка вставьте верхний штифт. Осторожно тяните низ стойки вниз и поверните её обратно мимо штекера.
+2. Слегка вставьте верхний штифт.
+3. Осторожно тяните низ стойки вниз и поверните её обратно мимо штекера.
 
 **DE**
 
 1. Schwenke den Fuß zwei Löcher vor.
-2. Stecke den oberen Stift leicht ein. Ziehe den Fuß beim Zurückschwenken am Stecker vorbei vorsichtig nach unten.
+2. Stecke den oberen Stift leicht ein.
+3. Ziehe den Fuß beim Zurückschwenken am Stecker vorbei vorsichtig nach unten.
 
 ### 164 / 198
 
@@ -3368,19 +3404,23 @@ Baue das Fahrgestell ohne Aufsatz. Manche Nahansichten blenden frühere Teile un
 
 **EN**
 
-1. Plug in 35 cm. Mark both ends 4.
+1. Find the front plug of cable 4 from step 6.
+2. Plug it into the touch sensor.
 
 **NB**
 
-1. Koble til 35 cm. Merk begge endene 4.
+1. Finn den fremre pluggen på kabel 4 fra trinn 6.
+2. Sett den i trykksensoren.
 
 **RU**
 
-1. Подключите кабель 35 см. Пометьте оба конца цифрой 4.
+1. Найдите передний штекер кабеля 4 из шага 6.
+2. Вставьте его в датчик касания.
 
 **DE**
 
-1. Stecke 35 cm ein. Markiere beide Enden mit 4.
+1. Suche den vorderen Stecker von Kabel 4 aus Schritt 6.
+2. Stecke ihn in den Berührungssensor.
 
 ### 167 / 198
 
@@ -3549,18 +3589,22 @@ Baue das Fahrgestell ohne Aufsatz. Manche Nahansichten blenden frühere Teile un
 **EN**
 
 1. Hold these blocks one hole apart between the uprights.
+2. The axle in step 176 will hold them.
 
 **NB**
 
 1. Hold klossene ett hull fra hverandre mellom stolpene.
+2. Akslingen i trinn 176 holder dem på plass.
 
 **RU**
 
 1. Держите блоки между стойками с зазором в одно отверстие.
+2. Ось на шаге 176 закрепит их.
 
 **DE**
 
 1. Halte die Blöcke mit einem Loch Abstand zwischen die Stützen.
+2. Die Achse in Schritt 176 hält sie fest.
 
 ### 176 / 198
 
@@ -3588,23 +3632,27 @@ Baue das Fahrgestell ohne Aufsatz. Manche Nahansichten blenden frühere Teile un
 
 **EN**
 
-1. Feed cable 4 up between the large motors.
-2. Bring the nose in from the front one hole high. Lower onto all five tips.
+1. Slide the nose in from the front one hole high.
+2. Draw the slack in cable 4 back between the motors.
+3. Lower the nose onto all five tips.
 
 **NB**
 
-1. Før kabel 4 opp mellom de store motorene.
-2. Før fronten inn ett hull høyere. Senk den på alle fem tappene.
+1. Skyv fronten inn forfra ett hull høyere.
+2. Trekk den løse delen av kabel 4 bakover mellom motorene.
+3. Senk fronten ned på alle fem tappene.
 
 **RU**
 
-1. Проведите кабель 4 вверх между большими моторами.
-2. Подведите узел спереди на отверстие выше. Опустите на пять штифтов.
+1. Подведите переднюю часть спереди на одно отверстие выше.
+2. Подтяните свободную часть кабеля 4 назад между моторами.
+3. Опустите переднюю часть на все пять выступов.
 
 **DE**
 
-1. Führe Kabel 4 zwischen den großen Motoren nach oben.
-2. Führe die Front ein Loch höher heran. Senke sie auf alle fünf Stifte.
+1. Schiebe den Vorbau von vorn ein Loch höher heran.
+2. Ziehe die lose Kabellänge von Kabel 4 zwischen den Motoren nach hinten.
+3. Senke den Vorbau auf alle fünf Zapfen.
 
 ### 178 / 198
 
@@ -3916,19 +3964,23 @@ Baue das Fahrgestell ohne Aufsatz. Manche Nahansichten blenden frühere Teile un
 
 **EN**
 
-1. Connect the bumper lead to 4. Keep it flat between the motors.
+1. Connect the free end of cable 4 to port 4.
+2. Check that the cable lies flat between the motors.
 
 **NB**
 
-1. Koble støtfangerkabelen til 4. Legg den flatt mellom motorene.
+1. Sett den ledige enden av kabel 4 i port 4.
+2. Sjekk at kabelen ligger flatt mellom motorene.
 
 **RU**
 
-1. Подключите бампер к порту 4. Расправьте кабель между моторами.
+1. Вставьте свободный конец кабеля 4 в порт 4.
+2. Проверьте, что кабель лежит плашмя между моторами.
 
 **DE**
 
-1. Stecke das Kabel der Stoßstange in 4. Lege es flach zwischen die Motoren.
+1. Stecke das freie Ende von Kabel 4 in Anschluss 4.
+2. Prüfe, ob das Kabel flach zwischen den Motoren liegt.
 
 ### 194 / 198
 
@@ -4016,20 +4068,24 @@ Baue das Fahrgestell ohne Aufsatz. Manche Nahansichten blenden frühere Teile un
 
 **EN**
 
-1. Open dock.py in Brick Studio. Put a light box 5 cm ahead.
-2. Leave the red sockets empty and press the centre button.
+1. Place a light box 5 cm in front of the bumper.
+2. Start dock.py on the real EV3 with both red sockets empty.
+3. Tap the centre button at “Press center”.
 
 **NB**
 
-1. Åpne dock.py i Brick Studio. Sett en lett eske 5 cm foran.
-2. La de røde uttakene stå tomme og trykk på midtknappen.
+1. Sett en lett eske 5 cm foran støtfangeren.
+2. Start dock.py på den ekte EV3-en med begge de røde uttakene tomme.
+3. Trykk kort på midtknappen når du ser «Press center».
 
 **RU**
 
-1. Откройте dock.py в Brick Studio. Поставьте лёгкую коробку в 5 см впереди.
-2. Оставьте красные гнёзда пустыми и нажмите центральную кнопку.
+1. Поставьте лёгкую коробку в 5 см перед бампером.
+2. Запустите dock.py на настоящем EV3 с пустыми красными гнёздами.
+3. При надписи «Press center» коротко нажмите центральную кнопку.
 
 **DE**
 
-1. Öffne dock.py in Brick Studio. Stelle einen leichten Karton 5 cm vor den Roboter.
-2. Lass die roten Aufnahmen frei und drücke die Mitteltaste.
+1. Stelle einen leichten Karton 5 cm vor die Stoßstange.
+2. Starte dock.py auf dem echten EV3 mit leeren roten Aufnahmen.
+3. Drücke bei „Press center“ kurz die Mitteltaste.

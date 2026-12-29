@@ -1,18 +1,17 @@
 from studio import classroom, ClassroomRobot
 
 
-LEFT_WHEEL = "B"
-RIGHT_WHEEL = "C"
-LEFT_SOCKET = "D"
-RIGHT_SOCKET = "A"
-LEFT_FLOOR = 1
-RIGHT_FLOOR = 3
-GYRO = 2
-BUMPER = 4
-
-
 @classroom
 def lesson(robot: ClassroomRobot):
+    LEFT_WHEEL = "B"
+    RIGHT_WHEEL = "C"
+    LEFT_SOCKET = "D"
+    RIGHT_SOCKET = "A"
+    LEFT_FLOOR = 1
+    RIGHT_FLOOR = 3
+    GYRO = 2
+    BUMPER = 4
+
     # Put both wheels on the floor with the bumper facing a cardboard box.
     # Leave the two red tool sockets empty.
     robot.wheels(LEFT_WHEEL, RIGHT_WHEEL)

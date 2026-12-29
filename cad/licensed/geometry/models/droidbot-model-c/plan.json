@@ -255,16 +255,24 @@
    ],
    "text": [
     [
-     "Stand both motors with their red hubs facing out."
+     "Stand the large motors with their red hubs facing out.",
+     "Lay the middle of a 35 cm cable flat between them, one plug in front and one behind.",
+     "Press the motors onto the pins without trapping cable 4."
     ],
     [
-     "Sett begge motorene med de røde navene fra hverandre."
+     "Sett de store motorene med de røde navene utover.",
+     "Legg midten av en 35 cm kabel flatt mellom dem, med én plugg foran og én bak.",
+     "Trykk motorene på pinnene uten å klemme kabel 4."
     ],
     [
-     "Поставьте моторы красными ступицами наружу."
+     "Поставьте большие моторы красными ступицами наружу.",
+     "Проложите середину кабеля 35 см плашмя между ними, один штекер спереди, другой сзади.",
+     "Наденьте моторы на штифты, не зажав кабель 4."
     ],
     [
-     "Stelle die Motoren mit den roten Naben nach außen auf."
+     "Stelle die großen Motoren mit den roten Naben nach außen auf.",
+     "Lege die Mitte eines 35-cm-Kabels flach dazwischen, einen Stecker vorn und einen hinten.",
+     "Drücke die Motoren auf die Stifte, ohne Kabel 4 einzuklemmen."
     ]
    ],
    "only": [
@@ -653,15 +661,19 @@
    "refs": [],
    "text": [
     [
+     "Keep the rear plug of cable 4 above the EV3.",
      "Push all four black pins into the EV3 together."
     ],
     [
+     "Hold den bakre pluggen på kabel 4 over EV3-en.",
      "Trykk alle fire svarte pinnene inn i EV3-en samtidig."
     ],
     [
+     "Держите задний штекер кабеля 4 над блоком EV3.",
      "Вставьте все четыре чёрных штифта в блок EV3 одновременно."
     ],
     [
+     "Halte den hinteren Stecker von Kabel 4 über dem EV3.",
      "Drücke alle vier schwarzen Stifte zusammen in den EV3."
     ]
    ],
@@ -2894,16 +2906,16 @@
    ],
    "text": [
     [
-     "Push the grey block onto the blue pin."
+     "Push the grey block onto both blue pins."
     ],
     [
-     "Trykk den grå klossen på den blå pinnen."
+     "Trykk den grå klossen på begge de blå pinnene."
     ],
     [
-     "Наденьте серый блок на синий штифт."
+     "Наденьте серый блок на оба синих штифта."
     ],
     [
-     "Drücke den grauen Block auf den blauen Stift."
+     "Drücke den grauen Block auf beide blauen Stifte."
     ]
    ],
    "only": [
@@ -2927,7 +2939,7 @@
    "eye": [
     1,
     -0.45,
-    0.65
+    -0.65
    ]
   },
   {
@@ -3183,16 +3195,16 @@
    ],
    "text": [
     [
-     "Push the grey block onto the blue pin."
+     "Push the grey block onto both blue pins."
     ],
     [
-     "Trykk den grå klossen på den blå pinnen."
+     "Trykk den grå klossen på begge de blå pinnene."
     ],
     [
-     "Наденьте серый блок на синий штифт."
+     "Наденьте серый блок на оба синих штифта."
     ],
     [
-     "Drücke den grauen Block auf den blauen Stift."
+     "Drücke den grauen Block auf beide blauen Stifte."
     ]
    ],
    "only": [
@@ -4913,7 +4925,7 @@
      ],
      [
       0,
-      -25,
+      -20,
       0
      ]
     ]
@@ -5300,7 +5312,7 @@
      ],
      [
       0,
-      -42,
+      -20,
       0
      ]
     ]
@@ -6052,16 +6064,20 @@
    "refs": [],
    "text": [
     [
-     "Slide the frame over the arm one hole high. Lower it onto the rail."
+     "Slide the frame over the arm one hole high.",
+     "Lower it onto the rail."
     ],
     [
-     "Skyv rammen over armen ett hull høyere. Senk den på skinnen."
+     "Skyv rammen over armen ett hull høyere.",
+     "Senk den på skinnen."
     ],
     [
-     "Надвиньте рамку на рычаг на одно отверстие выше. Опустите на балку."
+     "Надвиньте рамку на рычаг на одно отверстие выше.",
+     "Опустите на балку."
     ],
     [
-     "Schiebe den Rahmen ein Loch höher über den Arm. Drücke ihn auf die Schiene."
+     "Schiebe den Rahmen ein Loch höher über den Arm.",
+     "Drücke ihn auf die Schiene."
     ]
    ],
    "join": [
@@ -6078,7 +6094,7 @@
      ],
      [
       0,
-      -45,
+      -20,
       0
      ]
     ]
@@ -6366,16 +6382,20 @@
    "refs": [],
    "text": [
     [
-     "Slide the frame over the arm one hole high. Lower it onto the rail."
+     "Slide the frame over the arm one hole high.",
+     "Lower it onto the rail."
     ],
     [
-     "Skyv rammen over armen ett hull høyere. Senk den på skinnen."
+     "Skyv rammen over armen ett hull høyere.",
+     "Senk den på skinnen."
     ],
     [
-     "Надвиньте рамку на рычаг на одно отверстие выше. Опустите на балку."
+     "Надвиньте рамку на рычаг на одно отверстие выше.",
+     "Опустите на балку."
     ],
     [
-     "Schiebe den Rahmen ein Loch höher über den Arm. Drücke ihn auf die Schiene."
+     "Schiebe den Rahmen ein Loch höher über den Arm.",
+     "Drücke ihn auf die Schiene."
     ]
    ],
    "join": [
@@ -6392,7 +6412,7 @@
      ],
      [
       0,
-      -45,
+      -20,
       0
      ]
     ]
@@ -6831,16 +6851,20 @@
    ],
    "text": [
     [
-     "Hold the grey block over the motor holes."
+     "Hold the grey block over the motor holes.",
+     "The pins in step 134 will hold it."
     ],
     [
-     "Hold den grå klossen over motorhullene."
+     "Hold den grå klossen over motorhullene.",
+     "Pinnene i trinn 134 holder den på plass."
     ],
     [
-     "Совместите серый блок с отверстиями мотора."
+     "Совместите серый блок с отверстиями мотора.",
+     "Штифты на шаге 134 закрепят его."
     ],
     [
-     "Halte den grauen Block über die Motorlöcher."
+     "Halte den grauen Block über die Motorlöcher.",
+     "Die Stifte in Schritt 134 halten ihn fest."
     ]
    ],
    "pull": [
@@ -6926,16 +6950,20 @@
    ],
    "text": [
     [
-     "Hold the grey block over the motor holes."
+     "Hold the grey block over the motor holes.",
+     "The pins in step 136 will hold it."
     ],
     [
-     "Hold den grå klossen over motorhullene."
+     "Hold den grå klossen over motorhullene.",
+     "Pinnene i trinn 136 holder den på plass."
     ],
     [
-     "Совместите серый блок с отверстиями мотора."
+     "Совместите серый блок с отверстиями мотора.",
+     "Штифты на шаге 136 закрепят его."
     ],
     [
-     "Halte den grauen Block über die Motorlöcher."
+     "Halte den grauen Block über die Motorlöcher.",
+     "Die Stifte in Schritt 136 halten ihn fest."
     ]
    ],
    "pull": [
@@ -7324,7 +7352,7 @@
     ],
     [
      "Вместо серой балки на пять отверстий возьмите синюю на три.",
-     "Уберите задний чёрный штифт для штекера."
+     "Дополнительный задний штифт не нужен, здесь будет штекер."
     ],
     [
      "Nimm den blauen 3er-Balken statt des grauen 5er-Balkens.",
@@ -7360,19 +7388,23 @@
    "text": [
     [
      "Swing the foot forward two holes.",
-     "Start the top pin. Gently pull the foot down as you swing it back past the plug."
+     "Start the top pin.",
+     "Gently pull the foot down as you swing it back past the plug."
     ],
     [
      "Sving foten to hull fram.",
-     "Sett inn den øverste pinnen litt. Trekk foten forsiktig ned mens du svinger den tilbake forbi pluggen."
+     "Sett inn den øverste pinnen litt.",
+     "Trekk foten forsiktig ned mens du svinger den tilbake forbi pluggen."
     ],
     [
      "Отведите низ на два отверстия вперёд.",
-     "Слегка вставьте верхний штифт. Осторожно тяните низ стойки вниз и поверните её обратно мимо штекера."
+     "Слегка вставьте верхний штифт.",
+     "Осторожно тяните низ стойки вниз и поверните её обратно мимо штекера."
     ],
     [
      "Schwenke den Fuß zwei Löcher vor.",
-     "Stecke den oberen Stift leicht ein. Ziehe den Fuß beim Zurückschwenken am Stecker vorbei vorsichtig nach unten."
+     "Stecke den oberen Stift leicht ein.",
+     "Ziehe den Fuß beim Zurückschwenken am Stecker vorbei vorsichtig nach unten."
     ]
    ],
    "only": [
@@ -8128,7 +8160,7 @@
     ],
     [
      "Вместо серой балки на пять отверстий возьмите синюю на три.",
-     "Уберите задний чёрный штифт для штекера."
+     "Дополнительный задний штифт не нужен, здесь будет штекер."
     ],
     [
      "Nimm den blauen 3er-Balken statt des grauen 5er-Balkens.",
@@ -8164,19 +8196,23 @@
    "text": [
     [
      "Swing the foot forward two holes.",
-     "Start the top pin. Gently pull the foot down as you swing it back past the plug."
+     "Start the top pin.",
+     "Gently pull the foot down as you swing it back past the plug."
     ],
     [
      "Sving foten to hull fram.",
-     "Sett inn den øverste pinnen litt. Trekk foten forsiktig ned mens du svinger den tilbake forbi pluggen."
+     "Sett inn den øverste pinnen litt.",
+     "Trekk foten forsiktig ned mens du svinger den tilbake forbi pluggen."
     ],
     [
      "Отведите низ на два отверстия вперёд.",
-     "Слегка вставьте верхний штифт. Осторожно тяните низ стойки вниз и поверните её обратно мимо штекера."
+     "Слегка вставьте верхний штифт.",
+     "Осторожно тяните низ стойки вниз и поверните её обратно мимо штекера."
     ],
     [
      "Schwenke den Fuß zwei Löcher vor.",
-     "Stecke den oberen Stift leicht ein. Ziehe den Fuß beim Zurückschwenken am Stecker vorbei vorsichtig nach unten."
+     "Stecke den oberen Stift leicht ein.",
+     "Ziehe den Fuß beim Zurückschwenken am Stecker vorbei vorsichtig nach unten."
     ]
    ],
    "only": [
@@ -8319,16 +8355,20 @@
    "refs": [],
    "text": [
     [
-     "Plug in 35 cm. Mark both ends 4."
+     "Find the front plug of cable 4 from step 6.",
+     "Plug it into the touch sensor."
     ],
     [
-     "Koble til 35 cm. Merk begge endene 4."
+     "Finn den fremre pluggen på kabel 4 fra trinn 6.",
+     "Sett den i trykksensoren."
     ],
     [
-     "Подключите кабель 35 см. Пометьте оба конца цифрой 4."
+     "Найдите передний штекер кабеля 4 из шага 6.",
+     "Вставьте его в датчик касания."
     ],
     [
-     "Stecke 35 cm ein. Markiere beide Enden mit 4."
+     "Suche den vorderen Stecker von Kabel 4 aus Schritt 6.",
+     "Stecke ihn in den Berührungssensor."
     ]
    ],
    "only": [
@@ -8821,16 +8861,20 @@
    ],
    "text": [
     [
-     "Hold these blocks one hole apart between the uprights."
+     "Hold these blocks one hole apart between the uprights.",
+     "The axle in step 176 will hold them."
     ],
     [
-     "Hold klossene ett hull fra hverandre mellom stolpene."
+     "Hold klossene ett hull fra hverandre mellom stolpene.",
+     "Akslingen i trinn 176 holder dem på plass."
     ],
     [
-     "Держите блоки между стойками с зазором в одно отверстие."
+     "Держите блоки между стойками с зазором в одно отверстие.",
+     "Ось на шаге 176 закрепит их."
     ],
     [
-     "Halte die Blöcke mit einem Loch Abstand zwischen die Stützen."
+     "Halte die Blöcke mit einem Loch Abstand zwischen die Stützen.",
+     "Die Achse in Schritt 176 hält sie fest."
     ]
    ],
    "only": [
@@ -9020,20 +9064,24 @@
    "refs": [],
    "text": [
     [
-     "Feed cable 4 up between the large motors.",
-     "Bring the nose in from the front one hole high. Lower onto all five tips."
+     "Slide the nose in from the front one hole high.",
+     "Draw the slack in cable 4 back between the motors.",
+     "Lower the nose onto all five tips."
     ],
     [
-     "Før kabel 4 opp mellom de store motorene.",
-     "Før fronten inn ett hull høyere. Senk den på alle fem tappene."
+     "Skyv fronten inn forfra ett hull høyere.",
+     "Trekk den løse delen av kabel 4 bakover mellom motorene.",
+     "Senk fronten ned på alle fem tappene."
     ],
     [
-     "Проведите кабель 4 вверх между большими моторами.",
-     "Подведите узел спереди на отверстие выше. Опустите на пять штифтов."
+     "Подведите переднюю часть спереди на одно отверстие выше.",
+     "Подтяните свободную часть кабеля 4 назад между моторами.",
+     "Опустите переднюю часть на все пять выступов."
     ],
     [
-     "Führe Kabel 4 zwischen den großen Motoren nach oben.",
-     "Führe die Front ein Loch höher heran. Senke sie auf alle fünf Stifte."
+     "Schiebe den Vorbau von vorn ein Loch höher heran.",
+     "Ziehe die lose Kabellänge von Kabel 4 zwischen den Motoren nach hinten.",
+     "Senke den Vorbau auf alle fünf Zapfen."
     ]
    ],
    "join": [
@@ -9122,7 +9170,7 @@
      ],
      [
       0,
-      -24,
+      -20,
       0
      ]
     ]
@@ -10035,16 +10083,20 @@
    "refs": [],
    "text": [
     [
-     "Connect the bumper lead to 4. Keep it flat between the motors."
+     "Connect the free end of cable 4 to port 4.",
+     "Check that the cable lies flat between the motors."
     ],
     [
-     "Koble støtfangerkabelen til 4. Legg den flatt mellom motorene."
+     "Sett den ledige enden av kabel 4 i port 4.",
+     "Sjekk at kabelen ligger flatt mellom motorene."
     ],
     [
-     "Подключите бампер к порту 4. Расправьте кабель между моторами."
+     "Вставьте свободный конец кабеля 4 в порт 4.",
+     "Проверьте, что кабель лежит плашмя между моторами."
     ],
     [
-     "Stecke das Kabel der Stoßstange in 4. Lege es flach zwischen die Motoren."
+     "Stecke das freie Ende von Kabel 4 in Anschluss 4.",
+     "Prüfe, ob das Kabel flach zwischen den Motoren liegt."
     ]
    ],
    "routes": [
@@ -10225,20 +10277,24 @@
    "refs": [],
    "text": [
     [
-     "Open dock.py in Brick Studio. Put a light box 5 cm ahead.",
-     "Leave the red sockets empty and press the centre button."
+     "Place a light box 5 cm in front of the bumper.",
+     "Start dock.py on the real EV3 with both red sockets empty.",
+     "Tap the centre button at “Press center”."
     ],
     [
-     "Åpne dock.py i Brick Studio. Sett en lett eske 5 cm foran.",
-     "La de røde uttakene stå tomme og trykk på midtknappen."
+     "Sett en lett eske 5 cm foran støtfangeren.",
+     "Start dock.py på den ekte EV3-en med begge de røde uttakene tomme.",
+     "Trykk kort på midtknappen når du ser «Press center»."
     ],
     [
-     "Откройте dock.py в Brick Studio. Поставьте лёгкую коробку в 5 см впереди.",
-     "Оставьте красные гнёзда пустыми и нажмите центральную кнопку."
+     "Поставьте лёгкую коробку в 5 см перед бампером.",
+     "Запустите dock.py на настоящем EV3 с пустыми красными гнёздами.",
+     "При надписи «Press center» коротко нажмите центральную кнопку."
     ],
     [
-     "Öffne dock.py in Brick Studio. Stelle einen leichten Karton 5 cm vor den Roboter.",
-     "Lass die roten Aufnahmen frei und drücke die Mitteltaste."
+     "Stelle einen leichten Karton 5 cm vor die Stoßstange.",
+     "Starte dock.py auf dem echten EV3 mit leeren roten Aufnahmen.",
+     "Drücke bei „Press center“ kurz die Mitteltaste."
     ]
    ],
    "routes": [

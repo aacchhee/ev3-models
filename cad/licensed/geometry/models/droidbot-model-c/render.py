@@ -93,13 +93,93 @@ def alignment(frame):
     return panel
 
 
+EXTRA = {'drives', 'fit-drive', 'left-frame-join', 'right-frame-join', 'right-top-join',
+         'left-top-join', 'charge-gap', 'left-middle', 'right-corner', 'left-corner'}
+
+
+def sliding_lead(x, y):
+    from threading_lead import sliding
+    key = f'thread-{x}-{y}'
+    return lead.solid(draw, key, *sliding(parts, x, y)), plan['routes']['4']['colour'], np.eye(4), True
+
+
+def assembly_detail(index, frame, *, face=False):
+    """Supplement an axial view with the side approach or exposed tips."""
+    if index in (6, 15):
+        from threading_lead import between
+        lead4 = lead.solid(draw, 'between', *between())
+        items = [(lead4, plan['routes']['4']['colour'], np.eye(4), True)]
+        for k in ([8, 9] if index == 6 else range(1, 18)):
+            name, colour, pose = parts[k]
+            if index == 6:
+                pose = assembly.shift(0, 0, 45 if k == 9 else -45) @ pose
+            items.append(('95646c01' if k == 1 else name, colour, pose, index == 6))
+        view = draw.straight(items, (.08, -1, -.23), 1500, 760)
+        plaque(view, plan['routes']['4'], '4', frame.step)
+        return view
+
+    sign = -1 if index in (94, 95, 96, 124) else 1
+    origin = 180*sign
+    (group, (dx, dy, dz)), = frame.pull
+    if index in (94, 102, 117, 124):
+        fixed = {94:[18,19,21,22], 102:[24,25,27,28], 117:[11,130,38], 124:[15,137,30]}[index]
+        z = 120*sign
+        eye = (1, -.07, -.23*sign)
+        y = -65 if index in (94, 102) else -160
+        arrows = [((0,y,origin+z), (0,y,origin)), ((0,y,origin), (0,y+42,origin))]
+    else:
+        z, eye = 0, (0, -.08, sign)
+        fixed = {95:[60,30,31,231,32], 103:[63,38,39,40], 96:[33,34], 104:[41,42]}[index]
+        holes = {95:[-280,-200,-120,-20], 103:[-280,-200,-20], 96:[60,80], 104:[60,80]}[index]
+        arrows = [((x,dy-10,origin), (x,12 if x == -280 else 32,origin)) for x in holes]
+
+    if face:
+        # Wheel support at X = 20. Its two upward pegs start where the beam arrives.
+        fixed = fixed[:1]
+        z, eye = 0, (0, -.08, sign)
+        arrows = [((x,-82,origin), (x,-49,origin)) for x in (0,40)]
+    items = [(*parts[i], True) for i in fixed]
+    items.extend((p,c,assembly.shift(dx,dy,z)@m,True) for p,c,m in map(parts.get,group))
+    lo, hi = draw.frame(items, eye)
+    w, h = 1380, 740
+    scale = min((w-140)/(hi-lo)[0],(h-160)/(hi-lo)[1])
+    image = draw.straight(items, eye, w, h, zoom=scale)
+    pen = ImageDraw.Draw(image)
+
+    def px(point):
+        return ((draw.camera(eye) @ point)[:2] - (lo+hi)/2)*scale + [w/2,h/2]
+
+    for start, end in arrows:
+        a, b = px(start), px(end)
+        length = np.linalg.norm(b-a)
+        along = (a-b)/length
+        across = np.array([-along[1],along[0]])
+        head = min(length*.65, 36)
+        for rim, color in ((4,'white'),(0,draw.GREEN)):
+            pen.line([tuple(a),tuple(b+along*head*.8)],color,width=14+2*rim)
+            base = b+(head+rim)*along
+            pen.polygon([tuple(b-2*rim*along), tuple(base+(.58*head+rim)*across),
+                         tuple(base-(.58*head+rim)*across)],color)
+    if index in (94, 102) and not face:
+        second = assembly_detail(index, frame, face=True)
+        pair = Image.new('RGB', (w, 2*h), 'white')
+        pair.paste(image)
+        pair.paste(second, (0,h))
+        return pair
+    return image
+
+
 def reader():
     doc = step_plan.reader(plan, rows)
     for step, target in zip(plan["steps"], doc["steps"], strict=True):
         tag = step["id"]
-        if tag in ALIGN:
+        if tag in ALIGN | EXTRA:
             target["detail"] = 1
-        if tag in BENCH or tag in ("cable-1", "cable-3", "cable-b", "cable-c"):
+        if tag == "drives":
+            target["parts"] += " 11146-0:1"
+        elif tag == "plug-touch":
+            continue
+        elif tag in BENCH or tag in ("cable-1", "cable-3", "cable-b", "cable-c"):
             key = BENCH.get(tag, tag.split("-")[1].upper())
             cable = {25: 11145, 35: 11146, 50: 11147}[plan["routes"][key]["cm"]]
             target["parts"] = f"{cable}-0:1"
@@ -274,6 +354,9 @@ def context(index, frame, render):
     earlier = {s['id'] for s in plan['steps'][:index-1]}
     extra = []
     for key, route in plan['routes'].items():
+        if key == '4' and index == 177:
+            extra.append(sliding_lead(0, -20))
+            continue
         plugged = any(name in earlier and socket == key for name, socket in BENCH.items())
         connected = 'cable-' + key.lower() in earlier
         device = route['from']
@@ -309,11 +392,12 @@ def tilt(piece, key):
 
 def approach(image, frame):
     """Side view of the horizontal approach before the last one-hole descent."""
-    eye, shift = [0,0,-1], assembly.shift(280, -24, 0)
+    eye, shift = [0,0,-1], assembly.shift(180, -20, 0)
     items = [(*parts[k], False) for k in frame.before]
     items = [('95646c01' if p == '95646' else p,c,m,fresh) for p,c,m,fresh in items]
     items += [(p,c,shift@m,True) for p,c,m in map(parts.get,frame.step['join'])]
-    items += [(tail(k),plan['routes'][k]['colour'], shift,False) for k in ('A','D','4')]
+    items += [(tail(k),plan['routes'][k]['colour'], shift,False) for k in ('A','D')]
+    items.append(sliding_lead(180, -20))
     items += [(wired(k),plan['routes'][k]['colour'],np.eye(4),False) for k in ('1','2','3')]
     w, h = image.width, 555
     side = draw.straight(items, eye, w, h)
@@ -335,7 +419,7 @@ def plate(index, temp):
     frame = frames[index-1]
     PLACED = len(frame.before)
     # Both the axle beside the tyre and the beam below the leads have short approaches.
-    pull.GAP = 3 if frame.step['id'] in ('bottom-axle', 'right-top-join', 'nose-join') else 12
+    pull.GAP = 0 if index in (94,102,117,124,177) else 3 if frame.step['id'] in ('bottom-axle', 'right-top-join', 'nose-join') else 12
     step = frame.step
     if step.get('routes'):
         return wiring(frame)
@@ -447,13 +531,15 @@ def wiring(frame):
         x,y = (draw.camera(eye)@centre)[:2]
         scale = 4.6
         code, c = tail(key, j == 0, 18), route['colour']
-        free = (code,c,assembly.shift(*(53*axis)),True)
+        seated = key == '4' and j == 0
+        free = (code,c,np.eye(4) if seated else assembly.shift(*(53*axis)),True)
         context = [(*parts[i],False)]
         pixels,_ = draw.raster(context+[free],eye,700,330,
                                  (x-350/scale,y-165/scale,scale),2)
         left = 25+j*740
         plate.paste(Image.fromarray(pixels.astype('uint8')),(left,1140))
-        insert_arrow(plate, pose, eye, [x, y], scale, [left+350, 1305])
+        if not seated:
+            insert_arrow(plate, pose, eye, [x, y], scale, [left+350, 1305])
         label.rounded_rectangle((left,1140,left+700,1470),10,outline=colour,width=5)
         label.rounded_rectangle((left+10,1150,left+82,1222),10,fill=colour)
         label.text((left+46,1186),key,font=draw.F(41),fill='white',anchor='mm')
@@ -479,7 +565,7 @@ def generate():
     if args.check:
         if reader() != json.loads((OUT/'model.json').read_text(encoding='utf8')):
             raise SystemExit('Regenerate model.json with --data')
-        extra = [f'{i}-d' for i, f in enumerate(frames, 1) if f.step['id'] in ALIGN]
+        extra = [f'{i}-d' for i, f in enumerate(frames, 1) if f.step['id'] in ALIGN | EXTRA]
         for name in ['cover', *range(1, len(frames)+1), *extra]:
             with Image.open(OUT/f'{name}.webp') as page:
                 page.load()
@@ -503,6 +589,8 @@ def generate():
                     save(plate(index, Path(folder)), index)
                 if frame.step['id'] in ALIGN:
                     save(alignment(frame), f'{index}-d')
+                elif frame.step['id'] in EXTRA:
+                    save(assembly_detail(index, frame), f'{index}-d')
 
 
 if __name__ == '__main__':
