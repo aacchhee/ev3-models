@@ -1424,19 +1424,19 @@ Teste den Schieber zuerst ohne Süßigkeiten. Drehe die Kurbel nie ganz herum.
 
 **EN**
 
-1. Lower the slider into the open guide, red bushes away from the motor.
+1. Lower the slider into the open guide, red bushes away from the turning end of the motor.
 
 **NB**
 
-1. Legg sleiden i den åpne føringen med røde hylser bort fra motoren.
+1. Legg sleiden i den åpne føringen med røde hylser bort fra den roterende enden av motoren.
 
 **RU**
 
-1. Опустите ползунок в открытую направляющую красными втулками от мотора.
+1. Опустите ползунок в открытую направляющую красными втулками от вращающегося конца мотора.
 
 **DE**
 
-1. Lege den Schieber mit den roten Buchsen vom Motor weg in die offene Führung.
+1. Lege den Schieber mit den roten Buchsen vom drehenden Ende des Motors weg in die offene Führung.
 
 ### 64 / 170
 
@@ -1657,22 +1657,22 @@ Teste den Schieber zuerst ohne Süßigkeiten. Drehe die Kurbel nie ganz herum.
 **EN**
 
 1. Fit this stop on the other projecting blue and black ends.
-2. Keep its red bush facing the slider channel.
+2. Keep its red bush facing the guide.
 
 **NB**
 
 1. Sett stopperen på de andre blå og svarte endene.
-2. Vend den røde hylsen mot sporet for sleiden.
+2. Vend den røde hylsen mot føringen.
 
 **RU**
 
 1. Посадите упор на оставшиеся синий и чёрный концы.
-2. Направьте красную втулку к каналу ползунка.
+2. Направьте красную втулку к направляющей.
 
 **DE**
 
 1. Setze den Anschlag auf die anderen blauen und schwarzen Enden.
-2. Die rote Buchse zeigt zur Schieberbahn.
+2. Die rote Buchse zeigt zur Führung.
 
 ### 74 / 170
 
@@ -3715,7 +3715,7 @@ Teste den Schieber zuerst ohne Süßigkeiten. Drehe die Kurbel nie ganz herum.
 **NB**
 
 1. Rett 9L-akselen mot begge basehullene og lang blå pinne mot rammen.
-2. Sett blå akselende fra trinn 2 inn i den hule enden av den røde stoppepinnen.
+2. Sett den blå kryssenden fra trinn 2 inn i den hule enden av den røde stoppepinnen.
 3. Hold kabelen fri.
 
 **RU**
@@ -3727,7 +3727,7 @@ Teste den Schieber zuerst ohne Süßigkeiten. Drehe die Kurbel nie ganz herum.
 **DE**
 
 1. Richte die 9L-Achse an beiden Basislöchern und den langen blauen Stift am Rahmen aus.
-2. Stecke das blaue Achsende aus Schritt 2 in das hohle Ende des roten Anschlagstifts.
+2. Stecke das blaue Kreuzende aus Schritt 2 in das hohle Ende des roten Anschlagstifts.
 3. Halte das Kabel frei.
 
 ### 162 / 170

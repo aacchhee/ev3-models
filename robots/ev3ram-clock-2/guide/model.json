@@ -532,7 +532,7 @@
       "text": [
         "Clip the toothed half into the grey base. It must turn freely.",
         "Klikk tannkransen inn i den grå sokkelen. Den skal gå lett rundt.",
-        "Защёлкните зубчатую половину на сером основании. Проверьте вращение.",
+        "Защёлкните зубчатую половину на сером основании. Она должна свободно вращаться.",
         "Raste den Zahnkranz in der grauen Basis ein. Er muss sich frei drehen."
       ],
       "parts": "99010-0:1"
@@ -1728,10 +1728,10 @@
     },
     {
       "text": [
-        "Turn the frame so the free pin is at bottom left. Fit the double bend.",
-        "Snu rammen så den ledige stiften er nederst til venstre. Sett på den dobbeltbøyde bjelken.",
-        "Поверните раму свободным штифтом вниз влево. Поставьте дважды согнутую балку.",
-        "Drehe den Rahmen, bis der freie Stift unten links ist. Stecke den Doppelwinkelbalken auf."
+        "Turn the dial so the free pin is at bottom left. Fit the double bend.",
+        "Snu urskiven så den ledige stiften er nederst til venstre. Sett på den dobbeltbøyde bjelken.",
+        "Поверните циферблат свободным штифтом вниз влево. Поставьте дважды согнутую балку.",
+        "Drehe das Zifferblatt, bis der freie Stift unten links ist. Stecke den Doppelwinkelbalken auf."
       ],
       "parts": "32009-0:1"
     },
@@ -1748,8 +1748,8 @@
       "text": [
         "Turn back so the free pin is at bottom right. Press both pins halfway in.",
         "Snu tilbake så den ledige stiften er nederst til høyre. Trykk begge stiftene halvveis inn.",
-        "Разверните раму обратно свободным штифтом вниз вправо. Вставьте оба штифта до половины.",
-        "Drehe den Rahmen zurück, bis der freie Stift unten rechts ist. Drücke beide Stifte halb ein."
+        "Разверните циферблат обратно свободным штифтом вниз вправо. Вставьте оба штифта до половины.",
+        "Drehe das Zifferblatt zurück, bis der freie Stift unten rechts ist. Drücke beide Stifte halb ein."
       ],
       "parts": "2780-0:2"
     },
@@ -1881,10 +1881,10 @@
     },
     {
       "text": [
-        "Turn the frame over. Push both cross ends in first.",
-        "Snu rammen opp ned. Skyv kryssendene inn først.",
-        "Переверните раму. Сначала вставьте крестообразные концы.",
-        "Drehe den Rahmen um. Stecke beide Kreuzenden zuerst ein."
+        "Turn the dial over. Push both cross ends in first.",
+        "Snu urskiven opp ned. Skyv kryssendene inn først.",
+        "Переверните циферблат. Сначала вставьте крестообразные концы.",
+        "Drehe das Zifferblatt um. Stecke beide Kreuzenden zuerst ein."
       ],
       "parts": "43093-1:2"
     },

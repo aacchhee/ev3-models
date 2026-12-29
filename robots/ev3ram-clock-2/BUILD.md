@@ -1112,7 +1112,7 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **RU**
 
-1. Защёлкните зубчатую половину на сером основании. Проверьте вращение.
+1. Защёлкните зубчатую половину на сером основании. Она должна свободно вращаться.
 
 **DE**
 
@@ -3724,19 +3724,19 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **EN**
 
-1. Turn the frame so the free pin is at bottom left. Fit the double bend.
+1. Turn the dial so the free pin is at bottom left. Fit the double bend.
 
 **NB**
 
-1. Snu rammen så den ledige stiften er nederst til venstre. Sett på den dobbeltbøyde bjelken.
+1. Snu urskiven så den ledige stiften er nederst til venstre. Sett på den dobbeltbøyde bjelken.
 
 **RU**
 
-1. Поверните раму свободным штифтом вниз влево. Поставьте дважды согнутую балку.
+1. Поверните циферблат свободным штифтом вниз влево. Поставьте дважды согнутую балку.
 
 **DE**
 
-1. Drehe den Rahmen, bis der freie Stift unten links ist. Stecke den Doppelwinkelbalken auf.
+1. Drehe das Zifferblatt, bis der freie Stift unten links ist. Stecke den Doppelwinkelbalken auf.
 
 ### 187 / 222
 
@@ -3772,11 +3772,11 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **RU**
 
-1. Разверните раму обратно свободным штифтом вниз вправо. Вставьте оба штифта до половины.
+1. Разверните циферблат обратно свободным штифтом вниз вправо. Вставьте оба штифта до половины.
 
 **DE**
 
-1. Drehe den Rahmen zurück, bis der freie Stift unten rechts ist. Drücke beide Stifte halb ein.
+1. Drehe das Zifferblatt zurück, bis der freie Stift unten rechts ist. Drücke beide Stifte halb ein.
 
 ### 189 / 222
 
@@ -4064,19 +4064,19 @@ Stelle beide Zeiger auf zwölf. Drücke für 50 Sekunden Betrieb die Mitteltaste
 
 **EN**
 
-1. Turn the frame over. Push both cross ends in first.
+1. Turn the dial over. Push both cross ends in first.
 
 **NB**
 
-1. Snu rammen opp ned. Skyv kryssendene inn først.
+1. Snu urskiven opp ned. Skyv kryssendene inn først.
 
 **RU**
 
-1. Переверните раму. Сначала вставьте крестообразные концы.
+1. Переверните циферблат. Сначала вставьте крестообразные концы.
 
 **DE**
 
-1. Drehe den Rahmen um. Stecke beide Kreuzenden zuerst ein.
+1. Drehe das Zifferblatt um. Stecke beide Kreuzenden zuerst ein.
 
 ### 204 / 222
 

@@ -3270,16 +3270,16 @@
    "page": 48,
    "text": [
     [
-     "Lower the slider into the open guide, red bushes away from the motor."
+     "Lower the slider into the open guide, red bushes away from the turning end of the motor."
     ],
     [
-     "Legg sleiden i den åpne føringen med røde hylser bort fra motoren."
+     "Legg sleiden i den åpne føringen med røde hylser bort fra den roterende enden av motoren."
     ],
     [
-     "Опустите ползунок в открытую направляющую красными втулками от мотора."
+     "Опустите ползунок в открытую направляющую красными втулками от вращающегося конца мотора."
     ],
     [
-     "Lege den Schieber mit den roten Buchsen vom Motor weg in die offene Führung."
+     "Lege den Schieber mit den roten Buchsen vom drehenden Ende des Motors weg in die offene Führung."
     ]
    ],
    "join": [
@@ -3730,19 +3730,19 @@
    "text": [
     [
      "Fit this stop on the other projecting blue and black ends.",
-     "Keep its red bush facing the slider channel."
+     "Keep its red bush facing the guide."
     ],
     [
      "Sett stopperen på de andre blå og svarte endene.",
-     "Vend den røde hylsen mot sporet for sleiden."
+     "Vend den røde hylsen mot føringen."
     ],
     [
      "Посадите упор на оставшиеся синий и чёрный концы.",
-     "Направьте красную втулку к каналу ползунка."
+     "Направьте красную втулку к направляющей."
     ],
     [
      "Setze den Anschlag auf die anderen blauen und schwarzen Enden.",
-     "Die rote Buchse zeigt zur Schieberbahn."
+     "Die rote Buchse zeigt zur Führung."
     ]
    ],
    "join": [108, 109, 110],
@@ -8794,7 +8794,7 @@
     ],
     [
      "Rett 9L-akselen mot begge basehullene og lang blå pinne mot rammen.",
-     "Sett blå akselende fra trinn 2 inn i den hule enden av den røde stoppepinnen.",
+     "Sett den blå kryssenden fra trinn 2 inn i den hule enden av den røde stoppepinnen.",
      "Hold kabelen fri."
     ],
     [
@@ -8804,7 +8804,7 @@
     ],
     [
      "Richte die 9L-Achse an beiden Basislöchern und den langen blauen Stift am Rahmen aus.",
-     "Stecke das blaue Achsende aus Schritt 2 in das hohle Ende des roten Anschlagstifts.",
+     "Stecke das blaue Kreuzende aus Schritt 2 in das hohle Ende des roten Anschlagstifts.",
      "Halte das Kabel frei."
     ]
    ],

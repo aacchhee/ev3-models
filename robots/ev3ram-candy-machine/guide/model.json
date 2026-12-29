@@ -628,10 +628,10 @@
     },
     {
       "text": [
-        "Lower the slider into the open guide, red bushes away from the motor.",
-        "Legg sleiden i den åpne føringen med røde hylser bort fra motoren.",
-        "Опустите ползунок в открытую направляющую красными втулками от мотора.",
-        "Lege den Schieber mit den roten Buchsen vom Motor weg in die offene Führung."
+        "Lower the slider into the open guide, red bushes away from the turning end of the motor.",
+        "Legg sleiden i den åpne føringen med røde hylser bort fra den roterende enden av motoren.",
+        "Опустите ползунок в открытую направляющую красными втулками от вращающегося конца мотора.",
+        "Lege den Schieber mit den roten Buchsen vom drehenden Ende des Motors weg in die offene Führung."
       ],
       "parts": ""
     },
@@ -718,10 +718,10 @@
     },
     {
       "text": [
-        "Fit this stop on the other projecting blue and black ends.\nKeep its red bush facing the slider channel.",
-        "Sett stopperen på de andre blå og svarte endene.\nVend den røde hylsen mot sporet for sleiden.",
-        "Посадите упор на оставшиеся синий и чёрный концы.\nНаправьте красную втулку к каналу ползунка.",
-        "Setze den Anschlag auf die anderen blauen und schwarzen Enden.\nDie rote Buchse zeigt zur Schieberbahn."
+        "Fit this stop on the other projecting blue and black ends.\nKeep its red bush facing the guide.",
+        "Sett stopperen på de andre blå og svarte endene.\nVend den røde hylsen mot føringen.",
+        "Посадите упор на оставшиеся синий и чёрный концы.\nНаправьте красную втулку к направляющей.",
+        "Setze den Anschlag auf die anderen blauen und schwarzen Enden.\nDie rote Buchse zeigt zur Führung."
       ],
       "parts": ""
     },
@@ -1535,9 +1535,9 @@
     {
       "text": [
         "Align the 9L axle with both base holes and the long blue pin with the frame.\nSeat the cross end of the blue pin from step 2 in the hollow end of the red stop pin.\nKeep the cable clear.",
-        "Rett 9L-akselen mot begge basehullene og lang blå pinne mot rammen.\nSett blå akselende fra trinn 2 inn i den hule enden av den røde stoppepinnen.\nHold kabelen fri.",
+        "Rett 9L-akselen mot begge basehullene og lang blå pinne mot rammen.\nSett den blå kryssenden fra trinn 2 inn i den hule enden av den røde stoppepinnen.\nHold kabelen fri.",
         "Совместите ось 9L с двумя отверстиями основания, а длинный синий штифт с рамой.\nВведите крестовый конец синего штифта из шага 2 в полый конец красного штифта с упором.\nОсвободите кабель.",
-        "Richte die 9L-Achse an beiden Basislöchern und den langen blauen Stift am Rahmen aus.\nStecke das blaue Achsende aus Schritt 2 in das hohle Ende des roten Anschlagstifts.\nHalte das Kabel frei."
+        "Richte die 9L-Achse an beiden Basislöchern und den langen blauen Stift am Rahmen aus.\nStecke das blaue Kreuzende aus Schritt 2 in das hohle Ende des roten Anschlagstifts.\nHalte das Kabel frei."
       ],
       "parts": ""
     },
