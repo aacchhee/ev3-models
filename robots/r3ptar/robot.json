@@ -4,6 +4,6 @@
   "api": [
     "r3ptar"
   ],
-  "guide": "incomplete",
-  "model": "cad/rovers/geometry/models/r3ptar/model.ldr"
+  "guide": "illustrated",
+  "model": "cad/bonus/geometry/models/r3ptar/model.ldr"
 }

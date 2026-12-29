@@ -10,12 +10,34 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[4]
 sys.path[:0] = [str(HERE.parent), str(ROOT / 'cad')]
 import step_plan
-from bonus import Library, prepare, pull
+from bonus import Library, prepare, pull, outwards
 
 
 def decode(line):
     fields = line.split()
     return [fields[14][:-4], int(fields[1]), list(map(float, fields[2:5])), list(map(float, fields[5:14]))]
+
+
+def rim_marks(library, seats, moved, eye, marks, missed):
+    """The 42610 bore ends 8 LDU from centre. Its rim extends to 10 LDU."""
+    import holes
+    import numpy as np
+    shift = np.array([np.subtract(b[2], a[2]) for a, b in zip(seats, moved)])
+    mouths = holes.socket_marks.marks(library, seats, shift, holes.joints(library, seats))
+    rings = [(at + 2 * normal, normal, socket) for at, normal, socket in mouths
+             if socket.part == '42610']
+    solids = [np.asarray(library.triangles(pid + '.dat')).reshape(-1, 3, 3)
+              @ np.reshape(m, (3, 3)).T + xyz for pid, _, xyz, m in moved]
+    view = holes.sight.Sight(solids, [], rings)
+    direction = holes.sight.unit(eye)
+    hidden, _ = view.look(direction)
+    for at, normal, socket in rings:
+        if socket not in hidden and normal @ direction > holes.sight.FACE:
+            marks = [m for m in marks if np.linalg.norm(at - m[0]) > 3]
+            marks.append(holes.socket_marks.renderer_mark(at, normal, None))
+            key = tuple(np.round(socket.centre - shift[socket.row], 1))
+            missed.discard(('hole', socket.row, key))
+    return marks
 
 
 def main():
@@ -60,33 +82,66 @@ def main():
         if 'second' in step:
             angles.append(step['second'])
         section = step.get('detail')
+        route = plan['routes'].get(label)
         row['pages'] = [page, page]
         if 'cables' in step:
             row['cables'] = step['cables']
         row['parts'] = {k: int(v) for k, v in (entry.split(':') for entry in row['parts'].split())}
+        if "99550c01-15" in row['parts']:
+            # Show the motor once. Its turning hub has its own LDraw transform.
+            assert row['parts'].pop("99550c01-15") == row['parts'].pop("99617c01-4") == 1
+            row['parts']['95658-15'] = 1
         row['pictures'] = [f'steps/r3ptar-{n:02}{tag}.png'
-                           for tag in ('', 'a', 'b')[:len(angles) + bool(section)]]
+                           for tag in ('', 'a', 'b')[:len(angles) + bool(section) + bool(route)]]
         if opts.only and str(n) not in opts.only and label not in opts.only:
             continue
-        order = frame.before + step['refs'] + step.get('join', [])
-        count = len(frame.before)
+        before = frame.before.copy()
+        moves = list(frame.pull)
+        taking_off = bool(step.get('off'))
+        if taking_off:
+            moves = [*moves, *step['off']]
+        for earlier, later, ids, vector in plan.get('lift', []):
+            if numbers[earlier] <= n <= numbers[later]:
+                if label in (earlier, later):
+                    taking_off = label == earlier
+                    moves.append((ids, vector))
+                else:
+                    before = [i for i in before if i not in ids]
+        loose = [i for ids, _ in moves for i in ids if i in before]
+        before = [i for i in before if i not in loose]
+        order = before + step['refs'] + step.get('join', []) + loose
+        count = len(before)
         seats = [parts[i] for i in order]
-        vectors = [([order.index(i) for i in group], move) for group, move in frame.pull]
+        for pin, until, shift in plan.get("parked", []):
+            if pin in order and n < numbers[until]:
+                i = order.index(pin)
+                part, color, at, rotation = seats[i]
+                seats[i] = [part, color, [x+y for x,y in zip(at, shift)], rotation]
+        vectors = [([order.index(i) for i in group], move) for group, move in moves]
         try:
             moved, arrows = pull(library, seats, vectors, order)
         except ValueError as exc:
             errors.append(f'{n} {label}: {exc}')
             continue
+        advancing = [([i], shift) for i, until, shift in plan.get("parked", []) if label == until]
+        for ids, shift in advancing:
+            for identity in ids:
+                i = order.index(identity)
+                part, color, at, rotation = moved[i]
+                moved[i] = [part, color, [x+y for x,y in zip(at, shift)], rotation]
+        if taking_off:
+            moving = [moved[i] for i in range(count, len(order))]
+            arrows = outwards(library, moving, arrows)
         basic = moved
         arrows.extend(step.get('arrows', []))
-        if not arrows and not any(n == k for lead in table.values() for k, _ in lead['ways']):
+        if label not in ('finished', 'beacon') and not arrows and not any(n == k for lead in table.values() for k, _ in lead['ways']):
             errors.append(f'{n} {label}: no arrows')
         if not (opts.images or opts.check):
             continue
         unseen = None
         split = count + len(step['refs'])
         for eye, name in zip(angles, row['pictures']):
-            count = len(frame.before)
+            count = len(before)
             moved = list(basic)
             routes = {}
             for port, lead in table.items():
@@ -103,17 +158,29 @@ def main():
             cords = current.picture(n, dict(zip(order, moved)), eye=eye)
             leads.shapes.update(current.shapes)
             marks, _, missed, alternatives = holes.look(
-                library, seats, moved, list(range(count, split)), list(range(split, len(order))),
+                library, moved if advancing else seats, moved, list(range(count, split)), list(range(split, len(order))),
                 eye, suggest=opts.suggest, others=[t for *_, solids in cords for t in solids])
+            if taking_off:
+                marks = []
+                missed = {reason for reason in missed if reason[0] == 'part'}
+            if label in ('skid-wheel', 'other-tyre'):
+                marks = rim_marks(library, seats, moved, eye, marks, missed)
             if alternatives:
                 print(n, alternatives[0], flush=True)
             unseen = missed if unseen is None else missed & unseen
             faded, fresh, lines, tags, tracking = [], [], [], [], []
             for port, cord, new, paths, labels, _ in cords:
+                if new or label == 'finished':
+                    cord[1] = plan['trace'][port]
                 (fresh if new else faded).append(cord)
                 tags.extend((txt, at, key + len(lines) if key >= 0 else key) for txt, at, key in labels)
                 lines.extend(paths)
                 tracking.extend((n, port, k) for k in range(len(paths)))
+            if len(lines) == 2 and len(angles) == 2:
+                # Frame each moving plug separately so the latch and letter fill a phone screen.
+                which = angles.index(eye)
+                tags = [(txt, at, 0) for txt, at, i in tags if i == which]
+                lines, tracking = [lines[which]], [tracking[which]]
             plugs[name] = tracking
             if 120 in order:
                 ev3 = order.index(120)
@@ -126,9 +193,43 @@ def main():
                 moved.insert(ev3+1, power)
                 if ev3 < count:
                     count += 1
+            if advancing:
+                # A parked pin stays in the first beam while pushed through the second.
+                # The cutaway gives the remaining insertion depth.
+                for ids, shift in advancing:
+                    for identity in ids:
+                        k = order.index(identity)
+                        if 120 in order and k > order.index(120):
+                            k += 1
+                        moved.append(moved.pop(k))
+                        count -= 1
+            directions = arrows
+            if label in plan.get('paired', []):
+                # The far pin is hidden by the EV3. Show its arrow in the opposite view.
+                directions = [a for a in arrows if a[0][0] * eye[0] > 0]
+            if label == "finished":
+                fresh, faded = faded + fresh, []
+                count, marks = 0, []
             jobs.append([name, eye, moved[:count]+faded+moved[count:]+fresh, count+len(faded),
-                         1200, page, arrows+lines, step.get('closeup', 0), marks,
+                         1200, page, directions+lines, step.get('closeup', 0), marks,
                          bool(step.get('closeup')), len(lines), tags])
+        if route:
+            # Show the whole cable path with both keyed plugs seated.
+            wired = current.picture(n, dict(zip(order, basic)), seated=True)
+            cables_old, active = [], []
+            for port, cord, *_ in wired:
+                if port == route['port']:
+                    cord[1] = plan['trace'][port]
+                    active.append(cord)
+                else:
+                    cables_old.append(cord)
+            leads.shapes.update(current.shapes)
+            _, _, scene, _, size, *_ = jobs[-1]
+            earlier = scene[:len(scene)-len(wired)]
+            name = row['pictures'][-1]
+            plugs[name] = []
+            jobs.append([name, route['eye'], earlier + cables_old + active, len(earlier + cables_old),
+                         size, page, [], route['zoom']])
         if unseen:
             errors.append(f'{n} {label}: hidden {sorted((tag, order[i]) for tag, i, *_ in unseen)}')
         if section and opts.images:
@@ -146,7 +247,7 @@ def main():
             mesh = prepare.BUILD / 'cad.json'
             mesh.write_text(json.dumps(json.loads(mesh.read_text()) | leads.shapes))
             job = dict(mesh=str(prepare.BUILD / 'cad.json'), dest=str(out), author='LEGO',
-                       url=link, jobs=jobs, details={}, credit=credit, outline=True, draft=True)
+                       url=link, jobs=jobs, details={}, credit=credit, outline=True, draft=opts.suggest)
             subprocess.run(['node', str(HERE.parent / 'bonus.cjs')], text=True,
                            input=json.dumps(job), check=True)
             shown = {}
