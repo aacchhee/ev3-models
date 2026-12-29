@@ -969,7 +969,7 @@
       "refs": [106, 10, 104],
       "eye": [0.57, -0.5, 1],
       "pull": [[[106], [0, 0, 0]], [[10, 104], [0, 0, 72]]],
-      "text": [["No touch → infrared 90, colour 95 or finish 101.", "With two colour sensors, fit touch only through 88.", "From the left, fit two pins in the short arm, one at the corner."], ["Uten trykksensor → infrarød 90, farge 95 eller sluttkontroll 101.", "Med to fargesensorer følger du bare 85–88 for trykksensoren.", "Sett inn to pinner i den korte armen fra venstre, én i hjørnet."], ["Без датчика касания → инфракрасный 90, цвет 95 или проверка 101.", "С двумя датчиками цвета соберите узел касания по шаг 88 включительно.", "Слева вставьте два штифта в короткое плечо, один на углу."], ["Ohne Taster → Infrarot 90, Farbe 95 oder Abschluss 101.", "Bei zwei Farbsensoren baue den Taster nur bis Schritt 88.", "Stecke von links zwei Stifte in den kurzen Arm, einen ins Eckloch."]],
+      "text": [["No touch → infrared 90, colour 95 or finish 101.", "With two colour sensors, fit touch only through 88.", "From the left, fit two pins in the short arm, one at the corner."], ["Uten trykksensor → infrarød 90, farge 95 eller sluttkontroll 101.", "Med to fargesensorer følger du bare 85–88 for trykksensoren.", "Sett inn to pinner i den korte armen fra venstre, én i hjørnet."], ["Без датчика касания → инфракрасный 90, цвет 95 или проверка 101.", "С двумя датчиками цвета соберите узел касания по шаг 88 включительно.", "Слева вставьте два штифта в короткое плечо, один на углу."], ["Ohne Berührungssensor → Infrarot 90, Farbe 95 oder Abschluss 101.", "Bei zwei Farbsensoren baue den Berührungssensor nur bis Schritt 88.", "Stecke von links zwei Stifte in den kurzen Arm, einen ins Eckloch."]],
       "only": []
     },
     {
@@ -1003,7 +1003,7 @@
       "refs": [],
       "eye": [0.84, -0.51, -1],
       "pull": [],
-      "text": [["Two colour sensors → skip 89, leave touch unplugged.", "Plug into the touch sensor from behind.", "Plug the other end into port 1 from the front."], ["To fargesensorer → hopp over 89, la trykksensoren være frakoblet.", "Sett pluggen inn i trykksensoren bakfra.", "Sett den andre enden i port 1 forfra."], ["Два датчика цвета → пропустите 89, датчик касания без кабеля.", "Вставьте штекер в датчик касания сзади.", "Вставьте другой конец спереди в порт 1."], ["Zwei Farbsensoren → 89 überspringen, Taster ohne Kabel lassen.", "Stecke das Kabel von hinten in den Berührungssensor.", "Stecke das andere Ende von vorn in Anschluss 1."]],
+      "text": [["Two colour sensors → skip 89, leave touch unplugged.", "Plug into the touch sensor from behind.", "Plug the other end into port 1 from the front."], ["To fargesensorer → hopp over 89, la trykksensoren være frakoblet.", "Sett pluggen inn i trykksensoren bakfra.", "Sett den andre enden i port 1 forfra."], ["Два датчика цвета → пропустите 89, датчик касания без кабеля.", "Вставьте штекер в датчик касания сзади.", "Вставьте другой конец спереди в порт 1."], ["Zwei Farbsensoren → 89 überspringen, Berührungssensor ohne Kabel lassen.", "Stecke das Kabel von hinten in den Berührungssensor.", "Stecke das andere Ende von vorn in Anschluss 1."]],
       "away": [110, 111, 112, 113, 114, 115, 12, 13, 15, 16, 17, 18, 20, 21, 109, 122],
       "routes": ["touch"],
       "tags": ["touch"]
@@ -1085,7 +1085,7 @@
       "refs": [72, 71, 70],
       "eye": [0.39184, -0.37461, -0.84031],
       "pull": [[[72], [0, 0, 0]], [[71], [0, 0, -67]], [[70], [0, 0, -67]]],
-      "text": [["If fitted, remove the touch lead for reuse in 100.", "Hold the colour sensor with the lens down.", "Fit both pins from the right, blue cross end above black."], ["Ta av eventuell trykksensorkabel for bruk i trinn 100.", "Hold fargesensoren med linsen ned.", "Sett begge pinnene inn fra høyre med blå kryssende over svart pinne."], ["Снимите кабель датчика касания для шага 100, если он подключён.", "Держите датчик цвета линзой вниз.", "Вставьте оба штифта справа, синий крестовой конец над чёрным."], ["Nimm das Tasterkabel, falls angeschlossen, für Schritt 100 ab.", "Halte den Farbsensor mit der Linse nach unten.", "Stecke beide Stifte von rechts ein, blaues Kreuzende oben."]],
+      "text": [["If fitted, remove the touch lead for reuse in 100.", "Hold the colour sensor with the lens down.", "Fit both pins from the right, blue cross end above black."], ["Ta av eventuell trykksensorkabel for bruk i trinn 100.", "Hold fargesensoren med linsen ned.", "Sett begge pinnene inn fra høyre med blå kryssende over svart pinne."], ["Снимите кабель датчика касания для шага 100, если он подключён.", "Держите датчик цвета линзой вниз.", "Вставьте оба штифта справа, синий крестовой конец над чёрным."], ["Nimm das Kabel des Berührungssensors, falls angeschlossen, für Schritt 100 ab.", "Halte den Farbsensor mit der Linse nach unten.", "Stecke beide Stifte von rechts ein, blaues Kreuzende oben."]],
       "only": []
     },
     {
@@ -1245,7 +1245,7 @@
       "refs": [],
       "eye": [-0.53, -0.38, -0.76],
       "pull": [],
-      "text": [["Align the bent support from the right with any touch sensor.", "Press two pins into the EV3 and two into the motor together.", "Check that the right roller spins freely."], ["Rett inn den bøyde støtten fra høyre med eventuell trykksensor.", "Trykk to pinner inn i EV3-klossen og to i motoren samtidig.", "Sjekk at høyre rulle går fritt."], ["Подведите опору справа вместе с датчиком касания, если он есть.", "Одновременно вставьте два штифта в блок EV3 и два в мотор.", "Проверьте, что правый ролик свободно вращается."], ["Setze die Stütze samt Taster, falls vorhanden, von rechts an.", "Drücke gleichzeitig zwei Stifte in den EV3 und zwei in den Motor.", "Prüfe, ob sich die rechte Rolle frei dreht."]],
+      "text": [["Align the bent support from the right with any touch sensor.", "Press two pins into the EV3 and two into the motor together.", "Check that the right roller spins freely."], ["Rett inn den bøyde støtten fra høyre med eventuell trykksensor.", "Trykk to pinner inn i EV3-klossen og to i motoren samtidig.", "Sjekk at høyre rulle går fritt."], ["Подведите опору справа вместе с датчиком касания, если он есть.", "Одновременно вставьте два штифта в блок EV3 и два в мотор.", "Проверьте, что правый ролик свободно вращается."], ["Setze die Stütze samt Berührungssensor, falls vorhanden, von rechts an.", "Drücke gleichzeitig zwei Stifte in den EV3 und zwei in den Motor.", "Prüfe, ob sich die rechte Rolle frei dreht."]],
       "whole": true,
       "optional": 1
     },

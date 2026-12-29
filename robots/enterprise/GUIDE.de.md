@@ -917,8 +917,8 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 <img src="trays/touch-block.png" alt="1× 32140, 2× 2780" width="212">
 
-1. Ohne Taster → Infrarot 90, Farbe 95 oder Abschluss 101.
-2. Bei zwei Farbsensoren baue den Taster nur bis Schritt 88.
+1. Ohne Berührungssensor → Infrarot 90, Farbe 95 oder Abschluss 101.
+2. Bei zwei Farbsensoren baue den Berührungssensor nur bis Schritt 88.
 3. Stecke von links zwei Stifte in den kurzen Arm, einen ins Eckloch.
 
 ![Schritt 85](../../studio/guides/lessons/cad/enterprise-85.png)
@@ -958,7 +958,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 <img src="trays/touch-cable.png" alt="1× 25 cm" width="106">
 
-1. Zwei Farbsensoren → 89 überspringen, Taster ohne Kabel lassen.
+1. Zwei Farbsensoren → 89 überspringen, Berührungssensor ohne Kabel lassen.
 2. Stecke das Kabel von hinten in den Berührungssensor.
 3. Stecke das andere Ende von vorn in Anschluss 1.
 
@@ -1060,7 +1060,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 <img src="trays/left-pins.png" alt="1× 95650, 1× 43093, 1× 2780" width="318">
 
-1. Nimm das Tasterkabel, falls angeschlossen, für Schritt 100 ab.
+1. Nimm das Kabel des Berührungssensors, falls angeschlossen, für Schritt 100 ab.
 2. Halte den Farbsensor mit der Linse nach unten.
 3. Stecke beide Stifte von rechts ein, blaues Kreuzende oben.
 
@@ -1233,7 +1233,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 ### Schritt 116
 
-1. Setze die Stütze samt Taster, falls vorhanden, von rechts an.
+1. Setze die Stütze samt Berührungssensor, falls vorhanden, von rechts an.
 2. Drücke gleichzeitig zwei Stifte in den EV3 und zwei in den Motor.
 3. Prüfe, ob sich die rechte Rolle frei dreht.
 
