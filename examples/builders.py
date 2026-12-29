@@ -1,7 +1,15 @@
 """A finite offline challenge for each additional build."""
 
-from builders import EggDecorator, EggDecoratorCore, FormulaEV3, LavaR3x, Sk3tchBot, Snatch3r
+from builders import CandyMachine, EggDecorator, EggDecoratorCore, FormulaEV3, LavaR3x, Sk3tchBot, Snatch3r
 from robot import brick_lesson
+
+
+@brick_lesson(robot=CandyMachine)
+def candy(r):
+    while not r.button(2):
+        r.wait(0.05)
+    if r.pressed():
+        r.dispense()
 
 
 @brick_lesson(robot=EggDecoratorCore)
@@ -70,6 +78,9 @@ def walk(r):
 
 def cases(demo):
     book = "https://robotsquare.com/books/ev3discovery/"
+    yield "ev3ram-candy-machine", demo(
+        candy, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-sweet-machine/",
+        "One dry run with the touch switch", {1: (16, (100,))}, (2,))
     yield "egg-decorator-core", demo(three_dots, "https://www.youtube.com/watch?v=1yc62Ku6-4I",
                                       "Draw three dots one eighth of a turn apart", buttons=(2,))
     yield "egg-decorator", demo(decorate, "https://www.youtube.com/watch?v=1yc62Ku6-4I",

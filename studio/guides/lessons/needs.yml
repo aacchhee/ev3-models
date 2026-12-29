@@ -384,3 +384,9 @@ egg-decorator-core:
   details:
     - ["Use one 35 cm cable and two 25 cm cables. Colours help you trace the black cables.", "Bruk én kabel på 35 cm og to på 25 cm. Fargene hjelper deg å følge de svarte kablene.", "Нужны один кабель 35 см и два по 25 см. Цвета помогают проследить путь чёрных кабелей.", "Nimm ein Kabel mit 35 cm und zwei mit 25 cm. Die Farben zeigen den Verlauf der schwarzen Kabel."]
     - ["Take the egg out before you tip or carry the machine.", "Ta ut egget før du vipper eller bærer maskinen.", "Прежде чем наклонить или перенести машину, выньте яйцо.", "Nimm das Ei heraus, bevor du die Maschine kippst oder trägst."]
+ev3ram-candy-machine:
+  base:
+    - ["Home Set 31313", "Hjemmesett 31313", "Набор 31313", "Home-Set 31313"]
+  details:
+    - ["Two 25 cm cables and one 35 cm cable. The colours show the paths of the black cables.", "To kabler på 25 cm og én på 35 cm. Fargene viser hvor de svarte kablene går.", "Два кабеля по 25 см и один на 35 см. Цвета показывают путь чёрных кабелей.", "Zwei Kabel mit 25 cm und eines mit 35 cm. Die Farben zeigen den Verlauf der schwarzen Kabel."]
+    - ["The model alone cannot tell us which sweets or coins will work. Try the switch with the machine empty first.", "Modellen alene viser ikke hvilke søtsaker og mynter som virker. Prøv knappen med tom automat først.", "По одной модели нельзя определить, какие конфеты и монеты подойдут. Сначала нажмите кнопку на пустом автомате.", "Welche Süßigkeiten und Münzen funktionieren, lässt sich am Modell allein nicht bestimmen. Probiere zuerst den Taster am leeren Automaten aus."]

@@ -321,4 +321,5 @@ leadPaths: ["The real cables are black. The colours show their routes.", "Kablen
 wireEgg: ["Egg rotation", "Eggrotasjon", "Вращение яйца", "Eidrehung"]
 wirePen: ["Pen lift", "Tusjløft", "Подъём фломастера", "Stifthub"]
 wireSweep: ["Pen arm", "Tusjarm", "Рычаг фломастера", "Stiftarm"]
+ev3ram-candy-machine: ["EV3 Candy Machine", "EV3 godteriautomat", "Автомат для конфет EV3", "EV3 Süßigkeitenautomat"]
 egg-decorator-core: ["Egg Decorator Core", "Eggdekoratør Core", "Раскраска яиц Core", "Eiermaler Core"]
