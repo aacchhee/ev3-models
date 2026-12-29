@@ -1,0 +1,2877 @@
+{
+ "name": "SH3LL Game (EV3 GAME)",
+ "designer": "Ricardo Oliveira",
+ "source": "https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf",
+ "kit": 31313,
+ "cables": {
+  "25 cm": 4,
+  "35 cm": 1
+ },
+ "ports": {
+  "A": [
+   "medium motor, claw",
+   "mellomstor motor, klo",
+   "средний мотор, захват",
+   "mittlerer Motor, Greifer"
+  ],
+  "B": [
+   "left large motor, facing the screen",
+   "venstre store motor sett mot skjermen",
+   "левый большой мотор со стороны экрана",
+   "linker großer Motor vom Display aus gesehen"
+  ],
+  "C": [
+   "right large motor, facing the screen",
+   "høyre store motor sett mot skjermen",
+   "правый большой мотор со стороны экрана",
+   "rechter großer Motor vom Display aus gesehen"
+  ],
+  "1": [
+   "touch sensor",
+   "trykksensor",
+   "датчик касания",
+   "Berührungssensor"
+  ],
+  "4": [
+   "infrared sensor",
+   "infrarød sensor",
+   "инфракрасный датчик",
+   "Infrarotsensor"
+  ]
+ },
+ "steps": [
+  {
+   "text": [
+    "Start with a 13-hole beam.",
+    "Start med en bjelke med 13 hull.",
+    "Возьми балку на 13 отверстий.",
+    "Nimm einen Balken mit 13 Löchern."
+   ],
+   "pages": [
+    2,
+    2
+   ],
+   "parts": {
+    "41239-0": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-01.png"
+   ]
+  },
+  {
+   "text": [
+    "Count from the left. Put black pins in holes 4 and 6.",
+    "Tell fra venstre. Sett svarte pinner i hull 4 og 6.",
+    "Считай слева. Вставь чёрные штифты в отверстия 4 и 6.",
+    "Zähle von links. Stecke schwarze Stifte in Loch 4 und 6."
+   ],
+   "pages": [
+    2,
+    2
+   ],
+   "parts": {
+    "2780-0": 2
+   },
+   "pictures": [
+    "steps/sh3ll-game-02.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the grey block into holes 7 and 9.",
+    "Trykk den grå blokken i hull 7 og 9.",
+    "Вставь серый блок в отверстия 7 и 9.",
+    "Drücke den grauen Block in Loch 7 und 9."
+   ],
+   "pages": [
+    2,
+    2
+   ],
+   "parts": {
+    "48989-71": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-03.png"
+   ]
+  },
+  {
+   "text": [
+    "Push a 3L axle halfway through the red connector.",
+    "Skyv en 3L-aksel halvveis gjennom det røde leddet.",
+    "Вставь ось 3L до середины в красный соединитель.",
+    "Schiebe eine 3L-Achse zur Hälfte durch den roten Verbinder."
+   ],
+   "pages": [
+    3,
+    3
+   ],
+   "parts": {
+    "42003-4": 1,
+    "4519-71": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-04.png",
+    "steps/sh3ll-game-04a.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit the two short beams on the axle. Line up their round holes.",
+    "Sett de to korte bjelkene på akselen. Rett inn de runde hullene.",
+    "Надень две короткие балки на ось. Совмести круглые отверстия.",
+    "Stecke beide kurzen Balken auf die Achse. Richte die runden Löcher aus."
+   ],
+   "pages": [
+    3,
+    3
+   ],
+   "parts": {
+    "60483-0": 2
+   },
+   "pictures": [
+    "steps/sh3ll-game-05.png",
+    "steps/sh3ll-game-05a.png"
+   ]
+  },
+  {
+   "text": [
+    "Add a black pin at the top and one underneath.",
+    "Sett en svart pinne øverst og en under.",
+    "Вставь по чёрному штифту сверху и снизу.",
+    "Stecke oben und unten je einen schwarzen Stift ein."
+   ],
+   "pages": [
+    3,
+    3
+   ],
+   "parts": {
+    "2780-0": 2
+   },
+   "pictures": [
+    "steps/sh3ll-game-06.png",
+    "steps/sh3ll-game-06a.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the lower pin into hole 3. Point the red connector forwards.",
+    "Trykk den nedre pinnen i hull 3. La det røde leddet peke fremover.",
+    "Вставь нижний штифт в отверстие 3. Направь красный соединитель вперёд.",
+    "Drücke den unteren Stift in Loch 3. Richte den roten Verbinder nach vorn."
+   ],
+   "pages": [
+    3,
+    3
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/sh3ll-game-07.png",
+    "steps/sh3ll-game-07a.png"
+   ]
+  },
+  {
+   "text": [
+    "Lower the medium motor onto both black pins.",
+    "Senk den mellomstore motoren ned på de to svarte pinnene.",
+    "Опусти средний мотор на оба чёрных штифта.",
+    "Setze den mittleren Motor auf beide schwarzen Stifte."
+   ],
+   "pages": [
+    4,
+    4
+   ],
+   "parts": {
+    "99455-15": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-08.png",
+    "steps/sh3ll-game-08a.png"
+   ]
+  },
+  {
+   "text": [
+    "Line up the crosses. Push a 3L axle into the red motor hub.",
+    "Rett inn kryssene. Skyv en 3L-aksel inn i det røde motornavet.",
+    "Совмести кресты. Вставь ось 3L в красную ступицу мотора.",
+    "Richte die Kreuze aus. Schiebe eine 3L-Achse in die rote Motornabe."
+   ],
+   "pages": [
+    4,
+    4
+   ],
+   "parts": {
+    "4519-71": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-09.png",
+    "steps/sh3ll-game-09a.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit a black pin above the axle. Push the long blue pin into the grey block, short end first.",
+    "Sett en svart pinne over akselen. Sett den lange blå pinnen i den grå blokken med kort ende først.",
+    "Вставь чёрный штифт над осью. Вставь длинный синий штифт коротким концом в серый блок.",
+    "Stecke einen schwarzen Stift über die Achse. Stecke den langen blauen Stift mit dem kurzen Ende in den grauen Block."
+   ],
+   "pages": [
+    4,
+    4
+   ],
+   "parts": {
+    "2780-0": 1,
+    "6558-1": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-10.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the large L-beam onto both pins.",
+    "Trykk den store L-bjelken på begge pinnene.",
+    "Прижми большую Г-образную балку к обоим штифтам.",
+    "Drücke den großen L-Balken auf beide Stifte."
+   ],
+   "pages": [
+    5,
+    5
+   ],
+   "parts": {
+    "32526-0": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-11.png"
+   ]
+  },
+  {
+   "text": [
+    "Put two black pins in the top of the motor.",
+    "Sett to svarte pinner oppå motoren.",
+    "Вставь два чёрных штифта сверху в мотор.",
+    "Stecke zwei schwarze Stifte oben in den Motor."
+   ],
+   "pages": [
+    5,
+    5
+   ],
+   "parts": {
+    "2780-0": 2
+   },
+   "pictures": [
+    "steps/sh3ll-game-12.png"
+   ]
+  },
+  {
+   "text": [
+    "Push a black pin into the corner of the L-beam.",
+    "Sett en svart pinne i hjørnet på L-bjelken.",
+    "Вставь чёрный штифт в угол Г-образной балки.",
+    "Stecke einen schwarzen Stift in die Ecke des L-Balkens."
+   ],
+   "pages": [
+    5,
+    5
+   ],
+   "parts": {
+    "2780-0": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-13.png"
+   ]
+  },
+  {
+   "text": [
+    "Push two blue axle pins into the fork, cross ends first.",
+    "Sett to blå akselpinner i gaffelen med kryssendene først.",
+    "Вставь два синих штифта с осью в вилку крестовыми концами вперёд.",
+    "Stecke zwei blaue Achsstifte mit den Kreuzenden in die Gabel."
+   ],
+   "pages": [
+    6,
+    6
+   ],
+   "parts": {
+    "43093-1": 2,
+    "87408-0": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-14.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide the fork over the axle. Press both pins into the motor.",
+    "Tre gaffelen på akselen. Trykk begge pinnene inn i motoren.",
+    "Надень вилку на ось. Вставь оба штифта в мотор.",
+    "Schiebe die Gabel über die Achse. Drücke beide Stifte in den Motor."
+   ],
+   "pages": [
+    6,
+    6
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/sh3ll-game-15.png",
+    "steps/sh3ll-game-15a.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit the small tan gear between the arms. Face its teeth forwards.",
+    "Sett det lille beige tannhjulet mellom armene. Vend tennene fremover.",
+    "Надень маленькую бежевую шестерню между рожками вилки. Направь зубья вперёд.",
+    "Setze das kleine beige Zahnrad zwischen die Arme. Die Zähne zeigen nach vorn."
+   ],
+   "pages": [
+    7,
+    7
+   ],
+   "parts": {
+    "6589-19": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-16.png",
+    "steps/sh3ll-game-16a.png"
+   ]
+  },
+  {
+   "text": [
+    "Hold the large tan gear inside the fork. Slide the 8L axle through the red connector, fork and gear up to the stop.",
+    "Hold det store beige tannhjulet i gaffelen. Skyv 8L-akselen gjennom det røde leddet, gaffelen og tannhjulet til stopp.",
+    "Держи большую бежевую шестерню в вилке. Продень ось 8L через красный соединитель, вилку и шестерню до упора.",
+    "Halte das große beige Zahnrad in der Gabel. Schiebe die 8L-Achse bis zum Anschlag durch roten Verbinder, Gabel und Zahnrad."
+   ],
+   "pages": [
+    8,
+    8
+   ],
+   "parts": {
+    "32198a-19": 1,
+    "55013-72": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-17.png",
+    "steps/sh3ll-game-17a.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide the black 20-tooth gear up to the fork. Check that the gears turn.",
+    "Skyv det svarte tannhjulet med 20 tenner inntil gaffelen. Sjekk at hjulene går rundt.",
+    "Придвинь чёрную шестерню с 20 зубьями к вилке. Проверь вращение шестерён.",
+    "Schiebe das schwarze Zahnrad mit 20 Zähnen bis zur Gabel. Prüfe, ob die Räder drehen."
+   ],
+   "pages": [
+    9,
+    9
+   ],
+   "parts": {
+    "32269-0": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-18.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit two red elbows onto the black and blue pins. Line up the two cross holes.",
+    "Sett to røde vinkelledd på den svarte og den blå pinnen. Rett inn de to krysshullene.",
+    "Надень два красных уголка на чёрный и синий штифты. Совмести два крестовых отверстия.",
+    "Stecke zwei rote Winkel auf den schwarzen und den blauen Stift. Richte beide Kreuzlöcher aus."
+   ],
+   "pages": [
+    12,
+    12
+   ],
+   "parts": {
+    "6536-4": 2
+   },
+   "pictures": [
+    "steps/sh3ll-game-19.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide two 5L axles through holes 3 and 5 of a 5-hole beam. Leave one hole width on this side.",
+    "Skyv to 5L-aksler gjennom hull 3 og 5 i en bjelke med 5 hull. La én hullbredde stå igjen på denne siden.",
+    "Продень две оси 5L в отверстия 3 и 5 балки на 5 отверстий. Оставь с этой стороны длину одного отверстия.",
+    "Schiebe zwei 5L-Achsen durch Loch 3 und 5 eines 5er-Balkens. Lass auf dieser Seite eine Lochbreite frei."
+   ],
+   "pages": [
+    10,
+    10
+   ],
+   "parts": {
+    "32073-71": 2,
+    "32316-0": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-20.png",
+    "steps/sh3ll-game-20a.png"
+   ]
+  },
+  {
+   "text": [
+    "Push a 3L axle through the free end hole. Make it flush here.",
+    "Skyv en 3L-aksel gjennom det ledige endehullet. La den flukte her.",
+    "Вставь ось 3L в свободное крайнее отверстие. Выровняй конец оси с этой стороны.",
+    "Schiebe eine 3L-Achse durch das freie Endloch. Lass sie hier bündig abschließen."
+   ],
+   "pages": [
+    10,
+    10
+   ],
+   "parts": {
+    "4519-71": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-21.png",
+    "steps/sh3ll-game-21a.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit two bent beams. Point both tips down and away from each other.",
+    "Sett på to knekte bjelker. Bøyene skal peke ned og fra hverandre.",
+    "Надень две изогнутые балки. Направь концы вниз и в разные стороны.",
+    "Stecke zwei Knickbalken auf. Beide Spitzen zeigen nach unten und voneinander weg."
+   ],
+   "pages": [
+    10,
+    10
+   ],
+   "parts": {
+    "32348-0": 2
+   },
+   "pictures": [
+    "steps/sh3ll-game-22.png"
+   ]
+  },
+  {
+   "text": [
+    "Push a 5L axle into each tip. Turn the axles to match the crosses.",
+    "Skyv en 5L-aksel inn i hver spiss. Vri akslene så de passer i kryssene.",
+    "Вставь ось 5L в каждый конец. Поверни оси по форме крестовых отверстий.",
+    "Schiebe je eine 5L-Achse in die Spitzen. Drehe die Achsen passend zu den Kreuzlöchern."
+   ],
+   "pages": [
+    10,
+    10
+   ],
+   "parts": {
+    "32073-71": 2
+   },
+   "pictures": [
+    "steps/sh3ll-game-23.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit the gears in order, 12, 20 and 12 teeth. Mesh the teeth.",
+    "Sett på tannhjulene i rekkefølgen 12, 20 og 12 tenner. La tennene gripe i hverandre.",
+    "Надень шестерни с 12, 20 и 12 зубьями по порядку. Совмести зубья.",
+    "Stecke die Zahnräder mit 12, 20 und 12 Zähnen der Reihe nach auf. Lass sie ineinandergreifen."
+   ],
+   "pages": [
+    10,
+    10
+   ],
+   "parts": {
+    "32269-0": 1,
+    "32270-0": 2
+   },
+   "pictures": [
+    "steps/sh3ll-game-24.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit the 9-hole beam over all three axles. Leave four holes free at the short axle end.",
+    "Tre bjelken med 9 hull på alle tre akslene. La fire hull stå fri ved den korte akselen.",
+    "Надень балку на 9 отверстий на три оси. Оставь четыре свободных отверстия у короткой оси.",
+    "Stecke den 9er-Balken auf alle drei Achsen. Lass vier Löcher an der kurzen Achse frei."
+   ],
+   "pages": [
+    10,
+    10
+   ],
+   "parts": {
+    "40490-0": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-25.png"
+   ]
+  },
+  {
+   "text": [
+    "Match the two bent beams to the first pair. Press them onto all four axles.",
+    "Legg de knekte bjelkene likt med det første paret. Trykk dem på alle fire akslene.",
+    "Поставь изогнутые балки так же, как первую пару. Надень их на все четыре оси.",
+    "Richte beide Knickbalken wie das erste Paar aus. Drücke sie auf alle vier Achsen."
+   ],
+   "pages": [
+    10,
+    10
+   ],
+   "parts": {
+    "32348-0": 2
+   },
+   "pictures": [
+    "steps/sh3ll-game-26.png",
+    "steps/sh3ll-game-26a.png",
+    "steps/sh3ll-game-26b.png"
+   ]
+  },
+  {
+   "text": [
+    "Keep the claw open. Slide hole 3 of the long beam onto the 8L axle.",
+    "Hold kloen åpen. Tre hull 3 i den lange bjelken på 8L-akselen.",
+    "Оставь захват открытым. Надень длинную балку третьим отверстием на ось 8L.",
+    "Halte den Greifer offen. Schiebe Loch 3 des langen Balkens auf die 8L-Achse."
+   ],
+   "pages": [
+    10,
+    10
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/sh3ll-game-27.png",
+    "steps/sh3ll-game-27a.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide the red bush up to the long beam. Leave room to turn.",
+    "Skyv den røde bøssingen inn til den lange bjelken. La den kunne dreie.",
+    "Придвинь красную втулку к длинной балке. Оставь зазор для вращения.",
+    "Schiebe die rote Buchse bis zum langen Balken. Lass etwas Spiel."
+   ],
+   "pages": [
+    11,
+    11
+   ],
+   "parts": {
+    "3713-4": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-28.png"
+   ]
+  },
+  {
+   "text": [
+    "Slip the red elbow over the axle. Turn the cross hole upright.",
+    "Tre det røde vinkelleddet på akselen. Still krysshullet loddrett.",
+    "Надень красный уголок на ось. Разверни крестовое отверстие вертикально.",
+    "Schiebe den roten Winkel auf die Achse. Stelle das Kreuzloch senkrecht."
+   ],
+   "pages": [
+    12,
+    12
+   ],
+   "parts": {
+    "6536-4": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-29.png"
+   ]
+  },
+  {
+   "text": [
+    "Push a 3L axle through all three elbows.",
+    "Skyv en 3L-aksel gjennom alle tre vinkelleddene.",
+    "Продень ось 3L через все три уголка.",
+    "Schiebe eine 3L-Achse durch alle drei Winkel."
+   ],
+   "pages": [
+    12,
+    12
+   ],
+   "parts": {
+    "4519-71": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-30.png",
+    "steps/sh3ll-game-30a.png"
+   ]
+  },
+  {
+   "text": [
+    "Turn the black gear gently. Check that both jaws move.",
+    "Drei det svarte tannhjulet forsiktig. Sjekk at begge kjevene beveger seg.",
+    "Осторожно поверни чёрную шестерню. Проверь ход обеих губок.",
+    "Drehe das schwarze Zahnrad vorsichtig. Prüfe, ob sich beide Backen bewegen."
+   ],
+   "pages": [
+    13,
+    13
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/sh3ll-game-31.png"
+   ]
+  },
+  {
+   "text": [
+    "Take a large motor. Find the two tabs beside the cable socket.",
+    "Ta en stor motor. Finn de to festene ved kabelkontakten.",
+    "Возьми большой мотор. Найди два выступа около разъёма.",
+    "Nimm einen großen Motor. Suche die beiden Laschen neben der Kabelbuchse."
+   ],
+   "pages": [
+    14,
+    14
+   ],
+   "parts": {
+    "95658-15": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-32.png"
+   ]
+  },
+  {
+   "text": [
+    "Put black pins in both end holes of the upper tab.",
+    "Sett svarte pinner i begge endehullene på det øvre festet.",
+    "Вставь чёрные штифты в крайние отверстия верхнего выступа.",
+    "Stecke schwarze Stifte in beide Endlöcher der oberen Lasche."
+   ],
+   "pages": [
+    14,
+    14
+   ],
+   "parts": {
+    "2780-0": 2
+   },
+   "pictures": [
+    "steps/sh3ll-game-33.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit the large L-beam. Point the short arm towards the cable socket.",
+    "Sett på den store L-bjelken. Rett den korte armen mot kabelkontakten.",
+    "Надень большую Г-образную балку. Направь короткий конец к разъёму.",
+    "Stecke den großen L-Balken auf. Richte den kurzen Arm zur Kabelbuchse."
+   ],
+   "pages": [
+    14,
+    14
+   ],
+   "parts": {
+    "32526-0": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-34.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit a black pin in the corner.",
+    "Sett en svart pinne i hjørnet.",
+    "Вставь чёрный штифт в угол.",
+    "Stecke einen schwarzen Stift in die Ecke."
+   ],
+   "pages": [
+    14,
+    14
+   ],
+   "parts": {
+    "2780-0": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-35.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide the end of the long beam between the tabs. Line up the middle holes with the end hole.",
+    "Skyv enden av den lange bjelken mellom festene. Rett inn midthullene mot endehullet.",
+    "Вдвинь конец длинной балки между выступами. Совмести средние отверстия с крайним отверстием балки.",
+    "Schiebe das Ende des langen Balkens zwischen die Laschen. Richte beide Mittellöcher am Endloch aus."
+   ],
+   "pages": [
+    14,
+    14
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/sh3ll-game-36.png",
+    "steps/sh3ll-game-36a.png"
+   ]
+  },
+  {
+   "text": [
+    "Push the red pin up into the back hole of the medium motor, long end first.",
+    "Skyv den røde pinnen opp i det bakerste hullet på den mellomstore motoren med lang ende først.",
+    "Вставь красный штифт снизу в заднее отверстие среднего мотора длинным концом вперёд.",
+    "Stecke den roten Stift von unten mit dem langen Ende ins hintere Loch des mittleren Motors."
+   ],
+   "pages": [
+    14,
+    14
+   ],
+   "parts": {
+    "32054-4": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-37.png"
+   ]
+  },
+  {
+   "text": [
+    "Push the tan axle up through both tabs and the beam, cross end first.",
+    "Skyv den beige akselen opp gjennom begge festene og bjelken med kryssenden først.",
+    "Продень бежевую ось снизу через выступы и балку крестовым концом вперёд.",
+    "Schiebe die beige Achse mit dem Kreuzende von unten durch beide Laschen und den Balken."
+   ],
+   "pages": [
+    15,
+    15
+   ],
+   "parts": {
+    "6587-28": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-38.png",
+    "steps/sh3ll-game-38a.png"
+   ]
+  },
+  {
+   "text": [
+    "Stand the grey frame on its short side.",
+    "Sett den grå rammen på kortsiden.",
+    "Поставь серую рамку на короткую сторону.",
+    "Stelle den grauen Rahmen auf die kurze Seite."
+   ],
+   "pages": [
+    16,
+    16
+   ],
+   "parts": {
+    "64179-71": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-39.png"
+   ]
+  },
+  {
+   "text": [
+    "Insert both blue pins, long ends first. Use the second pair of holes from the top.",
+    "Sett inn begge blå pinnene med lang ende først. Bruk det andre hullparet ovenfra.",
+    "Вставь оба синих штифта длинными концами вперёд. Используй вторую пару отверстий сверху.",
+    "Stecke beide blauen Stifte mit den langen Enden ein. Nimm das zweite Lochpaar von oben."
+   ],
+   "pages": [
+    16,
+    16
+   ],
+   "parts": {
+    "6558-1": 2
+   },
+   "pictures": [
+    "steps/sh3ll-game-40.png"
+   ]
+  },
+  {
+   "text": [
+    "Turn the frame over. Fit four black pins in the marked holes.",
+    "Snu rammen. Sett fire svarte pinner i de merkede hullene.",
+    "Переверни рамку. Вставь четыре чёрных штифта в отмеченные отверстия.",
+    "Drehe den Rahmen um. Stecke vier schwarze Stifte in die markierten Löcher."
+   ],
+   "pages": [
+    16,
+    16
+   ],
+   "parts": {
+    "2780-0": 4
+   },
+   "pictures": [
+    "steps/sh3ll-game-41.png"
+   ]
+  },
+  {
+   "text": [
+    "Put three black pins in the outside edge.",
+    "Sett tre svarte pinner i ytterkanten.",
+    "Вставь три чёрных штифта в наружное ребро.",
+    "Stecke drei schwarze Stifte in die Außenkante."
+   ],
+   "pages": [
+    16,
+    16
+   ],
+   "parts": {
+    "2780-0": 3
+   },
+   "pictures": [
+    "steps/sh3ll-game-42.png"
+   ]
+  },
+  {
+   "text": [
+    "Press a 9-hole beam onto the pins. Leave four holes below the last pin.",
+    "Trykk en bjelke med 9 hull på pinnene. La fire hull være ledige under den nederste pinnen.",
+    "Надень балку на 9 отверстий. Под нижним штифтом оставь четыре свободных отверстия.",
+    "Drücke einen 9er-Balken auf die Stifte. Lasse vier Löcher unter dem letzten Stift frei."
+   ],
+   "pages": [
+    16,
+    16
+   ],
+   "parts": {
+    "40490-0": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-43.png"
+   ]
+  },
+  {
+   "text": [
+    "Put two black pins in the lower holes of the other edge.",
+    "Sett to svarte pinner i de nederste hullene på motsatt kant.",
+    "Вставь два чёрных штифта в нижние отверстия другого ребра.",
+    "Stecke zwei schwarze Stifte in die unteren Löcher der anderen Kante."
+   ],
+   "pages": [
+    16,
+    16
+   ],
+   "parts": {
+    "2780-0": 2
+   },
+   "pictures": [
+    "steps/sh3ll-game-44.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit the double-bent beam with its foot towards the black pins.",
+    "Sett på den dobbeltknekte bjelken med foten mot de svarte pinnene.",
+    "Надень балку с двумя изгибами ножкой к чёрным штифтам.",
+    "Setze den doppelt geknickten Balken mit dem Fuß zu den schwarzen Stiften ein."
+   ],
+   "pages": [
+    16,
+    16
+   ],
+   "parts": {
+    "32009-0": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-45.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the two blue pins into the holes beside the motor socket.",
+    "Trykk begge blå pinnene i hullene ved motorkontakten.",
+    "Вставь оба синих штифта в отверстия по бокам разъёма мотора.",
+    "Drücke beide blauen Stifte in die Löcher neben der Motorbuchse."
+   ],
+   "pages": [
+    16,
+    16
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/sh3ll-game-46.png",
+    "steps/sh3ll-game-46a.png",
+    "steps/sh3ll-game-46b.png"
+   ]
+  },
+  {
+   "text": [
+    "Push a 3L axle through the red elbow until flush on the far side.",
+    "Skyv en 3L-aksel gjennom det røde vinkelleddet til den flukter på baksiden.",
+    "Продень ось 3L в красный уголок заподлицо с дальней стороной.",
+    "Schiebe eine 3L-Achse durch den roten Winkel, bis sie hinten bündig ist."
+   ],
+   "pages": [
+    18,
+    18
+   ],
+   "parts": {
+    "4519-71": 1,
+    "6536-4": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-47.png"
+   ]
+  },
+  {
+   "text": [
+    "Put a black pin in the round hole.",
+    "Sett en svart pinne i det runde hullet.",
+    "Вставь чёрный штифт в круглое отверстие.",
+    "Stecke einen schwarzen Stift in das runde Loch."
+   ],
+   "pages": [
+    18,
+    18
+   ],
+   "parts": {
+    "2780-0": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-48.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide the touch sensor onto the axle through its middle hole. Face the red button up.",
+    "Tre trykksensoren på akselen gjennom midthullet. La den røde knappen vende opp.",
+    "Надень датчик касания на ось средним отверстием. Красная кнопка смотрит вверх.",
+    "Schiebe den Berührungssensor mit dem Mittelloch auf die Achse. Der rote Knopf zeigt nach oben."
+   ],
+   "pages": [
+    18,
+    18
+   ],
+   "parts": {
+    "95648-15": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-49.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the grey block onto the axle and into the other two holes.",
+    "Trykk den grå blokken på akselen og inn i de to andre hullene.",
+    "Надень серый блок на ось и вставь в два свободных отверстия.",
+    "Drücke den grauen Block auf die Achse und in beide freien Löcher."
+   ],
+   "pages": [
+    18,
+    18
+   ],
+   "parts": {
+    "48989-71": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-50.png",
+    "steps/sh3ll-game-50a.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit a black pin level with the first.",
+    "Sett inn en svart pinne på høyde med den første.",
+    "Вставь чёрный штифт на уровне первого.",
+    "Stecke einen schwarzen Stift auf Höhe des ersten ein."
+   ],
+   "pages": [
+    18,
+    18
+   ],
+   "parts": {
+    "2780-0": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-51.png"
+   ]
+  },
+  {
+   "text": [
+    "Count from the top of the 9-hole beam. Press the sensor pins into holes 2 and 4.",
+    "Tell fra toppen av bjelken med 9 hull. Trykk pinnene på sensoren inn i hull 2 og 4.",
+    "Считай сверху на балке с 9 отверстиями. Вставь штифты датчика во второе и четвёртое отверстия.",
+    "Zähle am 9er-Balken von oben. Drücke die Sensorstifte in Loch 2 und 4."
+   ],
+   "pages": [
+    18,
+    18
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/sh3ll-game-52.png"
+   ]
+  },
+  {
+   "text": [
+    "Stack two cams. Push a 3L axle through each end, flush underneath.",
+    "Legg to kammer oppå hverandre. Tre en 3L-aksel gjennom hver ende til den flukter under.",
+    "Сложи два кулачка. Вставь с каждого края по оси 3L заподлицо снизу.",
+    "Lege zwei Nocken aufeinander. Schiebe an jedem Ende eine 3L-Achse unten bündig durch."
+   ],
+   "pages": [
+    19,
+    19
+   ],
+   "parts": {
+    "4519-71": 2,
+    "6575a-0": 2
+   },
+   "pictures": [
+    "steps/sh3ll-game-53.png",
+    "steps/sh3ll-game-53a.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide a 36-tooth gear onto both axles.",
+    "Tre et tannhjul med 36 tenner på begge akslene.",
+    "Надень шестерню с 36 зубьями на обе оси.",
+    "Schiebe ein Zahnrad mit 36 Zähnen auf beide Achsen."
+   ],
+   "pages": [
+    19,
+    19
+   ],
+   "parts": {
+    "32498-0": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-54.png"
+   ]
+  },
+  {
+   "text": [
+    "Push a tan axle through the centre, cross end first.",
+    "Skyv en beige aksel gjennom midten med kryssenden først.",
+    "Продень бежевую ось через центр крестовым концом вперёд.",
+    "Schiebe eine beige Achse mit dem Kreuzende durch die Mitte."
+   ],
+   "pages": [
+    19,
+    19
+   ],
+   "parts": {
+    "6587-28": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-55.png",
+    "steps/sh3ll-game-55a.png"
+   ]
+  },
+  {
+   "text": [
+    "Push two red axles into the free holes. Keep all four ends level.",
+    "Skyv to røde aksler inn i de ledige hullene. La alle fire endene stå like høyt.",
+    "Вставь две красные оси в свободные отверстия. Выровняй все четыре конца.",
+    "Stecke zwei rote Achsen in die freien Löcher. Richte alle vier Enden auf gleicher Höhe aus."
+   ],
+   "pages": [
+    19,
+    19
+   ],
+   "parts": {
+    "32062-4": 2
+   },
+   "pictures": [
+    "steps/sh3ll-game-56.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit the four red blades. Point the tips away from the centre.",
+    "Sett på de fire røde bladene. La spissene peke bort fra midten.",
+    "Надень четыре красные лопасти. Направь концы от центра.",
+    "Stecke die vier roten Blätter auf. Die Spitzen zeigen nach außen."
+   ],
+   "pages": [
+    19,
+    19
+   ],
+   "parts": {
+    "41669-4": 4
+   },
+   "pictures": [
+    "steps/sh3ll-game-57.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the tan axle into the red button. Check that the button springs back.",
+    "Trykk den beige akselen i den røde knappen. Sjekk at knappen spretter tilbake.",
+    "Вставь бежевую ось в красную кнопку. Проверь, что кнопка возвращается на место.",
+    "Drücke die beige Achse in den roten Knopf. Prüfe, ob er zurückfedert."
+   ],
+   "pages": [
+    19,
+    19
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/sh3ll-game-58.png",
+    "steps/sh3ll-game-58a.png"
+   ]
+  },
+  {
+   "text": [
+    "Press a large L-beam onto the four pins beside the button.",
+    "Trykk en stor L-bjelke på de fire pinnene ved knappen.",
+    "Надень большую Г-образную балку на четыре штифта рядом с кнопкой.",
+    "Drücke einen großen L-Balken auf die vier Stifte neben dem Knopf."
+   ],
+   "pages": [
+    20,
+    20
+   ],
+   "parts": {
+    "32526-0": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-59.png"
+   ]
+  },
+  {
+   "text": [
+    "Take a large motor. Find the two tabs beside the cable socket.",
+    "Ta en stor motor. Finn de to festene ved kabelkontakten.",
+    "Возьми большой мотор. Найди два выступа около разъёма.",
+    "Nimm einen großen Motor. Suche die beiden Laschen neben der Kabelbuchse."
+   ],
+   "pages": [
+    22,
+    22
+   ],
+   "parts": {
+    "95658-15": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-60.png"
+   ]
+  },
+  {
+   "text": [
+    "Put black pins in both end holes of the upper tab.",
+    "Sett svarte pinner i begge endehullene på det øvre festet.",
+    "Вставь чёрные штифты в крайние отверстия верхнего выступа.",
+    "Stecke schwarze Stifte in beide Endlöcher der oberen Lasche."
+   ],
+   "pages": [
+    22,
+    22
+   ],
+   "parts": {
+    "2780-0": 2
+   },
+   "pictures": [
+    "steps/sh3ll-game-61.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit the 5-hole beam. Leave two free holes by the socket.",
+    "Sett på bjelken med 5 hull. La to hull stå fri ved kontakten.",
+    "Надень балку на 5 отверстий. Оставь два отверстия свободными у разъёма.",
+    "Stecke den 5er-Balken auf. Lass zwei Löcher an der Buchse frei."
+   ],
+   "pages": [
+    22,
+    22
+   ],
+   "parts": {
+    "32316-0": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-62.png"
+   ]
+  },
+  {
+   "text": [
+    "Put a black pin in the free end hole.",
+    "Sett en svart pinne i det ledige endehullet.",
+    "Вставь чёрный штифт в свободное крайнее отверстие.",
+    "Stecke einen schwarzen Stift ins freie Endloch."
+   ],
+   "pages": [
+    22,
+    22
+   ],
+   "parts": {
+    "2780-0": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-63.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide the end of the long beam between the tabs. Line up the middle holes with the end hole.",
+    "Skyv enden av den lange bjelken mellom festene. Rett inn midthullene mot endehullet.",
+    "Вдвинь конец длинной балки между выступами. Совмести средние отверстия с крайним отверстием балки.",
+    "Schiebe das Ende des langen Balkens zwischen die Laschen. Richte beide Mittellöcher am Endloch aus."
+   ],
+   "pages": [
+    22,
+    22
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/sh3ll-game-64.png",
+    "steps/sh3ll-game-64a.png"
+   ]
+  },
+  {
+   "text": [
+    "Push the tan axle up through both tabs and the beam, cross end first.",
+    "Skyv den beige akselen opp gjennom begge festene og bjelken med kryssenden først.",
+    "Продень бежевую ось снизу через выступы и балку крестовым концом вперёд.",
+    "Schiebe die beige Achse mit dem Kreuzende von unten durch beide Laschen und den Balken."
+   ],
+   "pages": [
+    23,
+    23
+   ],
+   "parts": {
+    "6587-28": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-65.png",
+    "steps/sh3ll-game-65a.png"
+   ]
+  },
+  {
+   "text": [
+    "Stand the grey frame on its short side.",
+    "Sett den grå rammen på kortsiden.",
+    "Поставь серую рамку на короткую сторону.",
+    "Stelle den grauen Rahmen auf die kurze Seite."
+   ],
+   "pages": [
+    21,
+    21
+   ],
+   "parts": {
+    "64179-71": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-66.png"
+   ]
+  },
+  {
+   "text": [
+    "Insert both blue pins, long ends first. Use the second pair of holes from the top.",
+    "Sett inn begge blå pinnene med lang ende først. Bruk det andre hullparet ovenfra.",
+    "Вставь оба синих штифта длинными концами вперёд. Используй вторую пару отверстий сверху.",
+    "Stecke beide blauen Stifte mit den langen Enden ein. Nimm das zweite Lochpaar von oben."
+   ],
+   "pages": [
+    21,
+    21
+   ],
+   "parts": {
+    "6558-1": 2
+   },
+   "pictures": [
+    "steps/sh3ll-game-67.png"
+   ]
+  },
+  {
+   "text": [
+    "Turn the frame over. Fit four black pins in the marked holes.",
+    "Snu rammen. Sett fire svarte pinner i de merkede hullene.",
+    "Переверни рамку. Вставь четыре чёрных штифта в отмеченные отверстия.",
+    "Drehe den Rahmen um. Stecke vier schwarze Stifte in die markierten Löcher."
+   ],
+   "pages": [
+    21,
+    21
+   ],
+   "parts": {
+    "2780-0": 4
+   },
+   "pictures": [
+    "steps/sh3ll-game-68.png"
+   ]
+  },
+  {
+   "text": [
+    "Put three black pins in the outside edge.",
+    "Sett tre svarte pinner i ytterkanten.",
+    "Вставь три чёрных штифта в наружное ребро.",
+    "Stecke drei schwarze Stifte in die Außenkante."
+   ],
+   "pages": [
+    21,
+    21
+   ],
+   "parts": {
+    "2780-0": 3
+   },
+   "pictures": [
+    "steps/sh3ll-game-69.png"
+   ]
+  },
+  {
+   "text": [
+    "Press a 9-hole beam onto the pins. Leave four holes below the last pin.",
+    "Trykk en bjelke med 9 hull på pinnene. La fire hull være ledige under den nederste pinnen.",
+    "Надень балку на 9 отверстий. Под нижним штифтом оставь четыре свободных отверстия.",
+    "Drücke einen 9er-Balken auf die Stifte. Lasse vier Löcher unter dem letzten Stift frei."
+   ],
+   "pages": [
+    21,
+    21
+   ],
+   "parts": {
+    "40490-0": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-70.png"
+   ]
+  },
+  {
+   "text": [
+    "Put two black pins in the lower holes of the other edge.",
+    "Sett to svarte pinner i de nederste hullene på motsatt kant.",
+    "Вставь два чёрных штифта в нижние отверстия другого ребра.",
+    "Stecke zwei schwarze Stifte in die unteren Löcher der anderen Kante."
+   ],
+   "pages": [
+    21,
+    21
+   ],
+   "parts": {
+    "2780-0": 2
+   },
+   "pictures": [
+    "steps/sh3ll-game-71.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit the double-bent beam with its foot towards the black pins.",
+    "Sett på den dobbeltknekte bjelken med foten mot de svarte pinnene.",
+    "Надень балку с двумя изгибами ножкой к чёрным штифтам.",
+    "Setze den doppelt geknickten Balken mit dem Fuß zu den schwarzen Stiften ein."
+   ],
+   "pages": [
+    21,
+    21
+   ],
+   "parts": {
+    "32009-0": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-72.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the two blue pins into the holes beside the motor socket.",
+    "Trykk begge blå pinnene i hullene ved motorkontakten.",
+    "Вставь оба синих штифта в отверстия по бокам разъёма мотора.",
+    "Drücke beide blauen Stifte in die Löcher neben der Motorbuchse."
+   ],
+   "pages": [
+    21,
+    21
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/sh3ll-game-73.png",
+    "steps/sh3ll-game-73a.png",
+    "steps/sh3ll-game-73b.png"
+   ]
+  },
+  {
+   "text": [
+    "Take another 13-hole beam.",
+    "Ta en ny bjelke med 13 hull.",
+    "Возьми ещё одну балку на 13 отверстий.",
+    "Nimm einen weiteren 13er-Balken."
+   ],
+   "pages": [
+    17,
+    17
+   ],
+   "parts": {
+    "41239-0": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-74.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit black pins in the two holes at each end.",
+    "Sett svarte pinner i de to hullene i hver ende.",
+    "Вставь по два чёрных штифта с каждого конца.",
+    "Stecke an jedem Ende zwei schwarze Stifte ein."
+   ],
+   "pages": [
+    17,
+    17
+   ],
+   "parts": {
+    "2780-0": 4
+   },
+   "pictures": [
+    "steps/sh3ll-game-75.png"
+   ]
+  },
+  {
+   "text": [
+    "Put the short arms of two L-beams on the pins. The long arms hang down.",
+    "Sett de korte armene på to L-bjelker på pinnene. De lange armene henger ned.",
+    "Надень короткие концы двух Г-образных балок на штифты. Длинные концы направь вниз.",
+    "Setze die kurzen Arme zweier L-Balken auf die Stifte. Die langen Arme hängen nach unten."
+   ],
+   "pages": [
+    17,
+    17
+   ],
+   "parts": {
+    "32526-0": 2
+   },
+   "pictures": [
+    "steps/sh3ll-game-76.png"
+   ]
+  },
+  {
+   "text": [
+    "Press both L-beams onto the frames. Use three pins on each side.",
+    "Trykk begge L-bjelkene på rammene. Bruk tre pinner på hver side.",
+    "Прижми Г-образные балки к рамкам. Используй по три штифта с каждой стороны.",
+    "Drücke die L-Balken auf die Rahmen. Nimm auf jeder Seite drei Stifte."
+   ],
+   "pages": [
+    17,
+    17
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/sh3ll-game-77.png",
+    "steps/sh3ll-game-77a.png"
+   ]
+  },
+  {
+   "text": [
+    "Take a small L-beam. Fit the blue pin cross end first. Add a black pin beside it.",
+    "Ta en liten L-bjelke. Sett inn den blå pinnen med kryssenden først. Sett en svart pinne ved siden av.",
+    "Возьми маленькую Г-образную балку. Вставь синий штифт крестовым концом. Рядом вставь чёрный.",
+    "Nimm einen kleinen L-Balken. Stecke den blauen Stift mit dem Kreuzende ein. Setze daneben einen schwarzen Stift."
+   ],
+   "pages": [
+    24,
+    24
+   ],
+   "parts": {
+    "2780-0": 1,
+    "32140-0": 1,
+    "43093-1": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-78.png"
+   ]
+  },
+  {
+   "text": [
+    "Push a black pin into the short arm from above.",
+    "Sett en svart pinne i den korte armen ovenfra.",
+    "Вставь чёрный штифт сверху в короткий конец.",
+    "Stecke von oben einen schwarzen Stift in den kurzen Arm."
+   ],
+   "pages": [
+    24,
+    24
+   ],
+   "parts": {
+    "2780-0": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-79.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit the small L-beam on the frame and the black pin beside it.",
+    "Sett den lille L-bjelken på rammen og den svarte pinnen ved siden av.",
+    "Надень маленькую Г-образную балку на рамку и соседний чёрный штифт.",
+    "Stecke den kleinen L-Balken auf den Rahmen und den schwarzen Stift daneben."
+   ],
+   "pages": [
+    24,
+    24
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/sh3ll-game-80.png"
+   ]
+  },
+  {
+   "text": [
+    "Take a small L-beam. Fit the blue pin cross end first. Add a black pin beside it.",
+    "Ta en liten L-bjelke. Sett inn den blå pinnen med kryssenden først. Sett en svart pinne ved siden av.",
+    "Возьми маленькую Г-образную балку. Вставь синий штифт крестовым концом. Рядом вставь чёрный.",
+    "Nimm einen kleinen L-Balken. Stecke den blauen Stift mit dem Kreuzende ein. Setze daneben einen schwarzen Stift."
+   ],
+   "pages": [
+    24,
+    24
+   ],
+   "parts": {
+    "2780-0": 1,
+    "32140-0": 1,
+    "43093-1": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-81.png"
+   ]
+  },
+  {
+   "text": [
+    "Push a black pin into the short arm from above.",
+    "Sett en svart pinne i den korte armen ovenfra.",
+    "Вставь чёрный штифт сверху в короткий конец.",
+    "Stecke von oben einen schwarzen Stift in den kurzen Arm."
+   ],
+   "pages": [
+    24,
+    24
+   ],
+   "parts": {
+    "2780-0": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-82.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit the small L-beam on the frame and the black pin beside it.",
+    "Sett den lille L-bjelken på rammen og den svarte pinnen ved siden av.",
+    "Надень маленькую Г-образную балку на рамку и соседний чёрный штифт.",
+    "Stecke den kleinen L-Balken auf den Rahmen und den schwarzen Stift daneben."
+   ],
+   "pages": [
+    24,
+    24
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/sh3ll-game-83.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the short white panel onto the top pin. Rest its tip on the motor.",
+    "Trykk det korte hvite panelet på den øverste pinnen. La spissen hvile på motoren.",
+    "Надень короткую белую панель на верхний штифт. Положи кончик на мотор.",
+    "Stecke die kurze weiße Verkleidung auf den oberen Stift. Lege die Spitze auf den Motor."
+   ],
+   "pages": [
+    25,
+    25
+   ],
+   "parts": {
+    "64391-15": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-84.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the short white panel onto the top pin. Rest its tip on the motor.",
+    "Trykk det korte hvite panelet på den øverste pinnen. La spissen hvile på motoren.",
+    "Надень короткую белую панель на верхний штифт. Положи кончик на мотор.",
+    "Stecke die kurze weiße Verkleidung auf den oberen Stift. Lege die Spitze auf den Motor."
+   ],
+   "pages": [
+    25,
+    25
+   ],
+   "parts": {
+    "64683-15": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-85.png"
+   ]
+  },
+  {
+   "text": [
+    "Insert a 3L axle from above into the grey connector. Leave two hole widths above it.",
+    "Sett en 3L-aksel ovenfra i det grå leddet. La to hullbredder stå over.",
+    "Вставь ось 3L сверху в серый соединитель. Оставь сверху длину двух отверстий.",
+    "Stecke eine 3L-Achse von oben in den grauen Verbinder. Lass oben zwei Lochbreiten frei."
+   ],
+   "pages": [
+    26,
+    26
+   ],
+   "parts": {
+    "4519-71": 1,
+    "63869-71": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-86.png",
+    "steps/sh3ll-game-86a.png"
+   ]
+  },
+  {
+   "text": [
+    "Lower the end hole of the infrared sensor onto the axle. Face the black window away from the three holes.",
+    "Senk endehullet på den infrarøde sensoren ned på akselen. Vend det svarte vinduet bort fra de tre hullene.",
+    "Надень инфракрасный датчик крайним отверстием на ось. Направь чёрное окно от трёх отверстий.",
+    "Setze den Infrarotsensor mit dem Endloch auf die Achse. Das schwarze Fenster zeigt von den drei Löchern weg."
+   ],
+   "pages": [
+    26,
+    26
+   ],
+   "parts": {
+    "95654-15": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-87.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit a blue axle pin in the middle hole, cross end first.",
+    "Sett en blå akselpinne i midthullet med kryssenden først.",
+    "Вставь синий штифт с осью в среднее отверстие крестовым концом.",
+    "Stecke einen blauen Achsstift mit dem Kreuzende ins Mittelloch."
+   ],
+   "pages": [
+    26,
+    26
+   ],
+   "parts": {
+    "43093-1": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-88.png"
+   ]
+  },
+  {
+   "text": [
+    "Press a short beam onto the pin and axle.",
+    "Trykk en kort bjelke på pinnen og akselen.",
+    "Надень короткую балку на штифт и ось.",
+    "Drücke einen kurzen Balken auf Stift und Achse."
+   ],
+   "pages": [
+    26,
+    26
+   ],
+   "parts": {
+    "60483-0": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-89.png",
+    "steps/sh3ll-game-89a.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the three-hole connector onto the two pins beside the motor socket. The window faces out.",
+    "Trykk leddet med tre hull på begge pinnene ved motorkontakten. La vinduet vende utover.",
+    "Надень соединитель с тремя отверстиями на два штифта у разъёма мотора. Окно смотрит наружу.",
+    "Stecke den Verbinder mit drei Löchern auf beide Stifte neben der Motorbuchse. Das Fenster zeigt nach außen."
+   ],
+   "pages": [
+    26,
+    26
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/sh3ll-game-90.png",
+    "steps/sh3ll-game-90a.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit the long blue pin in the middle of the short arm, short end first. Add a black pin beside the bend.",
+    "Sett den lange blå pinnen i midten av den korte armen med kort ende først. Sett en svart pinne ved knekken.",
+    "Вставь длинный синий штифт коротким концом в середину короткого плеча. Вставь чёрный штифт у изгиба.",
+    "Stecke den langen blauen Stift mit dem kurzen Ende in die Mitte des kurzen Arms. Setze einen schwarzen Stift neben den Knick."
+   ],
+   "pages": [
+    27,
+    27
+   ],
+   "parts": {
+    "2780-0": 1,
+    "32009-0": 1,
+    "6558-1": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-91.png"
+   ]
+  },
+  {
+   "text": [
+    "Press a 3-hole beam onto both pins.",
+    "Trykk en bjelke med 3 hull på begge pinnene.",
+    "Надень балку на 3 отверстия на оба штифта.",
+    "Drücke einen 3er-Balken auf beide Stifte."
+   ],
+   "pages": [
+    27,
+    27
+   ],
+   "parts": {
+    "32523-0": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-92.png",
+    "steps/sh3ll-game-92a.png"
+   ]
+  },
+  {
+   "text": [
+    "Use two blue axle pins. Insert the cross end at the bottom and the round end just below the bend.",
+    "Bruk to blå akselpinner. Sett kryssenden nederst og den runde enden rett under knekken.",
+    "Возьми два синих штифта с осью. Внизу вставь крестовый конец, у изгиба круглый.",
+    "Nimm zwei blaue Achsstifte. Stecke unten das Kreuzende ein und direkt unter dem Knick das runde Ende."
+   ],
+   "pages": [
+    27,
+    27
+   ],
+   "parts": {
+    "43093-1": 2
+   },
+   "pictures": [
+    "steps/sh3ll-game-93.png"
+   ]
+  },
+  {
+   "text": [
+    "Hold a tall panel beside the beam. Tuck its bottom edge under the blue pin.",
+    "Hold et høyt panel ved siden av bjelken. Før den nedre kanten under den blå pinnen.",
+    "Приложи высокую панель к балке. Заведи нижний край под синий штифт.",
+    "Halte die hohe Verkleidung neben den Balken. Schiebe den unteren Rand unter den blauen Stift."
+   ],
+   "pages": [
+    32,
+    32
+   ],
+   "parts": {
+    "64393-15": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-94.png"
+   ]
+  },
+  {
+   "text": [
+    "Hold the panel against the beam. Push one pin of the grey block up into the panel.",
+    "Hold panelet mot bjelken. Skyv én pinne på den grå blokken opp i panelet.",
+    "Придерживай панель у балки. Вставь один штифт серого блока снизу в панель.",
+    "Halte die Verkleidung am Balken fest. Schiebe einen Stift des grauen Blocks von unten in die Verkleidung."
+   ],
+   "pages": [
+    27,
+    27
+   ],
+   "parts": {
+    "48989-71": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-95.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit a black pin below the panel. Put a blue axle pin in the next end hole, round end first.",
+    "Sett en svart pinne under panelet. Sett en blå akselpinne i det andre endehullet med rund ende først.",
+    "Вставь чёрный штифт под панель. В другое крайнее отверстие вставь синий штифт круглым концом.",
+    "Stecke einen schwarzen Stift unter die Verkleidung. Stecke einen blauen Achsstift mit dem runden Ende ins andere Endloch."
+   ],
+   "pages": [
+    27,
+    27
+   ],
+   "parts": {
+    "2780-0": 1,
+    "43093-1": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-96.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the other double-bent beam onto all four pins. Match the cross holes to the blue cross ends.",
+    "Trykk den andre dobbeltknekte bjelken på de fire pinnene. Rett krysshullene mot de blå akselendene.",
+    "Надень вторую балку с двумя изгибами на четыре штифта. Совмести крестовые отверстия с синими концами осей.",
+    "Drücke den zweiten Doppelknickbalken auf die vier Stifte. Richte die Kreuzlöcher an den blauen Achsenden aus."
+   ],
+   "pages": [
+    27,
+    27
+   ],
+   "parts": {
+    "32009-0": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-97.png",
+    "steps/sh3ll-game-97a.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit the long blue pin in the middle of the short arm, short end first. Add a black pin beside the bend.",
+    "Sett den lange blå pinnen i midten av den korte armen med kort ende først. Sett en svart pinne ved knekken.",
+    "Вставь длинный синий штифт коротким концом в середину короткого плеча. Вставь чёрный штифт у изгиба.",
+    "Stecke den langen blauen Stift mit dem kurzen Ende in die Mitte des kurzen Arms. Setze einen schwarzen Stift neben den Knick."
+   ],
+   "pages": [
+    28,
+    28
+   ],
+   "parts": {
+    "2780-0": 1,
+    "32009-0": 1,
+    "6558-1": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-98.png"
+   ]
+  },
+  {
+   "text": [
+    "Press a 3-hole beam onto both pins.",
+    "Trykk en bjelke med 3 hull på begge pinnene.",
+    "Надень балку на 3 отверстия на оба штифта.",
+    "Drücke einen 3er-Balken auf beide Stifte."
+   ],
+   "pages": [
+    28,
+    28
+   ],
+   "parts": {
+    "32523-0": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-99.png",
+    "steps/sh3ll-game-99a.png"
+   ]
+  },
+  {
+   "text": [
+    "Use two blue axle pins. Insert the cross end at the bottom and the round end just below the bend.",
+    "Bruk to blå akselpinner. Sett kryssenden nederst og den runde enden rett under knekken.",
+    "Возьми два синих штифта с осью. Внизу вставь крестовый конец, у изгиба круглый.",
+    "Nimm zwei blaue Achsstifte. Stecke unten das Kreuzende ein und direkt unter dem Knick das runde Ende."
+   ],
+   "pages": [
+    28,
+    28
+   ],
+   "parts": {
+    "43093-1": 2
+   },
+   "pictures": [
+    "steps/sh3ll-game-100.png"
+   ]
+  },
+  {
+   "text": [
+    "Hold a tall panel beside the beam. Tuck its bottom edge under the blue pin.",
+    "Hold et høyt panel ved siden av bjelken. Før den nedre kanten under den blå pinnen.",
+    "Приложи высокую панель к балке. Заведи нижний край под синий штифт.",
+    "Halte die hohe Verkleidung neben den Balken. Schiebe den unteren Rand unter den blauen Stift."
+   ],
+   "pages": [
+    32,
+    32
+   ],
+   "parts": {
+    "64681-15": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-101.png"
+   ]
+  },
+  {
+   "text": [
+    "Hold the panel against the beam. Push one pin of the grey block up into the panel.",
+    "Hold panelet mot bjelken. Skyv én pinne på den grå blokken opp i panelet.",
+    "Придерживай панель у балки. Вставь один штифт серого блока снизу в панель.",
+    "Halte die Verkleidung am Balken fest. Schiebe einen Stift des grauen Blocks von unten in die Verkleidung."
+   ],
+   "pages": [
+    28,
+    28
+   ],
+   "parts": {
+    "48989-71": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-102.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit a black pin below the panel. Put a blue axle pin in the next end hole, round end first.",
+    "Sett en svart pinne under panelet. Sett en blå akselpinne i det andre endehullet med rund ende først.",
+    "Вставь чёрный штифт под панель. В другое крайнее отверстие вставь синий штифт круглым концом.",
+    "Stecke einen schwarzen Stift unter die Verkleidung. Stecke einen blauen Achsstift mit dem runden Ende ins andere Endloch."
+   ],
+   "pages": [
+    28,
+    28
+   ],
+   "parts": {
+    "2780-0": 1,
+    "43093-1": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-103.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the other double-bent beam onto all four pins. Match the cross holes to the blue cross ends.",
+    "Trykk den andre dobbeltknekte bjelken på de fire pinnene. Rett krysshullene mot de blå akselendene.",
+    "Надень вторую балку с двумя изгибами на четыре штифта. Совмести крестовые отверстия с синими концами осей.",
+    "Drücke den zweiten Doppelknickbalken auf die vier Stifte. Richte die Kreuzlöcher an den blauen Achsenden aus."
+   ],
+   "pages": [
+    28,
+    28
+   ],
+   "parts": {
+    "32009-0": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-104.png",
+    "steps/sh3ll-game-104a.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit the rechargeable battery or six AA cells. Hold the EV3 with ports 1 to 4 at the front.",
+    "Sett i det oppladbare batteriet eller seks AA-batterier. Hold EV3-klossen med port 1 til 4 foran.",
+    "Установи аккумулятор или шесть батареек AA. Держи EV3 портами с 1 по 4 вперёд.",
+    "Setze den Akku oder sechs AA-Batterien ein. Halte den EV3 mit den Anschlüssen 1 bis 4 nach vorn."
+   ],
+   "pages": [
+    31,
+    31
+   ],
+   "parts": {
+    "95646-15": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-105.png"
+   ]
+  },
+  {
+   "text": [
+    "Count along the side from the end with ports A to D. Insert the blue pin in the third hole beside the screen.",
+    "Tell langs siden fra enden med port A til D. Skyv den blå pinnen inn i det tredje hullet ved skjermen.",
+    "Считай вдоль боковой стороны от разъёмов A–D. Вставь синий штифт в третье отверстие у экрана.",
+    "Zähle an der Seite vom Ende mit den Anschlüssen A bis D aus. Schiebe den blauen Stift ins dritte Loch neben dem Display."
+   ],
+   "pages": [
+    31,
+    31
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/sh3ll-game-106.png",
+    "steps/sh3ll-game-106a.png"
+   ]
+  },
+  {
+   "text": [
+    "Count along the side from the end with ports A to D. Insert the blue pin in the third hole beside the screen.",
+    "Tell langs siden fra enden med port A til D. Skyv den blå pinnen inn i det tredje hullet ved skjermen.",
+    "Считай вдоль боковой стороны от разъёмов A–D. Вставь синий штифт в третье отверстие у экрана.",
+    "Zähle an der Seite vom Ende mit den Anschlüssen A bis D aus. Schiebe den blauen Stift ins dritte Loch neben dem Display."
+   ],
+   "pages": [
+    31,
+    31
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/sh3ll-game-107.png",
+    "steps/sh3ll-game-107a.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit the end holes of the last 13-hole beam onto the two grey pins under the EV3.",
+    "Sett endehullene på den siste bjelken med 13 hull på de to grå pinnene under EV3-klossen.",
+    "Надень последнюю балку на 13 отверстий крайними отверстиями на два серых штифта под EV3.",
+    "Drücke die Endlöcher des letzten 13er-Balkens auf die beiden grauen Stifte unter dem EV3."
+   ],
+   "pages": [
+    29,
+    29
+   ],
+   "parts": {
+    "41239-0": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-108.png",
+    "steps/sh3ll-game-108a.png"
+   ]
+  },
+  {
+   "text": [
+    "Lower both towers. Fit the beam on three black pins and the panels on the rear pins. Press all four grey pins into place.",
+    "Senk begge støttene. Sett bjelken på tre svarte pinner og panelene på de bakre pinnene. Trykk alle fire grå pinner på plass.",
+    "Опусти обе стойки. Надень балку на три чёрных штифта, а панели на задние штифты. Вставь все четыре серых штифта.",
+    "Senke beide Stützen ab. Setze den Balken auf drei schwarze Stifte und die Verkleidungen auf die hinteren Stifte. Drücke alle vier grauen Stifte fest."
+   ],
+   "pages": [
+    29,
+    29
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/sh3ll-game-109.png",
+    "steps/sh3ll-game-109a.png",
+    "steps/sh3ll-game-109b.png"
+   ]
+  },
+  {
+   "text": [
+    "Set the screen about 23° above horizontal. Keep the charging socket clear above the beam.",
+    "Vipp skjermen omtrent 23° opp fra vannrett. Hold ladekontakten fri over bjelken.",
+    "Наклони экран примерно на 23° к горизонтали. Оставь разъём зарядки свободным над балкой.",
+    "Neige das Display um etwa 23° zur Waagerechten. Halte die Ladebuchse über dem Balken frei."
+   ],
+   "pages": [
+    31,
+    31
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/sh3ll-game-110.png"
+   ]
+  },
+  {
+   "text": [
+    "The colours help you trace each cable. Plug a 25 cm cable into the touch sensor from below. Bring the free plug up in front.",
+    "Fargene hjelper deg å følge hver kabel. Sett en 25 cm kabel i trykksensoren nedenfra. Før den løse pluggen opp foran.",
+    "Цвета помогают проследить путь каждого кабеля. Вставь кабель 25 см в датчик касания снизу. Подними свободный штекер спереди.",
+    "Die Farben zeigen den Weg der Kabel. Stecke ein 25-cm-Kabel von unten in den Berührungssensor. Führe den freien Stecker vorne nach oben."
+   ],
+   "pages": [
+    30,
+    30
+   ],
+   "parts": {},
+   "cables": {
+    "25 cm": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-111.png",
+    "steps/sh3ll-game-111a.png"
+   ]
+  },
+  {
+   "text": [
+    "Plug a 25 cm cable into the infrared sensor. Keep the motor socket clear.",
+    "Koble en 25 cm kabel til den infrarøde sensoren. Hold motorkontakten fri.",
+    "Подключи кабель 25 см к инфракрасному датчику. Оставь разъём мотора свободным.",
+    "Stecke ein 25-cm-Kabel in den Infrarotsensor. Lass die Motorbuchse frei."
+   ],
+   "pages": [
+    30,
+    30
+   ],
+   "parts": {},
+   "cables": {
+    "25 cm": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-112.png",
+    "steps/sh3ll-game-112a.png"
+   ]
+  },
+  {
+   "text": [
+    "Connect the touch sensor to port 1. Keep the loop above the moving beams.",
+    "Koble trykksensoren til port 1. Hold løkken over de bevegelige bjelkene.",
+    "Подключи датчик касания к порту 1. Оставь петлю над подвижными балками.",
+    "Verbinde den Berührungssensor mit Anschluss 1. Halte die Schlaufe über den beweglichen Balken."
+   ],
+   "pages": [
+    31,
+    31
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/sh3ll-game-113.png",
+    "steps/sh3ll-game-113a.png"
+   ]
+  },
+  {
+   "text": [
+    "Run the infrared cable inside the upright to port 4. Keep it clear of the claw.",
+    "Før kabelen fra den infrarøde sensoren innenfor støtten til port 4. Hold den unna kloen.",
+    "Проведи кабель инфракрасного датчика с внутренней стороны стойки к порту 4. Не задевай захват.",
+    "Führe das Infrarotkabel innen an der Stütze zu Anschluss 4. Halte es vom Greifer fern."
+   ],
+   "pages": [
+    31,
+    31
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/sh3ll-game-114.png",
+    "steps/sh3ll-game-114a.png"
+   ]
+  },
+  {
+   "text": [
+    "Use a 35 cm cable from the medium motor to A. Loop it behind the EV3.",
+    "Bruk en 35 cm kabel fra den mellomstore motoren til A. Legg løkken bak EV3-klossen.",
+    "Соедини средний мотор с портом A кабелем 35 см. Уложи петлю позади EV3.",
+    "Verbinde den mittleren Motor mit A über ein 35-cm-Kabel. Lege die Schlaufe hinter den EV3."
+   ],
+   "pages": [
+    33,
+    33
+   ],
+   "parts": {},
+   "cables": {
+    "35 cm": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-115.png",
+    "steps/sh3ll-game-115a.png"
+   ]
+  },
+  {
+   "text": [
+    "Face the screen. Connect the large motor on your left to B with a 25 cm cable.",
+    "Se mot skjermen. Koble den store motoren til venstre til B med en 25 cm kabel.",
+    "Встань лицом к экрану. Подключи левый большой мотор к B кабелем 25 см.",
+    "Schau auf das Display. Verbinde den großen Motor links mit B über ein 25-cm-Kabel."
+   ],
+   "pages": [
+    34,
+    34
+   ],
+   "parts": {},
+   "cables": {
+    "25 cm": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-116.png",
+    "steps/sh3ll-game-116a.png"
+   ]
+  },
+  {
+   "text": [
+    "Hold the infrared cable aside. Connect the other large motor to C with a 25 cm cable. Check that all plugs click in.",
+    "Hold kabelen til den infrarøde sensoren til side. Koble den andre store motoren til C med en 25 cm kabel. Sjekk at alle pluggene klikker på plass.",
+    "Отведи кабель инфракрасного датчика в сторону. Подключи второй большой мотор к C кабелем 25 см. Проверь, что все штекеры защёлкнулись.",
+    "Halte das Kabel des Infrarotsensors zur Seite. Verbinde den anderen großen Motor mit C über ein 25-cm-Kabel. Prüfe, ob alle Stecker einrasten."
+   ],
+   "pages": [
+    34,
+    34
+   ],
+   "parts": {},
+   "cables": {
+    "25 cm": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-117.png",
+    "steps/sh3ll-game-117a.png"
+   ]
+  },
+  {
+   "text": [
+    "Take a 4L axle with a stop. Hold the stop at the bottom.",
+    "Ta en 4L-aksel med stopp. Hold stoppen nederst.",
+    "Возьми ось 4L с упором. Держи упором вниз.",
+    "Nimm eine 4L-Achse mit Anschlag. Halte den Anschlag unten."
+   ],
+   "pages": [
+    35,
+    35
+   ],
+   "parts": {
+    "87083-72": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-118.png"
+   ]
+  },
+  {
+   "text": [
+    "Lower a 15-hole beam onto the axle through hole 8.",
+    "Tre en bjelke med 15 hull på akselen gjennom hull 8.",
+    "Надень балку на 15 отверстий на ось через отверстие 8.",
+    "Stecke einen 15er-Balken mit Loch 8 auf die Achse."
+   ],
+   "pages": [
+    36,
+    36
+   ],
+   "parts": {
+    "32278-0": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-119.png",
+    "steps/sh3ll-game-119a.png"
+   ]
+  },
+  {
+   "text": [
+    "Put black pins in holes 7 and 9 beside the axle.",
+    "Sett svarte pinner i hull 7 og 9 ved akselen.",
+    "Вставь чёрные штифты в отверстия 7 и 9 рядом с осью.",
+    "Stecke schwarze Stifte in Loch 7 und 9 neben der Achse."
+   ],
+   "pages": [
+    36,
+    36
+   ],
+   "parts": {
+    "2780-0": 2
+   },
+   "pictures": [
+    "steps/sh3ll-game-120.png"
+   ]
+  },
+  {
+   "text": [
+    "Put two black pins at each end.",
+    "Sett to svarte pinner i hver ende.",
+    "Вставь по два чёрных штифта с каждого конца.",
+    "Stecke an jedem Ende zwei schwarze Stifte ein."
+   ],
+   "pages": [
+    36,
+    36
+   ],
+   "parts": {
+    "2780-0": 4
+   },
+   "pictures": [
+    "steps/sh3ll-game-121.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide the 36-tooth gear over the axle and onto the two middle pins.",
+    "Tre tannhjulet med 36 tenner på akselen og trykk det på de to midterste pinnene.",
+    "Надень шестерню с 36 зубьями на ось и два средних штифта.",
+    "Drücke das Zahnrad mit 36 Zähnen auf die Achse und beide mittleren Stifte."
+   ],
+   "pages": [
+    37,
+    37
+   ],
+   "parts": {
+    "32498-0": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-122.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide a red bush down to the gear.",
+    "Skyv en rød bøssing ned til tannhjulet.",
+    "Сдвинь красную втулку до шестерни.",
+    "Schiebe eine rote Buchse bis zum Zahnrad."
+   ],
+   "pages": [
+    37,
+    37
+   ],
+   "parts": {
+    "3713-4": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-123.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the red axle joiner onto the axle.",
+    "Trykk den røde akselskjøten på akselen.",
+    "Надень красную муфту на ось.",
+    "Drücke den roten Achsverbinder auf die Achse."
+   ],
+   "pages": [
+    38,
+    38
+   ],
+   "parts": {
+    "59443-4": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-124.png"
+   ]
+  },
+  {
+   "text": [
+    "Push a 6L axle into the open end of the joiner until it stops.",
+    "Skyv en 6L-aksel inn i den åpne enden av skjøten til den stopper.",
+    "Вставь ось 6L в открытый конец муфты до упора.",
+    "Schiebe eine 6L-Achse bis zum Anschlag ins offene Ende des Verbinders."
+   ],
+   "pages": [
+    38,
+    38
+   ],
+   "parts": {
+    "3706-0": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-125.png",
+    "steps/sh3ll-game-125a.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide another red bush down to the joiner.",
+    "Skyv enda en rød bøssing ned til skjøten.",
+    "Сдвинь ещё одну красную втулку до муфты.",
+    "Schiebe eine weitere rote Buchse bis zum Verbinder."
+   ],
+   "pages": [
+    39,
+    39
+   ],
+   "parts": {
+    "3713-4": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-126.png"
+   ]
+  },
+  {
+   "text": [
+    "Press a T-beam onto each pair of end pins. Point the wide ends away from the gear.",
+    "Trykk en T-bjelke på hvert pinnepar i endene. Vend de brede endene bort fra tannhjulet.",
+    "Надень Т-образные балки на крайние пары штифтов. Направь широкие концы от шестерни.",
+    "Drücke je einen T-Balken auf die äußeren Stiftpaare. Die breiten Enden zeigen vom Zahnrad weg."
+   ],
+   "pages": [
+    39,
+    39
+   ],
+   "parts": {
+    "60484-0": 2
+   },
+   "pictures": [
+    "steps/sh3ll-game-127.png"
+   ]
+  },
+  {
+   "text": [
+    "From below, put black pins in the outside holes of both T-beams.",
+    "Sett svarte pinner nedenfra i de ytterste hullene på begge T-bjelkene.",
+    "Вставь чёрные штифты снизу в крайние отверстия обеих Т-образных балок.",
+    "Stecke von unten schwarze Stifte in die äußeren Löcher beider T-Balken."
+   ],
+   "pages": [
+    39,
+    39
+   ],
+   "parts": {
+    "2780-0": 4
+   },
+   "pictures": [
+    "steps/sh3ll-game-128.png"
+   ]
+  },
+  {
+   "text": [
+    "Centre a 9-hole beam under each T-beam. Push them onto the pins at holes 4 and 6.",
+    "Legg en bjelke med 9 hull midt under hver T-bjelke. Trykk dem på pinnene i hull 4 og 6.",
+    "Поставь под каждой Т-образной балкой балку на 9 отверстий. Надень на штифты отверстиями 4 и 6.",
+    "Setze unter jeden T-Balken einen 9er-Balken. Drücke Loch 4 und 6 auf die Stifte."
+   ],
+   "pages": [
+    40,
+    40
+   ],
+   "parts": {
+    "40490-0": 2
+   },
+   "pictures": [
+    "steps/sh3ll-game-129.png"
+   ]
+  },
+  {
+   "text": [
+    "Take a 4L axle with a stop. Hold the stop at the bottom.",
+    "Ta en 4L-aksel med stopp. Hold stoppen nederst.",
+    "Возьми ось 4L с упором. Держи упором вниз.",
+    "Nimm eine 4L-Achse mit Anschlag. Halte den Anschlag unten."
+   ],
+   "pages": [
+    35,
+    35
+   ],
+   "parts": {
+    "87083-72": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-130.png"
+   ]
+  },
+  {
+   "text": [
+    "Lower a 15-hole beam onto the axle through hole 8.",
+    "Tre en bjelke med 15 hull på akselen gjennom hull 8.",
+    "Надень балку на 15 отверстий на ось через отверстие 8.",
+    "Stecke einen 15er-Balken mit Loch 8 auf die Achse."
+   ],
+   "pages": [
+    36,
+    36
+   ],
+   "parts": {
+    "32278-0": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-131.png",
+    "steps/sh3ll-game-131a.png"
+   ]
+  },
+  {
+   "text": [
+    "Put black pins in holes 7 and 9 beside the axle.",
+    "Sett svarte pinner i hull 7 og 9 ved akselen.",
+    "Вставь чёрные штифты в отверстия 7 и 9 рядом с осью.",
+    "Stecke schwarze Stifte in Loch 7 und 9 neben der Achse."
+   ],
+   "pages": [
+    36,
+    36
+   ],
+   "parts": {
+    "2780-0": 2
+   },
+   "pictures": [
+    "steps/sh3ll-game-132.png"
+   ]
+  },
+  {
+   "text": [
+    "Put two black pins at each end.",
+    "Sett to svarte pinner i hver ende.",
+    "Вставь по два чёрных штифта с каждого конца.",
+    "Stecke an jedem Ende zwei schwarze Stifte ein."
+   ],
+   "pages": [
+    36,
+    36
+   ],
+   "parts": {
+    "2780-0": 4
+   },
+   "pictures": [
+    "steps/sh3ll-game-133.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide the 36-tooth gear over the axle and onto the two middle pins.",
+    "Tre tannhjulet med 36 tenner på akselen og trykk det på de to midterste pinnene.",
+    "Надень шестерню с 36 зубьями на ось и два средних штифта.",
+    "Drücke das Zahnrad mit 36 Zähnen auf die Achse und beide mittleren Stifte."
+   ],
+   "pages": [
+    37,
+    37
+   ],
+   "parts": {
+    "32498-0": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-134.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide a red bush down to the gear.",
+    "Skyv en rød bøssing ned til tannhjulet.",
+    "Сдвинь красную втулку до шестерни.",
+    "Schiebe eine rote Buchse bis zum Zahnrad."
+   ],
+   "pages": [
+    37,
+    37
+   ],
+   "parts": {
+    "3713-4": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-135.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the red axle joiner onto the axle.",
+    "Trykk den røde akselskjøten på akselen.",
+    "Надень красную муфту на ось.",
+    "Drücke den roten Achsverbinder auf die Achse."
+   ],
+   "pages": [
+    38,
+    38
+   ],
+   "parts": {
+    "59443-4": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-136.png"
+   ]
+  },
+  {
+   "text": [
+    "Push a 6L axle into the open end of the joiner until it stops.",
+    "Skyv en 6L-aksel inn i den åpne enden av skjøten til den stopper.",
+    "Вставь ось 6L в открытый конец муфты до упора.",
+    "Schiebe eine 6L-Achse bis zum Anschlag ins offene Ende des Verbinders."
+   ],
+   "pages": [
+    38,
+    38
+   ],
+   "parts": {
+    "3706-0": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-137.png",
+    "steps/sh3ll-game-137a.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide another red bush down to the joiner.",
+    "Skyv enda en rød bøssing ned til skjøten.",
+    "Сдвинь ещё одну красную втулку до муфты.",
+    "Schiebe eine weitere rote Buchse bis zum Verbinder."
+   ],
+   "pages": [
+    39,
+    39
+   ],
+   "parts": {
+    "3713-4": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-138.png"
+   ]
+  },
+  {
+   "text": [
+    "Press a T-beam onto each pair of end pins. Point the wide ends away from the gear.",
+    "Trykk en T-bjelke på hvert pinnepar i endene. Vend de brede endene bort fra tannhjulet.",
+    "Надень Т-образные балки на крайние пары штифтов. Направь широкие концы от шестерни.",
+    "Drücke je einen T-Balken auf die äußeren Stiftpaare. Die breiten Enden zeigen vom Zahnrad weg."
+   ],
+   "pages": [
+    39,
+    39
+   ],
+   "parts": {
+    "60484-0": 2
+   },
+   "pictures": [
+    "steps/sh3ll-game-139.png"
+   ]
+  },
+  {
+   "text": [
+    "From below, put black pins in the outside holes of both T-beams.",
+    "Sett svarte pinner nedenfra i de ytterste hullene på begge T-bjelkene.",
+    "Вставь чёрные штифты снизу в крайние отверстия обеих Т-образных балок.",
+    "Stecke von unten schwarze Stifte in die äußeren Löcher beider T-Balken."
+   ],
+   "pages": [
+    39,
+    39
+   ],
+   "parts": {
+    "2780-0": 4
+   },
+   "pictures": [
+    "steps/sh3ll-game-140.png"
+   ]
+  },
+  {
+   "text": [
+    "Centre a 9-hole beam under each T-beam. Push them onto the pins at holes 4 and 6.",
+    "Legg en bjelke med 9 hull midt under hver T-bjelke. Trykk dem på pinnene i hull 4 og 6.",
+    "Поставь под каждой Т-образной балкой балку на 9 отверстий. Надень на штифты отверстиями 4 и 6.",
+    "Setze unter jeden T-Balken einen 9er-Balken. Drücke Loch 4 und 6 auf die Stifte."
+   ],
+   "pages": [
+    40,
+    40
+   ],
+   "parts": {
+    "40490-0": 2
+   },
+   "pictures": [
+    "steps/sh3ll-game-141.png"
+   ]
+  },
+  {
+   "text": [
+    "Lift the robot. Push the long axle up through the red motor hub. Keep both bars clear of the feet.",
+    "Løft roboten. Skyv den lange akselen opp gjennom det røde motornavet. Hold begge tverrbjelkene unna føttene.",
+    "Приподними робота. Введи длинную ось снизу в красную ступицу мотора. Не задевай ножки поперечинами.",
+    "Hebe den Roboter an. Schiebe die lange Achse von unten durch die rote Motornabe. Halte die Querbalken von den Füßen fern."
+   ],
+   "pages": [
+    41,
+    41
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/sh3ll-game-142.png",
+    "steps/sh3ll-game-142a.png",
+    "steps/sh3ll-game-142b.png"
+   ]
+  },
+  {
+   "text": [
+    "Lift the robot. Push the long axle up through the red motor hub. Keep both bars clear of the feet.",
+    "Løft roboten. Skyv den lange akselen opp gjennom det røde motornavet. Hold begge tverrbjelkene unna føttene.",
+    "Приподними робота. Введи длинную ось снизу в красную ступицу мотора. Не задевай ножки поперечинами.",
+    "Hebe den Roboter an. Schiebe die lange Achse von unten durch die rote Motornabe. Halte die Querbalken von den Füßen fern."
+   ],
+   "pages": [
+    41,
+    41
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/sh3ll-game-143.png",
+    "steps/sh3ll-game-143a.png",
+    "steps/sh3ll-game-143b.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide a grey 24-tooth gear onto the top of the axle. Turn the bar to check for rubbing.",
+    "Tre et grått tannhjul med 24 tenner på toppen av akselen. Drei tverrbjelken og sjekk at den går fritt.",
+    "Сверху надень серую шестерню с 24 зубьями. Поверни поперечину и проверь свободный ход.",
+    "Stecke ein graues Zahnrad mit 24 Zähnen oben auf die Achse. Drehe den Querbalken und prüfe den freien Lauf."
+   ],
+   "pages": [
+    42,
+    42
+   ],
+   "parts": {
+    "3648b-72": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-144.png",
+    "steps/sh3ll-game-144a.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit the second grey 24-tooth gear. Turn one bar at a time. Park the bars parallel again.",
+    "Sett på det andre grå tannhjulet med 24 tenner. Drei én stang om gangen. Still stengene parallelt igjen.",
+    "Надень вторую серую шестерню с 24 зубьями. Вращай поперечины по одной. Снова поставь их параллельно.",
+    "Stecke das zweite graue Zahnrad mit 24 Zähnen auf. Drehe immer nur einen Balken. Stelle beide wieder parallel."
+   ],
+   "pages": [
+    42,
+    42
+   ],
+   "parts": {
+    "3648b-72": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-145.png",
+    "steps/sh3ll-game-145a.png"
+   ]
+  },
+  {
+   "text": [
+    "Lay three tyres flat in a row beside the robot.",
+    "Legg tre dekk flatt på rad ved siden av roboten.",
+    "Положи три шины в ряд рядом с роботом.",
+    "Lege drei Reifen flach nebeneinander neben den Roboter."
+   ],
+   "pages": [
+    43,
+    43
+   ],
+   "parts": {
+    "44309-0": 3
+   },
+   "pictures": [
+    "steps/sh3ll-game-146.png"
+   ]
+  },
+  {
+   "text": [
+    "Press each rim halfway into a tyre. Leave enough space inside to hide the ball.",
+    "Trykk hver felg halvveis inn i et dekk. La det være plass til å skjule ballen.",
+    "Вставь каждый обод в шину наполовину. Оставь внутри место для шарика.",
+    "Drücke jede Felge halb in einen Reifen. Lass innen Platz für die Kugel."
+   ],
+   "pages": [
+    43,
+    43
+   ],
+   "parts": {
+    "56145-0": 3
+   },
+   "pictures": [
+    "steps/sh3ll-game-147.png",
+    "steps/sh3ll-game-147a.png"
+   ]
+  },
+  {
+   "text": [
+    "Line up the cups between the bars. Lay the ball in front. Keep fingers clear of the moving bars.",
+    "Sett koppene på rad mellom stengene. Legg ballen foran. Hold fingrene unna stengene når de beveger seg.",
+    "Поставь стаканчики в ряд между поперечинами. Положи шарик спереди. Береги пальцы от движущихся поперечин.",
+    "Stelle die Becher in einer Reihe zwischen die Balken. Lege die Kugel davor. Halte die Finger von den beweglichen Balken fern."
+   ],
+   "pages": [
+    43,
+    43
+   ],
+   "parts": {
+    "54821-4": 1
+   },
+   "pictures": [
+    "steps/sh3ll-game-148.png"
+   ]
+  },
+  {
+   "text": [
+    "Switch the EV3 off. Press the clips and unplug 1 and 4 at the EV3.",
+    "Slå av EV3-klossen. Trykk inn låsene og trekk ut 1 og 4 på EV3-klossen.",
+    "Выключи EV3. Нажми защёлки и вынь штекеры из портов 1 и 4 на блоке.",
+    "Schalte den EV3 aus. Drücke die Laschen und ziehe die Stecker 1 und 4 am EV3 ab."
+   ],
+   "pages": [
+    31,
+    31
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/sh3ll-game-149.png",
+    "steps/sh3ll-game-149a.png"
+   ],
+   "optional": 1
+  },
+  {
+   "text": [
+    "Unplug A, B and C at the EV3. Lay the cables to the sides.",
+    "Trekk ut A, B og C på EV3-klossen. Legg kablene til sidene.",
+    "Отключи A, B и C на блоке EV3. Отведи кабели в стороны.",
+    "Ziehe A, B und C am EV3 ab. Lege die Kabel zur Seite."
+   ],
+   "pages": [
+    31,
+    31
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/sh3ll-game-150.png",
+    "steps/sh3ll-game-150a.png"
+   ],
+   "optional": 1
+  },
+  {
+   "text": [
+    "Lift the towers slightly as you tip the EV3 up. Turn until the battery faces back.",
+    "Løft støttene litt mens du vipper EV3-klossen opp. Vipp til batteriet vender bakover.",
+    "Слегка приподними стойки и поверни EV3 вверх. Батарейный отсек должен смотреть назад.",
+    "Hebe die Stützen beim Kippen des EV3 leicht an. Kippe ihn, bis das Batteriefach nach hinten zeigt."
+   ],
+   "pages": [
+    31,
+    31
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/sh3ll-game-151.png"
+   ],
+   "optional": 1
+  },
+  {
+   "text": [
+    "Release the clips. Replace the rechargeable pack or change all six AA cells. Snap the pack or lid shut.",
+    "Løsne låsene. Bytt det oppladbare batteriet eller alle seks AA-batteriene. Klikk batteriet eller lokket på plass.",
+    "Отожми защёлки. Замени аккумулятор или все шесть батареек AA. Защёлкни аккумулятор или крышку.",
+    "Löse die Laschen. Wechsle den Akku oder alle sechs AA-Batterien. Raste den Akku oder Deckel ein."
+   ],
+   "pages": [
+    31,
+    31
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/sh3ll-game-152.png"
+   ],
+   "optional": 1
+  },
+  {
+   "text": [
+    "Lift the towers slightly as you tip the EV3 back to 23°. Press the towers down again.",
+    "Løft støttene litt mens du vipper EV3-klossen tilbake til 23°. Trykk støttene ned igjen.",
+    "Слегка приподними стойки и верни EV3 под углом 23°. Снова прижми стойки.",
+    "Hebe die Stützen beim Zurückkippen des EV3 auf 23° leicht an. Drücke die Stützen wieder fest."
+   ],
+   "pages": [
+    31,
+    31
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/sh3ll-game-153.png"
+   ],
+   "optional": 1
+  },
+  {
+   "text": [
+    "Reconnect A, B and C. Keep the cables behind the motors.",
+    "Koble til A, B og C igjen. Hold kablene bak motorene.",
+    "Снова подключи A, B и C. Оставь кабели позади моторов.",
+    "Schließe A, B und C wieder an. Lass die Kabel hinter den Motoren."
+   ],
+   "pages": [
+    34,
+    34
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/sh3ll-game-154.png",
+    "steps/sh3ll-game-154a.png"
+   ],
+   "optional": 1
+  },
+  {
+   "text": [
+    "Connect the touch sensor to 1 and the infrared sensor to 4. Check that both loops clear the bars.",
+    "Koble trykksensoren til 1 og den infrarøde sensoren til 4. Sjekk at løkkene går klar av tverrbjelkene.",
+    "Подключи датчик касания к 1, инфракрасный датчик к 4. Проверь, что петли не задевают поперечины.",
+    "Schließe den Berührungssensor an 1 und den Infrarotsensor an 4 an. Halte beide Schlaufen von den Querbalken fern."
+   ],
+   "pages": [
+    31,
+    31
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/sh3ll-game-155.png",
+    "steps/sh3ll-game-155a.png"
+   ],
+   "optional": 1
+  }
+ ],
+ "extra": [
+  [
+   "Change the batteries",
+   "Bytt batterier",
+   "Замена батареек",
+   "Batterien wechseln"
+  ]
+ ]
+}
