@@ -2,13 +2,13 @@
 
 LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf) · [LDraw](model.ldr) · [Notes](CREDITS.md) · [Parts](PARTS.md)
 
-**EN** · Pale parts are already in place. New parts are in full colour, white and light grey ones with a thin dark line around them. Green arrows show where parts go. Each link opens the matching page of the LEGO booklet. This redrawn version has not been built with real bricks yet.
+**EN** · Pale parts are already in place. New parts are in full colour, white and light grey ones with a thin dark line around them. Green arrows show where parts go. Smaller pictures show the same step from another side or in building order. Each link opens the matching page of the LEGO booklet. This redrawn version has not been built with real bricks yet.
 
-**NB** · Bleke deler sitter allerede på plass. Nye deler vises i full farge, hvite og lysegrå deler med en tynn mørk strek rundt. Grønne piler viser hvor delene skal. Hver lenke åpner riktig side i LEGO-heftet. Denne nytegnede versjonen er ikke bygd med ekte klosser ennå.
+**NB** · Bleke deler sitter allerede på plass. Nye deler vises i full farge, hvite og lysegrå deler med en tynn mørk strek rundt. Grønne piler viser hvor delene skal. Mindre bilder viser det samme trinnet fra en annen side eller i byggerekkefølge. Hver lenke åpner riktig side i LEGO-heftet. Denne nytegnede versjonen er ikke bygd med ekte klosser ennå.
 
-**RU** · Бледные детали уже установлены. Новые детали показаны в полном цвете, белые и светло-серые обведены тонкой тёмной линией. Зелёные стрелки показывают, куда вставлять детали. Каждая ссылка открывает нужную страницу инструкции LEGO. По этой перерисованной версии из настоящих деталей ещё не собирали.
+**RU** · Бледные детали уже установлены. Новые детали показаны в полном цвете, белые и светло-серые обведены тонкой тёмной линией. Зелёные стрелки показывают, куда вставлять детали. Рисунки поменьше показывают тот же шаг с другой стороны или по порядку сборки. Каждая ссылка открывает нужную страницу инструкции LEGO. По этой перерисованной версии из настоящих деталей ещё не собирали.
 
-**DE** · Blasse Teile sitzen schon. Neue Teile haben ihre volle Farbe, weiße und hellgraue zusätzlich eine dünne dunkle Linie. Grüne Pfeile zeigen, wohin die Teile kommen. Jeder Link öffnet die passende Seite im LEGO-Heft. Diese neu gezeichnete Fassung wurde noch nicht mit echten Steinen gebaut.
+**DE** · Blasse Teile sitzen schon. Neue Teile haben ihre volle Farbe, weiße und hellgraue zusätzlich eine dünne dunkle Linie. Grüne Pfeile zeigen, wohin die Teile kommen. Kleinere Bilder zeigen denselben Schritt von einer anderen Seite oder in Baureihenfolge. Jeder Link öffnet die passende Seite im LEGO-Heft. Diese neu gezeichnete Fassung wurde noch nicht mit echten Steinen gebaut.
 
 ![WACK3M](wack3m-reference.png)
 
@@ -16,7 +16,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **437** × LDraw · ID : [Colour / Farge / Цвет / Farbe](https://library.ldraw.org/colours)
 
-## 1 / 177
+## 1 / 179
 
 [PDF 2–3](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=2) · 1 × `2780:0` · 1 × `32523:0` · 1 × `55013:72` · 1 × `6558:1`
 
@@ -30,7 +30,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 1](steps/wack3m-01.png)
 
-## 2 / 177
+## 2 / 179
 
 [PDF 4](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=4) · 1 × `32348:0` · 1 × `32523:0`
 
@@ -44,7 +44,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 2](steps/wack3m-02.png)
 
-## 3 / 177
+![WACK3M · 2a](steps/wack3m-02a.png)
+
+## 3 / 179
 
 [PDF 5](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=5) · 2 × `2780:0` · 1 × `40490:0`
 
@@ -58,7 +60,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 3](steps/wack3m-03.png)
 
-## 4 / 177
+![WACK3M · 3a](steps/wack3m-03a.png)
+
+## 4 / 179
 
 [PDF 6](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=6) · 1 × `32054:4` · 1 × `43093:1` · 1 × `60483:0`
 
@@ -72,7 +76,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 4](steps/wack3m-04.png)
 
-## 5 / 177
+![WACK3M · 4a](steps/wack3m-04a.png)
+
+## 5 / 179
 
 [PDF 7](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=7) · 1 × `32526:0` · 2 × `6558:1`
 
@@ -86,7 +92,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 5](steps/wack3m-05.png)
 
-## 6 / 177
+## 6 / 179
 
 [PDF 8](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=8) · 1 × `32140:0` · 1 × `95658:15`
 
@@ -94,13 +100,17 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **NB** · Skyv den store motoren inn på akselen og de to lange blå pinnene. Trykk en liten L-bjelke på pinneendene på den andre siden. Hjørnet sitter på pinnen nærmest akselen, den korte armen peker ned.
 
-**RU** · Наденьте большой мотор на ось и два длинных синих штифта. С другой стороны наденьте на концы штифтов маленькую Г-образную балку. Её угол — на ближнем к оси штифте, короткое плечо смотрит вниз.
+**RU** · Наденьте большой мотор на ось и два длинных синих штифта. С другой стороны наденьте на концы штифтов маленькую Г-образную балку. Её угол сидит на ближнем к оси штифте, короткое плечо смотрит вниз.
 
 **DE** · Schiebe den großen Motor auf die Achse und die zwei langen blauen Stifte. Drücke auf der anderen Seite einen kleinen L-Träger auf die Stiftenden. Die Ecke sitzt auf dem Stift nahe der Achse, der kurze Arm zeigt nach unten.
 
 ![WACK3M · 6](steps/wack3m-06.png)
 
-## 7 / 177
+![WACK3M · 6a](steps/wack3m-06a.png)
+
+![WACK3M · 6b](steps/wack3m-06b.png)
+
+## 7 / 179
 
 [PDF 9](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=9) · 2 × `2780:0` · 1 × `32523:0`
 
@@ -114,7 +124,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 7](steps/wack3m-07.png)
 
-## 8 / 177
+## 8 / 179
 
 [PDF 10](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=10) · 1 × `2780:0` · 1 × `44294:71` · 1 × `64178:71`
 
@@ -128,7 +138,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 8](steps/wack3m-08.png)
 
-## 9 / 177
+![WACK3M · 8a](steps/wack3m-08a.png)
+
+## 9 / 179
 
 [PDF 10](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=10) · 1 × `6558:1`
 
@@ -142,7 +154,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 9](steps/wack3m-09.png)
 
-## 10 / 177
+![WACK3M · 9a](steps/wack3m-09a.png)
+
+## 10 / 179
 
 [PDF 11](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=11) · 1 × `40490:0`
 
@@ -156,7 +170,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 10](steps/wack3m-10.png)
 
-## 11 / 177
+![WACK3M · 10a](steps/wack3m-10a.png)
+
+## 11 / 179
 
 [PDF 12](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=12) · 1 × `32009:0` · 1 × `32054:4` · 1 × `43093:1`
 
@@ -170,7 +186,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 11](steps/wack3m-11.png)
 
-## 12 / 177
+![WACK3M · 11a](steps/wack3m-11a.png)
+
+## 12 / 179
 
 [PDF 13](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=13) · 1 × `41669:15`
 
@@ -184,7 +202,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 12](steps/wack3m-12.png)
 
-## 13 / 177
+![WACK3M · 12a](steps/wack3m-12a.png)
+
+## 13 / 179
 
 [PDF 14](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=14) · 3 × `2780:0` · 1 × `32523:0`
 
@@ -198,7 +218,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 13](steps/wack3m-13.png)
 
-## 14 / 177
+![WACK3M · 13a](steps/wack3m-13a.png)
+
+## 14 / 179
 
 [PDF 14](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=14) · 1 × `42003:4` · 1 × `43093:1` · 1 × `6558:1`
 
@@ -212,7 +234,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 14](steps/wack3m-14.png)
 
-## 15 / 177
+## 15 / 179
 
 [PDF 14](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=14) · 1 × `32271:0` · 1 × `42003:4` · 1 × `43093:1`
 
@@ -226,7 +248,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 15](steps/wack3m-15.png)
 
-## 16 / 177
+## 16 / 179
 
 [PDF 14](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=14)
 
@@ -240,7 +262,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 16](steps/wack3m-16.png)
 
-## 17 / 177
+![WACK3M · 16a](steps/wack3m-16a.png)
+
+## 17 / 179
 
 [PDF 15](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=15) · 1 × `32184:4` · 1 × `3706:0` · 1 × `43093:1`
 
@@ -254,7 +278,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 17](steps/wack3m-17.png)
 
-## 18 / 177
+## 18 / 179
 
 [PDF 15](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=15) · 1 × `32009:0` · 1 × `6558:1` · 1 × `99008:19`
 
@@ -268,7 +292,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 18](steps/wack3m-18.png)
 
-## 19 / 177
+![WACK3M · 18a](steps/wack3m-18a.png)
+
+## 19 / 179
 
 [PDF 15](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=15) · 1 × `32034:4`
 
@@ -282,7 +308,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 19](steps/wack3m-19.png)
 
-## 20 / 177
+![WACK3M · 19a](steps/wack3m-19a.png)
+
+## 20 / 179
 
 [PDF 16](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=16) · 1 × `2815:0` · 1 × `32123a:14` · 1 × `32498:0` · 1 × `4185b:71` · 1 × `55013:72`
 
@@ -296,7 +324,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 20](steps/wack3m-20.png)
 
-## 21 / 177
+![WACK3M · 20a](steps/wack3m-20a.png)
+
+## 21 / 179
 
 [PDF 16](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=16)
 
@@ -310,7 +340,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 21](steps/wack3m-21.png)
 
-## 22 / 177
+## 22 / 179
 
 [PDF 17](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=17) · 1 × `3713:4`
 
@@ -324,7 +354,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 22](steps/wack3m-22.png)
 
-## 23 / 177
+![WACK3M · 22a](steps/wack3m-22a.png)
+
+## 23 / 179
 
 [PDF 18](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=18) · 1 × `32184:4` · 1 × `43093:1` · 1 × `87083:72`
 
@@ -338,7 +370,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 23](steps/wack3m-23.png)
 
-## 24 / 177
+## 24 / 179
 
 [PDF 18](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=18) · 1 × `32009:0` · 1 × `32034:4` · 1 × `32525:4`
 
@@ -352,7 +384,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 24](steps/wack3m-24.png)
 
-## 25 / 177
+![WACK3M · 24a](steps/wack3m-24a.png)
+
+## 25 / 179
 
 [PDF 18](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=18)
 
@@ -360,13 +394,15 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **NB** · Skyv enheten på fra siden. Den dobbeltbøyde bjelken går på de to pinnene ved vippearmen, den røde koblingen på 6L-akselen. Den blå pinnen bak går i hull 3 i den røde 11L-bjelken, talt fra den frie enden.
 
-**RU** · Наденьте узел сбоку. Дважды изогнутая балка надевается на два штифта у рычага, красный соединитель — на ось 6L. Синий штифт сзади входит в отверстие 3 красной балки 11L, считая от свободного конца.
+**RU** · Наденьте узел сбоку. Дважды изогнутая балка надевается на два штифта у рычага, красный соединитель садится на ось 6L. Синий штифт сзади входит в отверстие 3 красной балки 11L, считая от свободного конца.
 
 **DE** · Schiebe die Einheit von der Seite an. Der doppelt gebogene Träger kommt auf die zwei Stifte am Hebel, der rote Verbinder auf die 6L-Achse. Der blaue Stift hinten steckt in Loch 3 des roten 11L-Trägers, vom freien Ende gezählt.
 
 ![WACK3M · 25](steps/wack3m-25.png)
 
-## 26 / 177
+![WACK3M · 25a](steps/wack3m-25a.png)
+
+## 26 / 179
 
 [PDF 19](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=19) · 2 × `6536:4` · 1 × `6558:1` · 1 × `87083:72`
 
@@ -380,7 +416,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 26](steps/wack3m-26.png)
 
-## 27 / 177
+![WACK3M · 26a](steps/wack3m-26a.png)
+
+## 27 / 179
 
 [PDF 20](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=20) · 1 × `32009:0` · 2 × `43093:1`
 
@@ -388,13 +426,13 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **NB** · Sett inn to blå akselpinner, den runde enden først. Den ene går i endehullet i den røde 11L-bjelken, den andre i det neste rammehullet foran den lange blå pinnen. Trykk en dobbeltbøyd bjelke på alle tre pinnene.
 
-**RU** · Вставьте два синих осевых штифта круглым концом. Один — в крайнее отверстие красной балки 11L, другой — в следующее отверстие рамы перед длинным синим штифтом. Наденьте дважды изогнутую балку на все три штифта.
+**RU** · Вставьте два синих осевых штифта круглым концом. Один вставьте в крайнее отверстие красной балки 11L, другой вставьте в следующее отверстие рамы перед длинным синим штифтом. Наденьте дважды изогнутую балку на все три штифта.
 
 **DE** · Stecke zwei blaue Achsstifte hinein, rundes Ende zuerst. Einer kommt in das Endloch des roten 11L-Trägers, einer in das nächste Rahmenloch vor dem langen blauen Stift. Drücke einen doppelt gebogenen Träger auf alle drei Stifte.
 
 ![WACK3M · 27](steps/wack3m-27.png)
 
-## 28 / 177
+## 28 / 179
 
 [PDF 21](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=21) · 2 × `2780:0` · 1 × `41239:0` · 1 × `6628:0` · 1 × `87082:71`
 
@@ -408,7 +446,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 28](steps/wack3m-28.png)
 
-## 29 / 177
+## 29 / 179
 
 [PDF 21–22](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=21)
 
@@ -422,7 +460,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 29](steps/wack3m-29.png)
 
-## 30 / 177
+## 30 / 179
 
 [PDF 23–24](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=23) · 1 × `32525:4` · 1 × `48989:71` · 3 × `6558:1` · 3 × `87082:71`
 
@@ -430,13 +468,13 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **NB** · Nå kommer hammeren. Sett grå pinner med hull i hull 1, 3 og 5 i en rød 11L-bjelke. Sett lange blå pinner, den korte enden først, i hull 9, 10 og 11, og en grå blokk med fire pinner i 6 og 8.
 
-**RU** · Теперь молоток. Вставьте серые штифты с отверстием в отверстия 1, 3 и 5 красной балки 11L. Вставьте длинные синие штифты коротким концом в отверстия 9, 10 и 11, а серый блок с четырьмя штифтами — в 6 и 8.
+**RU** · Теперь молоток. Вставьте серые штифты с отверстием в отверстия 1, 3 и 5 красной балки 11L. Вставьте длинные синие штифты коротким концом в отверстия 9, 10 и 11, а серый блок с четырьмя штифтами вставьте в 6 и 8.
 
 **DE** · Jetzt der Hammer. Stecke graue Stifte mit Loch in die Löcher 1, 3 und 5 eines roten 11L-Trägers. Stecke lange blaue Stifte, kurzes Ende zuerst, in die Löcher 9, 10 und 11 und einen grauen Block mit vier Stiften in 6 und 8.
 
 ![WACK3M · 30](steps/wack3m-30.png)
 
-## 31 / 177
+## 31 / 179
 
 [PDF 25](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=25) · 2 × `2780:0` · 1 × `4519:71` · 1 × `60483:0`
 
@@ -450,7 +488,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 31](steps/wack3m-31.png)
 
-## 32 / 177
+![WACK3M · 31a](steps/wack3m-31a.png)
+
+## 32 / 179
 
 [PDF 26](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=26) · 1 × `32316:0` · 1 × `48989:71` · 1 × `6558:1`
 
@@ -464,7 +504,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 32](steps/wack3m-32.png)
 
-## 33 / 177
+![WACK3M · 32a](steps/wack3m-32a.png)
+
+## 33 / 179
 
 [PDF 27](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=27) · 2 × `32278:0`
 
@@ -472,13 +514,15 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **NB** · Trykk to 15L-bjelker på de lange blå pinnene. Den øverste bjelken sitter på én pinne, den nederste på to. De andre endene ligger likt.
 
-**RU** · Наденьте две балки 15L на длинные синие штифты. Верхняя балка сидит на одном штифте, нижняя — на двух. Другие концы балок совпадают.
+**RU** · Наденьте две балки 15L на длинные синие штифты. Верхняя балка сидит на одном штифте, нижняя сидит на двух. Другие концы балок совпадают.
 
 **DE** · Drücke zwei 15L-Träger auf die langen blauen Stifte. Der obere Träger sitzt auf einem Stift, der untere auf zwei. Die anderen Enden liegen bündig.
 
 ![WACK3M · 33](steps/wack3m-33.png)
 
-## 34 / 177
+![WACK3M · 33a](steps/wack3m-33a.png)
+
+## 34 / 179
 
 [PDF 28](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=28) · 2 × `32062:4` · 1 × `92907:71`
 
@@ -492,7 +536,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 34](steps/wack3m-34.png)
 
-## 35 / 177
+![WACK3M · 34a](steps/wack3m-34a.png)
+
+## 35 / 179
 
 [PDF 29](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=29) · 1 × `32316:0` · 1 × `32525:4`
 
@@ -506,7 +552,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 35](steps/wack3m-35.png)
 
-## 36 / 177
+![WACK3M · 35a](steps/wack3m-35a.png)
+
+## 36 / 179
 
 [PDF 30](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=30) · 1 × `32123a:14` · 1 × `44309:0` · 1 × `55013:72` · 1 × `56145:0`
 
@@ -520,7 +568,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 36](steps/wack3m-36.png)
 
-## 37 / 177
+![WACK3M · 36a](steps/wack3m-36a.png)
+
+## 37 / 179
 
 [PDF 30](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=30) · 1 × `32123a:14` · 1 × `44309:0` · 1 × `56145:0`
 
@@ -534,7 +584,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 37](steps/wack3m-37.png)
 
-## 38 / 177
+![WACK3M · 37a](steps/wack3m-37a.png)
+
+## 38 / 179
 
 [PDF 30–31](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=30) · 4 × `32123a:14`
 
@@ -548,7 +600,11 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 38](steps/wack3m-38.png)
 
-## 39 / 177
+![WACK3M · 38a](steps/wack3m-38a.png)
+
+![WACK3M · 38b](steps/wack3m-38b.png)
+
+## 39 / 179
 
 [PDF 32–33](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=32) · 2 × `2780:0` · 1 × `32073:71` · 2 × `6536:4` · 1 × `99455:15`
 
@@ -562,7 +618,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 39](steps/wack3m-39.png)
 
-## 40 / 177
+![WACK3M · 39a](steps/wack3m-39a.png)
+
+## 40 / 179
 
 [PDF 34](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=34) · 2 × `2780:0` · 2 × `32556a:19` · 2 × `6558:1`
 
@@ -576,7 +634,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 40](steps/wack3m-40.png)
 
-## 41 / 177
+![WACK3M · 40a](steps/wack3m-40a.png)
+
+## 41 / 179
 
 [PDF 35](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=35) · 2 × `2780:0` · 2 × `60484:0`
 
@@ -590,7 +650,11 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 41](steps/wack3m-41.png)
 
-## 42 / 177
+![WACK3M · 41a](steps/wack3m-41a.png)
+
+![WACK3M · 41b](steps/wack3m-41b.png)
+
+## 42 / 179
 
 [PDF 36](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=36) · 1 × `32526:0` · 2 × `6558:1`
 
@@ -604,7 +668,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 42](steps/wack3m-42.png)
 
-## 43 / 177
+## 43 / 179
 
 [PDF 37](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=37) · 2 × `2780:0` · 1 × `32524:0` · 1 × `43093:1`
 
@@ -618,7 +682,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 43](steps/wack3m-43.png)
 
-## 44 / 177
+![WACK3M · 43a](steps/wack3m-43a.png)
+
+## 44 / 179
 
 [PDF 38](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=38) · 1 × `32034:4` · 1 × `43093:1`
 
@@ -632,7 +698,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 44](steps/wack3m-44.png)
 
-## 45 / 177
+![WACK3M · 44a](steps/wack3m-44a.png)
+
+## 45 / 179
 
 [PDF 39](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=39) · 1 × `4519:71` · 1 × `6589:19`
 
@@ -646,7 +714,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 45](steps/wack3m-45.png)
 
-## 46 / 177
+![WACK3M · 45a](steps/wack3m-45a.png)
+
+## 46 / 179
 
 [PDF 40](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=40) · 1 × `41239:0` · 1 × `64179:71`
 
@@ -660,7 +730,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 46](steps/wack3m-46.png)
 
-## 47 / 177
+## 47 / 179
 
 [PDF 41](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=41) · 1 × `32009:0` · 1 × `43093:1`
 
@@ -674,7 +744,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 47](steps/wack3m-47.png)
 
-## 48 / 177
+## 48 / 179
 
 [PDF 41](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=41) · 1 × `32054:4` · 1 × `4519:71`
 
@@ -688,7 +758,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 48](steps/wack3m-48.png)
 
-## 49 / 177
+![WACK3M · 48a](steps/wack3m-48a.png)
+
+## 49 / 179
 
 [PDF 42](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=42) · 1 × `32073:71` · 1 × `32348:0` · 1 × `32498:0` · 1 × `3713:4`
 
@@ -696,13 +768,15 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **NB** · Skyv på bordet en 5L-aksel gjennom endehullet i en kort bøyd bjelke. Skyv tannhjulet med 36 tenner på den ene siden av bjelken og en rød bøssing på den andre. Akselen stikker like langt ut i begge ender.
 
-**RU** · На столе проденьте ось 5L через крайнее отверстие короткой изогнутой балки. Наденьте с одной стороны балки шестерню на 36 зубьев, с другой — красную втулку. Концы оси выступают одинаково.
+**RU** · На столе проденьте ось 5L через крайнее отверстие короткой изогнутой балки. Наденьте с одной стороны балки шестерню на 36 зубьев, с другой наденьте красную втулку. Концы оси выступают одинаково.
 
 **DE** · Schiebe auf dem Tisch eine 5L-Achse durch das Endloch eines kurzen gebogenen Trägers. Schiebe das Zahnrad mit 36 Zähnen auf die eine Seite des Trägers und eine rote Buchse auf die andere. Die Achse steht an beiden Enden gleich weit vor.
 
 ![WACK3M · 49](steps/wack3m-49.png)
 
-## 50 / 177
+![WACK3M · 49a](steps/wack3m-49a.png)
+
+## 50 / 179
 
 [PDF 42](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=42)
 
@@ -716,7 +790,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 50](steps/wack3m-50.png)
 
-## 51 / 177
+## 51 / 179
 
 [PDF 43](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=43) · 2 × `2780:0` · 1 × `32526:0` · 2 × `6558:1`
 
@@ -730,7 +804,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 51](steps/wack3m-51.png)
 
-## 52 / 177
+![WACK3M · 51a](steps/wack3m-51a.png)
+
+## 52 / 179
 
 [PDF 44](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=44) · 1 × `2780:0` · 1 × `64179:71` · 2 × `6558:1`
 
@@ -744,7 +820,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 52](steps/wack3m-52.png)
 
-## 53 / 177
+![WACK3M · 52a](steps/wack3m-52a.png)
+
+## 53 / 179
 
 [PDF 44](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=44) · 1 × `3706:0` · 1 × `3713:4`
 
@@ -758,7 +836,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 53](steps/wack3m-53.png)
 
-## 54 / 177
+![WACK3M · 53a](steps/wack3m-53a.png)
+
+## 54 / 179
 
 [PDF 44](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=44) · 1 × `32013:4` · 1 × `3706:0`
 
@@ -772,7 +852,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 54](steps/wack3m-54.png)
 
-## 55 / 177
+![WACK3M · 54a](steps/wack3m-54a.png)
+
+## 55 / 179
 
 [PDF 44](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=44)
 
@@ -786,7 +868,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 55](steps/wack3m-55.png)
 
-## 56 / 177
+![WACK3M · 55a](steps/wack3m-55a.png)
+
+## 56 / 179
 
 [PDF 45](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=45) · 3 × `2780:0` · 1 × `32523:0`
 
@@ -800,7 +884,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 56](steps/wack3m-56.png)
 
-## 57 / 177
+![WACK3M · 56a](steps/wack3m-56a.png)
+
+## 57 / 179
 
 [PDF 45](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=45) · 1 × `42003:4` · 1 × `43093:1` · 1 × `6558:1`
 
@@ -814,7 +900,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 57](steps/wack3m-57.png)
 
-## 58 / 177
+## 58 / 179
 
 [PDF 45](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=45) · 1 × `32271:0` · 1 × `42003:4` · 1 × `43093:1`
 
@@ -828,7 +914,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 58](steps/wack3m-58.png)
 
-## 59 / 177
+## 59 / 179
 
 [PDF 45](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=45) · 3 × `2780:0` · 1 × `32523:0`
 
@@ -842,7 +928,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 59](steps/wack3m-59.png)
 
-## 60 / 177
+## 60 / 179
 
 [PDF 45](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=45)
 
@@ -856,7 +942,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 60](steps/wack3m-60.png)
 
-## 61 / 177
+## 61 / 179
 
 [PDF 46](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=46) · 1 × `32009:0`
 
@@ -870,7 +956,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 61](steps/wack3m-61.png)
 
-## 62 / 177
+## 62 / 179
 
 [PDF 47](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=47) · 1 × `32054:4` · 1 × `3706:0` · 1 × `40490:0` · 1 × `6536:4`
 
@@ -884,7 +970,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 62](steps/wack3m-62.png)
 
-## 63 / 177
+![WACK3M · 62a](steps/wack3m-62a.png)
+
+## 63 / 179
 
 [PDF 47](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=47) · 1 × `40490:0` · 2 × `48989:71`
 
@@ -898,7 +986,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 63](steps/wack3m-63.png)
 
-## 64 / 177
+![WACK3M · 63a](steps/wack3m-63a.png)
+
+## 64 / 179
 
 [PDF 47](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=47) · 1 × `32034:4`
 
@@ -912,7 +1002,11 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 64](steps/wack3m-64.png)
 
-## 65 / 177
+![WACK3M · 64a](steps/wack3m-64a.png)
+
+![WACK3M · 64b](steps/wack3m-64b.png)
+
+## 65 / 179
 
 [PDF 48](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=48) · 1 × `2815:0` · 1 × `32123a:14` · 1 × `32498:0` · 1 × `4185b:71` · 1 × `55013:72`
 
@@ -926,7 +1020,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 65](steps/wack3m-65.png)
 
-## 66 / 177
+![WACK3M · 65a](steps/wack3m-65a.png)
+
+## 66 / 179
 
 [PDF 48](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=48)
 
@@ -940,7 +1036,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 66](steps/wack3m-66.png)
 
-## 67 / 177
+## 67 / 179
 
 [PDF 49](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=49) · 1 × `3713:4`
 
@@ -954,7 +1050,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 67](steps/wack3m-67.png)
 
-## 68 / 177
+![WACK3M · 67a](steps/wack3m-67a.png)
+
+## 68 / 179
 
 [PDF 50](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=50) · 3 × `3713:4` · 2 × `42003:4` · 1 × `60485:71`
 
@@ -968,7 +1066,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 68](steps/wack3m-68.png)
 
-## 69 / 177
+## 69 / 179
 
 [PDF 50](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=50) · 2 × `2780:0` · 1 × `32523:0`
 
@@ -982,7 +1080,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 69](steps/wack3m-69.png)
 
-## 70 / 177
+## 70 / 179
 
 [PDF 50](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=50)
 
@@ -996,7 +1094,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 70](steps/wack3m-70.png)
 
-## 71 / 177
+## 71 / 179
 
 [PDF 51](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=51) · 2 × `2780:0` · 1 × `32524:0` · 1 × `41239:0`
 
@@ -1010,7 +1108,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 71](steps/wack3m-71.png)
 
-## 72 / 177
+## 72 / 179
 
 [PDF 52](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=52) · 1 × `32009:0` · 2 × `59443:4`
 
@@ -1024,7 +1122,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 72](steps/wack3m-72.png)
 
-## 73 / 177
+![WACK3M · 72a](steps/wack3m-72a.png)
+
+## 73 / 179
 
 [PDF 53](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=53) · 1 × `32009:0` · 1 × `43093:1`
 
@@ -1038,7 +1138,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 73](steps/wack3m-73.png)
 
-## 74 / 177
+![WACK3M · 73a](steps/wack3m-73a.png)
+
+## 74 / 179
 
 [PDF 53](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=53) · 1 × `32054:4` · 1 × `4519:71`
 
@@ -1052,7 +1154,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 74](steps/wack3m-74.png)
 
-## 75 / 177
+## 75 / 179
 
 [PDF 54](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=54) · 1 × `32054:4` · 1 × `3706:0` · 1 × `40490:0` · 1 × `6536:4`
 
@@ -1066,7 +1168,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 75](steps/wack3m-75.png)
 
-## 76 / 177
+![WACK3M · 75a](steps/wack3m-75a.png)
+
+## 76 / 179
 
 [PDF 54](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=54) · 1 × `40490:0` · 2 × `48989:71`
 
@@ -1080,7 +1184,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 76](steps/wack3m-76.png)
 
-## 77 / 177
+![WACK3M · 76a](steps/wack3m-76a.png)
+
+## 77 / 179
 
 [PDF 54](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=54)
 
@@ -1094,7 +1200,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 77](steps/wack3m-77.png)
 
-## 78 / 177
+![WACK3M · 77a](steps/wack3m-77a.png)
+
+## 78 / 179
 
 [PDF 55](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=55) · 2 × `48989:71` · 2 × `6628:0`
 
@@ -1108,7 +1216,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 78](steps/wack3m-78.png)
 
-## 79 / 177
+![WACK3M · 78a](steps/wack3m-78a.png)
+
+## 79 / 179
 
 [PDF 56](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=56) · 1 × `32293:0`
 
@@ -1122,7 +1232,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 79](steps/wack3m-79.png)
 
-## 80 / 177
+## 80 / 179
 
 [PDF 57](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=57)
 
@@ -1136,7 +1246,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 80](steps/wack3m-80.png)
 
-## 81 / 177
+## 81 / 179
 
 [PDF 58](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=58) · 2 × `32138:71` · 1 × `32316:0`
 
@@ -1150,7 +1260,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 81](steps/wack3m-81.png)
 
-## 82 / 177
+![WACK3M · 81a](steps/wack3m-81a.png)
+
+## 82 / 179
 
 [PDF 58](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=58) · 2 × `32138:71` · 2 × `32278:0`
 
@@ -1164,7 +1276,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 82](steps/wack3m-82.png)
 
-## 83 / 177
+## 83 / 179
 
 [PDF 58](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=58) · 2 × `42003:4` · 2 × `43093:1`
 
@@ -1178,7 +1290,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 83](steps/wack3m-83.png)
 
-## 84 / 177
+## 84 / 179
 
 [PDF 58](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=58)
 
@@ -1192,7 +1304,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 84](steps/wack3m-84.png)
 
-## 85 / 177
+## 85 / 179
 
 [PDF 58–59](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=58) · 2 × `32054:4` · 1 × `6628:0`
 
@@ -1206,7 +1318,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 85](steps/wack3m-85.png)
 
-## 86 / 177
+![WACK3M · 85a](steps/wack3m-85a.png)
+
+## 86 / 179
 
 [PDF 60](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=60) · 2 × `2780:0` · 1 × `32524:0` · 2 × `6587:28`
 
@@ -1220,7 +1334,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 86](steps/wack3m-86.png)
 
-## 87 / 177
+![WACK3M · 86a](steps/wack3m-86a.png)
+
+## 87 / 179
 
 [PDF 60](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=60) · 2 × `32140:0`
 
@@ -1234,7 +1350,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 87](steps/wack3m-87.png)
 
-## 88 / 177
+![WACK3M · 87a](steps/wack3m-87a.png)
+
+## 88 / 179
 
 [PDF 60](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=60) · 4 × `2780:0`
 
@@ -1248,7 +1366,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 88](steps/wack3m-88.png)
 
-## 89 / 177
+## 89 / 179
 
 [PDF 60](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=60) · 2 × `60484:0` · 4 × `6558:1`
 
@@ -1262,7 +1380,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 89](steps/wack3m-89.png)
 
-## 90 / 177
+## 90 / 179
 
 [PDF 60](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=60) · 2 × `63869:71`
 
@@ -1276,7 +1394,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 90](steps/wack3m-90.png)
 
-## 91 / 177
+## 91 / 179
 
 [PDF 60](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=60) · 2 × `32039:71` · 2 × `32123a:14` · 2 × `4519:71`
 
@@ -1290,7 +1408,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 91](steps/wack3m-91.png)
 
-## 92 / 177
+![WACK3M · 91a](steps/wack3m-91a.png)
+
+## 92 / 179
 
 [PDF 60](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=60) · 2 × `2780:0` · 2 × `32062:4` · 2 × `60483:0`
 
@@ -1304,7 +1424,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 92](steps/wack3m-92.png)
 
-## 93 / 177
+![WACK3M · 92a](steps/wack3m-92a.png)
+
+## 93 / 179
 
 [PDF 60](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=60)
 
@@ -1318,7 +1440,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 93](steps/wack3m-93.png)
 
-## 94 / 177
+![WACK3M · 93a](steps/wack3m-93a.png)
+
+## 94 / 179
 
 [PDF 61](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=61)
 
@@ -1332,7 +1456,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 94](steps/wack3m-94.png)
 
-## 95 / 177
+![WACK3M · 94a](steps/wack3m-94a.png)
+
+## 95 / 179
 
 [PDF 62–63](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=62) · 1 × `6587:28`
 
@@ -1346,7 +1472,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 95](steps/wack3m-95.png)
 
-## 96 / 177
+![WACK3M · 95a](steps/wack3m-95a.png)
+
+## 96 / 179
 
 [PDF 64–65](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=64) · 1 × `6558:1`
 
@@ -1360,7 +1488,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 96](steps/wack3m-96.png)
 
-## 97 / 177
+## 97 / 179
 
 [PDF 66–67](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=66) · 1 × `2780:0` · 1 × `32523:0` · 1 × `55013:72` · 1 × `6558:1`
 
@@ -1374,7 +1502,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 97](steps/wack3m-97.png)
 
-## 98 / 177
+## 98 / 179
 
 [PDF 68](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=68) · 1 × `32348:0` · 1 × `32523:0`
 
@@ -1388,7 +1516,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 98](steps/wack3m-98.png)
 
-## 99 / 177
+![WACK3M · 98a](steps/wack3m-98a.png)
+
+## 99 / 179
 
 [PDF 69](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=69) · 2 × `2780:0` · 1 × `40490:0`
 
@@ -1402,7 +1532,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 99](steps/wack3m-99.png)
 
-## 100 / 177
+![WACK3M · 99a](steps/wack3m-99a.png)
+
+## 100 / 179
 
 [PDF 70](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=70) · 1 × `32054:4` · 1 × `43093:1` · 1 × `60483:0`
 
@@ -1416,7 +1548,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 100](steps/wack3m-100.png)
 
-## 101 / 177
+![WACK3M · 100a](steps/wack3m-100a.png)
+
+## 101 / 179
 
 [PDF 71](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=71) · 1 × `32526:0` · 2 × `6558:1`
 
@@ -1430,7 +1564,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 101](steps/wack3m-101.png)
 
-## 102 / 177
+## 102 / 179
 
 [PDF 72](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=72) · 1 × `32140:0` · 1 × `95658:15`
 
@@ -1438,13 +1572,17 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **NB** · Skyv den store motoren inn på akselen og de to lange blå pinnene. Trykk en liten L-bjelke på pinneendene på den andre siden. Hjørnet sitter på pinnen nærmest akselen, den korte armen peker ned.
 
-**RU** · Наденьте большой мотор на ось и два длинных синих штифта. С другой стороны наденьте на концы штифтов маленькую Г-образную балку. Её угол — на ближнем к оси штифте, короткое плечо смотрит вниз.
+**RU** · Наденьте большой мотор на ось и два длинных синих штифта. С другой стороны наденьте на концы штифтов маленькую Г-образную балку. Её угол сидит на ближнем к оси штифте, короткое плечо смотрит вниз.
 
 **DE** · Schiebe den großen Motor auf die Achse und die zwei langen blauen Stifte. Drücke auf der anderen Seite einen kleinen L-Träger auf die Stiftenden. Die Ecke sitzt auf dem Stift nahe der Achse, der kurze Arm zeigt nach unten.
 
 ![WACK3M · 102](steps/wack3m-102.png)
 
-## 103 / 177
+![WACK3M · 102a](steps/wack3m-102a.png)
+
+![WACK3M · 102b](steps/wack3m-102b.png)
+
+## 103 / 179
 
 [PDF 73](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=73) · 2 × `2780:0` · 1 × `32523:0`
 
@@ -1458,7 +1596,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 103](steps/wack3m-103.png)
 
-## 104 / 177
+## 104 / 179
 
 [PDF 74](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=74) · 1 × `2780:0` · 1 × `44294:71` · 1 × `64178:71`
 
@@ -1472,7 +1610,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 104](steps/wack3m-104.png)
 
-## 105 / 177
+![WACK3M · 104a](steps/wack3m-104a.png)
+
+## 105 / 179
 
 [PDF 74](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=74) · 1 × `6558:1`
 
@@ -1486,7 +1626,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 105](steps/wack3m-105.png)
 
-## 106 / 177
+![WACK3M · 105a](steps/wack3m-105a.png)
+
+## 106 / 179
 
 [PDF 75](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=75) · 1 × `40490:0`
 
@@ -1500,7 +1642,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 106](steps/wack3m-106.png)
 
-## 107 / 177
+![WACK3M · 106a](steps/wack3m-106a.png)
+
+## 107 / 179
 
 [PDF 76](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=76) · 1 × `32009:0` · 1 × `32054:4` · 1 × `43093:1`
 
@@ -1514,7 +1658,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 107](steps/wack3m-107.png)
 
-## 108 / 177
+![WACK3M · 107a](steps/wack3m-107a.png)
+
+## 108 / 179
 
 [PDF 77](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=77) · 1 × `41669:15`
 
@@ -1528,7 +1674,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 108](steps/wack3m-108.png)
 
-## 109 / 177
+![WACK3M · 108a](steps/wack3m-108a.png)
+
+## 109 / 179
 
 [PDF 78](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=78) · 1 × `32271:0` · 1 × `42003:4` · 1 × `43093:1` · 1 × `6558:1`
 
@@ -1542,7 +1690,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 109](steps/wack3m-109.png)
 
-## 110 / 177
+## 110 / 179
 
 [PDF 78](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=78) · 1 × `42003:4` · 1 × `43093:1`
 
@@ -1556,7 +1704,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 110](steps/wack3m-110.png)
 
-## 111 / 177
+![WACK3M · 110a](steps/wack3m-110a.png)
+
+## 111 / 179
 
 [PDF 78](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=78) · 2 × `2780:0` · 1 × `32523:0` · 1 × `6558:1`
 
@@ -1570,7 +1720,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 111](steps/wack3m-111.png)
 
-## 112 / 177
+![WACK3M · 111a](steps/wack3m-111a.png)
+
+## 112 / 179
 
 [PDF 78](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=78)
 
@@ -1584,7 +1736,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 112](steps/wack3m-112.png)
 
-## 113 / 177
+![WACK3M · 112a](steps/wack3m-112a.png)
+
+## 113 / 179
 
 [PDF 79](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=79) · 1 × `32184:4` · 1 × `3706:0` · 1 × `43093:1`
 
@@ -1598,7 +1752,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 113](steps/wack3m-113.png)
 
-## 114 / 177
+![WACK3M · 113a](steps/wack3m-113a.png)
+
+## 114 / 179
 
 [PDF 79](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=79) · 1 × `32009:0` · 1 × `6558:1` · 1 × `99008:19`
 
@@ -1612,7 +1768,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 114](steps/wack3m-114.png)
 
-## 115 / 177
+![WACK3M · 114a](steps/wack3m-114a.png)
+
+## 115 / 179
 
 [PDF 79](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=79) · 1 × `32034:4`
 
@@ -1626,7 +1784,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 115](steps/wack3m-115.png)
 
-## 116 / 177
+![WACK3M · 115a](steps/wack3m-115a.png)
+
+## 116 / 179
 
 [PDF 80](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=80) · 1 × `2815:0` · 1 × `32123a:14` · 1 × `32498:0` · 1 × `4185b:71` · 1 × `55013:72`
 
@@ -1640,7 +1800,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 116](steps/wack3m-116.png)
 
-## 117 / 177
+![WACK3M · 116a](steps/wack3m-116a.png)
+
+## 117 / 179
 
 [PDF 80](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=80)
 
@@ -1654,7 +1816,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 117](steps/wack3m-117.png)
 
-## 118 / 177
+## 118 / 179
 
 [PDF 81](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=81) · 1 × `3713:4`
 
@@ -1668,7 +1830,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 118](steps/wack3m-118.png)
 
-## 119 / 177
+![WACK3M · 118a](steps/wack3m-118a.png)
+
+## 119 / 179
 
 [PDF 82](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=82) · 1 × `32184:4` · 1 × `43093:1` · 1 × `87083:72`
 
@@ -1682,7 +1846,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 119](steps/wack3m-119.png)
 
-## 120 / 177
+## 120 / 179
 
 [PDF 82](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=82) · 1 × `32009:0` · 1 × `32034:4` · 1 × `32525:4`
 
@@ -1696,7 +1860,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 120](steps/wack3m-120.png)
 
-## 121 / 177
+![WACK3M · 120a](steps/wack3m-120a.png)
+
+## 121 / 179
 
 [PDF 82](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=82)
 
@@ -1704,13 +1870,15 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **NB** · Skyv enheten på fra siden. Den dobbeltbøyde bjelken går på de to pinnene ved vippearmen, den røde koblingen på 6L-akselen. Den blå pinnen bak går i hull 3 i den røde 11L-bjelken, talt fra den frie enden.
 
-**RU** · Наденьте узел сбоку. Дважды изогнутая балка надевается на два штифта у рычага, красный соединитель — на ось 6L. Синий штифт сзади входит в отверстие 3 красной балки 11L, считая от свободного конца.
+**RU** · Наденьте узел сбоку. Дважды изогнутая балка надевается на два штифта у рычага, красный соединитель садится на ось 6L. Синий штифт сзади входит в отверстие 3 красной балки 11L, считая от свободного конца.
 
 **DE** · Schiebe die Einheit von der Seite an. Der doppelt gebogene Träger kommt auf die zwei Stifte am Hebel, der rote Verbinder auf die 6L-Achse. Der blaue Stift hinten steckt in Loch 3 des roten 11L-Trägers, vom freien Ende gezählt.
 
 ![WACK3M · 121](steps/wack3m-121.png)
 
-## 122 / 177
+![WACK3M · 121a](steps/wack3m-121a.png)
+
+## 122 / 179
 
 [PDF 83](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=83) · 2 × `6536:4` · 1 × `6558:1` · 1 × `87083:72`
 
@@ -1724,7 +1892,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 122](steps/wack3m-122.png)
 
-## 123 / 177
+![WACK3M · 122a](steps/wack3m-122a.png)
+
+## 123 / 179
 
 [PDF 84](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=84) · 1 × `32009:0` · 2 × `43093:1`
 
@@ -1732,13 +1902,13 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **NB** · Sett inn to blå akselpinner, den runde enden først. Den ene går i endehullet i den røde 11L-bjelken, den andre i det neste rammehullet foran den lange blå pinnen. Trykk en dobbeltbøyd bjelke på alle tre pinnene.
 
-**RU** · Вставьте два синих осевых штифта круглым концом. Один — в крайнее отверстие красной балки 11L, другой — в следующее отверстие рамы перед длинным синим штифтом. Наденьте дважды изогнутую балку на все три штифта.
+**RU** · Вставьте два синих осевых штифта круглым концом. Один вставьте в крайнее отверстие красной балки 11L, другой вставьте в следующее отверстие рамы перед длинным синим штифтом. Наденьте дважды изогнутую балку на все три штифта.
 
 **DE** · Stecke zwei blaue Achsstifte hinein, rundes Ende zuerst. Einer kommt in das Endloch des roten 11L-Trägers, einer in das nächste Rahmenloch vor dem langen blauen Stift. Drücke einen doppelt gebogenen Träger auf alle drei Stifte.
 
 ![WACK3M · 123](steps/wack3m-123.png)
 
-## 124 / 177
+## 124 / 179
 
 [PDF 85](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=85) · 2 × `2780:0` · 1 × `41239:0` · 1 × `6628:0` · 1 × `87082:71`
 
@@ -1752,7 +1922,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 124](steps/wack3m-124.png)
 
-## 125 / 177
+## 125 / 179
 
 [PDF 85–86](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=85)
 
@@ -1766,7 +1936,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 125](steps/wack3m-125.png)
 
-## 126 / 177
+## 126 / 179
 
 [PDF 86](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=86)
 
@@ -1780,7 +1950,11 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 126](steps/wack3m-126.png)
 
-## 127 / 177
+![WACK3M · 126a](steps/wack3m-126a.png)
+
+![WACK3M · 126b](steps/wack3m-126b.png)
+
+## 127 / 179
 
 [PDF 87–88](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=87) · 1 × `6587:28`
 
@@ -1794,7 +1968,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 127](steps/wack3m-127.png)
 
-## 128 / 177
+![WACK3M · 127a](steps/wack3m-127a.png)
+
+## 128 / 179
 
 [PDF 89–90](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=89) · 1 × `6558:1`
 
@@ -1808,7 +1984,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 128](steps/wack3m-128.png)
 
-## 129 / 177
+## 129 / 179
 
 [PDF 91](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=91) · 3 × `2780:0` · 1 × `32140:0` · 1 × `6558:1`
 
@@ -1822,7 +1998,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 129](steps/wack3m-129.png)
 
-## 130 / 177
+## 130 / 179
 
 [PDF 91](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=91) · 1 × `32062:4` · 1 × `41678:4` · 1 × `42003:4`
 
@@ -1836,7 +2012,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 130](steps/wack3m-130.png)
 
-## 131 / 177
+![WACK3M · 130a](steps/wack3m-130a.png)
+
+## 131 / 179
 
 [PDF 91](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=91) · 3 × `2780:0` · 1 × `32524:0`
 
@@ -1850,7 +2028,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 131](steps/wack3m-131.png)
 
-## 132 / 177
+![WACK3M · 131a](steps/wack3m-131a.png)
+
+## 132 / 179
 
 [PDF 91](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=91)
 
@@ -1864,7 +2044,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 132](steps/wack3m-132.png)
 
-## 133 / 177
+![WACK3M · 132a](steps/wack3m-132a.png)
+
+## 133 / 179
 
 [PDF 92](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=92) · 2 × `2780:0` · 1 × `64393:15` · 1 × `64681:15`
 
@@ -1878,7 +2060,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 133](steps/wack3m-133.png)
 
-## 134 / 177
+## 134 / 179
 
 [PDF 92](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=92)
 
@@ -1892,7 +2074,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 134](steps/wack3m-134.png)
 
-## 135 / 177
+## 135 / 179
 
 [PDF 93](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=93) · 2 × `2780:0` · 1 × `64393:15` · 1 × `64681:15`
 
@@ -1906,7 +2088,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 135](steps/wack3m-135.png)
 
-## 136 / 177
+## 136 / 179
 
 [PDF 93](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=93)
 
@@ -1920,7 +2102,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 136](steps/wack3m-136.png)
 
-## 137 / 177
+![WACK3M · 136a](steps/wack3m-136a.png)
+
+## 137 / 179
 
 [PDF 94](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=94) · 3 × `2780:0` · 1 × `32140:0` · 1 × `6558:1`
 
@@ -1934,7 +2118,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 137](steps/wack3m-137.png)
 
-## 138 / 177
+## 138 / 179
 
 [PDF 94](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=94) · 1 × `32062:4` · 1 × `41678:4` · 1 × `42003:4`
 
@@ -1948,7 +2132,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 138](steps/wack3m-138.png)
 
-## 139 / 177
+![WACK3M · 138a](steps/wack3m-138a.png)
+
+## 139 / 179
 
 [PDF 94](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=94) · 3 × `2780:0` · 1 × `32524:0`
 
@@ -1962,7 +2148,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 139](steps/wack3m-139.png)
 
-## 140 / 177
+![WACK3M · 139a](steps/wack3m-139a.png)
+
+## 140 / 179
 
 [PDF 94](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=94)
 
@@ -1976,7 +2164,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 140](steps/wack3m-140.png)
 
-## 141 / 177
+## 141 / 179
 
 [PDF 95](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=95) · 2 × `2780:0` · 1 × `64393:15` · 1 × `64681:15`
 
@@ -1990,7 +2178,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 141](steps/wack3m-141.png)
 
-## 142 / 177
+## 142 / 179
 
 [PDF 95](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=95)
 
@@ -2004,7 +2192,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 142](steps/wack3m-142.png)
 
-## 143 / 177
+## 143 / 179
 
 [PDF 96](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=96) · 4 × `2780:0` · 2 × `32271:0`
 
@@ -2018,21 +2206,21 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 143](steps/wack3m-143.png)
 
-## 144 / 177
+## 144 / 179
 
 [PDF 97](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=97) · 1 × `95646:15`
 
-**EN** · Put six AA batteries or the rechargeable battery into the EV3, both fit. Lay it on its screen. Press the bent beams into the middle hole at each corner, with the bent ends away from the USB socket.
+**EN** · Fit the rechargeable pack or six AA cells. Lay the EV3 screen down. Press the beams into the middle holes, bends away from USB.
 
-**NB** · Sett seks AA-batterier eller det oppladbare batteriet i EV3, begge passer. Legg den med skjermen ned. Trykk de bøyde bjelkene i det midterste hullet i hvert hjørne, med de bøyde endene bort fra USB-kontakten.
+**NB** · Sett i batteripakken eller seks AA-batterier. Legg EV3 med skjermen ned. Trykk bjelkene i de midterste hullene, bøyene bort fra USB.
 
-**RU** · Вставьте в EV3 шесть батареек AA или аккумулятор, подходит и то и другое. Положите его экраном вниз. Вставьте изогнутые балки в среднее отверстие в каждом углу, изогнутыми концами от USB-разъёма.
+**RU** · Вставьте аккумулятор или шесть батареек AA. Положите EV3 экраном вниз. Вставьте балки в средние отверстия изгибами от USB.
 
-**DE** · Setze sechs AA-Batterien oder den Akku in den EV3 ein, beides passt. Lege ihn auf das Display. Drücke die gebogenen Träger in das mittlere Loch an jeder Ecke, die gebogenen Enden weg von der USB-Buchse.
+**DE** · Setze den Akku oder sechs AA-Batterien ein. Lege den EV3 aufs Display. Drücke die Träger in die mittleren Löcher, Biegungen weg vom USB-Anschluss.
 
 ![WACK3M · 144](steps/wack3m-144.png)
 
-## 145 / 177
+## 145 / 179
 
 [PDF 97–98](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=97) · 2 × `2780:0` · 1 × `32316:0` · 1 × `48989:71`
 
@@ -2046,7 +2234,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 145](steps/wack3m-145.png)
 
-## 146 / 177
+## 146 / 179
 
 [PDF 99](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=99)
 
@@ -2060,7 +2248,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 146](steps/wack3m-146.png)
 
-## 147 / 177
+![WACK3M · 146a](steps/wack3m-146a.png)
+
+## 147 / 179
 
 [PDF 100](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=100) · 1 × 35 cm
 
@@ -2074,7 +2264,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 147](steps/wack3m-147.png)
 
-## 148 / 177
+## 148 / 179
 
 [PDF 101](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=101) · 1 × 35 cm
 
@@ -2088,7 +2278,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 148](steps/wack3m-148.png)
 
-## 149 / 177
+## 149 / 179
 
 [PDF 102](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=102) · 1 × 25 cm
 
@@ -2102,7 +2292,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 149](steps/wack3m-149.png)
 
-## 150 / 177
+## 150 / 179
 
 [PDF 103–104](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=103) · 1 × `2780:0` · 1 × `32348:0` · 1 × `43093:1`
 
@@ -2116,7 +2306,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 150](steps/wack3m-150.png)
 
-## 151 / 177
+## 151 / 179
 
 [PDF 105](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=105) · 1 × `32271:0` · 2 × `4519:71` · 1 × `48989:71`
 
@@ -2130,7 +2320,11 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 151](steps/wack3m-151.png)
 
-## 152 / 177
+![WACK3M · 151a](steps/wack3m-151a.png)
+
+![WACK3M · 151b](steps/wack3m-151b.png)
+
+## 152 / 179
 
 [PDF 106](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=106) · 2 × `2780:0` · 1 × `32073:71` · 1 × `32140:0`
 
@@ -2144,7 +2338,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 152](steps/wack3m-152.png)
 
-## 153 / 177
+![WACK3M · 152a](steps/wack3m-152a.png)
+
+## 153 / 179
 
 [PDF 107](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=107) · 1 × `61070:15`
 
@@ -2158,21 +2354,29 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 153](steps/wack3m-153.png)
 
-## 154 / 177
+![WACK3M · 153a](steps/wack3m-153a.png)
 
-[PDF 108](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=108) · 1 × `95654:15`
+## 154 / 179
 
-**EN** · Slide the infrared sensor onto the 5L axle by its middle hole. Its black front points to the side the arm leans to.
+[PDF 108](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=108) · 1 × `95654:15` · 1 × 25 cm
 
-**NB** · Skyv IR-sensoren inn på 5L-akselen med det midterste hullet. Den svarte fronten peker til siden armen heller mot.
+**EN** · Plug a 25 cm cable into the infrared sensor first. Slide its middle hole onto the 5L axle. The black front faces the way the arm leans.
 
-**RU** · Наденьте инфракрасный датчик на ось 5L средним отверстием. Его чёрная передняя сторона смотрит туда, куда наклонён рычаг.
+**NB** · Koble først en 25 cm-kabel til IR-sensoren. Skyv det midterste hullet inn på 5L-akselen. Den svarte fronten vender dit armen heller.
 
-**DE** · Schiebe den Infrarotsensor mit dem mittleren Loch auf die 5L-Achse. Seine schwarze Vorderseite zeigt zu der Seite, zu der sich der Arm neigt.
+**RU** · Сначала подключите кабель 25 см к ИК-датчику. Наденьте датчик средним отверстием на ось 5L. Чёрная сторона смотрит туда, куда наклонён рычаг.
+
+**DE** · Stecke zuerst ein 25-cm-Kabel in den Infrarotsensor. Schiebe das mittlere Loch auf die 5L-Achse. Die schwarze Vorderseite zeigt in die Richtung, in die sich der Arm neigt.
 
 ![WACK3M · 154](steps/wack3m-154.png)
 
-## 155 / 177
+![WACK3M · 154a](steps/wack3m-154a.png)
+
+![WACK3M · 154b](steps/wack3m-154b.png)
+
+![WACK3M · 154c](steps/wack3m-154c.png)
+
+## 155 / 179
 
 [PDF 109](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=109) · 1 × `32271:0`
 
@@ -2186,7 +2390,11 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 155](steps/wack3m-155.png)
 
-## 156 / 177
+![WACK3M · 155a](steps/wack3m-155a.png)
+
+![WACK3M · 155b](steps/wack3m-155b.png)
+
+## 156 / 179
 
 [PDF 110](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=110) · 2 × `2780:0` · 1 × `32140:0` · 1 × `61071:15`
 
@@ -2200,7 +2408,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 156](steps/wack3m-156.png)
 
-## 157 / 177
+![WACK3M · 156a](steps/wack3m-156a.png)
+
+## 157 / 179
 
 [PDF 111](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=111) · 3 × `2780:0` · 1 × `32524:0`
 
@@ -2214,7 +2424,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 157](steps/wack3m-157.png)
 
-## 158 / 177
+## 158 / 179
 
 [PDF 111](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=111) · 2 × `2780:0` · 1 × `32526:0`
 
@@ -2222,13 +2432,13 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **NB** · Trykk den lange armen på en L-bjelke på de to pinnene, med hull 3 og 5. Hjørnet er hull 1 og stikker ut forbi 7L-bjelken. Sett svarte pinner i hull 2 og 4.
 
-**RU** · Наденьте Г-образную балку длинным плечом на два штифта, отверстиями 3 и 5. Угол — это отверстие 1, он выступает за балку 7L. Вставьте чёрные штифты в отверстия 2 и 4.
+**RU** · Наденьте Г-образную балку длинным плечом на два штифта, отверстиями 3 и 5. Угол у отверстия 1 выступает за балку 7L. Вставьте чёрные штифты в отверстия 2 и 4.
 
 **DE** · Drücke den langen Arm eines L-Trägers mit den Löchern 3 und 5 auf die zwei Stifte. Die Ecke ist Loch 1 und steht über den 7L-Träger hinaus. Stecke schwarze Stifte in die Löcher 2 und 4.
 
 ![WACK3M · 158](steps/wack3m-158.png)
 
-## 159 / 177
+## 159 / 179
 
 [PDF 111](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=111)
 
@@ -2242,21 +2452,21 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 159](steps/wack3m-159.png)
 
-## 160 / 177
+## 160 / 179
 
-[PDF 112](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=112) · 1 × 25 cm
+[PDF 112](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=112)
 
-**EN** · Look under the two panels from behind. Plug a 25 cm cable into the back of the infrared sensor. Lead it down along the arm and leave the other end free.
+**EN** · Check that the cable comes down between the two white panels. Run it along the arm and leave the plug free.
 
-**NB** · Se under de to panelene bakfra. Koble en 25 cm-kabel til baksiden av IR-sensoren. Før den ned langs armen, og la den andre enden være fri.
+**NB** · Sjekk at kabelen går ned mellom de to hvite panelene. Før den langs armen og la pluggen være løs.
 
-**RU** · Посмотрите сзади под две панели. Подключите кабель 25 см к задней стороне инфракрасного датчика. Проведите его вниз вдоль рычага, другой конец пока оставьте свободным.
+**RU** · Проверьте, что кабель спускается между белыми панелями. Проведите его вдоль рычага и оставьте штекер свободным.
 
-**DE** · Schau von hinten unter die zwei Verkleidungen. Stecke ein 25-cm-Kabel hinten in den Infrarotsensor. Führe es am Arm entlang nach unten und lass das andere Ende frei.
+**DE** · Prüfe, ob das Kabel zwischen den weißen Verkleidungen nach unten läuft. Führe es am Arm entlang und lass den Stecker frei.
 
 ![WACK3M · 160](steps/wack3m-160.png)
 
-## 161 / 177
+## 161 / 179
 
 [PDF 113](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=113)
 
@@ -2264,13 +2474,13 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **NB** · Trykk armen på den frie siden av EV3. Den grå blokken går i den loddrette hullraden ved port 1 til 4, den svarte pinnen i hullene ved port A til D. Sensoren ser langs rekken av mål.
 
-**RU** · Наденьте рычаг на свободную сторону EV3. Серый блок входит в вертикальный ряд отверстий у портов 1–4, чёрный штифт — в отверстие у портов A–D. Датчик смотрит вдоль ряда мишеней.
+**RU** · Наденьте рычаг на свободную сторону EV3. Серый блок входит в вертикальный ряд отверстий у портов 1–4, чёрный штифт входит в отверстие у портов A–D. Датчик смотрит вдоль ряда мишеней.
 
 **DE** · Drücke den Arm an die freie Seite des EV3. Der graue Block kommt in die senkrechten Löcher bei den Anschlüssen 1 bis 4, der schwarze Stift in die Reihe bei A bis D. Der Sensor blickt die Reihe der Ziele entlang.
 
 ![WACK3M · 161](steps/wack3m-161.png)
 
-## 162 / 177
+## 162 / 179
 
 [PDF 113](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=113)
 
@@ -2284,7 +2494,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 162](steps/wack3m-162.png)
 
-## 163 / 177
+## 163 / 179
 
 [PDF 114–115](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=114) · 1 × `32271:0` · 2 × `4519:71` · 1 × `48989:71`
 
@@ -2298,7 +2508,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 163](steps/wack3m-163.png)
 
-## 164 / 177
+## 164 / 179
 
 [PDF 116](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=116) · 1 × `32271:0` · 1 × `4519:71`
 
@@ -2312,7 +2522,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 164](steps/wack3m-164.png)
 
-## 165 / 177
+![WACK3M · 164a](steps/wack3m-164a.png)
+
+## 165 / 179
 
 [PDF 117](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=117) · 1 × `32271:0` · 1 × `4519:71`
 
@@ -2326,7 +2538,11 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 165](steps/wack3m-165.png)
 
-## 166 / 177
+![WACK3M · 165a](steps/wack3m-165a.png)
+
+![WACK3M · 165b](steps/wack3m-165b.png)
+
+## 166 / 179
 
 [PDF 118](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=118) · 2 × `2780:0` · 1 × `64391:15` · 1 × `64683:15`
 
@@ -2340,7 +2556,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 166](steps/wack3m-166.png)
 
-## 167 / 177
+## 167 / 179
 
 [PDF 118](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=118) · 2 × `32291:4` · 2 × `32556a:19` · 2 × `4519:71`
 
@@ -2354,7 +2570,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 167](steps/wack3m-167.png)
 
-## 168 / 177
+![WACK3M · 167a](steps/wack3m-167a.png)
+
+## 168 / 179
 
 [PDF 118](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=118) · 2 × `41669:15` · 2 × `43093:1`
 
@@ -2368,7 +2586,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 168](steps/wack3m-168.png)
 
-## 169 / 177
+## 169 / 179
 
 [PDF 118](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=118)
 
@@ -2382,7 +2600,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 169](steps/wack3m-169.png)
 
-## 170 / 177
+## 170 / 179
 
 [PDF 119](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=119) · 1 × `32271:0`
 
@@ -2396,7 +2614,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 170](steps/wack3m-170.png)
 
-## 171 / 177
+![WACK3M · 170a](steps/wack3m-170a.png)
+
+## 171 / 179
 
 [PDF 120](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=120) · 1 × `95648:15`
 
@@ -2410,7 +2630,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 171](steps/wack3m-171.png)
 
-## 172 / 177
+![WACK3M · 171a](steps/wack3m-171a.png)
+
+## 172 / 179
 
 [PDF 120](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=120) · 1 × 25 cm
 
@@ -2424,7 +2646,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 172](steps/wack3m-172.png)
 
-## 173 / 177
+## 173 / 179
 
 [PDF 121](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=121) · 1 × `32271:0`
 
@@ -2438,7 +2660,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 173](steps/wack3m-173.png)
 
-## 174 / 177
+![WACK3M · 173a](steps/wack3m-173a.png)
+
+## 174 / 179
 
 [PDF 122](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=122) · 2 × `2780:0` · 3 × `32316:0` · 2 × `6558:1`
 
@@ -2452,7 +2676,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 174](steps/wack3m-174.png)
 
-## 175 / 177
+## 175 / 179
 
 [PDF 122](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=122)
 
@@ -2466,7 +2690,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 175](steps/wack3m-175.png)
 
-## 176 / 177
+## 176 / 179
 
 [PDF 123](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=123)
 
@@ -2480,7 +2704,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![WACK3M · 176](steps/wack3m-176.png)
 
-## 177 / 177
+![WACK3M · 176a](steps/wack3m-176a.png)
+
+## 177 / 179
 
 [PDF 123](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=123)
 
@@ -2493,6 +2719,34 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 **DE** · Stecke das freie Ende des Kabels vom Berührungssensor in Anschluss 1, der den Zielen am nächsten ist. Bewege jeden Hebel von Hand: Alle Ziele müssen frei auf und ab gehen, ohne dass ein Kabel im Weg ist.
 
 ![WACK3M · 177](steps/wack3m-177.png)
+
+## 178 / 179
+
+[PDF 123](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=123)
+
+**EN** · Switch off the EV3. Lift the end with the screen. Pull off the bent beam under ports 1 to 4 with both pins.
+
+**NB** · Slå av EV3. Løft enden med skjermen. Trekk av den bøyde bjelken under port 1 til 4 med begge pinnene.
+
+**RU** · Выключите EV3. Приподнимите край с экраном. Снимите изогнутую балку под портами 1–4 вместе с двумя штифтами.
+
+**DE** · Schalte den EV3 aus. Hebe das Ende mit dem Display an. Ziehe den gebogenen Träger unter den Anschlüssen 1 bis 4 mit beiden Stiften ab.
+
+![WACK3M · 178](steps/wack3m-178.png)
+
+## 179 / 179
+
+[PDF 123](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=123)
+
+**EN** · Lift the lid and change all six AA cells. Close the lid. Press the beam back into the same holes.
+
+**NB** · Løft lokket og bytt alle seks AA-batteriene. Lukk lokket. Trykk bjelken tilbake i de samme hullene.
+
+**RU** · Снимите крышку и замените все шесть батареек AA. Закройте крышку. Вставьте балку в те же отверстия.
+
+**DE** · Öffne den Deckel und wechsle alle sechs AA-Batterien. Schließe den Deckel. Drücke den Träger wieder in dieselben Löcher.
+
+![WACK3M · 179](steps/wack3m-179.png)
 
 ## Inventory · Deleliste · Детали · Teileliste
 

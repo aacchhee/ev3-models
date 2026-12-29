@@ -77,7 +77,8 @@
     "32523-0": 1
    },
    "pictures": [
-    "steps/wack3m-02.png"
+    "steps/wack3m-02.png",
+    "steps/wack3m-02a.png"
    ]
   },
   {
@@ -96,7 +97,8 @@
     "40490-0": 1
    },
    "pictures": [
-    "steps/wack3m-03.png"
+    "steps/wack3m-03.png",
+    "steps/wack3m-03a.png"
    ]
   },
   {
@@ -116,7 +118,8 @@
     "60483-0": 1
    },
    "pictures": [
-    "steps/wack3m-04.png"
+    "steps/wack3m-04.png",
+    "steps/wack3m-04a.png"
    ]
   },
   {
@@ -142,7 +145,7 @@
    "text": [
     "Slide the large motor onto the axle and the two long blue pins. Press a small L beam onto the pin ends on the other side. Its corner sits on the pin nearest the axle, its short arm points down.",
     "Skyv den store motoren inn på akselen og de to lange blå pinnene. Trykk en liten L-bjelke på pinneendene på den andre siden. Hjørnet sitter på pinnen nærmest akselen, den korte armen peker ned.",
-    "Наденьте большой мотор на ось и два длинных синих штифта. С другой стороны наденьте на концы штифтов маленькую Г-образную балку. Её угол — на ближнем к оси штифте, короткое плечо смотрит вниз.",
+    "Наденьте большой мотор на ось и два длинных синих штифта. С другой стороны наденьте на концы штифтов маленькую Г-образную балку. Её угол сидит на ближнем к оси штифте, короткое плечо смотрит вниз.",
     "Schiebe den großen Motor auf die Achse und die zwei langen blauen Stifte. Drücke auf der anderen Seite einen kleinen L-Träger auf die Stiftenden. Die Ecke sitzt auf dem Stift nahe der Achse, der kurze Arm zeigt nach unten."
    ],
    "pages": [
@@ -154,7 +157,9 @@
     "95658-15": 1
    },
    "pictures": [
-    "steps/wack3m-06.png"
+    "steps/wack3m-06.png",
+    "steps/wack3m-06a.png",
+    "steps/wack3m-06b.png"
    ]
   },
   {
@@ -193,7 +198,8 @@
     "64178-71": 1
    },
    "pictures": [
-    "steps/wack3m-08.png"
+    "steps/wack3m-08.png",
+    "steps/wack3m-08a.png"
    ]
   },
   {
@@ -211,7 +217,8 @@
     "6558-1": 1
    },
    "pictures": [
-    "steps/wack3m-09.png"
+    "steps/wack3m-09.png",
+    "steps/wack3m-09a.png"
    ]
   },
   {
@@ -229,7 +236,8 @@
     "40490-0": 1
    },
    "pictures": [
-    "steps/wack3m-10.png"
+    "steps/wack3m-10.png",
+    "steps/wack3m-10a.png"
    ]
   },
   {
@@ -249,7 +257,8 @@
     "43093-1": 1
    },
    "pictures": [
-    "steps/wack3m-11.png"
+    "steps/wack3m-11.png",
+    "steps/wack3m-11a.png"
    ]
   },
   {
@@ -267,7 +276,8 @@
     "41669-15": 1
    },
    "pictures": [
-    "steps/wack3m-12.png"
+    "steps/wack3m-12.png",
+    "steps/wack3m-12a.png"
    ]
   },
   {
@@ -286,7 +296,8 @@
     "32523-0": 1
    },
    "pictures": [
-    "steps/wack3m-13.png"
+    "steps/wack3m-13.png",
+    "steps/wack3m-13a.png"
    ]
   },
   {
@@ -342,7 +353,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/wack3m-16.png"
+    "steps/wack3m-16.png",
+    "steps/wack3m-16a.png"
    ]
   },
   {
@@ -382,7 +394,8 @@
     "99008-19": 1
    },
    "pictures": [
-    "steps/wack3m-18.png"
+    "steps/wack3m-18.png",
+    "steps/wack3m-18a.png"
    ]
   },
   {
@@ -400,7 +413,8 @@
     "32034-4": 1
    },
    "pictures": [
-    "steps/wack3m-19.png"
+    "steps/wack3m-19.png",
+    "steps/wack3m-19a.png"
    ]
   },
   {
@@ -422,7 +436,8 @@
     "55013-72": 1
    },
    "pictures": [
-    "steps/wack3m-20.png"
+    "steps/wack3m-20.png",
+    "steps/wack3m-20a.png"
    ]
   },
   {
@@ -456,7 +471,8 @@
     "3713-4": 1
    },
    "pictures": [
-    "steps/wack3m-22.png"
+    "steps/wack3m-22.png",
+    "steps/wack3m-22a.png"
    ]
   },
   {
@@ -496,14 +512,15 @@
     "32525-4": 1
    },
    "pictures": [
-    "steps/wack3m-24.png"
+    "steps/wack3m-24.png",
+    "steps/wack3m-24a.png"
    ]
   },
   {
    "text": [
     "Push the unit on from the side. The double bent beam takes the two pins of the lever unit, the red connector the 6L axle. The blue pin at the back goes into hole 3 of the red 11L beam, counted from its free end.",
     "Skyv enheten på fra siden. Den dobbeltbøyde bjelken går på de to pinnene ved vippearmen, den røde koblingen på 6L-akselen. Den blå pinnen bak går i hull 3 i den røde 11L-bjelken, talt fra den frie enden.",
-    "Наденьте узел сбоку. Дважды изогнутая балка надевается на два штифта у рычага, красный соединитель — на ось 6L. Синий штифт сзади входит в отверстие 3 красной балки 11L, считая от свободного конца.",
+    "Наденьте узел сбоку. Дважды изогнутая балка надевается на два штифта у рычага, красный соединитель садится на ось 6L. Синий штифт сзади входит в отверстие 3 красной балки 11L, считая от свободного конца.",
     "Schiebe die Einheit von der Seite an. Der doppelt gebogene Träger kommt auf die zwei Stifte am Hebel, der rote Verbinder auf die 6L-Achse. Der blaue Stift hinten steckt in Loch 3 des roten 11L-Trägers, vom freien Ende gezählt."
    ],
    "pages": [
@@ -512,7 +529,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/wack3m-25.png"
+    "steps/wack3m-25.png",
+    "steps/wack3m-25a.png"
    ]
   },
   {
@@ -532,14 +550,15 @@
     "87083-72": 1
    },
    "pictures": [
-    "steps/wack3m-26.png"
+    "steps/wack3m-26.png",
+    "steps/wack3m-26a.png"
    ]
   },
   {
    "text": [
     "Put two blue axle pins in, round end first. One goes into the end hole of the red 11L beam, one into the next frame hole in front of the long blue pin. Press a double bent beam onto all three pins.",
     "Sett inn to blå akselpinner, den runde enden først. Den ene går i endehullet i den røde 11L-bjelken, den andre i det neste rammehullet foran den lange blå pinnen. Trykk en dobbeltbøyd bjelke på alle tre pinnene.",
-    "Вставьте два синих осевых штифта круглым концом. Один — в крайнее отверстие красной балки 11L, другой — в следующее отверстие рамы перед длинным синим штифтом. Наденьте дважды изогнутую балку на все три штифта.",
+    "Вставьте два синих осевых штифта круглым концом. Один вставьте в крайнее отверстие красной балки 11L, другой вставьте в следующее отверстие рамы перед длинным синим штифтом. Наденьте дважды изогнутую балку на все три штифта.",
     "Stecke zwei blaue Achsstifte hinein, rundes Ende zuerst. Einer kommt in das Endloch des roten 11L-Trägers, einer in das nächste Rahmenloch vor dem langen blauen Stift. Drücke einen doppelt gebogenen Träger auf alle drei Stifte."
    ],
    "pages": [
@@ -595,7 +614,7 @@
    "text": [
     "Now the mallet. Put grey pins with a hole into holes 1, 3 and 5 of a red 11L beam. Put long blue pins, short end first, into holes 9, 10 and 11, and a grey block with four pins into holes 6 and 8.",
     "Nå kommer hammeren. Sett grå pinner med hull i hull 1, 3 og 5 i en rød 11L-bjelke. Sett lange blå pinner, den korte enden først, i hull 9, 10 og 11, og en grå blokk med fire pinner i 6 og 8.",
-    "Теперь молоток. Вставьте серые штифты с отверстием в отверстия 1, 3 и 5 красной балки 11L. Вставьте длинные синие штифты коротким концом в отверстия 9, 10 и 11, а серый блок с четырьмя штифтами — в 6 и 8.",
+    "Теперь молоток. Вставьте серые штифты с отверстием в отверстия 1, 3 и 5 красной балки 11L. Вставьте длинные синие штифты коротким концом в отверстия 9, 10 и 11, а серый блок с четырьмя штифтами вставьте в 6 и 8.",
     "Jetzt der Hammer. Stecke graue Stifte mit Loch in die Löcher 1, 3 und 5 eines roten 11L-Trägers. Stecke lange blaue Stifte, kurzes Ende zuerst, in die Löcher 9, 10 und 11 und einen grauen Block mit vier Stiften in 6 und 8."
    ],
    "pages": [
@@ -629,7 +648,8 @@
     "60483-0": 1
    },
    "pictures": [
-    "steps/wack3m-31.png"
+    "steps/wack3m-31.png",
+    "steps/wack3m-31a.png"
    ]
   },
   {
@@ -649,14 +669,15 @@
     "6558-1": 1
    },
    "pictures": [
-    "steps/wack3m-32.png"
+    "steps/wack3m-32.png",
+    "steps/wack3m-32a.png"
    ]
   },
   {
    "text": [
     "Press two 15L beams onto the long blue pins. The upper beam sits on one pin, the lower beam on two. Their other ends line up.",
     "Trykk to 15L-bjelker på de lange blå pinnene. Den øverste bjelken sitter på én pinne, den nederste på to. De andre endene ligger likt.",
-    "Наденьте две балки 15L на длинные синие штифты. Верхняя балка сидит на одном штифте, нижняя — на двух. Другие концы балок совпадают.",
+    "Наденьте две балки 15L на длинные синие штифты. Верхняя балка сидит на одном штифте, нижняя сидит на двух. Другие концы балок совпадают.",
     "Drücke zwei 15L-Träger auf die langen blauen Stifte. Der obere Träger sitzt auf einem Stift, der untere auf zwei. Die anderen Enden liegen bündig."
    ],
    "pages": [
@@ -667,7 +688,8 @@
     "32278-0": 2
    },
    "pictures": [
-    "steps/wack3m-33.png"
+    "steps/wack3m-33.png",
+    "steps/wack3m-33a.png"
    ]
   },
   {
@@ -686,7 +708,8 @@
     "92907-71": 1
    },
    "pictures": [
-    "steps/wack3m-34.png"
+    "steps/wack3m-34.png",
+    "steps/wack3m-34a.png"
    ]
   },
   {
@@ -705,7 +728,8 @@
     "32525-4": 1
    },
    "pictures": [
-    "steps/wack3m-35.png"
+    "steps/wack3m-35.png",
+    "steps/wack3m-35a.png"
    ]
   },
   {
@@ -726,7 +750,8 @@
     "56145-0": 1
    },
    "pictures": [
-    "steps/wack3m-36.png"
+    "steps/wack3m-36.png",
+    "steps/wack3m-36a.png"
    ]
   },
   {
@@ -746,7 +771,8 @@
     "56145-0": 1
    },
    "pictures": [
-    "steps/wack3m-37.png"
+    "steps/wack3m-37.png",
+    "steps/wack3m-37a.png"
    ]
   },
   {
@@ -764,7 +790,9 @@
     "32123a-14": 4
    },
    "pictures": [
-    "steps/wack3m-38.png"
+    "steps/wack3m-38.png",
+    "steps/wack3m-38a.png",
+    "steps/wack3m-38b.png"
    ]
   },
   {
@@ -785,7 +813,8 @@
     "99455-15": 1
    },
    "pictures": [
-    "steps/wack3m-39.png"
+    "steps/wack3m-39.png",
+    "steps/wack3m-39a.png"
    ]
   },
   {
@@ -805,7 +834,8 @@
     "6558-1": 2
    },
    "pictures": [
-    "steps/wack3m-40.png"
+    "steps/wack3m-40.png",
+    "steps/wack3m-40a.png"
    ]
   },
   {
@@ -824,7 +854,9 @@
     "60484-0": 2
    },
    "pictures": [
-    "steps/wack3m-41.png"
+    "steps/wack3m-41.png",
+    "steps/wack3m-41a.png",
+    "steps/wack3m-41b.png"
    ]
   },
   {
@@ -863,7 +895,8 @@
     "43093-1": 1
    },
    "pictures": [
-    "steps/wack3m-43.png"
+    "steps/wack3m-43.png",
+    "steps/wack3m-43a.png"
    ]
   },
   {
@@ -882,7 +915,8 @@
     "43093-1": 1
    },
    "pictures": [
-    "steps/wack3m-44.png"
+    "steps/wack3m-44.png",
+    "steps/wack3m-44a.png"
    ]
   },
   {
@@ -901,7 +935,8 @@
     "6589-19": 1
    },
    "pictures": [
-    "steps/wack3m-45.png"
+    "steps/wack3m-45.png",
+    "steps/wack3m-45a.png"
    ]
   },
   {
@@ -958,14 +993,15 @@
     "4519-71": 1
    },
    "pictures": [
-    "steps/wack3m-48.png"
+    "steps/wack3m-48.png",
+    "steps/wack3m-48a.png"
    ]
   },
   {
    "text": [
     "On the table, push a 5L axle through the end hole of a short bent beam. Slide the gear with 36 teeth on one side of the beam and a red bush on the other. The axle sticks out equally far at both ends.",
     "Skyv på bordet en 5L-aksel gjennom endehullet i en kort bøyd bjelke. Skyv tannhjulet med 36 tenner på den ene siden av bjelken og en rød bøssing på den andre. Akselen stikker like langt ut i begge ender.",
-    "На столе проденьте ось 5L через крайнее отверстие короткой изогнутой балки. Наденьте с одной стороны балки шестерню на 36 зубьев, с другой — красную втулку. Концы оси выступают одинаково.",
+    "На столе проденьте ось 5L через крайнее отверстие короткой изогнутой балки. Наденьте с одной стороны балки шестерню на 36 зубьев, с другой наденьте красную втулку. Концы оси выступают одинаково.",
     "Schiebe auf dem Tisch eine 5L-Achse durch das Endloch eines kurzen gebogenen Trägers. Schiebe das Zahnrad mit 36 Zähnen auf die eine Seite des Trägers und eine rote Buchse auf die andere. Die Achse steht an beiden Enden gleich weit vor."
    ],
    "pages": [
@@ -979,7 +1015,8 @@
     "3713-4": 1
    },
    "pictures": [
-    "steps/wack3m-49.png"
+    "steps/wack3m-49.png",
+    "steps/wack3m-49a.png"
    ]
   },
   {
@@ -1015,7 +1052,8 @@
     "6558-1": 2
    },
    "pictures": [
-    "steps/wack3m-51.png"
+    "steps/wack3m-51.png",
+    "steps/wack3m-51a.png"
    ]
   },
   {
@@ -1035,7 +1073,8 @@
     "6558-1": 2
    },
    "pictures": [
-    "steps/wack3m-52.png"
+    "steps/wack3m-52.png",
+    "steps/wack3m-52a.png"
    ]
   },
   {
@@ -1054,7 +1093,8 @@
     "3713-4": 1
    },
    "pictures": [
-    "steps/wack3m-53.png"
+    "steps/wack3m-53.png",
+    "steps/wack3m-53a.png"
    ]
   },
   {
@@ -1073,7 +1113,8 @@
     "3706-0": 1
    },
    "pictures": [
-    "steps/wack3m-54.png"
+    "steps/wack3m-54.png",
+    "steps/wack3m-54a.png"
    ]
   },
   {
@@ -1089,7 +1130,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/wack3m-55.png"
+    "steps/wack3m-55.png",
+    "steps/wack3m-55a.png"
    ]
   },
   {
@@ -1108,7 +1150,8 @@
     "32523-0": 1
    },
    "pictures": [
-    "steps/wack3m-56.png"
+    "steps/wack3m-56.png",
+    "steps/wack3m-56a.png"
    ]
   },
   {
@@ -1222,7 +1265,8 @@
     "6536-4": 1
    },
    "pictures": [
-    "steps/wack3m-62.png"
+    "steps/wack3m-62.png",
+    "steps/wack3m-62a.png"
    ]
   },
   {
@@ -1241,7 +1285,8 @@
     "48989-71": 2
    },
    "pictures": [
-    "steps/wack3m-63.png"
+    "steps/wack3m-63.png",
+    "steps/wack3m-63a.png"
    ]
   },
   {
@@ -1259,7 +1304,9 @@
     "32034-4": 1
    },
    "pictures": [
-    "steps/wack3m-64.png"
+    "steps/wack3m-64.png",
+    "steps/wack3m-64a.png",
+    "steps/wack3m-64b.png"
    ]
   },
   {
@@ -1281,7 +1328,8 @@
     "55013-72": 1
    },
    "pictures": [
-    "steps/wack3m-65.png"
+    "steps/wack3m-65.png",
+    "steps/wack3m-65a.png"
    ]
   },
   {
@@ -1315,7 +1363,8 @@
     "3713-4": 1
    },
    "pictures": [
-    "steps/wack3m-67.png"
+    "steps/wack3m-67.png",
+    "steps/wack3m-67a.png"
    ]
   },
   {
@@ -1409,7 +1458,8 @@
     "59443-4": 2
    },
    "pictures": [
-    "steps/wack3m-72.png"
+    "steps/wack3m-72.png",
+    "steps/wack3m-72a.png"
    ]
   },
   {
@@ -1428,7 +1478,8 @@
     "43093-1": 1
    },
    "pictures": [
-    "steps/wack3m-73.png"
+    "steps/wack3m-73.png",
+    "steps/wack3m-73a.png"
    ]
   },
   {
@@ -1468,7 +1519,8 @@
     "6536-4": 1
    },
    "pictures": [
-    "steps/wack3m-75.png"
+    "steps/wack3m-75.png",
+    "steps/wack3m-75a.png"
    ]
   },
   {
@@ -1487,7 +1539,8 @@
     "48989-71": 2
    },
    "pictures": [
-    "steps/wack3m-76.png"
+    "steps/wack3m-76.png",
+    "steps/wack3m-76a.png"
    ]
   },
   {
@@ -1503,7 +1556,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/wack3m-77.png"
+    "steps/wack3m-77.png",
+    "steps/wack3m-77a.png"
    ]
   },
   {
@@ -1522,7 +1576,8 @@
     "6628-0": 2
    },
    "pictures": [
-    "steps/wack3m-78.png"
+    "steps/wack3m-78.png",
+    "steps/wack3m-78a.png"
    ]
   },
   {
@@ -1575,7 +1630,8 @@
     "32316-0": 1
    },
    "pictures": [
-    "steps/wack3m-81.png"
+    "steps/wack3m-81.png",
+    "steps/wack3m-81a.png"
    ]
   },
   {
@@ -1648,7 +1704,8 @@
     "6628-0": 1
    },
    "pictures": [
-    "steps/wack3m-85.png"
+    "steps/wack3m-85.png",
+    "steps/wack3m-85a.png"
    ]
   },
   {
@@ -1668,7 +1725,8 @@
     "6587-28": 2
    },
    "pictures": [
-    "steps/wack3m-86.png"
+    "steps/wack3m-86.png",
+    "steps/wack3m-86a.png"
    ]
   },
   {
@@ -1686,7 +1744,8 @@
     "32140-0": 2
    },
    "pictures": [
-    "steps/wack3m-87.png"
+    "steps/wack3m-87.png",
+    "steps/wack3m-87a.png"
    ]
   },
   {
@@ -1761,7 +1820,8 @@
     "4519-71": 2
    },
    "pictures": [
-    "steps/wack3m-91.png"
+    "steps/wack3m-91.png",
+    "steps/wack3m-91a.png"
    ]
   },
   {
@@ -1781,7 +1841,8 @@
     "60483-0": 2
    },
    "pictures": [
-    "steps/wack3m-92.png"
+    "steps/wack3m-92.png",
+    "steps/wack3m-92a.png"
    ]
   },
   {
@@ -1797,7 +1858,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/wack3m-93.png"
+    "steps/wack3m-93.png",
+    "steps/wack3m-93a.png"
    ]
   },
   {
@@ -1813,7 +1875,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/wack3m-94.png"
+    "steps/wack3m-94.png",
+    "steps/wack3m-94a.png"
    ]
   },
   {
@@ -1831,7 +1894,8 @@
     "6587-28": 1
    },
    "pictures": [
-    "steps/wack3m-95.png"
+    "steps/wack3m-95.png",
+    "steps/wack3m-95a.png"
    ]
   },
   {
@@ -1889,7 +1953,8 @@
     "32523-0": 1
    },
    "pictures": [
-    "steps/wack3m-98.png"
+    "steps/wack3m-98.png",
+    "steps/wack3m-98a.png"
    ]
   },
   {
@@ -1908,7 +1973,8 @@
     "40490-0": 1
    },
    "pictures": [
-    "steps/wack3m-99.png"
+    "steps/wack3m-99.png",
+    "steps/wack3m-99a.png"
    ]
   },
   {
@@ -1928,7 +1994,8 @@
     "60483-0": 1
    },
    "pictures": [
-    "steps/wack3m-100.png"
+    "steps/wack3m-100.png",
+    "steps/wack3m-100a.png"
    ]
   },
   {
@@ -1954,7 +2021,7 @@
    "text": [
     "Slide the large motor onto the axle and the two long blue pins. Press a small L beam onto the pin ends on the other side. Its corner sits on the pin nearest the axle, its short arm points down.",
     "Skyv den store motoren inn på akselen og de to lange blå pinnene. Trykk en liten L-bjelke på pinneendene på den andre siden. Hjørnet sitter på pinnen nærmest akselen, den korte armen peker ned.",
-    "Наденьте большой мотор на ось и два длинных синих штифта. С другой стороны наденьте на концы штифтов маленькую Г-образную балку. Её угол — на ближнем к оси штифте, короткое плечо смотрит вниз.",
+    "Наденьте большой мотор на ось и два длинных синих штифта. С другой стороны наденьте на концы штифтов маленькую Г-образную балку. Её угол сидит на ближнем к оси штифте, короткое плечо смотрит вниз.",
     "Schiebe den großen Motor auf die Achse und die zwei langen blauen Stifte. Drücke auf der anderen Seite einen kleinen L-Träger auf die Stiftenden. Die Ecke sitzt auf dem Stift nahe der Achse, der kurze Arm zeigt nach unten."
    ],
    "pages": [
@@ -1966,7 +2033,9 @@
     "95658-15": 1
    },
    "pictures": [
-    "steps/wack3m-102.png"
+    "steps/wack3m-102.png",
+    "steps/wack3m-102a.png",
+    "steps/wack3m-102b.png"
    ]
   },
   {
@@ -2005,7 +2074,8 @@
     "64178-71": 1
    },
    "pictures": [
-    "steps/wack3m-104.png"
+    "steps/wack3m-104.png",
+    "steps/wack3m-104a.png"
    ]
   },
   {
@@ -2023,7 +2093,8 @@
     "6558-1": 1
    },
    "pictures": [
-    "steps/wack3m-105.png"
+    "steps/wack3m-105.png",
+    "steps/wack3m-105a.png"
    ]
   },
   {
@@ -2041,7 +2112,8 @@
     "40490-0": 1
    },
    "pictures": [
-    "steps/wack3m-106.png"
+    "steps/wack3m-106.png",
+    "steps/wack3m-106a.png"
    ]
   },
   {
@@ -2061,7 +2133,8 @@
     "43093-1": 1
    },
    "pictures": [
-    "steps/wack3m-107.png"
+    "steps/wack3m-107.png",
+    "steps/wack3m-107a.png"
    ]
   },
   {
@@ -2079,7 +2152,8 @@
     "41669-15": 1
    },
    "pictures": [
-    "steps/wack3m-108.png"
+    "steps/wack3m-108.png",
+    "steps/wack3m-108a.png"
    ]
   },
   {
@@ -2119,7 +2193,8 @@
     "43093-1": 1
    },
    "pictures": [
-    "steps/wack3m-110.png"
+    "steps/wack3m-110.png",
+    "steps/wack3m-110a.png"
    ]
   },
   {
@@ -2139,7 +2214,8 @@
     "6558-1": 1
    },
    "pictures": [
-    "steps/wack3m-111.png"
+    "steps/wack3m-111.png",
+    "steps/wack3m-111a.png"
    ]
   },
   {
@@ -2155,7 +2231,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/wack3m-112.png"
+    "steps/wack3m-112.png",
+    "steps/wack3m-112a.png"
    ]
   },
   {
@@ -2175,7 +2252,8 @@
     "43093-1": 1
    },
    "pictures": [
-    "steps/wack3m-113.png"
+    "steps/wack3m-113.png",
+    "steps/wack3m-113a.png"
    ]
   },
   {
@@ -2195,7 +2273,8 @@
     "99008-19": 1
    },
    "pictures": [
-    "steps/wack3m-114.png"
+    "steps/wack3m-114.png",
+    "steps/wack3m-114a.png"
    ]
   },
   {
@@ -2213,7 +2292,8 @@
     "32034-4": 1
    },
    "pictures": [
-    "steps/wack3m-115.png"
+    "steps/wack3m-115.png",
+    "steps/wack3m-115a.png"
    ]
   },
   {
@@ -2235,7 +2315,8 @@
     "55013-72": 1
    },
    "pictures": [
-    "steps/wack3m-116.png"
+    "steps/wack3m-116.png",
+    "steps/wack3m-116a.png"
    ]
   },
   {
@@ -2269,7 +2350,8 @@
     "3713-4": 1
    },
    "pictures": [
-    "steps/wack3m-118.png"
+    "steps/wack3m-118.png",
+    "steps/wack3m-118a.png"
    ]
   },
   {
@@ -2309,14 +2391,15 @@
     "32525-4": 1
    },
    "pictures": [
-    "steps/wack3m-120.png"
+    "steps/wack3m-120.png",
+    "steps/wack3m-120a.png"
    ]
   },
   {
    "text": [
     "Push the unit on from the side. The double bent beam takes the two pins of the lever unit, the red connector the 6L axle. The blue pin at the back goes into hole 3 of the red 11L beam, counted from its free end.",
     "Skyv enheten på fra siden. Den dobbeltbøyde bjelken går på de to pinnene ved vippearmen, den røde koblingen på 6L-akselen. Den blå pinnen bak går i hull 3 i den røde 11L-bjelken, talt fra den frie enden.",
-    "Наденьте узел сбоку. Дважды изогнутая балка надевается на два штифта у рычага, красный соединитель — на ось 6L. Синий штифт сзади входит в отверстие 3 красной балки 11L, считая от свободного конца.",
+    "Наденьте узел сбоку. Дважды изогнутая балка надевается на два штифта у рычага, красный соединитель садится на ось 6L. Синий штифт сзади входит в отверстие 3 красной балки 11L, считая от свободного конца.",
     "Schiebe die Einheit von der Seite an. Der doppelt gebogene Träger kommt auf die zwei Stifte am Hebel, der rote Verbinder auf die 6L-Achse. Der blaue Stift hinten steckt in Loch 3 des roten 11L-Trägers, vom freien Ende gezählt."
    ],
    "pages": [
@@ -2325,7 +2408,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/wack3m-121.png"
+    "steps/wack3m-121.png",
+    "steps/wack3m-121a.png"
    ]
   },
   {
@@ -2345,14 +2429,15 @@
     "87083-72": 1
    },
    "pictures": [
-    "steps/wack3m-122.png"
+    "steps/wack3m-122.png",
+    "steps/wack3m-122a.png"
    ]
   },
   {
    "text": [
     "Put two blue axle pins in, round end first. One goes into the end hole of the red 11L beam, one into the next frame hole in front of the long blue pin. Press a double bent beam onto all three pins.",
     "Sett inn to blå akselpinner, den runde enden først. Den ene går i endehullet i den røde 11L-bjelken, den andre i det neste rammehullet foran den lange blå pinnen. Trykk en dobbeltbøyd bjelke på alle tre pinnene.",
-    "Вставьте два синих осевых штифта круглым концом. Один — в крайнее отверстие красной балки 11L, другой — в следующее отверстие рамы перед длинным синим штифтом. Наденьте дважды изогнутую балку на все три штифта.",
+    "Вставьте два синих осевых штифта круглым концом. Один вставьте в крайнее отверстие красной балки 11L, другой вставьте в следующее отверстие рамы перед длинным синим штифтом. Наденьте дважды изогнутую балку на все три штифта.",
     "Stecke zwei blaue Achsstifte hinein, rundes Ende zuerst. Einer kommt in das Endloch des roten 11L-Trägers, einer in das nächste Rahmenloch vor dem langen blauen Stift. Drücke einen doppelt gebogenen Träger auf alle drei Stifte."
    ],
    "pages": [
@@ -2417,7 +2502,9 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/wack3m-126.png"
+    "steps/wack3m-126.png",
+    "steps/wack3m-126a.png",
+    "steps/wack3m-126b.png"
    ]
   },
   {
@@ -2435,7 +2522,8 @@
     "6587-28": 1
    },
    "pictures": [
-    "steps/wack3m-127.png"
+    "steps/wack3m-127.png",
+    "steps/wack3m-127a.png"
    ]
   },
   {
@@ -2493,7 +2581,8 @@
     "42003-4": 1
    },
    "pictures": [
-    "steps/wack3m-130.png"
+    "steps/wack3m-130.png",
+    "steps/wack3m-130a.png"
    ]
   },
   {
@@ -2512,7 +2601,8 @@
     "32524-0": 1
    },
    "pictures": [
-    "steps/wack3m-131.png"
+    "steps/wack3m-131.png",
+    "steps/wack3m-131a.png"
    ]
   },
   {
@@ -2528,7 +2618,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/wack3m-132.png"
+    "steps/wack3m-132.png",
+    "steps/wack3m-132a.png"
    ]
   },
   {
@@ -2600,7 +2691,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/wack3m-136.png"
+    "steps/wack3m-136.png",
+    "steps/wack3m-136a.png"
    ]
   },
   {
@@ -2640,7 +2732,8 @@
     "42003-4": 1
    },
    "pictures": [
-    "steps/wack3m-138.png"
+    "steps/wack3m-138.png",
+    "steps/wack3m-138a.png"
    ]
   },
   {
@@ -2659,7 +2752,8 @@
     "32524-0": 1
    },
    "pictures": [
-    "steps/wack3m-139.png"
+    "steps/wack3m-139.png",
+    "steps/wack3m-139a.png"
    ]
   },
   {
@@ -2735,10 +2829,10 @@
   },
   {
    "text": [
-    "Put six AA batteries or the rechargeable battery into the EV3, both fit. Lay it on its screen. Press the bent beams into the middle hole at each corner, with the bent ends away from the USB socket.",
-    "Sett seks AA-batterier eller det oppladbare batteriet i EV3, begge passer. Legg den med skjermen ned. Trykk de bøyde bjelkene i det midterste hullet i hvert hjørne, med de bøyde endene bort fra USB-kontakten.",
-    "Вставьте в EV3 шесть батареек AA или аккумулятор, подходит и то и другое. Положите его экраном вниз. Вставьте изогнутые балки в среднее отверстие в каждом углу, изогнутыми концами от USB-разъёма.",
-    "Setze sechs AA-Batterien oder den Akku in den EV3 ein, beides passt. Lege ihn auf das Display. Drücke die gebogenen Träger in das mittlere Loch an jeder Ecke, die gebogenen Enden weg von der USB-Buchse."
+    "Fit the rechargeable pack or six AA cells. Lay the EV3 screen down. Press the beams into the middle holes, bends away from USB.",
+    "Sett i batteripakken eller seks AA-batterier. Legg EV3 med skjermen ned. Trykk bjelkene i de midterste hullene, bøyene bort fra USB.",
+    "Вставьте аккумулятор или шесть батареек AA. Положите EV3 экраном вниз. Вставьте балки в средние отверстия изгибами от USB.",
+    "Setze den Akku oder sechs AA-Batterien ein. Lege den EV3 aufs Display. Drücke die Träger in die mittleren Löcher, Biegungen weg vom USB-Anschluss."
    ],
    "pages": [
     97,
@@ -2784,7 +2878,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/wack3m-146.png"
+    "steps/wack3m-146.png",
+    "steps/wack3m-146a.png"
    ]
   },
   {
@@ -2881,7 +2976,9 @@
     "48989-71": 1
    },
    "pictures": [
-    "steps/wack3m-151.png"
+    "steps/wack3m-151.png",
+    "steps/wack3m-151a.png",
+    "steps/wack3m-151b.png"
    ]
   },
   {
@@ -2901,7 +2998,8 @@
     "32140-0": 1
    },
    "pictures": [
-    "steps/wack3m-152.png"
+    "steps/wack3m-152.png",
+    "steps/wack3m-152a.png"
    ]
   },
   {
@@ -2919,15 +3017,16 @@
     "61070-15": 1
    },
    "pictures": [
-    "steps/wack3m-153.png"
+    "steps/wack3m-153.png",
+    "steps/wack3m-153a.png"
    ]
   },
   {
    "text": [
-    "Slide the infrared sensor onto the 5L axle by its middle hole. Its black front points to the side the arm leans to.",
-    "Skyv IR-sensoren inn på 5L-akselen med det midterste hullet. Den svarte fronten peker til siden armen heller mot.",
-    "Наденьте инфракрасный датчик на ось 5L средним отверстием. Его чёрная передняя сторона смотрит туда, куда наклонён рычаг.",
-    "Schiebe den Infrarotsensor mit dem mittleren Loch auf die 5L-Achse. Seine schwarze Vorderseite zeigt zu der Seite, zu der sich der Arm neigt."
+    "Plug a 25 cm cable into the infrared sensor first. Slide its middle hole onto the 5L axle. The black front faces the way the arm leans.",
+    "Koble først en 25 cm-kabel til IR-sensoren. Skyv det midterste hullet inn på 5L-akselen. Den svarte fronten vender dit armen heller.",
+    "Сначала подключите кабель 25 см к ИК-датчику. Наденьте датчик средним отверстием на ось 5L. Чёрная сторона смотрит туда, куда наклонён рычаг.",
+    "Stecke zuerst ein 25-cm-Kabel in den Infrarotsensor. Schiebe das mittlere Loch auf die 5L-Achse. Die schwarze Vorderseite zeigt in die Richtung, in die sich der Arm neigt."
    ],
    "pages": [
     108,
@@ -2936,8 +3035,14 @@
    "parts": {
     "95654-15": 1
    },
+   "cables": {
+    "25 cm": 1
+   },
    "pictures": [
-    "steps/wack3m-154.png"
+    "steps/wack3m-154.png",
+    "steps/wack3m-154a.png",
+    "steps/wack3m-154b.png",
+    "steps/wack3m-154c.png"
    ]
   },
   {
@@ -2955,7 +3060,9 @@
     "32271-0": 1
    },
    "pictures": [
-    "steps/wack3m-155.png"
+    "steps/wack3m-155.png",
+    "steps/wack3m-155a.png",
+    "steps/wack3m-155b.png"
    ]
   },
   {
@@ -2975,7 +3082,8 @@
     "61071-15": 1
    },
    "pictures": [
-    "steps/wack3m-156.png"
+    "steps/wack3m-156.png",
+    "steps/wack3m-156a.png"
    ]
   },
   {
@@ -3001,7 +3109,7 @@
    "text": [
     "Press the long arm of an L beam onto the two pins, with its holes 3 and 5. The corner is hole 1 and sticks out past the 7L beam. Put black pins into holes 2 and 4.",
     "Trykk den lange armen på en L-bjelke på de to pinnene, med hull 3 og 5. Hjørnet er hull 1 og stikker ut forbi 7L-bjelken. Sett svarte pinner i hull 2 og 4.",
-    "Наденьте Г-образную балку длинным плечом на два штифта, отверстиями 3 и 5. Угол — это отверстие 1, он выступает за балку 7L. Вставьте чёрные штифты в отверстия 2 и 4.",
+    "Наденьте Г-образную балку длинным плечом на два штифта, отверстиями 3 и 5. Угол у отверстия 1 выступает за балку 7L. Вставьте чёрные штифты в отверстия 2 и 4.",
     "Drücke den langen Arm eines L-Trägers mit den Löchern 3 und 5 auf die zwei Stifte. Die Ecke ist Loch 1 und steht über den 7L-Träger hinaus. Stecke schwarze Stifte in die Löcher 2 und 4."
    ],
    "pages": [
@@ -3034,19 +3142,16 @@
   },
   {
    "text": [
-    "Look under the two panels from behind. Plug a 25 cm cable into the back of the infrared sensor. Lead it down along the arm and leave the other end free.",
-    "Se under de to panelene bakfra. Koble en 25 cm-kabel til baksiden av IR-sensoren. Før den ned langs armen, og la den andre enden være fri.",
-    "Посмотрите сзади под две панели. Подключите кабель 25 см к задней стороне инфракрасного датчика. Проведите его вниз вдоль рычага, другой конец пока оставьте свободным.",
-    "Schau von hinten unter die zwei Verkleidungen. Stecke ein 25-cm-Kabel hinten in den Infrarotsensor. Führe es am Arm entlang nach unten und lass das andere Ende frei."
+    "Check that the cable comes down between the two white panels. Run it along the arm and leave the plug free.",
+    "Sjekk at kabelen går ned mellom de to hvite panelene. Før den langs armen og la pluggen være løs.",
+    "Проверьте, что кабель спускается между белыми панелями. Проведите его вдоль рычага и оставьте штекер свободным.",
+    "Prüfe, ob das Kabel zwischen den weißen Verkleidungen nach unten läuft. Führe es am Arm entlang und lass den Stecker frei."
    ],
    "pages": [
     112,
     112
    ],
    "parts": {},
-   "cables": {
-    "25 cm": 1
-   },
    "pictures": [
     "steps/wack3m-160.png"
    ]
@@ -3055,7 +3160,7 @@
    "text": [
     "Press the arm onto the free side of the EV3. The grey block goes into the upright holes by ports 1 to 4, the black pin into the row by ports A to D. The sensor looks along the row of targets.",
     "Trykk armen på den frie siden av EV3. Den grå blokken går i den loddrette hullraden ved port 1 til 4, den svarte pinnen i hullene ved port A til D. Sensoren ser langs rekken av mål.",
-    "Наденьте рычаг на свободную сторону EV3. Серый блок входит в вертикальный ряд отверстий у портов 1–4, чёрный штифт — в отверстие у портов A–D. Датчик смотрит вдоль ряда мишеней.",
+    "Наденьте рычаг на свободную сторону EV3. Серый блок входит в вертикальный ряд отверстий у портов 1–4, чёрный штифт входит в отверстие у портов A–D. Датчик смотрит вдоль ряда мишеней.",
     "Drücke den Arm an die freie Seite des EV3. Der graue Block kommt in die senkrechten Löcher bei den Anschlüssen 1 bis 4, der schwarze Stift in die Reihe bei A bis D. Der Sensor blickt die Reihe der Ziele entlang."
    ],
    "pages": [
@@ -3119,7 +3224,8 @@
     "4519-71": 1
    },
    "pictures": [
-    "steps/wack3m-164.png"
+    "steps/wack3m-164.png",
+    "steps/wack3m-164a.png"
    ]
   },
   {
@@ -3138,7 +3244,9 @@
     "4519-71": 1
    },
    "pictures": [
-    "steps/wack3m-165.png"
+    "steps/wack3m-165.png",
+    "steps/wack3m-165a.png",
+    "steps/wack3m-165b.png"
    ]
   },
   {
@@ -3178,7 +3286,8 @@
     "4519-71": 2
    },
    "pictures": [
-    "steps/wack3m-167.png"
+    "steps/wack3m-167.png",
+    "steps/wack3m-167a.png"
    ]
   },
   {
@@ -3231,7 +3340,8 @@
     "32271-0": 1
    },
    "pictures": [
-    "steps/wack3m-170.png"
+    "steps/wack3m-170.png",
+    "steps/wack3m-170a.png"
    ]
   },
   {
@@ -3249,7 +3359,8 @@
     "95648-15": 1
    },
    "pictures": [
-    "steps/wack3m-171.png"
+    "steps/wack3m-171.png",
+    "steps/wack3m-171a.png"
    ]
   },
   {
@@ -3286,7 +3397,8 @@
     "32271-0": 1
    },
    "pictures": [
-    "steps/wack3m-173.png"
+    "steps/wack3m-173.png",
+    "steps/wack3m-173a.png"
    ]
   },
   {
@@ -3338,7 +3450,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/wack3m-176.png"
+    "steps/wack3m-176.png",
+    "steps/wack3m-176a.png"
    ]
   },
   {
@@ -3356,6 +3469,48 @@
    "pictures": [
     "steps/wack3m-177.png"
    ]
+  },
+  {
+   "text": [
+    "Switch off the EV3. Lift the end with the screen. Pull off the bent beam under ports 1 to 4 with both pins.",
+    "Slå av EV3. Løft enden med skjermen. Trekk av den bøyde bjelken under port 1 til 4 med begge pinnene.",
+    "Выключите EV3. Приподнимите край с экраном. Снимите изогнутую балку под портами 1–4 вместе с двумя штифтами.",
+    "Schalte den EV3 aus. Hebe das Ende mit dem Display an. Ziehe den gebogenen Träger unter den Anschlüssen 1 bis 4 mit beiden Stiften ab."
+   ],
+   "pages": [
+    123,
+    123
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/wack3m-178.png"
+   ],
+   "optional": 1
+  },
+  {
+   "text": [
+    "Lift the lid and change all six AA cells. Close the lid. Press the beam back into the same holes.",
+    "Løft lokket og bytt alle seks AA-batteriene. Lukk lokket. Trykk bjelken tilbake i de samme hullene.",
+    "Снимите крышку и замените все шесть батареек AA. Закройте крышку. Вставьте балку в те же отверстия.",
+    "Öffne den Deckel und wechsle alle sechs AA-Batterien. Schließe den Deckel. Drücke den Träger wieder in dieselben Löcher."
+   ],
+   "pages": [
+    123,
+    123
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/wack3m-179.png"
+   ],
+   "optional": 1
   }
+ ],
+ "extra": [
+  [
+   "Change the batteries",
+   "Bytt batterier",
+   "Замена батареек",
+   "Batterien wechseln"
+  ]
  ]
 }

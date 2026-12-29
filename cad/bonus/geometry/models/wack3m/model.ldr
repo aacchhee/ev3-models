@@ -665,7 +665,7 @@
 1 0 -360 90 180 0 0 1 1 0 0 0 1 0 2780.dat
 1 0 -440 90 180 0 0 1 1 0 0 0 1 0 2780.dat
 0 STEP
-0 // 144 | PDF 97-97 | Put six AA batteries or the rechargeable battery into the EV3, both fit. Lay it on its screen. Press the bent beams into the middle hole at each corner, with the bent ends away from the USB socket.
+0 // 144 | PDF 97-97 | Fit the rechargeable pack or six AA cells. Lay the EV3 screen down. Press the beams into the middle holes, bends away from USB.
 1 15 -400 0 60 -1 0 0 0 1 0 0 0 -1 95646.dat
 0 STEP
 0 // 145 | PDF 97-98 | On the side with the USB socket, press a grey block into the upright holes by ports A to D. Press a 5L beam with two black pins into the level row by ports 1 to 4. Its free end points to these ports.
@@ -702,7 +702,7 @@
 0 // 153 | PDF 107-107 | Press a curved white panel onto the two black pins from the far side. There are two, and they are mirror images: take the one in the picture.
 1 15 -404 -192 60 0 0 1 0 1 0 -1 0 0 61070.dat
 0 STEP
-0 // 154 | PDF 108-108 | Slide the infrared sensor onto the 5L axle by its middle hole. Its black front points to the side the arm leans to.
+0 // 154 | PDF 108-108 | Plug a 25 cm cable into the infrared sensor first. Slide its middle hole onto the 5L axle. The black front faces the way the arm leans.
 1 15 -404 -132 120 0 0 -1 0 1 0 1 0 0 95654.dat
 0 STEP
 0 // 155 | PDF 109-109 | Press the second long bent beam onto the two 3L axles and the 5L axle. The sensor now sits between the two beams.
@@ -727,7 +727,7 @@
 0 STEP
 0 // 159 | PDF 111-111 | Press the corner and the short arm of the L beam onto the two free pins of the grey block.
 0 STEP
-0 // 160 | PDF 112-112 | Look under the two panels from behind. Plug a 25 cm cable into the back of the infrared sensor. Lead it down along the arm and leave the other end free.
+0 // 160 | PDF 112-112 | Check that the cable comes down between the two white panels. Run it along the arm and leave the plug free.
 0 STEP
 0 // 161 | PDF 113-113 | Press the arm onto the free side of the EV3. The grey block goes into the upright holes by ports 1 to 4, the black pin into the row by ports A to D. The sensor looks along the row of targets.
 0 STEP
@@ -794,3 +794,7 @@
 0 // 176 | PDF 123-123 | Push the stand onto the two black pins of the L beam beside the EV3. They go into holes 3 and 5 of the long arm of the foot, counted from the back.
 0 STEP
 0 // 177 | PDF 123-123 | Plug the free end of the touch sensor cable into port 1, the port nearest the targets. Move each lever by hand: every target must rise and fall freely, with no cable in its way.
+0 STEP
+0 // 178 | PDF 123-123 | Switch off the EV3. Lift the end with the screen. Pull off the bent beam under ports 1 to 4 with both pins.
+0 STEP
+0 // 179 | PDF 123-123 | Lift the lid and change all six AA cells. Close the lid. Press the beam back into the same holes.
