@@ -633,17 +633,20 @@ html:not(.side) #drawings .lead{order:-1}
 #drawings .lead{grid-template-rows:auto 1fr;gap:.18rem}
 #drawings .lead>b{margin-inline:.15rem}
 .side #drawings>.lead{align-self:start}
-/* In a guide with drawings of ours, an upright tablet gives a whole page the height of a drawing, so the box keeps
-   its size. Where only some pages of a photo guide have a drawing of ours, phones show the others without that line. */
+/* On an upright tablet an author's page that leads, whole or cut to its drawings, is as high as --lead, so the box keeps
+   its size from step to step. Without drawings of ours it is as high there at any zoom as at 100 %. */
 @media(min-width:581px) and (orientation:portrait){
-  html:not(.wide) #drawings .lead.drawing.sheetPreview>img{height:var(--lead)}
+  html:not(.wide) #workshop:not(.shared) #drawings:has(>.lead.sheetPreview){--lead:calc(clamp(15rem,calc(var(--screen) - 27rem),46rem) / var(--zoom))}
+  html:not(.wide) #drawings .lead.sheetPreview>img{height:var(--lead)}
+  html:not(.wide) #drawings .lead.sheetPreview>.panes{min-height:var(--lead);align-content:center}
+  html:not(.wide) #drawings .lead.sheetPreview>.panes:not(.many,.split){display:grid;align-items:center}
 }
-/* The author's slides are 4 wide and 3 high. Where drawings of ours take turns with them, pages and drawings are as high
-   as a slide where that is less than --lead, as on an upright tablet or a zoomed computer. So the box keeps its size and
-   the words stay as high up as under a slide. */
+/* The author's slides are 4 wide and 3 high. Where a guide is made of them, alone or in turns with drawings of ours,
+   pages and drawings are as high as a slide where that is less than --lead, as on an upright tablet or a zoomed
+   computer. So the box keeps its size and the words stay as high up as under a slide. */
 @media(min-width:581px) and (min-height:30rem){
   .slides #drawings .lead{container-type:inline-size}
-  html:root .slides #drawings .lead>img{height:min(var(--lead),75cqw)}
+  html:root .slides #drawings .lead>img,html:root .slides #drawings .lead.sheetPreview>.panes{height:min(var(--lead),75cqw);min-height:0}
 }
 /* A missing picture. */
 .missing{display:grid;place-items:center;min-height:8rem;padding:1rem;text-align:center;color:#435b79}

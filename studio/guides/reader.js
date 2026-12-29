@@ -697,8 +697,11 @@ function showCourse() {
   el('workshop').classList.toggle('actionLines',!!info?.redrawn);
   // Our own drawings share the screen with close-ups and parts lists. An author's page has it to itself.
   el('workshop').classList.toggle('shared',!!(info?.own || pieces[section] || course.querySelector('[data-tray]')));
-  // pages.json lists the guides where drawings of ours take turns with the author's slides.
-  el('workshop').classList.toggle('slides',!!pageViews[section]);
+  // pages.json lists the guides where drawings of ours take turns with the author's slides. A guide of slides alone,
+  // each with one window of drawing, is made of them too.
+  const windows=Object.values(crops[section]||{});
+  el('workshop').classList.toggle('slides',!!pageViews[section] ||
+    !course.querySelector('[data-plate]') && windows.length>0 && windows.every(page=>page.boxes.length===1 && !page.tag));
   // An upright tablet keeps room for close-ups on every step of a guide that has some.
   el('workshop').classList.toggle('withCloseUps',!!(info?.own?.some(([,detail])=>detail) ||
     pieces[section]?.some((_,i)=>details[section+'-'+(i+1)])));
