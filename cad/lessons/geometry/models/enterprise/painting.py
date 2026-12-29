@@ -131,7 +131,10 @@ def view(frame, eye, complete=False):
         old.append((typ, colour, pose))
     new = [(*shown_part(frame,k), shifts[i]) for i,k in enumerate(ids) if i>=split]
     cables, focus = [], None
-    leads, tags = wiring.fitted(frame, step.get('routes', []), step.get('tags', []))
+    # Cables from earlier steps stay plugged in. Draw them faded like the earlier parts.
+    kept = [] if complete else step.get('fixedRoutes', [])
+    old.extend(piece[:3] for piece in wiring.fitted(frame, kept, [])[0])
+    leads, tags = wiring.fitted(frame, [k for k in step.get('routes', []) if k not in kept], step.get('tags', []))
     new.extend(leads)
     extra = []
     if guide := plan['continuation'].get(name):

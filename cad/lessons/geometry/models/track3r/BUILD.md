@@ -3938,7 +3938,7 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 **NB**
 
 1. Sett den røde bryteren på kanal 1 for eksempelprogrammet.
-2. Hold fjernkontrollen bak roboten med den svarte enden mot sensoren.
+2. Hold fjernkontrollen bak roboten med den svarte enden mot den bakre sensoren.
 3. Hold hendene unna de roterende armene.
 
 **RU**

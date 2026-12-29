@@ -1545,7 +1545,7 @@ Für die Fernsteuerung brauchst du die Fernbedienung (72156, auch Infrarotsender
 
 ### Schritt 141
 
-*Von vorn gesehen.*
+*Von hinten gesehen.*
 
 1. Stelle den roten Schieber für das Beispielprogramm auf Kanal 1.
 2. Halte die Fernbedienung hinter den Roboter, das schwarze Ende zum hinteren Sensor.

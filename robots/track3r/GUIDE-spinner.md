@@ -1545,7 +1545,7 @@ Remote control uses the infrared remote (72156), also called the beacon, from th
 
 ### Step 141
 
-*Seen from the front.*
+*Seen from behind.*
 
 1. Set the red slider to channel 1 for the example program.
 2. Hold the remote behind the robot, black end towards the rear sensor.

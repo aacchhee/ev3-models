@@ -1404,7 +1404,7 @@ Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC 
 ![140 · +](../../../../../robots/gyro-boy/guide/140-d.webp)
 
 1. Lay A and D against the motors, inside the posts and over the red bars.
-2. Keep the stand in place, even when hidden, and drape 2 and 3 over the front guide.
+2. Keep the stand in place, even when hidden, and drape 2 and 3 over the front tread links.
 3. Spread 1 and 4 on the table, clear of the wheels.
 
 [LEGO 79](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=79) · [LEGO 80](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=80)
@@ -1440,7 +1440,7 @@ Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC 
 ![143 · +](../../../../../robots/gyro-boy/guide/143-d.webp)
 
 1. Connect the gyro to 2 and the touch sensor to 3.
-2. Keep both loops above the front guide, between cables 1 and 4.
+2. Keep both loops above the front tread links, between cables 1 and 4.
 
 [LEGO 81](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=81)
 

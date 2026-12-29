@@ -1109,7 +1109,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 **DE**
 
 1. Setze den Akku in den EV3-Stein ein oder verwende 6 AA-Batterien.
-2. Blick von hinten, Bildschirm oben, Ports A–D vorn.
+2. Blick von hinten, Bildschirm oben, Anschlüsse A–D vorn.
 3. Stecke von links schwarze Stifte in Loch 2 und 3 der oberen vorderen Reihe, von vorn gezählt.
 
 ### 38 / 64
@@ -1376,7 +1376,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 **DE**
 
-1. Stecke ein 25-cm-Kabel mit der Rastnase nach oben in den Motor in der Mitte. In Schritt 59 kommt es in Port A.
+1. Stecke ein 25-cm-Kabel mit der Rastnase nach oben in den Motor in der Mitte. In Schritt 59 kommt es in Anschluss A.
 2. Lass das freie Ende zunächst hinter dem Motor liegen.
 3. In Schritt 46 und 47 siehst du die Stecker ohne Kabel.
 
@@ -1488,7 +1488,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 **DE**
 
-1. Senke den Stein mit den Ports A–D nach vorn und den Kabeln zwischen den Beinen ab.
+1. Senke den Stein mit den Anschlüssen A–D nach vorn und den Kabeln zwischen den Beinen ab.
 2. Setze die Vorderbeine außen an die Motorhalterungen, ohne die Kabel einzuklemmen.
 3. Halte den Stein bei Schritt 51–54 fest (Kabel in Schritt 51–59 ausgeblendet).
 
@@ -1502,25 +1502,25 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 **EN**
 
-1. Push a dark tan 3-long axle with a stud into the left front leg from outside.
+1. Push a dark tan 3L axle with a stud into the left front leg from outside.
 2. It goes through the bottom hole of the leg, the motor bracket and the grey beam.
 3. Leave the stud outside for removal in step 62.
 
 **NB**
 
-1. Skyv en mørkebeige aksling med lengde 3 og knott inn i det venstre forbeinet utenfra.
+1. Skyv en mørkebeige 3L-aksling med knott inn i det venstre forbeinet utenfra.
 2. Den går gjennom det nederste hullet i beinet, braketten på motoren og den grå bjelken.
 3. La knotten være på utsiden så du kan trekke ut akslingen i trinn 62.
 
 **RU**
 
-1. Вставьте снаружи в левую переднюю ножку тёмно-бежевую ось длиной 3 с шипом.
+1. Вставьте снаружи в левую переднюю ножку тёмно-бежевую ось 3L с шипом.
 2. Она проходит через нижнее отверстие ножки, кронштейн мотора и серую балку.
 3. Оставьте шип снаружи, чтобы извлечь ось на шаге 62.
 
 **DE**
 
-1. Schiebe von außen eine dunkelbeige 3er-Achse mit Noppe in das linke Vorderbein.
+1. Schiebe von außen eine dunkelbeige 3L-Achse mit Noppe in das linke Vorderbein.
 2. Sie geht durch das unterste Loch des Beins, die Motorhalterung und den grauen Balken.
 3. Lass die Noppe außen, damit du die Achse in Schritt 62 herausziehen kannst.
 
@@ -1738,9 +1738,9 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 **DE**
 
-1. Halte die Rastnasen oben und stecke das Kabel vom Motor in der Mitte in Port A.
-2. Verbinde den linken Motor mit Port B.
-3. Verbinde den rechten Motor mit Port C.
+1. Halte die Rastnasen oben und stecke das Kabel vom Motor in der Mitte in Anschluss A.
+2. Verbinde den linken Motor mit Anschluss B.
+3. Verbinde den rechten Motor mit Anschluss C.
 
 ### 60 / 64
 
@@ -1771,7 +1771,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 **DE**
 
 1. Ohne Gyrosensor geht es bei Schritt 61 weiter.
-2. Verbinde den Gyrosensor über ein 25-cm-Kabel mit Port 2.
+2. Verbinde den Gyrosensor über ein 25-cm-Kabel mit Anschluss 2.
 3. Halte die Schlaufe hoch hinter dem Stein, weg von Kugel und Ladebuchse.
 
 ### 61 / 64

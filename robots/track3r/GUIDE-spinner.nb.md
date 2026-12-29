@@ -1545,10 +1545,10 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-
 
 ### Trinn 141
 
-*Sett forfra.*
+*Sett bakfra.*
 
 1. Sett den røde bryteren på kanal 1 for eksempelprogrammet.
-2. Hold fjernkontrollen bak roboten med den svarte enden mot sensoren.
+2. Hold fjernkontrollen bak roboten med den svarte enden mot den bakre sensoren.
 3. Hold hendene unna de roterende armene.
 
 ![Trinn 141](../../studio/guides/lessons/cad-tracked/track3r-step-142.png)

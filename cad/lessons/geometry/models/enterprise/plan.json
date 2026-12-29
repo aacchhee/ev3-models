@@ -822,6 +822,7 @@
       "pull": [],
       "text": [["Cross the leads behind the brick.", "Connect the right motor to C, both plugs from behind.", "Loop both leads clear of the rollers and wheels."], ["Kryss kablene bak klossen.", "Koble høyre motor til C med begge pluggene bakfra.", "Legg begge kablene i løkker unna rullene og hjulene."], ["Перекрестите кабели за блоком.", "Подключите правый мотор к C, оба штекера сзади.", "Уложите оба кабеля петлями в стороне от роликов и колёс."], ["Kreuze die Kabel hinter dem Stein.", "Verbinde den rechten Motor mit C, beide Stecker von hinten.", "Lege beide Kabel in Schlaufen fern von Rollen und Rädern."]],
       "routes": ["B", "C"],
+      "fixedRoutes": ["B"],
       "tags": ["C"]
     },
     {
@@ -1105,7 +1106,8 @@
       "text": [["Slide the plug in from the left, under any IR sensor.", "Press it straight down into the left colour sensor.", "Plug the other end into 1 from the front."], ["Skyv pluggen inn fra venstre under eventuell IR-sensor.", "Trykk den rett ned i venstre fargesensor.", "Sett den andre enden i 1 forfra."], ["Подведите штекер слева под ИК-датчиком, если он есть.", "Вставьте штекер прямо сверху в левый датчик цвета.", "Вставьте другой конец спереди во вход 1."], ["Schiebe den Stecker von links unter den IR-Sensor, falls montiert.", "Drücke ihn senkrecht in den linken Farbsensor.", "Stecke das andere Ende von vorn in Anschluss 1."]],
       "away": [110, 111, 112, 113, 114, 115, 12, 13, 15, 16, 17, 18, 20, 21, 109, 10, 14, 104, 105, 106, 107, 31, 32, 33, 34, 35, 36, 122],
       "routes": ["right", "left"],
-      "tags": ["right", "left"]
+      "fixedRoutes": ["right"],
+      "tags": ["left"]
     },
     {
       "id": "final",
