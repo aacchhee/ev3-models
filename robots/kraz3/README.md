@@ -4,6 +4,8 @@ Illustrated
 
 [LDraw model](../../cad/bonus/geometry/models/kraz3/model.ldr)
 
+[Step plan](../../cad/bonus/geometry/models/kraz3/plan.json) · [Editing instructions](../../STEP-PLANS.md)
+
 [Build notes](../../cad/bonus/geometry/models/kraz3/BUILD.md)
 
 Source · [Marc-André Bazergui](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf)
@@ -166,3 +168,12 @@ Source · [Marc-André Bazergui](https://www.lego.com/cdn/product-assets/product
 [Step 148](guide/148.webp)
 [Step 149](guide/149.webp)
 [Step 150](guide/150.webp)
+[Step 151](guide/151.webp)
+[Step 152](guide/152.webp)
+[Step 153](guide/153.webp)
+[Step 154](guide/154.webp)
+[Step 155](guide/155.webp)
+[Step 156](guide/156.webp)
+[Step 157](guide/157.webp)
+[Step 158](guide/158.webp)
+[Step 159](guide/159.webp)

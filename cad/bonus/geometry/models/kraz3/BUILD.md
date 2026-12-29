@@ -1220,13 +1220,13 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 [PDF 80](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=80) · 1 × `2780:0` · 1 × `32524:0` · 1 × `6558:1`
 
-**EN** · Press the second 7L beam onto the axle, the blue pin and the grey block. From above, push the long end of the blue pin into the front hole of the grey block up to its collar, one stud free above and below. Push a black pin from below into the rear hole of the same block.
+**EN** · Press the second 7L beam onto the axle, blue pin and grey block. Push the blue pin long end down into the block’s front hole, one stud free above and below. Insert a black pin from below in the rear hole.
 
-**NB** · Trykk den andre 7L-bjelken på akselen, den blå pinnen og den grå klossen. Skyv den lange enden av den blå pinnen ned i det fremre hullet i den grå klossen til kragen, én knott fri over og under. Skyv en svart pinne nedenfra inn i det bakre hullet i samme kloss.
+**NB** · Trykk den andre 7L-bjelken på akselen, den blå pinnen og den grå klossen. Skyv den blå pinnen med den lange enden ned i klossens fremre hull, én knott fri over og under. Sett en svart pinne nedenfra i det bakre hullet.
 
-**RU** · Наденьте вторую балку 7L на ось, синий штифт и серый блок. Вставьте синий штифт длинным концом сверху в переднее отверстие серого блока до буртика, по одному модулю сверху и снизу. Снизу вставьте чёрный штифт в заднее отверстие того же блока.
+**RU** · Наденьте вторую балку 7L на ось, синий штифт и серый блок. Вставьте синий штифт длинным концом вниз в переднее отверстие блока, оставив по модулю сверху и снизу. Снизу вставьте чёрный штифт в заднее отверстие.
 
-**DE** · Drücke den zweiten 7L-Träger auf die Achse, den blauen Stift und den grauen Block. Drücke den blauen Stift mit dem langen Ende von oben bis zum Kragen ins vordere Loch des grauen Blocks, oben und unten je eine Noppe frei. Stecke von unten einen schwarzen Stift ins hintere Loch desselben Blocks.
+**DE** · Drücke den zweiten 7L-Träger auf die Achse, den blauen Stift und den grauen Block. Stecke den blauen Stift mit dem langen Ende nach unten ins vordere Blockloch, oben und unten je eine Noppe frei. Stecke von unten einen schwarzen Stift ins hintere Loch.
 
 ![KRAZ3 · 78](steps/kraz3-78.png)
 
@@ -1876,7 +1876,7 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **RU** · Вставьте красную ось снаружи. Вставьте чёрный штифт изнутри, оставив одно свободное отверстие между штифтом и осью.
 
-**DE** · Schiebe die rote Achse von außen ein. Stecke den schwarzen Stift von innen ein. Lass zwischen Stift und Achse ein Loch frei.
+**DE** · Schiebe die rote Achse von außen ein. Stecke den schwarzen Stift von innen ein und lass zwischen Stift und Achse ein Loch frei.
 
 ![KRAZ3 · 119](steps/kraz3-119.png)
 
@@ -2016,7 +2016,7 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **RU** · Вставьте красную ось снаружи. Вставьте чёрный штифт изнутри, оставив одно свободное отверстие между штифтом и осью.
 
-**DE** · Schiebe die rote Achse von außen ein. Stecke den schwarzen Stift von innen ein. Lass zwischen Stift und Achse ein Loch frei.
+**DE** · Schiebe die rote Achse von außen ein. Stecke den schwarzen Stift von innen ein und lass zwischen Stift und Achse ein Loch frei.
 
 ![KRAZ3 · 128](steps/kraz3-128.png)
 
