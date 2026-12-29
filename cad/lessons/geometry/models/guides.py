@@ -11,7 +11,6 @@ from render import HERE, stages
 
 # Model name, original booklet, designer, camera for the completed assembly
 MODELS = {
-    "nxt-driving-base": ("NXT Driving Base", "NXTBase.pdf", "Muhannad Al-Khodari, roboticarena.net", [-.82,-.65,1]),
     "simple-sugo": ("Simple SuGo Bot", "EV3SuGo.pdf", "Phil Malone, GEARS", [-.81,-.68,1]),
     "sambot": ("SamBot", "SamBot.pdf", "Anderson Harayashiki Moreira", [-.8,-.52,1]),
     "im-possible-too": ("I'm Possible Too", "impossible-too.pdf", "Stu Nicholls", [-.92,-.57,1]),
