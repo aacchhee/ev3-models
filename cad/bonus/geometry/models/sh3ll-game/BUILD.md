@@ -248,7 +248,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Sett det lille beige tannhjulet mellom armene. Vend tennene fremover. Skyv det helt inn til gaffelen.
 
-**RU** · Надень маленькую бежевую шестерню между рожками вилки. Направь зубья вперёд. Придвиньте её вплотную к вилке.
+**RU** · Надень маленькую бежевую шестерню между рожками вилки. Направь зубья вперёд. Придвинь её вплотную к вилке.
 
 **DE** · Setze das kleine beige Zahnrad zwischen die Arme. Die Zähne zeigen nach vorn. Schiebe es bis an die Gabel.
 
@@ -264,7 +264,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Hold det store beige tannhjulet i gaffelen med tennene mot det lille hjulet. Skyv 8L-akselen gjennom den røde koblingen, gaffelen og tannhjulet. Stopp når enden er i flukt med utsiden av gaffelen.
 
-**RU** · Держите большую бежевую шестерню в вилке зубьями к малой. Проденьте ось 8L через красный соединитель, вилку и шестерню. Остановитесь, когда кончик оси будет вровень с внешней стороной вилки.
+**RU** · Держи большую бежевую шестерню в вилке зубьями к малой. Продень ось 8L через красный соединитель, вилку и шестерню. Остановись, когда кончик оси будет вровень с внешней стороной вилки.
 
 **DE** · Halte das große beige Zahnrad in der Gabel, die Zähne zum kleinen Zahnrad. Schiebe die 8L-Achse durch den roten Verbinder, die Gabel und das Zahnrad. Halte an, sobald die Spitze mit der Außenseite der Gabel bündig ist.
 
@@ -280,7 +280,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Senk det svarte tannhjulet med 20 tenner ned langs utsiden av gaffelen. Rett inn krysshullet og skyv 8L-akselen helt inn til stoppen. Sjekk at tannhjulene går lett rundt.
 
-**RU** · Опустите чёрную шестерню с 20 зубьями снаружи вплотную к вилке. Совместите крестообразное отверстие и вдвиньте ось 8L до упора. Проверьте, легко ли вращаются шестерни.
+**RU** · Опусти чёрную шестерню с 20 зубьями снаружи вплотную к вилке. Совмести крестообразное отверстие и вдвинь ось 8L до упора. Проверь, легко ли вращаются шестерни.
 
 **DE** · Setze das schwarze Zahnrad mit 20 Zähnen von oben außen an die Gabel. Richte das Kreuzloch aus und schiebe die 8L-Achse bis zum Anschlag hinein. Prüfe, ob sich die Zahnräder leicht drehen.
 
@@ -358,7 +358,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Skyv en 5L-aksel inn i hver bøyde spiss til enden flukter med baksiden. La fire hullbredder stikke ut på denne siden.
 
-**RU** · Вставьте по оси 5L в концы изогнутых балок заподлицо с дальней стороной. С этой стороны оставьте по четыре ширины отверстия.
+**RU** · Вставь по оси 5L в концы изогнутых балок заподлицо с дальней стороной. С этой стороны оставь по четыре ширины отверстия.
 
 **DE** · Schiebe je eine 5L-Achse in die abgewinkelten Spitzen, bis sie auf der Rückseite bündig ist. Lass auf dieser Seite vier Lochbreiten überstehen.
 
@@ -420,7 +420,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Lukk kloa og hold 9L-bjelken loddrett med de fire tomme hullene nederst. Skyv hull 3 nedenfra inn på 8L-akselen. La tannhjulene gripe inn i hverandre og hold bjelken loddrett til og med trinn 30.
 
-**RU** · Сомкните захват и держите балку 9L вертикально, четырьмя свободными отверстиями вниз. Наденьте её третьим отверстием снизу на ось 8L. Сцепите шестерни и держите балку вертикально до конца шага 30.
+**RU** · Сомкни захват и держи балку 9L вертикально, четырьмя свободными отверстиями вниз. Надень её третьим отверстием снизу на ось 8L. Сцепи шестерни и держи балку вертикально до конца шага 30.
 
 **DE** · Schließe die Backen und halte den 9L-Träger senkrecht mit den vier freien Löchern unten. Schiebe Loch 3 von unten auf die 8L-Achse. Lass die Zahnräder ineinandergreifen und halte den Träger bis zum Ende von Schritt 30 senkrecht.
 
@@ -480,7 +480,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Sving bjelken ned og la tannhjulene gå rundt. Drei forsiktig på det svarte tannhjulet for å lukke og åpne kloa. Stopp før den bøyde bjelken treffer den røde bøssingen.
 
-**RU** · Опустите балку, давая шестерням вращаться. Плавно поверните чёрную шестерню, чтобы закрыть и снова открыть захват. Остановитесь, прежде чем изогнутая балка коснётся красной втулки.
+**RU** · Опусти балку, давая шестерням вращаться. Плавно поверни чёрную шестерню, чтобы закрыть и снова открыть захват. Остановись, прежде чем изогнутая балка коснётся красной втулки.
 
 **DE** · Schwenke den Träger nach unten und lass die Zahnräder mitdrehen. Drehe das schwarze Zahnrad behutsam, um die Backen zu schließen und wieder zu öffnen. Halte an, bevor der gebogene Träger die rote Buchse berührt.
 
@@ -550,7 +550,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Skyv enden av den lange bjelken mellom festene. Rett inn midthullene mot endehullet. Støtt motoren til den beige pinnen låser den i trinn 38.
 
-**RU** · Вдвинь конец длинной балки между выступами. Совмести средние отверстия с крайним отверстием балки. Придерживайте мотор, пока не закрепите его бежевым штифтом на шаге 38.
+**RU** · Вдвинь конец длинной балки между выступами. Совмести средние отверстия с крайним отверстием балки. Придерживай мотор, пока не закрепишь его бежевым штифтом на шаге 38.
 
 **DE** · Schiebe das Ende des langen Balkens zwischen die Laschen. Richte beide Mittellöcher am Endloch aus. Stütze den Motor, bis der beige Stift ihn in Schritt 38 sichert.
 
@@ -958,7 +958,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Skyv enden av den lange bjelken mellom festene. Rett inn midthullene mot endehullet. Støtt motoren til den beige pinnen låser den i trinn 65.
 
-**RU** · Вдвинь конец длинной балки между выступами. Совмести средние отверстия с крайним отверстием балки. Придерживайте мотор, пока не закрепите его бежевым штифтом на шаге 65.
+**RU** · Вдвинь конец длинной балки между выступами. Совмести средние отверстия с крайним отверстием балки. Придерживай мотор, пока не закрепишь его бежевым штифтом на шаге 65.
 
 **DE** · Schiebe das Ende des langen Balkens zwischen die Laschen. Richte beide Mittellöcher am Endloch aus. Stütze den Motor, bis der beige Stift ihn in Schritt 65 sichert.
 
@@ -1396,7 +1396,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Hold et høyt panel ved siden av bjelken. Før den nedre kanten under den blå pinnen. Hold panelet til du fester det til stolpen i trinn 97.
 
-**RU** · Приложи высокую панель к балке. Заведи нижний край под синий штифт. Придерживайте панель, пока не прикрепите её к стойке на шаге 97.
+**RU** · Приложи высокую панель к балке. Заведи нижний край под синий штифт. Придерживай панель, пока не прикрепишь её к стойке на шаге 97.
 
 **DE** · Halte die hohe Verkleidung neben den Balken. Schiebe den unteren Rand unter den blauen Stift. Halte das Paneel fest, bis du es in Schritt 97 am Pfosten befestigst.
 
@@ -1498,7 +1498,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Hold et høyt panel ved siden av bjelken. Før den nedre kanten under den blå pinnen. Hold panelet til du fester det til stolpen i trinn 104.
 
-**RU** · Приложи высокую панель к балке. Заведи нижний край под синий штифт. Придерживайте панель, пока не прикрепите её к стойке на шаге 104.
+**RU** · Приложи высокую панель к балке. Заведи нижний край под синий штифт. Придерживай панель, пока не прикрепишь её к стойке на шаге 104.
 
 **DE** · Halte die hohe Verkleidung neben den Balken. Schiebe den unteren Rand unter den blauen Stift. Halte das Paneel fest, bis du es in Schritt 104 am Pfosten befestigst.
 
