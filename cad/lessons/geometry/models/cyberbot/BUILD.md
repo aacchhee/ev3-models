@@ -456,23 +456,27 @@
 
 **EN**
 
-1. Push a grey axle 3 holes long through the lower round hole of a grey block with four pegs.
-2. Slide on the grey wheel and a half bush.
+1. Push a grey axle 3 holes long through the lower round hole of a grey block with four pegs, until it is level with the block.
+2. Slide the grey wheel and a half bush onto the axle, up to the block.
+3. One hole of the axle still sticks out.
 
 **NB**
 
-1. Skyv en grå aksling på 3 hull gjennom det nederste runde hullet i en grå blokk med fire tapper.
-2. Sett på det grå hjulet og en halvbøssing.
+1. Skyv en grå aksling på 3 hull gjennom det nederste runde hullet i en grå blokk med fire tapper, til den er jevn med blokken.
+2. Skyv det grå hjulet og en halvbøssing inn på akslingen, helt inn til blokken.
+3. Ett hull av akslingen stikker fortsatt ut.
 
 **RU**
 
-1. Вставьте серую ось длиной 3 отверстия в нижнее круглое отверстие серого соединителя с четырьмя штырями.
-2. Наденьте серое колесо и полувтулку.
+1. Вставьте серую ось длиной 3 отверстия в нижнее круглое отверстие серого соединителя с четырьмя штырями, вровень с соединителем.
+2. Наденьте на ось серое колесо и полувтулку вплотную к соединителю.
+3. Ось ещё выступает на одно отверстие.
 
 **DE**
 
-1. Schiebe eine graue Achse, 3 Löcher lang, durch das untere runde Loch eines grauen Blocks mit vier Zapfen.
-2. Setze das graue Rad und eine Halbbuchse auf.
+1. Schiebe eine graue Achse, 3 Löcher lang, durch das untere runde Loch eines grauen Blocks mit vier Zapfen, bis sie mit dem Block abschließt.
+2. Schiebe das graue Rad und eine Halbbuchse auf die Achse, bis an den Block.
+3. Ein Loch der Achse steht noch heraus.
 
 48989-71 × 1 4519-71 × 1 4185a-72 × 1 32123a-71 × 1
 
@@ -482,22 +486,22 @@
 
 **EN**
 
-1. Slide a second block onto the axle with its lower hole.
+1. Slide a second block onto the axle with its lower hole, up to the half bush.
 2. The wheel must turn freely.
 
 **NB**
 
-1. Sett en blokk til på akslingen med det nederste hullet.
+1. Skyv en blokk til inn på akslingen med det nederste hullet, helt inn til halvbøssingen.
 2. Hjulet skal snurre fritt.
 
 **RU**
 
-1. Наденьте на ось второй соединитель нижним отверстием.
+1. Наденьте на ось второй соединитель нижним отверстием вплотную к полувтулке.
 2. Колесо должно свободно вращаться.
 
 **DE**
 
-1. Setze einen zweiten Block mit dem unteren Loch auf die Achse.
+1. Schiebe einen zweiten Block mit dem unteren Loch auf die Achse, bis an die Halbbuchse.
 2. Das Rad muss sich frei drehen.
 
 48989-71 × 1
@@ -1412,25 +1416,25 @@
 
 **EN**
 
-1. Push the wheel onto the axle, with the deep side of the rim facing outwards.
+1. Push the wheel onto the axle up to the bush, with the deep side of the rim facing outwards.
 2. Lock it with a second grey bush.
 3. Hub, axle, bushes and wheel turn together.
 
 **NB**
 
-1. Skyv hjulet inn på akslingen, med den dype siden av felgen utover.
+1. Skyv hjulet inn på akslingen helt inn til bøssingen, med den dype siden av felgen utover.
 2. Lås det med en grå bøssing til.
 3. Nav, aksling, bøssinger og hjul går rundt sammen.
 
 **RU**
 
-1. Наденьте колесо на ось глубокой стороной диска наружу.
+1. Наденьте колесо на ось вплотную к втулке, глубокой стороной диска наружу.
 2. Закрепите его второй серой втулкой.
 3. Ступица, ось, втулки и колесо вращаются вместе.
 
 **DE**
 
-1. Schiebe das Rad auf die Achse, die tiefe Seite der Felge zeigt nach außen.
+1. Schiebe das Rad auf der Achse bis an die Buchse, die tiefe Seite der Felge zeigt nach außen.
 2. Sichere es mit einer zweiten grauen Buchse.
 3. Nabe, Achse, Buchsen und Rad drehen sich zusammen.
 

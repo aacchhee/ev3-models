@@ -103,13 +103,13 @@
 0 // Step 17. Press the bottom hole of a grey 9-hole beam onto the front blue pin. The beam is still loose. Step 36 holds it.
 1 71 -40 -90 -89.99 -1 0 0 0 0 -1 0 -1 0 40490.dat
 0 STEP
-0 // Step 18. Push a grey axle 3 holes long through the lower round hole of a grey block with four pegs. Slide on the grey wheel and a half bush.
+0 // Step 18. Push a grey axle 3 holes long through the lower round hole of a grey block with four pegs, until it is level with the block. Slide the grey wheel and a half bush onto the axle, up to the block. One hole of the axle still sticks out.
 1 71 -260 50 -10.01 0 0 1 0 -1 0 1 0 0 48989.dat
 1 71 -260 70 11.99 0 0 1 0 1 0 -1 0 0 4519.dat
 1 72 -260 70 4.99 1 0 0 0 1 0 0 0 1 4185a.dat
 1 71 -260 70 14.99 1 0 0 0 1 0 0 0 1 32123a.dat
 0 STEP
-0 // Step 19. Slide a second block onto the axle with its lower hole. The wheel must turn freely.
+0 // Step 19. Slide a second block onto the axle with its lower hole, up to the half bush. The wheel must turn freely.
 1 71 -260 50 29.99 0 0 1 0 -1 0 1 0 0 48989.dat
 0 STEP
 0 // Step 20. Press a dark grey 3-hole beam upright onto the rear pegs of each block.
@@ -208,7 +208,7 @@
 1 71 -20 30 161.99 0 1 0 -1 0 0 0 0 1 56145.dat
 1 0 -20 30 162.24 -1 0 0 0 1 0 0 0 -1 55976.dat
 0 STEP
-0 // Step 55. Push the wheel onto the axle, with the deep side of the rim facing outwards. Lock it with a second grey bush. Hub, axle, bushes and wheel turn together.
+0 // Step 55. Push the wheel onto the axle up to the bush, with the deep side of the rim facing outwards. Lock it with a second grey bush. Hub, axle, bushes and wheel turn together.
 1 71 -20 30 -155.99 0 -1 0 -1 0 0 0 0 -1 6590.dat
 0 STEP
 0 // Step 56. Do the same on the left side: first the axle and a bush.

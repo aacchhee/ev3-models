@@ -1995,11 +1995,11 @@ cyberbot:
         - plate: cyberbot-step-18
           tray: 48989-71:1 4519-71:1 4185a-72:1 32123a-71:1
           hint: moduleView
-          text: ["Push a grey axle 3 holes long through the lower round hole of a grey block with four pegs.\nSlide on the grey wheel and a half bush.", "Skyv en grå aksling på 3 hull gjennom det nederste runde hullet i en grå blokk med fire tapper.\nSett på det grå hjulet og en halvbøssing.", "Вставьте серую ось длиной 3 отверстия в нижнее круглое отверстие серого соединителя с четырьмя штырями.\nНаденьте серое колесо и полувтулку.", "Schiebe eine graue Achse, 3 Löcher lang, durch das untere runde Loch eines grauen Blocks mit vier Zapfen.\nSetze das graue Rad und eine Halbbuchse auf."]
+          text: ["Push a grey axle 3 holes long through the lower round hole of a grey block with four pegs, until it is level with the block.\nSlide the grey wheel and a half bush onto the axle, up to the block.\nOne hole of the axle still sticks out.", "Skyv en grå aksling på 3 hull gjennom det nederste runde hullet i en grå blokk med fire tapper, til den er jevn med blokken.\nSkyv det grå hjulet og en halvbøssing inn på akslingen, helt inn til blokken.\nEtt hull av akslingen stikker fortsatt ut.", "Вставьте серую ось длиной 3 отверстия в нижнее круглое отверстие серого соединителя с четырьмя штырями, вровень с соединителем.\nНаденьте на ось серое колесо и полувтулку вплотную к соединителю.\nОсь ещё выступает на одно отверстие.", "Schiebe eine graue Achse, 3 Löcher lang, durch das untere runde Loch eines grauen Blocks mit vier Zapfen, bis sie mit dem Block abschließt.\nSchiebe das graue Rad und eine Halbbuchse auf die Achse, bis an den Block.\nEin Loch der Achse steht noch heraus."]
         - plate: cyberbot-step-19
           tray: 48989-71:1
           hint: moduleView
-          text: ["Slide a second block onto the axle with its lower hole.\nThe wheel must turn freely.", "Sett en blokk til på akslingen med det nederste hullet.\nHjulet skal snurre fritt.", "Наденьте на ось второй соединитель нижним отверстием.\nКолесо должно свободно вращаться.", "Setze einen zweiten Block mit dem unteren Loch auf die Achse.\nDas Rad muss sich frei drehen."]
+          text: ["Slide a second block onto the axle with its lower hole, up to the half bush.\nThe wheel must turn freely.", "Skyv en blokk til inn på akslingen med det nederste hullet, helt inn til halvbøssingen.\nHjulet skal snurre fritt.", "Наденьте на ось второй соединитель нижним отверстием вплотную к полувтулке.\nКолесо должно свободно вращаться.", "Schiebe einen zweiten Block mit dem unteren Loch auf die Achse, bis an die Halbbuchse.\nDas Rad muss sich frei drehen."]
         - plate: cyberbot-step-20
           tray: 32523-72:2
           hint: moduleView
@@ -2145,7 +2145,7 @@ cyberbot:
         - plate: cyberbot-step-55
           tray: 6590-71:1
           hint: fromFront
-          text: ["Push the wheel onto the axle, with the deep side of the rim facing outwards.\nLock it with a second grey bush.\nHub, axle, bushes and wheel turn together.", "Skyv hjulet inn på akslingen, med den dype siden av felgen utover.\nLås det med en grå bøssing til.\nNav, aksling, bøssinger og hjul går rundt sammen.", "Наденьте колесо на ось глубокой стороной диска наружу.\nЗакрепите его второй серой втулкой.\nСтупица, ось, втулки и колесо вращаются вместе.", "Schiebe das Rad auf die Achse, die tiefe Seite der Felge zeigt nach außen.\nSichere es mit einer zweiten grauen Buchse.\nNabe, Achse, Buchsen und Rad drehen sich zusammen."]
+          text: ["Push the wheel onto the axle up to the bush, with the deep side of the rim facing outwards.\nLock it with a second grey bush.\nHub, axle, bushes and wheel turn together.", "Skyv hjulet inn på akslingen helt inn til bøssingen, med den dype siden av felgen utover.\nLås det med en grå bøssing til.\nNav, aksling, bøssinger og hjul går rundt sammen.", "Наденьте колесо на ось вплотную к втулке, глубокой стороной диска наружу.\nЗакрепите его второй серой втулкой.\nСтупица, ось, втулки и колесо вращаются вместе.", "Schiebe das Rad auf der Achse bis an die Buchse, die tiefe Seite der Felge zeigt nach außen.\nSichere es mit einer zweiten grauen Buchse.\nNabe, Achse, Buchsen und Rad drehen sich zusammen."]
         - plate: cyberbot-step-56
           tray: 44294-71:1 6590-71:1
           hint: fromBehind
@@ -5647,7 +5647,7 @@ seesaw:
         - plate: seesaw-step-10
           page: 4
           tray: 32524-71:2 3673-71:2
-          hint: fromBehind secondRight
+          hint: fromBehind
           text: ["Put the first hole of a 7-hole beam on the lower grey pin of the back beam.\nPush a grey pin into its last hole, from the outside.\nDo the same on the other side. Both beams still swing loosely. Step 14 holds them.", "Sett det første hullet på en bjelke med 7 hull på den nederste grå pinnen på ryggbjelken.\nSkyv en grå pinne inn i det siste hullet, utenfra.\nGjør det samme på den andre siden. Begge bjelkene henger fortsatt løst. Trinn 14 holder dem fast.", "Наденьте балку на 7 отверстий первым отверстием на нижний серый штифт задней балки.\nВ последнее отверстие вставьте снаружи серый штифт.\nС другой стороны сделайте так же. Обе балки пока болтаются. Их закрепит шаг 14.", "Stecke einen 7-Loch-Balken mit dem ersten Loch auf den unteren grauen Stift des hinteren Balkens.\nStecke von außen einen grauen Stift in das letzte Loch.\nMache es auf der anderen Seite genauso. Beide Balken hängen noch lose. Schritt 14 hält sie fest."]
         - plate: seesaw-step-11
           page: 4
@@ -5656,7 +5656,7 @@ seesaw:
           text: ["Push black pins into holes 1, 2, 4 and 7 of a 7-hole beam, all from the same side.\nMake two of these.", "Skyv svarte pinner inn i hull 1, 2, 4 og 7 på en bjelke med 7 hull, alle fra samme side.\nLag to slike.", "В отверстия 1, 2, 4 и 7 балки на 7 отверстий вставьте чёрные штифты, все с одной стороны.\nСоберите две такие детали.", "Stecke schwarze Stifte in die Löcher 1, 2, 4 und 7 eines 7-Loch-Balkens, alle von derselben Seite.\nBaue das zweimal."]
         - plate: seesaw-step-12
           page: 4
-          hint: fromBehind
+          hint: fromFront
           text: ["Hang one beam on each side: its third hole goes on the grey pin of the lower beam.\nThe end with two pins side by side is at the top. All black pins point outwards.\nThese two beams also still swing. Step 14 holds them.", "Heng en bjelke på hver side: det tredje hullet går på den grå pinnen på den nederste bjelken.\nEnden med to pinner ved siden av hverandre er øverst. Alle de svarte pinnene peker utover.\nDisse to bjelkene svinger også fortsatt. Trinn 14 holder dem fast.", "Повесьте с каждой стороны по балке: третье отверстие садится на серый штифт нижней балки.\nКонец с двумя штифтами рядом находится сверху. Все чёрные штифты смотрят наружу.\nЭти две балки тоже пока качаются. Их закрепит шаг 14.", "Hänge auf jeder Seite einen Balken ein: Das dritte Loch kommt auf den grauen Stift des unteren Balkens.\nDas Ende mit zwei Stiften nebeneinander ist oben. Alle schwarzen Stifte zeigen nach außen.\nAuch diese zwei Balken schwingen noch. Schritt 14 hält sie fest."]
         - plate: seesaw-step-13
           page: 5
@@ -5698,7 +5698,7 @@ seesaw:
           page: 7
           tray: 59443-4:2 43093-1:2
           hint: fromFront
-          text: ["Push a red joiner onto each end of the axle.\nPush a blue axle pin into each joiner, cross end first.", "Skyv et rødt mellomstykke på hver ende av akslingen.\nSkyv en blå akselpinne inn i hvert mellomstykke, med kryssenden først.", "На каждый конец оси наденьте красный соединитель.\nВ каждый соединитель вставьте синий штифт с осью, крестовым концом внутрь.", "Stecke auf jedes Ende der Achse einen roten Verbinder.\nStecke in jeden Verbinder einen blauen Achsstift, mit dem Kreuzende voran."]
+          text: ["Push a red joiner onto each end of the axle, up to the L-beam.\nPush a blue axle pin into each joiner, cross end first.", "Skyv et rødt mellomstykke på hver ende av akslingen, helt inn til L-bjelken.\nSkyv en blå akselpinne inn i hvert mellomstykke, med kryssenden først.", "На каждый конец оси наденьте красный соединитель вплотную к Г-образной балке.\nВ каждый соединитель вставьте синий штифт с осью, крестовым концом внутрь.", "Stecke auf jedes Ende der Achse einen roten Verbinder, bis an den L-Balken.\nStecke in jeden Verbinder einen blauen Achsstift, mit dem Kreuzende voran."]
         - plate: seesaw-step-21
           page: 7
           tray: 32524-71:2 3749-19:2 32140-71:2
@@ -5802,7 +5802,7 @@ seesaw:
           page: 14
           tray: 32073-71:1 3713-71:2
           hint: ''
-          text: ["Push a grey bush onto one end of a 5L axle.\nPush the axle through the first post, the middle hole and the second post.\nPush the second bush onto the other end. The riders are left out of the drawing.", "Skyv en grå bøssing på den ene enden av en 5L-aksling.\nSkyv akslingen gjennom den første stolpen, midthullet og den andre stolpen.\nSkyv den andre bøssingen på den andre enden. Figurene er utelatt på tegningen.", "На один конец оси 5L наденьте серую втулку.\nПроденьте ось через первую стойку, среднее отверстие и вторую стойку.\nНа другой конец наденьте вторую втулку. Фигурки на рисунке не показаны.", "Stecke eine graue Buchse auf ein Ende einer 5L-Achse.\nSchiebe die Achse durch den ersten Pfosten, das mittlere Loch und den zweiten Pfosten.\nStecke die zweite Buchse auf das andere Ende. Die Figuren sind auf der Zeichnung weggelassen."]
+          text: ["Push a grey bush onto one end of a 5L axle.\nPush the axle through the first post, the middle hole and the second post.\nPush the second bush onto the other end, until both bushes touch the posts. The riders are left out of the drawing.", "Skyv en grå bøssing på den ene enden av en 5L-aksling.\nSkyv akslingen gjennom den første stolpen, midthullet og den andre stolpen.\nSkyv den andre bøssingen på den andre enden, til begge bøssingene ligger inntil stolpene. Figurene er utelatt på tegningen.", "На один конец оси 5L наденьте серую втулку.\nПроденьте ось через первую стойку, среднее отверстие и вторую стойку.\nНа другой конец наденьте вторую втулку, чтобы обе втулки касались стоек. Фигурки на рисунке не показаны.", "Stecke eine graue Buchse auf ein Ende einer 5L-Achse.\nSchiebe die Achse durch den ersten Pfosten, das mittlere Loch und den zweiten Pfosten.\nStecke die zweite Buchse auf das andere Ende, bis beide Buchsen die Pfosten berühren. Die Figuren sind auf der Zeichnung weggelassen."]
     - title: ["Cables and first test", "Kabler og første prøve", "Кабели и первая проверка", "Kabel und erster Versuch"]
       steps:
         - plate: seesaw-step-41

@@ -11,6 +11,8 @@ other keys belong to [generate.py](generate.py):
   with the EV3 turned on its side. Cable B is 25 cm long, cable C is 50 cm.
 * `poses` places the EV3 while it is lifted or turned.
 * `drawing` adds the cables, port letters and close-ups to steps 41 to 46.
+  In a close-up, `plugs` names the plugs that go in and `seated` the plugs that
+  are in place. `secondFocus` names points that the second view must show too.
 * `cover` is the view of the finished seesaw.
 
 Run from the repository root with the drawing dependencies.

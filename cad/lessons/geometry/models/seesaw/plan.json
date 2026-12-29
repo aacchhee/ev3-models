@@ -651,7 +651,11 @@
         -50
        ]
       ]
-     ]
+     ],
+     "seated": {
+      "174:B": "B",
+      "174:C": "C"
+     }
     }
    ],
    "tags": {
@@ -684,7 +688,29 @@
      -352,
      430
     ]
-   }
+   },
+   "secondFocus": [
+    [
+     -60,
+     30,
+     -120
+    ],
+    [
+     -60,
+     30,
+     120
+    ],
+    [
+     60,
+     30,
+     -120
+    ],
+    [
+     60,
+     30,
+     120
+    ]
+   ]
   }
  },
  "steps": [
@@ -1080,6 +1106,53 @@
      "Stecke von außen einen grauen Stift in das letzte Loch.",
      "Mache es auf der anderen Seite genauso. Beide Balken hängen noch lose. Schritt 14 hält sie fest."
     ]
+   ],
+   "pull": [
+    [
+     [
+      28
+     ],
+     [
+      -90,
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      30
+     ],
+     [
+      -145,
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      38
+     ],
+     [
+      90,
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      40
+     ],
+     [
+      145,
+      0,
+      0
+     ]
+    ]
+   ],
+   "eye": [
+    0.392,
+    -0.375,
+    -0.84
    ]
   },
   {
@@ -1159,6 +1232,41 @@
      "Das Ende mit zwei Stiften nebeneinander ist oben. Alle schwarzen Stifte zeigen nach außen.",
      "Auch diese zwei Balken schwingen noch. Schritt 14 hält sie fest."
     ]
+   ],
+   "pull": [
+    [
+     [
+      32,
+      33,
+      34,
+      35,
+      36
+     ],
+     [
+      -90,
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      42,
+      43,
+      44,
+      45,
+      46
+     ],
+     [
+      90,
+      0,
+      0
+     ]
+    ]
+   ],
+   "eye": [
+    -0.5,
+    -0.35,
+    0.87
    ]
   },
   {
@@ -1442,19 +1550,19 @@
    "page": 7,
    "text": [
     [
-     "Push a red joiner onto each end of the axle.",
+     "Push a red joiner onto each end of the axle, up to the L-beam.",
      "Push a blue axle pin into each joiner, cross end first."
     ],
     [
-     "Skyv et rødt mellomstykke på hver ende av akslingen.",
+     "Skyv et rødt mellomstykke på hver ende av akslingen, helt inn til L-bjelken.",
      "Skyv en blå akselpinne inn i hvert mellomstykke, med kryssenden først."
     ],
     [
-     "На каждый конец оси наденьте красный соединитель.",
+     "На каждый конец оси наденьте красный соединитель вплотную к Г-образной балке.",
      "В каждый соединитель вставьте синий штифт с осью, крестовым концом внутрь."
     ],
     [
-     "Stecke auf jedes Ende der Achse einen roten Verbinder.",
+     "Stecke auf jedes Ende der Achse einen roten Verbinder, bis an den L-Balken.",
      "Stecke in jeden Verbinder einen blauen Achsstift, mit dem Kreuzende voran."
     ]
    ]
@@ -2696,22 +2804,22 @@
     [
      "Push a grey bush onto one end of a 5L axle.",
      "Push the axle through the first post, the middle hole and the second post.",
-     "Push the second bush onto the other end. The riders are left out of the drawing."
+     "Push the second bush onto the other end, until both bushes touch the posts. The riders are left out of the drawing."
     ],
     [
      "Skyv en grå bøssing på den ene enden av en 5L-aksling.",
      "Skyv akslingen gjennom den første stolpen, midthullet og den andre stolpen.",
-     "Skyv den andre bøssingen på den andre enden. Figurene er utelatt på tegningen."
+     "Skyv den andre bøssingen på den andre enden, til begge bøssingene ligger inntil stolpene. Figurene er utelatt på tegningen."
     ],
     [
      "На один конец оси 5L наденьте серую втулку.",
      "Проденьте ось через первую стойку, среднее отверстие и вторую стойку.",
-     "На другой конец наденьте вторую втулку. Фигурки на рисунке не показаны."
+     "На другой конец наденьте вторую втулку, чтобы обе втулки касались стоек. Фигурки на рисунке не показаны."
     ],
     [
      "Stecke eine graue Buchse auf ein Ende einer 5L-Achse.",
      "Schiebe die Achse durch den ersten Pfosten, das mittlere Loch und den zweiten Pfosten.",
-     "Stecke die zweite Buchse auf das andere Ende. Die Figuren sind auf der Zeichnung weggelassen."
+     "Stecke die zweite Buchse auf das andere Ende, bis beide Buchsen die Pfosten berühren. Die Figuren sind auf der Zeichnung weggelassen."
     ]
    ],
    "eye": [
@@ -2900,7 +3008,24 @@
       0
      ]
     ]
-   ]
+   ],
+   "detail": {
+    "axis": 192,
+    "show": [
+     176,
+     181,
+     149,
+     193,
+     194
+    ],
+    "eye": [
+     0,
+     0,
+     -1
+    ],
+    "overhang": 14,
+    "width": 56
+   }
   },
   {
    "chapter": [

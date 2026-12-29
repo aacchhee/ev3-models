@@ -36,8 +36,13 @@ cyberbot:
     - ["Core Set 45544 + the parts below", "Grunnsett 45544 + delene nedenfor", "Базовый набор 45544 + детали ниже", "Basis-Set 45544 + folgende Teile"]
   devices:
     - ["3 NXT motors (53787). Large EV3 motors do not fit.", "3 NXT-motorer (53787). Store EV3-motorer passer ikke.", "3 мотора NXT (53787). Большие моторы EV3 не подходят.", "3 NXT-Motoren (53787). Große EV3-Motoren passen nicht."]
+  frame:
+    - ["2 beams with 11 holes (32525)", "2 bjelker med 11 hull (32525)", "2 балки на 11 отверстий (32525)", "2 Balken mit 11 Löchern (32525)"]
+  wheels:
+    - ["2 rims (56145) and 2 big tyres (55976)", "2 felger (56145) og 2 store dekk (55976)", "2 диска (56145) и 2 большие шины (55976)", "2 Felgen (56145) und 2 große Reifen (55976)"]
   alternatives:
-    - ["Steps 51 and 54 show alternatives for 2 beams and the large tyres.", "Trinn 51 og 54 viser alternativer til 2 bjelker og de store dekkene.", "Замены для 2 балок и больших шин показаны на шагах 51 и 54.", "Die Schritte 51 und 54 zeigen Ersatz für 2 Balken und die großen Reifen."]
+    - ["For the 11-hole beams: two 13-hole beams (41239) from the set, see step 51 (calculated, not tested).", "For bjelkene med 11 hull: to bjelker med 13 hull (41239) fra settet, se trinn 51 (beregnet, ikke prøvd).", "Вместо балок на 11 отверстий: две балки на 13 отверстий (41239) из набора, см. шаг 51 (рассчитано, не проверено).", "Für die 11-Loch-Balken: zwei 13-Loch-Balken (41239) aus dem Set, siehe Schritt 51 (berechnet, nicht getestet)."]
+    - ["For the rims and tyres: the two wheels of the set, see step 54 (calculated, not tested).", "For felgene og dekkene: de to hjulene i settet, se trinn 54 (beregnet, ikke prøvd).", "Вместо дисков и шин: два колеса из набора, см. шаг 54 (рассчитано, не проверено).", "Für die Felgen und Reifen: die zwei Räder aus dem Set, siehe Schritt 54 (berechnet, nicht getestet)."]
   start:
     - ["Left and right are the robot's own, seen from behind.", "Venstre og høyre er robotens egne, sett bakfra.", "Лево и право указаны для самого робота, если смотреть сзади.", "Links und rechts gelten für den Roboter selbst, von hinten gesehen."]
   cables:

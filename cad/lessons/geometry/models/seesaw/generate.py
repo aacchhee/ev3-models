@@ -126,6 +126,11 @@ def details(step, file, source):
     tasks = []
     for k, detail in enumerate(step["closeups"], 1):
         rows = [parts[r-1] for r in detail["show"]]
+        for where, name in detail.get("seated", {}).items():  # Plugs that stay in, with a short end of their cable.
+            row, lines, _ = socket(where, name, 0)
+            key = f"seated-{k}-{name}"
+            data[key+".dat"] = lines
+            rows += [row, [key, routes[name]["colour"]]]
         fresh, arrows, focus = [], [*detail.get("arrows", [])], list(detail.get("focus", []))
         for where, name in detail.get("plugs", {}).items():
             row, lines, arrow = socket(where, name, detail.get("distance", 60))

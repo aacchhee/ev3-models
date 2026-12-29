@@ -570,22 +570,22 @@ Page 6 of the author's guide.
 
 **EN**
 
-1. Push a red joiner onto each end of the axle.
+1. Push a red joiner onto each end of the axle, up to the L-beam.
 2. Push a blue axle pin into each joiner, cross end first.
 
 **NB**
 
-1. Skyv et rødt mellomstykke på hver ende av akslingen.
+1. Skyv et rødt mellomstykke på hver ende av akslingen, helt inn til L-bjelken.
 2. Skyv en blå akselpinne inn i hvert mellomstykke, med kryssenden først.
 
 **RU**
 
-1. На каждый конец оси наденьте красный соединитель.
+1. На каждый конец оси наденьте красный соединитель вплотную к Г-образной балке.
 2. В каждый соединитель вставьте синий штифт с осью, крестовым концом внутрь.
 
 **DE**
 
-1. Stecke auf jedes Ende der Achse einen roten Verbinder.
+1. Stecke auf jedes Ende der Achse einen roten Verbinder, bis an den L-Balken.
 2. Stecke in jeden Verbinder einen blauen Achsstift, mit dem Kreuzende voran.
 
 59443-4 × 2 43093-1 × 2
@@ -1144,25 +1144,25 @@ Page 14 of the author's guide.
 
 1. Push a grey bush onto one end of a 5L axle.
 2. Push the axle through the first post, the middle hole and the second post.
-3. Push the second bush onto the other end. The riders are left out of the drawing.
+3. Push the second bush onto the other end, until both bushes touch the posts. The riders are left out of the drawing.
 
 **NB**
 
 1. Skyv en grå bøssing på den ene enden av en 5L-aksling.
 2. Skyv akslingen gjennom den første stolpen, midthullet og den andre stolpen.
-3. Skyv den andre bøssingen på den andre enden. Figurene er utelatt på tegningen.
+3. Skyv den andre bøssingen på den andre enden, til begge bøssingene ligger inntil stolpene. Figurene er utelatt på tegningen.
 
 **RU**
 
 1. На один конец оси 5L наденьте серую втулку.
 2. Проденьте ось через первую стойку, среднее отверстие и вторую стойку.
-3. На другой конец наденьте вторую втулку. Фигурки на рисунке не показаны.
+3. На другой конец наденьте вторую втулку, чтобы обе втулки касались стоек. Фигурки на рисунке не показаны.
 
 **DE**
 
 1. Stecke eine graue Buchse auf ein Ende einer 5L-Achse.
 2. Schiebe die Achse durch den ersten Pfosten, das mittlere Loch und den zweiten Pfosten.
-3. Stecke die zweite Buchse auf das andere Ende. Die Figuren sind auf der Zeichnung weggelassen.
+3. Stecke die zweite Buchse auf das andere Ende, bis beide Buchsen die Pfosten berühren. Die Figuren sind auf der Zeichnung weggelassen.
 
 32073-71 × 1 3713-71 × 2
 
