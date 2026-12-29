@@ -1,0 +1,9 @@
+{
+  "name": "Flipper Sumo Core",
+  "api": [
+    "flipper-sumo-core"
+  ],
+  "guide": "illustrated",
+  "model": "cad/lessons/geometry/models/flipper-sumo-core/model.ldr",
+  "plan": "cad/lessons/geometry/models/flipper-sumo-core/plan.json"
+}

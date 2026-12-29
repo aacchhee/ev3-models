@@ -1,0 +1,2616 @@
+{
+  "credit": [
+    "Design by David Luders · © 2020 EV3Lessons.com · Redrawn by Brick Studio · Core Set adaptation with two larger wheels, a lower rear support, a new fork hinge, equal gears and ultrasound · LDraw.org (CC BY 2.0 / 4.0) · CC BY-NC-SA 4.0",
+    "Design av David Luders · © 2020 EV3Lessons.com · Tegnet på nytt av Brick Studio · Tilpasset grunnsettet med to større hjul, lavere støtte bak, nytt gaffelledd, like tannhjul og ultralyd · LDraw.org (CC BY 2.0 / 4.0) · CC BY-NC-SA 4.0",
+    "Модель Дэвида Людерса · © 2020 EV3Lessons.com · Перерисовано Brick Studio · Для базового набора изменены два колеса, задняя опора и шарнир вилки, установлены одинаковые шестерни и ультразвуковой датчик · LDraw.org (CC BY 2.0 / 4.0) · CC BY-NC-SA 4.0",
+    "Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick Studio · Für das Basis-Set mit zwei größeren Rädern, tieferer Heckstütze, neuem Gabelgelenk, gleichen Zahnrädern und Ultraschall · LDraw.org (CC BY 2.0 / 4.0) · CC BY-NC-SA 4.0"
+  ],
+  "omit": [
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    63,
+    64,
+    65,
+    74
+  ],
+  "fork": [
+    {
+      "id": "fork-side",
+      "sourceStep": "45544",
+      "refs": [
+        150
+      ],
+      "eye": [
+        0.68,
+        -0.45,
+        1
+      ],
+      "text": [
+        [
+          "Take a thin triangle. Point its tip forwards."
+        ],
+        [
+          "Ta en tynn trekant med spissen fremover."
+        ],
+        [
+          "Возьмите тонкий треугольник остриём вперёд."
+        ],
+        [
+          "Nimm ein dünnes Dreieck mit der Spitze nach vorn."
+        ]
+      ],
+      "chapter": [
+        "Lifting fork",
+        "Løftegaffel",
+        "Подъёмная вилка",
+        "Hubgabel"
+      ],
+      "pull": [
+        [
+          [
+            150
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "only": []
+    },
+    {
+      "id": "fork-ties",
+      "sourceStep": "45544",
+      "refs": [
+        152,
+        153
+      ],
+      "eye": [
+        0.7,
+        -0.4,
+        -1
+      ],
+      "text": [
+        [
+          "Push two 3L axles through the end crosses.",
+          "Stop flush on this side."
+        ],
+        [
+          "Skyv to 3L-aksler gjennom krysshullene i endene.",
+          "Stopp i flukt med denne siden."
+        ],
+        [
+          "Вставьте две оси 3L в крайние крестовые отверстия.",
+          "Выровняйте концы с этой стороны."
+        ],
+        [
+          "Schiebe zwei 3L-Achsen durch die äußeren Kreuzlöcher.",
+          "Schließe sie auf dieser Seite bündig ab."
+        ]
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 152,
+        "show": [
+          150
+        ],
+        "eye": [
+          1,
+          0,
+          0
+        ]
+      },
+      "pull": [
+        [
+          [
+            152,
+            153
+          ],
+          [
+            0,
+            0,
+            -107
+          ]
+        ]
+      ],
+      "only": [
+        150
+      ]
+    },
+    {
+      "id": "inner-spacers",
+      "sourceStep": "45544",
+      "refs": [
+        154,
+        156
+      ],
+      "eye": [
+        0.68,
+        -0.45,
+        1
+      ],
+      "text": [
+        [
+          "Slide a half bush onto each axle up to the triangle."
+        ],
+        [
+          "Skyv en halv bøssing på hver aksel helt inn til trekanten."
+        ],
+        [
+          "Наденьте по полувтулке на каждую ось до треугольника."
+        ],
+        [
+          "Schiebe je eine halbe Buchse bis zum Dreieck auf die Achsen."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            154,
+            156
+          ],
+          [
+            0,
+            0,
+            70
+          ]
+        ]
+      ],
+      "only": [
+        150,
+        152,
+        153
+      ]
+    },
+    {
+      "id": "fork-blocks",
+      "sourceStep": "45544",
+      "refs": [
+        146,
+        147
+      ],
+      "eye": [
+        0.68,
+        -0.45,
+        1
+      ],
+      "text": [
+        [
+          "Slide both blocks up to the half bushes.",
+          "Point the round holes towards each other."
+        ],
+        [
+          "Skyv begge klossene inn til de halve bøssingene.",
+          "La rundhullene vende mot hverandre."
+        ],
+        [
+          "Сдвиньте оба блока до полувтулок.",
+          "Направьте концы с круглыми отверстиями друг к другу."
+        ],
+        [
+          "Schiebe beide Verbinder bis an die halben Buchsen.",
+          "Die Enden mit den runden Löchern zeigen zueinander."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            146,
+            147
+          ],
+          [
+            0,
+            0,
+            72
+          ]
+        ]
+      ],
+      "only": [
+        150,
+        152,
+        153,
+        154,
+        156
+      ]
+    },
+    {
+      "id": "outer-spacers",
+      "sourceStep": "45544",
+      "refs": [
+        155,
+        157
+      ],
+      "eye": [
+        0.68,
+        -0.45,
+        1
+      ],
+      "text": [
+        [
+          "Slide a half bush onto each axle up to the block."
+        ],
+        [
+          "Skyv en halv bøssing på hver aksel inn til klossen."
+        ],
+        [
+          "Наденьте по полувтулке на каждую ось до блока."
+        ],
+        [
+          "Schiebe je eine halbe Buchse bis zum Verbinder auf die Achsen."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            155,
+            157
+          ],
+          [
+            0,
+            0,
+            60
+          ]
+        ]
+      ],
+      "only": [
+        150,
+        152,
+        153,
+        154,
+        156,
+        146,
+        147
+      ]
+    },
+    {
+      "id": "fork-close",
+      "sourceStep": "45544",
+      "refs": [
+        151
+      ],
+      "eye": [
+        0.68,
+        -0.45,
+        1
+      ],
+      "text": [
+        [
+          "Line up the two tips.",
+          "Press the second triangle onto both axles until flush."
+        ],
+        [
+          "Rett inn spissene.",
+          "Trykk den andre trekanten inn på begge akslene i flukt med endene."
+        ],
+        [
+          "Совместите вершины.",
+          "Наденьте второй треугольник заподлицо с концами обеих осей."
+        ],
+        [
+          "Richte beide Spitzen gleich aus.",
+          "Drücke das zweite Dreieck bündig auf beide Achsen."
+        ]
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 153,
+        "show": [
+          150,
+          156,
+          147,
+          157,
+          151
+        ],
+        "eye": [
+          1,
+          0,
+          0
+        ]
+      },
+      "pull": [
+        [
+          [
+            151
+          ],
+          [
+            0,
+            0,
+            80
+          ]
+        ]
+      ],
+      "only": [
+        150,
+        152,
+        153,
+        154,
+        156,
+        146,
+        147,
+        155,
+        157
+      ]
+    },
+    {
+      "id": "fork-pins",
+      "sourceStep": "45544",
+      "refs": [
+        148,
+        149
+      ],
+      "eye": [
+        -1,
+        -0.5,
+        0.48
+      ],
+      "text": [
+        [
+          "From behind, push a black pin into each outer round hole.",
+          "Leave the middle hole open."
+        ],
+        [
+          "Sett en svart pinne bakfra i hvert av de ytre rundhullene.",
+          "La det midterste hullet stå åpent."
+        ],
+        [
+          "Сзади вставьте чёрные штифты в крайние круглые отверстия.",
+          "Оставьте среднее отверстие свободным."
+        ],
+        [
+          "Stecke von hinten je einen schwarzen Stift in die äußeren runden Löcher.",
+          "Lass die Mitte frei."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            148,
+            149
+          ],
+          [
+            -64,
+            0,
+            0
+          ]
+        ]
+      ],
+      "only": [
+        150,
+        152,
+        153,
+        154,
+        156,
+        146,
+        147,
+        155,
+        157,
+        151
+      ]
+    },
+    {
+      "id": "fork-drive",
+      "sourceStep": "45544",
+      "refs": [
+        70
+      ],
+      "eye": [
+        -1,
+        -0.52,
+        0.63
+      ],
+      "text": [
+        [
+          "Slide a 3L axle in from behind.",
+          "Hold its end level with the pins until step 44."
+        ],
+        [
+          "Skyv inn en 3L-aksel bakfra.",
+          "Hold enden på linje med pinnene til trinn 44."
+        ],
+        [
+          "Вставьте ось 3L сзади.",
+          "До шага 44 держите её конец на уровне штифтов."
+        ],
+        [
+          "Schiebe eine 3L-Achse von hinten ein.",
+          "Halte das Ende bis Schritt 44 auf Höhe der Stifte."
+        ]
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 70,
+        "show": [
+          146,
+          148,
+          149
+        ],
+        "eye": [
+          0,
+          0,
+          1
+        ]
+      },
+      "pull": [
+        [
+          [
+            70
+          ],
+          [
+            -77,
+            0,
+            0
+          ]
+        ]
+      ],
+      "only": [
+        150,
+        152,
+        153,
+        154,
+        156,
+        146,
+        147,
+        155,
+        157,
+        151,
+        148,
+        149
+      ]
+    },
+    {
+      "id": "bevel-stop",
+      "sourceStep": "45544",
+      "refs": [
+        71
+      ],
+      "eye": [
+        1,
+        -0.48,
+        0.7
+      ],
+      "text": [
+        [
+          "From the front, slide a half bush up to the red block."
+        ],
+        [
+          "Skyv en halv bøssing inn forfra til den røde klossen."
+        ],
+        [
+          "Спереди наденьте полувтулку до красного блока."
+        ],
+        [
+          "Schiebe von vorn eine halbe Buchse bis zum roten Verbinder."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            71
+          ],
+          [
+            66,
+            0,
+            0
+          ]
+        ]
+      ],
+      "only": [
+        150,
+        152,
+        153,
+        154,
+        156,
+        146,
+        147,
+        155,
+        157,
+        151,
+        148,
+        149,
+        70
+      ]
+    },
+    {
+      "id": "small-bevel",
+      "sourceStep": "45544",
+      "refs": [
+        72
+      ],
+      "eye": [
+        1,
+        -0.64,
+        0.72
+      ],
+      "text": [
+        [
+          "Slide the 12-tooth gear onto the axle, smooth side first.",
+          "Stop at the half bush."
+        ],
+        [
+          "Skyv tannhjulet med 12 tenner på akselen med den glatte siden først.",
+          "Stopp ved den halve bøssingen."
+        ],
+        [
+          "Наденьте шестерню с 12 зубьями гладкой стороной вперёд.",
+          "Сдвиньте до полувтулки."
+        ],
+        [
+          "Schiebe das Zahnrad mit 12 Zähnen mit der glatten Seite voran auf die Achse.",
+          "Schiebe es bis zur halben Buchse."
+        ]
+      ],
+      "turned": [
+        72
+      ],
+      "pull": [
+        [
+          [
+            72
+          ],
+          [
+            72,
+            0,
+            0
+          ]
+        ]
+      ],
+      "only": [
+        150,
+        152,
+        153,
+        154,
+        156,
+        146,
+        147,
+        155,
+        157,
+        151,
+        148,
+        149,
+        70,
+        71
+      ]
+    },
+    {
+      "id": "second-bevel",
+      "sourceStep": "45544",
+      "refs": [
+        80
+      ],
+      "eye": [
+        1,
+        -0.6,
+        0.56
+      ],
+      "text": [
+        [
+          "Slide the other 12-tooth gear between the tips.",
+          "Rest its smooth back against the first triangle.",
+          "Hold the teeth together until step 47."
+        ],
+        [
+          "Skyv det andre tannhjulet med 12 tenner inn mellom spissene.",
+          "Legg den glatte siden mot den første trekanten.",
+          "Hold tennene i inngrep til trinn 47."
+        ],
+        [
+          "Вставьте вторую шестерню с 12 зубьями между вершинами.",
+          "Прижмите гладкой стороной к первому треугольнику.",
+          "Удерживайте зубья в зацеплении до шага 47."
+        ],
+        [
+          "Schiebe das zweite Zahnrad mit 12 Zähnen zwischen die Spitzen.",
+          "Lege die glatte Seite an das erste Dreieck.",
+          "Halte die Zähne bis Schritt 47 im Eingriff."
+        ]
+      ],
+      "turned": [
+        80
+      ],
+      "slide": [
+        [
+          [
+            80
+          ],
+          [
+            84,
+            0,
+            0
+          ],
+          [
+            [
+              110,
+              -74,
+              -17.05
+            ]
+          ]
+        ]
+      ],
+      "only": [
+        150,
+        152,
+        153,
+        154,
+        156,
+        146,
+        147,
+        155,
+        157,
+        151,
+        148,
+        149,
+        70,
+        71,
+        72
+      ]
+    },
+    {
+      "id": "hinge-axle",
+      "sourceStep": "45544",
+      "refs": [
+        81
+      ],
+      "eye": [
+        0.78,
+        -0.55,
+        -1
+      ],
+      "text": [
+        [
+          "Slide a 5L axle through both tips and the gear.",
+          "Leave one stud on each side."
+        ],
+        [
+          "Skyv en 5L-aksel gjennom begge spissene og tannhjulet.",
+          "La én knott stikke ut på hver side."
+        ],
+        [
+          "Проденьте ось 5L через обе вершины и шестерню.",
+          "Оставьте по одному делению с каждой стороны."
+        ],
+        [
+          "Schiebe eine 5L-Achse durch beide Spitzen und das Zahnrad.",
+          "Lass auf beiden Seiten eine Noppe frei."
+        ]
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 81,
+        "show": [
+          150,
+          151,
+          80
+        ],
+        "eye": [
+          1,
+          0,
+          0
+        ]
+      },
+      "pull": [
+        [
+          [
+            81
+          ],
+          [
+            0,
+            0,
+            -122
+          ]
+        ]
+      ],
+      "only": [
+        150,
+        152,
+        153,
+        154,
+        156,
+        146,
+        147,
+        155,
+        157,
+        151,
+        148,
+        149,
+        70,
+        71,
+        72,
+        80
+      ]
+    },
+    {
+      "id": "fork-arms",
+      "sourceStep": "45544",
+      "refs": [
+        82,
+        83
+      ],
+      "eye": [
+        0.95,
+        -0.62,
+        0.63
+      ],
+      "text": [
+        [
+          "Press the short ends of both bent beams onto the axle from opposite sides.",
+          "Point both long ends forwards and down.",
+          "Leave a little play so the axle turns."
+        ],
+        [
+          "Trykk de korte endene av begge vinkelbjelkene inn fra hver sin side.",
+          "Pek de lange endene frem og ned.",
+          "La det være litt klaring så akselen kan rotere."
+        ],
+        [
+          "С двух сторон наденьте короткие концы изогнутых балок на ось.",
+          "Направьте длинные концы вперёд и вниз.",
+          "Оставьте зазор для вращения оси."
+        ],
+        [
+          "Drücke die kurzen Enden beider Winkelbalken von beiden Seiten auf die Achse.",
+          "Richte die langen Enden nach vorn und unten.",
+          "Lass der Achse etwas Spiel."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            82
+          ],
+          [
+            0,
+            0,
+            -82
+          ]
+        ],
+        [
+          [
+            83
+          ],
+          [
+            0,
+            0,
+            82
+          ]
+        ]
+      ],
+      "second": [
+        0.93,
+        -0.5,
+        -0.9
+      ],
+      "only": [
+        150,
+        152,
+        153,
+        154,
+        156,
+        146,
+        147,
+        155,
+        157,
+        151,
+        148,
+        149,
+        70,
+        71,
+        72,
+        80,
+        81
+      ]
+    },
+    {
+      "id": "tip-axle",
+      "sourceStep": "45544",
+      "refs": [
+        84
+      ],
+      "eye": [
+        0.7,
+        -0.6,
+        -1
+      ],
+      "text": [
+        [
+          "Push a 5L axle through both fork tips until flush.",
+          "Turn the input axle to check the lift."
+        ],
+        [
+          "Skyv en 5L-aksel gjennom begge gaffelspissene til den er i flukt.",
+          "Drei drivakselen for å prøve løftet."
+        ],
+        [
+          "Проденьте ось 5L заподлицо через концы вилки.",
+          "Поверните ведущую ось и проверьте подъём."
+        ],
+        [
+          "Schiebe eine 5L-Achse bündig durch beide Gabelspitzen.",
+          "Drehe die Antriebsachse zur Probe."
+        ]
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 84,
+        "show": [
+          82,
+          83
+        ],
+        "eye": [
+          1,
+          0,
+          0
+        ]
+      },
+      "pull": [
+        [
+          [
+            84
+          ],
+          [
+            0,
+            0,
+            -141
+          ]
+        ]
+      ],
+      "only": [
+        150,
+        152,
+        153,
+        154,
+        156,
+        146,
+        147,
+        155,
+        157,
+        151,
+        148,
+        149,
+        70,
+        71,
+        72,
+        80,
+        81,
+        82,
+        83
+      ]
+    },
+    {
+      "id": "mount-fork",
+      "sourceStep": "24, 23, 25, 28, 29, 30",
+      "refs": [],
+      "eye": [
+        0.7,
+        -0.56,
+        -1
+      ],
+      "join": [
+        150,
+        152,
+        153,
+        154,
+        156,
+        146,
+        147,
+        155,
+        157,
+        151,
+        148,
+        149,
+        70,
+        71,
+        72,
+        80,
+        81,
+        82,
+        83,
+        84
+      ],
+      "pull": [
+        [
+          [
+            150,
+            152,
+            153,
+            154,
+            156,
+            146,
+            147,
+            155,
+            157,
+            151,
+            148,
+            149,
+            70,
+            71,
+            72,
+            80,
+            81,
+            82,
+            83,
+            84
+          ],
+          [
+            154,
+            0,
+            0
+          ]
+        ]
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 70,
+        "show": [
+          67,
+          146,
+          71,
+          72
+        ],
+        "eye": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "second": [
+        -0.55,
+        0.8,
+        -0.87
+      ],
+      "secondWhole": true,
+      "text": [
+        [
+          "Hold the chassis up. Aim the pins above and below the red hub.",
+          "Turn the fork slightly to line up the axle.",
+          "Press the fork into the motor from the front."
+        ],
+        [
+          "Hold understellet oppe. Sikt på hullene over og under det røde navet.",
+          "Vri gaffelen litt for å rette inn akselen.",
+          "Trykk gaffelen inn i motoren forfra."
+        ],
+        [
+          "Поднимите шасси и совместите штифты с отверстиями над и под красной ступицей.",
+          "Чуть поверните вилку, чтобы совместить ось с гнездом.",
+          "Прижмите вилку к мотору спереди."
+        ],
+        [
+          "Halte das Fahrgestell hoch und richte die Stifte über und unter der roten Nabe aus.",
+          "Drehe die Gabel leicht, bis die Achse passt.",
+          "Drücke die Gabel von vorn in den Motor."
+        ]
+      ],
+      "routes": [
+        "A-loose",
+        "3-loose"
+      ],
+      "fixedRoutes": [
+        "A-loose",
+        "3-loose"
+      ]
+    }
+  ],
+  "rear": [
+    {
+      "id": "roller-support",
+      "sourceStep": "45544",
+      "refs": [
+        133,
+        134
+      ],
+      "eye": [
+        -0.71,
+        0.46,
+        1
+      ],
+      "text": [
+        [
+          "Centre a 3L axle in the second hole from the rear.",
+          "From the same side, push a blue pin into the last hole, long end first.",
+          "Hold both until step 56."
+        ],
+        [
+          "Sentrer en 3L-aksel i det nest bakerste hullet.",
+          "Skyv en blå pinne inn i det siste hullet fra samme side, lang ende først.",
+          "Hold begge til trinn 56."
+        ],
+        [
+          "Установите ось 3L по центру второго отверстия сзади.",
+          "С той же стороны вставьте синий штифт в последнее отверстие длинным концом вперёд.",
+          "Придерживайте обе детали до шага 56."
+        ],
+        [
+          "Schiebe eine 3L-Achse mittig in das zweite Loch von hinten.",
+          "Stecke von derselben Seite einen blauen Stift mit dem langen Ende zuerst ins letzte Loch.",
+          "Halte beide bis Schritt 56."
+        ]
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 133,
+        "show": [
+          69
+        ],
+        "eye": [
+          0,
+          -1,
+          0
+        ]
+      },
+      "pull": [
+        [
+          [
+            133,
+            134
+          ],
+          [
+            0,
+            0,
+            80
+          ]
+        ]
+      ],
+      "routes": [
+        "A-loose",
+        "3-loose"
+      ],
+      "fixedRoutes": [
+        "A-loose",
+        "3-loose"
+      ]
+    },
+    {
+      "id": "roller-arm-right",
+      "sourceStep": "45544",
+      "refs": [
+        131
+      ],
+      "eye": [
+        -0.6,
+        0.52,
+        -1
+      ],
+      "text": [
+        [
+          "Slide the cross hole over the axle and the next hole over the pin.",
+          "Point the short end down."
+        ],
+        [
+          "Skyv krysshullet over akselen og neste hull over pinnen.",
+          "La den korte enden peke ned."
+        ],
+        [
+          "Наденьте балку крестовым отверстием на ось и соседним на штифт.",
+          "Направьте короткий конец вниз."
+        ],
+        [
+          "Schiebe das Kreuzloch auf die Achse und das nächste Loch auf den Stift.",
+          "Das kurze Ende zeigt nach unten."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            131
+          ],
+          [
+            0,
+            0,
+            -85
+          ]
+        ]
+      ],
+      "routes": [
+        "A-loose",
+        "3-loose"
+      ],
+      "fixedRoutes": [
+        "A-loose",
+        "3-loose"
+      ]
+    },
+    {
+      "id": "roller-arm-left",
+      "sourceStep": "45544",
+      "refs": [
+        132
+      ],
+      "eye": [
+        -0.6,
+        0.52,
+        1
+      ],
+      "text": [
+        [
+          "Slide the cross hole over the axle and the next hole over the pin.",
+          "Point the short end down."
+        ],
+        [
+          "Skyv krysshullet over akselen og neste hull over pinnen.",
+          "La den korte enden peke ned."
+        ],
+        [
+          "Наденьте балку крестовым отверстием на ось и соседним на штифт.",
+          "Направьте короткий конец вниз."
+        ],
+        [
+          "Schiebe das Kreuzloch auf die Achse und das nächste Loch auf den Stift.",
+          "Das kurze Ende zeigt nach unten."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            132
+          ],
+          [
+            0,
+            0,
+            85
+          ]
+        ]
+      ],
+      "routes": [
+        "A-loose",
+        "3-loose"
+      ],
+      "fixedRoutes": [
+        "A-loose",
+        "3-loose"
+      ]
+    },
+    {
+      "id": "roller-axle",
+      "sourceStep": "45544",
+      "refs": [
+        145
+      ],
+      "eye": [
+        -0.71,
+        0.46,
+        1
+      ],
+      "text": [
+        [
+          "Slide a 5L axle through the two bottom holes.",
+          "Leave one stud on each side and hold it until step 61."
+        ],
+        [
+          "Skyv en 5L-aksel gjennom de to nederste hullene.",
+          "La én knott stikke ut på hver side og hold akselen til trinn 61."
+        ],
+        [
+          "Вставьте ось 5L в оба нижних отверстия.",
+          "Оставьте по одному делению с обеих сторон и держите ось до шага 61."
+        ],
+        [
+          "Schiebe eine 5L-Achse durch beide unteren Löcher.",
+          "Lass je eine Noppe frei und halte die Achse bis Schritt 61."
+        ]
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 145,
+        "show": [
+          131,
+          132
+        ],
+        "eye": [
+          0,
+          -1,
+          0
+        ]
+      },
+      "pull": [
+        [
+          [
+            145
+          ],
+          [
+            0,
+            0,
+            138
+          ]
+        ]
+      ],
+      "routes": [
+        "A-loose",
+        "3-loose"
+      ],
+      "fixedRoutes": [
+        "A-loose",
+        "3-loose"
+      ]
+    },
+    {
+      "id": "roller-left",
+      "sourceStep": "45544",
+      "refs": [
+        76
+      ],
+      "eye": [
+        -0.6,
+        0.52,
+        1
+      ],
+      "text": [
+        [
+          "From outside, slide a pulley up to the bent beam."
+        ],
+        [
+          "Skyv en trinse inn utenfra til vinkelbjelken."
+        ],
+        [
+          "Снаружи наденьте шкив до изогнутой балки."
+        ],
+        [
+          "Schiebe von außen eine Riemenscheibe bis zum Winkelbalken."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            76
+          ],
+          [
+            0,
+            0,
+            77
+          ]
+        ]
+      ],
+      "routes": [
+        "A-loose",
+        "3-loose"
+      ],
+      "fixedRoutes": [
+        "A-loose",
+        "3-loose"
+      ]
+    },
+    {
+      "id": "roller-stop-left",
+      "sourceStep": "45544",
+      "refs": [
+        77
+      ],
+      "eye": [
+        -0.6,
+        0.52,
+        1
+      ],
+      "text": [
+        [
+          "Fit a half bush flush with the end.",
+          "Leave the roller free to turn."
+        ],
+        [
+          "Sett en halv bøssing i flukt med enden.",
+          "Sjekk at trinsen kan rotere."
+        ],
+        [
+          "Установите полувтулку заподлицо с концом оси.",
+          "Шкив должен свободно вращаться."
+        ],
+        [
+          "Stecke eine halbe Buchse bündig auf das Ende.",
+          "Die Rolle muss sich frei drehen."
+        ]
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 145,
+        "show": [
+          131,
+          132,
+          76,
+          77
+        ],
+        "eye": [
+          0,
+          -1,
+          0
+        ]
+      },
+      "pull": [
+        [
+          [
+            77
+          ],
+          [
+            0,
+            0,
+            70
+          ]
+        ]
+      ],
+      "routes": [
+        "A-loose",
+        "3-loose"
+      ],
+      "fixedRoutes": [
+        "A-loose",
+        "3-loose"
+      ]
+    },
+    {
+      "id": "roller-right",
+      "sourceStep": "45544",
+      "refs": [
+        75
+      ],
+      "eye": [
+        -0.6,
+        0.52,
+        -1
+      ],
+      "text": [
+        [
+          "From outside, slide a pulley up to the bent beam."
+        ],
+        [
+          "Skyv en trinse inn utenfra til vinkelbjelken."
+        ],
+        [
+          "Снаружи наденьте шкив до изогнутой балки."
+        ],
+        [
+          "Schiebe von außen eine Riemenscheibe bis zum Winkelbalken."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            75
+          ],
+          [
+            0,
+            0,
+            -77
+          ]
+        ]
+      ],
+      "routes": [
+        "A-loose",
+        "3-loose"
+      ],
+      "fixedRoutes": [
+        "A-loose",
+        "3-loose"
+      ]
+    },
+    {
+      "id": "roller-stop-right",
+      "sourceStep": "45544",
+      "refs": [
+        73
+      ],
+      "eye": [
+        -0.6,
+        0.52,
+        -1
+      ],
+      "text": [
+        [
+          "Fit a half bush flush with the end.",
+          "Leave the roller free to turn."
+        ],
+        [
+          "Sett en halv bøssing i flukt med enden.",
+          "Sjekk at trinsen kan rotere."
+        ],
+        [
+          "Установите полувтулку заподлицо с концом оси.",
+          "Шкив должен свободно вращаться."
+        ],
+        [
+          "Stecke eine halbe Buchse bündig auf das Ende.",
+          "Die Rolle muss sich frei drehen."
+        ]
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 145,
+        "show": [
+          131,
+          132,
+          76,
+          77,
+          75,
+          73
+        ],
+        "eye": [
+          0,
+          -1,
+          0
+        ]
+      },
+      "pull": [
+        [
+          [
+            73
+          ],
+          [
+            0,
+            0,
+            -70
+          ]
+        ]
+      ],
+      "routes": [
+        "A-loose",
+        "3-loose"
+      ],
+      "fixedRoutes": [
+        "A-loose",
+        "3-loose"
+      ]
+    }
+  ],
+  "wheels": [
+    {
+      "id": "wheel-axle-left",
+      "sourceStep": "20",
+      "refs": [
+        41
+      ],
+      "eye": [
+        0.61,
+        -0.54,
+        1
+      ],
+      "chapter": [
+        "Drive wheels",
+        "Drivhjul",
+        "Ведущие колёса",
+        "Antriebsräder"
+      ],
+      "pull": [
+        [
+          [
+            41
+          ],
+          [
+            0,
+            0,
+            124
+          ]
+        ]
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 41,
+        "show": [
+          27
+        ],
+        "eye": [
+          1,
+          0,
+          0
+        ]
+      },
+      "text": [
+        [
+          "From outside, slide a 7L axle into the centre of the red hub on the robot’s left.",
+          "Leave 40 mm sticking out."
+        ],
+        [
+          "Skyv en 7L-aksel utenfra inn i midten av det røde navet på robotens venstre side.",
+          "La 40 mm stikke ut."
+        ],
+        [
+          "Снаружи вставьте ось 7L в центр левой красной ступицы.",
+          "Снаружи оставьте 40 мм."
+        ],
+        [
+          "Schiebe eine 7L-Achse von außen in die Mitte der linken roten Nabe.",
+          "Lass 40 mm herausragen."
+        ]
+      ],
+      "routes": [
+        "A-loose",
+        "3-loose"
+      ],
+      "fixedRoutes": [
+        "A-loose",
+        "3-loose"
+      ]
+    },
+    {
+      "id": "spacer-left",
+      "sourceStep": "20",
+      "refs": [
+        142,
+        143
+      ],
+      "eye": [
+        0.61,
+        -0.54,
+        1
+      ],
+      "pull": [
+        [
+          [
+            142
+          ],
+          [
+            0,
+            0,
+            112
+          ]
+        ],
+        [
+          [
+            143
+          ],
+          [
+            0,
+            0,
+            139
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "From outside, slide two full bushes up to the red hub."
+        ],
+        [
+          "Skyv to hele bøssinger inn utenfra til det røde navet."
+        ],
+        [
+          "Снаружи наденьте две полные втулки до красной ступицы."
+        ],
+        [
+          "Schiebe von außen zwei ganze Buchsen bis zur roten Nabe."
+        ]
+      ],
+      "routes": [
+        "A-loose",
+        "3-loose"
+      ],
+      "fixedRoutes": [
+        "A-loose",
+        "3-loose"
+      ]
+    },
+    {
+      "id": "rim-inner-left",
+      "sourceStep": "21",
+      "refs": [
+        136
+      ],
+      "eye": [
+        0.24,
+        -0.18,
+        -1
+      ],
+      "only": [],
+      "pull": [
+        [
+          [
+            136
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Take a grey rim. Find the side with the cross hole."
+        ],
+        [
+          "Ta en grå felg og finn siden med krysshullet."
+        ],
+        [
+          "Возьмите серый обод и найдите сторону с крестовым отверстием."
+        ],
+        [
+          "Nimm eine graue Felge und suche die Seite mit dem Kreuzloch."
+        ]
+      ]
+    },
+    {
+      "id": "tyre-inner-left",
+      "sourceStep": "21",
+      "refs": [
+        138
+      ],
+      "eye": [
+        0.61,
+        -0.54,
+        1
+      ],
+      "only": [
+        136
+      ],
+      "slide": [
+        [
+          [
+            138
+          ],
+          [
+            0,
+            0,
+            177
+          ],
+          [
+            [
+              30,
+              -54,
+              170
+            ]
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Stretch a tyre over the rim.",
+          "Seat both edges evenly."
+        ],
+        [
+          "Tre et dekk på felgen.",
+          "Sjekk at begge kantene sitter jevnt."
+        ],
+        [
+          "Натяните шину на обод.",
+          "Расправьте оба края шины."
+        ],
+        [
+          "Ziehe einen Reifen über die Felge.",
+          "Beide Ränder sollen gleichmäßig sitzen."
+        ]
+      ]
+    },
+    {
+      "id": "wheel-inner-left",
+      "sourceStep": "21",
+      "refs": [],
+      "eye": [
+        0.76,
+        -0.56,
+        1
+      ],
+      "join": [
+        136,
+        138
+      ],
+      "pull": [
+        [
+          [
+            136,
+            138
+          ],
+          [
+            0,
+            0,
+            200
+          ]
+        ]
+      ],
+      "turned": [
+        136,
+        138
+      ],
+      "text": [
+        [
+          "Slide the wheel onto the axle, cross hole first.",
+          "Stop at the bushes. One stud of axle stays free.",
+          "Check from outside. You should see thin spokes."
+        ],
+        [
+          "Skyv hjulet inn på akselen med krysshullet først.",
+          "Stopp ved bøssingene. La én knott av akselen være fri.",
+          "Se fra utsiden. Du skal se tynne eiker."
+        ],
+        [
+          "Наденьте колесо на ось крестовым отверстием вперёд.",
+          "Сдвиньте до втулок. Оставьте одно деление оси свободным.",
+          "Снаружи должны быть видны тонкие спицы."
+        ],
+        [
+          "Schiebe das Rad mit dem Kreuzloch voran auf die Achse.",
+          "Halte an den Buchsen an. Eine Noppe der Achse bleibt frei.",
+          "Von außen siehst du schmale Speichen."
+        ]
+      ],
+      "routes": [
+        "A-loose",
+        "3-loose"
+      ],
+      "second": [
+        0.74,
+        -0.48,
+        -0.69
+      ],
+      "fixedRoutes": [
+        "A-loose",
+        "3-loose"
+      ]
+    },
+    {
+      "id": "wheel-stop-left",
+      "sourceStep": "23",
+      "refs": [
+        144
+      ],
+      "eye": [
+        0.61,
+        -0.54,
+        1
+      ],
+      "pull": [
+        [
+          [
+            144
+          ],
+          [
+            0,
+            0,
+            90
+          ]
+        ]
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 41,
+        "show": [
+          27,
+          142,
+          143,
+          136,
+          144
+        ],
+        "eye": [
+          1,
+          0,
+          0
+        ]
+      },
+      "text": [
+        [
+          "Slide a full bush flush with the end.",
+          "Turn the wheel and check that the tyre runs clear."
+        ],
+        [
+          "Sett en hel bøssing i flukt med enden.",
+          "Drei hjulet og sjekk at dekket går fritt."
+        ],
+        [
+          "Наденьте полную втулку заподлицо с концом оси.",
+          "Поверните колесо и убедитесь, что шина ничего не задевает."
+        ],
+        [
+          "Schiebe eine ganze Buchse bündig auf das Ende.",
+          "Drehe das Rad und prüfe, ob der Reifen frei läuft."
+        ]
+      ],
+      "routes": [
+        "A-loose",
+        "3-loose"
+      ],
+      "fixedRoutes": [
+        "A-loose",
+        "3-loose"
+      ]
+    },
+    {
+      "id": "wheel-axle-right",
+      "sourceStep": "28",
+      "refs": [
+        34
+      ],
+      "eye": [
+        0.61,
+        -0.54,
+        -1
+      ],
+      "pull": [
+        [
+          [
+            34
+          ],
+          [
+            0,
+            0,
+            -124
+          ]
+        ]
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 34,
+        "show": [
+          20
+        ],
+        "eye": [
+          1,
+          0,
+          0
+        ]
+      },
+      "text": [
+        [
+          "From outside, slide a 7L axle into the centre of the red hub on the robot’s right.",
+          "Leave 40 mm sticking out."
+        ],
+        [
+          "Skyv en 7L-aksel utenfra inn i midten av det røde navet på robotens høyre side.",
+          "La 40 mm stikke ut."
+        ],
+        [
+          "Снаружи вставьте ось 7L в центр правой красной ступицы.",
+          "Снаружи оставьте 40 мм."
+        ],
+        [
+          "Schiebe eine 7L-Achse von außen in die Mitte der rechten roten Nabe.",
+          "Lass 40 mm herausragen."
+        ]
+      ],
+      "routes": [
+        "A-loose",
+        "3-loose"
+      ],
+      "fixedRoutes": [
+        "A-loose",
+        "3-loose"
+      ]
+    },
+    {
+      "id": "spacer-right",
+      "sourceStep": "28",
+      "refs": [
+        139,
+        140
+      ],
+      "eye": [
+        0.61,
+        -0.54,
+        -1
+      ],
+      "pull": [
+        [
+          [
+            139
+          ],
+          [
+            0,
+            0,
+            -112
+          ]
+        ],
+        [
+          [
+            140
+          ],
+          [
+            0,
+            0,
+            -139
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "From outside, slide two full bushes up to the red hub."
+        ],
+        [
+          "Skyv to hele bøssinger inn utenfra til det røde navet."
+        ],
+        [
+          "Снаружи наденьте две полные втулки до красной ступицы."
+        ],
+        [
+          "Schiebe von außen zwei ganze Buchsen bis zur roten Nabe."
+        ]
+      ],
+      "routes": [
+        "A-loose",
+        "3-loose"
+      ],
+      "fixedRoutes": [
+        "A-loose",
+        "3-loose"
+      ]
+    },
+    {
+      "id": "rim-inner-right",
+      "sourceStep": "34",
+      "refs": [
+        135
+      ],
+      "eye": [
+        0.24,
+        -0.18,
+        1
+      ],
+      "only": [],
+      "pull": [
+        [
+          [
+            135
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Take a grey rim. Find the side with the cross hole."
+        ],
+        [
+          "Ta en grå felg og finn siden med krysshullet."
+        ],
+        [
+          "Возьмите серый обод и найдите сторону с крестовым отверстием."
+        ],
+        [
+          "Nimm eine graue Felge und suche die Seite mit dem Kreuzloch."
+        ]
+      ]
+    },
+    {
+      "id": "tyre-inner-right",
+      "sourceStep": "34",
+      "refs": [
+        137
+      ],
+      "eye": [
+        0.61,
+        -0.54,
+        -1
+      ],
+      "only": [
+        135
+      ],
+      "slide": [
+        [
+          [
+            137
+          ],
+          [
+            0,
+            0,
+            -177
+          ],
+          [
+            [
+              30,
+              -54,
+              -170
+            ]
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Stretch a tyre over the rim.",
+          "Seat both edges evenly."
+        ],
+        [
+          "Tre et dekk på felgen.",
+          "Sjekk at begge kantene sitter jevnt."
+        ],
+        [
+          "Натяните шину на обод.",
+          "Расправьте оба края шины."
+        ],
+        [
+          "Ziehe einen Reifen über die Felge.",
+          "Beide Ränder sollen gleichmäßig sitzen."
+        ]
+      ]
+    },
+    {
+      "id": "wheel-inner-right",
+      "sourceStep": "34",
+      "refs": [],
+      "eye": [
+        0.76,
+        -0.56,
+        -1
+      ],
+      "join": [
+        135,
+        137
+      ],
+      "pull": [
+        [
+          [
+            135,
+            137
+          ],
+          [
+            0,
+            0,
+            -200
+          ]
+        ]
+      ],
+      "turned": [
+        135,
+        137
+      ],
+      "text": [
+        [
+          "Slide the wheel onto the axle, cross hole first.",
+          "Stop at the bushes. One stud of axle stays free.",
+          "Check from outside. You should see thin spokes."
+        ],
+        [
+          "Skyv hjulet inn på akselen med krysshullet først.",
+          "Stopp ved bøssingene. La én knott av akselen være fri.",
+          "Se fra utsiden. Du skal se tynne eiker."
+        ],
+        [
+          "Наденьте колесо на ось крестовым отверстием вперёд.",
+          "Сдвиньте до втулок. Оставьте одно деление оси свободным.",
+          "Снаружи должны быть видны тонкие спицы."
+        ],
+        [
+          "Schiebe das Rad mit dem Kreuzloch voran auf die Achse.",
+          "Halte an den Buchsen an. Eine Noppe der Achse bleibt frei.",
+          "Von außen siehst du schmale Speichen."
+        ]
+      ],
+      "routes": [
+        "A-loose",
+        "3-loose"
+      ],
+      "second": [
+        0.74,
+        -0.48,
+        0.69
+      ],
+      "fixedRoutes": [
+        "A-loose",
+        "3-loose"
+      ]
+    },
+    {
+      "id": "wheel-stop-right",
+      "sourceStep": "36",
+      "refs": [
+        141
+      ],
+      "eye": [
+        0.61,
+        -0.54,
+        -1
+      ],
+      "pull": [
+        [
+          [
+            141
+          ],
+          [
+            0,
+            0,
+            -90
+          ]
+        ]
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 34,
+        "show": [
+          20,
+          139,
+          140,
+          135,
+          141
+        ],
+        "eye": [
+          1,
+          0,
+          0
+        ]
+      },
+      "text": [
+        [
+          "Slide a full bush flush with the end.",
+          "Turn the wheel and check that the tyre runs clear."
+        ],
+        [
+          "Sett en hel bøssing i flukt med enden.",
+          "Drei hjulet og sjekk at dekket går fritt."
+        ],
+        [
+          "Наденьте полную втулку заподлицо с концом оси.",
+          "Поверните колесо и убедитесь, что шина ничего не задевает."
+        ],
+        [
+          "Schiebe eine ganze Buchse bündig auf das Ende.",
+          "Drehe das Rad und prüfe, ob der Reifen frei läuft."
+        ]
+      ],
+      "routes": [
+        "A-loose",
+        "3-loose"
+      ],
+      "fixedRoutes": [
+        "A-loose",
+        "3-loose"
+      ]
+    }
+  ],
+  "changes": {
+    "shelves": {
+      "id": "shelves",
+      "sourceStep": "14, 15",
+      "refs": [
+        102,
+        100
+      ],
+      "eye": [
+        -1,
+        -0.77,
+        0.55
+      ],
+      "pull": [
+        [
+          [
+            102,
+            100
+          ],
+          [
+            -75,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Point the red connectors inwards with the round holes facing up.",
+          "From behind, press them onto the cross ends.",
+          "Keep them level until the beam in step 67 joins them."
+        ],
+        [
+          "Vend de røde koblingene innover med de runde hullene opp.",
+          "Trykk dem på kryssendene bakfra.",
+          "Hold dem vannrett til bjelken i trinn 67 binder dem sammen."
+        ],
+        [
+          "Направьте красные соединители к центру круглыми отверстиями вверх.",
+          "Сзади наденьте их на крестовые концы.",
+          "Держите их горизонтально, пока не соедините балкой в шаге 67."
+        ],
+        [
+          "Richte die roten Verbinder nach innen, die runden Löcher nach oben.",
+          "Drücke sie von hinten auf die Kreuzenden.",
+          "Halte sie waagerecht, bis der Balken in Schritt 67 sie verbindet."
+        ]
+      ],
+      "routes": [
+        "A-loose",
+        "3-loose"
+      ],
+      "fixedRoutes": [
+        "A-loose",
+        "3-loose"
+      ]
+    },
+    "ir-pin": {
+      "id": "sonar-pin",
+      "sourceStep": "42",
+      "refs": [
+        94
+      ],
+      "eye": [
+        0.65,
+        -0.52,
+        -1
+      ],
+      "pull": [
+        [
+          [
+            94
+          ],
+          [
+            0,
+            0,
+            -124
+          ]
+        ]
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 94,
+        "show": [
+          93
+        ],
+        "eye": [
+          1,
+          0,
+          0
+        ]
+      },
+      "text": [
+        [
+          "On the robot’s right, find the black beam beside the USB and SD slots.",
+          "From outside, push the plain end of the studded 3L axle through the top cross hole."
+        ],
+        [
+          "Finn den svarte bjelken ved USB- og SD-portene på robotens høyre side.",
+          "Skyv 3L-akselen utenfra gjennom det øverste krysshullet med enden uten knott først."
+        ],
+        [
+          "Справа на роботе найдите чёрную балку у разъёмов USB и SD.",
+          "Снаружи вставьте ось 3L концом без выступа в верхнее крестовое отверстие."
+        ],
+        [
+          "Suche rechts am Roboter den schwarzen Balken neben den USB- und SD-Anschlüssen.",
+          "Schiebe die 3L-Achse von außen mit dem Ende ohne Noppe durch das oberste Kreuzloch."
+        ]
+      ],
+      "routes": [
+        "A-loose",
+        "3-loose"
+      ],
+      "fixedRoutes": [
+        "A-loose",
+        "3-loose"
+      ]
+    },
+    "ir-sensor": {
+      "id": "sonar-sensor",
+      "sourceStep": "42",
+      "refs": [
+        95
+      ],
+      "eye": [
+        -0.7,
+        -0.185,
+        0.7
+      ],
+      "pull": [
+        [
+          [
+            95
+          ],
+          [
+            0,
+            0,
+            144
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Point the ultrasonic sensor’s eyes straight ahead.",
+          "From the robot’s left, slide the centre cross socket onto the axle.",
+          "Slide until the tab touches the beam. About 7 mm of axle sticks out."
+        ],
+        [
+          "Rett øynene på ultralydsensoren rett frem.",
+          "Skyv det midterste krysshullet inn på akselen fra robotens venstre side.",
+          "Skyv til festet berører bjelken. Omtrent 7 mm av akselen skal stikke ut."
+        ],
+        [
+          "Направьте оба глаза ультразвукового датчика прямо вперёд.",
+          "С левой стороны робота наденьте датчик центральным крестовым гнездом на ось.",
+          "Сдвиньте датчик до упора в балку. Конец оси должен выступать примерно на 7 мм."
+        ],
+        [
+          "Richte beide Augen des Ultraschallsensors gerade nach vorn.",
+          "Schiebe das mittlere Kreuzloch von der linken Roboterseite auf die Achse.",
+          "Schiebe die Lasche bis an den Balken. Etwa 7 mm der Achse stehen über."
+        ]
+      ],
+      "routes": [
+        "A-loose",
+        "3-loose"
+      ],
+      "fixedRoutes": [
+        "A-loose",
+        "3-loose"
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 94,
+        "show": [
+          93,
+          95
+        ],
+        "eye": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    "plug-4": {
+      "id": "plug-4",
+      "sourceStep": "42",
+      "refs": [
+        6
+      ],
+      "eye": [
+        -1,
+        -0.45,
+        -1
+      ],
+      "slide": [
+        [
+          [
+            6
+          ],
+          [
+            -95,
+            0,
+            0
+          ],
+          [
+            [
+              -10,
+              -340,
+              -80
+            ]
+          ]
+        ]
+      ],
+      "cables": {
+        "11146": 1
+      },
+      "text": [
+        [
+          "From behind, click a 35 cm cable into the ultrasonic sensor, latch up.",
+          "The free end goes to 4 in step 100."
+        ],
+        [
+          "Klikk en kabel på 35 cm inn i ultralydsensoren bakfra med låsetappen opp.",
+          "Koble den løse enden til 4 i trinn 100."
+        ],
+        [
+          "Сзади вставьте кабель 35 см в ультразвуковой датчик защёлкой вверх до щелчка.",
+          "Свободный конец подключите к порту 4 в шаге 100."
+        ],
+        [
+          "Stecke ein 35-cm-Kabel von hinten in den Ultraschallsensor, bis die Lasche oben einrastet.",
+          "Das freie Ende kommt in Schritt 100 in Anschluss 4."
+        ]
+      ],
+      "tags": {
+        "4": [
+          -167.45,
+          -340,
+          -80
+        ]
+      },
+      "routes": [
+        "A",
+        "B",
+        "C",
+        "3",
+        "4-start"
+      ],
+      "fixedRoutes": [
+        "A",
+        "B",
+        "C",
+        "3"
+      ],
+      "second": [
+        -0.51,
+        -0.49,
+        -1
+      ]
+    },
+    "ready": {
+      "id": "ready",
+      "sourceStep": "check",
+      "refs": [],
+      "eye": [
+        1,
+        -0.72,
+        0.91
+      ],
+      "text": [
+        [
+          "Lower the fork until both tips touch the floor.",
+          "Keep cable loops clear of the wheels and the 15° lift.",
+          "Use a dark mat with a bright edge on the floor."
+        ],
+        [
+          "Senk gaffelen til begge spissene berører gulvet.",
+          "Hold kablene unna hjulene og gaffelens løft på 15°.",
+          "Bruk en mørk matte med lys kant på gulvet."
+        ],
+        [
+          "Опустите вилку до касания пола обоими концами.",
+          "Уберите кабели от колёс и оставьте место для подъёма на 15°.",
+          "Положите на пол тёмный коврик со светлым краем."
+        ],
+        [
+          "Senke die Gabel, bis beide Spitzen den Boden berühren.",
+          "Halte die Kabel von den Rädern und dem Gabelhub von 15° fern.",
+          "Lege eine dunkle Matte mit hellem Rand auf den Boden."
+        ]
+      ],
+      "routes": [
+        "A",
+        "B",
+        "C",
+        "3",
+        "4"
+      ],
+      "tags": {
+        "A": [
+          -272,
+          -258,
+          -58
+        ],
+        "B": [
+          -283,
+          -332,
+          62
+        ],
+        "C": [
+          -320,
+          -260,
+          -5
+        ],
+        "3": [
+          203,
+          -157,
+          113
+        ],
+        "4": [
+          106,
+          -230,
+          -144
+        ]
+      }
+    },
+    "turn-over": {
+      "id": "turn-over",
+      "sourceStep": "check",
+      "refs": [],
+      "eye": [
+        1,
+        0.3,
+        -0.62
+      ],
+      "text": [
+        [
+          "Put a box or book at least 3 cm high on the table.",
+          "Turn the robot upside down. Lay the EV3 on the box, screen down.",
+          "Let the ultrasonic sensor and its cable hang over the edge."
+        ],
+        [
+          "Legg en eske eller bok som er minst 3 cm høy på bordet.",
+          "Snu roboten opp ned. Legg EV3 på esken med skjermen ned.",
+          "La ultralydsensoren og kabelen dens henge utenfor kanten."
+        ],
+        [
+          "Положите на стол коробку или книгу толщиной не меньше 3 см.",
+          "Переверните робота. Положите EV3 на коробку экраном вниз.",
+          "Ультразвуковой датчик и его кабель должны свисать за край."
+        ],
+        [
+          "Lege eine Schachtel oder ein Buch auf den Tisch, mindestens 3 cm hoch.",
+          "Drehe den Roboter um. Lege den EV3 mit dem Display nach unten darauf.",
+          "Lass den Ultraschallsensor und sein Kabel über die Kante hängen."
+        ]
+      ],
+      "optional": 1
+    },
+    "reseat-brick": {
+      "id": "reseat-brick",
+      "sourceStep": "check",
+      "refs": [],
+      "eye": [
+        0.65,
+        0.27,
+        1
+      ],
+      "text": [
+        [
+          "Keep the cables clear of all six pins.",
+          "Lower the pins into the holes with the numbered ports facing the fork.",
+          "Press the chassis and EV3 together."
+        ],
+        [
+          "Hold kablene unna alle seks tappene.",
+          "Senk tappene i hullene med de nummererte portene mot gaffelen.",
+          "Trykk understellet og EV3 sammen."
+        ],
+        [
+          "Отведите кабели от всех шести штифтов.",
+          "Опустите штифты в отверстия, направив порты с цифрами к вилке.",
+          "Прижмите шасси к EV3."
+        ],
+        [
+          "Haltet die Kabel von allen sechs Stiften fern.",
+          "Senkt die Stifte in die Löcher, die nummerierten Anschlüsse zur Gabel.",
+          "Drückt Fahrgestell und EV3 zusammen."
+        ]
+      ],
+      "optional": 1
+    }
+  },
+  "finish": {
+    "id": "restore-leads",
+    "sourceStep": "check",
+    "refs": [],
+    "eye": [
+      0.88,
+      -1.12,
+      1
+    ],
+    "text": [
+      [
+        "Stand the robot on its wheels.",
+        "Refit only loose plugs, latches up. A–C go in from the back, 3 from the front.",
+        "Check all five cables against step 101."
+      ],
+      [
+        "Sett roboten på hjulene.",
+        "Sett inn bare løse plugger med låsetappen opp. A–C bakfra, 3 forfra.",
+        "Sjekk alle fem kablene mot trinn 101."
+      ],
+      [
+        "Поставьте робота на колёса.",
+        "Вставьте только снятые штекеры защёлкой вверх. A–C сзади, 3 спереди.",
+        "Сверьте все пять кабелей с шагом 101."
+      ],
+      [
+        "Stellt den Roboter auf die Räder.",
+        "Steckt nur lose Stecker mit der Lasche nach oben ein. A–C von hinten, 3 von vorn.",
+        "Vergleicht alle fünf Kabel mit Schritt 101."
+      ]
+    ],
+    "routes": [
+      "A",
+      "B",
+      "C",
+      "3",
+      "4"
+    ],
+    "tags": {
+      "A": [
+        -272,
+        -258,
+        -58
+      ],
+      "B": [
+        -331,
+        -253,
+        89
+      ],
+      "C": [
+        -320,
+        -260,
+        -5
+      ],
+      "3": [
+        203,
+        -157,
+        113
+      ],
+      "4": [
+        106,
+        -230,
+        -144
+      ]
+    },
+    "optional": 1
+  }
+}
