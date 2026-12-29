@@ -11,7 +11,23 @@ The project includes the designer’s copyright credit. LEGO and MINDSTORMS are 
 - [archive Süßigkeiten-Automat.lxf](https://drive.google.com/file/d/1t5DBjM5EdaIfHj2q8CIMKL-2UVRPZkM7/view) · Fri, 27 Apr 2018 14:04:52 GMT · SHA-256 c693683dbb6ba74c2047ff0658cb506eca50552303545a56ace05c5f8ed328aa
 - [Suessigkeiten_Automat.mpd](https://drive.google.com/file/d/1wy4q-LMF9SzTzr3VtAFwtBXCMbaI4p-K/view) · Sat, 22 Sep 2018 17:47:37 GMT · SHA-256 8a5685ccdb664560a008ca7b2373b09f34f4fb962ae2d883a7f049f2d0e304b0
 
-## Geometry and checks
+## Building the Brick Studio guide
+
+[Changes from the original](CREDITS.md) include lifting the EV3 and the touch sensor by one hole to make room for the rechargeable battery. Model IDs 48, 50 and 307–315 identify the changed area. ID 312 is retired. IDs 314 and 315 are the two new supports. There are 314 LDraw placements for 313 physical parts, plus two 25 cm leads and one 35 cm lead. The crank cannot make a complete revolution. Starting as shown, the program turns it 50° and back. The calculated stroke is about 36 mm. The model leaves the size of the sweets, the coin, friction and the return of the loaded release arms open.
+
+The 170 illustrated steps use the stable placement IDs in model.ldr and the sequence, views, text and wire routes in plan.json. Step 156 plugs the long cable into the colour sensor before its socket becomes hard to reach. Steps 167–169 finish the wiring. Each step that adds parts states its first source page, counting the cover. Steps 107 and 119 also include the small block from the next page.
+
+Follow the [CAD setup](../../../../README.md) at the root of this checkout. Output goes into robots/ev3ram-candy-machine/guide. The last command checks the parts, the loose and installed cable routes, reader data and image credits. The drawings use the supplied 95646 with the standard AA lid. The clearance calculation includes the deeper 95656 pack.
+
+This edition used Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0, Pillow 13.0.0, Open3D CPU 0.20.0, DejaVu Sans and the project archive ldraw/used-parts.zip (SHA-256 c2c3f2aa7c0560c88dee0352a78010e8d2954fbc54d166ca879fdf64a1e32ffb).
+
+    python cad/licensed/geometry/models/ev3ram-candy-machine/generate.py --data
+    python cad/licensed/geometry/models/ev3ram-candy-machine/generate.py
+    python cad/licensed/geometry/models/ev3ram-candy-machine/generate.py --check
+
+Use `--only 97,98` for selected steps or `--cover` for the opening picture. The conversion notes below refer to the earlier source ledger, before the battery changes. Stage numbers there belong to the original conversion. The reader uses its own step numbers.
+
+## Original geometry and checks
 
 One stud is 20 LDraw units. The page numbers include the cover. No video frames or inferred mirrored placements were used.
 
@@ -23,10 +39,10 @@ Placement numbers below are one-based references in transforms.json. The origina
 
 - On pp. 7–12 the 7L axle 18 carries a pair of 5L cheeks and three red bushes. Black pin 24 is fitted through the transverse eyes of 23 and 25 before the second cheek closes. The two eyes are turned about their original stems and pin 24 is seated on their common bore. The two stem centres are 20 LDraw units apart. The 7L axle 52 on p. 19 secures the other end of the motor support.
 - The fixed guide on pp. 23–45 carries two red blocks on 5L axle 101 between T-beams 90 and 106. Its stationary red bushes 110 and 120 are beside the moving end bushes 124 and 132. In the depicted position the matching bush centres are about one stud apart. These are the inferred travel stops on that side. The pair of moving 9L beams 125 and 131 rides in the channel between the lower beam stack and the red blocks. Keep all four bushes clear of the channel. To avoid trapping the slider behind the stops, stages 25–31 mount the open guide, place the slider from above and only then seat both crank arms sideways. Stages 32–40 close the red bridge and install both stops. PDF references follow the parts in this reordered sequence.
-- The crank on pp. 46–51 turns on the large motor. Hub 27 is clocked by 4.999301° about its shaft to line up both pairs of black pins 121–122 and 139–140. A tan frictionless pin 129 joins the slider and 5L connecting beam 130. On the other end, shaft 133 passes through the beam between two pairs of yellow half bushes. The two bent arms 138 and 141 join that shaft to the hub. The 5L cross axle 123 at the nose has one centre bush with one outer bush on each side. The guide shows this single pose, without asserting a working stroke.
+- The crank on pp. 46–51 turns on the large motor. Hub 27 is clocked by 4.999301° about its shaft to line up both pairs of black pins 121–122 and 139–140. A tan frictionless pin 129 joins the slider and 5L connecting beam 130. On the other end, shaft 133 passes through the beam between two pairs of yellow half bushes. The two bent arms 138 and 141 join that shaft to the hub. The 5L cross axle 123 at the nose has one centre bush with one outer bush on each side. The source shows this single pose.
 - The fixed tower on pp. 52–65 receives its two side supports on pp. 66–85. Axles 156 and 157 extend out from the upper frame. They carry the red end blocks and two yellow half bushes per side. Lower 8L stop axles 203 and 226 go in from the outside. Leave the two long projecting 8L axles 183 and 206 unobstructed for the release assembly.
 - On pp. 86–95 the two 8L transverse axles 230 and 239 carry the lower ends of the bent release arms. Slide the red-and-black stops 232–234 and 241–243 along those axles until their side holes line up with axles 183 and 206. Their inferred adjustments are −0.999839 and −1.000183 LDraw units along the respective local axes. Both release halves slide onto the projecting axles together. The black links on the red 11L arms click over the two ball pins in frame 151. Each link spans five studs from socket centre to socket centre. To seat both sockets, arms 253 and 256 turn about their actual pivots by −1.102494° and −0.760876° respectively. No part is stretched.
-- The coin entry is built separately on pp. 96–106. At p. 107 align pin 2 with the frame, axle pin 5 with the hollow stop bush of pin 265, and the 9L axle 276 with the two holes in the base. The EV3 and touch assembly follow on pp. 108–112. Each lead is counted once. As an inferred assembly aid, connect the motor end at guide stage 7, the colour end at stage 82 and the touch end at stage 87 while the sockets are exposed. Finish the other ends according to p. 115. No flexible cable geometry is supplied.
+- The coin entry is built separately on pp. 96–106. At p. 107 align pin 2 with the frame, axle pin 5 with the hollow stop bush of pin 265, and the 9L axle 276 with the two holes in the base. The EV3 and touch assembly follow on pp. 108–112. Each lead is counted once. In the original conversion the proposed sequence was to connect the motor end at guide stage 7, the colour end at stage 82 and the touch end at stage 87 while the sockets are exposed. Page 115 gives the other ends. The current sequence and the flat lead geometry are in plan.json.
 
 ## Pin sequence and axle alignment
 
@@ -42,13 +58,13 @@ These are nominal CAD seats. Fine sections through the part meshes retain small 
 
 ## Scoped geometry checks
 
-The project checker models pin cores as solids, including some holes in the body. Three placement pairs in the project's joint-exceptions.json are specific to this model. Pin 24 passes through the open eyes of 23 and 25 on p. 8 with centreline offsets below 0.001 LDraw unit. At 5 and 265 on pp. 2 and 96–107, the axle end enters the hollow stop bush along local X from −30 to −10 LDraw units. The two eyes and this stop bush were also checked against the actual LDraw triangles. No swept motion, load test or powered cycle was performed.
+The project checker models pin cores as solids, including some holes in the body. Three placement pairs in the project's joint-exceptions.json are specific to this model. Pin 24 passes through the open eyes of 23 and 25 on p. 8 with centreline offsets below 0.001 LDraw unit. At 5 and 265 on pp. 2 and 96–107, the axle end enters the hollow stop bush along local X from −30 to −10 LDraw units. The two eyes and this stop bush were also checked against the actual LDraw triangles. That conversion used static checks only.
 
-The guide starts with loose parts and groups short adjacent source steps. A highlighted complete subassembly is mounted once. Its pieces were counted in its own stages. Close-ups omit other pieces. All fit checks are static. Motion, cable routing, friction and physical operation have not been verified.
+The guide starts with loose parts and groups short adjacent source steps. A highlighted complete subassembly is mounted once. Its pieces were counted in its own stages. Close-ups omit other pieces. The later motion calculations and cable routes apply to the current build only. No physical test has been made.
 
-## Reproduce offline
+## Reproduce the original conversion offline
 
-Use Python 3.11 or newer with NumPy, Node 22.15 or newer and the project-pinned LDraw archive. Run these commands in the model folder. CAD is the parent studio/guides/cad directory. Supply the original CAD listed above for the first command, or use the included placement ledger for the drawings. Use a separate scratch directory for the generated mesh.
+Use Python 3.11 or newer with NumPy, Node 22.15 or newer and the project-pinned LDraw archive. Run these commands in a scratch copy of the model folder to preserve the current placements and inventory. CAD is the parent studio/guides/cad directory. Supply the original CAD listed above for the first command, or use the included placement ledger for the drawings. Use a separate scratch directory for the generated mesh.
 
     python rebuild.py ORIGINAL.mpd .
     python render.py . LIBRARY.zip CAD SCRATCH
