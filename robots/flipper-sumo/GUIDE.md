@@ -16,7 +16,7 @@ Design by David Luders · © 2020 EV3Lessons.com · Redrawn by Brick Studio · R
 
 Home Set 31313
 
-Remote control uses the infrared beacon (72156) from the set and two AAA batteries.
+Remote control uses the infrared remote (72156), also called the beacon, from the set and two AAA batteries.
 
 - [1 · Centre beam](#step-1)
 - [18 · Drive motors](#step-18)

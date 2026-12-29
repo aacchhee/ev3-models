@@ -16,7 +16,7 @@ Design av David Luders · © 2020 EV3Lessons.com · Tegnet på nytt av Brick Stu
 
 Home-sett 31313
 
-Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-batterier.
+Fjernstyring krever den infrarøde fjernkontrollen (72156), også kalt IR-senderen, fra settet og to AAA-batterier.
 
 - [1 · Midtbjelke](#trinn-1)
 - [18 · Drivmotorer](#trinn-18)

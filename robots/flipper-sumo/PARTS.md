@@ -4,7 +4,7 @@ Count a motor or sensor once, including its moving parts. Match shape and length
 
 Use the EV3 rechargeable battery (95656) from Core Set 45544, or the AA lid (99143) supplied with 31313 and six AA batteries. These power choices are separate from the build totals.
 
-For remote control use one infrared beacon (72156) from the set and two AAA batteries.
+For remote control use one infrared remote (72156), also called the beacon, from the set and two AAA batteries.
 
 | Design | Part | Build |
 |---|---|---:|

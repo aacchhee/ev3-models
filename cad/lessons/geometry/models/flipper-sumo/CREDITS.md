@@ -25,7 +25,7 @@ The [101-step build](BUILD.md) follows David Luders’ design with a new constru
 
 The conversion snaps numerical drift to the stud grid and principal axes. LDraw provides the moulds and multicolour electronic assemblies. Each motor uses a case and hub (74042 and 54725 become 99550c01 and 99617c01, 74043 and 59158 become 99535c01 and 99543). Cable ends use 933c01 with black cable exits for 60410. The pulleys, half bushes and larger bevel gear use the library variants 4185a, 32123a and 32198a. The handset (122) stays separate.
 
-Home Set 31313 supplies the 108 rigid pieces and five leads. Add a charged rechargeable battery and its charger, or use six AA cells and the flat cover. Fit the battery before mounting the EV3 at step 63. The beacon (72156) takes two AAA batteries.
+Home Set 31313 supplies the 108 rigid pieces and five leads. Add a charged rechargeable battery and its charger, or use six AA cells and the flat cover. Fit the battery before mounting the EV3 at step 63. The infrared remote (72156) takes two AAA batteries.
 
 ## Editable sources and reproduction
 
