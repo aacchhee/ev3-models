@@ -4,7 +4,7 @@
 
 Steps 1–160 build the guitar. Steps 161–180 make the stand and show how to
 set the guitar on it. Steps 181–188 give access to the AA compartment.
-The model uses 251 parts including the red return band and the 28 parts of
+The model uses 251 parts including the red rubber band and the 28 parts of
 the stand, plus three 25 cm cables. One Home Set 31313 supplies all of them.
 Choose a rechargeable battery or six AA cells before attaching the EV3.
 
@@ -26,7 +26,7 @@ Edit [model.ldr](model.ldr) and [plan.json](plan.json) together using the
 piece numbers of the [mechanism](../../../../mechanisms/geometry/models/el3ctric-guitar).
 The slider sits four holes closer to the tip while the neck is assembled.
 The stand is independent. Its placement under the guitar is a view in
-step 180. The return band is relaxed in the parts list and LDraw model.
+step 180. The rubber band is relaxed in the parts list and LDraw model.
 The drawings stretch it between the two ball pins.
 
 Run these commands in the project root with the [CAD tools](../../../../README.md)

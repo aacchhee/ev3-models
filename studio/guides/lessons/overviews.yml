@@ -42,7 +42,7 @@ bobb3e:
 el3ctric-guitar:
   - ["The infrared sensor tracks the white slider on the neck.","IR-sensoren følger den hvite glideren på halsen.","ИК-датчик следит за белым ползунком на грифе.","Der Infrarotsensor verfolgt den weißen Schieber am Hals."]
   - ["Tap the lever to see the fret number in the silent exercise.","Trykk på spaken for å se båndnummeret i den lydløse øvelsen.","Нажмите рычаг, чтобы увидеть номер лада в упражнении без звука.","Drücke den Hebel, um in der lautlosen Übung die Bundnummer zu sehen."]
-  - ["A red rubber band pulls the lever back for the next stroke.","En rød strikk trekker spaken tilbake før neste anslag.","Красная резинка возвращает рычаг на место перед следующим ударом.","Ein rotes Gummiband holt den Hebel für den nächsten Anschlag zurück."]
+  - ["A red rubber band holds the lever against the button of the touch sensor.","En rød strikk holder spaken mot knappen på trykksensoren.","Красная резинка прижимает рычаг к кнопке датчика касания.","Ein rotes Gummiband hält den Hebel am Knopf des Berührungssensors."]
   - ["A separate stand holds the guitar upright.","Et eget stativ holder gitaren oppreist.","Отдельная подставка держит гитару вертикально.","Ein eigener Ständer hält die Gitarre aufrecht."]
 robodoz3r:
   - ["A motor lifts the big blade and lowers it to the floor.","En motor løfter det store skjæret og senker det mot gulvet.","Мотор поднимает большой отвал и опускает его к полу.","Ein Motor hebt das große Schild und senkt es auf den Boden."]

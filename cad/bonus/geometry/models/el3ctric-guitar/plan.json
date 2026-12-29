@@ -26,7 +26,13 @@
     "средний мотор",
     "mittlerer Motor"
    ]
-  }
+  },
+  "credit": [
+   "Original design by Daniele Benedettelli, © 2013, made for The LEGO Group. Redrawn by Brick Studio, with parts from LDraw.org (CC BY 2.0 and 4.0). In steps 82–87 Brick Studio moved one bent beam and a 3L axle and used two 5L axles with four red bushes instead of two blue pins. This makes room for the touch sensor plug. Some steps are in a different order. The cable paths and the battery steps are new.",
+   "Originaldesign av Daniele Benedettelli, © 2013, laget for The LEGO Group. Tegnet på nytt av Brick Studio, med deler fra LDraw.org (CC BY 2.0 og 4.0). I trinn 82–87 flyttet Brick Studio én knekkbjelke og en 3L-aksel og brukte to 5L-aksler med fire røde bøssinger i stedet for to blå pinner. Slik får pluggen til trykksensoren plass. Noen trinn har fått ny rekkefølge. Kabelføringen og batteritrinnene er nye.",
+   "Исходная модель Daniele Benedettelli, © 2013, создана для The LEGO Group. Перерисовано Brick Studio, детали LDraw.org (CC BY 2.0 и 4.0). На шагах 82–87 Brick Studio передвинула одну изогнутую балку и ось 3L, а вместо двух синих штифтов взяла две оси 5L с четырьмя красными втулками. Так помещается штекер датчика касания. Порядок некоторых шагов изменён. Прокладка кабелей и шаги с батарейками новые.",
+   "Originalentwurf von Daniele Benedettelli, © 2013, für The LEGO Group. Neu gezeichnet von Brick Studio, mit Teilen von LDraw.org (CC BY 2.0 und 4.0). In den Schritten 82–87 hat Brick Studio einen Knickträger und eine 3L-Achse versetzt und statt zwei blauer Stifte zwei 5L-Achsen mit vier roten Buchsen genommen. So passt der Stecker des Berührungssensors. Einige Schritte stehen in anderer Reihenfolge. Die Kabelwege und die Batterieschritte sind neu."
+  ]
  },
  "sha256": "89b763ca5948562c3a10012460ed3bc277eadafaced5235b7f083ab4e396549a",
  "steps": [
@@ -2366,16 +2372,20 @@
    ],
    "text": [
     [
-     "Fit the grey ball axle and the red 2L axle from the same side."
+     "Fit the grey ball axle and the red 2L axle from the same side.",
+     "Push the red axle in halfway, so one hole of it sticks out."
     ],
     [
-     "Sett inn den grå kuleakselen og den røde 2L-akselen fra samme side."
+     "Sett inn den grå kuleakselen og den røde 2L-akselen fra samme side.",
+     "Skyv den røde akselen halvveis inn, så ett hull av den stikker ut."
     ],
     [
-     "Вставьте серую ось с шариком и красную ось 2L с одной стороны."
+     "Вставьте серую ось с шариком и красную ось 2L с одной стороны.",
+     "Красную ось вставьте до половины, чтобы одно деление осталось снаружи."
     ],
     [
-     "Schiebe die graue Kugelachse und die rote 2L-Achse von derselben Seite ein."
+     "Schiebe die graue Kugelachse und die rote 2L-Achse von derselben Seite ein.",
+     "Schiebe die rote Achse nur halb hinein, sodass ein Loch heraussteht."
     ]
    ],
    "eye": [
@@ -4423,19 +4433,23 @@
    "text": [
     [
      "Turn the guitar over.",
-     "Hold a bent beam against the frame and the 9L beam on the side of ports A to D."
+     "Hold a bent beam against the frame and the 9L beam on the side of ports A to D.",
+     "It stays loose until step 84."
     ],
     [
      "Snu gitaren.",
-     "Hold en knekkbjelke mot rammen og 9L-bjelken på siden med port A til D."
+     "Hold en knekkbjelke mot rammen og 9L-bjelken på siden med port A til D.",
+     "Den er løs til trinn 84."
     ],
     [
      "Переверните гитару.",
-     "Со стороны портов A–D прижмите изогнутую балку к раме и балке 9L."
+     "Со стороны портов A–D прижмите изогнутую балку к раме и балке 9L.",
+     "До шага 84 она держится свободно."
     ],
     [
      "Drehe die Gitarre um.",
-     "Halte einen Knickträger auf der Seite der Anschlüsse A bis D an Rahmen und 9L-Träger."
+     "Halte einen Knickträger auf der Seite der Anschlüsse A bis D an Rahmen und 9L-Träger.",
+     "Er bleibt bis Schritt 84 lose."
     ]
    ],
    "eye": [
@@ -4469,22 +4483,22 @@
     [
      "Place the second beam against the first on the same side.",
      "This leaves room for the touch sensor plug.",
-     "Hold both beams in place."
+     "Hold both beams until the axles go in at step 84."
     ],
     [
      "Legg den andre bjelken inntil den første på samme side.",
      "Da får pluggen til trykksensoren plass.",
-     "Hold begge bjelkene fast."
+     "Hold begge bjelkene til akslene kommer i trinn 84."
     ],
     [
      "Прижмите вторую балку к первой с той же стороны.",
      "Так останется место для штекера датчика касания.",
-     "Придерживайте обе балки."
+     "Придерживайте обе балки, пока не вставите оси на шаге 84."
     ],
     [
      "Lege den zweiten Träger auf derselben Seite an den ersten.",
      "So bleibt Platz für den Stecker des Berührungssensors.",
-     "Halte beide Träger fest."
+     "Halte beide Träger fest, bis in Schritt 84 die Achsen kommen."
     ]
    ],
    "eye": [
@@ -4517,24 +4531,24 @@
    ],
    "text": [
     [
-     "Use two grey 5L axles in place of the blue pins.",
-     "Pass one through the frame and one through the 9L beam.",
-     "Centre both axles."
+     "Slide one grey 5L axle through the frame and one through the 9L beam.",
+     "Centre both axles.",
+     "The bushes in steps 86 and 87 lock them."
     ],
     [
-     "Bruk to grå 5L-aksler i stedet for de blå pinnene.",
-     "Før én gjennom rammen og én gjennom 9L-bjelken.",
-     "Sentrer begge."
+     "Før én grå 5L-aksel gjennom rammen og én gjennom 9L-bjelken.",
+     "Sentrer begge akslene.",
+     "Bøssingene i trinn 86 og 87 låser dem."
     ],
     [
-     "Вместо синих штифтов возьмите две серые оси 5L.",
-     "Вставьте одну в раму, другую в балку 9L.",
-     "Выровняйте обе по центру."
+     "Вставьте одну серую ось 5L в раму, другую в балку 9L.",
+     "Выровняйте обе оси по центру.",
+     "Втулки на шагах 86 и 87 закрепят их."
     ],
     [
-     "Nimm zwei graue 5L-Achsen statt der blauen Stifte.",
-     "Schiebe eine durch den Rahmen und eine durch den 9L-Träger.",
-     "Richte beide mittig aus."
+     "Schiebe eine graue 5L-Achse durch den Rahmen und eine durch den 9L-Träger.",
+     "Richte beide Achsen mittig aus.",
+     "Die Buchsen in Schritt 86 und 87 halten sie fest."
     ]
    ],
    "eye": [
@@ -4613,7 +4627,7 @@
      "Hold the axles steady."
     ],
     [
-     "Trykk en rød hylse på hver 5L-aksel på denne siden.",
+     "Trykk en rød bøssing på hver 5L-aksel på denne siden.",
      "Hold akslene på plass."
     ],
     [
@@ -4660,8 +4674,8 @@
      "Make all four ends flush."
     ],
     [
-     "Trykk to røde hylser på de andre endene.",
-     "Alle fire ender skal være i flukt med hylsene."
+     "Trykk to røde bøssinger på de andre endene.",
+     "Alle fire ender skal være i flukt med bøssingene."
     ],
     [
      "Наденьте ещё две красные втулки с другой стороны.",
@@ -7182,8 +7196,8 @@
      "Stop when the end is flush with the beam."
     ],
     [
-     "Hold den røde hylsen i åpningen.",
-     "Før den grå 3L-akselen gjennom hylsen og bjelken.",
+     "Hold den røde bøssingen i åpningen.",
+     "Før den grå 3L-akselen gjennom bøssingen og bjelken.",
      "Stopp når enden flukter med bjelken."
     ],
     [
@@ -9986,7 +10000,7 @@
    "text": [
     [
      "Stand the guitar between the two pairs of uprights.",
-     "Keep the leads outside the stand."
+     "Keep the cables outside the stand."
     ],
     [
      "Sett gitaren mellom de to stolpeparene.",
@@ -10181,7 +10195,7 @@
    "text": [
     [
      "Turn the guitar over.",
-     "Pull off the two short bent rails with their grey sleeves."
+     "Pull off the two short bent beams with their grey sleeves."
     ],
     [
      "Snu gitaren.",
@@ -10189,11 +10203,11 @@
     ],
     [
      "Переверните гитару.",
-     "Снимите две короткие угловые балки вместе с серыми втулками."
+     "Снимите две короткие изогнутые балки вместе с серыми втулками."
     ],
     [
      "Drehe die Gitarre um.",
-     "Ziehe die beiden kurzen Winkelträger mit den grauen Hülsen ab."
+     "Ziehe die beiden kurzen Knickträger mit den grauen Hülsen ab."
     ]
    ],
    "eye": [
@@ -10736,13 +10750,23 @@
    "zoom": 98
   },
   "neck-joining-pins": {
-   "zoom": 82
+   "zoom": [
+    82,
+    82,
+    50,
+    82
+   ]
   },
   "infrared": {
    "zoom": 100
   },
   "second-stop": {
-   "zoom": 86
+   "zoom": [
+    86,
+    86,
+    57,
+    1
+   ]
   },
   "brace-axles": {
    "sections": [
@@ -10962,7 +10986,12 @@
    ]
   },
   "handle-axle": {
-   "zoom": 85,
+   "zoom": [
+    85,
+    69,
+    85,
+    85
+   ],
    "sections": [
     {
      "axis": 99,
@@ -11141,7 +11170,12 @@
    ]
   },
   "rim-cap": {
-   "zoom": 89
+   "zoom": [
+    89,
+    89,
+    89,
+    25
+   ]
   },
   "rim-centre": {
    "zoom": 81
@@ -11150,22 +11184,67 @@
    "zoom": 84
   },
   "input-tooth-axle": {
-   "zoom": 76
+   "zoom": [
+    76,
+    63,
+    76,
+    76
+   ],
+   "sections": [
+    {
+     "axis": 137,
+     "show": [
+      136
+     ],
+     "eye": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "width": 40,
+     "overhang": 14
+    }
+   ]
   },
   "input-tooth": {
-   "zoom": 78
+   "zoom": [
+    78,
+    52,
+    78,
+    78
+   ]
   },
   "input-side": {
    "zoom": 85
   },
   "output-tooth-axle": {
-   "zoom": 76
+   "zoom": 76,
+   "sections": [
+    {
+     "axis": 140,
+     "show": [
+      139
+     ],
+     "eye": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "width": 40,
+     "overhang": 14
+    }
+   ]
   },
   "output-tooth": {
    "zoom": 78
   },
   "output-side": {
-   "zoom": 85
+   "zoom": [
+    85,
+    85,
+    22,
+    85
+   ]
   },
   "fit-rim": {
    "zoom": 77
@@ -11195,7 +11274,12 @@
    ]
   },
   "output-lock": {
-   "zoom": 104,
+   "zoom": [
+    104,
+    104,
+    1,
+    104
+   ],
    "sections": [
     {
      "axis": 143,
@@ -11242,7 +11326,12 @@
    "zoom": 87
   },
   "rail-bush": {
-   "zoom": 90,
+   "zoom": [
+    90,
+    90,
+    32,
+    74
+   ],
    "sections": [
     {
      "axis": 181,
@@ -11264,22 +11353,52 @@
    "zoom": 87
   },
   "rail-middle-pins": {
-   "zoom": 86
+   "zoom": [
+    86,
+    86,
+    53,
+    86
+   ]
   },
   "rail-short": {
-   "zoom": 81
+   "zoom": [
+    81,
+    81,
+    59,
+    81
+   ]
   },
   "rail-short-back": {
-   "zoom": 81
+   "zoom": [
+    81,
+    81,
+    59,
+    81
+   ]
   },
   "rail-long": {
-   "zoom": 79
+   "zoom": [
+    79,
+    79,
+    62,
+    79
+   ]
   },
   "rail-join-pins": {
-   "zoom": 78
+   "zoom": [
+    78,
+    112,
+    42,
+    78
+   ]
   },
   "rail-join-block": {
-   "zoom": 91
+   "zoom": [
+    91,
+    91,
+    60,
+    91
+   ]
   },
   "thread-slider": {
    "arrows": [
@@ -11296,13 +11415,28 @@
      ]
     ]
    ],
-   "close": 160
+   "close": [
+    160,
+    160,
+    160,
+    53
+   ]
   },
   "head-front": {
-   "zoom": 84
+   "zoom": [
+    84,
+    11,
+    84,
+    84
+   ]
   },
   "head-back": {
-   "zoom": 85
+   "zoom": [
+    30,
+    85,
+    85,
+    85
+   ]
   },
   "fit-neck": {
    "details": [
@@ -11324,7 +11458,12 @@
    ]
   },
   "join-neck": {
-   "zoom": 89
+   "zoom": [
+    89,
+    89,
+    89,
+    57
+   ]
   },
   "seat-stand": {
    "up": [
@@ -11824,12 +11963,22 @@
       36,
       13
      ],
-     "close": 89
+     "close": [
+      89,
+      89,
+      67,
+      89
+     ]
     }
    ]
   },
   "motor-lead": {
-   "zoom": 85,
+   "zoom": [
+    4,
+    85,
+    85,
+    85
+   ],
    "details": [
     {
      "eye": [
@@ -11941,7 +12090,80 @@
    ]
   },
   "long-wing-keys": {
-   "zoom": 84
+   "zoom": 84,
+   "sections": [
+    {
+     "axis": 158,
+     "show": [
+      156
+     ],
+     "eye": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "width": 40,
+     "overhang": 14
+    }
+   ]
+  },
+  "trigger-ends": {
+   "sections": [
+    {
+     "axis": 70,
+     "show": [
+      67
+     ],
+     "eye": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "width": 40,
+     "overhang": 14
+    }
+   ]
+  },
+  "short-wing-keys": {
+   "sections": [
+    {
+     "axis": 163,
+     "show": [
+      161
+     ],
+     "eye": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "width": 40,
+     "overhang": 14
+    }
+   ]
+  },
+  "fit-support": {
+   "details": [
+    {
+     "eye": [
+      0.45,
+      0.23,
+      -0.55
+     ],
+     "show": [
+      77,
+      83,
+      85,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96
+     ]
+    }
+   ]
   }
  },
  "cover": {
@@ -12309,7 +12531,8 @@
      -24,
      -321
     ]
-   ]
+   ],
+   "carry": 260
   },
   "ir-port": {
    "ends": "device brick",
@@ -12444,7 +12667,8 @@
      1
     ]
    },
-   "fold": false
+   "fold": false,
+   "carry": 180
   },
   "release-motor": {
    "ends": "device",
@@ -12604,7 +12828,11 @@
      -1
     ]
    },
-   "fold": true
+   "fold": true,
+   "carry": [
+    500,
+    180
+   ]
   },
   "release-touch": {
    "ends": "device",
@@ -12813,7 +13041,8 @@
      1
     ]
    },
-   "fold": false
+   "fold": false,
+   "carry": 180
   },
   "separate1": {
    "ends": "device",
@@ -12980,7 +13209,11 @@
      -1
     ]
    },
-   "fold": true
+   "fold": true,
+   "carry": [
+    500,
+    180
+   ]
   }
  },
  "leads": {

@@ -708,15 +708,17 @@ LEGO MINDSTORMS EV3 · 31313 · Daniele Benedettelli · [PDF](https://www.lego.c
 
 [PDF 13](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EL3CTRIC%20GUITAR.pdf#page=13) · 1 × `2736:71` · 1 × `32062:4`
 
-**EN** · Fit the grey ball axle and the red 2L axle from the same side.
+**EN** · Fit the grey ball axle and the red 2L axle from the same side. Push the red axle in halfway, so one hole of it sticks out.
 
-**NB** · Sett inn den grå kuleakselen og den røde 2L-akselen fra samme side.
+**NB** · Sett inn den grå kuleakselen og den røde 2L-akselen fra samme side. Skyv den røde akselen halvveis inn, så ett hull av den stikker ut.
 
-**RU** · Вставьте серую ось с шариком и красную ось 2L с одной стороны.
+**RU** · Вставьте серую ось с шариком и красную ось 2L с одной стороны. Красную ось вставьте до половины, чтобы одно деление осталось снаружи.
 
-**DE** · Schiebe die graue Kugelachse und die rote 2L-Achse von derselben Seite ein.
+**DE** · Schiebe die graue Kugelachse und die rote 2L-Achse von derselben Seite ein. Schiebe die rote Achse nur halb hinein, sodass ein Loch heraussteht.
 
 ![EL3CTRIC GUITAR · 49](steps/el3ctric-guitar-49.png)
+
+![EL3CTRIC GUITAR · 49a](steps/el3ctric-guitar-49a.png)
 
 ## 50 / 188
 
@@ -996,6 +998,8 @@ LEGO MINDSTORMS EV3 · 31313 · Daniele Benedettelli · [PDF](https://www.lego.c
 
 ![EL3CTRIC GUITAR · 68](steps/el3ctric-guitar-68.png)
 
+![EL3CTRIC GUITAR · 68a](steps/el3ctric-guitar-68a.png)
+
 ## 69 / 188
 
 [PDF 16](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EL3CTRIC%20GUITAR.pdf#page=16) · 1 × `43093:1`
@@ -1188,13 +1192,13 @@ LEGO MINDSTORMS EV3 · 31313 · Daniele Benedettelli · [PDF](https://www.lego.c
 
 [PDF 20](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EL3CTRIC%20GUITAR.pdf#page=20) · 1 × `32009:0`
 
-**EN** · Turn the guitar over. Hold a bent beam against the frame and the 9L beam on the side of ports A to D.
+**EN** · Turn the guitar over. Hold a bent beam against the frame and the 9L beam on the side of ports A to D. It stays loose until step 84.
 
-**NB** · Snu gitaren. Hold en knekkbjelke mot rammen og 9L-bjelken på siden med port A til D.
+**NB** · Snu gitaren. Hold en knekkbjelke mot rammen og 9L-bjelken på siden med port A til D. Den er løs til trinn 84.
 
-**RU** · Переверните гитару. Со стороны портов A–D прижмите изогнутую балку к раме и балке 9L.
+**RU** · Переверните гитару. Со стороны портов A–D прижмите изогнутую балку к раме и балке 9L. До шага 84 она держится свободно.
 
-**DE** · Drehe die Gitarre um. Halte einen Knickträger auf der Seite der Anschlüsse A bis D an Rahmen und 9L-Träger.
+**DE** · Drehe die Gitarre um. Halte einen Knickträger auf der Seite der Anschlüsse A bis D an Rahmen und 9L-Träger. Er bleibt bis Schritt 84 lose.
 
 ![EL3CTRIC GUITAR · 82](steps/el3ctric-guitar-82.png)
 
@@ -1202,13 +1206,13 @@ LEGO MINDSTORMS EV3 · 31313 · Daniele Benedettelli · [PDF](https://www.lego.c
 
 [PDF 20](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EL3CTRIC%20GUITAR.pdf#page=20) · 1 × `32009:0`
 
-**EN** · Place the second beam against the first on the same side. This leaves room for the touch sensor plug. Hold both beams in place.
+**EN** · Place the second beam against the first on the same side. This leaves room for the touch sensor plug. Hold both beams until the axles go in at step 84.
 
-**NB** · Legg den andre bjelken inntil den første på samme side. Da får pluggen til trykksensoren plass. Hold begge bjelkene fast.
+**NB** · Legg den andre bjelken inntil den første på samme side. Da får pluggen til trykksensoren plass. Hold begge bjelkene til akslene kommer i trinn 84.
 
-**RU** · Прижмите вторую балку к первой с той же стороны. Так останется место для штекера датчика касания. Придерживайте обе балки.
+**RU** · Прижмите вторую балку к первой с той же стороны. Так останется место для штекера датчика касания. Придерживайте обе балки, пока не вставите оси на шаге 84.
 
-**DE** · Lege den zweiten Träger auf derselben Seite an den ersten. So bleibt Platz für den Stecker des Berührungssensors. Halte beide Träger fest.
+**DE** · Lege den zweiten Träger auf derselben Seite an den ersten. So bleibt Platz für den Stecker des Berührungssensors. Halte beide Träger fest, bis in Schritt 84 die Achsen kommen.
 
 ![EL3CTRIC GUITAR · 83](steps/el3ctric-guitar-83.png)
 
@@ -1216,13 +1220,13 @@ LEGO MINDSTORMS EV3 · 31313 · Daniele Benedettelli · [PDF](https://www.lego.c
 
 [PDF 20](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EL3CTRIC%20GUITAR.pdf#page=20) · 2 × `32073:71`
 
-**EN** · Use two grey 5L axles in place of the blue pins. Pass one through the frame and one through the 9L beam. Centre both axles.
+**EN** · Slide one grey 5L axle through the frame and one through the 9L beam. Centre both axles. The bushes in steps 86 and 87 lock them.
 
-**NB** · Bruk to grå 5L-aksler i stedet for de blå pinnene. Før én gjennom rammen og én gjennom 9L-bjelken. Sentrer begge.
+**NB** · Før én grå 5L-aksel gjennom rammen og én gjennom 9L-bjelken. Sentrer begge akslene. Bøssingene i trinn 86 og 87 låser dem.
 
-**RU** · Вместо синих штифтов возьмите две серые оси 5L. Вставьте одну в раму, другую в балку 9L. Выровняйте обе по центру.
+**RU** · Вставьте одну серую ось 5L в раму, другую в балку 9L. Выровняйте обе оси по центру. Втулки на шагах 86 и 87 закрепят их.
 
-**DE** · Nimm zwei graue 5L-Achsen statt der blauen Stifte. Schiebe eine durch den Rahmen und eine durch den 9L-Träger. Richte beide mittig aus.
+**DE** · Schiebe eine graue 5L-Achse durch den Rahmen und eine durch den 9L-Träger. Richte beide Achsen mittig aus. Die Buchsen in Schritt 86 und 87 halten sie fest.
 
 ![EL3CTRIC GUITAR · 84](steps/el3ctric-guitar-84.png)
 
@@ -1250,7 +1254,7 @@ LEGO MINDSTORMS EV3 · 31313 · Daniele Benedettelli · [PDF](https://www.lego.c
 
 **EN** · Push a red bush onto each 5L axle on this side. Hold the axles steady.
 
-**NB** · Trykk en rød hylse på hver 5L-aksel på denne siden. Hold akslene på plass.
+**NB** · Trykk en rød bøssing på hver 5L-aksel på denne siden. Hold akslene på plass.
 
 **RU** · Наденьте красную втулку на каждую ось 5L с этой стороны. Придерживайте оси.
 
@@ -1264,7 +1268,7 @@ LEGO MINDSTORMS EV3 · 31313 · Daniele Benedettelli · [PDF](https://www.lego.c
 
 **EN** · Press two more red bushes onto the other ends. Make all four ends flush.
 
-**NB** · Trykk to røde hylser på de andre endene. Alle fire ender skal være i flukt med hylsene.
+**NB** · Trykk to røde bøssinger på de andre endene. Alle fire ender skal være i flukt med bøssingene.
 
 **RU** · Наденьте ещё две красные втулки с другой стороны. Выровняйте все четыре конца осей заподлицо со втулками.
 
@@ -1448,6 +1452,8 @@ LEGO MINDSTORMS EV3 · 31313 · Daniele Benedettelli · [PDF](https://www.lego.c
 
 ![EL3CTRIC GUITAR · 99](steps/el3ctric-guitar-99.png)
 
+![EL3CTRIC GUITAR · 99a](steps/el3ctric-guitar-99a.png)
+
 ## 100 / 188
 
 [PDF 25](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EL3CTRIC%20GUITAR.pdf#page=25) · 1 × `41669:15`
@@ -1531,6 +1537,8 @@ LEGO MINDSTORMS EV3 · 31313 · Daniele Benedettelli · [PDF](https://www.lego.c
 **DE** · Drücke die rote 2L-Achse halb ins lange Ende.
 
 ![EL3CTRIC GUITAR · 105](steps/el3ctric-guitar-105.png)
+
+![EL3CTRIC GUITAR · 105a](steps/el3ctric-guitar-105a.png)
 
 ## 106 / 188
 
@@ -1704,6 +1712,8 @@ LEGO MINDSTORMS EV3 · 31313 · Daniele Benedettelli · [PDF](https://www.lego.c
 
 ![EL3CTRIC GUITAR · 117](steps/el3ctric-guitar-117.png)
 
+![EL3CTRIC GUITAR · 117a](steps/el3ctric-guitar-117a.png)
+
 ## 118 / 188
 
 [PDF 29](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EL3CTRIC%20GUITAR.pdf#page=29) · 1 × `32348:0`
@@ -1830,6 +1840,8 @@ LEGO MINDSTORMS EV3 · 31313 · Daniele Benedettelli · [PDF](https://www.lego.c
 
 ![EL3CTRIC GUITAR · 126](steps/el3ctric-guitar-126.png)
 
+![EL3CTRIC GUITAR · 126a](steps/el3ctric-guitar-126a.png)
+
 ## 127 / 188
 
 [PDF 31](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EL3CTRIC%20GUITAR.pdf#page=31) · 1 × `32348:0`
@@ -1950,7 +1962,7 @@ LEGO MINDSTORMS EV3 · 31313 · Daniele Benedettelli · [PDF](https://www.lego.c
 
 **EN** · Hold the red bush in the gap. Push the grey 3L axle through the bush and the beam. Stop when the end is flush with the beam.
 
-**NB** · Hold den røde hylsen i åpningen. Før den grå 3L-akselen gjennom hylsen og bjelken. Stopp når enden flukter med bjelken.
+**NB** · Hold den røde bøssingen i åpningen. Før den grå 3L-akselen gjennom bøssingen og bjelken. Stopp når enden flukter med bjelken.
 
 **RU** · Удерживайте красную втулку в зазоре. Проденьте серую ось 3L через втулку и балку. Остановитесь, когда конец оси будет вровень с балкой.
 
@@ -2586,7 +2598,7 @@ LEGO MINDSTORMS EV3 · 31313 · Daniele Benedettelli · [PDF](https://www.lego.c
 
 [PDF 50](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EL3CTRIC%20GUITAR.pdf#page=50)
 
-**EN** · Stand the guitar between the two pairs of uprights. Keep the leads outside the stand.
+**EN** · Stand the guitar between the two pairs of uprights. Keep the cables outside the stand.
 
 **NB** · Sett gitaren mellom de to stolpeparene. Hold kablene utenfor stativet.
 
@@ -2630,13 +2642,13 @@ LEGO MINDSTORMS EV3 · 31313 · Daniele Benedettelli · [PDF](https://www.lego.c
 
 [PDF 50](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EL3CTRIC%20GUITAR.pdf#page=50)
 
-**EN** · Turn the guitar over. Pull off the two short bent rails with their grey sleeves.
+**EN** · Turn the guitar over. Pull off the two short bent beams with their grey sleeves.
 
 **NB** · Snu gitaren. Trekk av de to korte knekkbjelkene med de grå hylsene.
 
-**RU** · Переверните гитару. Снимите две короткие угловые балки вместе с серыми втулками.
+**RU** · Переверните гитару. Снимите две короткие изогнутые балки вместе с серыми втулками.
 
-**DE** · Drehe die Gitarre um. Ziehe die beiden kurzen Winkelträger mit den grauen Hülsen ab.
+**DE** · Drehe die Gitarre um. Ziehe die beiden kurzen Knickträger mit den grauen Hülsen ab.
 
 ![EL3CTRIC GUITAR · 183](steps/el3ctric-guitar-183.png)
 
