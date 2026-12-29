@@ -59,6 +59,7 @@ In a drawing the parts that are in place are pale. New ones have their full colo
 Green circles mark round holes and green crosses mark cross-shaped sockets. Small holes get a close-up, with the whole robot small in a corner.
 "alone": true in a step keeps its view as it is, without a second one.
 "secondFocus": [[x, y, z]] in a step names points that its second view must show too, such as the pins under a unit that comes down.
+"rings": [[[x, y, z], [x, y, z]]] adds a ring, its centre and the way it faces, for an open hole that gets none by itself.
 "secondCrop": [[x, y, z]] frames the second view on these points alone, "secondWhole": true shows the whole robot in it.
 Writes model.ldr (staged), steps/MODEL-step-NN.png, BUILD.md and public.yml (chapters for ev3lessons.yml).
 """
@@ -146,7 +147,7 @@ def check(plan, total, without=()):
     done, loose = [], set()
     for n, step in enumerate(plan, 1):
         refs, join, only = step["refs"], step.get("join", []), step.get("only")
-        extra = set(step) - {"chapter", "refs", "only", "join", "away", "draw", "cables", "eye", "pull", "slide", "plugs", "plugPull", "arrows", "text", "note", "below", "unplug", "off", "back", "again", "turned", "page", "own", "stay", "flip", "side", "alone", "over", "secondFocus", "secondCrop", "secondWhole"} - LEADS
+        extra = set(step) - {"chapter", "refs", "only", "join", "away", "draw", "cables", "eye", "pull", "slide", "plugs", "plugPull", "arrows", "text", "note", "below", "unplug", "off", "back", "again", "turned", "page", "own", "stay", "flip", "side", "alone", "over", "secondFocus", "secondCrop", "secondWhole", "rings"} - LEADS
         assert not extra, (n, extra)
         assert not set(refs) & set(done) and len(set(refs)) == len(refs), (n, "part used twice", sorted(set(refs) & set(done)))
         assert set(join) <= loose, (n, "joins parts that are not in a separate group", sorted(set(join)-loose))
@@ -723,6 +724,8 @@ def draw(jobs, plan, parts, sights, known, library, folder, source, routes=None)
         down, rings, focus = bool(step.get("flip")), [], None
         if more:
             view = check_view(library, more[0], more[1], more[2], arrows, [eye, second], search=False)
+            for name in ("rings", "rings2"):
+                view[name] = [*view[name], *step.get("rings", [])]
             rings = view["rings"]
             points = [r[0] for r in rings]+[p for arrow in arrows for p in arrow]
             if new and rings and before and not step.get("turned") and step.get("closeup", True):

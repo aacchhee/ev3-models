@@ -508,25 +508,25 @@
 
 1. Fit the rechargeable battery or 6 AA batteries in the EV3 brick.
 2. Look at the underside. Ports 1 to 4 are at the back.
-3. Push a blue axle pin into each side, round end first. Use the middle hole of the front three.
+3. Push a blue axle pin into each side, round end first. The row nearest the screen has three holes at the front, use the middle one.
 
 **NB**
 
 1. Sett det oppladbare batteriet eller 6 AA-batterier i EV3-klossen.
 2. Se på undersiden. Port 1 til 4 er bak.
-3. Skyv en blå akselpinne inn på hver side, rund ende først. Bruk det midterste av de tre fremste hullene.
+3. Skyv en blå akselpinne inn på hver side, rund ende først. Raden nærmest skjermen har tre hull foran, bruk det midterste.
 
 **RU**
 
 1. Установите в блок EV3 аккумулятор или 6 батареек AA.
 2. Посмотрите снизу. Порты с 1 по 4 сзади.
-3. С каждой стороны вставьте синий штифт с осью круглым концом вперёд в среднее из трёх передних отверстий.
+3. С каждой стороны вставьте синий штифт с осью круглым концом вперёд. В ближнем к экрану ряду спереди три отверстия, вам нужно среднее.
 
 **DE**
 
 1. Setze den Akku oder 6 AA-Batterien in den EV3-Stein ein.
 2. Schau von unten auf den EV3-Stein. Die Anschlüsse 1 bis 4 sind hinten.
-3. Stecke jeden blauen Achsstift mit dem runden Ende zuerst ins mittlere der drei vorderen Seitenlöcher.
+3. Stecke in jede Seite einen blauen Achsstift, das runde Ende zuerst. Die Reihe direkt am Bildschirm hat vorn drei Löcher, nimm das mittlere.
 
 95646c01-15 × 1 43093-1 × 2
 

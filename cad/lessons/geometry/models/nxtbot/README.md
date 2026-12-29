@@ -56,7 +56,7 @@ in `studio/guides/lessons/ev3lessons.yml` from `public.yml`.
 The visibility test includes both faces of a through hole. The wheel in step
 5 has a separate section showing the axle inside. The frame covers the far
 side of the arm holes at step 69 until the arms lift out in step 70.
-In step 66 the axles stick out by three holes, and their inner ends are still
+In step 66 the axles have moved out by two holes, and their inner ends are still
 in the wheels.
 The cable check samples the plug approaches, latch space, charging path,
 turning parts and the movements needed to remove the brick.

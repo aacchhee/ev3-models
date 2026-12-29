@@ -1436,26 +1436,26 @@
 
 **EN**
 
-1. Plug a 25 cm cable into the colour sensor.
-2. Then plug another 25 cm cable into the ultrasonic sensor.
+1. Plug a 25 cm cable into the colour sensor, latch to the front (close-up 1, seen from the front).
+2. Then plug another 25 cm cable into the ultrasonic sensor, latch up.
 3. Lay both backwards between the motors, the colour sensor cable underneath.
 
 **NB**
 
-1. Sett en 25 cm kabel i fargesensoren.
-2. Sett så en 25 cm kabel til i ultralydsensoren.
+1. Sett en 25 cm kabel i fargesensoren med låsen forover (nærbilde 1, sett forfra).
+2. Sett så en 25 cm kabel til i ultralydsensoren med låsen opp.
 3. Legg begge bakover mellom motorene, med kabelen fra fargesensoren nederst.
 
 **RU**
 
-1. Подключите кабель 25 см к датчику цвета.
-2. Затем подключите второй кабель 25 см к ультразвуковому датчику.
+1. Подключите кабель 25 см к датчику цвета защёлкой вперёд (крупный план 1, вид спереди).
+2. Затем подключите второй кабель 25 см к ультразвуковому датчику защёлкой вверх.
 3. Проложите оба назад между моторами, кабель датчика цвета снизу.
 
 **DE**
 
-1. Stecke ein 25-cm-Kabel in den Farbsensor.
-2. Stecke dann ein zweites 25-cm-Kabel in den Ultraschallsensor.
+1. Stecke ein 25-cm-Kabel mit der Rastnase nach vorn in den Farbsensor (Detail 1, von vorn gesehen).
+2. Stecke dann ein zweites 25-cm-Kabel mit der Rastnase nach oben in den Ultraschallsensor.
 3. Lege beide zwischen den Motoren nach hinten, das Kabel des Farbsensors unten.
 
 11145-0 × 2
@@ -1626,21 +1626,25 @@
 
 1. Switch off the EV3. Press the latches and pull all four plugs out of the EV3.
 2. Leave the other ends in place. Lay the motor cables over the towers.
+3. Close-up 1 shows ports B and C from the front.
 
 **NB**
 
 1. Slå av EV3-klossen. Trykk inn låsene og trekk alle fire pluggene ut av klossen.
 2. La de andre endene sitte. Legg motorkablene over tårnene.
+3. Nærbilde 1 viser port B og C forfra.
 
 **RU**
 
 1. Выключите EV3. Нажмите на защёлки и выньте все четыре штекера из блока.
 2. Оставьте другие концы на месте. Положите кабели моторов поверх стоек.
+3. На крупном плане 1 порты B и C показаны спереди.
 
 **DE**
 
 1. Schalte den EV3 aus. Drücke die Rastnasen und ziehe alle vier Stecker aus dem EV3.
 2. Lass die anderen Enden stecken. Lege die Motorkabel über die Türme.
+3. Detail 1 zeigt die Anschlüsse B und C von vorn.
 
 
 
@@ -1750,25 +1754,25 @@
 
 **EN**
 
-1. Plug the left motor into B and the right motor into C, latches up.
+1. Plug the left motor into B and the right motor into C, latches up (close-up 1, seen from the front).
 2. Plug the colour sensor into 3 and the ultrasonic sensor into 4, latches up.
 3. Keep the cables clear of the gears, tyres and charging socket.
 
 **NB**
 
-1. Koble venstre motor til B og høyre til C, med låsene opp.
+1. Koble venstre motor til B og høyre til C, med låsene opp (nærbilde 1, sett forfra).
 2. Koble fargesensoren til 3 og ultralydsensoren til 4, med låsene opp.
 3. Hold kablene unna tannhjul, dekk og ladekontakt.
 
 **RU**
 
-1. Подключите левый мотор к B, правый к C, защёлками вверх.
+1. Подключите левый мотор к B, правый к C, защёлками вверх (крупный план 1, вид спереди).
 2. Подключите датчик цвета к порту 3, ультразвуковой к порту 4, защёлками вверх.
 3. Кабели не должны касаться шестерён и шин или закрывать гнездо зарядки.
 
 **DE**
 
-1. Schließe den linken Motor an B und den rechten an C an, die Rastnasen nach oben.
+1. Schließe den linken Motor an B und den rechten an C an, die Rastnasen nach oben (Detail 1, von vorn gesehen).
 2. Schließe den Farbsensor an 3 und den Ultraschallsensor an 4 an, die Rastnasen nach oben.
 3. Halte die Kabel von Zahnrädern, Reifen und Ladebuchse fern.
 

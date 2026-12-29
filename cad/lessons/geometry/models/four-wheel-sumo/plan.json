@@ -3113,23 +3113,23 @@
    ],
    "text": [
     [
-     "Plug a 25 cm cable into the colour sensor.",
-     "Then plug another 25 cm cable into the ultrasonic sensor.",
+     "Plug a 25 cm cable into the colour sensor, latch to the front (close-up 1, seen from the front).",
+     "Then plug another 25 cm cable into the ultrasonic sensor, latch up.",
      "Lay both backwards between the motors, the colour sensor cable underneath."
     ],
     [
-     "Sett en 25 cm kabel i fargesensoren.",
-     "Sett så en 25 cm kabel til i ultralydsensoren.",
+     "Sett en 25 cm kabel i fargesensoren med låsen forover (nærbilde 1, sett forfra).",
+     "Sett så en 25 cm kabel til i ultralydsensoren med låsen opp.",
      "Legg begge bakover mellom motorene, med kabelen fra fargesensoren nederst."
     ],
     [
-     "Подключите кабель 25 см к датчику цвета.",
-     "Затем подключите второй кабель 25 см к ультразвуковому датчику.",
+     "Подключите кабель 25 см к датчику цвета защёлкой вперёд (крупный план 1, вид спереди).",
+     "Затем подключите второй кабель 25 см к ультразвуковому датчику защёлкой вверх.",
      "Проложите оба назад между моторами, кабель датчика цвета снизу."
     ],
     [
-     "Stecke ein 25-cm-Kabel in den Farbsensor.",
-     "Stecke dann ein zweites 25-cm-Kabel in den Ultraschallsensor.",
+     "Stecke ein 25-cm-Kabel mit der Rastnase nach vorn in den Farbsensor (Detail 1, von vorn gesehen).",
+     "Stecke dann ein zweites 25-cm-Kabel mit der Rastnase nach oben in den Ultraschallsensor.",
      "Lege beide zwischen den Motoren nach hinten, das Kabel des Farbsensors unten."
     ]
    ],
@@ -3583,19 +3583,23 @@
    "text": [
     [
      "Switch off the EV3. Press the latches and pull all four plugs out of the EV3.",
-     "Leave the other ends in place. Lay the motor cables over the towers."
+     "Leave the other ends in place. Lay the motor cables over the towers.",
+     "Close-up 1 shows ports B and C from the front."
     ],
     [
      "Slå av EV3-klossen. Trykk inn låsene og trekk alle fire pluggene ut av klossen.",
-     "La de andre endene sitte. Legg motorkablene over tårnene."
+     "La de andre endene sitte. Legg motorkablene over tårnene.",
+     "Nærbilde 1 viser port B og C forfra."
     ],
     [
      "Выключите EV3. Нажмите на защёлки и выньте все четыре штекера из блока.",
-     "Оставьте другие концы на месте. Положите кабели моторов поверх стоек."
+     "Оставьте другие концы на месте. Положите кабели моторов поверх стоек.",
+     "На крупном плане 1 порты B и C показаны спереди."
     ],
     [
      "Schalte den EV3 aus. Drücke die Rastnasen und ziehe alle vier Stecker aus dem EV3.",
-     "Lass die anderen Enden stecken. Lege die Motorkabel über die Türme."
+     "Lass die anderen Enden stecken. Lege die Motorkabel über die Türme.",
+     "Detail 1 zeigt die Anschlüsse B und C von vorn."
     ]
    ]
   },
@@ -4179,22 +4183,22 @@
    },
    "text": [
     [
-     "Plug the left motor into B and the right motor into C, latches up.",
+     "Plug the left motor into B and the right motor into C, latches up (close-up 1, seen from the front).",
      "Plug the colour sensor into 3 and the ultrasonic sensor into 4, latches up.",
      "Keep the cables clear of the gears, tyres and charging socket."
     ],
     [
-     "Koble venstre motor til B og høyre til C, med låsene opp.",
+     "Koble venstre motor til B og høyre til C, med låsene opp (nærbilde 1, sett forfra).",
      "Koble fargesensoren til 3 og ultralydsensoren til 4, med låsene opp.",
      "Hold kablene unna tannhjul, dekk og ladekontakt."
     ],
     [
-     "Подключите левый мотор к B, правый к C, защёлками вверх.",
+     "Подключите левый мотор к B, правый к C, защёлками вверх (крупный план 1, вид спереди).",
      "Подключите датчик цвета к порту 3, ультразвуковой к порту 4, защёлками вверх.",
      "Кабели не должны касаться шестерён и шин или закрывать гнездо зарядки."
     ],
     [
-     "Schließe den linken Motor an B und den rechten an C an, die Rastnasen nach oben.",
+     "Schließe den linken Motor an B und den rechten an C an, die Rastnasen nach oben (Detail 1, von vorn gesehen).",
      "Schließe den Farbsensor an 3 und den Ultraschallsensor an 4 an, die Rastnasen nach oben.",
      "Halte die Kabel von Zahnrädern, Reifen und Ladebuchse fern."
     ]

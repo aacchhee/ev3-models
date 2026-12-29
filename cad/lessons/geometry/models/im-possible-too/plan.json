@@ -505,10 +505,10 @@
      "Skyv en grå bøssing helt inn til bjelken på hver lang aksling."
     ],
     [
-     "На каждой длинной оси сдвиньте серую втулку до балки."
+     "На каждую длинную ось наденьте серую втулку вплотную к балке."
     ],
     [
-     "Schiebe auf jeder langen Achse eine graue Buchse bis zum Balken."
+     "Schiebe auf jede lange Achse eine graue Buchse, bis an den Balken."
     ]
    ],
    "detail": {
@@ -3856,22 +3856,22 @@
     [
      "Slide the black pin with a hole across onto the axle, up to the straight connector.",
      "Turn it so that it points the same way as the round hole in the straight connector.",
-     "Do this on both bars."
+     "Do this on both bars. No such pin? Use a grey bush (3713). By calculation, the bar also holds with its two other black pins."
     ],
     [
      "Skyv den svarte pinnen med tverrhull inn på akslingen, helt inn til den rette koblingen.",
      "Vri den slik at den peker samme vei som det runde hullet i den rette koblingen.",
-     "Gjør dette på begge stengene."
+     "Gjør dette på begge stengene. Har du ikke pinnen, bruk en grå bøssing (3713). Etter beregningen holder stangen også med de to andre svarte pinnene."
     ],
     [
      "Наденьте на ось чёрный штифт с поперечным отверстием вплотную к прямому соединителю.",
      "Поверните его так, чтобы он смотрел туда же, куда круглое отверстие прямого соединителя.",
-     "Сделайте так на обеих планках."
+     "Сделайте так на обеих планках. Нет такого штифта? Возьмите серую втулку (3713). По расчёту планка держится и на двух других чёрных штифтах."
     ],
     [
      "Schiebe den schwarzen Stift mit Querloch auf die Achse, bis an den geraden Verbinder.",
      "Drehe ihn so, dass er in dieselbe Richtung zeigt wie das runde Loch im geraden Verbinder.",
-     "Mache das an beiden Stangen."
+     "Mache das an beiden Stangen. Kein solcher Stift da? Nimm eine graue Buchse (3713). Nach der Berechnung hält die Stange auch mit den zwei anderen schwarzen Stiften."
     ]
    ]
   },

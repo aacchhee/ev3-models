@@ -524,11 +524,11 @@ Page 11 of the author's guide.
 
 **RU**
 
-1. На каждой длинной оси сдвиньте серую втулку до балки.
+1. На каждую длинную ось наденьте серую втулку вплотную к балке.
 
 **DE**
 
-1. Schiebe auf jeder langen Achse eine graue Buchse bis zum Balken.
+1. Schiebe auf jede lange Achse eine graue Buchse, bis an den Balken.
 
 Page 12 of the author's guide.
 
@@ -1912,25 +1912,25 @@ Page 45 of the author's guide.
 
 1. Slide the black pin with a hole across onto the axle, up to the straight connector.
 2. Turn it so that it points the same way as the round hole in the straight connector.
-3. Do this on both bars.
+3. Do this on both bars. No such pin? Use a grey bush (3713). By calculation, the bar also holds with its two other black pins.
 
 **NB**
 
 1. Skyv den svarte pinnen med tverrhull inn på akslingen, helt inn til den rette koblingen.
 2. Vri den slik at den peker samme vei som det runde hullet i den rette koblingen.
-3. Gjør dette på begge stengene.
+3. Gjør dette på begge stengene. Har du ikke pinnen, bruk en grå bøssing (3713). Etter beregningen holder stangen også med de to andre svarte pinnene.
 
 **RU**
 
 1. Наденьте на ось чёрный штифт с поперечным отверстием вплотную к прямому соединителю.
 2. Поверните его так, чтобы он смотрел туда же, куда круглое отверстие прямого соединителя.
-3. Сделайте так на обеих планках.
+3. Сделайте так на обеих планках. Нет такого штифта? Возьмите серую втулку (3713). По расчёту планка держится и на двух других чёрных штифтах.
 
 **DE**
 
 1. Schiebe den schwarzen Stift mit Querloch auf die Achse, bis an den geraden Verbinder.
 2. Drehe ihn so, dass er in dieselbe Richtung zeigt wie das runde Loch im geraden Verbinder.
-3. Mache das an beiden Stangen.
+3. Mache das an beiden Stangen. Kein solcher Stift da? Nimm eine graue Buchse (3713). Nach der Berechnung hält die Stange auch mit den zwei anderen schwarzen Stiften.
 
 Page 46 of the author's guide.
 

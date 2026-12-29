@@ -1707,26 +1707,26 @@
 **EN**
 
 1. Switch off the EV3 brick. Take a grey 3-hole axle from the set.
-2. Reach between the orange hubs from below. Push the grey axle into each hub until the black one sticks out.
-3. Pull out the black axle. Then take the grey axle out again.
+2. Reach between the orange hubs from below. Push the grey axle two holes deep into each hub, so that you can still hold its end.
+3. The black axle now sticks out of the wheel. Pull it out, then take the grey axle out again.
 
 **NB**
 
 1. Slå av EV3-klossen. Ta en grå aksling på 3 hull fra settet.
-2. Stikk hånden inn mellom de oransje navene nedenfra. Skyv den grå akslingen inn i hvert nav til den svarte stikker ut.
-3. Trekk ut den svarte akslingen. Ta så ut den grå akslingen igjen.
+2. Stikk hånden inn mellom de oransje navene nedenfra. Skyv den grå akslingen to hull inn i hvert nav, så du fortsatt kan holde i enden.
+3. Nå stikker den svarte akslingen ut av hjulet. Trekk den ut, og ta så ut den grå igjen.
 
 **RU**
 
 1. Выключите блок EV3. Возьмите из набора серую ось длиной 3 отверстия.
-2. Просуньте руку снизу между оранжевыми ступицами. Вставляйте серую ось в каждую ступицу, пока чёрная не выйдет наружу.
-3. Вытащите чёрную ось. Затем выньте серую ось.
+2. Просуньте руку снизу между оранжевыми ступицами. Вставляйте серую ось в каждую ступицу на два отверстия, чтобы её конец можно было держать.
+3. Чёрная ось теперь выступает из колеса. Вытащите её, затем выньте серую ось.
 
 **DE**
 
 1. Schalte den EV3-Stein aus. Nimm eine graue 3er-Achse aus dem Set.
-2. Greife von unten zwischen die orangefarbenen Naben. Schiebe die graue Achse in jede Nabe, bis die schwarze herausragt.
-3. Ziehe die schwarze Achse heraus. Nimm dann die graue Achse wieder heraus.
+2. Greife von unten zwischen die orangefarbenen Naben. Schiebe die graue Achse zwei Löcher tief in jede Nabe, sodass du ihr Ende noch halten kannst.
+3. Die schwarze Achse ragt nun aus dem Rad. Ziehe sie heraus und nimm dann die graue wieder heraus.
 
 
 

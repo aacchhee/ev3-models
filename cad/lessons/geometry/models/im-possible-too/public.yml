@@ -73,7 +73,7 @@
           page: 12
           tray: 3713-71:4
           hint: fromFront
-          text: ["Slide a grey bush up to the beam on each long axle.", "Skyv en grå bøssing helt inn til bjelken på hver lang aksling.", "На каждой длинной оси сдвиньте серую втулку до балки.", "Schiebe auf jeder langen Achse eine graue Buchse bis zum Balken."]
+          text: ["Slide a grey bush up to the beam on each long axle.", "Skyv en grå bøssing helt inn til bjelken på hver lang aksling.", "На каждую длинную ось наденьте серую втулку вплотную к балке.", "Schiebe auf jede lange Achse eine graue Buchse, bis an den Balken."]
         - plate: im-possible-too-step-15
           page: 13
           tray: 32524-71:1
@@ -310,7 +310,7 @@
           page: 46
           tray: 15100-0:2
           hint: moduleView
-          text: ["Slide the black pin with a hole across onto the axle, up to the straight connector.\nTurn it so that it points the same way as the round hole in the straight connector.\nDo this on both bars.", "Skyv den svarte pinnen med tverrhull inn på akslingen, helt inn til den rette koblingen.\nVri den slik at den peker samme vei som det runde hullet i den rette koblingen.\nGjør dette på begge stengene.", "Наденьте на ось чёрный штифт с поперечным отверстием вплотную к прямому соединителю.\nПоверните его так, чтобы он смотрел туда же, куда круглое отверстие прямого соединителя.\nСделайте так на обеих планках.", "Schiebe den schwarzen Stift mit Querloch auf die Achse, bis an den geraden Verbinder.\nDrehe ihn so, dass er in dieselbe Richtung zeigt wie das runde Loch im geraden Verbinder.\nMache das an beiden Stangen."]
+          text: ["Slide the black pin with a hole across onto the axle, up to the straight connector.\nTurn it so that it points the same way as the round hole in the straight connector.\nDo this on both bars. No such pin? Use a grey bush (3713). By calculation, the bar also holds with its two other black pins.", "Skyv den svarte pinnen med tverrhull inn på akslingen, helt inn til den rette koblingen.\nVri den slik at den peker samme vei som det runde hullet i den rette koblingen.\nGjør dette på begge stengene. Har du ikke pinnen, bruk en grå bøssing (3713). Etter beregningen holder stangen også med de to andre svarte pinnene.", "Наденьте на ось чёрный штифт с поперечным отверстием вплотную к прямому соединителю.\nПоверните его так, чтобы он смотрел туда же, куда круглое отверстие прямого соединителя.\nСделайте так на обеих планках. Нет такого штифта? Возьмите серую втулку (3713). По расчёту планка держится и на двух других чёрных штифтах.", "Schiebe den schwarzen Stift mit Querloch auf die Achse, bis an den geraden Verbinder.\nDrehe ihn so, dass er in dieselbe Richtung zeigt wie das runde Loch im geraden Verbinder.\nMache das an beiden Stangen. Kein solcher Stift da? Nimm eine graue Buchse (3713). Nach der Berechnung hält die Stange auch mit den zwei anderen schwarzen Stiften."]
         - plate: im-possible-too-step-61
           page: 47
           tray: 32034-0:2
