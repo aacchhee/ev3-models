@@ -422,7 +422,7 @@ Teste den Schieber zuerst ohne Süßigkeiten. Drehe die Kurbel nie ganz herum.
 
 **RU**
 
-1. Вставьте в основу конец оси 7L у первой балки.
+1. Вставьте в основание конец оси 7L у первой балки.
 2. До шага 28 держите мотор под углом.
 
 **DE**
@@ -624,7 +624,7 @@ Teste den Schieber zuerst ohne Süßigkeiten. Drehe die Kurbel nie ganz herum.
 
 **NB**
 
-1. Før den andre 7L-akselen gjennom basen og de to røde motorfestene.
+1. Før den andre 7L-akselen gjennom basen og de to røde klossene på motoren.
 
 **RU**
 
@@ -644,7 +644,7 @@ Teste den Schieber zuerst ohne Süßigkeiten. Drehe die Kurbel nie ganz herum.
 
 **NB**
 
-1. Tre dobbeltbøyen på begge akslene og den svarte og den blå pinnen.
+1. Tre den dobbeltbøyde bjelken på begge akslene og den svarte og den blå pinnen.
 
 **RU**
 
@@ -1428,11 +1428,11 @@ Teste den Schieber zuerst ohne Süßigkeiten. Drehe die Kurbel nie ganz herum.
 
 **NB**
 
-1. Legg glidestykket i den åpne føringen med røde hylser bort fra motoren.
+1. Legg sleiden i den åpne føringen med røde hylser bort fra motoren.
 
 **RU**
 
-1. Опустите ползун в открытую направляющую красными втулками от мотора.
+1. Опустите ползунок в открытую направляющую красными втулками от мотора.
 
 **DE**
 
@@ -1566,13 +1566,13 @@ Teste den Schieber zuerst ohne Süßigkeiten. Drehe die Kurbel nie ganz herum.
 
 **NB**
 
-1. Legg akselen med klossene over glidestykket.
+1. Legg akselen med klossene over sleiden.
 2. Fest den ene enden øverst i første T.
 3. Hold klossene parallelle.
 
 **RU**
 
-1. Уложите ось поперёк ползуна.
+1. Уложите ось поперёк ползунка.
 2. Вставьте один конец в первую Т-балку сверху.
 3. Оставьте блоки параллельными.
 
@@ -1662,12 +1662,12 @@ Teste den Schieber zuerst ohne Süßigkeiten. Drehe die Kurbel nie ganz herum.
 **NB**
 
 1. Sett stopperen på de andre blå og svarte endene.
-2. Vend den røde hylsen mot sporet for glidestykket.
+2. Vend den røde hylsen mot sporet for sleiden.
 
 **RU**
 
 1. Посадите упор на оставшиеся синий и чёрный концы.
-2. Направьте красную втулку к каналу ползуна.
+2. Направьте красную втулку к каналу ползунка.
 
 **DE**
 
@@ -1866,7 +1866,7 @@ Teste den Schieber zuerst ohne Süßigkeiten. Drehe die Kurbel nie ganz herum.
 
 **RU**
 
-1. Вставьте шаровые штифты по одному изнутри рамки.
+1. Вставьте шаровые штифты по одному изнутри рамы.
 2. Шарики смотрят друг на друга. На каждом рисунке добавьте один штифт.
 
 **DE**
@@ -1892,7 +1892,7 @@ Teste den Schieber zuerst ohne Süßigkeiten. Drehe die Kurbel nie ganz herum.
 
 **RU**
 
-1. Вставьте круглый конец синего штифта с осью в рамку.
+1. Вставьте круглый конец синего штифта с осью в раму.
 2. Наденьте красный блок на крестовый конец.
 3. Вставьте ось 6L вровень с дальней стороной блока.
 
@@ -2068,7 +2068,7 @@ Teste den Schieber zuerst ohne Süßigkeiten. Drehe die Kurbel nie ganz herum.
 
 **NB**
 
-1. Fest mellomstykket til nedre 15L-bjelke med én blå ende.
+1. Fest avstandsstykket til nedre 15L-bjelke med én blå ende.
 
 **RU**
 
@@ -2114,7 +2114,7 @@ Teste den Schieber zuerst ohne Süßigkeiten. Drehe die Kurbel nie ganz herum.
 
 **RU**
 
-1. Соберите вторую стойку отдельно.
+1. Соберите вторую рейку отдельно.
 2. Вставьте два чёрных штифта в балку 15L.
 
 **DE**
@@ -2136,7 +2136,7 @@ Teste den Schieber zuerst ohne Süßigkeiten. Drehe die Kurbel nie ganz herum.
 
 **RU**
 
-1. Присоедините вторую балку 15L, как на первой стойке.
+1. Присоедините вторую балку 15L, как на первой рейке.
 
 **DE**
 
@@ -2456,7 +2456,7 @@ Teste den Schieber zuerst ohne Süßigkeiten. Drehe die Kurbel nie ganz herum.
 **DE**
 
 1. Schiebe den kleinen oberen Block auf die freie 6L-Achse.
-2. Richte das untere Winkelstück an den Turmlöchern aus.
+2. Richte den unteren Winkelbalken an den Turmlöchern aus.
 
 ### 109 / 170
 
@@ -2470,7 +2470,7 @@ Teste den Schieber zuerst ohne Süßigkeiten. Drehe die Kurbel nie ganz herum.
 
 **NB**
 
-1. Før en ny 8L-stoppaksel utenfra gjennom nedre vinkelbjelke og tårnet inn i rødt mellomstykke.
+1. Før en ny 8L-stoppaksel utenfra gjennom nedre vinkelbjelke og tårnet inn i det røde avstandsstykket.
 2. La spissen nå den andre siden av den røde klossen.
 3. La det være ca. 8 mm under akselhodet.
 
@@ -2482,7 +2482,7 @@ Teste den Schieber zuerst ohne Süßigkeiten. Drehe die Kurbel nie ganz herum.
 
 **DE**
 
-1. Schiebe eine weitere 8L-Anschlagachse von außen durch Winkelstück und Turm in den roten Abstandhalter.
+1. Schiebe eine weitere 8L-Anschlagachse von außen durch Winkelbalken und Turm in den roten Abstandhalter.
 2. Schiebe die Spitze bis zur Rückseite des roten Blocks.
 3. Lass etwa 8 mm unter dem Achskopf frei.
 
@@ -2502,7 +2502,7 @@ Teste den Schieber zuerst ohne Süßigkeiten. Drehe die Kurbel nie ganz herum.
 
 **RU**
 
-1. Обе полувтулки наденьте на верхнюю ось 6L.
+1. Наденьте обе жёлтые полувтулки на верхнюю ось 6L.
 2. Совместите край наружной втулки с торцом оси.
 
 **DE**
@@ -2735,7 +2735,7 @@ Teste den Schieber zuerst ohne Süßigkeiten. Drehe die Kurbel nie ganz herum.
 **DE**
 
 1. Setze die zweite Stütze auf die andere obere 6L-Achse.
-2. Richte den unteren Winkel am Turm aus.
+2. Richte den unteren Winkelbalken am Turm aus.
 3. Beide langen Stützachsen zeigen in dieselbe Richtung.
 
 ### 121 / 170
@@ -2782,7 +2782,7 @@ Teste den Schieber zuerst ohne Süßigkeiten. Drehe die Kurbel nie ganz herum.
 
 **RU**
 
-1. Закрепите вторую верхнюю ось 6L двумя полувтулками.
+1. Закрепите вторую верхнюю ось 6L двумя жёлтыми полувтулками.
 2. Совместите край наружной втулки с торцом оси.
 
 **DE**
@@ -2830,12 +2830,12 @@ Teste den Schieber zuerst ohne Süßigkeiten. Drehe die Kurbel nie ganz herum.
 
 **RU**
 
-1. Прикрепите балку 2L штифтом ко второму блоку.
+1. Прикрепите балку 2L штифтом ко второму блоку и наденьте их на ось.
 2. Оставьте свободными примерно два деления оси до шага 137.
 
 **DE**
 
-1. Verbinde 2L-Balken und zweiten Block mit dem Stift.
+1. Verbinde 2L-Balken und zweiten Block mit dem Stift und schiebe beides auf die Achse.
 2. Lass bis Schritt 137 etwa zwei Lochbreiten der Achse frei.
 
 ### 125 / 170
@@ -3387,7 +3387,7 @@ Teste den Schieber zuerst ohne Süßigkeiten. Drehe die Kurbel nie ganz herum.
 
 **DE**
 
-1. Baue die Stütze separat.
+1. Baue den Pfosten separat.
 2. Stecke die blauen Achsstifte am Knick mit den runden Enden voran ein.
 
 ### 148 / 170
@@ -3709,25 +3709,25 @@ Teste den Schieber zuerst ohne Süßigkeiten. Drehe die Kurbel nie ganz herum.
 **EN**
 
 1. Align the 9L axle with both base holes and the long blue pin with the frame.
-2. Seat the cross end of the blue pin from step 2 in the hollow red stop bush.
+2. Seat the cross end of the blue pin from step 2 in the hollow end of the red stop pin.
 3. Keep the cable clear.
 
 **NB**
 
 1. Rett 9L-akselen mot begge basehullene og lang blå pinne mot rammen.
-2. Sett blå akselende fra trinn 2 inn i den hule røde stopphylsen.
+2. Sett blå akselende fra trinn 2 inn i den hule enden av den røde stoppepinnen.
 3. Hold kabelen fri.
 
 **RU**
 
 1. Совместите ось 9L с двумя отверстиями основания, а длинный синий штифт с рамой.
-2. Введите крестовый конец синего штифта из шага 2 в полую красную втулку.
+2. Введите крестовый конец синего штифта из шага 2 в полый конец красного штифта с упором.
 3. Освободите кабель.
 
 **DE**
 
 1. Richte die 9L-Achse an beiden Basislöchern und den langen blauen Stift am Rahmen aus.
-2. Stecke das blaue Achsende aus Schritt 2 in die hohle rote Anschlagbuchse.
+2. Stecke das blaue Achsende aus Schritt 2 in das hohle Ende des roten Anschlagstifts.
 3. Halte das Kabel frei.
 
 ### 162 / 170
@@ -3736,12 +3736,12 @@ Teste den Schieber zuerst ohne Süßigkeiten. Drehe die Kurbel nie ganz herum.
 
 **EN**
 
-1. Fit the rechargeable pack or six AA cells first.
+1. Fit the rechargeable battery or six AA cells first.
 2. Press the EV3 onto two black pins and one blue pin.
 
 **NB**
 
-1. Sett inn batteripakken eller seks AA-batterier først.
+1. Sett inn det oppladbare batteriet eller seks AA-batterier først.
 2. Trykk EV3 på to svarte pinner og én blå.
 
 **RU**
@@ -3859,7 +3859,7 @@ Teste den Schieber zuerst ohne Süßigkeiten. Drehe die Kurbel nie ganz herum.
 **NB**
 
 1. Slå av EV3.
-2. Før en 25 cm-kabel fra motoren over sokkelen til D.
+2. Før en 25 cm-kabel fra motoren over basen til D.
 3. Hold den unna sveiven.
 
 **RU**
@@ -3871,7 +3871,7 @@ Teste den Schieber zuerst ohne Süßigkeiten. Drehe die Kurbel nie ganz herum.
 **DE**
 
 1. Schalte den EV3 aus.
-2. Verbinde den Motor über dem Sockel mit einem 25-cm-Kabel mit D.
+2. Verbinde den Motor über der Basis mit einem 25-cm-Kabel mit D.
 3. Halte es von der Kurbel fern.
 
 ### 168 / 170
@@ -3908,7 +3908,7 @@ Teste den Schieber zuerst ohne Süßigkeiten. Drehe die Kurbel nie ganz herum.
 
 **EN**
 
-1. Run the colour sensor lead outside the frame to port 4.
+1. Run the colour sensor cable outside the frame to port 4.
 2. Keep the coin slot clear.
 
 **NB**
@@ -3919,7 +3919,7 @@ Teste den Schieber zuerst ohne Süßigkeiten. Drehe die Kurbel nie ganz herum.
 **RU**
 
 1. Проведите кабель датчика цвета снаружи рамы к порту 4.
-2. Оставьте щель для монеты свободной.
+2. Оставьте прорезь для монет свободной.
 
 **DE**
 

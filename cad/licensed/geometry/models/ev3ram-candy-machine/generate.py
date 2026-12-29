@@ -161,7 +161,7 @@ def pegs(design):
 
 PLACED = 0  # The first rows of a step are parts from earlier steps.
 # Here a hole or a pin end would cover an arrowhead, so the plan places the arrows in the open gaps.
-OPEN_GAPS = {'fit-1', 'fit-108', 'fit-229', 'fit-238', 'fit-247', 'fit-268', 'fit-277'}
+OPEN_GAPS = {'fit-1', 'fit-4', 'fit-20', 'fit-30', 'fit-108', 'fit-136', 'fit-209', 'fit-229', 'fit-238', 'fit-247', 'fit-256', 'fit-268', 'fit-277'}
 PLANNED = False
 
 
@@ -201,6 +201,18 @@ def joints(library, rows, loose=pull.joints):
 pull.joints = joints
 
 
+def one_way(library, rows, way, arrows):
+    """Where a loose pin goes into a loose beam, keep only the arrow from the pin to the hole."""
+    tips = [end + way[i] for i, k, _, ends, _ in joints(library, rows) if way[i].any() and way[k].any() for end in ends]
+    kept = []
+    for n, arrow in enumerate(arrows):
+        a, b = np.array(arrow, float)
+        back = any(np.allclose([a, b], other[::-1], atol=5) for m, other in enumerate(arrows) if m != n)
+        if not back or any(np.linalg.norm(a - tip) < 5 for tip in tips):
+            kept.append(arrow)
+    return kept
+
+
 def pulled(library, rows, moves, shifted=pull.pull):
     """Aim arrows only at holes and pins that a moving part really joins, not at others on the same line."""
     way = np.zeros((len(rows), 3))
@@ -219,7 +231,7 @@ def pulled(library, rows, moves, shifted=pull.pull):
             direction = np.reshape(rows[-1][3], (3, 3))[:, 0]
             return rows, [[(point - 14*direction).tolist(), point.tolist()]]
         moved, arrows = shifted(library, rows, moves)
-        return moved, [] if PLANNED else arrows
+        return moved, [] if PLANNED else one_way(library, rows, way, arrows)
     finally:
         pull.joints = joints
 
@@ -353,20 +365,40 @@ def socket_panel(image, key):
 
 
 def stop_panel(image):
-    """Paired stops at home, looking straight down the two axles."""
+    """Paired stops at home, looking straight down the two axles.
+
+    The small L-beam in front hides the bush behind it, so it is drawn as a faint shape only.
+    """
     result, top = beneath(image, 390)
     for j, ids in enumerate(((110, 132), (120, 124))):
         eye = [0, 0, -1 if not j else 1]
-        centre = np.mean([parts[i][2][:3,3] for i in ids], axis=0)
-        x, y = (draw.camera(eye)@centre)[:2]
-        scale = 10
-        context = [(*parts[i], i in ids) for i in ([108,109,123,125] if not j else [118,119,123,131]) + list(ids)]
-        pixels, _ = draw.raster(context, eye, 680, 390,
-                                (x-340/scale, y-195/scale, scale), 2)
+        ends = np.array([(draw.camera(eye)@parts[i][2][:3, 3])[:2] for i in ids])
+        scale, middle = 10, np.array([340, 225])
+        origin = ends.mean(0) - middle/scale
+        cover, behind = ([108], [109, 123, 125]) if not j else ([118], [119, 123, 131])
+        views = [draw.raster([(*parts[i], i in ids) for i in [*hidden, *behind, *ids]], eye, 680, 390, (*origin, scale), 2)[0]
+                 for hidden in ([], cover)]
+        picture = Image.fromarray((.8*views[0] + .2*views[1]).astype('uint8'))
+        gap(ImageDraw.Draw(picture), (ends - origin)*scale, 9*scale)
         left = 24+j*735
-        result.paste(Image.fromarray(pixels.astype('uint8')), (left, top))
+        result.paste(picture, (left, top))
         ImageDraw.Draw(result).rounded_rectangle((left, top, left+680, top+390), 12, outline=draw.GREEN, width=5)
     return result
+
+
+def gap(pen, centres, radius):
+    """Mark the distance between two round parts above them."""
+    along = (centres[1]-centres[0]) / np.linalg.norm(centres[1]-centres[0])
+    up = np.array([along[1], -along[0]])
+    if up[1] > 0:
+        up = -up
+    edges = centres[0] + radius*along, centres[1] - radius*along
+    for edge, way in zip(edges, (-along, along), strict=True):
+        pen.line([tuple(edge - 25*up), tuple(edge + 135*up)], fill=draw.GREEN, width=4)
+        tip = edge + 115*up
+        pen.line([tuple(tip + 20*way), tuple(tip + 75*way)], fill=draw.GREEN, width=8)
+        pen.polygon([tuple(tip), tuple(tip + 30*way + 13*up), tuple(tip + 30*way - 13*up)], fill=draw.GREEN)
+    pen.text(tuple(np.mean(edges, 0) + 165*up), '1 mm', font=draw.F(35), fill=draw.GREEN, anchor='mm')
 
 
 INNER_HOLES = {'fit-261': [260, 262, 261], 'fit-265': [260, 261], 'fit-272': [270, 269, 271],
@@ -445,9 +477,13 @@ def wiring(step):
     plate = Image.new('RGB',(1490,1500),'white')
     plate.paste(image,(0,0))
     label = ImageDraw.Draw(plate)
-    label.rounded_rectangle((28,24,315,104),16,fill=colour)
-    label.text((172,64),f"1 × {route['cm']} cm",font=draw.F(38),fill='white',anchor='mm')
-    for j,(i,pose) in enumerate(zip((route['from'],307),lead.ends(route,parts))):
+    ends = [*zip((route['from'],307),lead.ends(route,parts))]
+    if step.get('cables'):
+        label.rounded_rectangle((28,24,315,104),16,fill=colour)
+        label.text((172,64),f"1 × {route['cm']} cm",font=draw.F(38),fill='white',anchor='mm')
+    else:
+        ends = ends[1:]  # An earlier step took this cable and plugged in the other end.
+    for j,(i,pose) in enumerate(ends):
         axis,latch = pose[:3,2],pose[:3,1]
         # Show the real keyed plug just before seating. The large view shows the seated ends.
         eye = .55*axis-.95*pose[:3,0]+.8*latch
@@ -459,7 +495,7 @@ def wiring(step):
         context = [(*parts[i],False)]
         pixels,_ = draw.raster(context+[free],eye,700,330,
                                  (x-350/scale,y-165/scale,scale),2)
-        left = 25+j*740
+        left = 25+j*740 if len(ends) > 1 else 395
         plate.paste(Image.fromarray(pixels.astype('uint8')),(left,1140))
         label.rounded_rectangle((left,1140,left+700,1470),10,outline=colour,width=5)
         label.rounded_rectangle((left+10,1150,left+82,1222),10,fill=colour)
