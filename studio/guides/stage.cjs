@@ -178,12 +178,14 @@ module.exports = function stage(dist) {
   for (const id of versions) assert.ok(translated(variants[id]?.name) && (!variants[id].about || translated(variants[id].about)),id);
   assert.equal(Object.keys(variants).length,versions.length);
   // Bundle the small reference pictures so even a single offline guide can identify its parts.
-  const stock=JSON.parse(get('part-inventory.json')).sets;
+  // The set lists may give an equivalent part another number, for example 59426 for 32209.
+  const {sets:stock,same}=JSON.parse(get('part-inventory.json')), design=number=>same[number] || number;
+  const holds=(kit,number)=>Object.entries(stock[kit]).some(([part,count])=>count>0 && design(part)===design(number));
   const partCards={}, partAliases={'20896':'55981'};
   for (const [stem,name] of Object.entries(yaml.parse(get('lessons/parts.yml')))) {
     const [number]=stem.split('-');
     assert.ok(/^\d+-\d+$/.test(stem) && translated(name) && !partCards[number],stem);
-    const kits=['45544','31313','45560'].filter(kit=>stock[kit][number]>0);
+    const kits=['45544','31313','45560'].filter(kit=>holds(kit,number));
     const picture=fs.readFileSync('guides/own/parts/'+stem+'.webp').toString('base64');
     partCards[number]={name,kits,picture};
   }

@@ -24,7 +24,7 @@ Follow [Reader and wiring](../../../BUILDING-GUIDE-RULES.md#reader-and-wiring). 
 
 A guide built in parts, such as Robot Educator, lists what each part plugs in as `partPorts` in its `robots/<id>/robot.json`, with `base` for the main build. `partOptional` names the ports that part can do without. A part with no cable has an empty list and no **Ports** row.
 
-The build checks that the references resolve, bundles the small pictures and looks up each part in the [standard set inventories](../../../tools/routine-check/sets.json) staged by Brick Studio. **Found in** lists every matching set, regardless of the current model. A set can contain a part without containing enough of it for the build. Check the bill of materials separately. Never infer absence from an incomplete inventory.
+The build checks that the references resolve, bundles the small pictures and looks up each part in the [standard set inventories](../../../tools/routine-check/sets.json) staged by Brick Studio. **Found in** lists every matching set, regardless of the current model. A part with two numbers, such as 32209 and 59426, belongs in `same` in that file. A set can contain a part without containing enough of it for the build. Check the bill of materials separately. Never infer absence from an incomplete inventory.
 
 For a missing picture, use the [part renderer](../../../cad/lessons/geometry/models/partpics.py) with the project's LDraw library. Keep the credit metadata. To reproduce the yellow rear rim, run these commands from the model repository with the drawing environment active. The renderer needs a reference model for its temporary image credit. The final part carries its own credit.
 
