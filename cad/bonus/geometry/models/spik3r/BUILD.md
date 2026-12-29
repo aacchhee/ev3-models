@@ -3716,13 +3716,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 57](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=57)
 
-**EN** · Lower the leg over the red block. Align the second hole in each beam with the cross hole.
+**EN** · Hold cable A clear. Lower the leg over the red block. Align the second hole in each beam with the cross hole.
 
-**NB** · Senk beinet over den røde klossen. Rett inn det andre hullet i hver bjelke mot krysshullet.
+**NB** · Hold kabel A unna. Senk beinet over den røde klossen. Rett inn det andre hullet i hver bjelke mot krysshullet.
 
-**RU** · Опустите ногу на красный блок. Совместите второе отверстие каждой балки с крестом.
+**RU** · Отведите кабель A в сторону. Опустите ногу на красный блок. Совместите второе отверстие каждой балки с крестом.
 
-**DE** · Senke das Bein über den roten Block. Richte das zweite Loch jedes Balkens am Kreuzloch aus.
+**DE** · Halte Kabel A zur Seite. Senke das Bein über den roten Block. Richte das zweite Loch jedes Balkens am Kreuzloch aus.
 
 ![SPIK3R · 255](steps/spik3r-255.png)
 
@@ -3730,13 +3730,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 57](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=57) · 1 × `4519-71`
 
-**EN** · Hold the leg in place. Centre the axle through both beams and the red block.
+**EN** · Lay A back over the leg. Hold the leg in place. Centre the axle through both beams and the red block.
 
-**NB** · Hold beinet på plass. Sentrer akselen gjennom begge bjelkene og den røde klossen.
+**NB** · Legg A tilbake over beinet. Hold beinet på plass. Sentrer akselen gjennom begge bjelkene og den røde klossen.
 
-**RU** · Придержите ногу. Вставьте ось в обе балки и красный блок поровну.
+**RU** · Снова положите кабель A поверх ноги. Придержите ногу. Вставьте ось в обе балки и красный блок поровну.
 
-**DE** · Halte das Bein fest. Schiebe die Achse mittig durch beide Balken und den roten Block.
+**DE** · Lege Kabel A wieder über das Bein. Halte das Bein fest. Schiebe die Achse mittig durch beide Balken und den roten Block.
 
 ![SPIK3R · 256](steps/spik3r-256.png)
 
@@ -3958,6 +3958,8 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 ![SPIK3R · 271](steps/spik3r-271.png)
 
+![SPIK3R · 271a](steps/spik3r-271a.png)
+
 ### 272 / 398
 
 [PDF 58](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=58) · 1 × `32293-0`
@@ -3971,6 +3973,8 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 **DE** · Raste die lange Stange zuerst auf der inneren Kugel ein. Schwenke das andere Ende zur Kugel am Bein.
 
 ![SPIK3R · 272](steps/spik3r-272.png)
+
+![SPIK3R · 272a](steps/spik3r-272a.png)
 
 ### 273 / 398
 
@@ -4042,6 +4046,8 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 ![SPIK3R · 277](steps/spik3r-277.png)
 
+![SPIK3R · 277a](steps/spik3r-277a.png)
+
 ### 278 / 398
 
 [PDF 58](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=58) · 1 × `32293-0`
@@ -4055,6 +4061,8 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 **DE** · Raste die lange Stange zuerst auf der inneren Kugel ein. Schwenke das andere Ende zur Kugel am Bein.
 
 ![SPIK3R · 278](steps/spik3r-278.png)
+
+![SPIK3R · 278a](steps/spik3r-278a.png)
 
 ### 279 / 398
 
@@ -4306,15 +4314,17 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 63](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=63) · 1 × `64683-15`
 
-**EN** · Press the short white panel onto both black pins on the tail.
+**EN** · Hold cable A aside. Press the short white panel onto both black pins on the tail.
 
-**NB** · Trykk det korte hvite panelet på begge svarte tappene på halen.
+**NB** · Hold kabel A til side. Trykk det korte hvite panelet på begge svarte tappene på halen.
 
-**RU** · Наденьте короткую белую панель на оба чёрных штифта хвоста.
+**RU** · Отведите кабель A в сторону. Наденьте короткую белую панель на оба чёрных штифта хвоста.
 
-**DE** · Drücke das kurze weiße Paneel auf beide schwarzen Stifte am Schwanz.
+**DE** · Halte Kabel A zur Seite. Drücke das kurze weiße Paneel auf beide schwarzen Stifte am Schwanz.
 
 ![SPIK3R · 295](steps/spik3r-295.png)
+
+![SPIK3R · 295a](steps/spik3r-295a.png)
 
 ### 296 / 398
 
@@ -5806,15 +5816,19 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 26](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=26)
 
-**EN** · Aim away from people and animals. Load the balls one at a time from above only when ready to play.
+**EN** · Aim away from people and animals. Before play, lift off the white tip as one piece. Drop in one ball at a time and refit the tip.
 
-**NB** · Vend utskyteren bort fra mennesker og dyr. Legg i én ball om gangen ovenfra først når du er klar til å leke.
+**NB** · Sikt bort fra mennesker og dyr. Løft av den hvite spissen i ett stykke før lek. Legg i én ball om gangen og sett spissen på igjen.
 
-**RU** · Направьте пусковой механизм в сторону от людей и животных. Только перед игрой загружайте шарики сверху по одному.
+**RU** · Направьте хвост в сторону от людей и животных. Перед игрой снимите белый наконечник целиком. Вложите шарики по одному и верните наконечник на место.
 
-**DE** · Richte den Werfer von Menschen und Tieren weg. Lege erst zum Spielen die Kugeln einzeln von oben ein.
+**DE** · Ziele nie auf Menschen oder Tiere. Ziehe vor dem Spielen die weiße Spitze am Stück ab. Lege die Kugeln einzeln ein und setze die Spitze wieder auf.
 
 ![SPIK3R · 397](steps/spik3r-397.png)
+
+![SPIK3R · 397a](steps/spik3r-397a.png)
+
+![SPIK3R · 397b](steps/spik3r-397b.png)
 
 ### 398 / 398
 
@@ -5836,15 +5850,17 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 26](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=26)
 
-**EN** · Switch off the EV3. Remove all three balls from the launcher.
+**EN** · Switch off the EV3. Lift off the white tip. Empty the launcher and put the tip back.
 
-**NB** · Slå av EV3. Ta alle tre ballene ut av utskyteren.
+**NB** · Slå av EV3. Løft av den hvite spissen. Tøm utskyteren og sett spissen på igjen.
 
-**RU** · Выключите EV3. Выньте все три шарика из пускового механизма.
+**RU** · Выключите EV3. Снимите белый наконечник. Выньте все шарики и установите наконечник обратно.
 
-**DE** · Schalte den EV3 aus. Nimm alle drei Kugeln aus dem Werfer.
+**DE** · Schalte den EV3 aus. Ziehe die weiße Spitze ab. Leere den Werfer und stecke die Spitze wieder auf.
 
 ![SPIK3R · 399](steps/spik3r-399.png)
+
+![SPIK3R · 399a](steps/spik3r-399a.png)
 
 ### 2.2
 
@@ -5859,6 +5875,8 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 **DE** · Halte den EV3 fest. Ziehe die beiden vorderen roten Stifte zur Seite heraus. Lass die hinteren stecken.
 
 ![SPIK3R · 400](steps/spik3r-400.png)
+
+![SPIK3R · 400a](steps/spik3r-400a.png)
 
 ### 2.3
 

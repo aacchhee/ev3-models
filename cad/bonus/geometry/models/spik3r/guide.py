@@ -187,6 +187,9 @@ def run(args, work):
                            "rear-lock": [230, 234], "lift": plan["lift"]["refs"]}.get(name, []))
             eye = v["eye"]
             shown = v.get("refs", previous)
+            if name == "power-off" and not k:
+                # Set the white tip aside when emptying the magazine.
+                shown = [i for i in shown if i not in range(63, 73)]
             if not set(shown) <= set(previous):
                 raise ValueError((n, "not yet placed", set(shown)-set(previous)))
             order = sorted(shown, key=bright.__contains__)
@@ -198,7 +201,9 @@ def run(args, work):
             except ValueError as exc:
                 report(n, "pull", str(exc))
                 continue
-            if s.get("off"):
+            if "path" in v:
+                arrows = [v["path"]]
+            if s.get("off") or v.get("remove"):
                 arrows = [line[::-1] for line in arrows]
             if not k or not v.get("moves"):
                 arrows.extend(s.get("arrows", []))
@@ -229,7 +234,7 @@ def run(args, work):
             if v.get("seated"):
                 drawn, arrows = rest, []
             marks = []
-            if moves and not s.get("optional") and not v.get("seated"):
+            if moves and not s.get("optional") and not v.get("seated") and not v.get("remove"):
                 marks, all_marks, hidden, better = holes.look(
                     library, rest, drawn, [order.index(i) for i in s["refs"] if i in order],
                     list(range(prior,len(order))), eye, args.suggest,

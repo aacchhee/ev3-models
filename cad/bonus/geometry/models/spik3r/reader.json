@@ -4612,10 +4612,10 @@
   },
   {
    "text": [
-    "Lower the leg over the red block. Align the second hole in each beam with the cross hole.",
-    "Senk beinet over den røde klossen. Rett inn det andre hullet i hver bjelke mot krysshullet.",
-    "Опустите ногу на красный блок. Совместите второе отверстие каждой балки с крестом.",
-    "Senke das Bein über den roten Block. Richte das zweite Loch jedes Balkens am Kreuzloch aus."
+    "Hold cable A clear. Lower the leg over the red block. Align the second hole in each beam with the cross hole.",
+    "Hold kabel A unna. Senk beinet over den røde klossen. Rett inn det andre hullet i hver bjelke mot krysshullet.",
+    "Отведите кабель A в сторону. Опустите ногу на красный блок. Совместите второе отверстие каждой балки с крестом.",
+    "Halte Kabel A zur Seite. Senke das Bein über den roten Block. Richte das zweite Loch jedes Balkens am Kreuzloch aus."
    ],
    "pages": [
     57,
@@ -4628,10 +4628,10 @@
   },
   {
    "text": [
-    "Hold the leg in place. Centre the axle through both beams and the red block.",
-    "Hold beinet på plass. Sentrer akselen gjennom begge bjelkene og den røde klossen.",
-    "Придержите ногу. Вставьте ось в обе балки и красный блок поровну.",
-    "Halte das Bein fest. Schiebe die Achse mittig durch beide Balken und den roten Block."
+    "Lay A back over the leg. Hold the leg in place. Centre the axle through both beams and the red block.",
+    "Legg A tilbake over beinet. Hold beinet på plass. Sentrer akselen gjennom begge bjelkene og den røde klossen.",
+    "Снова положите кабель A поверх ноги. Придержите ногу. Вставьте ось в обе балки и красный блок поровну.",
+    "Lege Kabel A wieder über das Bein. Halte das Bein fest. Schiebe die Achse mittig durch beide Balken und den roten Block."
    ],
    "pages": [
     57,
@@ -4907,7 +4907,8 @@
     58
    ],
    "pictures": [
-    "steps/spik3r-271.png"
+    "steps/spik3r-271.png",
+    "steps/spik3r-271a.png"
    ],
    "parts": {
     "32293-0": 1
@@ -4925,7 +4926,8 @@
     58
    ],
    "pictures": [
-    "steps/spik3r-272.png"
+    "steps/spik3r-272.png",
+    "steps/spik3r-272a.png"
    ],
    "parts": {
     "32293-0": 1
@@ -5013,7 +5015,8 @@
     58
    ],
    "pictures": [
-    "steps/spik3r-277.png"
+    "steps/spik3r-277.png",
+    "steps/spik3r-277a.png"
    ],
    "parts": {
     "32293-0": 1
@@ -5031,7 +5034,8 @@
     58
    ],
    "pictures": [
-    "steps/spik3r-278.png"
+    "steps/spik3r-278.png",
+    "steps/spik3r-278a.png"
    ],
    "parts": {
     "32293-0": 1
@@ -5323,17 +5327,18 @@
   },
   {
    "text": [
-    "Press the short white panel onto both black pins on the tail.",
-    "Trykk det korte hvite panelet på begge svarte tappene på halen.",
-    "Наденьте короткую белую панель на оба чёрных штифта хвоста.",
-    "Drücke das kurze weiße Paneel auf beide schwarzen Stifte am Schwanz."
+    "Hold cable A aside. Press the short white panel onto both black pins on the tail.",
+    "Hold kabel A til side. Trykk det korte hvite panelet på begge svarte tappene på halen.",
+    "Отведите кабель A в сторону. Наденьте короткую белую панель на оба чёрных штифта хвоста.",
+    "Halte Kabel A zur Seite. Drücke das kurze weiße Paneel auf beide schwarzen Stifte am Schwanz."
    ],
    "pages": [
     63,
     63
    ],
    "pictures": [
-    "steps/spik3r-295.png"
+    "steps/spik3r-295.png",
+    "steps/spik3r-295a.png"
    ],
    "parts": {
     "64683-15": 1
@@ -7159,17 +7164,19 @@
   },
   {
    "text": [
-    "Aim away from people and animals. Load the balls one at a time from above only when ready to play.",
-    "Vend utskyteren bort fra mennesker og dyr. Legg i én ball om gangen ovenfra først når du er klar til å leke.",
-    "Направьте пусковой механизм в сторону от людей и животных. Только перед игрой загружайте шарики сверху по одному.",
-    "Richte den Werfer von Menschen und Tieren weg. Lege erst zum Spielen die Kugeln einzeln von oben ein."
+    "Aim away from people and animals. Before play, lift off the white tip as one piece. Drop in one ball at a time and refit the tip.",
+    "Sikt bort fra mennesker og dyr. Løft av den hvite spissen i ett stykke før lek. Legg i én ball om gangen og sett spissen på igjen.",
+    "Направьте хвост в сторону от людей и животных. Перед игрой снимите белый наконечник целиком. Вложите шарики по одному и верните наконечник на место.",
+    "Ziele nie auf Menschen oder Tiere. Ziehe vor dem Spielen die weiße Spitze am Stück ab. Lege die Kugeln einzeln ein und setze die Spitze wieder auf."
    ],
    "pages": [
     26,
     26
    ],
    "pictures": [
-    "steps/spik3r-397.png"
+    "steps/spik3r-397.png",
+    "steps/spik3r-397a.png",
+    "steps/spik3r-397b.png"
    ],
    "parts": {}
   },
@@ -7191,17 +7198,18 @@
   },
   {
    "text": [
-    "Switch off the EV3. Remove all three balls from the launcher.",
-    "Slå av EV3. Ta alle tre ballene ut av utskyteren.",
-    "Выключите EV3. Выньте все три шарика из пускового механизма.",
-    "Schalte den EV3 aus. Nimm alle drei Kugeln aus dem Werfer."
+    "Switch off the EV3. Lift off the white tip. Empty the launcher and put the tip back.",
+    "Slå av EV3. Løft av den hvite spissen. Tøm utskyteren og sett spissen på igjen.",
+    "Выключите EV3. Снимите белый наконечник. Выньте все шарики и установите наконечник обратно.",
+    "Schalte den EV3 aus. Ziehe die weiße Spitze ab. Leere den Werfer und stecke die Spitze wieder auf."
    ],
    "pages": [
     26,
     26
    ],
    "pictures": [
-    "steps/spik3r-399.png"
+    "steps/spik3r-399.png",
+    "steps/spik3r-399a.png"
    ],
    "parts": {},
    "optional": 1
@@ -7218,7 +7226,8 @@
     62
    ],
    "pictures": [
-    "steps/spik3r-400.png"
+    "steps/spik3r-400.png",
+    "steps/spik3r-400a.png"
    ],
    "parts": {},
    "optional": 1

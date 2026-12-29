@@ -2364,19 +2364,19 @@
   },
   {
    "text": [
-    "Lower the leg over the red block.\nAlign the second hole in each beam with the cross hole.",
-    "Senk beinet over den røde klossen.\nRett inn det andre hullet i hver bjelke mot krysshullet.",
-    "Опустите ногу на красный блок.\nСовместите второе отверстие каждой балки с крестом.",
-    "Senke das Bein über den roten Block.\nRichte das zweite Loch jedes Balkens am Kreuzloch aus."
+    "Hold cable A clear.\nLower the leg over the red block.\nAlign the second hole in each beam with the cross hole.",
+    "Hold kabel A unna.\nSenk beinet over den røde klossen.\nRett inn det andre hullet i hver bjelke mot krysshullet.",
+    "Отведите кабель A в сторону.\nОпустите ногу на красный блок.\nСовместите второе отверстие каждой балки с крестом.",
+    "Halte Kabel A zur Seite.\nSenke das Bein über den roten Block.\nRichte das zweite Loch jedes Balkens am Kreuzloch aus."
    ],
    "parts": ""
   },
   {
    "text": [
-    "Hold the leg in place.\nCentre the axle through both beams and the red block.",
-    "Hold beinet på plass.\nSentrer akselen gjennom begge bjelkene og den røde klossen.",
-    "Придержите ногу.\nВставьте ось в обе балки и красный блок поровну.",
-    "Halte das Bein fest.\nSchiebe die Achse mittig durch beide Balken und den roten Block."
+    "Lay A back over the leg.\nHold the leg in place.\nCentre the axle through both beams and the red block.",
+    "Legg A tilbake over beinet.\nHold beinet på plass.\nSentrer akselen gjennom begge bjelkene og den røde klossen.",
+    "Снова положите кабель A поверх ноги.\nПридержите ногу.\nВставьте ось в обе балки и красный блок поровну.",
+    "Lege Kabel A wieder über das Bein.\nHalte das Bein fest.\nSchiebe die Achse mittig durch beide Balken und den roten Block."
    ],
    "parts": "4519-71:1",
    "detail": 1
@@ -2517,7 +2517,8 @@
     "Защёлкните длинную тягу на внутреннем шарике.\nПоверните её и наденьте на шарик у ноги.",
     "Raste die lange Stange zuerst auf der inneren Kugel ein.\nSchwenke das andere Ende zur Kugel am Bein."
    ],
-   "parts": "32293-0:1"
+   "parts": "32293-0:1",
+   "detail": 1
   },
   {
    "text": [
@@ -2526,7 +2527,8 @@
     "Защёлкните длинную тягу на внутреннем шарике.\nПоверните её и наденьте на шарик у ноги.",
     "Raste die lange Stange zuerst auf der inneren Kugel ein.\nSchwenke das andere Ende zur Kugel am Bein."
    ],
-   "parts": "32293-0:1"
+   "parts": "32293-0:1",
+   "detail": 1
   },
   {
    "text": [
@@ -2571,7 +2573,8 @@
     "Защёлкните длинную тягу на внутреннем шарике.\nПоверните её и наденьте на шарик у ноги.",
     "Raste die lange Stange zuerst auf der inneren Kugel ein.\nSchwenke das andere Ende zur Kugel am Bein."
    ],
-   "parts": "32293-0:1"
+   "parts": "32293-0:1",
+   "detail": 1
   },
   {
    "text": [
@@ -2580,7 +2583,8 @@
     "Защёлкните длинную тягу на внутреннем шарике.\nПоверните её и наденьте на шарик у ноги.",
     "Raste die lange Stange zuerst auf der inneren Kugel ein.\nSchwenke das andere Ende zur Kugel am Bein."
    ],
-   "parts": "32293-0:1"
+   "parts": "32293-0:1",
+   "detail": 1
   },
   {
    "text": [
@@ -2735,12 +2739,13 @@
   },
   {
    "text": [
-    "Press the short white panel onto both black pins on the tail.",
-    "Trykk det korte hvite panelet på begge svarte tappene på halen.",
-    "Наденьте короткую белую панель на оба чёрных штифта хвоста.",
-    "Drücke das kurze weiße Paneel auf beide schwarzen Stifte am Schwanz."
+    "Hold cable A aside.\nPress the short white panel onto both black pins on the tail.",
+    "Hold kabel A til side.\nTrykk det korte hvite panelet på begge svarte tappene på halen.",
+    "Отведите кабель A в сторону.\nНаденьте короткую белую панель на оба чёрных штифта хвоста.",
+    "Halte Kabel A zur Seite.\nDrücke das kurze weiße Paneel auf beide schwarzen Stifte am Schwanz."
    ],
-   "parts": "64683-15:1"
+   "parts": "64683-15:1",
+   "detail": 1
   },
   {
    "text": [
@@ -3686,12 +3691,13 @@
   },
   {
    "text": [
-    "Aim away from people and animals.\nLoad the balls one at a time from above only when ready to play.",
-    "Vend utskyteren bort fra mennesker og dyr.\nLegg i én ball om gangen ovenfra først når du er klar til å leke.",
-    "Направьте пусковой механизм в сторону от людей и животных.\nТолько перед игрой загружайте шарики сверху по одному.",
-    "Richte den Werfer von Menschen und Tieren weg.\nLege erst zum Spielen die Kugeln einzeln von oben ein."
+    "Aim away from people and animals.\nBefore play, lift off the white tip as one piece.\nDrop in one ball at a time and refit the tip.",
+    "Sikt bort fra mennesker og dyr.\nLøft av den hvite spissen i ett stykke før lek.\nLegg i én ball om gangen og sett spissen på igjen.",
+    "Направьте хвост в сторону от людей и животных.\nПеред игрой снимите белый наконечник целиком.\nВложите шарики по одному и верните наконечник на место.",
+    "Ziele nie auf Menschen oder Tiere.\nZiehe vor dem Spielen die weiße Spitze am Stück ab.\nLege die Kugeln einzeln ein und setze die Spitze wieder auf."
    ],
-   "parts": ""
+   "parts": "",
+   "detail": 2
   },
   {
    "text": [
@@ -3704,12 +3710,13 @@
   },
   {
    "text": [
-    "Switch off the EV3.\nRemove all three balls from the launcher.",
-    "Slå av EV3.\nTa alle tre ballene ut av utskyteren.",
-    "Выключите EV3.\nВыньте все три шарика из пускового механизма.",
-    "Schalte den EV3 aus.\nNimm alle drei Kugeln aus dem Werfer."
+    "Switch off the EV3.\nLift off the white tip.\nEmpty the launcher and put the tip back.",
+    "Slå av EV3.\nLøft av den hvite spissen.\nTøm utskyteren og sett spissen på igjen.",
+    "Выключите EV3.\nСнимите белый наконечник.\nВыньте все шарики и установите наконечник обратно.",
+    "Schalte den EV3 aus.\nZiehe die weiße Spitze ab.\nLeere den Werfer und stecke die Spitze wieder auf."
    ],
    "parts": "",
+   "detail": 1,
    "optional": 1
   },
   {
@@ -3720,6 +3727,7 @@
     "Halte den EV3 fest.\nZiehe die beiden vorderen roten Stifte zur Seite heraus.\nLass die hinteren stecken."
    ],
    "parts": "",
+   "detail": 1,
    "optional": 1
   },
   {
