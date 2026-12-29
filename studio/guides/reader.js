@@ -506,20 +506,22 @@ function printSheet() {
   const about=!el('about').hidden;
   if (el('detail').hidden || el('instructions').hidden || !paging && !about && el('workshop').hidden) return;
   const module=el('module'), steps=el('stepNumber');
+  // On the screen the mark of a guide stands beside its name. A printed step or page gets it in the head, the overview
+  // with its facts. The warning of a guide that is not checked goes on both.
   const head=box('printHead',
     node('h1',el('title').textContent+(module.hidden ? '' : ' · '+module.selectedOptions[0].text)),
+    !about && versionMark(version,true),
     node('b',about ? t('about') : paging ? t('page')+' '+current+' / '+pagesFor(section).length : steps.selectedOptions[0].text));
+  const warning=!el('unchecked').hidden && paper(el('unchecked'));
+  if (warning) warning.className='warning';
   const figure=box('printFigure'), words=box('printWords');
   if (about) {
     const [picture]=el('portrait').children;
     if (picture) figure.append(box('printPicture',paper(picture.firstElementChild)));
     const facts=paper(el('facts'));
     words.append(paper(el('summary')),facts);
-    // On the screen the mark of a guide that is not checked stands beside its name. Paper gets it with the facts.
-    if (!el('unchecked').hidden) {
+    if (warning) {
       facts.append(versionMark(version,true));
-      const warning=paper(el('unchecked'));
-      warning.className='warning';
       words.append(warning);
     }
     if (!el('shortNotes').hidden) words.append(paper(el('shortNotes')));
@@ -551,7 +553,7 @@ function printSheet() {
   const last=paging ? current===pagesFor(section).length : !about && steps.selectedIndex===Number(steps.dataset.built)-1;
   if (last && !el('guideWiring').hidden)
     words.append(box('printPorts',node('h2',el('wiring').textContent),paper(el('ports'))));
-  const sheet=box('',head,box('printMain',figure,words),printCredits());
+  const sheet=box('',head,!about && warning,box('printMain',figure,words),printCredits());
   sheet.id='printSheet';
   document.body.append(sheet);
 }
@@ -697,6 +699,11 @@ function showCourse() {
   el('workshop').classList.toggle('actionLines',!!info?.redrawn);
   // Our own drawings share the screen with close-ups and parts lists. An author's page has it to itself.
   el('workshop').classList.toggle('shared',!!(info?.own || pieces[section] || course.querySelector('[data-tray]')));
+  // pages.json lists the guides where drawings of ours take turns with the author's slides. A guide of slides alone,
+  // each with one window of drawing, is made of them too.
+  const windows=Object.values(crops[section]||{});
+  el('workshop').classList.toggle('slides',!!pageViews[section] ||
+    !course.querySelector('[data-plate]') && windows.length>0 && windows.every(page=>page.boxes.length===1 && !page.tag));
   // An upright tablet keeps room for close-ups on every step of a guide that has some.
   el('workshop').classList.toggle('withCloseUps',!!(info?.own?.some(([,detail])=>detail) ||
     pieces[section]?.some((_,i)=>details[section+'-'+(i+1)])));
@@ -747,6 +754,11 @@ function showCourse() {
   select.onchange=()=>choose(select.selectedIndex);
   el('stepPrev').onclick=()=>select.selectedIndex ? choose(select.selectedIndex-1,false,true) : start.onclick();
   el('stepNext').onclick=()=>choose(select.selectedIndex+1,false,true);
+  // A screen reader hears the same words as the list shows: notes where we have only short notes.
+  select.setAttribute('aria-label',t(onlyNotes() ? 'note' : 'step'));
+  el('stepPrev').setAttribute('aria-label',t(onlyNotes() ? 'prevNote' : 'prevStep'));
+  el('stepNext').setAttribute('aria-label',t(onlyNotes() ? 'nextNote' : 'nextStep'));
+  el('printStep').textContent=t(onlyNotes() ? 'printNote' : 'printStep');
   // The overview holds what is true of the whole robot. No step repeats it.
   function introduce() {
     introducing=true;
@@ -759,7 +771,8 @@ function showCourse() {
     start.setAttribute('aria-current','step');
     revealChapter();
     const at=progress.get(section) || 0, first=el('startBuild');
-    first.textContent=at ? t('continueBuild')+' · '+select.options[at].text : t(onlyNotes() ? 'showNotes' : 'startBuild');
+    first.textContent=at ? t(onlyNotes() ? 'continueNotes' : 'continueBuild')+' · '+select.options[at].text
+      : t(onlyNotes() ? 'showNotes' : 'startBuild');
     first.onclick=()=>choose(at,true);
     // With only short notes of ours, the original guide is the first and main button.
     const original=el('originalGuide'), source=onlyNotes() && guides.get(sourceId());
@@ -1311,7 +1324,7 @@ function openReport(kind) {
   // The title stays in English, so all reports sort together.
   const fill=()=>{
     const rows=[...el('reportTicks').querySelectorAll('input')].map(box=>'- ['+(box.checked?'x':' ')+'] '+t(box.value));
-    const at=el('reportStep').hidden ? '' : step.value ? ' · step '+step.value : ' · overview';
+    const at=el('reportStep').hidden ? '' : step.value ? (onlyNotes() ? ' · note ' : ' · step ')+step.value : ' · overview';
     const body=['**'+name+'**'+(at&&' · '+(step.value ? word+' '+step.value : t('about'))),'',...rows,'',t('reportPhoto'),'',el('modelDirectory').href,'',
       '`'+(version===section ? section : version+' · '+section)+' · '+editions[guide]+' · '+colourOf(version)+'`'].join('\n');
     const url=new URL('https://github.com/aacchhee/ev3-models/issues/new');
@@ -1430,13 +1443,10 @@ function translate() {
   }
   el('overview').textContent=t('overview');
   el('toSteps').textContent=t('toSteps');
-  el('printStep').textContent=t('printStep');
   el('printPage').textContent=t('printPage');
-  el('stepNumber').setAttribute('aria-label',t('step'));
   el('stepPrev').textContent=t('stepBack');
   el('stepNext').textContent=t('stepForward');
-  for (const [id,key] of [['stepNext','nextStep'],['stepPrev','prevStep'],['closeDetail','close']])
-    el(id).setAttribute('aria-label',t(key));
+  el('closeDetail').setAttribute('aria-label',t('close'));
   el('jump').setAttribute('aria-label',t('page'));
   el('lens').querySelector('p').textContent=t('lens');
   el('lens').querySelector('div').setAttribute('aria-label',t('magnify'));
