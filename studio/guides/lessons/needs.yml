@@ -129,7 +129,7 @@ enterprise-dual:
   devices:
     - ["1 colour sensor (95650)", "1 fargesensor (95650)", "1 датчик цвета (95650)", "1 Farbsensor (95650)"]
   source:
-    - ["Core 45544 and Home 31313 each include 1 colour sensor.", "Grunnsett 45544 og Home-sett 31313 har én fargesensor hver.", "В базовом наборе 45544 и домашнем 31313 по одному датчику цвета.", "Basis-Set 45544 und Home-Set 31313 enthalten je einen Farbsensor."]
+    - ["Core Set 45544 and Home Set 31313 each include 1 colour sensor.", "Grunnsett 45544 og Home-sett 31313 har én fargesensor hver.", "В базовом наборе 45544 и домашнем наборе 31313 по одному датчику цвета.", "Basis-Set 45544 und Home-Set 31313 enthalten je einen Farbsensor."]
   options:
     - ["Optional gyro sensor (99380) from Core Set 45544.", "Valgfri gyrosensor (99380) fra grunnsett 45544.", "По желанию добавьте гироскоп (99380) из базового набора 45544.", "Optionaler Gyrosensor (99380) aus dem Basis-Set 45544."]
     - ["The touch sensor (95648) can stay on the robot, but without a cable. The left colour sensor uses port 1.", "Trykksensoren (95648) kan sitte på roboten, men uten kabel. Venstre fargesensor bruker port 1.", "Датчик касания (95648) можно оставить на роботе, но без кабеля: порт 1 занимает левый датчик цвета.", "Der Berührungssensor (95648) kann am Roboter bleiben, aber ohne Kabel. Der linke Farbsensor belegt Anschluss 1."]

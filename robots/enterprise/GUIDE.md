@@ -100,15 +100,16 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 <img src="trays/beam-pins.png" alt="1× 32316 (5), 2× 2780" width="212">
 
 1. Stand the motors upright.
-2. Take the five-hole beam.
-3. From the rear, insert black pins in both end holes.
+2. Take the 5L beam.
+3. Insert black pins in both end holes from the same side.
 
 ![Step 6](../../studio/guides/lessons/cad/enterprise-6.png)
 
 ### Step 7
 
-1. Press the beam in from the rear, below the cable sockets.
-2. Left and right are always as seen from the rear, like in this picture.
+1. Turn the beam so both pins point to the motors.
+2. Press it in from the rear, below the cable sockets.
+3. Left and right are always as seen from the rear, like in this picture.
 
 ![Step 7](../../studio/guides/lessons/cad/enterprise-7.png)
 
@@ -128,7 +129,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 <img src="trays/upright-left.png" alt="1× 40490 (9), 2× 2780" width="212">
 
-1. Start a nine-hole upright.
+1. Start the left upright with a 9L beam.
 2. Put black pins in the top two holes.
 
 ![Step 9](../../studio/guides/lessons/cad/enterprise-9.png)
@@ -242,7 +243,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 <img src="trays/upright-right.png" alt="1× 40490 (9), 2× 2780" width="212">
 
-1. Start a nine-hole upright.
+1. Start the right upright with a 9L beam.
 2. Put black pins in the top two holes.
 
 ![Step 21](../../studio/guides/lessons/cad/enterprise-21.png)
@@ -338,7 +339,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 <img src="trays/rear-link-right.png" alt="1× 32013, 1× 32062" width="212">
 
 1. Slide the 2L axle halfway into the round hole.
-2. Leave the cross socket free.
+2. Leave the cross hole free.
 3. Hold the loose axle in place until step 41.
 
 ![Step 31](../../studio/guides/lessons/cad/enterprise-31-d1.png)
@@ -372,7 +373,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 <img src="trays/rear-link-left.png" alt="1× 32013, 1× 32062" width="212">
 
 1. Slide the 2L axle halfway into the round hole.
-2. Leave the cross socket free.
+2. Leave the cross hole free.
 3. Hold the loose axle in place until step 46.
 
 ![Step 34](../../studio/guides/lessons/cad/enterprise-34-d1.png)
@@ -437,7 +438,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 1. Face the shallow side of the bare rim towards the bush.
 2. Slide the rim on from the left.
-3. Leave the tip free for the red connector.
+3. Leave the tip free for the long red connector.
 
 ![Step 40](../../studio/guides/lessons/cad/enterprise-40-d1.png)
 
@@ -445,7 +446,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 ### Step 41
 
-1. Turn the red connector to line up with the axle tip.
+1. Turn the long red connector to line up with the axle tip.
 2. From the right, press the axle and both pins in together.
 3. Check that the roller spins freely.
 
@@ -491,7 +492,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 1. Face the shallow side of the bare rim towards the bush.
 2. Slide the rim on from the right.
-3. Leave the tip free for the red connector.
+3. Leave the tip free for the long red connector.
 
 ![Step 45](../../studio/guides/lessons/cad/enterprise-45-d1.png)
 
@@ -499,7 +500,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 ### Step 46
 
-1. Turn the red connector to line up with the axle tip.
+1. Turn the long red connector to line up with the axle tip.
 2. From the left, press the axle and both pins in together.
 3. Check that the roller spins freely.
 
@@ -543,9 +544,9 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 ### Step 50
 
-1. Slide the rail in from the front through the frame, clear of any gyro cable.
+1. Slide the beam in from the front through the frame, clear of any gyro cable.
 2. Align blue with the motor and black with the frame.
-3. Press the rail outwards from the centre.
+3. Press the beam outwards from the centre.
 
 ![Step 50](../../studio/guides/lessons/cad/enterprise-50-d1.png)
 
@@ -584,9 +585,9 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 ### Step 54
 
-1. Slide the rail in from the front through the frame, clear of any gyro cable.
+1. Slide the beam in from the front through the frame, clear of any gyro cable.
 2. Align blue with the motor and black with the frame.
-3. Press the rail outwards from the centre.
+3. Press the beam outwards from the centre.
 
 ![Step 54](../../studio/guides/lessons/cad/enterprise-54-d1.png)
 
@@ -792,7 +793,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 <img src="trays/gyro-pins.png" alt="1× 32523, 2× 6587 (3)" width="212">
 
 1. Turn the robot upside down.
-2. Hold the three-hole beam behind the bar and both loose axles steady until 75.
+2. Hold the 3L beam behind the bar and both loose axles steady until 75.
 3. Insert both studded axles from the front. Leave a half-stud gap under each head.
 
 ![Step 74](../../studio/guides/lessons/cad/enterprise-74-d1.png)
@@ -805,7 +806,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 1. Lower the gyro behind the frame, arrows towards the EV3.
 2. From behind, align the two cross holes with the axle tips.
-3. Push both axles in from the front until the stops touch the frame.
+3. Push both axles in from the front until the heads touch the frame.
 
 ![Step 75](../../studio/guides/lessons/cad/enterprise-75-d1.png)
 
@@ -927,7 +928,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 <img src="trays/touch-pins.png" alt="1× 43093, 1× 2780" width="212">
 
-1. Turn the beam over.
+1. Turn the bracket over.
 2. Insert a black pin by the corner.
 3. Insert the blue cross end at the far tip.
 
@@ -981,7 +982,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 <img src="trays/range-pins.png" alt="1× 43093, 1× 2780" width="212">
 
-1. Turn the beam over.
+1. Turn the bracket over.
 2. Insert a black pin by the corner.
 3. Insert the blue cross end at the far tip.
 
@@ -1163,7 +1164,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 ### Step 108
 
 1. Lift the EV3 straight up.
-2. Leave the two black pins in the front frame.
+2. Leave the two black pins in the small frame.
 3. Keep any gyro cable between the motors until 112.
 
 ![Step 108](../../studio/guides/lessons/cad/enterprise-108-d1.png)
@@ -1206,7 +1207,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 ### Step 113
 
 1. Support the EV3 until both uprights are on at 114.
-2. Aim the 2L axle at the round hole in the red connector.
+2. Aim the 2L axle at the round hole in the short red connector on the robot.
 3. Press the upright and axle in together from the left.
 
 ![Step 113](../../studio/guides/lessons/cad/enterprise-113-d1.png)
@@ -1216,7 +1217,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 ### Step 114
 
 1. Keep supporting the EV3 until this upright is on.
-2. Aim the 2L axle at the round hole in the red connector.
+2. Aim the 2L axle at the round hole in the short red connector on the robot.
 3. Press the upright and axle in together from the right.
 
 ![Step 114](../../studio/guides/lessons/cad/enterprise-114-d1.png)

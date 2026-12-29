@@ -100,15 +100,16 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 <img src="trays/beam-pins.png" alt="1× 32316 (5), 2× 2780" width="212">
 
 1. Stelle die Motoren aufrecht.
-2. Nimm den Balken mit fünf Löchern.
-3. Stecke schwarze Stifte von hinten in beide Endlöcher.
+2. Nimm den 5L-Balken.
+3. Stecke von derselben Seite schwarze Stifte in beide Endlöcher.
 
 ![Schritt 6](../../studio/guides/lessons/cad/enterprise-6.png)
 
 ### Schritt 7
 
-1. Drücke den Balken von hinten unter den Kabelbuchsen an.
-2. Links und rechts gelten immer von hinten gesehen, wie auf diesem Bild.
+1. Drehe den Balken, bis beide Stifte zu den Motoren zeigen.
+2. Drücke ihn von hinten unter den Kabelbuchsen an.
+3. Links und rechts gelten immer von hinten gesehen, wie auf diesem Bild.
 
 ![Schritt 7](../../studio/guides/lessons/cad/enterprise-7.png)
 
@@ -128,7 +129,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 <img src="trays/upright-left.png" alt="1× 40490 (9), 2× 2780" width="212">
 
-1. Nimm einen Balken mit neun Löchern.
+1. Beginne die linke Strebe mit einem 9L-Balken.
 2. Stecke schwarze Stifte in die obersten zwei Löcher.
 
 ![Schritt 9](../../studio/guides/lessons/cad/enterprise-9.png)
@@ -242,7 +243,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 <img src="trays/upright-right.png" alt="1× 40490 (9), 2× 2780" width="212">
 
-1. Nimm einen Balken mit neun Löchern.
+1. Beginne die rechte Strebe mit einem 9L-Balken.
 2. Stecke schwarze Stifte in die obersten zwei Löcher.
 
 ![Schritt 21](../../studio/guides/lessons/cad/enterprise-21.png)
@@ -437,7 +438,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 1. Die flache Seite der Felge ohne Reifen zeigt zur Buchse.
 2. Schiebe die Felge von links auf.
-3. Lass die Spitze für den roten Verbinder frei.
+3. Lass die Spitze für den langen roten Verbinder frei.
 
 ![Schritt 40](../../studio/guides/lessons/cad/enterprise-40-d1.png)
 
@@ -445,7 +446,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 ### Schritt 41
 
-1. Drehe den roten Verbinder passend zur Achsspitze.
+1. Drehe den langen roten Verbinder passend zur Achsspitze.
 2. Drücke Achse und beide Stifte von rechts gleichzeitig hinein.
 3. Prüfe, ob die Rolle frei dreht.
 
@@ -491,7 +492,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 1. Die flache Seite der Felge ohne Reifen zeigt zur Buchse.
 2. Schiebe die Felge von rechts auf.
-3. Lass die Spitze für den roten Verbinder frei.
+3. Lass die Spitze für den langen roten Verbinder frei.
 
 ![Schritt 45](../../studio/guides/lessons/cad/enterprise-45-d1.png)
 
@@ -499,7 +500,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 ### Schritt 46
 
-1. Drehe den roten Verbinder passend zur Achsspitze.
+1. Drehe den langen roten Verbinder passend zur Achsspitze.
 2. Drücke Achse und beide Stifte von links gleichzeitig hinein.
 3. Prüfe, ob die Rolle frei dreht.
 
@@ -533,7 +534,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 <img src="trays/rail-right.png" alt="1× 40490 (9), 1× 43093, 1× 2780" width="318">
 
-1. Stecke das runde blaue Ende in Loch 2 des Neunerbalkens.
+1. Stecke das runde blaue Ende in Loch 2 des 9L-Balkens.
 2. Stecke den schwarzen Stift in Loch 7, vom selben Ende gezählt.
 3. Lass den Roboter auf dem Kopf stehen.
 
@@ -574,7 +575,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 <img src="trays/rail-left.png" alt="1× 40490 (9), 1× 43093, 1× 2780" width="318">
 
-1. Stecke das runde blaue Ende in Loch 2 des Neunerbalkens.
+1. Stecke das runde blaue Ende in Loch 2 des 9L-Balkens.
 2. Stecke den schwarzen Stift in Loch 7, vom selben Ende gezählt.
 3. Drehe den Roboter auf den Kopf.
 
@@ -792,7 +793,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 <img src="trays/gyro-pins.png" alt="1× 32523, 2× 6587 (3)" width="212">
 
 1. Drehe den Roboter um.
-2. Halte den Dreierbalken hinter dem Steg und beide losen Achsen bis Schritt 75 fest.
+2. Halte den 3L-Balken hinter dem Steg und beide losen Achsen bis Schritt 75 fest.
 3. Schiebe die Achsen von vorn ein. Lass unter jedem Kopf eine halbe Noppe frei.
 
 ![Schritt 74](../../studio/guides/lessons/cad/enterprise-74-d1.png)
@@ -805,7 +806,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 1. Senke den Sensor hinter den Rahmen. Die Pfeile zeigen zum EV3.
 2. Richte die beiden Kreuzlöcher von hinten an den Achsspitzen aus.
-3. Drücke beide Achsen von vorn bis zum Anschlag am Rahmen ein.
+3. Drücke beide Achsen von vorn ein, bis die Köpfe am Rahmen anliegen.
 
 ![Schritt 75](../../studio/guides/lessons/cad/enterprise-75-d1.png)
 
@@ -927,7 +928,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 <img src="trays/touch-pins.png" alt="1× 43093, 1× 2780" width="212">
 
-1. Wende den Balken.
+1. Wende den Winkel.
 2. Stecke neben der Ecke einen schwarzen Stift ein.
 3. Stecke das blaue Kreuzende in das letzte Loch.
 
@@ -981,7 +982,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 <img src="trays/range-pins.png" alt="1× 43093, 1× 2780" width="212">
 
-1. Wende den Balken.
+1. Wende den Winkel.
 2. Stecke neben der Ecke einen schwarzen Stift ein.
 3. Stecke das blaue Kreuzende in das letzte Loch.
 
@@ -1163,7 +1164,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 ### Schritt 108
 
 1. Hebe den EV3 gerade nach oben ab.
-2. Lass die beiden schwarzen Stifte im vorderen Rahmen.
+2. Lass die beiden schwarzen Stifte im kleinen Rahmen.
 3. Lass ein Gyrokabel bis Schritt 112 zwischen den Motoren.
 
 ![Schritt 108](../../studio/guides/lessons/cad/enterprise-108-d1.png)
@@ -1206,7 +1207,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 ### Schritt 113
 
 1. Stütze den EV3 bis zur zweiten Strebe in Schritt 114.
-2. Richte die 2L-Achse am runden Loch des roten Verbinders aus.
+2. Richte die 2L-Achse am runden Loch des kurzen roten Verbinders am Roboter aus.
 3. Drücke Strebe und Achse von links gleichzeitig hinein.
 
 ![Schritt 113](../../studio/guides/lessons/cad/enterprise-113-d1.png)
@@ -1216,7 +1217,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 ### Schritt 114
 
 1. Stütze den EV3, bis diese Strebe sitzt.
-2. Richte die 2L-Achse am runden Loch des roten Verbinders aus.
+2. Richte die 2L-Achse am runden Loch des kurzen roten Verbinders am Roboter aus.
 3. Drücke Strebe und Achse von rechts gleichzeitig hinein.
 
 ![Schritt 114](../../studio/guides/lessons/cad/enterprise-114-d1.png)

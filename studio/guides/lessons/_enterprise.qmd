@@ -3,7 +3,7 @@
 ::: {.sheets}
 
 - ![Enterprise by Sanjay and Arvind Seshan](enterprise/page-1.webp)
-- ![Home set 31313 and optional modules](enterprise/page-2.webp)
+- ![Home Set 31313 and optional modules](enterprise/page-2.webp)
 - ![Steps 1–6. Motors, frame and EV3 brick](enterprise/page-3.png)
 - ![Steps 7–11. Rear supports and small wheels](enterprise/page-4.png)
 - ![Steps 12–15. Axles and drive wheels](enterprise/page-5.png)
@@ -24,12 +24,12 @@
 
 [[Push both red pins through the tabs into the frame from outside.<br>Stop at the wide collars.]{lang="en"}
 [Skyv begge de røde pinnene utenfra gjennom festene og inn i rammen.<br>Stopp ved de brede kragene.]{lang="nb"}
-[Вставьте оба красных штифта снаружи через выступы в раму.<br>Продвиньте их до широких упоров.]{lang="ru"}
+[Вставьте оба красных штифта снаружи через выступы в раму.<br>Продвиньте их до широких буртиков.]{lang="ru"}
 [Schiebe beide roten Stifte von außen durch die Laschen in den Rahmen.<br>Drücke bis zum breiten Bund.]{lang="de"}]{.step data-step="2" data-page="3"}
 
 [[Do the same with two red pins on the other side.<br>Stop at the wide collars.]{lang="en"}
 [Gjør det samme med to røde pinner på den andre siden.<br>Stopp ved de brede kragene.]{lang="nb"}
-[Повторите это с двумя красными штифтами с другой стороны.<br>Продвиньте их до широких упоров.]{lang="ru"}
+[Повторите это с двумя красными штифтами с другой стороны.<br>Продвиньте их до широких буртиков.]{lang="ru"}
 [Mach dasselbe mit zwei roten Stiften auf der anderen Seite.<br>Drücke bis zum breiten Bund.]{lang="de"}]{.step data-step="3" data-page="3"}
 
 [[Use the red pin nearest the cable socket.<br>Insert the blue cross end from outside.<br>Leave the round end sticking out.]{lang="en"}
@@ -42,25 +42,25 @@
 [С другой стороны найдите красный штифт у разъёма кабеля.<br>Вставьте синий штифт снаружи крестовым концом вперёд.<br>Круглый конец остаётся снаружи.]{lang="ru"}
 [Nimm auf der anderen Seite den roten Stift an der Kabelbuchse.<br>Stecke das blaue Kreuzende von außen hinein.<br>Das runde Ende steht heraus.]{lang="de"}]{.step data-step="5" data-page="3"}
 
-[[Stand the motors upright.<br>Take the five-hole beam.<br>From the rear, insert black pins in both end holes.]{lang="en"}
-[Snu motorene riktig vei.<br>Ta bjelken med fem hull.<br>Sett svarte pinner i begge endehull bakfra.]{lang="nb"}
-[Поставьте моторы рамой вниз.<br>Возьмите балку с пятью отверстиями.<br>Вставьте чёрные штифты сзади в крайние отверстия.]{lang="ru"}
-[Stelle die Motoren aufrecht.<br>Nimm den Balken mit fünf Löchern.<br>Stecke schwarze Stifte von hinten in beide Endlöcher.]{lang="de"}]{.step data-step="6" data-page="3"}
+[[Stand the motors upright.<br>Take the 5L beam.<br>Insert black pins in both end holes from the same side.]{lang="en"}
+[Snu motorene riktig vei.<br>Ta 5L-bjelken.<br>Sett svarte pinner i begge endehull fra samme side.]{lang="nb"}
+[Поставьте моторы рамой вниз.<br>Возьмите балку 5L.<br>Вставьте чёрные штифты в крайние отверстия с одной стороны.]{lang="ru"}
+[Stelle die Motoren aufrecht.<br>Nimm den 5L-Balken.<br>Stecke von derselben Seite schwarze Stifte in beide Endlöcher.]{lang="de"}]{.step data-step="6" data-page="3"}
 
-[[Press the beam in from the rear, below the cable sockets.<br>Left and right are always as seen from the rear, like in this picture.]{lang="en"}
-[Trykk bjelken inn bakfra, under kabelkontaktene.<br>Venstre og høyre gjelder alltid sett bakfra, som på dette bildet.]{lang="nb"}
-[Прижмите балку сзади к раме под разъёмами.<br>Лево и право всегда указаны при взгляде сзади, как на этом рисунке.]{lang="ru"}
-[Drücke den Balken von hinten unter den Kabelbuchsen an.<br>Links und rechts gelten immer von hinten gesehen, wie auf diesem Bild.]{lang="de"}]{.step data-step="7" data-page="3"}
+[[Turn the beam so both pins point to the motors.<br>Press it in from the rear, below the cable sockets.<br>Left and right are always as seen from the rear, like in this picture.]{lang="en"}
+[Snu bjelken så begge pinnene peker mot motorene.<br>Trykk den inn bakfra, under kabelkontaktene.<br>Venstre og høyre gjelder alltid sett bakfra, som på dette bildet.]{lang="nb"}
+[Поверните балку штифтами к моторам.<br>Прижмите её сзади к раме под разъёмами.<br>Лево и право всегда указаны при взгляде сзади, как на этом рисунке.]{lang="ru"}
+[Drehe den Balken, bis beide Stifte zu den Motoren zeigen.<br>Drücke ihn von hinten unter den Kabelbuchsen an.<br>Links und rechts gelten immer von hinten gesehen, wie auf diesem Bild.]{lang="de"}]{.step data-step="7" data-page="3"}
 
 [[Leave the middle hole empty.<br>Push the round blue ends in from the rear.<br>Both cross ends point back.]{lang="en"}
 [La hullet i midten stå tomt.<br>Sett inn de runde blå endene bakfra.<br>Begge kryssendene peker bakover.]{lang="nb"}
 [Оставьте среднее отверстие пустым.<br>Вставьте синие штифты сзади круглыми концами вперёд.<br>Крестовые концы смотрят назад.]{lang="ru"}
 [Lass das mittlere Loch frei.<br>Drücke die runden blauen Enden von hinten hinein.<br>Beide Kreuzenden zeigen nach hinten.]{lang="de"}]{.step data-step="8" data-page="3"}
 
-[[Start a nine-hole upright.<br>Put black pins in the top two holes.]{lang="en"}
-[Ta en bjelke med ni hull.<br>Sett svarte pinner i de to øverste hullene.]{lang="nb"}
-[Возьмите стойку с девятью отверстиями.<br>Вставьте чёрные штифты в два верхних отверстия.]{lang="ru"}
-[Nimm einen Balken mit neun Löchern.<br>Stecke schwarze Stifte in die obersten zwei Löcher.]{lang="de"}]{.step data-step="9" data-page="3"}
+[[Start the left upright with a 9L beam.<br>Put black pins in the top two holes.]{lang="en"}
+[Start den venstre stolpen med en 9L-bjelke.<br>Sett svarte pinner i de to øverste hullene.]{lang="nb"}
+[Начните левую стойку с балки 9L.<br>Вставьте чёрные штифты в два верхних отверстия.]{lang="ru"}
+[Beginne die linke Strebe mit einem 9L-Balken.<br>Stecke schwarze Stifte in die obersten zwei Löcher.]{lang="de"}]{.step data-step="9" data-page="3"}
 
 [[Point the short arm forward, towards the red hubs.<br>Press the long arm onto both pins.]{lang="en"}
 [La den korte armen peke frem mot de røde navene.<br>Trykk den lange armen på begge pinnene.]{lang="nb"}
@@ -73,8 +73,8 @@
 [Stecke zwei schwarze Stifte in den kurzen Schenkel.<br>Lass das Eckloch frei.<br>Lege die Strebe bis Schritt 17 beiseite.]{lang="de"}]{.step data-step="11" data-page="3"}
 
 [[From the left, fit a black pin in the middle of the 3L beam.]{lang="en"}
-[Sett en svart pinne i midten av trehullsbjelken fra venstre.]{lang="nb"}
-[Вставьте слева чёрный штифт в центр балки с тремя отверстиями.]{lang="ru"}
+[Sett en svart pinne i midten av 3L-bjelken fra venstre.]{lang="nb"}
+[Вставьте слева чёрный штифт в центр балки 3L.]{lang="ru"}
 [Stecke von links einen schwarzen Stift mittig in den 3L-Balken.]{lang="de"}]{.step data-step="12" data-page="3"}
 
 [[Turn the beam over.<br>Fit the next pin beside the first.]{lang="en"}
@@ -117,10 +117,10 @@
 [Совместите изогнутую опору из шага 16 с парой отверстий на EV3 и парой на моторе.<br>Вставьте все четыре одновременно слева.<br>Отпустите EV3, когда все четыре штифта встанут на место.]{lang="ru"}
 [Richte die gebogene Stütze aus 16 an je zwei Löchern an EV3 und Motor aus.<br>Drücke alle vier von links gleichzeitig hinein.<br>Lass den EV3 los, wenn alle vier Stifte sitzen.]{lang="de"}]{.step data-step="20" data-page="3"}
 
-[[Start a nine-hole upright.<br>Put black pins in the top two holes.]{lang="en"}
-[Ta en bjelke med ni hull.<br>Sett svarte pinner i de to øverste hullene.]{lang="nb"}
-[Возьмите стойку с девятью отверстиями.<br>Вставьте чёрные штифты в два верхних отверстия.]{lang="ru"}
-[Nimm einen Balken mit neun Löchern.<br>Stecke schwarze Stifte in die obersten zwei Löcher.]{lang="de"}]{.step data-step="21" data-page="3"}
+[[Start the right upright with a 9L beam.<br>Put black pins in the top two holes.]{lang="en"}
+[Start den høyre stolpen med en 9L-bjelke.<br>Sett svarte pinner i de to øverste hullene.]{lang="nb"}
+[Начните правую стойку с балки 9L.<br>Вставьте чёрные штифты в два верхних отверстия.]{lang="ru"}
+[Beginne die rechte Strebe mit einem 9L-Balken.<br>Stecke schwarze Stifte in die obersten zwei Löcher.]{lang="de"}]{.step data-step="21" data-page="3"}
 
 [[Point the short arm forward, towards the red hubs.<br>Press the long arm onto both pins.]{lang="en"}
 [La den korte armen peke frem mot de røde navene.<br>Trykk den lange armen på begge pinnene.]{lang="nb"}
@@ -138,8 +138,8 @@
 [Richte das untere Loch am blauen Stift aus.<br>Richte beide oberen Stifte am EV3 aus.<br>Drücke alle drei von rechts gleichzeitig hinein.]{lang="de"}]{.step data-step="24" data-page="3"}
 
 [[From the right, fit a black pin in the middle of the 3L beam.]{lang="en"}
-[Sett en svart pinne i midten av trehullsbjelken fra høyre.]{lang="nb"}
-[Вставьте справа чёрный штифт в центр балки с тремя отверстиями.]{lang="ru"}
+[Sett en svart pinne i midten av 3L-bjelken fra høyre.]{lang="nb"}
+[Вставьте справа чёрный штифт в центр балки 3L.]{lang="ru"}
 [Stecke von rechts einen schwarzen Stift mittig in den 3L-Balken.]{lang="de"}]{.step data-step="25" data-page="3"}
 
 [[Turn the beam over.<br>Fit the next pin beside the first.]{lang="en"}
@@ -164,7 +164,7 @@
 
 [[Line up two pins with the EV3 and two with the motor.<br>Press all four in together from the right.]{lang="en"}
 [Rett inn to pinner mot EV3 og to mot motoren.<br>Trykk alle fire inn samtidig fra høyre.]{lang="nb"}
-[Совместите два штифта с блоком EV3, два с мотором.<br>Вставьте все четыре одновременно справа.]{lang="ru"}
+[Совместите два штифта с EV3, два с мотором.<br>Вставьте все четыре одновременно справа.]{lang="ru"}
 [Richte zwei Stifte am EV3 und zwei am Motor aus.<br>Drücke alle vier von rechts gleichzeitig hinein.]{lang="de"}]{.step data-step="30" data-page="3"}
 
 ::::
@@ -173,7 +173,7 @@
 
 ## [Rear rollers]{lang="en"} [Bakre ruller]{lang="nb"} [Задние ролики]{lang="ru"} [Hintere Rollen]{lang="de"} {#enterprise-rear}
 
-[[Slide the 2L axle halfway into the round hole.<br>Leave the cross socket free.<br>Hold the loose axle in place until step 41.]{lang="en"}
+[[Slide the 2L axle halfway into the round hole.<br>Leave the cross hole free.<br>Hold the loose axle in place until step 41.]{lang="en"}
 [Skyv 2L-akslingen halvveis inn i det runde hullet.<br>La krysshullet stå fritt.<br>Pass på den løse akslingen til trinn 41.]{lang="nb"}
 [Вставьте ось 2L наполовину в круглое отверстие.<br>Оставьте крестообразное отверстие свободным.<br>Следите, чтобы ось не выпала до шага 41.]{lang="ru"}
 [Schiebe die 2L-Achse halb in das runde Loch.<br>Lass das Kreuzloch frei.<br>Achte bis Schritt 41 darauf, dass die lose Achse nicht herausfällt.]{lang="de"}]{.step data-step="31" data-page="5" data-extra-pages="4"}
@@ -188,7 +188,7 @@
 [Сзади наденьте короткий соединитель на правый синий штифт.<br>Длинный соединитель и ось не закреплены до шага 41.<br>До этого шага не наклоняйте робота.]{lang="ru"}
 [Stecke den kurzen Verbinder von hinten auf den rechten blauen Stift.<br>Der lange Verbinder und die Achse bleiben bis Schritt 41 lose.<br>Halte den Roboter bis dahin waagerecht.]{lang="de"}]{.step data-step="33" data-page="5"}
 
-[[Slide the 2L axle halfway into the round hole.<br>Leave the cross socket free.<br>Hold the loose axle in place until step 46.]{lang="en"}
+[[Slide the 2L axle halfway into the round hole.<br>Leave the cross hole free.<br>Hold the loose axle in place until step 46.]{lang="en"}
 [Skyv 2L-akslingen halvveis inn i det runde hullet.<br>La krysshullet stå fritt.<br>Pass på den løse akslingen til trinn 46.]{lang="nb"}
 [Вставьте ось 2L наполовину в круглое отверстие.<br>Оставьте крестообразное отверстие свободным.<br>Следите, чтобы ось не выпала до шага 46.]{lang="ru"}
 [Schiebe die 2L-Achse halb in das runde Loch.<br>Lass das Kreuzloch frei.<br>Achte bis Schritt 46 darauf, dass die lose Achse nicht herausfällt.]{lang="de"}]{.step data-step="34" data-page="5" data-extra-pages="4"}
@@ -218,15 +218,15 @@
 [Сдвиньте жёлтую полувтулку слева до балки.]{lang="ru"}
 [Schiebe eine gelbe Halbbuchse von links bis an den Balken.]{lang="de"}]{.step data-step="39" data-page="4"}
 
-[[Face the shallow side of the bare rim towards the bush.<br>Slide the rim on from the left.<br>Leave the tip free for the red connector.]{lang="en"}
-[Vend den grunne siden av felgen uten dekk mot bøssingen.<br>Skyv felgen på fra venstre.<br>La enden være fri for den røde koblingen.]{lang="nb"}
-[Обратите неглубокую сторону обода без шины к втулке.<br>Наденьте обод слева.<br>Оставьте конец свободным для красного соединителя.]{lang="ru"}
-[Die flache Seite der Felge ohne Reifen zeigt zur Buchse.<br>Schiebe die Felge von links auf.<br>Lass die Spitze für den roten Verbinder frei.]{lang="de"}]{.step data-step="40" data-page="4"}
+[[Face the shallow side of the bare rim towards the bush.<br>Slide the rim on from the left.<br>Leave the tip free for the long red connector.]{lang="en"}
+[Vend den grunne siden av felgen uten dekk mot bøssingen.<br>Skyv felgen på fra venstre.<br>La enden være fri for den lange røde koblingen.]{lang="nb"}
+[Обратите неглубокую сторону обода без шины к втулке.<br>Наденьте обод слева.<br>Оставьте конец свободным для длинного красного соединителя.]{lang="ru"}
+[Die flache Seite der Felge ohne Reifen zeigt zur Buchse.<br>Schiebe die Felge von links auf.<br>Lass die Spitze für den langen roten Verbinder frei.]{lang="de"}]{.step data-step="40" data-page="4"}
 
-[[Turn the red connector to line up with the axle tip.<br>From the right, press the axle and both pins in together.<br>Check that the roller spins freely.]{lang="en"}
-[Vri den røde koblingen så den passer til enden av akslingen.<br>Trykk akslingen og begge pinnene inn samtidig fra høyre.<br>Sjekk at rullen går fritt.]{lang="nb"}
-[Поверните красный соединитель, совместив гнездо с осью.<br>Вставьте ось и оба штифта одновременно справа.<br>Проверьте, что ролик свободно вращается.]{lang="ru"}
-[Drehe den roten Verbinder passend zur Achsspitze.<br>Drücke Achse und beide Stifte von rechts gleichzeitig hinein.<br>Prüfe, ob die Rolle frei dreht.]{lang="de"}]{.step data-step="41" data-page="4"}
+[[Turn the long red connector to line up with the axle tip.<br>From the right, press the axle and both pins in together.<br>Check that the roller spins freely.]{lang="en"}
+[Vri den lange røde koblingen så den passer til enden av akslingen.<br>Trykk akslingen og begge pinnene inn samtidig fra høyre.<br>Sjekk at rullen går fritt.]{lang="nb"}
+[Поверните длинный красный соединитель так, чтобы его отверстие совпало с концом оси.<br>Вставьте ось и оба штифта одновременно справа.<br>Проверьте, что ролик свободно вращается.]{lang="ru"}
+[Drehe den langen roten Verbinder passend zur Achsspitze.<br>Drücke Achse und beide Stifte von rechts gleichzeitig hinein.<br>Prüfe, ob die Rolle frei dreht.]{lang="de"}]{.step data-step="41" data-page="4"}
 
 [[Fit two black pins in the short arm from the right.<br>Leave the corner empty.<br>Point the long arm back.]{lang="en"}
 [Sett to svarte pinner i den korte armen fra høyre.<br>La hjørnet være ledig.<br>La den lange armen peke bakover.]{lang="nb"}
@@ -243,15 +243,15 @@
 [Сдвиньте жёлтую полувтулку справа до балки.]{lang="ru"}
 [Schiebe eine gelbe Halbbuchse von rechts bis an den Balken.]{lang="de"}]{.step data-step="44" data-page="4"}
 
-[[Face the shallow side of the bare rim towards the bush.<br>Slide the rim on from the right.<br>Leave the tip free for the red connector.]{lang="en"}
-[Vend den grunne siden av felgen uten dekk mot bøssingen.<br>Skyv felgen på fra høyre.<br>La enden være fri for den røde koblingen.]{lang="nb"}
-[Обратите неглубокую сторону обода без шины к втулке.<br>Наденьте обод справа.<br>Оставьте конец свободным для красного соединителя.]{lang="ru"}
-[Die flache Seite der Felge ohne Reifen zeigt zur Buchse.<br>Schiebe die Felge von rechts auf.<br>Lass die Spitze für den roten Verbinder frei.]{lang="de"}]{.step data-step="45" data-page="4"}
+[[Face the shallow side of the bare rim towards the bush.<br>Slide the rim on from the right.<br>Leave the tip free for the long red connector.]{lang="en"}
+[Vend den grunne siden av felgen uten dekk mot bøssingen.<br>Skyv felgen på fra høyre.<br>La enden være fri for den lange røde koblingen.]{lang="nb"}
+[Обратите неглубокую сторону обода без шины к втулке.<br>Наденьте обод справа.<br>Оставьте конец свободным для длинного красного соединителя.]{lang="ru"}
+[Die flache Seite der Felge ohne Reifen zeigt zur Buchse.<br>Schiebe die Felge von rechts auf.<br>Lass die Spitze für den langen roten Verbinder frei.]{lang="de"}]{.step data-step="45" data-page="4"}
 
-[[Turn the red connector to line up with the axle tip.<br>From the left, press the axle and both pins in together.<br>Check that the roller spins freely.]{lang="en"}
-[Vri den røde koblingen så den passer til enden av akslingen.<br>Trykk akslingen og begge pinnene inn samtidig fra venstre.<br>Sjekk at rullen går fritt.]{lang="nb"}
-[Поверните красный соединитель, совместив гнездо с осью.<br>Вставьте ось и оба штифта одновременно слева.<br>Проверьте, что ролик свободно вращается.]{lang="ru"}
-[Drehe den roten Verbinder passend zur Achsspitze.<br>Drücke Achse und beide Stifte von links gleichzeitig hinein.<br>Prüfe, ob die Rolle frei dreht.]{lang="de"}]{.step data-step="46" data-page="4"}
+[[Turn the long red connector to line up with the axle tip.<br>From the left, press the axle and both pins in together.<br>Check that the roller spins freely.]{lang="en"}
+[Vri den lange røde koblingen så den passer til enden av akslingen.<br>Trykk akslingen og begge pinnene inn samtidig fra venstre.<br>Sjekk at rullen går fritt.]{lang="nb"}
+[Поверните длинный красный соединитель так, чтобы его отверстие совпало с концом оси.<br>Вставьте ось и оба штифта одновременно слева.<br>Проверьте, что ролик свободно вращается.]{lang="ru"}
+[Drehe den langen roten Verbinder passend zur Achsspitze.<br>Drücke Achse und beide Stifte von links gleichzeitig hinein.<br>Prüfe, ob die Rolle frei dreht.]{lang="de"}]{.step data-step="46" data-page="4"}
 
 ::::
 
@@ -270,11 +270,11 @@
 [Drehe den Roboter um.<br>Drücke den Rahmen von der Unterseite her unter die Anschlüsse 1–4.<br>Lass Teile und Kabel montiert, auch wenn sie im Bild fehlen.]{lang="de"}]{.step data-step="48" data-page="6"}
 
 [[Fit the round blue end in hole 2 of the 9L beam.<br>Fit the black pin in hole 7, counted from the same end.<br>Keep the robot upside down.]{lang="en"}
-[Sett den runde blå enden i hull 2 på nihullsbjelken.<br>Sett inn den svarte pinnen i hull 7, telt fra samme ende.<br>La roboten ligge opp ned.]{lang="nb"}
+[Sett den runde blå enden i hull 2 på 9L-bjelken.<br>Sett inn den svarte pinnen i hull 7, telt fra samme ende.<br>La roboten ligge opp ned.]{lang="nb"}
 [Вставьте круглый синий конец в отверстие 2 балки 9L.<br>Вставьте чёрный штифт в отверстие 7, считая от того же края.<br>Оставьте робота перевёрнутым.]{lang="ru"}
-[Stecke das runde blaue Ende in Loch 2 des Neunerbalkens.<br>Stecke den schwarzen Stift in Loch 7, vom selben Ende gezählt.<br>Lass den Roboter auf dem Kopf stehen.]{lang="de"}]{.step data-step="49" data-page="4"}
+[Stecke das runde blaue Ende in Loch 2 des 9L-Balkens.<br>Stecke den schwarzen Stift in Loch 7, vom selben Ende gezählt.<br>Lass den Roboter auf dem Kopf stehen.]{lang="de"}]{.step data-step="49" data-page="4"}
 
-[[Slide the rail in from the front through the frame, clear of any gyro cable.<br>Align blue with the motor and black with the frame.<br>Press the rail outwards from the centre.]{lang="en"}
+[[Slide the beam in from the front through the frame, clear of any gyro cable.<br>Align blue with the motor and black with the frame.<br>Press the beam outwards from the centre.]{lang="en"}
 [Skyv bjelken inn forfra gjennom rammen uten å klemme gyrokabelen.<br>Rett blå pinne mot motoren og svart mot rammen.<br>Trykk bjelken utover fra midten.]{lang="nb"}
 [Вдвиньте балку спереди через раму, не зажимая кабель гироскопа.<br>Направьте синий штифт к мотору, чёрный к раме.<br>Прижмите балку от центра наружу.]{lang="ru"}
 [Schiebe den Balken von vorn durch den Rahmen, ohne das Gyrokabel einzuklemmen.<br>Richte Blau am Motor und Schwarz am Rahmen aus.<br>Drücke den Balken von der Mitte nach außen.]{lang="de"}]{.step data-step="50" data-page="4"}
@@ -290,11 +290,11 @@
 [Stelle den Roboter aufrecht.<br>Der lange Schenkel zeigt zum Boden.<br>Stecke den Winkel von außen in die zwei vorderen Löcher.]{lang="de"}]{.step data-step="52" data-page="6"}
 
 [[Fit the round blue end in hole 2 of the 9L beam.<br>Fit the black pin in hole 7, counted from the same end.<br>Turn the robot upside down.]{lang="en"}
-[Sett den runde blå enden i hull 2 på nihullsbjelken.<br>Sett inn den svarte pinnen i hull 7, telt fra samme ende.<br>Snu roboten opp ned.]{lang="nb"}
+[Sett den runde blå enden i hull 2 på 9L-bjelken.<br>Sett inn den svarte pinnen i hull 7, telt fra samme ende.<br>Snu roboten opp ned.]{lang="nb"}
 [Вставьте круглый синий конец в отверстие 2 балки 9L.<br>Вставьте чёрный штифт в отверстие 7, считая от того же края.<br>Переверните робота.]{lang="ru"}
-[Stecke das runde blaue Ende in Loch 2 des Neunerbalkens.<br>Stecke den schwarzen Stift in Loch 7, vom selben Ende gezählt.<br>Drehe den Roboter auf den Kopf.]{lang="de"}]{.step data-step="53" data-page="4"}
+[Stecke das runde blaue Ende in Loch 2 des 9L-Balkens.<br>Stecke den schwarzen Stift in Loch 7, vom selben Ende gezählt.<br>Drehe den Roboter auf den Kopf.]{lang="de"}]{.step data-step="53" data-page="4"}
 
-[[Slide the rail in from the front through the frame, clear of any gyro cable.<br>Align blue with the motor and black with the frame.<br>Press the rail outwards from the centre.]{lang="en"}
+[[Slide the beam in from the front through the frame, clear of any gyro cable.<br>Align blue with the motor and black with the frame.<br>Press the beam outwards from the centre.]{lang="en"}
 [Skyv bjelken inn forfra gjennom rammen uten å klemme gyrokabelen.<br>Rett blå pinne mot motoren og svart mot rammen.<br>Trykk bjelken utover fra midten.]{lang="nb"}
 [Вдвиньте балку спереди через раму, не зажимая кабель гироскопа.<br>Направьте синий штифт к мотору, чёрный к раме.<br>Прижмите балку от центра наружу.]{lang="ru"}
 [Schiebe den Balken von vorn durch den Rahmen, ohne das Gyrokabel einzuklemmen.<br>Richte Blau am Motor und Schwarz am Rahmen aus.<br>Drücke den Balken von der Mitte nach außen.]{lang="de"}]{.step data-step="54" data-page="4"}
@@ -406,15 +406,15 @@
 [Возьмите передний конец кабеля 50 см из шага 18.<br>Вставьте штекер в гироскоп сзади.<br>Перед отключением кабеля сначала снимите гироскоп.]{lang="ru"}
 [Nimm das vordere Ende des 50-cm-Kabels aus Schritt 18.<br>Stecke den Stecker von hinten in den Gyrosensor.<br>Nimm den Sensor vor dem späteren Ausstecken ab.]{lang="de"}]{.step data-step="73" data-page="7"}
 
-[[Turn the robot upside down.<br>Hold the three-hole beam behind the bar and both loose axles steady until 75.<br>Insert both studded axles from the front. Leave a half-stud gap under each head.]{lang="en"}
-[Snu roboten opp ned.<br>Hold trehullsbjelken bak stangen og støtt begge de løse akslingene til 75.<br>Sett inn begge akslingene forfra. La det være en halv knott under hvert hode.]{lang="nb"}
-[Переверните робота.<br>Держите балку с тремя отверстиями за перекладиной и обе свободные оси до шага 75.<br>Спереди вставьте оси с выступом, оставив под шляпками зазор в полделения.]{lang="ru"}
-[Drehe den Roboter um.<br>Halte den Dreierbalken hinter dem Steg und beide losen Achsen bis Schritt 75 fest.<br>Schiebe die Achsen von vorn ein. Lass unter jedem Kopf eine halbe Noppe frei.]{lang="de"}]{.step data-step="74" data-page="7"}
+[[Turn the robot upside down.<br>Hold the 3L beam behind the bar and both loose axles steady until 75.<br>Insert both studded axles from the front. Leave a half-stud gap under each head.]{lang="en"}
+[Snu roboten opp ned.<br>Hold 3L-bjelken bak stangen og støtt begge de løse akslingene til 75.<br>Sett inn begge akslingene forfra. La det være en halv knott under hvert hode.]{lang="nb"}
+[Переверните робота.<br>Держите балку 3L за перекладиной и обе свободные оси до шага 75.<br>Спереди вставьте оси с выступом, оставив под шляпками зазор в полделения.]{lang="ru"}
+[Drehe den Roboter um.<br>Halte den 3L-Balken hinter dem Steg und beide losen Achsen bis Schritt 75 fest.<br>Schiebe die Achsen von vorn ein. Lass unter jedem Kopf eine halbe Noppe frei.]{lang="de"}]{.step data-step="74" data-page="7"}
 
-[[Lower the gyro behind the frame, arrows towards the EV3.<br>From behind, align the two cross holes with the axle tips.<br>Push both axles in from the front until the stops touch the frame.]{lang="en"}
-[Senk gyroen bak rammen med pilene mot EV3.<br>Rett inn begge krysshullene bakfra mot endene av akslingene.<br>Trykk begge akslingene inn forfra til de stopper mot rammen.]{lang="nb"}
-[Опустите гироскоп за рамой стрелками к EV3.<br>Сзади совместите оба крестообразных отверстия с концами осей.<br>Вдавите обе оси спереди до упора в раму.]{lang="ru"}
-[Senke den Sensor hinter den Rahmen. Die Pfeile zeigen zum EV3.<br>Richte die beiden Kreuzlöcher von hinten an den Achsspitzen aus.<br>Drücke beide Achsen von vorn bis zum Anschlag am Rahmen ein.]{lang="de"}]{.step data-step="75" data-page="7"}
+[[Lower the gyro behind the frame, arrows towards the EV3.<br>From behind, align the two cross holes with the axle tips.<br>Push both axles in from the front until the heads touch the frame.]{lang="en"}
+[Senk gyroen bak rammen med pilene mot EV3.<br>Rett inn begge krysshullene bakfra mot endene av akslingene.<br>Trykk begge akslingene inn forfra til hodene ligger mot rammen.]{lang="nb"}
+[Опустите гироскоп за рамой стрелками к EV3.<br>Сзади совместите оба крестообразных отверстия с концами осей.<br>Вдавите обе оси спереди, пока шляпки не коснутся рамы.]{lang="ru"}
+[Senke den Sensor hinter den Rahmen. Die Pfeile zeigen zum EV3.<br>Richte die beiden Kreuzlöcher von hinten an den Achsspitzen aus.<br>Drücke beide Achsen von vorn ein, bis die Köpfe am Rahmen anliegen.]{lang="de"}]{.step data-step="75" data-page="7"}
 
 [[Stand the robot upright on a flat surface.<br>Loop the cable along the speaker side, clear of the screen and buttons.<br>With the robot still, plug into port 2 from the front.]{lang="en"}
 [Sett roboten på hjulene på et flatt underlag.<br>Før kabelen i en bue langs siden med høyttaleren, uten å dekke skjermen eller knappene.<br>Sett pluggen i port 2 forfra mens roboten står i ro.]{lang="nb"}
@@ -472,10 +472,10 @@
 [Без датчика касания → инфракрасный 90, цвет 95 или проверка 101.<br>С двумя датчиками цвета соберите узел касания по шаг 88 включительно.<br>Вставьте два штифта в короткое плечо, один на углу.]{lang="ru"}
 [Ohne Berührungssensor → Infrarot 90, Farbe 95 oder Abschluss 101.<br>Bei zwei Farbsensoren baue den Berührungssensor nur bis Schritt 88.<br>Stecke zwei Stifte in den kurzen Schenkel, einen ins Eckloch.]{lang="de"}]{.step data-step="85" data-page="7"}
 
-[[Turn the beam over.<br>Insert a black pin by the corner.<br>Insert the blue cross end at the far tip.]{lang="en"}
-[Snu bjelken.<br>Sett en svart pinne ved hjørnet.<br>Sett den blå kryssenden i det ytterste hullet.]{lang="nb"}
-[Переверните балку.<br>Вставьте чёрный штифт рядом с углом.<br>Вставьте синий крестовой конец в крайнее отверстие.]{lang="ru"}
-[Wende den Balken.<br>Stecke neben der Ecke einen schwarzen Stift ein.<br>Stecke das blaue Kreuzende in das letzte Loch.]{lang="de"}]{.step data-step="86" data-page="7"}
+[[Turn the bracket over.<br>Insert a black pin by the corner.<br>Insert the blue cross end at the far tip.]{lang="en"}
+[Snu vinkelen.<br>Sett en svart pinne ved hjørnet.<br>Sett den blå kryssenden i det ytterste hullet.]{lang="nb"}
+[Переверните уголок.<br>Вставьте чёрный штифт рядом с углом.<br>Вставьте синий крестовой конец в крайнее отверстие.]{lang="ru"}
+[Wende den Winkel.<br>Stecke neben der Ecke einen schwarzen Stift ein.<br>Stecke das blaue Kreuzende in das letzte Loch.]{lang="de"}]{.step data-step="86" data-page="7"}
 
 [[The red button faces forward.<br>Press the touch sensor onto both pins.<br>For testing later, use a narrow target that reaches the button.]{lang="en"}
 [Den røde knappen vender frem.<br>Trykk trykksensoren på begge pinnene.<br>Bruk senere et smalt mål som når knappen.]{lang="nb"}
@@ -497,10 +497,10 @@
 [Без инфракрасного датчика → цвет 95 или проверка 101.<br>Вставьте два штифта в короткое плечо, один на углу.]{lang="ru"}
 [Ohne Infrarotsensor → Farbe 95 oder Abschluss 101.<br>Stecke zwei Stifte in den kurzen Schenkel, einen ins Eckloch.]{lang="de"}]{.step data-step="90" data-page="7"}
 
-[[Turn the beam over.<br>Insert a black pin by the corner.<br>Insert the blue cross end at the far tip.]{lang="en"}
-[Snu bjelken.<br>Sett en svart pinne ved hjørnet.<br>Sett den blå kryssenden i det ytterste hullet.]{lang="nb"}
-[Переверните балку.<br>Вставьте чёрный штифт рядом с углом.<br>Вставьте синий крестовой конец в крайнее отверстие.]{lang="ru"}
-[Wende den Balken.<br>Stecke neben der Ecke einen schwarzen Stift ein.<br>Stecke das blaue Kreuzende in das letzte Loch.]{lang="de"}]{.step data-step="91" data-page="7"}
+[[Turn the bracket over.<br>Insert a black pin by the corner.<br>Insert the blue cross end at the far tip.]{lang="en"}
+[Snu vinkelen.<br>Sett en svart pinne ved hjørnet.<br>Sett den blå kryssenden i det ytterste hullet.]{lang="nb"}
+[Переверните уголок.<br>Вставьте чёрный штифт рядом с углом.<br>Вставьте синий крестовой конец в крайнее отверстие.]{lang="ru"}
+[Wende den Winkel.<br>Stecke neben der Ecke einen schwarzen Stift ein.<br>Stecke das blaue Kreuzende in das letzte Loch.]{lang="de"}]{.step data-step="91" data-page="7"}
 
 [[The dark window faces forward.<br>Press the infrared sensor onto both pins.]{lang="en"}
 [Det mørke vinduet vender frem.<br>Trykk den infrarøde sensoren på begge pinnene.]{lang="nb"}
@@ -600,10 +600,10 @@
 [Попросите помощника держать EV3 до снятия на шаге 108.<br>Снимите стойку с роликом вместе влево.<br>Оставьте ось 2L в длинном красном соединителе до шага 113.]{lang="ru"}
 [Lass dir den EV3 bis zum Abheben in Schritt 108 halten.<br>Ziehe die Strebe samt Rolle nach links ab.<br>Lass die 2L-Achse bis Schritt 113 im langen roten Verbinder.]{lang="de"}]{.step data-step="107" data-page="0"}
 
-[[Lift the EV3 straight up.<br>Leave the two black pins in the front frame.<br>Keep any gyro cable between the motors until 112.]{lang="en"}
-[Løft EV3-klossen rett opp.<br>La de to svarte pinnene sitte i frontrammen.<br>La eventuell gyrokabel ligge mellom motorene til trinn 112.]{lang="nb"}
-[Поднимите блок EV3 прямо вверх.<br>Оставьте два чёрных штифта в передней раме.<br>Оставьте кабель гироскопа между моторами до шага 112.]{lang="ru"}
-[Hebe den EV3 gerade nach oben ab.<br>Lass die beiden schwarzen Stifte im vorderen Rahmen.<br>Lass ein Gyrokabel bis Schritt 112 zwischen den Motoren.]{lang="de"}]{.step data-step="108" data-page="0"}
+[[Lift the EV3 straight up.<br>Leave the two black pins in the small frame.<br>Keep any gyro cable between the motors until 112.]{lang="en"}
+[Løft EV3 rett opp.<br>La de to svarte pinnene sitte i den lille rammen.<br>La eventuell gyrokabel ligge mellom motorene til trinn 112.]{lang="nb"}
+[Поднимите EV3 прямо вверх.<br>Оставьте два чёрных штифта в маленькой раме.<br>Оставьте кабель гироскопа между моторами до шага 112.]{lang="ru"}
+[Hebe den EV3 gerade nach oben ab.<br>Lass die beiden schwarzen Stifte im kleinen Rahmen.<br>Lass ein Gyrokabel bis Schritt 112 zwischen den Motoren.]{lang="de"}]{.step data-step="108" data-page="0"}
 
 [[Lay the EV3 screen down on a soft cloth.<br>Press the two catches on the same side.<br>Lift the lid off, starting at the catches.]{lang="en"}
 [Legg EV3 med skjermen ned på en myk klut.<br>Trykk inn begge låsetappene på samme side.<br>Løft av lokket med låsetappene først.]{lang="nb"}
@@ -616,7 +616,7 @@
 [Nimm die alten AA-Batterien heraus (nach Akkueinbau → 112).<br>Setze den Akku von oben statt des Deckels ein.<br>Oder setze sechs neue AA-Batterien von oben nach + und − ein.]{lang="de"}]{.step data-step="110" data-page="0"}
 
 [[Hook the edge opposite the catches into the EV3.<br>Press the lid down from above until both catches click.]{lang="en"}
-[Hekt kanten på motsatt side av låsetappene inn i EV3-klossen.<br>Trykk lokket ned ovenfra til begge låsetappene klikker.]{lang="nb"}
+[Hekt kanten på motsatt side av låsetappene inn i EV3.<br>Trykk lokket ned ovenfra til begge låsetappene klikker.]{lang="nb"}
 [Вставьте в пазы край крышки EV3 напротив защёлок.<br>Прижмите крышку сверху до щелчка обеих защёлок.]{lang="ru"}
 [Hake den Rand gegenüber den Laschen am EV3 ein.<br>Drücke von oben auf den Deckel, bis beide Laschen einrasten.]{lang="de"}]{.step data-step="111" data-page="0"}
 
@@ -625,24 +625,24 @@
 [Соберите всё в обратном порядке от шага 108 до 103.<br>Уложите кабель гироскопа плашмя между моторами, если он есть.<br>Наденьте EV3 сверху на оба штифта, порты 1–4 над ступицами.]{lang="ru"}
 [Baue alles in umgekehrter Reihenfolge an, Schritt 108 bis 103.<br>Lass das Gyrokabel, falls vorhanden, flach zwischen den Motoren.<br>Setze den EV3 von oben auf beide Stifte, Anschlüsse 1–4 über den Naben.]{lang="de"}]{.step data-step="112" data-page="0"}
 
-[[Support the EV3 until both uprights are on at 114.<br>Aim the 2L axle at the round hole in the red connector.<br>Press the upright and axle in together from the left.]{lang="en"}
-[Støtt EV3 til begge stolpene er på i trinn 114.<br>Rett 2L-akslingen mot det runde hullet i den røde koblingen.<br>Trykk stolpen og akslingen inn samtidig fra venstre.]{lang="nb"}
-[Поддерживайте EV3 до установки обеих стоек на шаге 114.<br>Направьте ось 2L в круглое отверстие красного соединителя.<br>Вставьте стойку и ось одновременно слева.]{lang="ru"}
-[Stütze den EV3 bis zur zweiten Strebe in Schritt 114.<br>Richte die 2L-Achse am runden Loch des roten Verbinders aus.<br>Drücke Strebe und Achse von links gleichzeitig hinein.]{lang="de"}]{.step data-step="113" data-page="0"}
+[[Support the EV3 until both uprights are on at 114.<br>Aim the 2L axle at the round hole in the short red connector on the robot.<br>Press the upright and axle in together from the left.]{lang="en"}
+[Støtt EV3 til begge stolpene er på i trinn 114.<br>Rett 2L-akslingen mot det runde hullet i den korte røde koblingen på roboten.<br>Trykk stolpen og akslingen inn samtidig fra venstre.]{lang="nb"}
+[Поддерживайте EV3 до установки обеих стоек на шаге 114.<br>Направьте ось 2L в круглое отверстие короткого красного соединителя на роботе.<br>Вставьте стойку и ось одновременно слева.]{lang="ru"}
+[Stütze den EV3 bis zur zweiten Strebe in Schritt 114.<br>Richte die 2L-Achse am runden Loch des kurzen roten Verbinders am Roboter aus.<br>Drücke Strebe und Achse von links gleichzeitig hinein.]{lang="de"}]{.step data-step="113" data-page="0"}
 
-[[Keep supporting the EV3 until this upright is on.<br>Aim the 2L axle at the round hole in the red connector.<br>Press the upright and axle in together from the right.]{lang="en"}
-[Støtt EV3 til denne stolpen sitter på.<br>Rett 2L-akslingen mot det runde hullet i den røde koblingen.<br>Trykk stolpen og akslingen inn samtidig fra høyre.]{lang="nb"}
-[Поддерживайте EV3, пока не закрепите эту стойку.<br>Направьте ось 2L в круглое отверстие красного соединителя.<br>Вставьте стойку и ось одновременно справа.]{lang="ru"}
-[Stütze den EV3, bis diese Strebe sitzt.<br>Richte die 2L-Achse am runden Loch des roten Verbinders aus.<br>Drücke Strebe und Achse von rechts gleichzeitig hinein.]{lang="de"}]{.step data-step="114" data-page="0"}
+[[Keep supporting the EV3 until this upright is on.<br>Aim the 2L axle at the round hole in the short red connector on the robot.<br>Press the upright and axle in together from the right.]{lang="en"}
+[Støtt EV3 til denne stolpen sitter på.<br>Rett 2L-akslingen mot det runde hullet i den korte røde koblingen på roboten.<br>Trykk stolpen og akslingen inn samtidig fra høyre.]{lang="nb"}
+[Поддерживайте EV3, пока не закрепите эту стойку.<br>Направьте ось 2L в круглое отверстие короткого красного соединителя на роботе.<br>Вставьте стойку и ось одновременно справа.]{lang="ru"}
+[Stütze den EV3, bis diese Strebe sitzt.<br>Richte die 2L-Achse am runden Loch des kurzen roten Verbinders am Roboter aus.<br>Drücke Strebe und Achse von rechts gleichzeitig hinein.]{lang="de"}]{.step data-step="114" data-page="0"}
 
 [[Bring the bent support in from the left, together with the infrared sensor if it is fitted.<br>Press two pins into the EV3 and two into the motor together.<br>Check that the left roller spins freely.]{lang="en"}
-[Sett den bøyde støtten på fra venstre, sammen med den infrarøde sensoren hvis den er montert.<br>Trykk to pinner inn i EV3-klossen og to i motoren samtidig.<br>Sjekk at venstre rulle går fritt.]{lang="nb"}
-[Подведите изогнутую опору слева вместе с инфракрасным датчиком, если он есть.<br>Одновременно вставьте два штифта в блок EV3 и два в мотор.<br>Проверьте, что левый ролик свободно вращается.]{lang="ru"}
+[Sett den bøyde støtten på fra venstre, sammen med den infrarøde sensoren hvis den er montert.<br>Trykk to pinner inn i EV3 og to i motoren samtidig.<br>Sjekk at venstre rulle går fritt.]{lang="nb"}
+[Подведите изогнутую опору слева вместе с инфракрасным датчиком, если он есть.<br>Одновременно вставьте два штифта в EV3 и два в мотор.<br>Проверьте, что левый ролик свободно вращается.]{lang="ru"}
 [Setze die gebogene Stütze samt Infrarotsensor, falls vorhanden, von links an.<br>Drücke gleichzeitig zwei Stifte in den EV3 und zwei in den Motor.<br>Prüfe, ob sich die linke Rolle frei dreht.]{lang="de"}]{.step data-step="115" data-page="0"}
 
 [[Bring the bent support in from the right, together with the touch sensor if it is fitted.<br>Press two pins into the EV3 and two into the motor together.<br>Check that the right roller spins freely.]{lang="en"}
-[Sett den bøyde støtten på fra høyre, sammen med trykksensoren hvis den er montert.<br>Trykk to pinner inn i EV3-klossen og to i motoren samtidig.<br>Sjekk at høyre rulle går fritt.]{lang="nb"}
-[Подведите изогнутую опору справа вместе с датчиком касания, если он есть.<br>Одновременно вставьте два штифта в блок EV3 и два в мотор.<br>Проверьте, что правый ролик свободно вращается.]{lang="ru"}
+[Sett den bøyde støtten på fra høyre, sammen med trykksensoren hvis den er montert.<br>Trykk to pinner inn i EV3 og to i motoren samtidig.<br>Sjekk at høyre rulle går fritt.]{lang="nb"}
+[Подведите изогнутую опору справа вместе с датчиком касания, если он есть.<br>Одновременно вставьте два штифта в EV3 и два в мотор.<br>Проверьте, что правый ролик свободно вращается.]{lang="ru"}
 [Setze die gebogene Stütze samt Berührungssensor, falls vorhanden, von rechts an.<br>Drücke gleichzeitig zwei Stifte in den EV3 und zwei in den Motor.<br>Prüfe, ob sich die rechte Rolle frei dreht.]{lang="de"}]{.step data-step="116" data-page="0"}
 
 [[Use the port list you made in 103.<br>Click plugs into A–C from behind and 1–4 from the front.<br>Check the cables and wheels as in step 101.]{lang="en"}

@@ -20,7 +20,7 @@ SHEETS = """::::: {#guide-enterprise .course}
 ::: {.sheets}
 
 - ![Enterprise by Sanjay and Arvind Seshan](enterprise/page-1.webp)
-- ![Home set 31313 and optional modules](enterprise/page-2.webp)
+- ![Home Set 31313 and optional modules](enterprise/page-2.webp)
 - ![Steps 1–6. Motors, frame and EV3 brick](enterprise/page-3.png)
 - ![Steps 7–11. Rear supports and small wheels](enterprise/page-4.png)
 - ![Steps 12–15. Axles and drive wheels](enterprise/page-5.png)

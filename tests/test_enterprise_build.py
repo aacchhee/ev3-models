@@ -92,7 +92,7 @@ class EnterpriseBuild(TestCase):
 
     def test_long_pin_collars(self):
         # A 6558 collar sits 10 LDU towards local -X. Its long end
-        # enters the three-hole beam before the bent support caps it.
+        # enters the 3L beam before the bent support caps it.
         for side, ident, short, bent in [('left',76,77,26), ('right',102,101,24)]:
             pin = self.placement(ident)
             self.assertEqual(pin[2], self.placement(short)[2])
@@ -125,7 +125,7 @@ class EnterpriseBuild(TestCase):
             self.assertEqual(self.plan['routes'][cable]['part'], part)
 
     def test_rear_link_pivots_in_round_hole(self):
-        # The 32013 round bore lies along local X, the cross socket along Z.
+        # The 32013 round bore lies along local X, the cross hole along Z.
         for name, connector, axle, pin in (('rear-link-right',49,47,48), ('rear-link-left',90,88,89)):
             block, shaft, support = map(self.placement, (connector,axle,pin))
             self.assertEqual(block[:2], shaft[:2])
@@ -136,7 +136,7 @@ class EnterpriseBuild(TestCase):
             self.assertEqual(support[1:3], block[1:3])
             for actions, bore, socket in zip(self.steps[name]['text'],
                     ('round hole', 'runde hullet', 'круглое отверстие', 'runde Loch'),
-                    ('cross socket', 'krysshullet', 'крестообразное отверстие', 'Kreuzloch'), strict=True):
+                    ('cross hole', 'krysshullet', 'крестообразное отверстие', 'Kreuzloch'), strict=True):
                 self.assertIn(bore, actions[0])
                 self.assertIn(socket, actions[1])
 
