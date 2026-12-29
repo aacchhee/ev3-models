@@ -4068,24 +4068,24 @@ Baue das Fahrgestell ohne Aufsatz. Manche Nahansichten blenden frühere Teile un
 
 **EN**
 
-1. Place a light box 5 cm in front of the bumper.
-2. Start dock.py on the real EV3 with both red sockets empty.
-3. Tap the centre button at “Press center”.
+1. Download dock.py from Model files at the bottom of this page. Open it in Brick Studio with Open code.
+2. Place a light box 5 cm in front of the bumper. Leave both red sockets empty.
+3. Start the program on the real EV3. Tap the centre button at “Press center”.
 
 **NB**
 
-1. Sett en lett eske 5 cm foran støtfangeren.
-2. Start dock.py på den ekte EV3-en med begge de røde uttakene tomme.
-3. Trykk kort på midtknappen når du ser «Press center».
+1. Last ned dock.py fra Modellfiler nederst på denne siden. Åpne filen i Brick Studio med Åpne kode.
+2. Sett en lett eske 5 cm foran støtfangeren. La begge de røde uttakene stå tomme.
+3. Start programmet på den ekte EV3-en. Trykk kort på midtknappen når du ser «Press center».
 
 **RU**
 
-1. Поставьте лёгкую коробку в 5 см перед бампером.
-2. Запустите dock.py на настоящем EV3 с пустыми красными гнёздами.
-3. При надписи «Press center» коротко нажмите центральную кнопку.
+1. Скачайте dock.py: ссылка «Файлы модели» внизу этой страницы. Откройте файл в Brick Studio кнопкой «Открыть код».
+2. Поставьте лёгкую коробку в 5 см перед бампером. Оставьте красные гнёзда пустыми.
+3. Запустите программу на настоящем EV3. При надписи «Press center» коротко нажмите центральную кнопку.
 
 **DE**
 
-1. Stelle einen leichten Karton 5 cm vor die Stoßstange.
-2. Starte dock.py auf dem echten EV3 mit leeren roten Aufnahmen.
-3. Drücke bei „Press center“ kurz die Mitteltaste.
+1. Lade dock.py herunter, unter Modelldateien am Ende dieser Seite. Öffne die Datei in Brick Studio mit Code öffnen.
+2. Stelle einen leichten Karton 5 cm vor die Stoßstange. Lass beide roten Aufnahmen frei.
+3. Starte das Programm auf dem echten EV3. Drücke bei „Press center“ kurz die Mitteltaste.

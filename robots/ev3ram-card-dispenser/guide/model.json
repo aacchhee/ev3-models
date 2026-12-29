@@ -752,10 +752,10 @@
     },
     {
       "text": [
-        "Slide each axle through the frame.\nLeave one hole free outside.",
+        "Slide each axle through the frame.\nLeave one hole of axle sticking out.",
         "Skyv hver aksling gjennom rammen.\nLa ett hull stikke ut.",
         "Вставьте оси сквозь рамку.\nОставьте снаружи по одному делению.",
-        "Schiebe die Achsen durch den Rahmen.\nLass außen je ein Loch frei."
+        "Schiebe die Achsen durch den Rahmen.\nLass außen je ein Loch der Achse überstehen."
       ],
       "parts": "4519-71:2",
       "detail": 1
@@ -2176,19 +2176,19 @@
     },
     {
       "text": [
-        "Centre the chute and load two cards.\nPress the centre button.\nTo skip, hold the touch sensor through the pause until the next turn starts.",
-        "Rett opp kortsjakten og legg i to kort.\nTrykk på midtknappen.\nFor å stå over, hold trykksensoren inne gjennom pausen til neste dreining starter.",
-        "Выровняйте лоток и вложите две карты.\nНажмите центральную кнопку.\nЧтобы пропустить ход, держите датчик касания нажатым всю паузу до начала следующего поворота.",
-        "Stelle die Rutsche gerade und lege zwei Karten ein.\nDrücke die Mitteltaste.\nZum Aussetzen halte den Berührungssensor über die Pause bis zum nächsten Schwenk gedrückt."
+        "Download deal.py from Model files at the bottom of this page. Open it in Brick Studio with Open code.\nCentre the chute and load two cards. Start the program and press the centre button.\nTo skip, hold the touch sensor through the pause until the next turn starts.",
+        "Last ned deal.py fra Modellfiler nederst på denne siden. Åpne filen i Brick Studio med Åpne kode.\nRett opp kortsjakten og legg i to kort. Start programmet og trykk på midtknappen.\nFor å stå over, hold trykksensoren inne gjennom pausen til neste dreining starter.",
+        "Скачайте deal.py: ссылка «Файлы модели» внизу этой страницы. Откройте файл в Brick Studio кнопкой «Открыть код».\nВыровняйте лоток и вложите две карты. Запустите программу и нажмите центральную кнопку.\nЧтобы пропустить ход, держите датчик касания нажатым всю паузу до начала следующего поворота.",
+        "Lade deal.py herunter, unter Modelldateien am Ende dieser Seite. Öffne die Datei in Brick Studio mit Code öffnen.\nStelle die Rutsche gerade und lege zwei Karten ein. Starte das Programm und drücke die Mitteltaste.\nZum Aussetzen halte den Berührungssensor über die Pause bis zum nächsten Schwenk gedrückt."
       ],
       "parts": ""
     },
     {
       "text": [
-        "Switch off.\nLift the EV3 with the touch sensor.",
-        "Slå av.\nLøft EV3-en med trykksensoren.",
-        "Выключите EV3.\nПоднимите блок вместе с датчиком касания.",
-        "Schalte aus.\nHebe den EV3 mit dem Berührungssensor ab."
+        "Switch off.\nLift the EV3 straight up. The touch sensor and the cables stay on.",
+        "Slå av.\nLøft EV3-en rett opp. Trykksensoren og kablene blir sittende på.",
+        "Выключите EV3.\nПоднимите блок прямо вверх. Датчик касания и кабели остаются на нём.",
+        "Schalte aus.\nHebe den EV3 gerade nach oben ab. Der Berührungssensor und die Kabel bleiben dran."
       ],
       "parts": "",
       "optional": 1

@@ -632,8 +632,10 @@ robots:
     summary: ["This rolling robot can follow a stripe and watch for obstacles ahead.","Denne roboten kan følge en stripe og se etter hindringer foran seg.","Этот робот едет по полосе и замечает преграды впереди.","Dieser Roboter folgt einem Streifen und achtet auf Hindernisse."]
     projects: ["line","freeze","warehouse"]
   - models: ["kraz3"]
-    summary: ["KRAZ3 nods and reacts to colours and touch.","KRAZ3 nikker og reagerer på farger og berøring.","KRAZ3 качает головой, реагирует на цвета и касания.","KRAZ3 nickt und reagiert auf Farben und Berührungen."]
+    summary: ["KRAZ3 nods and reacts to colours and touch.","KRAZ3 nikker og reagerer på farger og berøring.","KRAZ3 кивает и реагирует на цвета и касания.","KRAZ3 nickt und reagiert auf Farben und Berührungen."]
     projects: ["pet","ir","dance"]
+    use:
+      - ["At a plus speed it drives backwards, away from the display. Choose a minus speed to drive display first.", "Med pluss foran farten kjører den bakover, bort fra skjermen. Velg minus for å kjøre med skjermen først.", "При скорости со знаком плюс он едет назад, в сторону от экрана. Чтобы он ехал экраном вперёд, выберите минус.", "Bei Plus fährt er rückwärts, vom Display weg. Wähle Minus, damit er mit dem Display voran fährt."]
   - models: ["mr-b3am"]
     summary: ["A motor feeds a beam past a sensor to estimate its length.","En motor mater en bjelke forbi en sensor for å anslå lengden.","Мотор протягивает балку мимо датчика для оценки длины.","Ein Motor führt einen Balken am Sensor vorbei, um seine Länge zu schätzen."]
     projects: ["measure","bins","repeat"]
@@ -664,6 +666,7 @@ robots:
     use:
       - ["C turns the chute. D feeds the cards. Use 1 for colour and 2 for touch.", "C dreier kortsjakten. D mater ut kortene. Bruk 1 til farge og 2 til trykk.", "C поворачивает лоток. D подаёт карты. Подключите датчик цвета к 1 и касания к 2.", "C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Berührung."]
       - ["Centre the chute before each run. Turn it at most 8° each way to keep the leads clear.", "Rett opp kortsjakten før hver kjøring. Drei høyst 8° hver vei for å holde kablene fri.", "Перед запуском выровняйте лоток. Поворачивайте его не более чем на 8° в каждую сторону, чтобы не задеть кабели.", "Richte die Rutsche vor jedem Start mittig aus. Schwenke sie höchstens 8° zu jeder Seite, damit die Kabel frei bleiben."]
+      - ["Download deal.py from Model files at the bottom of this page. Open it in Brick Studio with Open code. Load two cards, start the program and press the centre button.", "Last ned deal.py fra Modellfiler nederst på denne siden. Åpne filen i Brick Studio med Åpne kode. Legg i to kort, start programmet og trykk på midtknappen.", "Скачайте deal.py: ссылка «Файлы модели» внизу этой страницы. Откройте файл в Brick Studio кнопкой «Открыть код». Вложите две карты, запустите программу и нажмите центральную кнопку.", "Lade deal.py herunter, unter Modelldateien am Ende dieser Seite. Öffne die Datei in Brick Studio mit Code öffnen. Lege zwei Karten ein, starte das Programm und drücke die Mitteltaste."]
   - models: ["egg-decorator-core"]
     summary: ["Draw stripes, waves, zigzags or dots on an egg.", "Tegn striper, bølger, sikksakk eller prikker på et egg.", "Украсьте яйцо полосками, волнами, зигзагами или точками.", "Zeichne Streifen, Wellen, Zickzack oder Punkte auf ein Ei."]
     projects: ["egg","spiral","cycle"]
@@ -688,3 +691,5 @@ robots:
   - models: ["droidbot-model-c"]
     summary: ["Put a light box 5 cm ahead. Leave the red sockets empty. Press and release the centre button. At a touch, the robot backs up and turns both sockets. With no touch, it stops after about 9 cm.", "Sett en lett eske 5 cm foran roboten. La de røde uttakene stå tomme. Trykk på midtknappen og slipp den. Ved treff rygger roboten og dreier begge uttakene. Ellers stopper den etter omtrent 9 cm.", "Поставьте лёгкую коробку в 5 см перед роботом. Оставьте красные гнёзда пустыми. Нажмите и отпустите центральную кнопку. При касании робот отъедет назад и повернёт оба гнезда. Без касания он остановится примерно через 9 см.", "Stelle einen leichten Karton 5 cm vor den Roboter. Lass die roten Aufnahmen frei. Drücke die Mitteltaste und lass sie los. Bei Kontakt fährt der Roboter zurück und dreht beide Aufnahmen. Sonst hält er nach etwa 9 cm an."]
     projects: ["initial","square","dock"]
+    use:
+      - ["Download dock.py from Model files at the bottom of this page. Open it in Brick Studio with Open code. Start it on the EV3 when the box is in place.", "Last ned dock.py fra Modellfiler nederst på denne siden. Åpne filen i Brick Studio med Åpne kode. Start programmet på EV3-en når esken står på plass.", "Скачайте dock.py: ссылка «Файлы модели» внизу этой страницы. Откройте файл в Brick Studio кнопкой «Открыть код». Запустите программу на EV3, когда коробка будет на месте.", "Lade dock.py herunter, unter Modelldateien am Ende dieser Seite. Öffne die Datei in Brick Studio mit Code öffnen. Starte das Programm auf dem EV3, wenn der Karton steht."]

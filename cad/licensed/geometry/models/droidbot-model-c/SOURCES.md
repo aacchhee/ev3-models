@@ -35,6 +35,8 @@ The original 5-hole guides on page 98 overlap the inner sides of both keyed 933c
 
 The middle white 15-hole rail on the numbered side blocks access to the charging socket. Replace it with two grey 7-hole beams, IDs 35 and 230, omitting hole 8 from the rear at X = −160. Add a blue 3L pin through all three layers at X = −120, hole 10 of the old rail. The EV3 stays in place. The rechargeable pack and AA cover have a clear exit below the robot.
 
+Two parts point another way than in the original. The gyro’s cable socket faces the motor ports, where the original drawings turn it to the numbered ports. The spokes of the second drive wheel face outwards like those of the first. Both parts keep their places and their fastenings.
+
 The title page and page 2 identify the revised caster design. Page 2 does not specify a pitch or ground clearance. The ball and two drive tyres can all touch a level floor with the rear raised by about 1 mm. This geometric estimate assumes round, uncompressed tyres. The four small grey pulleys on the corners are horizontal wall rollers.
 
 The [wiring](kit.md), assembly order, instructions, illustrations and docking program are Brick Studio adaptations. The two exceptions in [joint-exceptions.json](joint-exceptions.json) describe the open bush ends on pages 94–96. They use placement numbers from the new LDraw order, with original IDs 195, 198 and 200 in the explanations. The bushes and middle eye accept the same 3L axle.

@@ -2196,13 +2196,13 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 [PDF 118](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=118)
 
-**EN** · Press the 9L beam onto the four black pins at the back of the red double blocks of the large motors. The sensor hangs between the motors, its lens just above the floor.
+**EN** · Pull the loop of green cable 4 back. Put the 9L beam through the loop, so that the cable hangs behind the beam. Press the beam onto the four black pins at the back of the large motors, with the sensor lens just above the floor.
 
-**NB** · Trykk 9L-bjelken på de fire svarte pinnene bak på de røde dobbeltklossene på de store motorene. Sensoren henger mellom motorene med linsen like over gulvet.
+**NB** · Trekk løkken på den grønne kabel 4 bakover. Stikk 9L-bjelken gjennom løkken, så kabelen henger bak bjelken. Trykk bjelken på de fire svarte pinnene bak på de store motorene, med sensorlinsen like over gulvet.
 
-**RU** · Наденьте балку 9L на четыре чёрных штифта сзади на красных двойных блоках больших моторов. Датчик висит между моторами линзой у самого пола.
+**RU** · Оттяните назад петлю зелёного кабеля 4. Проденьте балку 9L через петлю, чтобы кабель оказался позади балки. Наденьте балку на четыре чёрных штифта сзади на больших моторах, чтобы линза датчика была у самого пола.
 
-**DE** · Drücke den 9L-Träger auf die vier schwarzen Stifte hinten an den roten Doppelblöcken der großen Motoren. Der Sensor hängt zwischen den Motoren, die Linse knapp über dem Boden.
+**DE** · Ziehe die Schlaufe des grünen Kabels 4 nach hinten. Schiebe den 9L-Träger durch die Schlaufe, sodass das Kabel hinter dem Träger hängt. Drücke den Träger auf die vier schwarzen Stifte hinten an den großen Motoren, die Linse des Sensors knapp über dem Boden.
 
 ![KRAZ3 · 140](steps/kraz3-140.png)
 

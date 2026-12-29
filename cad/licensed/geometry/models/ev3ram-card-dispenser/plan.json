@@ -3378,7 +3378,7 @@
    "text": [
     [
      "Slide each axle through the frame.",
-     "Leave one hole free outside."
+     "Leave one hole of axle sticking out."
     ],
     [
      "Skyv hver aksling gjennom rammen.",
@@ -3390,7 +3390,7 @@
     ],
     [
      "Schiebe die Achsen durch den Rahmen.",
-     "Lass außen je ein Loch frei."
+     "Lass außen je ein Loch der Achse überstehen."
     ]
    ],
    "eye": [
@@ -21693,23 +21693,23 @@
    "refs": [],
    "text": [
     [
-     "Centre the chute and load two cards.",
-     "Press the centre button.",
+     "Download deal.py from Model files at the bottom of this page. Open it in Brick Studio with Open code.",
+     "Centre the chute and load two cards. Start the program and press the centre button.",
      "To skip, hold the touch sensor through the pause until the next turn starts."
     ],
     [
-     "Rett opp kortsjakten og legg i to kort.",
-     "Trykk på midtknappen.",
+     "Last ned deal.py fra Modellfiler nederst på denne siden. Åpne filen i Brick Studio med Åpne kode.",
+     "Rett opp kortsjakten og legg i to kort. Start programmet og trykk på midtknappen.",
      "For å stå over, hold trykksensoren inne gjennom pausen til neste dreining starter."
     ],
     [
-     "Выровняйте лоток и вложите две карты.",
-     "Нажмите центральную кнопку.",
+     "Скачайте deal.py: ссылка «Файлы модели» внизу этой страницы. Откройте файл в Brick Studio кнопкой «Открыть код».",
+     "Выровняйте лоток и вложите две карты. Запустите программу и нажмите центральную кнопку.",
      "Чтобы пропустить ход, держите датчик касания нажатым всю паузу до начала следующего поворота."
     ],
     [
-     "Stelle die Rutsche gerade und lege zwei Karten ein.",
-     "Drücke die Mitteltaste.",
+     "Lade deal.py herunter, unter Modelldateien am Ende dieser Seite. Öffne die Datei in Brick Studio mit Code öffnen.",
+     "Stelle die Rutsche gerade und lege zwei Karten ein. Starte das Programm und drücke die Mitteltaste.",
      "Zum Aussetzen halte den Berührungssensor über die Pause bis zum nächsten Schwenk gedrückt."
     ]
    ],
@@ -21731,19 +21731,19 @@
    "text": [
     [
      "Switch off.",
-     "Lift the EV3 with the touch sensor."
+     "Lift the EV3 straight up. The touch sensor and the cables stay on."
     ],
     [
      "Slå av.",
-     "Løft EV3-en med trykksensoren."
+     "Løft EV3-en rett opp. Trykksensoren og kablene blir sittende på."
     ],
     [
      "Выключите EV3.",
-     "Поднимите блок вместе с датчиком касания."
+     "Поднимите блок прямо вверх. Датчик касания и кабели остаются на нём."
     ],
     [
      "Schalte aus.",
-     "Hebe den EV3 mit dem Berührungssensor ab."
+     "Hebe den EV3 gerade nach oben ab. Der Berührungssensor und die Kabel bleiben dran."
     ]
    ],
    "eye": [

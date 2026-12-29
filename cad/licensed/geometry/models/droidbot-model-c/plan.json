@@ -10277,24 +10277,24 @@
    "refs": [],
    "text": [
     [
-     "Place a light box 5 cm in front of the bumper.",
-     "Start dock.py on the real EV3 with both red sockets empty.",
-     "Tap the centre button at “Press center”."
+     "Download dock.py from Model files at the bottom of this page. Open it in Brick Studio with Open code.",
+     "Place a light box 5 cm in front of the bumper. Leave both red sockets empty.",
+     "Start the program on the real EV3. Tap the centre button at “Press center”."
     ],
     [
-     "Sett en lett eske 5 cm foran støtfangeren.",
-     "Start dock.py på den ekte EV3-en med begge de røde uttakene tomme.",
-     "Trykk kort på midtknappen når du ser «Press center»."
+     "Last ned dock.py fra Modellfiler nederst på denne siden. Åpne filen i Brick Studio med Åpne kode.",
+     "Sett en lett eske 5 cm foran støtfangeren. La begge de røde uttakene stå tomme.",
+     "Start programmet på den ekte EV3-en. Trykk kort på midtknappen når du ser «Press center»."
     ],
     [
-     "Поставьте лёгкую коробку в 5 см перед бампером.",
-     "Запустите dock.py на настоящем EV3 с пустыми красными гнёздами.",
-     "При надписи «Press center» коротко нажмите центральную кнопку."
+     "Скачайте dock.py: ссылка «Файлы модели» внизу этой страницы. Откройте файл в Brick Studio кнопкой «Открыть код».",
+     "Поставьте лёгкую коробку в 5 см перед бампером. Оставьте красные гнёзда пустыми.",
+     "Запустите программу на настоящем EV3. При надписи «Press center» коротко нажмите центральную кнопку."
     ],
     [
-     "Stelle einen leichten Karton 5 cm vor die Stoßstange.",
-     "Starte dock.py auf dem echten EV3 mit leeren roten Aufnahmen.",
-     "Drücke bei „Press center“ kurz die Mitteltaste."
+     "Lade dock.py herunter, unter Modelldateien am Ende dieser Seite. Öffne die Datei in Brick Studio mit Code öffnen.",
+     "Stelle einen leichten Karton 5 cm vor die Stoßstange. Lass beide roten Aufnahmen frei.",
+     "Starte das Programm auf dem echten EV3. Drücke bei „Press center“ kurz die Mitteltaste."
     ]
    ],
    "routes": [

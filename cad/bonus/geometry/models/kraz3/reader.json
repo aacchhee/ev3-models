@@ -2762,10 +2762,10 @@
   },
   {
    "text": [
-    "Press the 9L beam onto the four black pins at the back of the red double blocks of the large motors. The sensor hangs between the motors, its lens just above the floor.",
-    "Trykk 9L-bjelken på de fire svarte pinnene bak på de røde dobbeltklossene på de store motorene. Sensoren henger mellom motorene med linsen like over gulvet.",
-    "Наденьте балку 9L на четыре чёрных штифта сзади на красных двойных блоках больших моторов. Датчик висит между моторами линзой у самого пола.",
-    "Drücke den 9L-Träger auf die vier schwarzen Stifte hinten an den roten Doppelblöcken der großen Motoren. Der Sensor hängt zwischen den Motoren, die Linse knapp über dem Boden."
+    "Pull the loop of green cable 4 back. Put the 9L beam through the loop, so that the cable hangs behind the beam. Press the beam onto the four black pins at the back of the large motors, with the sensor lens just above the floor.",
+    "Trekk løkken på den grønne kabel 4 bakover. Stikk 9L-bjelken gjennom løkken, så kabelen henger bak bjelken. Trykk bjelken på de fire svarte pinnene bak på de store motorene, med sensorlinsen like over gulvet.",
+    "Оттяните назад петлю зелёного кабеля 4. Проденьте балку 9L через петлю, чтобы кабель оказался позади балки. Наденьте балку на четыре чёрных штифта сзади на больших моторах, чтобы линза датчика была у самого пола.",
+    "Ziehe die Schlaufe des grünen Kabels 4 nach hinten. Schiebe den 9L-Träger durch die Schlaufe, sodass das Kabel hinter dem Träger hängt. Drücke den Träger auf die vier schwarzen Stifte hinten an den großen Motoren, die Linse des Sensors knapp über dem Boden."
    ],
    "pages": [
     118,
@@ -3139,6 +3139,12 @@
    ],
    "optional": 1
   }
+ ],
+ "credit": [
+  "Marc-André Bazergui · LEGO · © 2013 Marc-André Bazergui. Original building instructions by Philippe “Philo” Hurbain. Brick Studio redrew and reordered the steps without stickers, adjusted the wing teeth, rerouted cables, chose 25 cm for port 3 and added battery changes. LDraw.org parts (CC BY 2.0 and 4.0).",
+  "Marc-André Bazergui · LEGO · © 2013 Marc-André Bazergui. Opprinnelig byggeveiledning av Philippe «Philo» Hurbain. Brick Studio tegnet trinnene på nytt uten klistremerker, endret rekkefølgen, justerte vingetennene, la om kablene, valgte 25 cm til port 3 og viste batteribytte. Deler fra LDraw.org (CC BY 2.0 og 4.0).",
+  "Marc-André Bazergui · LEGO · © 2013 Marc-André Bazergui. Исходная инструкция по сборке — Philippe «Philo» Hurbain. Brick Studio перерисовала шаги без наклеек, изменила порядок, поправила зубцы крыльев и пути кабелей, выбрала 25 см для порта 3 и показала замену батареек. Детали LDraw.org (CC BY 2.0 и 4.0).",
+  "Marc-André Bazergui · LEGO · © 2013 Marc-André Bazergui. Originalanleitung von Philippe „Philo“ Hurbain. Brick Studio zeichnete die Schritte ohne Aufkleber neu, änderte die Reihenfolge, passte Flügelzähne und Kabelführung an, wählte 25 cm für Anschluss 3 und ergänzte den Batteriewechsel. Teile von LDraw.org (CC BY 2.0 und 4.0)."
  ],
  "extra": [
   [

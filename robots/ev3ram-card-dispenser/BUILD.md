@@ -1641,7 +1641,7 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 **EN**
 
 1. Slide each axle through the frame.
-2. Leave one hole free outside.
+2. Leave one hole of axle sticking out.
 
 **NB**
 
@@ -1656,7 +1656,7 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 **DE**
 
 1. Schiebe die Achsen durch den Rahmen.
-2. Lass außen je ein Loch frei.
+2. Lass außen je ein Loch der Achse überstehen.
 
 ### 80 / 237
 
@@ -4884,26 +4884,26 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 
 **EN**
 
-1. Centre the chute and load two cards.
-2. Press the centre button.
+1. Download deal.py from Model files at the bottom of this page. Open it in Brick Studio with Open code.
+2. Centre the chute and load two cards. Start the program and press the centre button.
 3. To skip, hold the touch sensor through the pause until the next turn starts.
 
 **NB**
 
-1. Rett opp kortsjakten og legg i to kort.
-2. Trykk på midtknappen.
+1. Last ned deal.py fra Modellfiler nederst på denne siden. Åpne filen i Brick Studio med Åpne kode.
+2. Rett opp kortsjakten og legg i to kort. Start programmet og trykk på midtknappen.
 3. For å stå over, hold trykksensoren inne gjennom pausen til neste dreining starter.
 
 **RU**
 
-1. Выровняйте лоток и вложите две карты.
-2. Нажмите центральную кнопку.
+1. Скачайте deal.py: ссылка «Файлы модели» внизу этой страницы. Откройте файл в Brick Studio кнопкой «Открыть код».
+2. Выровняйте лоток и вложите две карты. Запустите программу и нажмите центральную кнопку.
 3. Чтобы пропустить ход, держите датчик касания нажатым всю паузу до начала следующего поворота.
 
 **DE**
 
-1. Stelle die Rutsche gerade und lege zwei Karten ein.
-2. Drücke die Mitteltaste.
+1. Lade deal.py herunter, unter Modelldateien am Ende dieser Seite. Öffne die Datei in Brick Studio mit Code öffnen.
+2. Stelle die Rutsche gerade und lege zwei Karten ein. Starte das Programm und drücke die Mitteltaste.
 3. Zum Aussetzen halte den Berührungssensor über die Pause bis zum nächsten Schwenk gedrückt.
 
 ## Change the batteries · Bytt batterier · Замена батареек · Batterien wechseln
@@ -4915,22 +4915,22 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 **EN**
 
 1. Switch off.
-2. Lift the EV3 with the touch sensor.
+2. Lift the EV3 straight up. The touch sensor and the cables stay on.
 
 **NB**
 
 1. Slå av.
-2. Løft EV3-en med trykksensoren.
+2. Løft EV3-en rett opp. Trykksensoren og kablene blir sittende på.
 
 **RU**
 
 1. Выключите EV3.
-2. Поднимите блок вместе с датчиком касания.
+2. Поднимите блок прямо вверх. Датчик касания и кабели остаются на нём.
 
 **DE**
 
 1. Schalte aus.
-2. Hebe den EV3 mit dem Berührungssensor ab.
+2. Hebe den EV3 gerade nach oben ab. Der Berührungssensor und die Kabel bleiben dran.
 
 ### 236 / 237
 
