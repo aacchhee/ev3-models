@@ -253,7 +253,7 @@ def track(s, page, side):
     stage(page+4, outside,
           f"Press the 7-hole beam with its two black pins onto the connectors. Put the second rim, hub outwards, and a half bush on the 6L axle, so that one hole's width of axle sticks out. Push the axle through the ringed middle hole of the rear 3-hole beam, the last hole of the long beam and the bent beam, until the rim meets the 3-hole beam. The wheel stays loose until step {len(STEPS)+2}.",
           f"Trykk 7-hullsbjelken med de to svarte pinnene på mellomstykkene. Sett den andre felgen med navet utover og en halvbøssing på 6L-akselen, slik at én hullbredde av akselen stikker ut. Skyv akselen gjennom det midterste hullet med ring i den bakre 3-hullsbjelken, det siste hullet i den lange bjelken og den bøyde bjelken, til felgen når 3-hullsbjelken. Hjulet er løst til trinn {len(STEPS)+2}.",
-          f"Наденьте балку на 7 отверстий с двумя чёрными штифтами на соединители. Наденьте на ось 6L второй обод ступицей наружу и полувтулку так, чтобы ось выступала на ширину одного отверстия. Проденьте ось через среднее отверстие с кольцом в задней балке на 3 отверстия, последнее отверстие длинной балки и гнутую балку, пока обод не дойдёт до балки на 3 отверстия. Колесо держится свободно до шага {len(STEPS)+2}.",
+          f"Наденьте балку на 7 отверстий с двумя чёрными штифтами на соединители. Наденьте на ось 6L второй обод ступицей наружу и полувтулку так, чтобы ось выступала на ширину одного отверстия. Проденьте ось через среднее отверстие с кольцом в задней балке на 3 отверстия, последнее отверстие длинной балки и изогнутую балку, пока обод не дойдёт до балки на 3 отверстия. Колесо держится свободно до шага {len(STEPS)+2}.",
           f"Drücke den 7er-Träger mit seinen zwei schwarzen Stiften auf die Verbinder. Stecke die zweite Felge, die Nabe nach außen, und eine Halbbuchse so auf die 6L-Achse, dass die Achse eine Lochbreite übersteht. Schiebe die Achse durch das mittlere Loch mit Ring im hinteren 3er-Träger, das letzte Loch des langen Trägers und den gebogenen Träger, bis die Felge am 3er-Träger liegt. Das Rad bleibt bis Schritt {len(STEPS)+2} lose.",
           table)
     n = count()
@@ -411,10 +411,10 @@ def tower(s, page, side, dock, view):
     pin(70*s, -140, lift_z, across(s), 43093)
     away((-60*s, 0, 0), n)
     stage(page, [0.5*s, -0.6, 1],
-          f"Build the {side[0]} tower on the table. Hold the small L beam upright, its short arm at the top and to the rear. Push the pins in from inside. Long blue pins go into holes 1 and 3, counted from the top, long end first. A black pin goes into the short arm and the blue axle pin into the cross hole.",
-          f"Bygg {side[1]} tårn på bordet. Hold den lille L-bjelken på høykant med den korte armen øverst og bakover. Skyv pinnene inn fra innsiden. Lange blå pinner skal i hull 1 og 3, talt ovenfra, den lange enden først. En svart pinne skal i den korte armen og den blå akselpinnen i krysshullet.",
-          f"Соберите {side[2]} стойку на столе. Держите маленькую Г-образную балку вертикально, коротким плечом сверху назад. Вставляйте штифты изнутри. Длинные синие идут в отверстия 1 и 3, считая сверху, длинным концом вперёд. Чёрный штифт идёт в короткое плечо, а синий осевой в крестовое отверстие.",
-          f"Baue den {side[3]} Turm auf dem Tisch. Halte den kleinen L-Träger aufrecht, den kurzen Arm oben nach hinten. Stecke die Stifte von innen hinein. Lange blaue Stifte kommen in Loch 1 und 3, von oben gezählt, das lange Ende voran. Ein schwarzer Stift kommt in den kurzen Arm und der blaue Achsstift in das Kreuzloch.", table)
+          f"Build the {side[0]} tower on the table. Hold the small L beam upright, its short arm at the top and to the rear. From inside, push long blue pins into holes 1 and 3, counted from the top, long end first. A black pin goes into the short arm and the blue axle pin into the cross hole.",
+          f"Bygg {side[1]} tårn på bordet. Hold den lille L-bjelken på høykant med den korte armen øverst og bakover. Skyv lange blå pinner inn fra innsiden i hull 1 og 3, talt ovenfra, den lange enden først. En svart pinne skal i den korte armen og den blå akselpinnen i krysshullet.",
+          f"Соберите {side[2]} стойку на столе. Держите маленькую Г-образную балку вертикально, коротким плечом сверху назад. Изнутри вставьте длинные синие штифты в отверстия 1 и 3, считая сверху, длинным концом вперёд. Чёрный штифт идёт в короткое плечо, а синий осевой в крестовое отверстие.",
+          f"Baue den {side[3]} Turm auf dem Tisch. Halte den kleinen L-Träger aufrecht, den kurzen Arm oben nach hinten. Stecke von innen lange blaue Stifte in Loch 1 und 3, von oben gezählt, das lange Ende voran. Ein schwarzer Stift kommt in den kurzen Arm und der blaue Achsstift in das Kreuzloch.", table)
     n = count()
     bar(5, 60*s, -200, -260)
     put(32526, black, 60*s, -120, -300, 'Yxz')
@@ -966,10 +966,10 @@ def arm(s, y, page, words, last=0):
 
 
 arm(1, free_y, 64, (
-    "Turn the model around, right side towards you. Join the 13-hole and the 5-hole beam with two black pins so that they overlap by two holes. Push the last hole of the 5-hole beam onto the grey pin of the right tower.",
-    "Snu modellen med høyre side mot deg. Fest 13-hullsbjelken og 5-hullsbjelken sammen med to svarte pinner så de overlapper med to hull. Skyv det siste hullet i 5-hullsbjelken inn på den grå pinnen i høyre tårn.",
-    "Поверните модель правой стороной к себе. Соедините балки на 13 и на 5 отверстий двумя чёрными штифтами с перекрытием в два отверстия. Последнее отверстие балки на 5 отверстий наденьте на серый штифт правой стойки.",
-    "Drehe das Modell mit der rechten Seite zu dir. Verbinde den 13er- und den 5er-Träger mit zwei schwarzen Stiften, sodass sie sich um zwei Löcher überlappen. Schiebe das letzte Loch des 5er-Trägers auf den grauen Stift am rechten Turm."))
+    "Turn the model around, right side towards you. Join the 13-hole and the 5-hole beam with two black pins so that they overlap by two holes. Push the last hole of the 5-hole beam onto the grey pin of the right tower. The link hangs loose on it, step 82 holds it.",
+    "Snu modellen med høyre side mot deg. Fest 13-hullsbjelken og 5-hullsbjelken sammen med to svarte pinner så de overlapper med to hull. Skyv det siste hullet i 5-hullsbjelken inn på den grå pinnen i høyre tårn. Staget henger løst på den, trinn 82 holder det fast.",
+    "Поверните модель правой стороной к себе. Соедините балки на 13 и на 5 отверстий двумя чёрными штифтами с перекрытием в два отверстия. Последнее отверстие балки на 5 отверстий наденьте на серый штифт правой стойки. Тяга свободно висит на нём, её закрепит шаг 82.",
+    "Drehe das Modell mit der rechten Seite zu dir. Verbinde den 13er- und den 5er-Träger mit zwei schwarzen Stiften, sodass sie sich um zwei Löcher überlappen. Schiebe das letzte Loch des 5er-Trägers auf den grauen Stift am rechten Turm. Die Stange hängt lose daran, Schritt 82 hält sie fest."))
 arm(1, lift_y, 65, (
     "Join the bent beam and the other 13-hole beam with two black pins so that they overlap by four holes. Push the cross hole at the rear onto the grey lift axle. Both 13-hole beams must lie parallel.",
     "Fest den bøyde bjelken og den andre 13-hullsbjelken sammen med to svarte pinner så de overlapper med fire hull. Skyv krysshullet bak inn på den grå løfteakselen. Begge 13-hullsbjelkene skal ligge parallelt.",
@@ -981,10 +981,10 @@ fork, forks = len(STEPS)+1, count()
 fork_y = (lift_y + free_y) // 2
 fork_z = lift_z + 15*20
 for s, page, words in ((-1, 66, ((
-        "Build the left side of the fork carriage on the table. Count the holes of the 7-hole beam from the top. Black pins go into 1 and 7. Long blue pins go into 2, 4 and 6, long end first. Tan pins go into 3 and 5, short end first. Press the 3-hole beam on at the top and the L beam below it.",
-        "Bygg venstre side av gaffelrammen på bordet. Tell hullene i 7-hullsbjelken ovenfra. Svarte pinner skal i 1 og 7. Lange blå pinner skal i 2, 4 og 6, den lange enden først. Lysebrune pinner skal i 3 og 5, den korte enden først. Trykk på 3-hullsbjelken øverst og L-bjelken under den.",
-        "Соберите левую сторону каретки вил на столе. Считайте отверстия балки на 7 отверстий сверху. Чёрные штифты вставьте в 1 и 7. Длинные синие вставьте в 2, 4 и 6 длинным концом вперёд. Бежевые вставьте в 3 и 5 коротким концом вперёд. Наденьте сверху балку на 3 отверстия, под ней Г-образную балку.",
-        "Baue die linke Seite des Gabelrahmens auf dem Tisch. Zähle die Löcher des 7er-Trägers von oben. Schwarze Stifte kommen in 1 und 7. Lange blaue kommen mit dem langen Ende voran in 2, 4 und 6. Beige kommen mit dem kurzen Ende voran in 3 und 5. Drücke oben den 3er-Träger auf und darunter den L-Träger."), (
+        "Build the left side of the fork carriage on the table. Count the holes of the 7-hole beam from the top. Black pins go into 1 and 7, long blue pins into 2, 4 and 6, long end first, tan pins into 3 and 5, short end first. Press the 3-hole beam on at the top and the L beam below it.",
+        "Bygg venstre side av gaffelrammen på bordet. Tell hullene i 7-hullsbjelken ovenfra. Svarte pinner skal i 1 og 7, lange blå i 2, 4 og 6, den lange enden først, lysebrune i 3 og 5, den korte enden først. Trykk på 3-hullsbjelken øverst og L-bjelken under den.",
+        "Соберите левую сторону каретки вил на столе. Считайте отверстия балки на 7 отверстий сверху. Чёрные штифты вставьте в 1 и 7, длинные синие в 2, 4 и 6 длинным концом вперёд, бежевые в 3 и 5 коротким концом вперёд. Наденьте сверху балку на 3 отверстия, под ней Г-образную балку.",
+        "Baue die linke Seite des Gabelrahmens auf dem Tisch. Zähle die Löcher des 7er-Trägers von oben. Schwarze Stifte kommen in 1 und 7, lange blaue mit dem langen Ende voran in 2, 4 und 6, beige mit dem kurzen Ende voran in 3 und 5. Drücke oben den 3er-Träger auf und darunter den L-Träger."), (
         "Stand the second small grey frame on end. Push the three blue pins of the side into the three side holes of the frame. The foot of the L beam points forward.",
         "Sett den andre lille grå rammen på høykant. Skyv de tre blå pinnene inn i de tre hullene i siden av rammen. Foten på L-bjelken peker forover.",
         "Поставьте вторую малую серую раму вертикально. Вставьте три синих штифта боковины в три боковых отверстия рамы. Лапка Г-образной балки смотрит вперёд.",

@@ -239,7 +239,7 @@
 1 256 160 0 -40 0 0 -1 0.866025 0.5 0 0.5 -0.866025 0 53992k02.dat
 1 256 160 0 -40 0 0 -1 0.5 0.866025 0 0.866025 -0.5 0 53992k02.dat
 0 STEP
-0 // 24 | PDF 22-22 | Build the right tower on the table. Hold the small L beam upright, its short arm at the top and to the rear. Push the pins in from inside. Long blue pins go into holes 1 and 3, counted from the top, long end first. A black pin goes into the short arm and the blue axle pin into the cross hole.
+0 // 24 | PDF 22-22 | Build the right tower on the table. Hold the small L beam upright, its short arm at the top and to the rear. From inside, push long blue pins into holes 1 and 3, counted from the top, long end first. A black pin goes into the short arm and the blue axle pin into the cross hole.
 1 0 80 -140 -220 0 1 0 0 0 -1 -1 0 0 32140.dat
 1 1 80 -200 -220 1 0 0 0 1 0 0 0 1 6558.dat
 1 1 80 -160 -220 1 0 0 0 1 0 0 0 1 6558.dat
@@ -276,7 +276,7 @@
 1 0 80 -100 -210 0 0 -1 0 1 0 1 0 0 2780.dat
 1 28 61 -120 -220 1 0 0 0 1 0 0 0 1 6587.dat
 0 STEP
-0 // 30 | PDF 28-28 | Build the left tower on the table. Hold the small L beam upright, its short arm at the top and to the rear. Push the pins in from inside. Long blue pins go into holes 1 and 3, counted from the top, long end first. A black pin goes into the short arm and the blue axle pin into the cross hole.
+0 // 30 | PDF 28-28 | Build the left tower on the table. Hold the small L beam upright, its short arm at the top and to the rear. From inside, push long blue pins into holes 1 and 3, counted from the top, long end first. A black pin goes into the short arm and the blue axle pin into the cross hole.
 1 0 -80 -140 -220 0 1 0 0 0 -1 -1 0 0 32140.dat
 1 1 -80 -200 -220 -1 0 0 0 1 0 0 0 -1 6558.dat
 1 1 -80 -160 -220 -1 0 0 0 1 0 0 0 -1 6558.dat
@@ -495,7 +495,7 @@
 0 STEP
 0 // 70 | PDF 63-63 | Turn the model a little. Fit the left panel in the same way and turn it 45° inwards. Both lenses at the front stay clear.
 0 STEP
-0 // 71 | PDF 64-64 | Turn the model around, right side towards you. Join the 13-hole and the 5-hole beam with two black pins so that they overlap by two holes. Push the last hole of the 5-hole beam onto the grey pin of the right tower.
+0 // 71 | PDF 64-64 | Turn the model around, right side towards you. Join the 13-hole and the 5-hole beam with two black pins so that they overlap by two holes. Push the last hole of the 5-hole beam onto the grey pin of the right tower. The link hangs loose on it, step 82 holds it.
 1 0 100 -180 -40 0 1 0 -1 0 0 0 0 1 41239.dat
 1 0 110 -180 -160 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 110 -180 -140 1 0 0 0 1 0 0 0 1 2780.dat
@@ -507,7 +507,7 @@
 1 0 110 -220 -100 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 120 -220 -220 0 -1 0 1 0 0 0 0 1 32271.dat
 0 STEP
-0 // 73 | PDF 66-66 | Build the left side of the fork carriage on the table. Count the holes of the 7-hole beam from the top. Black pins go into 1 and 7. Long blue pins go into 2, 4 and 6, long end first. Tan pins go into 3 and 5, short end first. Press the 3-hole beam on at the top and the L beam below it.
+0 // 73 | PDF 66-66 | Build the left side of the fork carriage on the table. Count the holes of the 7-hole beam from the top. Black pins go into 1 and 7, long blue pins into 2, 4 and 6, long end first, tan pins into 3 and 5, short end first. Press the 3-hole beam on at the top and the L beam below it.
 1 0 -60 -200 80 0 1 0 0 0 1 1 0 0 32524.dat
 1 1 -60 -240 80 -1 0 0 0 1 0 0 0 -1 6558.dat
 1 1 -60 -200 80 -1 0 0 0 1 0 0 0 -1 6558.dat

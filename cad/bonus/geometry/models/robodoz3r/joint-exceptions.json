@@ -3,8 +3,8 @@
     "model": "robodoz3r/model.ldr",
     "finding": "solid-plastic",
     "placements": [
-      92,
-      87
+      91,
+      86
     ],
     "reason": "ROBODOZ3R PDF page 20, step 5. The 32073 axle end seats coaxially 19.5 LDU inside the hollow 32054 stop bush. Its open bore occupies local X from -30 to -10 LDU."
   },
@@ -12,10 +12,19 @@
     "model": "robodoz3r/model.ldr",
     "finding": "solid-plastic",
     "placements": [
-      93,
-      88
+      92,
+      87
     ],
     "reason": "ROBODOZ3R PDF page 20, step 6. The 44294 axle end seats coaxially 19.5 LDU inside the hollow 32054 stop bush. Its open bore occupies local X from -30 to -10 LDU."
+  },
+  {
+    "model": "robodoz3r/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      94,
+      86
+    ],
+    "reason": "ROBODOZ3R PDF page 20, step 5. The 32073 axle end seats coaxially 19.5 LDU inside the hollow 32054 stop bush. Its open bore occupies local X from -30 to -10 LDU."
   },
   {
     "model": "robodoz3r/model.ldr",
@@ -24,23 +33,14 @@
       95,
       87
     ],
-    "reason": "ROBODOZ3R PDF page 20, step 5. The 32073 axle end seats coaxially 19.5 LDU inside the hollow 32054 stop bush. Its open bore occupies local X from -30 to -10 LDU."
-  },
-  {
-    "model": "robodoz3r/model.ldr",
-    "finding": "solid-plastic",
-    "placements": [
-      96,
-      88
-    ],
     "reason": "ROBODOZ3R PDF page 20, step 6. The 44294 axle end seats coaxially 19.5 LDU inside the hollow 32054 stop bush. Its open bore occupies local X from -30 to -10 LDU."
   },
   {
     "model": "robodoz3r/model.ldr",
     "finding": "solid-plastic",
     "placements": [
-      212,
-      214
+      208,
+      210
     ],
     "reason": "ROBODOZ3R PDF page 41, step 12. The 4519 axle end seats coaxially 19.5 LDU inside the hollow 32054 stop bush. Its open bore occupies local X from -30 to -10 LDU."
   },
@@ -48,8 +48,8 @@
     "model": "robodoz3r/model.ldr",
     "finding": "solid-plastic",
     "placements": [
-      213,
-      215
+      209,
+      211
     ],
     "reason": "ROBODOZ3R PDF page 41, step 12. The 4519 axle end seats coaxially 19.5 LDU inside the hollow 32054 stop bush. Its open bore occupies local X from -30 to -10 LDU."
   }
