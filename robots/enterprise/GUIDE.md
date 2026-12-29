@@ -719,6 +719,8 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 ![Step 67](../../studio/guides/lessons/cad/enterprise-67-d1.png)
 
+![Step 67](../../studio/guides/lessons/cad/enterprise-67-d2.png)
+
 ![Step 67](../../studio/guides/lessons/cad/enterprise-67.png)
 
 ### Step 68
@@ -962,6 +964,8 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 ![Step 89](../../studio/guides/lessons/cad/enterprise-89-d1.png)
 
+![Step 89](../../studio/guides/lessons/cad/enterprise-89-d2.png)
+
 ![Step 89](../../studio/guides/lessons/cad/enterprise-89.png)
 
 ### Step 90
@@ -1013,6 +1017,8 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 ![Step 94](../../studio/guides/lessons/cad/enterprise-94-d1.png)
 
+![Step 94](../../studio/guides/lessons/cad/enterprise-94-d2.png)
+
 ![Step 94](../../studio/guides/lessons/cad/enterprise-94.png)
 
 ## Colour sensors
@@ -1045,6 +1051,8 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 3. One colour sensor → 101. Two → 98.
 
 ![Step 97](../../studio/guides/lessons/cad/enterprise-97-d1.png)
+
+![Step 97](../../studio/guides/lessons/cad/enterprise-97-d2.png)
 
 ![Step 97](../../studio/guides/lessons/cad/enterprise-97.png)
 

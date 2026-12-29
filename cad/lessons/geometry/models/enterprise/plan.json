@@ -1593,7 +1593,14 @@
     "colour-right-cable": ["device", "brick"],
     "colour-left-cable": ["device", "brick"]
   },
-  "separate": {"drive-right": 2, "colour-left-cable": 3},
+  "separate": {
+    "drive-left": 2,
+    "drive-right": 2,
+    "touch-cable": 2,
+    "range-cable": 2,
+    "colour-right-cable": 2,
+    "colour-left-cable": 3
+  },
   "retainedLead": {
     "mount-brick": "gyro-lead"
   },

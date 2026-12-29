@@ -57,7 +57,7 @@ def plate_index():
             if 'rear' in plan['local'][key]:
                 views.append('alignment')
         if key in plan['plugs']:
-            # One strip for all plugs, or a picture of its own for each close-up.
+            # Each plug close-up is a picture of its own.
             views += ['connectors'] * plan['separate'].get(key, 1)
         if key in plan['comparisons']:
             views.append('complete')
