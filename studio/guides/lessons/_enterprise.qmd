@@ -559,10 +559,10 @@
 
 ## [Final checks]{lang="en"} [Sluttkontroll]{lang="nb"} [Проверка]{lang="ru"} [Abschlusskontrolle]{lang="de"} {#enterprise-finish}
 
-[[Compare your build with your version in Overview.<br>Spin each wheel to check cable clearance.<br>Lift the wheels and test. Seen from behind, B is left and C is right.]{lang="en"}
-[Sammenlign med din versjon i oversikten.<br>Drei hvert hjul for å sjekke at kablene går klar.<br>Løft hjulene og test. Sett bakfra er B til venstre og C til høyre.]{lang="nb"}
-[Сравните робота со своей версией в обзоре.<br>Прокрутите колёса, чтобы проверить зазор до кабелей.<br>Приподнимите колёса и проверьте моторы. Если смотреть сзади, B слева, C справа.]{lang="ru"}
-[Vergleiche dein Modell mit deiner Version in der Übersicht.<br>Drehe jedes Rad zur Kontrolle des Abstands zu den Kabeln.<br>Hebe die Räder an und teste. Von hinten gesehen ist B links und C rechts.]{lang="de"}]{.step data-step="101" data-page="6"}
+[[Compare your build with your version in Overview.<br>Spin each wheel to check cable clearance.<br>Lift the wheels and test. Seen from behind, motor B turns the left wheel and motor C the right one.]{lang="en"}
+[Sammenlign med din versjon i oversikten.<br>Drei hvert hjul for å sjekke at kablene går klar.<br>Løft hjulene og test. Sett bakfra driver motor B venstre hjul og motor C høyre hjul.]{lang="nb"}
+[Сравните робота со своей версией в обзоре.<br>Прокрутите колёса, чтобы проверить зазор до кабелей.<br>Приподнимите колёса и проверьте моторы. Если смотреть сзади, мотор B вращает левое колесо, а мотор C правое.]{lang="ru"}
+[Vergleiche dein Modell mit deiner Version im Überblick.<br>Drehe jedes Rad zur Kontrolle des Abstands zu den Kabeln.<br>Hebe die Räder an und teste. Von hinten gesehen dreht Motor B das linke Rad und Motor C das rechte.]{lang="de"}]{.step data-step="101" data-page="6"}
 
 ::::
 

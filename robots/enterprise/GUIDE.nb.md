@@ -1098,7 +1098,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 1. Sammenlign med din versjon i oversikten.
 2. Drei hvert hjul for å sjekke at kablene går klar.
-3. Løft hjulene og test. Sett bakfra er B til venstre og C til høyre.
+3. Løft hjulene og test. Sett bakfra driver motor B venstre hjul og motor C høyre hjul.
 
 ![Trinn 101](../../studio/guides/lessons/cad/enterprise-101-d1.png)
 

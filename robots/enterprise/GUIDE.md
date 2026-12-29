@@ -1098,7 +1098,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 1. Compare your build with your version in Overview.
 2. Spin each wheel to check cable clearance.
-3. Lift the wheels and test. Seen from behind, B is left and C is right.
+3. Lift the wheels and test. Seen from behind, motor B turns the left wheel and motor C the right one.
 
 ![Step 101](../../studio/guides/lessons/cad/enterprise-101-d1.png)
 

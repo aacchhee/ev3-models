@@ -1096,9 +1096,9 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 ### Schritt 101
 
-1. Vergleiche dein Modell mit deiner Version in der Übersicht.
+1. Vergleiche dein Modell mit deiner Version im Überblick.
 2. Drehe jedes Rad zur Kontrolle des Abstands zu den Kabeln.
-3. Hebe die Räder an und teste. Von hinten gesehen ist B links und C rechts.
+3. Hebe die Räder an und teste. Von hinten gesehen dreht Motor B das linke Rad und Motor C das rechte.
 
 ![Schritt 101](../../studio/guides/lessons/cad/enterprise-101-d1.png)
 
