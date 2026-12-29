@@ -13,9 +13,12 @@
       "ports": {
         "A": "medium",
         "B": "large",
-        "C": "large"
+        "C": "large",
+        "4": "infrared",
+        "1": "touch"
       },
-      "optional": ""
+      "optional": "14",
+      "fitted": "14"
     }
   ]
 }

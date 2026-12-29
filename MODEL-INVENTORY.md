@@ -89,7 +89,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [SamBot](robots/sambot) | Illustrated | [LDraw](cad/lessons/geometry/models/sambot/model.ldr) |
 | [Sample Lab](robots/sample-lab) | Work in progress | [LDraw](cad/machines/geometry/models/fll-748/model.ldr) |
 | [Seesaw](robots/seesaw) | Illustrated | [LDraw](cad/lessons/geometry/models/seesaw/model.ldr) |
-| [SH3LL Game](robots/sh3ll-game) | Original guide only | [LDraw](cad/projects/geometry/models/sh3ll-game/model.ldr) |
+| [SH3LL Game](robots/sh3ll-game) | Illustrated | [LDraw](cad/bonus/geometry/models/sh3ll-game/model.ldr) |
 | [Short Reach](robots/short-reach) | Work in progress | [LDraw](cad/machines/geometry/models/fll-976/model.ldr) |
 | [Simple EV3 chassis](robots/techmonkey-simple-chassis) | Candidate | [LDraw](cad/licensed/geometry/models/techmonkey-simple-chassis/model.ldr) |
 | [Simple SuGo Bot](robots/simple-sugo) | Illustrated | [LDraw](cad/classroom/geometry/models/simple-sugo/model.ldr) |

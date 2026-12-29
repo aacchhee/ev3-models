@@ -145,7 +145,7 @@ BONUS_MODELS = {
     "mr-b3am": Model(31313, "MR. B3AM", MrB3am, "mr-b3am", {"A": "medium", "3": "color"}),
     "plott3r": Model(31313, "PLOTT3R", Plott3r, "plott3r", _PAIR),
     "wack3m": Model(31313, "WACK3M", Wack3m, "wack3m", {**_REMOTE, "1": "touch"}),
-    "sh3ll-game": Model(31313, "SH3LL Game", Sh3llGame, "sh3ll-game", _PAIR),
+    "sh3ll-game": Model(31313, "SH3LL Game", Sh3llGame, "sh3ll-game", {**_REMOTE, "1": "touch"}, "14"),
     "el3ctric-guitar": Model(31313, "EL3CTRIC GUITAR", El3ctricGuitar, "guitar",
                              {"D": "medium", "1": "touch", "4": "infrared"}, "D"),
 }

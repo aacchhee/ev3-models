@@ -3,6 +3,7 @@
   "api": [
     "sh3ll-game"
   ],
-  "guide": "incomplete",
-  "model": "cad/projects/geometry/models/sh3ll-game/model.ldr"
+  "guide": "illustrated",
+  "fitted": "14",
+  "model": "cad/bonus/geometry/models/sh3ll-game/model.ldr"
 }
