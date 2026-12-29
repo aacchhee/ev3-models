@@ -4,6 +4,8 @@ Illustrated
 
 [LDraw model](../../cad/bonus/geometry/models/ev3d4/model.ldr)
 
+[Step plan](../../cad/bonus/geometry/models/ev3d4/plan.json) · [Editing instructions](../../STEP-PLANS.md)
+
 [Build notes](../../cad/bonus/geometry/models/ev3d4/BUILD.md)
 
 Source · [Vassilis Chryssanthakopoulos](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf) · [YouTube](https://www.youtube.com/watch?v=LOcPcsER4_w)
@@ -177,3 +179,10 @@ Source · [Vassilis Chryssanthakopoulos](https://www.lego.com/cdn/product-assets
 [Step 159](guide/159.webp)
 [Step 160](guide/160.webp)
 [Step 161](guide/161.webp)
+[Step 162](guide/162.webp)
+[Step 163](guide/163.webp)
+[Step 164](guide/164.webp)
+[Step 165](guide/165.webp)
+[Step 166](guide/166.webp)
+[Step 167](guide/167.webp)
+[Step 168](guide/168.webp)

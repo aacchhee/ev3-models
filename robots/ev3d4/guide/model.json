@@ -1,12 +1,17 @@
 {
  "designer": "Vassilis Chryssanthakopoulos",
- "credit": "Vassilis Chryssanthakopoulos · LEGO",
+ "credit": [
+  "Vassilis Chryssanthakopoulos · LEGO · © 2013 Vassilis Chryssanthakopoulos. Original building instructions by Philippe “Philo” Hurbain. Brick Studio redrew and reordered steps, aligned the head, moved the EV3 forward on two beams for charging, rerouted cables and added battery changes. LDraw.org parts (CC BY 2.0 and 4.0).",
+  "Vassilis Chryssanthakopoulos · LEGO · © 2013 Vassilis Chryssanthakopoulos. Opprinnelig byggeveiledning av Philippe «Philo» Hurbain. Brick Studio tegnet trinnene på nytt, endret rekkefølgen, rettet inn hodet, flyttet EV3 frem på to bjelker for lading, la om kablene og viste batteribytte. Deler fra LDraw.org (CC BY 2.0 og 4.0).",
+  "Vassilis Chryssanthakopoulos · LEGO · © 2013 Vassilis Chryssanthakopoulos. Исходная инструкция по сборке — Philippe «Philo» Hurbain. Brick Studio перерисовала шаги, изменила их порядок, выровняла голову, сместила EV3 вперёд на двух балках для зарядки, изменила пути кабелей и показала замену батареек. Детали LDraw.org (CC BY 2.0 и 4.0).",
+  "Vassilis Chryssanthakopoulos · LEGO · © 2013 Vassilis Chryssanthakopoulos. Originalanleitung von Philippe „Philo“ Hurbain. Brick Studio zeichnete die Schritte neu, änderte die Reihenfolge, richtete den Kopf aus, versetzte den EV3 zum Laden auf zwei Balken nach vorne, verlegte Kabel neu und ergänzte den Batteriewechsel. Teile von LDraw.org (CC BY 2.0 und 4.0)."
+ ],
  "extra": [
   [
-   "Change the batteries",
-   "Bytt batterier",
-   "Замена батареек",
-   "Batterien wechseln"
+   "Charging and battery changes",
+   "Lading og batteribytte",
+   "Зарядка и замена батареек",
+   "Laden und Batteriewechsel"
   ]
  ],
  "steps": [
@@ -113,7 +118,8 @@
     "Наденьте нос на переднюю сторону мотора.\nДва длинных плеча садятся на бежевые и синие штифты отверстиями 3 и 5, считая сверху.",
     "Schiebe die Nase über die Vorderseite des Motors.\nDie zwei langen Arme kommen mit den Löchern 3 und 5, von oben gezählt, auf die beigen und blauen Stifte."
    ],
-   "parts": ""
+   "parts": "",
+   "detail": 2
   },
   {
    "text": [
@@ -264,10 +270,10 @@
   },
   {
    "text": [
-    "Turn the foot upright.\nSlide a red block with two round holes onto the left end of the upper axle with its middle hole, cross hole up.\nPush a black 6L axle through its lower hole and the bent beam, until both ends stick out equally.",
-    "Snu foten riktig vei.\nSkyv en rød blokk med to runde hull på venstre ende av den øverste akselen med midthullet, krysshullet opp.\nSkyv en svart 6L-aksel gjennom det nederste hullet og den bøyde bjelken, til den stikker like langt ut på begge sider.",
-    "Переверните стопу обратно.\nНаденьте красный блок с двумя круглыми отверстиями средним отверстием на левый конец верхней оси, крестовым отверстием вверх.\nПроденьте чёрную ось 6L через его нижнее отверстие и изогнутую балку, чтобы концы выступали одинаково.",
-    "Drehe den Fuß wieder um.\nSchiebe einen roten Block mit zwei runden Löchern mit dem mittleren Loch auf das linke Ende der oberen Achse, das Kreuzloch oben.\nSchiebe eine schwarze 6L-Achse durch sein unteres Loch und den gebogenen Träger, bis beide Enden gleich weit herausstehen."
+    "Turn the foot upright.\nSlide a red block with two round holes onto the left end of the upper axle with its middle hole, cross hole up.\nCentre the black 6L axle on the bent beam, leaving 1½ studs outside the red block and 2½ on the other side.",
+    "Snu foten riktig vei.\nSkyv en rød blokk med to runde hull på venstre ende av den øverste akselen med midthullet, krysshullet opp.\nSentrer den svarte 6L-akselen i den bøyde bjelken, med 1½ hull utenfor den røde klossen og 2½ på den andre siden.",
+    "Переверните стопу обратно.\nНаденьте красный блок с двумя круглыми отверстиями средним отверстием на левый конец верхней оси, крестовым отверстием вверх.\nОтцентрируйте чёрную ось 6L на изогнутой балке, оставив 1½ модуля за красным блоком и 2½ с другой стороны.",
+    "Drehe den Fuß wieder um.\nSchiebe einen roten Block mit zwei runden Löchern mit dem mittleren Loch auf das linke Ende der oberen Achse, das Kreuzloch oben.\nZentriere die schwarze 6L-Achse am gebogenen Träger, mit 1½ Noppen vor dem roten Block und 2½ auf der anderen Seite."
    ],
    "parts": "3706-0:1 42003-4:1",
    "detail": 1
@@ -284,12 +290,12 @@
   },
   {
    "text": [
-    "Push a blue axle pin, cross end first, into the top hole of each red block from the front.\nPush a grey axle connector with its cross hole onto each end of the 6L axle, open end up.\nPut a red 2L axle into the top of each.",
-    "Skyv en blå akselpinne, kryssenden først, inn i det øverste hullet i hver røde blokk forfra.\nSkyv en grå akselkobling med krysshullet på hver ende av 6L-akselen, med den åpne enden opp.\nSett en rød 2L-aksel i toppen av hver.",
-    "Спереди вставьте в верхнее отверстие каждого красного блока синий осевой штифт крестовым концом.\nНа оба конца оси 6L наденьте крестовым отверстием серые соединители осей, открытым концом вверх.\nСверху в каждый вставьте красную ось 2L.",
-    "Schiebe von vorn einen blauen Achsstift, Kreuzende zuerst, in das obere Loch jedes roten Blocks.\nSchiebe auf jedes Ende der 6L-Achse einen grauen Achsverbinder mit seinem Kreuzloch, das offene Ende nach oben.\nStecke oben in jeden eine rote 2L-Achse."
+    "Push a grey axle connector with its cross hole onto each end of the 6L axle, open end up.\nPut a red 2L axle into the top of each.",
+    "Skyv en grå akselkobling med krysshullet på hver ende av 6L-akselen, med den åpne enden opp.\nSett en rød 2L-aksel i toppen av hver.",
+    "На оба конца оси 6L наденьте крестовым отверстием серые соединители осей, открытым концом вверх.\nСверху в каждый вставьте красную ось 2L.",
+    "Schiebe auf jedes Ende der 6L-Achse einen grauen Achsverbinder mit seinem Kreuzloch, das offene Ende nach oben.\nStecke oben in jeden eine rote 2L-Achse."
    ],
-   "parts": "32039-71:2 32062-4:2 43093-1:2",
+   "parts": "32039-71:2 32062-4:2",
    "detail": 2
   },
   {
@@ -824,21 +830,52 @@
   },
   {
    "text": [
-    "Hold a 13L beam under the two small red cross blocks of the legs.\nPush a red pin with stop from above through each block into the end holes of the beam.",
-    "Hold en 13L-bjelke under de to små røde kryssblokkene på beina.\nSkyv en rød pinne med stopp ovenfra gjennom hver blokk og inn i endehullene på bjelken.",
-    "Держите балку 13L под двумя маленькими красными переходниками ног.\nВставьте сверху через каждый переходник красный штифт с упором в крайние отверстия балки.",
-    "Halte einen 13L-Träger unter die zwei kleinen roten Kreuzblöcke der Beine.\nSchiebe von oben einen roten Stift mit Anschlag durch jeden Block in die Endlöcher des Trägers."
+    "Slide the 13L beam in sideways beneath the two small red blocks of the legs.\nLine up both end holes with the blocks.",
+    "Før 13L-bjelken inn fra siden under de to små røde klossene på beina.\nRett inn begge endehullene etter klossene.",
+    "Задвиньте балку 13L сбоку под два маленьких красных блока на ногах.\nСовместите крайние отверстия с блоками.",
+    "Schiebe den 13L-Träger seitlich unter die beiden kleinen roten Blöcke der Beine.\nRichte die Endlöcher an den Blöcken aus."
    ],
-   "parts": "32054-4:2 41239-0:1"
+   "parts": "41239-0:1"
   },
   {
    "text": [
-    "Fit the rechargeable pack or six AA cells.\nKeep all three plugs above the EV3.\nPress it onto the two top pins and six lower pins, screen up.",
-    "Sett i batteripakken eller seks AA-batterier.\nHold alle tre pluggene over EV3.\nTrykk EV3 på to pinner øverst og seks nederst, med skjermen opp.",
-    "Вставьте аккумулятор или шесть батареек AA.\nДержите три штекера над EV3.\nНаденьте EV3 экраном вверх на два верхних и шесть нижних штифтов.",
-    "Setze den Akku oder sechs AA-Batterien ein.\nHalte alle drei Stecker über dem EV3.\nDrücke ihn mit dem Display nach oben auf zwei obere und sechs untere Stifte."
+    "From above, push one red stop pin through each block and into the beam.",
+    "Skyv én rød stoppepinne ovenfra gjennom hver kloss og inn i bjelken.",
+    "Сверху вставьте по красному штифту с упором через каждый блок в балку.",
+    "Schiebe von oben je einen roten Anschlagstift durch jeden Block in den Träger."
    ],
-   "parts": "95646-15:1"
+   "parts": "32054-4:2",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Lay the robot on its back.\nPut holes 2 and 6 of a black 7L beam on the two upper pins.\nUse holes 1, 2, 6 and 7 of the second beam on the four lower pins.",
+    "Legg roboten på ryggen.\nSett hull 2 og 6 i en svart 7L-bjelke på de to øvre pinnene.\nSett hull 1, 2, 6 og 7 i den andre bjelken på de fire nedre pinnene.",
+    "Положите робота на спину.\nНаденьте чёрную балку 7L отверстиями 2 и 6 на два верхних штифта.\nВторую балку наденьте отверстиями 1, 2, 6 и 7 на четыре нижних штифта.",
+    "Lege den Roboter auf den Rücken.\nStecke einen schwarzen 7L-Träger mit Loch 2 und 6 auf die beiden oberen Stifte.\nStecke den zweiten Träger mit Loch 1, 2, 6 und 7 auf die vier unteren Stifte."
+   ],
+   "parts": "32524-0:2",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Put black pins in holes 1, 3, 5 and 7 of the upper beam.\nPut two more in holes 3 and 5 of the lower beam.\nLeave both centre holes open.",
+    "Sett svarte pinner i hull 1, 3, 5 og 7 i den øvre bjelken.\nSett to til i hull 3 og 5 i den nedre bjelken.\nLa begge midthullene stå åpne.",
+    "Вставьте чёрные штифты в отверстия 1, 3, 5 и 7 верхней балки.\nЕщё два вставьте в отверстия 3 и 5 нижней балки.\nОставьте оба средних отверстия свободными.",
+    "Stecke schwarze Stifte in Loch 1, 3, 5 und 7 des oberen Trägers.\nStecke zwei weitere in Loch 3 und 5 des unteren Trägers.\nLass beide mittleren Löcher frei."
+   ],
+   "parts": "2780-0:6",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit the rechargeable pack or six AA cells.\nKeep B and C outside the legs and A above the EV3.\nWith the display facing you, press the EV3 onto four upper and two lower pins.",
+    "Sett inn batteripakken eller seks AA-batterier.\nHold B og C utenfor beina og A over EV3-en.\nTrykk EV3-en på fire øvre og to nedre pinner med skjermen mot deg.",
+    "Установите аккумулятор или шесть батареек AA.\nДержите B и C снаружи ног, а A над блоком EV3.\nПоверните EV3 экраном к себе и прижмите к четырём верхним и двум нижним штифтам.",
+    "Setze den Akku oder sechs AA-Batterien ein.\nHalte B und C außen an den Beinen und A über dem EV3.\nDrücke den EV3 mit dem Display zu dir auf vier obere und zwei untere Stifte."
+   ],
+   "parts": "95646-15:1",
+   "detail": 2
   },
   {
    "text": [
@@ -847,14 +884,15 @@
     "Подключите кабель среднего мотора к порту A.\nЕсли смотреть на экран, кабель левой ноги подключите к порту B, а кабель правой ноги подключите к порту C.\nПорт D остаётся пустым.",
     "Stecke das Kabel des mittleren Motors in Anschluss A.\nStecke das Kabel des linken Beins in Anschluss B und das Kabel des rechten Beins in Anschluss C, wenn du auf das Display schaust.\nAnschluss D bleibt leer."
    ],
-   "parts": ""
+   "parts": "",
+   "detail": 1
   },
   {
    "text": [
-    "Build the head.\nHold the infrared sensor with its black face up and its holes towards you.\nPush a grey 3L axle halfway through the middle hole.\nPush a long blue pin, long end first, from the left through the hole above and the hole below.",
-    "Bygg hodet.\nHold IR-sensoren med den svarte fronten opp og hullene mot deg.\nSkyv en grå 3L-aksel halvveis gjennom det midterste hullet.\nSkyv en lang blå pinne, den lange enden først, fra venstre gjennom hullet over og hullet under.",
-    "Соберите голову.\nДержите инфракрасный датчик чёрной стороной вверх, отверстиями к себе.\nПроденьте до середины серую ось 3L через среднее отверстие.\nВ отверстия над ним и под ним вставьте слева длинные синие штифты длинным концом.",
-    "Baue den Kopf.\nHalte den Infrarotsensor mit der schwarzen Vorderseite nach oben und den Löchern zu dir.\nSchiebe eine graue 3L-Achse zur Hälfte durch das mittlere Loch.\nSchiebe von links je einen langen blauen Stift, langes Ende zuerst, durch das Loch darüber und das Loch darunter."
+    "Hold the infrared sensor black face up, holes towards you.\nCentre a grey 3L axle in the middle hole.\nPut one blue pin into each remaining hole from the left, long end first.",
+    "Hold den infrarøde sensoren med den svarte siden opp og hullene mot deg.\nSentrer en grå 3L-aksel i midthullet.\nSett én blå pinne i hvert av de andre hullene fra venstre, lang ende først.",
+    "Держите инфракрасный датчик чёрной стороной вверх, отверстиями к себе.\nВыровняйте по центру серую ось 3L в среднем отверстии.\nСлева вставьте по синему штифту в два других отверстия длинным концом вперёд.",
+    "Halte den Infrarotsensor mit der schwarzen Seite nach oben und den Löchern zu dir.\nZentriere eine graue 3L-Achse im mittleren Loch.\nStecke von links je einen blauen Stift mit dem langen Ende zuerst in die übrigen Löcher."
    ],
    "parts": "4519-71:1 6558-1:2 95654-15:1"
   },
@@ -973,7 +1011,8 @@
     "Наденьте раму сверху на два синих осевых штифта узла датчиков крайними отверстиями верхней короткой стороны.",
     "Drücke den Rahmen von oben auf die zwei blauen Achsstifte der Sensoreinheit, mit den äußeren Löchern seiner oberen kurzen Seite."
    ],
-   "parts": ""
+   "parts": "",
+   "detail": 2
   },
   {
    "text": [
@@ -1036,10 +1075,10 @@
   },
   {
    "text": [
-    "Turn the head back.\nPush the long axle of the turning gear into the free cross hole in the middle of the head.\nThe head now turns on this axle.",
-    "Snu hodet tilbake.\nSkyv den lange akselen på svingmekanismen inn i det ledige krysshullet midt i hodet.\nHodet dreier nå på denne akselen.",
-    "Поверните голову обратно.\nВставьте длинную ось поворотного механизма в свободное крестовое отверстие в середине головы.\nТеперь голова поворачивается на этой оси.",
-    "Drehe den Kopf zurück.\nSchiebe die lange Achse des Drehgetriebes in das freie Kreuzloch in der Mitte des Kopfs.\nDer Kopf dreht sich jetzt auf dieser Achse."
+    "Turn the head back.\nPush the long axle of the turning gear into the free cross hole in the middle of the head.\nKeep a hairline gap above the axle stop so the head turns freely.",
+    "Snu hodet tilbake.\nSkyv den lange akselen på svingmekanismen inn i det ledige krysshullet midt i hodet.\nLa det være en hårfin glipe over akselstoppen slik at hodet dreier fritt.",
+    "Поверните голову обратно.\nВставьте длинную ось поворотного механизма в свободное крестовое отверстие в середине головы.\nОставьте небольшой зазор над упором оси, чтобы голова свободно поворачивалась.",
+    "Drehe den Kopf zurück.\nSchiebe die lange Achse des Drehgetriebes in das freie Kreuzloch in der Mitte des Kopfs.\nLass einen feinen Spalt über dem Achsanschlag, damit sich der Kopf frei dreht."
    ],
    "parts": "",
    "detail": 2
@@ -1171,10 +1210,10 @@
   },
   {
    "text": [
-    "Push a black ball pin into the lower hole at the thick end of each panel.\nPush a blue axle pin, round end first, into the hole above it.\nPush a white tooth onto each cross end, its tip pointing up and outwards.",
-    "Skyv en svart kulepinne inn i det nederste hullet i den tykke enden av hvert panel.\nSkyv en blå akselpinne, den runde enden først, inn i hullet over.\nSkyv en hvit tann på hver kryssende, med spissen opp og utover.",
-    "Вставьте в нижнее отверстие на толстом конце каждой панели чёрный шаровой штифт.\nВ отверстие над ним вставьте синий осевой штифт круглым концом.\nНаденьте на каждый крестовый конец белый зуб остриём вверх и наружу.",
-    "Schiebe in das untere Loch am dicken Ende jeder Verkleidung einen schwarzen Kugelstift.\nSchiebe in das Loch darüber einen blauen Achsstift, rundes Ende zuerst.\nSchiebe auf jedes Kreuzende einen weißen Zahn, die Spitze nach oben und außen."
+    "Push a black ball pin into the lower hole at the thick end of each panel.\nPush a blue axle pin, round end first, into the hole above it.\nFit the white teeth with their tips outwards, sloping slightly towards the black balls.",
+    "Skyv en svart kulepinne inn i det nederste hullet i den tykke enden av hvert panel.\nSkyv en blå akselpinne, den runde enden først, inn i hullet over.\nSett på de hvite tennene med spissene utover, litt på skrå mot de svarte kulene.",
+    "Вставьте в нижнее отверстие на толстом конце каждой панели чёрный шаровой штифт.\nВ отверстие над ним вставьте синий осевой штифт круглым концом.\nНаденьте белые зубцы остриём наружу, слегка наклонив в сторону чёрных шариков.",
+    "Schiebe in das untere Loch am dicken Ende jeder Verkleidung einen schwarzen Kugelstift.\nSchiebe in das Loch darüber einen blauen Achsstift, rundes Ende zuerst.\nStecke die weißen Zähne mit den Spitzen nach außen und leicht zu den schwarzen Kugeln geneigt auf."
    ],
    "parts": "41669-15:2 43093-1:2 6628-0:2",
    "detail": 1
@@ -1191,10 +1230,10 @@
   },
   {
    "text": [
-    "Set the head on the neck.\nThe dark axle goes into the red hub of the medium motor, the blue pin and the grey pins into the holes in line with it.\nLead the three sensor cables down behind the back.",
-    "Sett hodet på nakken.\nDen mørke akselen går inn i det røde navet på den mellomstore motoren, den blå og de grå pinnene i hullene på linje med det.\nFør de tre sensorkablene ned bak ryggen.",
-    "Установите голову на шею.\nТёмная ось входит в красную ступицу среднего мотора, синий и серые штифты входят в отверстия в ряд с ней.\nПроведите три кабеля датчиков вниз позади спины.",
-    "Setze den Kopf auf den Hals.\nDie dunkle Achse kommt in die rote Nabe des mittleren Motors, der blaue und die grauen Stifte in die Löcher in einer Reihe mit ihr.\nFühre die drei Sensorkabel hinter dem Rücken nach unten."
+    "Turn the red motor hub to match the dark axle, then lower the head.\nThe dark axle goes into the red hub of the medium motor, the blue pin and the grey pins into the holes in line with it.\nLead the three sensor cables down behind the back.",
+    "Drei det røde motornavet så det passer til den mørke akselen og senk hodet.\nDen mørke akselen går inn i det røde navet på den mellomstore motoren, den blå og de grå pinnene i hullene på linje med det.\nFør de tre sensorkablene ned bak ryggen.",
+    "Совместите красную ступицу мотора с тёмной осью и опустите голову.\nТёмная ось входит в красную ступицу среднего мотора, синий и серые штифты входят в отверстия в ряд с ней.\nПроведите три кабеля датчиков вниз позади спины.",
+    "Drehe die rote Motornabe passend zur dunklen Achse und senke den Kopf ab.\nDie dunkle Achse kommt in die rote Nabe des mittleren Motors, der blaue und die grauen Stifte in die Löcher in einer Reihe mit ihr.\nFühre die drei Sensorkabel hinter dem Rücken nach unten."
    ],
    "parts": "",
    "detail": 2
@@ -1269,13 +1308,23 @@
   },
   {
    "text": [
-    "Slide the 20-tooth gear up to the red tooth.\nFit the white panel on the outer pins, tip forward.\nPut a black pin low in the thick end.\nStart the 36-tooth gear on the axle.",
-    "Skyv tannhjulet med 20 tenner til den røde tannen.\nSett panelet på de ytre pinnene, spissen fram.\nSett en svart pinne nederst i den tykke enden.\nTre hjulet med 36 tenner så vidt på akselen.",
-    "Сдвиньте шестерню с 20 зубьями до красного зуба.\nНаденьте панель на крайние штифты остриём вперёд.\nВнизу толстого конца вставьте чёрный штифт.\nНасадите шестерню с 36 зубьями на кончик оси.",
-    "Schiebe das Zahnrad mit 20 Zähnen bis zum roten Zahn.\nSetze die Verkleidung auf die äußeren Stifte, Spitze nach vorn.\nStecke unten am dicken Ende einen schwarzen Stift ein.\nSetze das Rad mit 36 Zähnen auf die Achsspitze."
+    "Slide the 20-tooth gear up to the red tooth.\nFit the white panel on the outer pins, tip forward.\nPut a black pin low in the thick end.",
+    "Skyv tannhjulet med 20 tenner til den røde tannen.\nSett panelet på de ytre pinnene, spissen fram.\nSett en svart pinne nederst i den tykke enden.",
+    "Сдвиньте шестерню с 20 зубьями до красного зуба.\nНаденьте панель на крайние штифты остриём вперёд.\nВнизу толстого конца вставьте чёрный штифт.",
+    "Schiebe das Zahnrad mit 20 Zähnen bis zum roten Zahn.\nSetze die Verkleidung auf die äußeren Stifte, Spitze nach vorn.\nStecke unten am dicken Ende einen schwarzen Stift ein."
    ],
-   "parts": "2780-0:1 32269-0:1 32498-0:1 64681-15:1",
-   "detail": 2
+   "parts": "2780-0:1 32269-0:1 64681-15:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Start the large gear loosely on the axle tip.\nLeave a four-stud gap between the gears until step 143.",
+    "Sett det store tannhjulet løst på akselspissen.\nLa det være fire hull mellom tannhjulene til trinn 143.",
+    "Слегка наденьте большую шестерню на конец оси.\nДо шага 143 оставьте между шестернями зазор в четыре модуля.",
+    "Setze das große Zahnrad lose auf die Achsspitze.\nLass bis Schritt 143 vier Noppen Abstand zwischen den Zahnrädern."
+   ],
+   "parts": "32498-0:1",
+   "detail": 1
   },
   {
    "text": [
@@ -1298,13 +1347,23 @@
   },
   {
    "text": [
-    "Slide the 20-tooth gear up to the red tooth.\nFit the white panel on the outer pins, tip forward.\nPut a black pin low in the thick end.\nStart the 36-tooth gear on the axle.",
-    "Skyv tannhjulet med 20 tenner til den røde tannen.\nSett panelet på de ytre pinnene, spissen fram.\nSett en svart pinne nederst i den tykke enden.\nTre hjulet med 36 tenner så vidt på akselen.",
-    "Сдвиньте шестерню с 20 зубьями до красного зуба.\nНаденьте панель на крайние штифты остриём вперёд.\nВнизу толстого конца вставьте чёрный штифт.\nНасадите шестерню с 36 зубьями на кончик оси.",
-    "Schiebe das Zahnrad mit 20 Zähnen bis zum roten Zahn.\nSetze die Verkleidung auf die äußeren Stifte, Spitze nach vorn.\nStecke unten am dicken Ende einen schwarzen Stift ein.\nSetze das Rad mit 36 Zähnen auf die Achsspitze."
+    "Slide the 20-tooth gear up to the red tooth.\nFit the white panel on the outer pins, tip forward.\nPut a black pin low in the thick end.",
+    "Skyv tannhjulet med 20 tenner til den røde tannen.\nSett panelet på de ytre pinnene, spissen fram.\nSett en svart pinne nederst i den tykke enden.",
+    "Сдвиньте шестерню с 20 зубьями до красного зуба.\nНаденьте панель на крайние штифты остриём вперёд.\nВнизу толстого конца вставьте чёрный штифт.",
+    "Schiebe das Zahnrad mit 20 Zähnen bis zum roten Zahn.\nSetze die Verkleidung auf die äußeren Stifte, Spitze nach vorn.\nStecke unten am dicken Ende einen schwarzen Stift ein."
    ],
-   "parts": "2780-0:1 32269-0:1 32498-0:1 64393-15:1",
-   "detail": 2
+   "parts": "2780-0:1 32269-0:1 64393-15:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Start the large gear loosely on the axle tip.\nLeave a four-stud gap between the gears until step 143.",
+    "Sett det store tannhjulet løst på akselspissen.\nLa det være fire hull mellom tannhjulene til trinn 143.",
+    "Слегка наденьте большую шестерню на конец оси.\nДо шага 143 оставьте между шестернями зазор в четыре модуля.",
+    "Setze das große Zahnrad lose auf die Achsspitze.\nLass bis Schritt 143 vier Noppen Abstand zwischen den Zahnrädern."
+   ],
+   "parts": "32498-0:1",
+   "detail": 1
   },
   {
    "text": [
@@ -1391,13 +1450,30 @@
   },
   {
    "text": [
-    "Fit the blue axle pin into the red connector from the left, cross first.\nAdd the grey pin.\nPush the long blue pin through, long end first.\nPress both into the 5L beam, grey in the middle.",
-    "Sett den blå akselpinnen inn fra venstre i den røde koblingen, kryssenden først.\nSett på den grå pinnen.\nSkyv den lange blå pinnen gjennom, lang ende først.\nTrykk begge i 5L-bjelken, grå i midten.",
-    "Вставьте синий осевой штифт слева в красный соединитель крестом вперёд.\nНаденьте серый штифт.\nВставьте длинный синий штифт длинным концом.\nВдавите оба в балку 5L, серый в середину.",
-    "Stecke den blauen Achsstift links mit dem Kreuzende in den roten Verbinder.\nSetze den grauen Stift auf.\nSchiebe den langen blauen Stift mit dem langen Ende durch.\nDrücke beide in den 5L-Träger, grau in die Mitte."
+    "Start a new unit.\nPush the blue axle pin cross end first into the red connector.",
+    "Begynn på en ny del.\nSkyv den blå akselpinnen inn i den røde koblingen, kryssenden først.",
+    "Начните новый узел.\nВставьте синий осевой штифт крестовым концом в красный соединитель.",
+    "Beginne eine neue Baugruppe.\nStecke den blauen Achsstift mit dem Kreuzende zuerst in den roten Verbinder."
    ],
-   "parts": "32034-4:1 43093-1:1 6558-1:1 87082-71:1",
-   "detail": 1
+   "parts": "32034-4:1 43093-1:1"
+  },
+  {
+   "text": [
+    "Slide the eye of the grey pin onto the round blue tip.",
+    "Skyv øyet på den grå pinnen inn på den runde blå spissen.",
+    "Наденьте ушко серого штифта на круглый синий конец.",
+    "Schiebe die Öse des grauen Stifts auf die runde blaue Spitze."
+   ],
+   "parts": "87082-71:1"
+  },
+  {
+   "text": [
+    "Push the long blue pin through the red connector, long end first.\nPress both pins into the 5L beam, grey in the middle.",
+    "Skyv den lange blå pinnen gjennom den røde koblingen, lang ende først.\nTrykk begge pinnene inn i 5L-bjelken, den grå i midten.",
+    "Проденьте длинный синий штифт через красный соединитель длинным концом вперёд.\nВставьте оба штифта в балку 5L, серый посередине.",
+    "Stecke den langen blauen Stift mit dem langen Ende zuerst durch den roten Verbinder.\nDrücke beide Stifte in den 5L-Träger, den grauen in die Mitte."
+   ],
+   "parts": "6558-1:1"
   },
   {
    "text": [
@@ -1451,10 +1527,10 @@
   },
   {
    "text": [
-    "Build the second red cross block like the one in step 146, with a black pin on top and two grey 3L axles.\nPush it into holes 2 and 4 from the left on the near side.",
-    "Bygg den andre røde kryssblokken som i trinn 146, med en svart pinne øverst og to grå 3L-aksler.\nSkyv den inn i hull 2 og 4 fra venstre på siden nærmest deg.",
-    "Соберите второй красный переходник, как на шаге 146, с чёрным штифтом сверху и двумя серыми осями 3L.\nС ближней стороны вставьте его в отверстия 2 и 4 слева.",
-    "Baue den zweiten roten Kreuzblock wie in Schritt 146, mit einem schwarzen Stift oben und zwei grauen 3L-Achsen.\nSchiebe ihn auf der nahen Seite in die Löcher 2 und 4 von links."
+    "Build the second red cross block like the one in step 153, with a black pin on top and two grey 3L axles.\nPush it into holes 2 and 4 from the left on the near side.",
+    "Bygg den andre røde kryssblokken som i trinn 153, med en svart pinne øverst og to grå 3L-aksler.\nSkyv den inn i hull 2 og 4 fra venstre på siden nærmest deg.",
+    "Соберите второй красный переходник, как на шаге 153, с чёрным штифтом сверху и двумя серыми осями 3L.\nС ближней стороны вставьте его в отверстия 2 и 4 слева.",
+    "Baue den zweiten roten Kreuzblock wie in Schritt 153, mit einem schwarzen Stift oben und zwei grauen 3L-Achsen.\nSchiebe ihn auf der nahen Seite in die Löcher 2 und 4 von links."
    ],
    "parts": "2780-0:1 32184-4:1 4519-71:2",
    "detail": 2
@@ -1520,6 +1596,17 @@
   },
   {
    "text": [
+    "Switch off the EV3.\nWith the rechargeable pack, plug in below ports 1–4 and charge on the robot.\nUnplug before use and skip the AA steps.",
+    "Slå av EV3-en.\nMed batteripakken kan du lade på roboten, under port 1–4.\nTrekk ut laderen før bruk og hopp over trinnene for AA-batterier.",
+    "Выключите EV3.\nЗарядите аккумулятор прямо на роботе через гнездо под портами 1–4.\nОтключите зарядку перед работой и пропустите шаги замены батареек AA.",
+    "Schalte den EV3 aus.\nSchließe das Ladegerät unter Anschluss 1–4 an und lade den Akku am Roboter.\nZiehe den Stecker vor Gebrauch ab und überspringe die Schritte für AA-Batterien."
+   ],
+   "parts": "",
+   "detail": 1,
+   "optional": 1
+  },
+  {
+   "text": [
     "Switch off the EV3.\nPress each latch and unplug cables 1, 3 and 4 at the bottom of the EV3.",
     "Slå av EV3.\nTrykk på låsetappene og trekk ut kablene 1, 3 og 4 nederst på EV3.",
     "Выключите EV3.\nНажмите на защёлки и выньте штекеры из портов 1, 3 и 4 внизу блока.",
@@ -1541,33 +1628,24 @@
   },
   {
    "text": [
-    "Lay the robot on its back.\nHold the frame and lift the EV3 straight off all eight pins.\nLeave the pins in the frame.",
-    "Legg roboten på ryggen.\nHold rammen og løft EV3 rett av alle åtte pinnene.\nLa pinnene sitte i rammen.",
-    "Положите робота на спину.\nПридерживайте раму и снимите EV3 со всех восьми штифтов.\nОставьте штифты в раме.",
-    "Lege den Roboter auf den Rücken.\nHalte den Rahmen fest und hebe den EV3 gerade von allen acht Stiften ab.\nLass die Stifte im Rahmen."
+    "Lay the robot on its back.\nHold the frame and lift the EV3 straight off the six black pins.\nLeave the pins in the frame.",
+    "Legg roboten på ryggen.\nHold i rammen og løft EV3-en rett av de seks svarte pinnene.\nLa pinnene sitte i rammen.",
+    "Положите робота на спину.\nПридерживая раму, снимите блок EV3 прямо с шести чёрных штифтов.\nОставьте штифты в раме.",
+    "Lege den Roboter auf den Rücken.\nHalte den Rahmen fest und ziehe den EV3 gerade von den sechs schwarzen Stiften ab.\nLass die Stifte im Rahmen."
    ],
    "parts": "",
    "optional": 1
   },
   {
    "text": [
-    "With the rechargeable pack, plug the charger in below ports 1 to 4.\nUnplug it after charging and put the EV3 back as in steps 86, 87 and 124.",
-    "Har du oppladbart batteri, kobler du laderen til under port 1 til 4.\nTrekk den ut etter lading og sett EV3 på igjen som i trinn 86, 87 og 124.",
-    "Если стоит аккумулятор, подключите зарядку под портами 1–4.\nПосле зарядки отключите её и установите EV3 по шагам 86, 87 и 124.",
-    "Beim Akku steckst du den Ladestecker unter den Anschlüssen 1 bis 4 ein.\nZiehe ihn danach ab und setze den EV3 wieder ein wie in den Schritten 86, 87 und 124."
-   ],
-   "parts": "",
-   "optional": 1
-  },
-  {
-   "text": [
-    "For AA cells, open the lid and replace all six.\nSnap the lid shut.\nRefit the EV3 and cables as in steps 86, 87 and 124.",
-    "Bruker du AA-batterier, åpner du lokket og bytter alle seks.\nLukk lokket.\nSett EV3 og kablene på igjen som i trinn 86, 87 og 124.",
-    "Если у вас батарейки AA, откройте крышку и замените все шесть.\nЗакройте крышку.\nВерните EV3 и кабели на место по шагам 86, 87 и 124.",
-    "Für AA-Batterien öffnest du den Deckel und tauschst alle sechs aus.\nSchließe den Deckel.\nSetze den EV3 und die Kabel wie in den Schritten 86, 87 und 124 ein."
+    "For AA cells, open the lid and replace all six.\nSnap the lid shut.\nRefit the EV3 and cables as in steps 89, 90 and 127.",
+    "Bruker du AA-batterier, åpner du lokket og bytter alle seks.\nLukk lokket.\nSett EV3 og kablene på igjen som i trinn 89, 90 og 127.",
+    "Если у вас батарейки AA, откройте крышку и замените все шесть.\nЗакройте крышку.\nВерните EV3 и кабели на место по шагам 89, 90 и 127.",
+    "Für AA-Batterien öffnest du den Deckel und tauschst alle sechs aus.\nSchließe den Deckel.\nSetze den EV3 und die Kabel wie in den Schritten 89, 90 und 127 ein."
    ],
    "parts": "",
    "optional": 1
   }
- ]
+ ],
+ "license": "https://creativecommons.org/licenses/by-sa/4.0/"
 }
