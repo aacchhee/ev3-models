@@ -62,7 +62,7 @@ class Drawings(leads.Robot):
         height = max(np.ptp(along)+30, width/1.4)
         middle = (across.min()+across.max())/2*right + (along.min()+along.max())/2*up + area.mean(0) @ front*front
         focus = [(middle + x*width/2*right + y*height/2*up).tolist() for x in (-1, 1) for y in (-1, 1)]
-        return [str(OUT / "drawing.png"), eye, rows, len(seen), True, arrows, False, [], focus, 560, tags]
+        return [str(OUT / f"{OUT.name}.png"), eye, rows, len(seen), True, arrows, False, [], focus, 560, tags]
 
     def open_brick(self, job):
         """The EV3 brick for AA batteries with its lid taken off."""
@@ -150,8 +150,8 @@ def main():
     annotate.colours = {key: route["colour"] for key, route in show.book["leads"].items()}
     lesson.annotate = annotate
     if "cover" in wanted:
-        build.render([[str(OUT / "drawing.png"), cover["eye"], rows, 0, False, [], False, [], None, 720]], SOURCE)
-        (OUT / "drawing.png").rename(OUT / "cover.png")
+        build.render([[str(OUT / f"{OUT.name}.png"), cover["eye"], rows, 0, False, [], False, [], None, 720]], SOURCE)
+        (OUT / f"{OUT.name}.png").rename(OUT / "cover.png")
     for n, tasks in panels.items():
         made = []
         for task in tasks:
