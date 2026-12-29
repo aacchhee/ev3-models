@@ -57,6 +57,7 @@ MODEL/plan.json    {"fix": {"57": ["why", "1 1 170 ..."]}   optional: our correc
 In a drawing the parts that are in place are pale. New ones have their full colour, are pulled back from their seat and have green arrows.
 Green circles mark round holes and green crosses mark cross-shaped sockets. Small holes get a close-up, with the whole robot small in a corner.
 "alone": true in a step keeps its view as it is, without a second one.
+"secondFocus": [[x, y, z]] in a step names points that its second view must show too, such as the pins under a unit that comes down.
 Writes model.ldr (staged), steps/MODEL-step-NN.png, BUILD.md and public.yml (chapters for ev3lessons.yml).
 """
 import argparse, json, math, re, struct, subprocess, sys, zlib
@@ -711,7 +712,7 @@ def draw(jobs, plan, parts, sights, known, library, folder, source, routes=None)
                     focus = points
             if second:
                 about = view["need"]+[p for arrow in arrows for p in arrow
-                                      if not view["need"] or min(np.linalg.norm(np.array(arrow[1])-q) for q in np.array(view["need"])) < 60]
+                                      if not view["need"] or min(np.linalg.norm(np.array(arrow[1])-q) for q in np.array(view["need"])) < 60] + step.get("secondFocus", [])
                 middle = np.mean(about, 0)
                 about += (middle+130*np.concatenate([np.eye(3), -np.eye(3)])).tolist()  # Enough of the robot to know the place.
                 if step.get("secondWhole"):

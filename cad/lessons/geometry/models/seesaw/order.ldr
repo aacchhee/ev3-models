@@ -102,7 +102,7 @@
 1 71 0 -20 -340 1 0 0 0 1 0 0 0 1 32073.dat
 1 71 0 -20 -340 0 0 1 0 1 0 -1 0 0 3713.dat
 0 STEP
-0 // Step 20. Push a red joiner onto each end of the axle. Push a blue axle pin into each joiner, cross end first.
+0 // Step 20. Push a red joiner onto each end of the axle, up to the L-beam. Push a blue axle pin into each joiner, cross end first.
 1 4 -50 -20 -340 0 0 1 0 1 0 -1 0 0 59443.dat
 1 1 -70 -20 -340 1 0 0 0 1 0 0 0 1 43093.dat
 1 4 50 -20 -340 0 0 1 0 1 0 -1 0 0 59443.dat
@@ -261,7 +261,7 @@
 1 71 -100 220 0 1 0 0 0 1 0 0 0 1 64178.dat
 1 71 100 220 0 1 0 0 0 1 0 0 0 1 64178.dat
 0 STEP
-0 // Step 40. Push a grey bush onto one end of a 5L axle. Push the axle through the first post, the middle hole and the second post. Push the second bush onto the other end. The riders are left out of the drawing.
+0 // Step 40. Push a grey bush onto one end of a 5L axle. Push the axle through the first post, the middle hole and the second post. Push the second bush onto the other end, until both bushes touch the posts. The riders are left out of the drawing.
 1 71 0 60 0 1 0 0 0 1 0 0 0 1 32073.dat
 1 71 -40 60 0 0 0 1 0 1 0 -1 0 0 3713.dat
 1 71 40 60 0 0 0 1 0 1 0 -1 0 0 3713.dat
