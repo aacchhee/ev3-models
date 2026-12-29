@@ -1670,26 +1670,6 @@ wack3m:
         - page: 114
           text: ["Connect the touch sensor to 1. Mount the support at the EV3 end and check that the red button can spring back.", "Koble trykksensoren til 1. Fest støtten ved EV3 og sjekk at den røde knappen spretter tilbake.", "Подключите датчик касания ко входу 1. Закрепите опору у блока EV3 и убедитесь, что красная кнопка возвращается назад.", "Schließe den Berührungssensor an 1 an. Befestige die Stütze am EV3-Ende und prüfe, ob die rote Taste zurückfedert."]
 
-sh3ll-game:
-  credit: ["Ricardo Oliveira · LEGO · 31313", "Ricardo Oliveira · LEGO · 31313", "Ricardo Oliveira · LEGO · 31313", "Ricardo Oliveira · LEGO · 31313"]
-  chapters:
-    - title: ["Frame with three motors", "Ramme med tre motorer", "Рама с тремя моторами", "Rahmen mit drei Motoren"]
-      steps:
-        - page: 2
-          text: ["Fit the medium motor to the long black beam. Add the upright loop and the lower frame.", "Fest den mellomstore motoren til den lange svarte bjelken. Sett på den stående bøylen og den nedre rammen.", "Прикрепите средний мотор к длинной чёрной балке. Добавьте вертикальную скобу и нижнюю раму.", "Stecke den mittleren Motor an den langen schwarzen Balken. Ergänze den aufrechten Bügel und den unteren Rahmen."]
-        - page: 14
-          text: ["Fit the large motors with red hubs facing down. Turn the assembly as shown before adding the curved legs.", "Monter de store motorene med de røde navene ned. Snu enheten som vist før du setter på de buede beina.", "Установите большие моторы красными ступицами вниз. Поверните узел по рисунку и добавьте изогнутые ножки.", "Montiere die großen Motoren mit den roten Naben nach unten. Drehe die Baugruppe wie gezeigt und bringe die gebogenen Beine an."]
-        - page: 18
-          text: ["Add the side supports and the red crosspieces. Compare both ends of the frame before fitting the infrared sensor.", "Fest sidestøttene og de røde kryssene. Sammenlign begge endene av rammen før du fester IR-sensoren.", "Добавьте боковые опоры и красные крестовины. Сравните концы рамы до установки ИК-датчика.", "Montiere die Seitenstützen und die roten Kreuzstücke. Vergleiche beide Rahmenenden vor dem Einsetzen des Infrarotsensors."]
-    - title: ["Rotating arms and cups", "Dreiearmer og kopper", "Поворотные планки и стаканчики", "Dreharme und Becher"]
-      steps:
-        - page: 27
-          text: ["Build the two tall curved supports. Tilt the EV3 towards the player and lay its cables behind it.", "Bygg to høye buede støtter. Vipp EV3-klossen mot spilleren og legg kablene bak den.", "Соберите две высокие изогнутые опоры. Наклоните EV3 к игроку и проложите кабели сзади.", "Baue die zwei hohen gebogenen Stützen. Neige den EV3 zum Spieler und führe die Kabel dahinter entlang."]
-        - page: 35
-          text: ["Make two matching black arms with a red sleeve on each upright axle. Insert them from below.", "Lag to like svarte armer med rød hylse på hver loddrette aksling. Sett dem inn nedenfra.", "Соберите две одинаковые чёрные планки с красными втулками на вертикальных осях. Вставьте их снизу.", "Baue zwei gleiche schwarze Arme mit je einer roten Hülse auf der senkrechten Achse. Setze beide von unten ein."]
-        - page: 42
-          text: ["Fit the two grey gears. Make three cups from tyres and hubs and line them up as shown. Set the red ball aside.", "Fest de to grå tannhjulene. Lag tre kopper av dekk og nav og sett dem på rekke som vist. Legg den røde kulen til side.", "Поставьте две серые шестерни. Соберите три стаканчика из шин и дисков и поставьте их в ряд по рисунку. Отложите красный шарик.", "Setze die beiden grauen Zahnräder ein. Baue drei Becher aus Reifen und Felgen und stelle sie wie gezeigt auf. Lege die rote Kugel beiseite."]
-
 el3ctric-guitar:
   credit: ["Daniele Benedettelli · LEGO · 31313", "Daniele Benedettelli · LEGO · 31313", "Daniele Benedettelli · LEGO · 31313", "Daniele Benedettelli · LEGO · 31313"]
   chapters:
