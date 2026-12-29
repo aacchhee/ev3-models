@@ -1,0 +1,133 @@
+[
+  {
+    "op": "start",
+    "args": [],
+    "body": [
+      {
+        "op": "wait_button",
+        "args": [
+          "center",
+          "pressed"
+        ]
+      },
+      {
+        "op": "reset_degrees",
+        "args": [
+          "AB"
+        ]
+      },
+      {
+        "op": "reset_timer",
+        "args": []
+      },
+      {
+        "op": "set",
+        "args": [
+          "tick",
+          0
+        ]
+      },
+      {
+        "op": "repeat",
+        "args": [
+          5
+        ],
+        "body": [
+          {
+            "op": "change",
+            "args": [
+              "tick",
+              1
+            ]
+          },
+          {
+            "op": "wait_until",
+            "args": [
+              {
+                "op": "not",
+                "args": [
+                  {
+                    "op": "less",
+                    "args": [
+                      {
+                        "op": "timer",
+                        "args": []
+                      },
+                      {
+                        "op": "multiply",
+                        "args": [
+                          {
+                            "op": "variable",
+                            "args": [
+                              "tick"
+                            ]
+                          },
+                          10
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "op": "motor_to",
+            "args": [
+              "A",
+              {
+                "op": "multiply",
+                "args": [
+                  {
+                    "op": "variable",
+                    "args": [
+                      "tick"
+                    ]
+                  },
+                  40
+                ]
+              },
+              10
+            ]
+          },
+          {
+            "op": "motor_to",
+            "args": [
+              "B",
+              {
+                "op": "minus",
+                "args": [
+                  0,
+                  {
+                    "op": "round",
+                    "args": [
+                      {
+                        "op": "multiply",
+                        "args": [
+                          {
+                            "op": "variable",
+                            "args": [
+                              "tick"
+                            ]
+                          },
+                          2.8
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "op": "motor_stop",
+        "args": [
+          "AB"
+        ]
+      }
+    ]
+  }
+]
