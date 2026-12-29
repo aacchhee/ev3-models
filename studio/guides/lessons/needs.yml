@@ -218,7 +218,7 @@ nxtbot:
   base:
     - ["Core Set 45544 + the parts below", "Grunnsett 45544 + delene nedenfor", "Базовый набор 45544 + детали ниже", "Basis-Set 45544 + folgende Teile"]
   devices:
-    - ["2 NXT motors and 2 NXT touch sensors", "2 NXT-motorer og 2 NXT-trykksensorer", "2 мотора NXT и 2 датчика касания NXT", "2 NXT-Motoren und 2 NXT-Berührungssensoren"]
+    - ["2 NXT motors (53787)", "2 NXT-motorer (53787)", "2 мотора NXT (53787)", "2 NXT-Motoren (53787)"]
   frame:
     - ["2 double-bent beams (32009) and 1 seven-hole beam (32524)", "2 dobbeltbøyde bjelker (32009) og 1 bjelke med 7 hull (32524)", "2 дважды изогнутые балки (32009) и 1 балка на 7 отверстий (32524)", "2 doppelt geknickte Balken (32009) und 1 Balken mit 7 Löchern (32524)"]
   wheels:
@@ -226,10 +226,11 @@ nxtbot:
     - ["1 small grey wheel (42610)", "1 lite grått hjul (42610)", "1 маленькое серое колесо (42610)", "1 kleines graues Rad (42610)"]
   fit:
     - ["Large EV3 motors and wider wheels do not fit.", "Store EV3-motorer og bredere hjul passer ikke.", "Большие моторы EV3 и более широкие колёса не подходят.", "Große EV3-Motoren und breitere Räder passen nicht."]
+  start:
+    - ["The orange hubs are at the front. Left and right are the robot’s own, seen from behind.", "De oransje navene er foran. Venstre og høyre er robotens egne, sett bakfra.", "Оранжевые ступицы спереди. Левая и правая стороны указаны по ходу робота.", "Die orangefarbenen Naben sind vorn. Links und rechts gelten für den Roboter, von hinten gesehen."]
   cables:
-    - ["Leave earlier cables plugged in, even where a drawing leaves them out.", "La kablene du har koblet til før, stå i, også når tegningen ikke viser dem.", "Не отключайте уже подключённые кабели, даже если их нет на рисунке.", "Lass schon angeschlossene Kabel stecken, auch wenn eine Zeichnung sie weglässt."]
-  code:
-    - ["Use the EV3 brick. Count the stripes also uses an EV3 colour sensor. Their fit is calculated only.", "Bruk EV3-klossen. Tell stripene bruker også en EV3-fargesensor. Vi har bare beregnet at begge passer.", "Используйте блок EV3. Для задания «Посчитайте полоски» нужен и датчик цвета EV3. Совместимость проверена только расчётом.", "Verwende den EV3-Stein. Für „Streifen zählen“ brauchst du auch einen EV3-Farbsensor. Die Passform ist nur rechnerisch geprüft."]
+    - ["3 cables of 25 cm for the sensors and 2 of 35 cm for the motors, all in set 45544.", "3 kabler på 25 cm til sensorene og 2 på 35 cm til motorene, alle i sett 45544.", "3 кабеля по 25 см для датчиков и 2 по 35 см для моторов. Все есть в наборе 45544.", "3 Kabel mit 25 cm für die Sensoren und 2 mit 35 cm für die Motoren, alle im Set 45544."]
+    - ["The colours show the paths of the black cables. The labels show the ports.", "Fargene viser veien for de svarte kablene. Merkene viser portene.", "Цвета показывают путь чёрных кабелей. Метки обозначают порты.", "Die Farben zeigen den Verlauf der schwarzen Kabel. Die Schilder zeigen die Anschlüsse."]
   details:
     - ["NXT Education 9797 lacks the narrow wheels.", "NXT Education 9797 har ikke de smale hjulene.", "В наборе NXT Education 9797 нет узких колёс.", "Die schmalen Räder fehlen im NXT Education 9797."]
     - ["Home 31313 and Expansion 45560 both include the extra beams and small grey wheel.", "Både Home-sett 31313 og utvidelsessett 45560 har de ekstra bjelkene og det lille grå hjulet.", "Дополнительные балки и маленькое серое колесо есть и в домашнем наборе 31313, и в ресурсном 45560.", "Die zusätzlichen Balken und das kleine graue Rad gibt es im Home-Set 31313 und im Ergänzungsset 45560."]

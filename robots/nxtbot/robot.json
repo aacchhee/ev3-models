@@ -4,5 +4,6 @@
     "nxtbot"
   ],
   "guide": "illustrated",
-  "model": "cad/lessons/geometry/models/nxtbot/model.ldr"
+  "model": "cad/lessons/geometry/models/nxtbot/model.ldr",
+  "fitted": "3"
 }
