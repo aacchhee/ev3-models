@@ -866,13 +866,13 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 [PDF 46](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=46) · 1 × `32009:0` · 1 × `6558:1` · 1 × `87083:72`
 
-**EN** · Mirror the first rear post. Push the 4L stop axle through hole 3 from below. From the other side, fit a long blue pin in hole 2, short end first.
+**EN** · On the table, mirror the first rear post. Push the 4L stop axle through hole 3 from below. From the other side, fit a long blue pin in hole 2, short end first.
 
-**NB** · Speilvend den første bakre stolpen. Skyv 4L-akselen med stopp gjennom hull 3 nedenfra. Sett en lang blå pinne i hull 2 fra motsatt side, kort ende først.
+**NB** · Bygg den andre bakstolpen speilvendt på bordet. Skyv 4L-akselen med stopp gjennom hull 3 nedenfra. Sett en lang blå pinne i hull 2 fra motsatt side, kort ende først.
 
-**RU** · Соберите заднюю стойку зеркально первой. Вставьте ось 4L с упором в третье отверстие снизу. С другой стороны вставьте длинный синий штифт во второе отверстие коротким концом вперёд.
+**RU** · На столе соберите заднюю стойку зеркально первой. Вставьте ось 4L с упором в третье отверстие снизу. С другой стороны вставьте длинный синий штифт во второе отверстие коротким концом вперёд.
 
-**DE** · Baue die hintere Stütze spiegelbildlich. Schiebe die 4L-Achse mit Anschlag durch das dritte Loch von unten. Stecke von der Gegenseite einen langen blauen Stift mit dem kurzen Ende zuerst in Loch 2.
+**DE** · Baue die hintere Stütze spiegelbildlich auf dem Tisch. Schiebe die 4L-Achse mit Anschlag durch das dritte Loch von unten. Stecke von der Gegenseite einen langen blauen Stift mit dem kurzen Ende zuerst in Loch 2.
 
 ![EV3MEG · 57](steps/ev3meg-57.png)
 
@@ -1006,13 +1006,13 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 [PDF 54](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=54) · 2 × `2780:0` · 1 × `32278:0` · 3 × `6558:1`
 
-**EN** · Mirror the first rail. Put black pins in holes 4 and 15 of a 15L beam. On the same side, insert long blue pins in holes 6, 10 and 11, short end first.
+**EN** · On the table, mirror the first rail. Put black pins in holes 4 and 15 of a 15L beam. On the same side, insert long blue pins in holes 6, 10 and 11, short end first.
 
-**NB** · Speilvend den første siden. Sett svarte pinner i hull 4 og 15 på en 15L-bjelke. Fra samme side setter du lange blå pinner i hull 6, 10 og 11, kort ende først.
+**NB** · Bygg den andre siden speilvendt på bordet. Sett svarte pinner i hull 4 og 15 på en 15L-bjelke. Fra samme side setter du lange blå pinner i hull 6, 10 og 11, kort ende først.
 
-**RU** · Соберите вторую сторону зеркально. Вставьте чёрные штифты в отверстия 4 и 15 балки 15L. С той же стороны вставьте длинные синие штифты в отверстия 6, 10 и 11 коротким концом вперёд.
+**RU** · На столе соберите вторую сторону зеркально. Вставьте чёрные штифты в отверстия 4 и 15 балки 15L. С той же стороны вставьте длинные синие штифты в отверстия 6, 10 и 11 коротким концом вперёд.
 
-**DE** · Baue die zweite Seite spiegelbildlich. Stecke schwarze Stifte in Loch 4 und 15 des 15L-Trägers. Stecke von derselben Seite lange blaue Stifte mit dem kurzen Ende zuerst in Loch 6, 10 und 11.
+**DE** · Baue die zweite Seite spiegelbildlich auf dem Tisch. Stecke schwarze Stifte in Loch 4 und 15 des 15L-Trägers. Stecke von derselben Seite lange blaue Stifte mit dem kurzen Ende zuerst in Loch 6, 10 und 11.
 
 ![EV3MEG · 66](steps/ev3meg-66.png)
 
@@ -1508,7 +1508,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 [PDF 76](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=76) · 1 × `2780:0` · 1 × `32013:4` · 1 × `32271:0` · 1 × `43093:1` · 1 × `4519:71` · 1 × `6558:1`
 
-**EN** · Fit a blue axle pin in the short arm’s end, cross end first, and a black pin beside it. From the other side, fit a 3L axle in the long arm’s end. Add the red joiner and insert the blue pin from below, short end first.
+**EN** · Fit the blue axle pin cross first at the short tip and a black pin beside it. From behind, fit a 3L axle at the long tip. Add the red joiner and push the blue pin up, short end first.
 
 **NB** · Sett en blå akselpinne i enden av den korte armen, kryssenden først, og en svart pinne ved siden av. Sett en 3L-aksel i den lange enden fra motsatt side. Sett på den røde skjøten og skyv den blå pinnen inn nedenfra, kort ende først.
 

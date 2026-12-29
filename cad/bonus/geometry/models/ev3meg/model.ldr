@@ -240,7 +240,7 @@
 0 STEP
 0 // 56 | PDF 45-45 | Push the axle from outside through the 9L beam, the motor and the red block into the free half of the red joiner. The small gear meshes with the big one above it. Turn one big gear by hand, the other must follow.
 0 STEP
-0 // 57 | PDF 46-46 | Mirror the first rear post. Push the 4L stop axle through hole 3 from below. From the other side, fit a long blue pin in hole 2, short end first.
+0 // 57 | PDF 46-46 | On the table, mirror the first rear post. Push the 4L stop axle through hole 3 from below. From the other side, fit a long blue pin in hole 2, short end first.
 1 0 -160 -200 -60 0 -1 0 0 0 -1 1 0 0 32009.dat
 1 72 -130 -80 -60 -1 0 0 0 -1 0 0 0 1 87083.dat
 1 1 -140 -60 -60 1 0 0 0 1 0 0 0 1 6558.dat
@@ -285,7 +285,7 @@
 1 0 -60 -20 -70 0 1 0 0 0 1 1 0 0 2780.dat
 1 1 -20 -20 -70 0 -1 0 0 0 1 -1 0 0 43093.dat
 0 STEP
-0 // 66 | PDF 54-54 | Mirror the first rail. Put black pins in holes 4 and 15 of a 15L beam. On the same side, insert long blue pins in holes 6, 10 and 11, short end first.
+0 // 66 | PDF 54-54 | On the table, mirror the first rail. Put black pins in holes 4 and 15 of a 15L beam. On the same side, insert long blue pins in holes 6, 10 and 11, short end first.
 1 0 -140 0 120 0 1 0 -1 0 0 0 0 1 32278.dat
 1 0 -130 0 200 -1 0 0 0 -1 0 0 0 1 2780.dat
 1 0 -130 0 -20 -1 0 0 0 -1 0 0 0 1 2780.dat
@@ -439,7 +439,7 @@
 0 // 98 | PDF 75-75 | Press a second bent beam onto the far end of the upper blue pin, with hole 2 counted from the end of its long arm. Its short arm hangs down at the front.
 1 0 20 -324 -68 0 -1 0 0.8 0 -0.6 0.6 0 0.8 32271.dat
 0 STEP
-0 // 99 | PDF 76-76 | Fit a blue axle pin in the short arm’s end, cross end first, and a black pin beside it. From the other side, fit a 3L axle in the long arm’s end. Add the red joiner and insert the blue pin from below, short end first.
+0 // 99 | PDF 76-76 | Fit the blue axle pin cross first at the short tip and a black pin beside it. From behind, fit a 3L axle at the long tip. Add the red joiner and push the blue pin up, short end first.
 1 0 40 -240 -20 0 -1 0 0 0 -1 1 0 0 32271.dat
 1 0 30 -372 -4 1 0 0 0 0.8 -0.6 0 0.6 0.8 2780.dat
 1 1 30 -384 12 1 0 0 0 0.8 -0.6 0 0.6 0.8 43093.dat
