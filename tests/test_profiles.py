@@ -115,7 +115,7 @@ def fixture(cls, name):
 @patch("ev3libs.transport.ev.FileSystem", side_effect=AssertionError("unexpected connection"))
 class Catalog(TestCase):
     def test_all_missions_and_port_permutations(self, connection):
-        self.assertEqual(len(PROFILES.keys() - VEHICLE_MODELS.keys()), 210)
+        self.assertEqual(len(PROFILES.keys() - VEHICLE_MODELS.keys()), 211)
         for alias, model in PROFILES.items():
             with self.subTest(alias=alias):
                 demo = DEMOS[model.lesson]

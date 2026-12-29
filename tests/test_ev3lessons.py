@@ -23,13 +23,13 @@ class Designs(TestCase):
             6: ("enterprise discovery droidbot-2 droidbot-jr homi3 endeavour cyberbot nxt-rov3r "
                 "nxtbot nxt-driving-base nxt-camp-bot domabot sambot four-wheel-sumo "
                 "wytch3 seesaw simple-sugo-standard"),
-            7: "cor3 driving-bas3 compact-bot triple-torque flipper-sumo east3r-bunny",
+            7: "cor3 driving-bas3 compact-bot triple-torque flipper-sumo flipper-sumo-core east3r-bunny",
             9: "simple-sugo porter",
         }
         masks = {name: mask for mask, names in expected.items() for name in names.split()}
         self.assertEqual(set(masks), set(COMMUNITY_MODELS))
-        self.assertEqual(len(masks), 28)
-        self.assertEqual(len(COMMUNITY_PROFILES), 32)
+        self.assertEqual(len(masks), 29)
+        self.assertEqual(len(COMMUNITY_PROFILES), 33)
         self.assertEqual(COLLECTIONS["ev3lessons"], COMMUNITY_PROFILES)
         for name, mask in masks.items():
             self.assertEqual(DEMOS[name].lesson().motor_mask, mask, name)

@@ -536,6 +536,13 @@ class FourWheelSumo(Robot):
         self._drive_wheels(degrees=45, speed=-15)
 
 
+class FlipperSumoCore(TwoWheelVehicle):
+    """One 56 mm wheel per side and two equal bevel gears."""
+
+    def __init__(self):
+        super().__init__("BC", wheel_diameter=.056, track_width=.136)
+
+
 class FlipperSumo(Robot):
     flipper_motor = "A"
 
@@ -730,6 +737,10 @@ def _builds():
     yield Model("EV3", "SamBot", SamBot, "sambot", {**BASE, "2": "ultrasonic", "4": "ultrasonic"})
     yield Model("NXT+EV3", "4WD Sumo Bot", FourWheelSumo, "four-wheel-sumo",
                 {**NXT, "3": "color", "4": "ultrasonic"})
+    yield Model(45544, "Flipper Sumo Core", FlipperSumoCore, "flipper-sumo-core",
+                {**tool, "3": "color", "4": "ultrasonic"},
+                roles=dict(flipper_motor="A", left_motor="B", right_motor="C",
+                           edge_sensor="3", ultrasonic="4"))
     yield Model(31313, "Flipper SumoBot", FlipperSumo, "flipper-sumo",
                 {**tool, "3": "color", "4": "infrared"},
                 roles=dict(flipper_motor=FlipperSumo.flipper_motor, left_motor="B", right_motor="C",

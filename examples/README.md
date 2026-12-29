@@ -43,7 +43,7 @@ def measure(robot):
 For a standard LEGO build, use `python -m examples sets`. The
 [model guide](../MODELS.md) adds five Core lessons and a TRACK3R
 hammer variant to the 44 entries in the ev3dev2 table below. The
-[EV3Lessons guide](../EV3LESSONS.md) covers 31 further exercises across
+[EV3Lessons guide](../EV3LESSONS.md) covers 33 further exercises across
 27 designs. List their wiring with `python -m examples ev3lessons`.
 Try `python -m examples enterprise-range --steps`
 for infrared proximity or `python -m examples discovery-dual --csv simulated-stripe.csv`

@@ -2,8 +2,8 @@
 
 All 27 designs on the [EV3Lessons Robot Designs page](https://ev3lessons.com/en/RobotDesigns.html)
 have a Python class, a device profile and an offline lesson. The four extra
-Enterprise and Discovery sensor options and the Simple SuGO Standard adaptation
-bring the total to 32 examples.
+Enterprise and Discovery sensor options and two adaptations, Simple SuGO Standard
+and Flipper Sumo Core, bring the total to 33 examples.
 Use the links below for the designers' building guides. Please credit
 the designers and EV3Lessons in class. The Python exercises are original
 and do not require the designers' programs.
@@ -183,6 +183,7 @@ elevated ring or a full competition round. Leave mechanisms empty.
 | [Simple SuGO with standard parts](https://ev3lessons.com/RobotDesigns/instructions/EV3SuGo.pdf) · Phil Malone, GEARS | `simple-sugo-standard` | [Build instructions](robots/simple-sugo-standard/BUILD.md). 45544. B left, C right, 3 left colour, 4 ultrasonic. Optional 1 right colour from another set and D flag. Positive travel moves the flag forward. |
 | [Simple SuGo Bot](https://ev3lessons.com/RobotDesigns/instructions/EV3SuGo.pdf) · Phil Malone | `simple-sugo` | Large motors on **A and D**, color on **1 and 4**. Retreat from a bright edge. This exercise leaves the third-party SumoEyes interface unused. |
 | [SamBot](https://ev3lessons.com/RobotDesigns/instructions/SamBot.pdf) · Anderson Harayashiki Moreira | `sambot` | Two EV3 ultrasonic sensors on 2 and 4. Turn toward the nearer reading outside a 50 mm deadband. Missing echoes or less than 150 mm inhibit turning. Physical interference needs testing. |
+| [Flipper Sumo Core](https://ev3lessons.com/RobotDesigns/instructions/Flipper.lxf) · David Luders | `flipper-sumo-core` | [Core Set 45544](robots/flipper-sumo-core/README.md). B and C drive 56 mm wheels 136 mm apart. A turns the equal gears 15°. Colour on 3 takes priority over ultrasonic range on 4. Set all inputs before starting each [simulation](robots/flipper-sumo-core/PYTHON.md). |
 | [Flipper SumoBot](https://ev3lessons.com/RobotDesigns/instructions/Flipper.lxf) · David Luders | `flipper-sumo` | 31313. Color on 3 overrides IR on 4. A bright edge reverses even on a flipper request. |
 
 ## Mechanisms and other builds

@@ -169,6 +169,40 @@ def four_wheel_sumo(robot):
         robot.drive(degrees=45, speed=15)
 
 
+def flipper_sumo_core(robot):
+    running = 0
+    for _ in range(25):
+        if running == 0:
+            if robot.button(2):
+                running = 1
+            else:
+                robot.wait(0.2)
+    turns = 0
+    while running == 1 and turns < 15:
+        turns += 1
+        light = robot.reflection(3)
+        mm = robot.distance_mm(4)
+        if light >= 60:
+            robot.drive(degrees=70, speed=-12)
+            robot.drive(degrees=364, speed=12, turn=200)
+            running = 0
+        elif mm < 30:
+            running = 0
+        elif mm <= 55:
+            robot.motor("A", degrees=15, speed=-10)
+            robot.wait(0.2)
+            robot.motor("A", degrees=15, speed=10)
+            running = 0
+        elif mm <= 600:
+            robot.drive(degrees=35, speed=12)
+        else:
+            robot.drive(degrees=36, speed=10, turn=200)
+        robot.wait(0.05)
+
+
+flipper_sumo_core = rover_lesson("flipper-sumo-core", flipper_sumo_core, max_iterations=16)
+
+
 def flipper_sumo(robot):
     light = robot.reflection()
     key = robot.remote()
