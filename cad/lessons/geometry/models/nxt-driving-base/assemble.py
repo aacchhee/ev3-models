@@ -69,9 +69,9 @@ for s in (-1,1):
     # 2 mm between hub and beam keep the tyre 1.2 mm off the yellow half bush.
     part(56145, grey, s*155, 0, 0, 'Zyx' if s == 1 else 'zyX')
     part(55976, black, s*155, 0, 0, 'Zyx')
-    # The end cross hole is level with the end of the axle and the lever touches the rim.
+    # The lever rests on the side of the tyre, 2.8 mm outside the edge of the rim. The axle ends 3 mm inside its cross hole.
     # The left peg points forwards and the right peg backwards, as drawn.
-    part('33299b', grey, s*180, 0, 0, 'yxZ' if s == 1 else 'yXz')
+    part('33299b', grey, s*187, 0, 0, 'yxZ' if s == 1 else 'yXz')
 
 # Page 20 has an NXT brick. The EV3 brick sits on the same four pins, here with its rechargeable battery.
 stage('EV3 brick, ports A to D forward')

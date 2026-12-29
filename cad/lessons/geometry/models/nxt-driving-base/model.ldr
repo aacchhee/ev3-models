@@ -120,9 +120,9 @@
 1 71 155 0 0 0 0 1 0 1 0 -1 0 0 56145.dat
 1 0 155 0 0 0 0 1 0 1 0 -1 0 0 55976.dat
 0 STEP
-0 // Step 29. Push the cross hole at the end of a grey lever onto each axle, with the peg of the lever facing outwards. Stop when the lever is level with the end of the axle. It now touches the rim and holds the wheel. Turn both wheels. The tyres must not rub anywhere.
-1 71 -180 0 0 0 -1 0 1 0 0 0 0 1 33299b.dat
-1 71 180 0 0 0 1 0 1 0 0 0 0 -1 33299b.dat
+0 // Step 29. Push the cross hole at the end of a grey lever onto each axle, with the peg of the lever facing outwards. Stop when the lever touches the tyre. The axle now ends 3 mm inside the lever. The lever holds the wheel. Turn both wheels. The tyres must not rub anywhere.
+1 71 -187 0 0 0 -1 0 1 0 0 0 0 1 33299b.dat
+1 71 187 0 0 0 1 0 1 0 0 0 0 -1 33299b.dat
 0 STEP
 0 // Step 30. Push two black pins into the two middle holes of the long arm of a small dark grey L-beam. From the other side, push the round end of a tan axle pin into the end hole of the short arm. Push a grey roller onto its cross end.
 1 72 -100 20 -140 0 1 0 1 0 0 0 0 -1 32140.dat

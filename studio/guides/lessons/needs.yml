@@ -206,7 +206,7 @@ nxt-driving-base:
   devices:
     - ["2 NXT motors (53787). Large EV3 motors do not fit.", "2 NXT-motorer (53787). Store EV3-motorer passer ikke.", "2 мотора NXT (53787). Большие моторы EV3 не подходят.", "2 NXT-Motoren (53787). Große EV3-Motoren passen nicht."]
   frame:
-    - ["2 axles with a stop, 5½ holes long (32209)", "2 akslinger med stopper, 5½ hull lange (32209)", "2 оси с упором длиной 5½ отверстий (32209)", "2 Achsen mit Anschlag, 5½ Löcher lang (32209)"]
+    - ["2 axles with a stop, 5½ holes long (59426)", "2 akslinger med stopper, 5½ hull lange (59426)", "2 оси с упором длиной 5½ отверстий (59426)", "2 Achsen mit Anschlag, 5½ Löcher lang (59426)"]
   wheels:
     - ["2 rims (56145) and 2 big tyres (55976)", "2 felger (56145) og 2 store dekk (55976)", "2 диска (56145) и 2 большие шины (55976)", "2 Felgen (56145) und 2 große Reifen (55976)"]
   start:

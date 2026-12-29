@@ -177,7 +177,7 @@ four-wheel-sumo:
 nxt-driving-base:
   - ["Each NXT motor drives one big wheel.", "Hver NXT-motor driver ett stort hjul.", "Каждый мотор NXT вращает одно большое колесо.", "Jeder NXT-Motor treibt ein großes Rad an."]
   - ["Run the wheels in opposite directions to turn on the spot.", "Kjør hjulene hver sin vei for å snu på stedet.", "Вращайте колёса в разные стороны, чтобы развернуться на месте.", "Drehen sich die Räder in entgegengesetzte Richtungen, wendet der Roboter auf der Stelle."]
-  - ["Two small rollers support the back as it moves.", "To små ruller støtter roboten bak når den kjører.", "Сзади робот опирается на два маленьких ролика.", "Zwei kleine Rollen stützen den Roboter beim Fahren hinten ab."]
+  - ["Two small rollers support the back as it moves.", "To små trinser støtter roboten bak når den kjører.", "Сзади робот опирается на два маленьких ролика.", "Zwei kleine Rollen stützen den Roboter beim Fahren hinten ab."]
 nxt-camp-bot:
   - ["Each NXT motor drives one front wheel directly, without gears.", "Hver NXT-motor driver ett forhjul direkte, uten tannhjul.", "Каждый мотор NXT вращает одно переднее колесо напрямую, без шестерён.", "Jeder NXT-Motor treibt ein Vorderrad direkt an, ohne Zahnräder."]
   - ["Run the wheels at different speeds to steer around a bend.", "Kjør hjulene med ulik fart for å svinge.", "Чтобы пройти поворот, вращайте колёса с разной скоростью.", "Lass die Räder unterschiedlich schnell laufen, um eine Kurve zu fahren."]
