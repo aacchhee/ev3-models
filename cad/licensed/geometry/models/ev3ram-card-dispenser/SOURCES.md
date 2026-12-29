@@ -11,7 +11,9 @@ The project includes the designer’s copyright credit. LEGO and MINDSTORMS are 
 - [archive Kartenausteiler.lxf](https://drive.google.com/file/d/1Sl6OYyVqn9VOHQ4HfgHu8UdxV1FFqZNf/view) · Fri, 27 Apr 2018 14:03:40 GMT · SHA-256 5ce493ec2f28c3ed0653c92cce24042d78fbd5681154006b7daf5400b2c785cd
 - [EV3_Kartenausteiler.pdf](https://drive.google.com/file/d/1X1X0Iv16BuZfNTBjpUWYFu8wUppigLiO/view) · Tue, 15 Dec 2020 19:37:28 GMT · SHA-256 8b7bc209793d15a1959348555054d942bb4610d0a16a17d719f6dfa57b44fa22
 
-## Geometry and checks
+## Original reconstruction
+
+These notes use the earlier placement ledger and its 72 stages. Use [the build notes](BUILD.md) for the current guide, dimensions of the revised sensor mount and current regeneration commands.
 
 One stud is 20 LDraw units. The page numbers include the cover. No video frames or inferred mirrored placements were used.
 
@@ -56,7 +58,9 @@ On p. 103 the motor receives projecting ends 195 and 196 as shaft 61 passes thro
 
 The guide starts with loose parts and groups short adjacent source steps. A highlighted complete subassembly is mounted once. Its pieces were counted in its own stages. Close-ups omit other pieces. All fit checks are static. Motion, cable routing, friction and physical operation have not been verified.
 
-## Reproduce offline
+## Reproduce the original reconstruction only
+
+Use a separate copy of the original model directory for this legacy workflow. The following commands would overwrite the revised placements.
 
 Use Python 3.11 or newer with NumPy, Node 22.15 or newer and the project-pinned LDraw archive. Run these commands in the model folder. CAD is the parent studio/guides/cad directory. Supply the original CAD listed above for the first command, or use the included placement ledger for the drawings. Use a separate scratch directory for the generated mesh.
 
@@ -68,3 +72,7 @@ Use Python 3.11 or newer with NumPy, Node 22.15 or newer and the project-pinned 
     quarto render guide.qmd --to html
 
 Use the website’s CTM Assessment extension for the Quarto step. Keep the generated HTML beside the local pictures. In geometry.json each step is [module, local step, submodel line path, additions]. Each addition is [LDraw ID, colour, position and row-major matrix, source line or LXF reference]. In steps.json the array rowNumbers is one-based, while add and join use zero-based indices.
+
+## Brick Studio assembly
+
+The inventory and centres above describe the earlier reconstruction. [The revised mount and port assignments](CREDITS.md) supersede pages 81–87 and the earlier wiring notes. IDs 269 and 272 change design, 270 is omitted and 271 and 279 move by one hole. The build uses 312 rigid pieces and four leads. The source comparison files preserve the original coordinates. Use model.ldr for the revised assembly.

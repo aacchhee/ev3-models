@@ -16,3 +16,5 @@
   robots: [el3ctric-guitar]
 - words: "FLL Seshan gyroscope bumper støtfanger gyro гироскоп бампер Kreisel Stoßstange"
   robots: [droidbot-model-c]
+- words: deal dealer deck playing cards kortstokk spillkort колода раздача карт kartenspiel kartengeber
+  robots: [ev3ram-card-dispenser]

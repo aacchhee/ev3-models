@@ -1,7 +1,8 @@
 """A finite offline challenge for each additional build."""
 
 from builders import (
-    CandyMachine, ClockTwo, DroidBotModelC, EggDecorator, EggDecoratorCore, FormulaEV3, LavaR3x, Sk3tchBot, Snatch3r)
+    CandyMachine, CardDispenser, ClockTwo, DroidBotModelC, EggDecorator, EggDecoratorCore,
+    FormulaEV3, LavaR3x, Sk3tchBot, Snatch3r)
 from robot import brick_lesson
 
 
@@ -18,6 +19,12 @@ def test_sockets(r):
     while not r.button(2):
         r.wait(0.1)
     r.try_sockets()
+
+
+@brick_lesson(robot=CardDispenser)
+def deal(r):
+    if r.button(2):
+        r.deal_pair()
 
 
 @brick_lesson(robot=EggDecoratorCore)
@@ -96,6 +103,8 @@ def cases(demo):
                                  "Advance the hands by 50 seconds", buttons=(2,))
     yield "droidbot-model-c", demo(test_sockets, "https://flltutorials.com/en/robotgame/building/one%20kit%20build/2018/06/18/DroidBot-Model-C.html",
                                 "Turn the two empty sockets in opposite directions", buttons=(2,))
+    yield "ev3ram-card-dispenser", demo(deal, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-card-dispenser/",
+                                       "Feed two cards and centre the chute", buttons=(2,))
     book = "https://robotsquare.com/books/ev3discovery/"
     yield "ev3ram-candy-machine", demo(
         candy, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-sweet-machine/",
