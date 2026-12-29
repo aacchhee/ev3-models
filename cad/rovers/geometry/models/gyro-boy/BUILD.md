@@ -1732,7 +1732,7 @@ Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC 
 
 ![173 · +](../../../../../robots/gyro-boy/guide/173-d.webp)
 
-1. Insert the 35 cm cable from 1 straight into the sensor, stopping at any resistance.
+1. Hold the arm still and push the 35 cm cable from 1 straight into the sensor until the latch clicks.
 2. Leave a loop behind the arm, clear of the wheel.
 3. Move the arm slightly and check that the cable stays slack and the panel stays put.
 
@@ -1991,7 +1991,7 @@ Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC 
 
 ![199 · +](../../../../../robots/gyro-boy/guide/199-d.webp)
 
-1. Insert the 35 cm cable from 4 straight into the sensor, stopping at any resistance.
+1. Hold the arm still and push the 35 cm cable from 4 straight into the sensor until the latch clicks.
 2. Leave a loop behind the arm, clear of the wheel.
 3. Move the arm slightly and check that the cable stays slack and the panel stays put.
 
@@ -2003,8 +2003,8 @@ Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC 
 
 ![200 · +](../../../../../robots/gyro-boy/guide/200-d.webp)
 
-1. Insert the 50 cm cable straight into the medium motor and stop at any resistance.
-2. Loop it behind the EV3 and under the rear guard, clear of the red button and wheels.
+1. Push the 50 cm cable straight into the medium motor until the latch clicks.
+2. Loop it behind the EV3 and under the rubber link from step 110, clear of the red button and wheels.
 3. Plug into C with both cable ends straight.
 
 [LEGO 116](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=116)
