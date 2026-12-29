@@ -756,11 +756,11 @@ LEGO MINDSTORMS EV3 · 31313 · Daniele Benedettelli · [PDF](https://www.lego.c
 
 **EN** · Slide a red block onto the dark grey axle against the cams. Point it away from the red axle.
 
-**NB** · Tre en rød kloss på akselen inntil kammene. La den peke bort fra den røde akselen.
+**NB** · Tre en rød kloss på den mørkegrå akselen inntil kammene. La den peke bort fra den røde akselen.
 
-**RU** · Наденьте красный блок на ось до кулачков. Направьте его от красной оси.
+**RU** · Наденьте красный блок на тёмно-серую ось до кулачков. Направьте его от красной оси.
 
-**DE** · Schiebe einen roten Block auf die Achse bis an die Nocken. Drehe ihn von der roten Achse weg.
+**DE** · Schiebe einen roten Block auf die dunkelgraue Achse bis an die Nocken. Drehe ihn von der roten Achse weg.
 
 ![EL3CTRIC GUITAR · 52](steps/el3ctric-guitar-52.png)
 
@@ -786,11 +786,11 @@ LEGO MINDSTORMS EV3 · 31313 · Daniele Benedettelli · [PDF](https://www.lego.c
 
 **EN** · Slide the dark grey axle through the top grey hole. The cams rest on the red button. Hold the axle there until step 55.
 
-**NB** · Skyv akselen gjennom det øverste grå hullet. Kammene hviler på den røde knappen. Hold akselen der til trinn 55.
+**NB** · Skyv den mørkegrå akselen gjennom det øverste grå hullet. Kammene hviler på den røde knappen. Hold akselen der til trinn 55.
 
-**RU** · Вставьте ось в верхнее серое отверстие. Кулачки лежат на красной кнопке. Придерживайте ось до шага 55.
+**RU** · Вставьте тёмно-серую ось в верхнее серое отверстие. Кулачки лежат на красной кнопке. Придерживайте ось до шага 55.
 
-**DE** · Schiebe die Achse durch das oberste graue Loch. Die Nocken liegen auf dem roten Knopf. Halte die Achse dort bis Schritt 55 fest.
+**DE** · Schiebe die dunkelgraue Achse durch das oberste graue Loch. Die Nocken liegen auf dem roten Knopf. Halte die Achse dort bis Schritt 55 fest.
 
 ![EL3CTRIC GUITAR · 54](steps/el3ctric-guitar-54.png)
 
@@ -1178,13 +1178,13 @@ LEGO MINDSTORMS EV3 · 31313 · Daniele Benedettelli · [PDF](https://www.lego.c
 
 [PDF 19](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EL3CTRIC%20GUITAR.pdf#page=19)
 
-**EN** · Support the motor. Push the two frame pins into the middle grey block.
+**EN** · Turn the guitar over. Support the motor. Push the two frame pins into the middle grey block.
 
-**NB** · Støtt motoren. Skyv de to rammepinnene inn i den midterste grå klossen.
+**NB** · Snu gitaren. Støtt motoren. Skyv de to rammepinnene inn i den midterste grå klossen.
 
-**RU** · Придерживайте мотор. Вставьте оба штифта рамы в средний серый блок.
+**RU** · Переверните гитару. Придерживайте мотор. Вставьте оба штифта рамы в средний серый блок.
 
-**DE** · Halte den Motor fest. Drücke die beiden Rahmenstifte in den mittleren grauen Block.
+**DE** · Drehe die Gitarre um. Halte den Motor fest. Drücke die beiden Rahmenstifte in den mittleren grauen Block.
 
 ![EL3CTRIC GUITAR · 81](steps/el3ctric-guitar-81.png)
 
@@ -1192,13 +1192,13 @@ LEGO MINDSTORMS EV3 · 31313 · Daniele Benedettelli · [PDF](https://www.lego.c
 
 [PDF 20](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EL3CTRIC%20GUITAR.pdf#page=20) · 1 × `32009:0`
 
-**EN** · Turn the guitar over. Hold a bent beam against the frame and the 9L beam on the side of ports A to D. It stays loose until step 84.
+**EN** · Hold a bent beam against the frame and the 9L beam on the side of ports A to D. It stays loose until step 84.
 
-**NB** · Snu gitaren. Hold en knekkbjelke mot rammen og 9L-bjelken på siden med port A til D. Den er løs til trinn 84.
+**NB** · Hold en knekkbjelke mot rammen og 9L-bjelken på siden med port A til D. Den er løs til trinn 84.
 
-**RU** · Переверните гитару. Со стороны портов A–D прижмите изогнутую балку к раме и балке 9L. До шага 84 она держится свободно.
+**RU** · Со стороны портов A–D прижмите изогнутую балку к раме и балке 9L. До шага 84 она держится свободно.
 
-**DE** · Drehe die Gitarre um. Halte einen Knickträger auf der Seite der Anschlüsse A bis D an Rahmen und 9L-Träger. Er bleibt bis Schritt 84 lose.
+**DE** · Halte einen Knickträger auf der Seite der Anschlüsse A bis D an Rahmen und 9L-Träger. Er bleibt bis Schritt 84 lose.
 
 ![EL3CTRIC GUITAR · 82](steps/el3ctric-guitar-82.png)
 
@@ -1706,7 +1706,7 @@ LEGO MINDSTORMS EV3 · 31313 · Daniele Benedettelli · [PDF](https://www.lego.c
 
 **NB** · Skyv den røde 2L-akselen halvveis inn i klossen inni vingen. Trykk den blå akselpinnen i den andre klossen med kryssenden først.
 
-**RU** · Вставьте красную ось 2L наполовину в блок внутри крыла. В другой блок вставьте синий штифт с осью крестообразным концом вперёд.
+**RU** · Вставьте красную ось 2L наполовину в блок внутри крыла. В другой блок вставьте синий осевой штифт крестом вперёд.
 
 **DE** · Schiebe die rote 2L-Achse halb in den Block im Flügel. Drücke den blauen Achsstift mit dem Kreuzende voran in den anderen Block.
 
@@ -1834,7 +1834,7 @@ LEGO MINDSTORMS EV3 · 31313 · Daniele Benedettelli · [PDF](https://www.lego.c
 
 **NB** · Skyv den røde 2L-akselen halvveis inn i klossen inni vingen. Trykk den blå akselpinnen i den andre klossen med kryssenden først.
 
-**RU** · Вставьте красную ось 2L наполовину в блок внутри крыла. В другой блок вставьте синий штифт с осью крестообразным концом вперёд.
+**RU** · Вставьте красную ось 2L наполовину в блок внутри крыла. В другой блок вставьте синий осевой штифт крестом вперёд.
 
 **DE** · Schiebe die rote 2L-Achse halb in den Block im Flügel. Drücke den blauen Achsstift mit dem Kreuzende voran in den anderen Block.
 
@@ -2614,13 +2614,13 @@ LEGO MINDSTORMS EV3 · 31313 · Daniele Benedettelli · [PDF](https://www.lego.c
 
 [PDF 50](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EL3CTRIC%20GUITAR.pdf#page=50)
 
-**EN** · Take the guitar off the stand and switch it off. Release the plug at D and move the cable aside.
+**EN** · Take the guitar off the stand and switch it off. Turn the guitar over. Release the plug at D and move the cable aside.
 
-**NB** · Ta gitaren av stativet og slå den av. Løsne pluggen i D og flytt kabelen til side.
+**NB** · Ta gitaren av stativet og slå den av. Snu gitaren. Løsne pluggen i D og flytt kabelen til side.
 
-**RU** · Снимите гитару с подставки и выключите её. Выньте штекер из D и отведите кабель в сторону.
+**RU** · Снимите гитару с подставки и выключите её. Переверните гитару. Выньте штекер из D и отведите кабель в сторону.
 
-**DE** · Nimm die Gitarre vom Ständer und schalte sie aus. Ziehe den Stecker aus D und lege das Kabel zur Seite.
+**DE** · Nimm die Gitarre vom Ständer und schalte sie aus. Drehe die Gitarre um. Ziehe den Stecker aus D und lege das Kabel zur Seite.
 
 ![EL3CTRIC GUITAR · 181](steps/el3ctric-guitar-181.png)
 
@@ -2642,13 +2642,13 @@ LEGO MINDSTORMS EV3 · 31313 · Daniele Benedettelli · [PDF](https://www.lego.c
 
 [PDF 50](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EL3CTRIC%20GUITAR.pdf#page=50)
 
-**EN** · Turn the guitar over. Pull off the two short bent beams with their grey sleeves.
+**EN** · Pull off the two short bent beams with their grey sleeves.
 
-**NB** · Snu gitaren. Trekk av de to korte knekkbjelkene med de grå hylsene.
+**NB** · Trekk av de to korte knekkbjelkene med de grå hylsene.
 
-**RU** · Переверните гитару. Снимите две короткие изогнутые балки вместе с серыми втулками.
+**RU** · Снимите две короткие изогнутые балки вместе с серыми втулками.
 
-**DE** · Drehe die Gitarre um. Ziehe die beiden kurzen Knickträger mit den grauen Hülsen ab.
+**DE** · Ziehe die beiden kurzen Knickträger mit den grauen Hülsen ab.
 
 ![EL3CTRIC GUITAR · 183](steps/el3ctric-guitar-183.png)
 
@@ -2698,13 +2698,13 @@ LEGO MINDSTORMS EV3 · 31313 · Daniele Benedettelli · [PDF](https://www.lego.c
 
 [PDF 50](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EL3CTRIC%20GUITAR.pdf#page=50)
 
-**EN** · Press both tabs and lift the lid. Replace the six AA cells following the polarity marks. Click the lid back on.
+**EN** · Press the two tabs at the speaker end and lift the lid. Replace the six AA cells following the polarity marks. Click the lid back on.
 
-**NB** · Trykk på begge tappene og løft av lokket. Bytt de seks AA-batteriene etter merkingen. Klikk lokket på igjen.
+**NB** · Trykk på de to tappene ved høyttaleren og løft av lokket. Bytt de seks AA-batteriene etter merkingen. Klikk lokket på igjen.
 
-**RU** · Нажмите на обе защёлки и снимите крышку. Замените шесть батареек AA по схеме полярности. Защёлкните крышку.
+**RU** · Нажмите на две защёлки у динамика и снимите крышку. Замените шесть батареек AA по схеме полярности. Защёлкните крышку.
 
-**DE** · Drücke beide Laschen und hebe den Deckel ab. Tausche die sechs AA-Zellen gemäß den Polzeichen. Raste den Deckel wieder ein.
+**DE** · Drücke die beiden Laschen beim Lautsprecher und hebe den Deckel ab. Tausche die sechs AA-Zellen gemäß den Polzeichen. Raste den Deckel wieder ein.
 
 ![EL3CTRIC GUITAR · 187](steps/el3ctric-guitar-187.png)
 

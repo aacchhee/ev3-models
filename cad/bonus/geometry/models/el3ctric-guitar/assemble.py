@@ -50,7 +50,7 @@ for n, frame in enumerate(frames, 1):
     if key == plan.get("service"):
         EXTRA.append((n, step["chapter"]))
     if views.get("lid"):
-        LID[label] = (index[36], views["lid"])
+        LID[label] = (index[36], *views["lid"])
     if views.get("sections"):
         SECTIONS[n] = [cut | {"axis": index[cut["axis"]], "show": ids(cut["show"])} for cut in views["sections"]]
     for k, view in enumerate([views] + views.get("details", [])):

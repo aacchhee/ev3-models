@@ -42,8 +42,8 @@ python tools/import_lego.py cad/bonus/geometry/models . build/parts/out el3ctric
 ```
 
 Use `--render build/lib --check` together to compare regenerated drawings.
-The motion check maps the part IDs back to the mechanism stages and checks
-the slider travel, strum lever, motor handle and housing attachments.
+The motion check reads the placements by part ID. It checks the slider
+travel, strum lever, motor handle and housing attachments.
 
 The source PNGs go in this folder and its `steps/` directory. For selected
 views, run `python "$folder/draw.py" --render build/lib --draft "$PWD/build/guitar" 31 31a`.

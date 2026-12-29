@@ -487,9 +487,9 @@
   {
    "text": [
     "Slide a red block onto the dark grey axle against the cams.\nPoint it away from the red axle.",
-    "Tre en rød kloss på akselen inntil kammene.\nLa den peke bort fra den røde akselen.",
-    "Наденьте красный блок на ось до кулачков.\nНаправьте его от красной оси.",
-    "Schiebe einen roten Block auf die Achse bis an die Nocken.\nDrehe ihn von der roten Achse weg."
+    "Tre en rød kloss på den mørkegrå akselen inntil kammene.\nLa den peke bort fra den røde akselen.",
+    "Наденьте красный блок на тёмно-серую ось до кулачков.\nНаправьте его от красной оси.",
+    "Schiebe einen roten Block auf die dunkelgraue Achse bis an die Nocken.\nDrehe ihn von der roten Achse weg."
    ],
    "parts": "32184-4:1"
   },
@@ -506,9 +506,9 @@
   {
    "text": [
     "Slide the dark grey axle through the top grey hole.\nThe cams rest on the red button.\nHold the axle there until step 55.",
-    "Skyv akselen gjennom det øverste grå hullet.\nKammene hviler på den røde knappen.\nHold akselen der til trinn 55.",
-    "Вставьте ось в верхнее серое отверстие.\nКулачки лежат на красной кнопке.\nПридерживайте ось до шага 55.",
-    "Schiebe die Achse durch das oberste graue Loch.\nDie Nocken liegen auf dem roten Knopf.\nHalte die Achse dort bis Schritt 55 fest."
+    "Skyv den mørkegrå akselen gjennom det øverste grå hullet.\nKammene hviler på den røde knappen.\nHold akselen der til trinn 55.",
+    "Вставьте тёмно-серую ось в верхнее серое отверстие.\nКулачки лежат на красной кнопке.\nПридерживайте ось до шага 55.",
+    "Schiebe die dunkelgraue Achse durch das oberste graue Loch.\nDie Nocken liegen auf dem roten Knopf.\nHalte die Achse dort bis Schritt 55 fest."
    ],
    "parts": ""
   },
@@ -756,19 +756,19 @@
   },
   {
    "text": [
-    "Support the motor.\nPush the two frame pins into the middle grey block.",
-    "Støtt motoren.\nSkyv de to rammepinnene inn i den midterste grå klossen.",
-    "Придерживайте мотор.\nВставьте оба штифта рамы в средний серый блок.",
-    "Halte den Motor fest.\nDrücke die beiden Rahmenstifte in den mittleren grauen Block."
+    "Turn the guitar over.\nSupport the motor.\nPush the two frame pins into the middle grey block.",
+    "Snu gitaren.\nStøtt motoren.\nSkyv de to rammepinnene inn i den midterste grå klossen.",
+    "Переверните гитару.\nПридерживайте мотор.\nВставьте оба штифта рамы в средний серый блок.",
+    "Drehe die Gitarre um.\nHalte den Motor fest.\nDrücke die beiden Rahmenstifte in den mittleren grauen Block."
    ],
    "parts": ""
   },
   {
    "text": [
-    "Turn the guitar over.\nHold a bent beam against the frame and the 9L beam on the side of ports A to D.\nIt stays loose until step 84.",
-    "Snu gitaren.\nHold en knekkbjelke mot rammen og 9L-bjelken på siden med port A til D.\nDen er løs til trinn 84.",
-    "Переверните гитару.\nСо стороны портов A–D прижмите изогнутую балку к раме и балке 9L.\nДо шага 84 она держится свободно.",
-    "Drehe die Gitarre um.\nHalte einen Knickträger auf der Seite der Anschlüsse A bis D an Rahmen und 9L-Träger.\nEr bleibt bis Schritt 84 lose."
+    "Hold a bent beam against the frame and the 9L beam on the side of ports A to D.\nIt stays loose until step 84.",
+    "Hold en knekkbjelke mot rammen og 9L-bjelken på siden med port A til D.\nDen er løs til trinn 84.",
+    "Со стороны портов A–D прижмите изогнутую балку к раме и балке 9L.\nДо шага 84 она держится свободно.",
+    "Halte einen Knickträger auf der Seite der Anschlüsse A bis D an Rahmen und 9L-Träger.\nEr bleibt bis Schritt 84 lose."
    ],
    "parts": "32009-0:1"
   },
@@ -1091,7 +1091,7 @@
    "text": [
     "Slide the red 2L axle halfway into the block inside the wing.\nPush the blue axle pin into the other block, cross end first.",
     "Skyv den røde 2L-akselen halvveis inn i klossen inni vingen.\nTrykk den blå akselpinnen i den andre klossen med kryssenden først.",
-    "Вставьте красную ось 2L наполовину в блок внутри крыла.\nВ другой блок вставьте синий штифт с осью крестообразным концом вперёд.",
+    "Вставьте красную ось 2L наполовину в блок внутри крыла.\nВ другой блок вставьте синий осевой штифт крестом вперёд.",
     "Schiebe die rote 2L-Achse halb in den Block im Flügel.\nDrücke den blauen Achsstift mit dem Kreuzende voran in den anderen Block."
    ],
    "parts": "32062-4:1 43093-1:1",
@@ -1173,7 +1173,7 @@
    "text": [
     "Slide the red 2L axle halfway into the block inside the wing.\nPush the blue axle pin into the other block, cross end first.",
     "Skyv den røde 2L-akselen halvveis inn i klossen inni vingen.\nTrykk den blå akselpinnen i den andre klossen med kryssenden først.",
-    "Вставьте красную ось 2L наполовину в блок внутри крыла.\nВ другой блок вставьте синий штифт с осью крестообразным концом вперёд.",
+    "Вставьте красную ось 2L наполовину в блок внутри крыла.\nВ другой блок вставьте синий осевой штифт крестом вперёд.",
     "Schiebe die rote 2L-Achse halb in den Block im Flügel.\nDrücke den blauen Achsstift mit dem Kreuzende voran in den anderen Block."
    ],
    "parts": "32062-4:1 43093-1:1",
@@ -1672,10 +1672,10 @@
   },
   {
    "text": [
-    "Take the guitar off the stand and switch it off.\nRelease the plug at D and move the cable aside.",
-    "Ta gitaren av stativet og slå den av.\nLøsne pluggen i D og flytt kabelen til side.",
-    "Снимите гитару с подставки и выключите её.\nВыньте штекер из D и отведите кабель в сторону.",
-    "Nimm die Gitarre vom Ständer und schalte sie aus.\nZiehe den Stecker aus D und lege das Kabel zur Seite."
+    "Take the guitar off the stand and switch it off.\nTurn the guitar over.\nRelease the plug at D and move the cable aside.",
+    "Ta gitaren av stativet og slå den av.\nSnu gitaren.\nLøsne pluggen i D og flytt kabelen til side.",
+    "Снимите гитару с подставки и выключите её.\nПереверните гитару.\nВыньте штекер из D и отведите кабель в сторону.",
+    "Nimm die Gitarre vom Ständer und schalte sie aus.\nDrehe die Gitarre um.\nZiehe den Stecker aus D und lege das Kabel zur Seite."
    ],
    "parts": "",
    "optional": 1
@@ -1692,10 +1692,10 @@
   },
   {
    "text": [
-    "Turn the guitar over.\nPull off the two short bent beams with their grey sleeves.",
-    "Snu gitaren.\nTrekk av de to korte knekkbjelkene med de grå hylsene.",
-    "Переверните гитару.\nСнимите две короткие изогнутые балки вместе с серыми втулками.",
-    "Drehe die Gitarre um.\nZiehe die beiden kurzen Knickträger mit den grauen Hülsen ab."
+    "Pull off the two short bent beams with their grey sleeves.",
+    "Trekk av de to korte knekkbjelkene med de grå hylsene.",
+    "Снимите две короткие изогнутые балки вместе с серыми втулками.",
+    "Ziehe die beiden kurzen Knickträger mit den grauen Hülsen ab."
    ],
    "parts": "",
    "optional": 1
@@ -1732,10 +1732,10 @@
   },
   {
    "text": [
-    "Press both tabs and lift the lid.\nReplace the six AA cells following the polarity marks.\nClick the lid back on.",
-    "Trykk på begge tappene og løft av lokket.\nBytt de seks AA-batteriene etter merkingen.\nKlikk lokket på igjen.",
-    "Нажмите на обе защёлки и снимите крышку.\nЗамените шесть батареек AA по схеме полярности.\nЗащёлкните крышку.",
-    "Drücke beide Laschen und hebe den Deckel ab.\nTausche die sechs AA-Zellen gemäß den Polzeichen.\nRaste den Deckel wieder ein."
+    "Press the two tabs at the speaker end and lift the lid.\nReplace the six AA cells following the polarity marks.\nClick the lid back on.",
+    "Trykk på de to tappene ved høyttaleren og løft av lokket.\nBytt de seks AA-batteriene etter merkingen.\nKlikk lokket på igjen.",
+    "Нажмите на две защёлки у динамика и снимите крышку.\nЗамените шесть батареек AA по схеме полярности.\nЗащёлкните крышку.",
+    "Drücke die beiden Laschen beim Lautsprecher und hebe den Deckel ab.\nTausche die sechs AA-Zellen gemäß den Polzeichen.\nRaste den Deckel wieder ein."
    ],
    "parts": "",
    "optional": 1

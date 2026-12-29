@@ -12,3 +12,5 @@
   robots: [ev3ram-candy-machine]
 - words: time worm gears hands tid visere snekkedrev время стрелки часы Zeit Uhrzeiger Schneckengetriebe
   robots: [ev3ram-clock-2]
+- words: gitar гитара gitarre
+  robots: [el3ctric-guitar]
