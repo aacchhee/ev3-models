@@ -1,6 +1,10 @@
 """Draw lesson steps and covers with flat cables, their open sockets and the marks of every hole.
 
 The README.md of each model that uses it, such as nxtbot, has the commands.
+
+"tools": [["1 71 110 110 53.5 ... 4519.dat", [0, 0, -38.5]]] in a step shows a part that only helps there, such as an
+axle that pushes another one out. The line places it with its tip just in the hole, so that the hole gets its mark. The
+vector says how far in front of that it is drawn. Its arrow stands in "arrows". It belongs to no parts tray and no model.
 """
 import argparse
 import json
@@ -88,6 +92,11 @@ class Drawings(leads.Robot):
         if step.pop("lid", False) or n == self.book.get("lid", {}).get("step"):
             self.open_brick(job)
         fixed, colour = step.pop("fixedRoutes", []), step.pop("routes", [])
+        for line, shift in step.pop("tools", []):
+            row, (home, apart, solo) = build.piece(line), job[7]
+            job[3] = [*job[3], [*row[:2], np.add(row[2], shift).tolist(), row[3]]]
+            job[5] = [*job[5], "tool"]
+            job[7] = [*home, row], np.vstack([apart, shift]), [*solo, len(home)]
         if not job[5] and "tags" in step:
             job[4] = len(job[3]) if step.get("pale", True) else 0
         carried, tags = step.pop("carried", {}), step.pop("tags", {})

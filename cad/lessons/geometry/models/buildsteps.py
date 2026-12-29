@@ -59,6 +59,7 @@ In a drawing the parts that are in place are pale. New ones have their full colo
 Green circles mark round holes and green crosses mark cross-shaped sockets. Small holes get a close-up, with the whole robot small in a corner.
 "alone": true in a step keeps its view as it is, without a second one.
 "secondFocus": [[x, y, z]] in a step names points that its second view must show too, such as the pins under a unit that comes down.
+"secondCrop": [[x, y, z]] frames the second view on these points alone, "secondWhole": true shows the whole robot in it.
 Writes model.ldr (staged), steps/MODEL-step-NN.png, BUILD.md and public.yml (chapters for ev3lessons.yml).
 """
 import argparse, json, math, re, struct, subprocess, sys, zlib
@@ -138,14 +139,14 @@ def tray(parts, cables={}):
 
 
 # Cables and sections of a legacy plan. The model's own script draws them.
-LEADS = {"routes", "fixedRoutes", "tags", "sockets", "detail", "details", "lid", "carried", "pale"}
+LEADS = {"routes", "fixedRoutes", "tags", "sockets", "detail", "details", "lid", "carried", "pale", "tools"}
 
 
 def check(plan, total, without=()):
     done, loose = [], set()
     for n, step in enumerate(plan, 1):
         refs, join, only = step["refs"], step.get("join", []), step.get("only")
-        extra = set(step) - {"chapter", "refs", "only", "join", "away", "draw", "cables", "eye", "pull", "slide", "plugs", "plugPull", "arrows", "text", "note", "below", "unplug", "off", "back", "again", "turned", "page", "own", "stay", "flip", "side", "alone", "over"} - LEADS
+        extra = set(step) - {"chapter", "refs", "only", "join", "away", "draw", "cables", "eye", "pull", "slide", "plugs", "plugPull", "arrows", "text", "note", "below", "unplug", "off", "back", "again", "turned", "page", "own", "stay", "flip", "side", "alone", "over", "secondFocus", "secondCrop", "secondWhole"} - LEADS
         assert not extra, (n, extra)
         assert not set(refs) & set(done) and len(set(refs)) == len(refs), (n, "part used twice", sorted(set(refs) & set(done)))
         assert set(join) <= loose, (n, "joins parts that are not in a separate group", sorted(set(join)-loose))
@@ -736,6 +737,8 @@ def draw(jobs, plan, parts, sights, known, library, folder, source, routes=None)
                 about += (middle+130*np.concatenate([np.eye(3), -np.eye(3)])).tolist()  # Enough of the robot to know the place.
                 if step.get("secondWhole"):
                     about = None
+                elif step.get("secondCrop"):
+                    about = step["secondCrop"]
                 extra.setdefault(n, []).append(("second", [str(folder/file.replace(".png", "-second.png")), second, rows, before, bool(new), arrows, down, view["rings2"], about, 560]))
             if focus:
                 extra.setdefault(n, []).append(("whole", [str(folder/file.replace(".png", "-whole.png")), eye, rows, before, bool(new), [], down, [], None, 300]))
