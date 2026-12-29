@@ -12,27 +12,33 @@
 0 // Changed by Brick Studio, part 43 of the author's file: both feet at the same height, this one hung 0.8 mm too low
 0 // Changed by Brick Studio, part 44 of the author's file: both feet at the same height, this one hung 0.8 mm too low
 0 // Changed by Brick Studio, part 45 of the author's file: both feet at the same height, this one hung 0.8 mm too low
-0 // Step 1. Left and right are the robot's own, seen from behind. The wheels are at the front. Push two black pins into each long side of the large grey frame: into the middle side hole and the next one towards the back.
+0 // Changed by Brick Studio, part 25 of the author's file: EV3 brick with a rechargeable battery instead of the NXT brick
+0 // Changed by Brick Studio, part 3 of the author's file: same axle depth and wheel spacing on both sides
+0 // Changed by Brick Studio, part 12 of the author's file: same axle depth and wheel spacing on both sides
+0 // Changed by Brick Studio, part 13 of the author's file: same axle depth and wheel spacing on both sides
+0 // Changed by Brick Studio, part 14 of the author's file: same axle depth and wheel spacing on both sides
+0 // Changed by Brick Studio, part 15 of the author's file: same axle depth and wheel spacing on both sides
+0 // Step 1. Push two black pins into each long side of the large grey frame. Use the middle side hole and the next one towards the back.
 1 71 -40 -10 -90 -1 0 0 0 1 0 0 0 -1 64178.dat
 1 0 -90 -10 -130 -1 0 0 0 1 0 0 0 -1 2780.dat
 1 0 -90 -10 -90 -1 0 0 0 1 0 0 0 -1 2780.dat
 1 0 10 -10 -130 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 10 -10 -90 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // Step 2. Press the first and last of the three low side holes of the left motor onto the two pins on the left. The orange hub is at the front and the cable socket at the back. Here you see the robot from the front, so its left side is on the right of the picture.
+0 // Step 2. Press the first and last of the three low side holes of the left motor onto the two pins on the left. The orange hub is at the front and the cable socket at the back.
 1 151 -120 -30 50 -1 0 0 0 -1 0 0 0 1 54715c01.dat
 1 25 -120 -30 50 -1 0 0 0 -1 0 0 0 1 54725c01.dat
 0 STEP
-0 // Step 3. Hold a short side of the small grey frame against the inner side of the motor. Push two long blue pins from the outside, long end first, through the two front holes of the three upper motor holes into the middle and front holes of the frame. Large EV3 motors, on both sides: the front pin passes in front of the motor, the other one goes through the front upper hole.
+0 // Step 3. Hold the short side of the small frame against the motor. From outside, push two long blue pins through the front two upper holes, long end first. Push them into the frame.
 1 71 -40.01 -70 10 0 0 1 0 1 0 -1 0 0 64179.dat
 1 1 -120 -70 10 1 0 0 0 1 0 0 0 1 6558.dat
 1 1 -120 -70 30 1 0 0 0 1 0 0 0 1 6558.dat
 0 STEP
-0 // Step 4. Push the short ends of two long blue pins into the right side of the small frame, in the middle hole and the hole in front of it. They sit straight opposite the pins on the left.
+0 // Step 4. Push two long blue pins into the right side of the small frame, short end first. Use the middle hole and the one in front of it.
 1 1 39.97 -70 10 1 0 0 0 1 0 0 0 1 6558.dat
 1 1 39.97 -70 30 1 0 0 0 1 0 0 0 1 6558.dat
 0 STEP
-0 // Step 5. Line up the right motor with all four pins, two blue and two black, and press it on. The blue pins stick out one hole on the outside. Both hubs are at the front.
+0 // Step 5. Line up the right motor with all four pins, two blue and two black, and press it on. Both hubs are at the front.
 1 151 40 -30 50 -1 0 0 0 -1 0 0 0 1 54715c01.dat
 1 25 40 -30 50 -1 0 0 0 -1 0 0 0 1 54725c01.dat
 0 STEP
@@ -51,7 +57,7 @@
 1 72 40 -30 -190 0 -1 0 1 0 0 0 0 1 42003.dat
 1 1 20 -30 -170 0 0 -1 0 1 0 1 0 0 6558.dat
 0 STEP
-0 // Step 10. Make two feet. Press a red dish under each round black brick, push an axle 3 holes long in from above and add a yellow half bush. No such bricks? Instead put a yellow half bush, a grey bush and a grey pulley wheel (4185) on the axle, all pushed up to the block (calculated, not tested).
+0 // Step 10. Build two feet. Press a red dish under each round black brick. Push a grey axle down through each brick to the dish. Slide a yellow half bush down to the brick.
 1 0 60 -6 -190 1 0 0 0 1 0 0 0 1 6143.dat
 1 4 60 18 -190 1 0 0 0 1 0 0 0 1 2654a.dat
 1 71 60 -12 -190 0 -1 0 -1 0 0 0 0 -1 4519.dat
@@ -81,25 +87,25 @@
 1 71 -60 -70 -130 -1 0 0 0 0 -1 0 -1 0 32524.dat
 1 71 -20 -70 -130 1 0 0 0 0 -1 0 1 0 32524.dat
 0 STEP
-0 // Step 20. Put charged batteries in the NXT brick first. In the finished robot you only reach the lid by taking the brick off. The drawing shows it from below, with the sensor ports 1 to 4 at the back. On each long side, find the front row of three holes and push the round end of a blue axle pin into the middle one.
-1 151 -40 -140 10 1 0 0 0 1 0 0 0 1 53788.dat
+0 // Step 20. Fit the rechargeable battery or 6 AA batteries in the EV3. Look at the underside. Ports 1 to 4 are at the back. Push a blue axle pin into each side, round end first. Use the middle hole of the front three.
+1 15 -40 -230 10 1 0 0 0 1 0 0 0 1 95646c01.dat
 1 1 49.97 -230 70 1 0 0 0 0 1 0 -1 0 43093.dat
 1 1 -130 -230 70 -1 0 0 0 0 1 0 1 0 43093.dat
 0 STEP
-0 // Step 22. Fix the front of the brick with two bent grey arms, one on each side. The cross hole at the top goes on the blue axle pin. The two round holes at the bottom go on the two long blue pins. The cross hole at the bottom end stays empty.
+0 // Step 22. Press a bent arm onto each side. Fit the top cross hole on the blue axle pin. Fit the two bottom round holes on the long blue pins.
 1 71 59.97 -70 70 0 -1 0 0 0 1 -1 0 0 32009.dat
 1 71 -140 -70 70 0 -1 0 0 0 1 -1 0 0 32009.dat
 0 STEP
 0 // Step 23. Push a grey axle, 7 holes long, through each orange hub from the outside. About half a hole sticks out on the inner side.
-1 71 72 -30 50 -1 0 0 0 1 0 0 0 -1 44294.dat
-1 71 -142 -30 50 -1 0 0 0 1 0 0 0 -1 44294.dat
+1 71 70 -30 50 -1 0 0 0 1 0 0 0 -1 44294.dat
+1 71 -150 -30 50 -1 0 0 0 1 0 0 0 -1 44294.dat
 0 STEP
 0 // Step 24. Slide a grey bush onto each axle, against the hub.
-1 71 82 -30 50 0 0 -1 -1 0 0 0 1 0 6590.dat
+1 71 80 -30 50 0 0 -1 -1 0 0 0 1 0 6590.dat
 1 71 -160 -30 50 0 0 -1 -1 0 0 0 1 0 6590.dat
 0 STEP
-0 // Step 25. Fit the tyres on the rims. No such wheels (rim 56145, tyre 44309)? Two wheels of a core set 45544 (rim 56908, tyre 41897) fit too (calculated, not tested).
-1 71 112 -30 50 0 0 1 -1 0 0 0 -1 0 56145.dat
-1 0 112 -30 50 0 0 -1 0 1 0 1 0 0 44309.dat
+0 // Step 25. Make two wheels. Fit a tyre on each rim.
+1 71 110 -30 50 0 0 1 -1 0 0 0 -1 0 56145.dat
+1 0 110 -30 50 0 0 -1 0 1 0 1 0 0 44309.dat
 1 71 -190 -30 50 0 0 -1 -1 0 0 0 1 0 56145.dat
 1 0 -190 -30 50 0 0 -1 0 1 0 1 0 0 44309.dat

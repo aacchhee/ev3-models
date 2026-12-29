@@ -2,143 +2,135 @@
 
 ## Motors and frames · Motorer og rammer · Моторы и рамы · Motoren und Rahmen
 
-### 1 / 33
+### 1 / 37
 
 **EN**
 
-1. Left and right are the robot's own, seen from behind. The wheels are at the front.
-2. Push two black pins into each long side of the large grey frame: into the middle side hole and the next one towards the back.
+1. Push two black pins into each long side of the large grey frame.
+2. Use the middle side hole and the next one towards the back.
 
 **NB**
 
-1. Høyre og venstre er robotens egne, sett bakfra. Hjulene er foran.
-2. Skyv to svarte pinner inn i hver langside på den store grå rammen: i det midterste sidehullet og det neste bakover.
+1. Skyv to svarte pinner inn i hver langside på den store grå rammen.
+2. Bruk det midterste sidehullet og det neste bakover.
 
 **RU**
 
-1. Лево и право указаны для самого робота, если смотреть сзади. Колёса находятся спереди.
-2. В каждую длинную сторону большой серой рамы вставьте два чёрных штифта: в среднее боковое отверстие и в следующее ближе к задней части.
+1. Вставьте по два чёрных штифта в каждую длинную сторону большой серой рамы.
+2. Используйте среднее боковое отверстие и соседнее ближе к задней части.
 
 **DE**
 
-1. Links und rechts gelten vom Roboter aus, von hinten gesehen. Die Räder sind vorn.
-2. Stecke in jede Längsseite des großen grauen Rahmens zwei schwarze Stifte: in das mittlere Seitenloch und in das nächste nach hinten.
+1. Stecke zwei schwarze Stifte in jede Längsseite des großen grauen Rahmens.
+2. Nimm das mittlere Seitenloch und das nächste nach hinten.
 
 64178-71 × 1 2780-0 × 4
 
 ![1](../../../../../studio/guides/lessons/cad-tracked/nxt-camp-bot-step-01.png)
 
-### 2 / 33
+### 2 / 37
 
 **EN**
 
 1. Press the first and last of the three low side holes of the left motor onto the two pins on the left.
 2. The orange hub is at the front and the cable socket at the back.
-3. Here you see the robot from the front, so its left side is on the right of the picture.
 
 **NB**
 
 1. Trykk den venstre motoren inn på de to pinnene på venstre side, med det første og det siste av de tre nederste sidehullene.
 2. Det oransje navet er foran, og kabelkontakten er bak.
-3. Her ser du roboten forfra, så venstre side er til høyre på bildet.
 
 **RU**
 
 1. Наденьте левый мотор на два штифта слева первым и последним из трёх нижних боковых отверстий.
 2. Оранжевая ступица смотрит вперёд, разъём для кабеля назад.
-3. Здесь робот показан спереди, поэтому его левая сторона на рисунке справа.
 
 **DE**
 
 1. Drücke den linken Motor mit dem ersten und dem letzten seiner drei unteren Seitenlöcher auf die beiden Stifte links.
 2. Die orange Nabe ist vorn, die Kabelbuchse hinten.
-3. Hier siehst du den Roboter von vorn, seine linke Seite ist also rechts im Bild.
 
 53787-151 × 1
 
 ![2](../../../../../studio/guides/lessons/cad-tracked/nxt-camp-bot-step-02.png)
 
-### 3 / 33
+### 3 / 37
 
 **EN**
 
-1. Hold a short side of the small grey frame against the inner side of the motor.
-2. Push two long blue pins from the outside, long end first, through the two front holes of the three upper motor holes into the middle and front holes of the frame.
-3. Large EV3 motors, on both sides: the front pin passes in front of the motor, the other one goes through the front upper hole.
+1. Hold the short side of the small frame against the motor.
+2. From outside, push two long blue pins through the front two upper holes, long end first.
+3. Push them into the frame.
 
 **NB**
 
-1. Hold en kortside av den lille grå rammen mot innsiden av motoren.
-2. Skyv to lange blå pinner inn utenfra med den lange enden først, gjennom de to fremste av de tre øvre motorhullene og inn i det midterste og det fremste hullet i rammen.
-3. Store EV3-motorer, på begge sider: Den fremste pinnen går foran motoren, den andre går gjennom det fremste av de øvre hullene.
+1. Hold kortsiden av den lille rammen mot motoren.
+2. Skyv to lange blå pinner inn utenfra gjennom de to fremste hullene øverst, med den lange enden først.
+3. Trykk dem inn i rammen.
 
 **RU**
 
-1. Приложите маленькую серую раму короткой стороной к внутренней стороне мотора.
-2. Вставьте снаружи два длинных синих штифта длинным концом вперёд через два передних из трёх верхних отверстий мотора в среднее и переднее отверстия рамы.
-3. Большие моторы EV3, с обеих сторон: передний штифт проходит перед мотором, второй проходит через переднее из верхних отверстий.
+1. Прижмите короткую сторону маленькой рамы к мотору.
+2. Снаружи вставьте два длинных синих штифта длинным концом вперёд в два передних отверстия верхнего ряда.
+3. Вдавите их в раму.
 
 **DE**
 
-1. Halte den kleinen grauen Rahmen mit einer kurzen Seite innen an den Motor.
-2. Schiebe zwei lange blaue Stifte von außen, das lange Ende voran, durch die beiden vorderen der drei oberen Motorlöcher in das mittlere und das vordere Loch des Rahmens.
-3. Große EV3-Motoren, auf beiden Seiten: Der vordere Stift geht vor dem Motor vorbei, der andere durch das vordere der oberen Löcher.
+1. Halte die kurze Seite des kleinen Rahmens an den Motor.
+2. Schiebe zwei lange blaue Stifte von außen mit dem langen Ende zuerst durch die beiden vorderen Löcher oben.
+3. Drücke sie in den Rahmen.
 
 64179-71 × 1 6558-1 × 2
 
 ![3](../../../../../studio/guides/lessons/cad-tracked/nxt-camp-bot-step-03.png)
 
-### 4 / 33
+### 4 / 37
 
 **EN**
 
-1. Push the short ends of two long blue pins into the right side of the small frame, in the middle hole and the hole in front of it.
-2. They sit straight opposite the pins on the left.
+1. Push two long blue pins into the right side of the small frame, short end first.
+2. Use the middle hole and the one in front of it.
 
 **NB**
 
-1. Skyv de korte endene av to lange blå pinner inn i høyre side av den lille rammen, i det midterste hullet og hullet foran det.
-2. De sitter rett overfor pinnene på venstre side.
+1. Skyv to lange blå pinner inn i høyre side av den lille rammen, med den korte enden først.
+2. Bruk det midterste hullet og det rett foran.
 
 **RU**
 
-1. Вставьте короткие концы двух длинных синих штифтов в правую сторону маленькой рамы: в среднее отверстие и в отверстие перед ним.
-2. Они стоят прямо напротив левых штифтов.
+1. Вставьте два длинных синих штифта в правую сторону маленькой рамы коротким концом вперёд.
+2. Используйте среднее отверстие и соседнее перед ним.
 
 **DE**
 
-1. Stecke die kurzen Enden von zwei langen blauen Stiften in die rechte Seite des kleinen Rahmens, in das mittlere Loch und in das Loch davor.
-2. Sie sitzen genau gegenüber den Stiften links.
+1. Stecke zwei lange blaue Stifte mit dem kurzen Ende zuerst in die rechte Seite des kleinen Rahmens.
+2. Nimm das mittlere Loch und das davor.
 
 6558-1 × 2
 
 ![4](../../../../../studio/guides/lessons/cad-tracked/nxt-camp-bot-step-04.png)
 
-### 5 / 33
+### 5 / 37
 
 **EN**
 
 1. Line up the right motor with all four pins, two blue and two black, and press it on.
-2. The blue pins stick out one hole on the outside.
-3. Both hubs are at the front.
+2. Both hubs are at the front.
 
 **NB**
 
 1. Rett den høyre motoren inn mot alle fire pinnene, to blå og to svarte, og trykk den på.
-2. De blå pinnene stikker ett hull ut på utsiden.
-3. Begge navene er foran.
+2. Begge navene er foran.
 
 **RU**
 
 1. Совместите правый мотор со всеми четырьмя штифтами, двумя синими и двумя чёрными, и наденьте его.
-2. Синие штифты выступают снаружи на одно отверстие.
-3. Обе ступицы спереди.
+2. Обе ступицы спереди.
 
 **DE**
 
 1. Richte den rechten Motor an allen vier Stiften aus, zwei blauen und zwei schwarzen, und drücke ihn auf.
-2. Die blauen Stifte stehen außen ein Loch weit heraus.
-3. Beide Naben sind vorn.
+2. Beide Naben sind vorn.
 
 53787-151 × 1
 
@@ -146,7 +138,7 @@
 
 ## Rear beam and feet · Bakre bjelke og føtter · Задняя балка и опоры · Hinterer Balken und Füße
 
-### 6 / 33
+### 6 / 37
 
 **EN**
 
@@ -172,7 +164,7 @@
 
 ![6](../../../../../studio/guides/lessons/cad-tracked/nxt-camp-bot-step-06.png)
 
-### 7 / 33
+### 7 / 37
 
 **EN**
 
@@ -194,7 +186,7 @@
 
 ![7](../../../../../studio/guides/lessons/cad-tracked/nxt-camp-bot-step-07.png)
 
-### 8 / 33
+### 8 / 37
 
 **EN**
 
@@ -220,7 +212,7 @@
 
 ![8](../../../../../studio/guides/lessons/cad-tracked/nxt-camp-bot-step-08.png)
 
-### 9 / 33
+### 9 / 37
 
 **EN**
 
@@ -246,37 +238,37 @@
 
 ![9](../../../../../studio/guides/lessons/cad-tracked/nxt-camp-bot-step-09.png)
 
-### 10 / 33
+### 10 / 37
 
 **EN**
 
-1. Make two feet.
-2. Press a red dish under each round black brick, push an axle 3 holes long in from above and add a yellow half bush.
-3. No such bricks? Instead put a yellow half bush, a grey bush and a grey pulley wheel (4185) on the axle, all pushed up to the block (calculated, not tested).
+1. Build two feet.
+2. Press a red dish under each round black brick.
+3. Push a grey axle down through each brick to the dish. Slide a yellow half bush down to the brick.
 
 **NB**
 
 1. Lag to føtter.
-2. Trykk en rød skål under hver runde svarte kloss, skyv en 3 hull lang aksling inn ovenfra og sett på en gul halvbøssing.
-3. Har du ikke slike klosser? Sett i stedet en gul halvbøssing, en grå bøssing og en grå remskive (4185) på akslingen, alt skjøvet helt opp til blokken (beregnet, ikke testet).
+2. Trykk en rød skål under hver runde svarte kloss.
+3. Skyv en grå aksling ned gjennom hver kloss til skålen. Skyv en gul halvbøssing ned til klossen.
 
 **RU**
 
 1. Соберите две опоры.
-2. Прижмите снизу к каждому круглому чёрному кубику красную тарелочку, вставьте сверху ось длиной 3 отверстия и наденьте жёлтую полувтулку.
-3. Нет таких кубиков? Вместо них наденьте на ось жёлтую полувтулку, серую втулку и серый шкив (4185) вплотную к соединителю (рассчитано, но не проверено).
+2. Прижмите снизу к каждому круглому чёрному кирпичику красную тарелку.
+3. Проденьте серую ось сверху до тарелки. Наденьте жёлтую полувтулку до упора в кирпичик.
 
 **DE**
 
 1. Baue zwei Füße.
-2. Drücke unter jeden runden schwarzen Stein eine rote Schale, stecke von oben eine 3 Löcher lange Achse hinein und setze eine gelbe Halbbuchse auf.
-3. Keine solchen Steine? Stecke stattdessen eine gelbe Halbbuchse, eine graue Buchse und eine graue Riemenscheibe (4185) auf die Achse, alles bis an den Block geschoben (berechnet, nicht erprobt).
+2. Drücke unter jeden runden schwarzen Stein eine rote Schale.
+3. Stecke je eine graue Achse von oben bis zur Schale durch den Stein. Schiebe eine gelbe Halbbuchse bis an den Stein.
 
 6143-0 × 2 2654a-4 × 2 4519-71 × 2 32123a-14 × 2
 
 ![10](../../../../../studio/guides/lessons/cad-tracked/nxt-camp-bot-step-10.png)
 
-### 11 / 33
+### 11 / 37
 
 **EN**
 
@@ -302,7 +294,7 @@
 
 ![11](../../../../../studio/guides/lessons/cad-tracked/nxt-camp-bot-step-11.png)
 
-### 12 / 33
+### 12 / 37
 
 **EN**
 
@@ -324,7 +316,7 @@
 
 ![12](../../../../../studio/guides/lessons/cad-tracked/nxt-camp-bot-step-12.png)
 
-### 13 / 33
+### 13 / 37
 
 **EN**
 
@@ -346,57 +338,53 @@
 
 ![13](../../../../../studio/guides/lessons/cad-tracked/nxt-camp-bot-step-13.png)
 
-### 14 / 33
+### 14 / 37
 
 **EN**
 
 1. From the front, push the pegs of the lower block into the fifth hole from each end of the beam.
-2. The black pins point forwards, away from the beam.
 
 **NB**
 
 1. Skyv tappene på den nederste blokken forfra inn i det femte hullet fra hver ende av bjelken.
-2. De svarte pinnene peker fremover, bort fra bjelken.
 
 **RU**
 
 1. Вставьте штыри нижнего соединителя спереди в пятое отверстие от каждого конца балки.
-2. Чёрные штифты смотрят вперёд, от балки.
 
 **DE**
 
 1. Stecke die Zapfen des unteren Blocks von vorn in das fünfte Loch von jedem Ende des Balkens.
-2. Die schwarzen Stifte zeigen nach vorn, vom Balken weg.
 
 
 
 ![14](../../../../../studio/guides/lessons/cad-tracked/nxt-camp-bot-step-14.png)
 
-### 15 / 33
+### 15 / 37
 
 **EN**
 
-1. Take the motors again, with the cable sockets towards you. Push the beam forwards onto the motors.
-2. The two black pins and the two long blue pins go into the holes at the back of the motors. On EV3 motors use the lower row.
-3. The grey blocks slide in between the motors, above the large frame.
+1. Turn the motor sockets towards you.
+2. Slide the grey blocks between the motors, above the large frame.
+3. Press the two black pins and two blue pins into the backs of the motors.
 
 **NB**
 
-1. Ta motorene igjen, med kabelkontaktene mot deg. Skyv bjelken forover inn på motorene.
-2. De to svarte og de to lange blå pinnene går inn i hullene bak på motorene. På EV3-motorer bruker du den nederste raden.
-3. De grå blokkene glir inn mellom motorene, over den store rammen.
+1. Snu motorkontaktene mot deg.
+2. Skyv de grå blokkene mellom motorene, over den store rammen.
+3. Trykk de to svarte og de to blå pinnene inn bak på motorene.
 
 **RU**
 
-1. Снова возьмите моторы и поверните их разъёмами для кабеля к себе. Наденьте балку на моторы движением вперёд.
-2. Два чёрных и два длинных синих штифта входят в отверстия на задней стороне моторов. У моторов EV3 используйте нижний ряд.
-3. Серые соединители проходят между моторами над большой рамой.
+1. Поверните моторы гнёздами к себе.
+2. Вставьте серые блоки между моторами над большой рамой.
+3. Вдавите два чёрных и два синих штифта в заднюю часть моторов.
 
 **DE**
 
-1. Nimm wieder die Motoren, die Kabelbuchsen zu dir. Schiebe den Balken nach vorn auf die Motoren.
-2. Die zwei schwarzen und die zwei langen blauen Stifte gehen in die Löcher hinten an den Motoren. Bei EV3-Motoren nimmst du die untere Reihe.
-3. Die grauen Blöcke gleiten zwischen die Motoren, über den großen Rahmen.
+1. Drehe die Motorbuchsen zu dir.
+2. Schiebe die grauen Blöcke über dem großen Rahmen zwischen die Motoren.
+3. Drücke die zwei schwarzen und zwei blauen Stifte hinten in die Motoren.
 
 
 
@@ -404,7 +392,7 @@
 
 ## Tower for the brick · Tårn til klossen · Стойка для блока · Turm für den Stein
 
-### 16 / 33
+### 16 / 37
 
 **EN**
 
@@ -430,7 +418,7 @@
 
 ![16](../../../../../studio/guides/lessons/cad-tracked/nxt-camp-bot-step-16.png)
 
-### 17 / 33
+### 17 / 37
 
 **EN**
 
@@ -452,7 +440,7 @@
 
 ![17](../../../../../studio/guides/lessons/cad-tracked/nxt-camp-bot-step-17.png)
 
-### 18 / 33
+### 18 / 37
 
 **EN**
 
@@ -482,31 +470,31 @@
 
 ![18](../../../../../studio/guides/lessons/cad-tracked/nxt-camp-bot-step-18.png)
 
-### 19 / 33
+### 19 / 37
 
 **EN**
 
-1. Hold the tower with its beams at the back and lower it between the motors, just in front of the two black pins and the two grey pegs.
-2. Its ends reach into the large frame. The drawing leaves out the right motor.
-3. Then push the tower backwards until all four sit in the second and third holes from the bottom.
+1. The drawing hides the right motor. Keep it on.
+2. Lower the tower between the motors, just in front of the black pins.
+3. Slide it back onto the pins and pegs. Use holes 2 and 3 from the bottom.
 
 **NB**
 
-1. Hold tårnet med bjelkene bak og senk det ned mellom motorene, rett foran de to svarte pinnene og de to grå tappene.
-2. Endene går ned i den store rammen. Tegningen viser ikke den høyre motoren.
-3. Skyv så tårnet bakover til alle fire sitter i det andre og tredje hullet nedenfra.
+1. Høyre motor er skjult på bildet. La den sitte på.
+2. Senk tårnet mellom motorene, rett foran de svarte pinnene.
+3. Skyv det bakover på pinnene og tappene. Bruk hull 2 og 3 nedenfra.
 
 **RU**
 
-1. Держите стойку балками назад и опустите её между моторами прямо перед двумя чёрными штифтами и двумя серыми штырями.
-2. Концы балок входят внутрь большой рамы. Правый мотор на рисунке не показан.
-3. Затем сдвиньте стойку назад, чтобы все четыре вошли во второе и третье отверстия снизу.
+1. Правый мотор скрыт на рисунке. Не снимайте его.
+2. Опустите стойку между моторами перед чёрными штифтами.
+3. Сдвиньте её назад на штифты и выступы. Используйте отверстия 2 и 3 снизу.
 
 **DE**
 
-1. Halte den Turm mit den Balken nach hinten und senke ihn zwischen die Motoren, knapp vor die zwei schwarzen Stifte und die zwei grauen Zapfen.
-2. Die Balkenenden reichen in den großen Rahmen. Die Zeichnung zeigt den rechten Motor nicht.
-3. Schiebe den Turm dann nach hinten, bis alle vier im zweiten und dritten Loch von unten sitzen.
+1. Der rechte Motor ist im Bild ausgeblendet. Lass ihn dran.
+2. Senke den Turm zwischen die Motoren, direkt vor die schwarzen Stifte.
+3. Schiebe ihn nach hinten auf die Stifte und Zapfen. Nutze Loch 2 und 3 von unten.
 
 
 
@@ -514,37 +502,37 @@
 
 ## Brick, arms and wheels · Kloss, armer og hjul · Блок, рычаги и колёса · Stein, Arme und Räder
 
-### 20 / 33
+### 20 / 37
 
 **EN**
 
-1. Put charged batteries in the NXT brick first. In the finished robot you only reach the lid by taking the brick off.
-2. The drawing shows it from below, with the sensor ports 1 to 4 at the back.
-3. On each long side, find the front row of three holes and push the round end of a blue axle pin into the middle one.
+1. Fit the rechargeable battery or 6 AA batteries in the EV3.
+2. Look at the underside. Ports 1 to 4 are at the back.
+3. Push a blue axle pin into each side, round end first. Use the middle hole of the front three.
 
 **NB**
 
-1. Sett ladede batterier i NXT-klossen først. På den ferdige roboten kommer du bare til lokket ved å ta av klossen.
-2. Tegningen viser den nedenfra, med sensorportene 1 til 4 bak.
-3. Finn den fremste raden med tre hull på hver langside, og skyv den runde enden av en blå akselpinne inn i det midterste hullet.
+1. Sett det oppladbare batteriet eller 6 AA-batterier i EV3-klossen.
+2. Se på undersiden. Port 1 til 4 er bak.
+3. Skyv en blå akselpinne inn på hver side, rund ende først. Bruk det midterste av de tre fremste hullene.
 
 **RU**
 
-1. Сначала вставьте в блок NXT заряженные батареи. В готовом роботе до крышки не добраться, не сняв блок.
-2. На рисунке он показан снизу, порты датчиков 1–4 сзади.
-3. На каждой длинной стороне найдите передний ряд из трёх отверстий и вставьте в среднее круглый конец синего осевого штифта.
+1. Установите в EV3 аккумулятор или 6 батареек AA.
+2. Посмотрите снизу. Порты с 1 по 4 сзади.
+3. С каждой стороны вставьте синий штифт с осью круглым концом вперёд в среднее из трёх передних отверстий.
 
 **DE**
 
-1. Setze zuerst geladene Batterien in den NXT-Stein ein. Am fertigen Roboter kommst du nur an den Deckel, wenn du den Stein abnimmst.
-2. Die Zeichnung zeigt ihn von unten, die Sensoranschlüsse 1 bis 4 sind hinten.
-3. Suche an jeder Längsseite die vordere Reihe mit drei Löchern und stecke das runde Ende eines blauen Achsstifts in das mittlere Loch.
+1. Setze den Akku oder 6 AA-Batterien in den EV3-Stein ein.
+2. Schau von unten auf den Stein. Die Anschlüsse 1 bis 4 sind hinten.
+3. Stecke jeden blauen Achsstift mit dem runden Ende zuerst ins mittlere der drei vorderen Seitenlöcher.
 
-53788-151 × 1 43093-1 × 2
+95646c01-15 × 1 43093-1 × 2
 
 ![20](../../../../../studio/guides/lessons/cad-tracked/nxt-camp-bot-step-20.png)
 
-### 21 / 33
+### 21 / 37
 
 **EN**
 
@@ -570,37 +558,37 @@
 
 ![21](../../../../../studio/guides/lessons/cad-tracked/nxt-camp-bot-step-21.png)
 
-### 22 / 33
+### 22 / 37
 
 **EN**
 
-1. Fix the front of the brick with two bent grey arms, one on each side.
-2. The cross hole at the top goes on the blue axle pin.
-3. The two round holes at the bottom go on the two long blue pins. The cross hole at the bottom end stays empty.
+1. Press a bent arm onto each side.
+2. Fit the top cross hole on the blue axle pin.
+3. Fit the two bottom round holes on the long blue pins.
 
 **NB**
 
-1. Fest klossen foran med to bøyde grå armer, én på hver side.
-2. Krysshullet øverst går på den blå akselpinnen.
-3. De to runde hullene nederst går på de to lange blå pinnene. Krysshullet i den nederste enden er tomt.
+1. Trykk en bøyd arm på hver side.
+2. Sett det øverste krysshullet på den blå akselpinnen.
+3. Sett de to nederste runde hullene på de lange blå pinnene.
 
 **RU**
 
-1. Закрепите переднюю часть блока двумя изогнутыми серыми рычагами, по одному с каждой стороны.
-2. Верхнее крестовое отверстие надевается на синий осевой штифт.
-3. Два круглых отверстия внизу надеваются на два длинных синих штифта. Крестовое отверстие на нижнем конце остаётся пустым.
+1. Закрепите с каждой стороны по изогнутому рычагу.
+2. Наденьте верхнее крестовое отверстие на синий штифт с осью.
+3. Наденьте два нижних круглых отверстия на длинные синие штифты.
 
 **DE**
 
-1. Befestige den Stein vorn mit zwei geknickten grauen Armen, einer auf jeder Seite.
-2. Das Kreuzloch oben kommt auf den blauen Achsstift.
-3. Die zwei runden Löcher unten kommen auf die beiden langen blauen Stifte. Das Kreuzloch am unteren Ende bleibt leer.
+1. Drücke auf jeder Seite einen geknickten Arm an.
+2. Setze das obere Kreuzloch auf den blauen Achsstift.
+3. Stecke die beiden unteren Rundlöcher auf die langen blauen Stifte.
 
 32009-71 × 2
 
 ![22](../../../../../studio/guides/lessons/cad-tracked/nxt-camp-bot-step-22.png)
 
-### 23 / 33
+### 23 / 37
 
 **EN**
 
@@ -626,7 +614,7 @@
 
 ![23](../../../../../studio/guides/lessons/cad-tracked/nxt-camp-bot-step-23.png)
 
-### 24 / 33
+### 24 / 37
 
 **EN**
 
@@ -648,115 +636,103 @@
 
 ![24](../../../../../studio/guides/lessons/cad-tracked/nxt-camp-bot-step-24.png)
 
-### 25 / 33
+### 25 / 37
 
 **EN**
 
-1. Fit the tyres on the rims.
-2. No such wheels (rim 56145, tyre 44309)? Two wheels of a core set 45544 (rim 56908, tyre 41897) fit too (calculated, not tested).
+1. Make two wheels. Fit a tyre on each rim.
 
 **NB**
 
-1. Sett dekkene på felgene.
-2. Ingen slike hjul (felg 56145, dekk 44309)? To hjul fra et grunnsett 45544 (felg 56908, dekk 41897) passer også (beregnet, ikke prøvd).
+1. Lag to hjul. Sett et dekk på hver felg.
 
 **RU**
 
-1. Наденьте шины на диски.
-2. Нет таких колёс (обод 56145, шина 44309)? Подойдут и два колеса из базового набора 45544 (обод 56908, шина 41897; рассчитано, не проверено).
+1. Соберите два колеса. Наденьте по шине на каждый диск.
 
 **DE**
 
-1. Ziehe die Reifen auf die Felgen.
-2. Keine solchen Räder (Felge 56145, Reifen 44309)? Zwei Räder aus einem Basis-Set 45544 (Felge 56908, Reifen 41897) passen auch (berechnet, nicht getestet).
+1. Baue zwei Räder. Ziehe auf jede Felge einen Reifen.
 
 56145-71 × 2 44309-0 × 2
 
 ![25](../../../../../studio/guides/lessons/cad-tracked/nxt-camp-bot-step-25.png)
 
-### 26 / 33
+### 26 / 37
 
 **EN**
 
 1. Push the wheels on up to the bushes, with the deep side of the rims facing out.
-2. If a wheel creeps outwards, push a yellow half bush onto the end of the axle.
-3. With large EV3 motors the wheels sit 8 mm lower, and the robot leans back a little.
 
 **NB**
 
 1. Skyv hjulene inn til bøssingene, med den dype siden av felgene ut.
-2. Hvis et hjul glir utover, skyver du en gul halvbøssing inn på enden av akslingen.
-3. Med store EV3-motorer sitter hjulene 8 mm lavere, og roboten heller litt bakover.
 
 **RU**
 
 1. Насадите колёса до втулок, глубокой стороной дисков наружу.
-2. Если колесо сползает наружу, наденьте на конец оси жёлтую полувтулку.
-3. С большими моторами EV3 колёса стоят на 8 мм ниже, и робот немного наклонён назад.
 
 **DE**
 
 1. Schiebe die Räder bis an die Buchsen, die tiefe Seite der Felgen nach außen.
-2. Wenn ein Rad nach außen wandert, schiebe eine gelbe Halbbuchse auf das Achsende.
-3. Mit großen EV3-Motoren sitzen die Räder 8 mm tiefer, und der Roboter neigt sich etwas nach hinten.
 
 
 
 ![26](../../../../../studio/guides/lessons/cad-tracked/nxt-camp-bot-step-26.png)
 
-### 27 / 33
+### 27 / 37
 
 **EN**
 
-1. Plug a 35 cm cable into each motor.
+1. Plug a 35 cm cable into each motor with the latch up.
+2. Keep the free ends behind the robot.
 
 **NB**
 
-1. Sett en kabel på 35 cm i hver motor.
+1. Sett en kabel på 35 cm i hver motor med låsetappen opp.
+2. Hold de løse endene bak roboten.
 
 **RU**
 
-1. Подключите к каждому мотору кабель 35 см.
+1. Вставьте в каждый мотор кабель длиной 35 см защёлкой вверх.
+2. Оставьте свободные концы позади робота.
 
 **DE**
 
-1. Stecke in jeden Motor ein 35-cm-Kabel.
+1. Stecke in jeden Motor ein 35 cm langes Kabel mit der Rastnase nach oben.
+2. Halte die freien Enden hinter dem Roboter.
 
 11146-0 × 2
 
 ![27](../../../../../studio/guides/lessons/cad-tracked/nxt-camp-bot-step-27.png)
 
-### 28 / 33
+### 28 / 37
 
 **EN**
 
-1. Lead both cables forwards over the motors.
-2. Pass them under the brick, between the bent arms, clear of the tyres.
-3. The drawing leaves out the brick.
+1. Bring each free end forwards on its own side.
+2. Go outside the bent arms and high above the tyres.
 
 **NB**
 
-1. Legg begge kablene forover over motorene.
-2. Før dem under klossen, mellom de bøyde armene, unna dekkene.
-3. Tegningen viser ikke klossen.
+1. Før hver løs ende frem på sin side.
+2. Legg kablene utenfor de bøyde armene og høyt over dekkene.
 
 **RU**
 
-1. Проведите оба кабеля вперёд над моторами.
-2. Проведите их под блоком, между изогнутыми рычагами, подальше от шин.
-3. Блок на рисунке не показан.
+1. Проведите свободные концы вперёд каждый со своей стороны.
+2. Проложите кабели снаружи изогнутых рычагов и высоко над шинами.
 
 **DE**
 
-1. Führe beide Kabel über die Motoren nach vorn.
-2. Führe sie unter dem Stein zwischen den geknickten Armen hindurch, weg von den Reifen.
-3. Die Zeichnung zeigt den Stein nicht.
+1. Führe jedes freie Ende auf seiner Seite nach vorn.
+2. Lege die Kabel außen um die gebogenen Arme und hoch über die Reifen.
 
 
 
 ![28](../../../../../studio/guides/lessons/cad-tracked/nxt-camp-bot-step-28.png)
 
-### 29 / 33
+### 29 / 37
 
 **EN**
 
@@ -782,7 +758,7 @@
 
 ![29](../../../../../studio/guides/lessons/cad-tracked/nxt-camp-bot-step-29.png)
 
-### 30 / 33
+### 30 / 37
 
 **EN**
 
@@ -806,33 +782,85 @@
 
 ## Change the batteries · Bytt batterier · Замена батареек · Batterien wechseln
 
-### 31 / 33
+### 31 / 37
 
 **EN**
 
-1. To change batteries later, unplug both cables from the brick.
-2. Pull off both wheels. They are in the way of the arms.
+1. Switch off the EV3.
+2. Press the latches and unplug both cables at B and C.
+3. Leave them plugged into the motors.
 
 **NB**
 
-1. Når du skal bytte batterier senere, trekker du begge kablene ut av klossen.
-2. Trekk av begge hjulene. De er i veien for armene.
+1. Slå av EV3-klossen.
+2. Trykk inn låsetappene og trekk ut kablene fra B og C.
+3. La dem være koblet til motorene.
 
 **RU**
 
-1. Чтобы позже заменить батарейки, отсоедините от блока оба кабеля.
-2. Снимите оба колеса: они мешают снять рычаги.
+1. Выключите EV3.
+2. Нажмите на защёлки и выньте штекеры из портов B и C.
+3. Оставьте кабели подключёнными к моторам.
 
 **DE**
 
-1. Zum Batteriewechsel ziehst du später beide Kabel aus dem Stein.
-2. Ziehe beide Räder ab. Sie sind den Armen im Weg.
+1. Schalte den EV3-Stein aus.
+2. Drücke die Rastnasen und ziehe die Stecker aus B und C.
+3. Lass die Kabel an den Motoren eingesteckt.
 
 
 
 ![31](../../../../../studio/guides/lessons/cad-tracked/nxt-camp-bot-step-31.png)
 
-### 32 / 33
+### 32 / 37
+
+**EN**
+
+1. Move both loose ends behind the robot to free the bent arms.
+
+**NB**
+
+1. Flytt begge de løse endene bak roboten så de bøyde armene er frie.
+
+**RU**
+
+1. Отведите оба свободных конца назад, чтобы освободить изогнутые рычаги.
+
+**DE**
+
+1. Lege beide freien Enden hinter den Roboter, damit die gebogenen Arme frei sind.
+
+
+
+![32](../../../../../studio/guides/lessons/cad-tracked/nxt-camp-bot-step-32.png)
+
+### 33 / 37
+
+**EN**
+
+1. Pull both wheels off the axles.
+2. Leave the grey bushes in place.
+
+**NB**
+
+1. Trekk begge hjulene av akslingene.
+2. La de grå bøssingene sitte.
+
+**RU**
+
+1. Снимите оба колеса с осей.
+2. Оставьте серые втулки на месте.
+
+**DE**
+
+1. Ziehe beide Räder von den Achsen.
+2. Lass die grauen Buchsen an ihrem Platz.
+
+
+
+![33](../../../../../studio/guides/lessons/cad-tracked/nxt-camp-bot-step-33.png)
+
+### 34 / 37
 
 **EN**
 
@@ -852,30 +880,86 @@
 
 
 
-![32](../../../../../studio/guides/lessons/cad-tracked/nxt-camp-bot-step-32.png)
+![34](../../../../../studio/guides/lessons/cad-tracked/nxt-camp-bot-step-34.png)
 
-### 33 / 33
+### 35 / 37
 
 **EN**
 
 1. Lift the brick off the tower.
-2. Change the batteries. Then put the brick back as in steps 21 and 22, fit the wheels and plug in the cables.
 
 **NB**
 
 1. Løft klossen av tårnet.
-2. Bytt batteriene. Sett så klossen på igjen som i trinn 21 og 22, sett på hjulene og koble til kablene.
 
 **RU**
 
 1. Поднимите блок со стойки.
-2. Замените батарейки. Затем верните блок, как в шагах 21 и 22, наденьте колёса и подключите кабели.
 
 **DE**
 
 1. Hebe den Stein vom Turm.
-2. Wechsle die Batterien. Setze den Stein dann wie in Schritt 21 und 22 wieder auf, montiere die Räder und stecke die Kabel ein.
 
 
 
-![33](../../../../../studio/guides/lessons/cad-tracked/nxt-camp-bot-step-33.png)
+![35](../../../../../studio/guides/lessons/cad-tracked/nxt-camp-bot-step-35.png)
+
+### 36 / 37
+
+**EN**
+
+1. Turn the EV3 over. Press both catches and lift off the battery or lid.
+2. Fit the rechargeable battery or 6 fresh AA batteries. Match the + and − signs.
+3. Close the lid if you use AA batteries.
+
+**NB**
+
+1. Snu EV3-klossen. Trykk på begge låsene og løft av batteriet eller lokket.
+2. Sett inn det oppladbare batteriet eller 6 nye AA-batterier. Følg merkene + og −.
+3. Lukk lokket hvis du bruker AA-batterier.
+
+**RU**
+
+1. Переверните EV3. Нажмите на обе защёлки и снимите аккумулятор или крышку.
+2. Установите аккумулятор или 6 новых батареек AA по меткам + и −.
+3. Если выбрали батарейки AA, закройте крышку.
+
+**DE**
+
+1. Drehe den EV3-Stein um. Drücke beide Laschen und nimm den Akku oder Deckel ab.
+2. Setze den Akku oder 6 neue AA-Batterien ein. Beachte die Zeichen + und −.
+3. Schließe bei AA-Batterien den Deckel.
+
+
+
+![36](../../../../../studio/guides/lessons/cad-tracked/nxt-camp-bot-step-36.png)
+
+### 37 / 37
+
+**EN**
+
+1. Put everything back in reverse order.
+2. Connect the left motor to B and the right motor to C.
+3. Keep both cables well above the tyres.
+
+**NB**
+
+1. Sett alt tilbake i motsatt rekkefølge.
+2. Koble venstre motor til B og høyre motor til C.
+3. Hold begge kablene godt over dekkene.
+
+**RU**
+
+1. Соберите всё в обратном порядке.
+2. Подключите левый мотор к B, а правый к C.
+3. Проложите оба кабеля высоко над шинами.
+
+**DE**
+
+1. Baue alles in umgekehrter Reihenfolge wieder an.
+2. Schließe den linken Motor an B und den rechten an C an.
+3. Halte beide Kabel weit über den Reifen.
+
+
+
+![37](../../../../../studio/guides/lessons/cad-tracked/nxt-camp-bot-step-37.png)
