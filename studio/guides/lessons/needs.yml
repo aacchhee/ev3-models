@@ -176,6 +176,8 @@ nxt-camp-bot:
     - ["2 NXT motors or 2 large EV3 motors", "2 NXT-motorer eller 2 store EV3-motorer", "2 мотора NXT или 2 больших мотора EV3", "2 NXT-Motoren oder 2 große EV3-Motoren"]
   alternatives:
     - ["With the substitutions in steps 10 and 25, Core Set 45544 should suffice. This is a calculation only.", "Med byttene i trinn 10 og 25 skal grunnsett 45544 holde. Dette er bare beregnet.", "По расчётам, с заменами на шагах 10 и 25 хватит базового набора 45544. Сборку не проверяли.", "Mit dem Ersatz in den Schritten 10 und 25 sollte das Basis-Set 45544 reichen. Das ist nur rechnerisch geprüft."]
+  cables:
+    - ["Leave earlier cables plugged in, even where a drawing leaves them out.", "La kablene du har koblet til før, stå i, også når tegningen ikke viser dem.", "Не отключайте уже подключённые кабели, даже если их нет на рисунке.", "Lass schon angeschlossene Kabel stecken, auch wenn eine Zeichnung sie weglässt."]
   code:
     - ["Use the EV3 brick in place of the NXT brick.", "Bruk EV3-klossen i stedet for NXT-klossen.", "Используйте блок EV3 вместо блока NXT.", "Verwende den EV3-Stein anstelle des NXT-Steins."]
 nxt-driving-base:
