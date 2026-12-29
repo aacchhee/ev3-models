@@ -108,6 +108,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 ### Schritt 7
 
 1. Drücke den Balken von hinten unter den Kabelbuchsen an.
+2. Links und rechts gelten immer von hinten gesehen, wie auf diesem Bild.
 
 ![Schritt 7](../../studio/guides/lessons/cad/enterprise-7.png)
 

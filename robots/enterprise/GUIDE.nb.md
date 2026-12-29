@@ -108,6 +108,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 ### Trinn 7
 
 1. Trykk bjelken inn bakfra, under kabelkontaktene.
+2. Venstre og høyre gjelder alltid sett bakfra, som på dette bildet.
 
 ![Trinn 7](../../studio/guides/lessons/cad/enterprise-7.png)
 

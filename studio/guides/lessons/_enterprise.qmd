@@ -47,10 +47,10 @@
 [Поставьте моторы рамой вниз.<br>Возьмите балку с пятью отверстиями.<br>Вставьте чёрные штифты сзади в крайние отверстия.]{lang="ru"}
 [Stelle die Motoren aufrecht.<br>Nimm den Balken mit fünf Löchern.<br>Stecke schwarze Stifte von hinten in beide Endlöcher.]{lang="de"}]{.step data-step="6" data-page="3"}
 
-[[Press the beam in from the rear, below the cable sockets.]{lang="en"}
-[Trykk bjelken inn bakfra, under kabelkontaktene.]{lang="nb"}
-[Прижмите балку сзади к раме под разъёмами.]{lang="ru"}
-[Drücke den Balken von hinten unter den Kabelbuchsen an.]{lang="de"}]{.step data-step="7" data-page="3"}
+[[Press the beam in from the rear, below the cable sockets.<br>Left and right are always as seen from the rear, like in this picture.]{lang="en"}
+[Trykk bjelken inn bakfra, under kabelkontaktene.<br>Venstre og høyre gjelder alltid sett bakfra, som på dette bildet.]{lang="nb"}
+[Прижмите балку сзади к раме под разъёмами.<br>Лево и право всегда указаны при взгляде сзади, как на этом рисунке.]{lang="ru"}
+[Drücke den Balken von hinten unter den Kabelbuchsen an.<br>Links und rechts gelten immer von hinten gesehen, wie auf diesem Bild.]{lang="de"}]{.step data-step="7" data-page="3"}
 
 [[Leave the middle hole empty.<br>Push the round blue ends in from the rear.<br>Both cross ends point back.]{lang="en"}
 [La hullet i midten stå tomt.<br>Sett inn de runde blå endene bakfra.<br>Begge kryssendene peker bakover.]{lang="nb"}

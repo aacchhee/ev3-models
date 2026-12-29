@@ -108,6 +108,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 ### Step 7
 
 1. Press the beam in from the rear, below the cable sockets.
+2. Left and right are always as seen from the rear, like in this picture.
 
 ![Step 7](../../studio/guides/lessons/cad/enterprise-7.png)
 

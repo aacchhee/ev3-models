@@ -319,7 +319,7 @@
       "refs": [],
       "eye": [-1, -0.6, 0.55],
       "pull": [[[50, 51, 53], [-96, 0, 0]]],
-      "text": [["Press the beam in from the rear, below the cable sockets."], ["Trykk bjelken inn bakfra, under kabelkontaktene."], ["Прижмите балку сзади к раме под разъёмами."], ["Drücke den Balken von hinten unter den Kabelbuchsen an."]],
+      "text": [["Press the beam in from the rear, below the cable sockets.", "Left and right are always as seen from the rear, like in this picture."], ["Trykk bjelken inn bakfra, under kabelkontaktene.", "Venstre og høyre gjelder alltid sett bakfra, som på dette bildet."], ["Прижмите балку сзади к раме под разъёмами.", "Лево и право всегда указаны при взгляде сзади, как на этом рисунке."], ["Drücke den Balken von hinten unter den Kabelbuchsen an.", "Links und rechts gelten immer von hinten gesehen, wie auf diesem Bild."]],
       "join": [50, 51, 53],
       "whole": true
     },
