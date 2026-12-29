@@ -1849,7 +1849,7 @@
     ],
     [
      "Setze den Akku in den EV3-Stein ein oder verwende 6 AA-Batterien.",
-     "Blick von hinten, Bildschirm oben, Ports A–D vorn.",
+     "Blick von hinten, Bildschirm oben, Anschlüsse A–D vorn.",
      "Stecke von links schwarze Stifte in Loch 2 und 3 der oberen vorderen Reihe, von vorn gezählt."
     ]
    ],
@@ -2318,7 +2318,7 @@
      "На шагах 46 и 47 штекеры показаны без кабелей."
     ],
     [
-     "Stecke ein 25-cm-Kabel mit der Rastnase nach oben in den Motor in der Mitte. In Schritt 59 kommt es in Port A.",
+     "Stecke ein 25-cm-Kabel mit der Rastnase nach oben in den Motor in der Mitte. In Schritt 59 kommt es in Anschluss A.",
      "Lass das freie Ende zunächst hinter dem Motor liegen.",
      "In Schritt 46 und 47 siehst du die Stecker ohne Kabel."
     ]
@@ -2597,7 +2597,7 @@
      "Придерживайте блок на шагах 51–54 (кабели не показаны на шагах 51–59)."
     ],
     [
-     "Senke den Stein mit den Ports A–D nach vorn und den Kabeln zwischen den Beinen ab.",
+     "Senke den Stein mit den Anschlüssen A–D nach vorn und den Kabeln zwischen den Beinen ab.",
      "Setze die Vorderbeine außen an die Motorhalterungen, ohne die Kabel einzuklemmen.",
      "Halte den Stein bei Schritt 51–54 fest (Kabel in Schritt 51–59 ausgeblendet)."
     ]
@@ -2637,6 +2637,11 @@
       -140
      ]
     ]
+   ],
+   "fixedRoutes": [
+    "loose-A",
+    "loose-B",
+    "loose-C"
    ]
   },
   {
@@ -2646,22 +2651,22 @@
    ],
    "text": [
     [
-     "Push a dark tan 3-long axle with a stud into the left front leg from outside.",
+     "Push a dark tan 3L axle with a stud into the left front leg from outside.",
      "It goes through the bottom hole of the leg, the motor bracket and the grey beam.",
      "Leave the stud outside for removal in step 62."
     ],
     [
-     "Skyv en mørkebeige aksling med lengde 3 og knott inn i det venstre forbeinet utenfra.",
+     "Skyv en mørkebeige 3L-aksling med knott inn i det venstre forbeinet utenfra.",
      "Den går gjennom det nederste hullet i beinet, braketten på motoren og den grå bjelken.",
      "La knotten være på utsiden så du kan trekke ut akslingen i trinn 62."
     ],
     [
-     "Вставьте снаружи в левую переднюю ножку тёмно-бежевую ось длиной 3 с шипом.",
+     "Вставьте снаружи в левую переднюю ножку тёмно-бежевую ось 3L с шипом.",
      "Она проходит через нижнее отверстие ножки, кронштейн мотора и серую балку.",
      "Оставьте шип снаружи, чтобы извлечь ось на шаге 62."
     ],
     [
-     "Schiebe von außen eine dunkelbeige 3er-Achse mit Noppe in das linke Vorderbein.",
+     "Schiebe von außen eine dunkelbeige 3L-Achse mit Noppe in das linke Vorderbein.",
      "Sie geht durch das unterste Loch des Beins, die Motorhalterung und den grauen Balken.",
      "Lass die Noppe außen, damit du die Achse in Schritt 62 herausziehen kannst."
     ]
@@ -3131,9 +3136,9 @@
      "Подключите правый мотор к порту C."
     ],
     [
-     "Halte die Rastnasen oben und stecke das Kabel vom Motor in der Mitte in Port A.",
-     "Verbinde den linken Motor mit Port B.",
-     "Verbinde den rechten Motor mit Port C."
+     "Halte die Rastnasen oben und stecke das Kabel vom Motor in der Mitte in Anschluss A.",
+     "Verbinde den linken Motor mit Anschluss B.",
+     "Verbinde den rechten Motor mit Anschluss C."
     ]
    ],
    "slide": [
@@ -3239,14 +3244,14 @@
     ],
     [
      "Ohne Gyrosensor geht es bei Schritt 61 weiter.",
-     "Verbinde den Gyrosensor über ein 25-cm-Kabel mit Port 2.",
+     "Verbinde den Gyrosensor über ein 25-cm-Kabel mit Anschluss 2.",
      "Halte die Schlaufe hoch hinter dem Stein, weg von Kugel und Ladebuchse."
     ]
    ],
    "eye": [
-    -0.87,
-    -0.85,
-    0.5
+    -0.8,
+    -0.45,
+    0.75
    ],
    "tags": {
     "2": [
@@ -3258,7 +3263,8 @@
    "routes": [
     "A",
     "B",
-    "C"
+    "C",
+    "fit-2"
    ],
    "fixedRoutes": [
     "A",
@@ -3841,6 +3847,69 @@
     ]
    ]
   },
+  "fit-2": {
+   "cm": 25,
+   "plugs": [
+    32,
+    31
+   ],
+   "flat": {
+    "2": [
+     0.244,
+     -0.969,
+     -0.025
+    ],
+    "3": [
+     -0.084,
+     -0.927,
+     -0.365
+    ]
+   },
+   "points": [
+    [
+     -249,
+     -278,
+     60
+    ],
+    [
+     -187.2,
+     -411.6,
+     -4.2
+    ],
+    [
+     -472.9,
+     -270.6,
+     43.5
+    ],
+    [
+     -474.4,
+     -235.7,
+     7.6
+    ],
+    [
+     -298,
+     -237.4,
+     -68.8
+    ],
+    [
+     -297,
+     -215,
+     -21
+    ]
+   ],
+   "moves": [
+    [
+     -80,
+     0,
+     0
+    ],
+    [
+     -80,
+     0,
+     0
+    ]
+   ]
+  },
   "loose-A": {
    "cm": 25,
    "plugs": [
@@ -4326,6 +4395,10 @@
  },
  "routeParts": {
   "2": [
+   31,
+   32
+  ],
+  "fit-2": [
    31,
    32
   ],
