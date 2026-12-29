@@ -529,10 +529,12 @@
    ],
    "67": [
     "drive-left",
+    "connectors",
     "connectors"
    ],
    "68": [
     "drive-right",
+    "connectors",
     "connectors"
    ],
    "71": [
@@ -597,6 +599,7 @@
    ],
    "89": [
     "touch-cable",
+    "connectors",
     "connectors"
    ],
    "91": [
@@ -609,6 +612,7 @@
    ],
    "94": [
     "range-cable",
+    "connectors",
     "connectors"
    ],
    "95": [
@@ -617,6 +621,7 @@
    ],
    "97": [
     "colour-right-cable",
+    "connectors",
     "connectors"
    ],
    "98": [
@@ -625,6 +630,8 @@
    ],
    "100": [
     "colour-left-cable",
+    "connectors",
+    "connectors",
     "connectors"
    ],
    "101": [

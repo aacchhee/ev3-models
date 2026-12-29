@@ -32,7 +32,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 - [47 · Vorderrahmen](#schritt-47)
 - [57 · Antriebsräder](#schritt-57)
 - [70 · Zusatzmodule](#schritt-70)
-- [85 · Berührung und Abstand](#schritt-85)
+- [85 · Berührung und Infrarot](#schritt-85)
 - [95 · Farbsensoren](#schritt-95)
 - [101 · Abschlusskontrolle](#schritt-101)
 - [102 · Batterien wechseln](#schritt-102)
@@ -719,6 +719,8 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 ![Schritt 67](../../studio/guides/lessons/cad/enterprise-67-d1.png)
 
+![Schritt 67](../../studio/guides/lessons/cad/enterprise-67-d2.png)
+
 ![Schritt 67](../../studio/guides/lessons/cad/enterprise-67.png)
 
 ### Schritt 68
@@ -730,6 +732,8 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 3. Lege beide Kabel in Schlaufen fern von Rollen und Rädern.
 
 ![Schritt 68](../../studio/guides/lessons/cad/enterprise-68-d1.png)
+
+![Schritt 68](../../studio/guides/lessons/cad/enterprise-68-d2.png)
 
 ![Schritt 68](../../studio/guides/lessons/cad/enterprise-68.png)
 
@@ -747,7 +751,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 1. Folge dem Weg aus 69 mit deinen Extras in Schrittfolge.
 2. Gyro 71–76 (Kabel aus 18) · Mittlerer Motor 77–84.
-3. Berührung 85–89 · IR 90–94 · Farbe 95–97 oder 95–100 → 101.
+3. Berührung 85–89 · Infrarot 90–94 · Farbe 95–97 oder 95–100 → 101.
 
 ![Schritt 70](../../studio/guides/lessons/cad/enterprise-70.png)
 
@@ -767,7 +771,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 <img src="trays/gyro-arms.png" alt="2× 32039" width="106">
 
 1. Drücke von beiden Seiten je einen grauen Verbinder auf die Achse.
-2. Beide Öffnungen zeigen vom Kabelanschluss weg.
+2. Beide Kreuzlöcher zeigen von der Kabelbuchse weg.
 
 ![Schritt 72](../../studio/guides/lessons/cad/enterprise-72-d1.png)
 
@@ -815,7 +819,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 1. Stelle den Roboter auf ebener Fläche auf die Räder.
 2. Führe das Kabel links im Bogen am Display und an den Tasten vorbei.
-3. Stecke den Stecker bei stillstehendem Roboter von vorn in Buchse 2.
+3. Stecke den Stecker bei stillstehendem Roboter von vorn in Anschluss 2.
 
 ![Schritt 76](../../studio/guides/lessons/cad/enterprise-76-d1.png)
 
@@ -907,14 +911,14 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 ![Schritt 84](../../studio/guides/lessons/cad/enterprise-84.png)
 
-## Berührung und Abstand
+## Berührung und Infrarot
 
 ### Schritt 85
 
 <img src="trays/touch-block.png" alt="1× 32140, 2× 2780" width="212">
 
-1. Ohne Taster → IR 90, Farbe 95 oder Abschluss 101.
-2. Bei zwei Farbsensoren baue den Taster nur bis Schritt 88.
+1. Ohne Berührungssensor → Infrarot 90, Farbe 95 oder Abschluss 101.
+2. Bei zwei Farbsensoren baue den Berührungssensor nur bis Schritt 88.
 3. Stecke von links zwei Stifte in den kurzen Arm, einen ins Eckloch.
 
 ![Schritt 85](../../studio/guides/lessons/cad/enterprise-85.png)
@@ -954,11 +958,13 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 <img src="trays/touch-cable.png" alt="1× 25 cm" width="106">
 
-1. Zwei Farbsensoren → 89 überspringen, Taster ohne Kabel lassen.
+1. Zwei Farbsensoren → 89 überspringen, Berührungssensor ohne Kabel lassen.
 2. Stecke das Kabel von hinten in den Berührungssensor.
 3. Stecke das andere Ende von vorn in Anschluss 1.
 
 ![Schritt 89](../../studio/guides/lessons/cad/enterprise-89-d1.png)
+
+![Schritt 89](../../studio/guides/lessons/cad/enterprise-89-d2.png)
 
 ![Schritt 89](../../studio/guides/lessons/cad/enterprise-89.png)
 
@@ -1006,10 +1012,12 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 <img src="trays/range-cable.png" alt="1× 35 cm" width="106">
 
 1. Stecke das Kabel von hinten in den Infrarotsensor.
-2. Stecke das andere Ende von vorn in 4, frei vom Fenster.
+2. Stecke das andere Ende von vorn in Anschluss 4, frei vom Fenster.
 3. Farbsensoren → 95. Sonst → 101.
 
 ![Schritt 94](../../studio/guides/lessons/cad/enterprise-94-d1.png)
+
+![Schritt 94](../../studio/guides/lessons/cad/enterprise-94-d2.png)
 
 ![Schritt 94](../../studio/guides/lessons/cad/enterprise-94.png)
 
@@ -1044,13 +1052,15 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 ![Schritt 97](../../studio/guides/lessons/cad/enterprise-97-d1.png)
 
+![Schritt 97](../../studio/guides/lessons/cad/enterprise-97-d2.png)
+
 ![Schritt 97](../../studio/guides/lessons/cad/enterprise-97.png)
 
 ### Schritt 98
 
 <img src="trays/left-pins.png" alt="1× 95650, 1× 43093, 1× 2780" width="318">
 
-1. Nimm das Tasterkabel, falls angeschlossen, für Schritt 100 ab.
+1. Nimm das Kabel des Berührungssensors, falls angeschlossen, für Schritt 100 ab.
 2. Halte den Farbsensor mit der Linse nach unten.
 3. Stecke beide Stifte von rechts ein, blaues Kreuzende oben.
 
@@ -1070,11 +1080,15 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 <img src="trays/colour-left-cable.png" alt="1× 25 cm" width="106">
 
-1. Schiebe den Stecker von links unter den IR-Sensor, falls montiert.
+1. Schiebe den Stecker von links unter den Infrarotsensor, falls montiert.
 2. Drücke ihn senkrecht in den linken Farbsensor.
 3. Stecke das andere Ende von vorn in Anschluss 1.
 
 ![Schritt 100](../../studio/guides/lessons/cad/enterprise-100-d1.png)
+
+![Schritt 100](../../studio/guides/lessons/cad/enterprise-100-d2.png)
+
+![Schritt 100](../../studio/guides/lessons/cad/enterprise-100-d3.png)
 
 ![Schritt 100](../../studio/guides/lessons/cad/enterprise-100.png)
 
@@ -1094,7 +1108,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 ### Schritt 102
 
-1. Lade den Akku von vorn unter den Eingängen 2 und 3.
+1. Lade den Akku von vorn unter den Anschlüssen 2 und 3.
 2. Weiter nur zum Wechseln der AA-Batterien.
 3. Schalte den EV3 aus.
 
@@ -1183,7 +1197,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 1. Baue alles in umgekehrter Reihenfolge an, Schritt 108 bis 103.
 2. Lass das Gyrokabel, falls vorhanden, flach zwischen den Motoren.
-3. Setze den EV3 von oben auf beide Stifte, Eingänge 1–4 über den Naben.
+3. Setze den EV3 von oben auf beide Stifte, Anschlüsse 1–4 über den Naben.
 
 ![Schritt 112](../../studio/guides/lessons/cad/enterprise-112-d1.png)
 
@@ -1211,7 +1225,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 ### Schritt 115
 
-1. Setze die Stütze samt IR-Sensor, falls vorhanden, von links an.
+1. Setze die Stütze samt Infrarotsensor, falls vorhanden, von links an.
 2. Drücke gleichzeitig zwei Stifte in den EV3 und zwei in den Motor.
 3. Prüfe, ob sich die linke Rolle frei dreht.
 
@@ -1219,7 +1233,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 ### Schritt 116
 
-1. Setze die Stütze samt Taster, falls vorhanden, von rechts an.
+1. Setze die Stütze samt Berührungssensor, falls vorhanden, von rechts an.
 2. Drücke gleichzeitig zwei Stifte in den EV3 und zwei in den Motor.
 3. Prüfe, ob sich die rechte Rolle frei dreht.
 

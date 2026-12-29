@@ -72,7 +72,7 @@
       "tab": "Extras"
     },
     "touch-block": {
-      "title": ["Touch and infrared", "Trykk og infrarødt", "Касание и дальномер", "Berührung und Abstand"],
+      "title": ["Touch and infrared", "Trykk og infrarødt", "Касание и инфракрасный датчик", "Berührung und Infrarot"],
       "tab": "Sensors"
     },
     "right-pins": {
@@ -839,7 +839,7 @@
       "refs": [],
       "eye": [1, -0.52, 0.38],
       "pull": [],
-      "text": [["Use your route from 69 plus chosen extras, in order.", "Gyro 71–76 (lead from 18) · Medium motor 77–84.", "Touch 85–89 · IR 90–94 · Colour 95–97 or 95–100 → 101."], ["Følg ruten fra 69 med valgte tillegg i nummerrekkefølge.", "Gyro 71–76 (kabel fra 18) · Mellomstor motor 77–84.", "Trykk 85–89 · IR 90–94 · Farge 95–97 eller 95–100 → 101."], ["Собирайте модули из шага 69 и дополнения по порядку.", "Гироскоп 71–76 (кабель из 18) · Средний мотор 77–84.", "Касание 85–89 · ИК 90–94 · Цвет 95–97 или 95–100 → 101."], ["Folge dem Weg aus 69 mit deinen Extras in Schrittfolge.", "Gyro 71–76 (Kabel aus 18) · Mittlerer Motor 77–84.", "Berührung 85–89 · IR 90–94 · Farbe 95–97 oder 95–100 → 101."]]
+      "text": [["Use your route from 69 plus chosen extras, in order.", "Gyro 71–76 (lead from 18) · Medium motor 77–84.", "Touch 85–89 · Infrared 90–94 · Colour 95–97 or 95–100 → 101."], ["Følg ruten fra 69 med valgte tillegg i nummerrekkefølge.", "Gyro 71–76 (kabel fra 18) · Mellomstor motor 77–84.", "Trykk 85–89 · Infrarød 90–94 · Farge 95–97 eller 95–100 → 101."], ["Собирайте модули из шага 69 и дополнения по порядку.", "Гироскоп 71–76 (кабель из 18) · Средний мотор 77–84.", "Касание 85–89 · Инфракрасный 90–94 · Цвет 95–97 или 95–100 → 101."], ["Folge dem Weg aus 69 mit deinen Extras in Schrittfolge.", "Gyro 71–76 (Kabel aus 18) · Mittlerer Motor 77–84.", "Berührung 85–89 · Infrarot 90–94 · Farbe 95–97 oder 95–100 → 101."]]
     },
     {
       "id": "gyro-mount",
@@ -854,7 +854,7 @@
       "refs": [110, 114],
       "eye": [0.69636, -0.17365, 0.69636],
       "pull": [[[110], [0, 0, -67]], [[114], [0, 0, 67]]],
-      "text": [["Press a grey connector onto each end of the axle.", "Point both sockets away from the cable port."], ["Trykk en grå kobling på hver ende av akselen.", "La begge hullene peke bort fra kabelkontakten."], ["Наденьте по серому соединителю на каждый конец оси.", "Направьте оба гнезда в сторону от разъёма кабеля."], ["Drücke von beiden Seiten je einen grauen Verbinder auf die Achse.", "Beide Öffnungen zeigen vom Kabelanschluss weg."]],
+      "text": [["Press a grey connector onto each end of the axle.", "Point both cross holes away from the cable socket."], ["Trykk en grå kobling på hver ende av akselen.", "La begge krysshullene peke bort fra kabelkontakten."], ["Наденьте по серому соединителю на каждый конец оси.", "Направьте оба крестообразных отверстия в сторону от разъёма кабеля."], ["Drücke von beiden Seiten je einen grauen Verbinder auf die Achse.", "Beide Kreuzlöcher zeigen von der Kabelbuchse weg."]],
       "only": [113, 112]
     },
     {
@@ -889,7 +889,7 @@
       "refs": [],
       "eye": [0.72, -0.52, 1],
       "pull": [],
-      "text": [["Stand the robot upright on a flat surface.", "Loop the lead along the left edge, clear of the screen and buttons.", "With the robot still, plug into 2 from the front."], ["Sett roboten på hjulene på et flatt underlag.", "Før kabelen i en bue langs venstre kant, uten å dekke skjermen eller knappene.", "Sett pluggen i 2 forfra mens roboten står i ro."], ["Поставьте робота на колёса на ровную поверхность.", "Проложите провод дугой слева, не закрывая экран и кнопки.", "Не двигая робота, вставьте штекер во вход 2 спереди."], ["Stelle den Roboter auf ebener Fläche auf die Räder.", "Führe das Kabel links im Bogen am Display und an den Tasten vorbei.", "Stecke den Stecker bei stillstehendem Roboter von vorn in Buchse 2."]],
+      "text": [["Stand the robot upright on a flat surface.", "Loop the lead along the left edge, clear of the screen and buttons.", "With the robot still, plug into port 2 from the front."], ["Sett roboten på hjulene på et flatt underlag.", "Før kabelen i en bue langs venstre kant, uten å dekke skjermen eller knappene.", "Sett pluggen i port 2 forfra mens roboten står i ro."], ["Поставьте робота на колёса на ровную поверхность.", "Проложите кабель дугой слева, не закрывая экран и кнопки.", "Не двигая робота, вставьте штекер в порт 2 спереди."], ["Stelle den Roboter auf ebener Fläche auf die Räder.", "Führe das Kabel links im Bogen am Display und an den Tasten vorbei.", "Stecke den Stecker bei stillstehendem Roboter von vorn in Anschluss 2."]],
       "routes": ["gyro"],
       "tags": ["gyro"]
     },
@@ -969,7 +969,7 @@
       "refs": [106, 10, 104],
       "eye": [0.57, -0.5, 1],
       "pull": [[[106], [0, 0, 0]], [[10, 104], [0, 0, 72]]],
-      "text": [["No touch → IR 90, colour 95 or finish 101.", "With two colour sensors, fit touch only through 88.", "From the left, fit two pins in the short arm, one at the corner."], ["Uten trykksensor → IR 90, farge 95 eller sluttkontroll 101.", "Med to fargesensorer følger du bare 85–88 for trykksensoren.", "Sett inn to pinner i den korte armen fra venstre, én i hjørnet."], ["Без датчика касания → ИК 90, цвет 95 или проверка 101.", "С двумя датчиками цвета соберите узел касания по шаг 88 включительно.", "Слева вставьте два штифта в короткое плечо, один на углу."], ["Ohne Taster → IR 90, Farbe 95 oder Abschluss 101.", "Bei zwei Farbsensoren baue den Taster nur bis Schritt 88.", "Stecke von links zwei Stifte in den kurzen Arm, einen ins Eckloch."]],
+      "text": [["No touch → infrared 90, colour 95 or finish 101.", "With two colour sensors, fit touch only through 88.", "From the left, fit two pins in the short arm, one at the corner."], ["Uten trykksensor → infrarød 90, farge 95 eller sluttkontroll 101.", "Med to fargesensorer følger du bare 85–88 for trykksensoren.", "Sett inn to pinner i den korte armen fra venstre, én i hjørnet."], ["Без датчика касания → инфракрасный 90, цвет 95 или проверка 101.", "С двумя датчиками цвета соберите узел касания по шаг 88 включительно.", "Слева вставьте два штифта в короткое плечо, один на углу."], ["Ohne Berührungssensor → Infrarot 90, Farbe 95 oder Abschluss 101.", "Bei zwei Farbsensoren baue den Berührungssensor nur bis Schritt 88.", "Stecke von links zwei Stifte in den kurzen Arm, einen ins Eckloch."]],
       "only": []
     },
     {
@@ -1003,7 +1003,7 @@
       "refs": [],
       "eye": [0.84, -0.51, -1],
       "pull": [],
-      "text": [["Two colour sensors → skip 89, leave touch unplugged.", "Plug into the touch sensor from behind.", "Plug the other end into 1 from the front."], ["To fargesensorer → hopp over 89, la trykksensoren være frakoblet.", "Sett pluggen inn i trykksensoren bakfra.", "Sett den andre enden i port 1 forfra."], ["Два датчика цвета → пропустите 89, датчик касания без кабеля.", "Вставьте штекер в датчик касания сзади.", "Вставьте другой конец спереди во вход 1."], ["Zwei Farbsensoren → 89 überspringen, Taster ohne Kabel lassen.", "Stecke das Kabel von hinten in den Berührungssensor.", "Stecke das andere Ende von vorn in Anschluss 1."]],
+      "text": [["Two colour sensors → skip 89, leave touch unplugged.", "Plug into the touch sensor from behind.", "Plug the other end into port 1 from the front."], ["To fargesensorer → hopp over 89, la trykksensoren være frakoblet.", "Sett pluggen inn i trykksensoren bakfra.", "Sett den andre enden i port 1 forfra."], ["Два датчика цвета → пропустите 89, датчик касания без кабеля.", "Вставьте штекер в датчик касания сзади.", "Вставьте другой конец спереди в порт 1."], ["Zwei Farbsensoren → 89 überspringen, Berührungssensor ohne Kabel lassen.", "Stecke das Kabel von hinten in den Berührungssensor.", "Stecke das andere Ende von vorn in Anschluss 1."]],
       "away": [110, 111, 112, 113, 114, 115, 12, 13, 15, 16, 17, 18, 20, 21, 109, 122],
       "routes": ["touch"],
       "tags": ["touch"]
@@ -1013,7 +1013,7 @@
       "refs": [33, 31, 36],
       "eye": [0.57, -0.5, -1],
       "pull": [[[33], [0, 0, 0]], [[31, 36], [0, 0, -72]]],
-      "text": [["Without infrared → colour 95 or finish 101.", "From the right, fit two pins in the short arm, one at the corner."], ["Uten infrarød sensor → farge 95 eller sluttkontroll 101.", "Sett inn to pinner i den korte armen fra høyre, én i hjørnet."], ["Без ИК-датчика → цвет 95 или проверка 101.", "Справа вставьте два штифта в короткое плечо, один на углу."], ["Ohne Infrarotsensor → Farbe 95 oder Abschluss 101.", "Stecke von rechts zwei Stifte in den kurzen Arm, einen ins Eckloch."]],
+      "text": [["Without infrared → colour 95 or finish 101.", "From the right, fit two pins in the short arm, one at the corner."], ["Uten infrarød sensor → farge 95 eller sluttkontroll 101.", "Sett inn to pinner i den korte armen fra høyre, én i hjørnet."], ["Без инфракрасного датчика → цвет 95 или проверка 101.", "Справа вставьте два штифта в короткое плечо, один на углу."], ["Ohne Infrarotsensor → Farbe 95 oder Abschluss 101.", "Stecke von rechts zwei Stifte in den kurzen Arm, einen ins Eckloch."]],
       "only": []
     },
     {
@@ -1047,7 +1047,7 @@
       "refs": [],
       "eye": [2, -2, 1],
       "pull": [],
-      "text": [["Plug into the infrared sensor from behind.", "Plug into 4 from the front, clear of the window.", "Colour sensors → 95. Otherwise → 101."], ["Sett pluggen inn i den infrarøde sensoren bakfra.", "Sett den andre pluggen i 4 forfra, unna vinduet.", "Fargesensorer → 95. Ellers → 101."], ["Вставьте штекер сзади в инфракрасный датчик.", "Вставьте второй штекер спереди во вход 4, не закрывая окно.", "Датчики цвета → 95. Иначе → 101."], ["Stecke das Kabel von hinten in den Infrarotsensor.", "Stecke das andere Ende von vorn in 4, frei vom Fenster.", "Farbsensoren → 95. Sonst → 101."]],
+      "text": [["Plug into the infrared sensor from behind.", "Plug into port 4 from the front, clear of the window.", "Colour sensors → 95. Otherwise → 101."], ["Sett pluggen inn i den infrarøde sensoren bakfra.", "Sett den andre pluggen i port 4 forfra, unna vinduet.", "Fargesensorer → 95. Ellers → 101."], ["Вставьте штекер сзади в инфракрасный датчик.", "Вставьте второй штекер спереди в порт 4, не закрывая окно.", "Датчики цвета → 95. Иначе → 101."], ["Stecke das Kabel von hinten in den Infrarotsensor.", "Stecke das andere Ende von vorn in Anschluss 4, frei vom Fenster.", "Farbsensoren → 95. Sonst → 101."]],
       "away": [110, 111, 112, 113, 114, 115, 12, 13, 15, 16, 17, 18, 20, 21, 109, 10, 14, 104, 105, 106, 107, 122],
       "routes": ["range"],
       "tags": ["range"]
@@ -1075,7 +1075,7 @@
       "refs": [],
       "eye": [0.7, -1.3, -1],
       "pull": [],
-      "text": [["Plug into the right colour sensor from above.", "Plug the other end into 3 from the front.", "One colour sensor → 101. Two → 98."], ["Sett pluggen i høyre fargesensor ovenfra.", "Sett den andre enden i 3 forfra.", "Én fargesensor → 101. To → 98."], ["Вставьте штекер сверху в правый датчик цвета.", "Вставьте другой конец спереди во вход 3.", "Один датчик цвета → 101. Два → 98."], ["Stecke das Kabel von oben in den rechten Farbsensor.", "Stecke das andere Ende von vorn in Anschluss 3.", "Ein Farbsensor → 101. Zwei → 98."]],
+      "text": [["Plug into the right colour sensor from above.", "Plug the other end into port 3 from the front.", "One colour sensor → 101. Two → 98."], ["Sett pluggen i høyre fargesensor ovenfra.", "Sett den andre enden i port 3 forfra.", "Én fargesensor → 101. To → 98."], ["Вставьте штекер сверху в правый датчик цвета.", "Вставьте другой конец спереди в порт 3.", "Один датчик цвета → 101. Два → 98."], ["Stecke das Kabel von oben in den rechten Farbsensor.", "Stecke das andere Ende von vorn in Anschluss 3.", "Ein Farbsensor → 101. Zwei → 98."]],
       "away": [110, 111, 112, 113, 114, 115, 12, 13, 15, 16, 17, 18, 20, 21, 109, 10, 14, 104, 105, 106, 107, 31, 32, 33, 34, 35, 36, 122],
       "routes": ["right"],
       "tags": ["right"]
@@ -1085,7 +1085,7 @@
       "refs": [72, 71, 70],
       "eye": [0.39184, -0.37461, -0.84031],
       "pull": [[[72], [0, 0, 0]], [[71], [0, 0, -67]], [[70], [0, 0, -67]]],
-      "text": [["If fitted, remove the touch lead for reuse in 100.", "Hold the colour sensor with the lens down.", "Fit both pins from the right, blue cross end above black."], ["Ta av eventuell trykksensorkabel for bruk i trinn 100.", "Hold fargesensoren med linsen ned.", "Sett begge pinnene inn fra høyre med blå kryssende over svart pinne."], ["Снимите кабель датчика касания для шага 100, если он подключён.", "Держите датчик цвета линзой вниз.", "Вставьте оба штифта справа, синий крестовой конец над чёрным."], ["Nimm das Tasterkabel, falls angeschlossen, für Schritt 100 ab.", "Halte den Farbsensor mit der Linse nach unten.", "Stecke beide Stifte von rechts ein, blaues Kreuzende oben."]],
+      "text": [["If fitted, remove the touch lead for reuse in 100.", "Hold the colour sensor with the lens down.", "Fit both pins from the right, blue cross end above black."], ["Ta av eventuell trykksensorkabel for bruk i trinn 100.", "Hold fargesensoren med linsen ned.", "Sett begge pinnene inn fra høyre med blå kryssende over svart pinne."], ["Снимите кабель датчика касания для шага 100, если он подключён.", "Держите датчик цвета линзой вниз.", "Вставьте оба штифта справа, синий крестовой конец над чёрным."], ["Nimm das Kabel des Berührungssensors, falls angeschlossen, für Schritt 100 ab.", "Halte den Farbsensor mit der Linse nach unten.", "Stecke beide Stifte von rechts ein, blaues Kreuzende oben."]],
       "only": []
     },
     {
@@ -1103,7 +1103,7 @@
       "refs": [],
       "eye": [0.7, -1.6, 1],
       "pull": [],
-      "text": [["Slide the plug in from the left, under any IR sensor.", "Press it straight down into the left colour sensor.", "Plug the other end into 1 from the front."], ["Skyv pluggen inn fra venstre under eventuell IR-sensor.", "Trykk den rett ned i venstre fargesensor.", "Sett den andre enden i 1 forfra."], ["Подведите штекер слева под ИК-датчиком, если он есть.", "Вставьте штекер прямо сверху в левый датчик цвета.", "Вставьте другой конец спереди во вход 1."], ["Schiebe den Stecker von links unter den IR-Sensor, falls montiert.", "Drücke ihn senkrecht in den linken Farbsensor.", "Stecke das andere Ende von vorn in Anschluss 1."]],
+      "text": [["Slide the plug in from the left, under any infrared sensor.", "Press it straight down into the left colour sensor.", "Plug the other end into port 1 from the front."], ["Skyv pluggen inn fra venstre under eventuell infrarød sensor.", "Trykk den rett ned i venstre fargesensor.", "Sett den andre enden i port 1 forfra."], ["Подведите штекер слева под инфракрасным датчиком, если он есть.", "Вставьте штекер прямо сверху в левый датчик цвета.", "Вставьте другой конец спереди в порт 1."], ["Schiebe den Stecker von links unter den Infrarotsensor, falls montiert.", "Drücke ihn senkrecht in den linken Farbsensor.", "Stecke das andere Ende von vorn in Anschluss 1."]],
       "away": [110, 111, 112, 113, 114, 115, 12, 13, 15, 16, 17, 18, 20, 21, 109, 10, 14, 104, 105, 106, 107, 31, 32, 33, 34, 35, 36, 122],
       "routes": ["right", "left"],
       "fixedRoutes": ["right"],
@@ -1124,7 +1124,7 @@
       "refs": [],
       "eye": [1, -0.12, 0.18],
       "pull": [],
-      "text": [["Charge the pack from the front, below inputs 2 and 3.", "Continue only to replace AA cells.", "Switch off the EV3."], ["Lad batteripakken forfra, under inngang 2 og 3.", "Fortsett bare for å bytte AA-batterier.", "Slå av EV3."], ["Заряжайте аккумулятор спереди, под входами 2 и 3.", "Продолжайте только для замены батареек AA.", "Выключите EV3."], ["Lade den Akku von vorn unter den Eingängen 2 und 3.", "Weiter nur zum Wechseln der AA-Batterien.", "Schalte den EV3 aus."]],
+      "text": [["Charge the pack from the front, below ports 2 and 3.", "Continue only to replace AA cells.", "Switch off the EV3."], ["Lad batteripakken forfra, under portene 2 og 3.", "Fortsett bare for å bytte AA-batterier.", "Slå av EV3."], ["Заряжайте аккумулятор спереди, под портами 2 и 3.", "Продолжайте только для замены батареек AA.", "Выключите EV3."], ["Lade den Akku von vorn unter den Anschlüssen 2 und 3.", "Weiter nur zum Wechseln der AA-Batterien.", "Schalte den EV3 aus."]],
       "optional": 1
     },
     {
@@ -1209,7 +1209,7 @@
       "refs": [],
       "eye": [0.55004, -0.28288, 0.78577],
       "pull": [],
-      "text": [["Refit in reverse order, steps 108 to 103.", "Keep any gyro lead flat between the motors.", "Lower the EV3 onto both pins, ports 1–4 over the hubs."], ["Monter i motsatt rekkefølge, fra trinn 108 til 103.", "La eventuell gyrokabel ligge flatt mellom motorene.", "Senk EV3 på begge pinnene med portene 1–4 over navene."], ["Соберите всё в обратном порядке от шага 108 до 103.", "Уложите кабель гироскопа плашмя между моторами, если он есть.", "Наденьте EV3 сверху на оба штифта, порты 1–4 над ступицами."], ["Baue alles in umgekehrter Reihenfolge an, Schritt 108 bis 103.", "Lass das Gyrokabel, falls vorhanden, flach zwischen den Motoren.", "Setze den EV3 von oben auf beide Stifte, Eingänge 1–4 über den Naben."]],
+      "text": [["Refit in reverse order, steps 108 to 103.", "Keep any gyro lead flat between the motors.", "Lower the EV3 onto both pins, ports 1–4 over the hubs."], ["Monter i motsatt rekkefølge, fra trinn 108 til 103.", "La eventuell gyrokabel ligge flatt mellom motorene.", "Senk EV3 på begge pinnene med portene 1–4 over navene."], ["Соберите всё в обратном порядке от шага 108 до 103.", "Уложите кабель гироскопа плашмя между моторами, если он есть.", "Наденьте EV3 сверху на оба штифта, порты 1–4 над ступицами."], ["Baue alles in umgekehrter Reihenfolge an, Schritt 108 bis 103.", "Lass das Gyrokabel, falls vorhanden, flach zwischen den Motoren.", "Setze den EV3 von oben auf beide Stifte, Anschlüsse 1–4 über den Naben."]],
       "whole": true,
       "optional": 1
     },
@@ -1236,7 +1236,7 @@
       "refs": [],
       "eye": [-0.33, -0.88, 0.33],
       "pull": [],
-      "text": [["Align the bent support from the left with any IR sensor.", "Press two pins into the EV3 and two into the motor together.", "Check that the left roller spins freely."], ["Rett inn den bøyde støtten fra venstre med eventuell IR-sensor.", "Trykk to pinner inn i EV3-klossen og to i motoren samtidig.", "Sjekk at venstre rulle går fritt."], ["Подведите опору слева вместе с ИК-датчиком, если он есть.", "Одновременно вставьте два штифта в блок EV3 и два в мотор.", "Проверьте, что левый ролик свободно вращается."], ["Setze die Stütze samt IR-Sensor, falls vorhanden, von links an.", "Drücke gleichzeitig zwei Stifte in den EV3 und zwei in den Motor.", "Prüfe, ob sich die linke Rolle frei dreht."]],
+      "text": [["Align the bent support from the left with any infrared sensor.", "Press two pins into the EV3 and two into the motor together.", "Check that the left roller spins freely."], ["Rett inn den bøyde støtten fra venstre med eventuell infrarød sensor.", "Trykk to pinner inn i EV3-klossen og to i motoren samtidig.", "Sjekk at venstre rulle går fritt."], ["Подведите опору слева вместе с инфракрасным датчиком, если он есть.", "Одновременно вставьте два штифта в блок EV3 и два в мотор.", "Проверьте, что левый ролик свободно вращается."], ["Setze die Stütze samt Infrarotsensor, falls vorhanden, von links an.", "Drücke gleichzeitig zwei Stifte in den EV3 und zwei in den Motor.", "Prüfe, ob sich die linke Rolle frei dreht."]],
       "whole": true,
       "optional": 1
     },
@@ -1245,7 +1245,7 @@
       "refs": [],
       "eye": [-0.53, -0.38, -0.76],
       "pull": [],
-      "text": [["Align the bent support from the right with any touch sensor.", "Press two pins into the EV3 and two into the motor together.", "Check that the right roller spins freely."], ["Rett inn den bøyde støtten fra høyre med eventuell trykksensor.", "Trykk to pinner inn i EV3-klossen og to i motoren samtidig.", "Sjekk at høyre rulle går fritt."], ["Подведите опору справа вместе с датчиком касания, если он есть.", "Одновременно вставьте два штифта в блок EV3 и два в мотор.", "Проверьте, что правый ролик свободно вращается."], ["Setze die Stütze samt Taster, falls vorhanden, von rechts an.", "Drücke gleichzeitig zwei Stifte in den EV3 und zwei in den Motor.", "Prüfe, ob sich die rechte Rolle frei dreht."]],
+      "text": [["Align the bent support from the right with any touch sensor.", "Press two pins into the EV3 and two into the motor together.", "Check that the right roller spins freely."], ["Rett inn den bøyde støtten fra høyre med eventuell trykksensor.", "Trykk to pinner inn i EV3-klossen og to i motoren samtidig.", "Sjekk at høyre rulle går fritt."], ["Подведите опору справа вместе с датчиком касания, если он есть.", "Одновременно вставьте два штифта в блок EV3 и два в мотор.", "Проверьте, что правый ролик свободно вращается."], ["Setze die Stütze samt Berührungssensor, falls vorhanden, von rechts an.", "Drücke gleichzeitig zwei Stifte in den EV3 und zwei in den Motor.", "Prüfe, ob sich die rechte Rolle frei dreht."]],
       "whole": true,
       "optional": 1
     },
@@ -1592,6 +1592,14 @@
     "range-cable": ["device", "brick"],
     "colour-right-cable": ["device", "brick"],
     "colour-left-cable": ["device", "brick"]
+  },
+  "separate": {
+    "drive-left": 2,
+    "drive-right": 2,
+    "touch-cable": 2,
+    "range-cable": 2,
+    "colour-right-cable": 2,
+    "colour-left-cable": 3
   },
   "retainedLead": {
     "mount-brick": "gyro-lead"

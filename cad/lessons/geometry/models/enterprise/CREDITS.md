@@ -79,8 +79,8 @@ maps the printed steps to the new instructions.
 * The source geometry has no flexible wiring. The new drawings use
   LDraw 933c01 plugs, flat lead models and coloured paths to trace the
   black EV3 leads. B goes to the left drive, C to the right and A to the
-  medium motor. Inputs 2, 3 and 4 serve the gyro, right colour sensor
-  and infrared sensor. Touch and the left colour sensor share input 1
+  medium motor. Ports 2, 3 and 4 serve the gyro, right colour sensor
+  and infrared sensor. Touch and the left colour sensor share port 1
   and one 25 cm lead. The full example uses four 25 cm, two 35 cm and
   one 50 cm lead. The diagrams show suggested slack loops.
 * The separate **Change the batteries** chapter adds no parts to the

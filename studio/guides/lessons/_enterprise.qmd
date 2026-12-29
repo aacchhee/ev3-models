@@ -386,20 +386,20 @@
 
 ## [Optional modules]{lang="en"} [Valgfrie moduler]{lang="nb"} [Дополнительные модули]{lang="ru"} [Zusatzmodule]{lang="de"} {#enterprise-extras}
 
-[[Use your route from 69 plus chosen extras, in order.<br>Gyro 71–76 (lead from 18) · Medium motor 77–84.<br>Touch 85–89 · IR 90–94 · Colour 95–97 or 95–100 → 101.]{lang="en"}
-[Følg ruten fra 69 med valgte tillegg i nummerrekkefølge.<br>Gyro 71–76 (kabel fra 18) · Mellomstor motor 77–84.<br>Trykk 85–89 · IR 90–94 · Farge 95–97 eller 95–100 → 101.]{lang="nb"}
-[Собирайте модули из шага 69 и дополнения по порядку.<br>Гироскоп 71–76 (кабель из 18) · Средний мотор 77–84.<br>Касание 85–89 · ИК 90–94 · Цвет 95–97 или 95–100 → 101.]{lang="ru"}
-[Folge dem Weg aus 69 mit deinen Extras in Schrittfolge.<br>Gyro 71–76 (Kabel aus 18) · Mittlerer Motor 77–84.<br>Berührung 85–89 · IR 90–94 · Farbe 95–97 oder 95–100 → 101.]{lang="de"}]{.step data-step="70" data-page="6"}
+[[Use your route from 69 plus chosen extras, in order.<br>Gyro 71–76 (lead from 18) · Medium motor 77–84.<br>Touch 85–89 · Infrared 90–94 · Colour 95–97 or 95–100 → 101.]{lang="en"}
+[Følg ruten fra 69 med valgte tillegg i nummerrekkefølge.<br>Gyro 71–76 (kabel fra 18) · Mellomstor motor 77–84.<br>Trykk 85–89 · Infrarød 90–94 · Farge 95–97 eller 95–100 → 101.]{lang="nb"}
+[Собирайте модули из шага 69 и дополнения по порядку.<br>Гироскоп 71–76 (кабель из 18) · Средний мотор 77–84.<br>Касание 85–89 · Инфракрасный 90–94 · Цвет 95–97 или 95–100 → 101.]{lang="ru"}
+[Folge dem Weg aus 69 mit deinen Extras in Schrittfolge.<br>Gyro 71–76 (Kabel aus 18) · Mittlerer Motor 77–84.<br>Berührung 85–89 · Infrarot 90–94 · Farbe 95–97 oder 95–100 → 101.]{lang="de"}]{.step data-step="70" data-page="6"}
 
 [[Push the grey 3L axle into the cross hole from the right.<br>Leave one stud on each side.]{lang="en"}
 [Skyv den grå 3L-akselen inn i krysshullet fra høyre.<br>La én knott stikke ut på hver side.]{lang="nb"}
 [Справа вставьте серую ось 3L в крестообразное отверстие.<br>Оставьте по одному делению с каждой стороны.]{lang="ru"}
 [Schiebe die graue 3L-Achse von rechts ins Kreuzloch.<br>Lass auf jeder Seite eine Noppe frei.]{lang="de"}]{.step data-step="71" data-page="7"}
 
-[[Press a grey connector onto each end of the axle.<br>Point both sockets away from the cable port.]{lang="en"}
-[Trykk en grå kobling på hver ende av akselen.<br>La begge hullene peke bort fra kabelkontakten.]{lang="nb"}
-[Наденьте по серому соединителю на каждый конец оси.<br>Направьте оба гнезда в сторону от разъёма кабеля.]{lang="ru"}
-[Drücke von beiden Seiten je einen grauen Verbinder auf die Achse.<br>Beide Öffnungen zeigen vom Kabelanschluss weg.]{lang="de"}]{.step data-step="72" data-page="7"}
+[[Press a grey connector onto each end of the axle.<br>Point both cross holes away from the cable socket.]{lang="en"}
+[Trykk en grå kobling på hver ende av akselen.<br>La begge krysshullene peke bort fra kabelkontakten.]{lang="nb"}
+[Наденьте по серому соединителю на каждый конец оси.<br>Направьте оба крестообразных отверстия в сторону от разъёма кабеля.]{lang="ru"}
+[Drücke von beiden Seiten je einen grauen Verbinder auf die Achse.<br>Beide Kreuzlöcher zeigen von der Kabelbuchse weg.]{lang="de"}]{.step data-step="72" data-page="7"}
 
 [[Use the front end of the 50 cm lead from step 18.<br>Plug it into the gyro from behind.<br>To unplug it later, remove the gyro first.]{lang="en"}
 [Bruk den fremre enden av kabelen på 50 cm fra trinn 18.<br>Sett pluggen inn i gyroen bakfra.<br>Ta av gyroen før du trekker ut pluggen senere.]{lang="nb"}
@@ -416,10 +416,10 @@
 [Опустите гироскоп за рамой стрелками к EV3.<br>Сзади совместите оба крестообразных отверстия с концами осей.<br>Вдавите обе оси спереди до упора в раму.]{lang="ru"}
 [Senke den Sensor hinter den Rahmen. Die Pfeile zeigen zum EV3.<br>Richte die beiden Kreuzlöcher von hinten an den Achsspitzen aus.<br>Drücke beide Achsen von vorn bis zum Anschlag am Rahmen ein.]{lang="de"}]{.step data-step="75" data-page="7"}
 
-[[Stand the robot upright on a flat surface.<br>Loop the lead along the left edge, clear of the screen and buttons.<br>With the robot still, plug into 2 from the front.]{lang="en"}
-[Sett roboten på hjulene på et flatt underlag.<br>Før kabelen i en bue langs venstre kant, uten å dekke skjermen eller knappene.<br>Sett pluggen i 2 forfra mens roboten står i ro.]{lang="nb"}
-[Поставьте робота на колёса на ровную поверхность.<br>Проложите провод дугой слева, не закрывая экран и кнопки.<br>Не двигая робота, вставьте штекер во вход 2 спереди.]{lang="ru"}
-[Stelle den Roboter auf ebener Fläche auf die Räder.<br>Führe das Kabel links im Bogen am Display und an den Tasten vorbei.<br>Stecke den Stecker bei stillstehendem Roboter von vorn in Buchse 2.]{lang="de"}]{.step data-step="76" data-page="7"}
+[[Stand the robot upright on a flat surface.<br>Loop the lead along the left edge, clear of the screen and buttons.<br>With the robot still, plug into port 2 from the front.]{lang="en"}
+[Sett roboten på hjulene på et flatt underlag.<br>Før kabelen i en bue langs venstre kant, uten å dekke skjermen eller knappene.<br>Sett pluggen i port 2 forfra mens roboten står i ro.]{lang="nb"}
+[Поставьте робота на колёса на ровную поверхность.<br>Проложите кабель дугой слева, не закрывая экран и кнопки.<br>Не двигая робота, вставьте штекер в порт 2 спереди.]{lang="ru"}
+[Stelle den Roboter auf ebener Fläche auf die Räder.<br>Führe das Kabel links im Bogen am Display und an den Tasten vorbei.<br>Stecke den Stecker bei stillstehendem Roboter von vorn in Anschluss 2.]{lang="de"}]{.step data-step="76" data-page="7"}
 
 [[Face the medium motor’s red hub forward.<br>From the right, fit the black pin nearest the hub.<br>Insert the blue cross end beside it from the right.]{lang="en"}
 [Vend det røde navet på den mellomstore motoren frem.<br>Sett inn svart pinne fra høyre nærmest navet.<br>Sett den blå kryssenden inn ved siden av fra høyre.]{lang="nb"}
@@ -465,12 +465,12 @@
 
 :::: {.chapter data-tab="Sensors"}
 
-## [Touch and infrared]{lang="en"} [Trykk og infrarødt]{lang="nb"} [Касание и дальномер]{lang="ru"} [Berührung und Abstand]{lang="de"} {#enterprise-sensors}
+## [Touch and infrared]{lang="en"} [Trykk og infrarødt]{lang="nb"} [Касание и инфракрасный датчик]{lang="ru"} [Berührung und Infrarot]{lang="de"} {#enterprise-sensors}
 
-[[No touch → IR 90, colour 95 or finish 101.<br>With two colour sensors, fit touch only through 88.<br>From the left, fit two pins in the short arm, one at the corner.]{lang="en"}
-[Uten trykksensor → IR 90, farge 95 eller sluttkontroll 101.<br>Med to fargesensorer følger du bare 85–88 for trykksensoren.<br>Sett inn to pinner i den korte armen fra venstre, én i hjørnet.]{lang="nb"}
-[Без датчика касания → ИК 90, цвет 95 или проверка 101.<br>С двумя датчиками цвета соберите узел касания по шаг 88 включительно.<br>Слева вставьте два штифта в короткое плечо, один на углу.]{lang="ru"}
-[Ohne Taster → IR 90, Farbe 95 oder Abschluss 101.<br>Bei zwei Farbsensoren baue den Taster nur bis Schritt 88.<br>Stecke von links zwei Stifte in den kurzen Arm, einen ins Eckloch.]{lang="de"}]{.step data-step="85" data-page="7"}
+[[No touch → infrared 90, colour 95 or finish 101.<br>With two colour sensors, fit touch only through 88.<br>From the left, fit two pins in the short arm, one at the corner.]{lang="en"}
+[Uten trykksensor → infrarød 90, farge 95 eller sluttkontroll 101.<br>Med to fargesensorer følger du bare 85–88 for trykksensoren.<br>Sett inn to pinner i den korte armen fra venstre, én i hjørnet.]{lang="nb"}
+[Без датчика касания → инфракрасный 90, цвет 95 или проверка 101.<br>С двумя датчиками цвета соберите узел касания по шаг 88 включительно.<br>Слева вставьте два штифта в короткое плечо, один на углу.]{lang="ru"}
+[Ohne Berührungssensor → Infrarot 90, Farbe 95 oder Abschluss 101.<br>Bei zwei Farbsensoren baue den Berührungssensor nur bis Schritt 88.<br>Stecke von links zwei Stifte in den kurzen Arm, einen ins Eckloch.]{lang="de"}]{.step data-step="85" data-page="7"}
 
 [[Turn the beam over.<br>Insert a black pin by the corner from the right.<br>Insert the blue cross end at the far tip from the right.]{lang="en"}
 [Snu bjelken.<br>Sett en svart pinne ved hjørnet fra høyre.<br>Sett den blå kryssenden i det ytterste hullet fra høyre.]{lang="nb"}
@@ -487,14 +487,14 @@
 [Отсчитайте отверстия 5 и 6 сверху на изогнутой балке.<br>Вставьте уголок справа в оба отверстия.]{lang="ru"}
 [Zähle am gebogenen Balken von oben bis Loch 5 und 6.<br>Drücke den Winkel von rechts in beide Löcher.]{lang="de"}]{.step data-step="88" data-page="7"}
 
-[[Two colour sensors → skip 89, leave touch unplugged.<br>Plug into the touch sensor from behind.<br>Plug the other end into 1 from the front.]{lang="en"}
+[[Two colour sensors → skip 89, leave touch unplugged.<br>Plug into the touch sensor from behind.<br>Plug the other end into port 1 from the front.]{lang="en"}
 [To fargesensorer → hopp over 89, la trykksensoren være frakoblet.<br>Sett pluggen inn i trykksensoren bakfra.<br>Sett den andre enden i port 1 forfra.]{lang="nb"}
-[Два датчика цвета → пропустите 89, датчик касания без кабеля.<br>Вставьте штекер в датчик касания сзади.<br>Вставьте другой конец спереди во вход 1.]{lang="ru"}
-[Zwei Farbsensoren → 89 überspringen, Taster ohne Kabel lassen.<br>Stecke das Kabel von hinten in den Berührungssensor.<br>Stecke das andere Ende von vorn in Anschluss 1.]{lang="de"}]{.step data-step="89" data-page="7"}
+[Два датчика цвета → пропустите 89, датчик касания без кабеля.<br>Вставьте штекер в датчик касания сзади.<br>Вставьте другой конец спереди в порт 1.]{lang="ru"}
+[Zwei Farbsensoren → 89 überspringen, Berührungssensor ohne Kabel lassen.<br>Stecke das Kabel von hinten in den Berührungssensor.<br>Stecke das andere Ende von vorn in Anschluss 1.]{lang="de"}]{.step data-step="89" data-page="7"}
 
 [[Without infrared → colour 95 or finish 101.<br>From the right, fit two pins in the short arm, one at the corner.]{lang="en"}
 [Uten infrarød sensor → farge 95 eller sluttkontroll 101.<br>Sett inn to pinner i den korte armen fra høyre, én i hjørnet.]{lang="nb"}
-[Без ИК-датчика → цвет 95 или проверка 101.<br>Справа вставьте два штифта в короткое плечо, один на углу.]{lang="ru"}
+[Без инфракрасного датчика → цвет 95 или проверка 101.<br>Справа вставьте два штифта в короткое плечо, один на углу.]{lang="ru"}
 [Ohne Infrarotsensor → Farbe 95 oder Abschluss 101.<br>Stecke von rechts zwei Stifte in den kurzen Arm, einen ins Eckloch.]{lang="de"}]{.step data-step="90" data-page="7"}
 
 [[Turn the beam over.<br>Insert a black pin by the corner from the left.<br>Insert the blue cross end at the far tip from the left.]{lang="en"}
@@ -512,10 +512,10 @@
 [Отсчитайте отверстия 5 и 6 сверху на изогнутой балке.<br>Вставьте уголок слева в оба отверстия.]{lang="ru"}
 [Zähle am gebogenen Balken von oben bis Loch 5 und 6.<br>Drücke den Winkel von links in beide Löcher.]{lang="de"}]{.step data-step="93" data-page="7"}
 
-[[Plug into the infrared sensor from behind.<br>Plug into 4 from the front, clear of the window.<br>Colour sensors → 95. Otherwise → 101.]{lang="en"}
-[Sett pluggen inn i den infrarøde sensoren bakfra.<br>Sett den andre pluggen i 4 forfra, unna vinduet.<br>Fargesensorer → 95. Ellers → 101.]{lang="nb"}
-[Вставьте штекер сзади в инфракрасный датчик.<br>Вставьте второй штекер спереди во вход 4, не закрывая окно.<br>Датчики цвета → 95. Иначе → 101.]{lang="ru"}
-[Stecke das Kabel von hinten in den Infrarotsensor.<br>Stecke das andere Ende von vorn in 4, frei vom Fenster.<br>Farbsensoren → 95. Sonst → 101.]{lang="de"}]{.step data-step="94" data-page="7"}
+[[Plug into the infrared sensor from behind.<br>Plug into port 4 from the front, clear of the window.<br>Colour sensors → 95. Otherwise → 101.]{lang="en"}
+[Sett pluggen inn i den infrarøde sensoren bakfra.<br>Sett den andre pluggen i port 4 forfra, unna vinduet.<br>Fargesensorer → 95. Ellers → 101.]{lang="nb"}
+[Вставьте штекер сзади в инфракрасный датчик.<br>Вставьте второй штекер спереди в порт 4, не закрывая окно.<br>Датчики цвета → 95. Иначе → 101.]{lang="ru"}
+[Stecke das Kabel von hinten in den Infrarotsensor.<br>Stecke das andere Ende von vorn in Anschluss 4, frei vom Fenster.<br>Farbsensoren → 95. Sonst → 101.]{lang="de"}]{.step data-step="94" data-page="7"}
 
 ::::
 
@@ -533,25 +533,25 @@
 [Направьте линзу вниз.<br>Вставьте датчик справа в два средних отверстия.]{lang="ru"}
 [Richte die Linse nach unten.<br>Drücke den Sensor von rechts in die beiden mittleren Löcher.]{lang="de"}]{.step data-step="96" data-page="7"}
 
-[[Plug into the right colour sensor from above.<br>Plug the other end into 3 from the front.<br>One colour sensor → 101. Two → 98.]{lang="en"}
-[Sett pluggen i høyre fargesensor ovenfra.<br>Sett den andre enden i 3 forfra.<br>Én fargesensor → 101. To → 98.]{lang="nb"}
-[Вставьте штекер сверху в правый датчик цвета.<br>Вставьте другой конец спереди во вход 3.<br>Один датчик цвета → 101. Два → 98.]{lang="ru"}
+[[Plug into the right colour sensor from above.<br>Plug the other end into port 3 from the front.<br>One colour sensor → 101. Two → 98.]{lang="en"}
+[Sett pluggen i høyre fargesensor ovenfra.<br>Sett den andre enden i port 3 forfra.<br>Én fargesensor → 101. To → 98.]{lang="nb"}
+[Вставьте штекер сверху в правый датчик цвета.<br>Вставьте другой конец спереди в порт 3.<br>Один датчик цвета → 101. Два → 98.]{lang="ru"}
 [Stecke das Kabel von oben in den rechten Farbsensor.<br>Stecke das andere Ende von vorn in Anschluss 3.<br>Ein Farbsensor → 101. Zwei → 98.]{lang="de"}]{.step data-step="97" data-page="7"}
 
 [[If fitted, remove the touch lead for reuse in 100.<br>Hold the colour sensor with the lens down.<br>Fit both pins from the right, blue cross end above black.]{lang="en"}
 [Ta av eventuell trykksensorkabel for bruk i trinn 100.<br>Hold fargesensoren med linsen ned.<br>Sett begge pinnene inn fra høyre med blå kryssende over svart pinne.]{lang="nb"}
 [Снимите кабель датчика касания для шага 100, если он подключён.<br>Держите датчик цвета линзой вниз.<br>Вставьте оба штифта справа, синий крестовой конец над чёрным.]{lang="ru"}
-[Nimm das Tasterkabel, falls angeschlossen, für Schritt 100 ab.<br>Halte den Farbsensor mit der Linse nach unten.<br>Stecke beide Stifte von rechts ein, blaues Kreuzende oben.]{lang="de"}]{.step data-step="98" data-page="8"}
+[Nimm das Kabel des Berührungssensors, falls angeschlossen, für Schritt 100 ab.<br>Halte den Farbsensor mit der Linse nach unten.<br>Stecke beide Stifte von rechts ein, blaues Kreuzende oben.]{lang="de"}]{.step data-step="98" data-page="8"}
 
 [[Point the lens down.<br>From the left, press the sensor into the two middle holes.<br>Check that both lenses are at the same height.]{lang="en"}
 [Vend linsen ned.<br>Trykk sensoren inn i de to midterste hullene fra venstre.<br>Sjekk at begge linsene er i samme høyde.]{lang="nb"}
 [Направьте линзу вниз.<br>Вставьте датчик слева в два средних отверстия.<br>Проверьте, что обе линзы на одной высоте.]{lang="ru"}
 [Richte die Linse nach unten.<br>Drücke den Sensor von links in die beiden mittleren Löcher.<br>Prüfe, ob beide Linsen auf gleicher Höhe sind.]{lang="de"}]{.step data-step="99" data-page="8"}
 
-[[Slide the plug in from the left, under any IR sensor.<br>Press it straight down into the left colour sensor.<br>Plug the other end into 1 from the front.]{lang="en"}
-[Skyv pluggen inn fra venstre under eventuell IR-sensor.<br>Trykk den rett ned i venstre fargesensor.<br>Sett den andre enden i 1 forfra.]{lang="nb"}
-[Подведите штекер слева под ИК-датчиком, если он есть.<br>Вставьте штекер прямо сверху в левый датчик цвета.<br>Вставьте другой конец спереди во вход 1.]{lang="ru"}
-[Schiebe den Stecker von links unter den IR-Sensor, falls montiert.<br>Drücke ihn senkrecht in den linken Farbsensor.<br>Stecke das andere Ende von vorn in Anschluss 1.]{lang="de"}]{.step data-step="100" data-page="8"}
+[[Slide the plug in from the left, under any infrared sensor.<br>Press it straight down into the left colour sensor.<br>Plug the other end into port 1 from the front.]{lang="en"}
+[Skyv pluggen inn fra venstre under eventuell infrarød sensor.<br>Trykk den rett ned i venstre fargesensor.<br>Sett den andre enden i port 1 forfra.]{lang="nb"}
+[Подведите штекер слева под инфракрасным датчиком, если он есть.<br>Вставьте штекер прямо сверху в левый датчик цвета.<br>Вставьте другой конец спереди в порт 1.]{lang="ru"}
+[Schiebe den Stecker von links unter den Infrarotsensor, falls montiert.<br>Drücke ihn senkrecht in den linken Farbsensor.<br>Stecke das andere Ende von vorn in Anschluss 1.]{lang="de"}]{.step data-step="100" data-page="8"}
 
 ::::
 
@@ -570,10 +570,10 @@
 
 ## [Change the batteries]{lang="en"} [Bytt batterier]{lang="nb"} [Замена батареек]{lang="ru"} [Batterien wechseln]{lang="de"} {#enterprise-battery}
 
-[[Charge the pack from the front, below inputs 2 and 3.<br>Continue only to replace AA cells.<br>Switch off the EV3.]{lang="en"}
-[Lad batteripakken forfra, under inngang 2 og 3.<br>Fortsett bare for å bytte AA-batterier.<br>Slå av EV3.]{lang="nb"}
-[Заряжайте аккумулятор спереди, под входами 2 и 3.<br>Продолжайте только для замены батареек AA.<br>Выключите EV3.]{lang="ru"}
-[Lade den Akku von vorn unter den Eingängen 2 und 3.<br>Weiter nur zum Wechseln der AA-Batterien.<br>Schalte den EV3 aus.]{lang="de"}]{.step data-step="102" data-page="0"}
+[[Charge the pack from the front, below ports 2 and 3.<br>Continue only to replace AA cells.<br>Switch off the EV3.]{lang="en"}
+[Lad batteripakken forfra, under portene 2 og 3.<br>Fortsett bare for å bytte AA-batterier.<br>Slå av EV3.]{lang="nb"}
+[Заряжайте аккумулятор спереди, под портами 2 и 3.<br>Продолжайте только для замены батареек AA.<br>Выключите EV3.]{lang="ru"}
+[Lade den Akku von vorn unter den Anschlüssen 2 und 3.<br>Weiter nur zum Wechseln der AA-Batterien.<br>Schalte den EV3 aus.]{lang="de"}]{.step data-step="102" data-page="0"}
 
 [[Leave all leads connected where they reach.<br>Note the EV3 port of any tight lead.<br>Unplug only those at the EV3 until 117, latch pressed.]{lang="en"}
 [La alle kabler som rekker frem, sitte i.<br>Noter EV3-porten til hver stramme kabel.<br>Løsne bare disse fra EV3 med låsetappen inne til trinn 117.]{lang="nb"}
@@ -623,7 +623,7 @@
 [[Refit in reverse order, steps 108 to 103.<br>Keep any gyro lead flat between the motors.<br>Lower the EV3 onto both pins, ports 1–4 over the hubs.]{lang="en"}
 [Monter i motsatt rekkefølge, fra trinn 108 til 103.<br>La eventuell gyrokabel ligge flatt mellom motorene.<br>Senk EV3 på begge pinnene med portene 1–4 over navene.]{lang="nb"}
 [Соберите всё в обратном порядке от шага 108 до 103.<br>Уложите кабель гироскопа плашмя между моторами, если он есть.<br>Наденьте EV3 сверху на оба штифта, порты 1–4 над ступицами.]{lang="ru"}
-[Baue alles in umgekehrter Reihenfolge an, Schritt 108 bis 103.<br>Lass das Gyrokabel, falls vorhanden, flach zwischen den Motoren.<br>Setze den EV3 von oben auf beide Stifte, Eingänge 1–4 über den Naben.]{lang="de"}]{.step data-step="112" data-page="0"}
+[Baue alles in umgekehrter Reihenfolge an, Schritt 108 bis 103.<br>Lass das Gyrokabel, falls vorhanden, flach zwischen den Motoren.<br>Setze den EV3 von oben auf beide Stifte, Anschlüsse 1–4 über den Naben.]{lang="de"}]{.step data-step="112" data-page="0"}
 
 [[Support the EV3 until both uprights are on at 114.<br>Aim the 2L axle at the round hole in the red connector.<br>Press the upright and axle in together from the left.]{lang="en"}
 [Støtt EV3 til begge stolpene er på i trinn 114.<br>Rett 2L-akslingen mot det runde hullet i den røde koblingen.<br>Trykk stolpen og akslingen inn samtidig fra venstre.]{lang="nb"}
@@ -635,15 +635,15 @@
 [Поддерживайте EV3, пока не закрепите эту стойку.<br>Направьте ось 2L в круглое отверстие красного соединителя.<br>Вставьте стойку и ось одновременно справа.]{lang="ru"}
 [Stütze den EV3, bis diese Strebe sitzt.<br>Richte die 2L-Achse am runden Loch des roten Verbinders aus.<br>Drücke Strebe und Achse von rechts gleichzeitig hinein.]{lang="de"}]{.step data-step="114" data-page="0"}
 
-[[Align the bent support from the left with any IR sensor.<br>Press two pins into the EV3 and two into the motor together.<br>Check that the left roller spins freely.]{lang="en"}
-[Rett inn den bøyde støtten fra venstre med eventuell IR-sensor.<br>Trykk to pinner inn i EV3-klossen og to i motoren samtidig.<br>Sjekk at venstre rulle går fritt.]{lang="nb"}
-[Подведите опору слева вместе с ИК-датчиком, если он есть.<br>Одновременно вставьте два штифта в блок EV3 и два в мотор.<br>Проверьте, что левый ролик свободно вращается.]{lang="ru"}
-[Setze die Stütze samt IR-Sensor, falls vorhanden, von links an.<br>Drücke gleichzeitig zwei Stifte in den EV3 und zwei in den Motor.<br>Prüfe, ob sich die linke Rolle frei dreht.]{lang="de"}]{.step data-step="115" data-page="0"}
+[[Align the bent support from the left with any infrared sensor.<br>Press two pins into the EV3 and two into the motor together.<br>Check that the left roller spins freely.]{lang="en"}
+[Rett inn den bøyde støtten fra venstre med eventuell infrarød sensor.<br>Trykk to pinner inn i EV3-klossen og to i motoren samtidig.<br>Sjekk at venstre rulle går fritt.]{lang="nb"}
+[Подведите опору слева вместе с инфракрасным датчиком, если он есть.<br>Одновременно вставьте два штифта в блок EV3 и два в мотор.<br>Проверьте, что левый ролик свободно вращается.]{lang="ru"}
+[Setze die Stütze samt Infrarotsensor, falls vorhanden, von links an.<br>Drücke gleichzeitig zwei Stifte in den EV3 und zwei in den Motor.<br>Prüfe, ob sich die linke Rolle frei dreht.]{lang="de"}]{.step data-step="115" data-page="0"}
 
 [[Align the bent support from the right with any touch sensor.<br>Press two pins into the EV3 and two into the motor together.<br>Check that the right roller spins freely.]{lang="en"}
 [Rett inn den bøyde støtten fra høyre med eventuell trykksensor.<br>Trykk to pinner inn i EV3-klossen og to i motoren samtidig.<br>Sjekk at høyre rulle går fritt.]{lang="nb"}
 [Подведите опору справа вместе с датчиком касания, если он есть.<br>Одновременно вставьте два штифта в блок EV3 и два в мотор.<br>Проверьте, что правый ролик свободно вращается.]{lang="ru"}
-[Setze die Stütze samt Taster, falls vorhanden, von rechts an.<br>Drücke gleichzeitig zwei Stifte in den EV3 und zwei in den Motor.<br>Prüfe, ob sich die rechte Rolle frei dreht.]{lang="de"}]{.step data-step="116" data-page="0"}
+[Setze die Stütze samt Berührungssensor, falls vorhanden, von rechts an.<br>Drücke gleichzeitig zwei Stifte in den EV3 und zwei in den Motor.<br>Prüfe, ob sich die rechte Rolle frei dreht.]{lang="de"}]{.step data-step="116" data-page="0"}
 
 [[Use the port list you made in 103.<br>Click plugs into A–C from behind and 1–4 from the front.<br>Check the cables and wheels as in step 101.]{lang="en"}
 [Følg portlisten fra trinn 103.<br>Klikk pluggene i A–C bakfra og i 1–4 forfra.<br>Sjekk kablene og hjulene som i trinn 101.]{lang="nb"}

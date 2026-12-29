@@ -31,7 +31,9 @@ selection, the generator updates the numbered plates, all three covers,
 the captions in `studio/guides/lessons/_enterprise.qmd` and the Enterprise entries
 in `studio/guides/cad/plates.json` and `step-parts.json`. Use `--reader-only` to
 update captions and indexes without rendering. A scratch build places the indexes
-in the `cad` folder next to the chosen lessons directory.
+in the `cad` folder next to the chosen lessons directory. Each plug close-up is a
+picture of its own. `separate` in the plan gives their number in the steps with more
+than one.
 
 ```sh
 python "$d/generate.py"
@@ -68,7 +70,7 @@ instructions that refer to another step after renumbering.
 * With the medium motor, gyro and infrared unit, Dual uses 112 pieces.
   Fitting the touch assembly and leaving it unplugged gives all 118. The
   alternative with touch connected and just the right colour sensor has 115.
-  Each equipped version uses seven leads. Input 1 and the same 25 cm lead
+  Each equipped version uses seven leads. Port 1 and the same 25 cm lead
   serve either touch or the left colour sensor.
 * At steps 14 and 27 feed the long end of pin 6558 through the short beam.
   The collar stays on the motor side. Fit the bent support to the exposed
@@ -92,7 +94,7 @@ each program cover.
 
 Step 19 offers the rechargeable battery first and six AA batteries as a backup.
 The standard charging check reserves a cylinder 8 mm across and 30 mm
-long below inputs 2 and 3. Its lower edge is tangent to the front frame.
+long below ports 2 and 3. Its lower edge is tangent to the front frame.
 The jack itself is slightly higher. Check the real charger housing
 before relying on the clearance. The cover hits the frame and motors
 if opened in place. Leave leads connected where they reach, keeping the
