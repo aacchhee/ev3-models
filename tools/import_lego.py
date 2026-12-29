@@ -10,6 +10,7 @@ models, repo, drawn = map(Path, sys.argv[1:4])
 dest = repo/'studio/guides/own'
 exif = Image.Exif()
 exif[0x8298] = "Original design by LEGO. Redrawn by Brick Studio. Parts from LDraw.org, CC BY 2.0 and CC BY 4.0."
+SHARED = 'https://creativecommons.org/licenses/by-sa/4.0/'
 CABLES = {'25 cm': '11145-0', '35 cm': '11146-0', '50 cm': '11147-0'}
 
 
@@ -47,7 +48,9 @@ for robot in sys.argv[4:]:
                           **({'detail': len(close)} if close else {}),
                           **({'optional': step['optional']} if 'optional' in step else {})))
     save(models/robot/f'{robot}-reference.png', out/'cover.webp')
-    (out/'model.json').write_text(json.dumps(dict(designer=data['designer'], credit=data['designer']+' · LEGO',
+    # A credit in four languages names our changes to the design. The site shows it with the licence of the drawings.
+    credit = dict(credit=data['credit'], license=SHARED) if 'credit' in data else dict(credit=data['designer']+' · LEGO')
+    (out/'model.json').write_text(json.dumps(dict(designer=data['designer'], **credit,
         **({'extra': data['extra']} if 'extra' in data else {}), steps=steps),
                                              ensure_ascii=False, indent=1)+'\n', 'utf8')
     print(robot, len(steps), sum(f.stat().st_size for f in out.glob('*'))//1024, 'KB')

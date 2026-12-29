@@ -126,6 +126,7 @@ function render(parts,eye,size,file,ss=2,up=[0,-1,0],previous=0,options={}){
 
   let xmin=Infinity,xmax=-Infinity,ymin=Infinity,ymax=-Infinity;
   // options.zoom frames the additions and arrows with this many model units around them.
+  // Four numbers are the space on the left, on the right, above and below, where one side would stay empty.
   // options.close leaves out the additions, for a large part of which only the joints matter.
   const near=[Infinity,-Infinity,Infinity,-Infinity];
   const widen=(x,y)=>[x,-x,y,-y].forEach((v,i)=>{near[i]=i%2?Math.max(near[i],-v):Math.min(near[i],v)});
@@ -152,8 +153,9 @@ function render(parts,eye,size,file,ss=2,up=[0,-1,0],previous=0,options={}){
     }
   }
   if(options.zoom){
-    xmin=Math.max(xmin,near[0]-options.zoom);xmax=Math.min(xmax,near[1]+options.zoom);
-    ymin=Math.max(ymin,near[2]-options.zoom);ymax=Math.min(ymax,near[3]+options.zoom);
+    const [left,right,above,below]=Array.isArray(options.zoom)?options.zoom:Array(4).fill(options.zoom);
+    xmin=Math.max(xmin,near[0]-left);xmax=Math.min(xmax,near[1]+right);
+    ymin=Math.max(ymin,near[2]-above);ymax=Math.min(ymax,near[3]+below);
   }
   const scale=(size-12)*ss/Math.max(xmax-xmin,ymax-ymin);
   // Shaft and head are drawn as two instances, so that a hidden head can be found.

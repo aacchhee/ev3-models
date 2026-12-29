@@ -15,7 +15,8 @@
         "1": "touch",
         "4": "infrared"
       },
-      "optional": "D"
+      "optional": "D",
+      "fitted": "D"
     }
   ],
   "youtube": "https://www.youtube.com/watch?v=lEtl3NJTLMQ"
