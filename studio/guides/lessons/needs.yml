@@ -170,6 +170,10 @@ homi3: ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313"
 im-possible-too:
   sets:
     - ["Core Set 45544 + Home Set 31313 + the parts below", "Grunnsett 45544 + Home-sett 31313 + delene nedenfor", "Базовый набор 45544 + домашний набор 31313 + детали ниже", "Basis-Set 45544 + Home-Set 31313 + folgende Teile"]
+    - ["From Home Set 31313, add the infrared sensor (95654) and these parts to 45544.", "Fra Home-sett 31313 trenger du den infrarøde sensoren (95654) og disse delene i tillegg til 45544.", "К набору 45544 добавьте инфракрасный датчик (95654) и эти детали из набора 31313.", "Ergänze 45544 mit dem Infrarotsensor (95654) und diesen Teilen aus dem Home-Set 31313."]
+    - ["2 × 2736, 2 × 32140, 2 × 32192, 4 × 32316", "2 × 2736, 2 × 32140, 2 × 32192, 4 × 32316", "2 × 2736, 2 × 32140, 2 × 32192, 4 × 32316", "2 × 2736, 2 × 32140, 2 × 32192, 4 × 32316"]
+    - ["6 × 32524, 1 × 32525, 2 × 40490, 2 × 42610", "6 × 32524, 1 × 32525, 2 × 40490, 2 × 42610", "6 × 32524, 1 × 32525, 2 × 40490, 2 × 42610", "6 × 32524, 1 × 32525, 2 × 40490, 2 × 42610"]
+    - ["1 × 60485, 1 × 64179, 2 × 87083, 1 × 87408", "1 × 60485, 1 × 64179, 2 × 87083, 1 × 87408", "1 × 60485, 1 × 64179, 2 × 87083, 1 × 87408", "1 × 60485, 1 × 64179, 2 × 87083, 1 × 87408"]
   drive:
     - ["1 axle of length 9 (60485) and 1 double connector (87408). A second Home Set can supply both.", "1 aksling på 9 (60485) og 1 dobbel kobling (87408). Et ekstra Home-sett har begge.", "1 ось длиной 9 (60485) и 1 двойной соединитель (87408). Обе детали можно взять из второго домашнего набора.", "1 9er-Achse (60485) und 1 Doppelverbinder (87408). Beide gibt es in einem zweiten Home-Set."]
     - ["3 8-tooth gears (10928), 7 in total", "3 tannhjul med 8 tenner (10928), 7 i alt", "3 шестерни на 8 зубьев (10928), всего 7", "3 Zahnräder mit 8 Zähnen (10928), insgesamt 7"]
@@ -178,9 +182,10 @@ im-possible-too:
     - ["2 joints (32494 + 92906)", "2 ledd (32494 + 92906)", "2 шарнира (32494 + 92906)", "2 Gelenke (32494 + 92906)"]
     - ["2 pins with a round side hole (15100) or 2 grey bushes (3713)", "2 pinner med tverrhull (15100) eller 2 grå bøssinger (3713)", "2 штифта с поперечным отверстием (15100) или 2 серые втулки (3713)", "2 Stifte mit Querloch (15100) oder 2 graue Buchsen (3713)"]
   cables:
-    - ["Leave earlier cables plugged in, even where a drawing leaves them out.", "La kablene du har koblet til før, stå i, også når tegningen ikke viser dem.", "Не отключайте уже подключённые кабели, даже если их нет на рисунке.", "Lass schon angeschlossene Kabel stecken, auch wenn eine Zeichnung sie weglässt."]
+    - ["35 cm from the motor to A. For the infrared sensor use 25 cm to port 4.", "35 cm fra motoren til A. Bruk 25 cm fra den infrarøde sensoren til port 4.", "35 см от мотора к A. Для инфракрасного датчика возьмите 25 см до порта 4.", "35 cm vom Motor zu A. Für den Infrarotsensor nimm 25 cm zu Anschluss 4."]
+    - ["The colours show the paths. Both cables are black.", "Fargene viser veien. Begge kablene er svarte.", "Цвета показывают путь. Оба кабеля чёрные.", "Die Farben zeigen den Verlauf. Beide Kabel sind schwarz."]
   details:
-    - ["The last page of the original PDF shows all parts.", "Siste side i den originale PDF-en viser alle delene.", "Все детали показаны на последней странице исходного PDF.", "Die letzte Seite der Original-PDF zeigt alle Teile."]
+    - ["Two extra 5-hole beams (32316) from these sets raise the EV3 one hole higher than in the original.", "To ekstra bjelker med 5 hull (32316) fra disse settene løfter EV3 ett hull høyere enn i originalen.", "Две дополнительные балки на 5 отверстий (32316) из этих наборов поднимают EV3 на одно отверстие выше, чем у автора.", "Zwei zusätzliche 5-Loch-Balken (32316) aus diesen Sets heben den EV3 ein Loch höher als im Original."]
 nxt-camp-bot:
   base:
     - ["Core Set 45544 + the parts below", "Grunnsett 45544 + delene nedenfor", "Базовый набор 45544 + детали ниже", "Basis-Set 45544 + folgende Teile"]

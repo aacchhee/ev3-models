@@ -206,6 +206,8 @@ def pictures(plan, parts, name):
             part, color, at, turn = parts[r-1]
             return [part, color, [a+b for a, b in zip(at, short.get(r, (0, 0, 0)))], turn]
         shown = [put(r) for r in before] + [plug(parts, w) for w in plugs if owner(w) in before]
+        if "id" in step and step.get("lid"):
+            shown = [put(step["lid"])]
         fresh = [plug(parts, w) for w in moving]
         plugs += step.get("plugs", [])
         if not step.get("own", True): continue
@@ -220,6 +222,12 @@ def pulled(library, job, step):
     from pull import pull, stopped  # noqa: PLC0415
     n, file, eye, rows, before, new = job
     place, home = {r: before+i for i, r in enumerate(new)}, rows
+    if "id" in step and step.get("lid"):
+        # The brick lies on its face with the catches released.
+        _, _, at, turn = next(row for row in rows if row[0] in ("95646", "95646c01"))
+        offset = np.reshape(turn, (3, 3)) @ [0, 150, 0]
+        opened = [["99141c01", 71, at, turn], ["99143", 71, np.add(at, offset).tolist(), turn]]
+        return n, file, eye, opened, 1, ["lid"], step.get("arrows", []), None
     if not new:  # Nothing goes on, the drawing shows the robot in full colour, or pale behind arrows that show the way of the cables.
         return n, file, eye, rows, len(rows) if step.get("arrows") else 0, new, step.get("arrows", []), None
     bodies = groups(library, rows, [place[r] for r in step["join"] if r in place], WITHIN-{"933c01"}, WHOLE) if step.get("join") else []
@@ -634,6 +642,8 @@ def main():
     import prepare  # noqa: PLC0415
     if stable:
         from lesson import LessonLibrary as Library, add_routes, routed
+        if a.model == "im-possible-too":
+            from lesson import WalkerLibrary as Library
     library = Library(a.draw / "ldraw-library.zip")
     prepare.BUILD = a.draw.resolve()
     if a.views or a.look:
@@ -649,7 +659,12 @@ def main():
     if a.check: return
     cover = book.get("cover") if stable and (not wanted or 0 in wanted) else None
     full = [parts[r-1] for r in cover["refs"]] if cover else []
-    prepare.geometry({p[0] for j in jobs for p in j[3]} | {p[0] for p in full}, prefix=a.model+"-")
+    required = {p[0] for j in jobs for p in j[3]} | {p[0] for p in full}
+    if stable and book.get("sockets"):
+        required.update(parts[int(owner.split(":")[0])-1][0]
+                        for pair in book["sockets"].values() for owner in pair)
+        required.add("933c01")
+    prepare.geometry(required, prefix=a.model+"-")
     source = prepare.BUILD / f"{a.model}-cad.json"
     if stable:
         add_routes(source, book.get("routes", {}), book.get("routeEnds"), {ref+1: row for ref, row in parts.items()}, book.get("flat"))
@@ -660,6 +675,9 @@ def main():
         return pick(plan, [j[:7] for j in jobs], folder, prepare.BUILD / f"{a.model}-cad.json", known if a.keep else {})
     (folder / "steps").mkdir(exist_ok=True)
     if jobs:
+        if stable and book.get("sockets"):
+            from lead_views import socket_panels
+            socket_panels(book, parts, source, folder / "steps", {job[0] for job in jobs})
         draw(jobs, plan, parts, sights, known, library, folder/"steps", source, book.get("routes", {}))
 
 
@@ -766,7 +784,15 @@ def draw(jobs, plan, parts, sights, known, library, folder, source, routes=None)
         step = plan[n-1]
         for detail in ([step["detail"]] if step.get("detail") else []) + step.get("details", []):
             from cutaway import cutaway
-            panels.append(framed(cutaway(library, parts, detail)))
+            # A partly inserted shaft must stop at the same depth in both pictures.
+            section = parts
+            if step.get("stay"):
+                section = parts.copy()
+                for ids, vector in step["stay"]:
+                    for ref in ids:
+                        name, colour, at, turn = parts[ref-1]
+                        section[ref-1] = [name, colour, np.add(at, vector).tolist(), turn]
+            panels.append(framed(cutaway(library, section, detail)))
         panels += [framed(p) for p in plan[n-1].get("panels", [])]
         if panels: beside(folder/file, panels)
         for path in small.values(): path.unlink(missing_ok=True)
