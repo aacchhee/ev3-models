@@ -936,23 +936,27 @@
 
 **EN**
 
-1. Plug a 35 cm cable into each motor, latch up.
-2. Bring each cable forwards over its own motor, along the outside.
+1. Turn the robot upright.
+2. Plug a 35 cm cable into each motor, latch up.
+3. Bring each cable forwards over its own motor, along the outside.
 
 **NB**
 
-1. Sett en kabel på 35 cm i hver motor med låsetappen opp.
-2. Før hver kabel frem over motoren langs yttersiden.
+1. Snu roboten riktig vei.
+2. Sett en kabel på 35 cm i hver motor med låsetappen opp.
+3. Før hver kabel frem over motoren langs yttersiden.
 
 **RU**
 
-1. Вставьте в каждый мотор кабель 35 см защёлкой вверх.
-2. Проведите каждый кабель вперёд над своим мотором по внешнему краю.
+1. Поставьте робота прямо.
+2. Вставьте в каждый мотор кабель 35 см защёлкой вверх.
+3. Проведите каждый кабель вперёд над своим мотором по внешнему краю.
 
 **DE**
 
-1. Stecke je ein 35-cm-Kabel in jeden Motor, Rastnase nach oben.
-2. Führe jedes Kabel außen über seinen Motor nach vorn.
+1. Stelle den Roboter aufrecht.
+2. Stecke je ein 35-cm-Kabel in jeden Motor, Rastnase nach oben.
+3. Führe jedes Kabel außen über seinen Motor nach vorn.
 
 11146-0 × 2
 
@@ -980,7 +984,7 @@
 
 **DE**
 
-1. Linker Arm von vorn. Lege das lange Ende eines doppelt gebogenen Balkens außen an einen 3-mal-5-L-Balken.
+1. Linker Arm von vorn. Lege das lange Ende eines doppelt geknickten Balkens außen an einen 3-mal-5-L-Balken.
 2. Nimm unten einen schwarzen Stift.
 3. Setze darüber einen blauen Achsstift mit dem Kreuzende ins Kreuzloch.
 
@@ -1000,7 +1004,7 @@
 
 **RU**
 
-1. Соберите вторую такую деталь зеркально.
+1. Соберите второй рычаг зеркально первому.
 
 **DE**
 
@@ -1044,11 +1048,11 @@
 
 **RU**
 
-1. Внизу вставьте крестовый конец синего осевого штифта в крестовое отверстие каждой изогнутой балки.
+1. Внизу вставьте крестовый конец синего осевого штифта в крестовое отверстие каждой дважды изогнутой балки.
 
 **DE**
 
-1. Stecke unten das Kreuzende eines blauen Achsstifts in das Kreuzloch jedes geknickten Balkens.
+1. Stecke unten das Kreuzende eines blauen Achsstifts in das Kreuzloch jedes doppelt geknickten Balkens.
 
 43093-1 × 2
 
@@ -1058,25 +1062,25 @@
 
 **EN**
 
-1. Lower the brick with both sensors between the orange hubs.
+1. Turn the brick screen up. Lower it with both sensors between the orange hubs.
 2. Press the two pegs into the corner and front holes on the right motor’s corner block.
 3. Keep the cables clear. Support the back of the brick until step 45.
 
 **NB**
 
-1. Senk klossen med begge sensorene mellom de oransje navene.
+1. Snu klossen med skjermen opp. Senk den med begge sensorene mellom de oransje navene.
 2. Trykk tappene inn i hjørnehullet og det fremste hullet på hjørneblokken ved høyre motor.
 3. Pass på kablene. Støtt klossen bak til trinn 45.
 
 **RU**
 
-1. Опустите блок с обоими датчиками между оранжевыми ступицами.
+1. Поверните блок экраном вверх. Опустите его с обоими датчиками между оранжевыми ступицами.
 2. Вставьте два штыря в угловое и переднее отверстия углового соединителя правого мотора.
 3. Не зажмите кабели. Поддерживайте блок сзади до шага 45.
 
 **DE**
 
-1. Senke den Stein mit beiden Sensoren zwischen den orangefarbenen Naben ab.
+1. Drehe den Stein mit dem Bildschirm nach oben. Senke ihn mit beiden Sensoren zwischen den orangefarbenen Naben ab.
 2. Drücke beide Zapfen in das Eckloch und das vordere Loch am Eckblock des rechten Motors.
 3. Klemme keine Kabel ein. Stütze den Stein hinten bis Schritt 45.
 
@@ -1198,25 +1202,25 @@
 
 1. Latches up. Connect the colour sensor to port 3.
 2. Pass the rear touch cable through loop 3 to port 2. Plug the front one into port 1.
-3. Keep the loops behind the red buttons.
+3. No loop may stick out past a red button.
 
 **NB**
 
 1. Låsetappene opp. Koble fargesensoren til port 3.
 2. Før kabelen fra den bakre trykksensoren gjennom løkke 3 til port 2. Koble den fremre til port 1.
-3. Hold løkkene bak de røde knappene.
+3. Ingen løkke må stikke ut forbi en rød knapp.
 
 **RU**
 
 1. Защёлки вверх. Подключите датчик цвета к порту 3.
 2. Через петлю кабеля 3 проведите кабель заднего датчика касания в порт 2. Передний подключите к порту 1.
-3. Уложите петли за красными кнопками.
+3. Ни одна петля не должна выступать за красную кнопку.
 
 **DE**
 
 1. Rastnasen nach oben. Schließe den Farbsensor an Anschluss 3 an.
 2. Führe das Kabel des hinteren Berührungssensors durch Schlaufe 3 zu Anschluss 2. Stecke das vordere in Anschluss 1.
-3. Die Schlaufen bleiben hinter den roten Knöpfen.
+3. Keine Schlaufe darf über einen roten Knopf hinausragen.
 
 
 
@@ -1242,7 +1246,7 @@
 
 1. Соберите две такие балки для рамы.
 2. В каждое крайнее отверстие светло-серой балки на 11 отверстий вставьте чёрный штифт.
-3. Вставьте синие штифты с осью круглыми концами в отверстия 3 и 7 справа на рисунке.
+3. Вставьте синие осевые штифты круглыми концами в отверстия 3 и 7 справа на рисунке.
 
 **DE**
 
@@ -1604,7 +1608,7 @@
 
 **RU**
 
-1. Вложите втулку в глубокую выемку левого колеса. Опустите колесо на место выемкой наружу.
+1. Вложите втулку в глубокую сторону левого колеса. Опустите колесо на место глубокой стороной наружу.
 
 **DE**
 
@@ -1702,23 +1706,27 @@
 
 **EN**
 
-1. Switch off the EV3 brick. Reach between the orange hubs from below.
-2. Use a 3-hole axle to push each black axle out. Pull them free.
+1. Switch off the EV3 brick. Take a grey 3-hole axle from the set.
+2. Reach between the orange hubs from below. Push the grey axle into each hub until the black one sticks out.
+3. Pull out the black axle. Then take the grey axle out again.
 
 **NB**
 
-1. Slå av EV3-klossen. Stikk hånden inn mellom de oransje navene nedenfra.
-2. Bruk en aksling på 3 hull til å skyve ut hver svarte aksling. Trekk dem helt ut.
+1. Slå av EV3-klossen. Ta en grå aksling på 3 hull fra settet.
+2. Stikk hånden inn mellom de oransje navene nedenfra. Skyv den grå akslingen inn i hvert nav til den svarte stikker ut.
+3. Trekk ut den svarte akslingen. Ta så ut den grå akslingen igjen.
 
 **RU**
 
-1. Выключите блок EV3. Подберитесь снизу к осям между оранжевыми ступицами.
-2. Вытолкните обе чёрные оси осью длиной 3 отверстия. Выньте их.
+1. Выключите блок EV3. Возьмите из набора серую ось длиной 3 отверстия.
+2. Просуньте руку снизу между оранжевыми ступицами. Вставляйте серую ось в каждую ступицу, пока чёрная не выйдет наружу.
+3. Вытащите чёрную ось. Затем выньте серую ось.
 
 **DE**
 
-1. Schalte den EV3-Stein aus. Greife von unten zwischen die orangefarbenen Naben.
-2. Schiebe jede schwarze Achse mit einer 3er-Achse heraus. Ziehe beide ganz heraus.
+1. Schalte den EV3-Stein aus. Nimm eine graue 3er-Achse aus dem Set.
+2. Greife von unten zwischen die orangefarbenen Naben. Schiebe die graue Achse in jede Nabe, bis die schwarze herausragt.
+3. Ziehe die schwarze Achse heraus. Nimm dann die graue Achse wieder heraus.
 
 
 

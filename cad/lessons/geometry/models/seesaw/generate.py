@@ -77,10 +77,6 @@ def cords(source, names):
     source.write_text(json.dumps(data, separators=(",", ":")), encoding="utf8")
 
 
-def coloured(rows, names):
-    return rows + [[f"cord-{name}", routes[name]["colour"]] for name in names]
-
-
 def annotate(pixels, labels):
     """Write the port letter beside each end of a cable, in a frame of its colour."""
     image = Image.fromarray(pixels)
@@ -202,13 +198,13 @@ def draw(folder, output, only):
     plain = [sheets.pulled(library, job, plan[job[0]-1]) for job in jobs if job not in special]
     # The main picture of the cable step shows the plugs in their sockets. Its close-ups show the way in.
     plain = [(*job[:3], job[7][0], *job[4:6], [], None) if plan[job[0]-1].get("seated") else job for job in plain]
-    with patch.object(lesson, "routed", coloured), patch.object(lesson, "annotate", annotate):
+    with patch.object(lesson, "annotate", annotate):
         if plain:
             sheets.draw(plain, plan, parts, sights, known, library, output / "steps", source, routes)
     for job in special:
         n, file, eye, rows, before, _, arrows, near = open_battery(job)
         file, names = output / "steps" / file, plan[n-1]["routes"]
-        rows = coloured(rows, names)
+        rows = lesson.routed(rows, names, routes)
         whole = file.with_name(f"{file.stem}-whole.png")
         found, _ = sheets.render([[str(file), eye, rows, before, True, arrows, False, [], [p.tolist() for p in near], 1200, plan[n-1]["tags"]],
                                   [str(whole), eye, rows, before, True, [], False, [], None, 300, None]], source)
@@ -229,7 +225,7 @@ def draw(folder, output, only):
     if 0 in wanted:
         cover = book["cover"]
         rows = [*parts.values(), *(sheets.plug(parts, where) for name in "BC" for where in routes[name]["plugs"])]
-        rows = coloured([[p, 0 if p == "933c01" else c, at, m] for p, c, at, m in rows], "BC")
+        rows = lesson.routed([[p, 0 if p == "933c01" else c, at, m] for p, c, at, m in rows], "BC", routes)
         sheets.render([[str(output / "seesaw.png"), cover["eye"], rows, 0, False, [], False, [], None, 1200],
                        [str(output / "seesaw-reference.png"), cover["eye"], rows, 0, False, [], False, [], None, 1100]], source)
 

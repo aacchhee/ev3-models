@@ -28,6 +28,8 @@ connected when the EV3 brick comes out at step 72.
 The rechargeable battery fits between the motors and can charge in the robot.
 The AA lid also fits. Steps 66–74 free the brick to take either one off.
 The side arms move one hole out, two holes forwards and then upwards.
+Step 66 also draws the grey 3-hole axle that pushes out the wheel axles. It
+stands under `tools` in the plan, because it is no part of the robot.
 
 ## Rebuild
 
@@ -54,5 +56,7 @@ in `studio/guides/lessons/ev3lessons.yml` from `public.yml`.
 The visibility test includes both faces of a through hole. The wheel in step
 5 has a separate section showing the axle inside. The frame covers the far
 side of the arm holes at step 69 until the arms lift out in step 70.
+In step 66 the axles stick out by three holes, and their inner ends are still
+in the wheels.
 The cable check samples the plug approaches, latch space, charging path,
 turning parts and the movements needed to remove the brick.
