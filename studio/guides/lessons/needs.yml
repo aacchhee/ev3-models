@@ -171,6 +171,8 @@ im-possible-too:
     - ["2 turntables (48168 + 48452)", "2 dreieskiver (48168 + 48452)", "2 поворотных круга (48168 + 48452)", "2 Drehteller (48168 + 48452)"]
     - ["2 joints (32494 + 92906)", "2 ledd (32494 + 92906)", "2 шарнира (32494 + 92906)", "2 Gelenke (32494 + 92906)"]
     - ["2 pins with a round side hole (15100) or 2 grey bushes (3713)", "2 pinner med tverrhull (15100) eller 2 grå bøssinger (3713)", "2 штифта с поперечным отверстием (15100) или 2 серые втулки (3713)", "2 Stifte mit Querloch (15100) oder 2 graue Buchsen (3713)"]
+  cables:
+    - ["Leave earlier cables plugged in, even where a drawing leaves them out.", "La kablene du har koblet til før, stå i, også når tegningen ikke viser dem.", "Не отключайте уже подключённые кабели, даже если их нет на рисунке.", "Lass schon angeschlossene Kabel stecken, auch wenn eine Zeichnung sie weglässt."]
   details:
     - ["The last page of the original PDF shows all parts.", "Siste side i den originale PDF-en viser alle delene.", "Все детали показаны на последней странице исходного PDF.", "Die letzte Seite der Original-PDF zeigt alle Teile."]
 nxt-camp-bot:
