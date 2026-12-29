@@ -170,11 +170,13 @@ def plate(index, temp):
     print(index,step['id'],draw.REPORT.get(index),flush=True)
     if 'detail' in step:
         image = section(image, step['detail'], step['eye'])
+    if step['id'] in ('motor-join', 'brick-seat'):
+        # Remove the outline along the cut of the second view.
+        for left, top, right, low in ((542, 6, 558, 565), (6, 548, 558, 565), (80, 6, 558, 20), (6, 80, 20, 565)):
+            image.paste('white', (left + 818, top + 274, right + 818, low + 274))
     if step['id'] == 'brick-seat':
         # The whole robot is wide, so the second view stands below it.
         detail = image.crop((818, 274, 1382, 846))
-        for edge in ((545, 6, 557, 565), (6, 552, 557, 565), (80, 6, 557, 14), (6, 80, 14, 565)):
-            detail.paste('white', edge)  # Remove the outline along the cut.
         wide = draw.auto(temp/'plate.png', index, old, groups, step['eye'], whole=True, view=False, boxparts=[], W=1400, H=1120)
         number = wide.crop((0, 0, 170, 120))
         wide.paste('white', (0, 0, 170, 120))
@@ -244,7 +246,8 @@ NEAR = {
 
 def near(items, eye, centre, width, moves, W=1400, H=1000):
     """A close view of the handling, with green arrows and a small picture of the whole robot."""
-    whole = draw.straight(items, eye, 380, 300)
+    # Seen from a little higher, so that the flat top of the EV3 stays light in the small picture.
+    whole = draw.straight(items, (eye[0], min(eye[1], -.55), eye[2]), 380, 300)
     scale, cam = W / width, draw.camera(eye)
     middle = (cam @ np.array(centre, float))[:2]
     # The renderer outlines whatever touches its edge, so draw a margin and cut it off.
