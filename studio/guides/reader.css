@@ -587,7 +587,7 @@ html:not(.side) #drawings .lead{order:-1}
 #drawings .closeUps .inventory:has(>:nth-child(10))>span{width:4rem;font-size:.86rem}
 #drawings .closeUps .inventory:has(>:nth-child(10)) img{height:2.4rem}
 /* On an upright tablet a step that gathers many kinds of parts does not shrink the drawing. Its parts stand closer. */
-@media(min-width:581px){
+@media(min-width:581px) and (orientation:portrait){
   html:not(.wide) #drawings .closeUps .inventory:has(>:nth-child(10)){gap:.15rem .35rem;line-height:1.2}
   html:not(.wide) #drawings .closeUps .inventory:has(>:nth-child(10))>span{position:relative;width:3.6rem;font-size:.8rem}
   html:not(.wide) #drawings .closeUps .inventory:has(>:nth-child(10)) img{height:2.2rem;margin:0 auto}
@@ -636,7 +636,7 @@ html:not(.side) #drawings .lead{order:-1}
 .side #drawings>.lead{align-self:start}
 /* In a guide with drawings of ours, an upright tablet gives a whole page the height of a drawing, so the box keeps
    its size. Where only some pages of a photo guide have a drawing of ours, phones show the others without that line. */
-@media(min-width:581px){
+@media(min-width:581px) and (orientation:portrait){
   html:not(.wide) #drawings .lead.drawing.sheetPreview>img{height:var(--lead)}
 }
 /* A missing picture. */
