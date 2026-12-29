@@ -628,7 +628,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 <img src="trays/drive-spacer-right.png" alt="1× 32123a" width="106">
 
-1. Schiebe eine gelbe Halbbuchse auf die Achse.
+1. Schiebe eine gelbe Halbbuchse auf die Achse, bis an die rote Nabe.
 
 ![Schritt 58](../../studio/guides/lessons/cad/enterprise-58.png)
 
@@ -676,7 +676,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 <img src="trays/drive-spacer-left.png" alt="1× 32123a" width="106">
 
-1. Schiebe eine gelbe Halbbuchse auf die Achse.
+1. Schiebe eine gelbe Halbbuchse auf die Achse, bis an die rote Nabe.
 
 ![Schritt 63](../../studio/guides/lessons/cad/enterprise-63.png)
 

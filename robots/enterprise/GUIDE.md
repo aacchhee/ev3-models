@@ -628,7 +628,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 <img src="trays/drive-spacer-right.png" alt="1× 32123a" width="106">
 
-1. Slide a yellow half bush onto the axle.
+1. Slide a yellow half bush onto the axle, up to the red hub.
 
 ![Step 58](../../studio/guides/lessons/cad/enterprise-58.png)
 
@@ -676,7 +676,7 @@ The optional gyro (99380) comes from 45544. The steps separate the modules and s
 
 <img src="trays/drive-spacer-left.png" alt="1× 32123a" width="106">
 
-1. Slide a yellow half bush onto the axle.
+1. Slide a yellow half bush onto the axle, up to the red hub.
 
 ![Step 63](../../studio/guides/lessons/cad/enterprise-63.png)
 

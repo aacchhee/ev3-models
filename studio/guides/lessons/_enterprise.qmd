@@ -320,10 +320,10 @@
 [Вставьте светло-серую ось 5L снаружи в красную ступицу.<br>Два деления оси должны торчать наружу.]{lang="ru"}
 [Schiebe die hellgraue 5L-Achse von außen in die rote Nabe.<br>Lass zwei Noppenlängen herausstehen.]{lang="de"}]{.step data-step="57" data-page="5"}
 
-[[Slide a yellow half bush onto the axle.]{lang="en"}
-[Skyv en gul halv bøssing på akslingen.]{lang="nb"}
-[Наденьте на ось жёлтую полувтулку.]{lang="ru"}
-[Schiebe eine gelbe Halbbuchse auf die Achse.]{lang="de"}]{.step data-step="58" data-page="5"}
+[[Slide a yellow half bush onto the axle, up to the red hub.]{lang="en"}
+[Skyv en gul halv bøssing på akslingen, helt inn til det røde navet.]{lang="nb"}
+[Наденьте на ось жёлтую полувтулку до красной ступицы.]{lang="ru"}
+[Schiebe eine gelbe Halbbuchse auf die Achse, bis an die rote Nabe.]{lang="de"}]{.step data-step="58" data-page="5"}
 
 [[Stretch the tyre over the rim.<br>Seat both edges evenly.]{lang="en"}
 [Tre dekket over felgen.<br>Sjekk at begge kantene sitter jevnt.]{lang="nb"}
@@ -345,10 +345,10 @@
 [Вставьте светло-серую ось 5L снаружи в другую красную ступицу.<br>Два деления оси должны торчать наружу.]{lang="ru"}
 [Schiebe die hellgraue 5L-Achse von außen in die andere rote Nabe.<br>Lass zwei Noppenlängen herausstehen.]{lang="de"}]{.step data-step="62" data-page="5"}
 
-[[Slide a yellow half bush onto the axle.]{lang="en"}
-[Skyv en gul halv bøssing på akslingen.]{lang="nb"}
-[Наденьте на ось жёлтую полувтулку.]{lang="ru"}
-[Schiebe eine gelbe Halbbuchse auf die Achse.]{lang="de"}]{.step data-step="63" data-page="5"}
+[[Slide a yellow half bush onto the axle, up to the red hub.]{lang="en"}
+[Skyv en gul halv bøssing på akslingen, helt inn til det røde navet.]{lang="nb"}
+[Наденьте на ось жёлтую полувтулку до красной ступицы.]{lang="ru"}
+[Schiebe eine gelbe Halbbuchse auf die Achse, bis an die rote Nabe.]{lang="de"}]{.step data-step="63" data-page="5"}
 
 [[Stretch the tyre over the rim.<br>Seat both edges evenly.]{lang="en"}
 [Tre dekket over felgen.<br>Sjekk at begge kantene sitter jevnt.]{lang="nb"}

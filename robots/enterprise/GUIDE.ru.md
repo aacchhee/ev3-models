@@ -628,7 +628,7 @@
 
 <img src="trays/drive-spacer-right.png" alt="1× 32123a" width="106">
 
-1. Наденьте на ось жёлтую полувтулку.
+1. Наденьте на ось жёлтую полувтулку до красной ступицы.
 
 ![Шаг 58](../../studio/guides/lessons/cad/enterprise-58.png)
 
@@ -676,7 +676,7 @@
 
 <img src="trays/drive-spacer-left.png" alt="1× 32123a" width="106">
 
-1. Наденьте на ось жёлтую полувтулку.
+1. Наденьте на ось жёлтую полувтулку до красной ступицы.
 
 ![Шаг 63](../../studio/guides/lessons/cad/enterprise-63.png)
 

@@ -628,7 +628,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 <img src="trays/drive-spacer-right.png" alt="1× 32123a" width="106">
 
-1. Skyv en gul halv bøssing på akslingen.
+1. Skyv en gul halv bøssing på akslingen, helt inn til det røde navet.
 
 ![Trinn 58](../../studio/guides/lessons/cad/enterprise-58.png)
 
@@ -676,7 +676,7 @@ Den valgfrie gyrosensoren (99380) finnes i 45544. Trinnene viser hver modul for 
 
 <img src="trays/drive-spacer-left.png" alt="1× 32123a" width="106">
 
-1. Skyv en gul halv bøssing på akslingen.
+1. Skyv en gul halv bøssing på akslingen, helt inn til det røde navet.
 
 ![Trinn 63](../../studio/guides/lessons/cad/enterprise-63.png)
 

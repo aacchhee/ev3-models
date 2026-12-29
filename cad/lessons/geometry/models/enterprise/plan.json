@@ -740,7 +740,7 @@
       "refs": [3],
       "eye": [0.61, -0.48, -1],
       "pull": [[[3], [0, 0, -94]]],
-      "text": [["Slide a yellow half bush onto the axle."], ["Skyv en gul halv bøssing på akslingen."], ["Наденьте на ось жёлтую полувтулку."], ["Schiebe eine gelbe Halbbuchse auf die Achse."]]
+      "text": [["Slide a yellow half bush onto the axle, up to the red hub."], ["Skyv en gul halv bøssing på akslingen, helt inn til det røde navet."], ["Наденьте на ось жёлтую полувтулку до красной ступицы."], ["Schiebe eine gelbe Halbbuchse auf die Achse, bis an die rote Nabe."]]
     },
     {
       "id": "tyre-right",
@@ -779,7 +779,7 @@
       "refs": [63],
       "eye": [0.61, -0.48, 1],
       "pull": [[[63], [0, 0, 94]]],
-      "text": [["Slide a yellow half bush onto the axle."], ["Skyv en gul halv bøssing på akslingen."], ["Наденьте на ось жёлтую полувтулку."], ["Schiebe eine gelbe Halbbuchse auf die Achse."]]
+      "text": [["Slide a yellow half bush onto the axle, up to the red hub."], ["Skyv en gul halv bøssing på akslingen, helt inn til det røde navet."], ["Наденьте на ось жёлтую полувтулку до красной ступицы."], ["Schiebe eine gelbe Halbbuchse auf die Achse, bis an die rote Nabe."]]
     },
     {
       "id": "tyre-left",
