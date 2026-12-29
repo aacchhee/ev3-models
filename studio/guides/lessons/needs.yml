@@ -185,6 +185,7 @@ im-possible-too:
     - ["35 cm from the motor to A. For the infrared sensor use 25 cm to port 4.", "35 cm fra motoren til A. Bruk 25 cm fra den infrarøde sensoren til port 4.", "35 см от мотора к A. Для инфракрасного датчика возьмите 25 см до порта 4.", "35 cm vom Motor zu A. Für den Infrarotsensor nimm 25 cm zu Anschluss 4."]
     - ["The colours show the paths. Both cables are black.", "Fargene viser veien. Begge kablene er svarte.", "Цвета показывают путь. Оба кабеля чёрные.", "Die Farben zeigen den Verlauf. Beide Kabel sind schwarz."]
   details:
+    - ["If a ball with axle (2736) is loose in step 50, use a black pin with a ball (6628). Set 31313 has both.", "Sitter en kule med aksling (2736) løst i trinn 50, bruker du en svart pinne med kule (6628). Sett 31313 har begge.", "Если шарик с осью (2736) выпадает в шаге 50, возьмите чёрный штифт с шариком (6628). В наборе 31313 есть обе детали.", "Sitzt eine Kugel mit Achse (2736) in Schritt 50 locker, nimm einen schwarzen Stift mit Kugel (6628). Set 31313 enthält beide."]
     - ["Two extra 5-hole beams (32316) from these sets raise the EV3 one hole higher than in the original.", "To ekstra bjelker med 5 hull (32316) fra disse settene løfter EV3 ett hull høyere enn i originalen.", "Две дополнительные балки на 5 отверстий (32316) из этих наборов поднимают EV3 на одно отверстие выше, чем у автора.", "Zwei zusätzliche 5-Loch-Balken (32316) aus diesen Sets heben den EV3 ein Loch höher als im Original."]
 nxt-camp-bot:
   base:

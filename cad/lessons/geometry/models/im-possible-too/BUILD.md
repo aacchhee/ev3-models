@@ -34,7 +34,10 @@ Entwurf von Stu Nicholls · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 - 35 cm from the motor to A. For the infrared sensor use 25 cm to port 4.
 - The colours show the paths. Both cables are black.
 
-**Part details** · Two extra 5-hole beams (32316) from these sets raise the EV3 one hole higher than in the original.
+**Part details**
+
+- If a ball with axle (2736) is loose in step 50, use a black pin with a ball (6628). Set 31313 has both.
+- Two extra 5-hole beams (32316) from these sets raise the EV3 one hole higher than in the original.
 
 **Startsett**
 
@@ -60,7 +63,10 @@ Entwurf von Stu Nicholls · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 - 35 cm fra motoren til A. Bruk 25 cm fra den infrarøde sensoren til port 4.
 - Fargene viser veien. Begge kablene er svarte.
 
-**Mer om delene** · To ekstra bjelker med 5 hull (32316) fra disse settene løfter EV3 ett hull høyere enn i originalen.
+**Mer om delene**
+
+- Sitter en kule med aksling (2736) løst i trinn 50, bruker du en svart pinne med kule (6628). Sett 31313 har begge.
+- To ekstra bjelker med 5 hull (32316) fra disse settene løfter EV3 ett hull høyere enn i originalen.
 
 **Основные наборы**
 
@@ -86,7 +92,10 @@ Entwurf von Stu Nicholls · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 - 35 см от мотора к A. Для инфракрасного датчика возьмите 25 см до порта 4.
 - Цвета показывают путь. Оба кабеля чёрные.
 
-**Подробнее о деталях** · Две дополнительные балки на 5 отверстий (32316) из этих наборов поднимают EV3 на одно отверстие выше, чем у автора.
+**Подробнее о деталях**
+
+- Если шарик с осью (2736) выпадает в шаге 50, возьмите чёрный штифт с шариком (6628). В наборе 31313 есть обе детали.
+- Две дополнительные балки на 5 отверстий (32316) из этих наборов поднимают EV3 на одно отверстие выше, чем у автора.
 
 **Ausgangssets**
 
@@ -112,7 +121,10 @@ Entwurf von Stu Nicholls · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 - 35 cm vom Motor zu A. Für den Infrarotsensor nimm 25 cm zu Anschluss 4.
 - Die Farben zeigen den Verlauf. Beide Kabel sind schwarz.
 
-**Details zu den Teilen** · Zwei zusätzliche 5-Loch-Balken (32316) aus diesen Sets heben den EV3 ein Loch höher als im Original.
+**Details zu den Teilen**
+
+- Sitzt eine Kugel mit Achse (2736) in Schritt 50 locker, nimm einen schwarzen Stift mit Kugel (6628). Set 31313 enthält beide.
+- Zwei zusätzliche 5-Loch-Balken (32316) aus diesen Sets heben den EV3 ein Loch höher als im Original.
 
 ## Single-motor drive · Drift med én motor · Привод с одним мотором · Antrieb mit einem Motor
 
@@ -384,22 +396,22 @@ Page 7 of the author's guide.
 
 **EN**
 
-1. Slide a black 3-hole beam onto each outer axle by its inner end hole.
+1. Slide a black 3-hole beam onto each outer axle by its inner end hole, up to the grey beam.
 2. The beams point outwards.
 
 **NB**
 
-1. Skyv en svart bjelke med 3 hull inn på hver av de ytterste akslingene med det innerste endehullet.
+1. Skyv en svart bjelke med 3 hull inn på hver av de ytterste akslingene med det innerste endehullet, helt inn til den grå bjelken.
 2. Bjelkene peker utover.
 
 **RU**
 
-1. На каждую крайнюю ось наденьте чёрную балку на 3 отверстия её ближним к середине отверстием.
+1. На каждую крайнюю ось наденьте чёрную балку на 3 отверстия её ближним к середине отверстием вплотную к серой балке.
 2. Балки направлены наружу.
 
 **DE**
 
-1. Schiebe auf jede äußere Achse einen schwarzen 3-Loch-Balken mit dem inneren Endloch.
+1. Schiebe auf jede äußere Achse einen schwarzen 3-Loch-Balken mit dem inneren Endloch, bis an den grauen Balken.
 2. Die Balken zeigen nach außen.
 
 Page 8 of the author's guide.
@@ -448,22 +460,22 @@ Page 9 of the author's guide.
 
 **EN**
 
-1. Slide one grey 3-hole beam onto the three middle axles.
+1. Slide one grey 3-hole beam onto the three middle axles, up to the gears.
 2. Slide one onto each outer axle, again by its inner end hole.
 
 **NB**
 
-1. Skyv en grå bjelke med 3 hull inn på de tre akslingene i midten.
+1. Skyv en grå bjelke med 3 hull inn på de tre akslingene i midten, helt inn til tannhjulene.
 2. Skyv en på hver av de ytterste, igjen med det innerste endehullet.
 
 **RU**
 
-1. Наденьте серую балку на 3 отверстия на три средние оси.
+1. Наденьте серую балку на 3 отверстия на три средние оси вплотную к шестерням.
 2. На крайние оси наденьте ещё по одной, снова ближним к середине отверстием.
 
 **DE**
 
-1. Schiebe einen grauen 3-Loch-Balken auf die drei mittleren Achsen.
+1. Schiebe einen grauen 3-Loch-Balken auf die drei mittleren Achsen, bis an die Zahnräder.
 2. Schiebe auf jede äußere Achse noch einen, wieder mit dem inneren Endloch.
 
 Page 10 of the author's guide.
@@ -478,19 +490,19 @@ Page 10 of the author's guide.
 
 **EN**
 
-1. Slide a grey 7-hole beam onto all five axles.
+1. Slide a grey 7-hole beam onto all five axles, up to the 3-hole beams.
 
 **NB**
 
-1. Skyv en grå bjelke med 7 hull inn på alle fem akslingene.
+1. Skyv en grå bjelke med 7 hull inn på alle fem akslingene, helt inn til bjelkene med 3 hull.
 
 **RU**
 
-1. Наденьте серую балку на 7 отверстий на все пять осей.
+1. Наденьте серую балку на 7 отверстий на все пять осей вплотную к балкам на 3 отверстия.
 
 **DE**
 
-1. Schiebe einen grauen 7-Loch-Balken auf alle fünf Achsen.
+1. Schiebe einen grauen 7-Loch-Balken auf alle fünf Achsen, bis an die 3-Loch-Balken.
 
 Page 11 of the author's guide.
 
@@ -508,7 +520,7 @@ Page 11 of the author's guide.
 
 **NB**
 
-1. Skyv en grå bøssing helt inn til bjelken på hver lange aksling.
+1. Skyv en grå bøssing helt inn til bjelken på hver lang aksling.
 
 **RU**
 
@@ -530,19 +542,19 @@ Page 12 of the author's guide.
 
 **EN**
 
-1. Slide another grey 7-hole beam onto the four long axles.
+1. Slide another grey 7-hole beam onto the four long axles, up to the bushes.
 
 **NB**
 
-1. Skyv en ny grå bjelke med 7 hull inn på de fire lange akslingene.
+1. Skyv en ny grå bjelke med 7 hull inn på de fire lange akslingene, helt inn til bøssingene.
 
 **RU**
 
-1. Наденьте на четыре длинные оси ещё одну серую балку на 7 отверстий.
+1. Наденьте на четыре длинные оси ещё одну серую балку на 7 отверстий вплотную к втулкам.
 
 **DE**
 
-1. Schiebe noch einen grauen 7-Loch-Balken auf die vier langen Achsen.
+1. Schiebe noch einen grauen 7-Loch-Balken auf die vier langen Achsen, bis an die Buchsen.
 
 Page 13 of the author's guide.
 
@@ -556,23 +568,23 @@ Page 13 of the author's guide.
 
 **EN**
 
-1. Slide a grey 5-hole beam onto the two inner long axles with holes 2 and 4.
-2. Slide a black 3-hole beam onto each outer axle by its inner end hole.
+1. Slide a grey 5-hole beam onto the two inner long axles with holes 2 and 4, up to the 7-hole beam.
+2. Slide a black 3-hole beam onto each outer axle by its inner end hole, just as far.
 
 **NB**
 
-1. Skyv en grå bjelke med 5 hull inn på de to innerste lange akslingene med hull 2 og 4.
-2. Skyv en svart bjelke med 3 hull inn på hver av de ytterste akslingene med det innerste endehullet.
+1. Skyv en grå bjelke med 5 hull inn på de to innerste lange akslingene med hull 2 og 4, helt inn til bjelken med 7 hull.
+2. Skyv en svart bjelke med 3 hull inn på hver av de ytterste akslingene med det innerste endehullet, like langt inn.
 
 **RU**
 
-1. Наденьте серую балку на 5 отверстий отверстиями 2 и 4 на две внутренние длинные оси.
-2. На каждую крайнюю ось наденьте чёрную балку на 3 отверстия ближним к середине отверстием.
+1. Наденьте серую балку на 5 отверстий отверстиями 2 и 4 на две внутренние длинные оси вплотную к балке на 7 отверстий.
+2. На каждую крайнюю ось наденьте чёрную балку на 3 отверстия ближним к середине отверстием, так же глубоко.
 
 **DE**
 
-1. Schiebe einen grauen 5-Loch-Balken mit den Löchern 2 und 4 auf die beiden inneren langen Achsen.
-2. Schiebe auf jede äußere Achse einen schwarzen 3-Loch-Balken mit dem inneren Endloch.
+1. Schiebe einen grauen 5-Loch-Balken mit den Löchern 2 und 4 auf die beiden inneren langen Achsen, bis an den 7-Loch-Balken.
+2. Schiebe auf jede äußere Achse einen schwarzen 3-Loch-Balken mit dem inneren Endloch, genauso weit.
 
 Page 14 of the author's guide.
 
@@ -856,7 +868,7 @@ Page 21 of the author's guide.
 
 **NB**
 
-1. Bak skyver du en blå akselpinne ovenfra ned i krysshullet på hver røde kobling, med kryssenden først.
+1. Bak skyver du en blå akselpinne ovenfra ned i krysshullet på hver rød kobling, med kryssenden først.
 
 **RU**
 
@@ -937,7 +949,7 @@ Page 23 of the author's guide.
 **NB**
 
 1. Snu rammen, så de hvite bjelkene er øverst.
-2. Trykk den på de fire blå pinnene med hull 3 og det siste hullet på hver hvite bjelke.
+2. Trykk den på de fire blå pinnene med hull 3 og det siste hullet på hver hvit bjelke.
 3. Enden med fire ledige hull peker fremover, enden med tre mot motoren.
 
 **RU**
@@ -969,7 +981,7 @@ Page 23 of the author's guide.
 
 **NB**
 
-1. Tell fra forsiden av hver hvite bjelke.
+1. Tell fra forsiden av hver hvit bjelke.
 2. Skyv lange blå pinner inn i hull 2 og 14, kort ende først.
 
 **RU**
@@ -1536,25 +1548,25 @@ Page 41 of the author's guide.
 
 **EN**
 
-1. Hold the joint half in place and turn the foot over. Push an 8-tooth gear onto the axle that sticks out.
+1. Hold the joint half in place and turn the foot over. Push an 8-tooth gear onto the axle that sticks out, up to the black cross block.
 2. It is not in the centre. Its teeth mesh with the teeth inside the ring.
 3. Do this on both feet.
 
 **NB**
 
-1. Hold leddhalvdelen på plass og snu foten. Skyv et tannhjul med 8 tenner inn på akslingen som stikker ut.
+1. Hold leddhalvdelen på plass og snu foten. Skyv et tannhjul med 8 tenner inn på akslingen som stikker ut, helt inn til den svarte kryssblokken.
 2. Det sitter ikke i midten. Tennene griper inn i tennene på innsiden av ringen.
 3. Gjør dette på begge føttene.
 
 **RU**
 
-1. Придерживая половину шарнира, переверните стопу. Наденьте на выступающую ось шестерню на 8 зубьев.
+1. Придерживая половину шарнира, переверните стопу. Наденьте на выступающую ось шестерню на 8 зубьев вплотную к чёрному крестовому блоку.
 2. Она стоит не по центру. Её зубья входят в зацепление с зубьями внутри кольца.
 3. Сделайте так на обеих стопах.
 
 **DE**
 
-1. Halte die Gelenkhälfte fest und drehe den Fuß um. Stecke ein Zahnrad mit 8 Zähnen auf die Achse, die heraussteht.
+1. Halte die Gelenkhälfte fest und drehe den Fuß um. Stecke ein Zahnrad mit 8 Zähnen auf die Achse, die heraussteht, bis an den schwarzen Kreuzblock.
 2. Es sitzt nicht in der Mitte. Seine Zähne greifen in die Zähne im Ring.
 3. Mache das an beiden Füßen.
 
@@ -1573,25 +1585,25 @@ Page 41 of the author's guide.
 **EN**
 
 1. Take a grey 11-hole beam for a rear leg. Push a black ball into hole 4 and a black pin into hole 7.
-2. Is the ball loose? A black pin with a ball does the job too.
+2. Is the ball loose? A black pin with a ball (6628) does the job too.
 3. Make two of these.
 
 **NB**
 
 1. Ta en grå bjelke med 11 hull til et bakbein. Skyv en svart kule inn i hull 4 og en svart pinne inn i hull 7.
-2. Sitter kulen løst? En svart pinne med kule går også.
+2. Sitter kulen løst? En svart pinne med kule (6628) går også.
 3. Lag to slike.
 
 **RU**
 
 1. Возьмите серую балку на 11 отверстий для задней ноги. В отверстие 4 вставьте чёрный шарик, а в отверстие 7 чёрный штифт.
-2. Шарик выпадает? Подойдёт и чёрный штифт с шариком.
+2. Шарик выпадает? Подойдёт и чёрный штифт с шариком (6628).
 3. Соберите две такие детали.
 
 **DE**
 
 1. Nimm einen grauen 11-Loch-Balken für ein hinteres Bein. Stecke eine schwarze Kugel in Loch 4 und einen schwarzen Stift in Loch 7.
-2. Sitzt die Kugel locker? Ein schwarzer Stift mit Kugel geht auch.
+2. Sitzt die Kugel locker? Ein schwarzer Stift mit Kugel (6628) geht auch.
 3. Baue zwei davon.
 
 Page 30 of the author's guide.
@@ -1638,21 +1650,25 @@ Page 31 of the author's guide.
 
 1. Lay the robot upside down on its white beams.
 2. Push a light grey joint half onto each upright axle, ball end up.
+3. Stop after 8 mm: four holes of the axle stay visible above the black U-shaped beam.
 
 **NB**
 
 1. Legg roboten opp ned på de hvite bjelkene.
 2. Skyv en lysegrå leddhalvdel ned på hver av de loddrette akslingene, med kulen opp.
+3. Stopp etter 8 mm: Fire hull av akslingen er fortsatt synlige over den svarte U-formede bjelken.
 
 **RU**
 
 1. Положите робота вверх дном на белые балки.
 2. На каждую вертикальную ось наденьте светло-серую половину шарнира шариком вверх.
+3. Остановитесь через 8 мм: над чёрной П-образной балкой остаётся виден участок оси длиной в четыре отверстия.
 
 **DE**
 
 1. Lege den Roboter kopfüber auf seine weißen Balken.
 2. Stecke auf jede senkrechte Achse eine hellgraue Gelenkhälfte, die Kugel nach oben.
+3. Höre nach 8 mm auf: Über dem schwarzen U-Balken bleiben vier Löcher der Achse sichtbar.
 
 Page 42 of the author's guide.
 
@@ -1663,25 +1679,25 @@ Page 42 of the author's guide.
 **EN**
 
 1. Turn a foot upside down over the left axle, joint away from the motor.
-2. Slide the ball into the joint with both knobs in the slots.
+2. Slide the ball all the way into the joint, both knobs in the slots.
 3. Hold the foot through step 58.
 
 **NB**
 
 1. Snu foten over venstre aksling med leddet lengst fra motoren.
-2. Skyv kulen inn i leddet med begge knottene i sporene.
+2. Skyv kulen helt inn i leddet med begge knottene i sporene.
 3. Hold foten til og med trinn 58.
 
 **RU**
 
 1. Переверните стопу над левой осью, шарниром дальше от мотора.
-2. Вставьте шарик в шарнир так, чтобы оба выступа попали в пазы.
+2. Вставьте шарик в шарнир до упора, чтобы оба выступа попали в пазы.
 3. Придерживайте стопу до шага 58 включительно.
 
 **DE**
 
 1. Drehe den Fuß über der linken Achse um, das Gelenk vom Motor weg.
-2. Schiebe die Kugel ins Gelenk, beide Zapfen in die Schlitze.
+2. Schiebe die Kugel ganz ins Gelenk, beide Zapfen in die Schlitze.
 3. Halte den Fuß bis einschließlich Schritt 58 fest.
 
 Page 43 of the author's guide.
@@ -1697,22 +1713,22 @@ Page 43 of the author's guide.
 **EN**
 
 1. At the back, slide a rear leg onto the long axle and the beige pin. The end nearer the ball goes on the axle. Ball and wheel point inwards.
-2. Push a grey bush and a yellow half bush onto the axle.
+2. Push a grey bush and a yellow half bush onto the axle, up to the leg.
 
 **NB**
 
 1. Skyv et bakbein inn på den lange akslingen og den beige pinnen bak. Enden nærmest kulen skal på akslingen. Kulen og hjulet peker innover.
-2. Skyv en grå bøssing og en gul halvbøssing inn på akslingen.
+2. Skyv en grå bøssing og en gul halvbøssing inn på akslingen, helt inn til beinet.
 
 **RU**
 
 1. Сзади наденьте заднюю ногу на длинную ось и бежевый штифт. На ось идёт тот конец, который ближе к шарику. Шарик и колесо смотрят внутрь.
-2. Наденьте на ось серую втулку и жёлтую полувтулку.
+2. Наденьте на ось вплотную к ноге серую втулку и жёлтую полувтулку.
 
 **DE**
 
 1. Schiebe hinten ein hinteres Bein auf die lange Achse und den beigen Stift. Auf die Achse kommt das Ende, das näher an der Kugel ist. Kugel und Rad zeigen nach innen.
-2. Stecke eine graue Buchse und eine gelbe Halbbuchse auf die Achse.
+2. Stecke eine graue Buchse und eine gelbe Halbbuchse bis an das Bein auf die Achse.
 
 Page 43 of the author's guide.
 
@@ -1727,22 +1743,26 @@ Page 43 of the author's guide.
 **EN**
 
 1. Slide a grey 11-hole beam onto the front end of the axle and the front beige pin. This is the front leg.
-2. Push a grey bush and a yellow half bush onto the axle here too.
+2. Push a grey bush and a yellow half bush onto the axle here too, up to the leg.
+3. Check the joint on the axle: the ball must sit all the way inside the dark grey half. If not, slide the light grey half towards the foot.
 
 **NB**
 
 1. Skyv en grå bjelke med 11 hull inn på den fremre enden av akslingen og den fremre beige pinnen. Dette er frambeinet.
-2. Skyv en grå bøssing og en gul halvbøssing inn på akslingen her også.
+2. Skyv en grå bøssing og en gul halvbøssing inn på akslingen her også, helt inn til beinet.
+3. Sjekk leddet på akslingen: Kulen skal ligge helt inne i den mørkegrå halvdelen. Hvis ikke, skyver du den lysegrå halvdelen mot foten.
 
 **RU**
 
 1. Спереди наденьте на ось и на передний бежевый штифт серую балку на 11 отверстий. Это передняя нога.
-2. Здесь тоже наденьте на ось серую втулку и жёлтую полувтулку.
+2. Здесь тоже наденьте на ось вплотную к ноге серую втулку и жёлтую полувтулку.
+3. Проверьте шарнир на оси: шарик должен целиком сидеть в тёмно-серой половине. Если нет, сдвиньте светло-серую половину к стопе.
 
 **DE**
 
 1. Schiebe einen grauen 11-Loch-Balken auf das vordere Ende der Achse und den vorderen beigen Stift. Das ist das vordere Bein.
-2. Stecke auch hier eine graue Buchse und eine gelbe Halbbuchse auf die Achse.
+2. Stecke auch hier eine graue Buchse und eine gelbe Halbbuchse bis an das Bein auf die Achse.
+3. Prüfe das Gelenk auf der Achse: Die Kugel muss ganz in der dunkelgrauen Hälfte sitzen. Wenn nicht, schiebe die hellgraue Hälfte zum Fuß.
 
 Page 43 of the author's guide.
 
@@ -1788,21 +1808,25 @@ Page 44 of the author's guide.
 
 1. Add the second rear leg, a grey bush and a yellow half bush.
 2. Slide the end nearest the ball onto the axle. The ball and wheel face inward.
+3. Check this joint too, as in step 55.
 
 **NB**
 
 1. Sett på det andre bakbeinet, en grå bøssing og en gul halvbøssing.
 2. Også her skal enden nærmest kulen på akslingen. Kulen og hjulet peker innover.
+3. Sjekk dette leddet også, som i trinn 55.
 
 **RU**
 
 1. Наденьте вторую заднюю ногу, серую втулку и жёлтую полувтулку.
 2. И здесь на ось идёт конец, который ближе к шарику. Шарик и колесо смотрят внутрь.
+3. Проверьте и этот шарнир, как в шаге 55.
 
 **DE**
 
 1. Setze das zweite hintere Bein, eine graue Buchse und eine gelbe Halbbuchse auf.
 2. Auch hier kommt das Ende auf die Achse, das näher an der Kugel ist. Kugel und Rad zeigen nach innen.
+3. Prüfe auch dieses Gelenk wie in Schritt 55.
 
 Page 44 of the author's guide.
 
@@ -1853,25 +1877,25 @@ Page 44 of the author's guide.
 **EN**
 
 1. The robot needs two equal bars. Build them side by side: do every step twice.
-2. Push a grey 3L axle into the end of a straight black connector.
+2. Push the end of a straight black connector onto a grey 3L axle.
 3. The connector is marked with a 2.
 
 **NB**
 
 1. Roboten trenger to like stenger. Bygg dem ved siden av hverandre: Gjør hvert trinn to ganger.
-2. Skyv en grå 3L-aksling inn i enden av en rett svart kobling.
+2. Skyv enden av en rett svart kobling inn på en grå 3L-aksling.
 3. Koblingen er merket med tallet 2.
 
 **RU**
 
 1. Роботу нужны две одинаковые планки. Собирайте их рядом: каждый шаг делайте дважды.
-2. Вставьте серую ось 3L в конец прямого чёрного соединителя.
+2. Наденьте прямой чёрный соединитель концом на серую ось 3L.
 3. На нём стоит цифра 2.
 
 **DE**
 
 1. Der Roboter braucht zwei gleiche Stangen. Baue sie nebeneinander: Mache jeden Schritt zweimal.
-2. Schiebe eine graue 3L-Achse in das Ende eines geraden schwarzen Verbinders.
+2. Schiebe einen geraden schwarzen Verbinder mit dem Ende auf eine graue 3L-Achse.
 3. Auf ihm steht eine 2.
 
 Page 45 of the author's guide.
@@ -1886,25 +1910,25 @@ Page 45 of the author's guide.
 
 **EN**
 
-1. Slide the black pin with a hole across onto the axle.
+1. Slide the black pin with a hole across onto the axle, up to the straight connector.
 2. Turn it so that it points the same way as the round hole in the straight connector.
 3. Do this on both bars.
 
 **NB**
 
-1. Skyv den svarte pinnen med tverrhull inn på akslingen.
+1. Skyv den svarte pinnen med tverrhull inn på akslingen, helt inn til den rette koblingen.
 2. Vri den slik at den peker samme vei som det runde hullet i den rette koblingen.
 3. Gjør dette på begge stengene.
 
 **RU**
 
-1. Наденьте на ось чёрный штифт с поперечным отверстием.
+1. Наденьте на ось чёрный штифт с поперечным отверстием вплотную к прямому соединителю.
 2. Поверните его так, чтобы он смотрел туда же, куда круглое отверстие прямого соединителя.
 3. Сделайте так на обеих планках.
 
 **DE**
 
-1. Schiebe den schwarzen Stift mit Querloch auf die Achse.
+1. Schiebe den schwarzen Stift mit Querloch auf die Achse, bis an den geraden Verbinder.
 2. Drehe ihn so, dass er in dieselbe Richtung zeigt wie das runde Loch im geraden Verbinder.
 3. Mache das an beiden Stangen.
 
@@ -2368,25 +2392,21 @@ Page 57 of the author's guide.
 
 1. Slide the black 11-hole beam onto the blue pins with holes 3 and 9, also from the side.
 2. Its ends lie between the ball and the small wheel of each outer rear leg.
-3. They stop the leg when the robot leans.
 
 **NB**
 
 1. Skyv den svarte bjelken med 11 hull på de blå pinnene med hull 3 og 9, også fra siden.
 2. Endene ligger mellom kulen og det lille hjulet på hvert ytre bakbein.
-3. De stopper beinet når roboten lener seg.
 
 **RU**
 
 1. Наденьте на синие штифты чёрную балку на 11 отверстий отверстиями 3 и 9, тоже сбоку.
 2. Её концы находятся между шариком и маленьким колесом каждой наружной задней ноги.
-3. Они останавливают ногу, когда робот наклоняется.
 
 **DE**
 
 1. Schiebe den schwarzen 11-Loch-Balken mit den Löchern 3 und 9 auf die blauen Stifte, auch von der Seite.
 2. Seine Enden liegen zwischen der Kugel und dem kleinen Rad jedes äußeren hinteren Beins.
-3. Sie stoppen das Bein, wenn sich der Roboter neigt.
 
 Page 58 of the author's guide.
 
@@ -2514,7 +2534,7 @@ Page 26 of the author's guide.
 
 **NB**
 
-1. Skyv en blå akselpinne inn i hver røde vinkelkobling, med kryssenden først.
+1. Skyv en blå akselpinne inn i hver rød vinkelkobling, med kryssenden først.
 
 **RU**
 

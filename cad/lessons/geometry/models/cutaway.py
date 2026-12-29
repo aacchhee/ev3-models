@@ -18,6 +18,7 @@ def cutaway(library, parts, detail):
     'axis' names the inserted part, 'show' the surrounding parts, from back
     to front. The arm of the section plane runs along local X of the shaft.
     'width' is the transverse span, 'overhang' the space past either end, in LDU.
+    'window' frames only a stretch along the shaft, measured from its centre.
     """
     import open3d as o3d
 
@@ -31,7 +32,7 @@ def cutaway(library, parts, detail):
         raise ValueError("View the cutaway perpendicular to the shaft")
     down = unit(np.cross(axis, eye))
     eye = np.cross(down, axis)
-    low, high = library.pin_axis(name + ".dat")[:, 0]
+    low, high = detail.get("window") or library.pin_axis(name + ".dat")[:, 0]
     span = high - low + detail.get("overhang", 20) * 2
     height = detail.get("width", 64)
     scale = min(540 / span, 330 / height)

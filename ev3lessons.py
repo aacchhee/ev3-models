@@ -634,7 +634,7 @@ class Porter(Mechanism):
 
 
 class ImPossibleToo(Mechanism):
-    """The first 120 degrees each way only lean the robot over. The rest swings the lifted foot."""
+    """The gears in the feet divide by three, so both soles turn 80 degrees and back."""
 
     @command
     def advance_crank(self):
