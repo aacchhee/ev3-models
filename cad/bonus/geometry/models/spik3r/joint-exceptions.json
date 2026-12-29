@@ -1,0 +1,56 @@
+[
+  {
+    "model": "spik3r/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      202,
+      201
+    ],
+    "reason": "LEGO PDF page 47, middle-leg substep 6, shows the blue 43093 through the transverse round eye of the first middle leg's 87082. The solid-axis approximation of the grey connector spans its hollow eye."
+  },
+  {
+    "model": "spik3r/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      219,
+      218
+    ],
+    "reason": "LEGO PDF page 51, middle-leg substep 6, shows the blue 43093 through the transverse round eye of the second middle leg's 87082. The solid-axis approximation of the grey connector spans its hollow eye."
+  },
+  {
+    "model": "spik3r/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      240,
+      239
+    ],
+    "reason": "LEGO PDF page 56, printed step 28, substep 2, shows the blue 43093 through the transverse round eye of the first of four outer 87082 connectors. The flagged axis spans the hollow eye."
+  },
+  {
+    "model": "spik3r/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      249,
+      248
+    ],
+    "reason": "LEGO PDF page 56, printed step 28, substep 2, repeats the same through-eye 43093 seating on the second outer leg. The flagged 87082 axis spans the hollow eye."
+  },
+  {
+    "model": "spik3r/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      258,
+      257
+    ],
+    "reason": "LEGO PDF page 56, printed step 28, substep 2, repeats the through-eye 43093 seating on the third outer leg. The flagged 87082 axis spans the hollow eye."
+  },
+  {
+    "model": "spik3r/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      267,
+      266
+    ],
+    "reason": "LEGO PDF page 56, printed step 28, substep 2, repeats the through-eye 43093 seating on the fourth outer leg. The flagged 87082 axis spans the hollow eye."
+  }
+]
