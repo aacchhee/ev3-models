@@ -601,6 +601,8 @@ html:not(.side) #drawings .lead{order:-1}
   .side #sure summary{height:2rem}
   :root #workshop{margin-top:0;padding-top:0}
   html:not(.side) #drawings>.lead{margin-top:0}
+  #drawings .lead.paged{gap:0}
+  #drawings .lead.paged>b{display:none}
 }
 /* On an upright phone the drawing takes the whole width, and a tall one the height that is free. */
 @media(max-width:580px) and (orientation:portrait){
@@ -608,11 +610,18 @@ html:not(.side) #drawings .lead{order:-1}
   #workshop{padding-inline:.4rem}
   #drawings .lead{padding-inline:0}
   html:not(.side) #drawings .lead .plate{height:auto;min-height:10rem;max-height:var(--lead)}
+  #drawings .lead.paged{gap:0}
+  #drawings .lead.paged>b{display:none}
 }
 /* Step numbers, part boxes and cut-aways are printed into the corners of drawings, so the label stands above. */
 #drawings .lead{grid-template-rows:auto 1fr;gap:.18rem}
 #drawings .lead>b{margin-inline:.15rem}
 .side #drawings>.lead{align-self:start}
+/* Some pages of a photo guide have a drawing of ours in their place. An upright tablet gives the other pages the
+   same height, so the box keeps its size. Phones keep these pages without a label line. */
+@media(min-width:581px){
+  html:not(.wide) #drawings .lead.paged img{height:var(--lead)}
+}
 /* A missing picture. */
 .missing{display:grid;place-items:center;min-height:8rem;padding:1rem;text-align:center;color:#435b79}
 
