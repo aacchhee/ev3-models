@@ -204,6 +204,8 @@ nxtbot:
     - ["1 small grey wheel (42610)", "1 lite grått hjul (42610)", "1 маленькое серое колесо (42610)", "1 kleines graues Rad (42610)"]
   fit:
     - ["Large EV3 motors and wider wheels do not fit.", "Store EV3-motorer og bredere hjul passer ikke.", "Большие моторы EV3 и более широкие колёса не подходят.", "Große EV3-Motoren und breitere Räder passen nicht."]
+  cables:
+    - ["Leave earlier cables plugged in, even where a drawing leaves them out.", "La kablene du har koblet til før, stå i, også når tegningen ikke viser dem.", "Не отключайте уже подключённые кабели, даже если их нет на рисунке.", "Lass schon angeschlossene Kabel stecken, auch wenn eine Zeichnung sie weglässt."]
   code:
     - ["Use the EV3 brick. Count the stripes also uses an EV3 colour sensor. Their fit is calculated only.", "Bruk EV3-klossen. Tell stripene bruker også en EV3-fargesensor. Vi har bare beregnet at begge passer.", "Используйте блок EV3. Для задания «Посчитайте полоски» нужен и датчик цвета EV3. Совместимость проверена только расчётом.", "Verwende den EV3-Stein. Für „Streifen zählen“ brauchst du auch einen EV3-Farbsensor. Die Passform ist nur rechnerisch geprüft."]
   details:
