@@ -16,7 +16,7 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **466** × LDraw · ID : [Colour / Farge / Цвет / Farbe](https://library.ldraw.org/colours)
 
-## 1 / 150
+## 1 / 159
 
 [PDF 2](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=2) · 1 × `32184:4` · 3 × `43093:1` · 1 × `99455:15`
 
@@ -30,7 +30,7 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 ![KRAZ3 · 1](steps/kraz3-01.png)
 
-## 2 / 150
+## 2 / 159
 
 [PDF 3](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=3) · 1 × `32184:4` · 3 × `43093:1`
 
@@ -46,7 +46,7 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 ![KRAZ3 · 2a](steps/kraz3-02a.png)
 
-## 3 / 150
+## 3 / 159
 
 [PDF 4](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=4) · 1 × `32184:4` · 1 × `95658:15` · 1 × `99008:19`
 
@@ -62,7 +62,7 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 ![KRAZ3 · 3a](steps/kraz3-03a.png)
 
-## 4 / 150
+## 4 / 159
 
 [PDF 5](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=5) · 2 × `2780:0` · 1 × `32184:4`
 
@@ -76,7 +76,7 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 ![KRAZ3 · 4](steps/kraz3-04.png)
 
-## 5 / 150
+## 5 / 159
 
 [PDF 6](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=6) · 1 × `32054:4` · 1 × `42003:4` · 2 × `43093:1`
 
@@ -92,23 +92,23 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 ![KRAZ3 · 5a](steps/kraz3-05a.png)
 
-## 6 / 150
+## 6 / 159
 
 [PDF 7–8](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=7)
 
-**EN** · Press the medium motor and the left motor together. The two blue pins between them go into the round holes opposite. The long red block stays tipped forward for now.
+**EN** · Press the medium motor and the left motor together. The two blue pins between them go into the round holes opposite. Keep the red block tilted forward until step 55.
 
-**NB** · Trykk den mellomstore motoren og den venstre motoren sammen. De to blå pinnene mellom dem går inn i de runde hullene rett overfor. Den lange røde klossen blir liggende forover foreløpig.
+**NB** · Trykk den mellomstore motoren og den venstre motoren sammen. De to blå pinnene mellom dem går inn i de runde hullene rett overfor. La den røde klossen helle fremover til trinn 55.
 
-**RU** · Прижмите друг к другу средний и левый моторы. Два синих штифта между ними входят в круглые отверстия напротив. Длинный красный блок пока остаётся наклонённым вперёд.
+**RU** · Прижмите друг к другу средний и левый моторы. Два синих штифта между ними входят в круглые отверстия напротив. Оставьте красный блок наклонённым вперёд до шага 55.
 
-**DE** · Drücke den mittleren und den linken Motor zusammen. Die zwei blauen Stifte dazwischen gehen in die runden Löcher gegenüber. Der lange rote Block bleibt vorerst nach vorn gekippt.
+**DE** · Drücke den mittleren und den linken Motor zusammen. Die zwei blauen Stifte dazwischen gehen in die runden Löcher gegenüber. Lass den roten Block bis Schritt 55 nach vorne gekippt.
 
 ![KRAZ3 · 6](steps/kraz3-06.png)
 
 ![KRAZ3 · 6a](steps/kraz3-06a.png)
 
-## 7 / 150
+## 7 / 159
 
 [PDF 9](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=9) · 1 × `32184:4` · 1 × `95658:15` · 1 × `99008:19`
 
@@ -124,7 +124,7 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 ![KRAZ3 · 7a](steps/kraz3-07a.png)
 
-## 8 / 150
+## 8 / 159
 
 [PDF 10](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=10) · 2 × `2780:0` · 1 × `32184:4`
 
@@ -138,7 +138,7 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 ![KRAZ3 · 8](steps/kraz3-08.png)
 
-## 9 / 150
+## 9 / 159
 
 [PDF 11](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=11) · 1 × `32054:4` · 1 × `42003:4` · 2 × `43093:1`
 
@@ -154,23 +154,23 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 ![KRAZ3 · 9a](steps/kraz3-09a.png)
 
-## 10 / 150
+## 10 / 159
 
 [PDF 12–13](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=12)
 
-**EN** · Press the right motor onto the medium motor. The heads of the two red stop pins face each other in the middle. All four black pins point backwards.
+**EN** · Press the right motor onto the medium motor. The heads of the two red stop pins face each other in the middle. Keep both long red blocks tilted forward until step 55.
 
-**NB** · Trykk den høyre motoren på den mellomstore motoren. Hodene på de to røde stoppepinnene vender mot hverandre i midten. Alle fire svarte pinnene peker bakover.
+**NB** · Trykk den høyre motoren på den mellomstore motoren. Hodene på de to røde stoppepinnene vender mot hverandre i midten. La begge de lange røde klossene helle fremover til trinn 55.
 
-**RU** · Прижмите правый мотор к среднему. Упоры двух красных штифтов смотрят друг на друга в середине. Все четыре чёрных штифта направлены назад.
+**RU** · Прижмите правый мотор к среднему. Упоры двух красных штифтов смотрят друг на друга в середине. Оставьте оба длинных красных блока наклонёнными вперёд до шага 55.
 
-**DE** · Drücke den rechten Motor an den mittleren Motor. Die Köpfe der zwei roten Anschlagstifte zeigen in der Mitte zueinander. Alle vier schwarzen Stifte zeigen nach hinten.
+**DE** · Drücke den rechten Motor an den mittleren Motor. Die Köpfe der zwei roten Anschlagstifte zeigen in der Mitte zueinander. Lass beide langen roten Blöcke bis Schritt 55 nach vorne gekippt.
 
 ![KRAZ3 · 10](steps/kraz3-10.png)
 
 ![KRAZ3 · 10a](steps/kraz3-10a.png)
 
-## 11 / 150
+## 11 / 159
 
 [PDF 14](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=14) · 4 × `2780:0` · 1 × `32525:4` · 1 × `6558:1`
 
@@ -184,7 +184,7 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 ![KRAZ3 · 11](steps/kraz3-11.png)
 
-## 12 / 150
+## 12 / 159
 
 [PDF 15](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=15) · 2 × `32523:0` · 1 × `32526:0`
 
@@ -198,7 +198,7 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 ![KRAZ3 · 12](steps/kraz3-12.png)
 
-## 13 / 150
+## 13 / 159
 
 [PDF 16](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=16) · 1 × `2780:0` · 2 × `6558:1`
 
@@ -214,7 +214,7 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 ![KRAZ3 · 13a](steps/kraz3-13a.png)
 
-## 14 / 150
+## 14 / 159
 
 [PDF 17](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=17) · 1 × `32523:0` · 1 × `32524:0`
 
@@ -228,7 +228,7 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 ![KRAZ3 · 14](steps/kraz3-14.png)
 
-## 15 / 150
+## 15 / 159
 
 [PDF 18](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=18) · 1 × `32140:0` · 2 × `6558:1`
 
@@ -242,7 +242,7 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 ![KRAZ3 · 15](steps/kraz3-15.png)
 
-## 16 / 150
+## 16 / 159
 
 [PDF 19](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=19) · 1 × `3706:0` · 1 × `55013:72` · 1 × `87083:72`
 
@@ -258,21 +258,37 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 ![KRAZ3 · 16a](steps/kraz3-16a.png)
 
-## 17 / 150
+## 17 / 159
 
-[PDF 20](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=20) · 1 × `2815:0` · 1 × `3673:71` · 1 × `4185a:71` · 2 × `56145:0`
+[PDF 20](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=20) · 1 × `2815:0` · 1 × `4185a:71` · 2 × `56145:0`
 
-**EN** · Turn the frame and stretch the ring over the grey wheel. Slide the black rims on below and the grey wheel above. Push the grey pin in from outside at the top.
+**EN** · Stretch the ring over the grey wheel. Slide both black rims on with the deep recess facing the red rail. Slide the grey wheel onto the upper axle.
 
-**NB** · Snu rammen og trekk ringen over det grå hjulet. Skyv på de svarte felgene nederst og det grå hjulet øverst. Sett inn den grå pinnen utenfra i øverste hull.
+**NB** · Tre ringen rundt det grå hjulet. Skyv på begge svarte felger med den dype siden mot den røde bjelken. Skyv det grå hjulet på den øvre akselen.
 
-**RU** · Переверните раму и натяните кольцо на серое колесо. Наденьте чёрные обода внизу, серое колесо вверху. Вставьте серый штифт снаружи в верхнее отверстие.
+**RU** · Натяните кольцо на серое колесо. Наденьте оба чёрных обода глубоким углублением к красной балке. Наденьте серое колесо на верхнюю ось.
 
-**DE** · Drehe den Rahmen und ziehe den Ring über das graue Rad. Schiebe unten die schwarzen Felgen auf und oben das graue Rad. Stecke den grauen Stift oben von außen ein.
+**DE** · Spanne den Ring um das graue Rad. Schiebe beide schwarzen Felgen mit der tiefen Mulde zum roten Balken auf. Schiebe das graue Rad auf die obere Achse.
 
 ![KRAZ3 · 17](steps/kraz3-17.png)
 
-## 18 / 150
+![KRAZ3 · 17a](steps/kraz3-17a.png)
+
+## 18 / 159
+
+[PDF 20](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=20) · 1 × `3673:71`
+
+**EN** · Push the grey pin into the top hole from outside.
+
+**NB** · Skyv den grå pinnen inn i det øverste hullet fra utsiden.
+
+**RU** · Вставьте серый штифт снаружи в верхнее отверстие.
+
+**DE** · Drücke den grauen Stift von außen ins oberste Loch.
+
+![KRAZ3 · 18](steps/kraz3-18.png)
+
+## 19 / 159
 
 [PDF 21](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=21) · 3 × `32123a:14`
 
@@ -284,11 +300,11 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Schiebe auf jede Achse eine gelbe Halbbuchse bis an das Rad.
 
-![KRAZ3 · 18](steps/kraz3-18.png)
+![KRAZ3 · 19](steps/kraz3-19.png)
 
-![KRAZ3 · 18a](steps/kraz3-18a.png)
+![KRAZ3 · 19a](steps/kraz3-19a.png)
 
-## 19 / 150
+## 20 / 159
 
 [PDF 22](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=22) · 2 × `2780:0` · 1 × `32525:4`
 
@@ -300,11 +316,11 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Schiebe den zweiten roten 11L-Träger auf die zwei unteren Achsen und die zwei langen blauen Stifte. Stecke schwarze Stifte in Loch 1 und 3, beiderseits der hinteren Achse.
 
-![KRAZ3 · 19](steps/kraz3-19.png)
+![KRAZ3 · 20](steps/kraz3-20.png)
 
-## 20 / 150
+## 21 / 159
 
-[PDF 23–24](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=23) · 1 × `32009:0` · 1 × `3713:4` · 1 × `41239:0`
+[PDF 23](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=23) · 1 × `32009:0` · 1 × `3713:4` · 1 × `41239:0`
 
 **EN** · Slide a double-bent beam onto the rear axle, the black pins and the long blue pins. Its short arm points up at the rear. Slide the 13L beam with hole 5 onto the upper axle and lock it with a red bush.
 
@@ -314,27 +330,27 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Schiebe einen doppelt gebogenen Träger auf die hintere Achse, die schwarzen und die langen blauen Stifte. Sein kurzer Arm zeigt hinten nach oben. Schiebe den 13L-Träger mit Loch 5 auf die obere Achse und sichere ihn mit einer roten Buchse.
 
-![KRAZ3 · 20](steps/kraz3-20.png)
-
-## 21 / 150
-
-[PDF 24](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=24) · 2 × `2780:0` · 1 × `32009:0` · 1 × `43093:1`
-
-**EN** · Push the blue pin into the short arm, cross end first. Fit the black pins beside it and in hole 2 of the long arm. Attach the beam at the front, long arm up.
-
-**NB** · Sett den blå pinnen i den korte armen med kryssenden først. Sett svarte pinner ved siden av og i hull 2 i den lange armen. Fest bjelken foran med den lange armen opp.
-
-**RU** · Вставьте синий штифт в короткое плечо крестовым концом. Чёрные штифты вставьте рядом с ним и в отверстие 2 длинного плеча. Закрепите балку спереди длинным плечом вверх.
-
-**DE** · Schiebe den blauen Stift mit dem Kreuzende zuerst in den kurzen Arm. Stecke schwarze Stifte daneben und in Loch 2 des langen Arms. Befestige den Träger vorn, langer Arm nach oben.
-
 ![KRAZ3 · 21](steps/kraz3-21.png)
 
-![KRAZ3 · 21a](steps/kraz3-21a.png)
+## 22 / 159
 
-![KRAZ3 · 21b](steps/kraz3-21b.png)
+[PDF 23](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=23) · 2 × `2780:0` · 1 × `32009:0` · 1 × `43093:1`
 
-## 22 / 150
+**EN** · Push the blue pin into the short arm, cross end first. Fit black pins beside it and in the second round hole below the top cross (position 3). Attach the beam at the front, long arm up.
+
+**NB** · Sett den blå pinnen i den korte armen med kryssenden først. Sett svarte pinner ved siden av den og i det andre runde hullet under krysset øverst (plass 3). Fest bjelken foran med den lange armen opp.
+
+**RU** · Вставьте синий штифт в короткое плечо крестовым концом. Вставьте чёрные штифты рядом с ним и во второе круглое отверстие под верхней крестовиной (позиция 3). Закрепите балку спереди длинным плечом вверх.
+
+**DE** · Schiebe den blauen Stift mit dem Kreuzende zuerst in den kurzen Arm. Stecke schwarze Stifte daneben und ins zweite runde Loch unter dem oberen Kreuz (Position 3). Befestige den Träger vorn, langer Arm nach oben.
+
+![KRAZ3 · 22](steps/kraz3-22.png)
+
+![KRAZ3 · 22a](steps/kraz3-22a.png)
+
+![KRAZ3 · 22b](steps/kraz3-22b.png)
+
+## 23 / 159
 
 [PDF 24–25](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=24) · 4 × `2780:0` · 1 × `32526:0`
 
@@ -346,9 +362,9 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Stecke schwarze Stifte in Loch 2 und 4 des 13L-Trägers. Drücke den zweiten 3×5-Winkelträger darauf, langer Arm hinten nach oben. Stecke zwei schwarze Stifte in Loch 2 und 4 dieses Arms, von oben gezählt.
 
-![KRAZ3 · 22](steps/kraz3-22.png)
+![KRAZ3 · 23](steps/kraz3-23.png)
 
-## 23 / 150
+## 24 / 159
 
 [PDF 26](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=26) · 25 × `53992k01:256` · 11 × `53992k02:256`
 
@@ -360,9 +376,9 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Drehe den Rahmen um. Ziehe das Gummiband über den äußeren roten Träger und lege es um die zwei Felgen und das obere Rad. Drehe die Räder von Hand, das Band muss mitlaufen.
 
-![KRAZ3 · 23](steps/kraz3-23.png)
+![KRAZ3 · 24](steps/kraz3-24.png)
 
-## 24 / 150
+## 25 / 159
 
 [PDF 27](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=27) · 1 × `42610:71` · 1 × `50951:0`
 
@@ -374,29 +390,29 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Ziehe den kleinen Reifen auf das kleine graue Rad. Drücke das Rad auf den grauen Stift oben.
 
-![KRAZ3 · 24](steps/kraz3-24.png)
-
-![KRAZ3 · 24a](steps/kraz3-24a.png)
-
-## 25 / 150
-
-[PDF 28](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=28)
-
-**EN** · Push the finished track straight onto the left motor. The 8L axle goes through the red hub, the two black pins at the top go into the motor.
-
-**NB** · Skyv det ferdige beltet rett inn på den venstre motoren. 8L-akselen går gjennom det røde navet, og de to svarte pinnene øverst går inn i motoren.
-
-**RU** · Наденьте готовую гусеницу прямо на левый мотор. Ось 8L проходит через красную ступицу, два чёрных штифта сверху входят в мотор.
-
-**DE** · Schiebe die fertige Kette gerade an den linken Motor. Die 8L-Achse geht durch die rote Nabe, die zwei schwarzen Stifte oben gehen in den Motor.
-
 ![KRAZ3 · 25](steps/kraz3-25.png)
 
 ![KRAZ3 · 25a](steps/kraz3-25a.png)
 
-![KRAZ3 · 25b](steps/kraz3-25b.png)
+## 26 / 159
 
-## 26 / 150
+[PDF 28](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=28)
+
+**EN** · Press the track onto the motor until the rails meet their stops. Guide the 8L axle into the red hub, the tan tip into its cross and both black pins into the motor.
+
+**NB** · Trykk beltet på motoren til bjelkene møter stoppene. Før 8L-akselen inn i det røde navet, den beige spissen inn i krysshullet og begge svarte pinner inn i motoren.
+
+**RU** · Прижмите гусеницу к мотору до упора балок. Направьте ось 8L в красную ступицу, бежевый конец в крестовое отверстие, оба чёрных штифта в мотор.
+
+**DE** · Drücke die Kette auf den Motor, bis die Balken anschlagen. Führe die 8L-Achse in die rote Nabe, die beige Spitze ins Kreuzloch und beide schwarzen Stifte in den Motor.
+
+![KRAZ3 · 26](steps/kraz3-26.png)
+
+![KRAZ3 · 26a](steps/kraz3-26a.png)
+
+![KRAZ3 · 26b](steps/kraz3-26b.png)
+
+## 27 / 159
 
 [PDF 29](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=29) · 1 × `87083:72`
 
@@ -408,11 +424,11 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Schiebe eine 4L-Achse mit Anschlag von außen durch den hinteren gebogenen Träger, beide roten Doppelblöcke und die Motorlasche. Der Anschlag liegt am Träger an.
 
-![KRAZ3 · 26](steps/kraz3-26.png)
+![KRAZ3 · 27](steps/kraz3-27.png)
 
-![KRAZ3 · 26a](steps/kraz3-26a.png)
+![KRAZ3 · 27a](steps/kraz3-27a.png)
 
-## 27 / 150
+## 28 / 159
 
 [PDF 30](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=30) · 4 × `2780:0` · 1 × `32525:4` · 1 × `6558:1`
 
@@ -424,9 +440,9 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Baue die rechte Kette spiegelverkehrt auf dem Tisch und zähle von hinten. Stecke schwarze Stifte in Loch 1, 3, 5 und 10. Stecke den blauen mit dem kurzen Ende zuerst in Loch 7.
 
-![KRAZ3 · 27](steps/kraz3-27.png)
+![KRAZ3 · 28](steps/kraz3-28.png)
 
-## 28 / 150
+## 29 / 159
 
 [PDF 31](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=31) · 2 × `32523:0` · 1 × `32526:0`
 
@@ -438,11 +454,11 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Drücke einen 3L-Träger auf die zwei hinteren Stifte und einen auf den vorderen Stift. Der vordere steht ein Loch über. Stelle den 3×5-Winkelträger dazwischen auf den schwarzen Stift in Loch 5 und den blauen Stift, langer Arm nach oben.
 
-![KRAZ3 · 28](steps/kraz3-28.png)
+![KRAZ3 · 29](steps/kraz3-29.png)
 
-![KRAZ3 · 28a](steps/kraz3-28a.png)
+![KRAZ3 · 29a](steps/kraz3-29a.png)
 
-## 29 / 150
+## 30 / 159
 
 [PDF 32](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=32) · 1 × `2780:0` · 2 × `6558:1`
 
@@ -454,11 +470,11 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Stecke zwei lange blaue Stifte mit dem kurzen Ende in die zwei Löcher über der Ecke des Winkelträgers. Stecke einen schwarzen Stift in das mittlere Loch seines Fußes.
 
-![KRAZ3 · 29](steps/kraz3-29.png)
+![KRAZ3 · 30](steps/kraz3-30.png)
 
-![KRAZ3 · 29a](steps/kraz3-29a.png)
+![KRAZ3 · 30a](steps/kraz3-30a.png)
 
-## 30 / 150
+## 31 / 159
 
 [PDF 33](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=33) · 1 × `32523:0` · 1 × `32524:0`
 
@@ -470,9 +486,9 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Drücke einen 7L-Träger aufrecht auf die zwei oberen blauen Stifte. Drücke einen 3L-Träger auf die Stifte am Fuß.
 
-![KRAZ3 · 30](steps/kraz3-30.png)
+![KRAZ3 · 31](steps/kraz3-31.png)
 
-## 31 / 150
+## 32 / 159
 
 [PDF 34](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=34) · 1 × `32140:0` · 2 × `6558:1`
 
@@ -484,9 +500,9 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Stecke zwei lange blaue Stifte mit dem kurzen Ende in die zwei Löcher im kurzen Fuß eines 2×4-Winkelträgers. Drücke den Winkelträger auf die zwei blauen Stifte, langer Arm nach oben, Kreuzloch oben.
 
-![KRAZ3 · 31](steps/kraz3-31.png)
+![KRAZ3 · 32](steps/kraz3-32.png)
 
-## 32 / 150
+## 33 / 159
 
 [PDF 35](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=35) · 1 × `3706:0` · 1 × `55013:72` · 1 × `87083:72`
 
@@ -498,25 +514,41 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Schiebe die 8L-Achse von außen in Loch 2 und die 6L-Achse in Loch 11. Stecke die 4L-Achse ins zweite Loch von oben. Schiebe beide Anschläge bis an die Träger.
 
-![KRAZ3 · 32](steps/kraz3-32.png)
-
-![KRAZ3 · 32a](steps/kraz3-32a.png)
-
-## 33 / 150
-
-[PDF 36](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=36) · 1 × `2815:0` · 1 × `3673:71` · 1 × `4185a:71` · 2 × `56145:0`
-
-**EN** · Turn the frame and stretch the ring over the grey wheel. Slide the black rims on below and the grey wheel above. Push the grey pin in from outside at the top.
-
-**NB** · Snu rammen og trekk ringen over det grå hjulet. Skyv på de svarte felgene nederst og det grå hjulet øverst. Sett inn den grå pinnen utenfra i øverste hull.
-
-**RU** · Переверните раму и натяните кольцо на серое колесо. Наденьте чёрные обода внизу, серое колесо вверху. Вставьте серый штифт снаружи в верхнее отверстие.
-
-**DE** · Drehe den Rahmen und ziehe den Ring über das graue Rad. Schiebe unten die schwarzen Felgen auf und oben das graue Rad. Stecke den grauen Stift oben von außen ein.
-
 ![KRAZ3 · 33](steps/kraz3-33.png)
 
-## 34 / 150
+![KRAZ3 · 33a](steps/kraz3-33a.png)
+
+## 34 / 159
+
+[PDF 36](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=36) · 1 × `2815:0` · 1 × `4185a:71` · 2 × `56145:0`
+
+**EN** · Stretch the ring over the grey wheel. Slide both black rims on with the deep recess facing the red rail. Slide the grey wheel onto the upper axle.
+
+**NB** · Tre ringen rundt det grå hjulet. Skyv på begge svarte felger med den dype siden mot den røde bjelken. Skyv det grå hjulet på den øvre akselen.
+
+**RU** · Натяните кольцо на серое колесо. Наденьте оба чёрных обода глубоким углублением к красной балке. Наденьте серое колесо на верхнюю ось.
+
+**DE** · Spanne den Ring um das graue Rad. Schiebe beide schwarzen Felgen mit der tiefen Mulde zum roten Balken auf. Schiebe das graue Rad auf die obere Achse.
+
+![KRAZ3 · 34](steps/kraz3-34.png)
+
+![KRAZ3 · 34a](steps/kraz3-34a.png)
+
+## 35 / 159
+
+[PDF 36](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=36) · 1 × `3673:71`
+
+**EN** · Push the grey pin into the top hole from outside.
+
+**NB** · Skyv den grå pinnen inn i det øverste hullet fra utsiden.
+
+**RU** · Вставьте серый штифт снаружи в верхнее отверстие.
+
+**DE** · Drücke den grauen Stift von außen ins oberste Loch.
+
+![KRAZ3 · 35](steps/kraz3-35.png)
+
+## 36 / 159
 
 [PDF 37](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=37) · 3 × `32123a:14`
 
@@ -528,11 +560,11 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Schiebe auf jede Achse eine gelbe Halbbuchse bis an das Rad.
 
-![KRAZ3 · 34](steps/kraz3-34.png)
+![KRAZ3 · 36](steps/kraz3-36.png)
 
-![KRAZ3 · 34a](steps/kraz3-34a.png)
+![KRAZ3 · 36a](steps/kraz3-36a.png)
 
-## 35 / 150
+## 37 / 159
 
 [PDF 38](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=38) · 2 × `2780:0` · 1 × `32525:4`
 
@@ -544,11 +576,11 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Schiebe den zweiten roten 11L-Träger auf die zwei unteren Achsen und die zwei langen blauen Stifte. Stecke schwarze Stifte in Loch 1 und 3, beiderseits der hinteren Achse.
 
-![KRAZ3 · 35](steps/kraz3-35.png)
+![KRAZ3 · 37](steps/kraz3-37.png)
 
-## 36 / 150
+## 38 / 159
 
-[PDF 39–40](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=39) · 1 × `32009:0` · 1 × `3713:4` · 1 × `41239:0`
+[PDF 39](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=39) · 1 × `32009:0` · 1 × `3713:4` · 1 × `41239:0`
 
 **EN** · Slide a double-bent beam onto the rear axle, the black pins and the long blue pins. Its short arm points up at the rear. Slide the 13L beam with hole 5 onto the upper axle and lock it with a red bush.
 
@@ -558,27 +590,27 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Schiebe einen doppelt gebogenen Träger auf die hintere Achse, die schwarzen und die langen blauen Stifte. Sein kurzer Arm zeigt hinten nach oben. Schiebe den 13L-Träger mit Loch 5 auf die obere Achse und sichere ihn mit einer roten Buchse.
 
-![KRAZ3 · 36](steps/kraz3-36.png)
+![KRAZ3 · 38](steps/kraz3-38.png)
 
-![KRAZ3 · 36a](steps/kraz3-36a.png)
+![KRAZ3 · 38a](steps/kraz3-38a.png)
 
-## 37 / 150
+## 39 / 159
 
-[PDF 40](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=40) · 2 × `2780:0` · 1 × `32009:0` · 1 × `43093:1`
+[PDF 39](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=39) · 2 × `2780:0` · 1 × `32009:0` · 1 × `43093:1`
 
-**EN** · Push the blue pin into the short arm, cross end first. Fit the black pins beside it and in hole 2 of the long arm. Attach the beam at the front, long arm up.
+**EN** · Push the blue pin into the short arm, cross end first. Fit black pins beside it and in the second round hole below the top cross (position 3). Attach the beam at the front, long arm up.
 
-**NB** · Sett den blå pinnen i den korte armen med kryssenden først. Sett svarte pinner ved siden av og i hull 2 i den lange armen. Fest bjelken foran med den lange armen opp.
+**NB** · Sett den blå pinnen i den korte armen med kryssenden først. Sett svarte pinner ved siden av den og i det andre runde hullet under krysset øverst (plass 3). Fest bjelken foran med den lange armen opp.
 
-**RU** · Вставьте синий штифт в короткое плечо крестовым концом. Чёрные штифты вставьте рядом с ним и в отверстие 2 длинного плеча. Закрепите балку спереди длинным плечом вверх.
+**RU** · Вставьте синий штифт в короткое плечо крестовым концом. Вставьте чёрные штифты рядом с ним и во второе круглое отверстие под верхней крестовиной (позиция 3). Закрепите балку спереди длинным плечом вверх.
 
-**DE** · Schiebe den blauen Stift mit dem Kreuzende zuerst in den kurzen Arm. Stecke schwarze Stifte daneben und in Loch 2 des langen Arms. Befestige den Träger vorn, langer Arm nach oben.
+**DE** · Schiebe den blauen Stift mit dem Kreuzende zuerst in den kurzen Arm. Stecke schwarze Stifte daneben und ins zweite runde Loch unter dem oberen Kreuz (Position 3). Befestige den Träger vorn, langer Arm nach oben.
 
-![KRAZ3 · 37](steps/kraz3-37.png)
+![KRAZ3 · 39](steps/kraz3-39.png)
 
-![KRAZ3 · 37a](steps/kraz3-37a.png)
+![KRAZ3 · 39a](steps/kraz3-39a.png)
 
-## 38 / 150
+## 40 / 159
 
 [PDF 40–41](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=40) · 4 × `2780:0` · 1 × `32526:0`
 
@@ -590,9 +622,9 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Stecke schwarze Stifte in Loch 2 und 4 des 13L-Trägers. Drücke den zweiten 3×5-Winkelträger darauf, langer Arm hinten nach oben. Stecke zwei schwarze Stifte in Loch 2 und 4 dieses Arms, von oben gezählt.
 
-![KRAZ3 · 38](steps/kraz3-38.png)
+![KRAZ3 · 40](steps/kraz3-40.png)
 
-## 39 / 150
+## 41 / 159
 
 [PDF 42](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=42) · 25 × `53992k01:256` · 11 × `53992k02:256`
 
@@ -604,9 +636,9 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Drehe den Rahmen um. Ziehe das Gummiband über den äußeren roten Träger und lege es um die zwei Felgen und das obere Rad. Drehe die Räder von Hand, das Band muss mitlaufen.
 
-![KRAZ3 · 39](steps/kraz3-39.png)
+![KRAZ3 · 41](steps/kraz3-41.png)
 
-## 40 / 150
+## 42 / 159
 
 [PDF 43](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=43) · 1 × `42610:71` · 1 × `50951:0`
 
@@ -618,29 +650,29 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Ziehe den kleinen Reifen auf das kleine graue Rad. Drücke das Rad auf den grauen Stift oben.
 
-![KRAZ3 · 40](steps/kraz3-40.png)
+![KRAZ3 · 42](steps/kraz3-42.png)
 
-![KRAZ3 · 40a](steps/kraz3-40a.png)
+![KRAZ3 · 42a](steps/kraz3-42a.png)
 
-## 41 / 150
+## 43 / 159
 
 [PDF 44](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=44)
 
-**EN** · Turn the right side of the model to you. Push the right track onto the right motor, the axle through the red hub and the two black pins into the motor.
+**EN** · Press the track onto the motor until the rails meet their stops. Guide the 8L axle into the red hub, the tan tip into its cross and both black pins into the motor.
 
-**NB** · Snu høyre side av modellen mot deg. Skyv det høyre beltet på den høyre motoren, akselen gjennom det røde navet og de to svarte pinnene inn i motoren.
+**NB** · Trykk beltet på motoren til bjelkene møter stoppene. Før 8L-akselen inn i det røde navet, den beige spissen inn i krysshullet og begge svarte pinner inn i motoren.
 
-**RU** · Поверните модель правой стороной к себе. Наденьте правую гусеницу на правый мотор, ось через красную ступицу, два чёрных штифта в мотор.
+**RU** · Прижмите гусеницу к мотору до упора балок. Направьте ось 8L в красную ступицу, бежевый конец в крестовое отверстие, оба чёрных штифта в мотор.
 
-**DE** · Drehe die rechte Seite des Modells zu dir. Schiebe die rechte Kette an den rechten Motor, die Achse durch die rote Nabe, die zwei schwarzen Stifte in den Motor.
+**DE** · Drücke die Kette auf den Motor, bis die Balken anschlagen. Führe die 8L-Achse in die rote Nabe, die beige Spitze ins Kreuzloch und beide schwarzen Stifte in den Motor.
 
-![KRAZ3 · 41](steps/kraz3-41.png)
+![KRAZ3 · 43](steps/kraz3-43.png)
 
-![KRAZ3 · 41a](steps/kraz3-41a.png)
+![KRAZ3 · 43a](steps/kraz3-43a.png)
 
-![KRAZ3 · 41b](steps/kraz3-41b.png)
+![KRAZ3 · 43b](steps/kraz3-43b.png)
 
-## 42 / 150
+## 44 / 159
 
 [PDF 45](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=45) · 1 × `87083:72`
 
@@ -652,11 +684,11 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Schiebe die zweite 4L-Achse mit Anschlag von außen durch den gebogenen Träger, beide roten Doppelblöcke und die Motorlasche.
 
-![KRAZ3 · 42](steps/kraz3-42.png)
+![KRAZ3 · 44](steps/kraz3-44.png)
 
-![KRAZ3 · 42a](steps/kraz3-42a.png)
+![KRAZ3 · 44a](steps/kraz3-44a.png)
 
-## 43 / 150
+## 45 / 159
 
 [PDF 46–47](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=46) · 2 × `32054:4` · 4 × `32062:4` · 1 × `32278:0` · 2 × `92907:71`
 
@@ -668,11 +700,11 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Stecke auf dem Tisch die grauen Verbinder auf die Enden des 15L-Trägers. Befestige jeden mit zwei roten Achsen. Schiebe die roten Stifte von außen nur halb hinein.
 
-![KRAZ3 · 43](steps/kraz3-43.png)
+![KRAZ3 · 45](steps/kraz3-45.png)
 
-![KRAZ3 · 43a](steps/kraz3-43a.png)
+![KRAZ3 · 45a](steps/kraz3-45a.png)
 
-## 44 / 150
+## 46 / 159
 
 [PDF 48](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=48)
 
@@ -684,11 +716,11 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Schiebe den Träger von der Seite durch die Öffnung in der linken Kette, graue Verbinder nach unten. Richte ihn mittig zwischen den Ketten aus. Lege ihn auf die beiden inneren roten Träger.
 
-![KRAZ3 · 44](steps/kraz3-44.png)
+![KRAZ3 · 46](steps/kraz3-46.png)
 
-![KRAZ3 · 44a](steps/kraz3-44a.png)
+![KRAZ3 · 46a](steps/kraz3-46a.png)
 
-## 45 / 150
+## 47 / 159
 
 [PDF 49](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=49)
 
@@ -700,11 +732,11 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Schiebe beide roten Anschlagstifte von außen ganz ein, in Loch 8 der inneren roten Träger.
 
-![KRAZ3 · 45](steps/kraz3-45.png)
+![KRAZ3 · 47](steps/kraz3-47.png)
 
-![KRAZ3 · 45a](steps/kraz3-45a.png)
+![KRAZ3 · 47a](steps/kraz3-47a.png)
 
-## 46 / 150
+## 48 / 159
 
 [PDF 50](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=50) · 4 × `2780:0` · 1 × `64179:71`
 
@@ -716,9 +748,9 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Stelle den grauen Rahmen auf der langen Seite auf den Tisch. Stecke oben vier schwarze Stifte von hinten ein. Lass das mittlere Loch frei.
 
-![KRAZ3 · 46](steps/kraz3-46.png)
+![KRAZ3 · 48](steps/kraz3-48.png)
 
-## 47 / 150
+## 49 / 159
 
 [PDF 51](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=51) · 2 × `2780:0` · 2 × `6558:1`
 
@@ -730,13 +762,13 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Lege den Rahmen flach auf den Tisch und setze zwei blaue Stifte mit dem kurzen Ende in die unteren Löcher. Schiebe die langen Enden bis zum Kragen nach oben in den oberen Steg. Stecke von unten zwei schwarze Stifte ein.
 
-![KRAZ3 · 47](steps/kraz3-47.png)
+![KRAZ3 · 49](steps/kraz3-49.png)
 
-![KRAZ3 · 47a](steps/kraz3-47a.png)
+![KRAZ3 · 49a](steps/kraz3-49a.png)
 
-![KRAZ3 · 47b](steps/kraz3-47b.png)
+![KRAZ3 · 49b](steps/kraz3-49b.png)
 
-## 48 / 150
+## 50 / 159
 
 [PDF 52](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=52) · 2 × `2780:0` · 1 × `32524:0`
 
@@ -748,9 +780,9 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Drücke einen 7L-Träger auf die zwei blauen Stifte. Stecke von oben zwei schwarze Stifte in Loch 3 und 5.
 
-![KRAZ3 · 48](steps/kraz3-48.png)
+![KRAZ3 · 50](steps/kraz3-50.png)
 
-## 49 / 150
+## 51 / 159
 
 [PDF 53](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=53) · 2 × `43093:1` · 2 × `63869:71`
 
@@ -762,11 +794,11 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Drehe den Rahmen um. Stecke in das Kreuzloch jedes grauen 3-Loch-Blocks einen blauen Stift mit dem Kreuzende. Drücke die Blöcke auf die zwei schwarzen Stifte, Kreuzlöcher nach außen, blaue Stifte nach hinten.
 
-![KRAZ3 · 49](steps/kraz3-49.png)
+![KRAZ3 · 51](steps/kraz3-51.png)
 
-![KRAZ3 · 49a](steps/kraz3-49a.png)
+![KRAZ3 · 51a](steps/kraz3-51a.png)
 
-## 50 / 150
+## 52 / 159
 
 [PDF 54](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=54) · 2 × `60484:0`
 
@@ -778,11 +810,13 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Drücke hinten auf jeder Seite einen schwarzen T-Träger mit dem Fuß nach unten auf die Stifte. Der blaue Stift geht in das obere Loch, zwei schwarze Stifte gehen in den Fuß.
 
-![KRAZ3 · 50](steps/kraz3-50.png)
+![KRAZ3 · 52](steps/kraz3-52.png)
 
-![KRAZ3 · 50a](steps/kraz3-50a.png)
+![KRAZ3 · 52a](steps/kraz3-52a.png)
 
-## 51 / 150
+![KRAZ3 · 52b](steps/kraz3-52b.png)
+
+## 53 / 159
 
 [PDF 55](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=55) · 2 × `32184:4` · 4 × `43093:1`
 
@@ -794,9 +828,9 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Drehe den Rahmen um. Stecke von unten in die Kreuzlöcher jedes roten Doppelblocks zwei blaue Stifte mit dem Kreuzende. Drücke die Doppelblöcke in die vorderen und hinteren Löcher der grauen Blöcke.
 
-![KRAZ3 · 51](steps/kraz3-51.png)
+![KRAZ3 · 53](steps/kraz3-53.png)
 
-## 52 / 150
+## 54 / 159
 
 [PDF 56](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=56)
 
@@ -808,11 +842,11 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Senke den Rahmen von oben. Die zwei schwarzen Stifte unten gehen in die oberen Löcher der zwei großen Motoren, die roten Doppelblöcke bleiben oben.
 
-![KRAZ3 · 52](steps/kraz3-52.png)
+![KRAZ3 · 54](steps/kraz3-54.png)
 
-![KRAZ3 · 52a](steps/kraz3-52a.png)
+![KRAZ3 · 54a](steps/kraz3-54a.png)
 
-## 53 / 150
+## 55 / 159
 
 [PDF 57–58](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=57)
 
@@ -824,11 +858,11 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Schwenke beide langen roten Blöcke hoch, bis sie aufrecht stehen. Ihre blauen Stifte rasten in die unteren Ecken des Rahmens ein. Jetzt kann der Rahmen nicht kippen.
 
-![KRAZ3 · 53](steps/kraz3-53.png)
+![KRAZ3 · 55](steps/kraz3-55.png)
 
-![KRAZ3 · 53a](steps/kraz3-53a.png)
+![KRAZ3 · 55a](steps/kraz3-55a.png)
 
-## 54 / 150
+## 56 / 159
 
 [PDF 59](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=59) · 6 × `2780:0` · 1 × `64179:71`
 
@@ -840,11 +874,11 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Drehe den zweiten grauen Rahmen so, dass die langen Seiten waagerecht liegen und die Löcher zu dir zeigen. Stecke zwei schwarze Stifte in die obere Kante, zwei in die untere und je einen in jede kurze Seite, in das Loch über der Mitte.
 
-![KRAZ3 · 54](steps/kraz3-54.png)
+![KRAZ3 · 56](steps/kraz3-56.png)
 
-![KRAZ3 · 54a](steps/kraz3-54a.png)
+![KRAZ3 · 56a](steps/kraz3-56a.png)
 
-## 55 / 150
+## 57 / 159
 
 [PDF 60](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=60) · 2 × `32123a:14` · 1 × `32269:0` · 1 × `3706:0`
 
@@ -856,13 +890,13 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Halte das Zahnrad mit 20 Zähnen zwischen den gelben Halbbuchsen. Schiebe die 6L-Achse von links durch das mittlere Loch und alle drei Teile. Lass außen drei Löcher frei.
 
-![KRAZ3 · 55](steps/kraz3-55.png)
+![KRAZ3 · 57](steps/kraz3-57.png)
 
-![KRAZ3 · 55a](steps/kraz3-55a.png)
+![KRAZ3 · 57a](steps/kraz3-57a.png)
 
-![KRAZ3 · 55b](steps/kraz3-55b.png)
+![KRAZ3 · 57b](steps/kraz3-57b.png)
 
-## 56 / 150
+## 58 / 159
 
 [PDF 61](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=61) · 2 × `32123a:14` · 1 × `32269:0` · 1 × `3706:0`
 
@@ -874,31 +908,31 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Mache dasselbe auf der rechten Seite. Beide Achsen müssen sich leicht drehen und in der Mitte Abstand haben.
 
-![KRAZ3 · 56](steps/kraz3-56.png)
+![KRAZ3 · 58](steps/kraz3-58.png)
 
-![KRAZ3 · 56a](steps/kraz3-56a.png)
+![KRAZ3 · 58a](steps/kraz3-58a.png)
 
-![KRAZ3 · 56b](steps/kraz3-56b.png)
+![KRAZ3 · 58b](steps/kraz3-58b.png)
 
-## 57 / 150
+## 59 / 159
 
 [PDF 62](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=62) · 1 × `32123a:14` · 1 × `32198a:19` · 1 × `3706:0`
 
-**EN** · Hold the tan gear teeth down, half bush underneath. Push the axle down through the middle hole until flush with the bush. Hold it there for step 58.
+**EN** · Hold the tan gear teeth down, half bush underneath. Push the axle down through the middle hole until flush with the bush. Hold it there for step 60.
 
-**NB** · Hold det lysebrune tannhjulet med tennene ned og halvbøssingen under. Skyv akselen ned gjennom midthullet til den er i flukt med bøssingen. Hold den der til trinn 58.
+**NB** · Hold det lysebrune tannhjulet med tennene ned og halvbøssingen under. Skyv akselen ned gjennom midthullet til den er i flukt med bøssingen. Hold den der til trinn 60.
 
-**RU** · Держите бежевую шестерню зубьями вниз, а полувтулку под ней. Вставьте ось сверху через среднее отверстие вровень с полувтулкой. Придержите её до шага 58.
+**RU** · Держите бежевую шестерню зубьями вниз, а полувтулку под ней. Вставьте ось сверху через среднее отверстие вровень с полувтулкой. Придержите её до шага 60.
 
-**DE** · Halte das beige Zahnrad mit den Zähnen nach unten, die Halbbuchse darunter. Schiebe die Achse von oben durchs mittlere Loch bis zur Unterkante der Buchse. Halte sie dort bis Schritt 58.
+**DE** · Halte das beige Zahnrad mit den Zähnen nach unten, die Halbbuchse darunter. Schiebe die Achse von oben durchs mittlere Loch bis zur Unterkante der Buchse. Halte sie dort bis Schritt 60.
 
-![KRAZ3 · 57](steps/kraz3-57.png)
+![KRAZ3 · 59](steps/kraz3-59.png)
 
-![KRAZ3 · 57a](steps/kraz3-57a.png)
+![KRAZ3 · 59a](steps/kraz3-59a.png)
 
-![KRAZ3 · 57b](steps/kraz3-57b.png)
+![KRAZ3 · 59b](steps/kraz3-59b.png)
 
-## 58 / 150
+## 60 / 159
 
 [PDF 63](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=63) · 1 × `4519:71` · 1 × `59443:4`
 
@@ -910,13 +944,13 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Halte einen roten Verbinder unter die Halbbuchse. Schiebe die schwarze Achse ein Loch weit hinunter in ihn. Schiebe von unten eine graue 3L-Achse durch den Rahmen in den Verbinder.
 
-![KRAZ3 · 58](steps/kraz3-58.png)
+![KRAZ3 · 60](steps/kraz3-60.png)
 
-![KRAZ3 · 58a](steps/kraz3-58a.png)
+![KRAZ3 · 60a](steps/kraz3-60a.png)
 
-![KRAZ3 · 58b](steps/kraz3-58b.png)
+![KRAZ3 · 60b](steps/kraz3-60b.png)
 
-## 59 / 150
+## 61 / 159
 
 [PDF 64](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=64) · 2 × `32140:0`
 
@@ -928,9 +962,9 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Schiebe auf jeder Seite einen 2×4-Winkelträger auf Achse und schwarzen Stift, langer Arm nach hinten. Die Achse geht durch das runde Loch an der Ecke.
 
-![KRAZ3 · 59](steps/kraz3-59.png)
+![KRAZ3 · 61](steps/kraz3-61.png)
 
-## 60 / 150
+## 62 / 159
 
 [PDF 65](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=65) · 1 × `32524:0` · 2 × `43093:1`
 
@@ -942,9 +976,9 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Schiebe einen 7L-Träger über die senkrechte Achse auf die zwei schwarzen Stifte. Stecke zwei blaue Stifte mit dem runden Ende nach unten in Loch 3 und 5.
 
-![KRAZ3 · 60](steps/kraz3-60.png)
+![KRAZ3 · 62](steps/kraz3-62.png)
 
-## 61 / 150
+## 63 / 159
 
 [PDF 66](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=66) · 1 × `32270:0` · 1 × `87408:0`
 
@@ -956,11 +990,11 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Drücke die schwarze Gabel von oben auf die Achse und die zwei blauen Stifte. Schiebe das kleine schwarze Zahnrad mit 12 Zähnen zwischen den Gabelarmen auf die Achse.
 
-![KRAZ3 · 61](steps/kraz3-61.png)
+![KRAZ3 · 63](steps/kraz3-63.png)
 
-![KRAZ3 · 61a](steps/kraz3-61a.png)
+![KRAZ3 · 63a](steps/kraz3-63a.png)
 
-## 62 / 150
+## 64 / 159
 
 [PDF 67](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=67) · 1 × `32034:4` · 1 × `32073:71` · 1 × `6589:19`
 
@@ -972,11 +1006,11 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Halte den geraden roten Verbinder längs zwischen die Gabelarme. Halte rechts daneben das kleine beige Zahnrad, Zähne auf dem schwarzen. Schiebe eine graue 5L-Achse durch Gabel, Zahnrad und das runde Loch des Verbinders, auf beiden Seiten gleich weit heraus.
 
-![KRAZ3 · 62](steps/kraz3-62.png)
+![KRAZ3 · 64](steps/kraz3-64.png)
 
-![KRAZ3 · 62a](steps/kraz3-62a.png)
+![KRAZ3 · 64a](steps/kraz3-64a.png)
 
-## 63 / 150
+## 65 / 159
 
 [PDF 68](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=68) · 1 × `32062:4` · 2 × `60483:0`
 
@@ -988,9 +1022,9 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Drücke auf jedes Ende der Achse einen 2L-Träger mit dem Kreuzloch. Der linke zeigt nach unten und hinten, der rechte nach unten und vorn, eine Vierteldrehung auseinander. Schiebe vorn in den roten Verbinder eine rote 2L-Achse.
 
-![KRAZ3 · 63](steps/kraz3-63.png)
+![KRAZ3 · 65](steps/kraz3-65.png)
 
-## 64 / 150
+## 66 / 159
 
 [PDF 69](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=69) · 4 × `2780:0` · 1 × `32316:0` · 1 × `64391:15`
 
@@ -1002,9 +1036,9 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Stecke auf dem Tisch schwarze Stifte in Loch 1, 3, 4 und 5. Drücke die Verkleidung auf Stift 4 und 5, Spitze nach vorn.
 
-![KRAZ3 · 64](steps/kraz3-64.png)
+![KRAZ3 · 66](steps/kraz3-66.png)
 
-## 65 / 150
+## 67 / 159
 
 [PDF 69](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=69) · 4 × `2780:0` · 1 × `32316:0` · 1 × `64683:15`
 
@@ -1016,9 +1050,9 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Baue die andere Seite als Spiegelbild mit der anderen weißen Verkleidung. Loch 1 ist wieder am inneren Ende.
 
-![KRAZ3 · 65](steps/kraz3-65.png)
+![KRAZ3 · 67](steps/kraz3-67.png)
 
-## 66 / 150
+## 68 / 159
 
 [PDF 69](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=69)
 
@@ -1030,11 +1064,11 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Drehe den Getrieberahmen um. Drücke beide Träger an die untere Kante des Getrieberahmens. Die zwei freien Stifte jedes Trägers gehen in die Löcher neben der Mitte.
 
-![KRAZ3 · 66](steps/kraz3-66.png)
+![KRAZ3 · 68](steps/kraz3-68.png)
 
-![KRAZ3 · 66a](steps/kraz3-66a.png)
+![KRAZ3 · 68a](steps/kraz3-68a.png)
 
-## 67 / 150
+## 69 / 159
 
 [PDF 70–71](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=70)
 
@@ -1046,31 +1080,31 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Drehe den Getrieberahmen wieder um und senke ihn auf den mittleren Motor. Die graue Achse geht in die rote Nabe, die zwei schwarzen Stifte in die roten Doppelblöcke. Drehe die Nabe ein wenig, wenn die Achse nicht passt.
 
-![KRAZ3 · 67](steps/kraz3-67.png)
+![KRAZ3 · 69](steps/kraz3-69.png)
 
-![KRAZ3 · 67a](steps/kraz3-67a.png)
+![KRAZ3 · 69a](steps/kraz3-69a.png)
 
-![KRAZ3 · 67b](steps/kraz3-67b.png)
+![KRAZ3 · 69b](steps/kraz3-69b.png)
 
-## 68 / 150
+## 70 / 159
 
 [PDF 72](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=72) · 2 × `6587:28`
 
-**EN** · Turn the model around. From inside, slide each 3L axle through the middle hole of the rear frame and the end of the L beam. Push up to the stop.
+**EN** · Turn the model around. From inside, slide each 3L axle out through the lowest side hole above the frame corner and through the L beam. Push up to the stop.
 
-**NB** · Snu modellen. Skyv hver 3L-aksel innenfra gjennom midthullet i den bakre rammen og enden på vinkelbjelken. Skyv helt til stoppen.
+**NB** · Snu modellen. Skyv hver 3L-aksel innenfra og ut gjennom det nederste sidehullet over rammehjørnet og gjennom L-bjelken. Skyv helt til stoppen.
 
-**RU** · Поверните модель. Изнутри проденьте каждую ось 3L через среднее отверстие задней рамки и конец угловой балки. Задвиньте до упора.
+**RU** · Поверните модель. Изнутри проденьте каждую ось 3L наружу через нижнее боковое отверстие над углом рамы и через Г-образную балку. Задвиньте до упора.
 
-**DE** · Drehe das Modell um. Schiebe jede 3L-Achse von innen durch das mittlere Loch des hinteren Rahmens und das Ende des Winkelträgers. Schiebe sie bis zum Anschlag ein.
+**DE** · Drehe das Modell um. Schiebe jede 3L-Achse von innen durch das unterste Seitenloch über der Rahmenecke und durch den L-Balken. Schiebe sie bis zum Anschlag ein.
 
-![KRAZ3 · 68](steps/kraz3-68.png)
+![KRAZ3 · 70](steps/kraz3-70.png)
 
-![KRAZ3 · 68a](steps/kraz3-68a.png)
+![KRAZ3 · 70a](steps/kraz3-70a.png)
 
-![KRAZ3 · 68b](steps/kraz3-68b.png)
+![KRAZ3 · 70b](steps/kraz3-70b.png)
 
-## 69 / 150
+## 71 / 159
 
 [PDF 73](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=73) · 1 × `32184:4` · 2 × `3706:0` · 2 × `6536:4`
 
@@ -1082,15 +1116,15 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Schiebe auf zwei schwarze 6L-Achsen einen roten Doppelblock und dann zwei kurze rote Blöcke. Der Doppelblock ist bündig mit den vorderen Enden. Halte die Gruppe von hinten in den hinteren Rahmen und schiebe sie hoch auf die zwei langen blauen Stifte.
 
-![KRAZ3 · 69](steps/kraz3-69.png)
+![KRAZ3 · 71](steps/kraz3-71.png)
 
-![KRAZ3 · 69a](steps/kraz3-69a.png)
+![KRAZ3 · 71a](steps/kraz3-71a.png)
 
-![KRAZ3 · 69b](steps/kraz3-69b.png)
+![KRAZ3 · 71b](steps/kraz3-71b.png)
 
-![KRAZ3 · 69c](steps/kraz3-69c.png)
+![KRAZ3 · 71c](steps/kraz3-71c.png)
 
-## 70 / 150
+## 72 / 159
 
 [PDF 74–75](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=74) · 1 × `32184:4`
 
@@ -1102,13 +1136,13 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Halte den zweiten roten Doppelblock zwischen die zwei Rahmen. Schiebe beide Achsen nach vorn durch ihn und durch den Getrieberahmen, bis sie vorn zwei Löcher weit herausstehen.
 
-![KRAZ3 · 70](steps/kraz3-70.png)
+![KRAZ3 · 72](steps/kraz3-72.png)
 
-![KRAZ3 · 70a](steps/kraz3-70a.png)
+![KRAZ3 · 72a](steps/kraz3-72a.png)
 
-![KRAZ3 · 70b](steps/kraz3-70b.png)
+![KRAZ3 · 72b](steps/kraz3-72b.png)
 
-## 71 / 150
+## 73 / 159
 
 [PDF 76](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=76) · 2 × `32068:71`
 
@@ -1120,9 +1154,9 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Drehe die Vorderseite zu dir. Drücke die grauen Verbinder mit ihren Stiften in die oberen Ecken des Getrieberahmens. Die Achsenden gehen durch ihre Kreuzlöcher.
 
-![KRAZ3 · 71](steps/kraz3-71.png)
+![KRAZ3 · 73](steps/kraz3-73.png)
 
-## 72 / 150
+## 74 / 159
 
 [PDF 77](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=77) · 3 × `42003:4` · 1 × `6558:1`
 
@@ -1134,9 +1168,9 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Schiebe einen langen blauen Stift durch das Endloch eines langen roten Blocks bis zum Bund. Drücke auf jede Seite einen weiteren langen roten Block, das untere Ende zwei Löcher tiefer. Alle Kreuzlöcher sind an den äußeren Enden und zeigen nach vorn.
 
-![KRAZ3 · 72](steps/kraz3-72.png)
+![KRAZ3 · 74](steps/kraz3-74.png)
 
-## 73 / 150
+## 75 / 159
 
 [PDF 77](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=77)
 
@@ -1148,25 +1182,25 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Drücke die Gruppe vorn auf. Das obere Kreuzloch geht auf die rote Achse, die zwei unteren auf die schwarzen Achsen.
 
-![KRAZ3 · 73](steps/kraz3-73.png)
+![KRAZ3 · 75](steps/kraz3-75.png)
 
-## 74 / 150
+## 76 / 159
 
 [PDF 78](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=78) · 1 × `4519:71` · 1 × `6558:1` · 1 × `95654:15`
 
-**EN** · Build the head on the table. Centre a grey axle in the front hole under the infrared sensor. Centre the long blue pin in the hole behind it.
+**EN** · Centre the grey axle in the middle cross below the infrared sensor. Centre the long blue pin in the rear round hole. Leave the front hole free for step 96.
 
-**NB** · Bygg hodet på bordet. Sentrer en grå aksel i fremste hull under IR-sensoren. Sentrer den lange blå pinnen i hullet bak.
+**NB** · Sentrer den grå akselen i det midterste krysshullet under den infrarøde sensoren. Sentrer den lange blå pinnen i det runde hullet bak. La hullet foran stå ledig til trinn 96.
 
-**RU** · Соберите голову на столе. Выровняйте серую ось по центру переднего отверстия под ИК-датчиком. Выровняйте длинный синий штифт в отверстии сзади.
+**RU** · Выровняйте серую ось по центру среднего крестового отверстия под ИК-датчиком. Вставьте длинный синий штифт по центру заднего круглого отверстия. Оставьте переднее отверстие для шага 96.
 
-**DE** · Baue den Kopf auf dem Tisch. Setze eine graue Achse mittig ins vordere Loch unter dem Infrarotsensor. Setze den langen blauen Stift mittig ins Loch dahinter.
+**DE** · Zentriere die graue Achse im mittleren Kreuzloch unter dem Infrarotsensor. Zentriere den langen blauen Stift im hinteren runden Loch. Lass das vordere Loch für Schritt 96 frei.
 
-![KRAZ3 · 74](steps/kraz3-74.png)
+![KRAZ3 · 76](steps/kraz3-76.png)
 
-![KRAZ3 · 74a](steps/kraz3-74a.png)
+![KRAZ3 · 76a](steps/kraz3-76a.png)
 
-## 75 / 150
+## 77 / 159
 
 [PDF 79](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=79) · 1 × `32524:0` · 1 × `48989:71`
 
@@ -1178,41 +1212,43 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Drehe den Kopf um. Schiebe Loch 1 und 2 eines 7L-Trägers auf der hinteren Seite im Bild auf die Achse und den blauen Stift. Drücke den grauen Block mit vier Stiften von innen in Loch 4 und 6.
 
-![KRAZ3 · 75](steps/kraz3-75.png)
-
-![KRAZ3 · 75a](steps/kraz3-75a.png)
-
-## 76 / 150
-
-[PDF 80](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=80) · 1 × `2780:0` · 1 × `32524:0` · 1 × `6558:1`
-
-**EN** · Press the second 7L beam onto the axle, the blue pin and the grey block. Push a long blue pin, short end first, from above into the front hole of the grey block. Push a black pin from below into its rear hole.
-
-**NB** · Trykk den andre 7L-bjelken på akselen, den blå pinnen og den grå klossen. Skyv en lang blå pinne ovenfra inn i det fremre hullet i den grå klossen med den korte enden først. Skyv en svart pinne nedenfra inn i det bakre hullet.
-
-**RU** · Наденьте вторую балку 7L на ось, синий штифт и серый блок. Сверху вставьте в переднее отверстие серого блока длинный синий штифт коротким концом. Снизу вставьте в его заднее отверстие чёрный штифт.
-
-**DE** · Drücke den zweiten 7L-Träger auf die Achse, den blauen Stift und den grauen Block. Stecke von oben einen langen blauen Stift mit dem kurzen Ende in das vordere Loch des grauen Blocks. Stecke von unten einen schwarzen Stift in sein hinteres Loch.
-
-![KRAZ3 · 76](steps/kraz3-76.png)
-
-## 77 / 150
-
-[PDF 81](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=81) · 1 × `32034:4` · 1 × `32073:71`
-
-**EN** · Press the red straight connector crosswise onto the upright blue pin. Push a grey 5L axle through hole 5 of both beams and the cross hole of the grey block.
-
-**NB** · Trykk den rette røde koblingen på tvers på den stående blå pinnen. Skyv en grå 5L-aksel gjennom hull 5 i begge bjelkene og krysshullet i den grå klossen.
-
-**RU** · Наденьте поперёк на вертикальный синий штифт прямой красный соединитель. Проденьте серую ось 5L через отверстие 5 обеих балок и крестовое отверстие серого блока.
-
-**DE** · Drücke den geraden roten Verbinder quer auf den senkrechten blauen Stift. Schiebe eine graue 5L-Achse durch Loch 5 beider Träger und das Kreuzloch des grauen Blocks.
-
 ![KRAZ3 · 77](steps/kraz3-77.png)
 
 ![KRAZ3 · 77a](steps/kraz3-77a.png)
 
-## 78 / 150
+## 78 / 159
+
+[PDF 80](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=80) · 1 × `2780:0` · 1 × `32524:0` · 1 × `6558:1`
+
+**EN** · Press the second 7L beam onto the axle, the blue pin and the grey block. From above, push the long end of the blue pin into the front hole of the grey block up to its collar, one stud free above and below. Push a black pin from below into the rear hole of the same block.
+
+**NB** · Trykk den andre 7L-bjelken på akselen, den blå pinnen og den grå klossen. Skyv den lange enden av den blå pinnen ned i det fremre hullet i den grå klossen til kragen, én knott fri over og under. Skyv en svart pinne nedenfra inn i det bakre hullet i samme kloss.
+
+**RU** · Наденьте вторую балку 7L на ось, синий штифт и серый блок. Вставьте синий штифт длинным концом сверху в переднее отверстие серого блока до буртика, по одному модулю сверху и снизу. Снизу вставьте чёрный штифт в заднее отверстие того же блока.
+
+**DE** · Drücke den zweiten 7L-Träger auf die Achse, den blauen Stift und den grauen Block. Drücke den blauen Stift mit dem langen Ende von oben bis zum Kragen ins vordere Loch des grauen Blocks, oben und unten je eine Noppe frei. Stecke von unten einen schwarzen Stift ins hintere Loch desselben Blocks.
+
+![KRAZ3 · 78](steps/kraz3-78.png)
+
+![KRAZ3 · 78a](steps/kraz3-78a.png)
+
+## 79 / 159
+
+[PDF 81](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=81) · 1 × `32034:4` · 1 × `32073:71`
+
+**EN** · Press the red straight connector crosswise onto the upright blue pin. Slide the 5L axle through hole 5 of both beams (count from the sensor) and the middle round hole of the grey block.
+
+**NB** · Trykk den rette røde koblingen på tvers på den stående blå pinnen. Skyv 5L-akselen gjennom hull 5 i begge bjelkene, telt fra sensoren, og det midterste runde hullet i den grå klossen.
+
+**RU** · Наденьте поперёк на вертикальный синий штифт прямой красный соединитель. Проденьте ось 5L через пятые отверстия обеих балок, считая от датчика, и среднее круглое отверстие серого блока.
+
+**DE** · Drücke den geraden roten Verbinder quer auf den senkrechten blauen Stift. Schiebe die 5L-Achse durch Loch 5 beider Balken (vom Sensor aus gezählt) und durch das mittlere runde Loch des grauen Blocks.
+
+![KRAZ3 · 79](steps/kraz3-79.png)
+
+![KRAZ3 · 79a](steps/kraz3-79a.png)
+
+## 80 / 159
 
 [PDF 82](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=82) · 2 × `2780:0` · 2 × `32013:4`
 
@@ -1224,9 +1260,9 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Stecke in das runde Loch jedes kurzen roten Verbinders einen schwarzen Stift. Drücke die Verbinder so auf die Enden der 5L-Achse, dass die Stifte nach oben zeigen.
 
-![KRAZ3 · 78](steps/kraz3-78.png)
+![KRAZ3 · 80](steps/kraz3-80.png)
 
-## 79 / 150
+## 81 / 159
 
 [PDF 83](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=83) · 1 × `32184:4` · 2 × `3706:0` · 2 × `3713:4` · 2 × `6536:4`
 
@@ -1238,77 +1274,111 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Baue den Hals. Schiebe einen roten Doppelblock auf zwei schwarze 6L-Achsen, ein Loch weit von den vorderen Enden. Drücke auf jedes vordere Ende eine rote Buchse und von hinten auf jede Achse einen kurzen roten Block, rundes Loch nach unten.
 
-![KRAZ3 · 79](steps/kraz3-79.png)
-
-![KRAZ3 · 79a](steps/kraz3-79a.png)
-
-## 80 / 150
-
-[PDF 83](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=83) · 2 × `2780:0` · 2 × `32184:4` · 1 × `32316:0` · 1 × `42003:4` · 1 × `4519:71`
-
-**EN** · Fit the long block between the short ones, cross hole up, with the grey axle. From behind add a double block, beam and double block. Pin both ends from the front.
-
-**NB** · Fest den lange klossen mellom de korte med grå aksel, krysshullet opp. Tre på dobbeltkloss, bjelke og dobbeltkloss bakfra. Sett pinner i begge ender forfra.
-
-**RU** · Серой осью закрепите длинный блок между короткими крестовым отверстием вверх. Сзади наденьте двойной блок, балку и двойной блок. Спереди вставьте штифты в оба конца.
-
-**DE** · Befestige den langen Block mit der grauen Achse zwischen den kurzen, Kreuzloch oben. Schiebe von hinten Doppelblock, Träger und Doppelblock auf. Stecke von vorn Stifte in beide Enden.
-
-![KRAZ3 · 80](steps/kraz3-80.png)
-
-![KRAZ3 · 80a](steps/kraz3-80a.png)
-
-## 81 / 150
-
-[PDF 83](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=83) · 2 × `32062:4` · 2 × `42003:4`
-
-**EN** · Push a red 2L axle into the cross hole of two long red blocks, half way. Press the blocks with their end holes onto the two black pins, axles inwards, and lean both a little outwards.
-
-**NB** · Skyv en rød 2L-aksel halvveis inn i krysshullet i to lange røde klosser. Trykk klossene med endehullene på de to svarte pinnene med akslene innover, og legg begge litt utover.
-
-**RU** · Вставьте до половины красные оси 2L в крестовые отверстия двух длинных красных блоков. Наденьте блоки крайними отверстиями на два чёрных штифта осями внутрь и немного наклоните оба наружу.
-
-**DE** · Schiebe in das Kreuzloch von zwei langen roten Blöcken je eine rote 2L-Achse, halb hinein. Drücke die Blöcke mit den Endlöchern auf die zwei schwarzen Stifte, Achsen nach innen, und neige beide etwas nach außen.
-
 ![KRAZ3 · 81](steps/kraz3-81.png)
 
 ![KRAZ3 · 81a](steps/kraz3-81a.png)
 
-## 82 / 150
+## 82 / 159
 
-[PDF 83](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=83)
+[PDF 83](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=83) · 1 × `42003:4` · 1 × `4519:71`
 
-**EN** · Turn the sensor to you again. Push the neck up under the head. The long blue pin and the black pin go into the middle holes of the second and third double block.
+**EN** · Hold the long block between the two short ones, cross hole up. Slide the grey axle through all three and centre it.
 
-**NB** · Snu sensoren mot deg igjen. Skyv halsen opp under hodet. Den lange blå pinnen og den svarte pinnen går inn i midthullene i den andre og tredje dobbeltklossen.
+**NB** · Hold den lange klossen mellom de to korte med krysshullet opp. Skyv den grå akselen gjennom alle tre og sentrer den.
 
-**RU** · Снова поверните датчик к себе. Вставьте шею снизу под голову. Длинный синий и чёрный штифты входят в средние отверстия второго и третьего двойных блоков.
+**RU** · Поместите длинный блок между короткими крестовым отверстием вверх. Проденьте серую ось через все три блока и выровняйте её по центру.
 
-**DE** · Drehe den Sensor wieder zu dir. Schiebe den Hals von unten an den Kopf. Der lange blaue Stift und der schwarze Stift gehen in die mittleren Löcher des zweiten und dritten Doppelblocks.
+**DE** · Halte den langen Block zwischen die beiden kurzen, das Kreuzloch nach oben. Schiebe die graue Achse durch alle drei und zentriere sie.
 
 ![KRAZ3 · 82](steps/kraz3-82.png)
 
 ![KRAZ3 · 82a](steps/kraz3-82a.png)
 
-## 83 / 150
+## 83 / 159
 
-[PDF 84](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=84)
+[PDF 83](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=83) · 2 × `2780:0` · 2 × `32184:4` · 1 × `32316:0`
 
-**EN** · Turn the head around. Swing the two long red blocks inwards. The red axles go into the ends of the red connector and lock head and neck together.
+**EN** · Slide a red double block onto the axles from behind. Push the end holes of the black beam onto the two black pins. Slide the beam on with pins pointing forwards, then the other double block.
 
-**NB** · Snu hodet. Sving de to lange røde klossene innover. De røde akslene går inn i endene på den røde koblingen og låser hode og hals sammen.
+**NB** · Skyv en rød dobbeltkloss på akslene bakfra. Trykk endehullene i den svarte bjelken på de to svarte pinnene. Skyv på bjelken med pinnene fremover, så den andre dobbeltklossen.
 
-**RU** · Поверните голову. Поверните два длинных красных блока внутрь. Красные оси входят в концы красного соединителя и скрепляют голову с шеей.
+**RU** · Сзади наденьте на оси красный двойной блок. Насадите чёрную балку крайними отверстиями на два чёрных штифта. Наденьте на оси балку штифтами вперёд, затем второй двойной блок.
 
-**DE** · Drehe den Kopf um. Schwenke die zwei langen roten Blöcke nach innen. Die roten Achsen gehen in die Enden des roten Verbinders und verriegeln Kopf und Hals.
+**DE** · Schiebe von hinten einen roten Doppelblock auf die Achsen. Drücke den schwarzen Balken mit den Endlöchern auf die zwei schwarzen Stifte. Schiebe den Balken mit den Stiften nach vorne auf die Achsen, dann den zweiten Doppelblock.
 
 ![KRAZ3 · 83](steps/kraz3-83.png)
 
 ![KRAZ3 · 83a](steps/kraz3-83a.png)
 
-![KRAZ3 · 83b](steps/kraz3-83b.png)
+## 84 / 159
 
-## 84 / 150
+[PDF 83](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=83) · 2 × `42003:4`
+
+**EN** · Push the end holes of the two long red blocks onto the black pins from the front. Tilt the blocks outwards with their cross holes at the top.
+
+**NB** · Trykk endehullene i de to lange røde klossene på de svarte pinnene forfra. Vipp klossene utover med krysshullene øverst.
+
+**RU** · Спереди наденьте длинные красные блоки крайними отверстиями на чёрные штифты. Отклоните блоки наружу крестовыми отверстиями вверх.
+
+**DE** · Drücke die beiden langen roten Blöcke von vorne mit den Endlöchern auf die schwarzen Stifte. Kippe die Blöcke nach außen, Kreuzlöcher nach oben.
+
+![KRAZ3 · 84](steps/kraz3-84.png)
+
+## 85 / 159
+
+[PDF 83](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=83)
+
+**EN** · Turn the sensor to you again. Push the neck up under the head. The blue pin goes into the red double block in front of the black beam, the black pin into the one behind it.
+
+**NB** · Snu sensoren mot deg igjen. Skyv halsen opp under hodet. Den blå pinnen går inn i den røde dobbeltklossen foran den svarte bjelken, den svarte pinnen i klossen bak.
+
+**RU** · Снова поверните датчик к себе. Вставьте шею снизу под голову. Синий штифт входит в красный двойной блок перед чёрной балкой, чёрный штифт — в блок за ней.
+
+**DE** · Drehe den Sensor wieder zu dir. Schiebe den Hals von unten an den Kopf. Der blaue Stift kommt in den roten Doppelblock vor dem schwarzen Balken, der schwarze Stift in den Block dahinter.
+
+![KRAZ3 · 85](steps/kraz3-85.png)
+
+![KRAZ3 · 85a](steps/kraz3-85a.png)
+
+## 86 / 159
+
+[PDF 84](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=84)
+
+**EN** · Swing both red blocks inwards until their cross holes line up with the red connector.
+
+**NB** · Vipp begge røde klossene innover til krysshullene er på linje med den røde koblingen.
+
+**RU** · Поверните оба красных блока внутрь и совместите их крестовые отверстия с красным соединителем.
+
+**DE** · Schwenke beide roten Blöcke nach innen, bis ihre Kreuzlöcher mit dem roten Verbinder fluchten.
+
+![KRAZ3 · 86](steps/kraz3-86.png)
+
+## 87 / 159
+
+[PDF 84](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=84) · 2 × `32062:4`
+
+**EN** · Push the red 2L axles straight in from outside until flush with the blocks.
+
+**NB** · Skyv de røde 2L-akslene rett inn utenfra til de flukter med klossene.
+
+**RU** · Вставьте красные оси 2L прямо снаружи заподлицо с блоками.
+
+**DE** · Schiebe die roten 2L-Achsen von außen gerade ein, bis sie bündig mit den Blöcken sind.
+
+![KRAZ3 · 87](steps/kraz3-87.png)
+
+![KRAZ3 · 87a](steps/kraz3-87a.png)
+
+![KRAZ3 · 87b](steps/kraz3-87b.png)
+
+![KRAZ3 · 87c](steps/kraz3-87c.png)
+
+![KRAZ3 · 87d](steps/kraz3-87d.png)
+
+![KRAZ3 · 87e](steps/kraz3-87e.png)
+
+## 88 / 159
 
 [PDF 85](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=85) · 2 × `2780:0` · 1 × `32054:4` · 1 × `61070:15` · 1 × `64391:15` · 1 × `98568:4`
 
@@ -1320,11 +1390,11 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Stecke schwarze Stifte in die oberen vorderen Löcher. Schiebe die Klinge in den hohlen roten Stift und diesen von hinten durchs mittlere Loch. Drücke die gebogene Verkleidung auf den oberen schwarzen Stift.
 
-![KRAZ3 · 84](steps/kraz3-84.png)
+![KRAZ3 · 88](steps/kraz3-88.png)
 
-![KRAZ3 · 84a](steps/kraz3-84a.png)
+![KRAZ3 · 88a](steps/kraz3-88a.png)
 
-## 85 / 150
+## 89 / 159
 
 [PDF 85](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=85) · 1 × `2780:0` · 2 × `98347:15`
 
@@ -1336,9 +1406,9 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Stecke einen schwarzen Stift in das freie Loch der gebogenen Verkleidung. Drücke zwei weiße Krallen darauf, eine steil und eine flach.
 
-![KRAZ3 · 85](steps/kraz3-85.png)
+![KRAZ3 · 89](steps/kraz3-89.png)
 
-## 86 / 150
+## 90 / 159
 
 [PDF 85](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=85)
 
@@ -1350,27 +1420,27 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Halte die Wange hinter den Sensor, das hintere Ende etwas angehoben. Stecke den unteren schwarzen Stift in die runde Hülse an der linken Seite des Sensors.
 
-![KRAZ3 · 86](steps/kraz3-86.png)
+![KRAZ3 · 90](steps/kraz3-90.png)
 
-![KRAZ3 · 86a](steps/kraz3-86a.png)
+![KRAZ3 · 90a](steps/kraz3-90a.png)
 
-## 87 / 150
+## 91 / 159
 
 [PDF 86](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=86) · 2 × `2780:0` · 1 × `32054:4` · 1 × `61071:15` · 1 × `64683:15` · 1 × `98568:4`
 
-**EN** · Mirror the left cheek from step 84. Insert the red pin with its blade from behind.
+**EN** · Mirror the left cheek from step 88. Insert the red pin with its blade from behind.
 
-**NB** · Speilvend venstre kinn fra trinn 84. Sett inn den røde pinnen med bladet bakfra.
+**NB** · Speilvend venstre kinn fra trinn 88. Sett inn den røde pinnen med bladet bakfra.
 
-**RU** · Соберите щёку зеркально по шагу 84. Вставьте красный штифт с лезвием сзади.
+**RU** · Соберите щёку зеркально по шагу 88. Вставьте красный штифт с лезвием сзади.
 
-**DE** · Baue die linke Wange aus Schritt 84 spiegelverkehrt. Stecke den roten Stift mit der Klinge von hinten ein.
+**DE** · Baue die linke Wange aus Schritt 88 spiegelverkehrt. Stecke den roten Stift mit der Klinge von hinten ein.
 
-![KRAZ3 · 87](steps/kraz3-87.png)
+![KRAZ3 · 91](steps/kraz3-91.png)
 
-![KRAZ3 · 87a](steps/kraz3-87a.png)
+![KRAZ3 · 91a](steps/kraz3-91a.png)
 
-## 88 / 150
+## 92 / 159
 
 [PDF 86](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=86) · 1 × `2780:0` · 2 × `98347:15`
 
@@ -1382,9 +1452,9 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Stecke einen schwarzen Stift in das freie Loch der gebogenen Verkleidung. Drücke zwei weiße Krallen darauf, eine steil und eine flach.
 
-![KRAZ3 · 88](steps/kraz3-88.png)
+![KRAZ3 · 92](steps/kraz3-92.png)
 
-## 89 / 150
+## 93 / 159
 
 [PDF 86](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=86)
 
@@ -1396,11 +1466,11 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Stecke den unteren schwarzen Stift in die Hülse an der rechten Seite des Sensors, das hintere Ende wieder etwas angehoben.
 
-![KRAZ3 · 89](steps/kraz3-89.png)
+![KRAZ3 · 93](steps/kraz3-93.png)
 
-![KRAZ3 · 89a](steps/kraz3-89a.png)
+![KRAZ3 · 93a](steps/kraz3-93a.png)
 
-## 90 / 150
+## 94 / 159
 
 [PDF 87–88](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=87)
 
@@ -1412,11 +1482,11 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Schiebe beide Wangen ganz nach vorn und drücke ihre hinteren Enden nach unten. Die zwei senkrechten schwarzen Stifte gehen in die runden Löcher der weißen Verkleidungen.
 
-![KRAZ3 · 90](steps/kraz3-90.png)
+![KRAZ3 · 94](steps/kraz3-94.png)
 
-![KRAZ3 · 90a](steps/kraz3-90a.png)
+![KRAZ3 · 94a](steps/kraz3-94a.png)
 
-## 91 / 150
+## 95 / 159
 
 [PDF 89](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=89) · 1 × `2736:71` · 1 × `32005:0` · 1 × `4519:71` · 1 × `59443:4` · 1 × `6628:0`
 
@@ -1428,11 +1498,11 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Stecke eine graue Kugelachse in ein Ende einer roten Muffe und eine graue 3L-Achse in das andere. Drücke die kurze Stange auf die Kugel. Drücke den schwarzen Kugelstift mit der Kugel zuerst ins untere Ende.
 
-![KRAZ3 · 91](steps/kraz3-91.png)
+![KRAZ3 · 95](steps/kraz3-95.png)
 
-![KRAZ3 · 91a](steps/kraz3-91a.png)
+![KRAZ3 · 95a](steps/kraz3-95a.png)
 
-## 92 / 150
+## 96 / 159
 
 [PDF 89](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=89)
 
@@ -1444,11 +1514,11 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Schiebe die Achse von links durch das kleine Loch vorn unter dem Fenster des Sensors.
 
-![KRAZ3 · 92](steps/kraz3-92.png)
+![KRAZ3 · 96](steps/kraz3-96.png)
 
-![KRAZ3 · 92a](steps/kraz3-92a.png)
+![KRAZ3 · 96a](steps/kraz3-96a.png)
 
-## 93 / 150
+## 97 / 159
 
 [PDF 90](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=90) · 1 × `2736:71` · 1 × `32005:0` · 1 × `59443:4` · 1 × `6628:0`
 
@@ -1460,11 +1530,11 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Baue die zweite Stange mit einem roten Verbinder, einer grauen Kugel, einer kurzen Stange und einem schwarzen Kugelstift. Sie hat keine eigene Achse.
 
-![KRAZ3 · 93](steps/kraz3-93.png)
+![KRAZ3 · 97](steps/kraz3-97.png)
 
-![KRAZ3 · 93a](steps/kraz3-93a.png)
+![KRAZ3 · 97a](steps/kraz3-97a.png)
 
-## 94 / 150
+## 98 / 159
 
 [PDF 90](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=90)
 
@@ -1476,27 +1546,27 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Drücke den Verbinder von rechts auf das freie Ende der grauen Achse. Beide Stangen müssen frei schwingen.
 
-![KRAZ3 · 94](steps/kraz3-94.png)
+![KRAZ3 · 98](steps/kraz3-98.png)
 
-![KRAZ3 · 94a](steps/kraz3-94a.png)
+![KRAZ3 · 98a](steps/kraz3-98a.png)
 
-![KRAZ3 · 94b](steps/kraz3-94b.png)
+![KRAZ3 · 98b](steps/kraz3-98b.png)
 
-## 95 / 150
+## 99 / 159
 
 [PDF 91](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=91)
 
-**EN** · Lower the head onto the robot. The long red block at the bottom goes between the two red double blocks, the two links hang outside the cranks.
+**EN** · Lower the head and hold it until step 100. The long red block at the bottom goes between the two red double blocks, the two links hang outside the cranks.
 
-**NB** · Senk hodet ned på roboten. Den lange røde klossen nederst går ned mellom de to røde dobbeltklossene, de to stengene henger utenfor sveivene.
+**NB** · Senk hodet og hold det til trinn 100. Den lange røde klossen nederst går ned mellom de to røde dobbeltklossene, de to stengene henger utenfor sveivene.
 
-**RU** · Опустите голову на робота. Длинный красный блок внизу входит между двумя красными двойными блоками, обе тяги висят снаружи от кривошипов.
+**RU** · Опустите голову и удерживайте её до шага 100. Длинный красный блок внизу входит между двумя красными двойными блоками, обе тяги висят снаружи от кривошипов.
 
-**DE** · Senke den Kopf auf den Roboter. Der lange rote Block unten geht zwischen die zwei roten Doppelblöcke, die zwei Stangen hängen außen an den Kurbeln.
+**DE** · Senke den Kopf ab und halte ihn bis Schritt 100 fest. Der lange rote Block unten geht zwischen die zwei roten Doppelblöcke, die zwei Stangen hängen außen an den Kurbeln.
 
-![KRAZ3 · 95](steps/kraz3-95.png)
+![KRAZ3 · 99](steps/kraz3-99.png)
 
-## 96 / 150
+## 100 / 159
 
 [PDF 91](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=91) · 1 × `32209:72` · 1 × `3713:4`
 
@@ -1508,11 +1578,11 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Drehe das Modell um. Drücke eine rote Buchse auf das kurze Ende der dunkelgrauen Achse mit Anschlag. Schiebe die Achse von hinten durch den hinteren Doppelblock, den Hals und den vorderen Doppelblock in den roten Verbinder.
 
-![KRAZ3 · 96](steps/kraz3-96.png)
+![KRAZ3 · 100](steps/kraz3-100.png)
 
-![KRAZ3 · 96a](steps/kraz3-96a.png)
+![KRAZ3 · 100a](steps/kraz3-100a.png)
 
-## 97 / 150
+## 101 / 159
 
 [PDF 92](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=92)
 
@@ -1524,59 +1594,63 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Drehe die Vorderseite zu dir. Drücke die schwarzen Kugelstifte der zwei Stangen in die äußeren Löcher der Kurbeln. Drehe eine schwarze Seitenachse langsam von Hand, der Kopf muss ohne Klemmen nicken und wackeln.
 
-![KRAZ3 · 97](steps/kraz3-97.png)
+![KRAZ3 · 101](steps/kraz3-101.png)
 
-![KRAZ3 · 97a](steps/kraz3-97a.png)
+![KRAZ3 · 101a](steps/kraz3-101a.png)
 
-## 98 / 150
-
-[PDF 93](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=93) · 1 × 25 cm
-
-**EN** · Plug a 25 cm cable into the medium motor from below. Lead it up in front of the motor. The free end comes later into port A.
-
-**NB** · Koble en 25 cm-kabel til den mellomstore motoren nedenfra. Før den opp foran motoren. Den ledige enden skal senere i port A.
-
-**RU** · Снизу подключите к среднему мотору кабель 25 см. Проведите его вверх перед мотором. Свободный конец позже пойдёт в порт A.
-
-**DE** · Stecke ein 25-cm-Kabel von unten in den mittleren Motor. Führe es vor dem Motor nach oben. Das freie Ende kommt später in Anschluss A.
-
-![KRAZ3 · 98](steps/kraz3-98.png)
-
-![KRAZ3 · 98a](steps/kraz3-98a.png)
-
-## 99 / 150
+## 102 / 159
 
 [PDF 93](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=93) · 1 × 25 cm
 
-**EN** · Plug the second 25 cm cable into the top of the left large motor. Lead it forward past the neck. Its free end is for port B.
+**EN** · Tip the robot back and plug a 25 cm cable into the medium motor from below. Lead it up in front of the motor. The free end comes later into port A.
 
-**NB** · Koble den andre 25 cm-kabelen til toppen av den venstre store motoren. Før den forover forbi halsen. Den ledige enden er til port B.
+**NB** · Vipp roboten bakover og sett en 25 cm kabel inn i den mellomstore motoren nedenfra. Før den opp foran motoren. Den ledige enden skal senere i port A.
 
-**RU** · Подключите второй кабель 25 см сверху к левому большому мотору. Проведите его вперёд мимо шеи. Свободный конец для порта B.
+**RU** · Наклоните робота назад и подключите кабель 25 см к среднему мотору снизу. Проведите его вверх перед мотором. Свободный конец позже пойдёт в порт A.
 
-**DE** · Stecke das zweite 25-cm-Kabel oben in den linken großen Motor. Führe es am Hals vorbei nach vorn. Das freie Ende ist für Anschluss B.
+**DE** · Kippe den Roboter nach hinten und stecke ein 25-cm-Kabel von unten in den mittleren Motor. Führe es vor dem Motor nach oben. Das freie Ende kommt später in Anschluss A.
 
-![KRAZ3 · 99](steps/kraz3-99.png)
+![KRAZ3 · 102](steps/kraz3-102.png)
 
-![KRAZ3 · 99a](steps/kraz3-99a.png)
+![KRAZ3 · 102a](steps/kraz3-102a.png)
 
-## 100 / 150
+## 103 / 159
 
 [PDF 93](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=93) · 1 × 25 cm
 
-**EN** · Plug a 25 cm cable into the right motor. Loop it past the neck towards port C.
+**EN** · Plug a 25 cm cable into motor B. Curve it forwards below the crank, then up in front of the moving link. Keep the loop clear as you turn the crank slowly.
 
-**NB** · Koble en 25 cm-kabel til høyre motor. Før den i en bue forbi halsen mot port C.
+**NB** · Sett en 25 cm kabel i motor B. Bøy den frem under sveiven, så opp foran den bevegelige stangen. Drei sveiven sakte og sjekk at løkken går klar.
 
-**RU** · Подключите кабель 25 см к правому мотору. Обведите его вокруг шеи к порту C.
+**RU** · Подключите кабель 25 см к мотору B. Проведите кабель вперёд под кривошипом, затем вверх перед подвижной тягой. Медленно поверните кривошип и проверьте зазор.
 
-**DE** · Stecke ein 25-cm-Kabel in den rechten Motor. Führe es im Bogen am Hals vorbei zu Anschluss C.
+**DE** · Stecke ein 25 cm langes Kabel in Motor B. Führe es unter der Kurbel nach vorne und vor der beweglichen Stange hoch. Drehe die Kurbel langsam und prüfe den Abstand.
 
-![KRAZ3 · 100](steps/kraz3-100.png)
+![KRAZ3 · 103](steps/kraz3-103.png)
 
-![KRAZ3 · 100a](steps/kraz3-100a.png)
+![KRAZ3 · 103a](steps/kraz3-103a.png)
 
-## 101 / 150
+![KRAZ3 · 103b](steps/kraz3-103b.png)
+
+## 104 / 159
+
+[PDF 93](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=93) · 1 × 25 cm
+
+**EN** · Plug a 25 cm cable into motor C. Curve it forwards below the crank, then up in front of the moving link. Keep the loop clear as you turn the crank slowly.
+
+**NB** · Sett en 25 cm kabel i motor C. Bøy den frem under sveiven, så opp foran den bevegelige stangen. Drei sveiven sakte og sjekk at løkken går klar.
+
+**RU** · Подключите кабель 25 см к мотору C. Проведите кабель вперёд под кривошипом, затем вверх перед подвижной тягой. Медленно поверните кривошип и проверьте зазор.
+
+**DE** · Stecke ein 25 cm langes Kabel in Motor C. Führe es unter der Kurbel nach vorne und vor der beweglichen Stange hoch. Drehe die Kurbel langsam und prüfe den Abstand.
+
+![KRAZ3 · 104](steps/kraz3-104.png)
+
+![KRAZ3 · 104a](steps/kraz3-104a.png)
+
+![KRAZ3 · 104b](steps/kraz3-104b.png)
+
+## 105 / 159
 
 [PDF 94](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=94) · 1 × 50 cm
 
@@ -1588,11 +1662,11 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Stecke das 50-cm-Kabel in den Infrarotsensor, bis der Stecker einrastet. Lass eine Schlaufe für den Kopf. Führe das Kabel zwischen den Motoren unter den Roboter zu Anschluss 4.
 
-![KRAZ3 · 101](steps/kraz3-101.png)
+![KRAZ3 · 105](steps/kraz3-105.png)
 
-![KRAZ3 · 101a](steps/kraz3-101a.png)
+![KRAZ3 · 105a](steps/kraz3-105a.png)
 
-## 102 / 150
+## 106 / 159
 
 [PDF 95](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=95) · 1 × `95646:15`
 
@@ -1604,41 +1678,69 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Setze den Akku oder 6 AA-Batterien ein. Drehe die Rückseite des EV3 zu dir, Anschlüsse A bis D oben.
 
-![KRAZ3 · 102](steps/kraz3-102.png)
+![KRAZ3 · 106](steps/kraz3-106.png)
 
-## 103 / 150
+## 107 / 159
 
-[PDF 96](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=96) · 4 × `2780:0` · 1 × `32316:0` · 1 × `41669:4` · 1 × `43093:1` · 1 × `64393:15`
+[PDF 96](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=96) · 4 × `2780:0` · 1 × `32316:0`
 
-**EN** · Fit black pins in holes 1 and 2 from the front, 3 and 5 from behind. Add the panel, tip back. Fit the blue pin round end first, then the red tooth.
+**EN** · Count holes from the end nearest the EV3 centre. Insert black pins from the front into holes 1 and 2. From behind, insert two more in holes 3 and 5.
 
-**NB** · Sett svarte pinner i hull 1 og 2 forfra, 3 og 5 bakfra. Fest panelet med spissen bakover. Sett den blå pinnen inn med rund ende først, så den røde tannen.
+**NB** · Tell fra enden nærmest midten av EV3. Sett svarte pinner i hull 1 og 2 forfra. Sett to til i hull 3 og 5 bakfra.
 
-**RU** · Вставьте чёрные штифты спереди в отверстия 1 и 2, сзади в 3 и 5. Наденьте панель остриём назад. Вставьте синий штифт круглым концом и наденьте красный зуб.
+**RU** · Считайте отверстия от конца, ближайшего к центру EV3. Спереди вставьте чёрные штифты в отверстия 1 и 2. Сзади вставьте ещё два в отверстия 3 и 5.
 
-**DE** · Stecke schwarze Stifte von vorn in Loch 1 und 2, von hinten in 3 und 5. Befestige die Verkleidung mit der Spitze nach hinten. Stecke den blauen Stift mit dem runden Ende zuerst ein, dann den roten Zahn.
+**DE** · Zähle vom Ende näher an der Mitte des EV3. Stecke schwarze Stifte von vorne in Loch 1 und 2. Stecke zwei weitere von hinten in Loch 3 und 5.
 
-![KRAZ3 · 103](steps/kraz3-103.png)
+![KRAZ3 · 107](steps/kraz3-107.png)
 
-![KRAZ3 · 103a](steps/kraz3-103a.png)
+## 108 / 159
 
-## 104 / 150
+[PDF 96](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=96) · 1 × `41669:4` · 1 × `43093:1` · 1 × `64393:15`
 
-[PDF 96](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=96) · 4 × `2780:0` · 1 × `32316:0` · 1 × `41669:4` · 1 × `43093:1` · 1 × `64681:15`
+**EN** · Press the long panel onto the two rear pins, tip back. Insert the blue pin round end first from the front. Slide the red tooth onto the cross.
 
-**EN** · Build the second wing as a mirror image with the other long panel.
+**NB** · Trykk det lange panelet på de to bakre pinnene med spissen bakover. Sett inn den blå pinnen forfra med rund ende først. Skyv den røde tannen på krysset.
 
-**NB** · Bygg den andre vingen som et speilbilde med det andre lange panelet.
+**RU** · Наденьте длинную панель на два задних штифта остриём назад. Спереди вставьте синий штифт круглым концом вперёд. Наденьте красный зуб на крестовину.
 
-**RU** · Соберите второе крыло зеркально с другой длинной панелью.
+**DE** · Drücke das lange Paneel auf die beiden hinteren Stifte, Spitze nach hinten. Stecke den blauen Stift mit dem runden Ende zuerst von vorne ein. Schiebe den roten Zahn auf das Kreuz.
 
-**DE** · Baue den zweiten Flügel als Spiegelbild mit der anderen langen Verkleidung.
+![KRAZ3 · 108](steps/kraz3-108.png)
 
-![KRAZ3 · 104](steps/kraz3-104.png)
+![KRAZ3 · 108a](steps/kraz3-108a.png)
 
-![KRAZ3 · 104a](steps/kraz3-104a.png)
+## 109 / 159
 
-## 105 / 150
+[PDF 96](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=96) · 4 × `2780:0` · 1 × `32316:0`
+
+**EN** · Count holes from the end nearest the EV3 centre. Insert black pins from the front into holes 1 and 2. From behind, insert two more in holes 3 and 5.
+
+**NB** · Tell fra enden nærmest midten av EV3. Sett svarte pinner i hull 1 og 2 forfra. Sett to til i hull 3 og 5 bakfra.
+
+**RU** · Считайте отверстия от конца, ближайшего к центру EV3. Спереди вставьте чёрные штифты в отверстия 1 и 2. Сзади вставьте ещё два в отверстия 3 и 5.
+
+**DE** · Zähle vom Ende näher an der Mitte des EV3. Stecke schwarze Stifte von vorne in Loch 1 und 2. Stecke zwei weitere von hinten in Loch 3 und 5.
+
+![KRAZ3 · 109](steps/kraz3-109.png)
+
+## 110 / 159
+
+[PDF 96](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=96) · 1 × `41669:4` · 1 × `43093:1` · 1 × `64681:15`
+
+**EN** · Press the long panel onto the two rear pins, tip back. Insert the blue pin round end first from the front. Slide the red tooth onto the cross.
+
+**NB** · Trykk det lange panelet på de to bakre pinnene med spissen bakover. Sett inn den blå pinnen forfra med rund ende først. Skyv den røde tannen på krysset.
+
+**RU** · Наденьте длинную панель на два задних штифта остриём назад. Спереди вставьте синий штифт круглым концом вперёд. Наденьте красный зуб на крестовину.
+
+**DE** · Drücke das lange Paneel auf die beiden hinteren Stifte, Spitze nach hinten. Stecke den blauen Stift mit dem runden Ende zuerst von vorne ein. Schiebe den roten Zahn auf das Kreuz.
+
+![KRAZ3 · 110](steps/kraz3-110.png)
+
+![KRAZ3 · 110a](steps/kraz3-110a.png)
+
+## 111 / 159
 
 [PDF 96](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=96)
 
@@ -1650,57 +1752,61 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Drücke die zwei freien Stifte jedes Flügels in die Löcher oben an der Rückseite des EV3. Die Flügel zeigen nach hinten.
 
-![KRAZ3 · 105](steps/kraz3-105.png)
+![KRAZ3 · 111](steps/kraz3-111.png)
 
-![KRAZ3 · 105a](steps/kraz3-105a.png)
+![KRAZ3 · 111a](steps/kraz3-111a.png)
 
-## 106 / 150
+## 112 / 159
 
 [PDF 97](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=97)
 
-**EN** · Turn the display to you. Push the EV3 between the two front uprights, up to the cross beam. Pull the free cable ends up on the way and pinch none of them.
+**EN** · Slide the EV3 in, display towards you, up to the cross beam. Keep A, B and C up and the infrared cable underneath, with its loop free. Hold the EV3 until step 113.
 
-**NB** · Snu skjermen mot deg. Skyv EV3-en inn mellom de to fremre stolpene, helt til tverrbjelken. Trekk de ledige kabelendene opp underveis, og klem ingen av dem.
+**NB** · Skyv EV3 inn til tverrbjelken med skjermen mot deg. Hold A, B og C oppe og den infrarøde kabelen under, med løkken fri. Hold EV3 til trinn 113.
 
-**RU** · Поверните экран к себе. Вставьте EV3 между двумя передними стойками до поперечной балки. При этом вытяните свободные концы кабелей вверх и не зажмите их.
+**RU** · Задвиньте EV3 до поперечины экраном к себе. Держите A, B и C сверху, кабель ИК-датчика снизу, не зажимая петлю. Придерживайте EV3 до шага 113.
 
-**DE** · Drehe das Display zu dir. Schiebe den EV3 zwischen die zwei vorderen Pfosten bis an den Querträger. Ziehe dabei die freien Kabelenden nach oben und klemme keines ein.
+**DE** · Schiebe den EV3 bis zum Querbalken, Display zu dir. Halte A, B und C oben und das Infrarotkabel unten, mit freier Schlaufe. Halte den EV3 bis Schritt 113 fest.
 
-![KRAZ3 · 106](steps/kraz3-106.png)
+![KRAZ3 · 112](steps/kraz3-112.png)
 
-## 107 / 150
+![KRAZ3 · 112a](steps/kraz3-112a.png)
+
+## 113 / 159
 
 [PDF 97](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=97) · 2 × `32054:4`
 
-**EN** · Push a red stop pin from the outside through hole 4 of each upright into the EV3, counted from the top.
+**EN** · Find the fourth round hole below each top cross (position 5). Push the red stop pins through from outside into the EV3. The arms lock the top in steps 122 and 130.
 
-**NB** · Skyv en rød stoppepinne fra utsiden gjennom hull 4 i hver stolpe inn i EV3-en, talt ovenfra.
+**NB** · Finn det fjerde runde hullet under hvert øvre kryss (plass 5). Skyv de røde stoppepinnene gjennom utenfra og inn i EV3. Armene låser toppen i trinn 122 og 130.
 
-**RU** · Снаружи проденьте в EV3 через отверстие 4 каждой стойки, считая сверху, красный штифт с упором.
+**RU** · Найдите четвёртое круглое отверстие под каждой верхней крестовиной (позиция 5). Снаружи вставьте через них красные штифты с упором в EV3. Руки закрепят верх на шагах 122 и 130.
 
-**DE** · Schiebe von außen durch Loch 4 jedes Pfostens, von oben gezählt, einen roten Anschlagstift in den EV3.
+**DE** · Suche das vierte runde Loch unter jedem oberen Kreuz (Position 5). Drücke die roten Stifte mit Anschlag von außen hindurch in den EV3. Die Arme sichern das obere Ende in den Schritten 122 und 130.
 
-![KRAZ3 · 107](steps/kraz3-107.png)
+![KRAZ3 · 113](steps/kraz3-113.png)
 
-![KRAZ3 · 107a](steps/kraz3-107a.png)
+![KRAZ3 · 113a](steps/kraz3-113a.png)
 
-## 108 / 150
+![KRAZ3 · 113b](steps/kraz3-113b.png)
+
+## 114 / 159
 
 [PDF 97](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=97)
 
-**EN** · Plug the free ends in at the top: medium motor into A, left large motor into B, right large motor into C. Port D stays empty.
+**EN** · Plug the medium motor into A. Facing the display, plug your left motor (robot’s right) into B and your right motor (robot’s left) into C. Leave D empty.
 
-**NB** · Koble til de ledige endene øverst: mellomstor motor i A, venstre store motor i B, høyre store motor i C. Port D er tom.
+**NB** · Koble den mellomstore motoren til A. Sett mot skjermen går motoren til venstre (robotens høyre) til B og den til høyre (robotens venstre) til C. La D stå tom.
 
-**RU** · Подключите свободные концы сверху: средний мотор к A, левый большой мотор к B, правый большой мотор к C. Порт D остаётся пустым.
+**RU** · Подключите средний мотор к A. Глядя на экран, подключите левый мотор (правый у робота) к B, а правый (левый у робота) к C. Оставьте D свободным.
 
-**DE** · Stecke die freien Enden oben ein: mittlerer Motor in A, linker großer Motor in B, rechter großer Motor in C. Anschluss D bleibt leer.
+**DE** · Stecke den mittleren Motor in A. Vom Display aus kommt dein linker Motor (rechts am Roboter) an B und dein rechter (links am Roboter) an C. Lass D frei.
 
-![KRAZ3 · 108](steps/kraz3-108.png)
+![KRAZ3 · 114](steps/kraz3-114.png)
 
-![KRAZ3 · 108a](steps/kraz3-108a.png)
+![KRAZ3 · 114a](steps/kraz3-114a.png)
 
-## 109 / 150
+## 115 / 159
 
 [PDF 97](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=97)
 
@@ -1712,11 +1818,11 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Kippe den Roboter etwas nach hinten. Stecke das Kabel des Infrarotsensors von unten in Anschluss 4.
 
-![KRAZ3 · 109](steps/kraz3-109.png)
+![KRAZ3 · 115](steps/kraz3-115.png)
 
-![KRAZ3 · 109a](steps/kraz3-109a.png)
+![KRAZ3 · 115a](steps/kraz3-115a.png)
 
-## 110 / 150
+## 116 / 159
 
 [PDF 98](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=98) · 1 × `2780:0` · 1 × `32054:4` · 1 × `41239:0` · 1 × `6558:1`
 
@@ -1728,39 +1834,55 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Setze den langen blauen Stift mittig in Loch 1. Stecke den schwarzen in Loch 3. Stecke den roten von derselben Seite wie den schwarzen in Loch 11.
 
-![KRAZ3 · 110](steps/kraz3-110.png)
+![KRAZ3 · 116](steps/kraz3-116.png)
 
-## 111 / 150
+## 117 / 159
 
 [PDF 99](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=99) · 1 × `32062:4` · 1 × `32271:0` · 1 × `43093:1`
 
-**EN** · Attach the bent beam with its short arm up and forward. Insert the blue pin between the pins, round end first. Centre the red axle in the tip.
+**EN** · Attach the bent beam, short arm up and forward. Insert the blue pin between the pins, round end first. Push the red axle in from outside until flush, one stud free inside.
 
-**NB** · Fest den bøyde bjelken med den korte armen opp og frem. Sett den blå pinnen mellom pinnene med rund ende først. Sentrer den røde akselen i spissen.
+**NB** · Fest vinkelbjelken med kort arm opp og frem. Sett den blå pinnen mellom pinnene med rund ende først. Skyv den røde akselen inn utenfra til den flukter, ett hull fritt innenfor.
 
-**RU** · Закрепите изогнутую балку коротким плечом вверх и вперёд. Между штифтами вставьте синий штифт круглым концом. Выровняйте красную ось по центру на конце балки.
+**RU** · Прикрепите изогнутую балку коротким плечом вверх и вперёд. Вставьте синий штифт между штифтами круглым концом вперёд. Вставьте красную ось снаружи заподлицо, оставив внутри один модуль.
 
-**DE** · Befestige den gebogenen Träger mit dem kurzen Arm nach vorn oben. Stecke den blauen Stift dazwischen, rundes Ende zuerst. Setze die rote Achse mittig in die Spitze.
+**DE** · Befestige den Winkelbalken mit dem kurzen Schenkel nach oben und vorn. Setze den blauen Stift mit dem runden Ende zuerst dazwischen. Schiebe die rote Achse von außen bündig ein, innen steht eine Noppe über.
 
-![KRAZ3 · 111](steps/kraz3-111.png)
+![KRAZ3 · 117](steps/kraz3-117.png)
 
-## 112 / 150
+![KRAZ3 · 117a](steps/kraz3-117a.png)
 
-[PDF 100](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=100) · 1 × `2780:0` · 1 × `32062:4` · 1 × `32348:0` · 1 × `6536:4`
+## 118 / 159
 
-**EN** · Fit the red block inside and the bent beam on the blue pin. Insert the red axle from outside. From inside, fit the black pin two holes below it.
+[PDF 100](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=100) · 1 × `32348:0` · 1 × `6536:4`
 
-**NB** · Fest den røde klossen på innsiden og den bøyde bjelken på den blå pinnen. Skyv inn den røde akselen utenfra. Sett inn den svarte pinnen innenfra to hull lenger ned.
+**EN** · Fit the red block inside and press the bent beam onto the blue pin.
 
-**RU** · Изнутри наденьте красный блок, а на синий штифт изогнутую балку. Вставьте красную ось снаружи. На два отверстия ниже вставьте чёрный штифт изнутри.
+**NB** · Fest den røde klossen på innsiden og trykk vinkelbjelken på den blå pinnen.
 
-**DE** · Setze den roten Block innen und den gebogenen Träger auf den blauen Stift. Schiebe die rote Achse von außen ein. Stecke den schwarzen Stift zwei Löcher tiefer von innen ein.
+**RU** · Изнутри прикрепите красный блок и наденьте изогнутую балку на синий штифт.
 
-![KRAZ3 · 112](steps/kraz3-112.png)
+**DE** · Befestige den roten Block innen und drücke den Winkelbalken auf den blauen Stift.
 
-![KRAZ3 · 112a](steps/kraz3-112a.png)
+![KRAZ3 · 118](steps/kraz3-118.png)
 
-## 113 / 150
+## 119 / 159
+
+[PDF 100](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=100) · 1 × `2780:0` · 1 × `32062:4`
+
+**EN** · Insert the red axle from outside. Fit the black pin from inside, leaving one hole free between pin and axle.
+
+**NB** · Skyv inn den røde akselen utenfra. Sett inn den svarte pinnen innenfra med ett ledig hull mellom pinnen og akselen.
+
+**RU** · Вставьте красную ось снаружи. Вставьте чёрный штифт изнутри, оставив одно свободное отверстие между штифтом и осью.
+
+**DE** · Schiebe die rote Achse von außen ein. Stecke den schwarzen Stift von innen ein. Lass zwischen Stift und Achse ein Loch frei.
+
+![KRAZ3 · 119](steps/kraz3-119.png)
+
+![KRAZ3 · 119a](steps/kraz3-119a.png)
+
+## 120 / 159
 
 [PDF 101](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=101) · 2 × `2780:0` · 1 × `42003:4` · 1 × `6536:4` · 1 × `6628:0`
 
@@ -1772,9 +1894,9 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Drücke auf die rote Achse einen kurzen roten Block und auf den inneren schwarzen Stift einen langen roten Block. Stecke von außen einen schwarzen Kugelstift in das zweite Loch über dem blauen Stift. Stecke schwarze Stifte in die zwei Löcher für den Sensor.
 
-![KRAZ3 · 113](steps/kraz3-113.png)
+![KRAZ3 · 120](steps/kraz3-120.png)
 
-## 114 / 150
+## 121 / 159
 
 [PDF 102](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=102) · 1 × `95648:15`
 
@@ -1786,11 +1908,11 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Drücke den Berührungssensor auf die zwei schwarzen Stifte, roter Knopf nach vorn oben.
 
-![KRAZ3 · 114](steps/kraz3-114.png)
+![KRAZ3 · 121](steps/kraz3-121.png)
 
-![KRAZ3 · 114a](steps/kraz3-114a.png)
+![KRAZ3 · 121a](steps/kraz3-121a.png)
 
-## 115 / 150
+## 122 / 159
 
 [PDF 103–104](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=103)
 
@@ -1802,11 +1924,11 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Schiebe Loch 9 des Arms auf die linke schwarze Seitenachse. Der rote Anschlagstift geht in den Winkelträger, der lange blaue Stift in die Seite des EV3.
 
-![KRAZ3 · 115](steps/kraz3-115.png)
+![KRAZ3 · 122](steps/kraz3-122.png)
 
-![KRAZ3 · 115a](steps/kraz3-115a.png)
+![KRAZ3 · 122a](steps/kraz3-122a.png)
 
-## 116 / 150
+## 123 / 159
 
 [PDF 105](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=105) · 1 × `32293:0` · 1 × `3648b:72` · 1 × `6628:0`
 
@@ -1818,71 +1940,89 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Stecke den Kugelstift in ein rundes Loch des Zahnrads. Schiebe das Zahnrad auf die Achse, Kugel hinten oben. Drücke die Stange auf beide Kugeln.
 
-![KRAZ3 · 116](steps/kraz3-116.png)
+![KRAZ3 · 123](steps/kraz3-123.png)
 
-![KRAZ3 · 116a](steps/kraz3-116a.png)
+![KRAZ3 · 123a](steps/kraz3-123a.png)
 
-## 117 / 150
+![KRAZ3 · 123b](steps/kraz3-123b.png)
+
+## 124 / 159
 
 [PDF 106](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=106) · 1 × 35 cm
 
-**EN** · Plug the 35 cm cable into the touch sensor. Loop it outside the left arm so the hand can move. Keep it clear of the track and plug it into port 1 underneath.
+**EN** · Plug the 35 cm cable into the touch sensor. Loop it outside the left arm so the hand can move. Tip the robot back and plug into port 1 underneath, clear of the track.
 
-**NB** · Koble 35 cm-kabelen til trykksensoren. Lag en løkke utenfor venstre arm så hånden kan bevege seg. Hold kabelen unna beltet og koble den til port 1 på undersiden.
+**NB** · Koble 35 cm-kabelen til trykksensoren. Lag en løkke utenfor venstre arm så hånden kan bevege seg. Vipp roboten bakover og koble til port 1 fra undersiden, unna beltet.
 
-**RU** · Подключите кабель 35 см к датчику касания. Оставьте свободную петлю снаружи левой руки, чтобы кисть двигалась. Проведите кабель мимо гусеницы к порту 1 снизу.
+**RU** · Подключите кабель 35 см к датчику касания. Оставьте свободную петлю снаружи левой руки, чтобы кисть двигалась. Наклоните робота назад и подключите кабель к порту 1 снизу, в стороне от гусеницы.
 
-**DE** · Stecke das 35-cm-Kabel in den Berührungssensor. Lass außen am linken Arm eine Schlaufe für die Hand. Halte das Kabel von der Kette fern und stecke es unten in Anschluss 1.
+**DE** · Stecke das 35-cm-Kabel in den Berührungssensor. Lass außen am linken Arm eine Schlaufe für die Hand. Kippe den Roboter nach hinten und stecke das Kabel unten in Anschluss 1, fern von der Kette.
 
-![KRAZ3 · 117](steps/kraz3-117.png)
+![KRAZ3 · 124](steps/kraz3-124.png)
 
-![KRAZ3 · 117a](steps/kraz3-117a.png)
+![KRAZ3 · 124a](steps/kraz3-124a.png)
 
-## 118 / 150
+## 125 / 159
 
 [PDF 107](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=107) · 1 × `2780:0` · 1 × `32054:4` · 1 × `41239:0` · 1 × `6558:1`
 
-**EN** · Mirror the left arm from step 110. Centre the blue pin in hole 1. Fit black and red pins in holes 3 and 11 from the same side.
+**EN** · Mirror the left arm from step 116. Centre the blue pin in hole 1. Fit black and red pins in holes 3 and 11 from the same side.
 
-**NB** · Speilvend venstre arm fra trinn 110. Sentrer den blå pinnen i hull 1. Sett den svarte og den røde i hull 3 og 11 fra samme side.
+**NB** · Speilvend venstre arm fra trinn 116. Sentrer den blå pinnen i hull 1. Sett den svarte og den røde i hull 3 og 11 fra samme side.
 
-**RU** · Соберите руку зеркально по шагу 110. Выровняйте синий штифт по центру отверстия 1. С одной стороны вставьте чёрный и красный штифты в отверстия 3 и 11.
+**RU** · Соберите руку зеркально по шагу 116. Выровняйте синий штифт по центру отверстия 1. С одной стороны вставьте чёрный и красный штифты в отверстия 3 и 11.
 
-**DE** · Baue den linken Arm aus Schritt 110 spiegelverkehrt. Setze den blauen Stift mittig in Loch 1. Stecke den schwarzen und den roten von derselben Seite in Loch 3 und 11.
+**DE** · Baue den linken Arm aus Schritt 116 spiegelverkehrt. Setze den blauen Stift mittig in Loch 1. Stecke den schwarzen und den roten von derselben Seite in Loch 3 und 11.
 
-![KRAZ3 · 118](steps/kraz3-118.png)
+![KRAZ3 · 125](steps/kraz3-125.png)
 
-## 119 / 150
+## 126 / 159
 
 [PDF 108](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=108) · 1 × `32062:4` · 1 × `32271:0` · 1 × `43093:1`
 
-**EN** · Press the long bent beam onto the blue and the black pin, its short arm pointing forward and up. Push a blue pin into the hole between them, round end first, and a red 2L axle into the cross hole at the tip.
+**EN** · Attach the bent beam, short arm up and forward. Insert the blue pin between the pins, round end first. Push the red axle in from outside until flush, one stud free inside.
 
-**NB** · Trykk den lange bøyde bjelken på den blå og den svarte pinnen med den korte armen skrått opp og forover. Skyv en blå pinne inn i hullet mellom dem med den runde enden først, og en rød 2L-aksel i krysshullet ytterst.
+**NB** · Fest vinkelbjelken med kort arm opp og frem. Sett den blå pinnen mellom pinnene med rund ende først. Skyv den røde akselen inn utenfra til den flukter, ett hull fritt innenfor.
 
-**RU** · Наденьте на синий и чёрный штифты длинную изогнутую балку коротким плечом вперёд и вверх. В отверстие между ними вставьте синий штифт круглым концом, а в крестовое отверстие на конце красную ось 2L.
+**RU** · Прикрепите изогнутую балку коротким плечом вверх и вперёд. Вставьте синий штифт между штифтами круглым концом вперёд. Вставьте красную ось снаружи заподлицо, оставив внутри один модуль.
 
-**DE** · Drücke den langen gebogenen Träger auf den blauen und den schwarzen Stift, kurzer Arm schräg nach vorn oben. Stecke in das Loch dazwischen einen blauen Stift mit dem runden Ende und in das Kreuzloch an der Spitze eine rote 2L-Achse.
+**DE** · Befestige den Winkelbalken mit dem kurzen Schenkel nach oben und vorn. Setze den blauen Stift mit dem runden Ende zuerst dazwischen. Schiebe die rote Achse von außen bündig ein, innen steht eine Noppe über.
 
-![KRAZ3 · 119](steps/kraz3-119.png)
+![KRAZ3 · 126](steps/kraz3-126.png)
 
-## 120 / 150
+![KRAZ3 · 126a](steps/kraz3-126a.png)
 
-[PDF 109](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=109) · 1 × `2780:0` · 1 × `32062:4` · 1 × `32348:0` · 1 × `6536:4`
+## 127 / 159
 
-**EN** · Fit the red block inside and the bent beam on the blue pin. Insert the red axle from outside. From inside, fit the black pin two holes below it.
+[PDF 109](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=109) · 1 × `32348:0` · 1 × `6536:4`
 
-**NB** · Fest den røde klossen på innsiden og den bøyde bjelken på den blå pinnen. Skyv inn den røde akselen utenfra. Sett inn den svarte pinnen innenfra to hull lenger ned.
+**EN** · Fit the red block inside and press the bent beam onto the blue pin.
 
-**RU** · Изнутри наденьте красный блок, а на синий штифт изогнутую балку. Вставьте красную ось снаружи. На два отверстия ниже вставьте чёрный штифт изнутри.
+**NB** · Fest den røde klossen på innsiden og trykk vinkelbjelken på den blå pinnen.
 
-**DE** · Setze den roten Block innen und den gebogenen Träger auf den blauen Stift. Schiebe die rote Achse von außen ein. Stecke den schwarzen Stift zwei Löcher tiefer von innen ein.
+**RU** · Изнутри прикрепите красный блок и наденьте изогнутую балку на синий штифт.
 
-![KRAZ3 · 120](steps/kraz3-120.png)
+**DE** · Befestige den roten Block innen und drücke den Winkelbalken auf den blauen Stift.
 
-![KRAZ3 · 120a](steps/kraz3-120a.png)
+![KRAZ3 · 127](steps/kraz3-127.png)
 
-## 121 / 150
+## 128 / 159
+
+[PDF 109](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=109) · 1 × `2780:0` · 1 × `32062:4`
+
+**EN** · Insert the red axle from outside. Fit the black pin from inside, leaving one hole free between pin and axle.
+
+**NB** · Skyv inn den røde akselen utenfra. Sett inn den svarte pinnen innenfra med ett ledig hull mellom pinnen og akselen.
+
+**RU** · Вставьте красную ось снаружи. Вставьте чёрный штифт изнутри, оставив одно свободное отверстие между штифтом и осью.
+
+**DE** · Schiebe die rote Achse von außen ein. Stecke den schwarzen Stift von innen ein. Lass zwischen Stift und Achse ein Loch frei.
+
+![KRAZ3 · 128](steps/kraz3-128.png)
+
+![KRAZ3 · 128a](steps/kraz3-128a.png)
+
+## 129 / 159
 
 [PDF 110](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=110) · 1 × `42003:4` · 1 × `6536:4` · 1 × `6628:0`
 
@@ -1894,11 +2034,11 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Drücke auf die rote Achse einen kurzen roten Block und auf den inneren schwarzen Stift einen langen roten Block. Stecke von außen einen schwarzen Kugelstift in das zweite Loch über dem blauen Stift. An dieser Hand ist kein Sensor.
 
-![KRAZ3 · 121](steps/kraz3-121.png)
+![KRAZ3 · 129](steps/kraz3-129.png)
 
-![KRAZ3 · 121a](steps/kraz3-121a.png)
+![KRAZ3 · 129a](steps/kraz3-129a.png)
 
-## 122 / 150
+## 130 / 159
 
 [PDF 111](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=111)
 
@@ -1910,27 +2050,29 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Schiebe Loch 9 des Arms auf die rechte Seitenachse. Der rote Anschlagstift geht in den Winkelträger, der lange blaue Stift in die Seite des EV3.
 
-![KRAZ3 · 122](steps/kraz3-122.png)
+![KRAZ3 · 130](steps/kraz3-130.png)
 
-![KRAZ3 · 122a](steps/kraz3-122a.png)
+![KRAZ3 · 130a](steps/kraz3-130a.png)
 
-## 123 / 150
+## 131 / 159
 
 [PDF 112](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=112) · 1 × `32293:0` · 1 × `3648b:72` · 1 × `6628:0`
 
-**EN** · Fit the second gear with ball pin and long link in the same way, but with the ball pin at the top front. So the hands move in turn. Turn both gears once all the way round by hand, nothing may rub or jam.
+**EN** · Fit the second gear with ball pin and long link in the same way, but with the ball pin at the top front. So the hands move in turn. Turn the gears slowly through a full turn and check that both links clear every cable.
 
-**NB** · Sett på det andre tannhjulet med kulepinne og lang stang på samme måte, men med kulepinnen øverst foran. Da beveger hendene seg etter tur. Drei begge tannhjulene en hel runde for hånd, ingenting skal gni eller henge.
+**NB** · Sett på det andre tannhjulet med kulepinne og lang stang på samme måte, men med kulepinnen øverst foran. Da beveger hendene seg etter tur. Drei tannhjulene sakte én hel runde og sjekk at begge stengene går klar av alle kablene.
 
-**RU** · Так же установите вторую шестерню с шаровым штифтом и длинной тягой, но шаровой штифт вверху спереди. Тогда кисти движутся по очереди. Поверните обе шестерни рукой на полный оборот, ничто не должно тереть или заедать.
+**RU** · Так же установите вторую шестерню с шаровым штифтом и длинной тягой, но шаровой штифт вверху спереди. Тогда кисти движутся по очереди. Медленно прокрутите шестерни на полный оборот и проверьте, не задевают ли тяги кабели.
 
-**DE** · Setze das zweite Zahnrad mit Kugelstift und langer Stange ebenso ein, aber mit dem Kugelstift oben vorn. So bewegen sich die Hände abwechselnd. Drehe beide Zahnräder von Hand einmal ganz herum, nichts darf reiben oder klemmen.
+**DE** · Setze das zweite Zahnrad mit Kugelstift und langer Stange ebenso ein, aber mit dem Kugelstift oben vorn. So bewegen sich die Hände abwechselnd. Drehe die Zahnräder langsam einmal ganz herum und prüfe, ob beide Stangen an allen Kabeln vorbeikommen.
 
-![KRAZ3 · 123](steps/kraz3-123.png)
+![KRAZ3 · 131](steps/kraz3-131.png)
 
-![KRAZ3 · 123a](steps/kraz3-123a.png)
+![KRAZ3 · 131a](steps/kraz3-131a.png)
 
-## 124 / 150
+![KRAZ3 · 131b](steps/kraz3-131b.png)
+
+## 132 / 159
 
 [PDF 113](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=113) · 4 × `2780:0` · 1 × `40490:0`
 
@@ -1942,9 +2084,9 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Baue das hintere Joch. Stecke von unten vier schwarze Stifte in Loch 1, 3, 7 und 9 eines 9L-Trägers.
 
-![KRAZ3 · 124](steps/kraz3-124.png)
+![KRAZ3 · 132](steps/kraz3-132.png)
 
-## 125 / 150
+## 133 / 159
 
 [PDF 114](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=114) · 2 × `48989:71`
 
@@ -1956,23 +2098,39 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Drücke oben zwei graue Blöcke mit vier Stiften ein, in Loch 2 und 4 und in Loch 6 und 8.
 
-![KRAZ3 · 125](steps/kraz3-125.png)
+![KRAZ3 · 133](steps/kraz3-133.png)
 
-## 126 / 150
+## 134 / 159
 
-[PDF 115](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=115) · 4 × `2780:0` · 2 × `32526:0`
+[PDF 115](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=115) · 2 × `32526:0`
 
-**EN** · Turn the yoke and attach the L beams. Point their short arms forward. Insert black pins from below in the last two holes of each short arm.
+**EN** · Turn the yoke and attach the L beams. Point their short arms forward.
 
-**NB** · Snu bakstykket og fest vinkelbjelkene. La de korte armene peke frem. Sett svarte pinner nedenfra i de to siste hullene på hver korte arm.
+**NB** · Snu bakstykket og fest vinkelbjelkene. La de korte armene peke frem.
 
-**RU** · Поверните перемычку и закрепите угловые балки. Направьте короткие плечи вперёд. Вставьте чёрные штифты снизу в два последних отверстия каждого короткого плеча.
+**RU** · Поверните перемычку и закрепите угловые балки. Направьте короткие плечи вперёд.
 
-**DE** · Drehe das Joch und befestige die Winkelträger. Richte die kurzen Arme nach vorn. Stecke schwarze Stifte von unten in die letzten beiden Löcher jedes kurzen Arms.
+**DE** · Drehe das Joch und befestige die Winkelträger. Richte die kurzen Arme nach vorn.
 
-![KRAZ3 · 126](steps/kraz3-126.png)
+![KRAZ3 · 134](steps/kraz3-134.png)
 
-## 127 / 150
+## 135 / 159
+
+[PDF 115](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=115) · 4 × `2780:0`
+
+**EN** · Push a black pin up from below into the corner and tip of each short arm. Leave the middle holes empty.
+
+**NB** · Skyv svarte pinner opp nedenfra i hjørnet og ytterst i hver korte arm. La de midterste hullene stå tomme.
+
+**RU** · Снизу вставьте по чёрному штифту в угол и конец каждого короткого плеча. Оставьте средние отверстия свободными.
+
+**DE** · Drücke von unten schwarze Stifte in die Ecke und ins Ende jedes kurzen Schenkels. Lass die mittleren Löcher frei.
+
+![KRAZ3 · 135](steps/kraz3-135.png)
+
+![KRAZ3 · 135a](steps/kraz3-135a.png)
+
+## 136 / 159
 
 [PDF 116](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=116) · 1 × `64391:15` · 1 × `64683:15`
 
@@ -1984,25 +2142,27 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Drücke an jedem Ende eine weiße Verkleidung von unten auf die zwei Stifte. Die Spitzen zeigen nach unten, die glatten Seiten nach außen.
 
-![KRAZ3 · 127](steps/kraz3-127.png)
+![KRAZ3 · 136](steps/kraz3-136.png)
 
-![KRAZ3 · 127a](steps/kraz3-127a.png)
+![KRAZ3 · 136a](steps/kraz3-136a.png)
 
-## 128 / 150
+## 137 / 159
 
 [PDF 117](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=117)
 
-**EN** · Press the yoke onto the backs of both large motors. The four pins go into the holes behind the sockets. Keep the head cable in front of the yoke.
+**EN** · Keep the infrared cable in front of the yoke. Slide the yoke in from behind under the wings, just above the motors. Press the four pins down behind the sockets.
 
-**NB** · Trykk bakstykket på bakkanten av begge de store motorene. De fire pinnene går i hullene bak kontaktene. Hold kabelen til hodet foran bakstykket.
+**NB** · Hold den infrarøde kabelen foran bakstykket. Skyv bakstykket inn bakfra under vingene like over motorene. Trykk de fire pinnene ned bak kontaktene.
 
-**RU** · Наденьте перемычку на оба больших мотора сзади. Четыре штифта входят в отверстия за гнёздами. Оставьте кабель головы перед перемычкой.
+**RU** · Держите кабель ИК-датчика перед перемычкой. Задвиньте перемычку сзади под крылья чуть выше моторов. Прижмите четыре штифта вниз за разъёмами.
 
-**DE** · Drücke das Joch hinten auf beide großen Motoren. Die vier Stifte kommen in die Löcher hinter den Buchsen. Lass das Kabel zum Kopf vor dem Joch.
+**DE** · Halte das Infrarotkabel vor dem Joch. Schiebe das Joch von hinten unter die Flügel, knapp über die Motoren. Drücke die vier Stifte hinter den Buchsen nach unten.
 
-![KRAZ3 · 128](steps/kraz3-128.png)
+![KRAZ3 · 137](steps/kraz3-137.png)
 
-## 129 / 150
+![KRAZ3 · 137a](steps/kraz3-137a.png)
+
+## 138 / 159
 
 [PDF 118](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=118) · 2 × `32184:4` · 2 × `4519:71` · 1 × `95650:15`
 
@@ -2014,9 +2174,9 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Stelle den Farbsensor mit der Linse nach unten und der Lasche nach hinten. Schiebe graue 3L-Achsen durch das obere und das untere Loch der Lasche. Drücke auf jeder Seite einen roten Doppelblock auf die Achsen.
 
-![KRAZ3 · 129](steps/kraz3-129.png)
+![KRAZ3 · 138](steps/kraz3-138.png)
 
-## 130 / 150
+## 139 / 159
 
 [PDF 118](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=118) · 2 × `2780:0` · 1 × `40490:0` · 1 × 25 cm
 
@@ -2028,11 +2188,11 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Stecke von hinten in das mittlere Loch jedes roten Doppelblocks einen schwarzen Stift. Drücke einen 9L-Träger mit Loch 4 und 6 auf die Stifte. Stecke das letzte 25-cm-Kabel oben in den Sensor.
 
-![KRAZ3 · 130](steps/kraz3-130.png)
+![KRAZ3 · 139](steps/kraz3-139.png)
 
-![KRAZ3 · 130a](steps/kraz3-130a.png)
+![KRAZ3 · 139a](steps/kraz3-139a.png)
 
-## 131 / 150
+## 140 / 159
 
 [PDF 118](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=118)
 
@@ -2044,25 +2204,27 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Drücke den 9L-Träger auf die vier schwarzen Stifte hinten an den roten Doppelblöcken der großen Motoren. Der Sensor hängt zwischen den Motoren, die Linse knapp über dem Boden.
 
-![KRAZ3 · 131](steps/kraz3-131.png)
+![KRAZ3 · 140](steps/kraz3-140.png)
 
-## 132 / 150
+## 141 / 159
 
 [PDF 119–120](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=119)
 
-**EN** · Tip the robot back. Connect the colour sensor to port 3 from below. Keep all cables clear of the tracks, gears and floor.
+**EN** · Tip the robot back and plug the colour sensor into port 3 from below. Loop the spare cable beside the right motor as you face the display, clear of cable 4. Keep the charger socket, tracks and floor clear.
 
-**NB** · Vipp roboten bakover. Koble fargesensoren til port 3 nedenfra. Hold alle kabler unna belter, tannhjul og gulv.
+**NB** · Vipp roboten bakover og koble fargesensoren til port 3 nedenfra. Legg resten i en løkke ved høyre motor sett mot skjermen, unna kabel 4. Hold ladekontakten, beltene og gulvet frie.
 
-**RU** · Наклоните робота назад. Подключите датчик цвета снизу к порту 3. Кабели не должны касаться гусениц, шестерён и пола.
+**RU** · Наклоните робота назад и подключите датчик цвета к порту 3 снизу. Уложите запас петлёй у правого мотора, если смотреть на экран, в стороне от кабеля 4. Не закрывайте гнездо зарядки и не касайтесь гусениц и пола.
 
-**DE** · Kippe den Roboter nach hinten. Schließe den Farbsensor von unten an Anschluss 3 an. Halte alle Kabel von Ketten, Zahnrädern und Boden fern.
+**DE** · Kippe den Roboter nach hinten und schließe den Farbsensor von unten an Anschluss 3 an. Lege die Schlaufe neben den vom Display aus rechten Motor, weg von Kabel 4. Halte Ladebuchse, Ketten und Boden frei.
 
-![KRAZ3 · 132](steps/kraz3-132.png)
+![KRAZ3 · 141](steps/kraz3-141.png)
 
-![KRAZ3 · 132a](steps/kraz3-132a.png)
+![KRAZ3 · 141a](steps/kraz3-141a.png)
 
-## 133 / 150
+![KRAZ3 · 141b](steps/kraz3-141b.png)
+
+## 142 / 159
 
 [PDF 121](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=121) · 2 × `32138:71` · 1 × `72156:15`
 
@@ -2074,11 +2236,11 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Baue den Halter für die Fernbedienung getrennt vom Roboter. Drücke auf jeder Seite einen grauen Doppelstift in die zwei hinteren Löcher der Fernbedienung.
 
-![KRAZ3 · 133](steps/kraz3-133.png)
+![KRAZ3 · 142](steps/kraz3-142.png)
 
-![KRAZ3 · 133a](steps/kraz3-133a.png)
+![KRAZ3 · 142a](steps/kraz3-142a.png)
 
-## 134 / 150
+## 143 / 159
 
 [PDF 122](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=122) · 4 × `2780:0` · 1 × `32271:0` · 1 × `42003:4` · 1 × `43093:1`
 
@@ -2090,9 +2252,9 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Stecke schwarze Stifte in Loch 2 und 3 und zwei in den Knick. Drücke den roten Block auf den Knick. Stecke den blauen Stift mit dem Kreuzende zuerst ein.
 
-![KRAZ3 · 134](steps/kraz3-134.png)
+![KRAZ3 · 143](steps/kraz3-143.png)
 
-## 135 / 150
+## 144 / 159
 
 [PDF 122](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=122) · 4 × `2780:0` · 1 × `32271:0` · 1 × `42003:4` · 1 × `43093:1`
 
@@ -2104,9 +2266,9 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Baue den zweiten gebogenen Träger als Spiegelbild.
 
-![KRAZ3 · 135](steps/kraz3-135.png)
+![KRAZ3 · 144](steps/kraz3-144.png)
 
-## 136 / 150
+## 145 / 159
 
 [PDF 122](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=122)
 
@@ -2118,11 +2280,11 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Drücke auf jede Seite der Fernbedienung einen gebogenen Träger mit den zwei freien schwarzen Stiften. Die roten Blöcke sind vorn auf der Innenseite.
 
-![KRAZ3 · 136](steps/kraz3-136.png)
+![KRAZ3 · 145](steps/kraz3-145.png)
 
-![KRAZ3 · 136a](steps/kraz3-136a.png)
+![KRAZ3 · 145a](steps/kraz3-145a.png)
 
-## 137 / 150
+## 146 / 159
 
 [PDF 123](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=123) · 1 × `32009:0` · 1 × `42610:71` · 1 × `6575a:0` · 1 × `6587:28`
 
@@ -2134,13 +2296,13 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Schiebe das Rad bis zum Anschlag auf die Achse. Stecke die Achse von außen durch den kurzen Arm. Drücke die Nockenscheibe auf das innere Ende.
 
-![KRAZ3 · 137](steps/kraz3-137.png)
+![KRAZ3 · 146](steps/kraz3-146.png)
 
-![KRAZ3 · 137a](steps/kraz3-137a.png)
+![KRAZ3 · 146a](steps/kraz3-146a.png)
 
-![KRAZ3 · 137b](steps/kraz3-137b.png)
+![KRAZ3 · 146b](steps/kraz3-146b.png)
 
-## 138 / 150
+## 147 / 159
 
 [PDF 123](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=123) · 2 × `2736:71` · 1 × `32293:0`
 
@@ -2152,9 +2314,9 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Stecke eine graue Kugel mit Achse in das Loch der Nockenscheibe und eine weitere in das Kreuzloch am Ende des langen Arms. Raste eine lange schwarze Stange auf beide Kugeln.
 
-![KRAZ3 · 138](steps/kraz3-138.png)
+![KRAZ3 · 147](steps/kraz3-147.png)
 
-## 139 / 150
+## 148 / 159
 
 [PDF 123](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=123) · 1 × `32009:0` · 1 × `42610:71` · 1 × `6575a:0` · 1 × `6587:28`
 
@@ -2166,13 +2328,13 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Baue das rechte Bein als Spiegelbild. Rad und Anschlag sind außen, die Nockenscheibe innen.
 
-![KRAZ3 · 139](steps/kraz3-139.png)
+![KRAZ3 · 148](steps/kraz3-148.png)
 
-![KRAZ3 · 139a](steps/kraz3-139a.png)
+![KRAZ3 · 148a](steps/kraz3-148a.png)
 
-![KRAZ3 · 139b](steps/kraz3-139b.png)
+![KRAZ3 · 148b](steps/kraz3-148b.png)
 
-## 140 / 150
+## 149 / 159
 
 [PDF 123](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=123) · 2 × `2736:71` · 1 × `32293:0`
 
@@ -2184,23 +2346,25 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Setze die zwei grauen Kugeln und die zweite lange Stange ein.
 
-![KRAZ3 · 140](steps/kraz3-140.png)
+![KRAZ3 · 149](steps/kraz3-149.png)
 
-## 141 / 150
+## 150 / 159
 
 [PDF 123](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=123)
 
-**EN** · Press a leg onto the outer pins of each grey double pin. The wheels are outside and stand on the table, the ends of the long arms too.
+**EN** · Press a leg onto the outer pins of each grey double pin. Place the stand on the table with its wheels facing outwards.
 
-**NB** · Trykk et bein på de ytre pinnene på hver grå dobbeltpinne. Hjulene er på utsiden og står på bordet, det gjør endene av de lange armene også.
+**NB** · Trykk et bein på de ytre pinnene på hver grå dobbeltpinne. Sett stativet på bordet med hjulene utover.
 
-**RU** · Наденьте по ножке на наружные концы каждого серого двойного штифта. Колёса находятся снаружи и стоят на столе, как и концы длинных плеч.
+**RU** · Наденьте по ножке на наружные концы каждого серого двойного штифта. Поставьте подставку на стол колёсами наружу.
 
-**DE** · Drücke auf die äußeren Stifte jedes grauen Doppelstifts ein Bein. Die Räder sind außen und stehen auf dem Tisch, die Enden der langen Arme auch.
+**DE** · Drücke auf die äußeren Stifte jedes grauen Doppelstifts ein Bein. Stelle den Ständer mit den Rädern nach außen auf den Tisch.
 
-![KRAZ3 · 141](steps/kraz3-141.png)
+![KRAZ3 · 150](steps/kraz3-150.png)
 
-## 142 / 150
+![KRAZ3 · 150a](steps/kraz3-150a.png)
+
+## 151 / 159
 
 [PDF 124](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=124) · 2 × `32192:4` · 1 × `32291:4` · 1 × `4519:71`
 
@@ -2212,11 +2376,11 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Schiebe eine graue 3L-Achse durch das Kreuzloch des roten Blocks mit zwei runden Löchern. Drücke auf jedes Ende einen roten Winkelverbinder, freies Ende nach außen oben.
 
-![KRAZ3 · 142](steps/kraz3-142.png)
+![KRAZ3 · 151](steps/kraz3-151.png)
 
-![KRAZ3 · 142a](steps/kraz3-142a.png)
+![KRAZ3 · 151a](steps/kraz3-151a.png)
 
-## 143 / 150
+## 152 / 159
 
 [PDF 124](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=124) · 2 × `41669:4` · 2 × `43093:1` · 2 × `98568:4`
 
@@ -2228,11 +2392,11 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Stecke zwei blaue Stifte mit dem runden Ende in die runden Löcher und drücke auf jeden einen roten Zahn. Die Zähne zeigen nach außen. Stecke in das freie Ende jedes Verbinders eine rote Klinge.
 
-![KRAZ3 · 143](steps/kraz3-143.png)
+![KRAZ3 · 152](steps/kraz3-152.png)
 
-![KRAZ3 · 143a](steps/kraz3-143a.png)
+![KRAZ3 · 152a](steps/kraz3-152a.png)
 
-## 144 / 150
+## 153 / 159
 
 [PDF 124](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=124)
 
@@ -2244,11 +2408,11 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Drücke die runden Löcher der zwei Winkelverbinder auf die zwei blauen Stifte vorn am Halter. Die Klingen bilden ein V über der Fernbedienung.
 
-![KRAZ3 · 144](steps/kraz3-144.png)
+![KRAZ3 · 153](steps/kraz3-153.png)
 
-![KRAZ3 · 144a](steps/kraz3-144a.png)
+![KRAZ3 · 153a](steps/kraz3-153a.png)
 
-## 145 / 150
+## 154 / 159
 
 [PDF 97](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=97)
 
@@ -2260,11 +2424,11 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Schalte den EV3 aus. Drücke die Laschen und ziehe oben A, B und C ab.
 
-![KRAZ3 · 145](steps/kraz3-145.png)
+![KRAZ3 · 154](steps/kraz3-154.png)
 
-![KRAZ3 · 145a](steps/kraz3-145a.png)
+![KRAZ3 · 154a](steps/kraz3-154a.png)
 
-## 146 / 150
+## 155 / 159
 
 [PDF 97](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=97)
 
@@ -2276,11 +2440,11 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Kippe den Roboter nach hinten. Ziehe unten 1, 3 und 4 ab.
 
-![KRAZ3 · 146](steps/kraz3-146.png)
+![KRAZ3 · 155](steps/kraz3-155.png)
 
-![KRAZ3 · 146a](steps/kraz3-146a.png)
+![KRAZ3 · 155a](steps/kraz3-155a.png)
 
-## 147 / 150
+## 156 / 159
 
 [PDF 105–112](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=105)
 
@@ -2292,11 +2456,11 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Ziehe jeden Arm mit seinem Zahnrad ab. Lass die Stangen auf den Kugeln. Lege den linken Arm daneben, ohne am Kabel zu ziehen.
 
-![KRAZ3 · 147](steps/kraz3-147.png)
+![KRAZ3 · 156](steps/kraz3-156.png)
 
-![KRAZ3 · 147a](steps/kraz3-147a.png)
+![KRAZ3 · 156a](steps/kraz3-156a.png)
 
-## 148 / 150
+## 157 / 159
 
 [PDF 97](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=97)
 
@@ -2308,11 +2472,11 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Halte den EV3 fest. Ziehe die beiden unteren roten Stifte seitlich heraus.
 
-![KRAZ3 · 148](steps/kraz3-148.png)
+![KRAZ3 · 157](steps/kraz3-157.png)
 
-![KRAZ3 · 148a](steps/kraz3-148a.png)
+![KRAZ3 · 157a](steps/kraz3-157a.png)
 
-## 149 / 150
+## 158 / 159
 
 [PDF 97](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=97)
 
@@ -2324,26 +2488,26 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 **DE** · Ziehe den EV3 gerade nach vorn. Lass beide weißen Flügel dran.
 
-![KRAZ3 · 149](steps/kraz3-149.png)
+![KRAZ3 · 158](steps/kraz3-158.png)
 
-## 150 / 150
+## 159 / 159
 
 [PDF 95](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=95)
 
-**EN** · Open the lid and change all 6 AA batteries. Put everything back in reverse order. Match the gears to steps 116 and 123.
+**EN** · Open the lid and change all 6 AA batteries. Put everything back in reverse order. Match the gears to steps 123 and 131.
 
-**NB** · Åpne lokket og bytt alle 6 AA-batteriene. Sett alt tilbake i motsatt rekkefølge. Still tannhjulene som i trinn 116 og 123.
+**NB** · Åpne lokket og bytt alle 6 AA-batteriene. Sett alt tilbake i motsatt rekkefølge. Still tannhjulene som i trinn 123 og 131.
 
-**RU** · Откройте крышку и замените все 6 батареек AA. Соберите всё в обратном порядке. Установите шестерни как в шагах 116 и 123.
+**RU** · Откройте крышку и замените все 6 батареек AA. Соберите всё в обратном порядке. Установите шестерни как в шагах 123 и 131.
 
-**DE** · Öffne den Deckel und wechsle alle 6 AA-Batterien. Baue alles in umgekehrter Reihenfolge zusammen. Richte die Zahnräder wie in Schritt 116 und 123 aus.
+**DE** · Öffne den Deckel und wechsle alle 6 AA-Batterien. Baue alles in umgekehrter Reihenfolge zusammen. Richte die Zahnräder wie in Schritt 123 und 131 aus.
 
-![KRAZ3 · 150](steps/kraz3-150.png)
+![KRAZ3 · 159](steps/kraz3-159.png)
 
 ## Inventory · Deleliste · Детали · Teileliste
 
 6 × `2736:71` · 95 × `2780:0` · 2 × `2815:0` · 2 × `32005:0` · 6 × `32009:0` · 2 × `32013:4` · 2 × `32034:4` · 10 × `32054:4` · 11 × `32062:4` · 2 × `32068:71` · 2 × `32073:71` · 11 × `32123a:14` · 2 × `32138:71` · 4 × `32140:0` · 15 × `32184:4` · 2 × `32192:4` · 1 × `32198a:19` · 1 × `32209:72` · 2 × `32269:0` · 1 × `32270:0` · 4 × `32271:0` · 1 × `32278:0` · 1 × `32291:4` · 4 × `32293:0` · 5 × `32316:0` · 2 × `32348:0` · 6 × `32523:0` · 6 × `32524:0` · 4 × `32525:4` · 6 × `32526:0` · 2 × `3648b:72` · 2 × `3673:71` · 9 × `3706:0` · 5 × `3713:4` · 2 × `40490:0` · 4 × `41239:0` · 4 × `41669:4` · 2 × `4185a:71` · 12 × `42003:4` · 4 × `42610:71` · 28 × `43093:1` · 7 × `4519:71` · 3 × `48989:71` · 2 × `50951:0` · 50 × `53992k01:256` · 22 × `53992k02:256` · 2 × `55013:72` · 4 × `56145:0` · 3 × `59443:4` · 2 × `60483:0` · 2 × `60484:0` · 1 × `61070:15` · 1 × `61071:15` · 2 × `63869:71` · 2 × `64179:71` · 3 × `64391:15` · 1 × `64393:15` · 1 × `64681:15` · 3 × `64683:15` · 8 × `6536:4` · 17 × `6558:1` · 2 × `6575a:0` · 4 × `6587:28` · 1 × `6589:19` · 6 × `6628:0` · 1 × `72156:15` · 4 × `87083:72` · 1 × `87408:0` · 2 × `92907:71` · 1 × `95646:15` · 1 × `95648:15` · 1 × `95650:15` · 1 × `95654:15` · 2 × `95658:15` · 4 × `98347:15` · 4 × `98568:4` · 2 × `99008:19` · 1 × `99455:15`
 
-[KRAZ3](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf) design, building and programming instructions ©2013 Marc-André Bazergui, made for The LEGO Group · [Collection](https://robotsquare.com/2013/08/01/lego-mindstorms-ev3-bonus-models/) · [LDraw](https://library.ldraw.org/documentation/licenses-and-legal/legal-information)
+[KRAZ3](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf) design and programming instructions © 2013 Marc-André Bazergui, made for The LEGO Group. Original building instructions by Philippe "Philo" Hurbain. Redrawn, regrouped and annotated by Brick Studio · [Collection](https://robotsquare.com/2013/08/01/lego-mindstorms-ev3-bonus-models/) · [LDraw](https://library.ldraw.org/documentation/licenses-and-legal/legal-information)
 
 PDF SHA-256 `3c12bd55982a7344feea1a7c29e05b4c1aaffff06bc188e3201c5c7e3fe15f9d` · [Reproduction](https://robotsquare.com/2013/08/01/lego-mindstorms-ev3-bonus-models/)
