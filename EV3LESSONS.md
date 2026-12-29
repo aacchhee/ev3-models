@@ -108,7 +108,8 @@ check in the preview use A. The encoder zero and drive lines show physical C.
 ### COR3 setup and stop checks
 
 Use the [illustrated adaptation](cad/classroom/geometry/models/cor3/BUILD.md).
-Face the tool from behind the brick. The two large motors drive the wheels
+Face the tool from behind the brick. The left large motor is then the one on the
+button side, and the right one is on the colour side. They drive the wheels
 directly. The medium motor lowers the empty tool through two equal-ratio
 gear pairs. Set all five roles in one place, for example with different sockets.
 

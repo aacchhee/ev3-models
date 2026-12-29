@@ -12,7 +12,7 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ### 66 · [PDF page 2](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt8b300493e30608e9/5f8801dfb8b59a77a945d13c/ev3-rem-color-sensor-down-driving-base.pdf?locale=en-us#page=2)
 
-1. Choose one position for this colour sensor mount.
+1. On this mount the colour sensor looks down at the floor.
 2. Slide the axle into the cross hole.
 3. Leave two studs outside.
 

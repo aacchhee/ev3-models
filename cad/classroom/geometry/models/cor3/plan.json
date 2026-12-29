@@ -295,10 +295,10 @@
       "Für die Zahnradaufgabe schalte den EV3 aus und nimm das ganze Werkzeug ab. Drehe nur an der freien roten Hülse. Finger weg von den Zähnen. Bei Widerstand sofort stoppen."
     ],
     "preflight": [
-      "A scan cannot tell left from right.",
-      "En skanning skiller ikke venstre fra høyre.",
-      "Проверка не различает левый и правый моторы.",
-      "Der Scan erkennt links und rechts nicht."
+      "A scan cannot tell the two large motors apart.",
+      "En skanning skiller ikke de to store motorene fra hverandre.",
+      "Проверка не различает два больших мотора.",
+      "Der Scan kann die beiden großen Motoren nicht unterscheiden."
     ],
     "kitNote": [
       "One 45544 set covers any one tool with the base. Keeping all three tools assembled requires six extra half bushes (32123) and two 2×4 bent beams (32140).",
@@ -1415,6 +1415,10 @@
     }
   },
   "crossed": {
+    "tool-lead": [
+      "touch-in",
+      "colour-in"
+    ],
     "wire-left": [
       "tool"
     ],
@@ -3013,8 +3017,6 @@
         37
       ],
       "routes": [
-        "touch-in",
-        "colour-in",
         "tool-in"
       ]
     },
@@ -10391,22 +10393,22 @@
       "text": [
         [
           "Empty tool, clear level floor. Keep power off.",
-          "Trace A to the medium tool motor, B to the left large motor and C to the right one.",
+          "Trace A to the medium tool motor, B to the large motor on the button side and C to the one on the colour side.",
           "Have an adult follow the setup link and test Back in Port View."
         ],
         [
           "Tomt verktøy og fritt, flatt gulv. La strømmen være av.",
-          "Følg A til den mellomstore verktøymotoren, B til den store motoren til venstre og C til den til høyre.",
+          "Følg A til den mellomstore verktøymotoren, B til den store motoren på knappsiden og C til den på fargesiden.",
           "La en voksen følge oppsettslenken og prøve Back i Port View."
         ],
         [
           "Пустая насадка, ровный свободный пол. Пока не включайте питание.",
-          "Проследите провода от A к среднему мотору насадки, от B и C к левому и правому большим моторам.",
+          "Проследите провода: A к среднему мотору насадки, B к большому мотору со стороны кнопки, C к большому со стороны датчика цвета.",
           "Взрослый выполняет подготовку по ссылке и проверяет Back в Port View."
         ],
         [
           "Leeres Werkzeug, freie ebene Fläche. Strom zunächst aus.",
-          "Verfolge A zum mittleren Werkzeugmotor, B zum großen Motor links und C zum großen Motor rechts.",
+          "Verfolge A zum mittleren Werkzeugmotor, B zum großen Motor auf der Tasterseite und C zu dem auf der Farbseite.",
           "Ein Erwachsener folgt dem Link zur Einrichtung und prüft Back in Port View."
         ]
       ],
@@ -11604,22 +11606,22 @@
       "text": [
         [
           "Empty tool, clear level floor. Keep power off.",
-          "Trace A to the medium tool motor, B to the left large motor and C to the right one.",
+          "Trace A to the medium tool motor, B to the large motor on the button side and C to the one on the colour side.",
           "Have an adult follow the setup link and test Back in Port View."
         ],
         [
           "Tomt verktøy og fritt, flatt gulv. La strømmen være av.",
-          "Følg A til den mellomstore verktøymotoren, B til den store motoren til venstre og C til den til høyre.",
+          "Følg A til den mellomstore verktøymotoren, B til den store motoren på knappsiden og C til den på fargesiden.",
           "La en voksen følge oppsettslenken og prøve Back i Port View."
         ],
         [
           "Пустая насадка, ровный свободный пол. Пока не включайте питание.",
-          "Проследите провода от A к среднему мотору насадки, от B и C к левому и правому большим моторам.",
+          "Проследите провода: A к среднему мотору насадки, B к большому мотору со стороны кнопки, C к большому со стороны датчика цвета.",
           "Взрослый выполняет подготовку по ссылке и проверяет Back в Port View."
         ],
         [
           "Leeres Werkzeug, freie ebene Fläche. Strom zunächst aus.",
-          "Verfolge A zum mittleren Werkzeugmotor, B zum großen Motor links und C zum großen Motor rechts.",
+          "Verfolge A zum mittleren Werkzeugmotor, B zum großen Motor auf der Tasterseite und C zu dem auf der Farbseite.",
           "Ein Erwachsener folgt dem Link zur Einrichtung und prüft Back in Port View."
         ]
       ],
@@ -12353,22 +12355,22 @@
       "text": [
         [
           "Empty tool, clear level floor. Keep power off.",
-          "Trace A to the medium tool motor, B to the left large motor and C to the right one.",
+          "Trace A to the medium tool motor, B to the large motor on the button side and C to the one on the colour side.",
           "Have an adult follow the setup link and test Back in Port View."
         ],
         [
           "Tomt verktøy og fritt, flatt gulv. La strømmen være av.",
-          "Følg A til den mellomstore verktøymotoren, B til den store motoren til venstre og C til den til høyre.",
+          "Følg A til den mellomstore verktøymotoren, B til den store motoren på knappsiden og C til den på fargesiden.",
           "La en voksen følge oppsettslenken og prøve Back i Port View."
         ],
         [
           "Пустая насадка, ровный свободный пол. Пока не включайте питание.",
-          "Проследите провода от A к среднему мотору насадки, от B и C к левому и правому большим моторам.",
+          "Проследите провода: A к среднему мотору насадки, B к большому мотору со стороны кнопки, C к большому со стороны датчика цвета.",
           "Взрослый выполняет подготовку по ссылке и проверяет Back в Port View."
         ],
         [
           "Leeres Werkzeug, freie ebene Fläche. Strom zunächst aus.",
-          "Verfolge A zum mittleren Werkzeugmotor, B zum großen Motor links und C zum großen Motor rechts.",
+          "Verfolge A zum mittleren Werkzeugmotor, B zum großen Motor auf der Tasterseite und C zu dem auf der Farbseite.",
           "Ein Erwachsener folgt dem Link zur Einrichtung und prüft Back in Port View."
         ]
       ],
