@@ -1297,6 +1297,11 @@ function sure() {
 }
 // The address of the service that opens an issue without a GitHub account. Empty: only the GitHub button.
 const REPORTS='';
+// The apps show the guide in a closed frame that lets nothing out unless its content policy names the address.
+// An app that does not name it, as every app from before the service, shows only the GitHub button.
+const inApp=self.origin==='null' || args.has('native');
+const policy=document.querySelector('meta[http-equiv="Content-Security-Policy"]')?.content || '';
+const direct=!!REPORTS && (!inApp || !!policy.match(/connect-src [^;]*/)?.[0].split(' ').includes(new URL(REPORTS).origin));
 const ticks={builtIt:['builtHolds','builtSame','builtMoves','builtRuns'],
   problem:['issueFit','issuePicture','issueParts','issueText','issueLoose']};
 // A display model is never powered, as its own steps say, so its report asks only about building.
@@ -1311,8 +1316,8 @@ function openReport(kind) {
   const key=openKey=[kind,version,section].join(' '), kept=unsent.get(key) || {};
   const name=el('title').textContent;
   el('reportTitle').textContent=t(kind)+' · '+name;
-  el('reportHelp').textContent=t(REPORTS ? 'reportAccount' : 'reportHelp');
-  el('reportDirect').hidden=!REPORTS;
+  el('reportHelp').textContent=t(direct ? 'reportAccount' : 'reportHelp');
+  el('reportDirect').hidden=!direct;
   el('reportDirect').querySelector('label').textContent=t('reportNote');
   el('reportNote').value=kept.note || '';
   el('reportPublic').textContent=t('reportPublic');
@@ -1338,13 +1343,14 @@ function openReport(kind) {
     label.append(box,' '+t(key));
     return label;
   }));
-  // The title stays in English, so all reports sort together.
+  // The title stays in English, so all reports sort together. The robot's link stands before the reader's words,
+  // because the first link gives the issue its label.
   let id=kept.id || newId();
   const fill=()=>{
     const note=el('reportNote').value.trim();
     const rows=[...el('reportTicks').querySelectorAll('input')].map(box=>'- ['+(box.checked?'x':' ')+'] '+t(box.value));
     const at=el('reportStep').hidden ? '' : step.value ? (onlyNotes() ? ' · note ' : ' · step ')+step.value : ' · overview';
-    const body=['**'+name+'**'+(at&&' · '+(step.value ? word+' '+step.value : t('about'))),'',...rows,...note ? ['',note] : [],'',t('reportPhoto'),'',el('modelDirectory').href,'',
+    const body=['**'+name+'**'+(at&&' · '+(step.value ? word+' '+step.value : t('about'))),'',...rows,'',t('reportPhoto'),'',el('modelDirectory').href,'',...note ? [note,''] : [],
       '`'+(version===section ? section : version+' · '+section)+' · '+editions[guide]+' · '+colourOf(version)+'`'].join('\n');
     const url=new URL('https://github.com/aacchhee/ev3-models/issues/new');
     url.searchParams.set('title',(kind==='problem'?'Problem: ':'Built: ')+name+at);
@@ -1356,20 +1362,23 @@ function openReport(kind) {
   el('report').oninput=()=>{
     // Other words make another report. The same words sent again keep their number, so they never become two issues.
     id=newId();
-    unsent.set(key,{note:el('reportNote').value});
+    // The step belongs to the words and ticks, so all three stay together when the form is closed.
+    const draft=written();
+    if (direct && (draft.note || draft.ticks.length)) unsent.set(key,draft);
+    else unsent.delete(key);
     fill();
   };
   fill();
   el('report').showModal();
 }
+// What the form says now. The step is empty for the overview.
+const written=()=>({note:el('reportNote').value,ticks:[...el('reportTicks').querySelectorAll(':checked')].map(box=>box.value),
+  step:el('reportStep').hidden ? '' : el('reportStep').querySelector('select').value});
 async function sendReport(kind,key,id) {
-  const form=el('reportForm'), state=el('reportState'), chosen=el('reportStep').hidden ? '' : el('reportStep').querySelector('select').value;
+  const form=el('reportForm'), state=el('reportState'), draft=written();
   const report={id,kind:kind==='builtIt' ? 'built' : 'problem',folder:el('modelDirectory').href.split('/').at(-1),robot:version,guide:section,
-    unit:onlyNotes() ? 'note' : 'step',step:Number(chosen) || null,
-    ticks:[...el('reportTicks').querySelectorAll(':checked')].map(box=>box.value),note:el('reportNote').value.trim(),
-    edition:editions[guide],label:colourOf(version),
-    // The apps show the guide in a closed frame without an address of its own.
-    from:self.origin==='null' || args.has('native') ? 'app' : 'website'};
+    unit:onlyNotes() ? 'note' : 'step',step:Number(draft.step) || null,ticks:draft.ticks,note:draft.note.trim(),
+    edition:editions[guide],label:colourOf(version),from:inApp ? 'app' : 'website'};
   // The form may show another report by the time there is something to say about this one.
   const say=(word,...link)=>{
     if (openKey!==key) return;
@@ -1377,7 +1386,7 @@ async function sendReport(kind,key,id) {
     form.disabled=word==='reportSending' || word==='reportSent';
   };
   const keep=word=>{
-    unsent.set(key,{id,note:report.note,ticks:report.ticks,step:chosen,word});
+    unsent.set(key,{...draft,id,word});
     say(word);
   };
   keep('reportSending');
