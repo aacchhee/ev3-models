@@ -16,7 +16,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 **344** × LDraw · ID : [Colour / Farge / Цвет / Farbe](https://library.ldraw.org/colours)
 
-## 1 / 126
+## 1 / 131
 
 [PDF 2](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=2) · 3 × `2780:0` · 1 × `64178:71`
 
@@ -30,7 +30,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 1](steps/mr-b3am-01.png)
 
-## 2 / 126
+## 2 / 131
 
 [PDF 3](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=3) · 1 × `64179:71`
 
@@ -44,49 +44,49 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 2](steps/mr-b3am-02.png)
 
-## 3 / 126
+## 3 / 131
 
 [PDF 3](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=3) · 1 × `2780:0` · 2 × `43093:1` · 2 × `6536:4`
 
-**EN** · Push a blue axle pin into the cross hole of each red block, cross end first. Press the blocks into the outer top holes, round holes outside. Push a black pin into the middle hole.
+**EN** · Push blue axle pins into the red blocks, cross end first. Press the blocks on top with round holes outside. Put a black pin in the middle.
 
-**NB** · Skyv en blå akselpinne inn i krysshullet i hver røde kloss med kryssenden først. Trykk klossene ned i de ytre hullene på toppen med de runde hullene utover. Skyv en svart pinne ned i det midterste hullet.
+**NB** · Skyv blå akselpinner inn i de røde klossene, kryssenden først. Trykk klossene på toppen med runde hull ytterst. Sett en svart pinne i midten.
 
-**RU** · Вставьте в крестовое отверстие каждого красного блока синий осевой штифт крестовым концом. Вставьте блоки в крайние верхние отверстия круглыми отверстиями наружу. В среднее отверстие вставьте чёрный штифт.
+**RU** · Вставьте синие осевые штифты в красные блоки крестовым концом. Закрепите блоки сверху круглыми отверстиями наружу. Вставьте чёрный штифт посередине.
 
-**DE** · Stecke in das Kreuzloch jedes roten Blocks einen blauen Achsstift, Kreuzende zuerst. Drücke die Blöcke in die äußeren oberen Löcher, die runden Löcher nach außen. Stecke einen schwarzen Stift in das mittlere Loch.
+**DE** · Stecke blaue Achsstifte in die roten Blöcke, Kreuzende zuerst. Drücke die Blöcke oben auf, runde Löcher außen. Stecke einen schwarzen Stift in die Mitte.
 
 ![MR. B3AM (MR-B3AM) · 3](steps/mr-b3am-03.png)
 
-## 4 / 126
+## 4 / 131
 
 [PDF 4](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=4) · 2 × `2780:0` · 1 × `32316:0` · 1 × `6558:1`
 
-**EN** · Work on the right side of the small frame. Push a black pin into its top hole and a long blue pin into its bottom hole, short end first. Press on a 5L beam with a black pin in its lowest hole.
+**EN** · On the right, put a black pin at the top. Insert a long blue pin below, short end first. Press on the 5L beam with a black pin at the bottom.
 
-**NB** · Arbeid på høyre side av den lille rammen. Skyv en svart pinne inn i det øverste hullet og en lang blå pinne inn i det nederste, den korte enden først. Trykk på en 5L-bjelke med en svart pinne i det nederste hullet.
+**NB** · På høyre side setter du en svart pinne øverst. Sett inn en lang blå pinne nederst, kort ende først. Trykk på 5L-bjelken med svart pinne nederst.
 
-**RU** · Работайте на правой стороне малой рамы. В верхнее отверстие вставьте чёрный штифт, в нижнее длинный синий коротким концом. Наденьте балку 5L с чёрным штифтом в нижнем отверстии.
+**RU** · Справа вставьте чёрный штифт сверху. Снизу вставьте длинный синий штифт коротким концом. Наденьте балку 5L с чёрным штифтом внизу.
 
-**DE** · Arbeite an der rechten Seite des kleinen Rahmens. Stecke in das obere Loch einen schwarzen Stift und in das untere einen langen blauen, kurzes Ende zuerst. Drücke einen 5L-Träger mit einem schwarzen Stift im untersten Loch auf.
+**DE** · Setze rechts oben einen schwarzen Stift ein. Stecke unten einen langen blauen Stift ein, kurzes Ende zuerst. Drücke den 5L-Träger mit dem schwarzen Stift unten auf.
 
 ![MR. B3AM (MR-B3AM) · 4](steps/mr-b3am-04.png)
 
-## 5 / 126
+## 5 / 131
 
 [PDF 5](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=5) · 1 × `32062:4` · 1 × `42003:4` · 1 × `60483:0`
 
-**EN** · Push a red 2L axle through the cross hole of a red block. Slide the cross hole of a black 2L beam onto it, the other hole points away from the frame. Press the block onto the blue and the black pin.
+**EN** · Push the red 2L axle through the block. Fit the short beam with its round hole away from the frame. Press the block onto both pins.
 
-**NB** · Skyv en rød 2L-aksel gjennom krysshullet i en rød kloss. Sett krysshullet i en svart 2L-bjelke på den, det andre hullet peker bort fra rammen. Trykk klossen på den blå og den svarte pinnen.
+**NB** · Skyv den røde 2L-akselen gjennom klossen. Sett på den korte bjelken med det runde hullet bort fra rammen. Trykk klossen på begge pinnene.
 
-**RU** · Проденьте красную ось 2L через крестовое отверстие красного блока. Наденьте на неё крестовым отверстием чёрную балку 2L, другое отверстие смотрит от рамы. Наденьте блок на синий и чёрный штифты.
+**RU** · Проденьте красную ось 2L через блок. Наденьте короткую балку круглым отверстием от рамы. Наденьте блок на оба штифта.
 
-**DE** · Schiebe eine rote 2L-Achse durch das Kreuzloch eines roten Blocks. Stecke das Kreuzloch eines schwarzen 2L-Trägers darauf, das andere Loch zeigt vom Rahmen weg. Drücke den Block auf den blauen und den schwarzen Stift.
+**DE** · Schiebe die rote 2L-Achse durch den Block. Stecke den kurzen Träger auf, rundes Loch vom Rahmen weg. Drücke den Block auf beide Stifte.
 
 ![MR. B3AM (MR-B3AM) · 5](steps/mr-b3am-05.png)
 
-## 6 / 126
+## 6 / 131
 
 [PDF 6](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=6) · 2 × `2780:0` · 1 × `32316:0` · 1 × `6558:1`
 
@@ -100,7 +100,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 6](steps/mr-b3am-06.png)
 
-## 7 / 126
+## 7 / 131
 
 [PDF 7](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=7) · 1 × `32062:4` · 1 × `42003:4` · 1 × `60483:0`
 
@@ -114,7 +114,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 7](steps/mr-b3am-07.png)
 
-## 8 / 126
+## 8 / 131
 
 [PDF 8](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=8) · 4 × `55013:72`
 
@@ -128,7 +128,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 8](steps/mr-b3am-08.png)
 
-## 9 / 126
+## 9 / 131
 
 [PDF 8](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=8) · 4 × `32123b:14`
 
@@ -142,7 +142,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 9](steps/mr-b3am-09.png)
 
-## 10 / 126
+## 10 / 131
 
 [PDF 9](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=9) · 4 × `44309:0` · 4 × `56145:0`
 
@@ -156,7 +156,11 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 10](steps/mr-b3am-10.png)
 
-## 11 / 126
+![MR. B3AM (MR-B3AM) · 10a](steps/mr-b3am-10a.png)
+
+![MR. B3AM (MR-B3AM) · 10b](steps/mr-b3am-10b.png)
+
+## 11 / 131
 
 [PDF 10](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=10) · 4 × `32123b:14` · 4 × `3713:4`
 
@@ -170,7 +174,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 11](steps/mr-b3am-11.png)
 
-## 12 / 126
+## 12 / 131
 
 [PDF 11](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=11) · 1 × `64178:71` · 3 × `6558:1`
 
@@ -184,7 +188,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 12](steps/mr-b3am-12.png)
 
-## 13 / 126
+## 13 / 131
 
 [PDF 12](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=12) · 1 × `32524:0` · 1 × `64179:71`
 
@@ -198,21 +202,21 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 13](steps/mr-b3am-13.png)
 
-## 14 / 126
+## 14 / 131
 
 [PDF 13](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=13) · 2 × `2780:0` · 1 × `32316:0` · 1 × `6558:1`
 
-**EN** · Push a long blue pin into the middle top hole, short end first, and black pins into the two holes beside it. Press on a 5L beam. The blue pin sticks out at the top.
+**EN** · Push a long blue pin into the top middle hole, short end first. Put a black pin on each side. Press on a 5L beam.
 
-**NB** · Skyv en lang blå pinne ned i midthullet på toppen, den korte enden først, og svarte pinner i de to hullene ved siden av. Trykk på en 5L-bjelke. Den blå pinnen stikker opp.
+**NB** · Sett en lang blå pinne øverst i midten, kort ende først. Sett en svart pinne på hver side. Trykk på en 5L-bjelke.
 
-**RU** · Вставьте в среднее верхнее отверстие длинный синий штифт коротким концом, а в два отверстия рядом чёрные штифты. Наденьте балку 5L. Синий штифт выступает сверху.
+**RU** · Вверху по центру вставьте длинный синий штифт коротким концом. По бокам вставьте по чёрному. Наденьте балку 5L.
 
-**DE** · Stecke einen langen blauen Stift in das mittlere obere Loch, kurzes Ende zuerst, und schwarze Stifte in die zwei Löcher daneben. Drücke einen 5L-Träger auf. Der blaue Stift steht oben heraus.
+**DE** · Stecke oben mittig einen langen blauen Stift ein, kurzes Ende zuerst. Setze daneben je einen schwarzen Stift. Drücke den 5L-Träger auf.
 
 ![MR. B3AM (MR-B3AM) · 14](steps/mr-b3am-14.png)
 
-## 15 / 126
+## 15 / 131
 
 [PDF 14](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=14) · 8 × `2780:0`
 
@@ -226,7 +230,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 15](steps/mr-b3am-15.png)
 
-## 16 / 126
+## 16 / 131
 
 [PDF 15](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=15) · 2 × `32523:0` · 2 × `32525:4`
 
@@ -240,7 +244,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 16](steps/mr-b3am-16.png)
 
-## 17 / 126
+## 17 / 131
 
 [PDF 16](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=16)
 
@@ -254,7 +258,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 17](steps/mr-b3am-17.png)
 
-## 18 / 126
+## 18 / 131
 
 [PDF 17](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=17) · 4 × `32498:0`
 
@@ -268,7 +272,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 18](steps/mr-b3am-18.png)
 
-## 19 / 126
+## 19 / 131
 
 [PDF 18](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=18) · 2 × `2780:0` · 1 × `32278:0`
 
@@ -282,7 +286,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 19](steps/mr-b3am-19.png)
 
-## 20 / 126
+## 20 / 131
 
 [PDF 18](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=18)
 
@@ -298,21 +302,23 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 20a](steps/mr-b3am-20a.png)
 
-## 21 / 126
+## 21 / 131
 
 [PDF 19](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=19) · 2 × `2780:0` · 2 × `32184:4` · 2 × `4519:71`
 
-**EN** · Push two grey 3L axles through the outer holes of two red blocks. On one side the axles are level with the block, on the other they stick out one hole. Push a black pin into the middle of each block from above.
+**EN** · Join the two blocks with the grey 3L axles. Leave one hole free on one side. Push a black pin into each middle hole from above.
 
-**NB** · Skyv to grå 3L-aksler gjennom de ytre hullene i to røde klosser. På den ene siden er akslene jevne med klossen, på den andre stikker de ut ett hull. Skyv en svart pinne ned midt i hver kloss.
+**NB** · Koble klossene med de grå 3L-akslene. La ett hull stå fritt på én side. Sett en svart pinne i hvert midthull ovenfra.
 
-**RU** · Проденьте две серые оси 3L через крайние отверстия двух красных блоков. С одной стороны оси вровень с блоком, с другой выступают на одно отверстие. Вставьте сверху в середину каждого блока чёрный штифт.
+**RU** · Соедините блоки серыми осями 3L. Оставьте с одной стороны по одному делению оси. Вставьте сверху чёрные штифты в средние отверстия.
 
-**DE** · Schiebe zwei graue 3L-Achsen durch die äußeren Löcher von zwei roten Blöcken. Auf einer Seite sind die Achsen bündig mit dem Block, auf der anderen stehen sie ein Loch heraus. Stecke von oben in die Mitte jedes Blocks einen schwarzen Stift.
+**DE** · Verbinde die Blöcke mit den grauen 3L-Achsen. Lass auf einer Seite je ein Loch frei. Stecke von oben schwarze Stifte in die mittleren Löcher.
 
 ![MR. B3AM (MR-B3AM) · 21](steps/mr-b3am-21.png)
 
-## 22 / 126
+![MR. B3AM (MR-B3AM) · 21a](steps/mr-b3am-21a.png)
+
+## 22 / 131
 
 [PDF 19](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=19)
 
@@ -326,35 +332,35 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 22](steps/mr-b3am-22.png)
 
-## 23 / 126
+## 23 / 131
 
 [PDF 20](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=20) · 4 × `2780:0` · 1 × `32526:0`
 
-**EN** · Build the tray support on the table. Lay a 3×5 L beam flat and count the long arm from its end. Push black pins from above into holes 1, 3 and 5 and into the next hole on the short arm.
+**EN** · Lay the 3×5 L beam flat on the table. Push pins down into holes 1, 3 and 5 from the long end. Add one in the next hole on the short arm.
 
-**NB** · Bygg støtten til rampen på bordet. Legg en 3×5-vinkelbjelke flatt, og tell den lange armen fra enden. Skyv svarte pinner ovenfra inn i hull 1, 3 og 5 og i det neste hullet på den korte armen.
+**NB** · Legg 3×5-vinkelbjelken flatt på bordet. Skyv pinner ned i hull 1, 3 og 5 fra den lange enden. Sett én i neste hull på den korte armen.
 
-**RU** · Соберите на столе опору лотка. Положите угловую балку 3×5 плашмя и считайте длинное плечо от его конца. Вставьте сверху чёрные штифты в отверстия 1, 3 и 5 и в следующее отверстие короткого плеча.
+**RU** · Положите угловую балку 3×5 на стол. Вставьте сверху штифты в отверстия 1, 3 и 5 от длинного конца. Ещё один вставьте в соседнее отверстие короткого плеча.
 
-**DE** · Baue den Halter der Rutsche auf dem Tisch. Lege einen 3×5-Winkelträger flach hin und zähle den langen Arm von seinem Ende. Stecke von oben schwarze Stifte in Loch 1, 3 und 5 und in das nächste Loch des kurzen Arms.
+**DE** · Lege den 3×5-Winkelträger flach auf den Tisch. Stecke Stifte von oben in Loch 1, 3 und 5 vom langen Ende. Setze einen ins nächste Loch am kurzen Arm.
 
 ![MR. B3AM (MR-B3AM) · 23](steps/mr-b3am-23.png)
 
-## 24 / 126
+## 24 / 131
 
 [PDF 21](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=21) · 2 × `2780:0` · 1 × `32062:4` · 1 × `32140:0` · 1 × `60483:0` · 1 × `6628:0`
 
-**EN** · Push a black ball pin down into the end hole of the short arm of a 2×4 L beam. From below, push black pins into the corner hole and the hole next to it. The red 2L axle joins both cross holes.
+**EN** · Push the ball pin down into the short arm’s end. Push two pins up at the corner and beside it. Join the cross holes with the red 2L axle.
 
-**NB** · Skyv en svart kulepinne ned i endehullet på den korte armen av en 2×4-vinkelbjelke. Skyv svarte pinner nedenfra inn i hjørnehullet og hullet ved siden av. Den røde 2L-akselen kobler de to krysshullene.
+**NB** · Sett kulepinnen ovenfra i enden av den korte armen. Sett pinner nedenfra i hjørnet og nabohullet. Koble krysshullene med den røde 2L-akselen.
 
-**RU** · Вставьте сверху чёрный шаровой штифт в крайнее отверстие короткого плеча угловой балки 2×4. Снизу вставьте чёрные штифты в угловое и в соседнее отверстие. Красная ось 2L соединяет два крестовых отверстия.
+**RU** · Вставьте штифт с шариком сверху в конец короткого плеча. Снизу вставьте штифты в угол и рядом. Соедините крестовые отверстия красной осью 2L.
 
-**DE** · Stecke von oben einen schwarzen Kugelstift in das Endloch des kurzen Arms eines 2×4-Winkelträgers. Stecke von unten schwarze Stifte in das Eckloch und das Loch daneben. Die rote 2L-Achse verbindet die zwei Kreuzlöcher.
+**DE** · Stecke den Kugelstift von oben ins Ende des kurzen Arms. Stecke von unten Stifte in die Ecke und daneben. Verbinde die Kreuzlöcher mit der roten 2L-Achse.
 
 ![MR. B3AM (MR-B3AM) · 24](steps/mr-b3am-24.png)
 
-## 25 / 126
+## 25 / 131
 
 [PDF 21](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=21)
 
@@ -368,7 +374,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 25](steps/mr-b3am-25.png)
 
-## 26 / 126
+## 26 / 131
 
 [PDF 22](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=22) · 1 × `2780:0` · 1 × `60484:0`
 
@@ -382,35 +388,37 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 26](steps/mr-b3am-26.png)
 
-## 27 / 126
+## 27 / 131
 
 [PDF 23](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=23) · 2 × `32123b:14` · 1 × `3706:0` · 1 × `41678:4`
 
-**EN** · Push a 6L axle through a red fork. One end sticks out one hole further than the other. Slide a yellow half bush onto each end, up to the fork.
+**EN** · Build on the table. Push a 6L axle through the red fork. Leave one end a hole longer. Fit a yellow half bush on each side.
 
-**NB** · Skyv en 6L-aksel gjennom en rød gaffel. Den ene enden stikker ut ett hull lenger enn den andre. Skyv en gul halvbøssing på hver ende, helt inn til gaffelen.
+**NB** · Bygg på bordet. Skyv en 6L-aksel gjennom den røde gaffelen. La den ene enden være ett hull lengre. Sett en gul halvbøssing på hver side.
 
-**RU** · Проденьте ось 6L через красную вилку. Один конец выступает на одно отверстие дальше другого. На каждый конец наденьте жёлтую полувтулку вплотную к вилке.
+**RU** · Соберите на столе. Проденьте ось 6L через красную вилку. Один конец длиннее на одно отверстие. С обеих сторон наденьте по жёлтой полувтулке.
 
-**DE** · Schiebe eine 6L-Achse durch eine rote Gabel. Ein Ende steht ein Loch weiter heraus als das andere. Schiebe auf jedes Ende eine gelbe Halbbuchse bis an die Gabel.
+**DE** · Baue auf dem Tisch. Schiebe die 6L-Achse durch die rote Gabel. Ein Ende ist ein Loch länger. Setze beidseits eine gelbe Halbbuchse auf.
 
 ![MR. B3AM (MR-B3AM) · 27](steps/mr-b3am-27.png)
 
-## 28 / 126
+![MR. B3AM (MR-B3AM) · 27a](steps/mr-b3am-27a.png)
+
+## 28 / 131
 
 [PDF 23](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=23) · 2 × `43093:1` · 2 × `6536:4`
 
-**EN** · Push a blue axle pin into the cross hole of two red blocks, from below and cross end first. Slide the round holes of the blocks onto the axle, up to the half bushes.
+**EN** · Put a blue axle pin in each red block, cross end first from below. Slide both blocks along the axle to the half bushes.
 
-**NB** · Skyv en blå akselpinne inn i krysshullet i to røde klosser, nedenfra og med kryssenden først. Skyv de runde hullene i klossene på akselen, helt inn til halvbøssingene.
+**NB** · Sett en blå akselpinne i hver røde kloss nedenfra, kryssenden først. Skyv klossene inn på akselen til halvbøssingene.
 
-**RU** · Вставьте снизу в крестовые отверстия двух красных блоков по синему осевому штифту, крестовым концом. Наденьте блоки круглыми отверстиями на ось вплотную к полувтулкам.
+**RU** · Вставьте снизу в каждый красный блок синий осевой штифт крестовым концом. Сдвиньте блоки по оси до полувтулок.
 
-**DE** · Stecke von unten in das Kreuzloch von zwei roten Blöcken je einen blauen Achsstift, Kreuzende zuerst. Schiebe die runden Löcher der Blöcke auf die Achse bis an die Halbbuchsen.
+**DE** · Stecke von unten je einen blauen Achsstift in die roten Blöcke, Kreuzende zuerst. Schiebe die Blöcke auf der Achse bis zu den Halbbuchsen.
 
 ![MR. B3AM (MR-B3AM) · 28](steps/mr-b3am-28.png)
 
-## 29 / 126
+## 29 / 131
 
 [PDF 23](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=23)
 
@@ -424,21 +432,21 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 29](steps/mr-b3am-29.png)
 
-## 30 / 126
+## 30 / 131
 
 [PDF 24](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=24) · 4 × `2780:0` · 1 × `64391:15` · 1 × `64683:15`
 
-**EN** · Join the two white panels of the tray with two black pins, flat sides together. Push two more black pins down into the front holes of the foot, one in each panel.
+**EN** · Join the panels with two black pins, flat sides together. Push two pins down into the front holes, one per panel.
 
-**NB** · Sett sammen de to hvite panelene til rampen med to svarte pinner, de flate sidene mot hverandre. Skyv to svarte pinner til ned i de fremste hullene i foten, én i hvert panel.
+**NB** · Koble panelene med to svarte pinner, flat side mot flat side. Skyv to pinner ned i hullene foran, én i hvert panel.
 
-**RU** · Соедините две белые панели лотка двумя чёрными штифтами, плоскими сторонами друг к другу. Вставьте сверху ещё два чёрных штифта в передние отверстия основания, по одному в каждую панель.
+**RU** · Соедините панели двумя чёрными штифтами плоскими сторонами друг к другу. Вставьте сверху по штифту в передние отверстия.
 
-**DE** · Verbinde die zwei weißen Verkleidungen der Rutsche mit zwei schwarzen Stiften, die flachen Seiten aneinander. Stecke zwei weitere schwarze Stifte von oben in die vorderen Löcher des Fußes, einen in jede Verkleidung.
+**DE** · Verbinde die flachen Seiten der Verkleidungen mit zwei schwarzen Stiften. Stecke vorne je einen Stift von oben ein.
 
 ![MR. B3AM (MR-B3AM) · 30](steps/mr-b3am-30.png)
 
-## 31 / 126
+## 31 / 131
 
 [PDF 24](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=24)
 
@@ -452,21 +460,21 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 31](steps/mr-b3am-31.png)
 
-## 32 / 126
+## 32 / 131
 
 [PDF 25](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=25) · 4 × `2780:0` · 1 × `32316:0` · 1 × `32523:0` · 1 × `42003:4`
 
-**EN** · Build the lever. Push black pins into holes 1, 3, 4 and 5 of a 5L beam, counted from the top. Press a 3L beam onto the upper two and a red block onto the lower two, its cross hole at the bottom.
+**EN** · Put pins in holes 1, 3, 4 and 5 from the top. Press a 3L beam onto the top pair. Fit the red block below, cross hole down.
 
-**NB** · Bygg armen. Skyv svarte pinner inn i hull 1, 3, 4 og 5 i en 5L-bjelke, talt ovenfra. Trykk en 3L-bjelke på de to øverste og en rød kloss på de to nederste, med krysshullet nederst.
+**NB** · Sett pinner i hull 1, 3, 4 og 5 ovenfra. Trykk en 3L-bjelke på det øvre paret. Sett på den røde klossen nederst, krysshullet ned.
 
-**RU** · Соберите рычаг. Вставьте чёрные штифты в отверстия 1, 3, 4 и 5 балки 5L, считая сверху. На два верхних наденьте балку 3L, на два нижних красный блок крестовым отверстием вниз.
+**RU** · Вставьте штифты в отверстия 1, 3, 4 и 5 сверху. Наденьте балку 3L на верхнюю пару. Снизу наденьте красный блок крестовым отверстием вниз.
 
-**DE** · Baue den Hebel. Stecke schwarze Stifte in Loch 1, 3, 4 und 5 eines 5L-Trägers, von oben gezählt. Drücke auf die oberen zwei einen 3L-Träger und auf die unteren zwei einen roten Block, das Kreuzloch unten.
+**DE** · Stecke Stifte in Loch 1, 3, 4 und 5 von oben. Drücke einen 3L-Träger auf das obere Paar. Setze unten den roten Block auf, Kreuzloch unten.
 
 ![MR. B3AM (MR-B3AM) · 32](steps/mr-b3am-32.png)
 
-## 33 / 126
+## 33 / 131
 
 [PDF 25](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=25)
 
@@ -480,7 +488,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 33](steps/mr-b3am-33.png)
 
-## 34 / 126
+## 34 / 131
 
 [PDF 26](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=26)
 
@@ -494,7 +502,9 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 34](steps/mr-b3am-34.png)
 
-## 35 / 126
+![MR. B3AM (MR-B3AM) · 34a](steps/mr-b3am-34a.png)
+
+## 35 / 131
 
 [PDF 27](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=27)
 
@@ -510,21 +520,21 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 35a](steps/mr-b3am-35a.png)
 
-## 36 / 126
+## 36 / 131
 
 [PDF 28](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=28) · 1 × `32062:4` · 1 × `32291:4` · 1 × `41678:4`
 
-**EN** · Put the robot aside. Join a red block with two holes side by side and a red fork, all four round holes on the same side. Push a red 2L axle through both.
+**EN** · Set the robot aside. Put the red block and fork together, all four round holes on one side. Join them with a red 2L axle.
 
-**NB** · Sett roboten til side. Sett sammen en rød kloss med to hull ved siden av hverandre og en rød gaffel med alle fire runde hull samme vei. Skyv en rød 2L-aksel gjennom begge.
+**NB** · Sett roboten til side. Legg den røde klossen og gaffelen sammen, alle fire runde hull på samme side. Koble dem med en rød 2L-aksel.
 
-**RU** · Отставьте робота. Соедините красный блок с двумя отверстиями рядом и красную вилку, все четыре круглых отверстия смотрят в одну сторону. Проденьте через них красную ось 2L.
+**RU** · Отставьте робота. Сложите красный блок с вилкой, все четыре круглых отверстия с одной стороны. Соедините их красной осью 2L.
 
-**DE** · Stelle den Roboter beiseite. Setze einen roten Block mit zwei Löchern nebeneinander und eine rote Gabel zusammen, alle vier runden Löcher in dieselbe Richtung. Schiebe eine rote 2L-Achse durch beide.
+**DE** · Stelle den Roboter zur Seite. Lege den roten Block und die Gabel aneinander, alle vier runden Löcher auf einer Seite. Verbinde sie mit einer roten 2L-Achse.
 
 ![MR. B3AM (MR-B3AM) · 36](steps/mr-b3am-36.png)
 
-## 37 / 126
+## 37 / 131
 
 [PDF 29](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=29) · 2 × `2780:0` · 2 × `6558:1`
 
@@ -538,21 +548,21 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 37](steps/mr-b3am-37.png)
 
-## 38 / 126
+## 38 / 131
 
 [PDF 30](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=30) · 1 × `32009:0` · 1 × `32526:0`
 
-**EN** · Press a 3×5 L beam onto the left pair of pins, corner at the top and short arm to the left. Press a double-bent beam onto the right pair with holes 5 and 7 from the top.
+**EN** · Press the 3×5 L beam on the left pins, short arm at the top pointing left. Fit the bent beam on the right pins in holes 5 and 7 from the top.
 
-**NB** · Trykk en 3×5-vinkelbjelke på det venstre paret, med hjørnet øverst og den korte armen mot venstre. Trykk en dobbeltbøyd bjelke på det høyre paret med hull 5 og 7, talt ovenfra.
+**NB** · Sett 3×5-vinkelbjelken til venstre, kort arm øverst mot venstre. Sett den bøyde bjelken på pinnene til høyre med hull 5 og 7 ovenfra.
 
-**RU** · Наденьте на левую пару штифтов угловую балку 3×5, угол вверху, короткое плечо влево. На правую пару наденьте дважды изогнутую балку отверстиями 5 и 7, считая сверху.
+**RU** · Слева наденьте угловую балку 3×5 коротким плечом вверху влево. Справа наденьте изогнутую балку отверстиями 5 и 7 сверху.
 
-**DE** · Drücke auf das linke Stiftpaar einen 3×5-Winkelträger, die Ecke oben und den kurzen Arm nach links. Drücke auf das rechte Paar einen doppelt gebogenen Träger mit Loch 5 und 7 von oben.
+**DE** · Setze links den Winkelträger 3×5 auf, kurzer Arm oben nach links. Stecke rechts den gebogenen Träger mit Loch 5 und 7 von oben auf.
 
 ![MR. B3AM (MR-B3AM) · 38](steps/mr-b3am-38.png)
 
-## 39 / 126
+## 39 / 131
 
 [PDF 31](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=31) · 1 × `2780:0` · 1 × `43093:1`
 
@@ -566,35 +576,35 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 39](steps/mr-b3am-39.png)
 
-## 40 / 126
+## 40 / 131
 
 [PDF 31](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=31) · 2 × `6558:1`
 
-**EN** · Turn the unit around. Push two long blue pins through the round holes at the end of the bent foot, long end first. They stick out one hole on both sides.
+**EN** · Turn the unit round. Push two long blue pins through the round holes at the end of the bent foot, long end first. Centre both pins.
 
-**NB** · Snu enheten. Skyv to lange blå pinner gjennom de runde hullene ytterst på den bøyde foten, den lange enden først. De stikker ut ett hull på begge sider.
+**NB** · Snu delen. Skyv to lange blå pinner gjennom de runde hullene i enden av den bøyde foten, lang ende først. Sentrer begge pinnene.
 
-**RU** · Поверните узел. Проденьте два длинных синих штифта через круглые отверстия на конце изогнутой ноги, длинным концом вперёд. Они выступают на одно отверстие с обеих сторон.
+**RU** · Поверните узел. Проденьте два длинных синих штифта длинным концом через круглые отверстия на конце изогнутой опоры. Выровняйте их по центру.
 
-**DE** · Drehe die Einheit um. Schiebe zwei lange blaue Stifte durch die runden Löcher am Ende des gebogenen Fußes, langes Ende zuerst. Sie stehen auf beiden Seiten ein Loch heraus.
+**DE** · Drehe das Teil um. Schiebe zwei lange blaue Stifte durch die runden Löcher am Ende des gebogenen Fußes, langes Ende zuerst. Richte beide mittig aus.
 
 ![MR. B3AM (MR-B3AM) · 40](steps/mr-b3am-40.png)
 
-## 41 / 126
+## 41 / 131
 
 [PDF 32](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=32) · 2 × `42003:4` · 2 × `43093:1`
 
-**EN** · Push a blue axle pin into the cross hole of two red blocks, cross end first. Press a block onto the long blue pins from each side. The new pins point up.
+**EN** · Push a blue axle pin into each red block from above, cross end first. Press the blocks onto the long pins from both sides.
 
-**NB** · Skyv en blå akselpinne inn i krysshullet i to røde klosser med kryssenden først. Trykk en kloss på de lange blå pinnene fra hver side. De nye pinnene peker opp.
+**NB** · Skyv en blå akselpinne ned i hver rød kloss, kryssenden først. Trykk klossene på de lange pinnene fra hver sin side.
 
-**RU** · Вставьте в крестовые отверстия двух красных блоков по синему осевому штифту крестовым концом. Наденьте с каждой стороны по блоку на длинные синие штифты. Новые штифты смотрят вверх.
+**RU** · Вставьте сверху в каждый красный блок по синему осевому штифту крестовым концом. Наденьте блоки с двух сторон на длинные штифты.
 
-**DE** · Stecke in das Kreuzloch von zwei roten Blöcken je einen blauen Achsstift, Kreuzende zuerst. Drücke von jeder Seite einen Block auf die langen blauen Stifte. Die neuen Stifte zeigen nach oben.
+**DE** · Stecke von oben je einen blauen Achsstift in die roten Blöcke, Kreuzende zuerst. Drücke die Blöcke von beiden Seiten auf die langen Stifte.
 
 ![MR. B3AM (MR-B3AM) · 41](steps/mr-b3am-41.png)
 
-## 42 / 126
+## 42 / 131
 
 [PDF 33](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=33)
 
@@ -608,49 +618,53 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 42](steps/mr-b3am-42.png)
 
-## 43 / 126
+## 43 / 131
 
 [PDF 34](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=34) · 3 × `2780:0` · 1 × `48989:71`
 
-**EN** · Build the sensor frame on the table. Lay a grey block with four pins flat. Push black pins into its two upper holes and one into the middle hole on the side.
+**EN** · Build the sensor frame on the table. Lay the grey block flat. Put black pins into both top holes and the middle side hole.
 
-**NB** · Bygg sensorrammen på bordet. Legg en grå kloss med fire pinner flatt. Skyv svarte pinner ned i de to øvre hullene og én inn i midthullet på siden.
+**NB** · Bygg sensorrammen på bordet. Legg den grå klossen flatt. Sett svarte pinner i begge hullene oppå og midthullet på siden.
 
-**RU** · Соберите на столе раму датчика. Положите плашмя серый блок с четырьмя штифтами. Вставьте чёрные штифты в два верхних отверстия и один в среднее боковое.
+**RU** · Соберите раму датчика на столе. Положите серый блок плашмя. Вставьте чёрные штифты в оба отверстия сверху и в среднее сбоку.
 
-**DE** · Baue den Sensorrahmen auf dem Tisch. Lege einen grauen Block mit vier Stiften flach hin. Stecke schwarze Stifte in seine zwei oberen Löcher und einen in das mittlere Loch an der Seite.
+**DE** · Baue den Sensorrahmen auf dem Tisch. Lege den grauen Block flach hin. Setze schwarze Stifte in beide Löcher oben und seitlich in die Mitte.
 
 ![MR. B3AM (MR-B3AM) · 43](steps/mr-b3am-43.png)
 
-## 44 / 126
+## 44 / 131
 
 [PDF 35](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=35) · 1 × `48989:71` · 1 × `60484:0`
 
-**EN** · Press a second grey block onto the two upright pins. Push a T beam onto the pins at the front: its crossbar onto the upper block, its middle hole onto the black pin.
+**EN** · Press a grey block onto the upright pins. Fit the T beam across this block with its middle hole on the black pin.
 
-**NB** · Trykk en grå kloss til på de to loddrette pinnene. Skyv en T-bjelke på pinnene foran: tverrstykket på den øverste klossen og midthullet på den svarte pinnen.
+**NB** · Trykk en grå kloss på de loddrette pinnene. Sett T-bjelken på tvers av klossen med midthullet på den svarte pinnen.
 
-**RU** · Наденьте второй серый блок на два вертикальных штифта. Спереди наденьте на штифты Т-образную балку: перекладину на верхний блок, среднее отверстие на чёрный штифт.
+**RU** · Наденьте серый блок на вертикальные штифты. Поставьте Т-балку перекладиной на блок, средним отверстием на чёрный штифт.
 
-**DE** · Drücke einen zweiten grauen Block auf die zwei senkrechten Stifte. Schiebe vorn einen T-Träger auf die Stifte: das Querstück auf den oberen Block, das mittlere Loch auf den schwarzen Stift.
+**DE** · Drücke einen grauen Block auf die senkrechten Stifte. Setze den T-Träger quer auf den Block, das mittlere Loch auf den schwarzen Stift.
 
 ![MR. B3AM (MR-B3AM) · 44](steps/mr-b3am-44.png)
 
-## 45 / 126
+![MR. B3AM (MR-B3AM) · 44a](steps/mr-b3am-44a.png)
+
+## 45 / 131
 
 [PDF 36](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=36) · 1 × `2780:0` · 2 × `62462:71` · 1 × `6558:1`
 
-**EN** · Push a grey tube onto each free pin of the lower block. Push a long blue pin into the middle hole of the crossbar, long end first. Push a black pin into the bottom hole of the T beam.
+**EN** · Fit grey tubes to the lower pins. Insert the long blue pin in the centre of the crossbar, long end first. Put a black pin at the bottom.
 
-**NB** · Skyv et grått rør på hver ledige pinne på den nederste klossen. Skyv en lang blå pinne inn i midthullet på tverrstykket med den lange enden først. Skyv en svart pinne inn i det nederste hullet i T-bjelken.
+**NB** · Sett grå rør på de nederste pinnene. Sett den lange blå pinnen midt i tverrbjelken, lang ende først. Sett en svart pinne nederst.
 
-**RU** · На каждый свободный штифт нижнего блока наденьте серую трубку. В среднее отверстие перекладины вставьте длинный синий штифт длинным концом. В нижнее отверстие Т-образной балки вставьте чёрный штифт.
+**RU** · Наденьте серые трубки на нижние штифты. Вставьте длинный синий штифт в центр перекладины длинным концом. Внизу вставьте чёрный штифт.
 
-**DE** · Schiebe auf jeden freien Stift des unteren Blocks ein graues Rohr. Stecke einen langen blauen Stift mit dem langen Ende zuerst in das mittlere Loch des Querstücks. Stecke einen schwarzen Stift in das untere Loch des T-Trägers.
+**DE** · Stecke graue Röhrchen auf die unteren Stifte. Stecke den langen blauen Stift mittig in den Querarm, langes Ende zuerst. Setze unten einen schwarzen Stift ein.
 
 ![MR. B3AM (MR-B3AM) · 45](steps/mr-b3am-45.png)
 
-## 46 / 126
+![MR. B3AM (MR-B3AM) · 45a](steps/mr-b3am-45a.png)
+
+## 46 / 131
 
 [PDF 37](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=37) · 2 × `32034:4` · 4 × `4519:71`
 
@@ -664,7 +678,11 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 46](steps/mr-b3am-46.png)
 
-## 47 / 126
+![MR. B3AM (MR-B3AM) · 46a](steps/mr-b3am-46a.png)
+
+![MR. B3AM (MR-B3AM) · 46b](steps/mr-b3am-46b.png)
+
+## 47 / 131
 
 [PDF 38](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=38) · 1 × `32009:0` · 1 × `32184:4`
 
@@ -678,7 +696,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 47](steps/mr-b3am-47.png)
 
-## 48 / 126
+## 48 / 131
 
 [PDF 38](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=38) · 1 × `32034:4` · 2 × `32062:4`
 
@@ -692,7 +710,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 48](steps/mr-b3am-48.png)
 
-## 49 / 126
+## 49 / 131
 
 [PDF 39](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=39) · 2 × `32073:71` · 1 × `32184:4`
 
@@ -706,35 +724,37 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 49](steps/mr-b3am-49.png)
 
-## 50 / 126
+![MR. B3AM (MR-B3AM) · 49a](steps/mr-b3am-49a.png)
+
+## 50 / 131
 
 [PDF 39](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=39) · 1 × `32184:4` · 1 × `3713:4` · 1 × `95650:15`
 
-**EN** · Slide the middle hole of the sensor bracket onto one axle, the lens faces the other axle. Slide a red bush onto the other axle. Press a second red block onto both axles.
+**EN** · Fit the bracket by its middle hole on one axle and the red bush on the other. Turn the lens to the bush. Fit the red block over both.
 
-**NB** · Skyv midthullet i sensorfestet på den ene akselen, linsen peker mot den andre akselen. Skyv en rød bøssing på den andre akselen. Trykk en rød kloss til på begge akslene.
+**NB** · Sett festet med midthullet på den ene akselen og den røde bøssingen på den andre. Vend linsen mot bøssingen. Sett den røde klossen på begge.
 
-**RU** · Наденьте датчик средним отверстием крепления на одну ось, объектив смотрит на другую ось. На другую ось наденьте красную втулку. На обе оси наденьте второй красный блок.
+**RU** · На одну ось наденьте крепление средним отверстием, на другую красную втулку. Поверните линзу к втулке. На обе оси наденьте красный блок.
 
-**DE** · Schiebe das Mittelloch der Sensorhalterung auf eine Achse, die Linse zeigt zur anderen Achse. Schiebe auf die andere Achse eine rote Buchse. Drücke einen zweiten roten Block auf beide Achsen.
+**DE** · Stecke den Halter mit dem Mittelloch auf eine Achse und die rote Buchse auf die andere. Drehe die Linse zur Buchse. Setze den roten Block auf beide.
 
 ![MR. B3AM (MR-B3AM) · 50](steps/mr-b3am-50.png)
 
-## 51 / 126
+## 51 / 131
 
 [PDF 39](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=39) · 4 × `2780:0` · 2 × `32013:4`
 
-**EN** · Push a black pin down into each red block. Push a black pin into the round hole of two red elbows. Slide the elbows onto the ends of the axle on the lens side, their pins point the same way as the lens.
+**EN** · Push black pins down into the blocks. Put a pin in each red elbow. Fit the elbows beside the lens, pins facing the same way as the lens.
 
-**NB** · Skyv en svart pinne ned i hver røde kloss. Skyv en svart pinne inn i det runde hullet i to røde vinkler. Skyv vinklene på endene av akselen på linsesiden, pinnene peker samme vei som linsen.
+**NB** · Sett svarte pinner ovenfra i klossene. Sett en pinne i hvert røde vinkelstykke. Sett dem ved linsen, pinnene samme vei som linsen.
 
-**RU** · Вставьте сверху в каждый красный блок чёрный штифт. Вставьте чёрный штифт в круглое отверстие двух красных уголков. Наденьте уголки на концы оси со стороны объектива, штифты смотрят туда же, куда объектив.
+**RU** · Вставьте чёрные штифты сверху в блоки. Вставьте по штифту в красные уголки. Наденьте уголки у линзы, штифты смотрят туда же, куда линза.
 
-**DE** · Stecke von oben in jeden roten Block einen schwarzen Stift. Stecke einen schwarzen Stift in das runde Loch von zwei roten Winkeln. Schiebe die Winkel auf die Enden der Achse auf der Linsenseite, die Stifte zeigen wie die Linse.
+**DE** · Stecke schwarze Stifte von oben in die Blöcke. Setze je einen Stift in die roten Winkel. Stecke die Winkel neben der Linse auf, Stifte in Blickrichtung der Linse.
 
 ![MR. B3AM (MR-B3AM) · 51](steps/mr-b3am-51.png)
 
-## 52 / 126
+## 52 / 131
 
 [PDF 39](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=39)
 
@@ -748,7 +768,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 52](steps/mr-b3am-52.png)
 
-## 53 / 126
+## 53 / 131
 
 [PDF 40](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=40) · 1 × `32009:0` · 1 × `32184:4`
 
@@ -762,7 +782,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 53](steps/mr-b3am-53.png)
 
-## 54 / 126
+## 54 / 131
 
 [PDF 41](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=41) · 4 × `2780:0`
 
@@ -776,21 +796,23 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 54](steps/mr-b3am-54.png)
 
-## 55 / 126
+## 55 / 131
 
 [PDF 42](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=42)
 
-**EN** · Press the sensor frame onto the wall. The elbow pins go into the top corners of the small frame. The four grey pins go into the middle holes where the two frames meet.
+**EN** · Fit the sensor frame to the wall. The elbow pins go in the top corners. The grey pins go in the four middle holes where the frames meet.
 
-**NB** · Trykk sensorrammen på veggen. Pinnene i vinklene går inn i de øverste hjørnene på den lille rammen. De fire grå pinnene går inn i midthullene der de to rammene møtes.
+**NB** · Fest sensorrammen til veggen. Pinnene i vinkelstykkene går i de øvre hjørnene. De grå går i de fire midthullene der rammene møtes.
 
-**RU** · Прижмите раму датчика к стенке. Штифты уголков входят в верхние углы малой рамы. Четыре серых штифта входят в средние отверстия, где сходятся две рамы.
+**RU** · Прикрепите раму датчика к стенке. Штифты уголков входят в верхние углы, серые штифты в четыре средних отверстия на стыке рам.
 
-**DE** · Drücke den Sensorrahmen an die Wand. Die Stifte der Winkel gehen in die oberen Ecken des kleinen Rahmens. Die vier grauen Stifte gehen in die Mittellöcher, wo sich beide Rahmen treffen.
+**DE** · Drücke den Sensorrahmen auf die Wand. Die Stifte der Winkel kommen oben in die Ecken, die grauen in die vier mittleren Löcher an der Naht der Rahmen.
 
 ![MR. B3AM (MR-B3AM) · 55](steps/mr-b3am-55.png)
 
-## 56 / 126
+![MR. B3AM (MR-B3AM) · 55a](steps/mr-b3am-55a.png)
+
+## 56 / 131
 
 [PDF 43](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=43) · 1 × `40490:0`
 
@@ -804,21 +826,21 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 56](steps/mr-b3am-56.png)
 
-## 57 / 126
+## 57 / 131
 
 [PDF 44](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=44) · 1 × `2780:0` · 1 × `32523:0` · 1 × `60484:0` · 2 × `6558:1`
 
-**EN** · Push two long blue pins into a T beam from above, short end first. One goes into the middle of the crossbar, one next to it in the stem. Press on a 3L beam and push a black pin into its free hole.
+**EN** · Insert both blue pins from above, short ends first. Use the centre of the T and the next hole in the stem. Fit a 3L beam and a black pin in its free hole.
 
-**NB** · Skyv to lange blå pinner ned i en T-bjelke med den korte enden først. Den ene går midt i tverrstykket, den andre ved siden av i stammen. Trykk på en 3L-bjelke, og skyv en svart pinne ned i det ledige hullet.
+**NB** · Sett begge blå pinner inn ovenfra, kort ende først. Bruk midten av T-en og neste hull i stammen. Sett på en 3L-bjelke og en svart pinne i det ledige hullet.
 
-**RU** · Вставьте сверху в Т-образную балку два длинных синих штифта коротким концом. Один идёт в середину перекладины, другой рядом в ножку. Наденьте балку 3L и вставьте чёрный штифт в её свободное отверстие.
+**RU** · Вставьте оба синих штифта сверху коротким концом. Используйте центр буквы Т и следующее отверстие ножки. Наденьте балку 3L и вставьте в свободное отверстие чёрный штифт.
 
-**DE** · Stecke von oben zwei lange blaue Stifte in einen T-Träger, kurzes Ende zuerst. Einer kommt in die Mitte des Querstücks, einer daneben in den Stiel. Drücke einen 3L-Träger auf und stecke einen schwarzen Stift in sein freies Loch.
+**DE** · Stecke die blauen Stifte von oben ein, kurzes Ende zuerst. Nimm die Mitte des T und das nächste Loch im Steg. Setze den 3L-Träger auf und einen schwarzen Stift ins freie Loch.
 
 ![MR. B3AM (MR-B3AM) · 57](steps/mr-b3am-57.png)
 
-## 58 / 126
+## 58 / 131
 
 [PDF 44](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=44) · 1 × `32524:0`
 
@@ -832,7 +854,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 58](steps/mr-b3am-58.png)
 
-## 59 / 126
+## 59 / 131
 
 [PDF 44](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=44)
 
@@ -846,21 +868,25 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 59](steps/mr-b3am-59.png)
 
-## 60 / 126
+![MR. B3AM (MR-B3AM) · 59a](steps/mr-b3am-59a.png)
+
+## 60 / 131
 
 [PDF 45](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=45) · 8 × `2780:0` · 1 × `99455:15`
 
-**EN** · Build the motor tower on the table. Push four black pins into the front of the medium motor, around the red hub. Push two black pins into each side, close to the front.
+**EN** · Build the tower on the table. Put four black pins around the red hub of the medium motor and two on each side near the front.
 
-**NB** · Bygg motortårnet på bordet. Skyv fire svarte pinner inn i fronten på den mellomstore motoren, rundt det røde navet. Skyv to svarte pinner inn på hver side, nær fronten.
+**NB** · Bygg tårnet på bordet. Sett fire svarte pinner rundt det røde navet på den mellomstore motoren og to på hver side nær fronten.
 
-**RU** · Соберите на столе башню мотора. Вставьте четыре чёрных штифта спереди в средний мотор вокруг красной ступицы. С каждой стороны вставьте по два чёрных штифта ближе к передней стороне.
+**RU** · Соберите башню на столе. Вставьте четыре чёрных штифта вокруг красной ступицы среднего мотора и по два с боков у переднего края.
 
-**DE** · Baue den Motorturm auf dem Tisch. Stecke vier schwarze Stifte vorn in den mittleren Motor, rund um die rote Nabe. Stecke auf jeder Seite zwei schwarze Stifte nahe der Vorderseite ein.
+**DE** · Baue den Turm auf dem Tisch. Setze vier schwarze Stifte um die rote Nabe des mittleren Motors und je zwei seitlich nahe der Vorderkante.
 
 ![MR. B3AM (MR-B3AM) · 60](steps/mr-b3am-60.png)
 
-## 61 / 126
+![MR. B3AM (MR-B3AM) · 60a](steps/mr-b3am-60a.png)
+
+## 61 / 131
 
 [PDF 46](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=46) · 1 × `2780:0` · 1 × `41239:0`
 
@@ -874,21 +900,23 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 61](steps/mr-b3am-61.png)
 
-## 62 / 126
+## 62 / 131
 
 [PDF 46](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=46) · 2 × `32184:4` · 2 × `43093:1` · 2 × `44294:71`
 
-**EN** · Make two of these. Push a grey 7L axle into one end hole of a red block until it is level with the back. Push a blue axle pin into the other end hole, cross end first.
+**EN** · Make two on the table. Slide the grey 7L axle flush with the back of the block. Insert a blue axle pin at the other end, cross end first.
 
-**NB** · Lag to av disse. Skyv en grå 7L-aksel inn i det ene endehullet i en rød kloss til den er jevn med baksiden. Skyv en blå akselpinne inn i det andre endehullet med kryssenden først.
+**NB** · Lag to på bordet. Skyv den grå 7L-akselen i flukt med baksiden av klossen. Sett en blå akselpinne i motsatt ende, kryssenden først.
 
-**RU** · Соберите два таких узла. Вставьте серую ось 7L в одно крайнее отверстие красного блока, пока она не станет вровень с задней стороной. В другое крайнее отверстие вставьте синий осевой штифт крестовым концом.
+**RU** · Соберите на столе две детали. Вставьте серую ось 7L вровень с обратной стороной блока. С другого конца вставьте синий осевой штифт крестовым концом.
 
-**DE** · Baue zwei davon. Schiebe eine graue 7L-Achse in ein Endloch eines roten Blocks, bis sie hinten bündig ist. Stecke in das andere Endloch einen blauen Achsstift, Kreuzende zuerst.
+**DE** · Baue zwei auf dem Tisch. Schiebe die graue 7L-Achse bündig zur Rückseite des Blocks. Setze am anderen Ende einen blauen Achsstift ein, Kreuzende zuerst.
 
 ![MR. B3AM (MR-B3AM) · 62](steps/mr-b3am-62.png)
 
-## 63 / 126
+![MR. B3AM (MR-B3AM) · 62a](steps/mr-b3am-62a.png)
+
+## 63 / 131
 
 [PDF 46](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=46)
 
@@ -902,21 +930,21 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 63](steps/mr-b3am-63.png)
 
-## 64 / 126
+## 64 / 131
 
 [PDF 47](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=47) · 1 × `2780:0` · 1 × `40490:0` · 2 × `48989:71`
 
-**EN** · Build the core of the tower. Push a black pin into the middle hole of a 9L beam. On the other side, press a grey block with four pins into the upper three holes and one into the lower three.
+**EN** · Build the tower core. Put a black pin in the middle of the 9L beam. Fit the two grey blocks on the other side, one at each end.
 
-**NB** · Bygg kjernen i tårnet. Skyv en svart pinne inn i midthullet i en 9L-bjelke. På den andre siden trykker du en grå kloss med fire pinner i de tre øverste hullene og én i de tre nederste.
+**NB** · Bygg kjernen i tårnet. Sett en svart pinne midt i 9L-bjelken. Fest grå klosser på motsatt side, én i hver ende.
 
-**RU** · Соберите середину башни. Вставьте чёрный штифт в среднее отверстие балки 9L. С другой стороны вставьте серый блок с четырьмя штифтами в три верхних отверстия и такой же в три нижних.
+**RU** · Соберите сердцевину башни. Вставьте чёрный штифт в середину балки 9L. С другой стороны закрепите по серому блоку на концах.
 
-**DE** · Baue den Kern des Turms. Stecke einen schwarzen Stift in das Mittelloch eines 9L-Trägers. Drücke auf der anderen Seite einen grauen Block mit vier Stiften in die oberen drei Löcher und einen in die unteren drei.
+**DE** · Baue den Turmkern. Setze einen schwarzen Stift in die Mitte des 9L-Trägers. Befestige auf der Gegenseite an jedem Ende einen grauen Block.
 
 ![MR. B3AM (MR-B3AM) · 64](steps/mr-b3am-64.png)
 
-## 65 / 126
+## 65 / 131
 
 [PDF 47](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=47) · 1 × `40490:0` · 1 × `6558:1`
 
@@ -930,7 +958,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 65](steps/mr-b3am-65.png)
 
-## 66 / 126
+## 66 / 131
 
 [PDF 47](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=47)
 
@@ -944,49 +972,51 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 66](steps/mr-b3am-66.png)
 
-## 67 / 126
+## 67 / 131
 
 [PDF 48](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=48) · 1 × `32278:0` · 1 × `41239:0`
 
-**EN** · Turn the tower around. Press the second 13L beam onto the two motor pins, the black pin and both axles. Press a 15L beam onto the front with holes 2 and 4 on the motor pins and hole 15 on the long blue pin.
+**EN** · Turn the tower round. Fit the 13L beam over three pins and both axles. Press the 15L beam onto the front pins using holes 2, 4 and 15.
 
-**NB** · Snu tårnet. Trykk den andre 13L-bjelken på de to motorpinnene, den svarte pinnen og begge akslene. Trykk en 15L-bjelke på fronten med hull 2 og 4 på motorpinnene og hull 15 på den lange blå pinnen.
+**NB** · Snu tårnet. Sett 13L-bjelken på tre pinner og begge akslene. Trykk 15L-bjelken på pinnene foran med hull 2, 4 og 15.
 
-**RU** · Поверните башню. Наденьте вторую балку 13L на два штифта мотора, чёрный штифт и обе оси. Спереди наденьте балку 15L отверстиями 2 и 4 на штифты мотора и отверстием 15 на длинный синий штифт.
+**RU** · Разверните башню. Наденьте балку 13L на три штифта и обе оси. Спереди наденьте балку 15L отверстиями 2, 4 и 15 на штифты.
 
-**DE** · Drehe den Turm um. Drücke den zweiten 13L-Träger auf die zwei Motorstifte, den schwarzen Stift und beide Achsen. Drücke vorn einen 15L-Träger auf, Loch 2 und 4 auf die Motorstifte und Loch 15 auf den langen blauen Stift.
+**DE** · Drehe den Turm um. Setze den 13L-Träger auf drei Stifte und beide Achsen. Drücke den 15L-Träger mit Loch 2, 4 und 15 auf die vorderen Stifte.
 
 ![MR. B3AM (MR-B3AM) · 67](steps/mr-b3am-67.png)
 
-## 68 / 126
+## 68 / 131
 
 [PDF 49](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=49) · 2 × `32184:4` · 2 × `43093:1`
 
-**EN** · Push a blue axle pin into one end hole of two red blocks, cross end first. Press each block onto a long axle end. The blue pins go into holes 5 and 11 of the 13L beam.
+**EN** · Insert a blue axle pin in each red block, cross end first. Fit the blocks on the long axles with the pins in holes 5 and 11 of the 13L beam.
 
-**NB** · Skyv en blå akselpinne inn i det ene endehullet i to røde klosser med kryssenden først. Trykk hver kloss på en lang akselende. De blå pinnene går inn i hull 5 og 11 i 13L-bjelken.
+**NB** · Sett en blå akselpinne i hver rød kloss, kryssenden først. Sett klossene på de lange akslene med pinnene i hull 5 og 11 i 13L-bjelken.
 
-**RU** · Вставьте в крайнее отверстие двух красных блоков по синему осевому штифту крестовым концом. Наденьте каждый блок на конец длинной оси. Синие штифты входят в отверстия 5 и 11 балки 13L.
+**RU** · Вставьте в каждый красный блок синий осевой штифт крестовым концом. Наденьте блоки на длинные оси, штифты в отверстия 5 и 11 балки 13L.
 
-**DE** · Stecke in ein Endloch von zwei roten Blöcken je einen blauen Achsstift, Kreuzende zuerst. Drücke jeden Block auf ein langes Achsende. Die blauen Stifte gehen in Loch 5 und 11 des 13L-Trägers.
+**DE** · Setze je einen blauen Achsstift in die roten Blöcke, Kreuzende zuerst. Stecke die Blöcke auf die langen Achsen, die Stifte in Loch 5 und 11 am 13L-Träger.
 
 ![MR. B3AM (MR-B3AM) · 68](steps/mr-b3am-68.png)
 
-## 69 / 126
+## 69 / 131
 
 [PDF 50](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=50) · 2 × `32073:71` · 2 × `32270:0`
 
-**EN** · Turn the motor end of the tower to you. Push a grey 5L axle through a black 12-tooth gear and through the upper hole of each grey block, until the gear touches the block. One hole of the axle stays free behind the gear.
+**EN** · Build two 5L axles with 12-tooth gears on the table. Slide them into the upper holes until the gears touch the grey blocks. Leave one hole free behind each gear.
 
-**NB** · Snu motorenden av tårnet mot deg. Skyv en grå 5L-aksel gjennom et svart tannhjul med 12 tenner og gjennom det øverste hullet i hver grå kloss, til tannhjulet ligger inntil klossen. Ett hull av akselen er fritt bak tannhjulet.
+**NB** · Bygg to 5L-aksler med 12-tanns hjul på bordet. Skyv dem inn i de øvre hullene til hjulene møter de grå klossene. La ett hull stå fritt bak hvert hjul.
 
-**RU** · Поверните башню к себе задней стороной мотора. Проденьте серую ось 5L через чёрную шестерню с 12 зубьями и верхнее отверстие каждого серого блока, пока шестерня не коснётся блока. За шестернёй остаётся свободным одно отверстие оси.
+**RU** · Соберите на столе две оси 5L с шестернями на 12 зубьев. Вставьте их в верхние отверстия до упора шестерён в серые блоки. За каждой шестернёй оставьте одно деление оси.
 
-**DE** · Drehe die Motorseite des Turms zu dir. Schiebe je eine graue 5L-Achse durch ein schwarzes Zahnrad mit 12 Zähnen und das obere Loch jedes grauen Blocks, bis das Zahnrad anliegt. Hinter dem Zahnrad bleibt ein Loch der Achse frei.
+**DE** · Baue zwei 5L-Achsen mit 12-Zahn-Rädern auf dem Tisch. Schiebe sie in die oberen Löcher, bis die Räder an den grauen Blöcken anliegen. Lass hinter jedem Rad ein Loch frei.
 
 ![MR. B3AM (MR-B3AM) · 69](steps/mr-b3am-69.png)
 
-## 70 / 126
+![MR. B3AM (MR-B3AM) · 69a](steps/mr-b3am-69a.png)
+
+## 70 / 131
 
 [PDF 50](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=50) · 2 × `32072:0`
 
@@ -1000,49 +1030,57 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 70](steps/mr-b3am-70.png)
 
-## 71 / 126
+## 71 / 131
 
 [PDF 51](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=51) · 2 × `2780:0` · 2 × `32140:0` · 2 × `43093:1`
 
-**EN** · Push a blue axle pin into the cross hole of two 2×4 L beams and a black pin into the hole next to the corner. Press the short arms onto the motor pins beside the red hub. The long arms point down.
+**EN** · In each 2×4 L beam, fit a blue axle pin cross end first. Put a black pin next to the corner. Press the short arms onto the motor pins with long arms down.
 
-**NB** · Skyv en blå akselpinne inn i krysshullet i to 2×4-vinkelbjelker og en svart pinne inn i hullet ved siden av hjørnet. Trykk de korte armene på motorpinnene ved siden av det røde navet. De lange armene peker ned.
+**NB** · Sett en blå akselpinne i hver 2×4-vinkelbjelke, kryssenden først. Sett en svart pinne ved hjørnet. Trykk de korte armene på motorpinnene med lange armer ned.
 
-**RU** · Вставьте в две угловые балки 2×4 по синему осевому штифту в крестовое отверстие и по чёрному штифту рядом с углом. Наденьте короткие плечи на штифты мотора рядом с красной ступицей. Длинные плечи смотрят вниз.
+**RU** · Вставьте в обе угловые балки 2×4 синие осевые штифты крестовым концом. Поставьте чёрный штифт рядом с углом. Наденьте короткие плечи на штифты мотора длинными плечами вниз.
 
-**DE** · Stecke in zwei 2×4-Winkelträger je einen blauen Achsstift ins Kreuzloch und einen schwarzen Stift in das Loch neben der Ecke. Drücke die kurzen Arme auf die Motorstifte neben der roten Nabe. Die langen Arme zeigen nach unten.
+**DE** · Stecke blaue Achsstifte in beide 2×4-Winkelträger, Kreuzende zuerst. Setze schwarze Stifte neben die Ecken. Drücke die kurzen Arme auf die Motorstifte, lange Arme nach unten.
 
 ![MR. B3AM (MR-B3AM) · 71](steps/mr-b3am-71.png)
 
-## 72 / 126
+## 72 / 131
 
 [PDF 52](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=52) · 1 × `2780:0` · 1 × `4519:71` · 1 × `6589:19`
 
-**EN** · Push a grey 3L axle through hole 3 of the 15L beam into the red motor hub. Slide the small tan gear onto it, teeth towards you. Push a black pin into hole 1.
+**EN** · Slide a 3L axle through hole 3 into the motor hub. Fit the small tan gear, teeth towards you. Push a black pin into hole 1.
 
-**NB** · Skyv en grå 3L-aksel gjennom hull 3 i 15L-bjelken og inn i det røde motornavet. Skyv det lille lysebrune tannhjulet på akselen med tennene mot deg. Skyv en svart pinne inn i hull 1.
+**NB** · Skyv en 3L-aksel gjennom hull 3 og inn i motornavet. Sett på det lille lysebrune tannhjulet med tennene mot deg. Sett en svart pinne i hull 1.
 
-**RU** · Проденьте серую ось 3L через отверстие 3 балки 15L в красную ступицу мотора. Наденьте на неё малую бежевую шестерню зубьями к себе. В отверстие 1 вставьте чёрный штифт.
+**RU** · Проденьте ось 3L через отверстие 3 в ступицу мотора. Наденьте малую бежевую шестерню зубьями к себе. В отверстие 1 вставьте чёрный штифт.
 
-**DE** · Schiebe eine graue 3L-Achse durch Loch 3 des 15L-Trägers in die rote Motornabe. Schiebe das kleine beige Zahnrad darauf, die Zähne zu dir. Stecke einen schwarzen Stift in Loch 1.
+**DE** · Schiebe eine 3L-Achse durch Loch 3 in die Motornabe. Setze das kleine beige Zahnrad auf, Zähne zu dir. Stecke einen schwarzen Stift in Loch 1.
 
 ![MR. B3AM (MR-B3AM) · 72](steps/mr-b3am-72.png)
 
-## 73 / 126
+![MR. B3AM (MR-B3AM) · 72a](steps/mr-b3am-72a.png)
+
+## 73 / 131
 
 [PDF 53](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=53) · 2 × `32034:4` · 1 × `3706:0` · 1 × `3713:4` · 4 × `43093:1`
 
-**EN** · Slide a red bush onto a black 6L axle: two holes stay free below it, three above. Push a blue axle pin into each end of two red joiners, cross end first. Slide a joiner onto each end of the axle.
+**EN** · Build on the table. Fit the bush on the 6L axle. Leave 2L free below. Fit blue axle pins in two joiners, cross end first. Add one at each end.
 
-**NB** · Skyv en rød bøssing på en svart 6L-aksel: to hull står fritt under den, tre over. Skyv en blå akselpinne inn i hver ende av to røde koblinger med kryssenden først. Skyv en kobling på hver ende av akselen.
+**NB** · Bygg på bordet. Sett bøssingen på 6L-akselen med 2L fritt under. Sett blå akselpinner i to koblinger, kryssenden først. Tre én kobling på hver ende.
 
-**RU** · Наденьте красную втулку на чёрную ось 6L: снизу остаётся два отверстия, сверху три. Вставьте в каждый конец двух красных соединителей синий осевой штифт крестовым концом. Наденьте по соединителю на каждый конец оси.
+**RU** · На столе наденьте втулку на ось 6L, оставив снизу 2L. Вставьте синие осевые штифты в два соединителя крестовым концом. Наденьте соединители на концы оси.
 
-**DE** · Schiebe eine rote Buchse auf eine schwarze 6L-Achse: Unter ihr bleiben zwei Löcher frei, darüber drei. Stecke in jedes Ende von zwei roten Verbindern einen blauen Achsstift, Kreuzende zuerst. Schiebe auf jedes Achsende einen Verbinder.
+**DE** · Baue auf dem Tisch. Setze die Buchse auf die 6L-Achse. Lass unten 2L frei. Setze blaue Achsstifte in zwei Verbinder, Kreuzende zuerst. Je einer kommt auf jedes Ende.
 
 ![MR. B3AM (MR-B3AM) · 73](steps/mr-b3am-73.png)
 
-## 74 / 126
+![MR. B3AM (MR-B3AM) · 73a](steps/mr-b3am-73a.png)
+
+![MR. B3AM (MR-B3AM) · 73b](steps/mr-b3am-73b.png)
+
+![MR. B3AM (MR-B3AM) · 73c](steps/mr-b3am-73c.png)
+
+## 74 / 131
 
 [PDF 54](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=54) · 2 × `32072:0` · 1 × `59443:4` · 1 × `99008:19`
 
@@ -1056,7 +1094,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 74](steps/mr-b3am-74.png)
 
-## 75 / 126
+## 75 / 131
 
 [PDF 55](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=55) · 1 × `32034:4` · 1 × `32123b:14` · 2 × `43093:1`
 
@@ -1070,7 +1108,9 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 75](steps/mr-b3am-75.png)
 
-## 76 / 126
+![MR. B3AM (MR-B3AM) · 75a](steps/mr-b3am-75a.png)
+
+## 76 / 131
 
 [PDF 55](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=55) · 1 × `32198a:19` · 1 × `59443:4`
 
@@ -1084,7 +1124,9 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 76](steps/mr-b3am-76.png)
 
-## 77 / 126
+![MR. B3AM (MR-B3AM) · 76a](steps/mr-b3am-76a.png)
+
+## 77 / 131
 
 [PDF 56](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=56)
 
@@ -1098,7 +1140,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 77](steps/mr-b3am-77.png)
 
-## 78 / 126
+## 78 / 131
 
 [PDF 56](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=56)
 
@@ -1112,35 +1154,37 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 78](steps/mr-b3am-78.png)
 
-## 79 / 126
+## 79 / 131
 
 [PDF 57](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=57) · 1 × `64393:15` · 1 × `64681:15` · 1 × `87082:71`
 
-**EN** · Hold two long white panels with their tips down. Join their thick ends with a grey double pin.
+**EN** · Build the guard on the table. Hold both white panels tips down. Join their thick ends with a grey double pin.
 
-**NB** · Hold to lange hvite paneler med spissene ned. Koble de tykke endene med en grå dobbeltpinne.
+**NB** · Bygg vernet på bordet. Hold begge hvite panelene med spissene ned. Koble de tykke endene med en grå dobbeltpinne.
 
-**RU** · Держите две длинные белые панели остриями вниз. Соедините их толстые концы серым двойным штифтом.
+**RU** · Соберите кожух на столе. Держите обе белые панели остриём вниз. Соедините толстые концы серым двойным штифтом.
 
-**DE** · Halte zwei lange weiße Verkleidungen mit den Spitzen nach unten. Verbinde ihre dicken Enden mit einem grauen Doppelstift.
+**DE** · Baue den Schutz auf dem Tisch. Halte beide weißen Verkleidungen mit den Spitzen nach unten. Verbinde die dicken Enden mit einem grauen Doppelstift.
 
 ![MR. B3AM (MR-B3AM) · 79](steps/mr-b3am-79.png)
 
-## 80 / 126
+## 80 / 131
 
 [PDF 58](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=58) · 1 × `2780:0` · 1 × `48989:71` · 2 × `6558:1`
 
-**EN** · Press a grey block with four pins down onto both panels. From the front, push two long blue pins through it, long end first. Push a black pin into the middle of the double pin.
+**EN** · Press the grey block onto both panels. Insert two blue pins from the front, long end first. Put a black pin in the middle of the double pin.
 
-**NB** · Trykk en grå kloss med fire pinner ned på begge panelene. Skyv to lange blå pinner gjennom den forfra med den lange enden først. Skyv en svart pinne inn midt i dobbeltpinnen.
+**NB** · Trykk den grå klossen på begge panelene. Sett inn to blå pinner forfra, lang ende først. Sett en svart pinne midt i dobbeltpinnen.
 
-**RU** · Вставьте серый блок с четырьмя штифтами сверху в обе панели. Спереди проденьте через него два длинных синих штифта длинным концом. В середину двойного штифта вставьте чёрный штифт.
+**RU** · Прижмите серый блок к обеим панелям. Вставьте два синих штифта спереди длинным концом. Вставьте чёрный штифт в середину двойного штифта.
 
-**DE** · Drücke einen grauen Block mit vier Stiften von oben auf beide Verkleidungen. Schiebe von vorn zwei lange blaue Stifte hindurch, langes Ende zuerst. Stecke einen schwarzen Stift in die Mitte des Doppelstifts.
+**DE** · Drücke den grauen Block auf beide Verkleidungen. Stecke zwei blaue Stifte von vorn ein, langes Ende zuerst. Setze einen schwarzen Stift in die Mitte des Doppelstifts.
 
 ![MR. B3AM (MR-B3AM) · 80](steps/mr-b3am-80.png)
 
-## 81 / 126
+![MR. B3AM (MR-B3AM) · 80a](steps/mr-b3am-80a.png)
+
+## 81 / 131
 
 [PDF 59](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=59) · 1 × `2780:0` · 1 × `32316:0` · 1 × `32523:0`
 
@@ -1154,7 +1198,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 81](steps/mr-b3am-81.png)
 
-## 82 / 126
+## 82 / 131
 
 [PDF 60](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=60)
 
@@ -1168,35 +1212,39 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 82](steps/mr-b3am-82.png)
 
-## 83 / 126
+![MR. B3AM (MR-B3AM) · 82a](steps/mr-b3am-82a.png)
+
+## 83 / 131
 
 [PDF 61](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=61) · 1 × `32523:0` · 1 × `32525:4` · 1 × `4519:71`
 
-**EN** · Press a red 11L beam onto the two black and three blue pins at the front. Push a grey 3L axle down through the grey block into the red tube. Press a 3L beam on top.
+**EN** · Fit a red 11L beam on the five front pins. Push a 3L axle through the grey block into the red tube. Press a 3L beam on top.
 
-**NB** · Trykk en rød 11L-bjelke på de to svarte og tre blå pinnene foran. Skyv en grå 3L-aksel ned gjennom den grå klossen og inn i det røde røret. Trykk en 3L-bjelke på toppen.
+**NB** · Sett en rød 11L-bjelke på de fem pinnene foran. Skyv en 3L-aksel gjennom den grå klossen og inn i det røde røret. Trykk en 3L-bjelke på toppen.
 
-**RU** · Спереди наденьте красную балку 11L на два чёрных и три синих штифта. Сверху проденьте серую ось 3L через серый блок в красную трубку. Сверху наденьте балку 3L.
+**RU** · Наденьте красную балку 11L на пять передних штифтов. Проденьте ось 3L через серый блок в красную трубку. Сверху наденьте балку 3L.
 
-**DE** · Drücke vorn einen roten 11L-Träger auf die zwei schwarzen und drei blauen Stifte. Schiebe eine graue 3L-Achse von oben durch den grauen Block in das rote Rohr. Drücke oben einen 3L-Träger auf.
+**DE** · Stecke einen roten 11L-Träger auf die fünf vorderen Stifte. Schiebe eine 3L-Achse durch den grauen Block ins rote Rohr. Setze oben einen 3L-Träger auf.
 
 ![MR. B3AM (MR-B3AM) · 83](steps/mr-b3am-83.png)
 
-## 84 / 126
+![MR. B3AM (MR-B3AM) · 83a](steps/mr-b3am-83a.png)
+
+## 84 / 131
 
 [PDF 62](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=62) · 3 × `2780:0` · 1 × `42003:4` · 1 × `43093:1` · 1 × `64683:15`
 
-**EN** · Push two black pins into the front of a short white panel and one into its side. Push a blue axle pin into the cross hole of a red block, cross end first. Press the block onto the two front pins.
+**EN** · Fit two black pins at the front and one at the side. Insert a blue axle pin in the red block, cross end first. Fit it on both front pins.
 
-**NB** · Skyv to svarte pinner inn foran i et kort hvitt panel og én inn i siden. Skyv en blå akselpinne inn i krysshullet i en rød kloss med kryssenden først. Trykk klossen på de to pinnene foran.
+**NB** · Sett to svarte pinner foran og én i siden. Sett en blå akselpinne i den røde klossen, kryssenden først. Sett klossen på begge pinnene foran.
 
-**RU** · Вставьте два чёрных штифта спереди в короткую белую панель и один сбоку. Вставьте синий осевой штифт крестовым концом в крестовое отверстие красного блока. Наденьте блок на два передних штифта.
+**RU** · Вставьте два чёрных штифта спереди и один сбоку. Вставьте синий осевой штифт в красный блок крестовым концом. Наденьте блок на передние штифты.
 
-**DE** · Stecke zwei schwarze Stifte vorn in eine kurze weiße Verkleidung und einen in ihre Seite. Stecke einen blauen Achsstift in das Kreuzloch eines roten Blocks, Kreuzende zuerst. Drücke den Block auf die zwei vorderen Stifte.
+**DE** · Setze vorn zwei schwarze Stifte ein, seitlich einen. Stecke einen blauen Achsstift in den roten Block, Kreuzende zuerst. Setze ihn auf die vorderen Stifte.
 
 ![MR. B3AM (MR-B3AM) · 84](steps/mr-b3am-84.png)
 
-## 85 / 126
+## 85 / 131
 
 [PDF 62](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=62)
 
@@ -1210,7 +1258,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 85](steps/mr-b3am-85.png)
 
-## 86 / 126
+## 86 / 131
 
 [PDF 63](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=63) · 3 × `2780:0` · 1 × `42003:4` · 1 × `43093:1` · 1 × `64391:15`
 
@@ -1224,7 +1272,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 86](steps/mr-b3am-86.png)
 
-## 87 / 126
+## 87 / 131
 
 [PDF 63](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=63)
 
@@ -1238,21 +1286,23 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 87](steps/mr-b3am-87.png)
 
-## 88 / 126
+## 88 / 131
 
 [PDF 64](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=64)
 
-**EN** · Turn the robot around and slide the tower onto the gear wall. The red blocks on both sides go onto the four wheel axles, and the two small gears go between the large ones. If they catch, turn a wheel a little.
+**EN** · Turn the robot round. Fit the red blocks onto the four wheel axles and the grey axles into the middle holes. Turn a wheel to mesh the gears.
 
-**NB** · Snu roboten og skyv tårnet på tannhjulsveggen. De røde klossene på begge sider går på de fire hjulakslene, og de to små tannhjulene går inn mellom de store. Hvis de hekter seg, dreier du litt på et hjul.
+**NB** · Snu roboten. Tre de røde klossene på de fire hjulakslene og de grå akslene inn i midthullene. Drei et hjul så tannhjulene griper inn i hverandre.
 
-**RU** · Поверните робота и наденьте башню на стенку с шестернями. Красные блоки с обеих сторон садятся на четыре оси колёс, а две малые шестерни входят между большими. Если они цепляются, немного поверните колесо.
+**RU** · Разверните робота. Наденьте красные блоки на четыре оси колёс, серые оси вставьте в средние отверстия. Поверните колесо, чтобы шестерни зацепились.
 
-**DE** · Drehe den Roboter um und schiebe den Turm auf die Zahnradwand. Die roten Blöcke auf beiden Seiten kommen auf die vier Radachsen, die zwei kleinen Zahnräder zwischen die großen. Wenn sie haken, drehe ein Rad etwas.
+**DE** · Drehe den Roboter um. Setze die roten Blöcke auf die vier Radachsen und die grauen Achsen in die Mittellöcher. Drehe ein Rad, bis die Zahnräder greifen.
 
 ![MR. B3AM (MR-B3AM) · 88](steps/mr-b3am-88.png)
 
-## 89 / 126
+![MR. B3AM (MR-B3AM) · 88a](steps/mr-b3am-88a.png)
+
+## 89 / 131
 
 [PDF 65](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=65) · 2 × `42003:4` · 1 × `87082:71`
 
@@ -1266,7 +1316,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 89](steps/mr-b3am-89.png)
 
-## 90 / 126
+## 90 / 131
 
 [PDF 65](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=65)
 
@@ -1280,49 +1330,51 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 90](steps/mr-b3am-90.png)
 
-## 91 / 126
+## 91 / 131
 
 [PDF 66](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=66) · 1 × `32039:71` · 1 × `4519:71` · 1 × `99008:19`
 
-**EN** · Build a guide on the table. Push a grey 3L axle into the grey connector until it is level on the far side. Push a tan 4L axle into the side socket, short ribbed end first.
+**EN** · Build a guide on the table. Slide a 3L axle flush with the far side of the grey connector. Insert the tan 4L axle from the side, short ribbed end first.
 
-**NB** · Bygg en føring på bordet. Skyv en grå 3L-aksel inn i den grå koblingen til den er jevn på den andre siden. Skyv en lysebrun 4L-aksel inn i sidehullet med den korte riflede enden først.
+**NB** · Bygg en føring på bordet. Skyv en 3L-aksel i flukt med baksiden av den grå koblingen. Sett inn den lysebrune 4L-akselen fra siden, den korte riflede enden først.
 
-**RU** · Соберите на столе направляющую. Вставьте серую ось 3L в серый соединитель вровень с другой стороной. Вставьте в боковое гнездо бежевую ось 4L коротким ребристым концом.
+**RU** · Соберите направляющую на столе. Вставьте ось 3L в серый соединитель заподлицо с обратной стороной. Сбоку вставьте бежевую ось 4L коротким ребристым концом.
 
-**DE** · Baue auf dem Tisch eine Führung. Schiebe eine graue 3L-Achse in den grauen Verbinder, bis sie auf der anderen Seite bündig ist. Stecke eine beige 4L-Achse mit dem kurzen gerippten Ende in die seitliche Buchse.
+**DE** · Baue eine Führung auf dem Tisch. Schiebe eine 3L-Achse bündig bis zur Rückseite des grauen Verbinders. Setze die beige 4L-Achse seitlich ein, kurzes geripptes Ende zuerst.
 
 ![MR. B3AM (MR-B3AM) · 91](steps/mr-b3am-91.png)
 
-## 92 / 126
+## 92 / 131
 
 [PDF 67](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=67) · 2 × `2780:0` · 1 × `32054:4` · 1 × `32140:0`
 
-**EN** · Push two black pins into the short arm of a 2×4 L beam. Slide its cross hole onto the 3L axle, short arm up. Press the open end of a red pin with stop onto the axle.
+**EN** · Fit two black pins in the short arm of the L beam. Fit the beam on the 3L axle, short arm up. Push the red pin onto the axle, open end first.
 
-**NB** · Skyv to svarte pinner inn i den korte armen på en 2×4-vinkelbjelke. Skyv krysshullet på 3L-akselen med den korte armen opp. Trykk den åpne enden av en rød stoppepinne på akselen.
+**NB** · Sett to svarte pinner i den korte armen. Sett vinkelbjelken på 3L-akselen, kort arm opp. Trykk den røde pinnen på akselen, åpen ende først.
 
-**RU** · Вставьте два чёрных штифта в короткое плечо угловой балки 2×4. Наденьте её крестовым отверстием на ось 3L, короткое плечо вверх. На конец оси наденьте полым концом красный штифт с упором.
+**RU** · Вставьте два чёрных штифта в короткое плечо угловой балки. Наденьте её на ось 3L коротким плечом вверх, затем красный штифт открытым концом.
 
-**DE** · Stecke zwei schwarze Stifte in den kurzen Arm eines 2×4-Winkelträgers. Schiebe sein Kreuzloch auf die 3L-Achse, kurzer Arm nach oben. Drücke das offene Ende eines roten Anschlagstifts auf die Achse.
+**DE** · Setze zwei schwarze Stifte in den kurzen Arm. Stecke den Winkelträger auf die 3L-Achse, kurzer Arm oben. Stecke den roten Stift mit dem offenen Ende auf.
 
 ![MR. B3AM (MR-B3AM) · 92](steps/mr-b3am-92.png)
 
-## 93 / 126
+![MR. B3AM (MR-B3AM) · 92a](steps/mr-b3am-92a.png)
+
+## 93 / 131
 
 [PDF 68](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=68) · 1 × `32062:4` · 1 × `32184:4` · 1 × `32271:0` · 1 × `43093:1`
 
-**EN** · Push a red 2L axle into the lower cross hole of a long bent beam and press a red block onto it, pointing up. Push a blue axle pin into the upper cross hole, cross end first.
+**EN** · Fit a 2L axle in the lower cross hole of the long bent beam. Press the red block onto it, pointing up. Add a blue axle pin at the top, cross end first.
 
-**NB** · Skyv en rød 2L-aksel inn i det nederste krysshullet i en lang bøyd bjelke, og trykk på en rød kloss som peker opp. Skyv en blå akselpinne inn i det øverste krysshullet med kryssenden først.
+**NB** · Sett en 2L-aksel i det nederste krysshullet på den lange bøyde bjelken. Trykk på den røde klossen så den peker opp. Sett inn en blå akselpinne øverst, kryssenden først.
 
-**RU** · Вставьте красную ось 2L в нижнее крестовое отверстие длинной изогнутой балки и наденьте на неё красный блок, направленный вверх. В верхнее крестовое отверстие вставьте синий осевой штифт крестовым концом.
+**RU** · Вставьте ось 2L в нижнее крестовое отверстие длинной изогнутой балки. Наденьте красный блок так, чтобы он смотрел вверх. Вверху вставьте синий осевой штифт крестовым концом.
 
-**DE** · Stecke eine rote 2L-Achse in das untere Kreuzloch eines langen gebogenen Trägers und drücke einen roten Block darauf, der nach oben zeigt. Stecke in das obere Kreuzloch einen blauen Achsstift, Kreuzende zuerst.
+**DE** · Setze eine 2L-Achse ins untere Kreuzloch des langen gebogenen Trägers. Drücke den roten Block nach oben zeigend auf. Stecke oben einen blauen Achsstift ein, Kreuzende zuerst.
 
 ![MR. B3AM (MR-B3AM) · 93](steps/mr-b3am-93.png)
 
-## 94 / 126
+## 94 / 131
 
 [PDF 68](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=68)
 
@@ -1336,21 +1388,21 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 94](steps/mr-b3am-94.png)
 
-## 95 / 126
+## 95 / 131
 
 [PDF 69](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=69) · 1 × `32348:0` · 1 × `43093:1` · 1 × `60483:0`
 
-**EN** · Push a blue axle pin into the lower cross hole of the short bent beam, cross end first. Press this beam against the long one, both blue pins go in. Press the cross hole of a 2L beam onto the tan axle.
+**EN** · Fit a blue axle pin low on the short beam, cross end first. Join the bent beams on both blue pins. Fit the 2L beam on the tan axle.
 
-**NB** · Skyv en blå akselpinne inn i det nederste krysshullet i den korte bøyde bjelken med kryssenden først. Trykk bjelken mot den lange, begge de blå pinnene går inn. Trykk krysshullet i en 2L-bjelke på den lysebrune akselen.
+**NB** · Sett en blå akselpinne nederst i den korte bjelken, kryssenden først. Fest de bøyde bjelkene sammen med begge blå pinner. Sett 2L-bjelken på den lysebrune akselen.
 
-**RU** · Вставьте синий осевой штифт крестовым концом в нижнее крестовое отверстие короткой изогнутой балки. Прижмите её к длинной, оба синих штифта входят в отверстия. Наденьте на бежевую ось балку 2L крестовым отверстием.
+**RU** · Вставьте внизу короткой балки синий осевой штифт крестовым концом. Соедините изогнутые балки двумя синими штифтами. Наденьте балку 2L на бежевую ось.
 
-**DE** · Stecke einen blauen Achsstift in das untere Kreuzloch des kurzen gebogenen Trägers, Kreuzende zuerst. Drücke ihn an den langen, beide blauen Stifte gehen hinein. Drücke das Kreuzloch eines 2L-Trägers auf die beige Achse.
+**DE** · Setze unten am kurzen Träger einen blauen Achsstift ein, Kreuzende zuerst. Verbinde die gebogenen Träger an beiden Stiften. Setze den 2L-Träger auf die beige Achse.
 
 ![MR. B3AM (MR-B3AM) · 95](steps/mr-b3am-95.png)
 
-## 96 / 126
+## 96 / 131
 
 [PDF 70](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=70)
 
@@ -1364,23 +1416,25 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 96](steps/mr-b3am-96.png)
 
-## 97 / 126
+## 97 / 131
 
 [PDF 70](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=70)
 
-**EN** · Turn the guide upright. Push it in (small picture): the two black pins go into the grey frame.
+**EN** · Turn the guide upright. Press the two black pins into the grey frame.
 
-**NB** · Vri føringen opp så den står rett. Skyv den inn (lite bilde): de to svarte pinnene går inn i den grå rammen.
+**NB** · Vri føringen opp så den står rett. Trykk de to svarte pinnene inn i den grå rammen.
 
-**RU** · Поверните направляющую прямо. Вставьте её до упора (малый рисунок): два чёрных штифта входят в серую раму.
+**RU** · Поверните направляющую вертикально. Вставьте два чёрных штифта в серую раму.
 
-**DE** · Drehe die Führung aufrecht. Schiebe sie hinein (kleines Bild): Die zwei schwarzen Stifte gehen in den grauen Rahmen.
+**DE** · Drehe die Führung aufrecht. Drücke die beiden schwarzen Stifte in den grauen Rahmen.
 
 ![MR. B3AM (MR-B3AM) · 97](steps/mr-b3am-97.png)
 
 ![MR. B3AM (MR-B3AM) · 97a](steps/mr-b3am-97a.png)
 
-## 98 / 126
+![MR. B3AM (MR-B3AM) · 97b](steps/mr-b3am-97b.png)
+
+## 98 / 131
 
 [PDF 71](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=71) · 1 × `32039:71` · 1 × `4519:71` · 1 × `99008:19`
 
@@ -1394,35 +1448,37 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 98](steps/mr-b3am-98.png)
 
-## 99 / 126
+## 99 / 131
 
 [PDF 72](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=72) · 2 × `2780:0` · 1 × `32054:4` · 1 × `32140:0`
 
-**EN** · Push two black pins into the short arm of a 2×4 L beam. Slide its cross hole onto the 3L axle, short arm up, and press a red pin with stop onto the axle.
+**EN** · Put two black pins in the short arm of the L beam. Fit the beam on the 3L axle, short arm up. Push the red pin onto the axle, open end first.
 
-**NB** · Skyv to svarte pinner inn i den korte armen på en 2×4-vinkelbjelke. Skyv krysshullet på 3L-akselen med den korte armen opp, og trykk en rød stoppepinne på akselen.
+**NB** · Sett to svarte pinner i den korte armen. Sett vinkelbjelken på 3L-akselen, kort arm opp. Trykk den røde pinnen på akselen, åpen ende først.
 
-**RU** · Вставьте два чёрных штифта в короткое плечо угловой балки 2×4. Наденьте её крестовым отверстием на ось 3L, короткое плечо вверх, и наденьте на ось красный штифт с упором.
+**RU** · Вставьте два чёрных штифта в короткое плечо угловой балки. Наденьте её на ось 3L коротким плечом вверх, затем красный штифт открытым концом.
 
-**DE** · Stecke zwei schwarze Stifte in den kurzen Arm eines 2×4-Winkelträgers. Schiebe sein Kreuzloch auf die 3L-Achse, kurzer Arm nach oben, und drücke einen roten Anschlagstift auf die Achse.
+**DE** · Setze zwei schwarze Stifte in den kurzen Arm. Stecke den Winkelträger auf die 3L-Achse, kurzer Arm oben. Stecke den roten Stift mit dem offenen Ende auf.
 
 ![MR. B3AM (MR-B3AM) · 99](steps/mr-b3am-99.png)
 
-## 100 / 126
+![MR. B3AM (MR-B3AM) · 99a](steps/mr-b3am-99a.png)
+
+## 100 / 131
 
 [PDF 73](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=73) · 1 × `32062:4` · 1 × `32184:4` · 1 × `32271:0` · 1 × `43093:1`
 
-**EN** · Push a red 2L axle into the lower cross hole of the second long bent beam and press a red block onto it. Push a blue axle pin into the upper cross hole, cross end first.
+**EN** · Fit a 2L axle in the lower cross hole of the long bent beam. Press a red block onto it. Add a blue axle pin at the top, cross end first.
 
-**NB** · Skyv en rød 2L-aksel inn i det nederste krysshullet i den andre lange bøyde bjelken, og trykk på en rød kloss. Skyv en blå akselpinne inn i det øverste krysshullet med kryssenden først.
+**NB** · Sett en 2L-aksel i det nedre krysshullet på den lange bøyde bjelken. Trykk på en rød kloss. Sett en blå akselpinne øverst, kryssenden først.
 
-**RU** · Вставьте красную ось 2L в нижнее крестовое отверстие второй длинной изогнутой балки и наденьте на неё красный блок. В верхнее крестовое отверстие вставьте синий осевой штифт крестовым концом.
+**RU** · Вставьте ось 2L в нижнее крестовое отверстие длинной изогнутой балки. Наденьте красный блок. Сверху вставьте синий осевой штифт крестовым концом.
 
-**DE** · Stecke eine rote 2L-Achse in das untere Kreuzloch des zweiten langen gebogenen Trägers und drücke einen roten Block darauf. Stecke in das obere Kreuzloch einen blauen Achsstift, Kreuzende zuerst.
+**DE** · Stecke eine 2L-Achse unten ins Kreuzloch des langen gebogenen Trägers. Setze den roten Block auf. Setze oben einen blauen Achsstift ein, Kreuzende zuerst.
 
 ![MR. B3AM (MR-B3AM) · 100](steps/mr-b3am-100.png)
 
-## 101 / 126
+## 101 / 131
 
 [PDF 73](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=73)
 
@@ -1436,35 +1492,37 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 101](steps/mr-b3am-101.png)
 
-## 102 / 126
+## 102 / 131
 
 [PDF 74](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=74) · 1 × `32348:0` · 1 × `43093:1` · 1 × `60483:0`
 
-**EN** · Push a blue axle pin into the lower cross hole of the short bent beam. Press this beam against the long one and a 2L beam onto the tan axle.
+**EN** · Fit a blue axle pin low on the short beam, cross end first. Join the bent beams on both blue pins. Fit the 2L beam on the tan axle.
 
-**NB** · Skyv en blå akselpinne inn i det nederste krysshullet i den korte bøyde bjelken. Trykk bjelken mot den lange og en 2L-bjelke på den lysebrune akselen.
+**NB** · Sett en blå akselpinne nederst i den korte bjelken, kryssenden først. Fest de bøyde bjelkene sammen med begge blå pinner. Sett 2L-bjelken på den lysebrune akselen.
 
-**RU** · Вставьте синий осевой штифт в нижнее крестовое отверстие короткой изогнутой балки. Прижмите её к длинной, а на бежевую ось наденьте балку 2L.
+**RU** · Вставьте внизу короткой балки синий осевой штифт крестовым концом. Соедините изогнутые балки двумя синими штифтами. Наденьте балку 2L на бежевую ось.
 
-**DE** · Stecke einen blauen Achsstift in das untere Kreuzloch des kurzen gebogenen Trägers. Drücke ihn an den langen und einen 2L-Träger auf die beige Achse.
+**DE** · Setze unten am kurzen Träger einen blauen Achsstift ein, Kreuzende zuerst. Verbinde die gebogenen Träger an beiden Stiften. Setze den 2L-Träger auf die beige Achse.
 
 ![MR. B3AM (MR-B3AM) · 102](steps/mr-b3am-102.png)
 
-## 103 / 126
+## 103 / 131
 
 [PDF 75](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=75)
 
-**EN** · Turn the robot around. Push the guide straight in: the red pin goes into hole 9 of the 13L beam, the black pins into the grey frame. Turn each wheel once by hand, no tyre may touch a guide.
+**EN** · Turn the robot around. Fit the red pin in hole 9 of the 13L beam and both black pins in the grey frame. Turn each wheel and check the tyres clear the guides.
 
-**NB** · Snu roboten. Skyv føringen rett inn: den røde pinnen går inn i hull 9 i 13L-bjelken, de svarte pinnene inn i den grå rammen. Drei hvert hjul én runde for hånd, ingen dekk skal berøre føringene.
+**NB** · Snu roboten. Sett den røde pinnen i hull 9 på 13L-bjelken og begge svarte pinner i den grå rammen. Drei hvert hjul og sjekk at dekkene går klar av føringene.
 
-**RU** · Поверните робота. Вставьте направляющую прямо: красный штифт входит в отверстие 9 балки 13L, чёрные в серую раму. Поверните рукой каждое колесо на полный оборот, шины не должны задевать направляющие.
+**RU** · Разверните робота. Вставьте красный штифт в отверстие 9 балки 13L, а оба чёрных в серую раму. Поверните каждое колесо и проверьте, что шины не задевают направляющие.
 
-**DE** · Drehe den Roboter um. Schiebe die Führung gerade hinein: Der rote Stift geht in Loch 9 des 13L-Trägers, die schwarzen in den grauen Rahmen. Drehe jedes Rad einmal von Hand, kein Reifen darf eine Führung berühren.
+**DE** · Drehe den Roboter um. Stecke den roten Stift in Loch 9 des 13L-Trägers und beide schwarzen Stifte in den grauen Rahmen. Drehe jedes Rad und prüfe, ob die Reifen frei laufen.
 
 ![MR. B3AM (MR-B3AM) · 103](steps/mr-b3am-103.png)
 
-## 104 / 126
+![MR. B3AM (MR-B3AM) · 103a](steps/mr-b3am-103a.png)
+
+## 104 / 131
 
 [PDF 76](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=76) · 1 × `32524:0` · 3 × `6558:1`
 
@@ -1478,21 +1536,21 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 104](steps/mr-b3am-104.png)
 
-## 105 / 126
+## 105 / 131
 
 [PDF 76](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=76)
 
-**EN** · Turn the open side of the robot to you. Push the beam up from below. The blue pins go through the red joiner and the last two holes of the long beam at the bottom.
+**EN** · Face the open side. Push the beam up. Fit its blue pins through the red joiner and the two end holes of the long bottom beam.
 
-**NB** · Snu den åpne siden av roboten mot deg. Skyv bjelken opp nedenfra. De blå pinnene går gjennom den røde koblingen og de to siste hullene i den lange bjelken nederst.
+**NB** · Snu den åpne siden mot deg. Skyv bjelken opp med de blå pinnene gjennom den røde koblingen og de siste to hullene i den lange bjelken nederst.
 
-**RU** · Поверните робота к себе открытой стороной. Наденьте балку снизу. Синие штифты проходят через красный соединитель и два последних отверстия длинной нижней балки.
+**RU** · Поверните робота открытой стороной к себе. Поднимите балку. Вставьте синие штифты в красный соединитель и два крайних отверстия длинной нижней балки.
 
-**DE** · Drehe die offene Seite des Roboters zu dir. Schiebe den Träger von unten hoch. Die blauen Stifte gehen durch den roten Verbinder und die zwei letzten Löcher des langen Trägers unten.
+**DE** · Drehe die offene Seite zu dir. Schiebe den Träger hoch, die blauen Stifte durch den roten Verbinder und die letzten zwei Löcher des langen unteren Trägers.
 
 ![MR. B3AM (MR-B3AM) · 105](steps/mr-b3am-105.png)
 
-## 106 / 126
+## 106 / 131
 
 [PDF 77](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=77) · 1 × `40490:0` · 1 × `41239:0` · 5 × `6558:1`
 
@@ -1506,21 +1564,21 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 106](steps/mr-b3am-106.png)
 
-## 107 / 126
+## 107 / 131
 
 [PDF 77](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=77)
 
-**EN** · Press both beams down onto the base: holes 1, 2 and 3 of the 13L beam go onto the three blue pins. Two of the pins below go into the 7L beam, three stay free for the outer foot.
+**EN** · Press the 13L beam onto three blue pins with holes 1, 2 and 3. Fit the 7L beam on two pins. Keep the other three free for the outer foot.
 
-**NB** · Trykk begge bjelkene ned på sokkelen: hull 1, 2 og 3 i 13L-bjelken går på de tre blå pinnene. To av pinnene under går inn i 7L-bjelken, tre blir fri til den ytre foten.
+**NB** · Trykk 13L-bjelken på de tre blå pinnene med hull 1, 2 og 3. Sett 7L-bjelken på to pinner. La de andre tre være fri til den ytre foten.
 
-**RU** · Наденьте обе балки сверху на основание: отверстия 1, 2 и 3 балки 13L садятся на три синих штифта. Два нижних штифта входят в балку 7L, три остаются свободными для дальней опоры.
+**RU** · Наденьте балку 13L отверстиями 1, 2 и 3 на три синих штифта. Наденьте балку 7L на два штифта. Ещё три оставьте для внешней опоры.
 
-**DE** · Drücke beide Träger von oben auf den Sockel: Loch 1, 2 und 3 des 13L-Trägers kommen auf die drei blauen Stifte. Zwei der unteren Stifte gehen in den 7L-Träger, drei bleiben für den äußeren Fuß frei.
+**DE** · Setze den 13L-Träger mit Loch 1, 2 und 3 auf drei blaue Stifte. Stecke den 7L-Träger auf zwei Stifte. Lass die anderen drei für den äußeren Fuß frei.
 
 ![MR. B3AM (MR-B3AM) · 107](steps/mr-b3am-107.png)
 
-## 108 / 126
+## 108 / 131
 
 [PDF 78](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=78) · 1 × `32524:0` · 2 × `6558:1`
 
@@ -1534,63 +1592,67 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 108](steps/mr-b3am-108.png)
 
-## 109 / 126
+## 109 / 131
 
 [PDF 79](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=79) · 1 × `32009:0` · 1 × `3706:0` · 1 × `3713:4` · 1 × `4519:71`
 
-**EN** · Push a grey 3L axle through the cross hole at the short end of a double-bent beam, it sticks out one hole on both sides. Slide a red bush onto a black 6L axle: three holes stay free on one side.
+**EN** · Centre a 3L axle in the cross hole at the short end of the double-bent beam. Slide a red bush onto the 6L axle. Leave three holes free on one side.
 
-**NB** · Skyv en grå 3L-aksel gjennom krysshullet i den korte enden av en dobbeltbøyd bjelke, den stikker ut ett hull på begge sider. Skyv en rød bøssing på en svart 6L-aksel: tre hull står fritt på den ene siden.
+**NB** · Sentrer en 3L-aksel i krysshullet i den korte enden av den dobbeltbøyde bjelken. Skyv en rød bøssing på 6L-akselen. La tre hull stå fri på den ene siden.
 
-**RU** · Проденьте серую ось 3L через крестовое отверстие на коротком конце дважды изогнутой балки, она выступает на одно отверстие с обеих сторон. Наденьте красную втулку на чёрную ось 6L: с одной стороны остаётся три отверстия.
+**RU** · Выровняйте ось 3L в крестовом отверстии на коротком конце балки с двумя изгибами. Наденьте красную втулку на ось 6L. Оставьте с одной стороны три свободных деления.
 
-**DE** · Schiebe eine graue 3L-Achse durch das Kreuzloch am kurzen Ende eines doppelt gebogenen Trägers, sie steht auf beiden Seiten ein Loch heraus. Schiebe eine rote Buchse auf eine schwarze 6L-Achse: Auf einer Seite bleiben drei Löcher frei.
+**DE** · Mittig ins Kreuzloch am kurzen Ende des doppelt gebogenen Trägers kommt eine 3L-Achse. Schiebe eine rote Buchse auf die 6L-Achse. Lass auf einer Seite drei Löcher frei.
 
 ![MR. B3AM (MR-B3AM) · 109](steps/mr-b3am-109.png)
 
-## 110 / 126
+![MR. B3AM (MR-B3AM) · 109a](steps/mr-b3am-109a.png)
+
+![MR. B3AM (MR-B3AM) · 109b](steps/mr-b3am-109b.png)
+
+## 110 / 131
 
 [PDF 79](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=79) · 1 × `32526:0`
 
-**EN** · Press a 3×5 L beam onto the first blue pin, short arm up and pointing outwards. Press the double-bent beam onto the second pin, its axle goes into hole 6. The axle with the bush goes through hole 7, long part first.
+**EN** · Fit the L beam on pin 1, short arm up and out. Fit the bent beam on pin 2, axle in hole 6. Push the 6L axle into hole 7, long end first.
 
-**NB** · Trykk en 3×5-vinkelbjelke på den første blå pinnen, med den korte armen øverst og utover. Trykk den dobbeltbøyde bjelken på den andre pinnen, akselen går inn i hull 6. Akselen med bøssingen går gjennom hull 7 med den lange delen først.
+**NB** · Sett vinkelbjelken på pinne 1, kort arm opp og ut. Sett den bøyde bjelken på pinne 2, aksel i hull 6. Sett 6L-akselen i hull 7, lang ende først.
 
-**RU** · Наденьте на первый синий штифт угловую балку 3×5, короткое плечо вверху и наружу. Дважды изогнутую балку наденьте на второй штифт, её ось входит в отверстие 6. Ось с втулкой проходит через отверстие 7 длинной частью вперёд.
+**RU** · На штифт 1 наденьте угловую балку коротким плечом вверх и наружу, на штифт 2 изогнутую, ось в отверстие 6. Вставьте ось 6L в отверстие 7 длинным концом.
 
-**DE** · Drücke einen 3×5-Winkelträger auf den ersten blauen Stift, der kurze Arm oben und nach außen. Drücke den doppelt gebogenen Träger auf den zweiten Stift, seine Achse geht in Loch 6. Die Achse mit der Buchse geht mit dem langen Teil zuerst durch Loch 7.
+**DE** · Setze den Winkelträger auf Stift 1, kurzer Arm oben nach außen. Setze den gebogenen auf Stift 2, Achse in Loch 6. Stecke die 6L-Achse in Loch 7, langes Ende zuerst.
 
 ![MR. B3AM (MR-B3AM) · 110](steps/mr-b3am-110.png)
 
-## 111 / 126
+## 111 / 131
 
 [PDF 80](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=80) · 1 × `32184:4` · 1 × `32524:0` · 1 × `3706:0`
 
-**EN** · Press a second 7L beam onto the pins and axles. Push a black 6L axle through an end hole of a red block until it is level. Push the axle through hole 5 of both beams, the red block goes onto the other axle.
+**EN** · Press on the second 7L beam. Fit a 6L axle flush in the end hole of the red block. Slide it through hole 5 of both beams and press the block onto the other axle.
 
-**NB** · Trykk en 7L-bjelke til på pinnene og akslene. Skyv en svart 6L-aksel gjennom et endehull i en rød kloss til den er jevn. Skyv akselen gjennom hull 5 i begge bjelkene, den røde klossen går på den andre akselen.
+**NB** · Trykk på den andre 7L-bjelken. Sett en 6L-aksel i endehullet på den røde klossen, jevnt med kanten. Skyv den gjennom hull 5 i begge bjelkene og trykk klossen på den andre akselen.
 
-**RU** · Наденьте на штифты и оси вторую балку 7L. Проденьте чёрную ось 6L через крайнее отверстие красного блока вровень с ним. Проденьте ось через отверстие 5 обеих балок, красный блок садится на вторую ось.
+**RU** · Наденьте вторую балку 7L. Вставьте ось 6L заподлицо в крайнее отверстие красного блока. Проденьте её в отверстие 5 обеих балок и наденьте блок на соседнюю ось.
 
-**DE** · Drücke einen zweiten 7L-Träger auf die Stifte und Achsen. Schiebe eine schwarze 6L-Achse bündig durch ein Endloch eines roten Blocks. Schiebe die Achse durch Loch 5 beider Träger, der rote Block kommt auf die andere Achse.
+**DE** · Drücke den zweiten 7L-Träger auf. Setze eine 6L-Achse bündig ins Endloch des roten Blocks. Schiebe sie durch Loch 5 beider Träger und drücke den Block auf die andere Achse.
 
 ![MR. B3AM (MR-B3AM) · 111](steps/mr-b3am-111.png)
 
-## 112 / 126
+## 112 / 131
 
 [PDF 81](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=81) · 4 × `2780:0` · 1 × `32184:4`
 
-**EN** · Turn the foot around. Press a red block onto both axles. Push black pins into holes 1 and 3 of the L beam and holes 5 and 7 of the double-bent beam, counted from the top.
+**EN** · Turn the foot round. Fit the red block on both axles. From the top, add pins in holes 1 and 3 on the L beam and 5 and 7 on the bent beam.
 
-**NB** · Snu foten. Trykk en rød kloss på begge akslene. Skyv svarte pinner inn i hull 1 og 3 i vinkelbjelken og hull 5 og 7 i den dobbeltbøyde bjelken, talt ovenfra.
+**NB** · Snu foten. Sett en rød kloss på begge akslene. Tell ovenfra og sett pinner i hull 1 og 3 i vinkelbjelken og 5 og 7 i den bøyde bjelken.
 
-**RU** · Поверните опору. Наденьте на обе оси красный блок. Вставьте чёрные штифты в отверстия 1 и 3 угловой балки и в отверстия 5 и 7 дважды изогнутой балки, считая сверху.
+**RU** · Поверните опору. Наденьте красный блок на обе оси. Вставьте штифты в отверстия 1 и 3 угловой балки и 5 и 7 изогнутой балки, считая сверху.
 
-**DE** · Drehe den Fuß um. Drücke einen roten Block auf beide Achsen. Stecke schwarze Stifte in Loch 1 und 3 des Winkelträgers und in Loch 5 und 7 des doppelt gebogenen Trägers, von oben gezählt.
+**DE** · Drehe den Fuß um. Stecke den roten Block auf beide Achsen. Zähle von oben. Setze Stifte in Loch 1 und 3 am Winkelträger und 5 und 7 am gebogenen Träger.
 
 ![MR. B3AM (MR-B3AM) · 112](steps/mr-b3am-112.png)
 
-## 113 / 126
+## 113 / 131
 
 [PDF 81](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=81) · 1 × `2780:0` · 1 × `43093:1`
 
@@ -1604,7 +1666,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 113](steps/mr-b3am-113.png)
 
-## 114 / 126
+## 114 / 131
 
 [PDF 82](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=82) · 1 × `32062:4` · 1 × `32291:4` · 1 × `41678:4`
 
@@ -1618,7 +1680,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 114](steps/mr-b3am-114.png)
 
-## 115 / 126
+## 115 / 131
 
 [PDF 82](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=82) · 1 × `32184:4`
 
@@ -1632,7 +1694,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 115](steps/mr-b3am-115.png)
 
-## 116 / 126
+## 116 / 131
 
 [PDF 83](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=83)
 
@@ -1646,7 +1708,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 116](steps/mr-b3am-116.png)
 
-## 117 / 126
+## 117 / 131
 
 [PDF 84](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=84) · 4 × `32054:4` · 2 × `40490:0`
 
@@ -1660,135 +1722,221 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 117](steps/mr-b3am-117.png)
 
-## 118 / 126
+![MR. B3AM (MR-B3AM) · 117a](steps/mr-b3am-117a.png)
+
+## 118 / 131
 
 [PDF 84](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=84)
 
-**EN** · Press one beam onto each foot, red pins pointing away from the middle. The blue pin goes into hole 3 from the top, the black pin into hole 2 from the bottom. Both beams lean back.
+**EN** · Fit a beam to each foot. Keep the red stops outside. The blue pin goes into hole 3 from the top, the black one into hole 2 from the bottom.
 
-**NB** · Trykk en bjelke på hver fot med de røde pinnene vekk fra midten. Den blå pinnen går inn i hull 3 ovenfra, den svarte inn i hull 2 nedenfra. Begge bjelkene heller bakover.
+**NB** · Sett en bjelke på hver fot. Hold de røde stopperne på utsiden. Den blå pinnen går i hull 3 ovenfra, den svarte i hull 2 nedenfra.
 
-**RU** · Наденьте на каждую опору по балке, красные штифты смотрят от середины. Синий штифт входит в отверстие 3 сверху, чёрный в отверстие 2 снизу. Обе балки наклонены назад.
+**RU** · Закрепите по балке на каждой опоре, красными упорами наружу. Синий штифт входит в отверстие 3 сверху, чёрный в отверстие 2 снизу.
 
-**DE** · Drücke auf jeden Fuß einen Träger, die roten Stifte zeigen von der Mitte weg. Der blaue Stift geht in Loch 3 von oben, der schwarze in Loch 2 von unten. Beide Träger lehnen nach hinten.
+**DE** · Setze auf jeden Fuß einen Träger, die roten Anschläge außen. Der blaue Stift kommt in Loch 3 von oben, der schwarze in Loch 2 von unten.
 
 ![MR. B3AM (MR-B3AM) · 118](steps/mr-b3am-118.png)
 
-## 119 / 126
+## 119 / 131
 
 [PDF 85](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=85) · 1 × `95646:15`
 
-**EN** · Pull the four red pins back until the space between the beams is free. Set the EV3 in from the front, screen at the top.
+**EN** · Fit the rechargeable battery or six AA batteries. Leave the EV3 on the table.
 
-**NB** · Trekk de fire røde pinnene tilbake til plassen mellom bjelkene er fri. Sett inn EV3 forfra med skjermen øverst.
+**NB** · Sett inn det oppladbare batteriet eller seks AA-batterier. La EV3 ligge på bordet.
 
-**RU** · Оттяните четыре красных штифта, чтобы место между балками было свободно. Вставьте EV3 спереди экраном вверх.
+**RU** · Установите аккумулятор или шесть батареек AA. Оставьте блок EV3 на столе.
 
-**DE** · Ziehe die vier roten Stifte zurück, bis der Platz zwischen den Trägern frei ist. Setze den EV3 von vorn ein, Bildschirm oben.
+**DE** · Setze den Akku oder sechs AA-Batterien ein. Lass den EV3 auf dem Tisch liegen.
 
 ![MR. B3AM (MR-B3AM) · 119](steps/mr-b3am-119.png)
 
-## 120 / 126
+## 120 / 131
 
-[PDF 85](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=85)
+[PDF 87](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=87) · 4 × `2780:0`
 
-**EN** · Push all four red pins home, into the corner holes of the EV3.
+**EN** · Face the screen towards you. In the lower front row on each side, put black pins in the first and third holes.
 
-**NB** · Skyv alle de fire røde pinnene helt inn i hjørnehullene i EV3.
+**NB** · Snu skjermen mot deg. Sett svarte pinner i hull 1 og 3 i den nederste raden foran på hver side.
 
-**RU** · Вставьте все четыре красных штифта до упора в угловые отверстия EV3.
+**RU** · Поверните экран к себе. С каждой стороны вставьте чёрные штифты в отверстия 1 и 3 нижнего ряда у экрана.
 
-**DE** · Drücke alle vier roten Stifte ganz in die Ecklöcher des EV3.
+**DE** · Drehe den Bildschirm zu dir. Stecke auf beiden Seiten vorne unten schwarze Stifte in Loch 1 und 3.
 
 ![MR. B3AM (MR-B3AM) · 120](steps/mr-b3am-120.png)
 
-## 121 / 126
+![MR. B3AM (MR-B3AM) · 120a](steps/mr-b3am-120a.png)
 
-[PDF 86](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=86) · 1 × 25 cm
+## 121 / 131
 
-**EN** · Turn the back of the robot to you. Plug a 25 cm cable into port A at the top of the EV3, next to the wheels. Plug the other end into the medium motor.
+[PDF 88](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=88) · 1 × `64393:15` · 1 × `64681:15`
 
-**NB** · Snu baksiden av roboten mot deg. Koble en 25 cm-kabel til port A øverst på EV3, nærmest hjulene. Koble den andre enden til den mellomstore motoren.
+**EN** · Press a white panel onto each pair of pins, tip up. Fit both now to clear the tray.
 
-**RU** · Поверните робота к себе задней стороной. Вставьте кабель 25 см в порт A на верхнем торце EV3, ближайший к колёсам. Другой конец вставьте в средний мотор.
+**NB** · Trykk et hvitt panel på hvert pinnepar med spissen opp. Monter begge nå så rampen ikke er i veien.
 
-**DE** · Drehe die Rückseite des Roboters zu dir. Stecke ein 25-cm-Kabel oben am EV3 in Anschluss A, der den Rädern am nächsten ist. Stecke das andere Ende in den mittleren Motor.
+**RU** · Наденьте на каждую пару штифтов белую панель остриём вверх. Закрепите обе сейчас, пока не мешает лоток.
+
+**DE** · Drücke auf jedes Stiftpaar eine weiße Verkleidung mit der Spitze nach oben. Später ist die Rutsche im Weg.
 
 ![MR. B3AM (MR-B3AM) · 121](steps/mr-b3am-121.png)
 
-## 122 / 126
+![MR. B3AM (MR-B3AM) · 121a](steps/mr-b3am-121a.png)
 
-[PDF 86](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=86) · 1 × 25 cm
+## 122 / 131
 
-**EN** · Plug a second 25 cm cable into port 3 at the bottom of the EV3 (small picture). Lead it back between the EV3 and the foot and plug it into the colour sensor. No cable may touch a wheel.
+[PDF 85](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=85)
 
-**NB** · Koble en 25 cm-kabel til i port 3 nederst på EV3 (lite bilde). Før den bakover mellom EV3 og foten, og koble den til fargesensoren. Ingen kabel skal berøre et hjul.
+**EN** · Leave the red pins halfway in. Lower the EV3 between the beams from the front, screen at the top.
 
-**RU** · Вставьте второй кабель 25 см в порт 3 на нижнем торце EV3 (малый рисунок). Проведите его назад между EV3 и опорой и вставьте в датчик цвета. Кабели не должны касаться колёс.
+**NB** · La de røde pinnene sitte halvveis inne. Senk EV3 mellom bjelkene forfra, med skjermen øverst.
 
-**DE** · Stecke ein zweites 25-cm-Kabel unten am EV3 in Anschluss 3 (kleines Bild). Führe es zwischen EV3 und Fuß nach hinten und stecke es in den Farbsensor. Kein Kabel darf ein Rad berühren.
+**RU** · Оставьте красные штифты вставленными наполовину. Опустите блок EV3 между балками спереди, экраном вверх.
+
+**DE** · Lass die roten Stifte halb eingesteckt. Setze den EV3 von vorn zwischen die Träger, Bildschirm oben.
 
 ![MR. B3AM (MR-B3AM) · 122](steps/mr-b3am-122.png)
 
 ![MR. B3AM (MR-B3AM) · 122a](steps/mr-b3am-122a.png)
 
-## 123 / 126
+## 123 / 131
 
-[PDF 87](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=87) · 4 × `2780:0`
+[PDF 85](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=85)
 
-**EN** · Turn the screen to you. Low on each side of the EV3 is a front row of three holes. Push a black pin into its upper and its lower hole.
+**EN** · Push the red pins into all four corner holes of the EV3.
 
-**NB** · Snu skjermen mot deg. Nederst på hver side av EV3 er det tre hull på rad langs forkanten. Skyv en svart pinne inn i det øverste og det nederste av dem.
+**NB** · Skyv de røde pinnene helt inn i de fire hjørnehullene i EV3.
 
-**RU** · Поверните робота экраном к себе. Внизу с каждой стороны EV3 вдоль переднего края идут три отверстия. Вставьте по чёрному штифту в верхнее и нижнее из них.
+**RU** · Вставьте красные штифты до упора в четыре угловых отверстия EV3.
 
-**DE** · Drehe den Bildschirm zu dir. Unten an jeder Seite des EV3 sind vorn drei Löcher in einer Reihe. Stecke in das obere und das untere davon einen schwarzen Stift.
+**DE** · Drücke die roten Stifte ganz in die vier Ecklöcher des EV3.
 
 ![MR. B3AM (MR-B3AM) · 123](steps/mr-b3am-123.png)
 
-## 124 / 126
+![MR. B3AM (MR-B3AM) · 123a](steps/mr-b3am-123a.png)
 
-[PDF 88](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=88) · 1 × `64393:15` · 1 × `64681:15`
+## 124 / 131
 
-**EN** · Press a long white panel onto the pins on each side, tip up. It is tight beside the tray. If the panel catches there, unplug the cables, pull the four red pins back and put both panels on the loose EV3.
+[PDF 86](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=86) · 1 × 25 cm
 
-**NB** · Trykk et langt hvitt panel på pinnene på hver side med spissen opp. Det er trangt ved rampen. Hvis panelet hekter seg der, kobler du fra kablene, trekker de fire røde pinnene tilbake og setter begge panelene på den løse EV3.
+**EN** · Turn the back towards you. Connect the medium motor to A with a 25 cm cable. Keep the loop clear of the rollers.
 
-**RU** · Наденьте с каждой стороны на штифты длинную белую панель остриём вверх. У лотка тесно. Если панель там цепляется, отсоедините кабели, оттяните четыре красных штифта и наденьте обе панели на вынутый EV3.
+**NB** · Snu baksiden mot deg. Koble den mellomstore motoren til A med en kabel på 25 cm. Hold løkken unna valsene.
 
-**DE** · Drücke auf jeder Seite eine lange weiße Verkleidung auf die Stifte, Spitze nach oben. Neben der Rutsche ist es eng. Wenn die Verkleidung dort hängen bleibt, ziehe die Kabel ab, ziehe die vier roten Stifte zurück und drücke beide auf den losen EV3.
+**RU** · Поверните робота задней стороной к себе. Подключите средний мотор к порту A кабелем 25 см. Отведите петлю от роликов.
+
+**DE** · Drehe die Rückseite zu dir. Verbinde den mittleren Motor mit A über ein 25 cm langes Kabel. Halte die Schlaufe von den Rollen fern.
 
 ![MR. B3AM (MR-B3AM) · 124](steps/mr-b3am-124.png)
 
-## 125 / 126
+![MR. B3AM (MR-B3AM) · 124a](steps/mr-b3am-124a.png)
 
-[PDF 88](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=88)
+## 125 / 131
 
-**EN** · Push a loose beam in from the back. The tyres grip it, and it must not catch on the black guides. Push a short beam on with the next one.
+[PDF 86](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=86) · 1 × 25 cm
 
-**NB** · Skyv en løs bjelke inn bakfra. Dekkene griper den, og den skal ikke hekte seg i de svarte føringene. Skyv en kort bjelke videre med den neste.
+**EN** · Connect a 25 cm cable to the colour sensor. Run it between the foot and the EV3. Tilt the robot back to plug it into port 3.
 
-**RU** · Вставьте сзади свободную балку. Шины захватывают её, и она не должна цепляться за чёрные направляющие. Короткую балку подтолкните следующей.
+**NB** · Koble en kabel på 25 cm til fargesensoren. Før den mellom foten og EV3. Vipp roboten bakover og sett pluggen i port 3.
 
-**DE** · Schiebe von hinten einen losen Träger hinein. Die Reifen greifen ihn, und er darf nicht an den schwarzen Führungen hängen bleiben. Schiebe einen kurzen Träger mit dem nächsten weiter.
+**RU** · Подключите кабель 25 см к датчику цвета. Проведите его между опорой и блоком EV3. Наклоните робота назад и вставьте штекер в порт 3.
+
+**DE** · Schließe ein 25 cm langes Kabel am Farbsensor an. Führe es zwischen Fuß und EV3 durch. Kippe den Roboter nach hinten und stecke es in Anschluss 3.
 
 ![MR. B3AM (MR-B3AM) · 125](steps/mr-b3am-125.png)
 
-## 126 / 126
+![MR. B3AM (MR-B3AM) · 125a](steps/mr-b3am-125a.png)
+
+## 126 / 131
 
 [PDF 88](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=88)
 
-**EN** · Your MR-B3AM is ready. Design and original building instructions by Kenneth R. Madsen.
+**EN** · Feed a loose beam in from the back. The tyres should grip it and the guides should let it pass. Push short beams along with the next one.
 
-**NB** · Din MR-B3AM er ferdig. Konstruksjon og original byggeveiledning av Kenneth R. Madsen.
+**NB** · Før en løs bjelke inn bakfra. Dekkene skal gripe den uten at den hekter seg i føringene. Skyv korte bjelker videre med den neste.
 
-**RU** · Ваш MR-B3AM готов. Конструкция и оригинальная инструкция: Kenneth R. Madsen.
+**RU** · Вставьте сзади свободную балку. Шины должны захватить её, а направляющие пропустить. Короткую балку подтолкните следующей.
 
-**DE** · Dein MR-B3AM ist fertig. Entwurf und Originalbauanleitung von Kenneth R. Madsen.
+**DE** · Schiebe hinten einen losen Träger ein. Die Reifen sollen ihn greifen, die Führungen ihn durchlassen. Schiebe kurze Träger mit dem nächsten weiter.
 
 ![MR. B3AM (MR-B3AM) · 126](steps/mr-b3am-126.png)
 
-![MR. B3AM (MR-B3AM) · 126a](steps/mr-b3am-126a.png)
+## 127 / 131
+
+[PDF 88](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=88)
+
+**EN** · Your MR B3AM is ready. Check both cables from the back.
+
+**NB** · Din MR B3AM er ferdig. Sjekk begge kablene bakfra.
+
+**RU** · Ваш MR B3AM готов. Проверьте оба кабеля сзади.
+
+**DE** · Dein MR B3AM ist fertig. Prüfe beide Kabel von hinten.
+
+![MR. B3AM (MR-B3AM) · 127](steps/mr-b3am-127.png)
+
+![MR. B3AM (MR-B3AM) · 127a](steps/mr-b3am-127a.png)
+
+## 128 / 131
+
+[PDF 88](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=88)
+
+**EN** · Only for AA batteries. Switch off the EV3. Unplug A at the top. Tilt the robot back and unplug 3 below.
+
+**NB** · Bare for AA-batterier. Slå av EV3. Trekk ut kabel A øverst. Vipp roboten bakover og trekk ut kabel 3 nederst.
+
+**RU** · Только для батареек AA. Выключите EV3. Отсоедините кабель A сверху. Наклоните робота назад и отсоедините кабель 3 снизу.
+
+**DE** · Nur für AA-Batterien. Schalte den EV3 aus. Ziehe oben Kabel A ab. Kippe den Roboter nach hinten und ziehe unten Kabel 3 ab.
+
+![MR. B3AM (MR-B3AM) · 128](steps/mr-b3am-128.png)
+
+![MR. B3AM (MR-B3AM) · 128a](steps/mr-b3am-128a.png)
+
+## 129 / 131
+
+[PDF 88](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=88)
+
+**EN** · Hold the EV3. Pull each red pin back one hole. Leave all four pins in the black beams.
+
+**NB** · Hold EV3 fast. Trekk hver røde pinne ett hull tilbake. La alle fire sitte i de svarte bjelkene.
+
+**RU** · Придерживайте блок EV3. Оттяните каждый красный штифт на одно отверстие. Оставьте все четыре в чёрных балках.
+
+**DE** · Halte den EV3 fest. Ziehe jeden roten Stift ein Loch zurück. Lass alle vier in den schwarzen Trägern.
+
+![MR. B3AM (MR-B3AM) · 129](steps/mr-b3am-129.png)
+
+![MR. B3AM (MR-B3AM) · 129a](steps/mr-b3am-129a.png)
+
+## 130 / 131
+
+[PDF 88](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=88)
+
+**EN** · Lift the EV3 out towards you. Keep both white panels on it.
+
+**NB** · Løft EV3 ut mot deg. La de to hvite panelene sitte på.
+
+**RU** · Выньте блок EV3 на себя. Оставьте обе белые панели на нём.
+
+**DE** · Hebe den EV3 zu dir heraus. Lass beide weißen Verkleidungen daran.
+
+![MR. B3AM (MR-B3AM) · 130](steps/mr-b3am-130.png)
+
+## 131 / 131
+
+[PDF 88](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=88)
+
+**EN** · Open the lid and replace all six AA batteries. Close the lid. Put everything back in reverse order, keeping the cables free.
+
+**NB** · Åpne lokket og bytt alle seks AA-batteriene. Lukk lokket. Sett alt tilbake i motsatt rekkefølge uten å klemme kablene.
+
+**RU** · Откройте крышку и замените все шесть батареек AA. Закройте крышку. Соберите всё в обратном порядке, не зажимая кабели.
+
+**DE** · Öffne den Deckel und wechsle alle sechs AA-Batterien. Schließe den Deckel. Setze alles in umgekehrter Reihenfolge ein, ohne Kabel einzuklemmen.
+
+![MR. B3AM (MR-B3AM) · 131](steps/mr-b3am-131.png)
 
 ## Inventory · Deleliste · Детали · Teileliste
 
