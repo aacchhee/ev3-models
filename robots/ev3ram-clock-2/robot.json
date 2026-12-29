@@ -1,0 +1,9 @@
+{
+  "name": "EV3 Clock 2.0",
+  "guide": "illustrated",
+  "model": "cad/licensed/geometry/models/ev3ram-clock-2/model.ldr",
+  "api": [
+    "ev3ram-clock-2"
+  ],
+  "boxedGuide": true
+}
