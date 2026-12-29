@@ -1,1601 +1,2535 @@
-# EAST3R BUNNY
+# East3r Bunny
 
-Ahmad Sahar, Tomafuwi Productions · [PDF](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf) · [LDraw](model.ldr) · [Source notes](CREDITS.md)
+![East3r Bunny](../../../../../robots/east3r-bunny/guide/cover.webp)
 
-**EN** · Start with loose parts. Earlier parts appear pale. Check the original for hidden joints and wiring. This model has not been physically tested.
+[Ahmad Sahar / Tomafuwi Productions](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf) · © 2020 EV3Lessons.com · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
-**NB** · Start med løse deler. Tidligere deler vises i lyse farger. Se originalen for skjulte fester og kabler. Modellen er ikke fysisk testet.
+[LDraw](model.ldr) · [Plan](plan.json) · [Sources and rebuilding](CREDITS.md)
 
-**RU** · Начните с отдельных деталей. Ранее установленные детали показаны бледным цветом. Сверяйте скрытые крепления и проводку с оригиналом. Сборка не проверена на практике.
+**EN** · Two large motors drive the rabbit. The medium motor tips the head. The long ears move with it. Use three 25 cm cables, one for each motor. A small gear turns a larger one to slow the nod.
 
-**DE** · Beginne mit losen Teilen. Bereits montierte Teile erscheinen blass. Prüfe verdeckte Verbindungen und Kabel im Original. Der Aufbau wurde nicht praktisch getestet.
+Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Redrawn by Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · We raised the EV3 by one hole for the battery and adapted the ear supports.
 
-![EAST3R BUNNY](east3r-bunny-reference.png)
+**NB** · To store motorer driver kaninen. Den mellomstore motoren vipper hodet. De lange ørene følger med. Bruk tre kabler på 25 cm, én til hver motor. Et lite tannhjul driver et større, så kaninen nikker langsomt.
 
-**Keep unpowered · Ikke slå på strømmen · Не включайте питание · Strom ausgeschaltet lassen**
+Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Tegnet på nytt av Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · Vi løftet EV3-en ett hull for å gi plass til batteriet og tilpasset ørefestene.
 
-## 1 / 99
+**RU** · Два больших мотора приводят кролика в движение. Средний мотор наклоняет голову вместе с длинными ушами. Возьмите три кабеля по 25 см, по одному для каждого мотора. Маленькая шестерня вращает большую, поэтому кролик кивает медленно.
 
-**EN** · Keep all motors unplugged. Push the round ends of two blue axle pins into the sides of the medium motor face.
+Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Перерисовано Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · Мы подняли EV3 на одно отверстие для батареи и изменили крепления ушей.
 
-**NB** · La alle motorene være frakoblet. Sett de runde endene av to blå akselpinner i hullene på hver side av fronten på den mellomstore motoren.
+**DE** · Zwei große Motoren treiben das Kaninchen an. Der mittlere Motor neigt den Kopf. Die langen Ohren bewegen sich mit. Nimm drei 25 cm lange Kabel, eines für jeden Motor. Ein kleines Zahnrad treibt ein größeres an. So nickt das Kaninchen langsam.
 
-**RU** · Оставьте все моторы отключёнными. Вставьте круглые концы двух синих штифтов с осью в боковые отверстия на передней стороне среднего мотора.
+Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet von Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · Wir haben den EV3 für den Akku um ein Loch angehoben und die Ohrhalter angepasst.
 
-**DE** · Lass alle Motoren abgesteckt. Stecke die runden Enden zweier blauer Achsstifte vorn in die seitlichen Löcher des mittleren Motors.
+### 1
 
-1 × `99455` · 2 × `43093`
+Keep all motors unplugged. Push the round ends of two blue axle pins into the sides of the medium motor face.
 
-![EAST3R BUNNY · 1](steps/east3r-bunny-reference-01.png)
+La alle motorene være frakoblet. Sett de runde endene av to blå akselpinner i hullene på hver side av fronten på den mellomstore motoren.
 
-[EAST3R BUNNY · 3](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/3.webp) · [PDF 3](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=3)
+Оставьте все моторы отключёнными. Вставьте круглые концы двух синих штифтов с осью в боковые отверстия на передней стороне среднего мотора.
 
-## 2 / 99
+Lass alle Motoren abgesteckt. Stecke die runden Enden zweier blauer Achsstifte vorn in die seitlichen Löcher des mittleren Motors.
 
-**EN** · Seat the black fork on both cross ends. This braced head omits the gears and motor shaft.
+![1](../../../../../robots/east3r-bunny/guide/1.webp)
 
-**NB** · Trykk den svarte gaffelen på begge kryssendene. Dette avstivede hodet bygges uten tannhjul og motoraksel.
+### 2
 
-**RU** · Наденьте чёрную вилку на оба крестообразных конца. Голову с распорками собирают без шестерён и вала привода.
+Push the grey 3L axle into the middle hole.
 
-**DE** · Drücke die schwarze Gabel auf beide Kreuzenden. Bei diesem abgestützten Kopf entfallen Zahnräder und Antriebsachse.
+Skyv den grå 3L-akselen inn i det midterste hullet.
 
-1 × `87408`
+Вставьте серую ось 3L в центральное отверстие.
 
-![EAST3R BUNNY · 2](steps/east3r-bunny-reference-02.png)
+Schiebe die graue 3L-Achse in das mittlere Loch.
 
-[EAST3R BUNNY · 4](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/4.webp) · [PDF 4](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=4)
+![2](../../../../../robots/east3r-bunny/guide/2.webp)
 
-## 3 / 99
+![2](../../../../../robots/east3r-bunny/guide/2-d.webp)
 
-**EN** · Fit a short red axle and a 2L beam to each middle lug. Put the cross hole on the axle. Point both round holes towards the cable socket.
+### 3
 
-**NB** · Sett en kort rød aksel og en 2L-bjelke på hver midttapp. Tre krysshullet på akselen. Vend de runde hullene mot kabelkontakten.
+Seat the black fork on both cross ends.
 
-**RU** · Вставьте в каждое среднее ушко красную ось и наденьте на неё балку 2L крестовым отверстием. Направьте круглые отверстия к разъёму.
+Trykk den svarte gaffelen på begge kryssendene.
 
-**DE** · Stecke je eine kurze rote Achse in die mittlere Lasche. Schiebe das Kreuzloch eines 2L-Balkens darauf. Beide Rundlöcher zeigen zur Kabelbuchse.
+Наденьте чёрную вилку на оба крестообразных конца.
 
-2 × `60483` · 2 × `32062`
+Drücke die schwarze Gabel auf beide Kreuzenden.
 
-![EAST3R BUNNY · 3](steps/east3r-bunny-reference-03.png)
+![3](../../../../../robots/east3r-bunny/guide/3.webp)
 
-[EAST3R BUNNY · 42](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/42.webp) · [PDF 42](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=42)
+![3](../../../../../robots/east3r-bunny/guide/3-d.webp)
 
-## 4 / 99
+### 4
 
-**EN** · Start a motor bracket. Put the long end of a blue pin through the long arm’s tip. Put black pins in the two other holes of the short arm.
+Slide the small gear onto the axle. Turn the teeth away from the motor.
 
-**NB** · Begynn på et motorfeste. Før den lange enden av en blå pinne gjennom spissen på den lange armen. Sett svarte pinner i de to ledige hullene på den korte armen.
+Skyv det lille tannhjulet på akselen. Vend tennene bort fra motoren.
 
-**RU** · Начните опору мотора. Проведите длинный конец синего штифта через крайнее отверстие длинного плеча. В два свободных отверстия короткого плеча вставьте чёрные штифты.
+Наденьте маленькую шестерню на ось зубьями от мотора.
 
-**DE** · Beginne eine Motorstütze. Führe das lange Ende eines blauen Stifts durch die Spitze des langen Arms. Setze schwarze Stifte in die beiden freien Löcher des kurzen Arms.
+Schiebe das kleine Zahnrad auf die Achse. Die Zähne zeigen vom Motor weg.
 
-1 × `32526` · 1 × `6558` · 2 × `2780`
+![4](../../../../../robots/east3r-bunny/guide/4.webp)
 
-![EAST3R BUNNY · 4](steps/east3r-bunny-reference-04.png)
+![4](../../../../../robots/east3r-bunny/guide/4-d.webp)
 
-[EAST3R BUNNY · 41](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/41.webp) · [PDF 41](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=41)
+### 5
 
-## 5 / 99
+Hold the large gear inside the fork. Mesh the teeth and line up the holes.
 
-**EN** · Fit both smaller Ls. Push a second blue pin through the two layers next to the first. Keep its short end outside.
+Hold det store tannhjulet i gaffelen. La tennene gripe inn i hverandre og rett inn hullene.
 
-**NB** · Sett på begge de små L-bjelkene. Før en blå pinne gjennom begge lag ved siden av den første. La den korte enden stikke ut.
+Держите большую шестерню внутри вилки. Введите зубья в зацепление и совместите отверстия.
 
-**RU** · Поставьте оба малых уголка. Рядом с первым штифтом вставьте второй синий через оба слоя. Короткий конец оставьте снаружи.
+Halte das große Zahnrad in die Gabel. Lass die Zähne ineinandergreifen und richte die Löcher aus.
 
-**DE** · Setze beide kleinen Winkel auf. Stecke neben dem ersten einen zweiten blauen Stift durch beide Lagen. Das kurze Ende bleibt außen.
+![5](../../../../../robots/east3r-bunny/guide/5.webp)
 
-2 × `32140` · 1 × `6558`
+### 6
 
-![EAST3R BUNNY · 5](steps/east3r-bunny-reference-05.png)
+Push the long ends in first, up to the collars.
 
-[EAST3R BUNNY · 42](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/42.webp) · [PDF 42](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=42)
+Skyv inn de lange endene først, helt til ringene.
 
-## 6 / 99
+Вставьте длинные концы до упора в буртики.
 
-**EN** · Slide a tan studded axle through the free end of the front L from inside. Keep the stud on the motor side.
+Schiebe die langen Enden zuerst bis zu den Ringen hinein.
 
-**NB** · Før en brunbeige aksel med knott gjennom den frie enden av fremre L fra innsiden. Knotten skal vende mot motoren.
+![6](../../../../../robots/east3r-bunny/guide/6.webp)
 
-**RU** · Изнутри проденьте бежевую ось с шипом в свободный конец переднего уголка. Шип обращён к мотору.
+![6](../../../../../robots/east3r-bunny/guide/6-d.webp)
 
-**DE** · Schiebe die beige Noppenachse von innen durch das freie Ende des vorderen Winkels. Die Noppe zeigt zum Motor.
+### 7
 
-1 × `6587`
+Press in the black pins.
 
-![EAST3R BUNNY · 6](steps/east3r-bunny-reference-06.png)
+Trykk inn de svarte pinnene.
 
-[EAST3R BUNNY · 48](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/48.webp) · [PDF 48](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=48)
+Вставьте чёрные штифты.
 
-## 7 / 99
+Drücke die schwarzen Stifte ein.
 
-**EN** · Clip the bracket to the motor. Pin the red block to the 2L beam. Leave a blue end, the tan axle and a lower blue pin exposed.
+![7](../../../../../robots/east3r-bunny/guide/7.webp)
 
-**NB** · Klikk festet på motoren. Fest den røde klossen til 2L-bjelken. La den blå enden, den beige akselen og den nedre blå pinnen stikke ut.
+### 8
 
-**RU** · Закрепите опору на моторе. Прикрепите красный блок к балке 2L. Оставьте снаружи синий конец, бежевую ось и нижний синий штифт.
+Hold the frame around the fork. Line up the middle holes with the gear.
 
-**DE** · Drücke die Stütze an den Motor. Stecke den roten Verbinder an den 2L-Balken. Ein blaues Ende, die beige Achse und der untere blaue Stift stehen vor.
+Hold rammen rundt gaffelen. Rett inn de midterste hullene mot tannhjulet.
 
-1 × `6536` · 1 × `6558`
+Обхватите вилку рамой. Совместите средние отверстия с шестернёй.
 
-![EAST3R BUNNY · 7](steps/east3r-bunny-reference-07.png)
+Halte den Rahmen um die Gabel. Richte die mittleren Löcher am Zahnrad aus.
 
-[EAST3R BUNNY · 42](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/42.webp) · [PDF 42](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=42)
+![8](../../../../../robots/east3r-bunny/guide/8.webp)
 
-## 8 / 99
+### 9
 
-**EN** · Start a motor bracket. Put the long end of a blue pin through the long arm’s tip. Put black pins in the two other holes of the short arm.
+Slide the 9L axle through the frame, fork and gear. Centre it with two holes to spare on each side.
 
-**NB** · Begynn på et motorfeste. Før den lange enden av en blå pinne gjennom spissen på den lange armen. Sett svarte pinner i de to ledige hullene på den korte armen.
+Før 9L-akselen gjennom rammen, gaffelen og tannhjulet. La det være to hull på hver side.
 
-**RU** · Начните опору мотора. Проведите длинный конец синего штифта через крайнее отверстие длинного плеча. В два свободных отверстия короткого плеча вставьте чёрные штифты.
+Проденьте ось 9L через раму, вилку и шестерню. Оставьте с каждой стороны по два деления.
 
-**DE** · Beginne eine Motorstütze. Führe das lange Ende eines blauen Stifts durch die Spitze des langen Arms. Setze schwarze Stifte in die beiden freien Löcher des kurzen Arms.
+Schiebe die 9L-Achse durch Rahmen, Gabel und Zahnrad. Lass auf jeder Seite zwei Löcher frei.
 
-1 × `32526` · 1 × `6558` · 2 × `2780`
+![9](../../../../../robots/east3r-bunny/guide/9.webp)
 
-![EAST3R BUNNY · 8](steps/east3r-bunny-reference-08.png)
+![9](../../../../../robots/east3r-bunny/guide/9-d.webp)
 
-[EAST3R BUNNY · 45](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/45.webp) · [PDF 45](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=45)
+### 10
 
-## 9 / 99
+Slide the bushes up to the frame. Leave a little play.
 
-**EN** · Fit both smaller Ls. Push a second blue pin through the two layers next to the first. Keep its short end outside.
+Skyv ringene inn mot rammen. La det være litt slark.
 
-**NB** · Sett på begge de små L-bjelkene. Før en blå pinne gjennom begge lag ved siden av den første. La den korte enden stikke ut.
+Подведите втулки к раме. Оставьте небольшой люфт.
 
-**RU** · Поставьте оба малых уголка. Рядом с первым штифтом вставьте второй синий через оба слоя. Короткий конец оставьте снаружи.
+Schiebe die Buchsen bis zum Rahmen. Lass etwas Spiel.
 
-**DE** · Setze beide kleinen Winkel auf. Stecke neben dem ersten einen zweiten blauen Stift durch beide Lagen. Das kurze Ende bleibt außen.
+![10](../../../../../robots/east3r-bunny/guide/10.webp)
 
-2 × `32140` · 1 × `6558`
+![10](../../../../../robots/east3r-bunny/guide/10-d.webp)
 
-![EAST3R BUNNY · 9](steps/east3r-bunny-reference-09.png)
+### 11
 
-[EAST3R BUNNY · 46](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/46.webp) · [PDF 46](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=46)
+Turn the round holes towards the black pins. Push the blocks onto the axle.
 
-## 10 / 99
+Vend rundhullene mot de svarte pinnene. Trykk klossene på akselen.
 
-**EN** · Slide a tan studded axle through the free end of the front L from inside. Keep the stud on the motor side.
+Поверните круглые отверстия к чёрным штифтам. Наденьте блоки на ось.
 
-**NB** · Før en brunbeige aksel med knott gjennom den frie enden av fremre L fra innsiden. Knotten skal vende mot motoren.
+Drehe die Rundlöcher zu den schwarzen Stiften. Schiebe die Verbinder auf die Achse.
 
-**RU** · Изнутри проденьте бежевую ось с шипом в свободный конец переднего уголка. Шип обращён к мотору.
+![11](../../../../../robots/east3r-bunny/guide/11.webp)
 
-**DE** · Schiebe die beige Noppenachse von innen durch das freie Ende des vorderen Winkels. Die Noppe zeigt zum Motor.
+![11](../../../../../robots/east3r-bunny/guide/11-d.webp)
 
-1 × `6587`
+### 12
 
-![EAST3R BUNNY · 10](steps/east3r-bunny-reference-10.png)
+Push the long ends in first, up to the collars.
 
-[EAST3R BUNNY · 58](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/58.webp) · [PDF 58](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=58)
+Skyv inn de lange endene først, helt til ringene.
 
-## 11 / 99
+Вставьте длинные концы до упора в буртики.
 
-**EN** · Clip the bracket to the motor. Pin the red block to the 2L beam. Leave a blue end, the tan axle and a lower blue pin exposed.
+Schiebe die langen Enden zuerst bis zu den Ringen hinein.
 
-**NB** · Klikk festet på motoren. Fest den røde klossen til 2L-bjelken. La den blå enden, den beige akselen og den nedre blå pinnen stikke ut.
+![12](../../../../../robots/east3r-bunny/guide/12.webp)
 
-**RU** · Закрепите опору на моторе. Прикрепите красный блок к балке 2L. Оставьте снаружи синий конец, бежевую ось и нижний синий штифт.
+![12](../../../../../robots/east3r-bunny/guide/12-d.webp)
 
-**DE** · Drücke die Stütze an den Motor. Stecke den roten Verbinder an den 2L-Balken. Ein blaues Ende, die beige Achse und der untere blaue Stift stehen vor.
+### 13
 
-1 × `6536` · 1 × `6558`
+Press both Ls onto all three pins. Turn their short arms outwards.
 
-![EAST3R BUNNY · 11](steps/east3r-bunny-reference-11.png)
+Trykk begge L-ene på alle tre pinnene. Vend de korte armene utover.
 
-[EAST3R BUNNY · 46](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/46.webp) · [PDF 46](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=46)
+Наденьте каждый уголок на три штифта. Поверните короткие плечи наружу.
 
-## 12 / 99
+Drücke jeden Winkel auf drei Stifte. Drehe die kurzen Arme nach außen.
 
-**EN** · Prepare the H frame. Put the long blue pins at the rear bridge. On both rails fit a black pin four holes forward, pointing down.
+![13](../../../../../robots/east3r-bunny/guide/13.webp)
 
-**NB** · Klargjør H-rammen. Sett lange blå pinner ved den bakre tverrbjelken. Sett en svart pinne nedover fire hull lenger frem på hver side.
+![13](../../../../../robots/east3r-bunny/guide/13-d.webp)
 
-**RU** · Подготовьте Н-раму. Вставьте длинные синие штифты у задней перемычки. На обеих сторонах на четыре шага ближе к носу вставьте по чёрному штифту вниз.
+### 14
 
-**DE** · Bereite den H-Rahmen vor. Setze lange blaue Stifte an der hinteren Querstrebe ein. Stecke auf jeder Seite vier Lochabstände weiter vorn einen schwarzen Stift nach unten.
+Fit the black 7L crossbar above the rear bridge. Leave one hole free at each end.
 
-1 × `64178` · 2 × `6558` · 2 × `2780`
+Sett den svarte 7L-tverrbjelken over den bakre broen. La ett hull stå ledig i hver ende.
 
-![EAST3R BUNNY · 12](steps/east3r-bunny-reference-12.png)
+Установите чёрную поперечину 7L над задней перемычкой. Оставьте свободными оба крайних отверстия.
 
-[EAST3R BUNNY · 3](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/3.webp) · [PDF 3](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=3)
+Setze den schwarzen 7L-Querbalken auf die hintere Strebe. An beiden Enden bleibt ein Loch frei.
 
-## 13 / 99
+![14](../../../../../robots/east3r-bunny/guide/14.webp)
 
-**EN** · Press a 3 × 5 angle onto each pair underneath. Point the short arms outwards. Leave the outside holes free.
+### 15
 
-**NB** · Trykk et 3 × 5-vinkelstykke på hvert pinnepar på undersiden. Vend de korte armene utover. La ytterhullene stå åpne.
+Push the long end in first, up to the collar.
 
-**RU** · Снизу наденьте уголок 3 × 5 на каждую пару штифтов. Короткие плечи направьте наружу. Крайние отверстия оставьте свободными.
+Skyv den lange enden inn først, helt til ringen.
 
-**DE** · Drücke von unten je einen 3 × 5-Winkel auf die Stiftpaare. Die kurzen Arme zeigen nach außen. Lass die äußeren Löcher frei.
+Вставьте длинный конец до упора в буртик.
 
-2 × `32526`
+Schiebe das lange Ende zuerst bis zum Ring hinein.
 
-![EAST3R BUNNY · 13](steps/east3r-bunny-reference-13.png)
+![15](../../../../../robots/east3r-bunny/guide/15.webp)
 
-[EAST3R BUNNY · 8](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/8.webp) · [PDF 8](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=8)
+![15](../../../../../robots/east3r-bunny/guide/15-d.webp)
 
-## 14 / 99
+### 16
 
-**EN** · Fit the black 7L crossbar above the rear bridge. Leave one hole free at each end.
+Push the short end of the blue pin in first.
 
-**NB** · Sett den svarte 7L-tverrbjelken over den bakre broen. La ett hull stå ledig i hver ende.
+Trykk inn den korte enden av den blå pinnen først.
 
-**RU** · Установите чёрную поперечину 7L над задней перемычкой. Оставьте свободными оба крайних отверстия.
+Вставьте синий штифт коротким концом вперёд.
 
-**DE** · Setze den schwarzen 7L-Querbalken auf die hintere Strebe. An beiden Enden bleibt ein Loch frei.
+Stecke den blauen Stift mit dem kurzen Ende zuerst ein.
 
-1 × `32524`
+![16](../../../../../robots/east3r-bunny/guide/16.webp)
 
-![EAST3R BUNNY · 14](steps/east3r-bunny-reference-14.png)
+![16](../../../../../robots/east3r-bunny/guide/16-d.webp)
 
-[EAST3R BUNNY · 10](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/10.webp) · [PDF 10](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=10)
+### 17
 
-## 15 / 99
+Press the second bend onto the pins. Match the first bend.
 
-**EN** · Set the fork between the rails. Hold the crossbar towards the motor socket and slide the 9L axle across both rails and the fork tips.
+Trykk den andre vinkelbjelken på pinnene. Legg den likt med den første.
 
-**NB** · Legg gaffelen mellom sidene. Hold tverrbjelken mot motorkontakten og før 9L-akselen gjennom begge sider og spissene på gaffelen.
+Наденьте вторую изогнутую балку на штифты. Совместите сгибы.
 
-**RU** · Поместите вилку между рейками. Поверните поперечину к разъёму мотора. Проведите ось 9L через обе рейки и концы вилки.
+Drücke den zweiten Winkelbalken auf die Stifte. Richte beide Knicke gleich aus.
 
-**DE** · Lege die Gabel zwischen die Holme. Richte den Querbalken zur Motorbuchse. Schiebe die 9L-Achse durch beide Holme und Gabelspitzen.
+![17](../../../../../robots/east3r-bunny/guide/17.webp)
 
-1 × `60485`
+![17](../../../../../robots/east3r-bunny/guide/17-d.webp)
 
-![EAST3R BUNNY · 15](steps/east3r-bunny-reference-15.png)
+### 18
 
-[EAST3R BUNNY · 5](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/5.webp) · [PDF 5](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=5)
+Press the rear pin into the last hole of the crossbar.
 
-## 16 / 99
+Trykk den bakerste pinnen inn i det ytterste hullet på tverrbjelken.
 
-**EN** · Centre the axle. Fit a red bush, then a red 2L block at each end. Turn the free holes towards the nose.
+Вставьте задний штифт в крайнее отверстие поперечной балки.
 
-**NB** · Sentrer akselen. Sett en rød bøssing og deretter en rød 2L-kloss i hver ende. Vend de frie hullene mot nesen.
+Drücke den hinteren Stift ins letzte Loch des Querbalkens.
 
-**RU** · Отцентрируйте ось. На каждый конец наденьте красную втулку, затем красный блок 2L. Свободные отверстия направьте к носу.
+![18](../../../../../robots/east3r-bunny/guide/18.webp)
 
-**DE** · Zentriere die Achse. Schiebe auf jedes Ende eine rote Buchse und dann einen roten 2L-Verbinder. Die freien Löcher zeigen zur Nase.
+### 19
 
-2 × `3713` · 2 × `6536`
+Push the long end in first, up to the collar.
 
-![EAST3R BUNNY · 16](steps/east3r-bunny-reference-16.png)
+Skyv den lange enden inn først, helt til ringen.
 
-[EAST3R BUNNY · 6](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/6.webp) · [PDF 6](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=6)
+Вставьте длинный конец до упора в буртик.
 
-## 17 / 99
+Schiebe das lange Ende zuerst bis zum Ring hinein.
 
-**EN** · Push the long blue pins up through the ends of the Ls and the red blocks. Leave one stud showing for each cheek.
+![19](../../../../../robots/east3r-bunny/guide/19.webp)
 
-**NB** · Skyv lange blå pinner opp gjennom endene av L-bjelkene og de røde klossene. La én knottlengde stikke opp til hvert kinn.
+![19](../../../../../robots/east3r-bunny/guide/19-d.webp)
 
-**RU** · Снизу проведите длинные синие штифты через концы уголков и красные блоки. Оставьте сверху по одному делению для щёк.
+### 20
 
-**DE** · Schiebe die langen blauen Stifte von unten durch Winkelenden und rote Verbinder. Lass oben je eine Noppenlänge für die Wangen frei.
+Push the short end of the blue pin in first.
 
-2 × `6558`
+Trykk inn den korte enden av den blå pinnen først.
 
-![EAST3R BUNNY · 17](steps/east3r-bunny-reference-17.png)
+Вставьте синий штифт коротким концом вперёд.
 
-[EAST3R BUNNY · 8](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/8.webp) · [PDF 8](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=8)
+Stecke den blauen Stift mit dem kurzen Ende zuerst ein.
 
-## 18 / 99
+![20](../../../../../robots/east3r-bunny/guide/20.webp)
 
-**EN** · Pin a 3 × 5 upright to the two rearmost side holes. The tall arm rises behind the crossbar.
+![20](../../../../../robots/east3r-bunny/guide/20-d.webp)
 
-**NB** · Fest en 3 × 5-stolpe i de to bakerste sidehullene. Den lange armen peker opp bak tverrbjelken.
+### 21
 
-**RU** · В двух задних боковых отверстиях закрепите стойку 3 × 5. Длинное плечо поднимается за поперечиной.
+Press the second bend onto the pins. Match the first bend.
 
-**DE** · Stecke einen 3 × 5-Winkel an die beiden hintersten Seitenlöcher. Der lange Arm steht hinter dem Querbalken aufrecht.
+Trykk den andre vinkelbjelken på pinnene. Legg den likt med den første.
 
-2 × `2780` · 1 × `32526`
+Наденьте вторую изогнутую балку на штифты. Совместите сгибы.
 
-![EAST3R BUNNY · 18](steps/east3r-bunny-reference-18.png)
+Drücke den zweiten Winkelbalken auf die Stifte. Richte beide Knicke gleich aus.
 
-[EAST3R BUNNY · 25](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/25.webp) · [PDF 25](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=25)
+![21](../../../../../robots/east3r-bunny/guide/21.webp)
 
-## 19 / 99
+![21](../../../../../robots/east3r-bunny/guide/21-d.webp)
 
-**EN** · Put the long blue end through the round hole of a 2L spacer and into the next frame hole. Put a black pin in the motor bracket, one below the tan axle.
+### 22
 
-**NB** · Før den lange blå enden gjennom det runde hullet i et 2L-mellomstykke og inn i det neste hullet i rammen. Sett en svart pinne i motorfestet ett hull under den beige akselen.
+Press the rear pin into the last hole of the crossbar.
 
-**RU** · Пропустите длинный синий конец через круглое отверстие проставки 2L в следующее отверстие рамы. Вставьте чёрный штифт в опору на одно отверстие ниже бежевой оси.
+Trykk den bakerste pinnen inn i det ytterste hullet på tverrbjelken.
 
-**DE** · Führe das lange blaue Ende durch das Rundloch eines 2L-Abstandhalters ins nächste Rahmenloch. Setze einen schwarzen Stift ein Loch unter der beigen Achse in die Motorstütze.
+Вставьте задний штифт в крайнее отверстие поперечной балки.
 
-1 × `60483` · 1 × `6558` · 1 × `2780`
+Drücke den hinteren Stift ins letzte Loch des Querbalkens.
 
-![EAST3R BUNNY · 19](steps/east3r-bunny-reference-19.png)
+![22](../../../../../robots/east3r-bunny/guide/22.webp)
 
-[EAST3R BUNNY · 42](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/42.webp) · [PDF 42](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=42)
+### 23
 
-## 20 / 99
+Press in the black pins.
 
-**EN** · Tilt the head until a 5L beam fits the blue and black pins in holes 1 and 4. This added brace fixes the angle.
+Trykk inn de svarte pinnene.
 
-**NB** · Vipp hodet til hull 1 og 4 i en 5L-bjelke passer over den blå og svarte pinnen. Det ekstra staget låser vinkelen.
+Вставьте чёрные штифты.
 
-**RU** · Наклоните голову, совместив отверстия 1 и 4 балки 5L с синим и чёрным штифтами. Эта распорка фиксирует угол.
+Drücke die schwarzen Stifte ein.
 
-**DE** · Neige den Kopf, bis die Löcher 1 und 4 eines 5L-Balkens auf den blauen und schwarzen Stift passen. Diese zusätzliche Strebe fixiert den Winkel.
+![23](../../../../../robots/east3r-bunny/guide/23.webp)
 
-1 × `32316`
+### 24
 
-![EAST3R BUNNY · 20](steps/east3r-bunny-reference-20.png)
+Push the axle through until both ends are flush.
 
-[EAST3R BUNNY · 49](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/49.webp) · [PDF 49](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=49)
+Skyv akselen inn til begge endene ligger i flukt.
 
-## 21 / 99
+Вставьте ось заподлицо с обеих сторон.
 
-**EN** · Pin a 3 × 5 upright to the two rearmost side holes. The tall arm rises behind the crossbar.
+Schiebe die Achse ein, bis beide Enden bündig sind.
 
-**NB** · Fest en 3 × 5-stolpe i de to bakerste sidehullene. Den lange armen peker opp bak tverrbjelken.
+![24](../../../../../robots/east3r-bunny/guide/24.webp)
 
-**RU** · В двух задних боковых отверстиях закрепите стойку 3 × 5. Длинное плечо поднимается за поперечиной.
+![24](../../../../../robots/east3r-bunny/guide/24-d.webp)
 
-**DE** · Stecke einen 3 × 5-Winkel an die beiden hintersten Seitenlöcher. Der lange Arm steht hinter dem Querbalken aufrecht.
+### 25
 
-2 × `2780` · 1 × `32526`
+Press the red block onto the pin. Turn the black beam inwards.
 
-![EAST3R BUNNY · 21](steps/east3r-bunny-reference-21.png)
+Trykk den røde klossen på pinnen. Vend den svarte bjelken innover.
 
-[EAST3R BUNNY · 25](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/25.webp) · [PDF 25](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=25)
+Наденьте красный блок на штифт. Поверните чёрную балку внутрь.
 
-## 22 / 99
+Drücke den roten Verbinder auf den Stift. Drehe den schwarzen Balken nach innen.
 
-**EN** · Put the long blue end through the round hole of a 2L spacer and into the next frame hole. Put a black pin in the motor bracket, one below the tan axle.
+![25](../../../../../robots/east3r-bunny/guide/25.webp)
 
-**NB** · Før den lange blå enden gjennom det runde hullet i et 2L-mellomstykke og inn i det neste hullet i rammen. Sett en svart pinne i motorfestet ett hull under den beige akselen.
+### 26
 
-**RU** · Пропустите длинный синий конец через круглое отверстие проставки 2L в следующее отверстие рамы. Вставьте чёрный штифт в опору на одно отверстие ниже бежевой оси.
+Press the longer red block onto the other pin.
 
-**DE** · Führe das lange blaue Ende durch das Rundloch eines 2L-Abstandhalters ins nächste Rahmenloch. Setze einen schwarzen Stift ein Loch unter der beigen Achse in die Motorstütze.
+Trykk den lengre røde klossen på den andre pinnen.
 
-1 × `60483` · 1 × `6558` · 1 × `2780`
+Наденьте длинный красный блок на другой штифт.
 
-![EAST3R BUNNY · 22](steps/east3r-bunny-reference-22.png)
+Drücke den längeren roten Verbinder auf den anderen Stift.
 
-[EAST3R BUNNY · 46](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/46.webp) · [PDF 46](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=46)
+![26](../../../../../robots/east3r-bunny/guide/26.webp)
 
-## 23 / 99
+### 27
 
-**EN** · Tilt the head until a 5L beam fits the blue and black pins in holes 1 and 4. This added brace fixes the angle.
+Slide the 6L axle through both blocks until the tip is flush.
 
-**NB** · Vipp hodet til hull 1 og 4 i en 5L-bjelke passer over den blå og svarte pinnen. Det ekstra staget låser vinkelen.
+Skyv 6L-akselen gjennom begge klossene til spissen ligger i flukt.
 
-**RU** · Наклоните голову, совместив отверстия 1 и 4 балки 5L с синим и чёрным штифтами. Эта распорка фиксирует угол.
+Проденьте ось 6L через оба блока до края.
 
-**DE** · Neige den Kopf, bis die Löcher 1 und 4 eines 5L-Balkens auf den blauen und schwarzen Stift passen. Diese zusätzliche Strebe fixiert den Winkel.
+Schiebe die 6L-Achse durch beide Verbinder, bis die Spitze bündig ist.
 
-1 × `32316`
+![27](../../../../../robots/east3r-bunny/guide/27.webp)
 
-![EAST3R BUNNY · 23](steps/east3r-bunny-reference-23.png)
+![27](../../../../../robots/east3r-bunny/guide/27-d.webp)
 
-[EAST3R BUNNY · 49](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/49.webp) · [PDF 49](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=49)
+### 28
 
-## 24 / 99
+Slide the grey nose onto the end of the axle.
 
-**EN** · Start a muzzle side. From the straight end, fit long blue pins through holes 2 and 6. Point their long ends in opposite directions.
+Skyv den grå nesen inn på enden av akselen.
 
-**NB** · Begynn på en snuteside. Fra den rette enden setter du lange blå pinner i hull 2 og 6. La de lange endene peke hver sin vei.
+Наденьте серый нос на конец оси.
 
-**RU** · Начните боковину мордочки. От прямого конца вставьте длинные синие штифты в отверстия 2 и 6. Длинные концы направьте в разные стороны.
+Schiebe die graue Nase auf das Achsende.
 
-**DE** · Beginne eine Schnauzenseite. Setze lange blaue Stifte in Loch 2 und 6 ab dem geraden Ende. Die langen Enden zeigen in entgegengesetzte Richtungen.
+![28](../../../../../robots/east3r-bunny/guide/28.webp)
 
-1 × `32271` · 2 × `6558`
+![28](../../../../../robots/east3r-bunny/guide/28-d.webp)
 
-![EAST3R BUNNY · 24](steps/east3r-bunny-reference-24.png)
+### 29
 
-[EAST3R BUNNY · 12](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/12.webp) · [PDF 12](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=12)
+Press the ends of the crossbar onto the blue pins.
 
-## 25 / 99
+Trykk endene av tverrbjelken på de blå pinnene.
 
-**EN** · Stack a matching bend on top. Press the rear pin into the outermost crossbar hole. The tips bend inwards. Leave the front pin up.
+Наденьте концы поперечной балки на синие штифты.
 
-**NB** · Legg en lik vinkelbjelke oppå. Press den bakre pinnen inn i ytterste hull i tverrbjelken. Spissene bøyer innover. La den fremre pinnen peke opp.
+Drücke die Enden des Querbalkens auf die blauen Stifte.
 
-**RU** · Положите сверху такую же балку. Вставьте задний штифт в крайнее отверстие поперечины. Загнутые концы смотрят внутрь, передний штифт вверх.
+![29](../../../../../robots/east3r-bunny/guide/29.webp)
 
-**DE** · Lege einen gleichen Winkel darauf. Drücke den hinteren Stift ins äußerste Loch des Querbalkens. Die Spitzen biegen nach innen. Der vordere Stift zeigt nach oben.
+### 30
 
-1 × `32271`
+Clip the white cheeks onto the blue pins.
 
-![EAST3R BUNNY · 25](steps/east3r-bunny-reference-25.png)
+Fest de hvite kinnene på de blå pinnene.
 
-[EAST3R BUNNY · 14](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/14.webp) · [PDF 14](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=14)
+Наденьте белые щёки на синие штифты.
 
-## 26 / 99
+Stecke die weißen Wangen auf die blauen Stifte.
 
-**EN** · Start a muzzle side. From the straight end, fit long blue pins through holes 2 and 6. Point their long ends in opposite directions.
+![30](../../../../../robots/east3r-bunny/guide/30.webp)
 
-**NB** · Begynn på en snuteside. Fra den rette enden setter du lange blå pinner i hull 2 og 6. La de lange endene peke hver sin vei.
+### 31
 
-**RU** · Начните боковину мордочки. От прямого конца вставьте длинные синие штифты в отверстия 2 и 6. Длинные концы направьте в разные стороны.
+Press in the black pins.
 
-**DE** · Beginne eine Schnauzenseite. Setze lange blaue Stifte in Loch 2 und 6 ab dem geraden Ende. Die langen Enden zeigen in entgegengesetzte Richtungen.
+Trykk inn de svarte pinnene.
 
-1 × `32271` · 2 × `6558`
+Вставьте чёрные штифты.
 
-![EAST3R BUNNY · 26](steps/east3r-bunny-reference-26.png)
+Drücke die schwarzen Stifte ein.
 
-[EAST3R BUNNY · 12](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/12.webp) · [PDF 12](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=12)
+![31](../../../../../robots/east3r-bunny/guide/31.webp)
 
-## 27 / 99
+### 32
 
-**EN** · Stack a matching bend on top. Press the rear pin into the outermost crossbar hole. The tips bend inwards. Leave the front pin up.
+Pin a 3 × 5 upright to the two rearmost side holes. The tall arm rises behind the crossbar.
 
-**NB** · Legg en lik vinkelbjelke oppå. Press den bakre pinnen inn i ytterste hull i tverrbjelken. Spissene bøyer innover. La den fremre pinnen peke opp.
+Fest en 3 × 5-stolpe i de to bakerste sidehullene. Den lange armen peker opp bak tverrbjelken.
 
-**RU** · Положите сверху такую же балку. Вставьте задний штифт в крайнее отверстие поперечины. Загнутые концы смотрят внутрь, передний штифт вверх.
+В двух задних боковых отверстиях закрепите стойку 3 × 5. Длинное плечо поднимается за поперечиной.
 
-**DE** · Lege einen gleichen Winkel darauf. Drücke den hinteren Stift ins äußerste Loch des Querbalkens. Die Spitzen biegen nach innen. Der vordere Stift zeigt nach oben.
+Stecke einen 3 × 5-Winkel an die beiden hintersten Seitenlöcher. Der lange Arm steht hinter dem Querbalken aufrecht.
 
-1 × `32271`
+![32](../../../../../robots/east3r-bunny/guide/32.webp)
 
-![EAST3R BUNNY · 27](steps/east3r-bunny-reference-27.png)
+### 33
 
-[EAST3R BUNNY · 14](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/14.webp) · [PDF 14](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=14)
+Press in the black pins.
 
-## 28 / 99
+Trykk inn de svarte pinnene.
 
-**EN** · Join the short red block to the black 2L beam through both cross holes with a red axle. The free holes face different ways.
+Вставьте чёрные штифты.
 
-**NB** · Fest den korte røde klossen til den svarte 2L-bjelken med en rød aksel i krysshullene. De ledige hullene peker i ulike retninger.
+Drücke die schwarzen Stifte ein.
 
-**RU** · Соедините короткий красный блок с чёрной балкой 2L красной осью через оба крестовых отверстия. Свободные отверстия направлены по-разному.
+![33](../../../../../robots/east3r-bunny/guide/33.webp)
 
-**DE** · Verbinde den kurzen roten Block und den schwarzen 2L-Balken mit einer roten Achse durch beide Kreuzlöcher. Die freien Löcher zeigen in verschiedene Richtungen.
+### 34
 
-1 × `6536` · 1 × `60483` · 1 × `32062`
+Press the pin into the beam. Keep the ball on the inside.
 
-![EAST3R BUNNY · 28](steps/east3r-bunny-reference-28.png)
+Trykk pinnen inn i bjelken. Hold kulen på innsiden.
 
-[EAST3R BUNNY · 16](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/16.webp) · [PDF 16](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=16)
+Вставьте штифт в балку шариком внутрь.
 
-## 29 / 99
+Drücke den Stift in den Balken. Halte die Kugel auf der Innenseite.
 
-**EN** · Slide the black 6L axle through the round hole and the red 3L block. Leave its back end flush. Fit the grey nose at the front.
+![34](../../../../../robots/east3r-bunny/guide/34.webp)
 
-**NB** · Før den svarte 6L-akselen gjennom det runde hullet og den røde 3L-klossen. La bakenden ligge i flukt. Sett den grå nesen foran.
+### 35
 
-**RU** · Проведите чёрную ось 6L через круглое отверстие и красный блок 3L. Выровняйте задний конец заподлицо. Спереди наденьте серый нос.
+Press the white curved panel over both black pins. Its lip curves down around the front.
 
-**DE** · Schiebe die schwarze 6L-Achse durch das Rundloch und den roten 3L-Verbinder. Lass sie hinten bündig enden. Setze die graue Nase vorn auf.
+Trykk det hvite buede panelet over begge svarte pinner. Kanten bøyer ned foran.
 
-1 × `42003` · 1 × `3706` · 1 × `57585`
+Наденьте белую изогнутую панель на оба чёрных штифта. Передний край загибается вниз.
 
-![EAST3R BUNNY · 29](steps/east3r-bunny-reference-29.png)
+Drücke das gebogene weiße Paneel auf beide schwarzen Stifte. Die Vorderkante biegt sich nach unten.
 
-[EAST3R BUNNY · 17](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/17.webp) · [PDF 17](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=17)
+![35](../../../../../robots/east3r-bunny/guide/35.webp)
 
-## 30 / 99
+### 36
 
-**EN** · Pin the two red ends beneath a 7L beam. Use holes 2 and 6 and leave both end holes open.
+Press in the black pin.
 
-**NB** · Fest de to røde endene under en 7L-bjelke. Bruk hull 2 og 6. La begge endehullene stå åpne.
+Trykk inn den svarte pinnen.
 
-**RU** · Прикрепите оба красных конца снизу к балке 7L через отверстия 2 и 6. Крайние отверстия оставьте свободными.
+Вставьте чёрный штифт.
 
-**DE** · Befestige die roten Enden unter einem 7L-Balken in Loch 2 und 6. Lass die Endlöcher frei.
+Drücke den schwarzen Stift ein.
 
-1 × `32524` · 2 × `2780`
+![36](../../../../../robots/east3r-bunny/guide/36.webp)
 
-![EAST3R BUNNY · 30](steps/east3r-bunny-reference-30.png)
+### 37
 
-[EAST3R BUNNY · 17](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/17.webp) · [PDF 17](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=17)
+Stretch the tyre over the grey rim.
 
-## 31 / 99
+Tre dekket over den grå felgen.
 
-**EN** · Press the beam onto the two upright blue pins. Add both cheeks, using the rearmost of their three side holes. Point the tips towards the nose.
+Натяните шину на серый обод.
 
-**NB** · Trykk bjelken ned på de to blå pinnene. Sett på begge kinnene med det bakerste av de tre sidehullene. La spissene peke mot nesen.
+Ziehe den Reifen auf die graue Felge.
 
-**RU** · Наденьте балку на два вертикальных синих штифта. Закрепите обе щёки за заднее из трёх боковых отверстий. Разверните кончики к носу.
+![37](../../../../../robots/east3r-bunny/guide/37.webp)
 
-**DE** · Drücke den Balken auf die beiden senkrechten blauen Stifte. Setze beide Wangen mit dem hintersten der drei Seitenlöcher auf. Die Spitzen zeigen zur Nase.
+### 38
 
-1 × `64391` · 1 × `64683`
+Press the eye onto the pin.
 
-![EAST3R BUNNY · 31](steps/east3r-bunny-reference-31.png)
+Trykk øyet på pinnen.
 
-[EAST3R BUNNY · 19](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/19.webp) · [PDF 19](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=19)
+Наденьте глаз на штифт.
 
-## 32 / 99
+Drücke das Auge auf den Stift.
 
-**EN** · Make one brow. Count from the long tip. Put black pins in holes 2 and 4 and an inward ball pin in hole 7, beside the slot.
+![38](../../../../../robots/east3r-bunny/guide/38.webp)
 
-**NB** · Lag et øyebryn. Tell fra den lange spissen. Sett svarte pinner i hull 2 og 4 og en kulepinne innover i hull 7 ved sporet.
+![38](../../../../../robots/east3r-bunny/guide/38-d.webp)
 
-**RU** · Соберите надбровную дугу. Считая от длинного конца, вставьте чёрные штифты в отверстия 2 и 4, а в отверстие 7 у прорези — штифт с шариком внутрь.
+### 39
 
-**DE** · Baue einen Augenbogen. Zähle ab der langen Spitze. Schwarze Stifte kommen in Loch 2 und 4, der Kugelstift nach innen in Loch 7 neben dem Schlitz.
+Push the long end in first, up to the collar.
 
-1 × `32009` · 2 × `2780` · 1 × `6628`
+Skyv den lange enden inn først, helt til ringen.
 
-![EAST3R BUNNY · 32](steps/east3r-bunny-reference-32.png)
+Вставьте длинный конец до упора в буртик.
 
-[EAST3R BUNNY · 21](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/21.webp) · [PDF 21](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=21)
+Schiebe das lange Ende zuerst bis zum Ring hinein.
 
-## 33 / 99
+![39](../../../../../robots/east3r-bunny/guide/39.webp)
 
-**EN** · Press the white curved panel over both black pins. Its lip curves down around the front.
+![39](../../../../../robots/east3r-bunny/guide/39-d.webp)
 
-**NB** · Trykk det hvite buede panelet over begge svarte pinner. Kanten bøyer ned foran.
+### 40
 
-**RU** · Наденьте белую изогнутую панель на оба чёрных штифта. Передний край загибается вниз.
+Press in the black pin.
 
-**DE** · Drücke das gebogene weiße Paneel auf beide schwarzen Stifte. Die Vorderkante biegt sich nach unten.
+Trykk inn den svarte pinnen.
 
-1 × `61071`
+Вставьте чёрный штифт.
 
-![EAST3R BUNNY · 33](steps/east3r-bunny-reference-33.png)
+Drücke den schwarzen Stift ein.
 
-[EAST3R BUNNY · 23](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/23.webp) · [PDF 23](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=23)
+![40](../../../../../robots/east3r-bunny/guide/40.webp)
 
-## 34 / 99
+### 41
 
-**EN** · Stretch the little tyre over the grey rim. Pin the eye outside at hole 5.
+Press in the black pins.
 
-**NB** · Tre det lille dekket på den grå felgen. Fest øyet på utsiden i hull 5.
+Trykk inn de svarte pinnene.
 
-**RU** · Наденьте маленькую шину на серый диск. Прикрепите глаз снаружи в отверстии 5.
+Вставьте чёрные штифты.
 
-**DE** · Ziehe den kleinen Reifen über die graue Felge. Befestige das Auge außen an Loch 5.
+Drücke die schwarzen Stifte ein.
 
-1 × `2780` · 1 × `42610` · 1 × `50951`
+![41](../../../../../robots/east3r-bunny/guide/41.webp)
 
-![EAST3R BUNNY · 34](steps/east3r-bunny-reference-34.png)
+### 42
 
-[EAST3R BUNNY · 24](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/24.webp) · [PDF 24](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=24)
+Press the beam onto the pins.
 
-## 35 / 99
+Trykk bjelken på pinnene.
 
-**EN** · Fit the blue pin beside the cross hole of the short arm, short end out. Keep the round hole above free.
+Наденьте балку на штифты.
 
-**NB** · Sett den blå pinnen ved krysshullet på den korte armen med kort ende ut. Hold det runde hullet over ledig.
+Drücke den Balken auf die Stifte.
 
-**RU** · Вставьте синий штифт рядом с крестовым отверстием короткого плеча коротким концом наружу. Оставьте круглое отверстие выше свободным.
+![42](../../../../../robots/east3r-bunny/guide/42.webp)
 
-**DE** · Setze den blauen Stift neben das Kreuzloch des kurzen Arms, kurzes Ende außen. Lass das Rundloch darüber frei.
+### 43
 
-1 × `6558`
+Press the pin into the beam. Keep the ball on the inside.
 
-![EAST3R BUNNY · 35](steps/east3r-bunny-reference-35.png)
+Trykk pinnen inn i bjelken. Hold kulen på innsiden.
 
-[EAST3R BUNNY · 25](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/25.webp) · [PDF 25](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=25)
+Вставьте штифт в балку шариком внутрь.
 
-## 36 / 99
+Drücke den Stift in den Balken. Halte die Kugel auf der Innenseite.
 
-**EN** · Count up the red 11L ear from its root. Pin a black 3L beam inside at holes 2 and 3. Leave the top hole of the black beam open.
+![43](../../../../../robots/east3r-bunny/guide/43.webp)
 
-**NB** · Tell fra roten av det røde 11L-øret. Fest en svart 3L-bjelke på innsiden i hull 2 og 3. La topphullet i den svarte bjelken stå ledig.
+### 44
 
-**RU** · Считайте от основания красного уха 11L. Закрепите изнутри чёрную балку 3L в отверстиях 2 и 3. Оставьте её верхнее отверстие свободным.
+Push the long ends in first, up to the collars.
 
-**DE** · Zähle ab dem Fuß des roten 11L-Ohrs. Befestige innen einen schwarzen 3L-Balken in Loch 2 und 3. Lass sein oberstes Loch frei.
+Skyv inn de lange endene først, helt til ringene.
 
-1 × `32525` · 2 × `2780` · 1 × `32523`
+Вставьте длинные концы до упора в буртики.
 
-![EAST3R BUNNY · 36](steps/east3r-bunny-reference-36.png)
+Schiebe die langen Enden zuerst bis zu den Ringen hinein.
 
-[EAST3R BUNNY · 29](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/29.webp) · [PDF 29](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=29)
+![44](../../../../../robots/east3r-bunny/guide/44.webp)
 
-## 37 / 99
+![44](../../../../../robots/east3r-bunny/guide/44-d.webp)
 
-**EN** · Put a ball pin in that free hole, ball inwards. Centre the two blue pins in holes 7 and 9 of the red beam.
+### 45
 
-**NB** · Sett en kulepinne i det ledige hullet med kulen innover. Sentrer de blå pinnene i hull 7 og 9 på den røde bjelken.
+Press the two white panels onto the pins, one on each side.
 
-**RU** · В свободное отверстие вставьте штифт шариком внутрь. Отцентрируйте синие штифты в отверстиях 7 и 9 красной балки.
+Trykk de to hvite panelene på pinnene, ett på hver side.
 
-**DE** · Stecke den Kugelstift mit der Kugel nach innen ins freie Loch. Zentriere die blauen Stifte in Loch 7 und 9 des roten Balkens.
+Наденьте белые панели на штифты с обеих сторон.
 
-1 × `6628` · 2 × `6558`
+Drücke auf jeder Seite eine weiße Verkleidung auf die Stifte.
 
-![EAST3R BUNNY · 37](steps/east3r-bunny-reference-37.png)
+![45](../../../../../robots/east3r-bunny/guide/45.webp)
 
-[EAST3R BUNNY · 30](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/30.webp) · [PDF 30](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=30)
+![45](../../../../../robots/east3r-bunny/guide/45-d.webp)
 
-## 38 / 99
+### 46
 
-**EN** · Fit a long white panel on each side. Use the first and third holes of each row. Keep a red stripe visible between the panels.
+Press the end of the ear onto the blue pin. Turn both balls to the same side.
 
-**NB** · Sett et langt hvitt panel på hver side. Bruk første og tredje hull i hver rad. La en rød stripe være synlig mellom panelene.
+Trykk enden av øret på den blå pinnen. Vend begge kulene samme vei.
 
-**RU** · Наденьте по длинной белой панели с каждой стороны, используя первое и третье отверстия ряда. Между панелями должна быть видна красная полоса.
+Наденьте конец уха на синий штифт. Оба шарика должны быть с одной стороны.
 
-**DE** · Setze auf jede Seite ein langes weißes Paneel. Nutze das erste und dritte Loch jeder Reihe. Zwischen den Paneelen bleibt ein roter Streifen sichtbar.
+Drücke das Ohrende auf den blauen Stift. Beide Kugeln zeigen zur gleichen Seite.
 
-1 × `64681` · 1 × `64393`
+![46](../../../../../robots/east3r-bunny/guide/46.webp)
 
-![EAST3R BUNNY · 38](steps/east3r-bunny-reference-38.png)
+### 47
 
-[EAST3R BUNNY · 30](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/30.webp) · [PDF 30](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=30)
+Snap the link onto both balls. The ear now moves with the head.
 
-## 39 / 99
+Klikk staget på begge kulene. Øret følger nå hodet.
 
-**EN** · Clip the ear root onto the short blue end. Swing it back and snap the link over both balls. This brace sets the ear angle.
+Защёлкните тягу на обоих шариках. Теперь ухо движется вместе с головой.
 
-**NB** · Fest ørets rot på den korte blå enden. Vipp øret bakover og klikk staget på begge kulene. Staget bestemmer vinkelen.
+Drücke die Stange auf beide Kugeln. Das Ohr bewegt sich nun mit dem Kopf.
 
-**RU** · Закрепите основание уха на коротком синем конце. Отведите ухо назад и защёлкните тягу на обоих шариках. Тяга задаёт наклон уха.
+![47](../../../../../robots/east3r-bunny/guide/47.webp)
 
-**DE** · Stecke den Ohrfuß auf das kurze blaue Ende. Schwenke das Ohr zurück und drücke die Stange auf beide Kugeln. Sie legt den Ohrwinkel fest.
+### 48
 
-1 × `32005`
+Press both pins into the upright. Tip the head gently and check that the gears turn.
 
-![EAST3R BUNNY · 39](steps/east3r-bunny-reference-39.png)
+Trykk begge pinnene inn i den loddrette bjelken. Vipp hodet forsiktig og se at tannhjulene går rundt.
 
-[EAST3R BUNNY · 38](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/38.webp) · [PDF 38](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=38)
+Вставьте оба штифта в стойку. Плавно наклоните голову и проверьте вращение шестерён.
 
-## 40 / 99
+Drücke beide Stifte in die Stütze. Neige den Kopf vorsichtig und prüfe, ob sich die Zahnräder drehen.
 
-**EN** · Fit a black pin above the blue one. Press both into the top two holes of the rear upright. Keep the eye outside and the link inside.
+![48](../../../../../robots/east3r-bunny/guide/48.webp)
 
-**NB** · Sett en svart pinne over den blå. Trykk begge inn i de to øverste hullene på bakre stolpe. Hold øyet ute og staget inne.
+### 49
 
-**RU** · Вставьте чёрный штифт над синим. Введите оба в два верхних отверстия задней стойки. Глаз должен быть снаружи, тяга внутри.
+Press in the black pins.
 
-**DE** · Setze einen schwarzen Stift über den blauen. Drücke beide in die obersten zwei Löcher der hinteren Stütze. Das Auge liegt außen, die Stange innen.
+Trykk inn de svarte pinnene.
 
-1 × `2780`
+Вставьте чёрные штифты.
 
-![EAST3R BUNNY · 40](steps/east3r-bunny-reference-40.png)
+Drücke die schwarzen Stifte ein.
 
-[EAST3R BUNNY · 35](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/35.webp) · [PDF 35](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=35)
+![49](../../../../../robots/east3r-bunny/guide/49.webp)
 
-## 41 / 99
+### 50
 
-**EN** · Make one brow. Count from the long tip. Put black pins in holes 2 and 4 and an inward ball pin in hole 7, beside the slot.
+Press the pin into the beam. Keep the ball on the inside.
 
-**NB** · Lag et øyebryn. Tell fra den lange spissen. Sett svarte pinner i hull 2 og 4 og en kulepinne innover i hull 7 ved sporet.
+Trykk pinnen inn i bjelken. Hold kulen på innsiden.
 
-**RU** · Соберите надбровную дугу. Считая от длинного конца, вставьте чёрные штифты в отверстия 2 и 4, а в отверстие 7 у прорези — штифт с шариком внутрь.
+Вставьте штифт в балку шариком внутрь.
 
-**DE** · Baue einen Augenbogen. Zähle ab der langen Spitze. Schwarze Stifte kommen in Loch 2 und 4, der Kugelstift nach innen in Loch 7 neben dem Schlitz.
+Drücke den Stift in den Balken. Halte die Kugel auf der Innenseite.
 
-1 × `32009` · 2 × `2780` · 1 × `6628`
+![50](../../../../../robots/east3r-bunny/guide/50.webp)
 
-![EAST3R BUNNY · 41](steps/east3r-bunny-reference-41.png)
+### 51
 
-[EAST3R BUNNY · 21](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/21.webp) · [PDF 21](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=21)
+Press the white curved panel over both black pins. Its lip curves down around the front.
 
-## 42 / 99
+Trykk det hvite buede panelet over begge svarte pinner. Kanten bøyer ned foran.
 
-**EN** · Press the white curved panel over both black pins. Its lip curves down around the front.
+Наденьте белую изогнутую панель на оба чёрных штифта. Передний край загибается вниз.
 
-**NB** · Trykk det hvite buede panelet over begge svarte pinner. Kanten bøyer ned foran.
+Drücke das gebogene weiße Paneel auf beide schwarzen Stifte. Die Vorderkante biegt sich nach unten.
 
-**RU** · Наденьте белую изогнутую панель на оба чёрных штифта. Передний край загибается вниз.
+![51](../../../../../robots/east3r-bunny/guide/51.webp)
 
-**DE** · Drücke das gebogene weiße Paneel auf beide schwarzen Stifte. Die Vorderkante biegt sich nach unten.
+### 52
 
-1 × `61070`
+Press in the black pin.
 
-![EAST3R BUNNY · 42](steps/east3r-bunny-reference-42.png)
+Trykk inn den svarte pinnen.
 
-[EAST3R BUNNY · 23](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/23.webp) · [PDF 23](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=23)
+Вставьте чёрный штифт.
 
-## 43 / 99
+Drücke den schwarzen Stift ein.
 
-**EN** · Stretch the little tyre over the grey rim. Pin the eye outside at hole 5.
+![52](../../../../../robots/east3r-bunny/guide/52.webp)
 
-**NB** · Tre det lille dekket på den grå felgen. Fest øyet på utsiden i hull 5.
+### 53
 
-**RU** · Наденьте маленькую шину на серый диск. Прикрепите глаз снаружи в отверстии 5.
+Stretch the tyre over the grey rim.
 
-**DE** · Ziehe den kleinen Reifen über die graue Felge. Befestige das Auge außen an Loch 5.
+Tre dekket over den grå felgen.
 
-1 × `2780` · 1 × `42610` · 1 × `50951`
+Натяните шину на серый обод.
 
-![EAST3R BUNNY · 43](steps/east3r-bunny-reference-43.png)
+Ziehe den Reifen auf die graue Felge.
 
-[EAST3R BUNNY · 24](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/24.webp) · [PDF 24](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=24)
+![53](../../../../../robots/east3r-bunny/guide/53.webp)
 
-## 44 / 99
+### 54
 
-**EN** · Fit the blue pin beside the cross hole of the short arm, short end out. Keep the round hole above free.
+Press the eye onto the pin.
 
-**NB** · Sett den blå pinnen ved krysshullet på den korte armen med kort ende ut. Hold det runde hullet over ledig.
+Trykk øyet på pinnen.
 
-**RU** · Вставьте синий штифт рядом с крестовым отверстием короткого плеча коротким концом наружу. Оставьте круглое отверстие выше свободным.
+Наденьте глаз на штифт.
 
-**DE** · Setze den blauen Stift neben das Kreuzloch des kurzen Arms, kurzes Ende außen. Lass das Rundloch darüber frei.
+Drücke das Auge auf den Stift.
 
-1 × `6558`
+![54](../../../../../robots/east3r-bunny/guide/54.webp)
 
-![EAST3R BUNNY · 44](steps/east3r-bunny-reference-44.png)
+![54](../../../../../robots/east3r-bunny/guide/54-d.webp)
 
-[EAST3R BUNNY · 25](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/25.webp) · [PDF 25](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=25)
+### 55
 
-## 45 / 99
+Push the long end in first, up to the collar.
 
-**EN** · Count up the red 11L ear from its root. Pin a black 3L beam inside at holes 2 and 3. Leave the top hole of the black beam open.
+Skyv den lange enden inn først, helt til ringen.
 
-**NB** · Tell fra roten av det røde 11L-øret. Fest en svart 3L-bjelke på innsiden i hull 2 og 3. La topphullet i den svarte bjelken stå ledig.
+Вставьте длинный конец до упора в буртик.
 
-**RU** · Считайте от основания красного уха 11L. Закрепите изнутри чёрную балку 3L в отверстиях 2 и 3. Оставьте её верхнее отверстие свободным.
+Schiebe das lange Ende zuerst bis zum Ring hinein.
 
-**DE** · Zähle ab dem Fuß des roten 11L-Ohrs. Befestige innen einen schwarzen 3L-Balken in Loch 2 und 3. Lass sein oberstes Loch frei.
+![55](../../../../../robots/east3r-bunny/guide/55.webp)
 
-1 × `32525` · 2 × `2780` · 1 × `32523`
+![55](../../../../../robots/east3r-bunny/guide/55-d.webp)
 
-![EAST3R BUNNY · 45](steps/east3r-bunny-reference-45.png)
+### 56
 
-[EAST3R BUNNY · 33](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/33.webp) · [PDF 33](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=33)
+Press in the black pin.
 
-## 46 / 99
+Trykk inn den svarte pinnen.
 
-**EN** · Put a ball pin in that free hole, ball inwards. Centre the two blue pins in holes 7 and 9 of the red beam.
+Вставьте чёрный штифт.
 
-**NB** · Sett en kulepinne i det ledige hullet med kulen innover. Sentrer de blå pinnene i hull 7 og 9 på den røde bjelken.
+Drücke den schwarzen Stift ein.
 
-**RU** · В свободное отверстие вставьте штифт шариком внутрь. Отцентрируйте синие штифты в отверстиях 7 и 9 красной балки.
+![56](../../../../../robots/east3r-bunny/guide/56.webp)
 
-**DE** · Stecke den Kugelstift mit der Kugel nach innen ins freie Loch. Zentriere die blauen Stifte in Loch 7 und 9 des roten Balkens.
+### 57
 
-1 × `6628` · 2 × `6558`
+Press in the black pins.
 
-![EAST3R BUNNY · 46](steps/east3r-bunny-reference-46.png)
+Trykk inn de svarte pinnene.
 
-[EAST3R BUNNY · 34](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/34.webp) · [PDF 34](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=34)
+Вставьте чёрные штифты.
 
-## 47 / 99
+Drücke die schwarzen Stifte ein.
 
-**EN** · Fit a long white panel on each side. Use the first and third holes of each row. Keep a red stripe visible between the panels.
+![57](../../../../../robots/east3r-bunny/guide/57.webp)
 
-**NB** · Sett et langt hvitt panel på hver side. Bruk første og tredje hull i hver rad. La en rød stripe være synlig mellom panelene.
+### 58
 
-**RU** · Наденьте по длинной белой панели с каждой стороны, используя первое и третье отверстия ряда. Между панелями должна быть видна красная полоса.
+Press the beam onto the pins.
 
-**DE** · Setze auf jede Seite ein langes weißes Paneel. Nutze das erste und dritte Loch jeder Reihe. Zwischen den Paneelen bleibt ein roter Streifen sichtbar.
+Trykk bjelken på pinnene.
 
-1 × `64681` · 1 × `64393`
+Наденьте балку на штифты.
 
-![EAST3R BUNNY · 47](steps/east3r-bunny-reference-47.png)
+Drücke den Balken auf die Stifte.
 
-[EAST3R BUNNY · 34](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/34.webp) · [PDF 34](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=34)
+![58](../../../../../robots/east3r-bunny/guide/58.webp)
 
-## 48 / 99
+### 59
 
-**EN** · Clip the ear root onto the short blue end. Swing it back and snap the link over both balls. This brace sets the ear angle.
+Press the pin into the beam. Keep the ball on the inside.
 
-**NB** · Fest ørets rot på den korte blå enden. Vipp øret bakover og klikk staget på begge kulene. Staget bestemmer vinkelen.
+Trykk pinnen inn i bjelken. Hold kulen på innsiden.
 
-**RU** · Закрепите основание уха на коротком синем конце. Отведите ухо назад и защёлкните тягу на обоих шариках. Тяга задаёт наклон уха.
+Вставьте штифт в балку шариком внутрь.
 
-**DE** · Stecke den Ohrfuß auf das kurze blaue Ende. Schwenke das Ohr zurück und drücke die Stange auf beide Kugeln. Sie legt den Ohrwinkel fest.
+Drücke den Stift in den Balken. Halte die Kugel auf der Innenseite.
 
-1 × `32005`
+![59](../../../../../robots/east3r-bunny/guide/59.webp)
 
-![EAST3R BUNNY · 48](steps/east3r-bunny-reference-48.png)
+### 60
 
-[EAST3R BUNNY · 38](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/38.webp) · [PDF 38](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=38)
+Push the long ends in first, up to the collars.
 
-## 49 / 99
+Skyv inn de lange endene først, helt til ringene.
 
-**EN** · Fit a black pin above the blue one. Press both into the top two holes of the rear upright. Keep the eye outside and the link inside.
+Вставьте длинные концы до упора в буртики.
 
-**NB** · Sett en svart pinne over den blå. Trykk begge inn i de to øverste hullene på bakre stolpe. Hold øyet ute og staget inne.
+Schiebe die langen Enden zuerst bis zu den Ringen hinein.
 
-**RU** · Вставьте чёрный штифт над синим. Введите оба в два верхних отверстия задней стойки. Глаз должен быть снаружи, тяга внутри.
+![60](../../../../../robots/east3r-bunny/guide/60.webp)
 
-**DE** · Setze einen schwarzen Stift über den blauen. Drücke beide in die obersten zwei Löcher der hinteren Stütze. Das Auge liegt außen, die Stange innen.
+![60](../../../../../robots/east3r-bunny/guide/60-d.webp)
 
-1 × `2780`
+### 61
 
-![EAST3R BUNNY · 49](steps/east3r-bunny-reference-49.png)
+Press the two white panels onto the pins, one on each side.
 
-[EAST3R BUNNY · 35](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/35.webp) · [PDF 35](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=35)
+Trykk de to hvite panelene på pinnene, ett på hver side.
 
-## 50 / 99
+Наденьте белые панели на штифты с обеих сторон.
 
-**EN** · Slide a black 13L rail between the lugs of a large motor. Align its first three holes with the lug holes. The red hub stays on the motor.
+Drücke auf jeder Seite eine weiße Verkleidung auf die Stifte.
 
-**NB** · Skyv en svart 13L-bjelke mellom festene på en stor motor. Rett inn de tre første hullene etter festehullene. Det røde navet blir på motoren.
+![61](../../../../../robots/east3r-bunny/guide/61.webp)
 
-**RU** · Заведите чёрную балку 13L между ушками большого мотора. Совместите первые три отверстия с отверстиями ушек. Красную ступицу оставьте на моторе.
+![61](../../../../../robots/east3r-bunny/guide/61-d.webp)
 
-**DE** · Schiebe einen schwarzen 13L-Balken zwischen die Laschen eines großen Motors. Richte die ersten drei Löcher an den Laschen aus. Die rote Nabe bleibt am Motor.
+### 62
 
-1 × `95658` · 1 × `41239`
+Press the end of the ear onto the blue pin. Turn both balls to the same side.
 
-![EAST3R BUNNY · 50](steps/east3r-bunny-reference-50.png)
+Trykk enden av øret på den blå pinnen. Vend begge kulene samme vei.
 
-[EAST3R BUNNY · 54](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/54.webp) · [PDF 54](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=54)
+Наденьте конец уха на синий штифт. Оба шарика должны быть с одной стороны.
 
-## 51 / 99
+Drücke das Ohrende auf den blauen Stift. Beide Kugeln zeigen zur gleichen Seite.
 
-**EN** · Push two red bush pins from inside through the lug and into rail holes 1 and 3. Seat both bushes against the lug.
+![62](../../../../../robots/east3r-bunny/guide/62.webp)
 
-**NB** · Skyv to røde pinner med bøssing innenfra gjennom festet og inn i hull 1 og 3 i bjelken. Trykk begge bøssingene inntil festet.
+### 63
 
-**RU** · Изнутри проведите два красных штифта со втулкой через ушко в отверстия 1 и 3 балки. Прижмите втулки к ушку.
+Snap the link onto both balls. The ear now moves with the head.
 
-**DE** · Drücke zwei rote Buchsenstifte von innen durch die Lasche in Loch 1 und 3 des Balkens. Beide Buchsen liegen an der Lasche.
+Klikk staget på begge kulene. Øret følger nå hodet.
 
-2 × `32054`
+Защёлкните тягу на обоих шариках. Теперь ухо движется вместе с головой.
 
-![EAST3R BUNNY · 51](steps/east3r-bunny-reference-51.png)
+Drücke die Stange auf beide Kugeln. Das Ohr bewegt sich nun mit dem Kopf.
 
-[EAST3R BUNNY · 54](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/54.webp) · [PDF 54](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=54)
+![63](../../../../../robots/east3r-bunny/guide/63.webp)
 
-## 52 / 99
+### 64
 
-**EN** · Insert a grey 5L axle in each red socket. These longer ties reach both motors. Centre the short red block on the axle nearest the hub, free hole towards the hub.
+Press both pins into the upright. Tip the head gently and check that the gears turn.
 
-**NB** · Sett en grå 5L-aksel i hver røde bøssing. Disse lengre akslene når begge motorene. Sentrer den korte røde klossen på akselen nærmest navet med ledig hull mot navet.
+Trykk begge pinnene inn i den loddrette bjelken. Vipp hodet forsiktig og se at tannhjulene går rundt.
 
-**RU** · Вставьте в каждую красную втулку серую ось 5L. Эти удлинённые оси соединяют моторы. Короткий красный блок поместите посередине ближней к ступице оси, свободным отверстием к ступице.
+Вставьте оба штифта в стойку. Плавно наклоните голову и проверьте вращение шестерён.
 
-**DE** · Stecke je eine graue 5L-Achse in die roten Buchsen. Die längeren Achsen verbinden beide Motoren. Setze den kurzen roten Block mittig auf die nabennähere Achse. Das freie Loch zeigt zur Nabe.
+Drücke beide Stifte in die Stütze. Neige den Kopf vorsichtig und prüfe, ob sich die Zahnräder drehen.
 
-2 × `32073` · 1 × `6536`
+![64](../../../../../robots/east3r-bunny/guide/64.webp)
 
-![EAST3R BUNNY · 52](steps/east3r-bunny-reference-52.png)
+### 65
 
-[EAST3R BUNNY · 55](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/55.webp) · [PDF 55](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=55)
+Insert the red axle halfway into the motor lug.
 
-## 53 / 99
+Skyv den røde akselen halvveis inn i motorfestet.
 
-**EN** · Put a black pin five holes from the free end, counting the end as 1. Press the rail over the blue pin and tan axle. Seat the black pin in the return L.
+Вставьте красную ось наполовину в ушко мотора.
 
-**NB** · Sett en svart pinne i femte hull fra den frie enden. Tell endehullet som 1. Trykk bjelken på den blå pinnen og den beige akselen. Fest den svarte pinnen i bakre L.
+Stecke die rote Achse zur Hälfte in die Motorlasche.
 
-**RU** · Вставьте чёрный штифт в пятое отверстие от свободного конца, считая крайнее первым. Наденьте балку на синий штифт и бежевую ось. Введите чёрный штифт в задний уголок.
+![65](../../../../../robots/east3r-bunny/guide/65.webp)
 
-**DE** · Setze einen schwarzen Stift in das fünfte Loch vom freien Ende. Zähle das Endloch mit. Drücke den Balken auf den blauen Stift und die beige Achse. Der schwarze Stift greift in den hinteren Winkel.
+![65](../../../../../robots/east3r-bunny/guide/65-d.webp)
 
-1 × `2780`
+### 66
 
-![EAST3R BUNNY · 53](steps/east3r-bunny-reference-53.png)
+Slide the cross hole onto the axle. Turn the round hole towards the socket.
 
-[EAST3R BUNNY · 56](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/56.webp) · [PDF 56](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=56)
+Skyv krysshullet på akselen. Vend rundhullet mot kontakten.
 
-## 54 / 99
+Наденьте балку крестовым отверстием на ось. Поверните круглое отверстие к разъёму.
 
-**EN** · Slide a black 13L rail between the lugs of a large motor. Align its first three holes with the lug holes. The red hub stays on the motor.
+Schiebe das Kreuzloch auf die Achse. Drehe das Rundloch zur Buchse.
 
-**NB** · Skyv en svart 13L-bjelke mellom festene på en stor motor. Rett inn de tre første hullene etter festehullene. Det røde navet blir på motoren.
+![66](../../../../../robots/east3r-bunny/guide/66.webp)
 
-**RU** · Заведите чёрную балку 13L между ушками большого мотора. Совместите первые три отверстия с отверстиями ушек. Красную ступицу оставьте на моторе.
+![66](../../../../../robots/east3r-bunny/guide/66-d.webp)
 
-**DE** · Schiebe einen schwarzen 13L-Balken zwischen die Laschen eines großen Motors. Richte die ersten drei Löcher an den Laschen aus. Die rote Nabe bleibt am Motor.
+### 67
 
-1 × `95658` · 1 × `41239`
+Push the short end of the blue pin in first.
 
-![EAST3R BUNNY · 54](steps/east3r-bunny-reference-54.png)
+Trykk inn den korte enden av den blå pinnen først.
 
-[EAST3R BUNNY · 59](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/59.webp) · [PDF 59](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=59)
+Вставьте синий штифт коротким концом вперёд.
 
-## 55 / 99
+Stecke den blauen Stift mit dem kurzen Ende zuerst ein.
 
-**EN** · Push two red bush pins from inside through the lug and into rail holes 1 and 3. Seat both bushes against the lug.
+![67](../../../../../robots/east3r-bunny/guide/67.webp)
 
-**NB** · Skyv to røde pinner med bøssing innenfra gjennom festet og inn i hull 1 og 3 i bjelken. Trykk begge bøssingene inntil festet.
+### 68
 
-**RU** · Изнутри проведите два красных штифта со втулкой через ушко в отверстия 1 и 3 балки. Прижмите втулки к ушку.
+Press the red block onto the pin. Line it up with the short beam.
 
-**DE** · Drücke zwei rote Buchsenstifte von innen durch die Lasche in Loch 1 und 3 des Balkens. Beide Buchsen liegen an der Lasche.
+Trykk den røde klossen på pinnen. Rett den inn etter den korte bjelken.
 
-2 × `32054`
+Наденьте красный блок на штифт вдоль короткой балки.
 
-![EAST3R BUNNY · 55](steps/east3r-bunny-reference-55.png)
+Drücke den roten Verbinder auf den Stift. Richte ihn am kurzen Balken aus.
 
-[EAST3R BUNNY · 60](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/60.webp) · [PDF 60](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=60)
+![68](../../../../../robots/east3r-bunny/guide/68.webp)
 
-## 56 / 99
+![68](../../../../../robots/east3r-bunny/guide/68-d.webp)
 
-**EN** · On this side use hole 4 from the free end for the black pin. Match the two red sockets to the grey axles and the rail to the neck. Press straight in.
+### 69
 
-**NB** · På denne siden bruker du hull 4 fra den frie enden til den svarte pinnen. Rett de røde bøssingene mot de grå akslene og bjelken mot halsen. Trykk rett inn.
+Push the long end in first, up to the collar.
 
-**RU** · С этой стороны вставьте чёрный штифт в четвёртое отверстие от свободного конца. Совместите красные втулки с серыми осями, а балку с шеей. Прижмите без перекоса.
+Skyv den lange enden inn først, helt til ringen.
 
-**DE** · Setze auf dieser Seite den schwarzen Stift ins vierte Loch vom freien Ende. Richte die roten Buchsen an den grauen Achsen und den Balken am Hals aus. Drücke alles gerade an.
+Вставьте длинный конец до упора в буртик.
 
-1 × `2780`
+Schiebe das lange Ende zuerst bis zum Ring hinein.
 
-![EAST3R BUNNY · 56](steps/east3r-bunny-reference-56.png)
+![69](../../../../../robots/east3r-bunny/guide/69.webp)
 
-[EAST3R BUNNY · 61](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/61.webp) · [PDF 61](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=61)
+![69](../../../../../robots/east3r-bunny/guide/69-d.webp)
 
-## 57 / 99
+### 70
 
-**EN** · Insert the long end of a 5.5L stop axle through hole 2 of a red 11L beam from outside. Seat the collar in the recess.
+Press in the black pins.
 
-**NB** · Før den lange enden av en 5,5L-stoppaksel utenfra gjennom hull 2 i en rød 11L-bjelke. Sett kragen i fordypningen.
+Trykk inn de svarte pinnene.
 
-**RU** · Снаружи вставьте длинный конец оси 5,5L с упором во второе отверстие красной балки 11L. Посадите упор в углубление.
+Вставьте чёрные штифты.
 
-**DE** · Schiebe das lange Ende einer 5,5L-Anschlagachse von außen durch Loch 2 eines roten 11L-Balkens. Setze den Kragen in die Vertiefung.
+Drücke die schwarzen Stifte ein.
 
-1 × `32525` · 1 × `32209`
+![70](../../../../../robots/east3r-bunny/guide/70.webp)
 
-![EAST3R BUNNY · 57](steps/east3r-bunny-reference-57.png)
+### 71
 
-[EAST3R BUNNY · 69](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/69.webp) · [PDF 69](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=69)
+Press the beam onto the pins.
 
-## 58 / 99
+Trykk bjelken på pinnene.
 
-**EN** · At the other end use blue, black, black in the last three holes. Leave the long blue end and the last black pin facing in. Clip the red block outside.
+Наденьте балку на штифты.
 
-**NB** · Sett blå, svart, svart i de tre siste hullene mot den andre enden. La den lange blå enden og den siste svarte pinnen vende inn. Fest den røde klossen ute.
+Drücke den Balken auf die Stifte.
 
-**RU** · В три последних отверстия по порядку вставьте синий и два чёрных штифта. Длинный синий конец и последний чёрный штифт направьте внутрь. Снаружи закрепите красный блок.
+![71](../../../../../robots/east3r-bunny/guide/71.webp)
 
-**DE** · Setze in die letzten drei Löcher nacheinander Blau, Schwarz und Schwarz ein. Das lange blaue Ende und der letzte schwarze Stift zeigen nach innen. Drücke den roten Block außen auf.
+### 72
 
-1 × `6558` · 2 × `2780` · 1 × `42003`
+Press the smaller L onto the blue pin. Match the corners.
 
-![EAST3R BUNNY · 58](steps/east3r-bunny-reference-58.png)
+Trykk den lille L-en på den blå pinnen. Legg hjørnene over hverandre.
 
-[EAST3R BUNNY · 69](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/69.webp) · [PDF 69](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=69)
+Наденьте малый уголок на синий штифт. Совместите углы.
 
-## 59 / 99
+Drücke den kleinen Winkel auf den blauen Stift. Lege die Ecken aufeinander.
 
-**EN** · Fit the rail to the motor. Turn the red hub by hand until the inner bent arm seats on the axle tip. Keep the long end of the arm towards the feet.
+![72](../../../../../robots/east3r-bunny/guide/72.webp)
 
-**NB** · Fest bjelken på motoren. Drei det røde navet for hånd til den indre vinkelarmen passer på akselspissen. La den lange enden peke mot føttene.
+### 73
 
-**RU** · Установите балку на мотор. Поверните красную ступицу рукой и наденьте внутренний рычаг на конец оси. Длинное плечо направьте к лапам.
+Push the long end in first, up to the collar.
 
-**DE** · Setze den Balken auf den Motor. Drehe die rote Nabe von Hand, bis der innere Winkelarm auf die Achsspitze passt. Das lange Ende zeigt zu den Füßen.
+Skyv den lange enden inn først, helt til ringen.
 
-1 × `32271`
+Вставьте длинный конец до упора в буртик.
 
-![EAST3R BUNNY · 59](steps/east3r-bunny-reference-59.png)
+Schiebe das lange Ende zuerst bis zum Ring hinein.
 
-[EAST3R BUNNY · 71](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/71.webp) · [PDF 71](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=71)
+![73](../../../../../robots/east3r-bunny/guide/73.webp)
 
-## 60 / 99
+![73](../../../../../robots/east3r-bunny/guide/73-d.webp)
 
-**EN** · Insert the long end of a 5.5L stop axle through hole 2 of a red 11L beam from outside. Seat the collar in the recess.
+### 74
 
-**NB** · Før den lange enden av en 5,5L-stoppaksel utenfra gjennom hull 2 i en rød 11L-bjelke. Sett kragen i fordypningen.
+Press the blue pin into the motor lug.
 
-**RU** · Снаружи вставьте длинный конец оси 5,5L с упором во второе отверстие красной балки 11L. Посадите упор в углубление.
+Trykk den blå pinnen inn i motorfestet.
 
-**DE** · Schiebe das lange Ende einer 5,5L-Anschlagachse von außen durch Loch 2 eines roten 11L-Balkens. Setze den Kragen in die Vertiefung.
+Вставьте синий штифт в ушко мотора.
 
-1 × `32525` · 1 × `32209`
+Drücke den blauen Stift in die Motorlasche.
 
-![EAST3R BUNNY · 60](steps/east3r-bunny-reference-60.png)
+![74](../../../../../robots/east3r-bunny/guide/74.webp)
 
-[EAST3R BUNNY · 73](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/73.webp) · [PDF 73](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=73)
+![74](../../../../../robots/east3r-bunny/guide/74-d.webp)
 
-## 61 / 99
+### 75
 
-**EN** · At the other end use blue, black, black in the last three holes. Leave the long blue end and the last black pin facing in. Clip the red block outside.
+Insert the red axle halfway into the motor lug.
 
-**NB** · Sett blå, svart, svart i de tre siste hullene mot den andre enden. La den lange blå enden og den siste svarte pinnen vende inn. Fest den røde klossen ute.
+Skyv den røde akselen halvveis inn i motorfestet.
 
-**RU** · В три последних отверстия по порядку вставьте синий и два чёрных штифта. Длинный синий конец и последний чёрный штифт направьте внутрь. Снаружи закрепите красный блок.
+Вставьте красную ось наполовину в ушко мотора.
 
-**DE** · Setze in die letzten drei Löcher nacheinander Blau, Schwarz und Schwarz ein. Das lange blaue Ende und der letzte schwarze Stift zeigen nach innen. Drücke den roten Block außen auf.
+Stecke die rote Achse zur Hälfte in die Motorlasche.
 
-1 × `6558` · 2 × `2780` · 1 × `42003`
+![75](../../../../../robots/east3r-bunny/guide/75.webp)
 
-![EAST3R BUNNY · 61](steps/east3r-bunny-reference-61.png)
+![75](../../../../../robots/east3r-bunny/guide/75-d.webp)
 
-[EAST3R BUNNY · 73](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/73.webp) · [PDF 73](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=73)
+### 76
 
-## 62 / 99
+Slide the cross hole onto the axle. Turn the round hole towards the socket.
 
-**EN** · Fit the rail to the motor. Turn the red hub by hand until the inner bent arm seats on the axle tip. Keep the long end of the arm towards the feet.
+Skyv krysshullet på akselen. Vend rundhullet mot kontakten.
 
-**NB** · Fest bjelken på motoren. Drei det røde navet for hånd til den indre vinkelarmen passer på akselspissen. La den lange enden peke mot føttene.
+Наденьте балку крестовым отверстием на ось. Поверните круглое отверстие к разъёму.
 
-**RU** · Установите балку на мотор. Поверните красную ступицу рукой и наденьте внутренний рычаг на конец оси. Длинное плечо направьте к лапам.
+Schiebe das Kreuzloch auf die Achse. Drehe das Rundloch zur Buchse.
 
-**DE** · Setze den Balken auf den Motor. Drehe die rote Nabe von Hand, bis der innere Winkelarm auf die Achsspitze passt. Das lange Ende zeigt zu den Füßen.
+![76](../../../../../robots/east3r-bunny/guide/76.webp)
 
-1 × `32271`
+![76](../../../../../robots/east3r-bunny/guide/76-d.webp)
 
-![EAST3R BUNNY · 62](steps/east3r-bunny-reference-62.png)
+### 77
 
-[EAST3R BUNNY · 75](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/75.webp) · [PDF 75](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=75)
+Push the short end of the blue pin in first.
 
-## 63 / 99
+Trykk inn den korte enden av den blå pinnen først.
 
-**EN** · Build the shoulder unit separately. In each long side of the 5 × 7 frame put a smooth grey pin in the centre pointing in. Put black pins either side pointing out.
+Вставьте синий штифт коротким концом вперёд.
 
-**NB** · Bygg skulderdelen for seg. I hver langside av 5 × 7-rammen setter du en glatt grå pinne innover i midten. Sett svarte pinner utover på hver side.
+Stecke den blauen Stift mit dem kurzen Ende zuerst ein.
 
-**RU** · Соберите плечевой узел отдельно. В центр каждой длинной стороны рамы 5 × 7 вставьте внутрь гладкий серый штифт. В соседние отверстия вставьте чёрные штифты наружу.
+![77](../../../../../robots/east3r-bunny/guide/77.webp)
 
-**DE** · Baue die Schulter separat. Setze mittig in jede lange Seite des 5 × 7-Rahmens einen glatten grauen Stift nach innen. Die beiden schwarzen Stifte daneben zeigen nach außen.
+### 78
 
-1 × `64179` · 2 × `3673` · 4 × `2780`
+Press the red block onto the pin. Line it up with the short beam.
 
-![EAST3R BUNNY · 63](steps/east3r-bunny-reference-63.png)
+Trykk den røde klossen på pinnen. Rett den inn etter den korte bjelken.
 
-[EAST3R BUNNY · 85](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/85.webp) · [PDF 85](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=85)
+Наденьте красный блок на штифт вдоль короткой балки.
 
-## 64 / 99
+Drücke den roten Verbinder auf den Stift. Richte ihn am kurzen Balken aus.
 
-**EN** · For the first inner paw rail put a long blue pin through hole 5 of a black 9L. Set black pins in holes 8 and 9 on the same side as the long blue end.
+![78](../../../../../robots/east3r-bunny/guide/78.webp)
 
-**NB** · På første indre potebjelke setter du en lang blå pinne i hull 5 i en svart 9L. Sett svarte pinner i hull 8 og 9 på samme side som den lange blå enden.
+![78](../../../../../robots/east3r-bunny/guide/78-d.webp)
 
-**RU** · Для первой внутренней балки лапы вставьте длинный синий штифт в отверстие 5 чёрной балки 9L. В отверстия 8 и 9 вставьте чёрные штифты со стороны длинного синего конца.
+### 79
 
-**DE** · Stecke beim ersten inneren Pfotenbalken einen langen blauen Stift in Loch 5 des schwarzen 9L-Balkens. Setze schwarze Stifte in Loch 8 und 9 auf der Seite des langen blauen Endes.
+Push the long end in first, up to the collar.
 
-1 × `40490` · 1 × `6558` · 2 × `2780`
+Skyv den lange enden inn først, helt til ringen.
 
-![EAST3R BUNNY · 64](steps/east3r-bunny-reference-64.png)
+Вставьте длинный конец до упора в буртик.
 
-[EAST3R BUNNY · 102](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/102.webp) · [PDF 102](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=102)
+Schiebe das lange Ende zuerst bis zum Ring hinein.
 
-## 65 / 99
+![79](../../../../../robots/east3r-bunny/guide/79.webp)
 
-**EN** · Fit the 5L beam on those pins. Inside the frame, press the free end of the 9L onto the first grey pin. Keep the 5L outside the 9L.
+![79](../../../../../robots/east3r-bunny/guide/79-d.webp)
 
-**NB** · Sett 5L-bjelken på pinnene. Trykk den frie 9L-enden på den første grå pinnen inne i rammen. Hold 5L utenfor 9L.
+### 80
 
-**RU** · Наденьте балку 5L на штифты. Внутри рамы наденьте свободный конец балки 9L на первый серый штифт. Балка 5L остаётся снаружи от балки 9L.
+Press in the black pins.
 
-**DE** · Setze den 5L-Balken auf die Stifte. Drücke das freie Ende des 9L-Balkens innen auf den ersten grauen Stift. Der 5L-Balken liegt außen am 9L-Balken.
+Trykk inn de svarte pinnene.
 
-1 × `32316`
+Вставьте чёрные штифты.
 
-![EAST3R BUNNY · 65](steps/east3r-bunny-reference-65.png)
+Drücke die schwarzen Stifte ein.
 
-[EAST3R BUNNY · 104](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/104.webp) · [PDF 104](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=104)
+![80](../../../../../robots/east3r-bunny/guide/80.webp)
 
-## 66 / 99
+### 81
 
-**EN** · Start the other 9L with a blue pin at hole 5, long end out. Leave holes 8 and 9 free on this side.
+Press the beam onto the pins.
 
-**NB** · Begynn på den andre 9L med en blå pinne i hull 5, lang ende ut. La hull 8 og 9 være ledige på denne siden.
+Trykk bjelken på pinnene.
 
-**RU** · Во вторую балку 9L вставьте синий штифт в отверстие 5 длинным концом наружу. На этой стороне оставьте отверстия 8 и 9 свободными.
+Наденьте балку на штифты.
 
-**DE** · Setze beim zweiten 9L-Balken einen blauen Stift in Loch 5, langes Ende nach außen. Lass auf dieser Seite Loch 8 und 9 frei.
+Drücke den Balken auf die Stifte.
 
-1 × `40490` · 1 × `6558`
+![81](../../../../../robots/east3r-bunny/guide/81.webp)
 
-![EAST3R BUNNY · 66](steps/east3r-bunny-reference-66.png)
+### 82
 
-[EAST3R BUNNY · 107](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/107.webp) · [PDF 107](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=107)
+Press the smaller L onto the blue pin. Match the corners.
 
-## 67 / 99
+Trykk den lille L-en på den blå pinnen. Legg hjørnene over hverandre.
 
-**EN** · Fit the 5L over the blue pin and seat the 9L inside the frame on the other grey pin. Keep both rails parallel.
+Наденьте малый уголок на синий штифт. Совместите углы.
 
-**NB** · Tre 5L på den blå pinnen og sett 9L på den andre grå pinnen inne i rammen. Hold bjelkene parallelle.
+Drücke den kleinen Winkel auf den blauen Stift. Lege die Ecken aufeinander.
 
-**RU** · Наденьте балку 5L на синий штифт, а балку 9L на второй серый штифт внутри рамы. Держите балки параллельно.
+![82](../../../../../robots/east3r-bunny/guide/82.webp)
 
-**DE** · Setze den 5L-Balken auf den blauen Stift und den 9L-Balken innen auf den anderen grauen Stift. Halte die Balken parallel.
+### 83
 
-1 × `32316`
+Push the long end in first, up to the collar.
 
-![EAST3R BUNNY · 67](steps/east3r-bunny-reference-67.png)
+Skyv den lange enden inn først, helt til ringen.
 
-[EAST3R BUNNY · 109](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/109.webp) · [PDF 109](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=109)
+Вставьте длинный конец до упора в буртик.
 
-## 68 / 99
+Schiebe das lange Ende zuerst bis zum Ring hinein.
 
-**EN** · Hold the frame under the motors. Put a grey pin outwards in the first bent side beam, in the hole between the two frame pins. Press the beam over both black pins and the low blue bracket pin.
+![83](../../../../../robots/east3r-bunny/guide/83.webp)
 
-**NB** · Hold rammen under motorene. Sett en grå pinne utover i den første vinkelbjelken mellom de to rammepinnene. Trykk bjelken på de svarte pinnene og den nedre blå pinnen på motorfestet.
+![83](../../../../../robots/east3r-bunny/guide/83-d.webp)
 
-**RU** · Удерживайте раму под моторами. Вставьте серый штифт наружу в боковую балку между двумя штифтами рамы. Наденьте балку на оба чёрных и нижний синий штифт опоры.
+### 84
 
-**DE** · Halte den Rahmen unter den Motoren. Stecke einen grauen Stift nach außen ins Loch zwischen den Rahmenstiften am ersten Winkelbalken. Drücke den Balken auf die beiden schwarzen Stifte und den unteren blauen Stift der Stütze.
+Press the blue pin into the motor lug.
 
-1 × `32009` · 1 × `3673`
+Trykk den blå pinnen inn i motorfestet.
 
-![EAST3R BUNNY · 68](steps/east3r-bunny-reference-68.png)
+Вставьте синий штифт в ушко мотора.
 
-[EAST3R BUNNY · 83](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/83.webp) · [PDF 83](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=83)
+Drücke den blauen Stift in die Motorlasche.
 
-## 69 / 99
+![84](../../../../../robots/east3r-bunny/guide/84.webp)
 
-**EN** · Close the other side in the same way. Its grey pin faces out, exactly opposite the inward pin in the frame.
+![84](../../../../../robots/east3r-bunny/guide/84-d.webp)
 
-**NB** · Lukk den andre siden på samme måte. La den grå pinnen peke ut rett overfor pinnen som peker inn i rammen.
+### 85
 
-**RU** · Так же закройте другую сторону. Серый штифт смотрит наружу точно напротив внутреннего штифта рамы.
+Slide a black 13L rail between the lugs of a large motor. Align its first three holes with the lug holes. The red hub stays on the motor.
 
-**DE** · Schließe die andere Seite ebenso. Der graue Stift zeigt nach außen, genau gegenüber dem nach innen gerichteten Rahmenstift.
+Skyv en svart 13L-bjelke mellom festene på en stor motor. Rett inn de tre første hullene etter festehullene. Det røde navet blir på motoren.
 
-1 × `32009` · 1 × `3673`
+Заведите чёрную балку 13L между ушками большого мотора. Совместите первые три отверстия с отверстиями ушек. Красную ступицу оставьте на моторе.
 
-![EAST3R BUNNY · 69](steps/east3r-bunny-reference-69.png)
+Schiebe einen schwarzen 13L-Balken zwischen die Laschen eines großen Motors. Richte die ersten drei Löcher an den Laschen aus. Die rote Nabe bleibt am Motor.
 
-[EAST3R BUNNY · 89](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/89.webp) · [PDF 89](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=89)
+![85](../../../../../robots/east3r-bunny/guide/85.webp)
 
-## 70 / 99
+### 86
 
-**EN** · Fit two black pins to each grey shoulder block, one in the middle hole and one beside it. Make a mirror pair.
+Push two red bush pins from inside through the lug and into rail holes 1 and 3. Seat both bushes against the lug.
 
-**NB** · Sett to svarte pinner i hver grå skulderkloss, én i midthullet og én i nabohullet. Speilvend paret.
+Skyv to røde pinner med bøssing innenfra gjennom festet og inn i hull 1 og 3 i bjelken. Trykk begge bøssingene inntil festet.
 
-**RU** · Вставьте по два чёрных штифта в каждый серый плечевой блок, в среднее и соседнее отверстия. Соберите зеркальную пару.
+Изнутри проведите два красных штифта со втулкой через ушко в отверстия 1 и 3 балки. Прижмите втулки к ушку.
 
-**DE** · Setze in jeden grauen Schulterblock zwei schwarze Stifte, einen ins mittlere Loch und einen daneben. Baue ein spiegelbildliches Paar.
+Drücke zwei rote Buchsenstifte von innen durch die Lasche in Loch 1 und 3 des Balkens. Beide Buchsen liegen an der Lasche.
 
-2 × `63869` · 4 × `2780`
+![86](../../../../../robots/east3r-bunny/guide/86.webp)
 
-![EAST3R BUNNY · 70](steps/east3r-bunny-reference-70.png)
+![86](../../../../../robots/east3r-bunny/guide/86-d.webp)
 
-[EAST3R BUNNY · 79](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/79.webp) · [PDF 79](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=79)
+### 87
 
-## 71 / 99
+Put a black pin five holes from the free end, counting the end as 1.
 
-**EN** · Pin the blocks to the lower motor lugs. Fit both short red axles through the blocks. Leave the ends facing the space between the motors.
+Sett en svart pinne i femte hull fra den frie enden.
 
-**NB** · Fest klossene i de nedre motorfestene. Før de korte røde akslene gjennom klossene. La endene peke inn mellom motorene.
+Вставьте чёрный штифт в пятое отверстие от свободного конца, считая крайнее первым.
 
-**RU** · Закрепите блоки на нижних ушках моторов. Вставьте короткие красные оси в блоки, направив концы в промежуток между моторами.
+Setze einen schwarzen Stift in das fünfte Loch vom freien Ende.
 
-**DE** · Drücke die Blöcke auf die unteren Motorlaschen. Stecke die kurzen roten Achsen durch die Blöcke. Die freien Enden zeigen zwischen die Motoren.
+![87](../../../../../robots/east3r-bunny/guide/87.webp)
 
-2 × `32062`
+### 88
 
-![EAST3R BUNNY · 71](steps/east3r-bunny-reference-71.png)
+Push one 5L axle into each red socket.
 
-[EAST3R BUNNY · 80](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/80.webp) · [PDF 80](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=80)
+Skyv en 5L-aksel inn i hver røde hylse.
 
-## 72 / 99
+Вставьте по оси 5L в каждую красную втулку.
 
-**EN** · Put black pins in holes 2 and 7 of the straight section, counting from its end. Leave them pointing out.
+Stecke in jede rote Buchse eine 5L-Achse.
 
-**NB** · Sett svarte pinner i hull 2 og 7 på den rette delen, regnet fra enden. La dem peke ut.
+![88](../../../../../robots/east3r-bunny/guide/88.webp)
 
-**RU** · Вставьте чёрные штифты наружу в отверстия 2 и 7 прямого участка, считая с его конца.
+![88](../../../../../robots/east3r-bunny/guide/88-d.webp)
 
-**DE** · Zähle vom geraden Ende aus. Stecke schwarze Stifte in Loch 2 und 7. Sie zeigen nach außen.
+### 89
 
-1 × `32271` · 2 × `2780`
+Centre the red block on the axle nearest the hub. Turn the round hole upwards.
 
-![EAST3R BUNNY · 72](steps/east3r-bunny-reference-72.png)
+Midtstill den røde klossen på akselen nærmest navet. Vend rundhullet opp.
 
-[EAST3R BUNNY · 102](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/102.webp) · [PDF 102](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=102)
+Поместите красный блок в центр ближней к ступице оси. Поверните круглое отверстие вверх.
 
-## 73 / 99
+Schiebe den roten Verbinder in die Mitte der Achse an der Nabe. Drehe das Rundloch nach oben.
 
-**EN** · Centre a grey 3L axle through the bent tip. Press a white tooth onto each end. The points extend forward together.
+![89](../../../../../robots/east3r-bunny/guide/89.webp)
 
-**NB** · Sentrer en grå 3L-aksel i den bøyde spissen. Sett en hvit tann i hver ende. La begge spissene peke fremover.
+![89](../../../../../robots/east3r-bunny/guide/89-d.webp)
 
-**RU** · Отцентрируйте серую ось 3L на загнутом конце. Наденьте на каждый конец по белому зубцу. Оба острия направьте вперёд.
+### 90
 
-**DE** · Zentriere eine graue 3L-Achse im abgewinkelten Ende. Stecke beidseits einen weißen Zahn auf. Beide Spitzen zeigen nach vorn.
+Insert the long end of a 5.5L stop axle through hole 2 of a red 11L beam from outside. Seat the collar in the recess.
 
-1 × `4519` · 2 × `41669`
+Før den lange enden av en 5,5L-stoppaksel utenfra gjennom hull 2 i en rød 11L-bjelke. Sett kragen i fordypningen.
 
-![EAST3R BUNNY · 73](steps/east3r-bunny-reference-73.png)
+Снаружи вставьте длинный конец оси 5,5L с упором во второе отверстие красной балки 11L. Посадите упор в углубление.
 
-[EAST3R BUNNY · 103](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/103.webp) · [PDF 103](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=103)
+Schiebe das lange Ende einer 5,5L-Anschlagachse von außen durch Loch 2 eines roten 11L-Balkens. Setze den Kragen in die Vertiefung.
 
-## 74 / 99
+![90](../../../../../robots/east3r-bunny/guide/90.webp)
 
-**EN** · Fit the outer 9L with one hole above the bent arm. Seat that hole on the grey pin and the arm on the blue pin from the 5L.
+![90](../../../../../robots/east3r-bunny/guide/90-d.webp)
 
-**NB** · Sett på ytre 9L med ett hull over vinkelarmen. Fest hullet på den grå pinnen og armen på den blå pinnen fra 5L.
+### 91
 
-**RU** · Установите наружную балку 9L с одним отверстием выше рычага. Наденьте его на серый штифт, а рычаг на синий штифт балки 5L.
+Push the long end in first, up to the collar.
 
-**DE** · Setze den äußeren 9L-Balken ein Loch höher als den Winkelarm. Stecke dieses Loch auf den grauen Stift und den Arm auf den blauen Stift des 5L-Balkens.
+Skyv den lange enden inn først, helt til ringen.
 
-1 × `40490`
+Вставьте длинный конец до упора в буртик.
 
-![EAST3R BUNNY · 74](steps/east3r-bunny-reference-74.png)
+Schiebe das lange Ende zuerst bis zum Ring hinein.
 
-[EAST3R BUNNY · 105](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/105.webp) · [PDF 105](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=105)
+![91](../../../../../robots/east3r-bunny/guide/91.webp)
 
-## 75 / 99
+![91](../../../../../robots/east3r-bunny/guide/91-d.webp)
 
-**EN** · Here the black pins go in holes 2 and 5 from the straight end. Push the long end of a blue pin into hole 7 from outside.
+### 92
 
-**NB** · Her går de svarte pinnene i hull 2 og 5 fra den rette enden. Skyv den lange enden av en blå pinne inn i hull 7 utenfra.
+Press in the black pins.
 
-**RU** · Здесь чёрные штифты ставят в отверстия 2 и 5 от прямого конца. Снаружи вставьте длинный конец синего штифта в отверстие 7.
+Trykk inn de svarte pinnene.
 
-**DE** · Hier kommen die schwarzen Stifte in Loch 2 und 5 ab dem geraden Ende. Schiebe das lange Ende eines blauen Stifts von außen in Loch 7.
+Вставьте чёрные штифты.
 
-1 × `32271` · 2 × `2780` · 1 × `6558`
+Drücke die schwarzen Stifte ein.
 
-![EAST3R BUNNY · 75](steps/east3r-bunny-reference-75.png)
+![92](../../../../../robots/east3r-bunny/guide/92.webp)
 
-[EAST3R BUNNY · 107](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/107.webp) · [PDF 107](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=107)
+### 93
 
-## 76 / 99
+Press the red block onto both pins.
 
-**EN** · Centre a grey 3L axle through the bent tip. Press a white tooth onto each end. The points extend forward together.
+Trykk den røde klossen på begge pinnene.
 
-**NB** · Sentrer en grå 3L-aksel i den bøyde spissen. Sett en hvit tann i hver ende. La begge spissene peke fremover.
+Наденьте красный блок на оба штифта.
 
-**RU** · Отцентрируйте серую ось 3L на загнутом конце. Наденьте на каждый конец по белому зубцу. Оба острия направьте вперёд.
+Drücke den roten Verbinder auf beide Stifte.
 
-**DE** · Zentriere eine graue 3L-Achse im abgewinkelten Ende. Stecke beidseits einen weißen Zahn auf. Beide Spitzen zeigen nach vorn.
+![93](../../../../../robots/east3r-bunny/guide/93.webp)
 
-1 × `4519` · 2 × `41669`
+### 94
 
-![EAST3R BUNNY · 76](steps/east3r-bunny-reference-76.png)
+Align the hub with the axle. Press the two pins into the motor.
 
-[EAST3R BUNNY · 108](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/108.webp) · [PDF 108](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=108)
+Rett inn navet mot akselen. Trykk de to pinnene inn i motoren.
 
-## 77 / 99
+Совместите ступицу с осью. Вставьте оба штифта в мотор.
 
-**EN** · Fit the outer 9L one hole higher. Align its top hole with the grey pin, the two blue ends with the opposite layers. Press together.
+Richte die Nabe an der Achse aus. Drücke beide Stifte in den Motor.
 
-**NB** · Sett den ytre 9L ett hull høyere. Rett topphullet mot den grå pinnen og de to blå endene mot motsatte lag. Trykk sammen.
+![94](../../../../../robots/east3r-bunny/guide/94.webp)
 
-**RU** · Поставьте наружную балку 9L на одно отверстие выше. Совместите верхнее отверстие с серым штифтом, а оба синих конца с ответными слоями. Прижмите.
+![94](../../../../../robots/east3r-bunny/guide/94-d.webp)
 
-**DE** · Setze den äußeren 9L-Balken ein Loch höher. Richte das obere Loch am grauen Stift und die beiden blauen Enden an den gegenüberliegenden Lagen aus. Drücke alles zusammen.
+### 95
 
-1 × `40490`
+Slide the short arm onto the axle. Turn the hub by hand to match the picture.
 
-![EAST3R BUNNY · 77](steps/east3r-bunny-reference-77.png)
+Skyv den korte armen på akselen. Drei navet for hånd som vist.
 
-[EAST3R BUNNY · 110](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/110.webp) · [PDF 110](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=110)
+Наденьте короткое плечо на ось. Поверните ступицу рукой как на рисунке.
 
-## 78 / 99
+Schiebe den kurzen Arm auf die Achse. Drehe die Nabe von Hand wie gezeigt.
 
-**EN** · Start a hind foot. Join two 9L beams with black pins in holes 2 and 4 from the heel. Keep holes 1 and 3 open.
+![95](../../../../../robots/east3r-bunny/guide/95.webp)
 
-**NB** · Begynn på en bakfot. Koble to 9L-bjelker med svarte pinner i hull 2 og 4 fra hælen. La hull 1 og 3 stå åpne.
+![95](../../../../../robots/east3r-bunny/guide/95-d.webp)
 
-**RU** · Начните заднюю лапу. Соедините две балки 9L чёрными штифтами через отверстия 2 и 4 от пятки. Оставьте отверстия 1 и 3 свободными.
+### 96
 
-**DE** · Beginne einen Hinterfuß. Verbinde zwei 9L-Balken mit schwarzen Stiften in Loch 2 und 4 ab der Ferse. Lass Loch 1 und 3 frei.
+Line up the long rail with the blue pin. Press the black pin into the bracket.
 
-2 × `40490` · 2 × `2780`
+Rett inn den lange bjelken mot den blå pinnen. Trykk den svarte pinnen inn i festet.
 
-![EAST3R BUNNY · 78](steps/east3r-bunny-reference-78.png)
+Совместите длинную балку с синим штифтом. Вставьте чёрный штифт в опору.
 
-[EAST3R BUNNY · 92](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/92.webp) · [PDF 92](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=92)
+Richte den langen Balken am blauen Stift aus. Drücke den schwarzen Stift in die Stütze.
 
-## 79 / 99
+![96](../../../../../robots/east3r-bunny/guide/96.webp)
 
-**EN** · Clip a grey four-pin block onto each side of the heel through holes 1 and 3. Leave four ends exposed.
+### 97
 
-**NB** · Fest en grå firepinners kloss på hver side av hælen i hull 1 og 3. La fire ender stikke ut.
+Push the tan axle through the end of the long rail into the small L. Stop at the stud.
 
-**RU** · Наденьте с обеих сторон пятки серые блоки с четырьмя штифтами на отверстия 1 и 3. Снаружи остаются четыре конца.
+Skyv den lysebrune akselen gjennom enden av bjelken og inn i den lille L-en. Stopp ved knotten.
 
-**DE** · Drücke auf beiden Seiten je einen grauen Vierstiftblock in Loch 1 und 3 der Ferse. Vier Enden stehen vor.
+Проденьте бежевую ось через конец длинной балки в малый уголок до выступа.
 
-2 × `48989`
+Schiebe die beige Achse durch das Ende des langen Balkens in den kleinen Winkel. Schiebe sie bis zur Noppe ein.
 
-![EAST3R BUNNY · 79](steps/east3r-bunny-reference-79.png)
+![97](../../../../../robots/east3r-bunny/guide/97.webp)
 
-[EAST3R BUNNY · 93](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/93.webp) · [PDF 93](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=93)
+![97](../../../../../robots/east3r-bunny/guide/97-d.webp)
 
-## 80 / 99
+### 98
 
-**EN** · Pass a grey 5L axle through hole 8 and add one white claw on each side. Point both tips forward, slightly raised.
+Slide a black 13L rail between the lugs of a large motor. Align its first three holes with the lug holes. The red hub stays on the motor.
 
-**NB** · Før en grå 5L-aksel gjennom hull 8 og sett en hvit klo på hver side. La begge spissene peke frem og litt opp.
+Skyv en svart 13L-bjelke mellom festene på en stor motor. Rett inn de tre første hullene etter festehullene. Det røde navet blir på motoren.
 
-**RU** · Проведите серую ось 5L через отверстие 8. Наденьте по белому когтю с каждой стороны. Кончики смотрят вперёд и немного вверх.
+Заведите чёрную балку 13L между ушками большого мотора. Совместите первые три отверстия с отверстиями ушек. Красную ступицу оставьте на моторе.
 
-**DE** · Stecke eine graue 5L-Achse durch Loch 8. Setze beidseits eine weiße Kralle auf. Beide Spitzen zeigen leicht nach oben und nach vorn.
+Schiebe einen schwarzen 13L-Balken zwischen die Laschen eines großen Motors. Richte die ersten drei Löcher an den Laschen aus. Die rote Nabe bleibt am Motor.
 
-1 × `32073` · 2 × `98347`
+![98](../../../../../robots/east3r-bunny/guide/98.webp)
 
-![EAST3R BUNNY · 80](steps/east3r-bunny-reference-80.png)
+### 99
 
-[EAST3R BUNNY · 94](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/94.webp) · [PDF 94](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=94)
+Push two red bush pins from inside through the lug and into rail holes 1 and 3. Seat both bushes against the lug.
 
-## 81 / 99
+Skyv to røde pinner med bøssing innenfra gjennom festet og inn i hull 1 og 3 i bjelken. Trykk begge bøssingene inntil festet.
 
-**EN** · Cap the axle ends with red bushes. Push the inner grey block into holes 2 and 4 from the straight end of the motor arm. The heel points back.
+Изнутри проведите два красных штифта со втулкой через ушко в отверстия 1 и 3 балки. Прижмите втулки к ушку.
 
-**NB** · Lås akselen med røde bøssinger. Trykk den indre grå klossen inn i hull 2 og 4 fra den rette enden av motorarmen. Hælen peker bakover.
+Drücke zwei rote Buchsenstifte von innen durch die Lasche in Loch 1 und 3 des Balkens. Beide Buchsen liegen an der Lasche.
 
-**RU** · Закрепите ось красными втулками. Вставьте внутренний серый блок в отверстия 2 и 4 от прямого конца моторного рычага. Пятка смотрит назад.
+![99](../../../../../robots/east3r-bunny/guide/99.webp)
 
-**DE** · Sichere die Achse mit roten Buchsen. Drücke den inneren grauen Block in Loch 2 und 4 ab dem geraden Ende des Motorarms. Die Ferse zeigt nach hinten.
+![99](../../../../../robots/east3r-bunny/guide/99-d.webp)
 
-2 × `3713`
+### 100
 
-![EAST3R BUNNY · 81](steps/east3r-bunny-reference-81.png)
+On this side use hole 4 from the free end for the black pin.
 
-[EAST3R BUNNY · 95](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/95.webp) · [PDF 95](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=95)
+På denne siden bruker du hull 4 fra den frie enden til den svarte pinnen.
 
-## 82 / 99
+С этой стороны вставьте чёрный штифт в четвёртое отверстие от свободного конца.
 
-**EN** · Join the long ends of the two bends with the tan studded axle, stud outside. Fit a black pin one hole before the bend of the lower arm.
+Setze auf dieser Seite den schwarzen Stift ins vierte Loch vom freien Ende.
 
-**NB** · Koble de lange endene av vinkelbjelkene med den beige akselen med knott, knotten utover. Sett en svart pinne ett hull før knekken på den nedre armen.
+![100](../../../../../robots/east3r-bunny/guide/100.webp)
 
-**RU** · Соедините длинные концы двух рычагов бежевой осью, шип наружу. Вставьте чёрный штифт за одно отверстие до сгиба нижнего рычага.
+### 101
 
-**DE** · Verbinde die langen Winkelenden mit der beigen Noppenachse. Die Noppe zeigt nach außen. Setze einen schwarzen Stift ein Loch vor dem Knick des unteren Arms ein.
+Insert the long end of a 5.5L stop axle through hole 2 of a red 11L beam from outside. Seat the collar in the recess.
 
-1 × `32271` · 1 × `2780` · 1 × `32009` · 1 × `6587`
+Før den lange enden av en 5,5L-stoppaksel utenfra gjennom hull 2 i en rød 11L-bjelke. Sett kragen i fordypningen.
 
-![EAST3R BUNNY · 82](steps/east3r-bunny-reference-82.png)
+Снаружи вставьте длинный конец оси 5,5L с упором во второе отверстие красной балки 11L. Посадите упор в углубление.
 
-[EAST3R BUNNY · 91](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/91.webp) · [PDF 91](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=91)
+Schiebe das lange Ende einer 5,5L-Anschlagachse von außen durch Loch 2 eines roten 11L-Balkens. Setze den Kragen in die Vertiefung.
 
-## 83 / 99
+![101](../../../../../robots/east3r-bunny/guide/101.webp)
 
-**EN** · Push the cross ends of two blue axle pins into both ends of the upper bent link. The round ends point towards the inside.
+![101](../../../../../robots/east3r-bunny/guide/101-d.webp)
 
-**NB** · Trykk kryssendene på to blå akselpinner inn i endene av det øvre vinkelstaget. De runde endene peker innover.
+### 102
 
-**RU** · Вставьте крестовые концы двух синих штифтов в оба конца верхнего рычага. Круглые концы направлены внутрь.
+Push the long end in first, up to the collar.
 
-**DE** · Drücke die Kreuzenden zweier blauer Achsstifte in beide Enden des oberen Winkelarms. Die runden Enden zeigen nach innen.
+Skyv den lange enden inn først, helt til ringen.
 
-1 × `32271` · 2 × `43093`
+Вставьте длинный конец до упора в буртик.
 
-![EAST3R BUNNY · 83](steps/east3r-bunny-reference-83.png)
+Schiebe das lange Ende zuerst bis zum Ring hinein.
 
-[EAST3R BUNNY · 91](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/91.webp) · [PDF 91](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=91)
+![102](../../../../../robots/east3r-bunny/guide/102.webp)
 
-## 84 / 99
+![102](../../../../../robots/east3r-bunny/guide/102-d.webp)
 
-**EN** · Use the round hole next to the upper cross hole for the short tip of that link. Close the loop with a 7L beam on the blue and black pins. Press the lower arm onto the hub axle and both grey heel pins together.
+### 103
 
-**NB** · Sett den korte enden av staget i det runde hullet ved øvre krysshull. Lukk løkken med en 7L-bjelke på den blå og den svarte pinnen. Trykk den nedre armen på navakselen og begge grå hælpinnene samtidig.
+Press in the black pins.
 
-**RU** · Короткий конец рычага закрепите в круглом отверстии рядом с верхним крестовым. Замкните контур балкой 7L на синем и чёрном штифтах. Одновременно наденьте нижний рычаг на ось ступицы и оба серых штифта пятки.
+Trykk inn de svarte pinnene.
 
-**DE** · Stecke das kurze Armende ins Rundloch neben dem oberen Kreuzloch. Schließe den Ring mit einem 7L-Balken auf dem blauen und schwarzen Stift. Drücke den unteren Arm zugleich auf die Nabenachse und die beiden grauen Fersenstifte.
+Вставьте чёрные штифты.
 
-1 × `32524`
+Drücke die schwarzen Stifte ein.
 
-![EAST3R BUNNY · 84](steps/east3r-bunny-reference-84.png)
+![103](../../../../../robots/east3r-bunny/guide/103.webp)
 
-[EAST3R BUNNY · 92](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/92.webp) · [PDF 92](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=92)
+### 104
 
-## 85 / 99
+Press the red block onto both pins.
 
-**EN** · Start a hind foot. Join two 9L beams with black pins in holes 2 and 4 from the heel. Keep holes 1 and 3 open.
+Trykk den røde klossen på begge pinnene.
 
-**NB** · Begynn på en bakfot. Koble to 9L-bjelker med svarte pinner i hull 2 og 4 fra hælen. La hull 1 og 3 stå åpne.
+Наденьте красный блок на оба штифта.
 
-**RU** · Начните заднюю лапу. Соедините две балки 9L чёрными штифтами через отверстия 2 и 4 от пятки. Оставьте отверстия 1 и 3 свободными.
+Drücke den roten Verbinder auf beide Stifte.
 
-**DE** · Beginne einen Hinterfuß. Verbinde zwei 9L-Balken mit schwarzen Stiften in Loch 2 und 4 ab der Ferse. Lass Loch 1 und 3 frei.
+![104](../../../../../robots/east3r-bunny/guide/104.webp)
 
-2 × `40490` · 2 × `2780`
+### 105
 
-![EAST3R BUNNY · 85](steps/east3r-bunny-reference-85.png)
+Align the hub with the axle. Press the two pins into the motor.
 
-[EAST3R BUNNY · 97](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/97.webp) · [PDF 97](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=97)
+Rett inn navet mot akselen. Trykk de to pinnene inn i motoren.
 
-## 86 / 99
+Совместите ступицу с осью. Вставьте оба штифта в мотор.
 
-**EN** · Clip a grey four-pin block onto each side of the heel through holes 1 and 3. Leave four ends exposed.
+Richte die Nabe an der Achse aus. Drücke beide Stifte in den Motor.
 
-**NB** · Fest en grå firepinners kloss på hver side av hælen i hull 1 og 3. La fire ender stikke ut.
+![105](../../../../../robots/east3r-bunny/guide/105.webp)
 
-**RU** · Наденьте с обеих сторон пятки серые блоки с четырьмя штифтами на отверстия 1 и 3. Снаружи остаются четыре конца.
+![105](../../../../../robots/east3r-bunny/guide/105-d.webp)
 
-**DE** · Drücke auf beiden Seiten je einen grauen Vierstiftblock in Loch 1 und 3 der Ferse. Vier Enden stehen vor.
+### 106
 
-2 × `48989`
+Slide the short arm onto the axle. Turn the hub by hand to match the picture.
 
-![EAST3R BUNNY · 86](steps/east3r-bunny-reference-86.png)
+Skyv den korte armen på akselen. Drei navet for hånd som vist.
 
-[EAST3R BUNNY · 98](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/98.webp) · [PDF 98](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=98)
+Наденьте короткое плечо на ось. Поверните ступицу рукой как на рисунке.
 
-## 87 / 99
+Schiebe den kurzen Arm auf die Achse. Drehe die Nabe von Hand wie gezeigt.
 
-**EN** · Pass a grey 5L axle through hole 8 and add one white claw on each side. Point both tips forward, slightly raised.
+![106](../../../../../robots/east3r-bunny/guide/106.webp)
 
-**NB** · Før en grå 5L-aksel gjennom hull 8 og sett en hvit klo på hver side. La begge spissene peke frem og litt opp.
+![106](../../../../../robots/east3r-bunny/guide/106-d.webp)
 
-**RU** · Проведите серую ось 5L через отверстие 8. Наденьте по белому когтю с каждой стороны. Кончики смотрят вперёд и немного вверх.
+### 107
 
-**DE** · Stecke eine graue 5L-Achse durch Loch 8. Setze beidseits eine weiße Kralle auf. Beide Spitzen zeigen leicht nach oben und nach vorn.
+Slide the rail onto the blue pin. Seat the black pin in the bracket. Press both grey axles into the red sockets.
 
-1 × `32073` · 2 × `98347`
+Skyv bjelken på den blå pinnen. Trykk den svarte pinnen inn i festet. Trykk begge grå aksler inn i de røde hylsene.
 
-![EAST3R BUNNY · 87](steps/east3r-bunny-reference-87.png)
+Наденьте балку на синий штифт. Вставьте чёрный штифт в опору. Введите серые оси в красные втулки.
 
-[EAST3R BUNNY · 99](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/99.webp) · [PDF 99](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=99)
+Schiebe den Balken auf den blauen Stift. Drücke den schwarzen Stift in die Stütze. Drücke beide grauen Achsen in die roten Buchsen.
 
-## 88 / 99
+![107](../../../../../robots/east3r-bunny/guide/107.webp)
 
-**EN** · Cap the axle ends with red bushes. Push the inner grey block into holes 2 and 4 from the straight end of the motor arm. The heel points back.
+![107](../../../../../robots/east3r-bunny/guide/107-d.webp)
 
-**NB** · Lås akselen med røde bøssinger. Trykk den indre grå klossen inn i hull 2 og 4 fra den rette enden av motorarmen. Hælen peker bakover.
+### 108
 
-**RU** · Закрепите ось красными втулками. Вставьте внутренний серый блок в отверстия 2 и 4 от прямого конца моторного рычага. Пятка смотрит назад.
+Push the tan axle through the end of the long rail into the small L. Stop at the stud.
 
-**DE** · Sichere die Achse mit roten Buchsen. Drücke den inneren grauen Block in Loch 2 und 4 ab dem geraden Ende des Motorarms. Die Ferse zeigt nach hinten.
+Skyv den lysebrune akselen gjennom enden av bjelken og inn i den lille L-en. Stopp ved knotten.
 
-2 × `3713`
+Проденьте бежевую ось через конец длинной балки в малый уголок до выступа.
 
-![EAST3R BUNNY · 88](steps/east3r-bunny-reference-88.png)
+Schiebe die beige Achse durch das Ende des langen Balkens in den kleinen Winkel. Schiebe sie bis zur Noppe ein.
 
-[EAST3R BUNNY · 100](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/100.webp) · [PDF 100](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=100)
+![108](../../../../../robots/east3r-bunny/guide/108.webp)
 
-## 89 / 99
+![108](../../../../../robots/east3r-bunny/guide/108-d.webp)
 
-**EN** · Join the long ends of the two bends with the tan studded axle, stud outside. Fit a black pin one hole before the bend of the lower arm.
+### 109
 
-**NB** · Koble de lange endene av vinkelbjelkene med den beige akselen med knott, knotten utover. Sett en svart pinne ett hull før knekken på den nedre armen.
+Push the light grey pin into the marked hole.
 
-**RU** · Соедините длинные концы двух рычагов бежевой осью, шип наружу. Вставьте чёрный штифт за одно отверстие до сгиба нижнего рычага.
+Trykk den lysegrå pinnen inn i det merkede hullet.
 
-**DE** · Verbinde die langen Winkelenden mit der beigen Noppenachse. Die Noppe zeigt nach außen. Setze einen schwarzen Stift ein Loch vor dem Knick des unteren Arms ein.
+Вставьте светло-серый штифт в отмеченное отверстие.
 
-1 × `32271` · 1 × `2780` · 1 × `32009` · 1 × `6587`
+Drücke den hellgrauen Stift ins markierte Loch.
 
-![EAST3R BUNNY · 89](steps/east3r-bunny-reference-89.png)
+![109](../../../../../robots/east3r-bunny/guide/109.webp)
 
-[EAST3R BUNNY · 97](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/97.webp) · [PDF 97](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=97)
+### 110
 
-## 90 / 99
+Press the tip of the short arm onto the blue pin. Hold the long arm parallel to the motor.
 
-**EN** · Push the cross ends of two blue axle pins into both ends of the upper bent link. The round ends point towards the inside.
+Trykk spissen av den korte armen på den blå pinnen. Hold den lange armen langs motoren.
 
-**NB** · Trykk kryssendene på to blå akselpinner inn i endene av det øvre vinkelstaget. De runde endene peker innover.
+Наденьте конец короткого плеча на синий штифт. Держите длинное плечо вдоль мотора.
 
-**RU** · Вставьте крестовые концы двух синих штифтов в оба конца верхнего рычага. Круглые концы направлены внутрь.
+Drücke das Ende des kurzen Arms auf den blauen Stift. Halte den langen Arm parallel zum Motor.
 
-**DE** · Drücke die Kreuzenden zweier blauer Achsstifte in beide Enden des oberen Winkelarms. Die runden Enden zeigen nach innen.
+![110](../../../../../robots/east3r-bunny/guide/110.webp)
 
-1 × `32271` · 2 × `43093`
+### 111
 
-![EAST3R BUNNY · 90](steps/east3r-bunny-reference-90.png)
+Push the light grey pin into the marked hole.
 
-[EAST3R BUNNY · 97](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/97.webp) · [PDF 97](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=97)
+Trykk den lysegrå pinnen inn i det merkede hullet.
 
-## 91 / 99
+Вставьте светло-серый штифт в отмеченное отверстие.
 
-**EN** · Use the round hole next to the upper cross hole for the short tip of that link. Close the loop with a 7L beam on the blue and black pins. Press the lower arm onto the hub axle and both grey heel pins together.
+Drücke den hellgrauen Stift ins markierte Loch.
 
-**NB** · Sett den korte enden av staget i det runde hullet ved øvre krysshull. Lukk løkken med en 7L-bjelke på den blå og den svarte pinnen. Trykk den nedre armen på navakselen og begge grå hælpinnene samtidig.
+![111](../../../../../robots/east3r-bunny/guide/111.webp)
 
-**RU** · Короткий конец рычага закрепите в круглом отверстии рядом с верхним крестовым. Замкните контур балкой 7L на синем и чёрном штифтах. Одновременно наденьте нижний рычаг на ось ступицы и оба серых штифта пятки.
+### 112
 
-**DE** · Stecke das kurze Armende ins Rundloch neben dem oberen Kreuzloch. Schließe den Ring mit einem 7L-Balken auf dem blauen und schwarzen Stift. Drücke den unteren Arm zugleich auf die Nabenachse und die beiden grauen Fersenstifte.
+Press in the black pins.
 
-1 × `32524`
+Trykk inn de svarte pinnene.
 
-![EAST3R BUNNY · 91](steps/east3r-bunny-reference-91.png)
+Вставьте чёрные штифты.
 
-[EAST3R BUNNY · 98](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/98.webp) · [PDF 98](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=98)
+Drücke die schwarzen Stifte ein.
 
-## 92 / 99
+![112](../../../../../robots/east3r-bunny/guide/112.webp)
 
-**EN** · Build two mirror supports. Join each red block to the black 2L through the cross holes with a short red axle.
+### 113
 
-**NB** · Lag to speilvendte fester. Koble hver røde kloss til en svart 2L med en kort rød aksel i krysshullene.
+Push the short end of the blue pin in first.
 
-**RU** · Соберите две зеркальные опоры. Соедините красный блок с чёрной балкой 2L короткой красной осью через крестовые отверстия.
+Trykk inn den korte enden av den blå pinnen først.
 
-**DE** · Baue zwei spiegelbildliche Stützen. Verbinde jeden roten Block durch die Kreuzlöcher mit einer kurzen roten Achse mit dem schwarzen 2L-Balken.
+Вставьте синий штифт коротким концом вперёд.
 
-2 × `42003` · 2 × `60483` · 2 × `32062`
+Stecke den blauen Stift mit dem kurzen Ende zuerst ein.
 
-![EAST3R BUNNY · 92](steps/east3r-bunny-reference-92.png)
+![113](../../../../../robots/east3r-bunny/guide/113.webp)
 
-[EAST3R BUNNY · 114](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/114.webp) · [PDF 114](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=114)
+![113](../../../../../robots/east3r-bunny/guide/113-d.webp)
 
-## 93 / 99
+### 114
 
-**EN** · Pin the supports inside the black rails, in hole 4 from the motor end. Turn the red blocks forward and keep their round holes upright.
+Press in the black pins.
 
-**NB** · Fest støttene innenfor de svarte bjelkene i hull 4 fra motorenden. Vend de røde klossene frem med de runde hullene opp.
+Trykk inn de svarte pinnene.
 
-**RU** · Закрепите опоры изнутри чёрных балок в четвёртых отверстиях от моторов. Направьте красные блоки вперёд круглыми отверстиями вверх.
+Вставьте чёрные штифты.
 
-**DE** · Stecke die Stützen innen in Loch 4 der schwarzen Balken ab dem Motorende. Die roten Blöcke zeigen nach vorn, ihre Rundlöcher nach oben.
+Drücke die schwarzen Stifte ein.
 
-2 × `2780`
+![114](../../../../../robots/east3r-bunny/guide/114.webp)
 
-![EAST3R BUNNY · 93](steps/east3r-bunny-reference-93.png)
+### 115
 
-[EAST3R BUNNY · 115](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/115.webp) · [PDF 115](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=115)
+Press the end of the short beam onto the blue pin. Line up both beams.
 
-## 94 / 99
+Trykk enden av den korte bjelken på den blå pinnen. Legg bjelkene langs hverandre.
 
-**EN** · Push blue axle pins into the end holes of a 15L crossbar. The cross ends point down.
+Наденьте конец короткой балки на синий штифт. Выровняйте обе балки.
 
-**NB** · Sett blå akselpinner i endehullene i en 15L-tverrbjelke. Kryssendene peker ned.
+Drücke das Ende des kurzen Balkens auf den blauen Stift. Richte beide Balken gleich aus.
 
-**RU** · Вставьте синие штифты с осью в крайние отверстия поперечины 15L крестовыми концами вниз.
+![115](../../../../../robots/east3r-bunny/guide/115.webp)
 
-**DE** · Stecke blaue Achsstifte in die Endlöcher eines 15L-Querbalkens. Die Kreuzenden zeigen nach unten.
+![115](../../../../../robots/east3r-bunny/guide/115-d.webp)
 
-1 × `32278` · 2 × `43093`
+### 116
 
-![EAST3R BUNNY · 94](steps/east3r-bunny-reference-94.png)
+Press the grey pin into the frame from inside.
 
-[EAST3R BUNNY · 117](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/117.webp) · [PDF 117](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=117)
+Trykk den grå pinnen inn i rammen fra innsiden.
 
-## 95 / 99
+Вставьте серый штифт в раму изнутри.
 
-**EN** · Fit a black pin in the centre. Press all three ends down into the middle tab and the two red side blocks.
+Drücke den grauen Stift von innen in den Rahmen.
 
-**NB** · Sett en svart pinne i midten. Trykk alle tre endene ned i midtfestet og de røde sideklossene.
+![116](../../../../../robots/east3r-bunny/guide/116.webp)
 
-**RU** · Вставьте в центр чёрный штифт. Введите все три конца в центральный и два боковых красных блока.
+![116](../../../../../robots/east3r-bunny/guide/116-d.webp)
 
-**DE** · Setze mittig einen schwarzen Stift ein. Drücke alle drei Enden in den mittleren und die beiden seitlichen roten Verbinder.
+### 117
 
-1 × `2780`
+Slip the long beam into the frame. Press its end onto the grey pin.
 
-![EAST3R BUNNY · 95](steps/east3r-bunny-reference-95.png)
+Før den lange bjelken inn i rammen. Trykk enden på den grå pinnen.
 
-[EAST3R BUNNY · 118](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/118.webp) · [PDF 118](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=118)
+Заведите длинную балку в раму. Наденьте конец на серый штифт.
 
-## 96 / 99
+Führe den langen Balken in den Rahmen. Drücke das Ende auf den grauen Stift.
 
-**EN** · Count from the tail on a 15L rail. Put black pins up at holes 1 and 13 and down at holes 9, 14 and 15.
+![117](../../../../../robots/east3r-bunny/guide/117.webp)
 
-**NB** · Tell fra halen på en 15L-bjelke. Sett svarte pinner opp i hull 1 og 13 og ned i hull 9, 14 og 15.
+![117](../../../../../robots/east3r-bunny/guide/117-d.webp)
 
-**RU** · Считайте от хвоста по балке 15L. Вставьте чёрные штифты вверх в отверстия 1 и 13, вниз в 9, 14 и 15.
+### 118
 
-**DE** · Zähle am 15L-Balken vom Schwanz her. Setze schwarze Stifte nach oben in Loch 1 und 13 und nach unten in Loch 9, 14 und 15.
+Push the short end of the blue pin in first.
 
-1 × `32278` · 5 × `2780`
+Trykk inn den korte enden av den blå pinnen først.
 
-![EAST3R BUNNY · 96](steps/east3r-bunny-reference-96.png)
+Вставьте синий штифт коротким концом вперёд.
 
-[EAST3R BUNNY · 120](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/120.webp) · [PDF 120](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=120)
+Stecke den blauen Stift mit dem kurzen Ende zuerst ein.
 
-## 97 / 99
+![118](../../../../../robots/east3r-bunny/guide/118.webp)
 
-**EN** · On the second rail put pins up at 1 and 13 and down at 9 and 14.
+![118](../../../../../robots/east3r-bunny/guide/118-d.webp)
 
-**NB** · På den andre bjelken setter du pinner opp i 1 og 13 og ned i 9 og 14.
+### 119
 
-**RU** · На второй балке поставьте штифты вверх в 1 и 13, вниз в 9 и 14.
+Press the end of the short beam onto the blue pin. Line up both beams.
 
-**DE** · Setze beim zweiten Balken Stifte nach oben in Loch 1 und 13 und nach unten in Loch 9 und 14.
+Trykk enden av den korte bjelken på den blå pinnen. Legg bjelkene langs hverandre.
 
-1 × `32278` · 4 × `2780`
+Наденьте конец короткой балки на синий штифт. Выровняйте обе балки.
 
-![EAST3R BUNNY · 97](steps/east3r-bunny-reference-97.png)
+Drücke das Ende des kurzen Balkens auf den blauen Stift. Richte beide Balken gleich aus.
 
-[EAST3R BUNNY · 120](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/120.webp) · [PDF 120](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=120)
+![119](../../../../../robots/east3r-bunny/guide/119.webp)
 
-## 98 / 99
+![119](../../../../../robots/east3r-bunny/guide/119-d.webp)
 
-**EN** · Add the last pin to hole 15 of the second rail. Seat both rails on the crossbar and the two front supports. Check the four upright pins.
+### 120
 
-**NB** · Sett den siste pinnen i hull 15 på den andre bjelken. Fest begge på tverrbjelken og de to fremre støttene. Kontroller de fire pinnene oppover.
+Press the grey pin into the frame from inside.
 
-**RU** · Вставьте последний штифт в отверстие 15 второй балки. Установите обе балки на поперечину и две передние опоры. Проверьте четыре штифта сверху.
+Trykk den grå pinnen inn i rammen fra innsiden.
 
-**DE** · Setze den letzten Stift in Loch 15 des zweiten Balkens. Drücke beide Balken auf die Querstrebe und die vorderen Stützen. Prüfe die vier Stifte oben.
+Вставьте серый штифт в раму изнутри.
 
-1 × `2780`
+Drücke den grauen Stift von innen in den Rahmen.
 
-![EAST3R BUNNY · 98](steps/east3r-bunny-reference-98.png)
+![120](../../../../../robots/east3r-bunny/guide/120.webp)
 
-[EAST3R BUNNY · 121](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/121.webp) · [PDF 121](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=121)
+![120](../../../../../robots/east3r-bunny/guide/120-d.webp)
 
-## 99 / 99
+### 121
 
-**EN** · Fit the unpowered EV3 with the buttons towards the tail. Keep all cables off. Support the body and set both rear soles level. Never force the joints.
+Slip the long beam into the frame. Press its end onto the grey pin.
 
-**NB** · Sett på avslått EV3 med knappene mot halen. La kablene være frakoblet. Støtt kroppen og rett inn begge bakføttene vannrett. Ikke bruk makt.
+Før den lange bjelken inn i rammen. Trykk enden på den grå pinnen.
 
-**RU** · Установите выключенный блок EV3 кнопками к хвосту. Кабели оставьте отключёнными. Поддерживая корпус, выровняйте обе задние лапы горизонтально. Не применяйте силу.
+Заведите длинную балку в раму. Наденьте конец на серый штифт.
 
-**DE** · Setze den ausgeschalteten EV3 mit den Tasten zum Schwanz auf. Lass die Kabel abgesteckt. Stütze den Körper und richte beide Hinterfüße waagerecht aus. Wende keine Gewalt an.
+Führe den langen Balken in den Rahmen. Drücke das Ende auf den grauen Stift.
 
-1 × `95646`
+![121](../../../../../robots/east3r-bunny/guide/121.webp)
 
-![EAST3R BUNNY · 99](steps/east3r-bunny-reference-99.png)
+![121](../../../../../robots/east3r-bunny/guide/121-d.webp)
 
-[EAST3R BUNNY · 127](../../../../../studio/guides/lessons/ev3lessons/east3r-bunny/127.webp) · [PDF 127](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf#page=127)
+### 122
 
-© 2020 EV3Lessons.com · Ahmad Sahar, Tomafuwi Productions. Brick Studio · LDraw reconstruction and new instructions · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) · [Parts library](https://library.ldraw.org/).
+Press the two black pins of the frame into the bent beam.
+
+Trykk de to svarte pinnene på rammen inn i vinkelbjelken.
+
+Вставьте два чёрных штифта рамы в изогнутую балку.
+
+Drücke die beiden schwarzen Stifte des Rahmens in den Winkelbalken.
+
+![122](../../../../../robots/east3r-bunny/guide/122.webp)
+
+### 123
+
+Close the other side. Fit all three pins.
+
+Lukk den andre siden. Treff alle tre pinnene.
+
+Закройте вторую сторону. Совместите все три штифта.
+
+Schließe die andere Seite. Setze den Balken auf alle drei Stifte.
+
+![123](../../../../../robots/east3r-bunny/guide/123.webp)
+
+### 124
+
+Press in the black pins.
+
+Trykk inn de svarte pinnene.
+
+Вставьте чёрные штифты.
+
+Drücke die schwarzen Stifte ein.
+
+![124](../../../../../robots/east3r-bunny/guide/124.webp)
+
+### 125
+
+Press both pins into the grey motor lugs. The bent beam is hidden here.
+
+Trykk begge pinnene inn i de grå motorfestene. Vinkelbjelken er skjult her.
+
+Вставьте оба штифта в серые ушки мотора. Изогнутая балка здесь не показана.
+
+Drücke beide Stifte in die grauen Motorlaschen. Der Winkelbalken ist hier ausgeblendet.
+
+![125](../../../../../robots/east3r-bunny/guide/125.webp)
+
+### 126
+
+Push the axle through until both ends are flush.
+
+Skyv akselen inn til begge endene ligger i flukt.
+
+Вставьте ось заподлицо с обеих сторон.
+
+Schiebe die Achse ein, bis beide Enden bündig sind.
+
+![126](../../../../../robots/east3r-bunny/guide/126.webp)
+
+![126](../../../../../robots/east3r-bunny/guide/126-d.webp)
+
+### 127
+
+Press in the black pins.
+
+Trykk inn de svarte pinnene.
+
+Вставьте чёрные штифты.
+
+Drücke die schwarzen Stifte ein.
+
+![127](../../../../../robots/east3r-bunny/guide/127.webp)
+
+### 128
+
+Press both pins into the grey motor lugs. The bent beam is hidden here.
+
+Trykk begge pinnene inn i de grå motorfestene. Vinkelbjelken er skjult her.
+
+Вставьте оба штифта в серые ушки мотора. Изогнутая балка здесь не показана.
+
+Drücke beide Stifte in die grauen Motorlaschen. Der Winkelbalken ist hier ausgeblendet.
+
+![128](../../../../../robots/east3r-bunny/guide/128.webp)
+
+### 129
+
+Push the axle through until both ends are flush.
+
+Skyv akselen inn til begge endene ligger i flukt.
+
+Вставьте ось заподлицо с обеих сторон.
+
+Schiebe die Achse ein, bis beide Enden bündig sind.
+
+![129](../../../../../robots/east3r-bunny/guide/129.webp)
+
+![129](../../../../../robots/east3r-bunny/guide/129-d.webp)
+
+### 130
+
+Press in the black pins.
+
+Trykk inn de svarte pinnene.
+
+Вставьте чёрные штифты.
+
+Drücke die schwarzen Stifte ein.
+
+![130](../../../../../robots/east3r-bunny/guide/130.webp)
+
+### 131
+
+Centre the grey axle in the tip. Leave one stud on each side.
+
+Midtstill den grå akselen i spissen. La én knott stikke ut på hver side.
+
+Выровняйте серую ось на конце. Оставьте по одному делению с каждой стороны.
+
+Schiebe die graue Achse mittig in die Spitze. Lass auf jeder Seite eine Noppe überstehen.
+
+![131](../../../../../robots/east3r-bunny/guide/131.webp)
+
+![131](../../../../../robots/east3r-bunny/guide/131-d.webp)
+
+### 132
+
+Press a white toe onto each end of the axle.
+
+Trykk en hvit tå på hver ende av akselen.
+
+Наденьте по белому пальцу на каждый конец оси.
+
+Stecke auf jedes Achsende eine weiße Zehe.
+
+![132](../../../../../robots/east3r-bunny/guide/132.webp)
+
+![132](../../../../../robots/east3r-bunny/guide/132-d.webp)
+
+### 133
+
+Press the bent beam onto the blue pin. Point the toes forwards.
+
+Trykk vinkelbjelken på den blå pinnen. Vend tærne framover.
+
+Наденьте изогнутую балку на синий штифт. Направьте пальцы вперёд.
+
+Drücke den Winkelbalken auf den blauen Stift. Die Zehen zeigen nach vorn.
+
+![133](../../../../../robots/east3r-bunny/guide/133.webp)
+
+### 134
+
+Press the top hole onto the grey pin. Fit the other pins at the same time.
+
+Trykk det øverste hullet på den grå pinnen. Treff de andre pinnene samtidig.
+
+Наденьте верхнее отверстие на серый штифт. Одновременно вставьте остальные штифты.
+
+Drücke das oberste Loch auf den grauen Stift. Setze gleichzeitig die anderen Stifte ein.
+
+![134](../../../../../robots/east3r-bunny/guide/134.webp)
+
+### 135
+
+Press in the black pins.
+
+Trykk inn de svarte pinnene.
+
+Вставьте чёрные штифты.
+
+Drücke die schwarzen Stifte ein.
+
+![135](../../../../../robots/east3r-bunny/guide/135.webp)
+
+### 136
+
+Push the long end in first, up to the collar.
+
+Skyv den lange enden inn først, helt til ringen.
+
+Вставьте длинный конец до упора в буртик.
+
+Schiebe das lange Ende zuerst bis zum Ring hinein.
+
+![136](../../../../../robots/east3r-bunny/guide/136.webp)
+
+![136](../../../../../robots/east3r-bunny/guide/136-d.webp)
+
+### 137
+
+Centre the grey axle in the tip. Leave one stud on each side.
+
+Midtstill den grå akselen i spissen. La én knott stikke ut på hver side.
+
+Выровняйте серую ось на конце. Оставьте по одному делению с каждой стороны.
+
+Schiebe die graue Achse mittig in die Spitze. Lass auf jeder Seite eine Noppe überstehen.
+
+![137](../../../../../robots/east3r-bunny/guide/137.webp)
+
+![137](../../../../../robots/east3r-bunny/guide/137-d.webp)
+
+### 138
+
+Press a white toe onto each end of the axle.
+
+Trykk en hvit tå på hver ende av akselen.
+
+Наденьте по белому пальцу на каждый конец оси.
+
+Stecke auf jedes Achsende eine weiße Zehe.
+
+![138](../../../../../robots/east3r-bunny/guide/138.webp)
+
+![138](../../../../../robots/east3r-bunny/guide/138-d.webp)
+
+### 139
+
+Fit both blue pins at once. Point the toes forwards.
+
+Treff begge de blå pinnene samtidig. Vend tærne framover.
+
+Вставьте оба синих штифта одновременно. Направьте пальцы вперёд.
+
+Setze beide blauen Stifte gleichzeitig ein. Die Zehen zeigen nach vorn.
+
+![139](../../../../../robots/east3r-bunny/guide/139.webp)
+
+### 140
+
+Press the top hole onto the grey pin. Fit the other pins at the same time.
+
+Trykk det øverste hullet på den grå pinnen. Treff de andre pinnene samtidig.
+
+Наденьте верхнее отверстие на серый штифт. Одновременно вставьте остальные штифты.
+
+Drücke das oberste Loch auf den grauen Stift. Setze gleichzeitig die anderen Stifte ein.
+
+![140](../../../../../robots/east3r-bunny/guide/140.webp)
+
+### 141
+
+Press in the black pins.
+
+Trykk inn de svarte pinnene.
+
+Вставьте чёрные штифты.
+
+Drücke die schwarzen Stifte ein.
+
+![141](../../../../../robots/east3r-bunny/guide/141.webp)
+
+### 142
+
+Press the beam onto the pins.
+
+Trykk bjelken på pinnene.
+
+Наденьте балку на штифты.
+
+Drücke den Balken auf die Stifte.
+
+![142](../../../../../robots/east3r-bunny/guide/142.webp)
+
+### 143
+
+Press a grey block onto each side. Fit the pegs on either side of the first black pin.
+
+Trykk en grå kloss på hver side. Sett tappene på hver side av den første svarte pinnen.
+
+Установите серые блоки с обеих сторон. Вставьте выступы по обе стороны от первого чёрного штифта.
+
+Drücke auf jede Seite einen grauen Verbinder. Setze die Zapfen beidseits des ersten schwarzen Stifts ein.
+
+![143](../../../../../robots/east3r-bunny/guide/143.webp)
+
+### 144
+
+Centre the 5L axle in the second hole from the toe.
+
+Midtstill 5L-akselen i det andre hullet fra tåen.
+
+Выровняйте ось 5L во втором отверстии от носка.
+
+Schiebe die 5L-Achse mittig ins zweite Loch von der Zehe aus.
+
+![144](../../../../../robots/east3r-bunny/guide/144.webp)
+
+![144](../../../../../robots/east3r-bunny/guide/144-d.webp)
+
+### 145
+
+Slide a white claw onto each end. Point both tips down.
+
+Skyv en hvit klo på hver ende. Vend begge spissene ned.
+
+Наденьте белые когти на концы оси остриём вниз.
+
+Schiebe auf jedes Ende eine weiße Kralle. Beide Spitzen zeigen nach unten.
+
+![145](../../../../../robots/east3r-bunny/guide/145.webp)
+
+![145](../../../../../robots/east3r-bunny/guide/145-d.webp)
+
+### 146
+
+Slide the red bushes up to the claws. Check the claws can turn.
+
+Skyv de røde ringene inn mot klørne. Sjekk at klørne kan dreie.
+
+Подведите красные втулки к когтям. Проверьте, что когти поворачиваются.
+
+Schiebe die roten Buchsen an die Krallen. Prüfe, ob sich die Krallen drehen lassen.
+
+![146](../../../../../robots/east3r-bunny/guide/146.webp)
+
+![146](../../../../../robots/east3r-bunny/guide/146-d.webp)
+
+### 147
+
+Press the two grey pegs into the inner leg. Hold the foot steady.
+
+Trykk de to grå tappene inn i det innerste beinet. Hold foten i ro.
+
+Вставьте два серых выступа во внутреннюю часть ноги. Придерживайте стопу.
+
+Drücke die grauen Zapfen in den inneren Beinbalken. Halte den Fuß fest.
+
+![147](../../../../../robots/east3r-bunny/guide/147.webp)
+
+### 148
+
+Slide the tan axle into the end hole up to the stud.
+
+Skyv den lysebrune akselen inn i endehullet helt til knotten.
+
+Вставьте бежевую ось в крайнее отверстие до выступа.
+
+Schiebe die beige Achse bis zur Noppe ins Endloch.
+
+![148](../../../../../robots/east3r-bunny/guide/148.webp)
+
+![148](../../../../../robots/east3r-bunny/guide/148-d.webp)
+
+### 149
+
+Slide the end of the shorter beam onto the axle. Push the beams together.
+
+Skyv enden av den korte bjelken inn på akselen. Trykk bjelkene sammen.
+
+Наденьте конец короткой балки на ось. Прижмите балки друг к другу.
+
+Schiebe das Ende des kürzeren Balkens auf die Achse. Drücke die Balken zusammen.
+
+![149](../../../../../robots/east3r-bunny/guide/149.webp)
+
+![149](../../../../../robots/east3r-bunny/guide/149-d.webp)
+
+### 150
+
+Press in the black pin.
+
+Trykk inn den svarte pinnen.
+
+Вставьте чёрный штифт.
+
+Drücke den schwarzen Stift ein.
+
+![150](../../../../../robots/east3r-bunny/guide/150.webp)
+
+### 151
+
+Press the end hole onto the black pin.
+
+Trykk det ytterste hullet på den svarte pinnen.
+
+Наденьте балку крайним отверстием на чёрный штифт.
+
+Drücke das Endloch auf den schwarzen Stift.
+
+![151](../../../../../robots/east3r-bunny/guide/151.webp)
+
+### 152
+
+Push the cross ends into the cross holes.
+
+Skyv kryssendene inn i krysshullene.
+
+Вставьте крестообразные концы в крестовые отверстия.
+
+Drücke die Kreuzenden in die Kreuzlöcher.
+
+![152](../../../../../robots/east3r-bunny/guide/152.webp)
+
+### 153
+
+Turn the beams until both pins line up. Press the round ends into the holes.
+
+Drei bjelkene til begge pinnene passer. Trykk de runde endene inn i hullene.
+
+Поверните балки до совмещения отверстий. Вставьте круглые концы штифтов.
+
+Drehe die Balken, bis beide Stifte passen. Drücke die runden Enden in die Löcher.
+
+![153](../../../../../robots/east3r-bunny/guide/153.webp)
+
+### 154
+
+Slide the bend onto the motor axle. Click both pegs into the long arm.
+
+Tre knekken på motorakselen. Klikk begge tappene inn i den lange armen.
+
+Наденьте сгиб на ось мотора. Вставьте оба выступа в длинное плечо.
+
+Schiebe den Knick auf die Motorachse. Drücke beide Zapfen in den langen Arm.
+
+![154](../../../../../robots/east3r-bunny/guide/154.webp)
+
+![154](../../../../../robots/east3r-bunny/guide/154-d.webp)
+
+### 155
+
+Press in the black pins.
+
+Trykk inn de svarte pinnene.
+
+Вставьте чёрные штифты.
+
+Drücke die schwarzen Stifte ein.
+
+![155](../../../../../robots/east3r-bunny/guide/155.webp)
+
+### 156
+
+Press the beam onto the pins.
+
+Trykk bjelken på pinnene.
+
+Наденьте балку на штифты.
+
+Drücke den Balken auf die Stifte.
+
+![156](../../../../../robots/east3r-bunny/guide/156.webp)
+
+### 157
+
+Press a grey block onto each side. Fit the pegs on either side of the first black pin.
+
+Trykk en grå kloss på hver side. Sett tappene på hver side av den første svarte pinnen.
+
+Установите серые блоки с обеих сторон. Вставьте выступы по обе стороны от первого чёрного штифта.
+
+Drücke auf jede Seite einen grauen Verbinder. Setze die Zapfen beidseits des ersten schwarzen Stifts ein.
+
+![157](../../../../../robots/east3r-bunny/guide/157.webp)
+
+### 158
+
+Centre the 5L axle in the second hole from the toe.
+
+Midtstill 5L-akselen i det andre hullet fra tåen.
+
+Выровняйте ось 5L во втором отверстии от носка.
+
+Schiebe die 5L-Achse mittig ins zweite Loch von der Zehe aus.
+
+![158](../../../../../robots/east3r-bunny/guide/158.webp)
+
+![158](../../../../../robots/east3r-bunny/guide/158-d.webp)
+
+### 159
+
+Slide a white claw onto each end. Point both tips down.
+
+Skyv en hvit klo på hver ende. Vend begge spissene ned.
+
+Наденьте белые когти на концы оси остриём вниз.
+
+Schiebe auf jedes Ende eine weiße Kralle. Beide Spitzen zeigen nach unten.
+
+![159](../../../../../robots/east3r-bunny/guide/159.webp)
+
+![159](../../../../../robots/east3r-bunny/guide/159-d.webp)
+
+### 160
+
+Slide the red bushes up to the claws. Check the claws can turn.
+
+Skyv de røde ringene inn mot klørne. Sjekk at klørne kan dreie.
+
+Подведите красные втулки к когтям. Проверьте, что когти поворачиваются.
+
+Schiebe die roten Buchsen an die Krallen. Prüfe, ob sich die Krallen drehen lassen.
+
+![160](../../../../../robots/east3r-bunny/guide/160.webp)
+
+![160](../../../../../robots/east3r-bunny/guide/160-d.webp)
+
+### 161
+
+Press the two grey pegs into the inner leg. Hold the foot steady.
+
+Trykk de to grå tappene inn i det innerste beinet. Hold foten i ro.
+
+Вставьте два серых выступа во внутреннюю часть ноги. Придерживайте стопу.
+
+Drücke die grauen Zapfen in den inneren Beinbalken. Halte den Fuß fest.
+
+![161](../../../../../robots/east3r-bunny/guide/161.webp)
+
+### 162
+
+Slide the tan axle into the end hole up to the stud.
+
+Skyv den lysebrune akselen inn i endehullet helt til knotten.
+
+Вставьте бежевую ось в крайнее отверстие до выступа.
+
+Schiebe die beige Achse bis zur Noppe ins Endloch.
+
+![162](../../../../../robots/east3r-bunny/guide/162.webp)
+
+![162](../../../../../robots/east3r-bunny/guide/162-d.webp)
+
+### 163
+
+Slide the end of the shorter beam onto the axle. Push the beams together.
+
+Skyv enden av den korte bjelken inn på akselen. Trykk bjelkene sammen.
+
+Наденьте конец короткой балки на ось. Прижмите балки друг к другу.
+
+Schiebe das Ende des kürzeren Balkens auf die Achse. Drücke die Balken zusammen.
+
+![163](../../../../../robots/east3r-bunny/guide/163.webp)
+
+![163](../../../../../robots/east3r-bunny/guide/163-d.webp)
+
+### 164
+
+Press in the black pin.
+
+Trykk inn den svarte pinnen.
+
+Вставьте чёрный штифт.
+
+Drücke den schwarzen Stift ein.
+
+![164](../../../../../robots/east3r-bunny/guide/164.webp)
+
+### 165
+
+Press the end hole onto the black pin.
+
+Trykk det ytterste hullet på den svarte pinnen.
+
+Наденьте балку крайним отверстием на чёрный штифт.
+
+Drücke das Endloch auf den schwarzen Stift.
+
+![165](../../../../../robots/east3r-bunny/guide/165.webp)
+
+### 166
+
+Push the cross ends into the cross holes.
+
+Skyv kryssendene inn i krysshullene.
+
+Вставьте крестообразные концы в крестовые отверстия.
+
+Drücke die Kreuzenden in die Kreuzlöcher.
+
+![166](../../../../../robots/east3r-bunny/guide/166.webp)
+
+### 167
+
+Turn the beams until both pins line up. Press the round ends into the holes.
+
+Drei bjelkene til begge pinnene passer. Trykk de runde endene inn i hullene.
+
+Поверните балки до совмещения отверстий. Вставьте круглые концы штифтов.
+
+Drehe die Balken, bis beide Stifte passen. Drücke die runden Enden in die Löcher.
+
+![167](../../../../../robots/east3r-bunny/guide/167.webp)
+
+### 168
+
+Slide the bend onto the motor axle. Click both pegs into the long arm.
+
+Tre knekken på motorakselen. Klikk begge tappene inn i den lange armen.
+
+Наденьте сгиб на ось мотора. Вставьте оба выступа в длинное плечо.
+
+Schiebe den Knick auf die Motorachse. Drücke beide Zapfen in den langen Arm.
+
+![168](../../../../../robots/east3r-bunny/guide/168.webp)
+
+![168](../../../../../robots/east3r-bunny/guide/168-d.webp)
+
+### 169
+
+Insert the red axle halfway into the red block.
+
+Skyv den røde akselen halvveis inn i den røde klossen.
+
+Вставьте красную ось до половины в красный блок.
+
+Stecke die rote Achse zur Hälfte in den roten Verbinder.
+
+![169](../../../../../robots/east3r-bunny/guide/169.webp)
+
+![169](../../../../../robots/east3r-bunny/guide/169-d.webp)
+
+### 170
+
+Slide the cross hole over the axle. Turn the round hole down.
+
+Tre krysshullet på akselen. Vend rundhullet ned.
+
+Наденьте балку крестовым отверстием на ось. Направьте круглое отверстие вниз.
+
+Schiebe das Kreuzloch auf die Achse. Drehe das Rundloch nach unten.
+
+![170](../../../../../robots/east3r-bunny/guide/170.webp)
+
+![170](../../../../../robots/east3r-bunny/guide/170-d.webp)
+
+### 171
+
+Press in the black pin.
+
+Trykk inn den svarte pinnen.
+
+Вставьте чёрный штифт.
+
+Drücke den schwarzen Stift ein.
+
+![171](../../../../../robots/east3r-bunny/guide/171.webp)
+
+### 172
+
+Press the pin into the rail from inside. Keep the red block above the rail.
+
+Trykk pinnen inn i bjelken fra innsiden. Hold den røde klossen over bjelken.
+
+Вставьте штифт изнутри в балку. Держите красный блок над балкой.
+
+Drücke den Stift von innen in den Balken. Halte den roten Verbinder darüber.
+
+![172](../../../../../robots/east3r-bunny/guide/172.webp)
+
+### 173
+
+Insert the red axle halfway into the red block.
+
+Skyv den røde akselen halvveis inn i den røde klossen.
+
+Вставьте красную ось до половины в красный блок.
+
+Stecke die rote Achse zur Hälfte in den roten Verbinder.
+
+![173](../../../../../robots/east3r-bunny/guide/173.webp)
+
+![173](../../../../../robots/east3r-bunny/guide/173-d.webp)
+
+### 174
+
+Slide the cross hole over the axle. Turn the round hole down.
+
+Tre krysshullet på akselen. Vend rundhullet ned.
+
+Наденьте балку крестовым отверстием на ось. Направьте круглое отверстие вниз.
+
+Schiebe das Kreuzloch auf die Achse. Drehe das Rundloch nach unten.
+
+![174](../../../../../robots/east3r-bunny/guide/174.webp)
+
+![174](../../../../../robots/east3r-bunny/guide/174-d.webp)
+
+### 175
+
+Press in the black pin.
+
+Trykk inn den svarte pinnen.
+
+Вставьте чёрный штифт.
+
+Drücke den schwarzen Stift ein.
+
+![175](../../../../../robots/east3r-bunny/guide/175.webp)
+
+### 176
+
+Press the pin into the rail from inside. Keep the red block above the rail.
+
+Trykk pinnen inn i bjelken fra innsiden. Hold den røde klossen over bjelken.
+
+Вставьте штифт изнутри в балку. Держите красный блок над балкой.
+
+Drücke den Stift von innen in den Balken. Halte den roten Verbinder darüber.
+
+![176](../../../../../robots/east3r-bunny/guide/176.webp)
+
+### 177
+
+Push the round ends into the last hole at each end of the long beam.
+
+Trykk de runde endene inn i de ytterste hullene i den lange bjelken.
+
+Вставьте круглые концы в крайние отверстия длинной балки.
+
+Drücke die runden Enden in die beiden Endlöcher des langen Balkens.
+
+![177](../../../../../robots/east3r-bunny/guide/177.webp)
+
+### 178
+
+Press the black pin into the middle hole.
+
+Trykk den svarte pinnen inn i det midterste hullet.
+
+Вставьте чёрный штифт в среднее отверстие.
+
+Drücke den schwarzen Stift ins mittlere Loch.
+
+![178](../../../../../robots/east3r-bunny/guide/178.webp)
+
+### 179
+
+Turn the middle block to line up all three holes. Press the crossbar down.
+
+Drei den midterste klossen så alle tre hullene passer. Trykk tverrbjelken ned.
+
+Поверните средний блок и совместите все три отверстия. Прижмите поперечную балку.
+
+Drehe den mittleren Verbinder, bis alle drei Löcher passen. Drücke den Querbalken herunter.
+
+![179](../../../../../robots/east3r-bunny/guide/179.webp)
+
+### 180
+
+Press in the black pins.
+
+Trykk inn de svarte pinnene.
+
+Вставьте чёрные штифты.
+
+Drücke die schwarzen Stifte ein.
+
+![180](../../../../../robots/east3r-bunny/guide/180.webp)
+
+### 181
+
+Fit the single pin in the crossbar. Press the other two into the red block.
+
+Sett den ene pinnen i tverrbjelken. Trykk de to andre inn i den røde klossen.
+
+Вставьте одиночный штифт в поперечную балку, а два других в красный блок.
+
+Stecke den einzelnen Stift in den Querbalken. Drücke die beiden anderen in den roten Verbinder.
+
+![181](../../../../../robots/east3r-bunny/guide/181.webp)
+
+### 182
+
+Press in the black pins.
+
+Trykk inn de svarte pinnene.
+
+Вставьте чёрные штифты.
+
+Drücke die schwarzen Stifte ein.
+
+![182](../../../../../robots/east3r-bunny/guide/182.webp)
+
+### 183
+
+Fit the single pin in the crossbar. Press the other two into the red block.
+
+Sett den ene pinnen i tverrbjelken. Trykk de to andre inn i den røde klossen.
+
+Вставьте одиночный штифт в поперечную балку, а два других в красный блок.
+
+Stecke den einzelnen Stift in den Querbalken. Drücke die beiden anderen in den roten Verbinder.
+
+![183](../../../../../robots/east3r-bunny/guide/183.webp)
+
+### 184
+
+Lay two 5L beams across the rails. They raise the EV3 one hole for the rechargeable battery.
+
+Legg to 5L-bjelker på tvers. De løfter EV3-en ett hull for det oppladbare batteriet.
+
+Положите поперёк две балки 5L. Они поднимают EV3 на одно отверстие для аккумулятора.
+
+Lege zwei 5L-Balken quer auf die Träger. Sie heben den EV3 für den Akku um ein Loch an.
+
+![184](../../../../../robots/east3r-bunny/guide/184.webp)
+
+### 185
+
+Push the long ends in first, up to the collars.
+
+Skyv inn de lange endene først, helt til ringene.
+
+Вставьте длинные концы до упора в буртики.
+
+Schiebe die langen Enden zuerst bis zu den Ringen hinein.
+
+![185](../../../../../robots/east3r-bunny/guide/185.webp)
+
+![185](../../../../../robots/east3r-bunny/guide/185-d.webp)
+
+### 186
+
+Click a 25 cm cable into the medium motor from below.
+Pass the free plug up between the rails. Hold it clear of the pins.
+Colours show the routes of the black cables.
+
+Klikk en 25 cm kabel inn i den mellomstore motoren nedenfra.
+Før den ledige pluggen opp mellom bjelkene. Hold den unna pinnene.
+Fargene viser hvor de svarte kablene går.
+
+Снизу подключите кабель 25 см к среднему мотору.
+Проведите свободный штекер вверх между балками, в стороне от штифтов.
+Цветами показаны пути чёрных кабелей.
+
+Stecke von unten ein 25 cm langes Kabel in den mittleren Motor.
+Führe den freien Stecker zwischen den Balken nach oben. Halte ihn von den Stiften fern.
+Die Farben zeigen den Verlauf der schwarzen Kabel.
+
+![186](../../../../../robots/east3r-bunny/guide/186.webp)
+
+![186](../../../../../robots/east3r-bunny/guide/186-d.webp)
+
+### 187
+
+Keep the EV3 off. Point the buttons towards the tail. Press down on all four pins.
+
+La EV3-en være av. Vend knappene mot halen. Trykk ned på alle fire pinnene.
+
+Не включайте EV3. Направьте кнопки к хвосту. Установите блок на четыре штифта.
+
+Lass den EV3 ausgeschaltet. Die Tasten zeigen zum Schwanz. Drücke ihn auf alle vier Stifte.
+
+![187](../../../../../robots/east3r-bunny/guide/187.webp)
+
+### 188
+
+Click the free plug into A. Leave a loose loop in front of the EV3.
+
+Klikk den ledige pluggen i A. La kabelen lage en løs løkke foran EV3-en.
+
+Вставьте свободный штекер в A. Оставьте свободную петлю перед EV3.
+
+Stecke den freien Stecker in A. Lass vor dem EV3 eine lockere Schlaufe.
+
+![188](../../../../../robots/east3r-bunny/guide/188.webp)
+
+![188](../../../../../robots/east3r-bunny/guide/188-d.webp)
+
+### 189
+
+Connect the left large motor to B with a 25 cm cable. Loop it over the rail.
+
+Koble den store motoren til venstre til B med en 25 cm kabel. Legg den over bjelken.
+
+Соедините левый большой мотор с B кабелем 25 см. Проведите петлю над балкой.
+
+Verbinde den linken großen Motor über ein 25 cm langes Kabel mit B. Lege die Schlaufe über den Balken.
+
+![189](../../../../../robots/east3r-bunny/guide/189.webp)
+
+![189](../../../../../robots/east3r-bunny/guide/189-d.webp)
+
+![189](../../../../../robots/east3r-bunny/guide/189-d2.webp)
+
+### 190
+
+Connect the other large motor to C with a 25 cm cable. Check that the legs and head move freely.
+
+Koble den andre store motoren til C med en 25 cm kabel. Sjekk at beina og hodet beveger seg fritt.
+
+Соедините другой большой мотор с C кабелем 25 см. Проверьте свободный ход ног и головы.
+
+Verbinde den anderen großen Motor über ein 25 cm langes Kabel mit C. Prüfe, ob Beine und Kopf frei beweglich sind.
+
+![190](../../../../../robots/east3r-bunny/guide/190.webp)
+
+![190](../../../../../robots/east3r-bunny/guide/190-d.webp)
+
+![190](../../../../../robots/east3r-bunny/guide/190-d2.webp)
+
+## Change the batteries · Bytt batterier · Замена батареек · Batterien wechseln
+
+### 191
+
+Switch off the EV3. Press each latch and unplug the leads at the EV3.
+
+Slå av EV3-en. Trykk på låsene og trekk ut kablene på EV3-en.
+
+Выключите EV3. Нажмите на защёлки и отсоедините кабели от блока EV3.
+
+Schalte den EV3 aus. Drücke auf die Rastnasen und ziehe die Kabel am EV3 ab.
+
+![191](../../../../../robots/east3r-bunny/guide/191.webp)
+
+### 192
+
+Hold the plugs clear. Lift the EV3 off all four blue pins.
+
+Hold pluggene unna. Løft EV3-en av alle fire blå pinner.
+
+Отведите штекеры в сторону. Снимите EV3 с четырёх синих штифтов.
+
+Halte die Stecker zur Seite. Hebe den EV3 von den vier blauen Stiften ab.
+
+![192](../../../../../robots/east3r-bunny/guide/192.webp)
+
+### 193
+
+Press both tabs and lift off the lid. Replace all six AA cells.
+Close the lid and put everything back in reverse order.
+
+Trykk på begge tappene og løft av lokket. Bytt alle seks AA-batteriene.
+Lukk lokket og sett alt tilbake i motsatt rekkefølge.
+
+Нажмите на обе защёлки и снимите крышку. Замените все шесть батареек AA.
+Закройте крышку и соберите всё в обратном порядке.
+
+Drücke auf beide Laschen und hebe den Deckel ab. Wechsle alle sechs AA-Batterien.
+Schließe den Deckel und baue alles in umgekehrter Reihenfolge zusammen.
+
+![193](../../../../../robots/east3r-bunny/guide/193.webp)
