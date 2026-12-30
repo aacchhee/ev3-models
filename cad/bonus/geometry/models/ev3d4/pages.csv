@@ -1,0 +1,164 @@
+step,page,parts_box,holes,note
+1,2,same,same,
+2,3,same,same,
+3,4,same,same,
+4,5,same,same,
+5,6,same,same,
+6,7,same,same,
+7,8,same,same,
+8,9,same,same,
+9,10,same,same,part 1 of 3 of p. 10
+10,10,same,same,part 2 of 3 of p. 10
+11,10,same,same,part 3 of 3 of p. 10. The finished nose goes on as one unit
+12,11,same,same,
+13,12,same,same,
+14,13,same,same,
+15,14,same,same,
+16,15,same,same,
+17,16,same,same,
+18,17,same,same,
+19,18,same,same,
+20,19,same,same,
+21,20,same,same,
+22,21,same,same,
+23,22,same,same,
+24,23,same,same,
+25,24,same,same,part 1 of 2 of p. 24
+26,24,same,same,part 2 of 2 of p. 24
+27,25,same,same,
+28,26,same,same,
+29,27,changed,changed,Two 7L mounting rails leave the charging path open. Omit the two lower blue axle pins.
+30,28,same,same,
+31,29,same,same,
+32,30-31,same,same,pp. 30 and 31 in one step
+33,32,same,same,
+34,33,same,same,
+35,34,same,same,
+36,35,same,same,
+37,36,same,same,
+38,37,same,same,
+39,38,same,same,
+40,39,same,same,
+41,40,same,same,
+42,41,same,same,
+43,42,same,same,
+44,43,same,same,
+45,44,same,same,part 1 of 2 of p. 44
+46,44,same,same,part 2 of 2 of p. 44
+47,45,same,same,
+48,46,same,same,
+49,47,same,same,
+50,48,same,same,
+51,49,same,same,
+52,50,same,same,
+53,51,same,same,
+54,52,same,same,
+55,53,same,same,
+56,54,same,same,part 1 of 2 of p. 54
+57,54,same,same,part 2 of 2 of p. 54
+58,55-56,same,same,pp. 55 and 56 in one step
+59,57,same,same,
+60,58,same,same,
+61,59,same,same,
+62,60,same,same,
+63,61,same,same,
+64,62,same,same,
+65,63,same,same,
+66,64,same,same,
+67,65,same,same,
+68,66,same,same,
+69,67,same,same,
+70,68,same,same,
+71,69,same,same,part 1 of 2 of p. 69
+72,69,same,same,part 2 of 2 of p. 69
+73,70,same,same,
+74,71,same,same,
+75,72,same,same,
+76,73,same,same,
+77,74,same,same,
+78,75,same,same,
+79,76,same,same,
+80,77,same,same,
+81,78,same,same,
+82,79,same,same,part 1 of 2 of p. 79
+83,79,same,same,part 2 of 2 of p. 79
+84,80,same,same,
+85,81,same,same,Split for insertion order.
+86,81,same,same,Split for insertion order.
+87,81,changed,changed,Two 7L mounting rails leave the charging path open. Omit the two lower blue axle pins.
+88,81,changed,changed,Two 7L mounting rails leave the charging path open. Omit the two lower blue axle pins.
+89,82,changed,changed,Two 7L mounting rails leave the charging path open. Omit the two lower blue axle pins.
+90,82,same,same,part 2 of 2 of p. 82
+91,83,same,same,
+92,84,same,same,
+93,85,same,same,
+94,86,same,same,
+95,87,same,same,part 1 of 3 of p. 87
+96,87,same,same,"part 2 of 3 of p. 87. The red pin stands one stud out until step 104, as LEGO draws it"
+97,87,same,same,part 3 of 3 of p. 87
+98,88,same,same,part 1 of 3 of p. 88
+99,88,same,same,"part 2 of 3 of p. 88. The red pin stands one stud out until step 104, as LEGO draws it"
+100,88,same,same,part 3 of 3 of p. 88
+101,89,same,same,part 1 of 3 of p. 89
+102,89,same,same,part 2 of 3 of p. 89
+103,89,same,same,part 3 of 3 of p. 89
+104,90,same,same,
+105,91,same,same,part 1 of 3 of p. 91
+106,91,same,same,part 2 of 3 of p. 91
+107,91-92,same,same,"part 3 of 3 of p. 91. Pp. 91 and 92 in one step. The red pins go into the corners of the frame here, the blue arrows of p. 91"
+108,93,same,same,part 1 of 3 of p. 93. LEGO colours pin and block of this page again on p. 102
+109,93,same,same,part 2 of 3 of p. 93
+110,93,same,same,part 3 of 3 of p. 93
+111,94,same,same,part 1 of 3 of p. 94
+112,94,same,same,part 2 of 3 of p. 94
+113,94,same,same,part 3 of 3 of p. 94
+114,95,same,same,part 1 of 3 of p. 95
+115,95,same,same,part 2 of 3 of p. 95
+116,95,same,same,part 3 of 3 of p. 95
+117,96,same,same,"seen from behind, not from above: the covers hide the pins from above"
+118,97,same,same,part 1 of 3 of p. 97
+119,97,same,same,part 2 of 3 of p. 97
+120,97,same,same,part 3 of 3 of p. 97
+121,98,same,same,
+122,99,same,same,
+123,100,same,same,part 1 of 3 of p. 100
+124,100,same,same,part 2 of 3 of p. 100
+125,100-101,same,same,part 3 of 3 of p. 100. Pp. 100 and 101 in one step
+126,102,same,one stud back,"LEGO draws the head one stud further forward, see CREDITS.md"
+127,103,same,one stud back,"LEGO draws the head one stud further forward, see CREDITS.md"
+128,104,same,one stud back,"LEGO draws the head one stud further forward, see CREDITS.md"
+129,105,same,same,
+130,106,same,same,part 1 of 3 of p. 106
+131,106,same,same,part 2 of 3 of p. 106
+132,106,same,same,part 3 of 3 of p. 106
+133,107,same,same,part 1 of 3 of p. 107
+134,107,same,same,Split for insertion order.
+135,107,same,same,Split for insertion order.
+136,107,same,same,part 3 of 3 of p. 107
+137,108,same,same,part 1 of 3 of p. 108
+138,108,same,same,Split for insertion order.
+139,108,same,same,Split for insertion order.
+140,108,same,same,part 3 of 3 of p. 108
+141,109,same,same,part 1 of 2 of p. 109
+142,109,same,same,part 2 of 2 of p. 109
+143,110,same,same,both 36-tooth gears pushed home together with the beam
+144,111,same,same,
+145,112,same,same,
+146,113,same,same,
+147,114,same,same,
+148,115,same,same,
+149,116,same,same,Split for insertion order.
+150,116,same,same,Split for insertion order.
+151,116,same,same,Split for insertion order.
+152,117,same,same,
+153,118,same,same,
+154,119,same,same,
+155,120,same,same,
+156,121,same,same,
+157,122,same,same,
+158,123,same,same,
+159,124,same,same,
+160,125,same,same,
+161,126,same,same,
+162,127,same,same,
+163,128,same,same,
