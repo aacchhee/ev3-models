@@ -246,8 +246,21 @@ def plate(index, temp):
     print(index,name,draw.REPORT.get(index),flush=True)
     if 'detail' in step:
         image = section(image,step['detail'],step['eye'],step.get('flip'))
+    if index in (20, 54, 55, 58, 59, 61, 68):
+        # Show the mating face by itself, before the part hides it.
+        item, view = {20:(17,[1,.28,-.37]), 54:(58,[.85,-.32,-1]),
+                      55:(58,[.85,-.32,-1]), 58:(59,[-.85,-.32,-1]),
+                      59:(59,[-.85,-.32,-1]), 61:(66,[-1,.45,.3]),
+                      68:(72,[-.34,-.53,1])}[index]
+        selected = [item] if index != 68 else [41,43,66,67,71,74,72]
+        close = draw.straight([(*parts[k],k == item) for k in selected],view,400,258)
+        sheet = Image.new("RGB",(image.width+444,image.height),"white")
+        sheet.paste(image)
+        x,y = image.width+14,image.height-298
+        sheet.paste(close,(x+8,y+8))
+        ImageDraw.Draw(sheet).rounded_rectangle((x,y,x+416,y+274),14,outline=(90,169,136),width=5)
+        image = sheet
     return image
-
 
 def wiring(step):
     leads = cable_parts(step)

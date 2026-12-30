@@ -27,3 +27,7 @@ One Education Core Set 45544. Fit its rechargeable battery before mounting the f
 | 1 | Electric Mindstorms EV3 with Rechargeable Battery | `95646c01` | White (15) | 1 × 1 |
 | 1 | Electric Mindstorms EV3 Large Motor | `95658` | White (15) | 20 × 1 |
 | 1 | Electric Mindstorms EV3 Medium Motor | `99455` | White (15) | 61 × 1 |
+
+## Cup exercise
+
+Paper and tape, flat 30 mm cup and folded handle below 4 g in total. Use long tongs, a 60° angle gauge, a level, a one-way roller stand and a guided tray with a wedge. See the [fixture and proof loads](PYTHON.md).

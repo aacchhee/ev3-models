@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="680" viewBox="0 0 1160 680">
+<title>Low Tower Crane · 73 · Andrey Chesnokov · CC BY-SA 4.0</title>
+<rect width="1160" height="680" fill="white"/>
+<g font-family="DejaVu Sans,sans-serif" text-anchor="middle" fill="#17394c" font-size="23">
+<text x="47" y="45">73</text><text x="262" y="45">18 × 10 × 5 mm</text>
+<g stroke="#18394c" stroke-width="2">
+<path d="M92 115H188V184H92Z M284 115H380V184H284Z" fill="#a1afbf"/>
+<rect x="128" y="54" width="216" height="60" rx="4" fill="#ffc251"/>
+<rect x="218" y="115" width="36" height="142" fill="#ffc251"/>
+<path d="M188 192V235M284 192V235M188 215H284 M128 278H344L322 409H150Z M128 278L218 246H254L344 278" fill="#fff4da"/>
+<path d="M385 115H414M385 409H414M399 115V409 M128 423V460M344 423V460 M128 445H344" fill="none"/>
+<path d="M549 245H842" stroke-dasharray="7 7"/>
+<circle cx="644" cy="245" r="10" fill="#c44236"/>
+<path d="M644 245V63L802 154Z" fill="#ffefca"/>
+<path d="M644 164A81 81 0 0 1 714 204" stroke-width="3" fill="none"/>
+<rect x="929" y="65" width="44" height="210" fill="#a4b2c2"/>
+<rect x="929" y="232" width="145" height="43" fill="#a4b2c2"/>
+<rect x="982" y="189" width="84" height="42" fill="#ffc251"/>
+<path d="M1117 320V173H1017M1030 162L1017 173L1030 184M1117 173L1106 186M1117 173L1128 186" stroke="#067969" stroke-width="4" fill="none"/>
+<rect x="509" y="345" width="237" height="54" rx="8" fill="#e8edf4"/>
+<circle cx="626" cy="415" r="16" fill="#318c81"/>
+<path d="M612 432H640V454L654 467H640V479L654 492H640V504L654 517H640V529L654 542H640V568H612Z" fill="#b0c5cf"/>
+<path d="M601 595V448H612V590H651V559H667V595Z" fill="#48667b"/>
+<path d="M703 522L653 520L701 553Z" fill="#ffbd48"/>
+<circle cx="697" cy="534" r="5"/>
+<path d="M583 597H734M576 579V415M566 426L576 415L586 426" stroke-width="4" fill="none"/>
+<path d="M818 598H1106L1106 526Z" fill="#ffc251"/>
+<rect x="836" y="507" width="266" height="17" fill="#057b71"/>
+<path d="M910 417H1028L1013 506H925Z" fill="#fff4da"/>
+<path d="M910 416L958 399L954 379L978 351L966 325 M1028 416L958 399" stroke="#d99a2e" stroke-width="4" fill="none"/>
+<path d="M1106 613H1000M1015 603L1000 613L1015 623" stroke-width="3" fill="none"/>
+</g>
+<text x="236" y="207">8</text><text x="278" y="249">3</text><text x="456" y="260">115</text><text x="237" y="475">30 mm</text>
+<text x="232" y="540">A · 60° → 0°</text><text x="232" y="584">D · 0° → −15° / −10°</text><text x="232" y="632">&lt; 4 g</text>
+<text x="706" y="156">60°</text><text x="642" y="281">A</text><text x="965" y="305">99 ← 116</text>
+<text x="628" y="380">A</text><text x="523" y="502">112</text><text x="526" y="529">–165</text>
+<text x="630" y="640">≤ 1 mm · ≥ 2 N</text><text x="951" y="653">0–50 mm</text>
+</g></svg>

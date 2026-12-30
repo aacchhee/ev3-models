@@ -6,9 +6,13 @@
 
 **Medium · Middels · Средне · Mittel** · 73 steps
 
-1 × LEGO MINDSTORMS Education EV3 · 45544 · No extra parts · Ingen ekstra deler · Дополнительные детали не нужны · Keine Zusatzteile
+1 × LEGO MINDSTORMS Education EV3 · 45544
 
 [Fllcasts](https://www.fllcasts.com/materials/576-cron-lego-mindstorms-ev3-crane) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [LDraw](../../ldraw/AUTHORS.md) · [Credits](../../cad/machines/geometry/models/fll-576/CREDITS.md)
+
+[Cup and support · Kopp og støtte · Стакан и опора · Becher und Stütze](PYTHON.md)
+
+![73](lift.svg)
 
 🟡 **EN** · Our instructions are complete and passed all checks and independent reviews. Nobody has built this version from them yet.
 
@@ -17,18 +21,32 @@
 A motor tilts the arm while two wheels balance the gripper at the front. Feel by hand what changes with one wheel off.
 
 - The EV3 is the tower. D lifts and lowers the arm. The gripper travels in an arc.
-- A swings the red jaw towards the green beam to pinch a folded paper handle.
+- The red gate keeps the paper handle on two grey shelves.
 - The wheels pull the rear down and help lift the cup. Keep both on whenever the motors run.
 
 Switch off and support the crane on its side to charge from below. Pull the pack or the AA lid out of the open back between the wheels and the feet.
 
 Our own design, checked in CAD, not built yet.
 
-Face the screen. D on the right lowers the arm. A in front opens the red jaw. The tower stays still.
+A moves the red gate. Negative D lifts the arm. Keep both wheels on.
 
 Both leads are black. Colours show the routes. Use both wheels for every powered lift.
 
-Under Model files download cup.py, load.py or balance.py. Choose Open code in Brick Studio. Transfer the file to the EV3.
+Under Model files select Open code. Simulate only. Switch off and unplug both motors for hand tests. Keep hands out of the arc.
+
+An adult fits a ratchet stand under the middle of motor A. Its roller follows the lift. A pawl blocks a fall. Test the stand alone with 210 g. Never hang that weight on the crane.
+
+Start level, 112 mm under A. Open the gate 60° from closed. See PYTHON.md. Try the whole path by hand without the cup. Stop for drag, cable pull or a loose catch.
+
+Make a 30 mm paper cup. Tape a 3 mm paper neck to a stiff bar 18 × 10 × 5 mm. Measure 115 mm from base to bar underside with the neck taut. Keep under 4 g. Fix the neck 4 mm ahead of the bar centre.
+
+Use long tongs. Lift the bar through the open mouth. Slide it back onto both grey shelves. Centre the neck in the 8 mm slot. The cup stays on the table.
+
+Tap Centre for cup.py or Up for load.py. Check the bar, gate and ratchet before tapping Right to lift. Hold Left to stop. On red support the arm and check A and D.
+
+Wait for “On tray?”. Slide the tray in from the side. Raise it with a wedge until the cup stands and the neck hangs loose. Only then tap Down. If unsure let the timer expire.
+
+Check the base is flat on the tray. With power off use tongs to slide the bar forward and out. Remove the cup. Support the arm before releasing the catch.
 
 🟡 **NB** · Veiledningen vår er komplett og har bestått alle kontroller og uavhengige gjennomganger. Ingen har bygd denne versjonen etter den ennå.
 
@@ -37,18 +55,32 @@ Under Model files download cup.py, load.py or balance.py. Choose Open code in Br
 En motor vipper armen mens to hjul balanserer griperen foran. Kjenn for hånd hva som endrer seg uten det ene hjulet.
 
 - EV3 er tårnet. D hever og senker armen. Griperen følger en bue.
-- A svinger den røde kjeften mot den grønne bjelken for å gripe en brettet papirhank.
+- Den røde porten holder papirhanken på to grå hyller.
 - Hjulene trekker bakenden ned og hjelper til med å løfte koppen. Ha begge på når motorene går.
 
 Slå av og støtt kranen på siden for å lade nedenfra. Ta ut batteripakken eller AA-dekselet bak, mellom hjulene og føttene.
 
 Vår egen modell, kontrollert i CAD, ennå ikke bygd.
 
-Se på skjermen. D til høyre senker armen. A foran åpner den røde kjeften. Tårnet står stille.
+A beveger den røde porten. Negativ D løfter armen. Behold begge hjulene.
 
 Begge kablene er svarte. Fargene viser veien. Bruk begge hjulene når motoren går.
 
-Last ned cup.py, load.py eller balance.py under Modellfiler. Velg Åpne kode i Brick Studio. Overfør filen til EV3.
+Velg Åpne kode under Modellfiler. Bare simulering. Ved håndprøve må du slå av og koble fra begge motorene. Hold hendene unna armen.
+
+En voksen setter et stativ med sperre under midten av motor A. Rullen følger løftet. Sperren hindrer fall. Prøv stativet alene med 210 g. Heng aldri vekten i kranen.
+
+Start vannrett med 112 mm under A. Åpne porten 60° fra lukket stilling. Se PYTHON.md. Prøv hele banen for hånd uten kopp. Stopp ved motstand, stram kabel eller løs sperre.
+
+Lag en papirkopp på 30 mm. Teip en 3 mm papirhank til en stiv stang på 18 × 10 × 5 mm. Med stram hank er det 115 mm fra bunnen til undersiden av stangen. Hold totalen under 4 g. Fest hanken 4 mm foran midten av stangen.
+
+Bruk en lang tang. Løft stangen gjennom åpningen. Skyv den bakover på begge grå hyller. Sentrer hanken i spalten på 8 mm. Koppen står på bordet.
+
+Trykk midtknappen for cup.py eller Opp for load.py. Sjekk stangen, porten og sperren før du trykker Høyre for løft. Hold Venstre for stopp. Ved rødt støtt armen og sjekk A og D.
+
+Vent på «On tray?». Skyv brettet inn fra siden. Hev det med en kile til koppen står og hanken er slakk. Trykk først da Ned. Ved tvil vent på tidsavbrudd.
+
+Se at bunnen står flatt på brettet. Med strømmen av trekker du stangen fram og ut med tangen. Ta bort koppen. Støtt armen før du åpner sperren.
 
 🟡 **RU** · Наша инструкция полная и прошла все проверки, включая независимую. По ней ещё никто не собирал эту версию.
 
@@ -57,18 +89,32 @@ Last ned cup.py, load.py eller balance.py under Modellfiler. Velg Åpne kode i B
 Мотор наклоняет стрелу, а два колеса уравновешивают передний захват. Снимите одно колесо и рукой сравните усилие.
 
 - Блок EV3 служит башней. Мотор D поднимает и опускает стрелу. Захват движется по дуге.
-- Мотор A поворачивает красную губку к зелёной балке и зажимает сложенную бумажную ручку.
+- Красная заслонка удерживает бумажную ручку на двух серых полках.
 - Колёса тянут заднюю часть вниз и помогают поднимать стаканчик. При работе моторов нужны оба колеса.
 
 Выключите кран и положите на бок на опору для зарядки снизу. Выньте аккумулятор или крышку AA сзади между колёсами и опорами.
 
 Наша разработка, проверена в САПР, ещё не собрана.
 
-Смотрите на экран. D справа опускает стрелу. A спереди открывает красную губку. Башня неподвижна.
+A двигает красную заслонку. Минус на D поднимает стрелу. Оставь оба колеса.
 
 Оба кабеля чёрные. Цвет показывает путь. При работе мотора оставляйте оба колеса.
 
-Скачайте cup.py, load.py или balance.py в разделе «Файлы модели». Выберите «Открыть код» в Brick Studio. Перенесите файл на EV3.
+Выбери «Открыть код» в файлах модели. Только симуляция. Для ручной проверки выключи питание и отключи оба мотора. Не подставляй руки под стрелу.
+
+Взрослый ставит опору с храповиком под середину мотора A. Ролик следует за подъёмом. Собачка не даёт стреле упасть. Проверьте опору отдельно грузом 210 г. Не вешайте его на кран.
+
+Выровняй стрелу. Под A оставь 112 мм. Открой заслонку на 60° от упора. См. PYTHON.md. Пройди путь рукой без стакана. Остановись при заедании, натяжении кабеля или слабой опоре.
+
+Сделай бумажный стаканчик 30 мм. Приклей ленту шириной 3 мм к жёсткой перекладине 18 × 10 × 5 мм. От дна до низа перекладины при натянутой ленте 115 мм. Масса меньше 4 г. Закрепи ленту на 4 мм впереди середины перекладины.
+
+Длинным пинцетом подними перекладину между губками. Сдвинь её назад на обе серые полки. Лента идёт по центру щели 8 мм. Стакан остаётся на столе.
+
+Нажми центр для cup.py или Вверх для load.py. Проверь перекладину, заслонку и храповик. Нажми Вправо для подъёма. Для остановки удерживай Влево. При красном свете подопри стрелу и проверь A и D.
+
+Дождись «On tray?». Задвинь поднос сбоку. Подними его клином, чтобы стакан стоял, а лента провисла. Только тогда нажми Вниз. При сомнении дождись остановки.
+
+Проверь, что дно ровно стоит на подносе. Выключи питание. Пинцетом выдвинь перекладину вперёд и вынь её. Убери стакан. Подопри стрелу и освободи фиксатор.
 
 🟡 **DE** · Unsere Anleitung ist vollständig und hat alle Prüfungen einschließlich der unabhängigen Begutachtung bestanden. Noch hat niemand diese Version danach gebaut.
 
@@ -77,18 +123,32 @@ Last ned cup.py, load.py eller balance.py under Modellfiler. Velg Åpne kode i B
 Ein Motor neigt den Arm und zwei Räder gleichen den Greifer vorne aus. Spüre von Hand, was sich ohne ein Rad ändert.
 
 - Der EV3 ist der Turm. D hebt und senkt den Arm. Der Greifer bewegt sich auf einem Bogen.
-- A schwenkt die rote Backe zum grünen Balken und klemmt den gefalteten Papierhenkel ein.
+- Das rote Tor hält den Papierhenkel auf zwei grauen Auflagen.
 - Die Räder ziehen das hintere Ende nach unten und helfen beim Heben. Bei Motorbetrieb müssen beide Räder dranbleiben.
 
 Schalte den Kran aus und stütze ihn zum Laden von unten auf der Seite ab. Ziehe Akku oder AA-Deckel hinten zwischen Rädern und Füßen heraus.
 
 Unser eigener Entwurf, im CAD geprüft, noch nicht gebaut.
 
-Sieh auf den Bildschirm. D rechts senkt den Arm. A vorne öffnet die rote Backe. Der Turm bleibt stehen.
+A bewegt das rote Tor. D hebt bei negativer Drehung. Beide Räder bleiben dran.
 
 Beide Kabel sind schwarz. Die Farben zeigen den Verlauf. Bei Motorbetrieb müssen beide Räder sitzen.
 
-Lade cup.py, load.py oder balance.py unter Modelldateien herunter. Wähle Code öffnen in Brick Studio. Übertrage die Datei auf den EV3.
+Unter Modelldateien Code öffnen. Nur simulieren. Zum Handtest ausschalten und beide Motoren abstecken. Nie unter den Arm greifen.
+
+Eine erwachsene Person stellt eine Stütze mit Sperrklinke unter die Mitte von Motor A. Rolle folgt dem Hub. Klinke verhindert Absinken. Stütze allein mit 210 g prüfen. Gewicht nie an den Kran hängen.
+
+Arm waagerecht, 112 mm unter A. Tor vom geschlossenen Anschlag um 60° öffnen. Siehe PYTHON.md. Weg zuerst ohne Becher von Hand prüfen. Bei Klemmen, Kabelzug oder lockerer Sperre anhalten.
+
+Papierbecher von 30 mm falten. Einen 3 mm breiten Papierhenkel an einen festen Balken von 18 × 10 × 5 mm kleben. Bei straffem Henkel 115 mm vom Boden bis zur Unterseite des Balkens. Zusammen unter 4 g. Henkel 4 mm vor der Balkenmitte befestigen.
+
+Balken mit langer Zange durch das offene Maul anheben. Nach hinten auf beide grauen Auflagen schieben. Henkel im 8-mm-Spalt zentrieren. Becher steht auf dem Tisch.
+
+Mitte für cup.py oder Hoch für load.py drücken. Balken, Tor und Sperre prüfen. Rechts hebt an. Zum Stoppen Links halten. Bei Rot Arm stützen und A und D prüfen.
+
+Auf „On tray?“ warten. Ablage seitlich einschieben. Mit Keil anheben, bis der Becher steht und der Henkel locker ist. Erst dann Ab drücken. Im Zweifel Zeit ablaufen lassen.
+
+Der Becherboden muss flach aufliegen. Ausschalten. Balken mit der Zange nach vorn herausschieben. Becher entfernen. Arm stützen und erst dann die Sperre lösen.
 
 ## 1 · Build · Bygg · Сборка · Bauen
 
@@ -888,19 +948,19 @@ Lade cup.py, load.py oder balance.py unter Modelldateien herunter. Wähle Code �
 
 **EN**
 
-1. Press a grey L beam onto these two pins on each half. The short arm is at the bottom and points to the front.
+1. Press one grey L beam onto these two pins. The short arm points forward at the bottom.
 
 **NB**
 
-1. Trykk en grå L-bjelke på disse to pinnene på hver halvdel. Den korte armen er nederst og peker framover.
+1. Trykk én grå L-bjelke på disse to pinnene. Den korte armen skal nederst og peke framover.
 
 **RU**
 
-1. На каждой половине наденьте на эти два штифта серую угловую балку. Короткое плечо внизу и смотрит вперёд.
+1. Надень одну серую Г-балку на эти два штифта. Короткое плечо внизу смотрит вперёд.
 
 **DE**
 
-1. Drücke auf jeder Hälfte einen grauen Winkelbalken auf diese zwei Stifte. Der kurze Arm ist unten und zeigt nach vorn.
+1. Einen grauen L-Balken auf diese zwei Stifte drücken. Der kurze Schenkel zeigt unten nach vorn.
 
 ### 34 / 73
 
@@ -912,19 +972,19 @@ Lade cup.py, load.py oder balance.py unter Modelldateien herunter. Wähle Code �
 
 **EN**
 
-1. Put the short ends of blue pins into the two free holes in the short grey arm. Leave the long ends towards you.
+1. Put the short ends of two blue pins into the corner and the next hole towards the tip. Leave the tip empty.
 
 **NB**
 
-1. Sett kortendene av blå pinner i de to ledige hullene i den korte grå armen. Langendene vender mot deg.
+1. Sett de korte endene av to blå pinner i hjørnet og neste hull mot spissen. La det ytterste hullet stå tomt.
 
 **RU**
 
-1. Вставьте короткие концы синих штифтов в два свободных отверстия короткого серого плеча. Длинные концы к себе.
+1. Вставь короткие концы двух синих штифтов в угол и соседнее отверстие к концу. Крайнее отверстие оставь пустым.
 
 **DE**
 
-1. Stecke die kurzen Enden blauer Stifte in die beiden freien Löcher des kurzen grauen Arms. Die langen Enden zeigen zu dir.
+1. Kurze Enden der blauen Stifte ins Eckloch und das nächste Loch zur Spitze stecken. Spitzenloch frei lassen.
 
 ### 35 / 73
 
@@ -936,19 +996,19 @@ Lade cup.py, load.py oder balance.py unter Modelldateien herunter. Wähle Code �
 
 **EN**
 
-1. Slide the green 3L beam onto the pins. Its front end lines up with the grey tip.
+1. Slide the middle and front holes of the green 3L beam onto the pins. Leave 8 mm of grey tip in front.
 
 **NB**
 
-1. Skyv den grønne 3L-bjelken inn på pinnene. Fremre ende flukter med den grå spissen.
+1. Skyv det midtre og fremste hullet på den grønne 3L-bjelken inn på pinnene. La 8 mm av den grå spissen stikke fram.
 
 **RU**
 
-1. Наденьте зелёную балку 3L на штифты. Передний конец вровень с серым кончиком.
+1. Надень зелёную балку 3L средним и передним отверстиями на штифты. Серый конец выступает на 8 мм.
 
 **DE**
 
-1. Schiebe den grünen 3L-Balken auf die Stifte. Sein vorderes Ende liegt bündig mit der grauen Spitze.
+1. Grünen 3L-Balken mit mittlerem und vorderem Loch aufstecken. Die graue Spitze steht 8 mm vor.
 
 ### 36 / 73
 
@@ -1269,19 +1329,19 @@ Lade cup.py, load.py oder balance.py unter Modelldateien herunter. Wähle Code �
 
 **EN**
 
-1. Press a grey L beam onto these two pins on each half. The short arm is at the bottom and points to the front.
+1. Press one grey L beam onto these two pins. The short arm points forward at the bottom.
 
 **NB**
 
-1. Trykk en grå L-bjelke på disse to pinnene på hver halvdel. Den korte armen er nederst og peker framover.
+1. Trykk én grå L-bjelke på disse to pinnene. Den korte armen skal nederst og peke framover.
 
 **RU**
 
-1. На каждой половине наденьте на эти два штифта серую угловую балку. Короткое плечо внизу и смотрит вперёд.
+1. Надень одну серую Г-балку на эти два штифта. Короткое плечо внизу смотрит вперёд.
 
 **DE**
 
-1. Drücke auf jeder Hälfte einen grauen Winkelbalken auf diese zwei Stifte. Der kurze Arm ist unten und zeigt nach vorn.
+1. Einen grauen L-Balken auf diese zwei Stifte drücken. Der kurze Schenkel zeigt unten nach vorn.
 
 ### 50 / 73
 
@@ -1318,19 +1378,19 @@ Lade cup.py, load.py oder balance.py unter Modelldateien herunter. Wähle Code �
 
 **EN**
 
-1. From both ends slide bushes up to the grey beams. Centre the axle.
+1. Centre the axle. Slide the two bushes against the grey beams. Leave equal lengths free.
 
 **NB**
 
-1. Skyv bøssinger inn fra begge ender helt til de grå bjelkene. Sentrer akselen.
+1. Sentrer akselen. Skyv hylsene mot de grå bjelkene. Like mye aksel stikker ut på hver side.
 
 **RU**
 
-1. С обоих концов наденьте втулки до серых балок. Выровняйте ось.
+1. Выровняй ось по центру. Сдвинь втулки до серых балок. Концы должны выступать поровну.
 
 **DE**
 
-1. Schiebe von beiden Enden Buchsen bis an die grauen Balken. Richte die Achse mittig aus.
+1. Achse mittig ausrichten. Beide Buchsen an die grauen Balken schieben. Beide Enden stehen gleich weit vor.
 
 ### 52 / 73
 
@@ -1387,19 +1447,19 @@ Lade cup.py, load.py oder balance.py unter Modelldateien herunter. Wähle Code �
 
 **EN**
 
-1. Slide it onto the empty end shown, long tube out. Support the arm.
+1. Hold the arm. Point the long tube of the rim outwards. Slide the wheel up to the inner bush.
 
 **NB**
 
-1. Skyv hjulet inn på den viste enden med langt rør ut. Støtt armen.
+1. Støtt armen. Vend det lange røret på felgen utover. Skyv hjulet inntil den indre hylsen.
 
 **RU**
 
-1. Наденьте колесо на указанный конец длинной трубкой наружу. Поддерживайте стрелу.
+1. Поддержи стрелу. Направь длинную трубку диска наружу. Сдвинь колесо до внутренней втулки.
 
 **DE**
 
-1. Schiebe es mit dem langen Rohr nach außen auf das gezeigte Ende. Stütze den Arm.
+1. Arm stützen. Das lange Rohr der Felge zeigt nach außen. Rad bis zur inneren Buchse schieben.
 
 ### 55 / 73
 
@@ -1411,19 +1471,19 @@ Lade cup.py, load.py oder balance.py unter Modelldateien herunter. Wähle Code �
 
 **EN**
 
-1. Secure the wheel with a bush flush with the axle end.
+1. Slide the outer bush against the hub. Leave about 4 mm of axle showing. Check that the wheel cannot slide sideways.
 
 **NB**
 
-1. Fest hjulet med en bøssing i flukt med akselenden.
+1. Skyv den ytre hylsen inntil navet. La ca. 4 mm av akselen stikke ut. Hjulet skal ikke gli sidelengs.
 
 **RU**
 
-1. Закрепите колесо втулкой вровень с концом оси.
+1. Прижми наружную втулку к ступице. Оставь снаружи около 4 мм оси. Колесо не должно смещаться вбок.
 
 **DE**
 
-1. Sichere das Rad mit einer Buchse bündig am Achsende.
+1. Äußere Buchse an die Nabe schieben. Etwa 4 mm Achse stehen vor. Das Rad darf nicht seitlich rutschen.
 
 ### 56 / 73
 
@@ -1480,19 +1540,19 @@ Lade cup.py, load.py oder balance.py unter Modelldateien herunter. Wähle Code �
 
 **EN**
 
-1. Slide it onto the empty end shown, long tube out. Support the arm.
+1. Hold the arm. Point the long tube of the rim outwards. Slide the wheel up to the inner bush.
 
 **NB**
 
-1. Skyv hjulet inn på den viste enden med langt rør ut. Støtt armen.
+1. Støtt armen. Vend det lange røret på felgen utover. Skyv hjulet inntil den indre hylsen.
 
 **RU**
 
-1. Наденьте колесо на указанный конец длинной трубкой наружу. Поддерживайте стрелу.
+1. Поддержи стрелу. Направь длинную трубку диска наружу. Сдвинь колесо до внутренней втулки.
 
 **DE**
 
-1. Schiebe es mit dem langen Rohr nach außen auf das gezeigte Ende. Stütze den Arm.
+1. Arm stützen. Das lange Rohr der Felge zeigt nach außen. Rad bis zur inneren Buchse schieben.
 
 ### 59 / 73
 
@@ -1504,19 +1564,19 @@ Lade cup.py, load.py oder balance.py unter Modelldateien herunter. Wähle Code �
 
 **EN**
 
-1. Secure the wheel with a bush flush with the axle end.
+1. Slide the outer bush against the hub. Leave about 4 mm of axle showing. Check that the wheel cannot slide sideways.
 
 **NB**
 
-1. Fest hjulet med en bøssing i flukt med akselenden.
+1. Skyv den ytre hylsen inntil navet. La ca. 4 mm av akselen stikke ut. Hjulet skal ikke gli sidelengs.
 
 **RU**
 
-1. Закрепите колесо втулкой вровень с концом оси.
+1. Прижми наружную втулку к ступице. Оставь снаружи около 4 мм оси. Колесо не должно смещаться вбок.
 
 **DE**
 
-1. Sichere das Rad mit einer Buchse bündig am Achsende.
+1. Äußere Buchse an die Nabe schieben. Etwa 4 mm Achse stehen vor. Das Rad darf nicht seitlich rutschen.
 
 ### 60 / 73
 
@@ -1745,19 +1805,19 @@ Lade cup.py, load.py oder balance.py unter Modelldateien herunter. Wähle Code �
 
 **EN**
 
-1. Push a bush flush on the right. Check the red jaw can touch the green beam.
+1. Push a bush flush on the right. The red jaw should touch the two grey tips. Check the slot above it.
 
 **NB**
 
-1. Trykk en bøssing på til den flukter på høyre side. Sjekk at den røde kjeften kan nå den grønne bjelken.
+1. Skyv hylsen helt inn til høyre. Den røde kjeften skal møte begge grå spisser. Sjekk spalten over.
 
 **RU**
 
-1. Справа наденьте втулку вровень с концом. Проверьте, что красная губка достаёт до зелёной балки.
+1. Надень втулку справа вровень с торцом. Красная губка касается обоих серых концов. Проверь щель сверху.
 
 **DE**
 
-1. Schiebe rechts eine Buchse bündig auf. Die rote Backe muss den grünen Balken erreichen.
+1. Rechte Buchse bündig aufschieben. Rotes Maul berührt beide grauen Spitzen. Schlitz darüber prüfen.
 
 ### 70 / 73
 
@@ -1851,23 +1911,23 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 
 **EN**
 
-1. Start empty with both wheels on and the arm level. Keep hands clear.
-2. Under Model files, choose cup.py and Open code in Brick Studio.
+1. Support the arm at level. Leave A and D unplugged for hand checks.
+2. See the 60° gauge, handle and stand under Model files in PYTHON.md.
 
 **NB**
 
-1. Start uten last med begge hjul på og armen vannrett. Hold hendene unna.
-2. Velg cup.py under Modellfiler og Åpne kode i Brick Studio.
+1. Støtt armen vannrett. La A og D være frakoblet ved håndprøve.
+2. Se malen på 60°, hanken og stativet i PYTHON.md under Modellfiler.
 
 **RU**
 
-1. Начните без груза, с обоими колёсами и горизонтальной стрелой. Уберите руки.
-2. В разделе «Файлы модели» выберите cup.py и «Открыть код» в Brick Studio.
+1. Подопри стрелу горизонтально. Для ручной проверки отключи A и D.
+2. См. шаблон 60°, ручку и опору в PYTHON.md в файлах модели.
 
 **DE**
 
-1. Starte ohne Last mit beiden Rädern und waagerechtem Arm. Hände weg.
-2. Wähle unter Modelldateien cup.py und Code öffnen in Brick Studio.
+1. Arm waagerecht stützen. Für den Handtest A und D abstecken.
+2. 60°-Schablone, Henkel und Stütze in PYTHON.md unter Modelldateien ansehen.
 
 ## 2 · Change the batteries · Bytt batterier · Замена батарей · Batterien wechseln
 

@@ -24,3 +24,7 @@ One LDraw unit is 0.4 mm. We checked triangle surfaces in addition to the hole a
 * **Access and wiring.** Both batteries fit and come out through the open back. Unplug D and move the loop aside first. Support the tower on its side to charge from below. Screen, buttons and both USB approaches are clear. Plug withdrawal was checked over 20 mm. D uses 24.7 cm of a 25 cm lead. Keep it snug behind the brick. A uses a 35 cm lead in a wide loop clear of the front. Sampled moving paths use about 34.4 cm across the arm sweep. The old short estimate did not allow for the return loop. Real slack, brakes, slipping, cup swing, polarity and the repeatability of the stopping points still need a physical test.
 
 [Regeneration](BUILD.md) · [Credits and licences](CREDITS.md)
+
+## Supported cup exercise
+
+The old powered homing and pinch exercise is superseded by the level gauge, two fixed shelves, captive paper neck, one-way support and adjustable tray in [the cup exercise](../../../../../robots/low-tower-crane/PYTHON.md). The green crosspiece and its two blue pins now sit one hole farther back. The red gate stops on the grey tips. Use the arm, jaw and lead envelope figures above for the unloaded limits only. The working arm now rises from level up to 23° including allowance. The red jaw starts 60° from its closed stop. The revised controls and fixture have no physical confirmation.
