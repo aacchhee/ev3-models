@@ -21,7 +21,7 @@
   {
    "text": [
     "Keep all motors unplugged. Push the grey 3L axle one hole into the medium motor.\nLeave two holes sticking out.",
-    "La alle motorene være frakoblet. Skyv den grå 3L-akslingen ett hull inn i den mellomstore motoren.\nLa to hull stikke ut.",
+    "La alle motorene være frakoblet. Skyv den grå 3L-akselen ett hull inn i den mellomstore motoren.\nLa to hull stikke ut.",
     "Оставьте все моторы отключёнными. Вставьте серую ось 3L в средний мотор на одно деление.\nСнаружи должны остаться два деления.",
     "Lass alle Motoren abgesteckt. Schiebe die graue 3L-Achse eine Lochbreite in den mittleren Motor.\nLass zwei Lochbreiten herausragen."
    ],
@@ -32,7 +32,7 @@
   {
    "text": [
     "Slide the tan 12-tooth gear onto the axle with its teeth facing away from the motor.\nLeave just over half a hole of axle showing at the tip.",
-    "Skyv det beige tannhjulet med 12 tenner på akslingen med tennene bort fra motoren.\nLa litt over et halvt hull av akslingen stikke ut ytterst.",
+    "Skyv det beige tannhjulet med 12 tenner på akselen med tennene bort fra motoren.\nLa litt over et halvt hull av akselen stikke ut ytterst.",
     "Наденьте бежевую шестерню с 12 зубьями на ось зубьями от мотора.\nОставьте на конце оси чуть больше половины деления.",
     "Schiebe das beige Zahnrad mit 12 Zähnen auf die Achse. Die Zähne zeigen vom Motor weg.\nLass am Ende etwas mehr als eine halbe Lochbreite der Achse herausragen."
    ],
@@ -667,10 +667,10 @@
   },
   {
    "text": [
-    "On each side, push a red 2L axle halfway into the free cross hole at the short end of the bent rail.",
-    "På hver side skyver du en rød 2L-aksling halvveis inn i det ledige krysshullet i den korte enden av den vinklede skinnen.",
+    "On each side, push a red 2L axle halfway into the free cross hole at the short end of the bent beam.",
+    "På hver side skyver du en rød 2L-aksel halvveis inn i det ledige krysshullet i den korte enden av vinkelbjelken.",
     "С каждой стороны вставьте красную ось 2L наполовину в свободное крестовое отверстие на коротком конце изогнутой балки.",
-    "Schiebe auf jeder Seite eine rote 2L-Achse halb in das freie Kreuzloch am kurzen Ende des gebogenen Balkens."
+    "Schiebe auf jeder Seite eine rote 2L-Achse halb in das freie Kreuzloch am kurzen Ende des Winkelbalkens."
    ],
    "parts": "32062-4:2",
    "page": 83,
@@ -710,7 +710,7 @@
   {
    "text": [
     "Slide the 9L axle through the middle holes and the gear. Leave two holes on each side.",
-    "Skyv 9L-akslingen gjennom de midterste hullene og tannhjulet. La to hull stikke ut på hver side.",
+    "Skyv 9L-akselen gjennom de midterste hullene og tannhjulet. La to hull stikke ut på hver side.",
     "Проденьте ось 9L через средние отверстия и шестерню. Оставьте с каждой стороны по два деления.",
     "Schiebe die 9L-Achse durch die mittleren Löcher und das Zahnrad. Lass auf jeder Seite zwei Lochbreiten herausragen."
    ],
@@ -721,7 +721,7 @@
   {
    "text": [
     "Slide a black 5L beam onto each end of the axle through its second hole. Leave one hole of axle showing on each side.",
-    "Skyv en svart 5L-bjelke på hver ende av akslingen gjennom hull 2. La ett hull av akslingen stikke ut på hver side.",
+    "Skyv en svart 5L-bjelke på hver ende av akselen gjennom hull 2. La ett hull av akselen stikke ut på hver side.",
     "На каждый конец оси наденьте чёрную балку 5L вторым отверстием. Оставьте по одному делению оси с каждой стороны.",
     "Stecke auf jedes Achsende einen schwarzen 5L-Balken mit dem zweiten Loch. Lass auf jeder Seite eine Lochbreite der Achse herausragen."
    ],
@@ -732,7 +732,7 @@
   {
    "text": [
     "Point the round holes towards the black pins. Slide the blocks onto the axle until flush.\nThe 5L beams must still swing freely.",
-    "Vend de runde hullene mot de svarte pinnene. Skyv blokkene inn til de flukter med akselenden.\n5L-bjelkene skal fortsatt kunne svinge fritt.",
+    "Vend de runde hullene mot de svarte pinnene. Skyv klossene inn til de flukter med akselenden.\n5L-bjelkene skal fortsatt kunne svinge fritt.",
     "Поверните круглые отверстия к чёрным штифтам. Наденьте блоки заподлицо с концами оси.\nБалки 5L должны свободно поворачиваться.",
     "Richte die runden Löcher zu den schwarzen Stiften aus. Schiebe die Verbinder bündig auf die Achsenden.\nDie 5L-Balken müssen frei schwenken können."
    ],
@@ -765,7 +765,7 @@
   {
    "text": [
     "From outside, push a black pin halfway into each 5L beam. Use the second hole from the end farthest from the axle.",
-    "Trykk en svart pinne halvveis inn i hver 5L-bjelke fra utsiden. Bruk hull 2 fra enden lengst fra akslingen.",
+    "Trykk en svart pinne halvveis inn i hver 5L-bjelke fra utsiden. Bruk hull 2 fra enden lengst fra akselen.",
     "Снаружи вставьте чёрный штифт наполовину в каждую балку 5L. Считайте второе отверстие от дальнего от оси конца.",
     "Drücke von außen einen schwarzen Stift halb in jeden 5L-Balken. Nimm das zweite Loch vom achsfernen Ende."
    ],
@@ -796,7 +796,7 @@
   {
    "text": [
     "Mesh the gears gently.\nLine up each blue pin beside a red axle.\nHold both sides until you fit the short links in step 75.",
-    "Før tannhjulene forsiktig i inngrep.\nPlasser hver blå pinne ved siden av en rød aksling.\nHold begge sider til de korte koblingene er på plass i trinn 75.",
+    "Før tannhjulene forsiktig i inngrep.\nPlasser hver blå pinne ved siden av en rød aksel.\nHold begge sider til de korte koblingene er på plass i trinn 75.",
     "Осторожно введите шестерни в зацепление.\nРасположите каждый синий штифт рядом с красной осью.\nПридерживайте обе стороны, пока не установите короткие соединители на шаге 75.",
     "Bringe die Zahnräder vorsichtig in Eingriff.\nRichte jeden blauen Stift neben einer roten Achse aus.\nHalte beide Seiten fest, bis die kurzen Verbinder in Schritt 75 sitzen."
    ],
@@ -806,7 +806,7 @@
   {
    "text": [
     "Push each black link over a red axle and the blue pin beside it. Put the cross hole on the axle.",
-    "Trykk hver svarte kobling på en rød aksling og den blå pinnen ved siden av. Sett krysshullet på akslingen.",
+    "Trykk hver svarte kobling på en rød aksel og den blå pinnen ved siden av. Sett krysshullet på akselen.",
     "Наденьте каждый чёрный соединитель на красную ось и соседний синий штифт. Крестовое отверстие должно сесть на ось.",
     "Drücke jeden schwarzen Verbinder auf eine rote Achse und den blauen Stift daneben. Das Kreuzloch gehört auf die Achse."
    ],
@@ -817,7 +817,7 @@
   {
    "text": [
     "On each side, count two holes down from the red axle and two down from the blue pin. Press a black pin into each of these holes.",
-    "Tell to hull ned fra den røde akslingen og to ned fra den blå pinnen på hver side. Trykk en svart pinne inn i hvert av disse hullene.",
+    "Tell to hull ned fra den røde akselen og to ned fra den blå pinnen på hver side. Trykk en svart pinne inn i hvert av disse hullene.",
     "С каждой стороны отсчитайте по два отверстия вниз от красной оси и от синего штифта. Вставьте в эти отверстия чёрные штифты.",
     "Gehe auf jeder Seite von der roten Achse und vom blauen Stift jeweils zwei Löcher nach unten. Drücke dort je einen schwarzen Stift ein."
    ],
@@ -1675,10 +1675,10 @@
   },
   {
    "text": [
-    "Slide the bend onto the motor axle. Click both pegs into the long arm.",
-    "Tre knekken på motorakselen. Klikk begge tappene inn i den lange armen.",
-    "Наденьте сгиб на ось мотора. Вставьте оба выступа в длинное плечо.",
-    "Schiebe den Knick auf die Motorachse. Drücke beide Zapfen in den langen Arm."
+    "Slide the cross hole at the end of the short arm onto the motor axle. Click both pegs into the long arm.",
+    "Tre krysshullet i enden av den korte armen på motorakselen. Klikk begge tappene inn i den lange armen.",
+    "Наденьте короткое плечо крестовым отверстием на его конце на ось мотора. Вставьте оба выступа в длинное плечо.",
+    "Schiebe das Kreuzloch am Ende des kurzen Arms auf die Motorachse. Drücke beide Zapfen in den langen Arm."
    ],
    "parts": "",
    "page": 95,
@@ -1821,10 +1821,10 @@
   },
   {
    "text": [
-    "Slide the bend onto the motor axle. Click both pegs into the long arm.",
-    "Tre knekken på motorakselen. Klikk begge tappene inn i den lange armen.",
-    "Наденьте сгиб на ось мотора. Вставьте оба выступа в длинное плечо.",
-    "Schiebe den Knick auf die Motorachse. Drücke beide Zapfen in den langen Arm."
+    "Slide the cross hole at the end of the short arm onto the motor axle. Click both pegs into the long arm.",
+    "Tre krysshullet i enden av den korte armen på motorakselen. Klikk begge tappene inn i den lange armen.",
+    "Наденьте короткое плечо крестовым отверстием на его конце на ось мотора. Вставьте оба выступа в длинное плечо.",
+    "Schiebe das Kreuzloch am Ende des kurzen Arms auf die Motorachse. Drücke beide Zapfen in den langen Arm."
    ],
    "parts": "",
    "page": 100,
@@ -1986,10 +1986,10 @@
   },
   {
    "text": [
-    "Lay two 5L beams across the rails. They raise the EV3 one hole for the rechargeable battery.",
-    "Legg to 5L-bjelker på tvers. De løfter EV3-en ett hull for det oppladbare batteriet.",
-    "Положите поперёк две балки 5L. Они поднимают EV3 на одно отверстие для аккумулятора.",
-    "Lege zwei 5L-Balken quer auf die Träger. Sie heben den EV3 für den Akku um ein Loch an."
+    "Lay two 5L beams across the rails. They raise the EV3 one hole for the rechargeable battery.\nThey stay loose until step 190.",
+    "Legg to 5L-bjelker på tvers. De løfter EV3-en ett hull for det oppladbare batteriet.\nDe ligger løst til trinn 190.",
+    "Положите поперёк две балки 5L. Они поднимают EV3 на одно отверстие для аккумулятора.\nДо шага 190 они лежат свободно.",
+    "Lege zwei 5L-Balken quer auf die Träger. Sie heben den EV3 für den Akku um ein Loch an.\nSie liegen bis Schritt 190 lose."
    ],
    "parts": "32316-0:2",
    "page": 125
@@ -2061,7 +2061,7 @@
   },
   {
    "text": [
-    "Switch off the EV3. Press each latch and unplug the leads at the EV3.",
+    "Switch off the EV3. Press each latch and unplug the cables at the EV3.",
     "Slå av EV3-en. Trykk på låsene og trekk ut kablene på EV3-en.",
     "Выключите EV3. Нажмите на защёлки и отсоедините кабели от блока EV3.",
     "Schalte den EV3 aus. Drücke auf die Rastnasen und ziehe die Kabel am EV3 ab."

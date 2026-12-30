@@ -6,19 +6,19 @@
 
 [LDraw](model.ldr) · [Plan](plan.json) · [Sources and rebuilding](CREDITS.md)
 
-**EN** · Two large motors drive the rabbit. The medium motor tips the head and its long ears. Two black 5L side beams and their braces replace the fork and bushes so the gears can turn. A small gear turns a larger one to slow the nod.
+**EN** · Two large motors push the hind legs. The medium motor tips the head and its long ears. A small gear turns a larger one to slow the nod.
 
 Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Redrawn by Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · We raised the EV3 by one hole for the battery and adapted the ear supports. Two side beams replace the fork to clear the gears.
 
-**NB** · To store motorer driver kaninen. Den mellomstore motoren vipper hodet og de lange ørene. To svarte 5L-bjelker på sidene med avstivere erstatter gaffelen og hylsene slik at tannhjulene kan dreie. Et lite tannhjul driver et større, så kaninen nikker langsomt.
+**NB** · To store motorer driver bakbeina. Den mellomstore motoren vipper hodet og de lange ørene. Et lite tannhjul driver et større, så kaninen nikker langsomt.
 
 Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Tegnet på nytt av Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · Vi løftet EV3-en ett hull for å gi plass til batteriet og tilpasset ørefestene. To sidebjelker erstatter gaffelen for å gi plass til tannhjulene.
 
-**RU** · Два больших мотора приводят кролика в движение. Средний мотор наклоняет голову вместе с длинными ушами. Вместо вилки и втулок мы поставили по бокам две чёрные балки 5L с распорками, чтобы шестерни могли вращаться. Маленькая шестерня вращает большую, поэтому кролик кивает медленно.
+**RU** · Два больших мотора двигают задние лапы. Средний мотор наклоняет голову вместе с длинными ушами. Маленькая шестерня вращает большую, поэтому кролик кивает медленно.
 
 Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Перерисовано Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · Мы подняли EV3 на одно отверстие для батареи и изменили крепления ушей. Чтобы освободить место для шестерён, мы заменили вилку двумя боковыми балками.
 
-**DE** · Zwei große Motoren treiben das Kaninchen an. Der mittlere Motor neigt den Kopf mitsamt den langen Ohren. Zwei schwarze 5L-Seitenbalken mit Streben ersetzen Gabel und Buchsen, damit die Zahnräder frei laufen. Ein kleines Zahnrad treibt ein größeres an. So nickt das Kaninchen langsam.
+**DE** · Zwei große Motoren treiben die Hinterbeine an. Der mittlere Motor neigt den Kopf mitsamt den langen Ohren. Ein kleines Zahnrad treibt ein größeres an. So nickt das Kaninchen langsam.
 
 Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet von Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · Wir haben den EV3 für den Akku um ein Loch angehoben und die Ohrhalter angepasst. Zwei seitliche Balken ersetzen die Gabel und lassen den Zahnrädern Platz.
 
@@ -27,7 +27,7 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 Keep all motors unplugged. Push the grey 3L axle one hole into the medium motor.
 Leave two holes sticking out.
 
-La alle motorene være frakoblet. Skyv den grå 3L-akslingen ett hull inn i den mellomstore motoren.
+La alle motorene være frakoblet. Skyv den grå 3L-akselen ett hull inn i den mellomstore motoren.
 La to hull stikke ut.
 
 Оставьте все моторы отключёнными. Вставьте серую ось 3L в средний мотор на одно деление.
@@ -45,8 +45,8 @@ Lass zwei Lochbreiten herausragen.
 Slide the tan 12-tooth gear onto the axle with its teeth facing away from the motor.
 Leave just over half a hole of axle showing at the tip.
 
-Skyv det beige tannhjulet med 12 tenner på akslingen med tennene bort fra motoren.
-La litt over et halvt hull av akslingen stikke ut ytterst.
+Skyv det beige tannhjulet med 12 tenner på akselen med tennene bort fra motoren.
+La litt over et halvt hull av akselen stikke ut ytterst.
 
 Наденьте бежевую шестерню с 12 зубьями на ось зубьями от мотора.
 Оставьте на конце оси чуть больше половины деления.
@@ -850,13 +850,13 @@ Schließe die andere Seite. Setze den Balken auf alle drei Stifte.
 
 ### 62
 
-On each side, push a red 2L axle halfway into the free cross hole at the short end of the bent rail.
+On each side, push a red 2L axle halfway into the free cross hole at the short end of the bent beam.
 
-På hver side skyver du en rød 2L-aksling halvveis inn i det ledige krysshullet i den korte enden av den vinklede skinnen.
+På hver side skyver du en rød 2L-aksel halvveis inn i det ledige krysshullet i den korte enden av vinkelbjelken.
 
 С каждой стороны вставьте красную ось 2L наполовину в свободное крестовое отверстие на коротком конце изогнутой балки.
 
-Schiebe auf jeder Seite eine rote 2L-Achse halb in das freie Kreuzloch am kurzen Ende des gebogenen Balkens.
+Schiebe auf jeder Seite eine rote 2L-Achse halb in das freie Kreuzloch am kurzen Ende des Winkelbalkens.
 
 ![62](../../../../../robots/east3r-bunny/guide/62.webp)
 
@@ -908,7 +908,7 @@ Lass eine halbe Lochbreite Platz zwischen der flachen Rückseite und dem Rahmen.
 
 Slide the 9L axle through the middle holes and the gear. Leave two holes on each side.
 
-Skyv 9L-akslingen gjennom de midterste hullene og tannhjulet. La to hull stikke ut på hver side.
+Skyv 9L-akselen gjennom de midterste hullene og tannhjulet. La to hull stikke ut på hver side.
 
 Проденьте ось 9L через средние отверстия и шестерню. Оставьте с каждой стороны по два деления.
 
@@ -922,7 +922,7 @@ Schiebe die 9L-Achse durch die mittleren Löcher und das Zahnrad. Lass auf jeder
 
 Slide a black 5L beam onto each end of the axle through its second hole. Leave one hole of axle showing on each side.
 
-Skyv en svart 5L-bjelke på hver ende av akslingen gjennom hull 2. La ett hull av akslingen stikke ut på hver side.
+Skyv en svart 5L-bjelke på hver ende av akselen gjennom hull 2. La ett hull av akselen stikke ut på hver side.
 
 На каждый конец оси наденьте чёрную балку 5L вторым отверстием. Оставьте по одному делению оси с каждой стороны.
 
@@ -937,7 +937,7 @@ Stecke auf jedes Achsende einen schwarzen 5L-Balken mit dem zweiten Loch. Lass a
 Point the round holes towards the black pins. Slide the blocks onto the axle until flush.
 The 5L beams must still swing freely.
 
-Vend de runde hullene mot de svarte pinnene. Skyv blokkene inn til de flukter med akselenden.
+Vend de runde hullene mot de svarte pinnene. Skyv klossene inn til de flukter med akselenden.
 5L-bjelkene skal fortsatt kunne svinge fritt.
 
 Поверните круглые отверстия к чёрным штифтам. Наденьте блоки заподлицо с концами оси.
@@ -982,7 +982,7 @@ Drücke jeden Winkel auf drei Stifte. Drehe die kurzen Arme nach außen.
 
 From outside, push a black pin halfway into each 5L beam. Use the second hole from the end farthest from the axle.
 
-Trykk en svart pinne halvveis inn i hver 5L-bjelke fra utsiden. Bruk hull 2 fra enden lengst fra akslingen.
+Trykk en svart pinne halvveis inn i hver 5L-bjelke fra utsiden. Bruk hull 2 fra enden lengst fra akselen.
 
 Снаружи вставьте чёрный штифт наполовину в каждую балку 5L. Считайте второе отверстие от дальнего от оси конца.
 
@@ -1023,7 +1023,7 @@ Line up each blue pin beside a red axle.
 Hold both sides until you fit the short links in step 75.
 
 Før tannhjulene forsiktig i inngrep.
-Plasser hver blå pinne ved siden av en rød aksling.
+Plasser hver blå pinne ved siden av en rød aksel.
 Hold begge sider til de korte koblingene er på plass i trinn 75.
 
 Осторожно введите шестерни в зацепление.
@@ -1040,7 +1040,7 @@ Halte beide Seiten fest, bis die kurzen Verbinder in Schritt 75 sitzen.
 
 Push each black link over a red axle and the blue pin beside it. Put the cross hole on the axle.
 
-Trykk hver svarte kobling på en rød aksling og den blå pinnen ved siden av. Sett krysshullet på akslingen.
+Trykk hver svarte kobling på en rød aksel og den blå pinnen ved siden av. Sett krysshullet på akselen.
 
 Наденьте каждый чёрный соединитель на красную ось и соседний синий штифт. Крестовое отверстие должно сесть на ось.
 
@@ -1056,7 +1056,7 @@ Drücke jeden schwarzen Verbinder auf eine rote Achse und den blauen Stift daneb
 
 On each side, count two holes down from the red axle and two down from the blue pin. Press a black pin into each of these holes.
 
-Tell to hull ned fra den røde akslingen og to ned fra den blå pinnen på hver side. Trykk en svart pinne inn i hvert av disse hullene.
+Tell to hull ned fra den røde akselen og to ned fra den blå pinnen på hver side. Trykk en svart pinne inn i hvert av disse hullene.
 
 С каждой стороны отсчитайте по два отверстия вниз от красной оси и от синего штифта. Вставьте в эти отверстия чёрные штифты.
 
@@ -2112,13 +2112,13 @@ Drehe die Balken, bis beide Stifte passen. Drücke die runden Enden in die Löch
 
 ### 159
 
-Slide the bend onto the motor axle. Click both pegs into the long arm.
+Slide the cross hole at the end of the short arm onto the motor axle. Click both pegs into the long arm.
 
-Tre knekken på motorakselen. Klikk begge tappene inn i den lange armen.
+Tre krysshullet i enden av den korte armen på motorakselen. Klikk begge tappene inn i den lange armen.
 
-Наденьте сгиб на ось мотора. Вставьте оба выступа в длинное плечо.
+Наденьте короткое плечо крестовым отверстием на его конце на ось мотора. Вставьте оба выступа в длинное плечо.
 
-Schiebe den Knick auf die Motorachse. Drücke beide Zapfen in den langen Arm.
+Schiebe das Kreuzloch am Ende des kurzen Arms auf die Motorachse. Drücke beide Zapfen in den langen Arm.
 
 ![159](../../../../../robots/east3r-bunny/guide/159.webp)
 
@@ -2292,13 +2292,13 @@ Drehe die Balken, bis beide Stifte passen. Drücke die runden Enden in die Löch
 
 ### 173
 
-Slide the bend onto the motor axle. Click both pegs into the long arm.
+Slide the cross hole at the end of the short arm onto the motor axle. Click both pegs into the long arm.
 
-Tre knekken på motorakselen. Klikk begge tappene inn i den lange armen.
+Tre krysshullet i enden av den korte armen på motorakselen. Klikk begge tappene inn i den lange armen.
 
-Наденьте сгиб на ось мотора. Вставьте оба выступа в длинное плечо.
+Наденьте короткое плечо крестовым отверстием на его конце на ось мотора. Вставьте оба выступа в длинное плечо.
 
-Schiebe den Knick auf die Motorachse. Drücke beide Zapfen in den langen Arm.
+Schiebe das Kreuzloch am Ende des kurzen Arms auf die Motorachse. Drücke beide Zapfen in den langen Arm.
 
 ![173](../../../../../robots/east3r-bunny/guide/173.webp)
 
@@ -2495,12 +2495,16 @@ Stecke den einzelnen Stift in den Querbalken. Drücke die beiden anderen in den 
 ### 189
 
 Lay two 5L beams across the rails. They raise the EV3 one hole for the rechargeable battery.
+They stay loose until step 190.
 
 Legg to 5L-bjelker på tvers. De løfter EV3-en ett hull for det oppladbare batteriet.
+De ligger løst til trinn 190.
 
 Положите поперёк две балки 5L. Они поднимают EV3 на одно отверстие для аккумулятора.
+До шага 190 они лежат свободно.
 
 Lege zwei 5L-Balken quer auf die Träger. Sie heben den EV3 für den Akku um ein Loch an.
+Sie liegen bis Schritt 190 lose.
 
 ![189](../../../../../robots/east3r-bunny/guide/189.webp)
 
@@ -2612,7 +2616,7 @@ Verbinde den anderen großen Motor über ein 25 cm langes Kabel mit C. Prüfe, o
 
 ### 196
 
-Switch off the EV3. Press each latch and unplug the leads at the EV3.
+Switch off the EV3. Press each latch and unplug the cables at the EV3.
 
 Slå av EV3-en. Trykk på låsene og trekk ut kablene på EV3-en.
 

@@ -55,10 +55,25 @@ def main():
         assert abs(rows[pin][2][0, 3]) - shoulder == face
         assert not len(hits(triangles(pin), triangles(seat))), pin
     for axle, rim, tyre, pointer in [(13, 81, 82, 83), (38, 87, 88, 89)]:
-        tip = triangles(pointer)
-        assert np.isclose(abs(triangles(axle)[:, :, 0]).max() - abs(tip[:, :, 0]).min(), 8.5)
-        assert not len(hits(triangles(rim), tip)) and not len(hits(triangles(tyre), tip))
-    print("Both pointers clear the tyres and rims. All four stop flanges seat outside the bores.")
+        def span(index, reach=math.inf):
+            """Smallest and largest distance from the centre plane, up to a reach around the axle."""
+            points = triangles(index).reshape(-1, 3)
+            x = abs(points[np.hypot(points[:, 1], points[:, 2]) < reach, 0])
+            return x.min(), x.max()
+        end, tread = span(axle)[1], span(tyre)
+        hub, beam, tip = span(rim, 12), span(39 if axle == 38 else 14), abs(rows[pointer][2][0, 3])
+        # As in the original photos, the rim sits over the outer beam and one hole of axle sticks out past the tyre.
+        assert np.allclose(tread, [114, 168]) and np.isclose(end - tread[1], 19.5)
+        assert np.isclose(hub[0] - beam[1], 1)
+        # The tip holds the axle over its whole bore of 20 LDU and starts at the hub.
+        assert np.isclose(tip - 10, hub[1]) and tip + 10 < end
+        assert not len(hits(triangles(rim), triangles(pointer))) and not len(hits(triangles(tyre), triangles(pointer)))
+        for near in range(1, 129):
+            if near not in (axle, rim, tyre):
+                assert not len(hits(triangles(rim), triangles(near))), (rim, near)
+                assert not len(hits(triangles(tyre), triangles(near))), (tyre, near)
+    print("Both wheels sit over the outer beams and clear every part. Both tips are fully on their axles.")
+    print("All four stop flanges seat outside the bores.")
 
     assert rows[96][1] == rows[113][1] == '32270.dat'
     motor, fork = triangles(96), triangles(113)

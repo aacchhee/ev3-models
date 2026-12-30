@@ -6,19 +6,19 @@
 
 [LDraw](model.ldr) · [Plan](plan.json) · [Sources and rebuilding](CREDITS.md)
 
-**EN** · Each large motor turns one wheel. Drive the wheels in opposite directions to turn on the spot. Four red pins hold the lift steady while the fork moves. Use the 25 cm cable for A and two 35 cm cables for B and C. The medium motor raises the fork through two 12-tooth gears.
+**EN** · Each large motor turns one wheel. Drive the wheels in opposite directions to turn on the spot. Four red pins hold the lift steady while the fork moves. The medium motor raises the fork through two 12-tooth gears.
 
 Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Redrawn by Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · Two 12-tooth gears replace the knob wheels.
 
-**NB** · Hver stor motor driver ett hjul. Kjør hjulene hver sin vei for å snu på stedet. Fire røde pinner holder løftemekanismen fast når gaffelen beveger seg. Bruk kabelen på 25 cm til A og to kabler på 35 cm til B og C. Den mellomstore motoren løfter gaffelen med to tannhjul med 12 tenner hver.
+**NB** · Hver stor motor driver ett hjul. Kjør hjulene hver sin vei for å snu på stedet. Fire røde pinner holder løftemekanismen fast når gaffelen beveger seg. Den mellomstore motoren løfter gaffelen med to tannhjul med 12 tenner hver.
 
 Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Tegnet på nytt av Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · To tannhjul med 12 tenner erstatter knasthjulene.
 
-**RU** · Каждый большой мотор вращает одно колесо. Вращайте колёса в разные стороны для разворота на месте. Четыре красных штифта удерживают подъёмник на месте при движении вилки. Для A возьмите кабель 25 см, для B и C два кабеля по 35 см. Средний мотор поднимает вилку через две шестерни по 12 зубьев.
+**RU** · Каждый большой мотор вращает одно колесо. Вращайте колёса в разные стороны для разворота на месте. Четыре красных штифта удерживают подъёмник на месте при движении вилки. Средний мотор поднимает вилку через две шестерни по 12 зубьев.
 
 Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Перерисовано Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · Две шестерни по 12 зубьев заменяют кулачковые колёса.
 
-**DE** · Jeder große Motor treibt ein Rad an. Drehe die Räder gegenläufig, um auf der Stelle zu wenden. Vier rote Stifte halten den Heber fest, wenn sich die Gabel bewegt. Nimm das 25 cm lange Kabel für A und zwei 35 cm lange Kabel für B und C. Der mittlere Motor hebt die Gabel über zwei Zahnräder mit je 12 Zähnen.
+**DE** · Jeder große Motor treibt ein Rad an. Drehe die Räder gegenläufig, um auf der Stelle zu wenden. Vier rote Stifte halten den Heber fest, wenn sich die Gabel bewegt. Der mittlere Motor hebt die Gabel über zwei Zahnräder mit je 12 Zähnen.
 
 Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet von Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · Zwei Zahnräder mit je 12 Zähnen ersetzen die Knopfräder.
 
@@ -720,13 +720,17 @@ Ziehe den Reifen auf die Felge. Prüfe, ob beide Ränder in den Rillen sitzen.
 
 ### 56
 
-Slide the wheel on from outside with the spokes facing you. Leave a turning gap.
+Slide the wheel on from outside with the spokes facing you, until the hub almost touches the beam.
+About one hole of the axle sticks out past the tyre.
 
-Skyv hjulet på utenfra med eikene mot deg. La hjulet gå fritt.
+Skyv hjulet på utenfra med eikene mot deg, til navet nesten berører bjelken.
+Akselen stikker omtrent ett hull ut forbi dekket.
 
-Наденьте колесо снаружи спицами к себе. Оставьте зазор для вращения.
+Наденьте колесо снаружи спицами к себе так, чтобы ступица почти касалась балки.
+Ось выступает за шину примерно на одно отверстие.
 
-Schiebe das Rad von außen mit den Speichen zu dir auf. Lass etwas Spiel.
+Schiebe das Rad von außen mit den Speichen zu dir auf, bis die Nabe den Träger fast berührt.
+Die Achse steht etwa ein Loch weit über den Reifen hinaus.
 
 ![56](../../../../../robots/driving-bas3/guide/56.webp)
 
@@ -734,15 +738,17 @@ Schiebe das Rad von außen mit den Speichen zu dir auf. Lass etwas Spiel.
 
 ### 57
 
-Press the white tip onto the axle. Spin the wheel to check the gap.
+Press the white tip onto the axle, right up to the hub. Spin the wheel to check that it does not rub on the beam.
 
-Trykk den hvite spissen på akselen. Drei hjulet for å sjekke klaringen.
+Trykk den hvite spissen på akselen, helt inntil navet. Drei hjulet og sjekk at det ikke gnisser mot bjelken.
 
-Наденьте белый наконечник на ось. Прокрутите колесо и проверьте зазор.
+Наденьте белый наконечник на ось вплотную к ступице. Прокрутите колесо и проверьте, что оно не трётся о балку.
 
-Drücke die weiße Spitze auf die Achse. Drehe das Rad und prüfe den Abstand.
+Drücke die weiße Spitze auf die Achse, bis an die Nabe. Drehe das Rad und prüfe, dass es nicht am Träger schleift.
 
 ![57](../../../../../robots/driving-bas3/guide/57.webp)
+
+![57](../../../../../robots/driving-bas3/guide/57-d.webp)
 
 ### 58
 
@@ -782,13 +788,17 @@ Ziehe den Reifen auf die Felge. Prüfe, ob beide Ränder in den Rillen sitzen.
 
 ### 61
 
-Slide the wheel on from outside with the spokes facing you. Leave a turning gap.
+Slide the wheel on from outside with the spokes facing you, until the hub almost touches the beam.
+About one hole of the axle sticks out past the tyre.
 
-Skyv hjulet på utenfra med eikene mot deg. La hjulet gå fritt.
+Skyv hjulet på utenfra med eikene mot deg, til navet nesten berører bjelken.
+Akselen stikker omtrent ett hull ut forbi dekket.
 
-Наденьте колесо снаружи спицами к себе. Оставьте зазор для вращения.
+Наденьте колесо снаружи спицами к себе так, чтобы ступица почти касалась балки.
+Ось выступает за шину примерно на одно отверстие.
 
-Schiebe das Rad von außen mit den Speichen zu dir auf. Lass etwas Spiel.
+Schiebe das Rad von außen mit den Speichen zu dir auf, bis die Nabe den Träger fast berührt.
+Die Achse steht etwa ein Loch weit über den Reifen hinaus.
 
 ![61](../../../../../robots/driving-bas3/guide/61.webp)
 
@@ -796,15 +806,17 @@ Schiebe das Rad von außen mit den Speichen zu dir auf. Lass etwas Spiel.
 
 ### 62
 
-Press the white tip onto the axle. Spin the wheel to check the gap.
+Press the white tip onto the axle, right up to the hub. Spin the wheel to check that it does not rub on the beam.
 
-Trykk den hvite spissen på akselen. Drei hjulet for å sjekke klaringen.
+Trykk den hvite spissen på akselen, helt inntil navet. Drei hjulet og sjekk at det ikke gnisser mot bjelken.
 
-Наденьте белый наконечник на ось. Прокрутите колесо и проверьте зазор.
+Наденьте белый наконечник на ось вплотную к ступице. Прокрутите колесо и проверьте, что оно не трётся о балку.
 
-Drücke die weiße Spitze auf die Achse. Drehe das Rad und prüfe den Abstand.
+Drücke die weiße Spitze auf die Achse, bis an die Nabe. Drehe das Rad und prüfe, dass es nicht am Träger schleift.
 
 ![62](../../../../../robots/driving-bas3/guide/62.webp)
+
+![62](../../../../../robots/driving-bas3/guide/62-d.webp)
 
 ### 63
 
@@ -836,7 +848,7 @@ Stecke die rote Achse von vorne in die Nabe. Lass ein Loch überstehen.
 
 Use a 12-tooth bevel gear here instead of the knob wheel. Slide it up to the hub.
 
-Bruk et konisk tannhjul med 12 tenner i stedet for knotthjulet. Skyv det inntil navet.
+Bruk et konisk tannhjul med 12 tenner i stedet for knasthjulet. Skyv det inntil navet.
 
 Вместо кулачкового колеса возьмите коническую шестерню с 12 зубьями. Сдвиньте её до ступицы.
 
@@ -1178,7 +1190,7 @@ Schiebe den zweiten Arm auf beide Achsen. Halte die Arme parallel.
 
 ### 91
 
-Plug a 25 cm lead into the medium motor first. Guide its loose end through the frame with the motor.
+Plug a 25 cm cable into the medium motor first. Guide its loose end through the frame with the motor.
 Hold the lift until step 92.
 
 Sett først en 25 cm kabel i den mellomstore motoren. Før den løse enden gjennom rammen med motoren.
@@ -1211,12 +1223,16 @@ Stecke auf jeder Seite zwei rote Stifte übereinander ein. Drücke alle vier Buc
 ### 93
 
 Bring the 25 cm cable out on the left and click it into A. Turn the fork by hand and check the cable stays clear.
+Left and right are as seen from behind, looking towards the fork.
 
 Før kabelen på 25 cm ut til venstre og klikk den i A. Drei gaffelen for hånd og sjekk at kabelen går fritt.
+Venstre og høyre er sett bakfra, mot gaffelen.
 
 Выведите кабель 25 см слева и вставьте в A. Поверните вилку рукой и проверьте зазор до кабеля.
+Лево и право указаны, если смотреть сзади в сторону вилки.
 
 Führe das 25 cm lange Kabel links heraus und stecke es in A. Drehe die Gabel von Hand und prüfe den Abstand zum Kabel.
+Links und rechts gelten von hinten gesehen, mit Blick zur Gabel.
 
 ![93](../../../../../robots/driving-bas3/guide/93.webp)
 
@@ -1250,7 +1266,7 @@ Die Farben zeigen den Verlauf der schwarzen Kabel.
 
 Connect the right motor to C with a 35 cm cable.
 Keep the loop close to the EV3 above the tyre.
-Move the fork slowly by hand through its full travel. Keep all leads clear of the fork and wheels.
+Move the fork slowly by hand through its full travel. Keep all cables clear of the fork and wheels.
 
 Koble høyre motor til C med en 35 cm kabel.
 Hold løkken nær EV3-klossen over dekket.
@@ -1274,7 +1290,7 @@ Bewege die Gabel langsam von Hand ganz auf und ab. Halte alle Kabel von Gabel un
 
 ### 96
 
-Switch off the EV3. Press each latch and unplug the leads at the EV3.
+Switch off the EV3. Press each latch and unplug the cables at the EV3.
 
 Slå av EV3-en. Trykk på låsene og trekk ut kablene på EV3-en.
 
@@ -1286,14 +1302,14 @@ Schalte den EV3 aus. Drücke auf die Rastnasen und ziehe die Kabel am EV3 ab.
 
 ### 97
 
-The leads are hidden here and in the next step. Move the loose ends aside.
+The cables are hidden here and in the next step. Move the loose ends aside.
 Pull each black side brace straight out with its two upper pins. Leave both wheels on.
 
 Kablene er skjult her og i neste trinn. Flytt de løse endene til siden.
 Trekk hver sidestøtte rett ut med de to øvre pinnene. La hjulene sitte på.
 
 Здесь и на следующем рисунке кабели не показаны. Отведите свободные концы в сторону.
-Снимите боковые опоры с двумя верхними штифтами. Оба колеса оставьте на месте.
+Снимите боковые опоры прямо в стороны вместе с двумя верхними штифтами. Оба колеса оставьте на месте.
 
 Hier und im nächsten Schritt sind die Kabel ausgeblendet. Lege die losen Enden zur Seite.
 Ziehe beide Seitenstützen mit den beiden oberen Stiften gerade heraus. Lass die Räder montiert.
@@ -1306,7 +1322,7 @@ Lift the EV3 straight up off its four pins.
 
 Løft EV3-en rett opp fra de fire pinnene.
 
-Поднимите блок EV3 с четырёх штифтов.
+Поднимите блок EV3 прямо вверх с четырёх штифтов.
 
 Hebe den EV3 gerade von den vier Stiften ab.
 

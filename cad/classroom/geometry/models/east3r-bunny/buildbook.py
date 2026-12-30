@@ -85,15 +85,15 @@ def section(items, detail):
             panel = draw.straight([(*scene[i], True) for i in (255, 253)],
                                   [0, 0, -1], 496, 338, up=-items[255][2][:3, 1])
         else:
-            panel = depth(scene, detail)
-            panel.thumbnail((496, 338))
+            panel = depth(scene, detail, 'wrong' if wrong else 'right')
+            panel = panel.crop((345, 41, 841, 379))  # The gear and the frame beam beside it, in full size.
         left = 510 * int(wrong)
         canvas.paste(panel, (left + (510 - panel.width)//2, 48 + (338 - panel.height)//2))
         draw.tick(canvas, not wrong, xy=(left + 6, 6))
     return canvas
 
 
-def depth(items, detail):
+def depth(items, detail, pose='seated'):
     """Show the seated connector at full scale through the receiving parts."""
     import numpy as np
     shaft, *seats = detail
@@ -134,7 +134,7 @@ def depth(items, detail):
                     strips.append(np.stack(triangle, axis=1))
                     inks.append(codes[pick])
             mesh, codes = np.concatenate(strips), np.concatenate(inks)
-        label = f'section-{shaft}-{seat}'
+        label = f'section-{shaft}-{seat}-{pose}'  # Meshes are cached by name.
         draw.TUBE[label + '.dat'] = mesh, codes
         pieces[seat] = label, colour, np.eye(4)
     return plates.detail_picture(pieces, dict(kind='cutaway', axle=shaft, eye=eye, size=([520, 820] if abs(axis[1]) > .7 else [900, 420]),
