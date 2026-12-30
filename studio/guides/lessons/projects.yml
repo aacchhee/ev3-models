@@ -1060,7 +1060,7 @@ robots:
       - ["Download dock.py from Model files at the bottom of this page. Open it in Brick Studio with Open code. Start it on the EV3 when the box is in place.", "Last ned dock.py fra Modellfiler nederst på denne siden. Åpne filen i Brick Studio med Åpne kode. Start programmet på EV3-en når esken står på plass.", "Скачайте dock.py: ссылка «Файлы модели» внизу этой страницы. Откройте файл в Brick Studio кнопкой «Открыть код». Запустите программу на EV3, когда коробка будет на месте.", "Lade dock.py herunter, unter Modelldateien am Ende dieser Seite. Öffne die Datei in Brick Studio mit Code öffnen. Starte das Programm auf dem EV3, wenn der Karton steht."]
   - models: [ev3ram-never-ending-game]
     summary: ["Press the lever and the machine pushes it back.", "Trykk på spaken, så skyver maskinen den tilbake.", "Нажмите рычаг, и машина вернёт его назад.", "Drücke den Hebel und die Maschine schiebt ihn zurück."]
-    projects: ["tap", "react"]
+    projects: ["tap", "react", "knock"]
     use:
       - ["Before you switch on, check both cables and turn the arm by hand.", "Sjekk begge kablene og drei armen for hånd før du slår på.", "До включения проверьте оба провода и поверните плечо рукой.", "Prüfe vor dem Einschalten beide Kabel und drehe den Arm von Hand."]
       - ["Select a .py file under Model files. In Brick Studio choose Open code. Press and release the centre button to start. Press it again to stop.", "Velg en .py-fil under Modellfiler. Velg Åpne kode i Brick Studio. Trykk på midtknappen og slipp for å starte. Trykk igjen for å stoppe.", "Выберите файл .py в разделе «Файлы модели». В Brick Studio нажмите «Открыть код». Нажмите и отпустите центральную кнопку для запуска. Нажмите снова для остановки.", "Wähle unter Modelldateien eine .py-Datei. Wähle in Brick Studio Code öffnen. Zum Start die Mitteltaste drücken und loslassen. Zum Stoppen erneut drücken."]
@@ -1071,7 +1071,7 @@ robots:
       - ["Time four returns. Which mood can you recognise with the sound off?", "Ta tiden på fire returer. Hvilket humør kjenner du igjen uten lyd?", "Засеките четыре возврата. Какое настроение вы узнаете без звука?", "Miss vier Rückläufe. Welche Stimmung erkennst du ohne Ton?"]
   - models: [ev3ram-never-ending-game-core]
     summary: ["Press the lever and the machine pushes it back.", "Trykk på spaken, så skyver maskinen den tilbake.", "Нажмите рычаг, и машина вернёт его назад.", "Drücke den Hebel und die Maschine schiebt ihn zurück."]
-    projects: ["tap", "react"]
+    projects: ["tap", "react", "knock"]
     use:
       - ["Before you switch on, check both cables and turn the arm by hand.", "Sjekk begge kablene og drei armen for hånd før du slår på.", "До включения проверьте оба провода и поверните плечо рукой.", "Prüfe vor dem Einschalten beide Kabel und drehe den Arm von Hand."]
       - ["Core • Leave off the panels and two deck beams. Two 32009 beams and axle 60485 form the arm.", "Core • Utelat panelene og to bjelker i dekket. Bygg armen med to 32009 og aksel 60485.", "Core • Уберите панели и две балки настила. Соберите рычаг из двух 32009 и оси 60485.", "Core • Verkleidungen und zwei Deckbalken weglassen. Arm aus zwei 32009 und Achse 60485 bauen."]
