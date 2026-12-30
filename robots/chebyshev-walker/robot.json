@@ -1,0 +1,6 @@
+{
+  "name": "Chebyshev Walker",
+  "api": ["chebyshev-walker"],
+  "guide": "illustrated",
+  "model": "robots/chebyshev-walker/cad/model.ldr"
+}
