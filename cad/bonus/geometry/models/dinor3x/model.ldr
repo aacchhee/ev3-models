@@ -1048,7 +1048,7 @@
 0 !BRICKSTUDIO ID 383
 1 0 55 10.167603 302.583802 0 0 1 0.87081 0.49162 0 -0.49162 0.87081 0 6575a.dat
 0 STEP
-0 // 142 | PDF 115-115 | Slide the red bush into the gap in the split block. Push the blade axle through both sides and the bush. Pin the block at hole 4 of the bend and insert the blue pin cross end first.
+0 // 142 | PDF 115-115 | Slide the red bush into the gap in the split block. Push the blade axle through the near side into the bush until the blade stops. Pin the block at hole 4 of the bend and insert the blue pin cross end first.
 0 !BRICKSTUDIO ID 384
 1 4 60 -70.117527 215.446579 0 -1 0 -0.587785 0 -0.809017 0.809017 0 -0.587785 41678.dat
 0 !BRICKSTUDIO ID 385
@@ -1102,7 +1102,7 @@
 0 !BRICKSTUDIO ID 404
 1 0 -55 10.167603 302.583802 0 0 -1 -0.87081 0.49162 0 0.49162 0.87081 0 6575a.dat
 0 STEP
-0 // 148 | PDF 118-118 | Slide the red bush into the gap in the split block. Push the blade axle through both sides and the bush. Pin the block at hole 4 of the bend and insert the blue pin cross end first.
+0 // 148 | PDF 118-118 | Slide the red bush into the gap in the split block. Push the blade axle through the near side into the bush until the blade stops. Pin the block at hole 4 of the bend and insert the blue pin cross end first.
 0 !BRICKSTUDIO ID 405
 1 4 -60 -70.117527 215.446579 0 -1 0 -0.587785 0 -0.809017 0.809017 0 -0.587785 41678.dat
 0 !BRICKSTUDIO ID 406

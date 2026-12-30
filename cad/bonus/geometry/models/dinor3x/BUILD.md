@@ -2154,13 +2154,13 @@ LEGO MINDSTORMS EV3 · 31313 · Lasse S. Lauesen · [PDF](https://www.lego.com/c
 
 [PDF 115](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf#page=115) · 1 × `2780:0` · 1 × `32348:0` · 1 × `3713:4` · 1 × `41678:4` · 1 × `43093:1` · 1 × `98568:4`
 
-**EN** · Slide the red bush into the gap in the split block. Push the blade axle through both sides and the bush. Pin the block at hole 4 of the bend and insert the blue pin cross end first.
+**EN** · Slide the red bush into the gap in the split block. Push the blade axle through the near side into the bush until the blade stops. Pin the block at hole 4 of the bend and insert the blue pin cross end first.
 
-**NB** · Skyv den røde bøssingen inn i spalten i blokken. Skyv bladakselen gjennom begge veggene og bøssingen. Fest blokken i hull 4 i bøyen og sett inn den blå pinnen med kryssenden først.
+**NB** · Skyv den røde bøssingen inn i spalten i blokken. Skyv akselen på bladet gjennom den nærmeste veggen og inn i bøssingen til bladet stopper. Fest blokken i hull 4 i bøyen og sett inn den blå pinnen med kryssenden først.
 
-**RU** · Вставьте красную втулку в зазор между стенками блока. Проденьте ось лезвия через обе стенки и втулку. Закрепите блок в отверстии 4 на сгибе и вставьте синий штифт крестовым концом вперёд.
+**RU** · Вставьте красную втулку в зазор между стенками блока. Вставьте ось лезвия через ближнюю стенку во втулку до упора. Закрепите блок в отверстии 4 на сгибе и вставьте синий штифт крестовым концом вперёд.
 
-**DE** · Schiebe die rote Buchse in den Spalt des Blocks. Schiebe die Klingenachse durch beide Wände und die Buchse. Befestige den Block an Loch 4 im Knick und stecke den blauen Stift mit dem Kreuzende zuerst ein.
+**DE** · Schiebe die rote Buchse in den Spalt des Blocks. Schiebe die Klingenachse durch die dir zugewandte Wand in die Buchse, bis die Klinge anliegt. Befestige den Block an Loch 4 im Knick und stecke den blauen Stift mit dem Kreuzende zuerst ein.
 
 ![DINOR3X · 142](steps/dinor3x-142.png)
 
@@ -2248,13 +2248,13 @@ LEGO MINDSTORMS EV3 · 31313 · Lasse S. Lauesen · [PDF](https://www.lego.com/c
 
 [PDF 118](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf#page=118) · 1 × `2780:0` · 1 × `32348:0` · 1 × `3713:4` · 1 × `41678:4` · 1 × `43093:1` · 1 × `98568:4`
 
-**EN** · Slide the red bush into the gap in the split block. Push the blade axle through both sides and the bush. Pin the block at hole 4 of the bend and insert the blue pin cross end first.
+**EN** · Slide the red bush into the gap in the split block. Push the blade axle through the near side into the bush until the blade stops. Pin the block at hole 4 of the bend and insert the blue pin cross end first.
 
-**NB** · Skyv den røde bøssingen inn i spalten i blokken. Skyv bladakselen gjennom begge veggene og bøssingen. Fest blokken i hull 4 i bøyen og sett inn den blå pinnen med kryssenden først.
+**NB** · Skyv den røde bøssingen inn i spalten i blokken. Skyv akselen på bladet gjennom den nærmeste veggen og inn i bøssingen til bladet stopper. Fest blokken i hull 4 i bøyen og sett inn den blå pinnen med kryssenden først.
 
-**RU** · Вставьте красную втулку в зазор между стенками блока. Проденьте ось лезвия через обе стенки и втулку. Закрепите блок в отверстии 4 на сгибе и вставьте синий штифт крестовым концом вперёд.
+**RU** · Вставьте красную втулку в зазор между стенками блока. Вставьте ось лезвия через ближнюю стенку во втулку до упора. Закрепите блок в отверстии 4 на сгибе и вставьте синий штифт крестовым концом вперёд.
 
-**DE** · Schiebe die rote Buchse in den Spalt des Blocks. Schiebe die Klingenachse durch beide Wände und die Buchse. Befestige den Block an Loch 4 im Knick und stecke den blauen Stift mit dem Kreuzende zuerst ein.
+**DE** · Schiebe die rote Buchse in den Spalt des Blocks. Schiebe die Klingenachse durch die dir zugewandte Wand in die Buchse, bis die Klinge anliegt. Befestige den Block an Loch 4 im Knick und stecke den blauen Stift mit dem Kreuzende zuerst ein.
 
 ![DINOR3X · 148](steps/dinor3x-148.png)
 
