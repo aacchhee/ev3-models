@@ -558,13 +558,13 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 [PDF 30](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=30) · 1 × `32123a:14` · 1 × `44309:0` · 1 × `55013:72` · 1 × `56145:0`
 
-**EN** · On the table, put a tyre on each of the two large rims. Push an 8L axle with stop through the first wheel, up to its stop. Slide a yellow half bush on against the wheel.
+**EN** · Put one tyre on one large rim. Slide it onto the 8L axle up to the stop, with its hub away from the stop. Push a yellow half bush against the hub.
 
-**NB** · Sett på bordet et dekk på hver av de to store felgene. Skyv en 8L-aksel med stopp gjennom det første hjulet, helt til stoppen. Skyv en gul halvbøssing inntil hjulet.
+**NB** · Sett ett dekk på én stor felg. Skyv hjulet på 8L-akselen helt til stoppen, med navet vendt bort fra stoppen. Skyv en gul halvbøssing inntil navet.
 
-**RU** · На столе наденьте по шине на каждый из двух больших дисков. Проденьте ось 8L с упором через первое колесо до упора. Придвиньте к колесу жёлтую полувтулку.
+**RU** · Наденьте одну шину на один большой диск. Надвиньте колесо на ось 8L до упора, ступицей от упора. Придвиньте жёлтую полувтулку к ступице.
 
-**DE** · Ziehe auf dem Tisch auf jede der zwei großen Felgen einen Reifen. Schiebe eine 8L-Achse mit Anschlag bis zum Anschlag durch das erste Rad. Schiebe eine gelbe Halbbuchse an das Rad.
+**DE** · Ziehe einen Reifen auf eine große Felge. Schiebe das Rad bis zum Anschlag auf die 8L-Achse, mit der Nabe vom Anschlag weg. Schiebe eine gelbe Halbbuchse an die Nabe.
 
 ![WACK3M · 36](steps/wack3m-36.png)
 
@@ -574,13 +574,13 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 [PDF 30](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=30) · 1 × `32123a:14` · 1 × `44309:0` · 1 × `56145:0`
 
-**EN** · Slide the second wheel onto the axle. The hubs of the two wheels face each other. Lock it with a second yellow half bush.
+**EN** · Fit the second tyre to the second rim. Slide the wheel on so the hubs face each other. Lock it with the second yellow half bush.
 
-**NB** · Skyv det andre hjulet inn på akselen. Navene på de to hjulene vender mot hverandre. Lås det med en ny gul halvbøssing.
+**NB** · Sett det andre dekket på den andre felgen. Skyv hjulet på slik at navene vender mot hverandre. Lås med den andre gule halvbøssingen.
 
-**RU** · Наденьте на ось второе колесо. Ступицы двух колёс обращены друг к другу. Закрепите его второй жёлтой полувтулкой.
+**RU** · Наденьте вторую шину на второй диск. Надвиньте колесо на ось так, чтобы ступицы смотрели друг на друга. Закрепите второй жёлтой полувтулкой.
 
-**DE** · Schiebe das zweite Rad auf die Achse. Die Naben der zwei Räder zeigen zueinander. Sichere es mit einer zweiten gelben Halbbuchse.
+**DE** · Ziehe den zweiten Reifen auf die zweite Felge. Schiebe das Rad so auf, dass die Naben zueinander zeigen. Sichere es mit der zweiten gelben Halbbuchse.
 
 ![WACK3M · 37](steps/wack3m-37.png)
 
@@ -734,15 +734,17 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 [PDF 41](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=41) · 1 × `32009:0` · 1 × `43093:1`
 
-**EN** · On the other side, press a double bent beam onto the front long blue pin. Pin its foot to the frame with a blue axle pin.
+**EN** · Push the cross end of a blue axle pin into the foot of the double bent beam. Fit the beam on the long blue pin and press the round end into the frame at the same time.
 
-**NB** · Trykk på den andre siden en dobbeltbøyd bjelke på den fremste lange blå pinnen. Fest foten til rammen med en blå akselpinne.
+**NB** · Trykk kryssenden av en blå akselpinne inn i foten på den dobbeltbøyde bjelken. Sett bjelken på den lange blå pinnen og trykk samtidig den runde enden inn i rammen.
 
-**RU** · С другой стороны наденьте дважды изогнутую балку на передний длинный синий штифт. Закрепите её нижний конец на раме синим осевым штифтом.
+**RU** · Вставьте крестовой конец синего осевого штифта в нижний конец дважды изогнутой балки. Наденьте балку на длинный синий штифт и одновременно вставьте круглый конец в раму.
 
-**DE** · Drücke auf der anderen Seite einen doppelt gebogenen Träger auf den vorderen langen blauen Stift. Befestige seinen Fuß mit einem blauen Achsstift am Rahmen.
+**DE** · Stecke das Kreuzende eines blauen Achsstifts in den Fuß des doppelt gebogenen Trägers. Setze den Träger auf den langen blauen Stift und drücke dabei das runde Ende in den Rahmen.
 
 ![WACK3M · 47](steps/wack3m-47.png)
+
+![WACK3M · 47a](steps/wack3m-47a.png)
 
 ## 48 / 179
 
@@ -874,381 +876,19 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ## 56 / 179
 
-[PDF 45](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=45) · 3 × `2780:0` · 1 × `32523:0`
+[PDF 57](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=57)
 
-**EN** · On the table, put a black pin into one end hole of a 3L beam. Turn the beam around and put two black pins into its other two holes.
+**EN** · Turn the model upside down. Find the middle hole on each long side of the grey frame. Use the next hole towards the motor on each side in step 60.
 
-**NB** · Sett på bordet en svart pinne i det ene endehullet i en 3L-bjelke. Snu bjelken, og sett to svarte pinner i de to andre hullene.
+**NB** · Snu modellen opp ned. Finn det midterste hullet på hver langside av den grå rammen. I trinn 60 bruker du neste hull mot motoren på begge sider.
 
-**RU** · На столе вставьте чёрный штифт в крайнее отверстие балки 3L. Поверните балку другой стороной и вставьте два чёрных штифта в два других отверстия.
+**RU** · Переверните модель. Найдите среднее отверстие на каждой длинной стороне серой рамы. В шаге 60 используйте с обеих сторон соседнее отверстие ближе к мотору.
 
-**DE** · Stecke auf dem Tisch einen schwarzen Stift in ein Endloch eines 3L-Trägers. Drehe den Träger um und stecke zwei schwarze Stifte in die zwei anderen Löcher.
+**DE** · Drehe das Modell um. Suche das mittlere Loch auf jeder Längsseite des grauen Rahmens. Nimm in Schritt 60 auf beiden Seiten das nächste Loch zum Motor hin.
 
 ![WACK3M · 56](steps/wack3m-56.png)
 
-![WACK3M · 56a](steps/wack3m-56a.png)
-
 ## 57 / 179
-
-[PDF 45](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=45) · 1 × `42003:4` · 1 × `43093:1` · 1 × `6558:1`
-
-**EN** · Press the middle hole of a red 3L cross block onto the single pin, with its cross hole at the top. Push a blue axle pin, cross end first, into the cross hole. Push a long blue pin, short end first, into the bottom hole.
-
-**NB** · Trykk det midterste hullet i en rød 3L-kryssblokk på den ene pinnen, med krysshullet øverst. Skyv en blå akselpinne, kryssenden først, inn i krysshullet. Skyv en lang blå pinne, den korte enden først, inn i det nederste hullet.
-
-**RU** · Наденьте красный переходник 3L средним отверстием на одиночный штифт, крестовым отверстием вверх. Вставьте в крестовое отверстие синий осевой штифт крестовым концом. Вставьте в нижнее отверстие длинный синий штифт коротким концом.
-
-**DE** · Drücke das mittlere Loch eines roten 3L-Kreuzblocks auf den einzelnen Stift, das Kreuzloch oben. Schiebe einen blauen Achsstift, Kreuzende zuerst, in das Kreuzloch. Schiebe einen langen blauen Stift, kurzes Ende zuerst, in das unterste Loch.
-
-![WACK3M · 57](steps/wack3m-57.png)
-
-## 58 / 179
-
-[PDF 45](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=45) · 1 × `32271:0` · 1 × `42003:4` · 1 × `43093:1`
-
-**EN** · Hang the lever, a long bent beam, on the long blue pin. Use the hole next to the cross hole of its long arm. Press a second red block, with a blue axle pin in its top, onto the pin end.
-
-**NB** · Heng vippearmen, en lang bøyd bjelke, på den lange blå pinnen. Bruk hullet ved siden av krysshullet i den lange armen. Trykk en ny rød blokk, med en blå akselpinne i toppen, på pinneenden.
-
-**RU** · Повесьте рычаг, длинную изогнутую балку, на длинный синий штифт. Используйте отверстие рядом с крестовым отверстием длинного плеча. Наденьте на конец штифта второй красный переходник с синим осевым штифтом наверху.
-
-**DE** · Hänge den Hebel, einen langen gebogenen Träger, an den langen blauen Stift. Nimm das Loch neben dem Kreuzloch des langen Arms. Drücke einen zweiten roten Block mit einem blauen Achsstift oben auf das Stiftende.
-
-![WACK3M · 58](steps/wack3m-58.png)
-
-## 59 / 179
-
-[PDF 45](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=45) · 3 × `2780:0` · 1 × `32523:0`
-
-**EN** · Pin a second 3L beam to the middle of the second red block. Put two black pins into its free holes. Both beams stand on the outside.
-
-**NB** · Fest en ny 3L-bjelke midt på den andre røde blokken. Sett to svarte pinner i de ledige hullene. Begge bjelkene står på utsiden.
-
-**RU** · Закрепите вторую балку 3L чёрным штифтом в середине второго красного переходника. Вставьте два чёрных штифта в её свободные отверстия. Обе балки стоят снаружи.
-
-**DE** · Befestige einen zweiten 3L-Träger in der Mitte des zweiten roten Blocks. Stecke zwei schwarze Stifte in seine freien Löcher. Beide Träger stehen außen.
-
-![WACK3M · 59](steps/wack3m-59.png)
-
-## 60 / 179
-
-[PDF 45](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=45)
-
-**EN** · Push the two blue axle pins of the lever unit into the front crossbar of the upper frame, into the two outer holes. The short arm of the lever points back. The lever swings freely.
-
-**NB** · Skyv de to blå akselpinnene på vippearmenheten inn i det fremre tverrstykket på den øvre rammen, i de to ytterste hullene. Den korte armen på vippearmen peker bakover. Vippearmen svinger fritt.
-
-**RU** · Вставьте два синих осевых штифта узла с рычагом в переднюю перекладину верхней рамы, в два крайних отверстия. Короткое плечо рычага смотрит назад. Рычаг свободно качается.
-
-**DE** · Stecke die zwei blauen Achsstifte der Hebeleinheit in die vordere Querstrebe des oberen Rahmens, in die zwei äußeren Löcher. Der kurze Arm des Hebels zeigt nach hinten. Der Hebel schwingt frei.
-
-![WACK3M · 60](steps/wack3m-60.png)
-
-## 61 / 179
-
-[PDF 46](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=46) · 1 × `32009:0`
-
-**EN** · On the other side, press a double bent beam onto four pins. From the top these are the long blue pin, two black pins of the lever unit and the black pin in the 13L beam.
-
-**NB** · Trykk på den andre siden en dobbeltbøyd bjelke på fire pinner. Ovenfra er det den lange blå pinnen, to svarte pinner på vippearmenheten og den svarte pinnen i 13L-bjelken.
-
-**RU** · С другой стороны наденьте дважды изогнутую балку на четыре штифта. Сверху вниз это длинный синий штифт, два чёрных штифта узла с рычагом и чёрный штифт в балке 13L.
-
-**DE** · Drücke auf der anderen Seite einen doppelt gebogenen Träger auf vier Stifte. Von oben sind das der lange blaue Stift, zwei schwarze Stifte der Hebeleinheit und der schwarze Stift im 13L-Träger.
-
-![WACK3M · 61](steps/wack3m-61.png)
-
-## 62 / 179
-
-[PDF 47](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=47) · 1 × `32054:4` · 1 × `3706:0` · 1 × `40490:0` · 1 × `6536:4`
-
-**EN** · On the table, push a long red pin, slotted end first, into the end hole of a 9L beam. Push a 6L axle through the cross hole of a red cross block and the middle hole of the beam.
-
-**NB** · Skyv på bordet en lang rød pinne, den splittede enden først, inn i endehullet i en 9L-bjelke. Skyv en 6L-aksel gjennom krysshullet i en rød kryssblokk og det midterste hullet i bjelken.
-
-**RU** · На столе вставьте длинный красный штифт разрезным концом в крайнее отверстие балки 9L. Проденьте ось 6L через крестовое отверстие красного переходника и среднее отверстие балки.
-
-**DE** · Schiebe auf dem Tisch einen langen roten Stift, geschlitztes Ende zuerst, in das Endloch eines 9L-Trägers. Schiebe eine 6L-Achse durch das Kreuzloch eines roten Kreuzblocks und das mittlere Loch des Trägers.
-
-![WACK3M · 62](steps/wack3m-62.png)
-
-![WACK3M · 62a](steps/wack3m-62a.png)
-
-## 63 / 179
-
-[PDF 47](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=47) · 1 × `40490:0` · 2 × `48989:71`
-
-**EN** · Work on the side of the red block. Press two grey blocks with four pins into holes 2 and 4 and holes 6 and 8 of the 9L beam. Press a second 9L beam onto the grey blocks and the axle.
-
-**NB** · Arbeid på siden med den røde blokken. Trykk to grå blokker med fire pinner i hull 2 og 4 og hull 6 og 8 i 9L-bjelken. Trykk en ny 9L-bjelke på de grå blokkene og akselen.
-
-**RU** · Работайте со стороны красного переходника. Вставьте два серых блока с четырьмя штифтами в отверстия 2 и 4 и отверстия 6 и 8 балки 9L. Наденьте вторую балку 9L на серые блоки и ось.
-
-**DE** · Arbeite auf der Seite des roten Blocks. Drücke zwei graue Blöcke mit vier Stiften in die Löcher 2 und 4 und die Löcher 6 und 8 des 9L-Trägers. Drücke einen zweiten 9L-Träger auf die grauen Blöcke und die Achse.
-
-![WACK3M · 63](steps/wack3m-63.png)
-
-![WACK3M · 63a](steps/wack3m-63a.png)
-
-## 64 / 179
-
-[PDF 47](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=47) · 1 × `32034:4`
-
-**EN** · Hold a red straight connector inside the upper frame, its round hole upright. Push the unit on, its 6L axle through the frame into the connector. The long red pin goes into the double bent beam at the back.
-
-**NB** · Hold en rett rød kobling inne i den øvre rammen, med det runde hullet loddrett. Skyv enheten på, med 6L-akselen gjennom rammen og inn i koblingen. Den lange røde pinnen går inn i den bakre dobbeltbøyde bjelken.
-
-**RU** · Держите прямой красный соединитель внутри верхней рамы, круглым отверстием вертикально. Наденьте узел, его ось 6L проходит через раму в соединитель. Длинный красный штифт входит в заднюю дважды изогнутую балку.
-
-**DE** · Halte einen geraden roten Verbinder in den oberen Rahmen, das runde Loch senkrecht. Schiebe die Einheit an, ihre 6L-Achse durch den Rahmen in den Verbinder. Der lange rote Stift kommt in den hinteren doppelt gebogenen Träger.
-
-![WACK3M · 64](steps/wack3m-64.png)
-
-![WACK3M · 64a](steps/wack3m-64a.png)
-
-![WACK3M · 64b](steps/wack3m-64b.png)
-
-## 65 / 179
-
-[PDF 48](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=48) · 1 × `2815:0` · 1 × `32123a:14` · 1 × `32498:0` · 1 × `4185b:71` · 1 × `55013:72`
-
-**EN** · Build the target on the table. Slide the wheel with its tyre onto an 8L axle with stop, then the gear with 36 teeth. Push both against the stop and lock them with a yellow half bush.
-
-**NB** · Bygg målet på bordet. Skyv hjulet med dekk inn på en 8L-aksel med stopp, og deretter tannhjulet med 36 tenner. Skyv begge mot stoppen, og lås dem med en gul halvbøssing.
-
-**RU** · Соберите мишень на столе. Наденьте на ось 8L с упором колесо с шиной, затем шестерню на 36 зубьев. Прижмите обе детали к упору и закрепите жёлтой полувтулкой.
-
-**DE** · Baue das Ziel auf dem Tisch. Schiebe das Rad mit Reifen auf eine 8L-Achse mit Anschlag, danach das Zahnrad mit 36 Zähnen. Schiebe beide gegen den Anschlag und sichere sie mit einer gelben Halbbuchse.
-
-![WACK3M · 65](steps/wack3m-65.png)
-
-![WACK3M · 65a](steps/wack3m-65a.png)
-
-## 66 / 179
-
-[PDF 48](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=48)
-
-**EN** · Drop the target axle from above through the round hole of the red connector. The target slides up and down easily.
-
-**NB** · Slipp målakselen ovenfra gjennom det runde hullet i den røde koblingen. Målet glir lett opp og ned.
-
-**RU** · Опустите ось мишени сверху через круглое отверстие красного соединителя. Мишень легко ходит вверх и вниз.
-
-**DE** · Stecke die Zielachse von oben durch das runde Loch des roten Verbinders. Das Ziel gleitet leicht auf und ab.
-
-![WACK3M · 66](steps/wack3m-66.png)
-
-## 67 / 179
-
-[PDF 49](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=49) · 1 × `3713:4`
-
-**EN** · Swing the lever forward, away from the axle. Push a red bush onto the axle from below, level with the axle end. Swing the lever back, so that its short arm lies under the axle.
-
-**NB** · Sving vippearmen fremover, bort fra akselen. Skyv en rød bøssing på akselen nedenfra, helt jevnt med akselenden. Sving vippearmen tilbake, så den korte armen ligger under akselen.
-
-**RU** · Отведите рычаг вперёд, от оси. Наденьте на ось снизу красную втулку, вровень с концом оси. Верните рычаг назад, чтобы его короткое плечо оказалось под осью.
-
-**DE** · Schwenke den Hebel nach vorn, weg von der Achse. Schiebe von unten eine rote Buchse auf die Achse, bündig mit dem Achsende. Schwenke den Hebel zurück, sodass sein kurzer Arm unter der Achse liegt.
-
-![WACK3M · 67](steps/wack3m-67.png)
-
-![WACK3M · 67a](steps/wack3m-67a.png)
-
-## 68 / 179
-
-[PDF 50](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=50) · 3 × `3713:4` · 2 × `42003:4` · 1 × `60485:71`
-
-**EN** · On the table, slide these onto a 9L axle: bush, red 3L cross block, bush, red 3L cross block, bush. The axle goes through the cross holes. It sticks out equally far at both ends.
-
-**NB** · Skyv dette inn på en 9L-aksel på bordet: bøssing, rød 3L-kryssblokk, bøssing, rød 3L-kryssblokk, bøssing. Akselen går gjennom krysshullene. Den stikker like langt ut i begge ender.
-
-**RU** · На столе наденьте на ось 9L: втулку, красный переходник 3L, втулку, красный переходник 3L, втулку. Ось проходит через крестовые отверстия. Она выступает с обеих сторон одинаково.
-
-**DE** · Schiebe auf dem Tisch auf eine 9L-Achse: Buchse, roter 3L-Kreuzblock, Buchse, roter 3L-Kreuzblock, Buchse. Die Achse geht durch die Kreuzlöcher. Sie steht an beiden Enden gleich weit vor.
-
-![WACK3M · 68](steps/wack3m-68.png)
-
-## 69 / 179
-
-[PDF 50](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=50) · 2 × `2780:0` · 1 × `32523:0`
-
-**EN** · Put a black pin into the middle hole of each red block. Press a 3L beam onto them with its two end holes. Its middle hole stays free until step 85.
-
-**NB** · Sett en svart pinne i det midterste hullet i hver røde blokk. Trykk en 3L-bjelke på dem med de to endehullene. Det midterste hullet er ledig til trinn 85.
-
-**RU** · Вставьте чёрный штифт в среднее отверстие каждого красного переходника. Наденьте на них балку 3L двумя крайними отверстиями. Её среднее отверстие остаётся свободным до шага 85.
-
-**DE** · Stecke einen schwarzen Stift in das mittlere Loch jedes roten Blocks. Drücke einen 3L-Träger mit den zwei Endlöchern darauf. Sein mittleres Loch bleibt bis Schritt 85 frei.
-
-![WACK3M · 69](steps/wack3m-69.png)
-
-## 70 / 179
-
-[PDF 50](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=50)
-
-**EN** · Slide the unit in from the side, its axle through the foot of the front double bent beam. The 3L beam faces the motor.
-
-**NB** · Skyv enheten inn fra siden, med akselen gjennom foten på den fremre dobbeltbøyde bjelken. 3L-bjelken vender mot motoren.
-
-**RU** · Вставьте узел сбоку, осью через нижний конец передней дважды изогнутой балки. Балка 3L обращена к мотору.
-
-**DE** · Schiebe die Einheit von der Seite ein, die Achse durch den Fuß des vorderen doppelt gebogenen Trägers. Der 3L-Träger zeigt zum Motor.
-
-![WACK3M · 70](steps/wack3m-70.png)
-
-## 71 / 179
-
-[PDF 51](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=51) · 2 × `2780:0` · 1 × `32524:0` · 1 × `41239:0`
-
-**EN** · Put a black pin into each end hole of a 13L beam and hold it beside the lower frame, pins to the outside. Press a 7L beam over all six pins at the back, its top hole on the tan pin.
-
-**NB** · Sett en svart pinne i hvert endehull i en 13L-bjelke, og hold den ved den nedre rammen med pinnene utover. Trykk en 7L-bjelke over alle seks pinnene bak, med det øverste hullet på den beige pinnen.
-
-**RU** · Вставьте по чёрному штифту в крайние отверстия балки 13L и держите её у нижней рамы, штифтами наружу. Наденьте сзади балку 7L на все шесть штифтов, верхним отверстием на бежевый штифт.
-
-**DE** · Stecke je einen schwarzen Stift in die Endlöcher eines 13L-Trägers und halte ihn neben den unteren Rahmen, die Stifte nach außen. Drücke hinten einen 7L-Träger über alle sechs Stifte, das oberste Loch auf den beigen Stift.
-
-![WACK3M · 71](steps/wack3m-71.png)
-
-## 72 / 179
-
-[PDF 52](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=52) · 1 × `32009:0` · 2 × `59443:4`
-
-**EN** · Press a double bent beam onto the front of this side: four pins and the 9L axle at its foot. Push a red sleeve halfway onto each end of the axle.
-
-**NB** · Trykk en dobbeltbøyd bjelke på foran på denne siden: fire pinner og 9L-akselen nederst. Skyv en rød hylse halvveis inn på hver ende av akselen.
-
-**RU** · Наденьте спереди с этой стороны дважды изогнутую балку: четыре штифта и ось 9L внизу. Наденьте до половины по красной муфте на каждый конец оси.
-
-**DE** · Drücke vorn auf dieser Seite einen doppelt gebogenen Träger auf: vier Stifte und unten die 9L-Achse. Schiebe auf jedes Ende der Achse eine rote Hülse bis zur Hälfte.
-
-![WACK3M · 72](steps/wack3m-72.png)
-
-## 73 / 179
-
-[PDF 53](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=53) · 1 × `32009:0` · 1 × `43093:1`
-
-**EN** · Press a double bent beam onto the 6L axle and the front long blue pin. Pin its foot to the frame with a blue axle pin.
-
-**NB** · Trykk en dobbeltbøyd bjelke på 6L-akselen og den fremste lange blå pinnen. Fest foten til rammen med en blå akselpinne.
-
-**RU** · Наденьте дважды изогнутую балку на ось 6L и передний длинный синий штифт. Закрепите её нижний конец на раме синим осевым штифтом.
-
-**DE** · Drücke einen doppelt gebogenen Träger auf die 6L-Achse und den vorderen langen blauen Stift. Befestige seinen Fuß mit einem blauen Achsstift am Rahmen.
-
-![WACK3M · 73](steps/wack3m-73.png)
-
-![WACK3M · 73a](steps/wack3m-73a.png)
-
-## 74 / 179
-
-[PDF 53](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=53) · 1 × `32054:4` · 1 × `4519:71`
-
-**EN** · Push a long red pin, slotted end first, through the hole above the foot into the 13L beam. Push a 3L axle into the hollow end of the red pin.
-
-**NB** · Skyv en lang rød pinne, den splittede enden først, gjennom hullet over foten og inn i 13L-bjelken. Skyv en 3L-aksel inn i den hule enden av den røde pinnen.
-
-**RU** · Вставьте длинный красный штифт разрезным концом через отверстие над нижним концом в балку 13L. Вставьте ось 3L в полый конец красного штифта.
-
-**DE** · Schiebe einen langen roten Stift, geschlitztes Ende zuerst, durch das Loch über dem Fuß in den 13L-Träger. Schiebe eine 3L-Achse in das hohle Ende des roten Stifts.
-
-![WACK3M · 74](steps/wack3m-74.png)
-
-## 75 / 179
-
-[PDF 54](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=54) · 1 × `32054:4` · 1 × `3706:0` · 1 × `40490:0` · 1 × `6536:4`
-
-**EN** · On the table, push a long red pin, slotted end first, into the end hole of a 9L beam. Push a 6L axle through the cross hole of a red cross block and the middle hole of the beam.
-
-**NB** · Skyv på bordet en lang rød pinne, den splittede enden først, inn i endehullet i en 9L-bjelke. Skyv en 6L-aksel gjennom krysshullet i en rød kryssblokk og det midterste hullet i bjelken.
-
-**RU** · На столе вставьте длинный красный штифт разрезным концом в крайнее отверстие балки 9L. Проденьте ось 6L через крестовое отверстие красного переходника и среднее отверстие балки.
-
-**DE** · Schiebe auf dem Tisch einen langen roten Stift, geschlitztes Ende zuerst, in das Endloch eines 9L-Trägers. Schiebe eine 6L-Achse durch das Kreuzloch eines roten Kreuzblocks und das mittlere Loch des Trägers.
-
-![WACK3M · 75](steps/wack3m-75.png)
-
-![WACK3M · 75a](steps/wack3m-75a.png)
-
-## 76 / 179
-
-[PDF 54](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=54) · 1 × `40490:0` · 2 × `48989:71`
-
-**EN** · Work on the side of the red block. Press two grey blocks with four pins into holes 2 and 4 and holes 6 and 8 of the 9L beam. Press a second 9L beam onto the grey blocks and the axle.
-
-**NB** · Arbeid på siden med den røde blokken. Trykk to grå blokker med fire pinner i hull 2 og 4 og hull 6 og 8 i 9L-bjelken. Trykk en ny 9L-bjelke på de grå blokkene og akselen.
-
-**RU** · Работайте со стороны красного переходника. Вставьте два серых блока с четырьмя штифтами в отверстия 2 и 4 и отверстия 6 и 8 балки 9L. Наденьте вторую балку 9L на серые блоки и ось.
-
-**DE** · Arbeite auf der Seite des roten Blocks. Drücke zwei graue Blöcke mit vier Stiften in die Löcher 2 und 4 und die Löcher 6 und 8 des 9L-Trägers. Drücke einen zweiten 9L-Träger auf die grauen Blöcke und die Achse.
-
-![WACK3M · 76](steps/wack3m-76.png)
-
-![WACK3M · 76a](steps/wack3m-76a.png)
-
-## 77 / 179
-
-[PDF 54](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=54)
-
-**EN** · Push the unit on, its 6L axle through the frame into the red straight connector. The long red pin goes into the double bent beam at the back.
-
-**NB** · Skyv enheten på, med 6L-akselen gjennom rammen og inn i den rette røde koblingen. Den lange røde pinnen går inn i den bakre dobbeltbøyde bjelken.
-
-**RU** · Наденьте узел, его ось 6L проходит через раму в прямой красный соединитель. Длинный красный штифт входит в заднюю дважды изогнутую балку.
-
-**DE** · Schiebe die Einheit an, ihre 6L-Achse durch den Rahmen in den geraden roten Verbinder. Der lange rote Stift kommt in den hinteren doppelt gebogenen Träger.
-
-![WACK3M · 77](steps/wack3m-77.png)
-
-![WACK3M · 77a](steps/wack3m-77a.png)
-
-![WACK3M · 77b](steps/wack3m-77b.png)
-
-## 78 / 179
-
-[PDF 55](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=55) · 2 × `48989:71` · 2 × `6628:0`
-
-**EN** · Turn the model around. On each side of the motor, press a grey block with four pins onto the ends of the two long blue pins. Put a ball pin into the middle hole on top of each block.
-
-**NB** · Snu modellen. Trykk på hver side av motoren en grå blokk med fire pinner på endene av de to lange blå pinnene. Sett en kulepinne i det midterste hullet på toppen av hver blokk.
-
-**RU** · Поверните модель другой стороной. С каждой стороны мотора наденьте серый блок с четырьмя штифтами на концы двух длинных синих штифтов. Вставьте шаровой штифт в среднее отверстие сверху каждого блока.
-
-**DE** · Drehe das Modell um. Drücke auf jeder Seite des Motors einen grauen Block mit vier Stiften auf die Enden der zwei langen blauen Stifte. Stecke einen Kugelstift in das mittlere Loch oben auf jedem Block.
-
-![WACK3M · 78](steps/wack3m-78.png)
-
-![WACK3M · 78a](steps/wack3m-78a.png)
-
-## 79 / 179
-
-[PDF 56](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=56) · 1 × `32293:0`
-
-**EN** · Press the black link onto the two balls, one end on each. It lies across the motor.
-
-**NB** · Trykk den svarte lenken på de to kulene, én ende på hver. Den ligger på tvers over motoren.
-
-**RU** · Наденьте чёрную тягу на два шара, по одному концу на каждый. Она лежит поперёк мотора.
-
-**DE** · Drücke die schwarze Lenkstange auf die zwei Kugeln, ein Ende auf jede. Sie liegt quer über dem Motor.
-
-![WACK3M · 79](steps/wack3m-79.png)
-
-## 80 / 179
-
-[PDF 57](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=57)
-
-**EN** · Turn the model over. Pull the target out of the frame until its red bush stops it. This makes room for the next unit.
-
-**NB** · Snu modellen opp ned. Trekk målet ut av rammen til den røde bøssingen stopper det. Da blir det plass til neste enhet.
-
-**RU** · Переверните модель. Вытяните мишень из рамы, пока её не остановит красная втулка. Так освободится место для следующего узла.
-
-**DE** · Drehe das Modell um, die Unterseite nach oben. Ziehe das Ziel aus dem Rahmen, bis die rote Buchse es stoppt. So entsteht Platz für die nächste Einheit.
-
-![WACK3M · 80](steps/wack3m-80.png)
-
-## 81 / 179
 
 [PDF 58](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=58) · 2 × `32138:71` · 1 × `32316:0`
 
@@ -1260,11 +900,11 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Drücke auf dem Tisch zwei graue Doppelstifte in einen 5L-Träger, einen in die Löcher 1 und 2, den anderen in die Löcher 4 und 5.
 
-![WACK3M · 81](steps/wack3m-81.png)
+![WACK3M · 57](steps/wack3m-57.png)
 
-![WACK3M · 81a](steps/wack3m-81a.png)
+![WACK3M · 57a](steps/wack3m-57a.png)
 
-## 82 / 179
+## 58 / 179
 
 [PDF 58](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=58) · 2 × `32138:71` · 2 × `32278:0`
 
@@ -1276,9 +916,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Drücke auf jeden Doppelstift einen 15L-Träger mit seinen letzten zwei Löchern. Die Träger zeigen nach außen, einer zu jeder Seite. Drücke je einen weiteren Doppelstift in die Löcher 3 und 4 jedes 15L-Trägers, von der Mitte gezählt.
 
-![WACK3M · 82](steps/wack3m-82.png)
+![WACK3M · 58](steps/wack3m-58.png)
 
-## 83 / 179
+## 59 / 179
 
 [PDF 58](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=58) · 2 × `42003:4` · 2 × `43093:1`
 
@@ -1290,19 +930,387 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Drücke auf jeden freien Doppelstift einen roten 3L-Kreuzblock, das Kreuzloch zur Mitte. Schiebe in jedes Kreuzloch einen blauen Achsstift, Kreuzende zuerst. Beide Stifte zeigen in dieselbe Richtung.
 
-![WACK3M · 83](steps/wack3m-83.png)
+![WACK3M · 59](steps/wack3m-59.png)
 
-## 84 / 179
+## 60 / 179
 
 [PDF 58](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=58)
 
-**EN** · Slide the unit in from the side, between lever and target, with the 5L beam at the front. Swing the lever forward a little. Push the two blue pins into the grey frame above the wheel.
+**EN** · Slide the unit in from the side with the 5L beam at the front. Line up both blue pins with the holes from step 56. Press both pins straight into the frame.
 
-**NB** · Skyv enheten inn fra siden, mellom vippearmen og målet, med 5L-bjelken foran. Sving vippearmen litt fremover. Trykk de to blå pinnene inn i den grå rammen over hjulet.
+**NB** · Skyv enheten inn fra siden med 5L-bjelken foran. Rett inn de to blå pinnene mot hullene fra trinn 56. Trykk begge pinnene rett inn i rammen.
 
-**RU** · Вставьте узел сбоку между рычагом и мишенью, балкой 5L вперёд. Немного отведите рычаг вперёд. Вставьте два синих штифта в серую раму над колесом.
+**RU** · Заведите узел сбоку, балкой 5L вперёд. Совместите два синих штифта с отверстиями из шага 56. Вдавите оба штифта прямо в раму.
 
-**DE** · Schiebe die Einheit von der Seite zwischen Hebel und Ziel, den 5L-Träger nach vorn. Schwenke den Hebel etwas nach vorn. Drücke die zwei blauen Stifte in den grauen Rahmen über dem Rad.
+**DE** · Schiebe die Einheit von der Seite ein, mit dem 5L-Träger vorne. Richte die beiden blauen Stifte auf die Löcher aus Schritt 56 aus. Drücke beide Stifte gerade in den Rahmen.
+
+![WACK3M · 60](steps/wack3m-60.png)
+
+![WACK3M · 60a](steps/wack3m-60a.png)
+
+## 61 / 179
+
+[PDF 45](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=45) · 3 × `2780:0` · 1 × `32523:0`
+
+**EN** · On the table, put a black pin into one end hole of a 3L beam. Turn the beam around and put two black pins into its other two holes.
+
+**NB** · Sett på bordet en svart pinne i det ene endehullet i en 3L-bjelke. Snu bjelken, og sett to svarte pinner i de to andre hullene.
+
+**RU** · На столе вставьте чёрный штифт в крайнее отверстие балки 3L. Поверните балку другой стороной и вставьте два чёрных штифта в два других отверстия.
+
+**DE** · Stecke auf dem Tisch einen schwarzen Stift in ein Endloch eines 3L-Trägers. Drehe den Träger um und stecke zwei schwarze Stifte in die zwei anderen Löcher.
+
+![WACK3M · 61](steps/wack3m-61.png)
+
+![WACK3M · 61a](steps/wack3m-61a.png)
+
+## 62 / 179
+
+[PDF 45](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=45) · 1 × `42003:4` · 1 × `43093:1` · 1 × `6558:1`
+
+**EN** · Press the middle hole of a red 3L cross block onto the single pin, with its cross hole at the top. Push a blue axle pin, cross end first, into the cross hole. Push a long blue pin, short end first, into the bottom hole.
+
+**NB** · Trykk det midterste hullet i en rød 3L-kryssblokk på den ene pinnen, med krysshullet øverst. Skyv en blå akselpinne, kryssenden først, inn i krysshullet. Skyv en lang blå pinne, den korte enden først, inn i det nederste hullet.
+
+**RU** · Наденьте красный переходник 3L средним отверстием на одиночный штифт, крестовым отверстием вверх. Вставьте в крестовое отверстие синий осевой штифт крестовым концом. Вставьте в нижнее отверстие длинный синий штифт коротким концом.
+
+**DE** · Drücke das mittlere Loch eines roten 3L-Kreuzblocks auf den einzelnen Stift, das Kreuzloch oben. Schiebe einen blauen Achsstift, Kreuzende zuerst, in das Kreuzloch. Schiebe einen langen blauen Stift, kurzes Ende zuerst, in das unterste Loch.
+
+![WACK3M · 62](steps/wack3m-62.png)
+
+## 63 / 179
+
+[PDF 45](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=45) · 1 × `32271:0` · 1 × `42003:4` · 1 × `43093:1`
+
+**EN** · Hang the lever, a long bent beam, on the long blue pin. Use the hole next to the cross hole of its long arm. Press a second red block, with a blue axle pin in its top, onto the pin end.
+
+**NB** · Heng vippearmen, en lang bøyd bjelke, på den lange blå pinnen. Bruk hullet ved siden av krysshullet i den lange armen. Trykk en ny rød blokk, med en blå akselpinne i toppen, på pinneenden.
+
+**RU** · Повесьте рычаг, длинную изогнутую балку, на длинный синий штифт. Используйте отверстие рядом с крестовым отверстием длинного плеча. Наденьте на конец штифта второй красный переходник с синим осевым штифтом наверху.
+
+**DE** · Hänge den Hebel, einen langen gebogenen Träger, an den langen blauen Stift. Nimm das Loch neben dem Kreuzloch des langen Arms. Drücke einen zweiten roten Block mit einem blauen Achsstift oben auf das Stiftende.
+
+![WACK3M · 63](steps/wack3m-63.png)
+
+## 64 / 179
+
+[PDF 45](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=45) · 3 × `2780:0` · 1 × `32523:0`
+
+**EN** · Pin a second 3L beam to the middle of the second red block. Put two black pins into its free holes. Both beams stand on the outside.
+
+**NB** · Fest en ny 3L-bjelke midt på den andre røde blokken. Sett to svarte pinner i de ledige hullene. Begge bjelkene står på utsiden.
+
+**RU** · Закрепите вторую балку 3L чёрным штифтом в середине второго красного переходника. Вставьте два чёрных штифта в её свободные отверстия. Обе балки стоят снаружи.
+
+**DE** · Befestige einen zweiten 3L-Träger in der Mitte des zweiten roten Blocks. Stecke zwei schwarze Stifte in seine freien Löcher. Beide Träger stehen außen.
+
+![WACK3M · 64](steps/wack3m-64.png)
+
+## 65 / 179
+
+[PDF 45](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=45)
+
+**EN** · Push the two blue axle pins of the lever unit into the front crossbar of the upper frame, into the two outer holes. The short arm of the lever points back. The lever swings freely.
+
+**NB** · Skyv de to blå akselpinnene på vippearmenheten inn i det fremre tverrstykket på den øvre rammen, i de to ytterste hullene. Den korte armen på vippearmen peker bakover. Vippearmen svinger fritt.
+
+**RU** · Вставьте два синих осевых штифта узла с рычагом в переднюю перекладину верхней рамы, в два крайних отверстия. Короткое плечо рычага смотрит назад. Рычаг свободно качается.
+
+**DE** · Stecke die zwei blauen Achsstifte der Hebeleinheit in die vordere Querstrebe des oberen Rahmens, in die zwei äußeren Löcher. Der kurze Arm des Hebels zeigt nach hinten. Der Hebel schwingt frei.
+
+![WACK3M · 65](steps/wack3m-65.png)
+
+## 66 / 179
+
+[PDF 46](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=46) · 1 × `32009:0`
+
+**EN** · On the other side, press a double bent beam onto four pins. From the top these are the long blue pin, two black pins of the lever unit and the black pin in the 13L beam.
+
+**NB** · Trykk på den andre siden en dobbeltbøyd bjelke på fire pinner. Ovenfra er det den lange blå pinnen, to svarte pinner på vippearmenheten og den svarte pinnen i 13L-bjelken.
+
+**RU** · С другой стороны наденьте дважды изогнутую балку на четыре штифта. Сверху вниз это длинный синий штифт, два чёрных штифта узла с рычагом и чёрный штифт в балке 13L.
+
+**DE** · Drücke auf der anderen Seite einen doppelt gebogenen Träger auf vier Stifte. Von oben sind das der lange blaue Stift, zwei schwarze Stifte der Hebeleinheit und der schwarze Stift im 13L-Träger.
+
+![WACK3M · 66](steps/wack3m-66.png)
+
+## 67 / 179
+
+[PDF 47](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=47) · 1 × `32054:4` · 1 × `3706:0` · 1 × `40490:0` · 1 × `6536:4`
+
+**EN** · On the table, push a long red pin, slotted end first, into the end hole of a 9L beam. Push a 6L axle through the cross hole of a red cross block and the middle hole of the beam.
+
+**NB** · Skyv på bordet en lang rød pinne, den splittede enden først, inn i endehullet i en 9L-bjelke. Skyv en 6L-aksel gjennom krysshullet i en rød kryssblokk og det midterste hullet i bjelken.
+
+**RU** · На столе вставьте длинный красный штифт разрезным концом в крайнее отверстие балки 9L. Проденьте ось 6L через крестовое отверстие красного переходника и среднее отверстие балки.
+
+**DE** · Schiebe auf dem Tisch einen langen roten Stift, geschlitztes Ende zuerst, in das Endloch eines 9L-Trägers. Schiebe eine 6L-Achse durch das Kreuzloch eines roten Kreuzblocks und das mittlere Loch des Trägers.
+
+![WACK3M · 67](steps/wack3m-67.png)
+
+![WACK3M · 67a](steps/wack3m-67a.png)
+
+## 68 / 179
+
+[PDF 47](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=47) · 1 × `40490:0` · 2 × `48989:71`
+
+**EN** · Work on the side of the red block. Press two grey blocks with four pins into holes 2 and 4 and holes 6 and 8 of the 9L beam. Press a second 9L beam onto the grey blocks and the axle.
+
+**NB** · Arbeid på siden med den røde blokken. Trykk to grå blokker med fire pinner i hull 2 og 4 og hull 6 og 8 i 9L-bjelken. Trykk en ny 9L-bjelke på de grå blokkene og akselen.
+
+**RU** · Работайте со стороны красного переходника. Вставьте два серых блока с четырьмя штифтами в отверстия 2 и 4 и отверстия 6 и 8 балки 9L. Наденьте вторую балку 9L на серые блоки и ось.
+
+**DE** · Arbeite auf der Seite des roten Blocks. Drücke zwei graue Blöcke mit vier Stiften in die Löcher 2 und 4 und die Löcher 6 und 8 des 9L-Trägers. Drücke einen zweiten 9L-Träger auf die grauen Blöcke und die Achse.
+
+![WACK3M · 68](steps/wack3m-68.png)
+
+![WACK3M · 68a](steps/wack3m-68a.png)
+
+## 69 / 179
+
+[PDF 47](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=47) · 1 × `32034:4`
+
+**EN** · Hold a red straight connector inside the upper frame, its round hole upright. Push the unit on, its 6L axle through the frame into the connector. The long red pin goes into the double bent beam at the back.
+
+**NB** · Hold en rett rød kobling inne i den øvre rammen, med det runde hullet loddrett. Skyv enheten på, med 6L-akselen gjennom rammen og inn i koblingen. Den lange røde pinnen går inn i den bakre dobbeltbøyde bjelken.
+
+**RU** · Держите прямой красный соединитель внутри верхней рамы, круглым отверстием вертикально. Наденьте узел, его ось 6L проходит через раму в соединитель. Длинный красный штифт входит в заднюю дважды изогнутую балку.
+
+**DE** · Halte einen geraden roten Verbinder in den oberen Rahmen, das runde Loch senkrecht. Schiebe die Einheit an, ihre 6L-Achse durch den Rahmen in den Verbinder. Der lange rote Stift kommt in den hinteren doppelt gebogenen Träger.
+
+![WACK3M · 69](steps/wack3m-69.png)
+
+![WACK3M · 69a](steps/wack3m-69a.png)
+
+![WACK3M · 69b](steps/wack3m-69b.png)
+
+## 70 / 179
+
+[PDF 48](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=48) · 1 × `2815:0` · 1 × `32123a:14` · 1 × `32498:0` · 1 × `4185b:71` · 1 × `55013:72`
+
+**EN** · Build the target on the table. Slide the wheel with its tyre onto an 8L axle with stop, then the gear with 36 teeth. Push both against the stop and lock them with a yellow half bush.
+
+**NB** · Bygg målet på bordet. Skyv hjulet med dekk inn på en 8L-aksel med stopp, og deretter tannhjulet med 36 tenner. Skyv begge mot stoppen, og lås dem med en gul halvbøssing.
+
+**RU** · Соберите мишень на столе. Наденьте на ось 8L с упором колесо с шиной, затем шестерню на 36 зубьев. Прижмите обе детали к упору и закрепите жёлтой полувтулкой.
+
+**DE** · Baue das Ziel auf dem Tisch. Schiebe das Rad mit Reifen auf eine 8L-Achse mit Anschlag, danach das Zahnrad mit 36 Zähnen. Schiebe beide gegen den Anschlag und sichere sie mit einer gelben Halbbuchse.
+
+![WACK3M · 70](steps/wack3m-70.png)
+
+![WACK3M · 70a](steps/wack3m-70a.png)
+
+## 71 / 179
+
+[PDF 48](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=48)
+
+**EN** · Drop the target axle from above through the round hole of the red connector. The target slides up and down easily.
+
+**NB** · Slipp målakselen ovenfra gjennom det runde hullet i den røde koblingen. Målet glir lett opp og ned.
+
+**RU** · Опустите ось мишени сверху через круглое отверстие красного соединителя. Мишень легко ходит вверх и вниз.
+
+**DE** · Stecke die Zielachse von oben durch das runde Loch des roten Verbinders. Das Ziel gleitet leicht auf und ab.
+
+![WACK3M · 71](steps/wack3m-71.png)
+
+## 72 / 179
+
+[PDF 49](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=49) · 1 × `3713:4`
+
+**EN** · Swing the lever forward, away from the axle. Push a red bush onto the axle from below, level with the axle end. Swing the lever back, so that its short arm lies under the axle.
+
+**NB** · Sving vippearmen fremover, bort fra akselen. Skyv en rød bøssing på akselen nedenfra, helt jevnt med akselenden. Sving vippearmen tilbake, så den korte armen ligger under akselen.
+
+**RU** · Отведите рычаг вперёд, от оси. Наденьте на ось снизу красную втулку, вровень с концом оси. Верните рычаг назад, чтобы его короткое плечо оказалось под осью.
+
+**DE** · Schwenke den Hebel nach vorn, weg von der Achse. Schiebe von unten eine rote Buchse auf die Achse, bündig mit dem Achsende. Schwenke den Hebel zurück, sodass sein kurzer Arm unter der Achse liegt.
+
+![WACK3M · 72](steps/wack3m-72.png)
+
+![WACK3M · 72a](steps/wack3m-72a.png)
+
+## 73 / 179
+
+[PDF 50](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=50) · 3 × `3713:4` · 2 × `42003:4` · 1 × `60485:71`
+
+**EN** · On the table, slide these onto a 9L axle: bush, red 3L cross block, bush, red 3L cross block, bush. The axle goes through the cross holes. It sticks out equally far at both ends.
+
+**NB** · Skyv dette inn på en 9L-aksel på bordet: bøssing, rød 3L-kryssblokk, bøssing, rød 3L-kryssblokk, bøssing. Akselen går gjennom krysshullene. Den stikker like langt ut i begge ender.
+
+**RU** · На столе наденьте на ось 9L: втулку, красный переходник 3L, втулку, красный переходник 3L, втулку. Ось проходит через крестовые отверстия. Она выступает с обеих сторон одинаково.
+
+**DE** · Schiebe auf dem Tisch auf eine 9L-Achse: Buchse, roter 3L-Kreuzblock, Buchse, roter 3L-Kreuzblock, Buchse. Die Achse geht durch die Kreuzlöcher. Sie steht an beiden Enden gleich weit vor.
+
+![WACK3M · 73](steps/wack3m-73.png)
+
+## 74 / 179
+
+[PDF 50](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=50) · 2 × `2780:0` · 1 × `32523:0`
+
+**EN** · Put a black pin into the middle hole of each red block. Press a 3L beam onto them with its two end holes. Its middle hole stays free until step 85.
+
+**NB** · Sett en svart pinne i det midterste hullet i hver røde blokk. Trykk en 3L-bjelke på dem med de to endehullene. Det midterste hullet er ledig til trinn 85.
+
+**RU** · Вставьте чёрный штифт в среднее отверстие каждого красного переходника. Наденьте на них балку 3L двумя крайними отверстиями. Её среднее отверстие остаётся свободным до шага 85.
+
+**DE** · Stecke einen schwarzen Stift in das mittlere Loch jedes roten Blocks. Drücke einen 3L-Träger mit den zwei Endlöchern darauf. Sein mittleres Loch bleibt bis Schritt 85 frei.
+
+![WACK3M · 74](steps/wack3m-74.png)
+
+## 75 / 179
+
+[PDF 50](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=50)
+
+**EN** · Slide the unit in from the side, its axle through the foot of the front double bent beam. The 3L beam faces the motor.
+
+**NB** · Skyv enheten inn fra siden, med akselen gjennom foten på den fremre dobbeltbøyde bjelken. 3L-bjelken vender mot motoren.
+
+**RU** · Вставьте узел сбоку, осью через нижний конец передней дважды изогнутой балки. Балка 3L обращена к мотору.
+
+**DE** · Schiebe die Einheit von der Seite ein, die Achse durch den Fuß des vorderen doppelt gebogenen Trägers. Der 3L-Träger zeigt zum Motor.
+
+![WACK3M · 75](steps/wack3m-75.png)
+
+## 76 / 179
+
+[PDF 51](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=51) · 2 × `2780:0` · 1 × `32524:0` · 1 × `41239:0`
+
+**EN** · Put a black pin into each end hole of a 13L beam and hold it beside the lower frame, pins to the outside. Press a 7L beam over all six pins at the back, its top hole on the tan pin.
+
+**NB** · Sett en svart pinne i hvert endehull i en 13L-bjelke, og hold den ved den nedre rammen med pinnene utover. Trykk en 7L-bjelke over alle seks pinnene bak, med det øverste hullet på den beige pinnen.
+
+**RU** · Вставьте по чёрному штифту в крайние отверстия балки 13L и держите её у нижней рамы, штифтами наружу. Наденьте сзади балку 7L на все шесть штифтов, верхним отверстием на бежевый штифт.
+
+**DE** · Stecke je einen schwarzen Stift in die Endlöcher eines 13L-Trägers und halte ihn neben den unteren Rahmen, die Stifte nach außen. Drücke hinten einen 7L-Träger über alle sechs Stifte, das oberste Loch auf den beigen Stift.
+
+![WACK3M · 76](steps/wack3m-76.png)
+
+![WACK3M · 76a](steps/wack3m-76a.png)
+
+## 77 / 179
+
+[PDF 52](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=52) · 1 × `32009:0` · 2 × `59443:4`
+
+**EN** · Press a double bent beam onto the front of this side: four pins and the 9L axle at its foot. Push a red sleeve halfway onto each end of the axle.
+
+**NB** · Trykk en dobbeltbøyd bjelke på foran på denne siden: fire pinner og 9L-akselen nederst. Skyv en rød hylse halvveis inn på hver ende av akselen.
+
+**RU** · Наденьте спереди с этой стороны дважды изогнутую балку: четыре штифта и ось 9L внизу. Наденьте до половины по красной муфте на каждый конец оси.
+
+**DE** · Drücke vorn auf dieser Seite einen doppelt gebogenen Träger auf: vier Stifte und unten die 9L-Achse. Schiebe auf jedes Ende der Achse eine rote Hülse bis zur Hälfte.
+
+![WACK3M · 77](steps/wack3m-77.png)
+
+## 78 / 179
+
+[PDF 53](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=53) · 1 × `32009:0` · 1 × `43093:1`
+
+**EN** · Push the cross end of a blue axle pin into the foot of the double bent beam. Line up the 6L axle, the front long blue pin and the round end at the frame. Press all three in together.
+
+**NB** · Trykk kryssenden av en blå akselpinne inn i foten på den dobbeltbøyde bjelken. Rett inn 6L-akselen, den fremste lange blå pinnen og den runde enden ved rammen. Trykk inn alle tre samtidig.
+
+**RU** · Вставьте крестовой конец синего осевого штифта в нижний конец дважды изогнутой балки. Совместите ось 6L, передний длинный синий штифт и круглый конец у рамы с отверстиями. Вставьте все три одновременно.
+
+**DE** · Stecke das Kreuzende eines blauen Achsstifts in den Fuß des doppelt gebogenen Trägers. Richte die 6L-Achse, den vorderen langen blauen Stift und das runde Ende am Rahmen aus. Drücke alle drei zugleich hinein.
+
+![WACK3M · 78](steps/wack3m-78.png)
+
+![WACK3M · 78a](steps/wack3m-78a.png)
+
+![WACK3M · 78b](steps/wack3m-78b.png)
+
+## 79 / 179
+
+[PDF 53](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=53) · 1 × `32054:4` · 1 × `4519:71`
+
+**EN** · Push a long red pin, slotted end first, through the hole above the foot into the 13L beam. Push a 3L axle into the hollow end of the red pin.
+
+**NB** · Skyv en lang rød pinne, den splittede enden først, gjennom hullet over foten og inn i 13L-bjelken. Skyv en 3L-aksel inn i den hule enden av den røde pinnen.
+
+**RU** · Вставьте длинный красный штифт разрезным концом через отверстие над нижним концом в балку 13L. Вставьте ось 3L в полый конец красного штифта.
+
+**DE** · Schiebe einen langen roten Stift, geschlitztes Ende zuerst, durch das Loch über dem Fuß in den 13L-Träger. Schiebe eine 3L-Achse in das hohle Ende des roten Stifts.
+
+![WACK3M · 79](steps/wack3m-79.png)
+
+## 80 / 179
+
+[PDF 54](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=54) · 1 × `32054:4` · 1 × `3706:0` · 1 × `40490:0` · 1 × `6536:4`
+
+**EN** · On the table, push a long red pin, slotted end first, into the end hole of a 9L beam. Push a 6L axle through the cross hole of a red cross block and the middle hole of the beam.
+
+**NB** · Skyv på bordet en lang rød pinne, den splittede enden først, inn i endehullet i en 9L-bjelke. Skyv en 6L-aksel gjennom krysshullet i en rød kryssblokk og det midterste hullet i bjelken.
+
+**RU** · На столе вставьте длинный красный штифт разрезным концом в крайнее отверстие балки 9L. Проденьте ось 6L через крестовое отверстие красного переходника и среднее отверстие балки.
+
+**DE** · Schiebe auf dem Tisch einen langen roten Stift, geschlitztes Ende zuerst, in das Endloch eines 9L-Trägers. Schiebe eine 6L-Achse durch das Kreuzloch eines roten Kreuzblocks und das mittlere Loch des Trägers.
+
+![WACK3M · 80](steps/wack3m-80.png)
+
+![WACK3M · 80a](steps/wack3m-80a.png)
+
+## 81 / 179
+
+[PDF 54](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=54) · 1 × `40490:0` · 2 × `48989:71`
+
+**EN** · Work on the side of the red block. Press two grey blocks with four pins into holes 2 and 4 and holes 6 and 8 of the 9L beam. Press a second 9L beam onto the grey blocks and the axle.
+
+**NB** · Arbeid på siden med den røde blokken. Trykk to grå blokker med fire pinner i hull 2 og 4 og hull 6 og 8 i 9L-bjelken. Trykk en ny 9L-bjelke på de grå blokkene og akselen.
+
+**RU** · Работайте со стороны красного переходника. Вставьте два серых блока с четырьмя штифтами в отверстия 2 и 4 и отверстия 6 и 8 балки 9L. Наденьте вторую балку 9L на серые блоки и ось.
+
+**DE** · Arbeite auf der Seite des roten Blocks. Drücke zwei graue Blöcke mit vier Stiften in die Löcher 2 und 4 und die Löcher 6 und 8 des 9L-Trägers. Drücke einen zweiten 9L-Träger auf die grauen Blöcke und die Achse.
+
+![WACK3M · 81](steps/wack3m-81.png)
+
+![WACK3M · 81a](steps/wack3m-81a.png)
+
+## 82 / 179
+
+[PDF 54](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=54)
+
+**EN** · Push the unit on, its 6L axle through the frame into the red straight connector. The long red pin goes into the double bent beam at the back.
+
+**NB** · Skyv enheten på, med 6L-akselen gjennom rammen og inn i den rette røde koblingen. Den lange røde pinnen går inn i den bakre dobbeltbøyde bjelken.
+
+**RU** · Наденьте узел, его ось 6L проходит через раму в прямой красный соединитель. Длинный красный штифт входит в заднюю дважды изогнутую балку.
+
+**DE** · Schiebe die Einheit an, ihre 6L-Achse durch den Rahmen in den geraden roten Verbinder. Der lange rote Stift kommt in den hinteren doppelt gebogenen Träger.
+
+![WACK3M · 82](steps/wack3m-82.png)
+
+![WACK3M · 82a](steps/wack3m-82a.png)
+
+![WACK3M · 82b](steps/wack3m-82b.png)
+
+## 83 / 179
+
+[PDF 55](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=55) · 2 × `48989:71` · 2 × `6628:0`
+
+**EN** · Turn the model around. On each side of the motor, press a grey block with four pins onto the ends of the two long blue pins. Put a ball pin into the middle hole on top of each block.
+
+**NB** · Snu modellen. Trykk på hver side av motoren en grå blokk med fire pinner på endene av de to lange blå pinnene. Sett en kulepinne i det midterste hullet på toppen av hver blokk.
+
+**RU** · Поверните модель другой стороной. С каждой стороны мотора наденьте серый блок с четырьмя штифтами на концы двух длинных синих штифтов. Вставьте шаровой штифт в среднее отверстие сверху каждого блока.
+
+**DE** · Drehe das Modell um. Drücke auf jeder Seite des Motors einen grauen Block mit vier Stiften auf die Enden der zwei langen blauen Stifte. Stecke einen Kugelstift in das mittlere Loch oben auf jedem Block.
+
+![WACK3M · 83](steps/wack3m-83.png)
+
+![WACK3M · 83a](steps/wack3m-83a.png)
+
+## 84 / 179
+
+[PDF 56](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=56) · 1 × `32293:0`
+
+**EN** · Press the black link onto the two balls, one end on each. It lies across the motor.
+
+**NB** · Trykk den svarte lenken på de to kulene, én ende på hver. Den ligger på tvers over motoren.
+
+**RU** · Наденьте чёрную тягу на два шара, по одному концу на каждый. Она лежит поперёк мотора.
+
+**DE** · Drücke die schwarze Lenkstange auf die zwei Kugeln, ein Ende auf jede. Sie liegt quer über dem Motor.
 
 ![WACK3M · 84](steps/wack3m-84.png)
 
@@ -1310,13 +1318,13 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 [PDF 58–59](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=58) · 2 × `32054:4` · 1 × `6628:0`
 
-**EN** · Push the target back in. Push a long red pin from the front through each 15L beam into the red cross block behind it. Put a ball pin into the middle hole of the 3L beam, with the ball at the back.
+**EN** · Push a long red pin from the front through each 15L beam into the red cross block behind it. Put a ball pin into the middle hole of the 3L beam, with the ball at the back.
 
-**NB** · Skyv målet inn igjen. Skyv en lang rød pinne forfra gjennom hver 15L-bjelke og inn i den røde kryssblokken bak. Sett en kulepinne i det midterste hullet i 3L-bjelken, med kulen bak.
+**NB** · Skyv en lang rød pinne forfra gjennom hver 15L-bjelke og inn i den røde kryssblokken bak. Sett en kulepinne i det midterste hullet i 3L-bjelken, med kulen bak.
 
-**RU** · Задвиньте мишень обратно. Вставьте спереди через каждую балку 15L длинный красный штифт в красный переходник за ней. Вставьте шаровой штифт в среднее отверстие балки 3L, шаром назад.
+**RU** · Вставьте спереди через каждую балку 15L длинный красный штифт в красный переходник за ней. Вставьте шаровой штифт в среднее отверстие балки 3L, шаром назад.
 
-**DE** · Schiebe das Ziel wieder hinein. Schiebe von vorn durch jeden 15L-Träger einen langen roten Stift in den roten Kreuzblock dahinter. Stecke einen Kugelstift in das mittlere Loch des 3L-Trägers, die Kugel nach hinten.
+**DE** · Schiebe von vorn durch jeden 15L-Träger einen langen roten Stift in den roten Kreuzblock dahinter. Stecke einen Kugelstift in das mittlere Loch des 3L-Trägers, die Kugel nach hinten.
 
 ![WACK3M · 85](steps/wack3m-85.png)
 
@@ -2652,13 +2660,13 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 [PDF 120](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=120) · 1 × 25 cm
 
-**EN** · Look at the stand from below. Plug a 25 cm cable into the touch sensor. Lead it through the foot and back past the sensor to the front, and leave the other end free.
+**EN** · From below, plug a 25 cm cable into the touch sensor. Loop it forward under the sensor, clear of the foot and the stack of beams. Leave the other end free.
 
-**NB** · Se på stativet nedenfra. Koble en 25 cm-kabel til trykksensoren. Før den gjennom foten og tilbake forbi sensoren til fronten, og la den andre enden være fri.
+**NB** · Sett en 25 cm kabel i trykksensoren nedenfra. Legg en løkke fremover under sensoren, utenom foten og stabelen med bjelker. La den andre enden være løs.
 
-**RU** · Посмотрите на стойку снизу. Подключите кабель 25 см к датчику касания. Проведите его через опору и обратно мимо датчика вперёд, другой конец оставьте свободным.
+**RU** · Снизу подключите провод 25 см к датчику касания. Выведите петлю вперёд под датчиком, в обход ножки и стопки балок. Оставьте второй конец свободным.
 
-**DE** · Schau den Ständer von unten an. Stecke ein 25-cm-Kabel in den Berührungssensor. Führe es durch den Fuß und zurück am Sensor vorbei nach vorn, und lass das andere Ende frei.
+**DE** · Stecke von unten ein 25-cm-Kabel in den Berührungssensor. Lege eine Schlaufe unter dem Sensor nach vorne, am Fuß und am Trägerstapel vorbei. Lass das andere Ende frei.
 
 ![WACK3M · 172](steps/wack3m-172.png)
 
