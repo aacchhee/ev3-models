@@ -1,0 +1,9 @@
+{
+  "name": "EV3 Card Shuffler",
+  "guide": "illustrated",
+  "model": "cad/licensed/geometry/models/ev3ram-card-shuffler/model.ldr",
+  "api": [
+    "ev3ram-card-shuffler"
+  ],
+  "boxedGuide": true
+}
