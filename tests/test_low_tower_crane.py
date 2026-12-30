@@ -16,9 +16,11 @@ class Crane(Simulator):
 
 
 class FixedArm(Crane):
+    limit = 0
+
     def advance(self, seconds):
         super().advance(seconds)
-        self.position["D"] = 0
+        self.position["D"] = min(self.limit, self.position["D"])
 
 
 class LowTowerCraneTests(TestCase):
@@ -51,7 +53,11 @@ class LowTowerCraneTests(TestCase):
 
     def test_missing_stop_or_jam(self):
         self.assertEqual(self.run_file("cup", 2, Simulator)[0], "A")
-        self.assertEqual(self.run_file("cup", 2, FixedArm)[0], "AADD")
+        for deg in (0, 1, 12, 33):
+            class EarlyStop(FixedArm):
+                limit = deg
+            for program, key in (("cup", 2), ("load", 4)):
+                self.assertEqual(self.run_file(program, key, EarlyStop)[0], "AAD")
 
     def test_hand_only(self):
         for buttons in (0, [(0, 3), (6, 1)], [(0, 1), (10, 3)]):

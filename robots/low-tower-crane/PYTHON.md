@@ -18,6 +18,6 @@ For a first load use an empty paper cup about 30 mm wide and 30 mm high. Tape a 
 
 The back pulls down less with one wheel off, so the front should feel heavier. Motor friction can mask this change. The comparison records what you feel. There is no force sensor.
 
-The powered files limit speed, shaft travel and time. A jam can look like a stop. Check the mechanism before restarting. Test holding and release over a soft surface. Grip, brake drift and the landing point still need a real build.
+The powered files limit speed, shaft travel and time. From level the arm must travel at least 34° down before the program accepts the stop. An obstruction close to the stop can still look like a stop. Check the mechanism before restarting. Test holding and release over a soft surface. Grip, brake drift and the landing point still need a real build.
 
 The offline example `python -m examples low-tower-crane` starts level with the jaw hanging down. It uses a short `tilt()` and `open_jaw()`. For different ports use `robot_for("low-tower-crane", gripper="B", arm="C")` from `models` or edit the constants in the downloaded file.

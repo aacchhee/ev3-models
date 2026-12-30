@@ -54,8 +54,9 @@ def lesson(robot: ClassroomRobot):
             else:
                 still = 0
         robot.motor_stop(ARM)
-        ready = still == 2
-        robot.reset_degrees(ARM)
+        ready = still == 2 and robot.degrees(ARM) >= 34
+        if ready:
+            robot.reset_degrees(ARM)
 
     if ready and robot.degrees(ARM) > -21:
         robot.reset_timer()
