@@ -37,7 +37,10 @@ python "$model/../buildsteps.py" flipper-sumo-core --check
 python "$model/export.py" --check
 ```
 
-For a partial rebuild, start with the complete output above. Pass the changed plate
+For captions alone, keep the checked pictures. After generate.py, run
+`python "$model/../buildsteps.py" flipper-sumo-core --output build/core`,
+then `python "$model/export.py" --reuse-plates` and repeat with `--check`.
+For a partial drawing rebuild, start with the complete output above. Pass the changed plate
 numbers to `--only` (for example `--only 45,46,76,80,82,86,112`). For step 111
 run the service command with `--only 111`. Repeat the export and both checks.
 The Core plate command places the orientation marks above the gears and wheels,
