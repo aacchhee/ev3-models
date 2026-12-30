@@ -1135,20 +1135,20 @@
       ],
       "text": [
         [
-          "Put the red pin in the bend with the collar outside.",
-          "Push the blue cross end into the white tip."
+          "Push the red pin into the bend from outside, long end first.",
+          "Push the blue cross end into the white tip from the other side."
         ],
         [
-          "Sett den røde pinnen i bøyen med kragen ut.",
-          "Skyv den blå kryssenden inn i den hvite spissen."
+          "Skyv den røde pinnen inn i bøyen fra utsiden, med den lange enden først.",
+          "Skyv den blå kryssenden inn i den hvite spissen fra motsatt side."
         ],
         [
-          "Вставьте красный штифт в сгиб буртиком наружу.",
-          "Вставьте синий крестообразный конец в белый край."
+          "Вставьте красный штифт в сгиб снаружи длинным концом вперёд.",
+          "С другой стороны вставьте синий крестообразный конец в белый кончик."
         ],
         [
-          "Stecke den roten Stift mit dem Kragen nach außen in den Knick.",
-          "Stecke das blaue Kreuzende in die weiße Spitze."
+          "Stecke den roten Stift von außen mit dem langen Ende zuerst in den Knick.",
+          "Drücke das blaue Kreuzende von der anderen Seite in die weiße Spitze."
         ]
       ]
     },
@@ -1231,20 +1231,20 @@
       ],
       "text": [
         [
-          "Put the red pin in the bend with the collar outside.",
-          "Push the blue cross end into the white tip."
+          "Push the red pin into the bend from outside, long end first.",
+          "Push the blue cross end into the white tip from the other side."
         ],
         [
-          "Sett den røde pinnen i bøyen med kragen ut.",
-          "Skyv den blå kryssenden inn i den hvite spissen."
+          "Skyv den røde pinnen inn i bøyen fra utsiden, med den lange enden først.",
+          "Skyv den blå kryssenden inn i den hvite spissen fra motsatt side."
         ],
         [
-          "Вставьте красный штифт в сгиб буртиком наружу.",
-          "Вставьте синий крестообразный конец в белый край."
+          "Вставьте красный штифт в сгиб снаружи длинным концом вперёд.",
+          "С другой стороны вставьте синий крестообразный конец в белый кончик."
         ],
         [
-          "Stecke den roten Stift mit dem Kragen nach außen in den Knick.",
-          "Stecke das blaue Kreuzende in die weiße Spitze."
+          "Stecke den roten Stift von außen mit dem langen Ende zuerst in den Knick.",
+          "Drücke das blaue Kreuzende von der anderen Seite in die weiße Spitze."
         ]
       ]
     },
@@ -2200,19 +2200,23 @@
       "text": [
         [
           "Count from the inner end of the rail.",
-          "Insert the end with the large gear into the second hole."
+          "Insert the end with the large gear into the second hole.",
+          "Hold the roller in place until you fit the other rail in step 46."
         ],
         [
           "Tell fra den indre enden av skinnen.",
-          "Før enden med det store tannhjulet inn i det andre hullet."
+          "Før enden med det store tannhjulet inn i det andre hullet.",
+          "Hold rullen på plass til du fester den andre skinnen i trinn 46."
         ],
         [
           "Считайте от внутреннего конца направляющей.",
-          "Вставьте конец оси с большой шестернёй во второе отверстие."
+          "Вставьте конец оси с большой шестернёй во второе отверстие.",
+          "Придерживайте ролик, пока не установите вторую направляющую на шаге 46."
         ],
         [
           "Zähle vom inneren Ende der Schiene.",
-          "Stecke das Ende mit dem großen Zahnrad ins zweite Loch."
+          "Stecke das Ende mit dem großen Zahnrad ins zweite Loch.",
+          "Halte die Rolle fest, bis du in Schritt 46 die zweite Schiene anbringst."
         ]
       ]
     },
@@ -3583,19 +3587,23 @@
       "text": [
         [
           "Count from the inner end of the rail.",
-          "Insert the end with the large gear into the second hole."
+          "Insert the end with the large gear into the second hole.",
+          "Hold the roller in place until you fit the other rail in step 90."
         ],
         [
           "Tell fra den indre enden av skinnen.",
-          "Før enden med det store tannhjulet inn i det andre hullet."
+          "Før enden med det store tannhjulet inn i det andre hullet.",
+          "Hold rullen på plass til du fester den andre skinnen i trinn 90."
         ],
         [
           "Считайте от внутреннего конца направляющей.",
-          "Вставьте конец оси с большой шестернёй во второе отверстие."
+          "Вставьте конец оси с большой шестернёй во второе отверстие.",
+          "Придерживайте ролик, пока не установите вторую направляющую на шаге 90."
         ],
         [
           "Zähle vom inneren Ende der Schiene.",
-          "Stecke das Ende mit dem großen Zahnrad ins zweite Loch."
+          "Stecke das Ende mit dem großen Zahnrad ins zweite Loch.",
+          "Halte die Rolle fest, bis du in Schritt 90 die zweite Schiene anbringst."
         ]
       ]
     },

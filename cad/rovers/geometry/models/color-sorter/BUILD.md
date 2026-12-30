@@ -108,8 +108,8 @@ Keep the feed gate empty during the hand checks and the motor test. The tray pos
 
 ### 10 · [LEGO p. 5](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=5)
 
-1. Put the red pin in the bend with the collar outside.
-2. Push the blue cross end into the white tip.
+1. Push the red pin into the bend from outside, long end first.
+2. Push the blue cross end into the white tip from the other side.
 
 1 × `32348-15` · 1 × `32054-4` · 1 × `43093-1`
 
@@ -132,8 +132,8 @@ Keep the feed gate empty during the hand checks and the motor test. The tray pos
 
 ### 13 · [LEGO p. 6](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=6)
 
-1. Put the red pin in the bend with the collar outside.
-2. Push the blue cross end into the white tip.
+1. Push the red pin into the bend from outside, long end first.
+2. Push the blue cross end into the white tip from the other side.
 
 1 × `32348-15` · 1 × `32054-4` · 1 × `43093-1`
 
@@ -377,6 +377,7 @@ Keep the feed gate empty during the hand checks and the motor test. The tray pos
 
 1. Count from the inner end of the rail.
 2. Insert the end with the large gear into the second hole.
+3. Hold the roller in place until you fit the other rail in step 46.
 
 ![Step 42](../../../../../robots/color-sorter/guide/42.webp)
 
@@ -722,6 +723,7 @@ Keep the feed gate empty during the hand checks and the motor test. The tray pos
 
 1. Count from the inner end of the rail.
 2. Insert the end with the large gear into the second hole.
+3. Hold the roller in place until you fit the other rail in step 90.
 
 ![Step 85](../../../../../robots/color-sorter/guide/85.webp)
 

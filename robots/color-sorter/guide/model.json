@@ -157,10 +157,10 @@
   },
   {
    "text": [
-    "Put the red pin in the bend with the collar outside.\nPush the blue cross end into the white tip.",
-    "Sett den røde pinnen i bøyen med kragen ut.\nSkyv den blå kryssenden inn i den hvite spissen.",
-    "Вставьте красный штифт в сгиб буртиком наружу.\nВставьте синий крестообразный конец в белый край.",
-    "Stecke den roten Stift mit dem Kragen nach außen in den Knick.\nStecke das blaue Kreuzende in die weiße Spitze."
+    "Push the red pin into the bend from outside, long end first.\nPush the blue cross end into the white tip from the other side.",
+    "Skyv den røde pinnen inn i bøyen fra utsiden, med den lange enden først.\nSkyv den blå kryssenden inn i den hvite spissen fra motsatt side.",
+    "Вставьте красный штифт в сгиб снаружи длинным концом вперёд.\nС другой стороны вставьте синий крестообразный конец в белый кончик.",
+    "Stecke den roten Stift von außen mit dem langen Ende zuerst in den Knick.\nDrücke das blaue Kreuzende von der anderen Seite in die weiße Spitze."
    ],
    "parts": "32348-15:1 32054-4:1 43093-1:1",
    "page": 5
@@ -187,10 +187,10 @@
   },
   {
    "text": [
-    "Put the red pin in the bend with the collar outside.\nPush the blue cross end into the white tip.",
-    "Sett den røde pinnen i bøyen med kragen ut.\nSkyv den blå kryssenden inn i den hvite spissen.",
-    "Вставьте красный штифт в сгиб буртиком наружу.\nВставьте синий крестообразный конец в белый край.",
-    "Stecke den roten Stift mit dem Kragen nach außen in den Knick.\nStecke das blaue Kreuzende in die weiße Spitze."
+    "Push the red pin into the bend from outside, long end first.\nPush the blue cross end into the white tip from the other side.",
+    "Skyv den røde pinnen inn i bøyen fra utsiden, med den lange enden først.\nSkyv den blå kryssenden inn i den hvite spissen fra motsatt side.",
+    "Вставьте красный штифт в сгиб снаружи длинным концом вперёд.\nС другой стороны вставьте синий крестообразный конец в белый кончик.",
+    "Stecke den roten Stift von außen mit dem langen Ende zuerst in den Knick.\nDrücke das blaue Kreuzende von der anderen Seite in die weiße Spitze."
    ],
    "parts": "32348-15:1 32054-4:1 43093-1:1",
    "page": 6
@@ -480,10 +480,10 @@
   },
   {
    "text": [
-    "Count from the inner end of the rail.\nInsert the end with the large gear into the second hole.",
-    "Tell fra den indre enden av skinnen.\nFør enden med det store tannhjulet inn i det andre hullet.",
-    "Считайте от внутреннего конца направляющей.\nВставьте конец оси с большой шестернёй во второе отверстие.",
-    "Zähle vom inneren Ende der Schiene.\nStecke das Ende mit dem großen Zahnrad ins zweite Loch."
+    "Count from the inner end of the rail.\nInsert the end with the large gear into the second hole.\nHold the roller in place until you fit the other rail in step 46.",
+    "Tell fra den indre enden av skinnen.\nFør enden med det store tannhjulet inn i det andre hullet.\nHold rullen på plass til du fester den andre skinnen i trinn 46.",
+    "Считайте от внутреннего конца направляющей.\nВставьте конец оси с большой шестернёй во второе отверстие.\nПридерживайте ролик, пока не установите вторую направляющую на шаге 46.",
+    "Zähle vom inneren Ende der Schiene.\nStecke das Ende mit dem großen Zahnrad ins zweite Loch.\nHalte die Rolle fest, bis du in Schritt 46 die zweite Schiene anbringst."
    ],
    "parts": "",
    "page": 23
@@ -913,10 +913,10 @@
   },
   {
    "text": [
-    "Count from the inner end of the rail.\nInsert the end with the large gear into the second hole.",
-    "Tell fra den indre enden av skinnen.\nFør enden med det store tannhjulet inn i det andre hullet.",
-    "Считайте от внутреннего конца направляющей.\nВставьте конец оси с большой шестернёй во второе отверстие.",
-    "Zähle vom inneren Ende der Schiene.\nStecke das Ende mit dem großen Zahnrad ins zweite Loch."
+    "Count from the inner end of the rail.\nInsert the end with the large gear into the second hole.\nHold the roller in place until you fit the other rail in step 90.",
+    "Tell fra den indre enden av skinnen.\nFør enden med det store tannhjulet inn i det andre hullet.\nHold rullen på plass til du fester den andre skinnen i trinn 90.",
+    "Считайте от внутреннего конца направляющей.\nВставьте конец оси с большой шестернёй во второе отверстие.\nПридерживайте ролик, пока не установите вторую направляющую на шаге 90.",
+    "Zähle vom inneren Ende der Schiene.\nStecke das Ende mit dem großen Zahnrad ins zweite Loch.\nHalte die Rolle fest, bis du in Schritt 90 die zweite Schiene anbringst."
    ],
    "parts": "",
    "page": 47

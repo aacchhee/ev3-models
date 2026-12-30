@@ -83,7 +83,7 @@ class Hopper(Simulator):
     def advance(self, seconds):
         super().advance(seconds)
         # One occupied pocket. Refill only when the following piece can slide down.
-        rise = max(0, -20 * cos(radians(self.position["A"])) - 1)
+        rise = max(0, -20 * cos(radians(self.position["A"])) - 2)
         if rise < 1:
             self.ready = True
         if self.queue and self.ready and rise > 11:
