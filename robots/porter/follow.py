@@ -1,3 +1,4 @@
+# Studio simulation. For the EV3 use the motor-checked Porter.rbf in FOLLOW.md.
 from studio import classroom, ClassroomRobot
 
 
