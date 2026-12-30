@@ -4,6 +4,8 @@
 
 ![mm](feed.svg)
 
+![3a](fold.svg)
+
 ![EV3](load.svg)
 
 ## EN
@@ -14,7 +16,7 @@ Removable classroom addition. Use flat, dry, marked cards. Stop with Back on a j
 
 **2 · A · Single-card gate.** Work with the EV3 off. Have an adult cut smooth folder plastic and stiff card. Make a 12 × 70 mm smooth runner on folded spacers over the centre of the motor, ending 12 mm behind the axle.
 
-**3a** Measure from each solid motor support to a straightedge across the tyres, about 18 mm. Subtract the runner and tape thickness. Fold the two spacers to the remaining height. Tape them 29–40 and 66–77 mm behind the axle.
+**3a** Measure from each solid motor support to a straightedge across the tyres, about 18 mm. Subtract the runner and tape thickness. Fold the two spacers to the remaining height. Fold each support 12 mm wide. Place its two feet on the lines 29 and 35 mm behind the axle, the other pair at 66 and 71 mm. Turn 2 mm tabs inwards. Tape underneath, across both shoulders. Bridge the middle recess. Check all four feet are firm.
 
 Align its top with the tyre tops using a straightedge. Keep both tyres free.
 
@@ -32,7 +34,7 @@ Avtakbart tillegg. Bruk flate, tørre, merkede kort. Trykk på Tilbake ved stopp
 
 **2 · A · Sperre for ett kort.** Slå av EV3. La en voksen klippe glatt mappeplast og kartong. Fest en glatt stripe på 12 × 70 mm på brettede støtter midt på motoren.
 
-**3a** Mål fra hvert fast støttepunkt på motoren til linjalen over dekkene, ca. 18 mm. Trekk fra tykkelsen på stripa og teipen. Brett to støtter til denne høyden. Teip dem 29–40 og 66–77 mm bak akslingen.
+**3a** Mål fra hvert fast støttepunkt på motoren til linjalen over dekkene, ca. 18 mm. Trekk fra tykkelsen på stripa og teipen. Brett to støtter til denne høyden. Brett hver støtte 12 mm bred. Sett føttene 29 og 35 mm bak akslingen, det andre paret 66 og 71 mm bak. Brett inn 2 mm fliker. Teip under på begge kantene. La midten spenne over fordypningen. Sjekk alle fire føttene.
 
 La den slutte 12 mm bak akslingen. Bruk linjal og få toppen på høyde med begge dekkene.
 
@@ -50,7 +52,7 @@ La den slutte 12 mm bak akslingen. Bruk linjal og få toppen på høyde med begg
 
 **2 · A · Ограничитель на одну карту.** Выключите EV3. Попросите взрослого вырезать детали из гладкой пластиковой папки и картона. Посередине мотора на согнутых подкладках закрепите гладкую полоску 12 × 70 мм.
 
-**3a** Измерьте расстояние от каждой опоры на моторе до линейки на шинах, около 18 мм. Вычтите толщину полосы и ленты. Согните две подставки этой высоты. Приклейте их в 29–40 и 66–77 мм позади оси.
+**3a** Измерьте расстояние от каждой опоры на моторе до линейки на шинах, около 18 мм. Вычтите толщину полосы и ленты. Согните две подставки этой высоты. Ширина каждой подставки 12 мм. Установите ножки в 29 и 35 мм позади оси, вторую пару в 66 и 71 мм. Загните внутрь клапаны по 2 мм. Приклейте снизу к обеим боковым полкам над центральной выемкой. Проверьте все четыре ножки.
 
 Её конец должен быть за 12 мм до оси. Линейкой выставьте верх вровень с вершинами обеих шин.
 
@@ -68,7 +70,7 @@ Abnehmbare Ergänzung. Nimm flache, trockene, markierte Karten. Drücke bei Stau
 
 **2 · A · Kartensperre.** Schalte den EV3 aus. Lass eine erwachsene Person glatte Mappenfolie und Karton zuschneiden. Befestige mittig auf dem Motor eine glatte Bahn von 12 × 70 mm auf gefalteten Stützen.
 
-**3a** Miss von beiden festen Auflagen am Motor zur geraden Kante auf den Reifen, etwa 18 mm. Ziehe die Dicke der Bahn und des Klebebands ab. Falte zwei Stützen dieser Höhe und klebe sie 29–40 und 66–77 mm hinter die Achse.
+**3a** Miss von beiden festen Auflagen am Motor zur geraden Kante auf den Reifen, etwa 18 mm. Ziehe die Dicke der Bahn und des Klebebands ab. Falte jede Stütze 12 mm breit. Setze die Füße 29 und 35 mm hinter die Achse, das zweite Paar 66 und 71 mm dahinter. Falte 2 mm breite Laschen nach innen. Klebe sie unten auf beide Schultern über der mittleren Vertiefung. Prüfe alle vier Füße.
 
 Sie endet 12 mm auf der Magazinseite der Achse. Richte die Oberseite mit einem Lineal auf Reifenhöhe aus.
 
