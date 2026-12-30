@@ -137,6 +137,11 @@ class SorterBatch(TestCase):
                     for p in "AD":
                         self.assertLessEqual(abs(h.position[p]), 2.01)
 
+    def test_rejection_clears_the_run_prompt(self):
+        h = self.play(batches=((3, 4, 7),))
+        self.assertFalse(h.strokes)
+        self.assertEqual([line[0] for line in h.screen.values()], ["Reject. Empty."])
+
     def test_no_blind_retry(self):
         for fault in ("disabled", "jam", "miss", "stuck", "interrupted", "no home", "bridge", "changing"):
             with self.subTest(fault=fault):

@@ -44,6 +44,7 @@ def lesson(robot: ClassroomRobot):
                 shade = robot.color(SCANNER)
                 robot.wait(0.1)
                 if shade < 2 or shade > 5 or robot.color(SCANNER) != shade:
+                    robot.clear()
                     robot.write("Reject. Empty.", 1)
                     robot.stop("exit program")
                 slot = shade - 1
