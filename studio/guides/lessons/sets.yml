@@ -71,4 +71,6 @@ ev3ram-card-shuffler: home
 ev3ram-clock-2: home-plus
 ev3ram-rudolph: home-plus
 flipper-sumo-core: core
+ev3ram-never-ending-game: home
+ev3ram-never-ending-game-core: core
 ev3ram-radar: core
