@@ -92,7 +92,11 @@ domabot:
     - ["LEGO NXT motors and sensors", "Motorer og sensorer fra LEGO NXT", "Моторы и датчики LEGO NXT", "Motoren und Sensoren von LEGO NXT"]
   code:
     - ["Use the EV3 brick in place of the NXT brick.", "Bruk EV3-klossen i stedet for NXT-klossen.", "Используйте блок EV3 вместо блока NXT.", "Verwende den EV3-Stein anstelle des NXT-Steins."]
-driving-bas3: ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
+driving-bas3:
+  base:
+    - ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
+  cables:
+    - ["Use the 25 cm cable for A and two 35 cm cables for B and C.", "Bruk kabelen på 25 cm til A og to kabler på 35 cm til B og C.", "Для A возьмите кабель 25 см, для B и C два кабеля по 35 см.", "Nimm das 25 cm lange Kabel für A und zwei 35 cm lange Kabel für B und C."]
 driving-base:
   base:
     - ["Core Set 45544 with its rechargeable battery", "Grunnsett 45544 med oppladbart batteri", "Базовый набор 45544 с аккумулятором", "Basis-Set 45544 mit Akku"]
@@ -123,7 +127,11 @@ droidbot-jr:
   base:
     - ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
     - ["6 small stickers for the cables", "6 små klistrelapper til kablene", "6 маленьких наклеек для кабелей", "6 kleine Aufkleber für die Kabel"]
-east3r-bunny: ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
+east3r-bunny:
+  base:
+    - ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
+  cables:
+    - ["Use three 25 cm cables for A, B and C. The colours in the pictures show the routes of the black cables.", "Bruk tre kabler på 25 cm til A, B og C. Fargene i bildene viser hvor de svarte kablene går.", "Возьмите три кабеля по 25 см для A, B и C. Цвета на рисунках показывают путь чёрных кабелей.", "Nimm drei 25-cm-Kabel für A, B und C. Die Farben auf den Bildern zeigen den Weg der schwarzen Kabel."]
 endeavour:
   base:
     - ["Core Set 45544", "Grunnsett 45544", "Базовый набор 45544", "Basis-Set 45544"]
@@ -256,6 +264,16 @@ nxtbot:
   details:
     - ["NXT Education 9797 lacks the narrow wheels.", "NXT Education 9797 har ikke de smale hjulene.", "В наборе NXT Education 9797 нет узких колёс.", "Die schmalen Räder fehlen im NXT Education 9797."]
     - ["Home 31313 and Expansion 45560 both include the extra beams and small grey wheel.", "Både Home-sett 31313 og utvidelsessett 45560 har de ekstra bjelkene og det lille grå hjulet.", "Дополнительные балки и маленькое серое колесо есть и в домашнем наборе 31313, и в ресурсном 45560.", "Die zusätzlichen Balken und das kleine graue Rad gibt es im Home-Set 31313 und im Ergänzungsset 45560."]
+ev3rstorm:
+  base:
+    - ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
+  cables:
+    - ["Use 25 cm for 1, 3 and 4, 35 cm for B and C, and 50 cm for A.", "Bruk 25 cm til 1, 3 og 4, 35 cm til B og C og 50 cm til A.", "Возьмите по 25 см для 1, 3 и 4, по 35 см для B и C и 50 см для A.", "Nimm 25 cm für 1, 3 und 4, 35 cm für B und C und 50 cm für A."]
+    - ["The coloured lines show where the black cables go.", "De fargede linjene viser hvor de svarte kablene skal ligge.", "Цветные линии показывают, как проложить чёрные кабели.", "Die farbigen Linien zeigen den Weg der schwarzen Kabel."]
+    - ["Follow orange for A, blue for B, red for C, green for 1, yellow for 3 and black for 4.", "Følg oransje for A, blått for B, rødt for C, grønt for 1, gult for 3 og svart for 4.", "Оранжевая линия ведёт к A, синяя к B, красная к C, зелёная к 1, жёлтая к 3, чёрная к 4.", "Folge der orangefarbenen Linie für A, der blauen für B, der roten für C, der grünen für 1, der gelben für 3 und der schwarzen für 4."]
+    - ["Leave earlier cables plugged in even when a close-up leaves them out.", "La kablene stå i selv om de ikke vises på et nærbilde.", "Не отключайте кабели, даже если их не видно на крупном плане.", "Lass die Kabel eingesteckt, auch wenn sie in einer Nahaufnahme fehlen."]
+  code:
+    - ["Put two AAA batteries in the infrared remote (72156). The guide calls it the beacon.", "Sett to AAA-batterier i IR-fjernkontrollen (72156). I veiledningen heter den IR-fyret.", "Вставьте две батарейки AAA в ИК-пульт (72156). В инструкции он называется маяком.", "Setze zwei AAA-Batterien in die Infrarot-Fernsteuerung (72156) ein. In der Anleitung heißt sie Sender."]
 plott3r:
   base:
     - ["Home Set 31313 + the parts below", "Home-sett 31313 + delene nedenfor", "Домашний набор 31313 + детали ниже", "Home-Set 31313 + folgende Teile"]
@@ -286,6 +304,17 @@ quadcopter/controller:
   details:
     - ["A display model. It needs no batteries, cables or tools.", "En utstillingsmodell. Den trenger verken batterier, kabler eller verktøy.", "Модель для показа. Батарейки, кабели и инструменты не нужны.", "Ein Ausstellungsmodell. Es braucht keine Batterien, Kabel oder Werkzeuge."]
     - ["Follow the new drawings. The original pages are for comparison.", "Følg de nye tegningene. Originalsidene er til sammenligning.", "Собирайте по новым рисункам. Страницы оригинала даны для сравнения.", "Folge den neuen Zeichnungen. Die Originalseiten dienen zum Vergleich."]
+r3ptar:
+  base:
+    - ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
+  cables:
+    - ["Use 25 cm for B, 35 cm for A and D, and 50 cm for 4.", "Bruk 25 cm til B, 35 cm til A og D og 50 cm til 4.", "Возьмите 25 см для B, по 35 см для A и D и 50 см для 4.", "Nimm 25 cm für B, 35 cm für A und D und 50 cm für 4."]
+    - ["The coloured lines show where the black cables go.", "De fargede linjene viser hvor de svarte kablene skal ligge.", "Цветные линии показывают, как проложить чёрные провода.", "Die farbigen Linien zeigen den Weg der schwarzen Kabel."]
+    - ["Follow blue for B, yellow for D, orange for A and black for 4.", "Følg blått for B, gult for D, oransje for A og svart for 4.", "Синяя линия ведёт к B, жёлтая к D, оранжевая к A, чёрная к 4.", "Folge der blauen Linie für B, der gelben für D, der orangefarbenen für A und der schwarzen für 4."]
+    - ["Leave earlier cables plugged in even when a close-up leaves them out.", "La kablene stå i selv om de ikke vises på et nærbilde.", "Не отключайте провода, даже если их не видно на крупном плане.", "Lass die Kabel eingesteckt, auch wenn sie in einer Nahaufnahme fehlen."]
+  code:
+    - ["Put two AAA batteries in the infrared remote (72156).", "Sett to AAA-batterier i IR-fjernkontrollen (72156).", "Вставьте две батарейки AAA в ИК-пульт (72156).", "Setze zwei AAA-Batterien in die Infrarot-Fernbedienung (72156) ein."]
+    - ["Keep the lower loop on 4 free to swing. Start with the steering straight and the locking holes aligned, pin out. One press of the beacon button turns D by 5° and back. Press again before the next strike.", "La den nedre løkken på 4 svinge fritt. Start med rett styring og låsehullene på linje uten pinnen. Ett trykk på den store knappen øverst på fjernkontrollen dreier D 5° og tilbake. Trykk en gang til før neste hugg.", "Оставьте нижнюю петлю кабеля 4 свободной. Перед запуском поставьте руль прямо и совместите стопорные отверстия без штифта. Одно нажатие большой кнопки сверху на пульте поворачивает D на 5° и обратно. Перед следующим броском нажмите ещё раз.", "Lass die untere Schlaufe an 4 frei schwingen. Stelle die Lenkung gerade und richte die Sicherungslöcher ohne Stift aus. Ein Druck auf die große Taste oben auf der Fernbedienung dreht D um 5° und zurück. Drücke vor dem nächsten Stoß noch einmal."]
 rac3r: ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
 el3ctric-guitar:
   base:
@@ -304,7 +333,11 @@ robot-arm:
   materials:
     - ["A steady padded stand about 157 mm high with a narrow top (about 12 × 12 mm)", "En stødig, polstret støtte, ca. 157 mm høy med smal topp (ca. 12 × 12 mm)", "Устойчивая подставка высотой около 157 мм с мягким узким верхом (около 12 × 12 мм)", "Eine stabile, gepolsterte Stütze, etwa 157 mm hoch mit schmaler Oberseite (etwa 12 × 12 mm)"]
     - ["A soft spacer 16 mm thick", "Et mykt mellomlegg på 16 mm", "Мягкая прокладка толщиной 16 мм", "Eine weiche, 16 mm dicke Einlage"]
-roost3r: ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
+roost3r:
+  base:
+    - ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
+  cables:
+    - ["Use the 50 cm cable for B and a 25 cm cable for 4. Some close-ups leave out the cables.", "Bruk kabelen på 50 cm til B og en kabel på 25 cm til 4. Noen nærbilder viser ikke kablene.", "Возьмите кабель 50 см для B и кабель 25 см для порта 4. На некоторых крупных планах кабели не показаны.", "Nimm das 50 cm lange Kabel für B und ein 25 cm langes für 4. Auf manchen Nahbildern fehlen die Kabel."]
 sambot:
   base:
     - ["Core Set 45544 + the parts below", "Grunnsett 45544 + delene nedenfor", "Базовый набор 45544 + детали ниже", "Basis-Set 45544 + folgende Teile"]
@@ -464,6 +497,20 @@ ev3ram-clock-2:
     - ["Fit the rechargeable battery first. Six AA cells also fit.", "Sett først i det oppladbare batteriet. Det er også plass til seks AA-batterier.", "Сначала установите аккумулятор. Подойдут и шесть батареек AA.", "Setze zuerst den Akku ein. Sechs AA-Batterien passen auch."]
     - ["Charge the battery in place. For six AA cells, follow Change the batteries.", "Lad batteriet i roboten. Følg Bytt batterier for seks AA-batterier.", "Заряжайте аккумулятор на месте. Для шести батареек AA откройте раздел «Замена батареек».", "Lade den Akku im Modell. Für sechs AA-Batterien folge dem Abschnitt Batterien wechseln."]
     - ["Hold the EV3 while you take off the large motor.", "Hold fast EV3 mens du tar av den store motoren.", "Придерживайте EV3, снимая большой мотор.", "Halte den EV3 fest, während du den großen Motor abnimmst."]
+ev3ram-rudolph:
+  base:
+    - ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
+  parts:
+    - ["1 extra tan 12-tooth bevel gear (6589)", "1 ekstra beige konisk tannhjul med 12 tenner (6589)", "1 дополнительная бежевая коническая шестерня с 12 зубьями (6589)", "1 zusätzliches beiges Kegelrad mit 12 Zähnen (6589)"]
+  materials:
+    - ["2 AAA cells for the remote", "2 AAA-batterier til fjernkontrollen", "2 батарейки AAA для пульта", "2 AAA-Batterien für die Fernbedienung"]
+  cables:
+    - ["A, D · 35 cm, B · 50 cm, 1, 4 · 25 cm", "A, D · 35 cm, B · 50 cm, 1, 4 · 25 cm", "A, D · 35 см, B · 50 см, 1, 4 · 25 см", "A, D · 35 cm, B · 50 cm, 1, 4 · 25 cm"]
+    - ["The coloured lines show black cables. Press each plug in until it clicks.", "De fargede linjene viser svarte kabler. Trykk inn hver plugg til den klikker.", "Цветные линии обозначают чёрные кабели. Вставляйте штекеры до щелчка.", "Die farbigen Linien zeigen schwarze Kabel. Drücke jeden Stecker ein, bis er einrastet."]
+  details:
+    - ["Fit the rechargeable battery first. Six AA cells also fit.", "Sett først i det oppladbare batteriet. Det er også plass til seks AA-batterier.", "Сначала установите аккумулятор. Подойдут и шесть батареек AA.", "Setze zuerst den Akku ein. Sechs AA-Batterien passen auch."]
+    - ["Charge the battery in place. For six AA cells, follow Change the batteries.", "Lad batteriet i roboten. Følg Bytt batterier for seks AA-batterier.", "Заряжайте аккумулятор на месте. Для шести батареек AA откройте раздел «Замена батареек».", "Lade den Akku im Modell. Für sechs AA-Zellen folge dem Abschnitt Batterien wechseln."]
+    - ["To change AA cells, unplug 4, 1, D and A at the EV3. Leave B in. Hold down the two black beams under it and lift it off with its side panels.", "Skal du bytte AA-batterier, trekker du ut 4, 1, D og A på EV3. La B sitte i. Hold nede de to svarte bjelkene under den og løft den av med sidepanelene.", "Чтобы заменить батарейки AA, отключите от EV3 кабели 4, 1, D и A. Кабель B оставьте. Прижмите вниз две чёрные балки под EV3 и снимите его вместе с боковыми панелями.", "Zum Wechseln der AA-Zellen ziehst du 4, 1, D und A am EV3 ab. B bleibt stecken. Halte die zwei schwarzen Träger darunter fest und hebe den EV3 mit den Seitenverkleidungen ab."]
 flipper-sumo-core:
   base:
     - ["Core Set 45544", "Grunnsett 45544", "Базовый набор 45544", "Basis-Set 45544"]
@@ -473,3 +520,10 @@ flipper-sumo-core:
     - ["For remote control, build the Home Set 31313 version.", "Bygg versjonen for Home-sett 31313 for å bruke fjernkontroll.", "Для управления с пульта соберите модель из домашнего набора 31313.", "Für die Fernbedienung baue die Version für das Home-Set 31313."]
   fit:
     - ["Use the rechargeable pack first. You can charge it in place. For 6 AA cells, follow steps 102–112 with a helper. Leave cable 4 connected.", "Bruk helst batteripakken. Du kan lade den på plass. For 6 AA-batterier følger du trinn 102–112 med en hjelper. La kabel 4 stå i.", "Лучше взять аккумулятор. Его можно заряжать на месте. Для 6 батареек AA выполните шаги 102–112 вдвоём. Оставьте кабель 4 подключённым.", "Nimm am besten den Akku. Du kannst ihn im Modell laden. Für 6 AA-Batterien macht ihr die Schritte 102–112 zu zweit. Lasst Kabel 4 angeschlossen."]
+spik3r:
+  base:
+    - ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
+  start:
+    - ["Use the 35 cm cable for A and three 25 cm cables for B, D and 4. The colours in the pictures help you trace the cables.", "Bruk kabelen på 35 cm til A og tre kabler på 25 cm til B, D og 4. Fargene i bildene hjelper deg å følge kablene.", "Для A возьмите кабель 35 см, для B, D и 4 три кабеля по 25 см. Цвета на рисунках помогают проследить путь кабелей.", "Nimm für A das 35-cm-Kabel und für B, D und 4 drei 25-cm-Kabel. Die Farben helfen dir, den Kabeln auf den Bildern zu folgen."]
+    - ["Port 1 stays free. You can connect a touch sensor (95648) there for your own program.", "Port 1 er ledig. Der kan du koble til en trykksensor (95648) for ditt eget program.", "Порт 1 остаётся свободным. К нему можно подключить датчик касания (95648) для своей программы.", "Anschluss 1 bleibt frei. Dort kannst du einen Berührungssensor (95648) für dein eigenes Programm anschließen."]
+    - ["The front of the EV3 sits one hole higher than in the booklet to make room for the charging plug.", "Fronten av EV3 sitter ett hull høyere enn i heftet for å gi plass til ladepluggen.", "Передний край EV3 поднят на одно отверстие выше, чем в инструкции, чтобы освободить место для зарядного штекера.", "Der EV3 sitzt vorne ein Loch höher als im Heft, damit der Ladestecker Platz hat."]

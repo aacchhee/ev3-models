@@ -350,11 +350,12 @@ class Track3r(Robot):
 class Gripp3r(Robot):
     @command
     def close_claw(self):
-        self.motor("A", degrees=30, speed=15)
+        # Three pairs of gears turn motor A into 3.2 degrees at each jaw.
+        self.motor("A", degrees=15, speed=15)
 
     @command
     def open_claw(self):
-        self.motor("A", degrees=30, speed=-15)
+        self.motor("A", degrees=15, speed=-15)
 
 
 class Ev3rstorm(Robot):
@@ -376,8 +377,9 @@ class R3ptar(Mechanism):
 
     @command
     def strike(self):
-        self.motor("D", seconds=0.5, speed=20)
-        self.motor("D", seconds=0.5, speed=-20)
+        # Begin with the empty holes of the transport lock aligned.
+        self.motor("D", degrees=5, speed=15)
+        self.motor("D", degrees=5, speed=-15)
 
 
 class Spik3r(Mechanism):
@@ -427,7 +429,7 @@ STANDARD_MODELS = {
     "ev3rstorm": Model(31313, "EV3RSTORM", Ev3rstorm, "storm",
                        {**TRACKS, "1": "touch", "3": "color"}),
     "r3ptar": Model(31313, "R3PTAR", R3ptar, "snake", BODY),
-    "spik3r": Model(31313, "SPIK3R", Spik3r, "scorpion", {**BODY, "1": "touch"}),
+    "spik3r": Model(31313, "SPIK3R", Spik3r, "scorpion", {**BODY, "1": "touch"}, "1"),
 }
 
 

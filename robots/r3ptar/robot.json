@@ -4,5 +4,6 @@
   "api": [
     "r3ptar"
   ],
-  "guide": "incomplete"
+  "guide": "illustrated",
+  "model": "cad/bonus/geometry/models/r3ptar/model.ldr"
 }

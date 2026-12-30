@@ -86,6 +86,16 @@ class CardShuffler(Mechanism):
             self.motor(SHUFFLER_PORTS[side], degrees=245, speed=-15)
 
 
+REINDEER_PORTS = {"right_front": "A", "head": "B", "left_front": "D", "nose": "1", "beacon": "4"}
+
+
+class Rudolph(Mechanism):
+
+    @command
+    def tilt(self, degrees=6):
+        self.motor(REINDEER_PORTS["head"], degrees=travel(degrees, 12), speed=8 if degrees > 0 else -8)
+
+
 CORE_PORTS = {"egg": "A", "pen": "B", "arm": "C"}
 
 
@@ -245,6 +255,8 @@ BUILDERS = {
                                     roles=DISPENSER_PORTS),
     "ev3ram-card-shuffler": Model(31313, "EV3 Card Shuffler", CardShuffler, "ev3ram-card-shuffler",
                                   {"A": "large", "D": "large", "4": "touch"}, roles=SHUFFLER_PORTS),
+    "ev3ram-rudolph": Model(31313, "Rudolph the Reindeer", Rudolph, "ev3ram-rudolph",
+                                  {"A": "large", "B": "medium", "D": "large", "1": "touch", "4": "infrared"}, roles=REINDEER_PORTS),
     "egg-decorator-core": Model(45544, "Egg Decorator Core", EggDecoratorCore,
                                 "egg-decorator-core", {"A": "large", "B": "medium", "C": "large"},
                                 roles=CORE_PORTS),

@@ -1,4 +1,4 @@
-# Reviewed model inputs: 52073caa62a4de9cd2695425dbd0d79764a3dd0e042a7f1ffa31749c1eb1fcbe
+# Reviewed model inputs: 86806cfe3d86c7736383e4c06f1532433e776dcd44263ccc82b6d399cfa26740
 # In model.ldr the 41897 tyres are at z = ±130 LDU. Model C drives
 # towards its bumper at negative motor speed (builders.py, MODEL_C_PORTS).
 # The 95650 lens midpoints trail the drive axle by about 112 mm and

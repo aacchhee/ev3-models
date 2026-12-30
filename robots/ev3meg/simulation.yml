@@ -1,4 +1,4 @@
-# Reviewed model inputs: c551135bef03df3c8ee0b78ceb131e7023253eb82378b9c1adecd7ac25f509c5
+# Reviewed model inputs: 90db271010af103d84f4095dd5aab0e8e6ebf21fa05323e8a2312215cc9ae0ff
 # In model.ldr the 44309 tyres span 108 LDU in diameter and sit at
 # x = ±180 LDU. Steps 27 and 79 put the rear wheels on the motor hubs.
 # Use profile.json and tests/test_robotsquare.py for C on the left and

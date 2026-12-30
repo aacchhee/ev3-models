@@ -20,3 +20,5 @@
   robots: [ev3ram-card-dispenser]
 - words: playing cards deck kortstokk игральные карты колода Spielkarten mischen
   robots: [ev3ram-card-shuffler]
+- words: antlers Christmas gevir jul рога олень Рождество Geweih Weihnachten
+  robots: [ev3ram-rudolph]

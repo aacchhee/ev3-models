@@ -1,8 +1,8 @@
 """A finite offline challenge for each additional build."""
 
 from builders import (
-    CandyMachine, CardDispenser, CardShuffler, ClockTwo, DroidBotModelC, EggDecorator, EggDecoratorCore,
-    FormulaEV3, LavaR3x, Sk3tchBot, Snatch3r)
+    CandyMachine, CardDispenser, CardShuffler, ClockTwo, DroidBotModelC, EggDecorator,
+    EggDecoratorCore, FormulaEV3, LavaR3x, Rudolph, Sk3tchBot, Snatch3r)
 from robot import brick_lesson
 
 
@@ -106,6 +106,17 @@ def shuffle_cards(r):
         r.alternate()
 
 
+@brick_lesson(robot=Rudolph)
+def nod(r):
+    while not r.button(2):
+        r.wait(0.05)
+    r.tilt(6)
+    r.wait(0.3)
+    r.tilt(-12)
+    r.wait(0.3)
+    r.tilt(6)
+
+
 def cases(demo):
     yield "ev3ram-clock-2", demo(fifty_seconds, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-clock-2-0/",
                                  "Advance the hands by 50 seconds", buttons=(2,))
@@ -115,6 +126,8 @@ def cases(demo):
                                        "Feed two cards and centre the chute", buttons=(2,))
     yield "ev3ram-card-shuffler", demo(shuffle_cards, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-card-shuffler/",
                                  "Alternate the rollers twice", buttons=(2,))
+    yield "ev3ram-rudolph", demo(nod, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-rudolpf-the-rendeer/",
+                                 "Tilt the antlers and return to the starting angle", buttons=(2,))
     book = "https://robotsquare.com/books/ev3discovery/"
     yield "ev3ram-candy-machine", demo(
         candy, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-sweet-machine/",

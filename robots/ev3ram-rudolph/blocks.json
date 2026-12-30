@@ -1,0 +1,79 @@
+[
+  {
+    "op": "start",
+    "args": [],
+    "body": [
+      {
+        "op": "wait_button",
+        "args": [
+          "center",
+          "pressed"
+        ]
+      },
+      {
+        "op": "if",
+        "args": [
+          {
+            "op": "not",
+            "args": [
+              {
+                "op": "pressed",
+                "args": [
+                  1,
+                  "pressed"
+                ]
+              }
+            ]
+          }
+        ],
+        "body": [
+          {
+            "op": "motor_at",
+            "args": [
+              "B",
+              6,
+              "degrees",
+              8
+            ]
+          },
+          {
+            "op": "wait",
+            "args": [
+              0.3
+            ]
+          },
+          {
+            "op": "motor_at",
+            "args": [
+              "B",
+              12,
+              "degrees",
+              -8
+            ]
+          },
+          {
+            "op": "wait",
+            "args": [
+              0.3
+            ]
+          },
+          {
+            "op": "motor_at",
+            "args": [
+              "B",
+              6,
+              "degrees",
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "op": "motor_stop",
+        "args": [
+          "B"
+        ]
+      }
+    ]
+  }
+]

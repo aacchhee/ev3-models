@@ -39,7 +39,7 @@ Extra parts and substitutions matter, even for builds with a named kit.
 | [HOMI3](https://ev3lessons.com/RobotDesigns/instructions/HOMI.pdf) · Markus Böge | `homi3` | 31313. Single color sensor on **1**. Compare five readings against a target of 45%. |
 | [Enterprise](https://ev3lessons.com/RobotDesigns/instructions/Enterprise.pdf) · Seshan brothers | `enterprise` | 31313. Half-turn out and back. Add `-range` for IR or `-dual` for two color sensors. |
 | [Endeavour](https://ev3lessons.com/RobotDesigns/instructions/Endeavour.lxf) · Seshan brothers | `endeavour` | 45544. Touch on 1, 200 mm or closer, or no echo on 4 ends the approach. |
-| [Driving Bas3](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf) · Ahmad Sahar | `driving-bas3` | 31313. Enter checks the empty fork on A then reverses. |
+| [Driving Bas3](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf) · Ahmad Sahar | `driving-bas3` | 31313. Enter checks the empty fork on A then reverses. In Brick Studio use [fork.py](robots/driving-bas3/fork.py). |
 | [Discovery](https://ev3lessons.com/RobotDesigns/instructions/discovery.pdf) · Seshan brothers | `discovery` | 45544. Add `-range` for ultrasonic or `-dual` for two color sensors. |
 | [Compact Bot](https://ev3lessons.com/RobotDesigns/instructions/compact-bot_ball-caster.lxf) · Brian Wheeler | `compact-bot` | [Build instructions](cad/lessons/geometry/models/compact-bot/BUILD.md). The 45544 set includes both studded 3L axles. Borrow a third large motor from another 45544 or 31313. B left, C right, A centre attachment, optional gyro 2. Enter checks reverse and the attachment. For a different layout pass `ports=CompactWiring(left_motor="D", gyro=None).ports()` to `robot_for` using `CompactWiring` from `ev3lessons`. |
 
@@ -195,8 +195,8 @@ elevated ring or a full competition round. Leave mechanisms empty.
 | [Seesaw](https://ev3lessons.com/RobotDesigns/instructions/Seesaw.pdf) · Young-jun Yi | `seesaw` | 45544 + 45560. Enter lets the rider on B push off, then the one on C. Raise both legs by hand first. By calculation they swing only from about 10° to 65° below level. |
 | [Porter Robot](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf) · Young-jun Yi | `porter` | 31313. IR on 4 selects the leg crank on D or steering on A. |
 | [I'm Possible Too](https://ev3lessons.com/RobotDesigns/instructions/impossible-too.pdf) · Stu Nicholls | `im-possible-too` | 31313 plus expansion and additional Technic parts. Enter turns the single medium motor A by 240° and back. The gears in the feet divide by three, so both soles turn 80° and back (calculated, not tested on a robot). |
-| [Roost3r](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf) · Ahmad Sahar | `roost3r` | 31313. Nearby IR reading on 4 advances the large crank B. |
-| [East3r Bunny](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf) · Ahmad Sahar | `east3r-bunny` | 31313. Enter exercises the head linkage on A and the paired legs on B and C. |
+| [Roost3r](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf) · Ahmad Sahar | `roost3r` | 31313. Nearby IR reading on 4 advances the large crank B. In Brick Studio use [walk.py](robots/roost3r/walk.py). |
+| [East3r Bunny](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf) · Ahmad Sahar | `east3r-bunny` | 31313. Enter exercises the head linkage on A and the paired legs on B and C. In Brick Studio use [dance.py](robots/east3r-bunny/dance.py). |
 
 ## Write your own variation
 

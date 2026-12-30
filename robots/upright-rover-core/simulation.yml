@@ -1,4 +1,4 @@
-# Reviewed model inputs: 8bb3ff05d6c7f61fe2e30cba9d3a6aa5bcb5e7f3180b1d975b5ceb5e948f1b55
+# Reviewed model inputs: c3eed3af2e4c5b7960beab44905831351bcda129a635ea179c7efe9734dd3a5d
 # In model.ldr the 41897 tyres are centred at x = ±160 LDU. Follow
 # profile.json and classroom_vehicles/upright_rover_core.py for the
 # drive order and reversed motors. The 95652 transducers sit about
