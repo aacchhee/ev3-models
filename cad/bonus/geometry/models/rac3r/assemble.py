@@ -91,10 +91,24 @@ def SWEEP(step):
     if step < 35:
         return []
     moves = []
-    for i in map(row, range(102, 112)):
-        x = 120 if float(parts[order[i-1]].split()[2]) > 0 else -120
-        for angle in (-30, -15, 15, 30):
-            moves.append((i, lambda at, m, x=x, angle=angle: (
-                [a+b for a, b in zip((x, 0, -70), turned([a-b for a, b in zip(at, (x, 0, -70))], angle, 'y'))],
-                turned(m, angle, 'y'))))
+
+    def swing(axis, angle):
+        def move(at, matrix):
+            offset = [a-b for a, b in zip(at, axis)]
+            return ([a+b for a, b in zip(axis, turned(offset, angle, 'y'))],
+                    turned(matrix, angle, 'y'))
+        return move
+
+    # The front pins of both holders and of the steering crank sit on Z = -90.
+    # Their rear pins move the tie rod by the same translation.
+    for angle in (-30, -15, 15, 30):
+        for i in range(98, 112):
+            x = 120 if float(parts[i].split()[2]) > 0 else -120
+            moves.append((row(i), swing((x, 0, -90), angle)))
+        crank = swing((40, 0, -90), angle)
+        for i in (48, 53, 170, 171, 172, 173):
+            if row(i) <= sum(len(s[3]) for s in STEPS[:step]):
+                moves.append((row(i), crank))
+        dx, _, dz = turned([0, 0, 40], angle, 'y')
+        moves.append((row(112), lambda at, m, x=dx, z=dz: ([at[0]+x, at[1], at[2]+z-40], m)))
     return moves
