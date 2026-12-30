@@ -56,6 +56,18 @@ for gap,reset,offset,width in product((50,55),(70,77),(-2,0,2),(62.5,63.5)):
     u,z=tip(pose(gap))
     assert z-129.6+21.5>7.6
 print('18 mm foam pair. Compression 1.75..8.75 mm. Positive overlap at least 2 mm.')
+# A 70 mm total alone can trap an offset plate. Check the two halves separately.
+def release_margin(left, right, offset):
+    return min(left + offset, right - offset) - 32.5
+
+
+assert release_margin(33, 37, -2) < 0
+for left, right, offset in product((35, 37, 38.5), (35, 37, 38.5), (-2, 0, 2)):
+    assert release_margin(left, right, offset) >= .5
+for grams in (60, 80, 100, 120):
+    pull = grams / 4
+    assert pull * 55 < grams * 30
+print('Both rollers at least 35 mm from centre. Minimum free space 0.5 mm.')
 # Carry and deposit on low-drag sheet. Soft pads must be tested separately.
 for kg,mu,speed,acc in product((.06,.12),(.12,.25),(.04,.06),(.12,.4)):
     radius=.072
