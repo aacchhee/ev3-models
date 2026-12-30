@@ -24,7 +24,8 @@
       "drive": [
         "B",
         "C"
-      ]
+      ],
+      "front": "minus"
     }
   ]
 }

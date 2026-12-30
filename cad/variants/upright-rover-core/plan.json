@@ -18,10 +18,10 @@
     "optional": "",
     "use": [
       [
-        "Use negative speeds on motors B and C to drive nose first.",
-        "Bruk negativ fart på motorene B og C for å kjøre med nesen først.",
-        "Чтобы ехать носом вперёд, задайте моторам B и C отрицательную скорость.",
-        "Gib den Motoren B und C negative Geschwindigkeiten, um mit der Nase voran zu fahren."
+        "The nose is the front. In the Movement block for the left and right motor, choose B, C and ↑− (negative motor speed). A plus speed in the Movement blocks then drives nose first.",
+        "Nesen er foran. Velg B, C og ↑− (negativ motorfart) i blokken for venstre og høyre motor under Bevegelse. Med plussfart kjører roveren da framover i blokkene under Bevegelse.",
+        "Нос спереди. В блоке «Движение» для левого и правого мотора выберите B, C и ↑− (минус на моторах). Тогда при положительной скорости в блоках «Движение» ровер едет вперёд.",
+        "Die Nase ist vorn. Wähle im Block für den linken und rechten Motor unter Bewegung B, C und ↑− (negative Motordrehzahl). Mit positivem Tempo fährt der Rover in den Blöcken unter Bewegung dann vorwärts."
       ],
       [
         "Start slowly because a sudden start can lift the nose.",
