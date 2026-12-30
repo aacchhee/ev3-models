@@ -12,7 +12,7 @@ from classroom_vehicles import VEHICLE_MODELS
 from ev3lessons import COMMUNITY_MODELS, COMMUNITY_PROFILES, Discovery, Enterprise
 from examples.checked_motors import CheckedMotors
 from fllcasts import FLL_MODELS
-from logic import Assign, Block, Compare, Expr, Log, Marker
+from logic import Assign, Block, Compare, Expr, Log, Logic, Marker
 from model_base import BASE, KINDS, Mechanism, Model, travel
 from motion import Drive
 from robot import Robot, command
@@ -382,20 +382,121 @@ class R3ptar(Mechanism):
         self.motor("D", degrees=5, speed=-15)
 
 
-class Spik3r(Mechanism):
+SCORPION = MappingProxyType(dict(claws="A", legs="B", tail="D", infrared=4, touch=1))
+
+
+class Spik3r(CheckedMotors, Mechanism):
+    """Use the two manual start marks in robots/spik3r/PYTHON.md. Keep the launcher empty."""
+    _motor_families = ((SCORPION["claws"], "medium"), (SCORPION["legs"], "large"),
+                       (SCORPION["tail"], "large"))
+
+    def home_motor(self, *args, **kwargs):
+        raise ValueError("the hand switch is not a limit switch")
+
+    def _require(self, test, label):
+        self._record(Assign("goal.result", test, label))
+        self._require_target()
+
+    def _clear(self):
+        self._require(Expr("-", args=(Expr("int", 1), Expr("button", 2))), "Cancel on Centre")
+
+    def _near(self, port, target):
+        error = Expr("abs", args=(Expr("-", args=(target, self._motor_angle(port))),))
+        other = SCORPION["tail"] if port == SCORPION["claws"] else SCORPION["claws"]
+        largest = Expr("max", args=(error, Expr("abs", args=(self._motor_angle(other),))))
+        good = Expr("max", args=(Expr("int", 0), Expr("-", args=(Expr("int", 5), largest))))
+        released = Expr("-", args=(Expr("int", 1), Expr("button", 2)))
+        self._require(Expr("*", args=(released, good)), "Check both marks within 4 degrees and Centre")
+
+    @command
+    def index_scorpion(self):
+        """Record both marks once, after the operator confirms with Right."""
+        self._require(Expr("button", 4), "Hold Right at start to confirm both marks")
+        self.reset_motor_angle(SCORPION["claws"])
+        self.reset_motor_angle(SCORPION["tail"])
+
+    def _home(self):
+        from robot import _has_zero
+        for port in (SCORPION["claws"], SCORPION["tail"]):
+            if not _has_zero(self._actions, self._encoder_port(port)):
+                raise ValueError("call index_scorpion before motion")
+        self._near(SCORPION["claws"], Expr("int", 0))
+
     @command
     def crawl(self, speed=30):
-        self.motor("B", seconds=0.2, speed=speed)
+        """One short walking interval. Check the other shafts before powering B."""
+        self._home()
+        self.motor(SCORPION["legs"], seconds=0.13, speed=speed)
+
+    def _remote_key(self):
+        return Expr("remote", self._sensor_port("remote", None, SCORPION["infrared"]) - 1)
+
+    @command
+    def await_request(self):
+        """Release the hand switch and IR controls before every new request."""
+        touch = Expr("pressed", self._sensor_port("pressed", None, SCORPION["touch"]) - 1)
+        active = Expr("+", args=(touch, self._remote_key()))
+        for op, label in (("!=", "Release controls"), ("==", "New request")):
+            loop = len(self._actions) + 1
+            self._record(Block("while", label, Compare(active, op, Expr("int", 0)), limit=100))
+            self._clear()
+            self.wait(0.05)
+            self._finish_loop(loop)
+
+    @command
+    def follow_red(self):
+        """Walk for at most 1.3 seconds or until the red key changes."""
+        key = Expr("var", "leg.key")
+        tick = Expr("var", "leg.tick")
+        self._record(Assign(key.value, self._remote_key(), "Read red key"))
+        self._record(Assign(tick.value, Expr("int", 0), "Start walking"))
+        loop = len(self._actions) + 1
+        self._record(Block("while", "While the same red key is held", Logic("and", (
+            Compare(tick, "<", Expr("int", 10)), Compare(key, ">=", Expr("int", 1)),
+            Compare(key, "<=", Expr("int", 2)), Compare(self._remote_key(), "==", key))), limit=10))
+        self.crawl(Expr("lookup", (0, 30, -30), (key,)))
+        self._record(Assign(tick.value, Expr("+", args=(tick, Expr("int", 1))), "Next interval"))
+        self._finish_loop(loop)
+
+    def _cycle(self, port, stride, count):
+        self._home()
+        # One measured move per pass. Use absolute waypoints for both directions.
+        # Check Centre between moves, and twice more in the grip pause.
+        index = Expr("var", "tool.index")
+        path = tuple(stride * n for n in (*range(1, count + 1), *range(count - 1, -1, -1)))
+        self._record(Assign(index.value, Expr("int", 0), "Start at mark"))
+        loop = len(self._actions) + 1
+        self._record(Block("while", "Out and back in short steps",
+                           Compare(index, "<", Expr("int", len(path))), limit=len(path)))
+        goal = Expr("var", "tool.goal")
+        self._record(Assign(goal.value, Expr("lookup", path, (index,)), "Next shaft angle"))
+        speed = Expr("lookup", (15,) * count + (-15,) * count, (index,))
+        delta = Expr("var", "tool.delta")
+        self._record(Assign(delta.value, Expr("-", args=(goal, self._motor_angle(port))), "Measured travel"))
+        expected = Expr("lookup", (stride,) * count + (-stride,) * count, (index,))
+        error = Expr("abs", args=(Expr("-", args=(delta, expected)),))
+        self._require(Expr("max", args=(Expr("int", 0), Expr("-", args=(Expr("int", 5), error)))),
+                      "Reject unexpected travel or direction")
+        self.motor(port, degrees=Expr("abs", args=(delta,)), speed=speed)
+        self._near(port, goal)
+        pause = len(self._actions) + 1
+        self._record(Block("if", "At end of stroke", Compare(index, "==", Expr("int", count - 1))))
+        for _ in range(2):
+            self.wait(0.1)
+            self._near(port, goal)
+        self._record(Marker("end", pause))
+        self._record(Assign(index.value, Expr("+", args=(index, Expr("int", 1))), "Next step"))
+        self._finish_loop(loop)
+        self.wait(0.1)
+        self._home()
 
     @command
     def snap(self):
-        self.motor("A", seconds=1, speed=25)
-        self.motor("A", seconds=0.3, speed=-25)
+        self._cycle(SCORPION["claws"], 17, 6)
 
     @command
     def tail(self):
-        self.motor("D", degrees=220, speed=-20)
-        self.motor("D", degrees=220, speed=20)
+        self._cycle(SCORPION["tail"], 16, 5)
 
 
 TRACKS = {"A": "medium", **BASE, "4": "infrared"}
@@ -429,7 +530,7 @@ STANDARD_MODELS = {
     "ev3rstorm": Model(31313, "EV3RSTORM", Ev3rstorm, "storm",
                        {**TRACKS, "1": "touch", "3": "color"}),
     "r3ptar": Model(31313, "R3PTAR", R3ptar, "snake", BODY),
-    "spik3r": Model(31313, "SPIK3R", Spik3r, "scorpion", {**BODY, "1": "touch"}, "1"),
+    "spik3r": Model(31313, "SPIK3R", Spik3r, "scorpion", {**BODY, "1": "touch"}, "1", dict(SCORPION)),
 }
 
 

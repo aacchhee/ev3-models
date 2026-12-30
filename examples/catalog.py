@@ -8,7 +8,7 @@ from examples import classroom as c, community, control, core, cube, interface a
 from examples import ev3lessons as el
 from examples import builders, fllcasts
 from examples import robotsquare as sq
-from examples.encoder_samples import sorter_travel
+from examples.encoder_samples import scorpion_travel, sorter_travel
 from models import ARM_BASE_SWITCH, ARM_ELBOW_REFERENCE
 from robot import Robot
 
@@ -171,7 +171,9 @@ DEMOS = {
     "snake": Demo(r.snake, "robots/R3PTAR/r3ptar.py", "Alternate proximity and remote modes",
                   ir((90, 1, 20, 0, 20, 0, 60, 2, 70, 3, 80, 4, 90, 5, 40, 0))),
     "scorpion": Demo(r.scorpion, "robots/SPIK3R/spik3r.py", "Touch claw, drive and beacon tail",
-                     {1: (16, TOUCH), **ir()}),
+                     {1: (16, (0, 100, 100, 0, 0, 0, 0, 0, 0)),
+                      **ir((0, 0, 0, 0, 9, 9, 0, 1, 1, 1, 1, 1, 0))}, (4,),
+                     scorpion_travel("A") + scorpion_travel("D", delay_ms=540)),
     "tracker": Demo(r.tracker, TRACK + "TRACK3R.py", "Base class with beacon events", ir()),
     "ball": Demo(r.ball, TRACK + "TRACK3RWithBallShooter", "One attachment cycle per rising edge", ir()),
     "claw": Demo(r.claw, TRACK + "TRACK3RWithClaw", "Claw on beacon press and release", ir()),
