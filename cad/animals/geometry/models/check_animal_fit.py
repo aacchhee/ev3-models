@@ -177,7 +177,12 @@ class Build:
                 group = [i for i in self.all if self.unit[i] == name]
                 fixed = [i for i in self.all if self.joined.get(self.unit[i], self.step[i]) < nstep]
                 self.travel(group, fixed, (-205 if name == 'right-seat' else 205)*X)
-        if n in (372,646):
+        if n == 372:
+            for name, step in self.joined.items():
+                parts = [i for i in self.all if self.unit[i] == name]
+                fixed = [i for i in self.all if self.joined.get(self.unit[i],self.step[i]) < step]
+                self.travel(parts, fixed, (-138 if name=='right-seat' else 138)*X)
+        if n == 646:
             # Each side frame with sole and gear axles goes on from outside.
             for d in (-1,1):
                 side = [i for i in self.all if self.unit[i]=='frames' and self.p[i,0]*d>0]
@@ -297,7 +302,9 @@ class Build:
                 feet = [at[86+3*j]] + [at[n+50*j+k] for n in (130,140) for k in range(9)]
                 groups.append((feet,lambda i,a,v=v: offset(self.pose[i],spin(X,a)@v-v)))
             self.cycle(groups,cycle)
-        if n in (372,646):
+        if n == 372:
+            self.cycle(self.crawler(separate=True), cycle)
+        if n == 646:
             self.cycle(self.crawler(), cycle)
         if n == 680:
             # Each arm turns with its gear axle, the bushes under the beam hold it.
@@ -314,7 +321,7 @@ class Build:
             sweep('wheels',tyres,set(self.all)-set(tyres),range(0,360,15),
                   lambda i,a:turn(self.pose[i],X,self.p[i],a))
 
-    def crawler(self):
+    def crawler(self, separate=False):
         # The links and feet move on a circle without turning, the gears and crank pins spin.
         groups = []
         for d in (-1,1):
@@ -328,6 +335,10 @@ class Build:
             first = self.step[pins[0]]
             last = min((self.step[i] for i in self.find('32009')),default=1000)  # the wings of 646
             feet = [i for i in side if first<=self.step[i]<last and i not in pins and abs(self.p[i,0])!=140]
+            if separate:
+                # Feelers are stationary. The crank beams, their pins and both
+                # white feet lie outboard of the gears throughout the stroke.
+                feet = [i for i in side if abs(self.p[i,0]) >= 160]
             groups.append((feet,lambda i,a,v=v:offset(self.pose[i],spin(X,a)@v-v)))
             groups.append((list(hub),lambda i,a,hub=hub:turn(
                 self.pose[i],X,self.p[hub[i]],{'3648b':1,'3649':-.6,'10928':-3}[self.pid[hub[i]]]*a)))

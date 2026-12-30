@@ -95,7 +95,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Simple EV3 chassis](robots/techmonkey-simple-chassis) | Candidate | [LDraw](cad/licensed/geometry/models/techmonkey-simple-chassis/model.ldr) |
 | [Simple SuGo Bot](robots/simple-sugo) | Illustrated | [LDraw](cad/classroom/geometry/models/simple-sugo/model.ldr) |
 | [Simple SuGO with standard parts](robots/simple-sugo-standard) | Illustrated | [LDraw](cad/variants/simple-sugo-standard/model.ldr) |
-| [Six-foot Crawler](robots/six-foot-crawler) | Work in progress | [LDraw](cad/animals/geometry/models/fll-372/model.ldr) |
+| [Six-foot Crawler](robots/six-foot-crawler) | Illustrated | [LDraw](cad/animals/geometry/models/fll-372/model.ldr) |
 | [Snow Scout](robots/snow-scout) | Work in progress | [LDraw](cad/animals/geometry/models/fll-431/model.ldr) |
 | [SPIK3R](robots/spik3r) | Illustrated | [LDraw](cad/bonus/geometry/models/spik3r/model.ldr) |
 | [Three Arm](robots/three-arm) | Work in progress | [LDraw](cad/chassis/geometry/models/fll-625/model.ldr) |
