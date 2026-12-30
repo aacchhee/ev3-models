@@ -75,6 +75,7 @@ def sources():
         "https://en.tcheb.ru/wheelchair/", "ownModel")
     add("spirograph", "Brick Studio", "Brick Studio",
         "https://www.bartneck.de/2017/07/18/easy-lego-mindstorms-spirograph/", "ownModel")
+    add("open-rocker", "Brick Studio", "Brick Studio", entries["fll-662"]["url"], "ownModel")
     # Independent designs have their own API and drawings. Link the inspiration
     # without inheriting its profile, wiring or instruction licence.
     for key in sorted(PROFILES):

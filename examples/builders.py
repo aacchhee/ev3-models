@@ -1,6 +1,7 @@
 """A finite offline challenge for each additional build."""
 
 from builders import (
+    OpenRocker,
     ChebyshevWalker,
     ChebyshevWheelchair,
     Spirograph,
@@ -187,7 +188,17 @@ def ev3ram_never_ending_game_core(r):
         r.wait(0.1)
 
 
+@brick_lesson(robot=OpenRocker)
+def open_rocker_contact(r):
+    if r.pressed(1):
+        r.signal_contact()
+    else:
+        r.wait(0.1)
+
+
 def cases(demo):
+    yield "open-rocker", demo(open_rocker_contact, "https://www.fllcasts.com/materials/662-iftx-a-useless-machine-built-from-lego-mindstorms-ev3",
+                           "Unplug the motor. Check for green when the switch closes", {1: (16, [1])})
     yield "ev3ram-radar", demo(ev3ram_radar, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-radar-system/", "Show a green light for the touch input", {2: (16, [1])})
     yield "ev3ram-never-ending-game-core", demo(ev3ram_never_ending_game_core, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-never-ending-game/", "Show a green light for the touch input", {1: (16, [1])})
     yield "ev3ram-never-ending-game", demo(ev3ram_never_ending_game, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-never-ending-game/", "Show a green light for the touch input", {1: (16, [1])})

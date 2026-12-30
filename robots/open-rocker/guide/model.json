@@ -1,7 +1,7 @@
 {
   "name": "Open Rocker",
   "kit": "45544",
-  "lesson": "",
+  "lesson": "open-rocker",
   "optional": "",
   "license": "https://creativecommons.org/licenses/by-sa/4.0/",
   "ports": {
@@ -9,401 +9,528 @@
     "1": "touch"
   },
   "summary": [
-    "...",
-    "...",
-    "...",
-    "..."
+    "Tap Right. Can the arm press a soft tab once and let go?",
+    "Trykk høyre. Kan armen trykke én gang på den myke puten og slippe?",
+    "Нажми вправо. Сможет ли рычаг один раз нажать на мягкую накладку и отпустить её?",
+    "Drück rechts. Kann der Arm einmal auf das weiche Polster drücken und loslassen?"
   ],
-  "use": [],
-  "credit": "Model inspired by Fllcasts",
-  "projects": [],
+  "use": [
+    [
+      "Work with an adult. Keep fingers out of the sweep. Before any adjustment switch off and unplug A at both ends.",
+      "Bygg med en voksen. Hold fingrene unna armen. Slå av og trekk ut begge ender av A før du justerer noe.",
+      "Работай со взрослым. Не подставляй пальцы под рычаг. Перед настройкой выключи питание и отключи A с обоих концов.",
+      "Arbeite mit einem Erwachsenen. Finger aus dem Schwenkbereich. Vor jedem Einstellen ausschalten und A an beiden Enden abziehen."
+    ],
+    [
+      "Download check.py under Model files at the bottom of the page. In Brick Studio choose Open code.",
+      "Last ned check.py fra Modellfiler nederst på siden. Velg Åpne kode i Brick Studio.",
+      "Скачайте check.py из раздела «Файлы модели» внизу страницы. В Brick Studio выберите «Открыть код».",
+      "Lade check.py unten unter Modelldateien herunter. Wähle in Brick Studio „Code öffnen“."
+    ],
+    [
+      "Download press.py under Model files at the bottom of the page. In Brick Studio choose Open code.",
+      "Last ned press.py fra Modellfiler nederst på siden. Velg Åpne kode i Brick Studio.",
+      "Скачайте press.py из раздела «Файлы модели» внизу страницы. В Brick Studio выберите «Открыть код».",
+      "Lade press.py unten unter Modelldateien herunter. Wähle in Brick Studio „Code öffnen“."
+    ]
+  ],
+  "credit": [
+    "Drawn by Brick Studio, with parts from LDraw.org (CC BY 2.0, 4.0) · Model inspired by Fllcasts",
+    "Tegnet av Brick Studio med deler fra LDraw.org (CC BY 2.0, 4.0) · Model inspired by Fllcasts",
+    "Нарисовано Brick Studio с деталями LDraw.org (CC BY 2.0, 4.0) · Model inspired by Fllcasts",
+    "Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Model inspired by Fllcasts"
+  ],
+  "projects": [
+    "rocker-hand",
+    "rocker-tap"
+  ],
+  "extra": [
+    [
+      "Change the batteries",
+      "Bytt batterier",
+      "Замена батарей",
+      "Batterien wechseln"
+    ]
+  ],
   "steps": [
     {
       "text": [
-        "...",
-        "...",
-        "...",
-        "..."
+        "Lay the motor on its side. Point the socket away from you.\nThat end is the back. The red hub faces up.",
+        "Legg motoren på siden med kontakten fra deg.\nDette er bakenden. Det røde navet vender opp.",
+        "Положи мотор на бок разъёмом от себя.\nЭто задний конец. Красная ступица смотрит вверх.",
+        "Leg den Motor auf die Seite. Die Buchse zeigt von dir weg.\nDort ist hinten. Die rote Nabe zeigt nach oben."
       ],
       "parts": "95658-15:1"
     },
     {
       "text": [
-        "...",
-        "...",
-        "...",
-        "..."
+        "Look under the socket end.\nPush the short ends into the two outer holes of the row of three.",
+        "Se under bakenden.\nTrykk kortendene inn i de to ytterste hullene i rekken på tre.",
+        "Загляни под задний конец.\nВставь короткие концы в крайние отверстия ряда из трёх.",
+        "Schau unter das hintere Ende.\nDrück die kurzen Enden in die äußeren Löcher der Dreierreihe."
       ],
       "parts": "6558-1:2"
     },
     {
       "text": [
-        "...",
-        "...",
-        "...",
-        "..."
+        "Slide the black beam over both pins right up to the motor.",
+        "Skyv den svarte bjelken over begge pinnene helt inn til motoren.",
+        "Надень чёрную балку на оба штифта до упора в мотор.",
+        "Schieb den schwarzen Balken über beide Stifte bis zum Motor."
       ],
       "parts": "32523-0:1"
     },
     {
       "text": [
-        "...",
-        "...",
-        "...",
-        "..."
+        "Push the grey foot onto the pins through holes 3 and 5.",
+        "Trykk den grå foten på pinnene i hull 3 og 5.",
+        "Надень серую опору на штифты отверстиями 3 и 5.",
+        "Steck den grauen Fuß mit Loch 3 und 5 auf die Stifte."
       ],
       "parts": "32524-71:1"
     },
     {
       "text": [
-        "...",
-        "...",
-        "...",
-        "..."
+        "Find the row of three beside the hub on the right.\nCentre the axles in the middle and rear holes.",
+        "Finn de tre hullene til høyre for navet.\nSett akslene i det midterste og det bakerste hullet. La like mye stikke ut på begge sider.",
+        "Найди три отверстия справа от ступицы.\nВставь оси в среднее и заднее. Концы сверху и снизу должны быть равны.",
+        "Such die Dreierreihe rechts neben der Nabe.\nSteck die Achsen mittig ins mittlere und hintere Loch."
       ],
       "parts": "44294-71:2"
     },
     {
       "text": [
-        "...",
-        "...",
-        "...",
-        "..."
+        "Slide the beam down to the motor.\nLeave the front hole free.",
+        "Skyv bjelken ned til motoren.\nLa det fremste hullet stå ledig.",
+        "Опусти балку до мотора.\nОставь переднее отверстие свободным.",
+        "Schieb den Balken bis zum Motor.\nLass das vordere Loch frei."
       ],
       "parts": "32523-0:1"
     },
     {
       "text": [
-        "...",
-        "...",
-        "...",
-        "..."
+        "Fit the same beam underneath. Leave its front hole free too.",
+        "Sett en lik bjelke under. La også her det fremste hullet stå ledig.",
+        "Снизу надень такую же балку. Переднее отверстие тоже оставь свободным.",
+        "Steck unten den gleichen Balken auf. Auch hier bleibt das vordere Loch frei."
       ],
       "parts": "32523-0:1"
     },
     {
       "text": [
-        "...",
-        "...",
-        "...",
-        "..."
+        "Set the touch sensor in front of the motor.\nPoint the red button to your left.",
+        "Legg trykksensoren foran motoren.\nLa den røde knappen peke mot venstre.",
+        "Положи датчик касания перед мотором.\nНаправь красную кнопку влево.",
+        "Leg den Berührungssensor vor den Motor.\nDer rote Knopf zeigt nach links."
       ],
       "parts": "95648-15:1"
     },
     {
       "text": [
-        "...",
-        "...",
-        "...",
-        "..."
+        "Centre two axles in the holes nearest the button.",
+        "Sett to aksler midt i hullene nærmest knappen.",
+        "Вставь две оси в отверстия ближе к кнопке. Выровняй концы.",
+        "Steck zwei Achsen mittig in die Löcher beim Knopf."
       ],
       "parts": "44294-71:2"
     },
     {
       "text": [
-        "...",
-        "...",
-        "...",
-        "..."
+        "Slide this beam down. Leave the hole by the socket free.",
+        "Skyv bjelken ned. La hullet ved kontakten stå ledig.",
+        "Опусти балку. Оставь отверстие у разъёма свободным.",
+        "Schieb den Balken nach unten. Das Loch bei der Buchse bleibt frei."
       ],
       "parts": "32523-0:1"
     },
     {
       "text": [
-        "...",
-        "...",
-        "...",
-        "..."
+        "Fit the other beam underneath. Match the free holes.",
+        "Sett den andre bjelken under. La de ledige hullene ligge over hverandre.",
+        "Надень вторую балку снизу. Совмести свободные отверстия.",
+        "Steck den anderen Balken unten auf. Die freien Löcher liegen übereinander."
       ],
       "parts": "32523-0:1"
     },
     {
       "text": [
-        "...",
-        "...",
-        "...",
-        "..."
+        "Build the top rail separately.\nPoint the long end left and the short end back.",
+        "Bygg den øvre skinnen for seg.\nLa den lange enden peke til venstre og den korte bakover.",
+        "Собери верхнюю направляющую отдельно.\nДлинный конец направь влево, короткий назад.",
+        "Bau die obere Schiene einzeln.\nDas lange Ende zeigt nach links, das kurze nach hinten."
       ],
       "parts": "32140-4:1"
     },
     {
       "text": [
-        "...",
-        "...",
-        "...",
-        "..."
+        "Push pins down into the corner and the next hole on each side.",
+        "Trykk pinnene ned i hjørnet og i nabohullet på hver side.",
+        "Вставь штифты сверху в угол и в соседнее отверстие с каждой стороны.",
+        "Drück Stifte von oben in die Ecke und die beiden Nachbarlöcher."
       ],
       "parts": "2780-0:3"
     },
     {
       "text": [
-        "...",
-        "...",
-        "...",
-        "..."
+        "Count from the front. Snap holes 7 and 8 over the two pins on the right.",
+        "Tell forfra. Trykk hull 7 og 8 på de to pinnene til høyre.",
+        "Считай спереди. Надень белую балку отверстиями 7 и 8 на два правых штифта.",
+        "Zähl von vorn. Drück Loch 7 und 8 auf die beiden rechten Stifte."
       ],
       "parts": "32278-15:1"
     },
     {
       "text": [
-        "...",
-        "...",
-        "...",
-        "..."
+        "Push the last hole onto the third pin.\nLine up the front ends.",
+        "Trykk det siste hullet på den tredje pinnen.\nLegg forkantene på linje.",
+        "Надень последнее отверстие на третий штифт.\nВыровняй передние концы.",
+        "Drück das letzte Loch auf den dritten Stift.\nRichte die Vorderkanten bündig aus."
       ],
       "parts": "32524-71:1"
     },
     {
       "text": [
-        "...",
-        "...",
-        "...",
-        "..."
+        "Ask a helper to hold both units.\nFit both second holes over the sensor axles.\nSlide holes 14 and 15 over the motor axles at the same time.",
+        "Be noen holde begge delene.\nTre hull 2 i begge skinnene på sensorakslene.\nTre samtidig hull 14 og 15 på motorakslene.",
+        "Попроси помощника держать оба узла.\nНадень вторые отверстия обеих балок на оси датчика.\nОдновременно надень отверстия 14 и 15 на оси мотора.",
+        "Lass dir beide Teile festhalten.\nSchieb beide zweiten Löcher auf die Sensorachsen.\nSchieb gleichzeitig Loch 14 und 15 auf die Motorachsen."
       ],
       "parts": ""
     },
     {
       "text": [
-        "...",
-        "...",
-        "...",
-        "..."
+        "Build the lower rail separately.\nKeep the long end left and the short end back.",
+        "Bygg den nedre skinnen for seg.\nLa den lange enden peke til venstre og den korte bakover.",
+        "Отдельно собери нижнюю направляющую.\nДлинный конец снова влево, короткий назад.",
+        "Bau die untere Schiene einzeln.\nDas lange Ende bleibt links, das kurze hinten."
       ],
       "parts": "32140-4:1"
     },
     {
       "text": [
-        "...",
-        "...",
-        "...",
-        "..."
+        "This time push up into the corner and both neighbouring holes.",
+        "Trykk nå opp i hjørnet og begge nabohullene.",
+        "Теперь вставь штифты снизу в угол и два соседних отверстия.",
+        "Drück die Stifte diesmal von unten in die Ecke und beide Nachbarlöcher."
       ],
       "parts": "2780-0:3"
     },
     {
       "text": [
-        "...",
-        "...",
-        "...",
-        "..."
+        "From below, fit holes 7 and 8 on the two right pins. Count from the front.",
+        "Sett hull 7 og 8 på de to høyre pinnene nedenfra. Tell forfra.",
+        "Надень отверстия 7 и 8 снизу на два правых штифта. Считай спереди.",
+        "Steck Loch 7 und 8 von unten auf die rechten Stifte. Zähl von vorn."
       ],
       "parts": "32278-15:1"
     },
     {
       "text": [
-        "...",
-        "...",
-        "...",
-        "..."
+        "Push the last hole up onto the free pin. Match the front ends.",
+        "Trykk det siste hullet opp på den ledige pinnen. Rett inn forkantene.",
+        "Надень последнее отверстие снизу на свободный штифт. Выровняй передние концы.",
+        "Drück das letzte Loch von unten auf den freien Stift. Richte die Vorderkanten aus."
       ],
       "parts": "32524-71:1"
     },
     {
       "text": [
-        "...",
-        "...",
-        "...",
-        "..."
+        "Have your helper hold the top rail down.\nPush the lower rail up onto all four axles as in 16.\nKeep holding through step 25.",
+        "Be hjelperen holde den øvre skinnen nede.\nSkyv den nedre opp på alle fire akslene som i 16.\nHold til og med trinn 25.",
+        "Пусть помощник прижмёт верхнюю направляющую.\nСнизу надень вторую на все четыре оси как в шаге 16.\nДержите до конца шага 25.",
+        "Lass die obere Schiene festhalten.\nSchieb die untere wie in 16 auf alle vier Achsen.\nHaltet beide bis zum Ende von Schritt 25 fest."
       ],
       "parts": ""
     },
     {
       "text": [
-        "...",
-        "...",
-        "...",
-        "..."
+        "Seat a bush on each motor axle above the long rail.",
+        "Trykk en hylse på hver motoraksel over den lange skinnen.",
+        "Посади втулку на каждую ось у мотора над длинной балкой.",
+        "Setz oben an der langen Schiene je eine Buchse auf die beiden Achsen beim Motor."
       ],
       "parts": "3713-71:2"
     },
     {
       "text": [
-        "...",
-        "...",
-        "...",
-        "..."
+        "Push the two holes at the bend onto the same axles from below.\nPoint the long end right.",
+        "Skyv begge hullene i svingen opp på de samme akslene.\nDen lange enden peker til høyre.",
+        "Надень два отверстия у сгиба на те же оси снизу.\nДлинный конец направь вправо.",
+        "Steck die beiden Löcher am Knick von unten auf dieselben Achsen.\nDas lange Ende zeigt nach rechts."
       ],
       "parts": "32140-4:1"
     },
     {
       "text": [
-        "...",
-        "...",
-        "...",
-        "..."
+        "Add a bush to each axle above the sensor.",
+        "Sett en hylse på hver aksel over sensoren.",
+        "Надень по втулке на оси над датчиком.",
+        "Setz auf jede Achse über dem Sensor eine Buchse."
       ],
       "parts": "3713-71:2"
     },
     {
       "text": [
-        "...",
-        "...",
-        "...",
-        "..."
+        "Count from the left. Push holes 6 and 7 up onto the sensor axles.\nSet all three feet flat.",
+        "Tell fra venstre. Trykk hull 6 og 7 opp på sensorakslene.\nSett alle tre føttene flatt.",
+        "Считай слева. Надень отверстия 6 и 7 на оси датчика снизу.\nПоставь все три опоры на стол.",
+        "Zähl von links. Steck Loch 6 und 7 von unten auf die Sensorachsen.\nStell alle drei Füße flach auf."
       ],
       "parts": "32525-4:1"
     },
     {
       "text": [
-        "...",
-        "...",
-        "...",
-        "..."
+        "Centre the axle in the two red cross holes between motor and sensor.",
+        "Sett akselen midt i de to røde krysshullene mellom motor og sensor.",
+        "Вставь ось в два красных крестовых отверстия между мотором и датчиком. Выровняй концы.",
+        "Steck die Achse mittig durch die beiden roten Kreuzlöcher zwischen Motor und Sensor."
       ],
       "parts": "32073-71:1"
     },
     {
       "text": [
-        "...",
-        "...",
-        "...",
-        "..."
+        "Slide a bush down onto the top red beam.",
+        "Skyv en hylse ned til den øvre røde bjelken.",
+        "Опусти втулку до верхней красной балки.",
+        "Schieb die Buchse bis zum oberen roten Balken."
       ],
       "parts": "3713-71:1"
     },
     {
       "text": [
-        "...",
-        "...",
-        "...",
-        "..."
+        "Push a bush up against the lower red beam.\nThese two rings stop the arm.",
+        "Skyv en hylse opp til den nedre røde bjelken.\nDe to ringene stopper armen.",
+        "Подведи втулку снизу к нижней красной балке.\nЭти кольца ограничат ход рычага.",
+        "Schieb die Buchse von unten an den roten Balken.\nDie beiden Ringe begrenzen den Armweg."
       ],
       "parts": "3713-71:1"
     },
     {
       "text": [
-        "...",
-        "...",
-        "...",
-        "..."
+        "Turn the red hub by hand.\nPut pins across from each other on the left and right.",
+        "Vri det røde navet for hånd.\nSett pinnene rett overfor hverandre til venstre og høyre.",
+        "Поверни красную ступицу рукой.\nВставь штифты напротив друг друга слева и справа.",
+        "Dreh die rote Nabe von Hand.\nSetz links und rechts je einen Stift genau gegenüber ein."
       ],
       "parts": "2780-0:2"
     },
     {
       "text": [
-        "...",
-        "...",
-        "...",
-        "..."
+        "Count from the right. Push holes 1 and 3 onto the pins.\nThe long end points left.",
+        "Tell fra høyre. Trykk hull 1 og 3 på pinnene.\nDen lange enden peker til venstre.",
+        "Считай справа. Надень отверстия 1 и 3 на штифты.\nДлинный конец смотрит влево.",
+        "Zähl von rechts. Drück Loch 1 und 3 auf die Stifte.\nDas lange Ende zeigt nach links."
       ],
       "parts": "40490-71:1"
     },
     {
       "text": [
-        "...",
-        "...",
-        "...",
-        "..."
+        "Fit two pins underneath, directly below the first pair.",
+        "Sett to pinner under, rett under det første paret.",
+        "Вставь снизу два штифта точно под первой парой.",
+        "Steck unten zwei Stifte direkt unter das erste Paar."
       ],
       "parts": "2780-0:2"
     },
     {
       "text": [
-        "...",
-        "...",
-        "...",
-        "..."
+        "Drop the axle through the far left hole. Hold its top flush.",
+        "Stikk akselen ned i hullet lengst til venstre. Hold toppen i flukt.",
+        "Вставь ось сверху в крайнее левое отверстие. Выровняй верхний торец по балке.",
+        "Steck die Achse durchs Loch ganz links. Halt sie oben bündig."
       ],
       "parts": "32073-71:1"
     },
     {
       "text": [
-        "...",
-        "...",
-        "...",
-        "..."
+        "Slide the first bush up against the beam.",
+        "Skyv den første hylsen opp til bjelken.",
+        "Подними первую втулку до балки.",
+        "Schieb die erste Buchse bis zum Balken hoch."
       ],
       "parts": "3713-71:1"
     },
     {
       "text": [
-        "...",
-        "...",
-        "...",
-        "..."
+        "Add the middle bush. This ring will press the foam.",
+        "Sett på den midtre hylsen. Denne ringen skal trykke på skummet.",
+        "Добавь среднюю втулку. Она будет нажимать на поролон.",
+        "Setz die mittlere Buchse auf. Dieser Ring drückt später auf den Schaumstoff."
       ],
       "parts": "3713-71:1"
     },
     {
       "text": [
-        "...",
-        "...",
-        "...",
-        "..."
+        "Slide up the third bush. Close the gaps.",
+        "Skyv opp den tredje hylsen. Lukk alle mellomrom.",
+        "Подними третью втулку. Убери зазоры.",
+        "Schieb die dritte Buchse hoch. Lass keine Lücken."
       ],
       "parts": "3713-71:1"
     },
     {
       "text": [
-        "...",
-        "...",
-        "...",
-        "..."
+        "Match the two arms.\nPush the lower beam onto both pins and the axle together.",
+        "Rett inn armene.\nSkyv den nedre bjelken på pinnene og akselen samtidig.",
+        "Совмести оба рычага.\nНадень нижнюю балку сразу на штифты и ось.",
+        "Richte beide Arme übereinander aus.\nDrück den unteren Balken zugleich auf beide Stifte und die Achse."
       ],
       "parts": "40490-71:1"
     },
     {
       "text": [
-        "...",
-        "...",
-        "...",
-        "..."
+        "Keep the EV3 off. Hook the charged pack in first, then click it shut.\nFor six AA cells see 53.",
+        "La EV3 være av. Hekt inn den ladede batteripakken og klikk den på plass.\nSe 53 for seks AA-batterier.",
+        "Оставь EV3 выключенным. Заведи крючки заряженного аккумулятора и защёлкни его.\nДля шести батареек AA смотри 53.",
+        "Lass den EV3 aus. Häng den geladenen Akku ein und lass ihn einrasten.\nFür sechs AA-Zellen siehe 53."
       ],
       "parts": "95646c01-15:1"
     },
     {
       "text": [
-        "...",
-        "...",
-        "...",
-        "..."
+        "Find the two outer holes underneath ports A to D.\nPush one pin into each.",
+        "Finn de to ytterste hullene under port A til D.\nSett en pinne i hvert hull.",
+        "Найди два крайних отверстия снизу у портов A–D.\nВставь по штифту.",
+        "Such unten bei A bis D die äußeren Löcher.\nDrück je einen Stift hinein."
       ],
       "parts": "2780-0:2"
     },
     {
       "text": [
-        "...",
-        "...",
-        "...",
-        "..."
+        "Press both end holes onto the pins to make the rear foot.",
+        "Trykk begge endehullene på pinnene for å lage bakfoten.",
+        "Надень крайние отверстия задней опоры на штифты.",
+        "Drück die Endlöcher des hinteren Fußes auf die Stifte."
       ],
       "parts": "32524-71:1"
     },
     {
       "text": [
-        "...",
-        "...",
-        "...",
-        "..."
+        "Push two pins into the outer holes under ports 1 to 4.",
+        "Sett to pinner i de ytterste hullene under port 1 til 4.",
+        "Вставь два штифта в крайние отверстия под портами 1–4.",
+        "Steck zwei Stifte unten in die äußeren Löcher bei 1 bis 4."
       ],
       "parts": "2780-0:2"
     },
     {
       "text": [
-        "...",
-        "...",
-        "...",
-        "..."
+        "Press on the front foot.\nStand the EV3 on the right. Point ports 1 to 4 towards you.",
+        "Trykk på den fremre foten.\nSett EV3 til høyre med port 1 til 4 mot deg.",
+        "Надень переднюю опору.\nПоставь EV3 справа портами 1–4 к себе.",
+        "Drück den vorderen Fuß auf.\nStell den EV3 rechts auf. Die Anschlüsse 1 bis 4 zeigen zu dir."
       ],
       "parts": "32524-71:1"
     },
     {
       "text": [
-        "...",
-        "...",
-        "...",
-        "..."
+        "Ask an adult to cut springy soft foam, 8 × 8 mm.\nMake it 14 mm high including thin double-sided tape.\nStand it between two 4 mm spacers on a scale.",
+        "Be en voksen skjære mykt, fjærende skum, 8 × 8 mm.\nHøyden med tynn dobbeltsidig teip skal være 14 mm.\nSett det mellom to 4 mm klosser på en vekt.",
+        "Попроси взрослого вырезать кусочек упругого мягкого поролона 8 × 8 мм.\nВысота с тонкой двусторонней лентой 14 мм.\nНа весах поставь по бокам две подкладки высотой 4 мм.",
+        "Lass einen Erwachsenen weichen, federnden Schaumstoff zuschneiden, 8 × 8 mm.\nMit dünnem Doppelklebeband ist er 14 mm hoch.\nStell ihn zwischen zwei 4 mm hohe Klötze auf eine Waage."
       ],
       "parts": ""
     },
     {
       "text": [
-        "...",
-        "...",
-        "...",
-        "..."
+        "Lay stiff card on top. Zero the scale.\nAn adult presses flat until the card just touches both spacers.\nOver 200 g or slow to spring back? Reject it.",
+        "Legg stiv papp oppå. Nullstill vekten.\nEn voksen trykker rett ned til pappen så vidt berører begge klossene.\nOver 200 g eller treg retur? Bytt skum.",
+        "Сверху положи жёсткий картон. Обнули весы.\nВзрослый ровно нажимает до первого касания обеих подкладок.\nБольше 200 г или медленно распрямляется? Замени поролон.",
+        "Leg festen Karton darauf. Stell die Waage auf null.\nEin Erwachsener drückt gleichmäßig bis zur ersten Berührung beider Klötze.\nÜber 200 g oder langsame Rückkehr? Wechsle den Schaumstoff."
       ],
       "parts": ""
+    },
+    {
+      "text": [
+        "Leave both cables out.\nStick the foam squarely on the red button only.\nCheck it stays straight and the button springs back.",
+        "La begge kablene ligge løst.\nFest skummet rett på den røde knappen alene.\nDet skal sitte rett og knappen skal sprette tilbake.",
+        "Не подключай кабели.\nПриклей поролон ровно на красную кнопку, не зацепи корпус.\nПроверь, что он держится прямо и кнопка возвращается.",
+        "Lass beide Kabel ab.\nKleb den Schaumstoff gerade nur auf den roten Knopf.\nPrüf den Sitz und ob der Knopf zurückfedert."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Fix paper under the feet. Draw a line through the hub centre parallel to the white rail.\nMark two parallel lines 28 and 19 mm to its left.",
+        "Fest papir under føttene. Tegn en linje gjennom navets sentrum parallelt med den hvite skinnen.\nMerk to parallelle linjer 28 og 19 mm til venstre.",
+        "Закрепи бумагу под опорами. Через центр ступицы проведи линию вдоль белой балки.\nПроведи две параллели на 28 и 19 мм левее.",
+        "Befestige Papier unter den Füßen. Zieh eine Linie parallel zur weißen Schiene durch die Nabenmitte.\nZeichne links davon Parallelen im Abstand 28 und 19 mm."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Look straight down.\nWith a blunt pencil move the end axle towards the foam until its centre is on 28 mm, within half a millimetre.\nKeep fingers outside the sweep.",
+        "Se rett ned.\nBruk en butt blyant til å skyve enden mot skummet til akselsenteret er på 28 mm, innen en halv millimeter.\nHold fingrene helt unna armen.",
+        "Смотри строго сверху.\nТупым карандашом сдвинь конец к поролону. Совмести центр оси с линией 28 мм с точностью до полумиллиметра.\nНе подставляй пальцы под рычаг.",
+        "Schau genau von oben.\nSchieb das Ende mit einem stumpfen Stift zum Schaumstoff, bis die Achsmitte auf 28 mm steht, auf einen halben Millimeter genau.\nFinger aus dem Schwenkbereich."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "With power off, plug the sensor into 1.\nKeep the motor lead out at both ends.",
+        "Slå av og koble sensoren til 1.\nLa motorkabelen være ute i begge ender.",
+        "Выключи питание. Подключи датчик к 1.\nОба конца кабеля мотора оставь свободными.",
+        "Schalte aus. Verbinde den Sensor mit 1.\nLass beide Enden des Motorkabels frei."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Get check.py from Model files below. In Brick Studio choose Open code and run it.\nUse the pencil three times. Stop at Down or 19 mm, whichever comes first.\nEach time require Down and then Open back at 28 mm.",
+        "Hent check.py fra Modellfiler nederst. Velg Åpne kode i Brick Studio og kjør.\nBruk blyanten tre ganger. Stopp ved Down eller 19 mm, det som kommer først.\nKrev Down og så Open ved 28 mm hver gang.",
+        "Внизу в «Файлах модели» возьми check.py. В Brick Studio выбери «Открыть код» и запусти.\nТри раза двигай карандашом до Down или линии 19 мм. Остановись на первом из них.\nКаждый раз нужны Down и затем Open на 28 мм.",
+        "Hol check.py unten bei Modelldateien. Wähle in Brick Studio „Code öffnen“ und starte.\nSchieb dreimal mit dem Stift bis Down oder 19 mm. Halte beim ersten davon an.\nJedes Mal muss Down und zurück bei 28 mm Open erscheinen."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Any miss, tilt or slip? Stop here.\nOnly after three good cycles, switch off and connect A.\nKeep both loops clear of the arm and the keys.",
+        "Bom, skjevhet eller glidning? Stopp her.\nBare etter tre gode runder slår du av og kobler til A.\nHold begge kablene unna armen og tastene.",
+        "Пропуск, перекос или сдвиг? Остановись.\nТолько после трёх удачных проб выключи питание и подключи A.\nУбери кабели от рычага и клавиш.",
+        "Fehler, Schieflage oder Verrutschen? Hier aufhören.\nErst nach drei guten Prüfungen ausschalten und A anschließen.\nHalte die Kabel von Arm und Tasten fern."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Hands and pencil clear. Check 28 mm again.\nGet press.py from Model files below. In Brick Studio choose Open code and run it.\nTap Right once. Centre stops the motor.",
+        "Hender og blyant unna. Sjekk 28 mm igjen.\nHent press.py fra Modellfiler nederst. Velg Åpne kode i Brick Studio og kjør.\nTrykk høyre én gang. Midtknappen stopper motoren.",
+        "Убери руки и карандаш. Снова проверь 28 мм.\nВнизу в «Файлах модели» возьми press.py. В Brick Studio выбери «Открыть код» и запусти.\nНажми вправо один раз. Стоп — центр.",
+        "Hände und Stift weg. Prüfe 28 mm erneut.\nHol press.py unten bei Modelldateien. Wähle in Brick Studio „Code öffnen“ und starte.\nDrück einmal rechts. Die Mitte stoppt den Motor."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Look for one press and full release before the arm touches the stops.\nRead Press + reset and the angle.\nSwitch off, unplug A at both ends and repeat from 42 before another run.",
+        "Se etter ett trykk og full retur uten at armen treffer stopperne.\nLes Press + reset og vinkelen.\nSlå av, trekk ut begge ender av A og gjenta fra 42 før ny kjøring.",
+        "Проверь одно нажатие и полный возврат без касания упоров.\nПрочти Press + reset и угол.\nВыключи питание, отключи A с двух концов и перед новым пуском повтори с шага 42.",
+        "Achte auf einen Druck und vollständige Rückkehr ohne Anschlag.\nLies Press + reset und den Winkel ab.\nSchalte aus, zieh A an beiden Enden ab und wiederhole vor jedem Lauf ab 42."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Switch off, unplug both cables and turn the EV3 over.\nPull off both feet and their pins.\nSqueeze the catches and lift the pack.",
+        "Slå av, trekk ut begge kablene og snu EV3.\nTa av begge føttene og pinnene.\nKlem inn låsene og løft pakken.",
+        "Выключи питание, отключи оба кабеля и переверни EV3.\nСними обе опоры со штифтами.\nСожми защёлки и подними аккумулятор.",
+        "Schalte aus, zieh beide Kabel ab und dreh den EV3 um.\nZieh beide Füße mit den Stiften ab.\nDrück die Rasten und heb den Akku heraus."
+      ],
+      "parts": "",
+      "optional": 1
+    },
+    {
+      "text": [
+        "Fit the charged pack as in 37 or six AA cells following + and −.\nHook and close the AA lid over the cells.\nRepeat from 38.",
+        "Sett inn ladet pakke som i 37 eller seks AA-batterier etter + og −.\nHekt på lokket over batteriene og lukk det.\nGjenta fra 38.",
+        "Поставь заряженный аккумулятор как в шаге 37 или шесть батареек AA по знакам + и −.\nЗацепи и защёлкни крышку над батарейками.\nПовтори с шага 38.",
+        "Setz den geladenen Akku wie in 37 oder sechs AA-Zellen nach + und − ein.\nHäng den Deckel über den Zellen ein und schließ ihn.\nWiederhole ab 38."
+      ],
+      "parts": "",
+      "optional": 1
     }
   ]
 }

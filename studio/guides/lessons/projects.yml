@@ -12,6 +12,16 @@ sources:
   balance: ["Robotsquare","https://robotsquare.com/2014/07/01/tutorial-ev3-self-balancing-robot/"]
 
 activities:
+  rocker-hand:
+    name: ["Find the edge", "Finn grensen", "Найди границу", "Finde den Schaltpunkt"]
+    setup: ["Download check.py under Model files at the bottom of the page. In Brick Studio choose Open code.", "Last ned check.py fra Modellfiler nederst på siden. Velg Åpne kode i Brick Studio.", "Скачайте check.py из раздела «Файлы модели» внизу страницы. В Brick Studio выберите «Открыть код».", "Lade check.py unten unter Modelldateien herunter. Wähle in Brick Studio „Code öffnen“."]
+    task: ["Leave A out at both ends. Follow 42–48. Compare the three positions where Down appears.", "La begge ender av A være ute. Følg 42–48. Sammenlign de tre stedene der Down vises.", "Отключи A с обоих концов. Выполни шаги 42–48. Сравни три положения, где появится Down.", "Lass A beidseitig abgezogen. Folge 42–48. Vergleiche die drei Positionen, an denen Down erscheint."]
+    check: ["Each time require Down and then Open back at 28 mm.", "Krev Down og så Open ved 28 mm hver gang.", "Каждый раз нужны Down и затем Open на 28 мм.", "Jedes Mal muss Down und zurück bei 28 mm Open erscheinen."]
+  rocker-tap:
+    name: ["Just one tap", "Bare ett trykk", "Одно нажатие", "Nur einmal drücken"]
+    setup: ["Download press.py under Model files at the bottom of the page. In Brick Studio choose Open code.", "Last ned press.py fra Modellfiler nederst på siden. Velg Åpne kode i Brick Studio.", "Скачайте press.py из раздела «Файлы модели» внизу страницы. В Brick Studio выберите «Открыть код».", "Lade press.py unten unter Modelldateien herunter. Wähle in Brick Studio „Code öffnen“."]
+    task: ["Only after three good hand trials in 42–48, follow 49–51. Tap Right once with the arm clear.", "Bare etter tre gode prøver i 42–48 følger du 49–51. Hold avstand og trykk høyre én gang.", "Только после трёх удачных проб в 42–48 выполни 49–51. Отойди от рычага и нажми вправо один раз.", "Erst nach drei guten Proben in 42–48 folgen 49–51. Halte Abstand und drück einmal rechts."]
+    check: ["Look for one press and full release before the arm touches the stops.", "Se etter ett trykk og full retur uten at armen treffer stopperne.", "Проверь одно нажатие и полный возврат без касания упоров.", "Achte auf einen Druck und vollständige Rückkehr ohne Anschlag."]
   claw-gap:
     name: ["The paper test", "Papirprøven", "Проверка бумагой", "Die Papierprobe"]
     setup: ["Use a flat plate with the EV3 and remote off. See step 145.", "Bruk en plan plate med EV3 og fjernkontrollen av. Se trinn 145.", "Выключите EV3 и пульт. Возьмите ровную плиту, как на шаге 145.", "Schalte EV3 und Fernbedienung aus und nimm eine ebene Platte wie in Schritt 145."]
@@ -1081,3 +1091,6 @@ robots:
       - ["Set zero with the arm horizontal and pointing away from the EV3. Turn it upwards by hand. Stop if it rubs, flexes the base or fails to reset the lever within 88°.", "Legg armen vannrett ut fra EV3 i nullstilling. Drei den opp for hånd. Stopp hvis den subber, bøyer sokkelen eller ikke tilbakestiller spaken innen 88°.", "В нулевом положении направьте плечо горизонтально от EV3. Поверните его рукой вверх. Остановитесь при трении, изгибе основания или если рычаг не возвращается за 88°.", "Richte den Arm in der Nullstellung waagerecht vom EV3 weg. Drehe ihn von Hand nach oben. Halte bei Reibung, Verformung des Sockels oder fehlender Rückstellung innerhalb von 88° an."]
       - ["The blue lead joins A to the motor. The orange lead joins 1 to the switch. Each pair of close-ups shows the two ends of one 25 cm cable.", "Den blå kabelen kobler A til motoren. Den oransje kobler 1 til bryteren. Hvert bildepar viser begge ender av én kabel på 25 cm.", "Синий кабель соединяет A с мотором, оранжевый соединяет 1 с датчиком касания. Каждая пара крупных планов показывает оба конца одного кабеля 25 см.", "Die blaue Leitung verbindet A mit dem Motor, die orangefarbene 1 mit dem Taster. Jedes Bildpaar zeigt die beiden Enden desselben 25-cm-Kabels."]
       - ["Time four returns. Which mood can you recognise with the sound off?", "Ta tiden på fire returer. Hvilket humør kjenner du igjen uten lyd?", "Засеките четыре возврата. Какое настроение вы узнаете без звука?", "Miss vier Rückläufe. Welche Stimmung erkennst du ohne Ton?"]
+  - models: ["open-rocker"]
+    summary: ["Tap Right. Can the arm press a soft tab once and let go?", "Trykk høyre. Kan armen trykke én gang på den myke puten og slippe?", "Нажми вправо. Сможет ли рычаг один раз нажать на мягкую накладку и отпустить её?", "Drück rechts. Kann der Arm einmal auf das weiche Polster drücken und loslassen?"]
+    projects: ["rocker-hand", "rocker-tap"]
