@@ -1,0 +1,4753 @@
+# EV3 Card Shuffler
+
+[EV3 Robots and More](https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-card-shuffler/) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) · [LDraw](../../ldraw/AUTHORS.md)
+
+© 2018 EV3 Robots and More · Brick Studio redrew and split the steps and added wiring, battery instructions and the program. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).
+
+© 2018 EV3 Robots and More · Brick Studio tegnet trinnene på nytt, delte dem opp og la til kabling, batteribytte og program. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).
+
+© 2018 EV3 Robots and More · В Brick Studio перерисовали и разделили шаги, добавили подключение кабелей, замену батареек и программу. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).
+
+© 2018 EV3 Robots and More · Brick Studio zeichnete die Schritte neu, teilte sie auf und ergänzte Verkabelung, Batteriewechsel und Programm. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).
+
+Put the touch sensor nearest you. A is on your left, D on your right.
+
+Sett trykksensoren nærmest deg. A er til venstre og D til høyre.
+
+Поставьте датчик касания к себе. A слева, D справа.
+
+Stelle den Taster zu dir. A ist links, D rechts.
+
+### 1 / 228
+
+![1](guide/1.webp)
+
+**EN**
+
+1. Lay the motor on its flat side.
+
+**NB**
+
+1. Legg motoren på den flate siden.
+
+**RU**
+
+1. Положите мотор на плоскую сторону.
+
+**DE**
+
+1. Lege den Motor auf die flache Seite.
+
+### 2 / 228
+
+![2](guide/2.webp)
+
+**EN**
+
+1. Lower the frame over the two rows of motor holes. Hold it for the pins.
+
+**NB**
+
+1. Senk rammen over begge hullradene på motoren. Hold den til stiftene er på plass.
+
+**RU**
+
+1. Опустите рамку на два ряда отверстий мотора. Придерживайте её до установки штифтов.
+
+**DE**
+
+1. Senke den Rahmen über die beiden Lochreihen am Motor. Halte ihn für die Stifte fest.
+
+### 3 / 228
+
+![3](guide/3.webp)
+
+**EN**
+
+1. Push both pins in from outside, long end first.
+
+**NB**
+
+1. Skyv begge stiftene inn utenfra med den lange enden først.
+
+**RU**
+
+1. Вставьте оба штифта снаружи длинным концом вперёд.
+
+**DE**
+
+1. Drücke beide Stifte von außen mit dem langen Ende zuerst hinein.
+
+### 4 / 228
+
+![4](guide/4.webp)
+
+**EN**
+
+1. 1 × Beam 5L
+
+**NB**
+
+1. 1 × Bjelke 5L
+
+**RU**
+
+1. 1 × Балка 5L
+
+**DE**
+
+1. 1 × Träger 5L
+
+### 5 / 228
+
+![5](guide/5.webp)
+
+**EN**
+
+1. Push both pins in from outside, short end first.
+
+**NB**
+
+1. Skyv begge stiftene inn utenfra med den korte enden først.
+
+**RU**
+
+1. Вставьте оба штифта снаружи коротким концом вперёд.
+
+**DE**
+
+1. Drücke beide Stifte von außen mit dem kurzen Ende zuerst hinein.
+
+### 6 / 228
+
+![6](guide/6.webp)
+
+**EN**
+
+1. 1 × Beam 5L
+
+**NB**
+
+1. 1 × Bjelke 5L
+
+**RU**
+
+1. 1 × Балка 5L
+
+**DE**
+
+1. 1 × Träger 5L
+
+### 7 / 228
+
+![7](guide/7.webp)
+
+**EN**
+
+1. 1 × Cross block, two axle holes
+
+**NB**
+
+1. 1 × Krysskobling med to akselhull
+
+**RU**
+
+1. 1 × Блок с двумя отверстиями для осей
+
+**DE**
+
+1. 1 × Kreuzblock mit zwei Achslöchern
+
+### 8 / 228
+
+![8](guide/8.webp)
+
+**EN**
+
+1. Push the cross end in first.
+
+**NB**
+
+1. Skyv kryssenden inn først.
+
+**RU**
+
+1. Вставьте крестообразный конец первым.
+
+**DE**
+
+1. Stecke das Kreuzende zuerst ein.
+
+### 9 / 228
+
+![9](guide/9.webp)
+
+**EN**
+
+1. Push the red axle halfway in.
+2. Leave one hole sticking out above the connector.
+
+**NB**
+
+1. Skyv den røde akslingen halvveis inn.
+2. La ett hull stikke opp over koblingen.
+
+**RU**
+
+1. Вставьте красную ось наполовину.
+2. Сверху должна выступать часть оси длиной в одно отверстие.
+
+**DE**
+
+1. Schiebe die rote Achse zur Hälfte hinein.
+2. Lass oben eine Lochbreite über dem Verbinder frei.
+
+### 10 / 228
+
+![10](guide/10.webp)
+
+**EN**
+
+1. 1 × Offset cross block
+
+**NB**
+
+1. 1 × Forskjøvet krysskobling
+
+**RU**
+
+1. 1 × Смещённый блок
+
+**DE**
+
+1. 1 × Versetzter Kreuzblock
+
+### 11 / 228
+
+![11](guide/11.webp)
+
+**EN**
+
+1. Push the cross end in first.
+
+**NB**
+
+1. Skyv kryssenden inn først.
+
+**RU**
+
+1. Вставьте крестообразный конец первым.
+
+**DE**
+
+1. Stecke das Kreuzende zuerst ein.
+
+### 12 / 228
+
+![12](guide/12.webp)
+
+**EN**
+
+1. 1 × Bent beam 3 × 7
+
+**NB**
+
+1. 1 × Vinkelbjelke 3 × 7
+
+**RU**
+
+1. 1 × Изогнутая балка 3 × 7
+
+**DE**
+
+1. 1 × Winkelträger 3 × 7
+
+### 13 / 228
+
+![13](guide/13.webp)
+
+**EN**
+
+1. Push both pins in halfway.
+
+**NB**
+
+1. Skyv begge stiftene halvveis inn.
+
+**RU**
+
+1. Вставьте оба штифта наполовину.
+
+**DE**
+
+1. Stecke beide Stifte halb ein.
+
+### 14 / 228
+
+![14](guide/14.webp)
+
+**EN**
+
+1. 1 × Beam 7L
+
+**NB**
+
+1. 1 × Bjelke 7L
+
+**RU**
+
+1. 1 × Балка 7L
+
+**DE**
+
+1. 1 × Träger 7L
+
+### 15 / 228
+
+![15](guide/15.webp)
+
+**EN**
+
+1. Push both pins in halfway.
+
+**NB**
+
+1. Skyv begge stiftene halvveis inn.
+
+**RU**
+
+1. Вставьте оба штифта наполовину.
+
+**DE**
+
+1. Stecke beide Stifte halb ein.
+
+### 16 / 228
+
+![16](guide/16.webp)
+
+**EN**
+
+1. Start a separate rail with the 9-hole beam.
+
+**NB**
+
+1. Begynn på en løs skinne med bjelken med 9 hull.
+
+**RU**
+
+1. Соберите направляющую отдельно. Начните с балки с 9 отверстиями.
+
+**DE**
+
+1. Beginne eine separate Schiene mit dem 9er-Balken.
+
+### 17 / 228
+
+![17](guide/17.webp)
+
+**EN**
+
+1. Push the pin in halfway.
+
+**NB**
+
+1. Skyv stiften halvveis inn.
+
+**RU**
+
+1. Вставьте штифт наполовину.
+
+**DE**
+
+1. Stecke den Stift halb ein.
+
+### 18 / 228
+
+![18](guide/18.webp)
+
+**EN**
+
+1. 1 × Beam 2L
+
+**NB**
+
+1. 1 × Bjelke 2L
+
+**RU**
+
+1. 1 × Балка 2L
+
+**DE**
+
+1. 1 × Träger 2L
+
+### 19 / 228
+
+![19](guide/19.webp)
+
+**EN**
+
+1. Press the long rail onto both upright pins.
+
+**NB**
+
+1. Trykk den lange skinnen ned på begge stiftene.
+
+**RU**
+
+1. Установите длинную направляющую на оба вертикальных штифта.
+
+**DE**
+
+1. Drücke die lange Schiene auf beide senkrechten Stifte.
+
+### 20 / 228
+
+![20](guide/20.webp)
+
+**EN**
+
+1. Push the long end in first.
+
+**NB**
+
+1. Skyv den lange enden inn først.
+
+**RU**
+
+1. Вставьте длинный конец первым.
+
+**DE**
+
+1. Stecke das lange Ende zuerst ein.
+
+### 21 / 228
+
+![21](guide/21.webp)
+
+**EN**
+
+1. 1 × Beam 5L
+
+**NB**
+
+1. 1 × Bjelke 5L
+
+**RU**
+
+1. 1 × Балка 5L
+
+**DE**
+
+1. 1 × Träger 5L
+
+### 22 / 228
+
+![22](guide/22.webp)
+
+**EN**
+
+1. Push both pins in halfway.
+
+**NB**
+
+1. Skyv begge stiftene halvveis inn.
+
+**RU**
+
+1. Вставьте оба штифта наполовину.
+
+**DE**
+
+1. Stecke beide Stifte halb ein.
+
+### 23 / 228
+
+![23](guide/23.webp)
+
+**EN**
+
+1. 1 × Offset cross block
+
+**NB**
+
+1. 1 × Forskjøvet krysskobling
+
+**RU**
+
+1. 1 × Смещённый блок
+
+**DE**
+
+1. 1 × Versetzter Kreuzblock
+
+### 24 / 228
+
+![24](guide/24.webp)
+
+**EN**
+
+1. Push the cross end in first.
+
+**NB**
+
+1. Skyv kryssenden inn først.
+
+**RU**
+
+1. Вставьте крестообразный конец первым.
+
+**DE**
+
+1. Stecke das Kreuzende zuerst ein.
+
+### 25 / 228
+
+![25](guide/25.webp)
+
+**EN**
+
+1. 1 × Cross block, two axle holes
+
+**NB**
+
+1. 1 × Krysskobling med to akselhull
+
+**RU**
+
+1. 1 × Блок с двумя отверстиями для осей
+
+**DE**
+
+1. 1 × Kreuzblock mit zwei Achslöchern
+
+### 26 / 228
+
+![26](guide/26.webp)
+
+**EN**
+
+1. Push the cross end in first.
+
+**NB**
+
+1. Skyv kryssenden inn først.
+
+**RU**
+
+1. Вставьте крестообразный конец первым.
+
+**DE**
+
+1. Stecke das Kreuzende zuerst ein.
+
+### 27 / 228
+
+![27](guide/27.webp)
+
+**EN**
+
+1. 1 × Beam 7L
+
+**NB**
+
+1. 1 × Bjelke 7L
+
+**RU**
+
+1. 1 × Балка 7L
+
+**DE**
+
+1. 1 × Träger 7L
+
+### 28 / 228
+
+![28](guide/28.webp)
+
+**EN**
+
+1. Push both pins in halfway.
+
+**NB**
+
+1. Skyv begge stiftene halvveis inn.
+
+**RU**
+
+1. Вставьте оба штифта наполовину.
+
+**DE**
+
+1. Stecke beide Stifte halb ein.
+
+### 29 / 228
+
+![29](guide/29.webp)
+
+**EN**
+
+1. 1 × Beam 7L
+
+**NB**
+
+1. 1 × Bjelke 7L
+
+**RU**
+
+1. 1 × Балка 7L
+
+**DE**
+
+1. 1 × Träger 7L
+
+### 30 / 228
+
+![30](guide/30.webp)
+
+**EN**
+
+1. Push both pins in halfway.
+
+**NB**
+
+1. Skyv begge stiftene halvveis inn.
+
+**RU**
+
+1. Вставьте оба штифта наполовину.
+
+**DE**
+
+1. Stecke beide Stifte halb ein.
+
+### 31 / 228
+
+![31](guide/31.webp)
+
+**EN**
+
+1. Start a separate rail with the 9-hole beam.
+
+**NB**
+
+1. Begynn på en løs skinne med bjelken med 9 hull.
+
+**RU**
+
+1. Соберите направляющую отдельно. Начните с балки с 9 отверстиями.
+
+**DE**
+
+1. Beginne eine separate Schiene mit dem 9er-Balken.
+
+### 32 / 228
+
+![32](guide/32.webp)
+
+**EN**
+
+1. Push the pin in halfway.
+
+**NB**
+
+1. Skyv stiften halvveis inn.
+
+**RU**
+
+1. Вставьте штифт наполовину.
+
+**DE**
+
+1. Stecke den Stift halb ein.
+
+### 33 / 228
+
+![33](guide/33.webp)
+
+**EN**
+
+1. 1 × Beam 2L
+
+**NB**
+
+1. 1 × Bjelke 2L
+
+**RU**
+
+1. 1 × Балка 2L
+
+**DE**
+
+1. 1 × Träger 2L
+
+### 34 / 228
+
+![34](guide/34.webp)
+
+**EN**
+
+1. Press the long rail onto both upright pins.
+
+**NB**
+
+1. Trykk den lange skinnen ned på begge stiftene.
+
+**RU**
+
+1. Установите длинную направляющую на оба вертикальных штифта.
+
+**DE**
+
+1. Drücke die lange Schiene auf beide senkrechten Stifte.
+
+### 35 / 228
+
+![35](guide/35.webp)
+
+**EN**
+
+1. Start a separate end wall.
+
+**NB**
+
+1. Begynn på en løs endevegg.
+
+**RU**
+
+1. Соберите торцевую стенку отдельно.
+
+**DE**
+
+1. Beginne die Stirnwand separat.
+
+### 36 / 228
+
+![36](guide/36.webp)
+
+**EN**
+
+1. Start underneath.
+2. Push both pins in halfway.
+
+**NB**
+
+1. Start underfra.
+2. Skyv begge stiftene halvveis inn.
+
+**RU**
+
+1. Начинайте снизу.
+2. Вставьте оба штифта наполовину.
+
+**DE**
+
+1. Beginne von unten.
+2. Stecke beide Stifte halb ein.
+
+### 37 / 228
+
+![37](guide/37.webp)
+
+**EN**
+
+1. Push both pins in halfway.
+
+**NB**
+
+1. Skyv begge stiftene halvveis inn.
+
+**RU**
+
+1. Вставьте оба штифта наполовину.
+
+**DE**
+
+1. Stecke beide Stifte halb ein.
+
+### 38 / 228
+
+![38](guide/38.webp)
+
+**EN**
+
+1. 1 × Beam 9L
+
+**NB**
+
+1. 1 × Bjelke 9L
+
+**RU**
+
+1. 1 × Балка 9L
+
+**DE**
+
+1. 1 × Träger 9L
+
+### 39 / 228
+
+![39](guide/39.webp)
+
+**EN**
+
+1. Push both pins in halfway.
+
+**NB**
+
+1. Skyv begge stiftene halvveis inn.
+
+**RU**
+
+1. Вставьте оба штифта наполовину.
+
+**DE**
+
+1. Stecke beide Stifte halb ein.
+
+### 40 / 228
+
+![40](guide/40.webp)
+
+**EN**
+
+1. 1 × Beam 9L
+
+**NB**
+
+1. 1 × Bjelke 9L
+
+**RU**
+
+1. 1 × Балка 9L
+
+**DE**
+
+1. 1 × Träger 9L
+
+### 41 / 228
+
+![41](guide/41.webp)
+
+**EN**
+
+1. Join the two units at the marked holes.
+
+**NB**
+
+1. Sett sammen de to delene ved de merkede hullene.
+
+**RU**
+
+1. Соедините узлы по отмеченным отверстиям.
+
+**DE**
+
+1. Verbinde die Baugruppen an den markierten Löchern.
+
+### 42 / 228
+
+![42](guide/42.webp)
+
+**EN**
+
+1. Start on the far side in the main picture.
+2. Push the long end in first.
+
+**NB**
+
+1. Start på baksiden i hovedbildet.
+2. Skyv den lange enden inn først.
+
+**RU**
+
+1. Начинайте с дальней стороны на основном рисунке.
+2. Вставьте длинный конец первым.
+
+**DE**
+
+1. Beginne auf der im Hauptbild abgewandten Seite.
+2. Stecke das lange Ende zuerst ein.
+
+### 43 / 228
+
+![43](guide/43.webp)
+
+**EN**
+
+1. 1 × L beam 3 × 5
+
+**NB**
+
+1. 1 × L-bjelke 3 × 5
+
+**RU**
+
+1. 1 × Г-балка 3 × 5
+
+**DE**
+
+1. 1 × L-Träger 3 × 5
+
+### 44 / 228
+
+![44](guide/44.webp)
+
+**EN**
+
+1. Build the foot separately.
+
+**NB**
+
+1. Bygg foten for seg.
+
+**RU**
+
+1. Соберите опору отдельно.
+
+**DE**
+
+1. Baue den Fuß separat.
+
+### 45 / 228
+
+![45](guide/45.webp)
+
+**EN**
+
+1. Start on the far side in the main picture.
+2. Push both pins in halfway.
+
+**NB**
+
+1. Start på baksiden i hovedbildet.
+2. Skyv begge stiftene halvveis inn.
+
+**RU**
+
+1. Начинайте с дальней стороны на основном рисунке.
+2. Вставьте оба штифта наполовину.
+
+**DE**
+
+1. Beginne auf der im Hauptbild abgewandten Seite.
+2. Stecke beide Stifte halb ein.
+
+### 46 / 228
+
+![46](guide/46.webp)
+
+**EN**
+
+1. Start on the far side in the main picture.
+2. Push the short end in first.
+
+**NB**
+
+1. Start på baksiden i hovedbildet.
+2. Skyv den korte enden inn først.
+
+**RU**
+
+1. Начинайте с дальней стороны на основном рисунке.
+2. Вставьте короткий конец первым.
+
+**DE**
+
+1. Beginne auf der im Hauptbild abgewandten Seite.
+2. Stecke das kurze Ende zuerst ein.
+
+### 47 / 228
+
+![47](guide/47.webp)
+
+**EN**
+
+1. 1 × L beam 2 × 4
+
+**NB**
+
+1. 1 × L-bjelke 2 × 4
+
+**RU**
+
+1. 1 × Г-балка 2 × 4
+
+**DE**
+
+1. 1 × L-Träger 2 × 4
+
+### 48 / 228
+
+![48](guide/48.webp)
+
+**EN**
+
+1. Start on the far side in the main picture.
+2. Push the short end in first.
+
+**NB**
+
+1. Start på baksiden i hovedbildet.
+2. Skyv den korte enden inn først.
+
+**RU**
+
+1. Начинайте с дальней стороны на основном рисунке.
+2. Вставьте короткий конец первым.
+
+**DE**
+
+1. Beginne auf der im Hauptbild abgewandten Seite.
+2. Stecke das kurze Ende zuerst ein.
+
+### 49 / 228
+
+![49](guide/49.webp)
+
+**EN**
+
+1. Start on the far side in the main picture.
+2. Push the pin in halfway.
+
+**NB**
+
+1. Start på baksiden i hovedbildet.
+2. Skyv stiften halvveis inn.
+
+**RU**
+
+1. Начинайте с дальней стороны на основном рисунке.
+2. Вставьте штифт наполовину.
+
+**DE**
+
+1. Beginne auf der im Hauptbild abgewandten Seite.
+2. Stecke den Stift halb ein.
+
+### 50 / 228
+
+![50](guide/50.webp)
+
+**EN**
+
+1. 1 × Beam 3L
+
+**NB**
+
+1. 1 × Bjelke 3L
+
+**RU**
+
+1. 1 × Балка 3L
+
+**DE**
+
+1. 1 × Träger 3L
+
+### 51 / 228
+
+![51](guide/51.webp)
+
+**EN**
+
+1. 1 × L beam 2 × 4
+
+**NB**
+
+1. 1 × L-bjelke 2 × 4
+
+**RU**
+
+1. 1 × Г-балка 2 × 4
+
+**DE**
+
+1. 1 × L-Träger 2 × 4
+
+### 52 / 228
+
+![52](guide/52.webp)
+
+**EN**
+
+1. Push both pins in halfway.
+
+**NB**
+
+1. Skyv begge stiftene halvveis inn.
+
+**RU**
+
+1. Вставьте оба штифта наполовину.
+
+**DE**
+
+1. Stecke beide Stifte halb ein.
+
+### 53 / 228
+
+![53](guide/53.webp)
+
+**EN**
+
+1. Press the 3-hole beam onto both pin tips.
+
+**NB**
+
+1. Trykk bjelken med 3 hull inn på begge stiftene.
+
+**RU**
+
+1. Наденьте балку с 3 отверстиями на оба штифта.
+
+**DE**
+
+1. Drücke den Balken mit 3 Löchern auf beide Stifte.
+
+### 54 / 228
+
+![54](guide/54.webp)
+
+**EN**
+
+1. Start with the red 11-hole beam.
+
+**NB**
+
+1. Start med den røde bjelken med 11 hull.
+
+**RU**
+
+1. Возьмите красную балку с 11 отверстиями.
+
+**DE**
+
+1. Beginne mit dem roten Balken mit 11 Löchern.
+
+### 55 / 228
+
+![55](guide/55.webp)
+
+**EN**
+
+1. Push the round end in first.
+
+**NB**
+
+1. Skyv den runde enden inn først.
+
+**RU**
+
+1. Вставьте круглый конец первым.
+
+**DE**
+
+1. Stecke das runde Ende zuerst ein.
+
+### 56 / 228
+
+![56](guide/56.webp)
+
+**EN**
+
+1. 1 × Connector 1
+
+**NB**
+
+1. 1 × Kobling 1
+
+**RU**
+
+1. 1 × Соединитель 1
+
+**DE**
+
+1. 1 × Verbinder 1
+
+### 57 / 228
+
+![57](guide/57.webp)
+
+**EN**
+
+1. Start on the far side in the main picture.
+2. Push the pin in halfway.
+
+**NB**
+
+1. Start på baksiden i hovedbildet.
+2. Skyv stiften halvveis inn.
+
+**RU**
+
+1. Начинайте с дальней стороны на основном рисунке.
+2. Вставьте штифт наполовину.
+
+**DE**
+
+1. Beginne auf der im Hauptbild abgewandten Seite.
+2. Stecke den Stift halb ein.
+
+### 58 / 228
+
+![58](guide/58.webp)
+
+**EN**
+
+1. Start on the far side in the main picture.
+2. Push the short end in first.
+
+**NB**
+
+1. Start på baksiden i hovedbildet.
+2. Skyv den korte enden inn først.
+
+**RU**
+
+1. Начинайте с дальней стороны на основном рисунке.
+2. Вставьте короткий конец первым.
+
+**DE**
+
+1. Beginne auf der im Hauptbild abgewandten Seite.
+2. Stecke das kurze Ende zuerst ein.
+
+### 59 / 228
+
+![59](guide/59.webp)
+
+**EN**
+
+1. 1 × Beam 3L
+
+**NB**
+
+1. 1 × Bjelke 3L
+
+**RU**
+
+1. 1 × Балка 3L
+
+**DE**
+
+1. 1 × Träger 3L
+
+### 60 / 228
+
+![60](guide/60.webp)
+
+**EN**
+
+1. Start on the far side in the main picture.
+2. Push the long end in first.
+
+**NB**
+
+1. Start på baksiden i hovedbildet.
+2. Skyv den lange enden inn først.
+
+**RU**
+
+1. Начинайте с дальней стороны на основном рисунке.
+2. Вставьте длинный конец первым.
+
+**DE**
+
+1. Beginne auf der im Hauptbild abgewandten Seite.
+2. Stecke das lange Ende zuerst ein.
+
+### 61 / 228
+
+![61](guide/61.webp)
+
+**EN**
+
+1. Join the two units at the marked holes.
+
+**NB**
+
+1. Sett sammen de to delene ved de merkede hullene.
+
+**RU**
+
+1. Соедините узлы по отмеченным отверстиям.
+
+**DE**
+
+1. Verbinde die Baugruppen an den markierten Löchern.
+
+### 62 / 228
+
+![62](guide/62.webp)
+
+**EN**
+
+1. Bring the completed floor under the motor. Seat the two black pins from the T beam in the motor housing.
+
+**NB**
+
+1. Før den ferdige bunnen under motoren. Sett de to svarte stiftene fra T-bjelken inn i motorhuset.
+
+**RU**
+
+1. Подведите готовое основание под мотор. Вставьте два чёрных штифта Т-образной балки в корпус мотора.
+
+**DE**
+
+1. Führe den fertigen Boden unter den Motor. Stecke die zwei schwarzen Stifte des T-Trägers ins Motorgehäuse.
+
+### 63 / 228
+
+![63](guide/63.webp)
+
+**EN**
+
+1. Start on the far side in the main picture.
+2. Push the long end in first.
+
+**NB**
+
+1. Start på baksiden i hovedbildet.
+2. Skyv den lange enden inn først.
+
+**RU**
+
+1. Начинайте с дальней стороны на основном рисунке.
+2. Вставьте длинный конец первым.
+
+**DE**
+
+1. Beginne auf der im Hauptbild abgewandten Seite.
+2. Stecke das lange Ende zuerst ein.
+
+### 64 / 228
+
+![64](guide/64.webp)
+
+**EN**
+
+1. 1 × L beam 3 × 5
+
+**NB**
+
+1. 1 × L-bjelke 3 × 5
+
+**RU**
+
+1. 1 × Г-балка 3 × 5
+
+**DE**
+
+1. 1 × L-Träger 3 × 5
+
+### 65 / 228
+
+![65](guide/65.webp)
+
+**EN**
+
+1. 1 × Double bend 3 × 3.8 × 7
+
+**NB**
+
+1. 1 × Dobbeltbøyd bjelke 3 × 3,8 × 7
+
+**RU**
+
+1. 1 × Дважды согнутая балка 3 × 3,8 × 7
+
+**DE**
+
+1. 1 × Doppelwinkelträger 3 × 3,8 × 7
+
+### 66 / 228
+
+![66](guide/66.webp)
+
+**EN**
+
+1. Push the pin in halfway.
+
+**NB**
+
+1. Skyv stiften halvveis inn.
+
+**RU**
+
+1. Вставьте штифт наполовину.
+
+**DE**
+
+1. Stecke den Stift halb ein.
+
+### 67 / 228
+
+![67](guide/67.webp)
+
+**EN**
+
+1. 1 × Frame 5 × 11
+
+**NB**
+
+1. 1 × Ramme 5 × 11
+
+**RU**
+
+1. 1 × Рама 5 × 11
+
+**DE**
+
+1. 1 × Rahmen 5 × 11
+
+### 68 / 228
+
+![68](guide/68.webp)
+
+**EN**
+
+1. Start on the far side in the main picture.
+2. Push both pins in halfway.
+
+**NB**
+
+1. Start på baksiden i hovedbildet.
+2. Skyv begge stiftene halvveis inn.
+
+**RU**
+
+1. Начинайте с дальней стороны на основном рисунке.
+2. Вставьте оба штифта наполовину.
+
+**DE**
+
+1. Beginne auf der im Hauptbild abgewandten Seite.
+2. Stecke beide Stifte halb ein.
+
+### 69 / 228
+
+![69](guide/69.webp)
+
+**EN**
+
+1. Stand the long arm up at the outer edge of the frame, away from the motor.
+
+**NB**
+
+1. Sett den lange armen opp langs ytterkanten av rammen, vekk fra motoren.
+
+**RU**
+
+1. Расположите длинное плечо вертикально у внешнего края рамы, дальше от мотора.
+
+**DE**
+
+1. Richte den langen Arm am äußeren Rahmenrand nach oben, vom Motor weg.
+
+### 70 / 228
+
+![70](guide/70.webp)
+
+**EN**
+
+1. Centre the axle in the red hub.
+
+**NB**
+
+1. Midtstill akslingen i det røde navet.
+
+**RU**
+
+1. Выровняйте ось по центру красной ступицы.
+
+**DE**
+
+1. Schiebe die Achse mittig durch die rote Nabe.
+
+### 71 / 228
+
+![71](guide/71.webp)
+
+**EN**
+
+1. Face the deep recess away from the motor.
+2. Leave half a hole for the bush.
+
+**NB**
+
+1. Vend den dype fordypningen bort fra motoren.
+2. La det være et halvt hull til hylsen.
+
+**RU**
+
+1. Поверните глубокую выемку от мотора.
+2. Оставьте полделения для втулки.
+
+**DE**
+
+1. Die tiefe Mulde zeigt vom Motor weg.
+2. Lass eine halbe Lochbreite für die Buchse frei.
+
+### 72 / 228
+
+![72](guide/72.webp)
+
+**EN**
+
+1. Stretch the tyre over the rim. Seat both edges inside the lips.
+
+**NB**
+
+1. Tre dekket over felgen. Legg begge kantene innenfor felgkantene.
+
+**RU**
+
+1. Натяните шину на обод. Заправьте оба края за бортики.
+
+**DE**
+
+1. Ziehe den Reifen auf die Felge. Drücke beide Ränder hinter die Felgenkanten.
+
+### 73 / 228
+
+![73](guide/73.webp)
+
+**EN**
+
+1. Slide the half bush up to the rim.
+
+**NB**
+
+1. Skyv den halve hylsen inntil felgen.
+
+**RU**
+
+1. Сдвиньте полувтулку до обода.
+
+**DE**
+
+1. Schiebe die halbe Buchse bis zur Felge.
+
+### 74 / 228
+
+![74](guide/74.webp)
+
+**EN**
+
+1. Face the deep recess away from the motor.
+2. Leave half a hole for the bush.
+
+**NB**
+
+1. Vend den dype fordypningen bort fra motoren.
+2. La det være et halvt hull til hylsen.
+
+**RU**
+
+1. Поверните глубокую выемку от мотора.
+2. Оставьте полделения для втулки.
+
+**DE**
+
+1. Die tiefe Mulde zeigt vom Motor weg.
+2. Lass eine halbe Lochbreite für die Buchse frei.
+
+### 75 / 228
+
+![75](guide/75.webp)
+
+**EN**
+
+1. Stretch the tyre over the rim. Seat both edges inside the lips.
+
+**NB**
+
+1. Tre dekket over felgen. Legg begge kantene innenfor felgkantene.
+
+**RU**
+
+1. Натяните шину на обод. Заправьте оба края за бортики.
+
+**DE**
+
+1. Ziehe den Reifen auf die Felge. Drücke beide Ränder hinter die Felgenkanten.
+
+### 76 / 228
+
+![76](guide/76.webp)
+
+**EN**
+
+1. Check that both tyres turn freely.
+
+**NB**
+
+1. Sjekk at begge dekkene går fritt.
+
+**RU**
+
+1. Проверьте, свободно ли вращаются обе шины.
+
+**DE**
+
+1. Prüfe, ob beide Reifen frei laufen.
+
+### 77 / 228
+
+![77](guide/77.webp)
+
+**EN**
+
+1. Set the left feeder aside.
+
+**NB**
+
+1. Legg venstre mater til side.
+
+**RU**
+
+1. Отложите левый механизм.
+
+**DE**
+
+1. Lege den linken Einzug beiseite.
+
+### 78 / 228
+
+![78](guide/78.webp)
+
+**EN**
+
+1. Lay the motor on its flat side.
+
+**NB**
+
+1. Legg motoren på den flate siden.
+
+**RU**
+
+1. Положите мотор на плоскую сторону.
+
+**DE**
+
+1. Lege den Motor auf die flache Seite.
+
+### 79 / 228
+
+![79](guide/79.webp)
+
+**EN**
+
+1. Lower the frame over the two rows of motor holes. Hold it for the pins.
+
+**NB**
+
+1. Senk rammen over begge hullradene på motoren. Hold den til stiftene er på plass.
+
+**RU**
+
+1. Опустите рамку на два ряда отверстий мотора. Придерживайте её до установки штифтов.
+
+**DE**
+
+1. Senke den Rahmen über die beiden Lochreihen am Motor. Halte ihn für die Stifte fest.
+
+### 80 / 228
+
+![80](guide/80.webp)
+
+**EN**
+
+1. Push both pins in from outside, long end first.
+
+**NB**
+
+1. Skyv begge stiftene inn utenfra med den lange enden først.
+
+**RU**
+
+1. Вставьте оба штифта снаружи длинным концом вперёд.
+
+**DE**
+
+1. Drücke beide Stifte von außen mit dem langen Ende zuerst hinein.
+
+### 81 / 228
+
+![81](guide/81.webp)
+
+**EN**
+
+1. 1 × Beam 5L
+
+**NB**
+
+1. 1 × Bjelke 5L
+
+**RU**
+
+1. 1 × Балка 5L
+
+**DE**
+
+1. 1 × Träger 5L
+
+### 82 / 228
+
+![82](guide/82.webp)
+
+**EN**
+
+1. Push both pins in from outside, short end first.
+
+**NB**
+
+1. Skyv begge stiftene inn utenfra med den korte enden først.
+
+**RU**
+
+1. Вставьте оба штифта снаружи коротким концом вперёд.
+
+**DE**
+
+1. Drücke beide Stifte von außen mit dem kurzen Ende zuerst hinein.
+
+### 83 / 228
+
+![83](guide/83.webp)
+
+**EN**
+
+1. 1 × Beam 5L
+
+**NB**
+
+1. 1 × Bjelke 5L
+
+**RU**
+
+1. 1 × Балка 5L
+
+**DE**
+
+1. 1 × Träger 5L
+
+### 84 / 228
+
+![84](guide/84.webp)
+
+**EN**
+
+1. 1 × Cross block, two axle holes
+
+**NB**
+
+1. 1 × Krysskobling med to akselhull
+
+**RU**
+
+1. 1 × Блок с двумя отверстиями для осей
+
+**DE**
+
+1. 1 × Kreuzblock mit zwei Achslöchern
+
+### 85 / 228
+
+![85](guide/85.webp)
+
+**EN**
+
+1. Push the cross end in first.
+
+**NB**
+
+1. Skyv kryssenden inn først.
+
+**RU**
+
+1. Вставьте крестообразный конец первым.
+
+**DE**
+
+1. Stecke das Kreuzende zuerst ein.
+
+### 86 / 228
+
+![86](guide/86.webp)
+
+**EN**
+
+1. Push the red axle halfway in.
+2. Leave one hole sticking out above the connector.
+
+**NB**
+
+1. Skyv den røde akslingen halvveis inn.
+2. La ett hull stikke opp over koblingen.
+
+**RU**
+
+1. Вставьте красную ось наполовину.
+2. Сверху должна выступать часть оси длиной в одно отверстие.
+
+**DE**
+
+1. Schiebe die rote Achse zur Hälfte hinein.
+2. Lass oben eine Lochbreite über dem Verbinder frei.
+
+### 87 / 228
+
+![87](guide/87.webp)
+
+**EN**
+
+1. 1 × Offset cross block
+
+**NB**
+
+1. 1 × Forskjøvet krysskobling
+
+**RU**
+
+1. 1 × Смещённый блок
+
+**DE**
+
+1. 1 × Versetzter Kreuzblock
+
+### 88 / 228
+
+![88](guide/88.webp)
+
+**EN**
+
+1. Push the cross end in first.
+
+**NB**
+
+1. Skyv kryssenden inn først.
+
+**RU**
+
+1. Вставьте крестообразный конец первым.
+
+**DE**
+
+1. Stecke das Kreuzende zuerst ein.
+
+### 89 / 228
+
+![89](guide/89.webp)
+
+**EN**
+
+1. 1 × Bent beam 3 × 7
+
+**NB**
+
+1. 1 × Vinkelbjelke 3 × 7
+
+**RU**
+
+1. 1 × Изогнутая балка 3 × 7
+
+**DE**
+
+1. 1 × Winkelträger 3 × 7
+
+### 90 / 228
+
+![90](guide/90.webp)
+
+**EN**
+
+1. Push both pins in halfway.
+
+**NB**
+
+1. Skyv begge stiftene halvveis inn.
+
+**RU**
+
+1. Вставьте оба штифта наполовину.
+
+**DE**
+
+1. Stecke beide Stifte halb ein.
+
+### 91 / 228
+
+![91](guide/91.webp)
+
+**EN**
+
+1. 1 × Beam 7L
+
+**NB**
+
+1. 1 × Bjelke 7L
+
+**RU**
+
+1. 1 × Балка 7L
+
+**DE**
+
+1. 1 × Träger 7L
+
+### 92 / 228
+
+![92](guide/92.webp)
+
+**EN**
+
+1. Push both pins in halfway.
+
+**NB**
+
+1. Skyv begge stiftene halvveis inn.
+
+**RU**
+
+1. Вставьте оба штифта наполовину.
+
+**DE**
+
+1. Stecke beide Stifte halb ein.
+
+### 93 / 228
+
+![93](guide/93.webp)
+
+**EN**
+
+1. Start a separate rail with the 9-hole beam.
+
+**NB**
+
+1. Begynn på en løs skinne med bjelken med 9 hull.
+
+**RU**
+
+1. Соберите направляющую отдельно. Начните с балки с 9 отверстиями.
+
+**DE**
+
+1. Beginne eine separate Schiene mit dem 9er-Balken.
+
+### 94 / 228
+
+![94](guide/94.webp)
+
+**EN**
+
+1. Push the pin in halfway.
+
+**NB**
+
+1. Skyv stiften halvveis inn.
+
+**RU**
+
+1. Вставьте штифт наполовину.
+
+**DE**
+
+1. Stecke den Stift halb ein.
+
+### 95 / 228
+
+![95](guide/95.webp)
+
+**EN**
+
+1. 1 × Beam 2L
+
+**NB**
+
+1. 1 × Bjelke 2L
+
+**RU**
+
+1. 1 × Балка 2L
+
+**DE**
+
+1. 1 × Träger 2L
+
+### 96 / 228
+
+![96](guide/96.webp)
+
+**EN**
+
+1. Press the long rail onto both upright pins.
+
+**NB**
+
+1. Trykk den lange skinnen ned på begge stiftene.
+
+**RU**
+
+1. Установите длинную направляющую на оба вертикальных штифта.
+
+**DE**
+
+1. Drücke die lange Schiene auf beide senkrechten Stifte.
+
+### 97 / 228
+
+![97](guide/97.webp)
+
+**EN**
+
+1. Push the long end in first.
+
+**NB**
+
+1. Skyv den lange enden inn først.
+
+**RU**
+
+1. Вставьте длинный конец первым.
+
+**DE**
+
+1. Stecke das lange Ende zuerst ein.
+
+### 98 / 228
+
+![98](guide/98.webp)
+
+**EN**
+
+1. 1 × Beam 5L
+
+**NB**
+
+1. 1 × Bjelke 5L
+
+**RU**
+
+1. 1 × Балка 5L
+
+**DE**
+
+1. 1 × Träger 5L
+
+### 99 / 228
+
+![99](guide/99.webp)
+
+**EN**
+
+1. Push both pins in halfway.
+
+**NB**
+
+1. Skyv begge stiftene halvveis inn.
+
+**RU**
+
+1. Вставьте оба штифта наполовину.
+
+**DE**
+
+1. Stecke beide Stifte halb ein.
+
+### 100 / 228
+
+![100](guide/100.webp)
+
+**EN**
+
+1. 1 × Offset cross block
+
+**NB**
+
+1. 1 × Forskjøvet krysskobling
+
+**RU**
+
+1. 1 × Смещённый блок
+
+**DE**
+
+1. 1 × Versetzter Kreuzblock
+
+### 101 / 228
+
+![101](guide/101.webp)
+
+**EN**
+
+1. Push the cross end in first.
+
+**NB**
+
+1. Skyv kryssenden inn først.
+
+**RU**
+
+1. Вставьте крестообразный конец первым.
+
+**DE**
+
+1. Stecke das Kreuzende zuerst ein.
+
+### 102 / 228
+
+![102](guide/102.webp)
+
+**EN**
+
+1. 1 × Cross block, two axle holes
+
+**NB**
+
+1. 1 × Krysskobling med to akselhull
+
+**RU**
+
+1. 1 × Блок с двумя отверстиями для осей
+
+**DE**
+
+1. 1 × Kreuzblock mit zwei Achslöchern
+
+### 103 / 228
+
+![103](guide/103.webp)
+
+**EN**
+
+1. Push the cross end in first.
+
+**NB**
+
+1. Skyv kryssenden inn først.
+
+**RU**
+
+1. Вставьте крестообразный конец первым.
+
+**DE**
+
+1. Stecke das Kreuzende zuerst ein.
+
+### 104 / 228
+
+![104](guide/104.webp)
+
+**EN**
+
+1. 1 × Beam 7L
+
+**NB**
+
+1. 1 × Bjelke 7L
+
+**RU**
+
+1. 1 × Балка 7L
+
+**DE**
+
+1. 1 × Träger 7L
+
+### 105 / 228
+
+![105](guide/105.webp)
+
+**EN**
+
+1. Push both pins in halfway.
+
+**NB**
+
+1. Skyv begge stiftene halvveis inn.
+
+**RU**
+
+1. Вставьте оба штифта наполовину.
+
+**DE**
+
+1. Stecke beide Stifte halb ein.
+
+### 106 / 228
+
+![106](guide/106.webp)
+
+**EN**
+
+1. 1 × Beam 7L
+
+**NB**
+
+1. 1 × Bjelke 7L
+
+**RU**
+
+1. 1 × Балка 7L
+
+**DE**
+
+1. 1 × Träger 7L
+
+### 107 / 228
+
+![107](guide/107.webp)
+
+**EN**
+
+1. Push both pins in halfway.
+
+**NB**
+
+1. Skyv begge stiftene halvveis inn.
+
+**RU**
+
+1. Вставьте оба штифта наполовину.
+
+**DE**
+
+1. Stecke beide Stifte halb ein.
+
+### 108 / 228
+
+![108](guide/108.webp)
+
+**EN**
+
+1. Start a separate rail with the 9-hole beam.
+
+**NB**
+
+1. Begynn på en løs skinne med bjelken med 9 hull.
+
+**RU**
+
+1. Соберите направляющую отдельно. Начните с балки с 9 отверстиями.
+
+**DE**
+
+1. Beginne eine separate Schiene mit dem 9er-Balken.
+
+### 109 / 228
+
+![109](guide/109.webp)
+
+**EN**
+
+1. Push the pin in halfway.
+
+**NB**
+
+1. Skyv stiften halvveis inn.
+
+**RU**
+
+1. Вставьте штифт наполовину.
+
+**DE**
+
+1. Stecke den Stift halb ein.
+
+### 110 / 228
+
+![110](guide/110.webp)
+
+**EN**
+
+1. 1 × Beam 2L
+
+**NB**
+
+1. 1 × Bjelke 2L
+
+**RU**
+
+1. 1 × Балка 2L
+
+**DE**
+
+1. 1 × Träger 2L
+
+### 111 / 228
+
+![111](guide/111.webp)
+
+**EN**
+
+1. Press the long rail onto both upright pins.
+
+**NB**
+
+1. Trykk den lange skinnen ned på begge stiftene.
+
+**RU**
+
+1. Установите длинную направляющую на оба вертикальных штифта.
+
+**DE**
+
+1. Drücke die lange Schiene auf beide senkrechten Stifte.
+
+### 112 / 228
+
+![112](guide/112.webp)
+
+**EN**
+
+1. Start a separate end wall.
+
+**NB**
+
+1. Begynn på en løs endevegg.
+
+**RU**
+
+1. Соберите торцевую стенку отдельно.
+
+**DE**
+
+1. Beginne die Stirnwand separat.
+
+### 113 / 228
+
+![113](guide/113.webp)
+
+**EN**
+
+1. Start underneath.
+2. Push both pins in halfway.
+
+**NB**
+
+1. Start underfra.
+2. Skyv begge stiftene halvveis inn.
+
+**RU**
+
+1. Начинайте снизу.
+2. Вставьте оба штифта наполовину.
+
+**DE**
+
+1. Beginne von unten.
+2. Stecke beide Stifte halb ein.
+
+### 114 / 228
+
+![114](guide/114.webp)
+
+**EN**
+
+1. Push both pins in halfway.
+
+**NB**
+
+1. Skyv begge stiftene halvveis inn.
+
+**RU**
+
+1. Вставьте оба штифта наполовину.
+
+**DE**
+
+1. Stecke beide Stifte halb ein.
+
+### 115 / 228
+
+![115](guide/115.webp)
+
+**EN**
+
+1. 1 × Beam 9L
+
+**NB**
+
+1. 1 × Bjelke 9L
+
+**RU**
+
+1. 1 × Балка 9L
+
+**DE**
+
+1. 1 × Träger 9L
+
+### 116 / 228
+
+![116](guide/116.webp)
+
+**EN**
+
+1. Push both pins in halfway.
+
+**NB**
+
+1. Skyv begge stiftene halvveis inn.
+
+**RU**
+
+1. Вставьте оба штифта наполовину.
+
+**DE**
+
+1. Stecke beide Stifte halb ein.
+
+### 117 / 228
+
+![117](guide/117.webp)
+
+**EN**
+
+1. 1 × Beam 9L
+
+**NB**
+
+1. 1 × Bjelke 9L
+
+**RU**
+
+1. 1 × Балка 9L
+
+**DE**
+
+1. 1 × Träger 9L
+
+### 118 / 228
+
+![118](guide/118.webp)
+
+**EN**
+
+1. Join the two units at the marked holes.
+
+**NB**
+
+1. Sett sammen de to delene ved de merkede hullene.
+
+**RU**
+
+1. Соедините узлы по отмеченным отверстиям.
+
+**DE**
+
+1. Verbinde die Baugruppen an den markierten Löchern.
+
+### 119 / 228
+
+![119](guide/119.webp)
+
+**EN**
+
+1. Start on the far side in the main picture.
+2. Push the long end in first.
+
+**NB**
+
+1. Start på baksiden i hovedbildet.
+2. Skyv den lange enden inn først.
+
+**RU**
+
+1. Начинайте с дальней стороны на основном рисунке.
+2. Вставьте длинный конец первым.
+
+**DE**
+
+1. Beginne auf der im Hauptbild abgewandten Seite.
+2. Stecke das lange Ende zuerst ein.
+
+### 120 / 228
+
+![120](guide/120.webp)
+
+**EN**
+
+1. 1 × L beam 3 × 5
+
+**NB**
+
+1. 1 × L-bjelke 3 × 5
+
+**RU**
+
+1. 1 × Г-балка 3 × 5
+
+**DE**
+
+1. 1 × L-Träger 3 × 5
+
+### 121 / 228
+
+![121](guide/121.webp)
+
+**EN**
+
+1. Build the foot separately.
+
+**NB**
+
+1. Bygg foten for seg.
+
+**RU**
+
+1. Соберите опору отдельно.
+
+**DE**
+
+1. Baue den Fuß separat.
+
+### 122 / 228
+
+![122](guide/122.webp)
+
+**EN**
+
+1. Push both pins in halfway.
+
+**NB**
+
+1. Skyv begge stiftene halvveis inn.
+
+**RU**
+
+1. Вставьте оба штифта наполовину.
+
+**DE**
+
+1. Stecke beide Stifte halb ein.
+
+### 123 / 228
+
+![123](guide/123.webp)
+
+**EN**
+
+1. Push the short end in first.
+
+**NB**
+
+1. Skyv den korte enden inn først.
+
+**RU**
+
+1. Вставьте короткий конец первым.
+
+**DE**
+
+1. Stecke das kurze Ende zuerst ein.
+
+### 124 / 228
+
+![124](guide/124.webp)
+
+**EN**
+
+1. 1 × L beam 2 × 4
+
+**NB**
+
+1. 1 × L-bjelke 2 × 4
+
+**RU**
+
+1. 1 × Г-балка 2 × 4
+
+**DE**
+
+1. 1 × L-Träger 2 × 4
+
+### 125 / 228
+
+![125](guide/125.webp)
+
+**EN**
+
+1. Push the short end in first.
+
+**NB**
+
+1. Skyv den korte enden inn først.
+
+**RU**
+
+1. Вставьте короткий конец первым.
+
+**DE**
+
+1. Stecke das kurze Ende zuerst ein.
+
+### 126 / 228
+
+![126](guide/126.webp)
+
+**EN**
+
+1. Push the pin in halfway.
+
+**NB**
+
+1. Skyv stiften halvveis inn.
+
+**RU**
+
+1. Вставьте штифт наполовину.
+
+**DE**
+
+1. Stecke den Stift halb ein.
+
+### 127 / 228
+
+![127](guide/127.webp)
+
+**EN**
+
+1. 1 × Beam 3L
+
+**NB**
+
+1. 1 × Bjelke 3L
+
+**RU**
+
+1. 1 × Балка 3L
+
+**DE**
+
+1. 1 × Träger 3L
+
+### 128 / 228
+
+![128](guide/128.webp)
+
+**EN**
+
+1. 1 × L beam 2 × 4
+
+**NB**
+
+1. 1 × L-bjelke 2 × 4
+
+**RU**
+
+1. 1 × Г-балка 2 × 4
+
+**DE**
+
+1. 1 × L-Träger 2 × 4
+
+### 129 / 228
+
+![129](guide/129.webp)
+
+**EN**
+
+1. Start on the far side in the main picture.
+2. Push both pins in halfway.
+
+**NB**
+
+1. Start på baksiden i hovedbildet.
+2. Skyv begge stiftene halvveis inn.
+
+**RU**
+
+1. Начинайте с дальней стороны на основном рисунке.
+2. Вставьте оба штифта наполовину.
+
+**DE**
+
+1. Beginne auf der im Hauptbild abgewandten Seite.
+2. Stecke beide Stifte halb ein.
+
+### 130 / 228
+
+![130](guide/130.webp)
+
+**EN**
+
+1. Press the 3-hole beam onto both pin tips.
+
+**NB**
+
+1. Trykk bjelken med 3 hull inn på begge stiftene.
+
+**RU**
+
+1. Наденьте балку с 3 отверстиями на оба штифта.
+
+**DE**
+
+1. Drücke den Balken mit 3 Löchern auf beide Stifte.
+
+### 131 / 228
+
+![131](guide/131.webp)
+
+**EN**
+
+1. Start with the red 11-hole beam.
+
+**NB**
+
+1. Start med den røde bjelken med 11 hull.
+
+**RU**
+
+1. Возьмите красную балку с 11 отверстиями.
+
+**DE**
+
+1. Beginne mit dem roten Balken mit 11 Löchern.
+
+### 132 / 228
+
+![132](guide/132.webp)
+
+**EN**
+
+1. Push the round end in first.
+
+**NB**
+
+1. Skyv den runde enden inn først.
+
+**RU**
+
+1. Вставьте круглый конец первым.
+
+**DE**
+
+1. Stecke das runde Ende zuerst ein.
+
+### 133 / 228
+
+![133](guide/133.webp)
+
+**EN**
+
+1. 1 × Connector 1
+
+**NB**
+
+1. 1 × Kobling 1
+
+**RU**
+
+1. 1 × Соединитель 1
+
+**DE**
+
+1. 1 × Verbinder 1
+
+### 134 / 228
+
+![134](guide/134.webp)
+
+**EN**
+
+1. Start on the far side in the main picture.
+2. Push the short end in first.
+
+**NB**
+
+1. Start på baksiden i hovedbildet.
+2. Skyv den korte enden inn først.
+
+**RU**
+
+1. Начинайте с дальней стороны на основном рисунке.
+2. Вставьте короткий конец первым.
+
+**DE**
+
+1. Beginne auf der im Hauptbild abgewandten Seite.
+2. Stecke das kurze Ende zuerst ein.
+
+### 135 / 228
+
+![135](guide/135.webp)
+
+**EN**
+
+1. Start on the far side in the main picture.
+2. Push the pin in halfway.
+
+**NB**
+
+1. Start på baksiden i hovedbildet.
+2. Skyv stiften halvveis inn.
+
+**RU**
+
+1. Начинайте с дальней стороны на основном рисунке.
+2. Вставьте штифт наполовину.
+
+**DE**
+
+1. Beginne auf der im Hauptbild abgewandten Seite.
+2. Stecke den Stift halb ein.
+
+### 136 / 228
+
+![136](guide/136.webp)
+
+**EN**
+
+1. 1 × Beam 3L
+
+**NB**
+
+1. 1 × Bjelke 3L
+
+**RU**
+
+1. 1 × Балка 3L
+
+**DE**
+
+1. 1 × Träger 3L
+
+### 137 / 228
+
+![137](guide/137.webp)
+
+**EN**
+
+1. Start on the far side in the main picture.
+2. Push the long end in first.
+
+**NB**
+
+1. Start på baksiden i hovedbildet.
+2. Skyv den lange enden inn først.
+
+**RU**
+
+1. Начинайте с дальней стороны на основном рисунке.
+2. Вставьте длинный конец первым.
+
+**DE**
+
+1. Beginne auf der im Hauptbild abgewandten Seite.
+2. Stecke das lange Ende zuerst ein.
+
+### 138 / 228
+
+![138](guide/138.webp)
+
+**EN**
+
+1. Join the two units at the marked holes.
+
+**NB**
+
+1. Sett sammen de to delene ved de merkede hullene.
+
+**RU**
+
+1. Соедините узлы по отмеченным отверстиям.
+
+**DE**
+
+1. Verbinde die Baugruppen an den markierten Löchern.
+
+### 139 / 228
+
+![139](guide/139.webp)
+
+**EN**
+
+1. Bring the completed floor under the motor. Seat the two black pins from the T beam in the motor housing.
+
+**NB**
+
+1. Før den ferdige bunnen under motoren. Sett de to svarte stiftene fra T-bjelken inn i motorhuset.
+
+**RU**
+
+1. Подведите готовое основание под мотор. Вставьте два чёрных штифта Т-образной балки в корпус мотора.
+
+**DE**
+
+1. Führe den fertigen Boden unter den Motor. Stecke die zwei schwarzen Stifte des T-Trägers ins Motorgehäuse.
+
+### 140 / 228
+
+![140](guide/140.webp)
+
+**EN**
+
+1. Start on the far side in the main picture.
+2. Push the long end in first.
+
+**NB**
+
+1. Start på baksiden i hovedbildet.
+2. Skyv den lange enden inn først.
+
+**RU**
+
+1. Начинайте с дальней стороны на основном рисунке.
+2. Вставьте длинный конец первым.
+
+**DE**
+
+1. Beginne auf der im Hauptbild abgewandten Seite.
+2. Stecke das lange Ende zuerst ein.
+
+### 141 / 228
+
+![141](guide/141.webp)
+
+**EN**
+
+1. 1 × L beam 3 × 5
+
+**NB**
+
+1. 1 × L-bjelke 3 × 5
+
+**RU**
+
+1. 1 × Г-балка 3 × 5
+
+**DE**
+
+1. 1 × L-Träger 3 × 5
+
+### 142 / 228
+
+![142](guide/142.webp)
+
+**EN**
+
+1. 1 × Double bend 3 × 3.8 × 7
+
+**NB**
+
+1. 1 × Dobbeltbøyd bjelke 3 × 3,8 × 7
+
+**RU**
+
+1. 1 × Дважды согнутая балка 3 × 3,8 × 7
+
+**DE**
+
+1. 1 × Doppelwinkelträger 3 × 3,8 × 7
+
+### 143 / 228
+
+![143](guide/143.webp)
+
+**EN**
+
+1. Push the pin in halfway.
+
+**NB**
+
+1. Skyv stiften halvveis inn.
+
+**RU**
+
+1. Вставьте штифт наполовину.
+
+**DE**
+
+1. Stecke den Stift halb ein.
+
+### 144 / 228
+
+![144](guide/144.webp)
+
+**EN**
+
+1. 1 × Frame 5 × 11
+
+**NB**
+
+1. 1 × Ramme 5 × 11
+
+**RU**
+
+1. 1 × Рама 5 × 11
+
+**DE**
+
+1. 1 × Rahmen 5 × 11
+
+### 145 / 228
+
+![145](guide/145.webp)
+
+**EN**
+
+1. Start on the far side in the main picture.
+2. Push both pins in halfway.
+
+**NB**
+
+1. Start på baksiden i hovedbildet.
+2. Skyv begge stiftene halvveis inn.
+
+**RU**
+
+1. Начинайте с дальней стороны на основном рисунке.
+2. Вставьте оба штифта наполовину.
+
+**DE**
+
+1. Beginne auf der im Hauptbild abgewandten Seite.
+2. Stecke beide Stifte halb ein.
+
+### 146 / 228
+
+![146](guide/146.webp)
+
+**EN**
+
+1. Stand the long arm up at the outer edge of the frame, away from the motor.
+
+**NB**
+
+1. Sett den lange armen opp langs ytterkanten av rammen, vekk fra motoren.
+
+**RU**
+
+1. Расположите длинное плечо вертикально у внешнего края рамы, дальше от мотора.
+
+**DE**
+
+1. Richte den langen Arm am äußeren Rahmenrand nach oben, vom Motor weg.
+
+### 147 / 228
+
+![147](guide/147.webp)
+
+**EN**
+
+1. Centre the axle in the red hub.
+
+**NB**
+
+1. Midtstill akslingen i det røde navet.
+
+**RU**
+
+1. Выровняйте ось по центру красной ступицы.
+
+**DE**
+
+1. Schiebe die Achse mittig durch die rote Nabe.
+
+### 148 / 228
+
+![148](guide/148.webp)
+
+**EN**
+
+1. Face the deep recess away from the motor.
+2. Leave half a hole for the bush.
+
+**NB**
+
+1. Vend den dype fordypningen bort fra motoren.
+2. La det være et halvt hull til hylsen.
+
+**RU**
+
+1. Поверните глубокую выемку от мотора.
+2. Оставьте полделения для втулки.
+
+**DE**
+
+1. Die tiefe Mulde zeigt vom Motor weg.
+2. Lass eine halbe Lochbreite für die Buchse frei.
+
+### 149 / 228
+
+![149](guide/149.webp)
+
+**EN**
+
+1. Stretch the tyre over the rim. Seat both edges inside the lips.
+
+**NB**
+
+1. Tre dekket over felgen. Legg begge kantene innenfor felgkantene.
+
+**RU**
+
+1. Натяните шину на обод. Заправьте оба края за бортики.
+
+**DE**
+
+1. Ziehe den Reifen auf die Felge. Drücke beide Ränder hinter die Felgenkanten.
+
+### 150 / 228
+
+![150](guide/150.webp)
+
+**EN**
+
+1. Slide the half bush up to the rim.
+
+**NB**
+
+1. Skyv den halve hylsen inntil felgen.
+
+**RU**
+
+1. Сдвиньте полувтулку до обода.
+
+**DE**
+
+1. Schiebe die halbe Buchse bis zur Felge.
+
+### 151 / 228
+
+![151](guide/151.webp)
+
+**EN**
+
+1. Face the deep recess away from the motor.
+2. Leave half a hole for the bush.
+
+**NB**
+
+1. Vend den dype fordypningen bort fra motoren.
+2. La det være et halvt hull til hylsen.
+
+**RU**
+
+1. Поверните глубокую выемку от мотора.
+2. Оставьте полделения для втулки.
+
+**DE**
+
+1. Die tiefe Mulde zeigt vom Motor weg.
+2. Lass eine halbe Lochbreite für die Buchse frei.
+
+### 152 / 228
+
+![152](guide/152.webp)
+
+**EN**
+
+1. Stretch the tyre over the rim. Seat both edges inside the lips.
+
+**NB**
+
+1. Tre dekket over felgen. Legg begge kantene innenfor felgkantene.
+
+**RU**
+
+1. Натяните шину на обод. Заправьте оба края за бортики.
+
+**DE**
+
+1. Ziehe den Reifen auf die Felge. Drücke beide Ränder hinter die Felgenkanten.
+
+### 153 / 228
+
+![153](guide/153.webp)
+
+**EN**
+
+1. Check that both tyres turn freely.
+
+**NB**
+
+1. Sjekk at begge dekkene går fritt.
+
+**RU**
+
+1. Проверьте, свободно ли вращаются обе шины.
+
+**DE**
+
+1. Prüfe, ob beide Reifen frei laufen.
+
+### 154 / 228
+
+![154](guide/154.webp)
+
+**EN**
+
+1. Place the feeders with the rollers facing each other.
+
+**NB**
+
+1. Sett materne med rullene mot hverandre.
+
+**RU**
+
+1. Поставьте механизмы роликами друг к другу.
+
+**DE**
+
+1. Stelle die Einzüge mit den Rollen zueinander auf.
+
+### 155 / 228
+
+![155](guide/155.webp)
+
+**EN**
+
+1. Push both pins in halfway.
+
+**NB**
+
+1. Skyv begge stiftene halvveis inn.
+
+**RU**
+
+1. Вставьте оба штифта наполовину.
+
+**DE**
+
+1. Stecke beide Stifte halb ein.
+
+### 156 / 228
+
+![156](guide/156.webp)
+
+**EN**
+
+1. 1 × Beam 13L
+
+**NB**
+
+1. 1 × Bjelke 13L
+
+**RU**
+
+1. 1 × Балка 13L
+
+**DE**
+
+1. 1 × Träger 13L
+
+### 157 / 228
+
+![157](guide/157.webp)
+
+**EN**
+
+1. Push both pins in halfway.
+
+**NB**
+
+1. Skyv begge stiftene halvveis inn.
+
+**RU**
+
+1. Вставьте оба штифта наполовину.
+
+**DE**
+
+1. Stecke beide Stifte halb ein.
+
+### 158 / 228
+
+![158](guide/158.webp)
+
+**EN**
+
+1. Push both pins in halfway.
+
+**NB**
+
+1. Skyv begge stiftene halvveis inn.
+
+**RU**
+
+1. Вставьте оба штифта наполовину.
+
+**DE**
+
+1. Stecke beide Stifte halb ein.
+
+### 159 / 228
+
+![159](guide/159.webp)
+
+**EN**
+
+1. 1 × Double bend 3 × 3.8 × 7
+
+**NB**
+
+1. 1 × Dobbeltbøyd bjelke 3 × 3,8 × 7
+
+**RU**
+
+1. 1 × Дважды согнутая балка 3 × 3,8 × 7
+
+**DE**
+
+1. 1 × Doppelwinkelträger 3 × 3,8 × 7
+
+### 160 / 228
+
+![160](guide/160.webp)
+
+**EN**
+
+1. 1 × Double bend 3 × 3.8 × 7
+
+**NB**
+
+1. 1 × Dobbeltbøyd bjelke 3 × 3,8 × 7
+
+**RU**
+
+1. 1 × Дважды согнутая балка 3 × 3,8 × 7
+
+**DE**
+
+1. 1 × Doppelwinkelträger 3 × 3,8 × 7
+
+### 161 / 228
+
+![161](guide/161.webp)
+
+**EN**
+
+1. Push both pins in halfway.
+
+**NB**
+
+1. Skyv begge stiftene halvveis inn.
+
+**RU**
+
+1. Вставьте оба штифта наполовину.
+
+**DE**
+
+1. Stecke beide Stifte halb ein.
+
+### 162 / 228
+
+![162](guide/162.webp)
+
+**EN**
+
+1. Push the 5L axle through the bent beam only.
+2. Leave four holes sticking out towards you.
+
+**NB**
+
+1. Skyv 5L-akslingen bare gjennom den bøyde bjelken.
+2. La fire hull stikke ut mot deg.
+
+**RU**
+
+1. Проденьте ось 5L только через изогнутую балку.
+2. Оставьте с вашей стороны конец длиной в четыре отверстия.
+
+**DE**
+
+1. Schiebe die 5L-Achse nur durch den gebogenen Balken.
+2. Lass vier Lochbreiten zu dir hin herausragen.
+
+### 163 / 228
+
+![163](guide/163.webp)
+
+**EN**
+
+1. Push the 5L axle through the bent beam only.
+2. Leave four holes sticking out towards you.
+
+**NB**
+
+1. Skyv 5L-akslingen bare gjennom den bøyde bjelken.
+2. La fire hull stikke ut mot deg.
+
+**RU**
+
+1. Проденьте ось 5L только через изогнутую балку.
+2. Оставьте с вашей стороны конец длиной в четыре отверстия.
+
+**DE**
+
+1. Schiebe die 5L-Achse nur durch den gebogenen Balken.
+2. Lass vier Lochbreiten zu dir hin herausragen.
+
+### 164 / 228
+
+![164](guide/164.webp)
+
+**EN**
+
+1. 1 × Beam 15L
+
+**NB**
+
+1. 1 × Bjelke 15L
+
+**RU**
+
+1. 1 × Балка 15L
+
+**DE**
+
+1. 1 × Träger 15L
+
+### 165 / 228
+
+![165](guide/165.webp)
+
+**EN**
+
+1. Push the pin in halfway.
+
+**NB**
+
+1. Skyv stiften halvveis inn.
+
+**RU**
+
+1. Вставьте штифт наполовину.
+
+**DE**
+
+1. Stecke den Stift halb ein.
+
+### 166 / 228
+
+![166](guide/166.webp)
+
+**EN**
+
+1. 1 × Double bend 3 × 3.8 × 7
+
+**NB**
+
+1. 1 × Dobbeltbøyd bjelke 3 × 3,8 × 7
+
+**RU**
+
+1. 1 × Дважды согнутая балка 3 × 3,8 × 7
+
+**DE**
+
+1. 1 × Doppelwinkelträger 3 × 3,8 × 7
+
+### 167 / 228
+
+![167](guide/167.webp)
+
+**EN**
+
+1. Push the pin in halfway.
+
+**NB**
+
+1. Skyv stiften halvveis inn.
+
+**RU**
+
+1. Вставьте штифт наполовину.
+
+**DE**
+
+1. Stecke den Stift halb ein.
+
+### 168 / 228
+
+![168](guide/168.webp)
+
+**EN**
+
+1. 1 × Double bend 3 × 3.8 × 7
+
+**NB**
+
+1. 1 × Dobbeltbøyd bjelke 3 × 3,8 × 7
+
+**RU**
+
+1. 1 × Дважды согнутая балка 3 × 3,8 × 7
+
+**DE**
+
+1. 1 × Doppelwinkelträger 3 × 3,8 × 7
+
+### 169 / 228
+
+![169](guide/169.webp)
+
+**EN**
+
+1. Push both pins in halfway.
+
+**NB**
+
+1. Skyv begge stiftene halvveis inn.
+
+**RU**
+
+1. Вставьте оба штифта наполовину.
+
+**DE**
+
+1. Stecke beide Stifte halb ein.
+
+### 170 / 228
+
+![170](guide/170.webp)
+
+**EN**
+
+1. 1 × Beam 13L
+
+**NB**
+
+1. 1 × Bjelke 13L
+
+**RU**
+
+1. 1 × Балка 13L
+
+**DE**
+
+1. 1 × Träger 13L
+
+### 171 / 228
+
+![171](guide/171.webp)
+
+**EN**
+
+1. Push both pins in halfway.
+
+**NB**
+
+1. Skyv begge stiftene halvveis inn.
+
+**RU**
+
+1. Вставьте оба штифта наполовину.
+
+**DE**
+
+1. Stecke beide Stifte halb ein.
+
+### 172 / 228
+
+![172](guide/172.webp)
+
+**EN**
+
+1. 1 × Double bend 3 × 3.8 × 7
+
+**NB**
+
+1. 1 × Dobbeltbøyd bjelke 3 × 3,8 × 7
+
+**RU**
+
+1. 1 × Дважды согнутая балка 3 × 3,8 × 7
+
+**DE**
+
+1. 1 × Doppelwinkelträger 3 × 3,8 × 7
+
+### 173 / 228
+
+![173](guide/173.webp)
+
+**EN**
+
+1. Push both pins in halfway.
+
+**NB**
+
+1. Skyv begge stiftene halvveis inn.
+
+**RU**
+
+1. Вставьте оба штифта наполовину.
+
+**DE**
+
+1. Stecke beide Stifte halb ein.
+
+### 174 / 228
+
+![174](guide/174.webp)
+
+**EN**
+
+1. 1 × T beam 3 × 3
+
+**NB**
+
+1. 1 × T-bjelke 3 × 3
+
+**RU**
+
+1. 1 × Т-балка 3 × 3
+
+**DE**
+
+1. 1 × T-Träger 3 × 3
+
+### 175 / 228
+
+![175](guide/175.webp)
+
+**EN**
+
+1. 1 × Double bend 3 × 3.8 × 7
+
+**NB**
+
+1. 1 × Dobbeltbøyd bjelke 3 × 3,8 × 7
+
+**RU**
+
+1. 1 × Дважды согнутая балка 3 × 3,8 × 7
+
+**DE**
+
+1. 1 × Doppelwinkelträger 3 × 3,8 × 7
+
+### 176 / 228
+
+![176](guide/176.webp)
+
+**EN**
+
+1. Push both pins in halfway.
+
+**NB**
+
+1. Skyv begge stiftene halvveis inn.
+
+**RU**
+
+1. Вставьте оба штифта наполовину.
+
+**DE**
+
+1. Stecke beide Stifte halb ein.
+
+### 177 / 228
+
+![177](guide/177.webp)
+
+**EN**
+
+1. 1 × T beam 3 × 3
+
+**NB**
+
+1. 1 × T-bjelke 3 × 3
+
+**RU**
+
+1. 1 × Т-балка 3 × 3
+
+**DE**
+
+1. 1 × T-Träger 3 × 3
+
+### 178 / 228
+
+![178](guide/178.webp)
+
+**EN**
+
+1. Push the red bush up from below into the gap between the two tyres.
+2. Hold it between the two bent beams for step 179.
+
+**NB**
+
+1. Skyv den røde hylsen opp nedenfra i åpningen mellom de to dekkene.
+2. Hold den mellom de to bøyde bjelkene til trinn 179.
+
+**RU**
+
+1. Снизу вставьте красную втулку в зазор между двумя шинами.
+2. Удерживайте её между двумя изогнутыми балками на шаге 179.
+
+**DE**
+
+1. Schiebe die rote Buchse von unten in die Lücke zwischen den beiden Reifen.
+2. Halte sie für Schritt 179 zwischen den beiden gebogenen Trägern.
+
+### 179 / 228
+
+![179](guide/179.webp)
+
+**EN**
+
+1. Slide the 7L axle through the supports and bush.
+
+**NB**
+
+1. Skyv 7L-akslingen gjennom støttene og hylsen.
+
+**RU**
+
+1. Проденьте ось 7L через опоры и втулку.
+
+**DE**
+
+1. Schiebe die 7L-Achse durch die Stützen und die Buchse.
+
+### 180 / 228
+
+![180](guide/180.webp)
+
+**EN**
+
+1. Push the round end in first.
+
+**NB**
+
+1. Skyv den runde enden inn først.
+
+**RU**
+
+1. Вставьте круглый конец первым.
+
+**DE**
+
+1. Stecke das runde Ende zuerst ein.
+
+### 181 / 228
+
+![181](guide/181.webp)
+
+**EN**
+
+1. Push the pin in halfway.
+
+**NB**
+
+1. Skyv stiften halvveis inn.
+
+**RU**
+
+1. Вставьте штифт наполовину.
+
+**DE**
+
+1. Stecke den Stift halb ein.
+
+### 182 / 228
+
+![182](guide/182.webp)
+
+**EN**
+
+1. 1 × Touch sensor
+
+**NB**
+
+1. 1 × Trykksensor
+
+**RU**
+
+1. 1 × Датчик касания
+
+**DE**
+
+1. 1 × Berührungssensor
+
+### 183 / 228
+
+![183](guide/183.webp)
+
+**EN**
+
+1. Push the red bush up from below into the gap between the two tyres.
+2. Hold it between the two bent beams for step 184.
+
+**NB**
+
+1. Skyv den røde hylsen opp nedenfra i åpningen mellom de to dekkene.
+2. Hold den mellom de to bøyde bjelkene til trinn 184.
+
+**RU**
+
+1. Снизу вставьте красную втулку в зазор между двумя шинами.
+2. Удерживайте её между двумя изогнутыми балками на шаге 184.
+
+**DE**
+
+1. Schiebe die rote Buchse von unten in die Lücke zwischen den beiden Reifen.
+2. Halte sie für Schritt 184 zwischen den beiden gebogenen Trägern.
+
+### 184 / 228
+
+![184](guide/184.webp)
+
+**EN**
+
+1. Insert the axle through the upper sensor hole first.
+
+**NB**
+
+1. Før akslingen først gjennom det øvre sensorhullet.
+
+**RU**
+
+1. Сначала проденьте ось через верхнее отверстие датчика.
+
+**DE**
+
+1. Führe die Achse zuerst durch das obere Sensorloch.
+
+### 185 / 228
+
+![185](guide/185.webp)
+
+**EN**
+
+1. Push the cross end in first.
+
+**NB**
+
+1. Skyv kryssenden inn først.
+
+**RU**
+
+1. Вставьте крестообразный конец первым.
+
+**DE**
+
+1. Stecke das Kreuzende zuerst ein.
+
+### 186 / 228
+
+![186](guide/186.webp)
+
+**EN**
+
+1. Push both pins in halfway.
+
+**NB**
+
+1. Skyv begge stiftene halvveis inn.
+
+**RU**
+
+1. Вставьте оба штифта наполовину.
+
+**DE**
+
+1. Stecke beide Stifte halb ein.
+
+### 187 / 228
+
+![187](guide/187.webp)
+
+**EN**
+
+1. 1 × Beam 11L
+
+**NB**
+
+1. 1 × Bjelke 11L
+
+**RU**
+
+1. 1 × Балка 11L
+
+**DE**
+
+1. 1 × Träger 11L
+
+### 188 / 228
+
+![188](guide/188.webp)
+
+**EN**
+
+1. Push both pins in halfway.
+
+**NB**
+
+1. Skyv begge stiftene halvveis inn.
+
+**RU**
+
+1. Вставьте оба штифта наполовину.
+
+**DE**
+
+1. Stecke beide Stifte halb ein.
+
+### 189 / 228
+
+![189](guide/189.webp)
+
+**EN**
+
+1. Push the pin in halfway.
+
+**NB**
+
+1. Skyv stiften halvveis inn.
+
+**RU**
+
+1. Вставьте штифт наполовину.
+
+**DE**
+
+1. Stecke den Stift halb ein.
+
+### 190 / 228
+
+![190](guide/190.webp)
+
+**EN**
+
+1. Tip the model to see the two open frames from below.
+2. Lift the beam into the frames from underneath.
+3. Slide it one hole onto the three pins, using holes 1, 8 and 15.
+
+**NB**
+
+1. Vipp modellen så du ser de to åpne rammene nedenfra.
+2. Løft bjelken inn i rammene nedenfra.
+3. Skyv den ett hull inn på de tre stiftene gjennom hull 1, 8 og 15.
+
+**RU**
+
+1. Наклоните модель, чтобы увидеть обе открытые рамы снизу.
+2. Подведите балку снизу и поднимите её внутрь рам.
+3. Сдвиньте её на одно отверстие, надев на три штифта отверстиями 1, 8 и 15.
+
+**DE**
+
+1. Kippe das Modell so, dass du beide offenen Rahmen von unten siehst.
+2. Hebe den Träger von unten in die Rahmen.
+3. Schiebe den Träger mit den Löchern 1, 8 und 15 um eine Lochbreite auf die drei Stifte.
+
+### 191 / 228
+
+![191](guide/191.webp)
+
+**EN**
+
+1. Push both pins in halfway.
+
+**NB**
+
+1. Skyv begge stiftene halvveis inn.
+
+**RU**
+
+1. Вставьте оба штифта наполовину.
+
+**DE**
+
+1. Stecke beide Stifte halb ein.
+
+### 192 / 228
+
+![192](guide/192.webp)
+
+**EN**
+
+1. Push both pins in halfway.
+
+**NB**
+
+1. Skyv begge stiftene halvveis inn.
+
+**RU**
+
+1. Вставьте оба штифта наполовину.
+
+**DE**
+
+1. Stecke beide Stifte halb ein.
+
+### 193 / 228
+
+![193](guide/193.webp)
+
+**EN**
+
+1. 1 × Beam 3L
+
+**NB**
+
+1. 1 × Bjelke 3L
+
+**RU**
+
+1. 1 × Балка 3L
+
+**DE**
+
+1. 1 × Träger 3L
+
+### 194 / 228
+
+![194](guide/194.webp)
+
+**EN**
+
+1. 1 × Beam 3L
+
+**NB**
+
+1. 1 × Bjelke 3L
+
+**RU**
+
+1. 1 × Балка 3L
+
+**DE**
+
+1. 1 × Träger 3L
+
+### 195 / 228
+
+![195](guide/195.webp)
+
+**EN**
+
+1. Lower this beam into the gap.
+2. Hold it through step 196.
+3. The red pins in step 197 will hold it.
+
+**NB**
+
+1. Senk bjelken ned i åpningen.
+2. Hold den fast gjennom trinn 196.
+3. De røde stiftene i trinn 197 holder den på plass.
+
+**RU**
+
+1. Опустите балку в зазор.
+2. Продолжайте держать её на шаге 196.
+3. Красные штифты на шаге 197 её закрепят.
+
+**DE**
+
+1. Senke den Balken in die Lücke.
+2. Halte ihn auch in Schritt 196 fest.
+3. Die roten Stifte in Schritt 197 halten ihn fest.
+
+### 196 / 228
+
+![196](guide/196.webp)
+
+**EN**
+
+1. Push both pins in halfway.
+
+**NB**
+
+1. Skyv begge stiftene halvveis inn.
+
+**RU**
+
+1. Вставьте оба штифта наполовину.
+
+**DE**
+
+1. Stecke beide Stifte halb ein.
+
+### 197 / 228
+
+![197](guide/197.webp)
+
+**EN**
+
+1. Keep the red collar on the side shown.
+
+**NB**
+
+1. Hold den røde kragen på siden som er vist.
+
+**RU**
+
+1. Оставьте красную втулку с показанной стороны.
+
+**DE**
+
+1. Lass die rote Buchse auf der gezeigten Seite.
+
+### 198 / 228
+
+![198](guide/198.webp)
+
+**EN**
+
+1. Keep the red collar on the side shown.
+
+**NB**
+
+1. Hold den røde kragen på siden som er vist.
+
+**RU**
+
+1. Оставьте красную втулку с показанной стороны.
+
+**DE**
+
+1. Lass die rote Buchse auf der gezeigten Seite.
+
+### 199 / 228
+
+![199](guide/199.webp)
+
+**EN**
+
+1. Keep the red collar on the side shown.
+
+**NB**
+
+1. Hold den røde kragen på siden som er vist.
+
+**RU**
+
+1. Оставьте красную втулку с показанной стороны.
+
+**DE**
+
+1. Lass die rote Buchse auf der gezeigten Seite.
+
+### 200 / 228
+
+![200](guide/200.webp)
+
+**EN**
+
+1. Keep the red collar on the side shown.
+
+**NB**
+
+1. Hold den røde kragen på siden som er vist.
+
+**RU**
+
+1. Оставьте красную втулку с показанной стороны.
+
+**DE**
+
+1. Lass die rote Buchse auf der gezeigten Seite.
+
+### 201 / 228
+
+![201](guide/201.webp)
+
+**EN**
+
+1. 1 × Cross block 1 × 2
+
+**NB**
+
+1. 1 × Krysskobling 1 × 2
+
+**RU**
+
+1. 1 × Блок 1 × 2
+
+**DE**
+
+1. 1 × Kreuzblock 1 × 2
+
+### 202 / 228
+
+![202](guide/202.webp)
+
+**EN**
+
+1. Start from above.
+2. Push the cross end in first.
+
+**NB**
+
+1. Start ovenfra.
+2. Skyv kryssenden inn først.
+
+**RU**
+
+1. Начинайте сверху.
+2. Вставьте крестообразный конец первым.
+
+**DE**
+
+1. Beginne von oben.
+2. Stecke das Kreuzende zuerst ein.
+
+### 203 / 228
+
+![203](guide/203.webp)
+
+**EN**
+
+1. 1 × Cross block 1 × 2
+
+**NB**
+
+1. 1 × Krysskobling 1 × 2
+
+**RU**
+
+1. 1 × Блок 1 × 2
+
+**DE**
+
+1. 1 × Kreuzblock 1 × 2
+
+### 204 / 228
+
+![204](guide/204.webp)
+
+**EN**
+
+1. Start from above.
+2. Push the cross end in first.
+
+**NB**
+
+1. Start ovenfra.
+2. Skyv kryssenden inn først.
+
+**RU**
+
+1. Начинайте сверху.
+2. Вставьте крестообразный конец первым.
+
+**DE**
+
+1. Beginne von oben.
+2. Stecke das Kreuzende zuerst ein.
+
+### 205 / 228
+
+![205](guide/205.webp)
+
+**EN**
+
+1. 1 × Beam 15L
+
+**NB**
+
+1. 1 × Bjelke 15L
+
+**RU**
+
+1. 1 × Балка 15L
+
+**DE**
+
+1. 1 × Träger 15L
+
+### 206 / 228
+
+![206](guide/206.webp)
+
+**EN**
+
+1. Push both pins in halfway.
+
+**NB**
+
+1. Skyv begge stiftene halvveis inn.
+
+**RU**
+
+1. Вставьте оба штифта наполовину.
+
+**DE**
+
+1. Stecke beide Stifte halb ein.
+
+### 207 / 228
+
+![207](guide/207.webp)
+
+**EN**
+
+1. Build the cradle separately.
+
+**NB**
+
+1. Bygg holderen for seg.
+
+**RU**
+
+1. Соберите держатель отдельно.
+
+**DE**
+
+1. Baue den Halter separat.
+
+### 208 / 228
+
+![208](guide/208.webp)
+
+**EN**
+
+1. Start underneath.
+2. Push the round end in first.
+
+**NB**
+
+1. Start underfra.
+2. Skyv den runde enden inn først.
+
+**RU**
+
+1. Начинайте снизу.
+2. Вставьте круглый конец первым.
+
+**DE**
+
+1. Beginne von unten.
+2. Stecke das runde Ende zuerst ein.
+
+### 209 / 228
+
+![209](guide/209.webp)
+
+**EN**
+
+1. Start underneath.
+2. Push the round end in first.
+
+**NB**
+
+1. Start underfra.
+2. Skyv den runde enden inn først.
+
+**RU**
+
+1. Начинайте снизу.
+2. Вставьте круглый конец первым.
+
+**DE**
+
+1. Beginne von unten.
+2. Stecke das runde Ende zuerst ein.
+
+### 210 / 228
+
+![210](guide/210.webp)
+
+**EN**
+
+1. Start underneath.
+2. Push the round end in first.
+
+**NB**
+
+1. Start underfra.
+2. Skyv den runde enden inn først.
+
+**RU**
+
+1. Начинайте снизу.
+2. Вставьте круглый конец первым.
+
+**DE**
+
+1. Beginne von unten.
+2. Stecke das runde Ende zuerst ein.
+
+### 211 / 228
+
+![211](guide/211.webp)
+
+**EN**
+
+1. 1 × Cross block, two axle holes
+
+**NB**
+
+1. 1 × Krysskobling med to akselhull
+
+**RU**
+
+1. 1 × Блок с двумя отверстиями для осей
+
+**DE**
+
+1. 1 × Kreuzblock mit zwei Achslöchern
+
+### 212 / 228
+
+![212](guide/212.webp)
+
+**EN**
+
+1. 1 × Cross block, two axle holes
+
+**NB**
+
+1. 1 × Krysskobling med to akselhull
+
+**RU**
+
+1. 1 × Блок с двумя отверстиями для осей
+
+**DE**
+
+1. 1 × Kreuzblock mit zwei Achslöchern
+
+### 213 / 228
+
+![213](guide/213.webp)
+
+**EN**
+
+1. 1 × Cross block, two axle holes
+
+**NB**
+
+1. 1 × Krysskobling med to akselhull
+
+**RU**
+
+1. 1 × Блок с двумя отверстиями для осей
+
+**DE**
+
+1. 1 × Kreuzblock mit zwei Achslöchern
+
+### 214 / 228
+
+![214](guide/214.webp)
+
+**EN**
+
+1. Push both pins in halfway.
+
+**NB**
+
+1. Skyv begge stiftene halvveis inn.
+
+**RU**
+
+1. Вставьте оба штифта наполовину.
+
+**DE**
+
+1. Stecke beide Stifte halb ein.
+
+### 215 / 228
+
+![215](guide/215.webp)
+
+**EN**
+
+1. Fit the rechargeable pack or six AA cells first.
+
+**NB**
+
+1. Sett først inn den oppladbare batteripakken eller seks AA-batterier.
+
+**RU**
+
+1. Сначала установите аккумулятор или шесть батареек AA.
+
+**DE**
+
+1. Setze zuerst den Akku oder sechs AA-Batterien ein.
+
+### 216 / 228
+
+![216](guide/216.webp)
+
+**EN**
+
+1. Both pins go into the EV3 case only.
+
+**NB**
+
+1. Begge stiftene skal bare inn i EV3-huset.
+
+**RU**
+
+1. Оба штифта вставьте только в корпус EV3.
+
+**DE**
+
+1. Beide Stifte kommen nur ins EV3-Gehäuse.
+
+### 217 / 228
+
+![217](guide/217.webp)
+
+**EN**
+
+1. Lower the EV3 and its rail onto the two pins on the tray.
+
+**NB**
+
+1. Senk EV3 og skinnen ned på de to stiftene på brettet.
+
+**RU**
+
+1. Опустите EV3 с направляющей на два штифта лотка.
+
+**DE**
+
+1. Senke den EV3 mit der Schiene auf die zwei Stifte der Ablage.
+
+### 218 / 228
+
+![218](guide/218.webp)
+
+**EN**
+
+1. 25 cm · Left feeder → A
+
+**NB**
+
+1. 25 cm · Venstre mater → A
+
+**RU**
+
+1. 25 cm · Левый механизм подачи → A
+
+**DE**
+
+1. 25 cm · Linker Einzug → A
+
+### 219 / 228
+
+![219](guide/219.webp)
+
+**EN**
+
+1. 50 cm · Right feeder → D
+
+**NB**
+
+1. 50 cm · Høyre mater → D
+
+**RU**
+
+1. 50 cm · Правый механизм подачи → D
+
+**DE**
+
+1. 50 cm · Rechter Einzug → D
+
+### 220 / 228
+
+![220](guide/220.webp)
+
+**EN**
+
+1. 35 cm · Touch sensor → 4
+2. Tip the frame to reach the socket.
+
+**NB**
+
+1. 35 cm · Trykksensor → 4
+2. Vipp rammen for å nå kontakten.
+
+**RU**
+
+1. 35 cm · Датчик касания → 4
+2. Наклоните раму, чтобы добраться до разъёма.
+
+**DE**
+
+1. 35 cm · Berührungssensor → 4
+2. Kippe den Rahmen, damit du die Buchse erreichst.
+
+## Change the batteries · Bytt batterier · Замена батареек · Batterien wechseln
+
+### 221 / 228
+
+![221](guide/221.webp)
+
+**EN**
+
+1. Press the catches. Remove both ends of cable 4.
+
+**NB**
+
+1. Trykk inn låsene. Ta ut begge ender av kabel 4.
+
+**RU**
+
+1. Прижмите защёлки. Отсоедините оба конца кабеля 4.
+
+**DE**
+
+1. Drücke die Rastnasen. Löse beide Enden von Kabel 4.
+
+### 222 / 228
+
+![222](guide/222.webp)
+
+**EN**
+
+1. Press the catches. Remove both ends of cable D.
+
+**NB**
+
+1. Trykk inn låsene. Ta ut begge ender av kabel D.
+
+**RU**
+
+1. Прижмите защёлки. Отсоедините оба конца кабеля D.
+
+**DE**
+
+1. Drücke die Rastnasen. Löse beide Enden von Kabel D.
+
+### 223 / 228
+
+![223](guide/223.webp)
+
+**EN**
+
+1. Press the catches. Remove both ends of cable A.
+
+**NB**
+
+1. Trykk inn låsene. Ta ut begge ender av kabel A.
+
+**RU**
+
+1. Прижмите защёлки. Отсоедините оба конца кабеля A.
+
+**DE**
+
+1. Drücke die Rastnasen. Löse beide Enden von Kabel A.
+
+### 224 / 228
+
+![224](guide/224.webp)
+
+**EN**
+
+1. Hold the two rails.
+2. Lift the EV3 off all four pins.
+3. Leave both speaker pins in the EV3, even when hidden in the next pictures.
+
+**NB**
+
+1. Hold begge skinnene.
+2. Løft EV3 av alle fire stiftene.
+3. La de to stiftene ved høyttaleren stå i EV3 selv om de ikke vises på de neste bildene.
+
+**RU**
+
+1. Держите обе направляющие.
+2. Снимите EV3 с четырёх штифтов.
+3. Оставьте в EV3 оба штифта у динамика. На следующих рисунках они скрыты.
+
+**DE**
+
+1. Halte beide Schienen fest.
+2. Hebe den EV3 von den vier Stiften ab.
+3. Lass die beiden Stifte am Lautsprecher im EV3, auch wenn die nächsten Bilder sie ausblenden.
+
+### 225 / 228
+
+![225](guide/225.webp)
+
+**EN**
+
+1. Squeeze both tabs.
+2. Lift off the AA lid.
+
+**NB**
+
+1. Klem inn begge låsene.
+2. Løft av AA-lokket.
+
+**RU**
+
+1. Сожмите обе защёлки.
+2. Снимите крышку отсека AA.
+
+**DE**
+
+1. Drücke beide Laschen zusammen.
+2. Hebe den Batteriedeckel ab.
+
+### 226 / 228
+
+![226](guide/226.webp)
+
+**EN**
+
+1. Take out all six cells.
+
+**NB**
+
+1. Ta ut alle seks batteriene.
+
+**RU**
+
+1. Выньте все шесть батареек.
+
+**DE**
+
+1. Nimm alle sechs Batterien heraus.
+
+### 227 / 228
+
+![227](guide/227.webp)
+
+**EN**
+
+1. Match the + and − ends as shown.
+
+**NB**
+
+1. Snu + og − som vist.
+
+**RU**
+
+1. Совместите полюса + и − по рисунку.
+
+**DE**
+
+1. Achte auf + und − wie im Bild.
+
+### 228 / 228
+
+![228](guide/228.webp)
+
+**EN**
+
+1. Clip the lid shut.
+2. Put everything back in reverse order.
+
+**NB**
+
+1. Klikk lokket på plass.
+2. Sett alt tilbake i omvendt rekkefølge.
+
+**RU**
+
+1. Защёлкните крышку.
+2. Соберите всё в обратном порядке.
+
+**DE**
+
+1. Raste den Deckel ein.
+2. Baue alles in umgekehrter Reihenfolge zusammen.

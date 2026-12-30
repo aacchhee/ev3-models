@@ -1,0 +1,162 @@
+[
+  {
+    "op": "start",
+    "args": [],
+    "body": [
+      {
+        "op": "wait_button",
+        "args": [
+          "center",
+          "pressed"
+        ]
+      },
+      {
+        "op": "set",
+        "args": [
+          "held",
+          false
+        ]
+      },
+      {
+        "op": "repeat",
+        "args": [
+          2
+        ],
+        "body": [
+          {
+            "op": "set",
+            "args": [
+              "down",
+              {
+                "op": "pressed",
+                "args": [
+                  4,
+                  "pressed"
+                ]
+              }
+            ]
+          },
+          {
+            "op": "if",
+            "args": [
+              {
+                "op": "or",
+                "args": [
+                  {
+                    "op": "variable",
+                    "args": [
+                      "held"
+                    ]
+                  },
+                  {
+                    "op": "not",
+                    "args": [
+                      {
+                        "op": "variable",
+                        "args": [
+                          "down"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "body": [
+              {
+                "op": "motor_at",
+                "args": [
+                  "A",
+                  245,
+                  "degrees",
+                  -15
+                ]
+              }
+            ]
+          },
+          {
+            "op": "set",
+            "args": [
+              "held",
+              {
+                "op": "variable",
+                "args": [
+                  "down"
+                ]
+              }
+            ]
+          },
+          {
+            "op": "set",
+            "args": [
+              "down",
+              {
+                "op": "pressed",
+                "args": [
+                  4,
+                  "pressed"
+                ]
+              }
+            ]
+          },
+          {
+            "op": "if",
+            "args": [
+              {
+                "op": "or",
+                "args": [
+                  {
+                    "op": "variable",
+                    "args": [
+                      "held"
+                    ]
+                  },
+                  {
+                    "op": "not",
+                    "args": [
+                      {
+                        "op": "variable",
+                        "args": [
+                          "down"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "body": [
+              {
+                "op": "motor_at",
+                "args": [
+                  "D",
+                  245,
+                  "degrees",
+                  -15
+                ]
+              }
+            ]
+          },
+          {
+            "op": "set",
+            "args": [
+              "held",
+              {
+                "op": "variable",
+                "args": [
+                  "down"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "op": "motor_stop",
+        "args": [
+          "AD"
+        ]
+      }
+    ]
+  }
+]

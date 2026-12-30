@@ -18,3 +18,5 @@
   robots: [droidbot-model-c]
 - words: deal dealer deck playing cards kortstokk spillkort колода раздача карт kartenspiel kartengeber
   robots: [ev3ram-card-dispenser]
+- words: playing cards deck kortstokk игральные карты колода Spielkarten mischen
+  robots: [ev3ram-card-shuffler]

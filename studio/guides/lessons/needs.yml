@@ -439,6 +439,18 @@ ev3ram-card-dispenser:
     - ["We left the centre hole open for the long axle.", "Vi lot midthullet stå åpent for den lange akslingen.", "Мы оставили центральное отверстие свободным для длинной оси.", "Wir ließen das mittlere Loch für die lange Achse frei."]
     - ["We raised the colour sensor by one hole and moved the 7-hole beam back one hole to clear the plug.", "Vi hevet fargesensoren ett hull og flyttet bjelken med 7 hull ett hull bakover for å gi plass til pluggen.", "Чтобы освободить место для штекера, мы подняли датчик цвета на одно отверстие и сдвинули балку с 7 отверстиями на одно отверстие назад.", "Für den Stecker haben wir den Farbsensor ein Loch höher gesetzt und den Balken mit 7 Löchern ein Loch nach hinten versetzt."]
     - ["We routed the leads using C and D from the digital model and 1 and 2 from the printed guide.", "Vi la kablene til C og D som i den digitale modellen og til 1 og 2 som i den trykte veiledningen.", "Мы подключили кабели к C и D по цифровой модели, а к 1 и 2 по печатной инструкции.", "Wir verlegten die Kabel zu C und D wie im digitalen Modell und zu 1 und 2 wie in der gedruckten Anleitung."]
+ev3ram-card-shuffler:
+  base:
+    - ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
+  materials:
+    - ["Playing cards, 63 × 88 mm", "Spillekort, 63 × 88 mm", "Игральные карты 63 × 88 мм", "Spielkarten, 63 × 88 mm"]
+  cables:
+    - ["A · 25 cm, D · 50 cm, 4 · 35 cm", "A · 25 cm, D · 50 cm, 4 · 35 cm", "A · 25 cm, D · 50 cm, 4 · 35 cm", "A · 25 cm, D · 50 cm, 4 · 35 cm"]
+    - ["The coloured lines show black cables. Press each plug in until it clicks.", "De fargede linjene viser svarte kabler. Trykk inn hver plugg til den klikker.", "Цветные линии обозначают чёрные кабели. Вставляйте штекеры до щелчка.", "Die farbigen Linien zeigen schwarze Kabel. Drücke jeden Stecker ein, bis er einrastet."]
+  details:
+    - ["Fit the rechargeable battery first. Six AA cells also fit.", "Sett først i det oppladbare batteriet. Det er også plass til seks AA-batterier.", "Сначала установите аккумулятор. Подойдут и шесть батареек AA.", "Setze zuerst den Akku ein. Sechs AA-Batterien passen auch."]
+    - ["Charge the battery in place. For six AA cells, follow Change the batteries.", "Lad batteriet i roboten. Følg Bytt batterier for seks AA-batterier.", "Заряжайте аккумулятор на месте. Для шести батареек AA откройте раздел «Замена батареек».", "Lade den Akku im Modell. Für sechs AA-Zellen folge dem Abschnitt Batterien wechseln."]
+    - ["For an AA change, hold both rails down and lift the EV3 off all four pins.", "Når du bytter AA-batterier, hold begge skinnene nede og løft EV3 av alle fire stiftene.", "Для замены батареек AA прижмите обе направляющие и снимите EV3 со всех четырёх штифтов.", "Halte beim AA-Wechsel beide Schienen unten und hebe den EV3 von allen vier Stiften ab."]
 ev3ram-clock-2:
   base:
     - ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
