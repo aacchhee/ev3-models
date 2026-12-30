@@ -6,19 +6,19 @@
 
 [LDraw](model.ldr) · [Plan](plan.json) · [Sources and rebuilding](CREDITS.md)
 
-**EN** · Two large motors drive the rabbit. The medium motor tips the head. The long ears move with it. Use three 25 cm cables, one for each motor. Two black 5L side beams and their braces replace the fork and bushes so the gears can turn. A small gear turns a larger one to slow the nod.
+**EN** · Two large motors drive the rabbit. The medium motor tips the head and its long ears. Two black 5L side beams and their braces replace the fork and bushes so the gears can turn. A small gear turns a larger one to slow the nod.
 
 Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Redrawn by Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · We raised the EV3 by one hole for the battery and adapted the ear supports. Two side beams replace the fork to clear the gears.
 
-**NB** · To store motorer driver kaninen. Den mellomstore motoren vipper hodet. De lange ørene følger med. Bruk tre kabler på 25 cm, én til hver motor. To svarte 5L-bjelker på sidene med avstivere erstatter gaffelen og hylsene slik at tannhjulene kan dreie. Et lite tannhjul driver et større, så kaninen nikker langsomt.
+**NB** · To store motorer driver kaninen. Den mellomstore motoren vipper hodet og de lange ørene. To svarte 5L-bjelker på sidene med avstivere erstatter gaffelen og hylsene slik at tannhjulene kan dreie. Et lite tannhjul driver et større, så kaninen nikker langsomt.
 
 Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Tegnet på nytt av Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · Vi løftet EV3-en ett hull for å gi plass til batteriet og tilpasset ørefestene. To sidebjelker erstatter gaffelen for å gi plass til tannhjulene.
 
-**RU** · Два больших мотора приводят кролика в движение. Средний мотор наклоняет голову вместе с длинными ушами. Возьмите три кабеля по 25 см, по одному для каждого мотора. Вместо вилки и втулок мы поставили по бокам две чёрные балки 5L с распорками, чтобы шестерни могли вращаться. Маленькая шестерня вращает большую, поэтому кролик кивает медленно.
+**RU** · Два больших мотора приводят кролика в движение. Средний мотор наклоняет голову вместе с длинными ушами. Вместо вилки и втулок мы поставили по бокам две чёрные балки 5L с распорками, чтобы шестерни могли вращаться. Маленькая шестерня вращает большую, поэтому кролик кивает медленно.
 
 Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Перерисовано Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · Мы подняли EV3 на одно отверстие для батареи и изменили крепления ушей. Чтобы освободить место для шестерён, мы заменили вилку двумя боковыми балками.
 
-**DE** · Zwei große Motoren treiben das Kaninchen an. Der mittlere Motor neigt den Kopf. Die langen Ohren bewegen sich mit. Nimm drei 25 cm lange Kabel, eines für jeden Motor. Zwei schwarze 5L-Seitenbalken mit Streben ersetzen Gabel und Buchsen, damit die Zahnräder frei laufen. Ein kleines Zahnrad treibt ein größeres an. So nickt das Kaninchen langsam.
+**DE** · Zwei große Motoren treiben das Kaninchen an. Der mittlere Motor neigt den Kopf mitsamt den langen Ohren. Zwei schwarze 5L-Seitenbalken mit Streben ersetzen Gabel und Buchsen, damit die Zahnräder frei laufen. Ein kleines Zahnrad treibt ein größeres an. So nickt das Kaninchen langsam.
 
 Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet von Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · Wir haben den EV3 für den Akku um ein Loch angehoben und die Ohrhalter angepasst. Zwei seitliche Balken ersetzen die Gabel und lassen den Zahnrädern Platz.
 

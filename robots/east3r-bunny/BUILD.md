@@ -10,7 +10,7 @@
 
 **EN**
 
-Two large motors drive the rabbit. The medium motor tips the head. The long ears move with it. Use three 25 cm cables, one for each motor. Two black 5L side beams and their braces replace the fork and bushes so the gears can turn. A small gear turns a larger one to slow the nod.
+Two large motors drive the rabbit. The medium motor tips the head and its long ears. Two black 5L side beams and their braces replace the fork and bushes so the gears can turn. A small gear turns a larger one to slow the nod.
 
 Best with the rechargeable battery. You charge it in the finished robot, through the socket below ports 1 to 4. 6 AA batteries also fit, but some parts must come off to change them.
 
@@ -18,7 +18,7 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Redrawn by Brick 
 
 **NB**
 
-To store motorer driver kaninen. Den mellomstore motoren vipper hodet. De lange ørene følger med. Bruk tre kabler på 25 cm, én til hver motor. To svarte 5L-bjelker på sidene med avstivere erstatter gaffelen og hylsene slik at tannhjulene kan dreie. Et lite tannhjul driver et større, så kaninen nikker langsomt.
+To store motorer driver kaninen. Den mellomstore motoren vipper hodet og de lange ørene. To svarte 5L-bjelker på sidene med avstivere erstatter gaffelen og hylsene slik at tannhjulene kan dreie. Et lite tannhjul driver et større, så kaninen nikker langsomt.
 
 Det oppladbare batteriet passer best. Du lader det i den ferdige roboten, i kontakten under port 1 til 4. 6 AA-batterier passer også, men noen deler må av når du bytter dem.
 
@@ -26,7 +26,7 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Tegnet på nytt a
 
 **RU**
 
-Два больших мотора приводят кролика в движение. Средний мотор наклоняет голову вместе с длинными ушами. Возьмите три кабеля по 25 см, по одному для каждого мотора. Вместо вилки и втулок мы поставили по бокам две чёрные балки 5L с распорками, чтобы шестерни могли вращаться. Маленькая шестерня вращает большую, поэтому кролик кивает медленно.
+Два больших мотора приводят кролика в движение. Средний мотор наклоняет голову вместе с длинными ушами. Вместо вилки и втулок мы поставили по бокам две чёрные балки 5L с распорками, чтобы шестерни могли вращаться. Маленькая шестерня вращает большую, поэтому кролик кивает медленно.
 
 Лучше всего подходит аккумулятор. Его можно заряжать прямо в роботе через гнездо под портами 1–4. 6 батареек AA тоже подходят, но для их замены придётся снять несколько деталей.
 
@@ -34,7 +34,7 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Перерисо�
 
 **DE**
 
-Zwei große Motoren treiben das Kaninchen an. Der mittlere Motor neigt den Kopf. Die langen Ohren bewegen sich mit. Nimm drei 25 cm lange Kabel, eines für jeden Motor. Zwei schwarze 5L-Seitenbalken mit Streben ersetzen Gabel und Buchsen, damit die Zahnräder frei laufen. Ein kleines Zahnrad treibt ein größeres an. So nickt das Kaninchen langsam.
+Zwei große Motoren treiben das Kaninchen an. Der mittlere Motor neigt den Kopf mitsamt den langen Ohren. Zwei schwarze 5L-Seitenbalken mit Streben ersetzen Gabel und Buchsen, damit die Zahnräder frei laufen. Ein kleines Zahnrad treibt ein größeres an. So nickt das Kaninchen langsam.
 
 Am besten passt der Akku. Du lädst ihn im fertigen Roboter, die Buchse liegt unter den Anschlüssen 1 bis 4. 6 AA-Batterien passen auch, aber zum Wechseln müssen einige Teile ab.
 
