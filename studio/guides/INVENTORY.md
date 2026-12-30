@@ -44,11 +44,12 @@
 | [KRAZ3](../../robots/kraz3) | [Marc-André Bazergui](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf) | `kraz3` |
 | [Low Tower Crane](../../robots/low-tower-crane) | Brick Studio · [Fllcasts](https://www.fllcasts.com/materials/576-cron-lego-mindstorms-ev3-crane) | `low-tower-crane` |
 | [MR. B3AM](../../robots/mr-b3am) | [Kenneth R. Madsen](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf) · [YouTube](https://www.youtube.com/watch?v=cHqcVDHtjHk) | `mr-b3am` |
+| [Never Ending Game](../../robots/ev3ram-never-ending-game) | [EV3 Robots and More](https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-never-ending-game/) | `ev3ram-never-ending-game` |
+| [Never Ending Game · Core](../../robots/ev3ram-never-ending-game-core) | [EV3 Robots and More](https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-never-ending-game/) | `ev3ram-never-ending-game-core` |
 | [NXT Camp Bot](../../robots/nxt-camp-bot) | [Sam Last](https://ev3lessons.com/RobotDesigns/instructions/campbotNXT.lxf) | `nxt-camp-bot` |
 | [NXT Driving Base](../../robots/nxt-driving-base) | [Muhannad Al-Khodari](https://ev3lessons.com/RobotDesigns/instructions/NXTBase.pdf) | `nxt-driving-base` |
 | [NXT Rov3r](../../robots/nxt-rov3r) | [Ahmad Sahar](https://ev3lessons.com/RobotDesigns/instructions/NXTRov3r.pdf) | `nxt-rov3r` |
 | [NXTBot](../../robots/nxtbot) | [Tim, Team Cassapeia](https://ev3lessons.com/RobotDesigns/instructions/NXTBot.lxf) | `nxtbot` |
-| [One-motor Rover](../../robots/one-motor-rover) | [Brick Studio](https://rebrickable.com/mocs/MOC-35999/Will_Heredia/single-motor-line-follower-with-ev3/) | `one-motor-rover` |
 | [Passive Scoop](../../robots/passive-scoop) | Brick Studio · [Fllcasts](https://www.fllcasts.com/materials/363-simple-catch-bot-lego-mindstorms-robot-for-catching-objects) | `passive-scoop` |
 | [PLOTT3R](../../robots/plott3r) | [Ralph Hempel](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf) · [YouTube](https://www.youtube.com/watch?v=ixobQ1VvOUk) | `plott3r` |
 | [Porter Robot](../../robots/porter) | [Young-jun Yi](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf) | `porter` |
@@ -62,7 +63,6 @@
 | [Robot Arm H25](../../robots/robot-arm) | [LEGO](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us) · [YouTube](https://www.youtube.com/watch?v=derDp3yYQyI) | `robot-arm` |
 | [Robot Educator](../../robots/driving-base) | [LEGO](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc8481dd2666822ff/5f8801e3f4f4cf0fa39d2fef/ev3-rem-driving-base.pdf?locale=en-us) · [YouTube](https://www.youtube.com/watch?v=V-G9_qiH7Qc) | `driving-base` |
 | [Roost3r](../../robots/roost3r) | [Ahmad Sahar](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf) | `roost3r` |
-| [Rope Maker](../../robots/rope-maker) | [Brick Studio](https://ropesandpoles.blogspot.com/2016/12/lego-machines-to-make-rope.html) | `rope-maker` |
 | [Rudolph the Reindeer](../../robots/ev3ram-rudolph) | [EV3 Robots and More](https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-rudolpf-the-rendeer/) | `ev3ram-rudolph` |
 | [SamBot](../../robots/sambot) | [Anderson Harayashiki Moreira](https://ev3lessons.com/RobotDesigns/instructions/SamBot.pdf) | `sambot` |
 | [Seesaw](../../robots/seesaw) | [Young-jun Yi](https://ev3lessons.com/RobotDesigns/instructions/Seesaw.pdf) | `seesaw` |
@@ -71,6 +71,7 @@
 | [Simple SuGO with standard parts](../../robots/simple-sugo-standard) | [Phil Malone, GEARS](https://ev3lessons.com/RobotDesigns/instructions/EV3SuGo.pdf) | `simple-sugo-standard` |
 | [Six-foot Crawler](../../robots/six-foot-crawler) | Brick Studio · [Fllcasts](https://www.fllcasts.com/materials/372-anty-lego-mindstorms-robot-that-behaves-like-an-ant) | `six-foot-crawler` |
 | [SPIK3R](../../robots/spik3r) | [LEGO](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf) · [YouTube](https://www.youtube.com/watch?v=U1-bemOiQwo) | `spik3r` |
+| [Spirograph](../../robots/spirograph) | [Brick Studio](https://www.bartneck.de/2017/07/18/easy-lego-mindstorms-spirograph/) | `spirograph` |
 | [Three-axis Grabber](../../robots/three-axis-grabber) | Brick Studio · [Fllcasts](https://www.fllcasts.com/materials/715-antares-a-simple-lego-mindstorms-ev3-scorpion-robot) | `three-axis-grabber` |
 | [TRACK3R](../../robots/track3r) | [LEGO](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_TRACK3R.pdf) · [YouTube](https://www.youtube.com/watch?v=gxCQ3Chke2U) | `track3r`, `track3r-ball`, `track3r-claw`, `track3r-hammer`, `track3r-spinner` |
 | [Triple Torque](../../robots/triple-torque) | [David Luders](https://ev3lessons.com/RobotDesigns/instructions/TripleTorqueBattlebot.lxf) | `triple-torque` |

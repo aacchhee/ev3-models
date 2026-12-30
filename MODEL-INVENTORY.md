@@ -60,11 +60,12 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Medium Motor Chassis](robots/fllt-medium-motor-chassis) | Candidate | [LDraw](cad/licensed/geometry/models/fllt-medium-motor-chassis/model.ldr) |
 | [Medium Motor Robot](robots/fllt-medium-motor-robot) | Candidate | [LDraw](cad/licensed/geometry/models/fllt-medium-motor-robot/model.ldr) |
 | [MR. B3AM](robots/mr-b3am) | Illustrated | [LDraw](cad/bonus/geometry/models/mr-b3am/model.ldr) |
+| [Never Ending Game](robots/ev3ram-never-ending-game) | Illustrated | [LDraw](cad/licensed/geometry/models/ev3ram-never-ending-game/model.ldr) |
+| [Never Ending Game · Core](robots/ev3ram-never-ending-game-core) | Illustrated | [LDraw](cad/licensed/geometry/models/ev3ram-never-ending-game-core/model.ldr) |
 | [NXT Camp Bot](robots/nxt-camp-bot) | Illustrated | [LDraw](cad/lessons/geometry/models/nxt-camp-bot/model.ldr) |
 | [NXT Driving Base](robots/nxt-driving-base) | Illustrated | [LDraw](cad/lessons/geometry/models/nxt-driving-base/model.ldr) |
 | [NXT Rov3r](robots/nxt-rov3r) | Illustrated | [LDraw](cad/classroom/geometry/models/nxt-rov3r/model.ldr) |
 | [NXTBot](robots/nxtbot) | Illustrated | [LDraw](cad/lessons/geometry/models/nxtbot/model.ldr) |
-| [One-motor Rover](robots/one-motor-rover) | Illustrated | [LDraw](robots/one-motor-rover/cad/model.ldr) |
 | [Open Axle](robots/open-axle) | Work in progress | [LDraw](cad/chassis/geometry/models/fll-383/model.ldr) |
 | [Open Bed](robots/open-bed) | Work in progress | [LDraw](cad/chassis/geometry/models/fll-430/model.ldr) |
 | [Open Differential](robots/open-differential) | Work in progress | [LDraw](cad/chassis/geometry/models/fll-405/model.ldr) |
@@ -89,7 +90,6 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Rocking Gorilla](robots/rocking-gorilla) | Work in progress | [LDraw](cad/animals/geometry/models/fll-647/model.ldr) |
 | [Rocking Ice Bird](robots/rocking-ice-bird) | Work in progress | [LDraw](cad/animals/geometry/models/fll-373/model.ldr) |
 | [Roost3r](robots/roost3r) | Illustrated | [LDraw](cad/classroom/geometry/models/roost3r/model.ldr) |
-| [Rope Maker](robots/rope-maker) | Illustrated | [LDraw](robots/rope-maker/cad/model.ldr) |
 | [Rudolph the Reindeer](robots/ev3ram-rudolph) | Illustrated | [LDraw](cad/licensed/geometry/models/ev3ram-rudolph/model.ldr) |
 | [SamBot](robots/sambot) | Illustrated | [LDraw](cad/lessons/geometry/models/sambot/model.ldr) |
 | [Sample Lab](robots/sample-lab) | Work in progress | [LDraw](cad/machines/geometry/models/fll-748/model.ldr) |
