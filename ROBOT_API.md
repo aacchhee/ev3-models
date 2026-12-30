@@ -49,7 +49,7 @@ and the [complete method implementations](behaviors.py).
 | Build | Try | What the brick does |
 |---|---|---|
 | `driving-base` | `lift(30)` | Raise and return the fitted lift |
-| `robot-arm` | `at_home()`, `mission()` | Read the switch and the elbow reference, or run the unloaded homing and linkage check |
+| `robot-arm` | `at_home()`, `mission()`, `transfer_foam()` | Check the switch, reflector and unloaded motion. The adult foam trial is separate. |
 | `color-sorter` | `bin_number()`, `sort_if_home()` | Resolve a color to a slot and guard the feeder |
 | `gripp3r`, `track3r-claw` | `grip_on_contact()`, `engage()` | Act on contact or move the selected attachment |
 | `enterprise-dual`, `discovery-dual` | `follow_line_dual(2)`, `align_to_line()` | Steer on the two readings and square up |
@@ -157,7 +157,7 @@ Arm = robot_for("robot-arm", ports={"A": grip_motor, "B": lift_motor,
 For the default wiring, follow the [adult setup and stop check](robots/robot-arm/START.md).
 The program checks all three motor sizes on entry. A missing or wrong-size
 motor gives the same “No motor” fault. Trace the large motors by hand.
-The transfer command uses the default example only. Leave the unused output
+The checked uploader uses only the default wiring. Leave the unused output
 empty, including on remapped builds. The final stop covers all four outputs.
 
 The profile requires the medium gripper motor, both large motors, the touch
@@ -186,8 +186,21 @@ closing and reopening the fingers, then returns to level. The underlying
 `empty_stroke(6)` checks only that the motors turn. Use it only after confirming
 the same start pose, empty fingers and full clearance. `grasp()` closes the empty
 gripper 35 motor degrees at positive
-speed, and `open_grip()` reverses that stroke. Use `mission()` for the full
-checked sequence.
+speed, and `open_grip()` reverses that stroke. The catalogue `mission()`
+is the unloaded check.
+
+Only after the [adult preflight](robots/robot-arm/START.md), the separate
+`examples.core.arm_transfer` example calls `transfer_foam()`. It requires
+Enter at launch, then Enter released and Up held. It verifies all three
+signed shaft angles to ±2 counts at each boundary, including the two
+holding axes. It checks switch state and requires at least 32% reflection
+at the raised positions. It cannot detect a slipping jaw or a missed gear.
+Motor B targets +30 at pickup, +2 in transit and +34 at placement.
+C targets −78 during placement. Its last 30 counts home stop on contact
+or indexed travel, with a 0.6 s deadline. A stays at +35 until set-down.
+Release of Up is sampled between moves only. Use Back to stop immediately.
+Power loss or a fault can release the arm and load. Follow the full reset
+procedure before any restart.
 
 ## Limits of the offline evidence
 

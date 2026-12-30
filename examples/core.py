@@ -72,6 +72,12 @@ def robot_arm(robot):
     robot.wait(1)
 
 
+@brick_lesson(robot=RobotArmH25)
+def arm_transfer(robot):
+    """Adults only. Complete the separate empty check and follow robots/robot-arm/START.md."""
+    robot.transfer_foam()
+
+
 @brick_lesson(robot=GyroBoy, max_iterations=12)
 def gyro_boy(robot):
     """Log rate and requests. Only a separate PC model consumes the commands."""

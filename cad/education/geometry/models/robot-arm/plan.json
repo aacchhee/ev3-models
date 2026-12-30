@@ -15527,24 +15527,24 @@
    "pull": [],
    "text": [
     [
-     "With the gripper empty, an adult tips the robot and holds it by the EV3 and motor A until step 196.",
-     "A helper pulls the white beam under the numbered ports straight off, together with its two red feet.",
-     "If a pin comes along, leave it in the beam."
+     "With the gripper empty, an adult tilts the robot, holding EV3 and motor A until step 196.",
+     "A helper pulls the white beam below the numbered ports straight off with both red feet.",
+     "Leave any loose pin in the beam."
     ],
     [
-     "Med tom klo vipper en voksen roboten og holder den i EV3 og motor A til trinn 196.",
-     "En hjelper drar den hvite bjelken under tallportene rett av sammen med de to røde føttene.",
-     "Hvis en pinne følger med, skal den bli sittende i bjelken."
+     "Med tom klo vipper en voksen roboten og holder EV3 og motor A til trinn 196.",
+     "En hjelper drar den hvite bjelken under tallportene rett av med begge røde føtter.",
+     "La pinner som følger med, sitte i bjelken."
     ],
     [
-     "При пустом захвате взрослый наклоняет робота и держит его за EV3 и мотор A до шага 196.",
-     "Помощник без перекоса снимает белую балку под цифровыми портами вместе с двумя красными ножками.",
-     "Если вместе с балкой вышел штифт, оставьте его в ней."
+     "При пустом захвате взрослый наклоняет робота и держит EV3 и мотор A до шага 196.",
+     "Помощник без перекоса снимает белую балку под цифровыми портами вместе с обеими красными ножками.",
+     "Если штифт вышел с балкой, оставьте его в ней."
     ],
     [
-     "Bei leerem Greifer kippt ein Erwachsener den Roboter und hält ihn bis Schritt 196 am EV3 und an Motor A.",
-     "Ein Helfer zieht den weißen Balken unter den Zahlenanschlüssen mit den beiden roten Füßen gerade ab.",
-     "Kommt ein Stift mit, lass ihn im Balken stecken."
+     "Bei leerem Greifer kippt ein Erwachsener den Roboter und hält EV3 und Motor A bis Schritt 196.",
+     "Ein Helfer zieht den weißen Balken unter den Zahlenanschlüssen mit beiden roten Füßen gerade ab.",
+     "Bleibt ein Stift im Balken, lass ihn dort."
     ]
    ],
    "routes": [

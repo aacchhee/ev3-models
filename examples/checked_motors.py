@@ -40,6 +40,13 @@ class CheckedMotors:
             missing = lesson.fault(Result.NO_MOTOR, port.bit_length())
             p.emit(ev.opInput_Device, ev.GET_TYPEMODE, 0, ev.port_motor_input(port), kind, mode)
             p.jump(ev.opJr_Neq8, missing, kind, MOTOR_TYPES[family])
+        if getattr(self, "_check_spare_at_start", False):
+            # A spare can change after the host scan, before a stored file starts.
+            used = {port for port, family in checks}
+            for port in (ev.PORT_A, ev.PORT_B, ev.PORT_C, ev.PORT_D):
+                if port not in used:
+                    p.emit(ev.opInput_Device, ev.GET_TYPEMODE, 0, ev.port_motor_input(port), kind, mode)
+                    p.jump(ev.opJr_Neq8, lesson.fault(Result.PARAMETERS), kind, 126)
         for step, action in enumerate(actions, 1):
             lesson.emit_step(step, action)
         for port, family in checks:

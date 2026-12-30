@@ -40,7 +40,7 @@ on A can be a gripper, a leg or a steering mechanism.
 | `color-sorter` · `ColorSorter` | A medium feeder, D large conveyor | 1 home switch, 3 color | Identify one item, route blue, green, yellow or red to bins 1–4, return and check the switch. |
 | `gyro-boy` · `GyroBoy` | D left, A right, C arms | 1 color, 2 gyro, 3 rear touch button, 4 ultrasonic | Record decisions for a PC balance simulation. The brick lesson leaves every motor idle. |
 | `puppy` · `Puppy` | D left leg, A right leg, C head | 1 touch, 4 color | Stretch on a new pat and nod on a new colored treat. |
-| `robot-arm` · `RobotArmH25` | A medium gripper, B large lift, C large swivel | 1 base switch, 3 elbow reference | Check that the base switch releases and re-engages, then move the unloaded lift and gripper once. |
+| `robot-arm` · `RobotArmH25` | A medium gripper, B large lift, C large swivel | 1 base switch, 3 elbow reference | Check unloaded motion first. A separate adult trial moves one soft foam block between two marks. |
 
 Pass named connections at setup. Required roles default to the ports above.
 List only the fitted Robot Educator accessories or use `None` to omit them.
@@ -61,7 +61,7 @@ Passive = robot_for("gyro-boy", roles=dict(left="D", right="A", arms="C",
                     color=1, gyro=2, support=3, ultrasonic=4))
 ```
 
-The [five lessons](examples/core.py) use these starting assumptions.
+The [Education lessons](examples/core.py) use these starting assumptions.
 
 - **Driving Base.** The nominal tyres are 56 mm across. Their centres are 300 LDraw units (120 mm) apart.
   Override `wheel_diameter` and `track_width` in metres for your build.
@@ -151,6 +151,12 @@ The [five lessons](examples/core.py) use these starting assumptions.
   the motors before release. The lift may settle once released. Keep the gripper
   empty and hands clear throughout. The directions, clearance, switch travel,
   reference reading and release behavior still need a supervised bench check.
+  The separate [adult foam trial](robots/robot-arm/START.md) uses
+  `examples.core.arm_transfer` and the checked USB uploader's `--foam` option.
+  Follow the empty, unpowered and loaded checks in that order as specified there.
+  Motor A holds while B lifts, C slews 26° and B lowers to the second mark.
+  The gripper opens before B lifts clear and C returns to the switch.
+  Back stops the program. A fault or power loss can drop the arm and block.
 
 ## Home · 31313-1
 
