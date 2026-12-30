@@ -122,12 +122,12 @@ class CardShuffler(Mechanism):
             down = self.pressed()
             if held == 1 or down == 0:
                 self.feed_left()
-                self.wait(.1)
+                self.wait(.35)
             held = down
             down = self.pressed()
             if held == 1 or down == 0:
                 self.feed_right()
-                self.wait(.1)
+                self.wait(.35)
             held = down
 
 

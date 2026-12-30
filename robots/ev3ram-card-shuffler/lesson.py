@@ -14,12 +14,12 @@ def lesson(robot: ClassroomRobot):
         down = robot.pressed(SKIP, 'pressed')
         if held or not down:
             robot.motor_at(LEFT, 245, 'degrees', -15)
-            robot.wait(0.1)
+            robot.wait(0.35)
         held = down
         down = robot.pressed(SKIP, 'pressed')
         if held or not down:
             robot.motor_at(RIGHT, 245, 'degrees', -15)
-            robot.wait(0.1)
+            robot.wait(0.35)
         held = down
     robot.motor_stop(LEFT)
     robot.motor_stop(RIGHT)
