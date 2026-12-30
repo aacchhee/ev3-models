@@ -1,6 +1,6 @@
 """Add step numbers, part counts, length badges and image credits."""
 from functools import cache
-from alignment import panel
+from alignment import VIEWS, panel
 from pathlib import Path
 import sys
 
@@ -48,8 +48,8 @@ def save(image, destination, reader):
 
 def views(step):
     """The secondary camera and section go into separate reader slots."""
-    if step["id"] in {"join-140-223", "plug-4", "release-4"}:
-        return 2
+    if step["id"] in VIEWS:
+        return VIEWS[step["id"]]
     return int(bool(step.get("second"))) + int(bool(step.get("detail")))
 
 
@@ -88,8 +88,8 @@ def page(source, number, step, reader, destination):
         return
     if step["id"] in {"remove-aa", "replace-aa"}:
         image = cells(step["id"] == "remove-aa")
-    if number in {195, 200, 201}:
-        for index in (1, 2):
+    if step["id"] in VIEWS:
+        for index in range(1, VIEWS[step["id"]]+1):
             inset = Image.open(panel(source, index)).convert("RGB")
             save(inset, destination.with_name(f"{number}-d{index if index > 1 else ''}.webp"), reader)
     else:

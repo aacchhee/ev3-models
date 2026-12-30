@@ -4,11 +4,14 @@
 
 The original LXF contains 223 rigid parts, including the handheld remote, plus five leads. The cover specifies 228 items. Include a second tan 12-tooth bevel gear. The source uses dark tan for the 3L axles with stud and dark grey for the stop axles. Check these colours against your own kit.
 
+Two L beams 32526 and two black pins 2780 replace two short beams 60483 and two blue axle pins 43093 of the original. The leads are 2 × 25, 2 × 35 and 1 × 50 cm.
+
 | Design | CAD colour | Element | Need | 31313 | Extra |
 |---|---|---:|---:|---:|---:|
-| 11145 | Black (0) | 6024581 | 4 | 4 | 0 |
-| 11146 | Black (0) | 6024583 | 1 | 2 | 0 |
-| 2780 | Black (0) | 4121715 | 77 | 95 | 0 |
+| 11145 | Black (0) | 6024581 | 2 | 4 | 0 |
+| 11146 | Black (0) | 6024583 | 2 | 2 | 0 |
+| 11147 | Black (0) | 6024585 | 1 | 1 | 0 |
+| 2780 | Black (0) | 4121715 | 79 | 95 | 0 |
 | 2815 | Black (0) | 6028041 | 2 | 3 | 0 |
 | 32054 | Red (4) | 4140806 | 10 | 10 | 0 |
 | 32062 | Red (4) | 4142865 | 3 | 12 | 0 |
@@ -22,14 +25,13 @@ The original LXF contains 223 rigid parts, including the handheld remote, plus f
 | 32523 | Black (0) | 4142822 | 9 | 12 | 0 |
 | 32524 | Black (0) | 4495935 | 5 | 6 | 0 |
 | 32525 | Red (4) | 4562805 | 4 | 4 | 0 |
-| 32526 | Black (0) | 4142823 | 2 | 6 | 0 |
+| 32526 | Black (0) | 4142823 | 4 | 6 | 0 |
 | 40490 | Black (0) | 4645732 | 3 | 8 | 0 |
 | 41239 | Black (0) | 4522933 | 2 | 4 | 0 |
 | 4185 | Light grey (71) | 4494222 | 2 | 3 | 0 |
 | 42003 | Red (4) | 4175442 | 1 | 14 | 0 |
-| 43093 | Blue (1) | 4206482 | 10 | 28 | 0 |
+| 43093 | Blue (1) | 4206482 | 8 | 28 | 0 |
 | 4519 | Light grey (71) | 4211815 | 4 | 22 | 0 |
-| 60483 | Black (0) | 6006140 | 2 | 10 | 0 |
 | 60484 | Black (0) | 4552347 | 4 | 4 | 0 |
 | 64178 | Light grey (71) | 4540797 | 1 | 2 | 0 |
 | 64179 | Light grey (71) | 4539880 | 2 | 2 | 0 |
