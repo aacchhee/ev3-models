@@ -67,6 +67,8 @@ class Build:
         self.pid = [Path(s).stem for s in self.part]
         # The units that are built on the table, by name, and the step in which each goes in.
         info = json.loads((folder/'steps.json').read_text('utf8'))
+        if folder.name == "fll-416":
+            self.camel_plan = json.loads((folder/"plan.json").read_text("utf8"))
         self.unit = [s.get('unit') for s in info for _ in range(s['first'],s['last']+1)]
         self.joined = {name:n for n,s in enumerate(info,1) for name in s.get('join',())}
         self.p = np.array([t[:3,3] for t in self.pose])
@@ -170,7 +172,12 @@ class Build:
             d += vector
 
     def staging(self, n):
-        if n in (372,416,646):
+        if n == 416:
+            for name, nstep in self.joined.items():
+                group = [i for i in self.all if self.unit[i] == name]
+                fixed = [i for i in self.all if self.joined.get(self.unit[i], self.step[i]) < nstep]
+                self.travel(group, fixed, (-205 if name == 'right-seat' else 205)*X)
+        if n in (372,646):
             # Each side frame with sole and gear axles goes on from outside.
             for d in (-1,1):
                 side = [i for i in self.all if self.unit[i]=='frames' and self.p[i,0]*d>0]
@@ -267,7 +274,30 @@ class Build:
             ankle = self.p[self.find('95658')[0]]
             sweep('rock',legs,set(self.all)-set(legs),range(-45,46),
                   lambda i,a:turn(self.pose[i],X,ankle,a))
-        if n in (372,416,646):
+        if n == 416:
+            # The common shaft turns the rear gears. Each 40-tooth idler
+            # reverses once, so the two 24-tooth cranks agree on each side.
+            ids = [i for s in self.camel_plan['steps'] for i in s['refs']]
+            at = {key: i for i, key in enumerate(ids)}
+            groups = []
+            def rotate(keys, ratio=1):
+                centre = self.p[at[keys[0]]]
+                groups.append(([at[k] for k in keys], lambda i,a: turn(self.pose[i],X,centre,ratio*a)))
+            rotate([51,52,53,200,76,79,85,88])
+            for j in (0,1):
+                rotate([55+3*j,64+4*j,74+3*j,84+3*j])
+                rotate([56+3*j,65+4*j,75+3*j],-.6)
+                for first in (112+50*j,122+50*j):
+                    rotate(range(first,first+4))
+                v = (self.p[at[84+3*j]]-self.p[at[74+3*j]])*[0,1,1]
+                rear = (self.p[at[85+3*j]]-self.p[at[76+3*j]])*[0,1,1]
+                if not np.allclose(v,rear) or (j == 1 and not np.allclose(v,-other)):
+                    self.errors.append('check the phase of the four camel crank pins')
+                other = v
+                feet = [at[86+3*j]] + [at[n+50*j+k] for n in (130,140) for k in range(9)]
+                groups.append((feet,lambda i,a,v=v: offset(self.pose[i],spin(X,a)@v-v)))
+            self.cycle(groups,cycle)
+        if n in (372,646):
             self.cycle(self.crawler(), cycle)
         if n == 680:
             # Each arm turns with its gear axle, the bushes under the beam hold it.
