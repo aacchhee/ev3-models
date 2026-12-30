@@ -5826,13 +5826,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 ### 397 / 398
 
-**EN** · Switch off the EV3 and keep the launcher empty. Open the claws with the cam pins level. Swing the circled hole in the white tip directly above the tail hub.
+**EN** · Power off, launcher empty, claws open, cam pins level. Set the marked hole in the white tip above the tail hub.
 
-**NB** · Slå av EV3 og hold utskyteren tom. Åpne klørne med kamtappene i samme høyde. Sving det markerte hullet i den hvite spissen rett over halenavet.
+**NB** · Slå av, tom utskyter, åpne klør og kampinner i vater. Merket hull i hvit spiss rett over halenavet.
 
-**RU** · Выключите EV3 и оставьте пусковой механизм пустым. Раскройте клешни, выровняв штифты кулачков по высоте. Поставьте отмеченное отверстие белого наконечника прямо над осью хвоста.
+**RU** · Питание выключено, пускатель пуст, клешни открыты, штифты кулачка на одном уровне. Метка на белом кончике прямо над осью хвоста.
 
-**DE** · Schalte den EV3 aus und lass den Werfer leer. Öffne die Scheren mit beiden Nockenstiften auf gleicher Höhe. Schwenke das markierte Loch in der weißen Spitze senkrecht über die Schwanznabe.
+**DE** · EV3 aus, Werfer leer, Scheren offen, Nockenstifte gleich hoch. Markiertes Loch der weißen Spitze senkrecht über die Hecknabe.
 
 ![SPIK3R · 397](steps/spik3r-397.png)
 
@@ -5844,13 +5844,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 87](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=87)
 
-**EN** · Keep the bug separate and aim away from people and animals. Keep clear of claws, legs and tail. Read PYTHON.md in Model files before running.
+**EN** · Bug separate, aim away from people and animals, stay clear of legs, claws and tail. Read PYTHON.md in Model files below first.
 
-**NB** · Hold billen for seg selv og sikt bort fra mennesker og dyr. Hold avstand til klør, bein og hale. Les PYTHON.md i Modellfiler før start.
+**NB** · Hold billen separat, sikt bort fra folk og dyr og hold avstand til bein, klør og hale. Les først PYTHON.md i Modellfiler nederst.
 
-**RU** · Держите жука отдельно, направляйте хвост в сторону от людей и животных. Не приближайтесь к клешням, ногам и хвосту. Перед запуском прочитайте PYTHON.md в разделе «Файлы модели».
+**RU** · Жук отдельно, направьте от людей и животных, не трогайте ноги, клешни и хвост. Сначала читайте PYTHON.md в «Файлах модели» внизу.
 
-**DE** · Halte den Käfer getrennt und ziele nie auf Menschen oder Tiere. Halte Abstand zu Scheren, Beinen und Schwanz. Lies vor dem Start PYTHON.md unter Modelldateien.
+**DE** · Käfer getrennt lassen, von Mensch und Tier weg zielen, Beine, Scheren und Schwanz meiden. Erst PYTHON.md unter Modelldateien unten lesen.
 
 ![SPIK3R · 398](steps/spik3r-398.png)
 
@@ -5898,13 +5898,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 ### 2.4
 
-**EN** · Release both speaker-side clips and support the cells as you lift the lid. Replace all six AA cells. Refit everything in reverse order.
+**EN** · Hold the cells and unclip both speaker-side tabs to lift the lid. Replace all six AA cells and refit in reverse order.
 
-**NB** · Løsne begge klipsene ved høyttaleren og støtt batteriene når du tar av lokket. Bytt alle seks AA-batteriene. Sett alt tilbake i omvendt rekkefølge.
+**NB** · Hold cellene og løsne begge klips ved høyttaleren for å løfte lokket. Bytt alle seks AA og monter i motsatt rekkefølge.
 
-**RU** · Освободите обе защёлки у динамика и снимите крышку, придерживая батарейки. Замените все шесть батареек AA. Соберите в обратном порядке.
+**RU** · Держите батарейки, отожмите обе защёлки у динамика и снимите крышку. Замените все шесть AA и соберите в обратном порядке.
 
-**DE** · Löse beide Clips am Lautsprecher und halte die Zellen beim Abnehmen des Deckels fest. Wechsle alle sechs AA-Zellen. Baue alles in umgekehrter Reihenfolge ein.
+**DE** · Zellen halten, beide Laschen am Lautsprecher lösen und Deckel abheben. Alle sechs AA ersetzen und umgekehrt zusammenbauen.
 
 ![SPIK3R · 402](steps/spik3r-402.png)
 

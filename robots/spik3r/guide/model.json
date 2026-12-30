@@ -3702,20 +3702,20 @@
   },
   {
    "text": [
-    "Switch off the EV3 and keep the launcher empty.\nOpen the claws with the cam pins level.\nSwing the circled hole in the white tip directly above the tail hub.",
-    "Slå av EV3 og hold utskyteren tom.\nÅpne klørne med kamtappene i samme høyde.\nSving det markerte hullet i den hvite spissen rett over halenavet.",
-    "Выключите EV3 и оставьте пусковой механизм пустым.\nРаскройте клешни, выровняв штифты кулачков по высоте.\nПоставьте отмеченное отверстие белого наконечника прямо над осью хвоста.",
-    "Schalte den EV3 aus und lass den Werfer leer.\nÖffne die Scheren mit beiden Nockenstiften auf gleicher Höhe.\nSchwenke das markierte Loch in der weißen Spitze senkrecht über die Schwanznabe."
+    "Power off, launcher empty, claws open, cam pins level.\nSet the marked hole in the white tip above the tail hub.",
+    "Slå av, tom utskyter, åpne klør og kampinner i vater.\nMerket hull i hvit spiss rett over halenavet.",
+    "Питание выключено, пускатель пуст, клешни открыты, штифты кулачка на одном уровне.\nМетка на белом кончике прямо над осью хвоста.",
+    "EV3 aus, Werfer leer, Scheren offen, Nockenstifte gleich hoch.\nMarkiertes Loch der weißen Spitze senkrecht über die Hecknabe."
    ],
    "parts": "",
    "detail": 2
   },
   {
    "text": [
-    "Keep the bug separate and aim away from people and animals.\nKeep clear of claws, legs and tail.\nRead PYTHON.md in Model files before running.",
-    "Hold billen for seg selv og sikt bort fra mennesker og dyr.\nHold avstand til klør, bein og hale.\nLes PYTHON.md i Modellfiler før start.",
-    "Держите жука отдельно, направляйте хвост в сторону от людей и животных.\nНе приближайтесь к клешням, ногам и хвосту.\nПеред запуском прочитайте PYTHON.md в разделе «Файлы модели».",
-    "Halte den Käfer getrennt und ziele nie auf Menschen oder Tiere.\nHalte Abstand zu Scheren, Beinen und Schwanz.\nLies vor dem Start PYTHON.md unter Modelldateien."
+    "Bug separate, aim away from people and animals, stay clear of legs, claws and tail.\nRead PYTHON.md in Model files below first.",
+    "Hold billen separat, sikt bort fra folk og dyr og hold avstand til bein, klør og hale.\nLes først PYTHON.md i Modellfiler nederst.",
+    "Жук отдельно, направьте от людей и животных, не трогайте ноги, клешни и хвост.\nСначала читайте PYTHON.md в «Файлах модели» внизу.",
+    "Käfer getrennt lassen, von Mensch und Tier weg zielen, Beine, Scheren und Schwanz meiden.\nErst PYTHON.md unter Modelldateien unten lesen."
    ],
    "parts": ""
   },
@@ -3753,10 +3753,10 @@
   },
   {
    "text": [
-    "Release both speaker-side clips and support the cells as you lift the lid.\nReplace all six AA cells.\nRefit everything in reverse order.",
-    "Løsne begge klipsene ved høyttaleren og støtt batteriene når du tar av lokket.\nBytt alle seks AA-batteriene.\nSett alt tilbake i omvendt rekkefølge.",
-    "Освободите обе защёлки у динамика и снимите крышку, придерживая батарейки.\nЗамените все шесть батареек AA.\nСоберите в обратном порядке.",
-    "Löse beide Clips am Lautsprecher und halte die Zellen beim Abnehmen des Deckels fest.\nWechsle alle sechs AA-Zellen.\nBaue alles in umgekehrter Reihenfolge ein."
+    "Hold the cells and unclip both speaker-side tabs to lift the lid.\nReplace all six AA cells and refit in reverse order.",
+    "Hold cellene og løsne begge klips ved høyttaleren for å løfte lokket.\nBytt alle seks AA og monter i motsatt rekkefølge.",
+    "Держите батарейки, отожмите обе защёлки у динамика и снимите крышку.\nЗамените все шесть AA и соберите в обратном порядке.",
+    "Zellen halten, beide Laschen am Lautsprecher lösen und Deckel abheben.\nAlle sechs AA ersetzen und umgekehrt zusammenbauen."
    ],
    "parts": "",
    "detail": 1,
