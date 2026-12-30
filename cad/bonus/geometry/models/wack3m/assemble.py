@@ -376,7 +376,7 @@ Drücke einen L-Träger auf den schwarzen und den roten Stift, die Ecke auf den 
     step(8, 8, high, """
 Slide the large motor onto the axle and the two long blue pins. Press a small L beam onto the pin ends on the other side. Its corner sits on the pin nearest the axle, its short arm points down.
 Skyv den store motoren inn på akselen og de to lange blå pinnene. Trykk en liten L-bjelke på pinneendene på den andre siden. Hjørnet sitter på pinnen nærmest akselen, den korte armen peker ned.
-Наденьте большой мотор на ось и два длинных синих штифта. С другой стороны наденьте на концы штифтов маленькую Г-образную балку. Её угол — на ближнем к оси штифте, короткое плечо смотрит вниз.
+Наденьте большой мотор на ось и два длинных синих штифта. С другой стороны наденьте на концы штифтов маленькую Г-образную балку. Её угол сидит на ближнем к оси штифте, короткое плечо смотрит вниз.
 Schiebe den großen Motor auf die Achse und die zwei langen blauen Stifte. Drücke auf der anderen Seite einen kleinen L-Träger auf die Stiftenden. Die Ecke sitzt auf dem Stift nahe der Achse, der kurze Arm zeigt nach unten.
 """)
     way(190)
@@ -595,7 +595,7 @@ Drücke einen doppelt gebogenen Träger auf die Achse und den blauen Stift, den 
     step(18, 18, rear, """
 Push the unit on from the side. The double bent beam takes the two pins of the lever unit, the red connector the 6L axle. The blue pin at the back goes into hole 3 of the red 11L beam, counted from its free end.
 Skyv enheten på fra siden. Den dobbeltbøyde bjelken går på de to pinnene ved vippearmen, den røde koblingen på 6L-akselen. Den blå pinnen bak går i hull 3 i den røde 11L-bjelken, talt fra den frie enden.
-Наденьте узел сбоку. Дважды изогнутая балка надевается на два штифта у рычага, красный соединитель — на ось 6L. Синий штифт сзади входит в отверстие 3 красной балки 11L, считая от свободного конца.
+Наденьте узел сбоку. Дважды изогнутая балка надевается на два штифта у рычага, красный соединитель садится на ось 6L. Синий штифт сзади входит в отверстие 3 красной балки 11L, считая от свободного конца.
 Schiebe die Einheit von der Seite an. Der doppelt gebogene Träger kommt auf die zwei Stifte am Hebel, der rote Verbinder auf die 6L-Achse. Der blaue Stift hinten steckt in Loch 3 des roten 11L-Trägers, vom freien Ende gezählt.
 """)
     dock(-130)
@@ -620,7 +620,7 @@ Schiebe eine 4L-Achse mit Anschlag durch einen roten Kreuzblock und das Kreuzloc
     step(20, 20, rear, """
 Put two blue axle pins in, round end first. One goes into the end hole of the red 11L beam, one into the next frame hole in front of the long blue pin. Press a double bent beam onto all three pins.
 Sett inn to blå akselpinner, den runde enden først. Den ene går i endehullet i den røde 11L-bjelken, den andre i det neste rammehullet foran den lange blå pinnen. Trykk en dobbeltbøyd bjelke på alle tre pinnene.
-Вставьте два синих осевых штифта круглым концом. Один — в крайнее отверстие красной балки 11L, другой — в следующее отверстие рамы перед длинным синим штифтом. Наденьте дважды изогнутую балку на все три штифта.
+Вставьте два синих осевых штифта круглым концом. Один вставьте в крайнее отверстие красной балки 11L, другой вставьте в следующее отверстие рамы перед длинным синим штифтом. Наденьте дважды изогнутую балку на все три штифта.
 Stecke zwei blaue Achsstifte hinein, rundes Ende zuerst. Einer kommt in das Endloch des roten 11L-Trägers, einer in das nächste Rahmenloch vor dem langen blauen Stift. Drücke einen doppelt gebogenen Träger auf alle drei Stifte.
 """)
     way(-120)
@@ -667,7 +667,7 @@ first = len(STEPS)+1
 stage(23, 24, near_side, """
 Now the mallet. Put grey pins with a hole into holes 1, 3 and 5 of a red 11L beam. Put long blue pins, short end first, into holes 9, 10 and 11, and a grey block with four pins into holes 6 and 8.
 Nå kommer hammeren. Sett grå pinner med hull i hull 1, 3 og 5 i en rød 11L-bjelke. Sett lange blå pinner, den korte enden først, i hull 9, 10 og 11, og en grå blokk med fire pinner i 6 og 8.
-Теперь молоток. Вставьте серые штифты с отверстием в отверстия 1, 3 и 5 красной балки 11L. Вставьте длинные синие штифты коротким концом в отверстия 9, 10 и 11, а серый блок с четырьмя штифтами — в 6 и 8.
+Теперь молоток. Вставьте серые штифты с отверстием в отверстия 1, 3 и 5 красной балки 11L. Вставьте длинные синие штифты коротким концом в отверстия 9, 10 и 11, а серый блок с четырьмя штифтами вставьте в 6 и 8.
 Jetzt der Hammer. Stecke graue Stifte mit Loch in die Löcher 1, 3 und 5 eines roten 11L-Trägers. Stecke lange blaue Stifte, kurzes Ende zuerst, in die Löcher 9, 10 und 11 und einen grauen Block mit vier Stiften in 6 und 8.
 """)
 beam(11, -6, 4, 21, 'x', 'z', RED)
@@ -712,7 +712,7 @@ arrow((-2, 3, 18.4), (-2, 3, 24.9))
 stage(27, 27, near_side, """
 Press two 15L beams onto the long blue pins. The upper beam sits on one pin, the lower beam on two. Their other ends line up.
 Trykk to 15L-bjelker på de lange blå pinnene. Den øverste bjelken sitter på én pinne, den nederste på to. De andre endene ligger likt.
-Наденьте две балки 15L на длинные синие штифты. Верхняя балка сидит на одном штифте, нижняя — на двух. Другие концы балок совпадают.
+Наденьте две балки 15L на длинные синие штифты. Верхняя балка сидит на одном штифте, нижняя сидит на двух. Другие концы балок совпадают.
 Drücke zwei 15L-Träger auf die langen blauen Stifte. Der obere Träger sitzt auf einem Stift, der untere auf zwei. Die anderen Enden liegen bündig.
 """)
 way(z=-90)
@@ -756,18 +756,18 @@ def wheel(x, axes, bore, shift):
 
 tip = [1, -.6, -1]
 stage(30, 30, tip, """
-On the table, put a tyre on each of the two large rims. Push an 8L axle with stop through the first wheel, up to its stop. Slide a yellow half bush on against the wheel.
-Sett på bordet et dekk på hver av de to store felgene. Skyv en 8L-aksel med stopp gjennom det første hjulet, helt til stoppen. Skyv en gul halvbøssing inntil hjulet.
-На столе наденьте по шине на каждый из двух больших дисков. Проденьте ось 8L с упором через первое колесо до упора. Придвиньте к колесу жёлтую полувтулку.
-Ziehe auf dem Tisch auf jede der zwei großen Felgen einen Reifen. Schiebe eine 8L-Achse mit Anschlag bis zum Anschlag durch das erste Rad. Schiebe eine gelbe Halbbuchse an das Rad.
+Put one tyre on one large rim. Slide it onto the 8L axle up to the stop, with its hub away from the stop. Push a yellow half bush against the hub.
+Sett ett dekk på én stor felg. Skyv hjulet på 8L-akselen helt til stoppen, med navet vendt bort fra stoppen. Skyv en gul halvbøssing inntil navet.
+Наденьте одну шину на один большой диск. Надвиньте колесо на ось 8L до упора, ступицей от упора. Придвиньте жёлтую полувтулку к ступице.
+Ziehe einen Reifen auf eine große Felge. Schiebe das Rad bis zum Anschlag auf die 8L-Achse, mit der Nabe vom Anschlag weg. Schiebe eine gelbe Halbbuchse an die Nabe.
 """, BOX)
 axle('8s', -10.8, 4, 20, 'X')
 wheel(-14.7, 'zyX', -13.35, 260)
 stage(30, 30, tip, """
-Slide the second wheel onto the axle. The hubs of the two wheels face each other. Lock it with a second yellow half bush.
-Skyv det andre hjulet inn på akselen. Navene på de to hjulene vender mot hverandre. Lås det med en ny gul halvbøssing.
-Наденьте на ось второе колесо. Ступицы двух колёс обращены друг к другу. Закрепите его второй жёлтой полувтулкой.
-Schiebe das zweite Rad auf die Achse. Die Naben der zwei Räder zeigen zueinander. Sichere es mit einer zweiten gelben Halbbuchse.
+Fit the second tyre to the second rim. Slide the wheel on so the hubs face each other. Lock it with the second yellow half bush.
+Sett det andre dekket på den andre felgen. Skyv hjulet på slik at navene vender mot hverandre. Lås med den andre gule halvbøssingen.
+Наденьте вторую шину на второй диск. Надвиньте колесо на ось так, чтобы ступицы смотрели друг на друга. Закрепите второй жёлтой полувтулкой.
+Ziehe den zweiten Reifen auf die zweite Felge. Schiebe das Rad so auf, dass die Naben zueinander zeigen. Sichere es mit der zweiten gelben Halbbuchse.
 """, MORE)
 wheel(-12, 'Zyx', -11.75, 200)
 stage(30, 31, near_side, """
@@ -897,10 +897,15 @@ beam(13, -2, 4, 3)
 # The two 32009 arches stand two holes in front of the 7L uprights.
 # Their feet meet the middle side bore of the grey frame (pages 41 and 53).
 def rear_arch(s):
-    way(100*s)
+    way()
     put(32009, BLACK, 3*s, -3, -1, 'zXY')
-    way(50*s)
     pin(2.5*s, 5, -1, 'X' if s < 0 else 'x', 43093)
+    beam_id, pin_id = count()-1, count()
+    move([beam_id, pin_id], 100*s)
+    # The detail shows the first operation on the table.
+    DETAILS[len(STEPS)] = [(seen([s, .4, 1]), [], beam_id-1, pin_id)]
+    PULL[label()+'a'] = [([pin_id], turned(-60*s, 0, 0))]
+
 
 
 def rear_pin(page, eye, s):
@@ -918,10 +923,10 @@ Schiebe einen langen roten Stift, geschlitztes Ende zuerst, durch das Loch über
 
 
 stage(41, 41, left, """
-On the other side, press a double bent beam onto the front long blue pin. Pin its foot to the frame with a blue axle pin.
-Trykk på den andre siden en dobbeltbøyd bjelke på den fremste lange blå pinnen. Fest foten til rammen med en blå akselpinne.
-С другой стороны наденьте дважды изогнутую балку на передний длинный синий штифт. Закрепите её нижний конец на раме синим осевым штифтом.
-Drücke auf der anderen Seite einen doppelt gebogenen Träger auf den vorderen langen blauen Stift. Befestige seinen Fuß mit einem blauen Achsstift am Rahmen.
+Push the cross end of a blue axle pin into the foot of the double bent beam. Fit the beam on the long blue pin and press the round end into the frame at the same time.
+Trykk kryssenden av en blå akselpinne inn i foten på den dobbeltbøyde bjelken. Sett bjelken på den lange blå pinnen og trykk samtidig den runde enden inn i rammen.
+Вставьте крестовой конец синего осевого штифта в нижний конец дважды изогнутой балки. Наденьте балку на длинный синий штифт и одновременно вставьте круглый конец в раму.
+Stecke das Kreuzende eines blauen Achsstifts in den Fuß des doppelt gebogenen Trägers. Setze den Träger auf den langen blauen Stift und drücke dabei das runde Ende in den Rahmen.
 """)
 rear_arch(-1)
 rear_pin(41, left, -1)
@@ -929,7 +934,7 @@ rear_pin(41, left, -1)
 stage(42, 42, [1, -1.1, 1], """
 On the table, push a 5L axle through the end hole of a short bent beam. Slide the gear with 36 teeth on one side of the beam and a red bush on the other. The axle sticks out equally far at both ends.
 Skyv på bordet en 5L-aksel gjennom endehullet i en kort bøyd bjelke. Skyv tannhjulet med 36 tenner på den ene siden av bjelken og en rød bøssing på den andre. Akselen stikker like langt ut i begge ender.
-На столе проденьте ось 5L через крайнее отверстие короткой изогнутой балки. Наденьте с одной стороны балки шестерню на 36 зубьев, с другой — красную втулку. Концы оси выступают одинаково.
+На столе проденьте ось 5L через крайнее отверстие короткой изогнутой балки. Наденьте с одной стороны балки шестерню на 36 зубьев, с другой наденьте красную втулку. Концы оси выступают одинаково.
 Schiebe auf dem Tisch eine 5L-Achse durch das Endloch eines kurzen gebogenen Trägers. Schiebe das Zahnrad mit 36 Zähnen auf die eine Seite des Trägers und eine rote Buchse auf die andere. Die Achse steht an beiden Enden gleich weit vor.
 """, True)
 axle(5, 0, 0, 1)
@@ -1006,6 +1011,58 @@ Schiebe den Rahmen von der Seite an das Modell. Die 6L-Achse mit dem roten Endve
 """)
 dock(130)
 
+
+# Pages 57-59. The bridge below is one unit. The 5L beam and the inner double pins
+# are on the player side, the outer ones and the red blocks on the motor side.
+# Each 32138 spans two adjacent holes. The blue pins go up into the grey frame.
+turned_over = [-1, .6, 1, 0, 1, 0]
+stage(57, 57, turned_over, """
+Turn the model upside down. Find the middle hole on each long side of the grey frame. Use the next hole towards the motor on each side in step 60.
+Snu modellen opp ned. Finn det midterste hullet på hver langside av den grå rammen. I trinn 60 bruker du neste hull mot motoren på begge sider.
+Переверните модель. Найдите среднее отверстие на каждой длинной стороне серой рамы. В шаге 60 используйте с обеих сторон соседнее отверстие ближе к мотору.
+Drehe das Modell um. Suche das mittlere Loch auf jeder Längsseite des grauen Rahmens. Nimm in Schritt 60 auf beiden Seiten das nächste Loch zum Motor hin.
+""")
+stage(58, 58, [-1, 1, .27, 0, 1, 0], """
+On the table, press two grey double pins into a 5L beam, one into holes 1 and 2, the other into holes 4 and 5.
+Trykk på bordet to grå dobbeltpinner i en 5L-bjelke, den ene i hull 1 og 2, den andre i hull 4 og 5.
+На столе вставьте в балку 5L два серых двойных штифта: один в отверстия 1 и 2, другой в отверстия 4 и 5.
+Drücke auf dem Tisch zwei graue Doppelstifte in einen 5L-Träger, einen in die Löcher 1 und 2, den anderen in die Löcher 4 und 5.
+""", True)
+beam(5, 0, -2, 8, 'x', 'z')
+way(z=-60)
+for s in (-1, 1):
+    put(32138, GREY, s*1.5, -2, 7, 'zxy')
+stage(58, 58, [-1, 1, 1, 0, 1, 0], """
+Press a 15L beam onto each double pin with its last two holes. The beams point outward, one to each side. Press another double pin into holes 3 and 4 of each 15L beam, counted from the middle.
+Trykk en 15L-bjelke på hver dobbeltpinne med de to siste hullene. Bjelkene peker utover, én til hver side. Trykk en ny dobbeltpinne i hull 3 og 4 i hver 15L-bjelke, talt fra midten.
+Наденьте на каждый двойной штифт балку 15L двумя последними отверстиями. Балки смотрят наружу, по одной в каждую сторону. Вставьте ещё по двойному штифту в отверстия 3 и 4 каждой балки 15L, считая от середины.
+Drücke auf jeden Doppelstift einen 15L-Träger mit seinen letzten zwei Löchern. Die Träger zeigen nach außen, einer zu jeder Seite. Drücke je einen weiteren Doppelstift in die Löcher 3 und 4 jedes 15L-Trägers, von der Mitte gezählt.
+""", MORE)
+way(z=-60)
+for s in (-1, 1):
+    beam(15, 8*s, -2, 6, 'x', 'z')
+way(z=-120)
+for s in (-1, 1):
+    put(32138, GREY, s*3.5, -2, 5, 'zxy')
+stage(58, 58, [-1, 1, 1, 0, 1, 0], """
+Press a red 3L cross block onto each free double pin, its cross hole toward the middle. Push a blue axle pin, cross end first, into each cross hole. Both pins point the same way.
+Trykk en rød 3L-kryssblokk på hver ledige dobbeltpinne, med krysshullet mot midten. Skyv en blå akselpinne, kryssenden først, inn i hvert krysshull. Begge pinnene peker samme vei.
+Наденьте на каждый свободный двойной штифт красный переходник 3L, крестовым отверстием к середине. Вставьте в каждое крестовое отверстие синий осевой штифт крестовым концом. Оба штифта смотрят в одну сторону.
+Drücke auf jeden freien Doppelstift einen roten 3L-Kreuzblock, das Kreuzloch zur Mitte. Schiebe in jedes Kreuzloch einen blauen Achsstift, Kreuzende zuerst. Beide Stifte zeigen in dieselbe Richtung.
+""", MORE)
+for s in (-1, 1):
+    way(z=-70)
+    put(42003, RED, s*3, -2, 4, 'Yxz' if s > 0 else 'yXz', 2)
+    way(0, -60, -70)
+    pin(2*s, -2.5, 4, 'y', 43093)
+stage(58, 58, [-1, 1, -.45, 0, 1, 0], """
+Slide the unit in from the side with the 5L beam at the front. Line up both blue pins with the holes from step 56. Press both pins straight into the frame.
+Skyv enheten inn fra siden med 5L-bjelken foran. Rett inn de to blå pinnene mot hullene fra trinn 56. Trykk begge pinnene rett inn i rammen.
+Заведите узел сбоку, балкой 5L вперёд. Совместите два синих штифта с отверстиями из шага 56. Вдавите оба штифта прямо в раму.
+Schiebe die Einheit von der Seite ein, mit dem 5L-Träger vorne. Richte die beiden blauen Stifte auf die Löcher aus Schritt 56 aus. Drücke beide Stifte gerade in den Rahmen.
+""")
+dock(y=42)
+behind([.24, .82, -.52, 0, 1, 0], [146, *docked], zoom=60)
 
 # Page 45, insets. The lower bores carry the pivot across X. Only the upper axle
 # sockets face the frame along Z. Their pins fill the cross bar of the frame.
@@ -1169,10 +1226,10 @@ for s in (-1, 1):
     put(59443, RED, s*4.5, 5, 9, 'yzx')
 
 stage(53, 53, right, """
-Press a double bent beam onto the 6L axle and the front long blue pin. Pin its foot to the frame with a blue axle pin.
-Trykk en dobbeltbøyd bjelke på 6L-akselen og den fremste lange blå pinnen. Fest foten til rammen med en blå akselpinne.
-Наденьте дважды изогнутую балку на ось 6L и передний длинный синий штифт. Закрепите её нижний конец на раме синим осевым штифтом.
-Drücke einen doppelt gebogenen Träger auf die 6L-Achse und den vorderen langen blauen Stift. Befestige seinen Fuß mit einem blauen Achsstift am Rahmen.
+Push the cross end of a blue axle pin into the foot of the double bent beam. Line up the 6L axle, the front long blue pin and the round end at the frame. Press all three in together.
+Trykk kryssenden av en blå akselpinne inn i foten på den dobbeltbøyde bjelken. Rett inn 6L-akselen, den fremste lange blå pinnen og den runde enden ved rammen. Trykk inn alle tre samtidig.
+Вставьте крестовой конец синего осевого штифта в нижний конец дважды изогнутой балки. Совместите ось 6L, передний длинный синий штифт и круглый конец у рамы с отверстиями. Вставьте все три одновременно.
+Stecke das Kreuzende eines blauen Achsstifts in den Fuß des doppelt gebogenen Trägers. Richte die 6L-Achse, den vorderen langen blauen Stift und das runde Ende am Rahmen aus. Drücke alle drei zugleich hinein.
 """)
 rear_arch(1)
 rear_pin(53, right, 1)
@@ -1209,68 +1266,11 @@ pose([count()], y=-90)
 for x in (-4, 4):
     arrow((x, -5, -2), (x, -1.7, -2))
 
-# Pages 57-59. The bridge below is one unit. The 5L beam and the inner double pins
-# are on the player side, the outer ones and the red blocks on the motor side.
-# Each 32138 spans two adjacent holes. The blue pins go up into the grey frame.
-turned_over = [-1, .6, 1, 0, 1, 0]
-stage(57, 57, turned_over, """
-Turn the model over. Pull the target out of the frame until its red bush stops it. This makes room for the next unit.
-Snu modellen opp ned. Trekk målet ut av rammen til den røde bøssingen stopper det. Da blir det plass til neste enhet.
-Переверните модель. Вытяните мишень из рамы, пока её не остановит красная втулка. Так освободится место для следующего узла.
-Drehe das Modell um, die Unterseite nach oben. Ziehe das Ziel aus dem Rahmen, bis die rote Buchse es stoppt. So entsteht Platz für die nächste Einheit.
-""")
-# The bridge fits between lever and target only when the target is out to its stop.
-pose(wheel, y=-80)
-arrow((3.6, -5.5, 5.5), (3.6, -9, 5.5))
-stage(58, 58, [-1, 1, .27, 0, 1, 0], """
-On the table, press two grey double pins into a 5L beam, one into holes 1 and 2, the other into holes 4 and 5.
-Trykk på bordet to grå dobbeltpinner i en 5L-bjelke, den ene i hull 1 og 2, den andre i hull 4 og 5.
-На столе вставьте в балку 5L два серых двойных штифта: один в отверстия 1 и 2, другой в отверстия 4 и 5.
-Drücke auf dem Tisch zwei graue Doppelstifte in einen 5L-Träger, einen in die Löcher 1 und 2, den anderen in die Löcher 4 und 5.
-""", True)
-beam(5, 0, -2, 8, 'x', 'z')
-way(z=-60)
-for s in (-1, 1):
-    put(32138, GREY, s*1.5, -2, 7, 'zxy')
-stage(58, 58, [-1, 1, 1, 0, 1, 0], """
-Press a 15L beam onto each double pin with its last two holes. The beams point outward, one to each side. Press another double pin into holes 3 and 4 of each 15L beam, counted from the middle.
-Trykk en 15L-bjelke på hver dobbeltpinne med de to siste hullene. Bjelkene peker utover, én til hver side. Trykk en ny dobbeltpinne i hull 3 og 4 i hver 15L-bjelke, talt fra midten.
-Наденьте на каждый двойной штифт балку 15L двумя последними отверстиями. Балки смотрят наружу, по одной в каждую сторону. Вставьте ещё по двойному штифту в отверстия 3 и 4 каждой балки 15L, считая от середины.
-Drücke auf jeden Doppelstift einen 15L-Träger mit seinen letzten zwei Löchern. Die Träger zeigen nach außen, einer zu jeder Seite. Drücke je einen weiteren Doppelstift in die Löcher 3 und 4 jedes 15L-Trägers, von der Mitte gezählt.
-""", MORE)
-way(z=-60)
-for s in (-1, 1):
-    beam(15, 8*s, -2, 6, 'x', 'z')
-way(z=-120)
-for s in (-1, 1):
-    put(32138, GREY, s*3.5, -2, 5, 'zxy')
-stage(58, 58, [-1, 1, 1, 0, 1, 0], """
-Press a red 3L cross block onto each free double pin, its cross hole toward the middle. Push a blue axle pin, cross end first, into each cross hole. Both pins point the same way.
-Trykk en rød 3L-kryssblokk på hver ledige dobbeltpinne, med krysshullet mot midten. Skyv en blå akselpinne, kryssenden først, inn i hvert krysshull. Begge pinnene peker samme vei.
-Наденьте на каждый свободный двойной штифт красный переходник 3L, крестовым отверстием к середине. Вставьте в каждое крестовое отверстие синий осевой штифт крестовым концом. Оба штифта смотрят в одну сторону.
-Drücke auf jeden freien Doppelstift einen roten 3L-Kreuzblock, das Kreuzloch zur Mitte. Schiebe in jedes Kreuzloch einen blauen Achsstift, Kreuzende zuerst. Beide Stifte zeigen in dieselbe Richtung.
-""", MORE)
-for s in (-1, 1):
-    way(z=-70)
-    put(42003, RED, s*3, -2, 4, 'Yxz' if s > 0 else 'yXz', 2)
-    way(0, -60, -70)
-    pin(2*s, -2.5, 4, 'y', 43093)
-stage(58, 58, turned_over, """
-Slide the unit in from the side, between lever and target, with the 5L beam at the front. Swing the lever forward a little. Push the two blue pins into the grey frame above the wheel.
-Skyv enheten inn fra siden, mellom vippearmen og målet, med 5L-bjelken foran. Sving vippearmen litt fremover. Trykk de to blå pinnene inn i den grå rammen over hjulet.
-Вставьте узел сбоку между рычагом и мишенью, балкой 5L вперёд. Немного отведите рычаг вперёд. Вставьте два синих штифта в серую раму над колесом.
-Schiebe die Einheit von der Seite zwischen Hebel und Ziel, den 5L-Träger nach vorn. Schwenke den Hebel etwas nach vorn. Drücke die zwei blauen Stifte in den grauen Rahmen über dem Rad.
-""")
-dock()
-pose(wheel, y=-80, pale=True)
-pose(arm, tilt=14, about=(-1, 9), pale=True)
-pose(docked, 180, 20)
-arrow((17, 0, 7.5), (9, 0, 7.5))
 stage(58, 59, [-.58, 1, 1, 0, 1, 0], """
-Push the target back in. Push a long red pin from the front through each 15L beam into the red cross block behind it. Put a ball pin into the middle hole of the 3L beam, with the ball at the back.
-Skyv målet inn igjen. Skyv en lang rød pinne forfra gjennom hver 15L-bjelke og inn i den røde kryssblokken bak. Sett en kulepinne i det midterste hullet i 3L-bjelken, med kulen bak.
-Задвиньте мишень обратно. Вставьте спереди через каждую балку 15L длинный красный штифт в красный переходник за ней. Вставьте шаровой штифт в среднее отверстие балки 3L, шаром назад.
-Schiebe das Ziel wieder hinein. Schiebe von vorn durch jeden 15L-Träger einen langen roten Stift in den roten Kreuzblock dahinter. Stecke einen Kugelstift in das mittlere Loch des 3L-Trägers, die Kugel nach hinten.
+Push a long red pin from the front through each 15L beam into the red cross block behind it. Put a ball pin into the middle hole of the 3L beam, with the ball at the back.
+Skyv en lang rød pinne forfra gjennom hver 15L-bjelke og inn i den røde kryssblokken bak. Sett en kulepinne i det midterste hullet i 3L-bjelken, med kulen bak.
+Вставьте спереди через каждую балку 15L длинный красный штифт в красный переходник за ней. Вставьте шаровой штифт в среднее отверстие балки 3L, шаром назад.
+Schiebe von vorn durch jeden 15L-Träger einen langen roten Stift in den roten Kreuzblock dahinter. Stecke einen Kugelstift in das mittlere Loch des 3L-Trägers, die Kugel nach hinten.
 """)
 way(z=80)
 for s in (-1, 1):
@@ -1511,10 +1511,10 @@ for s in (-1, 1):
     for x in (-18, -22):
         pin(x, 4.5, 3+6*s, 'y')
 stage(97, 97, upside_down, """
-Put six AA batteries or the rechargeable battery into the EV3, both fit. Lay it on its screen. Press the bent beams into the middle hole at each corner, with the bent ends away from the USB socket.
-Sett seks AA-batterier eller det oppladbare batteriet i EV3, begge passer. Legg den med skjermen ned. Trykk de bøyde bjelkene i det midterste hullet i hvert hjørne, med de bøyde endene bort fra USB-kontakten.
-Вставьте в EV3 шесть батареек AA или аккумулятор, подходит и то и другое. Положите его экраном вниз. Вставьте изогнутые балки в среднее отверстие в каждом углу, изогнутыми концами от USB-разъёма.
-Setze sechs AA-Batterien oder den Akku in den EV3 ein, beides passt. Lege ihn auf das Display. Drücke die gebogenen Träger in das mittlere Loch an jeder Ecke, die gebogenen Enden weg von der USB-Buchse.
+Fit the rechargeable pack or six AA cells. Lay the EV3 screen down. Press the beams into the middle holes, bends away from USB.
+Sett i batteripakken eller seks AA-batterier. Legg EV3 med skjermen ned. Trykk bjelkene i de midterste hullene, bøyene bort fra USB.
+Вставьте аккумулятор или шесть батареек AA. Положите EV3 экраном вниз. Вставьте балки в средние отверстия изгибами от USB.
+Setze den Akku oder sechs AA-Batterien ein. Lege den EV3 aufs Display. Drücke die Träger in die mittleren Löcher, Biegungen weg vom USB-Anschluss.
 """)
 way(y=-110)
 put(95646, WHITE, -20, 0, 3, 'XyZ', 0)
@@ -1624,10 +1624,10 @@ Drücke von der Rückseite eine gewölbte weiße Verkleidung auf die zwei schwar
 way(z=-90)
 put(61070, WHITE, -20.2, -9.6, 3, 'Zyx')
 stage(108, 108, [1, -.5, -.6], """
-Slide the infrared sensor onto the 5L axle by its middle hole. Its black front points to the side the arm leans to.
-Skyv IR-sensoren inn på 5L-akselen med det midterste hullet. Den svarte fronten peker til siden armen heller mot.
-Наденьте инфракрасный датчик на ось 5L средним отверстием. Его чёрная передняя сторона смотрит туда, куда наклонён рычаг.
-Schiebe den Infrarotsensor mit dem mittleren Loch auf die 5L-Achse. Seine schwarze Vorderseite zeigt zu der Seite, zu der sich der Arm neigt.
+Plug a 25 cm cable into the infrared sensor first. Slide its middle hole onto the 5L axle. The black front faces the way the arm leans.
+Koble først en 25 cm-kabel til IR-sensoren. Skyv det midterste hullet inn på 5L-akselen. Den svarte fronten vender dit armen heller.
+Сначала подключите кабель 25 см к ИК-датчику. Наденьте датчик средним отверстием на ось 5L. Чёрная сторона смотрит туда, куда наклонён рычаг.
+Stecke zuerst ein 25-cm-Kabel in den Infrarotsensor. Schiebe das mittlere Loch auf die 5L-Achse. Die schwarze Vorderseite zeigt in die Richtung, in die sich der Arm neigt.
 """)
 way(z=140)
 put(95654, WHITE, -20.2, -6.6, 6, 'zyX', 0)
@@ -1668,7 +1668,7 @@ for z in (3, 5):
 stage(111, 111, SIDE, """
 Press the long arm of an L beam onto the two pins, with its holes 3 and 5. The corner is hole 1 and sticks out past the 7L beam. Put black pins into holes 2 and 4.
 Trykk den lange armen på en L-bjelke på de to pinnene, med hull 3 og 5. Hjørnet er hull 1 og stikker ut forbi 7L-bjelken. Sett svarte pinner i hull 2 og 4.
-Наденьте Г-образную балку длинным плечом на два штифта, отверстиями 3 и 5. Угол — это отверстие 1, он выступает за балку 7L. Вставьте чёрные штифты в отверстия 2 и 4.
+Наденьте Г-образную балку длинным плечом на два штифта, отверстиями 3 и 5. Угол у отверстия 1 выступает за балку 7L. Вставьте чёрные штифты в отверстия 2 и 4.
 Drücke den langen Arm eines L-Trägers mit den Löchern 3 und 5 auf die zwei Stifte. Die Ecke ist Loch 1 und steht über den 7L-Träger hinaus. Stecke schwarze Stifte in die Löcher 2 und 4.
 """, MORE)
 way(-70)
@@ -1683,18 +1683,19 @@ Trykk hjørnet og den korte armen på L-bjelken på de to ledige pinnene på den
 Drücke die Ecke und den kurzen Arm des L-Trägers auf die zwei freien Stifte des grauen Blocks.
 """)
 dock(-110)
-lead(112, [-1, .7, -.15], '25 cm', """
-Look under the two panels from behind. Plug a 25 cm cable into the back of the infrared sensor. Lead it down along the arm and leave the other end free.
-Se under de to panelene bakfra. Koble en 25 cm-kabel til baksiden av IR-sensoren. Før den ned langs armen, og la den andre enden være fri.
-Посмотрите сзади под две панели. Подключите кабель 25 см к задней стороне инфракрасного датчика. Проведите его вниз вдоль рычага, другой конец пока оставьте свободным.
-Schau von hinten unter die zwei Verkleidungen. Stecke ein 25-cm-Kabel hinten in den Infrarotsensor. Führe es am Arm entlang nach unten und lass das andere Ende frei.
-""", (-25, -4, 11), (-24, -7, 11), (-23, -8.5, 9), (-21.6, -8.8, 6.2))
+stage(112, 112, [-.5, .22, .97], """
+Check that the cable comes down between the two white panels. Run it along the arm and leave the plug free.
+Sjekk at kabelen går ned mellom de to hvite panelene. Før den langs armen og la pluggen være løs.
+Проверьте, что кабель спускается между белыми панелями. Проведите его вдоль рычага и оставьте штекер свободным.
+Prüfe, ob das Kabel zwischen den weißen Verkleidungen nach unten läuft. Führe es am Arm entlang und lass den Stecker frei.
+""")
+CABLES[154] = {'25 cm': 1}
 sensor = since(home)
 begin(1)
 stage(113, 113, [-1, -1, 1], """
 Press the arm onto the free side of the EV3. The grey block goes into the upright holes by ports 1 to 4, the black pin into the row by ports A to D. The sensor looks along the row of targets.
 Trykk armen på den frie siden av EV3. Den grå blokken går i den loddrette hullraden ved port 1 til 4, den svarte pinnen i hullene ved port A til D. Sensoren ser langs rekken av mål.
-Наденьте рычаг на свободную сторону EV3. Серый блок входит в вертикальный ряд отверстий у портов 1–4, чёрный штифт — в отверстие у портов A–D. Датчик смотрит вдоль ряда мишеней.
+Наденьте рычаг на свободную сторону EV3. Серый блок входит в вертикальный ряд отверстий у портов 1–4, чёрный штифт входит в отверстие у портов A–D. Датчик смотрит вдоль ряда мишеней.
 Drücke den Arm an die freie Seite des EV3. Der graue Block kommt in die senkrechten Löcher bei den Anschlüssen 1 bis 4, der schwarze Stift in die Reihe bei A bis D. Der Sensor blickt die Reihe der Ziele entlang.
 """)
 move(sensor, -130)
@@ -1808,10 +1809,10 @@ Drehe den Ständer um. Schiebe den Berührungssensor mit dem mittleren Loch auf 
 way(-90)
 put(95648, WHITE, -28, .4, Z0+7.2, (1,0,0,0,-.6,.8,0,-.8,-.6), 0)
 lead(120, [-1, .5, -.3], '25 cm', """
-Look at the stand from below. Plug a 25 cm cable into the touch sensor. Lead it through the foot and back past the sensor to the front, and leave the other end free.
-Se på stativet nedenfra. Koble en 25 cm-kabel til trykksensoren. Før den gjennom foten og tilbake forbi sensoren til fronten, og la den andre enden være fri.
-Посмотрите на стойку снизу. Подключите кабель 25 см к датчику касания. Проведите его через опору и обратно мимо датчика вперёд, другой конец оставьте свободным.
-Schau den Ständer von unten an. Stecke ein 25-cm-Kabel in den Berührungssensor. Führe es durch den Fuß und zurück am Sensor vorbei nach vorn, und lass das andere Ende frei.
+From below, plug a 25 cm cable into the touch sensor. Loop it forward under the sensor, clear of the foot and the stack of beams. Leave the other end free.
+Sett en 25 cm kabel i trykksensoren nedenfra. Legg en løkke fremover under sensoren, utenom foten og stabelen med bjelker. La den andre enden være løs.
+Снизу подключите провод 25 см к датчику касания. Выведите петлю вперёд под датчиком, в обход ножки и стопки балок. Оставьте второй конец свободным.
+Stecke von unten ein 25-cm-Kabel in den Berührungssensor. Lege eine Schlaufe unter dem Sensor nach vorne, am Fuß und am Trägerstapel vorbei. Lass das andere Ende frei.
 """, (-28, 6, 1), (-28, 6, 6), (-28, 4.4, 9.2), (-28, 3, 10.2))
 stage(121, 121, FOOT, """
 Close the foot with the last long bent beam. It goes onto the two axle ends and the two pins of the grey block. Do not pinch the cable.
@@ -1863,3 +1864,182 @@ Stecke das freie Ende des Kabels vom Berührungssensor in Anschluss 1, der den Z
 near(130)
 move([*stand, brick])
 arrow((-28, 3, 12), (-22, 3, 14), (-17.5, 1.7, 12), (-17.2, .9, 9.8))
+
+MARKS = True
+
+# Complementary views of the receiving holes and exposed pin ends.
+from assembly import again, section
+CLOSE, SECTIONS = {}, {}
+again(globals(), 4, [0.35, -0.57, 0.74], close=65)
+again(globals(), 6, [-0.67, -0.57, 0.47], close=65)
+again(globals(), 9, [0.33, -0.88, 0.33], close=65)
+again(globals(), 13, [-0.39, -0.37, -0.84], close=65)
+again(globals(), 16, [-0.28, -0.74, 0.61], close=65)
+again(globals(), 19, [-0.58, -0.57, 0.58], close=65)
+again(globals(), 25, [-0.39, 0.37, -0.84], close=65)
+again(globals(), 31, [-0.58, -0.57, -0.58], close=65)
+again(globals(), 33, [-0.39, 0.37, -0.84], close=65)
+again(globals(), 38, [0.38, -0.88, -0.27], close=75)
+POSE["38a"] = POSE["38"]
+again(globals(), 40, [0.33, 0.62, 0.71], close=65)
+again(globals(), 41, [-0.39, 0.37, 0.84], close=65)
+again(globals(), 43, [-0.47, -0.57, 0.67], close=65)
+again(globals(), 44, [0.35, -0.57, 0.74], close=65)
+again(globals(), 52, [-0.33, -0.88, 0.33], close=65)
+again(globals(), 55, [-0.58, -0.57, 0.58], close=65)
+again(globals(), 61, [-0.39, -0.37, -0.84], close=65)
+again(globals(), 69, [-0.35, -0.57, 0.74], close=65)
+again(globals(), 76, [-0.35, -0.57, -0.74], close=65)
+again(globals(), 82, [0.35, -0.57, 0.74], close=65)
+again(globals(), 83, [-0.38, -0.74, -0.55], close=65)
+again(globals(), 57, [0.71, 0.62, 0.33], close=65)
+again(globals(), 85, [0.15, 0.82, -0.55], close=65)
+again(globals(), 93, [0.84, 0.37, -0.39], close=65)
+again(globals(), 94, [-0.38, -0.88, -0.27], close=65)
+again(globals(), 100, [-0.35, -0.57, 0.74], close=65)
+again(globals(), 102, [0.67, -0.57, 0.47], close=65)
+again(globals(), 105, [-0.33, -0.88, 0.33], close=65)
+again(globals(), 110, [0.35, -0.57, -0.74], close=65)
+# Isolate the receiving block. Its transverse pins hide the end of the arrow.
+again(globals(), 111, [.59, -.57, -.74], close=65)
+eye, _, first, last = DETAILS[111][0]
+DETAILS[111][0] = (eye, [290], first, last)
+again(globals(), 112, [0.28, -0.74, 0.61], close=65)
+again(globals(), 115, [0.58, -0.57, 0.58], close=65)
+again(globals(), 121, [0.39, 0.37, -0.84], close=65)
+again(globals(), 126, [0.38, -0.74, 0.55], close=65)
+again(globals(), 126, [-0.47, -0.74, 0.47], close=65)
+again(globals(), 131, [0.38, -0.74, 0.55], close=65)
+again(globals(), 132, [0.07, -0.57, -0.82], close=65)
+again(globals(), 136, [0.66, 0.37, -0.66], close=65)
+again(globals(), 139, [-0.38, -0.74, 0.55], close=65)
+again(globals(), 146, [-0.35, -0.57, 0.74], close=65)
+again(globals(), 151, [0.74, -0.57, 0.35], close=65)
+again(globals(), 153, [0.74, -0.57, -0.35], close=65)
+again(globals(), 154, [0.7, -0.17, -0.7], close=65)
+again(globals(), 155, [0.28, -0.74, 0.61], close=65)
+again(globals(), 165, [-0.38, -0.74, 0.55], close=65)
+again(globals(), 176, [0.35, -0.57, 0.74], close=65)
+section(SECTIONS, 2, 1, 2, 6, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 3, 1, 2, 6, 7, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 6, 1, 2, 6, 7, 16, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 12, 1, 2, 6, 7, 16, 29, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 8, 23, 7, 10, 21, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 10, 23, 7, 10, 21, 25, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 11, 23, 7, 10, 21, 25, 26, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 67, 183, 180, 182, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 68, 183, 180, 182, 186, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 94, 23, 7, 10, 21, 25, 26, 181, 186, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 18, 42, 40, 43, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 25, 42, 40, 43, 58, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 94, 42, 40, 43, 58, 208, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 20, 47, 48, 50, 51, eye=[-1.0, 0, 0], width=64)
+section(SECTIONS, 22, 47, 46, 48, 50, 51, 52, eye=[-1.0, 0, 0], width=64)
+section(SECTIONS, 32, 82, 81, 83, eye=[-1.0, 0, 0], width=64)
+section(SECTIONS, 35, 82, 81, 83, 91, eye=[-1.0, 0, 0], width=64)
+section(SECTIONS, 34, 89, 86, 88, eye=[-1.0, 0, 0], width=64)
+section(SECTIONS, 36, 93, 94, 96, eye=[0, 0, -1.0], width=64)
+section(SECTIONS, 37, 93, 94, 96, 97, 99, eye=[0, 0, -1.0], width=64)
+section(SECTIONS, 38, 93, 72, 73, 74, 94, 96, 97, 99, 100, 101, 102, 103, eye=[0, 0, -1.0], width=64)
+section(SECTIONS, 39, 105, 104, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 41, 105, 104, 116, 118, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 45, 129, 104, 127, 130, eye=[-1.0, 0, 0], width=64)
+section(SECTIONS, 94, 136, 28, 135, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 48, 136, 135, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 49, 137, 138, 139, 140, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 51, 137, 120, 138, 139, 140, 141, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 53, 150, 146, 151, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 78, 150, 146, 151, 210, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 80, 217, 214, 216, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 81, 217, 214, 216, 220, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 82, 150, 146, 151, 210, 214, 218, 220, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 55, 153, 133, 146, 152, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 54, 153, 146, 152, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 69, 183, 146, 179, 180, 182, 186, 187, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 70, 188, 189, 191, 192, eye=[-1.0, 0, 0], width=64)
+section(SECTIONS, 72, 188, 187, 189, 191, 192, 193, eye=[-1.0, 0, 0], width=64)
+section(SECTIONS, 126, 213, 212, 289, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 86, 230, 229, eye=[-1.0, 0, 0], width=64)
+section(SECTIONS, 93, 230, 108, 229, 234, eye=[-1.0, 0, 0], width=64)
+section(SECTIONS, 87, 230, 229, 234, eye=[-1.0, 0, 0], width=64)
+section(SECTIONS, 91, 248, 246, 249, 250, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 92, 254, 250, 255, eye=[-1.0, 0, 0], width=64)
+section(SECTIONS, 95, 260, 59, 60, 157, eye=[-1.0, 0, 0], width=64)
+section(SECTIONS, 98, 262, 263, 267, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 99, 262, 263, 267, 268, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 102, 262, 263, 267, 268, 277, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 108, 262, 263, 267, 268, 277, 290, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 104, 284, 268, 271, 282, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 126, 284, 215, 220, 268, 271, 282, 286, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 106, 284, 268, 271, 282, 286, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 113, 303, 301, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 114, 303, 301, 304, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 120, 316, 314, 317, 318, 319, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 126, 303, 209, 301, 304, 319, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 116, 308, 309, 311, 312, eye=[-1.0, 0, 0], width=64)
+section(SECTIONS, 118, 308, 307, 309, 311, 312, 313, eye=[-1.0, 0, 0], width=64)
+section(SECTIONS, 127, 332, 158, 320, 321, eye=[-1.0, 0, 0], width=64)
+section(SECTIONS, 130, 341, 339, 340, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 138, 361, 359, 360, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 151, 385, 381, 387, eye=[-1.0, 0, 0], width=64)
+section(SECTIONS, 155, 385, 381, 387, 394, eye=[-1.0, 0, 0], width=64)
+section(SECTIONS, 152, 388, 387, 389, eye=[-1.0, 0, 0], width=64)
+section(SECTIONS, 154, 388, 387, 389, 393, eye=[-1.0, 0, 0], width=64)
+section(SECTIONS, 156, 388, 387, 389, 393, 394, 395, eye=[-1.0, 0, 0], width=64)
+section(SECTIONS, 164, 408, 406, 410, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 173, 408, 406, 410, 430, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 171, 409, 406, 429, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 165, 411, 410, 412, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 170, 411, 410, 412, 428, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 169, 421, 412, 420, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 167, 421, 420, eye=[0, -1.0, 0], width=64)
+def wire(device, cm, step, points):
+    return dict(brick=376, device=device, cm=cm, ways=[
+        (step, dict(ends='device brick', points=points))])
+
+LEADS = {
+    'A': wire(104, 35, 147, [(0,-2,-236),(0,-2,-288),(-38,-34,-340),(-180,-44,-354),(-300,-36,-328),(-343,18,-202),(-343,18,-84)]),
+    'B': wire(16, 35, 148, [(180,59,-224),(180,59,-260),(138,48,-313),(-95,27,-338),(-312,29,-306),(-371,18,-158),(-371,18,-84)]),
+    'C': wire(277, 25, 149, [(-180,59,-224),(-180,59,-268),(-219,73,-320),(-328,83,-313),(-398,65,-232),(-399,18,-136),(-399,18,-84)]),
+    '4': wire(393, 25, 162, [(-438,-178,120),(-440,-178,120),(-447,-170,120),(-464,-128,143),
+                             (-480,-86,197),(-487,-43,277),(-466,1,311),(-457,18,266),(-457,18,204)]),
+    '1': wire(429, 25, 177, [(-560,63,200),(-560,71,194),(-560,89,190),(-560,99,195),
+                             (-550,98,229),(-485,71,324),(-399,60,356),(-343,18,276),(-343,18,204)]),
+}
+# Fold immediately below the curved white panels. The sensor end goes in first.
+LEADS['4']['ways'][0][1]['fold'] = True
+for port, first in [('4', 155), ('1', 172)]:
+    ways = LEADS[port]['ways']
+    ways.insert(0, (first, dict(ways[0][1], ends='device')))
+for n in (147, 148, 149, 160, 162, 172, 177):
+    ARROWS.pop(str(n), None)
+
+EXTRA = [(178, ['Change the batteries', 'Bytt batterier', 'Замена батареек', 'Batterien wechseln'])]
+OFF = {178, 179}
+GONE = [(179, 179, [373, 374, 375])]
+LID = {'179': (brick, 90)}
+stage(123, 123, [-.55, 1, .95], """
+Switch off the EV3. Lift the end with the screen. Pull off the bent beam under ports 1 to 4 with both pins.
+Slå av EV3. Løft enden med skjermen. Trekk av den bøyde bjelken under port 1 til 4 med begge pinnene.
+Выключите EV3. Приподнимите край с экраном. Снимите изогнутую балку под портами 1–4 вместе с двумя штифтами.
+Schalte den EV3 aus. Hebe das Ende mit dem Display an. Ziehe den gebogenen Träger unter den Anschlüssen 1 bis 4 mit beiden Stiften ab.
+""")
+move([373, 374, 375], y=85)
+near(100)
+stage(123, 123, [0.4, 1, 0.65], """
+Lift the lid and change all six AA cells. Close the lid. Press the beam back into the same holes.
+Løft lokket og bytt alle seks AA-batteriene. Lukk lokket. Trykk bjelken tilbake i de samme hullene.
+Снимите крышку и замените все шесть батареек AA. Закройте крышку. Вставьте балку в те же отверстия.
+Öffne den Deckel und wechsle alle sechs AA-Batterien. Schließe den Deckel. Drücke den Träger wieder in dieselben Löcher.
+""")
+move([brick])
+near(105)
+
+
+# The plug needs more room than the slot between the curved panels.
+# Carry the loose end with the sensor while sliding it onto the axle.
+loose = LEADS['4']['ways'][0][1]
+LEADS['4']['ways'].insert(0, (154, dict(loose, away=True,
+    points=[(x, y, z+140) for x, y, z in loose['points']])))
+DETAILS[154].append(([-.5, .22, .97], [], 392, 393))
+PULL['154b'] = [([393], (0, 0, 140))]

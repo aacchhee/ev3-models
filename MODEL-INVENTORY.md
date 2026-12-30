@@ -116,7 +116,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Upright Rover](robots/upright-rover) | Work in progress | [LDraw](cad/vehicles/geometry/models/fll-377/model.ldr) |
 | [Upright Rover, one core set](robots/upright-rover-core) | Illustrated | [LDraw](cad/variants/upright-rover-core/model.ldr) |
 | [Volume Meter](robots/volume-meter) | Work in progress | [LDraw](cad/machines/geometry/models/fll-761/model.ldr) |
-| [WACK3M](robots/wack3m) | Original guide only | [LDraw](cad/bonus/geometry/models/wack3m/model.ldr) |
+| [WACK3M](robots/wack3m) | Illustrated | [LDraw](cad/bonus/geometry/models/wack3m/model.ldr) |
 | [Wytch3](robots/wytch3) | Illustrated | [LDraw](cad/classroom/geometry/models/wytch3/model.ldr) |
 
 [Work in progress](https://github.com/aacchhee/ev3-models/tree/development/robots) · [More proprietary robots](https://aacchhee.github.io/brickstudio/editor/proprietary.html)

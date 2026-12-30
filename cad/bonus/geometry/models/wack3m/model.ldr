@@ -166,13 +166,13 @@
 1 0 -76.769303 48.342982 380 -0.091 0 0.995851 0.995851 0 0.091 0 1 0 32316.dat
 1 4 -118.423339 64.62 380 -0.091 0 0.995851 0.995851 0 0.091 0 1 0 32525.dat
 0 STEP
-0 // 36 | PDF 30-30 | On the table, put a tyre on each of the two large rims. Push an 8L axle with stop through the first wheel, up to its stop. Slide a yellow half bush on against the wheel.
+0 // 36 | PDF 30-30 | Put one tyre on one large rim. Slide it onto the 8L axle up to the stop, with its hub away from the stop. Push a yellow half bush against the hub.
 1 72 -214.025025 55.884 400 -0.995851 0.091 0 -0.091 -0.995851 0 0 0 1 55013.dat
 1 0 -291.701394 48.786 400 0 -0.091 -0.995851 0 0.995851 -0.091 1 0 0 56145.dat
 1 0 -291.701394 48.786 400 0 -0.091 -0.995851 0 0.995851 -0.091 1 0 0 44309.dat
 1 14 -264.81342 51.243 400 -0.091 0 0.995851 0.995851 0 0.091 0 1 0 32123a.dat
 0 STEP
-0 // 37 | PDF 30-30 | Slide the second wheel onto the axle. The hubs of the two wheels face each other. Lock it with a second yellow half bush.
+0 // 37 | PDF 30-30 | Fit the second tyre to the second rim. Slide the wheel on so the hubs face each other. Lock it with the second yellow half bush.
 1 0 -237.925446 53.7 400 0 -0.091 0.995851 0 0.995851 0.091 -1 0 0 56145.dat
 1 0 -237.925446 53.7 400 0 -0.091 0.995851 0 0.995851 0.091 -1 0 0 44309.dat
 1 14 -232.946192 54.155 400 -0.091 0 0.995851 0.995851 0 0.091 0 1 0 32123a.dat
@@ -228,7 +228,7 @@
 1 71 0 100 -20 1 0 0 0 1 0 0 0 1 64179.dat
 1 0 40 80 60 0 1 0 -1 0 0 0 0 1 41239.dat
 0 STEP
-0 // 47 | PDF 41-41 | On the other side, press a double bent beam onto the front long blue pin. Pin its foot to the frame with a blue axle pin.
+0 // 47 | PDF 41-41 | Push the cross end of a blue axle pin into the foot of the double bent beam. Fit the beam on the long blue pin and press the round end into the frame at the same time.
 1 0 60 -60 -20 0 -1 0 0 0 -1 1 0 0 32009.dat
 1 1 50 100 -20 1 0 0 0 1 0 0 0 1 43093.dat
 0 STEP
@@ -267,60 +267,81 @@
 0 STEP
 0 // 55 | PDF 44-44 | Push the frame onto the model from the side. The 6L axle with the red end connector goes through the cross hole at the top of the double bent beam. The two long blue pins are at the front.
 0 STEP
-0 // 56 | PDF 45-45 | On the table, put a black pin into one end hole of a 3L beam. Turn the beam around and put two black pins into its other two holes.
+0 // 56 | PDF 57-57 | Turn the model upside down. Find the middle hole on each long side of the grey frame. Use the next hole towards the motor on each side in step 60.
+0 STEP
+0 // 57 | PDF 58-58 | On the table, press two grey double pins into a 5L beam, one into holes 1 and 2, the other into holes 4 and 5.
+1 0 0 -40 160 0 0 -1 1 0 0 0 -1 0 32316.dat
+1 71 30 -40 140 0 1 0 0 0 1 1 0 0 32138.dat
+1 71 -30 -40 140 0 1 0 0 0 1 1 0 0 32138.dat
+0 STEP
+0 // 58 | PDF 58-58 | Press a 15L beam onto each double pin with its last two holes. The beams point outward, one to each side. Press another double pin into holes 3 and 4 of each 15L beam, counted from the middle.
+1 0 160 -40 120 0 0 -1 1 0 0 0 -1 0 32278.dat
+1 0 -160 -40 120 0 0 -1 1 0 0 0 -1 0 32278.dat
+1 71 70 -40 100 0 1 0 0 0 1 1 0 0 32138.dat
+1 71 -70 -40 100 0 1 0 0 0 1 1 0 0 32138.dat
+0 STEP
+0 // 59 | PDF 58-58 | Press a red 3L cross block onto each free double pin, its cross hole toward the middle. Push a blue axle pin, cross end first, into each cross hole. Both pins point the same way.
+1 4 60 -40 80 0 1 0 1 0 0 0 0 -1 42003.dat
+1 1 40 -50 80 0 0 -1 1 0 0 0 -1 0 43093.dat
+1 4 -60 -40 80 0 -1 0 -1 0 0 0 0 -1 42003.dat
+1 1 -40 -50 80 0 0 -1 1 0 0 0 -1 0 43093.dat
+0 STEP
+0 // 60 | PDF 58-58 | Slide the unit in from the side with the 5L beam at the front. Line up both blue pins with the holes from step 56. Press both pins straight into the frame.
+0 STEP
+0 // 61 | PDF 45-45 | On the table, put a black pin into one end hole of a 3L beam. Turn the beam around and put two black pins into its other two holes.
 1 0 40 -20 180 0 1 0 0 0 1 1 0 0 32523.dat
 1 0 50 -20 180 -1 0 0 0 -1 0 0 0 1 2780.dat
 1 0 50 0 180 -1 0 0 0 -1 0 0 0 1 2780.dat
 1 0 30 -40 180 -1 0 0 0 -1 0 0 0 1 2780.dat
 0 STEP
-0 // 57 | PDF 45-45 | Press the middle hole of a red 3L cross block onto the single pin, with its cross hole at the top. Push a blue axle pin, cross end first, into the cross hole. Push a long blue pin, short end first, into the bottom hole.
+0 // 62 | PDF 45-45 | Press the middle hole of a red 3L cross block onto the single pin, with its cross hole at the top. Push a blue axle pin, cross end first, into the cross hole. Push a long blue pin, short end first, into the bottom hole.
 1 4 20 -40 180 0 0 1 0 1 0 -1 0 0 42003.dat
 1 1 20 -60 170 0 1 0 0 0 1 1 0 0 43093.dat
 1 1 0 -20 180 -1 0 0 0 -1 0 0 0 1 6558.dat
 0 STEP
-0 // 58 | PDF 45-45 | Hang the lever, a long bent beam, on the long blue pin. Use the hole next to the cross hole of its long arm. Press a second red block, with a blue axle pin in its top, onto the pin end.
+0 // 63 | PDF 45-45 | Hang the lever, a long bent beam, on the long blue pin. Use the hole next to the cross hole of its long arm. Press a second red block, with a blue axle pin in its top, onto the pin end.
 1 0 0 -36 192 0 -1 0 -0.6 0 0.8 -0.8 0 -0.6 32271.dat
 1 4 -20 -40 180 0 0 1 0 1 0 -1 0 0 42003.dat
 1 1 -20 -60 170 0 1 0 0 0 1 1 0 0 43093.dat
 0 STEP
-0 // 59 | PDF 45-45 | Pin a second 3L beam to the middle of the second red block. Put two black pins into its free holes. Both beams stand on the outside.
+0 // 64 | PDF 45-45 | Pin a second 3L beam to the middle of the second red block. Put two black pins into its free holes. Both beams stand on the outside.
 1 0 -40 -20 180 0 1 0 0 0 1 1 0 0 32523.dat
 1 0 -50 -20 180 -1 0 0 0 -1 0 0 0 1 2780.dat
 1 0 -50 0 180 -1 0 0 0 -1 0 0 0 1 2780.dat
 1 0 -30 -40 180 -1 0 0 0 -1 0 0 0 1 2780.dat
 0 STEP
-0 // 60 | PDF 45-45 | Push the two blue axle pins of the lever unit into the front crossbar of the upper frame, into the two outer holes. The short arm of the lever points back. The lever swings freely.
+0 // 65 | PDF 45-45 | Push the two blue axle pins of the lever unit into the front crossbar of the upper frame, into the two outer holes. The short arm of the lever points back. The lever swings freely.
 0 STEP
-0 // 61 | PDF 46-46 | On the other side, press a double bent beam onto four pins. From the top these are the long blue pin, two black pins of the lever unit and the black pin in the 13L beam.
+0 // 66 | PDF 46-46 | On the other side, press a double bent beam onto four pins. From the top these are the long blue pin, two black pins of the lever unit and the black pin in the 13L beam.
 1 0 60 -60 180 0 1 0 0 0 -1 -1 0 0 32009.dat
 0 STEP
-0 // 62 | PDF 47-47 | On the table, push a long red pin, slotted end first, into the end hole of a 9L beam. Push a 6L axle through the cross hole of a red cross block and the middle hole of the beam.
+0 // 67 | PDF 47-47 | On the table, push a long red pin, slotted end first, into the end hole of a 9L beam. Push a 6L axle through the cross hole of a red cross block and the middle hole of the beam.
 1 0 80 -60 100 0 1 0 -1 0 0 0 0 1 40490.dat
 1 4 80 -60 20 -1 0 0 0 -1 0 0 0 1 32054.dat
 1 4 100 -60 100 1 0 0 0 1 0 0 0 1 6536.dat
 1 0 70 -60 100 -1 0 0 0 -1 0 0 0 1 3706.dat
 0 STEP
-0 // 63 | PDF 47-47 | Work on the side of the red block. Press two grey blocks with four pins into holes 2 and 4 and holes 6 and 8 of the 9L beam. Press a second 9L beam onto the grey blocks and the axle.
+0 // 68 | PDF 47-47 | Work on the side of the red block. Press two grey blocks with four pins into holes 2 and 4 and holes 6 and 8 of the 9L beam. Press a second 9L beam onto the grey blocks and the axle.
 1 71 100 -60 60 0 0 -1 -1 0 0 0 1 0 48989.dat
 1 71 100 -60 140 0 0 -1 -1 0 0 0 1 0 48989.dat
 1 0 120 -60 100 0 1 0 -1 0 0 0 0 1 40490.dat
 0 STEP
-0 // 64 | PDF 47-47 | Hold a red straight connector inside the upper frame, its round hole upright. Push the unit on, its 6L axle through the frame into the connector. The long red pin goes into the double bent beam at the back.
+0 // 69 | PDF 47-47 | Hold a red straight connector inside the upper frame, its round hole upright. Push the unit on, its 6L axle through the frame into the connector. The long red pin goes into the double bent beam at the back.
 1 4 0 -60 100 0 0 -1 1 0 0 0 -1 0 32034.dat
 0 STEP
-0 // 65 | PDF 48-48 | Build the target on the table. Slide the wheel with its tyre onto an 8L axle with stop, then the gear with 36 teeth. Push both against the stop and lock them with a yellow half bush.
+0 // 70 | PDF 48-48 | Build the target on the table. Slide the wheel with its tyre onto an 8L axle with stop, then the gear with 36 teeth. Push both against the stop and lock them with a yellow half bush.
 1 72 0 -32 100 0 0 -1 -1 0 0 0 1 0 55013.dat
 1 71 0 -105 100 0 -1 0 0 0 1 -1 0 0 4185b.dat
 1 0 0 -105 100 0 -1 0 0 0 1 -1 0 0 2815.dat
 1 0 0 -90 100 0 -1 0 0 0 1 -1 0 0 32498.dat
 1 14 0 -75 100 0 -1 0 0 0 1 -1 0 0 32123a.dat
 0 STEP
-0 // 66 | PDF 48-48 | Drop the target axle from above through the round hole of the red connector. The target slides up and down easily.
+0 // 71 | PDF 48-48 | Drop the target axle from above through the round hole of the red connector. The target slides up and down easily.
 0 STEP
-0 // 67 | PDF 49-49 | Swing the lever forward, away from the axle. Push a red bush onto the axle from below, level with the axle end. Swing the lever back, so that its short arm lies under the axle.
+0 // 72 | PDF 49-49 | Swing the lever forward, away from the axle. Push a red bush onto the axle from below, level with the axle end. Swing the lever back, so that its short arm lies under the axle.
 1 4 0 40 100 0 -1 0 0 0 1 -1 0 0 3713.dat
 0 STEP
-0 // 68 | PDF 50-50 | On the table, slide these onto a 9L axle: bush, red 3L cross block, bush, red 3L cross block, bush. The axle goes through the cross holes. It sticks out equally far at both ends.
+0 // 73 | PDF 50-50 | On the table, slide these onto a 9L axle: bush, red 3L cross block, bush, red 3L cross block, bush. The axle goes through the cross holes. It sticks out equally far at both ends.
 1 71 0 100 180 -1 0 0 0 -1 0 0 0 1 60485.dat
 1 4 20 80 180 1 0 0 0 -1 0 0 0 -1 42003.dat
 1 4 40 100 180 0 0 -1 -1 0 0 0 1 0 3713.dat
@@ -328,76 +349,55 @@
 1 4 -40 100 180 0 0 -1 -1 0 0 0 1 0 3713.dat
 1 4 0 100 180 0 0 -1 -1 0 0 0 1 0 3713.dat
 0 STEP
-0 // 69 | PDF 50-50 | Put a black pin into the middle hole of each red block. Press a 3L beam onto them with its two end holes. Its middle hole stays free until step 85.
+0 // 74 | PDF 50-50 | Put a black pin into the middle hole of each red block. Press a 3L beam onto them with its two end holes. Its middle hole stays free until step 85.
 1 0 20 80 170 0 1 0 0 0 1 1 0 0 2780.dat
 1 0 -20 80 170 0 1 0 0 0 1 1 0 0 2780.dat
 1 0 0 80 160 0 0 -1 1 0 0 0 -1 0 32523.dat
 0 STEP
-0 // 70 | PDF 50-50 | Slide the unit in from the side, its axle through the foot of the front double bent beam. The 3L beam faces the motor.
+0 // 75 | PDF 50-50 | Slide the unit in from the side, its axle through the foot of the front double bent beam. The 3L beam faces the motor.
 0 STEP
-0 // 71 | PDF 51-51 | Put a black pin into each end hole of a 13L beam and hold it beside the lower frame, pins to the outside. Press a 7L beam over all six pins at the back, its top hole on the tan pin.
+0 // 76 | PDF 51-51 | Put a black pin into each end hole of a 13L beam and hold it beside the lower frame, pins to the outside. Press a 7L beam over all six pins at the back, its top hole on the tan pin.
 1 0 -60 40 -60 0 1 0 0 0 1 1 0 0 32524.dat
 1 0 -40 80 60 0 1 0 -1 0 0 0 0 1 41239.dat
 1 0 -50 80 -60 -1 0 0 0 -1 0 0 0 1 2780.dat
 1 0 -50 80 180 -1 0 0 0 -1 0 0 0 1 2780.dat
 0 STEP
-0 // 72 | PDF 52-52 | Press a double bent beam onto the front of this side: four pins and the 9L axle at its foot. Push a red sleeve halfway onto each end of the axle.
+0 // 77 | PDF 52-52 | Press a double bent beam onto the front of this side: four pins and the 9L axle at its foot. Push a red sleeve halfway onto each end of the axle.
 1 0 -60 -60 180 0 1 0 0 0 -1 -1 0 0 32009.dat
 1 4 90 100 180 0 0 -1 1 0 0 0 -1 0 59443.dat
 1 4 -90 100 180 0 0 -1 1 0 0 0 -1 0 59443.dat
 0 STEP
-0 // 73 | PDF 53-53 | Press a double bent beam onto the 6L axle and the front long blue pin. Pin its foot to the frame with a blue axle pin.
+0 // 78 | PDF 53-53 | Push the cross end of a blue axle pin into the foot of the double bent beam. Line up the 6L axle, the front long blue pin and the round end at the frame. Press all three in together.
 1 0 -60 -60 -20 0 -1 0 0 0 -1 1 0 0 32009.dat
 1 1 -50 100 -20 -1 0 0 0 -1 0 0 0 1 43093.dat
 0 STEP
-0 // 74 | PDF 53-53 | Push a long red pin, slotted end first, through the hole above the foot into the 13L beam. Push a 3L axle into the hollow end of the red pin.
+0 // 79 | PDF 53-53 | Push a long red pin, slotted end first, through the hole above the foot into the 13L beam. Push a 3L axle into the hollow end of the red pin.
 1 4 -60 80 -20 1 0 0 0 1 0 0 0 1 32054.dat
 1 71 -100 80 -20 -1 0 0 0 -1 0 0 0 1 4519.dat
 0 STEP
-0 // 75 | PDF 54-54 | On the table, push a long red pin, slotted end first, into the end hole of a 9L beam. Push a 6L axle through the cross hole of a red cross block and the middle hole of the beam.
+0 // 80 | PDF 54-54 | On the table, push a long red pin, slotted end first, into the end hole of a 9L beam. Push a 6L axle through the cross hole of a red cross block and the middle hole of the beam.
 1 0 -80 -60 100 0 1 0 -1 0 0 0 0 1 40490.dat
 1 4 -80 -60 20 1 0 0 0 1 0 0 0 1 32054.dat
 1 4 -100 -60 100 1 0 0 0 1 0 0 0 1 6536.dat
 1 0 -70 -60 100 -1 0 0 0 -1 0 0 0 1 3706.dat
 0 STEP
-0 // 76 | PDF 54-54 | Work on the side of the red block. Press two grey blocks with four pins into holes 2 and 4 and holes 6 and 8 of the 9L beam. Press a second 9L beam onto the grey blocks and the axle.
+0 // 81 | PDF 54-54 | Work on the side of the red block. Press two grey blocks with four pins into holes 2 and 4 and holes 6 and 8 of the 9L beam. Press a second 9L beam onto the grey blocks and the axle.
 1 71 -100 -60 60 0 0 -1 -1 0 0 0 1 0 48989.dat
 1 71 -100 -60 140 0 0 -1 -1 0 0 0 1 0 48989.dat
 1 0 -120 -60 100 0 1 0 -1 0 0 0 0 1 40490.dat
 0 STEP
-0 // 77 | PDF 54-54 | Push the unit on, its 6L axle through the frame into the red straight connector. The long red pin goes into the double bent beam at the back.
+0 // 82 | PDF 54-54 | Push the unit on, its 6L axle through the frame into the red straight connector. The long red pin goes into the double bent beam at the back.
 0 STEP
-0 // 78 | PDF 55-55 | Turn the model around. On each side of the motor, press a grey block with four pins onto the ends of the two long blue pins. Put a ball pin into the middle hole on top of each block.
+0 // 83 | PDF 55-55 | Turn the model around. On each side of the motor, press a grey block with four pins onto the ends of the two long blue pins. Put a ball pin into the middle hole on top of each block.
 1 71 80 0 -40 1 0 0 0 0 -1 0 1 0 48989.dat
 1 0 80 -10 -40 0 0 -1 1 0 0 0 -1 0 6628.dat
 1 71 -80 0 -40 1 0 0 0 0 -1 0 1 0 48989.dat
 1 0 -80 -10 -40 0 0 -1 1 0 0 0 -1 0 6628.dat
 0 STEP
-0 // 79 | PDF 56-56 | Press the black link onto the two balls, one end on each. It lies across the motor.
+0 // 84 | PDF 56-56 | Press the black link onto the two balls, one end on each. It lies across the motor.
 1 0 80 -20 -40 0 0 -1 0 -1 0 -1 0 0 32293.dat
 0 STEP
-0 // 80 | PDF 57-57 | Turn the model over. Pull the target out of the frame until its red bush stops it. This makes room for the next unit.
-0 STEP
-0 // 81 | PDF 58-58 | On the table, press two grey double pins into a 5L beam, one into holes 1 and 2, the other into holes 4 and 5.
-1 0 0 -40 160 0 0 -1 1 0 0 0 -1 0 32316.dat
-1 71 30 -40 140 0 1 0 0 0 1 1 0 0 32138.dat
-1 71 -30 -40 140 0 1 0 0 0 1 1 0 0 32138.dat
-0 STEP
-0 // 82 | PDF 58-58 | Press a 15L beam onto each double pin with its last two holes. The beams point outward, one to each side. Press another double pin into holes 3 and 4 of each 15L beam, counted from the middle.
-1 0 160 -40 120 0 0 -1 1 0 0 0 -1 0 32278.dat
-1 0 -160 -40 120 0 0 -1 1 0 0 0 -1 0 32278.dat
-1 71 70 -40 100 0 1 0 0 0 1 1 0 0 32138.dat
-1 71 -70 -40 100 0 1 0 0 0 1 1 0 0 32138.dat
-0 STEP
-0 // 83 | PDF 58-58 | Press a red 3L cross block onto each free double pin, its cross hole toward the middle. Push a blue axle pin, cross end first, into each cross hole. Both pins point the same way.
-1 4 60 -40 80 0 1 0 1 0 0 0 0 -1 42003.dat
-1 1 40 -50 80 0 0 -1 1 0 0 0 -1 0 43093.dat
-1 4 -60 -40 80 0 -1 0 -1 0 0 0 0 -1 42003.dat
-1 1 -40 -50 80 0 0 -1 1 0 0 0 -1 0 43093.dat
-0 STEP
-0 // 84 | PDF 58-58 | Slide the unit in from the side, between lever and target, with the 5L beam at the front. Swing the lever forward a little. Push the two blue pins into the grey frame above the wheel.
-0 STEP
-0 // 85 | PDF 58-59 | Push the target back in. Push a long red pin from the front through each 15L beam into the red cross block behind it. Put a ball pin into the middle hole of the 3L beam, with the ball at the back.
+0 // 85 | PDF 58-59 | Push a long red pin from the front through each 15L beam into the red cross block behind it. Put a ball pin into the middle hole of the 3L beam, with the ball at the back.
 1 4 100 -40 120 0 -1 0 0 0 1 -1 0 0 32054.dat
 1 4 -100 -40 120 0 -1 0 0 0 1 -1 0 0 32054.dat
 1 0 0 80 150 0 1 0 0 0 1 1 0 0 6628.dat
@@ -665,7 +665,7 @@
 1 0 -360 90 180 0 0 1 1 0 0 0 1 0 2780.dat
 1 0 -440 90 180 0 0 1 1 0 0 0 1 0 2780.dat
 0 STEP
-0 // 144 | PDF 97-97 | Put six AA batteries or the rechargeable battery into the EV3, both fit. Lay it on its screen. Press the bent beams into the middle hole at each corner, with the bent ends away from the USB socket.
+0 // 144 | PDF 97-97 | Fit the rechargeable pack or six AA cells. Lay the EV3 screen down. Press the beams into the middle holes, bends away from USB.
 1 15 -400 0 60 -1 0 0 0 1 0 0 0 -1 95646.dat
 0 STEP
 0 // 145 | PDF 97-98 | On the side with the USB socket, press a grey block into the upright holes by ports A to D. Press a 5L beam with two black pins into the level row by ports 1 to 4. Its free end points to these ports.
@@ -702,7 +702,7 @@
 0 // 153 | PDF 107-107 | Press a curved white panel onto the two black pins from the far side. There are two, and they are mirror images: take the one in the picture.
 1 15 -404 -192 60 0 0 1 0 1 0 -1 0 0 61070.dat
 0 STEP
-0 // 154 | PDF 108-108 | Slide the infrared sensor onto the 5L axle by its middle hole. Its black front points to the side the arm leans to.
+0 // 154 | PDF 108-108 | Plug a 25 cm cable into the infrared sensor first. Slide its middle hole onto the 5L axle. The black front faces the way the arm leans.
 1 15 -404 -132 120 0 0 -1 0 1 0 1 0 0 95654.dat
 0 STEP
 0 // 155 | PDF 109-109 | Press the second long bent beam onto the two 3L axles and the 5L axle. The sensor now sits between the two beams.
@@ -727,7 +727,7 @@
 0 STEP
 0 // 159 | PDF 111-111 | Press the corner and the short arm of the L beam onto the two free pins of the grey block.
 0 STEP
-0 // 160 | PDF 112-112 | Look under the two panels from behind. Plug a 25 cm cable into the back of the infrared sensor. Lead it down along the arm and leave the other end free.
+0 // 160 | PDF 112-112 | Check that the cable comes down between the two white panels. Run it along the arm and leave the plug free.
 0 STEP
 0 // 161 | PDF 113-113 | Press the arm onto the free side of the EV3. The grey block goes into the upright holes by ports 1 to 4, the black pin into the row by ports A to D. The sensor looks along the row of targets.
 0 STEP
@@ -775,7 +775,7 @@
 0 // 171 | PDF 120-120 | Turn the stand around. Slide the touch sensor onto the free axle at the front of the foot, by its middle hole. The red button points up and forward.
 1 15 -560 8 184 1 0 0 0 -0.6 0.8 0 -0.8 -0.6 95648.dat
 0 STEP
-0 // 172 | PDF 120-120 | Look at the stand from below. Plug a 25 cm cable into the touch sensor. Lead it through the foot and back past the sensor to the front, and leave the other end free.
+0 // 172 | PDF 120-120 | From below, plug a 25 cm cable into the touch sensor. Loop it forward under the sensor, clear of the foot and the stack of beams. Leave the other end free.
 0 STEP
 0 // 173 | PDF 121-121 | Close the foot with the last long bent beam. It goes onto the two axle ends and the two pins of the grey block. Do not pinch the cable.
 1 0 -580 40 40 0 1 0 -1 0 0 0 0 1 32271.dat
@@ -794,3 +794,7 @@
 0 // 176 | PDF 123-123 | Push the stand onto the two black pins of the L beam beside the EV3. They go into holes 3 and 5 of the long arm of the foot, counted from the back.
 0 STEP
 0 // 177 | PDF 123-123 | Plug the free end of the touch sensor cable into port 1, the port nearest the targets. Move each lever by hand: every target must rise and fall freely, with no cable in its way.
+0 STEP
+0 // 178 | PDF 123-123 | Switch off the EV3. Lift the end with the screen. Pull off the bent beam under ports 1 to 4 with both pins.
+0 STEP
+0 // 179 | PDF 123-123 | Lift the lid and change all six AA cells. Close the lid. Press the beam back into the same holes.

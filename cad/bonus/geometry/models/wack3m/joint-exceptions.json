@@ -66,7 +66,7 @@
     "model": "wack3m/model.ldr",
     "finding": "solid-plastic",
     "placements": [
-      170,
+      181,
       23
     ],
     "reason": "The 7L axle of the first bay enters the hollow stop end of the red pin in the double rail of PDF page 47 when the bay joins the centre on page 61. The red pin's bounding axis spans the hollow end."
@@ -75,8 +75,8 @@
     "model": "wack3m/model.ldr",
     "finding": "solid-plastic",
     "placements": [
-      201,
-      202
+      212,
+      213
     ],
     "reason": "The 3L axle sits in the hollow stop end of the red pin. PDF page 53, printed step 21, inset substep 2, shows this joint. The red pin's bounding axis spans the hollow end."
   },
@@ -84,7 +84,7 @@
     "model": "wack3m/model.ldr",
     "finding": "solid-plastic",
     "placements": [
-      204,
+      215,
       284
     ],
     "reason": "The 7L axle of the second bay enters the hollow stop end of the red pin in the double rail of PDF page 54 when the bay joins the centre on page 86. The red pin's bounding axis spans the hollow end."
@@ -93,8 +93,8 @@
     "model": "wack3m/model.ldr",
     "finding": "solid-plastic",
     "placements": [
-      211,
-      214
+      222,
+      225
     ],
     "reason": "The ball of 6628 snaps into the socket of the link 32293, as PDF page 56 shows. The flagged line is the pin's axis inside the socket."
   },
@@ -102,8 +102,8 @@
     "model": "wack3m/model.ldr",
     "finding": "solid-plastic",
     "placements": [
-      213,
-      214
+      224,
+      225
     ],
     "reason": "The second ball of 6628 snaps into the other socket of the link 32293, as PDF page 56 shows. The flagged line is the pin's axis inside the socket."
   },
@@ -121,7 +121,7 @@
     "finding": "solid-plastic",
     "placements": [
       289,
-      202
+      213
     ],
     "reason": "The other end of the same 3L axle enters the hollow stop end of the second bay's red pin when the bay joins the centre on PDF page 86. The red pin's bounding axis spans the hollow end."
   },

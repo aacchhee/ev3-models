@@ -54,35 +54,35 @@ step,page,parts_box,holes,note
 53,44,same,same,"p. 44, part 2 of 4"
 54,44,same,same,"p. 44, part 3 of 4"
 55,44,same,same,"p. 44, part 4 of 4"
-56,45,same,same,"p. 45, part 1 of 5"
-57,45,same,same,"p. 45, part 2 of 5"
-58,45,same,same,"p. 45, part 3 of 5"
-59,45,same,same,"p. 45, part 4 of 5"
-60,45,same,same,"p. 45, part 5 of 5"
-61,46,same,same,
-62,47,same,same,"p. 47, part 1 of 3"
-63,47,same,same,"p. 47, part 2 of 3"
-64,47,same,same,"p. 47, part 3 of 3"
-65,48,same,same,"p. 48, part 1 of 2"
-66,48,same,same,"p. 48, part 2 of 2"
-67,49,same,same,
-68,50,same,same,"p. 50, part 1 of 3"
-69,50,"the ball pin 6628 of this page comes on p. 58",same,"p. 50, part 2 of 3. In its hole it would stop the lever before the bridge of p. 58 is in"
-70,50,same,same,"p. 50, part 3 of 3"
-71,51,same,same,
-72,52,same,same,
-73,53,same,same,"p. 53, part 1 of 2"
-74,53,same,same,"p. 53, part 2 of 2"
-75,54,same,same,"p. 54, part 1 of 3"
-76,54,same,same,"p. 54, part 2 of 3"
-77,54,same,same,"p. 54, part 3 of 3"
-78,55,same,same,
-79,56,same,same,
-80,57,same,same,"LEGO only turns the model. The bridge needs the target out to its stop"
-81,58,same,same,"p. 58, part 1 of 5"
-82,58,same,same,"p. 58, part 2 of 5"
-83,58,same,same,"p. 58, part 3 of 5"
-84,58,same,same,"p. 58, part 4 of 5. LEGO shows no way in. The lever swings forward about 14 degrees"
+56,57,same,same,"Turn the model before fitting the bridge."
+57,58,same,same,"p. 58, part 1 of 5"
+58,58,same,same,"p. 58, part 2 of 5"
+59,58,same,same,"p. 58, part 3 of 5"
+60,58,same,same,"p. 58, part 4 of 5. Slide the bridge in before the lever and press it down."
+61,45,same,same,"p. 45, part 1 of 5"
+62,45,same,same,"p. 45, part 2 of 5"
+63,45,same,same,"p. 45, part 3 of 5"
+64,45,same,same,"p. 45, part 4 of 5"
+65,45,same,same,"p. 45, part 5 of 5"
+66,46,same,same,
+67,47,same,same,"p. 47, part 1 of 3"
+68,47,same,same,"p. 47, part 2 of 3"
+69,47,same,same,"p. 47, part 3 of 3"
+70,48,same,same,"p. 48, part 1 of 2"
+71,48,same,same,"p. 48, part 2 of 2"
+72,49,same,same,
+73,50,same,same,"p. 50, part 1 of 3"
+74,50,"fit ball pin 6628 at step 85",same,"p. 50, part 2 of 3. Leave the hole free until the lever is in place."
+75,50,same,same,"p. 50, part 3 of 3"
+76,51,same,same,
+77,52,same,same,
+78,53,same,same,"p. 53, part 1 of 2"
+79,53,same,same,"p. 53, part 2 of 2"
+80,54,same,same,"p. 54, part 1 of 3"
+81,54,same,same,"p. 54, part 2 of 3"
+82,54,same,same,"p. 54, part 3 of 3"
+83,55,same,same,
+84,56,same,same,
 85,58-59,"one ball pin 6628 more, from p. 50",same,"p. 58, part 5 of 5. LEGO 26 and 27"
 86,60,same,same,"p. 60, part 1 of 8"
 87,60,same,same,"p. 60, part 2 of 8"
@@ -152,13 +152,13 @@ step,page,parts_box,holes,note
 151,105,same,same,
 152,106,same,same,
 153,107,same,same,
-154,108,same,same,
+154,108,same,same,Connect the infrared cable before mounting
 155,109,same,same,
 156,110,same,same,
 157,111,same,same,"p. 111, part 1 of 3"
 158,111,same,same,"p. 111, part 2 of 3"
 159,111,same,same,"p. 111, part 3 of 3"
-160,112,same,same,
+160,112,same,same,Check the plug fitted in step 154
 161,113,same,same,"p. 113, part 1 of 2"
 162,113,same,same,"p. 113, part 2 of 2"
 163,114-115,same,same,

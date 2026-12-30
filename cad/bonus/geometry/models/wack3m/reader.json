@@ -77,7 +77,8 @@
     "32523-0": 1
    },
    "pictures": [
-    "steps/wack3m-02.png"
+    "steps/wack3m-02.png",
+    "steps/wack3m-02a.png"
    ]
   },
   {
@@ -96,7 +97,8 @@
     "40490-0": 1
    },
    "pictures": [
-    "steps/wack3m-03.png"
+    "steps/wack3m-03.png",
+    "steps/wack3m-03a.png"
    ]
   },
   {
@@ -116,7 +118,8 @@
     "60483-0": 1
    },
    "pictures": [
-    "steps/wack3m-04.png"
+    "steps/wack3m-04.png",
+    "steps/wack3m-04a.png"
    ]
   },
   {
@@ -142,7 +145,7 @@
    "text": [
     "Slide the large motor onto the axle and the two long blue pins. Press a small L beam onto the pin ends on the other side. Its corner sits on the pin nearest the axle, its short arm points down.",
     "Skyv den store motoren inn på akselen og de to lange blå pinnene. Trykk en liten L-bjelke på pinneendene på den andre siden. Hjørnet sitter på pinnen nærmest akselen, den korte armen peker ned.",
-    "Наденьте большой мотор на ось и два длинных синих штифта. С другой стороны наденьте на концы штифтов маленькую Г-образную балку. Её угол — на ближнем к оси штифте, короткое плечо смотрит вниз.",
+    "Наденьте большой мотор на ось и два длинных синих штифта. С другой стороны наденьте на концы штифтов маленькую Г-образную балку. Её угол сидит на ближнем к оси штифте, короткое плечо смотрит вниз.",
     "Schiebe den großen Motor auf die Achse und die zwei langen blauen Stifte. Drücke auf der anderen Seite einen kleinen L-Träger auf die Stiftenden. Die Ecke sitzt auf dem Stift nahe der Achse, der kurze Arm zeigt nach unten."
    ],
    "pages": [
@@ -154,7 +157,9 @@
     "95658-15": 1
    },
    "pictures": [
-    "steps/wack3m-06.png"
+    "steps/wack3m-06.png",
+    "steps/wack3m-06a.png",
+    "steps/wack3m-06b.png"
    ]
   },
   {
@@ -193,7 +198,8 @@
     "64178-71": 1
    },
    "pictures": [
-    "steps/wack3m-08.png"
+    "steps/wack3m-08.png",
+    "steps/wack3m-08a.png"
    ]
   },
   {
@@ -211,7 +217,8 @@
     "6558-1": 1
    },
    "pictures": [
-    "steps/wack3m-09.png"
+    "steps/wack3m-09.png",
+    "steps/wack3m-09a.png"
    ]
   },
   {
@@ -229,7 +236,8 @@
     "40490-0": 1
    },
    "pictures": [
-    "steps/wack3m-10.png"
+    "steps/wack3m-10.png",
+    "steps/wack3m-10a.png"
    ]
   },
   {
@@ -249,7 +257,8 @@
     "43093-1": 1
    },
    "pictures": [
-    "steps/wack3m-11.png"
+    "steps/wack3m-11.png",
+    "steps/wack3m-11a.png"
    ]
   },
   {
@@ -267,7 +276,8 @@
     "41669-15": 1
    },
    "pictures": [
-    "steps/wack3m-12.png"
+    "steps/wack3m-12.png",
+    "steps/wack3m-12a.png"
    ]
   },
   {
@@ -286,7 +296,8 @@
     "32523-0": 1
    },
    "pictures": [
-    "steps/wack3m-13.png"
+    "steps/wack3m-13.png",
+    "steps/wack3m-13a.png"
    ]
   },
   {
@@ -342,7 +353,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/wack3m-16.png"
+    "steps/wack3m-16.png",
+    "steps/wack3m-16a.png"
    ]
   },
   {
@@ -382,7 +394,8 @@
     "99008-19": 1
    },
    "pictures": [
-    "steps/wack3m-18.png"
+    "steps/wack3m-18.png",
+    "steps/wack3m-18a.png"
    ]
   },
   {
@@ -400,7 +413,8 @@
     "32034-4": 1
    },
    "pictures": [
-    "steps/wack3m-19.png"
+    "steps/wack3m-19.png",
+    "steps/wack3m-19a.png"
    ]
   },
   {
@@ -422,7 +436,8 @@
     "55013-72": 1
    },
    "pictures": [
-    "steps/wack3m-20.png"
+    "steps/wack3m-20.png",
+    "steps/wack3m-20a.png"
    ]
   },
   {
@@ -456,7 +471,8 @@
     "3713-4": 1
    },
    "pictures": [
-    "steps/wack3m-22.png"
+    "steps/wack3m-22.png",
+    "steps/wack3m-22a.png"
    ]
   },
   {
@@ -503,7 +519,7 @@
    "text": [
     "Push the unit on from the side. The double bent beam takes the two pins of the lever unit, the red connector the 6L axle. The blue pin at the back goes into hole 3 of the red 11L beam, counted from its free end.",
     "Skyv enheten på fra siden. Den dobbeltbøyde bjelken går på de to pinnene ved vippearmen, den røde koblingen på 6L-akselen. Den blå pinnen bak går i hull 3 i den røde 11L-bjelken, talt fra den frie enden.",
-    "Наденьте узел сбоку. Дважды изогнутая балка надевается на два штифта у рычага, красный соединитель — на ось 6L. Синий штифт сзади входит в отверстие 3 красной балки 11L, считая от свободного конца.",
+    "Наденьте узел сбоку. Дважды изогнутая балка надевается на два штифта у рычага, красный соединитель садится на ось 6L. Синий штифт сзади входит в отверстие 3 красной балки 11L, считая от свободного конца.",
     "Schiebe die Einheit von der Seite an. Der doppelt gebogene Träger kommt auf die zwei Stifte am Hebel, der rote Verbinder auf die 6L-Achse. Der blaue Stift hinten steckt in Loch 3 des roten 11L-Trägers, vom freien Ende gezählt."
    ],
    "pages": [
@@ -512,7 +528,9 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/wack3m-25.png"
+    "steps/wack3m-25.png",
+    "steps/wack3m-25a.png",
+    "steps/wack3m-25b.png"
    ]
   },
   {
@@ -532,14 +550,15 @@
     "87083-72": 1
    },
    "pictures": [
-    "steps/wack3m-26.png"
+    "steps/wack3m-26.png",
+    "steps/wack3m-26a.png"
    ]
   },
   {
    "text": [
     "Put two blue axle pins in, round end first. One goes into the end hole of the red 11L beam, one into the next frame hole in front of the long blue pin. Press a double bent beam onto all three pins.",
     "Sett inn to blå akselpinner, den runde enden først. Den ene går i endehullet i den røde 11L-bjelken, den andre i det neste rammehullet foran den lange blå pinnen. Trykk en dobbeltbøyd bjelke på alle tre pinnene.",
-    "Вставьте два синих осевых штифта круглым концом. Один — в крайнее отверстие красной балки 11L, другой — в следующее отверстие рамы перед длинным синим штифтом. Наденьте дважды изогнутую балку на все три штифта.",
+    "Вставьте два синих осевых штифта круглым концом. Один вставьте в крайнее отверстие красной балки 11L, другой вставьте в следующее отверстие рамы перед длинным синим штифтом. Наденьте дважды изогнутую балку на все три штифта.",
     "Stecke zwei blaue Achsstifte hinein, rundes Ende zuerst. Einer kommt in das Endloch des roten 11L-Trägers, einer in das nächste Rahmenloch vor dem langen blauen Stift. Drücke einen doppelt gebogenen Träger auf alle drei Stifte."
    ],
    "pages": [
@@ -595,7 +614,7 @@
    "text": [
     "Now the mallet. Put grey pins with a hole into holes 1, 3 and 5 of a red 11L beam. Put long blue pins, short end first, into holes 9, 10 and 11, and a grey block with four pins into holes 6 and 8.",
     "Nå kommer hammeren. Sett grå pinner med hull i hull 1, 3 og 5 i en rød 11L-bjelke. Sett lange blå pinner, den korte enden først, i hull 9, 10 og 11, og en grå blokk med fire pinner i 6 og 8.",
-    "Теперь молоток. Вставьте серые штифты с отверстием в отверстия 1, 3 и 5 красной балки 11L. Вставьте длинные синие штифты коротким концом в отверстия 9, 10 и 11, а серый блок с четырьмя штифтами — в 6 и 8.",
+    "Теперь молоток. Вставьте серые штифты с отверстием в отверстия 1, 3 и 5 красной балки 11L. Вставьте длинные синие штифты коротким концом в отверстия 9, 10 и 11, а серый блок с четырьмя штифтами вставьте в 6 и 8.",
     "Jetzt der Hammer. Stecke graue Stifte mit Loch in die Löcher 1, 3 und 5 eines roten 11L-Trägers. Stecke lange blaue Stifte, kurzes Ende zuerst, in die Löcher 9, 10 und 11 und einen grauen Block mit vier Stiften in 6 und 8."
    ],
    "pages": [
@@ -629,7 +648,8 @@
     "60483-0": 1
    },
    "pictures": [
-    "steps/wack3m-31.png"
+    "steps/wack3m-31.png",
+    "steps/wack3m-31a.png"
    ]
   },
   {
@@ -649,14 +669,15 @@
     "6558-1": 1
    },
    "pictures": [
-    "steps/wack3m-32.png"
+    "steps/wack3m-32.png",
+    "steps/wack3m-32a.png"
    ]
   },
   {
    "text": [
     "Press two 15L beams onto the long blue pins. The upper beam sits on one pin, the lower beam on two. Their other ends line up.",
     "Trykk to 15L-bjelker på de lange blå pinnene. Den øverste bjelken sitter på én pinne, den nederste på to. De andre endene ligger likt.",
-    "Наденьте две балки 15L на длинные синие штифты. Верхняя балка сидит на одном штифте, нижняя — на двух. Другие концы балок совпадают.",
+    "Наденьте две балки 15L на длинные синие штифты. Верхняя балка сидит на одном штифте, нижняя сидит на двух. Другие концы балок совпадают.",
     "Drücke zwei 15L-Träger auf die langen blauen Stifte. Der obere Träger sitzt auf einem Stift, der untere auf zwei. Die anderen Enden liegen bündig."
    ],
    "pages": [
@@ -667,7 +688,8 @@
     "32278-0": 2
    },
    "pictures": [
-    "steps/wack3m-33.png"
+    "steps/wack3m-33.png",
+    "steps/wack3m-33a.png"
    ]
   },
   {
@@ -686,7 +708,8 @@
     "92907-71": 1
    },
    "pictures": [
-    "steps/wack3m-34.png"
+    "steps/wack3m-34.png",
+    "steps/wack3m-34a.png"
    ]
   },
   {
@@ -705,15 +728,16 @@
     "32525-4": 1
    },
    "pictures": [
-    "steps/wack3m-35.png"
+    "steps/wack3m-35.png",
+    "steps/wack3m-35a.png"
    ]
   },
   {
    "text": [
-    "On the table, put a tyre on each of the two large rims. Push an 8L axle with stop through the first wheel, up to its stop. Slide a yellow half bush on against the wheel.",
-    "Sett på bordet et dekk på hver av de to store felgene. Skyv en 8L-aksel med stopp gjennom det første hjulet, helt til stoppen. Skyv en gul halvbøssing inntil hjulet.",
-    "На столе наденьте по шине на каждый из двух больших дисков. Проденьте ось 8L с упором через первое колесо до упора. Придвиньте к колесу жёлтую полувтулку.",
-    "Ziehe auf dem Tisch auf jede der zwei großen Felgen einen Reifen. Schiebe eine 8L-Achse mit Anschlag bis zum Anschlag durch das erste Rad. Schiebe eine gelbe Halbbuchse an das Rad."
+    "Put one tyre on one large rim. Slide it onto the 8L axle up to the stop, with its hub away from the stop. Push a yellow half bush against the hub.",
+    "Sett ett dekk på én stor felg. Skyv hjulet på 8L-akselen helt til stoppen, med navet vendt bort fra stoppen. Skyv en gul halvbøssing inntil navet.",
+    "Наденьте одну шину на один большой диск. Надвиньте колесо на ось 8L до упора, ступицей от упора. Придвиньте жёлтую полувтулку к ступице.",
+    "Ziehe einen Reifen auf eine große Felge. Schiebe das Rad bis zum Anschlag auf die 8L-Achse, mit der Nabe vom Anschlag weg. Schiebe eine gelbe Halbbuchse an die Nabe."
    ],
    "pages": [
     30,
@@ -726,15 +750,16 @@
     "56145-0": 1
    },
    "pictures": [
-    "steps/wack3m-36.png"
+    "steps/wack3m-36.png",
+    "steps/wack3m-36a.png"
    ]
   },
   {
    "text": [
-    "Slide the second wheel onto the axle. The hubs of the two wheels face each other. Lock it with a second yellow half bush.",
-    "Skyv det andre hjulet inn på akselen. Navene på de to hjulene vender mot hverandre. Lås det med en ny gul halvbøssing.",
-    "Наденьте на ось второе колесо. Ступицы двух колёс обращены друг к другу. Закрепите его второй жёлтой полувтулкой.",
-    "Schiebe das zweite Rad auf die Achse. Die Naben der zwei Räder zeigen zueinander. Sichere es mit einer zweiten gelben Halbbuchse."
+    "Fit the second tyre to the second rim. Slide the wheel on so the hubs face each other. Lock it with the second yellow half bush.",
+    "Sett det andre dekket på den andre felgen. Skyv hjulet på slik at navene vender mot hverandre. Lås med den andre gule halvbøssingen.",
+    "Наденьте вторую шину на второй диск. Надвиньте колесо на ось так, чтобы ступицы смотрели друг на друга. Закрепите второй жёлтой полувтулкой.",
+    "Ziehe den zweiten Reifen auf die zweite Felge. Schiebe das Rad so auf, dass die Naben zueinander zeigen. Sichere es mit der zweiten gelben Halbbuchse."
    ],
    "pages": [
     30,
@@ -746,7 +771,8 @@
     "56145-0": 1
    },
    "pictures": [
-    "steps/wack3m-37.png"
+    "steps/wack3m-37.png",
+    "steps/wack3m-37a.png"
    ]
   },
   {
@@ -764,7 +790,9 @@
     "32123a-14": 4
    },
    "pictures": [
-    "steps/wack3m-38.png"
+    "steps/wack3m-38.png",
+    "steps/wack3m-38a.png",
+    "steps/wack3m-38b.png"
    ]
   },
   {
@@ -785,7 +813,8 @@
     "99455-15": 1
    },
    "pictures": [
-    "steps/wack3m-39.png"
+    "steps/wack3m-39.png",
+    "steps/wack3m-39a.png"
    ]
   },
   {
@@ -805,7 +834,8 @@
     "6558-1": 2
    },
    "pictures": [
-    "steps/wack3m-40.png"
+    "steps/wack3m-40.png",
+    "steps/wack3m-40a.png"
    ]
   },
   {
@@ -824,7 +854,9 @@
     "60484-0": 2
    },
    "pictures": [
-    "steps/wack3m-41.png"
+    "steps/wack3m-41.png",
+    "steps/wack3m-41a.png",
+    "steps/wack3m-41b.png"
    ]
   },
   {
@@ -863,7 +895,8 @@
     "43093-1": 1
    },
    "pictures": [
-    "steps/wack3m-43.png"
+    "steps/wack3m-43.png",
+    "steps/wack3m-43a.png"
    ]
   },
   {
@@ -882,7 +915,8 @@
     "43093-1": 1
    },
    "pictures": [
-    "steps/wack3m-44.png"
+    "steps/wack3m-44.png",
+    "steps/wack3m-44a.png"
    ]
   },
   {
@@ -901,7 +935,8 @@
     "6589-19": 1
    },
    "pictures": [
-    "steps/wack3m-45.png"
+    "steps/wack3m-45.png",
+    "steps/wack3m-45a.png"
    ]
   },
   {
@@ -925,10 +960,10 @@
   },
   {
    "text": [
-    "On the other side, press a double bent beam onto the front long blue pin. Pin its foot to the frame with a blue axle pin.",
-    "Trykk på den andre siden en dobbeltbøyd bjelke på den fremste lange blå pinnen. Fest foten til rammen med en blå akselpinne.",
-    "С другой стороны наденьте дважды изогнутую балку на передний длинный синий штифт. Закрепите её нижний конец на раме синим осевым штифтом.",
-    "Drücke auf der anderen Seite einen doppelt gebogenen Träger auf den vorderen langen blauen Stift. Befestige seinen Fuß mit einem blauen Achsstift am Rahmen."
+    "Push the cross end of a blue axle pin into the foot of the double bent beam. Fit the beam on the long blue pin and press the round end into the frame at the same time.",
+    "Trykk kryssenden av en blå akselpinne inn i foten på den dobbeltbøyde bjelken. Sett bjelken på den lange blå pinnen og trykk samtidig den runde enden inn i rammen.",
+    "Вставьте крестовой конец синего осевого штифта в нижний конец дважды изогнутой балки. Наденьте балку на длинный синий штифт и одновременно вставьте круглый конец в раму.",
+    "Stecke das Kreuzende eines blauen Achsstifts in den Fuß des doppelt gebogenen Trägers. Setze den Träger auf den langen blauen Stift und drücke dabei das runde Ende in den Rahmen."
    ],
    "pages": [
     41,
@@ -939,7 +974,8 @@
     "43093-1": 1
    },
    "pictures": [
-    "steps/wack3m-47.png"
+    "steps/wack3m-47.png",
+    "steps/wack3m-47a.png"
    ]
   },
   {
@@ -958,14 +994,15 @@
     "4519-71": 1
    },
    "pictures": [
-    "steps/wack3m-48.png"
+    "steps/wack3m-48.png",
+    "steps/wack3m-48a.png"
    ]
   },
   {
    "text": [
     "On the table, push a 5L axle through the end hole of a short bent beam. Slide the gear with 36 teeth on one side of the beam and a red bush on the other. The axle sticks out equally far at both ends.",
     "Skyv på bordet en 5L-aksel gjennom endehullet i en kort bøyd bjelke. Skyv tannhjulet med 36 tenner på den ene siden av bjelken og en rød bøssing på den andre. Akselen stikker like langt ut i begge ender.",
-    "На столе проденьте ось 5L через крайнее отверстие короткой изогнутой балки. Наденьте с одной стороны балки шестерню на 36 зубьев, с другой — красную втулку. Концы оси выступают одинаково.",
+    "На столе проденьте ось 5L через крайнее отверстие короткой изогнутой балки. Наденьте с одной стороны балки шестерню на 36 зубьев, с другой наденьте красную втулку. Концы оси выступают одинаково.",
     "Schiebe auf dem Tisch eine 5L-Achse durch das Endloch eines kurzen gebogenen Trägers. Schiebe das Zahnrad mit 36 Zähnen auf die eine Seite des Trägers und eine rote Buchse auf die andere. Die Achse steht an beiden Enden gleich weit vor."
    ],
    "pages": [
@@ -979,7 +1016,8 @@
     "3713-4": 1
    },
    "pictures": [
-    "steps/wack3m-49.png"
+    "steps/wack3m-49.png",
+    "steps/wack3m-49a.png"
    ]
   },
   {
@@ -1015,7 +1053,8 @@
     "6558-1": 2
    },
    "pictures": [
-    "steps/wack3m-51.png"
+    "steps/wack3m-51.png",
+    "steps/wack3m-51a.png"
    ]
   },
   {
@@ -1035,7 +1074,8 @@
     "6558-1": 2
    },
    "pictures": [
-    "steps/wack3m-52.png"
+    "steps/wack3m-52.png",
+    "steps/wack3m-52a.png"
    ]
   },
   {
@@ -1054,7 +1094,8 @@
     "3713-4": 1
    },
    "pictures": [
-    "steps/wack3m-53.png"
+    "steps/wack3m-53.png",
+    "steps/wack3m-53a.png"
    ]
   },
   {
@@ -1073,7 +1114,8 @@
     "3706-0": 1
    },
    "pictures": [
-    "steps/wack3m-54.png"
+    "steps/wack3m-54.png",
+    "steps/wack3m-54a.png"
    ]
   },
   {
@@ -1089,7 +1131,100 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/wack3m-55.png"
+    "steps/wack3m-55.png",
+    "steps/wack3m-55a.png",
+    "steps/wack3m-55b.png"
+   ]
+  },
+  {
+   "text": [
+    "Turn the model upside down. Find the middle hole on each long side of the grey frame. Use the next hole towards the motor on each side in step 60.",
+    "Snu modellen opp ned. Finn det midterste hullet på hver langside av den grå rammen. I trinn 60 bruker du neste hull mot motoren på begge sider.",
+    "Переверните модель. Найдите среднее отверстие на каждой длинной стороне серой рамы. В шаге 60 используйте с обеих сторон соседнее отверстие ближе к мотору.",
+    "Drehe das Modell um. Suche das mittlere Loch auf jeder Längsseite des grauen Rahmens. Nimm in Schritt 60 auf beiden Seiten das nächste Loch zum Motor hin."
+   ],
+   "pages": [
+    57,
+    57
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/wack3m-56.png"
+   ]
+  },
+  {
+   "text": [
+    "On the table, press two grey double pins into a 5L beam, one into holes 1 and 2, the other into holes 4 and 5.",
+    "Trykk på bordet to grå dobbeltpinner i en 5L-bjelke, den ene i hull 1 og 2, den andre i hull 4 og 5.",
+    "На столе вставьте в балку 5L два серых двойных штифта: один в отверстия 1 и 2, другой в отверстия 4 и 5.",
+    "Drücke auf dem Tisch zwei graue Doppelstifte in einen 5L-Träger, einen in die Löcher 1 und 2, den anderen in die Löcher 4 und 5."
+   ],
+   "pages": [
+    58,
+    58
+   ],
+   "parts": {
+    "32138-71": 2,
+    "32316-0": 1
+   },
+   "pictures": [
+    "steps/wack3m-57.png",
+    "steps/wack3m-57a.png"
+   ]
+  },
+  {
+   "text": [
+    "Press a 15L beam onto each double pin with its last two holes. The beams point outward, one to each side. Press another double pin into holes 3 and 4 of each 15L beam, counted from the middle.",
+    "Trykk en 15L-bjelke på hver dobbeltpinne med de to siste hullene. Bjelkene peker utover, én til hver side. Trykk en ny dobbeltpinne i hull 3 og 4 i hver 15L-bjelke, talt fra midten.",
+    "Наденьте на каждый двойной штифт балку 15L двумя последними отверстиями. Балки смотрят наружу, по одной в каждую сторону. Вставьте ещё по двойному штифту в отверстия 3 и 4 каждой балки 15L, считая от середины.",
+    "Drücke auf jeden Doppelstift einen 15L-Träger mit seinen letzten zwei Löchern. Die Träger zeigen nach außen, einer zu jeder Seite. Drücke je einen weiteren Doppelstift in die Löcher 3 und 4 jedes 15L-Trägers, von der Mitte gezählt."
+   ],
+   "pages": [
+    58,
+    58
+   ],
+   "parts": {
+    "32138-71": 2,
+    "32278-0": 2
+   },
+   "pictures": [
+    "steps/wack3m-58.png"
+   ]
+  },
+  {
+   "text": [
+    "Press a red 3L cross block onto each free double pin, its cross hole toward the middle. Push a blue axle pin, cross end first, into each cross hole. Both pins point the same way.",
+    "Trykk en rød 3L-kryssblokk på hver ledige dobbeltpinne, med krysshullet mot midten. Skyv en blå akselpinne, kryssenden først, inn i hvert krysshull. Begge pinnene peker samme vei.",
+    "Наденьте на каждый свободный двойной штифт красный переходник 3L, крестовым отверстием к середине. Вставьте в каждое крестовое отверстие синий осевой штифт крестовым концом. Оба штифта смотрят в одну сторону.",
+    "Drücke auf jeden freien Doppelstift einen roten 3L-Kreuzblock, das Kreuzloch zur Mitte. Schiebe in jedes Kreuzloch einen blauen Achsstift, Kreuzende zuerst. Beide Stifte zeigen in dieselbe Richtung."
+   ],
+   "pages": [
+    58,
+    58
+   ],
+   "parts": {
+    "42003-4": 2,
+    "43093-1": 2
+   },
+   "pictures": [
+    "steps/wack3m-59.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide the unit in from the side with the 5L beam at the front. Line up both blue pins with the holes from step 56. Press both pins straight into the frame.",
+    "Skyv enheten inn fra siden med 5L-bjelken foran. Rett inn de to blå pinnene mot hullene fra trinn 56. Trykk begge pinnene rett inn i rammen.",
+    "Заведите узел сбоку, балкой 5L вперёд. Совместите два синих штифта с отверстиями из шага 56. Вдавите оба штифта прямо в раму.",
+    "Schiebe die Einheit von der Seite ein, mit dem 5L-Träger vorne. Richte die beiden blauen Stifte auf die Löcher aus Schritt 56 aus. Drücke beide Stifte gerade in den Rahmen."
+   ],
+   "pages": [
+    58,
+    58
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/wack3m-60.png",
+    "steps/wack3m-60a.png"
    ]
   },
   {
@@ -1108,7 +1243,8 @@
     "32523-0": 1
    },
    "pictures": [
-    "steps/wack3m-56.png"
+    "steps/wack3m-61.png",
+    "steps/wack3m-61a.png"
    ]
   },
   {
@@ -1128,7 +1264,7 @@
     "6558-1": 1
    },
    "pictures": [
-    "steps/wack3m-57.png"
+    "steps/wack3m-62.png"
    ]
   },
   {
@@ -1148,7 +1284,7 @@
     "43093-1": 1
    },
    "pictures": [
-    "steps/wack3m-58.png"
+    "steps/wack3m-63.png"
    ]
   },
   {
@@ -1167,7 +1303,7 @@
     "32523-0": 1
    },
    "pictures": [
-    "steps/wack3m-59.png"
+    "steps/wack3m-64.png"
    ]
   },
   {
@@ -1183,7 +1319,7 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/wack3m-60.png"
+    "steps/wack3m-65.png"
    ]
   },
   {
@@ -1201,7 +1337,7 @@
     "32009-0": 1
    },
    "pictures": [
-    "steps/wack3m-61.png"
+    "steps/wack3m-66.png"
    ]
   },
   {
@@ -1222,7 +1358,8 @@
     "6536-4": 1
    },
    "pictures": [
-    "steps/wack3m-62.png"
+    "steps/wack3m-67.png",
+    "steps/wack3m-67a.png"
    ]
   },
   {
@@ -1241,7 +1378,8 @@
     "48989-71": 2
    },
    "pictures": [
-    "steps/wack3m-63.png"
+    "steps/wack3m-68.png",
+    "steps/wack3m-68a.png"
    ]
   },
   {
@@ -1259,7 +1397,9 @@
     "32034-4": 1
    },
    "pictures": [
-    "steps/wack3m-64.png"
+    "steps/wack3m-69.png",
+    "steps/wack3m-69a.png",
+    "steps/wack3m-69b.png"
    ]
   },
   {
@@ -1281,7 +1421,8 @@
     "55013-72": 1
    },
    "pictures": [
-    "steps/wack3m-65.png"
+    "steps/wack3m-70.png",
+    "steps/wack3m-70a.png"
    ]
   },
   {
@@ -1297,7 +1438,7 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/wack3m-66.png"
+    "steps/wack3m-71.png"
    ]
   },
   {
@@ -1315,7 +1456,8 @@
     "3713-4": 1
    },
    "pictures": [
-    "steps/wack3m-67.png"
+    "steps/wack3m-72.png",
+    "steps/wack3m-72a.png"
    ]
   },
   {
@@ -1335,7 +1477,7 @@
     "60485-71": 1
    },
    "pictures": [
-    "steps/wack3m-68.png"
+    "steps/wack3m-73.png"
    ]
   },
   {
@@ -1354,7 +1496,7 @@
     "32523-0": 1
    },
    "pictures": [
-    "steps/wack3m-69.png"
+    "steps/wack3m-74.png"
    ]
   },
   {
@@ -1370,7 +1512,7 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/wack3m-70.png"
+    "steps/wack3m-75.png"
    ]
   },
   {
@@ -1390,7 +1532,8 @@
     "41239-0": 1
    },
    "pictures": [
-    "steps/wack3m-71.png"
+    "steps/wack3m-76.png",
+    "steps/wack3m-76a.png"
    ]
   },
   {
@@ -1409,15 +1552,15 @@
     "59443-4": 2
    },
    "pictures": [
-    "steps/wack3m-72.png"
+    "steps/wack3m-77.png"
    ]
   },
   {
    "text": [
-    "Press a double bent beam onto the 6L axle and the front long blue pin. Pin its foot to the frame with a blue axle pin.",
-    "Trykk en dobbeltbøyd bjelke på 6L-akselen og den fremste lange blå pinnen. Fest foten til rammen med en blå akselpinne.",
-    "Наденьте дважды изогнутую балку на ось 6L и передний длинный синий штифт. Закрепите её нижний конец на раме синим осевым штифтом.",
-    "Drücke einen doppelt gebogenen Träger auf die 6L-Achse und den vorderen langen blauen Stift. Befestige seinen Fuß mit einem blauen Achsstift am Rahmen."
+    "Push the cross end of a blue axle pin into the foot of the double bent beam. Line up the 6L axle, the front long blue pin and the round end at the frame. Press all three in together.",
+    "Trykk kryssenden av en blå akselpinne inn i foten på den dobbeltbøyde bjelken. Rett inn 6L-akselen, den fremste lange blå pinnen og den runde enden ved rammen. Trykk inn alle tre samtidig.",
+    "Вставьте крестовой конец синего осевого штифта в нижний конец дважды изогнутой балки. Совместите ось 6L, передний длинный синий штифт и круглый конец у рамы с отверстиями. Вставьте все три одновременно.",
+    "Stecke das Kreuzende eines blauen Achsstifts in den Fuß des doppelt gebogenen Trägers. Richte die 6L-Achse, den vorderen langen blauen Stift und das runde Ende am Rahmen aus. Drücke alle drei zugleich hinein."
    ],
    "pages": [
     53,
@@ -1428,7 +1571,9 @@
     "43093-1": 1
    },
    "pictures": [
-    "steps/wack3m-73.png"
+    "steps/wack3m-78.png",
+    "steps/wack3m-78a.png",
+    "steps/wack3m-78b.png"
    ]
   },
   {
@@ -1447,7 +1592,7 @@
     "4519-71": 1
    },
    "pictures": [
-    "steps/wack3m-74.png"
+    "steps/wack3m-79.png"
    ]
   },
   {
@@ -1468,7 +1613,8 @@
     "6536-4": 1
    },
    "pictures": [
-    "steps/wack3m-75.png"
+    "steps/wack3m-80.png",
+    "steps/wack3m-80a.png"
    ]
   },
   {
@@ -1487,7 +1633,8 @@
     "48989-71": 2
    },
    "pictures": [
-    "steps/wack3m-76.png"
+    "steps/wack3m-81.png",
+    "steps/wack3m-81a.png"
    ]
   },
   {
@@ -1503,7 +1650,9 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/wack3m-77.png"
+    "steps/wack3m-82.png",
+    "steps/wack3m-82a.png",
+    "steps/wack3m-82b.png"
    ]
   },
   {
@@ -1522,7 +1671,8 @@
     "6628-0": 2
    },
    "pictures": [
-    "steps/wack3m-78.png"
+    "steps/wack3m-83.png",
+    "steps/wack3m-83a.png"
    ]
   },
   {
@@ -1540,104 +1690,15 @@
     "32293-0": 1
    },
    "pictures": [
-    "steps/wack3m-79.png"
-   ]
-  },
-  {
-   "text": [
-    "Turn the model over. Pull the target out of the frame until its red bush stops it. This makes room for the next unit.",
-    "Snu modellen opp ned. Trekk målet ut av rammen til den røde bøssingen stopper det. Da blir det plass til neste enhet.",
-    "Переверните модель. Вытяните мишень из рамы, пока её не остановит красная втулка. Так освободится место для следующего узла.",
-    "Drehe das Modell um, die Unterseite nach oben. Ziehe das Ziel aus dem Rahmen, bis die rote Buchse es stoppt. So entsteht Platz für die nächste Einheit."
-   ],
-   "pages": [
-    57,
-    57
-   ],
-   "parts": {},
-   "pictures": [
-    "steps/wack3m-80.png"
-   ]
-  },
-  {
-   "text": [
-    "On the table, press two grey double pins into a 5L beam, one into holes 1 and 2, the other into holes 4 and 5.",
-    "Trykk på bordet to grå dobbeltpinner i en 5L-bjelke, den ene i hull 1 og 2, den andre i hull 4 og 5.",
-    "На столе вставьте в балку 5L два серых двойных штифта: один в отверстия 1 и 2, другой в отверстия 4 и 5.",
-    "Drücke auf dem Tisch zwei graue Doppelstifte in einen 5L-Träger, einen in die Löcher 1 und 2, den anderen in die Löcher 4 und 5."
-   ],
-   "pages": [
-    58,
-    58
-   ],
-   "parts": {
-    "32138-71": 2,
-    "32316-0": 1
-   },
-   "pictures": [
-    "steps/wack3m-81.png"
-   ]
-  },
-  {
-   "text": [
-    "Press a 15L beam onto each double pin with its last two holes. The beams point outward, one to each side. Press another double pin into holes 3 and 4 of each 15L beam, counted from the middle.",
-    "Trykk en 15L-bjelke på hver dobbeltpinne med de to siste hullene. Bjelkene peker utover, én til hver side. Trykk en ny dobbeltpinne i hull 3 og 4 i hver 15L-bjelke, talt fra midten.",
-    "Наденьте на каждый двойной штифт балку 15L двумя последними отверстиями. Балки смотрят наружу, по одной в каждую сторону. Вставьте ещё по двойному штифту в отверстия 3 и 4 каждой балки 15L, считая от середины.",
-    "Drücke auf jeden Doppelstift einen 15L-Träger mit seinen letzten zwei Löchern. Die Träger zeigen nach außen, einer zu jeder Seite. Drücke je einen weiteren Doppelstift in die Löcher 3 und 4 jedes 15L-Trägers, von der Mitte gezählt."
-   ],
-   "pages": [
-    58,
-    58
-   ],
-   "parts": {
-    "32138-71": 2,
-    "32278-0": 2
-   },
-   "pictures": [
-    "steps/wack3m-82.png"
-   ]
-  },
-  {
-   "text": [
-    "Press a red 3L cross block onto each free double pin, its cross hole toward the middle. Push a blue axle pin, cross end first, into each cross hole. Both pins point the same way.",
-    "Trykk en rød 3L-kryssblokk på hver ledige dobbeltpinne, med krysshullet mot midten. Skyv en blå akselpinne, kryssenden først, inn i hvert krysshull. Begge pinnene peker samme vei.",
-    "Наденьте на каждый свободный двойной штифт красный переходник 3L, крестовым отверстием к середине. Вставьте в каждое крестовое отверстие синий осевой штифт крестовым концом. Оба штифта смотрят в одну сторону.",
-    "Drücke auf jeden freien Doppelstift einen roten 3L-Kreuzblock, das Kreuzloch zur Mitte. Schiebe in jedes Kreuzloch einen blauen Achsstift, Kreuzende zuerst. Beide Stifte zeigen in dieselbe Richtung."
-   ],
-   "pages": [
-    58,
-    58
-   ],
-   "parts": {
-    "42003-4": 2,
-    "43093-1": 2
-   },
-   "pictures": [
-    "steps/wack3m-83.png"
-   ]
-  },
-  {
-   "text": [
-    "Slide the unit in from the side, between lever and target, with the 5L beam at the front. Swing the lever forward a little. Push the two blue pins into the grey frame above the wheel.",
-    "Skyv enheten inn fra siden, mellom vippearmen og målet, med 5L-bjelken foran. Sving vippearmen litt fremover. Trykk de to blå pinnene inn i den grå rammen over hjulet.",
-    "Вставьте узел сбоку между рычагом и мишенью, балкой 5L вперёд. Немного отведите рычаг вперёд. Вставьте два синих штифта в серую раму над колесом.",
-    "Schiebe die Einheit von der Seite zwischen Hebel und Ziel, den 5L-Träger nach vorn. Schwenke den Hebel etwas nach vorn. Drücke die zwei blauen Stifte in den grauen Rahmen über dem Rad."
-   ],
-   "pages": [
-    58,
-    58
-   ],
-   "parts": {},
-   "pictures": [
     "steps/wack3m-84.png"
    ]
   },
   {
    "text": [
-    "Push the target back in. Push a long red pin from the front through each 15L beam into the red cross block behind it. Put a ball pin into the middle hole of the 3L beam, with the ball at the back.",
-    "Skyv målet inn igjen. Skyv en lang rød pinne forfra gjennom hver 15L-bjelke og inn i den røde kryssblokken bak. Sett en kulepinne i det midterste hullet i 3L-bjelken, med kulen bak.",
-    "Задвиньте мишень обратно. Вставьте спереди через каждую балку 15L длинный красный штифт в красный переходник за ней. Вставьте шаровой штифт в среднее отверстие балки 3L, шаром назад.",
-    "Schiebe das Ziel wieder hinein. Schiebe von vorn durch jeden 15L-Träger einen langen roten Stift in den roten Kreuzblock dahinter. Stecke einen Kugelstift in das mittlere Loch des 3L-Trägers, die Kugel nach hinten."
+    "Push a long red pin from the front through each 15L beam into the red cross block behind it. Put a ball pin into the middle hole of the 3L beam, with the ball at the back.",
+    "Skyv en lang rød pinne forfra gjennom hver 15L-bjelke og inn i den røde kryssblokken bak. Sett en kulepinne i det midterste hullet i 3L-bjelken, med kulen bak.",
+    "Вставьте спереди через каждую балку 15L длинный красный штифт в красный переходник за ней. Вставьте шаровой штифт в среднее отверстие балки 3L, шаром назад.",
+    "Schiebe von vorn durch jeden 15L-Träger einen langen roten Stift in den roten Kreuzblock dahinter. Stecke einen Kugelstift in das mittlere Loch des 3L-Trägers, die Kugel nach hinten."
    ],
    "pages": [
     58,
@@ -1648,7 +1709,8 @@
     "6628-0": 1
    },
    "pictures": [
-    "steps/wack3m-85.png"
+    "steps/wack3m-85.png",
+    "steps/wack3m-85a.png"
    ]
   },
   {
@@ -1668,7 +1730,8 @@
     "6587-28": 2
    },
    "pictures": [
-    "steps/wack3m-86.png"
+    "steps/wack3m-86.png",
+    "steps/wack3m-86a.png"
    ]
   },
   {
@@ -1686,7 +1749,8 @@
     "32140-0": 2
    },
    "pictures": [
-    "steps/wack3m-87.png"
+    "steps/wack3m-87.png",
+    "steps/wack3m-87a.png"
    ]
   },
   {
@@ -1761,7 +1825,8 @@
     "4519-71": 2
    },
    "pictures": [
-    "steps/wack3m-91.png"
+    "steps/wack3m-91.png",
+    "steps/wack3m-91a.png"
    ]
   },
   {
@@ -1781,7 +1846,8 @@
     "60483-0": 2
    },
    "pictures": [
-    "steps/wack3m-92.png"
+    "steps/wack3m-92.png",
+    "steps/wack3m-92a.png"
    ]
   },
   {
@@ -1797,7 +1863,9 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/wack3m-93.png"
+    "steps/wack3m-93.png",
+    "steps/wack3m-93a.png",
+    "steps/wack3m-93b.png"
    ]
   },
   {
@@ -1813,7 +1881,11 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/wack3m-94.png"
+    "steps/wack3m-94.png",
+    "steps/wack3m-94a.png",
+    "steps/wack3m-94b.png",
+    "steps/wack3m-94c.png",
+    "steps/wack3m-94d.png"
    ]
   },
   {
@@ -1831,7 +1903,8 @@
     "6587-28": 1
    },
    "pictures": [
-    "steps/wack3m-95.png"
+    "steps/wack3m-95.png",
+    "steps/wack3m-95a.png"
    ]
   },
   {
@@ -1889,7 +1962,8 @@
     "32523-0": 1
    },
    "pictures": [
-    "steps/wack3m-98.png"
+    "steps/wack3m-98.png",
+    "steps/wack3m-98a.png"
    ]
   },
   {
@@ -1908,7 +1982,8 @@
     "40490-0": 1
    },
    "pictures": [
-    "steps/wack3m-99.png"
+    "steps/wack3m-99.png",
+    "steps/wack3m-99a.png"
    ]
   },
   {
@@ -1928,7 +2003,8 @@
     "60483-0": 1
    },
    "pictures": [
-    "steps/wack3m-100.png"
+    "steps/wack3m-100.png",
+    "steps/wack3m-100a.png"
    ]
   },
   {
@@ -1954,7 +2030,7 @@
    "text": [
     "Slide the large motor onto the axle and the two long blue pins. Press a small L beam onto the pin ends on the other side. Its corner sits on the pin nearest the axle, its short arm points down.",
     "Skyv den store motoren inn på akselen og de to lange blå pinnene. Trykk en liten L-bjelke på pinneendene på den andre siden. Hjørnet sitter på pinnen nærmest akselen, den korte armen peker ned.",
-    "Наденьте большой мотор на ось и два длинных синих штифта. С другой стороны наденьте на концы штифтов маленькую Г-образную балку. Её угол — на ближнем к оси штифте, короткое плечо смотрит вниз.",
+    "Наденьте большой мотор на ось и два длинных синих штифта. С другой стороны наденьте на концы штифтов маленькую Г-образную балку. Её угол сидит на ближнем к оси штифте, короткое плечо смотрит вниз.",
     "Schiebe den großen Motor auf die Achse und die zwei langen blauen Stifte. Drücke auf der anderen Seite einen kleinen L-Träger auf die Stiftenden. Die Ecke sitzt auf dem Stift nahe der Achse, der kurze Arm zeigt nach unten."
    ],
    "pages": [
@@ -1966,7 +2042,9 @@
     "95658-15": 1
    },
    "pictures": [
-    "steps/wack3m-102.png"
+    "steps/wack3m-102.png",
+    "steps/wack3m-102a.png",
+    "steps/wack3m-102b.png"
    ]
   },
   {
@@ -2005,7 +2083,8 @@
     "64178-71": 1
    },
    "pictures": [
-    "steps/wack3m-104.png"
+    "steps/wack3m-104.png",
+    "steps/wack3m-104a.png"
    ]
   },
   {
@@ -2023,7 +2102,8 @@
     "6558-1": 1
    },
    "pictures": [
-    "steps/wack3m-105.png"
+    "steps/wack3m-105.png",
+    "steps/wack3m-105a.png"
    ]
   },
   {
@@ -2041,7 +2121,8 @@
     "40490-0": 1
    },
    "pictures": [
-    "steps/wack3m-106.png"
+    "steps/wack3m-106.png",
+    "steps/wack3m-106a.png"
    ]
   },
   {
@@ -2079,7 +2160,8 @@
     "41669-15": 1
    },
    "pictures": [
-    "steps/wack3m-108.png"
+    "steps/wack3m-108.png",
+    "steps/wack3m-108a.png"
    ]
   },
   {
@@ -2119,7 +2201,8 @@
     "43093-1": 1
    },
    "pictures": [
-    "steps/wack3m-110.png"
+    "steps/wack3m-110.png",
+    "steps/wack3m-110a.png"
    ]
   },
   {
@@ -2139,7 +2222,8 @@
     "6558-1": 1
    },
    "pictures": [
-    "steps/wack3m-111.png"
+    "steps/wack3m-111.png",
+    "steps/wack3m-111a.png"
    ]
   },
   {
@@ -2155,7 +2239,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/wack3m-112.png"
+    "steps/wack3m-112.png",
+    "steps/wack3m-112a.png"
    ]
   },
   {
@@ -2175,7 +2260,8 @@
     "43093-1": 1
    },
    "pictures": [
-    "steps/wack3m-113.png"
+    "steps/wack3m-113.png",
+    "steps/wack3m-113a.png"
    ]
   },
   {
@@ -2195,7 +2281,8 @@
     "99008-19": 1
    },
    "pictures": [
-    "steps/wack3m-114.png"
+    "steps/wack3m-114.png",
+    "steps/wack3m-114a.png"
    ]
   },
   {
@@ -2213,7 +2300,8 @@
     "32034-4": 1
    },
    "pictures": [
-    "steps/wack3m-115.png"
+    "steps/wack3m-115.png",
+    "steps/wack3m-115a.png"
    ]
   },
   {
@@ -2235,7 +2323,8 @@
     "55013-72": 1
    },
    "pictures": [
-    "steps/wack3m-116.png"
+    "steps/wack3m-116.png",
+    "steps/wack3m-116a.png"
    ]
   },
   {
@@ -2269,7 +2358,8 @@
     "3713-4": 1
    },
    "pictures": [
-    "steps/wack3m-118.png"
+    "steps/wack3m-118.png",
+    "steps/wack3m-118a.png"
    ]
   },
   {
@@ -2309,14 +2399,15 @@
     "32525-4": 1
    },
    "pictures": [
-    "steps/wack3m-120.png"
+    "steps/wack3m-120.png",
+    "steps/wack3m-120a.png"
    ]
   },
   {
    "text": [
     "Push the unit on from the side. The double bent beam takes the two pins of the lever unit, the red connector the 6L axle. The blue pin at the back goes into hole 3 of the red 11L beam, counted from its free end.",
     "Skyv enheten på fra siden. Den dobbeltbøyde bjelken går på de to pinnene ved vippearmen, den røde koblingen på 6L-akselen. Den blå pinnen bak går i hull 3 i den røde 11L-bjelken, talt fra den frie enden.",
-    "Наденьте узел сбоку. Дважды изогнутая балка надевается на два штифта у рычага, красный соединитель — на ось 6L. Синий штифт сзади входит в отверстие 3 красной балки 11L, считая от свободного конца.",
+    "Наденьте узел сбоку. Дважды изогнутая балка надевается на два штифта у рычага, красный соединитель садится на ось 6L. Синий штифт сзади входит в отверстие 3 красной балки 11L, считая от свободного конца.",
     "Schiebe die Einheit von der Seite an. Der doppelt gebogene Träger kommt auf die zwei Stifte am Hebel, der rote Verbinder auf die 6L-Achse. Der blaue Stift hinten steckt in Loch 3 des roten 11L-Trägers, vom freien Ende gezählt."
    ],
    "pages": [
@@ -2325,7 +2416,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/wack3m-121.png"
+    "steps/wack3m-121.png",
+    "steps/wack3m-121a.png"
    ]
   },
   {
@@ -2345,14 +2437,15 @@
     "87083-72": 1
    },
    "pictures": [
-    "steps/wack3m-122.png"
+    "steps/wack3m-122.png",
+    "steps/wack3m-122a.png"
    ]
   },
   {
    "text": [
     "Put two blue axle pins in, round end first. One goes into the end hole of the red 11L beam, one into the next frame hole in front of the long blue pin. Press a double bent beam onto all three pins.",
     "Sett inn to blå akselpinner, den runde enden først. Den ene går i endehullet i den røde 11L-bjelken, den andre i det neste rammehullet foran den lange blå pinnen. Trykk en dobbeltbøyd bjelke på alle tre pinnene.",
-    "Вставьте два синих осевых штифта круглым концом. Один — в крайнее отверстие красной балки 11L, другой — в следующее отверстие рамы перед длинным синим штифтом. Наденьте дважды изогнутую балку на все три штифта.",
+    "Вставьте два синих осевых штифта круглым концом. Один вставьте в крайнее отверстие красной балки 11L, другой вставьте в следующее отверстие рамы перед длинным синим штифтом. Наденьте дважды изогнутую балку на все три штифта.",
     "Stecke zwei blaue Achsstifte hinein, rundes Ende zuerst. Einer kommt in das Endloch des roten 11L-Trägers, einer in das nächste Rahmenloch vor dem langen blauen Stift. Drücke einen doppelt gebogenen Träger auf alle drei Stifte."
    ],
    "pages": [
@@ -2417,7 +2510,12 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/wack3m-126.png"
+    "steps/wack3m-126.png",
+    "steps/wack3m-126a.png",
+    "steps/wack3m-126b.png",
+    "steps/wack3m-126c.png",
+    "steps/wack3m-126d.png",
+    "steps/wack3m-126e.png"
    ]
   },
   {
@@ -2435,7 +2533,8 @@
     "6587-28": 1
    },
    "pictures": [
-    "steps/wack3m-127.png"
+    "steps/wack3m-127.png",
+    "steps/wack3m-127a.png"
    ]
   },
   {
@@ -2493,7 +2592,8 @@
     "42003-4": 1
    },
    "pictures": [
-    "steps/wack3m-130.png"
+    "steps/wack3m-130.png",
+    "steps/wack3m-130a.png"
    ]
   },
   {
@@ -2512,7 +2612,8 @@
     "32524-0": 1
    },
    "pictures": [
-    "steps/wack3m-131.png"
+    "steps/wack3m-131.png",
+    "steps/wack3m-131a.png"
    ]
   },
   {
@@ -2528,7 +2629,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/wack3m-132.png"
+    "steps/wack3m-132.png",
+    "steps/wack3m-132a.png"
    ]
   },
   {
@@ -2600,7 +2702,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/wack3m-136.png"
+    "steps/wack3m-136.png",
+    "steps/wack3m-136a.png"
    ]
   },
   {
@@ -2640,7 +2743,8 @@
     "42003-4": 1
    },
    "pictures": [
-    "steps/wack3m-138.png"
+    "steps/wack3m-138.png",
+    "steps/wack3m-138a.png"
    ]
   },
   {
@@ -2659,7 +2763,8 @@
     "32524-0": 1
    },
    "pictures": [
-    "steps/wack3m-139.png"
+    "steps/wack3m-139.png",
+    "steps/wack3m-139a.png"
    ]
   },
   {
@@ -2735,10 +2840,10 @@
   },
   {
    "text": [
-    "Put six AA batteries or the rechargeable battery into the EV3, both fit. Lay it on its screen. Press the bent beams into the middle hole at each corner, with the bent ends away from the USB socket.",
-    "Sett seks AA-batterier eller det oppladbare batteriet i EV3, begge passer. Legg den med skjermen ned. Trykk de bøyde bjelkene i det midterste hullet i hvert hjørne, med de bøyde endene bort fra USB-kontakten.",
-    "Вставьте в EV3 шесть батареек AA или аккумулятор, подходит и то и другое. Положите его экраном вниз. Вставьте изогнутые балки в среднее отверстие в каждом углу, изогнутыми концами от USB-разъёма.",
-    "Setze sechs AA-Batterien oder den Akku in den EV3 ein, beides passt. Lege ihn auf das Display. Drücke die gebogenen Träger in das mittlere Loch an jeder Ecke, die gebogenen Enden weg von der USB-Buchse."
+    "Fit the rechargeable pack or six AA cells. Lay the EV3 screen down. Press the beams into the middle holes, bends away from USB.",
+    "Sett i batteripakken eller seks AA-batterier. Legg EV3 med skjermen ned. Trykk bjelkene i de midterste hullene, bøyene bort fra USB.",
+    "Вставьте аккумулятор или шесть батареек AA. Положите EV3 экраном вниз. Вставьте балки в средние отверстия изгибами от USB.",
+    "Setze den Akku oder sechs AA-Batterien ein. Lege den EV3 aufs Display. Drücke die Träger in die mittleren Löcher, Biegungen weg vom USB-Anschluss."
    ],
    "pages": [
     97,
@@ -2784,7 +2889,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/wack3m-146.png"
+    "steps/wack3m-146.png",
+    "steps/wack3m-146a.png"
    ]
   },
   {
@@ -2881,7 +2987,9 @@
     "48989-71": 1
    },
    "pictures": [
-    "steps/wack3m-151.png"
+    "steps/wack3m-151.png",
+    "steps/wack3m-151a.png",
+    "steps/wack3m-151b.png"
    ]
   },
   {
@@ -2901,7 +3009,8 @@
     "32140-0": 1
    },
    "pictures": [
-    "steps/wack3m-152.png"
+    "steps/wack3m-152.png",
+    "steps/wack3m-152a.png"
    ]
   },
   {
@@ -2919,15 +3028,16 @@
     "61070-15": 1
    },
    "pictures": [
-    "steps/wack3m-153.png"
+    "steps/wack3m-153.png",
+    "steps/wack3m-153a.png"
    ]
   },
   {
    "text": [
-    "Slide the infrared sensor onto the 5L axle by its middle hole. Its black front points to the side the arm leans to.",
-    "Skyv IR-sensoren inn på 5L-akselen med det midterste hullet. Den svarte fronten peker til siden armen heller mot.",
-    "Наденьте инфракрасный датчик на ось 5L средним отверстием. Его чёрная передняя сторона смотрит туда, куда наклонён рычаг.",
-    "Schiebe den Infrarotsensor mit dem mittleren Loch auf die 5L-Achse. Seine schwarze Vorderseite zeigt zu der Seite, zu der sich der Arm neigt."
+    "Plug a 25 cm cable into the infrared sensor first. Slide its middle hole onto the 5L axle. The black front faces the way the arm leans.",
+    "Koble først en 25 cm-kabel til IR-sensoren. Skyv det midterste hullet inn på 5L-akselen. Den svarte fronten vender dit armen heller.",
+    "Сначала подключите кабель 25 см к ИК-датчику. Наденьте датчик средним отверстием на ось 5L. Чёрная сторона смотрит туда, куда наклонён рычаг.",
+    "Stecke zuerst ein 25-cm-Kabel in den Infrarotsensor. Schiebe das mittlere Loch auf die 5L-Achse. Die schwarze Vorderseite zeigt in die Richtung, in die sich der Arm neigt."
    ],
    "pages": [
     108,
@@ -2936,8 +3046,14 @@
    "parts": {
     "95654-15": 1
    },
+   "cables": {
+    "25 cm": 1
+   },
    "pictures": [
-    "steps/wack3m-154.png"
+    "steps/wack3m-154.png",
+    "steps/wack3m-154a.png",
+    "steps/wack3m-154b.png",
+    "steps/wack3m-154c.png"
    ]
   },
   {
@@ -2955,7 +3071,9 @@
     "32271-0": 1
    },
    "pictures": [
-    "steps/wack3m-155.png"
+    "steps/wack3m-155.png",
+    "steps/wack3m-155a.png",
+    "steps/wack3m-155b.png"
    ]
   },
   {
@@ -2975,7 +3093,8 @@
     "61071-15": 1
    },
    "pictures": [
-    "steps/wack3m-156.png"
+    "steps/wack3m-156.png",
+    "steps/wack3m-156a.png"
    ]
   },
   {
@@ -3001,7 +3120,7 @@
    "text": [
     "Press the long arm of an L beam onto the two pins, with its holes 3 and 5. The corner is hole 1 and sticks out past the 7L beam. Put black pins into holes 2 and 4.",
     "Trykk den lange armen på en L-bjelke på de to pinnene, med hull 3 og 5. Hjørnet er hull 1 og stikker ut forbi 7L-bjelken. Sett svarte pinner i hull 2 og 4.",
-    "Наденьте Г-образную балку длинным плечом на два штифта, отверстиями 3 и 5. Угол — это отверстие 1, он выступает за балку 7L. Вставьте чёрные штифты в отверстия 2 и 4.",
+    "Наденьте Г-образную балку длинным плечом на два штифта, отверстиями 3 и 5. Угол у отверстия 1 выступает за балку 7L. Вставьте чёрные штифты в отверстия 2 и 4.",
     "Drücke den langen Arm eines L-Trägers mit den Löchern 3 und 5 auf die zwei Stifte. Die Ecke ist Loch 1 und steht über den 7L-Träger hinaus. Stecke schwarze Stifte in die Löcher 2 und 4."
    ],
    "pages": [
@@ -3034,19 +3153,16 @@
   },
   {
    "text": [
-    "Look under the two panels from behind. Plug a 25 cm cable into the back of the infrared sensor. Lead it down along the arm and leave the other end free.",
-    "Se under de to panelene bakfra. Koble en 25 cm-kabel til baksiden av IR-sensoren. Før den ned langs armen, og la den andre enden være fri.",
-    "Посмотрите сзади под две панели. Подключите кабель 25 см к задней стороне инфракрасного датчика. Проведите его вниз вдоль рычага, другой конец пока оставьте свободным.",
-    "Schau von hinten unter die zwei Verkleidungen. Stecke ein 25-cm-Kabel hinten in den Infrarotsensor. Führe es am Arm entlang nach unten und lass das andere Ende frei."
+    "Check that the cable comes down between the two white panels. Run it along the arm and leave the plug free.",
+    "Sjekk at kabelen går ned mellom de to hvite panelene. Før den langs armen og la pluggen være løs.",
+    "Проверьте, что кабель спускается между белыми панелями. Проведите его вдоль рычага и оставьте штекер свободным.",
+    "Prüfe, ob das Kabel zwischen den weißen Verkleidungen nach unten läuft. Führe es am Arm entlang und lass den Stecker frei."
    ],
    "pages": [
     112,
     112
    ],
    "parts": {},
-   "cables": {
-    "25 cm": 1
-   },
    "pictures": [
     "steps/wack3m-160.png"
    ]
@@ -3055,7 +3171,7 @@
    "text": [
     "Press the arm onto the free side of the EV3. The grey block goes into the upright holes by ports 1 to 4, the black pin into the row by ports A to D. The sensor looks along the row of targets.",
     "Trykk armen på den frie siden av EV3. Den grå blokken går i den loddrette hullraden ved port 1 til 4, den svarte pinnen i hullene ved port A til D. Sensoren ser langs rekken av mål.",
-    "Наденьте рычаг на свободную сторону EV3. Серый блок входит в вертикальный ряд отверстий у портов 1–4, чёрный штифт — в отверстие у портов A–D. Датчик смотрит вдоль ряда мишеней.",
+    "Наденьте рычаг на свободную сторону EV3. Серый блок входит в вертикальный ряд отверстий у портов 1–4, чёрный штифт входит в отверстие у портов A–D. Датчик смотрит вдоль ряда мишеней.",
     "Drücke den Arm an die freie Seite des EV3. Der graue Block kommt in die senkrechten Löcher bei den Anschlüssen 1 bis 4, der schwarze Stift in die Reihe bei A bis D. Der Sensor blickt die Reihe der Ziele entlang."
    ],
    "pages": [
@@ -3119,7 +3235,8 @@
     "4519-71": 1
    },
    "pictures": [
-    "steps/wack3m-164.png"
+    "steps/wack3m-164.png",
+    "steps/wack3m-164a.png"
    ]
   },
   {
@@ -3138,7 +3255,9 @@
     "4519-71": 1
    },
    "pictures": [
-    "steps/wack3m-165.png"
+    "steps/wack3m-165.png",
+    "steps/wack3m-165a.png",
+    "steps/wack3m-165b.png"
    ]
   },
   {
@@ -3178,7 +3297,8 @@
     "4519-71": 2
    },
    "pictures": [
-    "steps/wack3m-167.png"
+    "steps/wack3m-167.png",
+    "steps/wack3m-167a.png"
    ]
   },
   {
@@ -3213,7 +3333,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/wack3m-169.png"
+    "steps/wack3m-169.png",
+    "steps/wack3m-169a.png"
    ]
   },
   {
@@ -3231,7 +3352,8 @@
     "32271-0": 1
    },
    "pictures": [
-    "steps/wack3m-170.png"
+    "steps/wack3m-170.png",
+    "steps/wack3m-170a.png"
    ]
   },
   {
@@ -3249,15 +3371,16 @@
     "95648-15": 1
    },
    "pictures": [
-    "steps/wack3m-171.png"
+    "steps/wack3m-171.png",
+    "steps/wack3m-171a.png"
    ]
   },
   {
    "text": [
-    "Look at the stand from below. Plug a 25 cm cable into the touch sensor. Lead it through the foot and back past the sensor to the front, and leave the other end free.",
-    "Se på stativet nedenfra. Koble en 25 cm-kabel til trykksensoren. Før den gjennom foten og tilbake forbi sensoren til fronten, og la den andre enden være fri.",
-    "Посмотрите на стойку снизу. Подключите кабель 25 см к датчику касания. Проведите его через опору и обратно мимо датчика вперёд, другой конец оставьте свободным.",
-    "Schau den Ständer von unten an. Stecke ein 25-cm-Kabel in den Berührungssensor. Führe es durch den Fuß und zurück am Sensor vorbei nach vorn, und lass das andere Ende frei."
+    "From below, plug a 25 cm cable into the touch sensor. Loop it forward under the sensor, clear of the foot and the stack of beams. Leave the other end free.",
+    "Sett en 25 cm kabel i trykksensoren nedenfra. Legg en løkke fremover under sensoren, utenom foten og stabelen med bjelker. La den andre enden være løs.",
+    "Снизу подключите провод 25 см к датчику касания. Выведите петлю вперёд под датчиком, в обход ножки и стопки балок. Оставьте второй конец свободным.",
+    "Stecke von unten ein 25-cm-Kabel in den Berührungssensor. Lege eine Schlaufe unter dem Sensor nach vorne, am Fuß und am Trägerstapel vorbei. Lass das andere Ende frei."
    ],
    "pages": [
     120,
@@ -3286,7 +3409,8 @@
     "32271-0": 1
    },
    "pictures": [
-    "steps/wack3m-173.png"
+    "steps/wack3m-173.png",
+    "steps/wack3m-173a.png"
    ]
   },
   {
@@ -3338,7 +3462,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/wack3m-176.png"
+    "steps/wack3m-176.png",
+    "steps/wack3m-176a.png"
    ]
   },
   {
@@ -3356,6 +3481,48 @@
    "pictures": [
     "steps/wack3m-177.png"
    ]
+  },
+  {
+   "text": [
+    "Switch off the EV3. Lift the end with the screen. Pull off the bent beam under ports 1 to 4 with both pins.",
+    "Slå av EV3. Løft enden med skjermen. Trekk av den bøyde bjelken under port 1 til 4 med begge pinnene.",
+    "Выключите EV3. Приподнимите край с экраном. Снимите изогнутую балку под портами 1–4 вместе с двумя штифтами.",
+    "Schalte den EV3 aus. Hebe das Ende mit dem Display an. Ziehe den gebogenen Träger unter den Anschlüssen 1 bis 4 mit beiden Stiften ab."
+   ],
+   "pages": [
+    123,
+    123
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/wack3m-178.png"
+   ],
+   "optional": 1
+  },
+  {
+   "text": [
+    "Lift the lid and change all six AA cells. Close the lid. Press the beam back into the same holes.",
+    "Løft lokket og bytt alle seks AA-batteriene. Lukk lokket. Trykk bjelken tilbake i de samme hullene.",
+    "Снимите крышку и замените все шесть батареек AA. Закройте крышку. Вставьте балку в те же отверстия.",
+    "Öffne den Deckel und wechsle alle sechs AA-Batterien. Schließe den Deckel. Drücke den Träger wieder in dieselben Löcher."
+   ],
+   "pages": [
+    123,
+    123
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/wack3m-179.png"
+   ],
+   "optional": 1
   }
+ ],
+ "extra": [
+  [
+   "Change the batteries",
+   "Bytt batterier",
+   "Замена батареек",
+   "Batterien wechseln"
+  ]
  ]
 }
