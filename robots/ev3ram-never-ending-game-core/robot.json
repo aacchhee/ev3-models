@@ -1,0 +1,9 @@
+{
+ "name": "Never Ending Game · Core",
+ "guide": "illustrated",
+ "model": "cad/licensed/geometry/models/ev3ram-never-ending-game-core/model.ldr",
+ "api": [
+  "ev3ram-never-ending-game-core"
+ ],
+ "boxedGuide": true
+}
