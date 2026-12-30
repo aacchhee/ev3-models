@@ -9,11 +9,21 @@ def lesson(robot: ClassroomRobot):
     robot.wheels(LEFT, RIGHT, "turned")
     robot.write("Keep still", 1)
     robot.wait(1)
-    first = robot.angle(GYRO)
-    robot.wait(0.4)
+    # Check the entire stationary interval, including any swing back to zero.
     zero = robot.angle(GYRO)
+    low = zero
+    high = zero
+    samples = 0
+    while samples < 10:
+        robot.wait(0.5)
+        zero = robot.angle(GYRO)
+        if zero < low:
+            low = zero
+        if zero > high:
+            high = zero
+        samples += 1
     stage = 0
-    if zero >= first - 1 and zero <= first + 1:
+    if high - low <= 1:
         target = 0
         stable = 0
         count = 0

@@ -113,10 +113,10 @@
   },
   {
    "text": [
-    "Lower one motor onto one runner.\nFit both grey blocks between the two 9L beams in front of the motor.\nHold them until the axles go in.",
-    "Senk den ene motoren ned på en meie.\nSett begge grå klossene mellom 9L-bjelkene foran motoren.\nHold dem til akslingene er på plass.",
-    "Поставьте мотор на один полоз.\nПоставьте оба серых блока между балками 9L перед мотором.\nПридерживайте их до установки осей.",
-    "Setze einen Motor auf eine Kufe.\nDie grauen Blöcke passen vorn zwischen beide 9L-Balken.\nHalte sie bis zum Einbau der Achsen fest."
+    "Lift the runner up to the left motor.\nHold both grey blocks between the two 9L beams in front of the motor until step 10.",
+    "Løft meien opp til venstre motor.\nHold begge grå klossene mellom 9L-bjelkene foran motoren til trinn 10.",
+    "Поднимите полоз к левому мотору.\nДо шага 10 держите оба серых блока между балками 9L перед мотором.",
+    "Hebe die Kufe an den linken Motor.\nHalte beide grauen Blöcke bis Schritt 10 zwischen den 9L-Balken vor dem Motor."
    ],
    "parts": {},
    "pictures": [
@@ -125,10 +125,10 @@
   },
   {
    "text": [
-    "Put the other motor on the second runner in the same way.\nLay the units side by side with both sockets towards you.",
-    "Sett den andre motoren på den andre meien på samme måte.\nLegg delene ved siden av hverandre med begge kontaktene mot deg.",
-    "Так же поставьте второй мотор на другой полоз.\nПоложите узлы рядом разъёмами к себе.",
-    "Setze den anderen Motor genauso auf die zweite Kufe.\nLege beide Teile nebeneinander, beide Buchsen zu dir."
+    "Lift the other runner up to the right motor.\nKeep it in place until step 11.\nSet the two units side by side, sockets towards you.",
+    "Løft den andre meien opp til høyre motor.\nHold den på plass til trinn 11.\nSett delene side om side med kontaktene mot deg.",
+    "Поднимите второй полоз к правому мотору.\nПридерживайте его до шага 11.\nПоложите обе сборки рядом гнёздами к себе.",
+    "Hebe die zweite Kufe an den rechten Motor.\nHalte sie bis Schritt 11 fest.\nLege beide Baugruppen nebeneinander, Buchsen zu dir."
    ],
    "parts": {},
    "pictures": [
@@ -236,10 +236,10 @@
   },
   {
    "text": [
-    "Lay two more grey 7L beams directly on the first pair.\nLine up the holes.",
-    "Legg to grå 7L-bjelker rett oppå de to første.\nLegg hullene over hverandre.",
-    "Положите ещё две серые балки 7L точно поверх первых.\nСовместите отверстия.",
-    "Lege zwei weitere graue 7L-Balken genau auf die ersten beiden.\nRichte die Löcher aus."
+    "Lay two more grey 7L beams on the first pair.\nAlign the holes and hold the loose beams until step 18.",
+    "Legg to grå 7L-bjelker til på det første paret.\nRett inn hullene og hold de løse bjelkene til trinn 18.",
+    "Положите на первую пару ещё две серые балки 7L.\nСовместите отверстия и придерживайте свободные балки до шага 18.",
+    "Lege zwei weitere graue 7L-Balken auf das erste Paar.\nRichte die Löcher aus und halte die losen Balken bis Schritt 18 fest."
    ],
    "parts": {
     "32524-71": 2
@@ -398,10 +398,10 @@
   },
   {
    "text": [
-    "Slide a grey 13L beam onto the red axles with the two holes next to its middle.\nSlide a second one onto the grey axles, crosswise over the first.\nThe middle holes of both beams and the gear line up.",
-    "Skyv en grå 13L-bjelke på de røde akslene med de to hullene ved siden av midten.\nSkyv en til på de grå akslene, på tvers over den første.\nMidthullene i begge bjelkene og tannhjulet ligger på linje.",
-    "Наденьте серую балку 13L на красные оси двумя отверстиями рядом со средним.\nВторую наденьте на серые оси поперёк первой.\nСредние отверстия обеих балок и шестерни совпадают.",
-    "Schiebe einen grauen 13L-Balken mit den beiden Löchern neben seiner Mitte auf die roten Achsen.\nSchiebe einen zweiten quer darüber auf die grauen Achsen.\nDie mittleren Löcher beider Balken und des Zahnrads fluchten."
+    "Keep the gear flat on the table until the bushes lock it in step 32.\nFit a grey 13L beam on the red axles and another across it on the grey ones.\nAlign all three centre holes.",
+    "La tannhjulet ligge flatt på bordet til bøssingene låser i trinn 32.\nTre en grå 13L-bjelke på de røde akslene og en til på tvers på de grå.\nRett inn alle tre midthullene.",
+    "Оставьте шестерню на столе до установки втулок в шаге 32.\nНаденьте серую балку 13L на красные оси и вторую поперёк на серые.\nСовместите три центральных отверстия.",
+    "Lass das Zahnrad bis zu den Buchsen in Schritt 32 flach auf dem Tisch.\nSetze einen grauen 13L-Balken auf die roten Achsen und einen quer dazu auf die grauen.\nRichte alle drei Mittellöcher aus."
    ],
    "parts": {
     "41239-71": 2
@@ -456,10 +456,10 @@
   },
   {
    "text": [
-    "Build a second wheel in the same way.\nStart with the gear, the four short axles and the two crossed beams.",
-    "Bygg et hjul til på samme måte.\nStart med tannhjulet, de fire korte akslene og de to kryssede bjelkene.",
-    "Так же соберите второе колесо.\nНачните с шестерни, четырёх коротких осей и двух скрещённых балок.",
-    "Baue ein zweites Rad auf dieselbe Weise.\nBeginne mit dem Zahnrad, den vier kurzen Achsen und den zwei gekreuzten Balken."
+    "Build a second wheel in the same way.\nStart with the gear, the four short axles and the two crossed beams.\nKeep the gear down on the table until step 35 locks the beams.",
+    "Bygg et hjul til på samme måte.\nStart med tannhjulet, de fire korte akslene og de to kryssede bjelkene.\nLa tannhjulet ligge nederst på bordet til trinn 35 låser bjelkene.",
+    "Так же соберите второе колесо.\nНачните с шестерни, четырёх коротких осей и двух скрещённых балок.\nОставьте колесо на столе шестернёй вниз до закрепления балок на шаге 35.",
+    "Baue ein zweites Rad auf dieselbe Weise.\nBeginne mit dem Zahnrad, den vier kurzen Achsen und den zwei gekreuzten Balken.\nLass das Rad mit dem Zahnrad unten auf dem Tisch, bis Schritt 35 die Balken sichert."
    ],
    "parts": {
     "3649-71": 1,

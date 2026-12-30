@@ -15,7 +15,9 @@ Skiff = robot_for("paddle-skiff", left="B", right="C", gyro=2)
 
 ## English
 
-The two commands above run offline. For a real turn use the Studio file. Reset the red feet by hand with power off. Check that the gyro reading stays within 1° for five seconds before you run.
+The two commands above run offline. For a real turn use the Studio file. Reset the red feet by hand with power off.
+
+Keep clear after starting. After one second the program takes 11 readings over five seconds. If they span more than 1°, the wheels stay still. Restart the EV3 with the boat still and try again.
 
 Download heading.py from Model files at the bottom of the page and choose Open code in Brick Studio.
 
@@ -35,7 +37,9 @@ Watch where the centre line points. First aim for the right mark, then return wi
 
 ## Norsk bokmål
 
-De to kommandoene over kjører uten robot. Bruk Studio-filen for å svinge på gulvet. Still de røde føttene for hånd med strømmen av. Sjekk at gyrovinkelen holder seg innenfor 1° i fem sekunder før start.
+De to kommandoene over kjører uten robot. Bruk Studio-filen for å svinge på gulvet. Still de røde føttene for hånd med strømmen av.
+
+Hold avstand etter start. Etter ett sekund tar programmet 11 målinger på fem sekunder. Spriker de med mer enn 1°, står hjulene stille. Start EV3 på nytt med båten i ro og prøv igjen.
 
 Last ned heading.py fra Modellfiler nederst på siden og velg Åpne kode i Brick Studio.
 
@@ -55,7 +59,9 @@ Se hvor midtlinjen peker. Sikt først mot høyre merke og kom tilbake innen 12 m
 
 ## Русский
 
-Две команды выше работают без робота. Для настоящего поворота используйте файл Studio. Выставляйте красные опоры вручную при выключенном питании. Перед стартом убедитесь, что угол гиродатчика меняется не более чем на 1° за пять секунд.
+Две команды выше работают без робота. Для настоящего поворота используйте файл Studio. Выставляйте красные опоры вручную при выключенном питании.
+
+После запуска отойдите. Через секунду программа сделает 11 замеров за пять секунд. При разбросе больше 1° колёса останутся на месте. Перезапустите EV3, не двигая лодку, и повторите.
 
 Скачайте heading.py в разделе «Файлы модели» внизу страницы и выберите «Открыть код» в Brick Studio.
 
@@ -75,7 +81,9 @@ Se hvor midtlinjen peker. Sikt først mot høyre merke og kom tilbake innen 12 m
 
 ## Deutsch
 
-Die beiden Befehle oben laufen ohne Roboter. Nutze für die echte Drehung die Studio-Datei. Stelle die roten Füße bei ausgeschaltetem Gerät von Hand ein. Prüfe vor dem Start, ob der Gyrowert fünf Sekunden lang um höchstens 1° schwankt.
+Die beiden Befehle oben laufen ohne Roboter. Nutze für die echte Drehung die Studio-Datei. Stelle die roten Füße bei ausgeschaltetem Gerät von Hand ein.
+
+Halte nach dem Start Abstand. Nach einer Sekunde misst das Programm elfmal in fünf Sekunden. Liegen die Werte mehr als 1° auseinander, bleiben die Räder stehen. Starte den EV3 bei ruhendem Boot neu und versuche es wieder.
 
 Lade heading.py unten auf der Seite unter Modelldateien herunter und wähle in Brick Studio „Code öffnen“.
 

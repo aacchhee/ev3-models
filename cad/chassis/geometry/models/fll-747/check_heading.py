@@ -12,7 +12,7 @@ _, image, ports = compiled(project)
 
 
 def run(trace):
-    result = project.simulate({'angle2': trace}, 15)
+    result = project.simulate({'angle2': trace}, 20)
     assert result['complete']
     return result['events']
 
@@ -26,12 +26,19 @@ def success(events):
 
 
 for yaw in (5, -5):
-    steps = run([[0, 0], [1.41, yaw], [1.8, 0], [2.2, 6], [2.5, 12], [3.0, 6], [3.3, 0]])
+    steps = run([[0, 0], [6.01, yaw], [6.4, 0], [6.8, 6], [7.1, 12], [7.6, 6], [7.9, 0]])
     assert success(steps)
     assert outputs(steps)[0] == ([7, -7] if yaw > 0 else [-7, 7])
-for fault in ([[0, 0]], [[0, 0], [1.2, 3]], [[0, 0], [1.41, 40]], [[0, 0], [1.41, -6]]):
+for fault in ([[0, 0]], [[0, 0], [1.2, 3]], [[0, 0], [6.01, 40]], [[0, 0], [6.01, -6]]):
     events = run(fault)
     assert not success(events) and len(outputs(events)) <= 4
+for drift in (-3, -1, 1, 3):
+    rising = [[n/10, round(drift*n/10)] for n in range(61)]
+    for trace in (rising, [[0, 0], [2.8, drift*3], [4.1, 0]]):
+        steps = run(trace)
+        if success(steps) or outputs(steps):
+            raise RuntimeError(("drifting start", drift, steps))
+print("Eight drifting starts stopped before the first pulse.")
 print(len(image), "bytes. Both disturbances corrected. Four faults stopped.")
 
 

@@ -335,27 +335,23 @@ Der Bug dreht sich 12° im Uhrzeigersinn und zurück. Prüfe bei Rot, ob die Fü
 
 **EN**
 
-1. Lower one motor onto one runner.
-2. Fit both grey blocks between the two 9L beams in front of the motor.
-3. Hold them until the axles go in.
+1. Lift the runner up to the left motor.
+2. Hold both grey blocks between the two 9L beams in front of the motor until step 10.
 
 **NB**
 
-1. Senk den ene motoren ned på en meie.
-2. Sett begge grå klossene mellom 9L-bjelkene foran motoren.
-3. Hold dem til akslingene er på plass.
+1. Løft meien opp til venstre motor.
+2. Hold begge grå klossene mellom 9L-bjelkene foran motoren til trinn 10.
 
 **RU**
 
-1. Поставьте мотор на один полоз.
-2. Поставьте оба серых блока между балками 9L перед мотором.
-3. Придерживайте их до установки осей.
+1. Поднимите полоз к левому мотору.
+2. До шага 10 держите оба серых блока между балками 9L перед мотором.
 
 **DE**
 
-1. Setze einen Motor auf eine Kufe.
-2. Die grauen Blöcke passen vorn zwischen beide 9L-Balken.
-3. Halte sie bis zum Einbau der Achsen fest.
+1. Hebe die Kufe an den linken Motor.
+2. Halte beide grauen Blöcke bis Schritt 10 zwischen den 9L-Balken vor dem Motor.
 
 ### 9 / 37
 
@@ -364,23 +360,27 @@ Der Bug dreht sich 12° im Uhrzeigersinn und zurück. Prüfe bei Rot, ob die Fü
 
 **EN**
 
-1. Put the other motor on the second runner in the same way.
-2. Lay the units side by side with both sockets towards you.
+1. Lift the other runner up to the right motor.
+2. Keep it in place until step 11.
+3. Set the two units side by side, sockets towards you.
 
 **NB**
 
-1. Sett den andre motoren på den andre meien på samme måte.
-2. Legg delene ved siden av hverandre med begge kontaktene mot deg.
+1. Løft den andre meien opp til høyre motor.
+2. Hold den på plass til trinn 11.
+3. Sett delene side om side med kontaktene mot deg.
 
 **RU**
 
-1. Так же поставьте второй мотор на другой полоз.
-2. Положите узлы рядом разъёмами к себе.
+1. Поднимите второй полоз к правому мотору.
+2. Придерживайте его до шага 11.
+3. Положите обе сборки рядом гнёздами к себе.
 
 **DE**
 
-1. Setze den anderen Motor genauso auf die zweite Kufe.
-2. Lege beide Teile nebeneinander, beide Buchsen zu dir.
+1. Hebe die zweite Kufe an den rechten Motor.
+2. Halte sie bis Schritt 11 fest.
+3. Lege beide Baugruppen nebeneinander, Buchsen zu dir.
 
 ### 10 / 37
 
@@ -600,23 +600,23 @@ Der Bug dreht sich 12° im Uhrzeigersinn und zurück. Prüfe bei Rot, ob die Fü
 
 **EN**
 
-1. Lay two more grey 7L beams directly on the first pair.
-2. Line up the holes.
+1. Lay two more grey 7L beams on the first pair.
+2. Align the holes and hold the loose beams until step 18.
 
 **NB**
 
-1. Legg to grå 7L-bjelker rett oppå de to første.
-2. Legg hullene over hverandre.
+1. Legg to grå 7L-bjelker til på det første paret.
+2. Rett inn hullene og hold de løse bjelkene til trinn 18.
 
 **RU**
 
-1. Положите ещё две серые балки 7L точно поверх первых.
-2. Совместите отверстия.
+1. Положите на первую пару ещё две серые балки 7L.
+2. Совместите отверстия и придерживайте свободные балки до шага 18.
 
 **DE**
 
-1. Lege zwei weitere graue 7L-Balken genau auf die ersten beiden.
-2. Richte die Löcher aus.
+1. Lege zwei weitere graue 7L-Balken auf das erste Paar.
+2. Richte die Löcher aus und halte die losen Balken bis Schritt 18 fest.
 
 ### 18 / 37
 
@@ -966,27 +966,27 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 
 **EN**
 
-1. Slide a grey 13L beam onto the red axles with the two holes next to its middle.
-2. Slide a second one onto the grey axles, crosswise over the first.
-3. The middle holes of both beams and the gear line up.
+1. Keep the gear flat on the table until the bushes lock it in step 32.
+2. Fit a grey 13L beam on the red axles and another across it on the grey ones.
+3. Align all three centre holes.
 
 **NB**
 
-1. Skyv en grå 13L-bjelke på de røde akslene med de to hullene ved siden av midten.
-2. Skyv en til på de grå akslene, på tvers over den første.
-3. Midthullene i begge bjelkene og tannhjulet ligger på linje.
+1. La tannhjulet ligge flatt på bordet til bøssingene låser i trinn 32.
+2. Tre en grå 13L-bjelke på de røde akslene og en til på tvers på de grå.
+3. Rett inn alle tre midthullene.
 
 **RU**
 
-1. Наденьте серую балку 13L на красные оси двумя отверстиями рядом со средним.
-2. Вторую наденьте на серые оси поперёк первой.
-3. Средние отверстия обеих балок и шестерни совпадают.
+1. Оставьте шестерню на столе до установки втулок в шаге 32.
+2. Наденьте серую балку 13L на красные оси и вторую поперёк на серые.
+3. Совместите три центральных отверстия.
 
 **DE**
 
-1. Schiebe einen grauen 13L-Balken mit den beiden Löchern neben seiner Mitte auf die roten Achsen.
-2. Schiebe einen zweiten quer darüber auf die grauen Achsen.
-3. Die mittleren Löcher beider Balken und des Zahnrads fluchten.
+1. Lass das Zahnrad bis zu den Buchsen in Schritt 32 flach auf dem Tisch.
+2. Setze einen grauen 13L-Balken auf die roten Achsen und einen quer dazu auf die grauen.
+3. Richte alle drei Mittellöcher aus.
 
 ### 30 / 37
 
@@ -1093,21 +1093,25 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 
 1. Build a second wheel in the same way.
 2. Start with the gear, the four short axles and the two crossed beams.
+3. Keep the gear down on the table until step 35 locks the beams.
 
 **NB**
 
 1. Bygg et hjul til på samme måte.
 2. Start med tannhjulet, de fire korte akslene og de to kryssede bjelkene.
+3. La tannhjulet ligge nederst på bordet til trinn 35 låser bjelkene.
 
 **RU**
 
 1. Так же соберите второе колесо.
 2. Начните с шестерни, четырёх коротких осей и двух скрещённых балок.
+3. Оставьте колесо на столе шестернёй вниз до закрепления балок на шаге 35.
 
 **DE**
 
 1. Baue ein zweites Rad auf dieselbe Weise.
 2. Beginne mit dem Zahnrad, den vier kurzen Achsen und den zwei gekreuzten Balken.
+3. Lass das Rad mit dem Zahnrad unten auf dem Tisch, bis Schritt 35 die Balken sichert.
 
 ### 34 / 37
 

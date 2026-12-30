@@ -903,24 +903,20 @@
       ],
       "text": [
         [
-          "Lower one motor onto one runner.",
-          "Fit both grey blocks between the two 9L beams in front of the motor.",
-          "Hold them until the axles go in."
+          "Lift the runner up to the left motor.",
+          "Hold both grey blocks between the two 9L beams in front of the motor until step 10."
         ],
         [
-          "Senk den ene motoren ned på en meie.",
-          "Sett begge grå klossene mellom 9L-bjelkene foran motoren.",
-          "Hold dem til akslingene er på plass."
+          "Løft meien opp til venstre motor.",
+          "Hold begge grå klossene mellom 9L-bjelkene foran motoren til trinn 10."
         ],
         [
-          "Поставьте мотор на один полоз.",
-          "Поставьте оба серых блока между балками 9L перед мотором.",
-          "Придерживайте их до установки осей."
+          "Поднимите полоз к левому мотору.",
+          "До шага 10 держите оба серых блока между балками 9L перед мотором."
         ],
         [
-          "Setze einen Motor auf eine Kufe.",
-          "Die grauen Blöcke passen vorn zwischen beide 9L-Balken.",
-          "Halte sie bis zum Einbau der Achsen fest."
+          "Hebe die Kufe an den linken Motor.",
+          "Halte beide grauen Blöcke bis Schritt 10 zwischen den 9L-Balken vor dem Motor."
         ]
       ],
       "pull": [
@@ -1002,20 +998,24 @@
       ],
       "text": [
         [
-          "Put the other motor on the second runner in the same way.",
-          "Lay the units side by side with both sockets towards you."
+          "Lift the other runner up to the right motor.",
+          "Keep it in place until step 11.",
+          "Set the two units side by side, sockets towards you."
         ],
         [
-          "Sett den andre motoren på den andre meien på samme måte.",
-          "Legg delene ved siden av hverandre med begge kontaktene mot deg."
+          "Løft den andre meien opp til høyre motor.",
+          "Hold den på plass til trinn 11.",
+          "Sett delene side om side med kontaktene mot deg."
         ],
         [
-          "Так же поставьте второй мотор на другой полоз.",
-          "Положите узлы рядом разъёмами к себе."
+          "Поднимите второй полоз к правому мотору.",
+          "Придерживайте его до шага 11.",
+          "Положите обе сборки рядом гнёздами к себе."
         ],
         [
-          "Setze den anderen Motor genauso auf die zweite Kufe.",
-          "Lege beide Teile nebeneinander, beide Buchsen zu dir."
+          "Hebe die zweite Kufe an den rechten Motor.",
+          "Halte sie bis Schritt 11 fest.",
+          "Lege beide Baugruppen nebeneinander, Buchsen zu dir."
         ]
       ],
       "pull": [
@@ -1696,20 +1696,20 @@
       ],
       "text": [
         [
-          "Lay two more grey 7L beams directly on the first pair.",
-          "Line up the holes."
+          "Lay two more grey 7L beams on the first pair.",
+          "Align the holes and hold the loose beams until step 18."
         ],
         [
-          "Legg to grå 7L-bjelker rett oppå de to første.",
-          "Legg hullene over hverandre."
+          "Legg to grå 7L-bjelker til på det første paret.",
+          "Rett inn hullene og hold de løse bjelkene til trinn 18."
         ],
         [
-          "Положите ещё две серые балки 7L точно поверх первых.",
-          "Совместите отверстия."
+          "Положите на первую пару ещё две серые балки 7L.",
+          "Совместите отверстия и придерживайте свободные балки до шага 18."
         ],
         [
-          "Lege zwei weitere graue 7L-Balken genau auf die ersten beiden.",
-          "Richte die Löcher aus."
+          "Lege zwei weitere graue 7L-Balken auf das erste Paar.",
+          "Richte die Löcher aus und halte die losen Balken bis Schritt 18 fest."
         ]
       ],
       "pull": [
@@ -2260,24 +2260,24 @@
       ],
       "text": [
         [
-          "Slide a grey 13L beam onto the red axles with the two holes next to its middle.",
-          "Slide a second one onto the grey axles, crosswise over the first.",
-          "The middle holes of both beams and the gear line up."
+          "Keep the gear flat on the table until the bushes lock it in step 32.",
+          "Fit a grey 13L beam on the red axles and another across it on the grey ones.",
+          "Align all three centre holes."
         ],
         [
-          "Skyv en grå 13L-bjelke på de røde akslene med de to hullene ved siden av midten.",
-          "Skyv en til på de grå akslene, på tvers over den første.",
-          "Midthullene i begge bjelkene og tannhjulet ligger på linje."
+          "La tannhjulet ligge flatt på bordet til bøssingene låser i trinn 32.",
+          "Tre en grå 13L-bjelke på de røde akslene og en til på tvers på de grå.",
+          "Rett inn alle tre midthullene."
         ],
         [
-          "Наденьте серую балку 13L на красные оси двумя отверстиями рядом со средним.",
-          "Вторую наденьте на серые оси поперёк первой.",
-          "Средние отверстия обеих балок и шестерни совпадают."
+          "Оставьте шестерню на столе до установки втулок в шаге 32.",
+          "Наденьте серую балку 13L на красные оси и вторую поперёк на серые.",
+          "Совместите три центральных отверстия."
         ],
         [
-          "Schiebe einen grauen 13L-Balken mit den beiden Löchern neben seiner Mitte auf die roten Achsen.",
-          "Schiebe einen zweiten quer darüber auf die grauen Achsen.",
-          "Die mittleren Löcher beider Balken und des Zahnrads fluchten."
+          "Lass das Zahnrad bis zu den Buchsen in Schritt 32 flach auf dem Tisch.",
+          "Setze einen grauen 13L-Balken auf die roten Achsen und einen quer dazu auf die grauen.",
+          "Richte alle drei Mittellöcher aus."
         ]
       ],
       "pull": [
@@ -2626,19 +2626,23 @@
       "text": [
         [
           "Build a second wheel in the same way.",
-          "Start with the gear, the four short axles and the two crossed beams."
+          "Start with the gear, the four short axles and the two crossed beams.",
+          "Keep the gear down on the table until step 35 locks the beams."
         ],
         [
           "Bygg et hjul til på samme måte.",
-          "Start med tannhjulet, de fire korte akslene og de to kryssede bjelkene."
+          "Start med tannhjulet, de fire korte akslene og de to kryssede bjelkene.",
+          "La tannhjulet ligge nederst på bordet til trinn 35 låser bjelkene."
         ],
         [
           "Так же соберите второе колесо.",
-          "Начните с шестерни, четырёх коротких осей и двух скрещённых балок."
+          "Начните с шестерни, четырёх коротких осей и двух скрещённых балок.",
+          "Оставьте колесо на столе шестернёй вниз до закрепления балок на шаге 35."
         ],
         [
           "Baue ein zweites Rad auf dieselbe Weise.",
-          "Beginne mit dem Zahnrad, den vier kurzen Achsen und den zwei gekreuzten Balken."
+          "Beginne mit dem Zahnrad, den vier kurzen Achsen und den zwei gekreuzten Balken.",
+          "Lass das Rad mit dem Zahnrad unten auf dem Tisch, bis Schritt 35 die Balken sichert."
         ]
       ],
       "pull": [
