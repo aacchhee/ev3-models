@@ -11161,9 +11161,9 @@
     ]
    ],
    "eye": [
-    0.95,
-    -0.53,
-    -0.67
+    -0.2,
+    -0.6,
+    -1
    ],
    "away": [
     1,
@@ -11395,7 +11395,7 @@
     ]
    ],
    "eye": [
-    0.48,
+    0.3,
     0.83,
     -1
    ],
@@ -30131,19 +30131,19 @@
    "text": [
     [
      "Fit a light grey pin in an end hole of a 5L beam.",
-     "Fit a black pin in the second hole from the other end."
+     "Fit a black pin in the other end hole, from the same side."
     ],
     [
      "Sett en lysegrå pinne i enden av en 5L-bjelke.",
-     "Sett en svart pinne i det andre hullet fra motsatt ende."
+     "Sett en svart pinne i den andre enden, fra samme side."
     ],
     [
      "Вставьте светло-серый штифт с края балки 5L.",
-     "Вставьте чёрный штифт во второе отверстие с другого конца."
+     "Вставьте чёрный штифт с другого края, с той же стороны."
     ],
     [
      "Stecke einen hellgrauen Stift ins Endloch eines 5er-Balkens.",
-     "Stecke einen schwarzen Stift ins zweite Loch vom anderen Ende."
+     "Stecke einen schwarzen Stift von derselben Seite ins andere Endloch."
     ]
    ],
    "eye": [
@@ -30180,19 +30180,19 @@
    ],
    "text": [
     [
-     "Fit another 5L beam to the grey pin.",
+     "Press the second hole of another 5L beam onto the black pin.",
      "Overlap the beams by two holes."
     ],
     [
-     "Sett en 5L-bjelke på den grå pinnen.",
+     "Trykk hull nummer to i en ny 5L-bjelke på den svarte pinnen.",
      "La bjelkene overlappe med to hull."
     ],
     [
-     "Наденьте ещё одну балку 5L на серый штифт.",
+     "Наденьте ещё одну балку 5L вторым отверстием на чёрный штифт.",
      "Совместите два отверстия на концах балок."
     ],
     [
-     "Setze einen zweiten 5er-Balken auf den grauen Stift.",
+     "Drücke einen zweiten 5er-Balken mit seinem zweiten Loch auf den schwarzen Stift.",
      "Die Balken überlappen sich um zwei Löcher."
     ]
    ],
@@ -30228,22 +30228,26 @@
    ],
    "text": [
     [
-     "Push two black pins through the last two holes from the inside."
+     "From the outside, push a black pin into the middle hole of the second beam.",
+     "Push another into its free end hole."
     ],
     [
-     "Trykk to svarte pinner gjennom de to siste hullene fra innsiden."
+     "Trykk en svart pinne fra utsiden inn i midthullet på den andre bjelken.",
+     "Trykk en til inn i det ledige endehullet."
     ],
     [
-     "Вставьте два чёрных штифта изнутри в два последних отверстия."
+     "Вставьте снаружи чёрный штифт в среднее отверстие второй балки.",
+     "Вставьте ещё один в её свободное крайнее отверстие."
     ],
     [
-     "Drücke zwei schwarze Stifte von innen in die letzten beiden Löcher."
+     "Drücke von außen einen schwarzen Stift ins mittlere Loch des zweiten Balkens.",
+     "Drücke einen weiteren in sein freies Endloch."
     ]
    ],
    "eye": [
-    1,
-    -0.48,
-    0.62
+    0.74,
+    -0.57,
+    0.35
    ],
    "only": [
     438,
@@ -30290,7 +30294,7 @@
     ]
    ],
    "eye": [
-    -1,
+    1,
     -0.48,
     0.62
    ],
@@ -30308,7 +30312,7 @@
       444
      ],
      [
-      -107.0,
+      107.0,
       0.0,
       0.0
      ]
@@ -30354,7 +30358,7 @@
     ]
    ],
    "eye": [
-    1,
+    -1,
     -0.48,
     0.62
    ],
@@ -30373,7 +30377,7 @@
       445
      ],
      [
-      115.0,
+      -115.0,
       0.0,
       0.0
      ]
@@ -30643,24 +30647,24 @@
    "refs": [],
    "text": [
     [
-     "Clip the blue pin into the end of the beam.",
+     "Clip the blue pin into the free hole between the two black pins.",
      "Mesh the two gears."
     ],
     [
-     "Trykk den blå pinnen inn i enden av bjelken.",
+     "Trykk den blå pinnen inn i det ledige hullet mellom de to svarte pinnene.",
      "La tannhjulene gripe i hverandre."
     ],
     [
-     "Вставьте синий штифт в крайнее отверстие балки.",
+     "Вставьте синий штифт в свободное отверстие между двумя чёрными штифтами.",
      "Введите шестерни в зацепление."
     ],
     [
-     "Drücke den blauen Stift ins Endloch.",
+     "Drücke den blauen Stift ins freie Loch zwischen den beiden schwarzen Stiften.",
      "Die Zahnräder greifen ineinander."
     ]
    ],
    "eye": [
-    1,
+    -1,
     -0.59,
     -0.53
    ],
@@ -30710,7 +30714,7 @@
     ]
    ],
    "eye": [
-    1,
+    -1,
     -0.48,
     0.62
    ],
@@ -30736,7 +30740,7 @@
       452
      ],
      [
-      129.0,
+      -129.0,
       0.0,
       0.0
      ]
@@ -31112,24 +31116,28 @@
    "refs": [],
    "text": [
     [
-     "Fit the fork over both black pins.",
+     "Press the red fork onto the light grey pin with the round hole nearest the gear.",
+     "Leave the other round hole empty.",
      "At the same time slide the red eye onto the grey axle."
     ],
     [
-     "Sett gaffelen på begge svarte pinner.",
+     "Trykk den røde gaffelen på den lysegrå pinnen med det runde hullet nærmest tannhjulet.",
+     "La det andre runde hullet være tomt.",
      "Skyv samtidig det røde øyet inn på den grå akslingen."
     ],
     [
-     "Наденьте вилку на оба чёрных штифта.",
+     "Наденьте красную вилку на светло-серый штифт круглым отверстием, ближним к шестерне.",
+     "Второе круглое отверстие оставьте пустым.",
      "Одновременно наденьте красную проушину на серую ось."
     ],
     [
-     "Drücke die Gabel auf die beiden schwarzen Stifte.",
+     "Drücke die rote Gabel mit dem runden Loch nahe am Zahnrad auf den hellgrauen Stift.",
+     "Lass das andere runde Loch frei.",
      "Schiebe dabei die rote Öse auf die graue Achse."
     ]
    ],
    "eye": [
-    0.92,
+    -0.92,
     0.37,
     -0.08
    ],
@@ -31180,7 +31188,7 @@
     ]
    ],
    "eye": [
-    1,
+    -1,
     -0.48,
     0.62
    ],
@@ -31191,7 +31199,7 @@
       461
      ],
      [
-      100.0,
+      -100.0,
       0.0,
       0.0
      ]
@@ -31221,7 +31229,7 @@
     ]
    ],
    "eye": [
-    1,
+    -1,
     -0.5,
     -0.57
    ],
@@ -31278,23 +31286,23 @@
    "text": [
     [
      "Build this unit on the table.",
-     "Fit a grey pin in an end hole and a black pin in the second hole from the opposite end."
+     "Fit a light grey pin in one end hole of a 5L beam and a black pin in the other, from the same side."
     ],
     [
      "Bygg denne delen på bordet.",
-     "Sett en grå pinne i endehullet og en svart pinne i det andre hullet fra motsatt ende."
+     "Sett en lysegrå pinne i det ene endehullet på en 5L-bjelke og en svart i det andre, fra samme side."
     ],
     [
      "Соберите этот узел на столе.",
-     "Вставьте серый штифт с края, а чёрный во второе отверстие с другого конца."
+     "Вставьте в балку 5L с одного края светло-серый штифт, а с другого чёрный, с той же стороны."
     ],
     [
      "Baue diesen Abschnitt auf dem Tisch.",
-     "Setze einen grauen Stift ins Endloch und einen schwarzen ins zweite Loch vom anderen Ende."
+     "Stecke einen hellgrauen Stift ins Endloch eines 5er-Balkens und einen schwarzen von derselben Seite ins andere."
     ]
    ],
    "eye": [
-    -1,
+    1,
     -0.48,
     0.62
    ],
@@ -31306,7 +31314,7 @@
       464
      ],
      [
-      -85.0,
+      85.0,
       0.0,
       0.0
      ]
@@ -31321,24 +31329,24 @@
    ],
    "text": [
     [
-     "Clip a 5L beam onto the black pin.",
+     "Press the second hole of another 5L beam onto the black pin.",
      "Overlap two holes as before."
     ],
     [
-     "Sett en 5L-bjelke på den svarte pinnen.",
+     "Trykk hull nummer to i en ny 5L-bjelke på den svarte pinnen.",
      "Overlapp med to hull som før."
     ],
     [
-     "Наденьте балку 5L на чёрный штифт.",
+     "Наденьте ещё одну балку 5L вторым отверстием на чёрный штифт.",
      "Совместите два отверстия, как и раньше."
     ],
     [
-     "Setze einen 5er-Balken auf den schwarzen Stift.",
+     "Drücke einen zweiten 5er-Balken mit seinem zweiten Loch auf den schwarzen Stift.",
      "Zwei Löcher überlappen sich wie zuvor."
     ]
    ],
    "eye": [
-    -1,
+    1,
     -0.48,
     0.62
    ],
@@ -31353,7 +31361,7 @@
       465
      ],
      [
-      -94.0,
+      94.0,
       0.0,
       0.0
      ]
@@ -31368,22 +31376,22 @@
    ],
    "text": [
     [
-     "Fit a black pin beside the grey pin."
+     "From the outside, push a black pin into the free end hole of the second beam."
     ],
     [
-     "Sett en svart pinne ved siden av den grå."
+     "Trykk en svart pinne fra utsiden inn i det ledige endehullet på den andre bjelken."
     ],
     [
-     "Вставьте чёрный штифт рядом с серым."
+     "Вставьте снаружи чёрный штифт в свободное крайнее отверстие второй балки."
     ],
     [
-     "Setze einen schwarzen Stift neben den grauen."
+     "Drücke von außen einen schwarzen Stift ins freie Endloch des zweiten Balkens."
     ]
    ],
    "eye": [
-    -1,
-    -0.48,
-    0.62
+    -0.74,
+    -0.57,
+    0.35
    ],
    "only": [
     462,
@@ -31412,22 +31420,22 @@
    ],
    "text": [
     [
-     "Push a black pin through the second hole from the free end."
+     "Push another black pin into its middle hole, also from the outside."
     ],
     [
-     "Sett en svart pinne i det andre hullet fra den frie enden."
+     "Trykk en svart pinne til inn i midthullet, også fra utsiden."
     ],
     [
-     "Вставьте чёрный штифт во второе отверстие от свободного конца."
+     "Вставьте ещё один чёрный штифт в среднее отверстие, тоже снаружи."
     ],
     [
-     "Stecke einen schwarzen Stift ins zweite Loch vom freien Ende."
+     "Drücke einen weiteren schwarzen Stift ins mittlere Loch, ebenfalls von außen."
     ]
    ],
    "eye": [
-    1,
-    -0.48,
-    0.62
+    -0.74,
+    -0.57,
+    0.35
    ],
    "only": [
     462,
@@ -31442,7 +31450,7 @@
       467
      ],
      [
-      85.0,
+      -85.0,
       0.0,
       0.0
      ]
@@ -31455,24 +31463,28 @@
    "refs": [],
    "text": [
     [
-     "Press on the second side.",
-     "Guide the tan pin through both beams."
+     "Press on the second side. The light grey pin goes into the same round hole as on the first side.",
+     "Guide the tan pin through both beams.",
+     "Turn the large gear by hand. The launcher must rock up and down."
     ],
     [
-     "Trykk på den andre siden.",
-     "Før den beige pinnen gjennom begge bjelkene."
+     "Trykk på den andre siden. Den lysegrå pinnen skal i samme runde hull som på den første siden.",
+     "Før den beige pinnen gjennom begge bjelkene.",
+     "Drei det store tannhjulet for hånd. Kasteren skal vippe opp og ned."
     ],
     [
-     "Установите вторую боковину.",
-     "Проденьте бежевый штифт через обе балки."
+     "Установите вторую боковину. Светло-серый штифт входит в то же круглое отверстие, что и на первой стороне.",
+     "Проденьте бежевый штифт через обе балки.",
+     "Поверните большую шестерню рукой. Установка должна качаться вверх и вниз."
     ],
     [
-     "Drücke die zweite Seite an.",
-     "Führe den beigen Stift durch beide Balken."
+     "Drücke die zweite Seite an. Der hellgraue Stift kommt ins gleiche runde Loch wie auf der ersten Seite.",
+     "Führe den beigen Stift durch beide Balken.",
+     "Drehe das große Zahnrad von Hand. Der Werfer muss auf und ab wippen."
     ]
    ],
    "eye": [
-    1,
+    -1,
     -0.71,
     0.53
    ],
@@ -31999,8 +32011,8 @@
     ]
    ],
    "eye": [
-    0.58,
-    -0.59,
+    0.4,
+    -0.4,
     -1
    ],
    "only": [
@@ -32057,20 +32069,20 @@
    ],
    "text": [
     [
-     "Hold a red connector against the beam ends.",
-     "Line up its holes with the two grey axles."
+     "Press the middle hole of a red connector onto the black pin.",
+     "Line up its end holes with the two grey axles."
     ],
     [
-     "Hold et rødt ledd mot bjelkeendene.",
-     "Rett inn hullene etter de to grå akslingene."
+     "Trykk midthullet i et rødt ledd på den svarte pinnen.",
+     "Rett inn endehullene etter de to grå akslingene."
     ],
     [
-     "Приложите красный соединитель к концам балок.",
-     "Совместите отверстия с двумя серыми осями."
+     "Наденьте красный соединитель средним отверстием на чёрный штифт.",
+     "Совместите крайние отверстия с двумя серыми осями."
     ],
     [
-     "Halte den roten Verbinder an die Balkenenden.",
-     "Richte die Löcher auf die beiden grauen Achsen aus."
+     "Drücke das mittlere Loch eines roten Verbinders auf den schwarzen Stift.",
+     "Richte die Endlöcher auf die beiden grauen Achsen aus."
     ]
    ],
    "eye": [
@@ -32129,35 +32141,9 @@
       481
      ],
      [
+      84.0,
       0.0,
-      1.6530865,
-      -83.9837324
-     ]
-    ]
-   ],
-   "arrows": [
-    [
-     [
-      -140.0,
-      -433.01873,
-      63.9921455
-     ],
-     [
-      -140.0,
-      -434.2191857,
-      124.9803322
-     ]
-    ],
-    [
-     [
-      -140.0,
-      -393.0264765,
-      64.7793296
-     ],
-     [
-      -140.0,
-      -394.2269322,
-      125.7675162
+      0.0
      ]
     ]
    ]
@@ -32291,20 +32277,20 @@
    ],
    "text": [
     [
-     "Hold a red connector against the beam ends.",
-     "Line up its holes with the two grey axles."
+     "Press the middle hole of a red connector onto the black pin.",
+     "Line up its end holes with the two grey axles."
     ],
     [
-     "Hold et rødt ledd mot bjelkeendene.",
-     "Rett inn hullene etter de to grå akslingene."
+     "Trykk midthullet i et rødt ledd på den svarte pinnen.",
+     "Rett inn endehullene etter de to grå akslingene."
     ],
     [
-     "Приложите красный соединитель к концам балок.",
-     "Совместите отверстия с двумя серыми осями."
+     "Наденьте красный соединитель средним отверстием на чёрный штифт.",
+     "Совместите крайние отверстия с двумя серыми осями."
     ],
     [
-     "Halte den roten Verbinder an die Balkenenden.",
-     "Richte die Löcher auf die beiden grauen Achsen aus."
+     "Drücke das mittlere Loch eines roten Verbinders auf den schwarzen Stift.",
+     "Richte die Endlöcher auf die beiden grauen Achsen aus."
     ]
    ],
    "eye": [
@@ -32364,35 +32350,9 @@
       482
      ],
      [
+      -84.0,
       0.0,
-      1.6530865,
-      -83.9837324
-     ]
-    ]
-   ],
-   "arrows": [
-    [
-     [
-      -260.0,
-      -433.01873,
-      63.9921455
-     ],
-     [
-      -260.0,
-      -434.2191857,
-      124.9803322
-     ]
-    ],
-    [
-     [
-      -260.0,
-      -393.0264765,
-      64.7793296
-     ],
-     [
-      -260.0,
-      -394.2269322,
-      125.7675162
+      0.0
      ]
     ]
    ]
@@ -49522,8 +49482,8 @@
     ]
    ],
    "eye": [
-    -0.58,
-    -0.61,
+    -0.28,
+    -0.45,
     -1
    ],
    "away": [
@@ -49593,7 +49553,6 @@
     64,
     65,
     66,
-    67,
     68,
     69,
     70,
@@ -49715,7 +49674,6 @@
     186,
     187,
     188,
-    189,
     190,
     191,
     192,
@@ -49766,7 +49724,6 @@
     238,
     239,
     240,
-    241,
     242,
     243,
     245,
@@ -50046,7 +50003,50 @@
     546,
     547
    ],
-   "optional": 1
+   "optional": 1,
+   "routes": [
+    "aside-b",
+    "aside-c",
+    "aside-4"
+   ],
+   "arrows": [
+    [
+     [
+      -60.0,
+      -650.0,
+      -225.0
+     ],
+     [
+      -215.0,
+      -650.0,
+      -225.0
+     ]
+    ],
+    [
+     [
+      60.0,
+      -650.0,
+      -225.0
+     ],
+     [
+      215.0,
+      -650.0,
+      -225.0
+     ]
+    ],
+    [
+     [
+      -10.0,
+      -520.0,
+      -180.0
+     ],
+     [
+      -112.0,
+      -520.0,
+      -180.0
+     ]
+    ]
+   ]
   },
   {
    "id": "release-334",
@@ -58385,7 +58385,7 @@
     451
    ],
    [
-    142.0,
+    -142.0,
     0.0,
     0.0
    ]
@@ -58412,7 +58412,7 @@
     459
    ],
    [
-    194.0,
+    -194.0,
     0.0,
     0.0
    ]
@@ -58423,7 +58423,7 @@
     461
    ],
    [
-    106.0,
+    -106.0,
     0.0,
     0.0
    ]
@@ -58438,7 +58438,7 @@
     467
    ],
    [
-    162.0,
+    -162.0,
     0.0,
     0.0
    ]
@@ -59670,13 +59670,23 @@
    }
   },
   "hip-1": {
-   "first": "press-again",
+   "first": "seat-again press-again",
    "previous": "input-1",
    "points": [
     [
-     110.0,
-     -365.5200358,
-     39.315714
+     200,
+     -385,
+     40
+    ],
+    [
+     165,
+     -372,
+     40
+    ],
+    [
+     110,
+     -362,
+     38
     ],
     [
      69.0,
@@ -59719,13 +59729,23 @@
    "named": true
   },
   "hip-3": {
-   "first": "press-again",
+   "first": "seat-again press-again",
    "previous": "input-3",
    "points": [
     [
-     -125.0,
-     -365.5200358,
-     39.315714
+     -200,
+     -385,
+     40
+    ],
+    [
+     -165,
+     -372,
+     40
+    ],
+    [
+     -110,
+     -362,
+     38
     ],
     [
      -31.0,
@@ -59768,9 +59788,14 @@
    "named": true
   },
   "hip-4": {
-   "first": "press-again",
+   "first": "seat-again press-again",
    "previous": "input-4",
    "points": [
+    [
+     -14.0,
+     -438.5692036,
+     -162.1608828
+    ],
     [
      -18.0,
      -394.5777248,
@@ -59854,7 +59879,14 @@
     0,
     0
    ],
-   "named": true
+   "named": true,
+   "flat": {
+    "5": [
+     -1,
+     0,
+     0
+    ]
+   }
   },
   "mount-tail": {
    "first": "motor-lead",
@@ -60570,6 +60602,293 @@
    ],
    "previous": "unplug-b",
    "plugDistance": 24
+  },
+  "aside-b": {
+   "port": "B",
+   "device": 189,
+   "brick": 244,
+   "cm": 35,
+   "ends": "device",
+   "level": [
+    0,
+    0,
+    1
+   ],
+   "first": "before-clips",
+   "fold": true,
+   "points": [
+    [
+     -80,
+     -277,
+     -47
+    ],
+    [
+     -80,
+     -293,
+     -48
+    ],
+    [
+     -80,
+     -298,
+     -51
+    ],
+    [
+     -80,
+     -299,
+     -54
+    ],
+    [
+     -80,
+     -293,
+     -68
+    ],
+    [
+     -80,
+     -293,
+     -78
+    ],
+    [
+     -80,
+     -284,
+     -98
+    ],
+    [
+     -80,
+     -288,
+     -145
+    ],
+    [
+     -96,
+     -318,
+     -196
+    ],
+    [
+     -150,
+     -385,
+     -222
+    ],
+    [
+     -214,
+     -470,
+     -228
+    ],
+    [
+     -256,
+     -560,
+     -222
+    ],
+    [
+     -262,
+     -625,
+     -214
+    ]
+   ],
+   "previous": "unplug-b",
+   "named": true
+  },
+  "aside-c": {
+   "port": "C",
+   "device": 67,
+   "brick": 244,
+   "cm": 35,
+   "ends": "device",
+   "level": [
+    0,
+    0,
+    1
+   ],
+   "first": "before-clips",
+   "fold": true,
+   "points": [
+    [
+     80,
+     -277,
+     -47
+    ],
+    [
+     80,
+     -293,
+     -48
+    ],
+    [
+     80,
+     -298,
+     -51
+    ],
+    [
+     80,
+     -299,
+     -54
+    ],
+    [
+     80,
+     -293,
+     -68
+    ],
+    [
+     80,
+     -293,
+     -78
+    ],
+    [
+     80,
+     -284,
+     -98
+    ],
+    [
+     80,
+     -288,
+     -145
+    ],
+    [
+     96,
+     -318,
+     -196
+    ],
+    [
+     150,
+     -385,
+     -222
+    ],
+    [
+     214,
+     -470,
+     -228
+    ],
+    [
+     256,
+     -560,
+     -222
+    ],
+    [
+     262,
+     -625,
+     -214
+    ]
+   ],
+   "previous": "unplug-c",
+   "named": true
+  },
+  "aside-4": {
+   "first": "before-clips",
+   "previous": "unplug-4",
+   "points": [
+    [
+     -174,
+     -590,
+     -192
+    ],
+    [
+     -164,
+     -555,
+     -192
+    ],
+    [
+     -130,
+     -505,
+     -192
+    ],
+    [
+     -80,
+     -462,
+     -184
+    ],
+    [
+     -34,
+     -425,
+     -172
+    ],
+    [
+     -18,
+     -395,
+     -161
+    ],
+    [
+     -18.0,
+     -371.7592954,
+     -151.8440925
+    ],
+    [
+     -18.0,
+     -364.1150775,
+     -133.6901417
+    ],
+    [
+     -28.0,
+     -364.5283491,
+     -112.6942086
+    ],
+    [
+     -51.0,
+     -364.8432228,
+     -96.6973072
+    ],
+    [
+     -57.0,
+     -365.1384168,
+     -81.7002121
+    ],
+    [
+     -57.0,
+     -364.8401868,
+     -69.4119633
+    ],
+    [
+     -57.0,
+     -361.0545746,
+     -65.0866263
+    ],
+    [
+     -57.0,
+     -350.7473117,
+     -60.2728512
+    ],
+    [
+     -57.0,
+     -350.050746,
+     -55.5182223
+    ],
+    [
+     -57.0,
+     -353.3117619,
+     -51.9417051
+    ],
+    [
+     -57.0,
+     -358.2464757,
+     -52.2588798
+    ],
+    [
+     -57.0,
+     -364.5912412,
+     -58.6849867
+    ],
+    [
+     -57.0,
+     -380.5881426,
+     -58.9998603
+    ]
+   ],
+   "device": 404,
+   "brick": 244,
+   "port": "4",
+   "cm": 25,
+   "ends": "brick",
+   "fold": true,
+   "named": true,
+   "level": [
+    0,
+    0,
+    1
+   ],
+   "flat": {
+    "7": [
+     -1,
+     0,
+     0
+    ]
+   },
+   "by": 244
   }
  },
  "reader": {

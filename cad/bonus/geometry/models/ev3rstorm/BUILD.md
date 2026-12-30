@@ -6,6 +6,8 @@ Steps 1–425 build the tracks, torso, tools and beacon car. Steps 426–441 sho
 
 The [LDraw file](model.ldr) gives each placement a stable ID. Use the [plan](plan.json) for assembly order, intermediate positions and leads. The rotor is shown beside the robot in the file because it comes off before the launcher goes on. The car is a separate model. Each track uses 36 sections to draw one rubber belt. The red band is a single part in the file. The drawings show it stretched between the two ball pins.
 
+The launcher follows pages 104–116. It hangs on one light grey pin in the rear hole of each red fork, and the crank rocks it. [check_launcher.py](check_launcher.py) turns the crank a full circle with the magazine, balls, arm and frame in place. `--step 1` checks every degree. The gears turn 3:1, so three motor turns are one shot.
+
 ## Rebuild the pictures
 
 From the repository root, with the [CAD dependencies](../../../../README.md) installed, run
@@ -14,6 +16,7 @@ From the repository root, with the [CAD dependencies](../../../../README.md) ins
 robot=cad/bonus/geometry/models/ev3rstorm
 python ldraw/check.py "$robot"
 python cad/step_plan.py "$robot"
+python "$robot/check_launcher.py"
 python "$robot/draw.py"
 python "$robot/site.py" "$robot" robots/ev3rstorm/guide
 ```

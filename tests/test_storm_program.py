@@ -1,11 +1,16 @@
-"""Offline checks for the remote control program of EV3RSTORM."""
+"""Offline checks for the remote control program and the launcher of EV3RSTORM."""
+from importlib import import_module
+from math import dist
 from pathlib import Path
+import sys
 from unittest import TestCase
+from unittest.mock import patch
 
 from ev3libs import Lesson
 from ev3libs.language import from_python
 
 ROOT = Path(__file__).parents[1]
+MODEL = ROOT / 'cad/bonus/geometry/models/ev3rstorm'
 LESSON = Lesson(from_python((ROOT / 'robots/ev3rstorm/remote.py').read_text(encoding='utf8'), wrapper_module='studio'))
 
 
@@ -38,7 +43,7 @@ class StormProgramTests(TestCase):
 
     def test_plus_power_drives_toward_the_infrared_sensor(self):
         """A large motor turns its hub about its own -x axis. LDraw's y points down."""
-        rows = [line.split() for line in (ROOT / 'cad/bonus/geometry/models/ev3rstorm/model.ldr').read_text(encoding='utf8').splitlines()]
+        rows = [line.split() for line in (MODEL / 'model.ldr').read_text(encoding='utf8').splitlines()]
         def placed(part):
             return [[float(v) for v in row[2:14]] for row in rows if row[:1] == ['1'] and row[14] == part]
         (sensor,), motors = placed('95654.dat'), placed('95658.dat')
@@ -46,3 +51,33 @@ class StormProgramTests(TestCase):
         looks = -sensor[11]  # The lenses are on the -z side of the part.
         for motor in motors:
             self.assertGreater(motor[3] * looks, 0)
+
+
+class StormLauncherTests(TestCase):
+    def test_each_fork_hangs_on_one_pin(self):
+        lines = (MODEL / 'model.ldr').read_text(encoding='utf8').splitlines()
+        parts = {int(name.split()[3]): row.split() for name, row in zip(lines, lines[1:]) if name.startswith('0 !BRICKSTUDIO ID')}
+        at = {i: [float(v) for v in row[2:5]] for i, row in parts.items()}
+        pins = [i for i, row in parts.items() if row[14] in ('2780.dat', '3673.dat')]
+        ahead = [float(parts[453][k]) for k in (10, 13)]  # y and z, pointing back along the launcher
+        for fork, grey in ((454, 463), (456, 439)):
+            y, z = at[fork][1:]
+            # The two round holes lie 20 LDU below the cross hole, 10 before and behind it.
+            holes = [(y + 20 * abs(ahead[1]) + 10 * k * ahead[0], z + 20 * ahead[0] + 10 * k * ahead[1]) for k in (-1, 1)]
+            inside = [[i for i in pins if abs(at[i][0] - at[fork][0]) < 20 and dist(at[i][1:], hole) < .1] for hole in holes]
+            self.assertEqual(inside, [[], [grey]])
+            self.assertEqual(parts[grey][14], '3673.dat')
+        for connector in (468, 471, 481, 482):
+            self.assertTrue(any(abs(at[i][0] - at[connector][0]) < 11 and dist(at[i][1:], at[connector][1:]) < .1 for i in pins))
+
+    def test_the_crank_turns_a_full_circle(self):
+        try:
+            import numpy  # noqa: F401
+        except ImportError:
+            self.skipTest('The sweep requires numpy')
+        with patch.object(sys, 'path', [str(MODEL), *sys.path]), patch.dict(sys.modules):
+            launcher = import_module('check_launcher')
+        angles, shot, clash = launcher.sweep(launcher.Library(ROOT / 'ldraw/used-parts.zip'), 30)
+        self.assertEqual(clash, {})
+        self.assertLess(max(angles), 42)
+        self.assertTrue(0 < len(shot) < len(angles))
