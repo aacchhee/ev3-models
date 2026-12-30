@@ -37,7 +37,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Gyro Boy](robots/gyro-boy) | Illustrated | [LDraw](cad/rovers/geometry/models/gyro-boy/model.ldr) |
 | [HOMI3](robots/homi3) | Illustrated | — |
 | [I'm Possible Too](robots/im-possible-too) | Illustrated | [LDraw](cad/lessons/geometry/models/im-possible-too/model.ldr) |
-| [KRAZ3](robots/kraz3) | Original guide only | — |
+| [KRAZ3](robots/kraz3) | Illustrated | [LDraw](cad/bonus/geometry/models/kraz3/model.ldr) |
 | [MR B3AM](robots/mr-b3am) | Original guide only | — |
 | [NXT Camp Bot](robots/nxt-camp-bot) | Illustrated | [LDraw](cad/lessons/geometry/models/nxt-camp-bot/model.ldr) |
 | [NXT Driving Base](robots/nxt-driving-base) | Illustrated | [LDraw](cad/lessons/geometry/models/nxt-driving-base/model.ldr) |
