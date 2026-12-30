@@ -14,7 +14,7 @@ def driving_base(robot):
 
 @brick_lesson(robot=ColorSorter)
 def color_sorter(robot):
-    """One piece per run. The feeder must already be at its loading position."""
+    """One-piece diagnostic at first click. Use robots/color-sorter/batch.py for a queue."""
     robot.sort_if_home()
     robot.wait(1)
 

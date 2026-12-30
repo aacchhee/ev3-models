@@ -238,13 +238,13 @@ class BonusBuilds(TestCase):
         with self.assertRaises(ValueError):
             Wack3m().paddle(0)
 
-    def test_assembly_interlocks_and_virtual_ball(self):
+    def test_assembly_interlocks_and_empty_bars(self):
         for lesson in (sq.plott3r, sq.sh3ll_game):
             self.assertFalse(moves(simulate(lesson(), buttons=[0])[0]))
         shell = replay("sh3ll-game")
         self.assertEqual([row[1] for row in shell.data.rows], [1, 2, 3])
-        self.assertEqual(moves(shell.events), [(2, 15, 180), (4, 15, 180)])
-        self.assertIn(("show", "Found", 0, 3), shell.events)
+        self.assertEqual(moves(shell.events), [(2, 8, 237), (2, -8, 57), (4, 8, 237), (4, -8, 57)])
+        self.assertIn(("show", "Predicted", 0, 3), shell.events)
         axes = moves(replay("plott3r").events)
         for i, mask in enumerate((1, 2, 4)):
             start, end = axes[i*2:i*2+2]

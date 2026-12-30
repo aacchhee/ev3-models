@@ -130,6 +130,19 @@ class ColorSorter(_EducationMotors, Mechanism):
     # carriage and feeder manually before using a sample.
     bin_angles = (18, 162, 306, 450)
 
+    def _check_angle(self, port, start, offset):
+        # Two counts on D span 0.67 mm, against 48 mm bin pitch. At
+        # first click require >= 1 mm before the ruler limit. On A the
+        # cam loses <0.005 mm of lift within 2 degrees of top centre.
+        # Compare to the original zero throughout, never to the last stop.
+        travelled = Expr("-", args=(self._motor_angle(port), start))
+        error = Expr("abs", args=(Expr("-", args=(travelled, offset)),))
+        zero, one, tolerance = (Expr("int", n) for n in (0, 1, 2))
+        excess = Expr("max", args=(zero, Expr("-", args=(error, tolerance))))
+        valid = Expr("-", args=(one, Expr("min", args=(one, excess))))
+        self._record(Assign("goal.result", valid, f"Check motor {self._angle_label(port)} travel"))
+        self._require_target()
+
     def _check_index(self, expected):
         # Emit a fresh test on the brick. A mismatch terminates this run,
         # including any later commands, without trying to find the switch.
@@ -661,16 +674,20 @@ class BallArm(Track3r):
         self.motor(self.tool_motor, rotations=3, speed=25)
 
 
-class Claw(Track3r):
-    """Start in the open position shown in the guide. One stroke per beacon cycle."""
+class Claw(CheckedMotors, Track3r):
+    """Start open as in the guide. Pair each close with one explicit release."""
+
+    _motor_families = tuple((p, family) for p, family in TRACKS.items() if p in "ABCD")
 
     @command
     def engage(self):
-        self.motor(self.tool_motor, degrees=10, speed=20)
+        """Close from the open mark to vertical. Leave A braked during travel."""
+        self.motor(self.tool_motor, degrees=10, speed=8)
 
     @command
     def release(self):
-        self.motor(self.tool_motor, degrees=10, speed=-20)
+        """Reopen from vertical with both tracks stopped."""
+        self.motor(self.tool_motor, degrees=10, speed=-8)
 
 
 class Spinner(Track3r):

@@ -37,7 +37,7 @@ on A can be a gripper, a leg or a steering mechanism.
 | Name and class | Motor roles | Inputs | What the lesson demonstrates |
 |---|---|---|---|
 | `driving-base` · `DrivingBase` | B left, C right, optional A lift | Optional 1 touch, 2 gyro, 3 color, 4 ultrasonic | Straight segments and a 90° turn using wheel geometry. |
-| `color-sorter` · `ColorSorter` | A medium feeder, D large conveyor | 1 home switch, 3 color | Identify one item, route blue, green, yellow or red to bins 1–4, return and check the switch. |
+| `color-sorter` · `ColorSorter` | A medium feeder, D large conveyor | 1 home switch, 3 color | Run [two batches](robots/color-sorter/batch.py) in Brick Studio. The API example checks one piece. |
 | `gyro-boy` · `GyroBoy` | D left, A right, C arms | 1 color, 2 gyro, 3 rear touch button, 4 ultrasonic | Record decisions for a PC balance simulation. The brick lesson leaves every motor idle. |
 | `puppy` · `Puppy` | D left leg, A right leg, C head | 1 touch, 4 color | Stretch on a new pat and nod on a new colored treat. |
 | `robot-arm` · `RobotArmH25` | A medium gripper, B large lift, C large swivel | 1 base switch, 3 elbow reference | Check unloaded motion first. A separate adult trial moves one soft foam block between two marks. |
@@ -78,6 +78,9 @@ The [Education lessons](examples/core.py) use these starting assumptions.
   Any difference ends the run before the reverse command. Check that the
   shaft returns to its initial reading and that the forks are level.
 - **[Color Sorter](https://pybricks.com/ev3-micropython/examples/color_sorter.html).**
+  For the two-batch program use [batch.py](robots/color-sorter/batch.py)
+  and follow [the setup and stop procedure](robots/color-sorter/BATCH.md).
+  The single-piece diagnostic in examples/core.py works as follows.
   Start with the carriage on its switch and the feeder indexed by hand.
   Check both motor types with the profile before starting. Hold one sample
   over the sensor with Enter released. When the bin number appears, put
@@ -89,8 +92,9 @@ The [Education lessons](examples/core.py) use these starting assumptions.
   steps. The return covers at most the outbound angle, in 18° increments
   followed by three 6° increments. An incorrect switch state ends the run.
   The program also checks signed encoder travel at the end of each
-  stroke. It requires an exact whole-degree match, including the feeder
-  return and the final belt position. A discrepancy stops the sequence.
+  stroke. Stop for an error greater than two counts from the original
+  reference, or a missed click even inside that window. Two counts mean
+  0.67 mm on D. Require at least 11 mm at the first click before running.
   A switch cannot interrupt an individual increment. After any fault, switch
   off and check both starting positions again. Check the cup by eye.
   At step 122, while the crank is exposed and disconnected, turn it
@@ -110,8 +114,8 @@ The [Education lessons](examples/core.py) use these starting assumptions.
   re-index by hand after any fault.
 
   For both mechanisms, check the encoder readings under supervision
-  with an empty mechanism first. The exact checks can stop a run even
-  for a one-degree difference. No physical tolerance is established.
+  with an empty mechanism first. The Educator still checks exact travel.
+  Verify physical tolerances separately.
   The encoder measures shaft rotation. Inspect the linkage and belt
   for slipping and check the actual end positions separately.
   The starting angle and full stroke must fit within ±32767°. An out-of-range

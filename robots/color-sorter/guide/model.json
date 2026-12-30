@@ -19,24 +19,24 @@
   ]
  ],
  "credit": [
-  "Original design by LEGO Education, © 2013 The LEGO Group. Redrawn by Brick Studio, with parts from LDraw.org (CC BY 2.0 and 4.0). Brick Studio changed the build order and lead paths and added the touch sensor limits, cup positions, motor angles and return checks.",
-  "Originalmodell fra LEGO Education, © 2013 The LEGO Group. Tegnet på nytt av Brick Studio med deler fra LDraw.org (CC BY 2.0 og 4.0). Brick Studio endret byggerekkefølgen og kabelføringen og la til stoppgrenser ved trykksensoren, koppeplasser, motorvinkler og returkontroller.",
-  "Исходная модель LEGO Education, © 2013 The LEGO Group. Рисунки заново выполнены Brick Studio с деталями LDraw.org (CC BY 2.0 и 4.0). Brick Studio изменила порядок сборки и прокладку кабелей и добавила пределы хода у датчика касания, расположение чашек, углы поворота мотора и проверки возврата.",
+  "Original design by LEGO Education, © 2013 The LEGO Group. Redrawn by Brick Studio, with parts from LDraw.org (CC BY 2.0 and 4.0). Brick Studio changed the build order and lead paths and added the touch sensor limits, tray positions, motor angles and return checks.",
+  "Originalmodell fra LEGO Education, © 2013 The LEGO Group. Tegnet på nytt av Brick Studio med deler fra LDraw.org (CC BY 2.0 og 4.0). Brick Studio endret byggerekkefølgen og kabelføringen og la til stoppgrenser ved trykksensoren, skåleplasser, motorvinkler og returkontroller.",
+  "Исходная модель LEGO Education, © 2013 The LEGO Group. Рисунки заново выполнены Brick Studio с деталями LDraw.org (CC BY 2.0 и 4.0). Brick Studio изменила порядок сборки и прокладку кабелей и добавила пределы хода у датчика касания, расположение лотков, углы поворота мотора и проверки возврата.",
   "Originalentwurf von LEGO Education, © 2013 The LEGO Group. Neu gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0 und 4.0). Brick Studio hat die Baureihenfolge und die Kabelführung geändert und die Stoppgrenzen am Berührungssensor, Schalenpositionen, Motorwinkel und Rückkehrtests ergänzt."
  ],
  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
  "boxed": true,
  "use": [
   [
-   "Use one LEGO Education EV3 Core Set 45544 with the rechargeable battery. Bring four shallow cups, each 40 mm in diameter.",
-   "Bruk ett LEGO Education EV3-grunnsett 45544 med oppladbart batteri. Finn fire lave kopper med diameter 40 mm.",
-   "Возьмите базовый набор LEGO Education EV3 45544 с аккумулятором и четыре низкие чашки диаметром 40 мм.",
-   "Nimm ein LEGO Education EV3 Basis-Set 45544 mit Akku und vier flache Schalen mit je 40 mm Durchmesser."
+   "Use Core Set 45544 with its rechargeable battery. Add four felt-lined card trays, 44 × 120 mm inside, 25 mm high.",
+   "Bruk grunnsett 45544 med batteripakken. Legg til fire pappskåler med filt, 44 × 120 mm innvendig og 25 mm høye.",
+   "Возьмите базовый набор 45544 с аккумулятором. Добавьте четыре картонных лотка с фетром, внутри 44 × 120 мм, высота 25 мм.",
+   "Nimm Basis-Set 45544 mit Akku und vier mit Filz ausgelegte Pappschalen, innen 44 × 120 mm, 25 mm hoch."
   ],
   [
-   "The cups are separate. Keep the power off during assembly and hand checks.",
-   "Koppene følger ikke med. Hold strømmen av under bygging og manuell kontroll.",
-   "Чашки в набор не входят. Собирайте и проверяйте вручную при выключенном питании.",
+   "The trays are separate. Keep the power off during assembly and hand checks.",
+   "Skålene følger ikke med. Hold strømmen av under bygging og manuell kontroll.",
+   "Лотки в набор не входят. Собирайте и проверяйте вручную при выключенном питании.",
    "Die Schalen gehören nicht zum Set. Lasse den Strom beim Bauen und bei den Handprüfungen aus."
   ],
   [
@@ -52,9 +52,9 @@
    "Zähle 392 Teile mit Akku und vier Kabeln. Lege ein Lineal bereit. Die Detailbilder blenden einige Teile und Kabel aus. Lass sie montiert."
   ],
   [
-   "Reuse the two samples of each colour for longer projects. For three colours use blue, green and yellow in cups 1–3. Red goes in cup 4.",
-   "Bruk de to prøvene av hver farge om igjen i lengre prosjekter. Bruk blå, grønn og gul i kopp 1–3 for tre farger. Rød går i kopp 4.",
-   "Для длинных серий используйте по два образца каждого цвета повторно. Для трёх цветов выберите синий, зелёный и жёлтый и чашки 1–3. Красный идёт в чашку 4.",
+   "Reuse the two samples of each colour for longer projects. For three colours use blue, green and yellow in trays 1–3. Red goes in tray 4.",
+   "Bruk de to prøvene av hver farge om igjen i lengre prosjekter. Bruk blå, grønn og gul i skål 1–3 for tre farger. Rød går i skål 4.",
+   "Для длинных серий используйте по два образца каждого цвета повторно. Для трёх цветов выберите синий, зелёный и жёлтый и лотки 1–3. Красный идёт в лоток 4.",
    "Verwende die beiden Proben jeder Farbe für längere Projekte mehrmals. Für drei Farben nimm Blau, Grün und Gelb in Schalen 1–3. Rot gehört in Schale 4."
   ],
   [
@@ -157,10 +157,10 @@
   },
   {
    "text": [
-    "Put the red pin in the bend with the collar outside.\nPush the blue cross end into the white tip.",
-    "Sett den røde pinnen i bøyen med kragen ut.\nSkyv den blå kryssenden inn i den hvite spissen.",
-    "Вставьте красный штифт в сгиб буртиком наружу.\nВставьте синий крестообразный конец в белый край.",
-    "Stecke den roten Stift mit dem Kragen nach außen in den Knick.\nStecke das blaue Kreuzende in die weiße Spitze."
+    "Push the red pin into the bend from outside, long end first.\nPush the blue cross end into the white tip from the other side.",
+    "Skyv den røde pinnen inn i bøyen fra utsiden, med den lange enden først.\nSkyv den blå kryssenden inn i den hvite spissen fra motsatt side.",
+    "Вставьте красный штифт в сгиб снаружи длинным концом вперёд.\nС другой стороны вставьте синий крестообразный конец в белый кончик.",
+    "Stecke den roten Stift von außen mit dem langen Ende zuerst in den Knick.\nDrücke das blaue Kreuzende von der anderen Seite in die weiße Spitze."
    ],
    "parts": "32348-15:1 32054-4:1 43093-1:1",
    "page": 5
@@ -187,10 +187,10 @@
   },
   {
    "text": [
-    "Put the red pin in the bend with the collar outside.\nPush the blue cross end into the white tip.",
-    "Sett den røde pinnen i bøyen med kragen ut.\nSkyv den blå kryssenden inn i den hvite spissen.",
-    "Вставьте красный штифт в сгиб буртиком наружу.\nВставьте синий крестообразный конец в белый край.",
-    "Stecke den roten Stift mit dem Kragen nach außen in den Knick.\nStecke das blaue Kreuzende in die weiße Spitze."
+    "Push the red pin into the bend from outside, long end first.\nPush the blue cross end into the white tip from the other side.",
+    "Skyv den røde pinnen inn i bøyen fra utsiden, med den lange enden først.\nSkyv den blå kryssenden inn i den hvite spissen fra motsatt side.",
+    "Вставьте красный штифт в сгиб снаружи длинным концом вперёд.\nС другой стороны вставьте синий крестообразный конец в белый кончик.",
+    "Stecke den roten Stift von außen mit dem langen Ende zuerst in den Knick.\nDrücke das blaue Kreuzende von der anderen Seite in die weiße Spitze."
    ],
    "parts": "32348-15:1 32054-4:1 43093-1:1",
    "page": 6
@@ -480,10 +480,10 @@
   },
   {
    "text": [
-    "Count from the inner end of the rail.\nInsert the end with the large gear into the second hole.",
-    "Tell fra den indre enden av skinnen.\nFør enden med det store tannhjulet inn i det andre hullet.",
-    "Считайте от внутреннего конца направляющей.\nВставьте конец оси с большой шестернёй во второе отверстие.",
-    "Zähle vom inneren Ende der Schiene.\nStecke das Ende mit dem großen Zahnrad ins zweite Loch."
+    "Count from the inner end of the rail.\nInsert the end with the large gear into the second hole.\nHold the roller in place until you fit the other rail in step 46.",
+    "Tell fra den indre enden av skinnen.\nFør enden med det store tannhjulet inn i det andre hullet.\nHold rullen på plass til du fester den andre skinnen i trinn 46.",
+    "Считайте от внутреннего конца направляющей.\nВставьте конец оси с большой шестернёй во второе отверстие.\nПридерживайте ролик, пока не установите вторую направляющую на шаге 46.",
+    "Zähle vom inneren Ende der Schiene.\nStecke das Ende mit dem großen Zahnrad ins zweite Loch.\nHalte die Rolle fest, bis du in Schritt 46 die zweite Schiene anbringst."
    ],
    "parts": "",
    "page": 23
@@ -913,10 +913,10 @@
   },
   {
    "text": [
-    "Count from the inner end of the rail.\nInsert the end with the large gear into the second hole.",
-    "Tell fra den indre enden av skinnen.\nFør enden med det store tannhjulet inn i det andre hullet.",
-    "Считайте от внутреннего конца направляющей.\nВставьте конец оси с большой шестернёй во второе отверстие.",
-    "Zähle vom inneren Ende der Schiene.\nStecke das Ende mit dem großen Zahnrad ins zweite Loch."
+    "Count from the inner end of the rail.\nInsert the end with the large gear into the second hole.\nHold the roller in place until you fit the other rail in step 90.",
+    "Tell fra den indre enden av skinnen.\nFør enden med det store tannhjulet inn i det andre hullet.\nHold rullen på plass til du fester den andre skinnen i trinn 90.",
+    "Считайте от внутреннего конца направляющей.\nВставьте конец оси с большой шестернёй во второе отверстие.\nПридерживайте ролик, пока не установите вторую направляющую на шаге 90.",
+    "Zähle vom inneren Ende der Schiene.\nStecke das Ende mit dem großen Zahnrad ins zweite Loch.\nHalte die Rolle fest, bis du in Schritt 90 die zweite Schiene anbringst."
    ],
    "parts": "",
    "page": 47
@@ -2427,20 +2427,20 @@
   },
   {
    "text": [
-    "Only after a click, mark the outlet centre at that position.\nSet the cup centres 68 mm in front of the belt centreline and 48 mm apart.\nMeasure from the mark away from the touch sensor, blue 6 mm, green 54, yellow 102, red 150.",
-    "Vent på et klikk, og merk først da midten av utløpet i denne stillingen.\nSett koppene med midtpunktene 68 mm foran beltets midtlinje og 48 mm fra hverandre.\nMål fra merket bort fra trykksensoren, blå 6 mm, grønn 54, gul 102 og rød 150.",
-    "Продолжайте только после щелчка и отметьте центр выхода в этом положении.\nРасположите центры чашек на 68 мм перед осевой линией ленты с интервалом 48 мм.\nОтмерьте от отметки в сторону от датчика касания для синей чашки 6 мм, зелёной 54, жёлтой 102, красной 150.",
-    "Markiere erst nach dem Klick die Mitte des Auslasses an dieser Stelle.\nSetze die Schalenmitten 68 mm vor die Bandmittellinie und 48 mm auseinander.\nMiss von der Markierung weg vom Berührungssensor, Blau 6 mm, Grün 54, Gelb 102 und Rot 150."
+    "Mark the outlet at first click (11 mm minimum for powered runs).\nSpace trays 48 mm apart, centres 100 mm ahead of belt centre.\nFrom the mark away from the switch, blue 6 mm, green 54, yellow 102, red 150.",
+    "Merk utløpet ved første klikk (minst 11 mm for motordrift).\nSett skålsentrene 100 mm foran beltets midtlinje med 48 mm avstand.\nMål fra merket bort fra trykksensoren, blå 6 mm, grønn 54, gul 102 og rød 150.",
+    "Отметьте выход при первом щелчке (для пуска минимум 11 мм).\nРасположите центры лотков в 100 мм перед осью ленты с интервалом 48 мм.\nОт метки прочь от датчика отмерьте 6 мм для синего, 54 для зелёного, 102 для жёлтого, 150 для красного.",
+    "Markiere die Auslassmitte beim ersten Klick (Motorbetrieb ab 11 mm).\nSetze die Schalenmitten 100 mm vor die Bandmittellinie, 48 mm auseinander.\nMiss von der Markierung weg vom Berührungssensor, Blau 6 mm, Grün 54, Gelb 102 und Rot 150."
    ],
    "parts": "",
    "page": 114
   },
   {
    "text": [
-    "Leave power off and the black arm down (angles show expected motor D travel).\nRoll the empty feeder by hand until the outlet is over each cup centre.\nEach time, return to the first click or the 10 mm limit, as in step 235.",
-    "Hold strømmen av og den svarte armen nede (vinklene viser forventet dreining av motor D).\nRull den tomme materen for hånd til utløpet står over midten av hver kopp.\nRull hver gang tilbake til første klikk eller grensen på 10 mm, som i trinn 235.",
-    "Оставьте питание выключенным, а чёрный рычаг опущенным (углы показывают расчётный поворот мотора D).\nВручную катите пустой податчик, подводя выход по очереди к центру каждой чашки.\nКаждый раз возвращайте его до первого щелчка или до предела 10 мм, как в шаге 235.",
-    "Lass den Strom aus und den schwarzen Arm unten (Winkel zeigen erwartete Drehung von Motor D).\nRolle die leere Zuführung von Hand, bis der Auslass über jeder Schalenmitte steht.\nKehre stets zum ersten Klick oder zur Grenze von 10 mm zurück wie in Schritt 235."
+    "Leave power off and the black arm down (angles show expected motor D travel).\nHand-roll the empty outlet over each tray in turn.\nEach time, return to the first click or the 10 mm limit, as in step 235.",
+    "Hold strømmen av og den svarte armen nede (vinklene viser forventet dreining av motor D).\nRull materen for hånd over midtlinjen til hver skål.\nRull hver gang tilbake til første klikk eller grensen på 10 mm, som i trinn 235.",
+    "Оставьте питание выключенным, а чёрный рычаг опущенным (углы показывают расчётный поворот мотора D).\nВручную подведите пустой податчик к оси каждого лотка.\nКаждый раз возвращайте его до первого щелчка или до предела 10 мм, как в шаге 235.",
+    "Lass den Strom aus und den schwarzen Arm unten (Winkel zeigen erwartete Drehung von Motor D).\nRolle die leere Zuführung von Hand über jede Schalenmittellinie.\nKehre stets zum ersten Klick oder zur Grenze von 10 mm zurück wie in Schritt 235."
    ],
    "parts": "",
    "page": 114
@@ -2468,8 +2468,8 @@
   {
    "text": [
     "Keep the EV3 off, the chute empty and the black arm down.\nRoll the feeder by hand until the outlet is over the yellow cup, 102 mm from the mark.\nKeep hands clear for the two motor tests that follow.",
-    "La EV3 være av, rennen tom og den svarte armen nede.\nRull materen for hånd til utløpet står over den gule koppen, 102 mm fra merket.\nHold hendene unna under de to motortestene som følger.",
-    "Оставьте EV3 выключенным, лоток пустым, а чёрный рычаг опущенным.\nКатите податчик вручную, пока выход не окажется над жёлтой чашкой, 102 мм от отметки.\nВо время двух следующих проверок моторов держите руки в стороне.",
+    "La EV3 være av, rennen tom og den svarte armen nede.\nRull materen for hånd til utløpet står over den gule skålen, 102 mm fra merket.\nHold hendene unna under de to motortestene som følger.",
+    "Оставьте EV3 выключенным, лоток пустым, а чёрный рычаг опущенным.\nКатите податчик вручную, пока выход не окажется над жёлтым лотком, 102 мм от отметки.\nВо время двух следующих проверок моторов держите руки в стороне.",
     "Lass den EV3 aus, die Rutsche leer und den schwarzen Arm unten.\nRolle die Zuführung von Hand, bis der Auslass über der gelben Schale steht, 102 mm von der Markierung.\nHalte bei den beiden folgenden Motortests die Hände fern."
    ],
    "parts": "",

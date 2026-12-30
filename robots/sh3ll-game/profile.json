@@ -18,7 +18,14 @@
         "1": "touch"
       },
       "optional": "14",
-      "fitted": "14"
+      "fitted": "14",
+      "roles": {
+        "A": "lift",
+        "B": "left_bar",
+        "C": "right_bar",
+        "1": "touch",
+        "4": "infrared"
+      }
     }
   ]
 }

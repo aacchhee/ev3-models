@@ -12,6 +12,8 @@ On the free side, move the lower red stop pin up one hole. Put a 5L beam under t
 
 ## Crank position
 
-With the slider retracted, leave a small gap of about 1 mm between each pair of red bushes. The two crank arms lean about 5° away from the slider relative to a line perpendicular to its guide. Press the centre button with the slot empty, then press the touch sensor within ten seconds for one test stroke. The program can also react to a change of 12 points in reflected light. It does not identify coins.
+The fitting position in the LDraw model leaves about 1 mm between each pair of red bushes. Before running, switch off and turn the crank about 3° towards the outlet to give 3–3.5 mm at each gap as in step 170. Never turn the crank all the way around. Its radius measures 40 mm, the link spans 32 mm and the guide runs 24 mm above the hub. The link would have to span at least 64 mm at the bottom. A 50° stroke from the marked position moves the slider about 35 mm by calculation.
 
-By calculation, a 50° stroke moves the slider about 36 mm. Never turn the crank all the way around. Its radius measures 40 mm, the link spans only 32 mm and the guide runs 24 mm above the hub. The link would have to span at least 64 mm at the bottom. The slider and the release arms have no rigid link between them. The sweets themselves must move the arms. The drawings do not establish a reliable sweet size or a coin denomination.
+## Packet guide
+
+We advance the gate 9 mm along the support axles and add two red blocks at steps 102 and 114. Leave 17 mm of axle beyond each. This sets the opening for the removable 4 mm backing and flat packets described in the [setup and test instructions](../../../../../robots/ev3ram-candy-machine/PYTHON.md). The catch strip, backing and packet tests are our additions. Use the empty check first. The touch sensor requests a stroke. A change of 12 points in reflected light can block that request. The user must check each exit and return before allowing another stroke. The geometry and program have yet to be tested on a physical build.

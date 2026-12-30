@@ -12,7 +12,7 @@ python -m examples robotsquare
 python -m examples rac3r --keys 3 --steps
 python -m examples bobb3e --keys 9 --steps
 python -m examples ev3meg --csv simulated-edge.csv
-python -m examples sh3ll-game --csv simulated-ball.csv
+python -m examples sh3ll-game --csv empty-bars.csv
 ```
 
 **Offline only.** These commands compile and replay in memory. Every
@@ -69,7 +69,7 @@ sequence. Try `python -m examples ev3d4 --keys 5 9 9 0` to change the droid repl
 | [MR. B3AM](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf) · Kenneth R. Madsen | `mr-b3am` · A feed, 3 reflection | While Enter is held, feed a beam by about one hole per step (106° on A) until reflection drops below 40, at most 17 steps. Start with the front of the beam at the sensor. The count is then close to its number of holes. Measure the limit 40 on your model first. No calibrated sorting. |
 | [PLOTT3R / BANNER PRINT3R](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf) · Ralph Hempel | `plott3r` · A carriage, B pen lift, C paper | Enter tests the three axes individually with the pen removed. The 25° on B only shows that the motor turns. `pen(180)` lifts the pen when the grey rod starts at its lowest, `pen(-180)` lowers it. A full lettering program would require calibration. |
 | [WACK3M](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf) · Martyn Boogaarts | `wack3m` · paddles C, A, B, 1 touch, 4 IR | Check clearance and an initially released switch. Start with every crank at its stop. Enter lifts the center paddle with 90° on A. The next simulated touch scores a hit. No continuous hit timing. [Program for Brick Studio](robots/wack3m/PYTHON.md). |
-| [SH3LL Game / EV3 GAME](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf) · Ricardo Oliveira | `sh3ll-game` · B and C swaps, A lift | Enter performs two empty 180° swaps. Track the virtual ball from 1 to 2 to 3 in the CSV. The simulated right button guesses the last position. The lift stays idle. |
+| [SH3LL Game / EV3 GAME](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf) · Ricardo Oliveira | `sh3ll-game` · B and C swaps, A lift | Enter indexes the empty bars B then C. Each goes forward 237° and backs up 57°. The CSV predicts 1 → 2 → 3. For cups, a guess and a witnessed A lift, follow the [supervised game](robots/sh3ll-game/PYTHON.md). |
 | [EL3CTRIC GUITAR](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EL3CTRIC%20GUITAR.pdf) · Daniele Benedettelli | `el3ctric-guitar` · 1 touch, 4 IR, optional D medium | The [silent fret display](examples/interface.py) logs position, touch and a zone from 0 to 11. No audio or powered movement. The original `guitar` name works too. |
 
 ## Try the same program on two different classes

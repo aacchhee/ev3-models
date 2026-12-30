@@ -257,6 +257,7 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156), også kalt IR-sender
 *Bygg denne delen for seg. Grønn ramme: samme trinn sett forfra.*
 
 1. Skyv felgen på fra siden med kortbjelken, med eikene mot deg.
+2. Stopp ved kortbjelken. Felgen må kunne dreie fritt.
 
 ![Trinn 20](../../studio/guides/lessons/cad-tracked/track3r-step-20.png)
 
@@ -471,6 +472,7 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156), også kalt IR-sender
 *Bygg denne delen for seg. Grønn ramme: samme trinn sett forfra.*
 
 1. Skyv felgen på fra siden med kortbjelken, med eikene mot deg.
+2. Stopp ved kortbjelken. Felgen må kunne dreie fritt.
 
 ![Trinn 40](../../studio/guides/lessons/cad-tracked/track3r-step-40.png)
 
@@ -1508,7 +1510,7 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156), også kalt IR-sender
 
 1. Skyv hjulet på den korte kryssenden.
 2. Stopp ved den glatte delen.
-3. Sett ett hull like til høyre for toppen sett forfra.
+3. Sett det øverste hullet 10° mot klokken fra loddlinjen sett forfra.
 
 ![Trinn 136](../../studio/guides/lessons/cad-tracked/track3r-step-168.png)
 
@@ -1529,7 +1531,7 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156), også kalt IR-sender
 
 *Bygg denne delen for seg.*
 
-1. Sett grå tapper ved klokken 10 og 4 sett forfra.
+1. Sett de grå tappene like før klokken 10 og 4 sett forfra.
 
 ![Trinn 138](../../studio/guides/lessons/cad-tracked/track3r-step-170.png)
 
@@ -1549,7 +1551,8 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156), også kalt IR-sender
 
 *Bygg denne delen for seg. Grønn ramme: samme trinn sett nedenfra.*
 
-1. Trykk en gul halvbøssing på hver tapp forfra.
+1. Skyv en gul halvbøssing forfra inn til det fremre grå hjulet på hver kryssende.
+2. La en halv knott stikke ut på hver side.
 
 ![Trinn 140](../../studio/guides/lessons/cad-tracked/track3r-step-172.png)
 
@@ -1559,7 +1562,7 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156), også kalt IR-sender
 
 *Bygg denne delen for seg. Grønn ramme: samme trinn sett bakfra.*
 
-1. Trykk en gul halvbøssing på hver tapp forfra.
+1. Skyv en gul halvbøssing til inn på hver ende forfra til den møter den første.
 
 ![Trinn 141](../../studio/guides/lessons/cad-tracked/track3r-step-173.png)
 
@@ -1598,9 +1601,9 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156), også kalt IR-sender
 
 *Sett forfra.*
 
-1. På flatt gulv med strømmen av, drei øverste tapp fra 5° til 15° for hånd.
-2. Skraper en kjeve, eller sitter den fast? Trykk alle tappene i armene og kloen helt inn. Kjør ikke noe program før begge går fritt.
-3. Still tilbake til 5° med klokken fra loddrett bare med EV3 og fjernkontrollen av.
+1. Med EV3 og fjernkontrollen av, legg papir under hver kjeve på en plan plate.
+2. Drei øverste gule tapp for hånd 10° med klokken fra den grønne linjen til loddrett og tilbake.
+3. Stopp hvis en kjeve setter seg fast eller klemmer papiret.
 
 ![Trinn 145](../../studio/guides/lessons/cad-tracked/track3r-step-177.png)
 
@@ -1618,9 +1621,9 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156), også kalt IR-sender
 
 *Sett forfra.*
 
-1. Start programmet med øvre tapp på 5°. Hold fingrene unna.
-2. Trykk straks på den øvre grå knappen på fjernkontrollen. A dreier 10° med klokken.
-3. Trykk igjen med en gang for å åpne. Programmet slutter omtrent ett sekund etter start.
+1. Hent carry.py fra Modellfiler nederst og bruk Åpne kode i Brick Studio.
+2. Start med tom klo, hendene unna og ingen knapper inne.
+3. Trykk grått for å gripe, trykk igjen ved oransje lys og hold bare nedre blå knapp for å åpne.
 
 ![Trinn 147](../../studio/guides/lessons/cad-tracked/track3r-step-179.png)
 

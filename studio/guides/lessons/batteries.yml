@@ -45,7 +45,12 @@ open:
   text:
     - ["Best with the rechargeable battery. You charge it in the finished robot, through the socket below ports 1 to 4.", "Det oppladbare batteriet passer best. Du lader det i den ferdige roboten, i kontakten under port 1 til 4.", "Лучше всего подходит аккумулятор. Его можно заряжать прямо в роботе через гнездо под портами 1–4.", "Am besten passt der Akku. Du lädst ihn im fertigen Roboter, die Buchse liegt unter den Anschlüssen 1 bis 4."]
     - ["6 AA batteries also fit. The battery lid stays free.", "6 AA-batterier passer også. Batterilokket er lett å komme til.", "6 батареек AA тоже подходят. Крышка батарейного отсека остаётся свободной.", "6 AA-Batterien passen auch. Der Batteriedeckel bleibt frei zugänglich."]
-  robots: [sh3ll-game, simple-sugo, droidbot-model-c]
+  robots: [simple-sugo, droidbot-model-c]
+shell:
+  text:
+    - ["Best with the rechargeable battery. You charge it in the finished robot, through the socket below ports 1 to 4.", "Det oppladbare batteriet passer best. Du lader det i den ferdige roboten, i kontakten under port 1 til 4.", "Лучше всего подходит аккумулятор. Его можно заряжать прямо в роботе через гнездо под портами 1–4.", "Am besten passt der Akku. Du lädst ihn im fertigen Roboter, die Buchse liegt unter den Anschlüssen 1 bis 4."]
+    - ["6 AA cells also fit. Switch off and unplug just B and C at the EV3 before opening the lid. See steps 151–155.", "6 AA-batterier passer også. Slå av og trekk ut bare B og C på EV3-klossen før du åpner lokket. Se trinn 151–155.", "Подойдут и 6 батареек AA. Перед открытием крышки выключите EV3 и отсоедините от него только B и C. См. шаги 151–155.", "Auch 6 AA-Batterien passen. Schalte den EV3 aus und ziehe nur B und C am EV3 ab, bevor du den Deckel öffnest. Siehe Schritte 151–155."]
+  robots: [sh3ll-game]
 candy:
   text:
     - ["Use the rechargeable battery. Charge it in the machine below ports 1 to 4.", "Bruk det oppladbare batteriet. Lad det i automaten under port 1 til 4.", "Используйте аккумулятор. Заряжайте его прямо в автомате через гнездо под портами 1–4.", "Nimm den Akku. Lade ihn im Automaten über die Buchse unter den Anschlüssen 1 bis 4."]
