@@ -383,7 +383,7 @@ Guide redesign and drawings · Andrey Chesnokov
 
 ![39](guide/39.webp)
 
-1. From each side of the 60 × 44 mm card cut a 6 × 24 mm notch in the middle.
+1. Centre a 6 × 24 mm notch on both short edges of the 60 × 44 mm card.
 2. Crease along the dashed lines. Tape the 12 mm faces together.
 3. Keep both 10 mm feet flat and 60 mm wide.
 
@@ -425,23 +425,23 @@ Guide redesign and drawings · Andrey Chesnokov
 
 1. Tape the two 160 mm strips beside the sled base.
 2. Leave ½ mm on each side and 55 mm ahead.
-3. Push the sled forward. The target must clear both strips.
+3. Slide out and back. Check target clearance. Reset the eye gap to 340 mm.
 
 ## 45 / 54
 
 ![45](guide/45.webp)
 
-1. Line up the pulley with the eyes, 68 mm from the single eye.
-2. Tape the two 270 mm strips beside its feet. Start 55 mm from that eye.
+1. Mark zero under the single eye. Centre the pulley 68 mm from zero.
+2. Tape both 270 mm strips beside its feet, starting 55 mm from zero.
 3. Leave ½ mm on each side.
 
 ## 46 / 54
 
 ![46](guide/46.webp)
 
-1. Tape a 13 mm lid to each strip. Leave 3 mm over the moving edge.
-2. Keep tape off the sliding faces.
-3. Slide both pieces to the marks and back. Neither may lift or snag.
+1. Tape each 13 mm lid to its strip. Extend 3 mm past it, 2½ mm over the card.
+2. Leave slides untaped. Mark 48 mm from zero and 35 mm before the three eyes.
+3. Move the pulley to the far mark and back, then the sled to 48 and back. No lift or snag.
 
 ## 47 / 54
 
@@ -495,8 +495,8 @@ Guide redesign and drawings · Andrey Chesnokov
 
 ![53](guide/53.webp)
 
-1. Download turns.py under Model files at the bottom of the page. In Brick Studio choose Open code. See Projects.
-2. Mark the last 35 mm before the three eyes. Keep hands clear.
+1. Get turns.py from Model files below. In Brick Studio choose Open code.
+2. With an adult, keep hands clear.
 3. Press right. Stop with centre if it sticks or the sled moves 48 mm.
 
 ## 54 / 54

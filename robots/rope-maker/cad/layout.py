@@ -205,7 +205,7 @@ def fold(shoe):
             for x in range(151,665,34):
                 p.line((x,y,x+19,y),fill=green,width=5)
         dimension(p,(84,274),(150,274),'6 mm',(0,-31))
-        dimension(p,(678,401),(744,401),'6 mm',(0,-31))
+        dimension(p,(678,297),(744,297),'6 mm',(0,-31))
         dimension(p,(150,373),(678,373),'48 mm',(0,-38))
         for y, mm in ((149, 10), (270, 12), (402, 12), (523, 10)):
             label(p, 413, y, f'{mm} mm')
@@ -320,11 +320,11 @@ def tracks(lids=True):
     # Left is the single eye. The right end is the twisting head.
     def x(mm):
         return 90+3.6*mm
+    p.rectangle((x(57),146,x(77),362),fill="#dab677",outline=ink,width=4)
     for a,b in ((55,325),):
-        for y in (126,346):
+        for y in (108,364):
             p.rectangle((x(a),y,x(b),y+36),fill="#635f61")
-            if lids: p.rectangle((x(a),y+(-10 if y>200 else 10),x(b),y+36+(0 if y>200 else 10)),fill="#ffd334",outline=ink,width=3)
-    p.rectangle((x(57),164,x(77),344),fill="#dab677",outline=ink,width=4)
+            if lids: p.rectangle((x(a),y+(-11 if y>200 else 0),x(b),y+36+(0 if y>200 else 11)),fill="#ffd334",outline=ink,width=3)
     p.line((x(68),182,x(68),326),fill=ink,width=7)
     p.ellipse((x(0)-18,236,x(0)+18,272),outline=ink,width=9)
     for y in [196,254,312]:
@@ -334,8 +334,12 @@ def tracks(lids=True):
     dimension(p,(x(0),520),(x(68),520),"68 mm")
     for u in (0,55,68):
         p.line((x(u),386,x(u),448 if u==55 else 518),fill=green,width=3)
+    label(p,x(0),183,'0')
     if not lids:
-        return im.crop((0,0,1420,526))
+        dimension(p,(x(0),620),(x(340),620),'340 mm')
+        return im.crop((0,0,1420,660))
+    dimension(p,(x(0),84),(x(48),84),'48 mm')
+    dimension(p,(x(305),444),(x(340),444),'35 mm')
     # Enlarged end view. Never tape the moving card to the fixed lip.
     p.line((395,710,1370,710),fill=ink,width=8)
     p.rectangle((480,630,880,706),fill="#635f61",outline=ink,width=4)

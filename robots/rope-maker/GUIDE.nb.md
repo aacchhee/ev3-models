@@ -425,23 +425,23 @@ Ny utforming og tegninger · Andrey Chesnokov
 
 1. Teip de to 160 mm listene langs sledeplaten.
 2. La det være ½ mm på hver side og 55 mm foran.
-3. Skyv sleden. Målkortet må gå klar av begge listene.
+3. Skyv frem og tilbake. Sjekk at målet går fritt. Sett øyeavstanden tilbake til 340 mm.
 
 ## 45 / 54
 
 ![45](guide/45.webp)
 
-1. Rett inn skillehjulet 68 mm fra det ene øyet, på linje med øynene.
-2. Teip de to 270 mm listene langs føttene. Begynn 55 mm fra øyet.
+1. Merk null under det ene øyet. Sett trinsens sentrum 68 mm fra null.
+2. Teip de to 270 mm stripene ved føttene fra 55 mm etter null.
 3. La det være ½ mm på hver side.
 
 ## 46 / 54
 
 ![46](guide/46.webp)
 
-1. Teip et 13 mm lokk på hver list. La 3 mm gå inn over kanten.
-2. Hold teipen unna glideflatene.
-3. Skyv begge delene til merkene og tilbake. De skal ikke løfte seg eller hekte seg fast.
+1. Teip hvert 13 mm lokk til stripen. La det stikke 3 mm ut, 2½ mm over pappen.
+2. Hold glideflatene fri. Merk 48 mm fra null og 35 mm før de tre øynene.
+3. Før trinsen til det fjerne merket og tilbake, så sleden til 48 og tilbake. Ingen løft eller stopp.
 
 ## 47 / 54
 
@@ -495,8 +495,8 @@ Ny utforming og tegninger · Andrey Chesnokov
 
 ![53](guide/53.webp)
 
-1. Last ned turns.py fra Modellfiler nederst på siden. Velg Åpne kode i Brick Studio. Se Prosjekter.
-2. Merk av de siste 35 mm før de tre øynene. Hold hendene unna.
+1. Hent turns.py fra Modellfiler nederst. Velg Åpne kode i Brick Studio.
+2. Hold hendene unna sammen med en voksen.
 3. Trykk høyre. Stopp med midtknappen hvis noe sitter fast eller sleden går 48 mm.
 
 ## 54 / 54

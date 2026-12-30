@@ -425,23 +425,23 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Les Gab
 
 1. Klebe die zwei 160-mm-Leisten neben die Schlittenplatte.
 2. Lass je ½ mm seitlich und 55 mm nach vorn frei.
-3. Schiebe den Schlitten. Das Ziel muss über beide Leisten gleiten.
+3. Schieb hin und zurück. Prüfe den Freiraum der Zielkarte. Stell den Ösenabstand wieder auf 340 mm.
 
 ## 45 / 54
 
 ![45](guide/45.webp)
 
-1. Richte die Scheibe in der Flucht der Ösen aus, 68 mm vor der Einzelöse.
-2. Klebe die zwei 270-mm-Leisten neben die Füße. Beginne 55 mm vor der Öse.
+1. Markiere null unter der einzelnen Öse. Setz die Rollenmitte 68 mm von null weg.
+2. Kleb beide 270-mm-Streifen neben die Füße. Beginne bei 55 mm ab null.
 3. Lass je ½ mm an den Seiten frei.
 
 ## 46 / 54
 
 ![46](guide/46.webp)
 
-1. Klebe auf jede Leiste einen 13 mm breiten Deckstreifen. Lass ihn 3 mm nach innen ragen.
-2. Halte die Gleitflächen frei von Klebeband.
-3. Schiebe beide Teile bis zu den Marken und zurück. Sie dürfen weder kippen noch haken.
+1. Kleb die 13-mm-Deckel auf die Streifen. Lass 3 mm überstehen, davon 2½ mm über der Pappe.
+2. Lass die Gleitflächen frei. Markiere 48 mm ab null und 35 mm vor den drei Ösen.
+3. Schieb die Rolle zur fernen Marke und zurück, dann den Schlitten bis 48 und zurück. Nichts darf kippen oder haken.
 
 ## 47 / 54
 
@@ -495,8 +495,8 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Les Gab
 
 ![53](guide/53.webp)
 
-1. Lade turns.py unten unter Modelldateien herunter. Wähle in Brick Studio „Code öffnen“. Siehe Projekte.
-2. Markiere die letzten 35 mm vor den drei Ösen. Hände weg.
+1. Hol turns.py unten bei Modelldateien. Wähle in Brick Studio „Code öffnen“.
+2. Mit einem Erwachsenen starten. Hände weg.
 3. Drück rechts. Bei Klemmen oder 48 mm Schlittenweg mit der Mitte stoppen.
 
 ## 54 / 54
