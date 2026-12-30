@@ -669,7 +669,7 @@ class Wytch3(Robot):
 
 
 class Seesaw(CheckedMotors, Mechanism):
-    """Start both links at 16° below the beam, with 22 mm landing platforms."""
+    """Start both links at 16° below the beam, with 19 ±1 mm landing platforms."""
 
     screen_motor = "B"
     far_motor = "C"
