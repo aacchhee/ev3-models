@@ -100,9 +100,9 @@ def inventory(robot, groups, steps):
     for part, pages in CALLOUTS.get(robot, {}).items():
         expected = Counter()
         for page in pages:
-            # EV3D4 sets two parts aside at p. 93 and shows them at docking.
-            if robot == 'ev3d4' and page == 93 and part in ('6558', '48989'):
-                page = 102
+            # The 8 mm charging spacer replaces both p. 27 axle pins with round pins.
+            if robot == "ev3d4" and part == "43093" and page == 27:
+                continue
             expected[page_stage[page]] += 1
         found = Counter()
         for stage, n in counts[part].items():
