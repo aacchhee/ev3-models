@@ -12,7 +12,7 @@ def lesson(robot: ClassroomRobot):
 
     # Set a 48 mm gap between the rollers before you start. The touch sensor must be out.
     # Channel 1 drives. A plus speed drives the claw first.
-    # Channel 4 moves the claw while you hold a red button. A minus speed closes it.
+    # Channel 4 moves the claw while you hold a red button. A plus speed closes it.
     robot.wheels(LEFT, RIGHT)
     robot.led("green")
     robot.write("Centre: stop", 1)
@@ -36,16 +36,16 @@ def lesson(robot: ClassroomRobot):
             robot.start_tank(left, right)
         claw = robot.remote(EYES, 4)
         if claw == 1:
-            robot.motor_start_at(CLAW, -10)
-        elif claw == 2:
             robot.motor_start_at(CLAW, 10)
+        elif claw == 2:
+            robot.motor_start_at(CLAW, -10)
         else:
             robot.motor_stop(CLAW)
         # A new press by the load stops the robot and closes the claw a little.
         if robot.pressed(TOUCH, "pressed"):
             if touched == 0:
                 robot.stop_moving()
-                robot.motor_start_at(CLAW, -10)
+                robot.motor_start_at(CLAW, 10)
                 robot.wait(0.3)
                 robot.motor_stop(CLAW)
             touched = 1

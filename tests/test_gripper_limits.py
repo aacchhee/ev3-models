@@ -17,7 +17,7 @@ class GripperLimits(unittest.TestCase):
         for e in events:
             if e[0] == 'step' and e[2] == 1:
                 self.assertEqual(e[5], 15)
-                position += 15 if e[3] < 0 else -15
+                position += 15 if e[3] > 0 else -15
                 self.assertIn(position, (0, 15))
                 motion.append(position)
         return motion, status
