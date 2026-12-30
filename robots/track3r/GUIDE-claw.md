@@ -1596,11 +1596,11 @@ Remote control uses the infrared remote (72156), also called the beacon, from th
 
 ### Step 145
 
-*Seen from the front.*
+*Seen from the front. The robot's left side is on the right in the picture.*
 
-1. Switch off the EV3 and remote. Put a strip of paper under each jaw on a flat plate.
-2. From the front, turn the top yellow peg by hand from 10° left of vertical to vertical and back.
-3. Both strips must slide freely throughout. If a jaw sticks, check the pins before you go on.
+1. With EV3 and remote off, put paper under each jaw on a flat plate.
+2. Turn the top yellow peg by hand from 10° left of vertical to vertical and back.
+3. Stop if either jaw sticks or traps the paper.
 
 ![Step 145](../../studio/guides/lessons/cad-tracked/track3r-step-177.png)
 
@@ -1618,9 +1618,9 @@ Remote control uses the infrared remote (72156), also called the beacon, from th
 
 *Seen from the front.*
 
-1. See Projects for carry.py. Start empty with the remote idle and hands clear.
-2. Press the top grey button. The peg turns 10° to vertical. Press again to switch off the beacon.
-3. The jaws stay closed. Hold only blue down until they reopen. Stop with the EV3 centre button.
+1. Get carry.py from Model files below and use Open code in Brick Studio.
+2. Start empty with hands clear and remote idle.
+3. Press grey twice to grip and switch off the beacon, then hold blue down alone to open.
 
 ![Step 147](../../studio/guides/lessons/cad-tracked/track3r-step-179.png)
 

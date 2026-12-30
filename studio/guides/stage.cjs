@@ -149,7 +149,15 @@ module.exports = function stage(dist) {
     }
   }
   // Our own designs bring their summary and projects with their steps.
-  assert.deepEqual(Object.keys(introductions).sort(),items.filter(i=>i.kind!=='ownModel').map(i=>i.id).sort());
+  // A separately illustrated profile can override its family's projects.
+  // The reader looks these up by guide, falling back to the family id.
+  const lessonIds=new Set();
+  for (const {id,kind,profiles} of items) if (kind!=='ownModel') {
+    assert.ok(Object.hasOwn(introductions,id),id);
+    lessonIds.add(id);
+    for (const {guide} of profiles) if (guide && !own[guide]) lessonIds.add(guide);
+  }
+  for (const id of Object.keys(introductions)) assert.ok(lessonIds.has(id),id);
   // A version of a robot can add projects of its own.
   for (const {variantOf,projects} of Object.values(own)) if (variantOf && projects) projects.forEach(key=>used.add(key));
 

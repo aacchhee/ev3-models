@@ -31,8 +31,41 @@ def tracks(robot):
     robot.led("off")
 
 
+def carry(robot):
+    """Ten-sample replay of the Claw controls. Use carry.py for a full run."""
+    closed = 0
+    blue = 0
+    ticks = 0
+    while ticks < 10:
+        ticks += 1
+        if robot.button(2):
+            break
+        key = robot.remote()
+        robot.log(key)
+        if key != 4:
+            blue = 0
+        if key == 9 and closed == 0:
+            robot.engage()
+            closed = 1
+        elif key == 4 and closed == 1:
+            blue += 1
+            if blue == 4:
+                robot.release()
+                closed = 0
+        elif key == 5:
+            robot.drive(0.15, speed=12)
+        elif key == 1:
+            robot.drive(0.15, speed=10, turn=-100)
+        elif key == 3:
+            robot.drive(0.15, speed=10, turn=100)
+        elif key == 8 and closed == 0:
+            robot.drive(0.15, speed=-12)
+        robot.wait(0.1)
+    robot.led("off")
+
+
 tracker = rover_lesson("track3r", tracks, max_iterations=10)
-claw = rover_lesson("track3r-claw", tracks, max_iterations=10)
+claw = rover_lesson("track3r-claw", carry, max_iterations=10)
 spinner = rover_lesson("track3r-spinner", tracks, max_iterations=10)
 hammer = rover_lesson("track3r-hammer", tracks, max_iterations=10)
 ball = rover_lesson("track3r-ball", tracks, max_iterations=10)

@@ -119,7 +119,7 @@ track3r-ball:
 track3r-claw:
   - ["One medium motor moves both jaws at the same time.","Én mellomstor motor beveger begge kjevene samtidig.","Один средний мотор двигает обе губки клешни сразу.","Ein mittlerer Motor bewegt beide Greifbacken gleichzeitig."]
   - ["Two black links join the jaws to the wheels on the motor.","To svarte ledd kobler kjevene til hjulene på motoren.","Два чёрных звена соединяют губки с колёсами на моторе.","Zwei schwarze Laschen verbinden die Greifbacken mit den Rädern am Motor."]
-  - ["The motor turns only 10° to bring the jaws closer together.","Motoren dreier bare 10° for å føre kjevene nærmere hverandre.","Мотор поворачивается всего на 10°, и губки сближаются.","Der Motor dreht sich nur um 10° und bringt die Greifbacken näher zusammen."]
+  - ["A 10° turn closes the jaws around a soft block for the ride.", "En dreining på 10° lukker kjevene rundt en myk kloss før turen.", "При повороте на 10° губки сжимают мягкий брусок для перевозки.", "Eine Drehung um 10° schließt die Backen für die Fahrt um einen weichen Block."]
 track3r-hammer:
   - ["The hammer rests above the motor and swings almost half a turn to the front.","Hammeren hviler over motoren og svinger nesten en halv omdreining fram.","Молот лежит над мотором и опускается вперёд почти на пол-оборота.","Der Hammer ruht über dem Motor und schwingt fast eine halbe Drehung nach vorn."]
   - ["The head of the hammer is a tyre.","Hodet på hammeren er et dekk.","Бойком молота служит шина.","Der Kopf des Hammers ist ein Reifen."]

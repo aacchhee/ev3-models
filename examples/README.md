@@ -90,19 +90,22 @@ sample and consumes one of the ten available attempts.
 ## Explore how a robot reacts
 
 ```powershell
-python -m examples claw --keys 5 9 9 0 8 --steps
+python -m examples claw --keys 5 9 0 5 1 4 4 4 4 8 --steps
 python -m examples web --keys 5 5 7 5 0 --csv remote.csv
 python -m examples jog --port D --degrees -90 --speed 15 --steps
 ```
 
-In the claw example, the two consecutive 9s cause a single closing
-movement. A 0 releases the beacon. The prerecorded scenario pads unused
-slots with idle codes. Try other sequences with `tracker`, `claw`,
+In the claw replay, 5 approaches, 9 closes once and 0 stops the tracks
+without opening the jaws. Drive with 5 and turn with 1 or 3. Four consecutive
+4s release the grip. Then 8 backs away. Unused slots get idle codes.
+For the full run open [carry.py](../robots/track3r/carry.py) in Brick Studio.
+Start at [step 145](../robots/track3r/GUIDE-claw.md#step-145) and follow the
+Claw projects. Try other sequences with `tracker`, `claw`,
 `spinner`, `hammer`, `ball`, `droid`, `web` and `balance-remote`.
 Open [remote.html](remote.html) from a local checkout in a browser to
 compose up to ten commands with touch, mouse or keyboard.
 
-| IR code | Action |
+| IR code | Default track action (see above for the claw) |
 |---|---|
 | 0 | Wait |
 | 1, 2 | Left track forward or backward |
@@ -185,7 +188,7 @@ runtime are outside the generated file.
 | [`scorpion`](robots.py) | [SPIK3R/spik3r.py](https://github.com/ev3dev/ev3dev-lang-python-demo/blob/99eb25392ff350a2f9a3c180c3892c29d1fa5a21/robots/SPIK3R/spik3r.py) | Input 1 triggers claw A. IR 4 controls B and a single D cycle per beacon edge. A plus speed on B walks toward the claws and a minus speed turns to the right. In Brick Studio use [remote.py](../robots/spik3r/remote.py). |
 | [`tracker`](robots.py) | [TRACK3R/TRACK3R.py](https://github.com/ev3dev/ev3dev-lang-python-demo/blob/99eb25392ff350a2f9a3c180c3892c29d1fa5a21/robots/TRACK3R/TRACK3R.py) | Use IR 4 with B+C. A reusable base class handles press, hold and release. |
 | [`ball`](robots.py) | [TRACK3R/TRACK3RWithBallShooter](https://github.com/ev3dev/ev3dev-lang-python-demo/blob/99eb25392ff350a2f9a3c180c3892c29d1fa5a21/robots/TRACK3R/TRACK3RWithBallShooter) | Use the TRACK3R base and request three rotations on A for each new beacon press. Simulation only. |
-| [`claw`](robots.py) | [TRACK3R/TRACK3RWithClaw](https://github.com/ev3dev/ev3dev-lang-python-demo/blob/99eb25392ff350a2f9a3c180c3892c29d1fa5a21/robots/TRACK3R/TRACK3RWithClaw) | Use the TRACK3R base and move A by opposite 75° increments on press and release. |
+| [`claw`](robots.py) | [TRACK3R/TRACK3RWithClaw](https://github.com/ev3dev/ev3dev-lang-python-demo/blob/99eb25392ff350a2f9a3c180c3892c29d1fa5a21/robots/TRACK3R/TRACK3RWithClaw) | Use B+C for the tracks, A for one 10° stroke each way and IR 4 on channel 1. The beacon closes the grip. Hold only blue down to release. |
 | [`spinner`](robots.py) | [TRACK3R/TRACK3RWithSpinner](https://github.com/ev3dev/ev3dev-lang-python-demo/blob/99eb25392ff350a2f9a3c180c3892c29d1fa5a21/robots/TRACK3R/TRACK3RWithSpinner) | Use the TRACK3R base and step A while the beacon is held. |
 | [`menu`](interface.py) | [misc/console_menu.py](https://github.com/ev3dev/ev3dev-lang-python-demo/blob/99eb25392ff350a2f9a3c180c3892c29d1fa5a21/robots/misc/console_menu.py) | Use Up, Down and Enter to select white reference 3, touch 1 or a mission message. |
 | [`leds`](interface.py) | [misc/leds.py](https://github.com/ev3dev/ev3dev-lang-python-demo/blob/99eb25392ff350a2f9a3c180c3892c29d1fa5a21/robots/misc/leds.py) | Cycle traffic lights, flash and pulse. Stock LED patterns affect both sides together. |
