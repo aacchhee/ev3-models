@@ -221,7 +221,7 @@ def platform(sled, kind):
     base = kind == 'base'
     scales = kind == 'scales'
     items = [(*part, False) for part in sled] + [
-        (*part, True) for part in surfaces(False, not base)]
+        (*part, True) for part in surfaces(False, not base) if scales or not part[0].startswith("lip")]
     eye, up = (0, -1, 0), (0, 0, 1)
     lo, hi = v.draw.frame(items, eye, up=up)
     w, h, s = 1420, 1260, 2.25
@@ -283,7 +283,7 @@ def platform(sled, kind):
     return v.trim(im)
 
 
-def tracks():
+def tracks(lids=True):
     """Top view of the second slide and a common end section."""
     im=Image.new("RGB",(1420,840),"white")
     p=ImageDraw.Draw(im)
@@ -293,7 +293,7 @@ def tracks():
     for a,b in ((55,325),):
         for y in (126,346):
             p.rectangle((x(a),y,x(b),y+36),fill="#635f61")
-            p.rectangle((x(a),y+(-10 if y>200 else 10),x(b),y+36+(0 if y>200 else 10)),fill="#ffd334",outline=ink,width=3)
+            if lids: p.rectangle((x(a),y+(-10 if y>200 else 10),x(b),y+36+(0 if y>200 else 10)),fill="#ffd334",outline=ink,width=3)
     p.rectangle((x(57),164,x(77),344),fill="#dab677",outline=ink,width=4)
     p.line((x(68),164,x(68),344),fill=ink,width=7)
     p.ellipse((x(0)-18,236,x(0)+18,272),outline=ink,width=9)
@@ -304,6 +304,8 @@ def tracks():
     dimension(p,(x(0),520),(x(68),520),"68 mm")
     for u in (0,55,68):
         p.line((x(u),386,x(u),448 if u==55 else 518),fill=green,width=3)
+    if not lids:
+        return im.crop((0,0,1420,526))
     # Enlarged end view. Never tape the moving card to the fixed lip.
     p.line((395,710,1370,710),fill=ink,width=8)
     p.rectangle((480,630,880,706),fill="#635f61",outline=ink,width=4)

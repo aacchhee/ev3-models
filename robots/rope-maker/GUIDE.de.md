@@ -6,13 +6,13 @@
 
 ![45544](guide/cover.webp)
 
-🔴 ? · 51 Schritte · [80 + 3](PARTS.md)
+🔴 ? · 53 Schritte · [80 + 3](PARTS.md)
 
 Unser eigener Entwurf, in CAD geprüft, noch nicht gebaut. Schritt 17 zeigt den gesamten Drehkopf.
 
 Basis-Set 45544. Kabel 2 × 35 cm und 1 × 50 cm.
 
-3 weiche Baumwollfäden in verschiedenen Farben, je 380 mm lang und etwa 2 mm dick. Lineal mit 300 mm, Karte 80 × 60 mm und 15 mm breites Malerkrepp. Nimm zwei weitere Baumwollfäden von je 100 mm zum Abbinden. Dünnes Doppelklebeband, glatte Pappe 130 × 100 × 1 mm und dünne Karte 60 × 44 mm. Zwei glatte Leisten 150 × 10 × 3 mm und zwei Millimeterskalen aus Papier.
+3 weiche Baumwollfäden in verschiedenen Farben, je 480 mm lang und etwa 2 mm dick. Lineal mit 500 mm, Karte 80 × 60 mm und 15 mm breites Malerkrepp. Nimm zwei weitere Baumwollfäden von je 100 mm zum Abbinden. Dünnes Doppelklebeband, glatte Pappe 130 × 100 × 1 mm und dünne Karte 60 × 44 mm. Je zwei glatte Leisten von 160 und 270 mm Länge, 10 mm breit und 2 mm dick. Schneide vier gleich lange Deckstreifen aus Karton zu, 13 mm breit und 0,5 mm dick. Zwei Millimeterskalen aus Papier.
 
 Stelle für travel.py vor dem Einfädeln eine Kamera auf.
 
@@ -20,11 +20,13 @@ Stelle für travel.py vor dem Einfädeln eine Kamera auf.
 
 Schalte bei vorzeitigem Stopp aus. Prüfe Zahnräder und Spiel vor dem Neustart mit frischem Garn. Lade am Modell. Löse für AA-Zellen das Klebeband der Schienen und drehe den EV3 um.
 
-Starte den Trenner 18 mm vor der Schlittenöse. Er gleitet viel weiter zum Rahmen als der Schlitten. Drücke die Mitteltaste bei 36 mm Schlittenweg ab dem Start bei 280 mm, einschließlich Vordrehen. Stoppe früher, wenn der Fuß kippt, das Garn sich staut oder ein Teil klemmt. Schalte vor jeder Berührung aus.
+Starte den Trenner 68 mm vor der Schlittenöse. Er gleitet viel weiter zum Rahmen als der Schlitten. Drücke die Mitteltaste bei 48 mm Schlittenweg ab dem Start bei 340 mm, einschließlich Vordrehen. Stoppe früher, wenn der Fuß kippt, das Garn sich staut oder ein Teil klemmt. Schalte vor jeder Berührung aus.
+
+Markiere 48 mm Schlittenweg und die letzten 35 mm vor den drei Ösen. Die Scheibe muss diese Zone erreichen. Schalte aus. Binde höchstens 9 mm von jedem Ende der Drehung ab. Miss nach dem Lösen mindestens 200 mm zwischen den Knoten. Check yarn bedeutet zu wenig Verkürzung. Check sled bedeutet schlechtes Echo oder zu viel Weg.
 
 Teste mit einem Erwachsenen. Prüfe vor dem Einfädeln beide Gleitteile und drehe jede leere Öse bei ausgeschaltetem Gerät von Hand. Nimm glattes Garn, das leicht durch die Löcher gleitet.
 
-Stelle den Abstand auf 280 mm. In Schritt 50 siehst du die Ösen in einer Reihe, damit du jeder Farbe folgen kannst. Führe das Ende an jeder Öse um den eigenen Faden und durch die Schlaufe. Wiederhole das für den zweiten halben Schlag. Richte die kurzen Enden vom Trenner weg. Ziehe alle drei Fäden gerade, ohne den Schlitten zu bewegen, und knüpfe jeden einzeln fest.
+Stelle den Abstand auf 340 mm. In Schritt 52 siehst du die Ösen in einer Reihe, damit du jeder Farbe folgen kannst. Führe das Ende an jeder Öse um den eigenen Faden und durch die Schlaufe. Wiederhole das für den zweiten halben Schlag. Richte die kurzen Enden vom Trenner weg. Ziehe alle drei Fäden gerade, ohne den Schlitten zu bewegen, und knüpfe jeden einzeln fest.
 
 Klebe die vier Füße, die Sensorfüße und die EV3-Schienen am glatten Tisch fest. Der Schlitten bleibt frei. Farben zeigen die Kabelwege. Nahansichten lassen andere Baugruppen weg.
 
@@ -46,7 +48,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Les Gab
 
 Überarbeitung der Anleitung und Zeichnungen · Andrey Chesnokov
 
-## 1 / 51
+## 1 / 53
 
 <img src="../../studio/guides/own/parts/32525-71.webp" width="73" alt="32525"> **1×** 32525 <img src="../../studio/guides/length-11.svg" width="25" alt="11">
 
@@ -54,7 +56,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Les Gab
 
 1. Lege einen Balken mit 11 Löchern flach hin.
 
-## 2 / 51
+## 2 / 53
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **4×** 2780
 
@@ -62,7 +64,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Les Gab
 
 1. Stecke schwarze Stifte von hinten in die Löcher 1, 3, 9 und 11.
 
-## 3 / 51
+## 3 / 53
 
 <img src="../../studio/guides/own/parts/32526-4.webp" width="73" alt="32526"> **2×** 32526
 
@@ -71,7 +73,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Les Gab
 1. Drücke beide roten Winkel von hinten auf.
 2. Die langen Arme zeigen nach unten.
 
-## 4 / 51
+## 4 / 53
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
 
@@ -79,7 +81,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Les Gab
 
 1. Setze von vorn einen Stift in die Mitte jedes langen Arms.
 
-## 5 / 51
+## 5 / 53
 
 <img src="../../studio/guides/own/parts/32525-71.webp" width="73" alt="32525"> **1×** 32525 <img src="../../studio/guides/length-11.svg" width="25" alt="11">
 
@@ -87,7 +89,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Les Gab
 
 1. Drücke den zweiten Balken mit 11 Löchern von vorn auf.
 
-## 6 / 51
+## 6 / 53
 
 <img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **4×** 6558
 
@@ -95,7 +97,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Les Gab
 
 1. Stecke die kurzen Enden von vorn in Loch 2 und 10 beider Balken.
 
-## 7 / 51
+## 7 / 53
 
 <img src="../../studio/guides/own/parts/32523-0.webp" width="73" alt="32523"> **2×** 32523
 
@@ -104,7 +106,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Les Gab
 1. Schiebe beide schwarzen Balken von vorn auf.
 2. Jeder Stift steht eine Lochbreite vor.
 
-## 8 / 51
+## 8 / 53
 
 <img src="../../studio/guides/own/parts/32073-71.webp" width="73" alt="32073"> **3×** 32073 <img src="../../studio/guides/length-5.svg" width="25" alt="5">
 
@@ -114,7 +116,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Les Gab
 2. Lass hinten je eine Lochbreite frei.
 3. Schritt 9 sichert sie.
 
-## 9 / 51
+## 9 / 53
 
 <img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **3×** 3713
 
@@ -122,7 +124,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Les Gab
 
 1. Stecke die Buchsen von hinten bündig mit den Achsenden auf.
 
-## 10 / 51
+## 10 / 53
 
 <img src="../../studio/guides/own/parts/3705-0.webp" width="73" alt="3705"> **1×** 3705 <img src="../../studio/guides/length-4.svg" width="25" alt="4">
 
@@ -132,7 +134,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Les Gab
 2. Hinten am unteren Balken bleibt eine Lochbreite frei.
 3. Halte sie bis Schritt 11.
 
-## 11 / 51
+## 11 / 53
 
 <img src="../../studio/guides/own/parts/94925-72.webp" width="73" alt="94925"> **1×** 94925
 
@@ -140,7 +142,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Les Gab
 
 1. Schiebe das erste Zahnrad von vorn bis zum Balken.
 
-## 12 / 51
+## 12 / 53
 
 <img src="../../studio/guides/own/parts/94925-72.webp" width="73" alt="94925"> **3×** 94925
 
@@ -150,7 +152,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Les Gab
 2. Drehe jede Achse, bis die Zähne greifen.
 3. Lass in 13 zwischen den Balken eine Zahnradbreite Platz.
 
-## 13 / 51
+## 13 / 53
 
 <img src="../../studio/guides/own/parts/32525-71.webp" width="73" alt="32525"> **2×** 32525 <img src="../../studio/guides/length-11.svg" width="25" alt="11">
 
@@ -159,7 +161,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Les Gab
 1. Setze beide vorderen Balken auf Achsen und Stifte.
 2. Drücke sie bis zu den schwarzen Abstandhaltern.
 
-## 14 / 51
+## 14 / 53
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **6×** 2780
 
@@ -168,7 +170,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Les Gab
 1. Stecke von vorn Stifte in beide Enden jedes Balkens.
 2. Setze oben zwei weitere in Loch 3 und 9.
 
-## 15 / 51
+## 15 / 53
 
 <img src="../../studio/guides/own/parts/32526-4.webp" width="73" alt="32526"> **2×** 32526
 
@@ -177,7 +179,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Les Gab
 1. Drücke die roten Winkel von vorn auf.
 2. Stelle den Rahmen auf seine vier Füße.
 
-## 16 / 51
+## 16 / 53
 
 <img src="../../studio/guides/own/parts/32013-0.webp" width="73" alt="32013"> **3×** 32013
 
@@ -186,7 +188,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Les Gab
 1. Schiebe die schwarzen Ösen von vorn auf die Achsen.
 2. Lass einen winzigen Spalt zum Drehen.
 
-## 17 / 51
+## 17 / 53
 
 ![17](guide/17.webp)
 
@@ -194,7 +196,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Les Gab
 2. Alle drei Ösen müssen sich einmal andersherum drehen.
 3. Lockere bei Reibung die Buchsen etwas.
 
-## 18 / 51
+## 18 / 53
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
 
@@ -202,7 +204,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Les Gab
 
 1. Stecke von hinten je einen Stift neben die kurze Achse.
 
-## 19 / 51
+## 19 / 53
 
 <img src="../../studio/guides/own/parts/99455-15.webp" width="73" alt="99455"> **1×** 99455
 
@@ -211,7 +213,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Les Gab
 1. Führe den mittleren Motor von hinten heran.
 2. Drehe die Ösen, bis die Achse passt, und drücke den Motor auf beide Stifte.
 
-## 20 / 51
+## 20 / 53
 
 <img src="../../studio/guides/own/parts/95658-15.webp" width="73" alt="95658"> **1×** 95658
 
@@ -220,7 +222,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Les Gab
 1. Beginne den Schlitten auf dem Tisch.
 2. Lege den großen Motor mit der roten Nabe am unteren Ende hin.
 
-## 21 / 51
+## 21 / 53
 
 <img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **4×** 6558
 
@@ -229,7 +231,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Les Gab
 1. Stecke die kurzen Enden der blauen Stifte von beiden Seiten in den Motor.
 2. Lass das mittlere Loch frei.
 
-## 22 / 51
+## 22 / 53
 
 <img src="../../studio/guides/own/parts/32140-4.webp" width="73" alt="32140"> **2×** 32140
 
@@ -238,7 +240,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Les Gab
 1. Setze die roten Winkel von außen mit dem kurzen Ende nach unten auf.
 2. Lass die blauen Stifte eine Lochbreite vorstehen.
 
-## 23 / 51
+## 23 / 53
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
 
@@ -246,7 +248,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Les Gab
 
 1. Stecke von außen je einen schwarzen Stift in die roten Spitzen.
 
-## 24 / 51
+## 24 / 53
 
 <img src="../../studio/guides/own/parts/40490-71.webp" width="73" alt="40490"> **2×** 40490 <img src="../../studio/guides/length-9.svg" width="25" alt="9">
 
@@ -254,7 +256,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Les Gab
 
 1. Lege die beiden Schienen mit 9 Löchern nebeneinander auf den Tisch.
 
-## 25 / 51
+## 25 / 53
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **4×** 2780
 
@@ -262,7 +264,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Les Gab
 
 1. Setze von außen Stifte in Loch 1 und 3 am gleichen Ende beider Schienen.
 
-## 26 / 51
+## 26 / 53
 
 <img src="../../studio/guides/own/parts/32523-0.webp" width="73" alt="32523"> **4×** 32523
 
@@ -271,7 +273,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Les Gab
 1. Drücke die kurzen Balken von außen auf.
 2. Halte sie bis Schritt 27 senkrecht.
 
-## 27 / 51
+## 27 / 53
 
 ![27](guide/27.webp)
 
@@ -279,7 +281,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Les Gab
 2. Richte die langen Enden zur roten Nabe.
 3. Prüfe den Abstand zwischen Nabe und Tisch.
 
-## 28 / 51
+## 28 / 53
 
 <img src="../../studio/guides/own/parts/3705-0.webp" width="73" alt="3705"> **1×** 3705 <img src="../../studio/guides/length-4.svg" width="25" alt="4">
 
@@ -288,7 +290,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Les Gab
 1. Schiebe die 4L-Achse von der Seite der drei Ösen ein.
 2. Lass hier eine Lochbreite herausstehen.
 
-## 29 / 51
+## 29 / 53
 
 <img src="../../studio/guides/own/parts/32013-0.webp" width="73" alt="32013"> **1×** 32013
 
@@ -297,7 +299,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Les Gab
 1. Schiebe die letzte Öse auf dieses Ende.
 2. Prüfe, ob sie sich frei vor der Nabe dreht.
 
-## 30 / 51
+## 30 / 53
 
 <img src="../../studio/guides/own/parts/95652-15.webp" width="73" alt="95652"> **1×** 95652
 
@@ -305,7 +307,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Les Gab
 
 1. Stelle den Abstandssensor mit den Augen zum Schlitten auf den Tisch.
 
-## 31 / 51
+## 31 / 53
 
 <img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **2×** 6558
 
@@ -314,7 +316,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Les Gab
 1. Stecke die langen Enden von der gezeigten Seite durch die äußeren Löcher.
 2. Stoppe am Bund.
 
-## 32 / 51
+## 32 / 53
 
 <img src="../../studio/guides/own/parts/32316-0.webp" width="73" alt="32316"> **2×** 32316 <img src="../../studio/guides/length-5.svg" width="25" alt="5">
 
@@ -323,7 +325,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Les Gab
 1. Setze von beiden Seiten einen schwarzen Fuß auf.
 2. Nimm Loch 2 und 4.
 
-## 33 / 51
+## 33 / 53
 
 <img src="../../studio/guides/own/parts/95646-15.webp" width="73" alt="95646"> **1×** 95646
 
@@ -332,7 +334,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Les Gab
 1. Setze den Akku oder 6 AA-Zellen ein.
 2. Lege den Baustein neben den Fadenlauf, Display nach oben.
 
-## 34 / 51
+## 34 / 53
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **4×** 2780
 
@@ -341,7 +343,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Les Gab
 1. Stecke von jeder Seite zwei schwarze Stifte auf Displayhöhe ein.
 2. Nimm die Löcher nahe den Enden.
 
-## 35 / 51
+## 35 / 53
 
 <img src="../../studio/guides/own/parts/32278-71.webp" width="73" alt="32278"> **2×** 32278 <img src="../../studio/guides/length-15.svg" width="25" alt="15">
 
@@ -350,7 +352,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Les Gab
 1. Drücke die Seitenschienen von außen auf.
 2. Nimm Loch 4 und 12.
 
-## 36 / 51
+## 36 / 53
 
 <img src="../../studio/guides/own/parts/4185-71.webp" width="73" alt="4185"> **1×** 4185
 
@@ -359,7 +361,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Les Gab
 1. Nimm die kleine Riemenscheibe als beweglichen Trenner.
 2. Drehe ein rundes Loch nach oben.
 
-## 37 / 51
+## 37 / 53
 
 <img src="../../studio/guides/own/parts/32062-4.webp" width="73" alt="32062"> **1×** 32062
 
@@ -368,7 +370,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Les Gab
 1. Schiebe die 2L-Achse von der Seite der drei Ösen ein.
 2. Lass dort eine Lochbreite frei.
 
-## 38 / 51
+## 38 / 53
 
 <img src="../../studio/guides/own/parts/32123-14.webp" width="73" alt="32123"> **1×** 32123  <img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **1×** 3713
 
@@ -377,7 +379,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Les Gab
 1. Stecke die lange Buchse von der Seite der drei Ösen auf.
 2. Setze die dünne von der Schlittenseite auf.
 
-## 39 / 51
+## 39 / 53
 
 ![39](guide/39.webp)
 
@@ -385,7 +387,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Les Gab
 2. Klebe die beiden 12-mm-Flächen zusammen.
 3. Lass die beiden 10-mm-Füße flach und glatt.
 
-## 40 / 51
+## 40 / 53
 
 ![40](guide/40.webp)
 
@@ -393,7 +395,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Les Gab
 2. Klebe den unteren Rand am Falz fest, Achshöhe 20 mm.
 3. Halte die drei markierten Löcher frei.
 
-## 41 / 51
+## 41 / 53
 
 ![41](guide/41.webp)
 
@@ -401,81 +403,97 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Les Gab
 2. Richte die Öse an der Vorderkante aus, 40 mm vom Rand.
 3. Klebe beide Kufen mit dünnem doppelseitigem Band fest.
 
-## 42 / 51
+## 42 / 53
 
 ![42](guide/42.webp)
 
 1. Klebe die Karte an die zwei schwarzen Balken zum Sensor hin.
 2. Halte die Unterkante 5 mm über dem Tisch.
-3. Richte den Sensor aus etwa 25 cm auf die Karte.
+3. Richte den Sensor aus etwa 30 cm auf die Karte.
 
-## 43 / 51
+## 43 / 53
 
 ![43](guide/43.webp)
 
-1. Stelle die einzelne Öse 280 mm von den drei Ösen entfernt auf.
+1. Stelle die einzelne Öse 340 mm von den drei Ösen entfernt auf.
 2. Klebe Rahmenfüße, Sensorfüße und EV3-Schienen am Tisch fest.
 3. Lass den Schlitten frei.
 
-## 44 / 51
+## 44 / 53
 
 ![44](guide/44.webp)
 
-1. Klebe beide Führungen neben der Karte am Tisch fest.
-2. Lass je ½ mm seitlich und 45 mm nach vorn frei.
-3. Schiebe die Platte. Das Ziel muss über die Leisten gleiten.
+1. Klebe die zwei 160-mm-Leisten neben die Schlittenplatte.
+2. Lass je ½ mm seitlich und 55 mm nach vorn frei.
+3. Schiebe den Schlitten. Das Ziel muss über beide Leisten gleiten.
 
-## 45 / 51
+## 45 / 53
 
 ![45](guide/45.webp)
+
+1. Richte die Scheibe in der Flucht der Ösen aus, 68 mm vor der Einzelöse.
+2. Klebe die zwei 270-mm-Leisten neben die Füße. Beginne 55 mm vor der Öse.
+3. Lass je ½ mm an den Seiten frei.
+
+## 46 / 53
+
+![46](guide/46.webp)
+
+1. Klebe auf jede Leiste einen 13 mm breiten Deckstreifen. Lass ihn 3 mm nach innen ragen.
+2. Halte die Gleitflächen frei von Klebeband.
+3. Schiebe beide Teile bis zu den Marken und zurück. Sie dürfen weder kippen noch haken.
+
+## 47 / 53
+
+![47](guide/47.webp)
 
 1. Schalte mit einem Erwachsenen aus und drehe alle vier leeren Ösen von Hand.
 2. Verbinde den mittleren Motor über 35 cm mit B.
 3. Lege die Schlaufe hinter den Rahmen.
 
-## 46 / 51
+## 48 / 53
 
-![46](guide/46.webp)
+![48](guide/48.webp)
 
 1. Verbinde den großen Motor über 50 cm mit C.
 2. Lass außen am EV3 eine Schlaufe für den Schlitten.
 3. Prüfe bei ausgeschaltetem EV3, ob der Fuß des Trenners leicht gleitet.
 
-## 47 / 51
+## 49 / 53
 
-![47](guide/47.webp)
+![49](guide/49.webp)
 
 1. Verbinde den Abstandssensor über 35 cm mit 1.
 2. Richte ihn auf die Karte am Schlitten.
 3. Starte nur mit einem Erwachsenen. Der Trenner gleitet viel weiter als der Schlitten.
 
-## 48 / 51
-
-![48](guide/48.webp)
-
-1. Schalte aus. Der Schlitten muss 36 mm ohne Kabelzug frei gleiten.
-2. Zurück auf 280 mm. Lege je eine Null an die Öse und an die Zielkarte.
-3. Drücke die Mitteltaste bei 36 mm Schlittenweg samt Vordrehen.
-
-## 49 / 51
-
-![49](guide/49.webp)
-
-1. Schalte aus. Knote je eine Farbe mit zwei halben Schlägen an jede Rahmenöse (50).
-2. Führe jedes Ende durch das markierte runde Loch.
-3. Ziehe alle drei durch die Schlittenöse, bis sie gerade straff sind.
-
-## 50 / 51
+## 50 / 53
 
 ![50](guide/50.webp)
 
-1. Strom aus. Wie in 49 knoten, 8 mm frei lassen. Zugprobe.
-2. Trenner 18 mm vor die Öse. Hände weg.
-3. Lade turns.py unten unter Modelldateien herunter. Wähle in Brick Studio „Code öffnen“. Siehe Projekte.
+1. Schalte aus. Der Schlitten muss 48 mm ohne Kabelzug frei gleiten.
+2. Zurück auf 340 mm. Lege je eine Null an die Öse und an die Zielkarte.
+3. Drücke die Mitteltaste bei 48 mm Schlittenweg samt Vordrehen.
 
-## 51 / 51
+## 51 / 53
 
 ![51](guide/51.webp)
+
+1. Schalte aus. Knote je eine Farbe mit zwei halben Schlägen an jede Rahmenöse (52).
+2. Führe jedes Ende durch das markierte runde Loch.
+3. Ziehe alle drei durch die Schlittenöse, bis sie gerade straff sind.
+
+## 52 / 53
+
+![52](guide/52.webp)
+
+1. Strom aus. Wie in 51 knoten, 8 mm frei lassen. Zugprobe.
+2. Trenner 68 mm vor die Öse. Hände weg.
+3. Lade turns.py unten unter Modelldateien herunter. Wähle in Brick Studio „Code öffnen“. Siehe Projekte.
+
+## 53 / 53
+
+![53](guide/53.webp)
 
 1. Schalte den EV3 aus, sobald beide Motoren stehen.
 2. Umwickle jedes Ende zweimal. Knote rechts über links, dann links über rechts.
@@ -491,7 +509,7 @@ Lade turns.py unten unter Modelldateien herunter. Wähle in Brick Studio „Code
 
 Starte auf dem EV3. Drücke kurz rechts. Die drei Ösen drehen sich 16 Mal, die einzelne dann 12 Mal.
 
-Stoppe, wenn der Trenner klemmt. Schalte aus und binde wie in 51 ab. Bleiben nach dem Lösen mindestens 200 mm verdrillt? Setze zurück und wiederhole mit neuem Garn.
+Stoppe, wenn der Trenner klemmt. Schalte aus und binde wie in 53 ab. Bleiben nach dem Lösen mindestens 200 mm verdrillt? Setze zurück und wiederhole mit neuem Garn.
 
 ### Nach Weg anhalten
 
@@ -505,15 +523,15 @@ Ziehe jeweils den Wert nach 20 Drehungen vom Endwert ab. Antworte innerhalb von 
 
 Lade compare.py unten unter Modelldateien herunter. Wähle in Brick Studio „Code öffnen“.
 
-Drücke links für 12 und 8 Drehungen. Starte mit frischen Fäden neu und drücke rechts für 20 und 16.
+Drücke links für 14 und 10 Drehungen. Starte mit frischen Fäden neu und drücke rechts für 20 und 16.
 
 Welche Probe ist kürzer? Kringelt sich eine beim Loslassen?
 
 | Garnstärke | Länge | Schlittenumdrehungen | Seillänge |
 |---|---|---|---|
-| 2 mm | 280 mm | 8 | ≈ 274 mm |
-| 2 mm | 280 mm | 12 | ≈ 266 mm |
-| 2 mm | 280 mm | 16 | ≈ 255 mm |
+| 2 mm | 340 mm | 10 | ≈ 332 mm |
+| 2 mm | 340 mm | 12 | ≈ 329 mm |
+| 2 mm | 340 mm | 16 | ≈ 320 mm |
 
 Rechenwerte. Miss zwischen den Knoten.
 

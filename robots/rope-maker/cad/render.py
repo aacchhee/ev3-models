@@ -62,8 +62,10 @@ for n,f in enumerate(frames,1):
         if kind!='base':
             sled+=dressing()[-1:]
         image=platform(sled,kind)
-        if kind=='lane':
-            image=v.stack(image,tracks())
+    elif kind=='channel':
+        image=tracks(False)
+    elif kind=='lips':
+        image=tracks()
     elif kind in ('card','table'):
         image=layout([parts[k] for k in step['draw']]+surfaces(False,False)+dressing()[-1:],kind)
     elif kind=='tie-off':

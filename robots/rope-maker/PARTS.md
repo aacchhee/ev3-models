@@ -44,13 +44,13 @@
 
 **B + 1** 2 × 35 cm **C** 1 × 50 cm
 
-3 soft cotton strands, each 380 mm long and about 2 mm thick, in different colours. A 300 mm ruler, an 80 × 60 mm card and 15 mm wide masking tape. Use two extra 100 mm pieces of cotton to bind the ends. Thin double-sided tape, smooth card 130 × 100 × 1 mm and 60 × 44 mm thin card. Two smooth strips 150 × 10 × 3 mm and two paper millimetre scales.
+3 soft cotton strands, each 480 mm long and about 2 mm thick, in different colours. A 500 mm ruler, an 80 × 60 mm card and 15 mm wide masking tape. Use two extra 100 mm pieces of cotton to bind the ends. Thin double-sided tape, smooth card 130 × 100 × 1 mm and 60 × 44 mm thin card. Two smooth strips of each length, 160 and 270 mm. Make them 10 mm wide and 2 mm thick. Cut four card lids to match, 13 mm wide and 0.5 mm thick. Add two paper millimetre scales.
 
-3 myke bomullstråder i ulike farger, hver 380 mm lang og ca. 2 mm tykk. Linjal på 300 mm, kort på 80 × 60 mm og 15 mm bred maskeringsteip. Bruk to ekstra bomullstråder på 100 mm til å binde endene. Tynn dobbeltsidig teip, glatt kort 130 × 100 × 1 mm og tynt kort 60 × 44 mm. To glatte lister 150 × 10 × 3 mm og to millimeterskalaer av papir.
+3 myke bomullstråder i ulike farger, hver 480 mm lang og ca. 2 mm tykk. Linjal på 500 mm, kort på 80 × 60 mm og 15 mm bred maskeringsteip. Bruk to ekstra bomullstråder på 100 mm til å binde endene. Tynn dobbeltsidig teip, glatt kort 130 × 100 × 1 mm og tynt kort 60 × 44 mm. To glatte lister av hver lengde, 160 og 270 mm. De skal være 10 mm brede og 2 mm tykke. Klipp fire like lange lokk av kartong, 13 mm brede og 0,5 mm tykke. To millimeterskalaer av papir.
 
-3 мягкие хлопковые нити разных цветов длиной 380 мм и толщиной около 2 мм. Линейка 300 мм, карточка 80 × 60 мм и малярная лента шириной 15 мм. Для перевязки возьмите две хлопковые нити по 100 мм. Тонкая двусторонняя лента, гладкий картон 130 × 100 × 1 мм и тонкая карточка 60 × 44 мм. Две гладкие планки 150 × 10 × 3 мм и две бумажные миллиметровые шкалы.
+3 мягкие хлопковые нити разных цветов длиной 480 мм и толщиной около 2 мм. Линейка 500 мм, карточка 80 × 60 мм и малярная лента шириной 15 мм. Для перевязки возьмите две хлопковые нити по 100 мм. Тонкая двусторонняя лента, гладкий картон 130 × 100 × 1 мм и тонкая карточка 60 × 44 мм. По две гладкие планки длиной 160 и 270 мм. Ширина 10 мм, толщина 2 мм. Вырежьте четыре картонные крышки той же длины, шириной 13 мм и толщиной 0,5 мм. Две бумажные миллиметровые шкалы.
 
-3 weiche Baumwollfäden in verschiedenen Farben, je 380 mm lang und etwa 2 mm dick. Lineal mit 300 mm, Karte 80 × 60 mm und 15 mm breites Malerkrepp. Nimm zwei weitere Baumwollfäden von je 100 mm zum Abbinden. Dünnes Doppelklebeband, glatte Pappe 130 × 100 × 1 mm und dünne Karte 60 × 44 mm. Zwei glatte Leisten 150 × 10 × 3 mm und zwei Millimeterskalen aus Papier.
+3 weiche Baumwollfäden in verschiedenen Farben, je 480 mm lang und etwa 2 mm dick. Lineal mit 500 mm, Karte 80 × 60 mm und 15 mm breites Malerkrepp. Nimm zwei weitere Baumwollfäden von je 100 mm zum Abbinden. Dünnes Doppelklebeband, glatte Pappe 130 × 100 × 1 mm und dünne Karte 60 × 44 mm. Je zwei glatte Leisten von 160 und 270 mm Länge, 10 mm breit und 2 mm dick. Schneide vier gleich lange Deckstreifen aus Karton zu, 13 mm breit und 0,5 mm dick. Zwei Millimeterskalen aus Papier.
 
 Use a camera for travel.py. Set it up before threading.
 
