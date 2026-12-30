@@ -119,5 +119,5 @@ class CatalogDirection(TestCase):
                         left, right = profile.get("drive", "BC")
                         self.assertTrue(any(all(f"{left}, {right}" in text and "↑−" in text for text in note)
                                             for note in notes[alias]))
-        self.assertEqual(turned, {"bobb3e", "dinor3x", "droidbot-model-c", "ev3d4", "ev3meg", "kraz3", "rac3r",
+        self.assertEqual(turned, {"bobb3e", "chebyshev-wheelchair", "dinor3x", "droidbot-model-c", "ev3d4", "ev3meg", "kraz3", "rac3r",
                                   "robodoz3r", "upright-rover-core", "wytch3"})

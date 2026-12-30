@@ -6,6 +6,8 @@
 |---|---|---|
 | [BALANC3R](../../robots/balanc3r) | [Laurens Valk](https://robotsquare.com/2014/06/23/tutorial-building-balanc3r/) · [YouTube](https://www.youtube.com/watch?v=P6b60zf1g18) | `balanc3r`, `balanc3r-remote` |
 | [BOBB3E](../../robots/bobb3e) | [Kenneth R. Madsen](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf) · [YouTube](https://www.youtube.com/watch?v=DZeCm7LZRc4) | `bobb3e` |
+| [Chebyshev Walker](../../robots/chebyshev-walker) | [Brick Studio](https://en.tcheb.ru/plantigrade-machine/) | `chebyshev-walker` |
+| [Chebyshev Wheelchair](../../robots/chebyshev-wheelchair) | [Brick Studio](https://en.tcheb.ru/wheelchair/) | `chebyshev-wheelchair` |
 | [Color Sorter](../../robots/color-sorter) | [LEGO](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us) · [YouTube](https://www.youtube.com/watch?v=PQcxRmU_dY8) | `color-sorter` |
 | [Compact Bot](../../robots/compact-bot) | [Brian Wheeler](https://ev3lessons.com/RobotDesigns/instructions/compact-bot_ball-caster.lxf) | `compact-bot` |
 | [COR3](../../robots/cor3) | [Michael Buss Andersen](https://ev3lessons.com/RobotDesigns/instructions/COR3.pdf) · [YouTube](https://www.youtube.com/watch?v=WeGljInfG8w) | `cor3` |
@@ -46,6 +48,7 @@
 | [NXT Driving Base](../../robots/nxt-driving-base) | [Muhannad Al-Khodari](https://ev3lessons.com/RobotDesigns/instructions/NXTBase.pdf) | `nxt-driving-base` |
 | [NXT Rov3r](../../robots/nxt-rov3r) | [Ahmad Sahar](https://ev3lessons.com/RobotDesigns/instructions/NXTRov3r.pdf) | `nxt-rov3r` |
 | [NXTBot](../../robots/nxtbot) | [Tim, Team Cassapeia](https://ev3lessons.com/RobotDesigns/instructions/NXTBot.lxf) | `nxtbot` |
+| [One-motor Rover](../../robots/one-motor-rover) | [Brick Studio](https://rebrickable.com/mocs/MOC-35999/Will_Heredia/single-motor-line-follower-with-ev3/) | `one-motor-rover` |
 | [Passive Scoop](../../robots/passive-scoop) | Brick Studio · [Fllcasts](https://www.fllcasts.com/materials/363-simple-catch-bot-lego-mindstorms-robot-for-catching-objects) | `passive-scoop` |
 | [PLOTT3R](../../robots/plott3r) | [Ralph Hempel](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf) · [YouTube](https://www.youtube.com/watch?v=ixobQ1VvOUk) | `plott3r` |
 | [Porter Robot](../../robots/porter) | [Young-jun Yi](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf) | `porter` |
@@ -59,6 +62,7 @@
 | [Robot Arm H25](../../robots/robot-arm) | [LEGO](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us) · [YouTube](https://www.youtube.com/watch?v=derDp3yYQyI) | `robot-arm` |
 | [Robot Educator](../../robots/driving-base) | [LEGO](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc8481dd2666822ff/5f8801e3f4f4cf0fa39d2fef/ev3-rem-driving-base.pdf?locale=en-us) · [YouTube](https://www.youtube.com/watch?v=V-G9_qiH7Qc) | `driving-base` |
 | [Roost3r](../../robots/roost3r) | [Ahmad Sahar](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf) | `roost3r` |
+| [Rope Maker](../../robots/rope-maker) | [Brick Studio](https://ropesandpoles.blogspot.com/2016/12/lego-machines-to-make-rope.html) | `rope-maker` |
 | [Rudolph the Reindeer](../../robots/ev3ram-rudolph) | [EV3 Robots and More](https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-rudolpf-the-rendeer/) | `ev3ram-rudolph` |
 | [SamBot](../../robots/sambot) | [Anderson Harayashiki Moreira](https://ev3lessons.com/RobotDesigns/instructions/SamBot.pdf) | `sambot` |
 | [Seesaw](../../robots/seesaw) | [Young-jun Yi](https://ev3lessons.com/RobotDesigns/instructions/Seesaw.pdf) | `seesaw` |

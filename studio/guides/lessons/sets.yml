@@ -75,7 +75,10 @@ desert-walker: core
 ev3ram-never-ending-game: home
 ev3ram-never-ending-game-core: core
 ev3ram-radar: core
+chebyshev-walker: two
 low-tower-crane: core
+chebyshev-wheelchair: core
 six-foot-crawler: core
+spirograph: core
 three-axis-grabber: two
 trunk-lifter: core

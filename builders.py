@@ -376,11 +376,55 @@ class Ev3RamNeverEndingGameCore(Mechanism):
         self.led("off")
 
 
+WALKER_PORTS = {"crank": "B", "gyro": "1", "eyes": "2", "halt": "3"}
+
+
+class ChebyshevWalker(Mechanism):
+    """Move the suspended linkage slowly with the feet clear."""
+
+    @command
+    def test_crank(self):
+        self.motor(WALKER_PORTS["crank"], seconds=0.25, speed=6)
+
+
+CHAIR_PORTS = {"left_motor": "C", "right_motor": "B", "eyes": "2"}
+
+
+class ChebyshevWheelchair(Robot):
+    """The two motor shafts rotate opposite to the wheels."""
+
+    ratio = -1
+
+    def __init__(self):
+        super().__init__(CHAIR_PORTS["left_motor"] + CHAIR_PORTS["right_motor"])
+
+    @command
+    def test_hands(self):
+        self._drive_wheels(seconds=0.25, speed=6)
+
+
+SPIRO_PORTS = {"left_crank": "A", "right_crank": "D", "table": "C"}
+
+
+class Spirograph(Mechanism):
+    """Turn the bare table a short way before adding the pen."""
+
+    @command
+    def try_table(self):
+        self.motor(SPIRO_PORTS["table"], degrees=60, speed=8)
+
+
 BUILDERS = {
     "ev3ram-radar": Model(45544, "Radar System", Ev3RamRadar, "ev3ram-radar",
                           {"A": "large", "1": "color", "2": "touch", "4": "ultrasonic"}, roles=RADAR_PORTS),
     "ev3ram-never-ending-game-core": Model(45544, "Never Ending Game · Core", Ev3RamNeverEndingGameCore, "ev3ram-never-ending-game-core", {"A": "medium", "1": "touch"}),
     "ev3ram-never-ending-game": Model(31313, "Never Ending Game", Ev3RamNeverEndingGame, "ev3ram-never-ending-game", {"A": "medium", "1": "touch"}),
+    "chebyshev-walker": Model("2 × 45544", "Chebyshev Walker", ChebyshevWalker, "chebyshev-walker",
+                              {"B": "large", "1": "gyro", "2": "ultrasonic", "3": "touch"}, roles=WALKER_PORTS),
+    "chebyshev-wheelchair": Model(45544, "Chebyshev Wheelchair", ChebyshevWheelchair, "chebyshev-wheelchair",
+                              {"B": "large", "C": "large", "2": "ultrasonic"}, roles=CHAIR_PORTS),
+    "spirograph": Model(45544, "Spirograph", Spirograph, "spirograph",
+                        {"A": "large", "D": "large", "C": "medium"}, roles=SPIRO_PORTS),
     "ev3ram-candy-machine": Model(31313, "EV3 Candy Machine", CandyMachine,
                                   "ev3ram-candy-machine", {"D": "large", "1": "touch", "4": "color"},
                                   roles=CANDY_PORTS),

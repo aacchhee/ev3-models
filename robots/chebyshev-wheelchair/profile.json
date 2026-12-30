@@ -1,0 +1,26 @@
+{
+  "id": "chebyshev-wheelchair",
+  "group": "Brick Studio",
+  "author": "Brick Studio",
+  "url": "https://en.tcheb.ru/wheelchair/",
+  "kind": "ownModel",
+  "profiles": [
+    {
+      "id": "chebyshev-wheelchair",
+      "name": "Chebyshev Wheelchair",
+      "kit": 45544,
+      "lesson": "chebyshev-wheelchair",
+      "ports": {
+        "B": "large",
+        "C": "large",
+        "2": "ultrasonic"
+      },
+      "optional": "",
+      "drive": [
+        "C",
+        "B"
+      ],
+      "front": "minus"
+    }
+  ]
+}

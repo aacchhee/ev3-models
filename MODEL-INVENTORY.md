@@ -10,6 +10,8 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Bevel-wing Bird](robots/bevel-wing-bird) | Work in progress | [LDraw](cad/animals/geometry/models/fll-646/model.ldr) |
 | [BOBB3E](robots/bobb3e) | Illustrated | [LDraw](cad/bonus/geometry/models/bobb3e/model.ldr) |
 | [Braill3 Mk2](robots/jander-braill3-mk2) | Candidate | [LDraw](cad/licensed/geometry/models/jander-braill3-mk2/model.ldr) |
+| [Chebyshev Walker](robots/chebyshev-walker) | Illustrated | [LDraw](robots/chebyshev-walker/cad/model.ldr) |
+| [Chebyshev Wheelchair](robots/chebyshev-wheelchair) | Illustrated | [LDraw](robots/chebyshev-wheelchair/cad/model.ldr) |
 | [Color Sorter](robots/color-sorter) | Illustrated | [LDraw](cad/rovers/geometry/models/color-sorter/model.ldr) |
 | [Compact Bot](robots/compact-bot) | Illustrated | [LDraw](cad/lessons/geometry/models/compact-bot/model.ldr) |
 | [Compact Maze Rover](robots/compact-maze-rover) | Work in progress | [LDraw](cad/vehicles/geometry/models/fll-393/model.ldr) |
@@ -62,6 +64,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [NXT Driving Base](robots/nxt-driving-base) | Illustrated | [LDraw](cad/lessons/geometry/models/nxt-driving-base/model.ldr) |
 | [NXT Rov3r](robots/nxt-rov3r) | Illustrated | [LDraw](cad/classroom/geometry/models/nxt-rov3r/model.ldr) |
 | [NXTBot](robots/nxtbot) | Illustrated | [LDraw](cad/lessons/geometry/models/nxtbot/model.ldr) |
+| [One-motor Rover](robots/one-motor-rover) | Illustrated | [LDraw](robots/one-motor-rover/cad/model.ldr) |
 | [Open Axle](robots/open-axle) | Work in progress | [LDraw](cad/chassis/geometry/models/fll-383/model.ldr) |
 | [Open Bed](robots/open-bed) | Work in progress | [LDraw](cad/chassis/geometry/models/fll-430/model.ldr) |
 | [Open Differential](robots/open-differential) | Work in progress | [LDraw](cad/chassis/geometry/models/fll-405/model.ldr) |
@@ -86,6 +89,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Rocking Gorilla](robots/rocking-gorilla) | Work in progress | [LDraw](cad/animals/geometry/models/fll-647/model.ldr) |
 | [Rocking Ice Bird](robots/rocking-ice-bird) | Work in progress | [LDraw](cad/animals/geometry/models/fll-373/model.ldr) |
 | [Roost3r](robots/roost3r) | Illustrated | [LDraw](cad/classroom/geometry/models/roost3r/model.ldr) |
+| [Rope Maker](robots/rope-maker) | Illustrated | [LDraw](robots/rope-maker/cad/model.ldr) |
 | [Rudolph the Reindeer](robots/ev3ram-rudolph) | Illustrated | [LDraw](cad/licensed/geometry/models/ev3ram-rudolph/model.ldr) |
 | [SamBot](robots/sambot) | Illustrated | [LDraw](cad/lessons/geometry/models/sambot/model.ldr) |
 | [Sample Lab](robots/sample-lab) | Work in progress | [LDraw](cad/machines/geometry/models/fll-748/model.ldr) |
@@ -98,6 +102,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Six-foot Crawler](robots/six-foot-crawler) | Illustrated | [LDraw](cad/animals/geometry/models/fll-372/model.ldr) |
 | [Snow Scout](robots/snow-scout) | Work in progress | [LDraw](cad/animals/geometry/models/fll-431/model.ldr) |
 | [SPIK3R](robots/spik3r) | Illustrated | [LDraw](cad/bonus/geometry/models/spik3r/model.ldr) |
+| [Spirograph](robots/spirograph) | Illustrated | [LDraw](robots/spirograph/cad/model.ldr) |
 | [Three Arm](robots/three-arm) | Work in progress | [LDraw](cad/chassis/geometry/models/fll-625/model.ldr) |
 | [Three-axis Grabber](robots/three-axis-grabber) | Illustrated | [LDraw](cad/animals/geometry/models/fll-715/model.ldr) |
 | [Three-finger Collector](robots/three-finger-collector) | Work in progress | [LDraw](cad/vehicles/geometry/models/fll-429/model.ldr) |

@@ -1,10 +1,29 @@
 """A finite offline challenge for each additional build."""
 
 from builders import (
+    ChebyshevWalker,
+    ChebyshevWheelchair,
+    Spirograph,
     CandyMachine, CardDispenser, CardShuffler, ClockTwo, DroidBotModelC, EggDecorator,
     EggDecoratorCore, Ev3RamNeverEndingGame, Ev3RamNeverEndingGameCore, Ev3RamRadar, FormulaEV3,
     LavaR3x, Rudolph, Sk3tchBot, Snatch3r)
 from robot import brick_lesson
+
+
+@brick_lesson(robot=ChebyshevWalker)
+def check_crank(r):
+    if r.button(3):
+        r.test_crank()
+
+
+@brick_lesson(robot=ChebyshevWheelchair)
+def check_hands(r):
+    r.test_hands()
+
+
+@brick_lesson(robot=Spirograph)
+def check_table_turn(r):
+    r.try_table()
 
 
 @brick_lesson(robot=CandyMachine)
@@ -184,6 +203,12 @@ def cases(demo):
     yield "ev3ram-rudolph", demo(nod, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-rudolpf-the-rendeer/",
                                  "Tilt the antlers and return to the starting angle", buttons=(2,))
     book = "https://robotsquare.com/books/ev3discovery/"
+    yield "chebyshev-walker", demo(check_crank, "https://en.tcheb.ru/plantigrade-machine/",
+                                  "Check the crank with the feet clear", buttons=(3,))
+    yield "chebyshev-wheelchair", demo(check_hands, "https://en.tcheb.ru/wheelchair/",
+                                  "Hold the wheels clear for the hand test")
+    yield "spirograph", demo(check_table_turn, "https://www.bartneck.de/2017/07/18/easy-lego-mindstorms-spirograph/",
+                                  "Remove the pen before the table test")
     yield "ev3ram-candy-machine", demo(
         candy, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-sweet-machine/",
         "One empty stroke after a new press", {1: (16, (0, 0, 0, 100, 100, 100)), 4: (29, (40,) * 7)},
