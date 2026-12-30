@@ -291,25 +291,75 @@ class TripleTorque(Robot):
             Test(REFLECTION, self._sensor_port("reflection", pin, None) - 1, ">=", level)
             for pin in (self.wiring.left_edge, self.wiring.right_edge)))
 
-    @brick_method
+    @brick_method(max_iterations=39)
     def mission(self):
-        # Brake between short moves, sampling both edges before each restart.
-        for _ in range(9):
-            left = self.left_border_light()
-            right = self.right_border_light()
-            mm = self.front_distance_mm()
-            self.log(left, right, mm)
-            if max(left, right) >= 60:
-                self.show("Edge")
-                break
-            if mm == 2550:
-                self.show("No echo")
-                break
-            if mm <= 200:
-                if self.button(2):
-                    self.try_flipper()
-                break
-            self.advance_step()
+        # Arm from the centre button only. Allow time to take hands away.
+        running = 0
+        ticks = 0
+        while running == 0 and ticks < 25:
+            ticks += 1
+            if self.button(2):
+                running = 1
+                self.wait(1)
+            else:
+                self.wait(0.2)
+        last = 0
+        steps = 0
+        while running == 1 and steps < 38:
+            steps += 1
+            self.wait(0.1)
+            # Read the floor first. A bad echo must never suppress escape.
+            if self.left_border_light() >= 60 or self.right_border_light() >= 60:
+                running = 2
+            else:
+                mm = self.front_distance_mm()
+                if mm < 44 or mm >= 2550:
+                    running = 0
+                elif mm > 240 or (last == 0 and mm < 90):
+                    running = 0
+                elif last > 0 and (mm >= last or last - mm > 17):
+                    # Lost target, frozen reading, slip or obstruction.
+                    running = 0
+                elif mm > 67:
+                    last = mm
+                    self.close_gap()
+                elif mm > 51:
+                    last = mm
+                    self.creep()
+                else:
+                    # Confirm the overlap with the wheels stopped.
+                    self.wait(0.1)
+                    if self.left_border_light() >= 60 or self.right_border_light() >= 60:
+                        running = 2
+                    else:
+                        check = self.front_distance_mm()
+                        if check >= 44 and check <= 51 and abs(mm - check) <= 2:
+                            running = 3
+                        else:
+                            running = 0
+        if running == 3:
+            self.motor("A", degrees=5, speed=15)
+            if self.left_border_light() >= 60 or self.right_border_light() >= 60:
+                self.motor("A", degrees=5, speed=-15)
+            else:
+                self.motor("A", degrees=5, speed=15)
+                self.wait(0.15)
+                self.motor("A", degrees=10, speed=-15)
+        # Lower before reversing, even if the border appears.
+        if running == 2 or running == 3:
+            self.retreat()
+
+    @command
+    def close_gap(self):
+        self._drive_wheels(degrees=60, speed=15)
+
+    @command
+    def creep(self):
+        self._drive_wheels(degrees=24, speed=12)
+
+    @command
+    def retreat(self):
+        self._drive_wheels(degrees=252, speed=-12)
 
     @command
     def advance_step(self):
