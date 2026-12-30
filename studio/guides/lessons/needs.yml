@@ -471,9 +471,11 @@ droidbot-model-c:
 ev3ram-candy-machine:
   base:
     - ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
+  materials:
+    - ["Three soft wrapped sweets, ruler, protractor, marker and tape.", "Tre myke, innpakkede godteribiter, linjal, gradskive, tusj og teip.", "Три мягкие конфеты в обёртке, линейка, транспортир, маркер и скотч.", "Drei weiche verpackte Bonbons, Lineal, Winkelmesser, Stift und Klebeband."]
+    - ["Stiff card 72 × 50 × 4 mm, a smooth stiff strip 300 × 96 × 1–2 mm, two supports and a tray. See step 170.", "Stiv kartong 72 × 50 × 4 mm, en glatt, stiv stripe 300 × 96 × 1–2 mm, to støtter og en skål. Se trinn 170.", "Плотный картон 72 × 50 × 4 мм, гладкая жёсткая полоска 300 × 96 × 1–2 мм, две подставки и лоток. См. шаг 170.", "Fester Karton 72 × 50 × 4 mm, ein glatter steifer Streifen 300 × 96 × 1–2 mm, zwei Stützen und eine Schale. Siehe Schritt 170."]
   details:
     - ["Two 25 cm cables and one 35 cm cable. The colours show the paths of the black cables.", "To kabler på 25 cm og én på 35 cm. Fargene viser hvor de svarte kablene går.", "Два кабеля по 25 см и один на 35 см. Цвета показывают путь чёрных кабелей.", "Zwei Kabel mit 25 cm und eines mit 35 cm. Die Farben zeigen den Verlauf der schwarzen Kabel."]
-    - ["The model alone cannot tell us which sweets or coins will work. Try the touch sensor with the machine empty first.", "Modellen alene viser ikke hvilke søtsaker og mynter som virker. Prøv trykksensoren med tom automat først.", "По одной модели нельзя определить, какие конфеты и монеты подойдут. Сначала нажмите датчик касания на пустом автомате.", "Welche Süßigkeiten und Münzen funktionieren, lässt sich am Modell allein nicht bestimmen. Probiere zuerst den Berührungssensor am leeren Automaten aus."]
 ev3ram-card-dispenser:
   base:
     - ["Home Set 31313", "Hjemmesett 31313", "Домашний набор 31313", "Heimset 31313"]
