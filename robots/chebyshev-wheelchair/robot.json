@@ -1,0 +1,6 @@
+{
+  "name": "Chebyshev Wheelchair",
+  "api": ["chebyshev-wheelchair"],
+  "guide": "illustrated",
+  "model": "robots/chebyshev-wheelchair/cad/model.ldr"
+}
