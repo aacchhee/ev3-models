@@ -1547,10 +1547,10 @@
   },
   {
    "text": [
-    "Route the cable on your right up the back to B.\nIt comes from the robot’s left motor.\nCross it above the cable to C.",
-    "Før kabelen til høyre for deg opp langs baksiden til B.\nDen kommer fra robotens venstre motor.\nLegg den over kabelen til C der de krysser hverandre.",
-    "Протяните провод справа от вас по спине робота вверх к B.\nОн идёт от левого мотора робота.\nТам, где провода пересекаются, проложите его поверх провода C.",
-    "Führe das Kabel rechts von dir hinten hoch zu B.\nEs kommt vom linken Motor des Roboters.\nLege es an der Kreuzung über das Kabel zu C."
+    "Route the cable on your right up the back to B.\nIt comes from the robot’s left motor.\nAt the crossing, pass B between the EV3 and cable C.",
+    "Før kabelen til høyre for deg opp langs baksiden til B.\nDen kommer fra robotens venstre motor.\nLegg B mellom EV3-klossen og kabel C der kablene krysser hverandre.",
+    "Протяните провод справа от вас по спине робота вверх к B.\nОн идёт от левого мотора робота.\nВ месте пересечения проложите провод B между блоком EV3 и проводом C.",
+    "Führe das Kabel rechts von dir hinten hoch zu B.\nEs kommt vom linken Motor des Roboters.\nFühre B an der Kreuzung zwischen dem EV3 und Kabel C hindurch."
    ],
    "parts": "",
    "page": 51
@@ -3442,10 +3442,10 @@
   },
   {
    "text": [
-    "Push a 3L axle into the hole just above the centre of the gear.\nLeave two hole widths sticking out towards you, away from the black support beam.\nThe other end is flush with the gear.",
-    "Skyv en 3L-aksling inn i hullet rett over midten av tannhjulet.\nLa to hullbredder stikke ut mot deg, bort fra den svarte støttebjelken.\nDen andre enden skal flukte med tannhjulet.",
-    "Вставьте ось 3L в отверстие прямо над центром шестерни.\nОставьте два деления со своей стороны, напротив чёрной опорной балки.\nДругой конец должен быть вровень с шестернёй.",
-    "Schiebe eine 3L-Achse in das Loch direkt über der Zahnradmitte.\nLass zwei Lochbreiten zu dir hin herausragen, weg vom schwarzen Stützbalken.\nDas andere Ende schließt bündig mit dem Zahnrad ab."
+    "Push a 3L axle into the hole just above the centre of the gear.\nLeave two hole widths sticking out towards you, away from the black support beam.\nThe axle is loose until step 346, so hold the far end flush with the gear from behind.",
+    "Skyv en 3L-aksling inn i hullet rett over midten av tannhjulet.\nLa to hullbredder stikke ut mot deg, bort fra den svarte støttebjelken.\nAkslingen sitter løst frem til trinn 346, så hold den bakfra i flukt med tannhjulet.",
+    "Вставьте ось 3L в отверстие прямо над центром шестерни.\nОставьте два деления со своей стороны, напротив чёрной опорной балки.\nДо шага 346 ось держится свободно, поэтому придерживайте её сзади вровень с шестернёй.",
+    "Schiebe eine 3L-Achse in das Loch direkt über der Zahnradmitte.\nLass zwei Lochbreiten zu dir hin herausragen, weg vom schwarzen Stützbalken.\nDie Achse bleibt bis Schritt 346 lose. Halte sie von hinten bündig mit dem Zahnrad."
    ],
    "parts": "4519-71:1",
    "page": 108,

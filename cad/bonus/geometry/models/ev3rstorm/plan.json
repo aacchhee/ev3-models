@@ -11704,22 +11704,22 @@
     [
      "Route the cable on your right up the back to B.",
      "It comes from the robot’s left motor.",
-     "Cross it above the cable to C."
+     "At the crossing, pass B between the EV3 and cable C."
     ],
     [
      "Før kabelen til høyre for deg opp langs baksiden til B.",
      "Den kommer fra robotens venstre motor.",
-     "Legg den over kabelen til C der de krysser hverandre."
+     "Legg B mellom EV3-klossen og kabel C der kablene krysser hverandre."
     ],
     [
      "Протяните провод справа от вас по спине робота вверх к B.",
      "Он идёт от левого мотора робота.",
-     "Там, где провода пересекаются, проложите его поверх провода C."
+     "В месте пересечения проложите провод B между блоком EV3 и проводом C."
     ],
     [
      "Führe das Kabel rechts von dir hinten hoch zu B.",
      "Es kommt vom linken Motor des Roboters.",
-     "Lege es an der Kreuzung über das Kabel zu C."
+     "Führe B an der Kreuzung zwischen dem EV3 und Kabel C hindurch."
     ]
    ],
    "eye": [
@@ -32090,22 +32090,22 @@
     [
      "Push a 3L axle into the hole just above the centre of the gear.",
      "Leave two hole widths sticking out towards you, away from the black support beam.",
-     "The other end is flush with the gear."
+     "The axle is loose until step 346, so hold the far end flush with the gear from behind."
     ],
     [
      "Skyv en 3L-aksling inn i hullet rett over midten av tannhjulet.",
      "La to hullbredder stikke ut mot deg, bort fra den svarte støttebjelken.",
-     "Den andre enden skal flukte med tannhjulet."
+     "Akslingen sitter løst frem til trinn 346, så hold den bakfra i flukt med tannhjulet."
     ],
     [
      "Вставьте ось 3L в отверстие прямо над центром шестерни.",
      "Оставьте два деления со своей стороны, напротив чёрной опорной балки.",
-     "Другой конец должен быть вровень с шестернёй."
+     "До шага 346 ось держится свободно, поэтому придерживайте её сзади вровень с шестернёй."
     ],
     [
      "Schiebe eine 3L-Achse in das Loch direkt über der Zahnradmitte.",
      "Lass zwei Lochbreiten zu dir hin herausragen, weg vom schwarzen Stützbalken.",
-     "Das andere Ende schließt bündig mit dem Zahnrad ab."
+     "Die Achse bleibt bis Schritt 346 lose. Halte sie von hinten bündig mit dem Zahnrad."
     ]
    ],
    "eye": [
