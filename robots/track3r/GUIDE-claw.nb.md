@@ -257,6 +257,7 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156), også kalt IR-sender
 *Bygg denne delen for seg. Grønn ramme: samme trinn sett forfra.*
 
 1. Skyv felgen på fra siden med kortbjelken, med eikene mot deg.
+2. Stopp ved kortbjelken. Felgen må kunne dreie fritt.
 
 ![Trinn 20](../../studio/guides/lessons/cad-tracked/track3r-step-20.png)
 
@@ -471,6 +472,7 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156), også kalt IR-sender
 *Bygg denne delen for seg. Grønn ramme: samme trinn sett forfra.*
 
 1. Skyv felgen på fra siden med kortbjelken, med eikene mot deg.
+2. Stopp ved kortbjelken. Felgen må kunne dreie fritt.
 
 ![Trinn 40](../../studio/guides/lessons/cad-tracked/track3r-step-40.png)
 
@@ -1549,7 +1551,8 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156), også kalt IR-sender
 
 *Bygg denne delen for seg. Grønn ramme: samme trinn sett nedenfra.*
 
-1. Trykk en gul halvbøssing på hver tapp forfra.
+1. Skyv en gul halvbøssing forfra inn til det fremre grå hjulet på hver kryssende.
+2. La en halv knott stikke ut på hver side.
 
 ![Trinn 140](../../studio/guides/lessons/cad-tracked/track3r-step-172.png)
 
@@ -1559,7 +1562,7 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156), også kalt IR-sender
 
 *Bygg denne delen for seg. Grønn ramme: samme trinn sett bakfra.*
 
-1. Trykk en gul halvbøssing på hver tapp forfra.
+1. Skyv en gul halvbøssing til inn på hver ende forfra til den møter den første.
 
 ![Trinn 141](../../studio/guides/lessons/cad-tracked/track3r-step-173.png)
 

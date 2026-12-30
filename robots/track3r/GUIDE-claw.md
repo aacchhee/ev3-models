@@ -257,6 +257,7 @@ Remote control uses the infrared remote (72156), also called the beacon, from th
 *Build this part separately. Green frame: the same step seen from the front.*
 
 1. Slide the rim on from the short beam side, spokes towards you.
+2. Stop at the short beam. Leave the rim free to turn.
 
 ![Step 20](../../studio/guides/lessons/cad-tracked/track3r-step-20.png)
 
@@ -471,6 +472,7 @@ Remote control uses the infrared remote (72156), also called the beacon, from th
 *Build this part separately. Green frame: the same step seen from the front.*
 
 1. Slide the rim on from the short beam side, spokes towards you.
+2. Stop at the short beam. Leave the rim free to turn.
 
 ![Step 40](../../studio/guides/lessons/cad-tracked/track3r-step-40.png)
 
@@ -1549,7 +1551,8 @@ Remote control uses the infrared remote (72156), also called the beacon, from th
 
 *Build this part separately. Green frame: the same step seen from below.*
 
-1. Press a yellow half bush onto each pin from the front.
+1. From the front, slide a yellow half bush onto each cross end up to the front grey wheel.
+2. Leave half a stud showing on each end.
 
 ![Step 140](../../studio/guides/lessons/cad-tracked/track3r-step-172.png)
 
@@ -1559,7 +1562,7 @@ Remote control uses the infrared remote (72156), also called the beacon, from th
 
 *Build this part separately. Green frame: the same step seen from behind.*
 
-1. Press a yellow half bush onto each pin from the front.
+1. From the front, slide a second yellow half bush onto each end until it touches the first.
 
 ![Step 141](../../studio/guides/lessons/cad-tracked/track3r-step-173.png)
 

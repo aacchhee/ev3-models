@@ -600,18 +600,22 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 **EN**
 
 1. Slide the rim on from the short beam side, spokes towards you.
+2. Stop at the short beam. Leave the rim free to turn.
 
 **NB**
 
 1. Skyv felgen på fra siden med kortbjelken, med eikene mot deg.
+2. Stopp ved kortbjelken. Felgen må kunne dreie fritt.
 
 **RU**
 
 1. Наденьте обод со стороны короткой балки спицами к себе.
+2. Доведите обод до короткой балки. Он должен свободно вращаться.
 
 **DE**
 
 1. Schiebe die Felge vom kurzen Balken her mit den Speichen zu dir auf.
+2. Schiebe die Felge bis an den kurzen Balken. Sie muss sich frei drehen.
 
 ### 21 · LEGO p. 12
 
@@ -1148,18 +1152,22 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 **EN**
 
 1. Slide the rim on from the short beam side, spokes towards you.
+2. Stop at the short beam. Leave the rim free to turn.
 
 **NB**
 
 1. Skyv felgen på fra siden med kortbjelken, med eikene mot deg.
+2. Stopp ved kortbjelken. Felgen må kunne dreie fritt.
 
 **RU**
 
 1. Наденьте обод со стороны короткой балки спицами к себе.
+2. Доведите обод до короткой балки. Он должен свободно вращаться.
 
 **DE**
 
 1. Schiebe die Felge vom kurzen Balken her mit den Speichen zu dir auf.
+2. Schiebe die Felge bis an den kurzen Balken. Sie muss sich frei drehen.
 
 ### 41 · LEGO p. 12
 
@@ -4767,19 +4775,23 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 **EN**
 
-1. Press a yellow half bush onto each pin from the front.
+1. From the front, slide a yellow half bush onto each cross end up to the front grey wheel.
+2. Leave half a stud showing on each end.
 
 **NB**
 
-1. Trykk en gul halvbøssing på hver tapp forfra.
+1. Skyv en gul halvbøssing forfra inn til det fremre grå hjulet på hver kryssende.
+2. La en halv knott stikke ut på hver side.
 
 **RU**
 
-1. Наденьте спереди по жёлтой полувтулке на каждый штифт.
+1. Спереди наденьте на каждый крестообразный конец жёлтую полувтулку до переднего серого колеса.
+2. Оставьте снаружи по половине модуля.
 
 **DE**
 
-1. Drücke von vorn je eine gelbe Halbbuchse auf die Stifte.
+1. Schiebe von vorn je eine gelbe Halbbuchse auf beide Kreuzenden bis zum vorderen grauen Rad.
+2. Lass jedes Ende eine halbe Noppe herausragen.
 
 ### 173 · LEGO p. 63
 
@@ -4791,19 +4803,19 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 **EN**
 
-1. Press a yellow half bush onto each pin from the front.
+1. From the front, slide a second yellow half bush onto each end until it touches the first.
 
 **NB**
 
-1. Trykk en gul halvbøssing på hver tapp forfra.
+1. Skyv en gul halvbøssing til inn på hver ende forfra til den møter den første.
 
 **RU**
 
-1. Наденьте спереди по жёлтой полувтулке на каждый штифт.
+1. Спереди наденьте на каждый конец вторую жёлтую полувтулку вплотную к первой.
 
 **DE**
 
-1. Drücke von vorn je eine gelbe Halbbuchse auf die Stifte.
+1. Schiebe von vorn eine zweite gelbe Halbbuchse auf jedes Ende, bis sie die erste berührt.
 
 ### 174 · LEGO p. 63
 

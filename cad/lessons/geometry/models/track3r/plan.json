@@ -3113,16 +3113,20 @@
       ],
       "text": [
         [
-          "Slide the rim on from the short beam side, spokes towards you."
+          "Slide the rim on from the short beam side, spokes towards you.",
+          "Stop at the short beam. Leave the rim free to turn."
         ],
         [
-          "Skyv felgen på fra siden med kortbjelken, med eikene mot deg."
+          "Skyv felgen på fra siden med kortbjelken, med eikene mot deg.",
+          "Stopp ved kortbjelken. Felgen må kunne dreie fritt."
         ],
         [
-          "Наденьте обод со стороны короткой балки спицами к себе."
+          "Наденьте обод со стороны короткой балки спицами к себе.",
+          "Доведите обод до короткой балки. Он должен свободно вращаться."
         ],
         [
-          "Schiebe die Felge vom kurzen Balken her mit den Speichen zu dir auf."
+          "Schiebe die Felge vom kurzen Balken her mit den Speichen zu dir auf.",
+          "Schiebe die Felge bis an den kurzen Balken. Sie muss sich frei drehen."
         ]
       ],
       "turned": [
@@ -4664,16 +4668,20 @@
       ],
       "text": [
         [
-          "Slide the rim on from the short beam side, spokes towards you."
+          "Slide the rim on from the short beam side, spokes towards you.",
+          "Stop at the short beam. Leave the rim free to turn."
         ],
         [
-          "Skyv felgen på fra siden med kortbjelken, med eikene mot deg."
+          "Skyv felgen på fra siden med kortbjelken, med eikene mot deg.",
+          "Stopp ved kortbjelken. Felgen må kunne dreie fritt."
         ],
         [
-          "Наденьте обод со стороны короткой балки спицами к себе."
+          "Наденьте обод со стороны короткой балки спицами к себе.",
+          "Доведите обод до короткой балки. Он должен свободно вращаться."
         ],
         [
-          "Schiebe die Felge vom kurzen Balken her mit den Speichen zu dir auf."
+          "Schiebe die Felge vom kurzen Balken her mit den Speichen zu dir auf.",
+          "Schiebe die Felge bis an den kurzen Balken. Sie muss sich frei drehen."
         ]
       ],
       "turned": [
@@ -6193,7 +6201,10 @@
       "cables": {
         "11145": 1
       },
-      "closeup": false
+      "closeup": false,
+      "fixedRoutes": [
+        "C"
+      ]
     },
     {
       "id": "drive-loops",
@@ -6545,6 +6556,10 @@
             0
           ]
         ]
+      ],
+      "fixedRoutes": [
+        "C",
+        "B"
       ]
     },
     {
@@ -6833,6 +6848,10 @@
             0
           ]
         ]
+      ],
+      "fixedRoutes": [
+        "C",
+        "B"
       ]
     },
     {
@@ -7386,7 +7405,11 @@
           -1,
           0
         ]
-      }
+      },
+      "fixedRoutes": [
+        "C",
+        "B"
+      ]
     },
     {
       "id": "ir-lead",
@@ -7456,6 +7479,10 @@
         -0.63,
         -0.62,
         -1
+      ],
+      "fixedRoutes": [
+        "C",
+        "B"
       ]
     },
     {
@@ -9639,7 +9666,12 @@
         0.97
       ],
       "secondWhole": true,
-      "closeup": false
+      "closeup": false,
+      "fixedRoutes": [
+        "C",
+        "B",
+        "4"
+      ]
     },
     {
       "id": "red-pins",
@@ -9715,7 +9747,12 @@
           -1,
           0
         ]
-      }
+      },
+      "fixedRoutes": [
+        "C",
+        "B",
+        "4"
+      ]
     },
     {
       "id": "tool-locks",
@@ -9791,6 +9828,11 @@
         0.65,
         -0.64,
         1
+      ],
+      "fixedRoutes": [
+        "C",
+        "B",
+        "4"
       ]
     },
     {
@@ -9890,7 +9932,12 @@
         -0.28,
         -1
       ],
-      "secondWhole": true
+      "secondWhole": true,
+      "fixedRoutes": [
+        "C",
+        "B",
+        "4"
+      ]
     },
     {
       "id": "tool-check",
@@ -13697,16 +13744,20 @@
       ],
       "text": [
         [
-          "Press a yellow half bush onto each pin from the front."
+          "From the front, slide a yellow half bush onto each cross end up to the front grey wheel.",
+          "Leave half a stud showing on each end."
         ],
         [
-          "Trykk en gul halvbøssing på hver tapp forfra."
+          "Skyv en gul halvbøssing forfra inn til det fremre grå hjulet på hver kryssende.",
+          "La en halv knott stikke ut på hver side."
         ],
         [
-          "Наденьте спереди по жёлтой полувтулке на каждый штифт."
+          "Спереди наденьте на каждый крестообразный конец жёлтую полувтулку до переднего серого колеса.",
+          "Оставьте снаружи по половине модуля."
         ],
         [
-          "Drücke von vorn je eine gelbe Halbbuchse auf die Stifte."
+          "Schiebe von vorn je eine gelbe Halbbuchse auf beide Kreuzenden bis zum vorderen grauen Rad.",
+          "Lass jedes Ende eine halbe Noppe herausragen."
         ]
       ],
       "only": [
@@ -13751,16 +13802,16 @@
       ],
       "text": [
         [
-          "Press a yellow half bush onto each pin from the front."
+          "From the front, slide a second yellow half bush onto each end until it touches the first."
         ],
         [
-          "Trykk en gul halvbøssing på hver tapp forfra."
+          "Skyv en gul halvbøssing til inn på hver ende forfra til den møter den første."
         ],
         [
-          "Наденьте спереди по жёлтой полувтулке на каждый штифт."
+          "Спереди наденьте на каждый конец вторую жёлтую полувтулку вплотную к первой."
         ],
         [
-          "Drücke von vorn je eine gelbe Halbbuchse auf die Stifte."
+          "Schiebe von vorn eine zweite gelbe Halbbuchse auf jedes Ende, bis sie die erste berührt."
         ]
       ],
       "only": [
