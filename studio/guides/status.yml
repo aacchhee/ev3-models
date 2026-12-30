@@ -89,3 +89,7 @@ ev3ram-rudolph:
   colour: red
   text: ["These drawings are new. We have yet to build from them.", "Disse tegningene er nye. Vi har ennå ikke bygd etter dem.", "Это новые рисунки. Мы ещё не собирали по ним модель.", "Diese Zeichnungen sind neu. Wir haben noch nicht danach gebaut."]
   models: [ev3ram-rudolph]
+six-foot-crawler:
+  colour: red
+  text: ["Our own design, checked in CAD, not built yet. Check both foot cycles by hand.", "Vår egen modell, kontrollert i CAD, ennå ikke bygd. Sjekk begge sider for hånd.", "Наша разработка, проверена в САПР, ещё не собрана. Проверьте обе стороны вручную.", "Unser eigener Entwurf, im CAD geprüft, noch nicht gebaut. Prüfe beide Seiten von Hand."]
+  models: [six-foot-crawler]

@@ -12,6 +12,21 @@ sources:
   balance: ["Robotsquare","https://robotsquare.com/2014/07/01/tutorial-ev3-self-balancing-robot/"]
 
 activities:
+  ant-walk:
+    name: ["Three steps", "Tre skritt", "Три шага", "Drei Schritte"]
+    setup: ["Use Open code on walk.py in Model files. Start with the left pins low and right pins high.", "Bruk Åpne kode på walk.py i Modellfiler. Start med venstre pinner nede og høyre oppe.", "Откройте walk.py из «Файлов модели» через «Открыть код». Левые штифты внизу, правые вверху.", "Öffne walk.py aus den Modelldateien mit Code öffnen. Stelle die linken Stifte nach unten, die rechten nach oben."]
+    task: ["Mark where the eyes start. Run on a level mat, then on a smooth table away from the edge.", "Merk hvor øynene starter. Kjør på en flat matte og så på et glatt bord langt fra kanten.", "Отметьте положение глаз. Запустите на ровном коврике и на гладком столе вдали от края.", "Markiere die Lage der Augen. Starte auf einer ebenen Matte und dann auf einem glatten Tisch weit vom Rand."]
+    check: ["Do three foot cycles take the ant farther on the mat? Watch for slipping.", "Kommer mauren lenger på matten på tre fotomløp? Se etter glidning.", "На коврике за три оборота лап муравей ушёл дальше? Посмотрите, скользят ли лапы.", "Kommt die Ameise in drei Fußumläufen auf der Matte weiter? Achte auf Rutschen."]
+  ant-turn:
+    name: ["Turn at a wall", "Snu ved veggen", "Поворот у стены", "An der Wand abbiegen"]
+    setup: ["In Model files choose turn.py and Open code. Put a wide book upright 17 cm in front of the eyes.", "Velg turn.py i Modellfiler og Åpne kode. Sett en bred bok på høykant 17 cm foran øynene.", "В «Файлах модели» выберите turn.py и «Открыть код». Поставьте широкую книгу в 17 см перед глазами.", "Wähle turn.py in den Modelldateien und Code öffnen. Stelle ein breites Buch 17 cm vor den Augen auf."]
+    task: ["Start. At 16 cm or less the right side stops and only the left feet move.", "Start. Ved 16 cm eller mindre stopper høyre side og bare venstre føtter går.", "Запустите. При 16 см или меньше правая сторона остановится, а левые лапы продолжат ход.", "Starte. Bei höchstens 16 cm hält die rechte Seite an und nur die linken Füße laufen."]
+    check: ["Mark the new heading. Try 14 cm if the ant cannot reach the signal. No echo stops the run.", "Merk den nye retningen. Prøv 14 cm hvis mauren ikke kommer nær nok. Uten ekko stopper den.", "Отметьте новое направление. Попробуйте 14 см, если муравей не подошёл достаточно близко. Без эха он остановится.", "Markiere die neue Richtung. Probiere 14 cm, falls die Ameise zu weit weg bleibt. Ohne Echo hält sie an."]
+  ant-step:
+    name: ["Together or apart?", "I takt eller i utakt?", "Вместе или по очереди?", "Gleich- oder Wechselschritt?"]
+    setup: ["Open phase.py from Model files with Open code. Use the opposite pin positions from step 84.", "Åpne phase.py i Modellfiler med Åpne kode. Start med pinnene motsatt som i trinn 84.", "Откройте phase.py из «Файлов модели» через «Открыть код». Выставьте штифты как на шаге 84.", "Öffne phase.py aus den Modelldateien mit Code öffnen. Stelle die Stifte wie in Schritt 84 gegenüber."]
+    task: ["Watch two cycles. The right motor advances 108° alone, then both sides do two cycles together.", "Se på to omløp. Høyre motor går 108° alene, så går begge sider to omløp i takt.", "Следите за двумя циклами. Правый мотор пройдёт 108° один, затем обе стороны сделают два цикла вместе.", "Beobachte zwei Umläufe. Der rechte Motor dreht allein 108°, dann laufen beide Seiten zweimal im Gleichschritt."]
+    check: ["Which run rocks less? The last half turn of the feet restores the starting rhythm.", "Når vipper mauren minst? Den siste halve runden gir startrytmen tilbake.", "Когда муравей качается меньше? Последние пол-оборота лап возвращают исходный ритм.", "Wann schwankt die Ameise weniger? Die letzte halbe Fußumdrehung stellt den Startrhythmus wieder her."]
   card-skip:
     name: ["Skip a turn", "Stå over en tur", "Пропуск хода", "Eine Runde aussetzen"]
     setup: ["Centre the chute and load two cards.", "Rett opp kortsjakten og legg i to kort.", "Выровняйте лоток и вложите две карты.", "Stelle die Rutsche gerade und lege zwei Karten ein."]
