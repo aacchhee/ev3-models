@@ -148,6 +148,64 @@
           -239.0
         ]
       ]
+    },
+    "3": {
+      "port": "3",
+      "device": 175,
+      "colour": 904,
+      "cm": 35,
+      "points": [
+        [
+          -77,
+          -589,
+          -160
+        ],
+        [
+          -110,
+          -588,
+          -180
+        ],
+        [
+          -126,
+          -550,
+          -215
+        ],
+        [
+          -120,
+          -478,
+          -244
+        ],
+        [
+          -102,
+          -395,
+          -255
+        ],
+        [
+          -99,
+          -298,
+          -280
+        ],
+        [
+          -128,
+          -194,
+          -291
+        ],
+        [
+          -190,
+          -131,
+          -295
+        ],
+        [
+          -191,
+          -102,
+          -266
+        ],
+        [
+          -168,
+          -102,
+          -259
+        ]
+      ]
     }
   },
   "source": "model.ldr",
@@ -1016,20 +1074,20 @@
       ],
       "text": [
         [
-          "Fit the 5L beam at the front and the 9L beam at the rear.",
-          "Leave one empty hole between them."
+          "Fit the 5L beam at the front.",
+          "Press holes 1 and 2 of the grey 9L beam onto the rear pins. The beam sticks out behind."
         ],
         [
-          "Sett 5L bjelken foran og 9L bjelken bak.",
-          "La ett hull stå ledig mellom dem."
+          "Sett 5L-bjelken foran.",
+          "Trykk hull 1 og 2 på den grå 9L-bjelken over de bakre pinnene. Bjelken stikker ut bak."
         ],
         [
-          "Установите балку 5L спереди и 9L сзади.",
-          "Оставьте между ними одно свободное отверстие."
+          "Установите балку 5L спереди.",
+          "Наденьте отверстия 1 и 2 серой балки 9L на задние штифты. Балка выступает назад."
         ],
         [
-          "Setze den 5L Balken vorn und den 9L Balken hinten auf.",
-          "Lass ein Loch dazwischen frei."
+          "Setze vorne den 5L-Balken ein.",
+          "Drücke Loch 1 und 2 des grauen 9L-Balkens auf die hinteren Stifte. Der Balken ragt hinten heraus."
         ]
       ],
       "pull": [
@@ -1255,20 +1313,20 @@
       ],
       "text": [
         [
-          "Fit the 5L beam at the front and the 9L beam at the rear.",
-          "Leave one empty hole between them."
+          "Fit the 5L beam at the front.",
+          "Press holes 1 and 2 of the grey 9L beam onto the rear pins. The beam sticks out behind."
         ],
         [
-          "Sett 5L bjelken foran og 9L bjelken bak.",
-          "La ett hull stå ledig mellom dem."
+          "Sett 5L-bjelken foran.",
+          "Trykk hull 1 og 2 på den grå 9L-bjelken over de bakre pinnene. Bjelken stikker ut bak."
         ],
         [
-          "Установите балку 5L спереди и 9L сзади.",
-          "Оставьте между ними одно свободное отверстие."
+          "Установите балку 5L спереди.",
+          "Наденьте отверстия 1 и 2 серой балки 9L на задние штифты. Балка выступает назад."
         ],
         [
-          "Setze den 5L Balken vorn und den 9L Balken hinten auf.",
-          "Lass ein Loch dazwischen frei."
+          "Setze vorne den 5L-Balken ein.",
+          "Drücke Loch 1 und 2 des grauen 9L-Balkens auf die hinteren Stifte. Der Balken ragt hinten heraus."
         ]
       ],
       "pull": [
@@ -1330,12 +1388,12 @@
           [
             0,
             105,
-            -275
+            -335
           ],
           [
             0,
             48,
-            -275
+            -335
           ]
         ]
       ]
@@ -1381,7 +1439,9 @@
       "id": "packing",
       "refs": [
         25,
-        64
+        64,
+        171,
+        172
       ],
       "eye": [
         0.62,
@@ -1390,27 +1450,29 @@
       ],
       "text": [
         [
-          "Lower one 3L beam from above on each side.",
-          "Hold both until step 29."
+          "Lower two black 3L beams on each side of the cup.",
+          "Keep all four in place until 29."
         ],
         [
-          "Senk en 3L bjelke ovenfra på hver side.",
-          "Hold begge til trinn 29."
+          "Sett to svarte 3L-bjelker på hver side av koppen.",
+          "Hold alle fire på plass til 29."
         ],
         [
-          "Опустите сверху по одной балке 3L с каждой стороны.",
-          "Придержите обе до шага 29."
+          "Опустите по две чёрные балки 3L с каждой стороны гнезда.",
+          "Придерживайте все четыре до шага 29."
         ],
         [
-          "Setze auf jeder Seite einen 3L Balken von oben ein.",
-          "Halte beide bis Schritt 29."
+          "Senke auf jeder Seite der Schale zwei schwarze 3L-Balken ab.",
+          "Halte alle vier bis 29 fest."
         ]
       ],
       "pull": [
         [
           [
             25,
-            64
+            64,
+            171,
+            172
           ],
           [
             0,
@@ -1424,24 +1486,24 @@
           [
             -20,
             -59,
-            -276
+            -336
           ],
           [
             -20,
             -8,
-            -276
+            -336
           ]
         ],
         [
           [
             20,
             -59,
-            -276
+            -336
           ],
           [
             20,
             -8,
-            -276
+            -336
           ]
         ]
       ]
@@ -2940,9 +3002,9 @@
           "Hold dem til bøssingene i 81."
         ],
         [
-          "Надень чёрные втулки снаружи средними отверстиями до распорки.",
+          "Наденьте чёрные втулки снаружи средними отверстиями до распорки.",
           "Оставьте снаружи два с половиной шага.",
-          "Придерживай до установки втулок на шаге 81."
+          "Придерживайте до установки втулок на шаге 81."
         ],
         [
           "Schieb die schwarzen Hülsen von außen mit dem Mittelloch bis zur Strebe.",
@@ -4190,9 +4252,9 @@
           "Hold dem til bøssingene i 111."
         ],
         [
-          "Надень чёрные втулки снаружи средними отверстиями до распорки.",
+          "Наденьте чёрные втулки снаружи средними отверстиями до распорки.",
           "Оставьте снаружи два с половиной шага.",
-          "Придерживай до установки втулок на шаге 111."
+          "Придерживайте до установки втулок на шаге 111."
         ],
         [
           "Schieb die schwarzen Hülsen von außen mit dem Mittelloch bis zur Strebe.",
@@ -5306,6 +5368,119 @@
       ]
     },
     {
+      "id": "cap-pins",
+      "refs": [
+        173,
+        174
+      ],
+      "eye": [
+        0.48,
+        -0.25,
+        -1
+      ],
+      "pull": [
+        [
+          [
+            173,
+            174
+          ],
+          [
+            0,
+            0,
+            -75
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Turn to the back.",
+          "Press two black pins into the top holes of the two grey posts."
+        ],
+        [
+          "Snu til baksiden.",
+          "Trykk to svarte pinner inn i de øverste hullene på de grå stolpene."
+        ],
+        [
+          "Поверните спинкой к себе.",
+          "Вставьте два чёрных штифта в верхние отверстия серых стоек."
+        ],
+        [
+          "Drehe den Stuhl um.",
+          "Stecke zwei schwarze Stifte in die obersten Löcher der grauen Pfosten."
+        ]
+      ],
+      "draw": [
+        97,
+        102,
+        104,
+        112,
+        113,
+        114,
+        119,
+        120,
+        125,
+        126,
+        173,
+        174
+      ]
+    },
+    {
+      "id": "cap",
+      "refs": [
+        175
+      ],
+      "eye": [
+        -0.56,
+        -0.4,
+        -1
+      ],
+      "pull": [
+        [
+          [
+            175
+          ],
+          [
+            0,
+            0,
+            -95
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Press the gyro onto the pins from behind.",
+          "Its socket faces the rider’s left."
+        ],
+        [
+          "Trykk gyroen på pinnene bakfra.",
+          "Kontakten peker mot førerens venstre side."
+        ],
+        [
+          "Прижмите гиродатчик к штифтам сзади.",
+          "Разъём направлен влево от седока."
+        ],
+        [
+          "Drücke den Kreisel von hinten auf die Stifte.",
+          "Die Buchse zeigt nach links aus Sicht der Figur."
+        ]
+      ],
+      "draw": [
+        97,
+        102,
+        104,
+        112,
+        113,
+        114,
+        119,
+        120,
+        125,
+        126,
+        173,
+        174,
+        175
+      ]
+    },
+    {
       "id": "lead-2",
       "eye": [
         -1,
@@ -5445,7 +5620,12 @@
         89,
         90,
         91,
-        92
+        92,
+        171,
+        172,
+        173,
+        174,
+        175
       ]
     },
     {
@@ -5587,7 +5767,12 @@
         89,
         90,
         91,
-        92
+        92,
+        171,
+        172,
+        173,
+        174,
+        175
       ]
     },
     {
@@ -5735,7 +5920,112 @@
         89,
         90,
         91,
-        92
+        92,
+        171,
+        172,
+        173,
+        174,
+        175
+      ]
+    },
+    {
+      "id": "lead-3",
+      "refs": [],
+      "eye": [
+        -1,
+        -0.32,
+        -0.65
+      ],
+      "pull": [],
+      "text": [
+        [
+          "Connect the gyro to 3 with a 35 cm cable.",
+          "Follow green down the back. Tape slack to the fixed backrest, clear of elbows and screen."
+        ],
+        [
+          "Koble gyroen til 3 med en 35 cm kabel.",
+          "Følg grønt ned ryggen. Teip slakken til ryggstøtten unna albuer og skjerm."
+        ],
+        [
+          "Подключите гиродатчик к порту 3 проводом 35 см.",
+          "Следуйте зелёной линии по спинке. Закрепите петлю на спинке вдали от локтей и экрана."
+        ],
+        [
+          "Verbinde den Kreisel mit 3, Kabel 35 cm.",
+          "Folge Grün am Rücken. Klebe die Schlaufe an der Lehne fest, fern von Ellbogen und Anzeige."
+        ]
+      ],
+      "routes": [
+        "2",
+        "B",
+        "C",
+        "3"
+      ],
+      "fixedRoutes": [
+        "2",
+        "B",
+        "C"
+      ],
+      "tags": [
+        [
+          "3",
+          [
+            -130,
+            -102,
+            -259
+          ],
+          65,
+          -38,
+          904
+        ]
+      ]
+    },
+    {
+      "id": "keys",
+      "refs": [],
+      "eye": [
+        1,
+        -0.3,
+        0.3
+      ],
+      "pull": [],
+      "text": [
+        [
+          "..."
+        ],
+        [
+          "..."
+        ],
+        [
+          "..."
+        ],
+        [
+          "..."
+        ]
+      ]
+    },
+    {
+      "id": "index",
+      "refs": [],
+      "eye": [
+        1,
+        -0.3,
+        0.3
+      ],
+      "pull": [],
+      "text": [
+        [
+          "..."
+        ],
+        [
+          "..."
+        ],
+        [
+          "..."
+        ],
+        [
+          "..."
+        ]
       ]
     },
     {
@@ -5772,7 +6062,8 @@
       "routes": [
         "2",
         "B",
-        "C"
+        "C",
+        "3"
       ]
     },
     {
@@ -5805,7 +6096,8 @@
       "routes": [
         "2",
         "B",
-        "C"
+        "C",
+        "3"
       ],
       "optional": 1
     },
@@ -5855,7 +6147,8 @@
     "ports": {
       "B": "large",
       "C": "large",
-      "2": "ultrasonic"
+      "2": "ultrasonic",
+      "3": "gyro"
     },
     "summary": [
       "The same kind of linkage gives the Walker a nearly straight step and this rider a nearly circular hand path.",
@@ -5971,11 +6264,11 @@
         "axle": 90,
         "parts": [
           28,
-          10,
+          171,
           25,
           88,
           64,
-          49,
+          172,
           67
         ],
         "pins": [
@@ -5993,11 +6286,11 @@
         ],
         "covered": [
           28,
-          10,
+          171,
           25,
           88,
           64,
-          49
+          172
         ],
         "hideBack": true
       }
@@ -6473,7 +6766,8 @@
     "routes": [
       "2",
       "B",
-      "C"
+      "C",
+      "3"
     ],
     "eye": [
       1,
@@ -6650,7 +6944,12 @@
       167,
       168,
       169,
-      170
+      170,
+      171,
+      172,
+      173,
+      174,
+      175
     ]
   }
 }
