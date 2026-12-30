@@ -93,6 +93,14 @@ class WalkingPrograms(TestCase):
             self.assertEqual(status[-1], Result.DONE)
             self.assertEqual(traced(events), travel(data))
 
+    def test_reject_impossible_bearing_before_and_after_steering(self):
+        lesson = load("porter")
+        for sign in (-1, 1):
+            inputs = {**START, "beacon_distance4": 45, "beacon_heading4": 26 * sign}
+            self.assertFalse(travel(lesson.simulate(inputs)))
+            inputs["beacon_heading4"] = [[0, 25 * sign], [.2, 26 * sign]]
+            self.assertEqual(travel(lesson.simulate(inputs)), [("A", -sign * 88)])
+
     def test_infrared_fault_blocks_propulsion(self):
         for kind, sample, fault in ((126, (0, 0), Result.WRONG_SENSOR),
                                     (33, (0, 101), Result.INVALID_SAMPLE),

@@ -24,7 +24,7 @@ def lesson(robot: ClassroomRobot):
         if running == 1:
             heading = robot.beacon_heading(HEAD, CHANNEL)
             distance = robot.beacon_distance(HEAD, CHANNEL)
-            if distance < 15 or distance > 85:
+            if distance < 15 or distance > 85 or abs(heading) > 25:
                 running = 0
             else:
                 target = 0
@@ -36,8 +36,9 @@ def lesson(robot: ClassroomRobot):
                 # The chosen roller stays down throughout the crank pulse.
                 robot.motor_to(STEERING, target, 20)
                 # Steering takes time. Check again before putting weight on a foot.
+                heading = robot.beacon_heading(HEAD, CHANNEL)
                 distance = robot.beacon_distance(HEAD, CHANNEL)
-                if distance < 15 or distance > 85:
+                if distance < 15 or distance > 85 or abs(heading) > 25:
                     running = 0
                 else:
                     crank = crank - 90
