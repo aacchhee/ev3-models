@@ -86,6 +86,10 @@ def method_source(cls, name):
 
 
 def fixture(cls, name):
+    if name == "transfer_foam":
+        from tests.test_arm_transfer import KEYS, SWITCH, TRAVEL
+        return dict(inputs={1: (16, SWITCH), 3: (29, repeat(50))}, buttons=KEYS,
+                    motor_types={**types(cls.profile), 3: 126}, counts=encoder_counts(TRAVEL))
     inputs = {}
     for p, kind in cls.profile.wiring.items():
         if p in "ABCD":
