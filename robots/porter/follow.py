@@ -8,7 +8,7 @@ def lesson(robot: ClassroomRobot):
     LEGS = "D"
     HEAD = 4
     # Channel 1 is the default on this beacon.
-    CONTACT = 88
+    CONTACT = 87
 
     # With the cart loaded, check both contact positions by hand first.
     # Start with the little rollers directly above the steering shaft.

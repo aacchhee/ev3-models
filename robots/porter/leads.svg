@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="620" viewBox="0 0 1080 620">
+<title>Porter · EV3 · A / D / 4</title>
+<defs>
+ <style>text{font:600 24px sans-serif;fill:#183247}.wire{fill:none;stroke-width:10;stroke-linecap:round;stroke-linejoin:round}.rail{stroke:#c23f32;stroke-width:17}.tie{stroke:#283c4e;stroke-width:9}.hole{fill:#263644}</style>
+ <g id="socket"><rect width="34" height="28" rx="4" fill="#203345"/><path d="M3 6H31V21H25V25H16V21H3Z" fill="#fff"/></g>
+</defs>
+<rect width="1080" height="620" rx="16" fill="#f5f8fa"/>
+<rect x="50" y="210" width="181" height="180" rx="32" fill="#a9b8c8"/>
+<rect x="73" y="149" width="131" height="76" rx="19" fill="#293c50"/>
+<text x="114" y="197" style="fill:white">IR</text><text x="127" y="313">D</text>
+<path class="rail" d="M197 159H816M198 427H816"/>
+<rect x="462" y="183" width="357" height="219" rx="17" fill="#c6d3db"/>
+<path d="M529 216H637V366H529Z" fill="#697d8a"/>
+<path d="M670 273H702V240H744V273H777V316H744V349H702V316H670Z" fill="white"/>
+<rect x="473" y="195" width="36" height="195" rx="6" fill="#637584"/>
+<use href="#socket" x="474" y="201"/><use href="#socket" x="474" y="252"/><use href="#socket" x="474" y="304"/><use href="#socket" x="474" y="355"/>
+<use href="#socket" x="783" y="201"/><use href="#socket" x="783" y="252"/><use href="#socket" x="783" y="304"/><use href="#socket" x="783" y="355"/>
+<rect x="851" y="249" width="153" height="95" rx="13" fill="#b3bfca"/><text x="909" y="307">A</text>
+<rect x="769" y="83" width="107" height="51" rx="10" class="hole"/><rect x="769" y="453" width="107" height="51" rx="10" class="hole"/>
+<path d="M492 214H425C358 214 445 116 363 116H240C174 116 252 245 163 245" class="wire" stroke="#1565b8"/>
+<path d="M492 368H420C351 368 390 473 466 473H716C762 473 733 420 721 418C707 416 696 439 748 437H955Q1020 437 960 339" class="wire" stroke="#00736b"/>
+<path d="M800 214C912 214 936 76 893 76H388C307 76 356 37 267 37Q118 37 116 151" class="wire" stroke="#aa4f0a"/>
+<path class="tie" d="M282 105V171M330 105V171M535 414V487M583 414V487M597 65V167M650 65V167"/>
+<g stroke-width="1" stroke="#fff" fill="#ffc942"><rect x="479" y="207" width="13" height="10"/><rect x="479" y="361" width="13" height="10"/><rect x="801" y="207" width="13" height="10"/></g>
+<text x="378" y="44">4 · 50 cm</text><text x="426" y="509">A · 25 cm</text><text x="214" y="308">D · 35 cm</text>
+<text x="404" y="245">D</text><text x="396" y="351">A</text><text x="843" y="248">4</text>
+<path d="M858 159H1014L990 145M1014 159L990 174" stroke="#006b68" fill="none" stroke-width="6"/>
+<path d="M20 520H1052" stroke="#a5b5c1" stroke-width="2"/>
+<path d="M124 571H230" stroke="#303e4a" stroke-width="12"/>
+<path d="M216 548H335V594H216Z" fill="#96aab7"/>
+<path d="M226 533L276 545H320" fill="none" stroke="#db8a12" stroke-width="8"/>
+<path d="M350 571H421L407 560M421 571L407 581" stroke="#006b68" stroke-width="5" fill="none"/>
+<rect x="442" y="536" width="94" height="68" rx="6" class="hole"/>
+<path d="M460 551H480V542H500V551H518V591H460Z" fill="white"/>
+<text x="665" y="580">A</text><text x="828" y="580">D</text><text x="975" y="580">4</text>
+<rect x="605" y="549" width="37" height="41" fill="#00736b"/><rect x="769" y="549" width="37" height="41" fill="#1565b8"/><rect x="918" y="549" width="37" height="41" fill="#aa4f0a"/>
+</svg>

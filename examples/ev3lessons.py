@@ -382,6 +382,8 @@ def porter(robot):
     # Channel 1. Wait for the hand to leave the controls before motion.
     if robot.button(2):
         robot.wait(1)
+        robot.reset_motor_angle("A")
+        robot.reset_motor_angle("D")
         side = 0
         steps = 0
         phase = 0
@@ -396,15 +398,22 @@ def porter(robot):
             elif heading > 4 and phase == 1:
                 target = -1
             # A neutral phase always separates the two contact phases.
-            if target > side:
-                robot.turn_roller(1)
-            elif target < side:
-                robot.turn_roller(-1)
+            if target != side:
+                if target == 1:
+                    robot.motor_to("A", 87, speed=20, tolerance=2)
+                elif target == -1:
+                    robot.motor_to("A", -87, speed=20, tolerance=2)
+                else:
+                    robot.motor_to("A", 0, speed=20, tolerance=2)
             side = target
             check, present = robot.beacon()
             if present < 15 or present > 85:
                 break
-            robot.step()
+            # Correct encoder error instead of accumulating it over 24 moves.
+            remaining = robot.motor_angle("D") + (steps + 1) * 60
+            if remaining < 52 or remaining > 68:
+                break
+            robot.drive(degrees=remaining, speed=-20)
             steps += 1
             phase += 1
             if phase == 6:

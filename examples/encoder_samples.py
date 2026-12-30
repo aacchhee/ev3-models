@@ -59,3 +59,19 @@ def rac3r_travel(key, ticks=23):
     if key == 1:
         return ((first, "A", -25), (release, "A", 25))
     return ((first, "A", 25), (release, "A", -37), (release + 100 + POLL_MS, "A", 12))
+
+
+def porter_travel(headings=(-12, 0, 12, 0), delay_ms=1000):
+    """Ideal signed crank and steering endpoints for each six-pulse turn."""
+    samples = []
+    for heading in headings:
+        contact = 4 if heading < -4 else 1 if heading > 4 else -1
+        for phase in range(6):
+            if phase == contact or (contact >= 0 and phase == contact + 1):
+                delay_ms += POLL_MS
+                angle = 87 if heading < 0 else -87
+                samples.append((delay_ms, "A", angle if phase == contact else -angle))
+                delay_ms += 100
+            delay_ms += POLL_MS
+            samples.append((delay_ms, "D", -60))
+    return tuple(samples)

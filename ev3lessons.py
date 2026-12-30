@@ -704,6 +704,16 @@ class Porter(CheckedMotors, Mechanism):
     crank_motor = "D"
     _motor_families = ((steering_motor, "medium"), (crank_motor, "large"))
 
+    # Internal calculated travel for the beacon program. Public crank
+    # exercises use the fixed step, never timed or differential drive.
+    unavailable = ("drive",)
+
+    @command
+    def drive(self, *, degrees, speed=-20, turn=0):
+        if speed != -20 or turn != 0:
+            raise ValueError("Porter has a single crank drive")
+        self.motor(self.crank_motor, degrees=degrees, speed=-20)
+
     @command
     def step(self):
         """One sixth of a revolution. Monitor the beacon during the pulse."""
@@ -714,7 +724,7 @@ class Porter(CheckedMotors, Mechanism):
         """Move between neutral and one side. Use the opposite sign to return."""
         if type(direction) is not int or direction not in (-1, 1):
             raise ValueError("choose -1 or 1")
-        self.motor(self.steering_motor, degrees=88, speed=20 * direction)
+        self.motor(self.steering_motor, degrees=87, speed=20 * direction)
 
     @command
     def steer_barrow(self):

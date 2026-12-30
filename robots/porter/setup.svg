@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="800" viewBox="0 0 1100 800">
+<title>Porter · 34, 42, 52 · 1:1 dimensions in mm</title>
+<defs>
+ <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto-start-reverse"><path fill="#006b68" d="M0 0L7 4 0 8Z"/></marker>
+ <g id="beam"><rect width="192" height="44" rx="21" fill="#303b49"/><g stroke-width="4" stroke="#98a8b7" fill="#fff"><circle cx="24" cy="22" r="13"/><circle cx="72" cy="22" r="13"/><circle cx="120" cy="22" r="13"/><circle cx="168" cy="22" r="13"/></g></g>
+ <g id="roller"><rect x="-36" y="-60" width="72" height="110" rx="17" fill="#bf3934"/><circle r="17" cy="40" fill="#eee" stroke="#8b1824" stroke-width="5"/><rect x="-80" y="-95" width="160" height="83" rx="12" fill="#283442"/><path d="M-30 -91H30V-15H-30Z" fill="#d53932"/><path d="M-80 -54H80" stroke="#d8b486" stroke-width="22"/><rect x="-104" y="-90" width="24" height="72" rx="3" fill="#ed9c28"/><rect x="80" y="-90" width="24" height="72" rx="3" fill="#ed9c28"/></g>
+ <style>text{font:600 24px sans-serif;fill:#193448}.num{font:bold 26px sans-serif;fill:#006b68}.go{stroke:#006b68;stroke-width:4;fill:none;marker-end:url(#arrow)}.dim{stroke:#006b68;stroke-width:3;fill:none;marker-end:url(#arrow);marker-start:url(#arrow)}.guide{fill:none;stroke:#647c89;stroke-dasharray:7 5;stroke-width:2}</style>
+</defs>
+<rect width="1100" height="800" rx="24" fill="#f5f8fa"/>
+<path d="M24 301H1076M24 559H1076M532 20V283" stroke="#bacbd4" stroke-width="2"/>
+<text x="28" y="44" class="num">42 · A</text>
+<use href="#roller" transform="translate(197 170)"/>
+<path class="dim" d="M65 82V152"/><path class="dim" d="M277 52H301"/>
+<text x="16" y="126">12</text><text x="281" y="36">4</text>
+<path class="go" d="M197 256V224"/>
+<text x="240" y="257">0°</text>
+<circle cx="407" cy="126" r="58" fill="#3b4650"/>
+<circle cx="407" cy="126" r="45" fill="#ed9c28" stroke="#fff" stroke-width="2"/>
+<path class="guide" d="M337 126H477M407 56V196"/>
+<text x="340" y="239">2 × Ø12</text>
+<text x="556" y="44" class="num">2 ×</text>
+<g transform="translate(656 73)"><use href="#beam"/><use href="#beam" y="96"/><rect x="82" y="4" width="120" height="132" rx="3" opacity=".87" fill="#ed9c28"/><path class="dim" d="M82 -18H202"/><path class="dim" d="M227 4V136"/><text x="127" y="-30">20</text><text x="244" y="78">22</text><path class="guide" d="M24 18V182M82 128V182"/><path class="dim" d="M24 164H82"/><text x="35" y="195">10</text><text x="111" y="79">6 mm</text><path class="go" d="M110 172H241"/></g>
+<path d="M928 227h89l23 24h-112z" fill="#a9bcc7"/><circle cx="942" cy="258" r="14" fill="#283442"/><circle cx="1017" cy="258" r="14" fill="#283442"/>
+<text x="28" y="344" class="num">A</text>
+<use href="#roller" transform="translate(171 414) rotate(-87 0 40)"/>
+<use href="#roller" transform="translate(535 414)"/>
+<use href="#roller" transform="translate(891 414) rotate(87 0 40)"/>
+<path d="M35 555H341M396 555H671M731 555H1068" stroke="#586d7c" stroke-width="6"/>
+<text x="224" y="458">+87°</text><text x="574" y="484">0°</text><text x="764" y="458">−87°</text>
+<path class="go" d="M422 382Q367 391 341 425"/><path class="go" d="M650 382Q706 391 731 425"/>
+<text x="28" y="604" class="num">52 · D</text>
+<g fill="#a4b4be" stroke="#213649" stroke-width="4"><rect x="365" y="622" width="360" height="110" rx="20"/><rect x="801" y="625" width="207" height="100" rx="18"/></g>
+<rect x="443" y="630" width="203" height="94" rx="11" fill="#f0f5f7"/>
+<text x="528" y="687">D</text><text x="872" y="686">EV3</text>
+<g fill="#2a3441"><rect x="387" y="734" width="181" height="48" rx="24"/><rect x="521" y="572" width="181" height="48" rx="24"/><circle cx="829" cy="741" r="23"/><circle cx="979" cy="741" r="23"/></g>
+<g fill="#db392a"><circle cx="545" cy="758" r="18"/><circle cx="545" cy="596" r="18"/></g>
+<g fill="#b0beca" stroke="#4f6372" stroke-width="3"><circle cx="410" cy="758" r="16"/><circle cx="680" cy="596" r="16"/></g>
+<path class="go" d="M395 758H262"/><path class="go" d="M701 596H823"/><path class="go" d="M740 682H787"/>
+<text x="131" y="764">+X</text><text x="431" y="605">−X</text>
+</svg>

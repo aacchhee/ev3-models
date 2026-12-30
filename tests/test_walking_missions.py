@@ -8,6 +8,7 @@ from ev3libs import Lesson
 from ev3libs.language import from_python
 from ev3libs.testing import simulate
 from examples.catalog import DEMOS
+from examples.encoder_samples import encoder_counts, porter_travel
 from examples.__main__ import replay
 from outcomes import Result
 from tests.test_models import moves
@@ -73,6 +74,7 @@ class WalkingPrograms(TestCase):
         # Start in proximity. IR-SEEK can still be busy at 1100 ms.
         for busy, expected, waits in ((11, Result.DONE, 12), (20, Result.INVALID_SAMPLE, 14)):
             events, status, _ = simulate(DEMOS["porter"].lesson(), buttons=(2,),
+                                         counts=encoder_counts(porter_travel((0,) * 4, 1000 + 100 * waits)),
                                          motor_types=TYPES["porter"], modes=[0, 1],
                                          settling=[1] * busy, inputs={4: (33, repeat((0, 45)))})
             self.assertEqual(status[-1], expected)
@@ -97,15 +99,16 @@ class WalkingPrograms(TestCase):
                 yield from repeat((8, 50))
 
             events, status, _ = simulate(DEMOS["porter"].lesson(), buttons=(2,),
-                                         motor_types=motors, inputs={4: (33, beacon())})
+                                         motor_types=motors, counts=encoder_counts(porter_travel((8,))),
+                                         inputs={4: (33, beacon())})
             self.assertEqual(status[-1], Result.NO_MOTOR)
-            self.assertEqual(traced(events), [("D", -60), ("A", -88)])
+            self.assertEqual(traced(events), [("D", -60), ("A", -87)])
 
     def test_beacon_following(self):
         pulse = [("D", -60)]
         straight = pulse * 6
-        left = pulse * 4 + [("A", 88)] + pulse + [("A", -88)] + pulse
-        right = pulse + [("A", -88)] + pulse + [("A", 88)] + pulse * 4
+        left = pulse * 4 + [("A", 87)] + pulse + [("A", -87)] + pulse
+        right = pulse + [("A", -87)] + pulse + [("A", 87)] + pulse * 4
         for h, turn in ((-12, left), (12, right), (0, straight)):
             data = load("porter").simulate({**START, "beacon_distance4": 45,
                                             "beacon_heading4": h}, seconds=30)
@@ -113,6 +116,7 @@ class WalkingPrograms(TestCase):
             self.assertEqual(travel(data), turn * 4)
             self.assertEqual(data["angles"]["D"], -1440)
             events, status, _ = simulate(DEMOS["porter"].lesson(), buttons=(2,),
+                                         counts=encoder_counts(porter_travel((h,) * 4)),
                                          motor_types=TYPES["porter"], inputs={4: (33, repeat((h, 45)))})
             self.assertEqual(status[-1], Result.DONE)
             self.assertEqual(traced(events), turn * 4)
@@ -132,10 +136,24 @@ class WalkingPrograms(TestCase):
         # First in-motion sample during steering, after D has stopped.
         frames = chain(repeat((12, 45), 4), [(0, -2147483648)], repeat((12, 45)))
         events, status, _ = simulate(DEMOS["porter"].lesson(), buttons=(2,),
+                                     counts=encoder_counts(porter_travel((12,))),
                                      inputs={4: (33, frames)}, motor_types=TYPES["porter"])
         self.assertEqual(status[-1], Result.INVALID_SAMPLE)
-        self.assertEqual(traced(events), [("D", -60), ("A", -88)])
+        self.assertEqual(traced(events), [("D", -60), ("A", -87)])
         self.assertIn(("stop", 0, 9, 1), events)
+
+    def test_crank_error_is_corrected_or_stops_the_walk(self):
+        for actual, next_pulse in ((-55, -65), (-65, -55), (-48, None), (-73, None)):
+            samples = list(porter_travel((0,) * 4))
+            samples[:2] = [(1020, "D", actual), (1040, "D", -120 - actual)]
+            events, _, _ = simulate(DEMOS["porter"].lesson(), buttons=(2,),
+                                    counts=encoder_counts(samples), motor_types=TYPES["porter"],
+                                    inputs={4: (33, repeat((0, 45)))})
+            pulses = traced(events)
+            if next_pulse is None:
+                self.assertEqual(pulses, [("D", -60)])
+            else:
+                self.assertEqual(pulses, [("D", -60), ("D", next_pulse)] + [("D", -60)] * 22)
 
     def test_no_restart_before_reset(self):
         lesson = load("porter")
@@ -150,10 +168,11 @@ class WalkingPrograms(TestCase):
         for sign, count in ((1, 1), (-1, 4)):
             data = lesson.simulate({**START, "beacon_heading4": sign * 5,
                                     "beacon_distance4": [[0, 35], [.2 + .3 * count, -1]]})
-            self.assertEqual(travel(data), [("D", -60)] * count + [("A", -sign * 88)])
+            self.assertEqual(travel(data), [("D", -60)] * count + [("A", -sign * 87)])
             frames = chain(repeat((sign * 5, 35), count * 3 + 2), [(0, -2147483648)])
             events, status, _ = simulate(DEMOS["porter"].lesson(), buttons=(2,),
-                                         inputs={4: (33, frames)}, motor_types=TYPES["porter"])
+                                         counts=encoder_counts(porter_travel((sign * 5,))),
+                                     inputs={4: (33, frames)}, motor_types=TYPES["porter"])
             self.assertEqual(status[-1], Result.DONE)
             self.assertEqual(traced(events), travel(data))
 
@@ -164,7 +183,7 @@ class WalkingPrograms(TestCase):
             self.assertFalse(travel(lesson.simulate(inputs)))
             inputs["beacon_heading4"] = [[0, 25 * sign], [.5 if sign > 0 else 1.4, 26 * sign]]
             self.assertEqual(travel(lesson.simulate(inputs)),
-                             [("D", -60)] * (1 if sign > 0 else 4) + [("A", -sign * 88)])
+                             [("D", -60)] * (1 if sign > 0 else 4) + [("A", -sign * 87)])
 
     def test_infrared_fault_blocks_propulsion(self):
         for kind, sample, fault in ((126, (0, 0), Result.WRONG_SENSOR),
