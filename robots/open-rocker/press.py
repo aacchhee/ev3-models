@@ -72,10 +72,10 @@ def lesson(robot: ClassroomRobot):
             else:
                 last = pos
                 if stage == 0:
-                    robot.motor_power(ARM, -12)
+                    robot.motor_power(ARM, -22)
                 else:
-                    robot.motor_power(ARM, 12)
-                robot.wait(0.01)
+                    robot.motor_power(ARM, 18)
+                robot.wait(0.006)
                 robot.motor_stop(ARM)
                 robot.wait(0.08)
                 pos = -robot.degrees(ARM)
