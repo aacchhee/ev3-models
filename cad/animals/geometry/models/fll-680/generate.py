@@ -203,6 +203,13 @@ def orientation(image):
             m = m @ assembly.rotation(180, 'y', [0,0,0])
         items = [(p, c, m, True), (*parts[69], True)]
         pic = draw.straight(items, [-1,-.28,.45], 450, 336)
+        if not index:
+            # Axial cross on the motor side. Look straight down the wheel axle.
+            pic = draw.straight(items, [-1,0,0], 450, 336)
+            from socket_marks import draw_cross, cross_outline
+            pts = cross_outline(np.zeros(3), np.array([-1.,0,0]), np.array([0.,1,0]))
+            screen = [(225 + 2.15*v[2], 168 + 2.15*v[1]) for v in pts]
+            draw_cross(ImageDraw.Draw(pic), screen, draw.GREEN, 2)
         left = image.width // 2 - 488 + 512 * index
         result.paste(draw.tick(pic, not index), (left, image.height + 12))
     return result
@@ -238,14 +245,25 @@ def plate(index, temp):
         new = [(*p, np.array(v, float)) for group,v in groups for p in group]
         arrows = [(parts[i][2][:3,3], parts[i][2][:3,3] + np.array(v)*.73)
                   for ids,v in moves for i in ids[:1]]
+        if name == 'lift-brick':
+            arrows = [(np.array([158,-178,150]),np.array([158,-435,150]))]
         return draw.step(temp/'take.png',index,old,new,step['eye'],arrows=arrows,boxparts=[])
     image = draw.auto(temp/'plate.png', index, old, groups, step['eye'],
                       whole=bool(step.get('join')) or name in plan.get('mates', {}),
                       boxparts=tray(step['refs']), hand=step.get('arrows', ()), W=1400,H=1120)
     print(index,name,draw.REPORT.get(index),flush=True)
+    if name == 'eyes':
+        detail = draw.step(temp/'reverse.png', index, [parts[k] for k in (103,101)],
+                           [(*parts[100],np.array([140,0,0]))], step['second'],
+                           arrows=[(np.array([90,-380,-100]),np.array([15,-380,-100]))],
+                           rings=draw.marks([[p,c,m[:3,3].tolist(),m[:3,:3].ravel().tolist()] for p,c,m in (parts[103],parts[101],parts[100])], np.array([[0,0,0],[0,0,0],[140,0,0]])), W=860,H=440,boxparts=[])
+        canvas = Image.new('RGB',(image.width,image.height+450),'white')
+        canvas.paste(image)
+        canvas.paste(detail,((image.width-860)//2,image.height))
+        image = canvas
     if name == 'wheels':
         image = orientation(image)
-    if 'detail' in step:
+    if 'detail' in step and name != 'eyes':
         image = section(image,step['detail'],step['eye'])
     if name == 'left-seat':
         # Compare the two adjacent tooth positions before committing the loose arm.

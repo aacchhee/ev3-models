@@ -22,15 +22,13 @@ The mantis drives head first and two gears close its long arms together. Try a s
 
 Charge the rechargeable battery below ports 1–4. To change it or the six backup AA cells, unplug the EV3, remove the right brace and lift the brick.
 
-Our own design, checked in CAD, not built yet.
-
 Stand behind the robot and look towards its eyes. Left and right stay the same when the picture turns.
 
 Use a smooth, level floor. Before each run, turn the unpowered right arm straight ahead as in step 63. Keep fingers and hair away.
 
 Find snap.py, catch.py and carry.py under Model files below. Download one and choose Open code in Brick Studio. Transfer it to the EV3 and run it there.
 
-Roll a loose paper ball, 32–34 mm across and at most 2 g, between the pads on a folded sheet. Pull the sheet away before the arms close.
+Use a loose paper ball, 32–34 mm and at most 2 g. For carry.py leave a long thin paper tail to test the grip. Keep hands clear.
 
 🔴 **NB** · Vår egen modell, kontrollert i CAD, ennå ikke bygd. Prøv grepet med mykt papir først.
 
@@ -44,15 +42,13 @@ Kneleren kjører med hodet først, og to tannhjul lukker de lange armene samtidi
 
 Lad batteriet under portene 1–4. For å bytte det eller de seks AA-batteriene kobler du fra EV3, fjerner høyre stag og løfter av klossen.
 
-Vår egen modell, kontrollert i CAD, ennå ikke bygd.
-
 Stå bak roboten og se mot øynene. Venstre og høyre er de samme når bildet snur.
 
 Bruk et glatt, flatt gulv. Før hver tur slår du av motorene og retter høyre arm fremover som i trinn 63. Hold fingre og hår unna.
 
 Finn snap.py, catch.py og carry.py under Modellfiler nederst. Last ned én fil og velg Åpne kode i Brick Studio. Overfør programmet til EV3 og kjør det der.
 
-Rull en løs papirkule på 32–34 mm og høyst 2 g mellom putene på et brettet ark. Trekk vekk arket før armene lukker seg.
+Bruk en løs papirkule på 32–34 mm og høyst 2 g. La en lang, tynn papirhale stikke ut for å prøve grepet med carry.py. Hold hendene unna.
 
 🔴 **RU** · Наша разработка, проверена в САПР, ещё не собрана. Сначала проверьте захват на мягкой бумаге.
 
@@ -66,15 +62,13 @@ Rull en løs papirkule på 32–34 mm og høyst 2 g mellom putene på et brettet
 
 Заряжайте аккумулятор через гнездо под портами 1–4. Для замены аккумулятора или шести батареек AA отключите кабели от EV3, снимите правую распорку и поднимите блок.
 
-Наша разработка, проверена в САПР, ещё не собрана.
-
 Встаньте позади робота лицом к его глазам. При повороте рисунка стороны робота не меняются.
 
 Выберите ровный гладкий пол. Перед каждым запуском при выключенных моторах направьте правую лапу вперёд как на шаге 63. Берегите пальцы и волосы.
 
 Внизу в разделе «Файлы модели» есть snap.py, catch.py и carry.py. Скачайте файл и выберите «Открыть код» в Brick Studio. Перенесите программу на EV3 и запустите её там.
 
-По сложенному листу скатите между накладками рыхлый бумажный шарик диаметром 32–34 мм и массой до 2 г. Уберите лист до смыкания лап.
+Возьмите рыхлый бумажный шарик 32–34 мм до 2 г. Для carry.py оставьте длинный тонкий бумажный хвостик, чтобы проверить захват. Берегите руки.
 
 🔴 **DE** · Unser eigener Entwurf, im CAD geprüft, noch nicht gebaut. Teste den Griff zuerst mit weichem Papier.
 
@@ -88,15 +82,13 @@ Die Gottesanbeterin fährt mit dem Kopf voran und zwei Zahnräder schließen ihr
 
 Lade den Akku unter den Anschlüssen 1–4. Zum Wechsel des Akkus oder der sechs AA-Batterien ziehe die Kabel am EV3 ab, entferne die rechte Strebe und hebe den Stein an.
 
-Unser eigener Entwurf, im CAD geprüft, noch nicht gebaut.
-
 Schau von hinten in Blickrichtung des Roboters. Links und rechts bleiben beim Drehen des Bildes gleich.
 
 Nimm einen glatten, ebenen Boden. Stelle vor jedem Lauf den rechten Arm bei ausgeschalteten Motoren wie in Schritt 63 gerade nach vorn. Halte Finger und Haare fern.
 
 Unten unter Modelldateien findest du snap.py, catch.py und carry.py. Lade eine Datei herunter und wähle Code öffnen in Brick Studio. Übertrage das Programm auf den EV3 und starte es dort.
 
-Rolle eine lockere Papierkugel von 32–34 mm Durchmesser und höchstens 2 g über ein gefaltetes Blatt zwischen die Polster. Ziehe das Blatt vor dem Zugreifen weg.
+Nimm eine lockere Papierkugel mit 32–34 mm und höchstens 2 g. Lass für carry.py einen langen dünnen Papierstreifen zum Prüfen des Griffs herausragen. Halte die Hände fern.
 
 ## 1 · Build · Bygg · Сборка · Bauen
 
@@ -324,7 +316,7 @@ Rolle eine lockere Papierkugel von 32–34 mm Durchmesser und höchstens 2 g üb
 ### 10 / 91
 
 <table><tr>
-<td align="center"><img alt="32523" width="88" src="../../studio/guides/own/parts/32523-71.webp"><br><strong>1×</strong><br>32523</td>
+<td align="center"><img alt="32523" width="88" src="../../studio/guides/own/parts/32523-1.webp"><br><strong>1×</strong><br>32523</td>
 </tr></table>
 
 ![10](guide/10.webp)
@@ -332,18 +324,22 @@ Rolle eine lockere Papierkugel von 32–34 mm Durchmesser und höchstens 2 g üb
 **EN**
 
 1. From outside, press the bottom hole onto the blue pin. Hold the beam upright.
+2. Use a blue 3L beam. It locks in step 84.
 
 **NB**
 
 1. Trykk det nederste hullet på den blå pinnen utenfra. Hold bjelken loddrett.
+2. Bruk en blå 3L-bjelke. Den låses i trinn 84.
 
 **RU**
 
 1. Снаружи наденьте нижнее отверстие на синий штифт. Держите балку вертикально.
+2. Возьмите синюю балку 3L. Она закрепится на шаге 84.
 
 **DE**
 
 1. Drücke das untere Loch von außen auf den blauen Stift. Halte den Balken senkrecht.
+2. Nimm einen blauen 3L-Balken. Schritt 84 fixiert ihn.
 
 ### 11 / 91
 
@@ -617,7 +613,7 @@ Rolle eine lockere Papierkugel von 32–34 mm Durchmesser und höchstens 2 g üb
 ### 22 / 91
 
 <table><tr>
-<td align="center"><img alt="32523" width="88" src="../../studio/guides/own/parts/32523-71.webp"><br><strong>1×</strong><br>32523</td>
+<td align="center"><img alt="32523" width="88" src="../../studio/guides/own/parts/32523-1.webp"><br><strong>1×</strong><br>32523</td>
 </tr></table>
 
 ![22](guide/22.webp)
@@ -625,18 +621,22 @@ Rolle eine lockere Papierkugel von 32–34 mm Durchmesser und höchstens 2 g üb
 **EN**
 
 1. From outside, press the bottom hole onto the blue pin. Hold the beam upright.
+2. Use a blue 3L beam. It locks in step 84.
 
 **NB**
 
 1. Trykk det nederste hullet på den blå pinnen utenfra. Hold bjelken loddrett.
+2. Bruk en blå 3L-bjelke. Den låses i trinn 84.
 
 **RU**
 
 1. Снаружи наденьте нижнее отверстие на синий штифт. Держите балку вертикально.
+2. Возьмите синюю балку 3L. Она закрепится на шаге 84.
 
 **DE**
 
 1. Drücke das untere Loch von außen auf den blauen Stift. Halte den Balken senkrecht.
+2. Nimm einen blauen 3L-Balken. Schritt 84 fixiert ihn.
 
 ### 23 / 91
 
@@ -845,18 +845,22 @@ Rolle eine lockere Papierkugel von 32–34 mm Durchmesser und höchstens 2 g üb
 **EN**
 
 1. Press the blocks on from behind. Put the cross holes near the middle facing up.
+2. Hold the loose shelf level until step 84.
 
 **NB**
 
 1. Trykk klossene på bakfra. La krysshullene vende opp inn mot midten.
+2. Hold den løse hyllen vannrett til trinn 84.
 
 **RU**
 
 1. Прижмите блоки сзади. Крестовые отверстия ближе к середине смотрят вверх.
+2. Держите полку ровно до шага 84.
 
 **DE**
 
 1. Drücke die Verbinder von hinten auf. Die Kreuzlöcher liegen innen und zeigen nach oben.
+2. Halte die lose Ablage bis Schritt 84 waagerecht.
 
 ### 32 / 91
 
@@ -1739,7 +1743,7 @@ Rolle eine lockere Papierkugel von 32–34 mm Durchmesser und höchstens 2 g üb
 
 <table><tr>
 <td align="center"><img alt="6536" width="88" src="../../studio/guides/own/parts/6536-71.webp"><br><strong>1×</strong><br>6536</td>
-<td align="center"><img alt="32523" width="88" src="../../studio/guides/own/parts/32523-71.webp"><br><strong>1×</strong><br>32523</td>
+<td align="center"><img alt="32523" width="88" src="../../studio/guides/own/parts/32523-1.webp"><br><strong>1×</strong><br>32523</td>
 </tr></table>
 
 ![68](guide/68.webp)
@@ -1748,21 +1752,25 @@ Rolle eine lockere Papierkugel von 32–34 mm Durchmesser und höchstens 2 g üb
 
 1. From the right, fit the lower block, cross hole up and to the rear.
 2. Press the 3L beam onto the upper pins.
+3. Use blue here too.
 
 **NB**
 
 1. Sett på den nederste klossen fra høyre med krysshullet opp og bakover.
 2. Trykk 3L-bjelken på de øverste pinnene.
+3. Bruk blått her også.
 
 **RU**
 
 1. Справа установите нижний блок крестовым отверстием вверх и назад.
 2. Наденьте балку 3L на верхние штифты.
+3. Здесь тоже нужна синяя балка.
 
 **DE**
 
 1. Drücke den unteren Verbinder von rechts auf, Kreuzloch hinten nach oben.
 2. Drücke den 3L-Balken auf die oberen Stifte.
+3. Nimm auch hier Blau.
 
 ### 69 / 91
 
@@ -1799,18 +1807,22 @@ Rolle eine lockere Papierkugel von 32–34 mm Durchmesser und höchstens 2 g üb
 **EN**
 
 1. From inside, press the red beam on by its second hole from the bottom. Point the hook forwards.
+2. Hold the hook until step 79.
 
 **NB**
 
 1. Trykk på den røde bjelken innenfra med det andre hullet nedenfra. La kroken peke fremover.
+2. Hold kroken til trinn 79.
 
 **RU**
 
 1. Изнутри наденьте красную балку вторым отверстием снизу. Направьте крючок вперёд.
+2. Держите крюк до шага 79.
 
 **DE**
 
 1. Drücke den roten Balken von innen mit dem zweiten Loch von unten auf. Der Haken zeigt nach vorn.
+2. Halte den Haken bis Schritt 79.
 
 ### 71 / 91
 
@@ -1847,18 +1859,22 @@ Rolle eine lockere Papierkugel von 32–34 mm Durchmesser und höchstens 2 g üb
 **EN**
 
 1. Slide the front hole of the sensor foot onto the pin from the left. Face the eyes forwards.
+2. Support the sensor until step 79.
 
 **NB**
 
 1. Skyv det fremre hullet i sensorfoten på pinnen fra venstre. Vend øynene fremover.
+2. Støtt sensoren til trinn 79.
 
 **RU**
 
 1. Слева наденьте переднее отверстие опоры датчика на штифт. Направьте глаза вперёд.
+2. Поддерживайте датчик до шага 79.
 
 **DE**
 
 1. Schiebe das vordere Loch des Sensorfußes von links auf den Stift. Die Augen zeigen nach vorn.
+2. Stütze den Sensor bis Schritt 79.
 
 ### 73 / 91
 
@@ -2332,21 +2348,25 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 
 1. Point the right arm straight ahead. Keep fingers clear.
 2. Try snap.py under Model files at the bottom. Use Open code in Brick Studio.
+3. Tell us how your build went.
 
 **NB**
 
 1. Rett høyre arm fremover. Hold fingrene unna.
 2. Prøv snap.py under Modellfiler nederst. Bruk Åpne kode i Brick Studio.
+3. Fortell hvordan det gikk å bygge.
 
 **RU**
 
 1. Направьте правую лапу прямо. Уберите пальцы.
 2. Попробуйте snap.py в разделе «Файлы модели» внизу. Нажмите «Открыть код» в Brick Studio.
+3. Расскажите, как прошла сборка.
 
 **DE**
 
 1. Richte den rechten Arm gerade nach vorn. Halte die Finger fern.
 2. Teste snap.py unter Modelldateien unten. Wähle Code öffnen in Brick Studio.
+3. Berichte uns, wie der Bau lief.
 
 ## 2 · Change the batteries · Bytt batterier · Замена батарей · Batterien wechseln
 
@@ -2358,21 +2378,25 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 
 1. Switch off and unplug all four leads at the EV3.
 2. Support the neck and pull the 9L brace off to the right.
+3. The next two pictures omit the four loose leads. Leave them on the motors and sensor.
 
 **NB**
 
 1. Slå av og trekk ut alle fire kablene fra EV3.
 2. Støtt halsen og trekk 9L-staget av mot høyre.
+3. De to batteribildene skjuler de fire løse ledningene. La dem sitte på motorene og sensoren.
 
 **RU**
 
 1. Выключите EV3 и отсоедините от него все четыре кабеля.
 2. Придержите шею и снимите распорку 9L вправо.
+3. На двух рисунках замены нет четырёх проводов. Оставьте их на моторах и датчике.
 
 **DE**
 
 1. Schalte aus und ziehe alle vier Kabel am EV3 ab.
 2. Stütze den Hals und ziehe die 9L-Strebe nach rechts ab.
+3. Beide Batteriebilder lassen die vier losen Kabel weg. Lass sie an Motoren und Sensor.
 
 ### 2.2
 
@@ -2397,6 +2421,14 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 
 1. Hebe den EV3 gerade von den Stiften. Wechsle den Akku oder die Batterien.
 2. Setze den EV3 mit seinen zwei Seitenstiften wieder ein, dann die Strebe. Verbinde die Kabel wie in Schritt 87–90.
+
+Guide redesign and drawings: Andrey Chesnokov
+
+Ny veiledning og tegninger: Andrey Chesnokov
+
+Переработка инструкции и рисунки: Andrey Chesnokov
+
+Überarbeitung der Anleitung und Zeichnungen: Andrey Chesnokov
 
 Drawn by Brick Studio · Model inspired by FLLCasts · CC BY-SA 4.0 · LDraw.org (CC BY 2.0 / 4.0)
 

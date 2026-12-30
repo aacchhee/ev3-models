@@ -44,12 +44,6 @@
   ],
   "use": [
     [
-      "Our own design, checked in CAD, not built yet.",
-      "Vår egen modell, kontrollert i CAD, ennå ikke bygd.",
-      "Наша разработка, проверена в САПР, ещё не собрана.",
-      "Unser eigener Entwurf, im CAD geprüft, noch nicht gebaut."
-    ],
-    [
       "Stand behind the robot and look towards its eyes. Left and right stay the same when the picture turns.",
       "Stå bak roboten og se mot øynene. Venstre og høyre er de samme når bildet snur.",
       "Встаньте позади робота лицом к его глазам. При повороте рисунка стороны робота не меняются.",
@@ -68,10 +62,10 @@
       "Unten unter Modelldateien findest du snap.py, catch.py und carry.py. Lade eine Datei herunter und wähle Code öffnen in Brick Studio. Übertrage das Programm auf den EV3 und starte es dort."
     ],
     [
-      "Roll a loose paper ball, 32–34 mm across and at most 2 g, between the pads on a folded sheet. Pull the sheet away before the arms close.",
-      "Rull en løs papirkule på 32–34 mm og høyst 2 g mellom putene på et brettet ark. Trekk vekk arket før armene lukker seg.",
-      "По сложенному листу скатите между накладками рыхлый бумажный шарик диаметром 32–34 мм и массой до 2 г. Уберите лист до смыкания лап.",
-      "Rolle eine lockere Papierkugel von 32–34 mm Durchmesser und höchstens 2 g über ein gefaltetes Blatt zwischen die Polster. Ziehe das Blatt vor dem Zugreifen weg."
+      "Use a loose paper ball, 32–34 mm and at most 2 g. For carry.py leave a long thin paper tail to test the grip. Keep hands clear.",
+      "Bruk en løs papirkule på 32–34 mm og høyst 2 g. La en lang, tynn papirhale stikke ut for å prøve grepet med carry.py. Hold hendene unna.",
+      "Возьмите рыхлый бумажный шарик 32–34 мм до 2 г. Для carry.py оставьте длинный тонкий бумажный хвостик, чтобы проверить захват. Берегите руки.",
+      "Nimm eine lockere Papierkugel mit 32–34 mm und höchstens 2 g. Lass für carry.py einen langen dünnen Papierstreifen zum Prüfen des Griffs herausragen. Halte die Hände fern."
     ]
   ],
   "power": [
@@ -170,12 +164,12 @@
     },
     {
       "text": [
-        "From outside, press the bottom hole onto the blue pin. Hold the beam upright.",
-        "Trykk det nederste hullet på den blå pinnen utenfra. Hold bjelken loddrett.",
-        "Снаружи наденьте нижнее отверстие на синий штифт. Держите балку вертикально.",
-        "Drücke das untere Loch von außen auf den blauen Stift. Halte den Balken senkrecht."
+        "From outside, press the bottom hole onto the blue pin. Hold the beam upright.\nUse a blue 3L beam. It locks in step 84.",
+        "Trykk det nederste hullet på den blå pinnen utenfra. Hold bjelken loddrett.\nBruk en blå 3L-bjelke. Den låses i trinn 84.",
+        "Снаружи наденьте нижнее отверстие на синий штифт. Держите балку вертикально.\nВозьмите синюю балку 3L. Она закрепится на шаге 84.",
+        "Drücke das untere Loch von außen auf den blauen Stift. Halte den Balken senkrecht.\nNimm einen blauen 3L-Balken. Schritt 84 fixiert ihn."
       ],
-      "parts": "32523-71:1"
+      "parts": "32523-1:1"
     },
     {
       "text": [
@@ -284,12 +278,12 @@
     },
     {
       "text": [
-        "From outside, press the bottom hole onto the blue pin. Hold the beam upright.",
-        "Trykk det nederste hullet på den blå pinnen utenfra. Hold bjelken loddrett.",
-        "Снаружи наденьте нижнее отверстие на синий штифт. Держите балку вертикально.",
-        "Drücke das untere Loch von außen auf den blauen Stift. Halte den Balken senkrecht."
+        "From outside, press the bottom hole onto the blue pin. Hold the beam upright.\nUse a blue 3L beam. It locks in step 84.",
+        "Trykk det nederste hullet på den blå pinnen utenfra. Hold bjelken loddrett.\nBruk en blå 3L-bjelke. Den låses i trinn 84.",
+        "Снаружи наденьте нижнее отверстие на синий штифт. Держите балку вертикально.\nВозьмите синюю балку 3L. Она закрепится на шаге 84.",
+        "Drücke das untere Loch von außen auf den blauen Stift. Halte den Balken senkrecht.\nNimm einen blauen 3L-Balken. Schritt 84 fixiert ihn."
       ],
-      "parts": "32523-71:1"
+      "parts": "32523-1:1"
     },
     {
       "text": [
@@ -371,10 +365,10 @@
     },
     {
       "text": [
-        "Press the blocks on from behind. Put the cross holes near the middle facing up.",
-        "Trykk klossene på bakfra. La krysshullene vende opp inn mot midten.",
-        "Прижмите блоки сзади. Крестовые отверстия ближе к середине смотрят вверх.",
-        "Drücke die Verbinder von hinten auf. Die Kreuzlöcher liegen innen und zeigen nach oben."
+        "Press the blocks on from behind. Put the cross holes near the middle facing up.\nHold the loose shelf level until step 84.",
+        "Trykk klossene på bakfra. La krysshullene vende opp inn mot midten.\nHold den løse hyllen vannrett til trinn 84.",
+        "Прижмите блоки сзади. Крестовые отверстия ближе к середине смотрят вверх.\nДержите полку ровно до шага 84.",
+        "Drücke die Verbinder von hinten auf. Die Kreuzlöcher liegen innen und zeigen nach oben.\nHalte die lose Ablage bis Schritt 84 waagerecht."
       ],
       "parts": "6536-71:2"
     },
@@ -734,12 +728,12 @@
     },
     {
       "text": [
-        "From the right, fit the lower block, cross hole up and to the rear.\nPress the 3L beam onto the upper pins.",
-        "Sett på den nederste klossen fra høyre med krysshullet opp og bakover.\nTrykk 3L-bjelken på de øverste pinnene.",
-        "Справа установите нижний блок крестовым отверстием вверх и назад.\nНаденьте балку 3L на верхние штифты.",
-        "Drücke den unteren Verbinder von rechts auf, Kreuzloch hinten nach oben.\nDrücke den 3L-Balken auf die oberen Stifte."
+        "From the right, fit the lower block, cross hole up and to the rear.\nPress the 3L beam onto the upper pins.\nUse blue here too.",
+        "Sett på den nederste klossen fra høyre med krysshullet opp og bakover.\nTrykk 3L-bjelken på de øverste pinnene.\nBruk blått her også.",
+        "Справа установите нижний блок крестовым отверстием вверх и назад.\nНаденьте балку 3L на верхние штифты.\nЗдесь тоже нужна синяя балка.",
+        "Drücke den unteren Verbinder von rechts auf, Kreuzloch hinten nach oben.\nDrücke den 3L-Balken auf die oberen Stifte.\nNimm auch hier Blau."
       ],
-      "parts": "6536-71:1 32523-71:1"
+      "parts": "6536-71:1 32523-1:1"
     },
     {
       "text": [
@@ -752,10 +746,10 @@
     },
     {
       "text": [
-        "From inside, press the red beam on by its second hole from the bottom. Point the hook forwards.",
-        "Trykk på den røde bjelken innenfra med det andre hullet nedenfra. La kroken peke fremover.",
-        "Изнутри наденьте красную балку вторым отверстием снизу. Направьте крючок вперёд.",
-        "Drücke den roten Balken von innen mit dem zweiten Loch von unten auf. Der Haken zeigt nach vorn."
+        "From inside, press the red beam on by its second hole from the bottom. Point the hook forwards.\nHold the hook until step 79.",
+        "Trykk på den røde bjelken innenfra med det andre hullet nedenfra. La kroken peke fremover.\nHold kroken til trinn 79.",
+        "Изнутри наденьте красную балку вторым отверстием снизу. Направьте крючок вперёд.\nДержите крюк до шага 79.",
+        "Drücke den roten Balken von innen mit dem zweiten Loch von unten auf. Der Haken zeigt nach vorn.\nHalte den Haken bis Schritt 79."
       ],
       "parts": "32140-4:1"
     },
@@ -770,10 +764,10 @@
     },
     {
       "text": [
-        "Slide the front hole of the sensor foot onto the pin from the left. Face the eyes forwards.",
-        "Skyv det fremre hullet i sensorfoten på pinnen fra venstre. Vend øynene fremover.",
-        "Слева наденьте переднее отверстие опоры датчика на штифт. Направьте глаза вперёд.",
-        "Schiebe das vordere Loch des Sensorfußes von links auf den Stift. Die Augen zeigen nach vorn."
+        "Slide the front hole of the sensor foot onto the pin from the left. Face the eyes forwards.\nSupport the sensor until step 79.",
+        "Skyv det fremre hullet i sensorfoten på pinnen fra venstre. Vend øynene fremover.\nStøtt sensoren til trinn 79.",
+        "Слева наденьте переднее отверстие опоры датчика на штифт. Направьте глаза вперёд.\nПоддерживайте датчик до шага 79.",
+        "Schiebe das vordere Loch des Sensorfußes von links auf den Stift. Die Augen zeigen nach vorn.\nStütze den Sensor bis Schritt 79."
       ],
       "parts": "95652-15:1"
     },
@@ -953,19 +947,19 @@
     },
     {
       "text": [
-        "Point the right arm straight ahead. Keep fingers clear.\nTry snap.py under Model files at the bottom. Use Open code in Brick Studio.",
-        "Rett høyre arm fremover. Hold fingrene unna.\nPrøv snap.py under Modellfiler nederst. Bruk Åpne kode i Brick Studio.",
-        "Направьте правую лапу прямо. Уберите пальцы.\nПопробуйте snap.py в разделе «Файлы модели» внизу. Нажмите «Открыть код» в Brick Studio.",
-        "Richte den rechten Arm gerade nach vorn. Halte die Finger fern.\nTeste snap.py unter Modelldateien unten. Wähle Code öffnen in Brick Studio."
+        "Point the right arm straight ahead. Keep fingers clear.\nTry snap.py under Model files at the bottom. Use Open code in Brick Studio.\nTell us how your build went.",
+        "Rett høyre arm fremover. Hold fingrene unna.\nPrøv snap.py under Modellfiler nederst. Bruk Åpne kode i Brick Studio.\nFortell hvordan det gikk å bygge.",
+        "Направьте правую лапу прямо. Уберите пальцы.\nПопробуйте snap.py в разделе «Файлы модели» внизу. Нажмите «Открыть код» в Brick Studio.\nРасскажите, как прошла сборка.",
+        "Richte den rechten Arm gerade nach vorn. Halte die Finger fern.\nTeste snap.py unter Modelldateien unten. Wähle Code öffnen in Brick Studio.\nBerichte uns, wie der Bau lief."
       ],
       "parts": ""
     },
     {
       "text": [
-        "Switch off and unplug all four leads at the EV3.\nSupport the neck and pull the 9L brace off to the right.",
-        "Slå av og trekk ut alle fire kablene fra EV3.\nStøtt halsen og trekk 9L-staget av mot høyre.",
-        "Выключите EV3 и отсоедините от него все четыре кабеля.\nПридержите шею и снимите распорку 9L вправо.",
-        "Schalte aus und ziehe alle vier Kabel am EV3 ab.\nStütze den Hals und ziehe die 9L-Strebe nach rechts ab."
+        "Switch off and unplug all four leads at the EV3.\nSupport the neck and pull the 9L brace off to the right.\nThe next two pictures omit the four loose leads. Leave them on the motors and sensor.",
+        "Slå av og trekk ut alle fire kablene fra EV3.\nStøtt halsen og trekk 9L-staget av mot høyre.\nDe to batteribildene skjuler de fire løse ledningene. La dem sitte på motorene og sensoren.",
+        "Выключите EV3 и отсоедините от него все четыре кабеля.\nПридержите шею и снимите распорку 9L вправо.\nНа двух рисунках замены нет четырёх проводов. Оставьте их на моторах и датчике.",
+        "Schalte aus und ziehe alle vier Kabel am EV3 ab.\nStütze den Hals und ziehe die 9L-Strebe nach rechts ab.\nBeide Batteriebilder lassen die vier losen Kabel weg. Lass sie an Motoren und Sensor."
       ],
       "parts": "",
       "optional": 1

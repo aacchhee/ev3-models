@@ -9,10 +9,10 @@
     {
       "id": "unbrace",
       "text": [
-        "Switch off and unplug all four leads at the EV3.\nSupport the neck and pull the 9L brace off to the right.",
-        "Slå av og trekk ut alle fire kablene fra EV3.\nStøtt halsen og trekk 9L-staget av mot høyre.",
-        "Выключите EV3 и отсоедините от него все четыре кабеля.\nПридержите шею и снимите распорку 9L вправо.",
-        "Schalte aus und ziehe alle vier Kabel am EV3 ab.\nStütze den Hals und ziehe die 9L-Strebe nach rechts ab."
+        "Switch off and unplug all four leads at the EV3.\nSupport the neck and pull the 9L brace off to the right.\nThe next two pictures omit the four loose leads. Leave them on the motors and sensor.",
+        "Slå av og trekk ut alle fire kablene fra EV3.\nStøtt halsen og trekk 9L-staget av mot høyre.\nDe to batteribildene skjuler de fire løse ledningene. La dem sitte på motorene og sensoren.",
+        "Выключите EV3 и отсоедините от него все четыре кабеля.\nПридержите шею и снимите распорку 9L вправо.\nНа двух рисунках замены нет четырёх проводов. Оставьте их на моторах и датчике.",
+        "Schalte aus und ziehe alle vier Kabel am EV3 ab.\nStütze den Hals und ziehe die 9L-Strebe nach rechts ab.\nBeide Batteriebilder lassen die vier losen Kabel weg. Lass sie an Motoren und Sensor."
       ],
       "image": "guide/92.webp"
     },

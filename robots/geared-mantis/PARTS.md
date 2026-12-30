@@ -12,7 +12,7 @@ One Education Core Set 45544. Fit its rechargeable battery before mounting the E
 | 2 | Technic Beam 2 x 4 Liftarm Bent 90 | `32140` | Red (4) | 70 × 1, 73 × 1 |
 | 2 | Technic Beam 3 x 7 Liftarm Bent 53.13 | `32271` | Light bluish grey (71) | 39 × 1, 47 × 1 |
 | 2 | Technic Beam 15 | `32278` | White (15) | 66 × 1, 75 × 1 |
-| 3 | Technic Beam 3 | `32523` | Light bluish grey (71) | 10 × 1, 22 × 1, 68 × 1 |
+| 3 | Technic Beam 3 | `32523` | Blue (1) | 10 × 1, 22 × 1, 68 × 1 |
 | 2 | Technic Beam 7 | `32524` | Light bluish grey (71) | 33 × 2 |
 | 4 | Technic Beam 11 | `32525` | Light bluish grey (71) | 5 × 1, 17 × 1, 41 × 1, 49 × 1 |
 | 2 | Technic Beam 3 x 5 Bent 90 | `32526` | White (15) | 29 × 2 |
