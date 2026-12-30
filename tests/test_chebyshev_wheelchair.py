@@ -39,6 +39,8 @@ class Trace(Simulator):
         self.trace.append([self.now, *event])
 
     def read(self, kind, port=0):
+        if kind == "button" and not hasattr(self, "opening"):
+            self.opening = {k: v[0] for k, v in self.screen.items()}
         if kind == "angle":
             return round(math.degrees((travel(-self.position["C"])-travel(-self.position["B"]))/88))
         if kind == "distance" and self.inputs.get("wall"):
@@ -72,6 +74,10 @@ class ChairTests(TestCase):
     def test_short_floor_trial(self):
         trace = [[.12, 1], [.28, 0]]
         sim = self.ride("drive", button0=trace)
+        self.assertEqual(sim.opening["0,0"], "Test LEFT")
+        self.assertEqual(sim.opening["0,10"], "Run RIGHT")
+        self.assertEqual(sim.screen["0,0"][0], "Forward?")
+        self.assertEqual(sim.screen["0,10"][0], "Reset 123-130")
         for port in "CB":
             self.assertAlmostEqual(-sim.position[port], 55, delta=2)
             self.assertGreater(travel(-sim.position[port]), 41)

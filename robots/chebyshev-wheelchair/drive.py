@@ -20,7 +20,7 @@ def lesson(robot: ClassroomRobot):
     trial = False
     if safe:
         robot.write("Test LEFT")
-        robot.write("Run RIGHT", 1)
+        robot.write("Run RIGHT", 2)
         # Require release, a fresh selection and release again.
         arming = 0
         while safe and arming < 3:
@@ -252,7 +252,7 @@ def lesson(robot: ClassroomRobot):
         robot.write("Drive fault")
     elif trial:
         robot.write("Forward?")
-        robot.write("Reset 128-130", 1)
+        robot.write("Reset 123-130", 2)
     else:
         robot.write("L / R degrees")
         robot.write(left, 2)
