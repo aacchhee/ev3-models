@@ -102,6 +102,12 @@ def panel(kind):
         label(188,w,'28 mm',green)
         p.line((275,w,u-38,w),green,5)
         p.polygon([(u-51,w-12),(u-51,w+12),(u-26,w)],green)
+    if kind=="tap":
+        label(190,340,"RIGHT",green)
+        label(190,415,"1 ×",ink)
+    if kind=="return":
+        label(168,340,"Down",red)
+        label(168,415,"Open",green)
     if kind in ['hand','tap','return']:
         label(196,704,'19 mm',red)
         p.line((282,704,435,704),red,4)

@@ -342,11 +342,11 @@
 
 ## 39 / 53
 
-<img src="../../studio/guides/own/parts/32524-71.webp" width="73" alt="32524"> **1×** 32524 <img src="../../studio/guides/length-7.svg" width="25" alt="7">
+<img src="../../studio/guides/own/parts/40490-71.webp" width="73" alt="40490"> **1×** 40490 <img src="../../studio/guides/length-9.svg" width="25" alt="9">
 
 ![39](guide/39.webp)
 
-1. Надень крайние отверстия задней опоры на штифты.
+1. Надень отверстия 2 и 8 задней опоры на штифты.
 
 ## 40 / 53
 
@@ -358,11 +358,11 @@
 
 ## 41 / 53
 
-<img src="../../studio/guides/own/parts/32524-71.webp" width="73" alt="32524"> **1×** 32524 <img src="../../studio/guides/length-7.svg" width="25" alt="7">
+<img src="../../studio/guides/own/parts/40490-71.webp" width="73" alt="40490"> **1×** 40490 <img src="../../studio/guides/length-9.svg" width="25" alt="9">
 
 ![41](guide/41.webp)
 
-1. Надень переднюю опору.
+1. Надень переднюю опору отверстиями 2 и 8.
 2. Поставь EV3 справа портами 1–4 к себе.
 
 ## 42 / 53

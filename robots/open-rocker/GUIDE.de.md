@@ -342,11 +342,11 @@ Lade press.py unten unter Modelldateien herunter. Wähle in Brick Studio „Code
 
 ## 39 / 53
 
-<img src="../../studio/guides/own/parts/32524-71.webp" width="73" alt="32524"> **1×** 32524 <img src="../../studio/guides/length-7.svg" width="25" alt="7">
+<img src="../../studio/guides/own/parts/40490-71.webp" width="73" alt="40490"> **1×** 40490 <img src="../../studio/guides/length-9.svg" width="25" alt="9">
 
 ![39](guide/39.webp)
 
-1. Drück die Endlöcher des hinteren Fußes auf die Stifte.
+1. Drück Loch 2 und 8 des hinteren Fußes auf die Stifte.
 
 ## 40 / 53
 
@@ -358,11 +358,11 @@ Lade press.py unten unter Modelldateien herunter. Wähle in Brick Studio „Code
 
 ## 41 / 53
 
-<img src="../../studio/guides/own/parts/32524-71.webp" width="73" alt="32524"> **1×** 32524 <img src="../../studio/guides/length-7.svg" width="25" alt="7">
+<img src="../../studio/guides/own/parts/40490-71.webp" width="73" alt="40490"> **1×** 40490 <img src="../../studio/guides/length-9.svg" width="25" alt="9">
 
 ![41](guide/41.webp)
 
-1. Drück den vorderen Fuß auf.
+1. Nimm Loch 2 und 8 am vorderen Fuß.
 2. Stell den EV3 rechts auf. Die Anschlüsse 1 bis 4 zeigen zu dir.
 
 ## 42 / 53

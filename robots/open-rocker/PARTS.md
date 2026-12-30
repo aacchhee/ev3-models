@@ -10,13 +10,13 @@
 
 <img src="../../studio/guides/own/parts/32523-0.webp" width="73" alt="32523"> **5×** 32523
 
-<img src="../../studio/guides/own/parts/32524-71.webp" width="73" alt="32524"> **5×** 32524 <img src="../../studio/guides/length-7.svg" width="25" alt="7">
+<img src="../../studio/guides/own/parts/32524-71.webp" width="73" alt="32524"> **3×** 32524 <img src="../../studio/guides/length-7.svg" width="25" alt="7">
 
 <img src="../../studio/guides/own/parts/32525-4.webp" width="73" alt="32525"> **1×** 32525 <img src="../../studio/guides/length-11.svg" width="25" alt="11">
 
 <img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **9×** 3713
 
-<img src="../../studio/guides/own/parts/40490-71.webp" width="73" alt="40490"> **2×** 40490 <img src="../../studio/guides/length-9.svg" width="25" alt="9">
+<img src="../../studio/guides/own/parts/40490-71.webp" width="73" alt="40490"> **4×** 40490 <img src="../../studio/guides/length-9.svg" width="25" alt="9">
 
 <img src="../../studio/guides/own/parts/44294-71.webp" width="73" alt="44294"> **4×** 44294 <img src="../../studio/guides/length-7.svg" width="25" alt="7">
 

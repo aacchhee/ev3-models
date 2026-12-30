@@ -342,11 +342,11 @@ Download press.py under Model files at the bottom of the page. In Brick Studio c
 
 ## 39 / 53
 
-<img src="../../studio/guides/own/parts/32524-71.webp" width="73" alt="32524"> **1×** 32524 <img src="../../studio/guides/length-7.svg" width="25" alt="7">
+<img src="../../studio/guides/own/parts/40490-71.webp" width="73" alt="40490"> **1×** 40490 <img src="../../studio/guides/length-9.svg" width="25" alt="9">
 
 ![39](guide/39.webp)
 
-1. Press both end holes onto the pins to make the rear foot.
+1. Press holes 2 and 8 onto the pins for the rear foot.
 
 ## 40 / 53
 
@@ -358,11 +358,11 @@ Download press.py under Model files at the bottom of the page. In Brick Studio c
 
 ## 41 / 53
 
-<img src="../../studio/guides/own/parts/32524-71.webp" width="73" alt="32524"> **1×** 32524 <img src="../../studio/guides/length-7.svg" width="25" alt="7">
+<img src="../../studio/guides/own/parts/40490-71.webp" width="73" alt="40490"> **1×** 40490 <img src="../../studio/guides/length-9.svg" width="25" alt="9">
 
 ![41](guide/41.webp)
 
-1. Press on the front foot.
+1. Use holes 2 and 8 for the front foot.
 2. Stand the EV3 on the right. Point ports 1 to 4 towards you.
 
 ## 42 / 53

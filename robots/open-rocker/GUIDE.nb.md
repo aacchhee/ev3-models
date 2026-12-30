@@ -342,11 +342,11 @@ Last ned press.py fra Modellfiler nederst på siden. Velg Åpne kode i Brick Stu
 
 ## 39 / 53
 
-<img src="../../studio/guides/own/parts/32524-71.webp" width="73" alt="32524"> **1×** 32524 <img src="../../studio/guides/length-7.svg" width="25" alt="7">
+<img src="../../studio/guides/own/parts/40490-71.webp" width="73" alt="40490"> **1×** 40490 <img src="../../studio/guides/length-9.svg" width="25" alt="9">
 
 ![39](guide/39.webp)
 
-1. Trykk begge endehullene på pinnene for å lage bakfoten.
+1. Trykk hull 2 og 8 på pinnene for å lage bakfoten.
 
 ## 40 / 53
 
@@ -358,11 +358,11 @@ Last ned press.py fra Modellfiler nederst på siden. Velg Åpne kode i Brick Stu
 
 ## 41 / 53
 
-<img src="../../studio/guides/own/parts/32524-71.webp" width="73" alt="32524"> **1×** 32524 <img src="../../studio/guides/length-7.svg" width="25" alt="7">
+<img src="../../studio/guides/own/parts/40490-71.webp" width="73" alt="40490"> **1×** 40490 <img src="../../studio/guides/length-9.svg" width="25" alt="9">
 
 ![41](guide/41.webp)
 
-1. Trykk på den fremre foten.
+1. Bruk hull 2 og 8 i den fremre foten.
 2. Sett EV3 til høyre med port 1 til 4 mot deg.
 
 ## 42 / 53
