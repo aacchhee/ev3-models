@@ -1626,28 +1626,6 @@ kraz3:
         - page: 99
           text: ["Add the long side arms. Build the separate beacon frame last, with two red blades pointing up.", "Fest de lange armene på sidene. Bygg den løse rammen til senderen til slutt med to røde blader opp.", "Добавьте длинные боковые рычаги. Напоследок соберите отдельную рамку маяка с двумя красными лопастями вверх.", "Bringe die langen Seitenarme an. Baue zuletzt den separaten Rahmen der Fernsteuerung mit zwei roten Blättern nach oben."]
 
-mr-b3am:
-  credit: ["Kenneth R. Madsen · LEGO · 31313", "Kenneth R. Madsen · LEGO · 31313", "Kenneth R. Madsen · LEGO · 31313", "Kenneth R. Madsen · LEGO · 31313"]
-  chapters:
-    - title: ["Feed rollers", "Matevalser", "Подающие ролики", "Einzugsrollen"]
-      steps:
-        - page: 2
-          text: ["Join the grey frames with red connectors. Slide four axles through them and mount the four tyres in two rows.", "Fest de grå rammene med røde koblinger. Skyv fire akslinger gjennom og sett på de fire dekkene i to rader.", "Соедините серые рамы красными деталями. Проденьте четыре оси и поставьте четыре шины в два ряда.", "Verbinde die grauen Rahmen mit roten Verbindern. Schiebe vier Achsen hindurch und montiere die vier Reifen in zwei Reihen."]
-        - page: 11
-          text: ["Build the second frame and slide it over the exposed axles. Fit the four black gears on the outside.", "Bygg den andre rammen og skyv den over de frie akslingene. Sett de fire svarte tannhjulene på utsiden.", "Соберите вторую раму и наденьте её на свободные концы осей. Снаружи поставьте четыре чёрные шестерни.", "Baue den zweiten Rahmen und schiebe ihn über die freien Achsenden. Setze die vier schwarzen Zahnräder außen auf."]
-        - page: 21
-          text: ["Build the small white guide. Fit the black supports below the rollers and check the opening between them.", "Bygg den lille hvite føringen. Fest de svarte støttene under valsene og sjekk åpningen mellom dem.", "Соберите маленькую белую направляющую. Закрепите чёрные опоры под роликами и проверьте просвет между ними.", "Baue die kleine weiße Führung. Setze die schwarzen Stützen unter die Rollen und prüfe die Öffnung dazwischen."]
-        - page: 35
-          text: ["Fit the colour sensor in the red and black holder. Attach it beside the rollers with its window facing the beam path.", "Fest fargesensoren i den røde og svarte holderen. Monter den ved valsene med vinduet mot banen til bjelken.", "Поставьте датчик цвета в красно-чёрный держатель. Закрепите у роликов окошком к пути балки.", "Stecke den Farbsensor in den rot-schwarzen Halter. Befestige ihn neben den Rollen mit dem Fenster zur Balkenführung."]
-    - title: ["Motor and guides", "Motor og føringer", "Мотор и направляющие", "Motor und Führungen"]
-      steps:
-        - page: 45
-          text: ["Mount the medium motor at the top of the tall side frame. Check the spacing of the red crosspieces.", "Monter den mellomstore motoren øverst på den høye siderammen. Sjekk avstanden mellom de røde tverrstykkene.", "Закрепите средний мотор вверху высокой боковой рамы. Сверьте расстояния между красными перекладинами.", "Setze den mittleren Motor oben an den hohen Seitenrahmen. Prüfe die Abstände der roten Querstücke."]
-        - page: 57
-          text: ["Fit the white panels. Push the motor frame onto the roller assembly from the gear side. Align the openings before pressing the pins in.", "Fest de hvite platene. Skyv motorrammen på valsene fra tannhjulssiden. Rett inn åpningene før du trykker pinnene inn.", "Поставьте белые панели. Надвиньте раму мотора на узел роликов со стороны шестерён. Совместите отверстия до установки штифтов.", "Setze die weißen Platten auf. Schiebe den Motorrahmen von der Zahnradseite auf die Rollen. Richte die Löcher vor dem Eindrücken der Stifte aus."]
-        - page: 77
-          text: ["Extend the two rails to support the EV3. Attach the brick at an angle and follow the blue and green cable paths.", "Forleng de to skinnene til støtte for EV3. Fest klossen på skrå og følg de blå og grønne kabellinjene.", "Удлините две опорные рейки для EV3. Установите блок под углом и проведите кабели по синей и зелёной линиям.", "Verlängere beide Schienen als Stütze für den EV3. Bringe ihn schräg an und folge den blauen und grünen Kabelwegen."]
-
 wack3m:
   credit: ["Martyn Boogaarts · LEGO · 31313", "Martyn Boogaarts · LEGO · 31313", "Martyn Boogaarts · LEGO · 31313", "Martyn Boogaarts · LEGO · 31313"]
   chapters:

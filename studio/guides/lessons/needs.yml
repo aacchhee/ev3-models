@@ -2,6 +2,11 @@
 # For longer lists, group the rows by purpose. Only secondary details are folded.
 # Shared guides can override the family note for a particular version.
 bobb3e: ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
+mr-b3am:
+  base:
+    - ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
+  start:
+    - ["Set aside two 25 cm cables. Colours in the pictures help you follow each cable.", "Legg til side to kabler på 25 cm. Fargene på bildene hjelper deg å følge hver kabel.", "Отложите два кабеля по 25 см. Цвет на рисунках помогает проследить путь каждого кабеля.", "Lege zwei 25 cm lange Kabel bereit. Die Farben zeigen den Weg jedes Kabels."]
 color-sorter:
   base:
     - ["Core Set 45544 with its rechargeable battery", "Grunnsett 45544 med oppladbart batteri", "Базовый набор 45544 с аккумулятором", "Basis-Set 45544 mit Akku"]

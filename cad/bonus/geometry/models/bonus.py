@@ -146,7 +146,8 @@ def generate(robot, tmp, library, check, draft=None, only=()):
     steps, eye, digest = source["STEPS"], camera(source["EYE"]), source["SHA256"].lower()
     if not re.fullmatch("[0-9a-f]{64}", digest):
         raise ValueError("Missing PDF digest")
-    lines = [f"0 {title} | LEGO MINDSTORMS EV3 31313 | static review",
+    kind = "model" if "plan" in source else "review"
+    lines = [f"0 {title} | LEGO MINDSTORMS EV3 31313 | static {kind}",
              "0 Name: model.ldr", f"0 // Design by {author}", f"0 // {url}",
              f"0 // PDF SHA256 {digest}", "0 // See CREDITS.md for scope and inferences."]
     covered = set()

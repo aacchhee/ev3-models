@@ -44,7 +44,7 @@ mistakes:
 lego:
   colour: red
   text: ["We redrew LEGO's guide and are still checking our drawings. If a step does not fit, follow LEGO's own guide.", "Vi har tegnet LEGOs veiledning på nytt og kontrollerer fortsatt tegningene. Hvis et trinn ikke passer, følger du LEGOs egen veiledning.", "Мы перерисовали инструкцию LEGO и ещё проверяем рисунки. Если шаг не сходится, собирайте по инструкции LEGO.", "Wir haben die Anleitung von LEGO neu gezeichnet und prüfen die Bilder noch. Wenn ein Schritt nicht passt, folge der Anleitung von LEGO."]
-  models: []
+  models: [mr-b3am]
 checking:
   colour: red
   text: ["We designed this version and are still checking it. Some steps may not fit.", "Vi har laget denne versjonen og kontrollerer den fortsatt. Noen trinn passer kanskje ikke.", "Эту версию придумали мы и ещё проверяем её. Некоторые шаги могут не сойтись.", "Diese Version haben wir entworfen und prüfen sie noch. Manche Schritte passen vielleicht nicht."]
@@ -84,4 +84,4 @@ picture:
 incomplete:
   colour: white
   text: ["We have a program and only short notes for this robot. Build it from the original guide.", "Vi har et program og bare korte notater til denne roboten. Bygg den etter originalveiledningen.", "Для этого робота у нас есть программа и только короткие подсказки. Собирайте по оригинальной инструкции.", "Für diesen Roboter haben wir ein Programm und nur kurze Hinweise. Baue ihn nach der Originalanleitung."]
-  models: [balanc3r, balanc3r-remote, dinor3x, domabot, egg-decorator, el3ctric-guitar, ev3d4, ev3meg, ev3rstorm, explor3r, explor3r-remote, gripp3r, kraz3, mr-b3am, r3ptar, sh3ll-game, spik3r, wack3m]
+  models: [balanc3r, balanc3r-remote, dinor3x, domabot, egg-decorator, el3ctric-guitar, ev3d4, ev3meg, ev3rstorm, explor3r, explor3r-remote, gripp3r, kraz3, r3ptar, sh3ll-game, spik3r, wack3m]
