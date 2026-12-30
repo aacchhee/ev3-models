@@ -1508,7 +1508,7 @@ Remote control uses the infrared remote (72156), also called the beacon, from th
 
 1. Slide the wheel onto the short cross end.
 2. Stop at the smooth section.
-3. From the front, set one hole just right of the top.
+3. From the front, set the upper hole 10° left of vertical.
 
 ![Step 136](../../studio/guides/lessons/cad-tracked/track3r-step-168.png)
 
@@ -1529,7 +1529,7 @@ Remote control uses the infrared remote (72156), also called the beacon, from th
 
 *Build this part separately.*
 
-1. Seen from the front, place grey pins at 10 and 4 o’clock.
+1. From the front, fit the grey pins just before 10 and 4 o’clock.
 
 ![Step 138](../../studio/guides/lessons/cad-tracked/track3r-step-170.png)
 
@@ -1598,9 +1598,9 @@ Remote control uses the infrared remote (72156), also called the beacon, from th
 
 *Seen from the front.*
 
-1. On level ground with power off, turn the top pin by hand from 5° to 15°.
-2. If a jaw scrapes or sticks, press all pins of the arms and the claw fully in. Run no program until both jaws move freely.
-3. Reset to 5° clockwise from vertical only with the EV3 and the remote off.
+1. Switch off the EV3 and remote. Put a strip of paper under each jaw on a flat plate.
+2. From the front, turn the top yellow peg by hand from 10° left of vertical to vertical and back.
+3. Both strips must slide freely throughout. If a jaw sticks, check the pins before you go on.
 
 ![Step 145](../../studio/guides/lessons/cad-tracked/track3r-step-177.png)
 
@@ -1618,9 +1618,9 @@ Remote control uses the infrared remote (72156), also called the beacon, from th
 
 *Seen from the front.*
 
-1. Start the program with the top pin at 5° and fingers clear.
-2. Press the top grey button on the remote at once. A turns 10° clockwise.
-3. Press it again at once to reopen. The program ends about one second after the start.
+1. See Projects for carry.py. Start empty with the remote idle and hands clear.
+2. Press the top grey button. The peg turns 10° to vertical. Press again to switch off the beacon.
+3. The jaws stay closed. Hold only blue down until they reopen. Stop with the EV3 centre button.
 
 ![Step 147](../../studio/guides/lessons/cad-tracked/track3r-step-179.png)
 

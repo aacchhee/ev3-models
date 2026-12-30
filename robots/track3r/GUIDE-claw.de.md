@@ -1508,7 +1508,7 @@ Für die Fernsteuerung brauchst du die Infrarot-Fernbedienung (72156), auch Infr
 
 1. Schiebe das Rad auf das kurze Kreuzende.
 2. Halte am glatten Abschnitt an.
-3. Von vorne liegt ein Loch knapp rechts vom höchsten Punkt.
+3. Stelle das obere Loch von vorne gesehen 10° links von der Senkrechten ein.
 
 ![Schritt 136](../../studio/guides/lessons/cad-tracked/track3r-step-168.png)
 
@@ -1529,7 +1529,7 @@ Für die Fernsteuerung brauchst du die Infrarot-Fernbedienung (72156), auch Infr
 
 *Baue diese Baugruppe separat.*
 
-1. Von vorne sitzen die grauen Stifte auf 10 und 4 Uhr.
+1. Stecke die grauen Stifte von vorne gesehen kurz vor 10 und 4 Uhr ein.
 
 ![Schritt 138](../../studio/guides/lessons/cad-tracked/track3r-step-170.png)
 
@@ -1598,9 +1598,9 @@ Für die Fernsteuerung brauchst du die Infrarot-Fernbedienung (72156), auch Infr
 
 *Von vorn gesehen.*
 
-1. Drehe den oberen Stift auf ebenem Boden ohne Strom von Hand von 5° auf 15°.
-2. Schleift oder klemmt eine Greifbacke? Drücke alle Stifte der Arme und des Greifers ganz ein. Starte kein Programm, bis beide frei laufen.
-3. Stelle nur bei ausgeschaltetem EV3 und ausgeschalteter Fernbedienung auf 5° im Uhrzeigersinn neben der Senkrechten zurück.
+1. Schalte EV3 und Fernbedienung aus. Lege auf einer ebenen Platte unter jede Backe einen Papierstreifen.
+2. Drehe den oberen gelben Stift von vorne von 10° links der Senkrechten von Hand bis zur Senkrechten und zurück.
+3. Beide Streifen müssen immer frei gleiten. Klemmt eine Backe, prüfe erst die Stifte.
 
 ![Schritt 145](../../studio/guides/lessons/cad-tracked/track3r-step-177.png)
 
@@ -1618,9 +1618,9 @@ Für die Fernsteuerung brauchst du die Infrarot-Fernbedienung (72156), auch Infr
 
 *Von vorn gesehen.*
 
-1. Halte die Finger fern. Starte das Programm mit dem oberen Stift bei 5°.
-2. Drücke sofort die obere graue Taste der Fernbedienung. A dreht sich 10° im Uhrzeigersinn.
-3. Drücke zum Öffnen gleich nochmal. Das Programm endet etwa eine Sekunde nach dem Start.
+1. Sieh unter Projekte bei carry.py nach. Starte mit leerem Greifer und ohne Tastendruck auf der Fernbedienung. Hände weg.
+2. Drücke die obere graue Taste. Der Stift dreht sich um 10° bis zur Senkrechten. Drücke erneut, um den Sender auszuschalten.
+3. Die Backen bleiben zu. Halte nur die untere blaue Taste, bis sie sich öffnen. Stoppe mit der EV3-Mitteltaste.
 
 ![Schritt 147](../../studio/guides/lessons/cad-tracked/track3r-step-179.png)
 

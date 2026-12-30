@@ -4661,25 +4661,25 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 1. Slide the wheel onto the short cross end.
 2. Stop at the smooth section.
-3. From the front, set one hole just right of the top.
+3. From the front, set the upper hole 10° left of vertical.
 
 **NB**
 
 1. Skyv hjulet på den korte kryssenden.
 2. Stopp ved den glatte delen.
-3. Sett ett hull like til høyre for toppen sett forfra.
+3. Sett det øverste hullet 10° til venstre for loddlinjen sett forfra.
 
 **RU**
 
 1. Наденьте колесо на короткий крестовой конец.
 2. Остановитесь у гладкой части.
-3. Если смотреть спереди, верхнее отверстие чуть правее центра.
+3. Если смотреть спереди, верхнее отверстие должно быть на 10° левее вертикали.
 
 **DE**
 
 1. Schiebe das Rad auf das kurze Kreuzende.
 2. Halte am glatten Abschnitt an.
-3. Von vorne liegt ein Loch knapp rechts vom höchsten Punkt.
+3. Stelle das obere Loch von vorne gesehen 10° links von der Senkrechten ein.
 
 ### 169 · LEGO p. 63
 
@@ -4719,19 +4719,19 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 **EN**
 
-1. Seen from the front, place grey pins at 10 and 4 o’clock.
+1. From the front, fit the grey pins just before 10 and 4 o’clock.
 
 **NB**
 
-1. Sett grå tapper ved klokken 10 og 4 sett forfra.
+1. Sett de grå tappene like før klokken 10 og 4 sett forfra.
 
 **RU**
 
-1. Спереди серые штифты должны быть на 10 и 4 часах.
+1. Установите серые штифты чуть раньше отметок 10 и 4 на циферблате, если смотреть спереди.
 
 **DE**
 
-1. Von vorne sitzen die grauen Stifte auf 10 und 4 Uhr.
+1. Stecke die grauen Stifte von vorne gesehen kurz vor 10 und 4 Uhr ein.
 
 ### 171 · LEGO p. 63
 
@@ -4895,27 +4895,27 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 **EN**
 
-1. On level ground with power off, turn the top pin by hand from 5° to 15°.
-2. If a jaw scrapes or sticks, press all pins of the arms and the claw fully in. Run no program until both jaws move freely.
-3. Reset to 5° clockwise from vertical only with the EV3 and the remote off.
+1. Switch off the EV3 and remote. Put a strip of paper under each jaw on a flat plate.
+2. From the front, turn the top yellow peg by hand from 10° left of vertical to vertical and back.
+3. Both strips must slide freely throughout. If a jaw sticks, check the pins before you go on.
 
 **NB**
 
-1. På flatt gulv med strømmen av, drei øverste tapp fra 5° til 15° for hånd.
-2. Skraper en kjeve, eller sitter den fast? Trykk alle tappene i armene og kloen helt inn. Kjør ikke noe program før begge går fritt.
-3. Still tilbake til 5° med klokken fra loddrett bare med EV3 og fjernkontrollen av.
+1. Slå av EV3 og fjernkontrollen. Legg en papirstrimmel under hver kjeve på en plan plate.
+2. Se forfra. Drei øverste gule tapp for hånd fra 10° til venstre for loddlinjen til loddrett og tilbake.
+3. Begge strimlene skal gli fritt hele veien. Sjekk tappene før du går videre hvis en kjeve sitter fast.
 
 **RU**
 
-1. На ровном полу без питания поверните верхний штифт рукой с 5° до 15°.
-2. Если губка трётся или заедает, вдавите до упора все штифты рычагов и клешни. Не запускайте программу, пока обе губки не ходят свободно.
-3. Возвращайте штифт на 5° по часовой стрелке от вертикали только при выключенных EV3 и пульте.
+1. Выключите EV3 и пульт. На ровной плите подложите под каждую губку полоску бумаги.
+2. Глядя спереди, поверните верхний жёлтый штифт рукой от отметки 10° слева от вертикали до вертикали и обратно.
+3. Обе полоски должны свободно двигаться по всему ходу. Если губка заедает, проверьте штифты, прежде чем продолжить.
 
 **DE**
 
-1. Drehe den oberen Stift auf ebenem Boden ohne Strom von Hand von 5° auf 15°.
-2. Schleift oder klemmt eine Greifbacke? Drücke alle Stifte der Arme und des Greifers ganz ein. Starte kein Programm, bis beide frei laufen.
-3. Stelle nur bei ausgeschaltetem EV3 und ausgeschalteter Fernbedienung auf 5° im Uhrzeigersinn neben der Senkrechten zurück.
+1. Schalte EV3 und Fernbedienung aus. Lege auf einer ebenen Platte unter jede Backe einen Papierstreifen.
+2. Drehe den oberen gelben Stift von vorne von 10° links der Senkrechten von Hand bis zur Senkrechten und zurück.
+3. Beide Streifen müssen immer frei gleiten. Klemmt eine Backe, prüfe erst die Stifte.
 
 ### 178 · LEGO p. 90
 
@@ -4951,27 +4951,27 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 **EN**
 
-1. Start the program with the top pin at 5° and fingers clear.
-2. Press the top grey button on the remote at once. A turns 10° clockwise.
-3. Press it again at once to reopen. The program ends about one second after the start.
+1. See Projects for carry.py. Start empty with the remote idle and hands clear.
+2. Press the top grey button. The peg turns 10° to vertical. Press again to switch off the beacon.
+3. The jaws stay closed. Hold only blue down until they reopen. Stop with the EV3 centre button.
 
 **NB**
 
-1. Start programmet med øvre tapp på 5°. Hold fingrene unna.
-2. Trykk straks på den øvre grå knappen på fjernkontrollen. A dreier 10° med klokken.
-3. Trykk igjen med en gang for å åpne. Programmet slutter omtrent ett sekund etter start.
+1. Se Prosjekter for carry.py. Start med tom klo og uten å trykke på fjernkontrollen. Hold hendene unna.
+2. Trykk på øverste grå knapp. Tappen dreier 10° til loddrett. Trykk igjen for å slå av signalet.
+3. Kjevene holder seg lukket. Hold bare nedre blå knapp inne til de åpnes. Stopp med midtknappen på EV3.
 
 **RU**
 
-1. Уберите пальцы. Запустите программу с верхним штифтом на 5°.
-2. Сразу нажмите верхнюю серую кнопку пульта. A повернётся на 10° по часовой стрелке.
-3. Тут же нажмите снова, чтобы раскрыть клешню. Программа закончится примерно через секунду после запуска.
+1. Откройте «Проекты» и найдите carry.py. Начните с пустой клешнёй. Уберите руки и отпустите все кнопки пульта.
+2. Нажмите верхнюю серую кнопку. Штифт повернётся на 10° до вертикали. Нажмите снова, чтобы выключить маяк.
+3. Губки останутся сжатыми. Держите только нижнюю синюю кнопку до раскрытия. Для остановки нажмите среднюю кнопку EV3.
 
 **DE**
 
-1. Halte die Finger fern. Starte das Programm mit dem oberen Stift bei 5°.
-2. Drücke sofort die obere graue Taste der Fernbedienung. A dreht sich 10° im Uhrzeigersinn.
-3. Drücke zum Öffnen gleich nochmal. Das Programm endet etwa eine Sekunde nach dem Start.
+1. Sieh unter Projekte bei carry.py nach. Starte mit leerem Greifer und ohne Tastendruck auf der Fernbedienung. Hände weg.
+2. Drücke die obere graue Taste. Der Stift dreht sich um 10° bis zur Senkrechten. Drücke erneut, um den Sender auszuschalten.
+3. Die Backen bleiben zu. Halte nur die untere blaue Taste, bis sie sich öffnen. Stoppe mit der EV3-Mitteltaste.
 
 <a id="ball-rail"></a>
 
