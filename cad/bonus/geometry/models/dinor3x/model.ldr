@@ -318,7 +318,7 @@
 0 !BRICKSTUDIO ID 120
 1 0 150 66.183295 38.302784 -1 0 0 0 1 0 0 0 -1 6628.dat
 0 STEP
-0 // 38 | PDF 30-30 | Slide the corner of the L beam onto the rear axle on the right side. Hole 6 of the 9L beam, counted from the grey pin, goes onto the tan crank pin. Hold the rocker on until the leg in step 57 locks it.
+0 // 38 | PDF 30-30 | Slide the corner of the L beam onto the rear axle on the right side. Hole 6 of the 9L beam, counted from the grey pin, goes onto the tan crank pin. The rocker is loose until step 57.
 0 STEP
 0 // 39 | PDF 31-31 | Join the long arm, 3L and 9L beams with the tan pin. Link both straight beams at hole 3 with a black pin. Insert the ball pin from outside.
 0 !BRICKSTUDIO ID 121
@@ -1166,7 +1166,7 @@
 0 STEP
 0 // 156 | PDF 123-123 | Plug a 25 cm cable into the back of the infrared sensor. Lead it over the EV3 to port 4, the sensor port farthest from the USB side. Lower the plug in front of the red block, then push it forward into the port.
 0 STEP
-0 // 157 | PDF 124-124 | Turn the model around. Press a short white panel onto each red pin at the top of the grey frame. Tilt the tips up slightly to clear the plugs in 1 and 4.
+0 // 157 | PDF 124-124 | Turn the model around. Press a short white panel onto each red pin at the top of the grey frame. Tilt the tips down slightly, so that the wide ends clear the plugs in 1 and 4.
 0 !BRICKSTUDIO ID 428
 1 15 -60 -166.302269 -166.072357 0 1 0 0.898794 0 0.438371 0.438371 0 -0.898794 64391.dat
 0 !BRICKSTUDIO ID 429

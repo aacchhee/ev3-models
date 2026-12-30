@@ -145,7 +145,7 @@ def storm(robot):
 
 
 def dinosaur(robot):
-    """Walk with the remote. Press the beacon to open the jaw and release it to close."""
+    """Walk with the remote. Press the beacon button to open the jaw, press it again to close it."""
     ticks = 0
     speed = 20
     previous = 0
