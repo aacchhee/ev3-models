@@ -28,7 +28,7 @@ mr-b3am:
   robots: [mr-b3am]
 ev3rstorm:
   text:
-    - ["Use the rechargeable battery. You can charge it in the finished robot.", "Bruk det oppladbare batteriet. Du kan lade det i den ferdige roboten.", "Используй аккумулятор. Его можно зарядить прямо в собранном роботе.", "Nimm den Akku. Du kannst ihn im fertigen Roboter laden."]
+    - ["Use the rechargeable battery. You can charge it in the finished robot.", "Bruk det oppladbare batteriet. Du kan lade det i den ferdige roboten.", "Используйте аккумулятор. Его можно зарядить прямо в собранном роботе.", "Nimm den Akku. Du kannst ihn im fertigen Roboter laden."]
     - ["6 AA batteries also fit. See Change the batteries at the end of the guide.", "6 AA-batterier passer også. Se Bytt batterier sist i veiledningen.", "Можно поставить 6 батареек AA. См. раздел «Замена батареек» в конце инструкции.", "Auch 6 AA-Batterien passen. Siehe Batterien wechseln am Ende der Anleitung."]
   robots: [ev3rstorm]
 open:
