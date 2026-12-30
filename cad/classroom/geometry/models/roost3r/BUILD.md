@@ -1,1359 +1,3231 @@
-# ROOST3R
+# Roost3r
 
-Ahmad Sahar, Tomafuwi Productions · [PDF](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf) · [LDraw](model.ldr) · [Source notes](CREDITS.md)
+![Roost3r](../../../../../robots/roost3r/guide/cover.webp)
 
-**EN** · Start with loose parts. Earlier parts appear pale. Check the original for hidden joints and wiring. This model has not been physically tested.
+[Ahmad Sahar / Tomafuwi Productions](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf) · © 2020 EV3Lessons.com · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
-**NB** · Start med løse deler. Tidligere deler vises i lyse farger. Se originalen for skjulte fester og kabler. Modellen er ikke fysisk testet.
+[LDraw](model.ldr) · [Plan](plan.json) · [Sources and rebuilding](CREDITS.md)
 
-**RU** · Начните с отдельных деталей. Ранее установленные детали показаны бледным цветом. Сверяйте скрытые крепления и проводку с оригиналом. Сборка не проверена на практике.
+**EN** · One large motor drives both legs. The gears turn two cranks on each side. One foot moves forward as the other moves back. Use the 50 cm cable for B and a 25 cm cable for 4. Some close-ups leave out the cables. The infrared sensor looks ahead for obstacles.
 
-**DE** · Beginne mit losen Teilen. Bereits montierte Teile erscheinen blass. Prüfe verdeckte Verbindungen und Kabel im Original. Der Aufbau wurde nicht praktisch getestet.
+Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Redrawn by Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · We raised the EV3, tail and wings by one hole for the battery. We adapted the wiring, feet and eye mounts and reconstructed the hidden neck and tail joints.
 
-![ROOST3R](roost3r-reference.png)
+**NB** · Én stor motor driver begge beina. Tannhjulene dreier to sveiver på hver side. En fot går fram mens den andre går bakover. Bruk kabelen på 50 cm til B og en kabel på 25 cm til 4. Noen nærbilder viser ikke kablene. Den infrarøde sensoren ser etter hindringer foran hanen.
 
-## 1 / 84
+Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Tegnet på nytt av Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · Vi løftet EV3-en, halen og vingene ett hull for å gi plass til batteriet. Vi tilpasset kablene, føttene og øyefestene og rekonstruerte de skjulte festene i halsen og halen.
 
-**EN** · Keep the motor off. Centre the 9L axle in the hub. Fit the blue pins in the outer holes on both sides.
+**RU** · Один большой мотор приводит в движение обе ноги. Шестерни вращают по два кривошипа с каждой стороны. Одна лапа идёт вперёд, другая назад. Возьмите кабель 50 см для B и кабель 25 см для порта 4. На некоторых крупных планах кабели не показаны. Инфракрасный датчик замечает препятствия перед петухом.
 
-**NB** · La motoren være av. Sentrer 9L-akselen i navet. Sett de blå pinnene i ytterhullene på begge sider.
+Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Перерисовано Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · Для батареи мы подняли EV3, хвост и крылья на одно отверстие. Мы изменили прокладку кабелей, лапы и крепления глаз и восстановили скрытые соединения шеи и хвоста.
 
-**RU** · Не включайте мотор. Выровняйте ось 9L по центру ступицы. Вставьте синие штифты в крайние отверстия с обеих сторон.
+**DE** · Ein großer Motor bewegt beide Beine. Die Zahnräder drehen auf jeder Seite zwei Kurbeln. Ein Fuß geht vor, der andere zurück. Nimm das 50 cm lange Kabel für B und ein 25 cm langes für 4. Auf manchen Nahbildern fehlen die Kabel. Der Infrarotsensor erkennt Hindernisse vor dem Hahn.
 
-**DE** · Lass den Motor aus. Zentriere die 9L-Achse in der Nabe. Setze die blauen Stifte auf beiden Seiten in die äußeren Löcher.
+Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet von Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · Für den Akku haben wir den EV3, den Schwanz und die Flügel um ein Loch angehoben. Wir haben die Kabelführung, die Füße und die Augenhalter angepasst und die verdeckten Verbindungen an Hals und Schwanz rekonstruiert.
 
-1 × `95658` · 1 × `60485` · 4 × `6558`
+### 1
 
-![ROOST3R · 1](steps/roost3r-reference-01.png)
+Centre the long grey axle in the motor hub. Leave three holes on each side.
 
-[ROOST3R · 3](../../../../../studio/guides/lessons/ev3lessons/roost3r/3.webp) · [PDF 3](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=3)
+Midtstill den lange grå akselen i navet. La tre hull stå igjen på hver side.
 
-## 2 / 84
+Выровняйте длинную серую ось в ступице мотора. Оставьте по три отверстия с обеих сторон.
 
-**EN** · Prepare both bent beams. Push each stop axle outwards and put a blue pin in the short end.
+Schiebe die lange graue Achse mittig durch die Motornabe. Lass auf beiden Seiten drei Löcher frei.
 
-**NB** · Gjør klar begge vinkelbjelkene. Skyv hver stoppaksel utover og sett en blå pinne i den korte enden.
+![1](../../../../../robots/roost3r/guide/1.webp)
 
-**RU** · Подготовьте две изогнутые балки. Вставьте оси с упором изнутри наружу, а синие штифты в короткие концы.
+![1](../../../../../robots/roost3r/guide/1-d.webp)
 
-**DE** · Bereite beide Winkelbalken vor. Schiebe die Anschlagachsen nach außen und stecke je einen blauen Stift ins kurze Ende.
+### 2
 
-2 × `32009` · 2 × `87083` · 2 × `6558`
+Push the short ends of the blue pins in first.
 
-![ROOST3R · 2](steps/roost3r-reference-02.png)
+Trykk inn de korte endene på de blå pinnene først.
 
-[ROOST3R · 5](../../../../../studio/guides/lessons/ev3lessons/roost3r/5.webp) · [PDF 5](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=5)
+Вставьте синие штифты короткими концами вперёд.
 
-## 3 / 84
+Stecke die blauen Stifte mit dem kurzen Ende zuerst ein.
 
-**EN** · Pin the long arms to the underside of the motor. Point the short ends away from its socket.
+![2](../../../../../robots/roost3r/guide/2.webp)
 
-**NB** · Fest de lange armene under motoren. De korte endene skal vende bort fra kontakten.
+### 3
 
-**RU** · Закрепите длинные плечи снизу мотора. Короткие концы направьте от разъёма.
+Push the long ends in first, up to the collars.
 
-**DE** · Befestige die langen Schenkel unter dem Motor. Die kurzen Enden zeigen von der Buchse weg.
+Skyv inn de lange endene først, helt til ringene.
 
-2 × `6558`
+Вставьте длинные концы до упора в буртики.
 
-![ROOST3R · 3](steps/roost3r-reference-03.png)
+Schiebe die langen Enden zuerst bis zu den Ringen hinein.
 
-[ROOST3R · 6](../../../../../studio/guides/lessons/ev3lessons/roost3r/6.webp) · [PDF 6](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=6)
+![3](../../../../../robots/roost3r/guide/3.webp)
 
-## 4 / 84
+![3](../../../../../robots/roost3r/guide/3-d.webp)
 
-**EN** · Trap the red block between the beams. Press both grey 3L axles flush.
+### 4
 
-**NB** · Legg den røde klossen mellom bjelkene. Trykk begge grå 3L-akslene helt inn.
+Push the axle through the bend up to its stop.
 
-**RU** · Зажмите красный блок между балками. Вставьте обе серые оси 3L заподлицо.
+Skyv akselen gjennom knekken helt til stoppen.
 
-**DE** · Klemme den roten Block zwischen die Balken. Drücke beide grauen 3L-Achsen bündig ein.
+Вставьте ось в сгиб до упора.
 
-1 × `32184` · 2 × `4519`
+Schiebe die Achse am Knick bis zum Anschlag durch.
 
-![ROOST3R · 4](steps/roost3r-reference-04.png)
+![4](../../../../../robots/roost3r/guide/4.webp)
 
-[ROOST3R · 9](../../../../../studio/guides/lessons/ev3lessons/roost3r/9.webp) · [PDF 9](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=9)
+![4](../../../../../robots/roost3r/guide/4-d.webp)
 
-## 5 / 84
+### 5
 
-**EN** · Fit both 15L rails. Leave the blue ends exposed.
+Push the short end of the blue pin in first.
 
-**NB** · Sett på begge 15L-bjelkene. La de blå endene stikke ut.
+Trykk inn den korte enden av den blå pinnen først.
 
-**RU** · Поставьте обе балки 15L. Оставьте синие концы снаружи.
+Вставьте синий штифт коротким концом вперёд.
 
-**DE** · Setze beide 15L-Balken auf. Die blauen Enden stehen über.
+Stecke den blauen Stift mit dem kurzen Ende zuerst ein.
 
-2 × `32278`
+![5](../../../../../robots/roost3r/guide/5.webp)
 
-![ROOST3R · 5](steps/roost3r-reference-05.png)
+### 6
 
-[ROOST3R · 11](../../../../../studio/guides/lessons/ev3lessons/roost3r/11.webp) · [PDF 11](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=11)
+Slide the long arm onto the two blue pins.
 
-## 6 / 84
+Skyv den lange armen inn på de to blå pinnene.
 
-**EN** · Start a gear support. Put the studded axle one hole up from the bottom of the 7L beam, stud inwards.
+Наденьте длинное плечо на два синих штифта.
 
-**NB** · Begynn på et tannhjulfeste. Sett akselen med knott i nest nederste hull på 7L-bjelken med knotten innover.
+Schiebe den langen Arm auf die beiden blauen Stifte.
 
-**RU** · Соберите опору шестерён. Вставьте ось с шипом во второе снизу отверстие балки 7L шипом внутрь.
+![6](../../../../../robots/roost3r/guide/6.webp)
 
-**DE** · Beginne einen Zahnradträger. Stecke die Achse mit Noppe ins zweite Loch von unten im 7L-Balken. Die Noppe zeigt nach innen.
+### 7
 
-1 × `32524` · 3 × `2780` · 1 × `6587`
+Push the axle through the bend up to its stop.
 
-![ROOST3R · 6](steps/roost3r-reference-06.png)
+Skyv akselen gjennom knekken helt til stoppen.
 
-[ROOST3R · 13](../../../../../studio/guides/lessons/ev3lessons/roost3r/13.webp) · [PDF 13](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=13)
+Вставьте ось в сгиб до упора.
 
-## 7 / 84
+Schiebe die Achse am Knick bis zum Anschlag durch.
 
-**EN** · Attach the T and 5L beam. Leave both T pins facing the rail.
+![7](../../../../../robots/roost3r/guide/7.webp)
 
-**NB** · Sett på T-stykket og 5L-bjelken. La pinnene i T-stykket vende mot sidebjelken.
+![7](../../../../../robots/roost3r/guide/7-d.webp)
 
-**RU** · Поставьте Т-образную деталь и балку 5L. Направьте оба штифта к боковой балке.
+### 8
 
-**DE** · Verbinde T-Stück und 5L-Balken. Beide Stifte am T zeigen zum Seitenbalken.
+Push the short end of the blue pin in first.
 
-1 × `60484` · 2 × `2780` · 1 × `32316`
+Trykk inn den korte enden av den blå pinnen først.
 
-![ROOST3R · 7](steps/roost3r-reference-07.png)
+Вставьте синий штифт коротким концом вперёд.
 
-[ROOST3R · 14](../../../../../studio/guides/lessons/ev3lessons/roost3r/14.webp) · [PDF 14](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=14)
+Stecke den blauen Stift mit dem kurzen Ende zuerst ein.
 
-## 8 / 84
+![8](../../../../../robots/roost3r/guide/8.webp)
 
-**EN** · Start a gear support. Put the studded axle one hole up from the bottom of the 7L beam, stud inwards.
+### 9
 
-**NB** · Begynn på et tannhjulfeste. Sett akselen med knott i nest nederste hull på 7L-bjelken med knotten innover.
+Slide the long arm onto the two blue pins.
 
-**RU** · Соберите опору шестерён. Вставьте ось с шипом во второе снизу отверстие балки 7L шипом внутрь.
+Skyv den lange armen inn på de to blå pinnene.
 
-**DE** · Beginne einen Zahnradträger. Stecke die Achse mit Noppe ins zweite Loch von unten im 7L-Balken. Die Noppe zeigt nach innen.
+Наденьте длинное плечо на два синих штифта.
 
-1 × `32524` · 3 × `2780` · 1 × `6587`
+Schiebe den langen Arm auf die beiden blauen Stifte.
 
-![ROOST3R · 8](steps/roost3r-reference-08.png)
+![9](../../../../../robots/roost3r/guide/9.webp)
 
-[ROOST3R · 17](../../../../../studio/guides/lessons/ev3lessons/roost3r/17.webp) · [PDF 17](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=17)
+### 10
 
-## 9 / 84
+Hold the red block between the beams. Line up both cross holes.
 
-**EN** · Attach the T and 5L beam. Leave both T pins facing the rail.
+Hold den røde klossen mellom bjelkene. Rett inn begge krysshullene.
 
-**NB** · Sett på T-stykket og 5L-bjelken. La pinnene i T-stykket vende mot sidebjelken.
+Держите красный блок между балками. Совместите оба крестовых отверстия.
 
-**RU** · Поставьте Т-образную деталь и балку 5L. Направьте оба штифта к боковой балке.
+Halte den roten Block zwischen die Balken. Richte beide Kreuzlöcher aus.
 
-**DE** · Verbinde T-Stück und 5L-Balken. Beide Stifte am T zeigen zum Seitenbalken.
+![10](../../../../../robots/roost3r/guide/10.webp)
 
-1 × `60484` · 2 × `2780` · 1 × `32316`
+### 11
 
-![ROOST3R · 9](steps/roost3r-reference-09.png)
+Push the axle through until both ends are flush.
 
-[ROOST3R · 18](../../../../../studio/guides/lessons/ev3lessons/roost3r/18.webp) · [PDF 18](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=18)
+Skyv akselen inn til begge endene ligger i flukt.
 
-## 10 / 84
+Вставьте ось заподлицо с обеих сторон.
 
-**EN** · Seat each T on the matching rail, lining up both shafts. Pin a red tab to each rear end.
+Schiebe die Achse ein, bis beide Enden bündig sind.
 
-**NB** · Fest hvert T-stykke på sin sidebjelke med akslene på linje. Fest en rød kloss bak på hver side.
+![11](../../../../../robots/roost3r/guide/11.webp)
 
-**RU** · Наденьте опоры на обе оси и прижмите к боковым балкам. Сзади закрепите по красному блоку.
+![11](../../../../../robots/roost3r/guide/11-d.webp)
 
-**DE** · Führe beide Achsen durch die Träger und drücke die T-Stücke an die Seitenbalken. Befestige hinten zwei rote Verbinder.
+### 12
 
-2 × `42003` · 2 × `2780`
+Slide the two long beams over the axle and onto the blue pins.
 
-![ROOST3R · 10](steps/roost3r-reference-10.png)
+Skyv de to lange bjelkene over akselen og inn på de blå pinnene.
 
-[ROOST3R · 22](../../../../../studio/guides/lessons/ev3lessons/roost3r/22.webp) · [PDF 22](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=22)
+Наденьте две длинные балки на ось и синие штифты.
 
-## 11 / 84
+Schiebe beide langen Balken über die Achse auf die blauen Stifte.
 
-**EN** · Push the axle ends into the red tabs. Connect the blue ends with a 7L beam.
+![12](../../../../../robots/roost3r/guide/12.webp)
 
-**NB** · Skyv akselendene inn i de røde klossene. Koble de blå endene med en 7L-bjelke.
+![12](../../../../../robots/roost3r/guide/12-d.webp)
 
-**RU** · Вставьте концы с крестовиной в красные блоки. Соедините синие концы балкой 7L.
+### 13
 
-**DE** · Schiebe die Achsenden in die roten Verbinder. Verbinde die blauen Enden mit einem 7L-Balken.
+Press in the black pins.
 
-2 × `43093` · 1 × `32524`
+Trykk inn de svarte pinnene.
 
-![ROOST3R · 11](steps/roost3r-reference-11.png)
+Вставьте чёрные штифты.
 
-[ROOST3R · 25](../../../../../studio/guides/lessons/ev3lessons/roost3r/25.webp) · [PDF 25](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=25)
+Drücke die schwarzen Stifte ein.
 
-## 12 / 84
+![13](../../../../../robots/roost3r/guide/13.webp)
 
-**EN** · Straddle the short arm with the grey fork. Push the red axle through its lower hole.
+### 14
 
-**NB** · Sett den grå gaffelen rundt den korte armen. Skyv den røde akselen gjennom det nederste hullet.
+Slide the tan axle into the second hole from the bottom, up to the stud.
 
-**RU** · Охватите короткое плечо серой вилкой. Вставьте красную ось в нижнее отверстие.
+Skyv den lysebrune akselen inn i det nest nederste hullet, helt til knotten.
 
-**DE** · Schiebe die graue Gabel über den kurzen Schenkel. Stecke die rote Achse durch das untere Loch.
+Вставьте бежевую ось во второе отверстие снизу до упора.
 
-1 × `32526` · 1 × `32062` · 1 × `92907`
+Schiebe die beige Achse ins zweite Loch von unten bis zur Noppe.
 
-![ROOST3R · 12](steps/roost3r-reference-12.png)
+![14](../../../../../robots/roost3r/guide/14.webp)
 
-[ROOST3R · 27](../../../../../studio/guides/lessons/ev3lessons/roost3r/27.webp) · [PDF 27](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=27)
+![14](../../../../../robots/roost3r/guide/14-d.webp)
 
-## 13 / 84
+### 15
 
-**EN** · Straddle the short arm with the grey fork. Push the red axle through its lower hole.
+Slide the short beam over the axle and both pins.
 
-**NB** · Sett den grå gaffelen rundt den korte armen. Skyv den røde akselen gjennom det nederste hullet.
+Skyv den korte bjelken inn på akselen og begge pinnene.
 
-**RU** · Охватите короткое плечо серой вилкой. Вставьте красную ось в нижнее отверстие.
+Наденьте короткую балку на ось и оба штифта.
 
-**DE** · Schiebe die graue Gabel über den kurzen Schenkel. Stecke die rote Achse durch das untere Loch.
+Schiebe den kurzen Balken auf die Achse und beide Stifte.
 
-1 × `32526` · 1 × `32062` · 1 × `92907`
+![15](../../../../../robots/roost3r/guide/15.webp)
 
-![ROOST3R · 13](steps/roost3r-reference-13.png)
+![15](../../../../../robots/roost3r/guide/15-d.webp)
 
-[ROOST3R · 30](../../../../../studio/guides/lessons/ev3lessons/roost3r/30.webp) · [PDF 30](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=30)
+### 16
 
-## 14 / 84
+Press the foot of the T onto the last pin.
 
-**EN** · Seat the two L brackets near the socket. Push the stopped 8L axle through the upper fork holes.
+Trykk foten på T-en inn på den siste pinnen.
 
-**NB** · Fest begge L-bjelkene ved kontakten. Skyv 8L-stoppakselen gjennom de øvre gaffelhullene.
+Наденьте ножку Т-образной балки на последний штифт.
 
-**RU** · Закрепите обе Г-образные балки у разъёма. Проведите ось 8L с упором через верхние отверстия вилок.
+Drücke den Fuß des T auf den letzten Stift.
 
-**DE** · Drücke beide Winkel an der Buchse fest. Schiebe die 8L-Anschlagachse durch die oberen Gabellöcher.
+![16](../../../../../robots/roost3r/guide/16.webp)
 
-1 × `55013`
+### 17
 
-![ROOST3R · 14](steps/roost3r-reference-14.png)
+Press in the black pins.
 
-[ROOST3R · 34](../../../../../studio/guides/lessons/ev3lessons/roost3r/34.webp) · [PDF 34](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=34)
+Trykk inn de svarte pinnene.
 
-## 15 / 84
+Вставьте чёрные штифты.
 
-**EN** · Mesh three gears. Line up the top cross holes and the lower round holes horizontally.
+Drücke die schwarzen Stifte ein.
 
-**NB** · Sett tre tannhjul i inngrep. Still krysshullene øverst og de runde hullene nederst vannrett.
+![17](../../../../../robots/roost3r/guide/17.webp)
 
-**RU** · Установите три шестерни в зацепление. Выровняйте крестовые отверстия верхней и круглые отверстия нижней по горизонтали.
+### 18
 
-**DE** · Verzahne die drei Räder. Richte oben die Kreuzlöcher und unten die runden Löcher waagerecht aus.
+Thread both axles through the support. Press the pins into the long beam.
 
-2 × `32498` · 1 × `32270`
+Tre begge akslene gjennom støtten. Trykk pinnene inn i den lange bjelken.
 
-![ROOST3R · 15](steps/roost3r-reference-15.png)
+Проденьте обе оси через опору. Вставьте штифты в длинную балку.
 
-[ROOST3R · 36](../../../../../studio/guides/lessons/ev3lessons/roost3r/36.webp) · [PDF 36](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=36)
+Führe beide Achsen durch die Stütze. Drücke die Stifte in den langen Balken.
 
-## 16 / 84
+![18](../../../../../robots/roost3r/guide/18.webp)
 
-**EN** · Mesh three gears. Line up the top cross holes and the lower round holes horizontally.
+![18](../../../../../robots/roost3r/guide/18-d.webp)
 
-**NB** · Sett tre tannhjul i inngrep. Still krysshullene øverst og de runde hullene nederst vannrett.
+### 19
 
-**RU** · Установите три шестерни в зацепление. Выровняйте крестовые отверстия верхней и круглые отверстия нижней по горизонтали.
+Press in the black pins.
 
-**DE** · Verzahne die drei Räder. Richte oben die Kreuzlöcher und unten die runden Löcher waagerecht aus.
+Trykk inn de svarte pinnene.
 
-2 × `32498` · 1 × `32270`
+Вставьте чёрные штифты.
 
-![ROOST3R · 16](steps/roost3r-reference-16.png)
+Drücke die schwarzen Stifte ein.
 
-[ROOST3R · 38](../../../../../studio/guides/lessons/ev3lessons/roost3r/38.webp) · [PDF 38](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=38)
+![19](../../../../../robots/roost3r/guide/19.webp)
 
-## 17 / 84
+### 20
 
-**EN** · Start a leg. Clamp the lower grey connector between two black 5L beams. Fit the blue pins.
+Slide the tan axle into the second hole from the bottom, up to the stud.
 
-**NB** · Begynn på et bein. Sett den grå koblingen mellom to svarte 5L-bjelker. Sett i de blå pinnene.
+Skyv den lysebrune akselen inn i det nest nederste hullet, helt til knotten.
 
-**RU** · Начните ногу. Зажмите нижний серый соединитель между двумя чёрными балками 5L. Вставьте синие штифты.
+Вставьте бежевую ось во второе отверстие снизу до упора.
 
-**DE** · Beginne ein Bein. Klemme den unteren grauen Verbinder zwischen zwei schwarze 5L-Balken. Setze die blauen Stifte ein.
+Schiebe die beige Achse ins zweite Loch von unten bis zur Noppe.
 
-2 × `32316` · 1 × `48989` · 2 × `6558`
+![20](../../../../../robots/roost3r/guide/20.webp)
 
-![ROOST3R · 17](steps/roost3r-reference-17.png)
+![20](../../../../../robots/roost3r/guide/20-d.webp)
 
-[ROOST3R · 41](../../../../../studio/guides/lessons/ev3lessons/roost3r/41.webp) · [PDF 41](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=41)
+### 21
 
-## 18 / 84
+Slide the short beam over the axle and both pins.
 
-**EN** · Fit the outer red beam. Add the upper connector, axle with stop and red bush. The stop stays outside.
+Skyv den korte bjelken inn på akselen og begge pinnene.
 
-**NB** · Monter den ytre røde bjelken. Legg til øvre kobling, stoppaksel og rød bøssing. Stoppen skal være på utsiden.
+Наденьте короткую балку на ось и оба штифта.
 
-**RU** · Поставьте внешнюю красную балку, верхний соединитель, ось и красную втулку. Упор оси остаётся снаружи.
+Schiebe den kurzen Balken auf die Achse und beide Stifte.
 
-**DE** · Setze den äußeren roten Balken, den oberen Verbinder, die Achse und die rote Buchse ein. Der Anschlag bleibt außen.
+![21](../../../../../robots/roost3r/guide/21.webp)
 
-1 × `32525` · 1 × `48989` · 1 × `87083` · 1 × `3713`
+![21](../../../../../robots/roost3r/guide/21-d.webp)
 
-![ROOST3R · 18](steps/roost3r-reference-18.png)
+### 22
 
-[ROOST3R · 41](../../../../../studio/guides/lessons/ev3lessons/roost3r/41.webp) · [PDF 41](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=41)
+Press the foot of the T onto the last pin.
 
-## 19 / 84
+Trykk foten på T-en inn på den siste pinnen.
 
-**EN** · Slip the small frame around the two black beams. Insert the first two red pins from outside.
+Наденьте ножку Т-образной балки на последний штифт.
 
-**NB** · Legg den lille rammen rundt de svarte bjelkene. Sett de to første røde pinnene inn fra utsiden.
+Drücke den Fuß des T auf den letzten Stift.
 
-**RU** · Наденьте малую раму на чёрные балки. Вставьте первые два красных штифта снаружи.
+![22](../../../../../robots/roost3r/guide/22.webp)
 
-**DE** · Schiebe den kleinen Rahmen um die schwarzen Balken. Stecke die ersten beiden roten Stifte von außen ein.
+### 23
 
-1 × `64179` · 2 × `32054`
+Press in the black pins.
 
-![ROOST3R · 19](steps/roost3r-reference-19.png)
+Trykk inn de svarte pinnene.
 
-[ROOST3R · 42](../../../../../studio/guides/lessons/ev3lessons/roost3r/42.webp) · [PDF 42](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=42)
+Вставьте чёрные штифты.
 
-## 20 / 84
+Drücke die schwarzen Stifte ein.
 
-**EN** · Fit the opposite red pins. Check that both lower bushes point out.
+![23](../../../../../robots/roost3r/guide/23.webp)
 
-**NB** · Sett inn de røde pinnene på motsatt side. Begge nedre bøssinger skal peke ut.
+### 24
 
-**RU** · Поставьте красные штифты с другой стороны. Обе нижние втулки должны смотреть наружу.
+Thread both axles through the support. Press the pins into the long beam.
 
-**DE** · Setze die roten Stifte gegenüber ein. Beide unteren Buchsen zeigen nach außen.
+Tre begge akslene gjennom støtten. Trykk pinnene inn i den lange bjelken.
 
-2 × `32054`
+Проденьте обе оси через опору. Вставьте штифты в длинную балку.
 
-![ROOST3R · 20](steps/roost3r-reference-20.png)
+Führe beide Achsen durch die Stütze. Drücke die Stifte in den langen Balken.
 
-[ROOST3R · 43](../../../../../studio/guides/lessons/ev3lessons/roost3r/43.webp) · [PDF 43](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=43)
+![24](../../../../../robots/roost3r/guide/24.webp)
 
-## 21 / 84
+![24](../../../../../robots/roost3r/guide/24-d.webp)
 
-**EN** · Put the plain grey pin in the inner rail before closing it. Its free end faces the lower gear.
+### 25
 
-**NB** · Sett den glatte grå pinnen i den indre bjelken før du fester den. Den frie enden vender mot nedre tannhjul.
+Press in the black pin.
 
-**RU** · Перед установкой внутренней балки вставьте в неё гладкий серый штифт. Свободный конец обращён к нижней шестерне.
+Trykk inn den svarte pinnen.
 
-**DE** · Stecke den glatten grauen Stift vor der Montage in den inneren Balken. Sein freies Ende zeigt zum unteren Zahnrad.
+Вставьте чёрный штифт.
 
-1 × `32525` · 1 × `3673`
+Drücke den schwarzen Stift ein.
 
-![ROOST3R · 21](steps/roost3r-reference-21.png)
+![25](../../../../../robots/roost3r/guide/25.webp)
 
-[ROOST3R · 44](../../../../../studio/guides/lessons/ev3lessons/roost3r/44.webp) · [PDF 44](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=44)
+### 26
 
-## 22 / 84
+Press the red block onto the blue pin. Click the black pin into the rail.
 
-**EN** · Place the two blue pins in the bottom corners, pointing inwards.
+Trykk den røde klossen på den blå pinnen. Klikk den svarte pinnen i bjelken.
 
-**NB** · Sett de to blå pinnene i de nederste hjørnene med endene innover.
+Наденьте красный блок на синий штифт. Вставьте чёрный штифт в балку.
 
-**RU** · Вставьте два синих штифта в нижние углы концами внутрь.
+Drücke den roten Block auf den blauen Stift. Raste den schwarzen Stift im Balken ein.
 
-**DE** · Stecke die beiden blauen Stifte nach innen in die unteren Ecken.
+![26](../../../../../robots/roost3r/guide/26.webp)
 
-2 × `6558`
+### 27
 
-![ROOST3R · 22](steps/roost3r-reference-22.png)
+Press in the black pin.
 
-[ROOST3R · 46](../../../../../studio/guides/lessons/ev3lessons/roost3r/46.webp) · [PDF 46](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=46)
+Trykk inn den svarte pinnen.
 
-## 23 / 84
+Вставьте чёрный штифт.
 
-**EN** · Slide on the flat 5 × 11 frame and trap the 5L brace inside it.
+Drücke den schwarzen Stift ein.
 
-**NB** · Skyv på den flate 5 × 11-rammen og fest 5L-bjelken inni.
+![27](../../../../../robots/roost3r/guide/27.webp)
 
-**RU** · Наденьте плоскую раму 5 × 11 и закрепите внутри распорку 5L.
+### 28
 
-**DE** · Schiebe den flachen Rahmen 5 × 11 auf. Sichere innen den 5L-Balken.
+Press the red block onto the blue pin. Click the black pin into the rail.
 
-1 × `64178` · 1 × `32316`
+Trykk den røde klossen på den blå pinnen. Klikk den svarte pinnen i bjelken.
 
-![ROOST3R · 23](steps/roost3r-reference-23.png)
+Наденьте красный блок на синий штифт. Вставьте чёрный штифт в балку.
 
-[ROOST3R · 47](../../../../../studio/guides/lessons/ev3lessons/roost3r/47.webp) · [PDF 47](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=47)
+Drücke den roten Block auf den blauen Stift. Raste den schwarzen Stift im Balken ein.
 
-## 24 / 84
+![28](../../../../../robots/roost3r/guide/28.webp)
 
-**EN** · Pin the little wheel inside the rear fork of the foot.
+### 29
 
-**NB** · Fest det lille hjulet på innsiden av den bakre gaffelen på foten.
+Push the cross ends into the cross holes.
 
-**RU** · Закрепите маленькое колесо внутри задней вилки стопы.
+Skyv kryssendene inn i krysshullene.
 
-**DE** · Befestige das kleine Rad innen an der hinteren Fußgabel.
+Вставьте крестообразные концы в крестовые отверстия.
 
-1 × `42610c02` · 1 × `2780`
+Drücke die Kreuzenden in die Kreuzlöcher.
 
-![ROOST3R · 24](steps/roost3r-reference-24.png)
+![29](../../../../../robots/roost3r/guide/29.webp)
 
-[ROOST3R · 49](../../../../../studio/guides/lessons/ev3lessons/roost3r/49.webp) · [PDF 49](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=49)
+### 30
 
-## 25 / 84
+Press the ends of the beam onto the two pins.
 
-**EN** · Prepare the L with a pin and a 2L axle. Insert the axle into the red bush beside the wheel.
+Trykk endene av bjelken på de to pinnene.
 
-**NB** · Sett en pinne og en 2L-aksel i L-bjelken. Før akselen inn i den røde bøssingen ved hjulet.
+Наденьте концы балки на два штифта.
 
-**RU** · Вставьте штифт и ось 2L в уголок. Введите ось в красную втулку у колеса.
+Drücke die Balkenenden auf die beiden Stifte.
 
-**DE** · Bestücke den Winkel mit Stift und 2L-Achse. Stecke die Achse in die rote Buchse neben dem Rad.
+![30](../../../../../robots/roost3r/guide/30.webp)
 
-1 × `32140` · 1 × `32062` · 1 × `2780`
+### 31
 
-![ROOST3R · 25](steps/roost3r-reference-25.png)
+Slip the grey fork over the short arm of the L.
 
-[ROOST3R · 52](../../../../../studio/guides/lessons/ev3lessons/roost3r/52.webp) · [PDF 52](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=52)
+Skyv den grå gaffelen over den korte armen på L-en.
 
-## 26 / 84
+Наденьте серую вилку на короткое плечо уголка.
 
-**EN** · Fit the other L to the opposite bush and frame hole.
+Schiebe die graue Gabel über den kurzen Arm des L.
 
-**NB** · Fest den andre L-bjelken i bøssingen og rammehullet på motsatt side.
+![31](../../../../../robots/roost3r/guide/31.webp)
 
-**RU** · Вставьте второй уголок в противоположную втулку и отверстие рамы.
+### 32
 
-**DE** · Befestige den zweiten Winkel an der gegenüberliegenden Buchse und am Rahmen.
+Push the axle through until both ends are flush.
 
-1 × `32140` · 1 × `32062` · 1 × `2780`
+Skyv akselen inn til begge endene ligger i flukt.
 
-![ROOST3R · 26](steps/roost3r-reference-26.png)
+Вставьте ось заподлицо с обеих сторон.
 
-[ROOST3R · 55](../../../../../studio/guides/lessons/ev3lessons/roost3r/55.webp) · [PDF 55](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=55)
+Schiebe die Achse ein, bis beide Enden bündig sind.
 
-## 27 / 84
+![32](../../../../../robots/roost3r/guide/32.webp)
 
-**EN** · Make the outer toe. Stack the 3L and 5L beams on the short arm and pin them together.
+![32](../../../../../robots/roost3r/guide/32-d.webp)
 
-**NB** · Lag den ytre tåen. Legg 3L- og 5L-bjelkene på den korte armen og fest dem med pinnene.
+### 33
 
-**RU** · Соберите наружный носок. Положите балки 3L и 5L на короткое плечо и скрепите штифтами.
+Press the long arm of the L onto the blue pins.
 
-**DE** · Baue die äußere Zehe. Staple den 3L- und den 5L-Balken auf dem kurzen Arm und sichere sie mit den Stiften.
+Trykk den lange armen på L-en inn på de blå pinnene.
 
-1 × `32009` · 1 × `32523` · 1 × `32316` · 2 × `6558`
+Наденьте длинное плечо уголка на синие штифты.
 
-![ROOST3R · 27](steps/roost3r-reference-27.png)
+Drücke den langen Arm des L auf die blauen Stifte.
 
-[ROOST3R · 58](../../../../../studio/guides/lessons/ev3lessons/roost3r/58.webp) · [PDF 58](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=58)
+![33](../../../../../robots/roost3r/guide/33.webp)
 
-## 28 / 84
+### 34
 
-**EN** · Pin the toe outside. Fit the axle and grey pin one hole ahead of both gear centres, towards the motor socket.
+Slip the grey fork over the short arm of the L.
 
-**NB** · Fest tåen utvendig. Sett akselen og den grå pinnen ett hull foran begge tannhjulsentrene, mot motorkontakten.
+Skyv den grå gaffelen over den korte armen på L-en.
 
-**RU** · Закрепите носок снаружи. Вставьте ось и серый штифт на отверстие впереди центров обеих шестерён, к разъёму мотора.
+Наденьте серую вилку на короткое плечо уголка.
 
-**DE** · Befestige die Zehe außen. Setze Achse und grauen Stift ein Loch vor beiden Radmitten zur Motorbuchse hin ein.
+Schiebe die graue Gabel über den kurzen Arm des L.
 
-2 × `2780`
+![34](../../../../../robots/roost3r/guide/34.webp)
 
-![ROOST3R · 28](steps/roost3r-reference-28.png)
+### 35
 
-[ROOST3R · 62](../../../../../studio/guides/lessons/ev3lessons/roost3r/62.webp) · [PDF 62](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=62)
+Push the axle through until both ends are flush.
 
-## 29 / 84
+Skyv akselen inn til begge endene ligger i flukt.
 
-**EN** · Start a leg. Clamp the lower grey connector between two black 5L beams. Fit the blue pins.
+Вставьте ось заподлицо с обеих сторон.
 
-**NB** · Begynn på et bein. Sett den grå koblingen mellom to svarte 5L-bjelker. Sett i de blå pinnene.
+Schiebe die Achse ein, bis beide Enden bündig sind.
 
-**RU** · Начните ногу. Зажмите нижний серый соединитель между двумя чёрными балками 5L. Вставьте синие штифты.
+![35](../../../../../robots/roost3r/guide/35.webp)
 
-**DE** · Beginne ein Bein. Klemme den unteren grauen Verbinder zwischen zwei schwarze 5L-Balken. Setze die blauen Stifte ein.
+![35](../../../../../robots/roost3r/guide/35-d.webp)
 
-2 × `32316` · 1 × `48989` · 2 × `6558`
+### 36
 
-![ROOST3R · 29](steps/roost3r-reference-29.png)
+Press the long arm of the L onto the blue pins.
 
-[ROOST3R · 64](../../../../../studio/guides/lessons/ev3lessons/roost3r/64.webp) · [PDF 64](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=64)
+Trykk den lange armen på L-en inn på de blå pinnene.
 
-## 30 / 84
+Наденьте длинное плечо уголка на синие штифты.
 
-**EN** · Fit the outer red beam. Add the upper connector, axle with stop and red bush. The stop stays outside.
+Drücke den langen Arm des L auf die blauen Stifte.
 
-**NB** · Monter den ytre røde bjelken. Legg til øvre kobling, stoppaksel og rød bøssing. Stoppen skal være på utsiden.
+![36](../../../../../robots/roost3r/guide/36.webp)
 
-**RU** · Поставьте внешнюю красную балку, верхний соединитель, ось и красную втулку. Упор оси остаётся снаружи.
+### 37
 
-**DE** · Setze den äußeren roten Balken, den oberen Verbinder, die Achse und die rote Buchse ein. Der Anschlag bleibt außen.
+Slide the sensor tab down between the motor lugs. Face the two dark lenses forward.
 
-1 × `32525` · 1 × `48989` · 1 × `87083` · 1 × `3713`
+Skyv tappen på sensoren ned mellom motorfestene. Vend de to mørke linsene framover.
 
-![ROOST3R · 30](steps/roost3r-reference-30.png)
+Опустите выступ датчика между ушками мотора. Направьте две тёмные линзы вперёд.
 
-[ROOST3R · 64](../../../../../studio/guides/lessons/ev3lessons/roost3r/64.webp) · [PDF 64](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=64)
+Schiebe die Sensorlasche zwischen die Motorhalter. Die beiden dunklen Linsen zeigen nach vorn.
 
-## 31 / 84
+![37](../../../../../robots/roost3r/guide/37.webp)
 
-**EN** · Slip the small frame around the two black beams. Insert the first two red pins from outside.
+### 38
 
-**NB** · Legg den lille rammen rundt de svarte bjelkene. Sett de to første røde pinnene inn fra utsiden.
+Push the grey axle through the side hole. Centre it in the sensor mount between the two black brackets.
 
-**RU** · Наденьте малую раму на чёрные балки. Вставьте первые два красных штифта снаружи.
+Skyv den grå akselen inn gjennom sidehullet. Midtstill den i sensorfestet mellom de svarte vinklene.
 
-**DE** · Schiebe den kleinen Rahmen um die schwarzen Balken. Stecke die ersten beiden roten Stifte von außen ein.
+Вставьте серую ось через боковое отверстие. Выровняйте её по центру крепления датчика между чёрными уголками.
 
-1 × `64179` · 2 × `32054`
+Schiebe die graue Achse durch das seitliche Loch. Richte sie zwischen den schwarzen Winkeln mittig im Sensorhalter aus.
 
-![ROOST3R · 31](steps/roost3r-reference-31.png)
+![38](../../../../../robots/roost3r/guide/38.webp)
 
-[ROOST3R · 66](../../../../../studio/guides/lessons/ev3lessons/roost3r/66.webp) · [PDF 66](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=66)
+![38](../../../../../robots/roost3r/guide/38-d.webp)
 
-## 32 / 84
+### 39
 
-**EN** · Fit the opposite red pins. Check that both lower bushes point out.
+Slide a large gear onto the motor axle. Keep the two outer cross holes side by side and level.
+Stop beside the black beam. Let the gear turn freely.
 
-**NB** · Sett inn de røde pinnene på motsatt side. Begge nedre bøssinger skal peke ut.
+Skyv et stort tannhjul på motorakslingen. De to ytre krysshullene skal stå ved siden av hverandre i samme høyde.
+Stopp ved den svarte bjelken. Tannhjulet må kunne dreie fritt.
 
-**RU** · Поставьте красные штифты с другой стороны. Обе нижние втулки должны смотреть наружу.
+Наденьте большую шестерню на ось мотора. Два крайних крестовых отверстия должны быть на одной горизонтали.
+Остановитесь у чёрной балки. Шестерня должна вращаться свободно.
 
-**DE** · Setze die roten Stifte gegenüber ein. Beide unteren Buchsen zeigen nach außen.
+Schiebe ein großes Zahnrad auf die Motorachse. Die beiden äußeren Kreuzlöcher liegen waagerecht nebeneinander.
+Halte am schwarzen Balken an. Das Zahnrad muss frei laufen.
 
-2 × `32054`
+![39](../../../../../robots/roost3r/guide/39.webp)
 
-![ROOST3R · 32](steps/roost3r-reference-32.png)
+![39](../../../../../robots/roost3r/guide/39-d.webp)
 
-[ROOST3R · 67](../../../../../studio/guides/lessons/ev3lessons/roost3r/67.webp) · [PDF 67](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=67)
+![39](../../../../../robots/roost3r/guide/39-d2.webp)
 
-## 33 / 84
+### 40
 
-**EN** · Put the plain grey pin in the inner rail before closing it. Its free end faces the lower gear.
+Mesh the small gear with the large gear. Turn the middle axle to fit.
 
-**NB** · Sett den glatte grå pinnen i den indre bjelken før du fester den. Den frie enden vender mot nedre tannhjul.
+La det lille tannhjulet gripe inn i det store. Drei den midterste akselen til den passer.
 
-**RU** · Перед установкой внутренней балки вставьте в неё гладкий серый штифт. Свободный конец обращён к нижней шестерне.
+Сцепите малую шестерню с большой. Поверните среднюю ось, чтобы она вошла.
 
-**DE** · Stecke den glatten grauen Stift vor der Montage in den inneren Balken. Sein freies Ende zeigt zum unteren Zahnrad.
+Verzahne das kleine Zahnrad mit dem großen. Drehe dazu die mittlere Achse.
 
-1 × `32525` · 1 × `3673`
+![40](../../../../../robots/roost3r/guide/40.webp)
 
-![ROOST3R · 33](steps/roost3r-reference-33.png)
+![40](../../../../../robots/roost3r/guide/40-d.webp)
 
-[ROOST3R · 68](../../../../../studio/guides/lessons/ev3lessons/roost3r/68.webp) · [PDF 68](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=68)
+### 41
 
-## 34 / 84
+Slide the lower gear onto the tan axle. Put the two round holes directly below the two outer cross holes of the top gear.
+Stop beside the black beam. Let the gear turn freely.
 
-**EN** · Place the two blue pins in the bottom corners, pointing inwards.
+Skyv det nederste tannhjulet på den beige akslingen. Plasser de to runde hullene rett under de to ytre krysshullene i det øverste tannhjulet.
+Stopp ved den svarte bjelken. Tannhjulet må kunne dreie fritt.
 
-**NB** · Sett de to blå pinnene i de nederste hjørnene med endene innover.
+Наденьте нижнюю шестерню на бежевую ось. Расположите два круглых отверстия прямо под крайними крестовыми отверстиями верхней шестерни.
+Остановитесь у чёрной балки. Шестерня должна вращаться свободно.
 
-**RU** · Вставьте два синих штифта в нижние углы концами внутрь.
+Schiebe das untere Zahnrad auf die beige Achse. Die beiden runden Löcher liegen direkt unter den äußeren Kreuzlöchern des oberen Zahnrads.
+Halte am schwarzen Balken an. Das Zahnrad muss frei laufen.
 
-**DE** · Stecke die beiden blauen Stifte nach innen in die unteren Ecken.
+![41](../../../../../robots/roost3r/guide/41.webp)
 
-2 × `6558`
+![41](../../../../../robots/roost3r/guide/41-d.webp)
 
-![ROOST3R · 34](steps/roost3r-reference-34.png)
+![41](../../../../../robots/roost3r/guide/41-d2.webp)
 
-[ROOST3R · 70](../../../../../studio/guides/lessons/ev3lessons/roost3r/70.webp) · [PDF 70](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=70)
+### 42
 
-## 35 / 84
+Slide a large gear onto the motor axle. Keep the two outer cross holes side by side and level.
+Stop beside the black beam. Let the gear turn freely.
 
-**EN** · Slide on the flat 5 × 11 frame and trap the 5L brace inside it.
+Skyv et stort tannhjul på motorakslingen. De to ytre krysshullene skal stå ved siden av hverandre i samme høyde.
+Stopp ved den svarte bjelken. Tannhjulet må kunne dreie fritt.
 
-**NB** · Skyv på den flate 5 × 11-rammen og fest 5L-bjelken inni.
+Наденьте большую шестерню на ось мотора. Два крайних крестовых отверстия должны быть на одной горизонтали.
+Остановитесь у чёрной балки. Шестерня должна вращаться свободно.
 
-**RU** · Наденьте плоскую раму 5 × 11 и закрепите внутри распорку 5L.
+Schiebe ein großes Zahnrad auf die Motorachse. Die beiden äußeren Kreuzlöcher liegen waagerecht nebeneinander.
+Halte am schwarzen Balken an. Das Zahnrad muss frei laufen.
 
-**DE** · Schiebe den flachen Rahmen 5 × 11 auf. Sichere innen den 5L-Balken.
+![42](../../../../../robots/roost3r/guide/42.webp)
 
-1 × `64178` · 1 × `32316`
+![42](../../../../../robots/roost3r/guide/42-d.webp)
 
-![ROOST3R · 35](steps/roost3r-reference-35.png)
+![42](../../../../../robots/roost3r/guide/42-d2.webp)
 
-[ROOST3R · 71](../../../../../studio/guides/lessons/ev3lessons/roost3r/71.webp) · [PDF 71](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=71)
+### 43
 
-## 36 / 84
+Mesh the small gear with the large gear. Turn the middle axle to fit.
 
-**EN** · Pin the little wheel inside the rear fork of the foot.
+La det lille tannhjulet gripe inn i det store. Drei den midterste akselen til den passer.
 
-**NB** · Fest det lille hjulet på innsiden av den bakre gaffelen på foten.
+Сцепите малую шестерню с большой. Поверните среднюю ось, чтобы она вошла.
 
-**RU** · Закрепите маленькое колесо внутри задней вилки стопы.
+Verzahne das kleine Zahnrad mit dem großen. Drehe dazu die mittlere Achse.
 
-**DE** · Befestige das kleine Rad innen an der hinteren Fußgabel.
+![43](../../../../../robots/roost3r/guide/43.webp)
 
-1 × `42610c02` · 1 × `2780`
+![43](../../../../../robots/roost3r/guide/43-d.webp)
 
-![ROOST3R · 36](steps/roost3r-reference-36.png)
+### 44
 
-[ROOST3R · 74](../../../../../studio/guides/lessons/ev3lessons/roost3r/74.webp) · [PDF 74](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=74)
+Slide the lower gear onto the tan axle. Put the two round holes directly below the two outer cross holes of the top gear.
+Stop beside the black beam. Let the gear turn freely.
 
-## 37 / 84
+Skyv det nederste tannhjulet på den beige akslingen. Plasser de to runde hullene rett under de to ytre krysshullene i det øverste tannhjulet.
+Stopp ved den svarte bjelken. Tannhjulet må kunne dreie fritt.
 
-**EN** · Prepare the L with a pin and a 2L axle. Insert the axle into the red bush beside the wheel.
+Наденьте нижнюю шестерню на бежевую ось. Расположите два круглых отверстия прямо под крайними крестовыми отверстиями верхней шестерни.
+Остановитесь у чёрной балки. Шестерня должна вращаться свободно.
 
-**NB** · Sett en pinne og en 2L-aksel i L-bjelken. Før akselen inn i den røde bøssingen ved hjulet.
+Schiebe das untere Zahnrad auf die beige Achse. Die beiden runden Löcher liegen direkt unter den äußeren Kreuzlöchern des oberen Zahnrads.
+Halte am schwarzen Balken an. Das Zahnrad muss frei laufen.
 
-**RU** · Вставьте штифт и ось 2L в уголок. Введите ось в красную втулку у колеса.
+![44](../../../../../robots/roost3r/guide/44.webp)
 
-**DE** · Bestücke den Winkel mit Stift und 2L-Achse. Stecke die Achse in die rote Buchse neben dem Rad.
+![44](../../../../../robots/roost3r/guide/44-d.webp)
 
-1 × `32140` · 1 × `32062` · 1 × `2780`
+![44](../../../../../robots/roost3r/guide/44-d2.webp)
 
-![ROOST3R · 37](steps/roost3r-reference-37.png)
+### 45
 
-[ROOST3R · 77](../../../../../studio/guides/lessons/ev3lessons/roost3r/77.webp) · [PDF 77](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=77)
+Press holes 2 and 4 of both beams onto the grey pins.
 
-## 38 / 84
+Trykk hull 2 og 4 i begge bjelkene på de grå pinnene.
 
-**EN** · Fit the other L to the opposite bush and frame hole.
+Наденьте обе балки отверстиями 2 и 4 на серые штифты.
 
-**NB** · Fest den andre L-bjelken i bøssingen og rammehullet på motsatt side.
+Drücke beide Balken mit Loch 2 und 4 auf die grauen Stifte.
 
-**RU** · Вставьте второй уголок в противоположную втулку и отверстие рамы.
+![45](../../../../../robots/roost3r/guide/45.webp)
 
-**DE** · Befestige den zweiten Winkel an der gegenüberliegenden Buchse und am Rahmen.
+### 46
 
-1 × `32140` · 1 × `32062` · 1 × `2780`
+Push the long ends in first, up to the collars.
 
-![ROOST3R · 38](steps/roost3r-reference-38.png)
+Skyv inn de lange endene først, helt til ringene.
 
-[ROOST3R · 80](../../../../../studio/guides/lessons/ev3lessons/roost3r/80.webp) · [PDF 80](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=80)
+Вставьте длинные концы до упора в буртики.
 
-## 39 / 84
+Schiebe die langen Enden zuerst bis zu den Ringen hinein.
 
-**EN** · Make the outer toe. Stack the 3L and 5L beams on the short arm and pin them together.
+![46](../../../../../robots/roost3r/guide/46.webp)
 
-**NB** · Lag den ytre tåen. Legg 3L- og 5L-bjelkene på den korte armen og fest dem med pinnene.
+![46](../../../../../robots/roost3r/guide/46-d.webp)
 
-**RU** · Соберите наружный носок. Положите балки 3L и 5L на короткое плечо и скрепите штифтами.
+### 47
 
-**DE** · Baue die äußere Zehe. Staple den 3L- und den 5L-Balken auf dem kurzen Arm und sichere sie mit den Stiften.
+Press the red beam onto both short ends. Line up the bottom edges.
 
-1 × `32009` · 1 × `32523` · 1 × `32316` · 2 × `6558`
+Trykk den røde bjelken på begge de korte endene. Rett inn underkantene.
 
-![ROOST3R · 39](steps/roost3r-reference-39.png)
+Наденьте красную балку на оба коротких конца. Выровняйте нижние края.
 
-[ROOST3R · 83](../../../../../studio/guides/lessons/ev3lessons/roost3r/83.webp) · [PDF 83](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=83)
+Drücke den roten Balken auf beide kurzen Enden. Richte die Unterkanten bündig aus.
 
-## 40 / 84
+![47](../../../../../robots/roost3r/guide/47.webp)
 
-**EN** · Pin the toe outside. Mount the other leg one hole behind both gear centres. The feet face inwards.
+### 48
 
-**NB** · Fest tåen utvendig. Fest det andre beinet ett hull bak begge tannhjulsentrene. Føttene skal vende innover.
+Fit the grey block into holes two and four from the top.
 
-**RU** · Закрепите носок снаружи. Установите вторую ногу на отверстие позади центров обеих шестерён. Стопы направлены внутрь.
+Sett den grå klossen i hull to og fire ovenfra.
 
-**DE** · Befestige die Zehe außen. Montiere das zweite Bein ein Loch hinter beiden Radmitten. Die Füße zeigen nach innen.
+Вставьте серый блок во второе и четвёртое отверстия сверху.
 
-2 × `2780`
+Stecke den grauen Block ins zweite und vierte Loch von oben.
 
-![ROOST3R · 40](steps/roost3r-reference-40.png)
+![48](../../../../../robots/roost3r/guide/48.webp)
 
-[ROOST3R · 87](../../../../../studio/guides/lessons/ev3lessons/roost3r/87.webp) · [PDF 87](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=87)
+### 49
 
-## 41 / 84
+Press the axle into the top hole up to its stop.
 
-**EN** · Turn the brick over. Fit four pins at the rear and two near the buttons.
+Skyv akselen inn i det øverste hullet helt til stoppen.
 
-**NB** · Snu klossen. Sett fire pinner bak og to ved knappene.
+Вставьте ось в верхнее отверстие до упора.
 
-**RU** · Переверните блок. Вставьте четыре штифта сзади и два у кнопок.
+Schiebe die Achse bis zum Anschlag ins oberste Loch.
 
-**DE** · Drehe den Stein um. Setze vier Stifte hinten und zwei bei den Tasten ein.
+![49](../../../../../robots/roost3r/guide/49.webp)
 
-1 × `95646` · 6 × `2780`
+![49](../../../../../robots/roost3r/guide/49-d.webp)
 
-![ROOST3R · 41](steps/roost3r-reference-41.png)
+### 50
 
-[ROOST3R · 89](../../../../../studio/guides/lessons/ev3lessons/roost3r/89.webp) · [PDF 89](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=89)
+Slide the red bush up to the beam.
 
-## 42 / 84
+Skyv den røde bøssingen inn til bjelken.
 
-**EN** · Fit a black pin to each L. Press both brackets onto the underside of the brick.
+Сдвиньте красную втулку до балки.
 
-**NB** · Sett en svart pinne i hver L-bjelke. Trykk begge på plass under klossen.
+Schiebe die rote Buchse bis zum Balken.
 
-**RU** · Вставьте по чёрному штифту в уголки и прижмите их к нижней стороне блока.
+![50](../../../../../robots/roost3r/guide/50.webp)
 
-**DE** · Stecke je einen schwarzen Stift in die Winkel. Drücke beide Winkel unter den Stein.
+![50](../../../../../robots/roost3r/guide/50-d.webp)
 
-2 × `32526` · 2 × `2780`
+### 51
 
-![ROOST3R · 42](steps/roost3r-reference-42.png)
+Slip the small frame around both black beams. Line up the corners.
 
-[ROOST3R · 90](../../../../../studio/guides/lessons/ev3lessons/roost3r/90.webp) · [PDF 90](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=90)
+Tre den lille rammen rundt de svarte bjelkene. Rett inn hjørnene.
 
-## 43 / 84
+Наденьте малую раму на обе чёрные балки. Совместите углы.
 
-**EN** · Seat the brick with its buttons towards the socket. Fit the sensor with the grey axle. Follow photos 93–100 for both leads.
+Lege den kleinen Rahmen um beide schwarzen Balken. Richte die Ecken aus.
 
-**NB** · Sett klossen med knappene mot motorkontakten. Fest sensoren med den grå akselen. Følg bilde 93–100 for de to kablene.
+![51](../../../../../robots/roost3r/guide/51.webp)
 
-**RU** · Установите блок кнопками к разъёму мотора. Закрепите датчик серой осью. Проложите оба провода по фото 93–100.
+### 52
 
-**DE** · Setze den Stein mit den Tasten zur Motorbuchse auf. Befestige den Sensor mit der grauen Achse. Verlege beide Kabel wie auf Fotos 93–100.
+Push both red pins through the frame into the black beam until the bushes touch the frame.
 
-1 × `32073` · 1 × `95654`
+Skyv de røde pinnene gjennom rammen inn i den svarte bjelken til bøssingene møter rammen.
 
-![ROOST3R · 43](steps/roost3r-reference-43.png)
+Вставьте два красных штифта через раму в чёрную балку до упора втулок в раму.
 
-[ROOST3R · 100](../../../../../studio/guides/lessons/ev3lessons/roost3r/100.webp) · [PDF 100](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=100)
+Schiebe beide roten Stifte durch den Rahmen in den schwarzen Balken, bis die Buchsen anliegen.
 
-## 44 / 84
+![52](../../../../../robots/roost3r/guide/52.webp)
 
-**EN** · Start the head with one bent beam. Fit the grey axle at the long end and leave both blue pins projecting equally.
+![52](../../../../../robots/roost3r/guide/52-d.webp)
 
-**NB** · Start hodet med én vinkelbjelke. Sett den grå akselen i den lange enden og la begge blå pinner stikke like langt ut på hver side.
+### 53
 
-**RU** · Начните голову с одной изогнутой балки. Вставьте серую ось в длинный конец и выровняйте оба синих штифта по центру.
+Push both red pins through the frame into the black beam until the bushes touch the frame.
 
-**DE** · Beginne den Kopf mit einem Winkelbalken. Setze die graue Achse ins lange Ende und zentriere beide blauen Stifte.
+Skyv de røde pinnene gjennom rammen inn i den svarte bjelken til bøssingene møter rammen.
 
-1 × `32009` · 2 × `6558` · 1 × `4519`
+Вставьте два красных штифта через раму в чёрную балку до упора втулок в раму.
 
-![ROOST3R · 44](steps/roost3r-reference-44.png)
+Schiebe beide roten Stifte durch den Rahmen in den schwarzen Balken, bis die Buchsen anliegen.
 
-[ROOST3R · 102](../../../../../studio/guides/lessons/ev3lessons/roost3r/102.webp) · [PDF 102](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=102)
+![53](../../../../../robots/roost3r/guide/53.webp)
 
-## 45 / 84
+![53](../../../../../robots/roost3r/guide/53-d.webp)
 
-**EN** · Pass three blue pins through the grey three-hole block. Attach the first red comb piece at the top.
+### 54
 
-**NB** · Før tre blå pinner gjennom den grå klossen med tre hull. Fest den første røde delen av kammen øverst.
+Push the grey pin into the fifth hole from the bottom.
 
-**RU** · Вставьте три синих штифта в серый блок с тремя отверстиями. Сверху закрепите первую часть гребня.
+Sett den grå pinnen i det femte hullet nedenfra.
 
-**DE** · Stecke drei blaue Stifte durch den grauen Dreilochverbinder. Befestige oben das erste rote Kammstück.
+Вставьте серый штифт в пятое отверстие снизу.
 
-1 × `63869` · 3 × `6558` · 1 × `42003`
+Stecke den grauen Stift ins fünfte Loch von unten.
 
-![ROOST3R · 45](steps/roost3r-reference-45.png)
+![54](../../../../../robots/roost3r/guide/54.webp)
 
-[ROOST3R · 103](../../../../../studio/guides/lessons/ev3lessons/roost3r/103.webp) · [PDF 103](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=103)
+### 55
 
-## 46 / 84
+Slide the second red beam onto the axle and all four pins.
 
-**EN** · Join the red tooth and cheek with a 2L axle. Fit the cheek over the lower pin and the grey axle.
+Skyv den andre røde bjelken inn på akselen og alle fire pinnene.
 
-**NB** · Koble den røde tannen til kinnet med en 2L-aksel. Sett kinnet på nedre pinne og den grå akselen.
+Наденьте вторую красную балку на ось и все четыре штифта.
 
-**RU** · Соедините красный зубец и щёку осью 2L. Наденьте щёку на нижний штифт и серую ось.
+Schiebe den zweiten roten Balken auf die Achse und alle vier Stifte.
 
-**DE** · Verbinde roten Zahn und Wange mit einer 2L-Achse. Setze die Wange auf den unteren Stift und die graue Achse.
+![55](../../../../../robots/roost3r/guide/55.webp)
 
-1 × `42003` · 1 × `41669` · 1 × `32062`
+![55](../../../../../robots/roost3r/guide/55-d.webp)
 
-![ROOST3R · 46](steps/roost3r-reference-46.png)
+### 56
 
-[ROOST3R · 104](../../../../../studio/guides/lessons/ev3lessons/roost3r/104.webp) · [PDF 104](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=104)
+Push the short ends of the blue pins in first.
 
-## 47 / 84
+Trykk inn de korte endene på de blå pinnene først.
 
-**EN** · Stack the two white teeth on the 5L axle with the red bush below. Slide it up through the block into the angled socket.
+Вставьте синие штифты короткими концами вперёд.
 
-**NB** · Sett de to hvite tennene på 5L-akselen med rød bøssing under. Før akselen opp gjennom klossen og inn i vinkelkoblingen.
+Stecke die blauen Stifte mit dem kurzen Ende zuerst ein.
 
-**RU** · Наденьте два белых зубца на ось 5L, снизу поставьте красную втулку. Введите ось через блок в угловую муфту.
+![56](../../../../../robots/roost3r/guide/56.webp)
 
-**DE** · Schiebe beide weißen Zähne mit der roten Buchse darunter auf die 5L-Achse. Führe sie von unten durch den Block in den Winkelverbinder.
+### 57
 
-2 × `41669` · 1 × `3713` · 1 × `32073` · 1 × `32192`
+Lay the short beam inside the grey frame. Match the two end holes to the holes in the side.
 
-![ROOST3R · 47](steps/roost3r-reference-47.png)
+Legg den korte bjelken inni den grå rammen. Rett inn endehullene med hullene i siden.
 
-[ROOST3R · 105](../../../../../studio/guides/lessons/ev3lessons/roost3r/105.webp) · [PDF 105](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=105)
+Вложите короткую балку в серую раму. Совместите крайние отверстия с боковыми.
 
-## 48 / 84
+Lege den kurzen Balken in den grauen Rahmen. Richte die Endlöcher an den Seitenlöchern aus.
 
-**EN** · Fit the opposite cheek and comb. Leave the middle pin free for the rear beams.
+![57](../../../../../robots/roost3r/guide/57.webp)
 
-**NB** · Fest kinnet og kammen på motsatt side. La midtpinnen være fri til de bakre bjelkene.
+### 58
 
-**RU** · Поставьте вторую щёку и гребень. Оставьте средний штифт для задних балок.
+Hold the beam against the frame and push both pieces onto the blue pins.
 
-**DE** · Montiere die zweite Wange und das Kammstück. Lass den mittleren Stift für die hinteren Balken frei.
+Hold bjelken mot rammen og trykk begge delene på de blå pinnene.
 
-2 × `42003` · 1 × `41669` · 1 × `32062`
+Прижмите балку к раме и наденьте обе детали на синие штифты.
 
-![ROOST3R · 48](steps/roost3r-reference-48.png)
+Halte den Balken am Rahmen und drücke beide Teile auf die blauen Stifte.
 
-[ROOST3R · 106](../../../../../studio/guides/lessons/ev3lessons/roost3r/106.webp) · [PDF 106](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=106)
+![58](../../../../../robots/roost3r/guide/58.webp)
 
-## 49 / 84
+![58](../../../../../robots/roost3r/guide/58-d.webp)
 
-**EN** · Fit the grey four-pin spacer between the rear bends before pressing their short arms onto the middle pin.
+### 59
 
-**NB** · Sett det grå mellomstykket med fire pinner mellom de bakre bjelkene før du trykker de korte armene på midtpinnen.
+Press a black pin into the little wheel.
 
-**RU** · Поставьте серую вставку с четырьмя штифтами между задними балками. Наденьте короткие плечи на средний штифт.
+Trykk en svart pinne inn i det lille hjulet.
 
-**DE** · Setze den grauen Vierstiftverbinder zwischen die hinteren Winkel. Drücke die kurzen Schenkel auf den mittleren Stift.
+Вставьте чёрный штифт в маленькое колесо.
 
-2 × `32009` · 1 × `48989`
+Stecke einen schwarzen Stift ins kleine Rad.
 
-![ROOST3R · 49](steps/roost3r-reference-49.png)
+![59](../../../../../robots/roost3r/guide/59.webp)
 
-[ROOST3R · 107](../../../../../studio/guides/lessons/ev3lessons/roost3r/107.webp) · [PDF 107](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=107)
+### 60
 
-## 50 / 84
+Slip the wheel between the prongs. Press the pin into the end hole. Check it spins.
 
-**EN** · Push a blue axle pin through each grey rim. Point the cross ends towards the head.
+Legg hjulet mellom armene. Trykk pinnen i endehullet. Sjekk at det snurrer.
 
-**NB** · Skyv en blå akselpinne gjennom hver grå felg. Vend kryssendene mot hodet.
+Вложите колесо между выступами. Вставьте штифт в крайнее отверстие. Проверьте, что оно крутится.
 
-**RU** · Вставьте по синему штифту в серые ободья. Направьте концы с крестовиной к голове.
+Lege das Rad zwischen die Zinken. Stecke den Stift ins letzte Loch. Prüfe, ob es sich dreht.
 
-**DE** · Stecke je einen blauen Achsstift durch die grauen Felgen. Die Kreuzenden zeigen zum Kopf.
+![60](../../../../../robots/roost3r/guide/60.webp)
 
-2 × `43093` · 2 × `42610`
+### 61
 
-![ROOST3R · 50](steps/roost3r-reference-50.png)
+Push the red axle halfway into the long arm of the L.
 
-[ROOST3R · 111](../../../../../studio/guides/lessons/ev3lessons/roost3r/111.webp) · [PDF 111](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=111)
+Skyv den røde akselen halvveis inn i den lange armen på L-en.
 
-## 51 / 84
+Вставьте красную ось наполовину в длинное плечо уголка.
 
-**EN** · Insert two black pins on each side below the grey spacer.
+Schiebe die rote Achse zur Hälfte in den langen Arm des L.
 
-**NB** · Sett inn to svarte pinner på hver side nedenfor det grå mellomstykket.
+![61](../../../../../robots/roost3r/guide/61.webp)
 
-**RU** · Вставьте по два чёрных штифта с каждой стороны под серой вставкой.
+![61](../../../../../robots/roost3r/guide/61-d.webp)
 
-**DE** · Stecke beidseitig zwei schwarze Stifte unterhalb des grauen Verbinders ein.
+### 62
 
-4 × `2780`
+Press in the black pin.
 
-![ROOST3R · 51](steps/roost3r-reference-51.png)
+Trykk inn den svarte pinnen.
 
-[ROOST3R · 114](../../../../../studio/guides/lessons/ev3lessons/roost3r/114.webp) · [PDF 114](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=114)
+Вставьте чёрный штифт.
 
-## 52 / 84
+Drücke den schwarzen Stift ein.
 
-**EN** · Fit both 9L rails. The lower ends extend past the black pins.
+![62](../../../../../robots/roost3r/guide/62.webp)
 
-**NB** · Fest begge 9L-bjelkene. La de nedre endene stikke forbi de svarte pinnene.
+### 63
 
-**RU** · Поставьте две балки 9L. Нижние концы выступают за чёрные штифты.
+Slide the axle into the red bush and the pin into the foot.
 
-**DE** · Setze beide 9L-Balken auf. Die unteren Enden ragen über die schwarzen Stifte hinaus.
+Skyv akselen inn i den røde bøssingen og pinnen inn i foten.
 
-2 × `40490`
+Вставьте ось в красную втулку, а штифт в стопу.
 
-![ROOST3R · 52](steps/roost3r-reference-52.png)
+Schiebe die Achse in die rote Buchse und den Stift in den Fuß.
 
-[ROOST3R · 115](../../../../../studio/guides/lessons/ev3lessons/roost3r/115.webp) · [PDF 115](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=115)
+![63](../../../../../robots/roost3r/guide/63.webp)
 
-## 53 / 84
+![63](../../../../../robots/roost3r/guide/63-d.webp)
 
-**EN** · Prepare the two outside bends. Use holes 2 and 4 from the long end for the grey connectors. Put the blue axle pins at the short tips.
+### 64
 
-**NB** · Klargjør de to ytre vinkelbjelkene. Bruk hull 2 og 4 fra den lange enden til de grå koblingene. Sett blå akselpinner ytterst på de korte armene.
+Push the red axle halfway into the long arm of the L.
 
-**RU** · Подготовьте две внешние балки. Поставьте серые соединители в отверстия 2 и 4 от длинного конца, синие штифты с осью в концы коротких плеч.
+Skyv den røde akselen halvveis inn i den lange armen på L-en.
 
-**DE** · Bestücke die äußeren Winkel. Setze die grauen Verbinder in Loch 2 und 4 vom langen Ende aus. Die blauen Achsstifte kommen an die kurzen Spitzen.
+Вставьте красную ось наполовину в длинное плечо уголка.
 
-1 × `32009` · 1 × `43093` · 1 × `2780` · 1 × `48989`
+Schiebe die rote Achse zur Hälfte in den langen Arm des L.
 
-![ROOST3R · 53](steps/roost3r-reference-53.png)
+![64](../../../../../robots/roost3r/guide/64.webp)
 
-[ROOST3R · 117](../../../../../studio/guides/lessons/ev3lessons/roost3r/117.webp) · [PDF 117](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=117)
+![64](../../../../../robots/roost3r/guide/64-d.webp)
 
-## 54 / 84
+### 65
 
-**EN** · Mirror this on the other side. Press the grey connectors into the 9L rails. Fit the short arms to the motor.
+Press in the black pin.
 
-**NB** · Speil dette på den andre siden. Fest de grå koblingene i 9L-bjelkene. Fest de korte armene på motoren.
+Trykk inn den svarte pinnen.
 
-**RU** · Повторите зеркально с другой стороны. Вставьте серые соединители в балки 9L и закрепите короткие плечи на моторе.
+Вставьте чёрный штифт.
 
-**DE** · Wiederhole dies spiegelverkehrt. Drücke die grauen Verbinder in die 9L-Balken. Befestige die kurzen Arme am Motor.
+Drücke den schwarzen Stift ein.
 
-1 × `32009` · 1 × `43093` · 1 × `2780` · 1 × `48989`
+![65](../../../../../robots/roost3r/guide/65.webp)
 
-![ROOST3R · 54](steps/roost3r-reference-54.png)
+### 66
 
-[ROOST3R · 122](../../../../../studio/guides/lessons/ev3lessons/roost3r/122.webp) · [PDF 122](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=122)
+Slide the axle into the red bush and the pin into the foot.
 
-## 55 / 84
+Skyv akselen inn i den røde bøssingen og pinnen inn i foten.
 
-**EN** · Fit two pins in the end holes of the long panel’s side row. Press them into the grey block from behind.
+Вставьте ось в красную втулку, а штифт в стопу.
 
-**NB** · Sett to pinner i ytterhullene på siden av det lange panelet. Trykk dem inn i den grå klossen bakfra.
+Schiebe die Achse in die rote Buchse und den Stift in den Fuß.
 
-**RU** · Вставьте два штифта в крайние боковые отверстия длинной панели. Прижмите её к серому блоку сзади.
+![66](../../../../../robots/roost3r/guide/66.webp)
 
-**DE** · Setze zwei Stifte in die äußeren Seitenlöcher des langen Paneels. Drücke sie von hinten in den grauen Block.
+![66](../../../../../robots/roost3r/guide/66-d.webp)
 
-1 × `64681` · 2 × `2780`
+### 67
 
-![ROOST3R · 55](steps/roost3r-reference-55.png)
+Push the short ends of the blue pins in first.
 
-[ROOST3R · 125](../../../../../studio/guides/lessons/ev3lessons/roost3r/125.webp) · [PDF 125](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=125)
+Trykk inn de korte endene på de blå pinnene først.
 
-## 56 / 84
+Вставьте синие штифты короткими концами вперёд.
 
-**EN** · Fit the matching long panel on the other side. Keep both cable plugs clear.
+Stecke die blauen Stifte mit dem kurzen Ende zuerst ein.
 
-**NB** · Fest det andre lange panelet på motsatt side. Hold begge kabelpluggene fri.
+![67](../../../../../robots/roost3r/guide/67.webp)
 
-**RU** · Закрепите вторую длинную панель с другой стороны. Оставьте место для обоих штекеров.
+### 68
 
-**DE** · Montiere das zweite lange Paneel gegenüber. Halte beide Kabelstecker frei.
+Slide the three-hole beam onto the pins.
 
-1 × `64393` · 2 × `2780`
+Skyv bjelken med tre hull på pinnene.
 
-![ROOST3R · 56](steps/roost3r-reference-56.png)
+Наденьте балку с тремя отверстиями на штифты.
 
-[ROOST3R · 128](../../../../../studio/guides/lessons/ev3lessons/roost3r/128.webp) · [PDF 128](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=128)
+Schiebe den Balken mit drei Löchern auf die Stifte.
 
-## 57 / 84
+![68](../../../../../robots/roost3r/guide/68.webp)
 
-**EN** · Slide the stopped 8L axle through the grey blocks and red bushes. Check its reach against the photograph.
+### 69
 
-**NB** · Skyv 8L-stoppakselen gjennom de grå klossene og røde bøssingene. Sjekk hvor langt den når mot bildet.
+Fit the longer beam over both pins. Match the ends at the bend.
 
-**RU** · Проведите ось 8L с упором через серые блоки и красные втулки. Сверьте глубину по фото.
+Sett den lengre bjelken på begge pinnene. Rett inn endene ved knekken.
 
-**DE** · Schiebe die 8L-Anschlagachse durch die grauen Blöcke und roten Buchsen. Vergleiche die Einstecktiefe mit dem Foto.
+Наденьте длинную балку на оба штифта. Выровняйте концы у сгиба.
 
-1 × `55013` · 2 × `3713`
+Stecke den längeren Balken auf beide Stifte. Richte die Enden am Knick aus.
 
-![ROOST3R · 57](steps/roost3r-reference-57.png)
+![69](../../../../../robots/roost3r/guide/69.webp)
 
-[ROOST3R · 131](../../../../../studio/guides/lessons/ev3lessons/roost3r/131.webp) · [PDF 131](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=131)
+![69](../../../../../robots/roost3r/guide/69-d.webp)
 
-## 58 / 84
+### 70
 
-**EN** · Press both front panels onto the projecting blue pins. The tips point towards the beak.
+Press in the black pins.
 
-**NB** · Trykk begge frontpanelene på de blå pinnene. Spissene peker mot nebbet.
+Trykk inn de svarte pinnene.
 
-**RU** · Наденьте обе передние панели на синие штифты. Концы направлены к клюву.
+Вставьте чёрные штифты.
 
-**DE** · Drücke beide Frontpaneele auf die blauen Stifte. Die Spitzen zeigen zum Schnabel.
+Drücke die schwarzen Stifte ein.
 
-1 × `64683` · 1 × `64391`
+![70](../../../../../robots/roost3r/guide/70.webp)
 
-![ROOST3R · 58](steps/roost3r-reference-58.png)
+### 71
 
-[ROOST3R · 133](../../../../../studio/guides/lessons/ev3lessons/roost3r/133.webp) · [PDF 133](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=133)
+Press the toe onto the two black pins.
 
-## 59 / 84
+Trykk tåen inn på de to svarte pinnene.
 
-**EN** · Start a 15L back rail. Put the grey connector at the rear and both blue pins at the front.
+Наденьте носок на два чёрных штифта.
 
-**NB** · Klargjør en 15L-ryggbjelke. Sett grå kobling bak og begge blå pinner foran.
+Drücke die Zehe auf die beiden schwarzen Stifte.
 
-**RU** · Подготовьте балку спины 15L. Установите серый соединитель сзади и два синих штифта спереди.
+![71](../../../../../robots/roost3r/guide/71.webp)
 
-**DE** · Bestücke einen 15L-Rückenbalken. Setze den grauen Verbinder hinten und die beiden blauen Stifte vorn ein.
+### 72
 
-1 × `32278` · 1 × `2780` · 2 × `6558` · 1 × `48989`
+Use the two gear holes nearest the motor socket.
+Fit the axle above and the grey pin below.
 
-![ROOST3R · 59](steps/roost3r-reference-59.png)
+Bruk de to hullene i tannhjulene nærmest motorkontakten.
+Sett inn akselen øverst og den grå pinnen nederst.
 
-[ROOST3R · 135](../../../../../studio/guides/lessons/ev3lessons/roost3r/135.webp) · [PDF 135](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=135)
+Выберите отверстия на двух шестернях со стороны разъёма мотора.
+Вставьте ось вверху, а серый штифт внизу.
 
-## 60 / 84
+Nimm die beiden Zahnradlöcher zur Motorbuchse hin.
+Stecke die Achse oben und den grauen Stift unten ein.
 
-**EN** · Fit the rail to the brick. Insert two pins from above in the grey connector for the crossbars.
+![72](../../../../../robots/roost3r/guide/72.webp)
 
-**NB** · Fest bjelken på klossen. Sett to pinner ovenfra i den grå koblingen til tverrbjelkene.
+![72](../../../../../robots/roost3r/guide/72-d.webp)
 
-**RU** · Закрепите балку на блоке. Вставьте сверху два штифта в серый соединитель для поперечин.
+### 73
 
-**DE** · Befestige den Balken am Stein. Setze für die Querbalken zwei Stifte von oben in den grauen Verbinder.
+Press holes 2 and 4 of both beams onto the grey pins.
 
-2 × `2780`
+Trykk hull 2 og 4 i begge bjelkene på de grå pinnene.
 
-![ROOST3R · 60](steps/roost3r-reference-60.png)
+Наденьте обе балки отверстиями 2 и 4 на серые штифты.
 
-[ROOST3R · 136](../../../../../studio/guides/lessons/ev3lessons/roost3r/136.webp) · [PDF 136](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=136)
+Drücke beide Balken mit Loch 2 und 4 auf die grauen Stifte.
 
-## 61 / 84
+![73](../../../../../robots/roost3r/guide/73.webp)
 
-**EN** · Start a 15L back rail. Put the grey connector at the rear and both blue pins at the front.
+### 74
 
-**NB** · Klargjør en 15L-ryggbjelke. Sett grå kobling bak og begge blå pinner foran.
+Push the long ends in first, up to the collars.
 
-**RU** · Подготовьте балку спины 15L. Установите серый соединитель сзади и два синих штифта спереди.
+Skyv inn de lange endene først, helt til ringene.
 
-**DE** · Bestücke einen 15L-Rückenbalken. Setze den grauen Verbinder hinten und die beiden blauen Stifte vorn ein.
+Вставьте длинные концы до упора в буртики.
 
-1 × `32278` · 1 × `2780` · 2 × `6558` · 1 × `48989`
+Schiebe die langen Enden zuerst bis zu den Ringen hinein.
 
-![ROOST3R · 61](steps/roost3r-reference-61.png)
+![74](../../../../../robots/roost3r/guide/74.webp)
 
-[ROOST3R · 138](../../../../../studio/guides/lessons/ev3lessons/roost3r/138.webp) · [PDF 138](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=138)
+![74](../../../../../robots/roost3r/guide/74-d.webp)
 
-## 62 / 84
+### 75
 
-**EN** · Fit the rail to the brick. Insert two pins from above in the grey connector for the crossbars.
+Press the red beam onto both short ends. Line up the bottom edges.
 
-**NB** · Fest bjelken på klossen. Sett to pinner ovenfra i den grå koblingen til tverrbjelkene.
+Trykk den røde bjelken på begge de korte endene. Rett inn underkantene.
 
-**RU** · Закрепите балку на блоке. Вставьте сверху два штифта в серый соединитель для поперечин.
+Наденьте красную балку на оба коротких конца. Выровняйте нижние края.
 
-**DE** · Befestige den Balken am Stein. Setze für die Querbalken zwei Stifte von oben in den grauen Verbinder.
+Drücke den roten Balken auf beide kurzen Enden. Richte die Unterkanten bündig aus.
 
-2 × `2780`
+![75](../../../../../robots/roost3r/guide/75.webp)
 
-![ROOST3R · 62](steps/roost3r-reference-62.png)
+### 76
 
-[ROOST3R · 139](../../../../../studio/guides/lessons/ev3lessons/roost3r/139.webp) · [PDF 139](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=139)
+Fit the grey block into holes two and four from the top.
 
-## 63 / 84
+Sett den grå klossen i hull to og fire ovenfra.
 
-**EN** · Bridge the rear ends with both 9L crossbars. Leave one row between them.
+Вставьте серый блок во второе и четвёртое отверстия сверху.
 
-**NB** · Koble sammen de bakre endene med to 9L-tverrbjelker. La én rad stå fri mellom dem.
+Stecke den grauen Block ins zweite und vierte Loch von oben.
 
-**RU** · Соедините задние концы двумя поперечинами 9L. Между ними оставьте один ряд.
+![76](../../../../../robots/roost3r/guide/76.webp)
 
-**DE** · Verbinde die hinteren Enden mit zwei 9L-Querbalken. Lass dazwischen eine Reihe frei.
+### 77
 
-2 × `40490`
+Press the axle into the top hole up to its stop.
 
-![ROOST3R · 63](steps/roost3r-reference-63.png)
+Skyv akselen inn i det øverste hullet helt til stoppen.
 
-[ROOST3R · 142](../../../../../studio/guides/lessons/ev3lessons/roost3r/142.webp) · [PDF 142](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=142)
+Вставьте ось в верхнее отверстие до упора.
 
-## 64 / 84
+Schiebe die Achse bis zum Anschlag ins oberste Loch.
 
-**EN** · Lay the four tail arms flat. Prepare the grey shafts and blue pins before adding the first upright.
+![77](../../../../../robots/roost3r/guide/77.webp)
 
-**NB** · Legg de fire halearmene flatt. Sett i de grå akslene og blå pinnene før første stolpe.
+![77](../../../../../robots/roost3r/guide/77-d.webp)
 
-**RU** · Разложите четыре рычага хвоста. Поставьте серые оси и синие штифты до первой стойки.
+### 78
 
-**DE** · Lege die vier Schwanzarme flach hin. Montiere die grauen Achsen und blauen Stifte vor der ersten Strebe.
+Slide the red bush up to the beam.
 
-1 × `32271` · 2 × `32073` · 3 × `6558` · 1 × `32009` · 1 × `32524` · 1 × `32348` · 1 × `4519`
+Skyv den røde bøssingen inn til bjelken.
 
-![ROOST3R · 64](steps/roost3r-reference-64.png)
+Сдвиньте красную втулку до балки.
 
-[ROOST3R · 145](../../../../../studio/guides/lessons/ev3lessons/roost3r/145.webp) · [PDF 145](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=145)
+Schiebe die rote Buchse bis zum Balken.
 
-## 65 / 84
+![78](../../../../../robots/roost3r/guide/78.webp)
 
-**EN** · Fit one 13L rail over the four arms. Keep the longer shafts at the bottom.
+![78](../../../../../robots/roost3r/guide/78-d.webp)
 
-**NB** · Sett én 13L-bjelke over de fire armene. De lengste akslene skal være nederst.
+### 79
 
-**RU** · Наденьте балку 13L на четыре рычага. Длинные оси должны быть внизу.
+Slip the small frame around both black beams. Line up the corners.
 
-**DE** · Verbinde die vier Arme mit einem 13L-Balken. Die längeren Achsen liegen unten.
+Tre den lille rammen rundt de svarte bjelkene. Rett inn hjørnene.
 
-1 × `41239`
+Наденьте малую раму на обе чёрные балки. Совместите углы.
 
-![ROOST3R · 65](steps/roost3r-reference-65.png)
+Lege den kleinen Rahmen um beide schwarzen Balken. Richte die Ecken aus.
 
-[ROOST3R · 146](../../../../../studio/guides/lessons/ev3lessons/roost3r/146.webp) · [PDF 146](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=146)
+![79](../../../../../robots/roost3r/guide/79.webp)
 
-## 66 / 84
+### 80
 
-**EN** · Pin the second 13L rail to the arms. Check the indicated offsets before covering the pins.
+Push both red pins through the frame into the black beam until the bushes touch the frame.
 
-**NB** · Fest den andre 13L-bjelken på armene. Sjekk forskyvningene før du dekker pinnene.
+Skyv de røde pinnene gjennom rammen inn i den svarte bjelken til bøssingene møter rammen.
 
-**RU** · Закрепите вторую балку 13L на рычагах. Проверьте смещение до закрытия штифтов.
+Вставьте два красных штифта через раму в чёрную балку до упора втулок в раму.
 
-**DE** · Befestige den zweiten 13L-Balken an den Armen. Prüfe die Versätze, bevor du die Stifte verdeckst.
+Schiebe beide roten Stifte durch den Rahmen in den schwarzen Balken, bis die Buchsen anliegen.
 
-1 × `41239` · 4 × `6558`
+![80](../../../../../robots/roost3r/guide/80.webp)
 
-![ROOST3R · 66](steps/roost3r-reference-66.png)
+![80](../../../../../robots/roost3r/guide/80-d.webp)
 
-[ROOST3R · 147](../../../../../studio/guides/lessons/ev3lessons/roost3r/147.webp) · [PDF 147](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=147)
+### 81
 
-## 67 / 84
+Push both red pins through the frame into the black beam until the bushes touch the frame.
 
-**EN** · Fit the lower tip shafts and the short link on its blue pin.
+Skyv de røde pinnene gjennom rammen inn i den svarte bjelken til bøssingene møter rammen.
 
-**NB** · Sett inn de nedre endeakslene og fest det korte leddet på den blå pinnen.
+Вставьте два красных штифта через раму в чёрную балку до упора втулок в раму.
 
-**RU** · Вставьте нижние концевые оси и поставьте короткую тягу на синий штифт.
+Schiebe beide roten Stifte durch den Rahmen in den schwarzen Balken, bis die Buchsen anliegen.
 
-**DE** · Setze die unteren Endachsen und das kurze Glied auf dem blauen Stift ein.
+![81](../../../../../robots/roost3r/guide/81.webp)
 
-2 × `4519` · 1 × `6558` · 1 × `43857`
+![81](../../../../../robots/roost3r/guide/81-d.webp)
 
-![ROOST3R · 67](steps/roost3r-reference-67.png)
+### 82
 
-[ROOST3R · 150](../../../../../studio/guides/lessons/ev3lessons/roost3r/150.webp) · [PDF 150](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=150)
+Push the grey pin into the fifth hole from the bottom.
 
-## 68 / 84
+Sett den grå pinnen i det femte hullet nedenfra.
 
-**EN** · Join the bent arm to the short link. Check the pivot holes in the photo. The angle is inferred.
+Вставьте серый штифт в пятое отверстие снизу.
 
-**NB** · Koble vinkelarmen til det korte leddet. Sjekk dreiehullene på bildet. Vinkelen er anslått.
+Stecke den grauen Stift ins fünfte Loch von unten.
 
-**RU** · Соедините изогнутый рычаг с короткой тягой. Сверьте отверстия шарнира по фото. Угол приблизительный.
+![82](../../../../../robots/roost3r/guide/82.webp)
 
-**DE** · Verbinde den Winkelarm mit dem kurzen Glied. Vergleiche die Gelenklöcher mit dem Foto. Der Winkel ist geschätzt.
+### 83
 
-3 × `4519` · 1 × `32271`
+Slide the second red beam onto the axle and all four pins.
 
-![ROOST3R · 68](steps/roost3r-reference-68.png)
+Skyv den andre røde bjelken inn på akselen og alle fire pinnene.
 
-[ROOST3R · 152](../../../../../studio/guides/lessons/ev3lessons/roost3r/152.webp) · [PDF 152](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=152)
+Наденьте вторую красную балку на ось и все четыре штифта.
 
-## 69 / 84
+Schiebe den zweiten roten Balken auf die Achse und alle vier Stifte.
 
-**EN** · Bridge the longest feather with the upper bent beam and its small L.
+![83](../../../../../robots/roost3r/guide/83.webp)
 
-**NB** · Sett på den øverste vinkelbjelken og det lille L-stykket til den lengste fjæren.
+![83](../../../../../robots/roost3r/guide/83-d.webp)
 
-**RU** · Соедините верхнюю изогнутую балку с малым уголком на длинном пере.
+### 84
 
-**DE** · Montiere am längsten Federarm den oberen Winkelbalken und den kleinen Winkel.
+Push the short ends of the blue pins in first.
 
-2 × `4519` · 1 × `32271` · 1 × `32140`
+Trykk inn de korte endene på de blå pinnene først.
 
-![ROOST3R · 69](steps/roost3r-reference-69.png)
+Вставьте синие штифты короткими концами вперёд.
 
-[ROOST3R · 153](../../../../../studio/guides/lessons/ev3lessons/roost3r/153.webp) · [PDF 153](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=153)
+Stecke die blauen Stifte mit dem kurzen Ende zuerst ein.
 
-## 70 / 84
+![84](../../../../../robots/roost3r/guide/84.webp)
 
-**EN** · Turn the tail over. Cover the straight arm and the upper pivot.
+### 85
 
-**NB** · Snu halen. Dekk den rette armen og det øverste dreiepunktet.
+Lay the short beam inside the grey frame. Match the two end holes to the holes in the side.
 
-**RU** · Переверните хвост. Закройте прямой рычаг и верхнюю ось.
+Legg den korte bjelken inni den grå rammen. Rett inn endehullene med hullene i siden.
 
-**DE** · Drehe den Schwanz um. Schließe den geraden Arm und den oberen Drehpunkt.
+Вложите короткую балку в серую раму. Совместите крайние отверстия с боковыми.
 
-1 × `32524` · 1 × `32348`
+Lege den kurzen Balken in den grauen Rahmen. Richte die Endlöcher an den Seitenlöchern aus.
 
-![ROOST3R · 70](steps/roost3r-reference-70.png)
+![85](../../../../../robots/roost3r/guide/85.webp)
 
-[ROOST3R · 157](../../../../../studio/guides/lessons/ev3lessons/roost3r/157.webp) · [PDF 157](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=157)
+### 86
 
-## 71 / 84
+Hold the beam against the frame and push both pieces onto the blue pins.
 
-**EN** · Build four blade mounts. Pass each red axle through the eye of a grey pin. Use angled sockets outside and straight ones in the middle.
+Hold bjelken mot rammen og trykk begge delene på de blå pinnene.
 
-**NB** · Lag fire bladfester. Før hver røde aksel gjennom hullet i en grå pinne. Bruk vinkelkoblinger ytterst og rette i midten.
+Прижмите балку к раме и наденьте обе детали на синие штифты.
 
-**RU** · Соберите четыре крепления. Проведите красные оси через ушки серых штифтов. По краям поставьте угловые муфты, в середине прямые.
+Halte den Balken am Rahmen und drücke beide Teile auf die blauen Stifte.
 
-**DE** · Baue vier Federhalter. Schiebe jede rote Achse durch die Öse eines grauen Stifts. Verwende außen Winkelverbinder und innen gerade Verbinder.
+![86](../../../../../robots/roost3r/guide/86.webp)
 
-4 × `87082` · 4 × `32062` · 2 × `32192` · 2 × `32034` · 1 × `6558`
+![86](../../../../../robots/roost3r/guide/86-d.webp)
 
-![ROOST3R · 71](steps/roost3r-reference-71.png)
+### 87
 
-[ROOST3R · 159](../../../../../studio/guides/lessons/ev3lessons/roost3r/159.webp) · [PDF 159](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=159)
+Press a black pin into the little wheel.
 
-## 72 / 84
+Trykk en svart pinne inn i det lille hjulet.
 
-**EN** · Fit all four mounts. Close the two lower arms over the grey pins.
+Вставьте чёрный штифт в маленькое колесо.
 
-**NB** · Sett på alle fire festene. Lukk de to nederste armene over de grå pinnene.
+Stecke einen schwarzen Stift ins kleine Rad.
 
-**RU** · Поставьте все четыре крепления. Закройте два нижних рычага поверх серых штифтов.
+![87](../../../../../robots/roost3r/guide/87.webp)
 
-**DE** · Montiere alle vier Halter. Schließe die beiden unteren Arme über den grauen Stiften.
+### 88
 
-1 × `32271` · 1 × `32009`
+Slip the wheel between the prongs. Press the pin into the end hole. Check it spins.
 
-![ROOST3R · 72](steps/roost3r-reference-72.png)
+Legg hjulet mellom armene. Trykk pinnen i endehullet. Sjekk at det snurrer.
 
-[ROOST3R · 163](../../../../../studio/guides/lessons/ev3lessons/roost3r/163.webp) · [PDF 163](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=163)
+Вложите колесо между выступами. Вставьте штифт в крайнее отверстие. Проверьте, что оно крутится.
 
-## 73 / 84
+Lege das Rad zwischen die Zinken. Stecke den Stift ins letzte Loch. Prüfe, ob es sich dreht.
 
-**EN** · Close the remaining arms. Check that the upper blue pin passes through both short tips.
+![88](../../../../../robots/roost3r/guide/88.webp)
 
-**NB** · Lukk resten av armene. Sjekk at den øvre blå pinnen går gjennom begge korte ender.
+### 89
 
-**RU** · Закройте остальные рычаги. Проверьте, что верхний синий штифт проходит через оба коротких конца.
+Push the red axle halfway into the long arm of the L.
 
-**DE** · Schließe die übrigen Arme. Der obere blaue Stift muss durch beide kurzen Enden gehen.
+Skyv den røde akselen halvveis inn i den lange armen på L-en.
 
-1 × `32271` · 1 × `32140`
+Вставьте красную ось наполовину в длинное плечо уголка.
 
-![ROOST3R · 73](steps/roost3r-reference-73.png)
+Schiebe die rote Achse zur Hälfte in den langen Arm des L.
 
-[ROOST3R · 166](../../../../../studio/guides/lessons/ev3lessons/roost3r/166.webp) · [PDF 166](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=166)
+![89](../../../../../robots/roost3r/guide/89.webp)
 
-## 74 / 84
+![89](../../../../../robots/roost3r/guide/89-d.webp)
 
-**EN** · Push in all four blades with their teeth facing the same way.
+### 90
 
-**NB** · Sett inn de fire bladene med tennene samme vei.
+Press in the black pin.
 
-**RU** · Вставьте четыре лезвия зубцами в одну сторону.
+Trykk inn den svarte pinnen.
 
-**DE** · Stecke die vier Klingen mit den Zähnen in dieselbe Richtung ein.
+Вставьте чёрный штифт.
 
-4 × `98568p02`
+Drücke den schwarzen Stift ein.
 
-![ROOST3R · 74](steps/roost3r-reference-74.png)
+![90](../../../../../robots/roost3r/guide/90.webp)
 
-[ROOST3R · 168](../../../../../studio/guides/lessons/ev3lessons/roost3r/168.webp) · [PDF 168](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=168)
+### 91
 
-## 75 / 84
+Slide the axle into the red bush and the pin into the foot.
 
-**EN** · Fit two axle pins to each red tab. Pin its centre to the free end of the short L arm.
+Skyv akselen inn i den røde bøssingen og pinnen inn i foten.
 
-**NB** · Sett to akselpinner i hver røde kloss. Fest midten til den frie enden av den korte L-armen.
+Вставьте ось в красную втулку, а штифт в стопу.
 
-**RU** · Вставьте в каждый красный блок по два штифта с осью. Соедините середину блока с концом короткого плеча уголка.
+Schiebe die Achse in die rote Buchse und den Stift in den Fuß.
 
-**DE** · Setze zwei Achsstifte in jeden roten Verbinder. Verstifte seine Mitte mit dem freien Ende des kurzen Winkelschenkels.
+![91](../../../../../robots/roost3r/guide/91.webp)
 
-2 × `43093` · 1 × `32184` · 1 × `2780` · 1 × `32526`
+![91](../../../../../robots/roost3r/guide/91-d.webp)
 
-![ROOST3R · 75](steps/roost3r-reference-75.png)
+### 92
 
-[ROOST3R · 171](../../../../../studio/guides/lessons/ev3lessons/roost3r/171.webp) · [PDF 171](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=171)
+Push the red axle halfway into the long arm of the L.
 
-## 76 / 84
+Skyv den røde akselen halvveis inn i den lange armen på L-en.
 
-**EN** · Make the opposite bracket. Slide both brackets over the two grey shafts. Press the axle pins into the rear crossbars.
+Вставьте красную ось наполовину в длинное плечо уголка.
 
-**NB** · Lag det andre festet. Skyv begge inn på de to grå akslene. Trykk akselpinnene inn i de bakre tverrbjelkene.
+Schiebe die rote Achse zur Hälfte in den langen Arm des L.
 
-**RU** · Соберите второй кронштейн. Наденьте оба на серые оси. Вставьте штифты с осью в задние поперечины.
+![92](../../../../../robots/roost3r/guide/92.webp)
 
-**DE** · Baue den zweiten Halter. Schiebe beide über die grauen Achsen. Drücke die Achsstifte in die hinteren Querbalken.
+![92](../../../../../robots/roost3r/guide/92-d.webp)
 
-2 × `43093` · 1 × `32184` · 1 × `2780` · 1 × `32526`
+### 93
 
-![ROOST3R · 76](steps/roost3r-reference-76.png)
+Press in the black pin.
 
-[ROOST3R · 173](../../../../../studio/guides/lessons/ev3lessons/roost3r/173.webp) · [PDF 173](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=173)
+Trykk inn den svarte pinnen.
 
-## 77 / 84
+Вставьте чёрный штифт.
 
-**EN** · Pass the studded axle through the red bush and grey eye into the straight socket. Fit the blade.
+Drücke den schwarzen Stift ein.
 
-**NB** · Før akselen med knott gjennom rød bøssing og grått øye inn i den rette koblingen. Sett på bladet.
+![93](../../../../../robots/roost3r/guide/93.webp)
 
-**RU** · Проведите ось с шипом через красную втулку и серое ушко в прямую муфту. Вставьте лезвие.
+### 94
 
-**DE** · Führe die Noppenachse durch die rote Buchse und die graue Öse in den geraden Verbinder. Stecke die Klinge auf.
+Slide the axle into the red bush and the pin into the foot.
 
-1 × `87082` · 1 × `3713` · 1 × `6587` · 1 × `32034` · 1 × `98568p02`
+Skyv akselen inn i den røde bøssingen og pinnen inn i foten.
 
-![ROOST3R · 77](steps/roost3r-reference-77.png)
+Вставьте ось в красную втулку, а штифт в стопу.
 
-[ROOST3R · 175](../../../../../studio/guides/lessons/ev3lessons/roost3r/175.webp) · [PDF 175](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=175)
+Schiebe die Achse in die rote Buchse und den Stift in den Fuß.
 
-## 78 / 84
+![94](../../../../../robots/roost3r/guide/94.webp)
 
-**EN** · Fit one black pin to each short panel. Join the panels around the four-pin block.
+![94](../../../../../robots/roost3r/guide/94-d.webp)
 
-**NB** · Sett én svart pinne i hvert kort panel. Koble panelene rundt klossen med fire pinner.
+### 95
 
-**RU** · Вставьте по чёрному штифту в короткие панели. Соедините их вокруг блока с четырьмя штифтами.
+Push the short ends of the blue pins in first.
 
-**DE** · Setze in jedes kurze Paneel einen schwarzen Stift. Verbinde beide um den Vierstiftblock.
+Trykk inn de korte endene på de blå pinnene først.
 
-1 × `48989` · 1 × `64683` · 2 × `2780` · 1 × `64391`
+Вставьте синие штифты короткими концами вперёд.
 
-![ROOST3R · 78](steps/roost3r-reference-78.png)
+Stecke die blauen Stifte mit dem kurzen Ende zuerst ein.
 
-[ROOST3R · 176](../../../../../studio/guides/lessons/ev3lessons/roost3r/176.webp) · [PDF 176](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=176)
+![95](../../../../../robots/roost3r/guide/95.webp)
 
-## 79 / 84
+### 96
 
-**EN** · Fit the long upper panel over the blade mount. Seat the remaining pins in the lower short panel.
+Slide the three-hole beam onto the pins.
 
-**NB** · Fest det øvre lange panelet over bladfestet. Sett resten av pinnene i det nedre korte panelet.
+Skyv bjelken med tre hull på pinnene.
 
-**RU** · Прикрепите верхнюю длинную панель к держателю лезвия. Вставьте оставшиеся штифты в нижнюю короткую панель.
+Наденьте балку с тремя отверстиями на штифты.
 
-**DE** · Setze das obere lange Paneel auf den Klingenhalter. Stecke die übrigen Stifte in das untere kurze Paneel.
+Schiebe den Balken mit drei Löchern auf die Stifte.
 
-1 × `64393` · 4 × `2780`
+![96](../../../../../robots/roost3r/guide/96.webp)
 
-![ROOST3R · 79](steps/roost3r-reference-79.png)
+### 97
 
-[ROOST3R · 177](../../../../../studio/guides/lessons/ev3lessons/roost3r/177.webp) · [PDF 177](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=177)
+Fit the longer beam over both pins. Match the ends at the bend.
 
-## 80 / 84
+Sett den lengre bjelken på begge pinnene. Rett inn endene ved knekken.
 
-**EN** · Fit the lower long panel over the exposed pins. Press the wing onto the two blue shoulder pins.
+Наденьте длинную балку на оба штифта. Выровняйте концы у сгиба.
 
-**NB** · Fest det lange nedre panelet på de synlige pinnene. Trykk vingen på de to blå pinnene ved skulderen.
+Stecke den längeren Balken auf beide Stifte. Richte die Enden am Knick aus.
 
-**RU** · Наденьте нижнюю длинную панель на выступающие штифты. Закрепите крыло на двух синих штифтах у плеча.
+![97](../../../../../robots/roost3r/guide/97.webp)
 
-**DE** · Setze das untere lange Paneel auf die sichtbaren Stifte. Drücke den Flügel auf die beiden blauen Schulterstifte.
+![97](../../../../../robots/roost3r/guide/97-d.webp)
 
-1 × `64681`
+### 98
 
-![ROOST3R · 80](steps/roost3r-reference-80.png)
+Press in the black pins.
 
-[ROOST3R · 178](../../../../../studio/guides/lessons/ev3lessons/roost3r/178.webp) · [PDF 178](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=178)
+Trykk inn de svarte pinnene.
 
-## 81 / 84
+Вставьте чёрные штифты.
 
-**EN** · Pass the studded axle through the red bush and grey eye into the straight socket. Fit the blade.
+Drücke die schwarzen Stifte ein.
 
-**NB** · Før akselen med knott gjennom rød bøssing og grått øye inn i den rette koblingen. Sett på bladet.
+![98](../../../../../robots/roost3r/guide/98.webp)
 
-**RU** · Проведите ось с шипом через красную втулку и серое ушко в прямую муфту. Вставьте лезвие.
+### 99
 
-**DE** · Führe die Noppenachse durch die rote Buchse und die graue Öse in den geraden Verbinder. Stecke die Klinge auf.
+Press the toe onto the two black pins.
 
-1 × `87082` · 1 × `3713` · 1 × `6587` · 1 × `32034` · 1 × `98568p02`
+Trykk tåen inn på de to svarte pinnene.
 
-![ROOST3R · 81](steps/roost3r-reference-81.png)
+Наденьте носок на два чёрных штифта.
 
-[ROOST3R · 180](../../../../../studio/guides/lessons/ev3lessons/roost3r/180.webp) · [PDF 180](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=180)
+Drücke die Zehe auf die beiden schwarzen Stifte.
 
-## 82 / 84
+![99](../../../../../robots/roost3r/guide/99.webp)
 
-**EN** · Fit one black pin to each short panel. Join the panels around the four-pin block.
+### 100
 
-**NB** · Sett én svart pinne i hvert kort panel. Koble panelene rundt klossen med fire pinner.
+Use the two holes farthest from the motor socket.
+Fit the axle above and the grey pin below.
 
-**RU** · Вставьте по чёрному штифту в короткие панели. Соедините их вокруг блока с четырьмя штифтами.
+Bruk de to hullene lengst fra motorkontakten.
+Sett inn akselen øverst og den grå pinnen nederst.
 
-**DE** · Setze in jedes kurze Paneel einen schwarzen Stift. Verbinde beide um den Vierstiftblock.
+Выберите отверстия дальше всего от разъёма мотора.
+Вставьте ось вверху, а серый штифт внизу.
 
-1 × `48989` · 1 × `64391` · 2 × `2780` · 1 × `64683`
+Nimm die beiden Löcher mit dem größten Abstand zur Motorbuchse.
+Stecke die Achse oben und den grauen Stift unten ein.
 
-![ROOST3R · 82](steps/roost3r-reference-82.png)
+![100](../../../../../robots/roost3r/guide/100.webp)
 
-[ROOST3R · 181](../../../../../studio/guides/lessons/ev3lessons/roost3r/181.webp) · [PDF 181](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=181)
+![100](../../../../../robots/roost3r/guide/100-d.webp)
 
-## 83 / 84
+### 101
 
-**EN** · Fit the long upper panel over the blade mount. Seat the remaining pins in the lower short panel.
+Press in the black pin.
 
-**NB** · Fest det øvre lange panelet over bladfestet. Sett resten av pinnene i det nedre korte panelet.
+Trykk inn den svarte pinnen.
 
-**RU** · Прикрепите верхнюю длинную панель к держателю лезвия. Вставьте оставшиеся штифты в нижнюю короткую панель.
+Вставьте чёрный штифт.
 
-**DE** · Setze das obere lange Paneel auf den Klingenhalter. Stecke die übrigen Stifte in das untere kurze Paneel.
+Drücke den schwarzen Stift ein.
 
-1 × `64681` · 4 × `2780`
+![101](../../../../../robots/roost3r/guide/101.webp)
 
-![ROOST3R · 83](steps/roost3r-reference-83.png)
+### 102
 
-[ROOST3R · 182](../../../../../studio/guides/lessons/ev3lessons/roost3r/182.webp) · [PDF 182](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=182)
+Count from the tip of the long arm of the L. Press hole 2 onto the pin.
+Keep the L flat with the short arm pointing outwards.
 
-## 84 / 84
+Tell fra spissen av den lange armen på L-en. Trykk hull 2 ned på pinnen.
+Legg L-en flatt med den korte armen utover.
 
-**EN** · Fit the lower long panel over the exposed pins. Press the wing onto the two blue shoulder pins.
+Считайте от конца длинного плеча уголка. Наденьте второе отверстие на штифт.
+Уложите уголок плашмя коротким плечом наружу.
 
-**NB** · Fest det lange nedre panelet på de synlige pinnene. Trykk vingen på de to blå pinnene ved skulderen.
+Zähle vom Ende des langen Arms des Winkels aus. Drücke Loch 2 auf den Stift.
+Lege den Winkel flach hin. Der kurze Arm zeigt nach außen.
 
-**RU** · Наденьте нижнюю длинную панель на выступающие штифты. Закрепите крыло на двух синих штифтах у плеча.
+![102](../../../../../robots/roost3r/guide/102.webp)
 
-**DE** · Setze das untere lange Paneel auf die sichtbaren Stifte. Drücke den Flügel auf die beiden blauen Schulterstifte.
+### 103
 
-1 × `64393`
+Press in the black pin.
 
-![ROOST3R · 84](steps/roost3r-reference-84.png)
+Trykk inn den svarte pinnen.
 
-[ROOST3R · 184](../../../../../studio/guides/lessons/ev3lessons/roost3r/184.webp) · [PDF 184](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf#page=184)
+Вставьте чёрный штифт.
 
-© 2020 EV3Lessons.com · Ahmad Sahar, Tomafuwi Productions. Brick Studio · LDraw reconstruction and new instructions · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) · [Parts library](https://library.ldraw.org/).
+Drücke den schwarzen Stift ein.
+
+![103](../../../../../robots/roost3r/guide/103.webp)
+
+### 104
+
+Count from the tip of the long arm of the L. Press hole 2 onto the pin.
+Keep the L flat with the short arm pointing outwards.
+
+Tell fra spissen av den lange armen på L-en. Trykk hull 2 ned på pinnen.
+Legg L-en flatt med den korte armen utover.
+
+Считайте от конца длинного плеча уголка. Наденьте второе отверстие на штифт.
+Уложите уголок плашмя коротким плечом наружу.
+
+Zähle vom Ende des langen Arms des Winkels aus. Drücke Loch 2 auf den Stift.
+Lege den Winkel flach hin. Der kurze Arm zeigt nach außen.
+
+![104](../../../../../robots/roost3r/guide/104.webp)
+
+### 105
+
+Press in the black pins.
+
+Trykk inn de svarte pinnene.
+
+Вставьте чёрные штифты.
+
+Drücke die schwarzen Stifte ein.
+
+![105](../../../../../robots/roost3r/guide/105.webp)
+
+### 106
+
+Press in the black pins.
+
+Trykk inn de svarte pinnene.
+
+Вставьте чёрные штифты.
+
+Drücke die schwarzen Stifte ein.
+
+![106](../../../../../robots/roost3r/guide/106.webp)
+
+### 107
+
+Raise the EV3 one hole for the battery. Add a black beam on each pair of pins.
+
+Løft EV3-en ett hull for batteriet. Sett en svart bjelke på hvert pinnepar.
+
+Поднимите блок EV3 на одно отверстие для батареи. Наденьте чёрную балку на каждую пару штифтов.
+
+Setze den EV3 für den Akku ein Loch höher. Stecke auf jedes Stiftpaar einen schwarzen Balken.
+
+![107](../../../../../robots/roost3r/guide/107.webp)
+
+### 108
+
+Fit the other two beams on the front pins. Leave a gap between them for the charger.
+
+Sett de to andre bjelkene på pinnene foran. La det være en åpning mellom dem til laderen.
+
+Наденьте ещё две балки на передние штифты. Оставьте между ними зазор для зарядного штекера.
+
+Stecke die beiden anderen Balken auf die vorderen Stifte. Lass in der Mitte Platz für den Ladestecker.
+
+![108](../../../../../robots/roost3r/guide/108.webp)
+
+### 109
+
+Press in the black pins.
+
+Trykk inn de svarte pinnene.
+
+Вставьте чёрные штифты.
+
+Drücke die schwarzen Stifte ein.
+
+![109](../../../../../robots/roost3r/guide/109.webp)
+
+### 110
+
+Press in the black pins.
+
+Trykk inn de svarte pinnene.
+
+Вставьте чёрные штифты.
+
+Drücke die schwarzen Stifte ein.
+
+![110](../../../../../robots/roost3r/guide/110.webp)
+
+### 111
+
+With the EV3 off, fit the charged pack or insert six AA cells and close the lid.
+Point ports 1 to 4 towards the sensor. Press the EV3 down on all six pins.
+
+Slå av EV3 og sett inn det oppladede batteriet eller seks AA-batterier med lokket på.
+Vend portene 1 til 4 mot sensoren. Trykk EV3-en ned på alle seks pinnene.
+
+Выключите EV3. Установите заряженный аккумулятор или вставьте шесть батареек AA и закройте крышку.
+Поверните EV3 портами 1–4 к датчику. Насадите блок на все шесть штифтов.
+
+Schalte den EV3 aus. Setze den geladenen Akku ein oder lege sechs AA-Batterien ein und schließe den Deckel.
+Richte die Anschlüsse 1 bis 4 zum Sensor aus. Drücke den EV3 auf alle sechs Stifte.
+
+![111](../../../../../robots/roost3r/guide/111.webp)
+
+### 112
+
+Connect the large motor to B with the 50 cm cable. Loop it well clear of the leg.
+The colours show how to route the black cables.
+
+Koble den store motoren til B med kabelen på 50 cm. Hold løkken godt unna beinet.
+Fargene viser veien til de svarte kablene.
+
+Соедините большой мотор с B кабелем 50 см. Уложите петлю подальше от ноги.
+Цвета показывают пути чёрных кабелей.
+
+Verbinde den großen Motor über das 50 cm lange Kabel mit B. Halte die Schlaufe vom Bein fern.
+Die Farben zeigen den Verlauf der schwarzen Kabel.
+
+![112](../../../../../robots/roost3r/guide/112.webp)
+
+![112](../../../../../robots/roost3r/guide/112-d.webp)
+
+![112](../../../../../robots/roost3r/guide/112-d2.webp)
+
+### 113
+
+Plug the 25 cm cable into the sensor and port 4. Guide it between the two black beams and out above the leg.
+
+Sett kabelen på 25 cm i sensoren og port 4. Før den mellom de to svarte bjelkene og ut over beinet.
+
+Вставьте кабель 25 см в датчик и в порт 4. Проведите его между чёрными балками и выведите над ногой.
+
+Stecke das 25 cm lange Kabel in den Sensor und in Anschluss 4. Führe es zwischen den schwarzen Balken über das Bein.
+
+![113](../../../../../robots/roost3r/guide/113.webp)
+
+![113](../../../../../robots/roost3r/guide/113-d.webp)
+
+![113](../../../../../robots/roost3r/guide/113-d2.webp)
+
+### 114
+
+Slide the long axle under the cable through both forks up to its stop.
+
+Skyv den lange akselen under kabelen gjennom begge gaflene helt til stoppen.
+
+Вставьте длинную ось до упора под кабелем через обе вилки.
+
+Schiebe die lange Achse bis zum Anschlag unter dem Kabel durch beide Gabeln.
+
+![114](../../../../../robots/roost3r/guide/114.webp)
+
+![114](../../../../../robots/roost3r/guide/114-d.webp)
+
+### 115
+
+Push the long ends in first, up to the collars.
+
+Skyv inn de lange endene først, helt til ringene.
+
+Вставьте длинные концы до упора в буртики.
+
+Schiebe die langen Enden zuerst bis zu den Ringen hinein.
+
+![115](../../../../../robots/roost3r/guide/115.webp)
+
+![115](../../../../../robots/roost3r/guide/115-d.webp)
+
+### 116
+
+Centre the grey axle in the end hole.
+
+Midtstill den grå akselen i endehullet.
+
+Выровняйте серую ось в крайнем отверстии.
+
+Schiebe die graue Achse mittig ins letzte Loch.
+
+![116](../../../../../robots/roost3r/guide/116.webp)
+
+![116](../../../../../robots/roost3r/guide/116-d.webp)
+
+### 117
+
+Centre the grey axle in the middle. Push both blue pins in long end first.
+
+Midtstill den grå akselen i midten. Skyv begge blå pinnene inn med den lange enden først.
+
+Выровняйте серую ось в среднем отверстии. Вставьте оба синих штифта длинными концами вперёд.
+
+Schiebe die graue Achse mittig ins mittlere Loch. Drücke die blauen Stifte mit den langen Enden zuerst hinein.
+
+![117](../../../../../robots/roost3r/guide/117.webp)
+
+![117](../../../../../robots/roost3r/guide/117-d.webp)
+
+### 118
+
+Point the cross hole down. Press the round hole farthest from it onto the lower blue pin.
+Leave the middle hole free.
+
+Vend krysshullet ned. Trykk det runde hullet lengst fra krysshullet på den nederste blå pinnen.
+La det midterste hullet være fritt.
+
+Направьте крестовое отверстие вниз. Наденьте самое дальнее от него круглое отверстие на нижний синий штифт.
+Оставьте среднее отверстие свободным.
+
+Das Kreuzloch zeigt nach unten. Drücke das am weitesten davon entfernte runde Loch auf den unteren blauen Stift.
+Lass das mittlere Loch frei.
+
+![118](../../../../../robots/roost3r/guide/118.webp)
+
+### 119
+
+Slip the other round hole over the grey axle.
+
+Tre det andre runde hullet over den grå akselen.
+
+Наденьте второе круглое отверстие на серую ось.
+
+Schiebe das andere runde Loch über die graue Achse.
+
+![119](../../../../../robots/roost3r/guide/119.webp)
+
+### 120
+
+Fit the second red block across the axle and the pin.
+
+Sett den andre røde klossen på akselen og pinnen.
+
+Наденьте второй красный блок на ось и штифт.
+
+Stecke den zweiten roten Block auf Achse und Stift.
+
+![120](../../../../../robots/roost3r/guide/120.webp)
+
+![120](../../../../../robots/roost3r/guide/120-d.webp)
+
+### 121
+
+Push the grey axle up through the cross hole in the grey block. Leave one hole above this arm and three below.
+
+Skyv den grå akslingen opp gjennom krysshullet i den grå klossen. La ett hull stikke opp over denne armen og tre ned under den.
+
+Проденьте серую ось снизу через крестовое отверстие серого блока. Оставьте над этим плечом одно деление, а под ним три.
+
+Schiebe die graue Achse von unten durch das Kreuzloch des grauen Verbinders. Lass über diesem Arm eine Lochbreite und darunter drei herausragen.
+
+![121](../../../../../robots/roost3r/guide/121.webp)
+
+![121](../../../../../robots/roost3r/guide/121-d.webp)
+
+### 122
+
+Slide a white beak piece along the axle, point first towards the front.
+
+Skyv en hvit nebbdel inn på akselen med spissen framover.
+
+Наденьте белую часть клюва на ось остриём вперёд.
+
+Schiebe ein weißes Schnabelteil mit der Spitze nach vorn auf die Achse.
+
+![122](../../../../../robots/roost3r/guide/122.webp)
+
+### 123
+
+Slide a white beak piece along the axle, point first towards the front.
+
+Skyv en hvit nebbdel inn på akselen med spissen framover.
+
+Наденьте белую часть клюва на ось остриём вперёд.
+
+Schiebe ein weißes Schnabelteil mit der Spitze nach vorn auf die Achse.
+
+![123](../../../../../robots/roost3r/guide/123.webp)
+
+### 124
+
+Add the red bush under the beak.
+
+Sett den røde bøssingen under nebbet.
+
+Поставьте красную втулку под клювом.
+
+Schiebe die rote Buchse unter den Schnabel.
+
+![124](../../../../../robots/roost3r/guide/124.webp)
+
+![124](../../../../../robots/roost3r/guide/124-d.webp)
+
+### 125
+
+Push the red angle onto the top of the axle.
+
+Trykk det røde vinkelstykket på toppen av akselen.
+
+Наденьте красный уголок на верхний конец оси.
+
+Drücke das rote Winkelstück oben auf die Achse.
+
+![125](../../../../../robots/roost3r/guide/125.webp)
+
+![125](../../../../../robots/roost3r/guide/125-d.webp)
+
+### 126
+
+Press the red blocks onto the top pin. Tilt them back to make a V.
+
+Trykk de røde klossene på den øverste pinnen. Vipp dem bakover til en V.
+
+Наденьте красные блоки на верхний штифт. Наклоните их назад буквой V.
+
+Drücke die roten Blöcke auf den oberen Stift. Kippe sie nach hinten zu einem V.
+
+![126](../../../../../robots/roost3r/guide/126.webp)
+
+### 127
+
+Push the red axle halfway through the red fin.
+
+Skyv den røde akselen halvveis gjennom den røde finnen.
+
+Вставьте красную ось наполовину в красный плавник.
+
+Schiebe die rote Achse zur Hälfte durch die rote Flosse.
+
+![127](../../../../../robots/roost3r/guide/127.webp)
+
+![127](../../../../../robots/roost3r/guide/127-d.webp)
+
+### 128
+
+Push the axle into the block beside the beak.
+
+Skyv akselen inn i klossen ved nebbet.
+
+Вставьте ось в блок рядом с клювом.
+
+Schiebe die Achse in den Block am Schnabel.
+
+![128](../../../../../robots/roost3r/guide/128.webp)
+
+![128](../../../../../robots/roost3r/guide/128-d.webp)
+
+### 129
+
+Push the red axle halfway through the red fin.
+
+Skyv den røde akselen halvveis gjennom den røde finnen.
+
+Вставьте красную ось наполовину в красный плавник.
+
+Schiebe die rote Achse zur Hälfte durch die rote Flosse.
+
+![129](../../../../../robots/roost3r/guide/129.webp)
+
+![129](../../../../../robots/roost3r/guide/129-d.webp)
+
+### 130
+
+Push the axle into the block beside the beak.
+
+Skyv akselen inn i klossen ved nebbet.
+
+Вставьте ось в блок рядом с клювом.
+
+Schiebe die Achse in den Block am Schnabel.
+
+![130](../../../../../robots/roost3r/guide/130.webp)
+
+![130](../../../../../robots/roost3r/guide/130-d.webp)
+
+### 131
+
+Slide the end of the short arm onto the grey axle.
+
+Skyv enden av den korte armen på den grå akselen.
+
+Наденьте конец короткого плеча на серую ось.
+
+Schiebe das Ende des kurzen Arms auf die graue Achse.
+
+![131](../../../../../robots/roost3r/guide/131.webp)
+
+### 132
+
+Press the two grey pins into the marked holes. Leave one hole between them.
+
+Trykk de to grå pinnene inn i de merkede hullene. La ett hull være ledig imellom.
+
+Вставьте серые штифты в отмеченные отверстия через одно отверстие.
+
+Drücke die grauen Stifte in die markierten Löcher. Lass dazwischen ein Loch frei.
+
+![132](../../../../../robots/roost3r/guide/132.webp)
+
+### 133
+
+Slide the other beam onto the axle and both pins.
+
+Skyv den andre bjelken på akselen og begge pinnene.
+
+Наденьте вторую балку на ось и оба штифта.
+
+Schiebe den zweiten Balken auf die Achse und beide Stifte.
+
+![133](../../../../../robots/roost3r/guide/133.webp)
+
+![133](../../../../../robots/roost3r/guide/133-d.webp)
+
+### 134
+
+Press in the black pin.
+
+Trykk inn den svarte pinnen.
+
+Вставьте чёрный штифт.
+
+Drücke den schwarzen Stift ein.
+
+![134](../../../../../robots/roost3r/guide/134.webp)
+
+### 135
+
+Press the pin into the beam beside the beak.
+
+Trykk pinnen inn i bjelken ved nebbet.
+
+Вставьте штифт в балку рядом с клювом.
+
+Drücke den Stift in den Balken neben dem Schnabel.
+
+![135](../../../../../robots/roost3r/guide/135.webp)
+
+### 136
+
+Press in the black pin.
+
+Trykk inn den svarte pinnen.
+
+Вставьте чёрный штифт.
+
+Drücke den schwarzen Stift ein.
+
+![136](../../../../../robots/roost3r/guide/136.webp)
+
+### 137
+
+Press the pin into the beam beside the beak.
+
+Trykk pinnen inn i bjelken ved nebbet.
+
+Вставьте штифт в балку рядом с клювом.
+
+Drücke den Stift in den Balken neben dem Schnabel.
+
+![137](../../../../../robots/roost3r/guide/137.webp)
+
+### 138
+
+Push the blue cross ends into the end holes. Fit the black pins two holes higher.
+
+Trykk de blå kryssendene inn i endehullene. Sett de svarte pinnene to hull høyere.
+
+Вставьте синие штифты крестовыми концами в крайние отверстия. Вставьте чёрные штифты на два отверстия выше.
+
+Drücke die blauen Kreuzenden in die Endlöcher. Setze die schwarzen Stifte zwei Löcher höher ein.
+
+![138](../../../../../robots/roost3r/guide/138.webp)
+
+### 139
+
+Press both long beams onto the pins. Let the lower ends hang down.
+
+Trykk begge de lange bjelkene på pinnene. La de nedre endene henge ned.
+
+Наденьте обе длинные балки на штифты. Опустите нижние концы.
+
+Drücke beide langen Balken auf die Stifte. Lass die unteren Enden herunterhängen.
+
+![139](../../../../../robots/roost3r/guide/139.webp)
+
+### 140
+
+Push the cross end into the short arm of the bent beam.
+
+Trykk kryssenden inn i den korte armen på vinkelbjelken.
+
+Вставьте крестообразный конец в короткое плечо изогнутой балки.
+
+Drücke das Kreuzende in den kurzen Arm des gebogenen Balkens.
+
+![140](../../../../../robots/roost3r/guide/140.webp)
+
+### 141
+
+Press in the black pin.
+
+Trykk inn den svarte pinnen.
+
+Вставьте чёрный штифт.
+
+Drücke den schwarzen Stift ein.
+
+![141](../../../../../robots/roost3r/guide/141.webp)
+
+### 142
+
+Fit the grey block in holes two and four from the long end.
+
+Sett den grå klossen i hull to og fire fra den lange enden.
+
+Вставьте серый блок во второе и четвёртое отверстия от длинного конца.
+
+Stecke den grauen Block ins zweite und vierte Loch vom langen Ende.
+
+![142](../../../../../robots/roost3r/guide/142.webp)
+
+### 143
+
+Press in the black pins.
+
+Trykk inn de svarte pinnene.
+
+Вставьте чёрные штифты.
+
+Drücke die schwarzen Stifte ein.
+
+![143](../../../../../robots/roost3r/guide/143.webp)
+
+### 144
+
+Press the white panel onto the grey block. Keep the tip near the head.
+
+Trykk det hvite panelet på den grå klossen. Vend spissen mot hodet.
+
+Прижмите белую панель к серому блоку остриём к голове.
+
+Drücke die weiße Verkleidung mit der Spitze zum Kopf auf den grauen Block.
+
+![144](../../../../../robots/roost3r/guide/144.webp)
+
+### 145
+
+Fit the grey pins in the long neck beam.
+
+Sett de grå pinnene i den lange halsbjelken.
+
+Вставьте серые штифты в длинную балку шеи.
+
+Stecke die grauen Stifte in den langen Halsbalken.
+
+![145](../../../../../robots/roost3r/guide/145.webp)
+
+### 146
+
+Keep the cables clear. Click both lower pins into the black bracket.
+
+Hold kablene unna. Klikk begge de nederste pinnene inn i den svarte vinkelen.
+
+Отведите кабели. Вставьте оба нижних штифта в чёрный уголок.
+
+Halte die Kabel frei. Drücke beide unteren Stifte in den schwarzen Winkel.
+
+![146](../../../../../robots/roost3r/guide/146.webp)
+
+### 147
+
+Push the cross end into the short arm of the bent beam.
+
+Trykk kryssenden inn i den korte armen på vinkelbjelken.
+
+Вставьте крестообразный конец в короткое плечо изогнутой балки.
+
+Drücke das Kreuzende in den kurzen Arm des gebogenen Balkens.
+
+![147](../../../../../robots/roost3r/guide/147.webp)
+
+### 148
+
+Press in the black pin.
+
+Trykk inn den svarte pinnen.
+
+Вставьте чёрный штифт.
+
+Drücke den schwarzen Stift ein.
+
+![148](../../../../../robots/roost3r/guide/148.webp)
+
+### 149
+
+Fit the grey block in holes two and four from the long end.
+
+Sett den grå klossen i hull to og fire fra den lange enden.
+
+Вставьте серый блок во второе и четвёртое отверстия от длинного конца.
+
+Stecke den grauen Block ins zweite und vierte Loch vom langen Ende.
+
+![149](../../../../../robots/roost3r/guide/149.webp)
+
+### 150
+
+Press in the black pins.
+
+Trykk inn de svarte pinnene.
+
+Вставьте чёрные штифты.
+
+Drücke die schwarzen Stifte ein.
+
+![150](../../../../../robots/roost3r/guide/150.webp)
+
+### 151
+
+Press the white panel onto the grey block. Keep the tip near the head.
+
+Trykk det hvite panelet på den grå klossen. Vend spissen mot hodet.
+
+Прижмите белую панель к серому блоку остриём к голове.
+
+Drücke die weiße Verkleidung mit der Spitze zum Kopf auf den grauen Block.
+
+![151](../../../../../robots/roost3r/guide/151.webp)
+
+### 152
+
+Guide the cable around the panel. Press the side onto the neck and the bracket.
+
+Før kabelen rundt panelet. Trykk siden på halsen og vinkelen.
+
+Обведите кабель вокруг панели. Прижмите боковину к шее и уголку.
+
+Führe das Kabel um die Verkleidung. Drücke die Seite auf Hals und Winkel.
+
+![152](../../../../../robots/roost3r/guide/152.webp)
+
+### 153
+
+Find the second hole from the bottom on both 9L neck beams. It lines up with the lower cross hole of the middle beam.
+Get two red bushes ready, one for each gap.
+
+Finn det andre hullet nedenfra på begge 9L-bjelkene i halsen. Det er på linje med det nederste krysshullet i midtbjelken.
+Legg to røde hylser klare, én til hvert mellomrom.
+
+Найдите второе отверстие снизу на обеих балках шеи 9L. Оно на одной оси с нижним крестовым отверстием средней балки.
+Подготовьте две красные втулки, по одной для каждого промежутка.
+
+Suche bei beiden 9L-Halsbalken das zweite Loch von unten. Es liegt auf Höhe des unteren Kreuzlochs im mittleren Balken.
+Lege zwei rote Buchsen bereit, eine für jede Lücke.
+
+![153](../../../../../robots/roost3r/guide/153.webp)
+
+![153](../../../../../robots/roost3r/guide/153-d.webp)
+
+### 154
+
+Stop just before each gap. Set a red bush in the gap and align the cross hole.
+Slide the axle through. After the second bush, push to the stop.
+
+Stopp rett før hvert mellomrom. Sett en rød hylse i mellomrommet og rett inn krysshullet.
+Skyv akslingen gjennom. Etter den andre hylsen skyver du helt inn.
+
+Остановитесь перед каждым промежутком. Вставьте в него красную втулку и совместите крестовое отверстие.
+Проденьте ось через втулку. После второй втулки вставьте ось до упора.
+
+Halte direkt vor jeder Lücke an. Setze eine rote Buchse in die Lücke und richte das Kreuzloch aus.
+Schiebe die Achse hindurch. Schiebe sie nach der zweiten Buchse bis zum Anschlag ein.
+
+![154](../../../../../robots/roost3r/guide/154.webp)
+
+![154](../../../../../robots/roost3r/guide/154-d.webp)
+
+### 155
+
+Press the short white panels onto the blue pins. Keep the tips up.
+
+Trykk de korte hvite panelene på de blå pinnene. Vend spissene opp.
+
+Наденьте короткие белые панели на синие штифты остриём вверх.
+
+Drücke die kurzen weißen Verkleidungen mit den Spitzen nach oben auf die blauen Stifte.
+
+![155](../../../../../robots/roost3r/guide/155.webp)
+
+### 156
+
+Push the long ends in first, up to the collars.
+
+Skyv inn de lange endene først, helt til ringene.
+
+Вставьте длинные концы до упора в буртики.
+
+Schiebe die langen Enden zuerst bis zu den Ringen hinein.
+
+![156](../../../../../robots/roost3r/guide/156.webp)
+
+![156](../../../../../robots/roost3r/guide/156-d.webp)
+
+### 157
+
+Press in the black pin.
+
+Trykk inn den svarte pinnen.
+
+Вставьте чёрный штифт.
+
+Drücke den schwarzen Stift ein.
+
+![157](../../../../../robots/roost3r/guide/157.webp)
+
+### 158
+
+Fit the grey block at the other end. Skip one hole between the pins.
+
+Sett den grå klossen i den andre enden. Hopp over ett hull mellom pinnene.
+
+Прикрепите серый блок к другому концу. Пропустите одно отверстие между штифтами.
+
+Befestige den grauen Block am anderen Ende. Lass ein Loch zwischen den Stiften frei.
+
+![158](../../../../../robots/roost3r/guide/158.webp)
+
+### 159
+
+Press the long beam onto the side of the EV3. Keep the lead below the beam.
+
+Trykk den lange bjelken på siden av EV3-en. Hold kabelen under bjelken.
+
+Прикрепите длинную балку сбоку к EV3. Оставьте кабель под балкой.
+
+Drücke den langen Balken an die Seite des EV3. Halte das Kabel unter dem Balken.
+
+![159](../../../../../robots/roost3r/guide/159.webp)
+
+### 160
+
+Push the long ends in first, up to the collars.
+
+Skyv inn de lange endene først, helt til ringene.
+
+Вставьте длинные концы до упора в буртики.
+
+Schiebe die langen Enden zuerst bis zu den Ringen hinein.
+
+![160](../../../../../robots/roost3r/guide/160.webp)
+
+![160](../../../../../robots/roost3r/guide/160-d.webp)
+
+### 161
+
+Press in the black pin.
+
+Trykk inn den svarte pinnen.
+
+Вставьте чёрный штифт.
+
+Drücke den schwarzen Stift ein.
+
+![161](../../../../../robots/roost3r/guide/161.webp)
+
+### 162
+
+Fit the grey block at the other end. Skip one hole between the pins.
+
+Sett den grå klossen i den andre enden. Hopp over ett hull mellom pinnene.
+
+Прикрепите серый блок к другому концу. Пропустите одно отверстие между штифтами.
+
+Befestige den grauen Block am anderen Ende. Lass ein Loch zwischen den Stiften frei.
+
+![162](../../../../../robots/roost3r/guide/162.webp)
+
+### 163
+
+Press the long beam onto the side of the EV3. Keep the lead below the beam.
+
+Trykk den lange bjelken på siden av EV3-en. Hold kabelen under bjelken.
+
+Прикрепите длинную балку сбоку к EV3. Оставьте кабель под балкой.
+
+Drücke den langen Balken an die Seite des EV3. Halte das Kabel unter dem Balken.
+
+![163](../../../../../robots/roost3r/guide/163.webp)
+
+### 164
+
+Press in the black pins.
+
+Trykk inn de svarte pinnene.
+
+Вставьте чёрные штифты.
+
+Drücke die schwarzen Stifte ein.
+
+![164](../../../../../robots/roost3r/guide/164.webp)
+
+### 165
+
+Join the two grey blocks with the crossbar.
+
+Bind sammen de grå klossene med tverrbjelken.
+
+Соедините серые блоки поперечной балкой.
+
+Verbinde die grauen Blöcke mit dem Querbalken.
+
+![165](../../../../../robots/roost3r/guide/165.webp)
+
+### 166
+
+Press in the black pins.
+
+Trykk inn de svarte pinnene.
+
+Вставьте чёрные штифты.
+
+Drücke die schwarzen Stifte ein.
+
+![166](../../../../../robots/roost3r/guide/166.webp)
+
+### 167
+
+Join the two grey blocks with the crossbar.
+
+Bind sammen de grå klossene med tverrbjelken.
+
+Соедините серые блоки поперечной балкой.
+
+Verbinde die grauen Blöcke mit dem Querbalken.
+
+![167](../../../../../robots/roost3r/guide/167.webp)
+
+### 168
+
+Centre the grey axles. Let each end stick out two studs.
+
+Midtstill de grå akslene. La hver ende stikke ut to knotter.
+
+Выровняйте серые оси по центру. Пусть концы выступают на два деления.
+
+Setze die grauen Achsen mittig ein. Lass die Enden je zwei Noppen weit überstehen.
+
+![168](../../../../../robots/roost3r/guide/168.webp)
+
+![168](../../../../../robots/roost3r/guide/168-d.webp)
+
+### 169
+
+Push the long ends in first, up to the collars.
+
+Skyv inn de lange endene først, helt til ringene.
+
+Вставьте длинные концы до упора в буртики.
+
+Schiebe die langen Enden zuerst bis zu den Ringen hinein.
+
+![169](../../../../../robots/roost3r/guide/169.webp)
+
+![169](../../../../../robots/roost3r/guide/169-d.webp)
+
+### 170
+
+Centre the grey axle in the hole.
+
+Midtstill den grå akselen i hullet.
+
+Выровняйте серую ось по центру отверстия.
+
+Setze die graue Achse mittig ins Loch.
+
+![170](../../../../../robots/roost3r/guide/170.webp)
+
+![170](../../../../../robots/roost3r/guide/170-d.webp)
+
+### 171
+
+Slide the beam over the marked ends. Check its angle before adding the next beam.
+
+Skyv bjelken inn på de viste endene. Sjekk vinkelen før du setter på neste bjelke.
+
+Наденьте балку на указанные концы. Проверьте наклон перед установкой следующей балки.
+
+Schiebe den Balken über die gezeigten Enden. Prüfe den Winkel vor dem nächsten Balken.
+
+![171](../../../../../robots/roost3r/guide/171.webp)
+
+### 172
+
+Slide the beam over the marked ends. Check its angle before adding the next beam.
+
+Skyv bjelken inn på de viste endene. Sjekk vinkelen før du setter på neste bjelke.
+
+Наденьте балку на указанные концы. Проверьте наклон перед установкой следующей балки.
+
+Schiebe den Balken über die gezeigten Enden. Prüfe den Winkel vor dem nächsten Balken.
+
+![172](../../../../../robots/roost3r/guide/172.webp)
+
+### 173
+
+Slide the beam over the marked ends. Check its angle before adding the next beam.
+
+Skyv bjelken inn på de viste endene. Sjekk vinkelen før du setter på neste bjelke.
+
+Наденьте балку на указанные концы. Проверьте наклон перед установкой следующей балки.
+
+Schiebe den Balken über die gezeigten Enden. Prüfe den Winkel vor dem nächsten Balken.
+
+![173](../../../../../robots/roost3r/guide/173.webp)
+
+### 174
+
+Slide the beam over the marked ends. Check its angle before adding the next beam.
+
+Skyv bjelken inn på de viste endene. Sjekk vinkelen før du setter på neste bjelke.
+
+Наденьте балку на указанные концы. Проверьте наклон перед установкой следующей балки.
+
+Schiebe den Balken über die gezeigten Enden. Prüfe den Winkel vor dem nächsten Balken.
+
+![174](../../../../../robots/roost3r/guide/174.webp)
+
+### 175
+
+Push the short end of the blue pin in first.
+
+Trykk inn den korte enden av den blå pinnen først.
+
+Вставьте синий штифт коротким концом вперёд.
+
+Stecke den blauen Stift mit dem kurzen Ende zuerst ein.
+
+![175](../../../../../robots/roost3r/guide/175.webp)
+
+![175](../../../../../robots/roost3r/guide/175-d.webp)
+
+### 176
+
+Push the long ends in first, up to the collars.
+
+Skyv inn de lange endene først, helt til ringene.
+
+Вставьте длинные концы до упора в буртики.
+
+Schiebe die langen Enden zuerst bis zu den Ringen hinein.
+
+![176](../../../../../robots/roost3r/guide/176.webp)
+
+![176](../../../../../robots/roost3r/guide/176-d.webp)
+
+### 177
+
+Press the second long beam into all four arms. The two long beams must be parallel.
+
+Trykk den andre lange bjelken inn i alle fire armene. De to lange bjelkene skal være parallelle.
+
+Прикрепите вторую длинную балку ко всем четырём плечам. Длинные балки должны быть параллельны.
+
+Drücke den zweiten langen Balken in alle vier Arme. Beide langen Balken müssen parallel sein.
+
+![177](../../../../../robots/roost3r/guide/177.webp)
+
+### 178
+
+Press both grey axles in flush on the back.
+
+Skyv de to grå akslene inn til de ligger i flukt på baksiden.
+
+Вставьте обе серые оси заподлицо с обратной стороны.
+
+Schiebe beide grauen Achsen ein, bis sie hinten bündig sind.
+
+![178](../../../../../robots/roost3r/guide/178.webp)
+
+![178](../../../../../robots/roost3r/guide/178-d.webp)
+
+### 179
+
+Push the short end of the blue pin in first.
+
+Trykk inn den korte enden av den blå pinnen først.
+
+Вставьте синий штифт коротким концом вперёд.
+
+Stecke den blauen Stift mit dem kurzen Ende zuerst ein.
+
+![179](../../../../../robots/roost3r/guide/179.webp)
+
+### 180
+
+Fit the short link on the blue pin.
+
+Sett den korte lenken på den blå pinnen.
+
+Наденьте короткую тягу на синий штифт.
+
+Schiebe das kurze Gelenk auf den blauen Stift.
+
+![180](../../../../../robots/roost3r/guide/180.webp)
+
+### 181
+
+Centre both axles. Turn the short link as shown.
+
+Midtstill begge akslene. Drei den korte lenken som vist.
+
+Выровняйте обе оси по центру. Поверните короткую тягу по рисунку.
+
+Setze beide Achsen mittig ein. Drehe das kurze Gelenk wie gezeigt.
+
+![181](../../../../../robots/roost3r/guide/181.webp)
+
+![181](../../../../../robots/roost3r/guide/181-d.webp)
+
+### 182
+
+Slide the beam over the marked ends. Check its angle before adding the next beam.
+
+Skyv bjelken inn på de viste endene. Sjekk vinkelen før du setter på neste bjelke.
+
+Наденьте балку на указанные концы. Проверьте наклон перед установкой следующей балки.
+
+Schiebe den Balken über die gezeigten Enden. Prüfe den Winkel vor dem nächsten Balken.
+
+![182](../../../../../robots/roost3r/guide/182.webp)
+
+### 183
+
+Push the axle through until the back is flush.
+
+Skyv akselen inn til baksiden ligger i flukt.
+
+Вставьте ось заподлицо с обратной стороны.
+
+Schiebe die Achse ein, bis sie hinten bündig ist.
+
+![183](../../../../../robots/roost3r/guide/183.webp)
+
+![183](../../../../../robots/roost3r/guide/183-d.webp)
+
+### 184
+
+Push the axle into the tip until flush on the back.
+
+Skyv akselen inn i spissen til den ligger i flukt på baksiden.
+
+Вставьте ось в конец балки заподлицо с обратной стороны.
+
+Schiebe die Achse in die Spitze, bis sie hinten bündig ist.
+
+![184](../../../../../robots/roost3r/guide/184.webp)
+
+![184](../../../../../robots/roost3r/guide/184-d.webp)
+
+### 185
+
+Slide the beam over the marked ends. Check its angle before adding the next beam.
+
+Skyv bjelken inn på de viste endene. Sjekk vinkelen før du setter på neste bjelke.
+
+Наденьте балку на указанные концы. Проверьте наклон перед установкой следующей балки.
+
+Schiebe den Balken über die gezeigten Enden. Prüfe den Winkel vor dem nächsten Balken.
+
+![185](../../../../../robots/roost3r/guide/185.webp)
+
+### 186
+
+Centre the grey axle in the hole.
+
+Midtstill den grå akselen i hullet.
+
+Выровняйте серую ось по центру отверстия.
+
+Setze die graue Achse mittig ins Loch.
+
+![186](../../../../../robots/roost3r/guide/186.webp)
+
+![186](../../../../../robots/roost3r/guide/186-d.webp)
+
+### 187
+
+Fit the small L on the end of the top arm.
+
+Sett den lille L-en på enden av den øverste armen.
+
+Наденьте маленький уголок на конец верхнего плеча.
+
+Setze das kleine L ans Ende des oberen Arms.
+
+![187](../../../../../robots/roost3r/guide/187.webp)
+
+### 188
+
+Slide the beam over the marked ends. Check its angle before adding the next beam.
+
+Skyv bjelken inn på de viste endene. Sjekk vinkelen før du setter på neste bjelke.
+
+Наденьте балку на указанные концы. Проверьте наклон перед установкой следующей балки.
+
+Schiebe den Balken über die gezeigten Enden. Prüfe den Winkel vor dem nächsten Balken.
+
+![188](../../../../../robots/roost3r/guide/188.webp)
+
+### 189
+
+Slide the beam over the marked ends. Check its angle before adding the next beam.
+
+Skyv bjelken inn på de viste endene. Sjekk vinkelen før du setter på neste bjelke.
+
+Наденьте балку на указанные концы. Проверьте наклон перед установкой следующей балки.
+
+Schiebe den Balken über die gezeigten Enden. Prüfe den Winkel vor dem nächsten Balken.
+
+![189](../../../../../robots/roost3r/guide/189.webp)
+
+### 190
+
+Push the short axle halfway into the eye of the grey pin.
+
+Skyv den korte akselen halvveis inn i øyet på den grå pinnen.
+
+Вставьте короткую ось наполовину в ушко серого штифта.
+
+Schiebe die kurze Achse zur Hälfte durch die Öse des grauen Stifts.
+
+![190](../../../../../robots/roost3r/guide/190.webp)
+
+![190](../../../../../robots/roost3r/guide/190-d.webp)
+
+### 191
+
+Press the red connector onto the axle until it touches the eye.
+
+Trykk den røde koblingen på akselen helt til øyet.
+
+Наденьте красный соединитель на ось вплотную к ушку.
+
+Schiebe den roten Verbinder bis zur Öse auf die Achse.
+
+![191](../../../../../robots/roost3r/guide/191.webp)
+
+![191](../../../../../robots/roost3r/guide/191-d.webp)
+
+### 192
+
+Press the mount onto the end of the arm.
+
+Trykk festet på enden av armen.
+
+Закрепите держатель на конце плеча.
+
+Drücke den Halter auf das Ende des Arms.
+
+![192](../../../../../robots/roost3r/guide/192.webp)
+
+### 193
+
+Push the short axle halfway into the eye of the grey pin.
+
+Skyv den korte akselen halvveis inn i øyet på den grå pinnen.
+
+Вставьте короткую ось наполовину в ушко серого штифта.
+
+Schiebe die kurze Achse zur Hälfte durch die Öse des grauen Stifts.
+
+![193](../../../../../robots/roost3r/guide/193.webp)
+
+![193](../../../../../robots/roost3r/guide/193-d.webp)
+
+### 194
+
+Press the red connector onto the axle until it touches the eye.
+
+Trykk den røde koblingen på akselen helt til øyet.
+
+Наденьте красный соединитель на ось вплотную к ушку.
+
+Schiebe den roten Verbinder bis zur Öse auf die Achse.
+
+![194](../../../../../robots/roost3r/guide/194.webp)
+
+![194](../../../../../robots/roost3r/guide/194-d.webp)
+
+### 195
+
+Press the mount onto the end of the arm.
+
+Trykk festet på enden av armen.
+
+Закрепите держатель на конце плеча.
+
+Drücke den Halter auf das Ende des Arms.
+
+![195](../../../../../robots/roost3r/guide/195.webp)
+
+### 196
+
+Push the short axle halfway into the eye of the grey pin.
+
+Skyv den korte akselen halvveis inn i øyet på den grå pinnen.
+
+Вставьте короткую ось наполовину в ушко серого штифта.
+
+Schiebe die kurze Achse zur Hälfte durch die Öse des grauen Stifts.
+
+![196](../../../../../robots/roost3r/guide/196.webp)
+
+![196](../../../../../robots/roost3r/guide/196-d.webp)
+
+### 197
+
+Press the red connector onto the axle until it touches the eye.
+
+Trykk den røde koblingen på akselen helt til øyet.
+
+Наденьте красный соединитель на ось вплотную к ушку.
+
+Schiebe den roten Verbinder bis zur Öse auf die Achse.
+
+![197](../../../../../robots/roost3r/guide/197.webp)
+
+![197](../../../../../robots/roost3r/guide/197-d.webp)
+
+### 198
+
+Press the mount onto the end of the arm.
+
+Trykk festet på enden av armen.
+
+Закрепите держатель на конце плеча.
+
+Drücke den Halter auf das Ende des Arms.
+
+![198](../../../../../robots/roost3r/guide/198.webp)
+
+### 199
+
+Push the short axle halfway into the eye of the grey pin.
+
+Skyv den korte akselen halvveis inn i øyet på den grå pinnen.
+
+Вставьте короткую ось наполовину в ушко серого штифта.
+
+Schiebe die kurze Achse zur Hälfte durch die Öse des grauen Stifts.
+
+![199](../../../../../robots/roost3r/guide/199.webp)
+
+![199](../../../../../robots/roost3r/guide/199-d.webp)
+
+### 200
+
+Press the red connector onto the axle until it touches the eye.
+
+Trykk den røde koblingen på akselen helt til øyet.
+
+Наденьте красный соединитель на ось вплотную к ушку.
+
+Schiebe den roten Verbinder bis zur Öse auf die Achse.
+
+![200](../../../../../robots/roost3r/guide/200.webp)
+
+![200](../../../../../robots/roost3r/guide/200-d.webp)
+
+### 201
+
+Push the long ends in first, up to the collars.
+
+Skyv inn de lange endene først, helt til ringene.
+
+Вставьте длинные концы до упора в буртики.
+
+Schiebe die langen Enden zuerst bis zu den Ringen hinein.
+
+![201](../../../../../robots/roost3r/guide/201.webp)
+
+![201](../../../../../robots/roost3r/guide/201-d.webp)
+
+### 202
+
+Press the mount onto the end of the arm.
+
+Trykk festet på enden av armen.
+
+Закрепите держатель на конце плеча.
+
+Drücke den Halter auf das Ende des Arms.
+
+![202](../../../../../robots/roost3r/guide/202.webp)
+
+### 203
+
+Slide the beam over the marked ends. Check its angle before adding the next beam.
+
+Skyv bjelken inn på de viste endene. Sjekk vinkelen før du setter på neste bjelke.
+
+Наденьте балку на указанные концы. Проверьте наклон перед установкой следующей балки.
+
+Schiebe den Balken über die gezeigten Enden. Prüfe den Winkel vor dem nächsten Balken.
+
+![203](../../../../../robots/roost3r/guide/203.webp)
+
+### 204
+
+Slide the beam over the marked ends. Check its angle before adding the next beam.
+
+Skyv bjelken inn på de viste endene. Sjekk vinkelen før du setter på neste bjelke.
+
+Наденьте балку на указанные концы. Проверьте наклон перед установкой следующей балки.
+
+Schiebe den Balken über die gezeigten Enden. Prüfe den Winkel vor dem nächsten Balken.
+
+![204](../../../../../robots/roost3r/guide/204.webp)
+
+### 205
+
+Slide the beam over the marked ends. Check its angle before adding the next beam.
+
+Skyv bjelken inn på de viste endene. Sjekk vinkelen før du setter på neste bjelke.
+
+Наденьте балку на указанные концы. Проверьте наклон перед установкой следующей балки.
+
+Schiebe den Balken über die gezeigten Enden. Prüfe den Winkel vor dem nächsten Balken.
+
+![205](../../../../../robots/roost3r/guide/205.webp)
+
+### 206
+
+Slide the beam over the marked ends. Check its angle before adding the next beam.
+
+Skyv bjelken inn på de viste endene. Sjekk vinkelen før du setter på neste bjelke.
+
+Наденьте балку на указанные концы. Проверьте наклон перед установкой следующей балки.
+
+Schiebe den Balken über die gezeigten Enden. Prüfe den Winkel vor dem nächsten Balken.
+
+![206](../../../../../robots/roost3r/guide/206.webp)
+
+### 207
+
+Push the blade into the red connector. Keep the teeth on the same side.
+
+Skyv bladet inn i den røde koblingen. Ha tennene på samme side.
+
+Вставьте лезвие в красный соединитель. Направьте зубцы в одну сторону.
+
+Drücke die Klinge in den roten Verbinder. Die Zähne zeigen zur gleichen Seite.
+
+![207](../../../../../robots/roost3r/guide/207.webp)
+
+### 208
+
+Push the blade into the red connector. Keep the teeth on the same side.
+
+Skyv bladet inn i den røde koblingen. Ha tennene på samme side.
+
+Вставьте лезвие в красный соединитель. Направьте зубцы в одну сторону.
+
+Drücke die Klinge in den roten Verbinder. Die Zähne zeigen zur gleichen Seite.
+
+![208](../../../../../robots/roost3r/guide/208.webp)
+
+### 209
+
+Push the blade into the red connector. Keep the teeth on the same side.
+
+Skyv bladet inn i den røde koblingen. Ha tennene på samme side.
+
+Вставьте лезвие в красный соединитель. Направьте зубцы в одну сторону.
+
+Drücke die Klinge in den roten Verbinder. Die Zähne zeigen zur gleichen Seite.
+
+![209](../../../../../robots/roost3r/guide/209.webp)
+
+### 210
+
+Push the blade into the red connector. Keep the teeth on the same side.
+
+Skyv bladet inn i den røde koblingen. Ha tennene på samme side.
+
+Вставьте лезвие в красный соединитель. Направьте зубцы в одну сторону.
+
+Drücke die Klinge in den roten Verbinder. Die Zähne zeigen zur gleichen Seite.
+
+![210](../../../../../robots/roost3r/guide/210.webp)
+
+### 211
+
+Push the cross ends into the cross holes.
+
+Skyv kryssendene inn i krysshullene.
+
+Вставьте крестообразные концы в крестовые отверстия.
+
+Drücke die Kreuzenden in die Kreuzlöcher.
+
+![211](../../../../../robots/roost3r/guide/211.webp)
+
+### 212
+
+Press in the black pin.
+
+Trykk inn den svarte pinnen.
+
+Вставьте чёрный штифт.
+
+Drücke den schwarzen Stift ein.
+
+![212](../../../../../robots/roost3r/guide/212.webp)
+
+### 213
+
+Press the short arm of the L onto the black pin.
+
+Trykk den korte armen på L-en på den svarte pinnen.
+
+Наденьте короткое плечо уголка на чёрный штифт.
+
+Drücke den kurzen Arm des L auf den schwarzen Stift.
+
+![213](../../../../../robots/roost3r/guide/213.webp)
+
+### 214
+
+Slide the long arm over both grey axles.
+
+Skyv den lange armen over begge de grå akslene.
+
+Наденьте длинное плечо на обе серые оси.
+
+Schiebe den langen Arm auf beide grauen Achsen.
+
+![214](../../../../../robots/roost3r/guide/214.webp)
+
+![214](../../../../../robots/roost3r/guide/214-d.webp)
+
+### 215
+
+Push the cross ends into the cross holes.
+
+Skyv kryssendene inn i krysshullene.
+
+Вставьте крестообразные концы в крестовые отверстия.
+
+Drücke die Kreuzenden in die Kreuzlöcher.
+
+![215](../../../../../robots/roost3r/guide/215.webp)
+
+### 216
+
+Press in the black pin.
+
+Trykk inn den svarte pinnen.
+
+Вставьте чёрный штифт.
+
+Drücke den schwarzen Stift ein.
+
+![216](../../../../../robots/roost3r/guide/216.webp)
+
+### 217
+
+Press the short arm of the L onto the black pin.
+
+Trykk den korte armen på L-en på den svarte pinnen.
+
+Наденьте короткое плечо уголка на чёрный штифт.
+
+Drücke den kurzen Arm des L auf den schwarzen Stift.
+
+![217](../../../../../robots/roost3r/guide/217.webp)
+
+### 218
+
+Slide the long arm over both grey axles.
+
+Skyv den lange armen over begge de grå akslene.
+
+Наденьте длинное плечо на обе серые оси.
+
+Schiebe den langen Arm auf beide grauen Achsen.
+
+![218](../../../../../robots/roost3r/guide/218.webp)
+
+![218](../../../../../robots/roost3r/guide/218-d.webp)
+
+### 219
+
+Press the four blue pins into the crossbars. Keep the cable below them.
+
+Trykk de fire blå pinnene inn i tverrbjelkene. Hold kabelen under dem.
+
+Вставьте четыре синих штифта в поперечные балки. Оставьте кабель под ними.
+
+Drücke die vier blauen Stifte in die Querbalken. Halte das Kabel darunter.
+
+![219](../../../../../robots/roost3r/guide/219.webp)
+
+### 220
+
+Push the tan axle through the eye of the grey pin up to the stud.
+
+Skyv den lysebrune akselen gjennom øyet i den grå pinnen helt til knotten.
+
+Проденьте бежевую ось через ушко серого штифта до упора.
+
+Schiebe die beige Achse bis zur Noppe durch die Öse des grauen Stifts.
+
+![220](../../../../../robots/roost3r/guide/220.webp)
+
+![220](../../../../../robots/roost3r/guide/220-d.webp)
+
+### 221
+
+Slide the red bush up to the eye.
+
+Skyv den røde bøssingen inn til øyet.
+
+Сдвиньте красную втулку до ушка.
+
+Schiebe die rote Buchse bis zur Öse.
+
+![221](../../../../../robots/roost3r/guide/221.webp)
+
+![221](../../../../../robots/roost3r/guide/221-d.webp)
+
+### 222
+
+Slide the red connector up to the bush.
+
+Skyv den røde koblingen inn til bøssingen.
+
+Сдвиньте красный соединитель до втулки.
+
+Schiebe den roten Verbinder bis zur Buchse.
+
+![222](../../../../../robots/roost3r/guide/222.webp)
+
+![222](../../../../../robots/roost3r/guide/222-d.webp)
+
+### 223
+
+Push the blade into the red connector.
+
+Skyv bladet inn i den røde koblingen.
+
+Вставьте лезвие в красный соединитель.
+
+Drücke die Klinge in den roten Verbinder.
+
+![223](../../../../../robots/roost3r/guide/223.webp)
+
+### 224
+
+Press the two long panels onto the grey pin from opposite sides. Tilt the blade slightly away from the EV3.
+
+Trykk de to lange panelene på den grå pinnen fra hver sin side. Vipp bladet litt ut fra EV3-en.
+
+Наденьте две длинные панели на серый штифт с двух сторон. Слегка отклоните лезвие от блока EV3.
+
+Drücke die beiden langen Verkleidungen von beiden Seiten auf den grauen Stift. Neige die Klinge etwas vom EV3 weg.
+
+![224](../../../../../robots/roost3r/guide/224.webp)
+
+### 225
+
+Press in the black pins.
+
+Trykk inn de svarte pinnene.
+
+Вставьте чёрные штифты.
+
+Drücke die schwarzen Stifte ein.
+
+![225](../../../../../robots/roost3r/guide/225.webp)
+
+### 226
+
+Press in the black pins.
+
+Trykk inn de svarte pinnene.
+
+Вставьте чёрные штифты.
+
+Drücke die schwarzen Stifte ein.
+
+![226](../../../../../robots/roost3r/guide/226.webp)
+
+### 227
+
+Push the two posts of the grey block up into the two outer holes of the short panel.
+
+Trykk de to tappene på den grå klossen opp i de to ytterste hullene på det korte panelet.
+
+Вставьте два выступа серого блока снизу в крайние отверстия короткой панели.
+
+Drücke die beiden Zapfen des grauen Verbinders von unten in die beiden äußeren Löcher der kurzen Verkleidung.
+
+![227](../../../../../robots/roost3r/guide/227.webp)
+
+### 228
+
+Press the other short panel onto the grey block.
+
+Trykk det andre korte panelet på den grå klossen.
+
+Прижмите вторую короткую панель к серому блоку.
+
+Drücke die andere kurze Verkleidung auf den grauen Block.
+
+![228](../../../../../robots/roost3r/guide/228.webp)
+
+### 229
+
+Line up all six pins and press the two halves of the wing together.
+
+Rett inn alle seks pinnene og trykk de to vingedelene sammen.
+
+Совместите все шесть штифтов и соедините обе половины крыла.
+
+Richte alle sechs Stifte aus und drücke die Flügelhälften zusammen.
+
+![229](../../../../../robots/roost3r/guide/229.webp)
+
+### 230
+
+Press the wing onto both blue pins. Check the blade points towards the tail.
+
+Trykk vingen på begge de blå pinnene. Sjekk at bladet peker mot halen.
+
+Наденьте крыло на оба синих штифта. Направьте лезвие к хвосту.
+
+Drücke den Flügel auf beide blauen Stifte. Die Klinge zeigt zum Schwanz.
+
+![230](../../../../../robots/roost3r/guide/230.webp)
+
+### 231
+
+Push the tan axle through the eye of the grey pin up to the stud.
+
+Skyv den lysebrune akselen gjennom øyet i den grå pinnen helt til knotten.
+
+Проденьте бежевую ось через ушко серого штифта до упора.
+
+Schiebe die beige Achse bis zur Noppe durch die Öse des grauen Stifts.
+
+![231](../../../../../robots/roost3r/guide/231.webp)
+
+![231](../../../../../robots/roost3r/guide/231-d.webp)
+
+### 232
+
+Slide the red bush up to the eye.
+
+Skyv den røde bøssingen inn til øyet.
+
+Сдвиньте красную втулку до ушка.
+
+Schiebe die rote Buchse bis zur Öse.
+
+![232](../../../../../robots/roost3r/guide/232.webp)
+
+![232](../../../../../robots/roost3r/guide/232-d.webp)
+
+### 233
+
+Slide the red connector up to the bush.
+
+Skyv den røde koblingen inn til bøssingen.
+
+Сдвиньте красный соединитель до втулки.
+
+Schiebe den roten Verbinder bis zur Buchse.
+
+![233](../../../../../robots/roost3r/guide/233.webp)
+
+![233](../../../../../robots/roost3r/guide/233-d.webp)
+
+### 234
+
+Push the blade into the red connector.
+
+Skyv bladet inn i den røde koblingen.
+
+Вставьте лезвие в красный соединитель.
+
+Drücke die Klinge in den roten Verbinder.
+
+![234](../../../../../robots/roost3r/guide/234.webp)
+
+### 235
+
+Press the two long panels onto the grey pin from opposite sides. Tilt the blade slightly away from the EV3.
+
+Trykk de to lange panelene på den grå pinnen fra hver sin side. Vipp bladet litt ut fra EV3-en.
+
+Наденьте две длинные панели на серый штифт с двух сторон. Слегка отклоните лезвие от блока EV3.
+
+Drücke die beiden langen Verkleidungen von beiden Seiten auf den grauen Stift. Neige die Klinge etwas vom EV3 weg.
+
+![235](../../../../../robots/roost3r/guide/235.webp)
+
+### 236
+
+Press in the black pins.
+
+Trykk inn de svarte pinnene.
+
+Вставьте чёрные штифты.
+
+Drücke die schwarzen Stifte ein.
+
+![236](../../../../../robots/roost3r/guide/236.webp)
+
+### 237
+
+Press in the black pins.
+
+Trykk inn de svarte pinnene.
+
+Вставьте чёрные штифты.
+
+Drücke die schwarzen Stifte ein.
+
+![237](../../../../../robots/roost3r/guide/237.webp)
+
+### 238
+
+Push the two posts of the grey block up into the two outer holes of the short panel.
+
+Trykk de to tappene på den grå klossen opp i de to ytterste hullene på det korte panelet.
+
+Вставьте два выступа серого блока снизу в крайние отверстия короткой панели.
+
+Drücke die beiden Zapfen des grauen Verbinders von unten in die beiden äußeren Löcher der kurzen Verkleidung.
+
+![238](../../../../../robots/roost3r/guide/238.webp)
+
+### 239
+
+Press the other short panel onto the grey block.
+
+Trykk det andre korte panelet på den grå klossen.
+
+Прижмите вторую короткую панель к серому блоку.
+
+Drücke die andere kurze Verkleidung auf den grauen Block.
+
+![239](../../../../../robots/roost3r/guide/239.webp)
+
+### 240
+
+Line up all six pins and press the two halves of the wing together.
+
+Rett inn alle seks pinnene og trykk de to vingedelene sammen.
+
+Совместите все шесть штифтов и соедините обе половины крыла.
+
+Richte alle sechs Stifte aus und drücke die Flügelhälften zusammen.
+
+![240](../../../../../robots/roost3r/guide/240.webp)
+
+### 241
+
+Press the wing onto both blue pins. Check the blade points towards the tail.
+
+Trykk vingen på begge de blå pinnene. Sjekk at bladet peker mot halen.
+
+Наденьте крыло на оба синих штифта. Направьте лезвие к хвосту.
+
+Drücke den Flügel auf beide blauen Stifte. Die Klinge zeigt zum Schwanz.
+
+![241](../../../../../robots/roost3r/guide/241.webp)
+
+## Change the batteries · Bytt batterier · Замена батареек · Batterien wechseln
+
+### 242
+
+Switch off the EV3. Press the latch on B and pull out the plug. Leave 4 connected.
+Wings and tail hidden here. Leave them on.
+
+Slå av EV3-en. Trykk på låsen på B og trekk ut pluggen. La 4 stå i.
+Vinger og hale er skjult her. La dem sitte på.
+
+Выключите блок EV3. Нажмите защёлку B и выньте штекер. Оставьте 4 подключённым.
+Крылья и хвост скрыты. Не снимайте их.
+
+Schalte den EV3 aus. Drücke die Rastnase an B und ziehe den Stecker heraus. Lass 4 eingesteckt.
+Flügel und Schwanz sind hier ausgeblendet. Lass sie dran.
+
+![242](../../../../../robots/roost3r/guide/242.webp)
+
+### 243
+
+Hold the EV3 and tail together. Lift them about seven holes straight up.
+Feed the loop of cable 4 upwards. Do not pull on it.
+
+Hold EV3-en og halen sammen. Løft dem omtrent sju hull rett opp.
+Før løkken på kabel 4 oppover. Ikke dra i kabelen.
+
+Придерживайте блок EV3 и хвост вместе. Поднимите их примерно на семь отверстий.
+Направляйте петлю кабеля 4 вверх. Не тяните за кабель.
+
+Halte EV3 und Schwanz zusammen. Hebe sie etwa sieben Löcher gerade hoch.
+Führe die Schlaufe von Kabel 4 nach oben. Ziehe nicht am Kabel.
+
+![243](../../../../../robots/roost3r/guide/243.webp)
+
+### 244
+
+Support the EV3. Press the latch and pull the plug out of 4.
+Wings and tail hidden here. Leave them on.
+
+Støtt EV3-en. Trykk på låsen og trekk pluggen ut av 4.
+Vinger og hale er skjult her. La dem sitte på.
+
+Придерживая блок EV3, нажмите защёлку и выньте штекер из порта 4.
+Крылья и хвост скрыты. Не снимайте их.
+
+Stütze den EV3 ab. Drücke die Rastnase und ziehe den Stecker aus Anschluss 4.
+Flügel und Schwanz sind hier ausgeblendet. Lass sie dran.
+
+![244](../../../../../robots/roost3r/guide/244.webp)
+
+### 245
+
+Press both tabs and lift off the lid. Replace all six AA cells.
+Close the lid and put everything back in reverse order.
+
+Trykk på begge tappene og løft av lokket. Bytt alle seks AA-batteriene.
+Lukk lokket og sett alt tilbake i motsatt rekkefølge.
+
+Нажмите на обе защёлки и снимите крышку. Замените все шесть батареек AA.
+Закройте крышку и соберите всё в обратном порядке.
+
+Drücke auf beide Laschen und hebe den Deckel ab. Wechsle alle sechs AA-Batterien.
+Schließe den Deckel und baue alles in umgekehrter Reihenfolge zusammen.
+
+![245](../../../../../robots/roost3r/guide/245.webp)
