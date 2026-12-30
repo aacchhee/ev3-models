@@ -1,0 +1,636 @@
+[
+  {
+    "id": "eyes",
+    "first": 1,
+    "last": 1
+  },
+  {
+    "id": "short",
+    "first": 2,
+    "last": 2
+  },
+  {
+    "id": "locks",
+    "first": 3,
+    "last": 4
+  },
+  {
+    "id": "long",
+    "first": 5,
+    "last": 5
+  },
+  {
+    "id": "yellow",
+    "first": 6,
+    "last": 7
+  },
+  {
+    "id": "yellow-next",
+    "first": 8,
+    "last": 9
+  },
+  {
+    "id": "left-jaw",
+    "first": 10,
+    "last": 10
+  },
+  {
+    "id": "nose-axles",
+    "first": 11,
+    "last": 12
+  },
+  {
+    "id": "lip-0",
+    "first": 13,
+    "last": 13
+  },
+  {
+    "id": "lip-1",
+    "first": 14,
+    "last": 14
+  },
+  {
+    "id": "lip-2",
+    "first": 15,
+    "last": 15
+  },
+  {
+    "id": "right-jaw",
+    "first": 16,
+    "last": 16
+  },
+  {
+    "id": "caps",
+    "first": 17,
+    "last": 18
+  },
+  {
+    "id": "pins",
+    "first": 19,
+    "last": 22
+  },
+  {
+    "id": "neck",
+    "first": 23,
+    "last": 24
+  },
+  {
+    "id": "neck-pins",
+    "first": 25,
+    "last": 28
+  },
+  {
+    "id": "chest",
+    "first": 29,
+    "last": 29
+  },
+  {
+    "id": "chest-pins",
+    "first": 30,
+    "last": 33
+  },
+  {
+    "id": "right-motor",
+    "first": 34,
+    "last": 34,
+    "unit": "right-seat"
+  },
+  {
+    "id": "right-shaft",
+    "first": 35,
+    "last": 35,
+    "unit": "right-seat"
+  },
+  {
+    "id": "right-spacer",
+    "first": 36,
+    "last": 36,
+    "unit": "right-seat"
+  },
+  {
+    "id": "right-coupler",
+    "first": 37,
+    "last": 37,
+    "unit": "right-seat"
+  },
+  {
+    "id": "right-anchor-pins",
+    "first": 38,
+    "last": 39,
+    "unit": "right-seat"
+  },
+  {
+    "id": "right-mount",
+    "first": 40,
+    "last": 40,
+    "unit": "right-seat"
+  },
+  {
+    "id": "right-mount-pin",
+    "first": 41,
+    "last": 41,
+    "unit": "right-seat"
+  },
+  {
+    "id": "right-rail",
+    "first": 42,
+    "last": 42,
+    "unit": "right-seat"
+  },
+  {
+    "id": "right-rear-pin",
+    "first": 43,
+    "last": 43,
+    "unit": "right-seat"
+  },
+  {
+    "id": "right-rear-post",
+    "first": 44,
+    "last": 44,
+    "unit": "right-seat"
+  },
+  {
+    "id": "right-front-post",
+    "first": 45,
+    "last": 45,
+    "unit": "right-seat"
+  },
+  {
+    "id": "right-shoulder",
+    "first": 46,
+    "last": 47,
+    "unit": "right-seat"
+  },
+  {
+    "id": "right-rear-knee",
+    "first": 48,
+    "last": 49,
+    "unit": "right-seat"
+  },
+  {
+    "id": "right-knees",
+    "first": 50,
+    "last": 51,
+    "unit": "right-seat"
+  },
+  {
+    "id": "right-curved",
+    "first": 52,
+    "last": 52,
+    "unit": "right-seat"
+  },
+  {
+    "id": "right-stop",
+    "first": 53,
+    "last": 53,
+    "unit": "right-seat"
+  },
+  {
+    "id": "right-back-pin",
+    "first": 54,
+    "last": 54,
+    "unit": "right-seat"
+  },
+  {
+    "id": "right-straight",
+    "first": 55,
+    "last": 55,
+    "unit": "right-seat"
+  },
+  {
+    "id": "right-roller-axles",
+    "first": 56,
+    "last": 57,
+    "unit": "right-seat"
+  },
+  {
+    "id": "right-sole",
+    "first": 58,
+    "last": 58,
+    "unit": "right-seat"
+  },
+  {
+    "id": "right-roller-collars",
+    "first": 59,
+    "last": 60,
+    "unit": "right-seat"
+  },
+  {
+    "id": "right-pulleys",
+    "first": 61,
+    "last": 62,
+    "unit": "right-seat"
+  },
+  {
+    "id": "right-roller-caps",
+    "first": 63,
+    "last": 64,
+    "unit": "right-seat"
+  },
+  {
+    "id": "right-stubs",
+    "first": 65,
+    "last": 66,
+    "unit": "right-seat"
+  },
+  {
+    "id": "right-bushes",
+    "first": 67,
+    "last": 68,
+    "unit": "right-seat"
+  },
+  {
+    "id": "right-gears",
+    "first": 69,
+    "last": 70,
+    "unit": "right-seat"
+  },
+  {
+    "id": "right-fit-motor",
+    "first": 71,
+    "last": 70
+  },
+  {
+    "id": "right-driver",
+    "first": 71,
+    "last": 71,
+    "unit": "right-seat"
+  },
+  {
+    "id": "right-front-pins",
+    "first": 72,
+    "last": 73,
+    "unit": "right-seat"
+  },
+  {
+    "id": "right-hump-pins",
+    "first": 74,
+    "last": 75,
+    "unit": "right-seat"
+  },
+  {
+    "id": "right-hump",
+    "first": 76,
+    "last": 76,
+    "unit": "right-seat"
+  },
+  {
+    "id": "right-crest-pins",
+    "first": 77,
+    "last": 78,
+    "unit": "right-seat"
+  },
+  {
+    "id": "right-crest",
+    "first": 79,
+    "last": 79,
+    "unit": "right-seat"
+  },
+  {
+    "id": "right-align",
+    "first": 80,
+    "last": 79
+  },
+  {
+    "id": "right-cranks",
+    "first": 80,
+    "last": 81,
+    "unit": "right-seat"
+  },
+  {
+    "id": "right-carrier",
+    "first": 82,
+    "last": 82,
+    "unit": "right-seat"
+  },
+  {
+    "id": "right-hip-pins",
+    "first": 83,
+    "last": 86,
+    "unit": "right-seat"
+  },
+  {
+    "id": "right-legs",
+    "first": 87,
+    "last": 88,
+    "unit": "right-seat"
+  },
+  {
+    "id": "right-shin-pins",
+    "first": 89,
+    "last": 92,
+    "unit": "right-seat"
+  },
+  {
+    "id": "right-shins",
+    "first": 93,
+    "last": 94,
+    "unit": "right-seat"
+  },
+  {
+    "id": "right-toe-pins",
+    "first": 95,
+    "last": 98,
+    "unit": "right-seat"
+  },
+  {
+    "id": "right-toes",
+    "first": 99,
+    "last": 100,
+    "unit": "right-seat"
+  },
+  {
+    "id": "right-shoes",
+    "first": 101,
+    "last": 100
+  },
+  {
+    "id": "right-seat",
+    "first": 101,
+    "last": 100,
+    "join": [
+      "right-seat"
+    ]
+  },
+  {
+    "id": "brick",
+    "first": 101,
+    "last": 101
+  },
+  {
+    "id": "left-motor",
+    "first": 102,
+    "last": 102,
+    "unit": "left-seat"
+  },
+  {
+    "id": "left-shaft",
+    "first": 103,
+    "last": 103,
+    "unit": "left-seat"
+  },
+  {
+    "id": "left-anchor-pins",
+    "first": 104,
+    "last": 105,
+    "unit": "left-seat"
+  },
+  {
+    "id": "left-mount",
+    "first": 106,
+    "last": 106,
+    "unit": "left-seat"
+  },
+  {
+    "id": "left-mount-pin",
+    "first": 107,
+    "last": 107,
+    "unit": "left-seat"
+  },
+  {
+    "id": "left-rail",
+    "first": 108,
+    "last": 108,
+    "unit": "left-seat"
+  },
+  {
+    "id": "left-rear-pin",
+    "first": 109,
+    "last": 109,
+    "unit": "left-seat"
+  },
+  {
+    "id": "left-rear-post",
+    "first": 110,
+    "last": 110,
+    "unit": "left-seat"
+  },
+  {
+    "id": "left-front-post",
+    "first": 111,
+    "last": 111,
+    "unit": "left-seat"
+  },
+  {
+    "id": "left-shoulder",
+    "first": 112,
+    "last": 113,
+    "unit": "left-seat"
+  },
+  {
+    "id": "left-rear-knee",
+    "first": 114,
+    "last": 115,
+    "unit": "left-seat"
+  },
+  {
+    "id": "left-knees",
+    "first": 116,
+    "last": 117,
+    "unit": "left-seat"
+  },
+  {
+    "id": "left-curved",
+    "first": 118,
+    "last": 118,
+    "unit": "left-seat"
+  },
+  {
+    "id": "left-stop",
+    "first": 119,
+    "last": 119,
+    "unit": "left-seat"
+  },
+  {
+    "id": "left-back-pin",
+    "first": 120,
+    "last": 120,
+    "unit": "left-seat"
+  },
+  {
+    "id": "left-straight",
+    "first": 121,
+    "last": 121,
+    "unit": "left-seat"
+  },
+  {
+    "id": "left-roller-axles",
+    "first": 122,
+    "last": 123,
+    "unit": "left-seat"
+  },
+  {
+    "id": "left-sole",
+    "first": 124,
+    "last": 124,
+    "unit": "left-seat"
+  },
+  {
+    "id": "left-roller-collars",
+    "first": 125,
+    "last": 126,
+    "unit": "left-seat"
+  },
+  {
+    "id": "left-pulleys",
+    "first": 127,
+    "last": 128,
+    "unit": "left-seat"
+  },
+  {
+    "id": "left-roller-caps",
+    "first": 129,
+    "last": 130,
+    "unit": "left-seat"
+  },
+  {
+    "id": "left-stubs",
+    "first": 131,
+    "last": 132,
+    "unit": "left-seat"
+  },
+  {
+    "id": "left-bushes",
+    "first": 133,
+    "last": 134,
+    "unit": "left-seat"
+  },
+  {
+    "id": "left-gears",
+    "first": 135,
+    "last": 136,
+    "unit": "left-seat"
+  },
+  {
+    "id": "left-fit-motor",
+    "first": 137,
+    "last": 136
+  },
+  {
+    "id": "left-driver",
+    "first": 137,
+    "last": 137,
+    "unit": "left-seat"
+  },
+  {
+    "id": "left-front-pins",
+    "first": 138,
+    "last": 139,
+    "unit": "left-seat"
+  },
+  {
+    "id": "left-hump-pins",
+    "first": 140,
+    "last": 141,
+    "unit": "left-seat"
+  },
+  {
+    "id": "left-hump",
+    "first": 142,
+    "last": 142,
+    "unit": "left-seat"
+  },
+  {
+    "id": "left-crest-pins",
+    "first": 143,
+    "last": 144,
+    "unit": "left-seat"
+  },
+  {
+    "id": "left-crest",
+    "first": 145,
+    "last": 145,
+    "unit": "left-seat"
+  },
+  {
+    "id": "left-align",
+    "first": 146,
+    "last": 145
+  },
+  {
+    "id": "left-cranks",
+    "first": 146,
+    "last": 147,
+    "unit": "left-seat"
+  },
+  {
+    "id": "left-carrier",
+    "first": 148,
+    "last": 148,
+    "unit": "left-seat"
+  },
+  {
+    "id": "left-hip-pins",
+    "first": 149,
+    "last": 152,
+    "unit": "left-seat"
+  },
+  {
+    "id": "left-legs",
+    "first": 153,
+    "last": 154,
+    "unit": "left-seat"
+  },
+  {
+    "id": "left-shin-pins",
+    "first": 155,
+    "last": 158,
+    "unit": "left-seat"
+  },
+  {
+    "id": "left-shins",
+    "first": 159,
+    "last": 160,
+    "unit": "left-seat"
+  },
+  {
+    "id": "left-toe-pins",
+    "first": 161,
+    "last": 164,
+    "unit": "left-seat"
+  },
+  {
+    "id": "left-toes",
+    "first": 165,
+    "last": 166,
+    "unit": "left-seat"
+  },
+  {
+    "id": "left-shoes",
+    "first": 167,
+    "last": 166
+  },
+  {
+    "id": "left-seat",
+    "first": 167,
+    "last": 166,
+    "join": [
+      "left-seat"
+    ]
+  },
+  {
+    "id": "test",
+    "first": 167,
+    "last": 166
+  },
+  {
+    "id": "wire-b",
+    "first": 167,
+    "last": 166
+  },
+  {
+    "id": "wire-c",
+    "first": 167,
+    "last": 166
+  },
+  {
+    "id": "wire-4",
+    "first": 167,
+    "last": 166
+  },
+  {
+    "id": "ready",
+    "first": 167,
+    "last": 166
+  }
+]
