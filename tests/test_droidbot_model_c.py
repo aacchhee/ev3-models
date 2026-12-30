@@ -104,6 +104,20 @@ class ModelC(TestCase):
         for readings in ([100], [0, 100]):
             self.assertEqual(package([0] * 23 + [100, *readings])[-1], (6, 10, 24))
 
+    def test_duplicate_roles_in_studio_inhibit_start(self):
+        for old, new in [('LEFT_SOCKET = "D"', 'LEFT_SOCKET = "B"'),
+                         ('LEFT_SOCKET = "D"', 'LEFT_SOCKET = "C"'),
+                         ('LEFT_SOCKET = "D"', 'LEFT_SOCKET = "A"'),
+                         ('RIGHT_SOCKET = "A"', 'RIGHT_SOCKET = "B"'),
+                         ('RIGHT_SOCKET = "A"', 'RIGHT_SOCKET = "C"'),
+                         ('RIGHT_FLOOR = 3', 'RIGHT_FLOOR = 1')]:
+            with self.subTest(new=new):
+                program = from_python(SOURCE.replace(old, new), wrapper_module="studio")
+                Lesson(program).compile()
+                result = Machine(program, Box(), 1).run(10)
+                self.assertTrue(result["complete"])
+                self.assertFalse(any(event[1] == "move" for event in result["events"]))
+
     def test_rewiring(self):
         cls = robot_for(MODEL, left_tool="A", right_tool="D")
         events, _, _ = simulate(snippet(cls, ["r.try_sockets()"]))

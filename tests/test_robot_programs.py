@@ -144,6 +144,17 @@ class ScorpionProgramTests(TestCase):
         return self.program.simulate({'remote4': keys,
                                       'button0': self.armed + [[stop, CENTRE], [stop+.2, 0]]}, seconds=seconds)
 
+    def test_duplicate_outputs_in_studio_cannot_arm(self):
+        source = (ROOT / 'robots/spik3r/remote.py').read_text('utf8')
+        for before, after in [('LEGS = "B"', 'LEGS = "A"'), ('LEGS = "B"', 'LEGS = "D"'),
+                              ('TAIL = "D"', 'TAIL = "A"')]:
+            with self.subTest(after=after):
+                program = Lesson(from_python(source.replace(before, after), wrapper_module='studio'))
+                program.compile()
+                data = program.simulate({'remote4': [[0, 0], [.5, 1]], 'button0': self.armed}, seconds=2)
+                self.assertTrue(data['complete'])
+                self.assertFalse(any(e[1] in ('move', 'power') for e in data['events']))
+
     def test_requires_confirmation_then_a_fresh_request(self):
         self.assertTrue(self.program.compile().startswith(b'LEGO'))
         for keys, buttons in ((1, self.armed), ([[0, 0], [.5, 3]], [[0, 0]]),

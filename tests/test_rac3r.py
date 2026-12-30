@@ -109,12 +109,14 @@ class Remote(TestCase):
                 keys = [[0, 0]]
                 if offset:
                     for at in (.4, 1.4):
-                        keys.extend([[at, 2 if offset > 0 else 4], [at + .4, 0]])
+                        keys.extend([[at, 2 if offset > 0 else 4], [at + .4, 0],
+                                     [at + .65, 9], [at + .8, 0]])
                 ends = []
                 for n, key in enumerate((5, 1, 3, 5) * 3):
                     start = 3 + n * 5.5
                     ends.append(start + 4.2)
-                    keys.extend([[start, key], [ends[-1], 0]])
+                    keys.extend([[start, key], [ends[-1], 0],
+                                 [ends[-1] + .85, 9], [ends[-1] + 1.05, 0]])
                 truck = Truck(keys, stop=70, offset=offset)
                 self.run_truck(truck)
                 self.assertEqual(len(truck.legs), 12)
@@ -135,7 +137,7 @@ class Remote(TestCase):
                         self.assertLess(abs(side), 10)
 
     def test_release_during_steering_and_command_change(self):
-        truck = Truck([[0, 0], [.5, 1], [.7, 0], [2, 8], [3, 5], [5, 0]])
+        truck = Truck([[0, 0], [.5, 1], [.7, 0], [1.5, 9], [1.7, 0], [2, 8], [3, 5], [5, 0]])
         self.run_truck(truck)
         self.assertEqual(len(truck.legs), 1)
         end, left, right, angle, _, _ = truck.legs[0]
@@ -156,11 +158,20 @@ class Remote(TestCase):
         self.assertAlmostEqual(truck.legs[0][2], 980, delta=6)
         self.assertLess(truck.legs[0][0], 6)
 
+    def test_recovering_a_held_key_cannot_restart_even_after_the_limit(self):
+        for gap in (2, 6):
+            truck = Truck([[0, 0], [.5, 5], [gap, 0], [gap+.4, 5], [9, 0],
+                           [10, 9], [10.3, 0], [11, 5], [12, 0]])
+            self.run_truck(truck)
+            self.assertEqual(len(truck.legs), 2)
+            self.assertLessEqual(truck.legs[0][0], gap + .025)
+            self.assertAlmostEqual(truck.legs[1][0], 12, delta=.025)
+
     def test_trim_saturates_even_after_five_presses(self):
         for key, expected in ((2, -6), (4, 6)):
             keys = [[0, 0]]
             for n in range(5):
-                keys.extend([[n+1, key], [n+1.5, 0]])
+                keys.extend([[n+1, key], [n+1.4, 0], [n+1.65, 9], [n+1.8, 0]])
             truck = Truck(keys, stop=7)
             self.run_truck(truck)
             self.assertEqual(truck.legs, [])

@@ -56,11 +56,12 @@ def lesson(robot: ClassroomRobot):
         trim = 0
         previous = -1
         stable = 0
+        enabled = True
         ready = False
         driving = False
         last_read = 0
         target = 0
-        # A release is required before each new command, also after the limit.
+        # Zero may be signal loss. After a command use the beacon, then release.
         while robot.timer() < 90:
             key = robot.remote(EYES, 1)
             last_read = robot.timer()
@@ -77,9 +78,17 @@ def lesson(robot: ClassroomRobot):
                         position(trim - 12)
                     position(trim)
                     target = trim
-                    ready = True
-                    robot.led("green")
+                    ready = enabled
+                    if ready:
+                        robot.led("green")
+                    else:
+                        robot.led("red")
+                elif key == 9:
+                    enabled = True
+                    ready = False
+                    robot.led("orange")
                 elif ready:
+                    enabled = False
                     ready = False
                     robot.led("orange")
                     if key == 2 or key == 4:

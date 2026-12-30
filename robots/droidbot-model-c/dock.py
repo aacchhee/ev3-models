@@ -15,6 +15,16 @@ def lesson(robot: ClassroomRobot):
     # Set a tested, non-slip carton 5 cm ahead on a level floor (see PYTHON.md).
     # Leave the two red tool sockets empty.
     robot.wheels(LEFT_WHEEL, RIGHT_WHEEL)
+    if (LEFT_WHEEL == RIGHT_WHEEL or LEFT_SOCKET == RIGHT_SOCKET or
+            LEFT_SOCKET == LEFT_WHEEL or LEFT_SOCKET == RIGHT_WHEEL or
+            RIGHT_SOCKET == LEFT_WHEEL or RIGHT_SOCKET == RIGHT_WHEEL):
+        robot.write("Check motors", 1)
+        robot.stop("exit program")
+    if (LEFT_FLOOR == RIGHT_FLOOR or GYRO == BUMPER or
+            LEFT_FLOOR == GYRO or LEFT_FLOOR == BUMPER or
+            RIGHT_FLOOR == GYRO or RIGHT_FLOOR == BUMPER):
+        robot.write("Check sensors", 1)
+        robot.stop("exit program")
     robot.write("Press center", 1)
     ready = robot.pressed(BUMPER, "released")
     robot.wait_button("center", "pressed")

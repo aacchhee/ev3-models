@@ -10,6 +10,9 @@ def lesson(robot: ClassroomRobot):
 
     # Power off first. Empty launcher, cam pins level, red tip joint ABOVE the tail hub.
     # After checking both marks, press and release Right with the remote idle.
+    if LEGS == CLAWS or LEGS == TAIL or CLAWS == TAIL:
+        robot.write("Check motors", 1)
+        robot.stop("exit program")
     robot.led("orange")
     robot.write("Empty? Marks? Right", 1)
     robot.write("Centre: stop", 2)
