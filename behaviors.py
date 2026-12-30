@@ -232,6 +232,8 @@ class Droid(Tracks):
 
 
 class Dog(Tracks):
+    line_first = -1  # The colour sensor is behind the tracks of KRAZ3.
+
     @brick_method
     def wag_on_color(self, shade=5):
         if self.color() == shade:

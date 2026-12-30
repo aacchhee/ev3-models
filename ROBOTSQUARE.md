@@ -29,12 +29,22 @@ centered mechanisms. Motor release does not hold a suspended load.
 | Guide and designer | Profile and wiring | Offline exercise |
 |---|---|---|
 | [RAC3R / RAC3 TRUCK](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf) · Laurens Valk | `rac3r` · A steering, B+C rear, 4 IR | Keys 1 and 3 steer 10° in opposite directions then recenter after a short drive. Keys 5 and 8 request straight travel. |
-| [ROBODOZ3R](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf) · Mark Crosbie, Philippe “Philo” Hurbain | `robodoz3r` · C+B tracks, A blade, 1 touch, 4 IR | Set both red cranks upright. Key 9 requests a 15° blade excursion and return. By calculation 25° puts the blade on the floor. The program doesn’t use the touch sensor. Keys 5 and 8 move the tracks. By calculation key 5 drives backward, away from the blade, and key 8 forward. |
-| [BOBB3E](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf) · Kenneth R. Madsen | `bobb3e` · C+B tracks, A fork, 4 IR | Same lesson as the dozer with a 40° fork check. No lifting test. C is the right motor seen from the screen, as in the building guide. By calculation, a positive speed drives the brick end first, away from the forks, and C is then the left track. |
+| [ROBODOZ3R](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf) · Mark Crosbie, Philippe “Philo” Hurbain | `robodoz3r` · C+B tracks, A blade, 1 touch, 4 IR | Set both red cranks upright. Key 9 requests a 15° blade excursion and return. By calculation 25° puts the blade on the floor. The program doesn’t use the touch sensor. Key 5 drives forward, blade first, and key 8 backward. By calculation forward power is negative. |
+| [BOBB3E](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf) · Kenneth R. Madsen | `bobb3e` · B+C tracks, A fork, 4 IR | Same lesson as the dozer with a 40° fork check. No lifting test. The forks and the infrared sensor are the front. Seen from the screen, B is the left motor and C the right one, as in the building guide. A real build showed that forward power is negative. |
 | [DINOR3X](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf) · Lasse Lauesen | `dinor3x` · B+C legs, A jaw, 1 touch, 3 color, 4 IR | Color changes gait, the beacon opens the jaw and release closes it. Key 4 checks the leg switch. Set the leg index manually. |
 | [EV3D4](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf) · Vassilis Chryssanthakopoulos | `ev3d4` · C+B wheels, 4 IR, optional A head, 1 touch, 3 color | Drive from ten simulated channel-one codes. Beacon changes the LED. Head travel is a separate class command. |
 | [EV3MEG](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf) · Martijn Boogaarts | `ev3meg` · C+B wheels, 3 color, 4 IR | Follow a light boundary at target 45. Stop at proximity 25 or lower. The log includes the proposed turn even on the last, inhibited sample. |
-| [KRAZ3](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf) · Marc-André Bazergui | `kraz3` · C+B tracks, A wag, 1 touch, 3 color, 4 IR | Red or touch inhibits key 5 travel and key 9 wag. By calculation, a positive speed drives backward, away from the display and the infrared sensor. |
+| [KRAZ3](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf) · Marc-André Bazergui | `kraz3` · C+B tracks, A wag, 1 touch, 3 color, 4 IR | Red or touch inhibits key 5 travel and key 9 wag. Key 5 drives forward, toward the display side and the infrared sensor. By calculation forward power is negative. |
+
+On `robodoz3r`, `bobb3e` and `kraz3` a positive speed drives the end with the infrared
+sensor first in `go()`, `move()`, `drive_straight()`, `remote_step()` and the `drive_until`
+commands. Plain `drive()` and `motors()` keep the motors' own direction, so forward is
+negative there.
+
+The colour sensor of KRAZ3 is behind the tracks. `follow_line()` therefore drives display
+last, and `drive_until_color()` and `drive_until_dark()` stop when the back of the robot is
+over the line. The touch sensor of ROBODOZ3R is at the back as well. Nothing in front can
+press it, so press it by hand to end `drive_until_touch()`.
 
 For `rac3r`, `robodoz3r`, `bobb3e` and `kraz3`, use one remote code with
 `--keys`. Code 0 is idle. The [existing dinosaur and droid lessons](examples/robots.py)
