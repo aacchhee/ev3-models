@@ -48,9 +48,9 @@ def sugo_guide():
     rows = [[key, colour, m[:3, 3], m[:3, :3]] for key, colour, m in [motor, support, beam, axle]]
     sockets = {(m, h): np.asarray(ends) for m, h, _, _, ends in joints(lib, rows)}
     if not {(1, 0), (3, 0), (3, 2)}.issubset(sockets):
-        raise ValueError("Check motor support and the flag axle path through the beam into the hub")
+        raise ValueError("Check motor support and the direct flag drive through the bent beam")
     if not np.isclose(abs(beam[2][0, 3] - sockets[1, 0][:, 0].mean()), 80):
-        raise ValueError("The support pin belongs four studs from the long beam")
+        raise ValueError("Check the motor position against the flag arm")
     endpoints = lib.pin_axis(axle[0] + ".dat") @ axle[2][:3, :3].T + axle[2][:3, 3]
     if abs(endpoints[:, 0].min() - sockets[3, 0][:, 0].min()) > 1.5:
         raise ValueError("Check the insertion depth of the flag axle")
