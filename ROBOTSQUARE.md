@@ -41,6 +41,10 @@ sensor first in `go()`, `move()`, `drive_straight()`, `remote_step()` and the `d
 commands. Plain `drive()` and `motors()` keep the motors' own direction, so forward is
 negative there.
 
+In Brick Studio, choose the front ↑− in the wheels block, or write `robot.wheels("C", "B", "turned")` with
+the left motor first. Positive speed in Movement then drives the same end first. `"front": "minus"` in
+`profile.json` marks these robots.
+
 The colour sensor of KRAZ3 is behind the tracks. `follow_line()` therefore drives display
 last, and `drive_until_color()` and `drive_until_dark()` stop when the back of the robot is
 over the line. The touch sensor of ROBODOZ3R is at the back as well. Nothing in front can

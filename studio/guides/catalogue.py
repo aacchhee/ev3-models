@@ -127,6 +127,8 @@ def catalogue():
                     raise ValueError(f"Check named roles for {profile['id']}")
             if cls.chassis == "differential":
                 profile["drive"] = ["ABCD"[mask.bit_length()-1] for mask in cls()._ports]
+            if cls.ratio < 0:  # Minus on the drive motors goes forward. Brick Studio suggests that in its wheels block.
+                profile["front"] = "minus"
             if profile["id"] == "simple-sugo-standard":
                 # Show suggested sockets even when the base leaves them disconnected.
                 layout = PROFILES[profile["id"]].robot.wiring
