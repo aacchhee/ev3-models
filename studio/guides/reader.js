@@ -260,7 +260,7 @@ function pageDrawing(number){
   return button;
 }
 const frameUrl=(id,n)=>'illustrations/sequences/'+id+'-s'+n+'.png';
-function showFrame(index,n,step,overview,last){
+function showFrame(index,n,step,overview,last,{drawings,frameHint,summaryView}){
   const name='LXF '+(section==='flipper-sumo'?'2.':'')+n;
   const nested=n.includes('.');
   const join=sequences[section][index].includes(n+'.1');
@@ -268,13 +268,13 @@ function showFrame(index,n,step,overview,last){
   view.className='plate';
   const parts=trays[section][n];
   const hint=nested?t('moduleView'):join?t('fitModule'):'';
-  const label=el('frameHint');
+  const label=frameHint;
   label.hidden=false;
   label.textContent=[hint,parts?.includes('933c01_')?t('wiringAdvice'):t('added')].filter(Boolean).join(' ');
   // The group caption refers to the original step numbers. Keep it with
   // the stage picture, and keep final wiring advice visible on the last step.
-  step.parentElement.hidden=!last;
-  const summary=el('summaryView');
+  if (step.parentElement) step.parentElement.hidden=!last;
+  const summary=summaryView;
   summary.hidden=false;
   summary.textContent=t('summaryView');
   summary.onclick=()=>{
@@ -284,19 +284,19 @@ function showFrame(index,n,step,overview,last){
     setDetailZoom(false);
     el('largeDrawing').showModal();
   };
-  if(parts) el('drawings').append(drawing(partTray(parts),'parts',n,name));
+  if(parts) drawings.append(drawing(partTray(parts),'parts',n,name));
   const assembly=drawing(view,nested?'detail':'build',n,name);
   assembly.firstChild.textContent+=' · '+name;
-  el('drawings').append(assembly);
+  drawings.append(assembly);
 }
 // A variant with its own drawings can share its parent's original instructions.
 function sourceId() {
   return guides.has(section) ? section : selected.id;
 }
-function sourceLink(page,extraPages) {
+function sourceLink(page,extraPages,credits=el('attribution')) {
   const source=guides.get(sourceId());
-  const link=el('link');
-  const pages=el('sourcePages');
+  const link=credits.querySelector('#link');
+  const pages=credits.querySelector('#sourcePages');
   pages.replaceChildren();
   link.hidden=!source;
   if (!source) {
@@ -321,9 +321,8 @@ function sourceLink(page,extraPages) {
     }
   }
 }
-function companionPage(page,open) {
+function companionPage(page,open,button) {
   const available=page>0 && page<=pagesFor(section)?.length;
-  const button=el('seePage');
   // Unnumbered external sources already open from the credit below.
   if (!page && !available) {
     button.hidden=true;
@@ -491,9 +490,13 @@ function box(name,...content) {
   part.append(...content.filter(Boolean));
   return part;
 }
-function printCredits() {
+function printCredits(source) {
   const credits=el('attribution').cloneNode(true);
-  for (const extra of credits.querySelectorAll('#videoLink,#modelDirectory,[hidden]')) extra.remove();
+  if (source) sourceLink(Number(source.page),source.extraPages,credits);
+  // Keep the selected model's program directory. paper() prints its URL.
+  for (const extra of credits.querySelectorAll('#videoLink,[hidden]')) extra.remove();
+  const directory=credits.querySelector('#modelDirectory');
+  if (directory) directory.textContent=directory.textContent.trim();
   // Page numbers belong to the source named before them. Separators would be left alone on their lines.
   for (const link of credits.querySelectorAll('#sourcePages a')) link.replaceWith(link.textContent);
   for (const text of credits.querySelectorAll('#plateSource,#changes'))
@@ -501,17 +504,24 @@ function printCredits() {
   return box('printCredits',paper(credits));
 }
 function printSheet() {
-  el('printSheet')?.remove();
+  releasePages(el('printSheet'));
   const paging=!el('reader').hidden;
   const about=!el('about').hidden;
   if (el('detail').hidden || el('instructions').hidden || !paging && !about && el('workshop').hidden) return;
+  const sheet=printLeaf({about,paging});
+  sheet.id='printSheet';
+  document.body.append(sheet);
+}
+// The same sheet is used for a single step and for each page of a guide.
+function printLeaf({about,paging,position=el('stepNumber').selectedIndex,step,
+                    drawings=el('drawings'),frameHint=el('frameHint')}) {
   const module=el('module'), steps=el('stepNumber');
   // On the screen the mark of a guide stands beside its name. A printed step or page gets it in the head, the overview
   // with its facts. The warning of a guide that is not checked goes on both.
   const head=box('printHead',
     node('h1',el('title').textContent+(module.hidden ? '' : ' · '+module.selectedOptions[0].text)),
     !about && versionMark(version,true),
-    node('b',about ? t('about') : paging ? t('page')+' '+current+' / '+pagesFor(section).length : steps.selectedOptions[0].text));
+    node('b',about ? t('about') : paging ? t('page')+' '+current+' / '+pagesFor(section).length : steps.options[position].text));
   const warning=!el('unchecked').hidden && paper(el('unchecked'));
   if (warning) warning.className='warning';
   const figure=box('printFigure'), words=box('printWords');
@@ -535,7 +545,7 @@ function printSheet() {
   else if (paging) figure.append(box('printPicture',paper(el('picture'))));
   else {
     // Our drawing of the build, else the author's page, else a close-up. The parts box stands above it.
-    const views=[...el('drawings').querySelectorAll('.drawing,.sheetPreview')];
+    const views=[...drawings.querySelectorAll('.drawing,.sheetPreview')];
     const main=views.find(v=>['build','reference'].includes(v.dataset.kind)) ||
       views.find(v=>v.classList.contains('sheetPreview')) || views.find(v=>v.dataset.kind!=='parts');
     const close=views.filter(v=>v!==main && v.dataset.kind==='detail').map(v=>paper(v.lastElementChild));
@@ -544,26 +554,106 @@ function printSheet() {
     if (tray) figure.append(box('printParts',paper(tray.lastElementChild)));
     if (main) figure.append(box('printPicture',paper(main.lastElementChild)));
     if (close.length) figure.append(box('printDetails',...close));
-    const chapter=el('guideContent').querySelector('.course:not([hidden]) .chapter:not([hidden])');
-    const step=chapter.querySelector('p:not([hidden]) .step');
-    words.append(box('printText',...[chapter.querySelector('h2'),step,!el('frameHint').hidden && el('frameHint')]
+    const chapter=step?.chapter || el('guideContent').querySelector('.course:not([hidden]) .chapter:not([hidden])');
+    const caption=step?.caption || chapter.querySelector('p:not([hidden]) .step');
+    words.append(box('printText',...[chapter.querySelector('h2'),caption,!frameHint.hidden && frameHint]
       .map(part=>part && paper(part))));
   }
   // As on the screen, the ports come with the last building step, not with the batteries after it.
-  const last=paging ? current===pagesFor(section).length : !about && steps.selectedIndex===Number(steps.dataset.built)-1;
+  const last=paging ? current===pagesFor(section).length : !about && position===Number(steps.dataset.built)-1;
   if (last && !el('guideWiring').hidden)
     words.append(box('printPorts',node('h2',el('wiring').textContent),paper(el('ports'))));
-  const sheet=box('',head,!about && warning,box('printMain',figure,words),printCredits());
-  sheet.id='printSheet';
-  document.body.append(sheet);
+  return box('printLeaf',head,!about && warning,box('printMain',figure,words),printCredits(step?.caption.dataset));
 }
 let readAt=0;
+// Sheet 0 is the overview. The other entries follow the reader's actual
+// route, including substeps, module numbering and battery instructions.
+function openPrintOptions(render) {
+  const dialog=el('printOptions'), from=el('printFrom'), to=el('printTo');
+  const prepare=el('preparePrint'), status=el('printStatus');
+  const rows=[[0,t('about')],...Array.from(el('stepNumber').options,(option,i)=>[i+1,option.text])];
+  el('printTitle').textContent=el('printGuide').textContent.trim();
+  for (const id of ['printHelp','cancelPrint','preparePrint']) el(id).textContent=t(id);
+  for (const select of [from,to]) {
+    select.parentElement.querySelector('span').textContent=t(select.id);
+    options(select.id,rows,select===from ? 0 : rows.length-1);
+  }
+  function update() {
+    from.disabled=to.disabled=prepare.disabled=false;
+    if (from.selectedIndex>to.selectedIndex) {
+      if (this===to) from.selectedIndex=to.selectedIndex;
+      else to.selectedIndex=from.selectedIndex;
+    }
+    status.textContent=t('printCount').replace('#',to.selectedIndex-from.selectedIndex+1);
+  }
+  from.onchange=to.onchange=update;
+  update();
+  let cancelled=false;
+  el('cancelPrint').onclick=()=>dialog.close();
+  dialog.addEventListener('close',()=>{
+    cancelled=true;
+    if (!dialog.open) prepare.onclick=null;
+  },{once:true});
+  prepare.onclick=async()=>{
+    const first=from.selectedIndex, end=to.selectedIndex+1;
+    from.disabled=to.disabled=prepare.disabled=true;
+    const pages=box('printBook');
+    pages.id='printSheet';
+    try {
+      // Bound concurrent picture loads and give Cancel a turn between batches.
+      for (let i=first;i<end;i+=6) {
+        status.textContent=t('printPreparing')+' · '+(i-first)+' / '+(end-first);
+        await new Promise(resolve=>setTimeout(resolve,0));
+        if (cancelled || !dialog.open) return;
+        const batch=[];
+        for (let j=i;j<Math.min(i+6,end);j++) {
+          const leaf=render(j-1);
+          pages.append(leaf);
+          if (leaf.querySelector('.missing')) throw new Error('Missing drawing');
+          for (const img of leaf.querySelectorAll('img')) {
+            img.loading='eager';
+            batch.push(img);
+          }
+        }
+        let timeout;
+        try {
+          await Promise.race([Promise.all(batch.map(img=>img.decode())),new Promise((_,fail)=>{timeout=setTimeout(fail,30000);})]);
+        } finally {
+          clearTimeout(timeout);
+        }
+      }
+      if (cancelled || !dialog.open) return;
+      releasePages(el('printSheet'));
+      document.body.append(pages);
+      dialog.close();
+      window.print();
+    } catch {
+      pages.remove();
+      if (!cancelled && dialog.open) {
+        update();
+        status.textContent=t('printMissing');
+      }
+    } finally {
+      if (!pages.isConnected) releasePages(pages);
+    }
+  };
+  dialog.showModal();
+}
+function releasePages(pages) {
+  if (pages?.classList.contains('printBook')) {
+    for (const img of pages.querySelectorAll('.printFigure img')) {
+      if (img.src.startsWith('blob:') && img.src!==el('portrait').querySelector('img')?.src)
+        URL.revokeObjectURL(img.src);
+    }
+  }
+  pages?.remove();
+}
 window.addEventListener('beforeprint',()=>{
   readAt=scrollY;
-  printSheet();
+  if (!el('printSheet')?.classList.contains('printBook')) printSheet();
 });
 window.addEventListener('afterprint',()=>{
-  el('printSheet')?.remove();
+  releasePages(el('printSheet'));
   scrollTo(0,readAt);
 });
 // The button prints the guide alone, without the site around its frame. It waits for the pictures on the sheet
@@ -685,6 +775,7 @@ function showCredits(course) {
 }
 function showCourse() {
   const course = courses.get(section);
+  if (el('printOptions').open) el('printOptions').close();
   downloadControl();
   el('workshop').hidden = !course;
   el('toSteps').hidden = !course;
@@ -792,7 +883,7 @@ function showCourse() {
     el('about').hidden=true;
     el('workshop').hidden=false;
     start.removeAttribute('aria-current');
-    const {step,index,frame}=route[position];
+    const {step}=route[position];
     for (const span of step.querySelectorAll('span[lang]')) span.hidden=span.lang!==root.lang;
     numberLines(step);
     progress.set(section,position);
@@ -826,79 +917,8 @@ function showCourse() {
       el('reader').scrollIntoView();
       el('toSteps').focus({preventScroll:true});
     };
-    const plate=step.dataset.plate;
-    // A battery step usually has no page in the original.
-    el('seePage').hidden=!!plate || position>=built && !page;
-    if (supplements[section]?.own) {
-      el('seePage').hidden=true;
-      // The last drawing in each Core Set sequence is a check of the finished assembly.
-      el('frameHint').hidden=info.boxed && position===built-1 || step.dataset.hint==='';
-      el('frameHint').textContent=t(step.dataset.hint || 'added');
-      el('drawings').append(...ownAssembly(index+1,Number(step.dataset.step)));
-    } else if(plate) {
-      if (page>0 && page<=pagesFor(section)?.length) {
-        // Our drawing explains the author's page. It never takes its place.
-        el('seePage').hidden=false;
-        const [thumb]=companionPage(page,openPage);
-        thumb.classList.add('drawing');
-        thumb.prepend(node('b',t('original')+' · '+page));
-        el('drawings').append(thumb);
-      }
-      if (step.dataset.tray) el('drawings').append(drawing(partTray(step.dataset.tray,'own/parts','.webp'),'parts',index+1));
-      const view=art('illustrations/assemblies/'+plate+'.png',step.querySelector(':scope>span[lang]:not([hidden])').textContent);
-      view.className='plate';
-      // The hint says from which side the robot is seen and what the full colours mean. Empty: a cable is led on a loose part.
-      // Where the steps list their parts, one without a list adds none. Neither does a step that changes the batteries.
-      const bare=position>=built || !step.dataset.tray && course.querySelector('[data-tray]');
-      const hint=(step.dataset.hint ?? 'added').split(' ').filter(key=>key!=='added' || !bare).join(' ');
-      el('frameHint').hidden=!hint;
-      if (hint) el('frameHint').textContent=hint.split(' ').map(t).join(' ');
-      if (hint.split(' ').includes('benchGuide')) {
-        const link=node('a',t('benchGuide'));
-        link.href=el('modelDirectory').href.replace('/tree/','/blob/')+'/START.md';
-        link.target='_blank';
-        link.rel='noopener';
-        el('frameHint').textContent=hint.split(' ').filter(key=>key!=='benchGuide').map(t).join(' ');
-        el('frameHint').append(link);
-      }
-      el('drawings').append(drawing(view,'build',index+1));
-    } else if (pieces[section]) {
-      // Changing the batteries is ours, so it has no page in the author's manual.
-      el('seePage').hidden=!page;
-      el('seePage').textContent=t('fullPage')+' '+page;
-      el('seePage').onclick=openPage;
-      // Steps that build a module on the table say so above the drawing.
-      const hint=step.dataset.hint;
-      el('frameHint').hidden=!hint;
-      if (hint) el('frameHint').textContent=hint.split(' ').map(t).join(' ');
-      el('drawings').append(...assembly(step));
-    } else if (models[section]) {
-      const suffix=models[section][3]?.[index]||'';
-      const view=art('illustrations/cad/'+section+suffix+'.png',el('title').textContent);
-      view.className='plate';
-      if(frame) showFrame(index,frame,step,view,position===route.length-1);
-      else el('drawings').append(drawing(view,models[section][3]?'build':'reference',index+1));
-      el('seePage').textContent=t('original');
-      el('seePage').onclick=openPage;
-    } else if(pageViews[section]?.[page]){
-      el('drawings').append(pageDrawing(page));
-      const [thumb]=companionPage(page,openPage);
-      thumb.classList.add('drawing');
-      thumb.prepend(node('b',t('original')+' · '+page));
-      el('drawings').append(thumb);
-    } else {
-      // A counted tray can accompany an unaltered page of the original manual.
-      const [thumb]=companionPage(page,openPage);
-      // In a guide that also has drawings of ours, the page has a line above it as they do, so it stands in the same place.
-      const mixed=Object.keys(pageViews[section]||{}).length>0;
-      if (thumb && (course.querySelector('[data-plate]') || mixed)) {
-        thumb.classList.add('drawing');
-        thumb.classList.toggle('paged',mixed);
-        thumb.prepend(node('b',t('original')+' · '+page));
-      }
-      el('drawings').append(...thumb ? [thumb] : []);
-      if (step.dataset.tray) el('drawings').append(drawing(partTray(step.dataset.tray,'own/parts','.webp'),'parts',index+1));
-    }
+    drawStep(position,step,openPage,{drawings:el('drawings'),frameHint:el('frameHint'),
+      summaryView:el('summaryView'),seePage:el('seePage')});
     el('toSteps').onclick=()=>{
       let start=steps.findIndex(s=>Number(s.dataset.page)===current);
       if (start<0) {
@@ -935,6 +955,100 @@ function showCourse() {
     if (coming) picture.addEventListener('load',()=>{ if (picture.isConnected) el('workshop').style.minHeight=''; },{once:true});
     if (focus || reading) el('place').scrollIntoView();
   }
+  // Draw into detached elements for printing. Never page through the live
+  // reader, change its zoom or overwrite a builder's place to prepare a book.
+  function drawStep(position,step,openPage,target) {
+    const {index,frame}=route[position], page=Number(step.dataset.page);
+    const {drawings,frameHint,seePage}=target;
+    const plate=step.dataset.plate;
+    // A battery step usually has no page in the original.
+    seePage.hidden=!!plate || position>=built && !page;
+    if (supplements[section]?.own) {
+      seePage.hidden=true;
+      // The last drawing in each Core Set sequence is a check of the finished assembly.
+      frameHint.hidden=info.boxed && position===built-1 || step.dataset.hint==='';
+      frameHint.textContent=t(step.dataset.hint || 'added');
+      drawings.append(...ownAssembly(index+1,Number(step.dataset.step)));
+    } else if(plate) {
+      if (openPage && page>0 && page<=pagesFor(section)?.length) {
+        // Our drawing explains the author's page. It never takes its place.
+        seePage.hidden=false;
+        const [thumb]=companionPage(page,openPage,seePage);
+        thumb.classList.add('drawing');
+        thumb.prepend(node('b',t('original')+' · '+page));
+        drawings.append(thumb);
+      }
+      if (step.dataset.tray) drawings.append(drawing(partTray(step.dataset.tray,'own/parts','.webp'),'parts',index+1));
+      const view=art('illustrations/assemblies/'+plate+'.png',step.querySelector(':scope>span[lang]:not([hidden])').textContent);
+      view.className='plate';
+      // The hint says from which side the robot is seen and what the full colours mean. Empty: a cable is led on a loose part.
+      // Where the steps list their parts, one without a list adds none. Neither does a step that changes the batteries.
+      const bare=position>=built || !step.dataset.tray && course.querySelector('[data-tray]');
+      const hint=(step.dataset.hint ?? 'added').split(' ').filter(key=>key!=='added' || !bare).join(' ');
+      frameHint.hidden=!hint;
+      if (hint) frameHint.textContent=hint.split(' ').map(t).join(' ');
+      if (hint.split(' ').includes('benchGuide')) {
+        const link=node('a',t('benchGuide'));
+        link.href=el('modelDirectory').href.replace('/tree/','/blob/')+'/START.md';
+        link.target='_blank';
+        link.rel='noopener';
+        frameHint.textContent=hint.split(' ').filter(key=>key!=='benchGuide').map(t).join(' ');
+        frameHint.append(link);
+      }
+      drawings.append(drawing(view,'build',index+1));
+    } else if (pieces[section]) {
+      // Changing the batteries is ours, so it has no page in the author's manual.
+      seePage.hidden=!page;
+      seePage.textContent=t('fullPage')+' '+page;
+      seePage.onclick=openPage;
+      // Steps that build a module on the table say so above the drawing.
+      const hint=step.dataset.hint;
+      frameHint.hidden=!hint;
+      if (hint) frameHint.textContent=hint.split(' ').map(t).join(' ');
+      drawings.append(...assembly(step));
+    } else if (models[section]) {
+      const suffix=models[section][3]?.[index]||'';
+      const view=art('illustrations/cad/'+section+suffix+'.png',el('title').textContent);
+      view.className='plate';
+      if(frame) showFrame(index,frame,step,view,position===route.length-1,target);
+      else drawings.append(drawing(view,models[section][3]?'build':'reference',index+1));
+      seePage.textContent=t('original');
+      seePage.onclick=openPage;
+    } else if(pageViews[section]?.[page]){
+      drawings.append(pageDrawing(page));
+      if (openPage) {
+        const [thumb]=companionPage(page,openPage,seePage);
+        thumb.classList.add('drawing');
+        thumb.prepend(node('b',t('original')+' · '+page));
+        drawings.append(thumb);
+      }
+    } else {
+      // A counted tray can accompany an unaltered page of the original manual.
+      const [thumb]=companionPage(page,openPage,seePage);
+      // In a guide that also has drawings of ours, the page has a line above it as they do, so it stands in the same place.
+      const mixed=Object.keys(pageViews[section]||{}).length>0;
+      if (thumb && (course.querySelector('[data-plate]') || mixed)) {
+        thumb.classList.add('drawing');
+        thumb.classList.toggle('paged',mixed);
+        thumb.prepend(node('b',t('original')+' · '+page));
+      }
+      drawings.append(...thumb ? [thumb] : []);
+      if (step.dataset.tray) drawings.append(drawing(partTray(step.dataset.tray,'own/parts','.webp'),'parts',index+1));
+    }
+  }
+  const print=el('printGuide');
+  print.hidden=args.has('native') || (self.origin==='null' && parent!==self);
+  print.querySelector('span').textContent=t(onlyNotes() ? 'printNotes' : 'printGuide');
+  print.onclick=()=>openPrintOptions(position=>{
+    if (position<0) return printLeaf({about:true});
+    const original=route[position].step, caption=original.cloneNode(true);
+    for (const span of caption.querySelectorAll('span[lang]')) span.hidden=span.lang!==root.lang;
+    numberLines(caption);
+    const target={drawings:node('div',''),frameHint:node('p',''),summaryView:node('button',''),seePage:node('button','')};
+    target.frameHint.hidden=true;
+    drawStep(position,caption,null,target);
+    return printLeaf({...target,position,step:{chapter:original.closest('.chapter'),caption}});
+  });
   about(built);
   if (introducing) introduce();
   else choose(progress.get(section)||0);
@@ -1739,6 +1853,7 @@ storedPack().then(async file=>{
   }
 }).catch(()=>{});
 document.addEventListener('keydown',event=>{
+  if (el('printOptions').open) return;
   // The keyboard shortcut prints the guide's own frame too.
   if ((event.ctrlKey || event.metaKey) && !event.altKey && !event.shiftKey && event.code==='KeyP') {
     event.preventDefault();

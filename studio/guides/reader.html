@@ -87,6 +87,11 @@
     <div id="aboutText">
       <p id="summary"></p>
       <p id="facts"></p>
+      <button id="printGuide" type="button" aria-haspopup="dialog" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+          <path d="M6 9V3h12v6M6 17H3V9h18v8h-3M6 14h12v7H6zM16 11.5h2"/>
+        </svg><span></span>
+      </button>
       <p id="unchecked" hidden></p>
       <p id="shortNotes" hidden></p>
       <section id="abilities" hidden aria-labelledby="abilitiesTitle"><h2 id="abilitiesTitle"></h2><ul id="features"></ul></section>
@@ -94,6 +99,16 @@
     </div>
     <div class="stepBar"><a id="originalGuide" target="_blank" rel="noopener noreferrer" hidden></a><button id="startBuild"></button></div>
   </section>
+  <dialog id="printOptions" aria-labelledby="printTitle" aria-describedby="printHelp">
+    <h2 id="printTitle"></h2>
+    <p id="printHelp"></p>
+    <div class="printRange">
+      <label><span></span><select id="printFrom"></select></label>
+      <label><span></span><select id="printTo"></select></label>
+    </div>
+    <p id="printStatus" role="status"></p>
+    <div class="bar"><button id="cancelPrint" type="button"></button><button id="preparePrint" type="button"></button></div>
+  </dialog>
   <section id="workshop" hidden>
     <div id="guideContent"><!--QUARTO--></div>
     <p id="frameHint" hidden></p>
