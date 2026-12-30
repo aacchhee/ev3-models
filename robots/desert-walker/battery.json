@@ -1,0 +1,30 @@
+{
+  "power": [
+    "Charge below ports 1–4. To change the rechargeable battery or six backup AA cells, take off the left side as one piece, then the EV3.",
+    "Lad under portene 1–4. For å bytte det oppladbare batteriet eller seks AA-batterier tar du av venstre side i ett stykke, så EV3.",
+    "Заряжайте под портами 1–4. Для замены аккумулятора или шести батареек AA снимите левый бок целиком, затем EV3.",
+    "Lade unter den Anschlüssen 1–4. Nimm zum Wechseln des Akkus oder der sechs AA-Batterien erst die linke Seite als Ganzes ab, dann den EV3."
+  ],
+  "steps": [
+    {
+      "id": "lift-side",
+      "text": [
+        "Switch off and unplug all cables at the EV3. Support the head and EV3.\nHold both frames near the axle. Pull the whole left side straight out to the left, keeping the legs on.",
+        "Slå av og trekk ut alle kablene ved EV3. Støtt hodet og EV3.\nHold begge rammene nær akselen. Trekk hele venstre side rett ut mot venstre med beina på.",
+        "Выключите EV3 и отсоедините от него все кабели. Подоприте голову и EV3.\nДержите обе рамы у оси. Вытяните весь левый бок прямо влево вместе с ногами.",
+        "Schalte aus und ziehe alle Kabel am EV3 ab. Stütze Kopf und EV3.\nHalte beide Rahmen nahe der Achse. Ziehe die ganze linke Seite samt Beinen gerade nach links ab."
+      ],
+      "image": "guide/111.webp"
+    },
+    {
+      "id": "lift-brick",
+      "text": [
+        "Pull the EV3 left off four pins. Change the battery and refit it as in step 63.\nReturn left pins high and forward, right low and back. Repeat steps 105–109.",
+        "Trekk EV3 mot venstre av fire pinner. Bytt batteriet og fest EV3 som i trinn 63.\nSett venstre pinner oppe foran og høyre nede bak igjen. Gjenta trinn 105–109.",
+        "Снимите EV3 влево с четырёх штифтов. Замените батарею и установите EV3 по шагу 63.\nВерните левые штифты вверх и вперёд, правые вниз и назад. Повторите шаги 105–109.",
+        "Ziehe den EV3 nach links von vier Stiften. Wechsle den Akku und setze den EV3 wie in Schritt 63 ein.\nStelle links die Stifte oben vorn und rechts unten hinten ein. Wiederhole Schritte 105–109."
+      ],
+      "image": "guide/112.webp"
+    }
+  ]
+}
