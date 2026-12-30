@@ -46,7 +46,7 @@ class Leads(cables.Leads):
 
 
 def wiring(library, plan):
-    table = {name: dict(device=key, cm=35 if name == '4' else 25, brick=plan['brick'], ways=[])
+    table = {name: dict(device=key, cm=35 if name in ('1', '4') else 25, brick=plan['brick'], ways=[])
              for name, key in plan['devices'].items()}
     poses = {}
     for n, step in enumerate(plan['steps'], 1):

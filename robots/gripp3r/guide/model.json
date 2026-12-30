@@ -1,10 +1,10 @@
 {
  "designer": "LEGO",
  "credit": [
-  "LEGO · Redrawn by Brick Studio. For the rechargeable battery, both rear hinge pins sit one hole nearer the battery. The red wrist sockets sit 4 mm from their bushes. The shoulder blocks are turned over. The chest teeth and shoulder covers turn clear of the side panels. The rim sits behind the crest beam. Parts from LDraw.org, CC BY 2.0 and 4.0.",
-  "LEGO · Tegnet på nytt av Brick Studio. For å gi plass til det oppladbare batteriet sitter begge bakre hengselpinner ett hull nærmere batteriet. De røde håndleddsfestene sitter 4 mm fra bøssingene. Skulderklossene er snudd. Tennene på brystet og skulderdekslene er dreid for å gi plass til sidepanelene. Felgen sitter bak bjelken på hjelmen. Deler fra LDraw.org, CC BY 2.0 og 4.0.",
-  "LEGO · Новые рисунки Brick Studio. Чтобы поместился аккумулятор, оба штифта заднего шарнира сдвинуты на одно отверстие ближе к нему. Между красными соединителями запястий и втулками оставлено 4 мм. Плечевые блоки перевёрнуты. Зубья нагрудника и накладки на плечах повёрнуты, чтобы не задеть боковые панели. Обод за балкой гребня. Детали LDraw.org, CC BY 2.0 и 4.0.",
-  "LEGO · Neu gezeichnet von Brick Studio. Für den Akku sitzen beide hinteren Scharnierstifte ein Loch näher am Akku. Zwischen den roten Handgelenkverbindern und den Buchsen bleiben 4 mm Platz. Die Schulterblöcke sind umgedreht. Die Zähne am Bruststück und die Schulterabdeckungen sind von den Seitenteilen weggedreht. Die Felge sitzt hinter dem Balken am Kamm. Teile von LDraw.org, CC BY 2.0 und 4.0."
+  "LEGO · Redrawn by Brick Studio. For the rechargeable battery, both rear hinge pins sit one hole nearer the battery. The red wrist sockets sit 4 mm from their bushes. The shoulder blocks are turned over. The chest teeth and shoulder covers turn clear of the side panels. The rim sits behind the crest beam. Parts from LDraw.org, CC BY 2.0 and 4.0. The touch sensor sits on the front crossbeam with a 35 cm lead to port 1.",
+  "LEGO · Tegnet på nytt av Brick Studio. For å gi plass til det oppladbare batteriet sitter begge bakre hengselpinner ett hull nærmere batteriet. De røde håndleddsfestene sitter 4 mm fra bøssingene. Skulderklossene er snudd. Tennene på brystet og skulderdekslene er dreid for å gi plass til sidepanelene. Felgen sitter bak bjelken på hjelmen. Deler fra LDraw.org, CC BY 2.0 og 4.0. Trykksensoren sitter på den fremre tverrbjelken med en 35 cm kabel til port 1.",
+  "LEGO · Новые рисунки Brick Studio. Чтобы поместился аккумулятор, оба штифта заднего шарнира сдвинуты на одно отверстие ближе к нему. Между красными соединителями запястий и втулками оставлено 4 мм. Плечевые блоки перевёрнуты. Зубья нагрудника и накладки на плечах повёрнуты, чтобы не задеть боковые панели. Обод за балкой гребня. Детали LDraw.org, CC BY 2.0 и 4.0. Датчик касания установлен на передней поперечине и подключён к порту 1 кабелем 35 см.",
+  "LEGO · Neu gezeichnet von Brick Studio. Für den Akku sitzen beide hinteren Scharnierstifte ein Loch näher am Akku. Zwischen den roten Handgelenkverbindern und den Buchsen bleiben 4 mm Platz. Die Schulterblöcke sind umgedreht. Die Zähne am Bruststück und die Schulterabdeckungen sind von den Seitenteilen weggedreht. Die Felge sitzt hinter dem Balken am Kamm. Teile von LDraw.org, CC BY 2.0 und 4.0. Der Berührungssensor sitzt am vorderen Querbalken mit einem 35 cm langen Kabel zu Anschluss 1."
  ],
  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
  "extra": [
@@ -850,10 +850,10 @@
   },
   {
    "text": [
-    "Press the beam onto the pins.\nTwo holes extend past the bend.",
-    "Trykk bjelken på pinnene.\nTo hull stikker ut forbi vinkelen.",
-    "Надень балку на штифты.\nДва отверстия выступают за уголок.",
-    "Drücke den Balken auf die Stifte.\nZwei Löcher stehen über."
+    "Press the beam onto the pins.\nLeave two holes beyond the tip of the short leg.",
+    "Trykk bjelken på pinnene.\nLa to hull stikke ut forbi enden av den korte armen.",
+    "Надень балку на штифты.\nДва отверстия должны выступать за конец короткого плеча.",
+    "Drücke den Balken auf die Stifte.\nLass zwei Löcher über das Ende des kurzen Schenkels hinausragen."
    ],
    "parts": "32316-0:1",
    "page": 29
@@ -1065,10 +1065,10 @@
   },
   {
    "text": [
-    "Press the beam onto the pins.\nTwo holes extend past the bend.",
-    "Trykk bjelken på pinnene.\nTo hull stikker ut forbi vinkelen.",
-    "Надень балку на штифты.\nДва отверстия выступают за уголок.",
-    "Drücke den Balken auf die Stifte.\nZwei Löcher stehen über."
+    "Press the beam onto the pins.\nLeave two holes beyond the tip of the short leg.",
+    "Trykk bjelken på pinnene.\nLa to hull stikke ut forbi enden av den korte armen.",
+    "Надень балку на штифты.\nДва отверстия должны выступать за конец короткого плеча.",
+    "Drücke den Balken auf die Stifte.\nLass zwei Löcher über das Ende des kurzen Schenkels hinausragen."
    ],
    "parts": "32316-0:1",
    "page": 36
@@ -1567,12 +1567,104 @@
   },
   {
    "text": [
-    "Fit a charged rechargeable battery or six AA cells.\nLower the EV3 between the hinges with A to D at the top.",
-    "Sett i et oppladet batteri eller seks AA-batterier.\nSenk EV3 mellom hengslene med A til D øverst.",
-    "Установи заряженный аккумулятор или шесть батареек AA.\nОпусти EV3 между шарнирами портами A–D вверх.",
-    "Setze einen geladenen Akku oder sechs AA-Batterien ein.\nSenke den EV3 mit A bis D oben zwischen die Scharniere."
+    "Leave the end hole free.\nInsert the blue pins long ends first and centre them in the next holes.",
+    "La endehullet stå tomt.\nFør de lange endene av de blå pinnene inn i de neste hullene og sentrer pinnene.",
+    "Оставь крайнее отверстие пустым.\nВставь синие штифты длинными концами в следующие отверстия и выровняй их по центру.",
+    "Lass das Endloch frei.\nStecke die langen Enden der blauen Stifte in die nächsten Löcher und richte die Stifte mittig aus."
+   ],
+   "parts": "32009-0:1 6558-1:2",
+   "page": 83
+  },
+  {
+   "text": [
+    "Slide the long panels onto both pins.\nKeep the wide ends beside the bend.",
+    "Skyv de lange panelene på begge pinnene.\nDe brede endene skal vende mot vinkelen.",
+    "Надень длинные панели на оба штифта.\nНаправь широкие концы к сгибу.",
+    "Schiebe die langen Verkleidungen auf beide Stifte.\nDie breiten Enden zeigen zum Knick."
+   ],
+   "parts": "64393-15:1 64681-15:1",
+   "detail": 1,
+   "page": 83
+  },
+  {
+   "text": [
+    "Push the black pins into the two outer holes on the back.",
+    "Skyv de svarte pinnene i de to ytterste hullene på baksiden.",
+    "Вставь чёрные штифты в два крайних отверстия сзади.",
+    "Stecke die schwarzen Stifte hinten in die beiden äußeren Löcher."
+   ],
+   "parts": "2780-0:2",
+   "page": 84
+  },
+  {
+   "text": [
+    "Fit the round ends into the two holes nearest the black beam.",
+    "Sett de runde endene i de to hullene nærmest den svarte bjelken.",
+    "Вставь круглые концы в два отверстия у чёрной балки.",
+    "Stecke die runden Enden in die beiden Löcher am schwarzen Balken."
+   ],
+   "parts": "43093-1:2",
+   "page": 84
+  },
+  {
+   "text": [
+    "Press the teeth onto the blue pins.\nTurn both points out and slightly towards the wide ends so the panels can pass.",
+    "Trykk tennene på de blå pinnene.\nDrei spissene ut og litt mot de brede endene for å gi panelene plass.",
+    "Надень зубья на синие штифты.\nЧтобы панели прошли, поверни кончики наружу и немного к широким концам.",
+    "Drücke die Zähne auf die blauen Stifte.\nDrehe die Spitzen nach außen und leicht zu den breiten Enden, damit die Verkleidungen vorbeipassen."
+   ],
+   "parts": "41669-4:2",
+   "page": 84
+  },
+  {
+   "text": [
+    "Put the two short axles through the outer holes of one cam.\nKeep the ends flush on one side.",
+    "Skyv de korte akslingene gjennom de ytterste hullene i en kam.\nLa endene flukte på én side.",
+    "Продень короткие оси в крайние отверстия кулачка.\nС одной стороны концы заподлицо.",
+    "Schiebe die kurzen Achsen durch die äußeren Löcher der Nocke.\nDie Enden schließen auf einer Seite bündig ab."
+   ],
+   "parts": "6575-0:1 32062-4:2",
+   "page": 85
+  },
+  {
+   "text": [
+    "Push both axles through the short end of the bent beam.",
+    "Skyv begge akslingene gjennom den korte enden av vinkelbjelken.",
+    "Вставь обе оси в короткий конец изогнутой балки.",
+    "Schiebe beide Achsen durchs kurze Ende des Winkelbalkens."
+   ],
+   "parts": "",
+   "page": 85
+  },
+  {
+   "text": [
+    "Press the second cam onto both axles.\nAdd the decorations if you like.",
+    "Trykk den andre kammen på begge akslingene.\nPynt om du vil.",
+    "Надень второй кулачок на обе оси.\nМожешь приклеить наклейку.",
+    "Setze die zweite Nocke auf beide Achsen.\nVerziere die Teile, wenn du magst."
+   ],
+   "parts": "6575-0:1",
+   "page": 85
+  },
+  {
+   "text": [
+    "With the EV3 off, fit the rechargeable pack or six AA cells.\nFit both black pins in the outer holes underneath, near ports A and D.",
+    "Slå av EV3 og sett inn det oppladbare batteriet eller seks AA-batterier.\nSett de svarte pinnene i de ytterste hullene på undersiden ved port A og D.",
+    "Выключи EV3 и установи аккумулятор или шесть батареек AA.\nВставь чёрные штифты в крайние отверстия снизу у портов A и D.",
+    "Schalte den EV3 aus und setze den Akku oder sechs AA-Batterien ein.\nStecke die schwarzen Stifte unten bei A und D in die beiden äußeren Löcher."
    ],
    "parts": "95646-15:1",
+   "detail": 1,
+   "page": 86
+  },
+  {
+   "text": [
+    "Lower the EV3 and chest together between the hinges. Keep ports A to D at the top.\nHold them until the two red pins go in next.",
+    "Senk EV3 og brystet sammen mellom hengslene med portene A til D øverst.\nHold delene til begge røde pinner er på plass i neste trinn.",
+    "Опусти EV3 вместе с нагрудником между шарнирами портами A–D вверх.\nПридерживай детали до установки двух красных штифтов на следующем шаге.",
+    "Senke den EV3 mit der Brustplatte zwischen die Scharniere. Die Anschlüsse A bis D zeigen nach oben.\nHalte beides fest, bis im nächsten Schritt die beiden roten Stifte sitzen."
+   ],
+   "parts": "",
    "detail": 1,
    "page": 51
   },
@@ -2548,98 +2640,6 @@
   },
   {
    "text": [
-    "Leave the end hole free.\nInsert the blue pins long ends first and centre them in the next holes.",
-    "La endehullet stå tomt.\nFør de lange endene av de blå pinnene inn i de neste hullene og sentrer pinnene.",
-    "Оставь крайнее отверстие пустым.\nВставь синие штифты длинными концами в следующие отверстия и выровняй их по центру.",
-    "Lass das Endloch frei.\nStecke die langen Enden der blauen Stifte in die nächsten Löcher und richte die Stifte mittig aus."
-   ],
-   "parts": "32009-0:1 6558-1:2",
-   "page": 83
-  },
-  {
-   "text": [
-    "Slide the long panels onto both pins.\nKeep the wide ends beside the bend.",
-    "Skyv de lange panelene på begge pinnene.\nDe brede endene skal vende mot vinkelen.",
-    "Надень длинные панели на оба штифта.\nНаправь широкие концы к сгибу.",
-    "Schiebe die langen Verkleidungen auf beide Stifte.\nDie breiten Enden zeigen zum Knick."
-   ],
-   "parts": "64393-15:1 64681-15:1",
-   "detail": 1,
-   "page": 83
-  },
-  {
-   "text": [
-    "Push the black pins into the two outer holes on the back.",
-    "Skyv de svarte pinnene i de to ytterste hullene på baksiden.",
-    "Вставь чёрные штифты в два крайних отверстия сзади.",
-    "Stecke die schwarzen Stifte hinten in die beiden äußeren Löcher."
-   ],
-   "parts": "2780-0:2",
-   "page": 84
-  },
-  {
-   "text": [
-    "Fit the round ends into the two holes nearest the black beam.",
-    "Sett de runde endene i de to hullene nærmest den svarte bjelken.",
-    "Вставь круглые концы в два отверстия у чёрной балки.",
-    "Stecke die runden Enden in die beiden Löcher am schwarzen Balken."
-   ],
-   "parts": "43093-1:2",
-   "page": 84
-  },
-  {
-   "text": [
-    "Press the teeth onto the blue pins.\nTurn both points out and slightly towards the wide ends so the panels can pass.",
-    "Trykk tennene på de blå pinnene.\nDrei spissene ut og litt mot de brede endene for å gi panelene plass.",
-    "Надень зубья на синие штифты.\nЧтобы панели прошли, поверни кончики наружу и немного к широким концам.",
-    "Drücke die Zähne auf die blauen Stifte.\nDrehe die Spitzen nach außen und leicht zu den breiten Enden, damit die Verkleidungen vorbeipassen."
-   ],
-   "parts": "41669-4:2",
-   "page": 84
-  },
-  {
-   "text": [
-    "Put the two short axles through the outer holes of one cam.\nKeep the ends flush on one side.",
-    "Skyv de korte akslingene gjennom de ytterste hullene i en kam.\nLa endene flukte på én side.",
-    "Продень короткие оси в крайние отверстия кулачка.\nС одной стороны концы заподлицо.",
-    "Schiebe die kurzen Achsen durch die äußeren Löcher der Nocke.\nDie Enden schließen auf einer Seite bündig ab."
-   ],
-   "parts": "6575-0:1 32062-4:2",
-   "page": 85
-  },
-  {
-   "text": [
-    "Push both axles through the short end of the bent beam.",
-    "Skyv begge akslingene gjennom den korte enden av vinkelbjelken.",
-    "Вставь обе оси в короткий конец изогнутой балки.",
-    "Schiebe beide Achsen durchs kurze Ende des Winkelbalkens."
-   ],
-   "parts": "",
-   "page": 85
-  },
-  {
-   "text": [
-    "Press the second cam onto both axles.\nAdd the decorations if you like.",
-    "Trykk den andre kammen på begge akslingene.\nPynt om du vil.",
-    "Надень второй кулачок на обе оси.\nМожешь приклеить наклейку.",
-    "Setze die zweite Nocke auf beide Achsen.\nVerziere die Teile, wenn du magst."
-   ],
-   "parts": "6575-0:1",
-   "page": 85
-  },
-  {
-   "text": [
-    "Fit the black pins into the outer holes under the EV3 near the motor ports.\nKeep the cables to the sides.",
-    "Sett de svarte pinnene i de ytterste hullene under EV3 ved motorportene.\nHold kablene til sidene.",
-    "Вставь чёрные штифты в крайние отверстия снизу EV3 у разъёмов моторов.\nОтведи провода в стороны.",
-    "Drücke die schwarzen Stifte unten am EV3 bei den Motoranschlüssen in die äußeren Löcher.\nHalte die Kabel seitlich."
-   ],
-   "parts": "",
-   "detail": 1,
-   "page": 86
-  },
-  {
-   "text": [
     "Ease the red pin back.\nSlip the cover over the shoulder and push the pin through the rear hole.\nTurn the cover clear of the side panel.",
     "Trekk den røde pinnen litt tilbake.\nLegg dekselet over skulderen og trykk pinnen gjennom det bakerste hullet.\nVri dekselet klar av sidepanelet.",
     "Оттяни красный штифт.\nПоложи кожух поверх плеча и вставь штифт в заднее отверстие.\nПоверни кожух, чтобы он не задевал боковую панель.",
@@ -3565,10 +3565,10 @@
   },
   {
    "text": [
-    "Press a blade into the cross hole.\nKeep the toothed edge towards the centre of the crest.",
-    "Skyv et blad inn i krysshullet.\nLa tannkanten vende mot midten av pynten.",
-    "Вставь лезвие в крестовое отверстие.\nНаправь зубцы к центру гребня.",
-    "Schiebe eine Klinge ins Kreuzloch.\nDie Zähne zeigen zur Mitte des Kamms."
+    "Press a blade into the cross hole.\nKeep the teeth on the side opposite the round hole of the red connector.",
+    "Skyv et blad inn i krysshullet.\nLa tennene vende bort fra det runde hullet i den røde koblingen.",
+    "Вставь лезвие в крестовое отверстие.\nНаправь зубцы в сторону от круглого отверстия красного соединителя.",
+    "Schiebe eine Klinge ins Kreuzloch.\nDie Zähne zeigen vom runden Loch des roten Verbinders weg."
    ],
    "parts": "6536-4:1 98568p02-4:1",
    "page": 113
@@ -3585,10 +3585,10 @@
   },
   {
    "text": [
-    "Press a blade into the cross hole.\nKeep the toothed edge towards the centre of the crest.",
-    "Skyv et blad inn i krysshullet.\nLa tannkanten vende mot midten av pynten.",
-    "Вставь лезвие в крестовое отверстие.\nНаправь зубцы к центру гребня.",
-    "Schiebe eine Klinge ins Kreuzloch.\nDie Zähne zeigen zur Mitte des Kamms."
+    "Press a blade into the cross hole.\nKeep the teeth on the side opposite the round hole of the red connector.",
+    "Skyv et blad inn i krysshullet.\nLa tennene vende bort fra det runde hullet i den røde koblingen.",
+    "Вставь лезвие в крестовое отверстие.\nНаправь зубцы в сторону от круглого отверстия красного соединителя.",
+    "Schiebe eine Klinge ins Kreuzloch.\nDie Zähne zeigen vom runden Loch des roten Verbinders weg."
    ],
    "parts": "6536-4:1 98568p02-4:1",
    "page": 113
@@ -3605,10 +3605,10 @@
   },
   {
    "text": [
-    "Press a blade into the cross hole.\nKeep the toothed edge towards the centre of the crest.",
-    "Skyv et blad inn i krysshullet.\nLa tannkanten vende mot midten av pynten.",
-    "Вставь лезвие в крестовое отверстие.\nНаправь зубцы к центру гребня.",
-    "Schiebe eine Klinge ins Kreuzloch.\nDie Zähne zeigen zur Mitte des Kamms."
+    "Press a blade into the cross hole.\nKeep the teeth on the side opposite the round hole of the red connector.",
+    "Skyv et blad inn i krysshullet.\nLa tennene vende bort fra det runde hullet i den røde koblingen.",
+    "Вставь лезвие в крестовое отверстие.\nНаправь зубцы в сторону от круглого отверстия красного соединителя.",
+    "Schiebe eine Klinge ins Kreuzloch.\nDie Zähne zeigen vom runden Loch des roten Verbinders weg."
    ],
    "parts": "6536-4:1 98568p02-4:1",
    "page": 113
@@ -3625,10 +3625,10 @@
   },
   {
    "text": [
-    "Press a blade into the cross hole.\nKeep the toothed edge towards the centre of the crest.",
-    "Skyv et blad inn i krysshullet.\nLa tannkanten vende mot midten av pynten.",
-    "Вставь лезвие в крестовое отверстие.\nНаправь зубцы к центру гребня.",
-    "Schiebe eine Klinge ins Kreuzloch.\nDie Zähne zeigen zur Mitte des Kamms."
+    "Press a blade into the cross hole.\nKeep the teeth on the side opposite the round hole of the red connector.",
+    "Skyv et blad inn i krysshullet.\nLa tennene vende bort fra det runde hullet i den røde koblingen.",
+    "Вставь лезвие в крестовое отверстие.\nНаправь зубцы в сторону от круглого отверстия красного соединителя.",
+    "Schiebe eine Klinge ins Kreuzloch.\nDie Zähne zeigen vom runden Loch des roten Verbinders weg."
    ],
    "parts": "6536-4:1 98568p02-4:1",
    "page": 113
@@ -3686,71 +3686,63 @@
   },
   {
    "text": [
-    "On the table, centre the grey axle in the middle hole of the touch sensor.",
-    "På bordet, sett den grå akslingen midt i det midterste hullet på trykksensoren.",
-    "На столе вставь серую ось по центру в среднее отверстие датчика касания.",
-    "Setze auf dem Tisch die graue Achse mittig ins mittlere Loch des Berührungssensors."
+    "Centre a grey 3L axle in the cross hole under the touch sensor.",
+    "Sett en grå 3L-aksel midt i krysshullet under trykksensoren.",
+    "Вставь серую ось 3L по центру в крестовое отверстие снизу датчика касания.",
+    "Schiebe eine graue 3L-Achse mittig ins Kreuzloch unter dem Berührungssensor."
    ],
-   "parts": "32073-71:1 95648-15:1",
+   "parts": "4519-71:1 95648-15:1",
+   "detail": 1,
    "page": 119
   },
   {
    "text": [
-    "Fit the two beams on the axle.\nThe bends point away from the button.",
-    "Sett begge bjelkene på akslingen.\nVinklene vender bort fra knappen.",
-    "Надень обе балки на ось.\nСгибы направь от кнопки.",
-    "Schiebe beide Balken auf die Achse.\nDie Knicke zeigen von der Taste weg."
+    "Centre a grey 5L axle in the round hole nearest the cable socket.\nHold it through the next step.",
+    "Sett en grå 5L-aksel midt i det runde hullet nærmest kabelkontakten.\nHold den fast gjennom neste trinn.",
+    "Вставь серую ось 5L по центру в круглое отверстие у разъёма кабеля.\nПридерживай её до конца следующего шага.",
+    "Schiebe eine graue 5L-Achse mittig ins runde Loch neben der Kabelbuchse.\nHalte sie bis zum Ende des nächsten Schritts fest."
    ],
-   "parts": "32140-0:2",
+   "parts": "32073-71:1",
    "page": 119
   },
   {
    "text": [
-    "Fit a red bush on each end of the axle.",
-    "Sett en rød bøssing på hver ende av akslingen.",
-    "Установи красные втулки на оба конца оси.",
-    "Schiebe eine rote Buchse auf jedes Achsende."
+    "Slide both black links up to the sensor. The cross holes go on the long axle.\nThe short axle ends sit flush.",
+    "Skyv de to svarte koblingene inn til sensoren. Krysshullene skal på den lange akslingen.\nEndene på den korte akslingen ligger i flukt med utsiden.",
+    "Придвинь обе чёрные детали к датчику. Крестовые отверстия надень на длинную ось.\nКонцы короткой оси должны быть заподлицо с деталями.",
+    "Schiebe beide schwarzen Verbinder bis an den Sensor. Die Kreuzlöcher gehören auf die lange Achse.\nDie kurze Achse schließt außen bündig ab."
    ],
-   "parts": "3713-4:2",
-   "page": 120
-  },
-  {
-   "text": [
-    "Press the grey blocks into the second and fourth holes from the axle end.",
-    "Trykk de grå klossene i andre og fjerde hull fra akselenden.",
-    "Вставь серые блоки во второе и четвёртое отверстия от края с осью.",
-    "Drücke die grauen Blöcke vom Achsende aus ins zweite und vierte Loch."
-   ],
-   "parts": "48989-71:2",
+   "parts": "60483-0:2",
    "detail": 1,
    "page": 120
   },
   {
    "text": [
-    "Press two pins into each grey block.\nThe pins point towards the sensor body.",
-    "Trykk to pinner i hver grå kloss.\nPinnene peker mot sensorhuset.",
-    "Вставь по два штифта в каждый серый блок.\nШтифты направь к корпусу датчика.",
-    "Drücke zwei Stifte in jeden grauen Block.\nDie Stifte zeigen zum Sensorgehäuse."
+    "Push the red blocks onto the ends of the long axle until flush.\nPoint both free ends towards the cable socket, parallel to each other.",
+    "Skyv de røde klossene på den lange akslingen til endene er i flukt med utsiden.\nLa begge frie ender peke parallelt mot kabelkontakten.",
+    "Надень красные соединители на длинную ось заподлицо с её концами.\nОба свободных конца должны смотреть в сторону разъёма и быть параллельны.",
+    "Schiebe die roten Verbinder bündig auf die Enden der langen Achse.\nDie freien Enden zeigen parallel zur Kabelbuchse."
    ],
-   "parts": "2780-0:4",
+   "parts": "32184-4:2",
+   "detail": 1,
    "page": 120
   },
   {
    "text": [
-    "Plug a 25 cm cable into the sensor until it clicks.",
-    "Sett en 25 cm kabel i sensoren til den klikker på plass.",
-    "Вставь кабель 25 см в датчик до щелчка.",
-    "Stecke ein 25-cm-Kabel in den Sensor, bis es einrastet."
+    "Push a black pin halfway into each red block from the cable side.",
+    "Skyv en svart pinne halvveis inn i hver rød kloss fra kabelsiden.",
+    "Со стороны разъёма вставь по чёрному штифту до половины в каждый красный соединитель.",
+    "Stecke von der Kabelseite je einen schwarzen Stift halb in jeden roten Verbinder."
    ],
-   "parts": "11145-0:1",
+   "parts": "2780-0:2",
    "page": 120
   },
   {
    "text": [
-    "Press the four pins into the underside of both long frames.\nHold the button in as it slides against the red fork.",
-    "Trykk de fire pinnene inn på undersiden av begge de lange rammene.\nHold knappen inne mens den glir mot den røde gaffelen.",
-    "Вставь четыре штифта снизу в обе длинные рамы.\nПрижми кнопку к красной вилке со стороны захвата.",
-    "Drücke die vier Stifte unten in beide langen Rahmen.\nHalte die Taste gedrückt, bis sie an der roten Gabel anliegt."
+    "Hold the sensor above the axles with the red button facing the load.\nFit the two pins into the upper black beam. Leave three empty holes between them, centred on the beam.\nPress and release the button. It must spring back.",
+    "Hold sensoren over akslingene med den røde knappen mot lasten.\nTrykk pinnene inn i den øvre svarte bjelken. La de tre midterste hullene stå tomme.\nTrykk på knappen og slipp. Den må sprette ut igjen.",
+    "Держи датчик над осями красной кнопкой к грузу.\nВставь штифты в верхнюю чёрную балку. Оставь между ними три пустых отверстия в центре балки.\nНажми и отпусти кнопку. Она должна вернуться назад.",
+    "Halte den Sensor über den Achsen mit dem roten Knopf zur Last.\nDrücke beide Stifte in den oberen schwarzen Balken. Die drei mittleren Löcher bleiben dazwischen frei.\nDrücke den Knopf und lass ihn los. Er muss zurückfedern."
    ],
    "parts": "",
    "detail": 1,
@@ -3758,10 +3750,21 @@
   },
   {
    "text": [
-    "Take the cable over the black beam towards the rear.\nPlug it into port 1.",
-    "Før kabelen over den svarte bjelken bakover.\nSett den i port 1.",
-    "Проведи кабель над чёрной балкой назад.\nВставь его в порт 1.",
-    "Lege das Kabel über den schwarzen Balken nach hinten.\nStecke es in Anschluss 1."
+    "Plug a 35 cm cable into the touch sensor.\nFrom behind, run it outside the left arm and above the track.",
+    "Sett en 35 cm kabel i trykksensoren.\nSett bakfra fører du kabelen utenfor venstre arm og over beltet.",
+    "Вставь кабель 35 см в датчик касания.\nЕсли смотреть сзади, проложи кабель снаружи левой руки над гусеницей.",
+    "Stecke ein 35 cm langes Kabel in den Berührungssensor.\nFühre das Kabel von hinten gesehen außen am linken Arm über der Raupe entlang."
+   ],
+   "parts": "11146-0:1",
+   "detail": 1,
+   "page": 121
+  },
+  {
+   "text": [
+    "Click the free end into port 1.\nKeep the cable clear of both jaws, gears and tracks.",
+    "Klikk den frie enden inn i port 1.\nHold kabelen unna begge klørne, tannhjulene og beltene.",
+    "Вставь свободный конец в порт 1 до щелчка.\nУбедись, что кабель не задевает захват, шестерни и гусеницы.",
+    "Lass das freie Ende in Anschluss 1 einrasten.\nHalte das Kabel von beiden Greifarmen, Zahnrädern und Raupen fern."
    ],
    "parts": "",
    "detail": 1,

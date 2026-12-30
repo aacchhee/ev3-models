@@ -107,78 +107,6 @@
         28,
         0
       ]
-    ],
-    "touch": [
-      [
-        545
-      ],
-      [
-        0,
-        0,
-        10
-      ]
-    ],
-    "touch-beams": [
-      [
-        545
-      ],
-      [
-        0,
-        0,
-        10
-      ]
-    ],
-    "touch-bushes": [
-      [
-        545
-      ],
-      [
-        0,
-        0,
-        10
-      ]
-    ],
-    "touch-blocks": [
-      [
-        545
-      ],
-      [
-        0,
-        0,
-        10
-      ]
-    ],
-    "touch-pins": [
-      [
-        545
-      ],
-      [
-        0,
-        0,
-        10
-      ]
-    ],
-    "touch-wire": [
-      [
-        532,
-        545,
-        533,
-        534,
-        535,
-        536,
-        537,
-        538,
-        539,
-        540,
-        541,
-        542,
-        543
-      ],
-      [
-        0,
-        135,
-        0
-      ]
     ]
   },
   "shift": {
@@ -601,10 +529,10 @@
     ],
     "copyright": "Design by LEGO. Redrawn by Brick Studio. Rear EV3 hinge pins one hole nearer the battery. Red wrist connectors spaced 4 mm from the bushes. Shoulder blocks turned over. Crest rim behind the beam. Drawings by Andrey Chesnokov, CC BY-SA 4.0. Parts from LDraw.org CC BY 2.0 and 4.0.",
     "credit": [
-      "LEGO · Redrawn by Brick Studio. For the rechargeable battery, both rear hinge pins sit one hole nearer the battery. The red wrist sockets sit 4 mm from their bushes. The shoulder blocks are turned over. The chest teeth and shoulder covers turn clear of the side panels. The rim sits behind the crest beam. Parts from LDraw.org, CC BY 2.0 and 4.0.",
-      "LEGO · Tegnet på nytt av Brick Studio. For å gi plass til det oppladbare batteriet sitter begge bakre hengselpinner ett hull nærmere batteriet. De røde håndleddsfestene sitter 4 mm fra bøssingene. Skulderklossene er snudd. Tennene på brystet og skulderdekslene er dreid for å gi plass til sidepanelene. Felgen sitter bak bjelken på hjelmen. Deler fra LDraw.org, CC BY 2.0 og 4.0.",
-      "LEGO · Новые рисунки Brick Studio. Чтобы поместился аккумулятор, оба штифта заднего шарнира сдвинуты на одно отверстие ближе к нему. Между красными соединителями запястий и втулками оставлено 4 мм. Плечевые блоки перевёрнуты. Зубья нагрудника и накладки на плечах повёрнуты, чтобы не задеть боковые панели. Обод за балкой гребня. Детали LDraw.org, CC BY 2.0 и 4.0.",
-      "LEGO · Neu gezeichnet von Brick Studio. Für den Akku sitzen beide hinteren Scharnierstifte ein Loch näher am Akku. Zwischen den roten Handgelenkverbindern und den Buchsen bleiben 4 mm Platz. Die Schulterblöcke sind umgedreht. Die Zähne am Bruststück und die Schulterabdeckungen sind von den Seitenteilen weggedreht. Die Felge sitzt hinter dem Balken am Kamm. Teile von LDraw.org, CC BY 2.0 und 4.0."
+      "LEGO · Redrawn by Brick Studio. For the rechargeable battery, both rear hinge pins sit one hole nearer the battery. The red wrist sockets sit 4 mm from their bushes. The shoulder blocks are turned over. The chest teeth and shoulder covers turn clear of the side panels. The rim sits behind the crest beam. Parts from LDraw.org, CC BY 2.0 and 4.0. The touch sensor sits on the front crossbeam with a 35 cm lead to port 1.",
+      "LEGO · Tegnet på nytt av Brick Studio. For å gi plass til det oppladbare batteriet sitter begge bakre hengselpinner ett hull nærmere batteriet. De røde håndleddsfestene sitter 4 mm fra bøssingene. Skulderklossene er snudd. Tennene på brystet og skulderdekslene er dreid for å gi plass til sidepanelene. Felgen sitter bak bjelken på hjelmen. Deler fra LDraw.org, CC BY 2.0 og 4.0. Trykksensoren sitter på den fremre tverrbjelken med en 35 cm kabel til port 1.",
+      "LEGO · Новые рисунки Brick Studio. Чтобы поместился аккумулятор, оба штифта заднего шарнира сдвинуты на одно отверстие ближе к нему. Между красными соединителями запястий и втулками оставлено 4 мм. Плечевые блоки перевёрнуты. Зубья нагрудника и накладки на плечах повёрнуты, чтобы не задеть боковые панели. Обод за балкой гребня. Детали LDraw.org, CC BY 2.0 и 4.0. Датчик касания установлен на передней поперечине и подключён к порту 1 кабелем 35 см.",
+      "LEGO · Neu gezeichnet von Brick Studio. Für den Akku sitzen beide hinteren Scharnierstifte ein Loch näher am Akku. Zwischen den roten Handgelenkverbindern und den Buchsen bleiben 4 mm Platz. Die Schulterblöcke sind umgedreht. Die Zähne am Bruststück und die Schulterabdeckungen sind von den Seitenteilen weggedreht. Die Felge sitzt hinter dem Balken am Kamm. Teile von LDraw.org, CC BY 2.0 und 4.0. Der Berührungssensor sitzt am vorderen Querbalken mit einem 35 cm langen Kabel zu Anschluss 1."
     ],
     "ports": {
       "A": [
@@ -639,8 +567,8 @@
       ]
     },
     "cables": {
-      "25 cm": 4,
-      "35 cm": 1
+      "25 cm": 3,
+      "35 cm": 2
     }
   },
   "steps": [
@@ -4924,19 +4852,19 @@
       "text": [
         [
           "Press the beam onto the pins.",
-          "Two holes extend past the bend."
+          "Leave two holes beyond the tip of the short leg."
         ],
         [
           "Trykk bjelken på pinnene.",
-          "To hull stikker ut forbi vinkelen."
+          "La to hull stikke ut forbi enden av den korte armen."
         ],
         [
           "Надень балку на штифты.",
-          "Два отверстия выступают за уголок."
+          "Два отверстия должны выступать за конец короткого плеча."
         ],
         [
           "Drücke den Balken auf die Stifte.",
-          "Zwei Löcher stehen über."
+          "Lass zwei Löcher über das Ende des kurzen Schenkels hinausragen."
         ]
       ],
       "eye": [
@@ -6262,19 +6190,19 @@
       "text": [
         [
           "Press the beam onto the pins.",
-          "Two holes extend past the bend."
+          "Leave two holes beyond the tip of the short leg."
         ],
         [
           "Trykk bjelken på pinnene.",
-          "To hull stikker ut forbi vinkelen."
+          "La to hull stikke ut forbi enden av den korte armen."
         ],
         [
           "Надень балку на штифты.",
-          "Два отверстия выступают за уголок."
+          "Два отверстия должны выступать за конец короткого плеча."
         ],
         [
           "Drücke den Balken auf die Stifte.",
-          "Zwei Löcher stehen über."
+          "Lass zwei Löcher über das Ende des kurzen Schenkels hinausragen."
         ]
       ],
       "eye": [
@@ -8794,27 +8722,515 @@
       ]
     },
     {
-      "id": "ev3",
-      "page": 51,
+      "id": "plastron",
+      "page": 83,
+      "refs": [
+        394,
+        395,
+        396
+      ],
+      "text": [
+        [
+          "Leave the end hole free.",
+          "Insert the blue pins long ends first and centre them in the next holes."
+        ],
+        [
+          "La endehullet stå tomt.",
+          "Før de lange endene av de blå pinnene inn i de neste hullene og sentrer pinnene."
+        ],
+        [
+          "Оставь крайнее отверстие пустым.",
+          "Вставь синие штифты длинными концами в следующие отверстия и выровняй их по центру."
+        ],
+        [
+          "Lass das Endloch frei.",
+          "Stecke die langen Enden der blauen Stifte in die nächsten Löcher und richte die Stifte mittig aus."
+        ]
+      ],
+      "eye": [
+        0.656,
+        0.375,
+        0.656
+      ],
+      "chapter": [
+        "Chest",
+        "Bryst",
+        "Грудь",
+        "Brust"
+      ],
+      "only": [],
+      "pull": [
+        [
+          [
+            395,
+            396
+          ],
+          [
+            -60,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "breastplates",
+      "page": 83,
+      "refs": [
+        397,
+        398
+      ],
+      "text": [
+        [
+          "Slide the long panels onto both pins.",
+          "Keep the wide ends beside the bend."
+        ],
+        [
+          "Skyv de lange panelene på begge pinnene.",
+          "De brede endene skal vende mot vinkelen."
+        ],
+        [
+          "Надень длинные панели на оба штифта.",
+          "Направь широкие концы к сгибу."
+        ],
+        [
+          "Schiebe die langen Verkleidungen auf beide Stifte.",
+          "Die breiten Enden zeigen zum Knick."
+        ]
+      ],
+      "eye": [
+        0.65,
+        0.2,
+        1
+      ],
+      "only": [
+        394,
+        395,
+        396
+      ],
+      "pull": [
+        [
+          [
+            397
+          ],
+          [
+            60,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            398
+          ],
+          [
+            -60,
+            0,
+            0
+          ]
+        ]
+      ],
+      "second": [
+        -0.65,
+        0.2,
+        1
+      ]
+    },
+    {
+      "id": "chest-pins",
+      "page": 84,
+      "refs": [
+        399,
+        400
+      ],
+      "text": [
+        [
+          "Push the black pins into the two outer holes on the back."
+        ],
+        [
+          "Skyv de svarte pinnene i de to ytterste hullene på baksiden."
+        ],
+        [
+          "Вставь чёрные штифты в два крайних отверстия сзади."
+        ],
+        [
+          "Stecke die schwarzen Stifte hinten in die beiden äußeren Löcher."
+        ]
+      ],
+      "eye": [
+        0.5,
+        -0.75,
+        -1
+      ],
+      "only": [
+        394,
+        395,
+        396,
+        397,
+        398
+      ],
+      "pull": [
+        [
+          [
+            399,
+            400
+          ],
+          [
+            0.0,
+            -50.10982186572467,
+            -48.87745648645541
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "chest-blue",
+      "page": 84,
+      "refs": [
+        401,
+        402
+      ],
+      "text": [
+        [
+          "Fit the round ends into the two holes nearest the black beam."
+        ],
+        [
+          "Sett de runde endene i de to hullene nærmest den svarte bjelken."
+        ],
+        [
+          "Вставь круглые концы в два отверстия у чёрной балки."
+        ],
+        [
+          "Stecke die runden Enden in die beiden Löcher am schwarzen Balken."
+        ]
+      ],
+      "eye": [
+        0.081,
+        -0.375,
+        0.924
+      ],
+      "only": [
+        394,
+        395,
+        396,
+        397,
+        398,
+        399,
+        400
+      ],
+      "pull": [
+        [
+          [
+            401,
+            402
+          ],
+          [
+            0.0,
+            -45.38620959456574,
+            46.530548875315766
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "chest-teeth",
+      "page": 84,
+      "refs": [
+        403,
+        404
+      ],
+      "text": [
+        [
+          "Press the teeth onto the blue pins.",
+          "Turn both points out and slightly towards the wide ends so the panels can pass."
+        ],
+        [
+          "Trykk tennene på de blå pinnene.",
+          "Drei spissene ut og litt mot de brede endene for å gi panelene plass."
+        ],
+        [
+          "Надень зубья на синие штифты.",
+          "Чтобы панели прошли, поверни кончики наружу и немного к широким концам."
+        ],
+        [
+          "Drücke die Zähne auf die blauen Stifte.",
+          "Drehe die Spitzen nach außen und leicht zu den breiten Enden, damit die Verkleidungen vorbeipassen."
+        ]
+      ],
+      "eye": [
+        0.081,
+        -0.375,
+        0.924
+      ],
+      "only": [
+        394,
+        395,
+        396,
+        397,
+        398,
+        399,
+        400,
+        401,
+        402
+      ],
+      "pull": [
+        [
+          [
+            403,
+            404
+          ],
+          [
+            0.0,
+            -45.38620959456574,
+            46.530548875315766
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "chest-cam",
+      "page": 85,
+      "refs": [
+        405,
+        406,
+        407
+      ],
+      "text": [
+        [
+          "Put the two short axles through the outer holes of one cam.",
+          "Keep the ends flush on one side."
+        ],
+        [
+          "Skyv de korte akslingene gjennom de ytterste hullene i en kam.",
+          "La endene flukte på én side."
+        ],
+        [
+          "Продень короткие оси в крайние отверстия кулачка.",
+          "С одной стороны концы заподлицо."
+        ],
+        [
+          "Schiebe die kurzen Achsen durch die äußeren Löcher der Nocke.",
+          "Die Enden schließen auf einer Seite bündig ab."
+        ]
+      ],
+      "eye": [
+        1,
+        -0.5,
+        0.4
+      ],
+      "only": [],
+      "pull": [
+        [
+          [
+            406,
+            407
+          ],
+          [
+            60,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "chest-cam-fit",
+      "page": 85,
+      "refs": [],
+      "text": [
+        [
+          "Push both axles through the short end of the bent beam."
+        ],
+        [
+          "Skyv begge akslingene gjennom den korte enden av vinkelbjelken."
+        ],
+        [
+          "Вставь обе оси в короткий конец изогнутой балки."
+        ],
+        [
+          "Schiebe beide Achsen durchs kurze Ende des Winkelbalkens."
+        ]
+      ],
+      "eye": [
+        -0.579,
+        -0.574,
+        0.579
+      ],
+      "only": [
+        394,
+        395,
+        396,
+        397,
+        398,
+        399,
+        400,
+        401,
+        402,
+        403,
+        404,
+        405,
+        406,
+        407
+      ]
+    },
+    {
+      "id": "chest-cam-lock",
+      "page": 85,
+      "refs": [
+        408
+      ],
+      "text": [
+        [
+          "Press the second cam onto both axles.",
+          "Add the decorations if you like."
+        ],
+        [
+          "Trykk den andre kammen på begge akslingene.",
+          "Pynt om du vil."
+        ],
+        [
+          "Надень второй кулачок на обе оси.",
+          "Можешь приклеить наклейку."
+        ],
+        [
+          "Setze die zweite Nocke auf beide Achsen.",
+          "Verziere die Teile, wenn du magst."
+        ]
+      ],
+      "eye": [
+        1,
+        -0.5,
+        0.6
+      ],
+      "only": [
+        394,
+        395,
+        396,
+        397,
+        398,
+        399,
+        400,
+        401,
+        402,
+        403,
+        404,
+        405,
+        406,
+        407
+      ],
+      "pull": [
+        [
+          [
+            408
+          ],
+          [
+            60,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "chest-mount",
+      "page": 86,
       "refs": [
         283
       ],
       "text": [
         [
-          "Fit a charged rechargeable battery or six AA cells.",
-          "Lower the EV3 between the hinges with A to D at the top."
+          "With the EV3 off, fit the rechargeable pack or six AA cells.",
+          "Fit both black pins in the outer holes underneath, near ports A and D."
         ],
         [
-          "Sett i et oppladet batteri eller seks AA-batterier.",
-          "Senk EV3 mellom hengslene med A til D øverst."
+          "Slå av EV3 og sett inn det oppladbare batteriet eller seks AA-batterier.",
+          "Sett de svarte pinnene i de ytterste hullene på undersiden ved port A og D."
         ],
         [
-          "Установи заряженный аккумулятор или шесть батареек AA.",
-          "Опусти EV3 между шарнирами портами A–D вверх."
+          "Выключи EV3 и установи аккумулятор или шесть батареек AA.",
+          "Вставь чёрные штифты в крайние отверстия снизу у портов A и D."
         ],
         [
-          "Setze einen geladenen Akku oder sechs AA-Batterien ein.",
-          "Senke den EV3 mit A bis D oben zwischen die Scharniere."
+          "Schalte den EV3 aus und setze den Akku oder sechs AA-Batterien ein.",
+          "Stecke die schwarzen Stifte unten bei A und D in die beiden äußeren Löcher."
+        ]
+      ],
+      "eye": [
+        0.696,
+        -0.174,
+        0.696
+      ],
+      "join": [
+        394,
+        395,
+        396,
+        397,
+        398,
+        399,
+        400,
+        401,
+        402,
+        403,
+        404,
+        405,
+        406,
+        407,
+        408
+      ],
+      "pull": [
+        [
+          [
+            394,
+            395,
+            396,
+            397,
+            398,
+            399,
+            400,
+            401,
+            402,
+            403,
+            404,
+            405,
+            406,
+            407,
+            408
+          ],
+          [
+            0.0,
+            71.5854598081781,
+            69.82493783779344
+          ]
+        ]
+      ],
+      "second": [
+        -0.696,
+        -0.174,
+        0.696
+      ],
+      "closeup": 75,
+      "only": []
+    },
+    {
+      "id": "ev3-seat",
+      "page": 51,
+      "refs": [],
+      "text": [
+        [
+          "Lower the EV3 and chest together between the hinges. Keep ports A to D at the top.",
+          "Hold them until the two red pins go in next."
+        ],
+        [
+          "Senk EV3 og brystet sammen mellom hengslene med portene A til D øverst.",
+          "Hold delene til begge røde pinner er på plass i neste trinn."
+        ],
+        [
+          "Опусти EV3 вместе с нагрудником между шарнирами портами A–D вверх.",
+          "Придерживай детали до установки двух красных штифтов на следующем шаге."
+        ],
+        [
+          "Senke den EV3 mit der Brustplatte zwischen die Scharniere. Die Anschlüsse A bis D zeigen nach oben.",
+          "Halte beides fest, bis im nächsten Schritt die beiden roten Stifte sitzen."
         ]
       ],
       "eye": [
@@ -8825,7 +9241,22 @@
       "pull": [
         [
           [
-            283
+            283,
+            394,
+            395,
+            396,
+            397,
+            398,
+            399,
+            400,
+            401,
+            402,
+            403,
+            404,
+            405,
+            406,
+            407,
+            408
           ],
           [
             0,
@@ -8838,6 +9269,24 @@
         -1,
         0.25,
         0.56
+      ],
+      "join": [
+        283,
+        394,
+        395,
+        396,
+        397,
+        398,
+        399,
+        400,
+        401,
+        402,
+        403,
+        404,
+        405,
+        406,
+        407,
+        408
       ]
     },
     {
@@ -13695,519 +14144,6 @@
           ]
         ]
       ]
-    },
-    {
-      "id": "plastron",
-      "page": 83,
-      "refs": [
-        394,
-        395,
-        396
-      ],
-      "text": [
-        [
-          "Leave the end hole free.",
-          "Insert the blue pins long ends first and centre them in the next holes."
-        ],
-        [
-          "La endehullet stå tomt.",
-          "Før de lange endene av de blå pinnene inn i de neste hullene og sentrer pinnene."
-        ],
-        [
-          "Оставь крайнее отверстие пустым.",
-          "Вставь синие штифты длинными концами в следующие отверстия и выровняй их по центру."
-        ],
-        [
-          "Lass das Endloch frei.",
-          "Stecke die langen Enden der blauen Stifte in die nächsten Löcher und richte die Stifte mittig aus."
-        ]
-      ],
-      "eye": [
-        0.656,
-        0.375,
-        0.656
-      ],
-      "chapter": [
-        "Chest",
-        "Bryst",
-        "Грудь",
-        "Brust"
-      ],
-      "only": [],
-      "pull": [
-        [
-          [
-            395,
-            396
-          ],
-          [
-            -60,
-            0,
-            0
-          ]
-        ]
-      ]
-    },
-    {
-      "id": "breastplates",
-      "page": 83,
-      "refs": [
-        397,
-        398
-      ],
-      "text": [
-        [
-          "Slide the long panels onto both pins.",
-          "Keep the wide ends beside the bend."
-        ],
-        [
-          "Skyv de lange panelene på begge pinnene.",
-          "De brede endene skal vende mot vinkelen."
-        ],
-        [
-          "Надень длинные панели на оба штифта.",
-          "Направь широкие концы к сгибу."
-        ],
-        [
-          "Schiebe die langen Verkleidungen auf beide Stifte.",
-          "Die breiten Enden zeigen zum Knick."
-        ]
-      ],
-      "eye": [
-        0.65,
-        0.2,
-        1
-      ],
-      "only": [
-        394,
-        395,
-        396
-      ],
-      "pull": [
-        [
-          [
-            397
-          ],
-          [
-            60,
-            0,
-            0
-          ]
-        ],
-        [
-          [
-            398
-          ],
-          [
-            -60,
-            0,
-            0
-          ]
-        ]
-      ],
-      "second": [
-        -0.65,
-        0.2,
-        1
-      ]
-    },
-    {
-      "id": "chest-pins",
-      "page": 84,
-      "refs": [
-        399,
-        400
-      ],
-      "text": [
-        [
-          "Push the black pins into the two outer holes on the back."
-        ],
-        [
-          "Skyv de svarte pinnene i de to ytterste hullene på baksiden."
-        ],
-        [
-          "Вставь чёрные штифты в два крайних отверстия сзади."
-        ],
-        [
-          "Stecke die schwarzen Stifte hinten in die beiden äußeren Löcher."
-        ]
-      ],
-      "eye": [
-        0.5,
-        -0.75,
-        -1
-      ],
-      "only": [
-        394,
-        395,
-        396,
-        397,
-        398
-      ],
-      "pull": [
-        [
-          [
-            399,
-            400
-          ],
-          [
-            0.0,
-            -50.10982186572467,
-            -48.87745648645541
-          ]
-        ]
-      ]
-    },
-    {
-      "id": "chest-blue",
-      "page": 84,
-      "refs": [
-        401,
-        402
-      ],
-      "text": [
-        [
-          "Fit the round ends into the two holes nearest the black beam."
-        ],
-        [
-          "Sett de runde endene i de to hullene nærmest den svarte bjelken."
-        ],
-        [
-          "Вставь круглые концы в два отверстия у чёрной балки."
-        ],
-        [
-          "Stecke die runden Enden in die beiden Löcher am schwarzen Balken."
-        ]
-      ],
-      "eye": [
-        0.081,
-        -0.375,
-        0.924
-      ],
-      "only": [
-        394,
-        395,
-        396,
-        397,
-        398,
-        399,
-        400
-      ],
-      "pull": [
-        [
-          [
-            401,
-            402
-          ],
-          [
-            0.0,
-            -45.38620959456574,
-            46.530548875315766
-          ]
-        ]
-      ]
-    },
-    {
-      "id": "chest-teeth",
-      "page": 84,
-      "refs": [
-        403,
-        404
-      ],
-      "text": [
-        [
-          "Press the teeth onto the blue pins.",
-          "Turn both points out and slightly towards the wide ends so the panels can pass."
-        ],
-        [
-          "Trykk tennene på de blå pinnene.",
-          "Drei spissene ut og litt mot de brede endene for å gi panelene plass."
-        ],
-        [
-          "Надень зубья на синие штифты.",
-          "Чтобы панели прошли, поверни кончики наружу и немного к широким концам."
-        ],
-        [
-          "Drücke die Zähne auf die blauen Stifte.",
-          "Drehe die Spitzen nach außen und leicht zu den breiten Enden, damit die Verkleidungen vorbeipassen."
-        ]
-      ],
-      "eye": [
-        0.081,
-        -0.375,
-        0.924
-      ],
-      "only": [
-        394,
-        395,
-        396,
-        397,
-        398,
-        399,
-        400,
-        401,
-        402
-      ],
-      "pull": [
-        [
-          [
-            403,
-            404
-          ],
-          [
-            0.0,
-            -45.38620959456574,
-            46.530548875315766
-          ]
-        ]
-      ]
-    },
-    {
-      "id": "chest-cam",
-      "page": 85,
-      "refs": [
-        405,
-        406,
-        407
-      ],
-      "text": [
-        [
-          "Put the two short axles through the outer holes of one cam.",
-          "Keep the ends flush on one side."
-        ],
-        [
-          "Skyv de korte akslingene gjennom de ytterste hullene i en kam.",
-          "La endene flukte på én side."
-        ],
-        [
-          "Продень короткие оси в крайние отверстия кулачка.",
-          "С одной стороны концы заподлицо."
-        ],
-        [
-          "Schiebe die kurzen Achsen durch die äußeren Löcher der Nocke.",
-          "Die Enden schließen auf einer Seite bündig ab."
-        ]
-      ],
-      "eye": [
-        1,
-        -0.5,
-        0.4
-      ],
-      "only": [],
-      "pull": [
-        [
-          [
-            406,
-            407
-          ],
-          [
-            60,
-            0,
-            0
-          ]
-        ]
-      ]
-    },
-    {
-      "id": "chest-cam-fit",
-      "page": 85,
-      "refs": [],
-      "text": [
-        [
-          "Push both axles through the short end of the bent beam."
-        ],
-        [
-          "Skyv begge akslingene gjennom den korte enden av vinkelbjelken."
-        ],
-        [
-          "Вставь обе оси в короткий конец изогнутой балки."
-        ],
-        [
-          "Schiebe beide Achsen durchs kurze Ende des Winkelbalkens."
-        ]
-      ],
-      "eye": [
-        -0.579,
-        -0.574,
-        0.579
-      ],
-      "only": [
-        394,
-        395,
-        396,
-        397,
-        398,
-        399,
-        400,
-        401,
-        402,
-        403,
-        404,
-        405,
-        406,
-        407
-      ]
-    },
-    {
-      "id": "chest-cam-lock",
-      "page": 85,
-      "refs": [
-        408
-      ],
-      "text": [
-        [
-          "Press the second cam onto both axles.",
-          "Add the decorations if you like."
-        ],
-        [
-          "Trykk den andre kammen på begge akslingene.",
-          "Pynt om du vil."
-        ],
-        [
-          "Надень второй кулачок на обе оси.",
-          "Можешь приклеить наклейку."
-        ],
-        [
-          "Setze die zweite Nocke auf beide Achsen.",
-          "Verziere die Teile, wenn du magst."
-        ]
-      ],
-      "eye": [
-        1,
-        -0.5,
-        0.6
-      ],
-      "only": [
-        394,
-        395,
-        396,
-        397,
-        398,
-        399,
-        400,
-        401,
-        402,
-        403,
-        404,
-        405,
-        406,
-        407
-      ],
-      "pull": [
-        [
-          [
-            408
-          ],
-          [
-            60,
-            0,
-            0
-          ]
-        ]
-      ]
-    },
-    {
-      "id": "chest-mount",
-      "page": 86,
-      "refs": [],
-      "text": [
-        [
-          "Fit the black pins into the outer holes under the EV3 near the motor ports.",
-          "Keep the cables to the sides."
-        ],
-        [
-          "Sett de svarte pinnene i de ytterste hullene under EV3 ved motorportene.",
-          "Hold kablene til sidene."
-        ],
-        [
-          "Вставь чёрные штифты в крайние отверстия снизу EV3 у разъёмов моторов.",
-          "Отведи провода в стороны."
-        ],
-        [
-          "Drücke die schwarzen Stifte unten am EV3 bei den Motoranschlüssen in die äußeren Löcher.",
-          "Halte die Kabel seitlich."
-        ]
-      ],
-      "eye": [
-        0.696,
-        -0.174,
-        0.696
-      ],
-      "away": [
-        290,
-        291,
-        292,
-        293,
-        294,
-        295,
-        296,
-        297,
-        298,
-        299,
-        300,
-        301,
-        302,
-        303,
-        304,
-        305,
-        306,
-        307,
-        308,
-        309,
-        310,
-        311,
-        312,
-        313
-      ],
-      "join": [
-        394,
-        395,
-        396,
-        397,
-        398,
-        399,
-        400,
-        401,
-        402,
-        403,
-        404,
-        405,
-        406,
-        407,
-        408
-      ],
-      "pull": [
-        [
-          [
-            394,
-            395,
-            396,
-            397,
-            398,
-            399,
-            400,
-            401,
-            402,
-            403,
-            404,
-            405,
-            406,
-            407,
-            408
-          ],
-          [
-            0.0,
-            71.5854598081781,
-            69.82493783779344
-          ]
-        ]
-      ],
-      "second": [
-        -0.696,
-        -0.174,
-        0.696
-      ],
-      "closeup": 75
     },
     {
       "id": "right-shoulder-cover",
@@ -19160,19 +19096,19 @@
       "text": [
         [
           "Press a blade into the cross hole.",
-          "Keep the toothed edge towards the centre of the crest."
+          "Keep the teeth on the side opposite the round hole of the red connector."
         ],
         [
           "Skyv et blad inn i krysshullet.",
-          "La tannkanten vende mot midten av pynten."
+          "La tennene vende bort fra det runde hullet i den røde koblingen."
         ],
         [
           "Вставь лезвие в крестовое отверстие.",
-          "Направь зубцы к центру гребня."
+          "Направь зубцы в сторону от круглого отверстия красного соединителя."
         ],
         [
           "Schiebe eine Klinge ins Kreuzloch.",
-          "Die Zähne zeigen zur Mitte des Kamms."
+          "Die Zähne zeigen vom runden Loch des roten Verbinders weg."
         ]
       ],
       "eye": [
@@ -19239,19 +19175,19 @@
       "text": [
         [
           "Press a blade into the cross hole.",
-          "Keep the toothed edge towards the centre of the crest."
+          "Keep the teeth on the side opposite the round hole of the red connector."
         ],
         [
           "Skyv et blad inn i krysshullet.",
-          "La tannkanten vende mot midten av pynten."
+          "La tennene vende bort fra det runde hullet i den røde koblingen."
         ],
         [
           "Вставь лезвие в крестовое отверстие.",
-          "Направь зубцы к центру гребня."
+          "Направь зубцы в сторону от круглого отверстия красного соединителя."
         ],
         [
           "Schiebe eine Klinge ins Kreuzloch.",
-          "Die Zähne zeigen zur Mitte des Kamms."
+          "Die Zähne zeigen vom runden Loch des roten Verbinders weg."
         ]
       ],
       "eye": [
@@ -19324,19 +19260,19 @@
       "text": [
         [
           "Press a blade into the cross hole.",
-          "Keep the toothed edge towards the centre of the crest."
+          "Keep the teeth on the side opposite the round hole of the red connector."
         ],
         [
           "Skyv et blad inn i krysshullet.",
-          "La tannkanten vende mot midten av pynten."
+          "La tennene vende bort fra det runde hullet i den røde koblingen."
         ],
         [
           "Вставь лезвие в крестовое отверстие.",
-          "Направь зубцы к центру гребня."
+          "Направь зубцы в сторону от круглого отверстия красного соединителя."
         ],
         [
           "Schiebe eine Klinge ins Kreuzloch.",
-          "Die Zähne zeigen zur Mitte des Kamms."
+          "Die Zähne zeigen vom runden Loch des roten Verbinders weg."
         ]
       ],
       "eye": [
@@ -19407,19 +19343,19 @@
       "text": [
         [
           "Press a blade into the cross hole.",
-          "Keep the toothed edge towards the centre of the crest."
+          "Keep the teeth on the side opposite the round hole of the red connector."
         ],
         [
           "Skyv et blad inn i krysshullet.",
-          "La tannkanten vende mot midten av pynten."
+          "La tennene vende bort fra det runde hullet i den røde koblingen."
         ],
         [
           "Вставь лезвие в крестовое отверстие.",
-          "Направь зубцы к центру гребня."
+          "Направь зубцы в сторону от круглого отверстия красного соединителя."
         ],
         [
           "Schiebe eine Klinge ins Kreuzloch.",
-          "Die Zähne zeigen zur Mitte des Kamms."
+          "Die Zähne zeigen vom runden Loch des roten Verbinders weg."
         ]
       ],
       "eye": [
@@ -19877,26 +19813,26 @@
       "refs": [
         532,
         545,
-        533
+        534
       ],
       "text": [
         [
-          "On the table, centre the grey axle in the middle hole of the touch sensor."
+          "Centre a grey 3L axle in the cross hole under the touch sensor."
         ],
         [
-          "På bordet, sett den grå akslingen midt i det midterste hullet på trykksensoren."
+          "Sett en grå 3L-aksel midt i krysshullet under trykksensoren."
         ],
         [
-          "На столе вставь серую ось по центру в среднее отверстие датчика касания."
+          "Вставь серую ось 3L по центру в крестовое отверстие снизу датчика касания."
         ],
         [
-          "Setze auf dem Tisch die graue Achse mittig ins mittlere Loch des Berührungssensors."
+          "Schiebe eine graue 3L-Achse mittig ins Kreuzloch unter dem Berührungssensor."
         ]
       ],
       "eye": [
         0.8,
-        0.65,
-        1
+        0.55,
+        -1
       ],
       "chapter": [
         "Touch sensor",
@@ -19908,7 +19844,7 @@
       "pull": [
         [
           [
-            533
+            534
           ],
           [
             90,
@@ -19916,60 +19852,54 @@
             0
           ]
         ]
+      ],
+      "second": [
+        -1,
+        0.4,
+        1
       ]
     },
     {
       "id": "touch-beams",
       "page": 119,
       "refs": [
-        534,
-        535
+        533
       ],
       "text": [
         [
-          "Fit the two beams on the axle.",
-          "The bends point away from the button."
+          "Centre a grey 5L axle in the round hole nearest the cable socket.",
+          "Hold it through the next step."
         ],
         [
-          "Sett begge bjelkene på akslingen.",
-          "Vinklene vender bort fra knappen."
+          "Sett en grå 5L-aksel midt i det runde hullet nærmest kabelkontakten.",
+          "Hold den fast gjennom neste trinn."
         ],
         [
-          "Надень обе балки на ось.",
-          "Сгибы направь от кнопки."
+          "Вставь серую ось 5L по центру в круглое отверстие у разъёма кабеля.",
+          "Придерживай её до конца следующего шага."
         ],
         [
-          "Schiebe beide Balken auf die Achse.",
-          "Die Knicke zeigen von der Taste weg."
+          "Schiebe eine graue 5L-Achse mittig ins runde Loch neben der Kabelbuchse.",
+          "Halte sie bis zum Ende des nächsten Schritts fest."
         ]
       ],
       "eye": [
-        0.392,
-        0.375,
-        -0.84
+        -1,
+        0.55,
+        -0.75
       ],
       "only": [
         532,
         545,
-        533
+        534
       ],
       "pull": [
         [
           [
-            534
+            533
           ],
           [
-            -94,
-            0,
-            0
-          ]
-        ],
-        [
-          [
-            535
-          ],
-          [
-            94,
+            -110,
             0,
             0
           ]
@@ -19985,29 +19915,32 @@
       ],
       "text": [
         [
-          "Fit a red bush on each end of the axle."
+          "Slide both black links up to the sensor. The cross holes go on the long axle.",
+          "The short axle ends sit flush."
         ],
         [
-          "Sett en rød bøssing på hver ende av akslingen."
+          "Skyv de to svarte koblingene inn til sensoren. Krysshullene skal på den lange akslingen.",
+          "Endene på den korte akslingen ligger i flukt med utsiden."
         ],
         [
-          "Установи красные втулки на оба конца оси."
+          "Придвинь обе чёрные детали к датчику. Крестовые отверстия надень на длинную ось.",
+          "Концы короткой оси должны быть заподлицо с деталями."
         ],
         [
-          "Schiebe eine rote Buchse auf jedes Achsende."
+          "Schiebe beide schwarzen Verbinder bis an den Sensor. Die Kreuzlöcher gehören auf die lange Achse.",
+          "Die kurze Achse schließt außen bündig ab."
         ]
       ],
       "eye": [
-        0.8,
+        0.75,
         0.65,
-        1
+        -0.9
       ],
       "only": [
         532,
         545,
-        533,
         534,
-        535
+        533
       ],
       "pull": [
         [
@@ -20015,7 +19948,7 @@
             536
           ],
           [
-            -60,
+            78,
             0,
             0
           ]
@@ -20025,11 +19958,16 @@
             537
           ],
           [
-            60,
+            -78,
             0,
             0
           ]
         ]
+      ],
+      "second": [
+        -0.75,
+        0.65,
+        -0.9
       ]
     },
     {
@@ -20041,29 +19979,32 @@
       ],
       "text": [
         [
-          "Press the grey blocks into the second and fourth holes from the axle end."
+          "Push the red blocks onto the ends of the long axle until flush.",
+          "Point both free ends towards the cable socket, parallel to each other."
         ],
         [
-          "Trykk de grå klossene i andre og fjerde hull fra akselenden."
+          "Skyv de røde klossene på den lange akslingen til endene er i flukt med utsiden.",
+          "La begge frie ender peke parallelt mot kabelkontakten."
         ],
         [
-          "Вставь серые блоки во второе и четвёртое отверстия от края с осью."
+          "Надень красные соединители на длинную ось заподлицо с её концами.",
+          "Оба свободных конца должны смотреть в сторону разъёма и быть параллельны."
         ],
         [
-          "Drücke die grauen Blöcke vom Achsende aus ins zweite und vierte Loch."
+          "Schiebe die roten Verbinder bündig auf die Enden der langen Achse.",
+          "Die freien Enden zeigen parallel zur Kabelbuchse."
         ]
       ],
       "eye": [
-        0.5,
-        0.55,
-        -1
+        1,
+        0.45,
+        -0.83
       ],
       "only": [
         532,
         545,
-        533,
         534,
-        535,
+        533,
         536,
         537
       ],
@@ -20073,7 +20014,7 @@
             538
           ],
           [
-            -60,
+            78,
             0,
             0
           ]
@@ -20083,16 +20024,16 @@
             539
           ],
           [
-            60,
+            -78,
             0,
             0
           ]
         ]
       ],
       "second": [
-        -0.5,
-        0.55,
-        -1
+        -1,
+        0.45,
+        -0.83
       ]
     },
     {
@@ -20100,39 +20041,32 @@
       "page": 120,
       "refs": [
         540,
-        541,
-        542,
-        543
+        541
       ],
       "text": [
         [
-          "Press two pins into each grey block.",
-          "The pins point towards the sensor body."
+          "Push a black pin halfway into each red block from the cable side."
         ],
         [
-          "Trykk to pinner i hver grå kloss.",
-          "Pinnene peker mot sensorhuset."
+          "Skyv en svart pinne halvveis inn i hver rød kloss fra kabelsiden."
         ],
         [
-          "Вставь по два штифта в каждый серый блок.",
-          "Штифты направь к корпусу датчика."
+          "Со стороны разъёма вставь по чёрному штифту до половины в каждый красный соединитель."
         ],
         [
-          "Drücke zwei Stifte in jeden grauen Block.",
-          "Die Stifte zeigen zum Sensorgehäuse."
+          "Stecke von der Kabelseite je einen schwarzen Stift halb in jeden roten Verbinder."
         ]
       ],
       "eye": [
-        0.212,
-        -0.574,
-        -0.791
+        0.71,
+        -0.63,
+        -1
       ],
       "only": [
         532,
         545,
-        533,
         534,
-        535,
+        533,
         536,
         537,
         538,
@@ -20142,89 +20076,41 @@
         [
           [
             540,
-            541,
-            542,
-            543
+            541
           ],
           [
             0,
-            -60,
-            0
+            0,
+            -75
           ]
         ]
-      ]
-    },
-    {
-      "id": "touch-wire",
-      "page": 120,
-      "refs": [],
-      "text": [
-        [
-          "Plug a 25 cm cable into the sensor until it clicks."
-        ],
-        [
-          "Sett en 25 cm kabel i sensoren til den klikker på plass."
-        ],
-        [
-          "Вставь кабель 25 см в датчик до щелчка."
-        ],
-        [
-          "Stecke ein 25-cm-Kabel in den Sensor, bis es einrastet."
-        ]
-      ],
-      "eye": [
-        0.8,
-        -0.6,
-        -1
-      ],
-      "routes": [
-        "1-loose"
-      ],
-      "cables": {
-        "25 cm": 1
-      },
-      "only": [
-        532,
-        545,
-        533,
-        534,
-        535,
-        536,
-        537,
-        538,
-        539,
-        540,
-        541,
-        542,
-        543
       ]
     },
     {
       "id": "touch-fit",
       "page": 121,
       "refs": [],
-      "text": [
-        [
-          "Press the four pins into the underside of both long frames.",
-          "Hold the button in as it slides against the red fork."
-        ],
-        [
-          "Trykk de fire pinnene inn på undersiden av begge de lange rammene.",
-          "Hold knappen inne mens den glir mot den røde gaffelen."
-        ],
-        [
-          "Вставь четыре штифта снизу в обе длинные рамы.",
-          "Прижми кнопку к красной вилке со стороны захвата."
-        ],
-        [
-          "Drücke die vier Stifte unten in beide langen Rahmen.",
-          "Halte die Taste gedrückt, bis sie an der roten Gabel anliegt."
-        ]
+      "join": [
+        532,
+        545,
+        534,
+        533,
+        536,
+        537,
+        538,
+        539,
+        540,
+        541
       ],
       "eye": [
-        0.924,
-        0.375,
-        -0.081
+        0.74,
+        -0.59,
+        1
+      ],
+      "second": [
+        -0.74,
+        -0.59,
+        1
       ],
       "away": [
         290,
@@ -20252,52 +20138,108 @@
         312,
         313
       ],
-      "join": [
-        532,
-        545,
-        533,
-        534,
-        535,
-        536,
-        537,
-        538,
-        539,
-        540,
-        541,
-        542,
-        543
-      ],
       "pull": [
         [
           [
             532,
             545,
-            533,
             534,
-            535,
+            533,
             536,
             537,
             538,
             539,
             540,
-            541,
-            542,
-            543
+            541
           ],
           [
             0,
-            135,
-            0
+            0,
+            120
           ]
         ]
       ],
+      "text": [
+        [
+          "Hold the sensor above the axles with the red button facing the load.",
+          "Fit the two pins into the upper black beam. Leave three empty holes between them, centred on the beam.",
+          "Press and release the button. It must spring back."
+        ],
+        [
+          "Hold sensoren over akslingene med den røde knappen mot lasten.",
+          "Trykk pinnene inn i den øvre svarte bjelken. La de tre midterste hullene stå tomme.",
+          "Trykk på knappen og slipp. Den må sprette ut igjen."
+        ],
+        [
+          "Держи датчик над осями красной кнопкой к грузу.",
+          "Вставь штифты в верхнюю чёрную балку. Оставь между ними три пустых отверстия в центре балки.",
+          "Нажми и отпусти кнопку. Она должна вернуться назад."
+        ],
+        [
+          "Halte den Sensor über den Achsen mit dem roten Knopf zur Last.",
+          "Drücke beide Stifte in den oberen schwarzen Balken. Die drei mittleren Löcher bleiben dazwischen frei.",
+          "Drücke den Knopf und lass ihn los. Er muss zurückfedern."
+        ]
+      ]
+    },
+    {
+      "id": "touch-wire",
+      "page": 121,
+      "refs": [],
       "routes": [
         "1-rest"
       ],
-      "second": [
-        -0.924,
-        0.375,
-        -0.081
+      "cables": {
+        "35 cm": 1
+      },
+      "away": [
+        290,
+        291,
+        292,
+        293,
+        294,
+        295,
+        296,
+        297,
+        298,
+        299,
+        300,
+        301,
+        302,
+        303,
+        304,
+        305,
+        306,
+        307,
+        308,
+        309,
+        310,
+        311,
+        312,
+        313
+      ],
+      "eye": [
+        -1,
+        -0.6,
+        0.58
+      ],
+      "text": [
+        [
+          "Plug a 35 cm cable into the touch sensor.",
+          "From behind, run it outside the left arm and above the track."
+        ],
+        [
+          "Sett en 35 cm kabel i trykksensoren.",
+          "Sett bakfra fører du kabelen utenfor venstre arm og over beltet."
+        ],
+        [
+          "Вставь кабель 35 см в датчик касания.",
+          "Если смотреть сзади, проложи кабель снаружи левой руки над гусеницей."
+        ],
+        [
+          "Stecke ein 35 cm langes Kabel in den Berührungssensor.",
+          "Führe das Kabel von hinten gesehen außen am linken Arm über der Raupe entlang."
+        ]
       ]
     },
     {
@@ -20306,26 +20248,26 @@
       "refs": [],
       "text": [
         [
-          "Take the cable over the black beam towards the rear.",
-          "Plug it into port 1."
+          "Click the free end into port 1.",
+          "Keep the cable clear of both jaws, gears and tracks."
         ],
         [
-          "Før kabelen over den svarte bjelken bakover.",
-          "Sett den i port 1."
+          "Klikk den frie enden inn i port 1.",
+          "Hold kabelen unna begge klørne, tannhjulene og beltene."
         ],
         [
-          "Проведи кабель над чёрной балкой назад.",
-          "Вставь его в порт 1."
+          "Вставь свободный конец в порт 1 до щелчка.",
+          "Убедись, что кабель не задевает захват, шестерни и гусеницы."
         ],
         [
-          "Lege das Kabel über den schwarzen Balken nach hinten.",
-          "Stecke es in Anschluss 1."
+          "Lass das freie Ende in Anschluss 1 einrasten.",
+          "Halte das Kabel von beiden Greifarmen, Zahnrädern und Raupen fern."
         ]
       ],
       "eye": [
-        0.5,
-        1,
-        -0.75
+        -1,
+        -0.48,
+        -0.92
       ],
       "routes": [
         "1"
@@ -20921,15 +20863,12 @@
         532,
         533,
         534,
-        535,
         536,
         537,
         538,
         539,
         540,
         541,
-        542,
-        543,
         545
       ]
     },
@@ -21794,15 +21733,12 @@
             532,
             533,
             534,
-            535,
             536,
             537,
             538,
             539,
             540,
             541,
-            542,
-            543,
             545
           ],
           [
@@ -22115,69 +22051,61 @@
       "ends": "device brick",
       "points": [
         [
-          0.0,
-          54.0,
-          16.0
+          0,
+          -86,
+          156
         ],
         [
           0,
-          54,
-          11
+          -86,
+          136
         ],
         [
-          0,
-          45,
-          2
+          -32,
+          -89,
+          106
         ],
         [
-          0,
-          40,
-          -9
+          -103,
+          -120,
+          105
         ],
         [
-          0,
-          41,
-          -23
+          -178,
+          -105,
+          65
         ],
         [
-          0,
-          59,
-          -50
+          -200,
+          -72,
+          -60
         ],
         [
-          0,
-          95,
-          -105
+          -200,
+          -75,
+          -208
         ],
         [
+          -141,
+          -28,
+          -302
+        ],
+        [
+          -80,
           -12,
-          70,
-          -227
-        ],
-        [
-          -46,
-          30,
-          -311
+          -336
         ],
         [
           -57,
-          -36,
-          -318
+          -38,
+          -317
         ],
         [
-          -57.0,
-          -59.060888000000006,
-          -295.17624500000005
+          -57,
+          -59.061,
+          -295.176
         ]
-      ],
-      "fold": true,
-      "flat": {
-        "3": [
-          1,
-          0,
-          0
-        ]
-      }
+      ]
     },
     "4": {
       "ends": "device brick",
@@ -22424,89 +22352,53 @@
         ]
       ]
     },
-    "1-loose": {
-      "ends": "device",
-      "away": true,
-      "points": [
-        [
-          0,
-          189,
-          16
-        ],
-        [
-          0,
-          189,
-          -24
-        ],
-        [
-          0,
-          205,
-          -161
-        ],
-        [
-          0,
-          201,
-          -326
-        ],
-        [
-          0,
-          192,
-          -467
-        ],
-        [
-          0,
-          192,
-          -487
-        ]
-      ]
-    },
     "1-rest": {
       "ends": "device",
       "points": [
         [
-          0.0,
-          54.0,
-          16.0
+          0,
+          -86,
+          156
         ],
         [
           0,
-          54,
-          11
+          -86,
+          136
         ],
         [
-          0,
-          45,
-          2
+          -32,
+          -89,
+          106
         ],
         [
-          0,
-          40,
-          -9
+          -103,
+          -120,
+          105
         ],
         [
-          0,
-          41,
-          -23
+          -178,
+          -105,
+          65
         ],
         [
-          0,
-          59,
-          -50
+          -200,
+          -72,
+          -60
         ],
         [
-          0,
-          95,
-          -105
+          -200,
+          -75,
+          -208
         ],
         [
-          -12,
-          70,
-          -227
+          -141,
+          -28,
+          -302
         ],
         [
-          -46,
-          30,
-          -311
+          -90,
+          -9,
+          -332
         ],
         [
           -57,
@@ -22519,14 +22411,6 @@
           -365
         ]
       ],
-      "fold": true,
-      "flat": {
-        "3": [
-          1,
-          0,
-          0
-        ]
-      },
       "level": [
         0,
         0,
@@ -22793,6 +22677,16 @@
           -0.468,
           -0.883,
           0.041
+        ]
+      ]
+    ],
+    "touch-wire": [
+      [
+        0,
+        [
+          -0.4,
+          -1,
+          -0.62
         ]
       ]
     ]
@@ -23318,15 +23212,12 @@
       545,
       533,
       534,
-      535,
       536,
       537,
       538,
       539,
       540,
-      541,
-      542,
-      543
+      541
     ],
     "eye": [
       0.65,

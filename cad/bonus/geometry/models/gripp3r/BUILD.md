@@ -8,7 +8,7 @@ Use one LEGO MINDSTORMS EV3 Home Edition set 31313. Use the rechargeable battery
 
 Use [model.ldr](model.ldr) for part positions and [plan.json](plan.json) for step order, views, cable paths and captions in English, Norwegian Bokmål, Russian and German. Each step has a source page. The short wiring test on LEGO page 23 is optional and the guide shows permanent connections only.
 
-Count each segmented rubber belt as one part. The touch sensor also counts as one. Its housing 99385c01 and captive button 99386 are drawn separately to show the fork holding the button in. The button slides inside its housing without a pin. A static connection graph can report it as a loose part. The four tyres around the load are a stretch fit.
+Count each segmented rubber belt as one part. The touch sensor also counts as one. Its housing 99385c01 and captive button 99386 are drawn separately to show the red button released. The button slides inside its housing without a pin. A static connection graph can report it as a loose part. The four tyres around the load are a stretch fit.
 
 ## Rebuilding the pictures
 
@@ -29,4 +29,4 @@ python ldraw/check.py cad
 
 ## Credits
 
-Design by LEGO. Redrawn by Andrey Chesnokov for Brick Studio with the hinge and wrist adjustments described above. Drawings [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Parts from [LDraw.org](https://www.ldraw.org/), CC BY 2.0 and 4.0.
+Design by LEGO. Redrawn by Andrey Chesnokov for Brick Studio with the hinge and wrist adjustments described above and the [front touch sensor mount](CREDITS.md). Drawings [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Parts from [LDraw.org](https://www.ldraw.org/), CC BY 2.0 and 4.0.
