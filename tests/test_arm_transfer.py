@@ -19,7 +19,7 @@ from robot import brick_lesson
 # extra 100 ms settling delay between poses, including after each return.
 HOME = (("C", 8), ("C", 8), ("C", 8), ("C", 6))
 STROKES = (("C", -30), *HOME, ("B", 30), ("A", 35), ("B", -28),
-           ("C", -30), ("C", -48), ("B", 32), ("A", -35), ("B", -32),
+           ("C", -30), ("C", -48), ("B", 32), ("A", -35), ("B", -34),
            ("C", 48), *HOME)
 GATES = (0, 1, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 18)
 TRAVEL = tuple((3020 + i*20 + 100*sum(0 < g <= i for g in GATES), port, angle)
@@ -98,6 +98,13 @@ class ArmTransfer(TestCase):
         moves, result, _ = run(counts=encoder_counts(adjusted))
         self.assertEqual(result, Result.DONE)
         self.assertEqual(moves[11], ("A", -33))
+
+    def test_each_run_commands_all_three_shafts_back_to_the_start(self):
+        for port in "ABC":
+            self.assertEqual(sum(angle for p, angle in STROKES if p == port), 0)
+        raised = list(TRAVEL)
+        raised[12] = (TRAVEL[12][0], "B", -35)
+        self.abort(13, counts=encoder_counts(raised))
 
     def test_runtime_devices_and_remap(self):
         for i, kind in enumerate((7, 8, 126)):

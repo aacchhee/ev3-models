@@ -192,10 +192,11 @@ is the unloaded check.
 Only after the [adult preflight](robots/robot-arm/START.md), the separate
 `examples.core.arm_transfer` example calls `transfer_foam()`. It requires
 Enter at launch, then Enter released and Up held. It verifies all three
-signed shaft angles to ±2 counts at each boundary, including the two
+signed shaft angles to ±2 counts at each pose, including the two
 holding axes. It checks switch state and requires at least 32% reflection
 at the raised positions. It cannot detect a slipping jaw or a missed gear.
 Motor B targets +30 at pickup, +2 in transit and +34 at placement.
+After opening, B returns to its original zero. A reading above level aborts.
 C targets −78 during placement. From 10° clear, C approaches the original
 index in up to four steps of at most 8 motor degrees (150 ms per step).
 The switch and index must agree after braking. A stays at +35 until set-down.
