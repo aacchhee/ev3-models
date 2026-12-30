@@ -467,7 +467,7 @@
     {
       "text": [
         "Hold the gear in the opening until the axle is in.",
-        "Hold tannhjulet i åpningen til akslingen er på plass.",
+        "Hold tannhjulet i åpningen til akselen er på plass.",
         "Держите шестерню в проёме до установки оси.",
         "Halte das Zahnrad in der Öffnung, bis die Achse sitzt."
       ],
@@ -1667,7 +1667,7 @@
     {
       "text": [
         "Slide the axle through the red hub. Stop at the collar.",
-        "Skyv akslingen gjennom det røde navet til kragen stopper den.",
+        "Skyv akselen gjennom det røde navet til kragen stopper den.",
         "Проденьте ось через красную ступицу до упора.",
         "Schiebe die Achse bis zum Anschlag durch die rote Nabe."
       ],
@@ -1714,7 +1714,7 @@
     {
       "text": [
         "Slide the axle through the red hub. Stop at the collar.",
-        "Skyv akslingen gjennom det røde navet til kragen stopper den.",
+        "Skyv akselen gjennom det røde navet til kragen stopper den.",
         "Проденьте ось через красную ступицу до упора.",
         "Schiebe die Achse bis zum Anschlag durch die rote Nabe."
       ],
@@ -1723,20 +1723,20 @@
     },
     {
       "text": [
-        "Slip the beam into the motor fork. Line it up with the two holes.",
-        "Skyv bjelken inn i motorgaffelen. Rett den inn mot de to hullene.",
-        "Вставьте балку в вилку мотора. Совместите два отверстия.",
-        "Schiebe den Träger in die Motorgabel. Richte ihn an beiden Löchern aus."
+        "Slip the beam into the motor fork. Leave two of its holes above the fork.\nThe beam is loose until step 187.",
+        "Skyv bjelken inn i motorgaffelen. La to av hullene i bjelken stå over gaffelen.\nBjelken er løs til trinn 187.",
+        "Вставьте балку в вилку мотора. Два отверстия балки должны остаться над вилкой.\nДо шага 187 балка не закреплена.",
+        "Schiebe den Träger in die Motorgabel. Lass zwei seiner Löcher über der Gabel.\nDer Träger ist bis Schritt 187 lose."
       ],
       "parts": "32316-0:1",
       "detail": 1
     },
     {
       "text": [
-        "Slip the beam into the motor fork. Line it up with the two holes.",
-        "Skyv bjelken inn i motorgaffelen. Rett den inn mot de to hullene.",
-        "Вставьте балку в вилку мотора. Совместите два отверстия.",
-        "Schiebe den Träger in die Motorgabel. Richte ihn an beiden Löchern aus."
+        "Slip the beam into the motor fork. Leave two of its holes above the fork.\nThe beam is loose until step 187.",
+        "Skyv bjelken inn i motorgaffelen. La to av hullene i bjelken stå over gaffelen.\nBjelken er løs til trinn 187.",
+        "Вставьте балку в вилку мотора. Два отверстия балки должны остаться над вилкой.\nДо шага 187 балка не закреплена.",
+        "Schiebe den Träger in die Motorgabel. Lass zwei seiner Löcher über der Gabel.\nDer Träger ist bis Schritt 187 lose."
       ],
       "parts": "32316-0:1",
       "detail": 1
@@ -1754,7 +1754,7 @@
     {
       "text": [
         "Slide the axle through the fork and the black beam. Both ends should be flush.",
-        "Skyv akslingen gjennom gaffelen og den svarte bjelken. Begge endene skal flukte med sidene.",
+        "Skyv akselen gjennom gaffelen og den svarte bjelken. Begge endene skal flukte med sidene.",
         "Вставьте ось через вилку и чёрную балку. Оба конца должны быть заподлицо с боковыми гранями.",
         "Schiebe die Achse durch die Gabel und den schwarzen Träger. Beide Enden sollen bündig sein."
       ],
@@ -1763,7 +1763,7 @@
     {
       "text": [
         "Slide the axle through the fork and the black beam. Both ends should be flush.",
-        "Skyv akslingen gjennom gaffelen og den svarte bjelken. Begge endene skal flukte med sidene.",
+        "Skyv akselen gjennom gaffelen og den svarte bjelken. Begge endene skal flukte med sidene.",
         "Вставьте ось через вилку и чёрную балку. Оба конца должны быть заподлицо с боковыми гранями.",
         "Schiebe die Achse durch die Gabel und den schwarzen Träger. Beide Enden sollen bündig sein."
       ],

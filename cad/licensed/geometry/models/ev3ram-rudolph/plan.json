@@ -2764,7 +2764,7 @@
           "Hold the gear in the opening until the axle is in."
         ],
         [
-          "Hold tannhjulet i åpningen til akslingen er på plass."
+          "Hold tannhjulet i åpningen til akselen er på plass."
         ],
         [
           "Держите шестерню в проёме до установки оси."
@@ -11347,7 +11347,7 @@
           "Slide the axle through the red hub. Stop at the collar."
         ],
         [
-          "Skyv akslingen gjennom det røde navet til kragen stopper den."
+          "Skyv akselen gjennom det røde navet til kragen stopper den."
         ],
         [
           "Проденьте ось через красную ступицу до упора."
@@ -11887,7 +11887,7 @@
           "Slide the axle through the red hub. Stop at the collar."
         ],
         [
-          "Skyv akslingen gjennom det røde navet til kragen stopper den."
+          "Skyv akselen gjennom det røde navet til kragen stopper den."
         ],
         [
           "Проденьте ось через красную ступицу до упора."
@@ -11998,16 +11998,20 @@
       ],
       "text": [
         [
-          "Slip the beam into the motor fork. Line it up with the two holes."
+          "Slip the beam into the motor fork. Leave two of its holes above the fork.",
+          "The beam is loose until step 187."
         ],
         [
-          "Skyv bjelken inn i motorgaffelen. Rett den inn mot de to hullene."
+          "Skyv bjelken inn i motorgaffelen. La to av hullene i bjelken stå over gaffelen.",
+          "Bjelken er løs til trinn 187."
         ],
         [
-          "Вставьте балку в вилку мотора. Совместите два отверстия."
+          "Вставьте балку в вилку мотора. Два отверстия балки должны остаться над вилкой.",
+          "До шага 187 балка не закреплена."
         ],
         [
-          "Schiebe den Träger in die Motorgabel. Richte ihn an beiden Löchern aus."
+          "Schiebe den Träger in die Motorgabel. Lass zwei seiner Löcher über der Gabel.",
+          "Der Träger ist bis Schritt 187 lose."
         ]
       ],
       "eye": [
@@ -12118,16 +12122,20 @@
       ],
       "text": [
         [
-          "Slip the beam into the motor fork. Line it up with the two holes."
+          "Slip the beam into the motor fork. Leave two of its holes above the fork.",
+          "The beam is loose until step 187."
         ],
         [
-          "Skyv bjelken inn i motorgaffelen. Rett den inn mot de to hullene."
+          "Skyv bjelken inn i motorgaffelen. La to av hullene i bjelken stå over gaffelen.",
+          "Bjelken er løs til trinn 187."
         ],
         [
-          "Вставьте балку в вилку мотора. Совместите два отверстия."
+          "Вставьте балку в вилку мотора. Два отверстия балки должны остаться над вилкой.",
+          "До шага 187 балка не закреплена."
         ],
         [
-          "Schiebe den Träger in die Motorgabel. Richte ihn an beiden Löchern aus."
+          "Schiebe den Träger in die Motorgabel. Lass zwei seiner Löcher über der Gabel.",
+          "Der Träger ist bis Schritt 187 lose."
         ]
       ],
       "eye": [
@@ -12353,7 +12361,7 @@
           "Slide the axle through the fork and the black beam. Both ends should be flush."
         ],
         [
-          "Skyv akslingen gjennom gaffelen og den svarte bjelken. Begge endene skal flukte med sidene."
+          "Skyv akselen gjennom gaffelen og den svarte bjelken. Begge endene skal flukte med sidene."
         ],
         [
           "Вставьте ось через вилку и чёрную балку. Оба конца должны быть заподлицо с боковыми гранями."
@@ -12460,7 +12468,7 @@
           "Slide the axle through the fork and the black beam. Both ends should be flush."
         ],
         [
-          "Skyv akslingen gjennom gaffelen og den svarte bjelken. Begge endene skal flukte med sidene."
+          "Skyv akselen gjennom gaffelen og den svarte bjelken. Begge endene skal flukte med sidene."
         ],
         [
           "Вставьте ось через вилку и чёрную балку. Оба конца должны быть заподлицо с боковыми гранями."
@@ -14153,7 +14161,8 @@
             136,
             137,
             138,
-            139
+            139,
+            229
           ],
           [
             0,

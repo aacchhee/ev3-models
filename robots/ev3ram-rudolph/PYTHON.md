@@ -1,6 +1,6 @@
 # Rudolph the Reindeer
 
-A moves Rudolph’s own right front leg and D his left one. The ready program leaves both motors, the infrared sensor on 4 and the remote unused. Use them in a program of your own.
+A turns the wheel on Rudolph’s own right front leg and D the one on his left. At plus speed both roll towards the nose. The ready program leaves both motors, the infrared sensor on 4 and the remote unused. Use them in a program of your own.
 
 The 20-tooth gear on B turns a 12-tooth gear. Six motor degrees move the antlers ten degrees the other way.
 

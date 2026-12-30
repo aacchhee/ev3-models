@@ -972,7 +972,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 **NB**
 
-1. Hold tannhjulet i åpningen til akslingen er på plass.
+1. Hold tannhjulet i åpningen til akselen er på plass.
 
 **RU**
 
@@ -3644,7 +3644,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 **NB**
 
-1. Skyv akslingen gjennom det røde navet til kragen stopper den.
+1. Skyv akselen gjennom det røde navet til kragen stopper den.
 
 **RU**
 
@@ -3748,7 +3748,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 **NB**
 
-1. Skyv akslingen gjennom det røde navet til kragen stopper den.
+1. Skyv akselen gjennom det røde navet til kragen stopper den.
 
 **RU**
 
@@ -3764,19 +3764,23 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 **EN**
 
-1. Slip the beam into the motor fork. Line it up with the two holes.
+1. Slip the beam into the motor fork. Leave two of its holes above the fork.
+2. The beam is loose until step 187.
 
 **NB**
 
-1. Skyv bjelken inn i motorgaffelen. Rett den inn mot de to hullene.
+1. Skyv bjelken inn i motorgaffelen. La to av hullene i bjelken stå over gaffelen.
+2. Bjelken er løs til trinn 187.
 
 **RU**
 
-1. Вставьте балку в вилку мотора. Совместите два отверстия.
+1. Вставьте балку в вилку мотора. Два отверстия балки должны остаться над вилкой.
+2. До шага 187 балка не закреплена.
 
 **DE**
 
-1. Schiebe den Träger in die Motorgabel. Richte ihn an beiden Löchern aus.
+1. Schiebe den Träger in die Motorgabel. Lass zwei seiner Löcher über der Gabel.
+2. Der Träger ist bis Schritt 187 lose.
 
 ### 186 / 210
 
@@ -3784,19 +3788,23 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 **EN**
 
-1. Slip the beam into the motor fork. Line it up with the two holes.
+1. Slip the beam into the motor fork. Leave two of its holes above the fork.
+2. The beam is loose until step 187.
 
 **NB**
 
-1. Skyv bjelken inn i motorgaffelen. Rett den inn mot de to hullene.
+1. Skyv bjelken inn i motorgaffelen. La to av hullene i bjelken stå over gaffelen.
+2. Bjelken er løs til trinn 187.
 
 **RU**
 
-1. Вставьте балку в вилку мотора. Совместите два отверстия.
+1. Вставьте балку в вилку мотора. Два отверстия балки должны остаться над вилкой.
+2. До шага 187 балка не закреплена.
 
 **DE**
 
-1. Schiebe den Träger in die Motorgabel. Richte ihn an beiden Löchern aus.
+1. Schiebe den Träger in die Motorgabel. Lass zwei seiner Löcher über der Gabel.
+2. Der Träger ist bis Schritt 187 lose.
 
 ### 187 / 210
 
@@ -3828,7 +3836,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 **NB**
 
-1. Skyv akslingen gjennom gaffelen og den svarte bjelken. Begge endene skal flukte med sidene.
+1. Skyv akselen gjennom gaffelen og den svarte bjelken. Begge endene skal flukte med sidene.
 
 **RU**
 
@@ -3848,7 +3856,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 **NB**
 
-1. Skyv akslingen gjennom gaffelen og den svarte bjelken. Begge endene skal flukte med sidene.
+1. Skyv akselen gjennom gaffelen og den svarte bjelken. Begge endene skal flukte med sidene.
 
 **RU**
 
