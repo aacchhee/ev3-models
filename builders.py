@@ -417,6 +417,12 @@ class Spirograph(Mechanism):
 class SampleLab(Mechanism):
     """Check the echo from the loaded reference plate."""
 
+    def motor(self, *args, **kwargs):
+        raise ValueError("this measuring bench has no motors")
+
+    def stop_all(self):
+        raise ValueError("this measuring bench has no motors")
+
     @command
     def signal_echo(self):
         self.led("green")
