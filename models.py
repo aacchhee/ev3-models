@@ -318,6 +318,8 @@ class RobotArmH25(CheckedMotors, Mechanism):
                     reading = Expr("var", "arm.here")
                 delta = Expr("-", args=(reading, Expr("int", target)))
                 errors.append(Compare(Expr("abs", args=(delta,)), ">", Expr("int", 2)))
+                if port == ARM_LIFT and target == 0:
+                    errors.append(Compare(reading, "<", zero))
             self._arm_gate(errors, "Check keys, references and grip, lift and swivel angles")
 
         def move(port, target):
@@ -353,7 +355,7 @@ class RobotArmH25(CheckedMotors, Mechanism):
         move(ARM_BASE, -78)
         move(ARM_LIFT, 34)   # Seat the foam before opening, even with ±2 counts.
         move(ARM_GRIP, 0)
-        move(ARM_LIFT, 2)
+        move(ARM_LIFT, 0)    # Undo the whole dip before another start.
         move(ARM_BASE, -30)
         move(ARM_BASE, 0)
         check()
