@@ -9,7 +9,7 @@ both:
   text:
     - ["Best with the rechargeable battery. You charge it in the finished robot, through the socket below ports 1 to 4.", "Det oppladbare batteriet passer best. Du lader det i den ferdige roboten, i kontakten under port 1 til 4.", "Лучше всего подходит аккумулятор. Его можно заряжать прямо в роботе через гнездо под портами 1–4.", "Am besten passt der Akku. Du lädst ihn im fertigen Roboter, die Buchse liegt unter den Anschlüssen 1 bis 4."]
     - ["6 AA batteries also fit, but some parts must come off to change them.", "6 AA-batterier passer også, men noen deler må av når du bytter dem.", "6 батареек AA тоже подходят, но для их замены придётся снять несколько деталей.", "6 AA-Batterien passen auch, aber zum Wechseln müssen einige Teile ab."]
-  robots: [cor3, homi3, wytch3, rac3r, bobb3e, plott3r, sambot, discovery, endeavour, droidbot-2, compact-bot, color-sorter, gyro-boy, robot-arm, driving-base, puppy, droidbot-jr, enterprise, upright-rover-core, raised-load-cart, passive-scoop, cyberbot, flipper-sumo, four-wheel-sumo, nxt-driving-base, nxt-camp-bot, nxtbot, el3ctric-guitar, ev3ram-clock-2, sh3ll-game, kraz3]
+  robots: [cor3, homi3, wytch3, rac3r, bobb3e, plott3r, sambot, discovery, endeavour, droidbot-2, compact-bot, color-sorter, gyro-boy, robot-arm, driving-base, puppy, droidbot-jr, enterprise, upright-rover-core, raised-load-cart, passive-scoop, cyberbot, flipper-sumo, four-wheel-sumo, nxt-driving-base, nxt-camp-bot, nxtbot, el3ctric-guitar, ev3ram-clock-2, kraz3]
 behind:
   text:
     - ["Best with the rechargeable battery. You charge it in the finished robot, from behind: the socket is above ports 1 to 4, between the two large motors.", "Det oppladbare batteriet passer best. Du lader det i den ferdige roboten, bakfra: Kontakten er over port 1 til 4, mellom de to store motorene.", "Лучше всего подходит аккумулятор. Его можно заряжать прямо в роботе, сзади: гнездо находится над портами 1–4, между двумя большими моторами.", "Am besten passt der Akku. Du lädst ihn im fertigen Roboter, von hinten: Die Buchse liegt über den Anschlüssen 1 bis 4, zwischen den zwei großen Motoren."]
@@ -25,7 +25,7 @@ open:
   text:
     - ["Best with the rechargeable battery. You charge it in the finished robot, through the socket below ports 1 to 4.", "Det oppladbare batteriet passer best. Du lader det i den ferdige roboten, i kontakten under port 1 til 4.", "Лучше всего подходит аккумулятор. Его можно заряжать прямо в роботе через гнездо под портами 1–4.", "Am besten passt der Akku. Du lädst ihn im fertigen Roboter, die Buchse liegt unter den Anschlüssen 1 bis 4."]
     - ["6 AA batteries also fit. The battery lid stays free.", "6 AA-batterier passer også. Batterilokket er lett å komme til.", "6 батареек AA тоже подходят. Крышка батарейного отсека остаётся свободной.", "6 AA-Batterien passen auch. Der Batteriedeckel bleibt frei zugänglich."]
-  robots: [simple-sugo, droidbot-model-c]
+  robots: [sh3ll-game, simple-sugo, droidbot-model-c]
 candy:
   text:
     - ["Use the rechargeable battery. Charge it in the machine below ports 1 to 4.", "Bruk det oppladbare batteriet. Lad det i automaten under port 1 til 4.", "Используйте аккумулятор. Заряжайте его прямо в автомате через гнездо под портами 1–4.", "Nimm den Akku. Lade ihn im Automaten über die Buchse unter den Anschlüssen 1 bis 4."]

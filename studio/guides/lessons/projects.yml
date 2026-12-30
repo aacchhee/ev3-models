@@ -648,6 +648,8 @@ robots:
   - models: ["sh3ll-game"]
     summary: ["Moving cups hide a token and test your memory.","Begre som flytter seg skjuler en brikke og tester hukommelsen.","Подвижные стаканчики прячут фишку и проверяют память.","Bewegliche Becher verstecken einen Spielstein und testen dein Gedächtnis."]
     projects: ["shell","undo","buttons"]
+    use:
+      - ["Open examples/robotsquare.py in a text editor and find sh3ll_game. Follow the EV3 Models README to install the examples. In the project folder run python -m examples sh3ll-game --steps to follow two swaps offline.", "Åpne examples/robotsquare.py i et tekstredigeringsprogram og finn sh3ll_game. Følg oppsettet i README for EV3 Models og kjør python -m examples sh3ll-game --steps i prosjektmappen. Følg to bytter uten å koble til EV3.", "Откройте examples/robotsquare.py в текстовом редакторе и найдите sh3ll_game. Выполните установку по README проекта EV3 Models и запустите в папке проекта команду python -m examples sh3ll-game --steps. Проследите за двумя перестановками без подключения EV3.", "Öffne examples/robotsquare.py im Texteditor und suche sh3ll_game. Folge der Einrichtung in der README von EV3 Models und führe im Projektordner python -m examples sh3ll-game --steps aus. Verfolge zwei Wechsel ohne angeschlossenen EV3."]
   - models: ["el3ctric-guitar"]
     summary: ["A sensor reads hand position along the neck. A touch switch acts as the pick.","En sensor måler håndstillingen på halsen. En bryter fungerer som plekter.","Датчик определяет положение руки на грифе. Кнопка заменяет медиатор.","Ein Sensor erkennt die Handposition am Hals. Ein Taster dient als Plektrum."]
     projects: ["fret","range","dots"]
