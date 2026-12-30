@@ -388,9 +388,9 @@
           -160.0
         ],
         [
-          -530.0,
-          -80.0,
-          -102.0
+          -545,
+          -80,
+          -94
         ],
         [
           -488.0,
@@ -520,19 +520,19 @@
           165.0
         ],
         [
-          -159.0,
-          -102.0,
-          170.0
+          -185,
+          -102,
+          168
         ],
         [
-          -259.0,
-          -115.0,
-          116.0
+          -306,
+          -115,
+          111
         ],
         [
-          -234.0,
-          -112.0,
-          62.0
+          -297,
+          -112,
+          57
         ],
         [
           -254.0,
@@ -632,14 +632,14 @@
           -280.0
         ],
         [
-          239.0,
-          -8.0,
-          -285.0
+          237,
+          32,
+          -285
         ],
         [
-          334.0,
-          -42.0,
-          -282.0
+          323,
+          -27,
+          -303
         ],
         [
           431.0,
@@ -673,6 +673,202 @@
           -0.0035,
           44.0,
           0.0
+        ],
+        [
+          44.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "A-service": {
+      "plugs": [
+        261,
+        262
+      ],
+      "cm": 25,
+      "points": [
+        [
+          -454,
+          -91,
+          -160
+        ],
+        [
+          -495,
+          -91,
+          -160
+        ],
+        [
+          -530,
+          -80,
+          -102
+        ],
+        [
+          -488,
+          -78,
+          -21
+        ],
+        [
+          -360.0,
+          -90.0,
+          -5.0
+        ],
+        [
+          -279.0,
+          -112.0,
+          -37.0
+        ],
+        [
+          -218.0,
+          -112.0,
+          -37.0
+        ]
+      ],
+      "colour": 901,
+      "moves": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -44.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "D-service": {
+      "plugs": [
+        263,
+        264
+      ],
+      "cm": 50,
+      "points": [
+        [
+          394,
+          -91,
+          -160
+        ],
+        [
+          445,
+          -91,
+          -160
+        ],
+        [
+          475,
+          -91,
+          -70
+        ],
+        [
+          414,
+          -91,
+          65
+        ],
+        [
+          200.0,
+          -93.0,
+          165.0
+        ],
+        [
+          -185,
+          -102,
+          168
+        ],
+        [
+          -306,
+          -115,
+          111
+        ],
+        [
+          -297,
+          -112,
+          57
+        ],
+        [
+          -254.0,
+          -112.0,
+          47.0
+        ],
+        [
+          -218.0,
+          -112.0,
+          47.0
+        ]
+      ],
+      "colour": 902,
+      "moves": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -44.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "4-service": {
+      "plugs": [
+        265,
+        266
+      ],
+      "cm": 35,
+      "points": [
+        [
+          216,
+          -36,
+          -280
+        ],
+        [
+          216,
+          -23,
+          -280
+        ],
+        [
+          239,
+          -8,
+          -285
+        ],
+        [
+          334,
+          -42,
+          -282
+        ],
+        [
+          431.0,
+          -47.0,
+          -169.0
+        ],
+        [
+          353.0,
+          -58.0,
+          -12.0
+        ],
+        [
+          240.0,
+          -83.0,
+          68.0
+        ],
+        [
+          202.0,
+          -112.0,
+          77.0
+        ],
+        [
+          158.0,
+          -112.0,
+          77.0
+        ]
+      ],
+      "colour": 904,
+      "moves": [
+        [
+          0,
+          0,
+          0
         ],
         [
           44.0,
@@ -3375,7 +3571,7 @@
         ],
         [
           "Sett sammen de to delene ved de merkede hullene.",
-          "Den røde bjelken kan fortsatt dreies. Steg 63 låser den."
+          "Den røde bjelken kan fortsatt dreies. Trinn 63 låser den."
         ],
         [
           "Соедините узлы по отмеченным отверстиям.",
@@ -3383,7 +3579,7 @@
         ],
         [
           "Verbinde die Baugruppen an den markierten Löchern.",
-          "Der rote Träger lässt sich noch drehen. Schritt 63 sperrt ihn."
+          "Der rote Balken lässt sich noch drehen. Schritt 63 sperrt ihn."
         ]
       ],
       "eye": [
@@ -3782,7 +3978,7 @@
         ],
         [
           "1 × Dobbeltbøyd bjelke 3 × 3,8 × 7",
-          "Bjelken kan fortsatt dreies. Steg 67 låser den."
+          "Bjelken kan fortsatt dreies. Trinn 67 låser den."
         ],
         [
           "1 × Дважды согнутая балка 3 × 3,8 × 7",
@@ -4226,9 +4422,9 @@
         ]
       ],
       "eye": [
-        -0.55,
-        -0.28,
-        0.96
+        -0.85,
+        -0.92,
+        0.36
       ],
       "only": [
         1,
@@ -4313,7 +4509,23 @@
         80
       ],
       "page": 24,
-      "sourceStep": 20
+      "sourceStep": 20,
+      "turned": [
+        81
+      ],
+      "pull": [
+        [
+          [
+            81
+          ],
+          [
+            -95,
+            0,
+            0
+          ]
+        ]
+      ],
+      "over": true
     },
     {
       "id": "fit-82",
@@ -4466,9 +4678,9 @@
         ]
       ],
       "eye": [
-        -0.08080939750840484,
-        -0.37460659341591207,
-        -0.9236556400757018
+        0.84,
+        -0.58,
+        -0.75
       ],
       "only": [
         1,
@@ -4558,7 +4770,38 @@
       "sourceStep": 21,
       "turned": [
         83
-      ]
+      ],
+      "pull": [
+        [
+          [
+            83
+          ],
+          [
+            0,
+            0,
+            -105
+          ]
+        ]
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 82,
+        "show": [
+          83
+        ],
+        "hub": 83,
+        "eye": [
+          1,
+          0,
+          0
+        ],
+        "width": 47,
+        "window": [
+          15,
+          65
+        ],
+        "overhang": 5
+      }
     },
     {
       "id": "fit-84",
@@ -4821,9 +5064,9 @@
         ]
       ],
       "eye": [
-        0.67,
-        -0.65,
-        -1
+        0.84,
+        -0.58,
+        0.75
       ],
       "only": [
         1,
@@ -4916,7 +5159,38 @@
       "sourceStep": 21,
       "turned": [
         86
-      ]
+      ],
+      "pull": [
+        [
+          [
+            86
+          ],
+          [
+            0,
+            0,
+            105
+          ]
+        ]
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 82,
+        "show": [
+          86
+        ],
+        "hub": 86,
+        "eye": [
+          1,
+          0,
+          0
+        ],
+        "width": 47,
+        "window": [
+          -65,
+          -15
+        ],
+        "overhang": 5
+      }
     },
     {
       "id": "fit-87",
@@ -7941,7 +8215,7 @@
         ],
         [
           "Sett sammen de to delene ved de merkede hullene.",
-          "Den røde bjelken kan fortsatt dreies. Steg 140 låser den."
+          "Den røde bjelken kan fortsatt dreies. Trinn 140 låser den."
         ],
         [
           "Соедините узлы по отмеченным отверстиям.",
@@ -7949,7 +8223,7 @@
         ],
         [
           "Verbinde die Baugruppen an den markierten Löchern.",
-          "Der rote Träger lässt sich noch drehen. Schritt 140 sperrt ihn."
+          "Der rote Balken lässt sich noch drehen. Schritt 140 sperrt ihn."
         ]
       ],
       "eye": [
@@ -8348,7 +8622,7 @@
         ],
         [
           "1 × Dobbeltbøyd bjelke 3 × 3,8 × 7",
-          "Bjelken kan fortsatt dreies. Steg 144 låser den."
+          "Bjelken kan fortsatt dreies. Trinn 144 låser den."
         ],
         [
           "1 × Дважды согнутая балка 3 × 3,8 × 7",
@@ -8792,9 +9066,9 @@
         ]
       ],
       "eye": [
-        0.55,
-        -0.28,
-        0.96
+        0.85,
+        -0.92,
+        0.36
       ],
       "only": [
         89,
@@ -8879,7 +9153,23 @@
         168
       ],
       "page": 52,
-      "sourceStep": 43
+      "sourceStep": 43,
+      "turned": [
+        169
+      ],
+      "pull": [
+        [
+          [
+            169
+          ],
+          [
+            95,
+            0,
+            0
+          ]
+        ]
+      ],
+      "over": true
     },
     {
       "id": "fit-170",
@@ -9032,9 +9322,9 @@
         ]
       ],
       "eye": [
-        -0.08080939750840484,
-        -0.37460659341591207,
-        -0.9236556400757018
+        -0.84,
+        -0.58,
+        -0.75
       ],
       "only": [
         89,
@@ -9124,7 +9414,38 @@
       "sourceStep": 44,
       "turned": [
         171
-      ]
+      ],
+      "pull": [
+        [
+          [
+            171
+          ],
+          [
+            0,
+            0,
+            -105
+          ]
+        ]
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 170,
+        "show": [
+          171
+        ],
+        "hub": 171,
+        "eye": [
+          1,
+          0,
+          0
+        ],
+        "width": 47,
+        "window": [
+          15,
+          65
+        ],
+        "overhang": 5
+      }
     },
     {
       "id": "fit-172",
@@ -9387,9 +9708,9 @@
         ]
       ],
       "eye": [
-        -0.67,
-        -0.65,
-        -1
+        -0.84,
+        -0.58,
+        0.75
       ],
       "only": [
         89,
@@ -9482,7 +9803,38 @@
       "sourceStep": 44,
       "turned": [
         174
-      ]
+      ],
+      "pull": [
+        [
+          [
+            174
+          ],
+          [
+            0,
+            0,
+            105
+          ]
+        ]
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 170,
+        "show": [
+          174
+        ],
+        "hub": 174,
+        "eye": [
+          1,
+          0,
+          0
+        ],
+        "width": 47,
+        "window": [
+          -65,
+          -15
+        ],
+        "overhang": 5
+      }
     },
     {
       "id": "fit-175",
@@ -10523,26 +10875,26 @@
       ],
       "text": [
         [
-          "Push the red bush up from below into the gap between the two tyres.",
+          "Slide the red bush in from the tray side between the tyres.",
           "Hold it between the two bent beams for step 179."
         ],
         [
-          "Skyv den røde hylsen opp nedenfra i åpningen mellom de to dekkene.",
+          "Skyv den røde bøssingen inn fra brettsiden mellom dekkene.",
           "Hold den mellom de to bøyde bjelkene til trinn 179."
         ],
         [
-          "Снизу вставьте красную втулку в зазор между двумя шинами.",
+          "Вставьте красную втулку между шинами со стороны лотка.",
           "Удерживайте её между двумя изогнутыми балками на шаге 179."
         ],
         [
-          "Schiebe die rote Buchse von unten in die Lücke zwischen den beiden Reifen.",
+          "Schiebe die rote Buchse von der Ablage aus zwischen die Reifen.",
           "Halte sie für Schritt 179 zwischen den beiden gebogenen Trägern."
         ]
       ],
       "eye": [
-        -0.08,
-        0.37,
-        -0.92
+        0.35,
+        0.17,
+        -1
       ],
       "page": 82,
       "sourceStep": 54,
@@ -10552,16 +10904,16 @@
             208
           ],
           [
+            79,
             0,
-            55,
             0
           ]
         ]
       ],
       "second": [
-        1,
-        -0.28,
-        0
+        0.52,
+        -0.34,
+        0.91
       ]
     },
     {
@@ -10706,33 +11058,33 @@
       ],
       "text": [
         [
-          "Push the red bush up from below into the gap between the two tyres.",
+          "Slide the red bush in from the tray side between the tyres.",
           "Hold it between the two bent beams for step 184."
         ],
         [
-          "Skyv den røde hylsen opp nedenfra i åpningen mellom de to dekkene.",
+          "Skyv den røde bøssingen inn fra brettsiden mellom dekkene.",
           "Hold den mellom de to bøyde bjelkene til trinn 184."
         ],
         [
-          "Снизу вставьте красную втулку в зазор между двумя шинами.",
+          "Вставьте красную втулку между шинами со стороны лотка.",
           "Удерживайте её между двумя изогнутыми балками на шаге 184."
         ],
         [
-          "Schiebe die rote Buchse von unten in die Lücke zwischen den beiden Reifen.",
+          "Schiebe die rote Buchse von der Ablage aus zwischen die Reifen.",
           "Halte sie für Schritt 184 zwischen den beiden gebogenen Trägern."
         ]
       ],
       "eye": [
-        -0.08,
-        0.37,
-        -0.92
+        -0.35,
+        0.17,
+        -1
       ],
       "page": 86,
       "sourceStep": 56,
       "second": [
-        -1,
-        -0.28,
-        0
+        -0.52,
+        -0.34,
+        0.91
       ],
       "slide": [
         [
@@ -10740,8 +11092,8 @@
             213
           ],
           [
+            -79,
             0,
-            55,
             0
           ]
         ]
@@ -11045,9 +11397,9 @@
         ]
       ],
       "eye": [
-        -0.31,
-        0.91,
-        0.89
+        -0.27,
+        0.99,
+        0.52
       ],
       "page": 92,
       "sourceStep": 59,
@@ -11059,7 +11411,7 @@
           [
             0,
             0,
-            20
+            66
           ]
         ],
         [
@@ -11069,7 +11421,7 @@
           [
             0,
             0,
-            20
+            66
           ]
         ]
       ]
@@ -11095,9 +11447,9 @@
         ]
       ],
       "eye": [
-        -0.31,
-        0.91,
-        0.89
+        -0.27,
+        0.99,
+        0.52
       ],
       "page": 92,
       "sourceStep": 59,
@@ -11109,7 +11461,7 @@
           [
             0,
             0,
-            20
+            66
           ]
         ],
         [
@@ -11119,7 +11471,7 @@
           [
             0,
             0,
-            20
+            66
           ]
         ]
       ]
@@ -11988,16 +12340,16 @@
       "refs": [],
       "text": [
         [
-          "Lower the EV3 and its rail onto the two pins on the tray."
+          "Lower the EV3 and its cradle onto the two tray pins."
         ],
         [
-          "Senk EV3 og skinnen ned på de to stiftene på brettet."
+          "Senk EV3 med holderen ned på de to stiftene på brettet."
         ],
         [
-          "Опустите EV3 с направляющей на два штифта лотка."
+          "Опустите EV3 с держателем на два штифта лотка."
         ],
         [
-          "Senke den EV3 mit der Schiene auf die zwei Stifte der Ablage."
+          "Setze den EV3 mit dem Halter auf die beiden Stifte der Ablage."
         ]
       ],
       "eye": [
@@ -12039,7 +12391,7 @@
           "25 cm · Venstre mater → A"
         ],
         [
-          "25 cm · Левый механизм подачи → A"
+          "25 см · Левый механизм подачи → A"
         ],
         [
           "25 cm · Linker Einzug → A"
@@ -12095,9 +12447,9 @@
       "fixedRoutes": [],
       "tags": {
         "A": [
-          -218.0,
-          -112.0,
-          -37.0
+          -332,
+          -95,
+          -13
         ]
       },
       "chapter": [
@@ -12105,6 +12457,11 @@
         "Koble til kablene",
         "Подключите кабели",
         "Kabel anschließen"
+      ],
+      "second": [
+        -0.43,
+        -0.84,
+        -0.92
       ]
     },
     {
@@ -12121,7 +12478,7 @@
           "50 cm · Høyre mater → D"
         ],
         [
-          "50 cm · Правый механизм подачи → D"
+          "50 см · Правый механизм подачи → D"
         ],
         [
           "50 cm · Rechter Einzug → D"
@@ -12180,15 +12537,15 @@
       ],
       "tags": {
         "D": [
-          -218.0,
-          -112.0,
-          47.0
+          -295,
+          -112,
+          108
         ]
       },
       "second": [
-        0.07139380484326965,
-        -0.573576436351046,
-        0.8160349234517084
+        -0.47,
+        -0.87,
+        1
       ]
     },
     {
@@ -12207,7 +12564,7 @@
           "Vipp rammen for å nå kontakten."
         ],
         [
-          "35 cm · Датчик касания → 4",
+          "35 см · Датчик касания → 4",
           "Наклоните раму, чтобы добраться до разъёма."
         ],
         [
@@ -12270,52 +12627,44 @@
       ],
       "tags": {
         "4": [
-          158.0,
-          -112.0,
-          77.0
+          262,
+          -79,
+          53
         ]
-      }
+      },
+      "second": [
+        0.53,
+        -0.91,
+        0.88
+      ]
     },
     {
       "id": "release-4",
       "refs": [],
       "text": [
         [
-          "Press the catches. Remove both ends of cable 4."
+          "Press the catch. Unplug 4 at the EV3 only.",
+          "Support the loose end beside the frame."
         ],
         [
-          "Trykk inn låsene. Ta ut begge ender av kabel 4."
+          "Trykk inn låsen. Koble fra 4 bare på EV3.",
+          "Legg den løse enden ved siden av rammen."
         ],
         [
-          "Прижмите защёлки. Отсоедините оба конца кабеля 4."
+          "Прижмите защёлку. Отсоедините 4 только от EV3.",
+          "Положите свободный конец рядом с рамой."
         ],
         [
-          "Drücke die Rastnasen. Löse beide Enden von Kabel 4."
+          "Drücke die Rastnase. Ziehe 4 nur am EV3 ab.",
+          "Lege das lose Ende neben den Rahmen."
         ]
       ],
       "eye": [
-        0.6,
-        0.52,
-        -1
+        0.53,
+        -0.91,
+        0.88
       ],
       "off": [
-        [
-          [
-            265
-          ],
-          [
-            -0.0035,
-            44.0,
-            0.0
-          ],
-          [
-            [
-              215.998,
-              -49.996,
-              -280.0
-            ]
-          ]
-        ],
         [
           [
             266
@@ -12337,7 +12686,7 @@
       "routes": [
         "A",
         "D",
-        "4-free"
+        "4-service"
       ],
       "fixedRoutes": [
         "A",
@@ -12345,9 +12694,9 @@
       ],
       "tags": {
         "4": [
-          158.0,
-          -112.0,
-          77.0
+          262,
+          -79,
+          53
         ]
       },
       "chapter": [
@@ -12356,48 +12705,40 @@
         "Замена батареек",
         "Batterien wechseln"
       ],
-      "optional": 1
+      "optional": 1,
+      "second": [
+        0.53,
+        -0.91,
+        0.88
+      ]
     },
     {
       "id": "release-d",
       "refs": [],
       "text": [
         [
-          "Press the catches. Remove both ends of cable D."
+          "Press the catch. Unplug D at the EV3 only.",
+          "Support the loose end beside the frame."
         ],
         [
-          "Trykk inn låsene. Ta ut begge ender av kabel D."
+          "Trykk inn låsen. Koble fra D bare på EV3.",
+          "Legg den løse enden ved siden av rammen."
         ],
         [
-          "Прижмите защёлки. Отсоедините оба конца кабеля D."
+          "Прижмите защёлку. Отсоедините D только от EV3.",
+          "Положите свободный конец рядом с рамой."
         ],
         [
-          "Drücke die Rastnasen. Löse beide Enden von Kabel D."
+          "Drücke die Rastnase. Ziehe D nur am EV3 ab.",
+          "Lege das lose Ende neben den Rahmen."
         ]
       ],
       "eye": [
-        -0.36,
-        -1,
+        -0.47,
+        -0.87,
         1
       ],
       "off": [
-        [
-          [
-            263
-          ],
-          [
-            44.0,
-            0.0,
-            0.0093
-          ],
-          [
-            [
-              380.0,
-              -91.0,
-              -159.955
-            ]
-          ]
-        ],
         [
           [
             264
@@ -12418,60 +12759,52 @@
       ],
       "routes": [
         "A",
-        "D-free"
+        "D-service"
       ],
       "fixedRoutes": [
         "A"
       ],
       "tags": {
         "D": [
-          -218.0,
-          -112.0,
-          47.0
+          -295,
+          -112,
+          108
         ]
       },
-      "optional": 1
+      "optional": 1,
+      "second": [
+        -0.47,
+        -0.87,
+        1
+      ]
     },
     {
       "id": "release-a",
       "refs": [],
       "text": [
         [
-          "Press the catches. Remove both ends of cable A."
+          "Press the catch. Unplug A at the EV3 only.",
+          "Support the loose end beside the frame."
         ],
         [
-          "Trykk inn låsene. Ta ut begge ender av kabel A."
+          "Trykk inn låsen. Koble fra A bare på EV3.",
+          "Legg den løse enden ved siden av rammen."
         ],
         [
-          "Прижмите защёлки. Отсоедините оба конца кабеля A."
+          "Прижмите защёлку. Отсоедините A только от EV3.",
+          "Положите свободный конец рядом с рамой."
         ],
         [
-          "Drücke die Rastnasen. Löse beide Enden von Kabel A."
+          "Drücke die Rastnase. Ziehe A nur am EV3 ab.",
+          "Lege das lose Ende neben den Rahmen."
         ]
       ],
       "eye": [
-        -0.68,
-        -1,
-        -0.56
+        -0.43,
+        -0.84,
+        -0.92
       ],
       "off": [
-        [
-          [
-            261
-          ],
-          [
-            -44.0,
-            0.0,
-            0.0
-          ],
-          [
-            [
-              -440.0,
-              -91.0,
-              -160.012
-            ]
-          ]
-        ],
         [
           [
             262
@@ -12491,39 +12824,44 @@
         ]
       ],
       "routes": [
-        "A-free"
+        "A-service"
       ],
       "fixedRoutes": [],
       "tags": {
         "A": [
-          -218.0,
-          -112.0,
-          -37.0
+          -332,
+          -95,
+          -13
         ]
       },
-      "optional": 1
+      "optional": 1,
+      "second": [
+        -0.43,
+        -0.84,
+        -0.92
+      ]
     },
     {
       "id": "lift-brick",
       "refs": [],
       "text": [
         [
-          "Hold the two rails.",
+          "Hold down the cradle.",
           "Lift the EV3 off all four pins.",
           "Leave both speaker pins in the EV3, even when hidden in the next pictures."
         ],
         [
-          "Hold begge skinnene.",
+          "Hold holderen nede.",
           "Løft EV3 av alle fire stiftene.",
           "La de to stiftene ved høyttaleren stå i EV3 selv om de ikke vises på de neste bildene."
         ],
         [
-          "Держите обе направляющие.",
+          "Прижмите держатель.",
           "Снимите EV3 с четырёх штифтов.",
           "Оставьте в EV3 оба штифта у динамика. На следующих рисунках они скрыты."
         ],
         [
-          "Halte beide Schienen fest.",
+          "Halte den Halter unten.",
           "Hebe den EV3 von den vier Stiften ab.",
           "Lass die beiden Stifte am Lautsprecher im EV3, auch wenn die nächsten Bilder sie ausblenden."
         ]

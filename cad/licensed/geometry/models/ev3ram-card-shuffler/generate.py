@@ -42,6 +42,19 @@ def service_picture(src, file, opening):
                arrows, True, [], None, 1200]], src)
 
 
+_compare = b.compare
+
+
+def comparison(right, wrong):
+    """Keep the two alternatives side by side in a single reader detail."""
+    a, b_side = _compare(right, wrong)
+    height = max(len(a), len(b_side))
+    pair = np.full((height, a.shape[1]+b_side.shape[1], 3), 255, np.uint8)
+    pair[:len(a), :a.shape[1]] = a
+    pair[:len(b_side), a.shape[1]:] = b_side
+    return [b.framed(pair, b.GREY)]
+
+
 def credited_render(tasks, source):
     """Use the lesson renderer with this designer's own attribution."""
     metadata = json.loads((HERE / "plan.json").read_bytes())["reader"]
@@ -55,7 +68,17 @@ def credited_render(tasks, source):
         # The motor hides the support gaps from outside and the opposite roller
         # hides them from inside. Isolate the four supports on the active side.
         file, _, rows, before = task[:4]
-        if file.endswith(("-178-second.png", "-183-second.png")):
+        if file.endswith(("-69-right.png", "-69-wrong.png", "-146-right.png", "-146-wrong.png")):
+            # The long arm belongs over the outer pin. Turn about the midpoint
+            # of the two pins (Z = -80), not about the LDraw origin at -60.
+            task[1] = [-1 if "-69-" in file else 1, -.32, .44]
+            if file.endswith("-wrong.png"):
+                rows[0][2][2] -= 40
+        elif file.endswith(("-218-second.png", "-219-second.png", "-220-second.png")):
+            # Look into the brick end without the label covering its catch.
+            at = np.array(rows[before + 1][2])
+            task[8] = (at + 65*np.vstack((np.eye(3), -np.eye(3)))).tolist()
+        elif file.endswith(("-178-second.png", "-183-second.png")):
             supports = [row for row in rows[:before] if row[0] == "32009"
                         and abs(row[2][0] - rows[before][2][0]) < 1]
             assert len(supports) == 4
@@ -90,6 +113,7 @@ def credited_render(tasks, source):
 
 def main():
     b.render = credited_render
+    b.compare = comparison
     cli = ArgumentParser(description=__doc__)
     cli.add_argument("--package", action="store_true", help="Use already rendered PNGs from build")
     cli.add_argument("--check", action="store_true")

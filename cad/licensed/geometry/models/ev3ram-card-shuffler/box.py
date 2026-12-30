@@ -46,7 +46,7 @@ def save(image, destination, reader):
 
 def views(step):
     """The secondary camera and section go into separate reader slots."""
-    return int(bool(step.get("second"))) + int(bool(step.get("detail")))
+    return sum(bool(step.get(k)) for k in ("second", "turned", "detail"))
 
 
 def separate(image, step, number, destination, reader):
@@ -83,7 +83,7 @@ def page(source, number, step, reader, destination):
         save(image, destination, reader)
         return
     if step["id"] in {"remove-aa", "replace-aa"}:
-        image = cells(step["id"] == "remove-aa")
+        image = cells(step["id"] == "remove-aa", latches=False)
     image = separate(image, step, number, destination, reader)
     tray = reader["steps"][number-1]["parts"].split()
     entries = []
