@@ -48,7 +48,7 @@ Route A (25 cm, medium) down the cart side away from the wheels. Take D (35 cm, 
 
 Stick a soft foam disc (12 mm across, 4 mm thick) on the outside of each small hub. Centre it over the pin. Under each foot bridge the two black beams with a firm rubber sole, 22 mm across, 20 mm along and 6 mm thick including tape. Start 10 mm ahead of the rear blue pin centre. Both toes face the cart. Use removable tape. Reject loose pads.
 
-Power off. Rollers up, both crank pins horizontal. Looking towards the cart, the right crank points back and the left forward. Test A at ±87° by hand. Turn D once at each limit. The lower pad must rub without lifting a wheel. Reset to the drawing. Clear a metre. Channel 1 at head height, 60 cm ahead.
+Power off. Rollers up, both cranks parallel to the long red handles. Looking towards the cart, the right crank points back and the left forward. Test A at ±87° by hand. Turn D once at each limit. The lower pad must rub without lifting a wheel. Reset to the drawing. Clear a metre. Channel 1 at head height, 60 cm ahead.
 
 Use Model files → follow.py → Open code only to simulate. It checks between moves. For powered use, install Python, ev3-libs and ev3-models on a computer as in the READMEs. Run the command above in the models folder. Transfer Porter.rbf with the LEGO EV3 Memory Browser.
 
@@ -72,7 +72,7 @@ Før A (25 cm, mellomstor) ned langs vognsiden utenom hjulene. Før D (35 cm, st
 
 Fest en myk skumskive (12 mm i diameter, 4 mm tykk) midt over pinnen utenpå hvert lite nav. Fest en fast gummisåle under begge svarte bjelker på hver fot. Den skal være 22 mm bred, 20 mm lang og 6 mm tykk med teip. Begynn 10 mm foran midten av den bakre blå pinnen. Tærne peker mot vogna. Bruk avtakbar teip. Stopp hvis noe løsner.
 
-Slå av. Ruller opp, sveiver vannrett. Se mot vogna. Høyre sveiv peker bakover, venstre fremover. Prøv A ved ±87° for hånd. Drei D én runde på hver side. Den nedre puten skal subbe uten at et hjul løftes. Still tilbake som vist. Rydd en meter. Kanal 1 i hodehøyde, 60 cm foran.
+Slå av. Ruller opp, sveivene parallelt med de lange røde håndtakene. Se mot vogna. Høyre sveiv peker bakover, venstre fremover. Prøv A ved ±87° for hånd. Drei D én runde på hver side. Den nedre puten skal subbe uten at et hjul løftes. Still tilbake som vist. Rydd en meter. Kanal 1 i hodehøyde, 60 cm foran.
 
 Bruk Modellfiler → follow.py → Åpne kode bare til simulering. Den sjekker mellom bevegelsene. For kjøring, installer Python, ev3-libs og ev3-models på en datamaskin som i README. Kjør kommandoen over i modellmappen. Overfør Porter.rbf med LEGO EV3 Memory Browser.
 
@@ -96,7 +96,7 @@ Velg Porter med midtknappen. Slipp og trekk hånden unna på ett sekund. Trykk T
 
 Приклейте снаружи каждой маленькой ступицы мягкий диск диаметром 12 мм и толщиной 4 мм. Центр над штифтом. Под обе чёрные балки каждой стопы приклейте плотную резину шириной 22 мм, длиной 20 мм и толщиной 6 мм вместе со съёмной лентой. Начните в 10 мм перед центром заднего синего штифта. Носки направлены к тележке. Проверьте крепление.
 
-Выключите питание. Ролики вверх, кривошипы горизонтально. Смотрите на тележку. Правый кривошип направлен назад, левый вперёд. Поверните A рукой на ±87°. В каждом положении проверните D на оборот. Нижний диск трётся, колёса не поднимаются. Верните в показанное положение. Освободите метр пути. Канал 1 на высоте головы, в 60 см впереди.
+Выключите питание. Ролики вверх, кривошипы параллельны длинным красным ручкам. Смотрите на тележку. Правый кривошип направлен назад, левый вперёд. Поверните A рукой на ±87°. В каждом положении проверните D на оборот. Нижний диск трётся, колёса не поднимаются. Верните в показанное положение. Освободите метр пути. Канал 1 на высоте головы, в 60 см впереди.
 
 Файлы модели → follow.py → Открыть код — только для симуляции. Проверка между движениями. Для запуска установите на компьютере Python, ev3-libs и ev3-models по README. Выполните команду выше в папке моделей. Перенесите Porter.rbf через LEGO EV3 Memory Browser.
 
@@ -120,7 +120,7 @@ Führe A (25 cm, mittel) seitlich am Wagen nach unten, weg von den Rädern. Lege
 
 Klebe außen mittig über den Stift jeder kleinen Nabe eine weiche Schaumstoffscheibe (Ø 12 mm, 4 mm dick). Klebe unter beide schwarzen Balken jedes Fußes eine feste Gummisohle. Breite 22 mm, Länge 20 mm, mit ablösbarem Klebeband 6 mm dick. Beginne 10 mm vor der Mitte des hinteren blauen Stifts. Die Zehen zeigen zum Wagen. Prüfe den Halt.
 
-Strom aus. Rollen oben, Kurbeln waagerecht. Blick zum Wagen. Rechte Kurbel nach hinten, linke nach vorn. Prüfe A von Hand bei ±87°. Drehe D auf jeder Seite einmal herum. Die untere Scheibe muss reiben, ohne dass ein Rad abhebt. Stelle alles wie gezeigt zurück. Halte einen Meter frei. Kanal 1 auf Kopfhöhe, 60 cm voraus.
+Strom aus. Rollen oben, Kurbeln parallel zu den langen roten Griffen. Blick zum Wagen. Rechte Kurbel nach hinten, linke nach vorn. Prüfe A von Hand bei ±87°. Drehe D auf jeder Seite einmal herum. Die untere Scheibe muss reiben, ohne dass ein Rad abhebt. Stelle alles wie gezeigt zurück. Halte einen Meter frei. Kanal 1 auf Kopfhöhe, 60 cm voraus.
 
 Modelldateien → follow.py → Code öffnen nur zum Simulieren. Es prüft zwischen den Bewegungen. Installiere zum Fahren Python, ev3-libs und ev3-models am Computer nach README. Führe den Befehl oben im Modellordner aus. Übertrage Porter.rbf mit dem LEGO EV3 Memory Browser.
 
