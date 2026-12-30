@@ -1648,28 +1648,6 @@ mr-b3am:
         - page: 77
           text: ["Extend the two rails to support the EV3. Attach the brick at an angle and follow the blue and green cable paths.", "Forleng de to skinnene til støtte for EV3. Fest klossen på skrå og følg de blå og grønne kabellinjene.", "Удлините две опорные рейки для EV3. Установите блок под углом и проведите кабели по синей и зелёной линиям.", "Verlängere beide Schienen als Stütze für den EV3. Bringe ihn schräg an und folge den blauen und grünen Kabelwegen."]
 
-wack3m:
-  credit: ["Martyn Boogaarts · LEGO · 31313", "Martyn Boogaarts · LEGO · 31313", "Martyn Boogaarts · LEGO · 31313", "Martyn Boogaarts · LEGO · 31313"]
-  chapters:
-    - title: ["Three targets", "Tre mål", "Три мишени", "Drei Ziele"]
-      steps:
-        - page: 2
-          text: ["Slide the axle through the first black bracket. Fit it to a large motor and close the frame with the red lower beam.", "Skyv akslingen gjennom den første svarte holderen. Fest den på en stor motor og lukk rammen med den røde bjelken nederst.", "Проденьте ось через первый чёрный держатель. Установите на большой мотор и замкните раму красной нижней балкой.", "Schiebe die Achse durch den ersten schwarzen Halter. Setze ihn an einen großen Motor und schließe den Rahmen unten mit dem roten Balken."]
-        - page: 24
-          text: ["Build the mallet separately. Put the two tyres side by side on the axle at the end of the long handle.", "Bygg hammeren for seg. Sett de to dekkene ved siden av hverandre på akslingen i enden av det lange skaftet.", "Соберите молоточек отдельно. Поставьте две шины рядом на оси на конце длинной рукоятки.", "Baue den Schlägel separat. Setze die beiden Reifen nebeneinander auf die Achse am Ende des langen Stiels."]
-        - page: 33
-          text: ["Build the centre target around the medium motor. Fit the gear and top wheel before joining it to the first frame.", "Bygg midtmålet rundt den mellomstore motoren. Monter tannhjulet og topphjulet før du fester det til den første rammen.", "Соберите центральную мишень вокруг среднего мотора. Поставьте шестерню и верхнее колесо до соединения с первой рамой.", "Baue das mittlere Ziel um den mittleren Motor. Bringe Zahnrad und oberes Rad vor dem Verbinden mit dem ersten Rahmen an."]
-        - page: 66
-          text: ["Build the last target with the second large motor. Line up all three frames before fitting the long red bars.", "Bygg det siste målet med den andre store motoren. Still de tre rammene på rekke før du fester de lange røde stengene.", "Соберите последнюю мишень со вторым большим мотором. Выровняйте три рамы в ряд перед установкой длинных красных балок.", "Baue das letzte Ziel mit dem zweiten großen Motor. Richte alle drei Rahmen vor dem Einsetzen der langen roten Stangen in einer Reihe aus."]
-    - title: ["Panels and switch", "Plater og bryter", "Панели и кнопка", "Platten und Schalter"]
-      steps:
-        - page: 93
-          text: ["Assemble the white target panels and fit them above the motors. Place the EV3 at the end of the row.", "Bygg de hvite målplatene og fest dem over motorene. Sett EV3 i enden av rekken.", "Соберите белые панели мишеней и закрепите над моторами. Поставьте EV3 в конце ряда.", "Baue die weißen Zielplatten und setze sie über die Motoren. Platziere den EV3 am Ende der Reihe."]
-        - page: 105
-          text: ["Build the black sensor support and fit the infrared eyes under the white cover.", "Bygg det svarte sensorfestet og monter IR-øynene under det hvite dekselet.", "Соберите чёрное крепление датчика и поставьте ИК-датчик под белую крышку.", "Baue die schwarze Sensorstütze und montiere die Infrarotaugen unter der weißen Abdeckung."]
-        - page: 114
-          text: ["Connect the touch sensor to 1. Mount the support at the EV3 end and check that the red button can spring back.", "Koble trykksensoren til 1. Fest støtten ved EV3 og sjekk at den røde knappen spretter tilbake.", "Подключите датчик касания ко входу 1. Закрепите опору у блока EV3 и убедитесь, что красная кнопка возвращается назад.", "Schließe den Berührungssensor an 1 an. Befestige die Stütze am EV3-Ende und prüfe, ob die rote Taste zurückfedert."]
-
 sh3ll-game:
   credit: ["Ricardo Oliveira · LEGO · 31313", "Ricardo Oliveira · LEGO · 31313", "Ricardo Oliveira · LEGO · 31313", "Ricardo Oliveira · LEGO · 31313"]
   chapters:
