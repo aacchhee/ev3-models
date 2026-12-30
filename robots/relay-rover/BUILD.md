@@ -186,25 +186,25 @@ Gib bei „Pass baton“ den Papierstab an das nächste Team. Nur dessen Fahne s
 
 1. Use the long leg of each grey angle.
 2. Push a blue 3L pin, short end first, into hole 2 from the bend.
-3. Push a grey 3L axle into hole 3, flush on the inside.
+3. Hold a grey 3L axle in hole 3, flush inside, until step 5.
 
 **NB**
 
 1. Bruk langarmen på hver grå vinkel.
 2. Trykk en blå 3L-pinne med kortenden først i hull 2 fra knekken.
-3. Skyv en grå 3L-aksling i hull 3, i flukt på innsiden.
+3. Hold en grå 3L-aksling i hull 3 i flukt med innsiden til trinn 5.
 
 **RU**
 
 1. Используйте длинное плечо каждого серого уголка.
 2. Вставьте синий штифт 3L коротким концом в отверстие 2 от сгиба.
-3. Вставьте серую ось 3L в отверстие 3 заподлицо с внутренней стороной.
+3. В отверстии 3 держите серую ось 3L заподлицо с внутренней стороной до шага 5.
 
 **DE**
 
 1. Nimm den langen Schenkel jedes grauen Winkels.
 2. Stecke einen blauen 3L-Stift, kurzes Ende voran, in Loch 2 ab dem Knick.
-3. Stecke eine graue 3L-Achse innen bündig in Loch 3.
+3. Halte eine graue 3L-Achse bis Schritt 5 innen bündig in Loch 3.
 
 ### 4 / 45
 
@@ -845,7 +845,7 @@ Gib bei „Pass baton“ den Papierstab an das nächste Team. Nur dessen Fahne s
 
 1. Turn the rover upright.
 2. Click a 25 cm lead into the touch sensor and port 1, latches up.
-3. Loop it to the right of the button.
+3. Loop it to the left of the button.
 
 The real cables are black. The colours show their routes.
 
@@ -853,7 +853,7 @@ The real cables are black. The colours show their routes.
 
 1. Snu bilen med hjulfestene ned.
 2. Klikk en 25 cm kabel i trykksensoren og port 1, låsene opp.
-3. Legg kabelen i en løkke til høyre for knappen.
+3. Legg kabelen i en løkke til venstre for knappen.
 
 Kablene er svarte. Fargene viser hvor kablene skal gå.
 
@@ -861,7 +861,7 @@ Kablene er svarte. Fargene viser hvor kablene skal gå.
 
 1. Поставьте машину экраном вверх.
 2. Соедините датчик касания с портом 1 кабелем 25 см, защёлками вверх.
-3. Уложите петлю справа от кнопки.
+3. Уложите петлю слева от кнопки.
 
 Все кабели чёрные. Цвета показывают, как их проложить.
 
@@ -869,7 +869,7 @@ Kablene er svarte. Fargene viser hvor kablene skal gå.
 
 1. Stelle den Wagen aufrecht.
 2. Verbinde den Tastsensor mit Anschluss 1, Kabel 25 cm, Rastnasen oben.
-3. Lege eine Schlaufe rechts neben den Knopf.
+3. Lege eine Schlaufe links neben den Knopf.
 
 Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 
@@ -1062,7 +1062,7 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 **EN**
 
 1. Use two 35 cm leads, latches up.
-2. Seen from behind, connect the left motor to B and the right one to C.
+2. From behind, connect the left motor beside port 1 to B and the right beside 4 to C.
 3. Lead B over the front frame and C around its right tip.
 
 The real cables are black. The colours show their routes.
@@ -1070,7 +1070,7 @@ The real cables are black. The colours show their routes.
 **NB**
 
 1. Bruk to 35 cm kabler med låsene opp.
-2. Sett bakfra kobler du venstre motor til B og høyre til C.
+2. Sett bakfra kobler du venstre motor ved port 1 til B og høyre ved 4 til C.
 3. Før B over frontrammen og C rundt høyre tupp.
 
 Kablene er svarte. Fargene viser hvor kablene skal gå.
@@ -1078,7 +1078,7 @@ Kablene er svarte. Fargene viser hvor kablene skal gå.
 **RU**
 
 1. Возьмите два кабеля 35 см, защёлки вверх.
-2. Если смотреть сзади, подключите левый мотор к B, правый к C.
+2. Если смотреть сзади, подключите левый мотор у порта 1 к B, правый у порта 4 к C.
 3. Проведите B над передней рамой, C вокруг её правого края.
 
 Все кабели чёрные. Цвета показывают, как их проложить.
@@ -1086,7 +1086,7 @@ Kablene er svarte. Fargene viser hvor kablene skal gå.
 **DE**
 
 1. Nimm zwei Kabel mit 35 cm, Rastnasen oben.
-2. Verbinde von hinten gesehen den linken Motor mit B und den rechten mit C.
+2. Von hinten gesehen gehört der linke Motor neben Anschluss 1 an B und der rechte neben 4 an C.
 3. Führe B über den vorderen Rahmen und C um seine rechte Spitze.
 
 Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
@@ -1215,7 +1215,7 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 **EN**
 
 1. Plug the 50 cm lead into the colour sensor, latch towards the front.
-2. Loop it above the left motor into port 3, latch up.
+2. Loop it above the right motor into port 3, latch up.
 3. Keep the loop clear of the lens.
 
 The real cables are black. The colours show their routes.
@@ -1223,7 +1223,7 @@ The real cables are black. The colours show their routes.
 **NB**
 
 1. Sett kabelen på 50 cm i fargesensoren med låsen forover.
-2. Legg en løkke over venstre motor til port 3 med låsen opp.
+2. Legg en løkke over høyre motor til port 3 med låsen opp.
 3. Hold løkken unna linsen.
 
 Kablene er svarte. Fargene viser hvor kablene skal gå.
@@ -1231,7 +1231,7 @@ Kablene er svarte. Fargene viser hvor kablene skal gå.
 **RU**
 
 1. Вставьте кабель 50 см в датчик цвета защёлкой вперёд.
-2. Проложите петлю над левым мотором к порту 3, защёлкой вверх.
+2. Проложите петлю над правым мотором к порту 3, защёлкой вверх.
 3. Не закрывайте линзу.
 
 Все кабели чёрные. Цвета показывают, как их проложить.
@@ -1239,7 +1239,7 @@ Kablene er svarte. Fargene viser hvor kablene skal gå.
 **DE**
 
 1. Stecke das 50-cm-Kabel in den Farbsensor, Rastnase vorn.
-2. Lege eine Schlaufe über den linken Motor zu Anschluss 3, Rastnase oben.
+2. Lege eine Schlaufe über den rechten Motor zu Anschluss 3, Rastnase oben.
 3. Halte die Linse frei.
 
 Die Kabel sind schwarz. Die Farben zeigen den Verlauf.

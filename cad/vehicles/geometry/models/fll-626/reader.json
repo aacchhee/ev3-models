@@ -32,10 +32,10 @@
   },
   {
    "text": [
-    "Use the long leg of each grey angle.\nPush a blue 3L pin, short end first, into hole 2 from the bend.\nPush a grey 3L axle into hole 3, flush on the inside.",
-    "Bruk langarmen på hver grå vinkel.\nTrykk en blå 3L-pinne med kortenden først i hull 2 fra knekken.\nSkyv en grå 3L-aksling i hull 3, i flukt på innsiden.",
-    "Используйте длинное плечо каждого серого уголка.\nВставьте синий штифт 3L коротким концом в отверстие 2 от сгиба.\nВставьте серую ось 3L в отверстие 3 заподлицо с внутренней стороной.",
-    "Nimm den langen Schenkel jedes grauen Winkels.\nStecke einen blauen 3L-Stift, kurzes Ende voran, in Loch 2 ab dem Knick.\nStecke eine graue 3L-Achse innen bündig in Loch 3."
+    "Use the long leg of each grey angle.\nPush a blue 3L pin, short end first, into hole 2 from the bend.\nHold a grey 3L axle in hole 3, flush inside, until step 5.",
+    "Bruk langarmen på hver grå vinkel.\nTrykk en blå 3L-pinne med kortenden først i hull 2 fra knekken.\nHold en grå 3L-aksling i hull 3 i flukt med innsiden til trinn 5.",
+    "Используйте длинное плечо каждого серого уголка.\nВставьте синий штифт 3L коротким концом в отверстие 2 от сгиба.\nВ отверстии 3 держите серую ось 3L заподлицо с внутренней стороной до шага 5.",
+    "Nimm den langen Schenkel jedes grauen Winkels.\nStecke einen blauen 3L-Stift, kurzes Ende voran, in Loch 2 ab dem Knick.\nHalte eine graue 3L-Achse bis Schritt 5 innen bündig in Loch 3."
    ],
    "parts": {
     "6558-1": 2,
@@ -349,10 +349,10 @@
   },
   {
    "text": [
-    "Turn the rover upright.\nClick a 25 cm lead into the touch sensor and port 1, latches up.\nLoop it to the right of the button.",
-    "Snu bilen med hjulfestene ned.\nKlikk en 25 cm kabel i trykksensoren og port 1, låsene opp.\nLegg kabelen i en løkke til høyre for knappen.",
-    "Поставьте машину экраном вверх.\nСоедините датчик касания с портом 1 кабелем 25 см, защёлками вверх.\nУложите петлю справа от кнопки.",
-    "Stelle den Wagen aufrecht.\nVerbinde den Tastsensor mit Anschluss 1, Kabel 25 cm, Rastnasen oben.\nLege eine Schlaufe rechts neben den Knopf."
+    "Turn the rover upright.\nClick a 25 cm lead into the touch sensor and port 1, latches up.\nLoop it to the left of the button.",
+    "Snu bilen med hjulfestene ned.\nKlikk en 25 cm kabel i trykksensoren og port 1, låsene opp.\nLegg kabelen i en løkke til venstre for knappen.",
+    "Поставьте машину экраном вверх.\nСоедините датчик касания с портом 1 кабелем 25 см, защёлками вверх.\nУложите петлю слева от кнопки.",
+    "Stelle den Wagen aufrecht.\nVerbinde den Tastsensor mit Anschluss 1, Kabel 25 cm, Rastnasen oben.\nLege eine Schlaufe links neben den Knopf."
    ],
    "parts": {},
    "pictures": [
@@ -447,10 +447,10 @@
   },
   {
    "text": [
-    "Use two 35 cm leads, latches up.\nSeen from behind, connect the left motor to B and the right one to C.\nLead B over the front frame and C around its right tip.",
-    "Bruk to 35 cm kabler med låsene opp.\nSett bakfra kobler du venstre motor til B og høyre til C.\nFør B over frontrammen og C rundt høyre tupp.",
-    "Возьмите два кабеля 35 см, защёлки вверх.\nЕсли смотреть сзади, подключите левый мотор к B, правый к C.\nПроведите B над передней рамой, C вокруг её правого края.",
-    "Nimm zwei Kabel mit 35 cm, Rastnasen oben.\nVerbinde von hinten gesehen den linken Motor mit B und den rechten mit C.\nFühre B über den vorderen Rahmen und C um seine rechte Spitze."
+    "Use two 35 cm leads, latches up.\nFrom behind, connect the left motor beside port 1 to B and the right beside 4 to C.\nLead B over the front frame and C around its right tip.",
+    "Bruk to 35 cm kabler med låsene opp.\nSett bakfra kobler du venstre motor ved port 1 til B og høyre ved 4 til C.\nFør B over frontrammen og C rundt høyre tupp.",
+    "Возьмите два кабеля 35 см, защёлки вверх.\nЕсли смотреть сзади, подключите левый мотор у порта 1 к B, правый у порта 4 к C.\nПроведите B над передней рамой, C вокруг её правого края.",
+    "Nimm zwei Kabel mit 35 cm, Rastnasen oben.\nVon hinten gesehen gehört der linke Motor neben Anschluss 1 an B und der rechte neben 4 an C.\nFühre B über den vorderen Rahmen und C um seine rechte Spitze."
    ],
    "parts": {},
    "pictures": [
@@ -516,10 +516,10 @@
   },
   {
    "text": [
-    "Plug the 50 cm lead into the colour sensor, latch towards the front.\nLoop it above the left motor into port 3, latch up.\nKeep the loop clear of the lens.",
-    "Sett kabelen på 50 cm i fargesensoren med låsen forover.\nLegg en løkke over venstre motor til port 3 med låsen opp.\nHold løkken unna linsen.",
-    "Вставьте кабель 50 см в датчик цвета защёлкой вперёд.\nПроложите петлю над левым мотором к порту 3, защёлкой вверх.\nНе закрывайте линзу.",
-    "Stecke das 50-cm-Kabel in den Farbsensor, Rastnase vorn.\nLege eine Schlaufe über den linken Motor zu Anschluss 3, Rastnase oben.\nHalte die Linse frei."
+    "Plug the 50 cm lead into the colour sensor, latch towards the front.\nLoop it above the right motor into port 3, latch up.\nKeep the loop clear of the lens.",
+    "Sett kabelen på 50 cm i fargesensoren med låsen forover.\nLegg en løkke over høyre motor til port 3 med låsen opp.\nHold løkken unna linsen.",
+    "Вставьте кабель 50 см в датчик цвета защёлкой вперёд.\nПроложите петлю над правым мотором к порту 3, защёлкой вверх.\nНе закрывайте линзу.",
+    "Stecke das 50-cm-Kabel in den Farbsensor, Rastnase vorn.\nLege eine Schlaufe über den rechten Motor zu Anschluss 3, Rastnase oben.\nHalte die Linse frei."
    ],
    "parts": {},
    "pictures": [

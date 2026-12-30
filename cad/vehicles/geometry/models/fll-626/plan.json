@@ -260,33 +260,33 @@
     },
     "left": {
       "port": "B",
-      "device": 14,
+      "device": 15,
       "cm": 35,
       "colour": 901,
       "points": [
         [
-          -140,
-          -21,
-          196
+          134,
+          -10,
+          177
         ],
         [
-          -129,
-          -114,
-          113
+          117,
+          -92,
+          117
         ],
         [
-          -89,
-          -65,
-          -11
+          94,
+          -79,
+          17
         ],
         [
-          -61,
-          -112,
-          -119
+          78,
+          -110,
+          -106
         ],
         [
-          4,
-          -69,
+          55,
+          -68,
           -150
         ],
         [
@@ -308,57 +308,57 @@
     },
     "right": {
       "port": "C",
-      "device": 15,
+      "device": 14,
       "cm": 35,
       "colour": 902,
       "points": [
         [
-          134,
-          -10,
-          177
+          -142,
+          -7,
+          179
         ],
         [
-          132,
-          -55,
-          140
+          -127,
+          -52,
+          118
         ],
         [
-          105,
-          -47,
-          12
+          -114,
+          -54,
+          -5
         ],
         [
-          89,
-          -49,
+          -100,
+          -61,
           -119
         ],
         [
-          90,
-          -60,
-          -210
-        ],
-        [
-          83,
-          -6,
-          -261
-        ],
-        [
-          61,
-          47,
+          -84,
+          -61,
           -218
         ],
         [
-          38,
-          29,
-          -181
+          -79,
+          0,
+          -261
         ],
         [
-          14,
+          -65,
+          48,
+          -220
+        ],
+        [
+          -35,
+          33,
+          -176
+        ],
+        [
+          -12,
           21,
-          -163
+          -162
         ],
         [
-          3,
+          -1,
           18,
           -155
         ]
@@ -581,22 +581,22 @@
         [
           "Use the long leg of each grey angle.",
           "Push a blue 3L pin, short end first, into hole 2 from the bend.",
-          "Push a grey 3L axle into hole 3, flush on the inside."
+          "Hold a grey 3L axle in hole 3, flush inside, until step 5."
         ],
         [
           "Bruk langarmen på hver grå vinkel.",
           "Trykk en blå 3L-pinne med kortenden først i hull 2 fra knekken.",
-          "Skyv en grå 3L-aksling i hull 3, i flukt på innsiden."
+          "Hold en grå 3L-aksling i hull 3 i flukt med innsiden til trinn 5."
         ],
         [
           "Используйте длинное плечо каждого серого уголка.",
           "Вставьте синий штифт 3L коротким концом в отверстие 2 от сгиба.",
-          "Вставьте серую ось 3L в отверстие 3 заподлицо с внутренней стороной."
+          "В отверстии 3 держите серую ось 3L заподлицо с внутренней стороной до шага 5."
         ],
         [
           "Nimm den langen Schenkel jedes grauen Winkels.",
           "Stecke einen blauen 3L-Stift, kurzes Ende voran, in Loch 2 ab dem Knick.",
-          "Stecke eine graue 3L-Achse innen bündig in Loch 3."
+          "Halte eine graue 3L-Achse bis Schritt 5 innen bündig in Loch 3."
         ]
       ],
       "eye": [
@@ -1893,22 +1893,22 @@
         [
           "Turn the rover upright.",
           "Click a 25 cm lead into the touch sensor and port 1, latches up.",
-          "Loop it to the right of the button."
+          "Loop it to the left of the button."
         ],
         [
           "Snu bilen med hjulfestene ned.",
           "Klikk en 25 cm kabel i trykksensoren og port 1, låsene opp.",
-          "Legg kabelen i en løkke til høyre for knappen."
+          "Legg kabelen i en løkke til venstre for knappen."
         ],
         [
           "Поставьте машину экраном вверх.",
           "Соедините датчик касания с портом 1 кабелем 25 см, защёлками вверх.",
-          "Уложите петлю справа от кнопки."
+          "Уложите петлю слева от кнопки."
         ],
         [
           "Stelle den Wagen aufrecht.",
           "Verbinde den Tastsensor mit Anschluss 1, Kabel 25 cm, Rastnasen oben.",
-          "Lege eine Schlaufe rechts neben den Knopf."
+          "Lege eine Schlaufe links neben den Knopf."
         ]
       ],
       "eye": [
@@ -2235,22 +2235,22 @@
       "text": [
         [
           "Use two 35 cm leads, latches up.",
-          "Seen from behind, connect the left motor to B and the right one to C.",
+          "From behind, connect the left motor beside port 1 to B and the right beside 4 to C.",
           "Lead B over the front frame and C around its right tip."
         ],
         [
           "Bruk to 35 cm kabler med låsene opp.",
-          "Sett bakfra kobler du venstre motor til B og høyre til C.",
+          "Sett bakfra kobler du venstre motor ved port 1 til B og høyre ved 4 til C.",
           "Før B over frontrammen og C rundt høyre tupp."
         ],
         [
           "Возьмите два кабеля 35 см, защёлки вверх.",
-          "Если смотреть сзади, подключите левый мотор к B, правый к C.",
+          "Если смотреть сзади, подключите левый мотор у порта 1 к B, правый у порта 4 к C.",
           "Проведите B над передней рамой, C вокруг её правого края."
         ],
         [
           "Nimm zwei Kabel mit 35 cm, Rastnasen oben.",
-          "Verbinde von hinten gesehen den linken Motor mit B und den rechten mit C.",
+          "Von hinten gesehen gehört der linke Motor neben Anschluss 1 an B und der rechte neben 4 an C.",
           "Führe B über den vorderen Rahmen und C um seine rechte Spitze."
         ]
       ],
@@ -2507,22 +2507,22 @@
       "text": [
         [
           "Plug the 50 cm lead into the colour sensor, latch towards the front.",
-          "Loop it above the left motor into port 3, latch up.",
+          "Loop it above the right motor into port 3, latch up.",
           "Keep the loop clear of the lens."
         ],
         [
           "Sett kabelen på 50 cm i fargesensoren med låsen forover.",
-          "Legg en løkke over venstre motor til port 3 med låsen opp.",
+          "Legg en løkke over høyre motor til port 3 med låsen opp.",
           "Hold løkken unna linsen."
         ],
         [
           "Вставьте кабель 50 см в датчик цвета защёлкой вперёд.",
-          "Проложите петлю над левым мотором к порту 3, защёлкой вверх.",
+          "Проложите петлю над правым мотором к порту 3, защёлкой вверх.",
           "Не закрывайте линзу."
         ],
         [
           "Stecke das 50-cm-Kabel in den Farbsensor, Rastnase vorn.",
-          "Lege eine Schlaufe über den linken Motor zu Anschluss 3, Rastnase oben.",
+          "Lege eine Schlaufe über den rechten Motor zu Anschluss 3, Rastnase oben.",
           "Halte die Linse frei."
         ]
       ],
@@ -3224,6 +3224,29 @@
         ],
         "motor": 14,
         "hub": "99617c01"
+      }
+    },
+    "wheels": {
+      "orientation": {
+        "parts": [
+          100,
+          101
+        ],
+        "flip": [
+          100,
+          101
+        ],
+        "pivot": [
+          -210,
+          80,
+          -100
+        ],
+        "axis": "y",
+        "eye": [
+          -1,
+          -0.3,
+          0.46
+        ]
       }
     }
   }

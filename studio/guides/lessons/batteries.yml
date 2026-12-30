@@ -60,7 +60,7 @@ under:
   text:
     - ["Best with the rechargeable battery. You charge it in the finished robot, through the socket below ports 1 to 4.", "Det oppladbare batteriet passer best. Du lader det i den ferdige roboten, i kontakten under port 1 til 4.", "Лучше всего подходит аккумулятор. Его можно заряжать прямо в роботе через гнездо под портами 1–4.", "Am besten passt der Akku. Du lädst ihn im fertigen Roboter, die Buchse liegt unter den Anschlüssen 1 bis 4."]
     - ["6 AA batteries also fit. The lid is underneath: take out the egg and the pen and tip the robot on its side to change them.", "6 AA-batterier passer også. Lokket er på undersiden: Ta ut egget og pennen og legg roboten på siden når du bytter dem.", "6 батареек AA тоже подходят. Крышка находится снизу: для замены выньте яйцо и фломастер и положите робота набок.", "6 AA-Batterien passen auch. Der Deckel liegt unten: Nimm zum Wechseln das Ei und den Filzstift heraus und lege den Roboter auf die Seite."]
-  robots: [relay-rover, egg-decorator-core]
+  robots: [egg-decorator-core]
 r3ptar:
   text:
     - ["Use the rechargeable battery. You can charge it in the finished robot.", "Bruk det oppladbare batteriet. Du kan lade det i den ferdige roboten.", "Используйте аккумулятор. Его можно зарядить прямо в собранном роботе.", "Nimm den Akku. Du kannst ihn im fertigen Roboter laden."]
@@ -98,3 +98,7 @@ ev3ram-radar:
     - ["Best with the rechargeable battery. You charge it in the finished robot, through the socket below ports 1 to 4.", "Det oppladbare batteriet passer best. Du lader det i den ferdige roboten, i kontakten under port 1 til 4.", "Лучше всего подходит аккумулятор. Его можно заряжать прямо в роботе через гнездо под портами 1–4.", "Am besten passt der Akku. Du lädst ihn im fertigen Roboter, die Buchse liegt unter den Anschlüssen 1 bis 4."]
     - ["6 AA batteries also fit. To change them, pull the motor half off as shown in Change the batteries. Three cables stay in.", "6 AA-batterier passer også. Når du skal bytte dem, trekker du av motordelen som vist i Bytt batterier. Tre kabler blir sittende.", "6 батареек AA тоже подходят. Для замены снимите половину с мотором, как показано в разделе «Замена батареек». Три кабеля отключать не нужно.", "6 AA-Batterien passen auch. Zum Wechseln ziehst du die Motorhälfte ab, wie unter Batterien wechseln gezeigt. Drei Kabel bleiben stecken."]
   robots: [ev3ram-radar]
+relay-rover:
+  text:
+    - ["Charge the pack below ports 1–4 with the rover assembled. You can also change six AA cells from below.", "Lad batteriet under portene 1–4 mens bilen er satt sammen. Du kan også bytte seks AA-batterier fra undersiden.", "Заряжайте аккумулятор через гнездо под портами 1–4 без разборки. Шесть батареек AA можно сменить снизу.", "Lade den Akku am fertigen Wagen unter den Anschlüssen 1–4. Auch die sechs AA-Zellen kannst du von unten wechseln."]
+  robots: [relay-rover]

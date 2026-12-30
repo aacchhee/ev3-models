@@ -130,11 +130,19 @@ def connectors():
     """Approach axes, keyed latch positions and space to unclip each seated plug."""
     require(set(PLAN["routes"]) == set(PLAN["cover"]["routes"]) ==
             set(FRAMES[-1].step["routes"]), "Missing cable on finished robot")
+    # The two eyes look along local -Z. Right is forward cross up.
+    forward = PARTS[95][2][:3, :3] @ [0., 0., -1.]
+    right = np.cross(forward, [0., -1., 0.])
+    for name, sign in (("left", -1), ("right", 1)):
+        route = PLAN["routes"][name]
+        motor = PARTS[route["device"]][2][:3, 3]
+        require(sign * right @ motor > 0, f"Motor on wrong side for {name}")
+        require(route["port"] == ("B" if sign < 0 else "C"), "Steering assignment")
     terminals = []
     for name, route in PLAN["routes"].items():
         port = route["port"]
         require((route["device"], route["cm"]) ==
-                {"B": (14, 35), "C": (15, 35), "1": (56, 25), "3": (83, 50), "4": (95, 25)}[port], "Check lead " + name)
+                {"B": (15, 35), "C": (14, 35), "1": (56, 25), "3": (83, 50), "4": (95, 25)}[port], "Check lead " + name)
         _, ends = lead(route, PARTS, PLAN["brick"])
         for i, pose in zip([route["device"], PLAN["brick"]], ends):
             require(np.allclose(pose[:3, 1], [0, 0, -1] if i == 83 else [0, -1, 0]), "Latch must face up")
