@@ -50,7 +50,7 @@ class RoundTiming(TestCase):
         # TRACK3R starts the claw open and the hammer level above the motor.
         # BOBB3E, ROBODOZ3R and KRAZ3 drive sensor end first. DINOR3X opens its
         # jaw at minus power. Includes walking, ring and card exercises.
-        self.assertEqual(digest.hexdigest(), "8b8a319c8949a75c09e420e87647092d1e83d86294355ce625c35e7a7e057c37")
+        self.assertEqual(digest.hexdigest(), "5b70916000a021e7402f886e9ef773f4f67bf5007c3f4773117d40ca19b3bd54")
         # key 4 in dinosaur can just display a prompt. A new key 9 in
         # the remaining three can just change the LED. These really can poll.
         self.assertEqual(warned, ["dinosaur", "droid", "tracker", "web"])

@@ -6,6 +6,8 @@
 |---|---|---|---|---|
 | ![3](../../cad/classroom/geometry/models/porter/steps/porter-reference-07.png) | ![IR](../../cad/classroom/geometry/models/porter/steps/porter-reference-25.png) | ![AA](../../cad/classroom/geometry/models/porter/steps/porter-reference-40.png) | ![44](../../cad/classroom/geometry/models/porter/steps/porter-reference-44.png) | ![50](../../cad/classroom/geometry/models/porter/steps/porter-reference-50.png) |
 
+![6–8 · 16–18](rod.svg)
+
 ![7–8 · 17–18 · 23–29 · 44–50](joints.svg)
 
 ## Porter.rbf
@@ -15,6 +17,10 @@ python -m examples porter --build Porter.rbf
 ```
 
 ## EN
+
+- 6 and 16 · Count the nine rod holes from the end nearest the grey crank pin. Put that pin in hole 2. Leave hole 1 beyond the crank.
+- 7 and 17 · Line up rod hole 7 with thigh hole 6 from the top. Push the long tan pin in from outside through the thigh into the rod. Leave one hole length outside. Put the blue pin in thigh hole 5 with the cross pointing out.
+- 8 and 18 · Use rod hole 9 for the second thigh at its hole 6. Secure the studded axle with a bush inside. After fitting the L, press the short outer link in from outside, cross hole on blue and round hole on tan. Mirror the layers on the other side. Keep the cranks opposite.
 
 Use the 52 drawings in order. On each upright thigh the top hole is hole 1. Put black pins in hole 3 of both beams. Slide holes 2 and 4 of the outer L-beam over them, counting from its cross end. The rod pivots separately. Fit the head between the two supports, brace each side and trap the axle with two bushes.
 
@@ -28,6 +34,10 @@ Route A (25 cm, medium) down the cart side away from the wheels. Take D (35 cm, 
 
 ## NB
 
+- 6 og 16 · Tell de ni hullene i stanga fra enden ved den grå sveivpinnen. Bruk hull 2. Hull 1 stikker forbi sveiva.
+- 7 og 17 · Rett inn hull 7 mot lårhull 6 ovenfra. Trykk den lange lysebrune pinnen utenfra gjennom låret og inn i stanga. La én hulllengde stå ut. I lårhull 5 skal det blå krysset vende ut.
+- 8 og 18 · Fest det andre låret i hull 6 mot stangas hull 9. Lås akslingen med en bøssing innenfor. Etter L-bjelken trykker du på det korte leddet utenfra, kryss på blått og rundt hull på lysebrunt. Speil på motsatt side. Hold sveivene motsatt.
+
 Følg de 52 tegningene. Tell fra øverste hull som hull 1. Sett svarte pinner i hull 3 i begge lårbjelkene. Skyv den ytre L-bjelken på med hull 2 og 4 fra kryssenden. Stanga dreier separat. Fest hodet mellom støttene, støtt begge sider og lås akslingen med to bøssinger.
 
 Bruk follow.py bare til simulering. Installer ev3-libs og ev3-models etter README. Kjør kommandoen over fra modellmappa med nytt filnavn. Kopier Porter.rbf til et prosjekt med LEGO EV3 Memory Browser. Sjekk A mellomstor, D stor og 4 IR. Velg Porter i filene på EV3. Hold midtknappen ved start og slipp. Motorstørrelsene sjekkes før start. Ved stillstand sjekk kablene og senderen, nullstill og prøv igjen.
@@ -40,6 +50,10 @@ Før A (25 cm, mellomstor) ned langs vognsiden utenom hjulene. Før D (35 cm, st
 
 ## RU
 
+- 6 и 16 · Считайте девять отверстий тяги от конца возле серого штифта кривошипа. Наденьте на него отверстие 2. Первое выступает за кривошип.
+- 7 и 17 · Совместите отверстие 7 тяги с шестым отверстием бедра сверху. Вставьте длинный бежевый штифт снаружи через бедро в тягу. Снаружи оставьте длину одного отверстия. В пятое отверстие бедра вставьте синий штифт крестом наружу.
+- 8 и 18 · Соедините шестое отверстие второго бедра с девятым отверстием тяги. Закрепите ось втулкой изнутри. После Г-образной балки наденьте короткую балку снаружи крестом на синий конец и круглым отверстием на бежевый. Вторую сторону соберите зеркально, кривошипы направлены противоположно.
+
 Следуйте 52 рисункам. Верхнее отверстие бедра — отверстие 1. Вставьте чёрные штифты в отверстия 3 обеих балок. Наденьте наружную Г-образную балку отверстиями 2 и 4 от крестового конца. Тяга поворачивается отдельно. Вставьте голову между опорами, поставьте раскосы и закрепите ось двумя втулками.
 
 Используйте follow.py только в симуляторе. Установите ev3-libs и ev3-models по README. Выполните команду выше в корне моделей с новым именем файла. Скопируйте Porter.rbf в проект через LEGO EV3 Memory Browser. Проверьте A средний, D большой, 4 ИК. Выберите Porter в файлах EV3. Держите центр при запуске и отпустите. Типы моторов проверяются до движения. Если робот стоит, проверьте проводку и маяк, сбросьте и повторите.
@@ -51,6 +65,10 @@ Før A (25 cm, mellomstor) ned langs vognsiden utenom hjulene. Før D (35 cm, st
 Проложите A (25 см, средний мотор) вниз сбоку тележки вдали от колёс. D (35 см, большой мотор) и 4 (50 см, ИК) проведите снаружи по разным ручкам. Закрепите лишний провод на неподвижных балках, оставив петли у шарниров вдали от ступней. Вручную сделайте полный оборот кривошипа при обоих крайних положениях руля. Установите накладки и следуйте разделу проектов. При зацепе, проскальзывании или подъёме большого колеса остановитесь.
 
 ## DE
+
+- 6 und 16 · Zähle die neun Stangenlöcher vom Ende am grauen Kurbelstift. Nutze Loch 2. Loch 1 steht über die Kurbel hinaus.
+- 7 und 17 · Richte Stangenloch 7 am sechsten Oberschenkelloch von oben aus. Drücke den langen beigen Stift von außen durch den Oberschenkel in die Stange. Lass eine Lochlänge außen frei. In Loch 5 zeigt das blaue Kreuz nach außen.
+- 8 und 18 · Verbinde Loch 6 des zweiten Oberschenkels mit Stangenloch 9. Sichere die Achse innen mit einer Buchse. Drücke nach dem L-Balken das kurze Gelenk von außen auf, Kreuz auf Blau und Rundloch auf Beige. Baue die andere Seite spiegelbildlich, Kurbeln entgegengesetzt.
 
 Folge den 52 Zeichnungen. Das obere Loch ist Loch 1. Stecke schwarze Stifte in Loch 3 beider Oberschenkelbalken. Schiebe den äußeren L-Balken mit Loch 2 und 4 ab dem Kreuzende auf. Die Stange dreht sich separat. Setze den Kopf zwischen die Stützen, verstrebe beide Seiten und sichere die Achse mit zwei Buchsen.
 

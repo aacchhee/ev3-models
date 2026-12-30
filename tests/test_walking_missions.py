@@ -60,6 +60,14 @@ class WalkingPrograms(TestCase):
             self.assertEqual(travel(data), cycle * 5)
             self.assertEqual(traced(replay(name).events), cycle * 5)
 
+    def test_porter_file_and_swapped_motors(self):
+        lesson = DEMOS["porter"].lesson()
+        self.assertNotIn(b"Samples.bin", lesson.compile())
+        events, status, _ = simulate(lesson, buttons=(2,), motor_types={0: 7, 3: 8},
+                                     inputs={4: (33, repeat((10, 45)))})
+        self.assertEqual(status[-1], Result.NO_MOTOR)
+        self.assertFalse(moves(events))
+
     def test_beacon_following(self):
         # Each bearing covers one complete crank turn. The roller must remain
         # on the chosen side as D turns. A button code does not select a side.

@@ -385,7 +385,6 @@ def porter(robot):
         steps = 0
         while steps < 16:
             heading, distance = robot.beacon()
-            robot.log(heading, distance)
             if distance < 15 or distance > 85:
                 break
             target = 0
