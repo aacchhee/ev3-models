@@ -13,10 +13,10 @@
     },
     "optional": "A",
     "credit": [
-      "Design by Markus Böge, Team SAPfinity · © 2020 EV3Lessons.com · New sequence and wiring views. Redrawn by Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0",
-      "Design av Markus Böge, Team SAPfinity · © 2020 EV3Lessons.com · Ny rekkefølge og kabelbilder. Tegnet på nytt av Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0",
-      "Модель Markus Böge, Team SAPfinity · © 2020 EV3Lessons.com · Новая последовательность и схемы проводов. Перерисовано в Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0",
-      "Entwurf von Markus Böge, Team SAPfinity · © 2020 EV3Lessons.com · Neue Reihenfolge und Kabelbilder. Von Brick Studio neu gezeichnet · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0"
+      "Design by Markus Böge, Team SAPfinity · © 2020 EV3Lessons.com · New sequence and wiring views. Redrawn by Brick Studio · Two yellow half bushes added to retain the bridge axles. · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0",
+      "Design av Markus Böge, Team SAPfinity · © 2020 EV3Lessons.com · Ny rekkefølge og kabelbilder. Tegnet på nytt av Brick Studio · To gule halvforinger holder akslene i broen på plass. · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0",
+      "Модель Markus Böge, Team SAPfinity · © 2020 EV3Lessons.com · Новая последовательность и схемы проводов. Перерисовано в Brick Studio · Добавлены две жёлтые полувтулки для фиксации осей моста. · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0",
+      "Entwurf von Markus Böge, Team SAPfinity · © 2020 EV3Lessons.com · Neue Reihenfolge und Kabelbilder. Von Brick Studio neu gezeichnet · Zwei gelbe Halbbuchsen zur Sicherung der Brückenachsen ergänzt. · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0"
     ],
     "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
     "extra": [
@@ -2218,23 +2218,23 @@
       "text": [
         [
           "Insert all four black pins from below.",
-          "Fit the two inner blue pins with the round ends down.",
-          "Turn the two outer blue pins the other way."
+          "From below, push in the two inner blue pins axle end first.",
+          "Push in the two outer blue pins round end first."
         ],
         [
           "Trykk inn alle fire svarte pinner nedenfra.",
-          "Sett de to innerste blå pinnene med rund ende ned.",
-          "Snu de to ytterste blå pinnene motsatt vei."
+          "Trykk inn de to innerste blå pinnene nedenfra med kryssenden først.",
+          "Trykk inn de to ytterste blå pinnene med rund ende først."
         ],
         [
           "Вставь все четыре чёрных штифта снизу.",
-          "Два внутренних синих штифта вставь круглыми концами вниз.",
-          "Два внешних синих штифта разверни наоборот."
+          "Два внутренних синих штифта вставь снизу крестовым концом вперёд.",
+          "Два внешних синих штифта вставь круглым концом вперёд."
         ],
         [
           "Drücke alle vier schwarzen Stifte von unten ein.",
-          "Setze die beiden inneren blauen Stifte mit dem runden Ende nach unten ein.",
-          "Drehe die beiden äußeren blauen Stifte um."
+          "Drücke die inneren blauen Stifte von unten mit dem Kreuzende voran ein.",
+          "Drücke die äußeren blauen Stifte mit dem runden Ende voran ein."
         ]
       ],
       "pull": [
