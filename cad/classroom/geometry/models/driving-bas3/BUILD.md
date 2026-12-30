@@ -1,607 +1,1329 @@
 # Driving Bas3
 
-Ahmad Sahar, Tomafuwi Productions · [PDF](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf) · [LDraw](model.ldr) · [Source notes](CREDITS.md)
+![Driving Bas3](../../../../../robots/driving-bas3/guide/cover.webp)
 
-**EN** · Start with loose parts. Earlier parts appear pale. Check the original for hidden joints and wiring. This model has not been physically tested.
+[Ahmad Sahar / Tomafuwi Productions](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf) · © 2020 EV3Lessons.com · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
-**NB** · Start med løse deler. Tidligere deler vises i lyse farger. Se originalen for skjulte fester og kabler. Modellen er ikke fysisk testet.
+[LDraw](model.ldr) · [Plan](plan.json) · [Sources and rebuilding](CREDITS.md)
 
-**RU** · Начните с отдельных деталей. Ранее установленные детали показаны бледным цветом. Сверяйте скрытые крепления и проводку с оригиналом. Сборка не проверена на практике.
+**EN** · Each large motor turns one wheel. Drive the wheels in opposite directions to turn on the spot. Four red pins hold the lift steady while the fork moves. Use the 25 cm cable for A and two 35 cm cables for B and C. The medium motor raises the fork through two 12-tooth gears.
 
-**DE** · Beginne mit losen Teilen. Bereits montierte Teile erscheinen blass. Prüfe verdeckte Verbindungen und Kabel im Original. Der Aufbau wurde nicht praktisch getestet.
+Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Redrawn by Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · Two 12-tooth gears replace the knob wheels.
 
-![Driving Bas3](driving-bas3-reference.png)
+**NB** · Hver stor motor driver ett hjul. Kjør hjulene hver sin vei for å snu på stedet. Fire røde pinner holder løftemekanismen fast når gaffelen beveger seg. Bruk kabelen på 25 cm til A og to kabler på 35 cm til B og C. Den mellomstore motoren løfter gaffelen med to tannhjul med 12 tenner hver.
 
-## 1 / 37
+Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Tegnet på nytt av Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · To tannhjul med 12 tenner erstatter knasthjulene.
 
-**EN** · Start with one large motor. Push the long blue pin through the round top hole nearest the red hub. Press the bent rail onto it with the short leg towards the hub.
+**RU** · Каждый большой мотор вращает одно колесо. Вращайте колёса в разные стороны для разворота на месте. Четыре красных штифта удерживают подъёмник на месте при движении вилки. Для A возьмите кабель 25 см, для B и C два кабеля по 35 см. Средний мотор поднимает вилку через две шестерни по 12 зубьев.
 
-**NB** · Begynn med én stor motor. Skyv den lange blå pinnen gjennom det runde hullet øverst nærmest det røde navet. Trykk den bøyde skinnen på pinnen med den korte enden mot navet.
+Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Перерисовано Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · Две шестерни по 12 зубьев заменяют кулачковые колёса.
 
-**RU** · Возьмите один большой мотор. Вставьте длинный синий штифт в верхнее круглое отверстие, ближайшее к красной ступице. Наденьте на него изогнутую балку коротким концом к ступице.
+**DE** · Jeder große Motor treibt ein Rad an. Drehe die Räder gegenläufig, um auf der Stelle zu wenden. Vier rote Stifte halten den Heber fest, wenn sich die Gabel bewegt. Nimm das 25 cm lange Kabel für A und zwei 35 cm lange Kabel für B und C. Der mittlere Motor hebt die Gabel über zwei Zahnräder mit je 12 Zähnen.
 
-**DE** · Nimm einen großen Motor. Schiebe den langen blauen Stift durch das obere runde Loch direkt an der roten Nabe. Drücke die gebogene Schiene mit dem kurzen Schenkel zur Nabe hin auf den Stift.
+Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet von Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · Zwei Zahnräder mit je 12 Zähnen ersetzen die Knopfräder.
 
-1 × `95658` · 1 × `6558` · 1 × `32271`
+### 1
 
-![Driving Bas3 · 1](steps/driving-bas3-reference-01.png)
+Push the short end in from outside, above the hub.
 
-[Driving Bas3 · 5](../../../../../studio/guides/lessons/ev3lessons/driving-bas3/5.webp) · [PDF 5](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=5)
+Skyv den korte enden inn utenfra, over navet.
 
-## 2 / 37
+Вставьте короткий конец снаружи над ступицей.
 
-**EN** · Slide a 5L axle through the rail and motor into one half of a red sleeve on the inside. Leave 2L outside the rail. Fit the short blue axle pin at the bend and the black pin followed by two long blue pins above the hub.
+Drücke das kurze Ende von außen über der Nabe hinein.
 
-**NB** · Skyv en 5L-aksel gjennom skinnen og motoren og halvveis inn i en rød hylse på innsiden. La 2L stikke ut av skinnen. Sett den korte blå akselpinnen i bøyen. Sett en svart pinne og deretter to lange blå pinner over navet.
+![1](../../../../../robots/driving-bas3/guide/1.webp)
 
-**RU** · Проденьте ось 5L через балку и мотор до середины красной муфты с внутренней стороны. Снаружи балки должно выступать 2L. Вставьте короткий синий штифт с полуосью в изгиб, а над ступицей установите чёрный штифт и затем два длинных синих.
+![1](../../../../../robots/driving-bas3/guide/1-d.webp)
 
-**DE** · Schiebe eine 5L-Achse durch die Schiene und den Motor bis zur Mitte einer roten Hülse auf der Innenseite. Lass außen an der Schiene 2L überstehen. Setze den kurzen blauen Achsstift am Knick ein. Stecke über der Nabe zuerst den schwarzen Stift und dann zwei lange blaue Stifte ein.
+### 2
 
-1 × `32073` · 1 × `6538b` · 1 × `43093` · 1 × `2780` · 2 × `6558`
+Press the bent beam onto the pin up to the motor.
 
-![Driving Bas3 · 2](steps/driving-bas3-reference-02.png)
+Trykk vinkelbjelken på pinnen helt inntil motoren.
 
-[Driving Bas3 · 9](../../../../../studio/guides/lessons/ev3lessons/driving-bas3/9.webp) · [PDF 9](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=9)
+Наденьте угловую балку на штифт до упора в мотор.
 
-## 3 / 37
+Schiebe den Winkelbalken auf den Stift bis zum Motor.
 
-**EN** · Fit the 3 × 5 elbow down the outside of the hub. Put black pins one hole above and below the axle opening.
+![2](../../../../../robots/driving-bas3/guide/2.webp)
 
-**NB** · Fest vinkelbjelken på 3 × 5 langs utsiden av navet slik at den peker ned. Sett svarte pinner i hullene rett over og under akselhullet.
+### 3
 
-**RU** · Установите угловую балку 3 × 5 снаружи ступицы так, чтобы она шла вниз. Вставьте чёрные штифты в соседние отверстия над и под отверстием для оси.
+Slide the axle in from outside. Leave two holes outside the beam.
 
-**DE** · Setze den 3 × 5-Winkel außen an der Nabe nach unten an. Stecke schwarze Stifte in die Löcher direkt über und unter dem Achsloch.
+Skyv akselen inn utenfra. La to hull stikke ut.
 
-1 × `32526` · 2 × `2780`
+Вставьте ось снаружи. Оставьте снаружи длину двух отверстий.
 
-![Driving Bas3 · 3](steps/driving-bas3-reference-03.png)
+Schiebe die Achse von außen ein. Lass zwei Löcher überstehen.
 
-[Driving Bas3 · 11](../../../../../studio/guides/lessons/ev3lessons/driving-bas3/11.webp) · [PDF 11](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=11)
+![3](../../../../../robots/driving-bas3/guide/3.webp)
 
-## 4 / 37
+![3](../../../../../robots/driving-bas3/guide/3-d.webp)
 
-**EN** · Feed the 8L stop axle from inside through the hub. Press the three-hole beam onto both black pins around the axle.
+### 4
 
-**NB** · Skyv 8L-akselen med stopp gjennom navet fra innsiden. Trykk bjelken med tre hull på de to svarte pinnene med akselen i midten.
+From inside, push the red sleeve up to its middle stop.
 
-**RU** · Проденьте ось 8L с упором через ступицу изнутри. Наденьте балку с тремя отверстиями на оба чёрных штифта так, чтобы ось прошла через среднее отверстие.
+Skyv den røde hylsen innenfra til midtstoppen.
 
-**DE** · Schiebe die 8L-Achse mit Anschlag von innen durch die Nabe. Drücke den Balken mit drei Löchern auf beide schwarzen Stifte. Die Achse geht durch die Mitte.
+Изнутри наденьте красную муфту до средней перегородки.
 
-1 × `55013` · 1 × `32523`
+Stecke die rote Hülse von innen bis zum mittleren Anschlag auf.
 
-![Driving Bas3 · 4](steps/driving-bas3-reference-04.png)
+![4](../../../../../robots/driving-bas3/guide/4.webp)
 
-[Driving Bas3 · 15](../../../../../studio/guides/lessons/ev3lessons/driving-bas3/15.webp) · [PDF 15](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=15)
+![4](../../../../../robots/driving-bas3/guide/4-d.webp)
 
-## 5 / 37
+### 5
 
-**EN** · Place the short axle pin in the upper end of the bent support. Fit the 4L stop axle in the other end. Attach the support so that the axle points out.
+Push the cross end in from outside at the bend.
 
-**NB** · Sett den korte akselpinnen i den øvre enden av den bøyde støtten. Sett 4L-akselen med stopp i den andre enden. Fest støtten med akselen vendt utover.
+Skyv kryssenden inn utenfra i knekken.
 
-**RU** · Вставьте короткий штифт с полуосью в верхний конец изогнутой опоры. В другой конец вставьте ось 4L с упором. Закрепите опору так, чтобы ось выступала наружу.
+Вставьте крестовой конец снаружи на сгибе.
 
-**DE** · Stecke den kurzen Achsstift in das obere Ende der gebogenen Stütze und die 4L-Achse mit Anschlag in das andere Ende. Befestige die Stütze so, dass die Achse nach außen zeigt.
+Drücke das Kreuzende von außen in den Knick.
 
-1 × `32348` · 1 × `43093` · 1 × `87083`
+![5](../../../../../robots/driving-bas3/guide/5.webp)
 
-![Driving Bas3 · 5](steps/driving-bas3-reference-05.png)
+### 6
 
-[Driving Bas3 · 18](../../../../../studio/guides/lessons/ev3lessons/driving-bas3/18.webp) · [PDF 18](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=18)
+Insert both long ends from inside, next to the hub.
 
-## 6 / 37
+Skyv begge lange ender inn fra innsiden ved navet.
 
-**EN** · Set the motor aside. Fit black pins in holes 2 and 6 along the top of the 5 × 7 frame. Insert two blue axle pins at the lower corners.
+Вставьте оба длинных конца изнутри рядом со ступицей.
 
-**NB** · Legg motoren til side. Sett svarte pinner i hull 2 og 6 langs overkanten av rammen på 5 × 7. Sett to blå akselpinner i de nedre hjørnene.
+Stecke beide langen Enden von innen neben der Nabe ein.
 
-**RU** · Отложите мотор. Вставьте чёрные штифты в отверстия 2 и 6 на верхней стороне рамы 5 × 7. В нижние углы вставьте два синих штифта с полуосью.
+![6](../../../../../robots/driving-bas3/guide/6.webp)
 
-**DE** · Lege den Motor beiseite. Stecke schwarze Stifte in Loch 2 und 6 an der Oberkante des 5 × 7-Rahmens. Setze zwei blaue Achsstifte in die unteren Ecken ein.
+![6](../../../../../robots/driving-bas3/guide/6-d.webp)
 
-1 × `64179` · 2 × `2780` · 2 × `43093`
+### 7
 
-![Driving Bas3 · 6](steps/driving-bas3-reference-06.png)
+Push the black pin in from outside beside the two blue pins.
 
-[Driving Bas3 · 22](../../../../../studio/guides/lessons/ev3lessons/driving-bas3/22.webp) · [PDF 22](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=22)
+Sett inn den svarte pinnen utenfra ved de to blå.
 
-## 7 / 37
+Вставьте чёрный штифт снаружи рядом с двумя синими.
 
-**EN** · Push the red elbows onto the cross ends. Turn the round holes towards the long blue side pins.
+Stecke den schwarzen Stift von außen neben die beiden blauen.
 
-**NB** · Trykk de røde vinkelstykkene på de korsformede endene. Vri de runde hullene mot de lange blå sidepinnene.
+![7](../../../../../robots/driving-bas3/guide/7.webp)
 
-**RU** · Наденьте красные уголки на крестообразные концы. Поверните круглые отверстия к длинным синим боковым штифтам.
+### 8
 
-**DE** · Drücke die roten Winkel auf die kreuzförmigen Enden. Drehe die runden Löcher zu den langen blauen Stiften an der Seite.
+Fit the short arm over all three pins from outside.
 
-2 × `6536`
+Fest den korte armen på alle tre pinnene utenfra.
 
-![Driving Bas3 · 7](steps/driving-bas3-reference-07.png)
+Наденьте короткое плечо на три штифта снаружи.
 
-[Driving Bas3 · 24](../../../../../studio/guides/lessons/ev3lessons/driving-bas3/24.webp) · [PDF 24](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=24)
+Setze den kurzen Arm von außen auf alle drei Stifte.
 
-## 8 / 37
+![8](../../../../../robots/driving-bas3/guide/8.webp)
 
-**EN** · Join the upright frame to the first side. Insert the 3L bridge axle into the empty half of the red sleeve.
+### 9
 
-**NB** · Fest den stående rammen til den første siden. Skyv 3L-akselen som skal forbinde sidene, inn i den ledige halvdelen av den røde hylsen.
+Press in from outside. Leave the hub hole free.
 
-**RU** · Соедините вертикальную раму с первой боковиной. Вставьте соединительную ось 3L в свободную половину красной муфты.
+Trykk inn utenfra. Hold navhullet åpent.
 
-**DE** · Verbinde den aufrechten Rahmen mit dem ersten Seitenteil. Stecke die 3L-Verbindungsachse in die freie Hälfte der roten Hülse.
+Вставьте снаружи. Оставьте отверстие ступицы свободным.
 
-1 × `4519`
+Drücke sie von außen ein. Lass das Nabenloch frei.
 
-![Driving Bas3 · 8](steps/driving-bas3-reference-08.png)
+![9](../../../../../robots/driving-bas3/guide/9.webp)
 
-[Driving Bas3 · 27](../../../../../studio/guides/lessons/ev3lessons/driving-bas3/27.webp) · [PDF 27](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=27)
+### 10
 
-## 9 / 37
+From inside, slide the axle through the hub up to the stop.
 
-**EN** · Start the opposite motor. Mirror the blue pin and black rail, with the cable socket still at the back.
+Skyv akselen innenfra gjennom navet til stoppen.
 
-**NB** · Ta den andre motoren. Monter den blå pinnen og den svarte skinnen speilvendt. Kabelkontakten skal fortsatt vende bakover.
+Проденьте ось изнутри через ступицу до упора.
 
-**RU** · Возьмите второй мотор. Установите синий штифт и чёрную балку зеркально. Разъём для кабеля по-прежнему должен быть сзади.
+Schiebe die Achse von innen durch die Nabe bis zum Anschlag.
 
-**DE** · Nimm den zweiten Motor. Montiere den blauen Stift und die schwarze Schiene spiegelverkehrt. Die Kabelbuchse bleibt hinten.
+![10](../../../../../robots/driving-bas3/guide/10.webp)
 
-1 × `95658` · 1 × `6558` · 1 × `32271`
+![10](../../../../../robots/driving-bas3/guide/10-d.webp)
 
-![Driving Bas3 · 9](steps/driving-bas3-reference-09.png)
+### 11
 
-[Driving Bas3 · 31](../../../../../studio/guides/lessons/ev3lessons/driving-bas3/31.webp) · [PDF 31](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=31)
+Slide the middle hole over the axle and press onto both pins.
 
-## 10 / 37
+Skyv midthullet over akselen og trykk på begge pinnene.
 
-**EN** · Install the side pins and the second 5L axle. Its red sleeve faces the first sleeve and 2L projects outwards.
+Наденьте среднее отверстие на ось и прижмите к обоим штифтам.
 
-**NB** · Sett inn sidepinnene og den andre 5L-akselen. Den røde hylsen skal vende mot den første hylsen, og 2L av akselen skal stikke ut på utsiden.
+Schiebe das mittlere Loch über die Achse und drücke den Balken auf beide Stifte.
 
-**RU** · Установите боковые штифты и вторую ось 5L. Её красная муфта должна быть обращена к первой муфте, а снаружи должно выступать 2L оси.
+![11](../../../../../robots/driving-bas3/guide/11.webp)
 
-**DE** · Setze die seitlichen Stifte und die zweite 5L-Achse ein. Ihre rote Hülse zeigt zur ersten Hülse. Außen stehen 2L der Achse über.
+### 12
 
-1 × `32073` · 1 × `6538b` · 1 × `43093` · 1 × `2780` · 2 × `6558`
+Push the round end in from outside, just above the cross hole.
 
-![Driving Bas3 · 10](steps/driving-bas3-reference-10.png)
+Skyv den runde enden inn utenfra like over krysshullet.
 
-[Driving Bas3 · 34](../../../../../studio/guides/lessons/ev3lessons/driving-bas3/34.webp) · [PDF 34](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=34)
+Вставьте круглый конец снаружи над крестовым отверстием.
 
-## 11 / 37
+Stecke das runde Ende von außen direkt über dem Kreuzloch ein.
 
-**EN** · Pin the second elbow over the hub. Put the two black pins above and below the axle hole.
+![12](../../../../../robots/driving-bas3/guide/12.webp)
 
-**NB** · Fest den andre vinkelbjelken over navet med pinner. Sett de to svarte pinnene over og under akselhullet.
+### 13
 
-**RU** · Закрепите вторую угловую балку на ступице штифтами. Вставьте два чёрных штифта над и под отверстием для оси.
+Fit the short arm onto both blue pins from outside.
 
-**DE** · Befestige den zweiten Winkel mit Stiften über der Nabe. Stecke die beiden schwarzen Stifte über und unter dem Achsloch ein.
+Press den korte armen utenfra på begge blå pinner.
 
-1 × `32526` · 2 × `2780`
+Наденьте короткое плечо снаружи на оба синих штифта.
 
-![Driving Bas3 · 11](steps/driving-bas3-reference-11.png)
+Setze den kurzen Arm von außen auf beide blauen Stifte.
 
-[Driving Bas3 · 36](../../../../../studio/guides/lessons/ev3lessons/driving-bas3/36.webp) · [PDF 36](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=36)
+![13](../../../../../robots/driving-bas3/guide/13.webp)
 
-## 12 / 37
+### 14
 
-**EN** · Insert the second 8L axle from inside. Press the three-hole beam over the two black pins.
+Slide the axle in from inside up to its stop.
 
-**NB** · Skyv den andre 8L-akselen inn fra innsiden. Trykk bjelken med tre hull på de to svarte pinnene.
+Skyv akselen inn fra innsiden til stoppen.
 
-**RU** · Вставьте вторую ось 8L изнутри. Наденьте балку с тремя отверстиями на два чёрных штифта.
+Вставьте ось изнутри до упора.
 
-**DE** · Schiebe die zweite 8L-Achse von innen ein. Drücke den Balken mit drei Löchern auf die beiden schwarzen Stifte.
+Schiebe die Achse von innen bis zum Anschlag ein.
 
-1 × `55013` · 1 × `32523`
+![14](../../../../../robots/driving-bas3/guide/14.webp)
 
-![Driving Bas3 · 12](steps/driving-bas3-reference-12.png)
+![14](../../../../../robots/driving-bas3/guide/14-d.webp)
 
-[Driving Bas3 · 40](../../../../../studio/guides/lessons/ev3lessons/driving-bas3/40.webp) · [PDF 40](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=40)
+### 15
 
-## 13 / 37
+Push two black pins into the top edge of the frame.
 
-**EN** · Make the opposite support with its 4L axle pointing out. Press its upper end onto the rail.
+Trykk to svarte pinner i overkanten av rammen.
 
-**NB** · Bygg støtten på motsatt side med 4L-akselen vendt utover. Trykk den øvre enden fast på skinnen.
+Вставьте два чёрных штифта в верхнюю грань рамы.
 
-**RU** · Соберите опору для другой стороны так, чтобы ось 4L выступала наружу. Прижмите верхний конец опоры к балке до фиксации.
+Stecke zwei schwarze Stifte in die Oberkante des Rahmens.
 
-**DE** · Baue die gegenüberliegende Stütze so, dass die 4L-Achse nach außen zeigt. Drücke das obere Ende auf die Schiene.
+![15](../../../../../robots/driving-bas3/guide/15.webp)
 
-1 × `32348` · 1 × `43093` · 1 × `87083`
+### 16
 
-![Driving Bas3 · 13](steps/driving-bas3-reference-13.png)
+Push the round ends in from the back.
 
-[Driving Bas3 · 43](../../../../../studio/guides/lessons/ev3lessons/driving-bas3/43.webp) · [PDF 43](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=43)
+Skyv de runde endene inn bakfra.
 
-## 14 / 37
+Вставьте круглые концы сзади.
 
-**EN** · Slide the sides together on the bridge axle and frame pins. Leave 1L visible between the red sleeves. Turn over and lock the 5 × 11 frame under the motors with four red stop pins.
+Drücke die runden Enden von hinten hinein.
 
-**NB** · Skyv sidene sammen på forbindelsesakselen og rammepinnene. La 1L av akselen være synlig mellom de røde hylsene. Snu modellen og fest rammen på 5 × 11 under motorene med fire røde pinner med stopp.
+![16](../../../../../robots/driving-bas3/guide/16.webp)
 
-**RU** · Сдвиньте боковины по соединительной оси и штифтам рамы. Между красными муфтами должен остаться видимым участок оси длиной 1L. Переверните модель и закрепите раму 5 × 11 под моторами четырьмя красными штифтами с упором.
+### 17
 
-**DE** · Schiebe die Seiten auf der Verbindungsachse und den Rahmenstiften zusammen. Lass zwischen den roten Hülsen 1L der Achse sichtbar. Drehe das Modell um und befestige den 5 × 11-Rahmen mit vier roten Stiften mit Anschlag unter den Motoren.
+Push both red blocks onto the cross ends. Keep the round holes sideways.
 
-1 × `64178` · 4 × `32054`
+Trykk de røde klossene på kryssendene. Vend de runde hullene til siden.
 
-![Driving Bas3 · 14](steps/driving-bas3-reference-14.png)
+Наденьте красные блоки на крестовые концы. Круглые отверстия смотрят вбок.
 
-[Driving Bas3 · 48](../../../../../studio/guides/lessons/ev3lessons/driving-bas3/48.webp) · [PDF 48](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=48)
+Stecke beide roten Blöcke auf die Kreuzenden. Die runden Löcher zeigen zur Seite.
 
-## 15 / 37
+![17](../../../../../robots/driving-bas3/guide/17.webp)
 
-**EN** · Build two rollers separately. Centre each small rim inside its fork and pass a red 2L axle through both cheeks.
+### 18
 
-**NB** · Bygg to ruller hver for seg. Sentrer hver lille felg i gaffelen og skyv en rød 2L-aksel gjennom begge gaffelsidene.
+Stand the frame on its red corners and press it onto both pins.
 
-**RU** · Соберите два ролика по отдельности. Поместите каждый маленький обод по центру вилки и проденьте красную ось 2L через обе её щёчки.
+Reis rammen på de røde hjørnene og trykk den på begge pinnene.
 
-**DE** · Baue zwei Rollen einzeln zusammen. Richte jede kleine Felge mittig in ihrer Gabel aus und schiebe eine rote 2L-Achse durch beide Gabelschenkel.
+Поставьте раму на красные уголки и наденьте на оба штифта.
 
-2 × `92907` · 2 × `42610` · 2 × `32062`
+Stelle den Rahmen auf die roten Ecken und drücke ihn auf beide Stifte.
 
-![Driving Bas3 · 15](steps/driving-bas3-reference-15.png)
+![18](../../../../../robots/driving-bas3/guide/18.webp)
 
-[Driving Bas3 · 50](../../../../../studio/guides/lessons/ev3lessons/driving-bas3/50.webp) · [PDF 50](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=50)
+### 19
 
-## 16 / 37
+Slide the short axle into the sleeve from inside until it stops.
 
-**EN** · Put grey pins in holes 2 and 8 of the nine-hole beam. Push the roller forks onto them.
+Skyv den korte akselen inn i hylsen innenfra til den stopper.
 
-**NB** · Sett grå pinner i hull 2 og 8 på bjelken med ni hull. Trykk gaffelfestene til rullene på pinnene.
+Изнутри вставьте короткую ось в муфту до упора.
 
-**RU** · Вставьте серые штифты в отверстия 2 и 8 балки с девятью отверстиями. Наденьте на них вилки роликов.
+Schiebe die kurze Achse von innen bis zum Anschlag in die Hülse.
 
-**DE** · Stecke graue Stifte in Loch 2 und 8 des Balkens mit neun Löchern. Drücke die Rollengabeln auf die Stifte.
+![19](../../../../../robots/driving-bas3/guide/19.webp)
 
-1 × `40490` · 2 × `3673`
+![19](../../../../../robots/driving-bas3/guide/19-d.webp)
 
-![Driving Bas3 · 16](steps/driving-bas3-reference-16.png)
+### 20
 
-[Driving Bas3 · 53](../../../../../studio/guides/lessons/ev3lessons/driving-bas3/53.webp) · [PDF 53](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=53)
+Push the short end in from outside, above the hub.
 
-## 17 / 37
+Skyv den korte enden inn utenfra, over navet.
 
-**EN** · Put a black pin through the centre of each red block and a blue axle pin at each end. Attach both blocks opposite the rollers, black pins towards the motors.
+Вставьте короткий конец снаружи над ступицей.
 
-**NB** · Sett en svart pinne gjennom midten av hver røde kloss og en blå akselpinne i hver ende. Fest begge klossene på motsatt side av rullene med de svarte pinnene mot motorene.
+Drücke das kurze Ende von außen über der Nabe hinein.
 
-**RU** · Вставьте чёрный штифт в центр каждого красного блока, а по краям поставьте по синему штифту с полуосью. Закрепите оба блока с противоположной от роликов стороны чёрными штифтами к моторам.
+![20](../../../../../robots/driving-bas3/guide/20.webp)
 
-**DE** · Stecke einen schwarzen Stift durch die Mitte jedes roten Blocks und je einen blauen Achsstift in die beiden Enden. Befestige beide Blöcke gegenüber den Rollen. Die schwarzen Stifte zeigen zu den Motoren.
+![20](../../../../../robots/driving-bas3/guide/20-d.webp)
 
-2 × `32184` · 4 × `43093` · 2 × `2780`
+### 21
 
-![Driving Bas3 · 17](steps/driving-bas3-reference-17.png)
+Press the bent beam onto the pin up to the motor.
 
-[Driving Bas3 · 56](../../../../../studio/guides/lessons/ev3lessons/driving-bas3/56.webp) · [PDF 56](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=56)
+Trykk vinkelbjelken på pinnen helt inntil motoren.
 
-## 18 / 37
+Наденьте угловую балку на штифт до упора в мотор.
 
-**EN** · Press the crossbar into the rear motor lugs. Stand the chassis on the rollers and put one black pin above each motor socket.
+Schiebe den Winkelbalken auf den Stift bis zum Motor.
 
-**NB** · Trykk tverrbjelken fast i de bakre festene på motorene. Sett understellet på rullene og sett inn en svart pinne over hver motorkontakt.
+![21](../../../../../robots/driving-bas3/guide/21.webp)
 
-**RU** · Вставьте поперечину в задние проушины моторов. Поставьте шасси на ролики и вставьте по чёрному штифту над разъёмом каждого мотора.
+### 22
 
-**DE** · Drücke die Querstange in die hinteren Befestigungsösen der Motoren. Stelle das Fahrgestell auf die Rollen und stecke je einen schwarzen Stift über jeder Motorbuchse ein.
+Slide the axle in from outside. Leave two holes outside the beam.
 
-2 × `2780`
+Skyv akselen inn utenfra. La to hull stikke ut.
 
-![Driving Bas3 · 18](steps/driving-bas3-reference-18.png)
+Вставьте ось снаружи. Оставьте снаружи длину двух отверстий.
 
-[Driving Bas3 · 59](../../../../../studio/guides/lessons/ev3lessons/driving-bas3/59.webp) · [PDF 59](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=59)
+Schiebe die Achse von außen ein. Lass zwei Löcher überstehen.
 
-## 19 / 37
+![22](../../../../../robots/driving-bas3/guide/22.webp)
 
-**EN** · Build two shelves. Use a red axle at the outer end and a blue axle pin at the inner end of each red block. Press the black elbows on top, then fit both shelves to the upper pins.
+![22](../../../../../robots/driving-bas3/guide/22-d.webp)
 
-**NB** · Bygg to hyller. Sett en rød aksel i den ytre enden og en blå akselpinne i den indre enden av hver røde kloss. Trykk de svarte vinkelstykkene på ovenfra og fest begge hyllene til de øvre pinnene.
+### 23
 
-**RU** · Соберите две полочки. Во внешний конец каждого красного блока вставьте красную ось, а во внутренний — синий штифт с полуосью. Сверху наденьте чёрные уголки, затем закрепите обе полочки на верхних штифтах.
+From inside, push the red sleeve up to its middle stop.
 
-**DE** · Baue zwei Auflagen. Stecke bei jedem roten Block außen eine rote Achse und innen einen blauen Achsstift ein. Drücke die schwarzen Winkel von oben auf und befestige beide Auflagen an den oberen Stiften.
+Skyv den røde hylsen innenfra til midtstoppen.
 
-2 × `32184` · 2 × `32062` · 2 × `43093` · 2 × `32140`
+Изнутри наденьте красную муфту до средней перегородки.
 
-![Driving Bas3 · 19](steps/driving-bas3-reference-19.png)
+Stecke die rote Hülse von innen bis zum mittleren Anschlag auf.
 
-[Driving Bas3 · 62](../../../../../studio/guides/lessons/ev3lessons/driving-bas3/62.webp) · [PDF 62](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=62)
+![23](../../../../../robots/driving-bas3/guide/23.webp)
 
-## 20 / 37
+![23](../../../../../robots/driving-bas3/guide/23-d.webp)
 
-**EN** · Put one black pin upright in each inward-facing shelf tip. Check the two front pins are also upright.
+### 24
 
-**NB** · Sett en svart pinne loddrett i den enden av hver hylle som peker innover. Sjekk at de to fremre pinnene også står loddrett.
+Push the cross end in from outside at the bend.
 
-**RU** · Вставьте по чёрному штифту вертикально во внутренний конец каждой полочки. Убедитесь, что два передних штифта тоже направлены вверх.
+Skyv kryssenden inn utenfra i knekken.
 
-**DE** · Stecke je einen schwarzen Stift senkrecht in das nach innen zeigende Ende jeder Auflage. Prüfe, ob auch die beiden vorderen Stifte senkrecht stehen.
+Вставьте крестовой конец снаружи на сгибе.
 
-2 × `2780`
+Drücke das Kreuzende von außen in den Knick.
 
-![Driving Bas3 · 20](steps/driving-bas3-reference-20.png)
+![24](../../../../../robots/driving-bas3/guide/24.webp)
 
-[Driving Bas3 · 64](../../../../../studio/guides/lessons/ev3lessons/driving-bas3/64.webp) · [PDF 64](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=64)
+### 25
 
-## 21 / 37
+Insert both long ends from inside, next to the hub.
 
-**EN** · Lower the EV3 onto all four pins, screen up and numbered sockets over the rear rollers.
+Skyv begge lange ender inn fra innsiden ved navet.
 
-**NB** · Senk EV3-klossen ned på alle fire pinnene med skjermen opp og de nummererte kontaktene over de bakre rullene.
+Вставьте оба длинных конца изнутри рядом со ступицей.
 
-**RU** · Опустите блок EV3 на все четыре штифта экраном вверх. Разъёмы с номерами должны находиться над задними роликами.
+Stecke beide langen Enden von innen neben der Nabe ein.
 
-**DE** · Setze den EV3-Stein auf alle vier Stifte. Das Display zeigt nach oben und die nummerierten Buchsen liegen über den hinteren Rollen.
+![25](../../../../../robots/driving-bas3/guide/25.webp)
 
-1 × `95646`
+![25](../../../../../robots/driving-bas3/guide/25-d.webp)
 
-![Driving Bas3 · 21](steps/driving-bas3-reference-21.png)
+### 26
 
-[Driving Bas3 · 67](../../../../../studio/guides/lessons/ev3lessons/driving-bas3/67.webp) · [PDF 67](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=67)
+Push the black pin in from outside beside the two blue pins.
 
-## 22 / 37
+Sett inn den svarte pinnen utenfra ved de to blå.
 
-**EN** · Fit the blue axle pin at the top of a side brace and the black pin two holes below it. Join the brick to the long motor pins.
+Вставьте чёрный штифт снаружи рядом с двумя синими.
 
-**NB** · Sett den blå akselpinnen øverst i et sidestag og den svarte pinnen to hull lenger ned. Koble EV3-klossen til de lange pinnene på motoren.
+Stecke den schwarzen Stift von außen neben die beiden blauen.
 
-**RU** · Вставьте синий штифт с полуосью в верхнее отверстие боковой распорки, а чёрный штифт — на два отверстия ниже. Соедините блок EV3 с длинными штифтами мотора.
+![26](../../../../../robots/driving-bas3/guide/26.webp)
 
-**DE** · Setze den blauen Achsstift oben in eine Seitenstrebe ein und den schwarzen Stift zwei Löcher darunter. Verbinde den EV3-Stein mit den langen Stiften am Motor.
+### 27
 
-1 × `32009` · 1 × `43093` · 1 × `2780`
+Fit the short arm over all three pins from outside.
 
-![Driving Bas3 · 22](steps/driving-bas3-reference-22.png)
+Fest den korte armen på alle tre pinnene utenfra.
 
-[Driving Bas3 · 70](../../../../../studio/guides/lessons/ev3lessons/driving-bas3/70.webp) · [PDF 70](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=70)
+Наденьте короткое плечо на три штифта снаружи.
 
-## 23 / 37
+Setze den kurzen Arm von außen auf alle drei Stifte.
 
-**EN** · Fit a tyre to the rim. Slide the wheel onto the axle with the spokes out. Press the white pointer onto the tip of the axle with its curved tooth bending away from the tyre.
+![27](../../../../../robots/driving-bas3/guide/27.webp)
 
-**NB** · Sett dekket på felgen. Skyv hjulet inn på akselen med eikene ut. Trykk den hvite viseren på akselenden slik at spissen bøyer seg bort fra dekket.
+### 28
 
-**RU** · Наденьте шину на диск. Установите колесо спицами наружу. Насадите белый указатель на конец оси так, чтобы его кончик изгибался в сторону от шины.
+Press in from outside. Leave the hub hole free.
 
-**DE** · Ziehe den Reifen auf die Felge. Schiebe das Rad mit den Speichen nach außen auf die Achse. Stecke den weißen Zeiger so auf das Achsende, dass sich seine Spitze vom Reifen wegbiegt.
+Trykk inn utenfra. Hold navhullet åpent.
 
-1 × `56145` · 1 × `44309` · 1 × `41669`
+Вставьте снаружи. Оставьте отверстие ступицы свободным.
 
-![Driving Bas3 · 23](steps/driving-bas3-reference-23.png)
+Drücke sie von außen ein. Lass das Nabenloch frei.
 
-[Driving Bas3 · 75](../../../../../studio/guides/lessons/ev3lessons/driving-bas3/75.webp) · [PDF 75](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=75)
+![28](../../../../../robots/driving-bas3/guide/28.webp)
 
-## 24 / 37
+### 29
 
-**EN** · Turn the model around. Repeat the brace on the other side with the cross end of the blue pin in the top hole.
+From inside, slide the axle through the hub up to the stop.
 
-**NB** · Snu modellen. Fest et tilsvarende sidestag på den andre siden med den korsformede enden av den blå pinnen i det øverste hullet.
+Skyv akselen innenfra gjennom navet til stoppen.
 
-**RU** · Разверните модель. Установите такую же распорку с другой стороны. Вставьте крестообразный конец синего штифта в верхнее отверстие.
+Проденьте ось изнутри через ступицу до упора.
 
-**DE** · Drehe das Modell herum. Montiere die zweite Strebe auf der anderen Seite. Das kreuzförmige Ende des blauen Stifts gehört ins oberste Loch.
+Schiebe die Achse von innen durch die Nabe bis zum Anschlag.
 
-1 × `32009` · 1 × `43093` · 1 × `2780`
+![29](../../../../../robots/driving-bas3/guide/29.webp)
 
-![Driving Bas3 · 24](steps/driving-bas3-reference-24.png)
+![29](../../../../../robots/driving-bas3/guide/29-d.webp)
 
-[Driving Bas3 · 78](../../../../../studio/guides/lessons/ev3lessons/driving-bas3/78.webp) · [PDF 78](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=78)
+### 30
 
-## 25 / 37
+Slide the middle hole over the axle and press onto both pins.
 
-**EN** · Fit the second wheel and point the curved tip away from the tyre as before. Route the leads to B and C clear of both tyres as on pages 84–89.
+Skyv midthullet over akselen og trykk på begge pinnene.
 
-**NB** · Monter det andre hjulet med spissen på viseren vendt bort fra dekket. Legg kablene til B og C slik at de går klar av begge dekkene som på side 84–89.
+Наденьте среднее отверстие на ось и прижмите к обоим штифтам.
 
-**RU** · Установите второе колесо. Направьте загнутый кончик указателя от шины. Проложите провода к портам B и C вдали от обеих шин, как на страницах 84–89.
+Schiebe das mittlere Loch über die Achse und drücke den Balken auf beide Stifte.
 
-**DE** · Montiere das zweite Rad. Die Spitze des Zeigers zeigt wieder vom Reifen weg. Führe die Kabel wie auf den Seiten 84–89 mit Abstand zu beiden Reifen zu B und C.
+![30](../../../../../robots/driving-bas3/guide/30.webp)
 
-1 × `56145` · 1 × `44309` · 1 × `41669`
+### 31
 
-![Driving Bas3 · 25](steps/driving-bas3-reference-25.png)
+Push the round end in from outside, just above the cross hole.
 
-[Driving Bas3 · 83](../../../../../studio/guides/lessons/ev3lessons/driving-bas3/83.webp) · [PDF 83](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=83)
+Skyv den runde enden inn utenfra like over krysshullet.
 
-## 26 / 37
+Вставьте круглый конец снаружи над крестовым отверстием.
 
-**EN** · Set the chassis aside. This variant replaces both knob wheels with black 12-tooth double bevel gears. Fit two pins per side to the medium motor. Fit the first gear with a red 2L axle.
+Stecke das runde Ende von außen direkt über dem Kreuzloch ein.
 
-**NB** · Legg understellet til side. I denne varianten erstatter to svarte, dobbeltkoniske tannhjul med 12 tenner begge knasthjulene. Sett to pinner på hver side av den mellomstore motoren. Fest det første tannhjulet med en rød 2L-aksel.
+![31](../../../../../robots/driving-bas3/guide/31.webp)
 
-**RU** · Отложите шасси. В этом варианте вместо двух кулачковых колёс используются чёрные двусторонние конические шестерни с 12 зубьями. Вставьте по два штифта с каждой стороны среднего мотора. Наденьте первую шестерню на красную ось 2L.
+### 32
 
-**DE** · Lege das Fahrgestell beiseite. Diese Variante ersetzt beide Knopfräder durch schwarze Doppelkegelräder mit je 12 Zähnen. Setze auf jeder Seite des mittleren Motors zwei Stifte ein. Befestige das erste Zahnrad mit einer roten 2L-Achse.
+Fit the short arm onto both blue pins from outside.
 
-1 × `99455` · 4 × `2780` · 1 × `32062` · 1 × `32270`
+Press den korte armen utenfra på begge blå pinner.
 
-![Driving Bas3 · 26](steps/driving-bas3-reference-26.png)
+Наденьте короткое плечо снаружи на оба синих штифта.
 
-[Driving Bas3 · 93](../../../../../studio/guides/lessons/ev3lessons/driving-bas3/93.webp) · [PDF 93](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=93)
+Setze den kurzen Arm von außen auf beide blauen Stifte.
 
-## 27 / 37
+![32](../../../../../robots/driving-bas3/guide/32.webp)
 
-**EN** · Pass the 7L axle through the raised lugs. Fit a black pin each side and slide both red three-hole blocks into place.
+### 33
 
-**NB** · Skyv 7L-akselen gjennom de opphøyde festene. Sett en svart pinne på hver side og skyv begge de røde klossene med tre hull på plass.
+Slide the axle in from inside up to its stop.
 
-**RU** · Проденьте ось 7L через выступающие проушины. Вставьте по чёрному штифту с каждой стороны и надвиньте оба красных блока с тремя отверстиями на место.
+Skyv akselen inn fra innsiden til stoppen.
 
-**DE** · Schiebe die 7L-Achse durch die erhöhten Ösen. Stecke auf jeder Seite einen schwarzen Stift ein und schiebe die beiden roten Blöcke mit drei Löchern an ihren Platz.
+Вставьте ось изнутри до упора.
 
-1 × `44294` · 2 × `2780` · 2 × `42003`
+Schiebe die Achse von innen bis zum Anschlag ein.
 
-![Driving Bas3 · 27](steps/driving-bas3-reference-27.png)
+![33](../../../../../robots/driving-bas3/guide/33.webp)
 
-[Driving Bas3 · 97](../../../../../studio/guides/lessons/ev3lessons/driving-bas3/97.webp) · [PDF 97](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=97)
+![33](../../../../../robots/driving-bas3/guide/33-d.webp)
 
-## 28 / 37
+### 34
 
-**EN** · Slide the centre lug between the red fork arms. Feed a 3L axle down through them. Put two black pins in the side holes and fit the pivot below the first red block.
+Line up the sleeve and both pins. Leave one hole between the sleeves.
 
-**NB** · Skyv det midtre festet inn mellom de røde gaffelarmene. Før en 3L-aksel ned gjennom dem. Sett to svarte pinner i sidehullene og fest leddet under den første røde klossen.
+Rett inn hylsen og begge pinnene. La det stå ett hull mellom hylsene.
 
-**RU** · Вставьте среднюю проушину между красными плечами вилки. Проденьте через них ось 3L сверху вниз. Вставьте два чёрных штифта в боковые отверстия и закрепите шарнир под первым красным блоком.
+Совместите муфту и оба штифта. Между муфтами оставьте одно отверстие.
 
-**DE** · Schiebe die mittlere Öse zwischen die roten Gabelarme. Führe eine 3L-Achse von oben hindurch. Stecke zwei schwarze Stifte in die seitlichen Löcher und befestige das Gelenk unter dem ersten roten Block.
+Richte die Hülse und beide Stifte aus. Lass ein Loch zwischen den Hülsen frei.
 
-1 × `41678` · 1 × `32291` · 1 × `4519` · 2 × `2780`
+![34](../../../../../robots/driving-bas3/guide/34.webp)
 
-![Driving Bas3 · 28](steps/driving-bas3-reference-28.png)
+![34](../../../../../robots/driving-bas3/guide/34-d.webp)
 
-[Driving Bas3 · 102](../../../../../studio/guides/lessons/ev3lessons/driving-bas3/102.webp) · [PDF 102](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=102)
+### 35
 
-## 29 / 37
+Turn the motors over and lower the frame between their tabs.
 
-**EN** · Fit the black T-beam to the motor pins, then close the outside with a 3 × 5 elbow. Line up the open shaft holes.
+Snu motorene og senk rammen mellom festene.
 
-**NB** · Fest den svarte T-bjelken på motorpinnene og lukk utsiden med en vinkelbjelke på 3 × 5. Rett inn de ledige akselhullene så de ligger på linje.
+Переверните моторы и опустите раму между ушками.
 
-**RU** · Закрепите чёрную Т-образную балку на штифтах мотора. Снаружи установите угловую балку 3 × 5. Совместите свободные отверстия для вала.
+Drehe die Motoren um und senke den Rahmen zwischen die Laschen.
 
-**DE** · Stecke den schwarzen T-Balken auf die Motorstifte und schließe die Außenseite mit einem 3 × 5-Winkel ab. Richte die freien Wellenlöcher in einer Linie aus.
+![35](../../../../../robots/driving-bas3/guide/35.webp)
 
-1 × `60484` · 1 × `32526`
+### 36
 
-![Driving Bas3 · 29](steps/driving-bas3-reference-29.png)
+Push both pins in from outside until the red bushes touch the motor.
 
-[Driving Bas3 · 106](../../../../../studio/guides/lessons/ev3lessons/driving-bas3/106.webp) · [PDF 106](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=106)
+Skyv begge pinnene inn utenfra til de røde bøssingene møter motoren.
 
-## 30 / 37
+Вставьте оба штифта снаружи до упора красных втулок в мотор.
 
-**EN** · Push a 5L axle halfway into the red sleeve at one end. Feed its free end out through both black supports and add a yellow half bush.
+Schiebe beide Stifte von außen ein, bis die roten Buchsen am Motor anliegen.
 
-**NB** · Skyv en 5L-aksel inn til midten av den røde hylsen fra den ene enden. Før den frie enden utover gjennom begge de svarte støttene og sett på en gul halvforing.
+![36](../../../../../robots/driving-bas3/guide/36.webp)
 
-**RU** · Вставьте ось 5L с одного конца красной муфты до её середины. Выведите свободный конец оси наружу через обе чёрные опоры и наденьте жёлтую полувтулку.
+![36](../../../../../robots/driving-bas3/guide/36-d.webp)
 
-**DE** · Schiebe eine 5L-Achse von einem Ende bis zur Mitte in die rote Hülse. Führe das freie Ende durch beide schwarzen Stützen nach außen und stecke eine gelbe Halbbuchse auf.
+### 37
 
-1 × `32073` · 1 × `6538b` · 1 × `32123a`
+Push both pins in from outside until the red bushes touch the motor.
 
-![Driving Bas3 · 30](steps/driving-bas3-reference-30.png)
+Skyv begge pinnene inn utenfra til de røde bøssingene møter motoren.
 
-[Driving Bas3 · 109](../../../../../studio/guides/lessons/ev3lessons/driving-bas3/109.webp) · [PDF 109](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=109)
+Вставьте оба штифта снаружи до упора красных втулок в мотор.
 
-## 31 / 37
+Schiebe beide Stifte von außen ein, bis die roten Buchsen am Motor anliegen.
 
-**EN** · Slide the second 12-tooth gear onto the black 6L axle. Guide the axle into the red sleeve. Turn the input by hand until a tooth lines up with a gap. Stop if it binds.
+![37](../../../../../robots/driving-bas3/guide/37.webp)
 
-**NB** · Tre det andre tannhjulet med 12 tenner på den svarte 6L-akselen. Før akselen inn i den røde hylsen. Drei inngående aksel for hånd til en tann treffer et mellomrom. Stopp hvis det kiler seg.
+![37](../../../../../robots/driving-bas3/guide/37-d.webp)
 
-**RU** · Наденьте вторую шестерню с 12 зубьями на чёрную ось 6L. Вставьте ось в красную муфту. Вручную поверните ведущую шестерню, чтобы зуб вошёл во впадину. При заедании остановитесь.
+### 38
 
-**DE** · Stecke das zweite Zahnrad mit 12 Zähnen auf die schwarze 6L-Achse. Führe die Achse in die rote Hülse. Drehe den Antrieb von Hand, bis ein Zahn in eine Lücke greift. Bei Widerstand anhalten.
+Put one small wheel between the arms of each fork.
 
-1 × `3706` · 1 × `32270`
+Sett et lite hjul mellom armene på hver gaffel.
 
-![Driving Bas3 · 31](steps/driving-bas3-reference-31.png)
+Поместите по колёсику между лапками каждой вилки.
 
-[Driving Bas3 · 111](../../../../../studio/guides/lessons/ev3lessons/driving-bas3/111.webp) · [PDF 111](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=111)
+Lege ein kleines Rad zwischen die Arme jeder Gabel.
 
-## 32 / 37
+![38](../../../../../robots/driving-bas3/guide/38.webp)
 
-**EN** · Build the opposite red pivot with a vertical 3L axle. Fit both black pins before seating it under the second red block.
+### 39
 
-**NB** · Bygg det røde leddet på motsatt side med en loddrett 3L-aksel. Sett inn begge de svarte pinnene før du fester leddet under den andre røde klossen.
+Slide the red axles in from the same side until flush. Check both wheels spin.
 
-**RU** · Соберите красный шарнир для другой стороны с вертикальной осью 3L. Вставьте оба чёрных штифта, затем закрепите шарнир под вторым красным блоком.
+Skyv de røde akslene inn fra samme side helt i flukt. Sjekk at hjulene snurrer.
 
-**DE** · Baue das gegenüberliegende rote Gelenk mit einer senkrechten 3L-Achse. Setze beide schwarzen Stifte ein, bevor du das Gelenk unter dem zweiten roten Block befestigst.
+Вставьте красные оси с одной стороны заподлицо. Проверьте вращение колёс.
 
-1 × `41678` · 1 × `32291` · 1 × `4519` · 2 × `2780`
+Schiebe die roten Achsen von derselben Seite bündig ein. Prüfe, ob die Räder drehen.
 
-![Driving Bas3 · 32](steps/driving-bas3-reference-32.png)
+![39](../../../../../robots/driving-bas3/guide/39.webp)
 
-[Driving Bas3 · 116](../../../../../studio/guides/lessons/ev3lessons/driving-bas3/116.webp) · [PDF 116](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=116)
+![39](../../../../../robots/driving-bas3/guide/39-d.webp)
 
-## 33 / 37
+### 40
 
-**EN** · Slide the second T-beam over the black shaft onto the motor pins. Fit the outer elbow over the shaft and pivot pins.
+Fit a grey pin from below in the second hole from each end.
 
-**NB** · Skyv den andre T-bjelken inn på den svarte akselen og videre inn på motorpinnene. Tre den ytre vinkelbjelken på akselen og pinnene i leddet.
+Sett en grå pinne nedenfra i det andre hullet fra hver ende.
 
-**RU** · Надвиньте вторую Т-образную балку на чёрный вал и штифты мотора. Установите наружную угловую балку на вал и штифты шарнира.
+Вставьте снизу серые штифты во вторые отверстия от краёв.
 
-**DE** · Schiebe den zweiten T-Balken über die schwarze Welle auf die Motorstifte. Setze den äußeren Winkel auf die Welle und die Gelenkstifte.
+Stecke von unten je einen grauen Stift in das zweite Loch von jedem Ende.
 
-1 × `60484` · 1 × `32526`
+![40](../../../../../robots/driving-bas3/guide/40.webp)
 
-![Driving Bas3 · 33](steps/driving-bas3-reference-33.png)
+### 41
 
-[Driving Bas3 · 118](../../../../../studio/guides/lessons/ev3lessons/driving-bas3/118.webp) · [PDF 118](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=118)
+Press the beam onto both forks. Check each fork swivels.
 
-## 34 / 37
+Trykk bjelken på begge gaflene. Sjekk at de kan svinge.
 
-**EN** · Fit the second yellow half bush. Slide the short end of a bent fork arm onto the grey shaft with the long end pointing forwards.
+Прижмите балку к обеим вилкам. Проверьте поворот вилок.
 
-**NB** · Sett på den andre gule halvforingen. Skyv den korte enden av en bøyd gaffelarm inn på den grå akselen med den lange enden pekende fremover.
+Drücke den Balken auf beide Gabeln. Prüfe, ob sie schwenken.
 
-**RU** · Установите вторую жёлтую полувтулку. Наденьте короткий конец изогнутого плеча вилки на серый вал так, чтобы длинный конец был направлен вперёд.
+![41](../../../../../robots/driving-bas3/guide/41.webp)
 
-**DE** · Setze die zweite gelbe Halbbuchse auf. Schiebe das kurze Ende eines gebogenen Gabelarms auf die graue Welle. Das lange Ende zeigt nach vorn.
+### 42
 
-1 × `32123a` · 1 × `32009`
+Insert the four cross ends from below into the red blocks.
 
-![Driving Bas3 · 34](steps/driving-bas3-reference-34.png)
+Sett de fire kryssendene nedenfra i de røde klossene.
 
-[Driving Bas3 · 122](../../../../../studio/guides/lessons/ev3lessons/driving-bas3/122.webp) · [PDF 122](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=122)
+Вставьте четыре крестовых конца снизу в красные блоки.
 
-## 35 / 37
+Stecke die vier Kreuzenden von unten in die roten Blöcke.
 
-**EN** · Push two grey 5L axles into opposite ends of the straight red connector. Insert one end of this crossbar into the fork tip.
+![42](../../../../../robots/driving-bas3/guide/42.webp)
 
-**NB** · Sett en grå 5L-aksel i hver ende av det rette røde koblingsstykket. Før den ene enden av denne tverrstangen inn i gaffelspissen.
+### 43
 
-**RU** · Вставьте по серой оси 5L в оба конца прямого красного соединителя. Вставьте один конец получившейся перекладины в кончик вилки.
+Push a black pin in from the front of each block.
 
-**DE** · Stecke je eine graue 5L-Achse in die beiden Enden des geraden roten Verbinders. Schiebe ein Ende dieser Querstange in die Gabelspitze.
+Trykk inn en svart pinne forfra i hver kloss.
 
-2 × `32073` · 1 × `32034`
+Вставьте спереди по чёрному штифту в каждый блок.
 
-![Driving Bas3 · 35](steps/driving-bas3-reference-35.png)
+Stecke von vorne je einen schwarzen Stift in jeden Block.
 
-[Driving Bas3 · 124](../../../../../studio/guides/lessons/ev3lessons/driving-bas3/124.webp) · [PDF 124](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=124)
+![43](../../../../../robots/driving-bas3/guide/43.webp)
 
-## 36 / 37
+### 44
 
-**EN** · Slide the second arm onto both the black drive shaft and the tip crossbar. Keep the arms parallel.
+Press the two blocks onto the beam from above.
 
-**NB** · Skyv den andre armen inn på både den svarte drivakselen og tverrstangen ytterst på gaffelen. Hold armene parallelle.
+Trykk begge klossene på bjelken ovenfra.
 
-**RU** · Надвиньте второе плечо одновременно на чёрный приводной вал и перекладину на конце вилки. Держите плечи параллельно друг другу.
+Установите оба блока сверху на балку.
 
-**DE** · Schiebe den zweiten Arm gleichzeitig auf die schwarze Antriebswelle und auf die Querstange an der Gabelspitze. Halte die Arme parallel.
+Drücke beide Blöcke von oben auf den Balken.
 
-1 × `32009`
+![44](../../../../../robots/driving-bas3/guide/44.webp)
 
-![Driving Bas3 · 36](steps/driving-bas3-reference-36.png)
+### 45
 
-[Driving Bas3 · 126](../../../../../studio/guides/lessons/ev3lessons/driving-bas3/126.webp) · [PDF 126](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=126)
+Fit the two black pins into the lower motor holes from behind.
 
-## 37 / 37
+Sett begge svarte pinner inn bakfra i de nedre motorhullene.
 
-**EN** · Attach the medium motor lead before sliding the lift into the upright frame. Insert a red stop pin from each side. Route the lead to A clear of the gears. The illustrated lift angle is an estimate.
+Заведите оба чёрных штифта сзади в нижние отверстия моторов.
 
-**NB** · Koble kabelen til den mellomstore motoren før du skyver løftemekanismen inn i den stående rammen. Sett inn en rød pinne med stopp fra hver side. Før kabelen til A uten at den kommer borti tannhjulene. Løftevinkelen på bildet er omtrentlig.
+Schiebe beide schwarzen Stifte von hinten in die unteren Motorlöcher.
 
-**RU** · Подключите кабель к среднему мотору, прежде чем вставлять подъёмник в вертикальную раму. Вставьте с каждой стороны по красному штифту с упором. Проложите кабель к порту A так, чтобы он не касался шестерён. Угол подъёма на рисунке показан приблизительно.
+![45](../../../../../robots/driving-bas3/guide/45.webp)
 
-**DE** · Schließe das Kabel am mittleren Motor an, bevor du den Hebemechanismus in den aufrechten Rahmen schiebst. Stecke von jeder Seite einen roten Stift mit Anschlag ein. Führe das Kabel zu A und halte es von den Zahnrädern fern. Der dargestellte Hubwinkel ist geschätzt.
+### 46
 
-2 × `32054`
+Push the pins in from behind, above the rollers.
 
-![Driving Bas3 · 37](steps/driving-bas3-reference-37.png)
+Trykk pinnene inn bakfra over trinsene.
 
-[Driving Bas3 · 131](../../../../../studio/guides/lessons/ev3lessons/driving-bas3/131.webp) · [PDF 131](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=131)
+Вставьте штифты сзади над роликами.
 
-© 2020 EV3Lessons.com · Ahmad Sahar, Tomafuwi Productions. Brick Studio · LDraw reconstruction and new instructions · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) · [Parts library](https://library.ldraw.org/).
+Stecke die Stifte von hinten über den Rollen ein.
+
+![46](../../../../../robots/driving-bas3/guide/46.webp)
+
+### 47
+
+Put one red axle through the outer end of each block from below.
+
+Skyv en rød aksel nedenfra gjennom ytterenden av hver kloss.
+
+Проденьте снизу красную ось в наружное отверстие каждого блока.
+
+Schiebe von unten je eine rote Achse durch das äußere Loch jedes Blocks.
+
+![47](../../../../../robots/driving-bas3/guide/47.webp)
+
+![47](../../../../../robots/driving-bas3/guide/47-d.webp)
+
+### 48
+
+Push the cross ends in from above at the inner ends.
+
+Sett kryssendene inn ovenfra i de innerste hullene.
+
+Вставьте крестовые концы сверху во внутренние отверстия.
+
+Stecke die Kreuzenden von oben in die inneren Löcher.
+
+![48](../../../../../robots/driving-bas3/guide/48.webp)
+
+### 49
+
+Fit the black elbows from above, short arms towards the middle.
+
+Sett vinkelbjelkene på ovenfra med korte armer mot midten.
+
+Наденьте уголки сверху короткими плечами к центру.
+
+Setze die Winkel von oben mit den kurzen Armen zur Mitte auf.
+
+![49](../../../../../robots/driving-bas3/guide/49.webp)
+
+### 50
+
+Press both shelves onto the pins at the back.
+
+Trykk begge hyllene på pinnene bak.
+
+Наденьте обе опоры на задние штифты.
+
+Drücke beide Halter auf die hinteren Stifte.
+
+![50](../../../../../robots/driving-bas3/guide/50.webp)
+
+### 51
+
+Push the pins down into the inner ends.
+
+Trykk pinnene ned i de innerste hullene.
+
+Вставьте штифты сверху во внутренние отверстия.
+
+Drücke die Stifte von oben in die inneren Löcher.
+
+![51](../../../../../robots/driving-bas3/guide/51.webp)
+
+### 52
+
+Fit the rechargeable battery or six AA cells. Press the EV3 onto all four pins.
+
+Sett inn det oppladbare batteriet eller seks AA-batterier. Trykk EV3-en på alle fire pinnene.
+
+Установите аккумулятор или шесть батареек AA. Прижмите блок EV3 к четырём штифтам.
+
+Setze den Akku oder sechs AA-Batterien ein. Drücke den EV3 auf alle vier Stifte.
+
+![52](../../../../../robots/driving-bas3/guide/52.webp)
+
+### 53
+
+Push the blue cross end in from inside. Add the black pin two holes below.
+
+Sett den blå korsenden inn fra innsiden. Sett den svarte pinnen to hull lavere.
+
+Вставьте синий штифт крестообразным концом изнутри. Поставьте чёрный штифт на два отверстия ниже.
+
+Drücke das blaue Kreuzende von innen hinein. Setze den schwarzen Stift zwei Löcher tiefer ein.
+
+![53](../../../../../robots/driving-bas3/guide/53.webp)
+
+### 54
+
+Slide the brace over the axle and blue pin. Press both upper pins into the EV3.
+
+Skyv støtten på akselen og den blå pinnen. Trykk de to øvre pinnene inn i EV3-en.
+
+Наденьте опору на ось и синий штифт. Вставьте два верхних штифта в EV3.
+
+Schiebe die Stütze über die Achse und den blauen Stift. Drücke beide oberen Stifte in den EV3.
+
+![54](../../../../../robots/driving-bas3/guide/54.webp)
+
+### 55
+
+Stretch the tyre over the rim. Check both edges sit in the grooves.
+
+Tre dekket over felgen. Sjekk at begge kantene sitter i sporene.
+
+Натяните шину на обод. Проверьте обе кромки в канавках.
+
+Ziehe den Reifen auf die Felge. Prüfe, ob beide Ränder in den Rillen sitzen.
+
+![55](../../../../../robots/driving-bas3/guide/55.webp)
+
+### 56
+
+Slide the wheel on from outside with the spokes facing you. Leave a turning gap.
+
+Skyv hjulet på utenfra med eikene mot deg. La hjulet gå fritt.
+
+Наденьте колесо снаружи спицами к себе. Оставьте зазор для вращения.
+
+Schiebe das Rad von außen mit den Speichen zu dir auf. Lass etwas Spiel.
+
+![56](../../../../../robots/driving-bas3/guide/56.webp)
+
+![56](../../../../../robots/driving-bas3/guide/56-d.webp)
+
+### 57
+
+Press the white tip onto the axle. Spin the wheel to check the gap.
+
+Trykk den hvite spissen på akselen. Drei hjulet for å sjekke klaringen.
+
+Наденьте белый наконечник на ось. Прокрутите колесо и проверьте зазор.
+
+Drücke die weiße Spitze auf die Achse. Drehe das Rad und prüfe den Abstand.
+
+![57](../../../../../robots/driving-bas3/guide/57.webp)
+
+### 58
+
+Push the blue cross end in from inside. Add the black pin two holes below.
+
+Sett den blå korsenden inn fra innsiden. Sett den svarte pinnen to hull lavere.
+
+Вставьте синий штифт крестообразным концом изнутри. Поставьте чёрный штифт на два отверстия ниже.
+
+Drücke das blaue Kreuzende von innen hinein. Setze den schwarzen Stift zwei Löcher tiefer ein.
+
+![58](../../../../../robots/driving-bas3/guide/58.webp)
+
+### 59
+
+Slide the brace over the axle and blue pin. Press both upper pins into the EV3.
+
+Skyv støtten på akselen og den blå pinnen. Trykk de to øvre pinnene inn i EV3-en.
+
+Наденьте опору на ось и синий штифт. Вставьте два верхних штифта в EV3.
+
+Schiebe die Stütze über die Achse und den blauen Stift. Drücke beide oberen Stifte in den EV3.
+
+![59](../../../../../robots/driving-bas3/guide/59.webp)
+
+### 60
+
+Stretch the tyre over the rim. Check both edges sit in the grooves.
+
+Tre dekket over felgen. Sjekk at begge kantene sitter i sporene.
+
+Натяните шину на обод. Проверьте обе кромки в канавках.
+
+Ziehe den Reifen auf die Felge. Prüfe, ob beide Ränder in den Rillen sitzen.
+
+![60](../../../../../robots/driving-bas3/guide/60.webp)
+
+### 61
+
+Slide the wheel on from outside with the spokes facing you. Leave a turning gap.
+
+Skyv hjulet på utenfra med eikene mot deg. La hjulet gå fritt.
+
+Наденьте колесо снаружи спицами к себе. Оставьте зазор для вращения.
+
+Schiebe das Rad von außen mit den Speichen zu dir auf. Lass etwas Spiel.
+
+![61](../../../../../robots/driving-bas3/guide/61.webp)
+
+![61](../../../../../robots/driving-bas3/guide/61-d.webp)
+
+### 62
+
+Press the white tip onto the axle. Spin the wheel to check the gap.
+
+Trykk den hvite spissen på akselen. Drei hjulet for å sjekke klaringen.
+
+Наденьте белый наконечник на ось. Прокрутите колесо и проверьте зазор.
+
+Drücke die weiße Spitze auf die Achse. Drehe das Rad und prüfe den Abstand.
+
+![62](../../../../../robots/driving-bas3/guide/62.webp)
+
+### 63
+
+Set the base aside. Press two black pins into each side of the motor.
+
+Sett understellet til side. Trykk to svarte pinner i hver side av motoren.
+
+Отложите шасси. Вставьте по два чёрных штифта с каждой стороны мотора.
+
+Stelle die Basis zur Seite. Drücke je zwei schwarze Stifte in jede Motorseite.
+
+![63](../../../../../robots/driving-bas3/guide/63.webp)
+
+### 64
+
+Push the red axle into the hub from the front. Leave one hole showing.
+
+Skyv den røde akselen inn i navet forfra. La ett hull stikke ut.
+
+Вставьте красную ось в ступицу спереди. Оставьте длину одного отверстия.
+
+Stecke die rote Achse von vorne in die Nabe. Lass ein Loch überstehen.
+
+![64](../../../../../robots/driving-bas3/guide/64.webp)
+
+![64](../../../../../robots/driving-bas3/guide/64-d.webp)
+
+### 65
+
+Use a 12-tooth bevel gear here instead of the knob wheel. Slide it up to the hub.
+
+Bruk et konisk tannhjul med 12 tenner i stedet for knotthjulet. Skyv det inntil navet.
+
+Вместо кулачкового колеса возьмите коническую шестерню с 12 зубьями. Сдвиньте её до ступицы.
+
+Nimm hier ein Kegelrad mit 12 Zähnen statt des Knopfrads. Schiebe es bis an die Nabe.
+
+![65](../../../../../robots/driving-bas3/guide/65.webp)
+
+![65](../../../../../robots/driving-bas3/guide/65-d.webp)
+
+### 66
+
+Centre the axle across the top. Leave two holes on each side.
+
+Midtstill akselen øverst. La to hull stikke ut på hver side.
+
+Выровняйте ось сверху. С каждой стороны оставьте по два отверстия.
+
+Richte die Achse oben mittig aus. Lass auf jeder Seite zwei Löcher überstehen.
+
+![66](../../../../../robots/driving-bas3/guide/66.webp)
+
+![66](../../../../../robots/driving-bas3/guide/66-d.webp)
+
+### 67
+
+Insert one pin on each side in front of the axle.
+
+Sett inn én pinne fra hver side foran akselen.
+
+Вставьте по штифту с каждой стороны перед осью.
+
+Stecke von jeder Seite einen Stift vor der Achse ein.
+
+![67](../../../../../robots/driving-bas3/guide/67.webp)
+
+### 68
+
+Slide the red blocks onto the axle and pins from both sides.
+
+Skyv de røde klossene på akselen og pinnene fra begge sider.
+
+Наденьте красные блоки на ось и штифты с обеих сторон.
+
+Schiebe die roten Blöcke von beiden Seiten auf die Achse und die Stifte.
+
+![68](../../../../../robots/driving-bas3/guide/68.webp)
+
+### 69
+
+Slide the single tab between the two arms.
+
+Skyv den enkle tappen mellom de to armene.
+
+Заведите выступ между двумя лапками.
+
+Schiebe die einzelne Lasche zwischen die beiden Arme.
+
+![69](../../../../../robots/driving-bas3/guide/69.webp)
+
+### 70
+
+Push the axle up from below. Leave one hole at the top.
+
+Skyv akselen opp nedenfra. La ett hull stikke opp.
+
+Вставьте ось снизу. Сверху оставьте длину одного отверстия.
+
+Schiebe die Achse von unten hoch. Lass oben ein Loch überstehen.
+
+![70](../../../../../robots/driving-bas3/guide/70.webp)
+
+![70](../../../../../robots/driving-bas3/guide/70-d.webp)
+
+### 71
+
+Push both pins in from outside.
+
+Skyv begge pinnene inn utenfra.
+
+Вставьте оба штифта снаружи.
+
+Drücke beide Stifte von außen hinein.
+
+![71](../../../../../robots/driving-bas3/guide/71.webp)
+
+### 72
+
+Push the axle up into the red block.
+
+Skyv akselen opp i den røde klossen.
+
+Вставьте ось снизу в красный блок.
+
+Schiebe die Achse von unten in den roten Block.
+
+![72](../../../../../robots/driving-bas3/guide/72.webp)
+
+![72](../../../../../robots/driving-bas3/guide/72-d.webp)
+
+### 73
+
+Press the T onto both motor pins from outside.
+
+Trykk T-stykket på begge motorpinnene utenfra.
+
+Снаружи наденьте Т-образную балку на оба штифта мотора.
+
+Drücke das T-Stück von außen auf beide Motorstifte.
+
+![73](../../../../../robots/driving-bas3/guide/73.webp)
+
+### 74
+
+Press the L onto the upper axle and both red joint pins.
+
+Trykk L-bjelken på den øvre akselen og de to pinnene i det røde leddet.
+
+Наденьте уголок на верхнюю ось и два штифта красного шарнира.
+
+Drücke den Winkel auf die obere Achse und beide Stifte am roten Gelenk.
+
+![74](../../../../../robots/driving-bas3/guide/74.webp)
+
+### 75
+
+Push the grey axle to the centre stop of the sleeve.
+
+Skyv den grå akselen til midtstoppen i hylsen.
+
+Вставьте серую ось до перегородки в муфте.
+
+Schiebe die graue Achse bis zum mittleren Anschlag in die Hülse.
+
+![75](../../../../../robots/driving-bas3/guide/75.webp)
+
+![75](../../../../../robots/driving-bas3/guide/75-d.webp)
+
+### 76
+
+Slide the axle out through both supports from inside.
+
+Skyv akselen innenfra ut gjennom begge støttene.
+
+Проденьте ось изнутри наружу через обе опоры.
+
+Schiebe die Achse von innen durch beide Halter.
+
+![76](../../../../../robots/driving-bas3/guide/76.webp)
+
+![76](../../../../../robots/driving-bas3/guide/76-d.webp)
+
+### 77
+
+Push the yellow half bush up to the outer support.
+
+Skyv den gule halvbøssingen inntil den ytre støtten.
+
+Сдвиньте жёлтую полувтулку до наружной опоры.
+
+Schiebe die gelbe Halbbuchse an den äußeren Halter.
+
+![77](../../../../../robots/driving-bas3/guide/77.webp)
+
+![77](../../../../../robots/driving-bas3/guide/77-d.webp)
+
+### 78
+
+Slide the second 12-tooth gear onto the black axle. Leave one hole at the tip.
+
+Skyv det andre tannhjulet med 12 tenner på den svarte akselen. La ett hull stikke ut.
+
+Наденьте вторую шестерню с 12 зубьями на чёрную ось. Оставьте конец длиной в одно отверстие.
+
+Schiebe das zweite Rad mit 12 Zähnen auf die schwarze Achse. Lass ein Loch überstehen.
+
+![78](../../../../../robots/driving-bas3/guide/78.webp)
+
+![78](../../../../../robots/driving-bas3/guide/78-d.webp)
+
+### 79
+
+Turn the teeth into the gaps. Push the axle into the sleeve until it stops.
+
+Drei tennene inn i mellomrommene. Skyv akselen helt inn i hylsen.
+
+Совместите зубья с впадинами. Вставьте ось в муфту до упора.
+
+Drehe die Zähne in die Lücken. Stecke die Achse bis zum Anschlag in die Hülse.
+
+![79](../../../../../robots/driving-bas3/guide/79.webp)
+
+![79](../../../../../robots/driving-bas3/guide/79-d.webp)
+
+### 80
+
+Slide the single tab between the two arms.
+
+Skyv den enkle tappen mellom de to armene.
+
+Заведите выступ между двумя лапками.
+
+Schiebe die einzelne Lasche zwischen die beiden Arme.
+
+![80](../../../../../robots/driving-bas3/guide/80.webp)
+
+### 81
+
+Push the axle up from below. Leave one hole at the top.
+
+Skyv akselen opp nedenfra. La ett hull stikke opp.
+
+Вставьте ось снизу. Сверху оставьте длину одного отверстия.
+
+Schiebe die Achse von unten hoch. Lass oben ein Loch überstehen.
+
+![81](../../../../../robots/driving-bas3/guide/81.webp)
+
+![81](../../../../../robots/driving-bas3/guide/81-d.webp)
+
+### 82
+
+Push both pins in from outside.
+
+Skyv begge pinnene inn utenfra.
+
+Вставьте оба штифта снаружи.
+
+Drücke beide Stifte von außen hinein.
+
+![82](../../../../../robots/driving-bas3/guide/82.webp)
+
+### 83
+
+Push the axle up into the red block.
+
+Skyv akselen opp i den røde klossen.
+
+Вставьте ось снизу в красный блок.
+
+Schiebe die Achse von unten in den roten Block.
+
+![83](../../../../../robots/driving-bas3/guide/83.webp)
+
+![83](../../../../../robots/driving-bas3/guide/83-d.webp)
+
+### 84
+
+Press the T onto both motor pins from outside.
+
+Trykk T-stykket på begge motorpinnene utenfra.
+
+Снаружи наденьте Т-образную балку на оба штифта мотора.
+
+Drücke das T-Stück von außen auf beide Motorstifte.
+
+![84](../../../../../robots/driving-bas3/guide/84.webp)
+
+### 85
+
+Press the L onto the upper axle and both red joint pins.
+
+Trykk L-bjelken på den øvre akselen og de to pinnene i det røde leddet.
+
+Наденьте уголок на верхнюю ось и два штифта красного шарнира.
+
+Drücke den Winkel auf die obere Achse und beide Stifte am roten Gelenk.
+
+![85](../../../../../robots/driving-bas3/guide/85.webp)
+
+### 86
+
+Slide the other half bush up to the L.
+
+Skyv den andre halvbøssingen inntil L-bjelken.
+
+Сдвиньте вторую полувтулку до уголка.
+
+Schiebe die zweite Halbbuchse an den Winkel.
+
+![86](../../../../../robots/driving-bas3/guide/86.webp)
+
+![86](../../../../../robots/driving-bas3/guide/86-d.webp)
+
+### 87
+
+Slide the short arm up to the yellow half bush. Point the long arm forward.
+
+Skyv den korte armen inntil den gule halvbøssingen. Vend den lange armen fremover.
+
+Сдвиньте короткое плечо до жёлтой полувтулки. Длинное плечо направьте вперёд.
+
+Schiebe den kurzen Arm an die gelbe Halbbuchse. Richte den langen Arm nach vorne.
+
+![87](../../../../../robots/driving-bas3/guide/87.webp)
+
+![87](../../../../../robots/driving-bas3/guide/87-d.webp)
+
+### 88
+
+Push both axles into the red connector to the middle.
+
+Skyv begge akslene inn til midten av den røde koblingen.
+
+Вставьте обе оси до середины красной муфты.
+
+Stecke beide Achsen bis zur Mitte in den roten Verbinder.
+
+![88](../../../../../robots/driving-bas3/guide/88.webp)
+
+![88](../../../../../robots/driving-bas3/guide/88-d.webp)
+
+### 89
+
+Push one end through the arm from inside. Leave half a hole outside.
+
+Skyv den ene enden gjennom armen innenfra. La et halvt hull stikke ut.
+
+Проденьте один конец изнутри через плечо. Снаружи оставьте половину отверстия.
+
+Stecke ein Ende von innen durch den Arm. Lass ein halbes Loch überstehen.
+
+![89](../../../../../robots/driving-bas3/guide/89.webp)
+
+![89](../../../../../robots/driving-bas3/guide/89-d.webp)
+
+### 90
+
+Slide the second arm over both axles. Keep the arms parallel.
+
+Skyv den andre armen på begge akslene. Hold armene parallelle.
+
+Наденьте второе плечо на обе оси. Держите плечи параллельно.
+
+Schiebe den zweiten Arm auf beide Achsen. Halte die Arme parallel.
+
+![90](../../../../../robots/driving-bas3/guide/90.webp)
+
+![90](../../../../../robots/driving-bas3/guide/90-d.webp)
+
+### 91
+
+Plug a 25 cm lead into the medium motor first. Guide its loose end through the frame with the motor.
+Hold the lift until step 92.
+
+Sett først en 25 cm kabel i den mellomstore motoren. Før den løse enden gjennom rammen med motoren.
+Hold løftemekanismen på plass til trinn 92.
+
+Сначала подключите кабель 25 см к среднему мотору. Проведите свободный конец сквозь раму вместе с мотором.
+Придерживайте подъёмник до шага 92.
+
+Stecke zuerst ein 25 cm langes Kabel in den mittleren Motor. Führe das freie Ende mit dem Motor durch den Rahmen.
+Halte den Heber bis Schritt 92 fest.
+
+![91](../../../../../robots/driving-bas3/guide/91.webp)
+
+![91](../../../../../robots/driving-bas3/guide/91-d.webp)
+
+### 92
+
+Push two red pins in on each side, one above the other. Press until all four bushes touch the frame.
+
+Sett to røde pinner i hullene rett over hverandre på hver side. Trykk til alle fire bøssingene berører rammen.
+
+С каждой стороны вставьте два красных штифта один над другим. Прижмите все четыре втулки к раме.
+
+Stecke auf jeder Seite zwei rote Stifte übereinander ein. Drücke alle vier Buchsen bis an den Rahmen.
+
+![92](../../../../../robots/driving-bas3/guide/92.webp)
+
+![92](../../../../../robots/driving-bas3/guide/92-d.webp)
+
+### 93
+
+Bring the 25 cm cable out on the left and click it into A. Turn the fork by hand and check the cable stays clear.
+
+Før kabelen på 25 cm ut til venstre og klikk den i A. Drei gaffelen for hånd og sjekk at kabelen går fritt.
+
+Выведите кабель 25 см слева и вставьте в A. Поверните вилку рукой и проверьте зазор до кабеля.
+
+Führe das 25 cm lange Kabel links heraus und stecke es in A. Drehe die Gabel von Hand und prüfe den Abstand zum Kabel.
+
+![93](../../../../../robots/driving-bas3/guide/93.webp)
+
+![93](../../../../../robots/driving-bas3/guide/93-d.webp)
+
+### 94
+
+Click a 35 cm cable into the left motor and B.
+Keep the loop close to the EV3, above the wheel and behind the fork.
+The colours show the routes of the black cables.
+
+Klikk en 35 cm kabel i venstre motor og B.
+Hold løkken nær EV3-klossen, over hjulet og bak gaffelen.
+Fargene viser veien til de svarte kablene.
+
+Подключите левый мотор к B кабелем 35 см.
+Уложите петлю у блока EV3 над колесом позади вилки.
+Цвета показывают пути чёрных кабелей.
+
+Verbinde den linken Motor über ein 35 cm langes Kabel mit B.
+Lege die Schlaufe dicht am EV3 über das Rad und hinter die Gabel.
+Die Farben zeigen den Verlauf der schwarzen Kabel.
+
+![94](../../../../../robots/driving-bas3/guide/94.webp)
+
+![94](../../../../../robots/driving-bas3/guide/94-d.webp)
+
+![94](../../../../../robots/driving-bas3/guide/94-d2.webp)
+
+### 95
+
+Connect the right motor to C with a 35 cm cable.
+Keep the loop close to the EV3 above the tyre.
+Move the fork slowly by hand through its full travel. Keep all leads clear of the fork and wheels.
+
+Koble høyre motor til C med en 35 cm kabel.
+Hold løkken nær EV3-klossen over dekket.
+Beveg gaffelen sakte for hånd hele veien opp og ned. Hold alle kablene unna gaffelen og hjulene.
+
+Подключите правый мотор к C кабелем 35 см.
+Уложите петлю у блока EV3 над шиной.
+Медленно поднимите и опустите вилку рукой до упора. Проверьте, что вилка и колёса не задевают кабели.
+
+Verbinde den rechten Motor über ein 35 cm langes Kabel mit C.
+Lege die Schlaufe dicht am EV3 über den Reifen.
+Bewege die Gabel langsam von Hand ganz auf und ab. Halte alle Kabel von Gabel und Rädern fern.
+
+![95](../../../../../robots/driving-bas3/guide/95.webp)
+
+![95](../../../../../robots/driving-bas3/guide/95-d.webp)
+
+![95](../../../../../robots/driving-bas3/guide/95-d2.webp)
+
+## Change the batteries · Bytt batterier · Замена батареек · Batterien wechseln
+
+### 96
+
+Switch off the EV3. Press each latch and unplug the leads at the EV3.
+
+Slå av EV3-en. Trykk på låsene og trekk ut kablene på EV3-en.
+
+Выключите EV3. Нажмите на защёлки и отсоедините кабели от блока EV3.
+
+Schalte den EV3 aus. Drücke auf die Rastnasen und ziehe die Kabel am EV3 ab.
+
+![96](../../../../../robots/driving-bas3/guide/96.webp)
+
+### 97
+
+The leads are hidden here and in the next step. Move the loose ends aside.
+Pull each black side brace straight out with its two upper pins. Leave both wheels on.
+
+Kablene er skjult her og i neste trinn. Flytt de løse endene til siden.
+Trekk hver sidestøtte rett ut med de to øvre pinnene. La hjulene sitte på.
+
+Здесь и на следующем рисунке кабели не показаны. Отведите свободные концы в сторону.
+Снимите боковые опоры с двумя верхними штифтами. Оба колеса оставьте на месте.
+
+Hier und im nächsten Schritt sind die Kabel ausgeblendet. Lege die losen Enden zur Seite.
+Ziehe beide Seitenstützen mit den beiden oberen Stiften gerade heraus. Lass die Räder montiert.
+
+![97](../../../../../robots/driving-bas3/guide/97.webp)
+
+### 98
+
+Lift the EV3 straight up off its four pins.
+
+Løft EV3-en rett opp fra de fire pinnene.
+
+Поднимите блок EV3 с четырёх штифтов.
+
+Hebe den EV3 gerade von den vier Stiften ab.
+
+![98](../../../../../robots/driving-bas3/guide/98.webp)
+
+### 99
+
+Press both tabs and lift off the lid. Replace all six AA cells.
+Close the lid and put everything back in reverse order.
+
+Trykk på begge tappene og løft av lokket. Bytt alle seks AA-batteriene.
+Lukk lokket og sett alt tilbake i motsatt rekkefølge.
+
+Нажмите на обе защёлки и снимите крышку. Замените все шесть батареек AA.
+Закройте крышку и соберите всё в обратном порядке.
+
+Drücke auf beide Laschen und hebe den Deckel ab. Wechsle alle sechs AA-Batterien.
+Schließe den Deckel und baue alles in umgekehrter Reihenfolge zusammen.
+
+![99](../../../../../robots/driving-bas3/guide/99.webp)
