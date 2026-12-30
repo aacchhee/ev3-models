@@ -41,3 +41,10 @@ def lift_travel(*angles, port="A", delay_ms=0):
         delay_ms += cycle_ms
         samples.append((delay_ms, port, -angle))
     return tuple(samples)
+
+
+def scorpion_travel(port, delay_ms=0):
+    """Supply the signed endpoints for the dry stroke, including the 200 ms pause."""
+    count, stride = {"A": (6, 17), "D": (5, 16)}[port]
+    return tuple((delay_ms + n * POLL_MS + (200 if n > count else 0),
+                  port, stride if n <= count else -stride) for n in range(1, 2 * count + 1))

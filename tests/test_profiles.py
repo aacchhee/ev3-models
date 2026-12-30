@@ -11,7 +11,7 @@ from classroom_vehicles import VEHICLE_MODELS
 from examples import profile as examples
 from examples.__main__ import main
 from examples.catalog import DEMOS
-from examples.encoder_samples import encoder_counts, lift_travel, sorter_travel
+from examples.encoder_samples import encoder_counts, lift_travel, scorpion_travel, sorter_travel
 from models import KINDS, PROFILES, robot_for
 from outcomes import Result
 from robot import brick_lesson
@@ -64,6 +64,8 @@ VALUES = set("""
 
 def method_source(cls, name):
     lines = ["r.reset_heading()"] if name in ("drifted", "heading", "turn_to") else []
+    if cls.profile.lesson == "scorpion" and name in ("snap", "tail", "crawl", "follow_red", "react"):
+        lines.append("r.index_scorpion()")
     if name == "move_flag":
         lines.append("r.zero_flag()")
     args = ARGS.get(name, "")
@@ -113,6 +115,15 @@ def fixture(cls, name):
         hardware["counts"] = encoder_counts(sorter_travel(18, delay_ms=0), cls.connections)
     if cls.profile.lesson == "driving-base" and name in ("lift", "lift_cycle"):
         hardware["counts"] = encoder_counts(lift_travel(45, port=cls.connections[cls.roles["lift"]]))
+    if cls.profile.lesson == "scorpion":
+        hardware["buttons"] = [4]
+        if name == "react":
+            hardware["inputs"] = {1: (16, [0, 100, 100]), 4: (33, [0, 0, 0])}
+        if name == "await_request":
+            hardware["inputs"] = {1: (16, [0, 100]), 4: (33, [0, 0])}
+        if name in ("snap", "tail", "crawl", "follow_red", "react"):
+            travel = scorpion_travel({"snap": "A", "react": "A", "tail": "D"}[name]) if name in ("snap", "react", "tail") else ()
+            hardware["counts"] = encoder_counts((*travel, (0, "D", 0), (0, "A", 0)), cls.connections)
     return hardware
 
 

@@ -91,10 +91,16 @@ class Snake:
 class Scorpion:
     @brick_method
     def react(self):
-        if self.pressed():
+        """Use after index_scorpion. Wait for a fresh input between motions."""
+        self.await_request()
+        hit = self.pressed()
+        key = self.remote()
+        if hit and key == 0:
             self.snap()
-        elif self.remote() == 5:
-            self.crawl(15)
+        elif not hit and key == 9:
+            self.tail()
+        elif not hit and (key == 1 or key == 2):
+            self.follow_red()
 
 
 class Carrier:
