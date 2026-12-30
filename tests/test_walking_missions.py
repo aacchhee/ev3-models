@@ -62,6 +62,21 @@ class WalkingPrograms(TestCase):
             self.assertEqual(travel(data), cycle * 5)
             self.assertEqual(traced(replay(name).events), cycle * 5)
 
+    def test_porter_waits_for_a_complete_press_and_release(self):
+        lesson = DEMOS["porter"].lesson()
+        for keys in ([0]*25, [2]*25, [0]*23 + [2, 0]):
+            events, _, _ = simulate(lesson, buttons=keys, motor_types=TYPES["porter"],
+                                    inputs={4: (33, repeat((0, 45)))})
+            self.assertFalse(moves(events))
+        for delay in (0, 3, 18):
+            keys = [0]*delay + [2, 2, 0]
+            start = 1000 + 200 * (len(keys)-1)
+            events, status, _ = simulate(lesson, buttons=keys, motor_types=TYPES["porter"],
+                                         inputs={4: (33, repeat((0, 45)))},
+                                         counts=encoder_counts(porter_travel((0,)*4, start)))
+            self.assertEqual(status[-1], Result.DONE)
+            self.assertEqual(traced(events), [("D", -60)]*24)
+
     def test_porter_file_and_swapped_motors(self):
         lesson = DEMOS["porter"].lesson()
         self.assertNotIn(b"Samples.bin", lesson.compile())
@@ -74,7 +89,7 @@ class WalkingPrograms(TestCase):
         # Start in proximity. IR-SEEK can still be busy at 1100 ms.
         for busy, expected, waits in ((11, Result.DONE, 12), (20, Result.INVALID_SAMPLE, 14)):
             events, status, _ = simulate(DEMOS["porter"].lesson(), buttons=(2,),
-                                         counts=encoder_counts(porter_travel((0,) * 4, 1000 + 100 * waits)),
+                                         counts=encoder_counts(porter_travel((0,) * 4, 1200 + 100 * waits)),
                                          motor_types=TYPES["porter"], modes=[0, 1],
                                          settling=[1] * busy, inputs={4: (33, repeat((0, 45)))})
             self.assertEqual(status[-1], expected)
@@ -166,7 +181,7 @@ class WalkingPrograms(TestCase):
     def test_crank_error_is_corrected_or_stops_the_walk(self):
         for actual, next_pulse in ((-55, -65), (-65, -55), (-48, None), (-73, None)):
             samples = list(porter_travel((0,) * 4))
-            samples[:2] = [(1020, "D", actual), (1040, "D", -120 - actual)]
+            samples[:2] = [(1220, "D", actual), (1240, "D", -120 - actual)]
             events, _, _ = simulate(DEMOS["porter"].lesson(), buttons=(2,),
                                     counts=encoder_counts(samples), motor_types=TYPES["porter"],
                                     inputs={4: (33, repeat((0, 45)))})

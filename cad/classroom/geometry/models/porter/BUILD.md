@@ -718,13 +718,13 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 ## 45 / 52
 
-**EN** · Seat the upper shafts in the grey connectors. Prepare both red stops at the tray pivots.
+**EN** · Seat the shafts in the grey connectors. Hold the red bushes ready. For the beacon, skip the tray. Go to 50.
 
-**NB** · Sett de øvre akslene i de grå koblingsstykkene. Gjør klar begge de røde stopperne ved brettets dreiepunkter.
+**NB** · Sett akslene i de grå koblingene. Ha de røde bøssingene klare. For senderen, hopp over brettet og gå til 50.
 
-**RU** · Вставьте верхние оси в серые соединители. Подготовьте оба красных упора у шарниров лотка.
+**RU** · Вставьте оси в серые соединители. Приготовьте красные втулки. Для маяка пропустите лоток и перейдите к шагу 50.
 
-**DE** · Setze die oberen Achsen in die grauen Verbinder ein. Bereite beide roten Anschläge an den Drehpunkten der Ladefläche vor.
+**DE** · Setze die Achsen in die grauen Verbinder. Halte die roten Buchsen bereit. Für den Sender lasse die Schale weg und gehe zu 50.
 
 2 × `32013` · 2 × `3713`
 
@@ -798,13 +798,13 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 ## 50 / 52
 
-**EN** · Fit both pivot axles before lowering the tray. The hidden stops are inferred.
+**EN** · Slide both 5L axles through the supports and red bushes. Leave 8 mm protruding inside each bush. For the beacon, go to 51 without the tray.
 
-**NB** · Sett inn begge dreieakslene før du senker brettet. Plasseringen av de skjulte stopperne er anslått.
+**NB** · Skyv begge 5L-akslene gjennom støttene og de røde bøssingene. La 8 mm stikke ut innenfor hver bøssing. For senderen, gå til 51 uten brettet.
 
-**RU** · Вставьте обе оси шарниров, прежде чем опускать лоток. Расположение скрытых упоров показано предположительно.
+**RU** · Проведите обе оси 5L сквозь опоры и красные втулки. Концы должны выступать внутрь на 8 мм. Для маяка переходите к шагу 51 без лотка.
 
-**DE** · Setze beide Drehachsen ein, bevor du die Ladefläche absenkst. Die Lage der verdeckten Anschläge ist geschätzt.
+**DE** · Schiebe beide 5L-Achsen durch die Stützen und roten Buchsen. Lass sie innen je 8 mm überstehen. Für den Sender gehe ohne Schale zu 51.
 
 2 × `32073`
 

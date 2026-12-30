@@ -61,7 +61,7 @@ def rac3r_travel(key, ticks=23):
     return ((first, "A", 25), (release, "A", -37), (release + 100 + POLL_MS, "A", 12))
 
 
-def porter_travel(headings=(-12, 0, 12, 0), delay_ms=1000):
+def porter_travel(headings=(-12, 0, 12, 0), delay_ms=1200):
     """Ideal signed crank and steering endpoints for each six-pulse turn."""
     samples = []
     for heading in headings:

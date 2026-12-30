@@ -379,23 +379,34 @@ def seesaw(robot):
 
 @brick_lesson(robot=build.Porter, max_iterations=24)
 def porter(robot):
-    # Channel 1. Wait for the hand to leave the controls before motion.
-    if robot.button(2):
+    # Accept a launch press or a new press. Require release before motion.
+    robot.led("orange")
+    arm = 0
+    ticks = 0
+    while arm < 2 and ticks < 24:
+        ticks += 1
+        if robot.button(2):
+            arm = 1
+        elif arm == 1:
+            arm = 2
+        if arm < 2:
+            robot.wait(0.2)
+    if arm == 2:
+        robot.led("green")
         robot.wait(1)
         robot.reset_motor_angle("A")
         robot.reset_motor_angle("D")
         side = 0
         steps = 0
-        phase = 0
         while steps < 24:
             heading, distance = robot.beacon()
             if distance < 15 or distance > 85:
                 break
             target = 0
             # Drag only on the forward stroke of the opposite foot.
-            if heading < -4 and phase == 4:
+            if heading < -4 and steps % 6 == 4:
                 target = 1
-            elif heading > 4 and phase == 1:
+            elif heading > 4 and steps % 6 == 1:
                 target = -1
             # A neutral phase always separates the two contact phases.
             if target != side:
@@ -415,9 +426,6 @@ def porter(robot):
                 break
             robot.drive(degrees=remaining, speed=-20)
             steps += 1
-            phase += 1
-            if phase == 6:
-                phase = 0
 
 
 @brick_lesson(robot=build.ImPossibleToo)

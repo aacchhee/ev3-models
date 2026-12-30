@@ -297,7 +297,7 @@
 1 0 90 -24.12325 296.341136 1 0 0 0 0.965926 0.258819 0 -0.258819 0.965926 2780.dat
 1 0 90 -18.946869 315.659652 1 0 0 0 0.965926 0.258819 0 -0.258819 0.965926 2780.dat
 0 STEP
-0 Page 14. Seat the upper shafts in the grey connectors. Prepare both red stops at the tray pivots.
+0 Page 14. Seat the shafts in the grey connectors. Hold the red bushes ready. For the beacon, skip the tray. Go to 50.
 1 71 -120 -82.0788 311.870279 -1 0 0 0 0.965926 -0.258819 0 -0.258819 -0.965926 32013.dat
 1 4 -60 -82.0788 311.870279 0 0 1 -0.258819 0.965926 0 -0.965926 -0.258819 0 3713.dat
 1 71 120 -82.0788 311.870279 -1 0 0 0 0.965926 -0.258819 0 -0.258819 -0.965926 32013.dat
@@ -333,7 +333,7 @@
 1 71 40 -96.220935 336.365176 0 0 -1 0.965926 -0.258819 0 -0.258819 -0.965926 0 63869.dat
 1 1 40 -105.880193 338.953366 0 1 0 0.965926 0 -0.258819 -0.258819 0 -0.965926 43093.dat
 0 STEP
-0 Page 15. Fit both pivot axles before lowering the tray. The hidden stops are inferred.
+0 Page 15. Slide both 5L axles through the supports and red bushes. Leave 8 mm protruding inside each bush. For the beacon, go to 51 without the tray.
 1 71 -80 -82.0788 311.870279 1 0 0 0 0.965926 0.258819 0 -0.258819 0.965926 32073.dat
 1 71 80 -82.0788 311.870279 1 0 0 0 0.965926 0.258819 0 -0.258819 0.965926 32073.dat
 0 STEP
