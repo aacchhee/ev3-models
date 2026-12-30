@@ -18,10 +18,10 @@
     "optional": "",
     "boxed": true,
     "credit": [
-      "© 2014–2020 EV3 Robots and More. Brick Studio redrew and reordered the steps, lowered the rear uprights one hole, reversed four blue pins and used longer leads on A, D and B. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).",
-      "© 2014–2020 EV3 Robots and More. Brick Studio tegnet trinnene på nytt, endret rekkefølgen, senket bakstolpene ett hull, snudde fire blå pinner og brukte lengre kabler på A, D og B. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).",
-      "© 2014–2020 EV3 Robots and More. Brick Studio заново нарисовала шаги и изменила их порядок, опустила задние стойки на одно отверстие, развернула четыре синих штифта и удлинила кабели A, D и B. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).",
-      "© 2014–2020 EV3 Robots and More. Brick Studio zeichnete die Schritte neu, änderte die Reihenfolge, setzte die hinteren Stützen ein Loch tiefer, drehte vier blaue Stifte um und verwendete längere Kabel an A, D und B. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0)."
+      "© 2014–2020 EV3 Robots and More. Brick Studio redrew and reordered the steps, lowered the rear uprights one hole, put two L beams under the back of the EV3, reversed four blue pins and used longer leads on A, D and B. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).",
+      "© 2014–2020 EV3 Robots and More. Brick Studio tegnet trinnene på nytt, endret rekkefølgen, senket bakstolpene ett hull, satte to L-bjelker under bakenden av EV3, snudde fire blå stifter og brukte lengre kabler på A, D og B. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).",
+      "© 2014–2020 EV3 Robots and More. Brick Studio заново нарисовала шаги и изменила их порядок, опустила задние стойки на одно отверстие, поставила две Г-балки под задний край EV3, развернула четыре синих штифта и удлинила кабели A, D и B. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).",
+      "© 2014–2020 EV3 Robots and More. Brick Studio zeichnete die Schritte neu, änderte die Reihenfolge, setzte die hinteren Stützen ein Loch tiefer und zwei L-Träger unter das hintere Ende des EV3, drehte vier blaue Stifte um und verwendete längere Kabel an A, D und B. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0)."
     ],
     "use": [
       [
@@ -537,39 +537,44 @@
           -136
         ],
         [
-          120,
+          118,
           -410,
-          -138
+          -140
         ],
         [
-          142,
-          -434,
-          -56
+          70,
+          -490,
+          -140
         ],
         [
-          160,
-          -462,
-          109
+          -40,
+          -580,
+          -80
         ],
         [
-          55,
-          -470,
-          260
+          -120,
+          -610,
+          30
         ],
         [
-          -9,
-          -385,
-          324
+          -140,
+          -570,
+          160
         ],
         [
-          63,
-          -362,
-          255
+          -100,
+          -480,
+          280
+        ],
+        [
+          0,
+          -395,
+          330
         ],
         [
           91,
           -372,
-          190
+          250
         ],
         [
           91,
@@ -587,59 +592,64 @@
       "cm": 50,
       "points": [
         [
-          120.0,
-          -353.0,
-          -156.0
+          120,
+          -353,
+          -156
         ],
         [
-          120.0,
-          -353.0,
-          -146.0
+          120,
+          -353,
+          -146
         ],
         [
-          120.0,
-          -373.0,
-          -136.0
+          120,
+          -373,
+          -136
         ],
         [
-          120.0,
-          -410.0,
-          -138.0
+          118,
+          -410,
+          -140
         ],
         [
-          142.0,
-          -434.0,
-          -56.0
+          70,
+          -490,
+          -140
         ],
         [
-          160.0,
-          -462.0,
-          109.0
+          -40,
+          -580,
+          -80
         ],
         [
-          55.0,
-          -470.0,
-          260.0
+          -120,
+          -610,
+          30
         ],
         [
-          -9.0,
-          -385.0,
-          324.0
+          -140,
+          -570,
+          160
         ],
         [
-          63.0,
-          -362.0,
-          255.0
+          -100,
+          -480,
+          280
         ],
         [
-          91.0,
-          -372.0,
-          234.0
+          0,
+          -395,
+          330
         ],
         [
-          91.0,
-          -372.0,
-          198.0
+          91,
+          -372,
+          280
+        ],
+        [
+          91,
+          -372,
+          198
         ]
       ],
       "colour": 904,
@@ -970,44 +980,49 @@
           -92.00698
         ],
         [
-          119.99899,
+          117.99899,
           -410.78358,
-          -94.00698
+          -96.00698
         ],
         [
-          142.0,
-          -434.0,
-          -56.0
+          70,
+          -490,
+          -140
         ],
         [
-          160.0,
-          -462.0,
-          109.0
+          -40,
+          -580,
+          -80
         ],
         [
-          55.0,
-          -470.0,
-          260.0
+          -120,
+          -610,
+          30
         ],
         [
-          -9.0,
-          -385.0,
-          324.0
+          -140,
+          -570,
+          160
         ],
         [
-          63.0,
-          -362.0,
-          255.0
+          -100,
+          -480,
+          280
         ],
         [
-          91.0,
-          -372.0,
-          234.0
+          0,
+          -395,
+          330
         ],
         [
-          91.0,
-          -372.0,
-          198.0
+          91,
+          -372,
+          280
+        ],
+        [
+          91,
+          -372,
+          198
         ]
       ],
       "colour": 904,
@@ -1021,6 +1036,68 @@
           -0.0,
           0.0,
           44.0
+        ]
+      ]
+    },
+    "1-brick": {
+      "plugs": [
+        230,
+        231
+      ],
+      "cm": 25,
+      "points": [
+        [
+          120,
+          -452,
+          -406
+        ],
+        [
+          120,
+          -453,
+          -350
+        ],
+        [
+          64,
+          -510,
+          -315
+        ],
+        [
+          -10,
+          -520,
+          -317
+        ],
+        [
+          -40,
+          -460,
+          -300
+        ],
+        [
+          10,
+          -390,
+          -275
+        ],
+        [
+          63,
+          -372,
+          -235
+        ],
+        [
+          63,
+          -372,
+          -178
+        ]
+      ],
+      "colour": 905,
+      "moves": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -44
         ]
       ]
     }
@@ -1042,7 +1119,7 @@
           "Вставьте две батарейки AAA в пульт и отложите его."
         ],
         [
-          "Lege zwei AAA-Batterien in die Fernsteuerung ein und lege sie beiseite."
+          "Lege zwei AAA-Batterien in die Fernbedienung ein und lege sie beiseite."
         ]
       ],
       "eye": [
@@ -1056,7 +1133,7 @@
         "Remote and neck",
         "Fjernkontroll og hals",
         "Пульт и шея",
-        "Fernsteuerung und Hals"
+        "Fernbedienung und Hals"
       ]
     },
     {
@@ -2162,13 +2239,13 @@
           "Seat this side on the blue and grey pins at the other end of the two crossbars."
         ],
         [
-          "Sett denne siden på blå og grå pinne i motsatt ende av tverrbjelkene."
+          "Sett denne siden på den blå og den grå stiften i motsatt ende av tverrbjelkene."
         ],
         [
           "Посадите вторую боковину на синий и серый штифты с противоположной стороны."
         ],
         [
-          "Stecke diese Seite am anderen Ende der Querbalken auf den blauen und den grauen Stift."
+          "Stecke diese Seite am anderen Ende der Querträger auf den blauen und den grauen Stift."
         ]
       ],
       "eye": [
@@ -2239,7 +2316,7 @@
           "Leave the middle hole empty."
         ],
         [
-          "Skyv begge pinnene halvveis inn i kortsiden fra utsiden.",
+          "Skyv begge stiftene halvveis inn i kortsiden fra utsiden.",
           "La det midterste hullet stå tomt."
         ],
         [
@@ -2754,7 +2831,7 @@
           "Доведите шляпку оси до шестерни."
         ],
         [
-          "Schiebe die 3L-Achse durch das große Zahnrad und den schwarzen Balken in den Motor.",
+          "Schiebe die 3L-Achse durch das große Zahnrad und den schwarzen Träger in den Motor.",
           "Schiebe die Noppe bis ans Zahnrad."
         ]
       ],
@@ -2819,12 +2896,12 @@
           "Den røde bøssingen låser hodet i trinn 61."
         ],
         [
-          "Придержите первую Г-образную балку у рамы.",
+          "Придержите первую Г-балку у рамы.",
           "Поддерживайте свободную голову до конца шага 60.",
           "Красная втулка закрепит голову на шаге 61."
         ],
         [
-          "Halte den ersten L-Balken neben den Rahmen.",
+          "Halte den ersten L-Träger neben den Rahmen.",
           "Stütze den losen Kopf bis zum Ende von Schritt 60.",
           "Die rote Buchse sichert ihn in Schritt 61."
         ]
@@ -3249,16 +3326,20 @@
       ],
       "text": [
         [
-          "Slide the small gear in before the beam. Mesh it with the large gear."
+          "Set the small gear in the opening on top of the large gear, teeth meshed.",
+          "Hold it there until the axle goes in at step 60."
         ],
         [
-          "Sett inn det lille tannhjulet før bjelken. La det gripe inn i det store."
+          "Sett det lille tannhjulet i åpningen oppå det store, slik at tennene griper inn i hverandre.",
+          "Hold det der til akselen er på plass i trinn 60."
         ],
         [
-          "Вставьте малую шестерню перед балкой. Сцепите её с большой."
+          "Поставьте малую шестерню в проём сверху на большую, чтобы зубья сцепились.",
+          "Придерживайте её, пока не вставите ось в шаге 60."
         ],
         [
-          "Setze das kleine Zahnrad vor dem Balken ein. Es greift in das große Rad."
+          "Setze das kleine Zahnrad in der Öffnung oben auf das große, sodass die Zähne greifen.",
+          "Halte es dort, bis in Schritt 60 die Achse sitzt."
         ]
       ],
       "eye": [
@@ -3399,8 +3480,8 @@
         ],
         [
           "Stütze den Kopf.",
-          "Schiebe die 4L-Achse durch die Mitte des Balkens, das kleine Zahnrad und das rote Kreuzloch.",
-          "Liegt der Anschlag am Balken an, stehen etwa 5 mm über das rote Teil hinaus."
+          "Schiebe die 4L-Achse durch die Mitte des Trägers, das kleine Zahnrad und das rote Kreuzloch.",
+          "Liegt der Anschlag am Träger an, stehen etwa 5 mm über das rote Teil hinaus."
         ]
       ],
       "eye": [
@@ -3947,7 +4028,7 @@
           "Наденьте первую длинную угловую балку на синий и красный концы. Длинное плечо поднимается выше датчика."
         ],
         [
-          "Setze den ersten langen Winkelbalken auf das blaue und rote Ende. Sein langer Arm ragt über den Sensor."
+          "Setze den ersten langen Winkelträger auf das blaue und rote Ende. Sein langer Arm ragt über den Sensor."
         ]
       ],
       "eye": [
@@ -4447,10 +4528,10 @@
           "Trykk den andre vinkelbjelken på endene. Kontroller at de lange armene står på hver sin side av sensoren."
         ],
         [
-          "Установите парную угловую балку. Проверьте, что длинные плечи расположены по разным сторонам датчика."
+          "Наденьте парную угловую балку на эти концы. Проверьте, что длинные плечи расположены по разные стороны датчика."
         ],
         [
-          "Drücke den zweiten Winkelbalken auf die Enden. Prüfe die Lage der langen Arme beiderseits des Sensors."
+          "Drücke den zweiten Winkelträger auf die Enden. Prüfe die Lage der langen Arme beiderseits des Sensors."
         ]
       ],
       "eye": [
@@ -6970,7 +7051,7 @@
           "Сначала установите внутреннюю балку с 7 отверстиями рядом с EV3."
         ],
         [
-          "Befestige zuerst den inneren 7er-Balken am EV3."
+          "Befestige zuerst den inneren 7er-Träger am EV3."
         ]
       ],
       "eye": [
@@ -8079,7 +8160,7 @@
           "На следующих шагах держите ИК-датчик между двумя длинными балками."
         ],
         [
-          "Halte den Infrarotsensor bei den nächsten Schritten zwischen die langen Balken."
+          "Halte den Infrarotsensor bei den nächsten Schritten zwischen die langen Träger."
         ]
       ],
       "eye": [
@@ -9049,7 +9130,7 @@
           "Опустите балку с 13 отверстиями на одно отверстие, чтобы поместился аккумулятор."
         ],
         [
-          "Setze den 13er-Balken für den Akku um ein Loch tiefer."
+          "Setze den 13er-Träger für den Akku um ein Loch tiefer."
         ]
       ],
       "eye": [
@@ -9113,7 +9194,7 @@
           "Опустите балку с 13 отверстиями на одно отверстие, чтобы поместился аккумулятор."
         ],
         [
-          "Setze den 13er-Balken für den Akku um ein Loch tiefer."
+          "Setze den 13er-Träger für den Akku um ein Loch tiefer."
         ]
       ],
       "eye": [
@@ -9966,16 +10047,20 @@
       ],
       "text": [
         [
-          "Hold the thin beam inside the leg. Line up the round hole."
+          "Hold the L beam inside the leg, short arm up. Line up the hole beside the corner with the leg’s second hole from the top.",
+          "Step 167 holds it."
         ],
         [
-          "Hold den tynne bjelken på innsiden av beinet. Rett inn det runde hullet."
+          "Hold L-bjelken på innsiden av beinet, med den korte armen opp. Rett hullet ved siden av hjørnet inn mot det andre hullet ovenfra i beinet.",
+          "Trinn 167 holder den på plass."
         ],
         [
-          "Держите тонкую балку с внутренней стороны ноги. Совместите круглое отверстие."
+          "Держите Г-балку с внутренней стороны ноги коротким плечом вверх. Совместите отверстие рядом с углом со вторым сверху отверстием ноги.",
+          "Её закрепит шаг 167."
         ],
         [
-          "Halte den dünnen Balken innen ans Bein. Richte das runde Loch aus."
+          "Halte den L-Träger innen ans Bein, den kurzen Arm nach oben. Richte das Loch neben der Ecke am zweiten Loch von oben im Bein aus.",
+          "Schritt 167 hält ihn."
         ]
       ],
       "eye": [
@@ -10056,16 +10141,20 @@
       ],
       "text": [
         [
-          "Hold the thin beam inside the leg. Line up the round hole."
+          "Hold the L beam inside the leg, short arm up. Line up the hole beside the corner with the leg’s second hole from the top.",
+          "Step 167 holds it."
         ],
         [
-          "Hold den tynne bjelken på innsiden av beinet. Rett inn det runde hullet."
+          "Hold L-bjelken på innsiden av beinet, med den korte armen opp. Rett hullet ved siden av hjørnet inn mot det andre hullet ovenfra i beinet.",
+          "Trinn 167 holder den på plass."
         ],
         [
-          "Держите тонкую балку с внутренней стороны ноги. Совместите круглое отверстие."
+          "Держите Г-балку с внутренней стороны ноги коротким плечом вверх. Совместите отверстие рядом с углом со вторым сверху отверстием ноги.",
+          "Её закрепит шаг 167."
         ],
         [
-          "Halte den dünnen Balken innen ans Bein. Richte das runde Loch aus."
+          "Halte den L-Träger innen ans Bein, den kurzen Arm nach oben. Richte das Loch neben der Ecke am zweiten Loch von oben im Bein aus.",
+          "Schritt 167 hält ihn."
         ]
       ],
       "eye": [
@@ -10148,16 +10237,20 @@
       ],
       "text": [
         [
-          "Push the long end in first."
+          "Push the long end in first.",
+          "The L beams still turn. Steps 173 and 174 lock them."
         ],
         [
-          "Skyv den lange enden inn først."
+          "Skyv den lange enden inn først.",
+          "L-bjelkene kan fortsatt svinge. Trinn 173 og 174 låser dem."
         ],
         [
-          "Вставьте длинный конец первым."
+          "Вставьте длинный конец первым.",
+          "Г-балки ещё поворачиваются. Их закрепят шаги 173 и 174."
         ],
         [
-          "Stecke das lange Ende zuerst ein."
+          "Stecke das lange Ende zuerst ein.",
+          "Die L-Träger drehen sich noch. Schritt 173 und 174 sichern sie."
         ]
       ],
       "eye": [
@@ -10233,16 +10326,16 @@
       ],
       "text": [
         [
-          "Push the cross end in first."
+          "Push the pin in halfway."
         ],
         [
-          "Skyv kryssenden inn først."
+          "Skyv stiften halvveis inn."
         ],
         [
-          "Вставьте крестообразный конец первым."
+          "Вставьте штифт наполовину."
         ],
         [
-          "Stecke das Kreuzende zuerst ein."
+          "Stecke den Stift halb ein."
         ]
       ],
       "eye": [
@@ -10315,16 +10408,16 @@
       ],
       "text": [
         [
-          "Push the cross end in first."
+          "Push the pin in halfway."
         ],
         [
-          "Skyv kryssenden inn først."
+          "Skyv stiften halvveis inn."
         ],
         [
-          "Вставьте крестообразный конец первым."
+          "Вставьте штифт наполовину."
         ],
         [
-          "Stecke das Kreuzende zuerst ein."
+          "Stecke den Stift halb ein."
         ]
       ],
       "eye": [
@@ -10408,7 +10501,7 @@
           "С каждой стороны установите чёрную балку с тремя отверстиями."
         ],
         [
-          "Stecke auf jede Seite einen schwarzen 3er-Balken."
+          "Stecke auf jede Seite einen schwarzen 3er-Träger."
         ]
       ],
       "eye": [
@@ -11906,7 +11999,7 @@
           "Вставьте балку в вилку мотора. Совместите два отверстия."
         ],
         [
-          "Schiebe den Balken in die Motorgabel. Richte ihn an beiden Löchern aus."
+          "Schiebe den Träger in die Motorgabel. Richte ihn an beiden Löchern aus."
         ]
       ],
       "eye": [
@@ -12026,7 +12119,7 @@
           "Вставьте балку в вилку мотора. Совместите два отверстия."
         ],
         [
-          "Schiebe den Balken in die Motorgabel. Richte ihn an beiden Löchern aus."
+          "Schiebe den Träger in die Motorgabel. Richte ihn an beiden Löchern aus."
         ]
       ],
       "eye": [
@@ -12258,7 +12351,7 @@
           "Вставьте ось через вилку и чёрную балку. Оба конца должны быть заподлицо с боковыми гранями."
         ],
         [
-          "Schiebe die Achse durch die Gabel und den schwarzen Balken. Beide Enden sollen bündig sein."
+          "Schiebe die Achse durch die Gabel und den schwarzen Träger. Beide Enden sollen bündig sein."
         ]
       ],
       "eye": [
@@ -12365,7 +12458,7 @@
           "Вставьте ось через вилку и чёрную балку. Оба конца должны быть заподлицо с боковыми гранями."
         ],
         [
-          "Schiebe die Achse durch die Gabel und den schwarzen Balken. Beide Enden sollen bündig sein."
+          "Schiebe die Achse durch die Gabel und den schwarzen Träger. Beide Enden sollen bündig sein."
         ]
       ],
       "eye": [
@@ -12710,7 +12803,7 @@
           "Koble bare til motoren. La den andre enden være løs."
         ],
         [
-          "35 cm · Левая передняя нога → A",
+          "35 см · Левая передняя нога → A",
           "Подключите только мотор. Оставьте второй конец свободным."
         ],
         [
@@ -12882,7 +12975,7 @@
           "Koble bare til motoren. La den andre enden være løs."
         ],
         [
-          "35 cm · Правая передняя нога → D",
+          "35 см · Правая передняя нога → D",
           "Подключите только мотор. Оставьте второй конец свободным."
         ],
         [
@@ -13157,24 +13250,20 @@
       "refs": [],
       "text": [
         [
-          "Hold A and D out to the sides and B up (wires hidden).",
-          "Lower the head frame onto the legs, four black pins per motor.",
-          "Lower the EV3 behind it, both blue pins into the grey frame beside the motors."
+          "Thread A and D up between the white panels and the grey frame. Hold B up (leads hidden).",
+          "Lower the head frame onto the legs, four black pins per motor."
         ],
         [
-          "Hold A og D ut til sidene og B opp (ledningene er skjult).",
-          "Senk hoderammen ned på beina, fire svarte pinner per motor.",
-          "Senk EV3 bak hodet med begge blå pinnene i den grå rammen ved motorene."
+          "Træ A og D opp mellom de hvite panelene og den grå rammen. Hold B oppe (kablene er skjult).",
+          "Senk hoderammen ned på beina, fire svarte stifter per motor."
         ],
         [
-          "Отведите A и D в стороны, а B вверх (провода скрыты).",
-          "Опустите раму головы на ноги, по четыре чёрных штифта на мотор.",
-          "Опустите EV3 за головой, вставив оба синих штифта в серую раму рядом с моторами."
+          "Проведите A и D вверх между белыми панелями и серой рамой. B держите сверху (кабели скрыты).",
+          "Опустите раму головы на ноги, по четыре чёрных штифта на мотор."
         ],
         [
-          "Halte A und D seitlich weg und B nach oben (Kabel ausgeblendet).",
-          "Senke den Kopfrahmen auf die Beine, vier schwarze Stifte je Motor.",
-          "Senke den EV3 dahinter ab, beide blauen Stifte in den grauen Rahmen neben den Motoren."
+          "Führe A und D zwischen den weißen Verkleidungen und dem grauen Rahmen nach oben. Halte B hoch (Kabel ausgeblendet).",
+          "Senke den Kopfrahmen auf die Beine, vier schwarze Stifte je Motor."
         ]
       ],
       "eye": [
@@ -13276,6 +13365,34 @@
       "sourceStep": 63,
       "away": [
         1,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
         229
       ],
       "pull": [
@@ -13379,6 +13496,39 @@
       ]
     },
     {
+      "id": "join-ev3",
+      "refs": [],
+      "text": [
+        [
+          "Lower the EV3 behind the head, both blue pins into the grey frame beside the motors (leads hidden).",
+          "Its back end rests on the two L beams."
+        ],
+        [
+          "Senk EV3 bak hodet, med begge blå stiftene i den grå rammen ved motorene (kablene er skjult).",
+          "Bakenden hviler på de to L-bjelkene."
+        ],
+        [
+          "Опустите EV3 за головой и вставьте оба синих штифта в серую раму рядом с моторами (кабели скрыты).",
+          "Задний край EV3 ложится на две Г-балки."
+        ],
+        [
+          "Senke den EV3 hinter dem Kopf ab, beide blauen Stifte in den grauen Rahmen neben den Motoren (Kabel ausgeblendet).",
+          "Hinten liegt der EV3 auf den beiden L-Trägern auf."
+        ]
+      ],
+      "eye": [
+        1,
+        -0.29,
+        0.37
+      ],
+      "page": 94,
+      "sourceStep": 63,
+      "away": [
+        1,
+        229
+      ]
+    },
+    {
       "id": "plug-a",
       "refs": [],
       "text": [
@@ -13478,19 +13628,19 @@
       "text": [
         [
           "Click the free plug into B.",
-          "Loop the spare 13 cm high at the side, clear of the buttons and gears."
+          "Let the lead stand in a high loop at the side, clear of the buttons and gears."
         ],
         [
           "Klikk den løse pluggen inn i B.",
-          "Legg de siste 13 cm i en høy løkke på siden, unna knappene og tannhjulene."
+          "La kabelen stå i en høy løkke på siden, unna knappene og tannhjulene."
         ],
         [
           "Вставьте свободный штекер в B до щелчка.",
-          "Сверните лишние 13 см в петлю сбоку вверху, подальше от кнопок и шестерён."
+          "Пусть кабель стоит высокой петлёй сбоку, подальше от кнопок и шестерён."
         ],
         [
           "Stecke den freien Stecker in B, bis er einrastet.",
-          "Lege die übrigen 13 cm als hohe Schlaufe zur Seite, fern von Tasten und Zahnrädern."
+          "Lass das Kabel als hohe Schlaufe an der Seite stehen, fern von Tasten und Zahnrädern."
         ]
       ],
       "eye": [
@@ -13537,7 +13687,7 @@
           "25 cm · Trykksensor → 1"
         ],
         [
-          "25 cm · Датчик касания → 1"
+          "25 см · Датчик касания → 1"
         ],
         [
           "25 cm · Berührungssensor → 1"
@@ -13629,7 +13779,7 @@
         [
           "25 cm · IR-sensor → 4",
           "Koble til sensoren først.",
-          "Før ledningen utenfor rammen til port 4."
+          "Før kabelen utenfor rammen til port 4."
         ],
         [
           "25 см · ИК-датчик → 4",
@@ -13686,20 +13836,20 @@
       "refs": [],
       "text": [
         [
-          "Press the catch at port 4 and unplug the lead.",
-          "Release the sensor end the same way."
+          "Press the catch at port 4 and unplug the lead there.",
+          "The sensor end stays in."
         ],
         [
-          "Trykk inn låsen ved port 4 og trekk ut pluggen.",
-          "Løsne pluggen ved sensoren på samme måte."
+          "Trykk inn låsen ved port 4 og trekk ut pluggen der.",
+          "Enden i sensoren blir sittende."
         ],
         [
           "Нажмите на защёлку у порта 4 и выньте штекер.",
-          "Так же отсоедините штекер от датчика."
+          "Второй конец остаётся в датчике."
         ],
         [
           "Drücke die Rastnase an Anschluss 4 und ziehe den Stecker ab.",
-          "Löse den Stecker am Sensor genauso."
+          "Das Ende im Sensor bleibt stecken."
         ]
       ],
       "eye": [
@@ -13708,23 +13858,6 @@
         -0.27
       ],
       "off": [
-        [
-          [
-            232
-          ],
-          [
-            0,
-            0,
-            0
-          ],
-          [
-            [
-              120.0,
-              -190.4,
-              -22.8
-            ]
-          ]
-        ],
         [
           [
             233
@@ -13772,16 +13905,20 @@
       "refs": [],
       "text": [
         [
-          "Press the catches. Remove both ends of cable 1."
+          "Unplug 1 at the EV3 only. Lay the lead aside.",
+          "From here on, leads already unplugged are hidden."
         ],
         [
-          "Trykk inn låsene. Ta ut begge ender av kabel 1."
+          "Trekk ut 1 bare på EV3. Legg kabelen til side.",
+          "Fra nå av er kabler som alt er løse, skjult."
         ],
         [
-          "Прижмите защёлки. Отсоедините оба конца кабеля 1."
+          "Выньте штекер 1 только из EV3. Отведите кабель в сторону.",
+          "Уже отключённые кабели на рисунках дальше скрыты."
         ],
         [
-          "Drücke die Rastnasen. Löse beide Enden von Kabel 1."
+          "Ziehe 1 nur am EV3 ab. Lege das Kabel zur Seite.",
+          "Schon gelöste Kabel sind ab hier ausgeblendet."
         ]
       ],
       "eye": [
@@ -13790,23 +13927,6 @@
         -0.6
       ],
       "off": [
-        [
-          [
-            230
-          ],
-          [
-            0.0,
-            -0.7827,
-            43.993
-          ],
-          [
-            [
-              120.013,
-              -451.941,
-              -419.615
-            ]
-          ]
-        ],
         [
           [
             231
@@ -13819,7 +13939,7 @@
           [
             [
               62.998,
-              -372.004,
+              -404.004,
               -119.996
             ]
           ]
@@ -13829,7 +13949,7 @@
         "A",
         "D",
         "B",
-        "1-free"
+        "1-brick"
       ],
       "fixedRoutes": [
         "A",
@@ -13883,7 +14003,7 @@
           [
             [
               90.998,
-              -372.004,
+              -404.004,
               140.004
             ]
           ]
@@ -13950,7 +14070,7 @@
           [
             [
               146.998,
-              -372.004,
+              -404.004,
               140.004
             ]
           ]
@@ -14010,7 +14130,7 @@
           [
             [
               62.998,
-              -372.004,
+              -404.004,
               140.004
             ]
           ]
@@ -14033,114 +14153,24 @@
       "optional": 1
     },
     {
-      "id": "free-left",
-      "refs": [],
-      "text": [
-        [
-          "Support the EV3. Pull the side panel straight off."
-        ],
-        [
-          "Støtt EV3. Trekk sideplaten rett av."
-        ],
-        [
-          "Придерживайте EV3. Снимите боковую панель."
-        ],
-        [
-          "Stütze den EV3. Ziehe die Seitenplatte gerade ab."
-        ]
-      ],
-      "eye": [
-        -0.8636363636363636,
-        -0.77,
-        0.39
-      ],
-      "off": [
-        [
-          [
-            123,
-            124,
-            125,
-            126,
-            127,
-            128,
-            129,
-            130,
-            131
-          ],
-          [
-            -95,
-            0,
-            0
-          ]
-        ]
-      ],
-      "away": [
-        1
-      ],
-      "optional": 1
-    },
-    {
-      "id": "free-right",
-      "refs": [],
-      "text": [
-        [
-          "Support the EV3. Pull the side panel straight off."
-        ],
-        [
-          "Støtt EV3. Trekk sideplaten rett av."
-        ],
-        [
-          "Придерживайте EV3. Снимите боковую панель."
-        ],
-        [
-          "Stütze den EV3. Ziehe die Seitenplatte gerade ab."
-        ]
-      ],
-      "eye": [
-        0.8636363636363636,
-        -0.77,
-        0.39
-      ],
-      "off": [
-        [
-          [
-            122,
-            132,
-            133,
-            134,
-            135,
-            136,
-            137,
-            138,
-            139
-          ],
-          [
-            95,
-            0,
-            0
-          ]
-        ]
-      ],
-      "away": [
-        1
-      ],
-      "optional": 1
-    },
-    {
       "id": "lift-brick",
       "refs": [],
       "text": [
         [
-          "Lift the EV3 straight off the pins."
+          "Hold the two black beams under the EV3 down.",
+          "Lift the EV3 with its side panels straight off (leads hidden)."
         ],
         [
-          "Løft EV3 rett opp fra stiftene."
+          "Hold nede de to svarte bjelkene under EV3.",
+          "Løft EV3 med sidepanelene rett opp (kablene er skjult)."
         ],
         [
-          "Снимите EV3 со штифтов движением вверх."
+          "Прижмите вниз две чёрные балки под EV3.",
+          "Снимите EV3 вместе с боковыми панелями движением вверх (кабели скрыты)."
         ],
         [
-          "Hebe den EV3 gerade von den Stiften ab."
+          "Halte die zwei schwarzen Träger unter dem EV3 unten fest.",
+          "Hebe den EV3 mit den Seitenverkleidungen gerade ab (Kabel ausgeblendet)."
         ]
       ],
       "eye": [
@@ -14151,13 +14181,32 @@
       "off": [
         [
           [
-            112
+            112,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139
           ],
           [
             0,
             -180,
             0
-          ]
+          ],
+          []
         ]
       ],
       "away": [
@@ -14165,9 +14214,57 @@
       ],
       "optional": 1,
       "second": [
-        -0.391844828931057,
-        0.374606593415912,
-        0.8403139474085363
+        0.9,
+        -0.3,
+        0.8
+      ],
+      "secondFocus": [
+        [
+          60,
+          -270,
+          -110
+        ],
+        [
+          180,
+          -270,
+          -110
+        ],
+        [
+          60,
+          -470,
+          -110
+        ],
+        [
+          180,
+          -470,
+          -110
+        ]
+      ],
+      "arrows": [
+        [
+          [
+            60,
+            -324,
+            -110
+          ],
+          [
+            60,
+            -440,
+            -110
+          ]
+        ],
+        [
+          [
+            180,
+            -324,
+            -110
+          ],
+          [
+            180,
+            -440,
+            -110
+          ]
+        ]
       ]
     },
     {
@@ -14175,16 +14272,16 @@
       "refs": [],
       "text": [
         [
-          "Squeeze both tabs. Lift off the AA lid."
+          "Squeeze both tabs. Lift off the AA lid (side panels hidden)."
         ],
         [
-          "Klem inn begge låsene. Løft av AA-lokket."
+          "Klem inn begge låsene. Løft av AA-lokket (sidepanelene er skjult)."
         ],
         [
-          "Сожмите обе защёлки. Снимите крышку отсека AA."
+          "Сожмите обе защёлки. Снимите крышку отсека AA (боковые панели скрыты)."
         ],
         [
-          "Drücke beide Laschen zusammen. Hebe den Batteriedeckel ab."
+          "Drücke beide Laschen zusammen. Hebe den Batteriedeckel ab (Seitenverkleidungen ausgeblendet)."
         ]
       ],
       "eye": [

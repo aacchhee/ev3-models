@@ -97,7 +97,8 @@ def main():
         b.look(ROOT / "ldraw/used-parts.zip", jobs, steps, {}, out)
         return
     if a.visibility:
-        jobs = [b.pulled(library, j, steps[j[0]-1]) for j in jobs]
+        # alignment.py draws and aims these steps itself.
+        jobs = [b.pulled(library, j, steps[j[0]-1]) for j in jobs if steps[j[0]-1]["id"] not in alignment.VIEWS]
         return lesson.visibility(library, jobs, steps)
     if a.check or a.render or a.package:
         data = dict(plan["reader"], steps=[])
@@ -158,12 +159,11 @@ def main():
         rows = lesson.routed([parts[k-1] for k in cover["refs"]], cover.get("routes", []))
         b.render([[str(image), cover["eye"], rows, 0, False, [], False, [], None, 1200]], src)
         webp(image, "cover")
-    special = {195, 200, 201}
     for n, filename, *_ in jobs:
-        if n in special:
-            alignment.draw(n, parts, b.render, src, out / filename, lesson.routed)
+        if steps[n-1]["id"] in alignment.VIEWS:
+            alignment.draw(steps[n-1]["id"], parts, b.render, src, out / filename, lesson.routed)
             webp(out / filename, n)
-    jobs = [job for job in jobs if job[0] not in special]
+    jobs = [job for job in jobs if steps[job[0]-1]["id"] not in alignment.VIEWS]
     for j in range(0, len(jobs), 8):
         batch = [b.pulled(library, item, steps[item[0]-1]) for item in jobs[j:j+8]]
         b.draw(batch, steps, parts, {}, {}, library, out, src, routes)

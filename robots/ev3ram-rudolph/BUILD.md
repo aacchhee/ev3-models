@@ -2,13 +2,13 @@
 
 [EV3 Robots and More](https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-rudolpf-the-rendeer/) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) · [LDraw](../../ldraw/AUTHORS.md)
 
-© 2014–2020 EV3 Robots and More. Brick Studio redrew and reordered the steps, lowered the rear uprights one hole, reversed four blue pins and used longer leads on A, D and B. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).
+© 2014–2020 EV3 Robots and More. Brick Studio redrew and reordered the steps, lowered the rear uprights one hole, put two L beams under the back of the EV3, reversed four blue pins and used longer leads on A, D and B. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).
 
-© 2014–2020 EV3 Robots and More. Brick Studio tegnet trinnene på nytt, endret rekkefølgen, senket bakstolpene ett hull, snudde fire blå pinner og brukte lengre kabler på A, D og B. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).
+© 2014–2020 EV3 Robots and More. Brick Studio tegnet trinnene på nytt, endret rekkefølgen, senket bakstolpene ett hull, satte to L-bjelker under bakenden av EV3, snudde fire blå stifter og brukte lengre kabler på A, D og B. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).
 
-© 2014–2020 EV3 Robots and More. Brick Studio заново нарисовала шаги и изменила их порядок, опустила задние стойки на одно отверстие, развернула четыре синих штифта и удлинила кабели A, D и B. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).
+© 2014–2020 EV3 Robots and More. Brick Studio заново нарисовала шаги и изменила их порядок, опустила задние стойки на одно отверстие, поставила две Г-балки под задний край EV3, развернула четыре синих штифта и удлинила кабели A, D и B. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).
 
-© 2014–2020 EV3 Robots and More. Brick Studio zeichnete die Schritte neu, änderte die Reihenfolge, setzte die hinteren Stützen ein Loch tiefer, drehte vier blaue Stifte um und verwendete längere Kabel an A, D und B. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).
+© 2014–2020 EV3 Robots and More. Brick Studio zeichnete die Schritte neu, änderte die Reihenfolge, setzte die hinteren Stützen ein Loch tiefer und zwei L-Träger unter das hintere Ende des EV3, drehte vier blaue Stifte um und verwendete längere Kabel an A, D und B. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).
 
 Keep clear of the antlers. Press the centre button to tilt the head from side to side.
 
@@ -18,7 +18,7 @@ Hold avstand til geviret. Trykk på midtknappen for å vippe hodet fra side til 
 
 Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer Seite zur anderen neigt.
 
-### 1 / 212
+### 1 / 211
 
 ![1](guide/1.webp)
 
@@ -36,9 +36,9 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 **DE**
 
-1. Lege zwei AAA-Batterien in die Fernsteuerung ein und lege sie beiseite.
+1. Lege zwei AAA-Batterien in die Fernbedienung ein und lege sie beiseite.
 
-### 2 / 212
+### 2 / 211
 
 ![2](guide/2.webp)
 
@@ -58,7 +58,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Träger 11L
 
-### 3 / 212
+### 3 / 211
 
 ![3](guide/3.webp)
 
@@ -78,7 +78,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke den Stift halb ein.
 
-### 4 / 212
+### 4 / 211
 
 ![4](guide/4.webp)
 
@@ -98,7 +98,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke beide Stifte halb ein.
 
-### 5 / 212
+### 5 / 211
 
 ![5](guide/5.webp)
 
@@ -118,7 +118,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke den Stift halb ein.
 
-### 6 / 212
+### 6 / 211
 
 ![6](guide/6.webp)
 
@@ -138,7 +138,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke das kurze Ende zuerst ein.
 
-### 7 / 212
+### 7 / 211
 
 ![7](guide/7.webp)
 
@@ -158,7 +158,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Träger 3L
 
-### 8 / 212
+### 8 / 211
 
 ![8](guide/8.webp)
 
@@ -178,7 +178,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke beide Stifte halb ein.
 
-### 9 / 212
+### 9 / 211
 
 ![9](guide/9.webp)
 
@@ -198,7 +198,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke den Stift halb ein.
 
-### 10 / 212
+### 10 / 211
 
 ![10](guide/10.webp)
 
@@ -218,7 +218,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke das kurze Ende zuerst ein.
 
-### 11 / 212
+### 11 / 211
 
 ![11](guide/11.webp)
 
@@ -238,7 +238,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Träger 3L
 
-### 12 / 212
+### 12 / 211
 
 ![12](guide/12.webp)
 
@@ -258,7 +258,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke den Stift halb ein.
 
-### 13 / 212
+### 13 / 211
 
 ![13](guide/13.webp)
 
@@ -278,7 +278,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Träger 9L
 
-### 14 / 212
+### 14 / 211
 
 ![14](guide/14.webp)
 
@@ -298,7 +298,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke beide Stifte halb ein.
 
-### 15 / 212
+### 15 / 211
 
 ![15](guide/15.webp)
 
@@ -318,7 +318,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Träger 11L
 
-### 16 / 212
+### 16 / 211
 
 ![16](guide/16.webp)
 
@@ -338,7 +338,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke beide Stifte halb ein.
 
-### 17 / 212
+### 17 / 211
 
 ![17](guide/17.webp)
 
@@ -358,7 +358,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke den Stift halb ein.
 
-### 18 / 212
+### 18 / 211
 
 ![18](guide/18.webp)
 
@@ -378,7 +378,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke den Stift halb ein.
 
-### 19 / 212
+### 19 / 211
 
 ![19](guide/19.webp)
 
@@ -398,7 +398,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Träger 7L
 
-### 20 / 212
+### 20 / 211
 
 ![20](guide/20.webp)
 
@@ -418,7 +418,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke das lange Ende zuerst ein.
 
-### 21 / 212
+### 21 / 211
 
 ![21](guide/21.webp)
 
@@ -438,7 +438,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke das lange Ende zuerst ein.
 
-### 22 / 212
+### 22 / 211
 
 ![22](guide/22.webp)
 
@@ -458,7 +458,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke beide Stifte halb ein.
 
-### 23 / 212
+### 23 / 211
 
 ![23](guide/23.webp)
 
@@ -478,7 +478,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Langer Stift mit Loch
 
-### 24 / 212
+### 24 / 211
 
 ![24](guide/24.webp)
 
@@ -498,7 +498,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Langer Stift mit Loch
 
-### 25 / 212
+### 25 / 211
 
 ![25](guide/25.webp)
 
@@ -518,7 +518,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke das kurze Ende zuerst ein.
 
-### 26 / 212
+### 26 / 211
 
 ![26](guide/26.webp)
 
@@ -538,7 +538,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Träger 5L
 
-### 27 / 212
+### 27 / 211
 
 ![27](guide/27.webp)
 
@@ -558,7 +558,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stelle beide Schienen nebeneinander. Die weißen Verkleidungen halten sie zusammen.
 
-### 28 / 212
+### 28 / 211
 
 ![28](guide/28.webp)
 
@@ -578,7 +578,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Träger 5L
 
-### 29 / 212
+### 29 / 211
 
 ![29](guide/29.webp)
 
@@ -598,7 +598,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke beide Stifte halb ein.
 
-### 30 / 212
+### 30 / 211
 
 ![30](guide/30.webp)
 
@@ -618,7 +618,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Verkleidung 6
 
-### 31 / 212
+### 31 / 211
 
 ![31](guide/31.webp)
 
@@ -638,7 +638,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Verbinde die Baugruppen an den markierten Löchern.
 
-### 32 / 212
+### 32 / 211
 
 ![32](guide/32.webp)
 
@@ -658,7 +658,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Träger 5L
 
-### 33 / 212
+### 33 / 211
 
 ![33](guide/33.webp)
 
@@ -678,7 +678,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke beide Stifte halb ein.
 
-### 34 / 212
+### 34 / 211
 
 ![34](guide/34.webp)
 
@@ -698,7 +698,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Verkleidung 5
 
-### 35 / 212
+### 35 / 211
 
 ![35](guide/35.webp)
 
@@ -708,7 +708,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 **NB**
 
-1. Sett denne siden på blå og grå pinne i motsatt ende av tverrbjelkene.
+1. Sett denne siden på den blå og den grå stiften i motsatt ende av tverrbjelkene.
 
 **RU**
 
@@ -716,9 +716,9 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 **DE**
 
-1. Stecke diese Seite am anderen Ende der Querbalken auf den blauen und den grauen Stift.
+1. Stecke diese Seite am anderen Ende der Querträger auf den blauen und den grauen Stift.
 
-### 36 / 212
+### 36 / 211
 
 ![36](guide/36.webp)
 
@@ -738,7 +738,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Rahmen 5 × 7
 
-### 37 / 212
+### 37 / 211
 
 ![37](guide/37.webp)
 
@@ -749,7 +749,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 **NB**
 
-1. Skyv begge pinnene halvveis inn i kortsiden fra utsiden.
+1. Skyv begge stiftene halvveis inn i kortsiden fra utsiden.
 2. La det midterste hullet stå tomt.
 
 **RU**
@@ -762,7 +762,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 1. Drücke beide Stifte von außen halb in die kurze Seite.
 2. Lass das mittlere Loch frei.
 
-### 38 / 212
+### 38 / 211
 
 ![38](guide/38.webp)
 
@@ -782,7 +782,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Senke den Motor in den Rahmen. Richte beide Lochpaare aus.
 
-### 39 / 212
+### 39 / 211
 
 ![39](guide/39.webp)
 
@@ -802,7 +802,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Lass die rote Buchse auf der gezeigten Seite.
 
-### 40 / 212
+### 40 / 211
 
 ![40](guide/40.webp)
 
@@ -822,7 +822,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Lass die rote Buchse auf der gezeigten Seite.
 
-### 41 / 212
+### 41 / 211
 
 ![41](guide/41.webp)
 
@@ -842,7 +842,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Lass die rote Buchse auf der gezeigten Seite.
 
-### 42 / 212
+### 42 / 211
 
 ![42](guide/42.webp)
 
@@ -862,7 +862,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Träger 5L
 
-### 43 / 212
+### 43 / 211
 
 ![43](guide/43.webp)
 
@@ -882,7 +882,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke beide Stifte halb ein.
 
-### 44 / 212
+### 44 / 211
 
 ![44](guide/44.webp)
 
@@ -902,7 +902,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke beide Stifte halb ein.
 
-### 45 / 212
+### 45 / 211
 
 ![45](guide/45.webp)
 
@@ -922,7 +922,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Träger 5L
 
-### 46 / 212
+### 46 / 211
 
 ![46](guide/46.webp)
 
@@ -942,7 +942,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke beide Stifte halb ein.
 
-### 47 / 212
+### 47 / 211
 
 ![47](guide/47.webp)
 
@@ -962,7 +962,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Rahmen 5 × 7
 
-### 48 / 212
+### 48 / 211
 
 ![48](guide/48.webp)
 
@@ -982,7 +982,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Halte das Zahnrad in der Öffnung, bis die Achse sitzt.
 
-### 49 / 212
+### 49 / 211
 
 ![49](guide/49.webp)
 
@@ -1003,10 +1003,10 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 **DE**
 
-1. Schiebe die 3L-Achse durch das große Zahnrad und den schwarzen Balken in den Motor.
+1. Schiebe die 3L-Achse durch das große Zahnrad und den schwarzen Träger in den Motor.
 2. Schiebe die Noppe bis ans Zahnrad.
 
-### 50 / 212
+### 50 / 211
 
 ![50](guide/50.webp)
 
@@ -1024,17 +1024,17 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 **RU**
 
-1. Придержите первую Г-образную балку у рамы.
+1. Придержите первую Г-балку у рамы.
 2. Поддерживайте свободную голову до конца шага 60.
 3. Красная втулка закрепит голову на шаге 61.
 
 **DE**
 
-1. Halte den ersten L-Balken neben den Rahmen.
+1. Halte den ersten L-Träger neben den Rahmen.
 2. Stütze den losen Kopf bis zum Ende von Schritt 60.
 3. Die rote Buchse sichert ihn in Schritt 61.
 
-### 51 / 212
+### 51 / 211
 
 ![51](guide/51.webp)
 
@@ -1054,7 +1054,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke das kurze Ende zuerst ein.
 
-### 52 / 212
+### 52 / 211
 
 ![52](guide/52.webp)
 
@@ -1074,7 +1074,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke das kurze Ende zuerst ein.
 
-### 53 / 212
+### 53 / 211
 
 ![53](guide/53.webp)
 
@@ -1094,7 +1094,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Kreuzblock mit einem Achsloch
 
-### 54 / 212
+### 54 / 211
 
 ![54](guide/54.webp)
 
@@ -1114,7 +1114,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Berührungssensor
 
-### 55 / 212
+### 55 / 211
 
 ![55](guide/55.webp)
 
@@ -1134,7 +1134,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × L-Träger 3 × 5
 
-### 56 / 212
+### 56 / 211
 
 ![56](guide/56.webp)
 
@@ -1154,7 +1154,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Achse 3L
 
-### 57 / 212
+### 57 / 211
 
 ![57](guide/57.webp)
 
@@ -1174,27 +1174,31 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke beide Stifte halb ein.
 
-### 58 / 212
+### 58 / 211
 
 ![58](guide/58.webp)
 
 **EN**
 
-1. Slide the small gear in before the beam. Mesh it with the large gear.
+1. Set the small gear in the opening on top of the large gear, teeth meshed.
+2. Hold it there until the axle goes in at step 60.
 
 **NB**
 
-1. Sett inn det lille tannhjulet før bjelken. La det gripe inn i det store.
+1. Sett det lille tannhjulet i åpningen oppå det store, slik at tennene griper inn i hverandre.
+2. Hold det der til akselen er på plass i trinn 60.
 
 **RU**
 
-1. Вставьте малую шестерню перед балкой. Сцепите её с большой.
+1. Поставьте малую шестерню в проём сверху на большую, чтобы зубья сцепились.
+2. Придерживайте её, пока не вставите ось в шаге 60.
 
 **DE**
 
-1. Setze das kleine Zahnrad vor dem Balken ein. Es greift in das große Rad.
+1. Setze das kleine Zahnrad in der Öffnung oben auf das große, sodass die Zähne greifen.
+2. Halte es dort, bis in Schritt 60 die Achse sitzt.
 
-### 59 / 212
+### 59 / 211
 
 ![59](guide/59.webp)
 
@@ -1214,7 +1218,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Träger 5L
 
-### 60 / 212
+### 60 / 211
 
 ![60](guide/60.webp)
 
@@ -1239,10 +1243,10 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 **DE**
 
 1. Stütze den Kopf.
-2. Schiebe die 4L-Achse durch die Mitte des Balkens, das kleine Zahnrad und das rote Kreuzloch.
-3. Liegt der Anschlag am Balken an, stehen etwa 5 mm über das rote Teil hinaus.
+2. Schiebe die 4L-Achse durch die Mitte des Trägers, das kleine Zahnrad und das rote Kreuzloch.
+3. Liegt der Anschlag am Träger an, stehen etwa 5 mm über das rote Teil hinaus.
 
-### 61 / 212
+### 61 / 211
 
 ![61](guide/61.webp)
 
@@ -1266,7 +1270,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 1. Drücke die rote Buchse auf das Ende bis zum roten Verbinder.
 2. Lass den Kopf los.
 
-### 62 / 212
+### 62 / 211
 
 ![62](guide/62.webp)
 
@@ -1286,7 +1290,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke den Stift halb ein.
 
-### 63 / 212
+### 63 / 211
 
 ![63](guide/63.webp)
 
@@ -1306,7 +1310,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Kreuzblock 1 × 2
 
-### 64 / 212
+### 64 / 211
 
 ![64](guide/64.webp)
 
@@ -1326,7 +1330,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Achse 2L mit Kerben
 
-### 65 / 212
+### 65 / 211
 
 ![65](guide/65.webp)
 
@@ -1346,7 +1350,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke den Stift halb ein.
 
-### 66 / 212
+### 66 / 211
 
 ![66](guide/66.webp)
 
@@ -1366,7 +1370,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Kreuzblock 1 × 2
 
-### 67 / 212
+### 67 / 211
 
 ![67](guide/67.webp)
 
@@ -1386,7 +1390,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke das Kreuzende zuerst ein.
 
-### 68 / 212
+### 68 / 211
 
 ![68](guide/68.webp)
 
@@ -1404,9 +1408,9 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 **DE**
 
-1. Setze den ersten langen Winkelbalken auf das blaue und rote Ende. Sein langer Arm ragt über den Sensor.
+1. Setze den ersten langen Winkelträger auf das blaue und rote Ende. Sein langer Arm ragt über den Sensor.
 
-### 69 / 212
+### 69 / 211
 
 ![69](guide/69.webp)
 
@@ -1426,7 +1430,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke den Stift halb ein.
 
-### 70 / 212
+### 70 / 211
 
 ![70](guide/70.webp)
 
@@ -1446,7 +1450,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Kreuzblock 1 × 2
 
-### 71 / 212
+### 71 / 211
 
 ![71](guide/71.webp)
 
@@ -1466,7 +1470,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Achse 2L mit Kerben
 
-### 72 / 212
+### 72 / 211
 
 ![72](guide/72.webp)
 
@@ -1486,7 +1490,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke den Stift halb ein.
 
-### 73 / 212
+### 73 / 211
 
 ![73](guide/73.webp)
 
@@ -1506,7 +1510,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Kreuzblock 1 × 2
 
-### 74 / 212
+### 74 / 211
 
 ![74](guide/74.webp)
 
@@ -1526,7 +1530,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke das Kreuzende zuerst ein.
 
-### 75 / 212
+### 75 / 211
 
 ![75](guide/75.webp)
 
@@ -1540,13 +1544,13 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 **RU**
 
-1. Установите парную угловую балку. Проверьте, что длинные плечи расположены по разным сторонам датчика.
+1. Наденьте парную угловую балку на эти концы. Проверьте, что длинные плечи расположены по разные стороны датчика.
 
 **DE**
 
-1. Drücke den zweiten Winkelbalken auf die Enden. Prüfe die Lage der langen Arme beiderseits des Sensors.
+1. Drücke den zweiten Winkelträger auf die Enden. Prüfe die Lage der langen Arme beiderseits des Sensors.
 
-### 76 / 212
+### 76 / 211
 
 ![76](guide/76.webp)
 
@@ -1570,7 +1574,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 1. Halte das Zahnrad an den Knopf des Nasensensors.
 2. Die 2L-Achse sichert es in Schritt 77.
 
-### 77 / 212
+### 77 / 211
 
 ![77](guide/77.webp)
 
@@ -1594,7 +1598,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 1. Schiebe die 2L-Achse durch das Zahnrad in den Knopf.
 2. Drücke die Nase und prüfe, ob sie zurückfedert.
 
-### 78 / 212
+### 78 / 211
 
 ![78](guide/78.webp)
 
@@ -1614,7 +1618,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke das runde Ende zuerst ein.
 
-### 79 / 212
+### 79 / 211
 
 ![79](guide/79.webp)
 
@@ -1634,7 +1638,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke das beige Auge auf das Kreuzende.
 
-### 80 / 212
+### 80 / 211
 
 ![80](guide/80.webp)
 
@@ -1654,7 +1658,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke das runde Ende zuerst ein.
 
-### 81 / 212
+### 81 / 211
 
 ![81](guide/81.webp)
 
@@ -1674,7 +1678,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke das beige Auge auf das Kreuzende.
 
-### 82 / 212
+### 82 / 211
 
 ![82](guide/82.webp)
 
@@ -1694,7 +1698,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Halbbuchse
 
-### 83 / 212
+### 83 / 211
 
 ![83](guide/83.webp)
 
@@ -1714,7 +1718,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke das runde Ende zuerst ein.
 
-### 84 / 212
+### 84 / 211
 
 ![84](guide/84.webp)
 
@@ -1734,7 +1738,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke das Kreuzende zuerst ein.
 
-### 85 / 212
+### 85 / 211
 
 ![85](guide/85.webp)
 
@@ -1754,7 +1758,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Winkelträger 4 × 4
 
-### 86 / 212
+### 86 / 211
 
 ![86](guide/86.webp)
 
@@ -1774,7 +1778,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke den Stift halb ein.
 
-### 87 / 212
+### 87 / 211
 
 ![87](guide/87.webp)
 
@@ -1794,7 +1798,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Drücke den schwarzen Stift von hinten halb ein.
 
-### 88 / 212
+### 88 / 211
 
 ![88](guide/88.webp)
 
@@ -1814,7 +1818,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Drücke den schwarzen Stift von hinten halb ein.
 
-### 89 / 212
+### 89 / 211
 
 ![89](guide/89.webp)
 
@@ -1834,7 +1838,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Winkelträger 4 × 4
 
-### 90 / 212
+### 90 / 211
 
 ![90](guide/90.webp)
 
@@ -1854,7 +1858,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Winkelträger 3 × 7
 
-### 91 / 212
+### 91 / 211
 
 ![91](guide/91.webp)
 
@@ -1874,7 +1878,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Halbbuchse
 
-### 92 / 212
+### 92 / 211
 
 ![92](guide/92.webp)
 
@@ -1894,7 +1898,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke das runde Ende zuerst ein.
 
-### 93 / 212
+### 93 / 211
 
 ![93](guide/93.webp)
 
@@ -1914,7 +1918,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke das Kreuzende zuerst ein.
 
-### 94 / 212
+### 94 / 211
 
 ![94](guide/94.webp)
 
@@ -1934,7 +1938,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Winkelträger 4 × 4
 
-### 95 / 212
+### 95 / 211
 
 ![95](guide/95.webp)
 
@@ -1954,7 +1958,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Drücke den schwarzen Stift von hinten halb ein.
 
-### 96 / 212
+### 96 / 211
 
 ![96](guide/96.webp)
 
@@ -1974,7 +1978,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Drücke den schwarzen Stift von hinten halb ein.
 
-### 97 / 212
+### 97 / 211
 
 ![97](guide/97.webp)
 
@@ -1994,7 +1998,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Drücke den schwarzen Stift von hinten halb ein.
 
-### 98 / 212
+### 98 / 211
 
 ![98](guide/98.webp)
 
@@ -2014,7 +2018,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Winkelträger 4 × 4
 
-### 99 / 212
+### 99 / 211
 
 ![99](guide/99.webp)
 
@@ -2034,7 +2038,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Winkelträger 3 × 7
 
-### 100 / 212
+### 100 / 211
 
 ![100](guide/100.webp)
 
@@ -2054,7 +2058,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Verbinde die Baugruppen an den markierten Löchern.
 
-### 101 / 212
+### 101 / 211
 
 ![101](guide/101.webp)
 
@@ -2074,7 +2078,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Setze zuerst den Akku oder sechs AA-Batterien ein.
 
-### 102 / 212
+### 102 / 211
 
 ![102](guide/102.webp)
 
@@ -2094,7 +2098,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke das kurze Ende zuerst ein.
 
-### 103 / 212
+### 103 / 211
 
 ![103](guide/103.webp)
 
@@ -2114,7 +2118,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke den Stift halb ein.
 
-### 104 / 212
+### 104 / 211
 
 ![104](guide/104.webp)
 
@@ -2134,7 +2138,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke das kurze Ende zuerst ein.
 
-### 105 / 212
+### 105 / 211
 
 ![105](guide/105.webp)
 
@@ -2154,7 +2158,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke den Stift halb ein.
 
-### 106 / 212
+### 106 / 211
 
 ![106](guide/106.webp)
 
@@ -2172,9 +2176,9 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 **DE**
 
-1. Befestige zuerst den inneren 7er-Balken am EV3.
+1. Befestige zuerst den inneren 7er-Träger am EV3.
 
-### 107 / 212
+### 107 / 211
 
 ![107](guide/107.webp)
 
@@ -2194,7 +2198,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke den Stift halb ein.
 
-### 108 / 212
+### 108 / 211
 
 ![108](guide/108.webp)
 
@@ -2214,7 +2218,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Träger 7L
 
-### 109 / 212
+### 109 / 211
 
 ![109](guide/109.webp)
 
@@ -2234,7 +2238,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke das lange Ende zuerst ein.
 
-### 110 / 212
+### 110 / 211
 
 ![110](guide/110.webp)
 
@@ -2254,7 +2258,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Drücke jeden schwarzen Stift halb ein.
 
-### 111 / 212
+### 111 / 211
 
 ![111](guide/111.webp)
 
@@ -2274,7 +2278,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Drücke jeden schwarzen Stift halb ein.
 
-### 112 / 212
+### 112 / 211
 
 ![112](guide/112.webp)
 
@@ -2294,7 +2298,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Baue die beiden weißen Verkleidungen separat.
 
-### 113 / 212
+### 113 / 211
 
 ![113](guide/113.webp)
 
@@ -2314,7 +2318,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Drücke jeden schwarzen Stift halb ein.
 
-### 114 / 212
+### 114 / 211
 
 ![114](guide/114.webp)
 
@@ -2334,7 +2338,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Drücke jeden schwarzen Stift halb ein.
 
-### 115 / 212
+### 115 / 211
 
 ![115](guide/115.webp)
 
@@ -2354,7 +2358,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Verkleidung 3
 
-### 116 / 212
+### 116 / 211
 
 ![116](guide/116.webp)
 
@@ -2374,7 +2378,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Drücke das Paar auf alle vier Stifte des EV3.
 
-### 117 / 212
+### 117 / 211
 
 ![117](guide/117.webp)
 
@@ -2394,7 +2398,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Drücke jeden schwarzen Stift halb ein.
 
-### 118 / 212
+### 118 / 211
 
 ![118](guide/118.webp)
 
@@ -2414,7 +2418,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Drücke jeden schwarzen Stift halb ein.
 
-### 119 / 212
+### 119 / 211
 
 ![119](guide/119.webp)
 
@@ -2434,7 +2438,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Baue die beiden weißen Verkleidungen separat.
 
-### 120 / 212
+### 120 / 211
 
 ![120](guide/120.webp)
 
@@ -2454,7 +2458,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Drücke jeden schwarzen Stift halb ein.
 
-### 121 / 212
+### 121 / 211
 
 ![121](guide/121.webp)
 
@@ -2474,7 +2478,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Verkleidung 3
 
-### 122 / 212
+### 122 / 211
 
 ![122](guide/122.webp)
 
@@ -2494,7 +2498,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Drücke das Paar auf alle vier Stifte des EV3.
 
-### 123 / 212
+### 123 / 211
 
 ![123](guide/123.webp)
 
@@ -2514,7 +2518,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Lass den EV3 getrennt, bis du den Kopfmotor angeschlossen hast.
 
-### 124 / 212
+### 124 / 211
 
 ![124](guide/124.webp)
 
@@ -2534,7 +2538,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Träger 3L
 
-### 125 / 212
+### 125 / 211
 
 ![125](guide/125.webp)
 
@@ -2554,7 +2558,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke das lange Ende zuerst ein.
 
-### 126 / 212
+### 126 / 211
 
 ![126](guide/126.webp)
 
@@ -2574,7 +2578,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × T-Träger 3 × 3
 
-### 127 / 212
+### 127 / 211
 
 ![127](guide/127.webp)
 
@@ -2594,7 +2598,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × T-Träger 3 × 3
 
-### 128 / 212
+### 128 / 211
 
 ![128](guide/128.webp)
 
@@ -2614,7 +2618,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Träger 3L
 
-### 129 / 212
+### 129 / 211
 
 ![129](guide/129.webp)
 
@@ -2634,7 +2638,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke das lange Ende zuerst ein.
 
-### 130 / 212
+### 130 / 211
 
 ![130](guide/130.webp)
 
@@ -2654,7 +2658,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke den Stift halb ein.
 
-### 131 / 212
+### 131 / 211
 
 ![131](guide/131.webp)
 
@@ -2674,7 +2678,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Träger 3L
 
-### 132 / 212
+### 132 / 211
 
 ![132](guide/132.webp)
 
@@ -2694,7 +2698,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke das lange Ende zuerst ein.
 
-### 133 / 212
+### 133 / 211
 
 ![133](guide/133.webp)
 
@@ -2714,7 +2718,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke den Stift halb ein.
 
-### 134 / 212
+### 134 / 211
 
 ![134](guide/134.webp)
 
@@ -2732,9 +2736,9 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 **DE**
 
-1. Halte den Infrarotsensor bei den nächsten Schritten zwischen die langen Balken.
+1. Halte den Infrarotsensor bei den nächsten Schritten zwischen die langen Träger.
 
-### 135 / 212
+### 135 / 211
 
 ![135](guide/135.webp)
 
@@ -2754,7 +2758,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke das lange Ende zuerst ein.
 
-### 136 / 212
+### 136 / 211
 
 ![136](guide/136.webp)
 
@@ -2774,7 +2778,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Träger 11L
 
-### 137 / 212
+### 137 / 211
 
 ![137](guide/137.webp)
 
@@ -2794,7 +2798,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Träger 11L
 
-### 138 / 212
+### 138 / 211
 
 ![138](guide/138.webp)
 
@@ -2814,7 +2818,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Achse 3L
 
-### 139 / 212
+### 139 / 211
 
 ![139](guide/139.webp)
 
@@ -2834,7 +2838,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke beide Stifte halb ein.
 
-### 140 / 212
+### 140 / 211
 
 ![140](guide/140.webp)
 
@@ -2854,7 +2858,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Rahmen 5 × 11
 
-### 141 / 212
+### 141 / 211
 
 ![141](guide/141.webp)
 
@@ -2874,7 +2878,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke das lange Ende zuerst ein.
 
-### 142 / 212
+### 142 / 211
 
 ![142](guide/142.webp)
 
@@ -2894,7 +2898,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke beide Stifte halb ein.
 
-### 143 / 212
+### 143 / 211
 
 ![143](guide/143.webp)
 
@@ -2914,7 +2918,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke beide Stifte halb ein.
 
-### 144 / 212
+### 144 / 211
 
 ![144](guide/144.webp)
 
@@ -2934,7 +2938,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke beide Stifte halb ein.
 
-### 145 / 212
+### 145 / 211
 
 ![145](guide/145.webp)
 
@@ -2954,7 +2958,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke beide Stifte halb ein.
 
-### 146 / 212
+### 146 / 211
 
 ![146](guide/146.webp)
 
@@ -2974,7 +2978,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Lege die Strebe in den Rahmen. Halte sie fest, bis der Stift sitzt.
 
-### 147 / 212
+### 147 / 211
 
 ![147](guide/147.webp)
 
@@ -2994,7 +2998,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Lege die Strebe in den Rahmen. Halte sie fest, bis der Stift sitzt.
 
-### 148 / 212
+### 148 / 211
 
 ![148](guide/148.webp)
 
@@ -3014,7 +3018,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke das lange Ende zuerst ein.
 
-### 149 / 212
+### 149 / 211
 
 ![149](guide/149.webp)
 
@@ -3034,7 +3038,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke das lange Ende zuerst ein.
 
-### 150 / 212
+### 150 / 211
 
 ![150](guide/150.webp)
 
@@ -3054,7 +3058,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke das kurze Ende zuerst ein.
 
-### 151 / 212
+### 151 / 211
 
 ![151](guide/151.webp)
 
@@ -3074,7 +3078,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke das kurze Ende zuerst ein.
 
-### 152 / 212
+### 152 / 211
 
 ![152](guide/152.webp)
 
@@ -3092,9 +3096,9 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 **DE**
 
-1. Setze den 13er-Balken für den Akku um ein Loch tiefer.
+1. Setze den 13er-Träger für den Akku um ein Loch tiefer.
 
-### 153 / 212
+### 153 / 211
 
 ![153](guide/153.webp)
 
@@ -3112,9 +3116,9 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 **DE**
 
-1. Setze den 13er-Balken für den Akku um ein Loch tiefer.
+1. Setze den 13er-Träger für den Akku um ein Loch tiefer.
 
-### 154 / 212
+### 154 / 211
 
 ![154](guide/154.webp)
 
@@ -3134,7 +3138,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke das kurze Ende zuerst ein.
 
-### 155 / 212
+### 155 / 211
 
 ![155](guide/155.webp)
 
@@ -3154,7 +3158,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke das kurze Ende zuerst ein.
 
-### 156 / 212
+### 156 / 211
 
 ![156](guide/156.webp)
 
@@ -3174,7 +3178,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke das kurze Ende zuerst ein.
 
-### 157 / 212
+### 157 / 211
 
 ![157](guide/157.webp)
 
@@ -3194,7 +3198,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × T-Träger 3 × 3
 
-### 158 / 212
+### 158 / 211
 
 ![158](guide/158.webp)
 
@@ -3214,7 +3218,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Drücke jeden schwarzen Stift halb ein.
 
-### 159 / 212
+### 159 / 211
 
 ![159](guide/159.webp)
 
@@ -3234,7 +3238,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Träger 3L
 
-### 160 / 212
+### 160 / 211
 
 ![160](guide/160.webp)
 
@@ -3254,7 +3258,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × T-Träger 3 × 3
 
-### 161 / 212
+### 161 / 211
 
 ![161](guide/161.webp)
 
@@ -3274,7 +3278,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Drücke jeden schwarzen Stift halb ein.
 
-### 162 / 212
+### 162 / 211
 
 ![162](guide/162.webp)
 
@@ -3294,7 +3298,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Träger 3L
 
-### 163 / 212
+### 163 / 211
 
 ![163](guide/163.webp)
 
@@ -3314,7 +3318,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Träger 7L
 
-### 164 / 212
+### 164 / 211
 
 ![164](guide/164.webp)
 
@@ -3334,107 +3338,119 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Träger 7L
 
-### 165 / 212
+### 165 / 211
 
 ![165](guide/165.webp)
 
 **EN**
 
-1. Hold the thin beam inside the leg. Line up the round hole.
+1. Hold the L beam inside the leg, short arm up. Line up the hole beside the corner with the leg’s second hole from the top.
+2. Step 167 holds it.
 
 **NB**
 
-1. Hold den tynne bjelken på innsiden av beinet. Rett inn det runde hullet.
+1. Hold L-bjelken på innsiden av beinet, med den korte armen opp. Rett hullet ved siden av hjørnet inn mot det andre hullet ovenfra i beinet.
+2. Trinn 167 holder den på plass.
 
 **RU**
 
-1. Держите тонкую балку с внутренней стороны ноги. Совместите круглое отверстие.
+1. Держите Г-балку с внутренней стороны ноги коротким плечом вверх. Совместите отверстие рядом с углом со вторым сверху отверстием ноги.
+2. Её закрепит шаг 167.
 
 **DE**
 
-1. Halte den dünnen Balken innen ans Bein. Richte das runde Loch aus.
+1. Halte den L-Träger innen ans Bein, den kurzen Arm nach oben. Richte das Loch neben der Ecke am zweiten Loch von oben im Bein aus.
+2. Schritt 167 hält ihn.
 
-### 166 / 212
+### 166 / 211
 
 ![166](guide/166.webp)
 
 **EN**
 
-1. Hold the thin beam inside the leg. Line up the round hole.
+1. Hold the L beam inside the leg, short arm up. Line up the hole beside the corner with the leg’s second hole from the top.
+2. Step 167 holds it.
 
 **NB**
 
-1. Hold den tynne bjelken på innsiden av beinet. Rett inn det runde hullet.
+1. Hold L-bjelken på innsiden av beinet, med den korte armen opp. Rett hullet ved siden av hjørnet inn mot det andre hullet ovenfra i beinet.
+2. Trinn 167 holder den på plass.
 
 **RU**
 
-1. Держите тонкую балку с внутренней стороны ноги. Совместите круглое отверстие.
+1. Держите Г-балку с внутренней стороны ноги коротким плечом вверх. Совместите отверстие рядом с углом со вторым сверху отверстием ноги.
+2. Её закрепит шаг 167.
 
 **DE**
 
-1. Halte den dünnen Balken innen ans Bein. Richte das runde Loch aus.
+1. Halte den L-Träger innen ans Bein, den kurzen Arm nach oben. Richte das Loch neben der Ecke am zweiten Loch von oben im Bein aus.
+2. Schritt 167 hält ihn.
 
-### 167 / 212
+### 167 / 211
 
 ![167](guide/167.webp)
 
 **EN**
 
 1. Push the long end in first.
+2. The L beams still turn. Steps 173 and 174 lock them.
 
 **NB**
 
 1. Skyv den lange enden inn først.
+2. L-bjelkene kan fortsatt svinge. Trinn 173 og 174 låser dem.
 
 **RU**
 
 1. Вставьте длинный конец первым.
+2. Г-балки ещё поворачиваются. Их закрепят шаги 173 и 174.
 
 **DE**
 
 1. Stecke das lange Ende zuerst ein.
+2. Die L-Träger drehen sich noch. Schritt 173 und 174 sichern sie.
 
-### 168 / 212
+### 168 / 211
 
 ![168](guide/168.webp)
 
 **EN**
 
-1. Push the cross end in first.
+1. Push the pin in halfway.
 
 **NB**
 
-1. Skyv kryssenden inn først.
+1. Skyv stiften halvveis inn.
 
 **RU**
 
-1. Вставьте крестообразный конец первым.
+1. Вставьте штифт наполовину.
 
 **DE**
 
-1. Stecke das Kreuzende zuerst ein.
+1. Stecke den Stift halb ein.
 
-### 169 / 212
+### 169 / 211
 
 ![169](guide/169.webp)
 
 **EN**
 
-1. Push the cross end in first.
+1. Push the pin in halfway.
 
 **NB**
 
-1. Skyv kryssenden inn først.
+1. Skyv stiften halvveis inn.
 
 **RU**
 
-1. Вставьте крестообразный конец первым.
+1. Вставьте штифт наполовину.
 
 **DE**
 
-1. Stecke das Kreuzende zuerst ein.
+1. Stecke den Stift halb ein.
 
-### 170 / 212
+### 170 / 211
 
 ![170](guide/170.webp)
 
@@ -3452,9 +3468,9 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 **DE**
 
-1. Stecke auf jede Seite einen schwarzen 3er-Balken.
+1. Stecke auf jede Seite einen schwarzen 3er-Träger.
 
-### 171 / 212
+### 171 / 211
 
 ![171](guide/171.webp)
 
@@ -3474,7 +3490,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke beide Stifte halb ein.
 
-### 172 / 212
+### 172 / 211
 
 ![172](guide/172.webp)
 
@@ -3494,7 +3510,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke beide Stifte halb ein.
 
-### 173 / 212
+### 173 / 211
 
 ![173](guide/173.webp)
 
@@ -3514,7 +3530,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Träger 15L
 
-### 174 / 212
+### 174 / 211
 
 ![174](guide/174.webp)
 
@@ -3534,7 +3550,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke die zweite 15L-Schiene auf die neun Enden der Gegenseite. Prüfe, ob beide 9L-Streben frei schwenken.
 
-### 175 / 212
+### 175 / 211
 
 ![175](guide/175.webp)
 
@@ -3554,7 +3570,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke beide Stifte halb ein.
 
-### 176 / 212
+### 176 / 211
 
 ![176](guide/176.webp)
 
@@ -3574,7 +3590,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke das markierte Loch auf den schwarzen Stift. Die Kabelbuchse zeigt nach oben.
 
-### 177 / 212
+### 177 / 211
 
 ![177](guide/177.webp)
 
@@ -3594,7 +3610,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Halte die Scheibe außen an den Motor.
 
-### 178 / 212
+### 178 / 211
 
 ![178](guide/178.webp)
 
@@ -3614,7 +3630,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Spanne den Gummiring in die Rille der Scheibe.
 
-### 179 / 212
+### 179 / 211
 
 ![179](guide/179.webp)
 
@@ -3634,7 +3650,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Schiebe die Achse bis zum Anschlag durch die rote Nabe.
 
-### 180 / 212
+### 180 / 211
 
 ![180](guide/180.webp)
 
@@ -3654,7 +3670,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 1 × Halbbuchse
 
-### 181 / 212
+### 181 / 211
 
 ![181](guide/181.webp)
 
@@ -3674,7 +3690,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke das markierte Loch auf den schwarzen Stift. Die Kabelbuchse zeigt nach oben.
 
-### 182 / 212
+### 182 / 211
 
 ![182](guide/182.webp)
 
@@ -3694,7 +3710,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Halte die Scheibe außen an den Motor.
 
-### 183 / 212
+### 183 / 211
 
 ![183](guide/183.webp)
 
@@ -3714,7 +3730,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Spanne den Gummiring in die Rille der Scheibe.
 
-### 184 / 212
+### 184 / 211
 
 ![184](guide/184.webp)
 
@@ -3734,7 +3750,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Schiebe die Achse bis zum Anschlag durch die rote Nabe.
 
-### 185 / 212
+### 185 / 211
 
 ![185](guide/185.webp)
 
@@ -3752,9 +3768,9 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 **DE**
 
-1. Schiebe den Balken in die Motorgabel. Richte ihn an beiden Löchern aus.
+1. Schiebe den Träger in die Motorgabel. Richte ihn an beiden Löchern aus.
 
-### 186 / 212
+### 186 / 211
 
 ![186](guide/186.webp)
 
@@ -3772,9 +3788,9 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 **DE**
 
-1. Schiebe den Balken in die Motorgabel. Richte ihn an beiden Löchern aus.
+1. Schiebe den Träger in die Motorgabel. Richte ihn an beiden Löchern aus.
 
-### 187 / 212
+### 187 / 211
 
 ![187](guide/187.webp)
 
@@ -3794,7 +3810,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Lass die rote Buchse auf der gezeigten Seite.
 
-### 188 / 212
+### 188 / 211
 
 ![188](guide/188.webp)
 
@@ -3812,9 +3828,9 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 **DE**
 
-1. Schiebe die Achse durch die Gabel und den schwarzen Balken. Beide Enden sollen bündig sein.
+1. Schiebe die Achse durch die Gabel und den schwarzen Träger. Beide Enden sollen bündig sein.
 
-### 189 / 212
+### 189 / 211
 
 ![189](guide/189.webp)
 
@@ -3832,9 +3848,9 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 **DE**
 
-1. Schiebe die Achse durch die Gabel und den schwarzen Balken. Beide Enden sollen bündig sein.
+1. Schiebe die Achse durch die Gabel und den schwarzen Träger. Beide Enden sollen bündig sein.
 
-### 190 / 212
+### 190 / 211
 
 ![190](guide/190.webp)
 
@@ -3854,7 +3870,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Lass die rote Buchse auf der gezeigten Seite.
 
-### 191 / 212
+### 191 / 211
 
 ![191](guide/191.webp)
 
@@ -3874,7 +3890,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Lass die rote Buchse auf der gezeigten Seite.
 
-### 192 / 212
+### 192 / 211
 
 ![192](guide/192.webp)
 
@@ -3890,7 +3906,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 **RU**
 
-1. 35 cm · Левая передняя нога → A
+1. 35 см · Левая передняя нога → A
 2. Подключите только мотор. Оставьте второй конец свободным.
 
 **DE**
@@ -3898,7 +3914,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 1. 35 cm · Linkes Vorderbein → A
 2. Schließe nur den Motor an. Lass das andere Ende frei.
 
-### 193 / 212
+### 193 / 211
 
 ![193](guide/193.webp)
 
@@ -3914,7 +3930,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 **RU**
 
-1. 35 cm · Правая передняя нога → D
+1. 35 см · Правая передняя нога → D
 2. Подключите только мотор. Оставьте второй конец свободным.
 
 **DE**
@@ -3922,7 +3938,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 1. 35 cm · Rechtes Vorderbein → D
 2. Schließe nur den Motor an. Lass das andere Ende frei.
 
-### 194 / 212
+### 194 / 211
 
 ![194](guide/194.webp)
 
@@ -3950,37 +3966,57 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 2. Stecke nur den Motorstecker ein.
 3. Halte das freie Ende über dem Motor, weg von den Zahnrädern.
 
-### 195 / 212
+### 195 / 211
 
 ![195](guide/195.webp)
 
 **EN**
 
-1. Hold A and D out to the sides and B up (wires hidden).
+1. Thread A and D up between the white panels and the grey frame. Hold B up (leads hidden).
 2. Lower the head frame onto the legs, four black pins per motor.
-3. Lower the EV3 behind it, both blue pins into the grey frame beside the motors.
 
 **NB**
 
-1. Hold A og D ut til sidene og B opp (ledningene er skjult).
-2. Senk hoderammen ned på beina, fire svarte pinner per motor.
-3. Senk EV3 bak hodet med begge blå pinnene i den grå rammen ved motorene.
+1. Træ A og D opp mellom de hvite panelene og den grå rammen. Hold B oppe (kablene er skjult).
+2. Senk hoderammen ned på beina, fire svarte stifter per motor.
 
 **RU**
 
-1. Отведите A и D в стороны, а B вверх (провода скрыты).
+1. Проведите A и D вверх между белыми панелями и серой рамой. B держите сверху (кабели скрыты).
 2. Опустите раму головы на ноги, по четыре чёрных штифта на мотор.
-3. Опустите EV3 за головой, вставив оба синих штифта в серую раму рядом с моторами.
 
 **DE**
 
-1. Halte A und D seitlich weg und B nach oben (Kabel ausgeblendet).
+1. Führe A und D zwischen den weißen Verkleidungen und dem grauen Rahmen nach oben. Halte B hoch (Kabel ausgeblendet).
 2. Senke den Kopfrahmen auf die Beine, vier schwarze Stifte je Motor.
-3. Senke den EV3 dahinter ab, beide blauen Stifte in den grauen Rahmen neben den Motoren.
 
-### 196 / 212
+### 196 / 211
 
 ![196](guide/196.webp)
+
+**EN**
+
+1. Lower the EV3 behind the head, both blue pins into the grey frame beside the motors (leads hidden).
+2. Its back end rests on the two L beams.
+
+**NB**
+
+1. Senk EV3 bak hodet, med begge blå stiftene i den grå rammen ved motorene (kablene er skjult).
+2. Bakenden hviler på de to L-bjelkene.
+
+**RU**
+
+1. Опустите EV3 за головой и вставьте оба синих штифта в серую раму рядом с моторами (кабели скрыты).
+2. Задний край EV3 ложится на две Г-балки.
+
+**DE**
+
+1. Senke den EV3 hinter dem Kopf ab, beide blauen Stifte in den grauen Rahmen neben den Motoren (Kabel ausgeblendet).
+2. Hinten liegt der EV3 auf den beiden L-Trägern auf.
+
+### 197 / 211
+
+![197](guide/197.webp)
 
 **EN**
 
@@ -3998,9 +4034,9 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke das freie Ende in A.
 
-### 197 / 212
+### 198 / 211
 
-![197](guide/197.webp)
+![198](guide/198.webp)
 
 **EN**
 
@@ -4018,33 +4054,33 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Stecke das freie Ende in D.
 
-### 198 / 212
+### 199 / 211
 
-![198](guide/198.webp)
+![199](guide/199.webp)
 
 **EN**
 
 1. Click the free plug into B.
-2. Loop the spare 13 cm high at the side, clear of the buttons and gears.
+2. Let the lead stand in a high loop at the side, clear of the buttons and gears.
 
 **NB**
 
 1. Klikk den løse pluggen inn i B.
-2. Legg de siste 13 cm i en høy løkke på siden, unna knappene og tannhjulene.
+2. La kabelen stå i en høy løkke på siden, unna knappene og tannhjulene.
 
 **RU**
 
 1. Вставьте свободный штекер в B до щелчка.
-2. Сверните лишние 13 см в петлю сбоку вверху, подальше от кнопок и шестерён.
+2. Пусть кабель стоит высокой петлёй сбоку, подальше от кнопок и шестерён.
 
 **DE**
 
 1. Stecke den freien Stecker in B, bis er einrastet.
-2. Lege die übrigen 13 cm als hohe Schlaufe zur Seite, fern von Tasten und Zahnrädern.
+2. Lass das Kabel als hohe Schlaufe an der Seite stehen, fern von Tasten und Zahnrädern.
 
-### 199 / 212
+### 200 / 211
 
-![199](guide/199.webp)
+![200](guide/200.webp)
 
 **EN**
 
@@ -4056,15 +4092,15 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 **RU**
 
-1. 25 cm · Датчик касания → 1
+1. 25 см · Датчик касания → 1
 
 **DE**
 
 1. 25 cm · Berührungssensor → 1
 
-### 200 / 212
+### 201 / 211
 
-![200](guide/200.webp)
+![201](guide/201.webp)
 
 **EN**
 
@@ -4076,7 +4112,7 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. 25 cm · IR-sensor → 4
 2. Koble til sensoren først.
-3. Før ledningen utenfor rammen til port 4.
+3. Før kabelen utenfor rammen til port 4.
 
 **RU**
 
@@ -4092,53 +4128,57 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 ## Change the batteries · Bytt batterier · Замена батареек · Batterien wechseln
 
-### 201 / 212
-
-![201](guide/201.webp)
-
-**EN**
-
-1. Press the catch at port 4 and unplug the lead.
-2. Release the sensor end the same way.
-
-**NB**
-
-1. Trykk inn låsen ved port 4 og trekk ut pluggen.
-2. Løsne pluggen ved sensoren på samme måte.
-
-**RU**
-
-1. Нажмите на защёлку у порта 4 и выньте штекер.
-2. Так же отсоедините штекер от датчика.
-
-**DE**
-
-1. Drücke die Rastnase an Anschluss 4 und ziehe den Stecker ab.
-2. Löse den Stecker am Sensor genauso.
-
-### 202 / 212
+### 202 / 211
 
 ![202](guide/202.webp)
 
 **EN**
 
-1. Press the catches. Remove both ends of cable 1.
+1. Press the catch at port 4 and unplug the lead there.
+2. The sensor end stays in.
 
 **NB**
 
-1. Trykk inn låsene. Ta ut begge ender av kabel 1.
+1. Trykk inn låsen ved port 4 og trekk ut pluggen der.
+2. Enden i sensoren blir sittende.
 
 **RU**
 
-1. Прижмите защёлки. Отсоедините оба конца кабеля 1.
+1. Нажмите на защёлку у порта 4 и выньте штекер.
+2. Второй конец остаётся в датчике.
 
 **DE**
 
-1. Drücke die Rastnasen. Löse beide Enden von Kabel 1.
+1. Drücke die Rastnase an Anschluss 4 und ziehe den Stecker ab.
+2. Das Ende im Sensor bleibt stecken.
 
-### 203 / 212
+### 203 / 211
 
 ![203](guide/203.webp)
+
+**EN**
+
+1. Unplug 1 at the EV3 only. Lay the lead aside.
+2. From here on, leads already unplugged are hidden.
+
+**NB**
+
+1. Trekk ut 1 bare på EV3. Legg kabelen til side.
+2. Fra nå av er kabler som alt er løse, skjult.
+
+**RU**
+
+1. Выньте штекер 1 только из EV3. Отведите кабель в сторону.
+2. Уже отключённые кабели на рисунках дальше скрыты.
+
+**DE**
+
+1. Ziehe 1 nur am EV3 ab. Lege das Kabel zur Seite.
+2. Schon gelöste Kabel sind ab hier ausgeblendet.
+
+### 204 / 211
+
+![204](guide/204.webp)
 
 **EN**
 
@@ -4156,9 +4196,9 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Ziehe B nur am EV3 ab. Lege das Kabel zur Seite.
 
-### 204 / 212
+### 205 / 211
 
-![204](guide/204.webp)
+![205](guide/205.webp)
 
 **EN**
 
@@ -4176,9 +4216,9 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Ziehe D nur am EV3 ab. Lege das Kabel zur Seite.
 
-### 205 / 212
+### 206 / 211
 
-![205](guide/205.webp)
+![206](guide/206.webp)
 
 **EN**
 
@@ -4196,89 +4236,53 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Ziehe A nur am EV3 ab. Lege das Kabel zur Seite.
 
-### 206 / 212
-
-![206](guide/206.webp)
-
-**EN**
-
-1. Support the EV3. Pull the side panel straight off.
-
-**NB**
-
-1. Støtt EV3. Trekk sideplaten rett av.
-
-**RU**
-
-1. Придерживайте EV3. Снимите боковую панель.
-
-**DE**
-
-1. Stütze den EV3. Ziehe die Seitenplatte gerade ab.
-
-### 207 / 212
+### 207 / 211
 
 ![207](guide/207.webp)
 
 **EN**
 
-1. Support the EV3. Pull the side panel straight off.
+1. Hold the two black beams under the EV3 down.
+2. Lift the EV3 with its side panels straight off (leads hidden).
 
 **NB**
 
-1. Støtt EV3. Trekk sideplaten rett av.
+1. Hold nede de to svarte bjelkene under EV3.
+2. Løft EV3 med sidepanelene rett opp (kablene er skjult).
 
 **RU**
 
-1. Придерживайте EV3. Снимите боковую панель.
+1. Прижмите вниз две чёрные балки под EV3.
+2. Снимите EV3 вместе с боковыми панелями движением вверх (кабели скрыты).
 
 **DE**
 
-1. Stütze den EV3. Ziehe die Seitenplatte gerade ab.
+1. Halte die zwei schwarzen Träger unter dem EV3 unten fest.
+2. Hebe den EV3 mit den Seitenverkleidungen gerade ab (Kabel ausgeblendet).
 
-### 208 / 212
+### 208 / 211
 
 ![208](guide/208.webp)
 
 **EN**
 
-1. Lift the EV3 straight off the pins.
+1. Squeeze both tabs. Lift off the AA lid (side panels hidden).
 
 **NB**
 
-1. Løft EV3 rett opp fra stiftene.
+1. Klem inn begge låsene. Løft av AA-lokket (sidepanelene er skjult).
 
 **RU**
 
-1. Снимите EV3 со штифтов движением вверх.
+1. Сожмите обе защёлки. Снимите крышку отсека AA (боковые панели скрыты).
 
 **DE**
 
-1. Hebe den EV3 gerade von den Stiften ab.
+1. Drücke beide Laschen zusammen. Hebe den Batteriedeckel ab (Seitenverkleidungen ausgeblendet).
 
-### 209 / 212
+### 209 / 211
 
 ![209](guide/209.webp)
-
-**EN**
-
-1. Squeeze both tabs. Lift off the AA lid.
-
-**NB**
-
-1. Klem inn begge låsene. Løft av AA-lokket.
-
-**RU**
-
-1. Сожмите обе защёлки. Снимите крышку отсека AA.
-
-**DE**
-
-1. Drücke beide Laschen zusammen. Hebe den Batteriedeckel ab.
-
-### 210 / 212
-
-![210](guide/210.webp)
 
 **EN**
 
@@ -4296,9 +4300,9 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Nimm alle sechs Batterien heraus.
 
-### 211 / 212
+### 210 / 211
 
-![211](guide/211.webp)
+![210](guide/210.webp)
 
 **EN**
 
@@ -4316,9 +4320,9 @@ Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer
 
 1. Achte auf + und − wie im Bild.
 
-### 212 / 212
+### 211 / 211
 
-![212](guide/212.webp)
+![211](guide/211.webp)
 
 **EN**
 
