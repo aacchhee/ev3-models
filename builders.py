@@ -45,10 +45,58 @@ class DroidBotModelC(Robot):
     def __init__(self):
         super().__init__(MODEL_C_PORTS["left_motor"] + MODEL_C_PORTS["right_motor"])
 
+    def _sensor_port(self, method, port, default=None):
+        if method == "pressed":
+            default = int(MODEL_C_PORTS["bumper"])
+        return super()._sensor_port(method, port, default)
+
+    @wheel_method
+    def dock(self):
+        """Start 50 mm from the free-standing test carton, both red sockets empty."""
+        if self.pressed():
+            self.show("Check bumper")
+        else:
+            hit = 0
+            for _ in range(8):
+                if self.pressed():
+                    hit = 1
+                    break
+                self.drive(degrees=10, speed=10)
+            if not hit:
+                for _ in range(18):
+                    if self.pressed():
+                        hit = 1
+                        break
+                    self.drive(degrees=2, speed=6)
+            if hit or self.pressed():
+                self.drive(degrees=24, speed=-10)
+                blocked = self.pressed()
+                self.wait(0.15)
+                if blocked or self.pressed():
+                    self.show("Check bumper")
+                else:
+                    self.turn_left_socket()
+                    if self.pressed():
+                        self.show("Check bumper")
+                    else:
+                        self.turn_right_socket()
+                        self.show("Docked")
+            else:
+                self.show("Limit")
+        self.stop_all()
+
     @command
     def try_sockets(self):
         """Leave both upward facing hubs empty for this short test."""
+        self.turn_left_socket()
+        self.turn_right_socket()
+
+    @command
+    def turn_left_socket(self):
         self.motor(MODEL_C_PORTS["left_tool"], degrees=45, speed=10)
+
+    @command
+    def turn_right_socket(self):
         self.motor(MODEL_C_PORTS["right_tool"], degrees=45, speed=-10)
 
 

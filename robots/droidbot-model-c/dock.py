@@ -12,33 +12,47 @@ def lesson(robot: ClassroomRobot):
     GYRO = 2
     BUMPER = 4
 
-    # Put both wheels on the floor with the bumper facing a cardboard box.
+    # Set a tested, non-slip carton 5 cm ahead on a level floor (see PYTHON.md).
     # Leave the two red tool sockets empty.
     robot.wheels(LEFT_WHEEL, RIGHT_WHEEL)
     robot.write("Press center", 1)
+    ready = robot.pressed(BUMPER, "released")
     robot.wait_button("center", "pressed")
     robot.wait_button("center", "released")
     robot.reset_angle(GYRO)
     robot.wait(0.5)
     robot.clear()
-    ready = robot.pressed(BUMPER, "released")
-    stopped = False
-    for _ in range(16):
-        if robot.pressed(BUMPER, "pressed"):
-            stopped = True
-        if ready and not stopped:
-            # With the motors upright, negative power runs toward the bumper.
-            robot.drive(0, 12, "degrees", -10)
-    robot.stop_moving()
+    if not ready or robot.pressed(BUMPER, "pressed"):
+        robot.write("Check bumper", 1)
+    else:
+        # Raw B/C speeds. Stop short of the mark, then creep about 1 mm per check.
+        hit = False
+        for step in range(26):
+            if robot.pressed(BUMPER, "pressed"):
+                hit = True
+                break
+            if step < 8:
+                robot.drive(0, 10, "degrees", -10)
+            else:
+                robot.drive(0, 2, "degrees", -6)
+        robot.stop_moving()
+        # Read again even when the last step used up the distance allowance.
+        if hit or robot.pressed(BUMPER, "pressed"):
+            robot.drive(0, 24, "degrees", 10)
+            robot.stop_moving()
+            released = robot.pressed(BUMPER, "released")
+            robot.wait(0.15)
+            if released and robot.pressed(BUMPER, "released"):
+                robot.motor_at(LEFT_SOCKET, 45, "degrees", 10)
+                if robot.pressed(BUMPER, "released"):
+                    robot.motor_at(RIGHT_SOCKET, 45, "degrees", -10)
+                    robot.write("Docked", 1)
+                else:
+                    robot.write("Check bumper", 1)
+            else:
+                robot.write("Check bumper", 1)
+        else:
+            robot.write("Limit", 1)
     robot.write(robot.reflection(LEFT_FLOOR), 2)
     robot.write(robot.reflection(RIGHT_FLOOR), 3)
     robot.write(robot.angle(GYRO), 4)
-    if not ready:
-        robot.write("Check bumper", 1)
-    elif stopped or robot.pressed(BUMPER, "pressed"):
-        robot.write("Docked", 1)
-        robot.drive(0, 36, "degrees", 10)
-        robot.motor_at(LEFT_SOCKET, 45, "degrees", 10)
-        robot.motor_at(RIGHT_SOCKET, 45, "degrees", -10)
-    else:
-        robot.write("Limit", 1)
