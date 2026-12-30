@@ -43,11 +43,20 @@ class WalkerTests(TestCase):
 
     def test_cycles(self):
         for name, count in (("distance", 3), ("cup", 2)):
-            self.assertAlmostEqual(self.walk(name), count * 360, delta=2)
+            angle = self.walk(name)
+            self.assertGreaterEqual(angle, count * 360)
+            self.assertLess(angle, count * 360 + 2)
         # A distant wall with slow progress exercises the five-turn cap.
         approach = [[second, 980 - 5 * second] for second in range(50)]
         self.assertAlmostEqual(self.walk("obstacle", distance2=approach), 1800, delta=2)
         self.assertLess(self.walk("obstacle", distance2=400), 185)
+
+    def test_quarter_turn_on_floor(self):
+        keys = [[.1, 1], [.3, 0]]
+        self.assertAlmostEqual(self.walk("distance", button0=keys), 90, delta=2)
+        self.assertEqual(self.walk("distance", button0=keys, touch3=[[.5, 1]]), 0)
+        self.assertLess(self.walk("distance", button0=keys + [[2, 2]]), 30)
+        self.assertEqual(self.walk("distance", button0=[[0, 1],[1, 0],[2, 2]]), 0)
 
     def test_stops(self):
         self.assertLess(self.walk("distance", button0=[[.1, 3], [.3, 0], [1, 2]]), 40)

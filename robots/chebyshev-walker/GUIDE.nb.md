@@ -1289,9 +1289,9 @@ Tegnet av Brick Studio med deler fra LDraw.org (CC BY 2.0, 4.0) · P. L. Chebysh
 
 ![144](guide/144.webp)
 
-1. Slå av. Sjekk at kabelen sitter fast. Drei én runde for hånd med støtte og så én med full vekt.
-2. Sjekk begge skift. Føttene må gå klar av hverandre og EV3.
-3. Stopp hvis en fot hekter seg fast eller vrir seg. Fest ankelpinnene og kryssakselen på nytt.
+1. Strøm av. Sjekk kabelen. Drei for hånd én runde i lufta, så på gulvet.
+2. Se begge skiftene. Føttene må gå klar av hverandre og EV3.
+3. Ved vridning eller stopp, sett pinnene og tverrakselen inn igjen.
 
 ## 145 / 151
 
@@ -1343,9 +1343,9 @@ Tegnet av Brick Studio med deler fra LDraw.org (CC BY 2.0, 4.0) · P. L. Chebysh
 
 ![151](guide/151.webp)
 
-1. Last ned distance.py fra Modellfiler nederst på siden. Velg Åpne kode i Brick Studio.
-2. Øynene peker framover. Sjekk retningen med beina løftet.
-3. Trykk og slipp høyre pil (peker ned). Hold hendene unna. Rød stopper.
+1. Åpne distance.py i Brick Studio. Bruk flatt gulv uten kopp.
+2. Hendene unna. Trykk venstre (peker opp) for en kvart omdreining.
+3. Føttene skyver bakover. Går øynene bakover, trykk rødt. Start på nytt med høyre for tre runder.
 
 [Meld fra om et problem](https://github.com/aacchhee/ev3-models/issues/new?title=Chebyshev-Walker)
 

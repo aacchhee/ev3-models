@@ -1289,9 +1289,9 @@ Drawn by Brick Studio, with parts from LDraw.org (CC BY 2.0, 4.0) · P. L. Cheby
 
 ![144](guide/144.webp)
 
-1. Power off. Check the lead is secure. Turn one full cycle by hand, first supported and then under load.
-2. Check both exchanges. The feet must clear each other and the EV3.
-3. If a foot catches or twists, stop. Reseat the ankle pins and the cross axle.
+1. Power off. Check the lead. Turn by hand once in the air, then on the floor.
+2. Watch both exchanges. Feet must clear each other and the EV3.
+3. If they catch or twist, reseat the pins and cross axle.
 
 ## 145 / 151
 
@@ -1343,9 +1343,9 @@ Drawn by Brick Studio, with parts from LDraw.org (CC BY 2.0, 4.0) · P. L. Cheby
 
 ![151](guide/151.webp)
 
-1. Download distance.py under Model files at the bottom of the page. In Brick Studio choose Open code.
-2. The eyes face forward. Check direction with the feet lifted.
-3. Press and release Right (points down). Hands clear. Red stops.
+1. Open distance.py in Brick Studio. Use a level floor without the cup.
+2. Hands clear. Tap Left (points up) for a quarter turn.
+3. The feet push back. If the eyes go backwards, press red. Restart with Right for three turns.
 
 [Report a problem](https://github.com/aacchhee/ev3-models/issues/new?title=Chebyshev-Walker)
 

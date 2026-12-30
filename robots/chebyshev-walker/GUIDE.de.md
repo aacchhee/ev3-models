@@ -1289,9 +1289,9 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · P. L. C
 
 ![144](guide/144.webp)
 
-1. Strom aus. Prüfe den festen Sitz des Kabels. Drehe von Hand je eine Runde, erst abgestützt, dann unter Last.
-2. Prüfe beide Wechsel. Die Füße müssen aneinander und am EV3 vorbeikommen.
-3. Stoppe, wenn ein Fuß hakt oder sich verdreht. Drücke die Stifte am Knöchel und die Kreuzachse nach.
+1. Strom aus. Prüfe das Kabel. Dreh von Hand einmal angehoben und einmal am Boden.
+2. Prüfe beide Wechsel. Die Füße dürfen weder einander noch den EV3 berühren.
+3. Bei Klemmen oder Verdrehen Stifte und Querachse neu einsetzen.
 
 ## 145 / 151
 
@@ -1343,9 +1343,9 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · P. L. C
 
 ![151](guide/151.webp)
 
-1. Lade distance.py unten unter Modelldateien herunter. Wähle in Brick Studio „Code öffnen“.
-2. Die Augen zeigen nach vorn. Prüfe die Richtung mit angehobenen Füßen.
-3. Drücke Rechts (zeigt nach unten) und lass los. Hände weg. Rot stoppt.
+1. Öffne distance.py in Brick Studio. Auf ebenen Boden stellen, ohne Becher.
+2. Hände weg. Drück links (Pfeil oben) für eine Vierteldrehung.
+3. Die Füße schieben zurück. Gehen die Augen rückwärts, drück Rot. Neustart mit rechts für drei Umdrehungen.
 
 [Problem melden](https://github.com/aacchhee/ev3-models/issues/new?title=Chebyshev-Walker)
 

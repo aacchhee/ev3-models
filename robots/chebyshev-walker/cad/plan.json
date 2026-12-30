@@ -12244,24 +12244,24 @@
       ],
       "text": [
         [
-          "Power off. Check the lead is secure. Turn one full cycle by hand, first supported and then under load.",
-          "Check both exchanges. The feet must clear each other and the EV3.",
-          "If a foot catches or twists, stop. Reseat the ankle pins and the cross axle."
+          "Power off. Check the lead. Turn by hand once in the air, then on the floor.",
+          "Watch both exchanges. Feet must clear each other and the EV3.",
+          "If they catch or twist, reseat the pins and cross axle."
         ],
         [
-          "Slå av. Sjekk at kabelen sitter fast. Drei én runde for hånd med støtte og så én med full vekt.",
-          "Sjekk begge skift. Føttene må gå klar av hverandre og EV3.",
-          "Stopp hvis en fot hekter seg fast eller vrir seg. Fest ankelpinnene og kryssakselen på nytt."
+          "Strøm av. Sjekk kabelen. Drei for hånd én runde i lufta, så på gulvet.",
+          "Se begge skiftene. Føttene må gå klar av hverandre og EV3.",
+          "Ved vridning eller stopp, sett pinnene og tverrakselen inn igjen."
         ],
         [
-          "Выключите питание. Проверьте крепление провода. Проверните вручную на весу и под нагрузкой по полному обороту.",
-          "Проверьте обе смены опоры. Стопы не задевают друг друга и EV3.",
-          "Если стопа задевает или скручивается, остановитесь. Прижмите штифты лодыжки и крестовую ось."
+          "Отключи питание. Проверь кабель. Вручную сделай оборот на весу, потом на полу.",
+          "Проверь обе смены опоры. Стопы не задевают друг друга и EV3.",
+          "Если цепляются или разворачиваются, вставь штифты и поперечную ось заново."
         ],
         [
-          "Strom aus. Prüfe den festen Sitz des Kabels. Drehe von Hand je eine Runde, erst abgestützt, dann unter Last.",
-          "Prüfe beide Wechsel. Die Füße müssen aneinander und am EV3 vorbeikommen.",
-          "Stoppe, wenn ein Fuß hakt oder sich verdreht. Drücke die Stifte am Knöchel und die Kreuzachse nach."
+          "Strom aus. Prüfe das Kabel. Dreh von Hand einmal angehoben und einmal am Boden.",
+          "Prüfe beide Wechsel. Die Füße dürfen weder einander noch den EV3 berühren.",
+          "Bei Klemmen oder Verdrehen Stifte und Querachse neu einsetzen."
         ]
       ],
       "pull": []
@@ -12872,24 +12872,24 @@
       "refs": [],
       "text": [
         [
-          "Download distance.py under Model files at the bottom of the page. In Brick Studio choose Open code.",
-          "The eyes face forward. Check direction with the feet lifted.",
-          "Press and release Right (points down). Hands clear. Red stops."
+          "Open distance.py in Brick Studio. Use a level floor without the cup.",
+          "Hands clear. Tap Left (points up) for a quarter turn.",
+          "The feet push back. If the eyes go backwards, press red. Restart with Right for three turns."
         ],
         [
-          "Last ned distance.py fra Modellfiler nederst på siden. Velg Åpne kode i Brick Studio.",
-          "Øynene peker framover. Sjekk retningen med beina løftet.",
-          "Trykk og slipp høyre pil (peker ned). Hold hendene unna. Rød stopper."
+          "Åpne distance.py i Brick Studio. Bruk flatt gulv uten kopp.",
+          "Hendene unna. Trykk venstre (peker opp) for en kvart omdreining.",
+          "Føttene skyver bakover. Går øynene bakover, trykk rødt. Start på nytt med høyre for tre runder."
         ],
         [
-          "Скачайте distance.py из раздела «Файлы модели» внизу страницы. В Brick Studio выберите «Открыть код».",
-          "Глаза смотрят вперёд. Проверьте направление на весу.",
-          "Нажмите и отпустите правую стрелку (смотрит вниз). Уберите руки. Стоп красной кнопкой."
+          "Открой distance.py в Brick Studio. Поставь на ровный пол без стаканчика.",
+          "Убери руки. Нажми влево (стрелка вверх) для четверти оборота.",
+          "Стопы толкают назад. Глаза идут назад — нажми красную кнопку. Перезапусти и нажми вправо для трёх оборотов."
         ],
         [
-          "Lade distance.py unten unter Modelldateien herunter. Wähle in Brick Studio „Code öffnen“.",
-          "Die Augen zeigen nach vorn. Prüfe die Richtung mit angehobenen Füßen.",
-          "Drücke Rechts (zeigt nach unten) und lass los. Hände weg. Rot stoppt."
+          "Öffne distance.py in Brick Studio. Auf ebenen Boden stellen, ohne Becher.",
+          "Hände weg. Drück links (Pfeil oben) für eine Vierteldrehung.",
+          "Die Füße schieben zurück. Gehen die Augen rückwärts, drück Rot. Neustart mit rechts für drei Umdrehungen."
         ]
       ],
       "eye": [
