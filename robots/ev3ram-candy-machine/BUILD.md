@@ -3949,23 +3949,23 @@ Schalte den EV3 aus. Stelle beide Abstände in Schritt 170 auf 3–3,5 mm ein. T
 **EN**
 
 1. Power off. Set both red bush gaps to 3–3.5 mm.
-2. Check the empty slider by hand over 50° and back. Never make a full turn.
+2. Turn the empty crank by hand 50° to widen both gaps, then back. Never make a full turn.
 3. See Projects for the backing and catch strip.
 
 **NB**
 
 1. Slå av EV3. Still inn 3–3,5 mm mellom de røde hylsene på hver side.
-2. Prøv den tomme sleiden for hånd, 50° ut og tilbake. Drei aldri en hel runde.
+2. Drei sveiva for hånd uten last, 50° så begge avstandene øker, og tilbake. Drei aldri en hel runde.
 3. Se Prosjekter for bakplaten og stripen.
 
 **RU**
 
 1. Выключите EV3. Оставьте по 3–3,5 мм между красными втулками с обеих сторон.
-2. Проверьте пустой ползунок рукой на 50° и обратно. Не делайте полный оборот.
+2. Без груза поверните кривошип рукой на 50° в сторону увеличения зазоров и обратно. Не делайте полный оборот.
 3. Установите пластину и полоску по разделу «Проекты».
 
 **DE**
 
 1. Schalte den EV3 aus. Lass auf beiden Seiten 3–3,5 mm Luft zwischen den roten Buchsen.
-2. Prüfe den leeren Schieber von Hand, 50° hin und zurück. Drehe nie ganz herum.
+2. Drehe die Kurbel ohne Last von Hand 50°, sodass beide Spalte größer werden, dann zurück. Drehe nie ganz herum.
 3. Rückwand und Streifen sind unter Projekte erklärt.
