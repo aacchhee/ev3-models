@@ -59,7 +59,7 @@ DEMOS = {
        for module in VEHICLES},
     **dict(builders.cases(Demo)),
     **dict(fllcasts.cases(Demo)),
-    "rac3r": Demo(sq.rac3r, BONUS, "Steer on A and recenter after travel", ir((1,))),
+    "rac3r": Demo(sq.rac3r, BONUS, "Hold one key, brake and return to the mark", ir((0, 5, 5, 5, 0))),
     "robodoz3r": Demo(sq.robodoz3r, BONUS, "One blade excursion", ir((9,))),
     "bobb3e": Demo(sq.bobb3e, BONUS, "Check the unloaded fork", ir((9,))),
     "ev3meg": Demo(sq.ev3meg, BONUS, "Edge following with a proximity stop",

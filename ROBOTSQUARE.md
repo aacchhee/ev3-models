@@ -28,7 +28,7 @@ centered mechanisms. Motor release does not hold a suspended load.
 
 | Guide and designer | Profile and wiring | Offline exercise |
 |---|---|---|
-| [RAC3R / RAC3 TRUCK](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf) · Laurens Valk | `rac3r` · A steering, B+C rear, 4 IR | Keys 1 and 3 steer 10° in opposite directions then recenter after a short drive. Keys 5 and 8 request straight travel. |
+| [RAC3R / RAC3 TRUCK](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf) · Laurens Valk | `rac3r` · A steering, B+C rear, 4 IR | From straight, hold 1 for left or 3 for right. A turns 25° and the inner rear wheel slows. Release to brake and recenter. Use 5 and 8 for straight travel. [Brick Studio program](robots/rac3r/remote.py). |
 | [ROBODOZ3R](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf) · Mark Crosbie, Philippe “Philo” Hurbain | `robodoz3r` · C+B tracks, A blade, 1 touch, 4 IR | Set both red cranks upright. Key 9 requests a 15° blade excursion and return. By calculation 25° puts the blade on the floor. The program doesn’t use the touch sensor. Key 5 drives forward, blade first, and key 8 backward. By calculation forward power is negative. |
 | [BOBB3E](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf) · Kenneth R. Madsen | `bobb3e` · B+C tracks, A fork, 4 IR | Same lesson as the dozer with a 40° fork check. No lifting test. The forks and the infrared sensor are the front. Seen from the screen, B is the left motor and C the right one, as in the building guide. A real build showed that forward power is negative. |
 | [DINOR3X](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf) · Lasse Lauesen | `dinor3x` · B+C legs, A jaw, 1 touch, 4 IR | The remote controls walking and turning at speed 20. Press the beacon button to open the jaw and press it again to close it. Key 4 checks the leg switch. Start with the jaw closed and the two outer cranks pointing in opposite directions, so the left and right legs take turns. By calculation forward power is negative, and negative power on A opens the jaw. [Program for Brick Studio](robots/dinor3x/PYTHON.md). |
@@ -50,6 +50,12 @@ The colour sensor of KRAZ3 is behind the tracks. `follow_line()` therefore drive
 last, and `drive_until_color()` and `drive_until_dark()` stop when the back of the robot is
 over the line. The touch sensor of ROBODOZ3R is at the back as well. Nothing in front can
 press it, so press it by hand to end `drive_until_touch()`.
+
+For `rac3r`, approach straight from the left before starting. The example waits for a neutral
+reading and up to 2.3 seconds for a press. It checks the key before each of at most 23
+intervals of 0.16 seconds. One replay code supplies that held key. For repeated
+commands and trim, use `remote.py`. The truck uses B on the left and C on the right.
+Negative shaft speeds go forward. Set B, C with ↑− for your own Movement blocks.
 
 For `rac3r`, `robodoz3r`, `bobb3e` and `kraz3`, use one remote code with
 `--keys`. Code 0 is idle. The [existing dinosaur and droid lessons](examples/robots.py)

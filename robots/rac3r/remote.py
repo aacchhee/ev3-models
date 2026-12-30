@@ -1,14 +1,13 @@
 from studio import classroom, ClassroomRobot
 
 
-STEERING = "A"
-LEFT = "B"
-RIGHT = "C"
-EYES = 4
-
-
 @classroom
 def lesson(robot: ClassroomRobot):
+    STEERING = "A"
+    LEFT = "B"
+    RIGHT = "C"
+    EYES = 4
+
     # With power off set both wheels straight, approaching from a left turn.
     # Use channel 1. Release every button before starting. Back is the EV3 stop.
     def brake():

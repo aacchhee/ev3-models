@@ -193,10 +193,8 @@ class Rabbit:
 
 class Racer:
     @command
-    def bend(self, degrees=10, travel_degrees=45):
-        self.steer(degrees)
-        _axis_pair(self, travel_degrees, 180)
-        self.steer(-degrees)
+    def bend(self, degrees=25, travel_degrees=800):
+        self._bend(degrees, travel_degrees)
 
 
 def _axis_pair(robot, degrees, limit):

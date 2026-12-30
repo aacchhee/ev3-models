@@ -41,3 +41,14 @@ def lift_travel(*angles, port="A", delay_ms=0):
         delay_ms += cycle_ms
         samples.append((delay_ms, port, -angle))
     return tuple(samples)
+
+
+def rac3r_travel(key, ticks=23):
+    """One neutral sample, one press and held rear-wheel intervals, then release."""
+    if key not in (1, 3):
+        return ()
+    first = 100 + POLL_MS
+    release = first + 100 + ticks * 160 + POLL_MS
+    if key == 1:
+        return ((first, "A", -25), (release, "A", 25))
+    return ((first, "A", 25), (release, "A", -37), (release + 100 + POLL_MS, "A", 12))
