@@ -274,9 +274,9 @@ def porter(robot):
                 break
             target = 0
             if heading < -4:
-                target = -1
-            elif heading > 4:
                 target = 1
+            elif heading > 4:
+                target = -1
             if target != side:
                 if side == 1:
                     robot.turn_roller(-1)

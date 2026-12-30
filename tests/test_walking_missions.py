@@ -64,8 +64,8 @@ class WalkingPrograms(TestCase):
         # Each bearing covers one complete crank turn. The roller must remain
         # on the chosen side as D turns. A button code does not select a side.
         pulse = [("D", -90)] * 4
-        expected = ([("A", -88)] + pulse + [("A", 88)] + pulse
-                    + [("A", 88)] + pulse + [("A", -88)] + pulse)
+        expected = ([("A", 88)] + pulse + [("A", -88)] + pulse
+                    + [("A", -88)] + pulse + [("A", 88)] + pulse)
         data = load("porter").simulate({**START, "beacon_distance4": 45,
                                        "beacon_heading4": [[0, -12], [2, 0], [4.3, 12], [6.55, 0]]}, seconds=30)
         self.assertTrue(data["complete"])
@@ -86,7 +86,7 @@ class WalkingPrograms(TestCase):
         for sign in (-1, 1):
             data = lesson.simulate({**START, "beacon_heading4": sign * 5,
                                     "beacon_distance4": [[0, 35], [.2, -1]]})
-            self.assertEqual(travel(data), [("A", sign * 88)])
+            self.assertEqual(travel(data), [("A", -sign * 88)])
             events, status, _ = simulate(DEMOS["porter"].lesson(), buttons=(2,),
                                          inputs={4: (33, [(sign * 5, 35), (0, -2147483648)])},
                                          motor_types=TYPES["porter"])
