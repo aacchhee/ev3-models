@@ -10,6 +10,8 @@ RIGHT = "C"
 def lesson(robot: ClassroomRobot):
     # Face the screen. Start with the claw down and open and the bars parallel.
     # Each choice needs a fresh button press. Back stops the program at any time.
+    if LEFT == RIGHT or LIFT == LEFT or LIFT == RIGHT:
+        robot.stop("exit program")
     robot.reset_degrees(LIFT)
     robot.reset_degrees(LEFT)
     robot.reset_degrees(RIGHT)

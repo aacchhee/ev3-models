@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 297 210">
+ <title>SH3LL Game • three handles and a spacing guide, 1:1</title>
+ <desc>Print landscape at actual size. Transfer the solid discs to 1 mm card. Cut the strips in paper. Dashed circles mark the tube ends. Keep the guides off the playing surface.</desc>
+ <defs>
+  <g id="pair">
+   <circle r="15"/>
+   <circle cy="29" r="8"/>
+   <g stroke-dasharray="1 1">
+    <circle r="4"/>
+    <circle cy="29" r="4"/>
+   </g>
+   <path d="M-2 0h4 M0 -2v4 M-2 29h4 M0 27v4"/>
+  </g>
+  <g id="cup">
+   <circle r="21.6" stroke-dasharray="2 1"/>
+   <path d="M-4 0h8 M0 -4v8"/>
+  </g>
+  <g id="bar">
+   <circle r="22"/>
+   <path d="M0 -22v44 M-18.45 -11.98L18.45 11.98 M18.45 -11.98L-18.45 11.98"/>
+   <circle r="2" fill="white"/>
+   <path d="M-2 0h4 M0 -2v4"/>
+  </g>
+ </defs>
+ <g font-family="sans-serif" font-size="4" fill="#13283b">
+  <text x="12" y="14" font-size="6" font-weight="bold">SH3LL Game</text>
+  <text x="67" y="14">A4  •  100%  •  mm</text>
+  <text x="220" y="14">50</text>
+  <g fill="none" stroke="#13283b" stroke-width=".22">
+   <path d="M232 10v5 M232 12.5h50 M282 10v5"/>
+   <use href="#pair" x="50" y="36"/>
+   <use href="#pair" x="98" y="36"/>
+   <use href="#pair" x="146" y="36"/>
+   <rect x="36" y="80" width="225" height="9"/>
+   <rect x="36" y="94" width="225" height="9"/>
+   <rect x="36" y="108" width="225" height="9"/>
+   <path d="M36 125h225" stroke-dasharray="1 1"/>
+   <use href="#cup" x="52.5" y="168"/>
+   <use href="#cup" x="148.5" y="168"/>
+   <use href="#cup" x="244.5" y="168"/>
+   <use href="#bar" x="100.5" y="168"/>
+   <use href="#bar" x="196.5" y="168"/>
+   <path d="M52.5 138v5 M52.5 140.5h192 M148.5 138v5 M244.5 138v5"/>
+   <path d="M188 36h30v1h-30z M199 26h8v1h-8z M201 27v9 M205 27v9" transform="translate(-203 -25) scale(2)"/>
+   <circle cx="247" cy="41" r="4"/>
+   <circle cx="247" cy="41" r="3"/>
+  </g>
+  <text x="12" y="37">Ø30 × 1</text>
+  <text x="12" y="66">Ø16 × 1</text>
+  <text x="214" y="39">9</text>
+  <text x="255" y="42">Ø6 → Ø8</text>
+  <text x="186" y="61">2:1</text>
+  <text x="176" y="71">148–149  •  3 × (1 + 9 + 1)</text>
+  <text x="12" y="85">225 × 9</text>
+  <text x="12" y="99">225 × 9</text>
+  <text x="12" y="113">225 × 9</text>
+  <g text-anchor="middle">
+   <text x="100.5" y="137">96</text>
+   <text x="196.5" y="137">96</text>
+   <text x="52.5" y="181">1</text>
+   <text x="148.5" y="181">2</text>
+   <text x="244.5" y="181">3</text>
+   <text x="100.5" y="197">B  •  180° + 57° − 57°</text>
+   <text x="196.5" y="197">C  •  180° + 57° − 57°</text>
+  </g>
+ </g>
+</svg>
