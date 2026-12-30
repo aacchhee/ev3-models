@@ -30,3 +30,7 @@ The drive tyres reach 54 LDraw units below the axle. The rear roller reaches the
 The ground check assumes both battery masses stay within that compression allowance. Measure the actual black and white readings under the fitted battery. A different floor or tyre can change the contrast. Allow at least 25 points. The 20° pulses give at most 7.54 mm per outer wheel before slip. B is left and C right when facing the gear end. A bright spot steers right toward black, a dark spot left toward white. The Studio files use negative for left. The Python profile uses positive for left. Keep the wheel order unchanged.
 
 The nominal paths with both keyed ends are 23.90 cm (A), 31.90 cm (B), 30.53 cm (C) and 24.33 cm (1). Let slack bow out above the wheels. Keep the loop from B above the lead from 1. Check that neither is taut and that the charger and USB plug can be inserted without pushing a cable against the wheel.
+
+## Bridge retention
+
+Keep the 4L stops beneath the short member as drawn. The holes above them are round. Step 41 adds two yellow half bushes from the Home Set above the nine-hole beams. This is a retention adaptation to the original assembly on pages 32–34. Each cross shaft ends at y = −50 LDU. A 10 LDU bush against the face at −30 leaves another 10 LDU outside. Both shafts are now captured before the bridge moves. At service only about one stud of sideways motion is needed to clear the pins. Lift each brace past the white panels.

@@ -44,15 +44,39 @@ def draw(n, frame):
     step = frame.step
     name = step['id']
     if name == 'release':
-        return removal([], [([199],[-154,0,0]),([202],[154,0,0])], [.3,-.54,1])
+        sideways = removal([], [([199],[-24,0,0]),([202],[24,0,0])], [.3,-.54,1])
+        raised = removal([], [([199],[-24,-170,0]),([202],[24,-170,0])], [.3,-.54,1])
+        return v.stack(sideways, raised)
     if name == 'lift':
         view = removal([199,202], [([198,200,203],[0,-197,0])], [-.8,-.45,1])
         return v.beside(view, power_panel(tmp/'battery.png', np.eye(4), opening=True))
     settings = plan['drawing'].get(name, {})
-    scene = v.view(frame, parts, settings)
+    if name in ("front-posts", "post-caps"):
+        # Only the hollow 1L bush, at local x = -20, receives the axle.
+        # See check_fit.py. Find its socket with a separate bush, then
+        # draw the complete combined part at the identical translation.
+        seats = dict(parts)
+        ids = frame.before + [i for group, _ in frame.pull for i in group]
+        for i in ids:
+            part, colour, m = parts[i]
+            if part == "32054":
+                axis = m.copy()
+                axis[:3, 3] -= 20*m[:3, 0]
+                axis[:3, :3] = m[:3, [1, 2, 0]]
+                seats[i] = ("3713", colour, axis)
+        old, new, *data = v.view(frame, seats, settings)
+        scene = ([parts[i] for i in ids[:len(old)]],
+                 [(*parts[i], row[-1]) for i, row in zip(ids[len(old):], new)], *data)
+    else:
+        scene = v.view(frame, parts, settings)
     if scene[-1]:
         missing.append((n, scene[-1]))
+    if name == "gear-stack":
+        settings = dict(settings)
+        pair = v.orientation(settings.pop("orientation"), parts)
     im = v.draw_step(tmp/f'{n}.png', plan, parts, frame, settings, scene, False)
+    if name == 'gear-stack':
+        im = v.stack(im, pair)
     if name == 'brick':
         im = v.beside(v.stack(power_panel(tmp/'pack.png', np.eye(4)),
                               power_panel(tmp/'aa.png', np.eye(4), aa=True)), im)
@@ -73,7 +97,7 @@ if not selected or 'meta' in selected:
             counts[item] += int(count)
             if not (ROOT/'studio/guides/own/parts'/f'{item}.webp').is_file():
                 raise ValueError(item)
-    lines = ['# HOMI3 · Home Set 31313', '', '226 pieces and four leads. Colours follow the model.',
+    lines = ['# HOMI3 · Home Set 31313', '', '228 pieces and four leads. Colours follow the model.',
              '', '| Design | LDraw colour | Count |', '|---|---|---:|']
     lines.extend(f'| {k.split("-")[0]} | {k.split("-")[1]} | {v} |' for k,v in sorted(counts.items()))
     for cm, count in sorted(Counter(r['cm'] for r in plan['routes'].values()).items()):

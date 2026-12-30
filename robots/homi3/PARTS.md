@@ -1,6 +1,6 @@
 # HOMI3 · Home Set 31313
 
-226 pieces and four leads. Colours follow the model.
+228 pieces and four leads. Colours follow the model.
 
 | Design | LDraw colour | Count |
 |---|---|---:|
@@ -10,7 +10,7 @@
 | 32039 | 71 | 2 |
 | 32054 | 4 | 6 |
 | 32062 | 4 | 8 |
-| 32123b | 14 | 7 |
+| 32123b | 14 | 9 |
 | 32140 | 0 | 2 |
 | 32184 | 4 | 2 |
 | 32198a | 19 | 1 |
