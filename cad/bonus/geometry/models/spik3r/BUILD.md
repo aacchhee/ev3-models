@@ -14,7 +14,7 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 ![SPIK3R](spik3r-reference.png)
 
-## Tail and launcher · Hale og utskyter · Хвост и пусковой механизм · Schwanz und Abschussvorrichtung
+## Tail and launcher · Hale og utskyter · Хвост и пусковой механизм · Schwanz und Werfer
 
 ### 1 / 398
 
@@ -578,13 +578,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 18](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=18) · 1 × `54271-0`
 
-**EN** · Slide the launcher over the grey axle with one ear on each side. It can slip off until step 53 locks both forks.
+**EN** · Slide the launcher onto the grey axle, ears to the sides. Rest it flat with the axle pointing up until step 53 locks both forks.
 
-**NB** · Skyv utskyteren inn på den grå akslingen med ett øre på hver side. Den kan gli av til trinn 53 låser begge gaflene.
+**NB** · Skyv utskyteren inn på den grå akselen med ørene til sidene. La den ligge med akselen opp til trinn 53 låser begge gaflene.
 
-**RU** · Наденьте пусковой механизм на серую ось выступами в стороны. Он может соскользнуть, пока шаг 53 не закрепит обе вилки.
+**RU** · Наденьте пусковой механизм на серую ось выступами в стороны. Положите узел осью вверх до фиксации обеих вилок на шаге 53.
 
-**DE** · Schiebe den Werfer mit einer Lasche auf jeder Seite auf die graue Achse. Er kann abrutschen, bis Schritt 53 beide Gabeln sichert.
+**DE** · Schiebe den Werfer mit den Laschen seitlich auf die graue Achse. Lege die Einheit mit der Achse nach oben ab, bis Schritt 53 beide Gabeln sichert.
 
 ![SPIK3R · 040](steps/spik3r-040.png)
 
@@ -650,13 +650,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 12](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=12)
 
-**EN** · From the side, slide the red fork over the ear of the launcher. Fit the arm on the lower blue pin.
+**EN** · From the side, slide the red fork over the ear of the launcher. Fit the arm on the lower blue pin. Support the loose launcher until step 53.
 
-**NB** · Skyv den røde gaffelen inn fra siden over øret på utskyteren. Sett armen på den nederste blå tappen.
+**NB** · Skyv den røde gaffelen inn fra siden over øret på utskyteren. Sett armen på den nederste blå tappen. Støtt den løse utskyteren til trinn 53.
 
-**RU** · Заведите красную вилку сбоку на выступ пускового механизма. Наденьте рычаг на нижний синий штифт.
+**RU** · Заведите красную вилку сбоку на выступ пускового механизма. Наденьте рычаг на нижний синий штифт. Придерживайте пусковой механизм до шага 53.
 
-**DE** · Schiebe die rote Gabel von der Seite über die Lasche des Werfers. Stecke den Arm auf den unteren blauen Stift.
+**DE** · Schiebe die rote Gabel von der Seite über die Lasche des Werfers. Stecke den Arm auf den unteren blauen Stift. Halte den losen Werfer bis Schritt 53 fest.
 
 ![SPIK3R · 045](steps/spik3r-045.png)
 
@@ -720,13 +720,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 13](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=13)
 
-**EN** · From the side, slide the red fork over the ear of the launcher. Fit the arm on the lower blue pin.
+**EN** · From the side, slide the red fork over the ear of the launcher. Fit the arm on the lower blue pin. Support the loose launcher until step 53.
 
-**NB** · Skyv den røde gaffelen inn fra siden over øret på utskyteren. Sett armen på den nederste blå tappen.
+**NB** · Skyv den røde gaffelen inn fra siden over øret på utskyteren. Sett armen på den nederste blå tappen. Støtt den løse utskyteren til trinn 53.
 
-**RU** · Заведите красную вилку сбоку на выступ пускового механизма. Наденьте рычаг на нижний синий штифт.
+**RU** · Заведите красную вилку сбоку на выступ пускового механизма. Наденьте рычаг на нижний синий штифт. Придерживайте пусковой механизм до шага 53.
 
-**DE** · Schiebe die rote Gabel von der Seite über die Lasche des Werfers. Stecke den Arm auf den unteren blauen Stift.
+**DE** · Schiebe die rote Gabel von der Seite über die Lasche des Werfers. Stecke den Arm auf den unteren blauen Stift. Halte den losen Werfer bis Schritt 53 fest.
 
 ![SPIK3R · 050](steps/spik3r-050.png)
 
@@ -994,13 +994,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 26](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=26) · 3 × `54821-4`
 
-**EN** · Set the three balls aside. Leave the launcher empty while building.
+**EN** · Put the three balls away. Always leave the launcher empty.
 
-**NB** · Legg de tre ballene til side. La utskyteren være tom mens du bygger.
+**NB** · Legg bort de tre ballene. La alltid utskyteren være tom.
 
-**RU** · Отложите три шарика. Оставьте пусковой механизм пустым до конца сборки.
+**RU** · Уберите три шарика. Всегда оставляйте пусковой механизм пустым.
 
-**DE** · Lege die drei Kugeln beiseite. Lass den Werfer beim Bauen leer.
+**DE** · Lege die drei Kugeln weg. Lass den Werfer immer leer.
 
 ![SPIK3R · 069](steps/spik3r-069.png)
 
@@ -1260,13 +1260,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 32](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=32) · 1 × `4519-71`
 
-**EN** · Insert the grey axle. Leave two holes of length outside.
+**EN** · Insert the grey axle. Leave two holes of length outside. Hold the back end flush until step 88.
 
-**NB** · Sett inn den grå akselen. La den stikke ut to hull.
+**NB** · Sett inn den grå akselen. La den stikke ut to hull. Hold bakenden i flukt med bjelken til trinn 88.
 
-**RU** · Вставьте серую ось. Снаружи оставьте длину двух отверстий.
+**RU** · Вставьте серую ось. Снаружи оставьте длину двух отверстий. Держите задний конец вровень с балкой до шага 88.
 
-**DE** · Schiebe die graue Achse ein. Lass sie zwei Löcher weit herausragen.
+**DE** · Schiebe die graue Achse ein. Lass sie zwei Löcher weit herausragen. Halte das hintere Ende bis Schritt 88 bündig mit dem Balken.
 
 ![SPIK3R · 087](steps/spik3r-087.png)
 
@@ -1700,13 +1700,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 38](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=38) · 1 × `4519-71`
 
-**EN** · Insert the grey axle. Leave two holes of length outside.
+**EN** · Insert the grey axle. Leave two holes of length outside. Hold the back end flush until step 118.
 
-**NB** · Sett inn den grå akselen. La den stikke ut to hull.
+**NB** · Sett inn den grå akselen. La den stikke ut to hull. Hold bakenden i flukt med bjelken til trinn 118.
 
-**RU** · Вставьте серую ось. Снаружи оставьте длину двух отверстий.
+**RU** · Вставьте серую ось. Снаружи оставьте длину двух отверстий. Держите задний конец вровень с балкой до шага 118.
 
-**DE** · Schiebe die graue Achse ein. Lass sie zwei Löcher weit herausragen.
+**DE** · Schiebe die graue Achse ein. Lass sie zwei Löcher weit herausragen. Halte das hintere Ende bis Schritt 118 bündig mit dem Balken.
 
 ![SPIK3R · 117](steps/spik3r-117.png)
 
@@ -1892,7 +1892,7 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **EN** · Push the L beam onto the two black pins only. Point the short arm up and leave the axle below free.
 
-**NB** · Trykk L-bjelken på de to svarte tappene. Vend den korte armen opp og la akslingen nedenfor være fri.
+**NB** · Trykk L-bjelken bare på de to svarte tappene. Vend den korte armen opp og la akslingen nedenfor være fri.
 
 **RU** · Наденьте уголок только на два чёрных штифта коротким плечом вверх. Оставьте ось под ним свободной.
 
@@ -1906,7 +1906,7 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **EN** · Push the L beam onto the two black pins only. Point the short arm up and leave the axle below free.
 
-**NB** · Trykk L-bjelken på de to svarte tappene. Vend den korte armen opp og la akslingen nedenfor være fri.
+**NB** · Trykk L-bjelken bare på de to svarte tappene. Vend den korte armen opp og la akslingen nedenfor være fri.
 
 **RU** · Наденьте уголок только на два чёрных штифта коротким плечом вверх. Оставьте ось под ним свободной.
 
@@ -1990,13 +1990,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 42](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=42)
 
-**EN** · Push the tan pin through the grey block from below.
+**EN** · Push the tan pin through the grey block from below. Hold this loose unit until the beam locks it in step 154.
 
-**NB** · Skyv den beige tappen gjennom den grå klossen nedenfra.
+**NB** · Skyv den beige tappen gjennom den grå klossen nedenfra. Hold den løse delen til bjelken låser den i trinn 154.
 
-**RU** · Проденьте бежевый штифт через серый блок снизу.
+**RU** · Проденьте бежевый штифт через серый блок снизу. Придерживайте узел до крепления балкой на шаге 154.
 
-**DE** · Schiebe den beigen Stift von unten durch den grauen Block.
+**DE** · Schiebe den beigen Stift von unten durch den grauen Block. Halte die lose Einheit, bis der Balken sie in Schritt 154 sichert.
 
 ![SPIK3R · 137](steps/spik3r-137.png)
 
@@ -2048,13 +2048,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 42](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=42)
 
-**EN** · Push the tan pin through the grey block from below.
+**EN** · Push the tan pin through the grey block from below. Hold this loose unit until the beam locks it in step 159.
 
-**NB** · Skyv den beige tappen gjennom den grå klossen nedenfra.
+**NB** · Skyv den beige tappen gjennom den grå klossen nedenfra. Hold den løse delen til bjelken låser den i trinn 159.
 
-**RU** · Проденьте бежевый штифт через серый блок снизу.
+**RU** · Проденьте бежевый штифт через серый блок снизу. Придерживайте узел до крепления балкой на шаге 159.
 
-**DE** · Schiebe den beigen Stift von unten durch den grauen Block.
+**DE** · Schiebe den beigen Stift von unten durch den grauen Block. Halte die lose Einheit, bis der Balken sie in Schritt 159 sichert.
 
 ![SPIK3R · 141](steps/spik3r-141.png)
 
@@ -2106,13 +2106,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 42](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=42)
 
-**EN** · Push the tan pin through the grey block from below.
+**EN** · Push the tan pin through the grey block from below. Hold this loose unit until the beam locks it in step 164.
 
-**NB** · Skyv den beige tappen gjennom den grå klossen nedenfra.
+**NB** · Skyv den beige tappen gjennom den grå klossen nedenfra. Hold den løse delen til bjelken låser den i trinn 164.
 
-**RU** · Проденьте бежевый штифт через серый блок снизу.
+**RU** · Проденьте бежевый штифт через серый блок снизу. Придерживайте узел до крепления балкой на шаге 164.
 
-**DE** · Schiebe den beigen Stift von unten durch den grauen Block.
+**DE** · Schiebe den beigen Stift von unten durch den grauen Block. Halte die lose Einheit, bis der Balken sie in Schritt 164 sichert.
 
 ![SPIK3R · 145](steps/spik3r-145.png)
 
@@ -2164,13 +2164,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 42](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=42)
 
-**EN** · Push the tan pin through the grey block from below.
+**EN** · Push the tan pin through the grey block from below. Hold this loose unit until the beam locks it in step 169.
 
-**NB** · Skyv den beige tappen gjennom den grå klossen nedenfra.
+**NB** · Skyv den beige tappen gjennom den grå klossen nedenfra. Hold den løse delen til bjelken låser den i trinn 169.
 
-**RU** · Проденьте бежевый штифт через серый блок снизу.
+**RU** · Проденьте бежевый штифт через серый блок снизу. Придерживайте узел до крепления балкой на шаге 169.
 
-**DE** · Schiebe den beigen Stift von unten durch den grauen Block.
+**DE** · Schiebe den beigen Stift von unten durch den grauen Block. Halte die lose Einheit, bis der Balken sie in Schritt 169 sichert.
 
 ![SPIK3R · 149](steps/spik3r-149.png)
 
@@ -2234,13 +2234,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 43](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=43)
 
-**EN** · Press the beam onto the three pins from above. The ball sits towards the motor.
+**EN** · Hold all four loose units and turn the base back. Press the beam down onto three pins, ball towards the motor.
 
-**NB** · Trykk bjelken på de tre tappene ovenfra. Kulen sitter mot motoren.
+**NB** · Hold alle fire løse enhetene og snu understellet tilbake. Trykk bjelken ned på tre tapper med kulen mot motoren.
 
-**RU** · Наденьте балку на три штифта сверху. Шарик ближе к мотору.
+**RU** · Придерживая четыре узла, переверните основание обратно. Наденьте балку сверху на три штифта шариком к мотору.
 
-**DE** · Drücke den Balken von oben auf die drei Stifte. Die Kugel liegt näher am Motor.
+**DE** · Halte alle vier losen Teile und drehe das Fahrgestell zurück. Drücke den Balken von oben auf drei Stifte, die Kugel zum Motor.
 
 ![SPIK3R · 154](steps/spik3r-154.png)
 
@@ -2453,6 +2453,8 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 **DE** · Drücke den Balken von oben auf die drei Stifte. Die Kugel liegt näher am Motor.
 
 ![SPIK3R · 169](steps/spik3r-169.png)
+
+![SPIK3R · 169a](steps/spik3r-169a.png)
 
 ### 170 / 398
 
@@ -3948,13 +3950,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 58](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=58) · 1 × `32293-0`
 
-**EN** · Snap the long link onto the inner ball first. Swing its other end onto the ball by the leg.
+**EN** · Lift the middle leg slightly for clearance. Snap the long link onto the inner ball first. Swing its other end onto the ball by the leg.
 
-**NB** · Klikk det lange staget på den indre kulen først. Sving den andre enden inn på kulen ved beinet.
+**NB** · Løft midtbeinet litt for å få plass. Klikk det lange staget på den indre kulen først. Sving den andre enden inn på kulen ved beinet.
 
-**RU** · Защёлкните длинную тягу на внутреннем шарике. Поверните её и наденьте на шарик у ноги.
+**RU** · Слегка приподнимите среднюю ногу. Защёлкните длинную тягу на внутреннем шарике. Поверните её и наденьте на шарик у ноги.
 
-**DE** · Raste die lange Stange zuerst auf der inneren Kugel ein. Schwenke das andere Ende zur Kugel am Bein.
+**DE** · Hebe das mittlere Bein etwas an. Raste die lange Stange zuerst auf der inneren Kugel ein. Schwenke das andere Ende zur Kugel am Bein.
 
 ![SPIK3R · 271](steps/spik3r-271.png)
 
@@ -3964,13 +3966,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 58](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=58) · 1 × `32293-0`
 
-**EN** · Snap the long link onto the inner ball first. Swing its other end onto the ball by the leg.
+**EN** · Lift the middle leg slightly for clearance. Snap the long link onto the inner ball first. Swing its other end onto the ball by the leg.
 
-**NB** · Klikk det lange staget på den indre kulen først. Sving den andre enden inn på kulen ved beinet.
+**NB** · Løft midtbeinet litt for å få plass. Klikk det lange staget på den indre kulen først. Sving den andre enden inn på kulen ved beinet.
 
-**RU** · Защёлкните длинную тягу на внутреннем шарике. Поверните её и наденьте на шарик у ноги.
+**RU** · Слегка приподнимите среднюю ногу. Защёлкните длинную тягу на внутреннем шарике. Поверните её и наденьте на шарик у ноги.
 
-**DE** · Raste die lange Stange zuerst auf der inneren Kugel ein. Schwenke das andere Ende zur Kugel am Bein.
+**DE** · Hebe das mittlere Bein etwas an. Raste die lange Stange zuerst auf der inneren Kugel ein. Schwenke das andere Ende zur Kugel am Bein.
 
 ![SPIK3R · 272](steps/spik3r-272.png)
 
@@ -4284,13 +4286,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 62](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=62)
 
-**EN** · Connect the walking motor to B. Keep both loops away from the cranks.
+**EN** · Connect the walking motor to B. Keep both loops away from the cranks. Lead A is hidden in detail 1 and stays connected.
 
-**NB** · Koble gangmotoren til B. Hold begge løkkene unna veivene.
+**NB** · Koble gangmotoren til B. Hold begge løkkene unna veivene. Kabel A er skjult i detalj 1 og skal stå i.
 
-**RU** · Подключите мотор ног к B. Отведите обе петли от кривошипов.
+**RU** · Подключите мотор ног к B. Отведите обе петли от кривошипов. Кабель A скрыт на рисунке 1 и остаётся подключённым.
 
-**DE** · Verbinde den Laufmotor mit B. Halte beide Schlaufen von den Kurbeln fern.
+**DE** · Verbinde den Laufmotor mit B. Halte beide Schlaufen von den Kurbeln fern. Kabel A ist in Detail 1 verdeckt und bleibt angeschlossen.
 
 ![SPIK3R · 293](steps/spik3r-293.png)
 
@@ -4846,13 +4848,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 73](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=73)
 
-**EN** · Slip the open end of the claw around the grey block. Align all three holes.
+**EN** · Slip the open end of the claw around the grey block. Align all three holes. Hold the loose claw until step 334.
 
-**NB** · Skyv den åpne enden av kloen rundt den grå klossen. Rett inn alle tre hullene.
+**NB** · Skyv den åpne enden av kloen rundt den grå klossen. Rett inn alle tre hullene. Hold den løse kloen til trinn 334.
 
-**RU** · Наденьте открытый конец клешни на серый блок. Совместите все три отверстия.
+**RU** · Наденьте открытый конец клешни на серый блок. Совместите все три отверстия. Придерживайте клешню до шага 334.
 
-**DE** · Schiebe das offene Scherenende um den grauen Block. Richte alle drei Löcher aus.
+**DE** · Schiebe das offene Scherenende um den grauen Block. Richte alle drei Löcher aus. Halte die lose Schere bis Schritt 334 fest.
 
 ![SPIK3R · 331](steps/spik3r-331.png)
 
@@ -4860,13 +4862,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 73](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=73)
 
-**EN** · Slip the open end of the claw around the grey block. Align all three holes.
+**EN** · Slip the open end of the claw around the grey block. Align all three holes. Hold the loose claw until step 335.
 
-**NB** · Skyv den åpne enden av kloen rundt den grå klossen. Rett inn alle tre hullene.
+**NB** · Skyv den åpne enden av kloen rundt den grå klossen. Rett inn alle tre hullene. Hold den løse kloen til trinn 335.
 
-**RU** · Наденьте открытый конец клешни на серый блок. Совместите все три отверстия.
+**RU** · Наденьте открытый конец клешни на серый блок. Совместите все три отверстия. Придерживайте клешню до шага 335.
 
-**DE** · Schiebe das offene Scherenende um den grauen Block. Richte alle drei Löcher aus.
+**DE** · Schiebe das offene Scherenende um den grauen Block. Richte alle drei Löcher aus. Halte die lose Schere bis Schritt 335 fest.
 
 ![SPIK3R · 332](steps/spik3r-332.png)
 
@@ -4874,13 +4876,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 73](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=73) · 1 × `40490-0`
 
-**EN** · Hold the crossbar over the claws. Align the second hole at each end with a pivot.
+**EN** · Hold the loose claws until steps 334 and 335. Line up hole 2 from each end of the bar with the cross in each claw.
 
-**NB** · Hold tverrbjelken over klørne. Rett inn det andre hullet fra hver ende mot et ledd.
+**NB** · Hold de løse klørne til trinn 334 og 335. Rett inn hull 2 fra hver ende av bjelken over krysset i hver klo.
 
-**RU** · Держите поперечину над клешнями. Совместите второе отверстие с каждого края с шарниром.
+**RU** · Придерживайте клешни до шагов 334 и 335. Совместите отверстие 2 с каждого конца балки с крестовиной клешни.
 
-**DE** · Halte den Querbalken über die Scheren. Richte das zweite Loch von jedem Ende am Gelenk aus.
+**DE** · Halte die losen Scheren bis zu den Schritten 334 und 335. Richte Loch 2 von jedem Balkenende auf das Kreuz der jeweiligen Schere aus.
 
 ![SPIK3R · 333](steps/spik3r-333.png)
 
@@ -5058,17 +5060,19 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 75](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=75)
 
-**EN** · With the EV3 off and the launcher empty, turn the cam gently until the red claw tips touch. Stop there. Turn it back to open the claws. The blue area shows their path.
+**EN** · Turn the EV3 off and keep the launcher empty. Turn the cam gently and stop when the red tips touch. Turn back until both claws open wide.
 
-**NB** · Med EV3 avslått og utskyteren tom dreier du kammen forsiktig til de røde klospissene møtes. Stopp der. Drei tilbake for å åpne klørne. Det blå feltet viser banen.
+**NB** · Slå av EV3 og hold utskyteren tom. Drei kammen forsiktig og stopp når de røde spissene møtes. Drei tilbake til begge klørne er helt åpne.
 
-**RU** · Выключите EV3 и убедитесь, что пусковой механизм пуст. Осторожно поверните кулачок до касания красных концов клешней. Поверните кулачок обратно, чтобы раскрыть клешни. Голубая область показывает путь клешней.
+**RU** · Выключите EV3 и проверьте, что пусковой механизм пуст. Плавно поверните кулачок и остановитесь при касании красных концов. Поверните обратно до полного раскрытия клешней.
 
-**DE** · Drehe bei ausgeschaltetem EV3 und leerem Werfer die Nocke vorsichtig, bis sich die roten Spitzen berühren. Halte dort an. Drehe zurück, um die Scheren zu öffnen. Die blaue Fläche zeigt ihren Weg.
+**DE** · EV3 aus, Werfer leer. Drehe die Nocke vorsichtig und halte an, wenn sich die roten Spitzen berühren. Drehe bis zur vollen Öffnung zurück.
 
 ![SPIK3R · 345](steps/spik3r-345.png)
 
 ![SPIK3R · 345a](steps/spik3r-345a.png)
+
+![SPIK3R · 345b](steps/spik3r-345b.png)
 
 ## Infrared sensor · IR-sensor · ИК-датчик · Infrarotsensor
 
@@ -5824,13 +5828,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 26](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=26)
 
-**EN** · Aim away from people and animals. Before play, lift off the white tip as one piece. Drop in one ball at a time and refit the tip.
+**EN** · Switch off the EV3 and keep the launcher empty. Open the claws with the cam pins level. Swing the circled hole in the white tip directly above the tail hub.
 
-**NB** · Sikt bort fra mennesker og dyr. Løft av den hvite spissen i ett stykke før lek. Legg i én ball om gangen og sett spissen på igjen.
+**NB** · Slå av EV3 og hold utskyteren tom. Åpne klørne med kamtappene i samme høyde. Sving det markerte hullet i den hvite spissen rett over halenavet.
 
-**RU** · Направьте хвост в сторону от людей и животных. Перед игрой снимите белый наконечник целиком. Вложите шарики по одному и верните наконечник на место.
+**RU** · Выключите EV3 и оставьте пусковой механизм пустым. Раскройте клешни, выровняв штифты кулачков по высоте. Поставьте отмеченное отверстие белого наконечника прямо над осью хвоста.
 
-**DE** · Ziele nie auf Menschen oder Tiere. Ziehe vor dem Spielen die weiße Spitze am Stück ab. Lege die Kugeln einzeln ein und setze die Spitze wieder auf.
+**DE** · Schalte den EV3 aus und lass den Werfer leer. Öffne die Scheren mit beiden Nockenstiften auf gleicher Höhe. Schwenke das markierte Loch in der weißen Spitze senkrecht über die Schwanznabe.
 
 ![SPIK3R · 397](steps/spik3r-397.png)
 
@@ -5842,13 +5846,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 87](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=87)
 
-**EN** · Keep the bug separate. Keep fingers away from the claws and legs.
+**EN** · Keep the bug separate and aim away from people and animals. Keep clear of claws, legs and tail. Read PYTHON.md in Model files before running.
 
-**NB** · La billen stå for seg selv. Hold fingrene unna klør og bein.
+**NB** · Hold billen for seg selv og sikt bort fra mennesker og dyr. Hold avstand til klør, bein og hale. Les PYTHON.md i Modellfiler før start.
 
-**RU** · Жук остаётся отдельно. Не подносите пальцы к клешням и ногам.
+**RU** · Держите жука отдельно, направляйте хвост в сторону от людей и животных. Не приближайтесь к клешням, ногам и хвосту. Перед запуском прочитайте PYTHON.md в разделе «Файлы модели».
 
-**DE** · Lass den Käfer frei stehen. Halte die Finger von Scheren und Beinen fern.
+**DE** · Halte den Käfer getrennt und ziele nie auf Menschen oder Tiere. Halte Abstand zu Scheren, Beinen und Schwanz. Lies vor dem Start PYTHON.md unter Modelldateien.
 
 ![SPIK3R · 398](steps/spik3r-398.png)
 
@@ -5858,13 +5862,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 26](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=26)
 
-**EN** · Switch off the EV3. Lift off the white tip. Empty the launcher and put the tip back.
+**EN** · Switch off the EV3, aim away from people and tilt the tail forward as shown. Lift off the white tip. Check that the launcher is empty and refit the tip.
 
-**NB** · Slå av EV3. Løft av den hvite spissen. Tøm utskyteren og sett spissen på igjen.
+**NB** · Slå av EV3, sikt bort fra folk og vipp halen frem som vist. Løft av den hvite spissen. Sjekk at utskyteren er tom og sett spissen tilbake.
 
-**RU** · Выключите EV3. Снимите белый наконечник. Выньте все шарики и установите наконечник обратно.
+**RU** · Выключите EV3, направьте хвост в сторону от людей и наклоните вперёд по рисунку. Снимите белый наконечник. Проверьте, что пусковой механизм пуст, и верните наконечник.
 
-**DE** · Schalte den EV3 aus. Ziehe die weiße Spitze ab. Leere den Werfer und stecke die Spitze wieder auf.
+**DE** · Schalte den EV3 aus, ziele von Personen weg und neige den Schwanz wie gezeigt vor. Ziehe die weiße Spitze ab. Prüfe, ob der Werfer leer ist, und setze die Spitze wieder auf.
 
 ![SPIK3R · 399](steps/spik3r-399.png)
 
@@ -5890,13 +5894,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 24](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=24)
 
-**EN** · Leave the cables plugged in. Lift the EV3 with its two side panels about 4 cm off the four grey pins. Ask someone to hold it.
+**EN** · Leave the cables plugged in. Lift the EV3 and both panels off the four grey pins by at most 38 mm. Ask someone to hold it clear of the launcher.
 
-**NB** · La kablene stå i. Løft EV3 med sidepanelene omtrent 4 cm av de fire grå tappene. Be noen holde den.
+**NB** · La kablene stå i. Løft EV3 med begge sidepanelene høyst 38 mm av de fire grå tappene. Be noen holde den unna utskyteren.
 
-**RU** · Оставьте кабели подключёнными. Поднимите EV3 с боковыми панелями примерно на 4 см с четырёх серых штифтов. Попросите кого-нибудь подержать его.
+**RU** · Оставьте кабели подключёнными. Поднимите EV3 с обеими панелями с четырёх серых штифтов не более чем на 38 мм. Попросите помощника удерживать блок вдали от пускового механизма.
 
-**DE** · Lass die Kabel eingesteckt. Hebe den EV3 mit beiden Seitenverkleidungen etwa 4 cm von den vier grauen Stiften ab. Bitte jemanden, ihn zu halten.
+**DE** · Lass die Kabel eingesteckt. Hebe den EV3 mit beiden Seitenverkleidungen höchstens 38 mm von den vier grauen Stiften ab. Bitte jemanden, ihn vom Werfer fernzuhalten.
 
 ![SPIK3R · 401](steps/spik3r-401.png)
 
@@ -5904,13 +5908,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 24](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=24)
 
-**EN** · Release both clips and lift off the lid. Replace all six AA cells. Put everything back in reverse order.
+**EN** · Release both speaker-side clips and support the cells as you lift the lid. Replace all six AA cells. Refit everything in reverse order.
 
-**NB** · Løsne begge klipsene og ta av lokket. Bytt alle seks AA-batteriene. Sett alt tilbake i motsatt rekkefølge.
+**NB** · Løsne begge klipsene ved høyttaleren og støtt batteriene når du tar av lokket. Bytt alle seks AA-batteriene. Sett alt tilbake i omvendt rekkefølge.
 
-**RU** · Отожмите обе защёлки и снимите крышку. Замените все шесть батареек AA. Соберите всё в обратном порядке.
+**RU** · Освободите обе защёлки у динамика и снимите крышку, придерживая батарейки. Замените все шесть батареек AA. Соберите в обратном порядке.
 
-**DE** · Löse beide Laschen und nimm den Deckel ab. Wechsle alle sechs AA-Batterien. Baue alles in umgekehrter Reihenfolge wieder zusammen.
+**DE** · Löse beide Clips am Lautsprecher und halte die Zellen beim Abnehmen des Deckels fest. Wechsle alle sechs AA-Zellen. Baue alles in umgekehrter Reihenfolge ein.
 
 ![SPIK3R · 402](steps/spik3r-402.png)
 

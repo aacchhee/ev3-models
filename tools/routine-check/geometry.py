@@ -104,13 +104,17 @@ def loose_assemblies(path):
         from step_plan import part_rows
     finally:
         sys.path.pop(0)
-    keys = [k for k, _ in part_rows(path.read_text(encoding='utf8').splitlines())]
+    placed = list(part_rows(path.read_text(encoding='utf8').splitlines()))
+    keys = [k for k, _ in placed]
+    # A ball stored outside a launcher is a complete object on its own.
+    balls = {k for k, line in placed if line.split()[-1] == '54821.dat'}
     positions = {k: i for i, k in enumerate(keys)}
     if len(positions) != len(keys):
         raise ValueError('Duplicate placement in ' + str(path))
     objects, seen = set(), set()
     for ids in plan['loose']:
-        if (len(ids) < 2 or len(set(ids)) != len(ids) or seen.intersection(ids)
+        single_ball = len(ids) == 1 and ids[0] in balls
+        if ((len(ids) < 2 and not single_ball) or len(set(ids)) != len(ids) or seen.intersection(ids)
                 or not set(ids) <= positions.keys()):
             raise ValueError('Invalid loose assembly in ' + str(file))
         seen.update(ids)

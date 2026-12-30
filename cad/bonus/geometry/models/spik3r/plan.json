@@ -32,7 +32,7 @@
     "Tail and launcher",
     "Hale og utskyter",
     "Хвост и пусковой механизм",
-    "Schwanz und Abschussvorrichtung"
+    "Schwanz und Werfer"
    ]
   },
   {
@@ -2014,16 +2014,20 @@
    ],
    "text": [
     [
-     "Slide the launcher over the grey axle with one ear on each side. It can slip off until step 53 locks both forks."
+     "Slide the launcher onto the grey axle, ears to the sides.",
+     "Rest it flat with the axle pointing up until step 53 locks both forks."
     ],
     [
-     "Skyv utskyteren inn på den grå akslingen med ett øre på hver side. Den kan gli av til trinn 53 låser begge gaflene."
+     "Skyv utskyteren inn på den grå akselen med ørene til sidene.",
+     "La den ligge med akselen opp til trinn 53 låser begge gaflene."
     ],
     [
-     "Наденьте пусковой механизм на серую ось выступами в стороны. Он может соскользнуть, пока шаг 53 не закрепит обе вилки."
+     "Наденьте пусковой механизм на серую ось выступами в стороны.",
+     "Положите узел осью вверх до фиксации обеих вилок на шаге 53."
     ],
     [
-     "Schiebe den Werfer mit einer Lasche auf jeder Seite auf die graue Achse. Er kann abrutschen, bis Schritt 53 beide Gabeln sichert."
+     "Schiebe den Werfer mit den Laschen seitlich auf die graue Achse.",
+     "Lege die Einheit mit der Achse nach oben ab, bis Schritt 53 beide Gabeln sichert."
     ]
    ],
    "only": [
@@ -2274,16 +2278,20 @@
    ],
    "text": [
     [
-     "From the side, slide the red fork over the ear of the launcher. Fit the arm on the lower blue pin."
+     "From the side, slide the red fork over the ear of the launcher. Fit the arm on the lower blue pin.",
+     "Support the loose launcher until step 53."
     ],
     [
-     "Skyv den røde gaffelen inn fra siden over øret på utskyteren. Sett armen på den nederste blå tappen."
+     "Skyv den røde gaffelen inn fra siden over øret på utskyteren. Sett armen på den nederste blå tappen.",
+     "Støtt den løse utskyteren til trinn 53."
     ],
     [
-     "Заведите красную вилку сбоку на выступ пускового механизма. Наденьте рычаг на нижний синий штифт."
+     "Заведите красную вилку сбоку на выступ пускового механизма. Наденьте рычаг на нижний синий штифт.",
+     "Придерживайте пусковой механизм до шага 53."
     ],
     [
-     "Schiebe die rote Gabel von der Seite über die Lasche des Werfers. Stecke den Arm auf den unteren blauen Stift."
+     "Schiebe die rote Gabel von der Seite über die Lasche des Werfers. Stecke den Arm auf den unteren blauen Stift.",
+     "Halte den losen Werfer bis Schritt 53 fest."
     ]
    ],
    "only": [
@@ -2536,16 +2544,20 @@
    ],
    "text": [
     [
-     "From the side, slide the red fork over the ear of the launcher. Fit the arm on the lower blue pin."
+     "From the side, slide the red fork over the ear of the launcher. Fit the arm on the lower blue pin.",
+     "Support the loose launcher until step 53."
     ],
     [
-     "Skyv den røde gaffelen inn fra siden over øret på utskyteren. Sett armen på den nederste blå tappen."
+     "Skyv den røde gaffelen inn fra siden over øret på utskyteren. Sett armen på den nederste blå tappen.",
+     "Støtt den løse utskyteren til trinn 53."
     ],
     [
-     "Заведите красную вилку сбоку на выступ пускового механизма. Наденьте рычаг на нижний синий штифт."
+     "Заведите красную вилку сбоку на выступ пускового механизма. Наденьте рычаг на нижний синий штифт.",
+     "Придерживайте пусковой механизм до шага 53."
     ],
     [
-     "Schiebe die rote Gabel von der Seite über die Lasche des Werfers. Stecke den Arm auf den unteren blauen Stift."
+     "Schiebe die rote Gabel von der Seite über die Lasche des Werfers. Stecke den Arm auf den unteren blauen Stift.",
+     "Halte den losen Werfer bis Schritt 53 fest."
     ]
    ],
    "only": [
@@ -3899,16 +3911,20 @@
    ],
    "text": [
     [
-     "Set the three balls aside. Leave the launcher empty while building."
+     "Put the three balls away.",
+     "Always leave the launcher empty."
     ],
     [
-     "Legg de tre ballene til side. La utskyteren være tom mens du bygger."
+     "Legg bort de tre ballene.",
+     "La alltid utskyteren være tom."
     ],
     [
-     "Отложите три шарика. Оставьте пусковой механизм пустым до конца сборки."
+     "Уберите три шарика.",
+     "Всегда оставляйте пусковой механизм пустым."
     ],
     [
-     "Lege die drei Kugeln beiseite. Lass den Werfer beim Bauen leer."
+     "Lege die drei Kugeln weg.",
+     "Lass den Werfer immer leer."
     ]
    ],
    "only": []
@@ -4679,16 +4695,20 @@
    ],
    "text": [
     [
-     "Insert the grey axle. Leave two holes of length outside."
+     "Insert the grey axle. Leave two holes of length outside.",
+     "Hold the back end flush until step 88."
     ],
     [
-     "Sett inn den grå akselen. La den stikke ut to hull."
+     "Sett inn den grå akselen. La den stikke ut to hull.",
+     "Hold bakenden i flukt med bjelken til trinn 88."
     ],
     [
-     "Вставьте серую ось. Снаружи оставьте длину двух отверстий."
+     "Вставьте серую ось. Снаружи оставьте длину двух отверстий.",
+     "Держите задний конец вровень с балкой до шага 88."
     ],
     [
-     "Schiebe die graue Achse ein. Lass sie zwei Löcher weit herausragen."
+     "Schiebe die graue Achse ein. Lass sie zwei Löcher weit herausragen.",
+     "Halte das hintere Ende bis Schritt 88 bündig mit dem Balken."
     ]
    ],
    "pull": [
@@ -6052,16 +6072,20 @@
    ],
    "text": [
     [
-     "Insert the grey axle. Leave two holes of length outside."
+     "Insert the grey axle. Leave two holes of length outside.",
+     "Hold the back end flush until step 118."
     ],
     [
-     "Sett inn den grå akselen. La den stikke ut to hull."
+     "Sett inn den grå akselen. La den stikke ut to hull.",
+     "Hold bakenden i flukt med bjelken til trinn 118."
     ],
     [
-     "Вставьте серую ось. Снаружи оставьте длину двух отверстий."
+     "Вставьте серую ось. Снаружи оставьте длину двух отверстий.",
+     "Держите задний конец вровень с балкой до шага 118."
     ],
     [
-     "Schiebe die graue Achse ein. Lass sie zwei Löcher weit herausragen."
+     "Schiebe die graue Achse ein. Lass sie zwei Löcher weit herausragen.",
+     "Halte das hintere Ende bis Schritt 118 bündig mit dem Balken."
     ]
    ],
    "pull": [
@@ -6613,7 +6637,7 @@
      "Push the L beam onto the two black pins only. Point the short arm up and leave the axle below free."
     ],
     [
-     "Trykk L-bjelken på de to svarte tappene. Vend den korte armen opp og la akslingen nedenfor være fri."
+     "Trykk L-bjelken bare på de to svarte tappene. Vend den korte armen opp og la akslingen nedenfor være fri."
     ],
     [
      "Наденьте уголок только на два чёрных штифта коротким плечом вверх. Оставьте ось под ним свободной."
@@ -6652,7 +6676,7 @@
      "Push the L beam onto the two black pins only. Point the short arm up and leave the axle below free."
     ],
     [
-     "Trykk L-bjelken på de to svarte tappene. Vend den korte armen opp og la akslingen nedenfor være fri."
+     "Trykk L-bjelken bare på de to svarte tappene. Vend den korte armen opp og la akslingen nedenfor være fri."
     ],
     [
      "Наденьте уголок только на два чёрных штифта коротким плечом вверх. Оставьте ось под ним свободной."
@@ -6888,16 +6912,20 @@
    ],
    "text": [
     [
-     "Push the tan pin through the grey block from below."
+     "Push the tan pin through the grey block from below.",
+     "Hold this loose unit until the beam locks it in step 154."
     ],
     [
-     "Skyv den beige tappen gjennom den grå klossen nedenfra."
+     "Skyv den beige tappen gjennom den grå klossen nedenfra.",
+     "Hold den løse delen til bjelken låser den i trinn 154."
     ],
     [
-     "Проденьте бежевый штифт через серый блок снизу."
+     "Проденьте бежевый штифт через серый блок снизу.",
+     "Придерживайте узел до крепления балкой на шаге 154."
     ],
     [
-     "Schiebe den beigen Stift von unten durch den grauen Block."
+     "Schiebe den beigen Stift von unten durch den grauen Block.",
+     "Halte die lose Einheit, bis der Balken sie in Schritt 154 sichert."
     ]
    ],
    "join": [
@@ -7053,16 +7081,20 @@
    ],
    "text": [
     [
-     "Push the tan pin through the grey block from below."
+     "Push the tan pin through the grey block from below.",
+     "Hold this loose unit until the beam locks it in step 159."
     ],
     [
-     "Skyv den beige tappen gjennom den grå klossen nedenfra."
+     "Skyv den beige tappen gjennom den grå klossen nedenfra.",
+     "Hold den løse delen til bjelken låser den i trinn 159."
     ],
     [
-     "Проденьте бежевый штифт через серый блок снизу."
+     "Проденьте бежевый штифт через серый блок снизу.",
+     "Придерживайте узел до крепления балкой на шаге 159."
     ],
     [
-     "Schiebe den beigen Stift von unten durch den grauen Block."
+     "Schiebe den beigen Stift von unten durch den grauen Block.",
+     "Halte die lose Einheit, bis der Balken sie in Schritt 159 sichert."
     ]
    ],
    "join": [
@@ -7218,16 +7250,20 @@
    ],
    "text": [
     [
-     "Push the tan pin through the grey block from below."
+     "Push the tan pin through the grey block from below.",
+     "Hold this loose unit until the beam locks it in step 164."
     ],
     [
-     "Skyv den beige tappen gjennom den grå klossen nedenfra."
+     "Skyv den beige tappen gjennom den grå klossen nedenfra.",
+     "Hold den løse delen til bjelken låser den i trinn 164."
     ],
     [
-     "Проденьте бежевый штифт через серый блок снизу."
+     "Проденьте бежевый штифт через серый блок снизу.",
+     "Придерживайте узел до крепления балкой на шаге 164."
     ],
     [
-     "Schiebe den beigen Stift von unten durch den grauen Block."
+     "Schiebe den beigen Stift von unten durch den grauen Block.",
+     "Halte die lose Einheit, bis der Balken sie in Schritt 164 sichert."
     ]
    ],
    "join": [
@@ -7383,16 +7419,20 @@
    ],
    "text": [
     [
-     "Push the tan pin through the grey block from below."
+     "Push the tan pin through the grey block from below.",
+     "Hold this loose unit until the beam locks it in step 169."
     ],
     [
-     "Skyv den beige tappen gjennom den grå klossen nedenfra."
+     "Skyv den beige tappen gjennom den grå klossen nedenfra.",
+     "Hold den løse delen til bjelken låser den i trinn 169."
     ],
     [
-     "Проденьте бежевый штифт через серый блок снизу."
+     "Проденьте бежевый штифт через серый блок снизу.",
+     "Придерживайте узел до крепления балкой на шаге 169."
     ],
     [
-     "Schiebe den beigen Stift von unten durch den grauen Block."
+     "Schiebe den beigen Stift von unten durch den grauen Block.",
+     "Halte die lose Einheit, bis der Balken sie in Schritt 169 sichert."
     ]
    ],
    "join": [
@@ -7583,16 +7623,20 @@
    ],
    "text": [
     [
-     "Press the beam onto the three pins from above. The ball sits towards the motor."
+     "Hold all four loose units and turn the base back.",
+     "Press the beam down onto three pins, ball towards the motor."
     ],
     [
-     "Trykk bjelken på de tre tappene ovenfra. Kulen sitter mot motoren."
+     "Hold alle fire løse enhetene og snu understellet tilbake.",
+     "Trykk bjelken ned på tre tapper med kulen mot motoren."
     ],
     [
-     "Наденьте балку на три штифта сверху. Шарик ближе к мотору."
+     "Придерживая четыре узла, переверните основание обратно.",
+     "Наденьте балку сверху на три штифта шариком к мотору."
     ],
     [
-     "Drücke den Balken von oben auf die drei Stifte. Die Kugel liegt näher am Motor."
+     "Halte alle vier losen Teile und drehe das Fahrgestell zurück.",
+     "Drücke den Balken von oben auf drei Stifte, die Kugel zum Motor."
     ]
    ],
    "join": [
@@ -8224,9 +8268,9 @@
       180
      ],
      [
-      -0.0,
-      -90.0,
-      -0.0
+      0,
+      -50,
+      0
      ]
     ]
    ]
@@ -13104,15 +13148,19 @@
    ],
    "text": [
     [
+     "Lift the middle leg slightly for clearance.",
      "Snap the long link onto the inner ball first. Swing its other end onto the ball by the leg."
     ],
     [
+     "Løft midtbeinet litt for å få plass.",
      "Klikk det lange staget på den indre kulen først. Sving den andre enden inn på kulen ved beinet."
     ],
     [
+     "Слегка приподнимите среднюю ногу.",
      "Защёлкните длинную тягу на внутреннем шарике. Поверните её и наденьте на шарик у ноги."
     ],
     [
+     "Hebe das mittlere Bein etwas an.",
      "Raste die lange Stange zuerst auf der inneren Kugel ein. Schwenke das andere Ende zur Kugel am Bein."
     ]
    ],
@@ -13122,35 +13170,9 @@
       275
      ],
      [
-      -0.0,
-      -48.0,
-      -0.0
-     ]
-    ]
-   ],
-   "arrows": [
-    [
-     [
-      130.0,
-      -120.28,
-      -20.0
-     ],
-     [
-      130.0,
-      -94.28,
-      -20.0
-     ]
-    ],
-    [
-     [
-      99.896896,
-      -118.28,
-      -177.129888
-     ],
-     [
-      99.896896,
-      -92.28,
-      -177.129888
+      0,
+      0,
+      0
      ]
     ]
    ],
@@ -13169,15 +13191,19 @@
    ],
    "text": [
     [
+     "Lift the middle leg slightly for clearance.",
      "Snap the long link onto the inner ball first. Swing its other end onto the ball by the leg."
     ],
     [
+     "Løft midtbeinet litt for å få plass.",
      "Klikk det lange staget på den indre kulen først. Sving den andre enden inn på kulen ved beinet."
     ],
     [
+     "Слегка приподнимите среднюю ногу.",
      "Защёлкните длинную тягу на внутреннем шарике. Поверните её и наденьте на шарик у ноги."
     ],
     [
+     "Hebe das mittlere Bein etwas an.",
      "Raste die lange Stange zuerst auf der inneren Kugel ein. Schwenke das andere Ende zur Kugel am Bein."
     ]
    ],
@@ -13187,35 +13213,9 @@
       276
      ],
      [
-      -0.0,
-      -48.0,
-      -0.0
-     ]
-    ]
-   ],
-   "arrows": [
-    [
-     [
-      130.0,
-      -120.28,
-      20.0
-     ],
-     [
-      130.0,
-      -94.28,
-      20.0
-     ]
-    ],
-    [
-     [
-      99.896896,
-      -118.28,
-      177.129888
-     ],
-     [
-      99.896896,
-      -92.28,
-      177.129888
+      0,
+      0,
+      0
      ]
     ]
    ],
@@ -13387,9 +13387,9 @@
     281
    ],
    "eye": [
-    -0.886,
-    -0.338,
-    0.317
+    -0.693,
+    -0.37,
+    0.618
    ],
    "text": [
     [
@@ -13411,35 +13411,9 @@
       281
      ],
      [
-      -0.0,
-      -48.0,
-      -0.0
-     ]
-    ]
-   ],
-   "arrows": [
-    [
-     [
-      -130.0,
-      -80.28,
-      20.0
-     ],
-     [
-      -130.0,
-      -54.28,
-      20.0
-     ]
-    ],
-    [
-     [
-      -99.26208,
-      -118.28,
-      172.35216
-     ],
-     [
-      -99.26208,
-      -92.28,
-      172.35216
+      0,
+      0,
+      0
      ]
     ]
    ],
@@ -13452,9 +13426,9 @@
     282
    ],
    "eye": [
-    -0.883,
-    -0.34,
-    -0.324
+    -0.693,
+    -0.37,
+    -0.618
    ],
    "text": [
     [
@@ -13476,35 +13450,9 @@
       282
      ],
      [
-      -0.0,
-      -48.0,
-      -0.0
-     ]
-    ]
-   ],
-   "arrows": [
-    [
-     [
-      -130.0,
-      -80.28,
-      -20.0
-     ],
-     [
-      -130.0,
-      -54.28,
-      -20.0
-     ]
-    ],
-    [
-     [
-      -99.26208,
-      -118.28,
-      -172.35216
-     ],
-     [
-      -99.26208,
-      -92.28,
-      -172.35216
+      0,
+      0,
+      0
      ]
     ]
    ],
@@ -14271,16 +14219,20 @@
    ],
    "text": [
     [
-     "Connect the walking motor to B. Keep both loops away from the cranks."
+     "Connect the walking motor to B. Keep both loops away from the cranks.",
+     "Lead A is hidden in detail 1 and stays connected."
     ],
     [
-     "Koble gangmotoren til B. Hold begge løkkene unna veivene."
+     "Koble gangmotoren til B. Hold begge løkkene unna veivene.",
+     "Kabel A er skjult i detalj 1 og skal stå i."
     ],
     [
-     "Подключите мотор ног к B. Отведите обе петли от кривошипов."
+     "Подключите мотор ног к B. Отведите обе петли от кривошипов.",
+     "Кабель A скрыт на рисунке 1 и остаётся подключённым."
     ],
     [
-     "Verbinde den Laufmotor mit B. Halte beide Schlaufen von den Kurbeln fern."
+     "Verbinde den Laufmotor mit B. Halte beide Schlaufen von den Kurbeln fern.",
+     "Kabel A ist in Detail 1 verdeckt und bleibt angeschlossen."
     ]
    ],
    "closeup": 0
@@ -14627,9 +14579,9 @@
       298
      ],
      [
-      93.0,
-      0.0,
-      0.0
+      52,
+      0,
+      0
      ]
     ]
    ]
@@ -15966,16 +15918,20 @@
    ],
    "text": [
     [
-     "Slip the open end of the claw around the grey block. Align all three holes."
+     "Slip the open end of the claw around the grey block. Align all three holes.",
+     "Hold the loose claw until step 334."
     ],
     [
-     "Skyv den åpne enden av kloen rundt den grå klossen. Rett inn alle tre hullene."
+     "Skyv den åpne enden av kloen rundt den grå klossen. Rett inn alle tre hullene.",
+     "Hold den løse kloen til trinn 334."
     ],
     [
-     "Наденьте открытый конец клешни на серый блок. Совместите все три отверстия."
+     "Наденьте открытый конец клешни на серый блок. Совместите все три отверстия.",
+     "Придерживайте клешню до шага 334."
     ],
     [
-     "Schiebe das offene Scherenende um den grauen Block. Richte alle drei Löcher aus."
+     "Schiebe das offene Scherenende um den grauen Block. Richte alle drei Löcher aus.",
+     "Halte die lose Schere bis Schritt 334 fest."
     ]
    ],
    "join": [
@@ -16042,16 +15998,20 @@
    ],
    "text": [
     [
-     "Slip the open end of the claw around the grey block. Align all three holes."
+     "Slip the open end of the claw around the grey block. Align all three holes.",
+     "Hold the loose claw until step 335."
     ],
     [
-     "Skyv den åpne enden av kloen rundt den grå klossen. Rett inn alle tre hullene."
+     "Skyv den åpne enden av kloen rundt den grå klossen. Rett inn alle tre hullene.",
+     "Hold den løse kloen til trinn 335."
     ],
     [
-     "Наденьте открытый конец клешни на серый блок. Совместите все три отверстия."
+     "Наденьте открытый конец клешни на серый блок. Совместите все три отверстия.",
+     "Придерживайте клешню до шага 335."
     ],
     [
-     "Schiebe das offene Scherenende um den grauen Block. Richte alle drei Löcher aus."
+     "Schiebe das offene Scherenende um den grauen Block. Richte alle drei Löcher aus.",
+     "Halte die lose Schere bis Schritt 335 fest."
     ]
    ],
    "join": [
@@ -16114,22 +16074,26 @@
     333
    ],
    "eye": [
-    0.0,
-    -0.9,
-    -1.0
+    0.32,
+    -1,
+    -0.72
    ],
    "text": [
     [
-     "Hold the crossbar over the claws. Align the second hole at each end with a pivot."
+     "Hold the loose claws until steps 334 and 335.",
+     "Line up hole 2 from each end of the bar with the cross in each claw."
     ],
     [
-     "Hold tverrbjelken over klørne. Rett inn det andre hullet fra hver ende mot et ledd."
+     "Hold de løse klørne til trinn 334 og 335.",
+     "Rett inn hull 2 fra hver ende av bjelken over krysset i hver klo."
     ],
     [
-     "Держите поперечину над клешнями. Совместите второе отверстие с каждого края с шарниром."
+     "Придерживайте клешни до шагов 334 и 335.",
+     "Совместите отверстие 2 с каждого конца балки с крестовиной клешни."
     ],
     [
-     "Halte den Querbalken über die Scheren. Richte das zweite Loch von jedem Ende am Gelenk aus."
+     "Halte die losen Scheren bis zu den Schritten 334 und 335.",
+     "Richte Loch 2 von jedem Balkenende auf das Kreuz der jeweiligen Schere aus."
     ]
    ],
    "pull": [
@@ -16147,26 +16111,26 @@
    "arrows": [
     [
      [
-      -60.0,
-      -150.0,
-      -220.0
+      -60,
+      -155,
+      -220
      ],
      [
-      -60.0,
-      -93.3,
-      -220.0
+      -60,
+      -72,
+      -220
      ]
     ],
     [
      [
-      60.0,
-      -150.0,
-      -220.0
+      60,
+      -155,
+      -220
      ],
      [
-      60.0,
-      -93.3,
-      -220.0
+      60,
+      -72,
+      -220
      ]
     ]
    ],
@@ -16657,7 +16621,7 @@
      [
       0,
       0,
-      -86
+      -38
      ]
     ]
    ],
@@ -16666,24 +16630,24 @@
      [
       -20.0,
       -38.0,
-      -342.8
+      -308.8
      ],
      [
       -20.0,
       -38.0,
-      -294.92
+      -291.92
      ]
     ],
     [
      [
       -119.50866,
       -38.0,
-      -332.89914
+      -298.89914
      ],
      [
       -119.50866,
       -38.0,
-      -285.01914
+      -282.01914
      ]
     ]
    ],
@@ -16722,7 +16686,7 @@
      [
       0,
       0,
-      -86
+      -38
      ]
     ]
    ],
@@ -16731,24 +16695,24 @@
      [
       20.0,
       -38.0,
-      -342.8
+      -308.8
      ],
      [
       20.0,
       -38.0,
-      -294.92
+      -291.92
      ]
     ],
     [
      [
       119.50866,
       -38.0,
-      -332.89914
+      -298.89914
      ],
      [
       119.50866,
       -38.0,
-      -285.01914
+      -282.01914
      ]
     ]
    ],
@@ -16759,26 +16723,59 @@
    "page": 75,
    "refs": [],
    "eye": [
-    0.61,
-    -1.0,
-    -0.68
+    0.17,
+    -0.5,
+    -1
    ],
    "text": [
     [
-     "With the EV3 off and the launcher empty, turn the cam gently until the red claw tips touch. Stop there.",
-     "Turn it back to open the claws. The blue area shows their path."
+     "Turn the EV3 off and keep the launcher empty.",
+     "Turn the cam gently and stop when the red tips touch.",
+     "Turn back until both claws open wide."
     ],
     [
-     "Med EV3 avslått og utskyteren tom dreier du kammen forsiktig til de røde klospissene møtes. Stopp der.",
-     "Drei tilbake for å åpne klørne. Det blå feltet viser banen."
+     "Slå av EV3 og hold utskyteren tom.",
+     "Drei kammen forsiktig og stopp når de røde spissene møtes.",
+     "Drei tilbake til begge klørne er helt åpne."
     ],
     [
-     "Выключите EV3 и убедитесь, что пусковой механизм пуст. Осторожно поверните кулачок до касания красных концов клешней.",
-     "Поверните кулачок обратно, чтобы раскрыть клешни. Голубая область показывает путь клешней."
+     "Выключите EV3 и проверьте, что пусковой механизм пуст.",
+     "Плавно поверните кулачок и остановитесь при касании красных концов.",
+     "Поверните обратно до полного раскрытия клешней."
     ],
     [
-     "Drehe bei ausgeschaltetem EV3 und leerem Werfer die Nocke vorsichtig, bis sich die roten Spitzen berühren. Halte dort an.",
-     "Drehe zurück, um die Scheren zu öffnen. Die blaue Fläche zeigt ihren Weg."
+     "EV3 aus, Werfer leer.",
+     "Drehe die Nocke vorsichtig und halte an, wenn sich die roten Spitzen berühren.",
+     "Drehe bis zur vollen Öffnung zurück."
+    ]
+   ],
+   "arrows": [
+    [
+     [
+      -39,
+      -62,
+      -306
+     ],
+     [
+      -14,
+      -82,
+      -306
+     ],
+     [
+      18,
+      -81,
+      -306
+     ],
+     [
+      38,
+      -62,
+      -306
+     ],
+     [
+      47,
+      -33,
+      -306
+     ]
     ]
    ]
   },
@@ -17790,9 +17787,9 @@
    "page": 81,
    "refs": [],
    "eye": [
-    0.88,
-    -0.65,
-    -1.0
+    0.42,
+    -1,
+    -0.75
    ],
    "text": [
     [
@@ -21666,30 +21663,37 @@
    "page": 26,
    "refs": [],
    "eye": [
-    0.8,
-    -0.7,
-    -1.0
+    1,
+    -0.32,
+    -0.42
    ],
    "text": [
     [
-     "Aim away from people and animals. Before play, lift off the white tip as one piece. Drop in one ball at a time and refit the tip."
+     "Switch off the EV3 and keep the launcher empty.",
+     "Open the claws with the cam pins level.",
+     "Swing the circled hole in the white tip directly above the tail hub."
     ],
     [
-     "Sikt bort fra mennesker og dyr. Løft av den hvite spissen i ett stykke før lek. Legg i én ball om gangen og sett spissen på igjen."
+     "Slå av EV3 og hold utskyteren tom.",
+     "Åpne klørne med kamtappene i samme høyde.",
+     "Sving det markerte hullet i den hvite spissen rett over halenavet."
     ],
     [
-     "Направьте хвост в сторону от людей и животных. Перед игрой снимите белый наконечник целиком. Вложите шарики по одному и верните наконечник на место."
+     "Выключите EV3 и оставьте пусковой механизм пустым.",
+     "Раскройте клешни, выровняв штифты кулачков по высоте.",
+     "Поставьте отмеченное отверстие белого наконечника прямо над осью хвоста."
     ],
     [
-     "Ziele nie auf Menschen oder Tiere. Ziehe vor dem Spielen die weiße Spitze am Stück ab. Lege die Kugeln einzeln ein und setze die Spitze wieder auf."
+     "Schalte den EV3 aus und lass den Werfer leer.",
+     "Öffne die Scheren mit beiden Nockenstiften auf gleicher Höhe.",
+     "Schwenke das markierte Loch in der weißen Spitze senkrecht über die Schwanznabe."
     ]
    ],
    "join": [
     77,
     78,
     79
-   ],
-   "closeup": 113
+   ]
   },
   {
    "id": "finished",
@@ -21702,17 +21706,30 @@
    ],
    "text": [
     [
-     "Keep the bug separate. Keep fingers away from the claws and legs."
+     "Keep the bug separate and aim away from people and animals.",
+     "Keep clear of claws, legs and tail.",
+     "Read PYTHON.md in Model files before running."
     ],
     [
-     "La billen stå for seg selv. Hold fingrene unna klør og bein."
+     "Hold billen for seg selv og sikt bort fra mennesker og dyr.",
+     "Hold avstand til klør, bein og hale.",
+     "Les PYTHON.md i Modellfiler før start."
     ],
     [
-     "Жук остаётся отдельно. Не подносите пальцы к клешням и ногам."
+     "Держите жука отдельно, направляйте хвост в сторону от людей и животных.",
+     "Не приближайтесь к клешням, ногам и хвосту.",
+     "Перед запуском прочитайте PYTHON.md в разделе «Файлы модели»."
     ],
     [
-     "Lass den Käfer frei stehen. Halte die Finger von Scheren und Beinen fern."
+     "Halte den Käfer getrennt und ziele nie auf Menschen oder Tiere.",
+     "Halte Abstand zu Scheren, Beinen und Schwanz.",
+     "Lies vor dem Start PYTHON.md unter Modelldateien."
     ]
+   ],
+   "away": [
+    77,
+    78,
+    79
    ]
   },
   {
@@ -21720,22 +21737,30 @@
    "page": 26,
    "refs": [],
    "eye": [
-    1,
-    -0.48,
-    -0.75
+    0.99,
+    -0.3,
+    -0.72
    ],
    "text": [
     [
-     "Switch off the EV3. Lift off the white tip. Empty the launcher and put the tip back."
+     "Switch off the EV3, aim away from people and tilt the tail forward as shown.",
+     "Lift off the white tip.",
+     "Check that the launcher is empty and refit the tip."
     ],
     [
-     "Slå av EV3. Løft av den hvite spissen. Tøm utskyteren og sett spissen på igjen."
+     "Slå av EV3, sikt bort fra folk og vipp halen frem som vist.",
+     "Løft av den hvite spissen.",
+     "Sjekk at utskyteren er tom og sett spissen tilbake."
     ],
     [
-     "Выключите EV3. Снимите белый наконечник. Выньте все шарики и установите наконечник обратно."
+     "Выключите EV3, направьте хвост в сторону от людей и наклоните вперёд по рисунку.",
+     "Снимите белый наконечник.",
+     "Проверьте, что пусковой механизм пуст, и верните наконечник."
     ],
     [
-     "Schalte den EV3 aus. Ziehe die weiße Spitze ab. Leere den Werfer und stecke die Spitze wieder auf."
+     "Schalte den EV3 aus, ziele von Personen weg und neige den Schwanz wie gezeigt vor.",
+     "Ziehe die weiße Spitze ab.",
+     "Prüfe, ob der Werfer leer ist, und setze die Spitze wieder auf."
     ]
    ],
    "optional": 1,
@@ -21766,7 +21791,10 @@
     386,
     387,
     388,
-    389
+    389,
+    77,
+    78,
+    79
    ],
    "chapter": [
     "Change the batteries",
@@ -21774,35 +21802,7 @@
     "Замена батареек",
     "Batterien wechseln"
    ],
-   "off": [
-    [
-     [
-      77,
-      78,
-      79
-     ],
-     [
-      0,
-      -195,
-      55
-     ]
-    ]
-   ],
-   "closeup": 212,
-   "arrows": [
-    [
-     [
-      0,
-      -537,
-      27
-     ],
-     [
-      0,
-      -586,
-      45
-     ]
-    ]
-   ]
+   "closeup": 95
   },
   {
    "id": "unlock",
@@ -21855,7 +21855,10 @@
     386,
     387,
     388,
-    389
+    389,
+    77,
+    78,
+    79
    ],
    "off": [
     [
@@ -21891,16 +21894,16 @@
    ],
    "text": [
     [
-     "Leave the cables plugged in. Lift the EV3 with its two side panels about 4 cm off the four grey pins. Ask someone to hold it."
+     "Leave the cables plugged in. Lift the EV3 and both panels off the four grey pins by at most 38 mm. Ask someone to hold it clear of the launcher."
     ],
     [
-     "La kablene stå i. Løft EV3 med sidepanelene omtrent 4 cm av de fire grå tappene. Be noen holde den."
+     "La kablene stå i. Løft EV3 med begge sidepanelene høyst 38 mm av de fire grå tappene. Be noen holde den unna utskyteren."
     ],
     [
-     "Оставьте кабели подключёнными. Поднимите EV3 с боковыми панелями примерно на 4 см с четырёх серых штифтов. Попросите кого-нибудь подержать его."
+     "Оставьте кабели подключёнными. Поднимите EV3 с обеими панелями с четырёх серых штифтов не более чем на 38 мм. Попросите помощника удерживать блок вдали от пускового механизма."
     ],
     [
-     "Lass die Kabel eingesteckt. Hebe den EV3 mit beiden Seitenverkleidungen etwa 4 cm von den vier grauen Stiften ab. Bitte jemanden, ihn zu halten."
+     "Lass die Kabel eingesteckt. Hebe den EV3 mit beiden Seitenverkleidungen höchstens 38 mm von den vier grauen Stiften ab. Bitte jemanden, ihn vom Werfer fernzuhalten."
     ]
    ],
    "optional": 1,
@@ -21931,7 +21934,10 @@
     386,
     387,
     388,
-    389
+    389,
+    77,
+    78,
+    79
    ],
    "arrows": [
     [
@@ -21965,22 +21971,30 @@
    "page": 24,
    "refs": [],
    "eye": [
-    -0.82,
-    0.34,
-    -0.55
+    1,
+    0.48,
+    -0.24
    ],
    "text": [
     [
-     "Release both clips and lift off the lid. Replace all six AA cells. Put everything back in reverse order."
+     "Release both speaker-side clips and support the cells as you lift the lid.",
+     "Replace all six AA cells.",
+     "Refit everything in reverse order."
     ],
     [
-     "Løsne begge klipsene og ta av lokket. Bytt alle seks AA-batteriene. Sett alt tilbake i motsatt rekkefølge."
+     "Løsne begge klipsene ved høyttaleren og støtt batteriene når du tar av lokket.",
+     "Bytt alle seks AA-batteriene.",
+     "Sett alt tilbake i omvendt rekkefølge."
     ],
     [
-     "Отожмите обе защёлки и снимите крышку. Замените все шесть батареек AA. Соберите всё в обратном порядке."
+     "Освободите обе защёлки у динамика и снимите крышку, придерживая батарейки.",
+     "Замените все шесть батареек AA.",
+     "Соберите в обратном порядке."
     ],
     [
-     "Löse beide Laschen und nimm den Deckel ab. Wechsle alle sechs AA-Batterien. Baue alles in umgekehrter Reihenfolge wieder zusammen."
+     "Löse beide Clips am Lautsprecher und halte die Zellen beim Abnehmen des Deckels fest.",
+     "Wechsle alle sechs AA-Zellen.",
+     "Baue alles in umgekehrter Reihenfolge ein."
     ]
    ],
    "optional": 1,
@@ -22011,7 +22025,10 @@
     386,
     387,
     388,
-    389
+    389,
+    77,
+    78,
+    79
    ]
   }
  ],
@@ -22093,9 +22110,6 @@
    74,
    75,
    76,
-   77,
-   78,
-   79,
    80,
    81,
    82,
@@ -22457,7 +22471,8 @@
    "LEGO · Tegnet på nytt av Brick Studio. Bygger på LDraw-modellen av Philippe Hurbain (Philo), CC BY 2.0. Fronten av EV3 sitter ett hull høyere for å gi plass til ladepluggen. En kabel på 35 cm går til port A. Deler fra LDraw.org, CC BY 2.0 og 4.0.",
    "LEGO · Новые рисунки Brick Studio. За основу взята модель LDraw Филиппа Юрбена (Philo), CC BY 2.0. Передний край EV3 поднят на одно отверстие, чтобы освободить место для зарядного штекера. К порту A идёт кабель 35 см. Детали LDraw.org, CC BY 2.0 и 4.0.",
    "LEGO · Neu gezeichnet von Brick Studio. Grundlage ist das LDraw-Modell von Philippe Hurbain (Philo), CC BY 2.0. Die Vorderseite des EV3 sitzt für den Ladestecker ein Loch höher. Ein 35-cm-Kabel führt zu Anschluss A. Teile von LDraw.org, CC BY 2.0 und 4.0."
-  ]
+  ],
+  "imageCopyright": "Original design by LEGO. LDraw model by Philippe Hurbain (Philo), adapted under CC BY 2.0. Redrawn by Brick Studio. Drawings by Andrey Chesnokov under CC BY-SA 4.0. Parts from LDraw.org, CC BY 2.0 and CC BY 4.0."
  },
  "loose": [
   [
@@ -22488,6 +22503,15 @@
    387,
    388,
    389
+  ],
+  [
+   77
+  ],
+  [
+   78
+  ],
+  [
+   79
   ]
  ],
  "views": {
@@ -22572,8 +22596,8 @@
   "plug-four": [
    {
     "eye": [
-     1,
-     -0.14,
+     0.52,
+     -0.95,
      -0.36
     ],
     "refs": [
@@ -22769,9 +22793,9 @@
   "lid": [
    {
     "eye": [
-     -0.76,
-     0.69,
-     -0.82
+     1,
+     0.56,
+     0.34
     ],
     "refs": [
      76,
@@ -22955,11 +22979,93 @@
   "load": [
    {
     "eye": [
-     0.99,
-     -0.3,
-     -0.72
+     0.03,
+     -0.05,
+     -1
     ],
     "refs": [
+     331,
+     332,
+     333,
+     334,
+     335,
+     336,
+     337,
+     338,
+     339,
+     340,
+     341,
+     342
+    ]
+   },
+   {
+    "eye": [
+     1,
+     0,
+     0
+    ],
+    "refs": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60,
+     61,
      62,
      63,
      64,
@@ -22972,68 +23078,6 @@
      71,
      72,
      73
-    ],
-    "moves": [
-     [
-      [
-       63,
-       64,
-       65,
-       66,
-       67,
-       68,
-       69,
-       70,
-       71,
-       72
-      ],
-      [
-       0,
-       -96.391,
-       44.099
-      ]
-     ]
-    ],
-    "remove": true
-   },
-   {
-    "eye": [
-     1,
-     -0.48,
-     -0.75
-    ],
-    "refs": [
-     62,
-     73,
-     77,
-     78,
-     79
-    ],
-    "moves": [
-     [
-      [
-       77,
-       78,
-       79
-      ],
-      [
-       0,
-       -195,
-       55
-      ]
-     ]
-    ],
-    "path": [
-     [
-      0,
-      -586,
-      45
-     ],
-     [
-      0,
-      -537,
-      27
-     ]
     ]
    }
   ],
@@ -23078,8 +23122,7 @@
        44.099
       ]
      ]
-    ],
-    "remove": true
+    ]
    }
   ],
   "unlock": [
@@ -23205,6 +23248,51 @@
       10
      ]
     }
+   }
+  ],
+  "claw-test": [
+   {
+    "eye": [
+     0.08,
+     -0.15,
+     -1
+    ],
+    "refs": [
+     331,
+     332,
+     333,
+     334,
+     335,
+     336,
+     337,
+     338,
+     339,
+     340,
+     341,
+     342
+    ],
+    "zoom": 42,
+    "close": true
+   }
+  ],
+  "upper-fit-177": [
+   {
+    "eye": [
+     0.72,
+     -0.79,
+     0.92
+    ],
+    "refs": [
+     120,
+     159,
+     160,
+     161,
+     177,
+     178,
+     179,
+     180,
+     181
+    ]
    }
   ]
  },
@@ -24490,5 +24578,138 @@
    -27.639823
   ],
   "lid": 64
- }
+ },
+ "swings": {
+  "rod-275": {
+   "angle": 16,
+   "length": 160,
+   "lift": {
+    "pivot": 212,
+    "refs": [
+     205,
+     206,
+     207,
+     208,
+     209,
+     210,
+     211,
+     215,
+     216,
+     217,
+     218,
+     219,
+     220,
+     221
+    ],
+    "angle": -16
+   }
+  },
+  "rod-276": {
+   "angle": 16,
+   "length": 160,
+   "lift": {
+    "pivot": 212,
+    "refs": [
+     205,
+     206,
+     207,
+     208,
+     209,
+     210,
+     211,
+     215,
+     216,
+     217,
+     218,
+     219,
+     220,
+     221
+    ],
+    "angle": -16
+   }
+  },
+  "rod-281": {
+   "angle": 16,
+   "length": 160
+  },
+  "rod-282": {
+   "angle": 16,
+   "length": 160
+  }
+ },
+ "tailIndex": {
+  "hub": 5,
+  "joint": 64,
+  "refs": [
+   5,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73
+  ],
+  "steps": [
+   "load",
+   "finished"
+  ]
+ },
+ "removeForCheck": [
+  [
+   [
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72
+   ],
+   [
+    0,
+    -96.391,
+    44.099
+   ]
+  ]
+ ]
 }

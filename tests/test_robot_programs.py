@@ -177,6 +177,38 @@ class ScorpionProgramTests(TestCase):
             self.assertAlmostEqual(data['angles'][port], 0, delta=5)
             self.assertEqual(data['angles']['B'], 0)
 
+    def test_mixed_cycle_under_asymmetric_shaft_speeds(self):
+        from ev3libs.machine import Machine, Simulator
+
+        class Uneven(Simulator):
+            def motor(self, ports, speeds, duration, power=False):
+                # Different travel rates in each direction, not a timed reversal.
+                rate = {"A": (.6, 1.5), "D": (1.15, .7), "B": (.8, .8)}
+                actual = [v * rate[p][v < 0] for p, v in zip(ports, speeds)]
+                super().motor(ports, actual, duration, power)
+
+        keys = [[0, 0], [.5, 1], [3, 0], [3.5, 2], [5, 0], [5.5, 3], [6, 0],
+                [9, 9], [9.1, 0], [12.5, 3], [12.6, 0]]
+        rig = Uneven({'remote4': keys, 'button0': self.armed + [[16, CENTRE]]})
+        data = Machine(self.program.program, rig).run(18)
+        self.assertTrue(data['complete'])
+        self.assertGreaterEqual(data['seconds'], 16)
+        self.assertFalse(rig.running)
+        commands = [(e[2], e[3][0] > 0) for e in data['events'] if e[1] in ('move', 'power')]
+        self.assertIn(('B', True), commands)
+        self.assertIn(('B', False), commands)
+        self.assertEqual([c for c in commands if c[0] != 'B'],
+                         [(p, forward) for p in 'ADA' for forward in (True, False)])
+        for p in 'AD':
+            self.assertLessEqual(abs(rig.position[p]), 5)
+
+    def test_continuous_walk_times_out_and_needs_release(self):
+        data = self.run_with([[0, 0], [.5, 1], [6.5, 2], [7, 0], [7.5, 2]], stop=8)
+        starts = [(e[0], e[3][0]) for e in data['events'] if e[1] == 'move' and e[2] == 'B']
+        self.assertLess(max(t for t, v in starts if v > 0), 5.6)
+        self.assertGreaterEqual(min(t for t, v in starts if v < 0), 7.5)
+        self.assertTrue(data['complete'])
+
     def test_short_centre_press_stops_during_motion_or_pause_without_returning(self):
         for key in (1, 2, 3, 9):
             for stop in (.65, 1.35, 1.85):
