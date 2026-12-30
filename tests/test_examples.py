@@ -63,10 +63,11 @@ class Examples(unittest.TestCase):
     def test_ir_buttons_and_wiring(self):
         expected = [(25, -100), (-25, -100), (25, 100), (-25, 100),
                     (25, 0), (25, -200), (25, 200), (-25, 0)]
-        for name, sign in (("droid", 1), ("web", 1), ("tracker", -1)):
+        # The droid's sensors are at the front, against the positive direction of its motors.
+        for name, ahead, sign in (("droid", -1, 1), ("web", -1, 1), ("tracker", 1, -1)):
             events = replay(name, keys=range(1, 9)).events
             self.assertEqual([(e[3], e[4]) for e in events if e[0] == "sync"],
-                             [(v, sign * turn) for v, turn in expected])
+                             [(ahead * v, sign * turn) for v, turn in expected])
         for name, active in (("ball", [25]), ("spinner", [15, 15]), ("claw", [20, -20])):
             events = replay(name, keys=(9, 9, 0, 10, 11)).events
             self.assertEqual([e[3] for e in events if e[0] in ("step", "time")], active)
@@ -83,7 +84,7 @@ class Examples(unittest.TestCase):
         self.assertEqual(tool("storm", 1), [-25, 25])
         self.assertEqual(tool("snake", 8), [20, -20])
         self.assertEqual(tool("scorpion", 8), [-20, 20])
-        self.assertEqual(tool("dinosaur", 1), [15, -15])
+        self.assertEqual(tool("dinosaur", 1), [-15, 15])
         self.assertEqual(tool("distance-motor", 1), [-30, -30, 30, 30, -30])
         self.assertEqual([e[4] for e in replay("explore").events if e[0] == "sync" and e[4]],
                          [-200, 200])

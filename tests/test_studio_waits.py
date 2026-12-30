@@ -48,8 +48,8 @@ class RoundTiming(TestCase):
             warned.extend(name for step in lesson.steps() if "Add a wait" in step)
         # Compare every published model lesson, including motor loops, with the reference compiler.
         # TRACK3R starts the claw open and the hammer level above the motor.
-        # BOBB3E, ROBODOZ3R and KRAZ3 drive sensor end first.
-        self.assertEqual(digest.hexdigest(), "8c9f60054c111d036ab0ced26673a731f19c89d23657f7e449e0648987c43cfe")
+        # BOBB3E, ROBODOZ3R and KRAZ3 drive sensor end first. DINOR3X opens its jaw at minus power.
+        self.assertEqual(digest.hexdigest(), "4b7bee7eb0b5e34db26a77e93f57733ff9dbbc1d00058456a20cb0efed31998a")
         # key 4 in dinosaur can just display a prompt. A new key 9 in
         # the remaining three can just change the LED. These really can poll.
         self.assertEqual(warned, ["dinosaur", "droid", "tracker", "web"])

@@ -6,7 +6,7 @@ from pathlib import Path
 from unittest import TestCase
 from unittest.mock import patch
 
-from examples import robotsquare as sq
+from examples import robots, robotsquare as sq
 from examples.__main__ import main, replay
 from examples.catalog import DEMOS
 from models import robot_for
@@ -70,14 +70,15 @@ class BonusBuilds(TestCase):
     def test_forward_is_toward_the_infrared_sensor(self):
         """A large motor turns its hub about its own -x axis. LDraw's y points down."""
         # BOBB3E has one pair of gears between motor and track. Its left motor is B when you
-        # stand behind the screen, C is the left motor of the other two.
-        for name, meshes, left in (("bobb3e", 1, "B"), ("robodoz3r", 0, "C"), ("kraz3", 0, "C")):
+        # stand behind the screen, C is the left motor of the others.
+        for name, meshes, left in (("bobb3e", 1, "B"), ("robodoz3r", 0, "C"), ("kraz3", 0, "C"), ("ev3d4", 0, "C"),
+                                   ("ev3meg", 0, "C")):
             with self.subTest(robot=name):
                 rows = [line.split() for line in (CAD / name / "model.ldr").read_text(encoding="utf8").splitlines()]
                 def placed(part):
                     return [[float(v) for v in row[2:14]] for row in rows if row[:1] == ["1"] and row[14] == part]
                 (sensor,), motors = placed("95654.dat"), placed("95658.dat")
-                self.assertEqual(sorted(motor[0] for motor in motors), [-60, 60])
+                self.assertEqual(sorted(motor[0] for motor in motors), {"ev3d4": [-140, 140], "ev3meg": [-80, 80]}.get(name, [-60, 60]))
                 looks = -sensor[11]  # The lenses are on the -z side of the part.
                 for motor in motors:
                     rolls = motor[3] * (-1) ** meshes
@@ -89,12 +90,46 @@ class BonusBuilds(TestCase):
                 bend = {"B": -50, "C": 50}[left]
                 self.assertEqual([e[3:5] for e in events if e[0] == "sync"], [(-15, bend), (-15, 0), (25, 0)])
 
+    def test_dinor3x_walks_toward_its_head(self):
+        """The foot that carries moves with the lower end of its crank, as a wheel would."""
+        rows = [line.split() for line in (CAD / "dinor3x/model.ldr").read_text(encoding="utf8").splitlines()]
+        sensor = next(row for row in rows if row[:1] == ["1"] and row[14] == "95654.dat")
+        motors = [row for row in rows if row[:1] == ["1"] and row[14] == "95658.dat"]
+        self.assertEqual(sorted(float(row[2]) for row in motors), [-60, 60])
+        for row in motors:
+            self.assertLess(float(row[5]) * -float(sensor[13]), 0)
+        # One side ahead turns away from it. The brick reverses C at 200 and B at -200.
+        for key, expected in ((5, (-20, 0)), (8, (20, 0)), (1, (-20, 200)), (3, (-20, -200))):
+            events, _, _ = simulate(robots.dinosaur(), inputs={1: (16, [0]), 4: (33, [key] + [0] * 9)})
+            self.assertEqual([e[3:5] for e in events if e[0] == "sync"], [expected])
+
+    def test_dinor3x_opens_its_jaw_downwards(self):
+        """A positive turn is clockwise when you look at the hub, which is on the -z side of the medium motor."""
+        rows = [line.split() for line in (CAD / "dinor3x/model.ldr").read_text(encoding="utf8").splitlines()]
+        def at(name):
+            row, = [row for row in rows if row[:1] == ["1"] and row[14] == name]
+            return [float(v) for v in row[2:5]], [float(v) for v in row[5:14]]
+        (motor, turn), (pinion, _), (gear, _) = at("99455.dat"), at("6589.dat"), at("32198a.dat")
+        axis = turn[2], turn[5], turn[8]
+        self.assertEqual((axis, pinion[:2], gear[1]), ((0, 0, -1), motor[:2], motor[1]))
+        # The pinion meets the bigger gear beside its own shaft, at the rear rim. LDraw's y points down.
+        self.assertLess(pinion[2], gear[2])
+        front = -axis[2] * (gear[0] - pinion[0])
+        # The jaw hangs in front of the shaft, at the same height.
+        jaw = [float(row[4]) for row in rows if row[14:] == ["32184.dat"] and abs(float(row[3]) - gear[1]) < 10]
+        self.assertEqual([round(z) for z in sorted(jaw)], [280, 280, 360, 360])
+        self.assertLess(gear[2], min(jaw))
+        events, _, _ = simulate(snippet(robot_for("dinor3x"), ["r.open_jaw()", "r.close_jaw()"]))
+        opens, closes = (e[3] for e in events if e[0] == "step" and e[2] == 1)
+        self.assertGreater(opens * front, 0)
+        self.assertLess(closes * front, 0)
+
     def test_kraz3_follows_a_line_with_its_rear_sensor_ahead(self):
         rows = [line.split() for line in (CAD / "kraz3/model.ldr").read_text(encoding="utf8").splitlines()]
         spot = {row[14]: float(row[4]) for row in rows if row[:1] == ["1"]}
         # The motors turn at z = 0. The infrared sensor looks to +z, the colour sensor stands at -z.
         self.assertLess(spot["95650.dat"], spot["95658.dat"])
-        for name, reading, expected in (("kraz3", 20, (25, 50)), ("kraz3", 45, (25, 0)), ("ev3meg", 45, (25, 0))):
+        for name, reading, expected in (("kraz3", 20, (25, 50)), ("kraz3", 45, (25, 0)), ("ev3meg", 45, (-25, 0))):
             events, _, _ = simulate(snippet(robot_for(name), ["r.follow_line(0.2)"]), inputs={3: (29, [reading])})
             self.assertEqual([e[3:5] for e in events if e[0] == "sync"], [expected])
 
