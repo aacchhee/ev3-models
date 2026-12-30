@@ -25,7 +25,7 @@ Entwurf von Stu Nicholls · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **Joints and pins**
 
-- 2 turntables (48168 + 48452)
+- Obtain two turntables (48168 + 48452) separately, and two 15100 if you choose the pin option.
 - 2 joints (32494 + 92906)
 - 2 pins with a round side hole (15100) or 2 grey bushes (3713)
 
@@ -38,6 +38,8 @@ Entwurf von Stu Nicholls · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 - If a ball with axle (2736) is loose in step 50, use a black pin with a ball (6628). Set 31313 has both.
 - Two extra 5-hole beams (32316) from these sets raise the EV3 one hole higher than in the original.
+
+**For the programs** · Four 6 × 8 mm pads of directional lint brush fabric and four smooth pads. Match their loaded thickness at 2 mm. Use a level, firm felt mat.
 
 **Startsett**
 
@@ -54,7 +56,7 @@ Entwurf von Stu Nicholls · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **Ledd og pinner**
 
-- 2 dreieskiver (48168 + 48452)
+- Skaff to dreieskiver (48168 + 48452) separat, og to 15100 hvis du velger pinnene.
 - 2 ledd (32494 + 92906)
 - 2 pinner med tverrhull (15100) eller 2 grå bøssinger (3713)
 
@@ -67,6 +69,8 @@ Entwurf von Stu Nicholls · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 - Sitter en kule med aksling (2736) løst i trinn 50, bruker du en svart pinne med kule (6628). Sett 31313 har begge.
 - To ekstra bjelker med 5 hull (32316) fra disse settene løfter EV3 ett hull høyere enn i originalen.
+
+**Til programmene** · Fire biter retningsbestemt stoff fra en klesbørste og fire glatte puter, alle 6 × 8 mm og 2 mm tykke under belastning. Bruk en fast, vannrett filtmatte.
 
 **Основные наборы**
 
@@ -83,7 +87,7 @@ Entwurf von Stu Nicholls · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **Шарниры и штифты**
 
-- 2 поворотных круга (48168 + 48452)
+- Отдельно приобретите два поворотных круга (48168 + 48452) и два 15100 для варианта со штифтами.
 - 2 шарнира (32494 + 92906)
 - 2 штифта с поперечным отверстием (15100) или 2 серые втулки (3713)
 
@@ -96,6 +100,8 @@ Entwurf von Stu Nicholls · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 - Если шарик с осью (2736) выпадает в шаге 50, возьмите чёрный штифт с шариком (6628). В наборе 31313 есть обе детали.
 - Две дополнительные балки на 5 отверстий (32316) из этих наборов поднимают EV3 на одно отверстие выше, чем у автора.
+
+**Для программ** · Четыре кусочка направленного ворса от щётки для одежды и четыре гладкие накладки. Размер 6 × 8 мм, толщина под нагрузкой 2 мм. Нужен ровный жёсткий фетровый коврик.
 
 **Ausgangssets**
 
@@ -112,7 +118,7 @@ Entwurf von Stu Nicholls · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **Gelenke und Stifte**
 
-- 2 Drehteller (48168 + 48452)
+- Besorge zwei Drehteller (48168 + 48452) separat und für die Stiftvariante zwei 15100.
 - 2 Gelenke (32494 + 92906)
 - 2 Stifte mit Querloch (15100) oder 2 graue Buchsen (3713)
 
@@ -125,6 +131,8 @@ Entwurf von Stu Nicholls · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 - Sitzt eine Kugel mit Achse (2736) in Schritt 50 locker, nimm einen schwarzen Stift mit Kugel (6628). Set 31313 enthält beide.
 - Zwei zusätzliche 5-Loch-Balken (32316) aus diesen Sets heben den EV3 ein Loch höher als im Original.
+
+**Für die Programme** · Vier Stücke gerichteter Flor einer Fusselbürste und vier glatte Pads, je 6 × 8 mm und unter Last 2 mm dick. Nimm eine ebene feste Filzmatte.
 
 ## Single-motor drive · Drift med én motor · Привод с одним мотором · Antrieb mit einem Motor
 
@@ -892,21 +900,25 @@ Page 22 of the author's guide.
 
 1. Lay two white 15-hole beams side by side.
 2. Push black pins into holes 5, 8 and 12 of each one, counted from the front.
+3. The parts list covers both copies.
 
 **NB**
 
 1. Legg to hvite bjelker med 15 hull ved siden av hverandre.
 2. Skyv svarte pinner inn i hull 5, 8 og 12 på hver av dem, regnet forfra.
+3. Delelisten gjelder begge til sammen.
 
 **RU**
 
 1. Положите рядом две белые балки на 15 отверстий.
 2. В каждую вставьте чёрные штифты: в отверстия 5, 8 и 12, считая спереди.
+3. Детали указаны на обе сборки вместе.
 
 **DE**
 
 1. Lege zwei weiße 15-Loch-Balken nebeneinander.
 2. Stecke in jeden schwarze Stifte: in die Löcher 5, 8 und 12, von vorn gezählt.
+3. Die Teileliste gilt für beide zusammen.
 
 Page 23 of the author's guide.
 
@@ -1174,25 +1186,25 @@ Page 29 of the author's guide.
 
 1. The robot needs two equal feet. Build them side by side: do every step twice.
 2. Push two black pins into each long side of a grey 5 × 7 frame.
-3. Use the first and the last of the three holes that face outwards.
+3. Use the first and the last of the three holes that face outwards. The parts list covers both copies.
 
 **NB**
 
 1. Roboten trenger to like føtter. Bygg dem ved siden av hverandre: Gjør hvert trinn to ganger.
 2. Skyv to svarte pinner inn i hver langside av en grå ramme på 5 × 7 hull.
-3. Bruk det første og det siste av de tre hullene som vender utover.
+3. Bruk det første og det siste av de tre hullene som vender utover. Delelisten gjelder begge til sammen.
 
 **RU**
 
 1. Роботу нужны две одинаковые стопы. Собирайте их рядом: каждый шаг делайте дважды.
 2. В каждую длинную сторону серой рамы 5 × 7 вставьте два чёрных штифта.
-3. Нужны первое и последнее из трёх отверстий, которые смотрят наружу.
+3. Нужны первое и последнее из трёх отверстий, которые смотрят наружу. Детали указаны на обе сборки вместе.
 
 **DE**
 
 1. Der Roboter braucht zwei gleiche Füße. Baue sie nebeneinander: Mache jeden Schritt zweimal.
 2. Stecke in jede lange Seite eines grauen Rahmens 5 × 7 zwei schwarze Stifte.
-3. Nimm das erste und das letzte der drei Löcher, die nach außen zeigen.
+3. Nimm das erste und das letzte der drei Löcher, die nach außen zeigen. Die Teileliste gilt für beide zusammen.
 
 Page 32 of the author's guide.
 
@@ -1620,21 +1632,25 @@ Page 30 of the author's guide.
 
 1. Press a small grey wheel onto the black pin.
 2. Do this on both legs.
+3. Either face of the wheel can point out. Check that both wheels turn freely.
 
 **NB**
 
 1. Trykk et lite grått hjul på den svarte pinnen.
 2. Gjør dette på begge beina.
+3. Begge sider av hjulet kan vende ut. Sjekk at begge hjulene går fritt.
 
 **RU**
 
 1. Наденьте на чёрный штифт маленькое серое колесо.
 2. Сделайте так на обеих ногах.
+3. Колесо можно ставить любой стороной наружу. Оба колеса должны свободно вращаться.
 
 **DE**
 
 1. Drücke ein kleines graues Rad auf den schwarzen Stift.
 2. Mache das an beiden Beinen.
+3. Beide Radseiten dürfen nach außen zeigen. Prüfe, ob beide Räder frei drehen.
 
 Page 31 of the author's guide.
 
@@ -1648,25 +1664,25 @@ Page 31 of the author's guide.
 
 **EN**
 
-1. Lay the robot upside down on its white beams.
+1. Rest the robot upside down on the four long blue pins.
 2. Push a light grey joint half onto each upright axle, ball end up.
 3. Stop after 8 mm: four holes of the axle stay visible above the black U-shaped beam.
 
 **NB**
 
-1. Legg roboten opp ned på de hvite bjelkene.
+1. Legg roboten opp ned på de fire lange blå pinnene.
 2. Skyv en lysegrå leddhalvdel ned på hver av de loddrette akslingene, med kulen opp.
 3. Stopp etter 8 mm: Fire hull av akslingen er fortsatt synlige over den svarte U-formede bjelken.
 
 **RU**
 
-1. Положите робота вверх дном на белые балки.
+1. Переверните робота и поставьте его на четыре длинных синих штифта.
 2. На каждую вертикальную ось наденьте светло-серую половину шарнира шариком вверх.
 3. Остановитесь через 8 мм: над чёрной П-образной балкой остаётся виден участок оси длиной в четыре отверстия.
 
 **DE**
 
-1. Lege den Roboter kopfüber auf seine weißen Balken.
+1. Stelle den Roboter kopfüber auf die vier langen blauen Stifte.
 2. Stecke auf jede senkrechte Achse eine hellgraue Gelenkhälfte, die Kugel nach oben.
 3. Höre nach 8 mm auf: Über dem schwarzen U-Balken bleiben vier Löcher der Achse sichtbar.
 
@@ -1912,25 +1928,25 @@ Page 45 of the author's guide.
 
 1. Slide the black pin with a hole across onto the axle, up to the straight connector.
 2. Turn it so that it points the same way as the round hole in the straight connector.
-3. Do this on both bars. No such pin? Use a grey bush (3713). By calculation, the bar also holds with its two other black pins.
+3. On both bars use 15100 as shown, or replace both with grey bushes (3713). The detail shows the bush option.
 
 **NB**
 
 1. Skyv den svarte pinnen med tverrhull inn på akslingen, helt inn til den rette koblingen.
 2. Vri den slik at den peker samme vei som det runde hullet i den rette koblingen.
-3. Gjør dette på begge stengene. Har du ikke pinnen, bruk en grå bøssing (3713). Etter beregningen holder stangen også med de to andre svarte pinnene.
+3. Bruk 15100 på begge stengene som vist, eller bytt begge med grå bøssinger (3713). Utsnittet viser bøssingen.
 
 **RU**
 
 1. Наденьте на ось чёрный штифт с поперечным отверстием вплотную к прямому соединителю.
 2. Поверните его так, чтобы он смотрел туда же, куда круглое отверстие прямого соединителя.
-3. Сделайте так на обеих планках. Нет такого штифта? Возьмите серую втулку (3713). По расчёту планка держится и на двух других чёрных штифтах.
+3. На обеих планках используйте 15100 или замените оба штифта серыми втулками (3713). На врезке показан вариант со втулкой.
 
 **DE**
 
 1. Schiebe den schwarzen Stift mit Querloch auf die Achse, bis an den geraden Verbinder.
 2. Drehe ihn so, dass er in dieselbe Richtung zeigt wie das runde Loch im geraden Verbinder.
-3. Mache das an beiden Stangen. Kein solcher Stift da? Nimm eine graue Buchse (3713). Nach der Berechnung hält die Stange auch mit den zwei anderen schwarzen Stiften.
+3. Nimm an beiden Stangen 15100 wie gezeigt oder ersetze beide durch graue Buchsen (3713). Das Detail zeigt die Buchse.
 
 Page 46 of the author's guide.
 
@@ -1978,23 +1994,23 @@ Page 47 of the author's guide.
 
 **EN**
 
-1. Push a black pin into the round hole of each straight connector, so that all three black pins point the same way.
-2. Do this on both bars.
+1. On each bar put one black pin into each straight connector. Point both pins the same way.
+2. With 15100 all three pins line up. With 3713 only the two outer pins stick out.
 
 **NB**
 
-1. Skyv en svart pinne inn i det runde hullet i hver av de to rette koblingene, slik at alle tre svarte pinner peker samme vei.
-2. Gjør dette på begge stengene.
+1. Sett en svart pinne i hver rette kobling på begge stengene. La pinnene peke samme vei.
+2. Med 15100 står tre pinner på rad. Med 3713 stikker bare de to ytterste pinnene ut.
 
 **RU**
 
-1. В круглое отверстие каждого прямого соединителя вставьте чёрный штифт так, чтобы все три чёрных штифта смотрели в одну сторону.
-2. Сделайте так на обеих планках.
+1. Вставьте по чёрному штифту в каждый прямой соединитель обеих планок. Направьте штифты в одну сторону.
+2. С 15100 в ряд стоят три штифта. С 3713 выступают только два крайних штифта.
 
 **DE**
 
-1. Stecke in das runde Loch jedes geraden Verbinders einen schwarzen Stift, sodass alle drei schwarzen Stifte in dieselbe Richtung zeigen.
-2. Mache das an beiden Stangen.
+1. Stecke an jeder Stange einen schwarzen Stift in jeden geraden Verbinder. Beide Stifte zeigen in dieselbe Richtung.
+2. Mit 15100 stehen drei Stifte in einer Reihe. Mit 3713 stehen nur die beiden äußeren Stifte vor.
 
 Page 48 of the author's guide.
 
@@ -2034,19 +2050,23 @@ Page 48 of the author's guide.
 
 **EN**
 
-1. Press one bar onto the inner side of each foot's upper frame with its three black pins.
+1. Fit one bar at a time. Hold the upper frame of one foot and press the bar onto its inner side.
+2. Use three pins with 15100. With 3713 use the two outer pins and leave the middle hole empty. Check both bars sit tight.
 
 **NB**
 
-1. Trykk en stang på innsiden av den øvre rammen på hver fot med de tre svarte pinnene.
+1. Fest én stang om gangen. Hold i den øvre rammen på én fot og trykk stangen på innsiden.
+2. Bruk tre pinner med 15100. Med 3713 bruker du de to ytterste pinnene og lar midthullet stå tomt. Sjekk at begge stengene sitter fast.
 
 **RU**
 
-1. Прижмите по одной планке тремя чёрными штифтами к внутренней стороне верхней рамы каждой стопы.
+1. Ставьте планки по одной. Придержите верхнюю рамку одной стопы и прижмите планку с внутренней стороны.
+2. С 15100 вставьте три штифта. С 3713 вставьте только крайние два, среднее отверстие оставьте пустым. Проверьте крепление обеих планок.
 
 **DE**
 
-1. Drücke je eine Stange mit ihren drei schwarzen Stiften innen an den oberen Rahmen jedes Fußes.
+1. Montiere eine Stange nach der anderen. Halte den oberen Rahmen eines Fußes und drücke die Stange an die Innenseite.
+2. Mit 15100 nimmst du drei Stifte. Mit 3713 nimmst du die beiden äußeren und lässt das mittlere Loch frei. Prüfe beide Stangen auf festen Sitz.
 
 Page 49 of the author's guide.
 
@@ -2062,21 +2082,25 @@ Page 49 of the author's guide.
 
 1. Now build four inner legs. Push two black pins into the long side of a grey L-beam: one at the corner and one two holes above it.
 2. Make two like the left one and two like the right one.
+3. The parts list covers all four legs.
 
 **NB**
 
 1. Nå bygger du fire indre bein. Skyv to svarte pinner inn i langsiden på en grå L-bjelke: en i hjørnet og en to hull over.
 2. Lag to som den til venstre og to som den til høyre.
+3. Delelisten gjelder alle fire beina til sammen.
 
 **RU**
 
 1. Теперь соберите четыре внутренние ноги. В длинную сторону серой Г-образной балки вставьте два чёрных штифта: один в углу, другой на два отверстия выше.
 2. Две соберите как левую на рисунке, две как правую.
+3. Детали указаны на все четыре ноги вместе.
 
 **DE**
 
 1. Baue jetzt vier innere Beine. Stecke zwei schwarze Stifte in die lange Seite eines grauen L-Balkens: einen an der Ecke und einen zwei Löcher darüber.
 2. Baue zwei wie das linke und zwei wie das rechte.
+3. Die Teileliste gilt für alle vier Beine zusammen.
 
 Page 50 of the author's guide.
 
@@ -2557,18 +2581,22 @@ Page 28 of the author's guide.
 **EN**
 
 1. Press the infrared sensor onto these two pins. It looks forward and down.
+2. Fit the sensor even if you skip its cable in steps 84 and 88.
 
 **NB**
 
 1. Trykk den infrarøde sensoren på disse to pinnene. Den ser fremover og ned.
+2. Monter sensoren selv om du hopper over kabelen i trinn 84 og 88.
 
 **RU**
 
 1. Наденьте на эти два штифта инфракрасный датчик. Он смотрит вперёд и вниз.
+2. Установите датчик, даже если пропустите подключение кабеля на шагах 84 и 88.
 
 **DE**
 
 1. Drücke den Infrarotsensor auf diese zwei Stifte. Er schaut nach vorn und unten.
+2. Montiere den Sensor auch dann, wenn du sein Kabel in den Schritten 84 und 88 weglässt.
 
 Page 28 of the author's guide.
 
@@ -2754,19 +2782,27 @@ Page 59 of the author's guide.
 
 **EN**
 
-1. Keep both cables clear of the legs and gears.
+1. Keep all cables clear of legs and gears.
+2. See Projects for the pads and the walking test.
+3. The detail shows both soles from below. Arrows show the easy sliding direction of the four inner pads.
 
 **NB**
 
-1. Pass på at kablene går klar av beina og tannhjulene.
+1. Hold kablene unna bein og tannhjul.
+2. Se Prosjekter for putene og gangprøven.
+3. Utsnittet viser sålene nedenfra. Pilene viser hvilken vei de fire indre putene glir lett.
 
 **RU**
 
-1. Кабели не должны задевать ноги и шестерни.
+1. Держите кабели подальше от ног и шестерён.
+2. Накладки и проверка ходьбы описаны в разделе «Проекты».
+3. На врезке подошвы снизу. Стрелки показывают направление лёгкого скольжения четырёх внутренних накладок.
 
 **DE**
 
-1. Halte beide Kabel von den Beinen und Zahnrädern fern.
+1. Halte Kabel von Beinen und Zahnrädern fern.
+2. Siehe Projekte für die Pads und den Lauftest.
+3. Das Detail zeigt beide Sohlen von unten. Die Pfeile zeigen die leichte Gleitrichtung der vier inneren Pads.
 
 Page 59 of the author's guide.
 

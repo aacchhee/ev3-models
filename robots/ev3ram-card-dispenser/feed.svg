@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="1040" viewBox="0 0 880 1040">
+<title>D · mm</title>
+<defs>
+ <marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path fill="#008152" d="M0 0L8 4L0 8Z"/></marker>
+ <style>text{font-family:Arial,sans-serif;font-size:18px;fill:#203147}.h{font-weight:bold;font-size:22px}.dim{fill:none;stroke:#008152;stroke-width:2;marker-start:url(#tip);marker-end:url(#tip)}.go{stroke:#008152;stroke-width:4;marker-end:url(#tip)}.rail{fill:#344256}.foot{fill:#eb8b37;stroke:#93491f;stroke-width:1.5}.card{stroke:#2565a8;stroke-width:2;fill:#dbeeff;fill-opacity:.68}.axis{fill:none;stroke:#81314c;stroke-width:1.7;stroke-dasharray:6,5}</style>
+</defs>
+<rect width="100%" height="100%" fill="white"/>
+<text x="25" y="32" class="h">D · mm</text>
+<text x="28" y="66" class="h">1</text>
+<rect x="43" y="59.39999999999999" width="296" height="16" rx="4" class="rail"/>
+<rect x="43" y="317.0" width="296" height="16" rx="4" class="rail"/>
+<rect x="380" y="99" width="79" height="84" rx="18" class="rail"/>
+<rect x="380" y="259" width="79" height="84" rx="18" class="rail"/>
+<rect x="92" y="197" width="280" height="48" class="foot"/>
+<rect x="71" y="82.19999999999999" width="352" height="228" rx="9" class="card"/>
+<rect x="260" y="62.39999999999999" width="160" height="11" class="foot"/>
+<rect x="260" y="319.0" width="160" height="11" class="foot"/>
+<rect x="416" y="56.39999999999999" width="8" height="279.6" class="foot"/>
+<path d="M40 221H495" class="axis"/>
+<path d="M40 196.2H490" fill="none" stroke="#2565a8" stroke-width="2"/>
+<path class="dim" d="M68 75.39999999999999V317.0"/>
+<text x="88" y="115.19999999999999">60.4 · 57 × 88</text>
+<text x="100" y="281">12 × 70</text>
+<path d="M390 220V174.2" class="go"/>
+<text x="221" y="183.2">6.2 → 1</text>
+<path class="go" d="M435 231H496"/>
+<text x="526" y="65" class="h">2</text>
+<rect x="566" y="90" width="238" height="44" class="foot"/>
+<path d="M605 90V134M765 90V134" class="axis"/>
+<text x="633" y="118">100 × 15</text>
+<rect x="570" y="162" width="108" height="31" class="foot"/>
+<rect x="693" y="162" width="108" height="31" class="foot"/>
+<text x="600" y="221">2 × (40 × 12)</text>
+<rect x="570" y="252" width="226" height="31" class="foot"/>
+<text x="630" y="274">70 × 12</text>
+<rect x="570" y="311" width="227" height="10" fill="#e9be2d"/>
+<text x="606" y="350">0.12 ± 0.01</text>
+<path d="M25 397H855" stroke="#b7c7d6"/>
+<text x="28" y="436" class="h">3</text>
+<rect x="72" y="573" width="266" height="15" fill="#aebcc8"/>
+<path d="M144 571H136V506H156V571H148M288 571H280V506H304V571H296" stroke="#93491f" stroke-width="4" fill="none"/>
+<rect x="92" y="501" width="280" height="5" class="foot"/>
+<circle cx="420" cy="587" r="86.4" class="rail"/>
+<circle cx="420" cy="587" r="40" fill="#9fb1c6"/>
+<path d="M420 416V689" class="axis"/>
+<rect x="72" y="492" width="352" height="8" class="card"/>
+<rect x="68" y="483" width="348" height="8" class="card"/>
+<rect x="416" y="429" width="8" height="62" class="foot"/>
+<path d="M372 460H419" class="dim"/>
+<text x="383" y="449">12</text>
+<path d="M427 481H502" class="go"/>
+<path d="M90 597H368" class="dim"/>
+<text x="192" y="624">70</text>
+<text x="76" y="662">≈ 18</text>
+<path d="M60 501V573" class="dim"/><path d="M45 501H92M45 573H98M60 574V655H70" class="axis"/>
+<text x="108" y="466">71 · 66</text><text x="252" y="466">35 · 29</text>
+<text x="354" y="721">Ø 43.2</text>
+<text x="536" y="438" class="h">4</text>
+<rect x="693" y="456" width="25" height="89" class="foot"/>
+<rect x="558" y="546" width="160" height="12" fill="#e9be2d"/>
+<rect x="558" y="558" width="202" height="30" class="card"/>
+<path d="M555 621Q705 554 855 621V658H555Z" class="rail"/>
+<path d="M796 545V588" class="dim"/>
+<text x="561" y="530">0.12</text><text x="564" y="579">0.30</text>
+<text x="592" y="697">0.42 ± 0.03</text>
+<text x="562" y="733">1 × ✓ 　2 × ✗</text>
+<path d="M25 755H855" stroke="#b7c7d6"/>
+<text x="28" y="799" class="h">5</text>
+<circle cx="92" cy="856" r="38" class="rail"/><circle cx="92" cy="856" r="13" fill="white"/>
+<path d="M145 834L145 886L226 924V867Z" class="foot"/>
+<path d="M137 885L226 924" stroke="#344256" stroke-width="8"/>
+<path d="M110 820L580 1010" stroke="#2565a8" stroke-width="5" fill="none"/>
+<path d="M580 1015H773V990" stroke="#344256" stroke-width="7" fill="none"/>
+<path d="M110 810H580" class="dim"/><text x="289" y="797">266</text>
+<path d="M580 818V1003" class="dim"/><text x="595" y="914">108</text>
+<text x="310" y="880">287 × 76</text><text x="295" y="974">22°</text>
+<path d="M92 798H110" class="dim"/><text x="89" y="786">10</text>
+<text x="111" y="986">R = 300</text><text x="649" y="953">R = 405</text>
+<path d="M663 821V851H816V821" stroke="#2565a8" stroke-width="6" fill="none"/>
+<text x="675" y="878">8 + 60 + 8</text>
+<text x="605" y="1003">2</text>
+</svg>

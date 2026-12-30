@@ -257,6 +257,7 @@ Für die Fernsteuerung brauchst du die Infrarot-Fernbedienung (72156), auch Infr
 *Baue diese Baugruppe separat. Grüner Rahmen: derselbe Schritt von vorn gesehen.*
 
 1. Schiebe die Felge vom kurzen Balken her mit den Speichen zu dir auf.
+2. Schiebe die Felge bis an den kurzen Balken. Sie muss sich frei drehen.
 
 ![Schritt 20](../../studio/guides/lessons/cad-tracked/track3r-step-20.png)
 
@@ -471,6 +472,7 @@ Für die Fernsteuerung brauchst du die Infrarot-Fernbedienung (72156), auch Infr
 *Baue diese Baugruppe separat. Grüner Rahmen: derselbe Schritt von vorn gesehen.*
 
 1. Schiebe die Felge vom kurzen Balken her mit den Speichen zu dir auf.
+2. Schiebe die Felge bis an den kurzen Balken. Sie muss sich frei drehen.
 
 ![Schritt 40](../../studio/guides/lessons/cad-tracked/track3r-step-40.png)
 
@@ -1508,7 +1510,7 @@ Für die Fernsteuerung brauchst du die Infrarot-Fernbedienung (72156), auch Infr
 
 1. Schiebe das Rad auf das kurze Kreuzende.
 2. Halte am glatten Abschnitt an.
-3. Von vorne liegt ein Loch knapp rechts vom höchsten Punkt.
+3. Stelle das obere Loch von vorne gesehen 10° gegen den Uhrzeigersinn zur Senkrechten ein.
 
 ![Schritt 136](../../studio/guides/lessons/cad-tracked/track3r-step-168.png)
 
@@ -1529,7 +1531,7 @@ Für die Fernsteuerung brauchst du die Infrarot-Fernbedienung (72156), auch Infr
 
 *Baue diese Baugruppe separat.*
 
-1. Von vorne sitzen die grauen Stifte auf 10 und 4 Uhr.
+1. Stecke die grauen Stifte von vorne gesehen kurz vor 10 und 4 Uhr ein.
 
 ![Schritt 138](../../studio/guides/lessons/cad-tracked/track3r-step-170.png)
 
@@ -1549,7 +1551,8 @@ Für die Fernsteuerung brauchst du die Infrarot-Fernbedienung (72156), auch Infr
 
 *Baue diese Baugruppe separat. Grüner Rahmen: derselbe Schritt von unten gesehen.*
 
-1. Drücke von vorn je eine gelbe Halbbuchse auf die Stifte.
+1. Schiebe von vorn je eine gelbe Halbbuchse auf beide Kreuzenden bis zum vorderen grauen Rad.
+2. Lass jedes Ende eine halbe Noppe herausragen.
 
 ![Schritt 140](../../studio/guides/lessons/cad-tracked/track3r-step-172.png)
 
@@ -1559,7 +1562,7 @@ Für die Fernsteuerung brauchst du die Infrarot-Fernbedienung (72156), auch Infr
 
 *Baue diese Baugruppe separat. Grüner Rahmen: derselbe Schritt von hinten gesehen.*
 
-1. Drücke von vorn je eine gelbe Halbbuchse auf die Stifte.
+1. Schiebe von vorn eine zweite gelbe Halbbuchse auf jedes Ende, bis sie die erste berührt.
 
 ![Schritt 141](../../studio/guides/lessons/cad-tracked/track3r-step-173.png)
 
@@ -1598,9 +1601,9 @@ Für die Fernsteuerung brauchst du die Infrarot-Fernbedienung (72156), auch Infr
 
 *Von vorn gesehen.*
 
-1. Drehe den oberen Stift auf ebenem Boden ohne Strom von Hand von 5° auf 15°.
-2. Schleift oder klemmt eine Greifbacke? Drücke alle Stifte der Arme und des Greifers ganz ein. Starte kein Programm, bis beide frei laufen.
-3. Stelle nur bei ausgeschaltetem EV3 und ausgeschalteter Fernbedienung auf 5° im Uhrzeigersinn neben der Senkrechten zurück.
+1. Schalte EV3 und Fernbedienung aus und lege auf einer ebenen Platte Papier unter beide Backen.
+2. Drehe den oberen gelben Stift von Hand 10° im Uhrzeigersinn von der grünen Linie zur Senkrechten und zurück.
+3. Stopp, wenn eine Backe klemmt oder das Papier festhält.
 
 ![Schritt 145](../../studio/guides/lessons/cad-tracked/track3r-step-177.png)
 
@@ -1618,9 +1621,9 @@ Für die Fernsteuerung brauchst du die Infrarot-Fernbedienung (72156), auch Infr
 
 *Von vorn gesehen.*
 
-1. Halte die Finger fern. Starte das Programm mit dem oberen Stift bei 5°.
-2. Drücke sofort die obere graue Taste der Fernbedienung. A dreht sich 10° im Uhrzeigersinn.
-3. Drücke zum Öffnen gleich nochmal. Das Programm endet etwa eine Sekunde nach dem Start.
+1. Hole carry.py unten aus Modelldateien und nutze Code öffnen in Brick Studio.
+2. Starte mit leerem Greifer, Händen weg und ohne Tastendruck auf der Fernbedienung.
+3. Drücke Grau zum Greifen, bei Orange nochmals, dann halte nur Blau unten zum Öffnen.
 
 ![Schritt 147](../../studio/guides/lessons/cad-tracked/track3r-step-179.png)
 

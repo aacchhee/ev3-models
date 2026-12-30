@@ -91,8 +91,8 @@ def start(parts, num):
     for colour,mm in zip((1,2,14,4),(6,54,102,150),strict=True):
         x = 20+xy(outlet(parts,mm))[0]
         tint = '#'+draw.PAL[colour]
-        d.polygon([(x-84,925),(x-65,1030),(x+65,1030),(x+84,925)],fill=tint)
-        d.ellipse((x-84,905,x+84,945),fill='white',outline=tint,width=7)
+        d.rectangle((x-83,925,x+83,1030),fill=tint)
+        d.rectangle((x-83,903,x+83,960),fill='white',outline=tint,width=7)
     inset,point = rear(parts,START,0,3.4,440,300)
     ring(ImageDraw.Draw(inset),point(arm_end(parts,START,0)),58,draw.GREEN)
     im.paste(inset,(1040,24))

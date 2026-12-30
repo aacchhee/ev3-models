@@ -1,10 +1,10 @@
-# EV3 Candy Machine · 316 counted items
+# EV3 Candy Machine · 318 counted items
 
 Original design © 2017 EV3 Robots and More. [Sources and licence](SOURCES.md).
 
 [LEGO 31313 inventory, p. 47](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=47). Count by physical unit. The colour code records the CAD appearance. Factory-assembled motors and sensors are single items regardless of casing colour. The element column gives the stock reference.
 
-The original design on pages 113–114 uses 312 parts. The raised brick uses 313. Swap one long blue pin for a short black pin and the black 3L spacer for a 9L beam. Add one black 5L beam. The motor case and moving hub count together as one 95658. Add two 25 cm leads and one 35 cm lead.
+The original design on pages 113–114 uses 312 parts. The raised brick brings this to 313. Two red 6536 blocks keep the gate clear of the packet stack, giving 315 physical parts. Swap one long blue pin for a short black pin and the black 3L spacer for a 9L beam. Add one black 5L beam. The motor case and moving hub count together as one 95658. Add two 25 cm leads and one 35 cm lead.
 
 | Design | CAD colour | Element | Need | 31313 | Extra |
 |---|---|---:|---:|---:|---:|
@@ -46,7 +46,7 @@ The original design on pages 113–114 uses 312 parts. The raised brick uses 313
 | 63869 | Light grey (71) | 4538007 | 2 | 2 | 0 |
 | 64178 | Light grey (71) | 4540797 | 2 | 2 | 0 |
 | 64179 | Light grey (71) | 4539880 | 1 | 2 | 0 |
-| 6536 | Red (4) | 4188298 | 4 | 8 | 0 |
+| 6536 | Red (4) | 4188298 | 6 | 8 | 0 |
 | 6558 | Blue (1) | 4514553 | 27 | 38 | 0 |
 | 6587 | Dark tan (28) | 6031821 | 1 | 4 | 0 |
 | 6590 | Red (4) | 4227155 | 8 | 9 | 0 |

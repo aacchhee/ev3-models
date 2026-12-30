@@ -16,6 +16,7 @@ EYE = plan['cover']['eye']
 MARKS = True
 STEPS, PULL, FOCUS, DETAILS, SECTIONS = [], {}, {}, {}, {}
 ZOOM, CLOSE, ARROWS, CABLES, PARKED = {}, {}, {}, {}, {}
+LID_SWING, TAGS, PROPS, PROP_ANCHOR = {}, {}, {}, {}
 OFF, BARE, GONE, LID, LEADS = set(), set(), [], {}, {}
 EXTRA = [(number[s], titles) for s, titles in plan.get('extra', {}).items()]
 
@@ -56,6 +57,14 @@ for f in frames:
         BARE.add(n)
     if spec.get('lid'):
         LID[f'{n:02}'] = (index[spec['lid'][0]], spec['lid'][1])
+        if spec.get('swing'):
+            LID_SWING[f'{n:02}'] = spec['swing']
+    if spec.get('outputLabels'):
+        fields = pieces[136].split()
+        at, matrix = list(map(float, fields[2:5])), list(map(float, fields[5:14]))
+        points = [("PC", 58), ("D", 27), ("C", -1), ("B", -29), ("A", -57)]
+        TAGS[f'{n:02}'] = [('face-' + letter, [v + matrix[3*k]*x + matrix[3*k+1]*70 + matrix[3*k+2]*141
+                                              for k, v in enumerate(at)], -1) for letter, x in points]
     pull = spec.get('move', step.get('pull', []))
     arrows = step.get('arrows', [])
     picture(f'{n:02}', spec, pull, arrows)
@@ -91,3 +100,17 @@ for label in ('mount-claw', 'claw-bush', 'centre-elbow', 'lock-elbows'):
     refs = [int(r) for r in plan['upright'] if step_of[int(r)] <= number[label]]
     for suffix in ('', 'a') if label == 'mount-claw' else ('',):
         POSE[f'{number[label]:02}{suffix}'] = [(ids([ref]), upright(ref)) for ref in refs]
+
+
+# The card handles are classroom materials. Keep them out of the LEGO trays.
+for ref in (188, 190, 192):
+    x, _, z = map(float, pieces[ref].split()[2:5])
+    for i, rings in enumerate(plan['handleProfile']):
+        prop = f'handle-{ref}-{i}'
+        PROPS[prop] = number['cut-handles'], 25, [x, 0, z], [(y, r, 16) for y, r in rings]
+        PROP_ANCHOR[prop] = index[ref]
+        PULL.setdefault(f'{number["ball"]:02}', []).append(([prop], [0, 0, 0]))
+        for step in ('cut-handles' , 'fit-handles'):
+            for suffix in ('', 'a'):
+                delta = plan['drawings'][step]['handles'][i]
+                PULL.setdefault(f'{number[step]:02}{suffix}', []).append(([prop], [0, delta, 0]))

@@ -288,18 +288,24 @@ def step(
         d.text((36, 22), str(num), font=F(84), fill=DARK)
         x += int(d.textlength(str(num), font=F(84))) + 30
     bh = 0
-    leads = [length for _, _, length in cables if length]
-    if leads and num is not None:
-        if th or len(set(leads)) != 1:
-            raise ValueError("Use a wiring step for cables of one length")
+    leads = {}
+    for _, colour, length in cables:
+        if length and num is not None:
+            leads.setdefault(length, []).append(colour)
+    if leads and th:
+        raise ValueError("Give cables their own wiring step")
+    for length, colours in leads.items():
+        # Use the matching route colour to distinguish the two sensor leads.
+        ink = "#" + PAL[colours[0]] if len(leads) > 1 else DARK
         d.rounded_rectangle((x, 26, x + 340, 112), 14, fill=(223, 242, 232),
                             outline=(120, 200, 165), width=2)
         # A short lead with both plugs, separate from the counted construction pieces.
-        d.line([(x+40, 64), (x+65, 64), (x+87, 81), (x+119, 81)], fill=DARK, width=9)
+        d.line([(x+40, 64), (x+65, 64), (x+87, 81), (x+119, 81)], fill=ink, width=9)
         for a,b in ((x+18, 51), (x+116, 68)):
             d.rectangle((a,b,a+30,b+25), fill="white", outline=DARK, width=3)
             d.line((a+6,b+6,a+24,b+6), fill=DARK, width=3)
-        d.text((x+240, 69), f"{len(leads)}× {leads[0]} cm", font=F(32), fill=DARK, anchor="mm")
+        d.text((x+240, 69), f"{len(colours)}× {length} cm", font=F(32), fill=DARK, anchor="mm")
+        x += 360
     if th:
         gap = 30
         ws = [
@@ -544,7 +550,7 @@ def inset(im, pic, busy, size=None):
 
 
 def auto(file, num, old, groups, eye, hand=(), halves=False, view=True, whole=False, reverse=None,
-         reserved=None, arrow_gap=0, near_side_only=False, **kw):
+         reserved=None, arrow_gap=0, near_side_only=False, seated=None, **kw):
     """groups: list of (list of (part,colour,matrix), offset). Arrows and direction check come from pull.py.
     view: check that all holes and new parts can be seen, change the camera or add a second view if not. view=False: only report. whole: the groups are units built before, their inner parts may be hidden."""
     rows = [[p, c, m[:3, 3].tolist(), m[:3, :3].ravel().tolist()] for p, c, m in old]
@@ -575,7 +581,12 @@ def auto(file, num, old, groups, eye, hand=(), halves=False, view=True, whole=Fa
     sh = np.zeros((len(rows), 3))
     for ii, o in mv:
         sh[ii] = o
-    rg = marks(rows, sh)
+    # Show the axles as they start, but mark the sockets they engage at the end.
+    socket_rows = rows
+    if seated is not None:
+        socket_rows = [[p, c, m[:3, 3].tolist(), m[:3, :3].ravel().tolist()]
+                       for p, c, m in seated] + rows[len(old):]
+    rg = marks(socket_rows, sh)
     moved = [(p, c, g.shift(*o) @ m) for p, c, m, o in new]
     two = None
     kw.pop("focus", None)

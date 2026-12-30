@@ -8,6 +8,8 @@ Illustrated
 
 [Build notes](../../cad/lessons/geometry/models/triple-torque/BUILD.md)
 
+[Python example, simulation and changing ports](PYTHON.md)
+
 Source · [David Luders](https://ev3lessons.com/RobotDesigns/instructions/TripleTorqueBattlebot.lxf)
 
 [Python profiles](profile.json) · `triple-torque`

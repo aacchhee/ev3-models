@@ -3113,16 +3113,20 @@
       ],
       "text": [
         [
-          "Slide the rim on from the short beam side, spokes towards you."
+          "Slide the rim on from the short beam side, spokes towards you.",
+          "Stop at the short beam. Leave the rim free to turn."
         ],
         [
-          "Skyv felgen på fra siden med kortbjelken, med eikene mot deg."
+          "Skyv felgen på fra siden med kortbjelken, med eikene mot deg.",
+          "Stopp ved kortbjelken. Felgen må kunne dreie fritt."
         ],
         [
-          "Наденьте обод со стороны короткой балки спицами к себе."
+          "Наденьте обод со стороны короткой балки спицами к себе.",
+          "Доведите обод до короткой балки. Он должен свободно вращаться."
         ],
         [
-          "Schiebe die Felge vom kurzen Balken her mit den Speichen zu dir auf."
+          "Schiebe die Felge vom kurzen Balken her mit den Speichen zu dir auf.",
+          "Schiebe die Felge bis an den kurzen Balken. Sie muss sich frei drehen."
         ]
       ],
       "turned": [
@@ -4664,16 +4668,20 @@
       ],
       "text": [
         [
-          "Slide the rim on from the short beam side, spokes towards you."
+          "Slide the rim on from the short beam side, spokes towards you.",
+          "Stop at the short beam. Leave the rim free to turn."
         ],
         [
-          "Skyv felgen på fra siden med kortbjelken, med eikene mot deg."
+          "Skyv felgen på fra siden med kortbjelken, med eikene mot deg.",
+          "Stopp ved kortbjelken. Felgen må kunne dreie fritt."
         ],
         [
-          "Наденьте обод со стороны короткой балки спицами к себе."
+          "Наденьте обод со стороны короткой балки спицами к себе.",
+          "Доведите обод до короткой балки. Он должен свободно вращаться."
         ],
         [
-          "Schiebe die Felge vom kurzen Balken her mit den Speichen zu dir auf."
+          "Schiebe die Felge vom kurzen Balken her mit den Speichen zu dir auf.",
+          "Schiebe die Felge bis an den kurzen Balken. Sie muss sich frei drehen."
         ]
       ],
       "turned": [
@@ -6193,7 +6201,10 @@
       "cables": {
         "11145": 1
       },
-      "closeup": false
+      "closeup": false,
+      "fixedRoutes": [
+        "C"
+      ]
     },
     {
       "id": "drive-loops",
@@ -6545,6 +6556,10 @@
             0
           ]
         ]
+      ],
+      "fixedRoutes": [
+        "C",
+        "B"
       ]
     },
     {
@@ -6833,6 +6848,10 @@
             0
           ]
         ]
+      ],
+      "fixedRoutes": [
+        "C",
+        "B"
       ]
     },
     {
@@ -7386,7 +7405,11 @@
           -1,
           0
         ]
-      }
+      },
+      "fixedRoutes": [
+        "C",
+        "B"
+      ]
     },
     {
       "id": "ir-lead",
@@ -7456,6 +7479,10 @@
         -0.63,
         -0.62,
         -1
+      ],
+      "fixedRoutes": [
+        "C",
+        "B"
       ]
     },
     {
@@ -9639,7 +9666,12 @@
         0.97
       ],
       "secondWhole": true,
-      "closeup": false
+      "closeup": false,
+      "fixedRoutes": [
+        "C",
+        "B",
+        "4"
+      ]
     },
     {
       "id": "red-pins",
@@ -9715,7 +9747,12 @@
           -1,
           0
         ]
-      }
+      },
+      "fixedRoutes": [
+        "C",
+        "B",
+        "4"
+      ]
     },
     {
       "id": "tool-locks",
@@ -9791,6 +9828,11 @@
         0.65,
         -0.64,
         1
+      ],
+      "fixedRoutes": [
+        "C",
+        "B",
+        "4"
       ]
     },
     {
@@ -9890,7 +9932,12 @@
         -0.28,
         -1
       ],
-      "secondWhole": true
+      "secondWhole": true,
+      "fixedRoutes": [
+        "C",
+        "B",
+        "4"
+      ]
     },
     {
       "id": "tool-check",
@@ -13473,22 +13520,22 @@
         [
           "Slide the wheel onto the short cross end.",
           "Stop at the smooth section.",
-          "From the front, set one hole just right of the top."
+          "From the front, set the upper hole 10° anticlockwise from vertical."
         ],
         [
           "Skyv hjulet på den korte kryssenden.",
           "Stopp ved den glatte delen.",
-          "Sett ett hull like til høyre for toppen sett forfra."
+          "Sett det øverste hullet 10° mot klokken fra loddlinjen sett forfra."
         ],
         [
           "Наденьте колесо на короткий крестовой конец.",
           "Остановитесь у гладкой части.",
-          "Если смотреть спереди, верхнее отверстие чуть правее центра."
+          "Глядя спереди, сместите верхнее отверстие от вертикали на 10° против часовой стрелки."
         ],
         [
           "Schiebe das Rad auf das kurze Kreuzende.",
           "Halte am glatten Abschnitt an.",
-          "Von vorne liegt ein Loch knapp rechts vom höchsten Punkt."
+          "Stelle das obere Loch von vorne gesehen 10° gegen den Uhrzeigersinn zur Senkrechten ein."
         ]
       ],
       "only": [],
@@ -13605,16 +13652,16 @@
       ],
       "text": [
         [
-          "Seen from the front, place grey pins at 10 and 4 o’clock."
+          "From the front, fit the grey pins just before 10 and 4 o’clock."
         ],
         [
-          "Sett grå tapper ved klokken 10 og 4 sett forfra."
+          "Sett de grå tappene like før klokken 10 og 4 sett forfra."
         ],
         [
-          "Спереди серые штифты должны быть на 10 и 4 часах."
+          "Установите серые штифты чуть раньше отметок 10 и 4 на циферблате, если смотреть спереди."
         ],
         [
-          "Von vorne sitzen die grauen Stifte auf 10 und 4 Uhr."
+          "Stecke die grauen Stifte von vorne gesehen kurz vor 10 und 4 Uhr ein."
         ]
       ],
       "only": [
@@ -13697,16 +13744,20 @@
       ],
       "text": [
         [
-          "Press a yellow half bush onto each pin from the front."
+          "From the front, slide a yellow half bush onto each cross end up to the front grey wheel.",
+          "Leave half a stud showing on each end."
         ],
         [
-          "Trykk en gul halvbøssing på hver tapp forfra."
+          "Skyv en gul halvbøssing forfra inn til det fremre grå hjulet på hver kryssende.",
+          "La en halv knott stikke ut på hver side."
         ],
         [
-          "Наденьте спереди по жёлтой полувтулке на каждый штифт."
+          "Спереди наденьте на каждый крестообразный конец жёлтую полувтулку до переднего серого колеса.",
+          "Оставьте снаружи по половине модуля."
         ],
         [
-          "Drücke von vorn je eine gelbe Halbbuchse auf die Stifte."
+          "Schiebe von vorn je eine gelbe Halbbuchse auf beide Kreuzenden bis zum vorderen grauen Rad.",
+          "Lass jedes Ende eine halbe Noppe herausragen."
         ]
       ],
       "only": [
@@ -13751,16 +13802,16 @@
       ],
       "text": [
         [
-          "Press a yellow half bush onto each pin from the front."
+          "From the front, slide a second yellow half bush onto each end until it touches the first."
         ],
         [
-          "Trykk en gul halvbøssing på hver tapp forfra."
+          "Skyv en gul halvbøssing til inn på hver ende forfra til den møter den første."
         ],
         [
-          "Наденьте спереди по жёлтой полувтулке на каждый штифт."
+          "Спереди наденьте на каждый конец вторую жёлтую полувтулку вплотную к первой."
         ],
         [
-          "Drücke von vorn je eine gelbe Halbbuchse auf die Stifte."
+          "Schiebe von vorn eine zweite gelbe Halbbuchse auf jedes Ende, bis sie die erste berührt."
         ]
       ],
       "only": [
@@ -14180,24 +14231,24 @@
       ],
       "text": [
         [
-          "On level ground with power off, turn the top pin by hand from 5° to 15°.",
-          "If a jaw scrapes or sticks, press all pins of the arms and the claw fully in. Run no program until both jaws move freely.",
-          "Reset to 5° clockwise from vertical only with the EV3 and the remote off."
+          "With EV3 and remote off, put paper under each jaw on a flat plate.",
+          "Turn the upper yellow peg by hand 10° clockwise from the green line to vertical and back.",
+          "Stop if either jaw sticks or traps the paper."
         ],
         [
-          "På flatt gulv med strømmen av, drei øverste tapp fra 5° til 15° for hånd.",
-          "Skraper en kjeve, eller sitter den fast? Trykk alle tappene i armene og kloen helt inn. Kjør ikke noe program før begge går fritt.",
-          "Still tilbake til 5° med klokken fra loddrett bare med EV3 og fjernkontrollen av."
+          "Med EV3 og fjernkontrollen av, legg papir under hver kjeve på en plan plate.",
+          "Drei øverste gule tapp for hånd 10° med klokken fra den grønne linjen til loddrett og tilbake.",
+          "Stopp hvis en kjeve setter seg fast eller klemmer papiret."
         ],
         [
-          "На ровном полу без питания поверните верхний штифт рукой с 5° до 15°.",
-          "Если губка трётся или заедает, вдавите до упора все штифты рычагов и клешни. Не запускайте программу, пока обе губки не ходят свободно.",
-          "Возвращайте штифт на 5° по часовой стрелке от вертикали только при выключенных EV3 и пульте."
+          "Выключите EV3 и пульт, подложите бумагу под каждую губку на ровной плите.",
+          "Поверните верхний жёлтый штифт рукой на 10° по часовой стрелке от зелёной линии до вертикали и обратно.",
+          "Остановитесь, если губка заедает или прижимает бумагу."
         ],
         [
-          "Drehe den oberen Stift auf ebenem Boden ohne Strom von Hand von 5° auf 15°.",
-          "Schleift oder klemmt eine Greifbacke? Drücke alle Stifte der Arme und des Greifers ganz ein. Starte kein Programm, bis beide frei laufen.",
-          "Stelle nur bei ausgeschaltetem EV3 und ausgeschalteter Fernbedienung auf 5° im Uhrzeigersinn neben der Senkrechten zurück."
+          "Schalte EV3 und Fernbedienung aus und lege auf einer ebenen Platte Papier unter beide Backen.",
+          "Drehe den oberen gelben Stift von Hand 10° im Uhrzeigersinn von der grünen Linie zur Senkrechten und zurück.",
+          "Stopp, wenn eine Backe klemmt oder das Papier festhält."
         ]
       ],
       "routes": [
@@ -14256,24 +14307,24 @@
       ],
       "text": [
         [
-          "Start the program with the top pin at 5° and fingers clear.",
-          "Press the top grey button on the remote at once. A turns 10° clockwise.",
-          "Press it again at once to reopen. The program ends about one second after the start."
+          "Get carry.py from Model files below and use Open code in Brick Studio.",
+          "Start empty with hands clear and remote idle.",
+          "Press grey to grip, press again at orange, then hold only blue down to open."
         ],
         [
-          "Start programmet med øvre tapp på 5°. Hold fingrene unna.",
-          "Trykk straks på den øvre grå knappen på fjernkontrollen. A dreier 10° med klokken.",
-          "Trykk igjen med en gang for å åpne. Programmet slutter omtrent ett sekund etter start."
+          "Hent carry.py fra Modellfiler nederst og bruk Åpne kode i Brick Studio.",
+          "Start med tom klo, hendene unna og ingen knapper inne.",
+          "Trykk grått for å gripe, trykk igjen ved oransje lys og hold bare nedre blå knapp for å åpne."
         ],
         [
-          "Уберите пальцы. Запустите программу с верхним штифтом на 5°.",
-          "Сразу нажмите верхнюю серую кнопку пульта. A повернётся на 10° по часовой стрелке.",
-          "Тут же нажмите снова, чтобы раскрыть клешню. Программа закончится примерно через секунду после запуска."
+          "Скачайте carry.py из раздела «Файлы модели» внизу и нажмите «Открыть код» в Brick Studio.",
+          "Запустите программу с пустой клешнёй, убрав руки и отпустив кнопки пульта.",
+          "Нажмите серую кнопку для захвата, при оранжевом свете нажмите снова, затем держите только нижнюю синюю для раскрытия."
         ],
         [
-          "Halte die Finger fern. Starte das Programm mit dem oberen Stift bei 5°.",
-          "Drücke sofort die obere graue Taste der Fernbedienung. A dreht sich 10° im Uhrzeigersinn.",
-          "Drücke zum Öffnen gleich nochmal. Das Programm endet etwa eine Sekunde nach dem Start."
+          "Hole carry.py unten aus Modelldateien und nutze Code öffnen in Brick Studio.",
+          "Starte mit leerem Greifer, Händen weg und ohne Tastendruck auf der Fernbedienung.",
+          "Drücke Grau zum Greifen, bei Orange nochmals, dann halte nur Blau unten zum Öffnen."
         ]
       ],
       "routes": [

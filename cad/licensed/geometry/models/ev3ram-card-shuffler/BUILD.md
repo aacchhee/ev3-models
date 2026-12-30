@@ -15,4 +15,4 @@ python cad/licensed/geometry/models/ev3ram-card-shuffler/generate.py --package -
 python cad/licensed/geometry/models/ev3ram-card-shuffler/generate.py --check --output robots/ev3ram-card-shuffler/guide
 ```
 
-Charge the battery in place. For six AA cells, follow Change the batteries. For an AA change, hold both rails down and lift the EV3 off all four pins.
+Charge the battery in place. For six AA cells, follow Change the batteries. For an AA change, hold the cradle down and lift the EV3 off all four pins.

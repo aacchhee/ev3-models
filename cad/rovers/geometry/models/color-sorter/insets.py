@@ -534,18 +534,22 @@ def additions(image,parts,frames,num,plan):
 
 def targets():
     """Plan view. Positive Z runs from the belt towards the chute outlet."""
-    panel=Image.new('RGB',(1240,484),'white')
+    panel=Image.new('RGB',(1240,786),'white')
     ink=ImageDraw.Draw(panel)
     ink.rounded_rectangle((110,63,1130,163),16,fill=(222,233,236),outline=draw.DARK,width=4)
     ink.line([(110,113),(1130,113)],fill=draw.DARK,width=3)
     ink.polygon([(254,114),(360,114),(360,239),(306,270),(254,239)],fill=(244,245,242),outline=draw.DARK,width=4)
     for x,k in zip((330,522,714,906),(1,2,14,4)):
-        ink.ellipse((x-80,305,x+80,465),outline='#'+draw.PAL[k],width=8)
-    for x,y,w,h,label in [(330,280,522,280,'48 mm'),(1078,113,1078,385,'68 mm')]:
+        ink.rectangle((x-88,273,x+88,753),outline='#'+draw.PAL[k],width=8)
+    for x,y,w,h,label in [(522,245,714,245,'48 mm'),(1030,113,1030,513,'100 mm')]:
         ink.line([(x,y),(w,h)],fill=draw.DARK,width=4)
         for u,v in [(x,y),(w,h)]:
             ink.line([(u-9*(x==w),v-9*(y==h)),(u+9*(x==w),v+9*(y==h))],fill=draw.DARK,width=4)
-        ink.text(((x+w)/2+80*(x==w),(y+h)/2-30*(y==h)),label,fill=draw.DARK,font=draw.F(35),anchor='mm')
+        ink.text(((x+w)/2+91*(x==w),(y+h)/2-30*(y==h)),label,fill=draw.DARK,font=draw.F(35),anchor='mm')
+    for x in (330,522,714,906):
+        ink.line((x-12,513,x+12,513),fill=draw.DARK,width=4)
+        ink.line((x,501,x,525),fill=draw.DARK,width=4)
+    ink.line((995,513,1030,513),fill=draw.DARK,width=3)
     return panel
 
 

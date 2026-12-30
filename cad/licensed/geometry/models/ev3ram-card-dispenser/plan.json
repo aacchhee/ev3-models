@@ -431,16 +431,16 @@
    ],
    "text": [
     [
-     "Push the short end in first."
+     "Push down from above, short end first."
     ],
     [
-     "Skyv den korte enden inn først."
+     "Trykk ned ovenfra med den korte enden først."
     ],
     [
-     "Вставьте коротким концом вперёд."
+     "Вставьте сверху коротким концом вниз."
     ],
     [
-     "Schiebe das kurze Ende zuerst hinein."
+     "Drücke von oben das kurze Ende zuerst hinein."
     ]
    ],
    "eye": [
@@ -472,16 +472,16 @@
    ],
    "text": [
     [
-     "Push the short end in first."
+     "Push down from above, short end first."
     ],
     [
-     "Skyv den korte enden inn først."
+     "Trykk ned ovenfra med den korte enden først."
     ],
     [
-     "Вставьте коротким концом вперёд."
+     "Вставьте сверху коротким концом вниз."
     ],
     [
-     "Schiebe das kurze Ende zuerst hinein."
+     "Drücke von oben das kurze Ende zuerst hinein."
     ]
    ],
    "eye": [
@@ -937,16 +937,16 @@
    ],
    "text": [
     [
-     "Place the short beam on the pin."
+     "Fit the short beam. It can turn until step 31."
     ],
     [
-     "Sett den korte bjelken på pinnen."
+     "Fest den korte bjelken. Den kan vri seg fram til steg 31."
     ],
     [
-     "Установите короткую балку на штифт."
+     "Наденьте короткую балку. До шага 31 она может поворачиваться."
     ],
     [
-     "Setze den kurzen Balken auf den Stift."
+     "Stecke den kurzen Balken auf. Bis Schritt 31 bleibt er drehbar."
     ]
    ],
    "eye": [
@@ -1747,22 +1747,22 @@
     [
      "Start at the corner by the panels from step 38.",
      "Lower the blue pin into hole 3 of the black end beam.",
-     "The panel can still turn."
+     "This panel stays adjustable."
     ],
     [
      "Start ved hjørnet nær panelene fra trinn 38.",
      "Senk den blå pinnen ned i hull 3 på den svarte endebjelken.",
-     "Panelet kan fortsatt dreie."
+     "Dette panelet kan fortsatt justeres senere."
     ],
     [
      "Начните с угла у панелей из шага 38.",
      "Опустите синий штифт в отверстие 3 чёрной торцевой балки.",
-     "Панель может поворачиваться."
+     "Эта панель останется подвижной."
     ],
     [
      "Beginne an der Ecke bei den Verkleidungen aus Schritt 38.",
      "Senke den blauen Stift in Loch 3 des schwarzen Querbalkens.",
-     "Die Verkleidung bleibt drehbar."
+     "Dieses Paneel bleibt verstellbar."
     ]
    ],
    "eye": [
@@ -7834,24 +7834,20 @@
    ],
    "text": [
     [
-     "Hold the seven-hole beam between the sleeves.",
-     "Count from the end nearest the sleeves. Line up hole 2 with the shaft hole.",
-     "Hold the beam until the grey block sits over it in step 141."
+     "Count from the sleeve end.",
+     "Align hole 2 with the shaft hole. Hold until 141."
     ],
     [
-     "Hold sjuhullsbjelken mellom hylsene.",
-     "Tell fra enden nærmest hylsene. Legg hull 2 rett over akselhullet.",
-     "Hold bjelken til den grå klossen sitter over den i trinn 141."
+     "Tell fra enden med hylsene.",
+     "Rett hull 2 mot akselhullet. Hold til 141."
     ],
     [
-     "Держите балку с семью отверстиями между втулками.",
-     "Считайте от конца у втулок. Совместите отверстие 2 с отверстием для оси.",
-     "Удерживайте балку до установки над ней серого блока на шаге 141."
+     "Считайте от конца со втулками.",
+     "Совместите второе отверстие с отверстием для оси. Держите до шага 141."
     ],
     [
-     "Halte den Siebenlochbalken zwischen die Hülsen.",
-     "Zähle vom Ende bei den Hülsen. Richte Loch 2 über dem Achsloch aus.",
-     "Halte den Balken fest, bis der graue Block in Schritt 141 darüber sitzt."
+     "Zähle vom Ende mit den Hülsen.",
+     "Richte Loch 2 am Achsloch aus. Halte bis 141 fest."
     ]
    ],
    "eye": [
@@ -21693,24 +21689,24 @@
    "refs": [],
    "text": [
     [
-     "Download deal.py from Model files at the bottom of this page. Open it in Brick Studio with Open code.",
-     "Centre the chute and load two cards. Start the program and press the centre button.",
-     "To skip, hold the touch sensor through the pause until the next turn starts."
+     "Model files below → FEED.md.",
+     "Fit the gate and ramp first.",
+     "Open deal.py in Brick Studio. See Projects."
     ],
     [
-     "Last ned deal.py fra Modellfiler nederst på denne siden. Åpne filen i Brick Studio med Åpne kode.",
-     "Rett opp kortsjakten og legg i to kort. Start programmet og trykk på midtknappen.",
-     "For å stå over, hold trykksensoren inne gjennom pausen til neste dreining starter."
+     "Modellfiler nederst → FEED.md.",
+     "Monter sperra og rampa først.",
+     "Åpne deal.py i Brick Studio. Se Prosjekter."
     ],
     [
-     "Скачайте deal.py: ссылка «Файлы модели» внизу этой страницы. Откройте файл в Brick Studio кнопкой «Открыть код».",
-     "Выровняйте лоток и вложите две карты. Запустите программу и нажмите центральную кнопку.",
-     "Чтобы пропустить ход, держите датчик касания нажатым всю паузу до начала следующего поворота."
+     "Файлы модели внизу → FEED.md.",
+     "Поставьте заслонку и горку.",
+     "Откройте deal.py в Brick Studio. См. проекты."
     ],
     [
-     "Lade deal.py herunter, unter Modelldateien am Ende dieser Seite. Öffne die Datei in Brick Studio mit Code öffnen.",
-     "Stelle die Rutsche gerade und lege zwei Karten ein. Starte das Programm und drücke die Mitteltaste.",
-     "Zum Aussetzen halte den Berührungssensor über die Pause bis zum nächsten Schwenk gedrückt."
+     "Modelldateien unten → FEED.md.",
+     "Montiere zuerst Sperre und Rampe.",
+     "Öffne deal.py in Brick Studio. Siehe Projekte."
     ]
    ],
    "eye": [
@@ -21764,16 +21760,20 @@
    "refs": [],
    "text": [
     [
-     "Open both catches and replace the six AA batteries."
+     "Open both catches.",
+     "Match all six AA cells to the + and − signs inside."
     ],
     [
-     "Åpne begge låsene og bytt de seks AA-batteriene."
+     "Åpne begge låsene.",
+     "Følg + og − i holderen for alle seks AA-batteriene."
     ],
     [
-     "Откройте обе защёлки и замените шесть батареек AA."
+     "Откройте обе защёлки.",
+     "Вставьте шесть батареек AA по меткам + и − внутри."
     ],
     [
-     "Öffne beide Rasten und wechsle die sechs AA-Batterien."
+     "Öffne beide Riegel.",
+     "Setze alle sechs AA-Zellen nach den Zeichen + und − im Fach ein."
     ]
    ],
    "eye": [
@@ -23505,10 +23505,10 @@
   "boxed": true,
   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "credit": [
-   "© 2018 EV3 Robots and More · Redrawn by Brick Studio. We left the shaft hole open, raised the colour sensor, moved the 7-hole beam back and rerouted the cables. Parts from LDraw.org, CC BY 2.0 and 4.0. · CC BY-NC-SA 4.0",
-   "© 2018 EV3 Robots and More · Tegnet på nytt av Brick Studio. Vi lot akselhullet stå åpent, hevet fargesensoren, flyttet bjelken med 7 hull bakover og la kablene på nytt. Deler fra LDraw.org, CC BY 2.0 og 4.0. · CC BY-NC-SA 4.0",
-   "© 2018 EV3 Robots and More · Рисунки выполнены заново в Brick Studio. Мы оставили отверстие для оси свободным, подняли датчик цвета, сдвинули балку с 7 отверстиями назад и изменили прокладку кабелей. Детали LDraw.org, CC BY 2.0 и 4.0. · CC BY-NC-SA 4.0",
-   "© 2018 EV3 Robots and More · Neu gezeichnet von Brick Studio. Wir ließen das Achsloch frei, setzten den Farbsensor höher, verschoben den Balken mit 7 Löchern nach hinten und verlegten die Kabel neu. Teile von LDraw.org, CC BY 2.0 und 4.0. · CC BY-NC-SA 4.0"
+   "© 2018 EV3 Robots and More · Redrawn by Brick Studio. We left the shaft hole open, raised the colour sensor, moved the 7-hole beam back and rerouted the cables. Parts from LDraw.org, CC BY 2.0 and 4.0. Classroom gate and ramp · Brick Studio.",
+   "© 2018 EV3 Robots and More · Tegnet på nytt av Brick Studio. Vi lot akselhullet stå åpent, hevet fargesensoren, flyttet bjelken med 7 hull bakover og la kablene på nytt. Deler fra LDraw.org, CC BY 2.0 og 4.0. Sperre og rampe til forsøket · Brick Studio.",
+   "© 2018 EV3 Robots and More · Рисунки выполнены заново в Brick Studio. Мы оставили отверстие для оси свободным, подняли датчик цвета, сдвинули балку с 7 отверстиями назад и изменили прокладку кабелей. Детали LDraw.org, CC BY 2.0 и 4.0. Планка и спуск для опыта · Brick Studio.",
+   "© 2018 EV3 Robots and More · Neu gezeichnet von Brick Studio. Wir ließen das Achsloch frei, setzten den Farbsensor höher, verschoben den Balken mit 7 Löchern nach hinten und verlegten die Kabel neu. Teile von LDraw.org, CC BY 2.0 und 4.0. Sperre und Rampe für den Versuch · Brick Studio."
   ],
   "use": [
    [
@@ -23522,6 +23522,18 @@
     "Rett opp kortsjakten før hver kjøring. Drei høyst 8° hver vei for å holde kablene fri.",
     "Перед запуском выровняйте лоток. Поворачивайте его не более чем на 8° в каждую сторону, чтобы не задеть кабели.",
     "Richte die Rutsche vor jedem Start mittig aus. Schwenke sie höchstens 8° zu jeder Seite, damit die Kabel frei bleiben."
+   ],
+   [
+    "Before loading, open FEED.md in Model files. Fit the gate and ramp. Test one card with power off.",
+    "Åpne FEED.md i Modellfiler før du legger i kort. Fest sperren og rampen. Prøv med ett kort uten strøm.",
+    "Перед загрузкой откройте FEED.md в разделе «Файлы модели». Установите ограничитель и спуск. Проверьте с одной картой при выключенном питании.",
+    "Öffne vor dem Einlegen FEED.md unter Modelldateien. Befestige Sperre und Rampe. Prüfe eine Karte bei ausgeschaltetem Gerät."
+   ],
+   [
+    "If a card sticks, press Back. Switch off before clearing the rollers or resetting.",
+    "Trykk på Tilbake hvis et kort sitter fast. Slå av før du rydder ved rullene eller stiller inn på nytt.",
+    "При заедании нажмите «Назад». Перед очисткой роликов или возвратом в исходное положение выключите питание.",
+    "Drücke bei einem Stau Zurück. Schalte zum Freimachen oder Zurücksetzen erst den EV3 aus."
    ]
   ],
   "extra": [

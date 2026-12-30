@@ -658,22 +658,22 @@
    ],
    "text": [
     [
-     "Hold the hub still and work from the right.",
+     "Hold the hub still. Work from the robot’s right.",
      "Put one blue pin round end first at the top and the other cross end first in the centre.",
      "Add the black pin below."
     ],
     [
-     "Hold navet i ro og jobb fra høyre.",
+     "Hold navet i ro. Jobb fra robotens høyre side.",
      "Sett den blå runde enden øverst og den blå akselenden i midten.",
      "Sett den svarte pinnen nederst."
     ],
     [
-     "Придерживайте ступицу и работайте справа.",
+     "Держите ступицу. Работайте с правой стороны робота.",
      "Вставьте один синий штифт круглым концом в верхнее отверстие, а второй крестовым концом в центр.",
      "Вставьте чёрный штифт в нижнее отверстие."
     ],
     [
-     "Halte die Nabe fest und arbeite von rechts.",
+     "Halte die Nabe fest. Arbeite von der rechten Roboterseite.",
      "Stecke das runde blaue Ende oben und das blaue Achsende in die Mitte.",
      "Setze den schwarzen Stift unten ein."
     ]
@@ -1425,19 +1425,19 @@
    ],
    "text": [
     [
-     "From the side facing you, push both pins through the holes next to the corner, long ends first.",
+     "Count the corner as hole 1. From your side, push both pins into holes 2 and 3 of the long arm, long ends first.",
      "Leave both end holes and the corner free."
     ],
     [
-     "Skyv begge pinnene inn fra siden som vender mot deg, med de lange endene først i hullene ved hjørnet.",
+     "Tell hjørnet som hull 1. Skyv pinnene inn fra din side i hull 2 og 3 på den lange armen, med de lange endene først.",
      "La begge endehullene og hjørnet være ledige."
     ],
     [
-     "Со своей стороны вставьте оба штифта длинными концами вперёд в отверстия рядом с углом.",
+     "Считайте угол отверстием 1. Со своей стороны вставьте штифты длинными концами вперёд в отверстия 2 и 3 длинного плеча.",
      "Оставьте крайние отверстия и угол свободными."
     ],
     [
-     "Schiebe beide Stifte von deiner Seite durch die Löcher neben der Ecke, die langen Enden zuerst.",
+     "Zähle die Ecke als Loch 1. Schiebe beide Stifte von deiner Seite in Loch 2 und 3 des langen Arms, die langen Enden zuerst.",
      "Lass beide Endlöcher und die Ecke frei."
     ]
    ]
@@ -2671,19 +2671,19 @@
    ],
    "text": [
     [
-     "From the side facing you, push both pins through the holes next to the corner, long ends first.",
+     "Count the corner as hole 1. From your side, push both pins into holes 2 and 3 of the long arm, long ends first.",
      "Leave both end holes and the corner free."
     ],
     [
-     "Skyv begge pinnene inn fra siden som vender mot deg, med de lange endene først i hullene ved hjørnet.",
+     "Tell hjørnet som hull 1. Skyv pinnene inn fra din side i hull 2 og 3 på den lange armen, med de lange endene først.",
      "La begge endehullene og hjørnet være ledige."
     ],
     [
-     "Со своей стороны вставьте оба штифта длинными концами вперёд в отверстия рядом с углом.",
+     "Считайте угол отверстием 1. Со своей стороны вставьте штифты длинными концами вперёд в отверстия 2 и 3 длинного плеча.",
      "Оставьте крайние отверстия и угол свободными."
     ],
     [
-     "Schiebe beide Stifte von deiner Seite durch die Löcher neben der Ecke, die langen Enden zuerst.",
+     "Zähle die Ecke als Loch 1. Schiebe beide Stifte von deiner Seite in Loch 2 und 3 des langen Arms, die langen Enden zuerst.",
      "Lass beide Endlöcher und die Ecke frei."
     ]
    ]
@@ -4533,19 +4533,19 @@
    ],
    "text": [
     [
-     "Slide the 5-stud axle through all three crosses from the right.",
+     "Slide the 5-stud axle through all three crosses from the robot’s right.",
      "Leave one stud on each side."
     ],
     [
-     "Skyv akslingen på 5 knotter gjennom alle tre krysshullene fra høyre.",
+     "Skyv akslingen på 5 knotter gjennom alle tre krysshullene fra robotens høyre side.",
      "La én knott stikke ut på hver side."
     ],
     [
-     "Справа вставьте ось длиной 5 модулей через все три крестовых отверстия.",
+     "С правой стороны робота вставьте ось длиной 5 модулей во все три крестовых отверстия.",
      "С каждой стороны оставьте по одному модулю."
     ],
     [
-     "Schiebe die 5er-Achse von rechts durch alle drei Kreuzlöcher.",
+     "Schiebe die 5er-Achse von der rechten Roboterseite durch alle drei Kreuzlöcher.",
      "Lass auf jeder Seite eine Noppe überstehen."
     ]
    ]
