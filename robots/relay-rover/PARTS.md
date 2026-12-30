@@ -10,8 +10,8 @@
 | [32140](../../studio/guides/own/parts/32140-4.webp) | 4 | 2 |
 | [32278](../../studio/guides/own/parts/32278-15.webp) | 15 | 1 |
 | [32524](../../studio/guides/own/parts/32524-71.webp) | 71 | 2 |
-| [32526](../../studio/guides/own/parts/32526-15.webp) | 15 | 2 |
-| [32526](../../studio/guides/own/parts/32526-71.webp) | 71 | 4 |
+| [32526](../../studio/guides/own/parts/32526-15.webp) | 15 | 4 |
+| [32526](../../studio/guides/own/parts/32526-71.webp) | 71 | 2 |
 | [3706](../../studio/guides/own/parts/3706-0.webp) | 0 | 2 |
 | [3713](../../studio/guides/own/parts/3713-71.webp) | 71 | 2 |
 | [40490](../../studio/guides/own/parts/40490-71.webp) | 71 | 1 |

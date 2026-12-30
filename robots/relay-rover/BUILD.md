@@ -16,9 +16,9 @@
 
 Follow the edge of a stripe to the next robot.
 
-- Follow the edge of a stripe to the next robot.
-- Two motors steer by turning the wheels at different speeds.
-- The waiting team lifts a flag to say it is ready.
+- Keep the left edge of the black stripe under the colour sensor.
+- Two motors turn the wheels at different speeds to follow the edge.
+- At the parked robot, lift only the front flag so the sensor sees the card behind it.
 
 Charge the pack below ports 1–4 with the rover assembled. You can also change six AA cells from below.
 
@@ -40,9 +40,9 @@ At «Pass baton», give the next team the paper baton. Only their flag can give 
 
 Følg kanten av en stripe til neste robot.
 
-- Følg kanten av en stripe til neste robot.
-- To motorer styrer ved å dreie hjulene med ulik fart.
-- Laget som venter, løfter et flagg når det er klart.
+- Hold venstre kant av den svarte stripen under fargesensoren.
+- To motorer dreier hjulene med ulik fart for å følge kanten.
+- Ved den parkerte roboten løfter du bare det fremste flagget så sensoren ser kortet bak.
 
 Lad batteriet under portene 1–4 mens bilen er satt sammen. Du kan også bytte seks AA-batterier fra undersiden.
 
@@ -64,9 +64,9 @@ Gi neste lag papirstafettpinnen ved «Pass baton». Bare flagget deres skal gi s
 
 Следуйте по краю полосы до следующего робота.
 
-- Следуйте по краю полосы до следующего робота.
-- Два мотора поворачивают машину за счёт разной скорости колёс.
-- Ожидающая команда поднимает флажок в знак готовности.
+- Держите левый край чёрной полосы под датчиком цвета.
+- Два мотора крутят колёса с разной скоростью, чтобы следовать вдоль края.
+- У стоящего робота поднимите только передний флажок, чтобы датчик увидел заднюю карточку.
 
 Заряжайте аккумулятор через гнездо под портами 1–4 без разборки. Шесть батареек AA можно сменить снизу.
 
@@ -88,9 +88,9 @@ Gi neste lag papirstafettpinnen ved «Pass baton». Bare flagget deres skal gi s
 
 Folge der Kante eines Streifens bis zum nächsten Roboter.
 
-- Folge der Kante eines Streifens bis zum nächsten Roboter.
-- Zwei Motoren lenken über verschiedene Raddrehzahlen.
-- Das wartende Team hebt eine Fahne, wenn es bereit ist.
+- Halte den linken Rand des schwarzen Streifens unter dem Farbsensor.
+- Zwei Motoren drehen die Räder unterschiedlich schnell, um der Kante zu folgen.
+- Hebe am wartenden Roboter nur die vordere Fahne, damit der Sensor die Karte dahinter sieht.
 
 Lade den Akku am fertigen Wagen unter den Anschlüssen 1–4. Auch die sechs AA-Zellen kannst du von unten wechseln.
 
@@ -1063,7 +1063,7 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 
 1. Use two 35 cm leads, latches up.
 2. From behind, connect the left motor beside port 1 to B and the right beside 4 to C.
-3. Lead B over the front frame and C around its right tip.
+3. Take B over the front frame, then down between the EV3 and bar. Loop C around the right tip.
 
 The real cables are black. The colours show their routes.
 
@@ -1071,7 +1071,7 @@ The real cables are black. The colours show their routes.
 
 1. Bruk to 35 cm kabler med låsene opp.
 2. Sett bakfra kobler du venstre motor ved port 1 til B og høyre ved 4 til C.
-3. Før B over frontrammen og C rundt høyre tupp.
+3. Før B over frontrammen og ned mellom EV3 og bjelken. Før C rundt høyre tupp.
 
 Kablene er svarte. Fargene viser hvor kablene skal gå.
 
@@ -1079,7 +1079,7 @@ Kablene er svarte. Fargene viser hvor kablene skal gå.
 
 1. Возьмите два кабеля 35 см, защёлки вверх.
 2. Если смотреть сзади, подключите левый мотор у порта 1 к B, правый у порта 4 к C.
-3. Проведите B над передней рамой, C вокруг её правого края.
+3. Проведите B над передней рамой и вниз между EV3 и балкой. Обведите C вокруг правого конца.
 
 Все кабели чёрные. Цвета показывают, как их проложить.
 
@@ -1087,14 +1087,14 @@ Kablene er svarte. Fargene viser hvor kablene skal gå.
 
 1. Nimm zwei Kabel mit 35 cm, Rastnasen oben.
 2. Von hinten gesehen gehört der linke Motor neben Anschluss 1 an B und der rechte neben 4 an C.
-3. Führe B über den vorderen Rahmen und C um seine rechte Spitze.
+3. Führe B über den vorderen Rahmen und zwischen EV3 und Balken nach unten. Lege C um die rechte Spitze.
 
 Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 
 ### 33 / 45
 
 <table><tr>
-<td align="center"><img alt="32526" width="88" src="../../studio/guides/own/parts/32526-71.webp"><br><strong>1×</strong><br>32526</td>
+<td align="center"><img alt="32526" width="88" src="../../studio/guides/own/parts/32526-15.webp"><br><strong>1×</strong><br>32526</td>
 <td align="center"><img alt="6558" width="88" src="../../studio/guides/own/parts/6558-1.webp"><br><strong>2×</strong><br>6558</td>
 </tr></table>
 
@@ -1103,25 +1103,25 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 **EN**
 
 1. Start the colour sensor holder on the table, seen from the front.
-2. Take the grey 3×5 angle for its left side, short leg on top.
+2. Take the white 3×5 angle for its left side, short leg on top.
 3. Push the short ends of two blue 3L pins into the two outer holes of this short leg.
 
 **NB**
 
 1. Begynn på fargesensorholderen på bordet, sett forfra.
-2. Ta den grå 3×5-vinkelen til venstre side, med kortarmen øverst.
+2. Ta den hvite 3×5-vinkelen til venstre side, med kortarmen øverst.
 3. Trykk kortendene av to blå 3L-pinner i de to ytterste hullene i denne kortarmen.
 
 **RU**
 
 1. Начните держатель датчика цвета на столе, если смотреть спереди.
-2. Возьмите серый уголок 3×5 для левой стороны, коротким плечом вверху.
+2. Возьмите белый уголок 3×5 для левой стороны, коротким плечом вверху.
 3. Вставьте короткие концы двух синих штифтов 3L в два крайних отверстия этого короткого плеча.
 
 **DE**
 
 1. Beginne den Farbsensorhalter auf dem Tisch, von vorn gesehen.
-2. Nimm den grauen 3×5-Winkel für seine linke Seite, kurzer Schenkel oben.
+2. Nimm den weißen 3×5-Winkel für seine linke Seite, kurzer Schenkel oben.
 3. Stecke die kurzen Enden von zwei blauen 3L-Stiften in die zwei äußeren Löcher dieses kurzen Schenkels.
 
 ### 34 / 45
@@ -1155,7 +1155,7 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 ### 35 / 45
 
 <table><tr>
-<td align="center"><img alt="32526" width="88" src="../../studio/guides/own/parts/32526-71.webp"><br><strong>1×</strong><br>32526</td>
+<td align="center"><img alt="32526" width="88" src="../../studio/guides/own/parts/32526-15.webp"><br><strong>1×</strong><br>32526</td>
 <td align="center"><img alt="95650" width="88" src="../../studio/guides/own/parts/95650-15.webp"><br><strong>1×</strong><br>95650</td>
 <td align="center"><img alt="6558" width="88" src="../../studio/guides/own/parts/6558-1.webp"><br><strong>2×</strong><br>6558</td>
 </tr></table>
@@ -1166,25 +1166,25 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 
 1. Push two more short blue ends into the middle and bottom holes of the long leg.
 2. Slide on the colour sensor, lens down, body to the front.
-3. Press the second grey 3×5 angle onto all four long ends.
+3. Press the second white 3×5 angle onto all four long ends.
 
 **NB**
 
 1. Trykk to korte blå ender til i det midterste og det nederste hullet i langarmen.
 2. Tre på fargesensoren med linsen ned og huset fremover.
-3. Trykk den andre grå 3×5-vinkelen på alle fire langendene.
+3. Trykk den andre hvite 3×5-vinkelen på alle fire langendene.
 
 **RU**
 
 1. Вставьте ещё два коротких синих конца в среднее и нижнее отверстия длинного плеча.
 2. Наденьте датчик цвета линзой вниз, корпусом вперёд.
-3. Наденьте второй серый уголок 3×5 на все четыре длинных конца.
+3. Наденьте второй белый уголок 3×5 на все четыре длинных конца.
 
 **DE**
 
 1. Stecke zwei weitere kurze blaue Enden in das mittlere und das unterste Loch des langen Schenkels.
 2. Schiebe den Farbsensor auf, Linse nach unten, Gehäuse nach vorn.
-3. Drücke den zweiten grauen 3×5-Winkel auf alle vier langen Enden.
+3. Drücke den zweiten weißen 3×5-Winkel auf alle vier langen Enden.
 
 ### 36 / 45
 
@@ -1538,7 +1538,7 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 **DE**
 
 1. Nimm den geladenen Akku oder lege sechs gleiche AA-Zellen nach + und − ein.
-2. Hake Akku oder Deckel gegenüber den Laschen ein und drücke beides je nach Wahl fest.
+2. Hake Akku oder Deckel gegenüber den Laschen ein und drücke das gewählte Teil fest, bis es einrastet.
 3. Prüfe beide Laschen und drehe die Kugel von Hand.
 
 Model inspired by Fllcasts. Drawn by Brick Studio, with parts from LDraw.org (CC BY 2.0 and 4.0)
