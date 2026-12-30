@@ -4,6 +4,27 @@
     "args": [],
     "body": [
       {
+        "op": "set",
+        "args": [
+          "LEFT",
+          "A"
+        ]
+      },
+      {
+        "op": "set",
+        "args": [
+          "RIGHT",
+          "D"
+        ]
+      },
+      {
+        "op": "set",
+        "args": [
+          "SKIP",
+          4
+        ]
+      },
+      {
         "op": "wait_button",
         "args": [
           "center",
@@ -30,7 +51,12 @@
               {
                 "op": "pressed",
                 "args": [
-                  4,
+                  {
+                    "op": "variable",
+                    "args": [
+                      "SKIP"
+                    ]
+                  },
                   "pressed"
                 ]
               }
@@ -71,6 +97,12 @@
                   "degrees",
                   -15
                 ]
+              },
+              {
+                "op": "wait",
+                "args": [
+                  0.1
+                ]
               }
             ]
           },
@@ -93,7 +125,12 @@
               {
                 "op": "pressed",
                 "args": [
-                  4,
+                  {
+                    "op": "variable",
+                    "args": [
+                      "SKIP"
+                    ]
+                  },
                   "pressed"
                 ]
               }
@@ -134,6 +171,12 @@
                   "degrees",
                   -15
                 ]
+              },
+              {
+                "op": "wait",
+                "args": [
+                  0.1
+                ]
               }
             ]
           },
@@ -154,7 +197,13 @@
       {
         "op": "motor_stop",
         "args": [
-          "AD"
+          "A"
+        ]
+      },
+      {
+        "op": "motor_stop",
+        "args": [
+          "D"
         ]
       }
     ]

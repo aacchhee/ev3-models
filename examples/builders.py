@@ -24,8 +24,9 @@ def test_sockets(r):
 
 @brick_lesson(robot=CardDispenser)
 def deal(r):
-    if r.button(2):
-        r.deal_pair()
+    while not r.button(2):
+        r.wait(0.05)
+    r.deal_pair()
 
 
 @brick_lesson(robot=EggDecoratorCore)
@@ -103,8 +104,7 @@ def fifty_seconds(r):
 def shuffle_cards(r):
     while not r.button(2):
         r.wait(0.05)
-    for _ in range(2):
-        r.alternate()
+    r.alternate(2)
 
 
 @brick_lesson(robot=Rudolph)
@@ -133,9 +133,9 @@ def cases(demo):
     yield "droidbot-model-c", demo(test_sockets, "https://flltutorials.com/en/robotgame/building/one%20kit%20build/2018/06/18/DroidBot-Model-C.html",
                                 "Turn the two empty sockets in opposite directions", buttons=(2,))
     yield "ev3ram-card-dispenser", demo(deal, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-card-dispenser/",
-                                       "Feed two cards and centre the chute", buttons=(2,))
+                                       "Feed two cards and centre the chute", {1: (29, [60, 55]), 2: (16, [0, 0])}, (2,))
     yield "ev3ram-card-shuffler", demo(shuffle_cards, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-card-shuffler/",
-                                 "Alternate the rollers twice", buttons=(2,))
+                                 "Alternate the rollers twice", {4: (16, [0, 0, 0, 0])}, (2,))
     yield "ev3ram-rudolph", demo(nod, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-rudolpf-the-rendeer/",
                                  "Tilt the antlers and return to the starting angle", buttons=(2,))
     book = "https://robotsquare.com/books/ev3discovery/"
