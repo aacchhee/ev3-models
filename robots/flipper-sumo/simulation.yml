@@ -1,3 +1,4 @@
+# Reviewed model inputs: 9bbfd053350c5c4f0fb2f896a9137d8dba44baca6e0408a67a66d39a81615552
 # In model.ldr each side carries two 44309 tyres of diameter 108 LDU,
 # at 140 and 195 LDU from the centre. Use the midpoint for each pair.
 # Estimate offsets from the 95650 and 95654 lenses. The simulated range

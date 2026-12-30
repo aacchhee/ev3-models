@@ -1,3 +1,4 @@
+# Reviewed model inputs: c5b07070de0225eabf3020e9f50e9b75158c50eb24271adbff15bede332241d0
 # BUILD.md specifies 56 mm tyres. In model.ldr the 41897 tyres sit
 # at x = ±150 LDU. The two motors in profile.json drive the wheels
 # directly. The cart has no sensors.

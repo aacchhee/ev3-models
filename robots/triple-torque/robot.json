@@ -1,4 +1,5 @@
 {
+  "simulation": true,
   "name": "Triple Torque",
   "api": [
     "triple-torque"

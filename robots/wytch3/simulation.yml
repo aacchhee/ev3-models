@@ -1,3 +1,4 @@
+# Reviewed model inputs: 13d1ac5592a4f897c1e9fd4e7187d3adea273feb60676b25cfa45f08c54f302e
 # CREDITS.md and profile.json put C on the left, with the infrared
 # sensor leading at negative motor speed. In model.ldr the 56145 rims
 # sit at z = ±220 LDU. Estimate travel from the 53992 belt drawing,

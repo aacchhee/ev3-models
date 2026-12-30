@@ -1,3 +1,4 @@
+# Reviewed model inputs: 0bef4eef450b11a76ae3d6bb4e731599ad8d4462e25326b442bf2935b2a45cb5
 # In model.ldr the 55976 tyres span 142 LDU in diameter, with about
 # 420.5 LDU between sides. BUILD.md shows equal end gears with an idler,
 # so both axles turn together. Estimate turns around their midpoint.

@@ -1,3 +1,4 @@
+# Reviewed model inputs: 9e7cb6244af7e087ad924aec6b119985f5d9690cf38f36723cca83c8e6e2a105
 # Forks forward, B on the left. See profile.json and tests/test_robotsquare.py.
 # In model.ldr the 12-tooth motor gear drives a 20-tooth gear on each side.
 # Step 23 places the belts at x = ±160 LDU. The drawn segments span 8 mm

@@ -1,4 +1,5 @@
 {
+  "simulation": true,
   "name": "Upright Rover, one core set",
   "api": [
     "upright-rover-core"

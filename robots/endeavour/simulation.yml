@@ -1,3 +1,4 @@
+# Reviewed model inputs: e1dd627de69dd839241f446caf60cf62b7ece56c415ee83b28ab5b218e5064c1
 # The 41897 tyres in model.ldr have centres at z = -87.5 and 167.5 LDU.
 # Their nominal diameter is 56 mm. GUIDE.md and profile.json give the wiring.
 # Estimate offsets from 95650 and 95652, centring the range beam.

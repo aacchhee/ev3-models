@@ -1,3 +1,4 @@
+# Reviewed model inputs: e0fa3306bd9204adac8a1610810af282904ef56b13efa748fbcd45022d3ce7c3
 # In model.ldr the 41897 tyres are centred at x = ±180 LDU (144 mm apart).
 # BUILD.md steps 32–34 add the right sensor. See profile.json for left and right.
 # Estimate offsets from the 95650 lenses in base.ldr and limit the 95652

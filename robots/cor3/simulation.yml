@@ -1,3 +1,4 @@
+# Reviewed model inputs: 6ec5bbd53d5716d0a1ec5fa5ba440d0bda88fd32f02e67e21efc5155907008d1
 # In model.ldr the 41897 tyres sit at x = ±130 LDU. The gears drive
 # the tool. See START.md and profile.json for the floor sensor on 4.
 # Estimate its position from the midpoint of the 95650 lenses.

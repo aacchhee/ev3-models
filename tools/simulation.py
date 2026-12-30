@@ -12,6 +12,10 @@ MARK = "# Reviewed model inputs: "
 def fingerprint(folder):
     record = json.loads((folder / "robot.json").read_text(encoding="utf8"))
     files = {folder / "robot.json", folder / "profile.json"}
+    if record.get("plan"):
+        files.add(ROOT / record["plan"])
+    if folder.name == "simple-sugo":
+        files.add(ROOT / "cad/variants/simple-sugo-standard/base.ldr")
     if record.get("model"):
         model = ROOT / record["model"]
         files.add(model)
@@ -26,15 +30,16 @@ def fingerprint(folder):
 def check(folder, update=False):
     path = folder / "simulation.yml"
     text = path.read_text(encoding="utf8")
-    header = MARK + fingerprint(folder)
     first, _, rest = text.partition("\n")
+    body = rest if first.startswith(MARK) else text
+    header = MARK + hashlib.sha256((fingerprint(folder) + "\n" + body).encode()).hexdigest()
     if first == header:
         return True
     if not update:
         print(f"{folder.name}: refresh simulation.yml from the model and profile, then run "
               f"python tools/simulation.py --reviewed {folder.name}")
         return False
-    path.write_text(header + "\n" + (rest if first.startswith(MARK) else text), encoding="utf8")
+    path.write_text(header + "\n" + body, encoding="utf8")
     return True
 
 
@@ -43,6 +48,10 @@ if __name__ == "__main__":
     parser.add_argument("--reviewed", metavar="ID", help="Record review of one refreshed robot")
     args = parser.parse_args()
     folders = {p.parent.name: p.parent for p in (ROOT / "robots").glob("*/simulation.yml")}
+    expected = {p.parent.name for p in (ROOT / "robots").glob("*/robot.json")
+                if json.loads(p.read_text(encoding="utf8")).get("simulation")}
+    if expected != folders.keys():
+        parser.error("Check simulation.yml and the simulation flag for " + str(sorted(expected ^ folders.keys())))
     if args.reviewed:
         if args.reviewed not in folders:
             parser.error("Choose a robot with a simulation.yml file")

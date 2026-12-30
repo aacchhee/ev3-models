@@ -1,3 +1,4 @@
+# Reviewed model inputs: a57a0516974cd46c65883f8bef0215d1021b4a39ff66211540f04472e7dcedda
 # In model.ldr the 41897 tyres are 340 LDU apart. A 12-tooth pinion
 # drives a 36-tooth gear, reversing the inverted motors (ev3lessons.py).
 # See profile.json for the left and right inputs. Estimate offsets from

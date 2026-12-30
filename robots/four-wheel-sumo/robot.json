@@ -1,4 +1,5 @@
 {
+  "simulation": true,
   "name": "Four-wheel Sumo",
   "api": [
     "four-wheel-sumo"
