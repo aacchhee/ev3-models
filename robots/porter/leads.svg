@@ -17,12 +17,12 @@
 <use href="#socket" x="783" y="201"/><use href="#socket" x="783" y="252"/><use href="#socket" x="783" y="304"/><use href="#socket" x="783" y="355"/>
 <rect x="851" y="249" width="153" height="95" rx="13" fill="#b3bfca"/><text x="909" y="307">A</text>
 <rect x="769" y="83" width="107" height="51" rx="10" class="hole"/><rect x="769" y="453" width="107" height="51" rx="10" class="hole"/>
-<path d="M492 214H425C358 214 445 116 363 116H240C174 116 252 245 163 245" class="wire" stroke="#1565b8"/>
+<path d="M492 214H405C313 214 423 454 348 454H243C131 454 208 363 163 363" class="wire" stroke="#1565b8"/>
 <path d="M492 368H420C351 368 390 473 466 473H716C762 473 733 420 721 418C707 416 696 439 748 437H955Q1020 437 960 339" class="wire" stroke="#00736b"/>
 <path d="M800 214C912 214 936 76 893 76H388C307 76 356 37 267 37Q118 37 116 151" class="wire" stroke="#aa4f0a"/>
-<path class="tie" d="M282 105V171M330 105V171M535 414V487M583 414V487M597 65V167M650 65V167"/>
+<path class="tie" d="M282 413V467M330 413V467M535 414V487M583 414V487M597 65V167M650 65V167"/>
 <g stroke-width="1" stroke="#fff" fill="#ffc942"><rect x="479" y="207" width="13" height="10"/><rect x="479" y="361" width="13" height="10"/><rect x="801" y="207" width="13" height="10"/></g>
-<text x="378" y="44">4 · 50 cm</text><text x="426" y="509">A · 25 cm</text><text x="214" y="308">D · 35 cm</text>
+<text x="378" y="44">4 · 50 cm</text><text x="426" y="509">A · 25 cm</text><text x="230" y="328">D · 35 cm</text>
 <text x="404" y="245">D</text><text x="396" y="351">A</text><text x="843" y="248">4</text>
 <path d="M858 159H1014L990 145M1014 159L990 174" stroke="#006b68" fill="none" stroke-width="6"/>
 <path d="M20 520H1052" stroke="#a5b5c1" stroke-width="2"/>
