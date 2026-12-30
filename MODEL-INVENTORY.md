@@ -17,7 +17,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [COR3](robots/cor3) | Illustrated | [LDraw](cad/classroom/geometry/models/cor3/model.ldr) |
 | [Curve Gauge](robots/curve-gauge) | Work in progress | [LDraw](cad/chassis/geometry/models/fll-757/model.ldr) |
 | [CyberBot](robots/cyberbot) | Illustrated | [LDraw](cad/lessons/geometry/models/cyberbot/model.ldr) |
-| [Desert Walker](robots/desert-walker) | Work in progress | [LDraw](cad/animals/geometry/models/fll-416/model.ldr) |
+| [Desert Walker](robots/desert-walker) | Illustrated | [LDraw](cad/animals/geometry/models/fll-416/model.ldr) |
 | [DINOR3X](robots/dinor3x) | Illustrated | [LDraw](cad/bonus/geometry/models/dinor3x/model.ldr) |
 | [Discovery](robots/discovery) | Illustrated | [LDraw](cad/lessons/geometry/models/discovery/assembly.ldr) |
 | [DomaBot](robots/domabot) | Original guide only | [LDraw](cad/projects/geometry/models/domabot/model.ldr) |

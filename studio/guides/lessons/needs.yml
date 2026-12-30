@@ -557,6 +557,11 @@ flipper-sumo-core:
     - ["Use a clear, level floor. Press Centre within 5 s. Back stops the run. Switch off before touching the robot or resetting it.", "Bruk et flatt, ryddig gulv. Trykk på midtknappen innen 5 s. Tilbake stopper programmet. Slå av før du tar på eller stiller inn roboten igjen.", "Работайте на свободном ровном полу. За 5 с нажмите центр. Назад останавливает программу. Выключайте питание перед касанием или повторной установкой.", "Nutze eine freie, ebene Bodenfläche. Drücke innerhalb von 5 s die Mitte. Zurück stoppt den Lauf. Schalte vor Berührung und Rückstellung aus."]
   fit:
     - ["Use the rechargeable pack first. You can charge it in place. For 6 AA cells, follow steps 102–112 with a helper. Leave cable 4 connected.", "Bruk helst batteripakken. Du kan lade den på plass. For 6 AA-batterier følger du trinn 102–112 med en hjelper. La kabel 4 stå i.", "Лучше взять аккумулятор. Его можно заряжать на месте. Для 6 батареек AA выполните шаги 102–112 вдвоём. Оставьте кабель 4 подключённым.", "Nimm am besten den Akku. Du kannst ihn im Modell laden. Für 6 AA-Batterien macht ihr die Schritte 102–112 zu zweit. Lasst Kabel 4 angeschlossen."]
+desert-walker:
+  base:
+    - ["Core Set 45544", "Grunnsett 45544", "Базовый набор 45544", "Basis-Set 45544"]
+  cables:
+    - ["Coloured lines show black cables. Leave earlier cables plugged in, even where a drawing leaves them out.", "Fargede linjer viser svarte kabler. La kablene du har koblet til før, stå i, også når tegningen ikke viser dem.", "Цветные линии показывают чёрные кабели. Не отключайте уже подключённые кабели, даже если их нет на рисунке.", "Farbige Linien zeigen schwarze Kabel. Lass schon angeschlossene Kabel stecken, auch wenn eine Zeichnung sie weglässt."]
 ev3ram-never-ending-game:
   base:
     - ["31313", "31313", "31313", "31313"]

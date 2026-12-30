@@ -10,6 +10,7 @@
 | [Compact Bot](../../robots/compact-bot) | [Brian Wheeler](https://ev3lessons.com/RobotDesigns/instructions/compact-bot_ball-caster.lxf) | `compact-bot` |
 | [COR3](../../robots/cor3) | [Michael Buss Andersen](https://ev3lessons.com/RobotDesigns/instructions/COR3.pdf) · [YouTube](https://www.youtube.com/watch?v=WeGljInfG8w) | `cor3` |
 | [CyberBot](../../robots/cyberbot) | [Seshan brothers](https://ev3lessons.com/RobotDesigns/instructions/cyberbot.lxf) | `cyberbot` |
+| [Desert Walker](../../robots/desert-walker) | Brick Studio · [Fllcasts](https://www.fllcasts.com/materials/416-camel-built-from-lego-ev3-mindstorms) | `desert-walker` |
 | [DINOR3X](../../robots/dinor3x) | [Lasse Lauesen](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf) | `dinor3x` |
 | [Discovery](../../robots/discovery) | [Seshan brothers](https://ev3lessons.com/RobotDesigns/instructions/discovery.pdf) | `discovery`, `discovery-range`, `discovery-dual` |
 | [DomaBot](../../robots/domabot) | [Damien Kee](https://damienkee.com/blog/domabot-classroom-robot-design-damien-kee/) | `domabot` |
