@@ -9,6 +9,7 @@ from unittest.mock import patch
 from examples import robots, robotsquare as sq
 from examples.__main__ import main, replay
 from examples.catalog import DEMOS
+from examples.encoder_samples import encoder_counts, rac3r_travel
 from models import robot_for
 from outcomes import Result
 from robotsquare import BONUS_MODELS, El3ctricGuitar, Rac3r, Wack3m
@@ -40,19 +41,88 @@ class BonusBuilds(TestCase):
         with self.assertRaises(ValueError):
             El3ctricGuitar().motor("D", degrees=15)
 
-    def test_rack_steering_and_stall(self):
-        for key, speed in ((1, 15), (3, -15)):
+    def test_steered_truck_and_stall(self):
+        for key, sign in ((1, -1), (3, 1)):
             run = replay("rac3r", keys=[key])
-            self.assertEqual(moves(run.events), [(1, speed, 10), (6, 15, 200), (1, -speed, 10)])
+            steps = [e for e in run.events if e[0] == "step"]
+            self.assertEqual([(e[2], e[3], e[5]) for e in steps],
+                             [(1, sign * 12, 25)] + ([(1, 12, 25)] if key == 1 else
+                                                     [(1, -12, 37), (1, 12, 12)]))
+            self.assertEqual([e[2:6] for e in run.events if e[0] == "sync"], [(6, -24, sign * 16, 160)] * 23)
+            for held in (0, 1, 4):
+                command = [0, key] + [key] * held + [0]
+                events, status, _ = simulate(sq.rac3r(), inputs={4: (33, command)},
+                                             counts=encoder_counts(rac3r_travel(key, held)))
+                self.assertEqual(status[-1], Result.DONE)
+                self.assertEqual(sum(e[0] == "sync" for e in events), held)
+                self.assertIn(("stop", 0, 7, 0), events)
+        for key, speed in ((5, -24), (8, 24)):
+            self.assertEqual(moves(replay("rac3r", keys=[key]).events), [(6, speed, 160)] * 23)
         with self.assertRaises(ValueError):
             Rac3r().steer(-16)
         with self.assertRaises(TypeError):
             Rac3r().drive(0.2, turn=50)
-        events, status, data = simulate(sq.rac3r(), inputs={4: (33, [1])}, counts=lambda i, t: 0)
-        self.assertEqual(status[2:], [1, Result.NO_ROTATION])
-        self.assertEqual(moves(events), [(1, 15, 10)])
+        with self.assertRaises(ValueError):
+            robot_for("rac3r")().bend(26)
+        events, status, data = simulate(sq.rac3r(), inputs={4: (33, [0, 1])}, counts=lambda i, t: 0)
+        self.assertNotEqual(status[-1], Result.DONE)
+        self.assertEqual(moves(events), [(1, -12, 25)])
         self.assertIn(("stop", 0, 7, 0), events)
         self.assertFalse(data.complete)
+        for key in (1, 3, 5, 8):
+            self.assertFalse(moves(simulate(sq.rac3r(), inputs={4: (33, [key])})[0]))
+
+    def test_only_the_truck_has_its_new_direction_and_steering_commands(self):
+        other = robot_for("formula-ev3")
+        self.assertEqual(other.ratio, 1)
+        self.assertFalse({"mark_straight", "steer_to", "road_step"}.intersection(other.api()))
+
+    def test_rac3r_roles_and_angle_limit(self):
+        cls = robot_for("rac3r", roles={"steering": "D", "infrared": 1})
+        program = snippet(cls, ["r.mission()"])
+        events, status, _ = simulate(program, inputs={1: (33, [0, 1, 1, 0])},
+                                     counts=encoder_counts(rac3r_travel(1, 1), cls.connections))
+        self.assertEqual(status[-1], Result.DONE)
+        self.assertEqual(moves(events), [(8, -12, 25), (6, -24, 160), (8, 12, 25)])
+        for bad in ({"left": "C"}, {"steering": "4"}, {"infrared": "D"}, {"right": None}):
+            with self.assertRaises(ValueError):
+                robot_for("rac3r", roles=bad)
+        with self.assertRaises(ValueError):
+            snippet(cls, ["r.steer_to(10)"])
+        with self.assertRaises(ValueError):
+            snippet(cls, ["r.mark_straight()", "r.steer_to(26)"])
+
+    def test_truck_polarity_and_linkage(self):
+        # In this model +X is the truck's left, +Y down and -Z toward the sensor.
+        rows = [line.split() for line in (CAD / "rac3r/model.ldr").read_text().splitlines() if line.startswith("1 ")]
+        def points(part):
+            return [[float(x) for x in r[2:14]] for r in rows if r[14] == part + ".dat"]
+        sensor, = points("95654")
+        self.assertEqual((sensor[2], -sensor[11]), (-90, -1))
+        # Positive large motor rotation is around local -X. At the bottom of
+        # a direct wheel the surface then goes toward -Z and the body toward +Z.
+        rear = points("95658")
+        self.assertEqual([m[:3] for m in rear], [[80, 40, 330], [-80, 40, 330]])
+        self.assertTrue(all(m[3::3] == [1, 0, 0] for m in rear))
+        shafts = points("55013")
+        self.assertEqual([m[:3] for m in shafts], [[-102, 40, 330], [102, 40, 330]])
+        self.assertEqual([m[3::3] for m in shafts], [[-1, 0, 0], [1, 0, 0]])
+        rims = [m for m in points("56145") if m[2] == 330]
+        self.assertEqual([m[:3] for m in rims], [[-170, 40, 330], [170, 40, 330]])
+        self.assertEqual([m[5::3] for m in rims], [[-1, 0, 0], [1, 0, 0]])
+        tyres = points("44309")
+        self.assertEqual([(t[0], t[1], t[2]) for t in tyres],
+                         [(x, 40, z) for z in (-90, 330) for x in (-170, 170)])
+        self.assertEqual(robot_for("rac3r").ratio, -1)
+        # Clockwise A is +Z. Knobs reverse it. The pinion contacts at
+        # +Y and the driven bevel at +Z. Both teeth move left, so the
+        # output turns about +Y and the front of a tyre moves right.
+        self.assertEqual(points("99455")[0][5::3], [0, 0, 1])
+        self.assertEqual([p[:3] for p in points("32072")], [[0, 0, -30], [40, 0, -30]])
+        self.assertEqual(points("6589")[0][:3], [40, 0, -63])
+        self.assertEqual(points("32198a")[0][:3], [40, 17, -90])
+        self.assertIn([40, 50, -50], [p[:3] for p in points("43093")])
+        self.assertIn([0, 60, -50], [p[:3] for p in points("41239")])
 
     def test_vehicle_keys(self):
         for name, angle in (("robodoz3r", 15), ("bobb3e", 40)):

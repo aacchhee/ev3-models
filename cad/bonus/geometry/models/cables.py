@@ -2,6 +2,7 @@
 
 LEADS in an assemble.py holds one entry for each cable, named after its port:
     "B": dict(cm=25, device=#n, brick=#n, by=#n, ways=[(step, way), ...])
+Optional deviceOut replaces OUT at the device end when a beam limits the approach.
 Each way holds from its step on until the next one. It has
     ends     which plugs sit in their socket: "device", "brick", both as "device brick", or "" for a loose cable
     points   control points of the centreline from the device to the EV3. A loose plug sits on its end of them
@@ -144,11 +145,12 @@ class Leads:
                 going = [end for end in ENDS if new and end in way["ends"] and end not in before]
             if any(end in way["ends"] and lead[end] not in rows for end in ENDS):
                 continue
-            _, rings, plugs = self.curve(name, way, rows, [OUT*(end in going) for end in ENDS])
+            distance = {"device": lead.get("deviceOut", OUT), "brick": OUT}
+            _, rings, plugs = self.curve(name, way, rows, [distance[end]*(end in going) for end in ENDS])
             arrows = []
             for end, pose in zip(ENDS, plugs):
                 if end in going:
-                    line = [tuple((pose[:3, 3]+z*pose[:3, 2]).tolist()) for z in (TIP-1, MOUTH-OUT)]
+                    line = [tuple((pose[:3, 3]+z*pose[:3, 2]).tolist()) for z in (TIP-1, MOUTH-distance[end])]
                     arrows.append(line[::-1] if off else line)
             # Letters go to the plugs that move and to a loose one for the EV3. The number is the arrow they depend on.
             moved, tags = [end for end in ENDS if end in going], []

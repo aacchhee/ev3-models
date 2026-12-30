@@ -222,23 +222,23 @@ def snake(robot):
         robot.wait(0.1)
 
 
-@brick_lesson(robot=Spik3r, max_iterations=10)
+@brick_lesson(robot=Spik3r, max_iterations=3)
 def scorpion(robot):
+    """Confirm both start marks with Right. Accept up to three fresh requests."""
+    robot.index_scorpion()
     ticks = 0
-    last = 0
-    while ticks < 10:
+    while ticks < 3:
         ticks += 1
-        hit = robot.pressed(1)
-        key = robot.remote(4)
+        robot.await_request()
+        hit = robot.pressed()
+        key = robot.remote()
         robot.log(hit, key)
-        if hit:
+        if robot.button(2):
+            break
+        if hit and key == 0:
             robot.snap()
-        if key == 5:
-            robot.crawl(30)
-        elif key == 3:
-            robot.crawl(-30)
-        elif key == 9 and last != 9:
+        elif not hit and key == 9:
             robot.tail()
-        else:
-            robot.wait(0.1)
-        last = key
+        elif not hit and (key == 1 or key == 2):
+            robot.follow_red()
+        robot.wait(0.1)

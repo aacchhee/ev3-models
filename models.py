@@ -12,7 +12,7 @@ from classroom_vehicles import VEHICLE_MODELS
 from ev3lessons import COMMUNITY_MODELS, COMMUNITY_PROFILES, Discovery, Enterprise
 from examples.checked_motors import CheckedMotors
 from fllcasts import FLL_MODELS
-from logic import Assign, Block, Compare, Expr, Log, Marker
+from logic import Assign, Block, Compare, Expr, Log, Logic, Marker
 from model_base import BASE, KINDS, Mechanism, Model, travel
 from motion import Drive
 from robot import Robot, command
@@ -263,8 +263,34 @@ class RobotArmH25(CheckedMotors, Mechanism):
 
     @command
     def home_base(self):
-        """From just clear of the switch, seek toward it and confirm contact."""
-        self.home_motor(ARM_BASE, touch=ARM_BASE_SWITCH, speed=10, timeout=0.6)
+        """After index_arm and swivel(10), return only as far as the original zero."""
+        zero = Expr("int", 0)
+        switch = Expr("pressed", self._sensor_port("pressed", ARM_BASE_SWITCH) - 1)
+        self._record(Assign("goal.result", zero, "Require the home switch and index"))
+        self._record(Assign("arm.here", self._motor_angle(ARM_BASE), "Read base"))
+        here = Expr("var", "arm.here")
+        self._arm_gate([Compare(here, "<", Expr("int", -32)),
+                        Compare(here, ">", Expr("int", -28))], "Check swivel away from home")
+        self._approach_index(here, switch)
+        self._arm_gate([Compare(Expr("abs", args=(here,)), ">", Expr("int", 2))],
+                       "Reject early contact or a short return")
+        self.wait(0.1)
+        error = Expr("abs", args=(self._motor_angle(ARM_BASE),))
+        self._arm_gate([Compare(switch, "==", zero),
+                        Compare(error, ">", Expr("int", 2))], "Check contact after braking")
+
+    def _approach_index(self, here, switch, extra=()):
+        """Never command a step past the original index if the switch goes missing."""
+        zero = Expr("int", 0)
+        start = len(self._actions) + 1
+        seek = Logic("and", (Compare(here, ">=", Expr("int", -32)), Compare(here, "<", zero),
+                             Compare(switch, "==", zero), *extra))
+        self._record(Block("while", "Approach home", seek, limit=4))
+        remaining = Expr("-", args=(zero, here))
+        stride = Expr("min", args=(Expr("int", 8), remaining))
+        self._record(Drive(10, 150, (self._output(ARM_BASE),), degrees=stride))
+        self._record(Assign("arm.here", self._motor_angle(ARM_BASE), "Read base"))
+        self._finish_loop(start)
 
     @command
     def elbow(self, degrees):
@@ -274,6 +300,83 @@ class RobotArmH25(CheckedMotors, Mechanism):
         and 10 degrees below it. The per-call check cannot track travel.
         """
         self.motor(ARM_LIFT, degrees=5 * travel(degrees, 10), speed=-10 if degrees > 0 else 10)
+
+    def _arm_gate(self, errors, label):
+        """Abort the entire lesson on any bad reading. Never seek a missing target."""
+        step = len(self._actions) + 1
+        self._record(Block("if", label, Logic("or", tuple(errors))))
+        self._require_target()
+        self._record(Marker("end", step))
+
+    @command
+    def transfer_foam(self):
+        """One adult-only transfer from the open, level, just-pressed pose in START.md."""
+        self._check_spare_at_start = True
+        base = self._sensor_port("pressed", ARM_BASE_SWITCH) - 1
+        reference = self._sensor_port("reflection", ARM_ELBOW_REFERENCE) - 1
+        switch, light = Expr("pressed", base), Expr("reflection", reference)
+        enter, up = Expr("button", 2), Expr("button", 1)
+        zero = Expr("int", 0)
+        # No timed guard writes goal.result in this command. Every failed
+        # gate can therefore take the same TARGET fault on the brick.
+        self._record(Assign("goal.result", zero, "Abort on a failed check"))
+        self._arm_gate([Compare(switch, "==", zero), Compare(light, "<", Expr("int", 32)),
+                        Compare(enter, "==", zero), Compare(up, "!=", zero)], "Check start and Enter")
+        self.index_arm()
+        self.show("Enter off. Hold UP")
+        self.wait(3)
+
+        # The pose is in signed motor degrees relative to the original zeros.
+        # Each gate checks all shafts, including the two currently holding.
+        pose = {ARM_GRIP: 0, ARM_LIFT: 0, ARM_BASE: 0}
+
+        def check(next_port=None):
+            expected = int(pose[ARM_BASE] == 0)
+            threshold = 32 if pose[ARM_LIFT] <= 2 else 0
+            errors = [Compare(switch, "!=", Expr("int", expected)),
+                      Compare(light, "<", Expr("int", threshold)),
+                      Compare(enter, "!=", zero), Compare(up, "==", zero)]
+            for port, target in pose.items():
+                reading = self._motor_angle(port)
+                if port == next_port:
+                    # Only use a count that passes this same check for the next move.
+                    self._record(Assign("arm.here", reading, "Read shaft position"))
+                    reading = Expr("var", "arm.here")
+                delta = Expr("-", args=(reading, Expr("int", target)))
+                errors.append(Compare(Expr("abs", args=(delta,)), ">", Expr("int", 2)))
+                if port == ARM_LIFT and target == 0:
+                    errors.append(Compare(reading, "<", zero))
+            self._arm_gate(errors, "Check keys, references and grip, lift and swivel angles")
+
+        def move(port, target):
+            check(port)
+            here = Expr("var", "arm.here")
+            delta = Expr("-", args=(Expr("int", target), here))
+            if port == ARM_BASE and target == 0:
+                self._approach_index(here, switch, (Compare(enter, "==", zero),
+                                                    Compare(up, "!=", zero)))
+            else:
+                speed = 10 if target > pose[port] else -10
+                distance = Expr("abs", args=(delta,))
+                self._record(Drive(speed, 1500, (self._output(port),), degrees=distance))
+            self.wait(0.1)
+            pose[port] = target
+
+        move(ARM_BASE, -30)  # First verify switch release and the return, empty.
+        move(ARM_BASE, 0)
+        move(ARM_LIFT, 30)
+        move(ARM_GRIP, 35)
+        move(ARM_LIFT, 2)    # Leave two counts below level for the stop tolerance.
+        move(ARM_BASE, -30)
+        move(ARM_BASE, -78)
+        move(ARM_LIFT, 34)   # Seat the foam before opening, even with ±2 counts.
+        move(ARM_GRIP, 0)
+        move(ARM_LIFT, 0)    # Undo the whole dip before another start.
+        move(ARM_BASE, -30)
+        move(ARM_BASE, 0)
+        check()
+        self.show("Check block and home")
+        self.stop_all()
 
     @command
     def empty_stroke(self, degrees=6):
@@ -382,20 +485,127 @@ class R3ptar(Mechanism):
         self.motor("D", degrees=5, speed=-15)
 
 
-class Spik3r(Mechanism):
+SCORPION = MappingProxyType(dict(claws="A", legs="B", tail="D", infrared=4, touch=1))
+
+
+class Spik3r(CheckedMotors, Mechanism):
+    """Use the two manual start marks in robots/spik3r/PYTHON.md. Keep the launcher empty."""
+    _motor_families = ((SCORPION["claws"], "medium"), (SCORPION["legs"], "large"),
+                       (SCORPION["tail"], "large"))
+
+    def home_motor(self, *args, **kwargs):
+        raise ValueError("the hand switch is not a limit switch")
+
+    def _require(self, test, label):
+        self._record(Assign("goal.result", test, label))
+        self._require_target()
+
+    def _clear(self):
+        self._require(Expr("-", args=(Expr("int", 1), Expr("button", 2))), "Cancel on Centre")
+
+    def _near(self, port, target):
+        error = Expr("abs", args=(Expr("-", args=(target, self._motor_angle(port))),))
+        other = SCORPION["tail"] if port == SCORPION["claws"] else SCORPION["claws"]
+        largest = Expr("max", args=(error, Expr("abs", args=(self._motor_angle(other),))))
+        good = Expr("max", args=(Expr("int", 0), Expr("-", args=(Expr("int", 5), largest))))
+        released = Expr("-", args=(Expr("int", 1), Expr("button", 2)))
+        self._require(Expr("*", args=(released, good)), "Check both marks within 4 degrees and Centre")
+
+    @command
+    def index_scorpion(self):
+        """Record both marks once, after the operator confirms with Right."""
+        self._require(Expr("button", 4), "Hold Right at start to confirm both marks")
+        self.reset_motor_angle(SCORPION["claws"])
+        self.reset_motor_angle(SCORPION["tail"])
+
+    def _home(self):
+        from robot import _has_zero
+        for port in (SCORPION["claws"], SCORPION["tail"]):
+            if not _has_zero(self._actions, self._encoder_port(port)):
+                raise ValueError("call index_scorpion before motion")
+        self._near(SCORPION["claws"], Expr("int", 0))
+
     @command
     def crawl(self, speed=30):
-        self.motor("B", seconds=0.2, speed=speed)
+        """One short walking interval. Check the other shafts before powering B."""
+        self._home()
+        self.motor(SCORPION["legs"], seconds=0.13, speed=speed)
+
+    def _remote_key(self):
+        return Expr("remote", self._sensor_port("remote", None, SCORPION["infrared"]) - 1)
+
+    @command
+    def await_request(self):
+        """Require a distinct IR code between actions. A lost signal also reads as zero."""
+        loop = len(self._actions) + 1
+        wait = Compare(self._remote_key(), "!=", Expr("int", 4))
+        self._record(Block("while", "Press blue down", wait, limit=100))
+        self._clear()
+        self.wait(0.05)
+        self._finish_loop(loop)
+        touch = Expr("pressed", self._sensor_port("pressed", None, SCORPION["touch"]) - 1)
+        active = Expr("+", args=(touch, self._remote_key()))
+        for op, label in (("!=", "Release controls"), ("==", "New request")):
+            loop = len(self._actions) + 1
+            self._record(Block("while", label, Compare(active, op, Expr("int", 0)), limit=100))
+            self._clear()
+            self.wait(0.05)
+            self._finish_loop(loop)
+
+    @command
+    def follow_red(self):
+        """Walk for at most 1.3 seconds or until the red key changes."""
+        key = Expr("var", "leg.key")
+        tick = Expr("var", "leg.tick")
+        self._record(Assign(key.value, self._remote_key(), "Read red key"))
+        self._record(Assign(tick.value, Expr("int", 0), "Start walking"))
+        loop = len(self._actions) + 1
+        self._record(Block("while", "While the same red key is held", Logic("and", (
+            Compare(tick, "<", Expr("int", 10)), Compare(key, ">=", Expr("int", 1)),
+            Compare(key, "<=", Expr("int", 2)), Compare(self._remote_key(), "==", key))), limit=10))
+        self.crawl(Expr("lookup", (0, 30, -30), (key,)))
+        self._record(Assign(tick.value, Expr("+", args=(tick, Expr("int", 1))), "Next interval"))
+        self._finish_loop(loop)
+
+    def _cycle(self, port, stride, count):
+        self._home()
+        # One measured move per pass. Use absolute waypoints for both directions.
+        # Check Centre between moves, and twice more in the grip pause.
+        index = Expr("var", "tool.index")
+        path = tuple(stride * n for n in (*range(1, count + 1), *range(count - 1, -1, -1)))
+        self._record(Assign(index.value, Expr("int", 0), "Start at mark"))
+        loop = len(self._actions) + 1
+        self._record(Block("while", "Out and back in short steps",
+                           Compare(index, "<", Expr("int", len(path))), limit=len(path)))
+        goal = Expr("var", "tool.goal")
+        self._record(Assign(goal.value, Expr("lookup", path, (index,)), "Next shaft angle"))
+        speed = Expr("lookup", (15,) * count + (-15,) * count, (index,))
+        delta = Expr("var", "tool.delta")
+        self._record(Assign(delta.value, Expr("-", args=(goal, self._motor_angle(port))), "Measured travel"))
+        expected = Expr("lookup", (stride,) * count + (-stride,) * count, (index,))
+        error = Expr("abs", args=(Expr("-", args=(delta, expected)),))
+        self._require(Expr("max", args=(Expr("int", 0), Expr("-", args=(Expr("int", 5), error)))),
+                      "Reject unexpected travel or direction")
+        self.motor(port, degrees=Expr("abs", args=(delta,)), speed=speed)
+        self._near(port, goal)
+        pause = len(self._actions) + 1
+        self._record(Block("if", "At end of stroke", Compare(index, "==", Expr("int", count - 1))))
+        for _ in range(2):
+            self.wait(0.1)
+            self._near(port, goal)
+        self._record(Marker("end", pause))
+        self._record(Assign(index.value, Expr("+", args=(index, Expr("int", 1))), "Next step"))
+        self._finish_loop(loop)
+        self.wait(0.1)
+        self._home()
 
     @command
     def snap(self):
-        self.motor("A", seconds=1, speed=25)
-        self.motor("A", seconds=0.3, speed=-25)
+        self._cycle(SCORPION["claws"], 17, 6)
 
     @command
     def tail(self):
-        self.motor("D", degrees=220, speed=-20)
-        self.motor("D", degrees=220, speed=20)
+        self._cycle(SCORPION["tail"], 16, 5)
 
 
 TRACKS = {"A": "medium", **BASE, "4": "infrared"}
@@ -429,7 +639,7 @@ STANDARD_MODELS = {
     "ev3rstorm": Model(31313, "EV3RSTORM", Ev3rstorm, "storm",
                        {**TRACKS, "1": "touch", "3": "color"}),
     "r3ptar": Model(31313, "R3PTAR", R3ptar, "snake", BODY),
-    "spik3r": Model(31313, "SPIK3R", Spik3r, "scorpion", {**BODY, "1": "touch"}, "1"),
+    "spik3r": Model(31313, "SPIK3R", Spik3r, "scorpion", {**BODY, "1": "touch"}, "1", dict(SCORPION)),
 }
 
 

@@ -4,6 +4,8 @@ Illustrated
 
 [LDraw model](../../cad/bonus/geometry/models/rac3r/model.ldr)
 
+[Step plan](../../cad/bonus/geometry/models/rac3r/plan.json) · [Editing instructions](../../STEP-PLANS.md)
+
 [Build notes](../../cad/bonus/geometry/models/rac3r/BUILD.md)
 
 Source · [Laurens Valk](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf)

@@ -79,6 +79,17 @@ class RoutineJointExceptions(TestCase):
             self.assertEqual(self.geometry.loose_assemblies(model), {(0, 2)})
             self.assertEqual(self.geometry.loose_assemblies(self.root / "other.ldr"), set())
 
+    def test_spare_ball_is_a_separate_object_only_when_declared(self):
+        model = self.root / "model.ldr"
+        model.write_text("0 !BRICKSTUDIO ID 77\n1 4 0 0 0 1 0 0 0 1 0 0 0 1 54821.dat\n")
+        plan = self.root / "plan.json"
+        for loose, expected in (([], set()), ([[77]], {(0,)})):
+            plan.write_text(json.dumps({"source": "model.ldr", "loose": loose}))
+            self.assertEqual(self.geometry.loose_assemblies(model), expected)
+        plan.write_text(json.dumps({"source": "model.ldr", "loose": [[77], [77]]}))
+        with self.assertRaisesRegex(ValueError, "Invalid loose"):
+            self.geometry.loose_assemblies(model)
+
     def test_battery_sits_at_the_brick_local_offset(self):
         try:
             import numpy as np

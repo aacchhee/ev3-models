@@ -64,12 +64,23 @@ def robot_arm(robot):
         else:
             robot.home_base()
             robot.empty_stroke(6)
-            if robot.reflection() >= 32:
+            # The base can move while the wrist and fingers are cycling.
+            home = robot.pressed()
+            light = robot.reflection()
+            if not home:
+                robot.show("Check arm home")
+            elif light >= 32:
                 robot.show("Returned")
             else:
                 robot.show("Check elbow")
     robot.stop_all()
     robot.wait(1)
+
+
+@brick_lesson(robot=RobotArmH25)
+def arm_transfer(robot):
+    """Adults only. Complete the separate empty check and follow robots/robot-arm/START.md."""
+    robot.transfer_foam()
 
 
 @brick_lesson(robot=GyroBoy, max_iterations=12)

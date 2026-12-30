@@ -10,6 +10,7 @@ from usb.core import NoBackendError
 
 from ev3libs.transport import read_ports
 from examples.catalog import DEMOS
+from examples.core import arm_transfer
 from examples.checked_motors import CheckedMotors
 from models import PROFILES
 from runner import wait_idle
@@ -26,11 +27,13 @@ def available_models():
                  and issubclass(PROFILES[name].robot, CheckedMotors))
 
 
-def transfer_checked(brick, name):
+def transfer_checked(brick, name, *, foam=False):
     if name not in available_models():
         raise ValueError("choose a model with a guarded lesson")
+    if type(foam) is not bool or (foam and name != "robot-arm"):
+        raise ValueError("the foam exercise is for Robot Arm H25 only")
     profile = PROFILES[name]
-    lesson = DEMOS[profile.lesson].lesson()
+    lesson = arm_transfer() if foam else DEMOS[profile.lesson].lesson()
     if type(lesson) is not profile.robot:
         raise ValueError("use the guarded example with its default wiring")
     image = lesson.compile()
@@ -44,7 +47,7 @@ def transfer_checked(brick, name):
     if "PyRBF" not in folders:
         brick.create_dir(PROJECT)
     _, files = brick.list_dir(PROJECT)
-    filename = FILENAMES[name]
+    filename = "FoamMove.rbf" if foam else FILENAMES[name]
     path = f"{PROJECT}/{filename}"
     if any(item[0] == filename for item in files):
         if brick.read_file(path) != image:
@@ -62,11 +65,13 @@ def main():
     parser.add_argument("model", choices=available_models())
     parser.add_argument("brick", type=brick_id, help="12 hex digits from EV3 Brick Info > ID")
     parser.add_argument("--usb", action="store_true", help="use USB instead of paired Bluetooth")
+    parser.add_argument("--foam", action="store_true",
+                        help="adult H25 transfer after the separate empty check in START.md")
     args = parser.parse_args()
     try:
         socket.setdefaulttimeout(5)
         with ev.FileSystem(protocol=ev.USB if args.usb else ev.BLUETOOTH, host=args.brick) as brick:
-            remote = transfer_checked(brick, args.model)
+            remote = transfer_checked(brick, args.model, foam=args.foam)
     except (DirCmdError, NoEV3, SysCmdError, NoBackendError, OSError, RuntimeError,
             ValueError, struct.error) as error:
         parser.exit(1, f"Transfer blocked. {error}\n")

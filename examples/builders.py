@@ -17,9 +17,16 @@ def candy(r):
 
 @brick_lesson(robot=DroidBotModelC)
 def test_sockets(r):
+    blocked = r.pressed()
     while not r.button(2):
         r.wait(0.1)
-    r.try_sockets()
+    while r.button(2):
+        r.wait(0.05)
+    if not blocked:
+        r.dock()
+    else:
+        r.show("Check bumper")
+        r.stop_all()
 
 
 @brick_lesson(robot=CardDispenser)
@@ -131,7 +138,8 @@ def cases(demo):
     yield "ev3ram-clock-2", demo(fifty_seconds, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-clock-2-0/",
                                  "Advance the hands by 50 seconds", buttons=(2,))
     yield "droidbot-model-c", demo(test_sockets, "https://flltutorials.com/en/robotgame/building/one%20kit%20build/2018/06/18/DroidBot-Model-C.html",
-                                "Turn the two empty sockets in opposite directions", buttons=(2,))
+                                "Dock at 5 cm, back off and turn both empty sockets",
+                                {4: (16, [0] * 23 + [100, 0, 0, 0])}, buttons=(2, 0))
     yield "ev3ram-card-dispenser", demo(deal, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-card-dispenser/",
                                        "Feed two cards and centre the chute", buttons=(2,))
     yield "ev3ram-card-shuffler", demo(shuffle_cards, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-card-shuffler/",

@@ -8,7 +8,7 @@ from examples import classroom as c, community, control, core, cube, interface a
 from examples import ev3lessons as el
 from examples import builders, fllcasts
 from examples import robotsquare as sq
-from examples.encoder_samples import sorter_travel
+from examples.encoder_samples import scorpion_travel, sorter_travel
 from models import ARM_BASE_SWITCH, ARM_ELBOW_REFERENCE
 from robot import Robot
 
@@ -59,7 +59,7 @@ DEMOS = {
        for module in VEHICLES},
     **dict(builders.cases(Demo)),
     **dict(fllcasts.cases(Demo)),
-    "rac3r": Demo(sq.rac3r, BONUS, "Steer on A and recenter after travel", ir((1,))),
+    "rac3r": Demo(sq.rac3r, BONUS, "Hold one key, brake and return to the mark", ir((0, 5, 5, 5, 0))),
     "robodoz3r": Demo(sq.robodoz3r, BONUS, "One blade excursion", ir((9,))),
     "bobb3e": Demo(sq.bobb3e, BONUS, "Check the unloaded fork", ir((9,))),
     "ev3meg": Demo(sq.ev3meg, BONUS, "Edge following with a proximity stop",
@@ -130,8 +130,9 @@ DEMOS = {
     "puppy": Demo(core.puppy, "45544", "React to a pat and a colored treat",
                   {1: (16, TOUCH), 4: (29, (0, 0, 0, 0, 5, 5, 0, 0, 0, 0))}),
     "robot-arm": Demo(core.robot_arm, "45544", "Check the base switch and move the empty arm once",
-                      {ARM_BASE_SWITCH: (16, (100, 0, 0, 100, 100)),
-                       ARM_ELBOW_REFERENCE: (29, (50, 50))}, (2,)),
+                      {ARM_BASE_SWITCH: (16, (100, 0, 0, 0, 0, 0, 100, 100)),
+                       ARM_ELBOW_REFERENCE: (29, (50, 50))}, (2,),
+                      ((20, "C", -30), (40, "C", 8), (60, "C", 8), (80, "C", 8), (100, "C", 6))),
     "hammer": Demo(r.hammer, "31313", "TRACK3R hammer on the beacon edge", ir()),
     "color": Demo(c.color, ED + "color.py", "Identify colors on the LCD", {3: (29, (1, 5, 3, 6))}),
     "square": Demo(c.square, ED + "square.py", "Timed sides and measured turns"),
@@ -171,7 +172,9 @@ DEMOS = {
     "snake": Demo(r.snake, "robots/R3PTAR/r3ptar.py", "Alternate proximity and remote modes",
                   ir((90, 1, 20, 0, 20, 0, 60, 2, 70, 3, 80, 4, 90, 5, 40, 0))),
     "scorpion": Demo(r.scorpion, "robots/SPIK3R/spik3r.py", "Touch claw, drive and beacon tail",
-                     {1: (16, TOUCH), **ir()}),
+                     {1: (16, (0, 100, 100, 0, 0, 0, 0, 0, 0)),
+                      **ir((4, 0, 0, 0, 4, 0, 9, 9, 4, 0, 1, 1, 1, 1, 1, 0))}, (4,),
+                     scorpion_travel("A") + scorpion_travel("D", delay_ms=640)),
     "tracker": Demo(r.tracker, TRACK + "TRACK3R.py", "Base class with beacon events", ir()),
     "ball": Demo(r.ball, TRACK + "TRACK3RWithBallShooter", "One attachment cycle per rising edge", ir()),
     "claw": Demo(r.claw, TRACK + "TRACK3RWithClaw", "Claw on beacon press and release", ir()),

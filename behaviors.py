@@ -91,10 +91,16 @@ class Snake:
 class Scorpion:
     @brick_method
     def react(self):
-        if self.pressed():
+        """Use after index_scorpion. Wait for a fresh input between motions."""
+        self.await_request()
+        hit = self.pressed()
+        key = self.remote()
+        if hit and key == 0:
             self.snap()
-        elif self.remote() == 5:
-            self.crawl(15)
+        elif not hit and key == 9:
+            self.tail()
+        elif not hit and (key == 1 or key == 2):
+            self.follow_red()
 
 
 class Carrier:
@@ -193,10 +199,8 @@ class Rabbit:
 
 class Racer:
     @command
-    def bend(self, degrees=10, travel_degrees=45):
-        self.steer(degrees)
-        _axis_pair(self, travel_degrees, 180)
-        self.steer(-degrees)
+    def bend(self, degrees=25, travel_degrees=800):
+        self._bend(degrees, travel_degrees)
 
 
 def _axis_pair(robot, degrees, limit):

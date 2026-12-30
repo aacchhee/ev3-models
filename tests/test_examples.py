@@ -83,7 +83,8 @@ class Examples(unittest.TestCase):
         self.assertEqual(tool("gripper", 1), [15, -15, 15, -15])
         self.assertEqual(tool("storm", 1), [-25, 25])
         self.assertEqual(tool("snake", 8), [15, -15])
-        self.assertEqual(tool("scorpion", 8), [-20, 20])
+        self.assertEqual(tool("scorpion", 8), [15]*5 + [-15]*5)
+        self.assertEqual(tool("scorpion", 1), [15]*6 + [-15]*6)
         self.assertEqual(tool("dinosaur", 1), [-15, 15])
         self.assertEqual(tool("distance-motor", 1), [-30, -30, 30, 30, -30])
         self.assertEqual([e[4] for e in replay("explore").events if e[0] == "sync" and e[4]],
