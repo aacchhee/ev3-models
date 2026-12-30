@@ -40,7 +40,10 @@ class Direction(TestCase):
                     lesson = snippet(cls, [forward, *call])
                     speeds = [a.speed for a in lesson._actions if isinstance(a, Drive)]
                     self.assertGreaterEqual(len(speeds), 2)
-                    self.assertTrue(all(v < 0 for v in speeds), speeds)
+                    # KRAZ3 has its colour sensor behind the tracks and follows a line rear end first.
+                    rear = "follow_line" in call[-1] and getattr(cls, "line_first", 1) < 0
+                    self.assertLess(speeds[0], 0)
+                    self.assertTrue(all((v > 0) == rear for v in speeds[1:]), speeds)
 
 
 class Origin(TestCase):

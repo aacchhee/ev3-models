@@ -2,16 +2,22 @@
 
 from contextlib import redirect_stdout
 from io import StringIO
+from pathlib import Path
 from unittest import TestCase
 from unittest.mock import patch
 
 from examples import robotsquare as sq
 from examples.__main__ import main, replay
 from examples.catalog import DEMOS
+from models import robot_for
 from outcomes import Result
 from robotsquare import BONUS_MODELS, El3ctricGuitar, Rac3r, Wack3m
 from ev3libs.testing import simulate
 from tests.test_models import moves
+from tests.test_profiles import snippet
+
+
+CAD = Path(__file__).parents[1] / "cad/bonus/geometry/models"
 
 
 class BonusBuilds(TestCase):
@@ -51,12 +57,46 @@ class BonusBuilds(TestCase):
     def test_vehicle_keys(self):
         for name, angle in (("robodoz3r", 15), ("bobb3e", 40)):
             self.assertEqual(moves(replay(name, keys=[9]).events), [(1, 15, angle), (1, -15, angle)])
-            self.assertEqual(moves(replay(name, keys=[8]).events), [(6, -15, 200)])
+            # The sensor end is the front, against the motors' positive direction.
+            self.assertEqual(moves(replay(name, keys=[5]).events), [(6, -15, 200)])
+            self.assertEqual(moves(replay(name, keys=[8]).events), [(6, 15, 200)])
+        self.assertEqual(moves(replay("kraz3", keys=[5]).events), [(6, -15, 200)])
         for name in ("robodoz3r", "bobb3e", "rac3r", "kraz3"):
             self.assertFalse(moves(replay(name, keys=[0]).events))
         for hit, shade in ((100, 3), (0, 5)):
             inputs = {1: (16, [hit]), 3: (29, [shade]), 4: (33, [9])}
             self.assertFalse(moves(simulate(sq.kraz3(), inputs=inputs)[0]))
+
+    def test_forward_is_toward_the_infrared_sensor(self):
+        """A large motor turns its hub about its own -x axis. LDraw's y points down."""
+        # BOBB3E has one pair of gears between motor and track. Its left motor is B when you
+        # stand behind the screen, C is the left motor of the other two.
+        for name, meshes, left in (("bobb3e", 1, "B"), ("robodoz3r", 0, "C"), ("kraz3", 0, "C")):
+            with self.subTest(robot=name):
+                rows = [line.split() for line in (CAD / name / "model.ldr").read_text(encoding="utf8").splitlines()]
+                def placed(part):
+                    return [[float(v) for v in row[2:14]] for row in rows if row[:1] == ["1"] and row[14] == part]
+                (sensor,), motors = placed("95654.dat"), placed("95658.dat")
+                self.assertEqual(sorted(motor[0] for motor in motors), [-60, 60])
+                looks = -sensor[11]  # The lenses are on the -z side of the part.
+                for motor in motors:
+                    rolls = motor[3] * (-1) ** meshes
+                    self.assertLess(rolls * looks, 0)
+                cls = robot_for(name)
+                self.assertEqual((cls.ratio, cls()._ports[0]), (-1, {"B": 2, "C": 4}[left]))
+                events, _, _ = simulate(snippet(cls, ["r.move(0.2, speed=15, turn=50)", "r.go()", "r.drive(0.2)"]))
+                # A left bend slows the left motor. The brick slows C at a plus turn and B at a minus turn.
+                bend = {"B": -50, "C": 50}[left]
+                self.assertEqual([e[3:5] for e in events if e[0] == "sync"], [(-15, bend), (-15, 0), (25, 0)])
+
+    def test_kraz3_follows_a_line_with_its_rear_sensor_ahead(self):
+        rows = [line.split() for line in (CAD / "kraz3/model.ldr").read_text(encoding="utf8").splitlines()]
+        spot = {row[14]: float(row[4]) for row in rows if row[:1] == ["1"]}
+        # The motors turn at z = 0. The infrared sensor looks to +z, the colour sensor stands at -z.
+        self.assertLess(spot["95650.dat"], spot["95658.dat"])
+        for name, reading, expected in (("kraz3", 20, (25, 50)), ("kraz3", 45, (25, 0)), ("ev3meg", 45, (25, 0))):
+            events, _, _ = simulate(snippet(robot_for(name), ["r.follow_line(0.2)"]), inputs={3: (29, [reading])})
+            self.assertEqual([e[3:5] for e in events if e[0] == "sync"], [expected])
 
     def test_proximity_overrides_turn_and_bad_reading_stops(self):
         run = replay("ev3meg")
