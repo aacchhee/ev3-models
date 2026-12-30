@@ -16,7 +16,7 @@ class CatalogueImages(TestCase):
         # The checked belt return now uses a loop. Renewed for Wytch3, which now drives the way the witch looks,
         # and for Flipper Sumo, which lifts with negative power through its bevel gears.
         # Then for BOBB3E, ROBODOZ3R and KRAZ3, which now drive sensor end first.
-        # Other loop-free images are unchanged.
+        # RAC3R now polls for release and checks the steering return in a loop.
         digest = sha256()
         count = 0
         for name, demo in sorted(DEMOS.items()):
@@ -27,7 +27,7 @@ class CatalogueImages(TestCase):
                 continue
             digest.update(name.encode() + b"\0" + sha256(lesson.compile()).digest())
             count += 1
-        self.assertEqual(count, 74)
-        self.assertEqual(digest.hexdigest(), "eeb8c74a0841afc8ba6ba6fdfb90257d7b46c0319dd2a78692bfd00ce3bcf56e")
+        self.assertEqual(count, 73)
+        self.assertEqual(digest.hexdigest(), "70333db0a31cd57b4325ce75260f7063b9a08d217a19ed0654a24771a5a59034")
 
 
