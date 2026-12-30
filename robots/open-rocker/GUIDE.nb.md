@@ -467,6 +467,14 @@ Last ned press.py fra Modellfiler nederst på siden. Velg Åpne kode i Brick Stu
 
 ## Prosjekter
 
+### Hvilket skum spretter tilbake?
+
+La begge kablene være frakoblet. Lag to puter som i 42.
+
+La en voksen gjenta 43 tre ganger per pute. Skriv ned det høyeste tallet.
+
+Bruk kun en pute som straks blir 14 mm høy igjen hver gang og aldri gir over 200 g.
+
 ### Finn grensen
 
 Last ned check.py fra Modellfiler nederst på siden. Velg Åpne kode i Brick Studio.

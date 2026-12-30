@@ -12,6 +12,11 @@ sources:
   balance: ["Robotsquare","https://robotsquare.com/2014/07/01/tutorial-ev3-self-balancing-robot/"]
 
 activities:
+  rocker-pad:
+    name: ["Which foam springs back?", "Hvilket skum spretter tilbake?", "Какой поролон упругий?", "Welcher Schaum federt zurück?"]
+    setup: ["Leave both leads disconnected. Make two pads as in 42.", "La begge kablene være frakoblet. Lag to puter som i 42.", "Отключи оба кабеля. Сделай две накладки как в 42.", "Lass beide Kabel abgezogen. Mach zwei Polster wie in 42."]
+    task: ["Have an adult repeat 43 three times per pad. Record the largest reading.", "La en voksen gjenta 43 tre ganger per pute. Skriv ned det høyeste tallet.", "Взрослый повторяет 43 по три раза с каждой накладкой. Запиши наибольшее показание.", "Ein Erwachsener wiederholt 43 dreimal pro Polster. Notiere jeweils den höchsten Wert."]
+    check: ["Use only a pad that returns promptly to 14 mm every time and stays at or below 200 g.", "Bruk kun en pute som straks blir 14 mm høy igjen hver gang og aldri gir over 200 g.", "Подходит только накладка, которая сразу возвращается к 14 мм и всякий раз даёт не больше 200 г.", "Nimm nur ein Polster, das sofort wieder 14 mm hoch ist und nie über 200 g kommt."]
   rocker-hand:
     name: ["Find the edge", "Finn grensen", "Найди границу", "Finde den Schaltpunkt"]
     setup: ["Download check.py under Model files at the bottom of the page. In Brick Studio choose Open code.", "Last ned check.py fra Modellfiler nederst på siden. Velg Åpne kode i Brick Studio.", "Скачайте check.py из раздела «Файлы модели» внизу страницы. В Brick Studio выберите «Открыть код».", "Lade check.py unten unter Modelldateien herunter. Wähle in Brick Studio „Code öffnen“."]
@@ -1091,6 +1096,3 @@ robots:
       - ["Set zero with the arm horizontal and pointing away from the EV3. Turn it upwards by hand. Stop if it rubs, flexes the base or fails to reset the lever within 88°.", "Legg armen vannrett ut fra EV3 i nullstilling. Drei den opp for hånd. Stopp hvis den subber, bøyer sokkelen eller ikke tilbakestiller spaken innen 88°.", "В нулевом положении направьте плечо горизонтально от EV3. Поверните его рукой вверх. Остановитесь при трении, изгибе основания или если рычаг не возвращается за 88°.", "Richte den Arm in der Nullstellung waagerecht vom EV3 weg. Drehe ihn von Hand nach oben. Halte bei Reibung, Verformung des Sockels oder fehlender Rückstellung innerhalb von 88° an."]
       - ["The blue lead joins A to the motor. The orange lead joins 1 to the switch. Each pair of close-ups shows the two ends of one 25 cm cable.", "Den blå kabelen kobler A til motoren. Den oransje kobler 1 til bryteren. Hvert bildepar viser begge ender av én kabel på 25 cm.", "Синий кабель соединяет A с мотором, оранжевый соединяет 1 с датчиком касания. Каждая пара крупных планов показывает оба конца одного кабеля 25 см.", "Die blaue Leitung verbindet A mit dem Motor, die orangefarbene 1 mit dem Taster. Jedes Bildpaar zeigt die beiden Enden desselben 25-cm-Kabels."]
       - ["Time four returns. Which mood can you recognise with the sound off?", "Ta tiden på fire returer. Hvilket humør kjenner du igjen uten lyd?", "Засеките четыре возврата. Какое настроение вы узнаете без звука?", "Miss vier Rückläufe. Welche Stimmung erkennst du ohne Ton?"]
-  - models: ["open-rocker"]
-    summary: ["Tap Right. Can the arm press a soft tab once and let go?", "Trykk høyre. Kan armen trykke én gang på den myke puten og slippe?", "Нажми вправо. Сможет ли рычаг один раз нажать на мягкую накладку и отпустить её?", "Drück rechts. Kann der Arm einmal auf das weiche Polster drücken und loslassen?"]
-    projects: ["rocker-hand", "rocker-tap"]

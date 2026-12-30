@@ -467,6 +467,14 @@ Download press.py under Model files at the bottom of the page. In Brick Studio c
 
 ## Projects
 
+### Which foam springs back?
+
+Leave both leads disconnected. Make two pads as in 42.
+
+Have an adult repeat 43 three times per pad. Record the largest reading.
+
+Use only a pad that returns promptly to 14 mm every time and stays at or below 200 g.
+
 ### Find the edge
 
 Download check.py under Model files at the bottom of the page. In Brick Studio choose Open code.

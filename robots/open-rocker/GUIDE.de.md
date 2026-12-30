@@ -467,6 +467,14 @@ Lade press.py unten unter Modelldateien herunter. Wähle in Brick Studio „Code
 
 ## Projekte
 
+### Welcher Schaum federt zurück?
+
+Lass beide Kabel abgezogen. Mach zwei Polster wie in 42.
+
+Ein Erwachsener wiederholt 43 dreimal pro Polster. Notiere jeweils den höchsten Wert.
+
+Nimm nur ein Polster, das sofort wieder 14 mm hoch ist und nie über 200 g kommt.
+
 ### Finde den Schaltpunkt
 
 Lade check.py unten unter Modelldateien herunter. Wähle in Brick Studio „Code öffnen“.
