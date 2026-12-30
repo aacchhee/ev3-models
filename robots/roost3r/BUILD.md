@@ -963,7 +963,7 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **NB**
 
-1. Skyv det nederste tannhjulet på den beige akslingen. Plasser de to runde hullene rett under de to ytre krysshullene i det øverste tannhjulet.
+1. Skyv det nederste tannhjulet på den lysebrune akselen. Plasser de to runde hullene rett under de to ytre krysshullene i det øverste tannhjulet.
 2. Stopp ved den svarte bjelken. Tannhjulet må kunne dreie fritt.
 
 **RU**
@@ -1047,7 +1047,7 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **NB**
 
-1. Skyv det nederste tannhjulet på den beige akslingen. Plasser de to runde hullene rett under de to ytre krysshullene i det øverste tannhjulet.
+1. Skyv det nederste tannhjulet på den lysebrune akselen. Plasser de to runde hullene rett under de to ytre krysshullene i det øverste tannhjulet.
 2. Stopp ved den svarte bjelken. Tannhjulet må kunne dreie fritt.
 
 **RU**
@@ -2451,18 +2451,22 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 **EN**
 
 1. Press in the black pins.
+2. The two front forks still tip. Hold them upright until the EV3 is on.
 
 **NB**
 
 1. Trykk inn de svarte pinnene.
+2. De to fremre gaflene kan ennå vippe. Hold dem oppreist til EV3-en er på plass.
 
 **RU**
 
 1. Вставьте чёрные штифты.
+2. Две передние вилки ещё качаются. Держите их ровно, пока не установите EV3.
 
 **DE**
 
 1. Drücke die schwarzen Stifte ein.
+2. Die beiden vorderen Gabeln kippen noch. Halte sie aufrecht, bis der EV3 sitzt.
 
 ### 107
 
@@ -2472,19 +2476,19 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **EN**
 
-1. Raise the EV3 one hole for the battery. Add a black beam on each pair of pins.
+1. Add a black beam on each pair of pins. The beams raise the EV3 one hole for the battery.
 
 **NB**
 
-1. Løft EV3-en ett hull for batteriet. Sett en svart bjelke på hvert pinnepar.
+1. Sett en svart bjelke på hvert pinnepar. Bjelkene løfter EV3-en ett hull for batteriet.
 
 **RU**
 
-1. Поднимите блок EV3 на одно отверстие для батареи. Наденьте чёрную балку на каждую пару штифтов.
+1. Наденьте чёрную балку на каждую пару штифтов. Балки поднимут блок EV3 на одно отверстие для батареи.
 
 **DE**
 
-1. Setze den EV3 für den Akku ein Loch höher. Stecke auf jedes Stiftpaar einen schwarzen Balken.
+1. Stecke auf jedes Stiftpaar einen schwarzen Balken. Die Balken heben den EV3 für den Akku um ein Loch an.
 
 ### 108
 
@@ -2562,21 +2566,25 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 1. With the EV3 off, fit the charged pack or insert six AA cells and close the lid.
 2. Point ports 1 to 4 towards the sensor. Press the EV3 down on all six pins.
+3. Hold the two front forks upright as you do so. Step 114 locks them.
 
 **NB**
 
 1. Slå av EV3 og sett inn det oppladede batteriet eller seks AA-batterier med lokket på.
 2. Vend portene 1 til 4 mot sensoren. Trykk EV3-en ned på alle seks pinnene.
+3. Hold de to fremre gaflene oppreist imens. Trinn 114 låser dem.
 
 **RU**
 
 1. Выключите EV3. Установите заряженный аккумулятор или вставьте шесть батареек AA и закройте крышку.
 2. Поверните EV3 портами 1–4 к датчику. Насадите блок на все шесть штифтов.
+3. При этом держите две передние вилки ровно. Их закрепит шаг 114.
 
 **DE**
 
 1. Schalte den EV3 aus. Setze den geladenen Akku ein oder lege sechs AA-Batterien ein und schließe den Deckel.
 2. Richte die Anschlüsse 1 bis 4 zum Sensor aus. Drücke den EV3 auf alle sechs Stifte.
+3. Halte dabei die beiden vorderen Gabeln aufrecht. Schritt 114 sichert sie.
 
 ### 112
 
@@ -2822,7 +2830,7 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **DE**
 
-1. Schiebe die graue Achse von unten durch das Kreuzloch des grauen Verbinders. Lass über diesem Arm eine Lochbreite und darunter drei herausragen.
+1. Schiebe die graue Achse von unten durch das Kreuzloch des grauen Blocks. Lass über diesem Arm eine Lochbreite und darunter drei herausragen.
 
 ### 122
 
@@ -3518,7 +3526,7 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 **NB**
 
 1. Finn det andre hullet nedenfra på begge 9L-bjelkene i halsen. Det er på linje med det nederste krysshullet i midtbjelken.
-2. Legg to røde hylser klare, én til hvert mellomrom.
+2. Legg to røde bøssinger klare, én til hvert mellomrom.
 
 **RU**
 
@@ -3545,8 +3553,8 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **NB**
 
-1. Stopp rett før hvert mellomrom. Sett en rød hylse i mellomrommet og rett inn krysshullet.
-2. Skyv akslingen gjennom. Etter den andre hylsen skyver du helt inn.
+1. Stopp rett før hvert mellomrom. Sett en rød bøssing i mellomrommet og rett inn krysshullet.
+2. Skyv akslingen gjennom. Etter den andre bøssingen skyver du helt inn.
 
 **RU**
 
@@ -3654,7 +3662,7 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **EN**
 
-1. Press the long beam onto the side of the EV3. Keep the lead below the beam.
+1. Press the long beam onto the side of the EV3. Keep the cable below the beam.
 
 **NB**
 
@@ -3742,7 +3750,7 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **EN**
 
-1. Press the long beam onto the side of the EV3. Keep the lead below the beam.
+1. Press the long beam onto the side of the EV3. Keep the cable below the beam.
 
 **NB**
 
@@ -5112,19 +5120,19 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **EN**
 
-1. Press the two long panels onto the grey pin from opposite sides. Tilt the blade slightly away from the EV3.
+1. Press the two long panels onto the grey pin from opposite sides.
 
 **NB**
 
-1. Trykk de to lange panelene på den grå pinnen fra hver sin side. Vipp bladet litt ut fra EV3-en.
+1. Trykk de to lange panelene på den grå pinnen fra hver sin side.
 
 **RU**
 
-1. Наденьте две длинные панели на серый штифт с двух сторон. Слегка отклоните лезвие от блока EV3.
+1. Наденьте две длинные панели на серый штифт с двух сторон.
 
 **DE**
 
-1. Drücke die beiden langen Verkleidungen von beiden Seiten auf den grauen Stift. Neige die Klinge etwas vom EV3 weg.
+1. Drücke die beiden langen Verkleidungen von beiden Seiten auf den grauen Stift.
 
 ### 225
 
@@ -5190,7 +5198,7 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **DE**
 
-1. Drücke die beiden Zapfen des grauen Verbinders von unten in die beiden äußeren Löcher der kurzen Verkleidung.
+1. Drücke die beiden Zapfen des grauen Blocks von unten in die beiden äußeren Löcher der kurzen Verkleidung.
 
 ### 228
 
@@ -5238,19 +5246,23 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **EN**
 
-1. Press the wing onto both blue pins. Check the blade points towards the tail.
+1. Press the wing onto both blue pins.
+2. The blade points towards the tail. Tilt it slightly away from the EV3.
 
 **NB**
 
-1. Trykk vingen på begge de blå pinnene. Sjekk at bladet peker mot halen.
+1. Trykk vingen på begge de blå pinnene.
+2. Bladet peker mot halen. Vipp det litt ut fra EV3-en.
 
 **RU**
 
-1. Наденьте крыло на оба синих штифта. Направьте лезвие к хвосту.
+1. Наденьте крыло на оба синих штифта.
+2. Лезвие направлено к хвосту. Слегка отклоните его от блока EV3.
 
 **DE**
 
-1. Drücke den Flügel auf beide blauen Stifte. Die Klinge zeigt zum Schwanz.
+1. Drücke den Flügel auf beide blauen Stifte.
+2. Die Klinge zeigt zum Schwanz. Neige sie etwas vom EV3 weg.
 
 ### 231
 
@@ -5354,19 +5366,19 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **EN**
 
-1. Press the two long panels onto the grey pin from opposite sides. Tilt the blade slightly away from the EV3.
+1. Press the two long panels onto the grey pin from opposite sides.
 
 **NB**
 
-1. Trykk de to lange panelene på den grå pinnen fra hver sin side. Vipp bladet litt ut fra EV3-en.
+1. Trykk de to lange panelene på den grå pinnen fra hver sin side.
 
 **RU**
 
-1. Наденьте две длинные панели на серый штифт с двух сторон. Слегка отклоните лезвие от блока EV3.
+1. Наденьте две длинные панели на серый штифт с двух сторон.
 
 **DE**
 
-1. Drücke die beiden langen Verkleidungen von beiden Seiten auf den grauen Stift. Neige die Klinge etwas vom EV3 weg.
+1. Drücke die beiden langen Verkleidungen von beiden Seiten auf den grauen Stift.
 
 ### 236
 
@@ -5432,7 +5444,7 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **DE**
 
-1. Drücke die beiden Zapfen des grauen Verbinders von unten in die beiden äußeren Löcher der kurzen Verkleidung.
+1. Drücke die beiden Zapfen des grauen Blocks von unten in die beiden äußeren Löcher der kurzen Verkleidung.
 
 ### 239
 
@@ -5480,19 +5492,27 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **EN**
 
-1. Press the wing onto both blue pins. Check the blade points towards the tail.
+1. Guide cable 4 around the front tip.
+2. Press the wing onto both blue pins.
+3. The blade points towards the tail. Tilt it slightly away from the EV3.
 
 **NB**
 
-1. Trykk vingen på begge de blå pinnene. Sjekk at bladet peker mot halen.
+1. Før kabel 4 rundt spissen foran.
+2. Trykk vingen på begge de blå pinnene.
+3. Bladet peker mot halen. Vipp det litt ut fra EV3-en.
 
 **RU**
 
-1. Наденьте крыло на оба синих штифта. Направьте лезвие к хвосту.
+1. Обведите кабель 4 вокруг переднего конца крыла.
+2. Наденьте крыло на оба синих штифта.
+3. Лезвие направлено к хвосту. Слегка отклоните его от блока EV3.
 
 **DE**
 
-1. Drücke den Flügel auf beide blauen Stifte. Die Klinge zeigt zum Schwanz.
+1. Führe Kabel 4 um die vordere Spitze.
+2. Drücke den Flügel auf beide blauen Stifte.
+3. Die Klinge zeigt zum Schwanz. Neige sie etwas vom EV3 weg.
 
 ## 2 · Change the batteries · Bytt batterier · Замена батареек · Batterien wechseln
 
@@ -5502,23 +5522,23 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **EN**
 
-1. Switch off the EV3. Press the latch on B and pull out the plug. Leave 4 connected.
-2. Wings and tail hidden here. Leave them on.
+1. Switch off the EV3. At the large motor, press the latch of cable B and pull out the plug.
+2. Leave the other end in B and cable 4 plugged in.
 
 **NB**
 
-1. Slå av EV3-en. Trykk på låsen på B og trekk ut pluggen. La 4 stå i.
-2. Vinger og hale er skjult her. La dem sitte på.
+1. Slå av EV3-en. Trykk på låsen på kabel B ved den store motoren, og trekk ut pluggen.
+2. La den andre enden stå i B, og la kabel 4 stå i.
 
 **RU**
 
-1. Выключите блок EV3. Нажмите защёлку B и выньте штекер. Оставьте 4 подключённым.
-2. Крылья и хвост скрыты. Не снимайте их.
+1. Выключите блок EV3. У большого мотора нажмите защёлку кабеля B и выньте штекер.
+2. Другой конец оставьте в порту B. Кабель 4 не отключайте.
 
 **DE**
 
-1. Schalte den EV3 aus. Drücke die Rastnase an B und ziehe den Stecker heraus. Lass 4 eingesteckt.
-2. Flügel und Schwanz sind hier ausgeblendet. Lass sie dran.
+1. Schalte den EV3 aus. Drücke am großen Motor die Rastnase von Kabel B und ziehe den Stecker heraus.
+2. Lass das andere Ende in B und Kabel 4 eingesteckt.
 
 ### 243
 
@@ -5527,22 +5547,22 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 **EN**
 
 1. Hold the EV3 and tail together. Lift them about seven holes straight up.
-2. Feed the loop of cable 4 upwards. Do not pull on it.
+2. Cable B comes along. Feed the loop of cable 4 upwards. Do not pull on it.
 
 **NB**
 
 1. Hold EV3-en og halen sammen. Løft dem omtrent sju hull rett opp.
-2. Før løkken på kabel 4 oppover. Ikke dra i kabelen.
+2. Kabel B følger med. Før løkken på kabel 4 oppover. Ikke dra i kabelen.
 
 **RU**
 
-1. Придерживайте блок EV3 и хвост вместе. Поднимите их примерно на семь отверстий.
-2. Направляйте петлю кабеля 4 вверх. Не тяните за кабель.
+1. Придерживайте блок EV3 и хвост вместе. Поднимите их прямо вверх примерно на семь отверстий.
+2. Кабель B поднимается вместе с ними. Направляйте петлю кабеля 4 вверх. Не тяните за кабель.
 
 **DE**
 
 1. Halte EV3 und Schwanz zusammen. Hebe sie etwa sieben Löcher gerade hoch.
-2. Führe die Schlaufe von Kabel 4 nach oben. Ziehe nicht am Kabel.
+2. Kabel B geht mit. Führe die Schlaufe von Kabel 4 nach oben. Ziehe nicht am Kabel.
 
 ### 244
 
@@ -5551,22 +5571,22 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 **EN**
 
 1. Support the EV3. Press the latch and pull the plug out of 4.
-2. Wings and tail hidden here. Leave them on.
+2. Everything else on the EV3 is hidden here. Leave it on.
 
 **NB**
 
 1. Støtt EV3-en. Trykk på låsen og trekk pluggen ut av 4.
-2. Vinger og hale er skjult her. La dem sitte på.
+2. Alt annet på EV3-en er skjult her. La det sitte på.
 
 **RU**
 
 1. Придерживая блок EV3, нажмите защёлку и выньте штекер из порта 4.
-2. Крылья и хвост скрыты. Не снимайте их.
+2. Остальные детали на блоке EV3 здесь не показаны. Не снимайте их.
 
 **DE**
 
 1. Stütze den EV3 ab. Drücke die Rastnase und ziehe den Stecker aus Anschluss 4.
-2. Flügel und Schwanz sind hier ausgeblendet. Lass sie dran.
+2. Alles andere am EV3 ist hier ausgeblendet. Lass es dran.
 
 ### 245
 
@@ -5576,18 +5596,22 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 1. Press both tabs and lift off the lid. Replace all six AA cells.
 2. Close the lid and put everything back in reverse order.
+3. Everything else on the EV3 is hidden here. Leave it on.
 
 **NB**
 
 1. Trykk på begge tappene og løft av lokket. Bytt alle seks AA-batteriene.
 2. Lukk lokket og sett alt tilbake i motsatt rekkefølge.
+3. Alt annet på EV3-en er skjult her. La det sitte på.
 
 **RU**
 
 1. Нажмите на обе защёлки и снимите крышку. Замените все шесть батареек AA.
 2. Закройте крышку и соберите всё в обратном порядке.
+3. Остальные детали на блоке EV3 здесь не показаны. Не снимайте их.
 
 **DE**
 
 1. Drücke auf beide Laschen und hebe den Deckel ab. Wechsle alle sechs AA-Batterien.
 2. Schließe den Deckel und baue alles in umgekehrter Reihenfolge zusammen.
+3. Alles andere am EV3 ist hier ausgeblendet. Lass es dran.

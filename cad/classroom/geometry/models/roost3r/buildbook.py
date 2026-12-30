@@ -173,17 +173,20 @@ def render(plan, parts, frames, dest, numbers, cover):
             hand = [*step.get('arrows', []), *unplugged(step, live), *opening]
             options = dict(boxparts=[], tags=step.get('tags', []), W=1130, H=904,
                            fixed_count=len(step.get('fixed', [])),
-                           cables=[(*live[k], k in fresh or k in step.get('unplug', {})) for k in names])
+                           cables=[(*live[k], k in fresh or k in step.get('unplug', {}) or (key == 'lift' and k == 'B'))
+                                   for k in names])
             for k, route in plan['routes'].items():
                 if pose := route.get('feeding', {}).get(key):
                     options['cables'].append((loose_lead(routes[k][0], pose), route['colour'], key == route['start']))
             file = Path(folder) / 'view.png'
             print(n, key, flush=True)
             if key in ('release-b', 'release-4'):
-                pose = live['B' if key == 'release-b' else '4'][0][1][1]
+                (port, sides), = step['unplug'].items()
+                pose = live[port][0][1][sides[0]]
                 origin = pose[:3, 3]
                 direction = pose[:3, 2]
-                hand = [(origin + direction * 15, origin + direction * 121)]
+                above = np.array([0, -27, 0]) if port == 'B' else 0  # beside the cable, which runs straight on
+                hand = [(origin + above + direction * 15, origin + above + direction * 121)]
                 pivot = (draw.camera(step['eye']) @ (origin + direction*32))[:2]
                 options['focus'] = ((pivot - [145, 102]).tolist(), (pivot + [145, 102]).tolist())
             if key in plan.get('servicePose', {}) and step.get('hand'):
