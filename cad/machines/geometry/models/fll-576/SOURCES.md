@@ -28,3 +28,9 @@ One LDraw unit is 0.4 mm. We checked triangle surfaces in addition to the hole a
 ## Supported cup exercise
 
 The old powered homing and pinch exercise is superseded by the level gauge, two fixed shelves, captive paper neck, one-way support and adjustable tray in [the cup exercise](../../../../../robots/low-tower-crane/PYTHON.md). The green crosspiece and its two blue pins now stand upright between the side brackets. The bar rests 96 mm ahead of D and the paper neck is centred. The 24.71° inward swing from the illustrated pose is measured at red side contact. The two flat side faces slide past each other before that. The red gate stops on the grey tips. Use the arm, jaw and lead envelope figures above for the unloaded limits only. The working arm now rises from level up to 23° including allowance. The red jaw starts 60° from its closed stop. The revised controls and fixture have no physical confirmation.
+
+### Withdrawal at the landing
+
+Raise the wedge another 12 mm **after** fully opening the gate. Keep the cup flat on the deck throughout. A 2 mm lift normal to the ledges followed by a 20 mm parallel slide uses at most 9.66 mm of height up to 23°. The deck now provides at least 18 mm slack. Keep 80 mm or more of the neck flexible. With a 22 mm horizontal offset the required free length is under 76 mm. Stop for any tightening. The terminal 30 mm descent releases the head. The last two panels in lift.svg show this sequence.
+
+The stand model separates wedge contact from the Down key. A simulated gate slip while aloft counts as an insecure load even after a red stop. The stop cannot guarantee a catch once the gate moves. Keep supporting both cup and arm during fault recovery.

@@ -164,7 +164,7 @@ def lesson(robot: ClassroomRobot):
     else:
         robot.led("red")
         robot.write("Support arm", 1)
-        robot.write("Check A and D", 2)
+        robot.write("Check motors", 2)
     robot.wait(1)
 
 

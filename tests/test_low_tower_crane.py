@@ -65,6 +65,7 @@ class LowTowerCraneTests(TestCase):
                         self.assertGreater(sim.high,12)
                         self.assertTrue(sim.held and sim.on_tray)
                         self.assertFalse(sim.gate or sim.lost)
+                        self.assertTrue(sim.extract())
 
     def test_failed_capture_or_landing(self):
         for name in self.jobs:
@@ -75,8 +76,19 @@ class LowTowerCraneTests(TestCase):
                     self.assertFalse(sim.on_tray)
                     if fault not in ("slip","drop","tray"):
                         self.assertLess(sim.high,1)
+                    self.assertEqual(sim.lost, fault=="slip")
                     if fault=="tray":
                         self.assertTrue(sim.gate)
+
+    def test_extraction(self):
+        self.assertLess(Lift.withdrawal(23,6),0)
+        for angle in range(80,231):
+            self.assertGreater(Lift.withdrawal(angle/10,18),4)
+        for name in self.jobs:
+            sim=Lift(fault="key")
+            self.assertIn("Support arm",self.trial(name,sim))
+            self.assertTrue(sim.gate and sim.on_tray)
+            self.assertFalse(sim.extract())
 
     def test_load_and_support_bounds(self):
         from math import radians, sin, cos

@@ -88,10 +88,10 @@
       "Klappe vom leeren Anschlag aus 60° öffnen. Bis 23° Hub von Hand prüfen. Vor dem Lösen der Sperre Arm abstützen."
     ],
     [
-      "Make a 30 mm paper cup under 4 g with a stiff 18 × 5 × 5 mm bar. Centre the 3 mm neck underneath. Base to bar underside 115 mm. Test just the handle at 12 g for a minute.",
-      "Lag en 30 mm papirkopp under 4 g med fast tverrstykke 18 × 5 × 5 mm. Fest en 3 mm bred hals midt under. Fra bunn til undersiden er det 115 mm. Test hanken alene med 12 g i ett minutt.",
-      "Сделай бумажный стаканчик 30 мм легче 4 г с жёсткой планкой 18 × 5 × 5 мм. Подклей шейку шириной 3 мм по центру снизу. От дна до низа планки 115 мм. Отдельно испытай ручку грузом 12 г минуту.",
-      "30-mm-Papierbecher unter 4 g mit steifem Steg 18 × 5 × 5 mm falten. 3 mm breiten Hals mittig darunter befestigen. Boden bis Stegunterseite 115 mm. Nur Griff eine Minute mit 12 g prüfen."
+      "Make a 30 mm paper cup under 4 g with a stiff 18 × 5 × 5 mm bar. Centre the 3 mm neck underneath. Base to bar underside 115 mm. Test just the handle at 12 g for a minute. Keep at least 80 mm of the neck flexible.",
+      "Lag en 30 mm papirkopp under 4 g med fast tverrstykke 18 × 5 × 5 mm. Fest en 3 mm bred hals midt under. Fra bunn til undersiden er det 115 mm. Test hanken alene med 12 g i ett minutt. Minst 80 mm av halsen må være bøyelig.",
+      "Сделай бумажный стаканчик 30 мм легче 4 г с жёсткой планкой 18 × 5 × 5 мм. Подклей шейку шириной 3 мм по центру снизу. От дна до низа планки 115 мм. Отдельно испытай ручку грузом 12 г минуту. Оставь не меньше 80 мм гибкой ленты.",
+      "30-mm-Papierbecher unter 4 g mit steifem Steg 18 × 5 × 5 mm falten. 3 mm breiten Hals mittig darunter befestigen. Boden bis Stegunterseite 115 mm. Nur Griff eine Minute mit 12 g prüfen. Mindestens 80 mm des Halses müssen biegsam bleiben."
     ],
     [
       "Use long tongs. Raise the bar centre to 116 mm high and 116 mm ahead of D. Slide back to 96 mm and rest on both shelves. Compare empty and loaded stops. Reject a pinch or any difference.",
@@ -100,10 +100,22 @@
       "Mit langer Zange Stegmitte auf 116 mm Höhe und 116 mm vor D heben. Auf 96 mm zurückschieben und auf beide Ablagen legen. Anschlag mit und ohne Last vergleichen. Bei Klemmen oder Unterschied abbrechen."
     ],
     [
-      "Raise the arm by hand. Slide a 60 × 60 mm tray in from the side with a 25 cm handle. Lift it level on a wedge from 5 to 50 mm until the base rests flat with 6–8 mm slack. Lock the wedge.",
-      "Løft armen for hånd. Skyv et brett 60 × 60 mm inn fra siden med 25 cm håndtak. Hev vannrett med kile fra 5 til 50 mm til bunnen står flatt med 6–8 mm slakk. Lås kilen.",
-      "Подними стрелу рукой. Сбоку подведи площадку 60 × 60 мм ручкой 25 см. Подними клином в пределах 5–50 мм без наклона до полной опоры дна с провисом 6–8 мм. Зафиксируй клин.",
-      "Arm von Hand heben. Platte 60 × 60 mm mit 25 cm Griff seitlich einschieben. Mit Keil waagerecht zwischen 5 und 50 mm anheben bis der Boden flach steht und der Hals 6–8 mm Spiel hat. Keil sichern."
+      "Raise the arm by hand. Slide a 60 × 60 mm tray in from the side with a 25 cm handle. Lift it level on a wedge from 5 to 65 mm until the base rests flat with 6–8 mm slack. Lock the wedge.",
+      "Løft armen for hånd. Skyv et brett 60 × 60 mm inn fra siden med 25 cm håndtak. Hev vannrett med kile fra 5 til 65 mm til bunnen står flatt med 6–8 mm slakk. Lås kilen.",
+      "Подними стрелу рукой. Сбоку подведи площадку 60 × 60 мм ручкой 25 см. Подними клином в пределах 5–65 мм без наклона до полной опоры дна с провисом 6–8 мм. Зафиксируй клин.",
+      "Arm von Hand heben. Platte 60 × 60 mm mit 25 cm Griff seitlich einschieben. Mit Keil waagerecht zwischen 5 und 65 mm anheben bis der Boden flach steht und der Hals 6–8 mm Spiel hat. Keil sichern."
+    ],
+    [
+      "When the gate is fully open, unplug both motors. Raise the tray another 12 mm and lock it. Check 18–20 mm of slack. Keep the base flat.",
+      "Når porten er helt åpen, koble fra begge motorer. Hev brettet 12 mm til og lås det. Sjekk 18–20 mm slakk. Hele bunnen skal stå flatt.",
+      "Полностью открой ворота и отключи оба мотора. Подними площадку ещё на 12 мм и закрепи. Проверь провис 18–20 мм. Всё дно стоит ровно.",
+      "Bei ganz offenem Tor beide Motoren abstecken. Platte weitere 12 mm anheben und sichern. 18–20 mm Spiel prüfen. Boden flach halten."
+    ],
+    [
+      "Use tongs. Lift the bar 2 mm off both shelves. Slide it 20 mm parallel to them towards the mouth. Lower it between the tips. Stop if the neck tightens or the cup moves.",
+      "Bruk tang. Løft tverrstykket 2 mm fra begge hyller. Skyv det 20 mm parallelt med dem mot åpningen. Senk mellom spissene. Stopp hvis halsen strammes eller koppen flytter seg.",
+      "Щипцами приподними планку на 2 мм над полками. Сдвинь её на 20 мм параллельно им к выходу. Опусти между концами. Остановись, если подвес натянулся или стаканчик сдвинулся.",
+      "Steg mit Zange 2 mm von den Ablagen abheben. 20 mm parallel dazu zur Öffnung schieben. Zwischen den Spitzen absenken. Bei Zug am Hals oder Bewegung des Bechers stoppen."
     ],
     [
       "Support cup and arm if anything slips. Open only on the tray. Remove the bar with tongs and take the cup away before lowering the supported arm by hand.",
