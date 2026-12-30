@@ -1836,10 +1836,10 @@
     },
     {
       "text": [
-        "Open dock.py from Model files below with Open code in Brick Studio.\nTest the box as in PYTHON.md. Set it 5 cm ahead of the bumper. Leave both red sockets empty.\nRun on the EV3. Tap centre at “Press center”.",
-        "Åpne dock.py fra Modellfiler nederst med Åpne kode i Brick Studio.\nTest esken som i PYTHON.md. Sett den 5 cm foran støtfangeren. La begge røde uttak stå tomme.\nKjør på EV3. Trykk kort på midtknappen ved «Press center».",
-        "Внизу в разделе «Файлы модели» возьмите dock.py. В Brick Studio выберите «Открыть код».\nПроверьте коробку по PYTHON.md. Поставьте её в 5 см перед бампером. Оба красных гнезда оставьте пустыми.\nЗапустите на EV3. При «Press center» нажмите и отпустите центральную кнопку.",
-        "Öffne dock.py aus Modelldateien unten in Brick Studio mit Code öffnen.\nPrüfe den Karton wie in PYTHON.md. Stelle ihn 5 cm vor die Stoßstange. Lass beide roten Aufnahmen frei.\nStarte auf dem EV3. Drücke bei „Press center“ kurz die Mitteltaste."
+        "Open dock.py from Model files below with Open code in Brick Studio.\nWith both red sockets empty, set the box tested in PYTHON.md 5 cm ahead of the bumper.\nRun on the EV3 and tap centre at “Press center”.",
+        "Åpne dock.py fra Modellfiler nederst med Åpne kode i Brick Studio.\nLa de røde uttakene stå tomme og sett esken du testet i PYTHON.md 5 cm foran støtfangeren.\nKjør på EV3 og trykk kort på midtknappen ved «Press center».",
+        "В Brick Studio откройте dock.py из «Файлов модели» внизу кнопкой «Открыть код».\nОставьте красные гнёзда пустыми и поставьте проверенную по PYTHON.md коробку в 5 см перед бампером.\nЗапустите на EV3 и при «Press center» нажмите и отпустите центральную кнопку.",
+        "Öffne dock.py aus Modelldateien unten in Brick Studio mit Code öffnen.\nLass beide roten Aufnahmen frei und stelle den nach PYTHON.md geprüften Karton 5 cm vor die Stoßstange.\nStarte auf dem EV3 und drücke bei „Press center“ kurz die Mitteltaste."
       ],
       "parts": ""
     }

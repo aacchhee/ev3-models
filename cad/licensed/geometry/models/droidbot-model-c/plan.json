@@ -10278,23 +10278,23 @@
    "text": [
     [
      "Open dock.py from Model files below with Open code in Brick Studio.",
-     "Test the box as in PYTHON.md. Set it 5 cm ahead of the bumper. Leave both red sockets empty.",
-     "Run on the EV3. Tap centre at “Press center”."
+     "With both red sockets empty, set the box tested in PYTHON.md 5 cm ahead of the bumper.",
+     "Run on the EV3 and tap centre at “Press center”."
     ],
     [
      "Åpne dock.py fra Modellfiler nederst med Åpne kode i Brick Studio.",
-     "Test esken som i PYTHON.md. Sett den 5 cm foran støtfangeren. La begge røde uttak stå tomme.",
-     "Kjør på EV3. Trykk kort på midtknappen ved «Press center»."
+     "La de røde uttakene stå tomme og sett esken du testet i PYTHON.md 5 cm foran støtfangeren.",
+     "Kjør på EV3 og trykk kort på midtknappen ved «Press center»."
     ],
     [
-     "Внизу в разделе «Файлы модели» возьмите dock.py. В Brick Studio выберите «Открыть код».",
-     "Проверьте коробку по PYTHON.md. Поставьте её в 5 см перед бампером. Оба красных гнезда оставьте пустыми.",
-     "Запустите на EV3. При «Press center» нажмите и отпустите центральную кнопку."
+     "В Brick Studio откройте dock.py из «Файлов модели» внизу кнопкой «Открыть код».",
+     "Оставьте красные гнёзда пустыми и поставьте проверенную по PYTHON.md коробку в 5 см перед бампером.",
+     "Запустите на EV3 и при «Press center» нажмите и отпустите центральную кнопку."
     ],
     [
      "Öffne dock.py aus Modelldateien unten in Brick Studio mit Code öffnen.",
-     "Prüfe den Karton wie in PYTHON.md. Stelle ihn 5 cm vor die Stoßstange. Lass beide roten Aufnahmen frei.",
-     "Starte auf dem EV3. Drücke bei „Press center“ kurz die Mitteltaste."
+     "Lass beide roten Aufnahmen frei und stelle den nach PYTHON.md geprüften Karton 5 cm vor die Stoßstange.",
+     "Starte auf dem EV3 und drücke bei „Press center“ kurz die Mitteltaste."
     ]
    ],
    "routes": [
