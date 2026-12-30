@@ -376,8 +376,9 @@ class R3ptar(Mechanism):
 
     @command
     def strike(self):
-        self.motor("D", seconds=0.5, speed=20)
-        self.motor("D", seconds=0.5, speed=-20)
+        # Begin with the empty holes of the transport lock aligned.
+        self.motor("D", degrees=5, speed=15)
+        self.motor("D", degrees=5, speed=-15)
 
 
 class Spik3r(Mechanism):

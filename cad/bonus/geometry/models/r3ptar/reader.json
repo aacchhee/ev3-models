@@ -1,0 +1,4507 @@
+{
+ "name": "R3PTAR",
+ "designer": "LEGO",
+ "kit": 31313,
+ "source": "https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_R3PTAR.pdf",
+ "cables": {
+  "25 cm": 1,
+  "35 cm": 2,
+  "50 cm": 1
+ },
+ "ports": {
+  "B": [
+   "large drive motor",
+   "stor drivmotor",
+   "большой ходовой мотор",
+   "großer Antriebsmotor"
+  ],
+  "A": [
+   "medium steering motor",
+   "mellomstor styremotor",
+   "средний мотор рулевого узла",
+   "mittlerer Lenkmotor"
+  ],
+  "D": [
+   "large neck motor",
+   "stor halsmotor",
+   "большой мотор шеи",
+   "großer Halsmotor"
+  ],
+  "4": [
+   "infrared sensor",
+   "infrarød sensor",
+   "инфракрасный датчик",
+   "Infrarotsensor"
+  ]
+ },
+ "steps": [
+  {
+   "text": [
+    "Slide both axles in from the inside until the ends are flush.",
+    "Skyv begge akslene inn fra innsiden til endene er i flukt.",
+    "Изнутри вставь обе оси заподлицо с балкой.",
+    "Schiebe beide Achsen von innen bündig in den Balken."
+   ],
+   "parts": {
+    "32271-0": 1,
+    "4519-71": 2
+   },
+   "pages": [
+    4,
+    4
+   ],
+   "pictures": [
+    "steps/r3ptar-01.png",
+    "steps/r3ptar-01a.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the grey block into holes 2 and 4 from the straight end.",
+    "Trykk den grå klossen i hull 2 og 4 fra den rette enden.",
+    "Вставь серый блок в отверстия 2 и 4 от прямого конца.",
+    "Drücke den grauen Block in Loch 2 und 4 vom geraden Ende aus."
+   ],
+   "parts": {
+    "48989-71": 1
+   },
+   "pages": [
+    5,
+    5
+   ],
+   "pictures": [
+    "steps/r3ptar-02.png"
+   ]
+  },
+  {
+   "text": [
+    "Push the round end in from above.",
+    "Skyv den runde enden inn ovenfra.",
+    "Вставь круглый конец сверху.",
+    "Drücke das runde Ende von oben hinein."
+   ],
+   "parts": {
+    "43093-1": 1
+   },
+   "pages": [
+    5,
+    5
+   ],
+   "pictures": [
+    "steps/r3ptar-03.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit the grey socket onto the axle at the bend.",
+    "Tre den grå holderen på akselen ved knekken.",
+    "Надень серый держатель на ось у изгиба.",
+    "Schiebe die graue Aufnahme auf die Achse am Knick."
+   ],
+   "parts": {
+    "32039-71": 1
+   },
+   "pages": [
+    5,
+    5
+   ],
+   "pictures": [
+    "steps/r3ptar-04.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit the red block onto the other axle.",
+    "Tre den røde klossen på den andre akselen.",
+    "Надень красный блок на другую ось.",
+    "Schiebe den roten Block auf die andere Achse."
+   ],
+   "parts": {
+    "41678-4": 1
+   },
+   "pages": [
+    6,
+    6
+   ],
+   "pictures": [
+    "steps/r3ptar-05.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the other bent beam on from the side.",
+    "Trykk på den andre knekkbjelken fra siden.",
+    "Прижми вторую изогнутую балку сбоку.",
+    "Drücke den zweiten Winkelbalken seitlich an."
+   ],
+   "parts": {
+    "32271-0": 1
+   },
+   "pages": [
+    6,
+    6
+   ],
+   "pictures": [
+    "steps/r3ptar-06.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the white tooth onto the blue pin from above.",
+    "Trykk den hvite tannen på den blå akselenden ovenfra.",
+    "Сверху надень белый зуб на синий конец оси.",
+    "Drücke den weißen Zahn von oben auf das blaue Achsende."
+   ],
+   "parts": {
+    "41669-15": 1
+   },
+   "pages": [
+    7,
+    7
+   ],
+   "pictures": [
+    "steps/r3ptar-07.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide the blade into the grey socket.",
+    "Skyv bladet inn i den grå holderen.",
+    "Вставь лезвие в серый держатель.",
+    "Stecke die Klinge in die graue Aufnahme."
+   ],
+   "parts": {
+    "98568p02-4": 1
+   },
+   "pages": [
+    7,
+    7
+   ],
+   "pictures": [
+    "steps/r3ptar-08.png"
+   ]
+  },
+  {
+   "text": [
+    "Start a new section. Push both blue pins in from inside, short end first.",
+    "Begynn på en ny del. Skyv begge de blå pinnene inn fra innsiden med kort ende først.",
+    "Начни новую секцию. Вставь оба синих штифта изнутри коротким концом вперёд.",
+    "Beginne einen neuen Abschnitt. Drücke beide blauen Stifte von innen mit dem kurzen Ende zuerst hinein."
+   ],
+   "parts": {
+    "32271-0": 1,
+    "6558-1": 2
+   },
+   "pages": [
+    8,
+    8
+   ],
+   "pictures": [
+    "steps/r3ptar-09.png"
+   ]
+  },
+  {
+   "text": [
+    "Push the axle in flush from inside. Fit the grey block beside it.",
+    "Skyv akselen helt inn fra innsiden. Sett den grå klossen ved siden av.",
+    "Изнутри вставь ось заподлицо. Рядом поставь серый блок.",
+    "Schiebe die Achse von innen bündig ein. Setze den grauen Block daneben."
+   ],
+   "parts": {
+    "4519-71": 1,
+    "48989-71": 1
+   },
+   "pages": [
+    8,
+    8
+   ],
+   "pictures": [
+    "steps/r3ptar-10.png",
+    "steps/r3ptar-10a.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide holes 2 and 3 of the middle beam over the pins.",
+    "Tre hull 2 og 3 i midtbjelken over pinnene.",
+    "Надень среднюю балку на штифты отверстиями 2 и 3.",
+    "Schiebe Loch 2 und 3 des mittleren Balkens über die Stifte."
+   ],
+   "parts": {
+    "32271-0": 1
+   },
+   "pages": [
+    9,
+    9
+   ],
+   "pictures": [
+    "steps/r3ptar-11.png"
+   ]
+  },
+  {
+   "text": [
+    "Push the round end in from above.",
+    "Skyv den runde enden inn ovenfra.",
+    "Вставь круглый конец сверху.",
+    "Drücke das runde Ende von oben hinein."
+   ],
+   "parts": {
+    "43093-1": 1
+   },
+   "pages": [
+    9,
+    9
+   ],
+   "pictures": [
+    "steps/r3ptar-12.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the white tooth onto the blue pin from above.",
+    "Trykk den hvite tannen på den blå akselenden ovenfra.",
+    "Сверху надень белый зуб на синий конец оси.",
+    "Drücke den weißen Zahn von oben auf das blaue Achsende."
+   ],
+   "parts": {
+    "41669-15": 1
+   },
+   "pages": [
+    9,
+    9
+   ],
+   "pictures": [
+    "steps/r3ptar-13.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit the red block onto the other axle.",
+    "Tre den røde klossen på den andre akselen.",
+    "Надень красный блок на другую ось.",
+    "Schiebe den roten Block auf die andere Achse."
+   ],
+   "parts": {
+    "41678-4": 1
+   },
+   "pages": [
+    10,
+    10
+   ],
+   "pictures": [
+    "steps/r3ptar-14.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the other bent beam on from the side.",
+    "Trykk på den andre knekkbjelken fra siden.",
+    "Прижми вторую изогнутую балку сбоку.",
+    "Drücke den zweiten Winkelbalken seitlich an."
+   ],
+   "parts": {
+    "32271-0": 1
+   },
+   "pages": [
+    10,
+    10
+   ],
+   "pictures": [
+    "steps/r3ptar-15.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide the grey hinge over the end. Push in both red axles from the side.",
+    "Skyv det grå leddet over enden. Skyv inn begge røde aksler fra siden.",
+    "Надень серый шарнир на конец. Вставь обе красные оси сбоку.",
+    "Schiebe das graue Gelenk über das Ende. Drücke beide roten Achsen von der Seite hinein."
+   ],
+   "parts": {
+    "92907-71": 1,
+    "32062-4": 2
+   },
+   "pages": [
+    11,
+    11
+   ],
+   "pictures": [
+    "steps/r3ptar-16.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide the red fork over the grey hinge.",
+    "Skyv den røde gaffelen over det grå leddet.",
+    "Надвинь красную вилку на серый шарнир.",
+    "Schiebe die rote Gabel über das graue Gelenk."
+   ],
+   "parts": {},
+   "pages": [
+    11,
+    11
+   ],
+   "pictures": [
+    "steps/r3ptar-17.png"
+   ]
+  },
+  {
+   "text": [
+    "Push the short red axle in from above.",
+    "Skyv den korte røde akselen inn ovenfra.",
+    "Вставь короткую красную ось сверху.",
+    "Schiebe die kurze rote Achse von oben hinein."
+   ],
+   "parts": {
+    "32062-4": 1
+   },
+   "pages": [
+    11,
+    11
+   ],
+   "pictures": [
+    "steps/r3ptar-18.png"
+   ]
+  },
+  {
+   "text": [
+    "Push the axle into the cross hole from inside until flush.",
+    "Skyv akselen inn i krysshullet fra innsiden til enden er i flukt.",
+    "Изнутри вставь ось в крестообразное отверстие заподлицо.",
+    "Schiebe die Achse von innen bündig ins Kreuzloch."
+   ],
+   "parts": {
+    "32140-0": 1,
+    "4519-71": 1
+   },
+   "pages": [
+    12,
+    12
+   ],
+   "pictures": [
+    "steps/r3ptar-19.png",
+    "steps/r3ptar-19a.png"
+   ]
+  },
+  {
+   "text": [
+    "Push all three pins in from inside, short end first.",
+    "Skyv alle tre pinnene inn fra innsiden med kort ende først.",
+    "Вставь все три штифта изнутри коротким концом вперёд.",
+    "Drücke alle drei Stifte von innen mit dem kurzen Ende zuerst hinein."
+   ],
+   "parts": {
+    "6558-1": 3
+   },
+   "pages": [
+    12,
+    12
+   ],
+   "pictures": [
+    "steps/r3ptar-20.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit the red blocks with their cross holes above one another.",
+    "Sett på de røde klossene med krysshullene over hverandre.",
+    "Поставь красные блоки крестовыми отверстиями друг над другом.",
+    "Setze die roten Blöcke mit den Kreuzlöchern übereinander auf."
+   ],
+   "parts": {
+    "42003-4": 2
+   },
+   "pages": [
+    13,
+    13
+   ],
+   "pictures": [
+    "steps/r3ptar-21.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit the 13-hole beam onto the top pin beside the red block.\nThe beam still swings until step 25.",
+    "Sett bjelken med 13 hull på øverste pinne ved den røde klossen.\nBjelken kan vippes fram til trinn 25.",
+    "Надень балку с 13 отверстиями на верхний штифт рядом с красным блоком.\nБалка ещё качается до шага 25.",
+    "Setze den 13er-Balken auf den oberen Stift neben dem roten Block.\nDer Balken schwenkt noch bis Schritt 25."
+   ],
+   "parts": {
+    "41239-0": 1
+   },
+   "pages": [
+    13,
+    13
+   ],
+   "pictures": [
+    "steps/r3ptar-22.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide hole 2 of the 15-hole beam over the axle.\nThe beam still swings until step 25.",
+    "Tre hull 2 i bjelken med 15 hull over akselen.\nBjelken kan vippes fram til trinn 25.",
+    "Надень балку с 15 отверстиями на ось через отверстие 2.\nБалка ещё качается до шага 25.",
+    "Schiebe Loch 2 des 15er-Balkens über die Achse.\nDer Balken schwenkt noch bis Schritt 25."
+   ],
+   "parts": {
+    "32278-0": 1
+   },
+   "pages": [
+    14,
+    14
+   ],
+   "pictures": [
+    "steps/r3ptar-23.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the other L beam over all four ends.",
+    "Trykk den andre L-bjelken over alle fire endene.",
+    "Надень вторую Г-образную балку на все четыре конца.",
+    "Drücke den zweiten L-Balken auf alle vier Enden."
+   ],
+   "parts": {
+    "32140-0": 1
+   },
+   "pages": [
+    14,
+    14
+   ],
+   "pictures": [
+    "steps/r3ptar-24.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide the grey hinge over the end. Push in both red axles from the side.",
+    "Skyv det grå leddet over enden. Skyv inn begge røde aksler fra siden.",
+    "Надень серый шарнир на конец. Вставь обе красные оси сбоку.",
+    "Schiebe das graue Gelenk über das Ende. Drücke beide roten Achsen von der Seite hinein."
+   ],
+   "parts": {
+    "92907-71": 1,
+    "32062-4": 2
+   },
+   "pages": [
+    15,
+    15
+   ],
+   "pictures": [
+    "steps/r3ptar-25.png"
+   ]
+  },
+  {
+   "text": [
+    "Push the blue pins through the outer holes of panel 3, short end first.",
+    "Skyv de blå pinnene gjennom de ytterste hullene i panel 3 med kort ende først.",
+    "Вставь синие штифты в крайние отверстия панели 3 коротким концом вперёд.",
+    "Schiebe die blauen Stifte mit dem kurzen Ende zuerst in die äußeren Löcher von Verkleidung 3."
+   ],
+   "parts": {
+    "64683-15": 1,
+    "6558-1": 2
+   },
+   "pages": [
+    15,
+    15
+   ],
+   "pictures": [
+    "steps/r3ptar-26.png"
+   ]
+  },
+  {
+   "text": [
+    "Push both pins into the 13-hole beam.",
+    "Skyv begge pinnene inn i bjelken med 13 hull.",
+    "Вставь оба штифта в балку с 13 отверстиями.",
+    "Drücke beide Stifte in den 13er-Balken."
+   ],
+   "parts": {},
+   "pages": [
+    15,
+    15
+   ],
+   "pictures": [
+    "steps/r3ptar-27.png"
+   ]
+  },
+  {
+   "text": [
+    "Press panel 4 onto the two blue pins from the other side.",
+    "Trykk panel 4 på de to blå pinnene fra den andre siden.",
+    "С другой стороны надень панель 4 на оба синих штифта.",
+    "Drücke Verkleidung 4 von der anderen Seite auf beide blauen Stifte."
+   ],
+   "parts": {
+    "64391-15": 1
+   },
+   "pages": [
+    16,
+    16
+   ],
+   "pictures": [
+    "steps/r3ptar-28.png",
+    "steps/r3ptar-28a.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide the grey hinge between the red tabs.",
+    "Skyv det grå leddet mellom de røde flikene.",
+    "Вставь серый шарнир между красными выступами.",
+    "Schiebe das graue Gelenk zwischen die roten Laschen."
+   ],
+   "parts": {},
+   "pages": [
+    17,
+    17
+   ],
+   "pictures": [
+    "steps/r3ptar-29.png"
+   ]
+  },
+  {
+   "text": [
+    "Push the short red axle in from above.",
+    "Skyv den korte røde akselen inn ovenfra.",
+    "Вставь короткую красную ось сверху.",
+    "Schiebe die kurze rote Achse von oben hinein."
+   ],
+   "parts": {
+    "32062-4": 1
+   },
+   "pages": [
+    17,
+    17
+   ],
+   "pictures": [
+    "steps/r3ptar-30.png"
+   ]
+  },
+  {
+   "text": [
+    "Start at the cross hole on the long arm. Leave one hole between the two black pins.",
+    "Begynn ved krysshullet på den lange armen. La det stå ett hull mellom de svarte pinnene.",
+    "Начни от крестообразного отверстия на длинной стороне. Оставь одно отверстие между чёрными штифтами.",
+    "Beginne am Kreuzloch des langen Arms. Lass ein Loch zwischen den schwarzen Stiften frei."
+   ],
+   "parts": {
+    "32009-0": 1,
+    "2780-0": 2
+   },
+   "pages": [
+    18,
+    18
+   ],
+   "pictures": [
+    "steps/r3ptar-31.png"
+   ]
+  },
+  {
+   "text": [
+    "Turn the beam over. Put the cross end of the blue pin into the cross hole and the black pin between the other two.",
+    "Snu bjelken. Sett den blå akselenden i krysshullet og den svarte pinnen mellom de to andre.",
+    "Переверни балку. Вставь синюю ось в крестообразное отверстие, а чёрный штифт между двумя другими.",
+    "Drehe den Balken um. Stecke das blaue Achsende ins Kreuzloch und den schwarzen Stift zwischen die beiden anderen."
+   ],
+   "parts": {
+    "43093-1": 1,
+    "2780-0": 1
+   },
+   "pages": [
+    18,
+    18
+   ],
+   "pictures": [
+    "steps/r3ptar-32.png"
+   ]
+  },
+  {
+   "text": [
+    "Press a red axle into each end. Leave the round hole open.",
+    "Trykk en rød aksel inn i hver ende. La det runde hullet stå åpent.",
+    "Вставь по красной оси с каждого конца. Оставь круглое отверстие открытым.",
+    "Drücke von jeder Seite eine rote Achse hinein. Lass das runde Loch frei."
+   ],
+   "parts": {
+    "32034-4": 1,
+    "32062-4": 2
+   },
+   "pages": [
+    19,
+    19
+   ],
+   "pictures": [
+    "steps/r3ptar-33.png",
+    "steps/r3ptar-33a.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit the cross ends of the blue pins into the other connector.",
+    "Sett de blå akselendene inn i den andre koblingen.",
+    "Вставь синие концы осей во вторую муфту.",
+    "Stecke die blauen Achsenden in den zweiten Verbinder."
+   ],
+   "parts": {
+    "32034-4": 1,
+    "43093-1": 2
+   },
+   "pages": [
+    19,
+    19
+   ],
+   "pictures": [
+    "steps/r3ptar-34.png",
+    "steps/r3ptar-34a.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit both connectors from inside. The red axles go above the blue pins.",
+    "Sett inn begge koblingene fra innsiden. De røde akslene skal over de blå pinnene.",
+    "Установи обе муфты изнутри. Красные оси должны быть над синими штифтами.",
+    "Setze beide Verbinder von innen ein. Die roten Achsen gehören über die blauen Stifte."
+   ],
+   "parts": {},
+   "pages": [
+    19,
+    19
+   ],
+   "pictures": [
+    "steps/r3ptar-35.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the first and third holes of the 9-hole beam onto the pins.",
+    "Trykk hull 1 og 3 i bjelken med 9 hull på pinnene.",
+    "Надень балку с 9 отверстиями на штифты через первое и третье отверстия.",
+    "Drücke den 9er-Balken mit Loch 1 und 3 auf die Stifte."
+   ],
+   "parts": {
+    "40490-0": 1
+   },
+   "pages": [
+    19,
+    19
+   ],
+   "pictures": [
+    "steps/r3ptar-36.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide the yellow half bush onto the 7L axle. Leave one hole length sticking out.",
+    "Tre den gule halvbøssingen på 7L-akselen. La én hullbredde stikke ut.",
+    "Надень жёлтую полувтулку на ось 7L. Оставь снаружи конец длиной в одно отверстие.",
+    "Schiebe die gelbe Halbbuchse auf die 7L-Achse. Lass eine Lochbreite überstehen."
+   ],
+   "parts": {
+    "44294-71": 1,
+    "32123b-14": 1
+   },
+   "pages": [
+    20,
+    20
+   ],
+   "pictures": [
+    "steps/r3ptar-37.png",
+    "steps/r3ptar-37a.png"
+   ]
+  },
+  {
+   "text": [
+    "Stretch a tyre round the rim. Slide the wheel to the yellow bush from the long end.",
+    "Tre dekket rundt felgen. Skyv hjulet fra den lange enden til den gule bøssingen.",
+    "Натяни шину на диск. С длинного конца подвинь колесо до жёлтой втулки.",
+    "Zieh den Reifen auf die Felge. Schiebe das Rad vom langen Ende bis zur gelben Buchse."
+   ],
+   "parts": {
+    "4185a-71": 1,
+    "2815-256": 1
+   },
+   "pages": [
+    20,
+    20
+   ],
+   "pictures": [
+    "steps/r3ptar-38.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide the long end through the red hub of a large motor.",
+    "Skyv den lange enden gjennom det røde navet på en stor motor.",
+    "Продень длинный конец через красную ступицу большого мотора.",
+    "Schiebe das lange Ende durch die rote Nabe eines großen Motors."
+   ],
+   "parts": {
+    "95658-15": 1
+   },
+   "pages": [
+    21,
+    21
+   ],
+   "pictures": [
+    "steps/r3ptar-39.png",
+    "steps/r3ptar-39a.png"
+   ]
+  },
+  {
+   "text": [
+    "Add the other wheel with its tyre. Slide the yellow half bush on last.",
+    "Sett på det andre hjulet med dekk. Tre på den gule halvbøssingen til slutt.",
+    "Надень второе колесо с шиной. Последней поставь жёлтую полувтулку.",
+    "Stecke das zweite Rad mit Reifen auf. Schiebe zuletzt die gelbe Halbbuchse auf."
+   ],
+   "parts": {
+    "4185a-71": 1,
+    "2815-256": 1,
+    "32123b-14": 1
+   },
+   "pages": [
+    21,
+    21
+   ],
+   "pictures": [
+    "steps/r3ptar-40.png"
+   ]
+  },
+  {
+   "text": [
+    "Plug the 25 cm cable into the large motor. The blue line shows the route to B. Leave that plug free.",
+    "Sett kabelen på 25 cm i den store motoren. Den blå linjen viser veien til B. La den pluggen være løs.",
+    "Вставь кабель 25 см в большой мотор. Синяя линия показывает путь к B. Оставь этот штекер свободным.",
+    "Stecke das 25-cm-Kabel in den großen Motor. Die blaue Linie zeigt den Weg zu B. Lass diesen Stecker frei."
+   ],
+   "parts": {},
+   "pages": [
+    22,
+    22
+   ],
+   "cables": {
+    "25 cm": 1
+   },
+   "pictures": [
+    "steps/r3ptar-41.png",
+    "steps/r3ptar-41a.png"
+   ]
+  },
+  {
+   "text": [
+    "Guide the axle into the last hole of the 9-hole beam. Press both black pins into the motor.",
+    "Før akselen inn i siste hull i bjelken med 9 hull. Trykk begge svarte pinner inn i motoren.",
+    "Заведи ось в крайнее отверстие балки с 9 отверстиями. Вставь оба чёрных штифта в мотор.",
+    "Führe die Achse ins letzte Loch des 9er-Balkens. Drücke beide schwarzen Stifte in den Motor."
+   ],
+   "parts": {},
+   "pages": [
+    22,
+    22
+   ],
+   "pictures": [
+    "steps/r3ptar-42.png",
+    "steps/r3ptar-42a.png"
+   ]
+  },
+  {
+   "text": [
+    "Start at the cross hole on the long arm. Leave one hole between the two black pins.",
+    "Begynn ved krysshullet på den lange armen. La det stå ett hull mellom de svarte pinnene.",
+    "Начни от крестообразного отверстия на длинной стороне. Оставь одно отверстие между чёрными штифтами.",
+    "Beginne am Kreuzloch des langen Arms. Lass ein Loch zwischen den schwarzen Stiften frei."
+   ],
+   "parts": {
+    "32009-0": 1,
+    "2780-0": 2
+   },
+   "pages": [
+    23,
+    23
+   ],
+   "pictures": [
+    "steps/r3ptar-43.png"
+   ]
+  },
+  {
+   "text": [
+    "Turn the beam over. Put the cross end of the blue pin into the cross hole and the black pin between the other two.",
+    "Snu bjelken. Sett den blå akselenden i krysshullet og den svarte pinnen mellom de to andre.",
+    "Переверни балку. Вставь синюю ось в крестообразное отверстие, а чёрный штифт между двумя другими.",
+    "Drehe den Balken um. Stecke das blaue Achsende ins Kreuzloch und den schwarzen Stift zwischen die beiden anderen."
+   ],
+   "parts": {
+    "43093-1": 1,
+    "2780-0": 1
+   },
+   "pages": [
+    23,
+    23
+   ],
+   "pictures": [
+    "steps/r3ptar-44.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the first and third holes of the 9-hole beam onto the pins.",
+    "Trykk hull 1 og 3 i bjelken med 9 hull på pinnene.",
+    "Надень балку с 9 отверстиями на штифты через первое и третье отверстия.",
+    "Drücke den 9er-Balken mit Loch 1 und 3 auf die Stifte."
+   ],
+   "parts": {
+    "40490-0": 1
+   },
+   "pages": [
+    23,
+    23
+   ],
+   "pictures": [
+    "steps/r3ptar-45.png"
+   ]
+  },
+  {
+   "text": [
+    "Line up the grey and red axles and all three pins. Press the sides together.",
+    "Rett inn den grå og den røde akslingen og alle tre pinnene. Trykk sidene sammen.",
+    "Совмести серую и красную оси и все три штифта с отверстиями. Сожми боковины.",
+    "Richte die graue und die rote Achse sowie alle drei Stifte aus. Drücke die Seiten zusammen."
+   ],
+   "parts": {},
+   "pages": [
+    23,
+    23
+   ],
+   "pictures": [
+    "steps/r3ptar-46.png",
+    "steps/r3ptar-46a.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide the 3L axle through the cross hole on the short arm until flush.",
+    "Skyv 3L-akselen inn i krysshullet på den korte armen til enden er i flukt.",
+    "Вставь ось 3L заподлицо в крестообразное отверстие на короткой стороне.",
+    "Schiebe die 3L-Achse bündig ins Kreuzloch des kurzen Arms."
+   ],
+   "parts": {
+    "32009-0": 1,
+    "4519-71": 1
+   },
+   "pages": [
+    24,
+    24
+   ],
+   "pictures": [
+    "steps/r3ptar-47.png",
+    "steps/r3ptar-47a.png"
+   ]
+  },
+  {
+   "text": [
+    "Push five blue pins in from inside, short end first. Leave the last hole empty.",
+    "Skyv fem blå pinner inn fra innsiden med kort ende først. La siste hull stå tomt.",
+    "Изнутри вставь пять синих штифтов коротким концом вперёд. Оставь последнее отверстие свободным.",
+    "Drücke fünf blaue Stifte von innen mit dem kurzen Ende zuerst hinein. Lass das letzte Loch frei."
+   ],
+   "parts": {
+    "6558-1": 5
+   },
+   "pages": [
+    24,
+    24
+   ],
+   "pictures": [
+    "steps/r3ptar-48.png"
+   ]
+  },
+  {
+   "text": [
+    "Put the red block on the 3L axle. Its cross hole must face up.",
+    "Tre den røde klossen på 3L-akselen. Krysshullet skal vende opp.",
+    "Надень красный блок на ось 3L. Крестообразное отверстие направь вверх.",
+    "Stecke den roten Block auf die 3L-Achse. Das Kreuzloch zeigt nach oben."
+   ],
+   "parts": {
+    "42003-4": 1
+   },
+   "pages": [
+    24,
+    24
+   ],
+   "pictures": [
+    "steps/r3ptar-49.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the two rear pins into the upper motor bracket.",
+    "Trykk de to bakre pinnene inn i det øvre motorfestet.",
+    "Вставь два задних штифта в верхнее крепление мотора.",
+    "Drücke die beiden hinteren Stifte in die obere Motorhalterung."
+   ],
+   "parts": {},
+   "pages": [
+    24,
+    24
+   ],
+   "pictures": [
+    "steps/r3ptar-50.png"
+   ]
+  },
+  {
+   "text": [
+    "Centre the 3L axle in the middle round hole.",
+    "Sentrer 3L-akselen i det midterste runde hullet.",
+    "Поставь ось 3L по центру среднего круглого отверстия.",
+    "Richte die 3L-Achse mittig im mittleren runden Loch aus."
+   ],
+   "parts": {
+    "42003-4": 1,
+    "4519-71": 1
+   },
+   "pages": [
+    25,
+    25
+   ],
+   "pictures": [
+    "steps/r3ptar-51.png",
+    "steps/r3ptar-51a.png"
+   ]
+  },
+  {
+   "text": [
+    "Press a red bush onto each end.",
+    "Trykk en rød bøssing på hver ende.",
+    "Надень по красной втулке с каждого конца.",
+    "Drücke je eine rote Buchse auf die Enden."
+   ],
+   "parts": {
+    "3713-4": 2
+   },
+   "pages": [
+    25,
+    25
+   ],
+   "pictures": [
+    "steps/r3ptar-52.png",
+    "steps/r3ptar-52a.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the red block onto the blue pin above the short axle.",
+    "Trykk den røde klossen på den blå pinnen over den korte akselen.",
+    "Надень красный блок на синий штифт над короткой осью.",
+    "Drücke den roten Block auf den blauen Stift über der kurzen Achse."
+   ],
+   "parts": {},
+   "pages": [
+    25,
+    25
+   ],
+   "pictures": [
+    "steps/r3ptar-53.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the 5L axle into the red socket until it stops.",
+    "Skyv 5L-akselen inn i den røde holderen til den stopper.",
+    "Вставь ось 5L в красный держатель до упора.",
+    "Schiebe die 5L-Achse bis zum Anschlag in die rote Aufnahme."
+   ],
+   "parts": {
+    "32013-4": 1,
+    "32073-71": 1
+   },
+   "pages": [
+    26,
+    26
+   ],
+   "pictures": [
+    "steps/r3ptar-54.png",
+    "steps/r3ptar-54a.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide the short beam onto the axle. Push the blue pin into its round hole, short end first.",
+    "Tre den korte bjelken på akselen. Skyv den korte enden av den blå pinnen inn i det runde hullet.",
+    "Надень короткую балку на ось. Вставь синий штифт коротким концом в круглое отверстие.",
+    "Schiebe den kurzen Balken auf die Achse. Drücke das kurze Ende des blauen Stifts ins runde Loch."
+   ],
+   "parts": {
+    "60483-0": 1,
+    "6558-1": 1
+   },
+   "pages": [
+    26,
+    26
+   ],
+   "pictures": [
+    "steps/r3ptar-55.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide the 5-hole beam over both ends.",
+    "Skyv bjelken med 5 hull inn på begge ender.",
+    "Надень балку с 5 отверстиями на оба конца.",
+    "Schiebe den 5er-Balken über beide Enden."
+   ],
+   "parts": {
+    "32316-0": 1
+   },
+   "pages": [
+    26,
+    26
+   ],
+   "pictures": [
+    "steps/r3ptar-56.png"
+   ]
+  },
+  {
+   "text": [
+    "Add the second short beam and the red socket.",
+    "Sett på den andre korte bjelken og den røde holderen.",
+    "Поставь вторую короткую балку и красный держатель.",
+    "Setze den zweiten kurzen Balken und die rote Aufnahme auf."
+   ],
+   "parts": {
+    "60483-0": 1,
+    "32013-4": 1
+   },
+   "pages": [
+    26,
+    26
+   ],
+   "pictures": [
+    "steps/r3ptar-57.png"
+   ]
+  },
+  {
+   "text": [
+    "Push a black pin down into each red socket.",
+    "Trykk en svart pinne ned i hver røde holder.",
+    "Вставь сверху по чёрному штифту в каждый красный держатель.",
+    "Drücke je einen schwarzen Stift von oben in die roten Aufnahmen."
+   ],
+   "parts": {
+    "2780-0": 2
+   },
+   "pages": [
+    26,
+    26
+   ],
+   "pictures": [
+    "steps/r3ptar-58.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit the long beam onto the two free blue pins.",
+    "Sett den lange bjelken på de to ledige blå pinnene.",
+    "Надень длинную балку на два свободных синих штифта.",
+    "Setze den langen Balken auf die beiden freien blauen Stifte."
+   ],
+   "parts": {},
+   "pages": [
+    26,
+    26
+   ],
+   "pictures": [
+    "steps/r3ptar-59.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the bent beam onto all the free ends.",
+    "Trykk knekkbjelken på alle de ledige endene.",
+    "Надень изогнутую балку на все свободные концы.",
+    "Drücke den Winkelbalken auf alle freien Enden."
+   ],
+   "parts": {
+    "32009-0": 1
+   },
+   "pages": [
+    27,
+    27
+   ],
+   "pictures": [
+    "steps/r3ptar-60.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide each red tail block just below its matching drive bracket.\nLine up all four holes for the axle.",
+    "Skyv hver røde halekloss rett under det tilhørende festet på drivenheten.\nRett inn alle fire hullene for akslingen.",
+    "Подведи каждый красный блок хвоста под соответствующее крепление привода.\nСовмести все четыре отверстия для оси.",
+    "Schiebe jeden roten Schwanzverbinder direkt unter den zugehörigen Antriebshalter.\nRichte alle vier Löcher für die Achse aus."
+   ],
+   "parts": {},
+   "pages": [
+    28,
+    28
+   ],
+   "pictures": [
+    "steps/r3ptar-61.png",
+    "steps/r3ptar-61a.png"
+   ]
+  },
+  {
+   "text": [
+    "Push the dark grey axle down through all four openings. The tail should swing sideways.",
+    "Skyv den mørkegrå akselen ned gjennom alle fire åpninger. Halen skal kunne svinge til sidene.",
+    "Вставь тёмно-серую ось сверху через все четыре отверстия. Хвост должен качаться из стороны в сторону.",
+    "Schiebe die dunkelgraue Achse von oben durch alle vier Öffnungen. Der Schwanz soll seitlich schwenken."
+   ],
+   "parts": {
+    "87083-72": 1
+   },
+   "pages": [
+    28,
+    28
+   ],
+   "pictures": [
+    "steps/r3ptar-62.png",
+    "steps/r3ptar-62a.png"
+   ]
+  },
+  {
+   "text": [
+    "Put a black pin in each end hole of the red 11-hole beam.\nThese two rails move the steering two holes forward so the charger fits. The EV3 stays in place.",
+    "Sett en svart pinne i hvert endehull i den røde bjelken med 11 hull.\nDisse to bjelkene flytter styringen to hull fram for å gi plass til laderen. EV3-klossen står på samme sted.",
+    "Вставь по чёрному штифту в крайние отверстия красной балки с 11 отверстиями.\nЭти две балки сдвигают рулевой узел на два отверстия вперёд, чтобы можно было подключить зарядку. Блок EV3 остаётся на месте.",
+    "Stecke je einen schwarzen Stift in die Endlöcher des roten 11er-Balkens.\nDie beiden Balken rücken die Lenkung zwei Löcher vor, damit der Ladestecker passt. Der EV3 bleibt an seinem Platz."
+   ],
+   "parts": {
+    "32525-4": 1,
+    "2780-0": 2
+   },
+   "pages": [
+    29,
+    29
+   ],
+   "pictures": [
+    "steps/r3ptar-63.png"
+   ]
+  },
+  {
+   "text": [
+    "Push the two 3L axles into holes 3 and 7. Count from the rear.",
+    "Sett to 3L-aksler i hull 3 og 7. Tell bakfra.",
+    "Вставь две оси 3L в отверстия 3 и 7. Считай сзади.",
+    "Schiebe zwei 3L-Achsen in Loch 3 und 7. Zähle von hinten."
+   ],
+   "parts": {
+    "4519-71": 2
+   },
+   "pages": [
+    29,
+    29
+   ],
+   "pictures": [
+    "steps/r3ptar-64.png",
+    "steps/r3ptar-64a.png"
+   ]
+  },
+  {
+   "text": [
+    "Point the bends inwards. Slide each end hole over an axle and press down on the pins.",
+    "Vend knekkene innover. Tre hvert endehull over en aksel og trykk ned på pinnene.",
+    "Поверни изгибы внутрь. Надень крайние отверстия на оси и прижми балки к штифтам.",
+    "Die Knicke zeigen nach innen. Schiebe jedes Endloch über eine Achse und drücke die Balken auf die Stifte."
+   ],
+   "parts": {
+    "32009-0": 2
+   },
+   "pages": [
+    29,
+    29
+   ],
+   "pictures": [
+    "steps/r3ptar-65.png"
+   ]
+  },
+  {
+   "text": [
+    "Lock the two axles with red bushes. The bushes replace the upper red connector.",
+    "Lås begge akslene med røde bøssinger. Bøssingene erstatter den øvre røde koblingen.",
+    "Закрепи оси красными втулками. Они заменяют верхнюю красную муфту.",
+    "Sichere die Achsen mit roten Buchsen. Sie ersetzen den oberen roten Verbinder."
+   ],
+   "parts": {
+    "3713-4": 2
+   },
+   "pages": [
+    30,
+    30
+   ],
+   "pictures": [
+    "steps/r3ptar-66.png"
+   ]
+  },
+  {
+   "text": [
+    "Leave three holes between the rear bush and the first pair of pins. Leave one hole by the front bush.",
+    "La det være tre hull mellom bakre bøssing og første pinnepar. La ett hull stå fritt ved fremre bøssing.",
+    "Оставь три отверстия между задней втулкой и первой парой штифтов. У передней втулки оставь одно отверстие.",
+    "Lass zwischen der hinteren Buchse und dem ersten Stiftpaar drei Löcher frei. An der vorderen Buchse bleibt ein Loch frei."
+   ],
+   "parts": {
+    "2780-0": 4
+   },
+   "pages": [
+    30,
+    30
+   ],
+   "pictures": [
+    "steps/r3ptar-67.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the red connectors onto the pins. Both cross holes face the middle of the rail.",
+    "Trykk de røde koblingene på pinnene. Begge krysshull skal vende mot midten av bjelken.",
+    "Надень красные муфты на штифты. Оба крестообразных отверстия направь к середине балки.",
+    "Drücke die roten Verbinder auf die Stifte. Beide Kreuzlöcher zeigen zur Mitte des Balkens."
+   ],
+   "parts": {
+    "42003-4": 2
+   },
+   "pages": [
+    30,
+    30
+   ],
+   "pictures": [
+    "steps/r3ptar-68.png"
+   ]
+  },
+  {
+   "text": [
+    "Push the blue pins in from inside, cross ends first.",
+    "Trykk de blå pinnene inn fra innsiden med kryssendene først.",
+    "Вставь синие штифты изнутри крестообразными концами вперёд.",
+    "Drücke die blauen Stifte von innen mit den Kreuzenden zuerst hinein."
+   ],
+   "parts": {
+    "43093-1": 2
+   },
+   "pages": [
+    31,
+    31
+   ],
+   "pictures": [
+    "steps/r3ptar-69.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide the small bevel gear onto the 3L axle. Leave half a hole length beyond the teeth.",
+    "Tre det lille koniske tannhjulet på 3L-akselen. La en halv hullbredde stikke ut forbi tennene.",
+    "Надень малую коническую шестерню на ось 3L. За зубьями оставь половину деления.",
+    "Schiebe das kleine Kegelrad auf die 3L-Achse. Lass eine halbe Lochbreite über die Zähne hinausragen."
+   ],
+   "parts": {
+    "4519-71": 1,
+    "6589-19": 1
+   },
+   "pages": [
+    31,
+    31
+   ],
+   "pictures": [
+    "steps/r3ptar-70.png",
+    "steps/r3ptar-70a.png"
+   ]
+  },
+  {
+   "text": [
+    "Pass the axle through the round hole. The teeth point into the fork.",
+    "Før akselen gjennom det runde hullet. Tennene vender inn i gaffelen.",
+    "Продень ось в круглое отверстие. Зубья направь внутрь вилки.",
+    "Führe die Achse durchs runde Loch. Die Zähne zeigen in die Gabel."
+   ],
+   "parts": {
+    "87408-0": 1
+   },
+   "pages": [
+    32,
+    32
+   ],
+   "pictures": [
+    "steps/r3ptar-71.png"
+   ]
+  },
+  {
+   "text": [
+    "Slip the large gear between the fork arms with its teeth up. Hold it against the small gear.",
+    "Skyv det store tannhjulet inn mellom gaffelarmene med tennene opp. Hold det mot det lille hjulet.",
+    "Вставь большую шестерню между плечами вилки зубьями вверх. Придержи её у малой шестерни.",
+    "Schiebe das große Zahnrad mit den Zähnen nach oben in die Gabel. Halte es am kleinen Zahnrad fest."
+   ],
+   "parts": {
+    "32198a-19": 1
+   },
+   "pages": [
+    32,
+    32
+   ],
+   "pictures": [
+    "steps/r3ptar-72.png"
+   ]
+  },
+  {
+   "text": [
+    "Push the blue pin into the round hole, long end first. Centre it.",
+    "Sett den blå pinnen i det runde hullet med den lange enden først. Sentrer den.",
+    "Вставь синий штифт в круглое отверстие длинным концом вперёд. Выровняй по центру.",
+    "Drücke den blauen Stift mit dem langen Ende zuerst ins runde Loch. Richte ihn mittig aus."
+   ],
+   "parts": {
+    "6536-4": 1,
+    "6558-1": 1
+   },
+   "pages": [
+    32,
+    32
+   ],
+   "pictures": [
+    "steps/r3ptar-73.png"
+   ]
+  },
+  {
+   "text": [
+    "Push a grey sleeve onto each end.",
+    "Skyv en grå hylse på hver ende.",
+    "Надень по серой муфте с каждой стороны.",
+    "Schiebe auf jedes Ende eine graue Hülse."
+   ],
+   "parts": {
+    "62462-71": 2
+   },
+   "pages": [
+    32,
+    32
+   ],
+   "pictures": [
+    "steps/r3ptar-74.png",
+    "steps/r3ptar-74a.png"
+   ]
+  },
+  {
+   "text": [
+    "Slip the red block into the gap above the large gear. Keep the holes lined up.",
+    "Skyv den røde klossen inn i åpningen over det store tannhjulet. Hold hullene på linje.",
+    "Вставь красный блок в зазор над большой шестернёй. Совмести отверстия.",
+    "Schiebe den roten Block in den Spalt über dem großen Zahnrad. Richte die Löcher aus."
+   ],
+   "parts": {},
+   "pages": [
+    32,
+    32
+   ],
+   "pictures": [
+    "steps/r3ptar-75.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide the thin beam into the last gap. Align its centre hole with the top hole of the fork.",
+    "Skyv den tynne bjelken inn i den siste åpningen. Rett inn midthullet mot det øverste hullet i gaffelen.",
+    "Вставь тонкую балку в оставшийся зазор. Совмести среднее отверстие с верхним отверстием вилки.",
+    "Schiebe den dünnen Balken in die letzte Lücke. Richte das mittlere Loch am oberen Gabelauge aus."
+   ],
+   "parts": {
+    "6632-71": 1
+   },
+   "pages": [
+    33,
+    33
+   ],
+   "pictures": [
+    "steps/r3ptar-76.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide the black 6L axle through the stack. Leave two holes above the fork.\nPush both blue pins into the fork, cross ends first.",
+    "Skyv den svarte 6L-akslingen gjennom delene. La to hull stikke opp over gaffelen.\nSkyv begge blå pinner inn i gaffelen med kryssendene først.",
+    "Продень чёрную ось 6L через детали. Оставь над вилкой длину в два отверстия.\nВставь оба синих штифта в вилку крестообразными концами вперёд.",
+    "Schiebe die schwarze 6L-Achse durch die Teile. Lass sie zwei Löcher über die Gabel hinausragen.\nDrücke beide blauen Stifte mit den Kreuzenden zuerst in die Gabel."
+   ],
+   "parts": {
+    "3706-0": 1,
+    "43093-1": 2
+   },
+   "pages": [
+    33,
+    33
+   ],
+   "pictures": [
+    "steps/r3ptar-77.png",
+    "steps/r3ptar-77a.png",
+    "steps/r3ptar-77b.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide the bent end under the thin beam from the side. Align their end holes and hold them together.",
+    "Skyv den bøyde enden inn fra siden under den tynne bjelken. Rett inn endehullene og hold delene sammen.",
+    "Заведи изогнутый конец сбоку под тонкую балку. Совмести крайние отверстия и придерживай детали.",
+    "Schiebe das gebogene Ende seitlich unter den dünnen Balken. Richte die Endlöcher aufeinander aus und halte die Teile fest."
+   ],
+   "parts": {},
+   "pages": [
+    33,
+    33
+   ],
+   "pictures": [
+    "steps/r3ptar-78.png"
+   ]
+  },
+  {
+   "text": [
+    "Push the red axle down through both beams. Leave half a hole above the thin beam.",
+    "Skyv den røde akslingen ned gjennom begge bjelkene. La et halvt hull stikke opp over den tynne bjelken.",
+    "Вставь красную ось сверху через обе балки. Оставь над тонкой балкой длину в половину отверстия.",
+    "Schiebe die rote Achse von oben durch beide Balken. Lass sie ein halbes Loch über den dünnen Balken hinausragen."
+   ],
+   "parts": {
+    "32062-4": 1
+   },
+   "pages": [
+    33,
+    33
+   ],
+   "pictures": [
+    "steps/r3ptar-79.png",
+    "steps/r3ptar-79a.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit the EV3 rechargeable battery. For six AA cells, follow the + and − marks and close the grey lid instead.",
+    "Sett inn det oppladbare EV3-batteriet. Bruker du seks AA-batterier, følg merkene + og − og sett på det grå lokket.",
+    "Установи аккумулятор EV3. Если используешь шесть батареек AA, соблюдай знаки + и − и закрой серую крышку.",
+    "Setze den EV3-Akku ein. Bei sechs AA-Batterien beachte die Markierungen + und − und setze den grauen Deckel auf."
+   ],
+   "parts": {
+    "95646-15": 1
+   },
+   "pages": [
+    34,
+    34
+   ],
+   "pictures": [
+    "steps/r3ptar-80.png",
+    "steps/r3ptar-80a.png"
+   ]
+  },
+  {
+   "text": [
+    "Point ports 1 to 4 towards the gears. Press both pins into the bottom side holes.",
+    "Vend portene 1 til 4 mot tannhjulene. Trykk begge pinnene inn i de nederste sidehullene.",
+    "Направь порты 1–4 к шестерням. Вставь оба штифта в нижние боковые отверстия.",
+    "Richte die Anschlüsse 1 bis 4 zu den Zahnrädern aus. Drücke die Stifte in die unteren Seitenlöcher."
+   ],
+   "parts": {},
+   "pages": [
+    34,
+    34
+   ],
+   "pictures": [
+    "steps/r3ptar-81.png"
+   ]
+  },
+  {
+   "text": [
+    "Put a black pin in each end hole of the red 11-hole beam.",
+    "Sett en svart pinne i hvert endehull i den røde bjelken med 11 hull.",
+    "Вставь по чёрному штифту в крайние отверстия красной балки с 11 отверстиями.",
+    "Stecke je einen schwarzen Stift in die Endlöcher des roten 11er-Balkens."
+   ],
+   "parts": {
+    "32525-4": 1,
+    "2780-0": 2
+   },
+   "pages": [
+    35,
+    35
+   ],
+   "pictures": [
+    "steps/r3ptar-82.png"
+   ]
+  },
+  {
+   "text": [
+    "Push the two 3L axles into holes 3 and 7. Count from the rear.",
+    "Sett to 3L-aksler i hull 3 og 7. Tell bakfra.",
+    "Вставь две оси 3L в отверстия 3 и 7. Считай сзади.",
+    "Schiebe zwei 3L-Achsen in Loch 3 und 7. Zähle von hinten."
+   ],
+   "parts": {
+    "4519-71": 2
+   },
+   "pages": [
+    35,
+    35
+   ],
+   "pictures": [
+    "steps/r3ptar-83.png",
+    "steps/r3ptar-83a.png"
+   ]
+  },
+  {
+   "text": [
+    "Point the bends inwards. Slide each end hole over an axle and press down on the pins.",
+    "Vend knekkene innover. Tre hvert endehull over en aksel og trykk ned på pinnene.",
+    "Поверни изгибы внутрь. Надень крайние отверстия на оси и прижми балки к штифтам.",
+    "Die Knicke zeigen nach innen. Schiebe jedes Endloch über eine Achse und drücke die Balken auf die Stifte."
+   ],
+   "parts": {
+    "32009-0": 2
+   },
+   "pages": [
+    35,
+    35
+   ],
+   "pictures": [
+    "steps/r3ptar-84.png"
+   ]
+  },
+  {
+   "text": [
+    "Lock the two axles with red bushes. The bushes replace the upper red connector.",
+    "Lås begge akslene med røde bøssinger. Bøssingene erstatter den øvre røde koblingen.",
+    "Закрепи оси красными втулками. Они заменяют верхнюю красную муфту.",
+    "Sichere die Achsen mit roten Buchsen. Sie ersetzen den oberen roten Verbinder."
+   ],
+   "parts": {
+    "3713-4": 2
+   },
+   "pages": [
+    36,
+    36
+   ],
+   "pictures": [
+    "steps/r3ptar-85.png"
+   ]
+  },
+  {
+   "text": [
+    "Leave three holes between the rear bush and the first pair of pins. Leave one hole by the front bush.",
+    "La det være tre hull mellom bakre bøssing og første pinnepar. La ett hull stå fritt ved fremre bøssing.",
+    "Оставь три отверстия между задней втулкой и первой парой штифтов. У передней втулки оставь одно отверстие.",
+    "Lass zwischen der hinteren Buchse und dem ersten Stiftpaar drei Löcher frei. An der vorderen Buchse bleibt ein Loch frei."
+   ],
+   "parts": {
+    "2780-0": 4
+   },
+   "pages": [
+    36,
+    36
+   ],
+   "pictures": [
+    "steps/r3ptar-86.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the red connectors onto the pins. Both cross holes face the middle of the rail.",
+    "Trykk de røde koblingene på pinnene. Begge krysshull skal vende mot midten av bjelken.",
+    "Надень красные муфты на штифты. Оба крестообразных отверстия направь к середине балки.",
+    "Drücke die roten Verbinder auf die Stifte. Beide Kreuzlöcher zeigen zur Mitte des Balkens."
+   ],
+   "parts": {
+    "42003-4": 2
+   },
+   "pages": [
+    36,
+    36
+   ],
+   "pictures": [
+    "steps/r3ptar-87.png"
+   ]
+  },
+  {
+   "text": [
+    "Push the blue pins in from inside, cross ends first.",
+    "Trykk de blå pinnene inn fra innsiden med kryssendene først.",
+    "Вставь синие штифты изнутри крестообразными концами вперёд.",
+    "Drücke die blauen Stifte von innen mit den Kreuzenden zuerst hinein."
+   ],
+   "parts": {
+    "43093-1": 2
+   },
+   "pages": [
+    37,
+    37
+   ],
+   "pictures": [
+    "steps/r3ptar-88.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide the bent end under the thin beam. Press both pins into the EV3.",
+    "Skyv den bøyde enden under den tynne bjelken. Trykk begge pinnene inn i EV3-klossen.",
+    "Заведи изогнутый конец под тонкую балку. Вставь оба штифта в блок EV3.",
+    "Schiebe das geknickte Ende unter den dünnen Balken. Drücke beide Stifte in den EV3."
+   ],
+   "parts": {},
+   "pages": [
+    37,
+    37
+   ],
+   "pictures": [
+    "steps/r3ptar-89.png"
+   ]
+  },
+  {
+   "text": [
+    "Push the other red axle through both beams. Leave half a hole above the thin beam.",
+    "Trykk den andre røde akslingen gjennom begge bjelkene. La et halvt hull stikke opp over den tynne bjelken.",
+    "Вставь вторую красную ось в обе балки. Оставь над тонкой балкой длину в половину отверстия.",
+    "Drücke die zweite rote Achse durch beide Balken. Lass sie ein halbes Loch über den dünnen Balken hinausragen."
+   ],
+   "parts": {
+    "32062-4": 1
+   },
+   "pages": [
+    37,
+    37
+   ],
+   "pictures": [
+    "steps/r3ptar-90.png",
+    "steps/r3ptar-90a.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the two grey connectors into the outer pairs of holes. Leave three holes free in the middle.",
+    "Trykk de grå koblingene i de to ytterste hullene på hver side. La tre hull stå ledige i midten.",
+    "Вставь серые соединители в две крайние пары отверстий. Оставь три отверстия в середине свободными.",
+    "Drücke die grauen Verbinder in die beiden äußeren Lochpaare. Lass in der Mitte drei Löcher frei."
+   ],
+   "parts": {
+    "32524-0": 1,
+    "32138-71": 2
+   },
+   "pages": [
+    38,
+    38
+   ],
+   "pictures": [
+    "steps/r3ptar-91.png"
+   ]
+  },
+  {
+   "text": [
+    "Turn the EV3 over. Press the four pins into the bends. The shaft passes through the centre.",
+    "Snu EV3-klossen. Trykk de fire pinnene inn i knekkene. Akselen går gjennom midten.",
+    "Переверни блок EV3. Вставь четыре штифта в изгибы. Ось проходит через центр.",
+    "Drehe den EV3 um. Drücke die vier Stifte in die Knicke. Die Achse geht durch die Mitte."
+   ],
+   "parts": {},
+   "pages": [
+    38,
+    38
+   ],
+   "pictures": [
+    "steps/r3ptar-92.png"
+   ]
+  },
+  {
+   "text": [
+    "At the rear, centre the short grey axles in the two end holes.",
+    "Sentrer de korte grå akslene i de to bakerste endehullene.",
+    "Сзади установи короткие серые оси по центру крайних отверстий.",
+    "Setze hinten die kurzen grauen Achsen mittig in die Endlöcher."
+   ],
+   "parts": {
+    "4519-71": 2
+   },
+   "pages": [
+    38,
+    38
+   ],
+   "pictures": [
+    "steps/r3ptar-93.png"
+   ]
+  },
+  {
+   "text": [
+    "Press a black pin into each end hole of a 7-hole beam.",
+    "Trykk en svart pinne inn i hvert endehull i en bjelke med 7 hull.",
+    "Вставь чёрные штифты в крайние отверстия балки с 7 отверстиями.",
+    "Drücke in jedes Endloch eines 7er-Balkens einen schwarzen Stift."
+   ],
+   "parts": {
+    "32524-0": 1,
+    "2780-0": 2
+   },
+   "pages": [
+    39,
+    39
+   ],
+   "pictures": [
+    "steps/r3ptar-94.png"
+   ]
+  },
+  {
+   "text": [
+    "Push a blue pin in from above beside each black pin, short end first.",
+    "Trykk en blå pinne ned ved siden av hver svart pinne med kort ende først.",
+    "Сверху рядом с каждым чёрным штифтом вставь синий коротким концом вперёд.",
+    "Drücke neben jedem schwarzen Stift einen blauen von oben mit dem kurzen Ende zuerst hinein."
+   ],
+   "parts": {
+    "6558-1": 2
+   },
+   "pages": [
+    39,
+    39
+   ],
+   "pictures": [
+    "steps/r3ptar-95.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide the rear beam onto the axles and press all four pins home from below.",
+    "Tre den bakre bjelken på akslene og trykk alle fire pinnene på plass nedenfra.",
+    "Надень заднюю балку на оси и вставь все четыре штифта снизу.",
+    "Schiebe den hinteren Balken auf die Achsen und drücke alle vier Stifte von unten fest."
+   ],
+   "parts": {},
+   "pages": [
+    39,
+    39
+   ],
+   "pictures": [
+    "steps/r3ptar-96.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the 5-hole beam down over both blue pins and the axles.",
+    "Trykk bjelken med 5 hull ned over begge blå pinner og akslene.",
+    "Надень балку с 5 отверстиями на синие штифты и оси.",
+    "Drücke den 5er-Balken über die blauen Stifte und die Achsen."
+   ],
+   "parts": {
+    "32316-0": 1
+   },
+   "pages": [
+    39,
+    39
+   ],
+   "pictures": [
+    "steps/r3ptar-97.png"
+   ]
+  },
+  {
+   "text": [
+    "Slip the rear crossbar between the red sockets of the drive unit.",
+    "Skyv den bakre tverrbjelken mellom de røde holderne på drivverket.",
+    "Заведи заднюю поперечину между красными креплениями привода.",
+    "Schiebe die hintere Querstrebe zwischen die roten Aufnahmen am Antrieb."
+   ],
+   "parts": {},
+   "pages": [
+    40,
+    40
+   ],
+   "pictures": [
+    "steps/r3ptar-98.png"
+   ]
+  },
+  {
+   "text": [
+    "Hold the loose cable aside. Push the 4L axle down through both red sockets and the crossbar. The drive should swing freely.",
+    "Hold den løse kabelen til side. Skyv 4L-akselen ned gjennom begge røde holdere og tverrbjelken. Drivverket skal svinge fritt.",
+    "Отведи свободный кабель в сторону. Вставь ось 4L через оба красных крепления и поперечину. Привод должен свободно поворачиваться.",
+    "Halte das lose Kabel zur Seite. Schiebe die 4L-Achse durch beide roten Aufnahmen und die Querstrebe. Der Antrieb soll frei schwenken."
+   ],
+   "parts": {
+    "87083-72": 1
+   },
+   "pages": [
+    40,
+    40
+   ],
+   "pictures": [
+    "steps/r3ptar-99.png",
+    "steps/r3ptar-99a.png"
+   ]
+  },
+  {
+   "text": [
+    "Route the free end over the drive. Plug it into B and leave a loop so the joint can turn.",
+    "Legg den frie enden over drivverket. Sett pluggen i B og la det stå en bue så leddet kan dreie.",
+    "Проведи свободный конец над приводом. Вставь штекер в B и оставь петлю для поворота шарнира.",
+    "Lege das freie Ende über den Antrieb. Stecke es in B und lass eine Schlaufe für das Gelenk frei."
+   ],
+   "parts": {},
+   "pages": [
+    40,
+    40
+   ],
+   "pictures": [
+    "steps/r3ptar-100.png",
+    "steps/r3ptar-100a.png"
+   ]
+  },
+  {
+   "text": [
+    "Build the steering frame on the table.\nPress black pins into both end holes of the 3-hole beam.",
+    "Bygg styrerammen på bordet.\nTrykk svarte pinner inn i begge endehullene i bjelken med 3 hull.",
+    "Собери рулевую рамку на столе.\nВставь чёрные штифты в крайние отверстия балки с 3 отверстиями.",
+    "Baue den Lenkrahmen auf dem Tisch.\nDrücke schwarze Stifte in beide Endlöcher des 3er-Balkens."
+   ],
+   "parts": {
+    "32523-0": 1,
+    "2780-0": 2
+   },
+   "pages": [
+    41,
+    41
+   ],
+   "pictures": [
+    "steps/r3ptar-101.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit the 5-hole beam over both pins. Leave two holes open at one end.",
+    "Trykk bjelken med 5 hull på begge pinnene. La to hull stå åpne i den ene enden.",
+    "Надень балку с 5 отверстиями на оба штифта. Оставь два свободных отверстия с одного края.",
+    "Drücke den 5er-Balken auf beide Stifte. Lass an einem Ende zwei Löcher frei."
+   ],
+   "parts": {
+    "32316-0": 1
+   },
+   "pages": [
+    41,
+    41
+   ],
+   "pictures": [
+    "steps/r3ptar-102.png"
+   ]
+  },
+  {
+   "text": [
+    "Put the black pin at the free end and the short end of the blue pin beside it.\nOn the 5L beam count from the end backed by the 3L beam. Fit the tan pin short end first into hole 2.",
+    "Sett den svarte pinnen i den frie enden og den korte enden av den blå pinnen ved siden av.\nTell på 5L-bjelken fra enden med 3L-bjelken bak. Sett den beige pinnen med kort ende først i hull 2.",
+    "Вставь чёрный штифт в свободный конец, а рядом с ним синий коротким концом вперёд.\nНа балке 5L считай от конца, за которым стоит балка 3L. Вставь бежевый штифт коротким концом во второе отверстие.",
+    "Stecke den schwarzen Stift ans freie Ende und den blauen mit dem kurzen Ende daneben.\nZähle am 5L-Balken vom Ende mit dem 3L-Balken dahinter. Stecke den beigen Stift mit dem kurzen Ende in Loch 2."
+   ],
+   "parts": {
+    "2780-0": 1,
+    "6558-1": 1,
+    "32556-19": 1
+   },
+   "pages": [
+    41,
+    41
+   ],
+   "pictures": [
+    "steps/r3ptar-103.png"
+   ]
+  },
+  {
+   "text": [
+    "Put a small tyre on the grey rim. Slide it over the tan pin.",
+    "Tre et lite dekk på den grå felgen. Skyv det inn på den beige pinnen.",
+    "Надень маленькую шину на серый диск. Установи колесо на бежевый штифт.",
+    "Ziehe einen kleinen Reifen auf die graue Felge. Schiebe das Rad auf den beigefarbenen Stift."
+   ],
+   "parts": {
+    "42610-71": 1,
+    "50951-256": 1
+   },
+   "pages": [
+    42,
+    42
+   ],
+   "pictures": [
+    "steps/r3ptar-104.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the L beam onto the blue and black pins. Turn the short arm up.",
+    "Trykk L-bjelken på den blå og den svarte pinnen. Vend den korte armen opp.",
+    "Надень Г-образную балку на синий и чёрный штифты. Направь короткую сторону вверх.",
+    "Drücke den L-Balken auf den blauen und den schwarzen Stift. Der kurze Arm zeigt nach oben."
+   ],
+   "parts": {
+    "32526-0": 1
+   },
+   "pages": [
+    42,
+    42
+   ],
+   "pictures": [
+    "steps/r3ptar-105.png"
+   ]
+  },
+  {
+   "text": [
+    "Put one black pin in the middle of the long arm and the other at the top of the short arm.\nFit the blue pin directly below the upper one, short end first.",
+    "Sett én svart pinne midt på den lange armen og den andre øverst på den korte armen.\nSett den blå pinnen rett under den øverste, med den korte enden først.",
+    "Вставь один чёрный штифт в середину длинного плеча, а второй в верхнее отверстие короткого плеча.\nВставь синий штифт прямо под верхним чёрным, коротким концом вперёд.",
+    "Setze einen schwarzen Stift in die Mitte des langen Arms und den anderen oben in den kurzen Arm.\nStecke den blauen Stift mit dem kurzen Ende direkt unter den oberen schwarzen."
+   ],
+   "parts": {
+    "2780-0": 2,
+    "6558-1": 1
+   },
+   "pages": [
+    42,
+    42
+   ],
+   "pictures": [
+    "steps/r3ptar-106.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit the bent beam over the long pins and the lower black pin. Point the short arm up beside the wheel.",
+    "Trykk knekkbjelken på de lange pinnene og den nederste svarte pinnen. Den korte armen peker opp ved hjulet.",
+    "Надень изогнутую балку на длинные штифты и нижний чёрный штифт. Короткое плечо направь вверх у колеса.",
+    "Stecke den Winkelbalken auf die langen Stifte und den unteren schwarzen Stift. Der kurze Arm zeigt am Rad nach oben."
+   ],
+   "parts": {
+    "32009-0": 1
+   },
+   "pages": [
+    42,
+    42
+   ],
+   "pictures": [
+    "steps/r3ptar-107.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the upper beam onto the last two pins.",
+    "Trykk den øvre bjelken på de to siste pinnene.",
+    "Надень верхнюю балку на оставшиеся два штифта.",
+    "Drücke den oberen Balken auf die letzten beiden Stifte."
+   ],
+   "parts": {
+    "32009-0": 1
+   },
+   "pages": [
+    43,
+    43
+   ],
+   "pictures": [
+    "steps/r3ptar-108.png"
+   ]
+  },
+  {
+   "text": [
+    "Leave this rim bare. Pass the tan axle through the rim and both beams, stop on the outside.",
+    "Bruk denne felgen uten dekk. Skyv den beige akselen gjennom felgen og begge bjelkene med stoppen på utsiden.",
+    "Оставь этот диск без шины. Продень бежевую ось через диск и обе балки упором наружу.",
+    "Lass diese Felge ohne Reifen. Schiebe die beigefarbene Achse von außen durch Felge und beide Balken."
+   ],
+   "parts": {
+    "42610-71": 1,
+    "6587-19": 1
+   },
+   "pages": [
+    43,
+    43
+   ],
+   "pictures": [
+    "steps/r3ptar-109.png",
+    "steps/r3ptar-109a.png"
+   ]
+  },
+  {
+   "text": [
+    "Push a blue pin into each end of the red connector, cross end first.",
+    "Sett en blå pinne i hver ende av den røde koblingen med kryssenden først.",
+    "Вставь синие штифты с двух концов красной муфты крестообразными концами вперёд.",
+    "Drücke in jedes Ende des roten Verbinders einen blauen Stift mit dem Kreuzende zuerst."
+   ],
+   "parts": {
+    "32034-4": 1,
+    "43093-1": 2
+   },
+   "pages": [
+    44,
+    44
+   ],
+   "pictures": [
+    "steps/r3ptar-110.png",
+    "steps/r3ptar-110a.png"
+   ]
+  },
+  {
+   "text": [
+    "Press one end into the hole beside the tan wheel pin. Point the round hole up.",
+    "Trykk den ene enden inn i hullet ved den beige hjulpinnen. Vend det runde hullet opp.",
+    "Вставь один конец рядом с бежевым штифтом колеса. Поверни круглое отверстие вверх.",
+    "Drücke ein Ende ins Loch neben dem beigefarbenen Radstift. Drehe das runde Loch nach oben."
+   ],
+   "parts": {},
+   "pages": [
+    44,
+    44
+   ],
+   "pictures": [
+    "steps/r3ptar-111.png"
+   ]
+  },
+  {
+   "text": [
+    "Insert the black pin from inside in the second round hole from the bend.",
+    "Trykk den svarte pinnen inn fra innsiden i det andre runde hullet fra knekken.",
+    "Вставь чёрный штифт изнутри во второе круглое отверстие от изгиба.",
+    "Drücke den schwarzen Stift von innen ins zweite runde Loch vom Knick aus."
+   ],
+   "parts": {
+    "2780-0": 1
+   },
+   "pages": [
+    44,
+    44
+   ],
+   "pictures": [
+    "steps/r3ptar-112.png"
+   ]
+  },
+  {
+   "text": [
+    "Point the cable socket over the red connector. Press the medium motor onto the black and blue pins.",
+    "Vend kabelkontakten mot den røde koblingen. Trykk den mellomstore motoren på den svarte og den blå pinnen.",
+    "Направь разъём над красной муфтой. Надень средний мотор на чёрный и синий штифты.",
+    "Richte die Kabelbuchse über dem roten Verbinder aus. Drücke den mittleren Motor auf den schwarzen und den blauen Stift."
+   ],
+   "parts": {
+    "99455-15": 1
+   },
+   "pages": [
+    44,
+    44
+   ],
+   "pictures": [
+    "steps/r3ptar-113.png"
+   ]
+  },
+  {
+   "text": [
+    "Build the other side. Put the tan pin near the bend and the blue pin two holes further along, short ends first.",
+    "Bygg den andre siden. Sett den beige pinnen ved knekken og den blå to hull bortenfor, korte ender først.",
+    "Собери вторую сторону. Вставь бежевый штифт у изгиба, а синий на два отверстия дальше, короткими концами вперёд.",
+    "Baue die andere Seite. Setze den beigen Stift am Knick und den blauen zwei Löcher weiter ein, kurze Enden zuerst."
+   ],
+   "parts": {
+    "32009-0": 1,
+    "32556-19": 1,
+    "6558-1": 1
+   },
+   "pages": [
+    45,
+    45
+   ],
+   "pictures": [
+    "steps/r3ptar-114.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit the second small tyre and rim on the tan pin.",
+    "Sett på det andre lille dekket og felgen på den beige pinnen.",
+    "Установи второй маленький диск с шиной на бежевый штифт.",
+    "Setze die zweite kleine Felge mit Reifen auf den beigefarbenen Stift."
+   ],
+   "parts": {
+    "42610-71": 1,
+    "50951-256": 1
+   },
+   "pages": [
+    45,
+    45
+   ],
+   "pictures": [
+    "steps/r3ptar-115.png"
+   ]
+  },
+  {
+   "text": [
+    "Press a black pin into the first round hole beside the free end cross hole.\nLeave one hole between the pins. Fit the L beam over both.",
+    "Trykk en svart pinne inn i det første runde hullet ved krysshullet i den frie enden.\nLa det være ett hull mellom pinnene. Sett L-bjelken på begge.",
+    "Вставь чёрный штифт в первое круглое отверстие рядом с крестовым на свободном конце.\nОставь между штифтами одно отверстие. Надень на них угловую балку.",
+    "Drücke einen schwarzen Stift in das erste runde Loch neben dem Kreuzloch am freien Ende.\nLass ein Loch zwischen den Stiften frei. Setze den Winkel auf beide."
+   ],
+   "parts": {
+    "32526-0": 1,
+    "2780-0": 1
+   },
+   "pages": [
+    45,
+    45
+   ],
+   "pictures": [
+    "steps/r3ptar-116.png",
+    "steps/r3ptar-116a.png"
+   ]
+  },
+  {
+   "text": [
+    "Insert a black pin from the inside at the top of the short arm.",
+    "Sett en svart pinne inn fra innsiden øverst på den korte armen.",
+    "Вставь чёрный штифт изнутри в верхнее отверстие короткого плеча.",
+    "Drücke einen schwarzen Stift von innen ins obere Loch des kurzen Arms."
+   ],
+   "parts": {
+    "2780-0": 1
+   },
+   "pages": [
+    45,
+    45
+   ],
+   "pictures": [
+    "steps/r3ptar-117.png",
+    "steps/r3ptar-117a.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit the 5-hole beam over the two long pins. Slip a black pin into the free end first.",
+    "Sett bjelken med 5 hull på de to lange pinnene. Sett først en svart pinne i den frie enden.",
+    "Надень балку с 5 отверстиями на длинные штифты. Сначала вставь чёрный штифт в свободный конец.",
+    "Drücke den 5er-Balken auf beide langen Stifte. Setze zuerst einen schwarzen Stift ins freie Ende."
+   ],
+   "parts": {
+    "32316-0": 1,
+    "2780-0": 1
+   },
+   "pages": [
+    46,
+    46
+   ],
+   "pictures": [
+    "steps/r3ptar-118.png"
+   ]
+  },
+  {
+   "text": [
+    "Push the blue pin through the short arm, short end first.",
+    "Trykk den blå pinnen gjennom den korte armen med kort ende først.",
+    "Вставь синий штифт в короткое плечо коротким концом вперёд.",
+    "Drücke den blauen Stift mit dem kurzen Ende zuerst durch den kurzen Arm."
+   ],
+   "parts": {
+    "6558-1": 1
+   },
+   "pages": [
+    46,
+    46
+   ],
+   "pictures": [
+    "steps/r3ptar-119.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit the top beam over both pins. Add the black pin inside.",
+    "Trykk den øverste bjelken på begge pinnene. Sett inn den svarte pinnen fra innsiden.",
+    "Надень верхнюю балку на оба штифта. Вставь чёрный штифт изнутри.",
+    "Drücke den oberen Balken auf beide Stifte. Setze den schwarzen Stift von innen ein."
+   ],
+   "parts": {
+    "32009-0": 1,
+    "2780-0": 1
+   },
+   "pages": [
+    46,
+    46
+   ],
+   "pictures": [
+    "steps/r3ptar-120.png"
+   ]
+  },
+  {
+   "text": [
+    "Leave this rim bare. Pass the tan axle through the rim and both beams, stop on the outside.",
+    "Bruk denne felgen uten dekk. Skyv den beige akselen gjennom felgen og begge bjelkene med stoppen på utsiden.",
+    "Оставь этот диск без шины. Продень бежевую ось через диск и обе балки упором наружу.",
+    "Lass diese Felge ohne Reifen. Schiebe die beigefarbene Achse von außen durch Felge und beide Balken."
+   ],
+   "parts": {
+    "42610-71": 1,
+    "6587-19": 1
+   },
+   "pages": [
+    47,
+    47
+   ],
+   "pictures": [
+    "steps/r3ptar-121.png",
+    "steps/r3ptar-121a.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit two black pins on either side of the tan wheel pin.",
+    "Sett to svarte pinner på hver sin side av den beige hjulpinnen.",
+    "Вставь по чёрному штифту с каждой стороны бежевого штифта колеса.",
+    "Setze je einen schwarzen Stift neben den beigefarbenen Radstift."
+   ],
+   "parts": {
+    "2780-0": 2
+   },
+   "pages": [
+    47,
+    47
+   ],
+   "pictures": [
+    "steps/r3ptar-122.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the 3-hole beam onto both black pins.",
+    "Trykk bjelken med 3 hull på de svarte pinnene.",
+    "Надень балку с 3 отверстиями на чёрные штифты.",
+    "Drücke den 3er-Balken auf beide schwarzen Stifte."
+   ],
+   "parts": {
+    "32523-0": 1
+   },
+   "pages": [
+    48,
+    48
+   ],
+   "pictures": [
+    "steps/r3ptar-123.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the frame onto the motor and the red connector. Both tyres must spin freely.",
+    "Trykk rammen på motoren og den røde koblingen. Begge dekk må rulle fritt.",
+    "Установи рамку на мотор и красную муфту. Оба колеса с шинами должны свободно вращаться.",
+    "Drücke den Rahmen auf Motor und roten Verbinder. Beide Reifen sollen frei drehen."
+   ],
+   "parts": {},
+   "pages": [
+    48,
+    48
+   ],
+   "pictures": [
+    "steps/r3ptar-124.png",
+    "steps/r3ptar-124a.png"
+   ]
+  },
+  {
+   "text": [
+    "Align the motor with the grey axle and the two blue pins. Push the frame straight back onto all three.",
+    "Rett inn motoren mot den grå akselen og de to blå pinnene. Skyv rammen rett inn på alle tre.",
+    "Совмести мотор с серой осью и двумя синими штифтами. Надвинь рамку на все три крепления.",
+    "Richte den Motor an der grauen Achse und den beiden blauen Stiften aus. Schiebe den Rahmen gerade auf alle drei."
+   ],
+   "parts": {},
+   "pages": [
+    49,
+    49
+   ],
+   "pictures": [
+    "steps/r3ptar-125.png",
+    "steps/r3ptar-125a.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit two grey double pins into the short arm. Turn both round holes straight up.",
+    "Sett to grå dobbeltpinner i den korte armen. Vend begge runde hull rett opp.",
+    "Вставь два серых двойных штифта в короткое плечо. Поверни оба круглых отверстия вверх.",
+    "Setze zwei graue Doppelstifte in den kurzen Arm. Richte beide runden Löcher nach oben aus."
+   ],
+   "parts": {
+    "32140-0": 1,
+    "87082-71": 2
+   },
+   "pages": [
+    50,
+    50
+   ],
+   "pictures": [
+    "steps/r3ptar-126.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide the 3L axle through the cross hole. Put the blue pin one hole nearer the grey pins, short end first.",
+    "Skyv 3L-akselen gjennom krysshullet. Sett den blå pinnen ett hull nærmere de grå pinnene med kort ende først.",
+    "Продень ось 3L через крестообразное отверстие. На одно отверстие ближе к серым штифтам вставь синий коротким концом вперёд.",
+    "Schiebe die 3L-Achse durchs Kreuzloch. Setze den blauen Stift ein Loch näher an den grauen ein, kurzes Ende zuerst."
+   ],
+   "parts": {
+    "6558-1": 1,
+    "4519-71": 1
+   },
+   "pages": [
+    50,
+    50
+   ],
+   "pictures": [
+    "steps/r3ptar-127.png",
+    "steps/r3ptar-127a.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide another bent beam onto the blue pin and grey axle. Its short arm points up.",
+    "Tre enda en knekkbjelke på den blå pinnen og den grå akselen. Den korte armen peker opp.",
+    "Надень вторую угловую балку на синий штифт и серую ось. Короткое плечо направь вверх.",
+    "Schiebe einen zweiten Winkelbalken auf Stift und Achse. Der kurze Arm zeigt nach oben."
+   ],
+   "parts": {
+    "32140-0": 1
+   },
+   "pages": [
+    50,
+    50
+   ],
+   "pictures": [
+    "steps/r3ptar-128.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the third bent beam onto all four ends.",
+    "Trykk den tredje knekkbjelken på alle fire endene.",
+    "Надень третью угловую балку на все четыре конца.",
+    "Drücke den dritten Winkelbalken auf alle vier Enden."
+   ],
+   "parts": {
+    "32140-0": 1
+   },
+   "pages": [
+    50,
+    50
+   ],
+   "pictures": [
+    "steps/r3ptar-129.png"
+   ]
+  },
+  {
+   "text": [
+    "Lower the grey sockets over the black axle. Set the long end between the two side beams.\nCheck that the axle ends flush with the top socket.",
+    "Senk de grå holderne over den svarte akselen. Sett den lange enden mellom de to sidebjelkene.\nKontroller at akslingen er i flukt med den øverste holderen.",
+    "Опусти серые втулки на чёрную ось. Поставь длинный конец между боковыми балками.\nПроверь, что торец оси заподлицо с верхней втулкой.",
+    "Senke die grauen Hülsen über die schwarze Achse. Setze das lange Ende zwischen die Seitenbalken.\nDie Achse muss mit der oberen Buchse bündig abschließen."
+   ],
+   "parts": {},
+   "pages": [
+    50,
+    50
+   ],
+   "pictures": [
+    "steps/r3ptar-130.png",
+    "steps/r3ptar-130a.png"
+   ]
+  },
+  {
+   "text": [
+    "Pass the 5L axle through both sides and the centre beam. Centre it before turning the steering.",
+    "Før 5L-akselen gjennom begge sider og den midterste bjelken. Sentrer den før du dreier styringen.",
+    "Продень ось 5L через обе боковины и среднюю балку. Выровняй ось перед поворотом рулевого узла.",
+    "Führe die 5L-Achse durch beide Seiten und den Mittelbalken. Richte sie mittig aus, bevor du die Lenkung drehst."
+   ],
+   "parts": {
+    "32073-71": 1
+   },
+   "pages": [
+    50,
+    50
+   ],
+   "pictures": [
+    "steps/r3ptar-131.png",
+    "steps/r3ptar-131a.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit the blue pin in the cross hole. Put the black pin at the other end, from the side.",
+    "Sett den blå pinnen i krysshullet. Sett den svarte pinnen i den andre enden fra siden.",
+    "Вставь синий штифт в крестообразное отверстие. Чёрный вставь сбоку с другого конца.",
+    "Setze den blauen Stift ins Kreuzloch. Drücke den schwarzen Stift am anderen Ende von der Seite hinein."
+   ],
+   "parts": {
+    "42003-4": 1,
+    "43093-1": 1,
+    "2780-0": 1
+   },
+   "pages": [
+    51,
+    51
+   ],
+   "pictures": [
+    "steps/r3ptar-132.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the black pin into the top beam. The blue pin points up.",
+    "Trykk den svarte pinnen inn i øvre bjelke. Den blå pinnen peker opp.",
+    "Вставь чёрный штифт в верхнюю балку. Синий штифт направь вверх.",
+    "Drücke den schwarzen Stift in den oberen Balken. Der blaue Stift zeigt nach oben."
+   ],
+   "parts": {},
+   "pages": [
+    51,
+    51
+   ],
+   "pictures": [
+    "steps/r3ptar-133.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit the blue pin in the cross hole. Put the black pin at the other end, from the side.",
+    "Sett den blå pinnen i krysshullet. Sett den svarte pinnen i den andre enden fra siden.",
+    "Вставь синий штифт в крестообразное отверстие. Чёрный вставь сбоку с другого конца.",
+    "Setze den blauen Stift ins Kreuzloch. Drücke den schwarzen Stift am anderen Ende von der Seite hinein."
+   ],
+   "parts": {
+    "42003-4": 1,
+    "43093-1": 1,
+    "2780-0": 1
+   },
+   "pages": [
+    51,
+    51
+   ],
+   "pictures": [
+    "steps/r3ptar-134.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the black pin into the top beam. The blue pin points up.",
+    "Trykk den svarte pinnen inn i øvre bjelke. Den blå pinnen peker opp.",
+    "Вставь чёрный штифт в верхнюю балку. Синий штифт направь вверх.",
+    "Drücke den schwarzen Stift in den oberen Balken. Der blaue Stift zeigt nach oben."
+   ],
+   "parts": {},
+   "pages": [
+    51,
+    51
+   ],
+   "pictures": [
+    "steps/r3ptar-135.png"
+   ]
+  },
+  {
+   "text": [
+    "Push a black pin into each hole of the 5-hole beam.",
+    "Sett en svart pinne i hvert hull i bjelken med 5 hull.",
+    "Вставь по чёрному штифту в каждое отверстие балки с 5 отверстиями.",
+    "Stecke einen schwarzen Stift in jedes Loch des 5er-Balkens."
+   ],
+   "parts": {
+    "32316-0": 1,
+    "2780-0": 5
+   },
+   "pages": [
+    52,
+    52
+   ],
+   "pictures": [
+    "steps/r3ptar-136.png"
+   ]
+  },
+  {
+   "text": [
+    "Put the short socket on the middle pin. The cross hole sits above it.",
+    "Trykk den korte holderen på midthullet. Krysshullet er øverst.",
+    "Надень короткий держатель на средний штифт. Крестообразное отверстие должно быть сверху.",
+    "Stecke die kurze Aufnahme auf den mittleren Stift. Das Kreuzloch liegt oben."
+   ],
+   "parts": {
+    "60483-0": 1
+   },
+   "pages": [
+    52,
+    52
+   ],
+   "pictures": [
+    "steps/r3ptar-137.png"
+   ]
+  },
+  {
+   "text": [
+    "Push the red blade into the upper hole, smooth edge down.",
+    "Trykk det røde bladet i det øverste hullet med den glatte kanten ned.",
+    "Вставь красное лезвие в верхнее отверстие гладким краем вниз.",
+    "Drücke die rote Klinge mit der glatten Kante nach unten ins obere Loch."
+   ],
+   "parts": {
+    "98568p02-4": 1
+   },
+   "pages": [
+    52,
+    52
+   ],
+   "pictures": [
+    "steps/r3ptar-138.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit both white panels over the remaining pins. The narrow tips follow the blade.",
+    "Trykk begge hvite paneler på de siste pinnene. De smale spissene følger bladet.",
+    "Установи обе белые панели на оставшиеся штифты. Узкие концы направь вдоль лезвия.",
+    "Drücke beide weißen Platten auf die übrigen Stifte. Die schmalen Spitzen folgen der Klinge."
+   ],
+   "parts": {
+    "64681-15": 1,
+    "64393-15": 1
+   },
+   "pages": [
+    52,
+    52
+   ],
+   "pictures": [
+    "steps/r3ptar-139.png",
+    "steps/r3ptar-139a.png"
+   ]
+  },
+  {
+   "text": [
+    "Tilt both posts slightly to raise the tip of the red blade above the black axle.\nPress the panels onto both blue pins with the blade towards the EV3. Check that the steering turns freely.",
+    "Vipp begge stolpene litt slik at spissen på det røde bladet kommer over den svarte akslingen.\nTrykk panelene på begge de blå pinnene med bladet mot EV3-en. Sjekk at styringen går fritt.",
+    "Слегка наклоните обе стойки, чтобы красная лопасть не задевала чёрную ось.\nНаденьте панели на оба синих штифта лопастью к EV3. Проверьте, что руль поворачивается свободно.",
+    "Neige beide Stützen leicht, damit die rote Klinge die schwarze Achse nicht berührt.\nDrücke die Verkleidungen auf beide blauen Stifte. Die Klinge zeigt zum EV3. Prüfe, ob die Lenkung frei schwenkt."
+   ],
+   "parts": {},
+   "pages": [
+    53,
+    53
+   ],
+   "pictures": [
+    "steps/r3ptar-140.png",
+    "steps/r3ptar-140a.png"
+   ]
+  },
+  {
+   "text": [
+    "Connect the medium motor to A with a 35 cm cable. Follow the orange line around the EV3. Keep the wheels free.",
+    "Koble den mellomstore motoren til A med en 35 cm kabel. Følg den oransje linjen rundt EV3-klossen. Hold hjulene fri.",
+    "Соедини средний мотор с портом A кабелем 35 см. Проведи его по оранжевой линии вокруг EV3. Не задень колёса.",
+    "Verbinde den mittleren Motor über ein 35-cm-Kabel mit A. Folge der orangen Linie um den EV3. Halte die Räder frei."
+   ],
+   "parts": {},
+   "pages": [
+    54,
+    54
+   ],
+   "cables": {
+    "35 cm": 1
+   },
+   "pictures": [
+    "steps/r3ptar-141.png",
+    "steps/r3ptar-141a.png",
+    "steps/r3ptar-141b.png"
+   ]
+  },
+  {
+   "text": [
+    "Push a black pin into each hole of the 5-hole beam.",
+    "Sett en svart pinne i hvert hull i bjelken med 5 hull.",
+    "Вставь по чёрному штифту в каждое отверстие балки с 5 отверстиями.",
+    "Stecke einen schwarzen Stift in jedes Loch des 5er-Balkens."
+   ],
+   "parts": {
+    "32316-0": 1,
+    "2780-0": 5
+   },
+   "pages": [
+    55,
+    55
+   ],
+   "pictures": [
+    "steps/r3ptar-142.png"
+   ]
+  },
+  {
+   "text": [
+    "Put the short socket on the middle pin. The cross hole sits above it.",
+    "Trykk den korte holderen på midthullet. Krysshullet er øverst.",
+    "Надень короткий держатель на средний штифт. Крестообразное отверстие должно быть сверху.",
+    "Stecke die kurze Aufnahme auf den mittleren Stift. Das Kreuzloch liegt oben."
+   ],
+   "parts": {
+    "60483-0": 1
+   },
+   "pages": [
+    55,
+    55
+   ],
+   "pictures": [
+    "steps/r3ptar-143.png"
+   ]
+  },
+  {
+   "text": [
+    "Push the red blade into the upper hole, smooth edge down.",
+    "Trykk det røde bladet i det øverste hullet med den glatte kanten ned.",
+    "Вставь красное лезвие в верхнее отверстие гладким краем вниз.",
+    "Drücke die rote Klinge mit der glatten Kante nach unten ins obere Loch."
+   ],
+   "parts": {
+    "98568p02-4": 1
+   },
+   "pages": [
+    55,
+    55
+   ],
+   "pictures": [
+    "steps/r3ptar-144.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit both white panels over the remaining pins. The narrow tips follow the blade.",
+    "Trykk begge hvite paneler på de siste pinnene. De smale spissene følger bladet.",
+    "Установи обе белые панели на оставшиеся штифты. Узкие концы направь вдоль лезвия.",
+    "Drücke beide weißen Platten auf die übrigen Stifte. Die schmalen Spitzen folgen der Klinge."
+   ],
+   "parts": {
+    "64681-15": 1,
+    "64393-15": 1
+   },
+   "pages": [
+    55,
+    55
+   ],
+   "pictures": [
+    "steps/r3ptar-145.png",
+    "steps/r3ptar-145a.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the panels onto the two black pins behind the EV3. Keep the drive cable to the side.",
+    "Trykk panelene på de to svarte pinnene bak EV3-klossen. Hold drivkabelen til siden.",
+    "Надень панели на два чёрных штифта за блоком EV3. Отведи кабель привода в сторону.",
+    "Drücke die Platten auf die zwei schwarzen Stifte hinter dem EV3. Halte das Antriebskabel zur Seite."
+   ],
+   "parts": {},
+   "pages": [
+    56,
+    56
+   ],
+   "pictures": [
+    "steps/r3ptar-146.png",
+    "steps/r3ptar-146a.png"
+   ]
+  },
+  {
+   "text": [
+    "Push two blue pins into each upper corner, cross ends first. Use the two cross holes where the black beams meet.",
+    "Sett to blå pinner i hvert øvre hjørne med kryssendene først. Bruk de to krysshullene der de svarte bjelkene møtes.",
+    "Вставь по два синих штифта в верхние углы крестообразными концами вперёд. Используй два крестообразных отверстия на стыке чёрных балок.",
+    "Setze zwei blaue Stifte mit den Kreuzenden zuerst in jede obere Ecke. Nutze die beiden Kreuzlöcher dort, wo die schwarzen Balken zusammentreffen."
+   ],
+   "parts": {
+    "43093-1": 4
+   },
+   "pages": [
+    60,
+    60
+   ],
+   "pictures": [
+    "steps/r3ptar-147.png",
+    "steps/r3ptar-147a.png"
+   ]
+  },
+  {
+   "text": [
+    "Push a blue pin into the long arm from inside, cross end first.",
+    "Trykk en blå pinne inn i den lange armen fra innsiden med kryssenden først.",
+    "Изнутри вставь синий штифт в длинное плечо крестообразным концом вперёд.",
+    "Drücke einen blauen Stift von innen mit dem Kreuzende zuerst in den langen Arm."
+   ],
+   "parts": {
+    "32348-0": 1,
+    "43093-1": 1
+   },
+   "pages": [
+    61,
+    61
+   ],
+   "pictures": [
+    "steps/r3ptar-148.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the bent beam over both blue pins. The short arm rises towards the front.",
+    "Trykk knekkbjelken på begge blå pinner. Den korte armen skrår opp mot fronten.",
+    "Надень угловую балку на оба синих штифта. Короткое плечо направь вверх к переднему краю.",
+    "Drücke den Winkelbalken auf beide blauen Stifte. Der kurze Arm steigt nach vorne an."
+   ],
+   "parts": {},
+   "pages": [
+    61,
+    61
+   ],
+   "pictures": [
+    "steps/r3ptar-149.png"
+   ]
+  },
+  {
+   "text": [
+    "Lift the white cover behind the EV3 off both black pins. Keep it in one piece.",
+    "Løft det hvite dekselet bak EV3-klossen av begge svarte pinnene. Hold dekselet samlet.",
+    "Сними белый кожух за блоком EV3 с обоих чёрных штифтов. Сохрани его в сборе.",
+    "Hebe die weiße Abdeckung hinter dem EV3 von den beiden schwarzen Stiften. Lass sie zusammengebaut."
+   ],
+   "parts": {},
+   "pages": [
+    61,
+    61
+   ],
+   "pictures": [
+    "steps/r3ptar-150.png",
+    "steps/r3ptar-150a.png"
+   ]
+  },
+  {
+   "text": [
+    "Push black pins into the holes nearest the red hub on both sides of the large motor base.",
+    "Sett svarte pinner i hullene nærmest det røde navet på begge sider av foten til den store motoren.",
+    "Вставь чёрные штифты с обеих сторон крепления большого мотора в ближайшие к красной ступице отверстия.",
+    "Stecke schwarze Stifte auf beiden Seiten des großen Motorfußes in die Löcher nahe der roten Nabe."
+   ],
+   "parts": {
+    "2780-0": 2,
+    "95658-15": 1
+   },
+   "pages": [
+    62,
+    62
+   ],
+   "pictures": [
+    "steps/r3ptar-151.png",
+    "steps/r3ptar-151a.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit blue pins in the other end holes, short ends first. Leave the middle holes free.",
+    "Sett blå pinner i de andre endehullene med korte ender først. La de midtre hullene stå tomme.",
+    "Вставь синие штифты в другие крайние отверстия короткими концами вперёд. Оставь средние отверстия свободными.",
+    "Setze blaue Stifte mit den kurzen Enden zuerst in die anderen Endlöcher. Lass die mittleren Löcher frei."
+   ],
+   "parts": {
+    "6558-1": 2
+   },
+   "pages": [
+    62,
+    62
+   ],
+   "pictures": [
+    "steps/r3ptar-152.png",
+    "steps/r3ptar-152a.png"
+   ]
+  },
+  {
+   "text": [
+    "Press a 3-hole beam over the pins on each side.",
+    "Trykk en bjelke med 3 hull på pinnene på hver side.",
+    "Установи на штифты с каждой стороны по балке с 3 отверстиями.",
+    "Drücke auf jeder Seite einen 3er-Balken auf die Stifte."
+   ],
+   "parts": {
+    "32523-0": 2
+   },
+   "pages": [
+    62,
+    62
+   ],
+   "pictures": [
+    "steps/r3ptar-153.png",
+    "steps/r3ptar-153a.png"
+   ]
+  },
+  {
+   "text": [
+    "Centre the grey 7L axle in the two middle holes.",
+    "Sentrer den grå 7L-akselen i begge midthullene.",
+    "Выровняй серую ось 7L по центру двух средних отверстий.",
+    "Richte die graue 7L-Achse mittig in den beiden mittleren Löchern aus."
+   ],
+   "parts": {
+    "44294-71": 1
+   },
+   "pages": [
+    63,
+    63
+   ],
+   "pictures": [
+    "steps/r3ptar-154.png",
+    "steps/r3ptar-154a.png"
+   ]
+  },
+  {
+   "text": [
+    "Turn the motor over. Plug in a 35 cm cable. Follow the yellow line back towards the case.",
+    "Snu motoren. Sett inn en kabel på 35 cm. Følg den gule linjen tilbake mot motorhuset.",
+    "Переверни мотор. Подключи кабель 35 см. Загни его обратно к корпусу вдоль жёлтой линии.",
+    "Drehe den Motor um. Stecke ein 35-cm-Kabel ein. Folge der gelben Linie zurück zum Gehäuse."
+   ],
+   "parts": {},
+   "pages": [
+    63,
+    63
+   ],
+   "cables": {
+    "35 cm": 1
+   },
+   "pictures": [
+    "steps/r3ptar-155.png",
+    "steps/r3ptar-155a.png"
+   ]
+  },
+  {
+   "text": [
+    "Slip the motor onto the first support. Keep the lead between the motor and the black edge of the white cover.",
+    "Skyv motoren på den første støtten. Hold kabelen mellom motoren og den svarte kanten på det hvite dekselet.",
+    "Надень мотор на первую опору. Оставь кабель между мотором и чёрным краем белого кожуха.",
+    "Schiebe den Motor auf die erste Stütze. Führe das Kabel zwischen Motor und schwarzem Rand der weißen Abdeckung."
+   ],
+   "parts": {},
+   "pages": [
+    64,
+    64
+   ],
+   "pictures": [
+    "steps/r3ptar-156.png",
+    "steps/r3ptar-156a.png"
+   ]
+  },
+  {
+   "text": [
+    "Route the cable above the side of the EV3. Plug it into D and leave the screen clear.",
+    "Legg kabelen i en bue over siden av EV3-klossen. Sett den i D og hold skjermen fri.",
+    "Проведи кабель дугой сбоку над блоком EV3. Подключи его к D, не закрывая экран.",
+    "Führe das Kabel im Bogen über die Seite des EV3. Stecke es in D und halte das Display frei."
+   ],
+   "parts": {},
+   "pages": [
+    64,
+    64
+   ],
+   "pictures": [
+    "steps/r3ptar-157.png",
+    "steps/r3ptar-157a.png"
+   ]
+  },
+  {
+   "text": [
+    "Push a blue pin into the long arm from inside, cross end first.",
+    "Trykk en blå pinne inn i den lange armen fra innsiden med kryssenden først.",
+    "Изнутри вставь синий штифт в длинное плечо крестообразным концом вперёд.",
+    "Drücke einen blauen Stift von innen mit dem Kreuzende zuerst in den langen Arm."
+   ],
+   "parts": {
+    "32348-0": 1,
+    "43093-1": 1
+   },
+   "pages": [
+    65,
+    65
+   ],
+   "pictures": [
+    "steps/r3ptar-158.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit the second support over the blue pins and grey axle. Centre the axle between the supports.",
+    "Sett den andre støtten på de blå pinnene og den grå akselen. Sentrer akselen mellom støttene.",
+    "Установи вторую опору на синие штифты и серую ось. Выровняй ось по центру между опорами.",
+    "Setze die zweite Stütze auf die blauen Stifte und die graue Achse. Richte die Achse mittig zwischen den Stützen aus."
+   ],
+   "parts": {},
+   "pages": [
+    65,
+    65
+   ],
+   "pictures": [
+    "steps/r3ptar-159.png",
+    "steps/r3ptar-159a.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the white cover back onto its two black pins. Keep both cables out of the gap.",
+    "Sett det hvite dekselet tilbake på de svarte pinnene. Hold begge kablene utenfor spalten.",
+    "Верни белый кожух на два чёрных штифта. Убери оба кабеля из зазора.",
+    "Drücke die weiße Abdeckung wieder auf die zwei schwarzen Stifte. Halte beide Kabel aus dem Spalt."
+   ],
+   "parts": {},
+   "pages": [
+    65,
+    65
+   ],
+   "pictures": [
+    "steps/r3ptar-160.png",
+    "steps/r3ptar-160a.png"
+   ]
+  },
+  {
+   "text": [
+    "Build the neck on the table. Put two blue pins into the first two holes of a 15-hole beam, short ends first.",
+    "Bygg halsen på bordet. Sett to blå pinner i de to første hullene på en bjelke med 15 hull med kort ende først.",
+    "Собери шею на столе. Вставь синие штифты короткими концами в первые два отверстия балки с 15 отверстиями.",
+    "Baue den Hals auf dem Tisch. Stecke zwei blaue Stifte mit dem kurzen Ende zuerst in die ersten beiden Löcher eines 15er-Balkens."
+   ],
+   "parts": {
+    "32278-0": 1,
+    "6558-1": 2
+   },
+   "pages": [
+    66,
+    66
+   ],
+   "pictures": [
+    "steps/r3ptar-161.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the red piece onto both pins. The cross hole must run along the beam.",
+    "Trykk den røde delen på begge pinnene. Krysshullet skal følge bjelken.",
+    "Надень красную деталь на оба штифта. Крестообразное отверстие направь вдоль балки.",
+    "Drücke das rote Teil auf beide Stifte. Das Kreuzloch verläuft längs des Balkens."
+   ],
+   "parts": {
+    "41678-4": 1
+   },
+   "pages": [
+    66,
+    66
+   ],
+   "pictures": [
+    "steps/r3ptar-162.png"
+   ]
+  },
+  {
+   "text": [
+    "Hold the white tooth between the two red ears. Slide the blade through the top ear and into the tooth.",
+    "Hold den hvite tannen mellom de røde ørene. Skyv bladet gjennom det øverste øret og inn i tannen.",
+    "Зажми белый зуб между красными выступами. Продень лезвие через верхний выступ в зуб.",
+    "Halte den weißen Zahn zwischen die beiden roten Laschen. Schiebe die Klinge durch die obere Lasche in den Zahn."
+   ],
+   "parts": {
+    "98568p02-4": 1,
+    "41669-15": 1
+   },
+   "pages": [
+    66,
+    66
+   ],
+   "pictures": [
+    "steps/r3ptar-163.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the other 15-hole beam over both pins. The ends must line up.",
+    "Trykk den andre bjelken med 15 hull over begge pinnene. Endene skal stå på linje.",
+    "Надень вторую балку с 15 отверстиями на оба штифта. Выровняй концы.",
+    "Drücke den zweiten 15er-Balken auf beide Stifte. Die Enden müssen bündig sein."
+   ],
+   "parts": {
+    "32278-0": 1
+   },
+   "pages": [
+    67,
+    67
+   ],
+   "pictures": [
+    "steps/r3ptar-164.png"
+   ]
+  },
+  {
+   "text": [
+    "Turn the neck over. Slide the red pin halfway into the third hole from the free end. Keep the gap between beams clear.",
+    "Snu halsen. Skyv den røde pinnen halvveis inn i det tredje hullet fra den frie enden. La åpningen mellom bjelkene stå fri.",
+    "Переверни шею. Вставь красный штифт наполовину в третье отверстие от свободного конца. Оставь зазор между балками свободным.",
+    "Drehe den Hals um. Schiebe den roten Stift halb ins dritte Loch vom freien Ende. Lass den Spalt zwischen den Balken frei."
+   ],
+   "parts": {
+    "32054-4": 1
+   },
+   "pages": [
+    67,
+    67
+   ],
+   "pictures": [
+    "steps/r3ptar-165.png",
+    "steps/r3ptar-165a.png"
+   ]
+  },
+  {
+   "text": [
+    "Turn the neck back. Put the black pins in the next two holes beside the blue ends.",
+    "Snu halsen tilbake. Sett de svarte pinnene i de to neste hullene ved siden av de blå endene.",
+    "Снова переверни шею. Поставь чёрные штифты в два следующих отверстия рядом с синими концами.",
+    "Drehe den Hals zurück. Drücke die schwarzen Stifte in die nächsten beiden Löcher neben den blauen Enden."
+   ],
+   "parts": {
+    "2780-0": 2
+   },
+   "pages": [
+    67,
+    67
+   ],
+   "pictures": [
+    "steps/r3ptar-166.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit black pins into holes 1 and 3 of the 7-hole beam.",
+    "Sett svarte pinner i hull 1 og 3 i bjelken med 7 hull.",
+    "Вставь чёрные штифты в первое и третье отверстия балки с 7 отверстиями.",
+    "Stecke schwarze Stifte in Loch 1 und 3 des 7er-Balkens."
+   ],
+   "parts": {
+    "32524-0": 1,
+    "2780-0": 2
+   },
+   "pages": [
+    67,
+    67
+   ],
+   "pictures": [
+    "steps/r3ptar-167.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the last two holes onto the black pins. The lower pins face the motor.",
+    "Trykk de to siste hullene på de svarte pinnene. De nederste pinnene peker mot motoren.",
+    "Надень два последних отверстия на чёрные штифты. Нижние штифты направь к мотору.",
+    "Drücke die letzten beiden Löcher auf die schwarzen Stifte. Die unteren Stifte zeigen zum Motor."
+   ],
+   "parts": {},
+   "pages": [
+    67,
+    67
+   ],
+   "pictures": [
+    "steps/r3ptar-168.png"
+   ]
+  },
+  {
+   "text": [
+    "Turn the red hub to match the two pins. Press the neck onto the hub with the red blade facing forward.",
+    "Drei det røde navet så det passer til de to pinnene. Trykk halsen på navet med det røde bladet vendt framover.",
+    "Поверни красную ступицу под два штифта. Установи шею на ступицу красным лезвием вперёд.",
+    "Drehe die rote Nabe passend zu den beiden Stiften. Drücke den Hals mit der roten Klinge nach vorne auf die Nabe."
+   ],
+   "parts": {},
+   "pages": [
+    68,
+    68
+   ],
+   "pictures": [
+    "steps/r3ptar-169.png",
+    "steps/r3ptar-169a.png"
+   ]
+  },
+  {
+   "text": [
+    "Push two pins into the same holes on the opposite side.",
+    "Trykk to pinner inn i de samme hullene på motsatt side.",
+    "Вставь два штифта в те же отверстия с другой стороны.",
+    "Setze zwei Stifte in die gleichen Löcher der anderen Seite."
+   ],
+   "parts": {
+    "2780-0": 2
+   },
+   "pages": [
+    69,
+    69
+   ],
+   "pictures": [
+    "steps/r3ptar-170.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit black pins into holes 1 and 3 of the 7-hole beam.",
+    "Sett svarte pinner i hull 1 og 3 i bjelken med 7 hull.",
+    "Вставь чёрные штифты в первое и третье отверстия балки с 7 отверстиями.",
+    "Stecke schwarze Stifte in Loch 1 und 3 des 7er-Balkens."
+   ],
+   "parts": {
+    "32524-0": 1,
+    "2780-0": 2
+   },
+   "pages": [
+    69,
+    69
+   ],
+   "pictures": [
+    "steps/r3ptar-171.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the beam onto the neck and push both lower pins into the red hub.",
+    "Trykk bjelken på halsen og sett begge nedre pinner i det røde navet.",
+    "Надень балку на шею и вставь оба нижних штифта в красную ступицу.",
+    "Drücke den Balken auf den Hals und beide unteren Stifte in die rote Nabe."
+   ],
+   "parts": {},
+   "pages": [
+    69,
+    69
+   ],
+   "pictures": [
+    "steps/r3ptar-172.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the cross end of a blue pin into the red connector.",
+    "Trykk kryssenden av en blå pinne inn i den røde koblingen.",
+    "Вставь крестообразный конец синего штифта в красную муфту.",
+    "Drücke das Kreuzende eines blauen Stifts in den roten Verbinder."
+   ],
+   "parts": {
+    "32013-4": 1,
+    "43093-1": 1
+   },
+   "pages": [
+    70,
+    70
+   ],
+   "pictures": [
+    "steps/r3ptar-173.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide the top hole of the white panel over the blue pin.",
+    "Skyv det øverste hullet i det hvite panelet over den blå pinnen.",
+    "Надень верхнее отверстие белой панели на синий штифт.",
+    "Schiebe das obere Loch der weißen Platte über den blauen Stift."
+   ],
+   "parts": {
+    "64683-15": 1
+   },
+   "pages": [
+    70,
+    70
+   ],
+   "pictures": [
+    "steps/r3ptar-174.png"
+   ]
+  },
+  {
+   "text": [
+    "Insert one black pin in the red socket and one in the panel. Both point inwards.",
+    "Sett en svart pinne i den røde holderen og en i panelet. Begge peker inn.",
+    "Вставь чёрный штифт в красное гнездо и ещё один в панель. Оба направь внутрь.",
+    "Stecke je einen schwarzen Stift in den roten Verbinder und die Platte. Beide zeigen nach innen."
+   ],
+   "parts": {
+    "2780-0": 2
+   },
+   "pages": [
+    70,
+    70
+   ],
+   "pictures": [
+    "steps/r3ptar-175.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit the 5-hole beam over the pins using holes 1 and 4. The last hole extends past the white panel.",
+    "Trykk bjelken med 5 hull på pinnene i hull 1 og 4. Det siste hullet stikker forbi det hvite panelet.",
+    "Надень балку с 5 отверстиями на штифты через первое и четвёртое отверстия. Последнее выступает за белую панель.",
+    "Drücke den 5er-Balken mit Loch 1 und 4 auf die Stifte. Das letzte Loch ragt über die weiße Platte hinaus."
+   ],
+   "parts": {
+    "32316-0": 1
+   },
+   "pages": [
+    71,
+    71
+   ],
+   "pictures": [
+    "steps/r3ptar-176.png"
+   ]
+  },
+  {
+   "text": [
+    "Put the tan pin beside the red connector. Fill the two remaining holes with blue pins, short ends first.",
+    "Sett den beige pinnen ved den røde koblingen. Fyll de to siste hullene med blå pinner med kort ende først.",
+    "Вставь бежевый штифт рядом с красной муфтой. Вставь синие штифты короткими концами в два оставшихся отверстия.",
+    "Stecke den beigefarbenen Stift neben den roten Verbinder. Setze die blauen Stifte mit dem kurzen Ende zuerst in die beiden übrigen Löcher."
+   ],
+   "parts": {
+    "6558-1": 2,
+    "32556-19": 1
+   },
+   "pages": [
+    71,
+    71
+   ],
+   "pictures": [
+    "steps/r3ptar-177.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the two blue pins through the motor bracket. The tan pin stays above the motor.",
+    "Trykk de to blå pinnene gjennom motorfestet. Den beige pinnen blir over motoren.",
+    "Вставь оба синих штифта в крепление мотора. Бежевый штифт остаётся над мотором.",
+    "Drücke die beiden blauen Stifte durch den Motorhalter. Der beigefarbene Stift bleibt über dem Motor."
+   ],
+   "parts": {},
+   "pages": [
+    72,
+    72
+   ],
+   "pictures": [
+    "steps/r3ptar-178.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit the grey axle at the straight end. From there, insert blue pins in holes 2, 5 and 7, short ends first.",
+    "Sett den grå akselen i den rette enden. Derfra setter du blå pinner i hull 2, 5 og 7 med korte ender først.",
+    "Вставь серую ось в прямой конец. Отсчитай от неё отверстия 2, 5 и 7 и вставь синие штифты короткими концами вперёд.",
+    "Setze die graue Achse am geraden Ende ein. Setze von dort aus blaue Stifte mit den kurzen Enden zuerst in Loch 2, 5 und 7."
+   ],
+   "parts": {
+    "32271-0": 1,
+    "6558-1": 3,
+    "4519-71": 1
+   },
+   "pages": [
+    73,
+    73
+   ],
+   "pictures": [
+    "steps/r3ptar-179.png",
+    "steps/r3ptar-179a.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the 9-hole straight beam onto the two lower pins. Its long end points down.",
+    "Sett den rette bjelken med 9 hull på de to nederste pinnene. Den lange enden peker ned.",
+    "Надень прямую балку с 9 отверстиями на два нижних штифта. Длинный конец направь вниз.",
+    "Drücke den geraden 9er-Balken auf die beiden unteren Stifte. Das lange Ende weist nach unten."
+   ],
+   "parts": {
+    "40490-0": 1
+   },
+   "pages": [
+    73,
+    73
+   ],
+   "pictures": [
+    "steps/r3ptar-180.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide the 5-hole straight beam over the axle and the upper pin. Leave two empty spaces between the straight beams.",
+    "Tre den rette bjelken med 5 hull på akselen og den øverste pinnen. La det stå to tomme plasser mellom de rette bjelkene.",
+    "Надень прямую балку с 5 отверстиями на ось и верхний штифт. Между прямыми балками оставь два пустых места.",
+    "Schiebe den geraden 5er-Balken auf die Achse und den oberen Stift. Lass zwischen den geraden Balken zwei Plätze frei."
+   ],
+   "parts": {
+    "32316-0": 1
+   },
+   "pages": [
+    73,
+    73
+   ],
+   "pictures": [
+    "steps/r3ptar-181.png"
+   ]
+  },
+  {
+   "text": [
+    "Match both bends. Press the second angled beam over the axle and all three pins.",
+    "Rett inn begge knekkene. Trykk den andre knekkbjelken på akselen og alle tre pinnene.",
+    "Совмести изгибы. Надень вторую угловую балку на ось и все три штифта.",
+    "Lege die Knicke übereinander. Drücke den zweiten Winkelbalken auf die Achse und alle drei Stifte."
+   ],
+   "parts": {
+    "32271-0": 1
+   },
+   "pages": [
+    73,
+    73
+   ],
+   "pictures": [
+    "steps/r3ptar-182.png"
+   ]
+  },
+  {
+   "text": [
+    "Push the free end of the 9-hole beam onto the tan pin. The link must pivot freely.",
+    "Trykk den frie enden av bjelken med 9 hull på den beige pinnen. Leddet må kunne svinge fritt.",
+    "Надень свободный конец балки с 9 отверстиями на бежевый штифт. Тяга должна свободно поворачиваться.",
+    "Drücke das freie Ende des 9er-Balkens auf den beigefarbenen Stift. Die Strebe muss frei schwenken."
+   ],
+   "parts": {},
+   "pages": [
+    73,
+    73
+   ],
+   "pictures": [
+    "steps/r3ptar-183.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the cross end of a blue pin into the red connector.",
+    "Trykk kryssenden av en blå pinne inn i den røde koblingen.",
+    "Вставь крестообразный конец синего штифта в красную муфту.",
+    "Drücke das Kreuzende eines blauen Stifts in den roten Verbinder."
+   ],
+   "parts": {
+    "32013-4": 1,
+    "43093-1": 1
+   },
+   "pages": [
+    74,
+    74
+   ],
+   "pictures": [
+    "steps/r3ptar-184.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide the top hole of the white panel over the blue pin.",
+    "Skyv det øverste hullet i det hvite panelet over den blå pinnen.",
+    "Надень верхнее отверстие белой панели на синий штифт.",
+    "Schiebe das obere Loch der weißen Platte über den blauen Stift."
+   ],
+   "parts": {
+    "64391-15": 1
+   },
+   "pages": [
+    74,
+    74
+   ],
+   "pictures": [
+    "steps/r3ptar-185.png"
+   ]
+  },
+  {
+   "text": [
+    "Insert one black pin in the red socket and one in the panel. Both point inwards.",
+    "Sett en svart pinne i den røde holderen og en i panelet. Begge peker inn.",
+    "Вставь чёрный штифт в красное гнездо и ещё один в панель. Оба направь внутрь.",
+    "Stecke je einen schwarzen Stift in den roten Verbinder und die Platte. Beide zeigen nach innen."
+   ],
+   "parts": {
+    "2780-0": 2
+   },
+   "pages": [
+    75,
+    75
+   ],
+   "pictures": [
+    "steps/r3ptar-186.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit the 5-hole beam over the pins using holes 1 and 4. The last hole extends past the white panel.",
+    "Trykk bjelken med 5 hull på pinnene i hull 1 og 4. Det siste hullet stikker forbi det hvite panelet.",
+    "Надень балку с 5 отверстиями на штифты через первое и четвёртое отверстия. Последнее выступает за белую панель.",
+    "Drücke den 5er-Balken mit Loch 1 und 4 auf die Stifte. Das letzte Loch ragt über die weiße Platte hinaus."
+   ],
+   "parts": {
+    "32316-0": 1
+   },
+   "pages": [
+    75,
+    75
+   ],
+   "pictures": [
+    "steps/r3ptar-187.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the second panel onto all three pins. Check that both white panels slope the same way.",
+    "Trykk det andre panelet på alle tre pinnene. Kontroller at begge hvite paneler heller samme vei.",
+    "Надень вторую панель на все три штифта. Проверь, что обе белые панели наклонены одинаково.",
+    "Drücke die zweite Platte auf alle drei Stifte. Beide weißen Platten sollen gleich geneigt sein."
+   ],
+   "parts": {},
+   "pages": [
+    76,
+    76
+   ],
+   "pictures": [
+    "steps/r3ptar-188.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide the third 15-hole beam down between the neck beams. Align its end hole with the red pin.",
+    "Skyv den tredje bjelken med 15 hull ned mellom halsbjelkene. Rett inn endehullet mot den røde pinnen.",
+    "Вставь третью балку с 15 отверстиями сверху между балками шеи. Совмести крайнее отверстие с красным штифтом.",
+    "Schiebe den dritten 15er-Balken von oben zwischen die Halsbalken. Richte das Endloch am roten Stift aus."
+   ],
+   "parts": {
+    "32278-0": 1
+   },
+   "pages": [
+    77,
+    77
+   ],
+   "pictures": [
+    "steps/r3ptar-189.png"
+   ]
+  },
+  {
+   "text": [
+    "Push the red pin into the middle beam. You will pull this pin out later.",
+    "Skyv den røde pinnen inn i midtbjelken. Du skal trekke denne pinnen ut senere.",
+    "Вдвинь красный штифт в среднюю балку. Позже его нужно будет вынуть.",
+    "Schiebe den roten Stift in den mittleren Balken. Du ziehst ihn später wieder heraus."
+   ],
+   "parts": {},
+   "pages": [
+    77,
+    77
+   ],
+   "pictures": [
+    "steps/r3ptar-190.png",
+    "steps/r3ptar-190a.png"
+   ]
+  },
+  {
+   "text": [
+    "Build the head support on the table. Put blue pins into holes 1 and 3 of a 13-hole beam, short ends first.",
+    "Bygg hodestøtten på bordet. Sett blå pinner med kort ende først i hull 1 og 3 på en bjelke med 13 hull.",
+    "Собери опору головы на столе. Вставь синие штифты короткими концами в отверстия 1 и 3 балки с 13 отверстиями.",
+    "Baue die Kopfstütze auf dem Tisch. Stecke blaue Stifte mit dem kurzen Ende zuerst in Loch 1 und 3 eines 13er-Balkens."
+   ],
+   "parts": {
+    "41239-0": 1,
+    "6558-1": 2
+   },
+   "pages": [
+    78,
+    78
+   ],
+   "pictures": [
+    "steps/r3ptar-191.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide the long arm over the pins. The short arm sticks out above the end of the beam.",
+    "Skyv den lange armen over pinnene. Den korte armen stikker ut over enden av bjelken.",
+    "Надень длинное плечо на штифты. Короткое должно выступать над концом балки.",
+    "Schiebe den langen Arm über die Stifte. Der kurze Arm ragt über das Ende des Balkens."
+   ],
+   "parts": {
+    "32526-0": 1
+   },
+   "pages": [
+    78,
+    78
+   ],
+   "pictures": [
+    "steps/r3ptar-192.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the second 13-hole beam onto the blue pins. Match the two long ends.",
+    "Trykk den andre bjelken med 13 hull på de blå pinnene. Rett inn de lange endene.",
+    "Надень вторую балку с 13 отверстиями на синие штифты. Выровняй длинные концы.",
+    "Drücke den zweiten 13er-Balken auf die blauen Stifte. Richte die langen Enden aus."
+   ],
+   "parts": {
+    "41239-0": 1
+   },
+   "pages": [
+    78,
+    78
+   ],
+   "pictures": [
+    "steps/r3ptar-193.png"
+   ]
+  },
+  {
+   "text": [
+    "Point the short arm at the top towards the long centre beam of the head.\nFit the 5L beam between the two 13L beams. Align its top hole with the third hole from the bottom on each side.\nHold until the next axle is in.",
+    "La den korte armen øverst peke mot den lange midtbjelken i hodet.\nPlasser 5L-bjelken mellom de to 13L-bjelkene. Rett inn det øverste hullet på 5L-bjelken mot det tredje hullet nedenfra på hver side.\nHold fast til neste aksling er på plass.",
+    "Направь короткое плечо наверху к длинной центральной балке головы.\nПомести балку 5L между двумя балками 13L. Совмести верхнее отверстие балки 5L с третьим отверстием снизу с каждой стороны.\nПридерживай детали до установки следующей оси.",
+    "Richte den kurzen Arm oben zum langen Mittelbalken des Kopfes aus.\nSetze den 5L-Balken zwischen die beiden 13L-Balken. Richte sein oberstes Loch auf beiden Seiten am dritten Loch von unten aus.\nHalte alles fest, bis die nächste Achse sitzt."
+   ],
+   "parts": {},
+   "pages": [
+    78,
+    78
+   ],
+   "pictures": [
+    "steps/r3ptar-194.png",
+    "steps/r3ptar-194a.png"
+   ]
+  },
+  {
+   "text": [
+    "Push two grey 5L axles into the red connector until flush.",
+    "Skyv to grå 5L-aksler inn i den røde koblingen til endene er i flukt.",
+    "Вставь две серые оси 5L в красную муфту заподлицо.",
+    "Schiebe zwei graue 5L-Achsen bündig in den roten Verbinder."
+   ],
+   "parts": {
+    "32184-4": 1,
+    "32073-71": 2
+   },
+   "pages": [
+    78,
+    78
+   ],
+   "pictures": [
+    "steps/r3ptar-195.png",
+    "steps/r3ptar-195a.png"
+   ]
+  },
+  {
+   "text": [
+    "Feed one axle through the neck beams and the other through the head support. Push both all the way in.",
+    "Før én aksel gjennom halsbjelkene og den andre gjennom hodestøtten. Trykk begge helt inn.",
+    "Продень одну ось через балки шеи, а другую через опору головы. Вставь обе до упора.",
+    "Führe eine Achse durch die Halsbalken und die andere durch die Kopfstütze. Schiebe beide ganz hinein."
+   ],
+   "parts": {},
+   "pages": [
+    79,
+    79
+   ],
+   "pictures": [
+    "steps/r3ptar-196.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the second red connector onto both ends. Check that the neck can pivot.",
+    "Trykk den andre røde koblingen på begge endene. Sjekk at halsen kan bevege seg.",
+    "Надень вторую красную муфту на оба конца. Проверь подвижность шарнира шеи.",
+    "Drücke den zweiten roten Verbinder auf beide Enden. Prüfe, ob der Hals schwenken kann."
+   ],
+   "parts": {
+    "32184-4": 1
+   },
+   "pages": [
+    80,
+    80
+   ],
+   "pictures": [
+    "steps/r3ptar-197.png",
+    "steps/r3ptar-197a.png"
+   ]
+  },
+  {
+   "text": [
+    "Push the tan pin into the end hole of a 7-hole beam, short end first.",
+    "Sett den beige pinnen i endehullet på en bjelke med 7 hull, kort ende først.",
+    "Вставь бежевый штифт в крайнее отверстие балки с 7 отверстиями коротким концом вперёд.",
+    "Drücke den beigen Stift mit dem kurzen Ende zuerst ins Endloch eines 7er-Balkens."
+   ],
+   "parts": {
+    "32524-0": 1,
+    "32556-19": 1
+   },
+   "pages": [
+    81,
+    81
+   ],
+   "pictures": [
+    "steps/r3ptar-198.png"
+   ]
+  },
+  {
+   "text": [
+    "Count from the tan pin. Fit blue pins in holes 5 and 6 from the same side, short ends first.",
+    "Tell fra den beige pinnen. Sett blå pinner i hull 5 og 6 fra samme side med korte ender først.",
+    "Считай от бежевого штифта. Вставь синие штифты с той же стороны в отверстия 5 и 6 короткими концами вперёд.",
+    "Zähle vom beigen Stift aus. Setze blaue Stifte von derselben Seite mit dem kurzen Ende zuerst in Loch 5 und 6."
+   ],
+   "parts": {
+    "6558-1": 2
+   },
+   "pages": [
+    81,
+    81
+   ],
+   "pictures": [
+    "steps/r3ptar-199.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide a 3L axle into the black socket until flush.",
+    "Skyv en 3L-aksel inn i den svarte holderen til enden er i flukt.",
+    "Вставь ось 3L в чёрное гнездо заподлицо.",
+    "Schiebe eine 3L-Achse bündig in die schwarze Aufnahme."
+   ],
+   "parts": {
+    "60483-0": 1,
+    "4519-71": 1
+   },
+   "pages": [
+    81,
+    81
+   ],
+   "pictures": [
+    "steps/r3ptar-200.png",
+    "steps/r3ptar-200a.png"
+   ]
+  },
+  {
+   "text": [
+    "Add the red block and then the red point. Aim the point along the block.",
+    "Sett på den røde klossen og deretter den røde spissen. La spissen følge klossen.",
+    "Надень красный блок, затем красный наконечник. Направь остриё вдоль блока.",
+    "Schiebe den roten Block und danach die rote Spitze auf. Richte die Spitze längs des Blocks aus."
+   ],
+   "parts": {
+    "42003-4": 1,
+    "41669-4": 1
+   },
+   "pages": [
+    81,
+    81
+   ],
+   "pictures": [
+    "steps/r3ptar-201.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide the red block over the blue pins. The tip points away from the tan pin.",
+    "Tre den røde klossen på de blå pinnene. Spissen vender bort fra den beige pinnen.",
+    "Надень красный блок на синие штифты. Направь остриё от бежевого штифта.",
+    "Schiebe den roten Block über die blauen Stifte. Die Spitze zeigt vom beigefarbenen Stift weg."
+   ],
+   "parts": {},
+   "pages": [
+    81,
+    81
+   ],
+   "pictures": [
+    "steps/r3ptar-202.png"
+   ]
+  },
+  {
+   "text": [
+    "Push the tan pin through the fifth hole from the top of the long middle beam.",
+    "Skyv den beige pinnen gjennom det femte hullet ovenfra i den lange midtbjelken.",
+    "Вставь бежевый штифт в пятое отверстие сверху длинной средней балки.",
+    "Schiebe den beigefarbenen Stift durch das fünfte Loch von oben im langen Mittelbalken."
+   ],
+   "parts": {},
+   "pages": [
+    82,
+    82
+   ],
+   "pictures": [
+    "steps/r3ptar-203.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit the other 7-hole beam over all three pins.",
+    "Trykk den andre bjelken med 7 hull på alle tre pinnene.",
+    "Надень вторую балку с 7 отверстиями на все три штифта.",
+    "Drücke den zweiten 7er-Balken auf alle drei Stifte."
+   ],
+   "parts": {
+    "32524-0": 1
+   },
+   "pages": [
+    82,
+    82
+   ],
+   "pictures": [
+    "steps/r3ptar-204.png"
+   ]
+  },
+  {
+   "text": [
+    "Centre a blue pin in the third hole from the top, long end first.",
+    "Sentrer en blå pinne i tredje hull ovenfra, lang ende først.",
+    "Вставь синий штифт в третье отверстие сверху длинным концом вперёд и выровняй по центру.",
+    "Setze einen blauen Stift mit dem langen Ende zuerst mittig ins dritte Loch von oben."
+   ],
+   "parts": {
+    "6558-1": 1
+   },
+   "pages": [
+    83,
+    83
+   ],
+   "pictures": [
+    "steps/r3ptar-205.png"
+   ]
+  },
+  {
+   "text": [
+    "Push a grey pin in from outside on each side of the jaw, beside the tan pivot.",
+    "Sett en grå pinne i kjeven fra utsiden på hver side ved det beige leddet.",
+    "Снаружи вставь по серому штифту с обеих сторон челюсти рядом с бежевым шарниром.",
+    "Drücke auf jeder Kieferseite neben dem beigen Gelenk einen grauen Stift von außen hinein."
+   ],
+   "parts": {
+    "3673-71": 2
+   },
+   "pages": [
+    83,
+    83
+   ],
+   "pictures": [
+    "steps/r3ptar-206.png",
+    "steps/r3ptar-206a.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide two white fangs onto each end of the blue pin. Angle the tips down towards the tongue.",
+    "Sett to hvite hoggtenner på hver ende av den blå pinnen. Vinkle spissene ned mot tungen.",
+    "Надень по два белых клыка на каждый конец синего штифта. Направь острые концы вниз к языку.",
+    "Schiebe je zwei weiße Zähne auf die Enden des blauen Stifts. Neige die Spitzen zur Zunge."
+   ],
+   "parts": {
+    "98347-15": 4
+   },
+   "pages": [
+    84,
+    84
+   ],
+   "pictures": [
+    "steps/r3ptar-207.png",
+    "steps/r3ptar-207a.png"
+   ]
+  },
+  {
+   "text": [
+    "On the table, centre a 3L and a 5L axle in a red connector.",
+    "Sentrer en 3L- og en 5L-aksel i en rød kobling på bordet.",
+    "На столе установи оси 3L и 5L по центру красной муфты.",
+    "Richte auf dem Tisch eine 3L- und eine 5L-Achse mittig in einem roten Verbinder aus."
+   ],
+   "parts": {
+    "32184-4": 1,
+    "4519-71": 1,
+    "32073-71": 1
+   },
+   "pages": [
+    85,
+    85
+   ],
+   "pictures": [
+    "steps/r3ptar-208.png",
+    "steps/r3ptar-208a.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit the 9-hole beam to both axles, long axle at the end. Slide a red tooth onto that end.",
+    "Sett bjelken med 9 hull på begge akslene med den lange akselen ytterst. Tre en rød tann på den lange akselen.",
+    "Надень балку с 9 отверстиями на обе оси, длинную продень через крайнее отверстие. Надень красный зуб на длинную ось.",
+    "Schiebe den 9er-Balken über beide Achsen, die lange ins Endloch. Schiebe einen roten Zahn auf die lange Achse."
+   ],
+   "parts": {
+    "40490-0": 1,
+    "41669-4": 1
+   },
+   "pages": [
+    85,
+    85
+   ],
+   "pictures": [
+    "steps/r3ptar-209.png"
+   ]
+  },
+  {
+   "text": [
+    "Count from the tooth. Fit blue pins in holes 4 and 6 from inside, short ends first.",
+    "Tell fra tannen. Sett blå pinner innenfra i hull 4 og 6 med korte ender først.",
+    "Считай от зуба. Вставь синие штифты изнутри в отверстия 4 и 6 короткими концами вперёд.",
+    "Zähle vom Zahn aus. Setze blaue Stifte von innen mit den kurzen Enden zuerst in Loch 4 und 6."
+   ],
+   "parts": {
+    "6558-1": 2
+   },
+   "pages": [
+    86,
+    86
+   ],
+   "pictures": [
+    "steps/r3ptar-210.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the infrared sensor onto both pins. Its dark lenses face the red tooth.",
+    "Trykk den infrarøde sensoren på begge pinnene. De mørke linsene vender mot den røde tannen.",
+    "Надень инфракрасный датчик на оба штифта. Направь тёмные линзы к красному зубу.",
+    "Drücke den Infrarotsensor auf beide Stifte. Seine dunklen Linsen zeigen zum roten Zahn."
+   ],
+   "parts": {
+    "95654-15": 1
+   },
+   "pages": [
+    86,
+    86
+   ],
+   "pictures": [
+    "steps/r3ptar-211.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the second 9-hole beam over both axles and blue pins. Add the second red tooth.",
+    "Trykk den andre bjelken med 9 hull på begge aksler og blå pinner. Sett på den andre røde tannen.",
+    "Надень вторую балку с 9 отверстиями на обе оси и синие штифты. Установи второй красный зуб.",
+    "Drücke den zweiten 9er-Balken auf beide Achsen und blauen Stifte. Setze den zweiten roten Zahn auf."
+   ],
+   "parts": {
+    "40490-0": 1,
+    "41669-4": 1
+   },
+   "pages": [
+    87,
+    87
+   ],
+   "pictures": [
+    "steps/r3ptar-212.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit a black pin on each side of the sensor, above the beams.",
+    "Sett en svart pinne på hver side av sensoren over bjelkene.",
+    "Вставь по чёрному штифту с каждой стороны датчика над балками.",
+    "Stecke über den Balken auf jeder Seite des Sensors einen schwarzen Stift ein."
+   ],
+   "parts": {
+    "2780-0": 2
+   },
+   "pages": [
+    87,
+    87
+   ],
+   "pictures": [
+    "steps/r3ptar-213.png"
+   ]
+  },
+  {
+   "text": [
+    "Set the head over the two upright beams. Match the two rear holes to the two pivots. Support the head until both axles are in.",
+    "Sett hodet over de to stående bjelkene. Rett inn de to bakre hullene mot leddene. Støtt hodet til begge akslene er på plass.",
+    "Поставь голову на обе вертикальные балки. Совмести задние отверстия с двумя шарнирами. Придерживай голову до установки обеих осей.",
+    "Setze den Kopf über beide senkrechten Balken. Richte die hinteren Löcher an den Gelenken aus. Halte den Kopf, bis beide Achsen sitzen."
+   ],
+   "parts": {},
+   "pages": [
+    88,
+    88
+   ],
+   "pictures": [
+    "steps/r3ptar-214.png"
+   ]
+  },
+  {
+   "text": [
+    "Press one red bush onto the 5L axle. Slide it through both beams and the top hole of the neck.",
+    "Sett en rød bøssing på 5L-akselen. Før akselen gjennom begge bjelker og øverste hull i halsen.",
+    "Надень красную втулку на ось 5L. Продень её через обе балки и верхнее отверстие шеи.",
+    "Drücke eine rote Buchse auf die 5L-Achse. Schiebe sie durch beide Balken und das oberste Halsloch."
+   ],
+   "parts": {
+    "32073-71": 1,
+    "3713-4": 1
+   },
+   "pages": [
+    88,
+    88
+   ],
+   "pictures": [
+    "steps/r3ptar-215.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit the other red bush. The head must still tip freely.",
+    "Sett på den andre røde bøssingen. Hodet må fortsatt kunne vippe fritt.",
+    "Надень вторую красную втулку. Голова должна свободно наклоняться.",
+    "Setze die zweite rote Buchse auf. Der Kopf muss sich noch frei neigen lassen."
+   ],
+   "parts": {
+    "3713-4": 1
+   },
+   "pages": [
+    88,
+    88
+   ],
+   "pictures": [
+    "steps/r3ptar-216.png",
+    "steps/r3ptar-216a.png"
+   ]
+  },
+  {
+   "text": [
+    "Push the 5L axle into the cross hole at the long end until flush.",
+    "Skyv 5L-akselen inn i krysshullet i den lange enden til den er i flukt.",
+    "Вставь ось 5L заподлицо в крестообразное отверстие на длинном конце.",
+    "Schiebe die 5L-Achse bündig ins Kreuzloch am langen Ende."
+   ],
+   "parts": {
+    "32348-0": 1,
+    "32073-71": 1
+   },
+   "pages": [
+    89,
+    89
+   ],
+   "pictures": [
+    "steps/r3ptar-217.png",
+    "steps/r3ptar-217a.png"
+   ]
+  },
+  {
+   "text": [
+    "Line up the axle with the rear holes of the head and the L beam inside. Catch the grey jaw pin at the other end.",
+    "Rett inn akselen mot de bakre hullene i hodet og L-bjelken inni. Fest den andre enden på den grå kjevepinnen.",
+    "Совмести ось с задними отверстиями головы и внутренней Г-образной балкой. Надень другой конец на серый штифт челюсти.",
+    "Richte die Achse an den hinteren Kopflöchern und dem inneren L-Balken aus. Stecke das andere Ende auf den grauen Stift des Kiefers."
+   ],
+   "parts": {},
+   "pages": [
+    89,
+    89
+   ],
+   "pictures": [
+    "steps/r3ptar-218.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the other bent beam over the axle and the second grey pin.",
+    "Trykk den andre knekkbjelken på akselen og den andre grå pinnen.",
+    "Надень вторую угловую балку на ось и второй серый штифт.",
+    "Drücke den anderen Winkelbalken auf die Achse und den zweiten grauen Stift."
+   ],
+   "parts": {
+    "32348-0": 1
+   },
+   "pages": [
+    89,
+    89
+   ],
+   "pictures": [
+    "steps/r3ptar-219.png",
+    "steps/r3ptar-219a.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit two black pins in each 13-hole beam. Count holes 2 and 4 from the top.",
+    "Sett to svarte pinner i hver bjelke med 13 hull. Tell hull 2 og 4 ovenfra.",
+    "Вставь по два чёрных штифта в каждую балку с 13 отверстиями. Считай отверстия 2 и 4 сверху.",
+    "Drücke zwei schwarze Stifte in jeden 13er-Balken. Zähle Loch 2 und 4 von oben."
+   ],
+   "parts": {
+    "2780-0": 4
+   },
+   "pages": [
+    90,
+    90
+   ],
+   "pictures": [
+    "steps/r3ptar-220.png",
+    "steps/r3ptar-220a.png"
+   ]
+  },
+  {
+   "text": [
+    "Centre a blue pin in the L beam above the two black beams, long end first.",
+    "Sentrer en blå pinne i L-bjelken over de to svarte bjelkene med lang ende først.",
+    "Вставь синий штифт длинным концом вперёд по центру Г-образной балки над двумя чёрными балками.",
+    "Setze einen blauen Stift mit dem langen Ende zuerst mittig in den L-Balken über den beiden schwarzen Balken."
+   ],
+   "parts": {
+    "6558-1": 1
+   },
+   "pages": [
+    90,
+    90
+   ],
+   "pictures": [
+    "steps/r3ptar-221.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide the blade into the red socket. The toothed edge faces out.",
+    "Skyv bladet inn i den røde holderen. Tannkanten vender utover.",
+    "Вставь лезвие в красный держатель. Зубчатый край должен смотреть наружу.",
+    "Stecke die Klinge in die rote Aufnahme. Die gezahnte Kante zeigt nach außen."
+   ],
+   "parts": {
+    "6536-4": 1,
+    "98568p02-4": 1
+   },
+   "pages": [
+    91,
+    91
+   ],
+   "pictures": [
+    "steps/r3ptar-222.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the socket onto the blue pin. Angle the blade down the back of the neck.",
+    "Trykk holderen på den blå pinnen. Vipp bladet ned langs baksiden av halsen.",
+    "Надень держатель на синий штифт. Наклони лезвие вниз вдоль задней стороны шеи.",
+    "Drücke die Aufnahme auf den blauen Stift. Neige die Klinge an der Halsrückseite nach unten."
+   ],
+   "parts": {},
+   "pages": [
+    91,
+    91
+   ],
+   "pictures": [
+    "steps/r3ptar-223.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide the blade into the red socket. The toothed edge faces out.",
+    "Skyv bladet inn i den røde holderen. Tannkanten vender utover.",
+    "Вставь лезвие в красный держатель. Зубчатый край должен смотреть наружу.",
+    "Stecke die Klinge in die rote Aufnahme. Die gezahnte Kante zeigt nach außen."
+   ],
+   "parts": {
+    "6536-4": 1,
+    "98568p02-4": 1
+   },
+   "pages": [
+    91,
+    91
+   ],
+   "pictures": [
+    "steps/r3ptar-224.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the socket onto the blue pin. Angle the blade down the back of the neck.",
+    "Trykk holderen på den blå pinnen. Vipp bladet ned langs baksiden av halsen.",
+    "Надень держатель на синий штифт. Наклони лезвие вниз вдоль задней стороны шеи.",
+    "Drücke die Aufnahme auf den blauen Stift. Neige die Klinge an der Halsrückseite nach unten."
+   ],
+   "parts": {},
+   "pages": [
+    91,
+    91
+   ],
+   "pictures": [
+    "steps/r3ptar-225.png"
+   ]
+  },
+  {
+   "text": [
+    "Put the cross end of the blue pin into the red tooth.",
+    "Sett kryssenden av den blå pinnen i den røde tannen.",
+    "Вставь крестообразный конец синего штифта в красный зуб.",
+    "Stecke das Kreuzende des blauen Stifts in den roten Zahn."
+   ],
+   "parts": {
+    "43093-1": 1,
+    "41669-4": 1
+   },
+   "pages": [
+    92,
+    92
+   ],
+   "pictures": [
+    "steps/r3ptar-226.png"
+   ]
+  },
+  {
+   "text": [
+    "Push the white panel onto the round end. Turn the tooth towards the jaw.",
+    "Trykk det hvite panelet på den runde enden. Vri tannen mot kjeven.",
+    "Надень белую панель на круглый конец. Поверни зуб к челюсти.",
+    "Drücke die weiße Verkleidung auf das runde Ende. Drehe den Zahn zum Kiefer."
+   ],
+   "parts": {
+    "64393-15": 1
+   },
+   "pages": [
+    92,
+    92
+   ],
+   "pictures": [
+    "steps/r3ptar-227.png"
+   ]
+  },
+  {
+   "text": [
+    "Clip the panel to both black pins with the narrow end down.",
+    "Trykk panelet på begge svarte pinner med den smale enden ned.",
+    "Установи панель на оба чёрных штифта узким концом вниз.",
+    "Drücke die Verkleidung mit dem schmalen Ende nach unten auf beide schwarzen Stifte."
+   ],
+   "parts": {},
+   "pages": [
+    92,
+    92
+   ],
+   "pictures": [
+    "steps/r3ptar-228.png"
+   ]
+  },
+  {
+   "text": [
+    "Put the cross end of the blue pin into the red tooth.",
+    "Sett kryssenden av den blå pinnen i den røde tannen.",
+    "Вставь крестообразный конец синего штифта в красный зуб.",
+    "Stecke das Kreuzende des blauen Stifts in den roten Zahn."
+   ],
+   "parts": {
+    "43093-1": 1,
+    "41669-4": 1
+   },
+   "pages": [
+    93,
+    93
+   ],
+   "pictures": [
+    "steps/r3ptar-229.png"
+   ]
+  },
+  {
+   "text": [
+    "Push the white panel onto the round end. Turn the tooth towards the jaw.",
+    "Trykk det hvite panelet på den runde enden. Vri tannen mot kjeven.",
+    "Надень белую панель на круглый конец. Поверни зуб к челюсти.",
+    "Drücke die weiße Verkleidung auf das runde Ende. Drehe den Zahn zum Kiefer."
+   ],
+   "parts": {
+    "64681-15": 1
+   },
+   "pages": [
+    93,
+    93
+   ],
+   "pictures": [
+    "steps/r3ptar-230.png"
+   ]
+  },
+  {
+   "text": [
+    "Clip the panel to both black pins with the narrow end down.",
+    "Trykk panelet på begge svarte pinner med den smale enden ned.",
+    "Установи панель на оба чёрных штифта узким концом вниз.",
+    "Drücke die Verkleidung mit dem schmalen Ende nach unten auf beide schwarzen Stifte."
+   ],
+   "parts": {},
+   "pages": [
+    93,
+    93
+   ],
+   "pictures": [
+    "steps/r3ptar-231.png"
+   ]
+  },
+  {
+   "text": [
+    "Connect the infrared sensor to port 4 with a 50 cm cable. Lay it flat between the two bent beams. Leave a loop for the head to move.",
+    "Koble den infrarøde sensoren til port 4 med en 50 cm kabel. Legg den flatt mellom de to knekkbjelkene. La hodet ha en slakk kabelbue.",
+    "Подключи инфракрасный датчик к порту 4 кабелем 50 см. Уложи кабель плашмя между угловыми балками. Оставь петлю для движения головы.",
+    "Verbinde den Infrarotsensor über ein 50-cm-Kabel mit Anschluss 4. Lege es flach zwischen die Winkelbalken. Lass eine Schlaufe für die Kopfbewegung."
+   ],
+   "parts": {},
+   "pages": [
+    94,
+    94
+   ],
+   "cables": {
+    "50 cm": 1
+   },
+   "pictures": [
+    "steps/r3ptar-232.png",
+    "steps/r3ptar-232a.png",
+    "steps/r3ptar-232b.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit a 3L axle across the cable. Keep the cable flat between the axle and the straight beam.",
+    "Sett en 3L-aksel på tvers over kabelen. Hold kabelen flat mellom akselen og den rette bjelken.",
+    "Вставь ось 3L поперёк кабеля. Кабель должен лежать плашмя между осью и прямой балкой.",
+    "Schiebe eine 3L-Achse quer über das Kabel. Halte das Kabel flach zwischen Achse und geradem Balken."
+   ],
+   "parts": {
+    "4519-71": 1
+   },
+   "pages": [
+    94,
+    94
+   ],
+   "pictures": [
+    "steps/r3ptar-233.png",
+    "steps/r3ptar-233a.png"
+   ]
+  },
+  {
+   "text": [
+    "Put a red 2L axle halfway into a red connector.",
+    "Skyv en rød 2L-aksel halvveis inn i en rød kobling.",
+    "Вставь красную ось 2L наполовину в красную муфту.",
+    "Schiebe eine rote 2L-Achse zur Hälfte in einen roten Verbinder."
+   ],
+   "parts": {
+    "32184-4": 1,
+    "32062-4": 1
+   },
+   "pages": [
+    95,
+    95
+   ],
+   "pictures": [
+    "steps/r3ptar-234.png",
+    "steps/r3ptar-234a.png"
+   ]
+  },
+  {
+   "text": [
+    "Add a second connector beside the first. Line up both ends.",
+    "Sett en ny kobling ved siden av den første. Rett inn begge endene.",
+    "Надень вторую муфту рядом с первой. Выровняй концы.",
+    "Setze einen zweiten Verbinder neben den ersten. Richte beide Enden aus."
+   ],
+   "parts": {
+    "32184-4": 1
+   },
+   "pages": [
+    95,
+    95
+   ],
+   "pictures": [
+    "steps/r3ptar-235.png"
+   ]
+  },
+  {
+   "text": [
+    "At the other end, push the blue pin into the outer connector, cross end first.",
+    "I den andre enden skyver du den blå pinnen inn i den ytterste koblingen med kryssenden først.",
+    "С другого конца вставь синий штифт в наружную муфту крестообразным концом вперёд.",
+    "Drücke am anderen Ende den blauen Stift mit dem Kreuzende zuerst in den äußeren Verbinder."
+   ],
+   "parts": {
+    "43093-1": 1
+   },
+   "pages": [
+    95,
+    95
+   ],
+   "pictures": [
+    "steps/r3ptar-236.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the inner connector onto the black pin at the back of the sensor. Keep the blue pin above the red axle.",
+    "Trykk den innerste koblingen på den svarte pinnen bak på sensoren. Hold den blå pinnen over den røde akselen.",
+    "Надень внутреннюю муфту на чёрный штифт сзади датчика. Синий штифт должен быть над красной осью.",
+    "Drücke den inneren Verbinder auf den schwarzen Stift hinten am Sensor. Halte den blauen Stift über der roten Achse."
+   ],
+   "parts": {},
+   "pages": [
+    95,
+    95
+   ],
+   "pictures": [
+    "steps/r3ptar-237.png"
+   ]
+  },
+  {
+   "text": [
+    "Put a red 2L axle halfway into a red connector.",
+    "Skyv en rød 2L-aksel halvveis inn i en rød kobling.",
+    "Вставь красную ось 2L наполовину в красную муфту.",
+    "Schiebe eine rote 2L-Achse zur Hälfte in einen roten Verbinder."
+   ],
+   "parts": {
+    "32184-4": 1,
+    "32062-4": 1
+   },
+   "pages": [
+    95,
+    95
+   ],
+   "pictures": [
+    "steps/r3ptar-238.png",
+    "steps/r3ptar-238a.png"
+   ]
+  },
+  {
+   "text": [
+    "Add a second connector beside the first. Line up both ends.",
+    "Sett en ny kobling ved siden av den første. Rett inn begge endene.",
+    "Надень вторую муфту рядом с первой. Выровняй концы.",
+    "Setze einen zweiten Verbinder neben den ersten. Richte beide Enden aus."
+   ],
+   "parts": {
+    "32184-4": 1
+   },
+   "pages": [
+    95,
+    95
+   ],
+   "pictures": [
+    "steps/r3ptar-239.png"
+   ]
+  },
+  {
+   "text": [
+    "At the other end, push the blue pin into the outer connector, cross end first.",
+    "I den andre enden skyver du den blå pinnen inn i den ytterste koblingen med kryssenden først.",
+    "С другого конца вставь синий штифт в наружную муфту крестообразным концом вперёд.",
+    "Drücke am anderen Ende den blauen Stift mit dem Kreuzende zuerst in den äußeren Verbinder."
+   ],
+   "parts": {
+    "43093-1": 1
+   },
+   "pages": [
+    95,
+    95
+   ],
+   "pictures": [
+    "steps/r3ptar-240.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the inner connector onto the black pin at the back of the sensor. Keep the blue pin above the red axle.",
+    "Trykk den innerste koblingen på den svarte pinnen bak på sensoren. Hold den blå pinnen over den røde akselen.",
+    "Надень внутреннюю муфту на чёрный штифт сзади датчика. Синий штифт должен быть над красной осью.",
+    "Drücke den inneren Verbinder auf den schwarzen Stift hinten am Sensor. Halte den blauen Stift über der roten Achse."
+   ],
+   "parts": {},
+   "pages": [
+    95,
+    95
+   ],
+   "pictures": [
+    "steps/r3ptar-241.png"
+   ]
+  },
+  {
+   "text": [
+    "Press both white shells onto the blue pins. Tilt their upper edges to follow the top of the sensor.",
+    "Trykk begge hvite dekslene på de blå pinnene. Vipp overkantene langs toppen av sensoren.",
+    "Надень обе белые панели на синие штифты. Наклони верхние края вдоль верха датчика.",
+    "Drücke beide weißen Schalen auf die blauen Stifte. Neige die Oberkanten parallel zur Oberseite des Sensors."
+   ],
+   "parts": {
+    "61071-15": 1,
+    "61070-15": 1
+   },
+   "pages": [
+    96,
+    96
+   ],
+   "pictures": [
+    "steps/r3ptar-242.png",
+    "steps/r3ptar-242a.png"
+   ]
+  },
+  {
+   "text": [
+    "Support the head. Remove the red locking pin and put it aside.\nMove the neck gently by hand. Keep the cables clear of the gears.",
+    "Støtt hodet. Trekk ut den røde låsepinnen og legg den til side.\nBeveg halsen forsiktig for hånd. Hold kablene unna tannhjulene.",
+    "Придержи голову. Вытащи красный стопорный штифт и отложи его.\nОсторожно подвигай шею рукой. Отведи кабели от шестерён.",
+    "Stütze den Kopf ab. Ziehe den roten Sicherungsstift heraus und lege ihn beiseite.\nBewege den Hals vorsichtig von Hand. Halte die Kabel von den Zahnrädern fern."
+   ],
+   "parts": {},
+   "pages": [
+    97,
+    97
+   ],
+   "pictures": [
+    "steps/r3ptar-243.png"
+   ]
+  },
+  {
+   "text": [
+    "Before each run, switch off the EV3 and centre the steering.\nReturn the neck to where the locking holes line up. Leave the pin out.\nKeep clear of the head. Stop if a cable pulls tight.",
+    "Slå av EV3 før hver start og rett opp styringen.\nStill halsen slik at låsehullene står på linje igjen. La pinnen være ute.\nHold avstand til hodet. Stopp hvis en kabel strammes.",
+    "Перед каждым запуском выключи EV3 и поставь рулевой механизм прямо.\nВерни шею в положение, при котором совпадают стопорные отверстия. Не вставляй штифт.\nДержись подальше от головы. Останови робота, если кабель натянется.",
+    "Schalte vor jedem Start den EV3 aus und stelle die Lenkung gerade.\nStelle den Hals wieder so ein, dass die Sicherungslöcher fluchten. Lass den Stift draußen.\nHalte Abstand zum Kopf. Halte an, wenn sich ein Kabel spannt."
+   ],
+   "parts": {},
+   "pages": [
+    98,
+    98
+   ],
+   "pictures": [
+    "steps/r3ptar-244.png"
+   ]
+  },
+  {
+   "text": [
+    "Keep the infrared beacon in your hand. It uses two AAA batteries. Aim it at the dark lenses on the head.",
+    "Hold det infrarøde fyret i hånden. Det bruker to AAA-batterier. Rett det mot de mørke linsene på hodet.",
+    "Держи инфракрасный маяк в руке. Для него нужны две батарейки AAA. Направь его на тёмные линзы на голове.",
+    "Halte die Infrarotfernsteuerung in der Hand. Sie braucht zwei AAA-Batterien. Richte sie auf die dunklen Linsen am Kopf."
+   ],
+   "parts": {
+    "72156-15": 1
+   },
+   "optional": 1,
+   "pages": [
+    101,
+    101
+   ],
+   "pictures": [
+    "steps/r3ptar-245.png"
+   ]
+  }
+ ]
+}

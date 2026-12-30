@@ -181,9 +181,11 @@ dinosaur = rover_lesson("dinor3x", dinosaur, max_iterations=10)
 
 @brick_lesson(robot=R3ptar, max_iterations=8)
 def snake(robot):
-    """One IR sensor alternates proximity and remote modes. No concurrent actions."""
+    """Centre the steering before each run. One IR sensor alternates proximity and remote modes."""
     ticks = 0
     near = 0
+    # Count signed 15° motor steps from straight. Two steps turn the front about 18°.
+    steering_steps = 0
     while ticks < 8:
         ticks += 1
         distance = robot.proximity(4)
@@ -201,9 +203,13 @@ def snake(robot):
             elif key == 2 or key == 7 or key == 8:
                 robot.slither(-20)
             if key == 3 or key == 5 or key == 7:
-                robot.steer(15)
+                if steering_steps < 2:
+                    robot.steer(15)
+                    steering_steps += 1
             elif key == 4 or key == 6 or key == 8:
-                robot.steer(-15)
+                if steering_steps > -2:
+                    robot.steer(-15)
+                    steering_steps -= 1
         robot.wait(0.1)
 
 

@@ -36,7 +36,7 @@ raised:
 review-pending:
   colour: red
   text: ["We still need to verify all the steps in this version.", "Vi må fortsatt kontrollere alle trinnene i denne versjonen.", "Проверка всех шагов этой версии ещё не завершена.", "Die Prüfung aller Schritte dieser Version ist noch nicht abgeschlossen."]
-  models: [ev3d4, dinor3x, ev3meg, roost3r, driving-bas3]
+  models: [ev3d4, dinor3x, ev3meg, roost3r, driving-bas3, r3ptar]
 mistakes:
   colour: red
   text: ["Our check found mistakes in our drawings or texts. Follow the author's own pages until the next version.", "Kontrollen vår fant feil i tegningene eller tekstene våre. Følg forfatterens egne sider til neste versjon.", "При проверке нашлись ошибки в наших рисунках или текстах. До следующей версии собирайте по страницам автора.", "Unsere Kontrolle fand Fehler in unseren Zeichnungen oder Texten. Folge bis zur nächsten Version den Seiten des Autors."]
@@ -84,7 +84,7 @@ picture:
 incomplete:
   colour: white
   text: ["We have a program and only short notes for this robot. Build it from the original guide.", "Vi har et program og bare korte notater til denne roboten. Bygg den etter originalveiledningen.", "Для этого робота у нас есть программа и только короткие подсказки. Собирайте по оригинальной инструкции.", "Für diesen Roboter haben wir ein Programm und nur kurze Hinweise. Baue ihn nach der Originalanleitung."]
-  models: [balanc3r, balanc3r-remote, domabot, egg-decorator, explor3r, explor3r-remote, gripp3r, r3ptar, spik3r]
+  models: [balanc3r, balanc3r-remote, domabot, egg-decorator, explor3r, explor3r-remote, gripp3r, spik3r]
 ev3ram-card-shuffler:
   colour: red
   text: ["These drawings are new. We have yet to build from them.", "Disse tegningene er nye. Vi har ennå ikke bygd etter dem.", "Это новые рисунки. Мы ещё не собирали по ним модель.", "Diese Zeichnungen sind neu. Wir haben noch nicht danach gebaut."]

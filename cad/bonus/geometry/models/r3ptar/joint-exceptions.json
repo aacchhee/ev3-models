@@ -1,0 +1,20 @@
+[
+  {
+    "model": "r3ptar/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      194,
+      118
+    ],
+    "reason": "R3PTAR p. 50. The 6L steering axle passes through the 20 LDU open centre of the lower 87082. Its two opposite pins end at the transverse hole. A single axis through the two pins crosses this hole."
+  },
+  {
+    "model": "r3ptar/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      195,
+      118
+    ],
+    "reason": "R3PTAR p. 50. The 6L steering axle passes through the 20 LDU open centre of the upper 87082. Its two opposite pins end at the transverse hole. A single axis through the two pins crosses this hole."
+  }
+]
