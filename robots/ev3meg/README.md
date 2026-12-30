@@ -4,9 +4,11 @@ Illustrated
 
 [LDraw model](../../cad/bonus/geometry/models/ev3meg/model.ldr)
 
+[Step plan](../../cad/bonus/geometry/models/ev3meg/plan.json) · [Editing instructions](../../STEP-PLANS.md)
+
 [Build notes](../../cad/bonus/geometry/models/ev3meg/BUILD.md)
 
-Source · [Martijn Boogaarts](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf) · [YouTube](https://www.youtube.com/watch?v=2YFsItxF64U)
+Source · [Martyn Boogaarts](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf) · [YouTube](https://www.youtube.com/watch?v=2YFsItxF64U)
 
 [Python profiles](profile.json) · `ev3meg`
 
@@ -172,3 +174,23 @@ Source · [Martijn Boogaarts](https://www.lego.com/cdn/product-assets/product.bi
 [Step 154](guide/154.webp)
 [Step 155](guide/155.webp)
 [Step 156](guide/156.webp)
+[Step 157](guide/157.webp)
+[Step 158](guide/158.webp)
+[Step 159](guide/159.webp)
+[Step 160](guide/160.webp)
+[Step 161](guide/161.webp)
+[Step 162](guide/162.webp)
+[Step 163](guide/163.webp)
+[Step 164](guide/164.webp)
+[Step 165](guide/165.webp)
+[Step 166](guide/166.webp)
+[Step 167](guide/167.webp)
+[Step 168](guide/168.webp)
+[Step 169](guide/169.webp)
+[Step 170](guide/170.webp)
+[Step 171](guide/171.webp)
+[Step 172](guide/172.webp)
+[Step 173](guide/173.webp)
+[Step 174](guide/174.webp)
+[Step 175](guide/175.webp)
+[Step 176](guide/176.webp)

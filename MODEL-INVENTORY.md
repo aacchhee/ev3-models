@@ -34,10 +34,10 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Enterprise](robots/enterprise) | Illustrated | [LDraw](cad/lessons/geometry/models/enterprise/assembly.ldr) |
 | [EV3 Candy Machine](robots/ev3ram-candy-machine) | Illustrated | [LDraw](cad/licensed/geometry/models/ev3ram-candy-machine/model.ldr) |
 | [EV3 Card Dispenser](robots/ev3ram-card-dispenser) | Illustrated | [LDraw](cad/licensed/geometry/models/ev3ram-card-dispenser/model.ldr) |
-| [EV3 Card Shuffler](robots/ev3ram-card-shuffler) | Candidate | [LDraw](cad/licensed/geometry/models/ev3ram-card-shuffler/model.ldr) |
+| [EV3 Card Shuffler](robots/ev3ram-card-shuffler) | Illustrated | [LDraw](cad/licensed/geometry/models/ev3ram-card-shuffler/model.ldr) |
 | [EV3 Clock 2.0](robots/ev3ram-clock-2) | Illustrated | [LDraw](cad/licensed/geometry/models/ev3ram-clock-2/model.ldr) |
 | [EV3D4](robots/ev3d4) | Illustrated | [LDraw](cad/bonus/geometry/models/ev3d4/model.ldr) |
-| [EV3MEG](robots/ev3meg) | Original guide only | [LDraw](cad/ev3meg/geometry/models/ev3meg/model.ldr) |
+| [EV3MEG](robots/ev3meg) | Illustrated | [LDraw](cad/bonus/geometry/models/ev3meg/model.ldr) |
 | [EV3RSTORM](robots/ev3rstorm) | Illustrated | [LDraw](cad/bonus/geometry/models/ev3rstorm/model.ldr) |
 | [EXPLOR3R](robots/explor3r) | Original guide only | [LDraw](cad/projects/geometry/models/explor3r/model.ldr) |
 | [Flipper Sumo](robots/flipper-sumo) | Illustrated | [LDraw](cad/lessons/geometry/models/flipper-sumo/model.ldr) |

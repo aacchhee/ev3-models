@@ -18,6 +18,10 @@ Source · [EV3 Robots and More](https://ev3robotsandmore-en.jimdofree.com/ev3-pr
 
 [Report a problem](https://github.com/aacchhee/ev3-models/issues/new?title=%5Bev3ram-card-shuffler%5D%20&body=https://github.com/aacchhee/ev3-models/tree/main/robots/ev3ram-card-shuffler)
 
+Design, CAD, drawings and captions · EV3 Robots and More · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) · [Credits and changes](../../cad/licensed/geometry/models/ev3ram-card-shuffler/CREDITS.md)
+
+This is the designer's licence. The GPL of this repository covers only the programs.
+
 [Step descriptions and parts](guide/model.json)
 
 ![Model](guide/cover.webp)
