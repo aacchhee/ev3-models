@@ -166,7 +166,7 @@ The [Education lessons](examples/core.py) use these starting assumptions.
 | `gripp3r` · `Gripp3r` | B+C tracks, A claw | 1 touch, 4 infrared | Drive on channel 1, open or close on channel 4, close by one increment on contact. |
 | `ev3rstorm` · `Ev3rstorm` | B+C tracks, A tool | 1 touch, 3 color, 4 infrared | Drive and tool channels with a touch exit. Color is part of the profile and unused in this lesson. |
 | `r3ptar` · `R3ptar` | A steering, B drive, D strike | 4 infrared | Steer, move and react once per approach. Switching sensor modes adds delay. |
-| `spik3r` · `Spik3r` | A claw, B drive, D tail | 4 infrared, optional 1 touch | React to a touch or beacon press, then return the tail. |
+| `spik3r` · `Spik3r` | A claws, B legs, D tail | 4 infrared, 1 touch for the package lesson | [Set both marks with the launcher empty](robots/spik3r/PYTHON.md). Confirm with Right. Walk, turn, grip and release or swing the tail once. |
 
 These are [bounded adaptations](examples/robots.py) of the corresponding
 [ev3dev examples](https://github.com/ev3dev/ev3dev-lang-python-demo/tree/99eb25392ff350a2f9a3c180c3892c29d1fa5a21/robots).
