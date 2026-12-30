@@ -23,7 +23,7 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
-      - run: python -m pip install .deps/ev3-libs .
+      - run: python -m pip install .deps/ev3-libs . PyYAML==6.0.5 numpy==2.6.0
       - run: python -m pip check
       - run: python -m unittest discover -s tests -v
       - run: python -O -m unittest discover -s tests -v
