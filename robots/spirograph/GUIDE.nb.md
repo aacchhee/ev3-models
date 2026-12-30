@@ -20,7 +20,7 @@ Velg en rund tusj med diameter 8,0–8,1 mm, lengde 100–140 mm og vekt 6–10 
 
 Se fra kablene mot papiret. Fargene viser de svarte ledningene. Blå A går til øvre venstre motor, grønn D til nedre høyre og oransje C til skiven.
 
-Stopp og trekk ut kablene etter hver tur. Brudd i streken eller flyttet prikk betyr glidning. Bytt løs teip. Behold faste røde strimler og prikken. Sett på nytt papir. Gjenta 63 og 80–84. Start filen uten penn.
+Stopp, trekk ut kablene og ta ut pennen. Sjekk begge merkene. Har prikken flyttet seg, fest pappen på nytt og gjenta 62. Bytt løs teip. Bruk nytt papir. Gjenta 63 og 80–84. Start uten penn.
 
 Lad under portene 1–4. Bytt batteripakken eller seks AA-batterier nedenfra i trinn 86–87.
 
@@ -30,7 +30,7 @@ Lad under portene 1–4. Bytt batteripakken eller seks AA-batterier nedenfra i t
 
 - Endre bare antall runder på skiven. Kan du gjette de nye løkkene før skjermen viser dem?
 
-- Tegn tre mønstre, velg egne tall eller ta vare på en overraskelse ved å skrive ned de tre tallene.
+- Hold hår, hender og ermer unna armene i bevegelse. Hold midtknappen inne for å stoppe. Koble fra før justering. Stopp, trekk ut kablene og ta ut pennen. Sjekk begge merkene. Har prikken flyttet seg, fest pappen på nytt og gjenta 62. Bytt løs teip. Bruk nytt papir. Gjenta 63 og 80–84. Start uten penn.
 
 Tegnet av Brick Studio med deler fra LDraw.org (CC BY 2.0, 4.0) · Christoph Bartneck · PG52 · RoboCamp · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [SOURCES](SOURCES.md) · [LDraw](../../ldraw/AUTHORS.md)
 
@@ -791,9 +791,9 @@ Omlegging av veiledningen og tegninger ved Andrey Chesnokov
 
 ![85](guide/85.webp)
 
-1. Last ned clover.py fra Modellfiler nederst. Velg Åpne kode i Brick Studio.
-2. Vent på Ready? RIGHT. Senk pennen. Hold avstand og trykk høyre.
-3. Midten stopper. Løft pennen når motorene stopper.
+1. Hent clover.py under Modellfiler. Åpne kode i Brick Studio. Start uten penn.
+2. Ved Ready? RIGHT setter du inn pennen. Hold avstand. Trykk høyre.
+3. Hold midtknappen for å stoppe. Gjenta 87.3 før neste tur.
 
 [Meld fra om et problem](https://github.com/aacchhee/ev3-models/issues/new?title=Spirograph)
 
@@ -810,9 +810,9 @@ Omlegging av veiledningen og tegninger ved Andrey Chesnokov
 
 ![87](guide/87.webp)
 
-1. Støtt rammen og nå batteriet fra undersiden.
-2. Bytt det oppladbare batteriet eller seks AA-batterier og lukk låsene.
-3. Sett opp maskinen. Følg Oversikt for ny start og kjør valgt fil.
+1. Støtt rammen. Nå batteriet nedenfra.
+2. Bytt batteripakken eller seks AA-celler. Lås hakene. Reis opp modellen.
+3. Følg oppsettet under Prosjekter før hver ny tur. Gjenta 63 og 80–84.
 
 ## Prosjekter
 

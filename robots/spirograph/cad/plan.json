@@ -4419,24 +4419,24 @@
       "refs": [],
       "text": [
         [
-          "Download clover.py under Model files at the bottom. Choose Open code in Brick Studio.",
-          "Wait for Ready? RIGHT. Lower the pen. Keep clear and tap Right.",
-          "Centre stops. Lift pen when motors stop."
+          "Get clover.py under Model files. Open code in Brick Studio. Start without the pen.",
+          "At Ready? RIGHT, insert the pen. Keep clear. Tap Right.",
+          "Hold centre to stop. Before another run follow 87.3."
         ],
         [
-          "Last ned clover.py fra Modellfiler nederst. Velg Åpne kode i Brick Studio.",
-          "Vent på Ready? RIGHT. Senk pennen. Hold avstand og trykk høyre.",
-          "Midten stopper. Løft pennen når motorene stopper."
+          "Hent clover.py under Modellfiler. Åpne kode i Brick Studio. Start uten penn.",
+          "Ved Ready? RIGHT setter du inn pennen. Hold avstand. Trykk høyre.",
+          "Hold midtknappen for å stoppe. Gjenta 87.3 før neste tur."
         ],
         [
-          "Скачайте clover.py внизу из «Файлов модели». В Brick Studio выберите «Открыть код».",
-          "Дождись Ready? RIGHT. Опусти перо. Убери руки и нажми вправо.",
-          "Центр — стоп. Подними перо после остановки моторов."
+          "Скачай clover.py в разделе файлов модели. Открой код в Brick Studio. Запусти без пера.",
+          "При Ready? RIGHT вставь перо. Отойди. Нажми вправо.",
+          "Для остановки держи центр. Перед новым запуском выполни 87.3."
         ],
         [
-          "Lade clover.py unten unter Modelldateien. Wähle in Brick Studio „Code öffnen“.",
-          "Warte auf Ready? RIGHT. Senk den Stift. Halte Abstand und drück rechts.",
-          "Mitte stoppt. Stift erst bei Stillstand anheben."
+          "Hol clover.py unter Modelldateien. Öffne den Code in Brick Studio. Starte ohne Stift.",
+          "Bei Ready? RIGHT Stift einsetzen. Zurücktreten. Rechts drücken.",
+          "Zum Stoppen Mitte halten. Vor dem nächsten Lauf folge 87.3."
         ]
       ],
       "eye": [
@@ -4491,24 +4491,24 @@
       "refs": [],
       "text": [
         [
-          "Support the frame and reach the battery from underneath.",
-          "Change the pack or six AA cells and close the catches.",
-          "Stand upright. Reset as in Overview and run your chosen file."
+          "Support the frame. Reach the battery from below.",
+          "Change the pack or six AA cells. Lock the catches. Stand upright.",
+          "For each new run follow Projects → Set up. Repeat 63 and 80–84."
         ],
         [
-          "Støtt rammen og nå batteriet fra undersiden.",
-          "Bytt det oppladbare batteriet eller seks AA-batterier og lukk låsene.",
-          "Sett opp maskinen. Følg Oversikt for ny start og kjør valgt fil."
+          "Støtt rammen. Nå batteriet nedenfra.",
+          "Bytt batteripakken eller seks AA-celler. Lås hakene. Reis opp modellen.",
+          "Følg oppsettet under Prosjekter før hver ny tur. Gjenta 63 og 80–84."
         ],
         [
-          "Придержи раму и доберись до батареи снизу.",
-          "Замени аккумулятор или шесть батареек AA и закрой защёлки.",
-          "Поставь машину прямо. Повтори подготовку из обзора и запусти выбранный файл."
+          "Поддержи раму. Батарея снизу.",
+          "Смени аккумулятор или шесть элементов AA. Закрой защёлки. Поставь модель прямо.",
+          "Перед каждым запуском смотри подготовку в проектах. Повтори 63 и 80–84."
         ],
         [
-          "Stütz den Rahmen und greif von unten ans Batteriefach.",
-          "Wechsle den Akku oder sechs AA-Zellen und schließ die Riegel.",
-          "Stell die Maschine aufrecht. Wie in der Übersicht neu einrichten und die gewählte Datei starten."
+          "Stütze den Rahmen. Greif von unten an den Akku.",
+          "Wechsle den Akku oder sechs AA-Zellen. Raste die Riegel ein. Stell das Modell auf.",
+          "Vor jedem neuen Lauf die Vorbereitung unter Projekte lesen. Wiederhole 63 und 80–84."
         ]
       ],
       "eye": [
@@ -4560,10 +4560,10 @@
         "Schau von den Kabeln zum Papier. Die Farben zeigen die Wege der schwarzen Kabel. Blau A führt zum Motor links oben, Grün D nach rechts unten und Orange C zum Teller."
       ],
       [
-        "After any run, stop and unplug. Reject a broken pencil line or a shifted tooth dot. Replace loose tape before drawing again. Keep sound red strips and the dot. Fit fresh paper, repeat 63 and 80–84. Start your file without the pen.",
-        "Stopp og trekk ut kablene etter hver tur. Brudd i streken eller flyttet prikk betyr glidning. Bytt løs teip. Behold faste røde strimler og prikken. Sett på nytt papir. Gjenta 63 og 80–84. Start filen uten penn.",
-        "После каждого пуска останови моторы и отключи кабели. Разрыв линии или сдвиг точки означает скольжение. Замени слабую ленту. Оставь прочные красные полоски и точку. Установи новую бумагу, повтори 63 и 80–84. Запусти свой файл без пера.",
-        "Nach jedem Lauf stoppen und Kabel abziehen. Bei versetzter Linie oder verrutschtem Punkt gilt der Versuch nicht. Ersetze loses Band. Lass feste rote Streifen und den Punkt dran. Frisches Papier einsetzen, 63 und 80–84 wiederholen. Starte deine Datei ohne Stift."
+        "Stop, unplug and remove the pen. Check both marks. If the tooth dot moved, refit the card and repeat 62. Replace loose tape. Use fresh paper. Repeat 63 and 80–84. Start without the pen.",
+        "Stopp, trekk ut kablene og ta ut pennen. Sjekk begge merkene. Har prikken flyttet seg, fest pappen på nytt og gjenta 62. Bytt løs teip. Bruk nytt papir. Gjenta 63 og 80–84. Start uten penn.",
+        "Останови модель, отсоедини кабели и вынь перо. Проверь обе метки. Если точка сместилась, закрепи картон заново и повтори 62. Замени отставшую ленту. Возьми новую бумагу. Повтори 63 и 80–84. Запусти без пера.",
+        "Stopp, Kabel abziehen und Stift herausnehmen. Prüfe beide Marken. Bei verschobenem Punkt Karton neu befestigen und 62 wiederholen. Lose Streifen ersetzen. Nimm neues Papier. Wiederhole 63 und 80–84. Starte ohne Stift."
       ],
       [
         "Charge below ports 1–4. Change the pack or six AA cells from underneath in steps 86–87.",

@@ -35,10 +35,10 @@
       "Schau von den Kabeln zum Papier. Die Farben zeigen die Wege der schwarzen Kabel. Blau A führt zum Motor links oben, Grün D nach rechts unten und Orange C zum Teller."
     ],
     [
-      "After any run, stop and unplug. Reject a broken pencil line or a shifted tooth dot. Replace loose tape before drawing again. Keep sound red strips and the dot. Fit fresh paper, repeat 63 and 80–84. Start your file without the pen.",
-      "Stopp og trekk ut kablene etter hver tur. Brudd i streken eller flyttet prikk betyr glidning. Bytt løs teip. Behold faste røde strimler og prikken. Sett på nytt papir. Gjenta 63 og 80–84. Start filen uten penn.",
-      "После каждого пуска останови моторы и отключи кабели. Разрыв линии или сдвиг точки означает скольжение. Замени слабую ленту. Оставь прочные красные полоски и точку. Установи новую бумагу, повтори 63 и 80–84. Запусти свой файл без пера.",
-      "Nach jedem Lauf stoppen und Kabel abziehen. Bei versetzter Linie oder verrutschtem Punkt gilt der Versuch nicht. Ersetze loses Band. Lass feste rote Streifen und den Punkt dran. Frisches Papier einsetzen, 63 und 80–84 wiederholen. Starte deine Datei ohne Stift."
+      "Stop, unplug and remove the pen. Check both marks. If the tooth dot moved, refit the card and repeat 62. Replace loose tape. Use fresh paper. Repeat 63 and 80–84. Start without the pen.",
+      "Stopp, trekk ut kablene og ta ut pennen. Sjekk begge merkene. Har prikken flyttet seg, fest pappen på nytt og gjenta 62. Bytt løs teip. Bruk nytt papir. Gjenta 63 og 80–84. Start uten penn.",
+      "Останови модель, отсоедини кабели и вынь перо. Проверь обе метки. Если точка сместилась, закрепи картон заново и повтори 62. Замени отставшую ленту. Возьми новую бумагу. Повтори 63 и 80–84. Запусти без пера.",
+      "Stopp, Kabel abziehen und Stift herausnehmen. Prüfe beide Marken. Bei verschobenem Punkt Karton neu befestigen und 62 wiederholen. Lose Streifen ersetzen. Nimm neues Papier. Wiederhole 63 und 80–84. Starte ohne Stift."
     ],
     [
       "Charge below ports 1–4. Change the pack or six AA cells from underneath in steps 86–87.",
@@ -857,10 +857,10 @@
     },
     {
       "text": [
-        "Download clover.py under Model files at the bottom. Choose Open code in Brick Studio.\nWait for Ready? RIGHT. Lower the pen. Keep clear and tap Right.\nCentre stops. Lift pen when motors stop.",
-        "Last ned clover.py fra Modellfiler nederst. Velg Åpne kode i Brick Studio.\nVent på Ready? RIGHT. Senk pennen. Hold avstand og trykk høyre.\nMidten stopper. Løft pennen når motorene stopper.",
-        "Скачайте clover.py внизу из «Файлов модели». В Brick Studio выберите «Открыть код».\nДождись Ready? RIGHT. Опусти перо. Убери руки и нажми вправо.\nЦентр — стоп. Подними перо после остановки моторов.",
-        "Lade clover.py unten unter Modelldateien. Wähle in Brick Studio „Code öffnen“.\nWarte auf Ready? RIGHT. Senk den Stift. Halte Abstand und drück rechts.\nMitte stoppt. Stift erst bei Stillstand anheben."
+        "Get clover.py under Model files. Open code in Brick Studio. Start without the pen.\nAt Ready? RIGHT, insert the pen. Keep clear. Tap Right.\nHold centre to stop. Before another run follow 87.3.",
+        "Hent clover.py under Modellfiler. Åpne kode i Brick Studio. Start uten penn.\nVed Ready? RIGHT setter du inn pennen. Hold avstand. Trykk høyre.\nHold midtknappen for å stoppe. Gjenta 87.3 før neste tur.",
+        "Скачай clover.py в разделе файлов модели. Открой код в Brick Studio. Запусти без пера.\nПри Ready? RIGHT вставь перо. Отойди. Нажми вправо.\nДля остановки держи центр. Перед новым запуском выполни 87.3.",
+        "Hol clover.py unter Modelldateien. Öffne den Code in Brick Studio. Starte ohne Stift.\nBei Ready? RIGHT Stift einsetzen. Zurücktreten. Rechts drücken.\nZum Stoppen Mitte halten. Vor dem nächsten Lauf folge 87.3."
       ],
       "parts": ""
     },
@@ -876,10 +876,10 @@
     },
     {
       "text": [
-        "Support the frame and reach the battery from underneath.\nChange the pack or six AA cells and close the catches.\nStand upright. Reset as in Overview and run your chosen file.",
-        "Støtt rammen og nå batteriet fra undersiden.\nBytt det oppladbare batteriet eller seks AA-batterier og lukk låsene.\nSett opp maskinen. Følg Oversikt for ny start og kjør valgt fil.",
-        "Придержи раму и доберись до батареи снизу.\nЗамени аккумулятор или шесть батареек AA и закрой защёлки.\nПоставь машину прямо. Повтори подготовку из обзора и запусти выбранный файл.",
-        "Stütz den Rahmen und greif von unten ans Batteriefach.\nWechsle den Akku oder sechs AA-Zellen und schließ die Riegel.\nStell die Maschine aufrecht. Wie in der Übersicht neu einrichten und die gewählte Datei starten."
+        "Support the frame. Reach the battery from below.\nChange the pack or six AA cells. Lock the catches. Stand upright.\nFor each new run follow Projects → Set up. Repeat 63 and 80–84.",
+        "Støtt rammen. Nå batteriet nedenfra.\nBytt batteripakken eller seks AA-celler. Lås hakene. Reis opp modellen.\nFølg oppsettet under Prosjekter før hver ny tur. Gjenta 63 og 80–84.",
+        "Поддержи раму. Батарея снизу.\nСмени аккумулятор или шесть элементов AA. Закрой защёлки. Поставь модель прямо.\nПеред каждым запуском смотри подготовку в проектах. Повтори 63 и 80–84.",
+        "Stütze den Rahmen. Greif von unten an den Akku.\nWechsle den Akku oder sechs AA-Zellen. Raste die Riegel ein. Stell das Modell auf.\nVor jedem neuen Lauf die Vorbereitung unter Projekte lesen. Wiederhole 63 und 80–84."
       ],
       "parts": "",
       "optional": 1

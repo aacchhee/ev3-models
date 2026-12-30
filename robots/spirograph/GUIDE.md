@@ -20,7 +20,7 @@ Choose a round felt pen 8.0–8.1 mm across, 100–140 mm long, 6–10 g without
 
 Look from the cables towards the paper. Black leads follow coloured routes. Blue A goes to the higher left motor, green D to the lower right and orange C to the table.
 
-After any run, stop and unplug. Reject a broken pencil line or a shifted tooth dot. Replace loose tape before drawing again. Keep sound red strips and the dot. Fit fresh paper, repeat 63 and 80–84. Start your file without the pen.
+Stop, unplug and remove the pen. Check both marks. If the tooth dot moved, refit the card and repeat 62. Replace loose tape. Use fresh paper. Repeat 63 and 80–84. Start without the pen.
 
 Charge below ports 1–4. Change the pack or six AA cells from underneath in steps 86–87.
 
@@ -30,7 +30,7 @@ Charge below ports 1–4. Change the pack or six AA cells from underneath in ste
 
 - Change only the table turns. Can you predict the new loops before the screen shows them?
 
-- Draw three patterns, choose your own numbers or save a surprise by writing down its three numbers.
+- Keep hair, hands and sleeves clear of moving arms. Hold centre to stop. Disconnect before adjustments. Stop, unplug and remove the pen. Check both marks. If the tooth dot moved, refit the card and repeat 62. Replace loose tape. Use fresh paper. Repeat 63 and 80–84. Start without the pen.
 
 Drawn by Brick Studio, with parts from LDraw.org (CC BY 2.0, 4.0) · Christoph Bartneck · PG52 · RoboCamp · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [SOURCES](SOURCES.md) · [LDraw](../../ldraw/AUTHORS.md)
 
@@ -791,9 +791,9 @@ Guide redesign and drawings by Andrey Chesnokov
 
 ![85](guide/85.webp)
 
-1. Download clover.py under Model files at the bottom. Choose Open code in Brick Studio.
-2. Wait for Ready? RIGHT. Lower the pen. Keep clear and tap Right.
-3. Centre stops. Lift pen when motors stop.
+1. Get clover.py under Model files. Open code in Brick Studio. Start without the pen.
+2. At Ready? RIGHT, insert the pen. Keep clear. Tap Right.
+3. Hold centre to stop. Before another run follow 87.3.
 
 [Report a problem](https://github.com/aacchhee/ev3-models/issues/new?title=Spirograph)
 
@@ -810,9 +810,9 @@ Guide redesign and drawings by Andrey Chesnokov
 
 ![87](guide/87.webp)
 
-1. Support the frame and reach the battery from underneath.
-2. Change the pack or six AA cells and close the catches.
-3. Stand upright. Reset as in Overview and run your chosen file.
+1. Support the frame. Reach the battery from below.
+2. Change the pack or six AA cells. Lock the catches. Stand upright.
+3. For each new run follow Projects → Set up. Repeat 63 and 80–84.
 
 ## Projects
 

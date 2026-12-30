@@ -20,7 +20,7 @@ Nimm einen runden Filzstift mit 8,0–8,1 mm Durchmesser, 100–140 mm Länge un
 
 Schau von den Kabeln zum Papier. Die Farben zeigen die Wege der schwarzen Kabel. Blau A führt zum Motor links oben, Grün D nach rechts unten und Orange C zum Teller.
 
-Nach jedem Lauf stoppen und Kabel abziehen. Bei versetzter Linie oder verrutschtem Punkt gilt der Versuch nicht. Ersetze loses Band. Lass feste rote Streifen und den Punkt dran. Frisches Papier einsetzen, 63 und 80–84 wiederholen. Starte deine Datei ohne Stift.
+Stopp, Kabel abziehen und Stift herausnehmen. Prüfe beide Marken. Bei verschobenem Punkt Karton neu befestigen und 62 wiederholen. Lose Streifen ersetzen. Nimm neues Papier. Wiederhole 63 und 80–84. Starte ohne Stift.
 
 Lade unter Anschluss 1–4. Wechsle den Akku oder sechs AA-Zellen von unten in Schritt 86–87.
 
@@ -30,7 +30,7 @@ Lade unter Anschluss 1–4. Wechsle den Akku oder sechs AA-Zellen von unten in S
 
 - Ändere nur die Umdrehungen des Tisches. Errätst du die neuen Schleifen vor der Vorschau?
 
-- Zeichne drei Muster, wähle eigene Zahlen oder merk dir ein Zufallsmuster mit seinen drei Zahlen.
+- Halte Haare, Hände und Ärmel von den beweglichen Armen fern. Halte die Mitte zum Stoppen gedrückt. Zieh vor Änderungen die Kabel ab. Stopp, Kabel abziehen und Stift herausnehmen. Prüfe beide Marken. Bei verschobenem Punkt Karton neu befestigen und 62 wiederholen. Lose Streifen ersetzen. Nimm neues Papier. Wiederhole 63 und 80–84. Starte ohne Stift.
 
 Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Christoph Bartneck · PG52 · RoboCamp · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [SOURCES](SOURCES.md) · [LDraw](../../ldraw/AUTHORS.md)
 
@@ -791,9 +791,9 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Christo
 
 ![85](guide/85.webp)
 
-1. Lade clover.py unten unter Modelldateien. Wähle in Brick Studio „Code öffnen“.
-2. Warte auf Ready? RIGHT. Senk den Stift. Halte Abstand und drück rechts.
-3. Mitte stoppt. Stift erst bei Stillstand anheben.
+1. Hol clover.py unter Modelldateien. Öffne den Code in Brick Studio. Starte ohne Stift.
+2. Bei Ready? RIGHT Stift einsetzen. Zurücktreten. Rechts drücken.
+3. Zum Stoppen Mitte halten. Vor dem nächsten Lauf folge 87.3.
 
 [Problem melden](https://github.com/aacchhee/ev3-models/issues/new?title=Spirograph)
 
@@ -810,9 +810,9 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Christo
 
 ![87](guide/87.webp)
 
-1. Stütz den Rahmen und greif von unten ans Batteriefach.
-2. Wechsle den Akku oder sechs AA-Zellen und schließ die Riegel.
-3. Stell die Maschine aufrecht. Wie in der Übersicht neu einrichten und die gewählte Datei starten.
+1. Stütze den Rahmen. Greif von unten an den Akku.
+2. Wechsle den Akku oder sechs AA-Zellen. Raste die Riegel ein. Stell das Modell auf.
+3. Vor jedem neuen Lauf die Vorbereitung unter Projekte lesen. Wiederhole 63 und 80–84.
 
 ## Projekte
 
