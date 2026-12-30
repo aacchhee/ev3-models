@@ -21,11 +21,15 @@ def lesson(robot: ClassroomRobot):
             robot.wait(0.2)
     # A single near echo and one distant backdrop select the first turn.
     inside = 0
+    first = 0
+    left = 0
+    right = 0
     if running == 1:
         left = robot.distance(LEFT_EYE, "mm")
         robot.wait(0.08)
         right = robot.distance(RIGHT_EYE, "mm")
-        if min(left, right) < 120 or max(left, right) >= 2550:
+        first = min(left, right)
+        if first < 120 or max(left, right) >= 2550:
             running = 0
         elif left <= 240 and right > 450:
             robot.drive(degrees=52, speed=15, turn=200)
@@ -42,7 +46,8 @@ def lesson(robot: ClassroomRobot):
         outside = robot.distance(LEFT_EYE, "mm")
         robot.wait(0.08)
         inside = robot.distance(RIGHT_EYE, "mm")
-        if outside <= 450 or outside >= 2550 or inside < 100 or inside > 270:
+        if outside <= 450 or outside >= 2550 or inside < 100 or inside > 270 or abs(first - inside) > 25:
+            robot.drive(degrees=52, speed=15, turn=-200)
             running = 0
         else:
             robot.drive(degrees=104, speed=15, turn=-200)
@@ -50,12 +55,17 @@ def lesson(robot: ClassroomRobot):
             opposite = robot.distance(LEFT_EYE, "mm")
             robot.wait(0.08)
             far = robot.distance(RIGHT_EYE, "mm")
+            robot.drive(degrees=52, speed=15, turn=200)
             if far <= 450 or far >= 2550 or opposite < 100 or opposite > 270 or abs(opposite - inside) > 25:
                 running = 0
-            else:
-                robot.drive(degrees=52, speed=15, turn=200)
+        # A failed sector check returns to the original heading.
+        if running == 0 and right > 450:
+            robot.drive(degrees=52, speed=15, turn=-200)
+        elif running == 0 and left > 450:
+            robot.drive(degrees=52, speed=15, turn=200)
 
-    last = 0
+    previous_left = 0
+    previous_right = 0
     steps = 0
     while running == 1 and steps < 26:
         steps += 1
@@ -64,20 +74,24 @@ def lesson(robot: ClassroomRobot):
         robot.wait(0.08)
         right = robot.distance(RIGHT_EYE, "mm")
         mm = min(left, right)
-        if mm < 31 or max(left, right) > 260 or abs(left - right) > 12:
+        # Both returns must advance together. Stop on a stale eye.
+        if mm < 31 or max(left, right) > 260 or abs(left - right) > 8:
             running = 0
-        elif last == 0 and (mm < 90 or abs(inside - mm) > 40):
+        elif previous_left == 0 and (mm < 90 or abs(first - mm) > 20 or abs(inside - mm) > 25):
             running = 0
-        elif last > 0 and (mm >= last or last - mm > 20):
+        elif previous_left > 0 and (min(previous_left - left, previous_right - right) < 1 or
+                                    max(previous_left - left, previous_right - right) > 20 or
+                                    abs(previous_left - left - previous_right + right) > 4):
             running = 0
-        elif mm > 58:
-            last = mm
-            robot.drive(degrees=42, speed=18)
-        elif mm > 39:
-            last = mm
-            robot.drive(degrees=14, speed=12)
         else:
-            running = 0
+            previous_left = left
+            previous_right = right
+            if mm > 58:
+                robot.drive(degrees=42, speed=18)
+            elif mm > 39:
+                robot.drive(degrees=14, speed=12)
+            else:
+                running = 0
 
 
 if __name__ == "__main__":

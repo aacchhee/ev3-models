@@ -730,22 +730,22 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **EN**
 
-1. From the side facing you, push both pins through the holes next to the corner, long ends first.
+1. Count the corner as hole 1. From your side, push both pins into holes 2 and 3 of the long arm, long ends first.
 2. Leave both end holes and the corner free.
 
 **NB**
 
-1. Skyv begge pinnene inn fra siden som vender mot deg, med de lange endene først i hullene ved hjørnet.
+1. Tell hjørnet som hull 1. Skyv pinnene inn fra din side i hull 2 og 3 på den lange armen, med de lange endene først.
 2. La begge endehullene og hjørnet være ledige.
 
 **RU**
 
-1. Со своей стороны вставьте оба штифта длинными концами вперёд в отверстия рядом с углом.
+1. Считайте угол отверстием 1. Со своей стороны вставьте штифты длинными концами вперёд в отверстия 2 и 3 длинного плеча.
 2. Оставьте крайние отверстия и угол свободными.
 
 **DE**
 
-1. Schiebe beide Stifte von deiner Seite durch die Löcher neben der Ecke, die langen Enden zuerst.
+1. Zähle die Ecke als Loch 1. Schiebe beide Stifte von deiner Seite in Loch 2 und 3 des langen Arms, die langen Enden zuerst.
 2. Lass beide Endlöcher und die Ecke frei.
 
 ### 26 / 94
@@ -1258,22 +1258,22 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **EN**
 
-1. From the side facing you, push both pins through the holes next to the corner, long ends first.
+1. Count the corner as hole 1. From your side, push both pins into holes 2 and 3 of the long arm, long ends first.
 2. Leave both end holes and the corner free.
 
 **NB**
 
-1. Skyv begge pinnene inn fra siden som vender mot deg, med de lange endene først i hullene ved hjørnet.
+1. Tell hjørnet som hull 1. Skyv pinnene inn fra din side i hull 2 og 3 på den lange armen, med de lange endene først.
 2. La begge endehullene og hjørnet være ledige.
 
 **RU**
 
-1. Со своей стороны вставьте оба штифта длинными концами вперёд в отверстия рядом с углом.
+1. Считайте угол отверстием 1. Со своей стороны вставьте штифты длинными концами вперёд в отверстия 2 и 3 длинного плеча.
 2. Оставьте крайние отверстия и угол свободными.
 
 **DE**
 
-1. Schiebe beide Stifte von deiner Seite durch die Löcher neben der Ecke, die langen Enden zuerst.
+1. Zähle die Ecke als Loch 1. Schiebe beide Stifte von deiner Seite in Loch 2 und 3 des langen Arms, die langen Enden zuerst.
 2. Lass beide Endlöcher und die Ecke frei.
 
 ### 46 / 94

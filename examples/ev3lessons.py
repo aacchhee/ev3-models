@@ -156,11 +156,15 @@ def sambot(robot):
             robot.wait(0.2)
     # A single near echo and one distant backdrop select the first turn.
     inside = 0
+    first = 0
+    left = 0
+    right = 0
     if running == 1:
         left = robot.distance_mm(2)
         robot.wait(0.08)
         right = robot.distance_mm(4)
-        if min(left, right) < 120 or max(left, right) >= 2550:
+        first = min(left, right)
+        if first < 120 or max(left, right) >= 2550:
             running = 0
         elif left <= 240 and right > 450:
             robot.drive(degrees=52, speed=15, turn=200)
@@ -177,7 +181,8 @@ def sambot(robot):
         outside = robot.distance_mm(2)
         robot.wait(0.08)
         inside = robot.distance_mm(4)
-        if outside <= 450 or outside >= 2550 or inside < 100 or inside > 270:
+        if outside <= 450 or outside >= 2550 or inside < 100 or inside > 270 or abs(first - inside) > 25:
+            robot.drive(degrees=52, speed=15, turn=-200)
             running = 0
         else:
             robot.drive(degrees=104, speed=15, turn=-200)
@@ -185,12 +190,17 @@ def sambot(robot):
             opposite = robot.distance_mm(2)
             robot.wait(0.08)
             far = robot.distance_mm(4)
+            robot.drive(degrees=52, speed=15, turn=200)
             if far <= 450 or far >= 2550 or opposite < 100 or opposite > 270 or abs(opposite - inside) > 25:
                 running = 0
-            else:
-                robot.drive(degrees=52, speed=15, turn=200)
+        # A failed sector check returns to the original heading.
+        if running == 0 and right > 450:
+            robot.drive(degrees=52, speed=15, turn=-200)
+        elif running == 0 and left > 450:
+            robot.drive(degrees=52, speed=15, turn=200)
 
-    last = 0
+    previous_left = 0
+    previous_right = 0
     steps = 0
     while running == 1 and steps < 26:
         steps += 1
@@ -199,20 +209,24 @@ def sambot(robot):
         robot.wait(0.08)
         right = robot.distance_mm(4)
         mm = min(left, right)
-        if mm < 31 or max(left, right) > 260 or abs(left - right) > 12:
+        # Both returns must advance together. Stop on a stale eye.
+        if mm < 31 or max(left, right) > 260 or abs(left - right) > 8:
             running = 0
-        elif last == 0 and (mm < 90 or abs(inside - mm) > 40):
+        elif previous_left == 0 and (mm < 90 or abs(first - mm) > 20 or abs(inside - mm) > 25):
             running = 0
-        elif last > 0 and (mm >= last or last - mm > 20):
+        elif previous_left > 0 and (min(previous_left - left, previous_right - right) < 1 or
+                                    max(previous_left - left, previous_right - right) > 20 or
+                                    abs(previous_left - left - previous_right + right) > 4):
             running = 0
-        elif mm > 58:
-            last = mm
-            robot.drive(degrees=42, speed=18)
-        elif mm > 39:
-            last = mm
-            robot.drive(degrees=14, speed=12)
         else:
-            running = 0
+            previous_left = left
+            previous_right = right
+            if mm > 58:
+                robot.drive(degrees=42, speed=18)
+            elif mm > 39:
+                robot.drive(degrees=14, speed=12)
+            else:
+                running = 0
 
 
 sambot = rover_lesson("sambot", sambot, max_iterations=27)
@@ -233,17 +247,17 @@ def flipper_sumo_core(robot):
     # Arm from the centre button only. Allow time to take hands away.
     running = 0
     ticks = 0
-    while running == 0 and ticks < 25:
+    while running == 0 and ticks < 23:
         ticks += 1
         if robot.button(2):
             running = 1
             robot.wait(1)
         else:
-            robot.wait(0.2)
+            robot.wait(0.22)
     turns = 0
     last = 0
     steps = 0
-    while running == 1 and steps < 30:
+    while running == 1 and steps < 23:
         steps += 1
         robot.wait(0.1)
         # Read the floor first. A bad echo must never suppress escape.
@@ -287,12 +301,22 @@ def flipper_sumo_core(robot):
             robot.motor("A", degrees=7, speed=-10)
             robot.wait(0.15)
             robot.motor("A", degrees=15, speed=10)
-    # Lower before reversing, even if the border appears.
+    # Lower before reversing. Three short moves free the tool.
+    # Keep checking the floor until all eyes see dark or the limit is hit.
     if running == 2 or running == 3:
-        robot.drive(degrees=86, speed=-12)
+        backs = 0
+        floor = 100
+        while backs < 11 and (backs < 3 or floor >= 40):
+            backs += 1
+            robot.drive(degrees=29, speed=-12)
+            robot.wait(0.1)
+            floor = robot.reflection(3)
+        if floor >= 40:
+            robot.led("red")
+            robot.wait(2)
 
 
-flipper_sumo_core = rover_lesson("flipper-sumo-core", flipper_sumo_core, max_iterations=31)
+flipper_sumo_core = rover_lesson("flipper-sumo-core", flipper_sumo_core, max_iterations=24)
 
 
 def flipper_sumo(robot):

@@ -13,17 +13,17 @@ def lesson(robot: ClassroomRobot):
     # Arm from the centre button only. Allow time to take hands away.
     running = 0
     ticks = 0
-    while running == 0 and ticks < 25:
+    while running == 0 and ticks < 23:
         ticks += 1
         if robot.button_is("center"):
             running = 1
             robot.wait(1)
         else:
-            robot.wait(0.2)
+            robot.wait(0.22)
     turns = 0
     last = 0
     steps = 0
-    while running == 1 and steps < 30:
+    while running == 1 and steps < 23:
         steps += 1
         robot.wait(0.1)
         # Read the floor first. A bad echo must never suppress escape.
@@ -67,9 +67,19 @@ def lesson(robot: ClassroomRobot):
             robot.motor(FORK, degrees=7, speed=-10)
             robot.wait(0.15)
             robot.motor(FORK, degrees=15, speed=10)
-    # Lower before reversing, even if the border appears.
+    # Lower before reversing. Three short moves free the tool.
+    # Keep checking the floor until all eyes see dark or the limit is hit.
     if running == 2 or running == 3:
-        robot.drive(degrees=86, speed=-12)
+        backs = 0
+        floor = 100
+        while backs < 11 and (backs < 3 or floor >= 40):
+            backs += 1
+            robot.drive(degrees=29, speed=-12)
+            robot.wait(0.1)
+            floor = robot.reflection(EDGE)
+        if floor >= 40:
+            robot.led("red")
+            robot.wait(2)
 
 
 if __name__ == "__main__":
