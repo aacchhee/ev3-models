@@ -173,7 +173,7 @@ DEMOS = {
     "scorpion": Demo(r.scorpion, "robots/SPIK3R/spik3r.py", "Touch claw, drive and beacon tail",
                      {1: (16, (0, 100, 100, 0, 0, 0, 0, 0, 0)),
                       **ir((0, 0, 0, 0, 9, 9, 0, 1, 1, 1, 1, 1, 0))}, (4,),
-                     scorpion_travel("A") + scorpion_travel("D", delay_ms=540)),
+                     scorpion_travel("A") + scorpion_travel("D", delay_ms=640)),
     "tracker": Demo(r.tracker, TRACK + "TRACK3R.py", "Base class with beacon events", ir()),
     "ball": Demo(r.ball, TRACK + "TRACK3RWithBallShooter", "One attachment cycle per rising edge", ir()),
     "claw": Demo(r.claw, TRACK + "TRACK3RWithClaw", "Claw on beacon press and release", ir()),

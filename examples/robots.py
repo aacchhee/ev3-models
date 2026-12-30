@@ -241,3 +241,4 @@ def scorpion(robot):
             robot.tail()
         elif not hit and (key == 1 or key == 2):
             robot.follow_red()
+        robot.wait(0.1)
