@@ -51,6 +51,26 @@ def credited_render(tasks, source):
         "Source": metadata["source"],
         "Description": "Guide redesign and drawings by Andrey Chesnokov. LDraw.org CC BY 2.0 and 4.0.",
     }
+    for task in tasks:
+        # The motor hides the support gaps from outside and the opposite roller
+        # hides them from inside. Isolate the four supports on the active side.
+        file, _, rows, before = task[:4]
+        if file.endswith(("-178-second.png", "-183-second.png")):
+            supports = [row for row in rows[:before] if row[0] == "32009"
+                        and abs(row[2][0] - rows[before][2][0]) < 1]
+            assert len(supports) == 4
+            task[2:4] = [supports + rows[before:], len(supports)]
+            task[8] = None
+        elif file.endswith("-190-second.png"):
+            # Isolate the final one-hole press after lifting from below.
+            pins = [row for row in rows[:before] if row[0] == "2780"
+                    and abs(row[2][2] + 110) < 1 and abs(row[2][1] + 10) < 1]
+            assert len(pins) == 3
+            task[2:4] = [pins + rows[before:], len(pins)]
+            task[5] = task[5][:3]
+            task[8] = None
+        elif file.endswith("-190.png"):
+            task[5] = task[5][3:]
     script = r"""
     process.env.EV3_CAD_SOURCE = process.argv[1]
     const {render} = require(process.argv[2])

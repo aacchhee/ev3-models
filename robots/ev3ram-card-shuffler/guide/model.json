@@ -1669,10 +1669,10 @@
     },
     {
       "text": [
-        "Hold the bush in the gap farthest from the touch sensor side until step 179.",
-        "Hold hylsen i åpningen lengst fra siden med trykksensoren til trinn 179.",
-        "Держите втулку в зазоре, самом дальнем от стороны с датчиком касания, до шага 179.",
-        "Halte die Buchse bis Schritt 179 in der Lücke, die am weitesten von der Tasterseite entfernt ist."
+        "Push the red bush up from below into the gap between the two tyres.\nHold it between the two bent beams for step 179.",
+        "Skyv den røde hylsen opp nedenfra i åpningen mellom de to dekkene.\nHold den mellom de to bøyde bjelkene til trinn 179.",
+        "Снизу вставьте красную втулку в зазор между двумя шинами.\nУдерживайте её между двумя изогнутыми балками на шаге 179.",
+        "Schiebe die rote Buchse von unten in die Lücke zwischen den beiden Reifen.\nHalte sie für Schritt 179 zwischen den beiden gebogenen Trägern."
       ],
       "parts": "6590-4:1",
       "detail": 1
@@ -1717,10 +1717,10 @@
     },
     {
       "text": [
-        "Hold the bush in the gap farthest from the touch sensor side until step 184.",
-        "Hold hylsen i åpningen lengst fra siden med trykksensoren til trinn 184.",
-        "Держите втулку в зазоре, самом дальнем от стороны с датчиком касания, до шага 184.",
-        "Halte die Buchse bis Schritt 184 in der Lücke, die am weitesten von der Tasterseite entfernt ist."
+        "Push the red bush up from below into the gap between the two tyres.\nHold it between the two bent beams for step 184.",
+        "Skyv den røde hylsen opp nedenfra i åpningen mellom de to dekkene.\nHold den mellom de to bøyde bjelkene til trinn 184.",
+        "Снизу вставьте красную втулку в зазор между двумя шинами.\nУдерживайте её между двумя изогнутыми балками на шаге 184.",
+        "Schiebe die rote Buchse von unten in die Lücke zwischen den beiden Reifen.\nHalte sie für Schritt 184 zwischen den beiden gebogenen Trägern."
       ],
       "parts": "6590-4:1",
       "detail": 1
@@ -1782,12 +1782,13 @@
     },
     {
       "text": [
-        "Lower the beam into the open frames.\nSlide it back one hole onto the three pins.\nUse holes 1, 8 and 15.",
-        "Senk bjelken ned i de åpne rammene.\nSkyv den ett hull bakover på de tre stiftene.\nBruk hull 1, 8 og 15.",
-        "Опустите балку в открытые рамы.\nСдвиньте её на одно отверстие назад на три штифта.\nИспользуйте отверстия 1, 8 и 15.",
-        "Senke den Balken in die offenen Rahmen.\nSchiebe ihn ein Loch zurück auf die drei Stifte.\nNimm die Löcher 1, 8 und 15."
+        "Tip the model to see the two open frames from below.\nLift the beam into the frames from underneath.\nSlide it one hole onto the three pins, using holes 1, 8 and 15.",
+        "Vipp modellen så du ser de to åpne rammene nedenfra.\nLøft bjelken inn i rammene nedenfra.\nSkyv den ett hull inn på de tre stiftene gjennom hull 1, 8 og 15.",
+        "Наклоните модель, чтобы увидеть обе открытые рамы снизу.\nПодведите балку снизу и поднимите её внутрь рам.\nСдвиньте её на одно отверстие, надев на три штифта отверстиями 1, 8 и 15.",
+        "Kippe das Modell so, dass du beide offenen Rahmen von unten siehst.\nHebe den Träger von unten in die Rahmen.\nSchiebe den Träger mit den Löchern 1, 8 und 15 um eine Lochbreite auf die drei Stifte."
       ],
-      "parts": "32278-0:1"
+      "parts": "32278-0:1",
+      "detail": 1
     },
     {
       "text": [

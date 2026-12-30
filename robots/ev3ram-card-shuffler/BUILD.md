@@ -3672,19 +3672,23 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Hold the bush in the gap farthest from the touch sensor side until step 179.
+1. Push the red bush up from below into the gap between the two tyres.
+2. Hold it between the two bent beams for step 179.
 
 **NB**
 
-1. Hold hylsen i åpningen lengst fra siden med trykksensoren til trinn 179.
+1. Skyv den røde hylsen opp nedenfra i åpningen mellom de to dekkene.
+2. Hold den mellom de to bøyde bjelkene til trinn 179.
 
 **RU**
 
-1. Держите втулку в зазоре, самом дальнем от стороны с датчиком касания, до шага 179.
+1. Снизу вставьте красную втулку в зазор между двумя шинами.
+2. Удерживайте её между двумя изогнутыми балками на шаге 179.
 
 **DE**
 
-1. Halte die Buchse bis Schritt 179 in der Lücke, die am weitesten von der Tasterseite entfernt ist.
+1. Schiebe die rote Buchse von unten in die Lücke zwischen den beiden Reifen.
+2. Halte sie für Schritt 179 zwischen den beiden gebogenen Trägern.
 
 ### 179 / 228
 
@@ -3772,19 +3776,23 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Hold the bush in the gap farthest from the touch sensor side until step 184.
+1. Push the red bush up from below into the gap between the two tyres.
+2. Hold it between the two bent beams for step 184.
 
 **NB**
 
-1. Hold hylsen i åpningen lengst fra siden med trykksensoren til trinn 184.
+1. Skyv den røde hylsen opp nedenfra i åpningen mellom de to dekkene.
+2. Hold den mellom de to bøyde bjelkene til trinn 184.
 
 **RU**
 
-1. Держите втулку в зазоре, самом дальнем от стороны с датчиком касания, до шага 184.
+1. Снизу вставьте красную втулку в зазор между двумя шинами.
+2. Удерживайте её между двумя изогнутыми балками на шаге 184.
 
 **DE**
 
-1. Halte die Buchse bis Schritt 184 in der Lücke, die am weitesten von der Tasterseite entfernt ist.
+1. Schiebe die rote Buchse von unten in die Lücke zwischen den beiden Reifen.
+2. Halte sie für Schritt 184 zwischen den beiden gebogenen Trägern.
 
 ### 184 / 228
 
@@ -3912,27 +3920,27 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Lower the beam into the open frames.
-2. Slide it back one hole onto the three pins.
-3. Use holes 1, 8 and 15.
+1. Tip the model to see the two open frames from below.
+2. Lift the beam into the frames from underneath.
+3. Slide it one hole onto the three pins, using holes 1, 8 and 15.
 
 **NB**
 
-1. Senk bjelken ned i de åpne rammene.
-2. Skyv den ett hull bakover på de tre stiftene.
-3. Bruk hull 1, 8 og 15.
+1. Vipp modellen så du ser de to åpne rammene nedenfra.
+2. Løft bjelken inn i rammene nedenfra.
+3. Skyv den ett hull inn på de tre stiftene gjennom hull 1, 8 og 15.
 
 **RU**
 
-1. Опустите балку в открытые рамы.
-2. Сдвиньте её на одно отверстие назад на три штифта.
-3. Используйте отверстия 1, 8 и 15.
+1. Наклоните модель, чтобы увидеть обе открытые рамы снизу.
+2. Подведите балку снизу и поднимите её внутрь рам.
+3. Сдвиньте её на одно отверстие, надев на три штифта отверстиями 1, 8 и 15.
 
 **DE**
 
-1. Senke den Balken in die offenen Rahmen.
-2. Schiebe ihn ein Loch zurück auf die drei Stifte.
-3. Nimm die Löcher 1, 8 und 15.
+1. Kippe das Modell so, dass du beide offenen Rahmen von unten siehst.
+2. Hebe den Träger von unten in die Rahmen.
+3. Schiebe den Träger mit den Löchern 1, 8 und 15 um eine Lochbreite auf die drei Stifte.
 
 ### 191 / 228
 
