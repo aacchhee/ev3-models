@@ -6,7 +6,7 @@
 
 ![45544](guide/cover.webp)
 
-🔴 ? · 151 steps · [304 + 4](PARTS.md)
+🔴 ? · 151 steps · [308 + 4](PARTS.md)
 
 Our own design, checked in CAD, not built yet. Step 145 shows one linkage alone.
 
@@ -20,13 +20,13 @@ For distance.py use a 500 mm ruler and a camera.
 
 The eyes on 2 face forward. The large motor on B drives the rear axle. Gyro 1 measures sideways tilt.
 
-Try the unloaded walk first. In step 144 the low feet carry the frame while the opposite pair swings. Stop if the toes scrape.
+Try without the cup. In 144 hold each ankle and rock the toe. If it clicks, seat both blue ankle pins and the grey cross axle again. If it scrapes, check that both short arms point up. Repeat by hand before plugging in B.
 
 Switch off before charging. The socket is below ports 1–4. Hold the loops clear. To swap the pack or six AA cells see 152–154.
 
 ![λ](guide/145.webp)
 
-- Every half turn the other pair of feet takes the weight. Watch them cross under the battery.
+- Does the weight shift to the other pair of feet every half turn? Watch the toes pass under the battery.
 
 - The last hole travels 64 mm almost straight. The black legs bring this path down to the floor.
 
@@ -754,12 +754,15 @@ Drawn by Brick Studio, with parts from LDraw.org (CC BY 2.0, 4.0) · P. L. Cheby
 
 ## 85 / 151
 
-<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **6×** 2780
+<img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **4×** 6558
+
+<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
 
 ![85](guide/85.webp)
 
-1. Turn the side over.
-2. Use holes 1, 3 and 5 from the bottom on both grey extensions.
+1. Turn the side over. Count up from the bottom on both grey extensions.
+2. Push a black pin into hole 1.
+3. Fit blue pins in 3 and 5, long ends first through both beams.
 
 ## 86 / 151
 
@@ -785,16 +788,16 @@ Drawn by Brick Studio, with parts from LDraw.org (CC BY 2.0, 4.0) · P. L. Cheby
 
 ![88](guide/88.webp)
 
-1. Fit holes 1 and 5 of a 13L beam, counting from the heel.
+1. From the outer heel count holes 2 and 6 of a 13L beam. Press them onto the pins.
 
 ## 89 / 151
 
-<img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **4×** 6558
+<img src="../../studio/guides/own/parts/3673-71.webp" width="73" alt="3673"> **4×** 3673
 
 ![89](guide/89.webp)
 
-1. From the toe count holes 2, 3, 5 and 6.
-2. Insert short ends from inside.
+1. Count from the inner toe this time.
+2. Push smooth grey pins into holes 2, 3, 4 and 5.
 
 ## 90 / 151
 
@@ -807,12 +810,14 @@ Drawn by Brick Studio, with parts from LDraw.org (CC BY 2.0, 4.0) · P. L. Cheby
 
 ## 91 / 151
 
-<img src="../../studio/guides/own/parts/41239-72.webp" width="73" alt="41239"> **1×** 41239 <img src="../../studio/guides/length-13.svg" width="25" alt="13">
+<img src="../../studio/guides/own/parts/32271-71.webp" width="73" alt="32271"> **1×** 32271
+
+<img src="../../studio/guides/own/parts/4519-71.webp" width="73" alt="4519"> **1×** 4519 <img src="../../studio/guides/length-3.svg" width="25" alt="3">
 
 ![91](guide/91.webp)
 
-1. Close the sole with the other 13L beam.
-2. Press all six joins flat.
+1. Fit the bent beam over both heel pins, short end up.
+2. Pass a 3L axle through the cross and sole, ends flush.
 
 ## 92 / 151
 
@@ -829,16 +834,16 @@ Drawn by Brick Studio, with parts from LDraw.org (CC BY 2.0, 4.0) · P. L. Cheby
 
 ![93](guide/93.webp)
 
-1. Fit holes 1 and 5 of a 13L beam, counting from the heel.
+1. From the outer heel count holes 2 and 6 of a 13L beam. Press them onto the pins.
 
 ## 94 / 151
 
-<img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **4×** 6558
+<img src="../../studio/guides/own/parts/3673-71.webp" width="73" alt="3673"> **4×** 3673
 
 ![94](guide/94.webp)
 
-1. From the toe count holes 2, 3, 5 and 6.
-2. Insert short ends from inside.
+1. Count from the inner toe this time.
+2. Push smooth grey pins into holes 2, 3, 4 and 5.
 
 ## 95 / 151
 
@@ -851,12 +856,14 @@ Drawn by Brick Studio, with parts from LDraw.org (CC BY 2.0, 4.0) · P. L. Cheby
 
 ## 96 / 151
 
-<img src="../../studio/guides/own/parts/41239-72.webp" width="73" alt="41239"> **1×** 41239 <img src="../../studio/guides/length-13.svg" width="25" alt="13">
+<img src="../../studio/guides/own/parts/32271-71.webp" width="73" alt="32271"> **1×** 32271
+
+<img src="../../studio/guides/own/parts/4519-71.webp" width="73" alt="4519"> **1×** 4519 <img src="../../studio/guides/length-3.svg" width="25" alt="3">
 
 ![96](guide/96.webp)
 
-1. Close the sole with the other 13L beam.
-2. Press all six joins flat.
+1. Fit the bent beam over both heel pins, short end up.
+2. Pass a 3L axle through the cross and sole, ends flush.
 3. Ask a helper to hold the far ends of all three shafts steady for the join.
 
 ## 97 / 151
@@ -1149,12 +1156,15 @@ Drawn by Brick Studio, with parts from LDraw.org (CC BY 2.0, 4.0) · P. L. Cheby
 
 ## 130 / 151
 
-<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **6×** 2780
+<img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **4×** 6558
+
+<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
 
 ![130](guide/130.webp)
 
-1. Turn the side over.
-2. Use holes 1, 3 and 5 from the bottom on both grey extensions.
+1. Turn the side over. Count up from the bottom on both grey extensions.
+2. Push a black pin into hole 1.
+3. Fit blue pins in 3 and 5, long ends first through both beams.
 
 ## 131 / 151
 
@@ -1180,16 +1190,16 @@ Drawn by Brick Studio, with parts from LDraw.org (CC BY 2.0, 4.0) · P. L. Cheby
 
 ![133](guide/133.webp)
 
-1. Fit holes 1 and 5 of a 13L beam, counting from the heel.
+1. From the outer heel count holes 2 and 6 of a 13L beam. Press them onto the pins.
 
 ## 134 / 151
 
-<img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **4×** 6558
+<img src="../../studio/guides/own/parts/3673-71.webp" width="73" alt="3673"> **4×** 3673
 
 ![134](guide/134.webp)
 
-1. From the toe count holes 2, 3, 5 and 6.
-2. Insert short ends from inside.
+1. Count from the inner toe this time.
+2. Push smooth grey pins into holes 2, 3, 4 and 5.
 
 ## 135 / 151
 
@@ -1202,12 +1212,14 @@ Drawn by Brick Studio, with parts from LDraw.org (CC BY 2.0, 4.0) · P. L. Cheby
 
 ## 136 / 151
 
-<img src="../../studio/guides/own/parts/41239-72.webp" width="73" alt="41239"> **1×** 41239 <img src="../../studio/guides/length-13.svg" width="25" alt="13">
+<img src="../../studio/guides/own/parts/32271-71.webp" width="73" alt="32271"> **1×** 32271
+
+<img src="../../studio/guides/own/parts/4519-71.webp" width="73" alt="4519"> **1×** 4519 <img src="../../studio/guides/length-3.svg" width="25" alt="3">
 
 ![136](guide/136.webp)
 
-1. Close the sole with the other 13L beam.
-2. Press all six joins flat.
+1. Fit the bent beam over both heel pins, short end up.
+2. Pass a 3L axle through the cross and sole, ends flush.
 
 ## 137 / 151
 
@@ -1224,16 +1236,16 @@ Drawn by Brick Studio, with parts from LDraw.org (CC BY 2.0, 4.0) · P. L. Cheby
 
 ![138](guide/138.webp)
 
-1. Fit holes 1 and 5 of a 13L beam, counting from the heel.
+1. From the outer heel count holes 2 and 6 of a 13L beam. Press them onto the pins.
 
 ## 139 / 151
 
-<img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **4×** 6558
+<img src="../../studio/guides/own/parts/3673-71.webp" width="73" alt="3673"> **4×** 3673
 
 ![139](guide/139.webp)
 
-1. From the toe count holes 2, 3, 5 and 6.
-2. Insert short ends from inside.
+1. Count from the inner toe this time.
+2. Push smooth grey pins into holes 2, 3, 4 and 5.
 
 ## 140 / 151
 
@@ -1246,12 +1258,14 @@ Drawn by Brick Studio, with parts from LDraw.org (CC BY 2.0, 4.0) · P. L. Cheby
 
 ## 141 / 151
 
-<img src="../../studio/guides/own/parts/41239-72.webp" width="73" alt="41239"> **1×** 41239 <img src="../../studio/guides/length-13.svg" width="25" alt="13">
+<img src="../../studio/guides/own/parts/32271-71.webp" width="73" alt="32271"> **1×** 32271
+
+<img src="../../studio/guides/own/parts/4519-71.webp" width="73" alt="4519"> **1×** 4519 <img src="../../studio/guides/length-3.svg" width="25" alt="3">
 
 ![141](guide/141.webp)
 
-1. Close the sole with the other 13L beam.
-2. Press all six joins flat.
+1. Fit the bent beam over both heel pins, short end up.
+2. Pass a 3L axle through the cross and sole, ends flush.
 3. Ask a helper to hold the far ends of all three shafts steady for the join.
 
 ## 142 / 151
@@ -1277,7 +1291,7 @@ Drawn by Brick Studio, with parts from LDraw.org (CC BY 2.0, 4.0) · P. L. Cheby
 
 1. Power off. Check the lead is secure. Turn one full cycle by hand, first supported and then under load.
 2. Check both exchanges. The feet must clear each other and the EV3.
-3. Stop if a post twists, a bush moves or a foot catches.
+3. If a foot catches or twists, stop. Reseat the ankle pins and the cross axle.
 
 ## 145 / 151
 

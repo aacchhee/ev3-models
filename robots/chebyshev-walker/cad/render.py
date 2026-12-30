@@ -105,7 +105,7 @@ def extras(kind):
     if kind=='open-side':
         scene=[]
         for k,(a,c,m) in parts.items():
-            move=79<=k<=159 or 241<=k<=262 or 285<=k<=294
+            move=79<=k<=159 or 241<=k<=262 or 285<=k<=294 or k in (305,306)
             if k==91:m=shift(380,0,0)@m
             elif move:m=shift(235,0,0)@m
             scene.append((a,c,m,move))

@@ -109,7 +109,7 @@ class LoadedFloor(FullTrace):
         super().__init__({"button0": [[.1, 3], [.3, 0]]})
         self.slip, self.bias, self.drift = slip, bias, drift
         self.roll, self.drag, self.stuck, self.fault = roll, drag, stuck, fault
-        self.twist = 104 * tan(radians(tilt))
+        self.twist = 96 * tan(radians(tilt))
         self.speed = self.mm = self.scuff = self.planted = self.peak = 0
         self.weight = 1
         self.changes = 0
@@ -141,7 +141,7 @@ class LoadedFloor(FullTrace):
         right, left = foot(new), foot(new + 180)
         dr, dl = (right - foot(old)).real, (left - foot(old + 180)).real
         height = (right - left).imag + self.bias
-        if abs(right.real - left.real) <= 24:
+        if abs(right.real - left.real) <= 16 + 2 * 96 * tan(radians(.25)):
             self.gap = min(self.gap, abs(height) - 8 - self.twist)
         weight = min(1, max(0, .5 + height / (2 * .5)))
         self.changes += (weight >= .5) != (self.weight >= .5)
@@ -173,9 +173,23 @@ class WalkingOutputTests(TestCase):
             self.assertGreater(floor.scuff, 0)
             self.assertGreater(floor.planted, 0)
             self.assertFalse(floor.running)
-        # A 2.3 degree local bend can defeat the gap. Never force this case.
+        # The new toes can pass with an adverse 2.3 degree relative lean.
         floor, _ = run_walk("distance", tilt=2.3)
+        self.assertGreater(floor.gap, 1)
+        floor, _ = run_walk("distance", tilt=3.4)
         self.assertLess(floor.gap, 0)
+
+    def test_clearance_envelope(self):
+        # A quarter degree of yaw at each ankle widens the envelope.
+        for width, span, lower, upper in [(24,104,3.70,3.75), (16,96,5.14,5.18)]:
+            separation = [foot(i/100) - foot(i/100+180) for i in range(36001)]
+            gap = min(abs(pair.imag)-8 for pair in separation
+                      if abs(pair.real) <= width + 2*span*tan(radians(.25)))
+            self.assertTrue(lower <= gap <= upper)
+            if width == 16:
+                self.assertGreater(gap - span*tan(radians(2.3)) - .35, .9)
+            else:
+                self.assertLess(gap - span*tan(radians(2.3)), 0)
 
     def test_wall_and_cup(self):
         floor, result = run_walk("obstacle")
