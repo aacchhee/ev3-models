@@ -28,13 +28,13 @@ def lesson(robot: ClassroomRobot):
         # Raw B/C speeds. Stop short of the mark, then creep about 1 mm per check.
         hit = False
         for step in range(26):
-            if robot.pressed(BUMPER, "pressed"):
-                hit = True
-                break
-            if step < 8:
-                robot.drive(0, 10, "degrees", -10)
-            else:
-                robot.drive(0, 2, "degrees", -6)
+            if not hit:
+                if robot.pressed(BUMPER, "pressed"):
+                    hit = True
+                elif step < 8:
+                    robot.drive(0, 10, "degrees", -10)
+                else:
+                    robot.drive(0, 2, "degrees", -6)
         robot.stop_moving()
         # Read again even when the last step used up the distance allowance.
         if hit or robot.pressed(BUMPER, "pressed"):
