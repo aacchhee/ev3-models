@@ -12,6 +12,21 @@ sources:
   balance: ["Robotsquare","https://robotsquare.com/2014/07/01/tutorial-ev3-self-balancing-robot/"]
 
 activities:
+  relay-go:
+    name: ["Ready to run", "Klar til start", "К старту", "Startklar"]
+    setup: ["Download relay.py from Model files at the bottom of the page and choose Open code in Brick Studio. Set up the lane and runner as above.", "Last ned relay.py fra Modellfiler nederst på siden og velg Åpne kode i Brick Studio. Gjør klar banen og løperen som vist over.", "Скачайте relay.py в разделе «Файлы модели» внизу страницы и выберите «Открыть код» в Brick Studio. Подготовьте дорожку и участника, как описано выше.", "Lade relay.py unten auf der Seite unter Modelldateien herunter und wähle in Brick Studio „Code öffnen“. Bereite Bahn und Läufer wie oben vor."]
+    task: ["Tap the bumper and lift the flag within two seconds of the request.", "Trykk kort på støtfangeren og løft flagget innen to sekunder etter signalet.", "Нажмите и отпустите бампер, затем поднимите флажок в течение двух секунд после запроса.", "Tippe den Bügel an und hebe die Fahne binnen zwei Sekunden nach dem Signal."]
+    check: ["Does the rover stop on the stripe before it asks? Pass the baton only on green with «Pass baton».", "Stopper bilen på stripen før den spør? Gi pinnen videre bare ved grønt lys og «Pass baton».", "Остановилась ли машина на полосе до запроса? Передавайте палочку только при зелёном свете и надписи «Pass baton».", "Hält der Wagen vor der Frage auf dem Streifen an? Gib den Stab nur bei Grün und „Pass baton“ weiter."]
+  relay-wait:
+    name: ["Still waiting", "Venter ennå", "Ждём ответа", "Noch nicht bereit"]
+    setup: ["Download relay.py from Model files at the bottom of the page and choose Open code in Brick Studio. Keep the same start mark.", "Last ned relay.py fra Modellfiler nederst på siden og velg Åpne kode i Brick Studio. Bruk samme startmerke.", "Скачайте relay.py в разделе «Файлы модели» внизу страницы и выберите «Открыть код» в Brick Studio. Оставьте ту же отметку старта.", "Lade relay.py unten auf der Seite unter Modelldateien herunter und wähle in Brick Studio „Code öffnen“. Nutze dieselbe Startmarke."]
+    task: ["Tap once but leave the flag down.", "Trykk kort én gang, men la flagget være nede.", "Коротко нажмите бампер, но не поднимайте флажок.", "Tippe einmal und lass die Fahne unten."]
+    check: ["The rover must wait at the stripe and show «No handoff» after the reply time.", "Bilen skal vente på stripen og vise «No handoff» når tiden er ute.", "Машина должна ждать на полосе, а по истечении времени показать «No handoff».", "Der Wagen soll auf dem Streifen warten und nach Ablauf der Zeit „No handoff“ zeigen."]
+  relay-stop:
+    name: ["Empty lane", "Tom bane", "Пустая дорожка", "Freie Bahn"]
+    setup: ["Download relay.py from Model files at the bottom of the page and choose Open code in Brick Studio. Move the second robot and both cards away.", "Last ned relay.py fra Modellfiler nederst på siden og velg Åpne kode i Brick Studio. Ta bort den andre roboten og begge platene.", "Скачайте relay.py в разделе «Файлы модели» внизу страницы и выберите «Открыть код» в Brick Studio. Уберите второго робота и обе картонки.", "Lade relay.py unten auf der Seite unter Modelldateien herunter und wähle in Brick Studio „Code öffnen“. Entferne den zweiten Roboter und beide Karten."]
+    task: ["Leave at least a metre clear ahead and tap the bumper.", "Ha minst én meter fri plass foran og trykk kort på støtfangeren.", "Освободите не меньше метра впереди и коротко нажмите бампер.", "Lass mindestens einen Meter nach vorn frei und tippe auf den Bügel."]
+    check: ["Without an echo the rover must stay still and show red.", "Uten ekko skal bilen stå stille og vise rødt.", "Без эха машина должна остаться на месте и включить красный свет.", "Ohne Echo muss der Wagen stehen bleiben und Rot zeigen."]
   claw-gap:
     name: ["The paper test", "Papirprøven", "Проверка бумагой", "Die Papierprobe"]
     setup: ["Use a flat plate with the EV3 and remote off. See step 145.", "Bruk en plan plate med EV3 og fjernkontrollen av. Se trinn 145.", "Выключите EV3 и пульт. Возьмите ровную плиту, как на шаге 145.", "Schalte EV3 und Fernbedienung aus und nimm eine ebene Platte wie in Schritt 145."]

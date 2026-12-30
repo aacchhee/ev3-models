@@ -1,0 +1,34 @@
+{
+  "id": "relay-rover",
+  "group": "Brick Studio",
+  "author": "Brick Studio",
+  "url": "https://www.fllcasts.com/materials/626-umjaho-the-relay-line-following-robot-built-with-lego-mindstorms-ev3",
+  "kind": "ownModel",
+  "profiles": [
+    {
+      "id": "relay-rover",
+      "name": "Relay Rover",
+      "kit": 45544,
+      "lesson": "relay-rover",
+      "ports": {
+        "B": "large",
+        "C": "large",
+        "1": "touch",
+        "3": "color",
+        "4": "ultrasonic"
+      },
+      "optional": "",
+      "roles": {
+        "B": "left",
+        "C": "right",
+        "1": "touch",
+        "3": "color",
+        "4": "ultrasonic"
+      },
+      "drive": [
+        "B",
+        "C"
+      ]
+    }
+  ]
+}

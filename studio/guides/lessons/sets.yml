@@ -63,6 +63,7 @@ triple-torque: core-plus
 wytch3: home
 upright-rover-core: core
 raised-load-cart: core
+relay-rover: core
 passive-scoop: core
 egg-decorator-core: core
 ev3ram-candy-machine: home
