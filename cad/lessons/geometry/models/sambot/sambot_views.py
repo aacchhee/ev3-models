@@ -182,6 +182,31 @@ def reference():
     save(render([], all_parts, [-.8,-.52,1], (1170, 1170)), HERE/'sambot-reference.png')
 
 
+def approach(n):
+    """Show the approach before the sideways move, or the first pair of studs."""
+    if n == 43:
+        base = parts[97]
+        ends = [([x, -66, 180], [x, -14, 180]) for x in (-150, -130)]
+        return render([base], [(*parts[98], [0,-56,0])], [.64,-.47,-1], (850,800),
+                      arrows=ends, focus='new')
+    side = 1 if n == 4 else -1
+    first = 11 if n == 4 else 4
+    fixed = [parts[k] for k in range(first, first+4)]
+    frame = parts[first+4]
+    arrows = [([side*x, -200, -80], [side*x,-200,0]) for x in (60,180)]
+    return render(fixed, [(*frame, [20*side,0,-80])], [side*.85,-.95,-.52],
+                  (820,1030), arrows=arrows)
+
+
+def installed_a():
+    route = plan['optional']
+    wire = leads.solid(draw, 'sambot-fitted-A', *leads.lead(route, parts))
+    context = [parts[i] for i in (1, 4, 11, 91)]
+    context.extend(cable_pieces('ready')[key] for key in 'BC')
+    return render(context, [(wire, route['colour'], np.eye(4), 0)], [.47, -.12, -1],
+                  (850, 820), tags=[('A', route['points'][4], 0, 0, route['colour'])])
+
+
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument('--output', type=Path, default=LESSONS/'cad-tracked')
@@ -194,9 +219,18 @@ def main():
     if args.references:
         return reference()
     for n in args.only:
+        if n in (4, 7, 43):
+            name = f'sambot-step-{n:02}.png'
+            with Image.open(HERE/'steps'/name) as plate_src:
+                base = plate_src.convert('RGB')
+            inset = approach(n)
+            save(composite(base, [inset]), args.output/name)
+            continue
         spec = plan['plates'][str(n)]
         image = plate(n)
         panels = [detail(*d) for d in spec.get('details', [])]
+        if n == 66:
+            panels.append(installed_a())
         if 'second' in spec:
             panels.append(plate(n, True))
         save(composite(image, panels), args.output / f'sambot-step-{n:02}.png')

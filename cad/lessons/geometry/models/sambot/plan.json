@@ -124,20 +124,20 @@
    ],
    "text": [
     [
-     "Hold the grey frame behind the motor, one hole too far out.",
-     "Move it forward. Then slide it inwards onto the pins."
+     "Start one hole outwards, behind the motor as in detail 1.",
+     "Move forwards, then slide inwards onto both pins."
     ],
     [
-     "Hold den grå rammen bak motoren, ett hull for langt ut.",
-     "Flytt den fremover. Skyv den så innover på pinnene."
+     "Start ett hull utover, bak motoren som i detalj 1.",
+     "Før rammen frem, så innover på begge pinnene."
     ],
     [
-     "Поднесите серую раму к мотору сзади, на одно отверстие дальше наружу, чем нужно.",
-     "Подвиньте её вперёд, а затем внутрь, на штифты."
+     "Начните на одно отверстие дальше от центра, позади мотора, как на рисунке 1.",
+     "Сдвиньте рамку вперёд, затем к центру на оба штифта."
     ],
     [
-     "Halte den grauen Rahmen hinter den Motor, ein Loch zu weit außen.",
-     "Schiebe ihn nach vorn und dann nach innen auf die Stifte."
+     "Beginne ein Loch weiter außen hinter dem Motor wie in Detail 1.",
+     "Schiebe den Rahmen vor und dann nach innen auf beide Stifte."
     ]
    ]
   },
@@ -222,16 +222,20 @@
    ],
    "text": [
     [
-     "Slide the second grey frame on in the same way."
+     "Start one hole outwards, behind the motor as in detail 1.",
+     "Move forwards, then slide inwards onto both pins."
     ],
     [
-     "Skyv på den andre grå rammen på samme måte."
+     "Start ett hull utover, bak motoren som i detalj 1.",
+     "Før rammen frem, så innover på begge pinnene."
     ],
     [
-     "Так же наденьте вторую серую раму."
+     "Начните на одно отверстие дальше от центра, позади мотора, как на рисунке 1.",
+     "Сдвиньте рамку вперёд, затем к центру на оба штифта."
     ],
     [
-     "Schiebe den zweiten grauen Rahmen genauso auf."
+     "Beginne ein Loch weiter außen hinter dem Motor wie in Detail 1.",
+     "Schiebe den Rahmen vor und dann nach innen auf beide Stifte."
     ]
    ]
   },
@@ -1463,16 +1467,20 @@
    ],
    "text": [
     [
-     "Set eight orange brick separators on it side by side, with the thin ends forward."
+     "Press the first orange separator onto the two end studs, thin tip forward.",
+     "Fit seven more side by side."
     ],
     [
-     "Sett åtte oransje klossdelere på den ved siden av hverandre, med de tynne endene fremover."
+     "Trykk den første oransje klossdeleren på de to ytterste knottene med spissen frem.",
+     "Sett sju til ved siden av."
     ],
     [
-     "Поставьте на него рядом восемь оранжевых разделителей деталей тонкими концами вперёд."
+     "Нажмите первым оранжевым разделителем на два крайних выступа. Тонкий конец направьте вперёд.",
+     "Рядом установите ещё семь."
     ],
     [
-     "Setze acht orange Steinetrenner nebeneinander darauf, die dünnen Enden nach vorn."
+     "Drücke den ersten orangefarbenen Trenner auf die beiden äußeren Noppen, Spitze nach vorn.",
+     "Setze sieben weitere daneben."
     ]
    ],
    "slide": [
@@ -2570,22 +2578,22 @@
    ],
    "text": [
     [
-     "Connect any extra cable to A first. All clips face the scoop.",
+     "Only for your own program, connect A first as in detail 4. Latches face the scoop.",
      "From behind, use 25 cm cables from the left motor to B and the right to C.",
      "Colours identify the cables. Cross them above the EV3 with C closer to you."
     ],
     [
-     "Sett eventuell ekstrakabel i A først. Alle klipsene peker mot skuffen.",
+     "Bare for eget program, koble til A først som i detalj 4. Klipsene vender mot skuffen.",
      "Koble med 25 cm lange kabler fra venstre motor til B og fra høyre til C, sett bakfra.",
      "Fargene skiller kablene. Kryss dem over EV3 med C nærmest deg."
     ],
     [
-     "Сначала подключите дополнительный кабель к A, если он есть. Все защёлки направлены к ковшу.",
+     "Только для своей программы сначала подключите A, как на рисунке 4. Защёлки направьте к ковшу.",
      "Если смотреть сзади, проведите кабели по 25 см от левого мотора к B и от правого к C.",
      "Кабели выделены цветом. Перекрестите их над EV3, оставив C ближе к себе."
     ],
     [
-     "Schließe das Zusatzkabel, falls vorhanden, zuerst an A an. Alle Rastnasen zeigen zur Schaufel.",
+     "Nur für dein eigenes Programm zuerst A wie in Detail 4 anschließen. Rastnasen zur Schaufel.",
      "Verbinde von hinten gesehen den linken Motor mit B und den rechten mit C über 25-cm-Kabel.",
      "Farben kennzeichnen die Kabel. Kreuze sie über dem EV3 mit C näher bei dir."
     ]
@@ -4300,5 +4308,78 @@
     75
    ]
   ]
- }
+ },
+ "stepIds": [
+  "stand-one-large-motor-with-its-cable",
+  "push-two-black-pins-into-each-side",
+  "build-an-outer-motor",
+  "start-one-hole-outwards-behind-the-motor",
+  "press-the-outer-motor-onto-the-two",
+  "build-the-left-motor-as-a-mirror",
+  "start-one-hole-outwards-behind-the-motor-other",
+  "press-this-motor-onto-the-two-black",
+  "push-two-black-pins-into-the-two",
+  "press-a-13-hole-beam-onto-the",
+  "turn-the-model-round-so-that-you",
+  "push-two-long-blue-pins-through-the",
+  "put-an-l-beam-on-the-outside",
+  "hold-each-frame-in-front-of-the",
+  "push-two-black-pins-into-the-front",
+  "press-a-15-hole-beam-onto-the",
+  "push-two-black-pins-into-holes-2",
+  "press-a-second-15-hole-beam-onto",
+  "on-each-side-push-two-long-blue",
+  "push-two-more-long-blue-pins-into",
+  "put-a-new-l-beam-on-the",
+  "from-outside-press-a-grey-connector-with",
+  "press-another-l-beam-onto-each-side",
+  "push-a-black-pin-into-the-upper",
+  "push-the-long-open-frame-onto-the",
+  "on-each-side-push-two-long-blue-other",
+  "put-a-black-t-beam-onto-the",
+  "put-a-second-black-t-beam-onto",
+  "press-a-grey-connector-with-four-pins",
+  "press-an-l-beam-onto-each-connector",
+  "push-a-blue-axle-pin-into-the",
+  "press-it-onto-the-robot-s-left",
+  "build-a-second-small-l-beam-with",
+  "press-it-onto-the-right-side-in",
+  "at-the-front-each-side-has-two",
+  "press-an-upright-7-hole-beam-onto",
+  "push-a-blue-axle-pin-into-each",
+  "push-the-arm-onto-the-right-t",
+  "fit-the-rechargeable-pack-or-six-aa",
+  "build-a-mirror-image-of-the-first",
+  "line-up-the-upper-pins-with-holes",
+  "build-a-scoop",
+  "press-the-first-orange-separator-onto-the",
+  "press-a-second-16-stud-brick-on",
+  "push-the-scoop-onto-the-two-black",
+  "hold-the-robot-upside-down-so-it",
+  "from-behind-push-two-black-pins-into",
+  "press-another-16-stud-brick-onto-these",
+  "press-four-2-4-plates-across-the",
+  "put-two-black-weights-end-to-end",
+  "set-the-weights-behind-the-grey-bricks",
+  "press-the-6-12-plate-over-the",
+  "from-outside-push-the-black-10l-axle",
+  "push-the-grey-5l-axle-into-the",
+  "pull-a-tyre-onto-a-black-rim",
+  "push-each-wheel-up-to-the-red",
+  "turn-the-robot-the-right-way-up",
+  "push-a-blue-axle-pin-into-the-other",
+  "press-an-ultrasonic-sensor-on-from-below",
+  "press-the-l-beam-onto-the-two",
+  "push-two-black-pins-into-the-right",
+  "build-the-second-ultrasonic-sensor-with-its",
+  "press-it-onto-the-two-black-pins",
+  "push-two-long-blue-pins-short-end",
+  "press-the-pins-into-the-loudspeaker-side",
+  "only-for-your-own-program-connect-a",
+  "plug-two-25-cm-cables-into-the",
+  "switch-off-the-ev3-and-keep-cables",
+  "hold-the-ev3-and-pull-the-right",
+  "slide-the-ev3-to-the-right-off",
+  "hold-the-ev3-above-the-motors-press"
+ ]
 }

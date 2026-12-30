@@ -159,5 +159,14 @@ part(32523, grey, -100, -380, 140, (0, -1, 0, .6, 0, .8, -.8, 0, .6))
 # PDF page 50 shows both long pins through the sensor's outer mounting holes.
 part(95648, white, -120, -380, 140, (1, 0, 0, 0, .6, .8, 0, -.8, .6))
 
+# Preserve the original placement identifiers in the same order as the plan.
+tagged = []
+part_id = 0
+for row in rows:
+    if row.startswith('1 '):
+        part_id += 1
+        tagged.append(f'0 !BRICKSTUDIO ID {part_id}')
+    tagged.append(row)
+rows = tagged
 Path(__file__).with_name('model.ldr').write_text('\n'.join(rows) + '\n', encoding='utf-8', newline='\n')
 print(sum(row.startswith('1 ') for row in rows), 'part placements')

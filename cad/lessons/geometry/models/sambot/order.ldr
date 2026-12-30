@@ -37,7 +37,7 @@
 1 1 140 -140 0 1 0 0 0 1 0 0 0 1 6558.dat
 1 1 140 -160 0 0 1 0 0 0 1 1 0 0 32523.dat
 0 STEP
-0 // Step 4. Hold the grey frame behind the motor, one hole too far out. Move it forward. Then slide it inwards onto the pins.
+0 // Step 4. Start one hole outwards, behind the motor as in detail 1. Move forwards, then slide inwards onto both pins.
 1 71 100 -160 0 0 0 1 1 0 0 0 1 0 64179.dat
 0 STEP
 0 // Step 6. Build the left motor as a mirror image: two long blue pins and a blue 3-hole beam on its left side.
@@ -46,7 +46,7 @@
 1 1 -140 -140 0 -1 0 0 0 1 0 0 0 -1 6558.dat
 1 1 -140 -160 0 0 1 0 0 0 1 1 0 0 32523.dat
 0 STEP
-0 // Step 7. Slide the second grey frame on in the same way.
+0 // Step 7. Start one hole outwards, behind the motor as in detail 1. Move forwards, then slide inwards onto both pins.
 1 71 -100 -160 0 0 0 1 1 0 0 0 1 0 64179.dat
 0 STEP
 0 // Step 9. Push two black pins into the two outer holes on top of each motor, just behind the cable socket.
@@ -191,7 +191,7 @@
 0 // Step 42. Build a scoop. Hold a grey 16-stud brick with the studs down.
 1 71 0 10 180 -1 0 0 0 -1 0 0 0 1 3703.dat
 0 STEP
-0 // Step 43. Set eight orange brick separators on it side by side, with the thin ends forward.
+0 // Step 43. Press the first orange separator onto the two end studs, thin tip forward. Fit seven more side by side.
 1 25 -140 -14 180 -1 0 0 0 -1 0 0 0 1 96874.dat
 1 25 -100 -14 180 -1 0 0 0 -1 0 0 0 1 96874.dat
 1 25 -60 -14 180 -1 0 0 0 -1 0 0 0 1 96874.dat

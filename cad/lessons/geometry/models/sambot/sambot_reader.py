@@ -41,6 +41,8 @@ def references(check):
         finally:
             guides.HERE = original
     doc = doc.replace('../../../../lessons/ev3lessons/', '../../../../../studio/guides/lessons/ev3lessons/')
+    doc = ("# SamBot\n\n[Build in 71 illustrated steps · EN / NB / RU / DE](STEPS.md)\n\n"
+           "The groups below link the drawings to the designer’s pages. Follow the short steps above for assembly and battery access.\n\n" + doc)
     path = HERE/'BUILD.md'
     if not check:
         path.write_text(doc, encoding='utf8')
@@ -83,6 +85,11 @@ def main():
     chapters = yaml.safe_load(block)['chapters']
     reader = [s for c in chapters for s in c['steps']]
     inventory = [line.split() for line in (HERE/'model.ldr').read_text().splitlines() if line.startswith('1 ')]
+    ids = book['stepIds']
+    tags = [int(line.split()[-1]) for line in (HERE/'model.ldr').read_text().splitlines()
+            if line.startswith('0 !BRICKSTUDIO ID ')]
+    if len(set(ids)) != len(ids) or len(ids) != len(reader) or tags != list(range(1,len(inventory)+1)):
+        raise ValueError('Check step and placement identities against the original order')
     used, report = [], []
     for n, (step, shown) in enumerate(zip(book['steps'], reader, strict=True), 1):
         tray = Counter(step.get('cables', {}))
@@ -100,7 +107,7 @@ def main():
                 if not im.info['Source'].endswith('/SamBot.pdf'):
                     raise ValueError(f'Picture credit at step {n}')
                 im.verify()
-        report.append(dict(text=step['text'], parts=listed, pictures=[str(picture)]))
+        report.append(dict(id=ids[n-1], text=step['text'], parts=listed, pictures=[str(picture)]))
     if sorted(used) != list(range(1,141)) or chapters[-1]['title'][0] != 'Change the batteries':
         raise ValueError('Check the service chapter or the inventory')
     if args.routine:
