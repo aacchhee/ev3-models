@@ -14,7 +14,7 @@ from examples.checked_motors import CheckedMotors
 from fllcasts import FLL_MODELS
 from logic import Assign, Block, Compare, Expr, Log, Logic, Marker
 from model_base import BASE, KINDS, Mechanism, Model, travel
-from motion import Drive, Guard
+from motion import Drive
 from robot import Robot, command
 from robotsquare import BONUS_MODELS
 from vehicle import TwoWheelVehicle
@@ -279,7 +279,6 @@ class RobotArmH25(CheckedMotors, Mechanism):
         """Abort the entire lesson on any bad reading. Never seek a missing target."""
         step = len(self._actions) + 1
         self._record(Block("if", label, Logic("or", tuple(errors))))
-        self._record(Assign("goal.result", Expr("int", 0), label))
         self._require_target()
         self._record(Marker("end", step))
 
@@ -292,6 +291,9 @@ class RobotArmH25(CheckedMotors, Mechanism):
         switch, light = Expr("pressed", base), Expr("reflection", reference)
         enter, up = Expr("button", 2), Expr("button", 1)
         zero = Expr("int", 0)
+        # No timed guard writes goal.result in this command. Every failed
+        # gate can therefore take the same TARGET fault on the brick.
+        self._record(Assign("goal.result", zero, "Abort on a failed check"))
         self._arm_gate([Compare(switch, "==", zero), Compare(light, "<", Expr("int", 32)),
                         Compare(enter, "==", zero), Compare(up, "!=", zero)], "Check start and Enter")
         self.index_arm()
@@ -320,15 +322,25 @@ class RobotArmH25(CheckedMotors, Mechanism):
 
         def move(port, target):
             check(port)
-            speed = 10 if target > pose[port] else -10
-            distance = Expr("abs", args=(Expr("-", args=(Expr("int", target),
-                                                         Expr("var", "arm.here"))),))
-            # End the last 10° of each return on contact OR the indexed
-            # distance, whichever comes first. Require contact after settling.
-            home = port == ARM_BASE and target == 0
-            guard = Guard((("pressed", base),), ">=", 50) if home else None
-            self._record(Drive(speed, 600 if home else 1500, (self._output(port),),
-                               degrees=distance, guard=guard))
+            here = Expr("var", "arm.here")
+            delta = Expr("-", args=(Expr("int", target), here))
+            if port == ARM_BASE and target == 0:
+                # Approach from 10° clear. Check the switch between steps.
+                # Never command travel past the original index, even with a
+                # missing switch. The next gate requires both references.
+                start = len(self._actions) + 1
+                seek = Logic("and", (Compare(here, ">=", Expr("int", -32)), Compare(here, "<", zero),
+                                     Compare(switch, "==", zero),
+                                     Compare(enter, "==", zero), Compare(up, "!=", zero)))
+                self._record(Block("while", "Approach home", seek, limit=4))
+                stride = Expr("min", args=(Expr("int", 8), delta))
+                self._record(Drive(10, 150, (self._output(port),), degrees=stride))
+                self._record(Assign("arm.here", self._motor_angle(port), "Read base"))
+                self._finish_loop(start)
+            else:
+                speed = 10 if target > pose[port] else -10
+                distance = Expr("abs", args=(delta,))
+                self._record(Drive(speed, 1500, (self._output(port),), degrees=distance))
             self.wait(0.1)
             pose[port] = target
 
