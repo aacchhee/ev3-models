@@ -4,7 +4,19 @@ from model_base import BASE, Mechanism, Model, rock, travel
 from robot import Robot, command
 
 
-class Rac3r(Robot):
+class SteeredPair(Robot):
+    """Small relative steering moves on A and a straight rear axle."""
+
+    @command
+    def steer(self, degrees):
+        self.motor("A", degrees=travel(degrees, 15), speed=15 if degrees > 0 else -15)
+
+    @command
+    def drive(self, seconds=None, *, speed=25, degrees=None, rotations=None):
+        super().drive(seconds, speed=speed, degrees=degrees, rotations=rotations)
+
+
+class Rac3r(SteeredPair):
     """A turns the front wheels. Both rear motors run negative toward the cab."""
 
     roles = dict(steering="A", left="B", right="C", infrared=4)
@@ -34,7 +46,7 @@ class Rac3r(Robot):
         turn = 16 if steering < 0 else -16 if steering > 0 else 0
         if reverse not in (0, 1) or (reverse and steering):
             raise ValueError("reverse only with straight steering")
-        super().drive(0.16, speed=self._shaft_speed(-24 if reverse else 24), turn=turn)
+        Robot.drive(self, 0.16, speed=self._shaft_speed(-24 if reverse else 24), turn=turn)
 
     def _bend(self, degrees, travel_degrees):
         """From the straight mark, approach the return from the left to take up slack."""
@@ -44,18 +56,10 @@ class Rac3r(Robot):
         self.steer_to(degrees)
         turn = round(16 * angle / 25) * (-1 if degrees > 0 else 1)
         speed = 24 if travel_degrees > 0 else -24
-        super().drive(degrees=length, speed=self._shaft_speed(speed), turn=turn)
+        Robot.drive(self, degrees=length, speed=self._shaft_speed(speed), turn=turn)
         if degrees > 0:
             self.steer_to(-12)
         self.steer_to()
-
-    @command
-    def steer(self, degrees):
-        self.motor(self.roles["steering"], degrees=travel(degrees, 15), speed=15 if degrees > 0 else -15)
-
-    @command
-    def drive(self, seconds=None, *, speed=25, degrees=None, rotations=None):
-        super().drive(seconds, speed=speed, degrees=degrees, rotations=rotations)
 
 
 class FrontFirst(Robot):
