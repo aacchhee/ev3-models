@@ -1,5 +1,7 @@
 # Deal two cards
 
+[Set up the marked cards before loading · EN / NB / RU / DE](FEED.md)
+
 Open [deal.py](deal.py) in Brick Studio. Switch between Python and blocks to see the same program. Choose EV3 Card Dispenser in Map ports. Before clicking Simulate, select the virtual centre button. Leave touch 2 released for two feeds, then try a second run with it pressed for none. The display shows reflected light below the card. The preview reads the inputs only at the start. To skip just the first feed on the real machine, hold touch 2 through the first turn and pause, then release as the chute turns back.
 
 **NB** Velg midtknappen før du starter simuleringen. La trykksensor 2 være fri for to kort, eller velg «trykket inn» for ingen kort. Simulatoren leser verdiene bare ved start. På den ekte maskinen kan du hoppe over bare det første kortet. Hold trykksensor 2 inne gjennom den første dreiningen og pausen. Slipp når kortsjakten dreier tilbake.

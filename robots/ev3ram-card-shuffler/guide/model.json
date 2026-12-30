@@ -30,6 +30,18 @@
       "Prøv kort på 63 × 88 mm. Størrelsen er beregnet ut fra skinnene.",
       "Попробуйте карты 63 × 88 мм. Размер рассчитан по направляющим.",
       "Probiere Karten mit 63 × 88 mm. Das Maß ist aus dem Schienenabstand berechnet."
+    ],
+    [
+      "Open FEED.md in Model files. Fit both gates. Square two marked cards on each side. The turns alternate in a fixed order.",
+      "Åpne FEED.md i Modellfiler. Fest begge sperrene. Rett inn to merkede kort på hver side. Sidene veksler i fast rekkefølge.",
+      "Откройте FEED.md в разделе «Файлы модели». Установите оба ограничителя. Выровняйте по две меченые карты с каждой стороны. Порядок чередования постоянный.",
+      "Öffne FEED.md unter Modelldateien. Befestige beide Sperren. Richte je zwei markierte Karten gerade aus. Die Seiten wechseln in fester Reihenfolge."
+    ],
+    [
+      "If a card sticks, press Back. Switch off before clearing the rollers or resetting.",
+      "Trykk på Tilbake hvis et kort sitter fast. Slå av før du rydder ved rullene eller stiller inn på nytt.",
+      "При заедании нажмите «Назад». Перед очисткой роликов или возвратом в исходное положение выключите питание.",
+      "Drücke bei einem Stau Zurück. Schalte zum Freimachen oder Zurücksetzen erst den EV3 aus."
     ]
   ],
   "extra": [

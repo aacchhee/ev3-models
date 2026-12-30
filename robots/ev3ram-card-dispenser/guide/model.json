@@ -30,6 +30,18 @@
       "Rett opp kortsjakten før hver kjøring. Drei høyst 8° hver vei for å holde kablene fri.",
       "Перед запуском выровняйте лоток. Поворачивайте его не более чем на 8° в каждую сторону, чтобы не задеть кабели.",
       "Richte die Rutsche vor jedem Start mittig aus. Schwenke sie höchstens 8° zu jeder Seite, damit die Kabel frei bleiben."
+    ],
+    [
+      "Before loading, open FEED.md in Model files. Fit the gate and ramp. Test one card with power off.",
+      "Åpne FEED.md i Modellfiler før du legger i kort. Fest sperren og rampen. Prøv med ett kort uten strøm.",
+      "Перед загрузкой откройте FEED.md в разделе «Файлы модели». Установите ограничитель и спуск. Проверьте с одной картой при выключенном питании.",
+      "Öffne vor dem Einlegen FEED.md unter Modelldateien. Befestige Sperre und Rampe. Prüfe eine Karte bei ausgeschaltetem Gerät."
+    ],
+    [
+      "If a card sticks, press Back. Switch off before clearing the rollers or resetting.",
+      "Trykk på Tilbake hvis et kort sitter fast. Slå av før du rydder ved rullene eller stiller inn på nytt.",
+      "При заедании нажмите «Назад». Перед очисткой роликов или возвратом в исходное положение выключите питание.",
+      "Drücke bei einem Stau Zurück. Schalte zum Freimachen oder Zurücksetzen erst den EV3 aus."
     ]
   ],
   "extra": [
@@ -2176,10 +2188,10 @@
     },
     {
       "text": [
-        "Download deal.py from Model files at the bottom of this page. Open it in Brick Studio with Open code.\nCentre the chute and load two cards. Start the program and press the centre button.\nTo skip, hold the touch sensor through the pause until the next turn starts.",
-        "Last ned deal.py fra Modellfiler nederst på denne siden. Åpne filen i Brick Studio med Åpne kode.\nRett opp kortsjakten og legg i to kort. Start programmet og trykk på midtknappen.\nFor å stå over, hold trykksensoren inne gjennom pausen til neste dreining starter.",
-        "Скачайте deal.py: ссылка «Файлы модели» внизу этой страницы. Откройте файл в Brick Studio кнопкой «Открыть код».\nВыровняйте лоток и вложите две карты. Запустите программу и нажмите центральную кнопку.\nЧтобы пропустить ход, держите датчик касания нажатым всю паузу до начала следующего поворота.",
-        "Lade deal.py herunter, unter Modelldateien am Ende dieser Seite. Öffne die Datei in Brick Studio mit Code öffnen.\nStelle die Rutsche gerade und lege zwei Karten ein. Starte das Programm und drücke die Mitteltaste.\nZum Aussetzen halte den Berührungssensor über die Pause bis zum nächsten Schwenk gedrückt."
+        "Download deal.py from Model files at the bottom of this page. Open it in Brick Studio with Open code.\nBefore loading, open FEED.md in Model files. Centre the chute and load two cards. Start the program and press the centre button.\nTo skip, hold the touch sensor through the pause until the next turn starts.",
+        "Last ned deal.py fra Modellfiler nederst på denne siden. Åpne filen i Brick Studio med Åpne kode.\nÅpne FEED.md i Modellfiler før du legger i kort. Rett opp kortsjakten og legg i to kort. Start programmet og trykk på midtknappen.\nFor å stå over, hold trykksensoren inne gjennom pausen til neste dreining starter.",
+        "Скачайте deal.py: ссылка «Файлы модели» внизу этой страницы. Откройте файл в Brick Studio кнопкой «Открыть код».\nПеред загрузкой откройте FEED.md в разделе «Файлы модели». Выровняйте лоток и вложите две карты. Запустите программу и нажмите центральную кнопку.\nЧтобы пропустить ход, держите датчик касания нажатым всю паузу до начала следующего поворота.",
+        "Lade deal.py herunter, unter Modelldateien am Ende dieser Seite. Öffne die Datei in Brick Studio mit Code öffnen.\nÖffne vor dem Einlegen FEED.md unter Modelldateien. Stelle die Rutsche gerade und lege zwei Karten ein. Starte das Programm und drücke die Mitteltaste.\nZum Aussetzen halte den Berührungssensor über die Pause bis zum nächsten Schwenk gedrückt."
       ],
       "parts": ""
     },

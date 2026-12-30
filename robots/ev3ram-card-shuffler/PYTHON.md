@@ -1,5 +1,7 @@
 # EV3 Card Shuffler
 
+[Set up the marked cards before loading · EN / NB / RU / DE](FEED.md)
+
 Face the touch sensor. A drives the left rollers and D drives the right ones.
 
 The rails are 64.8 mm apart. A 63 × 88 mm card fits by calculation. Try one on each side first.

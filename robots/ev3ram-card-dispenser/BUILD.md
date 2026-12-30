@@ -4885,25 +4885,25 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 **EN**
 
 1. Download deal.py from Model files at the bottom of this page. Open it in Brick Studio with Open code.
-2. Centre the chute and load two cards. Start the program and press the centre button.
+2. Before loading, open FEED.md in Model files. Centre the chute and load two cards. Start the program and press the centre button.
 3. To skip, hold the touch sensor through the pause until the next turn starts.
 
 **NB**
 
 1. Last ned deal.py fra Modellfiler nederst på denne siden. Åpne filen i Brick Studio med Åpne kode.
-2. Rett opp kortsjakten og legg i to kort. Start programmet og trykk på midtknappen.
+2. Åpne FEED.md i Modellfiler før du legger i kort. Rett opp kortsjakten og legg i to kort. Start programmet og trykk på midtknappen.
 3. For å stå over, hold trykksensoren inne gjennom pausen til neste dreining starter.
 
 **RU**
 
 1. Скачайте deal.py: ссылка «Файлы модели» внизу этой страницы. Откройте файл в Brick Studio кнопкой «Открыть код».
-2. Выровняйте лоток и вложите две карты. Запустите программу и нажмите центральную кнопку.
+2. Перед загрузкой откройте FEED.md в разделе «Файлы модели». Выровняйте лоток и вложите две карты. Запустите программу и нажмите центральную кнопку.
 3. Чтобы пропустить ход, держите датчик касания нажатым всю паузу до начала следующего поворота.
 
 **DE**
 
 1. Lade deal.py herunter, unter Modelldateien am Ende dieser Seite. Öffne die Datei in Brick Studio mit Code öffnen.
-2. Stelle die Rutsche gerade und lege zwei Karten ein. Starte das Programm und drücke die Mitteltaste.
+2. Öffne vor dem Einlegen FEED.md unter Modelldateien. Stelle die Rutsche gerade und lege zwei Karten ein. Starte das Programm und drücke die Mitteltaste.
 3. Zum Aussetzen halte den Berührungssensor über die Pause bis zum nächsten Schwenk gedrückt.
 
 ## Change the batteries · Bytt batterier · Замена батареек · Batterien wechseln

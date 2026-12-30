@@ -480,6 +480,8 @@ ev3ram-card-dispenser:
   base:
     - ["Home Set 31313", "Hjemmesett 31313", "Домашний набор 31313", "Heimset 31313"]
   materials:
+    - ["Smooth thin plastic folder, stiff card, removable tape and a ruler", "Glatt plastmappe, kartong, avtakbar teip og linjal", "Гладкая пластиковая папка, картон, съёмная лента и линейка", "Glatte Kunststoffmappe, fester Karton, ablösbares Klebeband und Lineal"]
+    - ["Two padded stops and a firm board for the landing area", "To polstrede stoppere og et fast brett der kortene lander", "Два мягких упора и жёсткая подставка для приёма карт", "Zwei gepolsterte Anschläge und eine feste Landeplatte"]
     - ["Two flat playing cards, 57 × 88 mm", "To flate spillkort på 57 × 88 mm", "Две ровные игральные карты 57 × 88 мм", "Zwei flache Spielkarten, 57 × 88 mm"]
   cables:
     - ["2 × 25 cm, 1 × 35 cm, 1 × 50 cm. Colours show the routes of the black cables.", "2 × 25 cm, 1 × 35 cm, 1 × 50 cm. Fargene viser hvor de svarte kablene går.", "2 × 25 см, 1 × 35 см, 1 × 50 см. Цвета показывают, как проложить чёрные кабели.", "2 × 25 cm, 1 × 35 cm, 1 × 50 cm. Die Farben zeigen den Verlauf der schwarzen Kabel."]
@@ -494,6 +496,7 @@ ev3ram-card-shuffler:
   base:
     - ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
   materials:
+    - ["Smooth thin plastic folder, stiff card, removable tape and a ruler", "Glatt plastmappe, kartong, avtakbar teip og linjal", "Гладкая пластиковая папка, картон, съёмная лента и линейка", "Glatte Kunststoffmappe, fester Karton, ablösbares Klebeband und Lineal"]
     - ["Playing cards, 63 × 88 mm", "Spillekort, 63 × 88 mm", "Игральные карты 63 × 88 мм", "Spielkarten, 63 × 88 mm"]
   cables:
     - ["A · 25 cm, D · 50 cm, 4 · 35 cm", "A · 25 cm, D · 50 cm, 4 · 35 cm", "A · 25 см, D · 50 см, 4 · 35 см", "A · 25 cm, D · 50 cm, 4 · 35 cm"]
