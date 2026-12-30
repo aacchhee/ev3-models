@@ -74,7 +74,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Porter Robot](robots/porter) | Illustrated | [LDraw](cad/classroom/geometry/models/porter/model.ldr) |
 | [Puppy](robots/puppy) | Illustrated | [LDraw](cad/rovers/geometry/models/puppy/model.ldr) |
 | [Quadcopter](robots/quadcopter) | Illustrated | [LDraw](cad/classroom/geometry/models/quadcopter/model.ldr) |
-| [R3PTAR](robots/r3ptar) | Original guide only | [LDraw](cad/rovers/geometry/models/r3ptar/model.ldr) |
+| [R3PTAR](robots/r3ptar) | Illustrated | [LDraw](cad/bonus/geometry/models/r3ptar/model.ldr) |
 | [RAC3R](robots/rac3r) | Illustrated | [LDraw](cad/bonus/geometry/models/rac3r/model.ldr) |
 | [Raised-load Cart](robots/raised-load-cart) | Illustrated | [LDraw](cad/vehicles/geometry/models/fll-360/model.ldr) |
 | [Relay Rover](robots/relay-rover) | Work in progress | [LDraw](cad/vehicles/geometry/models/fll-626/model.ldr) |

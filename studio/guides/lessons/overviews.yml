@@ -29,6 +29,11 @@ porter:
   - ["The EV3 rides in the cart that the porter pushes.","EV3-en sitter i vogna som bæreren skyver.","Блок EV3 едет в тележке, которую толкает носильщик.","Der EV3 fährt in dem Wagen mit, den der Träger schiebt."]
   - ["A small wheel below the cart steers it.","Et lite hjul under vogna styrer.","Тележкой управляет маленькое колесо снизу.","Ein kleines Rad unter dem Wagen lenkt."]
   - ["Its head is an infrared sensor, so it can follow the remote control.","Hodet er en infrarød sensor, så den kan styres med fjernkontrollen.","Вместо головы у него ИК-датчик, поэтому он слушается пульта.","Sein Kopf ist ein Infrarotsensor. So hört er auf die Fernbedienung."]
+r3ptar:
+  - ["The motor at the back drives the snake forwards and backwards.", "Motoren bak driver slangen fram og tilbake.", "Задний мотор ведёт змею вперёд и назад.", "Der hintere Motor treibt die Schlange vorwärts und rückwärts an."]
+  - ["A smaller motor steers it through two gears.", "En mindre motor styrer den med to tannhjul.", "Мотор поменьше поворачивает её с помощью двух шестерёнок.", "Ein kleinerer Motor lenkt sie über zwei Zahnräder."]
+  - ["The infrared sensor takes turns looking for objects and listening to the remote.", "IR-sensoren bytter mellom å lete etter ting og å ta imot signaler fra fjernkontrollen.", "ИК-датчик по очереди ищет препятствия и принимает команды пульта.", "Der Infrarotsensor sucht abwechselnd nach Hindernissen und empfängt Signale der Fernbedienung."]
+  - ["The neck motor turns 5° and back when an object comes close.", "Halsmotoren dreier 5° og tilbake når noe kommer nær.", "Когда предмет приближается, мотор шеи поворачивается на 5° и обратно.", "Wenn sich etwas nähert, dreht sich der Halsmotor um 5° und zurück."]
 rac3r:
   - ["The front wheels steer like on a real truck.","Forhjulene svinger som på en ekte lastebil.","Передние колёса поворачивают, как у настоящего грузовика.","Die Vorderräder lenken wie bei einem echten Lkw."]
   - ["Two large motors drive the rear wheels, one for each side.","To store motorer driver bakhjulene, én på hver side.","Два больших мотора крутят задние колёса, по одному на сторону.","Zwei große Motoren treiben die Hinterräder an, einer auf jeder Seite."]

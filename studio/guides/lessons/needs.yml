@@ -251,6 +251,17 @@ quadcopter/controller:
   details:
     - ["A display model. It needs no batteries, cables or tools.", "En utstillingsmodell. Den trenger verken batterier, kabler eller verktøy.", "Модель для показа. Батарейки, кабели и инструменты не нужны.", "Ein Ausstellungsmodell. Es braucht keine Batterien, Kabel oder Werkzeuge."]
     - ["Follow the new drawings. The original pages are for comparison.", "Følg de nye tegningene. Originalsidene er til sammenligning.", "Собирайте по новым рисункам. Страницы оригинала даны для сравнения.", "Folge den neuen Zeichnungen. Die Originalseiten dienen zum Vergleich."]
+r3ptar:
+  base:
+    - ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
+  cables:
+    - ["Use 25 cm for B, 35 cm for A and D, and 50 cm for 4.", "Bruk 25 cm til B, 35 cm til A og D og 50 cm til 4.", "Возьми 25 см для B, по 35 см для A и D и 50 см для 4.", "Nimm 25 cm für B, 35 cm für A und D und 50 cm für 4."]
+    - ["The coloured lines show where the black cables go.", "De fargede linjene viser hvor de svarte kablene skal ligge.", "Цветные линии показывают, как проложить чёрные провода.", "Die farbigen Linien zeigen den Weg der schwarzen Kabel."]
+    - ["Follow blue for B, yellow for D, orange for A and black for 4.", "Følg blått for B, gult for D, oransje for A og svart for 4.", "Синяя линия ведёт к B, жёлтая к D, оранжевая к A, чёрная к 4.", "Folge der blauen Linie für B, der gelben für D, der orangefarbenen für A und der schwarzen für 4."]
+    - ["Leave earlier cables plugged in even when a close-up leaves them out.", "La kablene stå i selv om de ikke vises på et nærbilde.", "Не отключай провода, даже если их не видно на крупном плане.", "Lass die Kabel eingesteckt, auch wenn sie in einer Nahaufnahme fehlen."]
+  code:
+    - ["Put two AAA batteries in the infrared remote (72156).", "Sett to AAA-batterier i IR-fjernkontrollen (72156).", "Вставь две батарейки AAA в ИК-пульт (72156).", "Setze zwei AAA-Batterien in die Infrarot-Fernbedienung (72156) ein."]
+    - ["Keep the lower loop on 4 free to swing. Start with the steering straight and the locking holes aligned, pin out. Each new approach turns D by 5° and back.", "La den nedre løkken på 4 svinge fritt. Start med rett styring og låsehullene på linje uten pinnen. Hver ny tilnærming dreier D 5° og tilbake.", "Оставь нижнюю петлю кабеля 4 свободной. Перед запуском поставь руль прямо и совмести стопорные отверстия без штифта. При каждом новом приближении D поворачивается на 5° и обратно.", "Lass die untere Schlaufe an 4 frei schwingen. Stelle die Lenkung gerade und richte die Sicherungslöcher ohne Stift aus. Bei jeder neuen Annäherung dreht sich D um 5° und zurück."]
 rac3r: ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
 robodoz3r: ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
 robot-arm:

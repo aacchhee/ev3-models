@@ -81,13 +81,51 @@ class Examples(unittest.TestCase):
 
         self.assertEqual(tool("gripper", 1), [15, -15, 15, -15])
         self.assertEqual(tool("storm", 1), [-25, 25])
-        self.assertEqual(tool("snake", 8), [20, -20])
+        self.assertEqual(tool("snake", 8), [15, -15])
         self.assertEqual(tool("scorpion", 8), [-20, 20])
         self.assertEqual(tool("dinosaur", 1), [15, -15])
         self.assertEqual(tool("distance-motor", 1), [-30, -30, 30, 30, -30])
         self.assertEqual([e[4] for e in replay("explore").events if e[0] == "sync" and e[4]],
                          [-200, 200])
         self.assertIn(("show", "Bumper", 0), replay("explorer-remote").events)
+
+    def snake_moves(self, samples):
+        # Port 4 alternates between proximity and remote mode on each poll.
+        readings = [value for pair in samples for value in pair]
+        events, status, log = simulate(DEMOS["snake"].lesson(), inputs={4: (33, readings)},
+                                       motor_types={0: 8})
+        self.assertEqual(status[-1], Result.DONE)
+        self.assertTrue(log.complete)
+        self.assertEqual([row[1:] for row in log.rows], samples)
+        self.assertIn(("stop", 0, 11, 0), events)
+        return [(e[2], e[3], e[5]) for e in events if e[0] in ("step", "time")]
+
+    def test_snake_held_steering_keeps_drive_available_at_both_limits(self):
+        for key, turn, drive in ((3, 15, 0), (4, -15, 0), (5, 15, 20), (6, -15, 20),
+                                 (7, 15, -20), (8, -15, -20)):
+            with self.subTest(key=key):
+                moves = self.snake_moves([(90, key)] * 8)
+                self.assertEqual([m for m in moves if m[0] == 1], [(1, turn, 15)] * 2)
+                self.assertEqual([m for m in moves if m[0] == 2],
+                                 [(2, drive, 200)] * 8 if drive else [])
+
+    def test_snake_neck_returns_after_each_new_approach(self):
+        moves = self.snake_moves([(29, 0), (15, 0), (40, 0), (29, 0)] * 2)
+        self.assertEqual(moves, [(8, 15, 5), (8, -15, 5)] * 3)
+        events, status, _ = simulate(DEMOS["snake"].lesson(), inputs={4: (33, [12, 0] * 8)},
+                                     motor_types={0: 8}, counts=lambda index, ms: 0)
+        self.assertIn(Result.NO_ROTATION, status)
+        self.assertIn(("stop", 0, 11, 0), events)
+
+    def test_snake_reverses_immediately_and_crosses_centre(self):
+        moves = self.snake_moves([(90, key) for key in (3, 3, 3, 4, 4, 4, 4, 4)])
+        self.assertEqual(moves, [(1, 15, 15)] * 2 + [(1, -15, 15)] * 4)
+
+    def test_snake_idle_and_strike_preserve_steering_position(self):
+        moves = self.snake_moves([(90, 4), (90, 4), (90, 0), (90, 4),
+                                  (20, 3), (20, 3), (90, 4), (90, 3)])
+        self.assertEqual(moves, [(1, -15, 15), (1, -15, 15), (8, 15, 5),
+                                 (8, -15, 5), (1, 15, 15)])
 
     def test_screen_button_and_light_examples(self):
         self.assertIn(("show", "Touch", 0, 1), replay("menu").events)
