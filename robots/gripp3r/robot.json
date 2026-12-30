@@ -4,5 +4,6 @@
   "api": [
     "gripp3r"
   ],
-  "guide": "incomplete"
+  "guide": "illustrated",
+  "model": "cad/bonus/geometry/models/gripp3r/model.ldr"
 }

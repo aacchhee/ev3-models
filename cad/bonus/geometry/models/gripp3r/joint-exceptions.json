@@ -1,0 +1,56 @@
+[
+  {
+    "model": "gripp3r/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      433,
+      437
+    ],
+    "reason": "GRIPP3R PDF page 93, step 3. The grey 87082 has a transverse opening through the centre of its pin. The red 32054 goes through that opening, not the two pin ends."
+  },
+  {
+    "model": "gripp3r/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      434,
+      437
+    ],
+    "reason": "GRIPP3R PDF page 93, step 3. The grey 87082 has a transverse opening through the centre of its pin. The red 32054 goes through that opening, not the two pin ends."
+  },
+  {
+    "model": "gripp3r/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      437,
+      438
+    ],
+    "reason": "GRIPP3R PDF page 93, step 3. The short red axle enters the hollow cross bush on the end of 32054. The pin axis spans this opening."
+  },
+  {
+    "model": "gripp3r/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      467,
+      471
+    ],
+    "reason": "GRIPP3R PDF page 101, step 3. The grey 87082 has a transverse opening through the centre of its pin. The red 32054 goes through that opening, not the two pin ends."
+  },
+  {
+    "model": "gripp3r/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      468,
+      471
+    ],
+    "reason": "GRIPP3R PDF page 101, step 3. The grey 87082 has a transverse opening through the centre of its pin. The red 32054 goes through that opening, not the two pin ends."
+  },
+  {
+    "model": "gripp3r/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      471,
+      472
+    ],
+    "reason": "GRIPP3R PDF page 101, step 3. The short red axle enters the hollow cross bush on the end of 32054. The pin axis spans this opening."
+  }
+]
