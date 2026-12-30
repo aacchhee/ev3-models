@@ -107,6 +107,8 @@ def fixture(cls, name):
     hardware = dict(inputs=inputs, buttons=repeat(2), motor_types=types(cls.profile))
     if cls.profile.lesson == "color-sorter" and name == "sort_bin":
         hardware["counts"] = encoder_counts(sorter_travel(18, delay_ms=0), cls.connections)
+    if cls.profile.lesson == "ev3ram-candy-machine" and name == "dispense":
+        hardware["counts"] = encoder_counts(((20, "D", 50), (340, "D", -50)), cls.connections)
     if cls.profile.lesson == "driving-base" and name in ("lift", "lift_cycle"):
         hardware["counts"] = encoder_counts(lift_travel(45, port=cls.connections[cls.roles["lift"]]))
     return hardware

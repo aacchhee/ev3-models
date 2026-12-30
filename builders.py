@@ -23,14 +23,25 @@ CANDY_PORTS = {"crank": "D", "switch": "1", "chute": "4"}
 
 
 class CandyMachine(Mechanism):
-    """Start with the slider just clear of the two red stops."""
+    """One dry check from the 3 mm marks. Use dispense.py for the loaded stack."""
+
+    def _sensor_port(self, method, port, default=None):
+        if port is None and method in ("reflection", "pressed"):
+            port = int(CANDY_PORTS["chute" if method == "reflection" else "switch"])
+        return super()._sensor_port(method, port, default)
+
+    def home_motor(self, *args, **kwargs):
+        raise ValueError("set the two crank gaps by hand with the EV3 off")
 
     @command
     def dispense(self):
-        """One push and return. A full turn would jam the crank."""
-        self.motor(CANDY_PORTS["crank"], degrees=50, speed=8)
-        self.wait(0.3)
-        self.motor(CANDY_PORTS["crank"], degrees=50, speed=-8)
+        """Check each target, measured from the same indexed start."""
+        crank = CANDY_PORTS["crank"]
+        self.reset_motor_angle(crank)
+        self.motor_to(crank, 50, speed=8, tolerance=1)
+        self.wait(0.2)
+        self.motor_to(crank, 0, speed=6, tolerance=1)
+        self.wait(0.2)
 
 
 MODEL_C_PORTS = {"left_motor": "B", "right_motor": "C", "left_tool": "D", "right_tool": "A",

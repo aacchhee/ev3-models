@@ -9,10 +9,29 @@ from robot import brick_lesson
 
 @brick_lesson(robot=CandyMachine)
 def candy(r):
-    while not r.button(2):
-        r.wait(0.05)
-    if r.pressed():
-        r.dispense()
+    """Empty test only. Hold Enter at start and release before pressing the switch."""
+    if r.button(2):
+        empty = r.reflection()
+        released = 0
+        pressed = 0
+        ticks = 0
+        while ticks < 100:
+            r.wait(0.1)
+            ticks += 1
+            if r.button(2) or abs(r.reflection() - empty) >= 12:
+                released = 0
+                pressed = 0
+            elif not r.pressed():
+                released += 1
+                pressed = 0
+            elif released >= 3:
+                pressed += 1
+                if pressed == 3:
+                    break
+            else:
+                released = 0
+        if pressed == 3:
+            r.dispense()
 
 
 @brick_lesson(robot=DroidBotModelC)
@@ -141,7 +160,8 @@ def cases(demo):
     book = "https://robotsquare.com/books/ev3discovery/"
     yield "ev3ram-candy-machine", demo(
         candy, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-sweet-machine/",
-        "One dry run with the touch switch", {1: (16, (100,))}, (2,))
+        "One empty stroke after a new press", {1: (16, (0, 0, 0, 100, 100, 100)), 4: (29, (40,) * 7)},
+        (2, 0, 0, 0, 0, 0, 0), ((620, "D", 50), (940, "D", -50)))
     yield "egg-decorator-core", demo(three_dots, "https://www.youtube.com/watch?v=1yc62Ku6-4I",
                                       "Draw three dots one eighth of a turn apart", buttons=(2,))
     yield "egg-decorator", demo(decorate, "https://www.youtube.com/watch?v=1yc62Ku6-4I",
