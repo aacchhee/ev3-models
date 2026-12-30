@@ -10,7 +10,7 @@
 
 [Fllcasts](https://www.fllcasts.com/materials/715-antares-a-simple-lego-mindstorms-ev3-scorpion-robot) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [LDraw](../../ldraw/AUTHORS.md) · [Credits](../../cad/animals/geometry/models/fll-715/CREDITS.md)
 
-🔴 **EN** · Our own design, checked in CAD, not built yet. Test the grip with soft paper first.
+🟡 **EN** · Our instructions are complete and passed all checks and independent reviews. Nobody has built this version from them yet.
 
 **What it can do**
 
@@ -32,7 +32,7 @@ Find calm.py, grab.py and warn.py under Model files below. Download one, choose 
 
 Start empty on a level table, tail upright, finger level and jaw near the stop. Keep hands out of reach. Wait until all three motors have found their stops and backed off.
 
-🔴 **NB** · Vår egen modell, kontrollert i CAD, ennå ikke bygd. Prøv grepet med mykt papir først.
+🟡 **NB** · Veiledningen vår er komplett og har bestått alle kontroller og uavhengige gjennomganger. Ingen har bygd denne versjonen etter den ennå.
 
 **Dette kan den**
 
@@ -54,7 +54,7 @@ Finn calm.py, grab.py og warn.py under Modellfiler nedenfor. Last ned én fil, v
 
 Start uten last på et plant bord med halen opp, fingeren vannrett og kjeven ved stopperen. Hold hendene unna. Vent til alle motorene har funnet stopperne og gått litt tilbake.
 
-🔴 **RU** · Наша разработка, проверена в САПР, ещё не собрана. Сначала проверьте захват на мягкой бумаге.
+🟡 **RU** · Наша инструкция полная и прошла все проверки, включая независимую. По ней ещё никто не собирал эту версию.
 
 **Что умеет робот**
 
@@ -76,7 +76,7 @@ Start uten last på et plant bord med halen opp, fingeren vannrett og kjeven ved
 
 Начните без груза на ровном столе. Хвост вертикально, палец горизонтально, губка у упора. Уберите руки. Подождите, пока все моторы найдут упоры и отойдут от них.
 
-🔴 **DE** · Unser eigener Entwurf, im CAD geprüft, noch nicht gebaut. Teste den Griff zuerst mit weichem Papier.
+🟡 **DE** · Unsere Anleitung ist vollständig und hat alle Prüfungen einschließlich der unabhängigen Begutachtung bestanden. Noch hat niemand diese Version danach gebaut.
 
 **Das kann er**
 

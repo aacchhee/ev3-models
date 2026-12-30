@@ -24,7 +24,7 @@ author-pages:
 checked:
   colour: yellow
   text: ["Our instructions are complete and passed all checks and independent reviews. Nobody has built this version from them yet.", "Veiledningen vår er komplett og har bestått alle kontroller og uavhengige gjennomganger. Ingen har bygd denne versjonen etter den ennå.", "Наша инструкция полная и прошла все проверки, включая независимую. По ней ещё никто не собирал эту версию.", "Unsere Anleitung ist vollständig und hat alle Prüfungen einschließlich der unabhängigen Begutachtung bestanden. Noch hat niemand diese Version danach gebaut."]
-  models: [sambot, discovery, discovery-range, discovery-dual, endeavour, droidbot-2, compact-bot, triple-torque, gyro-boy, quadcopter, cor3, wytch3, droidbot-jr, puppy, upright-rover-core, raised-load-cart, passive-scoop, enterprise, enterprise-range, enterprise-dual, flipper-sumo, track3r, track3r-ball, track3r-hammer, track3r-spinner, driving-base, cyberbot, seesaw, egg-decorator-core, nxt-camp-bot, four-wheel-sumo, nxtbot, nxt-driving-base, im-possible-too, el3ctric-guitar, ev3ram-clock-2, flipper-sumo-core, kraz3, ev3ram-card-dispenser, ev3d4, mr-b3am, ev3meg, wack3m, ev3ram-card-shuffler, dinor3x, ev3rstorm, driving-bas3, r3ptar, east3r-bunny, ev3ram-rudolph, roost3r, gripp3r, ev3ram-radar]
+  models: [sambot, discovery, discovery-range, discovery-dual, endeavour, droidbot-2, compact-bot, triple-torque, gyro-boy, quadcopter, cor3, wytch3, droidbot-jr, puppy, upright-rover-core, raised-load-cart, passive-scoop, enterprise, enterprise-range, enterprise-dual, flipper-sumo, track3r, track3r-ball, track3r-hammer, track3r-spinner, driving-base, cyberbot, seesaw, egg-decorator-core, nxt-camp-bot, four-wheel-sumo, nxtbot, nxt-driving-base, im-possible-too, el3ctric-guitar, ev3ram-clock-2, flipper-sumo-core, kraz3, ev3ram-card-dispenser, ev3d4, mr-b3am, ev3meg, wack3m, ev3ram-card-shuffler, dinor3x, ev3rstorm, driving-bas3, r3ptar, east3r-bunny, ev3ram-rudolph, roost3r, gripp3r, ev3ram-radar, robot-arm, spik3r, droidbot-model-c, rac3r, track3r-claw, color-sorter, ev3ram-candy-machine, sh3ll-game, simple-sugo-standard, chebyshev-walker, chebyshev-wheelchair, spirograph, desert-walker, ev3ram-never-ending-game, ev3ram-never-ending-game-core, low-tower-crane, six-foot-crawler, three-axis-grabber, trunk-lifter]
 changed:
   colour: yellow
   text: ["This is LEGO's robot, but we moved two beams so the rechargeable battery fits. The steps passed an independent check. Nobody has built this version from them yet.", "Dette er LEGOs robot, men vi har flyttet to bjelker så det oppladbare batteriet får plass. Trinnene har bestått en uavhengig kontroll. Ingen har bygd denne versjonen etter dem ennå.", "Это робот LEGO, но мы сдвинули две балки, чтобы поместился аккумулятор. Шаги прошли независимую проверку. По ним ещё никто не собирал эту версию.", "Das ist der Roboter von LEGO, aber wir haben zwei Balken versetzt, damit der Akku passt. Die Schritte haben eine unabhängige Prüfung bestanden. Noch hat niemand diese Version danach gebaut."]
@@ -36,7 +36,7 @@ raised:
 review-pending:
   colour: red
   text: ["We still need to verify all the steps in this version.", "Vi må fortsatt kontrollere alle trinnene i denne versjonen.", "Проверка всех шагов этой версии ещё не завершена.", "Die Prüfung aller Schritte dieser Version ist noch nicht abgeschlossen."]
-  models: [robot-arm, spik3r, droidbot-model-c, rac3r, track3r-claw, color-sorter, ev3ram-candy-machine, sh3ll-game, simple-sugo-standard, chebyshev-walker, chebyshev-wheelchair, spirograph]
+  models: []
 mistakes:
   colour: red
   text: ["Our check found mistakes in our drawings or texts. Follow the author's own pages until the next version.", "Kontrollen vår fant feil i tegningene eller tekstene våre. Følg forfatterens egne sider til neste versjon.", "При проверке нашлись ошибки в наших рисунках или текстах. До следующей версии собирайте по страницам автора.", "Unsere Kontrolle fand Fehler in unseren Zeichnungen oder Texten. Folge bis zur nächsten Version den Seiten des Autors."]
@@ -85,31 +85,3 @@ incomplete:
   colour: white
   text: ["We have a program and only short notes for this robot. Build it from the original guide.", "Vi har et program og bare korte notater til denne roboten. Bygg den etter originalveiledningen.", "Для этого робота у нас есть программа и только короткие подсказки. Собирайте по оригинальной инструкции.", "Für diesen Roboter haben wir ein Programm und nur kurze Hinweise. Baue ihn nach der Originalanleitung."]
   models: [balanc3r, balanc3r-remote, domabot, egg-decorator, explor3r, explor3r-remote]
-desert-walker:
-  colour: red
-  text: ["Our own design, checked in CAD, not built yet. Turn the axle by hand first.", "Vår egen modell, kontrollert i CAD, ennå ikke bygd. Drei akselen for hånd først.", "Наша разработка, проверена в САПР, ещё не собрана. Сначала поверните ось вручную.", "Unser eigener Entwurf, im CAD geprüft, noch nicht gebaut. Drehe die Achse zuerst von Hand."]
-  models: [desert-walker]
-ev3ram-never-ending-game:
-  colour: red
-  text: ["Draft. Build without power. Do not operate until the assembly and cable paths have been checked.", "Utkast. Bygg uten strøm. Ikke start før montering og kabelføring er kontrollert.", "Черновик. Собирайте без питания. До проверки сборки и проводов не включайте.", "Entwurf. Stromlos bauen. Erst nach Prüfung von Aufbau und Kabelwegen betreiben."]
-  models: [ev3ram-never-ending-game]
-ev3ram-never-ending-game-core:
-  colour: red
-  text: ["Draft. Build without power. Do not operate until the assembly and cable paths have been checked.", "Utkast. Bygg uten strøm. Ikke start før montering og kabelføring er kontrollert.", "Черновик. Собирайте без питания. До проверки сборки и проводов не включайте.", "Entwurf. Stromlos bauen. Erst nach Prüfung von Aufbau und Kabelwegen betreiben."]
-  models: [ev3ram-never-ending-game-core]
-low-tower-crane:
-  colour: red
-  text: ["Our own design, checked in CAD, not built yet. Try the arm empty first.", "Vår egen modell, kontrollert i CAD, ennå ikke bygd. Prøv armen uten last først.", "Наша разработка, проверена в САПР, ещё не собрана. Сначала проверьте стрелу без груза.", "Unser eigener Entwurf, im CAD geprüft, noch nicht gebaut. Teste den Arm zuerst ohne Last."]
-  models: [low-tower-crane]
-six-foot-crawler:
-  colour: red
-  text: ["Our own design, checked in CAD, not built yet. Check both foot cycles by hand.", "Vår egen modell, kontrollert i CAD, ennå ikke bygd. Sjekk begge sider for hånd.", "Наша разработка, проверена в САПР, ещё не собрана. Проверьте обе стороны вручную.", "Unser eigener Entwurf, im CAD geprüft, noch nicht gebaut. Prüfe beide Seiten von Hand."]
-  models: [six-foot-crawler]
-three-axis-grabber:
-  colour: red
-  text: ["Our own design, checked in CAD, not built yet. Test the grip with soft paper first.", "Vår egen modell, kontrollert i CAD, ennå ikke bygd. Prøv grepet med mykt papir først.", "Наша разработка, проверена в САПР, ещё не собрана. Сначала проверьте захват на мягкой бумаге.", "Unser eigener Entwurf, im CAD geprüft, noch nicht gebaut. Teste den Griff zuerst mit weichem Papier."]
-  models: [three-axis-grabber]
-trunk-lifter:
-  colour: red
-  text: ["Our own design, checked in CAD, not built yet. Test without a load first.", "Vår egen modell, kontrollert i CAD, ennå ikke bygd. Prøv uten last først.", "Наша разработка, проверена в САПР, ещё не собрана. Сначала проверьте без груза.", "Unser eigener Entwurf, in CAD geprüft, noch nicht gebaut. Teste zuerst ohne Last."]
-  models: [trunk-lifter]

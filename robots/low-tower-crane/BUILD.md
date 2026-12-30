@@ -10,7 +10,7 @@
 
 [Fllcasts](https://www.fllcasts.com/materials/576-cron-lego-mindstorms-ev3-crane) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [LDraw](../../ldraw/AUTHORS.md) · [Credits](../../cad/machines/geometry/models/fll-576/CREDITS.md)
 
-🔴 **EN** · Our own design, checked in CAD, not built yet. Try the arm empty first.
+🟡 **EN** · Our instructions are complete and passed all checks and independent reviews. Nobody has built this version from them yet.
 
 **What it can do**
 
@@ -30,7 +30,7 @@ Both leads are black. Colours show the routes. Use both wheels for every powered
 
 Under Model files download cup.py, load.py or balance.py. Choose Open code in Brick Studio. Transfer the file to the EV3.
 
-🔴 **NB** · Vår egen modell, kontrollert i CAD, ennå ikke bygd. Prøv armen uten last først.
+🟡 **NB** · Veiledningen vår er komplett og har bestått alle kontroller og uavhengige gjennomganger. Ingen har bygd denne versjonen etter den ennå.
 
 **Dette kan den**
 
@@ -50,7 +50,7 @@ Begge kablene er svarte. Fargene viser veien. Bruk begge hjulene når motoren g�
 
 Last ned cup.py, load.py eller balance.py under Modellfiler. Velg Åpne kode i Brick Studio. Overfør filen til EV3.
 
-🔴 **RU** · Наша разработка, проверена в САПР, ещё не собрана. Сначала проверьте стрелу без груза.
+🟡 **RU** · Наша инструкция полная и прошла все проверки, включая независимую. По ней ещё никто не собирал эту версию.
 
 **Что умеет робот**
 
@@ -70,7 +70,7 @@ Last ned cup.py, load.py eller balance.py under Modellfiler. Velg Åpne kode i B
 
 Скачайте cup.py, load.py или balance.py в разделе «Файлы модели». Выберите «Открыть код» в Brick Studio. Перенесите файл на EV3.
 
-🔴 **DE** · Unser eigener Entwurf, im CAD geprüft, noch nicht gebaut. Teste den Arm zuerst ohne Last.
+🟡 **DE** · Unsere Anleitung ist vollständig und hat alle Prüfungen einschließlich der unabhängigen Begutachtung bestanden. Noch hat niemand diese Version danach gebaut.
 
 **Das kann er**
 

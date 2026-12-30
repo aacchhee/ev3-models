@@ -10,7 +10,7 @@
 
 [Fllcasts](https://www.fllcasts.com/materials/372-anty-lego-mindstorms-robot-that-behaves-like-an-ant) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [LDraw](../../ldraw/AUTHORS.md) · [Credits](../../cad/animals/geometry/models/fll-372/CREDITS.md)
 
-🔴 **EN** · Our own design, checked in CAD, not built yet. Check both foot cycles by hand.
+🟡 **EN** · Our instructions are complete and passed all checks and independent reviews. Nobody has built this version from them yet.
 
 **What it can do**
 
@@ -24,13 +24,13 @@ Charge in place below ports 1–4. To replace the rechargeable battery or six ba
 
 Our own design, checked in CAD, not built yet.
 
-The eyes and feelers face front. Look from the back. C drives the left legs and B the right. Negative motor speed moves the ant towards its head.
+The eyes and feelers face front. Look from the back. C drives the left legs and B the right. In your own programs, choose C, B and ↑− (negative motor speed) in the Movement block for the left and right motor. Then a plus speed moves the ant towards its head. The ready programs already walk that way.
 
 Use three black 25 cm leads. Colours show the routes. The service drawings omit the cables.
 
 Find walk.py, turn.py and phase.py under Model files below. Download one and choose Open code in Brick Studio. Transfer it to the EV3 and run it there.
 
-🔴 **NB** · Vår egen modell, kontrollert i CAD, ennå ikke bygd. Sjekk begge sider for hånd.
+🟡 **NB** · Veiledningen vår er komplett og har bestått alle kontroller og uavhengige gjennomganger. Ingen har bygd denne versjonen etter den ennå.
 
 **Dette kan den**
 
@@ -44,13 +44,13 @@ Lad under portene 1–4 uten å demontere. For å skifte det oppladbare batterie
 
 Vår egen modell, kontrollert i CAD, ennå ikke bygd.
 
-Øyne og følehorn vender fremover. Se bakfra. C driver venstre bein og B de høyre. Negativ motorfart beveger mauren mot hodet.
+Øyne og følehorn vender fremover. Se bakfra. C driver venstre bein og B de høyre. I dine egne programmer velger du C, B og ↑− (negativ motorfart) i blokken for venstre og høyre motor under Bevegelse. Da går mauren mot hodet med plussfart. De ferdige programmene går allerede den veien.
 
 Bruk tre svarte kabler på 25 cm. Fargene viser veien. Bildene for batteribytte viser ikke kablene.
 
 Finn walk.py, turn.py og phase.py under Modellfiler nedenfor. Last ned én og velg Åpne kode i Brick Studio. Send den til EV3 og kjør den der.
 
-🔴 **RU** · Наша разработка, проверена в САПР, ещё не собрана. Проверьте обе стороны вручную.
+🟡 **RU** · Наша инструкция полная и прошла все проверки, включая независимую. По ней ещё никто не собирал эту версию.
 
 **Что умеет робот**
 
@@ -64,13 +64,13 @@ Finn walk.py, turn.py og phase.py under Modellfiler nedenfor. Last ned én og ve
 
 Наша разработка, проверена в САПР, ещё не собрана.
 
-Глаза и усики спереди. Смотрите сзади. C двигает левые лапы, B правые. При отрицательной скорости муравей идёт головой вперёд.
+Глаза и усики спереди. Смотрите сзади. C двигает левые лапы, B правые. В своих программах выберите C, B и ↑− (минус на моторах) в блоке «Движение» для левого и правого мотора. Тогда при положительной скорости муравей идёт головой вперёд. В готовых программах направление уже верное.
 
 Возьмите три чёрных кабеля по 25 см. Цвета показывают пути. При замене батареи провода не показаны.
 
 Найдите walk.py, turn.py и phase.py в разделе «Файлы модели» внизу. Скачайте файл и нажмите «Открыть код» в Brick Studio. Передайте его на EV3 и запустите там.
 
-🔴 **DE** · Unser eigener Entwurf, im CAD geprüft, noch nicht gebaut. Prüfe beide Seiten von Hand.
+🟡 **DE** · Unsere Anleitung ist vollständig und hat alle Prüfungen einschließlich der unabhängigen Begutachtung bestanden. Noch hat niemand diese Version danach gebaut.
 
 **Das kann er**
 
@@ -84,7 +84,7 @@ Lade am fertigen Modell unter den Anschlüssen 1–4. Um den Akku oder sechs AA-
 
 Unser eigener Entwurf, in CAD geprüft, noch nicht gebaut.
 
-Augen und Fühler zeigen nach vorn. Schau von hinten. C bewegt die linken Beine und B die rechten. Negative Motordrehzahl bewegt die Ameise kopfvoran.
+Augen und Fühler zeigen nach vorn. Schau von hinten. C bewegt die linken Beine und B die rechten. Wähle in deinen eigenen Programmen im Block für den linken und rechten Motor unter Bewegung C, B und ↑− (negative Motordrehzahl). Dann läuft die Ameise bei positivem Tempo kopfvoran. Die fertigen Programme laufen schon in diese Richtung.
 
 Nimm drei schwarze 25-cm-Kabel. Farben zeigen die Wege. Beim Batteriewechsel sind die Kabel ausgeblendet.
 

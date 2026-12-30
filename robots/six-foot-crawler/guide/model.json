@@ -48,10 +48,10 @@
       "Unser eigener Entwurf, in CAD geprüft, noch nicht gebaut."
     ],
     [
-      "The eyes and feelers face front. Look from the back. C drives the left legs and B the right. Negative motor speed moves the ant towards its head.",
-      "Øyne og følehorn vender fremover. Se bakfra. C driver venstre bein og B de høyre. Negativ motorfart beveger mauren mot hodet.",
-      "Глаза и усики спереди. Смотрите сзади. C двигает левые лапы, B правые. При отрицательной скорости муравей идёт головой вперёд.",
-      "Augen und Fühler zeigen nach vorn. Schau von hinten. C bewegt die linken Beine und B die rechten. Negative Motordrehzahl bewegt die Ameise kopfvoran."
+      "The eyes and feelers face front. Look from the back. C drives the left legs and B the right. In your own programs, choose C, B and ↑− (negative motor speed) in the Movement block for the left and right motor. Then a plus speed moves the ant towards its head. The ready programs already walk that way.",
+      "Øyne og følehorn vender fremover. Se bakfra. C driver venstre bein og B de høyre. I dine egne programmer velger du C, B og ↑− (negativ motorfart) i blokken for venstre og høyre motor under Bevegelse. Da går mauren mot hodet med plussfart. De ferdige programmene går allerede den veien.",
+      "Глаза и усики спереди. Смотрите сзади. C двигает левые лапы, B правые. В своих программах выберите C, B и ↑− (минус на моторах) в блоке «Движение» для левого и правого мотора. Тогда при положительной скорости муравей идёт головой вперёд. В готовых программах направление уже верное.",
+      "Augen und Fühler zeigen nach vorn. Schau von hinten. C bewegt die linken Beine und B die rechten. Wähle in deinen eigenen Programmen im Block für den linken und rechten Motor unter Bewegung C, B und ↑− (negative Motordrehzahl). Dann läuft die Ameise bei positivem Tempo kopfvoran. Die fertigen Programme laufen schon in diese Richtung."
     ],
     [
       "Use three black 25 cm leads. Colours show the routes. The service drawings omit the cables.",

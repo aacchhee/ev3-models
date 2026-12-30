@@ -10,7 +10,7 @@
 
 [Fllcasts](https://www.fllcasts.com/materials/416-camel-built-from-lego-ev3-mindstorms) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [LDraw](../../ldraw/AUTHORS.md) · [Credits](../../cad/animals/geometry/models/fll-416/CREDITS.md)
 
-🔴 **EN** · Our own design, checked in CAD, not built yet. Turn the axle by hand first.
+🟡 **EN** · Our instructions are complete and passed all checks and independent reviews. Nobody has built this version from them yet.
 
 **What it can do**
 
@@ -30,7 +30,7 @@ Use three black 25 cm leads. Colours show the routes. The service drawings omit 
 
 Find walk.py, stop.py and stride.py under Model files below. Download one and choose Open code in Brick Studio. Transfer it to the EV3 and run it there.
 
-🔴 **NB** · Vår egen modell, kontrollert i CAD, ennå ikke bygd. Drei akselen for hånd først.
+🟡 **NB** · Veiledningen vår er komplett og har bestått alle kontroller og uavhengige gjennomganger. Ingen har bygd denne versjonen etter den ennå.
 
 **Dette kan den**
 
@@ -50,7 +50,7 @@ Bruk tre svarte kabler på 25 cm. Fargene viser veien. Bildene for batteribytte 
 
 Finn walk.py, stop.py og stride.py under Modellfiler nedenfor. Last ned én og velg Åpne kode i Brick Studio. Send den til EV3 og kjør den der.
 
-🔴 **RU** · Наша разработка, проверена в САПР, ещё не собрана. Сначала поверните ось вручную.
+🟡 **RU** · Наша инструкция полная и прошла все проверки, включая независимую. По ней ещё никто не собирал эту версию.
 
 **Что умеет робот**
 
@@ -70,7 +70,7 @@ Finn walk.py, stop.py og stride.py under Modellfiler nedenfor. Last ned én og v
 
 Найдите walk.py, stop.py и stride.py в разделе «Файлы модели» внизу. Скачайте файл и нажмите «Открыть код» в Brick Studio. Передайте его на EV3 и запустите там.
 
-🔴 **DE** · Unser eigener Entwurf, im CAD geprüft, noch nicht gebaut. Drehe die Achse zuerst von Hand.
+🟡 **DE** · Unsere Anleitung ist vollständig und hat alle Prüfungen einschließlich der unabhängigen Begutachtung bestanden. Noch hat niemand diese Version danach gebaut.
 
 **Das kann er**
 

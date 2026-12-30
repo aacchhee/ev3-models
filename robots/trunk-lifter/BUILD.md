@@ -10,7 +10,7 @@
 
 [Fllcasts](https://www.fllcasts.com/materials/674-elephant-lego-mindstorms-ev3-robot-that-looks-like-an-elephant) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [LDraw](../../ldraw/AUTHORS.md) · [Credits](../../cad/animals/geometry/models/fll-674/CREDITS.md)
 
-🔴 **EN** · Our own design, checked in CAD, not built yet. Test without a load first.
+🟡 **EN** · Our instructions are complete and passed all checks and independent reviews. Nobody has built this version from them yet.
 
 **What it can do**
 
@@ -30,7 +30,7 @@ Use two black 25 cm leads and one black 35 cm lead. Colours show routes. The bat
 
 Find greet.py, lift.py and statue.py under Model files below. Download one and choose Open code in Brick Studio. Transfer it to the EV3 and run it there.
 
-🔴 **NB** · Vår egen modell, kontrollert i CAD, ennå ikke bygd. Prøv uten last først.
+🟡 **NB** · Veiledningen vår er komplett og har bestått alle kontroller og uavhengige gjennomganger. Ingen har bygd denne versjonen etter den ennå.
 
 **Dette kan den**
 
@@ -50,7 +50,7 @@ Bruk to svarte kabler på 25 cm og én på 35 cm. Fargene viser veien. Batteribi
 
 Finn greet.py, lift.py og statue.py under Modellfiler nedenfor. Last ned én og velg Åpne kode i Brick Studio. Send den til EV3 og kjør den der.
 
-🔴 **RU** · Наша разработка, проверена в САПР, ещё не собрана. Сначала проверьте без груза.
+🟡 **RU** · Наша инструкция полная и прошла все проверки, включая независимую. По ней ещё никто не собирал эту версию.
 
 **Что умеет робот**
 
@@ -70,7 +70,7 @@ Finn greet.py, lift.py og statue.py under Modellfiler nedenfor. Last ned én og 
 
 Найдите greet.py, lift.py и statue.py в разделе «Файлы модели» внизу. Скачайте файл и нажмите «Открыть код» в Brick Studio. Передайте его на EV3 и запустите там.
 
-🔴 **DE** · Unser eigener Entwurf, in CAD geprüft, noch nicht gebaut. Teste zuerst ohne Last.
+🟡 **DE** · Unsere Anleitung ist vollständig und hat alle Prüfungen einschließlich der unabhängigen Begutachtung bestanden. Noch hat niemand diese Version danach gebaut.
 
 **Das kann er**
 
