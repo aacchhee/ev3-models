@@ -27,6 +27,20 @@ You have ten seconds per selection, press or confirmation. Allow a moment after 
 
 ## Simulation and ports
 
-In Simulate choose Right briefly at the start. Press the touch input at 0.5, 4.5 and 9 seconds, each for half a second. Press Centre at 3.5 and 8 seconds, each for 0.3 seconds. Keep the reflection steady. Look for three pushes and three returns. Simulation moves virtual shafts. Only the operator can check that all three sweets arrive in order.
+Brick Studio uses the inputs you set before you press **Simulate**. Try a held switch or an idle timeout there. To replay three separate presses with no EV3 connected, install the Brick Studio Python package and save this example next to `dispense.py`. Run the example in Python.
+
+```python
+from dispense import lesson
+
+trial = lesson.simulate({
+    "button0": [[0, 3], [0.15, 0], [3.5, 2], [3.8, 0], [8, 2], [8.5, 0]],
+    "touch1": [[0, 0], [0.5, 1], [1, 0], [4.5, 1], [5, 0], [9, 1], [10, 0]],
+    "reflection4": 40,
+}, seconds=40)
+print([event[3][0] for event in trial["events"] if event[1] == "move"])
+print(trial["angles"]["D"])
+```
+
+The first list sets Right at the start, then Centre twice to confirm. The second list presses and releases the touch sensor three times. Expect `[8.0, -6.0, 8.0, -6.0, 8.0, -6.0]` and a final angle of `0.0`. Only a physical test can show whether one packet actually clears on each push.
 
 The three assignments at the top are CRANK on D, SWITCH on 1 and CHUTE on 4. Change them with the cables. The Python profile also accepts named assignments, for example `robot_for("ev3ram-candy-machine", crank="A", switch=2, chute=3)`. Its `dispense()` method checks one **empty** stroke from the manually indexed start. The catalog diagnostic samples Enter at launch, waits for release and a fresh sustained touch, then runs this single check. For a loaded stack use the Studio program above.
