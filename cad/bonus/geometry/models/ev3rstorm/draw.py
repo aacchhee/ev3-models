@@ -40,6 +40,35 @@ def part(line):
     return [fields[14][:-4], int(fields[1]), list(map(float, fields[2:5])), list(map(float, fields[5:14]))]
 
 
+def axle_faces(draw, lib, assembly, spec, path, fields):
+    """Project the eccentric through the gear in both directions."""
+    from PIL import Image, ImageDraw, PngImagePlugin
+    views = []
+    for shift in (0, -40):
+        parts = list(assembly)
+        k = spec["axis"]-1
+        name, colour, (x, y, z), turn = parts[k]
+        parts[k] = [name, colour, [x+shift, y, z], turn]
+        draw(lib, parts, spec, path, fields)
+        with Image.open(path) as picture:
+            views.append(picture.copy())
+    w, h = views[0].size
+    page = Image.new("RGB", (2*w+24, h+64), "white")
+    pen = ImageDraw.Draw(page)
+    for i, view in enumerate(views):
+        page.paste(view, (i*(w+24), 64))
+        x = w//2+i*(w+24)
+        if i:
+            for sign in (-1, 1):
+                pen.line((x-20, 31+20*sign, x+20, 31-20*sign), "#c33238", 10)
+        else:
+            pen.line((x-26, 28, x-7, 47, x+25, 12), "#008257", 10, joint="curve")
+    data = PngImagePlugin.PngInfo()
+    for k, value in fields.items():
+        data.add_text(k, value)
+    page.save(path, pnginfo=data)
+
+
 def run(dest, selected, check, draft):
     import holes
     import sections
@@ -137,14 +166,14 @@ def run(dest, selected, check, draft):
             way["points"] = [[a+b for a,b in zip(pt,shift)] for pt in way["points"]]
             first = n if step["id"]==way["first"] else 0
             previous = [(0,plan["routes"][way["previous"]])] if first and way.get("previous") else []
-            if "plugDistance" in way:
+            if first and "plugDistance" in way:
                 # Carry the curve beside the plug out with it. The free length
                 # shown here illustrates the direction of unplugging.
                 shown = previous[0][1] if step["id"].startswith("unplug-") else way
                 points = [p.copy() for p in shown["points"]]
-                axis = 1 if port == "A" else 2
+                axis = 1 if port in "ABC" else 2
                 for j in range(6):
-                    i = -1-j if port == "A" else j
+                    i = -1-j if port in "ABC" else j
                     points[i][axis] -= way["plugDistance"] * min(1, (6-j)/3)
                 if shown is way:
                     way["points"] = points
@@ -160,8 +189,15 @@ def run(dest, selected, check, draft):
             finally:
                 cables.OUT = distance
             _, model, fresh, lines, tags, _ = cord
-            if off and way.get("plugDistance"):
-                # End the arrow just short of the plug body in this oblique view.
+            if first and port in "ABC" and way.get("plugDistance"):
+                # Show the short motion beside the socket, where the head
+                # and the connector body do not hide the arrow.
+                seat = lead.seat(rows[244], port)
+                base = seat[:3, 3] + np.array([0., 0., 27.])
+                lifted = base + way["plugDistance"]*seat[:3, 2]
+                line = [base.tolist(), lifted.tolist()]
+                lines = [line if off else line[::-1]]
+            elif off and way.get("plugDistance"):
                 lines = [(a, tuple(x + .72*(y-x) for x, y in zip(a,b))) for a,b in lines]
             model[1] = {"A":25, "B":1, "C":4, "1":2, "3":14, "4":0}[port]
             (vivid if fresh else faint).append(model)
@@ -191,6 +227,25 @@ def run(dest, selected, check, draft):
                      [*arrows,*step.get("arrows", []),*cord_arrows],0,marks,
                      False,len(cord_arrows),labels])
         for other, side, circles in extra:
+            if step["id"] in ("unplug-a", "replug-a"):
+                # The connector first clears the catch, then passes below the head.
+                # Use the actual port frame. This close-up omits the flexible ribbon.
+                ev = rows[244]
+                seat = lead.seat(ev, "A")
+                up = seat[:3, 2]
+                front = -np.reshape(ev[3], (3, 3))[:, 1]
+                lifted = seat[:3, 3] + 25*up
+                connectors = [rows[k] for k in (244, 383, 404)]
+                plug = ["933c01", 47, lifted.tolist(), seat[:3, :3].ravel().tolist()]
+                offset = np.array([19., 0., 0.])
+                corner = lifted + offset
+                path = [[corner-25*up, corner], [corner, corner+80*front]]
+                if step["id"] == "replug-a":
+                    path = [pair[::-1] for pair in path[::-1]]
+                jobs.append([other, side, [*connectors, plug], len(connectors), 1200,
+                             page, [[v.tolist() for v in line] for line in path], 72, [],
+                             True, 0, []])
+                continue
             jobs.append([other,side,assembly,0 if n==plan.get("coverStep") else start+len(faint),1200,page,arrows,0,circles,False,0,[]])
         if "detail" in step:
             spec = step["detail"].copy()
@@ -221,8 +276,12 @@ def run(dest, selected, check, draft):
                     raise ValueError(("Hidden cable",name,areas))
                 print(name,"small cable arrows",areas)
         for path,spec,page,assembly in cuts:
-            sections.draw(lib, assembly,spec,work/path,{"Source":url+f"#page={page}",
-                          "Copyright":CREDIT,"License":"LDraw parts only: "+TERMS})
+            fields = {"Source":url+f"#page={page}", "Copyright":CREDIT,
+                      "License":"LDraw parts only: "+TERMS}
+            if path.endswith("-337a.png"):
+                axle_faces(sections.draw, lib, assembly, spec, work/path, fields)
+            else:
+                sections.draw(lib, assembly, spec, work/path, fields)
         visible = json.loads((work/"visible.json").read_text())
         for name, areas in visible.items():
             current = frames[int(Path(name).stem.split("-")[-1].rstrip("b"))-1].step

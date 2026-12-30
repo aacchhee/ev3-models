@@ -2699,10 +2699,10 @@
   },
   {
    "text": [
-    "Face the screen.\nRun the left cable up the back and into B.",
-    "Se på skjermen.\nFør kabelen på venstre side opp langs baksiden og inn i B.",
-    "Поверните робота экраном к себе.\nПротяните левый кабель сзади вверх и вставьте в порт B.",
-    "Drehe den Bildschirm zu dir.\nFühre das linke Kabel hinten hoch und stecke es in B."
+    "Face the screen.\nRoute the cable on your left up the back to C.\nIt comes from the robot’s right motor.",
+    "Se på skjermen.\nFør kabelen til venstre for deg opp langs baksiden til C.\nDen kommer fra robotens høyre motor.",
+    "Поверните робота экраном к себе.\nПротяните провод слева от вас по спине робота вверх к C.\nОн идёт от правого мотора робота.",
+    "Schau auf das Display.\nFühre das Kabel links von dir hinten hoch zu C.\nEs kommt vom rechten Motor des Roboters."
    ],
    "pages": [
     51,
@@ -2715,10 +2715,10 @@
   },
   {
    "text": [
-    "Run the right cable up the back and into C.",
-    "Før kabelen på høyre side opp langs baksiden og inn i C.",
-    "Протяните правый кабель сзади вверх и вставьте в порт C.",
-    "Führe das rechte Kabel hinten hoch und stecke es in C."
+    "Route the cable on your right up the back to B.\nIt comes from the robot’s left motor.\nCross it above the cable to C.",
+    "Før kabelen til høyre for deg opp langs baksiden til B.\nDen kommer fra robotens venstre motor.\nLegg den over kabelen til C der de krysser hverandre.",
+    "Протяните провод справа от вас по спине робота вверх к B.\nОн идёт от левого мотора робота.\nТам, где провода пересекаются, проложите его поверх провода C.",
+    "Führe das Kabel rechts von dir hinten hoch zu B.\nEs kommt vom linken Motor des Roboters.\nLege es an der Kreuzung über das Kabel zu C."
    ],
    "pages": [
     51,
@@ -2820,10 +2820,10 @@
   },
   {
    "text": [
-    "Check that all three cables are free.\nPush both red pins back in.\nReconnect B and C as in steps 150 and 151.",
-    "Sjekk at alle tre kablene ligger fritt.\nTrykk begge røde pinner inn igjen.\nSett B og C inn igjen som i trinn 150 og 151.",
-    "Проверьте, что все три кабеля свободны.\nВдавите оба красных штифта обратно.\nСнова подключите B и C, как на шагах 150 и 151.",
-    "Prüfe, dass alle drei Kabel frei liegen.\nSchiebe beide roten Stifte wieder hinein.\nStecke B und C wie in Schritt 150 und 151 wieder ein."
+    "Check that all three cables are free.\nPush both red pins back in.\nAs in steps 150–151, connect the robot’s right motor to C and its left motor to B.",
+    "Sjekk at alle tre kablene ligger fritt.\nTrykk begge røde pinner inn igjen.\nKoble robotens høyre motor til C og venstre motor til B som i trinn 150–151.",
+    "Проверьте, что все три кабеля свободны.\nВдавите оба красных штифта обратно.\nКак в шагах 150–151, подключите правый мотор робота к C, а левый к B.",
+    "Prüfe, dass alle drei Kabel frei liegen.\nSchiebe beide roten Stifte wieder hinein.\nSchließe wie in Schritt 150–151 den rechten Motor des Roboters an C und den linken an B an."
    ],
    "pages": [
     57,
@@ -6061,10 +6061,10 @@
   },
   {
    "text": [
-    "Push a 3L axle through the hole just above the centre of the gear.\nKeep the outer end flush.",
-    "Skyv en 3L-aksling gjennom hullet rett over midten av tannhjulet.\nLa den ytre enden ligge jevnt med siden.",
-    "Вставьте ось 3L в отверстие над центром шестерни.\nВыровняйте наружный конец с поверхностью шестерни.",
-    "Stecke eine 3er-Achse ins Loch direkt über der Zahnradmitte.\nDas äußere Ende schließt bündig ab."
+    "Push a 3L axle into the hole just above the centre of the gear.\nLeave two hole widths sticking out towards you, away from the black support beam.\nThe other end is flush with the gear.",
+    "Skyv en 3L-aksling inn i hullet rett over midten av tannhjulet.\nLa to hullbredder stikke ut mot deg, bort fra den svarte støttebjelken.\nDen andre enden skal flukte med tannhjulet.",
+    "Вставьте ось 3L в отверстие прямо над центром шестерни.\nОставьте два деления со своей стороны, напротив чёрной опорной балки.\nДругой конец должен быть вровень с шестернёй.",
+    "Schiebe eine 3L-Achse in das Loch direkt über der Zahnradmitte.\nLass zwei Lochbreiten zu dir hin herausragen, weg vom schwarzen Stützbalken.\nDas andere Ende schließt bündig mit dem Zahnrad ab."
    ],
    "pages": [
     108,
@@ -7750,7 +7750,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-430.png"
+    "steps/ev3rstorm-430.png",
+    "steps/ev3rstorm-430b.png"
    ],
    "optional": 1
   },
@@ -8022,7 +8023,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-446.png"
+    "steps/ev3rstorm-446.png",
+    "steps/ev3rstorm-446b.png"
    ],
    "optional": 1
   }
