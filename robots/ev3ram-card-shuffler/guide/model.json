@@ -596,10 +596,10 @@
     },
     {
       "text": [
-        "Join the two units at the marked holes.",
-        "Sett sammen de to delene ved de merkede hullene.",
-        "Соедините узлы по отмеченным отверстиям.",
-        "Verbinde die Baugruppen an den markierten Löchern."
+        "Join the two units at the marked holes.\nThe red beam still turns. Step 63 locks it.",
+        "Sett sammen de to delene ved de merkede hullene.\nDen røde bjelken kan fortsatt dreies. Steg 63 låser den.",
+        "Соедините узлы по отмеченным отверстиям.\nКрасная балка пока поворачивается. Её закрепит шаг 63.",
+        "Verbinde die Baugruppen an den markierten Löchern.\nDer rote Träger lässt sich noch drehen. Schritt 63 sperrt ihn."
       ],
       "parts": ""
     },
@@ -634,10 +634,10 @@
     },
     {
       "text": [
-        "1 × Double bend 3 × 3.8 × 7",
-        "1 × Dobbeltbøyd bjelke 3 × 3,8 × 7",
-        "1 × Дважды согнутая балка 3 × 3,8 × 7",
-        "1 × Doppelwinkelträger 3 × 3,8 × 7"
+        "1 × Double bend 3 × 3.8 × 7\nThe beam still turns. Step 67 locks it.",
+        "1 × Dobbeltbøyd bjelke 3 × 3,8 × 7\nBjelken kan fortsatt dreies. Steg 67 låser den.",
+        "1 × Дважды согнутая балка 3 × 3,8 × 7\nБалка пока поворачивается. Её закрепит шаг 67.",
+        "1 × Doppelwinkelträger 3 × 3,8 × 7\nDer Träger lässt sich noch drehen. Schritt 67 sperrt ihn."
       ],
       "parts": "32009-0:1"
     },
@@ -1303,10 +1303,10 @@
     },
     {
       "text": [
-        "Join the two units at the marked holes.",
-        "Sett sammen de to delene ved de merkede hullene.",
-        "Соедините узлы по отмеченным отверстиям.",
-        "Verbinde die Baugruppen an den markierten Löchern."
+        "Join the two units at the marked holes.\nThe red beam still turns. Step 140 locks it.",
+        "Sett sammen de to delene ved de merkede hullene.\nDen røde bjelken kan fortsatt dreies. Steg 140 låser den.",
+        "Соедините узлы по отмеченным отверстиям.\nКрасная балка пока поворачивается. Её закрепит шаг 140.",
+        "Verbinde die Baugruppen an den markierten Löchern.\nDer rote Träger lässt sich noch drehen. Schritt 140 sperrt ihn."
       ],
       "parts": ""
     },
@@ -1341,10 +1341,10 @@
     },
     {
       "text": [
-        "1 × Double bend 3 × 3.8 × 7",
-        "1 × Dobbeltbøyd bjelke 3 × 3,8 × 7",
-        "1 × Дважды согнутая балка 3 × 3,8 × 7",
-        "1 × Doppelwinkelträger 3 × 3,8 × 7"
+        "1 × Double bend 3 × 3.8 × 7\nThe beam still turns. Step 144 locks it.",
+        "1 × Dobbeltbøyd bjelke 3 × 3,8 × 7\nBjelken kan fortsatt dreies. Steg 144 låser den.",
+        "1 × Дважды согнутая балка 3 × 3,8 × 7\nБалка пока поворачивается. Её закрепит шаг 144.",
+        "1 × Doppelwinkelträger 3 × 3,8 × 7\nDer Träger lässt sich noch drehen. Schritt 144 sperrt ihn."
       ],
       "parts": "32009-0:1"
     },
@@ -1850,8 +1850,8 @@
       "text": [
         "Keep the red collar on the side shown.",
         "Hold den røde kragen på siden som er vist.",
-        "Оставьте красную втулку с показанной стороны.",
-        "Lass die rote Buchse auf der gezeigten Seite."
+        "Оставьте красный буртик штифта с показанной стороны.",
+        "Lass den roten Kragen des Stifts auf der gezeigten Seite."
       ],
       "parts": "32054-4:2"
     },
@@ -1859,8 +1859,8 @@
       "text": [
         "Keep the red collar on the side shown.",
         "Hold den røde kragen på siden som er vist.",
-        "Оставьте красную втулку с показанной стороны.",
-        "Lass die rote Buchse auf der gezeigten Seite."
+        "Оставьте красный буртик штифта с показанной стороны.",
+        "Lass den roten Kragen des Stifts auf der gezeigten Seite."
       ],
       "parts": "32054-4:1"
     },
@@ -1868,8 +1868,8 @@
       "text": [
         "Keep the red collar on the side shown.",
         "Hold den røde kragen på siden som er vist.",
-        "Оставьте красную втулку с показанной стороны.",
-        "Lass die rote Buchse auf der gezeigten Seite."
+        "Оставьте красный буртик штифта с показанной стороны.",
+        "Lass den roten Kragen des Stifts auf der gezeigten Seite."
       ],
       "parts": "32054-4:2"
     },
@@ -1877,8 +1877,8 @@
       "text": [
         "Keep the red collar on the side shown.",
         "Hold den røde kragen på siden som er vist.",
-        "Оставьте красную втулку с показанной стороны.",
-        "Lass die rote Buchse auf der gezeigten Seite."
+        "Оставьте красный буртик штифта с показанной стороны.",
+        "Lass den roten Kragen des Stifts auf der gezeigten Seite."
       ],
       "parts": "32054-4:1"
     },

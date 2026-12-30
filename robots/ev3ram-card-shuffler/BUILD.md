@@ -1265,18 +1265,22 @@ Stelle den Taster zu dir. A ist links, D rechts.
 **EN**
 
 1. Join the two units at the marked holes.
+2. The red beam still turns. Step 63 locks it.
 
 **NB**
 
 1. Sett sammen de to delene ved de merkede hullene.
+2. Den røde bjelken kan fortsatt dreies. Steg 63 låser den.
 
 **RU**
 
 1. Соедините узлы по отмеченным отверстиям.
+2. Красная балка пока поворачивается. Её закрепит шаг 63.
 
 **DE**
 
 1. Verbinde die Baugruppen an den markierten Löchern.
+2. Der rote Träger lässt sich noch drehen. Schritt 63 sperrt ihn.
 
 ### 62 / 228
 
@@ -1349,18 +1353,22 @@ Stelle den Taster zu dir. A ist links, D rechts.
 **EN**
 
 1. 1 × Double bend 3 × 3.8 × 7
+2. The beam still turns. Step 67 locks it.
 
 **NB**
 
 1. 1 × Dobbeltbøyd bjelke 3 × 3,8 × 7
+2. Bjelken kan fortsatt dreies. Steg 67 låser den.
 
 **RU**
 
 1. 1 × Дважды согнутая балка 3 × 3,8 × 7
+2. Балка пока поворачивается. Её закрепит шаг 67.
 
 **DE**
 
 1. 1 × Doppelwinkelträger 3 × 3,8 × 7
+2. Der Träger lässt sich noch drehen. Schritt 67 sperrt ihn.
 
 ### 66 / 228
 
@@ -2849,18 +2857,22 @@ Stelle den Taster zu dir. A ist links, D rechts.
 **EN**
 
 1. Join the two units at the marked holes.
+2. The red beam still turns. Step 140 locks it.
 
 **NB**
 
 1. Sett sammen de to delene ved de merkede hullene.
+2. Den røde bjelken kan fortsatt dreies. Steg 140 låser den.
 
 **RU**
 
 1. Соедините узлы по отмеченным отверстиям.
+2. Красная балка пока поворачивается. Её закрепит шаг 140.
 
 **DE**
 
 1. Verbinde die Baugruppen an den markierten Löchern.
+2. Der rote Träger lässt sich noch drehen. Schritt 140 sperrt ihn.
 
 ### 139 / 228
 
@@ -2933,18 +2945,22 @@ Stelle den Taster zu dir. A ist links, D rechts.
 **EN**
 
 1. 1 × Double bend 3 × 3.8 × 7
+2. The beam still turns. Step 144 locks it.
 
 **NB**
 
 1. 1 × Dobbeltbøyd bjelke 3 × 3,8 × 7
+2. Bjelken kan fortsatt dreies. Steg 144 låser den.
 
 **RU**
 
 1. 1 × Дважды согнутая балка 3 × 3,8 × 7
+2. Балка пока поворачивается. Её закрепит шаг 144.
 
 **DE**
 
 1. 1 × Doppelwinkelträger 3 × 3,8 × 7
+2. Der Träger lässt sich noch drehen. Schritt 144 sperrt ihn.
 
 ### 143 / 228
 
@@ -4084,11 +4100,11 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **RU**
 
-1. Оставьте красную втулку с показанной стороны.
+1. Оставьте красный буртик штифта с показанной стороны.
 
 **DE**
 
-1. Lass die rote Buchse auf der gezeigten Seite.
+1. Lass den roten Kragen des Stifts auf der gezeigten Seite.
 
 ### 198 / 228
 
@@ -4104,11 +4120,11 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **RU**
 
-1. Оставьте красную втулку с показанной стороны.
+1. Оставьте красный буртик штифта с показанной стороны.
 
 **DE**
 
-1. Lass die rote Buchse auf der gezeigten Seite.
+1. Lass den roten Kragen des Stifts auf der gezeigten Seite.
 
 ### 199 / 228
 
@@ -4124,11 +4140,11 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **RU**
 
-1. Оставьте красную втулку с показанной стороны.
+1. Оставьте красный буртик штифта с показанной стороны.
 
 **DE**
 
-1. Lass die rote Buchse auf der gezeigten Seite.
+1. Lass den roten Kragen des Stifts auf der gezeigten Seite.
 
 ### 200 / 228
 
@@ -4144,11 +4160,11 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **RU**
 
-1. Оставьте красную втулку с показанной стороны.
+1. Оставьте красный буртик штифта с показанной стороны.
 
 **DE**
 
-1. Lass die rote Buchse auf der gezeigten Seite.
+1. Lass den roten Kragen des Stifts auf der gezeigten Seite.
 
 ### 201 / 228
 

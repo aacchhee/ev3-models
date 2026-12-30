@@ -1020,7 +1020,7 @@ stage(57, 57, turned_over, """
 Turn the model upside down. Find the middle hole on each long side of the grey frame. Use the next hole towards the motor on each side in step 60.
 Snu modellen opp ned. Finn det midterste hullet på hver langside av den grå rammen. I trinn 60 bruker du neste hull mot motoren på begge sider.
 Переверните модель. Найдите среднее отверстие на каждой длинной стороне серой рамы. В шаге 60 используйте с обеих сторон соседнее отверстие ближе к мотору.
-Drehe das Modell um. Suche das mittlere Loch auf jeder Längsseite des grauen Rahmens. Nimm in Schritt 60 auf beiden Seiten das nächste Loch zum Motor hin.
+Drehe das Modell um, die Unterseite nach oben. Suche das mittlere Loch auf jeder Längsseite des grauen Rahmens. Nimm in Schritt 60 auf beiden Seiten das nächste Loch zum Motor hin.
 """)
 stage(58, 58, [-1, 1, .27, 0, 1, 0], """
 On the table, press two grey double pins into a 5L beam, one into holes 1 and 2, the other into holes 4 and 5.
@@ -1243,9 +1243,9 @@ Schiebe die Einheit an, ihre 6L-Achse durch den Rahmen in den geraden roten Verb
 
 stage(55, 55, [1, -1, -.58], """
 Turn the model around. On each side of the motor, press a grey block with four pins onto the ends of the two long blue pins. Put a ball pin into the middle hole on top of each block.
-Snu modellen. Trykk på hver side av motoren en grå blokk med fire pinner på endene av de to lange blå pinnene. Sett en kulepinne i det midterste hullet på toppen av hver blokk.
+Snu modellen så du ser den andre siden. Trykk på hver side av motoren en grå blokk med fire pinner på endene av de to lange blå pinnene. Sett en kulepinne i det midterste hullet på toppen av hver blokk.
 Поверните модель другой стороной. С каждой стороны мотора наденьте серый блок с четырьмя штифтами на концы двух длинных синих штифтов. Вставьте шаровой штифт в среднее отверстие сверху каждого блока.
-Drehe das Modell um. Drücke auf jeder Seite des Motors einen grauen Block mit vier Stiften auf die Enden der zwei langen blauen Stifte. Stecke einen Kugelstift in das mittlere Loch oben auf jedem Block.
+Drehe das Modell so, dass du die andere Seite siehst. Drücke auf jeder Seite des Motors einen grauen Block mit vier Stiften auf die Enden der zwei langen blauen Stifte. Stecke einen Kugelstift in das mittlere Loch oben auf jedem Block.
 """)
 for s in (-1, 1):
     # The pins at Z=-3 and -1 in steps 4 and 11 carry the end holes.
@@ -1267,10 +1267,10 @@ for x in (-4, 4):
     arrow((x, -5, -2), (x, -1.7, -2))
 
 stage(58, 59, [-.58, 1, 1, 0, 1, 0], """
-Push a long red pin from the front through each 15L beam into the red cross block behind it. Put a ball pin into the middle hole of the 3L beam, with the ball at the back.
-Skyv en lang rød pinne forfra gjennom hver 15L-bjelke og inn i den røde kryssblokken bak. Sett en kulepinne i det midterste hullet i 3L-bjelken, med kulen bak.
-Вставьте спереди через каждую балку 15L длинный красный штифт в красный переходник за ней. Вставьте шаровой штифт в среднее отверстие балки 3L, шаром назад.
-Schiebe von vorn durch jeden 15L-Träger einen langen roten Stift in den roten Kreuzblock dahinter. Stecke einen Kugelstift in das mittlere Loch des 3L-Trägers, die Kugel nach hinten.
+Turn the model upside down.\nPush a long red pin from the front through each 15L beam into the red cross block behind it. Put a ball pin into the middle hole of the 3L beam, with the ball at the back.
+Snu modellen opp ned.\nSkyv en lang rød pinne forfra gjennom hver 15L-bjelke og inn i den røde kryssblokken bak. Sett en kulepinne i det midterste hullet i 3L-bjelken, med kulen bak.
+Переверните модель.\nВставьте спереди через каждую балку 15L длинный красный штифт в красный переходник за ней. Вставьте шаровой штифт в среднее отверстие балки 3L, шаром назад.
+Drehe das Modell um, die Unterseite nach oben.\nSchiebe von vorn durch jeden 15L-Träger einen langen roten Stift in den roten Kreuzblock dahinter. Stecke einen Kugelstift in das mittlere Loch des 3L-Trägers, die Kugel nach hinten.
 """)
 way(z=80)
 for s in (-1, 1):
@@ -1580,7 +1580,7 @@ ARM = [1, -.6, 1]
 stage(103, 104, ARM, """
 Build the sensor arm on the table. Put a blue axle pin, cross end first, into one end hole of a short bent beam. Put a black pin into hole 3, counted from this end.
 Bygg sensorarmen på bordet. Sett en blå akselpinne, kryssenden først, i det ene endehullet i en kort bøyd bjelke. Sett en svart pinne i hull 3, talt fra denne enden.
-Соберите рычаг датчика на столе. Вставьте синий осевой штифт крестовым концом в крайнее отверстие короткой изогнутой балки. Вставьте чёрный штифт в отверстие 3, считая от этого конца.
+Соберите кронштейн датчика на столе. Вставьте синий осевой штифт крестовым концом в крайнее отверстие короткой изогнутой балки. Вставьте чёрный штифт в отверстие 3, считая от этого конца.
 Baue den Sensorarm auf dem Tisch. Stecke einen blauen Achsstift, Kreuzende zuerst, in ein Endloch eines kurzen gebogenen Trägers. Stecke einen schwarzen Stift in Loch 3, von diesem Ende gezählt.
 """)
 put(32348, BLACK, -25, 2, 6, 'xzY')
@@ -1626,7 +1626,7 @@ put(61070, WHITE, -20.2, -9.6, 3, 'Zyx')
 stage(108, 108, [1, -.5, -.6], """
 Plug a 25 cm cable into the infrared sensor first. Slide its middle hole onto the 5L axle. The black front faces the way the arm leans.
 Koble først en 25 cm-kabel til IR-sensoren. Skyv det midterste hullet inn på 5L-akselen. Den svarte fronten vender dit armen heller.
-Сначала подключите кабель 25 см к ИК-датчику. Наденьте датчик средним отверстием на ось 5L. Чёрная сторона смотрит туда, куда наклонён рычаг.
+Сначала подключите кабель 25 см к ИК-датчику. Наденьте датчик средним отверстием на ось 5L. Чёрная сторона смотрит туда, куда наклонён кронштейн.
 Stecke zuerst ein 25-cm-Kabel in den Infrarotsensor. Schiebe das mittlere Loch auf die 5L-Achse. Die schwarze Vorderseite zeigt in die Richtung, in die sich der Arm neigt.
 """)
 way(z=140)
@@ -1686,23 +1686,23 @@ dock(-110)
 stage(112, 112, [-.5, .22, .97], """
 Check that the cable comes down between the two white panels. Run it along the arm and leave the plug free.
 Sjekk at kabelen går ned mellom de to hvite panelene. Før den langs armen og la pluggen være løs.
-Проверьте, что кабель спускается между белыми панелями. Проведите его вдоль рычага и оставьте штекер свободным.
+Проверьте, что кабель спускается между белыми панелями. Проведите его вдоль кронштейна и оставьте штекер свободным.
 Prüfe, ob das Kabel zwischen den weißen Verkleidungen nach unten läuft. Führe es am Arm entlang und lass den Stecker frei.
 """)
 CABLES[154] = {'25 cm': 1}
 sensor = since(home)
 begin(1)
 stage(113, 113, [-1, -1, 1], """
-Press the arm onto the free side of the EV3. The grey block goes into the upright holes by ports 1 to 4, the black pin into the row by ports A to D. The sensor looks along the row of targets.
-Trykk armen på den frie siden av EV3. Den grå blokken går i den loddrette hullraden ved port 1 til 4, den svarte pinnen i hullene ved port A til D. Sensoren ser langs rekken av mål.
-Наденьте рычаг на свободную сторону EV3. Серый блок входит в вертикальный ряд отверстий у портов 1–4, чёрный штифт входит в отверстие у портов A–D. Датчик смотрит вдоль ряда мишеней.
-Drücke den Arm an die freie Seite des EV3. Der graue Block kommt in die senkrechten Löcher bei den Anschlüssen 1 bis 4, der schwarze Stift in die Reihe bei A bis D. Der Sensor blickt die Reihe der Ziele entlang.
+Press the arm onto the free side of the EV3. The grey block goes into the upright holes by ports 1 to 4, the black pin into the lowest upright hole by ports A to D. The sensor looks along the row of targets.
+Trykk armen på den frie siden av EV3. Den grå blokken går i den loddrette hullraden ved port 1 til 4, den svarte pinnen i det nederste hullet i den loddrette raden ved port A til D. Sensoren ser langs rekken av mål.
+Наденьте кронштейн датчика на свободную сторону EV3. Серый блок входит в вертикальный ряд отверстий у портов 1–4, чёрный штифт входит в нижнее отверстие вертикального ряда у портов A–D. Датчик смотрит вдоль ряда мишеней.
+Drücke den Arm an die freie Seite des EV3. Der graue Block kommt in die senkrechten Löcher bei den Anschlüssen 1 bis 4, der schwarze Stift ins unterste Loch der senkrechten Reihe bei A bis D. Der Sensor blickt die Reihe der Ziele entlang.
 """)
 move(sensor, -130)
 stage(113, 113, RIGHT_FRONT, """
 Plug the free end of the infrared sensor cable into port 4, the port nearest the arm.
 Koble den frie enden av kabelen fra IR-sensoren til port 4, porten nærmest armen.
-Подключите свободный конец кабеля инфракрасного датчика к порту 4, ближайшему к рычагу.
+Подключите свободный конец кабеля инфракрасного датчика к порту 4, ближайшему к кронштейну.
 Stecke das freie Ende des Kabels vom Infrarotsensor in Anschluss 4, der dem Arm am nächsten ist.
 """)
 near(130)
@@ -1810,8 +1810,8 @@ way(-90)
 put(95648, WHITE, -28, .4, Z0+7.2, (1,0,0,0,-.6,.8,0,-.8,-.6), 0)
 lead(120, [-1, .5, -.3], '25 cm', """
 From below, plug a 25 cm cable into the touch sensor. Loop it forward under the sensor, clear of the foot and the stack of beams. Leave the other end free.
-Sett en 25 cm kabel i trykksensoren nedenfra. Legg en løkke fremover under sensoren, utenom foten og stabelen med bjelker. La den andre enden være løs.
-Снизу подключите провод 25 см к датчику касания. Выведите петлю вперёд под датчиком, в обход ножки и стопки балок. Оставьте второй конец свободным.
+Sett en 25 cm-kabel i trykksensoren nedenfra. Legg en løkke fremover under sensoren, utenom foten og stabelen med bjelker. La den andre enden være løs.
+Снизу подключите кабель 25 см к датчику касания. Выведите петлю вперёд под датчиком, в обход опоры и стопки балок. Оставьте второй конец свободным.
 Stecke von unten ein 25-cm-Kabel in den Berührungssensor. Lege eine Schlaufe unter dem Sensor nach vorne, am Fuß und am Trägerstapel vorbei. Lass das andere Ende frei.
 """, (-28, 6, 1), (-28, 6, 6), (-28, 4.4, 9.2), (-28, 3, 10.2))
 stage(121, 121, FOOT, """
@@ -2019,10 +2019,10 @@ OFF = {178, 179}
 GONE = [(179, 179, [373, 374, 375])]
 LID = {'179': (brick, 90)}
 stage(123, 123, [-.55, 1, .95], """
-Switch off the EV3. Lift the end with the screen. Pull off the bent beam under ports 1 to 4 with both pins.
-Slå av EV3. Løft enden med skjermen. Trekk av den bøyde bjelken under port 1 til 4 med begge pinnene.
-Выключите EV3. Приподнимите край с экраном. Снимите изогнутую балку под портами 1–4 вместе с двумя штифтами.
-Schalte den EV3 aus. Hebe das Ende mit dem Display an. Ziehe den gebogenen Träger unter den Anschlüssen 1 bis 4 mit beiden Stiften ab.
+Switch off the EV3. Lift the robot at the EV3 end. Pull off the bent beam under ports 1 to 4 with both pins.
+Slå av EV3. Løft roboten i enden med EV3. Trekk av den bøyde bjelken under port 1 til 4 med begge pinnene.
+Выключите EV3. Приподнимите робота со стороны EV3. Снимите изогнутую балку под портами 1–4 вместе с двумя штифтами.
+Schalte den EV3 aus. Hebe den Roboter am Ende mit dem EV3 an. Ziehe den gebogenen Träger unter den Anschlüssen 1 bis 4 mit beiden Stiften ab.
 """)
 move([373, 374, 375], y=85)
 near(100)

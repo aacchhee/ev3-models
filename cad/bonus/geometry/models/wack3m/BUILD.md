@@ -884,7 +884,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **RU** · Переверните модель. Найдите среднее отверстие на каждой длинной стороне серой рамы. В шаге 60 используйте с обеих сторон соседнее отверстие ближе к мотору.
 
-**DE** · Drehe das Modell um. Suche das mittlere Loch auf jeder Längsseite des grauen Rahmens. Nimm in Schritt 60 auf beiden Seiten das nächste Loch zum Motor hin.
+**DE** · Drehe das Modell um, die Unterseite nach oben. Suche das mittlere Loch auf jeder Längsseite des grauen Rahmens. Nimm in Schritt 60 auf beiden Seiten das nächste Loch zum Motor hin.
 
 ![WACK3M · 56](steps/wack3m-56.png)
 
@@ -1290,11 +1290,11 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **EN** · Turn the model around. On each side of the motor, press a grey block with four pins onto the ends of the two long blue pins. Put a ball pin into the middle hole on top of each block.
 
-**NB** · Snu modellen. Trykk på hver side av motoren en grå blokk med fire pinner på endene av de to lange blå pinnene. Sett en kulepinne i det midterste hullet på toppen av hver blokk.
+**NB** · Snu modellen så du ser den andre siden. Trykk på hver side av motoren en grå blokk med fire pinner på endene av de to lange blå pinnene. Sett en kulepinne i det midterste hullet på toppen av hver blokk.
 
 **RU** · Поверните модель другой стороной. С каждой стороны мотора наденьте серый блок с четырьмя штифтами на концы двух длинных синих штифтов. Вставьте шаровой штифт в среднее отверстие сверху каждого блока.
 
-**DE** · Drehe das Modell um. Drücke auf jeder Seite des Motors einen grauen Block mit vier Stiften auf die Enden der zwei langen blauen Stifte. Stecke einen Kugelstift in das mittlere Loch oben auf jedem Block.
+**DE** · Drehe das Modell so, dass du die andere Seite siehst. Drücke auf jeder Seite des Motors einen grauen Block mit vier Stiften auf die Enden der zwei langen blauen Stifte. Stecke einen Kugelstift in das mittlere Loch oben auf jedem Block.
 
 ![WACK3M · 83](steps/wack3m-83.png)
 
@@ -1318,13 +1318,13 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 [PDF 58–59](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=58) · 2 × `32054:4` · 1 × `6628:0`
 
-**EN** · Push a long red pin from the front through each 15L beam into the red cross block behind it. Put a ball pin into the middle hole of the 3L beam, with the ball at the back.
+**EN** · Turn the model upside down.\nPush a long red pin from the front through each 15L beam into the red cross block behind it. Put a ball pin into the middle hole of the 3L beam, with the ball at the back.
 
-**NB** · Skyv en lang rød pinne forfra gjennom hver 15L-bjelke og inn i den røde kryssblokken bak. Sett en kulepinne i det midterste hullet i 3L-bjelken, med kulen bak.
+**NB** · Snu modellen opp ned.\nSkyv en lang rød pinne forfra gjennom hver 15L-bjelke og inn i den røde kryssblokken bak. Sett en kulepinne i det midterste hullet i 3L-bjelken, med kulen bak.
 
-**RU** · Вставьте спереди через каждую балку 15L длинный красный штифт в красный переходник за ней. Вставьте шаровой штифт в среднее отверстие балки 3L, шаром назад.
+**RU** · Переверните модель.\nВставьте спереди через каждую балку 15L длинный красный штифт в красный переходник за ней. Вставьте шаровой штифт в среднее отверстие балки 3L, шаром назад.
 
-**DE** · Schiebe von vorn durch jeden 15L-Träger einen langen roten Stift in den roten Kreuzblock dahinter. Stecke einen Kugelstift in das mittlere Loch des 3L-Trägers, die Kugel nach hinten.
+**DE** · Drehe das Modell um, die Unterseite nach oben.\nSchiebe von vorn durch jeden 15L-Träger einen langen roten Stift in den roten Kreuzblock dahinter. Stecke einen Kugelstift in das mittlere Loch des 3L-Trägers, die Kugel nach hinten.
 
 ![WACK3M · 85](steps/wack3m-85.png)
 
@@ -2322,7 +2322,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **NB** · Bygg sensorarmen på bordet. Sett en blå akselpinne, kryssenden først, i det ene endehullet i en kort bøyd bjelke. Sett en svart pinne i hull 3, talt fra denne enden.
 
-**RU** · Соберите рычаг датчика на столе. Вставьте синий осевой штифт крестовым концом в крайнее отверстие короткой изогнутой балки. Вставьте чёрный штифт в отверстие 3, считая от этого конца.
+**RU** · Соберите кронштейн датчика на столе. Вставьте синий осевой штифт крестовым концом в крайнее отверстие короткой изогнутой балки. Вставьте чёрный штифт в отверстие 3, считая от этого конца.
 
 **DE** · Baue den Sensorarm auf dem Tisch. Stecke einen blauen Achsstift, Kreuzende zuerst, in ein Endloch eines kurzen gebogenen Trägers. Stecke einen schwarzen Stift in Loch 3, von diesem Ende gezählt.
 
@@ -2386,7 +2386,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **NB** · Koble først en 25 cm-kabel til IR-sensoren. Skyv det midterste hullet inn på 5L-akselen. Den svarte fronten vender dit armen heller.
 
-**RU** · Сначала подключите кабель 25 см к ИК-датчику. Наденьте датчик средним отверстием на ось 5L. Чёрная сторона смотрит туда, куда наклонён рычаг.
+**RU** · Сначала подключите кабель 25 см к ИК-датчику. Наденьте датчик средним отверстием на ось 5L. Чёрная сторона смотрит туда, куда наклонён кронштейн.
 
 **DE** · Stecke zuerst ein 25-cm-Kabel in den Infrarotsensor. Schiebe das mittlere Loch auf die 5L-Achse. Die schwarze Vorderseite zeigt in die Richtung, in die sich der Arm neigt.
 
@@ -2482,7 +2482,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **NB** · Sjekk at kabelen går ned mellom de to hvite panelene. Før den langs armen og la pluggen være løs.
 
-**RU** · Проверьте, что кабель спускается между белыми панелями. Проведите его вдоль рычага и оставьте штекер свободным.
+**RU** · Проверьте, что кабель спускается между белыми панелями. Проведите его вдоль кронштейна и оставьте штекер свободным.
 
 **DE** · Prüfe, ob das Kabel zwischen den weißen Verkleidungen nach unten läuft. Führe es am Arm entlang und lass den Stecker frei.
 
@@ -2492,13 +2492,13 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 [PDF 113](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=113)
 
-**EN** · Press the arm onto the free side of the EV3. The grey block goes into the upright holes by ports 1 to 4, the black pin into the row by ports A to D. The sensor looks along the row of targets.
+**EN** · Press the arm onto the free side of the EV3. The grey block goes into the upright holes by ports 1 to 4, the black pin into the lowest upright hole by ports A to D. The sensor looks along the row of targets.
 
-**NB** · Trykk armen på den frie siden av EV3. Den grå blokken går i den loddrette hullraden ved port 1 til 4, den svarte pinnen i hullene ved port A til D. Sensoren ser langs rekken av mål.
+**NB** · Trykk armen på den frie siden av EV3. Den grå blokken går i den loddrette hullraden ved port 1 til 4, den svarte pinnen i det nederste hullet i den loddrette raden ved port A til D. Sensoren ser langs rekken av mål.
 
-**RU** · Наденьте рычаг на свободную сторону EV3. Серый блок входит в вертикальный ряд отверстий у портов 1–4, чёрный штифт входит в отверстие у портов A–D. Датчик смотрит вдоль ряда мишеней.
+**RU** · Наденьте кронштейн датчика на свободную сторону EV3. Серый блок входит в вертикальный ряд отверстий у портов 1–4, чёрный штифт входит в нижнее отверстие вертикального ряда у портов A–D. Датчик смотрит вдоль ряда мишеней.
 
-**DE** · Drücke den Arm an die freie Seite des EV3. Der graue Block kommt in die senkrechten Löcher bei den Anschlüssen 1 bis 4, der schwarze Stift in die Reihe bei A bis D. Der Sensor blickt die Reihe der Ziele entlang.
+**DE** · Drücke den Arm an die freie Seite des EV3. Der graue Block kommt in die senkrechten Löcher bei den Anschlüssen 1 bis 4, der schwarze Stift ins unterste Loch der senkrechten Reihe bei A bis D. Der Sensor blickt die Reihe der Ziele entlang.
 
 ![WACK3M · 161](steps/wack3m-161.png)
 
@@ -2510,7 +2510,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **NB** · Koble den frie enden av kabelen fra IR-sensoren til port 4, porten nærmest armen.
 
-**RU** · Подключите свободный конец кабеля инфракрасного датчика к порту 4, ближайшему к рычагу.
+**RU** · Подключите свободный конец кабеля инфракрасного датчика к порту 4, ближайшему к кронштейну.
 
 **DE** · Stecke das freie Ende des Kabels vom Infrarotsensor in Anschluss 4, der dem Arm am nächsten ist.
 
@@ -2662,9 +2662,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **EN** · From below, plug a 25 cm cable into the touch sensor. Loop it forward under the sensor, clear of the foot and the stack of beams. Leave the other end free.
 
-**NB** · Sett en 25 cm kabel i trykksensoren nedenfra. Legg en løkke fremover under sensoren, utenom foten og stabelen med bjelker. La den andre enden være løs.
+**NB** · Sett en 25 cm-kabel i trykksensoren nedenfra. Legg en løkke fremover under sensoren, utenom foten og stabelen med bjelker. La den andre enden være løs.
 
-**RU** · Снизу подключите провод 25 см к датчику касания. Выведите петлю вперёд под датчиком, в обход ножки и стопки балок. Оставьте второй конец свободным.
+**RU** · Снизу подключите кабель 25 см к датчику касания. Выведите петлю вперёд под датчиком, в обход опоры и стопки балок. Оставьте второй конец свободным.
 
 **DE** · Stecke von unten ein 25-cm-Kabel in den Berührungssensor. Lege eine Schlaufe unter dem Sensor nach vorne, am Fuß und am Trägerstapel vorbei. Lass das andere Ende frei.
 
@@ -2748,13 +2748,13 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 [PDF 123](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf#page=123)
 
-**EN** · Switch off the EV3. Lift the end with the screen. Pull off the bent beam under ports 1 to 4 with both pins.
+**EN** · Switch off the EV3. Lift the robot at the EV3 end. Pull off the bent beam under ports 1 to 4 with both pins.
 
-**NB** · Slå av EV3. Løft enden med skjermen. Trekk av den bøyde bjelken under port 1 til 4 med begge pinnene.
+**NB** · Slå av EV3. Løft roboten i enden med EV3. Trekk av den bøyde bjelken under port 1 til 4 med begge pinnene.
 
-**RU** · Выключите EV3. Приподнимите край с экраном. Снимите изогнутую балку под портами 1–4 вместе с двумя штифтами.
+**RU** · Выключите EV3. Приподнимите робота со стороны EV3. Снимите изогнутую балку под портами 1–4 вместе с двумя штифтами.
 
-**DE** · Schalte den EV3 aus. Hebe das Ende mit dem Display an. Ziehe den gebogenen Träger unter den Anschlüssen 1 bis 4 mit beiden Stiften ab.
+**DE** · Schalte den EV3 aus. Hebe den Roboter am Ende mit dem EV3 an. Ziehe den gebogenen Träger unter den Anschlüssen 1 bis 4 mit beiden Stiften ab.
 
 ![WACK3M · 178](steps/wack3m-178.png)
 
