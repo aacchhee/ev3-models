@@ -1060,16 +1060,20 @@
       ],
       "text": [
         [
-          "Slide the 3L beam between the mounting ears."
+          "Slide the 3L beam between the mounting ears.",
+          "It is loose until step 3."
         ],
         [
-          "Skyv 3L-bjelken mellom festene."
+          "Skyv 3L-bjelken mellom festene.",
+          "Den er løs til trinn 3."
         ],
         [
-          "Вставьте балку 3L между проушинами."
+          "Вставьте балку 3L между проушинами.",
+          "До шага 3 балка не закреплена."
         ],
         [
-          "Schiebe den 3L-Balken zwischen die Laschen."
+          "Schiebe den 3L-Balken zwischen die Laschen.",
+          "Er ist bis Schritt 3 lose."
         ]
       ],
       "slide": [
@@ -1328,16 +1332,16 @@
       ],
       "text": [
         [
-          "Fit from the left."
+          "Fit from the right."
         ],
         [
-          "Sett inn fra venstre."
+          "Sett inn fra høyre."
         ],
         [
-          "Вставьте слева."
+          "Вставьте справа."
         ],
         [
-          "Von links einsetzen."
+          "Von rechts einsetzen."
         ]
       ]
     },
@@ -1365,16 +1369,16 @@
       ],
       "text": [
         [
-          "Fit from the right."
+          "Fit from the left."
         ],
         [
-          "Sett inn fra høyre."
+          "Sett inn fra venstre."
         ],
         [
-          "Вставьте справа."
+          "Вставьте слева."
         ],
         [
-          "Von rechts einsetzen."
+          "Von links einsetzen."
         ]
       ]
     },
@@ -1959,16 +1963,16 @@
       ],
       "text": [
         [
-          "Fit from the right."
+          "Fit from the left."
         ],
         [
-          "Sett inn fra høyre."
+          "Sett inn fra venstre."
         ],
         [
-          "Вставьте справа."
+          "Вставьте слева."
         ],
         [
-          "Von rechts einsetzen."
+          "Von links einsetzen."
         ]
       ],
       "only": [
@@ -2086,16 +2090,16 @@
       ],
       "text": [
         [
-          "Fit from the left."
+          "Fit from the right."
         ],
         [
-          "Sett inn fra venstre."
+          "Sett inn fra høyre."
         ],
         [
-          "Вставьте слева."
+          "Вставьте справа."
         ],
         [
-          "Von links einsetzen."
+          "Von rechts einsetzen."
         ]
       ],
       "only": [
@@ -2153,16 +2157,20 @@
       ],
       "text": [
         [
-          "Fit from the left."
+          "Fit from the right.",
+          "The mounting holes of the sensor are on the hidden side."
         ],
         [
-          "Sett inn fra venstre."
+          "Sett inn fra høyre.",
+          "Festehullene på sensoren er på siden du ikke ser."
         ],
         [
-          "Вставьте слева."
+          "Вставьте справа.",
+          "Крепёжные отверстия датчика находятся на невидимой стороне."
         ],
         [
-          "Von links einsetzen."
+          "Von rechts einsetzen.",
+          "Die Befestigungslöcher des Sensors sind auf der verdeckten Seite."
         ]
       ],
       "only": [
@@ -2305,16 +2313,16 @@
       ],
       "text": [
         [
-          "Fit from the left."
+          "Fit from the right."
         ],
         [
-          "Sett inn fra venstre."
+          "Sett inn fra høyre."
         ],
         [
-          "Вставьте слева."
+          "Вставьте справа."
         ],
         [
-          "Von links einsetzen."
+          "Von rechts einsetzen."
         ]
       ],
       "only": [
@@ -2376,16 +2384,16 @@
       ],
       "text": [
         [
-          "Fit from the left."
+          "Fit from the right."
         ],
         [
-          "Sett inn fra venstre."
+          "Sett inn fra høyre."
         ],
         [
-          "Вставьте слева."
+          "Вставьте справа."
         ],
         [
-          "Von links einsetzen."
+          "Von rechts einsetzen."
         ]
       ],
       "only": [
@@ -2449,16 +2457,16 @@
       ],
       "text": [
         [
-          "Fit from the left."
+          "Fit from the right."
         ],
         [
-          "Sett inn fra venstre."
+          "Sett inn fra høyre."
         ],
         [
-          "Вставьте слева."
+          "Вставьте справа."
         ],
         [
-          "Von links einsetzen."
+          "Von rechts einsetzen."
         ]
       ],
       "only": [
@@ -2521,16 +2529,16 @@
       ],
       "text": [
         [
-          "Fit from the left."
+          "Fit from the right."
         ],
         [
-          "Sett inn fra venstre."
+          "Sett inn fra høyre."
         ],
         [
-          "Вставьте слева."
+          "Вставьте справа."
         ],
         [
-          "Von links einsetzen."
+          "Von rechts einsetzen."
         ]
       ],
       "only": [
@@ -2606,16 +2614,16 @@
       ],
       "text": [
         [
-          "Fit from the right."
+          "Fit from the left."
         ],
         [
-          "Sett inn fra høyre."
+          "Sett inn fra venstre."
         ],
         [
-          "Вставьте справа."
+          "Вставьте слева."
         ],
         [
-          "Von rechts einsetzen."
+          "Von links einsetzen."
         ]
       ],
       "only": [
@@ -3406,16 +3414,16 @@
       ],
       "text": [
         [
-          "Fit from the left."
+          "Fit from the right."
         ],
         [
-          "Sett inn fra venstre."
+          "Sett inn fra høyre."
         ],
         [
-          "Вставьте слева."
+          "Вставьте справа."
         ],
         [
-          "Von links einsetzen."
+          "Von rechts einsetzen."
         ]
       ],
       "chapter": [
@@ -3460,16 +3468,16 @@
       ],
       "text": [
         [
-          "Fit from the right."
+          "Fit from the left."
         ],
         [
-          "Sett inn fra høyre."
+          "Sett inn fra venstre."
         ],
         [
-          "Вставьте справа."
+          "Вставьте слева."
         ],
         [
-          "Von rechts einsetzen."
+          "Von links einsetzen."
         ]
       ]
     },
@@ -3497,16 +3505,16 @@
       ],
       "text": [
         [
-          "Fit from the left."
+          "Fit from the right."
         ],
         [
-          "Sett inn fra venstre."
+          "Sett inn fra høyre."
         ],
         [
-          "Вставьте слева."
+          "Вставьте справа."
         ],
         [
-          "Von links einsetzen."
+          "Von rechts einsetzen."
         ]
       ],
       "detail": {
@@ -3549,16 +3557,16 @@
       ],
       "text": [
         [
-          "Fit from the right."
+          "Fit from the left."
         ],
         [
-          "Sett inn fra høyre."
+          "Sett inn fra venstre."
         ],
         [
-          "Вставьте справа."
+          "Вставьте слева."
         ],
         [
-          "Von rechts einsetzen."
+          "Von links einsetzen."
         ]
       ],
       "detail": {
@@ -4465,9 +4473,9 @@
           ],
           [
             [
-              -147,
-              -112,
-              130
+              -158,
+              -96,
+              100
             ]
           ]
         ]
