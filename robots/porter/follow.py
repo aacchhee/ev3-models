@@ -7,7 +7,7 @@ def lesson(robot: ClassroomRobot):
     LEGS = "D"
     HEAD = 4
     CHANNEL = 1
-    CONTACT = 99
+    CONTACT = 88
 
     # With the cart loaded, check both contact positions by hand first.
     # Start with the little rollers directly above the steering shaft.

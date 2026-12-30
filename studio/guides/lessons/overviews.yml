@@ -25,10 +25,10 @@ quadcopter:
   - ["It stays on the table. You fly a simulated drone on the EV3 screen.","Den blir stående på bordet. Du flyr en simulert drone på EV3-skjermen.","Модель стоит на столе, а летает нарисованный дрон на экране EV3.","Das Modell bleibt auf dem Tisch. Du fliegst eine simulierte Drohne auf dem EV3-Display."]
   - ["You also build a controller with a lever from a second EV3.","Du bygger også en kontroller med spak av en EV3 nummer to.","Из второго EV3 вы соберёте пульт с рычагом.","Aus einem zweiten EV3 baust du eine Steuerung mit Hebel."]
 porter:
-  - ["It really walks. One motor moves both legs with a crank.","Den går på ordentlig. Én motor beveger begge beina med en sveiv.","Он по-настоящему шагает: один мотор двигает обе ноги кривошипом.","Er läuft wirklich. Ein Motor bewegt beide Beine über eine Kurbel."]
+  - ["A crank moves both legs in turn.", "En sveiv beveger beina etter tur.", "Кривошип по очереди двигает ноги.", "Eine Kurbel bewegt beide Beine abwechselnd."]
   - ["The EV3 rides in the cart that the porter pushes.","EV3-en sitter i vogna som bæreren skyver.","Блок EV3 едет в тележке, которую толкает носильщик.","Der EV3 fährt in dem Wagen mit, den der Träger schiebt."]
-  - ["A small wheel below the cart steers it.","Et lite hjul under vogna styrer.","Тележкой управляет маленькое колесо снизу.","Ein kleines Rad unter dem Wagen lenkt."]
-  - ["Its head is an infrared sensor, so it can follow the remote control.","Hodet er en infrarød sensor, så den kan styres med fjernkontrollen.","Вместо головы у него ИК-датчик, поэтому он слушается пульта.","Sein Kopf ist ein Infrarotsensor. So hört er auf die Fernbedienung."]
+  - ["Motor A lowers a small tyre on one side to steer.", "Motor A senker et lite dekk på én side for å styre.", "Мотор A опускает маленькую шину с одной стороны для поворота.", "Zum Lenken senkt Motor A auf einer Seite einen kleinen Reifen."]
+  - ["The infrared head reads the direction of the beacon.", "IR-sensoren i hodet leser retningen til senderen.", "ИК-датчик в голове определяет направление на маяк.", "Der Infrarotkopf erkennt die Richtung der Bake."]
 r3ptar:
   - ["The motor at the back drives the snake forwards and backwards.", "Motoren bak driver slangen fram og tilbake.", "Задний мотор ведёт змею вперёд и назад.", "Der hintere Motor treibt die Schlange vorwärts und rückwärts an."]
   - ["A smaller motor steers it through two gears.", "En mindre motor styrer den med to tannhjul.", "Мотор поменьше поворачивает её с помощью двух шестерёнок.", "Ein kleinerer Motor lenkt sie über zwei Zahnräder."]
@@ -200,7 +200,7 @@ cyberbot:
   - ["Swap the front motor for a colour sensor, and it can follow a line.","Bytt frontmotoren med en fargesensor, så kan den følge en linje.","Замените передний мотор датчиком цвета, и робот сможет ехать по линии.","Tausche den Motor vorn gegen einen Farbsensor, dann kann er einer Linie folgen."]
   - ["You can carry it by the handle on top.","Du kan bære den i håndtaket på toppen.","Его удобно носить за ручку сверху.","Du kannst ihn am Griff oben tragen."]
 seesaw:
-  - ["Two riders take turns pushing off, and the seesaw rocks.","To figurer sparker fra etter tur, og vippen går opp og ned.","Две фигурки по очереди отталкиваются, и качели качаются.","Zwei Figuren stoßen sich abwechselnd ab, und die Wippe schaukelt."]
+  - ["The riders take turns pushing against two low platforms.", "Figurene skyver fra på to lave klosser etter tur.", "Седоки по очереди отталкиваются от двух низких подставок.", "Die Figuren stoßen sich abwechselnd von zwei niedrigen Klötzen ab."]
   - ["The body of each rider is a large motor that moves its leg.","Kroppen til hver figur er en stor motor som beveger beinet.","Тело каждой фигурки сделано из большого мотора, он двигает её ногу.","Der Körper jeder Figur ist ein großer Motor, der ihr Bein bewegt."]
   - ["The EV3 sits in the middle of the beam, between the riders.","EV3-en sitter midt på bjelken, mellom figurene.","Блок EV3 стоит посередине балки, между фигурками.","Der EV3 sitzt in der Mitte des Balkens, zwischen den Figuren."]
 egg-decorator-core:
@@ -262,7 +262,7 @@ nxtbot:
   - ["The colour sensor between the wheels can count dark stripes on the floor.", "Fargesensoren mellom hjulene kan telle mørke striper på gulvet.", "Датчик цвета между колёсами может считать тёмные полосы на полу.", "Der Farbsensor zwischen den Rädern kann dunkle Streifen auf dem Boden zählen."]
 im-possible-too:
   - ["One medium motor drives both feet through gears.", "Én mellomstor motor driver begge føttene gjennom tannhjul.", "Один средний мотор через шестерни приводит в движение обе стопы.", "Ein mittlerer Motor treibt beide Füße über Zahnräder an."]
-  - ["A turntable lets the sole of each foot turn all the way round.", "En dreieskive lar sålen på hver fot dreie helt rundt.", "На поворотном круге подошва каждой стопы может сделать полный оборот.", "Auf einem Drehteller kann sich die Sohle jedes Fußes ganz herumdrehen."]
+  - ["The fabric pads grip in one direction as the soles turn.", "Stoffbitene griper i én retning når sålene dreier.", "Ворс цепляется в одном направлении при повороте подошв.", "Beim Drehen der Sohlen greift der Flor in einer Richtung."]
   - ["Small gears in the feet make the soles turn three times slower than the motor.", "Små tannhjul i føttene gjør at sålene dreier tre ganger saktere enn motoren.", "Благодаря маленьким шестерням в стопах подошвы вращаются втрое медленнее мотора.", "Durch kleine Zahnräder in den Füßen drehen sich die Sohlen dreimal langsamer als der Motor."]
 ev3ram-candy-machine:
   - ["The large motor turns the crank 50° and back.", "Den store motoren vrir sveiven 50° og tilbake.", "Большой мотор поворачивает кривошип на 50° и обратно.", "Der große Motor dreht die Kurbel um 50° und zurück."]

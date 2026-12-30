@@ -452,7 +452,7 @@
         - plate: im-possible-too-step-89
           page: 59
           hint: fromFront
-          text: ["Keep both cables clear of the legs and gears.", "Pass på at kablene går klar av beina og tannhjulene.", "Кабели не должны задевать ноги и шестерни.", "Halte beide Kabel von den Beinen und Zahnrädern fern."]
+          text: ["Keep both cables clear of the legs and gears.\nSee Projects for the pads and the walking test.", "Pass på at kablene går klar av beina og tannhjulene.\nSe Prosjekter for putene og gangprøven.", "Кабели не должны задевать ноги и шестерни.\nНакладки и проверка ходьбы описаны в разделе «Проекты».", "Halte beide Kabel von den Beinen und Zahnrädern fern.\nSiehe Projekte für die Pads und den Lauftest."]
     - title: ["Change the batteries", "Bytt batterier", "Замена батареек", "Batterien wechseln"]
       steps:
         - plate: im-possible-too-step-90

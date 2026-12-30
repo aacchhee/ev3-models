@@ -651,7 +651,7 @@ class Porter(CheckedMotors, Mechanism):
         """Move between neutral and one side. Use the opposite sign to return."""
         if type(direction) is not int or direction not in (-1, 1):
             raise ValueError("choose -1 or 1")
-        self.motor(self.steering_motor, degrees=99, speed=20 * direction)
+        self.motor(self.steering_motor, degrees=88, speed=20 * direction)
 
     @command
     def steer_barrow(self):
