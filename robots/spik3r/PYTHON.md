@@ -17,4 +17,4 @@ Before you start, switch off the EV3, open the claws and set the tail back. Try 
 | TAIL | Large motor, tail | D |
 | EYES | Infrared sensor | 4 |
 
-This program does not use the touch sensor on 1. The claws and the tail move for a set time, so a blocked part does not hold up the program. The directions are calculated from the model. Nobody has tried the program on a real build yet.
+Port 1 stays free. The touch sensor there is optional, and this program does not use it. The claws and the tail move for a set time, so a blocked part does not hold up the program. The directions are calculated from the model. Nobody has tried the program on a real build yet.

@@ -6,7 +6,7 @@ Starting from the [earlier static assembly](../../../../rovers/geometry/models/s
 
 The body and hub in placements 4 and 5 form one large motor. Never take it apart. The beacon bug is a separate model. Keep the launcher empty while building. Never aim it at a person or animal.
 
-Use the 35 cm lead for port A, in place of the shorter lead on page 34. The extra length lets all four leads stay plugged in while the EV3 is lifted for an AA change. Ports B, D and 4 use 25 cm leads. Cable colours in the drawings identify the runs. A close-up may leave out surrounding parts and leads. For the example program only, connect a hand-held touch sensor to port 1 with another cable from the set. The hand switch is separate from the LEGO build.
+Use the 35 cm lead for port A, in place of the shorter lead on page 34. The extra length lets all four leads stay plugged in while the EV3 is lifted for an AA change. Ports B, D and 4 use 25 cm leads. Cable colours in the drawings identify the runs. A close-up may leave out surrounding parts and leads. Port 1 stays free. A hand-held touch sensor there is optional and separate from the LEGO build. [remote.py](../../../../../robots/spik3r/remote.py) does not use it. The `scorpion` lesson in [examples/robots.py](../../../../../examples/robots.py) reads it to close the claws.
 
 ## Regenerating the drawings
 

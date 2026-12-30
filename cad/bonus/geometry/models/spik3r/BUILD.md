@@ -578,13 +578,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 18](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=18) · 1 × `54271-0`
 
-**EN** · Slide the launcher over the grey axle. Hold it with one ear on each side until both forks are locked.
+**EN** · Slide the launcher over the grey axle with one ear on each side. It can slip off until step 53 locks both forks.
 
-**NB** · Skyv utskyteren inn på den grå akslingen. Hold den med én tapp på hver side til begge gaflene er låst.
+**NB** · Skyv utskyteren inn på den grå akslingen med ett øre på hver side. Den kan gli av til trinn 53 låser begge gaflene.
 
-**RU** · Наденьте пусковой механизм на серую ось выступами в стороны. Придерживайте его до закрепления обеих вилок.
+**RU** · Наденьте пусковой механизм на серую ось выступами в стороны. Он может соскользнуть, пока шаг 53 не закрепит обе вилки.
 
-**DE** · Schiebe den Werfer auf die graue Achse. Halte ihn mit den Laschen nach außen fest, bis beide Gabeln gesichert sind.
+**DE** · Schiebe den Werfer mit einer Lasche auf jeder Seite auf die graue Achse. Er kann abrutschen, bis Schritt 53 beide Gabeln sichert.
 
 ![SPIK3R · 040](steps/spik3r-040.png)
 
@@ -652,7 +652,7 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **EN** · From the side, slide the red fork over the ear of the launcher. Fit the arm on the lower blue pin.
 
-**NB** · Skyv den røde gaffelen inn fra siden over tappen på utskyteren. Sett armen på den nederste blå pinnen.
+**NB** · Skyv den røde gaffelen inn fra siden over øret på utskyteren. Sett armen på den nederste blå tappen.
 
 **RU** · Заведите красную вилку сбоку на выступ пускового механизма. Наденьте рычаг на нижний синий штифт.
 
@@ -722,7 +722,7 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **EN** · From the side, slide the red fork over the ear of the launcher. Fit the arm on the lower blue pin.
 
-**NB** · Skyv den røde gaffelen inn fra siden over tappen på utskyteren. Sett armen på den nederste blå pinnen.
+**NB** · Skyv den røde gaffelen inn fra siden over øret på utskyteren. Sett armen på den nederste blå tappen.
 
 **RU** · Заведите красную вилку сбоку на выступ пускового механизма. Наденьте рычаг на нижний синий штифт.
 
@@ -810,7 +810,7 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **EN** · Press the hole at the wide end of the panel onto the pin.
 
-**NB** · Trykk hullet i den brede enden av panelet på pinnen.
+**NB** · Trykk hullet i den brede enden av panelet på tappen.
 
 **RU** · Наденьте панель на штифт отверстием на широком конце.
 
@@ -824,7 +824,7 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **EN** · Press the hole at the wide end of the panel onto the pin.
 
-**NB** · Trykk hullet i den brede enden av panelet på pinnen.
+**NB** · Trykk hullet i den brede enden av panelet på tappen.
 
 **RU** · Наденьте панель на штифт отверстием на широком конце.
 
@@ -1042,7 +1042,7 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **EN** · Push the axle end of the blue pin into the motor. Leave the round end outside.
 
-**NB** · Trykk akselenden av den blå pinnen inn i motoren. La den runde enden stikke ut.
+**NB** · Trykk akselenden av den blå tappen inn i motoren. La den runde enden stikke ut.
 
 **RU** · Вставьте синий штифт концом с осью в мотор. Круглый конец оставьте снаружи.
 
@@ -1056,7 +1056,7 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **EN** · Count from the motor socket end of the beam. Fit hole 2 over the blue pin and hole 10 over the axle.
 
-**NB** · Tell fra enden av bjelken ved motorkontakten. Sett hull 2 på den blå pinnen og hull 10 på akslingen.
+**NB** · Tell fra enden av bjelken ved motorkontakten. Sett hull 2 på den blå tappen og hull 10 på akslingen.
 
 **RU** · Считайте от конца балки со стороны разъёма мотора. Наденьте второе отверстие на синий штифт, а десятое на ось.
 
@@ -1072,9 +1072,9 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **NB** · Trykk den grå klossen inn i hull 1 og 3 regnet fra kontakten, ett på hver side av den blå tappen.
 
-**RU** · Вставьте серый блок в отверстия 1 и 3, считая от разъёма. Синий штифт остаётся между ними.
+**RU** · Вставьте серый блок в отверстия 1 и 3, считая от разъёма, по обе стороны от синего штифта.
 
-**DE** · Drücke den grauen Block in die Löcher 1 und 3, von der Buchse aus gezählt. Der blaue Stift liegt dazwischen.
+**DE** · Drücke den grauen Block in die Löcher 1 und 3 ab der Buchse, eines auf jeder Seite des blauen Stifts.
 
 ![SPIK3R · 074](steps/spik3r-074.png)
 
@@ -1524,7 +1524,7 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **EN** · Push the axle end of the blue pin into the motor. Leave the round end outside.
 
-**NB** · Trykk akselenden av den blå pinnen inn i motoren. La den runde enden stikke ut.
+**NB** · Trykk akselenden av den blå tappen inn i motoren. La den runde enden stikke ut.
 
 **RU** · Вставьте синий штифт концом с осью в мотор. Круглый конец оставьте снаружи.
 
@@ -1538,7 +1538,7 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **EN** · Count from the motor socket end of the beam. Fit hole 2 over the blue pin and hole 10 over the axle.
 
-**NB** · Tell fra enden av bjelken ved motorkontakten. Sett hull 2 på den blå pinnen og hull 10 på akslingen.
+**NB** · Tell fra enden av bjelken ved motorkontakten. Sett hull 2 på den blå tappen og hull 10 på akslingen.
 
 **RU** · Считайте от конца балки со стороны разъёма мотора. Наденьте второе отверстие на синий штифт, а десятое на ось.
 
@@ -1554,9 +1554,9 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **NB** · Trykk den grå klossen inn i hull 1 og 3 regnet fra kontakten, ett på hver side av den blå tappen.
 
-**RU** · Вставьте серый блок в отверстия 1 и 3, считая от разъёма. Синий штифт остаётся между ними.
+**RU** · Вставьте серый блок в отверстия 1 и 3, считая от разъёма, по обе стороны от синего штифта.
 
-**DE** · Drücke den grauen Block in die Löcher 1 und 3, von der Buchse aus gezählt. Der blaue Stift liegt dazwischen.
+**DE** · Drücke den grauen Block in die Löcher 1 und 3 ab der Buchse, eines auf jeder Seite des blauen Stifts.
 
 ![SPIK3R · 107](steps/spik3r-107.png)
 
@@ -1858,13 +1858,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 40](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=40)
 
-**EN** · Slide the next round hole onto the axle. The blue pin fits beside the yellow bush.
+**EN** · Slide the next round hole onto the axle. The blue pin sits below the axle, beside the yellow bush.
 
-**NB** · Skyv det neste runde hullet på akselen. Den blå tappen passer ved den gule bøssingen.
+**NB** · Skyv det neste runde hullet på akselen. Den blå tappen sitter under akselen, ved den gule bøssingen.
 
-**RU** · Наденьте на ось соседнее круглое отверстие. Синий штифт встанет рядом с жёлтой втулкой.
+**RU** · Наденьте на ось соседнее круглое отверстие. Синий штифт находится под осью, рядом с жёлтой втулкой.
 
-**DE** · Schiebe das nächste runde Loch auf die Achse. Der blaue Stift passt neben die gelbe Buchse.
+**DE** · Schiebe das nächste runde Loch auf die Achse. Der blaue Stift sitzt unter der Achse neben der gelben Buchse.
 
 ![SPIK3R · 128](steps/spik3r-128.png)
 
@@ -1874,15 +1874,17 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 40](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=40) · 1 × `32278-0`
 
-**EN** · Slide the 15-hole beam onto both motors. Keep the cable above them.
+**EN** · Slide the 15-hole beam onto both motors. Keep the cable above them. The blue pin must sit below the beam.
 
-**NB** · Skyv bjelken med 15 hull på begge motorene. Hold kabelen over dem.
+**NB** · Skyv bjelken med 15 hull på begge motorene. Hold kabelen over dem. Den blå tappen skal sitte under bjelken.
 
-**RU** · Наденьте балку на 15 отверстий на оба мотора. Оставьте кабель над ними.
+**RU** · Наденьте балку на 15 отверстий на оба мотора. Оставьте кабель над ними. Синий штифт должен быть под балкой.
 
-**DE** · Schiebe den Balken mit 15 Löchern auf beide Motoren. Halte das Kabel darüber.
+**DE** · Schiebe den Balken mit 15 Löchern auf beide Motoren. Halte das Kabel darüber. Der blaue Stift muss unter dem Balken sitzen.
 
 ![SPIK3R · 129](steps/spik3r-129.png)
+
+![SPIK3R · 129a](steps/spik3r-129a.png)
 
 ### 130 / 398
 
@@ -1890,11 +1892,11 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **EN** · Push the L beam onto the two black pins only. Point the short arm up and leave the axle below free.
 
-**NB** · Trykk L-bjelken på de to svarte pinnene. Vend den korte armen opp og la akslingen nedenfor være fri.
+**NB** · Trykk L-bjelken på de to svarte tappene. Vend den korte armen opp og la akslingen nedenfor være fri.
 
 **RU** · Наденьте уголок только на два чёрных штифта коротким плечом вверх. Оставьте ось под ним свободной.
 
-**DE** · Drücke den Winkel nur auf die beiden schwarzen Stifte. Der kurze Arm zeigt nach oben. Lass die Achse darunter frei.
+**DE** · Drücke den Winkel nur auf die beiden schwarzen Stifte. Der kurze Arm zeigt nach oben, die Achse darunter bleibt frei.
 
 ![SPIK3R · 130](steps/spik3r-130.png)
 
@@ -1904,11 +1906,11 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **EN** · Push the L beam onto the two black pins only. Point the short arm up and leave the axle below free.
 
-**NB** · Trykk L-bjelken på de to svarte pinnene. Vend den korte armen opp og la akslingen nedenfor være fri.
+**NB** · Trykk L-bjelken på de to svarte tappene. Vend den korte armen opp og la akslingen nedenfor være fri.
 
 **RU** · Наденьте уголок только на два чёрных штифта коротким плечом вверх. Оставьте ось под ним свободной.
 
-**DE** · Drücke den Winkel nur auf die beiden schwarzen Stifte. Der kurze Arm zeigt nach oben. Lass die Achse darunter frei.
+**DE** · Drücke den Winkel nur auf die beiden schwarzen Stifte. Der kurze Arm zeigt nach oben, die Achse darunter bleibt frei.
 
 ![SPIK3R · 131](steps/spik3r-131.png)
 
@@ -2784,7 +2786,7 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **EN** · Hold one red bush against each side of the pivot. The rear bush goes between the leg and the black link.
 
-**NB** · Hold en rød hylse på hver side av leddet. Den bakre hylsen skal mellom beinet og den svarte koblingen.
+**NB** · Hold en rød bøssing på hver side av leddet. Den bakre bøssingen skal mellom beinet og den svarte koblingen.
 
 **RU** · Приложите по красной втулке с каждой стороны шарнира. Задняя втулка должна оказаться между ногой и чёрной тягой.
 
@@ -2800,7 +2802,7 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **EN** · Feed the 7L axle from the rear through the black link, a bush, both leg beams and the other bush. Leave one hole sticking out at the front.
 
-**NB** · Før 7L-akslingen inn bakfra gjennom den svarte koblingen, en hylse, begge beinbjelkene og den andre hylsen. La ett hull stikke ut foran.
+**NB** · Før 7L-akslingen inn bakfra gjennom den svarte koblingen, en bøssing, begge beinbjelkene og den andre bøssingen. La ett hull stikke ut foran.
 
 **RU** · Проденьте ось 7L сзади через чёрную тягу, втулку, обе балки ноги и вторую втулку. Оставьте спереди одно деление оси.
 
@@ -3020,7 +3022,7 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **EN** · Hold one red bush against each side of the pivot. The rear bush goes between the leg and the black link.
 
-**NB** · Hold en rød hylse på hver side av leddet. Den bakre hylsen skal mellom beinet og den svarte koblingen.
+**NB** · Hold en rød bøssing på hver side av leddet. Den bakre bøssingen skal mellom beinet og den svarte koblingen.
 
 **RU** · Приложите по красной втулке с каждой стороны шарнира. Задняя втулка должна оказаться между ногой и чёрной тягой.
 
@@ -3036,7 +3038,7 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **EN** · Feed the 7L axle from the rear through the black link, a bush, both leg beams and the other bush. Leave one hole sticking out at the front.
 
-**NB** · Før 7L-akslingen inn bakfra gjennom den svarte koblingen, en hylse, begge beinbjelkene og den andre hylsen. La ett hull stikke ut foran.
+**NB** · Før 7L-akslingen inn bakfra gjennom den svarte koblingen, en bøssing, begge beinbjelkene og den andre bøssingen. La ett hull stikke ut foran.
 
 **RU** · Проденьте ось 7L сзади через чёрную тягу, втулку, обе балки ноги и вторую втулку. Оставьте спереди одно деление оси.
 
@@ -3206,7 +3208,7 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **EN** · Push two black pins into the last two holes of the long arm, farthest from the bend.
 
-**NB** · Trykk to svarte pinner inn i de to ytterste hullene på den lange armen, lengst fra vinkelen.
+**NB** · Trykk to svarte tapper inn i de to ytterste hullene på den lange armen, lengst fra vinkelen.
 
 **RU** · Вставьте два чёрных штифта в два крайних отверстия длинного плеча, дальше всего от угла.
 
@@ -3264,7 +3266,7 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **EN** · Push two black pins into the last two holes of the long arm, farthest from the bend.
 
-**NB** · Trykk to svarte pinner inn i de to ytterste hullene på den lange armen, lengst fra vinkelen.
+**NB** · Trykk to svarte tapper inn i de to ytterste hullene på den lange armen, lengst fra vinkelen.
 
 **RU** · Вставьте два чёрных штифта в два крайних отверстия длинного плеча, дальше всего от угла.
 
@@ -3322,7 +3324,7 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **EN** · Count from the long end. Push the short end of the blue pin into hole 4. Leave two holes of axle sticking out on the pin side.
 
-**NB** · Tell fra den lange enden. Skyv den korte enden av den blå pinnen inn i hull 4. La to hull av akslingen stikke ut på samme side som pinnen.
+**NB** · Tell fra den lange enden. Skyv den korte enden av den blå tappen inn i hull 4. La to hull av akslingen stikke ut på samme side som tappen.
 
 **RU** · Считайте от конца длинного плеча. Вставьте короткий конец синего штифта в четвёртое отверстие. Оставьте со стороны штифта два деления оси.
 
@@ -3468,7 +3470,7 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **EN** · Count from the long end. Push the short end of the blue pin into hole 4. Leave two holes of axle sticking out on the pin side.
 
-**NB** · Tell fra den lange enden. Skyv den korte enden av den blå pinnen inn i hull 4. La to hull av akslingen stikke ut på samme side som pinnen.
+**NB** · Tell fra den lange enden. Skyv den korte enden av den blå tappen inn i hull 4. La to hull av akslingen stikke ut på samme side som tappen.
 
 **RU** · Считайте от конца длинного плеча. Вставьте короткий конец синего штифта в четвёртое отверстие. Оставьте со стороны штифта два деления оси.
 
@@ -3614,7 +3616,7 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **EN** · Count from the long end. Push the short end of the blue pin into hole 4. Leave two holes of axle sticking out on the pin side.
 
-**NB** · Tell fra den lange enden. Skyv den korte enden av den blå pinnen inn i hull 4. La to hull av akslingen stikke ut på samme side som pinnen.
+**NB** · Tell fra den lange enden. Skyv den korte enden av den blå tappen inn i hull 4. La to hull av akslingen stikke ut på samme side som tappen.
 
 **RU** · Считайте от конца длинного плеча. Вставьте короткий конец синего штифта в четвёртое отверстие. Оставьте со стороны штифта два деления оси.
 
@@ -3760,7 +3762,7 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **EN** · Count from the long end. Push the short end of the blue pin into hole 4. Leave two holes of axle sticking out on the pin side.
 
-**NB** · Tell fra den lange enden. Skyv den korte enden av den blå pinnen inn i hull 4. La to hull av akslingen stikke ut på samme side som pinnen.
+**NB** · Tell fra den lange enden. Skyv den korte enden av den blå tappen inn i hull 4. La to hull av akslingen stikke ut på samme side som tappen.
 
 **RU** · Считайте от конца длинного плеча. Вставьте короткий конец синего штифта в четвёртое отверстие. Оставьте со стороны штифта два деления оси.
 
@@ -4990,17 +4992,19 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 74](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=74) · 1 × `6575-0`
 
-**EN** · Press the second cam against the bush. Match the shape of the first cam.
+**EN** · Turn the second cam half a turn. Its narrow end points the other way. Press it against the bush.
 
-**NB** · Trykk den andre kammen mot bøssingen. Følg formen på den første kammen.
+**NB** · Vri den andre kammen en halv omdreining. Den smale enden peker motsatt vei. Trykk den mot bøssingen.
 
-**RU** · Прижмите второй кулачок к втулке. Совместите его контур с первым.
+**RU** · Поверните второй кулачок на пол-оборота. Его узкий конец смотрит в другую сторону. Прижмите кулачок к втулке.
 
-**DE** · Drücke die zweite Nocke an die Buchse. Richte sie wie die erste aus.
+**DE** · Drehe die zweite Nocke um eine halbe Umdrehung. Ihr schmales Ende zeigt in die andere Richtung. Drücke sie an die Buchse.
 
 ![SPIK3R · 341](steps/spik3r-341.png)
 
 ![SPIK3R · 341a](steps/spik3r-341a.png)
+
+![SPIK3R · 341b](steps/spik3r-341b.png)
 
 ### 342 / 398
 
@@ -5060,7 +5064,7 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **RU** · Выключите EV3 и убедитесь, что пусковой механизм пуст. Осторожно поверните кулачок до касания красных концов клешней. Поверните кулачок обратно, чтобы раскрыть клешни. Голубая область показывает путь клешней.
 
-**DE** · Schalte den EV3 aus und leere den Werfer. Drehe die Nocke vorsichtig, bis sich die roten Spitzen berühren. Halte dort an. Drehe zurück, um die Scheren zu öffnen. Die blaue Fläche zeigt ihren Weg.
+**DE** · Drehe bei ausgeschaltetem EV3 und leerem Werfer die Nocke vorsichtig, bis sich die roten Spitzen berühren. Halte dort an. Drehe zurück, um die Scheren zu öffnen. Die blaue Fläche zeigt ihren Weg.
 
 ![SPIK3R · 345](steps/spik3r-345.png)
 
@@ -5732,7 +5736,7 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **EN** · Slide the red block on until its outer face is flush with the axle tip. Leave a one-hole gap to the bush.
 
-**NB** · Skyv den røde klossen på til utsiden flukter med akselenden. La det være ett hull mellom klossen og hylsen.
+**NB** · Skyv den røde klossen på til utsiden flukter med akselenden. La det være ett hull mellom klossen og bøssingen.
 
 **RU** · Наденьте красный блок заподлицо с концом оси. Оставьте между блоком и втулкой зазор в одно деление.
 
@@ -5806,7 +5810,7 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **EN** · Slide the red block on until its outer face is flush with the axle tip. Leave a one-hole gap to the bush.
 
-**NB** · Skyv den røde klossen på til utsiden flukter med akselenden. La det være ett hull mellom klossen og hylsen.
+**NB** · Skyv den røde klossen på til utsiden flukter med akselenden. La det være ett hull mellom klossen og bøssingen.
 
 **RU** · Наденьте красный блок заподлицо с концом оси. Оставьте между блоком и втулкой зазор в одно деление.
 

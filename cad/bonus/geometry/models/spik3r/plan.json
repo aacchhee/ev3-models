@@ -2014,16 +2014,16 @@
    ],
    "text": [
     [
-     "Slide the launcher over the grey axle. Hold it with one ear on each side until both forks are locked."
+     "Slide the launcher over the grey axle with one ear on each side. It can slip off until step 53 locks both forks."
     ],
     [
-     "Skyv utskyteren inn på den grå akslingen. Hold den med én tapp på hver side til begge gaflene er låst."
+     "Skyv utskyteren inn på den grå akslingen med ett øre på hver side. Den kan gli av til trinn 53 låser begge gaflene."
     ],
     [
-     "Наденьте пусковой механизм на серую ось выступами в стороны. Придерживайте его до закрепления обеих вилок."
+     "Наденьте пусковой механизм на серую ось выступами в стороны. Он может соскользнуть, пока шаг 53 не закрепит обе вилки."
     ],
     [
-     "Schiebe den Werfer auf die graue Achse. Halte ihn mit den Laschen nach außen fest, bis beide Gabeln gesichert sind."
+     "Schiebe den Werfer mit einer Lasche auf jeder Seite auf die graue Achse. Er kann abrutschen, bis Schritt 53 beide Gabeln sichert."
     ]
    ],
    "only": [
@@ -2277,7 +2277,7 @@
      "From the side, slide the red fork over the ear of the launcher. Fit the arm on the lower blue pin."
     ],
     [
-     "Skyv den røde gaffelen inn fra siden over tappen på utskyteren. Sett armen på den nederste blå pinnen."
+     "Skyv den røde gaffelen inn fra siden over øret på utskyteren. Sett armen på den nederste blå tappen."
     ],
     [
      "Заведите красную вилку сбоку на выступ пускового механизма. Наденьте рычаг на нижний синий штифт."
@@ -2539,7 +2539,7 @@
      "From the side, slide the red fork over the ear of the launcher. Fit the arm on the lower blue pin."
     ],
     [
-     "Skyv den røde gaffelen inn fra siden over tappen på utskyteren. Sett armen på den nederste blå pinnen."
+     "Skyv den røde gaffelen inn fra siden over øret på utskyteren. Sett armen på den nederste blå tappen."
     ],
     [
      "Заведите красную вилку сбоку на выступ пускового механизма. Наденьте рычаг на нижний синий штифт."
@@ -3040,7 +3040,7 @@
      "Press the hole at the wide end of the panel onto the pin."
     ],
     [
-     "Trykk hullet i den brede enden av panelet på pinnen."
+     "Trykk hullet i den brede enden av panelet på tappen."
     ],
     [
      "Наденьте панель на штифт отверстием на широком конце."
@@ -3082,7 +3082,7 @@
      "Press the hole at the wide end of the panel onto the pin."
     ],
     [
-     "Trykk hullet i den brede enden av panelet på pinnen."
+     "Trykk hullet i den brede enden av panelet på tappen."
     ],
     [
      "Наденьте панель на штифт отверстием на широком конце."
@@ -3770,9 +3770,9 @@
       76
      ],
      [
-      -0.0,
-      -185.9901768,
-      -56.559807000000006
+      0.0,
+      -81.3229,
+      -24.7303
      ]
     ]
    ],
@@ -4012,7 +4012,7 @@
      "Push the axle end of the blue pin into the motor. Leave the round end outside."
     ],
     [
-     "Trykk akselenden av den blå pinnen inn i motoren. La den runde enden stikke ut."
+     "Trykk akselenden av den blå tappen inn i motoren. La den runde enden stikke ut."
     ],
     [
      "Вставьте синий штифт концом с осью в мотор. Круглый конец оставьте снаружи."
@@ -4051,7 +4051,7 @@
      "Count from the motor socket end of the beam. Fit hole 2 over the blue pin and hole 10 over the axle."
     ],
     [
-     "Tell fra enden av bjelken ved motorkontakten. Sett hull 2 på den blå pinnen og hull 10 på akslingen."
+     "Tell fra enden av bjelken ved motorkontakten. Sett hull 2 på den blå tappen og hull 10 på akslingen."
     ],
     [
      "Считайте от конца балки со стороны разъёма мотора. Наденьте второе отверстие на синий штифт, а десятое на ось."
@@ -4093,10 +4093,10 @@
      "Trykk den grå klossen inn i hull 1 og 3 regnet fra kontakten, ett på hver side av den blå tappen."
     ],
     [
-     "Вставьте серый блок в отверстия 1 и 3, считая от разъёма. Синий штифт остаётся между ними."
+     "Вставьте серый блок в отверстия 1 и 3, считая от разъёма, по обе стороны от синего штифта."
     ],
     [
-     "Drücke den grauen Block in die Löcher 1 und 3, von der Buchse aus gezählt. Der blaue Stift liegt dazwischen."
+     "Drücke den grauen Block in die Löcher 1 und 3 ab der Buchse, eines auf jeder Seite des blauen Stifts."
     ]
    ],
    "pull": [
@@ -5504,7 +5504,7 @@
      "Push the axle end of the blue pin into the motor. Leave the round end outside."
     ],
     [
-     "Trykk akselenden av den blå pinnen inn i motoren. La den runde enden stikke ut."
+     "Trykk akselenden av den blå tappen inn i motoren. La den runde enden stikke ut."
     ],
     [
      "Вставьте синий штифт концом с осью в мотор. Круглый конец оставьте снаружи."
@@ -5543,7 +5543,7 @@
      "Count from the motor socket end of the beam. Fit hole 2 over the blue pin and hole 10 over the axle."
     ],
     [
-     "Tell fra enden av bjelken ved motorkontakten. Sett hull 2 på den blå pinnen og hull 10 på akslingen."
+     "Tell fra enden av bjelken ved motorkontakten. Sett hull 2 på den blå tappen og hull 10 på akslingen."
     ],
     [
      "Считайте от конца балки со стороны разъёма мотора. Наденьте второе отверстие на синий штифт, а десятое на ось."
@@ -5585,10 +5585,10 @@
      "Trykk den grå klossen inn i hull 1 og 3 regnet fra kontakten, ett på hver side av den blå tappen."
     ],
     [
-     "Вставьте серый блок в отверстия 1 и 3, считая от разъёма. Синий штифт остаётся между ними."
+     "Вставьте серый блок в отверстия 1 и 3, считая от разъёма, по обе стороны от синего штифта."
     ],
     [
-     "Drücke den grauen Block in die Löcher 1 und 3, von der Buchse aus gezählt. Der blaue Stift liegt dazwischen."
+     "Drücke den grauen Block in die Löcher 1 und 3 ab der Buchse, eines auf jeder Seite des blauen Stifts."
     ]
    ],
    "pull": [
@@ -6512,16 +6512,16 @@
    ],
    "text": [
     [
-     "Slide the next round hole onto the axle. The blue pin fits beside the yellow bush."
+     "Slide the next round hole onto the axle. The blue pin sits below the axle, beside the yellow bush."
     ],
     [
-     "Skyv det neste runde hullet på akselen. Den blå tappen passer ved den gule bøssingen."
+     "Skyv det neste runde hullet på akselen. Den blå tappen sitter under akselen, ved den gule bøssingen."
     ],
     [
-     "Наденьте на ось соседнее круглое отверстие. Синий штифт встанет рядом с жёлтой втулкой."
+     "Наденьте на ось соседнее круглое отверстие. Синий штифт находится под осью, рядом с жёлтой втулкой."
     ],
     [
-     "Schiebe das nächste runde Loch auf die Achse. Der blaue Stift passt neben die gelbe Buchse."
+     "Schiebe das nächste runde Loch auf die Achse. Der blaue Stift sitzt unter der Achse neben der gelben Buchse."
     ]
    ],
    "join": [
@@ -6555,7 +6555,8 @@
      -1.0,
      0.0
     ]
-   }
+   },
+   "closeup": 90
   },
   {
    "id": "close-side",
@@ -6570,16 +6571,16 @@
    ],
    "text": [
     [
-     "Slide the 15-hole beam onto both motors. Keep the cable above them."
+     "Slide the 15-hole beam onto both motors. Keep the cable above them. The blue pin must sit below the beam."
     ],
     [
-     "Skyv bjelken med 15 hull på begge motorene. Hold kabelen over dem."
+     "Skyv bjelken med 15 hull på begge motorene. Hold kabelen over dem. Den blå tappen skal sitte under bjelken."
     ],
     [
-     "Наденьте балку на 15 отверстий на оба мотора. Оставьте кабель над ними."
+     "Наденьте балку на 15 отверстий на оба мотора. Оставьте кабель над ними. Синий штифт должен быть под балкой."
     ],
     [
-     "Schiebe den Balken mit 15 Löchern auf beide Motoren. Halte das Kabel darüber."
+     "Schiebe den Balken mit 15 Löchern auf beide Motoren. Halte das Kabel darüber. Der blaue Stift muss unter dem Balken sitzen."
     ]
    ],
    "pull": [
@@ -6612,13 +6613,13 @@
      "Push the L beam onto the two black pins only. Point the short arm up and leave the axle below free."
     ],
     [
-     "Trykk L-bjelken på de to svarte pinnene. Vend den korte armen opp og la akslingen nedenfor være fri."
+     "Trykk L-bjelken på de to svarte tappene. Vend den korte armen opp og la akslingen nedenfor være fri."
     ],
     [
      "Наденьте уголок только на два чёрных штифта коротким плечом вверх. Оставьте ось под ним свободной."
     ],
     [
-     "Drücke den Winkel nur auf die beiden schwarzen Stifte. Der kurze Arm zeigt nach oben. Lass die Achse darunter frei."
+     "Drücke den Winkel nur auf die beiden schwarzen Stifte. Der kurze Arm zeigt nach oben, die Achse darunter bleibt frei."
     ]
    ],
    "pull": [
@@ -6651,13 +6652,13 @@
      "Push the L beam onto the two black pins only. Point the short arm up and leave the axle below free."
     ],
     [
-     "Trykk L-bjelken på de to svarte pinnene. Vend den korte armen opp og la akslingen nedenfor være fri."
+     "Trykk L-bjelken på de to svarte tappene. Vend den korte armen opp og la akslingen nedenfor være fri."
     ],
     [
      "Наденьте уголок только на два чёрных штифта коротким плечом вверх. Оставьте ось под ним свободной."
     ],
     [
-     "Drücke den Winkel nur auf die beiden schwarzen Stifte. Der kurze Arm zeigt nach oben. Lass die Achse darunter frei."
+     "Drücke den Winkel nur auf die beiden schwarzen Stifte. Der kurze Arm zeigt nach oben, die Achse darunter bleibt frei."
     ]
    ],
    "pull": [
@@ -9319,7 +9320,7 @@
      "Hold one red bush against each side of the pivot. The rear bush goes between the leg and the black link."
     ],
     [
-     "Hold en rød hylse på hver side av leddet. Den bakre hylsen skal mellom beinet og den svarte koblingen."
+     "Hold en rød bøssing på hver side av leddet. Den bakre bøssingen skal mellom beinet og den svarte koblingen."
     ],
     [
      "Приложите по красной втулке с каждой стороны шарнира. Задняя втулка должна оказаться между ногой и чёрной тягой."
@@ -9385,7 +9386,7 @@
      "Leave one hole sticking out at the front."
     ],
     [
-     "Før 7L-akslingen inn bakfra gjennom den svarte koblingen, en hylse, begge beinbjelkene og den andre hylsen.",
+     "Før 7L-akslingen inn bakfra gjennom den svarte koblingen, en bøssing, begge beinbjelkene og den andre bøssingen.",
      "La ett hull stikke ut foran."
     ],
     [
@@ -10133,7 +10134,7 @@
      "Hold one red bush against each side of the pivot. The rear bush goes between the leg and the black link."
     ],
     [
-     "Hold en rød hylse på hver side av leddet. Den bakre hylsen skal mellom beinet og den svarte koblingen."
+     "Hold en rød bøssing på hver side av leddet. Den bakre bøssingen skal mellom beinet og den svarte koblingen."
     ],
     [
      "Приложите по красной втулке с каждой стороны шарнира. Задняя втулка должна оказаться между ногой и чёрной тягой."
@@ -10199,7 +10200,7 @@
      "Leave one hole sticking out at the front."
     ],
     [
-     "Før 7L-akslingen inn bakfra gjennom den svarte koblingen, en hylse, begge beinbjelkene og den andre hylsen.",
+     "Før 7L-akslingen inn bakfra gjennom den svarte koblingen, en bøssing, begge beinbjelkene og den andre bøssingen.",
      "La ett hull stikke ut foran."
     ],
     [
@@ -10756,7 +10757,7 @@
      "Push two black pins into the last two holes of the long arm, farthest from the bend."
     ],
     [
-     "Trykk to svarte pinner inn i de to ytterste hullene på den lange armen, lengst fra vinkelen."
+     "Trykk to svarte tapper inn i de to ytterste hullene på den lange armen, lengst fra vinkelen."
     ],
     [
      "Вставьте два чёрных штифта в два крайних отверстия длинного плеча, дальше всего от угла."
@@ -10927,7 +10928,7 @@
      "Push two black pins into the last two holes of the long arm, farthest from the bend."
     ],
     [
-     "Trykk to svarte pinner inn i de to ytterste hullene på den lange armen, lengst fra vinkelen."
+     "Trykk to svarte tapper inn i de to ytterste hullene på den lange armen, lengst fra vinkelen."
     ],
     [
      "Вставьте два чёрных штифта в два крайних отверстия длинного плеча, дальше всего от угла."
@@ -11099,8 +11100,8 @@
      "Leave two holes of axle sticking out on the pin side."
     ],
     [
-     "Tell fra den lange enden. Skyv den korte enden av den blå pinnen inn i hull 4.",
-     "La to hull av akslingen stikke ut på samme side som pinnen."
+     "Tell fra den lange enden. Skyv den korte enden av den blå tappen inn i hull 4.",
+     "La to hull av akslingen stikke ut på samme side som tappen."
     ],
     [
      "Считайте от конца длинного плеча. Вставьте короткий конец синего штифта в четвёртое отверстие.",
@@ -11569,8 +11570,8 @@
      "Leave two holes of axle sticking out on the pin side."
     ],
     [
-     "Tell fra den lange enden. Skyv den korte enden av den blå pinnen inn i hull 4.",
-     "La to hull av akslingen stikke ut på samme side som pinnen."
+     "Tell fra den lange enden. Skyv den korte enden av den blå tappen inn i hull 4.",
+     "La to hull av akslingen stikke ut på samme side som tappen."
     ],
     [
      "Считайте от конца длинного плеча. Вставьте короткий конец синего штифта в четвёртое отверстие.",
@@ -12038,8 +12039,8 @@
      "Leave two holes of axle sticking out on the pin side."
     ],
     [
-     "Tell fra den lange enden. Skyv den korte enden av den blå pinnen inn i hull 4.",
-     "La to hull av akslingen stikke ut på samme side som pinnen."
+     "Tell fra den lange enden. Skyv den korte enden av den blå tappen inn i hull 4.",
+     "La to hull av akslingen stikke ut på samme side som tappen."
     ],
     [
      "Считайте от конца длинного плеча. Вставьте короткий конец синего штифта в четвёртое отверстие.",
@@ -12507,8 +12508,8 @@
      "Leave two holes of axle sticking out on the pin side."
     ],
     [
-     "Tell fra den lange enden. Skyv den korte enden av den blå pinnen inn i hull 4.",
-     "La to hull av akslingen stikke ut på samme side som pinnen."
+     "Tell fra den lange enden. Skyv den korte enden av den blå tappen inn i hull 4.",
+     "La to hull av akslingen stikke ut på samme side som tappen."
     ],
     [
      "Считайте от конца длинного плеча. Вставьте короткий конец синего штифта в четвёртое отверстие.",
@@ -16507,16 +16508,16 @@
    ],
    "text": [
     [
-     "Press the second cam against the bush. Match the shape of the first cam."
+     "Turn the second cam half a turn. Its narrow end points the other way. Press it against the bush."
     ],
     [
-     "Trykk den andre kammen mot bøssingen. Følg formen på den første kammen."
+     "Vri den andre kammen en halv omdreining. Den smale enden peker motsatt vei. Trykk den mot bøssingen."
     ],
     [
-     "Прижмите второй кулачок к втулке. Совместите его контур с первым."
+     "Поверните второй кулачок на пол-оборота. Его узкий конец смотрит в другую сторону. Прижмите кулачок к втулке."
     ],
     [
-     "Drücke die zweite Nocke an die Buchse. Richte sie wie die erste aus."
+     "Drehe die zweite Nocke um eine halbe Umdrehung. Ihr schmales Ende zeigt in die andere Richtung. Drücke sie an die Buchse."
     ]
    ],
    "only": [
@@ -16776,7 +16777,7 @@
      "Поверните кулачок обратно, чтобы раскрыть клешни. Голубая область показывает путь клешней."
     ],
     [
-     "Schalte den EV3 aus und leere den Werfer. Drehe die Nocke vorsichtig, bis sich die roten Spitzen berühren. Halte dort an.",
+     "Drehe bei ausgeschaltetem EV3 und leerem Werfer die Nocke vorsichtig, bis sich die roten Spitzen berühren. Halte dort an.",
      "Drehe zurück, um die Scheren zu öffnen. Die blaue Fläche zeigt ihren Weg."
     ]
    ]
@@ -20669,7 +20670,7 @@
      "Slide the red block on until its outer face is flush with the axle tip. Leave a one-hole gap to the bush."
     ],
     [
-     "Skyv den røde klossen på til utsiden flukter med akselenden. La det være ett hull mellom klossen og hylsen."
+     "Skyv den røde klossen på til utsiden flukter med akselenden. La det være ett hull mellom klossen og bøssingen."
     ],
     [
      "Наденьте красный блок заподлицо с концом оси. Оставьте между блоком и втулкой зазор в одно деление."
@@ -21255,7 +21256,7 @@
      "Slide the red block on until its outer face is flush with the axle tip. Leave a one-hole gap to the bush."
     ],
     [
-     "Skyv den røde klossen på til utsiden flukter med akselenden. La det være ett hull mellom klossen og hylsen."
+     "Skyv den røde klossen på til utsiden flukter med akselenden. La det være ett hull mellom klossen og bøssingen."
     ],
     [
      "Наденьте красный блок заподлицо с концом оси. Оставьте между блоком и втулкой зазор в одно деление."
@@ -22450,6 +22451,12 @@
     "Замена батареек",
     "Batterien wechseln"
    ]
+  ],
+  "credit": [
+   "LEGO · Redrawn by Brick Studio. Adapted from the LDraw model by Philippe Hurbain (Philo), CC BY 2.0. The front of the EV3 sits one hole higher for the charging plug. A 35 cm lead runs to port A. Parts from LDraw.org, CC BY 2.0 and 4.0.",
+   "LEGO · Tegnet på nytt av Brick Studio. Bygger på LDraw-modellen av Philippe Hurbain (Philo), CC BY 2.0. Fronten av EV3 sitter ett hull høyere for å gi plass til ladepluggen. En kabel på 35 cm går til port A. Deler fra LDraw.org, CC BY 2.0 og 4.0.",
+   "LEGO · Новые рисунки Brick Studio. За основу взята модель LDraw Филиппа Юрбена (Philo), CC BY 2.0. Передний край EV3 поднят на одно отверстие, чтобы освободить место для зарядного штекера. К порту A идёт кабель 35 см. Детали LDraw.org, CC BY 2.0 и 4.0.",
+   "LEGO · Neu gezeichnet von Brick Studio. Grundlage ist das LDraw-Modell von Philippe Hurbain (Philo), CC BY 2.0. Die Vorderseite des EV3 sitzt für den Ladestecker ein Loch höher. Ein 35-cm-Kabel führt zu Anschluss A. Teile von LDraw.org, CC BY 2.0 und 4.0."
   ]
  },
  "loose": [
@@ -23153,6 +23160,51 @@
      -0.62,
      0.43
     ]
+   }
+  ],
+  "cam-last": [
+   {
+    "eye": [
+     0,
+     0,
+     1
+    ],
+    "seated": true
+   }
+  ],
+  "close-side": [
+   {
+    "eye": [
+     1,
+     0,
+     0
+    ],
+    "refs": [
+     80,
+     99,
+     117,
+     119,
+     124,
+     125,
+     144,
+     141,
+     142,
+     143
+    ],
+    "bright": [
+     117,
+     141,
+     142,
+     143
+    ],
+    "zoom": 14,
+    "wrong": {
+     "143": [
+      60,
+      -55.321,
+      10
+     ]
+    }
    }
   ]
  },

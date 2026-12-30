@@ -141,6 +141,30 @@ def claw_path(library, rows, dest, fields, source, page):
 
 
 
+def right_or_wrong(panels, dest, fields):
+    """Join two finished drawings. The left one has a tick, the right one a cross."""
+    from PIL import Image, ImageDraw, PngImagePlugin
+    right, wrong = (Image.open(p).convert("RGB") for p in panels)
+    w, h = right.size
+    if wrong.size != (w, h):
+        raise ValueError("Frame both drawings alike")
+    result = Image.new("RGB", (2*w + 48, h + 104), "white")
+    pen = ImageDraw.Draw(result)
+    for x, panel, ink in ((0, right, "#00894f"), (w + 34, wrong, "#c93324")):
+        result.paste(panel, (x + 7, 7))
+        pen.rectangle((x, 0, x + w + 13, h + 103), outline=ink, width=5)
+        middle = x + w//2 + 7
+        if panel is right:
+            pen.line([(middle - 32, h + 54), (middle - 10, h + 78), (middle + 32, h + 30)], fill=ink, width=14)
+        else:
+            for sign in (1, -1):
+                pen.line([(middle - sign*24, h + 30), (middle + sign*24, h + 78)], fill=ink, width=14)
+    info = PngImagePlugin.PngInfo()
+    for k, v in fields.items():
+        info.add_text(k, v)
+    result.save(dest, pnginfo=info)
+
+
 def run(args, work):
     plan, lines, frames = step_plan.load(HERE)
     rows = {i: row(line) for i, line in lines.items()}
@@ -209,7 +233,7 @@ def run(args, work):
         port: {**lead, "ways": [(steps[name], way) for name, way in lead["ways"]]}
         for port, lead in plan.get("leads", {}).items()})
     fields = dict(Copyright=COPY, License="LDraw parts only: "+bonus.LIBRARY)
-    jobs, labels = [], {}
+    jobs, labels, comparisons = [], {}, []
 
     def parts_at(shifts):
         return {i: translated(item, shifts[i]) if i in shifts else item for i,item in rows.items()}
@@ -238,6 +262,16 @@ def run(args, work):
         expected, seen = set(), set()
         views = [{"eye":s["eye"], "zoom":s.get("closeup", 0)}, *plan.get("views", {}).get(name, [])]
         for k, v in enumerate(views):
+            if "wrong" in v:  # The finished joint beside the same view with some parts in the wrong place.
+                order = sorted(v["refs"], key=v["bright"].__contains__)
+                panels = []
+                for label, places in (("right", {}), ("wrong", v["wrong"])):
+                    scene = [[*seated[i][:2], places.get(str(i), seated[i][2]), seated[i][3]] for i in order]
+                    panels.append(work/f"{label}-{n}.png")
+                    jobs.append([str(panels[-1]), v["eye"], scene, len(order)-len(v["bright"]), 700, s["page"],
+                                 [], v["zoom"], [], False, 0, []])
+                comparisons.append((panels, destination/media[k], {**fields, "Source": data["source"]+f"#page={s['page']}"}))
+                continue
             moves = v.get("moves", base_moves)
             bright = set(s["refs"] + s.get("join", []) + [i for a, _ in moves for i in a])
             bright.update({"seat-axles": [195, 212], "front-lock": [285, 288],
@@ -339,6 +373,8 @@ def run(args, work):
         raise RuntimeError(result.stderr)
     for problem in result.stderr.splitlines():
         report("arrow","area",problem)
+    for pair in comparisons:
+        right_or_wrong(*pair)
     best, plugareas = Counter(), Counter()
     for path, counts in json.loads((destination/"visible.json").read_text()).items():
         if path in labels:
