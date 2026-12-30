@@ -10,7 +10,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Compact Bot](robots/compact-bot) | Illustrated | [LDraw](cad/lessons/geometry/models/compact-bot/model.ldr) |
 | [COR3](robots/cor3) | Illustrated | [LDraw](cad/classroom/geometry/models/cor3/model.ldr) |
 | [CyberBot](robots/cyberbot) | Illustrated | [LDraw](cad/lessons/geometry/models/cyberbot/model.ldr) |
-| [DINOR3X](robots/dinor3x) | Original guide only | — |
+| [DINOR3X](robots/dinor3x) | Illustrated | [LDraw](cad/bonus/geometry/models/dinor3x/model.ldr) |
 | [Discovery](robots/discovery) | Illustrated | [LDraw](cad/lessons/geometry/models/discovery/assembly.ldr) |
 | [DomaBot](robots/domabot) | Original guide only | — |
 | [Driving Bas3](robots/driving-bas3) | Illustrated | — |
@@ -25,9 +25,10 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Enterprise](robots/enterprise) | Illustrated | [LDraw](cad/lessons/geometry/models/enterprise/assembly.ldr) |
 | [EV3 Candy Machine](robots/ev3ram-candy-machine) | Illustrated | [LDraw](cad/licensed/geometry/models/ev3ram-candy-machine/model.ldr) |
 | [EV3 Card Dispenser](robots/ev3ram-card-dispenser) | Illustrated | [LDraw](cad/licensed/geometry/models/ev3ram-card-dispenser/model.ldr) |
+| [EV3 Card Shuffler](robots/ev3ram-card-shuffler) | Illustrated | [LDraw](cad/licensed/geometry/models/ev3ram-card-shuffler/model.ldr) |
 | [EV3 Clock 2.0](robots/ev3ram-clock-2) | Illustrated | [LDraw](cad/licensed/geometry/models/ev3ram-clock-2/model.ldr) |
-| [EV3D4](robots/ev3d4) | Original guide only | — |
-| [EV3MEG](robots/ev3meg) | Original guide only | — |
+| [EV3D4](robots/ev3d4) | Illustrated | [LDraw](cad/bonus/geometry/models/ev3d4/model.ldr) |
+| [EV3MEG](robots/ev3meg) | Illustrated | [LDraw](cad/bonus/geometry/models/ev3meg/model.ldr) |
 | [EV3RSTORM](robots/ev3rstorm) | Original guide only | — |
 | [EXPLOR3R](robots/explor3r) | Original guide only | — |
 | [Flipper Sumo](robots/flipper-sumo) | Illustrated | [LDraw](cad/lessons/geometry/models/flipper-sumo/model.ldr) |
@@ -38,7 +39,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [HOMI3](robots/homi3) | Illustrated | — |
 | [I'm Possible Too](robots/im-possible-too) | Illustrated | [LDraw](cad/lessons/geometry/models/im-possible-too/model.ldr) |
 | [KRAZ3](robots/kraz3) | Illustrated | [LDraw](cad/bonus/geometry/models/kraz3/model.ldr) |
-| [MR B3AM](robots/mr-b3am) | Original guide only | — |
+| [MR. B3AM](robots/mr-b3am) | Illustrated | [LDraw](cad/bonus/geometry/models/mr-b3am/model.ldr) |
 | [NXT Camp Bot](robots/nxt-camp-bot) | Illustrated | [LDraw](cad/lessons/geometry/models/nxt-camp-bot/model.ldr) |
 | [NXT Driving Base](robots/nxt-driving-base) | Illustrated | [LDraw](cad/lessons/geometry/models/nxt-driving-base/model.ldr) |
 | [NXT Rov3r](robots/nxt-rov3r) | Illustrated | — |
@@ -57,14 +58,14 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Roost3r](robots/roost3r) | Illustrated | — |
 | [SamBot](robots/sambot) | Illustrated | [LDraw](cad/lessons/geometry/models/sambot/model.ldr) |
 | [Seesaw](robots/seesaw) | Illustrated | [LDraw](cad/lessons/geometry/models/seesaw/model.ldr) |
-| [SH3LL Game](robots/sh3ll-game) | Original guide only | — |
+| [SH3LL Game](robots/sh3ll-game) | Illustrated | [LDraw](cad/bonus/geometry/models/sh3ll-game/model.ldr) |
 | [Simple SuGo Bot](robots/simple-sugo) | Illustrated | — |
 | [Simple SuGO with standard parts](robots/simple-sugo-standard) | Illustrated | [LDraw](cad/variants/simple-sugo-standard/model.ldr) |
 | [SPIK3R](robots/spik3r) | Original guide only | — |
 | [TRACK3R](robots/track3r) | Illustrated | [LDraw](cad/lessons/geometry/models/track3r/model.ldr) |
 | [Triple Torque](robots/triple-torque) | Illustrated | [LDraw](cad/lessons/geometry/models/triple-torque/model.ldr) |
 | [Upright Rover, one core set](robots/upright-rover-core) | Illustrated | [LDraw](cad/variants/upright-rover-core/model.ldr) |
-| [WACK3M](robots/wack3m) | Original guide only | — |
+| [WACK3M](robots/wack3m) | Illustrated | [LDraw](cad/bonus/geometry/models/wack3m/model.ldr) |
 | [Wytch3](robots/wytch3) | Illustrated | [LDraw](cad/classroom/geometry/models/wytch3/model.ldr) |
 
 [Work in progress](https://github.com/aacchhee/ev3-models/tree/development/robots) · [More proprietary robots](https://aacchhee.github.io/brickstudio/editor/proprietary.html)

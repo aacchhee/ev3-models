@@ -119,7 +119,7 @@ calls `stop_all()` before reporting its result.
   `drive_straight` and `drive_turn` use the effective wheel diameter.
   A signed `gear_ratio` is motor revolutions per forward wheel revolution.
   The default is 1, with +3 for Triple Torque and -1 for Wytch3, BOBB3E,
-  KRAZ3, ROBODOZ3R, DroidBot Model C and Upright Rover, one core set, whose
+  DINOR3X, EV3D4, EV3MEG, KRAZ3, ROBODOZ3R, DroidBot Model C and Upright Rover, one core set, whose
   motors drive backwards on positive power. Frankenstein and Strange Bot additionally reverse the left shaft
   for body-relative commands.
   On tracks use an effective rolling diameter and measure turn slip.

@@ -3,7 +3,6 @@
 from examples.community import rover_lesson
 from models import Ev3rstorm, Explor3r, Gripp3r, R3ptar, Spik3r
 from robot import brick_lesson, command
-from robotsquare import Dinor3x, Ev3d4
 
 
 def tracks(robot):
@@ -37,7 +36,7 @@ claw = rover_lesson("track3r-claw", tracks, max_iterations=10)
 spinner = rover_lesson("track3r-spinner", tracks, max_iterations=10)
 hammer = rover_lesson("track3r-hammer", tracks, max_iterations=10)
 ball = rover_lesson("track3r-ball", tracks, max_iterations=10)
-droid = brick_lesson(tracks, robot=Ev3d4, max_iterations=10)
+droid = rover_lesson("ev3d4", tracks, max_iterations=10)
 
 
 @brick_lesson(robot=Explor3r, max_iterations=12)
@@ -145,23 +144,15 @@ def storm(robot):
     robot.led("off")
 
 
-@brick_lesson(robot=Dinor3x, max_iterations=10)
 def dinosaur(robot):
-    """Change gait speed by color. The beacon opens the jaw, release closes it."""
+    """Walk with the remote. Press the beacon button to open the jaw, press it again to close it."""
     ticks = 0
     speed = 20
     previous = 0
     while ticks < 10:
         ticks += 1
-        shade = robot.color(3)
         key = robot.remote(4)
-        if shade == 5:
-            speed = 30
-        elif shade == 3:
-            speed = 20
-        elif shade == 6:
-            speed = 10
-        robot.log(key, shade, speed)
+        robot.log(key, speed)
         if previous == 9 and key != 9:
             robot.close_jaw()
         if key == 9 and previous != 9:
@@ -172,7 +163,7 @@ def dinosaur(robot):
         elif key == 8:
             robot.drive(0.2, speed=-speed)
         elif key == 1 or key == 3:
-            turn = (0, 200, 0, -200)[key]
+            turn = (0, -200, 0, 200)[key]
             robot.drive(0.2, speed=speed, turn=turn)
         elif key == 4:
             robot.show("Check leg switch")
@@ -181,6 +172,11 @@ def dinosaur(robot):
         else:
             robot.wait(0.1)
         previous = key
+    if previous == 9:
+        robot.close_jaw()
+
+
+dinosaur = rover_lesson("dinor3x", dinosaur, max_iterations=10)
 
 
 @brick_lesson(robot=R3ptar, max_iterations=8)

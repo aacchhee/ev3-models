@@ -56,17 +56,25 @@ class Bobb3e(FrontFirst):
         rock(self, "A", 40)
 
 
-class Dinor3x(Robot):
+class Dinor3x(FrontFirst):
+    """The head is the front. B drives the left legs. Set the cranks half a turn apart first.
+
+    By calculation the feet on the floor then move toward the head at positive power.
+    Start with the jaw closed. Positive power on A lifts it by calculation.
+    """
+
     @command
     def open_jaw(self):
-        self.motor("A", degrees=45, speed=15)
+        self.motor("A", degrees=45, speed=-15)
 
     @command
     def close_jaw(self):
-        self.motor("A", degrees=45, speed=-15)
+        self.motor("A", degrees=45, speed=15)
 
 
-class Ev3d4(Robot):
+class Ev3d4(FrontFirst):
+    """The display and the sensors are the front. C drives the left wheel by calculation."""
+
     def __init__(self):
         super().__init__("CB")
 
@@ -87,8 +95,8 @@ class Ev3d4(Robot):
         rock(self, "A", 20)
 
 
-class Ev3meg(Robot):
-    """Downward reflected light on 3, forward IR on 4."""
+class Ev3meg(FrontFirst):
+    """The display and both sensors are the front. C drives the left wheel by calculation."""
 
     def __init__(self):
         super().__init__("CB")
@@ -159,14 +167,14 @@ BONUS_MODELS = {
     "rac3r": Model(31313, "RAC3R", Rac3r, "rac3r", _REMOTE),
     "robodoz3r": Model(31313, "ROBODOZ3R", Robodoz3r, "robodoz3r", {**_REMOTE, "1": "touch"}),
     "bobb3e": Model(31313, "BOBB3E", Bobb3e, "bobb3e", _REMOTE),
-    "dinor3x": Model(31313, "DINOR3X", Dinor3x, "dinosaur", _ALL),
+    "dinor3x": Model(31313, "DINOR3X", Dinor3x, "dinosaur", {**_REMOTE, "1": "touch"}),
     "ev3d4": Model(31313, "EV3D4", Ev3d4, "droid", _ALL, "A13"),
-    "ev3meg": Model(31313, "EV3MEG", Ev3meg, "ev3meg", {**BASE, "3": "color", "4": "infrared"}),
+    "ev3meg": Model(31313, "EV3MEG", Ev3meg, "ev3meg", {**_PAIR, "3": "color", "4": "infrared"}, "A"),
     "kraz3": Model(31313, "KRAZ3", Kraz3, "kraz3", _ALL),
     "mr-b3am": Model(31313, "MR. B3AM", MrB3am, "mr-b3am", {"A": "medium", "3": "color"}),
     "plott3r": Model(31313, "PLOTT3R", Plott3r, "plott3r", _PAIR),
     "wack3m": Model(31313, "WACK3M", Wack3m, "wack3m", {**_REMOTE, "1": "touch"}),
-    "sh3ll-game": Model(31313, "SH3LL Game", Sh3llGame, "sh3ll-game", _PAIR),
+    "sh3ll-game": Model(31313, "SH3LL Game", Sh3llGame, "sh3ll-game", {**_REMOTE, "1": "touch"}, "14"),
     "el3ctric-guitar": Model(31313, "EL3CTRIC GUITAR", El3ctricGuitar, "guitar",
                              {"D": "medium", "1": "touch", "4": "infrared"}, "D"),
 }
