@@ -2,13 +2,13 @@
 
 [EV3 Robots and More](https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-card-dispenser/) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) · [LDraw](../../ldraw/AUTHORS.md)
 
-© 2018 EV3 Robots and More · Redrawn by Brick Studio. We left the shaft hole open, raised the colour sensor, moved the 7-hole beam back and rerouted the cables. Parts from LDraw.org, CC BY 2.0 and 4.0. · CC BY-NC-SA 4.0
+© 2018 EV3 Robots and More · Redrawn by Brick Studio. We left the shaft hole open, raised the colour sensor, moved the 7-hole beam back and rerouted the cables. Parts from LDraw.org, CC BY 2.0 and 4.0. Classroom gate and ramp · Brick Studio.
 
-© 2018 EV3 Robots and More · Tegnet på nytt av Brick Studio. Vi lot akselhullet stå åpent, hevet fargesensoren, flyttet bjelken med 7 hull bakover og la kablene på nytt. Deler fra LDraw.org, CC BY 2.0 og 4.0. · CC BY-NC-SA 4.0
+© 2018 EV3 Robots and More · Tegnet på nytt av Brick Studio. Vi lot akselhullet stå åpent, hevet fargesensoren, flyttet bjelken med 7 hull bakover og la kablene på nytt. Deler fra LDraw.org, CC BY 2.0 og 4.0. Sperre og rampe til forsøket · Brick Studio.
 
-© 2018 EV3 Robots and More · Рисунки выполнены заново в Brick Studio. Мы оставили отверстие для оси свободным, подняли датчик цвета, сдвинули балку с 7 отверстиями назад и изменили прокладку кабелей. Детали LDraw.org, CC BY 2.0 и 4.0. · CC BY-NC-SA 4.0
+© 2018 EV3 Robots and More · Рисунки выполнены заново в Brick Studio. Мы оставили отверстие для оси свободным, подняли датчик цвета, сдвинули балку с 7 отверстиями назад и изменили прокладку кабелей. Детали LDraw.org, CC BY 2.0 и 4.0. Планка и спуск для опыта · Brick Studio.
 
-© 2018 EV3 Robots and More · Neu gezeichnet von Brick Studio. Wir ließen das Achsloch frei, setzten den Farbsensor höher, verschoben den Balken mit 7 Löchern nach hinten und verlegten die Kabel neu. Teile von LDraw.org, CC BY 2.0 und 4.0. · CC BY-NC-SA 4.0
+© 2018 EV3 Robots and More · Neu gezeichnet von Brick Studio. Wir ließen das Achsloch frei, setzten den Farbsensor höher, verschoben den Balken mit 7 Löchern nach hinten und verlegten die Kabel neu. Teile von LDraw.org, CC BY 2.0 und 4.0. Sperre und Rampe für den Versuch · Brick Studio.
 
 C turns the chute. D feeds the cards. Use 1 for colour and 2 for touch.
 
@@ -236,19 +236,19 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 
 **EN**
 
-1. Push the short end in first.
+1. Push down from above, short end first.
 
 **NB**
 
-1. Skyv den korte enden inn først.
+1. Trykk ned ovenfra med den korte enden først.
 
 **RU**
 
-1. Вставьте коротким концом вперёд.
+1. Вставьте сверху коротким концом вниз.
 
 **DE**
 
-1. Schiebe das kurze Ende zuerst hinein.
+1. Drücke von oben das kurze Ende zuerst hinein.
 
 ### 12 / 237
 
@@ -256,19 +256,19 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 
 **EN**
 
-1. Push the short end in first.
+1. Push down from above, short end first.
 
 **NB**
 
-1. Skyv den korte enden inn først.
+1. Trykk ned ovenfra med den korte enden først.
 
 **RU**
 
-1. Вставьте коротким концом вперёд.
+1. Вставьте сверху коротким концом вниз.
 
 **DE**
 
-1. Schiebe das kurze Ende zuerst hinein.
+1. Drücke von oben das kurze Ende zuerst hinein.
 
 ### 13 / 237
 
@@ -496,19 +496,19 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 
 **EN**
 
-1. Place the short beam on the pin.
+1. Fit the short beam. It can turn until step 31.
 
 **NB**
 
-1. Sett den korte bjelken på pinnen.
+1. Fest den korte bjelken. Den kan vri seg fram til steg 31.
 
 **RU**
 
-1. Установите короткую балку на штифт.
+1. Наденьте короткую балку. До шага 31 она может поворачиваться.
 
 **DE**
 
-1. Setze den kurzen Balken auf den Stift.
+1. Stecke den kurzen Balken auf. Bis Schritt 31 bleibt er drehbar.
 
 ### 25 / 237
 
@@ -886,25 +886,25 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 
 1. Start at the corner by the panels from step 38.
 2. Lower the blue pin into hole 3 of the black end beam.
-3. The panel can still turn.
+3. This panel stays adjustable.
 
 **NB**
 
 1. Start ved hjørnet nær panelene fra trinn 38.
 2. Senk den blå pinnen ned i hull 3 på den svarte endebjelken.
-3. Panelet kan fortsatt dreie.
+3. Dette panelet kan fortsatt justeres senere.
 
 **RU**
 
 1. Начните с угла у панелей из шага 38.
 2. Опустите синий штифт в отверстие 3 чёрной торцевой балки.
-3. Панель может поворачиваться.
+3. Эта панель останется подвижной.
 
 **DE**
 
 1. Beginne an der Ecke bei den Verkleidungen aus Schritt 38.
 2. Senke den blauen Stift in Loch 3 des schwarzen Querbalkens.
-3. Die Verkleidung bleibt drehbar.
+3. Dieses Paneel bleibt verstellbar.
 
 ### 44 / 237
 
@@ -2912,27 +2912,23 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 
 **EN**
 
-1. Hold the seven-hole beam between the sleeves.
-2. Count from the end nearest the sleeves. Line up hole 2 with the shaft hole.
-3. Hold the beam until the grey block sits over it in step 141.
+1. Count from the sleeve end.
+2. Align hole 2 with the shaft hole. Hold until 141.
 
 **NB**
 
-1. Hold sjuhullsbjelken mellom hylsene.
-2. Tell fra enden nærmest hylsene. Legg hull 2 rett over akselhullet.
-3. Hold bjelken til den grå klossen sitter over den i trinn 141.
+1. Tell fra enden med hylsene.
+2. Rett hull 2 mot akselhullet. Hold til 141.
 
 **RU**
 
-1. Держите балку с семью отверстиями между втулками.
-2. Считайте от конца у втулок. Совместите отверстие 2 с отверстием для оси.
-3. Удерживайте балку до установки над ней серого блока на шаге 141.
+1. Считайте от конца со втулками.
+2. Совместите второе отверстие с отверстием для оси. Держите до шага 141.
 
 **DE**
 
-1. Halte den Siebenlochbalken zwischen die Hülsen.
-2. Zähle vom Ende bei den Hülsen. Richte Loch 2 über dem Achsloch aus.
-3. Halte den Balken fest, bis der graue Block in Schritt 141 darüber sitzt.
+1. Zähle vom Ende mit den Hülsen.
+2. Richte Loch 2 am Achsloch aus. Halte bis 141 fest.
 
 ### 141 / 237
 
@@ -4884,27 +4880,27 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 
 **EN**
 
-1. Download deal.py from Model files at the bottom of this page. Open it in Brick Studio with Open code.
-2. Use FEED.md to fit the gate and ramp. Centre C and load from above.
-3. Start and press Centre. Hold 2 through the pause to skip.
+1. Model files below → FEED.md.
+2. Fit the gate and ramp first.
+3. Open deal.py in Brick Studio. See Projects.
 
 **NB**
 
-1. Last ned deal.py fra Modellfiler nederst på denne siden. Åpne filen i Brick Studio med Åpne kode.
-2. Følg FEED.md for sperren og rampen. Rett opp C og legg i ovenfra.
-3. Start og trykk på midtknappen. Hold 2 gjennom pausen for å stå over.
+1. Modellfiler nederst → FEED.md.
+2. Monter sperra og rampa først.
+3. Åpne deal.py i Brick Studio. Se Prosjekter.
 
 **RU**
 
-1. Скачайте deal.py: ссылка «Файлы модели» внизу этой страницы. Откройте файл в Brick Studio кнопкой «Открыть код».
-2. По FEED.md установите планку и спуск. Выровняйте C и загрузите сверху.
-3. Запустите и нажмите центр. Для пропуска удерживайте 2 всю паузу.
+1. Файлы модели внизу → FEED.md.
+2. Поставьте заслонку и горку.
+3. Откройте deal.py в Brick Studio. См. проекты.
 
 **DE**
 
-1. Lade deal.py herunter, unter Modelldateien am Ende dieser Seite. Öffne die Datei in Brick Studio mit Code öffnen.
-2. Montiere Sperre und Rampe nach FEED.md. Stelle C gerade und lade von oben.
-3. Starte und drücke die Mitteltaste. Halte 2 zum Aussetzen über die Pause.
+1. Modelldateien unten → FEED.md.
+2. Montiere zuerst Sperre und Rampe.
+3. Öffne deal.py in Brick Studio. Siehe Projekte.
 
 ## Change the batteries · Bytt batterier · Замена батареек · Batterien wechseln
 
@@ -4938,19 +4934,23 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 
 **EN**
 
-1. Open both catches and replace the six AA batteries.
+1. Open both catches.
+2. Match all six AA cells to the + and − signs inside.
 
 **NB**
 
-1. Åpne begge låsene og bytt de seks AA-batteriene.
+1. Åpne begge låsene.
+2. Følg + og − i holderen for alle seks AA-batteriene.
 
 **RU**
 
-1. Откройте обе защёлки и замените шесть батареек AA.
+1. Откройте обе защёлки.
+2. Вставьте шесть батареек AA по меткам + и − внутри.
 
 **DE**
 
-1. Öffne beide Rasten und wechsle die sechs AA-Batterien.
+1. Öffne beide Riegel.
+2. Setze alle sechs AA-Zellen nach den Zeichen + und − im Fach ein.
 
 ### 237 / 237
 

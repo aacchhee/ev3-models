@@ -37,8 +37,8 @@
 <text x="606" y="350">0.12 ± 0.01</text>
 <path d="M25 397H855" stroke="#b7c7d6"/>
 <text x="28" y="436" class="h">3</text>
-<rect x="72" y="544" width="266" height="32" fill="#aebcc8"/>
-<path d="M112 545V506H158V545M258 545V506H305V545" stroke="#93491f" stroke-width="4" fill="none"/>
+<rect x="72" y="573" width="266" height="15" fill="#aebcc8"/>
+<path d="M112 573V506H158V573M258 573V506H305V573" stroke="#93491f" stroke-width="4" fill="none"/>
 <rect x="92" y="501" width="280" height="5" class="foot"/>
 <circle cx="420" cy="587" r="86.4" class="rail"/>
 <circle cx="420" cy="587" r="40" fill="#9fb1c6"/>
@@ -51,8 +51,8 @@
 <path d="M427 481H502" class="go"/>
 <path d="M90 597H368" class="dim"/>
 <text x="192" y="624">70</text>
-<text x="91" y="669">≈ 10</text>
-<path d="M127 644L129 524" class="axis"/>
+<text x="76" y="662">≈ 18</text>
+<path d="M60 501V573" class="dim"/><path d="M45 501H92M45 573H98M60 574V655H70" class="axis"/>
 <text x="354" y="721">Ø 43.2</text>
 <text x="536" y="438" class="h">4</text>
 <rect x="693" y="456" width="25" height="89" class="foot"/>

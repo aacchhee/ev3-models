@@ -14,9 +14,15 @@
 
 Removable classroom addition. Use flat, dry, marked cards. Stop with Back on a jam, double or missed drop. Switch off, empty, square and reload before repeating.
 
-**2–4 · A · Single-card gate.** Work with the EV3 off. Have an adult cut smooth folder plastic and stiff card. Make a 12 × 70 mm smooth runner on folded spacers over the centre of the motor, ending 12 mm behind the axle. Align its top with the tyre tops using a straightedge. Keep both tyres free. Tape two stiff 40 × 12 mm strips outside the rail ends. Carry them forward to the axle line. Across their ends tape a rigid 100 × 15 mm vertical strip with a straight, smooth lower edge directly over the axle. Trim the ends clear of the EV3 and wires. Nothing attaches to the tyres.
+**2 · A · Single-card gate.** Work with the EV3 off. Have an adult cut smooth folder plastic and stiff card. Make a 12 × 70 mm smooth runner on folded spacers over the centre of the motor, ending 12 mm behind the axle.
 
-Set the slot to 0.42 ± 0.03 mm above **both** tyres. Use one card plus a 0.12 mm paper shim, then take the shim out. One card must slide when the wheels turn by hand, two together must stop. Check through one full revolution. The narrow runner supports the back, the tyres carry the front. If one side slips or the gate bends, stop and realign. Load the bottom card first, its leading short edge 1 mm beyond the gate. Rest the next edge against the gate. Line up the long edges with the rails to within 0.5 mm over 88 mm. No weight or hand pressure.
+**3a** Measure from each solid motor support to a straightedge across the tyres, about 18 mm. Subtract the runner and tape thickness. Fold the two spacers to the remaining height. Tape them 29–40 and 66–77 mm behind the axle.
+
+Align its top with the tyre tops using a straightedge. Keep both tyres free.
+
+**3b** Tape two stiff 40 × 12 mm strips outside the rail ends. Carry them forward to the axle line. Across their ends tape a rigid 100 × 15 mm vertical strip with a straight, smooth lower edge directly over the axle. Trim the ends clear of the EV3 and wires. Nothing attaches to the tyres. Raise the strip on the cam side 4 mm above its flush position to clear the projecting axle and bush.
+
+**4** Set the slot to 0.42 ± 0.03 mm above **both** tyres. Use one card plus a 0.12 mm paper shim, then take the shim out. One card must slide when the wheels turn by hand, two together must stop. Check through one full revolution. The narrow runner supports the back, the tyres carry the front. If one side slips or the gate bends, stop and realign. Load the bottom card first, its leading short edge 1 mm beyond the gate. Rest the next edge against the gate. Line up the long edges with the rails to within 0.5 mm over 88 mm. No weight or hand pressure.
 
 **6a–c · Off.** Leave the gate fitted. Hold the front short edge high, about 45°. Lower the rear edge onto the runner about 14 mm ahead of its back end. Slide it back under both panels (216 and 218) until it overhangs the runner by 8 mm. Lower the front flat about 2 mm before the slot. Slide card 1 just 1 mm through. Repeat with card 2 on top, stopping against the gate. Never press down on the panels.
 
@@ -34,9 +40,15 @@ Raise a firm landing board to 2 mm below the exit. Use its centred position as t
 
 Avtakbart tillegg. Bruk flate, tørre, merkede kort. Trykk på Tilbake ved stopp, doble eller manglende kort. Slå av, tøm, rett opp og legg i på nytt.
 
-**2–4 · A · Sperre for ett kort.** Slå av EV3. La en voksen klippe glatt mappeplast og kartong. Fest en glatt stripe på 12 × 70 mm på brettede støtter midt på motoren. La den slutte 12 mm bak akslingen. Bruk linjal og få toppen på høyde med begge dekkene. La dekkene gå fritt. Teip to stive strimler på 40 × 12 mm utenpå endene av skinnene. Før dem fram til akslingen. Teip en stiv, loddrett stripe på 100 × 15 mm på tvers. Den glatte, rette underkanten skal stå rett over akslingen. Klipp til endene så de går klar av EV3 og ledninger. Ikke teip på dekkene.
+**2 · A · Sperre for ett kort.** Slå av EV3. La en voksen klippe glatt mappeplast og kartong. Fest en glatt stripe på 12 × 70 mm på brettede støtter midt på motoren.
 
-Lag en åpning på 0,42 ± 0,03 mm over begge dekkene. Legg ett kort og 0,12 mm papir imellom, ta så ut papiret. Drei hjulene en hel runde for hånd. Ett kort skal passere, to sammen skal stoppe. Stripa bærer bakkanten, dekkene bærer forkanten. Rett opp hvis én side glipper eller sperren bøyer seg. Før det nederste kortet 1 mm forbi sperren med kortsiden først. Sett neste kort mot sperren. Rett langsidene langs skinnene med høyst 0,5 mm avvik på 88 mm. Ikke legg vekt på kortene eller trykk med hånden.
+**3a** Mål fra hvert fast støttepunkt på motoren til linjalen over dekkene, ca. 18 mm. Trekk fra tykkelsen på stripa og teipen. Brett to støtter til denne høyden. Teip dem 29–40 og 66–77 mm bak akslingen.
+
+La den slutte 12 mm bak akslingen. Bruk linjal og få toppen på høyde med begge dekkene.
+
+**3b** La dekkene gå fritt. Teip to stive strimler på 40 × 12 mm utenpå endene av skinnene. Før dem fram til akslingen. Teip en stiv, loddrett stripe på 100 × 15 mm på tvers. Den glatte, rette underkanten skal stå rett over akslingen. Klipp til endene så de går klar av EV3 og ledninger. Ikke teip på dekkene. Hev strimmelen på kamsiden 4 mm over kanten for å gå klar av akslingen og bøssingen.
+
+**4** Lag en åpning på 0,42 ± 0,03 mm over begge dekkene. Legg ett kort og 0,12 mm papir imellom, ta så ut papiret. Drei hjulene en hel runde for hånd. Ett kort skal passere, to sammen skal stoppe. Stripa bærer bakkanten, dekkene bærer forkanten. Rett opp hvis én side glipper eller sperren bøyer seg. Før det nederste kortet 1 mm forbi sperren med kortsiden først. Sett neste kort mot sperren. Rett langsidene langs skinnene med høyst 0,5 mm avvik på 88 mm. Ikke legg vekt på kortene eller trykk med hånden.
 
 **6a–c · Slå av.** La sperra stå. Hold fremre kortside oppe i ca. 45°. Sett bakkanten på stripa ca. 14 mm fra bakenden. Skyv den tilbake under begge panelene (216 og 218) til den stikker 8 mm utenfor stripa. Senk fronten flatt ca. 2 mm før spalten. Skyv kort 1 bare 1 mm gjennom. Gjenta med kort 2 oppå, men stopp mot sperra. Ikke trykk på panelene.
 
@@ -54,9 +66,15 @@ Hev et fast brett til 2 mm under utløpet. Merk midtlinjen med renna rett fram. 
 
 Съёмное дополнение. Возьмите плоские сухие меченые карты. При заедании, двойной или пропущенной подаче нажмите «Назад». Выключите питание, уберите карты, выровняйте и загрузите снова.
 
-**2–4 · A · Ограничитель на одну карту.** Выключите EV3. Попросите взрослого вырезать детали из гладкой пластиковой папки и картона. Посередине мотора на согнутых подкладках закрепите гладкую полоску 12 × 70 мм. Её конец должен быть за 12 мм до оси. Линейкой выставьте верх вровень с вершинами обеих шин. Не задевайте шины. Приклейте снаружи к концам направляющих две жёсткие полоски 40 × 12 мм. Продлите их до оси. Поперёк закрепите жёсткую вертикальную планку 100 × 15 мм гладкой ровной кромкой вниз прямо над осью. Подрежьте концы, чтобы не задеть EV3 и провода. Не приклеивайте ничего к шинам.
+**2 · A · Ограничитель на одну карту.** Выключите EV3. Попросите взрослого вырезать детали из гладкой пластиковой папки и картона. Посередине мотора на согнутых подкладках закрепите гладкую полоску 12 × 70 мм.
 
-Зазор над обеими шинами должен быть 0,42 ± 0,03 мм. Вставьте карту с листом бумаги толщиной 0,12 мм, затем уберите бумагу. Проверните колёса рукой на полный оборот. Одна карта должна проходить, две вместе должны задерживаться. Задний край лежит на полоске, передний на шинах. При пробуксовке с одной стороны или изгибе планки поправьте крепление. Нижнюю карту заведите короткой стороной на 1 мм за планку. Следующую уприте в планку. Выровняйте длинные стороны по направляющим с отклонением до 0,5 мм на 88 мм. Не придавливайте карты.
+**3a** Измерьте расстояние от каждой опоры на моторе до линейки на шинах, около 18 мм. Вычтите толщину полосы и ленты. Согните две подставки этой высоты. Приклейте их в 29–40 и 66–77 мм позади оси.
+
+Её конец должен быть за 12 мм до оси. Линейкой выставьте верх вровень с вершинами обеих шин.
+
+**3b** Не задевайте шины. Приклейте снаружи к концам направляющих две жёсткие полоски 40 × 12 мм. Продлите их до оси. Поперёк закрепите жёсткую вертикальную планку 100 × 15 мм гладкой ровной кромкой вниз прямо над осью. Подрежьте концы, чтобы не задеть EV3 и провода. Не приклеивайте ничего к шинам. Со стороны кулачков поднимите полоску на 4 мм над кромкой в обход оси и втулки.
+
+**4** Зазор над обеими шинами должен быть 0,42 ± 0,03 мм. Вставьте карту с листом бумаги толщиной 0,12 мм, затем уберите бумагу. Проверните колёса рукой на полный оборот. Одна карта должна проходить, две вместе должны задерживаться. Задний край лежит на полоске, передний на шинах. При пробуксовке с одной стороны или изгибе планки поправьте крепление. Нижнюю карту заведите короткой стороной на 1 мм за планку. Следующую уприте в планку. Выровняйте длинные стороны по направляющим с отклонением до 0,5 мм на 88 мм. Не придавливайте карты.
 
 **6a–c · Питание выключено.** Оставьте планку на месте. Поднимите передний край карты примерно на 45°. Поставьте задний край на полоску в 14 мм от её заднего конца. Сдвиньте под обе панели (216 и 218) до выступа за полоску на 8 мм. Опустите передний край в 2 мм перед щелью. Продвиньте карту 1 через щель на 1 мм. Повторите с картой 2 сверху, до упора в планку. Не давите на панели.
 
@@ -74,9 +92,15 @@ Hev et fast brett til 2 mm under utløpet. Merk midtlinjen med renna rett fram. 
 
 Abnehmbare Ergänzung. Nimm flache, trockene, markierte Karten. Drücke bei Stau, Doppelzug oder Ausfall Zurück. Schalte aus, entleere, richte neu aus und lade wieder.
 
-**2–4 · A · Kartensperre.** Schalte den EV3 aus. Lass eine erwachsene Person glatte Mappenfolie und Karton zuschneiden. Befestige mittig auf dem Motor eine glatte Bahn von 12 × 70 mm auf gefalteten Stützen. Sie endet 12 mm auf der Magazinseite der Achse. Richte die Oberseite mit einem Lineal auf Reifenhöhe aus. Beide Reifen müssen frei laufen. Klebe außen an die Schienenenden zwei steife Streifen von 40 × 12 mm bis zur Achse. Klebe quer einen steifen, senkrechten Streifen von 100 × 15 mm mit gerader, glatter Unterkante genau über die Achse. Kürze die Enden passend zu EV3 und Kabeln. Klebe nichts auf die Reifen.
+**2 · A · Kartensperre.** Schalte den EV3 aus. Lass eine erwachsene Person glatte Mappenfolie und Karton zuschneiden. Befestige mittig auf dem Motor eine glatte Bahn von 12 × 70 mm auf gefalteten Stützen.
 
-Stelle den Spalt über beiden Reifen auf 0,42 ± 0,03 mm ein. Lege eine Karte und 0,12 mm Papier unter, dann ziehe das Papier heraus. Drehe die Räder von Hand eine Umdrehung. Eine Karte muss durchpassen, zwei zusammen müssen hängen bleiben. Die Bahn stützt die Karten hinten, die Reifen tragen sie vorn. Bei einseitigem Schlupf oder einer verbogenen Sperre neu ausrichten. Schiebe die unterste Karte mit der kurzen Seite 1 mm unter der Sperre durch. Lege die nächste an die Sperre. Richte die Längsseiten an den Schienen aus, höchstens 0,5 mm Abweichung auf 88 mm. Keine Gewichte, kein Druck von Hand.
+**3a** Miss von beiden festen Auflagen am Motor zur geraden Kante auf den Reifen, etwa 18 mm. Ziehe die Dicke der Bahn und des Klebebands ab. Falte zwei Stützen dieser Höhe und klebe sie 29–40 und 66–77 mm hinter die Achse.
+
+Sie endet 12 mm auf der Magazinseite der Achse. Richte die Oberseite mit einem Lineal auf Reifenhöhe aus.
+
+**3b** Beide Reifen müssen frei laufen. Klebe außen an die Schienenenden zwei steife Streifen von 40 × 12 mm bis zur Achse. Klebe quer einen steifen, senkrechten Streifen von 100 × 15 mm mit gerader, glatter Unterkante genau über die Achse. Kürze die Enden passend zu EV3 und Kabeln. Klebe nichts auf die Reifen. Setze den Streifen auf der Nockenseite 4 mm höher als bündig, damit Achse und Buchse frei bleiben.
+
+**4** Stelle den Spalt über beiden Reifen auf 0,42 ± 0,03 mm ein. Lege eine Karte und 0,12 mm Papier unter, dann ziehe das Papier heraus. Drehe die Räder von Hand eine Umdrehung. Eine Karte muss durchpassen, zwei zusammen müssen hängen bleiben. Die Bahn stützt die Karten hinten, die Reifen tragen sie vorn. Bei einseitigem Schlupf oder einer verbogenen Sperre neu ausrichten. Schiebe die unterste Karte mit der kurzen Seite 1 mm unter der Sperre durch. Lege die nächste an die Sperre. Richte die Längsseiten an den Schienen aus, höchstens 0,5 mm Abweichung auf 88 mm. Keine Gewichte, kein Druck von Hand.
 
 **6a–c · Ausschalten.** Lass die Sperre montiert. Halte die vordere kurze Kante etwa 45° hoch. Setze die Hinterkante etwa 14 mm vor dem hinteren Ende des Streifens auf. Schiebe sie unter beide Verkleidungen (216 und 218), bis sie 8 mm über den Streifen hinausragt. Senke die Vorderkante etwa 2 mm vor dem Schlitz ab. Schiebe Karte 1 nur 1 mm durch. Wiederhole das mit Karte 2 darüber bis an die Sperre. Drücke nicht auf die Verkleidung.
 

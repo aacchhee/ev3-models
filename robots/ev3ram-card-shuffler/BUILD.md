@@ -2,13 +2,13 @@
 
 [EV3 Robots and More](https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-card-shuffler/) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) · [LDraw](../../ldraw/AUTHORS.md)
 
-© 2018 EV3 Robots and More · Brick Studio redrew and split the steps and added wiring, battery instructions and the program. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).
+© 2018 EV3 Robots and More · Brick Studio redrew and split the steps and added wiring, battery instructions and the program. LDraw.org (CC BY 2.0, 4.0). Classroom gate · Brick Studio.
 
-© 2018 EV3 Robots and More · Brick Studio tegnet trinnene på nytt, delte dem opp og la til kabling, batteribytte og program. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).
+© 2018 EV3 Robots and More · Brick Studio tegnet trinnene på nytt, delte dem opp og la til kabling, batteribytte og program. LDraw.org (CC BY 2.0, 4.0). Sperre til forsøket · Brick Studio.
 
-© 2018 EV3 Robots and More · В Brick Studio перерисовали и разделили шаги, добавили подключение кабелей, замену батареек и программу. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).
+© 2018 EV3 Robots and More · В Brick Studio перерисовали и разделили шаги, добавили подключение кабелей, замену батареек и программу. LDraw.org (CC BY 2.0, 4.0). Планка для опыта · Brick Studio.
 
-© 2018 EV3 Robots and More · Brick Studio zeichnete die Schritte neu, teilte sie auf und ergänzte Verkabelung, Batteriewechsel und Programm. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).
+© 2018 EV3 Robots and More · Brick Studio zeichnete die Schritte neu, teilte sie auf und ergänzte Verkabelung, Batteriewechsel und Programm. LDraw.org (CC BY 2.0, 4.0). Sperre für den Versuch · Brick Studio.
 
 Put the touch sensor nearest you. A is on your left, D on your right.
 
@@ -368,19 +368,19 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 
 **EN**
 
-1. 1 × Beam 2L
+1. Pivot the tab. Point the cross hole away from the motor.
 
 **NB**
 
-1. 1 × Bjelke 2L
+1. Drei den lille bjelken. Krysshullet skal vende bort fra motoren.
 
 **RU**
 
-1. 1 × Балка 2L
+1. Поверните короткую балку крестовым отверстием от мотора.
 
 **DE**
 
-1. 1 × Träger 2L
+1. Drehe den kurzen Balken mit dem Kreuzloch vom Motor weg.
 
 ### 19 / 228
 
@@ -668,19 +668,19 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 
 **EN**
 
-1. 1 × Beam 2L
+1. Pivot the tab. Point the cross hole along the rail, past its end.
 
 **NB**
 
-1. 1 × Bjelke 2L
+1. Drei den lille bjelken langs skinna med krysshullet utenfor enden.
 
 **RU**
 
-1. 1 × Балка 2L
+1. Поверните балку вдоль направляющей. Крестовое отверстие выступает за край.
 
 **DE**
 
-1. 1 × Träger 2L
+1. Drehe den Balken längs zur Schiene. Das Kreuzloch ragt über das Ende hinaus.
 
 ### 34 / 228
 
@@ -1592,19 +1592,23 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Check that both tyres turn freely.
+1. Push the half bush up to the rim.
+2. Check both tyres turn freely.
 
 **NB**
 
-1. Sjekk at begge dekkene går fritt.
+1. Skyv den halve bøssingen inn til felgen.
+2. Sjekk at begge dekkene går fritt.
 
 **RU**
 
-1. Проверьте, свободно ли вращаются обе шины.
+1. Сдвиньте полувтулку к ободу.
+2. Проверьте свободное вращение обеих шин.
 
 **DE**
 
-1. Prüfe, ob beide Reifen frei laufen.
+1. Schiebe die halbe Buchse bis an die Felge.
+2. Beide Reifen müssen frei laufen.
 
 ### 77 / 228
 
@@ -1976,19 +1980,19 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 
 **EN**
 
-1. 1 × Beam 2L
+1. Pivot the tab. Point the cross hole away from the motor.
 
 **NB**
 
-1. 1 × Bjelke 2L
+1. Drei den lille bjelken. Krysshullet skal vende bort fra motoren.
 
 **RU**
 
-1. 1 × Балка 2L
+1. Поверните короткую балку крестовым отверстием от мотора.
 
 **DE**
 
-1. 1 × Träger 2L
+1. Drehe den kurzen Balken mit dem Kreuzloch vom Motor weg.
 
 ### 96 / 228
 
@@ -2276,19 +2280,19 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 
 **EN**
 
-1. 1 × Beam 2L
+1. Pivot the tab. Point the cross hole along the rail, past its end.
 
 **NB**
 
-1. 1 × Bjelke 2L
+1. Drei den lille bjelken langs skinna med krysshullet utenfor enden.
 
 **RU**
 
-1. 1 × Балка 2L
+1. Поверните балку вдоль направляющей. Крестовое отверстие выступает за край.
 
 **DE**
 
-1. 1 × Träger 2L
+1. Drehe den Balken längs zur Schiene. Das Kreuzloch ragt über das Ende hinaus.
 
 ### 111 / 228
 
@@ -3188,19 +3192,23 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Check that both tyres turn freely.
+1. Push the half bush up to the rim.
+2. Check both tyres turn freely.
 
 **NB**
 
-1. Sjekk at begge dekkene går fritt.
+1. Skyv den halve bøssingen inn til felgen.
+2. Sjekk at begge dekkene går fritt.
 
 **RU**
 
-1. Проверьте, свободно ли вращаются обе шины.
+1. Сдвиньте полувтулку к ободу.
+2. Проверьте свободное вращение обеих шин.
 
 **DE**
 
-1. Prüfe, ob beide Reifen frei laufen.
+1. Schiebe die halbe Buchse bis an die Felge.
+2. Beide Reifen müssen frei laufen.
 
 ### 154 / 228
 
@@ -4100,19 +4108,23 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Keep the red collar on the side shown.
+1. Push in from the side opposite the touch sensor.
+2. Keep the red collar on that side.
 
 **NB**
 
-1. Hold den røde kragen på siden som er vist.
+1. Skyv inn fra siden motsatt trykksensoren.
+2. La den røde kragen være på den siden.
 
 **RU**
 
-1. Оставьте красный буртик штифта с показанной стороны.
+1. Вставьте со стороны, противоположной датчику касания.
+2. Красный буртик остаётся с этой стороны.
 
 **DE**
 
-1. Lass den roten Kragen des Stifts auf der gezeigten Seite.
+1. Drücke von der Seite gegenüber dem Berührungssensor ein.
+2. Der rote Bund bleibt auf dieser Seite.
 
 ### 198 / 228
 
@@ -4120,19 +4132,23 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Keep the red collar on the side shown.
+1. Push in from the side opposite the touch sensor.
+2. Keep the red collar on that side.
 
 **NB**
 
-1. Hold den røde kragen på siden som er vist.
+1. Skyv inn fra siden motsatt trykksensoren.
+2. La den røde kragen være på den siden.
 
 **RU**
 
-1. Оставьте красный буртик штифта с показанной стороны.
+1. Вставьте со стороны, противоположной датчику касания.
+2. Красный буртик остаётся с этой стороны.
 
 **DE**
 
-1. Lass den roten Kragen des Stifts auf der gezeigten Seite.
+1. Drücke von der Seite gegenüber dem Berührungssensor ein.
+2. Der rote Bund bleibt auf dieser Seite.
 
 ### 199 / 228
 
@@ -4140,19 +4156,23 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Keep the red collar on the side shown.
+1. Push in from the side opposite the touch sensor.
+2. Keep the red collar on that side.
 
 **NB**
 
-1. Hold den røde kragen på siden som er vist.
+1. Skyv inn fra siden motsatt trykksensoren.
+2. La den røde kragen være på den siden.
 
 **RU**
 
-1. Оставьте красный буртик штифта с показанной стороны.
+1. Вставьте со стороны, противоположной датчику касания.
+2. Красный буртик остаётся с этой стороны.
 
 **DE**
 
-1. Lass den roten Kragen des Stifts auf der gezeigten Seite.
+1. Drücke von der Seite gegenüber dem Berührungssensor ein.
+2. Der rote Bund bleibt auf dieser Seite.
 
 ### 200 / 228
 
@@ -4160,19 +4180,23 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Keep the red collar on the side shown.
+1. Push in from the side opposite the touch sensor.
+2. Keep the red collar on that side.
 
 **NB**
 
-1. Hold den røde kragen på siden som er vist.
+1. Skyv inn fra siden motsatt trykksensoren.
+2. La den røde kragen være på den siden.
 
 **RU**
 
-1. Оставьте красный буртик штифта с показанной стороны.
+1. Вставьте со стороны, противоположной датчику касания.
+2. Красный буртик остаётся с этой стороны.
 
 **DE**
 
-1. Lass den roten Kragen des Stifts auf der gezeigten Seite.
+1. Drücke von der Seite gegenüber dem Berührungssensor ein.
+2. Der rote Bund bleibt auf dieser Seite.
 
 ### 201 / 228
 
@@ -4582,25 +4606,25 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 
 1. 35 cm · Touch sensor → 4
 2. Tip the frame to reach the socket.
-3. Set it upright. Fit both gates as in FEED.md and try lesson.py in Projects.
+3. Set upright. Model files below → FEED.md. Fit both gates. Open code → lesson.py.
 
 **NB**
 
 1. 35 cm · Trykksensor → 4
 2. Vipp rammen for å nå kontakten.
-3. Sett den opp igjen. Fest begge sperrene som i FEED.md og prøv lesson.py i Prosjekter.
+3. Sett opp modellen. Modellfiler nederst → FEED.md. Monter begge sperrene. Åpne kode → lesson.py.
 
 **RU**
 
 1. 35 см · Датчик касания → 4
 2. Наклоните раму, чтобы добраться до разъёма.
-3. Поставьте раму прямо. По FEED.md закрепите обе планки и попробуйте lesson.py из проектов.
+3. Поставьте прямо. Файлы модели внизу → FEED.md. Поставьте обе заслонки. Открыть код → lesson.py.
 
 **DE**
 
 1. 35 cm · Berührungssensor → 4
 2. Kippe den Rahmen, damit du die Buchse erreichst.
-3. Stelle den Rahmen auf. Montiere beide Sperren nach FEED.md und teste lesson.py unter Projekte.
+3. Stelle das Modell auf. Modelldateien unten → FEED.md. Montiere beide Sperren. Code öffnen → lesson.py.
 
 ## Change the batteries · Bytt batterier · Замена батареек · Batterien wechseln
 
