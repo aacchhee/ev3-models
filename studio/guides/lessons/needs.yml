@@ -464,6 +464,20 @@ ev3ram-clock-2:
     - ["Fit the rechargeable battery first. Six AA cells also fit.", "Sett først i det oppladbare batteriet. Det er også plass til seks AA-batterier.", "Сначала установите аккумулятор. Подойдут и шесть батареек AA.", "Setze zuerst den Akku ein. Sechs AA-Batterien passen auch."]
     - ["Charge the battery in place. For six AA cells, follow Change the batteries.", "Lad batteriet i roboten. Følg Bytt batterier for seks AA-batterier.", "Заряжайте аккумулятор на месте. Для шести батареек AA откройте раздел «Замена батареек».", "Lade den Akku im Modell. Für sechs AA-Batterien folge dem Abschnitt Batterien wechseln."]
     - ["Hold the EV3 while you take off the large motor.", "Hold fast EV3 mens du tar av den store motoren.", "Придерживайте EV3, снимая большой мотор.", "Halte den EV3 fest, während du den großen Motor abnimmst."]
+ev3ram-rudolph:
+  base:
+    - ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
+  parts:
+    - ["1 extra tan 12-tooth bevel gear (6589)", "1 ekstra beige konisk tannhjul med 12 tenner (6589)", "1 дополнительная бежевая коническая шестерня с 12 зубьями (6589)", "1 zusätzliches beiges Kegelrad mit 12 Zähnen (6589)"]
+  materials:
+    - ["2 AAA cells for the remote", "2 AAA-batterier til fjernkontrollen", "2 батарейки AAA для пульта", "2 AAA-Batterien für die Fernsteuerung"]
+  cables:
+    - ["A, D · 35 cm, B · 50 cm, 1, 4 · 25 cm", "A, D · 35 cm, B · 50 cm, 1, 4 · 25 cm", "A, D · 35 cm, B · 50 cm, 1, 4 · 25 cm", "A, D · 35 cm, B · 50 cm, 1, 4 · 25 cm"]
+    - ["The coloured lines show black cables. Press each plug in until it clicks.", "De fargede linjene viser svarte kabler. Trykk inn hver plugg til den klikker.", "Цветные линии обозначают чёрные кабели. Вставляйте штекеры до щелчка.", "Die farbigen Linien zeigen schwarze Kabel. Drücke jeden Stecker ein, bis er einrastet."]
+  details:
+    - ["Fit the rechargeable battery first. Six AA cells also fit.", "Sett først i det oppladbare batteriet. Det er også plass til seks AA-batterier.", "Сначала установите аккумулятор. Подойдут и шесть батареек AA.", "Setze zuerst den Akku ein. Sechs AA-Batterien passen auch."]
+    - ["Charge the battery in place. For six AA cells, follow Change the batteries.", "Lad batteriet i roboten. Følg Bytt batterier for seks AA-batterier.", "Заряжайте аккумулятор на месте. Для шести батареек AA откройте раздел «Замена батареек».", "Lade den Akku im Modell. Für sechs AA-Zellen folge dem Abschnitt Batterien wechseln."]
+    - ["Support the EV3 while freeing both sides.", "Hold EV3 mens du løsner begge sider.", "Придерживайте EV3, пока освобождаете обе стороны.", "Halte den EV3 fest, wenn du beide Seiten löst."]
 flipper-sumo-core:
   base:
     - ["Core Set 45544", "Grunnsett 45544", "Базовый набор 45544", "Basis-Set 45544"]

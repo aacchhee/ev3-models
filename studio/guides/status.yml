@@ -89,3 +89,7 @@ ev3ram-card-shuffler:
   colour: red
   text: ["These drawings are new. We have yet to build from them.", "Disse tegningene er nye. Vi har ennå ikke bygd etter dem.", "Это новые рисунки. Мы ещё не собирали по ним модель.", "Diese Zeichnungen sind neu. Wir haben noch nicht danach gebaut."]
   models: [ev3ram-card-shuffler]
+ev3ram-rudolph:
+  colour: red
+  text: ["These drawings are new. We have yet to build from them.", "Disse tegningene er nye. Vi har ennå ikke bygd etter dem.", "Это новые рисунки. Мы ещё не собирали по ним модель.", "Diese Zeichnungen sind neu. Wir haben noch nicht danach gebaut."]
+  models: [ev3ram-rudolph]
