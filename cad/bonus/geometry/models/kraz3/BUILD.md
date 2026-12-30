@@ -2196,13 +2196,13 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 [PDF 118](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=118)
 
-**EN** · Pull the loop of green cable 4 back. Put the 9L beam through the loop, so that the cable hangs behind the beam. Press the beam onto the four black pins at the back of the large motors, with the sensor lens just above the floor.
+**EN** · Pull the loop of green cable 4 back and put the 9L beam through it, so that the cable hangs behind the beam. Press the beam onto the four black pins at the back of the large motors, with the sensor lens just above the floor. Let the free end of the sensor cable hang out over the beam.
 
-**NB** · Trekk løkken på den grønne kabel 4 bakover. Stikk 9L-bjelken gjennom løkken, så kabelen henger bak bjelken. Trykk bjelken på de fire svarte pinnene bak på de store motorene, med sensorlinsen like over gulvet.
+**NB** · Trekk løkken på den grønne kabel 4 bakover og stikk 9L-bjelken gjennom den, så kabelen henger bak bjelken. Trykk bjelken på de fire svarte pinnene bak på de store motorene, med sensorlinsen like over gulvet. La den ledige enden av sensorkabelen henge ut over bjelken.
 
-**RU** · Оттяните назад петлю зелёного кабеля 4. Проденьте балку 9L через петлю, чтобы кабель оказался позади балки. Наденьте балку на четыре чёрных штифта сзади на больших моторах, чтобы линза датчика была у самого пола.
+**RU** · Оттяните назад петлю зелёного кабеля 4 и проденьте в неё балку 9L, чтобы кабель оказался позади балки. Наденьте балку на четыре чёрных штифта сзади на больших моторах, чтобы линза датчика была у самого пола. Свободный конец кабеля датчика пусть свисает назад поверх балки.
 
-**DE** · Ziehe die Schlaufe des grünen Kabels 4 nach hinten. Schiebe den 9L-Träger durch die Schlaufe, sodass das Kabel hinter dem Träger hängt. Drücke den Träger auf die vier schwarzen Stifte hinten an den großen Motoren, die Linse des Sensors knapp über dem Boden.
+**DE** · Ziehe die Schlaufe des grünen Kabels 4 nach hinten und schiebe den 9L-Träger hindurch, sodass das Kabel hinter dem Träger hängt. Drücke den Träger auf die vier schwarzen Stifte hinten an den großen Motoren, die Linse des Sensors knapp über dem Boden. Lass das freie Ende des Sensorkabels über den Träger nach hinten hängen.
 
 ![KRAZ3 · 140](steps/kraz3-140.png)
 
@@ -2210,13 +2210,13 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 [PDF 119–120](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=119)
 
-**EN** · Tip the robot back and plug the colour sensor into port 3 from below. Loop the spare cable beside the right motor as you face the display, clear of cable 4. Keep the charger socket, tracks and floor clear.
+**EN** · Lead the free end of the sensor cable forward outside motor B, on your left as you face the display, and then under the EV3. Tip the robot back and plug the cable into port 3 from below. Keep the charging socket, the tracks and the floor clear.
 
-**NB** · Vipp roboten bakover og koble fargesensoren til port 3 nedenfra. Legg resten i en løkke ved høyre motor sett mot skjermen, unna kabel 4. Hold ladekontakten, beltene og gulvet frie.
+**NB** · Før den ledige enden av sensorkabelen fremover på utsiden av motor B, til venstre når du ser på skjermen, og så inn under EV3-en. Vipp roboten bakover og koble kabelen til port 3 nedenfra. Hold ladekontakten, beltene og gulvet frie.
 
-**RU** · Наклоните робота назад и подключите датчик цвета к порту 3 снизу. Уложите запас петлёй у правого мотора, если смотреть на экран, в стороне от кабеля 4. Не закрывайте гнездо зарядки и не касайтесь гусениц и пола.
+**RU** · Проведите свободный конец кабеля датчика вперёд снаружи мотора B (слева, если смотреть на экран), а затем под EV3. Наклоните робота назад и подключите кабель к порту 3 снизу. Не закрывайте гнездо зарядки и не касайтесь гусениц и пола.
 
-**DE** · Kippe den Roboter nach hinten und schließe den Farbsensor von unten an Anschluss 3 an. Lege die Schlaufe neben den vom Display aus rechten Motor, weg von Kabel 4. Halte Ladebuchse, Ketten und Boden frei.
+**DE** · Führe das freie Ende des Sensorkabels außen an Motor B vorbei nach vorn, mit Blick auf das Display links, und dann unter den EV3. Kippe den Roboter nach hinten und stecke das Kabel von unten in Anschluss 3. Halte Ladebuchse, Ketten und Boden frei.
 
 ![KRAZ3 · 141](steps/kraz3-141.png)
 

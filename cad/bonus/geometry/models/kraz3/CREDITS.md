@@ -10,7 +10,7 @@ The guide splits and reorders the booklet's boxes. It leaves out stickers, angle
 
 The remote and stand form a separate assembly. Each continuous belt appears as 36 short sections in the model. The original mounts fit both battery options. Charge below ports 1–4. The last section shows how to change AA cells by taking out the EV3 with both wings still attached.
 
-The two large motor cables loop clear of the head linkage. Run the touch cable outside the arm, a change from page 106. Page 118 does not give a length for port 3. Use the fourth 25 cm cable. Keep the spare length beside the motor on your right as you face the display, off the track and away from the charging socket.
+The two large motor cables loop clear of the head linkage. Run the touch cable outside the arm, a change from page 106. Page 118 does not give a length for port 3. Use the fourth 25 cm cable. As on page 119, lead it round the outside of motor B and under the EV3, clear of the track and the charging socket. The plug does not fit between the medium motor and a large motor once the sensor is in place.
 
 ## Regeneration
 

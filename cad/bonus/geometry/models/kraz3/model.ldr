@@ -1132,9 +1132,9 @@
 0 !BRICKSTUDIO ID 425
 1 0 0 -60 -80 0 0 1 1 0 0 0 1 0 40490.dat
 0 STEP
-0 // 140 | PDF 118-118 | Pull the loop of green cable 4 back. Put the 9L beam through the loop, so that the cable hangs behind the beam. Press the beam onto the four black pins at the back of the large motors, with the sensor lens just above the floor.
+0 // 140 | PDF 118-118 | Pull the loop of green cable 4 back and put the 9L beam through it, so that the cable hangs behind the beam. Press the beam onto the four black pins at the back of the large motors, with the sensor lens just above the floor. Let the free end of the sensor cable hang out over the beam.
 0 STEP
-0 // 141 | PDF 119-120 | Tip the robot back and plug the colour sensor into port 3 from below. Loop the spare cable beside the right motor as you face the display, clear of cable 4. Keep the charger socket, tracks and floor clear.
+0 // 141 | PDF 119-120 | Lead the free end of the sensor cable forward outside motor B, on your left as you face the display, and then under the EV3. Tip the robot back and plug the cable into port 3 from below. Keep the charging socket, the tracks and the floor clear.
 0 STEP
 0 // 142 | PDF 121-121 | Build the holder for the remote control apart from the robot. Press a grey double pin into the two rear holes on each side of the remote.
 0 !BRICKSTUDIO ID 426
