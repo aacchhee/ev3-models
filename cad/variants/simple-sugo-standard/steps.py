@@ -26,11 +26,19 @@ def pieces(ids):
     return [PARTS[key] for key in ids]
 
 
+def positioned(key, offsets):
+    name, colour, matrix = PARTS[key]
+    if key in offsets:
+        matrix = matrix.copy()
+        matrix[:3, 3] += offsets[key]
+    return name, colour, matrix
+
+
 def scene(frame):
     step = frame.step
     spread = step.get("spread", 0)
     def part(key):
-        name, colour, matrix = PARTS[key]
+        name, colour, matrix = positioned(key, frame.end_offsets)
         if spread:
             matrix = matrix.copy()
             matrix[0, 3] += np.sign(matrix[0, 3]) * spread
@@ -46,6 +54,9 @@ def scene(frame):
     if step.get("tags"):
         options["tags"] = step["tags"]
     if groups:
+        if frame.start_offsets:
+            # Axles advance after the loose piece drops into place.
+            options["seated"] = [positioned(key, frame.end_offsets) for key in frame.before]
         options.update(hand=step.get("arrows", []), halves=step.get("halves", False),
                        whole=step.get("whole", False), view=not step.get("alone", False))
         if "width" in step.get("detail", {}):
@@ -59,4 +70,5 @@ def scene(frame):
             width, height = step["detail"]["size"]
             options["reserved"] = {"size": [width, height], "at": [1500 - width - 24, 24]}
         options["fixed_count"] = len(step.get("fixed", []))
-    return pieces(frame.before), groups, step["eye"], options
+    old = [positioned(key, frame.start_offsets) for key in frame.before]
+    return old, groups, step["eye"], options

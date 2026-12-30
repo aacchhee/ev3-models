@@ -1,6 +1,6 @@
 """Read an editable LDraw assembly and resolve its JSON steps without rendering."""
 from collections import Counter
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 import json
 from math import isfinite
 from pathlib import Path
@@ -35,12 +35,14 @@ class Frame:
     before: list
     pull: list
     assembled: list
+    start_offsets: dict = field(default_factory=dict)
+    end_offsets: dict = field(default_factory=dict)
 
 
 STEP_KEYS = {
     "id", "refs", "text", "eye", "pull", "only", "join", "away", "draw", "fixed",
     "optional", "detail", "routes", "tags", "arrows", "alone", "sourceOrder",
-    "spread", "whole", "halves", "fixedRoutes",
+    "spread", "whole", "halves", "fixedRoutes", "offsets",
 }
 
 
@@ -185,7 +187,20 @@ def resolve(plan, parts):
             ids = [detail[k] for k in ("beam", "motor", "axle", "rim") if k in detail]
             require(set(ids + detail.get("pins", []) + detail.get("parts", [])) <= visible,
                     "detail refers to a part outside the drawing")
-        frames.append(Frame(step, before, pulls, assembled))
+        # Real positions after a partial insertion, independent of exploded views.
+        # Continue from the previous tips and seat them when the offsets stop.
+        start = frames[-1].end_offsets if frames else {}
+        require(start.keys() <= set(before), "finish partial insertions before changing assemblies")
+        end = {}
+        for ids, delta in step.get("offsets", []):
+            require(len(delta) == 3 and all(map(isfinite, delta)) and ids, "invalid insertion offset")
+            for key in ids:
+                require(type(key) is int and key in assembled and key not in end,
+                        "unknown or repeated partially inserted part")
+                end[key] = delta
+        frames.append(Frame(step, before, pulls, assembled, start, end))
+    if frames:
+        waiting.update(frames[-1].end_offsets)
     if loose or waiting or parts != used:
         raise ValueError(f"Unjoined parts {sorted(loose)}, parts left halfway {sorted(waiting)}, unused parts {sorted(parts - used)}")
     return frames
@@ -214,7 +229,7 @@ def choose(plan, parts, option):
         for field in ("only", "join", "away", "draw"):
             if field in step:
                 step[field] = [r for r in step[field] if r not in omitted]
-        for field in ("slide", "pull", "off"):
+        for field in ("slide", "pull", "off", "offsets"):
             for move in step.get(field, []):
                 move[0] = [r for r in move[0] if r not in omitted]
     # A cable can appear in several poses after its optional plugs are fitted.
@@ -289,7 +304,13 @@ def assembly_lines(frame, parts, credits):
     yield from credits
     for key in frame.assembled:
         yield f"0 !BRICKSTUDIO ID {key}"
-        yield parts[key]
+        line = parts[key]
+        if key in frame.end_offsets:
+            row = line.split()
+            for axis, delta in enumerate(frame.end_offsets[key], 2):
+                row[axis] = f"{float(row[axis]) + delta:.12g}"
+            line = " ".join(row)
+        yield line
 
 
 def main():
