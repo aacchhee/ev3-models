@@ -158,8 +158,9 @@ def travel(plan, pieces, model):
     gap = 10.
     # The empty check covers an initial 10° yaw and a dip at home. The
     # transfer adds a longer arc and dips at the destination too.
-    poses = [(yaw, 0) for yaw in range(0, -27, -1)]
-    poses.extend((yaw, dip) for yaw in (0, -26) for dip in range(1, 7))
+    # Include the B +34 set-down and adjacent endpoint poses for play.
+    poses = [(yaw, 0) for yaw in range(0, -29, -1)]
+    poses.extend((yaw, dip) for yaw in (0, -1, -24, -26, -28) for dip in range(1, 9))
     for yaw, dip in poses:
         swivel = assembly.rotation(yaw, "y", [0, 0, 0])
         lower = assembly.rotation(dip, "x", [0, -402, 176])

@@ -139,12 +139,13 @@ def install(plan, source, check):
 def main():
     parser = ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="check installed reader and refresh scratch export")
+    parser.add_argument("--captions", action="store_true", help="refresh reader text using checked installed plates")
     parser.add_argument("--source", type=Path, default=ROOT / "build/h25")
     parser.add_argument("--export-only", action="store_true", help="write just the routine-check export")
     args = parser.parse_args()
     plan, rows, _ = step_plan.load(HERE)
     if not args.export_only:
-        install(plan, args.source, args.check)
+        install(plan, args.source, args.check or args.captions)
         text = KITS.read_text(encoding="utf8")
         section = re.search(r"(?ms)^robot-arm:\n.*?(?=^[a-z0-9][^\n]*:\n|\Z)", text)
         if not section:
