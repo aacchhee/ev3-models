@@ -1914,10 +1914,10 @@
   },
   {
    "text": [
-    "Align the opposite cross holes with the axles.\nLower the gear onto the tyres.",
-    "Rett inn de motstående krysshullene med akslingene.\nSenk tannhjulet ned på dekkene.",
-    "Совмести два противоположных крестовых отверстия с осями.\nОпусти шестерню на шины.",
-    "Richte die gegenüberliegenden Kreuzlöcher auf die Achsen aus.\nSenke das Zahnrad auf die Reifen."
+    "Align the opposite cross holes with the axles.\nLower the gear until it touches the upper red block.",
+    "Rett inn de motstående krysshullene med akslingene.\nSenk tannhjulet til det hviler på den øverste røde klossen.",
+    "Совмести два противоположных крестовых отверстия с осями.\nОпусти шестерню до упора в верхний красный блок.",
+    "Richte die gegenüberliegenden Kreuzlöcher auf die Achsen aus.\nSenke das Zahnrad bis zum oberen roten Verbinder ab."
    ],
    "parts": "32498-71:1",
    "detail": 1,
