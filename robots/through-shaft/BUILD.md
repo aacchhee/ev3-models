@@ -943,23 +943,23 @@ Achte auf zwei Gegenkurven und eine kurze Rückfahrt. Halte bei Rattern, Verwind
 
 **EN**
 
-1. Lower the EV3 onto the four black pins, ports A–D to the front.
-2. For a new battery, unplug both cables and pull it straight up again.
+1. Fit the charged pack or six AA cells.
+2. Lower the EV3 onto the four black pins with ports A–D at the front.
 
 **NB**
 
-1. Senk EV3-klossen ned på de fire svarte pinnene med port A–D fremover.
-2. Når du skal bytte batteri, trekker du ut begge kablene og drar den rett opp igjen.
+1. Sett inn det oppladede batteriet eller seks AA-batterier.
+2. Senk EV3 ned på de fire svarte pinnene med portene A–D foran.
 
 **RU**
 
-1. Опустите блок EV3 на четыре чёрных штифта портами A–D вперёд.
-2. Чтобы сменить батарею, отсоедините оба кабеля и снимите блок прямо вверх.
+1. Вставьте заряженный аккумулятор или шесть батареек AA.
+2. Опустите EV3 на четыре чёрных штифта портами A–D вперёд.
 
 **DE**
 
-1. Senke den EV3-Stein mit den Anschlüssen A–D nach vorn auf die vier schwarzen Stifte.
-2. Zum Batteriewechsel ziehst du beide Kabel heraus und den Stein gerade nach oben ab.
+1. Setze den geladenen Akku oder sechs AA-Batterien ein.
+2. Drücke den EV3 mit den Anschlüssen A–D nach vorn auf die vier schwarzen Stifte.
 
 ### 30 / 32
 
@@ -1002,7 +1002,7 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 **EN**
 
 1. Plug a second 25 cm cable into the large motor.
-2. Take it up on the right, below USB, then into B.
+2. Take it up the right side, below the front socket marked PC, then into B.
 3. Check the plugs click and both wheels stay clear.
 
 The real cables are black. The colours show their routes.
@@ -1010,7 +1010,7 @@ The real cables are black. The colours show their routes.
 **NB**
 
 1. Sett den andre 25 cm-kabelen i den store motoren.
-2. Før den opp på høyre side under USB og inn i B.
+2. Før den opp på høyre side, under kontakten merket PC foran og inn i B.
 3. Sjekk at pluggene klikker og hjulene går klar.
 
 Kablene er svarte. Fargene viser hvor kablene skal gå.
@@ -1018,7 +1018,7 @@ Kablene er svarte. Fargene viser hvor kablene skal gå.
 **RU**
 
 1. Вставьте второй кабель 25 см в большой мотор.
-2. Проведите справа под USB и вставьте в B.
+2. Проведите его справа вверх под передним разъёмом PC и вставьте в B.
 3. Проверьте щелчок штекеров и зазор до колёс.
 
 Все кабели чёрные. Цвета показывают, как их проложить.
@@ -1026,7 +1026,7 @@ Kablene er svarte. Fargene viser hvor kablene skal gå.
 **DE**
 
 1. Stecke das zweite 25-cm-Kabel in den großen Motor.
-2. Führe es rechts unter USB nach oben zu B.
+2. Führe es rechts unter der vorderen Buchse mit der Aufschrift PC hoch und stecke es in B.
 3. Die Stecker müssen einrasten und die Räder frei bleiben.
 
 Die Kabel sind schwarz. Die Farben zeigen den Verlauf.

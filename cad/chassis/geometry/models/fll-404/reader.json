@@ -405,10 +405,10 @@
   },
   {
    "text": [
-    "Lower the EV3 onto the four black pins, ports A–D to the front.\nFor a new battery, unplug both cables and pull it straight up again.",
-    "Senk EV3-klossen ned på de fire svarte pinnene med port A–D fremover.\nNår du skal bytte batteri, trekker du ut begge kablene og drar den rett opp igjen.",
-    "Опустите блок EV3 на четыре чёрных штифта портами A–D вперёд.\nЧтобы сменить батарею, отсоедините оба кабеля и снимите блок прямо вверх.",
-    "Senke den EV3-Stein mit den Anschlüssen A–D nach vorn auf die vier schwarzen Stifte.\nZum Batteriewechsel ziehst du beide Kabel heraus und den Stein gerade nach oben ab."
+    "Fit the charged pack or six AA cells.\nLower the EV3 onto the four black pins with ports A–D at the front.",
+    "Sett inn det oppladede batteriet eller seks AA-batterier.\nSenk EV3 ned på de fire svarte pinnene med portene A–D foran.",
+    "Вставьте заряженный аккумулятор или шесть батареек AA.\nОпустите EV3 на четыре чёрных штифта портами A–D вперёд.",
+    "Setze den geladenen Akku oder sechs AA-Batterien ein.\nDrücke den EV3 mit den Anschlüssen A–D nach vorn auf die vier schwarzen Stifte."
    ],
    "parts": {
     "95646-15": 1
@@ -431,10 +431,10 @@
   },
   {
    "text": [
-    "Plug a second 25 cm cable into the large motor.\nTake it up on the right, below USB, then into B.\nCheck the plugs click and both wheels stay clear.",
-    "Sett den andre 25 cm-kabelen i den store motoren.\nFør den opp på høyre side under USB og inn i B.\nSjekk at pluggene klikker og hjulene går klar.",
-    "Вставьте второй кабель 25 см в большой мотор.\nПроведите справа под USB и вставьте в B.\nПроверьте щелчок штекеров и зазор до колёс.",
-    "Stecke das zweite 25-cm-Kabel in den großen Motor.\nFühre es rechts unter USB nach oben zu B.\nDie Stecker müssen einrasten und die Räder frei bleiben."
+    "Plug a second 25 cm cable into the large motor.\nTake it up the right side, below the front socket marked PC, then into B.\nCheck the plugs click and both wheels stay clear.",
+    "Sett den andre 25 cm-kabelen i den store motoren.\nFør den opp på høyre side, under kontakten merket PC foran og inn i B.\nSjekk at pluggene klikker og hjulene går klar.",
+    "Вставьте второй кабель 25 см в большой мотор.\nПроведите его справа вверх под передним разъёмом PC и вставьте в B.\nПроверьте щелчок штекеров и зазор до колёс.",
+    "Stecke das zweite 25-cm-Kabel in den großen Motor.\nFühre es rechts unter der vorderen Buchse mit der Aufschrift PC hoch und stecke es in B.\nDie Stecker müssen einrasten und die Räder frei bleiben."
    ],
    "parts": {},
    "pictures": [

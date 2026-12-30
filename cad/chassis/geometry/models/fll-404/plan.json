@@ -1420,6 +1420,8 @@
         47,
         48,
         49,
+        50,
+        51,
         77,
         78,
         79
@@ -2229,20 +2231,20 @@
       ],
       "text": [
         [
-          "Lower the EV3 onto the four black pins, ports A–D to the front.",
-          "For a new battery, unplug both cables and pull it straight up again."
+          "Fit the charged pack or six AA cells.",
+          "Lower the EV3 onto the four black pins with ports A–D at the front."
         ],
         [
-          "Senk EV3-klossen ned på de fire svarte pinnene med port A–D fremover.",
-          "Når du skal bytte batteri, trekker du ut begge kablene og drar den rett opp igjen."
+          "Sett inn det oppladede batteriet eller seks AA-batterier.",
+          "Senk EV3 ned på de fire svarte pinnene med portene A–D foran."
         ],
         [
-          "Опустите блок EV3 на четыре чёрных штифта портами A–D вперёд.",
-          "Чтобы сменить батарею, отсоедините оба кабеля и снимите блок прямо вверх."
+          "Вставьте заряженный аккумулятор или шесть батареек AA.",
+          "Опустите EV3 на четыре чёрных штифта портами A–D вперёд."
         ],
         [
-          "Senke den EV3-Stein mit den Anschlüssen A–D nach vorn auf die vier schwarzen Stifte.",
-          "Zum Batteriewechsel ziehst du beide Kabel heraus und den Stein gerade nach oben ab."
+          "Setze den geladenen Akku oder sechs AA-Batterien ein.",
+          "Drücke den EV3 mit den Anschlüssen A–D nach vorn auf die vier schwarzen Stifte."
         ]
       ],
       "pull": [
@@ -2295,29 +2297,29 @@
       "id": "cable-b",
       "refs": [],
       "eye": [
-        -0.8,
-        -0.5,
-        0.75
+        0.85,
+        -0.55,
+        1
       ],
       "text": [
         [
           "Plug a second 25 cm cable into the large motor.",
-          "Take it up on the right, below USB, then into B.",
+          "Take it up the right side, below the front socket marked PC, then into B.",
           "Check the plugs click and both wheels stay clear."
         ],
         [
           "Sett den andre 25 cm-kabelen i den store motoren.",
-          "Før den opp på høyre side under USB og inn i B.",
+          "Før den opp på høyre side, under kontakten merket PC foran og inn i B.",
           "Sjekk at pluggene klikker og hjulene går klar."
         ],
         [
           "Вставьте второй кабель 25 см в большой мотор.",
-          "Проведите справа под USB и вставьте в B.",
+          "Проведите его справа вверх под передним разъёмом PC и вставьте в B.",
           "Проверьте щелчок штекеров и зазор до колёс."
         ],
         [
           "Stecke das zweite 25-cm-Kabel in den großen Motor.",
-          "Führe es rechts unter USB nach oben zu B.",
+          "Führe es rechts unter der vorderen Buchse mit der Aufschrift PC hoch und stecke es in B.",
           "Die Stecker müssen einrasten und die Räder frei bleiben."
         ]
       ],
@@ -2504,6 +2506,32 @@
         "size": [
           765,
           350
+        ]
+      }
+    },
+    "wheels": {
+      "orientation": {
+        "parts": [
+          13,
+          14
+        ],
+        "flip": [
+          13
+        ],
+        "eye": [
+          1,
+          -0.25,
+          0.45
+        ],
+        "pivot": [
+          90,
+          0,
+          0
+        ],
+        "axis": "y",
+        "size": [
+          430,
+          430
         ]
       }
     }

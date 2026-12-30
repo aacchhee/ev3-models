@@ -54,3 +54,4 @@ def lesson(robot: ClassroomRobot):
         robot.write("Two bends", 2)
     else:
         robot.write("Check wheels", 2)
+    robot.wait(3)

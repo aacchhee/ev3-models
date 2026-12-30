@@ -35,7 +35,9 @@ class Car:
         self.readings, self.path = 0, 0
 
     def write(self, message, line):
+        assert not self.v
         self.message = message
+        self.display = 0
 
     def reset_degrees(self, port):
         assert not self.v
@@ -57,6 +59,7 @@ class Car:
 
     def wait(self, duration):
         if not self.v:
+            self.display += duration
             return
         self.elapsed += duration
         if self.fault == "jam" or (self.fault == "late" and self.readings > 25):
@@ -99,6 +102,7 @@ for settings in product((1.5, 1.95, 2.3, 2.7, 2.95), (81, 109, 133, 160),
                         (0, .25), (0, 1.5), (.65, 1), (-.4, 0, .4)):
     car = Car(*settings)
     sandbox["lesson"](car)
+    assert car.display >= 3
     assert car.reverse and not car.v and car.message == "Two bends"
     assert car.bends[0] > 0 > car.bends[1]
     for angle, dx in zip(car.bends, car.length):
@@ -108,6 +112,7 @@ for settings in product((1.5, 1.95, 2.3, 2.7, 2.95), (81, 109, 133, 160),
 for fault in ("jam", "late", "wrong", "leap", "stuck", "overshoot", "backwards"):
     car = Car(fault=fault)
     sandbox["lesson"](car)
+    assert car.display >= 3
     assert not car.v and not car.reverse and car.message == "Check wheels", fault
 print(len(image), "bytes,", len(paths), "floor cases and seven faults")
 print("mm", min(paths), max(paths), "degrees", min(angles), max(angles))
