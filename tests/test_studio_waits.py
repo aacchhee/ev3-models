@@ -55,8 +55,9 @@ class RoundTiming(TestCase):
         self.assertEqual(digest.hexdigest(), "43b897dfcd4880fda1b143c29d31dfec0a760b4f455c3dac0d903c7523bbeb4a")
         # key 4 in dinosaur can just display a prompt. A new key 9 in
         # the remaining three can just change the LED. These really can poll.
+        # Porter waits 200 ms on every repeat. Only the exit pass skips the wait.
         # The syntax check cannot infer Porter’s 52–68 degree lower and upper bounds.
-        self.assertEqual(warned, ["dinosaur", "droid", "porter", "tracker", "web"])
+        self.assertEqual(warned, ["dinosaur", "droid", "porter", "porter", "tracker", "web"])
 
     def test_recorded_commands_and_continue(self):
         @brick_lesson(robot=TimedRobot, max_iterations=500)
