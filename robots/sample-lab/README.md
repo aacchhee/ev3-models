@@ -12,6 +12,8 @@ Illustrated
 
 [Parts and cables](PARTS.md)
 
+[Python example, simulation and changing ports](PYTHON.md)
+
 Source · [Brick Studio](https://www.fllcasts.com/materials/748-laboratory-a-lego-mindstorms-ev3-experiment-robot)
 
 [Python profiles](profile.json) · `sample-lab`
