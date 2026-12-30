@@ -40,6 +40,29 @@ def extras(kind):
         items=[(*parts[k],True) for k in step['draw']]
         return v.trim(v.draw.straight(items,[.56,-.34,1],1520,1100))
 
+def shoulder_marks():
+    # Six white patches at each outside edge. Keep the flat central band clear.
+    mesh=[]
+    for sign in (-1,1):
+        for t in np.arange(6)*np.pi/3:
+            def point(a,x,r):
+                return [sign*(163.6+x),-r*np.cos(a),r*np.sin(a)]
+            section=[(24,70.6),(33,70.6),(35.6,68.4),(35.6,60.4)]
+            for u,w in zip(section,section[1:]):
+                for a in np.arange(-2,2)*.036+t:
+                    b=a+.036
+                    mesh.extend([[point(a,*u),point(b,*u),point(b,*w)],
+                                 [point(a,*u),point(b,*w),point(a,*w)]])
+    v.draw.TUBE['markers.dat']=(np.array(mesh),np.full(len(mesh),15))
+    return 'markers',15,np.eye(4),True
+
+
+def spacing():
+    # Near-side reference, looking squarely along the wheel axle.
+    near=[(*parts[k],True) for k in (17,18,33,34)]
+    return v.framed(v.trim(v.draw.straight(near+[shoulder_marks()],[1,.001,.001],740,740)))
+
+
 def raised(active,eye):
     # Two equal cheeks bonded to a base. The ball and tyres hang clear.
     mesh=[]
@@ -53,6 +76,7 @@ def raised(active,eye):
     v.draw.TUBE['stand.dat']=(np.array(mesh),np.full(len(mesh),16))
     cables=v.cables(plan,{'routes':['B','3','2'] if active else ['3','2']},parts)
     scene=[(*part,True) for part in list(parts.values())+cables]
+    scene.append(shoulder_marks())
     scene.append(('stand',14,np.eye(4),True))
     return v.trim(v.draw.straight(scene,eye,1520,1320))
 
@@ -75,9 +99,11 @@ for n,f in enumerate(frames,1):
         live=kind=='floor-test'
         image=raised(live,[-.96,-.28,-.64] if live else [1,-.29,.63])
         if not live:
-            image=v.stack(image,v.framed(raised(False,[.5,.55,-1])))
-        lead={**plan,'routes':{'B':{**plan['routes']['B'],'ends':[1]}}}
+            image=v.stack(image,v.beside(v.framed(raised(False,[.5,.55,-1])),spacing()))
+        lead={**plan,'routes':{'B':{**plan['routes']['B'],'ends':[0,1]}}}
         image=append_wiring(image,lead,parts,['B'],[],unplug=not live)
+    elif kind=='measure':
+        image=v.trim(v.draw.straight([(*p,True) for p in list(parts.values())+v.cables(plan,step,parts)]+[shoulder_marks()],[.4,-1,-.45],1540,1220))
     elif kind in ('lift','mechanism'):
         image=extras(kind)
     else:
@@ -114,7 +140,7 @@ for n,f in enumerate(frames,1):
         locator=v.trim(v.draw.straight(left,step["eye"],1250,820,marks=holes))
         image=v.stack(v.framed(locator),image)
     if kind=='remove':
-        plan2={**plan,'routes':{k:{**r,'ends':[1]} for k,r in plan['routes'].items()}}
+        plan2={**plan,'routes':{k:{**r,'ends':[0,1]} for k,r in plan['routes'].items()}}
         image=append_wiring(image,plan2,parts,['3','2','B'],[],unplug=True)
     if step["id"].startswith("lead-"):
         image=append_wiring(image,plan,parts,[step["routes"][-1]],None)

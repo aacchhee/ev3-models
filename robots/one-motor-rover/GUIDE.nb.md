@@ -1312,25 +1312,25 @@ Veiledning og tegninger av Andrey Chesnokov
 
 ![146](guide/146.webp)
 
-1. Slå av og trekk ut B.
-2. Sett opp støtten og merk dekkene med en voksen som i Prosjekter.
-3. Last ned switch.py fra Modellfiler. Velg Åpne kode i Brick Studio.
+1. Slå av. Trekk ut B i begge ender.
+2. Støtte og seks merker per dekk (Prosjekter).
+3. Hent switch.py fra Modellfiler nederst.
 
 ## 147 / 148
 
 ![147](guide/147.webp)
 
-1. Koble til B mens strømmen er av. La hjulene henge fritt.
-2. Sett stand = True i switch.py. Velg Kjør på robot.
-3. Trykk høyre. Film seks par, venstre så høyre. Hold midtknappen for stopp.
+1. Slå av. Koble B i begge ender på støtten.
+2. Sett stand = True. Kjør switch.py.
+3. Trykk høyre. Film seks par. Midten stopper.
 
 ## 148 / 148
 
 ![148](guide/148.webp)
 
-1. På flatt gulv skriver du de fire målene i switch.py. Sett stand = False.
-2. Velg Kjør på robot og trykk høyre.
-3. Se etter 12 par, 24 slag. Sikt mot 147 mm.
+1. På flatt gulv, legg inn alle fire målene.
+2. Sett stand = False. Kjør switch.py og trykk høyre.
+3. Film 12 par. Sikt mot 147 mm.
 
 [Meld fra om et problem](https://github.com/aacchhee/ev3-models/issues/new?title=One-motor-Rover)
 
@@ -1354,9 +1354,11 @@ Veiledning og tegninger av Andrey Chesnokov
 
 ## Prosjekter
 
-Slå av og koble fra B. Be en voksen feste to lister på 8 × 36 × 78 mm på en bred plate, 56 mm fra midtlinje til midtlinje. Legg de to nedre svarte bjelkene på listene mellom kule og aksel. Fest rammen. Hjul og kule skal henge fritt. Merk dekkene med teip.
+Slå av og koble fra B. Be en voksen feste to lister på 8 × 36 × 78 mm på en bred plate, 56 mm fra midtlinje til midtlinje. Legg de to nedre svarte bjelkene på listene mellom kule og aksel. Fest rammen. Hjul og kule skal henge fritt. Klipp seks lyse teipbiter på 4 × 8 mm per dekk. Brett dem over ytterkanten som klokka 12, 2, 4, 6, 8 og 10. La midten være fri.
 
-Koble til B mens strømmen er av. Film skjermen og begge merkene ovenfra under testen på støtten. Hold avstand. Først går venstre, så høyre. Hopp over første par. For de fem neste parene skriver du vinkelen rett før hvert dekk starter, og første tall etterpå. Stopp ved feil eller baklengs rulling.
+Slå av og trekk ut B i begge ender. La en voksen dreie hvert hjul én runde framover for hånd. Ovenfra må skjermen og ett merke på hvert dekk være synlige hele tiden. Forkast forsøket hvis en start er skjult. Antallet alene er ikke nok.
+
+Koble til B mens strømmen er av. Film skjermen og begge dekkene ovenfra under testen på støtten. Hold avstand. Først går venstre, så høyre. Hopp over første par. For de fem neste parene skriver du vinkelen rett før hvert dekk starter, og første tall etterpå. Stopp ved feil eller baklengs rulling.
 
 Bruk laveste tall før start på hver side til left_min og right_min. Sorter de fem tallene etter start. Bruk det midterste til left_slack eller right_slack. Bruk alle fire i hvert program. Hold deg til 0–110°. Gjenta ved sprang over 10°.
 

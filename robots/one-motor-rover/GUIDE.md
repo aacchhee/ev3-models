@@ -1312,25 +1312,25 @@ Guide redesign and drawings by Andrey Chesnokov
 
 ![146](guide/146.webp)
 
-1. Switch off and unplug B.
-2. With an adult set up the stand and tyre marks as in Projects.
-3. Under Model files download switch.py. Choose Open code in Brick Studio.
+1. Off. Unplug both ends of B.
+2. Stand and six marks per tyre (Projects).
+3. Get switch.py from Model files at the bottom.
 
 ## 147 / 148
 
 ![147](guide/147.webp)
 
-1. Reconnect B while off. Keep wheels raised.
-2. In switch.py set stand = True. Choose Run on robot.
-3. Tap right. Film six left–right pairs. Hold centre to stop.
+1. Off. Refit both ends of B on the stand.
+2. Set stand = True. Run switch.py.
+3. Tap right. Film six pairs. Centre stops.
 
 ## 148 / 148
 
 ![148](guide/148.webp)
 
-1. On level ground enter the four measured values in switch.py. Set stand = False.
-2. Choose Run on robot and tap right.
-3. Watch 12 pairs, 24 strokes. Aim for 147 mm.
+1. On level ground enter all four readings.
+2. Set stand = False. Run switch.py and tap right.
+3. Film 12 pairs. Aim for 147 mm.
 
 [Report a problem](https://github.com/aacchhee/ev3-models/issues/new?title=One-motor-Rover)
 
@@ -1354,9 +1354,11 @@ Guide redesign and drawings by Andrey Chesnokov
 
 ## Projects
 
-Power off, B out. Ask an adult to fix two equal strips 8 × 36 × 78 mm on a wide board, centres 56 mm apart. Rest the two low black rails on them between ball and axle. Secure the frame. Both wheels and the ball must hang free. Mark both treads with tape.
+Power off, B out. Ask an adult to fix two equal strips 8 × 36 × 78 mm on a wide board, centres 56 mm apart. Rest the two low black rails on them between ball and axle. Secure the frame. Both wheels and the ball must hang free. Cut six bright 4 × 8 mm tape strips per tyre. Wrap each over the outer shoulder, equally spaced like the hours 12, 2, 4, 6, 8 and 10. Keep the middle tread bare.
 
-With power off reconnect B. Film the display and both marks from above during the stand run. Keep clear. Left moves first, then right. Skip the first pair. For each of the next five pairs, note the last angle before each tyre starts and the first reading after. Stop for a skip or backwards roll.
+Power off. Remove both ends of B. Have an adult turn each wheel forward once by hand. From above keep the display and a mark on each tyre in sight throughout. Reject the run if any start is hidden. A stroke count alone proves nothing.
+
+With power off reconnect both ends of B. Film the display and both tyres from above during the stand run. Keep clear. Left moves first, then right. Skip the first pair. For each of the next five pairs, note the last angle before each tyre starts and the first reading after. Stop for a skip or backwards roll.
 
 For each side take the smallest “before” reading for left_min or right_min. Sort the five “after” readings. Put the middle one in left_slack or right_slack. Use all four values in each program. Keep to 0–110°. Repeat if a gap exceeds 10°.
 

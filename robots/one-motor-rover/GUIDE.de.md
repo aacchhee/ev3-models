@@ -1312,25 +1312,25 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · [CC BY-
 
 ![146](guide/146.webp)
 
-1. Schalte aus und ziehe B ab.
-2. Baue mit einem Erwachsenen den Ständer und markiere die Reifen wie in den Projekten.
-3. Lade switch.py unter Modelldateien herunter. Wähle in Brick Studio „Code öffnen“.
+1. Strom aus. Zieh B an beiden Enden ab.
+2. Ständer und sechs Marken je Reifen (Projekte).
+3. Hol switch.py unten aus Modelldateien.
 
 ## 147 / 148
 
 ![147](guide/147.webp)
 
-1. Schließe B bei ausgeschaltetem Gerät an. Lass die Räder frei hängen.
-2. Setze in switch.py stand = True. Wähle „Auf Roboter ausführen“.
-3. Drücke rechts. Filme sechs Paare, links dann rechts. Halte zum Stoppen die Mitteltaste.
+1. Strom aus. Steck B am Ständer beidseitig ein.
+2. Setz stand = True. Starte switch.py.
+3. Drück rechts. Filme sechs Paare. Mitte stoppt.
 
 ## 148 / 148
 
 ![148](guide/148.webp)
 
-1. Trage auf ebenem Boden die vier Messwerte in switch.py ein. Setze stand = False.
-2. Wähle „Auf Roboter ausführen“ und drücke rechts.
-3. Beobachte 12 Paare, 24 Hübe. Ziel sind 147 mm.
+1. Am ebenen Boden vier Messwerte eingeben.
+2. Setz stand = False. Starte switch.py und drück rechts.
+3. Filme 12 Paare. Ziel sind 147 mm.
 
 [Problem melden](https://github.com/aacchhee/ev3-models/issues/new?title=One-motor-Rover)
 
@@ -1354,9 +1354,11 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · [CC BY-
 
 ## Projekte
 
-Schalte aus und ziehe B ab. Lass einen Erwachsenen zwei Leisten von 8 × 36 × 78 mm auf einem breiten Brett befestigen, Mitte zu Mitte 56 mm. Lege die unteren schwarzen Balken zwischen Kugel und Achse darauf. Sichere den Rahmen. Räder und Kugel hängen frei. Markiere beide Reifen mit Klebeband.
+Schalte aus und ziehe B ab. Lass einen Erwachsenen zwei Leisten von 8 × 36 × 78 mm auf einem breiten Brett befestigen, Mitte zu Mitte 56 mm. Lege die unteren schwarzen Balken zwischen Kugel und Achse darauf. Sichere den Rahmen. Räder und Kugel hängen frei. Schneide je Reifen sechs helle Klebestreifen mit 4 × 8 mm zu. Falte sie wie bei 12, 2, 4, 6, 8 und 10 Uhr über die Außenkante. Lass die Lauffläche in der Mitte frei.
 
-Schließe B bei ausgeschaltetem Gerät an. Filme Anzeige und beide Marken von oben beim Test auf dem Ständer. Halte Abstand. Erst links, dann rechts. Überspringe das erste Paar. Notiere für die nächsten fünf Paare je Reifen den letzten Winkel vor der Bewegung und den ersten danach. Stoppe bei Aussetzern oder Rücklauf.
+Schalte aus und zieh B an beiden Enden ab. Lass einen Erwachsenen jedes Rad einmal von Hand vorwärts drehen. Von oben müssen Anzeige und je eine Marke durchgehend sichtbar sein. Verwirf den Versuch, wenn ein Start verdeckt ist. Zählen allein reicht nicht.
+
+Schließe B bei ausgeschaltetem Gerät an. Filme Anzeige und beide Reifen von oben beim Test auf dem Ständer. Halte Abstand. Erst links, dann rechts. Überspringe das erste Paar. Notiere für die nächsten fünf Paare je Reifen den letzten Winkel vor der Bewegung und den ersten danach. Stoppe bei Aussetzern oder Rücklauf.
 
 Nutze je Seite den kleinsten Wert davor für left_min oder right_min. Ordne die fünf Werte danach. Trage den mittleren als left_slack oder right_slack ein. Nutze alle vier Werte in jedem Programm. Bleibe bei 0–110°. Wiederhole bei Sprüngen über 10°.
 

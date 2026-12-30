@@ -6739,24 +6739,24 @@
       "refs": [],
       "text": [
         [
-          "Switch off and unplug B.",
-          "With an adult set up the stand and tyre marks as in Projects.",
-          "Under Model files download switch.py. Choose Open code in Brick Studio."
+          "Off. Unplug both ends of B.",
+          "Stand and six marks per tyre (Projects).",
+          "Get switch.py from Model files at the bottom."
         ],
         [
-          "Slå av og trekk ut B.",
-          "Sett opp støtten og merk dekkene med en voksen som i Prosjekter.",
-          "Last ned switch.py fra Modellfiler. Velg Åpne kode i Brick Studio."
+          "Slå av. Trekk ut B i begge ender.",
+          "Støtte og seks merker per dekk (Prosjekter).",
+          "Hent switch.py fra Modellfiler nederst."
         ],
         [
-          "Выключите питание и отключите B.",
-          "Вместе со взрослым установите опору и отметьте шины, как в проектах.",
-          "Скачайте switch.py из раздела «Файлы модели». В Brick Studio выберите «Открыть код»."
+          "Отключите питание и оба конца B.",
+          "Опора и шесть меток на шину — в проектах.",
+          "Внизу в «Файлах модели» возьмите switch.py."
         ],
         [
-          "Schalte aus und ziehe B ab.",
-          "Baue mit einem Erwachsenen den Ständer und markiere die Reifen wie in den Projekten.",
-          "Lade switch.py unter Modelldateien herunter. Wähle in Brick Studio „Code öffnen“."
+          "Strom aus. Zieh B an beiden Enden ab.",
+          "Ständer und sechs Marken je Reifen (Projekte).",
+          "Hol switch.py unten aus Modelldateien."
         ]
       ],
       "eye": [
@@ -6783,24 +6783,24 @@
       "pull": [],
       "text": [
         [
-          "Reconnect B while off. Keep wheels raised.",
-          "In switch.py set stand = True. Choose Run on robot.",
-          "Tap right. Film six left–right pairs. Hold centre to stop."
+          "Off. Refit both ends of B on the stand.",
+          "Set stand = True. Run switch.py.",
+          "Tap right. Film six pairs. Centre stops."
         ],
         [
-          "Koble til B mens strømmen er av. La hjulene henge fritt.",
-          "Sett stand = True i switch.py. Velg Kjør på robot.",
-          "Trykk høyre. Film seks par, venstre så høyre. Hold midtknappen for stopp."
+          "Slå av. Koble B i begge ender på støtten.",
+          "Sett stand = True. Kjør switch.py.",
+          "Trykk høyre. Film seks par. Midten stopper."
         ],
         [
-          "При выключенном питании подключите B. Колёса остаются на весу.",
-          "В switch.py задайте stand = True. Выберите запуск на роботе.",
-          "Нажмите вправо. Снимите шесть пар слева направо. Для остановки удерживайте среднюю кнопку."
+          "Питание выключено. На опоре подключите оба конца B.",
+          "В switch.py задайте stand = True. Запустите.",
+          "Вправо. Снимите шесть пар. Центр — стоп."
         ],
         [
-          "Schließe B bei ausgeschaltetem Gerät an. Lass die Räder frei hängen.",
-          "Setze in switch.py stand = True. Wähle „Auf Roboter ausführen“.",
-          "Drücke rechts. Filme sechs Paare, links dann rechts. Halte zum Stoppen die Mitteltaste."
+          "Strom aus. Steck B am Ständer beidseitig ein.",
+          "Setz stand = True. Starte switch.py.",
+          "Drück rechts. Filme sechs Paare. Mitte stoppt."
         ]
       ],
       "routes": [
@@ -6821,24 +6821,24 @@
       "pull": [],
       "text": [
         [
-          "On level ground enter the four measured values in switch.py. Set stand = False.",
-          "Choose Run on robot and tap right.",
-          "Watch 12 pairs, 24 strokes. Aim for 147 mm."
+          "On level ground enter all four readings.",
+          "Set stand = False. Run switch.py and tap right.",
+          "Film 12 pairs. Aim for 147 mm."
         ],
         [
-          "På flatt gulv skriver du de fire målene i switch.py. Sett stand = False.",
-          "Velg Kjør på robot og trykk høyre.",
-          "Se etter 12 par, 24 slag. Sikt mot 147 mm."
+          "På flatt gulv, legg inn alle fire målene.",
+          "Sett stand = False. Kjør switch.py og trykk høyre.",
+          "Film 12 par. Sikt mot 147 mm."
         ],
         [
-          "На ровном полу введите четыре значения в switch.py. Задайте stand = False.",
-          "Выберите запуск на роботе и нажмите вправо.",
-          "Следите за 12 парами, всего 24 хода. Цель — 147 мм."
+          "На ровном полу введите четыре числа.",
+          "Задайте stand = False. Запустите switch.py. Вправо.",
+          "Снимите 12 пар. Цель — 147 мм."
         ],
         [
-          "Trage auf ebenem Boden die vier Messwerte in switch.py ein. Setze stand = False.",
-          "Wähle „Auf Roboter ausführen“ und drücke rechts.",
-          "Beobachte 12 Paare, 24 Hübe. Ziel sind 147 mm."
+          "Am ebenen Boden vier Messwerte eingeben.",
+          "Setz stand = False. Starte switch.py und drück rechts.",
+          "Filme 12 Paare. Ziel sind 147 mm."
         ]
       ],
       "routes": [
@@ -6978,16 +6978,22 @@
         "Prüfe 83–84, 105–106 und 127–129 zuerst von Hand. Stoppe bei klemmender Klinke oder beidseitigem Eingriff. Vor dem Einstellen abstecken."
       ],
       [
-        "Power off, B out. Ask an adult to fix two equal strips 8 × 36 × 78 mm on a wide board, centres 56 mm apart. Rest the two low black rails on them between ball and axle. Secure the frame. Both wheels and the ball must hang free. Mark both treads with tape.",
-        "Slå av og koble fra B. Be en voksen feste to lister på 8 × 36 × 78 mm på en bred plate, 56 mm fra midtlinje til midtlinje. Legg de to nedre svarte bjelkene på listene mellom kule og aksel. Fest rammen. Hjul og kule skal henge fritt. Merk dekkene med teip.",
-        "Выключите питание и отсоедините B. Попросите взрослого закрепить на широкой доске две рейки 8 × 36 × 78 мм с расстоянием 56 мм между серединами. Положите на них нижние чёрные балки между шариком и осью. Закрепите раму. Оба колеса и шарик висят свободно. Наклейте метки на шины.",
-        "Schalte aus und ziehe B ab. Lass einen Erwachsenen zwei Leisten von 8 × 36 × 78 mm auf einem breiten Brett befestigen, Mitte zu Mitte 56 mm. Lege die unteren schwarzen Balken zwischen Kugel und Achse darauf. Sichere den Rahmen. Räder und Kugel hängen frei. Markiere beide Reifen mit Klebeband."
+        "Power off, B out. Ask an adult to fix two equal strips 8 × 36 × 78 mm on a wide board, centres 56 mm apart. Rest the two low black rails on them between ball and axle. Secure the frame. Both wheels and the ball must hang free. Cut six bright 4 × 8 mm tape strips per tyre. Wrap each over the outer shoulder, equally spaced like the hours 12, 2, 4, 6, 8 and 10. Keep the middle tread bare.",
+        "Slå av og koble fra B. Be en voksen feste to lister på 8 × 36 × 78 mm på en bred plate, 56 mm fra midtlinje til midtlinje. Legg de to nedre svarte bjelkene på listene mellom kule og aksel. Fest rammen. Hjul og kule skal henge fritt. Klipp seks lyse teipbiter på 4 × 8 mm per dekk. Brett dem over ytterkanten som klokka 12, 2, 4, 6, 8 og 10. La midten være fri.",
+        "Выключите питание и отсоедините B. Попросите взрослого закрепить на широкой доске две рейки 8 × 36 × 78 мм с расстоянием 56 мм между серединами. Положите на них нижние чёрные балки между шариком и осью. Закрепите раму. Оба колеса и шарик висят свободно. На каждую шину нарежьте шесть ярких полосок ленты 4 × 8 мм. Загните через внешний край, как на циферблате в 12, 2, 4, 6, 8 и 10 часов. Середину оставьте чистой.",
+        "Schalte aus und ziehe B ab. Lass einen Erwachsenen zwei Leisten von 8 × 36 × 78 mm auf einem breiten Brett befestigen, Mitte zu Mitte 56 mm. Lege die unteren schwarzen Balken zwischen Kugel und Achse darauf. Sichere den Rahmen. Räder und Kugel hängen frei. Schneide je Reifen sechs helle Klebestreifen mit 4 × 8 mm zu. Falte sie wie bei 12, 2, 4, 6, 8 und 10 Uhr über die Außenkante. Lass die Lauffläche in der Mitte frei."
       ],
       [
-        "With power off reconnect B. Film the display and both marks from above during the stand run. Keep clear. Left moves first, then right. Skip the first pair. For each of the next five pairs, note the last angle before each tyre starts and the first reading after. Stop for a skip or backwards roll.",
-        "Koble til B mens strømmen er av. Film skjermen og begge merkene ovenfra under testen på støtten. Hold avstand. Først går venstre, så høyre. Hopp over første par. For de fem neste parene skriver du vinkelen rett før hvert dekk starter, og første tall etterpå. Stopp ved feil eller baklengs rulling.",
-        "При выключенном питании подключите B. Снимите экран и обе метки сверху во время проверки на опоре. Держитесь в стороне. Сначала левое колесо, потом правое. Пропустите первую пару. Для следующих пяти пар запишите угол перед стартом каждой шины и первое показание после. При пропуске или обратном ходе остановитесь.",
-        "Schließe B bei ausgeschaltetem Gerät an. Filme Anzeige und beide Marken von oben beim Test auf dem Ständer. Halte Abstand. Erst links, dann rechts. Überspringe das erste Paar. Notiere für die nächsten fünf Paare je Reifen den letzten Winkel vor der Bewegung und den ersten danach. Stoppe bei Aussetzern oder Rücklauf."
+        "Power off. Remove both ends of B. Have an adult turn each wheel forward once by hand. From above keep the display and a mark on each tyre in sight throughout. Reject the run if any start is hidden. A stroke count alone proves nothing.",
+        "Slå av og trekk ut B i begge ender. La en voksen dreie hvert hjul én runde framover for hånd. Ovenfra må skjermen og ett merke på hvert dekk være synlige hele tiden. Forkast forsøket hvis en start er skjult. Antallet alene er ikke nok.",
+        "Выключите питание и отключите B с обоих концов. Пусть взрослый прокрутит каждое колесо вперёд на оборот. Сверху должны быть видны экран и хотя бы одна метка на каждой шине. Если пропустили начало движения, не берите этот опыт. Счётчика мало.",
+        "Schalte aus und zieh B an beiden Enden ab. Lass einen Erwachsenen jedes Rad einmal von Hand vorwärts drehen. Von oben müssen Anzeige und je eine Marke durchgehend sichtbar sein. Verwirf den Versuch, wenn ein Start verdeckt ist. Zählen allein reicht nicht."
+      ],
+      [
+        "With power off reconnect both ends of B. Film the display and both tyres from above during the stand run. Keep clear. Left moves first, then right. Skip the first pair. For each of the next five pairs, note the last angle before each tyre starts and the first reading after. Stop for a skip or backwards roll.",
+        "Koble til B mens strømmen er av. Film skjermen og begge dekkene ovenfra under testen på støtten. Hold avstand. Først går venstre, så høyre. Hopp over første par. For de fem neste parene skriver du vinkelen rett før hvert dekk starter, og første tall etterpå. Stopp ved feil eller baklengs rulling.",
+        "При выключенном питании подключите B. Снимите экран и обе шины сверху во время проверки на опоре. Держитесь в стороне. Сначала левое колесо, потом правое. Пропустите первую пару. Для следующих пяти пар запишите угол перед стартом каждой шины и первое показание после. При пропуске или обратном ходе остановитесь.",
+        "Schließe B bei ausgeschaltetem Gerät an. Filme Anzeige und beide Reifen von oben beim Test auf dem Ständer. Halte Abstand. Erst links, dann rechts. Überspringe das erste Paar. Notiere für die nächsten fünf Paare je Reifen den letzten Winkel vor der Bewegung und den ersten danach. Stoppe bei Aussetzern oder Rücklauf."
       ],
       [
         "For each side take the smallest “before” reading for left_min or right_min. Sort the five “after” readings. Put the middle one in left_slack or right_slack. Use all four values in each program. Keep to 0–110°. Repeat if a gap exceeds 10°.",
