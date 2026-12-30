@@ -332,6 +332,11 @@ activities:
     setup: ["Keep the model off. Find both end positions of the linkage in the drawings.","La modellen være avslått. Finn ytterstillingene på tegningene.","Не включайте модель. Найдите крайние положения на чертежах.","Lass das Modell ausgeschaltet. Suche beide Endlagen in der Anleitung."]
     task: ["Sketch both outlines on the same grid and shade the path between them.","Tegn begge omriss på samme rutenett og skraver banen mellom dem.","Зарисуйте оба контура на одной сетке и заштрихуйте путь.","Zeichne sie ins gleiche Raster und schraffiere den Weg dazwischen."]
     check: ["Mark a keep-clear zone for the whole sweep, including the point that reaches farthest.","Merk området som må holdes fritt, også der delen når lengst.","Отметьте всю свободную зону, включая наибольший вылет.","Markiere den gesamten Bereich, der frei bleiben muss."]
+  claw_path:
+    name: ["Keep-clear zone","Faresonen","Опасная зона","Die Gefahrenzone"]
+    setup: ["Keep the EV3 off. In step 345 find the open and closed claws. Use the two fixed pivots to align the drawings.", "La EV3 være avslått. Finn de åpne og lukkede klørne i trinn 345. Legg dreiepunktene oppå hverandre.", "Не включайте EV3. Найдите раскрытые и сомкнутые клешни на шаге 345. Совместите рисунки по двум неподвижным осям.", "Lass den EV3 ausgeschaltet. Suche in Schritt 345 die offenen und die geschlossenen Scheren. Richte die Zeichnungen an beiden Drehpunkten aus."]
+    task: ["Sketch both outlines on the same grid and shade the path between them.","Tegn begge omriss på samme rutenett og skraver banen mellom dem.","Зарисуйте оба контура на одной сетке и заштрихуйте путь.","Zeichne sie ins gleiche Raster und schraffiere den Weg dazwischen."]
+    check: ["Mark a keep-clear zone for the whole sweep, including the point that reaches farthest.","Merk området som må holdes fritt, også der delen når lengst.","Отметьте всю свободную зону, включая наибольший вылет.","Markiere den gesamten Bereich, der frei bleiben muss."]
   story:
     name: ["Ten-second film","Tisekundersfilmen","Фильм на десять секунд","Der Zehn-Sekunden-Film"]
     setup: ["Choose a character and sketch three frames of a ten-second scene.","Velg en figur og tegn tre bilder av en scene på ti sekunder.","Выберите героя. Нарисуйте три кадра сцены на десять секунд.","Wähle eine Figur und zeichne drei Bilder für zehn Sekunden."]
@@ -510,7 +515,7 @@ robots:
     projects: ["range","visitor","story"]
   - models: ["spik3r"]
     summary: ["This mechanical scorpion combines a moving tail with an infrared proximity sensor.","Denne mekaniske skorpionen har bevegelig hale og en infrarød nærhetssensor.","У механического скорпиона есть подвижный хвост и ИК-датчик приближения.","Der mechanische Skorpion kombiniert einen beweglichen Schwanz mit einem Infrarotsensor."]
-    projects: ["near","range","shadow"]
+    projects: ["near","range","claw_path"]
   - models: ["droidbot-2"]
     summary: ["Two colour sensors let this competition base compare both sides of a line.","To fargesensorer lar konkurranseroboten sammenligne begge sider av en linje.","Два датчика цвета помогают соревновательной базе сравнивать обе стороны линии.","Zwei Farbsensoren lassen diesen Wettbewerbsroboter beide Seiten einer Linie vergleichen."]
     projects: ["align","junction","warehouse","line"]
