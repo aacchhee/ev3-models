@@ -905,18 +905,22 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 **EN**
 
 1. Slide a large gear onto the motor axle. Keep the two outer cross holes side by side and level.
+2. Stop beside the black beam. Let the gear turn freely.
 
 **NB**
 
 1. Skyv et stort tannhjul på motorakslingen. De to ytre krysshullene skal stå ved siden av hverandre i samme høyde.
+2. Stopp ved den svarte bjelken. Tannhjulet må kunne dreie fritt.
 
 **RU**
 
 1. Наденьте большую шестерню на ось мотора. Два крайних крестовых отверстия должны быть на одной горизонтали.
+2. Остановитесь у чёрной балки. Шестерня должна вращаться свободно.
 
 **DE**
 
 1. Schiebe ein großes Zahnrad auf die Motorachse. Die beiden äußeren Kreuzlöcher liegen waagerecht nebeneinander.
+2. Halte am schwarzen Balken an. Das Zahnrad muss frei laufen.
 
 ### 40
 
@@ -955,18 +959,22 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 **EN**
 
 1. Slide the lower gear onto the tan axle. Put the two round holes directly below the two outer cross holes of the top gear.
+2. Stop beside the black beam. Let the gear turn freely.
 
 **NB**
 
 1. Skyv det nederste tannhjulet på den beige akslingen. Plasser de to runde hullene rett under de to ytre krysshullene i det øverste tannhjulet.
+2. Stopp ved den svarte bjelken. Tannhjulet må kunne dreie fritt.
 
 **RU**
 
 1. Наденьте нижнюю шестерню на бежевую ось. Расположите два круглых отверстия прямо под крайними крестовыми отверстиями верхней шестерни.
+2. Остановитесь у чёрной балки. Шестерня должна вращаться свободно.
 
 **DE**
 
 1. Schiebe das untere Zahnrad auf die beige Achse. Die beiden runden Löcher liegen direkt unter den äußeren Kreuzlöchern des oberen Zahnrads.
+2. Halte am schwarzen Balken an. Das Zahnrad muss frei laufen.
 
 ### 42
 
@@ -981,18 +989,22 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 **EN**
 
 1. Slide a large gear onto the motor axle. Keep the two outer cross holes side by side and level.
+2. Stop beside the black beam. Let the gear turn freely.
 
 **NB**
 
 1. Skyv et stort tannhjul på motorakslingen. De to ytre krysshullene skal stå ved siden av hverandre i samme høyde.
+2. Stopp ved den svarte bjelken. Tannhjulet må kunne dreie fritt.
 
 **RU**
 
 1. Наденьте большую шестерню на ось мотора. Два крайних крестовых отверстия должны быть на одной горизонтали.
+2. Остановитесь у чёрной балки. Шестерня должна вращаться свободно.
 
 **DE**
 
 1. Schiebe ein großes Zahnrad auf die Motorachse. Die beiden äußeren Kreuzlöcher liegen waagerecht nebeneinander.
+2. Halte am schwarzen Balken an. Das Zahnrad muss frei laufen.
 
 ### 43
 
@@ -1031,18 +1043,22 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 **EN**
 
 1. Slide the lower gear onto the tan axle. Put the two round holes directly below the two outer cross holes of the top gear.
+2. Stop beside the black beam. Let the gear turn freely.
 
 **NB**
 
 1. Skyv det nederste tannhjulet på den beige akslingen. Plasser de to runde hullene rett under de to ytre krysshullene i det øverste tannhjulet.
+2. Stopp ved den svarte bjelken. Tannhjulet må kunne dreie fritt.
 
 **RU**
 
 1. Наденьте нижнюю шестерню на бежевую ось. Расположите два круглых отверстия прямо под крайними крестовыми отверстиями верхней шестерни.
+2. Остановитесь у чёрной балки. Шестерня должна вращаться свободно.
 
 **DE**
 
 1. Schiebe das untere Zahnrad auf die beige Achse. Die beiden runden Löcher liegen direkt unter den äußeren Kreuzlöchern des oberen Zahnrads.
+2. Halte am schwarzen Balken an. Das Zahnrad muss frei laufen.
 
 ### 45
 
@@ -3524,23 +3540,23 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **EN**
 
-1. Slide the axle in from the side shown. Pause as the tip enters each gap.
-2. Slip a red bush onto the tip in each gap. Turn the axle to match the cross holes, then push to the stop.
+1. Stop just before each gap. Set a red bush in the gap and align the cross hole.
+2. Slide the axle through. After the second bush, push to the stop.
 
 **NB**
 
-1. Skyv akslingen inn fra siden som vist. Stopp når spissen når hvert mellomrom.
-2. Sett en rød hylse på spissen i hvert mellomrom. Drei akslingen så den passer i krysshullene, og skyv den helt inn.
+1. Stopp rett før hvert mellomrom. Sett en rød hylse i mellomrommet og rett inn krysshullet.
+2. Skyv akslingen gjennom. Etter den andre hylsen skyver du helt inn.
 
 **RU**
 
-1. Вставьте ось с указанной стороны. Останавливайтесь у каждого промежутка.
-2. В каждом промежутке наденьте на кончик оси красную втулку. Совместите ось с крестовыми отверстиями и вставьте до упора.
+1. Остановитесь перед каждым промежутком. Вставьте в него красную втулку и совместите крестовое отверстие.
+2. Проденьте ось через втулку. После второй втулки вставьте ось до упора.
 
 **DE**
 
-1. Schiebe die Achse von der gezeigten Seite ein. Halte vor jeder Lücke an.
-2. Stecke in jeder Lücke eine rote Buchse auf die Spitze. Drehe die Achse passend zu den Kreuzlöchern und schiebe sie bis zum Anschlag ein.
+1. Halte direkt vor jeder Lücke an. Setze eine rote Buchse in die Lücke und richte das Kreuzloch aus.
+2. Schiebe die Achse hindurch. Schiebe sie nach der zweiten Buchse bis zum Anschlag ein.
 
 ### 155
 

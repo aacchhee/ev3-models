@@ -511,12 +511,16 @@ Schiebe die graue Achse durch das seitliche Loch. Richte sie zwischen den schwar
 ### 39
 
 Slide a large gear onto the motor axle. Keep the two outer cross holes side by side and level.
+Stop beside the black beam. Let the gear turn freely.
 
 Skyv et stort tannhjul på motorakslingen. De to ytre krysshullene skal stå ved siden av hverandre i samme høyde.
+Stopp ved den svarte bjelken. Tannhjulet må kunne dreie fritt.
 
 Наденьте большую шестерню на ось мотора. Два крайних крестовых отверстия должны быть на одной горизонтали.
+Остановитесь у чёрной балки. Шестерня должна вращаться свободно.
 
 Schiebe ein großes Zahnrad auf die Motorachse. Die beiden äußeren Kreuzlöcher liegen waagerecht nebeneinander.
+Halte am schwarzen Balken an. Das Zahnrad muss frei laufen.
 
 ![39](../../../../../robots/roost3r/guide/39.webp)
 
@@ -541,12 +545,16 @@ Verzahne das kleine Zahnrad mit dem großen. Drehe dazu die mittlere Achse.
 ### 41
 
 Slide the lower gear onto the tan axle. Put the two round holes directly below the two outer cross holes of the top gear.
+Stop beside the black beam. Let the gear turn freely.
 
 Skyv det nederste tannhjulet på den beige akslingen. Plasser de to runde hullene rett under de to ytre krysshullene i det øverste tannhjulet.
+Stopp ved den svarte bjelken. Tannhjulet må kunne dreie fritt.
 
 Наденьте нижнюю шестерню на бежевую ось. Расположите два круглых отверстия прямо под крайними крестовыми отверстиями верхней шестерни.
+Остановитесь у чёрной балки. Шестерня должна вращаться свободно.
 
 Schiebe das untere Zahnrad auf die beige Achse. Die beiden runden Löcher liegen direkt unter den äußeren Kreuzlöchern des oberen Zahnrads.
+Halte am schwarzen Balken an. Das Zahnrad muss frei laufen.
 
 ![41](../../../../../robots/roost3r/guide/41.webp)
 
@@ -557,12 +565,16 @@ Schiebe das untere Zahnrad auf die beige Achse. Die beiden runden Löcher liegen
 ### 42
 
 Slide a large gear onto the motor axle. Keep the two outer cross holes side by side and level.
+Stop beside the black beam. Let the gear turn freely.
 
 Skyv et stort tannhjul på motorakslingen. De to ytre krysshullene skal stå ved siden av hverandre i samme høyde.
+Stopp ved den svarte bjelken. Tannhjulet må kunne dreie fritt.
 
 Наденьте большую шестерню на ось мотора. Два крайних крестовых отверстия должны быть на одной горизонтали.
+Остановитесь у чёрной балки. Шестерня должна вращаться свободно.
 
 Schiebe ein großes Zahnrad auf die Motorachse. Die beiden äußeren Kreuzlöcher liegen waagerecht nebeneinander.
+Halte am schwarzen Balken an. Das Zahnrad muss frei laufen.
 
 ![42](../../../../../robots/roost3r/guide/42.webp)
 
@@ -587,12 +599,16 @@ Verzahne das kleine Zahnrad mit dem großen. Drehe dazu die mittlere Achse.
 ### 44
 
 Slide the lower gear onto the tan axle. Put the two round holes directly below the two outer cross holes of the top gear.
+Stop beside the black beam. Let the gear turn freely.
 
 Skyv det nederste tannhjulet på den beige akslingen. Plasser de to runde hullene rett under de to ytre krysshullene i det øverste tannhjulet.
+Stopp ved den svarte bjelken. Tannhjulet må kunne dreie fritt.
 
 Наденьте нижнюю шестерню на бежевую ось. Расположите два круглых отверстия прямо под крайними крестовыми отверстиями верхней шестерни.
+Остановитесь у чёрной балки. Шестерня должна вращаться свободно.
 
 Schiebe das untere Zahnrad auf die beige Achse. Die beiden runden Löcher liegen direkt unter den äußeren Kreuzlöchern des oberen Zahnrads.
+Halte am schwarzen Balken an. Das Zahnrad muss frei laufen.
 
 ![44](../../../../../robots/roost3r/guide/44.webp)
 
@@ -2030,17 +2046,17 @@ Lege zwei rote Buchsen bereit, eine für jede Lücke.
 
 ### 154
 
-Slide the axle in from the side shown. Pause as the tip enters each gap.
-Slip a red bush onto the tip in each gap. Turn the axle to match the cross holes, then push to the stop.
+Stop just before each gap. Set a red bush in the gap and align the cross hole.
+Slide the axle through. After the second bush, push to the stop.
 
-Skyv akslingen inn fra siden som vist. Stopp når spissen når hvert mellomrom.
-Sett en rød hylse på spissen i hvert mellomrom. Drei akslingen så den passer i krysshullene, og skyv den helt inn.
+Stopp rett før hvert mellomrom. Sett en rød hylse i mellomrommet og rett inn krysshullet.
+Skyv akslingen gjennom. Etter den andre hylsen skyver du helt inn.
 
-Вставьте ось с указанной стороны. Останавливайтесь у каждого промежутка.
-В каждом промежутке наденьте на кончик оси красную втулку. Совместите ось с крестовыми отверстиями и вставьте до упора.
+Остановитесь перед каждым промежутком. Вставьте в него красную втулку и совместите крестовое отверстие.
+Проденьте ось через втулку. После второй втулки вставьте ось до упора.
 
-Schiebe die Achse von der gezeigten Seite ein. Halte vor jeder Lücke an.
-Stecke in jeder Lücke eine rote Buchse auf die Spitze. Drehe die Achse passend zu den Kreuzlöchern und schiebe sie bis zum Anschlag ein.
+Halte direkt vor jeder Lücke an. Setze eine rote Buchse in die Lücke und richte das Kreuzloch aus.
+Schiebe die Achse hindurch. Schiebe sie nach der zweiten Buchse bis zum Anschlag ein.
 
 ![154](../../../../../robots/roost3r/guide/154.webp)
 
