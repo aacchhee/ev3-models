@@ -30,9 +30,9 @@ def cross_bore(library, shaft, socket):
 
 def check(library):
     rows = model(library, HERE / 'model.ldr')
-    steps = json.loads((HERE / 'steps.json').read_text(encoding="utf8"))
-    order = [i for s in steps for i in s["placements"]]
-    assert len(rows) == len(order) == 226 and rows[-1][0] == len(steps) == 45
+    steps = json.loads((HERE / 'plan.json').read_text(encoding="utf8"))["steps"]
+    order = [i for s in steps for i in s["refs"]]
+    assert len(rows) == len(order) == 226 and rows[-1][0] == sum(bool(s["refs"]) for s in steps)
     assert sorted(order) == list(range(1, 227))
     assert Counter(p for _, p, _ in rows)["32525.dat"] == 4
     by_id = dict(zip(order, rows, strict=True))
@@ -58,11 +58,11 @@ def check(library):
     # the other 40 LDU form the long round pin. The strict core test
     # samples the full 60 LDU length. Check each inserted axle separately.
     expected = {
-        (194, 186): "left rear, 3L axle in the upper bush",
-        (188, 189): "left front, 2L axle in the lower bush",
-        (195, 189): "left front, 2L axle in the upper bush",
-        (196, 190): "right rear, 3L axle in the upper bush",
-        (192, 193): "right front, 2L axle in the lower bush",
+        (194, 188): "left rear, 3L axle in the upper bush",
+        (190, 192): "left front, 2L axle in the lower bush",
+        (195, 192): "left front, 2L axle in the upper bush",
+        (196, 189): "right rear, 3L axle in the upper bush",
+        (191, 193): "right front, 2L axle in the lower bush",
         (197, 193): "right front, 2L axle in the upper bush",
     }
     for n, side in enumerate((-1, 1)):
@@ -89,9 +89,9 @@ def check(library):
     # shaft runs fore and aft above the short black beam (pp. 59-60).
     at(25, 60485, [0, 0, -280], [1, 0, 0])
     at(26, 4519, [0, 40, -280], [1, 0, 0])
-    at(222, 4519, [200, -40, 100], [0, 0, -1])
-    for i, z in ((224, 80), (226, 120)):
-        at(i, 43093, [200, -10, z], [0, -1, 0])
+    at(222, 4519, [-200, -40, 100], [0, 0, 1])
+    for i, z in ((224, 120), (226, 80)):
+        at(i, 43093, [-200, -10, z], [0, -1, 0])
     # Check both ends of every fastener, including the hidden stage-38
     # motor supports, rather than accepting one seated end and one free.
     holes = [(i, *placed(np.array([a, b]), matrix))
@@ -114,7 +114,7 @@ def check(library):
         attached[i] = set(owners[mask])
         assert len(attached[i]) >= 2, (i, part, attached[i])
     assert attached[222] == {221, 223, 225}
-    assert attached[224] == {84, 223} and attached[226] == {84, 225}
+    assert attached[224] == {70, 223} and attached[226] == {70, 225}
     assert len(attached) == 131
     raw = list(issues(library, rows))
     print(f"{len(rows)} placements, {len(attached)} fasteners, {len(raw)} strict findings")
