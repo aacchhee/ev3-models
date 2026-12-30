@@ -5,7 +5,7 @@ One Education Core Set 45544. Fit its rechargeable battery before mounting the l
 | Quantity | Part | LDraw | Colour | Steps |
 |---:|---|---|---|---|
 | 3 | EV3 cable 25 cm | `11145` | Black (0) | 85 × 1, 86 × 1, 87 × 1 |
-| 42 | Technic Pin with Friction and Slots | `2780` | Black (0) | 5 × 1, 9 × 3, 12 × 2, 16 × 1, 20 × 2, 22 × 1, 24 × 1, 27 × 1, 29 × 1, 31 × 4, 43 × 1, 47 × 3, 50 × 2, 54 × 1, 58 × 2, 60 × 1, 62 × 1, 65 × 1, 67 × 1, 69 × 4, 76 × 4, 82 × 4 |
+| 42 | Technic Pin with Friction and Slots | `2780` | Black (0) | 5 × 1, 9 × 4, 12 × 2, 20 × 2, 22 × 1, 24 × 1, 27 × 1, 29 × 1, 31 × 4, 43 × 1, 47 × 4, 50 × 2, 58 × 2, 60 × 1, 62 × 1, 65 × 1, 67 × 1, 69 × 4, 76 × 4, 82 × 4 |
 | 2 | Technic Beam 3 x 3.8 x 7 Liftarm Bent 45 Double | `32009` | White (15) | 21 × 1, 59 × 1 |
 | 4 | Technic Bush 1/2 Smooth with Axle Hole Reduced | `32123a` | Yellow (14) | 39 × 2, 71 × 2 |
 | 2 | Technic Beam 2 x 4 Liftarm Bent 90 | `32140` | Red (4) | 28 × 1, 66 × 1 |
@@ -19,7 +19,7 @@ One Education Core Set 45544. Fit its rechargeable battery before mounting the l
 | 4 | Technic Beam 11 | `32525` | Light bluish grey (71) | 17 × 1, 26 × 1, 55 × 1, 64 × 1 |
 | 4 | Technic Beam 3 x 5 Bent 90 | `32526` | White (15) | 77 × 2, 83 × 2 |
 | 2 | Technic Beam 3 x 5 Bent 90 | `32526` | Light bluish grey (71) | 10 × 1, 48 × 1 |
-| 4 | Technic Gear 24 Tooth with Single Axle Hole | `3648b` | Dark bluish grey (72) | 73 × 2, 79 × 2 |
+| 4 | Technic Gear 24 Tooth with Single Axle Hole | `3648b` | Dark bluish grey (72) | 16 × 2, 54 × 2 |
 | 2 | Technic Gear 40 Tooth | `3649` | Light bluish grey (71) | 72 × 1, 78 × 1 |
 | 4 | Technic Pin | `3673` | Light bluish grey (71) | 74 × 2, 80 × 2 |
 | 8 | Technic Bush with Two Flanges | `3713` | Light bluish grey (71) | 4 × 1, 15 × 2, 35 × 2, 42 × 1, 53 × 2 |

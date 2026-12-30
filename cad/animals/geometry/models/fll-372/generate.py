@@ -204,15 +204,37 @@ def plate(index, temp):
     removed = {i for ids, _ in moves for i in ids}
     old = [parts[i] for i in frame.before if i not in removed]
     groups = [([parts[i] for i in ids],shift) for ids,shift in moves]
+    if name.endswith('-gears'):
+        from collections import namedtuple
+        Cross = namedtuple('Cross', 'arm')
+        normal = np.array([1 if name.startswith('left') else -1,0,0])
+        marks = [(parts[i][2][:3,3] + 93*normal, normal, Cross(tuple(parts[i][2][:3,0]))) for i in step['refs']]
+        new = [(*p, np.array(v, float)) for group,v in groups for p in group]
+        image = draw.step(temp/'gears.png',index,old,new,step['eye'],arrows=step['arrows'],rings=marks)
+        return section(image,step['detail'],step['eye'],False)
     if 'off' in step:
         # Service views point out from the seated part.
         new = [(*p, np.array(v, float)) for group,v in groups for p in group]
         arrows = [(parts[i][2][:3,3] - np.array(v)*(.12 if name == 'lift-side' else 0), parts[i][2][:3,3] + np.array(v)*(.122 if name == 'lift-side' else .38))
                   for ids,v in moves for i in ids[:1]]
         return draw.step(temp/'take.png',index,old,new,step['eye'],up=up,arrows=arrows,boxparts=[])
+    if name.endswith('-align'):
+        side = 1 if name.startswith('left') else -1
+        ids = [i for i in frame.before if parts[i][2][0,3]*side>85 and abs(parts[i][2][2,3]) < 165 and abs(parts[i][2][1,3]) < 10]
+        return draw.straight([(*parts[i],True) for i in ids],[side,-.02,-.04],1450,770)
+    if name == 'left-seat':
+        # Only four posts and two sensor axles join the moving half.
+        new = [(*p, np.array(v, float)) for group,v in groups for p in group]
+        arrows = [([208,y,z],[92,y,z]) for y in (-200,-160) for z in (-120,40)]
+        arrows += [([208,-60,z],[101.5,-60,z]) for z in (-200,-180)]
+        inputs = [*old,*[(p,c,m) for p,c,m,v in new]]
+        placements = [[p,c,m[:3,3].tolist(),m[:3,:3].ravel().tolist()] for p,c,m in inputs]
+        shift = np.array([[0,0,0]]*len(old)+[v for p,c,m,v in new])
+        marks = draw.marks(placements,shift)
+        return draw.step(temp/'left.png',index,old,new,[.55,-.5,-1],arrows=arrows,rings=marks,boxparts=[])
     image = draw.auto(temp/'plate.png', index, old, groups, step['eye'], up=up,
                       whole=bool(step.get('join')) or name in plan.get('mates', {}),
-                      boxparts=tray(step['refs']), hand=step.get('arrows', ()), W=1400,H=1120)
+                      boxparts=tray(step['refs']), view=not name.endswith('-centre'), hand=step.get('arrows', ()), W=1400,H=1120)
     print(index,name,draw.REPORT.get(index),flush=True)
     if 'detail' in step:
         image = section(image,step['detail'],step['eye'],step.get('flip'))

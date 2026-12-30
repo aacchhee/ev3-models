@@ -881,14 +881,16 @@
       "refs": [
         56,
         57,
-        58
+        58,
+        36
       ],
       "pull": [
         [
           [
             56,
             57,
-            58
+            58,
+            36
           ],
           [
             83,
@@ -899,16 +901,16 @@
       ],
       "text": [
         [
-          "Count from the front. Push pins from inside into holes 5, 6 and 11."
+          "Count from the front. Put four black pins into holes 5, 6, 10 and 11 from inside."
         ],
         [
-          "Tell forfra. Sett pinner innenfra i hull 5, 6 og 11."
+          "Tell forfra. Sett fire svarte pinner innenfra i hull 5, 6, 10 og 11."
         ],
         [
-          "Считайте спереди. Изнутри вставьте штифты в отверстия 5, 6 и 11."
+          "Считайте спереди. Изнутри вставьте четыре чёрных штифта в отверстия 5, 6, 10 и 11."
         ],
         [
-          "Zähle von vorn. Stecke von innen Stifte in Loch 5, 6 und 11."
+          "Zähle von vorn. Stecke von innen vier schwarze Stifte in Loch 5, 6, 10 und 11."
         ]
       ],
       "eye": [
@@ -960,7 +962,8 @@
         55,
         56,
         57,
-        58
+        58,
+        36
       ]
     },
     {
@@ -1004,6 +1007,7 @@
         56,
         57,
         58,
+        36,
         61
       ]
     },
@@ -1050,6 +1054,7 @@
         56,
         57,
         58,
+        36,
         61,
         62
       ]
@@ -1095,6 +1100,7 @@
         56,
         57,
         58,
+        36,
         61,
         62,
         66,
@@ -1122,20 +1128,20 @@
       ],
       "text": [
         [
-          "Push a 3L axle from outside through holes 4 and 12 of each white beam.",
-          "Centre them with 1L on each side."
+          "Stand the beam on edge. Put 3L axles through holes 4 and 12 from the front.",
+          "Leave 1L on both sides. Keep the ends level until both gears are on."
         ],
         [
-          "Skyv en 3L-aksel utenfra gjennom hull 4 og 12 i hver hvite bjelke.",
-          "Sentrer dem med 1L på hver side."
+          "Sett bjelken på kant. Sett 3L-aksler gjennom hull 4 og 12 forfra.",
+          "La 1L stå ut på begge sider. Hold endene vannrett til begge tannhjulene er på."
         ],
         [
-          "Снаружи вставьте по оси 3L в отверстия 4 и 12 каждой белой балки.",
-          "Выровняйте, оставив по 1L с обеих сторон."
+          "Поставьте балку на ребро. Вставьте оси 3L в отверстия 4 и 12, считая спереди.",
+          "Оставьте с обеих сторон по 1L. Держите оси горизонтально до установки обеих шестерён."
         ],
         [
-          "Schiebe von außen je eine 3L-Achse durch Loch 4 und 12 jedes weißen Balkens.",
-          "Zentriere sie mit je 1L auf beiden Seiten."
+          "Stelle den Balken hochkant. Stecke 3L-Achsen durch Loch 4 und 12 von vorn.",
+          "Lass beidseitig 1L frei. Halte die Achsen waagerecht, bis beide Zahnräder sitzen."
         ]
       ],
       "eye": [
@@ -1148,6 +1154,7 @@
         56,
         57,
         58,
+        36,
         61,
         62,
         66,
@@ -1188,16 +1195,16 @@
       ],
       "text": [
         [
-          "From inside, press both bushes against the white beam."
+          "Brace the outside ends with a finger. Press the bushes flush on the inside, one at a time."
         ],
         [
-          "Trykk begge bøssingene inn til den hvite bjelken fra innsiden."
+          "Støtt de ytre endene med en finger. Trykk bøssingene helt inn på innsiden, én om gangen."
         ],
         [
-          "Изнутри прижмите обе втулки к белой балке."
+          "Придержите наружные концы пальцем. Изнутри по очереди наденьте втулки до упора."
         ],
         [
-          "Drücke beide Buchsen von innen an den weißen Balken."
+          "Stütze die äußeren Enden mit dem Finger. Drücke innen eine Buchse nach der anderen bündig auf."
         ]
       ],
       "eye": [
@@ -1210,6 +1217,7 @@
         56,
         57,
         58,
+        36,
         61,
         62,
         66,
@@ -1222,8 +1230,8 @@
         "kind": "cutaway",
         "axis": 73,
         "show": [
-          55,
-          74
+          74,
+          55
         ],
         "eye": [
           0,
@@ -1233,17 +1241,19 @@
       }
     },
     {
-      "id": "right-rear-stud",
+      "id": "right-gears",
       "refs": [
-        36
+        81,
+        82
       ],
       "pull": [
         [
           [
-            36
+            81,
+            82
           ],
           [
-            83,
+            -83,
             0,
             0
           ]
@@ -1251,28 +1261,59 @@
       ],
       "text": [
         [
-          "Count 10 from the front of the white beam. Insert a black pin from inside."
+          "Hold each bush against the beam. Fit a 24-tooth gear on the outside until the axle end is flush.",
+          "Check both gears turn freely."
         ],
         [
-          "Tell til 10 forfra på den hvite bjelken. Sett inn en svart pinne innenfra."
+          "Hold hver bøssing mot bjelken. Sett på et tannhjul med 24 tenner utenfra til akselenden ligger i flukt.",
+          "Sjekk at begge dreier fritt."
         ],
         [
-          "Отсчитайте 10 спереди на белой балке. Изнутри вставьте штифт."
+          "Прижмите втулку к балке. Снаружи наденьте шестерню с 24 зубьями вровень с концом оси.",
+          "Проверьте, что обе шестерни свободно вращаются."
         ],
         [
-          "Zähle am weißen Balken von vorn bis 10. Stecke von innen einen schwarzen Stift ein."
+          "Halte jede Buchse am Balken. Drücke außen je ein Zahnrad mit 24 Zähnen bündig auf das Achsende.",
+          "Beide Räder müssen sich frei drehen."
         ]
       ],
       "eye": [
-        1,
-        -0.45,
-        0.5
+        -1,
+        -0.48,
+        -0.6
+      ],
+      "arrows": [
+        [
+          [
+            -211,
+            0,
+            -80
+          ],
+          [
+            -153,
+            0,
+            -80
+          ]
+        ],
+        [
+          [
+            -211,
+            0,
+            80
+          ],
+          [
+            -153,
+            0,
+            80
+          ]
+        ]
       ],
       "only": [
         55,
         56,
         57,
         58,
+        36,
         61,
         62,
         66,
@@ -1282,7 +1323,21 @@
         75,
         74,
         76
-      ]
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 73,
+        "show": [
+          74,
+          55,
+          81
+        ],
+        "eye": [
+          0,
+          0,
+          -1
+        ]
+      }
     },
     {
       "id": "right-rear",
@@ -1303,19 +1358,19 @@
       ],
       "text": [
         [
-          "From inside, put the bottom hole of an 11L post onto the pin.",
+          "From inside, put the bottom hole of an 11L post on pin 10 from the front.",
           "Keep it upright until step 32 locks it."
         ],
         [
-          "Trykk det nederste hullet på en 11L-stolpe på pinnen innenfra.",
+          "Sett nederste hull på en 11L-stolpe på pinne 10 forfra, fra innsiden.",
           "Hold den loddrett til trinn 32 låser den."
         ],
         [
-          "Изнутри наденьте стойку 11L нижним отверстием на штифт.",
+          "Изнутри наденьте стойку 11L нижним отверстием на штифт в отверстии 10 спереди.",
           "Держите вертикально до закрепления на шаге 32."
         ],
         [
-          "Setze von innen das unterste Loch eines 11L-Pfostens auf den Stift.",
+          "Setze von innen das unterste Loch eines 11L-Pfostens auf den Stift in Loch 10 von vorn.",
           "Halte ihn senkrecht, bis Schritt 32 ihn sichert."
         ]
       ],
@@ -1329,6 +1384,7 @@
         56,
         57,
         58,
+        36,
         61,
         62,
         66,
@@ -1338,7 +1394,8 @@
         75,
         74,
         76,
-        36
+        81,
+        82
       ]
     },
     {
@@ -1380,6 +1437,7 @@
         56,
         57,
         58,
+        36,
         61,
         62,
         66,
@@ -1389,7 +1447,8 @@
         75,
         74,
         76,
-        36,
+        81,
+        82,
         11
       ],
       "detail": {
@@ -1997,6 +2056,7 @@
         56,
         57,
         58,
+        36,
         61,
         62,
         66,
@@ -2006,7 +2066,8 @@
         75,
         74,
         76,
-        36,
+        81,
+        82,
         11,
         23,
         120,
@@ -2079,6 +2140,7 @@
         56,
         57,
         58,
+        36,
         61,
         62,
         66,
@@ -2088,7 +2150,8 @@
         75,
         74,
         76,
-        36,
+        81,
+        82,
         11,
         23,
         120,
@@ -2124,6 +2187,7 @@
             56,
             57,
             58,
+            36,
             61,
             62,
             66,
@@ -2133,7 +2197,8 @@
             75,
             74,
             76,
-            36,
+            81,
+            82,
             11,
             23,
             120,
@@ -2197,6 +2262,7 @@
         56,
         57,
         58,
+        36,
         61,
         62,
         66,
@@ -2206,7 +2272,8 @@
         75,
         74,
         76,
-        36,
+        81,
+        82,
         11,
         23,
         120,
@@ -2294,20 +2361,20 @@
       ],
       "text": [
         [
-          "From the left, push the 10L axles into the cross hole and the round hole behind it.",
-          "Leave both ends equally long."
+          "From the left, slide a 10L axle through the cross hole and another through the round hole behind it.",
+          "Centre both. Keep them horizontal and brace the ends through step 37."
         ],
         [
-          "Skyv 10L-akslene fra venstre inn i krysshullet og det runde hullet bak.",
-          "La like mye stikke ut på begge sider."
+          "Skyv en 10L-aksel fra venstre gjennom krysshullet og en til gjennom det runde hullet bak.",
+          "Sentrer begge. Hold dem vannrett og støtt endene til og med trinn 37."
         ],
         [
-          "Слева вставьте оси 10L в крестовое отверстие и круглое за ним.",
-          "Выровняйте концы с обеих сторон."
+          "Слева вставьте ось 10L в крестовое отверстие, ещё одну в круглое позади него.",
+          "Выровняйте обе. Держите их горизонтально и придерживайте концы до конца шага 37."
         ],
         [
-          "Schiebe von links die 10L-Achsen ins Kreuzloch und ins Rundloch dahinter.",
-          "Lass beide Enden gleich weit überstehen."
+          "Schiebe von links je eine 10L-Achse durch das Kreuzloch und durch das Rundloch dahinter.",
+          "Richte beide mittig aus. Halte sie waagerecht und stütze die Enden bis einschließlich Schritt 37."
         ]
       ],
       "eye": [
@@ -2521,16 +2588,20 @@
       ],
       "text": [
         [
-          "Slide the eyes in from the left, below ports 1–4. Use holes 6 and 7 of the right grey beam, counting from the front."
+          "Hold the yellow beams against the bushes. Slide both axles into holes 6 and 7 of the right grey beam from the front.",
+          "Support both lower ends. Leave half a stud for each cap."
         ],
         [
-          "Skyv øynene inn fra venstre under portene 1–4. Bruk hull 6 og 7 forfra på høyre grå bjelke."
+          "Hold de gule bjelkene mot bøssingene. Skyv akslene inn i hull 6 og 7 forfra på høyre grå bjelke.",
+          "Støtt begge nedre ender. La en halv knott stikke ut til hver halvbøssing."
         ],
         [
-          "Слева вставьте глаза под портами 1–4. На правой серой балке отсчитайте отверстия 6 и 7 спереди."
+          "Прижмите жёлтые балки к втулкам. Вставьте обе оси в отверстия 6 и 7 правой серой балки, считая спереди.",
+          "Подоприте оба нижних конца. Оставьте по полмодуля для полувтулок."
         ],
         [
-          "Schiebe die Augen von links unter die Anschlüsse 1–4. Nimm am rechten grauen Balken Loch 6 und 7 von vorn."
+          "Halte die gelben Balken an den Buchsen. Schiebe die Achsen in Loch 6 und 7 des rechten grauen Balkens von vorn gezählt.",
+          "Stütze beide unteren Enden. Lass jeweils eine halbe Noppe für die Halbbuchse frei."
         ]
       ],
       "eye": [
@@ -2571,16 +2642,20 @@
       ],
       "text": [
         [
-          "Support the eyes. From the right, push two half bushes flush with the ends."
+          "Hold both upper ends. Fit the two half bushes flush on the right below the rail.",
+          "Keep the right side down. Support both caps on folded card and seat the yellow beams until step 71."
         ],
         [
-          "Støtt øynene. Trykk to halvbøssinger inn fra høyre i flukt med endene."
+          "Hold begge øvre ender. Sett begge halvbøssingene plant på høyre side under bjelken.",
+          "Hold høyre side ned. Støtt begge halvbøssingene på brettet kartong og hold de gule bjelkene på plass til trinn 71."
         ],
         [
-          "Придержите глаза. Справа наденьте две полувтулки вровень с концами."
+          "Придержите оба верхних конца. Справа под балкой поставьте обе полувтулки вровень с концами осей.",
+          "Оставьте правый бок внизу. До шага 71 подоприте обе полувтулки сложенным картоном и прижмите жёлтые балки."
         ],
         [
-          "Stütze die Augen. Drücke von rechts zwei Halbbuchsen bündig auf."
+          "Halte beide oberen Enden. Drücke rechts unter dem Balken die Halbbuchsen bündig auf.",
+          "Lass die rechte Seite unten. Stütze beide Halbbuchsen bis Schritt 71 mit gefaltetem Karton und halte die gelben Balken anliegend."
         ]
       ],
       "eye": [
@@ -2957,14 +3032,16 @@
       "refs": [
         52,
         53,
-        54
+        54,
+        34
       ],
       "pull": [
         [
           [
             52,
             53,
-            54
+            54,
+            34
           ],
           [
             -83,
@@ -2975,16 +3052,16 @@
       ],
       "text": [
         [
-          "Count from the front. Push pins from inside into holes 5, 6 and 11."
+          "Count from the front. Put four black pins into holes 5, 6, 10 and 11 from inside."
         ],
         [
-          "Tell forfra. Sett pinner innenfra i hull 5, 6 og 11."
+          "Tell forfra. Sett fire svarte pinner innenfra i hull 5, 6, 10 og 11."
         ],
         [
-          "Считайте спереди. Изнутри вставьте штифты в отверстия 5, 6 и 11."
+          "Считайте спереди. Изнутри вставьте четыре чёрных штифта в отверстия 5, 6, 10 и 11."
         ],
         [
-          "Zähle von vorn. Stecke von innen Stifte in Loch 5, 6 und 11."
+          "Zähle von vorn. Stecke von innen vier schwarze Stifte in Loch 5, 6, 10 und 11."
         ]
       ],
       "eye": [
@@ -3036,7 +3113,8 @@
         51,
         52,
         53,
-        54
+        54,
+        34
       ]
     },
     {
@@ -3080,6 +3158,7 @@
         52,
         53,
         54,
+        34,
         59
       ]
     },
@@ -3126,6 +3205,7 @@
         52,
         53,
         54,
+        34,
         59,
         60
       ]
@@ -3171,6 +3251,7 @@
         52,
         53,
         54,
+        34,
         59,
         60,
         63,
@@ -3198,20 +3279,20 @@
       ],
       "text": [
         [
-          "Push a 3L axle from outside through holes 4 and 12 of each white beam.",
-          "Centre them with 1L on each side."
+          "Stand the beam on edge. Put 3L axles through holes 4 and 12 from the front.",
+          "Leave 1L on both sides. Keep the ends level until both gears are on."
         ],
         [
-          "Skyv en 3L-aksel utenfra gjennom hull 4 og 12 i hver hvite bjelke.",
-          "Sentrer dem med 1L på hver side."
+          "Sett bjelken på kant. Sett 3L-aksler gjennom hull 4 og 12 forfra.",
+          "La 1L stå ut på begge sider. Hold endene vannrett til begge tannhjulene er på."
         ],
         [
-          "Снаружи вставьте по оси 3L в отверстия 4 и 12 каждой белой балки.",
-          "Выровняйте, оставив по 1L с обеих сторон."
+          "Поставьте балку на ребро. Вставьте оси 3L в отверстия 4 и 12, считая спереди.",
+          "Оставьте с обеих сторон по 1L. Держите оси горизонтально до установки обеих шестерён."
         ],
         [
-          "Schiebe von außen je eine 3L-Achse durch Loch 4 und 12 jedes weißen Balkens.",
-          "Zentriere sie mit je 1L auf beiden Seiten."
+          "Stelle den Balken hochkant. Stecke 3L-Achsen durch Loch 4 und 12 von vorn.",
+          "Lass beidseitig 1L frei. Halte die Achsen waagerecht, bis beide Zahnräder sitzen."
         ]
       ],
       "eye": [
@@ -3224,6 +3305,7 @@
         52,
         53,
         54,
+        34,
         59,
         60,
         63,
@@ -3264,16 +3346,16 @@
       ],
       "text": [
         [
-          "From inside, press both bushes against the white beam."
+          "Brace the outside ends with a finger. Press the bushes flush on the inside, one at a time."
         ],
         [
-          "Trykk begge bøssingene inn til den hvite bjelken fra innsiden."
+          "Støtt de ytre endene med en finger. Trykk bøssingene helt inn på innsiden, én om gangen."
         ],
         [
-          "Изнутри прижмите обе втулки к белой балке."
+          "Придержите наружные концы пальцем. Изнутри по очереди наденьте втулки до упора."
         ],
         [
-          "Drücke beide Buchsen von innen an den weißen Balken."
+          "Stütze die äußeren Enden mit dem Finger. Drücke innen eine Buchse nach der anderen bündig auf."
         ]
       ],
       "eye": [
@@ -3286,6 +3368,7 @@
         52,
         53,
         54,
+        34,
         59,
         60,
         63,
@@ -3298,8 +3381,8 @@
         "kind": "cutaway",
         "axis": 69,
         "show": [
-          51,
-          70
+          70,
+          51
         ],
         "eye": [
           0,
@@ -3309,17 +3392,19 @@
       }
     },
     {
-      "id": "left-rear-stud",
+      "id": "left-gears",
       "refs": [
-        34
+        79,
+        80
       ],
       "pull": [
         [
           [
-            34
+            79,
+            80
           ],
           [
-            -83,
+            83,
             0,
             0
           ]
@@ -3327,28 +3412,59 @@
       ],
       "text": [
         [
-          "Count 10 from the front of the white beam. Insert a black pin from inside."
+          "Hold each bush against the beam. Fit a 24-tooth gear on the outside until the axle end is flush.",
+          "Check both gears turn freely."
         ],
         [
-          "Tell til 10 forfra på den hvite bjelken. Sett inn en svart pinne innenfra."
+          "Hold hver bøssing mot bjelken. Sett på et tannhjul med 24 tenner utenfra til akselenden ligger i flukt.",
+          "Sjekk at begge dreier fritt."
         ],
         [
-          "Отсчитайте 10 спереди на белой балке. Изнутри вставьте штифт."
+          "Прижмите втулку к балке. Снаружи наденьте шестерню с 24 зубьями вровень с концом оси.",
+          "Проверьте, что обе шестерни свободно вращаются."
         ],
         [
-          "Zähle am weißen Balken von vorn bis 10. Stecke von innen einen schwarzen Stift ein."
+          "Halte jede Buchse am Balken. Drücke außen je ein Zahnrad mit 24 Zähnen bündig auf das Achsende.",
+          "Beide Räder müssen sich frei drehen."
         ]
       ],
       "eye": [
-        -1,
-        -0.45,
-        0.5
+        1,
+        -0.48,
+        -0.6
+      ],
+      "arrows": [
+        [
+          [
+            211,
+            0,
+            -80
+          ],
+          [
+            153,
+            0,
+            -80
+          ]
+        ],
+        [
+          [
+            211,
+            0,
+            80
+          ],
+          [
+            153,
+            0,
+            80
+          ]
+        ]
       ],
       "only": [
         51,
         52,
         53,
         54,
+        34,
         59,
         60,
         63,
@@ -3358,7 +3474,21 @@
         71,
         70,
         72
-      ]
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 69,
+        "show": [
+          70,
+          51,
+          79
+        ],
+        "eye": [
+          0,
+          0,
+          -1
+        ]
+      }
     },
     {
       "id": "left-rear",
@@ -3379,19 +3509,19 @@
       ],
       "text": [
         [
-          "From inside, put the bottom hole of an 11L post onto the pin.",
+          "From inside, put the bottom hole of an 11L post on pin 10 from the front.",
           "Keep it upright until step 70 locks it."
         ],
         [
-          "Trykk det nederste hullet på en 11L-stolpe på pinnen innenfra.",
+          "Sett nederste hull på en 11L-stolpe på pinne 10 forfra, fra innsiden.",
           "Hold den loddrett til trinn 70 låser den."
         ],
         [
-          "Изнутри наденьте стойку 11L нижним отверстием на штифт.",
+          "Изнутри наденьте стойку 11L нижним отверстием на штифт в отверстии 10 спереди.",
           "Держите вертикально до закрепления на шаге 70."
         ],
         [
-          "Setze von innen das unterste Loch eines 11L-Pfostens auf den Stift.",
+          "Setze von innen das unterste Loch eines 11L-Pfostens auf den Stift in Loch 10 von vorn.",
           "Halte ihn senkrecht, bis Schritt 70 ihn sichert."
         ]
       ],
@@ -3405,6 +3535,7 @@
         52,
         53,
         54,
+        34,
         59,
         60,
         63,
@@ -3414,7 +3545,8 @@
         71,
         70,
         72,
-        34
+        79,
+        80
       ]
     },
     {
@@ -3456,6 +3588,7 @@
         52,
         53,
         54,
+        34,
         59,
         60,
         63,
@@ -3465,7 +3598,8 @@
         71,
         70,
         72,
-        34,
+        79,
+        80,
         10
       ],
       "detail": {
@@ -4073,6 +4207,7 @@
         52,
         53,
         54,
+        34,
         59,
         60,
         63,
@@ -4082,7 +4217,8 @@
         71,
         70,
         72,
-        34,
+        79,
+        80,
         10,
         22,
         110,
@@ -4155,6 +4291,7 @@
         52,
         53,
         54,
+        34,
         59,
         60,
         63,
@@ -4164,7 +4301,8 @@
         71,
         70,
         72,
-        34,
+        79,
+        80,
         10,
         22,
         110,
@@ -4200,6 +4338,7 @@
             52,
             53,
             54,
+            34,
             59,
             60,
             63,
@@ -4209,7 +4348,8 @@
             71,
             70,
             72,
-            34,
+            79,
+            80,
             10,
             22,
             110,
@@ -4240,20 +4380,24 @@
       ],
       "text": [
         [
-          "From the left, fit the four pins in the top and bottom holes as before.",
-          "Guide both eye axles into holes 6 and 7 from the front at the same time."
+          "With the caps supported, check both axles project equally above the yellow beams.",
+          "Fit the four left pins into the top and bottom holes.",
+          "Guide both axles into holes 6 and 7 from the front at once."
         ],
         [
-          "Sett inn de fire pinnene fra venstre i øverste og nederste hull som før.",
-          "Før samtidig begge øyeakslene inn i hull 6 og 7 forfra."
+          "Støtt halvbøssingene og sjekk at akslene står like høyt over de gule bjelkene.",
+          "Sett de fire venstre pinnene i øverste og nederste hull.",
+          "Før samtidig akslene inn i hull 6 og 7 forfra."
         ],
         [
-          "Слева вставьте четыре штифта в верхние и нижние отверстия, как раньше.",
-          "Одновременно направьте обе оси глаз в отверстия 6 и 7 спереди."
+          "Подоприте полувтулки и проверьте одинаковый выступ осей над жёлтыми балками.",
+          "Вставьте четыре левых штифта в верхние и нижние отверстия.",
+          "Одновременно направьте оси в отверстия 6 и 7 спереди."
         ],
         [
-          "Setze von links die vier Stifte wie zuvor in die oberen und unteren Löcher.",
-          "Führe zugleich die beiden Augenachsen in Loch 6 und 7 von vorn."
+          "Stütze die Halbbuchsen und prüfe den gleichen Überstand beider Achsen über den gelben Balken.",
+          "Stecke die vier linken Stifte in die oberen und unteren Löcher.",
+          "Führe die Achsen zugleich in Loch 6 und 7 von vorne."
         ]
       ],
       "eye": [
@@ -4273,6 +4417,7 @@
         52,
         53,
         54,
+        34,
         59,
         60,
         63,
@@ -4282,7 +4427,8 @@
         71,
         70,
         72,
-        34,
+        79,
+        80,
         10,
         22,
         110,
@@ -4326,16 +4472,16 @@
       ],
       "text": [
         [
-          "From the left, press half bushes on flush with both ends."
+          "Press both left half bushes on flush. Remove the card and check both axles stay centred."
         ],
         [
-          "Trykk halvbøssinger på fra venstre i flukt med endene."
+          "Trykk begge venstre halvbøssinger på i flukt. Ta bort kartongen og sjekk at akslene er sentrert."
         ],
         [
-          "Слева наденьте полувтулки вровень с обоими концами."
+          "Слева наденьте полувтулки вровень с концами осей. Уберите картон и проверьте центровку осей."
         ],
         [
-          "Schiebe die Halbbuchsen von links bündig auf beide Enden."
+          "Drücke links beide Halbbuchsen bündig auf. Nimm den Karton weg und prüfe, ob beide Achsen mittig bleiben."
         ]
       ],
       "eye": [
@@ -4385,21 +4531,21 @@
       ],
       "text": [
         [
-          "From outside, slide the 40-tooth gear against the white beam. Line up the cross as shown."
+          "From outside, slide the 40-tooth gear against the white beam. Turn both small gears to mesh as you slide it on."
         ],
         [
-          "Skyv tannhjulet med 40 tenner inn til den hvite bjelken utenfra. Rett inn krysset som vist."
+          "Skyv tannhjulet med 40 tenner inn til den hvite bjelken utenfra. Vri de små hjulene så tennene griper."
         ],
         [
-          "Снаружи наденьте шестерню с 40 зубьями до белой балки. Выровняйте крест, как показано."
+          "Снаружи наденьте шестерню с 40 зубьями до белой балки. Поворачивайте малые шестерни до зацепления."
         ],
         [
-          "Schiebe das Zahnrad mit 40 Zähnen von außen an den weißen Balken. Richte das Kreuz wie gezeigt aus."
+          "Schiebe das Zahnrad mit 40 Zähnen von außen an den weißen Balken. Drehe beide kleinen Räder, bis die Zähne greifen."
         ]
       ],
       "eye": [
         1,
-        -0.39,
+        -1.25,
         -0.55
       ],
       "chapter": [
@@ -4425,83 +4571,32 @@
       }
     },
     {
-      "id": "left-gears",
-      "refs": [
-        79,
-        80
-      ],
-      "pull": [
-        [
-          [
-            79,
-            80
-          ],
-          [
-            86,
-            0,
-            0
-          ]
-        ]
-      ],
+      "id": "left-align",
+      "refs": [],
+      "pull": [],
       "text": [
         [
-          "From outside, fit both 24-tooth gears against the white beam. Turn the short axles to mesh the teeth."
+          "Look straight at the three gears. Match the two small gears hole for hole.",
+          "If they differ, slide the big gear out, align the small ones and mesh again."
         ],
         [
-          "Sett begge tannhjulene med 24 tenner mot den hvite bjelken utenfra. Vri de korte akslene så tennene griper."
+          "Se rett på de tre tannhjulene. Hullene i de to små hjulene skal stå likt.",
+          "Er de ulike, trekk ut det store hjulet, rett inn de små og sett det store på igjen."
         ],
         [
-          "Снаружи наденьте обе шестерни с 24 зубьями до белой балки. Поверните короткие оси для зацепления."
+          "Посмотрите прямо на три шестерни. Отверстия обеих малых шестерён должны совпадать по наклону.",
+          "При несовпадении снимите большую шестерню, выровняйте малые и верните большую на место."
         ],
         [
-          "Schiebe beide Zahnräder mit 24 Zähnen von außen an den weißen Balken. Drehe die kurzen Achsen, bis die Zähne greifen."
+          "Schau gerade auf die drei Zahnräder. Die Löcher der beiden kleinen Räder müssen gleich stehen.",
+          "Bei einem Versatz ziehe das große Rad ab, richte die kleinen aus und stecke es wieder auf."
         ]
       ],
       "eye": [
         1,
         -0.39,
         -0.55
-      ],
-      "arrows": [
-        [
-          [
-            211,
-            0,
-            -80
-          ],
-          [
-            153,
-            0,
-            -80
-          ]
-        ],
-        [
-          [
-            211,
-            0,
-            80
-          ],
-          [
-            153,
-            0,
-            80
-          ]
-        ]
-      ],
-      "detail": {
-        "kind": "cutaway",
-        "axis": 69,
-        "show": [
-          70,
-          51,
-          79
-        ],
-        "eye": [
-          0,
-          0,
-          -1
-        ]
-      }
+      ]
     },
     {
       "id": "left-cranks",
@@ -4684,21 +4779,21 @@
       ],
       "text": [
         [
-          "From outside, slide the 40-tooth gear against the white beam. Line up the cross as shown."
+          "From outside, slide the 40-tooth gear against the white beam. Turn both small gears to mesh as you slide it on."
         ],
         [
-          "Skyv tannhjulet med 40 tenner inn til den hvite bjelken utenfra. Rett inn krysset som vist."
+          "Skyv tannhjulet med 40 tenner inn til den hvite bjelken utenfra. Vri de små hjulene så tennene griper."
         ],
         [
-          "Снаружи наденьте шестерню с 40 зубьями до белой балки. Выровняйте крест, как показано."
+          "Снаружи наденьте шестерню с 40 зубьями до белой балки. Поворачивайте малые шестерни до зацепления."
         ],
         [
-          "Schiebe das Zahnrad mit 40 Zähnen von außen an den weißen Balken. Richte das Kreuz wie gezeigt aus."
+          "Schiebe das Zahnrad mit 40 Zähnen von außen an den weißen Balken. Drehe beide kleinen Räder, bis die Zähne greifen."
         ]
       ],
       "eye": [
         -1,
-        -0.39,
+        -1.25,
         -0.55
       ],
       "chapter": [
@@ -4724,83 +4819,32 @@
       }
     },
     {
-      "id": "right-gears",
-      "refs": [
-        81,
-        82
-      ],
-      "pull": [
-        [
-          [
-            81,
-            82
-          ],
-          [
-            -86,
-            0,
-            0
-          ]
-        ]
-      ],
+      "id": "right-align",
+      "refs": [],
+      "pull": [],
       "text": [
         [
-          "From outside, fit both 24-tooth gears against the white beam. Turn the short axles to mesh the teeth."
+          "Look straight at the three gears. Match the two small gears hole for hole.",
+          "If they differ, slide the big gear out, align the small ones and mesh again."
         ],
         [
-          "Sett begge tannhjulene med 24 tenner mot den hvite bjelken utenfra. Vri de korte akslene så tennene griper."
+          "Se rett på de tre tannhjulene. Hullene i de to små hjulene skal stå likt.",
+          "Er de ulike, trekk ut det store hjulet, rett inn de små og sett det store på igjen."
         ],
         [
-          "Снаружи наденьте обе шестерни с 24 зубьями до белой балки. Поверните короткие оси для зацепления."
+          "Посмотрите прямо на три шестерни. Отверстия обеих малых шестерён должны совпадать по наклону.",
+          "При несовпадении снимите большую шестерню, выровняйте малые и верните большую на место."
         ],
         [
-          "Schiebe beide Zahnräder mit 24 Zähnen von außen an den weißen Balken. Drehe die kurzen Achsen, bis die Zähne greifen."
+          "Schau gerade auf die drei Zahnräder. Die Löcher der beiden kleinen Räder müssen gleich stehen.",
+          "Bei einem Versatz ziehe das große Rad ab, richte die kleinen aus und stecke es wieder auf."
         ]
       ],
       "eye": [
         -1,
         -0.39,
         -0.55
-      ],
-      "arrows": [
-        [
-          [
-            -211,
-            0,
-            -80
-          ],
-          [
-            -153,
-            0,
-            -80
-          ]
-        ],
-        [
-          [
-            -211,
-            0,
-            80
-          ],
-          [
-            -153,
-            0,
-            80
-          ]
-        ]
-      ],
-      "detail": {
-        "kind": "cutaway",
-        "axis": 73,
-        "show": [
-          74,
-          55,
-          81
-        ],
-        "eye": [
-          0,
-          0,
-          -1
-        ]
-      }
+      ]
     },
     {
       "id": "right-cranks",
@@ -5219,6 +5263,7 @@
             52,
             53,
             54,
+            34,
             59,
             60,
             63,
@@ -5228,7 +5273,8 @@
             71,
             70,
             72,
-            34,
+            79,
+            80,
             10,
             22,
             110,
@@ -5250,8 +5296,6 @@
             4,
             5,
             77,
-            79,
-            80,
             83,
             84,
             85,

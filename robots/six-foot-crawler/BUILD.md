@@ -296,26 +296,26 @@ Unter Modelldateien unten findest du walk.py, turn.py und phase.py. Lade eine Da
 ### 9 / 88
 
 <table><tr>
-<td align="center"><img alt="2780" width="88" src="../../studio/guides/own/parts/2780-0.webp"><br><strong>3×</strong><br>2780</td>
+<td align="center"><img alt="2780" width="88" src="../../studio/guides/own/parts/2780-0.webp"><br><strong>4×</strong><br>2780</td>
 </tr></table>
 
 ![9](guide/9.webp)
 
 **EN**
 
-1. Count from the front. Push pins from inside into holes 5, 6 and 11.
+1. Count from the front. Put four black pins into holes 5, 6, 10 and 11 from inside.
 
 **NB**
 
-1. Tell forfra. Sett pinner innenfra i hull 5, 6 og 11.
+1. Tell forfra. Sett fire svarte pinner innenfra i hull 5, 6, 10 og 11.
 
 **RU**
 
-1. Считайте спереди. Изнутри вставьте штифты в отверстия 5, 6 и 11.
+1. Считайте спереди. Изнутри вставьте четыре чёрных штифта в отверстия 5, 6, 10 и 11.
 
 **DE**
 
-1. Zähle von vorn. Stecke von innen Stifte in Loch 5, 6 und 11.
+1. Zähle von vorn. Stecke von innen vier schwarze Stifte in Loch 5, 6, 10 und 11.
 
 ### 10 / 88
 
@@ -423,23 +423,23 @@ Unter Modelldateien unten findest du walk.py, turn.py und phase.py. Lade eine Da
 
 **EN**
 
-1. Push a 3L axle from outside through holes 4 and 12 of each white beam.
-2. Centre them with 1L on each side.
+1. Stand the beam on edge. Put 3L axles through holes 4 and 12 from the front.
+2. Leave 1L on both sides. Keep the ends level until both gears are on.
 
 **NB**
 
-1. Skyv en 3L-aksel utenfra gjennom hull 4 og 12 i hver hvite bjelke.
-2. Sentrer dem med 1L på hver side.
+1. Sett bjelken på kant. Sett 3L-aksler gjennom hull 4 og 12 forfra.
+2. La 1L stå ut på begge sider. Hold endene vannrett til begge tannhjulene er på.
 
 **RU**
 
-1. Снаружи вставьте по оси 3L в отверстия 4 и 12 каждой белой балки.
-2. Выровняйте, оставив по 1L с обеих сторон.
+1. Поставьте балку на ребро. Вставьте оси 3L в отверстия 4 и 12, считая спереди.
+2. Оставьте с обеих сторон по 1L. Держите оси горизонтально до установки обеих шестерён.
 
 **DE**
 
-1. Schiebe von außen je eine 3L-Achse durch Loch 4 und 12 jedes weißen Balkens.
-2. Zentriere sie mit je 1L auf beiden Seiten.
+1. Stelle den Balken hochkant. Stecke 3L-Achsen durch Loch 4 und 12 von vorn.
+2. Lass beidseitig 1L frei. Halte die Achsen waagerecht, bis beide Zahnräder sitzen.
 
 ### 15 / 88
 
@@ -451,43 +451,47 @@ Unter Modelldateien unten findest du walk.py, turn.py und phase.py. Lade eine Da
 
 **EN**
 
-1. From inside, press both bushes against the white beam.
+1. Brace the outside ends with a finger. Press the bushes flush on the inside, one at a time.
 
 **NB**
 
-1. Trykk begge bøssingene inn til den hvite bjelken fra innsiden.
+1. Støtt de ytre endene med en finger. Trykk bøssingene helt inn på innsiden, én om gangen.
 
 **RU**
 
-1. Изнутри прижмите обе втулки к белой балке.
+1. Придержите наружные концы пальцем. Изнутри по очереди наденьте втулки до упора.
 
 **DE**
 
-1. Drücke beide Buchsen von innen an den weißen Balken.
+1. Stütze die äußeren Enden mit dem Finger. Drücke innen eine Buchse nach der anderen bündig auf.
 
 ### 16 / 88
 
 <table><tr>
-<td align="center"><img alt="2780" width="88" src="../../studio/guides/own/parts/2780-0.webp"><br><strong>1×</strong><br>2780</td>
+<td align="center"><img alt="3648b" width="88" src="../../studio/guides/own/parts/3648b-72.webp"><br><strong>2×</strong><br>3648b</td>
 </tr></table>
 
 ![16](guide/16.webp)
 
 **EN**
 
-1. Count 10 from the front of the white beam. Insert a black pin from inside.
+1. Hold each bush against the beam. Fit a 24-tooth gear on the outside until the axle end is flush.
+2. Check both gears turn freely.
 
 **NB**
 
-1. Tell til 10 forfra på den hvite bjelken. Sett inn en svart pinne innenfra.
+1. Hold hver bøssing mot bjelken. Sett på et tannhjul med 24 tenner utenfra til akselenden ligger i flukt.
+2. Sjekk at begge dreier fritt.
 
 **RU**
 
-1. Отсчитайте 10 спереди на белой балке. Изнутри вставьте штифт.
+1. Прижмите втулку к балке. Снаружи наденьте шестерню с 24 зубьями вровень с концом оси.
+2. Проверьте, что обе шестерни свободно вращаются.
 
 **DE**
 
-1. Zähle am weißen Balken von vorn bis 10. Stecke von innen einen schwarzen Stift ein.
+1. Halte jede Buchse am Balken. Drücke außen je ein Zahnrad mit 24 Zähnen bündig auf das Achsende.
+2. Beide Räder müssen sich frei drehen.
 
 ### 17 / 88
 
@@ -499,22 +503,22 @@ Unter Modelldateien unten findest du walk.py, turn.py und phase.py. Lade eine Da
 
 **EN**
 
-1. From inside, put the bottom hole of an 11L post onto the pin.
+1. From inside, put the bottom hole of an 11L post on pin 10 from the front.
 2. Keep it upright until step 32 locks it.
 
 **NB**
 
-1. Trykk det nederste hullet på en 11L-stolpe på pinnen innenfra.
+1. Sett nederste hull på en 11L-stolpe på pinne 10 forfra, fra innsiden.
 2. Hold den loddrett til trinn 32 låser den.
 
 **RU**
 
-1. Изнутри наденьте стойку 11L нижним отверстием на штифт.
+1. Изнутри наденьте стойку 11L нижним отверстием на штифт в отверстии 10 спереди.
 2. Держите вертикально до закрепления на шаге 32.
 
 **DE**
 
-1. Setze von innen das unterste Loch eines 11L-Pfostens auf den Stift.
+1. Setze von innen das unterste Loch eines 11L-Pfostens auf den Stift in Loch 10 von vorn.
 2. Halte ihn senkrecht, bis Schritt 32 ihn sichert.
 
 ### 18 / 88
@@ -920,23 +924,23 @@ Unter Modelldateien unten findest du walk.py, turn.py und phase.py. Lade eine Da
 
 **EN**
 
-1. From the left, push the 10L axles into the cross hole and the round hole behind it.
-2. Leave both ends equally long.
+1. From the left, slide a 10L axle through the cross hole and another through the round hole behind it.
+2. Centre both. Keep them horizontal and brace the ends through step 37.
 
 **NB**
 
-1. Skyv 10L-akslene fra venstre inn i krysshullet og det runde hullet bak.
-2. La like mye stikke ut på begge sider.
+1. Skyv en 10L-aksel fra venstre gjennom krysshullet og en til gjennom det runde hullet bak.
+2. Sentrer begge. Hold dem vannrett og støtt endene til og med trinn 37.
 
 **RU**
 
-1. Слева вставьте оси 10L в крестовое отверстие и круглое за ним.
-2. Выровняйте концы с обеих сторон.
+1. Слева вставьте ось 10L в крестовое отверстие, ещё одну в круглое позади него.
+2. Выровняйте обе. Держите их горизонтально и придерживайте концы до конца шага 37.
 
 **DE**
 
-1. Schiebe von links die 10L-Achsen ins Kreuzloch und ins Rundloch dahinter.
-2. Lass beide Enden gleich weit überstehen.
+1. Schiebe von links je eine 10L-Achse durch das Kreuzloch und durch das Rundloch dahinter.
+2. Richte beide mittig aus. Halte sie waagerecht und stütze die Enden bis einschließlich Schritt 37.
 
 ### 35 / 88
 
@@ -1017,19 +1021,23 @@ Unter Modelldateien unten findest du walk.py, turn.py und phase.py. Lade eine Da
 
 **EN**
 
-1. Slide the eyes in from the left, below ports 1–4. Use holes 6 and 7 of the right grey beam, counting from the front.
+1. Hold the yellow beams against the bushes. Slide both axles into holes 6 and 7 of the right grey beam from the front.
+2. Support both lower ends. Leave half a stud for each cap.
 
 **NB**
 
-1. Skyv øynene inn fra venstre under portene 1–4. Bruk hull 6 og 7 forfra på høyre grå bjelke.
+1. Hold de gule bjelkene mot bøssingene. Skyv akslene inn i hull 6 og 7 forfra på høyre grå bjelke.
+2. Støtt begge nedre ender. La en halv knott stikke ut til hver halvbøssing.
 
 **RU**
 
-1. Слева вставьте глаза под портами 1–4. На правой серой балке отсчитайте отверстия 6 и 7 спереди.
+1. Прижмите жёлтые балки к втулкам. Вставьте обе оси в отверстия 6 и 7 правой серой балки, считая спереди.
+2. Подоприте оба нижних конца. Оставьте по полмодуля для полувтулок.
 
 **DE**
 
-1. Schiebe die Augen von links unter die Anschlüsse 1–4. Nimm am rechten grauen Balken Loch 6 und 7 von vorn.
+1. Halte die gelben Balken an den Buchsen. Schiebe die Achsen in Loch 6 und 7 des rechten grauen Balkens von vorn gezählt.
+2. Stütze beide unteren Enden. Lass jeweils eine halbe Noppe für die Halbbuchse frei.
 
 ### 39 / 88
 
@@ -1041,19 +1049,23 @@ Unter Modelldateien unten findest du walk.py, turn.py und phase.py. Lade eine Da
 
 **EN**
 
-1. Support the eyes. From the right, push two half bushes flush with the ends.
+1. Hold both upper ends. Fit the two half bushes flush on the right below the rail.
+2. Keep the right side down. Support both caps on folded card and seat the yellow beams until step 71.
 
 **NB**
 
-1. Støtt øynene. Trykk to halvbøssinger inn fra høyre i flukt med endene.
+1. Hold begge øvre ender. Sett begge halvbøssingene plant på høyre side under bjelken.
+2. Hold høyre side ned. Støtt begge halvbøssingene på brettet kartong og hold de gule bjelkene på plass til trinn 71.
 
 **RU**
 
-1. Придержите глаза. Справа наденьте две полувтулки вровень с концами.
+1. Придержите оба верхних конца. Справа под балкой поставьте обе полувтулки вровень с концами осей.
+2. Оставьте правый бок внизу. До шага 71 подоприте обе полувтулки сложенным картоном и прижмите жёлтые балки.
 
 **DE**
 
-1. Stütze die Augen. Drücke von rechts zwei Halbbuchsen bündig auf.
+1. Halte beide oberen Enden. Drücke rechts unter dem Balken die Halbbuchsen bündig auf.
+2. Lass die rechte Seite unten. Stütze beide Halbbuchsen bis Schritt 71 mit gefaltetem Karton und halte die gelben Balken anliegend.
 
 ### 40 / 88
 
@@ -1231,26 +1243,26 @@ Unter Modelldateien unten findest du walk.py, turn.py und phase.py. Lade eine Da
 ### 47 / 88
 
 <table><tr>
-<td align="center"><img alt="2780" width="88" src="../../studio/guides/own/parts/2780-0.webp"><br><strong>3×</strong><br>2780</td>
+<td align="center"><img alt="2780" width="88" src="../../studio/guides/own/parts/2780-0.webp"><br><strong>4×</strong><br>2780</td>
 </tr></table>
 
 ![47](guide/47.webp)
 
 **EN**
 
-1. Count from the front. Push pins from inside into holes 5, 6 and 11.
+1. Count from the front. Put four black pins into holes 5, 6, 10 and 11 from inside.
 
 **NB**
 
-1. Tell forfra. Sett pinner innenfra i hull 5, 6 og 11.
+1. Tell forfra. Sett fire svarte pinner innenfra i hull 5, 6, 10 og 11.
 
 **RU**
 
-1. Считайте спереди. Изнутри вставьте штифты в отверстия 5, 6 и 11.
+1. Считайте спереди. Изнутри вставьте четыре чёрных штифта в отверстия 5, 6, 10 и 11.
 
 **DE**
 
-1. Zähle von vorn. Stecke von innen Stifte in Loch 5, 6 und 11.
+1. Zähle von vorn. Stecke von innen vier schwarze Stifte in Loch 5, 6, 10 und 11.
 
 ### 48 / 88
 
@@ -1358,23 +1370,23 @@ Unter Modelldateien unten findest du walk.py, turn.py und phase.py. Lade eine Da
 
 **EN**
 
-1. Push a 3L axle from outside through holes 4 and 12 of each white beam.
-2. Centre them with 1L on each side.
+1. Stand the beam on edge. Put 3L axles through holes 4 and 12 from the front.
+2. Leave 1L on both sides. Keep the ends level until both gears are on.
 
 **NB**
 
-1. Skyv en 3L-aksel utenfra gjennom hull 4 og 12 i hver hvite bjelke.
-2. Sentrer dem med 1L på hver side.
+1. Sett bjelken på kant. Sett 3L-aksler gjennom hull 4 og 12 forfra.
+2. La 1L stå ut på begge sider. Hold endene vannrett til begge tannhjulene er på.
 
 **RU**
 
-1. Снаружи вставьте по оси 3L в отверстия 4 и 12 каждой белой балки.
-2. Выровняйте, оставив по 1L с обеих сторон.
+1. Поставьте балку на ребро. Вставьте оси 3L в отверстия 4 и 12, считая спереди.
+2. Оставьте с обеих сторон по 1L. Держите оси горизонтально до установки обеих шестерён.
 
 **DE**
 
-1. Schiebe von außen je eine 3L-Achse durch Loch 4 und 12 jedes weißen Balkens.
-2. Zentriere sie mit je 1L auf beiden Seiten.
+1. Stelle den Balken hochkant. Stecke 3L-Achsen durch Loch 4 und 12 von vorn.
+2. Lass beidseitig 1L frei. Halte die Achsen waagerecht, bis beide Zahnräder sitzen.
 
 ### 53 / 88
 
@@ -1386,43 +1398,47 @@ Unter Modelldateien unten findest du walk.py, turn.py und phase.py. Lade eine Da
 
 **EN**
 
-1. From inside, press both bushes against the white beam.
+1. Brace the outside ends with a finger. Press the bushes flush on the inside, one at a time.
 
 **NB**
 
-1. Trykk begge bøssingene inn til den hvite bjelken fra innsiden.
+1. Støtt de ytre endene med en finger. Trykk bøssingene helt inn på innsiden, én om gangen.
 
 **RU**
 
-1. Изнутри прижмите обе втулки к белой балке.
+1. Придержите наружные концы пальцем. Изнутри по очереди наденьте втулки до упора.
 
 **DE**
 
-1. Drücke beide Buchsen von innen an den weißen Balken.
+1. Stütze die äußeren Enden mit dem Finger. Drücke innen eine Buchse nach der anderen bündig auf.
 
 ### 54 / 88
 
 <table><tr>
-<td align="center"><img alt="2780" width="88" src="../../studio/guides/own/parts/2780-0.webp"><br><strong>1×</strong><br>2780</td>
+<td align="center"><img alt="3648b" width="88" src="../../studio/guides/own/parts/3648b-72.webp"><br><strong>2×</strong><br>3648b</td>
 </tr></table>
 
 ![54](guide/54.webp)
 
 **EN**
 
-1. Count 10 from the front of the white beam. Insert a black pin from inside.
+1. Hold each bush against the beam. Fit a 24-tooth gear on the outside until the axle end is flush.
+2. Check both gears turn freely.
 
 **NB**
 
-1. Tell til 10 forfra på den hvite bjelken. Sett inn en svart pinne innenfra.
+1. Hold hver bøssing mot bjelken. Sett på et tannhjul med 24 tenner utenfra til akselenden ligger i flukt.
+2. Sjekk at begge dreier fritt.
 
 **RU**
 
-1. Отсчитайте 10 спереди на белой балке. Изнутри вставьте штифт.
+1. Прижмите втулку к балке. Снаружи наденьте шестерню с 24 зубьями вровень с концом оси.
+2. Проверьте, что обе шестерни свободно вращаются.
 
 **DE**
 
-1. Zähle am weißen Balken von vorn bis 10. Stecke von innen einen schwarzen Stift ein.
+1. Halte jede Buchse am Balken. Drücke außen je ein Zahnrad mit 24 Zähnen bündig auf das Achsende.
+2. Beide Räder müssen sich frei drehen.
 
 ### 55 / 88
 
@@ -1434,22 +1450,22 @@ Unter Modelldateien unten findest du walk.py, turn.py und phase.py. Lade eine Da
 
 **EN**
 
-1. From inside, put the bottom hole of an 11L post onto the pin.
+1. From inside, put the bottom hole of an 11L post on pin 10 from the front.
 2. Keep it upright until step 70 locks it.
 
 **NB**
 
-1. Trykk det nederste hullet på en 11L-stolpe på pinnen innenfra.
+1. Sett nederste hull på en 11L-stolpe på pinne 10 forfra, fra innsiden.
 2. Hold den loddrett til trinn 70 låser den.
 
 **RU**
 
-1. Изнутри наденьте стойку 11L нижним отверстием на штифт.
+1. Изнутри наденьте стойку 11L нижним отверстием на штифт в отверстии 10 спереди.
 2. Держите вертикально до закрепления на шаге 70.
 
 **DE**
 
-1. Setze von innen das unterste Loch eines 11L-Pfostens auf den Stift.
+1. Setze von innen das unterste Loch eines 11L-Pfostens auf den Stift in Loch 10 von vorn.
 2. Halte ihn senkrecht, bis Schritt 70 ihn sichert.
 
 ### 56 / 88
@@ -1803,23 +1819,27 @@ Unter Modelldateien unten findest du walk.py, turn.py und phase.py. Lade eine Da
 
 **EN**
 
-1. From the left, fit the four pins in the top and bottom holes as before.
-2. Guide both eye axles into holes 6 and 7 from the front at the same time.
+1. With the caps supported, check both axles project equally above the yellow beams.
+2. Fit the four left pins into the top and bottom holes.
+3. Guide both axles into holes 6 and 7 from the front at once.
 
 **NB**
 
-1. Sett inn de fire pinnene fra venstre i øverste og nederste hull som før.
-2. Før samtidig begge øyeakslene inn i hull 6 og 7 forfra.
+1. Støtt halvbøssingene og sjekk at akslene står like høyt over de gule bjelkene.
+2. Sett de fire venstre pinnene i øverste og nederste hull.
+3. Før samtidig akslene inn i hull 6 og 7 forfra.
 
 **RU**
 
-1. Слева вставьте четыре штифта в верхние и нижние отверстия, как раньше.
-2. Одновременно направьте обе оси глаз в отверстия 6 и 7 спереди.
+1. Подоприте полувтулки и проверьте одинаковый выступ осей над жёлтыми балками.
+2. Вставьте четыре левых штифта в верхние и нижние отверстия.
+3. Одновременно направьте оси в отверстия 6 и 7 спереди.
 
 **DE**
 
-1. Setze von links die vier Stifte wie zuvor in die oberen und unteren Löcher.
-2. Führe zugleich die beiden Augenachsen in Loch 6 und 7 von vorn.
+1. Stütze die Halbbuchsen und prüfe den gleichen Überstand beider Achsen über den gelben Balken.
+2. Stecke die vier linken Stifte in die oberen und unteren Löcher.
+3. Führe die Achsen zugleich in Loch 6 und 7 von vorne.
 
 ### 71 / 88
 
@@ -1831,19 +1851,19 @@ Unter Modelldateien unten findest du walk.py, turn.py und phase.py. Lade eine Da
 
 **EN**
 
-1. From the left, press half bushes on flush with both ends.
+1. Press both left half bushes on flush. Remove the card and check both axles stay centred.
 
 **NB**
 
-1. Trykk halvbøssinger på fra venstre i flukt med endene.
+1. Trykk begge venstre halvbøssinger på i flukt. Ta bort kartongen og sjekk at akslene er sentrert.
 
 **RU**
 
-1. Слева наденьте полувтулки вровень с обоими концами.
+1. Слева наденьте полувтулки вровень с концами осей. Уберите картон и проверьте центровку осей.
 
 **DE**
 
-1. Schiebe die Halbbuchsen von links bündig auf beide Enden.
+1. Drücke links beide Halbbuchsen bündig auf. Nimm den Karton weg und prüfe, ob beide Achsen mittig bleiben.
 
 ### 72 / 88
 
@@ -1855,43 +1875,44 @@ Unter Modelldateien unten findest du walk.py, turn.py und phase.py. Lade eine Da
 
 **EN**
 
-1. From outside, slide the 40-tooth gear against the white beam. Line up the cross as shown.
+1. From outside, slide the 40-tooth gear against the white beam. Turn both small gears to mesh as you slide it on.
 
 **NB**
 
-1. Skyv tannhjulet med 40 tenner inn til den hvite bjelken utenfra. Rett inn krysset som vist.
+1. Skyv tannhjulet med 40 tenner inn til den hvite bjelken utenfra. Vri de små hjulene så tennene griper.
 
 **RU**
 
-1. Снаружи наденьте шестерню с 40 зубьями до белой балки. Выровняйте крест, как показано.
+1. Снаружи наденьте шестерню с 40 зубьями до белой балки. Поворачивайте малые шестерни до зацепления.
 
 **DE**
 
-1. Schiebe das Zahnrad mit 40 Zähnen von außen an den weißen Balken. Richte das Kreuz wie gezeigt aus.
+1. Schiebe das Zahnrad mit 40 Zähnen von außen an den weißen Balken. Drehe beide kleinen Räder, bis die Zähne greifen.
 
 ### 73 / 88
 
-<table><tr>
-<td align="center"><img alt="3648b" width="88" src="../../studio/guides/own/parts/3648b-72.webp"><br><strong>2×</strong><br>3648b</td>
-</tr></table>
 
 ![73](guide/73.webp)
 
 **EN**
 
-1. From outside, fit both 24-tooth gears against the white beam. Turn the short axles to mesh the teeth.
+1. Look straight at the three gears. Match the two small gears hole for hole.
+2. If they differ, slide the big gear out, align the small ones and mesh again.
 
 **NB**
 
-1. Sett begge tannhjulene med 24 tenner mot den hvite bjelken utenfra. Vri de korte akslene så tennene griper.
+1. Se rett på de tre tannhjulene. Hullene i de to små hjulene skal stå likt.
+2. Er de ulike, trekk ut det store hjulet, rett inn de små og sett det store på igjen.
 
 **RU**
 
-1. Снаружи наденьте обе шестерни с 24 зубьями до белой балки. Поверните короткие оси для зацепления.
+1. Посмотрите прямо на три шестерни. Отверстия обеих малых шестерён должны совпадать по наклону.
+2. При несовпадении снимите большую шестерню, выровняйте малые и верните большую на место.
 
 **DE**
 
-1. Schiebe beide Zahnräder mit 24 Zähnen von außen an den weißen Balken. Drehe die kurzen Achsen, bis die Zähne greifen.
+1. Schau gerade auf die drei Zahnräder. Die Löcher der beiden kleinen Räder müssen gleich stehen.
+2. Bei einem Versatz ziehe das große Rad ab, richte die kleinen aus und stecke es wieder auf.
 
 ### 74 / 88
 
@@ -2003,43 +2024,44 @@ Unter Modelldateien unten findest du walk.py, turn.py und phase.py. Lade eine Da
 
 **EN**
 
-1. From outside, slide the 40-tooth gear against the white beam. Line up the cross as shown.
+1. From outside, slide the 40-tooth gear against the white beam. Turn both small gears to mesh as you slide it on.
 
 **NB**
 
-1. Skyv tannhjulet med 40 tenner inn til den hvite bjelken utenfra. Rett inn krysset som vist.
+1. Skyv tannhjulet med 40 tenner inn til den hvite bjelken utenfra. Vri de små hjulene så tennene griper.
 
 **RU**
 
-1. Снаружи наденьте шестерню с 40 зубьями до белой балки. Выровняйте крест, как показано.
+1. Снаружи наденьте шестерню с 40 зубьями до белой балки. Поворачивайте малые шестерни до зацепления.
 
 **DE**
 
-1. Schiebe das Zahnrad mit 40 Zähnen von außen an den weißen Balken. Richte das Kreuz wie gezeigt aus.
+1. Schiebe das Zahnrad mit 40 Zähnen von außen an den weißen Balken. Drehe beide kleinen Räder, bis die Zähne greifen.
 
 ### 79 / 88
 
-<table><tr>
-<td align="center"><img alt="3648b" width="88" src="../../studio/guides/own/parts/3648b-72.webp"><br><strong>2×</strong><br>3648b</td>
-</tr></table>
 
 ![79](guide/79.webp)
 
 **EN**
 
-1. From outside, fit both 24-tooth gears against the white beam. Turn the short axles to mesh the teeth.
+1. Look straight at the three gears. Match the two small gears hole for hole.
+2. If they differ, slide the big gear out, align the small ones and mesh again.
 
 **NB**
 
-1. Sett begge tannhjulene med 24 tenner mot den hvite bjelken utenfra. Vri de korte akslene så tennene griper.
+1. Se rett på de tre tannhjulene. Hullene i de to små hjulene skal stå likt.
+2. Er de ulike, trekk ut det store hjulet, rett inn de små og sett det store på igjen.
 
 **RU**
 
-1. Снаружи наденьте обе шестерни с 24 зубьями до белой балки. Поверните короткие оси для зацепления.
+1. Посмотрите прямо на три шестерни. Отверстия обеих малых шестерён должны совпадать по наклону.
+2. При несовпадении снимите большую шестерню, выровняйте малые и верните большую на место.
 
 **DE**
 
-1. Schiebe beide Zahnräder mit 24 Zähnen von außen an den weißen Balken. Drehe die kurzen Achsen, bis die Zähne greifen.
+1. Schau gerade auf die drei Zahnräder. Die Löcher der beiden kleinen Räder müssen gleich stehen.
+2. Bei einem Versatz ziehe das große Rad ab, richte die kleinen aus und stecke es wieder auf.
 
 ### 80 / 88
 
