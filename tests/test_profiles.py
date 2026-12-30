@@ -127,7 +127,7 @@ def fixture(cls, name):
     if cls.profile.lesson == "scorpion":
         hardware["buttons"] = [4]
         if name == "react":
-            hardware["inputs"] = {1: (16, [0, 100, 100]), 4: (33, [0, 0, 0])}
+            hardware["inputs"] = {1: (16, [0, 100, 100]), 4: (33, [4, 0, 0, 0])}
         if name == "await_request":
             hardware["inputs"] = {1: (16, [0, 100]), 4: (33, [4, 0, 0])}
         if name in ("snap", "tail", "crawl", "follow_red", "react"):
