@@ -4069,23 +4069,23 @@ Baue das Fahrgestell ohne Aufsatz. Manche Nahansichten blenden frühere Teile un
 **EN**
 
 1. Open dock.py from Model files below with Open code in Brick Studio.
-2. Test the box as in PYTHON.md. Set it 5 cm ahead of the bumper. Leave both red sockets empty.
-3. Run on the EV3. Tap centre at “Press center”.
+2. With both red sockets empty, set the box tested in PYTHON.md 5 cm ahead of the bumper.
+3. Run on the EV3 and tap centre at “Press center”.
 
 **NB**
 
 1. Åpne dock.py fra Modellfiler nederst med Åpne kode i Brick Studio.
-2. Test esken som i PYTHON.md. Sett den 5 cm foran støtfangeren. La begge røde uttak stå tomme.
-3. Kjør på EV3. Trykk kort på midtknappen ved «Press center».
+2. La de røde uttakene stå tomme og sett esken du testet i PYTHON.md 5 cm foran støtfangeren.
+3. Kjør på EV3 og trykk kort på midtknappen ved «Press center».
 
 **RU**
 
-1. Внизу в разделе «Файлы модели» возьмите dock.py. В Brick Studio выберите «Открыть код».
-2. Проверьте коробку по PYTHON.md. Поставьте её в 5 см перед бампером. Оба красных гнезда оставьте пустыми.
-3. Запустите на EV3. При «Press center» нажмите и отпустите центральную кнопку.
+1. В Brick Studio откройте dock.py из «Файлов модели» внизу кнопкой «Открыть код».
+2. Оставьте красные гнёзда пустыми и поставьте проверенную по PYTHON.md коробку в 5 см перед бампером.
+3. Запустите на EV3 и при «Press center» нажмите и отпустите центральную кнопку.
 
 **DE**
 
 1. Öffne dock.py aus Modelldateien unten in Brick Studio mit Code öffnen.
-2. Prüfe den Karton wie in PYTHON.md. Stelle ihn 5 cm vor die Stoßstange. Lass beide roten Aufnahmen frei.
-3. Starte auf dem EV3. Drücke bei „Press center“ kurz die Mitteltaste.
+2. Lass beide roten Aufnahmen frei und stelle den nach PYTHON.md geprüften Karton 5 cm vor die Stoßstange.
+3. Starte auf dem EV3 und drücke bei „Press center“ kurz die Mitteltaste.

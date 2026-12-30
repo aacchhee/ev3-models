@@ -17,7 +17,10 @@
         "4": "infrared"
       },
       "optional": "",
-      "drive": ["B", "C"],
+      "drive": [
+        "B",
+        "C"
+      ],
       "front": "minus"
     }
   ]
