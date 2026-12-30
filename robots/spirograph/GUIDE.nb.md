@@ -20,7 +20,7 @@ Velg en rund tusj med diameter 8,0–8,1 mm, lengde 100–140 mm og vekt 6–10 
 
 Se fra kablene mot papiret. Fargene viser de svarte ledningene. Blå A går til øvre venstre motor, grønn D til nedre høyre og oransje C til skiven.
 
-Trekk ut ledningene før hver tegning. Rett begge pinnene rett frem langs skinnene. Gjenta 62–63, 80–84. Start valgt fil uten penn og vent på forhåndsvisningen.
+Stopp og trekk ut kablene etter hver tur. Brudd i streken eller flyttet prikk betyr glidning. Bytt løs teip. Behold faste røde strimler og prikken. Sett på nytt papir. Gjenta 63 og 80–84. Start filen uten penn.
 
 Lad under portene 1–4. Bytt batteripakken eller seks AA-batterier nedenfra i trinn 86–87.
 
@@ -387,7 +387,7 @@ Omlegging av veiledningen og tegninger ved Andrey Chesnokov
 
 ![40](guide/40.webp)
 
-1. Finn det ledige runde hullet under motor A i hver lang bjelke.
+1. Tell forfra. Bruk hull 8 i begge 13L-skinnene under A.
 2. Skyv den svarte akselen inn utenfra øverst og den grå nederst.
 3. La 8 mm stikke inn øverst og 4 mm nederst.
 
@@ -426,7 +426,7 @@ Omlegging av veiledningen og tegninger ved Andrey Chesnokov
 ![44](guide/44.webp)
 
 1. Tre de runde hullene på akslene.
-2. Begge kryss skal peke rett opp under det ytre motorfestet.
+2. Hold kryssene loddrett under motorfestet, ett hull bak de runde endene.
 
 ## 45 / 87
 
@@ -476,7 +476,7 @@ Omlegging av veiledningen og tegninger ved Andrey Chesnokov
 
 ![49](guide/49.webp)
 
-1. Finn det ledige runde hullet under motor D i hver lang bjelke.
+1. Tell forfra. Bruk hull 8 i begge 13L-skinnene under D.
 2. Skyv den svarte akselen inn utenfra øverst og den grå nederst.
 3. La 8 mm stikke inn øverst og 4 mm nederst.
 
@@ -515,7 +515,7 @@ Omlegging av veiledningen og tegninger ved Andrey Chesnokov
 ![53](guide/53.webp)
 
 1. Tre de runde hullene på akslene.
-2. Begge kryss skal peke rett opp under det ytre motorfestet.
+2. Hold kryssene loddrett under motorfestet, ett hull bak de runde endene.
 
 ## 54 / 87
 
@@ -607,7 +607,7 @@ Omlegging av veiledningen og tegninger ved Andrey Chesnokov
 
 1. Sentrer papiret på 52 mm.
 2. Brett fire blå strimler over kanten mellom de røde. La 4 mm ligge oppå.
-3. Tegn en tynn strek over papir og kartong. Sjekk begge merkene etter hver tur.
+3. Tegn over papir og papp. Forkast forsøk med brutt strek eller flyttet prikk.
 
 ## 64 / 87
 
@@ -792,7 +792,7 @@ Omlegging av veiledningen og tegninger ved Andrey Chesnokov
 ![85](guide/85.webp)
 
 1. Last ned clover.py fra Modellfiler nederst. Velg Åpne kode i Brick Studio.
-2. Ved bildet, senk pennen. Hold hår, ermer og hender unna. Trykk høyre.
+2. Vent på Ready? RIGHT. Senk pennen. Hold avstand og trykk høyre.
 3. Midten stopper. Løft pennen når motorene stopper.
 
 [Meld fra om et problem](https://github.com/aacchhee/ev3-models/issues/new?title=Spirograph)
@@ -812,7 +812,7 @@ Omlegging av veiledningen og tegninger ved Andrey Chesnokov
 
 1. Støtt rammen og nå batteriet fra undersiden.
 2. Bytt det oppladbare batteriet eller seks AA-batterier og lukk låsene.
-3. Sett den opp. Sentrer nytt papir. Gjenta 62–63, 80–85 også etter avbrudd.
+3. Sett opp maskinen. Følg Oversikt for ny start og kjør valgt fil.
 
 ## Prosjekter
 

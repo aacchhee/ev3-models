@@ -35,10 +35,10 @@
       "Schau von den Kabeln zum Papier. Die Farben zeigen die Wege der schwarzen Kabel. Blau A führt zum Motor links oben, Grün D nach rechts unten und Orange C zum Teller."
     ],
     [
-      "Unplug before each drawing. Align both pins straight forward, parallel to the rails. Repeat 62–63, 80–84. Start the chosen file without the pen and wait for the preview.",
-      "Trekk ut ledningene før hver tegning. Rett begge pinnene rett frem langs skinnene. Gjenta 62–63, 80–84. Start valgt fil uten penn og vent på forhåndsvisningen.",
-      "Перед каждым рисунком отключи кабели. Направь оба штифта прямо вперёд параллельно балкам. Повтори 62–63, 80–84. Запусти выбранный файл без фломастера и дождись эскиза.",
-      "Zieh vor jeder Zeichnung die Kabel ab. Richte beide Stifte gerade nach vorn, parallel zu den Schienen. Wiederhole 62–63, 80–84. Starte die gewählte Datei ohne Stift und warte auf die Vorschau."
+      "After any run, stop and unplug. Reject a broken pencil line or a shifted tooth dot. Replace loose tape before drawing again. Keep sound red strips and the dot. Fit fresh paper, repeat 63 and 80–84. Start your file without the pen.",
+      "Stopp og trekk ut kablene etter hver tur. Brudd i streken eller flyttet prikk betyr glidning. Bytt løs teip. Behold faste røde strimler og prikken. Sett på nytt papir. Gjenta 63 og 80–84. Start filen uten penn.",
+      "После каждого пуска останови моторы и отключи кабели. Разрыв линии или сдвиг точки означает скольжение. Замени слабую ленту. Оставь прочные красные полоски и точку. Установи новую бумагу, повтори 63 и 80–84. Запусти свой файл без пера.",
+      "Nach jedem Lauf stoppen und Kabel abziehen. Bei versetzter Linie oder verrutschtem Punkt gilt der Versuch nicht. Ersetze loses Band. Lass feste rote Streifen und den Punkt dran. Frisches Papier einsetzen, 63 und 80–84 wiederholen. Starte deine Datei ohne Stift."
     ],
     [
       "Charge below ports 1–4. Change the pack or six AA cells from underneath in steps 86–87.",
@@ -452,10 +452,10 @@
     },
     {
       "text": [
-        "Find the free round hole under motor A on each long rail.\nFrom outside push the black axle through the upper rail and the grey through the lower.\nLeave just 8 mm inside above and 4 mm inside below.",
-        "Finn det ledige runde hullet under motor A i hver lang bjelke.\nSkyv den svarte akselen inn utenfra øverst og den grå nederst.\nLa 8 mm stikke inn øverst og 4 mm nederst.",
-        "Найди свободное круглое отверстие под мотором A на каждой длинной балке.\nСнаружи вставь чёрную ось в верхнюю балку, серую в нижнюю.\nОставь внутри 8 мм сверху и 4 мм снизу.",
-        "Such unter Motor A in beiden langen Balken das freie runde Loch.\nSchieb von außen oben die schwarze Achse ein, unten die graue.\nLass innen oben 8 mm und unten 4 mm frei."
+        "Count from the front. Use hole 8 in each 13L rail below A.\nFrom outside push the black axle through the upper rail and the grey through the lower.\nLeave just 8 mm inside above and 4 mm inside below.",
+        "Tell forfra. Bruk hull 8 i begge 13L-skinnene under A.\nSkyv den svarte akselen inn utenfra øverst og den grå nederst.\nLa 8 mm stikke inn øverst og 4 mm nederst.",
+        "Считай спереди. Под A используй отверстие 8 в обеих балках 13L.\nСнаружи вставь чёрную ось в верхнюю балку, серую в нижнюю.\nОставь внутри 8 мм сверху и 4 мм снизу.",
+        "Zähl von vorn. Nimm Loch 8 beider 13L-Schienen unter A.\nSchieb von außen oben die schwarze Achse ein, unten die graue.\nLass innen oben 8 mm und unten 4 mm frei."
       ],
       "parts": "3706-0:1 32073-71:1"
     },
@@ -488,10 +488,10 @@
     },
     {
       "text": [
-        "Slide both round holes over the axles.\nPoint both crosses straight up under the outer motor lug.",
-        "Tre de runde hullene på akslene.\nBegge kryss skal peke rett opp under det ytre motorfestet.",
-        "Надень соединители круглыми отверстиями на оси.\nОба креста направь вверх под внешним ушком мотора.",
-        "Schieb die runden Löcher auf die Achsen.\nBeide Kreuze zeigen genau unter der äußeren Motoröse nach oben."
+        "Slide both round holes over the axles.\nKeep the crosses upright under the motor lug, one hole behind the round ends.",
+        "Tre de runde hullene på akslene.\nHold kryssene loddrett under motorfestet, ett hull bak de runde endene.",
+        "Надень соединители круглыми отверстиями на оси.\nНаправь кресты вверх под ушком мотора, на одно отверстие позади круглых концов.",
+        "Schieb die runden Löcher auf die Achsen.\nDie Kreuze zeigen unter der Motorlasche nach oben, ein Loch hinter den runden Enden."
       ],
       "parts": "6536-71:2"
     },
@@ -533,10 +533,10 @@
     },
     {
       "text": [
-        "Find the free round hole under motor D on each long rail.\nFrom outside push the black axle through the upper rail and the grey through the lower.\nLeave just 8 mm inside above and 4 mm inside below.",
-        "Finn det ledige runde hullet under motor D i hver lang bjelke.\nSkyv den svarte akselen inn utenfra øverst og den grå nederst.\nLa 8 mm stikke inn øverst og 4 mm nederst.",
-        "Найди свободное круглое отверстие под мотором D на каждой длинной балке.\nСнаружи вставь чёрную ось в верхнюю балку, серую в нижнюю.\nОставь внутри 8 мм сверху и 4 мм снизу.",
-        "Such unter Motor D in beiden langen Balken das freie runde Loch.\nSchieb von außen oben die schwarze Achse ein, unten die graue.\nLass innen oben 8 mm und unten 4 mm frei."
+        "Count from the front. Use hole 8 in each 13L rail below D.\nFrom outside push the black axle through the upper rail and the grey through the lower.\nLeave just 8 mm inside above and 4 mm inside below.",
+        "Tell forfra. Bruk hull 8 i begge 13L-skinnene under D.\nSkyv den svarte akselen inn utenfra øverst og den grå nederst.\nLa 8 mm stikke inn øverst og 4 mm nederst.",
+        "Считай спереди. Под D используй отверстие 8 в обеих балках 13L.\nСнаружи вставь чёрную ось в верхнюю балку, серую в нижнюю.\nОставь внутри 8 мм сверху и 4 мм снизу.",
+        "Zähl von vorn. Nimm Loch 8 beider 13L-Schienen unter D.\nSchieb von außen oben die schwarze Achse ein, unten die graue.\nLass innen oben 8 mm und unten 4 mm frei."
       ],
       "parts": "3706-0:1 32073-71:1"
     },
@@ -569,10 +569,10 @@
     },
     {
       "text": [
-        "Slide both round holes over the axles.\nPoint both crosses straight up under the outer motor lug.",
-        "Tre de runde hullene på akslene.\nBegge kryss skal peke rett opp under det ytre motorfestet.",
-        "Надень соединители круглыми отверстиями на оси.\nОба креста направь вверх под внешним ушком мотора.",
-        "Schieb die runden Löcher auf die Achsen.\nBeide Kreuze zeigen genau unter der äußeren Motoröse nach oben."
+        "Slide both round holes over the axles.\nKeep the crosses upright under the motor lug, one hole behind the round ends.",
+        "Tre de runde hullene på akslene.\nHold kryssene loddrett under motorfestet, ett hull bak de runde endene.",
+        "Надень соединители круглыми отверстиями на оси.\nНаправь кресты вверх под ушком мотора, на одно отверстие позади круглых концов.",
+        "Schieb die runden Löcher auf die Achsen.\nDie Kreuze zeigen unter der Motorlasche nach oben, ein Loch hinter den runden Enden."
       ],
       "parts": "6536-71:2"
     },
@@ -659,10 +659,10 @@
     },
     {
       "text": [
-        "Centre the 52 mm paper.\nFold four blue strips over the rim between the red ones. Leave 4 mm on top.\nDraw a fine line across paper and card. Check both marks after every run.",
-        "Sentrer papiret på 52 mm.\nBrett fire blå strimler over kanten mellom de røde. La 4 mm ligge oppå.\nTegn en tynn strek over papir og kartong. Sjekk begge merkene etter hver tur.",
-        "Положи бумагу 52 мм по центру.\nЗагни через край четыре синие полоски между красными. Сверху оставь 4 мм.\nПроведи тонкую черту с бумаги на картон. После каждого пуска проверь обе метки.",
-        "Leg das Papier mit 52 mm mittig auf.\nFalte vier blaue Streifen zwischen den roten um den Rand. Lass oben 4 mm.\nZieh eine feine Linie vom Papier zur Pappe. Prüfe nach jedem Lauf beide Marken."
+        "Centre the 52 mm paper.\nFold four blue strips over the rim between the red ones. Leave 4 mm on top.\nDraw across paper and card. After each run reject a broken line or a shifted tooth dot.",
+        "Sentrer papiret på 52 mm.\nBrett fire blå strimler over kanten mellom de røde. La 4 mm ligge oppå.\nTegn over papir og papp. Forkast forsøk med brutt strek eller flyttet prikk.",
+        "Положи бумагу 52 мм по центру.\nЗагни через край четыре синие полоски между красными. Сверху оставь 4 мм.\nПроведи линию через бумагу и картон. Разрыв линии или сдвиг точки на зубце означает скольжение.",
+        "Leg das Papier mit 52 mm mittig auf.\nFalte vier blaue Streifen zwischen den roten um den Rand. Lass oben 4 mm.\nZieh eine Linie über Papier und Pappe. Knick oder versetzter Punkt am Zahn? Versuch verwerfen."
       ],
       "parts": ""
     },
@@ -857,10 +857,10 @@
     },
     {
       "text": [
-        "Download clover.py under Model files at the bottom. Choose Open code in Brick Studio.\nAt preview, lower pen. Hair, sleeves and hands clear. Press right.\nCentre stops. Lift pen when motors stop.",
-        "Last ned clover.py fra Modellfiler nederst. Velg Åpne kode i Brick Studio.\nVed bildet, senk pennen. Hold hår, ermer og hender unna. Trykk høyre.\nMidten stopper. Løft pennen når motorene stopper.",
-        "Скачайте clover.py внизу из «Файлов модели». В Brick Studio выберите «Открыть код».\nУвидев узор, опусти перо. Убери волосы, рукава и руки. Нажми вправо.\nЦентр — стоп. Подними перо после остановки моторов.",
-        "Lade clover.py unten unter Modelldateien. Wähle in Brick Studio „Code öffnen“.\nBei Vorschau Stift einsetzen. Haare, Ärmel und Hände weg. Rechts drücken.\nMitte stoppt. Stift erst bei Stillstand anheben."
+        "Download clover.py under Model files at the bottom. Choose Open code in Brick Studio.\nWait for Ready? RIGHT. Lower the pen. Keep clear and tap Right.\nCentre stops. Lift pen when motors stop.",
+        "Last ned clover.py fra Modellfiler nederst. Velg Åpne kode i Brick Studio.\nVent på Ready? RIGHT. Senk pennen. Hold avstand og trykk høyre.\nMidten stopper. Løft pennen når motorene stopper.",
+        "Скачайте clover.py внизу из «Файлов модели». В Brick Studio выберите «Открыть код».\nДождись Ready? RIGHT. Опусти перо. Убери руки и нажми вправо.\nЦентр — стоп. Подними перо после остановки моторов.",
+        "Lade clover.py unten unter Modelldateien. Wähle in Brick Studio „Code öffnen“.\nWarte auf Ready? RIGHT. Senk den Stift. Halte Abstand und drück rechts.\nMitte stoppt. Stift erst bei Stillstand anheben."
       ],
       "parts": ""
     },
@@ -876,10 +876,10 @@
     },
     {
       "text": [
-        "Support the frame and reach the battery from underneath.\nChange the pack or six AA cells and close the catches.\nStand upright. Centre fresh paper. Repeat 62–63, 80–85, also after any stop.",
-        "Støtt rammen og nå batteriet fra undersiden.\nBytt det oppladbare batteriet eller seks AA-batterier og lukk låsene.\nSett den opp. Sentrer nytt papir. Gjenta 62–63, 80–85 også etter avbrudd.",
-        "Придержи раму и доберись до батареи снизу.\nЗамени аккумулятор или шесть батареек AA и закрой защёлки.\nПоставь на ножки. Закрепи новый лист по центру. Повтори 62–63, 80–85 и после любой остановки.",
-        "Stütz den Rahmen und greif von unten ans Batteriefach.\nWechsle den Akku oder sechs AA-Zellen und schließ die Riegel.\nAufstellen, frisches Papier zentrieren. Auch nach Abbruch 62–63, 80–85 wiederholen."
+        "Support the frame and reach the battery from underneath.\nChange the pack or six AA cells and close the catches.\nStand upright. Reset as in Overview and run your chosen file.",
+        "Støtt rammen og nå batteriet fra undersiden.\nBytt det oppladbare batteriet eller seks AA-batterier og lukk låsene.\nSett opp maskinen. Følg Oversikt for ny start og kjør valgt fil.",
+        "Придержи раму и доберись до батареи снизу.\nЗамени аккумулятор или шесть батареек AA и закрой защёлки.\nПоставь машину прямо. Повтори подготовку из обзора и запусти выбранный файл.",
+        "Stütz den Rahmen und greif von unten ans Batteriefach.\nWechsle den Akku oder sechs AA-Zellen und schließ die Riegel.\nStell die Maschine aufrecht. Wie in der Übersicht neu einrichten und die gewählte Datei starten."
       ],
       "parts": "",
       "optional": 1

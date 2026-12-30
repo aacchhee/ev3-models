@@ -20,7 +20,7 @@ Choose a round felt pen 8.0–8.1 mm across, 100–140 mm long, 6–10 g without
 
 Look from the cables towards the paper. Black leads follow coloured routes. Blue A goes to the higher left motor, green D to the lower right and orange C to the table.
 
-Unplug before each drawing. Align both pins straight forward, parallel to the rails. Repeat 62–63, 80–84. Start the chosen file without the pen and wait for the preview.
+After any run, stop and unplug. Reject a broken pencil line or a shifted tooth dot. Replace loose tape before drawing again. Keep sound red strips and the dot. Fit fresh paper, repeat 63 and 80–84. Start your file without the pen.
 
 Charge below ports 1–4. Change the pack or six AA cells from underneath in steps 86–87.
 
@@ -387,7 +387,7 @@ Guide redesign and drawings by Andrey Chesnokov
 
 ![40](guide/40.webp)
 
-1. Find the free round hole under motor A on each long rail.
+1. Count from the front. Use hole 8 in each 13L rail below A.
 2. From outside push the black axle through the upper rail and the grey through the lower.
 3. Leave just 8 mm inside above and 4 mm inside below.
 
@@ -426,7 +426,7 @@ Guide redesign and drawings by Andrey Chesnokov
 ![44](guide/44.webp)
 
 1. Slide both round holes over the axles.
-2. Point both crosses straight up under the outer motor lug.
+2. Keep the crosses upright under the motor lug, one hole behind the round ends.
 
 ## 45 / 87
 
@@ -476,7 +476,7 @@ Guide redesign and drawings by Andrey Chesnokov
 
 ![49](guide/49.webp)
 
-1. Find the free round hole under motor D on each long rail.
+1. Count from the front. Use hole 8 in each 13L rail below D.
 2. From outside push the black axle through the upper rail and the grey through the lower.
 3. Leave just 8 mm inside above and 4 mm inside below.
 
@@ -515,7 +515,7 @@ Guide redesign and drawings by Andrey Chesnokov
 ![53](guide/53.webp)
 
 1. Slide both round holes over the axles.
-2. Point both crosses straight up under the outer motor lug.
+2. Keep the crosses upright under the motor lug, one hole behind the round ends.
 
 ## 54 / 87
 
@@ -607,7 +607,7 @@ Guide redesign and drawings by Andrey Chesnokov
 
 1. Centre the 52 mm paper.
 2. Fold four blue strips over the rim between the red ones. Leave 4 mm on top.
-3. Draw a fine line across paper and card. Check both marks after every run.
+3. Draw across paper and card. After each run reject a broken line or a shifted tooth dot.
 
 ## 64 / 87
 
@@ -792,7 +792,7 @@ Guide redesign and drawings by Andrey Chesnokov
 ![85](guide/85.webp)
 
 1. Download clover.py under Model files at the bottom. Choose Open code in Brick Studio.
-2. At preview, lower pen. Hair, sleeves and hands clear. Press right.
+2. Wait for Ready? RIGHT. Lower the pen. Keep clear and tap Right.
 3. Centre stops. Lift pen when motors stop.
 
 [Report a problem](https://github.com/aacchhee/ev3-models/issues/new?title=Spirograph)
@@ -812,7 +812,7 @@ Guide redesign and drawings by Andrey Chesnokov
 
 1. Support the frame and reach the battery from underneath.
 2. Change the pack or six AA cells and close the catches.
-3. Stand upright. Centre fresh paper. Repeat 62–63, 80–85, also after any stop.
+3. Stand upright. Reset as in Overview and run your chosen file.
 
 ## Projects
 

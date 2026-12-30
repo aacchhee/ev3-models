@@ -214,6 +214,6 @@ for n,f in enumerate(frames,1):
     save(image,str(n))
 write(draft/'reader.json',dict(kit='45544',steps=trays))
 spec=plan['cover']
-scene=[parts[k] for k in spec['refs']]+v.cables(plan,spec,parts)+[deck,paper,pen]
+scene=[parts[k] for k in spec['refs']]+v.cables(plan,spec,parts)+[deck,paper,pen,*grips]
 save(v.trim(v.draw.straight([(*a,True) for a in scene],spec['eye'],1650,1200)),'cover')
 if missing:raise ValueError(missing)

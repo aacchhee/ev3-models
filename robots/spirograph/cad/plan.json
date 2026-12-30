@@ -255,9 +255,9 @@
         5
       ],
       "eye": [
-        0.38,
-        -1,
-        0.56
+        0.53,
+        -0.75,
+        1
       ],
       "text": [
         [
@@ -284,7 +284,7 @@
           ],
           [
             0,
-            -81,
+            -175,
             0
           ]
         ]
@@ -633,8 +633,8 @@
       ],
       "eye": [
         -1,
-        -0.4,
-        0.36
+        -0.75,
+        0.92
       ],
       "text": [
         [
@@ -660,7 +660,7 @@
             53
           ],
           [
-            -110,
+            -215,
             0,
             0
           ]
@@ -674,8 +674,8 @@
       ],
       "eye": [
         -1,
-        -0.4,
-        0.36
+        -0.75,
+        0.92
       ],
       "text": [
         [
@@ -701,7 +701,7 @@
             52
           ],
           [
-            -89,
+            -215,
             0,
             0
           ]
@@ -716,8 +716,8 @@
       ],
       "eye": [
         -1,
-        -0.4,
-        0.36
+        -0.75,
+        0.92
       ],
       "text": [
         [
@@ -744,7 +744,7 @@
             42
           ],
           [
-            -69,
+            -215,
             0,
             0
           ]
@@ -759,8 +759,8 @@
       ],
       "eye": [
         -1,
-        -0.4,
-        0.36
+        -0.75,
+        0.92
       ],
       "text": [
         [
@@ -791,7 +791,7 @@
             58
           ],
           [
-            -49,
+            -215,
             0,
             0
           ]
@@ -1230,8 +1230,8 @@
       ],
       "eye": [
         -1,
-        -0.4,
-        0.36
+        -0.75,
+        0.92
       ],
       "text": [
         [
@@ -1258,7 +1258,7 @@
             40
           ],
           [
-            -67,
+            -215,
             0,
             0
           ]
@@ -1827,8 +1827,8 @@
       ],
       "eye": [
         1,
-        -0.4,
-        0.36
+        -0.75,
+        0.92
       ],
       "text": [
         [
@@ -1855,7 +1855,7 @@
             78
           ],
           [
-            67,
+            215,
             0,
             0
           ]
@@ -2087,22 +2087,22 @@
       ],
       "text": [
         [
-          "Find the free round hole under motor A on each long rail.",
+          "Count from the front. Use hole 8 in each 13L rail below A.",
           "From outside push the black axle through the upper rail and the grey through the lower.",
           "Leave just 8 mm inside above and 4 mm inside below."
         ],
         [
-          "Finn det ledige runde hullet under motor A i hver lang bjelke.",
+          "Tell forfra. Bruk hull 8 i begge 13L-skinnene under A.",
           "Skyv den svarte akselen inn utenfra øverst og den grå nederst.",
           "La 8 mm stikke inn øverst og 4 mm nederst."
         ],
         [
-          "Найди свободное круглое отверстие под мотором A на каждой длинной балке.",
+          "Считай спереди. Под A используй отверстие 8 в обеих балках 13L.",
           "Снаружи вставь чёрную ось в верхнюю балку, серую в нижнюю.",
           "Оставь внутри 8 мм сверху и 4 мм снизу."
         ],
         [
-          "Such unter Motor A in beiden langen Balken das freie runde Loch.",
+          "Zähl von vorn. Nimm Loch 8 beider 13L-Schienen unter A.",
           "Schieb von außen oben die schwarze Achse ein, unten die graue.",
           "Lass innen oben 8 mm und unten 4 mm frei."
         ]
@@ -2256,19 +2256,19 @@
       "text": [
         [
           "Slide both round holes over the axles.",
-          "Point both crosses straight up under the outer motor lug."
+          "Keep the crosses upright under the motor lug, one hole behind the round ends."
         ],
         [
           "Tre de runde hullene på akslene.",
-          "Begge kryss skal peke rett opp under det ytre motorfestet."
+          "Hold kryssene loddrett under motorfestet, ett hull bak de runde endene."
         ],
         [
           "Надень соединители круглыми отверстиями на оси.",
-          "Оба креста направь вверх под внешним ушком мотора."
+          "Направь кресты вверх под ушком мотора, на одно отверстие позади круглых концов."
         ],
         [
           "Schieb die runden Löcher auf die Achsen.",
-          "Beide Kreuze zeigen genau unter der äußeren Motoröse nach oben."
+          "Die Kreuze zeigen unter der Motorlasche nach oben, ein Loch hinter den runden Enden."
         ]
       ],
       "pull": [
@@ -2472,22 +2472,22 @@
       ],
       "text": [
         [
-          "Find the free round hole under motor D on each long rail.",
+          "Count from the front. Use hole 8 in each 13L rail below D.",
           "From outside push the black axle through the upper rail and the grey through the lower.",
           "Leave just 8 mm inside above and 4 mm inside below."
         ],
         [
-          "Finn det ledige runde hullet under motor D i hver lang bjelke.",
+          "Tell forfra. Bruk hull 8 i begge 13L-skinnene under D.",
           "Skyv den svarte akselen inn utenfra øverst og den grå nederst.",
           "La 8 mm stikke inn øverst og 4 mm nederst."
         ],
         [
-          "Найди свободное круглое отверстие под мотором D на каждой длинной балке.",
+          "Считай спереди. Под D используй отверстие 8 в обеих балках 13L.",
           "Снаружи вставь чёрную ось в верхнюю балку, серую в нижнюю.",
           "Оставь внутри 8 мм сверху и 4 мм снизу."
         ],
         [
-          "Such unter Motor D in beiden langen Balken das freie runde Loch.",
+          "Zähl von vorn. Nimm Loch 8 beider 13L-Schienen unter D.",
           "Schieb von außen oben die schwarze Achse ein, unten die graue.",
           "Lass innen oben 8 mm und unten 4 mm frei."
         ]
@@ -2641,19 +2641,19 @@
       "text": [
         [
           "Slide both round holes over the axles.",
-          "Point both crosses straight up under the outer motor lug."
+          "Keep the crosses upright under the motor lug, one hole behind the round ends."
         ],
         [
           "Tre de runde hullene på akslene.",
-          "Begge kryss skal peke rett opp under det ytre motorfestet."
+          "Hold kryssene loddrett under motorfestet, ett hull bak de runde endene."
         ],
         [
           "Надень соединители круглыми отверстиями на оси.",
-          "Оба креста направь вверх под внешним ушком мотора."
+          "Направь кресты вверх под ушком мотора, на одно отверстие позади круглых концов."
         ],
         [
           "Schieb die runden Löcher auf die Achsen.",
-          "Beide Kreuze zeigen genau unter der äußeren Motoröse nach oben."
+          "Die Kreuze zeigen unter der Motorlasche nach oben, ein Loch hinter den runden Enden."
         ]
       ],
       "pull": [
@@ -3065,22 +3065,22 @@
         [
           "Centre the 52 mm paper.",
           "Fold four blue strips over the rim between the red ones. Leave 4 mm on top.",
-          "Draw a fine line across paper and card. Check both marks after every run."
+          "Draw across paper and card. After each run reject a broken line or a shifted tooth dot."
         ],
         [
           "Sentrer papiret på 52 mm.",
           "Brett fire blå strimler over kanten mellom de røde. La 4 mm ligge oppå.",
-          "Tegn en tynn strek over papir og kartong. Sjekk begge merkene etter hver tur."
+          "Tegn over papir og papp. Forkast forsøk med brutt strek eller flyttet prikk."
         ],
         [
           "Положи бумагу 52 мм по центру.",
           "Загни через край четыре синие полоски между красными. Сверху оставь 4 мм.",
-          "Проведи тонкую черту с бумаги на картон. После каждого пуска проверь обе метки."
+          "Проведи линию через бумагу и картон. Разрыв линии или сдвиг точки на зубце означает скольжение."
         ],
         [
           "Leg das Papier mit 52 mm mittig auf.",
           "Falte vier blaue Streifen zwischen den roten um den Rand. Lass oben 4 mm.",
-          "Zieh eine feine Linie vom Papier zur Pappe. Prüfe nach jedem Lauf beide Marken."
+          "Zieh eine Linie über Papier und Pappe. Knick oder versetzter Punkt am Zahn? Versuch verwerfen."
         ]
       ],
       "pull": []
@@ -4420,22 +4420,22 @@
       "text": [
         [
           "Download clover.py under Model files at the bottom. Choose Open code in Brick Studio.",
-          "At preview, lower pen. Hair, sleeves and hands clear. Press right.",
+          "Wait for Ready? RIGHT. Lower the pen. Keep clear and tap Right.",
           "Centre stops. Lift pen when motors stop."
         ],
         [
           "Last ned clover.py fra Modellfiler nederst. Velg Åpne kode i Brick Studio.",
-          "Ved bildet, senk pennen. Hold hår, ermer og hender unna. Trykk høyre.",
+          "Vent på Ready? RIGHT. Senk pennen. Hold avstand og trykk høyre.",
           "Midten stopper. Løft pennen når motorene stopper."
         ],
         [
           "Скачайте clover.py внизу из «Файлов модели». В Brick Studio выберите «Открыть код».",
-          "Увидев узор, опусти перо. Убери волосы, рукава и руки. Нажми вправо.",
+          "Дождись Ready? RIGHT. Опусти перо. Убери руки и нажми вправо.",
           "Центр — стоп. Подними перо после остановки моторов."
         ],
         [
           "Lade clover.py unten unter Modelldateien. Wähle in Brick Studio „Code öffnen“.",
-          "Bei Vorschau Stift einsetzen. Haare, Ärmel und Hände weg. Rechts drücken.",
+          "Warte auf Ready? RIGHT. Senk den Stift. Halte Abstand und drück rechts.",
           "Mitte stoppt. Stift erst bei Stillstand anheben."
         ]
       ],
@@ -4493,22 +4493,22 @@
         [
           "Support the frame and reach the battery from underneath.",
           "Change the pack or six AA cells and close the catches.",
-          "Stand upright. Centre fresh paper. Repeat 62–63, 80–85, also after any stop."
+          "Stand upright. Reset as in Overview and run your chosen file."
         ],
         [
           "Støtt rammen og nå batteriet fra undersiden.",
           "Bytt det oppladbare batteriet eller seks AA-batterier og lukk låsene.",
-          "Sett den opp. Sentrer nytt papir. Gjenta 62–63, 80–85 også etter avbrudd."
+          "Sett opp maskinen. Følg Oversikt for ny start og kjør valgt fil."
         ],
         [
           "Придержи раму и доберись до батареи снизу.",
           "Замени аккумулятор или шесть батареек AA и закрой защёлки.",
-          "Поставь на ножки. Закрепи новый лист по центру. Повтори 62–63, 80–85 и после любой остановки."
+          "Поставь машину прямо. Повтори подготовку из обзора и запусти выбранный файл."
         ],
         [
           "Stütz den Rahmen und greif von unten ans Batteriefach.",
           "Wechsle den Akku oder sechs AA-Zellen und schließ die Riegel.",
-          "Aufstellen, frisches Papier zentrieren. Auch nach Abbruch 62–63, 80–85 wiederholen."
+          "Stell die Maschine aufrecht. Wie in der Übersicht neu einrichten und die gewählte Datei starten."
         ]
       ],
       "eye": [
@@ -4560,10 +4560,10 @@
         "Schau von den Kabeln zum Papier. Die Farben zeigen die Wege der schwarzen Kabel. Blau A führt zum Motor links oben, Grün D nach rechts unten und Orange C zum Teller."
       ],
       [
-        "Unplug before each drawing. Align both pins straight forward, parallel to the rails. Repeat 62–63, 80–84. Start the chosen file without the pen and wait for the preview.",
-        "Trekk ut ledningene før hver tegning. Rett begge pinnene rett frem langs skinnene. Gjenta 62–63, 80–84. Start valgt fil uten penn og vent på forhåndsvisningen.",
-        "Перед каждым рисунком отключи кабели. Направь оба штифта прямо вперёд параллельно балкам. Повтори 62–63, 80–84. Запусти выбранный файл без фломастера и дождись эскиза.",
-        "Zieh vor jeder Zeichnung die Kabel ab. Richte beide Stifte gerade nach vorn, parallel zu den Schienen. Wiederhole 62–63, 80–84. Starte die gewählte Datei ohne Stift und warte auf die Vorschau."
+        "After any run, stop and unplug. Reject a broken pencil line or a shifted tooth dot. Replace loose tape before drawing again. Keep sound red strips and the dot. Fit fresh paper, repeat 63 and 80–84. Start your file without the pen.",
+        "Stopp og trekk ut kablene etter hver tur. Brudd i streken eller flyttet prikk betyr glidning. Bytt løs teip. Behold faste røde strimler og prikken. Sett på nytt papir. Gjenta 63 og 80–84. Start filen uten penn.",
+        "После каждого пуска останови моторы и отключи кабели. Разрыв линии или сдвиг точки означает скольжение. Замени слабую ленту. Оставь прочные красные полоски и точку. Установи новую бумагу, повтори 63 и 80–84. Запусти свой файл без пера.",
+        "Nach jedem Lauf stoppen und Kabel abziehen. Bei versetzter Linie oder verrutschtem Punkt gilt der Versuch nicht. Ersetze loses Band. Lass feste rote Streifen und den Punkt dran. Frisches Papier einsetzen, 63 und 80–84 wiederholen. Starte deine Datei ohne Stift."
       ],
       [
         "Charge below ports 1–4. Change the pack or six AA cells from underneath in steps 86–87.",

@@ -20,7 +20,7 @@ Nimm einen runden Filzstift mit 8,0–8,1 mm Durchmesser, 100–140 mm Länge un
 
 Schau von den Kabeln zum Papier. Die Farben zeigen die Wege der schwarzen Kabel. Blau A führt zum Motor links oben, Grün D nach rechts unten und Orange C zum Teller.
 
-Zieh vor jeder Zeichnung die Kabel ab. Richte beide Stifte gerade nach vorn, parallel zu den Schienen. Wiederhole 62–63, 80–84. Starte die gewählte Datei ohne Stift und warte auf die Vorschau.
+Nach jedem Lauf stoppen und Kabel abziehen. Bei versetzter Linie oder verrutschtem Punkt gilt der Versuch nicht. Ersetze loses Band. Lass feste rote Streifen und den Punkt dran. Frisches Papier einsetzen, 63 und 80–84 wiederholen. Starte deine Datei ohne Stift.
 
 Lade unter Anschluss 1–4. Wechsle den Akku oder sechs AA-Zellen von unten in Schritt 86–87.
 
@@ -387,7 +387,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Christo
 
 ![40](guide/40.webp)
 
-1. Such unter Motor A in beiden langen Balken das freie runde Loch.
+1. Zähl von vorn. Nimm Loch 8 beider 13L-Schienen unter A.
 2. Schieb von außen oben die schwarze Achse ein, unten die graue.
 3. Lass innen oben 8 mm und unten 4 mm frei.
 
@@ -426,7 +426,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Christo
 ![44](guide/44.webp)
 
 1. Schieb die runden Löcher auf die Achsen.
-2. Beide Kreuze zeigen genau unter der äußeren Motoröse nach oben.
+2. Die Kreuze zeigen unter der Motorlasche nach oben, ein Loch hinter den runden Enden.
 
 ## 45 / 87
 
@@ -476,7 +476,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Christo
 
 ![49](guide/49.webp)
 
-1. Such unter Motor D in beiden langen Balken das freie runde Loch.
+1. Zähl von vorn. Nimm Loch 8 beider 13L-Schienen unter D.
 2. Schieb von außen oben die schwarze Achse ein, unten die graue.
 3. Lass innen oben 8 mm und unten 4 mm frei.
 
@@ -515,7 +515,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Christo
 ![53](guide/53.webp)
 
 1. Schieb die runden Löcher auf die Achsen.
-2. Beide Kreuze zeigen genau unter der äußeren Motoröse nach oben.
+2. Die Kreuze zeigen unter der Motorlasche nach oben, ein Loch hinter den runden Enden.
 
 ## 54 / 87
 
@@ -607,7 +607,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Christo
 
 1. Leg das Papier mit 52 mm mittig auf.
 2. Falte vier blaue Streifen zwischen den roten um den Rand. Lass oben 4 mm.
-3. Zieh eine feine Linie vom Papier zur Pappe. Prüfe nach jedem Lauf beide Marken.
+3. Zieh eine Linie über Papier und Pappe. Knick oder versetzter Punkt am Zahn? Versuch verwerfen.
 
 ## 64 / 87
 
@@ -792,7 +792,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Christo
 ![85](guide/85.webp)
 
 1. Lade clover.py unten unter Modelldateien. Wähle in Brick Studio „Code öffnen“.
-2. Bei Vorschau Stift einsetzen. Haare, Ärmel und Hände weg. Rechts drücken.
+2. Warte auf Ready? RIGHT. Senk den Stift. Halte Abstand und drück rechts.
 3. Mitte stoppt. Stift erst bei Stillstand anheben.
 
 [Problem melden](https://github.com/aacchhee/ev3-models/issues/new?title=Spirograph)
@@ -812,7 +812,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Christo
 
 1. Stütz den Rahmen und greif von unten ans Batteriefach.
 2. Wechsle den Akku oder sechs AA-Zellen und schließ die Riegel.
-3. Aufstellen, frisches Papier zentrieren. Auch nach Abbruch 62–63, 80–85 wiederholen.
+3. Stell die Maschine aufrecht. Wie in der Übersicht neu einrichten und die gewählte Datei starten.
 
 ## Projekte
 
