@@ -42,13 +42,13 @@ def lesson(robot: ClassroomRobot):
             running = False
         if running and index < 13:
             cm = robot.distance(RANGE, "cm")
-            if cm >= 3 and cm < 250:
-                if cm <= 25:
-                    robot.led("red")
-                    robot.write(cm, 2)
-                    robot.beep(800, 0.15)
-                else:
-                    robot.led("green")
+            if cm >= 3 and cm <= 25:
+                robot.led("red")
+                robot.write(cm, 2)
+                robot.beep(800, 0.15)
+            else:
+                robot.led("green")
+                robot.clear()
         index = index + 1
     robot.motor_stop(HEAD)
     robot.led("off")

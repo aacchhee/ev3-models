@@ -45,18 +45,22 @@ Motor A dreht den Kopf mit dem Ultraschallsensor an 4. Der Berührungssensor an 
 **EN**
 
 1. Slide the 3L beam between the mounting ears.
+2. It is loose until step 3.
 
 **NB**
 
 1. Skyv 3L-bjelken mellom festene.
+2. Den er løs til trinn 3.
 
 **RU**
 
 1. Вставьте балку 3L между проушинами.
+2. До шага 3 балка не закреплена.
 
 **DE**
 
 1. Schiebe den 3L-Balken zwischen die Laschen.
+2. Er ist bis Schritt 3 lose.
 
 ### 3 / 65
 
@@ -144,26 +148,6 @@ Motor A dreht den Kopf mit dem Ultraschallsensor an 4. Der Berührungssensor an 
 
 **EN**
 
-1. Fit from the left.
-
-**NB**
-
-1. Sett inn fra venstre.
-
-**RU**
-
-1. Вставьте слева.
-
-**DE**
-
-1. Von links einsetzen.
-
-### 8 / 65
-
-![8](guide/8.webp)
-
-**EN**
-
 1. Fit from the right.
 
 **NB**
@@ -177,6 +161,26 @@ Motor A dreht den Kopf mit dem Ultraschallsensor an 4. Der Berührungssensor an 
 **DE**
 
 1. Von rechts einsetzen.
+
+### 8 / 65
+
+![8](guide/8.webp)
+
+**EN**
+
+1. Fit from the left.
+
+**NB**
+
+1. Sett inn fra venstre.
+
+**RU**
+
+1. Вставьте слева.
+
+**DE**
+
+1. Von links einsetzen.
 
 ### 9 / 65
 
@@ -408,19 +412,19 @@ Motor A dreht den Kopf mit dem Ultraschallsensor an 4. Der Berührungssensor an 
 
 **EN**
 
-1. Fit from the right.
+1. Fit from the left.
 
 **NB**
 
-1. Sett inn fra høyre.
+1. Sett inn fra venstre.
 
 **RU**
 
-1. Вставьте справа.
+1. Вставьте слева.
 
 **DE**
 
-1. Von rechts einsetzen.
+1. Von links einsetzen.
 
 ### 21 / 65
 
@@ -452,19 +456,19 @@ Motor A dreht den Kopf mit dem Ultraschallsensor an 4. Der Berührungssensor an 
 
 **EN**
 
-1. Fit from the left.
+1. Fit from the right.
 
 **NB**
 
-1. Sett inn fra venstre.
+1. Sett inn fra høyre.
 
 **RU**
 
-1. Вставьте слева.
+1. Вставьте справа.
 
 **DE**
 
-1. Von links einsetzen.
+1. Von rechts einsetzen.
 
 ### 23 / 65
 
@@ -472,19 +476,23 @@ Motor A dreht den Kopf mit dem Ultraschallsensor an 4. Der Berührungssensor an 
 
 **EN**
 
-1. Fit from the left.
+1. Fit from the right.
+2. The mounting holes of the sensor are on the hidden side.
 
 **NB**
 
-1. Sett inn fra venstre.
+1. Sett inn fra høyre.
+2. Festehullene på sensoren er på siden du ikke ser.
 
 **RU**
 
-1. Вставьте слева.
+1. Вставьте справа.
+2. Крепёжные отверстия датчика находятся на невидимой стороне.
 
 **DE**
 
-1. Von links einsetzen.
+1. Von rechts einsetzen.
+2. Die Befestigungslöcher des Sensors sind auf der verdeckten Seite.
 
 ### 24 / 65
 
@@ -516,83 +524,23 @@ Motor A dreht den Kopf mit dem Ultraschallsensor an 4. Der Berührungssensor an 
 
 **EN**
 
-1. Fit from the left.
+1. Fit from the right.
 
 **NB**
 
-1. Sett inn fra venstre.
+1. Sett inn fra høyre.
 
 **RU**
 
-1. Вставьте слева.
+1. Вставьте справа.
 
 **DE**
 
-1. Von links einsetzen.
+1. Von rechts einsetzen.
 
 ### 26 / 65
 
 ![26](guide/26.webp)
-
-**EN**
-
-1. Fit from the left.
-
-**NB**
-
-1. Sett inn fra venstre.
-
-**RU**
-
-1. Вставьте слева.
-
-**DE**
-
-1. Von links einsetzen.
-
-### 27 / 65
-
-![27](guide/27.webp)
-
-**EN**
-
-1. Fit from the left.
-
-**NB**
-
-1. Sett inn fra venstre.
-
-**RU**
-
-1. Вставьте слева.
-
-**DE**
-
-1. Von links einsetzen.
-
-### 28 / 65
-
-![28](guide/28.webp)
-
-**EN**
-
-1. Fit from the left.
-
-**NB**
-
-1. Sett inn fra venstre.
-
-**RU**
-
-1. Вставьте слева.
-
-**DE**
-
-1. Von links einsetzen.
-
-### 29 / 65
-
-![29](guide/29.webp)
 
 **EN**
 
@@ -609,6 +557,66 @@ Motor A dreht den Kopf mit dem Ultraschallsensor an 4. Der Berührungssensor an 
 **DE**
 
 1. Von rechts einsetzen.
+
+### 27 / 65
+
+![27](guide/27.webp)
+
+**EN**
+
+1. Fit from the right.
+
+**NB**
+
+1. Sett inn fra høyre.
+
+**RU**
+
+1. Вставьте справа.
+
+**DE**
+
+1. Von rechts einsetzen.
+
+### 28 / 65
+
+![28](guide/28.webp)
+
+**EN**
+
+1. Fit from the right.
+
+**NB**
+
+1. Sett inn fra høyre.
+
+**RU**
+
+1. Вставьте справа.
+
+**DE**
+
+1. Von rechts einsetzen.
+
+### 29 / 65
+
+![29](guide/29.webp)
+
+**EN**
+
+1. Fit from the left.
+
+**NB**
+
+1. Sett inn fra venstre.
+
+**RU**
+
+1. Вставьте слева.
+
+**DE**
+
+1. Von links einsetzen.
 
 ### 30 / 65
 
@@ -880,19 +888,19 @@ Motor A dreht den Kopf mit dem Ultraschallsensor an 4. Der Berührungssensor an 
 
 **EN**
 
-1. Fit from the left.
+1. Fit from the right.
 
 **NB**
 
-1. Sett inn fra venstre.
+1. Sett inn fra høyre.
 
 **RU**
 
-1. Вставьте слева.
+1. Вставьте справа.
 
 **DE**
 
-1. Von links einsetzen.
+1. Von rechts einsetzen.
 
 ### 44 / 65
 
@@ -900,6 +908,26 @@ Motor A dreht den Kopf mit dem Ultraschallsensor an 4. Der Berührungssensor an 
 
 **EN**
 
+1. Fit from the left.
+
+**NB**
+
+1. Sett inn fra venstre.
+
+**RU**
+
+1. Вставьте слева.
+
+**DE**
+
+1. Von links einsetzen.
+
+### 45 / 65
+
+![45](guide/45.webp)
+
+**EN**
+
 1. Fit from the right.
 
 **NB**
@@ -914,9 +942,9 @@ Motor A dreht den Kopf mit dem Ultraschallsensor an 4. Der Berührungssensor an 
 
 1. Von rechts einsetzen.
 
-### 45 / 65
+### 46 / 65
 
-![45](guide/45.webp)
+![46](guide/46.webp)
 
 **EN**
 
@@ -933,26 +961,6 @@ Motor A dreht den Kopf mit dem Ultraschallsensor an 4. Der Berührungssensor an 
 **DE**
 
 1. Von links einsetzen.
-
-### 46 / 65
-
-![46](guide/46.webp)
-
-**EN**
-
-1. Fit from the right.
-
-**NB**
-
-1. Sett inn fra høyre.
-
-**RU**
-
-1. Вставьте справа.
-
-**DE**
-
-1. Von rechts einsetzen.
 
 ### 47 / 65
 

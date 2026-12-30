@@ -93,9 +93,21 @@ def service_picture(src, file, opening):
                arrows, True, [], None, 1200]], src)
 
 
+def in_sight(file, arrow, number):
+    """Each picture of cable A shows one plug. Leave out the arrow of the plug that the robot hides."""
+    name = Path(file).stem
+    motor_end = arrow[-1][2] < 0
+    if name.endswith(f"-{number}"):
+        return not motor_end
+    return motor_end if name.endswith(f"-{number}-second") else True
+
+
 def credited_render(tasks, source):
     """Use the lesson renderer with this designer's own attribution."""
-    metadata = json.loads((HERE / "plan.json").read_bytes())["reader"]
+    plan = json.loads((HERE / "plan.json").read_bytes())
+    metadata = plan["reader"]
+    number = next(n for n, step in enumerate(plan["steps"], 1) if step["id"] == "lead-a")
+    tasks = [[*task[:5], [a for a in task[5] if in_sight(task[0], a, number)], *task[6:]] for task in tasks]
     credits = {
         "Copyright": "Original design by EV3 Robots and More. Redrawn by Brick Studio.",
         "License": metadata["license"],

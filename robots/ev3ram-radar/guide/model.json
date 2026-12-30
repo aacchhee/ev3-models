@@ -83,10 +83,10 @@
     },
     {
       "text": [
-        "Slide the 3L beam between the mounting ears.",
-        "Skyv 3L-bjelken mellom festene.",
-        "Вставьте балку 3L между проушинами.",
-        "Schiebe den 3L-Balken zwischen die Laschen."
+        "Slide the 3L beam between the mounting ears.\nIt is loose until step 3.",
+        "Skyv 3L-bjelken mellom festene.\nDen er løs til trinn 3.",
+        "Вставьте балку 3L между проушинами.\nДо шага 3 балка не закреплена.",
+        "Schiebe den 3L-Balken zwischen die Laschen.\nEr ist bis Schritt 3 lose."
       ],
       "parts": "32523-0:1"
     },
@@ -130,19 +130,19 @@
     },
     {
       "text": [
-        "Fit from the left.",
-        "Sett inn fra venstre.",
-        "Вставьте слева.",
-        "Von links einsetzen."
+        "Fit from the right.",
+        "Sett inn fra høyre.",
+        "Вставьте справа.",
+        "Von rechts einsetzen."
       ],
       "parts": "32525-4:1"
     },
     {
       "text": [
-        "Fit from the right.",
-        "Sett inn fra høyre.",
-        "Вставьте справа.",
-        "Von rechts einsetzen."
+        "Fit from the left.",
+        "Sett inn fra venstre.",
+        "Вставьте слева.",
+        "Von links einsetzen."
       ],
       "parts": "32525-4:1"
     },
@@ -251,10 +251,10 @@
     },
     {
       "text": [
-        "Fit from the right.",
-        "Sett inn fra høyre.",
-        "Вставьте справа.",
-        "Von rechts einsetzen."
+        "Fit from the left.",
+        "Sett inn fra venstre.",
+        "Вставьте слева.",
+        "Von links einsetzen."
       ],
       "parts": "2780-0:2"
     },
@@ -270,20 +270,20 @@
     },
     {
       "text": [
-        "Fit from the left.",
-        "Sett inn fra venstre.",
-        "Вставьте слева.",
-        "Von links einsetzen."
+        "Fit from the right.",
+        "Sett inn fra høyre.",
+        "Вставьте справа.",
+        "Von rechts einsetzen."
       ],
       "parts": "32523-0:1",
       "detail": 1
     },
     {
       "text": [
-        "Fit from the left.",
-        "Sett inn fra venstre.",
-        "Вставьте слева.",
-        "Von links einsetzen."
+        "Fit from the right.\nThe mounting holes of the sensor are on the hidden side.",
+        "Sett inn fra høyre.\nFestehullene på sensoren er på siden du ikke ser.",
+        "Вставьте справа.\nКрепёжные отверстия датчика находятся на невидимой стороне.",
+        "Von rechts einsetzen.\nDie Befestigungslöcher des Sensors sind auf der verdeckten Seite."
       ],
       "parts": "95650-71:1",
       "detail": 1
@@ -300,42 +300,12 @@
     },
     {
       "text": [
-        "Fit from the left.",
-        "Sett inn fra venstre.",
-        "Вставьте слева.",
-        "Von links einsetzen."
+        "Fit from the right.",
+        "Sett inn fra høyre.",
+        "Вставьте справа.",
+        "Von rechts einsetzen."
       ],
       "parts": "32524-0:1",
-      "detail": 1
-    },
-    {
-      "text": [
-        "Fit from the left.",
-        "Sett inn fra venstre.",
-        "Вставьте слева.",
-        "Von links einsetzen."
-      ],
-      "parts": "95648-71:1",
-      "detail": 1
-    },
-    {
-      "text": [
-        "Fit from the left.",
-        "Sett inn fra venstre.",
-        "Вставьте слева.",
-        "Von links einsetzen."
-      ],
-      "parts": "3673-71:1",
-      "detail": 1
-    },
-    {
-      "text": [
-        "Fit from the left.",
-        "Sett inn fra venstre.",
-        "Вставьте слева.",
-        "Von links einsetzen."
-      ],
-      "parts": "42003-4:1",
       "detail": 1
     },
     {
@@ -344,6 +314,36 @@
         "Sett inn fra høyre.",
         "Вставьте справа.",
         "Von rechts einsetzen."
+      ],
+      "parts": "95648-71:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit from the right.",
+        "Sett inn fra høyre.",
+        "Вставьте справа.",
+        "Von rechts einsetzen."
+      ],
+      "parts": "3673-71:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit from the right.",
+        "Sett inn fra høyre.",
+        "Вставьте справа.",
+        "Von rechts einsetzen."
+      ],
+      "parts": "42003-4:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit from the left.",
+        "Sett inn fra venstre.",
+        "Вставьте слева.",
+        "Von links einsetzen."
       ],
       "parts": "43093-1:2",
       "detail": 1
@@ -477,15 +477,6 @@
     },
     {
       "text": [
-        "Fit from the left.",
-        "Sett inn fra venstre.",
-        "Вставьте слева.",
-        "Von links einsetzen."
-      ],
-      "parts": "2780-0:2"
-    },
-    {
-      "text": [
         "Fit from the right.",
         "Sett inn fra høyre.",
         "Вставьте справа.",
@@ -499,16 +490,25 @@
         "Sett inn fra venstre.",
         "Вставьте слева.",
         "Von links einsetzen."
+      ],
+      "parts": "2780-0:2"
+    },
+    {
+      "text": [
+        "Fit from the right.",
+        "Sett inn fra høyre.",
+        "Вставьте справа.",
+        "Von rechts einsetzen."
       ],
       "parts": "32526-0:1",
       "detail": 1
     },
     {
       "text": [
-        "Fit from the right.",
-        "Sett inn fra høyre.",
-        "Вставьте справа.",
-        "Von rechts einsetzen."
+        "Fit from the left.",
+        "Sett inn fra venstre.",
+        "Вставьте слева.",
+        "Von links einsetzen."
       ],
       "parts": "32526-0:1",
       "detail": 1

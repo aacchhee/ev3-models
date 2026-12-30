@@ -49,6 +49,10 @@ class RadarTests(TestCase):
     def test_alarm(self):
         tones = lambda tenths: sum(e[1] == 'tone' for e in self.run_program('alarm', distance4=tenths)[0]['events'])
         self.assertEqual([tones(250), tones(260)], [13, 0])
+        # The light turns green again when the thing is gone, also when nothing at all is in range.
+        events = self.run_program('alarm', distance4=[[0, 200], [2, 2550]])[0]['events']
+        lights = [e[2] for e in events if e[1] == 'led']
+        self.assertEqual(lights, ['red']*3+['green']*10+['off'])
 
     def test_stop(self):
         for name in PROGRAMS:
