@@ -1582,28 +1582,6 @@ ev3d4:
         - page: 105
           text: ["Use the infrared beacon for the separate little vehicle. Fit its white sides, wheels and black underside.", "Bruk IR-senderen til det lille kjøretøyet som bygges for seg. Sett på de hvite sidene, hjulene og den svarte undersiden.", "Соберите отдельную машинку вокруг ИК-маяка. Добавьте белые борта, колёса и чёрное днище.", "Baue das kleine Fahrzeug separat um die Infrarotfernbedienung. Montiere die weißen Seiten, Räder und die schwarze Unterseite."]
 
-ev3meg:
-  credit: ["Martijn Boogaarts · LEGO · 31313", "Martijn Boogaarts · LEGO · 31313", "Martijn Boogaarts · LEGO · 31313", "Martijn Boogaarts · LEGO · 31313"]
-  chapters:
-    - title: ["Four wheels", "Fire hjul", "Четыре колеса", "Vier Räder"]
-      steps:
-        - page: 2
-          text: ["Join the black side beams at a right angle. Add the curved upright and the first wheel.", "Fest de svarte sidebjelkene i rett vinkel. Monter den buede støtten og det første hjulet.", "Скрепите чёрные боковые балки под прямым углом. Добавьте изогнутую стойку и первое колесо.", "Stecke die schwarzen Seitenbalken rechtwinklig zusammen. Setze die gebogene Stütze und das erste Rad an."]
-        - page: 18
-          text: ["Fit the first large motor upright on the grey frame. Add the second rectangular frame across the front.", "Fest den første store motoren loddrett på den grå rammen. Sett den andre rammen på tvers foran.", "Установите первый большой мотор вертикально на серой раме. Вторую раму поставьте поперёк спереди.", "Stelle den ersten großen Motor senkrecht auf den grauen Rahmen. Setze den zweiten Rahmen quer davor."]
-        - page: 39
-          text: ["Fit the second large motor. Build the opposite side rail and align the four wheels on the table.", "Fest den andre store motoren. Bygg den motsatte sidelisten og still alle fire hjulene på bordet.", "Установите второй большой мотор. Соберите противоположную боковину и поставьте все четыре колеса на стол.", "Montiere den zweiten großen Motor. Baue die zweite Seitenleiste und stelle alle vier Räder auf den Tisch."]
-    - title: ["Eyes and arms", "Øyne og armer", "Глаза и руки", "Augen und Arme"]
-      steps:
-        - page: 63
-          text: ["Fit the colour sensor between the front wheels with the lens down. Run its lead towards the motors.", "Fest fargesensoren mellom forhjulene med linsen ned. Før kabelen mot motorene.", "Закрепите датчик цвета между передними колёсами окошком вниз. Протяните кабель к моторам.", "Setze den Farbsensor mit der Linse nach unten zwischen die Vorderräder. Führe sein Kabel zu den Motoren."]
-        - page: 66
-          text: ["Build the white shoulder bar around the medium motor. Fit it above the two large motors.", "Bygg den hvite skulderbjelken rundt den mellomstore motoren. Fest den over de to store motorene.", "Соберите белую плечевую перекладину вокруг среднего мотора. Закрепите её над двумя большими моторами.", "Baue die weiße Schulterstrebe um den mittleren Motor. Setze sie über die beiden großen Motoren."]
-        - page: 75
-          text: ["Hang the infrared eyes from the black bracket. Match the side view as you fit the tilted brick and tuck in the cables.", "Heng IR-øynene på det svarte festet. Følg sidebildet når du setter klossen på skrå og legger inn kablene.", "Подвесьте ИК-датчик на чёрном креплении. По виду сбоку установите блок под наклоном и уберите кабели внутрь.", "Hänge die Infrarotaugen an den schwarzen Halter. Setze den Stein wie in der Seitenansicht schräg ein und verlege die Kabel."]
-        - page: 87
-          text: ["Build each arm from the fingertips back to the shoulder. Attach both with the fingers curving inwards.", "Bygg hver arm fra fingertuppene til skulderen. Fest begge med fingrene bøyd innover.", "Соберите руки от кончиков пальцев к плечам. Установите обе руки, направив изгибы пальцев внутрь.", "Baue jeden Arm von den Fingerspitzen zur Schulter. Befestige beide mit den Fingern nach innen gebogen."]
-
 kraz3:
   credit: ["Marc-André Bazergui · LEGO · 31313", "Marc-André Bazergui · LEGO · 31313", "Marc-André Bazergui · LEGO · 31313", "Marc-André Bazergui · LEGO · 31313"]
   chapters:
