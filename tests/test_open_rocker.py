@@ -105,6 +105,15 @@ class RockerTests(TestCase):
         self.assertEqual(result["variables"]["count"], 3)
         self.assertFalse(any(e[1]=="power" for e in result["events"]))
 
+    def test_no_chatter_count(self):
+        for signal in [[[0, 1]], [[.2, 1], [.22, 0], [.4, 1], [.42, 0], [.6, 1], [.62, 0]]]:
+            sim = Simulator({"touch1": signal, "button0": [[1, 2]]})
+            result = Machine(load("check"), sim).run(10)
+            self.assertTrue(result["complete"])
+            self.assertEqual(result["variables"]["count"], 0)
+            if signal[0][0] == 0:
+                self.assertEqual(sim.screen["0,20"][0], "Down")
+
     def test_loaded(self):
         for v in (6.6, 7.5, 9):
             for start in (29.5, 30.5):

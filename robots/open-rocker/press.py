@@ -134,6 +134,7 @@ def lesson(robot: ClassroomRobot):
     if safe:
         robot.write("Press + reset")
         robot.write(peak, 1)
+        robot.write("Check 28 mm", 2)
     else:
         robot.write(message)
     robot.wait(4)
