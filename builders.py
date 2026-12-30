@@ -3,7 +3,7 @@
 from methods import wheel_method
 from model_base import BASE, Mechanism, Model, rock, travel
 from robot import Robot, _PORTS, brick_method, command
-from robotsquare import Rac3r
+from robotsquare import SteeredPair
 
 
 CLOCK_PORTS = {"minutes": "A", "hours": "B", "switch": "1"}
@@ -185,7 +185,7 @@ class EggDecorator(Mechanism):
             self.motors("B", "C", first_speed=15, second_speed=-10, seconds=0.3)
 
 
-class FormulaEV3(Rac3r):
+class FormulaEV3(SteeredPair):
     @command
     def corner(self, steering=10, degrees=60):
         self.steer(steering)

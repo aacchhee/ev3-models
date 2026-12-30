@@ -72,6 +72,11 @@ class BonusBuilds(TestCase):
         for key in (1, 3, 5, 8):
             self.assertFalse(moves(simulate(sq.rac3r(), inputs={4: (33, [key])})[0]))
 
+    def test_only_the_truck_has_its_new_direction_and_steering_commands(self):
+        other = robot_for("formula-ev3")
+        self.assertEqual(other.ratio, 1)
+        self.assertFalse({"mark_straight", "steer_to", "road_step"}.intersection(other.api()))
+
     def test_rac3r_roles_and_angle_limit(self):
         cls = robot_for("rac3r", roles={"steering": "D", "infrared": 1})
         program = snippet(cls, ["r.mission()"])
