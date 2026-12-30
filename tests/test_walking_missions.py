@@ -142,6 +142,27 @@ class WalkingPrograms(TestCase):
         self.assertEqual(traced(events), [("D", -60), ("A", -87)])
         self.assertIn(("stop", 0, 9, 1), events)
 
+    def test_unplug_during_crank_also_brakes(self):
+        image = DEMOS["porter"].lesson().compile()
+        status = bytearray(4)
+        events = trace(image, mask=9, reply=status, buttons=[2], busy_ticks=40,
+                       motor_types=TYPES["porter"], sensor=[33, 33, 126],
+                       sensor_port=4, samples=repeat((0, 45)))
+        self.assertEqual(status[-1], Result.WRONG_SENSOR)
+        self.assertEqual(traced(events), [("D", -60)])
+        self.assertIn(("stop", 0, 9, 1), events)
+
+    def test_bad_frame_between_moves_never_retries(self):
+        for bad in ((0, -128), (0, -1), (26, 45), (0, 101)):
+            for n in (1, 3, 4, 6, 10):
+                frames = chain(repeat((0, 45), n), [bad], repeat((0, 45)))
+                events, status, _ = simulate(DEMOS["porter"].lesson(), buttons=(2,),
+                                             counts=encoder_counts(porter_travel((0,) * 4)),
+                                             motor_types=TYPES["porter"], inputs={4: (33, frames)})
+                self.assertEqual(status[-1], Result.INVALID_SAMPLE)
+                self.assertEqual(traced(events), [("D", -60)] * (n // 3))
+                self.assertNotIn(("wait", 100), events)
+
     def test_crank_error_is_corrected_or_stops_the_walk(self):
         for actual, next_pulse in ((-55, -65), (-65, -55), (-48, None), (-73, None)):
             samples = list(porter_travel((0,) * 4))

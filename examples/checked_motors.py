@@ -42,6 +42,8 @@ class _CoupledLesson(_Lesson):
         super().__init__(actions)
         self.beacon_port = None
         self.cold = self.p.local()
+        self.tracking = self.p.local()
+        self.p.emit(ev.opMove8_8, 0, self.tracking)
         self.p.emit(ev.opMove8_8, 1, self.cold)
 
     def read_sensor(self, sensor, port, sample, again):
@@ -53,7 +55,20 @@ class _CoupledLesson(_Lesson):
             self.p.emit(ev.opMove8_8, 0, self.cold)
             self.p.emit(ev.opMove8_8, SAMPLE_TRIES + _SEEK_EXTRA_POLLS, self.ticks)
             self.p.label(sample + "_poll")
+            # Allow a mode change only until the first valid startup frame.
+            # A bad sample between moves must not get retried on recovery.
+            self.p.jump(ev.opJr_False, sample + "_read", self.tracking)
+            self.p.emit(ev.opMove8_8, 1, self.ticks)
+            self.p.label(sample + "_read")
+            result = super().read_sensor(sensor, port, sample, again)
+            self.p.emit(ev.opMove8_8, 1, self.tracking)
+            return result
         return super().read_sensor(sensor, port, sample, again)
+
+    def fault(self, code, port=0, *, limit=None):
+        if code == Result.WRONG_SENSOR and isinstance(self.p, _WatchedMotion):
+            return self.p.disconnect
+        return super().fault(code, port, limit=limit)
 
     def drive(self, step, action):
         for port, family in self.coupled:
@@ -77,6 +92,7 @@ class _CoupledLesson(_Lesson):
             program.jump(ev.opJr_Gt32, lost, distance, 85)
 
         watched = _WatchedMotion(program, watch)
+        watched.disconnect = f"brake_unplug_{step}"
         self.p = watched
         try:
             super().drive(step, action)
@@ -89,6 +105,10 @@ class _CoupledLesson(_Lesson):
         program.emit(ev.opOutput_Stop, 0, self.release_mask, 1)
         program.wait(200)
         program.jump(ev.opJr, fault)
+        program.label(watched.disconnect)
+        program.emit(ev.opOutput_Stop, 0, self.release_mask, 1)
+        program.wait(200)
+        program.jump(ev.opJr, self.fault(Result.WRONG_SENSOR, self.beacon_port + 1))
         program.label(resume)
 
 

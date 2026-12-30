@@ -52,7 +52,7 @@ class RoundTiming(TestCase):
         # jaw at minus power. RAC3R recentres on release.
         # SPIK3R checks shaft positions and limits consecutive IR requests.
         # Porter uses encoder corrections and watches SEEK during motion.
-        self.assertEqual(digest.hexdigest(), "7e5d674bfb6b1e7c77df394fd91645ee325319360294ac0bbda27b2c5f4c6614")
+        self.assertEqual(digest.hexdigest(), "361759acae2399c0a079f4cf6ba321dd0c7c90eb5f68dc9c0e1a4fe7feb16778")
         # key 4 in dinosaur can just display a prompt. A new key 9 in
         # the remaining three can just change the LED. These really can poll.
         # The syntax check cannot infer Porter’s 52–68 degree lower and upper bounds.
