@@ -342,3 +342,7 @@ wireRudolphD: ["Right front leg", "Høyre forbein", "Правая передня
 wireRudolphB: ["Head", "Hode", "Голова", "Kopf"]
 wireRudolph1: ["Nose", "Nese", "Нос", "Nase"]
 wireRudolph4: ["Remote", "Fjernkontroll", "Пульт", "Fernbedienung"]
+three-axis-grabber: ["Three-axis Grabber", "Gripeklo med tre akser", "Трёхосный захват", "Dreiachsiger Greifer"]
+role-finger: ["Finger", "Finger", "Палец", "Finger"]
+role-jaw: ["Side jaw", "Sidekjeve", "Боковая губка", "Seitenbacke"]
+role-tail: ["Tail", "Hale", "Хвост", "Schwanz"]

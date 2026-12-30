@@ -185,12 +185,15 @@ class Build:
             head = [i for i in self.all if self.unit[i] in ('head','cheekL','cheekR','eyes')]
             self.travel(head,[i for i in self.all if self.step[i]<self.joined['head'] and i not in head],24*Y,-320*Z)
         if n == 715:
-            # Both halves of the gripper come down off the EV3, the sensor arm slides on from the left.
-            table = {'grip','lock','jaw','drive','top','eyes','tip'}
-            for name, units, way in (('grip',{'grip','lock','jaw'},160*Y), ('drive',{'drive'},160*Y), ('top',{'top','eyes'},160*X)):
-                moving = [i for i in self.all if self.unit[i] in units]
-                self.travel(moving,[i for i in self.all if self.step[i]<=self.joined[name] and i not in moving
-                                    and (self.unit[i] not in table or any(self.joined.get(u,99)<self.joined[name] for u in [self.unit[i]]))],way)
+            # Resolve the table assemblies in their recorded order.
+            for name, step in self.joined.items():
+                moving = [i for i in self.all if self.unit[i] == name]
+                seated = [i for i in self.all if self.joined.get(self.unit[i],self.step[i]) < step]
+                if name in ('grip', 'drive'):
+                    way = 174*Y
+                else:
+                    way = (-100 if name in ('right-wall','leg-1-mount','leg-3-mount') else 100)*X
+                self.travel(moving, seated, way)
         if n == 680:
             # The mast with motor and sensor is lowered onto the black axle and two blue pins.
             mast = [i for i in self.all if self.unit[i] in ('mast','eyes','postL','postR')]
@@ -227,12 +230,13 @@ class Build:
                      or self.step[i]>self.joined['trunk'] and self.pid[i] in ('32525','32526')]
             sector('trunk',self.find('95658')[0],-X,-24,24,trunk)
         if n == 715:
-            drive, swing = self.find('95658')
-            finger = [i for i in self.all if self.pid[i] in ('4519','32009','3713') and self.unit[i]=='grip' and self.p[i,0]<=-160]
-            tail = [i for i in self.all if self.unit[i]=='tip' or self.step[i]>self.joined['top']+1]
-            sector('finger',self.find('99455')[0],Z,-35,9,finger)
-            sector('tail',swing,X,-45,20,tail)
-            sector('pincer',drive,Y,-60,18,[i for i in self.all if self.unit[i]=='drive' and i>drive])
+            swing, drive = self.find('95658')
+            finger = [i for i in self.all if self.unit[i]=='grip' and i>self.find('99455')[0]]
+            tail = [i for i in self.all if self.unit[i]=='tail' and self.step[i]>=self.step[swing]
+                    and (self.p[i,2] > 260 and i != swing)]
+            sector('finger',self.find('99455')[0],Z,-18,19,finger)
+            sector('tail',swing,X,-65,26,tail)
+            sector('pincer',drive,Y,-65,2,[i for i in self.all if self.unit[i]=='drive' and i>drive])
         if n == 746:
             # The beams with the four walking legs run in a circle on the cranks.
             walk = {i for i in self.all if self.pid[i]=='32271' or (self.pid[i],abs(self.p[i,2])) in (('32278',140),('2780',150))}

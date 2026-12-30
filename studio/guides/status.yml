@@ -89,3 +89,7 @@ ev3ram-rudolph:
   colour: red
   text: ["These drawings are new. We have yet to build from them.", "Disse tegningene er nye. Vi har ennå ikke bygd etter dem.", "Это новые рисунки. Мы ещё не собирали по ним модель.", "Diese Zeichnungen sind neu. Wir haben noch nicht danach gebaut."]
   models: [ev3ram-rudolph]
+three-axis-grabber:
+  colour: red
+  text: ["Our own design, checked in CAD, not built yet. Test the grip with soft paper first.", "Vår egen modell, kontrollert i CAD, ennå ikke bygd. Prøv grepet med mykt papir først.", "Наша разработка, проверена в САПР, ещё не собрана. Сначала проверьте захват на мягкой бумаге.", "Unser eigener Entwurf, im CAD geprüft, noch nicht gebaut. Teste den Griff zuerst mit weichem Papier."]
+  models: [three-axis-grabber]
