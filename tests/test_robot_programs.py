@@ -51,7 +51,7 @@ class GripperProgramTests(TestCase):
             self.assertEqual((data['angles']['A'], data['led']), (0, 'off'))
 
     def test_the_claw_moves_while_a_red_button_is_held(self):
-        for key, sign in ((1, -1), (2, 1)):
+        for key, sign in ((1, 1), (2, -1)):
             data = self.run_with(claw=[[0, 0], [.3, key], [.8, 0]], stop=2)
             self.assertAlmostEqual(data['angles']['A'], sign*50, delta=12)
             self.assertEqual((data['angles']['B'], data['angles']['C']), (0, 0))
@@ -59,9 +59,9 @@ class GripperProgramTests(TestCase):
     def test_a_new_press_closes_the_claw_once(self):
         self.assertEqual(self.run_with(touch=1, stop=2)['angles']['A'], 0)
         once = self.run_with(5, touch=[[0, 0], [.5, 1]], stop=3)
-        self.assertAlmostEqual(once['angles']['A'], -30, delta=2)
+        self.assertAlmostEqual(once['angles']['A'], 30, delta=2)
         twice = self.run_with(touch=[[0, 0], [.5, 1], [1.2, 0], [1.6, 1]], stop=3)
-        self.assertAlmostEqual(twice['angles']['A'], -60, delta=4)
+        self.assertAlmostEqual(twice['angles']['A'], 60, delta=4)
 
 
 class SnakeProgramTests(TestCase):
@@ -188,14 +188,14 @@ class DirectionTests(TestCase):
                 top = cross([-n for n in axes[0]], [0, -1, 0])
                 self.assertGreater(sum(a*b for a, b in zip(top, looks)), .9, model)
 
-    def test_the_claw_closes_at_a_minus_speed(self):
+    def test_the_claw_closes_at_a_plus_speed(self):
         (motor,) = placed(self.tracks, '99455.dat')
         self.assertEqual(motor[0], [0, 0, 0])
         turn = motor[1][2]
         self.assertEqual(turn, [0, 0, -1])
-        # The first 20-tooth gear stands on the robot's right side of the motor's gear.
+        # The first 20-tooth gear stands on the robot's left side of the motor's gear, as on LEGO page 8.
         gears = {p[0][2]: p[0][0] for p in placed(self.tracks, '32269.dat')}
-        self.assertEqual(gears, {90: -20, 50: 20, 130: 0})
+        self.assertEqual(gears, {90: 20, 50: -20, 130: 0})
         rim = cross(turn, [gears[50], 0, 0])       # movement of the teeth that meet
         axle = 1 if cross([1, 0, 0], [0, 0, -1])[1] * rim[1] > 0 else -1
         # Two more pairs of gears turn the last axle the same way as the first.
@@ -203,7 +203,7 @@ class DirectionTests(TestCase):
             top = cross([axle, 0, 0], [0, -1, 0])  # top of the knob wheel on the axle
             jaw = 1 if cross([0, 1, 0], [-x, 0, 0])[2] * top[2] > 0 else -1
             tip = cross([0, jaw, 0], [0, 0, 1])    # the jaws reach forward
-            self.assertGreater(tip[0] * x, 0)      # away from the middle at a plus speed
+            self.assertLess(tip[0] * x, 0)         # toward the middle at a plus speed
 
     def test_plus_lifts_the_fork(self):
         (motor,) = placed(self.fork, '99455.dat')

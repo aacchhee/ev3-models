@@ -18,4 +18,4 @@ Before you start, switch off the EV3. Set a gap of 48 mm between the rollers and
 | TOUCH | Touch sensor | 1 |
 | EYES | Infrared sensor | 4 |
 
-A minus speed on A closes the claw. In LEGO's own instructions the claw gears sit the other way round, so their programs turn A the opposite way. The directions are calculated from the model. Nobody has tried the program on a real build yet.
+A plus speed on A closes the claw. The directions are calculated from the model. Nobody has tried the program on a real build yet.

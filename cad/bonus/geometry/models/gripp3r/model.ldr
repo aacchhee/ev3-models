@@ -4,15 +4,15 @@
 0 // Design by LEGO. https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_GRIPP3R.pdf
 0 // Redrawn by Brick Studio. Rear EV3 hinge pins one hole nearer the battery for rechargeable pack clearance. Red wrist joints spaced 4 mm apart to reach the crossbar. Drawings CC BY-SA 4.0. The shoulder blocks are turned over. The chest teeth and shoulder covers turn clear of the side panels. The rim sits behind the crest beam. Parts from LDraw.org, CC BY 2.0 and 4.0.
 0 !BRICKSTUDIO ID 1
-1 4 -40 20 -30 0 0 1 1 0 0 0 1 0 6536.dat
+1 4 40 20 -30 0 0 1 1 0 0 0 1 0 6536.dat
 0 !BRICKSTUDIO ID 2
-1 71 -40 0 -30 0 1 0 1 0 0 0 0 -1 4519.dat
+1 71 40 0 -30 0 1 0 1 0 0 0 0 -1 4519.dat
 0 STEP
 0 !BRICKSTUDIO ID 3
-1 71 -40 40 70 0 1 0 -1 0 0 0 0 1 64178.dat
+1 71 40 40 70 0 1 0 -1 0 0 0 0 1 64178.dat
 0 STEP
 0 !BRICKSTUDIO ID 4
-1 4 -40 -20 -10 0 0 1 1 0 0 0 1 0 32184.dat
+1 4 40 -20 -10 0 0 1 1 0 0 0 1 0 32184.dat
 0 STEP
 0 !BRICKSTUDIO ID 5
 1 15 0 0 0 1 0 0 0 -1 0 0 0 -1 99455.dat
@@ -50,7 +50,7 @@
 1 4 0 0 50 0 0 1 1 0 0 0 1 0 3713.dat
 0 STEP
 0 !BRICKSTUDIO ID 18
-1 71 -20 0 50 0 0 1 1 0 0 0 1 0 32270.dat
+1 71 20 0 50 0 0 1 1 0 0 0 1 0 32270.dat
 0 STEP
 0 STEP
 0 !BRICKSTUDIO ID 19
@@ -59,13 +59,13 @@
 1 71 0 0 90 0 0 1 1 0 0 0 1 0 32270.dat
 0 STEP
 0 !BRICKSTUDIO ID 21
-1 71 -20 0 90 0 0 1 1 0 0 0 1 0 32269.dat
+1 71 20 0 90 0 0 1 1 0 0 0 1 0 32269.dat
 0 !BRICKSTUDIO ID 22
-1 4 20 0 90 0 0 1 1 0 0 0 1 0 3713.dat
+1 4 -20 0 90 0 0 1 1 0 0 0 1 0 3713.dat
 0 STEP
 0 STEP
 0 !BRICKSTUDIO ID 23
-1 71 20 0 50 0 0 1 1 0 0 0 1 0 32269.dat
+1 71 -20 0 50 0 0 1 1 0 0 0 1 0 32269.dat
 0 STEP
 0 !BRICKSTUDIO ID 24
 1 71 0 0 130 1 0 0 0 0.906308 -0.422618 0 0.422618 0.906308 60485.dat
@@ -79,30 +79,30 @@
 0 STEP
 0 STEP
 0 !BRICKSTUDIO ID 28
-1 71 40 40 70 0 1 0 -1 0 0 0 0 1 64178.dat
+1 71 -40 40 70 0 1 0 -1 0 0 0 0 1 64178.dat
 0 STEP
 0 !BRICKSTUDIO ID 29
-1 4 40 -20 -10 0 0 1 1 0 0 0 1 0 32184.dat
+1 4 -40 -20 -10 0 0 1 1 0 0 0 1 0 32184.dat
 0 !BRICKSTUDIO ID 30
-1 4 40 20 -30 0 0 1 1 0 0 0 1 0 6536.dat
+1 4 -40 20 -30 0 0 1 1 0 0 0 1 0 6536.dat
 0 STEP
 0 !BRICKSTUDIO ID 31
-1 71 40 0 -30 0 1 0 1 0 0 0 0 -1 4519.dat
+1 71 -40 0 -30 0 1 0 1 0 0 0 0 -1 4519.dat
 0 STEP
 0 !BRICKSTUDIO ID 32
-1 0 -40 -20 110 1 0 0 0 1 0 0 0 1 32316.dat
+1 0 40 -20 110 1 0 0 0 1 0 0 0 1 32316.dat
 0 !BRICKSTUDIO ID 33
-1 0 -40 -10 70 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 40 -10 70 0 1 0 1 0 0 0 0 -1 2780.dat
 0 !BRICKSTUDIO ID 34
-1 0 -40 -10 150 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 40 -10 150 0 1 0 1 0 0 0 0 -1 2780.dat
 0 STEP
 0 STEP
 0 !BRICKSTUDIO ID 35
-1 0 40 -20 110 1 0 0 0 1 0 0 0 1 32316.dat
+1 0 -40 -20 110 1 0 0 0 1 0 0 0 1 32316.dat
 0 !BRICKSTUDIO ID 36
-1 0 40 -10 70 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 -40 -10 70 0 1 0 1 0 0 0 0 -1 2780.dat
 0 !BRICKSTUDIO ID 37
-1 0 40 -10 150 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 -40 -10 150 0 1 0 1 0 0 0 0 -1 2780.dat
 0 STEP
 0 STEP
 0 !BRICKSTUDIO ID 38
