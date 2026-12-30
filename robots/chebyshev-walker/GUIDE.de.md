@@ -1343,9 +1343,9 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · P. L. C
 
 ![151](guide/151.webp)
 
-1. Öffne distance.py in Brick Studio. Auf ebenen Boden stellen, ohne Becher.
-2. Hände weg. Drück links (Pfeil oben) für eine Vierteldrehung.
-3. Die Füße schieben zurück. Gehen die Augen rückwärts, drück Rot. Neustart mit rechts für drei Umdrehungen.
+1. Starte distance.py auf ebenem, freiem Boden ohne Becher.
+2. Hände weg. Drück links (oben) für eine Vierteldrehung.
+3. Rückwärts oder fest? Drück Rot. Kein Neustart. Nur bei Vorwärtsfahrt weiter zum Zurücksetzen in den Projekten.
 
 [Problem melden](https://github.com/aacchhee/ev3-models/issues/new?title=Chebyshev-Walker)
 
@@ -1380,7 +1380,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · P. L. C
 
 Lade distance.py unten unter Modelldateien herunter. Wähle in Brick Studio „Code öffnen“.
 
-Lege ein 500 mm langes Lineal daneben. Drücke Rechts und lass los. Filme zwei freie Läufe mit je drei Umdrehungen. Rutscht ein Fuß bei angehobenem Gegenpaar? Achte getrennt auf kurzes Reiben beim Wechsel.
+Nur wenn die Augen vorwärts liefen, schalte aus und zieh B ab. Heb die Füße an. Stell die Kurbeln am Bildschirm nach hinten und die beiden anderen zu den Augen. Schließ B an. Am Boden distance.py neu starten und rechts drücken. Filme zwei freie Läufe neben einem 500-mm-Lineal.
 
 Prüfe jedes Mal sechs Wechsel und mindestens 300 mm am selben Rahmenpin. Ideal sind 384 mm. Wiederhole 144 mit Haftband und entferne es, wenn ein Fuß hakt. Teile den Weg für stride_mm durch drei.
 

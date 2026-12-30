@@ -1343,9 +1343,9 @@ Tegnet av Brick Studio med deler fra LDraw.org (CC BY 2.0, 4.0) · P. L. Chebysh
 
 ![151](guide/151.webp)
 
-1. Åpne distance.py i Brick Studio. Bruk flatt gulv uten kopp.
-2. Hendene unna. Trykk venstre (peker opp) for en kvart omdreining.
-3. Føttene skyver bakover. Går øynene bakover, trykk rødt. Start på nytt med høyre for tre runder.
+1. Kjør distance.py på flatt, fritt gulv uten kopp.
+2. Hendene unna. Trykk venstre (opp) for en kvart runde.
+3. Bakover eller fast? Trykk rødt. Ikke start igjen. Bare ved framgang går du til nullstilling i Prosjekter.
 
 [Meld fra om et problem](https://github.com/aacchhee/ev3-models/issues/new?title=Chebyshev-Walker)
 
@@ -1380,7 +1380,7 @@ Tegnet av Brick Studio med deler fra LDraw.org (CC BY 2.0, 4.0) · P. L. Chebysh
 
 Last ned distance.py fra Modellfiler nederst på siden. Velg Åpne kode i Brick Studio.
 
-Legg en 500 mm linjal ved siden av. Trykk og slipp høyre. Film to turer uten støtte med tre runder hver. Se etter glidning mens det andre paret er oppe. Skill det fra kort gnissing ved skiftet.
+Bare hvis øynene gikk framover, slå av og trekk ut B. Løft føttene. Sett begge sveivene ved skjermen bakover og de to andre mot øynene. Koble til B. På gulvet starter du distance.py på nytt og trykker høyre. Film to frie turer ved en 500 mm linjal.
 
 Sjekk seks skift og minst 300 mm målt ved samme rammepinne hver gang. Ideelt 384 mm. Gjenta 144 med friksjonsteip og ta den av hvis en fot hekter. Del veien på tre for stride_mm.
 

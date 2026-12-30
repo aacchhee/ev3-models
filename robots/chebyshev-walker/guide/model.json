@@ -1438,10 +1438,10 @@
     },
     {
       "text": [
-        "Open distance.py in Brick Studio. Use a level floor without the cup.\nHands clear. Tap Left (points up) for a quarter turn.\nThe feet push back. If the eyes go backwards, press red. Restart with Right for three turns.",
-        "Åpne distance.py i Brick Studio. Bruk flatt gulv uten kopp.\nHendene unna. Trykk venstre (peker opp) for en kvart omdreining.\nFøttene skyver bakover. Går øynene bakover, trykk rødt. Start på nytt med høyre for tre runder.",
-        "Открой distance.py в Brick Studio. Поставь на ровный пол без стаканчика.\nУбери руки. Нажми влево (стрелка вверх) для четверти оборота.\nСтопы толкают назад. Глаза идут назад — нажми красную кнопку. Перезапусти и нажми вправо для трёх оборотов.",
-        "Öffne distance.py in Brick Studio. Auf ebenen Boden stellen, ohne Becher.\nHände weg. Drück links (Pfeil oben) für eine Vierteldrehung.\nDie Füße schieben zurück. Gehen die Augen rückwärts, drück Rot. Neustart mit rechts für drei Umdrehungen."
+        "Run distance.py on a clear level floor without the cup.\nHands clear. Tap Left (up) for a quarter turn.\nBackwards or stuck? Press red. Do not restart. Only after forward travel, reset as in Projects.",
+        "Kjør distance.py på flatt, fritt gulv uten kopp.\nHendene unna. Trykk venstre (opp) for en kvart runde.\nBakover eller fast? Trykk rødt. Ikke start igjen. Bare ved framgang går du til nullstilling i Prosjekter.",
+        "Запусти distance.py на свободном ровном полу без стаканчика.\nУбери руки. Нажми влево (вверх) для четверти оборота.\nЗастрял или пошёл назад? Нажми красную кнопку. Не перезапускай. Только после движения вперёд переходи к настройке в проектах.",
+        "Starte distance.py auf ebenem, freiem Boden ohne Becher.\nHände weg. Drück links (oben) für eine Vierteldrehung.\nRückwärts oder fest? Drück Rot. Kein Neustart. Nur bei Vorwärtsfahrt weiter zum Zurücksetzen in den Projekten."
       ],
       "parts": ""
     },

@@ -1343,9 +1343,9 @@ Drawn by Brick Studio, with parts from LDraw.org (CC BY 2.0, 4.0) · P. L. Cheby
 
 ![151](guide/151.webp)
 
-1. Open distance.py in Brick Studio. Use a level floor without the cup.
-2. Hands clear. Tap Left (points up) for a quarter turn.
-3. The feet push back. If the eyes go backwards, press red. Restart with Right for three turns.
+1. Run distance.py on a clear level floor without the cup.
+2. Hands clear. Tap Left (up) for a quarter turn.
+3. Backwards or stuck? Press red. Do not restart. Only after forward travel, reset as in Projects.
 
 [Report a problem](https://github.com/aacchhee/ev3-models/issues/new?title=Chebyshev-Walker)
 
@@ -1380,7 +1380,7 @@ Drawn by Brick Studio, with parts from LDraw.org (CC BY 2.0, 4.0) · P. L. Cheby
 
 Download distance.py under Model files at the bottom of the page. In Brick Studio choose Open code.
 
-Lay a 500 mm ruler alongside. Press and release Right. Film two free walks of three turns each. Look for slip while the other pair is up. A brief rub at exchange is different.
+Only after the eyes went forward, switch off and unplug B. With feet clear, set both screen cranks back and both opposite cranks toward the eyes. Reconnect B. On the floor start distance.py again and tap Right. Film two free walks beside a 500 mm ruler.
 
 Each time check for six exchanges and at least 300 mm at the same frame pin. Ideal distance is 384 mm. Repeat 144 with grip tape and remove it if a foot catches. Divide travel by three for stride_mm.
 

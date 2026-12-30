@@ -12872,24 +12872,24 @@
       "refs": [],
       "text": [
         [
-          "Open distance.py in Brick Studio. Use a level floor without the cup.",
-          "Hands clear. Tap Left (points up) for a quarter turn.",
-          "The feet push back. If the eyes go backwards, press red. Restart with Right for three turns."
+          "Run distance.py on a clear level floor without the cup.",
+          "Hands clear. Tap Left (up) for a quarter turn.",
+          "Backwards or stuck? Press red. Do not restart. Only after forward travel, reset as in Projects."
         ],
         [
-          "Åpne distance.py i Brick Studio. Bruk flatt gulv uten kopp.",
-          "Hendene unna. Trykk venstre (peker opp) for en kvart omdreining.",
-          "Føttene skyver bakover. Går øynene bakover, trykk rødt. Start på nytt med høyre for tre runder."
+          "Kjør distance.py på flatt, fritt gulv uten kopp.",
+          "Hendene unna. Trykk venstre (opp) for en kvart runde.",
+          "Bakover eller fast? Trykk rødt. Ikke start igjen. Bare ved framgang går du til nullstilling i Prosjekter."
         ],
         [
-          "Открой distance.py в Brick Studio. Поставь на ровный пол без стаканчика.",
-          "Убери руки. Нажми влево (стрелка вверх) для четверти оборота.",
-          "Стопы толкают назад. Глаза идут назад — нажми красную кнопку. Перезапусти и нажми вправо для трёх оборотов."
+          "Запусти distance.py на свободном ровном полу без стаканчика.",
+          "Убери руки. Нажми влево (вверх) для четверти оборота.",
+          "Застрял или пошёл назад? Нажми красную кнопку. Не перезапускай. Только после движения вперёд переходи к настройке в проектах."
         ],
         [
-          "Öffne distance.py in Brick Studio. Auf ebenen Boden stellen, ohne Becher.",
-          "Hände weg. Drück links (Pfeil oben) für eine Vierteldrehung.",
-          "Die Füße schieben zurück. Gehen die Augen rückwärts, drück Rot. Neustart mit rechts für drei Umdrehungen."
+          "Starte distance.py auf ebenem, freiem Boden ohne Becher.",
+          "Hände weg. Drück links (oben) für eine Vierteldrehung.",
+          "Rückwärts oder fest? Drück Rot. Kein Neustart. Nur bei Vorwärtsfahrt weiter zum Zurücksetzen in den Projekten."
         ]
       ],
       "eye": [
