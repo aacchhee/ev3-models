@@ -1,33 +1,30 @@
 # Geared Mantis
 
-Our own design, checked in CAD, not built yet. The idea of a mantis with pincers comes from [FLLCasts material 680](https://www.fllcasts.com/materials/680-mantissa-a-lego-mindstorms-ev3-mantis-robot) and its [head module](https://www.fllcasts.com/materials/972-mantis-head-and-pincers-from-lego-mindstorms-ev3). Frame, wheels, gears, pincers and mast are our own. Two large motors drive the wheels. A medium motor opens and closes the pincers.
+Our own design, checked in CAD, not built yet.
 
-## Fit checks
+Model inspired by FLLCasts. The wheel carriage, gearing, two posts, EV3 support and gripper are Brick Studio geometry. Only the public descriptions below informed this design. No subscription instructions were opened. They give no basis for a part-by-part comparison with the paid builds.
 
-Lengths are LDraw units (0.4 mm).
+## Ideas
 
-1. **Front frame.** Each cross block sits on two pins, so the three 9L beams lock both motors.
-2. **Wheels.** Bushes on both sides of the hub and outside the wheel stop each 8L axle.
-3. **Pincers.** Two gears with 16 teeth turn the arms against each other. At 15° open the root of the right arm touches the front cross block, at 8° closed the arms meet. The guide allows 10° open and 5° closed. The tips stand 38 mm apart in the drawn pose, 76 mm at 10° open and 18 mm at 5° closed.
-4. **Mast.** The 9L beam to the EV3 stops the mast from tipping.
-5. **Balance.** The calculated margin is 0.30 to 0.32 g to the front, 0.84 g to the rear and 0.70 g to the side. The wheels carry 72 percent of the weight. Masses are estimates.
-6. **Batteries.** The plain cover and the rechargeable battery both fit. The EV3 comes off after the 9L beam on its side.
-7. **Leads.** The socket of the medium motor has 75 units of room below the sensor. Its lead leaves to the front. Ports 1 to 3 are 24 units behind the mast, so the sensor uses port 4.
-8. **Direction.** Positive speed on B and C drives with the pincers first. Positive speed on A closes the pincers. Both follow from the motor poses.
+Read on 30 December 2026. No open reuse licence or individual designer was visible on either FLLCasts introduction. No geometry, pictures, wording or code were imported.
 
-Friction, gear play and grip are not tested. The CAD leaves out leads and batteries.
+- [FLLCasts, material 680](https://www.fllcasts.com/materials/680-mantissa-a-lego-mindstorms-ev3-mantis-robot), 20 February 2019. The animal can wait in ambush. Its public USB warning prompted a dedicated check of our rear PC socket.
+- [FLLCasts, material 972](https://www.fllcasts.com/materials/972-mantis-head-and-pincers-from-lego-mindstorms-ev3), 24 January 2020. A high head and long grasping legs make the outline recognisable. Our high sensor needs a tall signal.
+- [The Coding Fun, three ways to design a gripper](https://thecodingfun.com/2020/03/18/lego-mindstorms-ev3-design-a-grip-in-three-ways/), by The Coding Fun, 18 March 2020. No reuse licence seen. The comparison of opposed gears and a slower, higher-torque worm drive informed the choice to keep the direct mesh for a quick, lightly loaded catch and limit the stroke at the motor.
 
-## Rebuild
+## Changes to the draft
 
-Use Python 3.11 or newer with NumPy (and python-fcl for the last check), Node 22.15 or newer and a scratch directory containing the [pinned LDraw ZIP](../../../prepare.py). From this folder run the following commands, substituting the path for SCRATCH.
+The starting 128 rigid placements used 17 full bushes and five 11L beams. A single 45544 has ten and four respectively. A centred 13L rear tie leaves both ends free and keeps all four skid pins. Each foreleg now has two soft double connectors keyed to the same two 5L axles. Half bushes on either side of each arm take the place of eight full bushes. The revision uses nine full bushes, ten half bushes, four 11L beams and all four 45590 connectors. All 132 rigid placements and the four leads fit [one set](kit.md). Colours and step references are in [parts.md](parts.md).
 
-```sh
-python -B assemble.py SCRATCH
-python -B ../kit.py fll-680
-python -B ../../check.py SCRATCH/ldraw-library.zip model.ldr
-python -B ../check_fieldguide.py --replay SCRATCH fll-680
-python -B ../check_animal_fit.py SCRATCH/ldraw-library.zip --ids 680
-quarto render guide.qmd --to html
-```
+The head points along −Z, Y increases downwards and each stud spans 20 LDraw units (8 mm). Viewed from the rear, +X is the robot’s left. The cables now run from the right drive to B and the left drive to C. Both large motors have the same hub orientation. Positive speed rolls head first. A turns the right arm inwards at positive speed with its hub down. Confirm direction under no load before using a ball.
 
-All pictures are rendered from LDraw geometry. See the [counted inventory](parts.md) and the [kit comparison](kit.md). Keep the [part author notices and licences](credits.json).
+## Measurements
+
+- **Structure.** The three transverse beams join paired blocks. A fourth beam joins the skids. The EV3 seats on four pins after fitting its battery and a 9L brace holds the neck to its right side. The wheel axles have a bush inside each motor and collars on both sides of each wheel. The 5L passive pivot has a gear above the round bearing and a keyed arm below, retained by bushes. The joint finder sees an isolated pivot there. The 16-tooth wheels mesh on centres two studs apart, offset half a tooth (11.25°). With the drive shaft locked the other shaft cannot turn independently. A linear rigid-body calculation with captive axles, locked hubs, the mesh and seated tyres left only the individual rotations of 43 round pins. This assumes normal bush grip and fully seated cross fits.
+- **Surfaces and motion.** Triangle checks used the pinned LDraw archive. The tyre sweeps covered full turns at 2° intervals. Opposing arm rotations sampled every 0.5° from 19° open to 8.5° closed found first interference at about 15° open (the left arm root and a cross block) and 8° closed (the tips). This corrects the side in the draft. At 10° open, at home and at 5° closed, tip axle centres were 76.3, 37.9 and 18.4 mm apart. Allowing for the rubber, the corresponding nominal clear gaps are about 69, 31 and 11 mm. The programs open about 7° and return to home. The target is loose 32–34 mm paper, at most 2 g. Its centre is near pad height. The pads can move it along the floor. There is no vertical lift.
+- **Balance.** The main contacts are at X = ±150, Z = 0 and the rear skids at X = ±100, Z = 240. The calculation includes four leads (35 g total), a 2 g load and an estimated 249 g EV3 with rechargeable pack or 288 g with six AA cells. The total mass estimates are 680 and 719 g. The centre projects 48 and 51 units behind the axle. The wheels carry about 80% and 79%. Horizontal tipping thresholds from support distance divided by centre height are respectively 0.25 and 0.25 g forward, 0.98 and 0.94 g rearward, 0.70 and 0.68 g sideways. These estimates replace the higher forward margin in the draft. Keep acceleration low.
+- **Assembly.** Each arm is built separately before fitting the shafts. The head shaft goes through five coaxial layers. Step 79 shows both exterior holes and a cutaway through the three internal ones. The path check sampled rigid insertions at intervals of at most two units, including seating both neck blocks with the drive shaft. Step 36 requires stretching each flexible tyre over its rim. The neck blocks go on the rightmost and centre pins of the second crossbeam. Support the neck until the brace is on.
+- **Access.** Both battery envelopes fit. The charging plug has a clear path under ports 1–4. The lid and the pack cannot be withdrawn through the frame. Unplug at the EV3, take off one brace, then lift the EV3 with its two side pins still in place. Refit in reverse order. The screen, keys, side ports and a 14.4 mm square approach to the rear PC socket clear the structure and routed leads. The two neighbouring motor plugs can leave in reverse wiring order. The ultrasonic socket is on 4.
+- **Cables.** Keyed 933c01 plug poses and flat cable sweeps give A 33.73/35 cm, 4 24.38/25 cm, B 24.25/25 cm and C 23.73/25 cm from tip to tip. Plug paths were sampled in two-unit increments over 50 units. The smallest modelled bend radius is about 5.6 mm on A. Rear loops stay behind the tyres. Check actual cable stiffness, latch access, pad grip, backlash, skidding and braking on the floor. CAD cannot establish those.
+
+See [build and regeneration](BUILD.md), [design and drawing terms](CREDITS.md) and the [LDraw contributor register](../../../../../ldraw/AUTHORS.md).

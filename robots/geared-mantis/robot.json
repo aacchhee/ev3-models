@@ -1,5 +1,9 @@
 {
   "name": "Geared Mantis",
-  "guide": "work-in-progress",
-  "model": "cad/animals/geometry/models/fll-680/model.ldr"
+  "guide": "illustrated",
+  "model": "cad/animals/geometry/models/fll-680/model.ldr",
+  "api": [
+    "geared-mantis"
+  ],
+  "inspiration": "fll-680"
 }

@@ -1,563 +1,1384 @@
 {
- "kit": "45544,45560",
- "steps": [
-  {
-   "text": [
-    "You need sets 45544 and 45560 and three 25 cm cables and one 35 cm cable. Put the battery into the EV3 now. Lay two large motors side by side, red hubs in front, grey ribs up. Left and right are seen from behind.",
-    "Du trenger settene 45544 og 45560 og tre kabler på 25 cm og én på 35 cm. Sett batteriet i EV3-klossen nå. Legg to store motorer ved siden av hverandre, de røde navene foran, de grå ribbene opp. Venstre og høyre er robotens egne sider, sett bakfra.",
-    "Нужны наборы 45544 и 45560 и три кабеля по 25 см и один на 35 см. Вставьте батарею в блок EV3 сейчас. Положите рядом два больших мотора красными ступицами вперёд, серыми рёбрами вверх. Левая и правая стороны указаны для самого робота, если смотреть сзади.",
-    "Du brauchst die Sets 45544 und 45560 und drei Kabel mit 25 cm und eins mit 35 cm. Setze die Batterien oder den Akku jetzt in den EV3 ein. Lege zwei große Motoren nebeneinander, rote Naben vorn, graue Rippen oben. Links und rechts sind die eigenen Seiten des Roboters, von hinten gesehen."
-   ],
-   "parts": {
-    "95658-15": 2
-   },
-   "pictures": [
-    "steps/01.png"
-   ]
-  },
-  {
-   "text": [
-    "Push an 8L axle from outside through the cross hole of each red hub until 1L sticks out on the inner side. Push a grey bush onto that short end, up to the hub.",
-    "Skyv en 8L-aksel utenfra gjennom krysshullet i hvert røde nav til 1L stikker ut på innsiden. Skyv en grå bøssing på den korte enden, helt inn til navet.",
-    "Снаружи проденьте ось 8L через крестовое отверстие каждой красной ступицы так, чтобы внутри торчало 1L. На этот короткий конец наденьте серую втулку вплотную к ступице.",
-    "Schiebe von außen eine 8L-Achse durch das Kreuzloch jeder roten Nabe, bis innen 1L herausschaut. Stecke auf dieses kurze Ende eine graue Buchse, bis an die Nabe."
-   ],
-   "parts": {
-    "3707-0": 2,
-    "3713-71": 2
-   },
-   "pictures": [
-    "steps/02.png"
-   ]
-  },
-  {
-   "text": [
-    "Each grey rib has a round, a cross and a round hole. From the inner side push a black pin into the hole nearest the cable socket. Push a long blue pin into the hole nearest the hub, short end first.",
-    "Hver grå ribbe har et rundt, et kryss- og et rundt hull. Skyv fra innsiden en svart pinne inn i hullet nærmest kabelkontakten. Skyv en lang blå pinne inn i hullet nærmest navet, med den korte enden først.",
-    "В каждом сером ребре три отверстия: круглое, крестовое и круглое. С внутренней стороны вставьте чёрный штифт в отверстие ближе к разъёму. В отверстие ближе к ступице вставьте длинный синий штифт коротким концом.",
-    "Jede graue Rippe hat ein rundes, ein Kreuz- und ein rundes Loch. Stecke von innen einen schwarzen Stift in das Loch am Kabelanschluss. Stecke in das Loch an der Nabe einen langen blauen Stift, das kurze Ende voran."
-   ],
-   "parts": {
-    "2780-0": 2,
-    "6558-1": 2
-   },
-   "pictures": [
-    "steps/03.png"
-   ]
-  },
-  {
-   "text": [
-    "Press a grey 11L beam onto the inner side of each motor. Counted from the rear, hole 1 goes onto the black pin and hole 3 onto the blue pin. The beams stick out to the front.",
-    "Trykk en grå 11L-bjelke på innsiden av hver motor. Talt bakfra går hull 1 på den svarte pinnen og hull 3 på den blå. Bjelkene stikker frem foran.",
-    "На внутреннюю сторону каждого мотора наденьте серую балку 11L. Считая сзади, отверстие 1 идёт на чёрный штифт, отверстие 3 на синий. Балки выступают вперёд.",
-    "Drücke an die Innenseite jedes Motors einen grauen 11L-Balken. Von hinten gezählt kommt Loch 1 auf den schwarzen Stift und Loch 3 auf den blauen. Die Balken stehen nach vorn über."
-   ],
-   "parts": {
-    "32525-71": 2
-   },
-   "pictures": [
-    "steps/04.png"
-   ]
-  },
-  {
-   "text": [
-    "Count the holes of both 11L beams from the front. Push black pins from the inner side into holes 2, 3, 6 and 8.",
-    "Tell hullene i begge 11L-bjelkene forfra. Skyv svarte pinner fra innsiden inn i hull 2, 3, 6 og 8.",
-    "Считайте отверстия обеих балок 11L спереди. С внутренней стороны вставьте чёрные штифты в отверстия 2, 3, 6 и 8.",
-    "Zähle die Löcher beider 11L-Balken von vorn. Stecke von innen schwarze Stifte in Loch 2, 3, 6 und 8."
-   ],
-   "parts": {
-    "2780-0": 8
-   },
-   "pictures": [
-    "steps/05.png"
-   ]
-  },
-  {
-   "text": [
-    "From inside push a long blue pin, long end first, through hole 5 of each beam. Press three dark grey cross blocks onto each beam's pins, at holes 2 and 3, 5 and 6, 8 and 9. The cross holes point up in front.",
-    "Skyv en lang blå pinne fra innsiden gjennom hull 5 i hver bjelke, med den lange enden først. Trykk tre mørkegrå kryssklosser på de indre pinneendene på hver bjelke, ved hull 2 og 3, 5 og 6, 8 og 9. Krysshullet i hver kloss er foran og peker opp.",
-    "С внутренней стороны проденьте длинный синий штифт длинным концом вперёд через отверстие 5 каждой балки. На внутренние концы штифтов каждой балки наденьте три тёмно-серых крестовых блока, у отверстий 2 и 3, 5 и 6, 8 и 9. Крестовое отверстие каждого блока находится спереди и смотрит вверх.",
-    "Schiebe von innen einen langen blauen Stift mit dem langen Ende voran durch Loch 5 jedes Balkens. Drücke auf die inneren Stiftenden jedes Balkens drei dunkelgraue Kreuzblöcke, bei Loch 2 und 3, 5 und 6, 8 und 9. Das Kreuzloch jedes Blocks ist vorn und zeigt nach oben."
-   ],
-   "parts": {
-    "6558-1": 2,
-    "42003-72": 6
-   },
-   "pictures": [
-    "steps/06.png"
-   ]
-  },
-  {
-   "text": [
-    "Push a blue axle pin from above into each of the six cross holes, axle end first.",
-    "Skyv en blå akselpinne ovenfra inn i hvert av de seks krysshullene, med akselenden først.",
-    "В каждое из шести крестовых отверстий вставьте сверху синий осевой штифт осевым концом.",
-    "Stecke von oben in jedes der sechs Kreuzlöcher einen blauen Achsstift, das Achsende voran."
-   ],
-   "parts": {
-    "43093-1": 6
-   },
-   "pictures": [
-    "steps/07.png"
-   ]
-  },
-  {
-   "text": [
-    "Join both sides with three grey 9L beams. Press each one from above onto two blue pins, with holes 3 and 7.",
-    "Fest sidene sammen med tre grå 9L-bjelker. Trykk hver av dem ovenfra på to blå pinner, med hull 3 og 7.",
-    "Соедините обе стороны тремя серыми балками 9L. Наденьте каждую сверху на два синих штифта отверстиями 3 и 7.",
-    "Verbinde beide Seiten mit drei grauen 9L-Balken. Drücke jeden von oben mit Loch 3 und 7 auf zwei blaue Stifte."
-   ],
-   "parts": {
-    "40490-71": 3
-   },
-   "pictures": [
-    "steps/08.png"
-   ]
-  },
-  {
-   "text": [
-    "Work at the rear, below the cable sockets. Each motor has a row of three holes there. Push a long blue pin into both outer holes of each row, short end first. Press a grey 11L beam across all four pins.",
-    "Arbeid bak, under kabelkontaktene. Hver motor har en rad med tre hull der. Skyv en lang blå pinne inn i begge de ytterste hullene i hver rad, med den korte enden først. Trykk en grå 11L-bjelke på tvers over alle fire pinnene.",
-    "Работайте сзади, под разъёмами. Там у каждого мотора ряд из трёх отверстий. В оба крайних отверстия каждого ряда вставьте длинный синий штифт коротким концом. На все четыре штифта наденьте поперёк серую балку 11L.",
-    "Arbeite hinten, unter den Kabelanschlüssen. Dort hat jeder Motor eine Reihe mit drei Löchern. Stecke in beide äußeren Löcher jeder Reihe einen langen blauen Stift, das kurze Ende voran. Drücke quer über alle vier Stifte einen grauen 11L-Balken."
-   ],
-   "parts": {
-    "6558-1": 4,
-    "32525-71": 1
-   },
-   "pictures": [
-    "steps/09.png"
-   ]
-  },
-  {
-   "text": [
-    "Press a white L beam onto each pair of pins, corner on the outer pin, end hole of the short arm on the inner pin. The long arms point down. These are the rear feet.",
-    "Trykk en hvit L-bjelke på hvert par pinner, med hjørnehullet på den ytre pinnen og endehullet i kortarmen på den indre. Langarmene peker ned. Dette er bakføttene.",
-    "На каждую пару штифтов наденьте белую угловую балку: угловое отверстие на наружный штифт, крайнее отверстие короткого плеча на внутренний. Длинные плечи смотрят вниз. Это задние ноги.",
-    "Drücke auf jedes Stiftpaar einen weißen Winkelbalken, das Eckloch auf den äußeren Stift und das Endloch des kurzen Arms auf den inneren. Die langen Arme zeigen nach unten. Das sind die hinteren Füße."
-   ],
-   "parts": {
-    "32526-15": 2
-   },
-   "pictures": [
-    "steps/10.png"
-   ]
-  },
-  {
-   "text": [
-    "Front EV3 holders. Press an upright grey 3L beam with its bottom hole onto each long blue pin in front. From inside push a black pin into its top hole. Press a grey cross block on, cross hole up and to the rear.",
-    "Så kommer de fremre festene til EV3-klossen. Trykk en loddrett grå 3L-bjelke med det nederste hullet på hver lange blå pinne som stikker ut foran. Skyv en svart pinne fra innsiden inn i det øverste hullet. Trykk en grå krysskloss på pinnen, med krysshullet opp og bakover.",
-    "Теперь передние опоры для блока EV3. На каждый длинный синий штифт, который торчит спереди, наденьте вертикальную серую балку 3L нижним отверстием. В её верхнее отверстие вставьте с внутренней стороны чёрный штифт. Наденьте на штифт серый крестовой блок крестовым отверстием вверх и назад.",
-    "Jetzt kommen die vorderen Halter für den EV3. Drücke auf jeden langen blauen Stift, der vorn herausschaut, einen aufrechten grauen 3L-Balken mit dem unteren Loch. Stecke von innen einen schwarzen Stift in sein oberes Loch. Drücke einen grauen Kreuzblock auf den Stift, das Kreuzloch nach oben und hinten."
-   ],
-   "parts": {
-    "32523-71": 2,
-    "2780-0": 2,
-    "6536-71": 2
-   },
-   "pictures": [
-    "steps/11.png"
-   ]
-  },
-  {
-   "text": [
-    "Now the rear holders. Push a black pin from behind into the middle hole above each cable socket. Press a grey cross block onto each pin, its cross hole up and to the inner side.",
-    "Så kommer de bakre festene. Skyv en svart pinne bakfra inn i det midterste hullet over hver kabelkontakt. Trykk en grå krysskloss på hver pinne, med krysshullet opp og mot innsiden.",
-    "Теперь задние опоры. Вставьте сзади чёрный штифт в среднее отверстие над каждым разъёмом. На каждый штифт наденьте серый крестовой блок крестовым отверстием вверх и внутрь.",
-    "Jetzt kommen die hinteren Halter. Stecke von hinten in das mittlere Loch über jedem Kabelanschluss einen schwarzen Stift. Drücke auf jeden Stift einen grauen Kreuzblock, das Kreuzloch nach oben und innen."
-   ],
-   "parts": {
-    "2780-0": 2,
-    "6536-71": 2
-   },
-   "pictures": [
-    "steps/12.png"
-   ]
-  },
-  {
-   "text": [
-    "Push a blue axle pin from above into each of the four cross holes, axle end first. Press a grey 7L beam across the front pair and one across the rear pair, with the end holes.",
-    "Skyv en blå akselpinne ovenfra inn i hvert av de fire krysshullene, med akselenden først. Trykk en grå 7L-bjelke på tvers over det fremre paret og en over det bakre, med endehullene.",
-    "В каждое из четырёх крестовых отверстий вставьте сверху синий осевой штифт осевым концом. На переднюю и на заднюю пару наденьте поперёк по серой балке 7L крайними отверстиями.",
-    "Stecke von oben in jedes der vier Kreuzlöcher einen blauen Achsstift, das Achsende voran. Drücke quer auf das vordere und auf das hintere Paar je einen grauen 7L-Balken mit den Endlöchern."
-   ],
-   "parts": {
-    "43093-1": 4,
-    "32524-71": 2
-   },
-   "pictures": [
-    "steps/13.png"
-   ]
-  },
-  {
-   "text": [
-    "Push a black pin from above into the second hole from each end of both 7L beams. They will carry the EV3. Push a grey bush onto each wheel axle, up to the red hub.",
-    "Skyv en svart pinne ovenfra inn i det nest ytterste hullet i hver ende av begge 7L-bjelkene. De skal bære EV3-klossen. Skyv en grå bøssing på hver hjulaksel, helt inn til det røde navet.",
-    "Вставьте сверху чёрный штифт во второе отверстие от каждого конца обеих балок 7L. Они будут держать блок EV3. На каждую колёсную ось наденьте серую втулку вплотную к красной ступице.",
-    "Stecke von oben in das zweite Loch von jedem Ende beider 7L-Balken einen schwarzen Stift. Sie tragen später den EV3. Schiebe auf jede Radachse eine graue Buchse, bis an die rote Nabe."
-   ],
-   "parts": {
-    "2780-0": 4,
-    "3713-71": 2
-   },
-   "pictures": [
-    "steps/14.png"
-   ]
-  },
-  {
-   "text": [
-    "Press a tyre onto two rims on the table. It must sit in the groove all the way round.",
-    "Trykk et dekk på to felger på bordet. Det skal ligge i sporet hele veien rundt.",
-    "На столе наденьте шину на два диска. Она должна лежать в канавке по всему кругу.",
-    "Drücke auf dem Tisch auf zwei Felgen je einen Reifen. Er muss ringsum in der Rille sitzen."
-   ],
-   "parts": {
-    "56908-71": 2,
-    "41897-0": 2
-   },
-   "pictures": [
-    "steps/15.png"
-   ]
-  },
-  {
-   "text": [
-    "Push the wheels onto the axles, with the cross hole towards the robot. Push a grey bush onto each axle end.",
-    "Skyv hjulene på akslene, med krysshullet mot roboten. Skyv en grå bøssing på hver akselende.",
-    "Наденьте колёса на оси крестовым отверстием к роботу. На конец каждой оси наденьте серую втулку.",
-    "Schiebe die Räder auf die Achsen, das Kreuzloch zum Roboter. Stecke auf jedes Achsende eine graue Buchse."
-   ],
-   "parts": {
-    "3713-71": 2
-   },
-   "pictures": [
-    "steps/16.png"
-   ]
-  },
-  {
-   "text": [
-    "Build two gear axles. Slide a grey 16-tooth gear onto a grey 5L axle and one onto a black 6L axle, so that 3L sticks out below each gear. Push a grey bush onto the top of the 5L axle, up to the gear.",
-    "Bygg to tannhjulsaksler på bordet. Skyv et grått tannhjul med 16 tenner på en grå 5L-aksel og ett på en svart 6L-aksel, så 3L stikker ut under hvert tannhjul. Skyv en grå bøssing på toppen av 5L-akselen, helt inntil tannhjulet.",
-    "Соберите на столе две оси с шестернями. Наденьте серую шестерню с 16 зубьями на серую ось 5L и ещё одну на чёрную ось 6L так, чтобы под каждой торчало 3L. Сверху на ось 5L наденьте серую втулку вплотную к шестерне.",
-    "Baue auf dem Tisch zwei Achsen mit Zahnrad. Schiebe ein graues Zahnrad mit 16 Zähnen auf eine graue 5L-Achse und eins auf eine schwarze 6L-Achse, sodass unter jedem Zahnrad 3L herausschauen. Stecke oben auf die 5L-Achse eine graue Buchse, bis an das Zahnrad."
-   ],
-   "parts": {
-    "32073-71": 1,
-    "3706-0": 1,
-    "94925-71": 2,
-    "3713-71": 1
-   },
-   "pictures": [
-    "steps/17.png"
-   ]
-  },
-  {
-   "text": [
-    "Put both axles from above into the front 9L beam. Counted from the robot's right side, the black 6L axle goes into hole 4 and the grey 5L axle into hole 6. The teeth must mesh.",
-    "Sett begge akslene ovenfra ned i den fremste 9L-bjelken. Talt fra robotens høyre side går den svarte 6L-akselen i hull 4 og den grå 5L-akselen i hull 6. Tennene skal gripe inn i hverandre.",
-    "Вставьте обе оси сверху в переднюю балку 9L. Считая от правой стороны робота, чёрная ось 6L идёт в отверстие 4, серая ось 5L в отверстие 6. Зубья должны войти в зацепление.",
-    "Stecke beide Achsen von oben in den vordersten 9L-Balken. Von der rechten Seite des Roboters gezählt kommt die schwarze 6L-Achse in Loch 4 und die graue 5L-Achse in Loch 6. Die Zähne müssen ineinandergreifen."
-   ],
-   "parts": {},
-   "pictures": [
-    "steps/18.png"
-   ]
-  },
-  {
-   "text": [
-    "Build two mirrored arms. Count the holes of a grey bent beam from the end of its long part. From below push black pins into holes 5 and 6. From below press on a grey 11L beam with its first two holes, pointing forward.",
-    "Bygg to armer på bordet, speilvendt. Tell hullene i en grå bøyd bjelke fra enden av den lange delen. Skyv svarte pinner nedenfra inn i hull 5 og 6. Trykk en grå 11L-bjelke på dem nedenfra med de to første hullene, så den peker fremover.",
-    "Соберите на столе две руки, зеркально. Считайте отверстия серой изогнутой балки от конца длинной части. Вставьте снизу чёрные штифты в отверстия 5 и 6. Наденьте на них снизу серую балку 11L двумя первыми отверстиями, чтобы она смотрела вперёд.",
-    "Baue auf dem Tisch zwei Arme, spiegelbildlich. Zähle die Löcher eines grauen gebogenen Balkens vom Ende des langen Teils. Stecke von unten schwarze Stifte in Loch 5 und 6. Drücke von unten einen grauen 11L-Balken mit seinen ersten zwei Löchern darauf, sodass er nach vorn zeigt."
-   ],
-   "parts": {
-    "32271-71": 2,
-    "2780-0": 4,
-    "32525-71": 2
-   },
-   "pictures": [
-    "steps/19.png"
-   ]
-  },
-  {
-   "text": [
-    "Push a grey 5L axle from below through holes 1 and 3 of each 11L beam, counted from the front. Push a grey bush onto the top of each axle, so that both ends are level.",
-    "Skyv en grå 5L-aksel nedenfra gjennom hull 1 og 3 i hver 11L-bjelke, talt forfra. Skyv en grå bøssing på toppen av hver aksel, så begge endene er jevne.",
-    "Проденьте снизу по серой оси 5L через отверстия 1 и 3 каждой балки 11L, считая спереди. Сверху на каждую ось наденьте серую втулку, чтобы торцы были вровень.",
-    "Schiebe von unten je eine graue 5L-Achse durch Loch 1 und 3 jedes 11L-Balkens, von vorn gezählt. Stecke oben auf jede Achse eine graue Buchse, sodass beide Enden bündig sind."
-   ],
-   "parts": {
-    "32073-71": 4,
-    "3713-71": 4
-   },
-   "pictures": [
-    "steps/20.png"
-   ]
-  },
-  {
-   "text": [
-    "Push a grey bush from below onto each of the four axles, up to the beam. 2L of each axle sticks out below. These are the claws.",
-    "Skyv en grå bøssing nedenfra på hver av de fire akslene, helt inntil bjelken. 2L av hver aksel stikker ut under. Dette er klørne.",
-    "Снизу на каждую из четырёх осей наденьте серую втулку вплотную к балке. Снизу от каждой оси торчит 2L. Это когти.",
-    "Stecke von unten auf jede der vier Achsen eine graue Buchse, bis an den Balken. Unten schauen von jeder Achse 2L heraus. Das sind die Krallen."
-   ],
-   "parts": {
-    "3713-71": 4
-   },
-   "pictures": [
-    "steps/21.png"
-   ]
-  },
-  {
-   "text": [
-    "Hold the gears from above. Point the right arm straight ahead. From below press the cross hole of its long end onto the black axle, up to the 9L beam. Press the left arm onto the grey axle, it points out a little.",
-    "Hold tannhjulene ovenfra. Rett den høyre armen rett frem. Trykk krysshullet i den lange enden nedenfra på den svarte akselen, helt inn til 9L-bjelken. Trykk den venstre armen på den grå akselen, den peker litt utover.",
-    "Придерживайте шестерни сверху. Направьте правую руку прямо вперёд. Наденьте её снизу крестовым отверстием длинного конца на чёрную ось вплотную к балке 9L. Левую руку наденьте на серую ось, она смотрит немного наружу.",
-    "Halte die Zahnräder von oben fest. Richte den rechten Arm gerade nach vorn. Drücke ihn von unten mit dem Kreuzloch am langen Ende auf die schwarze Achse, bis an den 9L-Balken. Drücke den linken Arm auf die graue Achse, er zeigt etwas nach außen."
-   ],
-   "parts": {},
-   "pictures": [
-    "steps/22.png"
-   ]
-  },
-  {
-   "text": [
-    "Does the left arm point out only a little, as drawn? If not, pull it off, lift its gear, turn it by one tooth and try again. Then push a grey bush from below onto both gear axles, up to the arms.",
-    "Peker den venstre armen bare litt utover, som på tegningen? Hvis ikke, tar du den av, løfter tannhjulet dens, dreier det én tann og prøver igjen. Skyv så en grå bøssing nedenfra på begge tannhjulsakslene, helt inntil armene.",
-    "Левая рука смотрит наружу только немного, как на рисунке? Если нет, снимите её, приподнимите её шестерню, поверните на один зуб и попробуйте снова. Затем снизу на обе оси с шестернями наденьте по серой втулке вплотную к рукам.",
-    "Zeigt der linke Arm nur wenig nach außen, wie in der Zeichnung? Wenn nicht, zieh ihn ab, hebe sein Zahnrad an, drehe es um einen Zahn und versuche es noch einmal. Stecke dann von unten auf beide Zahnradachsen eine graue Buchse, bis an die Arme."
-   ],
-   "parts": {
-    "3713-71": 2
-   },
-   "pictures": [
-    "steps/23.png",
-    "steps/23-2.png"
-   ]
-  },
-  {
-   "text": [
-    "Now the mast. Hold the ultrasonic sensor, eyes to the front. Push a long blue pin through the front hole of its foot. Press a red L beam onto each pin end with the end hole of its short arm, long arm down.",
-    "Så kommer masten, på bordet. Hold ultralydsensoren med øynene fremover. Skyv en lang blå pinne gjennom det fremre hullet i foten. Trykk en rød L-bjelke på hver pinneende med endehullet i kortarmen, med langarmen ned.",
-    "Теперь мачта, на столе. Держите ультразвуковой датчик глазами вперёд. Проденьте длинный синий штифт через переднее отверстие его основания. На каждый конец штифта наденьте красную угловую балку крайним отверстием короткого плеча, длинным плечом вниз.",
-    "Jetzt kommt der Mast, auf dem Tisch. Halte den Ultraschallsensor mit den Augen nach vorn. Schiebe einen langen blauen Stift durch das vordere Loch seines Fußes. Drücke auf jedes Stiftende einen roten Winkelbalken mit dem Endloch des kurzen Arms, den langen Arm nach unten."
-   ],
-   "parts": {
-    "95652-15": 1,
-    "6558-1": 1,
-    "32140-4": 2
-   },
-   "pictures": [
-    "steps/24.png"
-   ]
-  },
-  {
-   "text": [
-    "Push a black pin from outside into each red beam, into the second hole from the bottom.",
-    "Skyv en svart pinne utenfra inn i hver røde bjelke, i det nest nederste hullet.",
-    "Снаружи вставьте в каждую красную балку по чёрному штифту, во второе отверстие снизу.",
-    "Stecke von außen in jeden roten Balken einen schwarzen Stift, in das zweite Loch von unten."
-   ],
-   "parts": {
-    "2780-0": 2
-   },
-   "pictures": [
-    "steps/25.png"
-   ]
-  },
-  {
-   "text": [
-    "Hold the medium motor with the shaft down and the two ribs to the rear. From outside push black pins into both round holes of each rib. Plug the 35 cm cable into the socket now, the sensor will sit right above it.",
-    "Hold den mellomstore motoren med akselen ned og de to ribbene bak. Skyv svarte pinner utenfra inn i begge de runde hullene i hver ribbe. Sett kabelen på 35 cm i kontakten nå, sensoren kommer rett over den.",
-    "Держите средний мотор валом вниз, двумя рёбрами назад. Снаружи вставьте чёрные штифты в оба круглых отверстия каждого ребра. Вставьте кабель 35 см в разъём сейчас, датчик будет прямо над ним.",
-    "Halte den mittleren Motor mit der Welle nach unten und den zwei Rippen nach hinten. Stecke von außen schwarze Stifte in beide runden Löcher jeder Rippe. Stecke das 35-cm-Kabel jetzt in den Anschluss, der Sensor sitzt später direkt darüber."
-   ],
-   "parts": {
-    "99455-15": 1,
-    "2780-0": 4
-   },
-   "pictures": [
-    "steps/26.png"
-   ]
-  },
-  {
-   "text": [
-    "Now the right post. Count the holes of a white 15L beam from the bottom. From outside push black pins into holes 1 and 9 and a long blue pin into hole 7, short end first.",
-    "Så kommer den høyre stolpen. Tell hullene i en hvit 15L-bjelke nedenfra. Skyv utenfra svarte pinner inn i hull 1 og 9 og en lang blå pinne inn i hull 7, med den korte enden først.",
-    "Теперь правая стойка. Считайте отверстия белой балки 15L снизу. Снаружи вставьте чёрные штифты в отверстия 1 и 9, а в отверстие 7 длинный синий штифт коротким концом.",
-    "Jetzt kommt der rechte Pfosten. Zähle die Löcher eines weißen 15L-Balkens von unten. Stecke von außen schwarze Stifte in Loch 1 und 9 und einen langen blauen Stift in Loch 7, das kurze Ende voran."
-   ],
-   "parts": {
-    "32278-15": 1,
-    "2780-0": 2,
-    "6558-1": 1
-   },
-   "pictures": [
-    "steps/27.png"
-   ]
-  },
-  {
-   "text": [
-    "Press a grey cross block onto the bottom pin, its cross hole up and to the rear. Press a grey 3L beam onto the other two pins.",
-    "Trykk en grå krysskloss på den nederste pinnen, med krysshullet opp og bakover. Trykk en grå 3L-bjelke på de to andre pinnene.",
-    "На нижний штифт наденьте серый крестовой блок крестовым отверстием вверх и назад. На два других штифта наденьте серую балку 3L.",
-    "Drücke auf den untersten Stift einen grauen Kreuzblock, das Kreuzloch nach oben und hinten. Drücke auf die zwei anderen Stifte einen grauen 3L-Balken."
-   ],
-   "parts": {
-    "6536-71": 1,
-    "32523-71": 1
-   },
-   "pictures": [
-    "steps/28.png"
-   ]
-  },
-  {
-   "text": [
-    "For the left post push a black pin into the bottom hole of a white 15L beam, this time from the inner side. Press a grey cross block onto it, its cross hole up and to the rear.",
-    "Til den venstre stolpen skyver du en svart pinne inn i det nederste hullet i en hvit 15L-bjelke, denne gangen fra innsiden. Trykk en grå krysskloss på den, med krysshullet opp og bakover.",
-    "Для левой стойки вставьте чёрный штифт в нижнее отверстие белой балки 15L, на этот раз с внутренней стороны. Наденьте на него серый крестовой блок крестовым отверстием вверх и назад.",
-    "Stecke für den linken Pfosten einen schwarzen Stift in das unterste Loch eines weißen 15L-Balkens, diesmal von innen. Drücke darauf einen grauen Kreuzblock, das Kreuzloch nach oben und hinten."
-   ],
-   "parts": {
-    "32278-15": 1,
-    "2780-0": 1,
-    "6536-71": 1
-   },
-   "pictures": [
-    "steps/29.png"
-   ]
-  },
-  {
-   "text": [
-    "Press the right post onto the two right pins of the motor, with holes 4 and 6 counted from the bottom.",
-    "Trykk den høyre stolpen på de to høyre pinnene i motoren, med hull 4 og 6 talt nedenfra.",
-    "Наденьте правую стойку на два правых штифта мотора отверстиями 4 и 6, считая снизу.",
-    "Drücke den rechten Pfosten auf die zwei rechten Stifte des Motors, mit Loch 4 und 6 von unten gezählt."
-   ],
-   "parts": {},
-   "pictures": [
-    "steps/30.png"
-   ]
-  },
-  {
-   "text": [
-    "Hold the sensor above the motor, the eyes to the front. Push the pin of its right red beam into hole 13 of the right post, counted from the bottom. Lead the cable of the motor out to the front.",
-    "Hold sensoren over motoren med øynene fremover. Skyv pinnen i den høyre røde bjelken inn i hull 13 i den høyre stolpen, talt nedenfra. Før kabelen til motoren ut foran.",
-    "Держите датчик над мотором глазами вперёд. Вставьте штифт его правой красной балки в отверстие 13 правой стойки, считая снизу. Выведите кабель мотора вперёд.",
-    "Halte den Sensor über den Motor, die Augen nach vorn. Stecke den Stift seines rechten roten Balkens in Loch 13 des rechten Pfostens, von unten gezählt. Führe das Kabel des Motors nach vorn heraus."
-   ],
-   "parts": {},
-   "pictures": [
-    "steps/31.png"
-   ]
-  },
-  {
-   "text": [
-    "Press the left post onto the three left pins, with holes 4, 6 and 13 counted from the bottom.",
-    "Trykk den venstre stolpen på de tre venstre pinnene, med hull 4, 6 og 13 talt nedenfra.",
-    "Наденьте левую стойку на три левых штифта отверстиями 4, 6 и 13, считая снизу.",
-    "Drücke den linken Pfosten auf die drei linken Stifte, mit Loch 4, 6 und 13 von unten gezählt."
-   ],
-   "parts": {},
-   "pictures": [
-    "steps/32.png"
-   ]
-  },
-  {
-   "text": [
-    "Lock the mast. Push a black 6L axle through the top holes of both posts, the two red beams and the cross hole of the sensor. Push a yellow half bush onto each end.",
-    "Lås masten. Skyv en svart 6L-aksel gjennom de øverste hullene i begge stolpene, de to røde bjelkene og krysshullet i sensoren. Skyv en gul halvbøssing på hver ende.",
-    "Закрепите мачту. Проденьте чёрную ось 6L через верхние отверстия обеих стоек, две красные балки и крестовое отверстие датчика. На каждый конец наденьте жёлтую полувтулку.",
-    "Sichere den Mast. Schiebe eine schwarze 6L-Achse durch die obersten Löcher beider Pfosten, die zwei roten Balken und das Kreuzloch des Sensors. Stecke auf jedes Ende eine gelbe Halbbuchse."
-   ],
-   "parts": {
-    "3706-0": 1,
-    "32123a-14": 2
-   },
-   "pictures": [
-    "steps/33.png"
-   ]
-  },
-  {
-   "text": [
-    "Back to the robot. Push two blue axle pins from above into the second 9L beam from the front, round end first. Use holes 1 and 5, counted from the robot's right side.",
-    "Tilbake til roboten. Skyv to blå akselpinner ovenfra ned i den andre 9L-bjelken forfra, med den runde enden først. Bruk hull 1 og 5, talt fra robotens høyre side.",
-    "Вернёмся к роботу. Во вторую спереди балку 9L вставьте сверху два синих осевых штифта круглым концом. Используйте отверстия 1 и 5, считая от правой стороны робота.",
-    "Zurück zum Roboter. Stecke von oben zwei blaue Achsstifte mit dem runden Ende voran in den zweiten 9L-Balken von vorn. Nimm Loch 1 und 5, von der rechten Seite des Roboters gezählt."
-   ],
-   "parts": {
-    "43093-1": 2
-   },
-   "pictures": [
-    "steps/34.png"
-   ]
-  },
-  {
-   "text": [
-    "Lower the whole mast from above. The shaft of its motor goes onto the black axle, and both cross blocks go onto the two blue pins. Turn the arms a little until the black axle slides in.",
-    "Senk hele masten ned ovenfra. Navet i motoren går på den svarte akselen, og begge kryssklossene går på de to blå pinnene. Drei litt på armene til den svarte akselen glir inn.",
-    "Опустите сверху всю мачту. Вал её мотора идёт на чёрную ось, оба крестовых блока идут на два синих штифта. Немного поверните руки, пока чёрная ось не войдёт.",
-    "Senke den ganzen Mast von oben ab. Die Welle seines Motors kommt auf die schwarze Achse, und beide Kreuzblöcke kommen auf die zwei blauen Stifte. Drehe die Arme ein wenig, bis die schwarze Achse hineingleitet."
-   ],
-   "parts": {},
-   "pictures": [
-    "steps/35.png"
-   ]
-  },
-  {
-   "text": [
-    "Press the EV3 from above onto the four black pins, with ports 1–4 to the front.",
-    "Trykk EV3-klossen ovenfra på de fire svarte pinnene, med portene 1–4 fremover.",
-    "Наденьте сверху блок EV3 на четыре чёрных штифта портами 1–4 вперёд.",
-    "Drücke den EV3 von oben auf die vier schwarzen Stifte, die Anschlüsse 1–4 nach vorn."
-   ],
-   "parts": {
-    "95646-15": 1
-   },
-   "pictures": [
-    "steps/36.png"
-   ]
-  },
-  {
-   "text": [
-    "On the EV3's right push black pins into holes 1 and 3 of the front top row. Press a grey 9L beam onto these and the long blue mast pin, holes 2, 7 and 9 from the front. The mast cannot tip now.",
-    "På høyre side av EV3-klossen skyver du svarte pinner inn i hull 1 og 3 i den øverste raden foran. Trykk en grå 9L-bjelke på dem og på den lange blå pinnen i masten, med hull 2, 7 og 9 talt forfra. Nå kan ikke masten vippe.",
-    "С правой стороны блока EV3 вставьте чёрные штифты в отверстия 1 и 3 верхнего переднего ряда. Наденьте на них и на длинный синий штифт мачты серую балку 9L отверстиями 2, 7 и 9, считая спереди. Теперь мачта не качается.",
-    "Stecke an der rechten Seite des EV3 schwarze Stifte in Loch 1 und 3 der oberen Reihe vorn. Drücke einen grauen 9L-Balken darauf und auf den langen blauen Stift des Mastes, mit Loch 2, 7 und 9 von vorn gezählt. Jetzt kann der Mast nicht kippen."
-   ],
-   "parts": {
-    "2780-0": 2,
-    "40490-71": 1
-   },
-   "pictures": [
-    "steps/37.png"
-   ]
-  },
-  {
-   "text": [
-    "Connect the large motors at the rear, each with a 25 cm cable. The left motor goes to port B, the right one to port C.",
-    "Koble til de store motorene bak, hver med en kabel på 25 cm. Den venstre motoren går til port B, den høyre til port C.",
-    "Подключите сзади большие моторы, каждый кабелем 25 см. Левый мотор ведёт в порт B, правый в порт C.",
-    "Schließe hinten die großen Motoren an, jeden mit einem 25-cm-Kabel. Der linke Motor kommt an Anschluss B, der rechte an Anschluss C."
-   ],
-   "parts": {},
-   "pictures": [
-    "steps/38.png"
-   ]
-  },
-  {
-   "text": [
-    "Lead the cable of the medium motor along the right side to port A. Plug the sensor into port 4 with a 25 cm cable. Before each start point the right arm straight ahead by hand.",
-    "Før kabelen fra den mellomstore motoren langs høyre side til port A. Sett sensoren i port 4 med en kabel på 25 cm. Rett den høyre armen rett frem for hånd før hver start.",
-    "Проведите кабель среднего мотора вдоль правой стороны к порту A. Подключите датчик к порту 4 кабелем 25 см. Перед каждым запуском направьте рукой правую руку робота прямо вперёд.",
-    "Führe das Kabel des mittleren Motors an der rechten Seite entlang zu Anschluss A. Stecke den Sensor mit einem 25-cm-Kabel in Anschluss 4. Richte vor jedem Start den rechten Arm von Hand gerade nach vorn."
-   ],
-   "parts": {},
-   "pictures": [
-    "steps/39.png",
-    "steps/39-2.png"
-   ]
-  }
- ]
+  "kit": "45544",
+  "steps": [
+    {
+      "parts": {
+        "95658-15": 1
+      },
+      "text": [
+        "Set the left motor down with the red hub at the front and the grey ribs up.",
+        "Legg venstre motor med det røde navet foran og de grå ribbene opp.",
+        "Поставьте левый мотор красной ступицей вперёд, серыми рёбрами вверх.",
+        "Lege den linken Motor mit der roten Nabe nach vorn und den grauen Rippen nach oben hin."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/1.webp"
+      ]
+    },
+    {
+      "parts": {
+        "3707-0": 1
+      },
+      "text": [
+        "Slide the 8L axle in from outside. Leave 1L inside.",
+        "Skyv 8L-akselen inn fra utsiden. La 1L stikke ut på innsiden.",
+        "Вставьте ось 8L снаружи. Внутри оставьте 1L.",
+        "Schiebe die 8L-Achse von außen ein. Innen steht 1L über."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/2.webp"
+      ]
+    },
+    {
+      "parts": {
+        "3713-71": 1
+      },
+      "text": [
+        "Push the bush from inside up to the hub.",
+        "Skyv bøssingen fra innsiden inntil navet.",
+        "Наденьте втулку изнутри вплотную к ступице.",
+        "Schiebe die Buchse von innen bis zur Nabe."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/3.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 1,
+        "6558-1": 1
+      },
+      "text": [
+        "From inside, push the black pin into the rear round hole.\nPut the blue pin in the front one, short end first.",
+        "Sett den svarte pinnen i det bakerste runde hullet fra innsiden.\nSett den blå pinnen i det fremre hullet med kortenden først.",
+        "Изнутри вставьте чёрный штифт в заднее круглое отверстие.\nВ переднее вставьте синий штифт коротким концом вперёд.",
+        "Stecke den schwarzen Stift von innen ins hintere runde Loch.\nStecke den blauen Stift mit dem kurzen Ende voraus ins vordere Loch."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/4.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32525-71": 1
+      },
+      "text": [
+        "Press the 11L beam on from inside. Count 1 and 3 from the rear.",
+        "Trykk 11L-bjelken på fra innsiden. Tell 1 og 3 bakfra.",
+        "Прижмите балку 11L изнутри. Отсчитайте 1 и 3 сзади.",
+        "Drücke den 11L-Balken von innen auf. Zähle 1 und 3 von hinten."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/5.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 4
+      },
+      "text": [
+        "Count from the front. Push pins in from inside at 2, 3, 6 and 8.",
+        "Tell forfra. Sett pinner i 2, 3, 6 og 8 fra innsiden.",
+        "Считайте спереди. Вставьте штифты изнутри в 2, 3, 6 и 8.",
+        "Zähle von vorn. Setze die Stifte von innen bei 2, 3, 6 und 8 ein."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/6.webp"
+      ]
+    },
+    {
+      "parts": {
+        "6558-1": 1
+      },
+      "text": [
+        "Count from the front. Push the long end through hole 5 from inside.",
+        "Tell forfra. Skyv langenden gjennom hull 5 fra innsiden.",
+        "Считайте спереди. Изнутри проденьте длинный конец в отверстие 5.",
+        "Zähle von vorn. Schiebe das lange Ende von innen durch Loch 5."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/7.webp"
+      ]
+    },
+    {
+      "parts": {
+        "42003-72": 3
+      },
+      "text": [
+        "Press the three blocks on from inside. The cross holes go at the front and face up.",
+        "Trykk de tre klossene på fra innsiden. Krysshullene er foran og peker opp.",
+        "Изнутри прижмите три блока. Крестовые отверстия спереди направьте вверх.",
+        "Drücke die drei Verbinder von innen auf. Die Kreuzlöcher sitzen vorn und zeigen nach oben."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/8.webp"
+      ]
+    },
+    {
+      "parts": {
+        "43093-1": 3
+      },
+      "text": [
+        "Push the axle ends into the crosses from above.",
+        "Trykk akselendene ned i krysshullene ovenfra.",
+        "Сверху вставьте концы с крестообразным сечением в крестовые отверстия.",
+        "Drücke die Achsenden von oben in die Kreuzlöcher."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/9.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32523-71": 1
+      },
+      "text": [
+        "From outside, press the bottom hole onto the blue pin. Hold the beam upright.",
+        "Trykk det nederste hullet på den blå pinnen utenfra. Hold bjelken loddrett.",
+        "Снаружи наденьте нижнее отверстие на синий штифт. Держите балку вертикально.",
+        "Drücke das untere Loch von außen auf den blauen Stift. Halte den Balken senkrecht."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/10.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 1
+      },
+      "text": [
+        "Push the pin into the top hole from inside.",
+        "Sett pinnen i det øverste hullet fra innsiden.",
+        "Вставьте штифт изнутри в верхнее отверстие.",
+        "Stecke den Stift von innen ins oberste Loch."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/11.webp"
+      ]
+    },
+    {
+      "parts": {
+        "6536-71": 1
+      },
+      "text": [
+        "Press the block on from inside. The cross hole goes at the rear and faces up.",
+        "Trykk klossen på fra innsiden. Krysshullet er bak og peker opp.",
+        "Прижмите блок изнутри. Крестовое отверстие должно быть сзади и смотреть вверх.",
+        "Drücke den Verbinder von innen auf. Das Kreuzloch sitzt hinten und zeigt nach oben."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/12.webp"
+      ]
+    },
+    {
+      "parts": {
+        "95658-15": 1
+      },
+      "text": [
+        "Set the left unit aside. Put the right motor beside it, red hub at the front and grey ribs up.",
+        "Legg venstre del til side. Legg høyre motor ved siden av med rødt nav foran og grå ribber opp.",
+        "Отложите левую часть. Поставьте рядом правый мотор красной ступицей вперёд, серыми рёбрами вверх.",
+        "Lege das linke Teil beiseite. Lege den rechten Motor daneben, rote Nabe vorn und graue Rippen oben."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/13.webp"
+      ]
+    },
+    {
+      "parts": {
+        "3707-0": 1
+      },
+      "text": [
+        "Slide the 8L axle in from outside. Leave 1L inside.",
+        "Skyv 8L-akselen inn fra utsiden. La 1L stikke ut på innsiden.",
+        "Вставьте ось 8L снаружи. Внутри оставьте 1L.",
+        "Schiebe die 8L-Achse von außen ein. Innen steht 1L über."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/14.webp"
+      ]
+    },
+    {
+      "parts": {
+        "3713-71": 1
+      },
+      "text": [
+        "Push the bush from inside up to the hub.",
+        "Skyv bøssingen fra innsiden inntil navet.",
+        "Наденьте втулку изнутри вплотную к ступице.",
+        "Schiebe die Buchse von innen bis zur Nabe."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/15.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 1,
+        "6558-1": 1
+      },
+      "text": [
+        "From inside, push the black pin into the rear round hole.\nPut the blue pin in the front one, short end first.",
+        "Sett den svarte pinnen i det bakerste runde hullet fra innsiden.\nSett den blå pinnen i det fremre hullet med kortenden først.",
+        "Изнутри вставьте чёрный штифт в заднее круглое отверстие.\nВ переднее вставьте синий штифт коротким концом вперёд.",
+        "Stecke den schwarzen Stift von innen ins hintere runde Loch.\nStecke den blauen Stift mit dem kurzen Ende voraus ins vordere Loch."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/16.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32525-71": 1
+      },
+      "text": [
+        "Press the 11L beam on from inside. Count 1 and 3 from the rear.",
+        "Trykk 11L-bjelken på fra innsiden. Tell 1 og 3 bakfra.",
+        "Прижмите балку 11L изнутри. Отсчитайте 1 и 3 сзади.",
+        "Drücke den 11L-Balken von innen auf. Zähle 1 und 3 von hinten."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/17.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 4
+      },
+      "text": [
+        "Count from the front. Push pins in from inside at 2, 3, 6 and 8.",
+        "Tell forfra. Sett pinner i 2, 3, 6 og 8 fra innsiden.",
+        "Считайте спереди. Вставьте штифты изнутри в 2, 3, 6 и 8.",
+        "Zähle von vorn. Setze die Stifte von innen bei 2, 3, 6 und 8 ein."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/18.webp"
+      ]
+    },
+    {
+      "parts": {
+        "6558-1": 1
+      },
+      "text": [
+        "Count from the front. Push the long end through hole 5 from inside.",
+        "Tell forfra. Skyv langenden gjennom hull 5 fra innsiden.",
+        "Считайте спереди. Изнутри проденьте длинный конец в отверстие 5.",
+        "Zähle von vorn. Schiebe das lange Ende von innen durch Loch 5."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/19.webp"
+      ]
+    },
+    {
+      "parts": {
+        "42003-72": 3
+      },
+      "text": [
+        "Press the three blocks on from inside. The cross holes go at the front and face up.",
+        "Trykk de tre klossene på fra innsiden. Krysshullene er foran og peker opp.",
+        "Изнутри прижмите три блока. Крестовые отверстия спереди направьте вверх.",
+        "Drücke die drei Verbinder von innen auf. Die Kreuzlöcher sitzen vorn und zeigen nach oben."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/20.webp"
+      ]
+    },
+    {
+      "parts": {
+        "43093-1": 3
+      },
+      "text": [
+        "Push the axle ends into the crosses from above.",
+        "Trykk akselendene ned i krysshullene ovenfra.",
+        "Сверху вставьте концы с крестообразным сечением в крестовые отверстия.",
+        "Drücke die Achsenden von oben in die Kreuzlöcher."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/21.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32523-71": 1
+      },
+      "text": [
+        "From outside, press the bottom hole onto the blue pin. Hold the beam upright.",
+        "Trykk det nederste hullet på den blå pinnen utenfra. Hold bjelken loddrett.",
+        "Снаружи наденьте нижнее отверстие на синий штифт. Держите балку вертикально.",
+        "Drücke das untere Loch von außen auf den blauen Stift. Halte den Balken senkrecht."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/22.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 1
+      },
+      "text": [
+        "Push the pin into the top hole from inside.",
+        "Sett pinnen i det øverste hullet fra innsiden.",
+        "Вставьте штифт изнутри в верхнее отверстие.",
+        "Stecke den Stift von innen ins oberste Loch."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/23.webp"
+      ]
+    },
+    {
+      "parts": {
+        "6536-71": 1
+      },
+      "text": [
+        "Press the block on from inside. The cross hole goes at the rear and faces up.",
+        "Trykk klossen på fra innsiden. Krysshullet er bak og peker opp.",
+        "Прижмите блок изнутри. Крестовое отверстие должно быть сзади и смотреть вверх.",
+        "Drücke den Verbinder von innen auf. Das Kreuzloch sitzt hinten und zeigt nach oben."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/24.webp"
+      ]
+    },
+    {
+      "parts": {
+        "40490-71": 1
+      },
+      "text": [
+        "Stand both motors side by side, rails inside.\nPress holes 3 and 7 of the 9L beam down onto the front pins.",
+        "Sett motorene ved siden av hverandre med skinnene innerst.\nTrykk hull 3 og 7 i 9L-bjelken ned på de fremste pinnene.",
+        "Поставьте моторы рядом балками внутрь.\nНаденьте балку 9L сверху отверстиями 3 и 7 на передние штифты.",
+        "Stelle die Motoren nebeneinander, die Schienen nach innen.\nDrücke Loch 3 und 7 des 9L-Balkens von oben auf die vorderen Stifte."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/25.webp"
+      ]
+    },
+    {
+      "parts": {
+        "40490-71": 2
+      },
+      "text": [
+        "Press both beams down the same way, using holes 3 and 7.",
+        "Trykk begge bjelkene ned på samme måte med hull 3 og 7.",
+        "Так же наденьте обе балки сверху отверстиями 3 и 7.",
+        "Drücke beide Balken ebenso mit Loch 3 und 7 von oben auf."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/26.webp"
+      ]
+    },
+    {
+      "parts": {
+        "6558-1": 4
+      },
+      "text": [
+        "Below each rear socket, push pins into the two outer holes from behind, short end first.",
+        "Under hver kontakt bak setter du pinner bakfra i de to ytterste hullene, kortenden først.",
+        "Под каждым гнездом сзади вставьте штифты в два крайних отверстия коротким концом вперёд.",
+        "Stecke unter jeder Buchse von hinten Stifte in die beiden äußeren Löcher, kurzes Ende zuerst."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/27.webp"
+      ]
+    },
+    {
+      "parts": {
+        "41239-71": 1
+      },
+      "text": [
+        "Centre the 13L beam and press from behind. Leave both end holes empty.",
+        "Midtstill 13L-bjelken og trykk den på bakfra. La begge endehullene stå tomme.",
+        "Прижмите балку 13L сзади по центру. Оставьте крайние отверстия пустыми.",
+        "Drücke den 13L-Balken mittig von hinten auf. Beide Endlöcher bleiben frei."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/28.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32526-15": 2
+      },
+      "text": [
+        "From behind, push the short arms onto the pins. The long arms point down on the outside.",
+        "Trykk kortarmene på pinnene bakfra. Langarmene peker ned på utsiden.",
+        "Сзади наденьте короткие плечи на штифты. Длинные плечи направьте вниз по краям.",
+        "Drücke die kurzen Arme von hinten auf die Stifte. Die langen Arme zeigen außen nach unten."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/29.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 2
+      },
+      "text": [
+        "Push a pin from behind into the middle hole above each socket.",
+        "Sett en pinne bakfra i det midterste hullet over hver kontakt.",
+        "Сзади вставьте по штифту в среднее отверстие над каждым гнездом.",
+        "Stecke von hinten je einen Stift ins mittlere Loch über jeder Buchse."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/30.webp"
+      ]
+    },
+    {
+      "parts": {
+        "6536-71": 2
+      },
+      "text": [
+        "Press the blocks on from behind. Put the cross holes near the middle facing up.",
+        "Trykk klossene på bakfra. La krysshullene vende opp inn mot midten.",
+        "Прижмите блоки сзади. Крестовые отверстия ближе к середине смотрят вверх.",
+        "Drücke die Verbinder von hinten auf. Die Kreuzlöcher liegen innen und zeigen nach oben."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/31.webp"
+      ]
+    },
+    {
+      "parts": {
+        "43093-1": 4
+      },
+      "text": [
+        "Push four axle pins down, axle ends first.",
+        "Trykk fire akselpinner ned med akselendene først.",
+        "Сверху вставьте четыре штифта концами с крестообразным сечением вперёд.",
+        "Drücke vier Achsstifte von oben mit den Achsenden voran hinein."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/32.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32524-71": 2
+      },
+      "text": [
+        "Press the 7L beams down using their end holes. Keep the short posts upright.",
+        "Trykk 7L-bjelkene ned med endehullene. Hold de korte stolpene loddrette.",
+        "Наденьте балки 7L сверху крайними отверстиями. Держите короткие стойки вертикально.",
+        "Drücke die 7L-Balken mit den Endlöchern auf. Halte die kurzen Stützen senkrecht."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/33.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 4
+      },
+      "text": [
+        "Push a black pin from above into the second hole from each end of both 7L beams.",
+        "Skyv en svart pinne ovenfra inn i det nest ytterste hullet i hver ende av begge 7L-bjelkene.",
+        "Вставьте сверху чёрный штифт во второе отверстие от каждого конца обеих балок 7L.",
+        "Stecke von oben in das zweite Loch von jedem Ende beider 7L-Balken einen schwarzen Stift."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/34.webp"
+      ]
+    },
+    {
+      "parts": {
+        "3713-71": 2
+      },
+      "text": [
+        "Push a bush onto each axle from outside, up to the hub.",
+        "Skyv en bøssing inn på hver aksel utenfra helt til navet.",
+        "Снаружи наденьте на каждую ось втулку до ступицы.",
+        "Schiebe von außen je eine Buchse bis zur Nabe auf jede Achse."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/35.webp"
+      ]
+    },
+    {
+      "parts": {
+        "56908-71": 2,
+        "41897-0": 2
+      },
+      "text": [
+        "On the table, stretch each tyre over a rim into its groove.",
+        "Tre hvert dekk over en felg på bordet og inn i sporet.",
+        "На столе натяните каждую шину на обод и уложите в канавку.",
+        "Ziehe auf dem Tisch jeden Reifen über eine Felge in die Rille."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/36.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "Push the wheels on from outside, cross holes towards the motors.",
+        "Skyv hjulene inn utenfra med krysshullene mot motorene.",
+        "Наденьте колёса снаружи крестовыми отверстиями к моторам.",
+        "Schiebe die Räder von außen mit den Kreuzlöchern zu den Motoren auf."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/37.webp"
+      ]
+    },
+    {
+      "parts": {
+        "3713-71": 2
+      },
+      "text": [
+        "Push the bushes up to the rims from outside. Leave both wheels free to turn.",
+        "Skyv bøssingene inntil felgene fra utsiden. Begge hjul skal kunne dreie.",
+        "Снаружи наденьте втулки до ободов. Оба колеса должны вращаться.",
+        "Schiebe die Buchsen von außen an die Felgen. Beide Räder müssen sich drehen können."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/38.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32271-71": 1
+      },
+      "text": [
+        "Start the right arm on the table. Its short hook points out to the right.",
+        "Begynn med høyre arm på bordet. Den korte kroken peker ut mot høyre.",
+        "Соберите правую лапу на столе. Короткий крючок направьте вправо.",
+        "Beginne den rechten Arm auf dem Tisch. Der kurze Haken zeigt nach rechts."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/39.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 2
+      },
+      "text": [
+        "Count from the long end. Push pins up into holes 5 and 6.",
+        "Tell fra den lange enden. Skyv pinner opp i hull 5 og 6.",
+        "Считайте от длинного конца. Вставьте штифты снизу в отверстия 5 и 6.",
+        "Zähle vom langen Ende. Drücke Stifte von unten in Loch 5 und 6."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/40.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32525-71": 1
+      },
+      "text": [
+        "Press the first two holes of the 11L beam up onto the pins. Extend the long arm forwards.",
+        "Trykk de to første hullene i 11L-bjelken opp på pinnene. Forleng den lange armen fremover.",
+        "Снизу наденьте балку 11L первыми двумя отверстиями на штифты. Продлите длинное плечо вперёд.",
+        "Drücke die ersten beiden Löcher des 11L-Balkens von unten auf die Stifte. Verlängere den langen Arm nach vorn."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/41.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32073-71": 2
+      },
+      "text": [
+        "From above, put two 5L axles through the last two holes. Leave half a stud above.",
+        "Sett to 5L-aksler gjennom de to siste hullene ovenfra. La en halv knott stå opp.",
+        "Сверху вставьте две оси 5L в два последних отверстия. Оставьте сверху полмодуля.",
+        "Stecke zwei 5L-Achsen von oben durch die letzten beiden Löcher. Oben bleibt eine halbe Noppe frei."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/42.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32123a-14": 2
+      },
+      "text": [
+        "Hold the axles and press the half bushes down flush with the tips.",
+        "Hold akslene og trykk halvbøssingene ned i flukt med endene.",
+        "Держите оси и прижмите полувтулки сверху вровень с концами.",
+        "Halte die Achsen und drücke die halben Buchsen von oben bündig auf."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/43.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32123a-14": 2
+      },
+      "text": [
+        "Push two half bushes up to the beam from below. Leave 3L free.",
+        "Skyv to halvbøssinger opp til bjelken nedenfra. La 3L stå fritt.",
+        "Снизу наденьте две полувтулки вплотную к балке. Оставьте 3L свободными.",
+        "Schiebe zwei halbe Buchsen von unten an den Balken. Lasse 3L frei."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/44.webp"
+      ]
+    },
+    {
+      "parts": {
+        "45590-0": 1
+      },
+      "text": [
+        "From below, slide the rubber connector over both axles. Leave 1L below it.",
+        "Skyv gummikoblingen på begge akslene nedenfra. La 1L stå igjen under.",
+        "Снизу наденьте резиновый соединитель на обе оси. Оставьте 1L снизу.",
+        "Schiebe den Gummiverbinder von unten auf beide Achsen. Unten bleibt 1L frei."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/45.webp"
+      ]
+    },
+    {
+      "parts": {
+        "45590-0": 1
+      },
+      "text": [
+        "Push the second pad up against the first. The axle ends are flush.",
+        "Trykk den andre puten opp mot den første. Akselendene er i flukt med puten.",
+        "Снизу прижмите вторую накладку к первой. Концы осей идут вровень с накладкой.",
+        "Drücke das zweite Polster von unten an das erste. Die Achsen schließen bündig ab."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/46.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32271-71": 1
+      },
+      "text": [
+        "Start the left arm on the table. Its short hook points out to the left.",
+        "Begynn med venstre arm på bordet. Den korte kroken peker ut mot venstre.",
+        "Соберите левую лапу на столе. Короткий крючок направьте влево.",
+        "Beginne den linken Arm auf dem Tisch. Der kurze Haken zeigt nach links."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/47.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 2
+      },
+      "text": [
+        "Count from the long end. Push pins up into holes 5 and 6.",
+        "Tell fra den lange enden. Skyv pinner opp i hull 5 og 6.",
+        "Считайте от длинного конца. Вставьте штифты снизу в отверстия 5 и 6.",
+        "Zähle vom langen Ende. Drücke Stifte von unten in Loch 5 und 6."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/48.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32525-71": 1
+      },
+      "text": [
+        "Press the first two holes of the 11L beam up onto the pins. Extend the long arm forwards.",
+        "Trykk de to første hullene i 11L-bjelken opp på pinnene. Forleng den lange armen fremover.",
+        "Снизу наденьте балку 11L первыми двумя отверстиями на штифты. Продлите длинное плечо вперёд.",
+        "Drücke die ersten beiden Löcher des 11L-Balkens von unten auf die Stifte. Verlängere den langen Arm nach vorn."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/49.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32073-71": 2
+      },
+      "text": [
+        "From above, put two 5L axles through the last two holes. Leave half a stud above.",
+        "Sett to 5L-aksler gjennom de to siste hullene ovenfra. La en halv knott stå opp.",
+        "Сверху вставьте две оси 5L в два последних отверстия. Оставьте сверху полмодуля.",
+        "Stecke zwei 5L-Achsen von oben durch die letzten beiden Löcher. Oben bleibt eine halbe Noppe frei."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/50.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32123a-14": 2
+      },
+      "text": [
+        "Hold the axles and press the half bushes down flush with the tips.",
+        "Hold akslene og trykk halvbøssingene ned i flukt med endene.",
+        "Держите оси и прижмите полувтулки сверху вровень с концами.",
+        "Halte die Achsen und drücke die halben Buchsen von oben bündig auf."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/51.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32123a-14": 2
+      },
+      "text": [
+        "Push two half bushes up to the beam from below. Leave 3L free.",
+        "Skyv to halvbøssinger opp til bjelken nedenfra. La 3L stå fritt.",
+        "Снизу наденьте две полувтулки вплотную к балке. Оставьте 3L свободными.",
+        "Schiebe zwei halbe Buchsen von unten an den Balken. Lasse 3L frei."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/52.webp"
+      ]
+    },
+    {
+      "parts": {
+        "45590-0": 1
+      },
+      "text": [
+        "From below, slide the rubber connector over both axles. Leave 1L below it.",
+        "Skyv gummikoblingen på begge akslene nedenfra. La 1L stå igjen under.",
+        "Снизу наденьте резиновый соединитель на обе оси. Оставьте 1L снизу.",
+        "Schiebe den Gummiverbinder von unten auf beide Achsen. Unten bleibt 1L frei."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/53.webp"
+      ]
+    },
+    {
+      "parts": {
+        "45590-0": 1
+      },
+      "text": [
+        "Push the second pad up against the first. The axle ends are flush.",
+        "Trykk den andre puten opp mot den første. Akselendene er i flukt med puten.",
+        "Снизу прижмите вторую накладку к первой. Концы осей идут вровень с накладкой.",
+        "Drücke das zweite Polster von unten an das erste. Die Achsen schließen bündig ab."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/54.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32073-71": 1,
+        "3706-0": 1
+      },
+      "text": [
+        "On the table, put the grey 5L axle on the left and the black 6L axle on the right, seen from behind.",
+        "Legg den grå 5L-akselen til venstre og den svarte 6L-akselen til høyre på bordet, sett bakfra.",
+        "Положите серую ось 5L слева, а чёрную 6L справа, если смотреть сзади.",
+        "Lege von hinten gesehen die graue 5L-Achse links und die schwarze 6L-Achse rechts auf den Tisch."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/55.webp"
+      ]
+    },
+    {
+      "parts": {
+        "94925-71": 1
+      },
+      "text": [
+        "From above, slide a 16-tooth gear onto the 5L axle. Leave 1L above it.",
+        "Skyv et 16-tanns hjul på 5L-akselen ovenfra. La 1L stå opp.",
+        "Сверху наденьте шестерню с 16 зубьями на ось 5L. Оставьте 1L сверху.",
+        "Schiebe ein Zahnrad mit 16 Zähnen von oben auf die 5L-Achse. Oben bleibt 1L frei."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/56.webp"
+      ]
+    },
+    {
+      "parts": {
+        "3713-71": 1
+      },
+      "text": [
+        "Press the bush down to the gear. Its top is flush with the axle.",
+        "Trykk bøssingen ned til tannhjulet. Den er i flukt med akselenden.",
+        "Прижмите втулку сверху к шестерне. Торец втулки идёт вровень с концом оси.",
+        "Drücke die Buchse von oben bis zum Zahnrad. Sie schließt bündig mit der Achse ab."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/57.webp"
+      ]
+    },
+    {
+      "parts": {
+        "94925-71": 1
+      },
+      "text": [
+        "Slide the other gear down the black axle. Leave 2L above and 3L below.",
+        "Skyv det andre tannhjulet ned på den svarte akselen. La 2L stå over og 3L under.",
+        "Наденьте вторую шестерню сверху на чёрную ось. Оставьте 2L сверху и 3L снизу.",
+        "Schiebe das zweite Zahnrad von oben auf die schwarze Achse. Oben bleiben 2L und unten 3L frei."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/58.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "Count from the right on the front beam. Lower the black axle into hole 4 and the grey one into 6.\nMesh the teeth. Hold the gears down until step 62.",
+        "Tell fra høyre på den fremste bjelken. Senk den svarte akselen ned i hull 4 og den grå i hull 6.\nLa tennene gripe i hverandre. Hold tannhjulene nede til trinn 62.",
+        "Считайте справа на передней балке. Опустите чёрную ось в отверстие 4, серую в отверстие 6.\nСцепите зубья. Прижимайте шестерни до шага 62.",
+        "Zähle am vorderen Balken von rechts. Senke die schwarze Achse in Loch 4 und die graue in Loch 6.\nVerzahne die Räder. Halte sie bis Schritt 62 unten."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/59.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "From below, push the long end onto the black axle. Aim straight ahead.",
+        "Trykk den lange enden opp på den svarte akselen nedenfra. La armen peke rett frem.",
+        "Снизу наденьте длинный конец на чёрную ось. Направьте лапу прямо вперёд.",
+        "Drücke das lange Ende von unten auf die schwarze Achse. Richte den Arm gerade nach vorn."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/60.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "Push the long end up onto the grey axle. The arm points slightly outwards.",
+        "Trykk den lange enden opp på den grå akselen. Armen peker litt utover.",
+        "Снизу наденьте длинный конец на серую ось. Лапа немного отклонена наружу.",
+        "Drücke das lange Ende von unten auf die graue Achse. Der Arm zeigt leicht nach außen."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/61.webp"
+      ]
+    },
+    {
+      "parts": {
+        "3713-71": 2
+      },
+      "text": [
+        "If the left arm points inward, pull it off. Lift the grey axle with its gear, turn one tooth outwards and refit the arm.\nPush both bushes up against the arms.",
+        "Peker venstre arm innover, trekk den av. Løft den grå akselen med tannhjulet, drei én tann utover og sett armen på igjen.\nSkyv begge bøssingene opp mot armene.",
+        "Если левая лапа направлена внутрь, снимите её. Поднимите серую ось с шестернёй, поверните на зуб наружу и верните лапу.\nПрижмите обе втулки снизу к лапам.",
+        "Zeigt der linke Arm nach innen, ziehe ihn ab. Hebe die graue Achse samt Zahnrad an, drehe einen Zahn nach außen und stecke den Arm auf.\nSchiebe beide Buchsen nach oben an die Arme."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/62.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "Turn the black axle a little by hand. The two gears turn opposite ways.\nSet the right arm straight again.",
+        "Drei den svarte akselen litt for hånd. Tannhjulene går hver sin vei.\nRett høyre arm frem igjen.",
+        "Слегка поверните чёрную ось рукой. Шестерни вращаются в разные стороны.\nСнова направьте правую лапу прямо.",
+        "Drehe die schwarze Achse leicht von Hand. Die Zahnräder drehen sich gegeneinander.\nRichte den rechten Arm wieder gerade aus."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/63.webp"
+      ]
+    },
+    {
+      "parts": {
+        "99455-15": 1
+      },
+      "text": [
+        "On the table, turn the medium motor shaft down, ribs to the rear.",
+        "På bordet vender du akselen på den mellomstore motoren ned og ribbene bakover.",
+        "На столе направьте вал среднего мотора вниз, а рёбра назад.",
+        "Richte auf dem Tisch die Welle des mittleren Motors nach unten und die Rippen nach hinten."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/64.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 4
+      },
+      "text": [
+        "Push pins into both round holes of each rib from outside.",
+        "Trykk pinner inn i begge runde hull på hver ribbe fra utsiden.",
+        "Снаружи вставьте штифты в оба круглых отверстия каждого ребра.",
+        "Stecke von außen Stifte in beide runden Löcher jeder Rippe."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/65.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32278-15": 1
+      },
+      "text": [
+        "From the right, fit holes 4 and 6 of the 15L beam, counting from the bottom.",
+        "Sett på 15L-bjelken fra høyre med hull 4 og 6 telt nedenfra.",
+        "Справа наденьте балку 15L отверстиями 4 и 6 снизу.",
+        "Drücke den 15L-Balken von rechts mit Loch 4 und 6 von unten auf."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/66.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 2,
+        "6558-1": 1
+      },
+      "text": [
+        "From the right, put black pins in 1 and 9, counting from the bottom.\nPush the short blue end into 7.",
+        "Fra høyre setter du svarte pinner i 1 og 9 telt nedenfra.\nSett den korte blå enden i 7.",
+        "Справа вставьте чёрные штифты в 1 и 9 снизу.\nВставьте короткий синий конец в 7.",
+        "Stecke von rechts schwarze Stifte in 1 und 9 von unten.\nStecke das kurze blaue Ende in 7."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/67.webp"
+      ]
+    },
+    {
+      "parts": {
+        "6536-71": 1,
+        "32523-71": 1
+      },
+      "text": [
+        "From the right, fit the lower block, cross hole up and to the rear.\nPress the 3L beam onto the upper pins.",
+        "Sett på den nederste klossen fra høyre med krysshullet opp og bakover.\nTrykk 3L-bjelken på de øverste pinnene.",
+        "Справа установите нижний блок крестовым отверстием вверх и назад.\nНаденьте балку 3L на верхние штифты.",
+        "Drücke den unteren Verbinder von rechts auf, Kreuzloch hinten nach oben.\nDrücke den 3L-Balken auf die oberen Stifte."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/68.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 1
+      },
+      "text": [
+        "From inside, put a pin in hole 3 from the top of the post.",
+        "Sett en pinne i hull 3 fra toppen av stolpen fra innsiden.",
+        "Изнутри вставьте штифт в отверстие 3 сверху стойки.",
+        "Stecke von innen einen Stift in Loch 3 von oben."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/69.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32140-4": 1
+      },
+      "text": [
+        "From inside, press the red beam on by its second hole from the bottom. Point the hook forwards.",
+        "Trykk på den røde bjelken innenfra med det andre hullet nedenfra. La kroken peke fremover.",
+        "Изнутри наденьте красную балку вторым отверстием снизу. Направьте крючок вперёд.",
+        "Drücke den roten Balken von innen mit dem zweiten Loch von unten auf. Der Haken zeigt nach vorn."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/70.webp"
+      ]
+    },
+    {
+      "parts": {
+        "6558-1": 1
+      },
+      "text": [
+        "From inside, push the short end into the tip of the hook.",
+        "Skyv kortenden inn i tuppen av kroken fra innsiden.",
+        "Изнутри вставьте короткий конец в кончик крючка.",
+        "Drücke das kurze Ende von innen in die Hakenspitze."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/71.webp"
+      ]
+    },
+    {
+      "parts": {
+        "95652-15": 1
+      },
+      "text": [
+        "Slide the front hole of the sensor foot onto the pin from the left. Face the eyes forwards.",
+        "Skyv det fremre hullet i sensorfoten på pinnen fra venstre. Vend øynene fremover.",
+        "Слева наденьте переднее отверстие опоры датчика на штифт. Направьте глаза вперёд.",
+        "Schiebe das vordere Loch des Sensorfußes von links auf den Stift. Die Augen zeigen nach vorn."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/72.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32140-4": 1
+      },
+      "text": [
+        "Press the second hook on from the left, long arm down.",
+        "Trykk på den andre kroken fra venstre med langarmen ned.",
+        "Слева наденьте второй крючок длинным плечом вниз.",
+        "Drücke den zweiten Haken von links auf, langer Arm nach unten."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/73.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 1
+      },
+      "text": [
+        "From the left, put the pin in the second red hole from the bottom.",
+        "Sett pinnen i det andre røde hullet nedenfra fra venstre.",
+        "Слева вставьте штифт во второе красное отверстие снизу.",
+        "Stecke den Stift von links ins zweite rote Loch von unten."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/74.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32278-15": 1
+      },
+      "text": [
+        "Lay the second 15L post on the table.",
+        "Legg den andre 15L-stolpen på bordet.",
+        "Положите вторую стойку 15L на стол.",
+        "Lege den zweiten 15L-Pfosten auf den Tisch."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/75.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 1
+      },
+      "text": [
+        "From inside, put a pin in the bottom hole.",
+        "Sett en pinne i det nederste hullet fra innsiden.",
+        "Изнутри вставьте штифт в нижнее отверстие.",
+        "Stecke von innen einen Stift ins unterste Loch."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/76.webp"
+      ]
+    },
+    {
+      "parts": {
+        "6536-71": 1
+      },
+      "text": [
+        "Press the block on from inside, cross hole up and to the rear.",
+        "Trykk klossen på fra innsiden med krysshullet opp og bakover.",
+        "Изнутри прижмите блок крестовым отверстием вверх и назад.",
+        "Drücke den Verbinder von innen auf, Kreuzloch hinten nach oben."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/77.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "Press the left post onto the three left pins, with holes 4, 6 and 13 counted from the bottom.",
+        "Trykk den venstre stolpen på de tre venstre pinnene, med hull 4, 6 og 13 talt nedenfra.",
+        "Наденьте левую стойку на три левых штифта отверстиями 4, 6 и 13, считая снизу.",
+        "Drücke den linken Pfosten auf die drei linken Stifte, mit Loch 4, 6 und 13 von unten gezählt."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/78.webp"
+      ]
+    },
+    {
+      "parts": {
+        "3706-0": 1
+      },
+      "text": [
+        "From the left, pass the 6L axle through both top holes and the sensor. Leave half a stud at each end.",
+        "Skyv 6L-akselen fra venstre gjennom begge topphullene og sensoren. La en halv knott stå ut på hver side.",
+        "Слева проденьте ось 6L через оба верхних отверстия и датчик. С каждого края оставьте по полмодуля.",
+        "Schiebe die 6L-Achse von links durch beide oberen Löcher und den Sensor. Auf jeder Seite bleibt eine halbe Noppe frei."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/79.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32123a-14": 2
+      },
+      "text": [
+        "Press the half bushes on from outside, flush with the ends.",
+        "Trykk halvbøssingene på fra utsiden i flukt med endene.",
+        "Снаружи наденьте полувтулки вровень с концами.",
+        "Drücke die halben Buchsen von außen bündig auf."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/80.webp"
+      ]
+    },
+    {
+      "parts": {
+        "43093-1": 2
+      },
+      "text": [
+        "Count the 9L beams from the front. Use the second one.\nFrom the right, count holes 1 and 5. Push the blue pins down, round end first.",
+        "Tell 9L-bjelkene forfra. Bruk den andre.\nTell hull 1 og 5 fra høyre. Trykk de blå pinnene ned med den runde enden først.",
+        "Считайте балки 9L спереди. Нужна вторая.\nОтсчитайте справа отверстия 1 и 5. Сверху вставьте синие штифты круглым концом вперёд.",
+        "Zähle die 9L-Balken von vorn. Nimm den zweiten.\nZähle von rechts bis Loch 1 und 5. Drücke die blauen Stifte mit dem runden Ende zuerst von oben hinein."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/81.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "Lower both blocks onto the blue pins and the motor onto the black axle.\nTurn the hub a little to match. Hold the neck until step 86.",
+        "Senk begge klossene på de blå pinnene og motoren på den svarte akselen.\nVri navet litt så det passer. Hold halsen til trinn 86.",
+        "Опустите оба блока на синие штифты, а мотор на чёрную ось.\nСлегка поверните ступицу для совмещения. Держите шею до шага 86.",
+        "Senke beide Verbinder auf die blauen Stifte und den Motor auf die schwarze Achse.\nDrehe die Nabe leicht, bis sie passt. Halte den Hals bis Schritt 86."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/82.webp"
+      ]
+    },
+    {
+      "parts": {
+        "95646-15": 1
+      },
+      "text": [
+        "Fit the rechargeable battery or six AA cells now.",
+        "Sett inn det oppladbare batteriet eller seks AA-batterier nå.",
+        "Сейчас установите аккумулятор или шесть батареек AA.",
+        "Setze jetzt den Akku oder sechs AA-Batterien ein."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/83.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "Lower the EV3 onto all four pins, ports 1–4 towards the head.",
+        "Senk EV3 ned på alle fire pinnene med portene 1–4 mot hodet.",
+        "Опустите EV3 на все четыре штифта портами 1–4 к голове.",
+        "Senke den EV3 auf alle vier Stifte, Anschlüsse 1–4 zum Kopf."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/84.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 2
+      },
+      "text": [
+        "From the right, push pins into the first and last holes of the EV3’s upper front row.",
+        "Fra høyre setter du pinner i første og siste hull i den øverste fremre raden på EV3.",
+        "Справа вставьте штифты в первое и последнее отверстия верхнего переднего ряда EV3.",
+        "Stecke von rechts Stifte ins erste und letzte Loch der oberen vorderen Reihe am EV3."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/85.webp"
+      ]
+    },
+    {
+      "parts": {
+        "40490-71": 1
+      },
+      "text": [
+        "Press the 9L brace on from the right. Use 2, 7 and 9 from the front.",
+        "Trykk på 9L-staget fra høyre. Bruk 2, 7 og 9 forfra.",
+        "Справа наденьте распорку 9L. Используйте 2, 7 и 9 спереди.",
+        "Drücke die 9L-Strebe von rechts auf. Nutze 2, 7 und 9 von vorn."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/86.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "Connect the medium motor to A along the right side. Its latch faces the pincers.",
+        "Koble den mellomstore motoren til A langs høyre side. Låsen på motorpluggen vender mot klørne.",
+        "Ведите кабель среднего мотора справа к A. Защёлка штекера у мотора смотрит на клешни.",
+        "Führe das Kabel des mittleren Motors rechts zu A. Die Rastnase am Motor zeigt zur Zange."
+      ],
+      "cables": {
+        "11146": 1
+      },
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/87.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "Loop the sensor cable on the left to port 4. Keep the screen clear.",
+        "Før sensorkabelen i en bue på venstre side til port 4. Hold skjermen fri.",
+        "Проведите кабель датчика петлёй слева к порту 4. Оставьте экран открытым.",
+        "Führe das Sensorkabel links im Bogen zu Anschluss 4. Halte das Display frei."
+      ],
+      "cables": {
+        "11145": 1
+      },
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/88.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "Connect the right drive to B. Keep the loop behind the motor, clear of the tyre.",
+        "Koble høyre drivmotor til B. Hold løkken bak motoren og unna dekket.",
+        "Подключите правый мотор к B. Оставьте петлю за мотором вдали от шины.",
+        "Schließe den rechten Antrieb an B an. Halte die Schlaufe hinter dem Motor vom Reifen fern."
+      ],
+      "cables": {
+        "11145": 1
+      },
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/89.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "Connect the left drive to C. Keep the loop behind the motor, clear of the tyre.",
+        "Koble venstre drivmotor til C. Hold løkken bak motoren og unna dekket.",
+        "Подключите левый мотор к C. Оставьте петлю за мотором вдали от шины.",
+        "Schließe den linken Antrieb an C an. Halte die Schlaufe hinter dem Motor vom Reifen fern."
+      ],
+      "cables": {
+        "11145": 1
+      },
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/90.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "Point the right arm straight ahead. Keep fingers clear.\nTry snap.py under Model files at the bottom. Use Open code in Brick Studio.",
+        "Rett høyre arm fremover. Hold fingrene unna.\nPrøv snap.py under Modellfiler nederst. Bruk Åpne kode i Brick Studio.",
+        "Направьте правую лапу прямо. Уберите пальцы.\nПопробуйте snap.py в разделе «Файлы модели» внизу. Нажмите «Открыть код» в Brick Studio.",
+        "Richte den rechten Arm gerade nach vorn. Halte die Finger fern.\nTeste snap.py unter Modelldateien unten. Wähle Code öffnen in Brick Studio."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/91.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "Switch off and unplug all four leads at the EV3.\nSupport the neck and pull the 9L brace off to the right.",
+        "Slå av og trekk ut alle fire kablene fra EV3.\nStøtt halsen og trekk 9L-staget av mot høyre.",
+        "Выключите EV3 и отсоедините от него все четыре кабеля.\nПридержите шею и снимите распорку 9L вправо.",
+        "Schalte aus und ziehe alle vier Kabel am EV3 ab.\nStütze den Hals und ziehe die 9L-Strebe nach rechts ab."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/92.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "Lift the EV3 straight off the pins. Change the battery.\nRefit the EV3 with its two side pins, then the brace. Reconnect the leads as in steps 87–90.",
+        "Løft EV3 rett opp fra pinnene. Bytt batteri.\nSett EV3 tilbake med de to sidepinnene, så staget. Koble til som i trinn 87–90.",
+        "Поднимите EV3 со штифтов. Замените батарею.\nВерните EV3 с двумя боковыми штифтами, затем распорку. Подключите кабели как на шагах 87–90.",
+        "Hebe den EV3 gerade von den Stiften. Wechsle den Akku oder die Batterien.\nSetze den EV3 mit seinen zwei Seitenstiften wieder ein, dann die Strebe. Verbinde die Kabel wie in Schritt 87–90."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/geared-mantis/guide/93.webp"
+      ]
+    }
+  ]
 }
