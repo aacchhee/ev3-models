@@ -28,10 +28,11 @@ def lesson(robot: ClassroomRobot):
                 running = 0
             else:
                 target = 0
+                # Looking ahead from the porter, positive A lowers the left pad.
                 if heading < -4:
-                    target = -CONTACT
-                if heading > 4:
                     target = CONTACT
+                if heading > 4:
+                    target = -CONTACT
                 # The chosen roller stays down throughout the crank pulse.
                 robot.motor_to(STEERING, target, 20)
                 # Steering takes time. Check again before putting weight on a foot.
