@@ -1,4 +1,4 @@
-"""Offline checks for the Brick Studio programs of GRIPP3R, R3PTAR, Roost3r and Driving Bas3."""
+"""Offline checks for the Brick Studio programs of six Home set robots."""
 from pathlib import Path
 from unittest import TestCase
 
@@ -126,6 +126,43 @@ class ForkProgramTests(TestCase):
             self.assertAlmostEqual(angle, 0, delta=.01)
 
 
+class ScorpionProgramTests(TestCase):
+    program = lesson('spik3r/remote.py')
+
+    def run_with(self, keys, stop=1, seconds=20):
+        return self.program.simulate({'remote4': keys, 'button0': [[0, 0], [stop, CENTRE]]}, seconds=seconds)
+
+    def test_red_buttons_move_the_legs(self):
+        self.assertTrue(self.program.compile().startswith(b'LEGO'))
+        for key, speed in ((0, 0), (1, 30), (2, -30), (4, 0)):
+            data = self.run_with(key)
+            self.assertTrue(data['complete'])
+            self.assertEqual({v for v, in moves(data, 'B')}, {speed} if speed else set())
+            self.assertEqual((data['angles']['A'], data['angles']['D'], data['led']), (0, 0, 'off'))
+
+    def test_claws_and_tail_move_once_and_return(self):
+        for key, port, speed, degrees in ((3, 'A', 25, 150), (9, 'D', -20, -220)):
+            data = self.run_with([[0, 0], [.3, key]], stop=6)
+            (start, out), (back, home) = [(e[0], e[3][0]) for e in data['events'] if e[1] == 'move']
+            self.assertEqual((out, home), (speed, -speed))
+            self.assertAlmostEqual((back - start) * speed * 10, degrees, delta=2)
+            self.assertAlmostEqual(data['angles'][port], 0, delta=2)
+            self.assertEqual(data['angles']['B'], 0)
+
+
+class BunnyProgramTests(TestCase):
+    def test_nods_and_pushes_four_times(self):
+        program = lesson('east3r-bunny/dance.py')
+        self.assertTrue(program.compile().startswith(b'LEGO'))
+        self.assertFalse(program.simulate({'button0': 0}, seconds=3)['complete'])
+        data = program.simulate({'button0': [[0, 0], [.2, CENTRE], [.4, 0]]}, seconds=40)
+        self.assertTrue(data['complete'])
+        self.assertEqual(moves(data, 'A'), [[15], [-15], [15]]*4)
+        self.assertEqual(moves(data, 'BC'), [[15, 15], [-15, -15]]*4)
+        for angle in data['angles'].values():
+            self.assertAlmostEqual(angle, 0, delta=.01)
+
+
 class DirectionTests(TestCase):
     """Work out from the models which way the motors turn at a plus speed.
 
@@ -137,9 +174,11 @@ class DirectionTests(TestCase):
     snake = 'bonus/geometry/models/r3ptar'
     rooster = 'classroom/geometry/models/roost3r'
     fork = 'classroom/geometry/models/driving-bas3'
+    scorpion = 'bonus/geometry/models/spik3r'
+    bunny = 'classroom/geometry/models/east3r-bunny'
 
     def test_plus_goes_toward_the_infrared_sensor(self):
-        for model, count in ((self.tracks, 2), (self.snake, 1), (self.rooster, 1)):
+        for model, count in ((self.tracks, 2), (self.snake, 1), (self.rooster, 1), (self.scorpion, 1)):
             (sensor,) = placed(model, '95654.dat')
             looks = [-n for n in sensor[1][2]]
             motors = placed(model, '95658.dat')
@@ -174,3 +213,17 @@ class DirectionTests(TestCase):
         rim = cross(motor[1][2], [driven[0][0] - drive[0][0], 0, 0])
         axle = 1 if cross([1, 0, 0], [0, 0, -1])[1] * rim[1] > 0 else -1
         self.assertLess(cross([axle, 0, 0], [0, 0, 1])[1], 0)
+
+    def test_the_bunny_pushes_toward_its_head_and_plus_lifts_the_nose(self):
+        (head,) = placed(self.bunny, '99455.dat')
+        hubs = placed(self.bunny, '99550c01.dat')
+        self.assertEqual(sorted(hub[0][2] for hub in hubs), [-80, 80])
+        for place, axes in hubs:
+            foot = cross([-n for n in axes[0]], [0, 1, 0])  # a foot below the hub
+            self.assertLess(foot[0] * (head[0][0] - place[0]), -300)
+        (pinion,), (gear,) = placed(self.bunny, '6589.dat'), placed(self.bunny, '32198a.dat')
+        teeth = cross(head[1][2], [0, 0, gear[0][2] - pinion[0][2]])
+        back = [pinion[0][n] - gear[0][n] for n in range(2)] + [0]
+        lever = cross([0, 0, 1], back)
+        turn = 1 if sum(a*b for a, b in zip(teeth, lever)) > 0 else -1
+        self.assertLess(cross([0, 0, turn], [1, 0, 0])[1], 0)

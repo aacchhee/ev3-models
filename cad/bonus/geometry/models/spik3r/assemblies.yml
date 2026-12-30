@@ -150,7 +150,7 @@ spik3r:
       - plate: spik3r-073
         text: ["Count from the motor socket end of the beam. Fit hole 2 over the blue pin and hole 10 over the axle.", "Tell fra enden av bjelken ved motorkontakten. Sett hull 2 på den blå pinnen og hull 10 på akslingen.", "Считайте от конца балки со стороны разъёма мотора. Наденьте второе отверстие на синий штифт, а десятое на ось.", "Zähle vom Balkenende an der Motorbuchse. Stecke Loch 2 auf den blauen Stift und Loch 10 auf die Achse."]
       - plate: spik3r-074
-        text: ["Press the grey block into the last two holes by the socket.", "Trykk den grå klossen inn i de to siste hullene ved kontakten.", "Вставьте серый блок в два крайних отверстия у разъёма.", "Drücke den grauen Block in die beiden letzten Löcher bei der Buchse."]
+        text: ["Press the grey block into holes 1 and 3 from the socket end, one on each side of the blue pin.", "Trykk den grå klossen inn i hull 1 og 3 regnet fra kontakten, ett på hver side av den blå tappen.", "Вставьте серый блок в отверстия 1 и 3, считая от разъёма. Синий штифт остаётся между ними.", "Drücke den grauen Block in die Löcher 1 und 3, von der Buchse aus gezählt. Der blaue Stift liegt dazwischen."]
       - plate: spik3r-075
         text: ["Push in two blue pins, short ends first.", "Trykk inn to blå tapper med kort ende først.", "Вставьте два синих штифта короткими концами вперёд.", "Drücke zwei blaue Stifte mit dem kurzen Ende zuerst hinein."]
       - plate: spik3r-076
@@ -216,7 +216,7 @@ spik3r:
       - plate: spik3r-106
         text: ["Count from the motor socket end of the beam. Fit hole 2 over the blue pin and hole 10 over the axle.", "Tell fra enden av bjelken ved motorkontakten. Sett hull 2 på den blå pinnen og hull 10 på akslingen.", "Считайте от конца балки со стороны разъёма мотора. Наденьте второе отверстие на синий штифт, а десятое на ось.", "Zähle vom Balkenende an der Motorbuchse. Stecke Loch 2 auf den blauen Stift und Loch 10 auf die Achse."]
       - plate: spik3r-107
-        text: ["Press the grey block into the last two holes by the socket.", "Trykk den grå klossen inn i de to siste hullene ved kontakten.", "Вставьте серый блок в два крайних отверстия у разъёма.", "Drücke den grauen Block in die beiden letzten Löcher bei der Buchse."]
+        text: ["Press the grey block into holes 1 and 3 from the socket end, one on each side of the blue pin.", "Trykk den grå klossen inn i hull 1 og 3 regnet fra kontakten, ett på hver side av den blå tappen.", "Вставьте серый блок в отверстия 1 и 3, считая от разъёма. Синий штифт остаётся между ними.", "Drücke den grauen Block in die Löcher 1 und 3, von der Buchse aus gezählt. Der blaue Stift liegt dazwischen."]
       - plate: spik3r-108
         text: ["Push in two blue pins, short ends first.", "Trykk inn to blå tapper med kort ende først.", "Вставьте два синих штифта короткими концами вперёд.", "Drücke zwei blaue Stifte mit dem kurzen Ende zuerst hinein."]
       - plate: spik3r-109

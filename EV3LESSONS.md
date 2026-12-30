@@ -196,7 +196,7 @@ elevated ring or a full competition round. Leave mechanisms empty.
 | [Porter Robot](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf) · Young-jun Yi | `porter` | 31313. IR on 4 selects the leg crank on D or steering on A. |
 | [I'm Possible Too](https://ev3lessons.com/RobotDesigns/instructions/impossible-too.pdf) · Stu Nicholls | `im-possible-too` | 31313 plus expansion and additional Technic parts. Enter turns the single medium motor A by 240° and back. The gears in the feet divide by three, so both soles turn 80° and back (calculated, not tested on a robot). |
 | [Roost3r](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf) · Ahmad Sahar | `roost3r` | 31313. Nearby IR reading on 4 advances the large crank B. In Brick Studio use [walk.py](robots/roost3r/walk.py). |
-| [East3r Bunny](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf) · Ahmad Sahar | `east3r-bunny` | 31313. Enter exercises the head linkage on A and the paired legs on B and C. |
+| [East3r Bunny](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf) · Ahmad Sahar | `east3r-bunny` | 31313. Enter exercises the head linkage on A and the paired legs on B and C. In Brick Studio use [dance.py](robots/east3r-bunny/dance.py). |
 
 ## Write your own variation
 

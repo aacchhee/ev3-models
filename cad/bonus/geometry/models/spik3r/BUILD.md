@@ -1068,13 +1068,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 30](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=30) · 1 × `48989-71`
 
-**EN** · Press the grey block into the last two holes by the socket.
+**EN** · Press the grey block into holes 1 and 3 from the socket end, one on each side of the blue pin.
 
-**NB** · Trykk den grå klossen inn i de to siste hullene ved kontakten.
+**NB** · Trykk den grå klossen inn i hull 1 og 3 regnet fra kontakten, ett på hver side av den blå tappen.
 
-**RU** · Вставьте серый блок в два крайних отверстия у разъёма.
+**RU** · Вставьте серый блок в отверстия 1 и 3, считая от разъёма. Синий штифт остаётся между ними.
 
-**DE** · Drücke den grauen Block in die beiden letzten Löcher bei der Buchse.
+**DE** · Drücke den grauen Block in die Löcher 1 und 3, von der Buchse aus gezählt. Der blaue Stift liegt dazwischen.
 
 ![SPIK3R · 074](steps/spik3r-074.png)
 
@@ -1550,13 +1550,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 36](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=36) · 1 × `48989-71`
 
-**EN** · Press the grey block into the last two holes by the socket.
+**EN** · Press the grey block into holes 1 and 3 from the socket end, one on each side of the blue pin.
 
-**NB** · Trykk den grå klossen inn i de to siste hullene ved kontakten.
+**NB** · Trykk den grå klossen inn i hull 1 og 3 regnet fra kontakten, ett på hver side av den blå tappen.
 
-**RU** · Вставьте серый блок в два крайних отверстия у разъёма.
+**RU** · Вставьте серый блок в отверстия 1 и 3, считая от разъёма. Синий штифт остаётся между ними.
 
-**DE** · Drücke den grauen Block in die beiden letzten Löcher bei der Buchse.
+**DE** · Drücke den grauen Block in die Löcher 1 und 3, von der Buchse aus gezählt. Der blaue Stift liegt dazwischen.
 
 ![SPIK3R · 107](steps/spik3r-107.png)
 

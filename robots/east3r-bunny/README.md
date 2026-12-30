@@ -8,6 +8,8 @@ Illustrated
 
 [Build notes](../../cad/classroom/geometry/models/east3r-bunny/BUILD.md)
 
+[Python example, simulation and changing ports](PYTHON.md)
+
 Source · [Ahmad Sahar](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf)
 
 [Python profiles](profile.json) · `east3r-bunny`
@@ -211,3 +213,8 @@ Source · [Ahmad Sahar](https://ev3lessons.com/RobotDesigns/instructions/EAST3RB
 [Step 191](guide/191.webp)
 [Step 192](guide/192.webp)
 [Step 193](guide/193.webp)
+[Step 194](guide/194.webp)
+[Step 195](guide/195.webp)
+[Step 196](guide/196.webp)
+[Step 197](guide/197.webp)
+[Step 198](guide/198.webp)

@@ -1,6 +1,12 @@
 {
  "designer": "LEGO",
- "credit": "LEGO · Philippe Hurbain (Philo), CC BY 2.0 · Brick Studio, CC BY-SA 4.0",
+ "credit": [
+  "LEGO · Redrawn by Brick Studio. Adapted from the LDraw model by Philippe Hurbain (Philo), CC BY 2.0. The front of the EV3 sits one hole higher for the charging plug. A 35 cm lead runs to port A. Parts from LDraw.org, CC BY 2.0 and 4.0.",
+  "LEGO · Tegnet på nytt av Brick Studio. Bygger på LDraw-modellen av Philippe Hurbain (Philo), CC BY 2.0. Fronten av EV3 sitter ett hull høyere for å gi plass til ladepluggen. En kabel på 35 cm går til port A. Deler fra LDraw.org, CC BY 2.0 og 4.0.",
+  "LEGO · Новые рисунки Brick Studio. За основу взята модель LDraw Филиппа Юрбена (Philo), CC BY 2.0. Передний край EV3 поднят на одно отверстие, чтобы освободить место для зарядного штекера. К порту A идёт кабель 35 см. Детали LDraw.org, CC BY 2.0 и 4.0.",
+  "LEGO · Neu gezeichnet von Brick Studio. Grundlage ist das LDraw-Modell von Philippe Hurbain (Philo), CC BY 2.0. Die Vorderseite des EV3 sitzt für den Ladestecker ein Loch höher. Ein 35-cm-Kabel führt zu Anschluss A. Teile von LDraw.org, CC BY 2.0 und 4.0."
+ ],
+ "license": "https://creativecommons.org/licenses/by-sa/4.0/",
  "extra": [
   [
    "Change the batteries",
@@ -681,10 +687,10 @@
   },
   {
    "text": [
-    "Press the grey block into the last two holes by the socket.",
-    "Trykk den grå klossen inn i de to siste hullene ved kontakten.",
-    "Вставьте серый блок в два крайних отверстия у разъёма.",
-    "Drücke den grauen Block in die beiden letzten Löcher bei der Buchse."
+    "Press the grey block into holes 1 and 3 from the socket end, one on each side of the blue pin.",
+    "Trykk den grå klossen inn i hull 1 og 3 regnet fra kontakten, ett på hver side av den blå tappen.",
+    "Вставьте серый блок в отверстия 1 и 3, считая от разъёма. Синий штифт остаётся между ними.",
+    "Drücke den grauen Block in die Löcher 1 und 3, von der Buchse aus gezählt. Der blaue Stift liegt dazwischen."
    ],
    "parts": "48989-71:1"
   },
@@ -988,10 +994,10 @@
   },
   {
    "text": [
-    "Press the grey block into the last two holes by the socket.",
-    "Trykk den grå klossen inn i de to siste hullene ved kontakten.",
-    "Вставьте серый блок в два крайних отверстия у разъёма.",
-    "Drücke den grauen Block in die beiden letzten Löcher bei der Buchse."
+    "Press the grey block into holes 1 and 3 from the socket end, one on each side of the blue pin.",
+    "Trykk den grå klossen inn i hull 1 og 3 regnet fra kontakten, ett på hver side av den blå tappen.",
+    "Вставьте серый блок в отверстия 1 и 3, считая от разъёма. Синий штифт остаётся между ними.",
+    "Drücke den grauen Block in die Löcher 1 und 3, von der Buchse aus gezählt. Der blaue Stift liegt dazwischen."
    ],
    "parts": "48989-71:1"
   },
