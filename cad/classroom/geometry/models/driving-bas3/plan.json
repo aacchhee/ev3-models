@@ -142,24 +142,29 @@
      -28
     ],
     [
-     -147,
-     -188,
-     101
+     -135,
+     -167,
+     40
     ],
     [
-     -105,
-     -222,
-     146
+     -98,
+     -167,
+     69
     ],
     [
-     -48,
-     -212,
-     137
+     -56,
+     -167,
+     74
     ],
     [
-     -29,
-     -202,
-     89
+     -27,
+     -173,
+     93
+    ],
+    [
+     -26,
+     -198,
+     91
     ]
    ],
    "cm": 35,
@@ -208,19 +213,24 @@
      -15
     ],
     [
-     131,
-     -197,
-     82
+     134,
+     -166,
+     53
     ],
     [
-     98,
-     -216,
-     145
+     95,
+     -173,
+     78
     ],
     [
-     36,
-     -211,
-     146
+     57,
+     -183,
+     94
+    ],
+    [
+     20,
+     -193,
+     131
     ],
     [
      0,
@@ -3093,16 +3103,16 @@
    ],
    "text": [
     [
-     "Push the round blue end in from inside. Add the black pin two holes below."
+     "Push the blue cross end in from inside. Add the black pin two holes below."
     ],
     [
-     "Sett den runde blå enden inn fra innsiden. Sett den svarte pinnen to hull lavere."
+     "Sett den blå korsenden inn fra innsiden. Sett den svarte pinnen to hull lavere."
     ],
     [
-     "Вставьте круглый синий конец изнутри. Поставьте чёрный штифт на два отверстия ниже."
+     "Вставьте синий штифт крестообразным концом изнутри. Поставьте чёрный штифт на два отверстия ниже."
     ],
     [
-     "Drücke das runde blaue Ende von innen hinein. Setze den schwarzen Stift zwei Löcher tiefer ein."
+     "Drücke das blaue Kreuzende von innen hinein. Setze den schwarzen Stift zwei Löcher tiefer ein."
     ]
    ],
    "eye": [
@@ -3314,16 +3324,16 @@
    ],
    "text": [
     [
-     "Push the round blue end in from inside. Add the black pin two holes below."
+     "Push the blue cross end in from inside. Add the black pin two holes below."
     ],
     [
-     "Sett den runde blå enden inn fra innsiden. Sett den svarte pinnen to hull lavere."
+     "Sett den blå korsenden inn fra innsiden. Sett den svarte pinnen to hull lavere."
     ],
     [
-     "Вставьте круглый синий конец изнутри. Поставьте чёрный штифт на два отверстия ниже."
+     "Вставьте синий штифт крестообразным концом изнутри. Поставьте чёрный штифт на два отверстия ниже."
     ],
     [
-     "Drücke das runde blaue Ende von innen hinein. Setze den schwarzen Stift zwei Löcher tiefer ein."
+     "Drücke das blaue Kreuzende von innen hinein. Setze den schwarzen Stift zwei Löcher tiefer ein."
     ]
    ],
    "eye": [
@@ -5125,16 +5135,20 @@
    "refs": [],
    "text": [
     [
-     "Plug a 25 cm lead into the medium motor first. Guide its loose end through the frame with the motor."
+     "Plug a 25 cm lead into the medium motor first. Guide its loose end through the frame with the motor.",
+     "Hold the lift until step 92."
     ],
     [
-     "Sett først en 25 cm kabel i den mellomstore motoren. Før den løse enden gjennom rammen med motoren."
+     "Sett først en 25 cm kabel i den mellomstore motoren. Før den løse enden gjennom rammen med motoren.",
+     "Hold løftemekanismen på plass til trinn 92."
     ],
     [
-     "Сначала подключите кабель 25 см к среднему мотору. Проведите свободный конец сквозь раму вместе с мотором."
+     "Сначала подключите кабель 25 см к среднему мотору. Проведите свободный конец сквозь раму вместе с мотором.",
+     "Придерживайте подъёмник до шага 92."
     ],
     [
-     "Stecke zuerst ein 25 cm langes Kabel in den mittleren Motor. Führe das freie Ende mit dem Motor durch den Rahmen."
+     "Stecke zuerst ein 25 cm langes Kabel in den mittleren Motor. Führe das freie Ende mit dem Motor durch den Rahmen.",
+     "Halte den Heber bis Schritt 92 fest."
     ]
    ],
    "eye": [
@@ -5261,20 +5275,22 @@
    "id": "lock",
    "refs": [
     127,
-    128
+    128,
+    147,
+    148
    ],
    "text": [
     [
-     "Push a red pin in from each side until the bush meets the frame."
+     "Push two red pins in on each side, one above the other. Press until all four bushes touch the frame."
     ],
     [
-     "Skyv inn en rød pinne fra hver side til bøssingen møter rammen."
+     "Sett to røde pinner i hullene rett over hverandre på hver side. Trykk til alle fire bøssingene berører rammen."
     ],
     [
-     "Вставьте красные штифты с двух сторон до упора втулок в раму."
+     "С каждой стороны вставьте два красных штифта один над другим. Прижмите все четыре втулки к раме."
     ],
     [
-     "Schiebe von jeder Seite einen roten Stift ein, bis die Buchse am Rahmen anliegt."
+     "Stecke auf jeder Seite zwei rote Stifte übereinander ein. Drücke alle vier Buchsen bis an den Rahmen."
     ]
    ],
    "eye": [
@@ -5285,7 +5301,8 @@
    "pull": [
     [
      [
-      127
+      127,
+      147
      ],
      [
       -89.0,
@@ -5295,7 +5312,8 @@
     ],
     [
      [
-      128
+      128,
+      148
      ],
      [
       89.0,
@@ -5361,19 +5379,23 @@
    "refs": [],
    "text": [
     [
-     "Click a 35 cm cable into the left motor and B. Loop it above the wheel.",
+     "Click a 35 cm cable into the left motor and B.",
+     "Keep the loop close to the EV3, above the wheel and behind the fork.",
      "The colours show the routes of the black cables."
     ],
     [
-     "Klikk en 35 cm kabel i venstre motor og B. Før den over hjulet.",
+     "Klikk en 35 cm kabel i venstre motor og B.",
+     "Hold løkken nær EV3-klossen, over hjulet og bak gaffelen.",
      "Fargene viser veien til de svarte kablene."
     ],
     [
-     "Подключите левый мотор к B кабелем 35 см. Проведите петлю над колесом.",
+     "Подключите левый мотор к B кабелем 35 см.",
+     "Уложите петлю у блока EV3 над колесом позади вилки.",
      "Цвета показывают пути чёрных кабелей."
     ],
     [
-     "Verbinde den linken Motor über ein 35 cm langes Kabel mit B. Führe es über das Rad.",
+     "Verbinde den linken Motor über ein 35 cm langes Kabel mit B.",
+     "Lege die Schlaufe dicht am EV3 über das Rad und hinter die Gabel.",
      "Die Farben zeigen den Verlauf der schwarzen Kabel."
     ]
    ],
@@ -5402,9 +5424,9 @@
     [
      "B",
      [
-      -29,
-      -202,
-      89
+      -26,
+      -198,
+      91
      ],
      61,
      -77,
@@ -5417,16 +5439,24 @@
    "refs": [],
    "text": [
     [
-     "Connect the right motor to C with a 35 cm cable. Keep the loop above the tyre."
+     "Connect the right motor to C with a 35 cm cable.",
+     "Keep the loop close to the EV3 above the tyre.",
+     "Move the fork slowly by hand through its full travel. Keep all leads clear of the fork and wheels."
     ],
     [
-     "Koble høyre motor til C med en 35 cm kabel. Hold løkken over dekket."
+     "Koble høyre motor til C med en 35 cm kabel.",
+     "Hold løkken nær EV3-klossen over dekket.",
+     "Beveg gaffelen sakte for hånd hele veien opp og ned. Hold alle kablene unna gaffelen og hjulene."
     ],
     [
-     "Подключите правый мотор к C кабелем 35 см. Уложите петлю над шиной."
+     "Подключите правый мотор к C кабелем 35 см.",
+     "Уложите петлю у блока EV3 над шиной.",
+     "Медленно поднимите и опустите вилку рукой до упора. Проверьте, что вилка и колёса не задевают кабели."
     ],
     [
-     "Verbinde den rechten Motor über ein 35 cm langes Kabel mit C. Halte die Schlaufe über dem Reifen."
+     "Verbinde den rechten Motor über ein 35 cm langes Kabel mit C.",
+     "Lege die Schlaufe dicht am EV3 über den Reifen.",
+     "Bewege die Gabel langsam von Hand ganz auf und ab. Halte alle Kabel von Gabel und Rädern fern."
     ]
    ],
    "eye": [
@@ -5509,15 +5539,19 @@
    "id": "release-sides",
    "text": [
     [
+     "The leads are hidden here and in the next step. Move the loose ends aside.",
      "Pull each black side brace straight out with its two upper pins. Leave both wheels on."
     ],
     [
+     "Kablene er skjult her og i neste trinn. Flytt de løse endene til siden.",
      "Trekk hver sidestøtte rett ut med de to øvre pinnene. La hjulene sitte på."
     ],
     [
+     "Здесь и на следующем рисунке кабели не показаны. Отведите свободные концы в сторону.",
      "Снимите боковые опоры с двумя верхними штифтами. Оба колеса оставьте на месте."
     ],
     [
+     "Hier und im nächsten Schritt sind die Kabel ausgeblendet. Lege die losen Enden zur Seite.",
      "Ziehe beide Seitenstützen mit den beiden oberen Stiften gerade heraus. Lass die Räder montiert."
     ]
    ],
@@ -5750,7 +5784,9 @@
    125,
    126,
    127,
-   128
+   128,
+   147,
+   148
   ],
   "eye": [
    0.87,

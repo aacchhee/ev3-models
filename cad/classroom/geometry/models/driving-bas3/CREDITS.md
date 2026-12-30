@@ -4,7 +4,7 @@
 
 Redrawn by Brick Studio. The adaptation keeps the same licence. Parts from [LDraw.org](https://www.ldraw.org/) under CC BY 2.0 and 4.0. See [individual authors and terms](../../../../../ldraw/AUTHORS.md).
 
-The two cross axles meet the centre axle in two red sleeves on page 47. Stop each at the internal divider. The four red pins on page 48 sit with the bushes outside the motor lugs. The two 12-tooth double bevel gears (32270) replace the knob wheels shown on pages 93 and 111. Mesh them with the fork tilted, one half tooth out of phase. Turn the fork gently and allow a little play. Fit the medium motor plug before sliding the lift through the frame. The two drive leads go on last to keep the wheels accessible.
+The two cross axles meet the centre axle in two red sleeves on page 47. Stop each at the internal divider. The four red pins on page 48 sit with the bushes outside the motor lugs. The two 12-tooth double bevel gears (32270) replace the knob wheels shown on pages 93 and 111. Mesh them with the fork tilted, one half tooth out of phase. Turn the fork gently and allow a little play. Fit the medium motor plug before sliding the lift through the frame. The lift uses both pairs of red pins as on pages 130–131. Fit the two drive leads last and keep both loops close to the EV3, behind the moving fork.
 
 ## Rebuild from the repository root
 

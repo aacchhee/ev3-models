@@ -558,10 +558,10 @@
   },
   {
    "text": [
-    "Push the round blue end in from inside. Add the black pin two holes below.",
-    "Sett den runde blå enden inn fra innsiden. Sett den svarte pinnen to hull lavere.",
-    "Вставьте круглый синий конец изнутри. Поставьте чёрный штифт на два отверстия ниже.",
-    "Drücke das runde blaue Ende von innen hinein. Setze den schwarzen Stift zwei Löcher tiefer ein."
+    "Push the blue cross end in from inside. Add the black pin two holes below.",
+    "Sett den blå korsenden inn fra innsiden. Sett den svarte pinnen to hull lavere.",
+    "Вставьте синий штифт крестообразным концом изнутри. Поставьте чёрный штифт на два отверстия ниже.",
+    "Drücke das blaue Kreuzende von innen hinein. Setze den schwarzen Stift zwei Löcher tiefer ein."
    ],
    "parts": "32009-0:1 43093-1:1 2780-0:1",
    "page": 69
@@ -609,10 +609,10 @@
   },
   {
    "text": [
-    "Push the round blue end in from inside. Add the black pin two holes below.",
-    "Sett den runde blå enden inn fra innsiden. Sett den svarte pinnen to hull lavere.",
-    "Вставьте круглый синий конец изнутри. Поставьте чёрный штифт на два отверстия ниже.",
-    "Drücke das runde blaue Ende von innen hinein. Setze den schwarzen Stift zwei Löcher tiefer ein."
+    "Push the blue cross end in from inside. Add the black pin two holes below.",
+    "Sett den blå korsenden inn fra innsiden. Sett den svarte pinnen to hull lavere.",
+    "Вставьте синий штифт крестообразным концом изнутри. Поставьте чёрный штифт на два отверстия ниже.",
+    "Drücke das blaue Kreuzende von innen hinein. Setze den schwarzen Stift zwei Löcher tiefer ein."
    ],
    "parts": "32009-0:1 43093-1:1 2780-0:1",
    "page": 77
@@ -957,10 +957,10 @@
   },
   {
    "text": [
-    "Plug a 25 cm lead into the medium motor first. Guide its loose end through the frame with the motor.",
-    "Sett først en 25 cm kabel i den mellomstore motoren. Før den løse enden gjennom rammen med motoren.",
-    "Сначала подключите кабель 25 см к среднему мотору. Проведите свободный конец сквозь раму вместе с мотором.",
-    "Stecke zuerst ein 25 cm langes Kabel in den mittleren Motor. Führe das freie Ende mit dem Motor durch den Rahmen."
+    "Plug a 25 cm lead into the medium motor first. Guide its loose end through the frame with the motor.\nHold the lift until step 92.",
+    "Sett først en 25 cm kabel i den mellomstore motoren. Før den løse enden gjennom rammen med motoren.\nHold løftemekanismen på plass til trinn 92.",
+    "Сначала подключите кабель 25 см к среднему мотору. Проведите свободный конец сквозь раму вместе с мотором.\nПридерживайте подъёмник до шага 92.",
+    "Stecke zuerst ein 25 cm langes Kabel in den mittleren Motor. Führe das freie Ende mit dem Motor durch den Rahmen.\nHalte den Heber bis Schritt 92 fest."
    ],
    "parts": "11145-0:1",
    "page": 129,
@@ -968,12 +968,12 @@
   },
   {
    "text": [
-    "Push a red pin in from each side until the bush meets the frame.",
-    "Skyv inn en rød pinne fra hver side til bøssingen møter rammen.",
-    "Вставьте красные штифты с двух сторон до упора втулок в раму.",
-    "Schiebe von jeder Seite einen roten Stift ein, bis die Buchse am Rahmen anliegt."
+    "Push two red pins in on each side, one above the other. Press until all four bushes touch the frame.",
+    "Sett to røde pinner i hullene rett over hverandre på hver side. Trykk til alle fire bøssingene berører rammen.",
+    "С каждой стороны вставьте два красных штифта один над другим. Прижмите все четыре втулки к раме.",
+    "Stecke auf jeder Seite zwei rote Stifte übereinander ein. Drücke alle vier Buchsen bis an den Rahmen."
    ],
-   "parts": "32054-4:2",
+   "parts": "32054-4:4",
    "page": 131,
    "detail": 1
   },
@@ -990,10 +990,10 @@
   },
   {
    "text": [
-    "Click a 35 cm cable into the left motor and B. Loop it above the wheel.\nThe colours show the routes of the black cables.",
-    "Klikk en 35 cm kabel i venstre motor og B. Før den over hjulet.\nFargene viser veien til de svarte kablene.",
-    "Подключите левый мотор к B кабелем 35 см. Проведите петлю над колесом.\nЦвета показывают пути чёрных кабелей.",
-    "Verbinde den linken Motor über ein 35 cm langes Kabel mit B. Führe es über das Rad.\nDie Farben zeigen den Verlauf der schwarzen Kabel."
+    "Click a 35 cm cable into the left motor and B.\nKeep the loop close to the EV3, above the wheel and behind the fork.\nThe colours show the routes of the black cables.",
+    "Klikk en 35 cm kabel i venstre motor og B.\nHold løkken nær EV3-klossen, over hjulet og bak gaffelen.\nFargene viser veien til de svarte kablene.",
+    "Подключите левый мотор к B кабелем 35 см.\nУложите петлю у блока EV3 над колесом позади вилки.\nЦвета показывают пути чёрных кабелей.",
+    "Verbinde den linken Motor über ein 35 cm langes Kabel mit B.\nLege die Schlaufe dicht am EV3 über das Rad und hinter die Gabel.\nDie Farben zeigen den Verlauf der schwarzen Kabel."
    ],
    "parts": "11146-0:1",
    "page": 86,
@@ -1001,10 +1001,10 @@
   },
   {
    "text": [
-    "Connect the right motor to C with a 35 cm cable. Keep the loop above the tyre.",
-    "Koble høyre motor til C med en 35 cm kabel. Hold løkken over dekket.",
-    "Подключите правый мотор к C кабелем 35 см. Уложите петлю над шиной.",
-    "Verbinde den rechten Motor über ein 35 cm langes Kabel mit C. Halte die Schlaufe über dem Reifen."
+    "Connect the right motor to C with a 35 cm cable.\nKeep the loop close to the EV3 above the tyre.\nMove the fork slowly by hand through its full travel. Keep all leads clear of the fork and wheels.",
+    "Koble høyre motor til C med en 35 cm kabel.\nHold løkken nær EV3-klossen over dekket.\nBeveg gaffelen sakte for hånd hele veien opp og ned. Hold alle kablene unna gaffelen og hjulene.",
+    "Подключите правый мотор к C кабелем 35 см.\nУложите петлю у блока EV3 над шиной.\nМедленно поднимите и опустите вилку рукой до упора. Проверьте, что вилка и колёса не задевают кабели.",
+    "Verbinde den rechten Motor über ein 35 cm langes Kabel mit C.\nLege die Schlaufe dicht am EV3 über den Reifen.\nBewege die Gabel langsam von Hand ganz auf und ab. Halte alle Kabel von Gabel und Rädern fern."
    ],
    "parts": "11146-0:1",
    "page": 89,
@@ -1022,10 +1022,10 @@
   },
   {
    "text": [
-    "Pull each black side brace straight out with its two upper pins. Leave both wheels on.",
-    "Trekk hver sidestøtte rett ut med de to øvre pinnene. La hjulene sitte på.",
-    "Снимите боковые опоры с двумя верхними штифтами. Оба колеса оставьте на месте.",
-    "Ziehe beide Seitenstützen mit den beiden oberen Stiften gerade heraus. Lass die Räder montiert."
+    "The leads are hidden here and in the next step. Move the loose ends aside.\nPull each black side brace straight out with its two upper pins. Leave both wheels on.",
+    "Kablene er skjult her og i neste trinn. Flytt de løse endene til siden.\nTrekk hver sidestøtte rett ut med de to øvre pinnene. La hjulene sitte på.",
+    "Здесь и на следующем рисунке кабели не показаны. Отведите свободные концы в сторону.\nСнимите боковые опоры с двумя верхними штифтами. Оба колеса оставьте на месте.",
+    "Hier und im nächsten Schritt sind die Kabel ausgeblendet. Lege die losen Enden zur Seite.\nZiehe beide Seitenstützen mit den beiden oberen Stiften gerade heraus. Lass die Räder montiert."
    ],
    "parts": "",
    "optional": 1
