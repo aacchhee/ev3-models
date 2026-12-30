@@ -191,7 +191,7 @@
 0 // Step 42. Build a scoop. Hold a grey 16-stud brick with the studs down.
 1 71 0 10 180 -1 0 0 0 -1 0 0 0 1 3703.dat
 0 STEP
-0 // Step 43. Press the first orange separator onto the two end studs, thin tip forward. Fit seven more side by side.
+0 // Step 43. Keep the brick hollow side up. Press the first separator’s two studs into one end, thin tip forward. Fit seven more side by side.
 1 25 -140 -14 180 -1 0 0 0 -1 0 0 0 1 96874.dat
 1 25 -100 -14 180 -1 0 0 0 -1 0 0 0 1 96874.dat
 1 25 -60 -14 180 -1 0 0 0 -1 0 0 0 1 96874.dat

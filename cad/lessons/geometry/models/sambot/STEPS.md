@@ -1136,22 +1136,22 @@ Page 33 of the author's guide.
 
 **EN**
 
-1. Press the first orange separator onto the two end studs, thin tip forward.
+1. Keep the brick hollow side up. Press the first separator’s two studs into one end, thin tip forward.
 2. Fit seven more side by side.
 
 **NB**
 
-1. Trykk den første oransje klossdeleren på de to ytterste knottene med spissen frem.
+1. Hold klossen med hulrommet opp. Trykk de to knottene på den første klossdeleren inn i den ene enden, med spissen frem.
 2. Sett sju til ved siden av.
 
 **RU**
 
-1. Нажмите первым оранжевым разделителем на два крайних выступа. Тонкий конец направьте вперёд.
+1. Держите кирпичик полостью вверх. У одного края вдавите два шипа первого разделителя в кирпичик. Тонкий конец направьте вперёд.
 2. Рядом установите ещё семь.
 
 **DE**
 
-1. Drücke den ersten orangefarbenen Trenner auf die beiden äußeren Noppen, Spitze nach vorn.
+1. Halte den Stein mit der hohlen Seite nach oben. Drücke die zwei Noppen des ersten Trenners an einem Ende hinein, Spitze nach vorn.
 2. Setze sieben weitere daneben.
 
 96874-25 × 8
