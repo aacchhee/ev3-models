@@ -8,6 +8,8 @@ Illustrated
 
 [Build notes](../../cad/bonus/geometry/models/dinor3x/BUILD.md)
 
+[Python example, simulation and changing ports](PYTHON.md)
+
 Source · [Lasse Lauesen](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf)
 
 [Python profiles](profile.json) · `dinor3x`

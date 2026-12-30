@@ -1092,22 +1092,22 @@
     [
      "From behind, push a dark grey 5.5L axle through hole 3 of the beam, counted from the end by the motor socket.",
      "The long end goes in first.",
-     "The stop ends up in the beam."
+     "Push it in up to its stop."
     ],
     [
      "Skyv en mørkegrå 5,5L-aksel bakfra gjennom hull 3 i bjelken, talt fra enden ved motorkontakten.",
      "Den lange enden går inn først.",
-     "Stoppet havner i bjelken."
+     "Skyv den inn til stoppet."
     ],
     [
      "Сзади проденьте тёмно-серую ось 5,5L через отверстие 3 балки, считая от конца у разъёма мотора.",
      "Длинный конец идёт первым.",
-     "Упор остаётся в балке."
+     "Вставьте её до упора."
     ],
     [
      "Schiebe von hinten eine dunkelgraue 5,5L-Achse durch Loch 3 des Trägers, vom Ende an der Motorbuchse gezählt.",
      "Das lange Ende geht zuerst hinein.",
-     "Der Anschlag sitzt am Ende im Träger."
+     "Schiebe sie bis zum Anschlag hinein."
     ]
    ],
    "eye": [
@@ -1365,19 +1365,19 @@
    ],
    "text": [
     [
-     "Slide a black gear with 36 teeth onto the axle.",
+     "Slide a black gear with 36 teeth onto the axle, its two round holes in line with the 9L beam.",
      "It must turn easily."
     ],
     [
-     "Skyv et svart tannhjul med 36 tenner på akselen.",
+     "Skyv et svart tannhjul med 36 tenner på akselen, med de to runde hullene på linje med 9L-bjelken.",
      "Det skal snurre lett."
     ],
     [
-     "Наденьте на ось чёрную шестерню с 36 зубьями.",
+     "Наденьте на ось чёрную шестерню с 36 зубьями так, чтобы два её круглых отверстия шли вдоль балки 9L.",
      "Она должна легко вращаться."
     ],
     [
-     "Schiebe ein schwarzes Zahnrad mit 36 Zähnen auf die Achse.",
+     "Schiebe ein schwarzes Zahnrad mit 36 Zähnen auf die Achse, die zwei runden Löcher in einer Linie mit dem 9L-Träger.",
      "Es muss sich leicht drehen."
     ]
    ],
@@ -2540,7 +2540,7 @@
     [
      "Turn the robot around.",
      "Press the post of the grey frame onto the two red pins that stick out of the motor.",
-     "The T beam points up and to the rear."
+     "The T beam points up and sits at the rear."
     ],
     [
      "Snu roboten.",
@@ -2765,22 +2765,22 @@
     [
      "From behind, push a dark grey 5.5L axle through hole 3 of the beam, counted from the end by the motor socket.",
      "The long end goes in first.",
-     "The stop ends up in the beam."
+     "Push it in up to its stop."
     ],
     [
      "Skyv en mørkegrå 5,5L-aksel bakfra gjennom hull 3 i bjelken, talt fra enden ved motorkontakten.",
      "Den lange enden går inn først.",
-     "Stoppet havner i bjelken."
+     "Skyv den inn til stoppet."
     ],
     [
      "Сзади проденьте тёмно-серую ось 5,5L через отверстие 3 балки, считая от конца у разъёма мотора.",
      "Длинный конец идёт первым.",
-     "Упор остаётся в балке."
+     "Вставьте её до упора."
     ],
     [
      "Schiebe von hinten eine dunkelgraue 5,5L-Achse durch Loch 3 des Trägers, vom Ende an der Motorbuchse gezählt.",
      "Das lange Ende geht zuerst hinein.",
-     "Der Anschlag sitzt am Ende im Träger."
+     "Schiebe sie bis zum Anschlag hinein."
     ]
    ],
    "eye": [
@@ -3038,19 +3038,19 @@
    ],
    "text": [
     [
-     "Slide a black gear with 36 teeth onto the axle.",
+     "Slide a black gear with 36 teeth onto the axle, its two round holes in line with the 9L beam.",
      "It must turn easily."
     ],
     [
-     "Skyv et svart tannhjul med 36 tenner på akselen.",
+     "Skyv et svart tannhjul med 36 tenner på akselen, med de to runde hullene på linje med 9L-bjelken.",
      "Det skal snurre lett."
     ],
     [
-     "Наденьте на ось чёрную шестерню с 36 зубьями.",
+     "Наденьте на ось чёрную шестерню с 36 зубьями так, чтобы два её круглых отверстия шли вдоль балки 9L.",
      "Она должна легко вращаться."
     ],
     [
-     "Schiebe ein schwarzes Zahnrad mit 36 Zähnen auf die Achse.",
+     "Schiebe ein schwarzes Zahnrad mit 36 Zähnen auf die Achse, die zwei runden Löcher in einer Linie mit dem 9L-Träger.",
      "Es muss sich leicht drehen."
     ]
    ],
@@ -6085,7 +6085,7 @@
      "Обе наружные балки шеи выглядят одинаково."
     ],
     [
-     "Drücke einen dritten gebogenen Träger auf die vordere Seite: den langen Arm auf die zwei langen blauen Stifte, den kurzen Arm auf die 3L-Achse.",
+     "Drücke einen dritten gebogenen Träger auf die dir zugewandte Seite: den langen Arm auf die zwei langen blauen Stifte, den kurzen Arm auf die 3L-Achse.",
      "Beide äußeren Halsträger sehen gleich aus."
     ]
    ],
@@ -6419,24 +6419,24 @@
    "refs": [],
    "text": [
     [
-     "Lower the neck onto the robot, sensor to the front.",
-     "Fit a red pin and a long blue pin into each motor. Keep the red blocks free.",
-     "The two short blue pins go into the 13L beam behind."
+     "First lead the free end of cable A forwards between the two neck posts, above the 13L beam of the neck.",
+     "Lower the neck, sensor to the front, and fit a red pin and a long blue pin into each motor. The red blocks must still move freely.",
+     "The two short blue pins go into the 13L beam at the back of the robot."
     ],
     [
-     "Senk halsen ned på roboten med sensoren frem.",
-     "Sett en rød og en lang blå pinne i hver motor. La de røde klossene bevege seg fritt.",
-     "De to korte blå pinnene går inn i 13L-bjelken bak."
+     "Før først den frie enden av kabel A fremover mellom de to stolpene på halsen, over halsens 13L-bjelke.",
+     "Senk halsen med sensoren frem, og sett en rød og en lang blå pinne i hver motor. De røde klossene skal fortsatt kunne bevege seg fritt.",
+     "De to korte blå pinnene går inn i 13L-bjelken bak på roboten."
     ],
     [
-     "Опустите шею на робота датчиком вперёд.",
-     "Вставьте в каждый мотор красный и длинный синий штифты. Красные блоки должны двигаться свободно.",
-     "Два коротких синих штифта входят в балку 13L сзади."
+     "Сначала проведите свободный конец кабеля A вперёд между двумя стойками шеи, над её балкой 13L.",
+     "Опустите шею датчиком вперёд и вставьте в каждый мотор красный и длинный синий штифты. Красные блоки должны двигаться свободно.",
+     "Два коротких синих штифта входят в балку 13L сзади у робота."
     ],
     [
-     "Senke den Hals auf den Roboter, Sensor nach vorn.",
-     "Stecke je einen roten und einen langen blauen Stift in jeden Motor. Die roten Blöcke bleiben beweglich.",
-     "Die zwei kurzen blauen Stifte kommen in den 13L-Träger dahinter."
+     "Führe zuerst das freie Ende von Kabel A zwischen den zwei Stützen des Halses nach vorn, über den 13L-Träger des Halses.",
+     "Senke den Hals, Sensor nach vorn, und stecke je einen roten und einen langen blauen Stift in jeden Motor. Die roten Blöcke müssen beweglich bleiben.",
+     "Die zwei kurzen blauen Stifte kommen in den 13L-Träger hinten am Roboter."
     ]
    ],
    "eye": [
@@ -16070,6 +16070,277 @@
    "DETAILS": [
     [
      [
+      -0.85,
+      -0.45,
+      1
+     ],
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201,
+      202,
+      203,
+      204,
+      205,
+      206,
+      207,
+      208,
+      209,
+      210,
+      211,
+      212,
+      213,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225,
+      226,
+      227,
+      228,
+      229,
+      230,
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      237,
+      238,
+      239,
+      240,
+      241,
+      242,
+      243,
+      244,
+      245,
+      246,
+      247,
+      248,
+      249,
+      250,
+      251,
+      252,
+      253,
+      254,
+      255,
+      256,
+      257,
+      258,
+      259
+     ],
+     260,
+     260
+    ],
+    [
+     [
       -0.67,
       -0.74,
       -0.18
@@ -16731,11 +17002,70 @@
        0
       ]
      ]
+    ],
+    "c": [
+     [
+      [
+       232,
+       233,
+       234,
+       235,
+       236,
+       237,
+       238,
+       239,
+       240,
+       241,
+       242,
+       243,
+       244,
+       245,
+       246,
+       247,
+       248,
+       249,
+       250,
+       251,
+       252,
+       253,
+       254,
+       255,
+       256,
+       257,
+       258,
+       259,
+       260
+      ],
+      [
+       0,
+       -150,
+       0
+      ]
+     ]
     ]
    },
    "CLOSE": {
-    "a": 65,
-    "b": 65
+    "b": 65,
+    "c": 65
+   },
+   "ARROWS": {
+    "a": [
+     [
+      [
+       -14.0,
+       -448.0,
+       -40.0
+      ],
+      [
+       -14.0,
+       -448.0,
+       95.0
+      ]
+     ]
+    ]
+   },
+   "ZOOM": {
+    "a": 40
    }
   },
   "ev3meg-109": {
@@ -22092,6 +22422,144 @@
    "ways": [
     [
      101,
+     {
+      "ends": "device",
+      "points": [
+       [
+        0.0,
+        -296.0,
+        -58.0
+       ],
+       [
+        0.0,
+        -302.0,
+        -58.0
+       ],
+       [
+        5.59,
+        -314.15,
+        -42.87
+       ],
+       [
+        12.8,
+        -318.1,
+        -10.14
+       ],
+       [
+        64.82,
+        -328.51,
+        -7.86
+       ],
+       [
+        120.42,
+        -313.52,
+        -26.01
+       ],
+       [
+        166.68,
+        -305.55,
+        44.63
+       ],
+       [
+        130.42,
+        -360.36,
+        90.55
+       ],
+       [
+        82.16,
+        -385.51,
+        64.08
+       ],
+       [
+        60.58,
+        -348.56,
+        21.79
+       ],
+       [
+        57.31,
+        -326.16,
+        13.81
+       ]
+      ],
+      "level": [
+       -0.353,
+       0.268,
+       0.896
+      ]
+     }
+    ],
+    [
+     120,
+     {
+      "ends": "device",
+      "away": true,
+      "named": true,
+      "points": [
+       [
+        0.0,
+        -296.0,
+        -58.0
+       ],
+       [
+        0.0,
+        -302.0,
+        -58.0
+       ],
+       [
+        9.45,
+        -365.9,
+        -66.31
+       ],
+       [
+        24.32,
+        -427.97,
+        -43.23
+       ],
+       [
+        6.72,
+        -481.24,
+        -18.5
+       ],
+       [
+        5.78,
+        -497.21,
+        51.29
+       ],
+       [
+        33.29,
+        -478.86,
+        51.04
+       ],
+       [
+        92.67,
+        -422.67,
+        75.63
+       ],
+       [
+        137.3,
+        -366.89,
+        115.12
+       ],
+       [
+        155.24,
+        -344.42,
+        104.76
+       ],
+       [
+        159.28,
+        -310.51,
+        107.62
+       ]
+      ],
+      "level": [
+       -0.55,
+       0.412,
+       0.726
+      ]
+     }
+    ],
+    [
+     121,
      {
       "ends": "device",
       "points": [

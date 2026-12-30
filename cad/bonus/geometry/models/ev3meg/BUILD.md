@@ -270,13 +270,13 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 [PDF 17](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=17) · 1 × `32209:72`
 
-**EN** · From behind, push a dark grey 5.5L axle through hole 3 of the beam, counted from the end by the motor socket. The long end goes in first. The stop ends up in the beam.
+**EN** · From behind, push a dark grey 5.5L axle through hole 3 of the beam, counted from the end by the motor socket. The long end goes in first. Push it in up to its stop.
 
-**NB** · Skyv en mørkegrå 5,5L-aksel bakfra gjennom hull 3 i bjelken, talt fra enden ved motorkontakten. Den lange enden går inn først. Stoppet havner i bjelken.
+**NB** · Skyv en mørkegrå 5,5L-aksel bakfra gjennom hull 3 i bjelken, talt fra enden ved motorkontakten. Den lange enden går inn først. Skyv den inn til stoppet.
 
-**RU** · Сзади проденьте тёмно-серую ось 5,5L через отверстие 3 балки, считая от конца у разъёма мотора. Длинный конец идёт первым. Упор остаётся в балке.
+**RU** · Сзади проденьте тёмно-серую ось 5,5L через отверстие 3 балки, считая от конца у разъёма мотора. Длинный конец идёт первым. Вставьте её до упора.
 
-**DE** · Schiebe von hinten eine dunkelgraue 5,5L-Achse durch Loch 3 des Trägers, vom Ende an der Motorbuchse gezählt. Das lange Ende geht zuerst hinein. Der Anschlag sitzt am Ende im Träger.
+**DE** · Schiebe von hinten eine dunkelgraue 5,5L-Achse durch Loch 3 des Trägers, vom Ende an der Motorbuchse gezählt. Das lange Ende geht zuerst hinein. Schiebe sie bis zum Anschlag hinein.
 
 ![EV3MEG · 18](steps/ev3meg-18.png)
 
@@ -364,13 +364,13 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 [PDF 21](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=21) · 1 × `32498:0`
 
-**EN** · Slide a black gear with 36 teeth onto the axle. It must turn easily.
+**EN** · Slide a black gear with 36 teeth onto the axle, its two round holes in line with the 9L beam. It must turn easily.
 
-**NB** · Skyv et svart tannhjul med 36 tenner på akselen. Det skal snurre lett.
+**NB** · Skyv et svart tannhjul med 36 tenner på akselen, med de to runde hullene på linje med 9L-bjelken. Det skal snurre lett.
 
-**RU** · Наденьте на ось чёрную шестерню с 36 зубьями. Она должна легко вращаться.
+**RU** · Наденьте на ось чёрную шестерню с 36 зубьями так, чтобы два её круглых отверстия шли вдоль балки 9L. Она должна легко вращаться.
 
-**DE** · Schiebe ein schwarzes Zahnrad mit 36 Zähnen auf die Achse. Es muss sich leicht drehen.
+**DE** · Schiebe ein schwarzes Zahnrad mit 36 Zähnen auf die Achse, die zwei runden Löcher in einer Linie mit dem 9L-Träger. Es muss sich leicht drehen.
 
 ![EV3MEG · 24](steps/ev3meg-24.png)
 
@@ -696,7 +696,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 [PDF 36](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=36)
 
-**EN** · Turn the robot around. Press the post of the grey frame onto the two red pins that stick out of the motor. The T beam points up and to the rear.
+**EN** · Turn the robot around. Press the post of the grey frame onto the two red pins that stick out of the motor. The T beam points up and sits at the rear.
 
 **NB** · Snu roboten. Trykk stolpen på den grå rammen på de to røde pinnene som stikker ut av motoren. T-bjelken peker opp og sitter bakerst.
 
@@ -792,13 +792,13 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 [PDF 39](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=39) · 1 × `32209:72`
 
-**EN** · From behind, push a dark grey 5.5L axle through hole 3 of the beam, counted from the end by the motor socket. The long end goes in first. The stop ends up in the beam.
+**EN** · From behind, push a dark grey 5.5L axle through hole 3 of the beam, counted from the end by the motor socket. The long end goes in first. Push it in up to its stop.
 
-**NB** · Skyv en mørkegrå 5,5L-aksel bakfra gjennom hull 3 i bjelken, talt fra enden ved motorkontakten. Den lange enden går inn først. Stoppet havner i bjelken.
+**NB** · Skyv en mørkegrå 5,5L-aksel bakfra gjennom hull 3 i bjelken, talt fra enden ved motorkontakten. Den lange enden går inn først. Skyv den inn til stoppet.
 
-**RU** · Сзади проденьте тёмно-серую ось 5,5L через отверстие 3 балки, считая от конца у разъёма мотора. Длинный конец идёт первым. Упор остаётся в балке.
+**RU** · Сзади проденьте тёмно-серую ось 5,5L через отверстие 3 балки, считая от конца у разъёма мотора. Длинный конец идёт первым. Вставьте её до упора.
 
-**DE** · Schiebe von hinten eine dunkelgraue 5,5L-Achse durch Loch 3 des Trägers, vom Ende an der Motorbuchse gezählt. Das lange Ende geht zuerst hinein. Der Anschlag sitzt am Ende im Träger.
+**DE** · Schiebe von hinten eine dunkelgraue 5,5L-Achse durch Loch 3 des Trägers, vom Ende an der Motorbuchse gezählt. Das lange Ende geht zuerst hinein. Schiebe sie bis zum Anschlag hinein.
 
 ![EV3MEG · 51](steps/ev3meg-51.png)
 
@@ -884,13 +884,13 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 [PDF 43](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=43) · 1 × `32498:0`
 
-**EN** · Slide a black gear with 36 teeth onto the axle. It must turn easily.
+**EN** · Slide a black gear with 36 teeth onto the axle, its two round holes in line with the 9L beam. It must turn easily.
 
-**NB** · Skyv et svart tannhjul med 36 tenner på akselen. Det skal snurre lett.
+**NB** · Skyv et svart tannhjul med 36 tenner på akselen, med de to runde hullene på linje med 9L-bjelken. Det skal snurre lett.
 
-**RU** · Наденьте на ось чёрную шестерню с 36 зубьями. Она должна легко вращаться.
+**RU** · Наденьте на ось чёрную шестерню с 36 зубьями так, чтобы два её круглых отверстия шли вдоль балки 9L. Она должна легко вращаться.
 
-**DE** · Schiebe ein schwarzes Zahnrad mit 36 Zähnen auf die Achse. Es muss sich leicht drehen.
+**DE** · Schiebe ein schwarzes Zahnrad mit 36 Zähnen auf die Achse, die zwei runden Löcher in einer Linie mit dem 9L-Träger. Es muss sich leicht drehen.
 
 ![EV3MEG · 57](steps/ev3meg-57.png)
 
@@ -1746,7 +1746,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **RU** · С ближней стороны наденьте третью изогнутую балку: длинным плечом на два длинных синих штифта, коротким на ось 3L. Обе наружные балки шеи выглядят одинаково.
 
-**DE** · Drücke einen dritten gebogenen Träger auf die vordere Seite: den langen Arm auf die zwei langen blauen Stifte, den kurzen Arm auf die 3L-Achse. Beide äußeren Halsträger sehen gleich aus.
+**DE** · Drücke einen dritten gebogenen Träger auf die dir zugewandte Seite: den langen Arm auf die zwei langen blauen Stifte, den kurzen Arm auf die 3L-Achse. Beide äußeren Halsträger sehen gleich aus.
 
 ![EV3MEG · 112](steps/ev3meg-112.png)
 
@@ -1870,19 +1870,21 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 [PDF 82](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=82)
 
-**EN** · Lower the neck onto the robot, sensor to the front. Fit a red pin and a long blue pin into each motor. Keep the red blocks free. The two short blue pins go into the 13L beam behind.
+**EN** · First lead the free end of cable A forwards between the two neck posts, above the 13L beam of the neck. Lower the neck, sensor to the front, and fit a red pin and a long blue pin into each motor. The red blocks must still move freely. The two short blue pins go into the 13L beam at the back of the robot.
 
-**NB** · Senk halsen ned på roboten med sensoren frem. Sett en rød og en lang blå pinne i hver motor. La de røde klossene bevege seg fritt. De to korte blå pinnene går inn i 13L-bjelken bak.
+**NB** · Før først den frie enden av kabel A fremover mellom de to stolpene på halsen, over halsens 13L-bjelke. Senk halsen med sensoren frem, og sett en rød og en lang blå pinne i hver motor. De røde klossene skal fortsatt kunne bevege seg fritt. De to korte blå pinnene går inn i 13L-bjelken bak på roboten.
 
-**RU** · Опустите шею на робота датчиком вперёд. Вставьте в каждый мотор красный и длинный синий штифты. Красные блоки должны двигаться свободно. Два коротких синих штифта входят в балку 13L сзади.
+**RU** · Сначала проведите свободный конец кабеля A вперёд между двумя стойками шеи, над её балкой 13L. Опустите шею датчиком вперёд и вставьте в каждый мотор красный и длинный синий штифты. Красные блоки должны двигаться свободно. Два коротких синих штифта входят в балку 13L сзади у робота.
 
-**DE** · Senke den Hals auf den Roboter, Sensor nach vorn. Stecke je einen roten und einen langen blauen Stift in jeden Motor. Die roten Blöcke bleiben beweglich. Die zwei kurzen blauen Stifte kommen in den 13L-Träger dahinter.
+**DE** · Führe zuerst das freie Ende von Kabel A zwischen den zwei Stützen des Halses nach vorn, über den 13L-Träger des Halses. Senke den Hals, Sensor nach vorn, und stecke je einen roten und einen langen blauen Stift in jeden Motor. Die roten Blöcke müssen beweglich bleiben. Die zwei kurzen blauen Stifte kommen in den 13L-Träger hinten am Roboter.
 
 ![EV3MEG · 120](steps/ev3meg-120.png)
 
 ![EV3MEG · 120a](steps/ev3meg-120a.png)
 
 ![EV3MEG · 120b](steps/ev3meg-120b.png)
+
+![EV3MEG · 120c](steps/ev3meg-120c.png)
 
 ## 121 / 176
 

@@ -60,15 +60,16 @@ class Dinor3x(FrontFirst):
     """The head is the front. B drives the left legs. Set the cranks half a turn apart first.
 
     By calculation the feet on the floor then move toward the head at positive power.
+    Start with the jaw closed. Positive power on A lifts it by calculation.
     """
 
     @command
     def open_jaw(self):
-        self.motor("A", degrees=45, speed=15)
+        self.motor("A", degrees=45, speed=-15)
 
     @command
     def close_jaw(self):
-        self.motor("A", degrees=45, speed=-15)
+        self.motor("A", degrees=45, speed=15)
 
 
 class Ev3d4(FrontFirst):
