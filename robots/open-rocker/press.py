@@ -34,6 +34,7 @@ def lesson(robot: ClassroomRobot):
     peak = 0
     last = 0
     stuck = 0
+    touched = False
     released = False
     # Approach in braked taps. Never push on for a missing contact.
     while safe and stage < 2:
@@ -51,9 +52,12 @@ def lesson(robot: ClassroomRobot):
                     safe = False
                     message = "Too early"
                 else:
-                    peak = pos
+                    peak = max(peak, pos)
                     stage = 1
                     stuck = 0
+            elif touched:
+                safe = False
+                message = "Check switch"
             elif pos >= 12:
                 safe = False
                 message = "No contact"
@@ -77,7 +81,37 @@ def lesson(robot: ClassroomRobot):
                     robot.motor_power(ARM, 18)
                 robot.wait(0.006)
                 robot.motor_stop(ARM)
-                robot.wait(0.08)
+                # Check contact as soon as the brake goes on and throughout settling.
+                touched = False
+                for tick in range(17):
+                    if tick > 0:
+                        robot.wait(0.005)
+                    travel = -robot.degrees(ARM)
+                    contact = robot.pressed(SWITCH)
+                    if travel > peak:
+                        peak = travel
+                    if travel < -2 or travel > 13 or robot.button_is("center", "pressed"):
+                        safe = False
+                        message = "Stopped"
+                    if stage == 0:
+                        if contact:
+                            touched = True
+                            if travel < 5:
+                                safe = False
+                                message = "Too early"
+                        elif touched:
+                            safe = False
+                            message = "Check switch"
+                    elif not contact:
+                        released = True
+                    elif released:
+                        safe = False
+                        message = "Check switch"
+                # Keep the latch across the boundary to the next control iteration.
+                if safe and stage == 0 and touched:
+                    if not robot.pressed(SWITCH):
+                        safe = False
+                        message = "Check switch"
                 pos = -robot.degrees(ARM)
                 if pos == last:
                     stuck = stuck + 1
@@ -88,8 +122,8 @@ def lesson(robot: ClassroomRobot):
                     message = "Check drive"
     robot.motor_stop(ARM)
     if safe:
-        for i in range(10):
-            robot.wait(0.02)
+        for i in range(40):
+            robot.wait(0.005)
             if robot.pressed(SWITCH) or not released:
                 safe = False
                 message = "Free switch"

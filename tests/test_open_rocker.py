@@ -127,6 +127,26 @@ class RockerTests(TestCase):
             if rig.curve:
                 self.assertGreater(min(a for a,d,f in rig.curve), 14)
 
+    def test_rebound_under_brake(self):
+        class Bounce(Tab):
+            taps = 0
+            def advance(self, seconds):
+                power = self.running.get("A", (0,))[0]
+                super().advance(seconds)
+                if power < 0:
+                    self.taps += 1
+                    self.position["A"] = -self.taps - int(self.taps >= 8)
+                elif not power and self.taps:
+                    self.position["A"] = -self.taps
+                self.closed = self.position["A"] <= -9
+
+        rig = Bounce()
+        result = Machine(load("press"), rig).run(45)
+        self.assertTrue(result["complete"])
+        self.assertEqual(rig.taps, 8)
+        self.assertFalse(rig.running)
+        self.assertEqual(rig.screen["0,0"][0], "Check switch")
+
     def test_clearance(self):
         stop = degrees(asin((9+10)/80))
         self.assertLess(stop, 14)
