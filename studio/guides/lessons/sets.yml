@@ -3,11 +3,17 @@
 # under the same + extras filter. Reserve two for substantial use of two sets.
 # more = larger combinations, NXT or special parts. See needs.yml for the actual list.
 bobb3e: home
+ev3d4: home
+ev3meg: home
 kraz3: home
+mr-b3am: home
+sh3ll-game: home
+wack3m: home
 color-sorter: core
 compact-bot: core-plus
 cor3: core
 cyberbot: more
+dinor3x: home
 discovery: core
 discovery-range: core
 discovery-dual: core-colour
@@ -57,5 +63,6 @@ passive-scoop: core
 egg-decorator-core: core
 ev3ram-candy-machine: home
 ev3ram-card-dispenser: home
+ev3ram-card-shuffler: home
 ev3ram-clock-2: home-plus
 flipper-sumo-core: core

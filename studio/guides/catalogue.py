@@ -62,6 +62,8 @@ def sources():
         "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-clock-2-0/")
     add("ev3ram-card-dispenser", "EV3 Robots and More", "EV3 Robots and More",
         "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-card-dispenser/")
+    add("ev3ram-card-shuffler", "EV3 Robots and More", "EV3 Robots and More",
+        "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-card-shuffler/")
     # Independent designs have their own API and drawings. Link the inspiration
     # without inheriting its profile, wiring or instruction licence.
     for key in sorted(PROFILES):
@@ -136,6 +138,8 @@ def catalogue():
             if profile["id"] == "ev3ram-card-dispenser":
                 profile["roles"] = {"C": "wireDispenserBase", "D": "wireDispenserFeed",
                                     "1": "wireCardLight", "2": "wireCardSkip"}
+            if profile["id"] == "ev3ram-card-shuffler":
+                profile["roles"] = {"A": "wireCardShufflerA", "D": "wireCardShufflerD", "4": "wireCardShuffler4"}
             if profile["id"] == "egg-decorator-core":
                 profile["roles"] = {"A": "wireEgg", "B": "wirePen", "C": "wireSweep"}
             if profile["id"] == "compact-bot":

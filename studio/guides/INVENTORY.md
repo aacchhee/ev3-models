@@ -25,9 +25,10 @@
 | [Enterprise](../../robots/enterprise) | [Seshan brothers](https://ev3lessons.com/RobotDesigns/instructions/Enterprise.pdf) | `enterprise`, `enterprise-range`, `enterprise-dual` |
 | [EV3 Candy Machine](../../robots/ev3ram-candy-machine) | [EV3 Robots and More](https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-sweet-machine/) | `ev3ram-candy-machine` |
 | [EV3 Card Dispenser](../../robots/ev3ram-card-dispenser) | [EV3 Robots and More](https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-card-dispenser/) | `ev3ram-card-dispenser` |
+| [EV3 Card Shuffler](../../robots/ev3ram-card-shuffler) | [EV3 Robots and More](https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-card-shuffler/) | `ev3ram-card-shuffler` |
 | [EV3 Clock 2.0](../../robots/ev3ram-clock-2) | [EV3 Robots and More](https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-clock-2-0/) | `ev3ram-clock-2` |
 | [EV3D4](../../robots/ev3d4) | [Vassilis Chryssanthakopoulos](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf) · [YouTube](https://www.youtube.com/watch?v=LOcPcsER4_w) | `ev3d4` |
-| [EV3MEG](../../robots/ev3meg) | [Martijn Boogaarts](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf) · [YouTube](https://www.youtube.com/watch?v=2YFsItxF64U) | `ev3meg` |
+| [EV3MEG](../../robots/ev3meg) | [Martyn Boogaarts](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf) · [YouTube](https://www.youtube.com/watch?v=2YFsItxF64U) | `ev3meg` |
 | [EV3RSTORM](../../robots/ev3rstorm) | [LEGO](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf) · [YouTube](https://www.youtube.com/watch?v=1daurLuLv8Y) | `ev3rstorm` |
 | [EXPLOR3R](../../robots/explor3r) | [Laurens Valk](https://robotsquare.com/2015/10/06/explor3r-building-instructions/) · [YouTube](https://www.youtube.com/watch?v=_cFDC3chuXM) | `explor3r`, `explor3r-remote` |
 | [Flipper Sumo](../../robots/flipper-sumo) | [David Luders](https://ev3lessons.com/RobotDesigns/instructions/Flipper.lxf) | `flipper-sumo` |
@@ -38,7 +39,7 @@
 | [HOMI3](../../robots/homi3) | [Markus Böge](https://ev3lessons.com/RobotDesigns/instructions/HOMI.pdf) | `homi3` |
 | [I'm Possible Too](../../robots/im-possible-too) | [Stu Nicholls](https://ev3lessons.com/RobotDesigns/instructions/impossible-too.pdf) | `im-possible-too` |
 | [KRAZ3](../../robots/kraz3) | [Marc-André Bazergui](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf) | `kraz3` |
-| [MR B3AM](../../robots/mr-b3am) | [Kenneth R. Madsen](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf) · [YouTube](https://www.youtube.com/watch?v=cHqcVDHtjHk) | `mr-b3am` |
+| [MR. B3AM](../../robots/mr-b3am) | [Kenneth R. Madsen](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf) · [YouTube](https://www.youtube.com/watch?v=cHqcVDHtjHk) | `mr-b3am` |
 | [NXT Camp Bot](../../robots/nxt-camp-bot) | [Sam Last](https://ev3lessons.com/RobotDesigns/instructions/campbotNXT.lxf) | `nxt-camp-bot` |
 | [NXT Driving Base](../../robots/nxt-driving-base) | [Muhannad Al-Khodari](https://ev3lessons.com/RobotDesigns/instructions/NXTBase.pdf) | `nxt-driving-base` |
 | [NXT Rov3r](../../robots/nxt-rov3r) | [Ahmad Sahar](https://ev3lessons.com/RobotDesigns/instructions/NXTRov3r.pdf) | `nxt-rov3r` |
