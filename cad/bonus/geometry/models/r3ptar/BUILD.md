@@ -19,7 +19,7 @@ The steering and neck assembly sits two holes (16 mm) farther forward than in LE
 
 Keep the cables clear of the gears, wheels and moving beams. Leave a little slack at each joint. The handheld infrared beacon needs no cable.
 
-Before each run, centre the steering. One steering command turns motor A through 15° and the front through about 9°. A held button can trigger several turns. Tap left and right alternately, without holding a button or turning twice in the same direction. Stop if any cable pulls tight.
+Before each run, centre the steering. One steering command turns motor A through 15° and the front through about 9°. The example allows two turns either way from centre. Support the head and align the empty locking holes before starting. Each new approach below 30 triggers a 5° turn on D and a 5° return. Leave the lower loop on 4 free to swing as the front turns. Stop if any cable pulls tight.
 
 ## Draw the steps
 

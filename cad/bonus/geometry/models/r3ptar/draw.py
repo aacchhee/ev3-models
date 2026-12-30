@@ -225,9 +225,20 @@ def main():
             if label == "finished":
                 fresh, faded = faded + fresh, []
                 count, marks = 0, []
+            if eye == step.get('second') and label == 'join-drive':
+                # Side view of the joint after seating, before the pivot goes in.
+                joint = [seats[order.index(i)] for i in plan['seated']]
+                jobs.append([name, eye, joint, 0, 1200, page])
+                continue
+            if label == 'support-fork' and eye == step.get('second'):
+                # Isolate the complete head support beside the centre beam.
+                support = [seats[order.index(i)] for i in (277, 270, 278, 279, 282, 284, 281)]
+                jobs.append([name, eye, support, 2, 1200, page])
+                continue
+            zoom = step.get('closeup', 0)
             jobs.append([name, eye, moved[:count]+faded+moved[count:]+fresh, count+len(faded),
-                         1200, page, directions+lines, step.get('closeup', 0), marks,
-                         bool(step.get('closeup')), len(lines), tags])
+                         1200, page, directions+lines, zoom, marks,
+                         bool(zoom), len(lines), tags])
         if route:
             # Show the whole cable path with both keyed plugs seated.
             wired = current.picture(n, dict(zip(order, basic)), seated=True)

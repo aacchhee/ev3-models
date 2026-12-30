@@ -4,4 +4,4 @@
 
 Redrawn by Brick Studio. Guide redesign and drawings: Andrey Chesnokov. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) covers the new illustrations. Parts from [LDraw.org](https://library.ldraw.org/), [authors and licences](../../../../../ldraw/AUTHORS.md), CC BY 2.0 and 4.0.
 
-Brick Studio moved the steering and neck two holes (16 mm) forward to clear the rechargeable battery’s charging plug. The EV3, rear drive and tail remain in place. Two 11-hole beams and four 2L pins extend the frame. Four red bushes replace four red connectors. Cable A runs beside the EV3.
+Brick Studio moved the steering and neck two holes (16 mm) forward to clear the rechargeable battery’s charging plug. The EV3, rear drive and tail remain in place. Two 11-hole beams and four 2L pins extend the frame. Four red bushes replace four red connectors. Cable A runs beside the EV3. The black 6L steering axle sits higher to clear the floor. The example limits the neck motor to a 5° stroke and return.
