@@ -3299,30 +3299,30 @@
   },
   {
    "text": [
-    "Fit a light grey pin in an end hole of a 5L beam.\nFit a black pin in the second hole from the other end.",
-    "Sett en lysegrå pinne i enden av en 5L-bjelke.\nSett en svart pinne i det andre hullet fra motsatt ende.",
-    "Вставьте светло-серый штифт с края балки 5L.\nВставьте чёрный штифт во второе отверстие с другого конца.",
-    "Stecke einen hellgrauen Stift ins Endloch eines 5er-Balkens.\nStecke einen schwarzen Stift ins zweite Loch vom anderen Ende."
+    "Fit a light grey pin in an end hole of a 5L beam.\nFit a black pin in the other end hole, from the same side.",
+    "Sett en lysegrå pinne i enden av en 5L-bjelke.\nSett en svart pinne i den andre enden, fra samme side.",
+    "Вставьте светло-серый штифт с края балки 5L.\nВставьте чёрный штифт с другого края, с той же стороны.",
+    "Stecke einen hellgrauen Stift ins Endloch eines 5er-Balkens.\nStecke einen schwarzen Stift von derselben Seite ins andere Endloch."
    ],
    "parts": "32316-0:1 3673-71:1 2780-0:1",
    "page": 106
   },
   {
    "text": [
-    "Fit another 5L beam to the grey pin.\nOverlap the beams by two holes.",
-    "Sett en 5L-bjelke på den grå pinnen.\nLa bjelkene overlappe med to hull.",
-    "Наденьте ещё одну балку 5L на серый штифт.\nСовместите два отверстия на концах балок.",
-    "Setze einen zweiten 5er-Balken auf den grauen Stift.\nDie Balken überlappen sich um zwei Löcher."
+    "Press the second hole of another 5L beam onto the black pin.\nOverlap the beams by two holes.",
+    "Trykk hull nummer to i en ny 5L-bjelke på den svarte pinnen.\nLa bjelkene overlappe med to hull.",
+    "Наденьте ещё одну балку 5L вторым отверстием на чёрный штифт.\nСовместите два отверстия на концах балок.",
+    "Drücke einen zweiten 5er-Balken mit seinem zweiten Loch auf den schwarzen Stift.\nDie Balken überlappen sich um zwei Löcher."
    ],
    "parts": "32316-0:1",
    "page": 107
   },
   {
    "text": [
-    "Push two black pins through the last two holes from the inside.",
-    "Trykk to svarte pinner gjennom de to siste hullene fra innsiden.",
-    "Вставьте два чёрных штифта изнутри в два последних отверстия.",
-    "Drücke zwei schwarze Stifte von innen in die letzten beiden Löcher."
+    "From the outside, push a black pin into the middle hole of the second beam.\nPush another into its free end hole.",
+    "Trykk en svart pinne fra utsiden inn i midthullet på den andre bjelken.\nTrykk en til inn i det ledige endehullet.",
+    "Вставьте снаружи чёрный штифт в среднее отверстие второй балки.\nВставьте ещё один в её свободное крайнее отверстие.",
+    "Drücke von außen einen schwarzen Stift ins mittlere Loch des zweiten Balkens.\nDrücke einen weiteren in sein freies Endloch."
    ],
    "parts": "2780-0:2",
    "page": 107
@@ -3404,10 +3404,10 @@
   },
   {
    "text": [
-    "Clip the blue pin into the end of the beam.\nMesh the two gears.",
-    "Trykk den blå pinnen inn i enden av bjelken.\nLa tannhjulene gripe i hverandre.",
-    "Вставьте синий штифт в крайнее отверстие балки.\nВведите шестерни в зацепление.",
-    "Drücke den blauen Stift ins Endloch.\nDie Zahnräder greifen ineinander."
+    "Clip the blue pin into the free hole between the two black pins.\nMesh the two gears.",
+    "Trykk den blå pinnen inn i det ledige hullet mellom de to svarte pinnene.\nLa tannhjulene gripe i hverandre.",
+    "Вставьте синий штифт в свободное отверстие между двумя чёрными штифтами.\nВведите шестерни в зацепление.",
+    "Drücke den blauen Stift ins freie Loch zwischen den beiden schwarzen Stiften.\nDie Zahnräder greifen ineinander."
    ],
    "parts": "",
    "page": 108
@@ -3489,10 +3489,10 @@
   },
   {
    "text": [
-    "Fit the fork over both black pins.\nAt the same time slide the red eye onto the grey axle.",
-    "Sett gaffelen på begge svarte pinner.\nSkyv samtidig det røde øyet inn på den grå akslingen.",
-    "Наденьте вилку на оба чёрных штифта.\nОдновременно наденьте красную проушину на серую ось.",
-    "Drücke die Gabel auf die beiden schwarzen Stifte.\nSchiebe dabei die rote Öse auf die graue Achse."
+    "Press the red fork onto the light grey pin with the round hole nearest the gear.\nLeave the other round hole empty.\nAt the same time slide the red eye onto the grey axle.",
+    "Trykk den røde gaffelen på den lysegrå pinnen med det runde hullet nærmest tannhjulet.\nLa det andre runde hullet være tomt.\nSkyv samtidig det røde øyet inn på den grå akslingen.",
+    "Наденьте красную вилку на светло-серый штифт круглым отверстием, ближним к шестерне.\nВторое круглое отверстие оставьте пустым.\nОдновременно наденьте красную проушину на серую ось.",
+    "Drücke die rote Gabel mit dem runden Loch nahe am Zahnrad auf den hellgrauen Stift.\nLass das andere runde Loch frei.\nSchiebe dabei die rote Öse auf die graue Achse."
    ],
    "parts": "",
    "page": 110
@@ -3520,50 +3520,50 @@
   },
   {
    "text": [
-    "Build this unit on the table.\nFit a grey pin in an end hole and a black pin in the second hole from the opposite end.",
-    "Bygg denne delen på bordet.\nSett en grå pinne i endehullet og en svart pinne i det andre hullet fra motsatt ende.",
-    "Соберите этот узел на столе.\nВставьте серый штифт с края, а чёрный во второе отверстие с другого конца.",
-    "Baue diesen Abschnitt auf dem Tisch.\nSetze einen grauen Stift ins Endloch und einen schwarzen ins zweite Loch vom anderen Ende."
+    "Build this unit on the table.\nFit a light grey pin in one end hole of a 5L beam and a black pin in the other, from the same side.",
+    "Bygg denne delen på bordet.\nSett en lysegrå pinne i det ene endehullet på en 5L-bjelke og en svart i det andre, fra samme side.",
+    "Соберите этот узел на столе.\nВставьте в балку 5L с одного края светло-серый штифт, а с другого чёрный, с той же стороны.",
+    "Baue diesen Abschnitt auf dem Tisch.\nStecke einen hellgrauen Stift ins Endloch eines 5er-Balkens und einen schwarzen von derselben Seite ins andere."
    ],
    "parts": "32316-0:1 3673-71:1 2780-0:1",
    "page": 111
   },
   {
    "text": [
-    "Clip a 5L beam onto the black pin.\nOverlap two holes as before.",
-    "Sett en 5L-bjelke på den svarte pinnen.\nOverlapp med to hull som før.",
-    "Наденьте балку 5L на чёрный штифт.\nСовместите два отверстия, как и раньше.",
-    "Setze einen 5er-Balken auf den schwarzen Stift.\nZwei Löcher überlappen sich wie zuvor."
+    "Press the second hole of another 5L beam onto the black pin.\nOverlap two holes as before.",
+    "Trykk hull nummer to i en ny 5L-bjelke på den svarte pinnen.\nOverlapp med to hull som før.",
+    "Наденьте ещё одну балку 5L вторым отверстием на чёрный штифт.\nСовместите два отверстия, как и раньше.",
+    "Drücke einen zweiten 5er-Balken mit seinem zweiten Loch auf den schwarzen Stift.\nZwei Löcher überlappen sich wie zuvor."
    ],
    "parts": "32316-0:1",
    "page": 111
   },
   {
    "text": [
-    "Fit a black pin beside the grey pin.",
-    "Sett en svart pinne ved siden av den grå.",
-    "Вставьте чёрный штифт рядом с серым.",
-    "Setze einen schwarzen Stift neben den grauen."
+    "From the outside, push a black pin into the free end hole of the second beam.",
+    "Trykk en svart pinne fra utsiden inn i det ledige endehullet på den andre bjelken.",
+    "Вставьте снаружи чёрный штифт в свободное крайнее отверстие второй балки.",
+    "Drücke von außen einen schwarzen Stift ins freie Endloch des zweiten Balkens."
    ],
    "parts": "2780-0:1",
    "page": 111
   },
   {
    "text": [
-    "Push a black pin through the second hole from the free end.",
-    "Sett en svart pinne i det andre hullet fra den frie enden.",
-    "Вставьте чёрный штифт во второе отверстие от свободного конца.",
-    "Stecke einen schwarzen Stift ins zweite Loch vom freien Ende."
+    "Push another black pin into its middle hole, also from the outside.",
+    "Trykk en svart pinne til inn i midthullet, også fra utsiden.",
+    "Вставьте ещё один чёрный штифт в среднее отверстие, тоже снаружи.",
+    "Drücke einen weiteren schwarzen Stift ins mittlere Loch, ebenfalls von außen."
    ],
    "parts": "2780-0:1",
    "page": 111
   },
   {
    "text": [
-    "Press on the second side.\nGuide the tan pin through both beams.",
-    "Trykk på den andre siden.\nFør den beige pinnen gjennom begge bjelkene.",
-    "Установите вторую боковину.\nПроденьте бежевый штифт через обе балки.",
-    "Drücke die zweite Seite an.\nFühre den beigen Stift durch beide Balken."
+    "Press on the second side. The light grey pin goes into the same round hole as on the first side.\nGuide the tan pin through both beams.\nTurn the large gear by hand. The launcher must rock up and down.",
+    "Trykk på den andre siden. Den lysegrå pinnen skal i samme runde hull som på den første siden.\nFør den beige pinnen gjennom begge bjelkene.\nDrei det store tannhjulet for hånd. Kasteren skal vippe opp og ned.",
+    "Установите вторую боковину. Светло-серый штифт входит в то же круглое отверстие, что и на первой стороне.\nПроденьте бежевый штифт через обе балки.\nПоверните большую шестерню рукой. Установка должна качаться вверх и вниз.",
+    "Drücke die zweite Seite an. Der hellgraue Stift kommt ins gleiche runde Loch wie auf der ersten Seite.\nFühre den beigen Stift durch beide Balken.\nDrehe das große Zahnrad von Hand. Der Werfer muss auf und ab wippen."
    ],
    "parts": "",
    "page": 111
@@ -3672,10 +3672,10 @@
   },
   {
    "text": [
-    "Hold a red connector against the beam ends.\nLine up its holes with the two grey axles.",
-    "Hold et rødt ledd mot bjelkeendene.\nRett inn hullene etter de to grå akslingene.",
-    "Приложите красный соединитель к концам балок.\nСовместите отверстия с двумя серыми осями.",
-    "Halte den roten Verbinder an die Balkenenden.\nRichte die Löcher auf die beiden grauen Achsen aus."
+    "Press the middle hole of a red connector onto the black pin.\nLine up its end holes with the two grey axles.",
+    "Trykk midthullet i et rødt ledd på den svarte pinnen.\nRett inn endehullene etter de to grå akslingene.",
+    "Наденьте красный соединитель средним отверстием на чёрный штифт.\nСовместите крайние отверстия с двумя серыми осями.",
+    "Drücke das mittlere Loch eines roten Verbinders auf den schwarzen Stift.\nRichte die Endlöcher auf die beiden grauen Achsen aus."
    ],
    "parts": "32184-4:1",
    "page": 114
@@ -3693,10 +3693,10 @@
   },
   {
    "text": [
-    "Hold a red connector against the beam ends.\nLine up its holes with the two grey axles.",
-    "Hold et rødt ledd mot bjelkeendene.\nRett inn hullene etter de to grå akslingene.",
-    "Приложите красный соединитель к концам балок.\nСовместите отверстия с двумя серыми осями.",
-    "Halte den roten Verbinder an die Balkenenden.\nRichte die Löcher auf die beiden grauen Achsen aus."
+    "Press the middle hole of a red connector onto the black pin.\nLine up its end holes with the two grey axles.",
+    "Trykk midthullet i et rødt ledd på den svarte pinnen.\nRett inn endehullene etter de to grå akslingene.",
+    "Наденьте красный соединитель средним отверстием на чёрный штифт.\nСовместите крайние отверстия с двумя серыми осями.",
+    "Drücke das mittlere Loch eines roten Verbinders auf den schwarzen Stift.\nRichte die Endlöcher auf die beiden grauen Achsen aus."
    ],
    "parts": "32184-4:1",
    "page": 114

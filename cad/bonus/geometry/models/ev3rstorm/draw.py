@@ -44,7 +44,7 @@ def axle_faces(draw, lib, assembly, spec, path, fields):
     """Project the eccentric through the gear in both directions."""
     from PIL import Image, ImageDraw, PngImagePlugin
     views = []
-    for shift in (0, -40):
+    for shift in (0, 40):
         parts = list(assembly)
         k = spec["axis"]-1
         name, colour, (x, y, z), turn = parts[k]
@@ -166,7 +166,7 @@ def run(dest, selected, check, draft):
                 way["points"] = [(pivot + tilt @ (pt-pivot)).tolist() for pt in way["points"]]
                 way["level"] = (tilt @ way["level"]).tolist()
             way["points"] = [[a+b for a,b in zip(pt,shift)] for pt in way["points"]]
-            first = n if step["id"]==way["first"] else 0
+            first = n if step["id"] in way["first"].split() else 0
             previous = [(0,plan["routes"][way["previous"]])] if first and way.get("previous") else []
             if first and "plugDistance" in way:
                 # Carry the curve beside the plug out with it. The free length

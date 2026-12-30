@@ -11,7 +11,9 @@ def lesson(robot: ClassroomRobot):
     SPEED = 25
 
     # Channel 1 drives. The red buttons move the left track, the blue ones the right track.
-    # Channel 2 turns the tool on the arm while the robot stands still. Point it away from people and animals.
+    # The screen is on the front. The upper buttons and a plus speed drive forwards.
+    # Channel 2 turns the tool on the arm while the robot stands still. Three motor turns are one shot with the launcher.
+    # Point it away from people and animals.
     # Hold the touch sensor until the tool stops to end the program.
     robot.wheels(LEFT, RIGHT)
     robot.led("off")
