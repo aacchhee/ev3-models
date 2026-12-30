@@ -77,6 +77,36 @@ class Thickness(TestCase):
                         self.assertAlmostEqual(v['a'],a-2,delta=2)
                         self.assertAlmostEqual(v['b'],b-2,delta=2)
 
+    def test_half_millimetre_boundary(self):
+        program = from_python(SOURCE.read_text(), wrapper_module="studio")
+        for pair, verdict in [([29, 30], "Too close"), ([30, 30], "B thicker"),
+                              ([30, 31], "B thicker")]:
+            for flip in [False, True]:
+                bench = Bench()
+                first, second = ([14, 14], pair) if not flip else (pair, [14, 14])
+                bench.echo = [164-h for h in (12, 36, first[0], second[0], first[1], second[1], 12)]
+                result = Machine(program, bench).run(135)
+                self.assertTrue(result["complete"])
+                expected = verdict.replace("B ", "A ") if flip else verdict
+                self.assertIn(expected, [v[0] for v in bench.screen.values()])
+
+    def test_cancel_during_reading(self):
+        class Cancel(Bench):
+            paused = 0
+            def read(self, kind, port=0):
+                if self.count == 45 and kind == "button":
+                    if self.paused == 0:
+                        self.paused = self.now
+                    if .3 < self.now - self.paused < .8:
+                        return 2
+                return super().read(kind, port)
+
+        bench = Cancel()
+        result = Machine(from_python(SOURCE.read_text(), wrapper_module="studio"), bench).run(135)
+        self.assertTrue(result["complete"])
+        self.assertEqual(bench.count, 45)
+        self.assertEqual(bench.screen["0,0"][0], "Stopped")
+
     def test_reject(self):
         for fault in ('held','cancel','lost','floor','flat','tilt','creep','moved'):
             with self.subTest(fault=fault):

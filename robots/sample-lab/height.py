@@ -98,14 +98,18 @@ def lesson(robot: ClassroomRobot):
                         if abs(first - height) > 3:
                             why = "Repeat A"
                             ok = False
-                        a = robot.round((first + height) / 2)
+                        a = (first + height) / 2
                     else:
                         if abs(second - height) > 3:
                             why = "Repeat B"
                             ok = False
-                        b = robot.round((second + height) / 2)
+                        b = (second + height) / 2
                     if ok:
-                        robot.wait(3)
+                        robot.reset_timer()
+                        while ok and robot.timer() < 3:
+                            if robot.button_is("center", "pressed"):
+                                ok = False
+                            robot.wait(0.02)
     robot.clear()
     if not ok:
         robot.write(why)
