@@ -8,19 +8,19 @@
 
 **EN** · One large motor drives both legs. The gears turn two cranks on each side. One foot moves forward as the other moves back. Use the 50 cm cable for B and a 25 cm cable for 4. Some close-ups leave out the cables. The infrared sensor looks ahead for obstacles.
 
-Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Redrawn by Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · We raised the EV3, tail and wings by one hole for the battery.
+Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Redrawn by Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · We raised the EV3, tail and wings by one hole for the battery. We adapted the wiring, feet and eye mounts and reconstructed the hidden neck and tail joints.
 
 **NB** · Én stor motor driver begge beina. Tannhjulene dreier to sveiver på hver side. En fot går fram mens den andre går bakover. Bruk kabelen på 50 cm til B og en kabel på 25 cm til 4. Noen nærbilder viser ikke kablene. Den infrarøde sensoren ser etter hindringer foran hanen.
 
-Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Tegnet på nytt av Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · Vi løftet EV3-en, halen og vingene ett hull for å gi plass til batteriet.
+Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Tegnet på nytt av Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · Vi løftet EV3-en, halen og vingene ett hull for å gi plass til batteriet. Vi tilpasset kablene, føttene og øyefestene og rekonstruerte de skjulte festene i halsen og halen.
 
 **RU** · Один большой мотор приводит в движение обе ноги. Шестерни вращают по два кривошипа с каждой стороны. Одна лапа идёт вперёд, другая назад. Возьмите кабель 50 см для B и кабель 25 см для порта 4. На некоторых крупных планах кабели не показаны. Инфракрасный датчик замечает препятствия перед петухом.
 
-Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Перерисовано Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · Для батареи мы подняли EV3, хвост и крылья на одно отверстие.
+Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Перерисовано Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · Для батареи мы подняли EV3, хвост и крылья на одно отверстие. Мы изменили прокладку кабелей, лапы и крепления глаз и восстановили скрытые соединения шеи и хвоста.
 
 **DE** · Ein großer Motor bewegt beide Beine. Die Zahnräder drehen auf jeder Seite zwei Kurbeln. Ein Fuß geht vor, der andere zurück. Nimm das 50 cm lange Kabel für B und ein 25 cm langes für 4. Auf manchen Nahbildern fehlen die Kabel. Der Infrarotsensor erkennt Hindernisse vor dem Hahn.
 
-Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet von Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · Für den Akku haben wir den EV3, den Schwanz und die Flügel um ein Loch angehoben.
+Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet von Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · Für den Akku haben wir den EV3, den Schwanz und die Flügel um ein Loch angehoben. Wir haben die Kabelführung, die Füße und die Augenhalter angepasst und die verdeckten Verbindungen an Hals und Schwanz rekonstruiert.
 
 ### 1
 
@@ -510,17 +510,19 @@ Schiebe die graue Achse durch das seitliche Loch. Richte sie zwischen den schwar
 
 ### 39
 
-Slide a large gear onto the motor axle. Set the four holes in a cross.
+Slide a large gear onto the motor axle. Keep the two outer cross holes side by side and level.
 
-Skyv et stort tannhjul på motorakselen. Sett de fire hullene i kryss.
+Skyv et stort tannhjul på motorakslingen. De to ytre krysshullene skal stå ved siden av hverandre i samme høyde.
 
-Наденьте большую шестерню на ось мотора. Расположите четыре отверстия крестом.
+Наденьте большую шестерню на ось мотора. Два крайних крестовых отверстия должны быть на одной горизонтали.
 
-Schiebe ein großes Zahnrad auf die Motorachse. Ordne die vier Löcher kreuzförmig an.
+Schiebe ein großes Zahnrad auf die Motorachse. Die beiden äußeren Kreuzlöcher liegen waagerecht nebeneinander.
 
 ![39](../../../../../robots/roost3r/guide/39.webp)
 
 ![39](../../../../../robots/roost3r/guide/39-d.webp)
+
+![39](../../../../../robots/roost3r/guide/39-d2.webp)
 
 ### 40
 
@@ -538,31 +540,35 @@ Verzahne das kleine Zahnrad mit dem großen. Drehe dazu die mittlere Achse.
 
 ### 41
 
-Slide the lower gear onto the tan axle. Line up its four holes with the top gear.
+Slide the lower gear onto the tan axle. Put the two round holes directly below the two outer cross holes of the top gear.
 
-Skyv det nedre tannhjulet på den lysebrune akselen. Still de fire hullene likt med det øvre tannhjulet.
+Skyv det nederste tannhjulet på den beige akslingen. Plasser de to runde hullene rett under de to ytre krysshullene i det øverste tannhjulet.
 
-Наденьте нижнюю шестерню на бежевую ось. Поверните её отверстия так же, как у верхней.
+Наденьте нижнюю шестерню на бежевую ось. Расположите два круглых отверстия прямо под крайними крестовыми отверстиями верхней шестерни.
 
-Schiebe das untere Zahnrad auf die beige Achse. Richte die vier Löcher wie beim oberen Zahnrad aus.
+Schiebe das untere Zahnrad auf die beige Achse. Die beiden runden Löcher liegen direkt unter den äußeren Kreuzlöchern des oberen Zahnrads.
 
 ![41](../../../../../robots/roost3r/guide/41.webp)
 
 ![41](../../../../../robots/roost3r/guide/41-d.webp)
 
+![41](../../../../../robots/roost3r/guide/41-d2.webp)
+
 ### 42
 
-Slide a large gear onto the motor axle. Set the four holes in a cross.
+Slide a large gear onto the motor axle. Keep the two outer cross holes side by side and level.
 
-Skyv et stort tannhjul på motorakselen. Sett de fire hullene i kryss.
+Skyv et stort tannhjul på motorakslingen. De to ytre krysshullene skal stå ved siden av hverandre i samme høyde.
 
-Наденьте большую шестерню на ось мотора. Расположите четыре отверстия крестом.
+Наденьте большую шестерню на ось мотора. Два крайних крестовых отверстия должны быть на одной горизонтали.
 
-Schiebe ein großes Zahnrad auf die Motorachse. Ordne die vier Löcher kreuzförmig an.
+Schiebe ein großes Zahnrad auf die Motorachse. Die beiden äußeren Kreuzlöcher liegen waagerecht nebeneinander.
 
 ![42](../../../../../robots/roost3r/guide/42.webp)
 
 ![42](../../../../../robots/roost3r/guide/42-d.webp)
+
+![42](../../../../../robots/roost3r/guide/42-d2.webp)
 
 ### 43
 
@@ -580,17 +586,19 @@ Verzahne das kleine Zahnrad mit dem großen. Drehe dazu die mittlere Achse.
 
 ### 44
 
-Slide the lower gear onto the tan axle. Line up its four holes with the top gear.
+Slide the lower gear onto the tan axle. Put the two round holes directly below the two outer cross holes of the top gear.
 
-Skyv det nedre tannhjulet på den lysebrune akselen. Still de fire hullene likt med det øvre tannhjulet.
+Skyv det nederste tannhjulet på den beige akslingen. Plasser de to runde hullene rett under de to ytre krysshullene i det øverste tannhjulet.
 
-Наденьте нижнюю шестерню на бежевую ось. Поверните её отверстия так же, как у верхней.
+Наденьте нижнюю шестерню на бежевую ось. Расположите два круглых отверстия прямо под крайними крестовыми отверстиями верхней шестерни.
 
-Schiebe das untere Zahnrad auf die beige Achse. Richte die vier Löcher wie beim oberen Zahnrad aus.
+Schiebe das untere Zahnrad auf die beige Achse. Die beiden runden Löcher liegen direkt unter den äußeren Kreuzlöchern des oberen Zahnrads.
 
 ![44](../../../../../robots/roost3r/guide/44.webp)
 
 ![44](../../../../../robots/roost3r/guide/44-d.webp)
+
+![44](../../../../../robots/roost3r/guide/44-d2.webp)
 
 ### 45
 
@@ -1338,13 +1346,17 @@ Drücke den schwarzen Stift ein.
 
 ### 102
 
-Fit the short arm of the L on the pin. Lay the long arm flat.
+Count from the tip of the long arm of the L. Press hole 2 onto the pin.
+Keep the L flat with the short arm pointing outwards.
 
-Sett den korte armen på L-en på pinnen. Legg den lange armen flatt.
+Tell fra spissen av den lange armen på L-en. Trykk hull 2 ned på pinnen.
+Legg L-en flatt med den korte armen utover.
 
-Наденьте короткое плечо уголка на штифт. Положите длинное плечо горизонтально.
+Считайте от конца длинного плеча уголка. Наденьте второе отверстие на штифт.
+Уложите уголок плашмя коротким плечом наружу.
 
-Setze den kurzen Arm des L auf den Stift. Lege den langen Arm flach hin.
+Zähle vom Ende des langen Arms des Winkels aus. Drücke Loch 2 auf den Stift.
+Lege den Winkel flach hin. Der kurze Arm zeigt nach außen.
 
 ![102](../../../../../robots/roost3r/guide/102.webp)
 
@@ -1362,13 +1374,17 @@ Drücke den schwarzen Stift ein.
 
 ### 104
 
-Fit the short arm of the L on the pin. Lay the long arm flat.
+Count from the tip of the long arm of the L. Press hole 2 onto the pin.
+Keep the L flat with the short arm pointing outwards.
 
-Sett den korte armen på L-en på pinnen. Legg den lange armen flatt.
+Tell fra spissen av den lange armen på L-en. Trykk hull 2 ned på pinnen.
+Legg L-en flatt med den korte armen utover.
 
-Наденьте короткое плечо уголка на штифт. Положите длинное плечо горизонтально.
+Считайте от конца длинного плеча уголка. Наденьте второе отверстие на штифт.
+Уложите уголок плашмя коротким плечом наружу.
 
-Setze den kurzen Arm des L auf den Stift. Lege den langen Arm flach hin.
+Zähle vom Ende des langen Arms des Winkels aus. Drücke Loch 2 auf den Stift.
+Lege den Winkel flach hin. Der kurze Arm zeigt nach außen.
 
 ![104](../../../../../robots/roost3r/guide/104.webp)
 
@@ -1446,12 +1462,16 @@ Drücke die schwarzen Stifte ein.
 
 ### 111
 
-Line up ports 1 to 4 with the sensor. Press the EV3 down on all six pins.
+With the EV3 off, fit the charged pack or insert six AA cells and close the lid.
+Point ports 1 to 4 towards the sensor. Press the EV3 down on all six pins.
 
-Vend port 1 til 4 mot sensoren. Trykk EV3-en ned på alle seks pinnene.
+Slå av EV3 og sett inn det oppladede batteriet eller seks AA-batterier med lokket på.
+Vend portene 1 til 4 mot sensoren. Trykk EV3-en ned på alle seks pinnene.
 
-Поверните порты 1–4 к датчику. Наденьте блок EV3 на все шесть штифтов.
+Выключите EV3. Установите заряженный аккумулятор или вставьте шесть батареек AA и закройте крышку.
+Поверните EV3 портами 1–4 к датчику. Насадите блок на все шесть штифтов.
 
+Schalte den EV3 aus. Setze den geladenen Akku ein oder lege sechs AA-Batterien ein und schließe den Deckel.
 Richte die Anschlüsse 1 bis 4 zum Sensor aus. Drücke den EV3 auf alle sechs Stifte.
 
 ![111](../../../../../robots/roost3r/guide/111.webp)
@@ -1550,13 +1570,17 @@ Schiebe die graue Achse mittig ins mittlere Loch. Drücke die blauen Stifte mit 
 
 ### 118
 
-Press the round hole next to the cross hole onto the bottom pin.
+Point the cross hole down. Press the round hole farthest from it onto the lower blue pin.
+Leave the middle hole free.
 
-Trykk det runde hullet ved krysshullet inn på den nederste pinnen.
+Vend krysshullet ned. Trykk det runde hullet lengst fra krysshullet på den nederste blå pinnen.
+La det midterste hullet være fritt.
 
-Наденьте круглое отверстие рядом с крестовым на нижний штифт.
+Направьте крестовое отверстие вниз. Наденьте самое дальнее от него круглое отверстие на нижний синий штифт.
+Оставьте среднее отверстие свободным.
 
-Drücke das runde Loch neben dem Kreuzloch auf den unteren Stift.
+Das Kreuzloch zeigt nach unten. Drücke das am weitesten davon entfernte runde Loch auf den unteren blauen Stift.
+Lass das mittlere Loch frei.
 
 ![118](../../../../../robots/roost3r/guide/118.webp)
 
@@ -1588,13 +1612,13 @@ Stecke den zweiten roten Block auf Achse und Stift.
 
 ### 121
 
-Push the grey axle through the grey block. Leave two holes on each side.
+Push the grey axle up through the cross hole in the grey block. Leave one hole above this arm and three below.
 
-Skyv den grå akselen gjennom klossen. La hver ende stikke ut to knotter.
+Skyv den grå akslingen opp gjennom krysshullet i den grå klossen. La ett hull stikke opp over denne armen og tre ned under den.
 
-Вставьте серую ось в серый блок. Оставьте по два отверстия с обеих сторон.
+Проденьте серую ось снизу через крестовое отверстие серого блока. Оставьте над этим плечом одно деление, а под ним три.
 
-Schiebe die graue Achse durch den grauen Block. Lass beidseits zwei Löcher frei.
+Schiebe die graue Achse von unten durch das Kreuzloch des grauen Verbinders. Lass über diesem Arm eine Lochbreite und darunter drei herausragen.
 
 ![121](../../../../../robots/roost3r/guide/121.webp)
 
@@ -1988,25 +2012,35 @@ Führe das Kabel um die Verkleidung. Drücke die Seite auf Hals und Winkel.
 
 ### 153
 
-Hold a red bush on each side of the middle beam between the neck beams. Line up all the holes.
+Find the second hole from the bottom on both 9L neck beams. It lines up with the lower cross hole of the middle beam.
+Get two red bushes ready, one for each gap.
 
-Hold en rød bøssing på hver side av midtbjelken mellom halsbjelkene. Rett inn alle hullene.
+Finn det andre hullet nedenfra på begge 9L-bjelkene i halsen. Det er på linje med det nederste krysshullet i midtbjelken.
+Legg to røde hylser klare, én til hvert mellomrom.
 
-Поместите по красной втулке с двух сторон средней балки между балками шеи. Совместите отверстия.
+Найдите второе отверстие снизу на обеих балках шеи 9L. Оно на одной оси с нижним крестовым отверстием средней балки.
+Подготовьте две красные втулки, по одной для каждого промежутка.
 
-Halte je eine rote Buchse zwischen den Mittelbalken und die Halsbalken. Richte alle Löcher aus.
+Suche bei beiden 9L-Halsbalken das zweite Loch von unten. Es liegt auf Höhe des unteren Kreuzlochs im mittleren Balken.
+Lege zwei rote Buchsen bereit, eine für jede Lücke.
 
 ![153](../../../../../robots/roost3r/guide/153.webp)
 
+![153](../../../../../robots/roost3r/guide/153-d.webp)
+
 ### 154
 
-Slide the axle through both bushes up to its stop. Turn it to match the cross holes.
+Slide the axle in from the side shown. Pause as the tip enters each gap.
+Slip a red bush onto the tip in each gap. Turn the axle to match the cross holes, then push to the stop.
 
-Skyv akselen gjennom begge bøssingene helt til stoppen. Drei den så den passer i krysshullene.
+Skyv akslingen inn fra siden som vist. Stopp når spissen når hvert mellomrom.
+Sett en rød hylse på spissen i hvert mellomrom. Drei akslingen så den passer i krysshullene, og skyv den helt inn.
 
-Вставьте ось через обе втулки до упора. Поверните её по форме крестовых отверстий.
+Вставьте ось с указанной стороны. Останавливайтесь у каждого промежутка.
+В каждом промежутке наденьте на кончик оси красную втулку. Совместите ось с крестовыми отверстиями и вставьте до упора.
 
-Schiebe die Achse durch beide Buchsen bis zum Anschlag. Drehe sie passend zu den Kreuzlöchern.
+Schiebe die Achse von der gezeigten Seite ein. Halte vor jeder Lücke an.
+Stecke in jeder Lücke eine rote Buchse auf die Spitze. Drehe die Achse passend zu den Kreuzlöchern und schiebe sie bis zum Anschlag ein.
 
 ![154](../../../../../robots/roost3r/guide/154.webp)
 
@@ -2930,13 +2964,13 @@ Drücke die schwarzen Stifte ein.
 
 ### 227
 
-Push the grey block onto the two posts of the short panel.
+Push the two posts of the grey block up into the two outer holes of the short panel.
 
-Trykk den grå klossen på de to festene på det korte panelet.
+Trykk de to tappene på den grå klossen opp i de to ytterste hullene på det korte panelet.
 
-Прижмите серый блок к двум креплениям короткой панели.
+Вставьте два выступа серого блока снизу в крайние отверстия короткой панели.
 
-Drücke den grauen Block an die zwei Halter der kurzen Verkleidung.
+Drücke die beiden Zapfen des grauen Verbinders von unten in die beiden äußeren Löcher der kurzen Verkleidung.
 
 ![227](../../../../../robots/roost3r/guide/227.webp)
 
@@ -3068,13 +3102,13 @@ Drücke die schwarzen Stifte ein.
 
 ### 238
 
-Push the grey block onto the two posts of the short panel.
+Push the two posts of the grey block up into the two outer holes of the short panel.
 
-Trykk den grå klossen på de to festene på det korte panelet.
+Trykk de to tappene på den grå klossen opp i de to ytterste hullene på det korte panelet.
 
-Прижмите серый блок к двум креплениям короткой панели.
+Вставьте два выступа серого блока снизу в крайние отверстия короткой панели.
 
-Drücke den grauen Block an die zwei Halter der kurzen Verkleidung.
+Drücke die beiden Zapfen des grauen Verbinders von unten in die beiden äußeren Löcher der kurzen Verkleidung.
 
 ![238](../../../../../robots/roost3r/guide/238.webp)
 

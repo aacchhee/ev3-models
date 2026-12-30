@@ -4,10 +4,10 @@
  "source": "https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf",
  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
  "credit": [
-  "Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Redrawn by Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · We raised the EV3, tail and wings by one hole for the battery.",
-  "Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Tegnet på nytt av Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · Vi løftet EV3-en, halen og vingene ett hull for å gi plass til batteriet.",
-  "Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Перерисовано Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · Для батареи мы подняли EV3, хвост и крылья на одно отверстие.",
-  "Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet von Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · Für den Akku haben wir den EV3, den Schwanz und die Flügel um ein Loch angehoben."
+  "Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Redrawn by Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · We raised the EV3, tail and wings by one hole for the battery. We adapted the wiring, feet and eye mounts and reconstructed the hidden neck and tail joints.",
+  "Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Tegnet på nytt av Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · Vi løftet EV3-en, halen og vingene ett hull for å gi plass til batteriet. Vi tilpasset kablene, føttene og øyefestene og rekonstruerte de skjulte festene i halsen og halen.",
+  "Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Перерисовано Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · Для батареи мы подняли EV3, хвост и крылья на одно отверстие. Мы изменили прокладку кабелей, лапы и крепления глаз и восстановили скрытые соединения шеи и хвоста.",
+  "Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet von Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · Für den Akku haben wir den EV3, den Schwanz und die Flügel um ein Loch angehoben. Wir haben die Kabelführung, die Füße und die Augenhalter angepasst und die verdeckten Verbindungen an Hals und Schwanz rekonstruiert."
  ],
  "extra": [
   [
@@ -415,14 +415,14 @@
   },
   {
    "text": [
-    "Slide a large gear onto the motor axle. Set the four holes in a cross.",
-    "Skyv et stort tannhjul på motorakselen. Sett de fire hullene i kryss.",
-    "Наденьте большую шестерню на ось мотора. Расположите четыре отверстия крестом.",
-    "Schiebe ein großes Zahnrad auf die Motorachse. Ordne die vier Löcher kreuzförmig an."
+    "Slide a large gear onto the motor axle. Keep the two outer cross holes side by side and level.",
+    "Skyv et stort tannhjul på motorakslingen. De to ytre krysshullene skal stå ved siden av hverandre i samme høyde.",
+    "Наденьте большую шестерню на ось мотора. Два крайних крестовых отверстия должны быть на одной горизонтали.",
+    "Schiebe ein großes Zahnrad auf die Motorachse. Die beiden äußeren Kreuzlöcher liegen waagerecht nebeneinander."
    ],
    "parts": "32498-0:1",
    "page": 36,
-   "detail": 1
+   "detail": 2
   },
   {
    "text": [
@@ -437,25 +437,25 @@
   },
   {
    "text": [
-    "Slide the lower gear onto the tan axle. Line up its four holes with the top gear.",
-    "Skyv det nedre tannhjulet på den lysebrune akselen. Still de fire hullene likt med det øvre tannhjulet.",
-    "Наденьте нижнюю шестерню на бежевую ось. Поверните её отверстия так же, как у верхней.",
-    "Schiebe das untere Zahnrad auf die beige Achse. Richte die vier Löcher wie beim oberen Zahnrad aus."
+    "Slide the lower gear onto the tan axle. Put the two round holes directly below the two outer cross holes of the top gear.",
+    "Skyv det nederste tannhjulet på den beige akslingen. Plasser de to runde hullene rett under de to ytre krysshullene i det øverste tannhjulet.",
+    "Наденьте нижнюю шестерню на бежевую ось. Расположите два круглых отверстия прямо под крайними крестовыми отверстиями верхней шестерни.",
+    "Schiebe das untere Zahnrad auf die beige Achse. Die beiden runden Löcher liegen direkt unter den äußeren Kreuzlöchern des oberen Zahnrads."
    ],
    "parts": "32498-0:1",
    "page": 36,
-   "detail": 1
+   "detail": 2
   },
   {
    "text": [
-    "Slide a large gear onto the motor axle. Set the four holes in a cross.",
-    "Skyv et stort tannhjul på motorakselen. Sett de fire hullene i kryss.",
-    "Наденьте большую шестерню на ось мотора. Расположите четыре отверстия крестом.",
-    "Schiebe ein großes Zahnrad auf die Motorachse. Ordne die vier Löcher kreuzförmig an."
+    "Slide a large gear onto the motor axle. Keep the two outer cross holes side by side and level.",
+    "Skyv et stort tannhjul på motorakslingen. De to ytre krysshullene skal stå ved siden av hverandre i samme høyde.",
+    "Наденьте большую шестерню на ось мотора. Два крайних крестовых отверстия должны быть на одной горизонтали.",
+    "Schiebe ein großes Zahnrad auf die Motorachse. Die beiden äußeren Kreuzlöcher liegen waagerecht nebeneinander."
    ],
    "parts": "32498-0:1",
    "page": 38,
-   "detail": 1
+   "detail": 2
   },
   {
    "text": [
@@ -470,14 +470,14 @@
   },
   {
    "text": [
-    "Slide the lower gear onto the tan axle. Line up its four holes with the top gear.",
-    "Skyv det nedre tannhjulet på den lysebrune akselen. Still de fire hullene likt med det øvre tannhjulet.",
-    "Наденьте нижнюю шестерню на бежевую ось. Поверните её отверстия так же, как у верхней.",
-    "Schiebe das untere Zahnrad auf die beige Achse. Richte die vier Löcher wie beim oberen Zahnrad aus."
+    "Slide the lower gear onto the tan axle. Put the two round holes directly below the two outer cross holes of the top gear.",
+    "Skyv det nederste tannhjulet på den beige akslingen. Plasser de to runde hullene rett under de to ytre krysshullene i det øverste tannhjulet.",
+    "Наденьте нижнюю шестерню на бежевую ось. Расположите два круглых отверстия прямо под крайними крестовыми отверстиями верхней шестерни.",
+    "Schiebe das untere Zahnrad auf die beige Achse. Die beiden runden Löcher liegen direkt unter den äußeren Kreuzlöchern des oberen Zahnrads."
    ],
    "parts": "32498-0:1",
    "page": 38,
-   "detail": 1
+   "detail": 2
   },
   {
    "text": [
@@ -1077,10 +1077,10 @@
   },
   {
    "text": [
-    "Fit the short arm of the L on the pin. Lay the long arm flat.",
-    "Sett den korte armen på L-en på pinnen. Legg den lange armen flatt.",
-    "Наденьте короткое плечо уголка на штифт. Положите длинное плечо горизонтально.",
-    "Setze den kurzen Arm des L auf den Stift. Lege den langen Arm flach hin."
+    "Count from the tip of the long arm of the L. Press hole 2 onto the pin.\nKeep the L flat with the short arm pointing outwards.",
+    "Tell fra spissen av den lange armen på L-en. Trykk hull 2 ned på pinnen.\nLegg L-en flatt med den korte armen utover.",
+    "Считайте от конца длинного плеча уголка. Наденьте второе отверстие на штифт.\nУложите уголок плашмя коротким плечом наружу.",
+    "Zähle vom Ende des langen Arms des Winkels aus. Drücke Loch 2 auf den Stift.\nLege den Winkel flach hin. Der kurze Arm zeigt nach außen."
    ],
    "parts": "32526-0:1",
    "page": 90
@@ -1097,10 +1097,10 @@
   },
   {
    "text": [
-    "Fit the short arm of the L on the pin. Lay the long arm flat.",
-    "Sett den korte armen på L-en på pinnen. Legg den lange armen flatt.",
-    "Наденьте короткое плечо уголка на штифт. Положите длинное плечо горизонтально.",
-    "Setze den kurzen Arm des L auf den Stift. Lege den langen Arm flach hin."
+    "Count from the tip of the long arm of the L. Press hole 2 onto the pin.\nKeep the L flat with the short arm pointing outwards.",
+    "Tell fra spissen av den lange armen på L-en. Trykk hull 2 ned på pinnen.\nLegg L-en flatt med den korte armen utover.",
+    "Считайте от конца длинного плеча уголка. Наденьте второе отверстие на штифт.\nУложите уголок плашмя коротким плечом наружу.",
+    "Zähle vom Ende des langen Arms des Winkels aus. Drücke Loch 2 auf den Stift.\nLege den Winkel flach hin. Der kurze Arm zeigt nach außen."
    ],
    "parts": "32526-0:1",
    "page": 90
@@ -1167,10 +1167,10 @@
   },
   {
    "text": [
-    "Line up ports 1 to 4 with the sensor. Press the EV3 down on all six pins.",
-    "Vend port 1 til 4 mot sensoren. Trykk EV3-en ned på alle seks pinnene.",
-    "Поверните порты 1–4 к датчику. Наденьте блок EV3 на все шесть штифтов.",
-    "Richte die Anschlüsse 1 bis 4 zum Sensor aus. Drücke den EV3 auf alle sechs Stifte."
+    "With the EV3 off, fit the charged pack or insert six AA cells and close the lid.\nPoint ports 1 to 4 towards the sensor. Press the EV3 down on all six pins.",
+    "Slå av EV3 og sett inn det oppladede batteriet eller seks AA-batterier med lokket på.\nVend portene 1 til 4 mot sensoren. Trykk EV3-en ned på alle seks pinnene.",
+    "Выключите EV3. Установите заряженный аккумулятор или вставьте шесть батареек AA и закройте крышку.\nПоверните EV3 портами 1–4 к датчику. Насадите блок на все шесть штифтов.",
+    "Schalte den EV3 aus. Setze den geladenen Akku ein oder lege sechs AA-Batterien ein und schließe den Deckel.\nRichte die Anschlüsse 1 bis 4 zum Sensor aus. Drücke den EV3 auf alle sechs Stifte."
    ],
    "parts": "95646-15:1",
    "page": 92
@@ -1243,10 +1243,10 @@
   },
   {
    "text": [
-    "Press the round hole next to the cross hole onto the bottom pin.",
-    "Trykk det runde hullet ved krysshullet inn på den nederste pinnen.",
-    "Наденьте круглое отверстие рядом с крестовым на нижний штифт.",
-    "Drücke das runde Loch neben dem Kreuzloch auf den unteren Stift."
+    "Point the cross hole down. Press the round hole farthest from it onto the lower blue pin.\nLeave the middle hole free.",
+    "Vend krysshullet ned. Trykk det runde hullet lengst fra krysshullet på den nederste blå pinnen.\nLa det midterste hullet være fritt.",
+    "Направьте крестовое отверстие вниз. Наденьте самое дальнее от него круглое отверстие на нижний синий штифт.\nОставьте среднее отверстие свободным.",
+    "Das Kreuzloch zeigt nach unten. Drücke das am weitesten davon entfernte runde Loch auf den unteren blauen Stift.\nLass das mittlere Loch frei."
    ],
    "parts": "42003-4:1",
    "page": 103
@@ -1274,10 +1274,10 @@
   },
   {
    "text": [
-    "Push the grey axle through the grey block. Leave two holes on each side.",
-    "Skyv den grå akselen gjennom klossen. La hver ende stikke ut to knotter.",
-    "Вставьте серую ось в серый блок. Оставьте по два отверстия с обеих сторон.",
-    "Schiebe die graue Achse durch den grauen Block. Lass beidseits zwei Löcher frei."
+    "Push the grey axle up through the cross hole in the grey block. Leave one hole above this arm and three below.",
+    "Skyv den grå akslingen opp gjennom krysshullet i den grå klossen. La ett hull stikke opp over denne armen og tre ned under den.",
+    "Проденьте серую ось снизу через крестовое отверстие серого блока. Оставьте над этим плечом одно деление, а под ним три.",
+    "Schiebe die graue Achse von unten durch das Kreuzloch des grauen Verbinders. Lass über diesem Arm eine Lochbreite und darunter drei herausragen."
    ],
    "parts": "32073-71:1",
    "page": 104,
@@ -1602,20 +1602,21 @@
   },
   {
    "text": [
-    "Hold a red bush on each side of the middle beam between the neck beams. Line up all the holes.",
-    "Hold en rød bøssing på hver side av midtbjelken mellom halsbjelkene. Rett inn alle hullene.",
-    "Поместите по красной втулке с двух сторон средней балки между балками шеи. Совместите отверстия.",
-    "Halte je eine rote Buchse zwischen den Mittelbalken und die Halsbalken. Richte alle Löcher aus."
+    "Find the second hole from the bottom on both 9L neck beams. It lines up with the lower cross hole of the middle beam.\nGet two red bushes ready, one for each gap.",
+    "Finn det andre hullet nedenfra på begge 9L-bjelkene i halsen. Det er på linje med det nederste krysshullet i midtbjelken.\nLegg to røde hylser klare, én til hvert mellomrom.",
+    "Найдите второе отверстие снизу на обеих балках шеи 9L. Оно на одной оси с нижним крестовым отверстием средней балки.\nПодготовьте две красные втулки, по одной для каждого промежутка.",
+    "Suche bei beiden 9L-Halsbalken das zweite Loch von unten. Es liegt auf Höhe des unteren Kreuzlochs im mittleren Balken.\nLege zwei rote Buchsen bereit, eine für jede Lücke."
    ],
    "parts": "3713-4:2",
-   "page": 129
+   "page": 129,
+   "detail": 1
   },
   {
    "text": [
-    "Slide the axle through both bushes up to its stop. Turn it to match the cross holes.",
-    "Skyv akselen gjennom begge bøssingene helt til stoppen. Drei den så den passer i krysshullene.",
-    "Вставьте ось через обе втулки до упора. Поверните её по форме крестовых отверстий.",
-    "Schiebe die Achse durch beide Buchsen bis zum Anschlag. Drehe sie passend zu den Kreuzlöchern."
+    "Slide the axle in from the side shown. Pause as the tip enters each gap.\nSlip a red bush onto the tip in each gap. Turn the axle to match the cross holes, then push to the stop.",
+    "Skyv akslingen inn fra siden som vist. Stopp når spissen når hvert mellomrom.\nSett en rød hylse på spissen i hvert mellomrom. Drei akslingen så den passer i krysshullene, og skyv den helt inn.",
+    "Вставьте ось с указанной стороны. Останавливайтесь у каждого промежутка.\nВ каждом промежутке наденьте на кончик оси красную втулку. Совместите ось с крестовыми отверстиями и вставьте до упора.",
+    "Schiebe die Achse von der gezeigten Seite ein. Halte vor jeder Lücke an.\nStecke in jeder Lücke eine rote Buchse auf die Spitze. Drehe die Achse passend zu den Kreuzlöchern und schiebe sie bis zum Anschlag ein."
    ],
    "parts": "55013-72:1",
    "page": 131,
@@ -2369,10 +2370,10 @@
   },
   {
    "text": [
-    "Push the grey block onto the two posts of the short panel.",
-    "Trykk den grå klossen på de to festene på det korte panelet.",
-    "Прижмите серый блок к двум креплениям короткой панели.",
-    "Drücke den grauen Block an die zwei Halter der kurzen Verkleidung."
+    "Push the two posts of the grey block up into the two outer holes of the short panel.",
+    "Trykk de to tappene på den grå klossen opp i de to ytterste hullene på det korte panelet.",
+    "Вставьте два выступа серого блока снизу в крайние отверстия короткой панели.",
+    "Drücke die beiden Zapfen des grauen Verbinders von unten in die beiden äußeren Löcher der kurzen Verkleidung."
    ],
    "parts": "48989-71:1",
    "page": 176
@@ -2482,10 +2483,10 @@
   },
   {
    "text": [
-    "Push the grey block onto the two posts of the short panel.",
-    "Trykk den grå klossen på de to festene på det korte panelet.",
-    "Прижмите серый блок к двум креплениям короткой панели.",
-    "Drücke den grauen Block an die zwei Halter der kurzen Verkleidung."
+    "Push the two posts of the grey block up into the two outer holes of the short panel.",
+    "Trykk de to tappene på den grå klossen opp i de to ytterste hullene på det korte panelet.",
+    "Вставьте два выступа серого блока снизу в крайние отверстия короткой панели.",
+    "Drücke die beiden Zapfen des grauen Verbinders von unten in die beiden äußeren Löcher der kurzen Verkleidung."
    ],
    "parts": "48989-71:1",
    "page": 181

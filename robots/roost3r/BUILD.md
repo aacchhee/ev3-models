@@ -14,7 +14,7 @@ One large motor drives both legs. The gears turn two cranks on each side. One fo
 
 Best with the rechargeable battery. You charge it in the finished robot, through the socket below ports 1 to 4. 6 AA batteries also fit, but some parts must come off to change them.
 
-Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Redrawn by Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · We raised the EV3, tail and wings by one hole for the battery.
+Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Redrawn by Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · We raised the EV3, tail and wings by one hole for the battery. We adapted the wiring, feet and eye mounts and reconstructed the hidden neck and tail joints.
 
 **NB**
 
@@ -22,7 +22,7 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Redrawn by Brick 
 
 Det oppladbare batteriet passer best. Du lader det i den ferdige roboten, i kontakten under port 1 til 4. 6 AA-batterier passer også, men noen deler må av når du bytter dem.
 
-Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Tegnet på nytt av Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · Vi løftet EV3-en, halen og vingene ett hull for å gi plass til batteriet.
+Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Tegnet på nytt av Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · Vi løftet EV3-en, halen og vingene ett hull for å gi plass til batteriet. Vi tilpasset kablene, føttene og øyefestene og rekonstruerte de skjulte festene i halsen og halen.
 
 **RU**
 
@@ -30,7 +30,7 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Tegnet på nytt a
 
 Лучше всего подходит аккумулятор. Его можно заряжать прямо в роботе через гнездо под портами 1–4. 6 батареек AA тоже подходят, но для их замены придётся снять несколько деталей.
 
-Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Перерисовано Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · Для батареи мы подняли EV3, хвост и крылья на одно отверстие.
+Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Перерисовано Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · Для батареи мы подняли EV3, хвост и крылья на одно отверстие. Мы изменили прокладку кабелей, лапы и крепления глаз и восстановили скрытые соединения шеи и хвоста.
 
 **DE**
 
@@ -38,7 +38,7 @@ Ein großer Motor bewegt beide Beine. Die Zahnräder drehen auf jeder Seite zwei
 
 Am besten passt der Akku. Du lädst ihn im fertigen Roboter, die Buchse liegt unter den Anschlüssen 1 bis 4. 6 AA-Batterien passen auch, aber zum Wechseln müssen einige Teile ab.
 
-Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet von Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · Für den Akku haben wir den EV3, den Schwanz und die Flügel um ein Loch angehoben.
+Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet von Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · Für den Akku haben wir den EV3, den Schwanz und die Flügel um ein Loch angehoben. Wir haben die Kabelführung, die Füße und die Augenhalter angepasst und die verdeckten Verbindungen an Hals und Schwanz rekonstruiert.
 
 ## 1 · Build · Bygg · Сборка · Bauen
 
@@ -900,21 +900,23 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 ![39](guide/39-d.webp)
 
+![39](guide/39-d2.webp)
+
 **EN**
 
-1. Slide a large gear onto the motor axle. Set the four holes in a cross.
+1. Slide a large gear onto the motor axle. Keep the two outer cross holes side by side and level.
 
 **NB**
 
-1. Skyv et stort tannhjul på motorakselen. Sett de fire hullene i kryss.
+1. Skyv et stort tannhjul på motorakslingen. De to ytre krysshullene skal stå ved siden av hverandre i samme høyde.
 
 **RU**
 
-1. Наденьте большую шестерню на ось мотора. Расположите четыре отверстия крестом.
+1. Наденьте большую шестерню на ось мотора. Два крайних крестовых отверстия должны быть на одной горизонтали.
 
 **DE**
 
-1. Schiebe ein großes Zahnrad auf die Motorachse. Ordne die vier Löcher kreuzförmig an.
+1. Schiebe ein großes Zahnrad auf die Motorachse. Die beiden äußeren Kreuzlöcher liegen waagerecht nebeneinander.
 
 ### 40
 
@@ -948,21 +950,23 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 ![41](guide/41-d.webp)
 
+![41](guide/41-d2.webp)
+
 **EN**
 
-1. Slide the lower gear onto the tan axle. Line up its four holes with the top gear.
+1. Slide the lower gear onto the tan axle. Put the two round holes directly below the two outer cross holes of the top gear.
 
 **NB**
 
-1. Skyv det nedre tannhjulet på den lysebrune akselen. Still de fire hullene likt med det øvre tannhjulet.
+1. Skyv det nederste tannhjulet på den beige akslingen. Plasser de to runde hullene rett under de to ytre krysshullene i det øverste tannhjulet.
 
 **RU**
 
-1. Наденьте нижнюю шестерню на бежевую ось. Поверните её отверстия так же, как у верхней.
+1. Наденьте нижнюю шестерню на бежевую ось. Расположите два круглых отверстия прямо под крайними крестовыми отверстиями верхней шестерни.
 
 **DE**
 
-1. Schiebe das untere Zahnrad auf die beige Achse. Richte die vier Löcher wie beim oberen Zahnrad aus.
+1. Schiebe das untere Zahnrad auf die beige Achse. Die beiden runden Löcher liegen direkt unter den äußeren Kreuzlöchern des oberen Zahnrads.
 
 ### 42
 
@@ -972,21 +976,23 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 ![42](guide/42-d.webp)
 
+![42](guide/42-d2.webp)
+
 **EN**
 
-1. Slide a large gear onto the motor axle. Set the four holes in a cross.
+1. Slide a large gear onto the motor axle. Keep the two outer cross holes side by side and level.
 
 **NB**
 
-1. Skyv et stort tannhjul på motorakselen. Sett de fire hullene i kryss.
+1. Skyv et stort tannhjul på motorakslingen. De to ytre krysshullene skal stå ved siden av hverandre i samme høyde.
 
 **RU**
 
-1. Наденьте большую шестерню на ось мотора. Расположите четыре отверстия крестом.
+1. Наденьте большую шестерню на ось мотора. Два крайних крестовых отверстия должны быть на одной горизонтали.
 
 **DE**
 
-1. Schiebe ein großes Zahnrad auf die Motorachse. Ordne die vier Löcher kreuzförmig an.
+1. Schiebe ein großes Zahnrad auf die Motorachse. Die beiden äußeren Kreuzlöcher liegen waagerecht nebeneinander.
 
 ### 43
 
@@ -1020,21 +1026,23 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 ![44](guide/44-d.webp)
 
+![44](guide/44-d2.webp)
+
 **EN**
 
-1. Slide the lower gear onto the tan axle. Line up its four holes with the top gear.
+1. Slide the lower gear onto the tan axle. Put the two round holes directly below the two outer cross holes of the top gear.
 
 **NB**
 
-1. Skyv det nedre tannhjulet på den lysebrune akselen. Still de fire hullene likt med det øvre tannhjulet.
+1. Skyv det nederste tannhjulet på den beige akslingen. Plasser de to runde hullene rett under de to ytre krysshullene i det øverste tannhjulet.
 
 **RU**
 
-1. Наденьте нижнюю шестерню на бежевую ось. Поверните её отверстия так же, как у верхней.
+1. Наденьте нижнюю шестерню на бежевую ось. Расположите два круглых отверстия прямо под крайними крестовыми отверстиями верхней шестерни.
 
 **DE**
 
-1. Schiebe das untere Zahnrad auf die beige Achse. Richte die vier Löcher wie beim oberen Zahnrad aus.
+1. Schiebe das untere Zahnrad auf die beige Achse. Die beiden runden Löcher liegen direkt unter den äußeren Kreuzlöchern des oberen Zahnrads.
 
 ### 45
 
@@ -2330,19 +2338,23 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **EN**
 
-1. Fit the short arm of the L on the pin. Lay the long arm flat.
+1. Count from the tip of the long arm of the L. Press hole 2 onto the pin.
+2. Keep the L flat with the short arm pointing outwards.
 
 **NB**
 
-1. Sett den korte armen på L-en på pinnen. Legg den lange armen flatt.
+1. Tell fra spissen av den lange armen på L-en. Trykk hull 2 ned på pinnen.
+2. Legg L-en flatt med den korte armen utover.
 
 **RU**
 
-1. Наденьте короткое плечо уголка на штифт. Положите длинное плечо горизонтально.
+1. Считайте от конца длинного плеча уголка. Наденьте второе отверстие на штифт.
+2. Уложите уголок плашмя коротким плечом наружу.
 
 **DE**
 
-1. Setze den kurzen Arm des L auf den Stift. Lege den langen Arm flach hin.
+1. Zähle vom Ende des langen Arms des Winkels aus. Drücke Loch 2 auf den Stift.
+2. Lege den Winkel flach hin. Der kurze Arm zeigt nach außen.
 
 ### 103
 
@@ -2374,19 +2386,23 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **EN**
 
-1. Fit the short arm of the L on the pin. Lay the long arm flat.
+1. Count from the tip of the long arm of the L. Press hole 2 onto the pin.
+2. Keep the L flat with the short arm pointing outwards.
 
 **NB**
 
-1. Sett den korte armen på L-en på pinnen. Legg den lange armen flatt.
+1. Tell fra spissen av den lange armen på L-en. Trykk hull 2 ned på pinnen.
+2. Legg L-en flatt med den korte armen utover.
 
 **RU**
 
-1. Наденьте короткое плечо уголка на штифт. Положите длинное плечо горизонтально.
+1. Считайте от конца длинного плеча уголка. Наденьте второе отверстие на штифт.
+2. Уложите уголок плашмя коротким плечом наружу.
 
 **DE**
 
-1. Setze den kurzen Arm des L auf den Stift. Lege den langen Arm flach hin.
+1. Zähle vom Ende des langen Arms des Winkels aus. Drücke Loch 2 auf den Stift.
+2. Lege den Winkel flach hin. Der kurze Arm zeigt nach außen.
 
 ### 105
 
@@ -2528,19 +2544,23 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **EN**
 
-1. Line up ports 1 to 4 with the sensor. Press the EV3 down on all six pins.
+1. With the EV3 off, fit the charged pack or insert six AA cells and close the lid.
+2. Point ports 1 to 4 towards the sensor. Press the EV3 down on all six pins.
 
 **NB**
 
-1. Vend port 1 til 4 mot sensoren. Trykk EV3-en ned på alle seks pinnene.
+1. Slå av EV3 og sett inn det oppladede batteriet eller seks AA-batterier med lokket på.
+2. Vend portene 1 til 4 mot sensoren. Trykk EV3-en ned på alle seks pinnene.
 
 **RU**
 
-1. Поверните порты 1–4 к датчику. Наденьте блок EV3 на все шесть штифтов.
+1. Выключите EV3. Установите заряженный аккумулятор или вставьте шесть батареек AA и закройте крышку.
+2. Поверните EV3 портами 1–4 к датчику. Насадите блок на все шесть штифтов.
 
 **DE**
 
-1. Richte die Anschlüsse 1 bis 4 zum Sensor aus. Drücke den EV3 auf alle sechs Stifte.
+1. Schalte den EV3 aus. Setze den geladenen Akku ein oder lege sechs AA-Batterien ein und schließe den Deckel.
+2. Richte die Anschlüsse 1 bis 4 zum Sensor aus. Drücke den EV3 auf alle sechs Stifte.
 
 ### 112
 
@@ -2702,19 +2722,23 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **EN**
 
-1. Press the round hole next to the cross hole onto the bottom pin.
+1. Point the cross hole down. Press the round hole farthest from it onto the lower blue pin.
+2. Leave the middle hole free.
 
 **NB**
 
-1. Trykk det runde hullet ved krysshullet inn på den nederste pinnen.
+1. Vend krysshullet ned. Trykk det runde hullet lengst fra krysshullet på den nederste blå pinnen.
+2. La det midterste hullet være fritt.
 
 **RU**
 
-1. Наденьте круглое отверстие рядом с крестовым на нижний штифт.
+1. Направьте крестовое отверстие вниз. Наденьте самое дальнее от него круглое отверстие на нижний синий штифт.
+2. Оставьте среднее отверстие свободным.
 
 **DE**
 
-1. Drücke das runde Loch neben dem Kreuzloch auf den unteren Stift.
+1. Das Kreuzloch zeigt nach unten. Drücke das am weitesten davon entfernte runde Loch auf den unteren blauen Stift.
+2. Lass das mittlere Loch frei.
 
 ### 119
 
@@ -2770,19 +2794,19 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **EN**
 
-1. Push the grey axle through the grey block. Leave two holes on each side.
+1. Push the grey axle up through the cross hole in the grey block. Leave one hole above this arm and three below.
 
 **NB**
 
-1. Skyv den grå akselen gjennom klossen. La hver ende stikke ut to knotter.
+1. Skyv den grå akslingen opp gjennom krysshullet i den grå klossen. La ett hull stikke opp over denne armen og tre ned under den.
 
 **RU**
 
-1. Вставьте серую ось в серый блок. Оставьте по два отверстия с обеих сторон.
+1. Проденьте серую ось снизу через крестовое отверстие серого блока. Оставьте над этим плечом одно деление, а под ним три.
 
 **DE**
 
-1. Schiebe die graue Achse durch den grauen Block. Lass beidseits zwei Löcher frei.
+1. Schiebe die graue Achse von unten durch das Kreuzloch des grauen Verbinders. Lass über diesem Arm eine Lochbreite und darunter drei herausragen.
 
 ### 122
 
@@ -3468,21 +3492,27 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 ![153](guide/153.webp)
 
+![153](guide/153-d.webp)
+
 **EN**
 
-1. Hold a red bush on each side of the middle beam between the neck beams. Line up all the holes.
+1. Find the second hole from the bottom on both 9L neck beams. It lines up with the lower cross hole of the middle beam.
+2. Get two red bushes ready, one for each gap.
 
 **NB**
 
-1. Hold en rød bøssing på hver side av midtbjelken mellom halsbjelkene. Rett inn alle hullene.
+1. Finn det andre hullet nedenfra på begge 9L-bjelkene i halsen. Det er på linje med det nederste krysshullet i midtbjelken.
+2. Legg to røde hylser klare, én til hvert mellomrom.
 
 **RU**
 
-1. Поместите по красной втулке с двух сторон средней балки между балками шеи. Совместите отверстия.
+1. Найдите второе отверстие снизу на обеих балках шеи 9L. Оно на одной оси с нижним крестовым отверстием средней балки.
+2. Подготовьте две красные втулки, по одной для каждого промежутка.
 
 **DE**
 
-1. Halte je eine rote Buchse zwischen den Mittelbalken und die Halsbalken. Richte alle Löcher aus.
+1. Suche bei beiden 9L-Halsbalken das zweite Loch von unten. Es liegt auf Höhe des unteren Kreuzlochs im mittleren Balken.
+2. Lege zwei rote Buchsen bereit, eine für jede Lücke.
 
 ### 154
 
@@ -3494,19 +3524,23 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **EN**
 
-1. Slide the axle through both bushes up to its stop. Turn it to match the cross holes.
+1. Slide the axle in from the side shown. Pause as the tip enters each gap.
+2. Slip a red bush onto the tip in each gap. Turn the axle to match the cross holes, then push to the stop.
 
 **NB**
 
-1. Skyv akselen gjennom begge bøssingene helt til stoppen. Drei den så den passer i krysshullene.
+1. Skyv akslingen inn fra siden som vist. Stopp når spissen når hvert mellomrom.
+2. Sett en rød hylse på spissen i hvert mellomrom. Drei akslingen så den passer i krysshullene, og skyv den helt inn.
 
 **RU**
 
-1. Вставьте ось через обе втулки до упора. Поверните её по форме крестовых отверстий.
+1. Вставьте ось с указанной стороны. Останавливайтесь у каждого промежутка.
+2. В каждом промежутке наденьте на кончик оси красную втулку. Совместите ось с крестовыми отверстиями и вставьте до упора.
 
 **DE**
 
-1. Schiebe die Achse durch beide Buchsen bis zum Anschlag. Drehe sie passend zu den Kreuzlöchern.
+1. Schiebe die Achse von der gezeigten Seite ein. Halte vor jeder Lücke an.
+2. Stecke in jeder Lücke eine rote Buchse auf die Spitze. Drehe die Achse passend zu den Kreuzlöchern und schiebe sie bis zum Anschlag ein.
 
 ### 155
 
@@ -5128,19 +5162,19 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **EN**
 
-1. Push the grey block onto the two posts of the short panel.
+1. Push the two posts of the grey block up into the two outer holes of the short panel.
 
 **NB**
 
-1. Trykk den grå klossen på de to festene på det korte panelet.
+1. Trykk de to tappene på den grå klossen opp i de to ytterste hullene på det korte panelet.
 
 **RU**
 
-1. Прижмите серый блок к двум креплениям короткой панели.
+1. Вставьте два выступа серого блока снизу в крайние отверстия короткой панели.
 
 **DE**
 
-1. Drücke den grauen Block an die zwei Halter der kurzen Verkleidung.
+1. Drücke die beiden Zapfen des grauen Verbinders von unten in die beiden äußeren Löcher der kurzen Verkleidung.
 
 ### 228
 
@@ -5370,19 +5404,19 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **EN**
 
-1. Push the grey block onto the two posts of the short panel.
+1. Push the two posts of the grey block up into the two outer holes of the short panel.
 
 **NB**
 
-1. Trykk den grå klossen på de to festene på det korte panelet.
+1. Trykk de to tappene på den grå klossen opp i de to ytterste hullene på det korte panelet.
 
 **RU**
 
-1. Прижмите серый блок к двум креплениям короткой панели.
+1. Вставьте два выступа серого блока снизу в крайние отверстия короткой панели.
 
 **DE**
 
-1. Drücke den grauen Block an die zwei Halter der kurzen Verkleidung.
+1. Drücke die beiden Zapfen des grauen Verbinders von unten in die beiden äußeren Löcher der kurzen Verkleidung.
 
 ### 239
 

@@ -53,6 +53,8 @@ def export(plan, parts):
                 row['parts'] = (row['parts'] + ' ' + design + '-0:1').strip()
         count = len(plan['sections'].get(step['id'], []))
         count += sum(len(ends(route, step['id'])) for route in plan['routes'].values())
+        if step['id'] in ('add-52-0', 'add-54-0', 'add-55-0', 'add-57-0', 'add-190-0'):
+            count += 1
         if count:
             row['detail'] = count
     return data
@@ -72,6 +74,9 @@ def section(items, detail):
     if np.linalg.norm(eye) < .3:
         eye = np.cross(axis, [1, 0, 0])
     eye = eye / np.linalg.norm(eye)
+    if shaft == 156:
+        import draw
+        return draw.straight([(*items[i], True) for i in (145, 156)], [.28, -.08, 1], 620, 830)
     if shaft in (196, 203):
         eye = np.array([.1, -.995, 0])
     from assembly import lib
@@ -204,6 +209,30 @@ def render(plan, parts, frames, dest, numbers, cover):
                 panel = plates.connector_detail(route, items)
                 for side in ends(route, key):
                     details.append(panel.crop((side*panel.width//2, 0, (1+side)*panel.width//2, panel.height)))
+            if key in ('add-52-0', 'add-54-0', 'add-55-0', 'add-57-0'):
+                from PIL import Image
+                from assembly import rotation
+                gear = step['refs'][0]
+                design, colour, at = items[gear]
+                eye = [0, 0, -1 if gear < 55 else 1]
+                panel = Image.new('RGB', (936, 476), 'white')
+                for example in (0, 1):
+                    turn = rotation(90 * example, 'z', at[:3, 3])
+                    face = draw.straight([(design, colour, turn @ at, True)], eye, 454, 454)
+                    draw.tick(face, not example, xy=(2, 2))
+                    panel.paste(face, (468 * example + 7, 10))
+                details.insert(0, panel)
+            if key == 'add-190-0':
+                from PIL import Image
+                panel = Image.new('RGB', (972, 650), 'white')
+                for side, i in enumerate((174, 141, 173)):
+                    scene = [(*items[i], True)]
+                    axis = items[i][2][2, 3]
+                    point = (180, -120, axis + 11)
+                    view = draw.straight(scene, [0, 0, 1], 316, 644,
+                                         [(point, 'cross' if i == 141 else 'ring')])
+                    panel.paste(view, (324 * side, 0))
+                details.append(panel)
             save(picture, dest/f'{n}.webp')
             for j, detail in enumerate(details, 1):
                 save(detail, dest/f'{n}-d{j if j > 1 else ""}.webp')
