@@ -86,7 +86,13 @@ def drawing_options(enabled):
         # Scale labels to the actual projected pitch on this face, even beside a moving plug.
         from PIL import Image, ImageDraw, ImageFont, PngImagePlugin
         labels = [(name[5:], at) for name, at in tags if name.startswith('face-')]
-        annotate(file, [(name, at) for name, at in tags if not name.startswith('face-')])
+        plugs = [(name, at) for name, at in tags if not name.startswith('face-')]
+        # Separate the two label boxes on the foreshortened service views.
+        if [name for name, _ in plugs] == ['B', 'C']:
+            (bx, by), (cx, cy) = [at for _, at in plugs]
+            if max(abs(bx-cx), abs(by-cy)) < 46:
+                plugs = [('B', (bx, by+7)), ('C', (cx, cy-7))]
+        annotate(file, plugs)
         if not labels:
             return
         image = Image.open(file)
