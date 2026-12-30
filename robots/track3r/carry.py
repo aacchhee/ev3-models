@@ -38,6 +38,7 @@ def lesson(robot: ClassroomRobot):
                 # Four deliberate samples of blue down alone open the grip.
                 blue += 1
                 if blue == 4:
+                    idle = 0
                     target = 0
                     robot.motor_to(JAWS, target, 8)
                     robot.led("green")

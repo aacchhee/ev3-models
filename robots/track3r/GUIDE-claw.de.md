@@ -1508,7 +1508,7 @@ Für die Fernsteuerung brauchst du die Infrarot-Fernbedienung (72156), auch Infr
 
 1. Schiebe das Rad auf das kurze Kreuzende.
 2. Halte am glatten Abschnitt an.
-3. Stelle das obere Loch von vorne gesehen 10° links von der Senkrechten ein.
+3. Stelle das obere Loch von vorne gesehen 10° gegen den Uhrzeigersinn zur Senkrechten ein.
 
 ![Schritt 136](../../studio/guides/lessons/cad-tracked/track3r-step-168.png)
 
@@ -1596,10 +1596,10 @@ Für die Fernsteuerung brauchst du die Infrarot-Fernbedienung (72156), auch Infr
 
 ### Schritt 145
 
-*Von vorn gesehen. Die linke Seite des Roboters ist im Bild rechts.*
+*Von vorn gesehen.*
 
 1. Schalte EV3 und Fernbedienung aus und lege auf einer ebenen Platte Papier unter beide Backen.
-2. Drehe den oberen gelben Stift von Hand von 10° links der Senkrechten bis zur Senkrechten und zurück.
+2. Drehe den oberen gelben Stift von Hand 10° im Uhrzeigersinn von der grünen Linie zur Senkrechten und zurück.
 3. Stopp, wenn eine Backe klemmt oder das Papier festhält.
 
 ![Schritt 145](../../studio/guides/lessons/cad-tracked/track3r-step-177.png)
@@ -1620,7 +1620,7 @@ Für die Fernsteuerung brauchst du die Infrarot-Fernbedienung (72156), auch Infr
 
 1. Hole carry.py unten aus Modelldateien und nutze Code öffnen in Brick Studio.
 2. Starte mit leerem Greifer, Händen weg und ohne Tastendruck auf der Fernbedienung.
-3. Drücke Grau zweimal zum Greifen und Abschalten des Signals, dann halte nur Blau unten zum Öffnen.
+3. Drücke Grau zum Greifen, bei Orange nochmals, dann halte nur Blau unten zum Öffnen.
 
 ![Schritt 147](../../studio/guides/lessons/cad-tracked/track3r-step-179.png)
 

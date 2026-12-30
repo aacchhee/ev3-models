@@ -1508,7 +1508,7 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156), også kalt IR-sender
 
 1. Skyv hjulet på den korte kryssenden.
 2. Stopp ved den glatte delen.
-3. Sett det øverste hullet 10° til venstre for loddlinjen sett forfra.
+3. Sett det øverste hullet 10° mot klokken fra loddlinjen sett forfra.
 
 ![Trinn 136](../../studio/guides/lessons/cad-tracked/track3r-step-168.png)
 
@@ -1596,10 +1596,10 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156), også kalt IR-sender
 
 ### Trinn 145
 
-*Sett forfra. Robotens venstre side er til høyre på bildet.*
+*Sett forfra.*
 
 1. Med EV3 og fjernkontrollen av, legg papir under hver kjeve på en plan plate.
-2. Drei øverste gule tapp for hånd fra 10° til venstre for loddlinjen til loddrett og tilbake.
+2. Drei øverste gule tapp for hånd 10° med klokken fra den grønne linjen til loddrett og tilbake.
 3. Stopp hvis en kjeve setter seg fast eller klemmer papiret.
 
 ![Trinn 145](../../studio/guides/lessons/cad-tracked/track3r-step-177.png)
@@ -1620,7 +1620,7 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156), også kalt IR-sender
 
 1. Hent carry.py fra Modellfiler nederst og bruk Åpne kode i Brick Studio.
 2. Start med tom klo, hendene unna og ingen knapper inne.
-3. Trykk grått to ganger for å gripe og slå av signalet, hold så bare nedre blå knapp for å åpne.
+3. Trykk grått for å gripe, trykk igjen ved oransje lys og hold bare nedre blå knapp for å åpne.
 
 ![Trinn 147](../../studio/guides/lessons/cad-tracked/track3r-step-179.png)
 
