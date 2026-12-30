@@ -7821,9 +7821,9 @@
       190
      ],
      [
-      -0.0,
-      -57.0,
-      -0.0
+      0.0,
+      -56.861151,
+      3.976119
      ]
     ],
     [
@@ -7876,8 +7876,8 @@
      ],
      [
       -73.0,
-      -0.0,
-      -0.0
+      0.0,
+      0.0
      ]
     ]
    ]
@@ -7916,9 +7916,9 @@
       195
      ],
      [
-      -0.0,
-      -57.0,
-      -0.0
+      0.0,
+      -56.861151,
+      3.976119
      ]
     ],
     [
@@ -7927,8 +7927,8 @@
      ],
      [
       -56.0,
-      -0.0,
-      -0.0
+      0.0,
+      0.0
      ]
     ]
    ]
@@ -8018,9 +8018,9 @@
       206
      ],
      [
-      -0.0,
-      -0.0,
-      -59.0
+      0.0,
+      -4.115632,
+      -58.856279
      ]
     ]
    ]
@@ -8064,9 +8064,9 @@
       207
      ],
      [
-      -0.0,
-      -0.0,
-      -66.0
+      0.0,
+      -4.603927,
+      -65.839227
      ]
     ]
    ]
@@ -8111,9 +8111,9 @@
       208
      ],
      [
-      -0.0,
-      -0.0,
-      -72.0
+      0.0,
+      -5.022466,
+      -71.824612
      ]
     ]
    ]
@@ -8166,9 +8166,9 @@
       210
      ],
      [
-      -0.0,
-      -0.0,
-      -86.0
+      0.0,
+      -5.999057,
+      -85.790508
      ]
     ]
    ]
@@ -8184,16 +8184,20 @@
    ],
    "text": [
     [
-     "Lower the panels onto the two blue pins. The red blade points towards the EV3."
+     "Tilt both posts slightly to raise the tip of the red blade above the black axle.",
+     "Press the panels onto both blue pins with the blade towards the EV3. Check that the steering turns freely."
     ],
     [
-     "Senk panelene ned på de to blå pinnene. Det røde bladet peker mot EV3-klossen."
+     "Vipp begge stolpene litt slik at spissen på det røde bladet kommer over den svarte akslingen.",
+     "Trykk panelene på begge de blå pinnene med bladet mot EV3-en. Sjekk at styringen går fritt."
     ],
     [
-     "Опусти панели на два синих штифта. Красное лезвие направь к блоку EV3."
+     "Слегка наклоните обе стойки, чтобы красная лопасть не задевала чёрную ось.",
+     "Наденьте панели на оба синих штифта лопастью к EV3. Проверьте, что руль поворачивается свободно."
     ],
     [
-     "Senke die Platten auf beide blauen Stifte. Die rote Klinge zeigt zum EV3."
+     "Neige beide Stützen leicht, damit die rote Klinge die schwarze Achse nicht berührt.",
+     "Drücke die Verkleidungen auf beide blauen Stifte. Die Klinge zeigt zum EV3. Prüfe, ob die Lenkung frei schwenkt."
     ]
    ],
    "second": [
@@ -8229,9 +8233,9 @@
       210
      ],
      [
-      -0.0,
-      -99.0,
-      -0.0
+      0.0,
+      -98.758841,
+      6.905891
      ]
     ]
    ]
