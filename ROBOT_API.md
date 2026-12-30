@@ -196,8 +196,9 @@ signed shaft angles to ±2 counts at each boundary, including the two
 holding axes. It checks switch state and requires at least 32% reflection
 at the raised positions. It cannot detect a slipping jaw or a missed gear.
 Motor B targets +30 at pickup, +2 in transit and +34 at placement.
-C targets −78 during placement. Its last 30 counts home stop on contact
-or indexed travel, with a 0.6 s deadline. A stays at +35 until set-down.
+C targets −78 during placement. From 10° clear, C approaches the original
+index in up to four steps of at most 8 motor degrees (150 ms per step).
+The switch and index must agree after braking. A stays at +35 until set-down.
 Release of Up is sampled between moves only. Use Back to stop immediately.
 Power loss or a fault can release the arm and load. Follow the full reset
 procedure before any restart.
