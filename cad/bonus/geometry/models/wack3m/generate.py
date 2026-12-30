@@ -20,6 +20,7 @@ def comparisons(draw):
         if detail['axis'] != 93 or 100 in detail['show']:
             return draw(lib, parts, detail, file, fields)
         rows = list(parts)
+        detail = dict(detail, hub=97 if 97 in detail["show"] else 94)
         views = []
         for side in range(2):
             if side:
