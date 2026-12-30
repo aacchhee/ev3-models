@@ -17,7 +17,7 @@
 Download shuffle.py from **Model files**. Use **Open code** in Brick Studio. Check SH3LL Game in Map ports. A is the medium motor. Neither the touch sensor on 1 nor the infrared sensor on 4 can check the result.
 
 - With the EV3 off, hide the paper ball. Clear the moving parts. Launch the file. The referee taps left, centre or right for the hiding place. Release each button. You have ten seconds per prompt.
-- Watch the slow B exchange. Press Up only if the two cups actually exchanged, all three are on their marks and the ball stayed hidden. After C check the same things. The player guesses with left, centre or right. If a check fails, press Down instead.
+- Watch the slow B exchange. Press Up only if the two cups actually exchanged, all three are on their marks and the ball stayed hidden. After C check the cups and token again. If all is well, the player now presses left, centre or right to guess. Skip Up here. If a check fails, press Down instead.
 - If needed, one more exchange brings the answer to the middle. Check alignment and press Up, even if the cup is already there. A lifts the cup. Press Up again **only if you see the token** within five seconds. Down or no response gives no score. The lift returns automatically after this prompt. Compare Correct or Miss with the position guessed before the lift.
 - Switch off after each round or interruption. Disconnect power, lower and reopen the claw, realign both bars and reset all three cups before restarting.
 
@@ -34,7 +34,7 @@ Download shuffle.py from **Model files**. Use **Open code** in Brick Studio. Che
 Last ned shuffle.py fra **Modellfiler** og bruk **Åpne kode** i Brick Studio. Kontroller portene for SH3LL Game. A er den mellomstore motoren. Trykksensoren på 1 og den infrarøde sensoren på 4 kan ikke bekrefte resultatet.
 
 - Gjem papirkula mens EV3 er av. Hold hendene unna og start programmet. Dommeren angir gjemmestedet med venstre, midtre eller høyre knapp. Slipp mellom trykkene. Du har ti sekunder per svar.
-- Følg det langsomme byttet med B. Trykk opp bare hvis to kopper har byttet plass, alle står på merkene og kula er skjult. Sjekk det samme etter C. Spilleren gjetter med venstre, midtre eller høyre knapp. Trykk ned ved feil.
+- Følg det langsomme byttet med B. Trykk opp bare hvis to kopper har byttet plass, alle står på merkene og kula er skjult. Sjekk koppene og kula igjen etter C. Hvis alt er i orden, gjetter spilleren nå med venstre, midtre eller høyre knapp. Ikke trykk opp her. Trykk ned ved feil.
 - Ved behov flyttes riktig kopp til midten. Bekreft plasseringen med opp også når koppen allerede står der. A løfter. Trykk opp igjen **bare hvis du ser kula** innen fem sekunder. Ned eller manglende svar gir ingen poeng. Kloa går automatisk tilbake. Sjekk Correct eller Miss mot gjetningen før løftet.
 - Slå av og koble fra strømmen etter hver runde eller stans. Senk og åpne kloa, rett inn begge tverrbjelkene og sett koppene på plass før ny start.
 
@@ -51,7 +51,7 @@ Last ned shuffle.py fra **Modellfiler** og bruk **Åpne kode** i Brick Studio. K
 Скачайте shuffle.py в разделе **Файлы модели**. В Brick Studio нажмите **Открыть код**. Проверьте порты SH3LL Game. Средний мотор подключён к A. Датчик касания на 1 и инфракрасный датчик на 4 не могут подтвердить результат.
 
 - Спрячьте бумажный шарик при выключенном EV3. Уберите руки и запустите программу. Судья указывает тайник левой, средней или правой кнопкой. Отпускайте кнопку после каждого нажатия. На ответ отводится десять секунд.
-- Проследите за медленным обменом B. Нажмите вверх, только если два стаканчика поменялись местами, все стоят на метках, а шарик остался скрытым. Повторите проверку после C. Игрок угадывает место левой, средней или правой кнопкой. При ошибке механизма нажмите вниз.
+- Проследите за медленным обменом B. Нажмите вверх, только если два стаканчика поменялись местами, все стоят на метках, а шарик остался скрытым. После C снова проверьте стаканчики и шарик. Если всё в порядке, игрок сразу выбирает левую, среднюю или правую кнопку. Здесь не нажимайте вверх. При ошибке механизма нажмите вниз.
 - Если нужно, нужный стаканчик переместится в центр. Подтвердите положение кнопкой вверх, даже если он уже в центре. A поднимет стаканчик. Нажмите вверх ещё раз, **только если увидите шарик** в течение пяти секунд. Кнопка вниз или отсутствие ответа отменяет счёт. Захват вернётся автоматически. Сравните Correct или Miss с ответом игрока до подъёма.
 - После каждого раунда или остановки выключите EV3 и отключите питание. Опустите и раскройте захват, выровняйте обе поперечины и все три стаканчика перед новым запуском.
 
@@ -68,6 +68,6 @@ Last ned shuffle.py fra **Modellfiler** og bruk **Åpne kode** i Brick Studio. K
 Lade shuffle.py unter **Modelldateien** herunter. Nutze **Code öffnen** in Brick Studio. Prüfe die Anschlüsse für SH3LL Game. A ist der mittlere Motor. Die Sensoren für Berührung an 1 und Infrarot an 4 können das Ergebnis nicht prüfen.
 
 - Verstecke die Papierkugel bei ausgeschaltetem EV3. Halte die Hände fern und starte das Programm. Die Spielleitung gibt das Versteck mit der linken, mittleren oder rechten Taste ein. Lass die Taste jeweils los. Du hast zehn Sekunden pro Antwort.
-- Beobachte den langsamen Wechsel mit B. Drücke nur oben, wenn zwei Becher die Plätze getauscht haben, alle auf den Marken stehen und die Kugel verdeckt blieb. Prüfe nach C dasselbe. Rate mit links, Mitte oder rechts. Bei einer Störung drücke unten.
+- Beobachte den langsamen Wechsel mit B. Drücke nur oben, wenn zwei Becher die Plätze getauscht haben, alle auf den Marken stehen und die Kugel verdeckt blieb. Prüfe nach C noch einmal die Becher und die Kugel. Wenn alles stimmt, gib deinen Tipp mit links, Mitte oder rechts ab. Drücke hier nicht nach oben. Bei einer Störung drücke unten.
 - Bei Bedarf rückt der richtige Becher in die Mitte. Bestätige mit oben, auch wenn er schon dort steht. A hebt den Becher an. Drücke erneut oben, **nur wenn du die Kugel siehst**, innerhalb von fünf Sekunden. Unten oder keine Antwort verwirft die Runde. Der Greifer fährt automatisch zurück. Vergleiche Correct oder Miss mit deinem Tipp vor dem Anheben.
 - Schalte nach jeder Runde oder Unterbrechung aus und trenne die Stromversorgung. Senke und öffne den Greifer. Richte beide Querbalken und alle drei Becher vor dem Neustart aus.
