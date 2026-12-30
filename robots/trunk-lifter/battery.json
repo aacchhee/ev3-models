@@ -1,0 +1,20 @@
+{
+  "power": [
+    "Charge in place below ports 1–4. To change the rechargeable battery or six backup AA cells, unplug the leads at the EV3 and lift it off.",
+    "Lad under portene 1–4. Trekk ut kablene på EV3 og løft den av for å skifte det oppladbare batteriet eller seks AA-batterier.",
+    "Заряжайте под портами 1–4. Чтобы сменить аккумулятор или шесть запасных батареек AA, отсоедините кабели от EV3 и снимите блок вверх.",
+    "Lade unter den Anschlüssen 1–4. Ziehe zum Wechsel des Akkus oder der sechs AA-Ersatzbatterien die Kabel am EV3 ab und hebe ihn ab."
+  ],
+  "steps": [
+    {
+      "id": "lift-brick",
+      "text": [
+        "Switch off. Unplug A, B and 4 at the EV3.\nHold the back and lift the EV3 straight up. Change the battery.\nRefit in reverse order as in steps 100–103.",
+        "Slå av. Koble fra A, B og 4 ved EV3.\nHold ryggen og løft EV3 rett opp. Bytt batterier.\nSett på igjen i motsatt rekkefølge som i trinn 100–103.",
+        "Выключите питание. Отсоедините A, B и 4 от EV3.\nПридержите спину и снимите EV3 вверх. Замените батареи.\nСоберите в обратном порядке по шагам 100–103.",
+        "Schalte aus. Ziehe A, B und 4 am EV3 ab.\nHalte den Rücken und hebe den EV3 gerade ab. Wechsle die Batterien.\nBaue alles in umgekehrter Reihenfolge wie in Schritt 100–103 ein."
+      ],
+      "image": "guide/105.webp"
+    }
+  ]
+}
