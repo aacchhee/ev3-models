@@ -227,7 +227,13 @@ def build(folder, dest, only, geometry, render):
                 for port, cable, *_ in cords:
                     end = leads.table[port]['device' if 'device' in leads.way(port, n)[0]['ends'] else 'brick']
                     if end in active:
-                        cable[2] = active[end]
+                        # The seated plug already uses the displaced socket.
+                        # Move the loose end and the bends, then draw once.
+                        delta = np.asarray(active[end])
+                        way = leads.way(port, n)[0]
+                        moved = dict(way, points=(np.asarray(way["points"]) + delta).tolist())
+                        _, rings, plugs = leads.curve(port, moved, dict(zip(order, rows)))
+                        cable[0] = leads.shape(rings, plugs)
             faint = [r for _, r, new, *_ in cords if not new]
             vivid = [r for _, r, new, *_ in cords if new]
             tags, lines = [], []
@@ -255,6 +261,9 @@ def build(folder, dest, only, geometry, render):
                     library, seat, rows, list(range(base, begin)), list(range(begin, len(rows))), eye,
                     home=list(range(base, len(rows))) if label == 'skid-lock' else [],
                     others=[solid for *_, solids in cords for solid in solids])
+            if label == 'first-gear':
+                # Mark the axle centre where the loose gear will sit.
+                marks.append([[20, 0, 50], [1, 0, 0]])
             if label.endswith('arm-rod'):
                 # 32062 is the solid male axle. Only the 32054 bush takes it.
                 axle = order.index(step['refs'][-1])

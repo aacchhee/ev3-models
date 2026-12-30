@@ -42,36 +42,57 @@ class GripperProgramTests(TestCase):
 
     def test_tracks_follow_channel_1(self):
         self.assertTrue(self.program.compile().startswith(b'LEGO'))
-        for key, left, right in ((0, 0, 0), (1, 25, 0), (2, -25, 0), (3, 0, 25), (4, 0, -25), (5, 25, 25),
-                                 (6, 25, -25), (7, -25, 25), (8, -25, -25)):
-            data = self.run_with(key)
+        for key, left, right in ((0, 0, 0), (1, 6, 0), (2, -6, 0), (3, 0, 6), (4, 0, -6), (5, 6, 6),
+                                 (6, 0, 0), (7, 0, 0), (8, -6, -6)):
+            data = self.run_with([[0, 0], [.15, key]])
             self.assertTrue(data['complete'])
             speeds = {tuple(speed) for speed in moves(data, 'BC')}
             self.assertEqual(speeds, {(left, right)} if left or right else set())
             self.assertEqual((data['angles']['A'], data['led']), (0, 'off'))
 
-    def test_the_claw_moves_while_a_red_button_is_held(self):
-        for key, sign in ((1, 1), (2, -1)):
-            data = self.run_with(claw=[[0, 0], [.3, key], [.8, 0]], stop=2)
-            self.assertAlmostEqual(data['angles']['A'], sign*50, delta=12)
-            self.assertEqual((data['angles']['B'], data['angles']['C']), (0, 0))
+    def test_one_stroke_then_open_with_held_keys(self):
+        close = self.run_with(claw=[[0, 0], [.2, 1]], stop=6)
+        self.assertEqual(close['angles']['A'], 40)
+        self.assertEqual(len(moves(close, 'A')), 1)
+        empty = self.run_with(drive=[[0, 0], [2, 5]], claw=[[0, 0], [.2, 1], [1, 0]], stop=5)
+        self.assertFalse(moves(empty, 'BC'))
+        again = self.run_with(claw=[[0, 0], [.2, 1], [1, 0], [2, 2]], stop=5)
+        self.assertEqual(again['angles']['A'], -4)
+        self.assertEqual(len(moves(again, 'A')), 2)
 
-    def test_a_new_press_closes_the_claw_once(self):
-        self.assertEqual(self.run_with(touch=1, stop=2)['angles']['A'], 0)
-        once = self.run_with(5, touch=[[0, 0], [.5, 1]], stop=3)
-        self.assertAlmostEqual(once['angles']['A'], 30, delta=2)
-        twice = self.run_with(touch=[[0, 0], [.5, 1], [1.2, 0], [1.6, 1]], stop=3)
-        self.assertAlmostEqual(twice['angles']['A'], 60, delta=4)
+    def test_contact_disarms_tracks_until_release(self):
+        for press in ([[0, 0], [.5, 1]], [[0, 0], [.5, 1], [1.5, 0], [1.7, 1]]):
+            held = self.run_with([[0, 0], [.15, 5]], touch=press, stop=4)
+            self.assertEqual(held['angles']['A'], 40)
+            self.assertEqual(len(moves(held, 'A')), 1)
+            self.assertLess(held['angles']['B'], 24)
+            self.assertEqual(held['angles']['B'], held['angles']['C'])
 
-    def test_the_tracks_wait_for_the_drive_keys_after_a_press(self):
-        press = [[0, 0], [1, 1]]
-        held = self.run_with(5, touch=press, stop=4)
-        halt = self.run_with([[0, 5], [1, 0]], touch=press, stop=4)
-        self.assertAlmostEqual(held['angles']['B'], halt['angles']['B'], delta=5)
-        again = self.run_with([[0, 5], [2, 0], [2.5, 5]], touch=press, stop=4)
-        self.assertGreater(again['angles']['B'], held['angles']['B'] + 100)
-        # Without a press by the load the robot keeps driving.
-        self.assertGreater(self.run_with(5, stop=4)['angles']['B'], held['angles']['B'] + 300)
+    def test_inhibit_stuck_bouncing_and_conflicting_inputs(self):
+        for drive, claw, switch in ((5, 0, 0), (0, 0, 1), (0, 1, 0),
+                                    (0, 0, [[0, 0], [.5, 1], [.52, 0]]),
+                                    ([[0, 0], [.5, 5]], [[0, 0], [.5, 1]], 0)):
+            data = self.run_with(drive, claw, switch, stop=3)
+            self.assertFalse(moves(data, 'BC'))
+            self.assertFalse(moves(data, 'A'))
+
+    def test_back_away_carry_through_bend_and_set_down(self):
+        # With 16 mm effective radius, two 17 s legs at 150 deg/s and
+        # 20% slip give 1.14 m even before counting the turn.
+        drive = [[0, 0], [.1, 5], [2, 0], [3, 8], [20, 2], [25, 8], [42, 0], [45, 5], [46, 8]]
+        release = [[0, 0], [43, 2], [44, 0]]
+        press = [[0, 0], [1, 1], [4, 0]]
+        data = self.run_with(drive, release, press, stop=49, seconds=55)
+        self.assertTrue(data['complete'])
+        self.assertEqual(data['angles']['A'], -4)
+        self.assertEqual(len(moves(data, 'A')), 2)
+        self.assertIn([-15, 0], moves(data, 'BC'))
+        self.assertLess(data['angles']['C'], -5000)
+        self.assertLess(data['angles']['B'], data['angles']['C'] - 700)
+        for t, kind, port, *args in data['events']:
+            if t >= 43 and port == 'BC' and kind == 'move':
+                self.assertEqual(args[0], [-6, -6])
+                self.assertGreaterEqual(t, 46)
 
 
 class SnakeProgramTests(TestCase):
