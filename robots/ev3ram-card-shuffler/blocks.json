@@ -11,22 +11,52 @@
         ]
       },
       {
+        "op": "set",
+        "args": [
+          "held",
+          false
+        ]
+      },
+      {
         "op": "repeat",
         "args": [
           2
         ],
         "body": [
           {
+            "op": "set",
+            "args": [
+              "down",
+              {
+                "op": "pressed",
+                "args": [
+                  4,
+                  "pressed"
+                ]
+              }
+            ]
+          },
+          {
             "op": "if",
             "args": [
               {
-                "op": "not",
+                "op": "or",
                 "args": [
                   {
-                    "op": "pressed",
+                    "op": "variable",
                     "args": [
-                      4,
-                      "pressed"
+                      "held"
+                    ]
+                  },
+                  {
+                    "op": "not",
+                    "args": [
+                      {
+                        "op": "variable",
+                        "args": [
+                          "down"
+                        ]
+                      }
                     ]
                   }
                 ]
@@ -45,16 +75,51 @@
             ]
           },
           {
+            "op": "set",
+            "args": [
+              "held",
+              {
+                "op": "variable",
+                "args": [
+                  "down"
+                ]
+              }
+            ]
+          },
+          {
+            "op": "set",
+            "args": [
+              "down",
+              {
+                "op": "pressed",
+                "args": [
+                  4,
+                  "pressed"
+                ]
+              }
+            ]
+          },
+          {
             "op": "if",
             "args": [
               {
-                "op": "not",
+                "op": "or",
                 "args": [
                   {
-                    "op": "pressed",
+                    "op": "variable",
                     "args": [
-                      4,
-                      "pressed"
+                      "held"
+                    ]
+                  },
+                  {
+                    "op": "not",
+                    "args": [
+                      {
+                        "op": "variable",
+                        "args": [
+                          "down"
+                        ]
+                      }
                     ]
                   }
                 ]
@@ -68,6 +133,18 @@
                   245,
                   "degrees",
                   -15
+                ]
+              }
+            ]
+          },
+          {
+            "op": "set",
+            "args": [
+              "held",
+              {
+                "op": "variable",
+                "args": [
+                  "down"
                 ]
               }
             ]

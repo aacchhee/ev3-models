@@ -16,10 +16,10 @@
     "optional": "",
     "boxed": true,
     "credit": [
-      "Design by EV3 Robots and More. Redrawn by Brick Studio. New steps and wiring. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).",
-      "Modell av EV3 Robots and More. Tegnet på nytt av Brick Studio. Nye trinn og kabler. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).",
-      "Модель EV3 Robots and More. Новые иллюстрации Brick Studio. Новые шаги и подключение. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).",
-      "Modell von EV3 Robots and More. Neu gezeichnet von Brick Studio. Neue Schritte und Kabelführung. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0)."
+      "© 2018 EV3 Robots and More · Brick Studio redrew and split the steps and added wiring, battery instructions and the program. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).",
+      "© 2018 EV3 Robots and More · Brick Studio tegnet trinnene på nytt, delte dem opp og la til kabling, batteribytte og program. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).",
+      "© 2018 EV3 Robots and More · В Brick Studio перерисовали и разделили шаги, добавили подключение кабелей, замену батареек и программу. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).",
+      "© 2018 EV3 Robots and More · Brick Studio zeichnete die Schritte neu, teilte sie auf und ergänzte Verkabelung, Batteriewechsel und Programm. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0)."
     ],
     "use": [
       [
@@ -977,16 +977,20 @@
       ],
       "text": [
         [
-          "1 × Notched axle 2L"
+          "Push the red axle halfway in.",
+          "Leave one hole sticking out above the connector."
         ],
         [
-          "1 × Aksel 2L med spor"
+          "Skyv den røde akslingen halvveis inn.",
+          "La ett hull stikke opp over koblingen."
         ],
         [
-          "1 × Ось 2L с пазами"
+          "Вставьте красную ось наполовину.",
+          "Сверху должна выступать часть оси длиной в одно отверстие."
         ],
         [
-          "1 × Achse 2L mit Kerben"
+          "Schiebe die rote Achse zur Hälfte hinein.",
+          "Lass oben eine Lochbreite über dem Verbinder frei."
         ]
       ],
       "eye": [
@@ -1007,7 +1011,19 @@
         10
       ],
       "page": 4,
-      "sourceStep": 3
+      "sourceStep": 3,
+      "detail": {
+        "kind": "cutaway",
+        "axis": 11,
+        "show": [
+          9
+        ],
+        "eye": [
+          0,
+          0,
+          1
+        ]
+      }
     },
     {
       "id": "fit-12",
@@ -2068,7 +2084,7 @@
         35,
         36
       ],
-      "page": 11,
+      "page": 12,
       "sourceStep": 10
     },
     {
@@ -2284,15 +2300,19 @@
       ],
       "text": [
         [
+          "Start underneath.",
           "Push both pins in halfway."
         ],
         [
+          "Start underfra.",
           "Skyv begge stiftene halvveis inn."
         ],
         [
+          "Начинайте снизу.",
           "Вставьте оба штифта наполовину."
         ],
         [
+          "Beginne von unten.",
           "Stecke beide Stifte halb ein."
         ]
       ],
@@ -2305,7 +2325,12 @@
         42
       ],
       "page": 14,
-      "sourceStep": 12
+      "sourceStep": 12,
+      "second": [
+        -0.67,
+        0.64,
+        -1
+      ]
     },
     {
       "id": "fit-45-46",
@@ -2534,15 +2559,19 @@
       ],
       "text": [
         [
+          "Start on the far side in the main picture.",
           "Push the long end in first."
         ],
         [
+          "Start på baksiden i hovedbildet.",
           "Skyv den lange enden inn først."
         ],
         [
+          "Начинайте с дальней стороны на основном рисунке.",
           "Вставьте длинный конец первым."
         ],
         [
+          "Beginne auf der im Hauptbild abgewandten Seite.",
           "Stecke das lange Ende zuerst ein."
         ]
       ],
@@ -2604,7 +2633,12 @@
         50
       ],
       "page": 16,
-      "sourceStep": 14
+      "sourceStep": 14,
+      "second": [
+        0.67,
+        0.56,
+        0.64
+      ]
     },
     {
       "id": "fit-53",
@@ -2723,15 +2757,19 @@
       ],
       "text": [
         [
+          "Start on the far side in the main picture.",
           "Push both pins in halfway."
         ],
         [
+          "Start på baksiden i hovedbildet.",
           "Skyv begge stiftene halvveis inn."
         ],
         [
+          "Начинайте с дальней стороны на основном рисунке.",
           "Вставьте оба штифта наполовину."
         ],
         [
+          "Beginne auf der im Hauptbild abgewandten Seite.",
           "Stecke beide Stifte halb ein."
         ]
       ],
@@ -2744,7 +2782,12 @@
         54
       ],
       "page": 17,
-      "sourceStep": 15
+      "sourceStep": 15,
+      "second": [
+        0.64,
+        -0.65,
+        -1
+      ]
     },
     {
       "id": "fit-57-58",
@@ -2754,15 +2797,19 @@
       ],
       "text": [
         [
+          "Start on the far side in the main picture.",
           "Push the short end in first."
         ],
         [
+          "Start på baksiden i hovedbildet.",
           "Skyv den korte enden inn først."
         ],
         [
+          "Начинайте с дальней стороны на основном рисунке.",
           "Вставьте короткий конец первым."
         ],
         [
+          "Beginne auf der im Hauptbild abgewandten Seite.",
           "Stecke das kurze Ende zuerst ein."
         ]
       ],
@@ -2777,7 +2824,12 @@
         56
       ],
       "page": 17,
-      "sourceStep": 15
+      "sourceStep": 15,
+      "second": [
+        0.64,
+        -0.17,
+        -0.81
+      ]
     },
     {
       "id": "fit-59",
@@ -2820,15 +2872,19 @@
       ],
       "text": [
         [
+          "Start on the far side in the main picture.",
           "Push the short end in first."
         ],
         [
+          "Start på baksiden i hovedbildet.",
           "Skyv den korte enden inn først."
         ],
         [
+          "Начинайте с дальней стороны на основном рисунке.",
           "Вставьте короткий конец первым."
         ],
         [
+          "Beginne auf der im Hauptbild abgewandten Seite.",
           "Stecke das kurze Ende zuerst ein."
         ]
       ],
@@ -2846,7 +2902,12 @@
         59
       ],
       "page": 17,
-      "sourceStep": 15
+      "sourceStep": 15,
+      "second": [
+        0.64,
+        -0.65,
+        -1
+      ]
     },
     {
       "id": "fit-61",
@@ -2855,15 +2916,19 @@
       ],
       "text": [
         [
+          "Start on the far side in the main picture.",
           "Push the pin in halfway."
         ],
         [
+          "Start på baksiden i hovedbildet.",
           "Skyv stiften halvveis inn."
         ],
         [
+          "Начинайте с дальней стороны на основном рисунке.",
           "Вставьте штифт наполовину."
         ],
         [
+          "Beginne auf der im Hauptbild abgewandten Seite.",
           "Stecke den Stift halb ein."
         ]
       ],
@@ -2882,7 +2947,12 @@
         60
       ],
       "page": 17,
-      "sourceStep": 15
+      "sourceStep": 15,
+      "second": [
+        0.64,
+        -0.65,
+        -1
+      ]
     },
     {
       "id": "fit-62",
@@ -3006,22 +3076,22 @@
       ],
       "text": [
         [
-          "1 × Beam 3L"
+          "Press the 3-hole beam onto both pin tips."
         ],
         [
-          "1 × Bjelke 3L"
+          "Trykk bjelken med 3 hull inn på begge stiftene."
         ],
         [
-          "1 × Балка 3L"
+          "Наденьте балку с 3 отверстиями на оба штифта."
         ],
         [
-          "1 × Träger 3L"
+          "Drücke den Balken mit 3 Löchern auf beide Stifte."
         ]
       ],
       "eye": [
-        -0.67,
-        -0.65,
-        -1
+        -0.46,
+        -1,
+        0.36
       ],
       "only": [
         54,
@@ -3141,15 +3211,19 @@
       ],
       "text": [
         [
+          "Start on the far side in the main picture.",
           "Push the pin in halfway."
         ],
         [
+          "Start på baksiden i hovedbildet.",
           "Skyv stiften halvveis inn."
         ],
         [
+          "Начинайте с дальней стороны на основном рисунке.",
           "Вставьте штифт наполовину."
         ],
         [
+          "Beginne auf der im Hauptbild abgewandten Seite.",
           "Stecke den Stift halb ein."
         ]
       ],
@@ -3164,7 +3238,12 @@
         69
       ],
       "page": 18,
-      "sourceStep": 16
+      "sourceStep": 16,
+      "second": [
+        -0.67,
+        -0.65,
+        0.64
+      ]
     },
     {
       "id": "fit-71",
@@ -3173,15 +3252,19 @@
       ],
       "text": [
         [
+          "Start on the far side in the main picture.",
           "Push the short end in first."
         ],
         [
+          "Start på baksiden i hovedbildet.",
           "Skyv den korte enden inn først."
         ],
         [
+          "Начинайте с дальней стороны на основном рисунке.",
           "Вставьте короткий конец первым."
         ],
         [
+          "Beginne auf der im Hauptbild abgewandten Seite.",
           "Stecke das kurze Ende zuerst ein."
         ]
       ],
@@ -3197,7 +3280,12 @@
         70
       ],
       "page": 18,
-      "sourceStep": 16
+      "sourceStep": 16,
+      "second": [
+        -0.46984631039295427,
+        -0.573576436351046,
+        0.64
+      ]
     },
     {
       "id": "fit-72",
@@ -3240,15 +3328,19 @@
       ],
       "text": [
         [
+          "Start on the far side in the main picture.",
           "Push the long end in first."
         ],
         [
+          "Start på baksiden i hovedbildet.",
           "Skyv den lange enden inn først."
         ],
         [
+          "Начинайте с дальней стороны на основном рисунке.",
           "Вставьте длинный конец первым."
         ],
         [
+          "Beginne auf der im Hauptbild abgewandten Seite.",
           "Stecke das lange Ende zuerst ein."
         ]
       ],
@@ -3266,7 +3358,12 @@
         72
       ],
       "page": 18,
-      "sourceStep": 16
+      "sourceStep": 16,
+      "second": [
+        -0.67,
+        -0.65,
+        0.64
+      ]
     },
     {
       "id": "join-67-73",
@@ -3462,15 +3559,19 @@
       ],
       "text": [
         [
+          "Start on the far side in the main picture.",
           "Push the long end in first."
         ],
         [
+          "Start på baksiden i hovedbildet.",
           "Skyv den lange enden inn først."
         ],
         [
+          "Начинайте с дальней стороны на основном рисунке.",
           "Вставьте длинный конец первым."
         ],
         [
+          "Beginne auf der im Hauptbild abgewandten Seite.",
           "Stecke das lange Ende zuerst ein."
         ]
       ],
@@ -3557,9 +3658,9 @@
       "page": 21,
       "sourceStep": 19,
       "second": [
-        0.46984631039295416,
-        0.8191520442889918,
-        -0.3289899283371657
+        0.67,
+        0.56,
+        -0.64
       ]
     },
     {
@@ -3766,7 +3867,7 @@
         74,
         75
       ],
-      "page": 21,
+      "page": 22,
       "sourceStep": 19
     },
     {
@@ -3871,7 +3972,7 @@
         75,
         76
       ],
-      "page": 21,
+      "page": 22,
       "sourceStep": 19
     },
     {
@@ -3988,15 +4089,19 @@
       ],
       "text": [
         [
+          "Start on the far side in the main picture.",
           "Push both pins in halfway."
         ],
         [
+          "Start på baksiden i hovedbildet.",
           "Skyv begge stiftene halvveis inn."
         ],
         [
+          "Начинайте с дальней стороны на основном рисунке.",
           "Вставьте оба штифта наполовину."
         ],
         [
+          "Beginne auf der im Hauptbild abgewandten Seite.",
           "Stecke beide Stifte halb ein."
         ]
       ],
@@ -4086,7 +4191,12 @@
         78
       ],
       "page": 23,
-      "sourceStep": 20
+      "sourceStep": 20,
+      "second": [
+        -0.64,
+        0.8191520442889918,
+        0.24240387650610407
+      ]
     },
     {
       "id": "fit-81",
@@ -4095,22 +4205,22 @@
       ],
       "text": [
         [
-          "1 × L beam 3 × 5"
+          "Stand the long arm up at the outer edge of the frame, away from the motor."
         ],
         [
-          "1 × L-bjelke 3 × 5"
+          "Sett den lange armen opp langs ytterkanten av rammen, vekk fra motoren."
         ],
         [
-          "1 × Г-балка 3 × 5"
+          "Расположите длинное плечо вертикально у внешнего края рамы, дальше от мотора."
         ],
         [
-          "1 × L-Träger 3 × 5"
+          "Richte den langen Arm am äußeren Rahmenrand nach oben, vom Motor weg."
         ]
       ],
       "eye": [
-        0.5198367907256846,
-        0.8191520442889918,
-        0.24240387650610407
+        -0.55,
+        -0.28,
+        0.96
       ],
       "only": [
         1,
@@ -4194,7 +4304,7 @@
         79,
         80
       ],
-      "page": 23,
+      "page": 24,
       "sourceStep": 20
     },
     {
@@ -4304,7 +4414,7 @@
         80,
         81
       ],
-      "page": 23,
+      "page": 25,
       "sourceStep": 20,
       "detail": {
         "kind": "cutaway",
@@ -4331,16 +4441,20 @@
       ],
       "text": [
         [
-          "Face the deep recess away from the motor. Leave half a hole for the bush."
+          "Face the deep recess away from the motor.",
+          "Leave half a hole for the bush."
         ],
         [
-          "Vend den dype fordypningen bort fra motoren. La det være et halvt hull til hylsen."
+          "Vend den dype fordypningen bort fra motoren.",
+          "La det være et halvt hull til hylsen."
         ],
         [
-          "Поверните глубокую выемку от мотора. Оставьте полделения для втулки."
+          "Поверните глубокую выемку от мотора.",
+          "Оставьте полделения для втулки."
         ],
         [
-          "Die tiefe Mulde zeigt vom Motor weg. Lass eine halbe Lochbreite für die Buchse frei."
+          "Die tiefe Mulde zeigt vom Motor weg.",
+          "Lass eine halbe Lochbreite für die Buchse frei."
         ]
       ],
       "eye": [
@@ -4672,7 +4786,7 @@
         83,
         84
       ],
-      "page": 26,
+      "page": 27,
       "sourceStep": 21
     },
     {
@@ -4682,16 +4796,20 @@
       ],
       "text": [
         [
-          "Face the deep recess away from the motor. Leave half a hole for the bush."
+          "Face the deep recess away from the motor.",
+          "Leave half a hole for the bush."
         ],
         [
-          "Vend den dype fordypningen bort fra motoren. La det være et halvt hull til hylsen."
+          "Vend den dype fordypningen bort fra motoren.",
+          "La det være et halvt hull til hylsen."
         ],
         [
-          "Поверните глубокую выемку от мотора. Оставьте полделения для втулки."
+          "Поверните глубокую выемку от мотора.",
+          "Оставьте полделения для втулки."
         ],
         [
-          "Die tiefe Mulde zeigt vom Motor weg. Lass eine halbe Lochbreite für die Buchse frei."
+          "Die tiefe Mulde zeigt vom Motor weg.",
+          "Lass eine halbe Lochbreite für die Buchse frei."
         ]
       ],
       "eye": [
@@ -4786,7 +4904,7 @@
         84,
         85
       ],
-      "page": 26,
+      "page": 28,
       "sourceStep": 21,
       "turned": [
         86
@@ -4904,7 +5022,7 @@
         85,
         86
       ],
-      "page": 26,
+      "page": 28,
       "sourceStep": 21,
       "slide": [
         [
@@ -5444,16 +5562,20 @@
       ],
       "text": [
         [
-          "1 × Notched axle 2L"
+          "Push the red axle halfway in.",
+          "Leave one hole sticking out above the connector."
         ],
         [
-          "1 × Aksel 2L med spor"
+          "Skyv den røde akslingen halvveis inn.",
+          "La ett hull stikke opp over koblingen."
         ],
         [
-          "1 × Ось 2L с пазами"
+          "Вставьте красную ось наполовину.",
+          "Сверху должна выступать часть оси длиной в одно отверстие."
         ],
         [
-          "1 × Achse 2L mit Kerben"
+          "Schiebe die rote Achse zur Hälfte hinein.",
+          "Lass oben eine Lochbreite über dem Verbinder frei."
         ]
       ],
       "eye": [
@@ -5474,7 +5596,19 @@
         98
       ],
       "page": 33,
-      "sourceStep": 26
+      "sourceStep": 26,
+      "detail": {
+        "kind": "cutaway",
+        "axis": 99,
+        "show": [
+          97
+        ],
+        "eye": [
+          0,
+          0,
+          1
+        ]
+      }
     },
     {
       "id": "fit-100",
@@ -6535,7 +6669,7 @@
         123,
         124
       ],
-      "page": 40,
+      "page": 41,
       "sourceStep": 33
     },
     {
@@ -6751,15 +6885,19 @@
       ],
       "text": [
         [
+          "Start underneath.",
           "Push both pins in halfway."
         ],
         [
+          "Start underfra.",
           "Skyv begge stiftene halvveis inn."
         ],
         [
+          "Начинайте снизу.",
           "Вставьте оба штифта наполовину."
         ],
         [
+          "Beginne von unten.",
           "Stecke beide Stifte halb ein."
         ]
       ],
@@ -6772,7 +6910,12 @@
         130
       ],
       "page": 14,
-      "sourceStep": 35
+      "sourceStep": 35,
+      "second": [
+        -0.67,
+        0.64,
+        -1
+      ]
     },
     {
       "id": "fit-133-134",
@@ -7001,15 +7144,19 @@
       ],
       "text": [
         [
+          "Start on the far side in the main picture.",
           "Push the long end in first."
         ],
         [
+          "Start på baksiden i hovedbildet.",
           "Skyv den lange enden inn først."
         ],
         [
+          "Начинайте с дальней стороны на основном рисунке.",
           "Вставьте длинный конец первым."
         ],
         [
+          "Beginne auf der im Hauptbild abgewandten Seite.",
           "Stecke das lange Ende zuerst ein."
         ]
       ],
@@ -7073,9 +7220,9 @@
       "page": 43,
       "sourceStep": 36,
       "second": [
-        0.53,
-        0.46,
-        -0.81
+        0.39,
+        0.37,
+        0.64
       ]
     },
     {
@@ -7439,15 +7586,19 @@
       ],
       "text": [
         [
+          "Start on the far side in the main picture.",
           "Push both pins in halfway."
         ],
         [
+          "Start på baksiden i hovedbildet.",
           "Skyv begge stiftene halvveis inn."
         ],
         [
+          "Начинайте с дальней стороны на основном рисунке.",
           "Вставьте оба штифта наполовину."
         ],
         [
+          "Beginne auf der im Hauptbild abgewandten Seite.",
           "Stecke beide Stifte halb ein."
         ]
       ],
@@ -7469,7 +7620,12 @@
         151
       ],
       "page": 45,
-      "sourceStep": 38
+      "sourceStep": 38,
+      "second": [
+        0.64,
+        -0.5735764363510462,
+        0.07139380484326945
+      ]
     },
     {
       "id": "fit-154",
@@ -7478,22 +7634,22 @@
       ],
       "text": [
         [
-          "1 × Beam 3L"
+          "Press the 3-hole beam onto both pin tips."
         ],
         [
-          "1 × Bjelke 3L"
+          "Trykk bjelken med 3 hull inn på begge stiftene."
         ],
         [
-          "1 × Балка 3L"
+          "Наденьте балку с 3 отверстиями на оба штифта."
         ],
         [
-          "1 × Träger 3L"
+          "Drücke den Balken mit 3 Löchern auf beide Stifte."
         ]
       ],
       "eye": [
-        0.3461886130587542,
-        -0.573576436351046,
-        -0.7424038765061041
+        0.46,
+        -1,
+        0.36
       ],
       "only": [
         142,
@@ -7613,15 +7769,19 @@
       ],
       "text": [
         [
+          "Start on the far side in the main picture.",
           "Push the short end in first."
         ],
         [
+          "Start på baksiden i hovedbildet.",
           "Skyv den korte enden inn først."
         ],
         [
+          "Начинайте с дальней стороны на основном рисунке.",
           "Вставьте короткий конец первым."
         ],
         [
+          "Beginne auf der im Hauptbild abgewandten Seite.",
           "Stecke das kurze Ende zuerst ein."
         ]
       ],
@@ -7636,7 +7796,12 @@
         157
       ],
       "page": 46,
-      "sourceStep": 39
+      "sourceStep": 39,
+      "second": [
+        -0.67,
+        -0.65,
+        0.64
+      ]
     },
     {
       "id": "fit-159",
@@ -7645,15 +7810,19 @@
       ],
       "text": [
         [
+          "Start on the far side in the main picture.",
           "Push the pin in halfway."
         ],
         [
+          "Start på baksiden i hovedbildet.",
           "Skyv stiften halvveis inn."
         ],
         [
+          "Начинайте с дальней стороны на основном рисунке.",
           "Вставьте штифт наполовину."
         ],
         [
+          "Beginne auf der im Hauptbild abgewandten Seite.",
           "Stecke den Stift halb ein."
         ]
       ],
@@ -7669,7 +7838,12 @@
         158
       ],
       "page": 46,
-      "sourceStep": 39
+      "sourceStep": 39,
+      "second": [
+        -0.67,
+        -0.65,
+        0.64
+      ]
     },
     {
       "id": "fit-160",
@@ -7712,15 +7886,19 @@
       ],
       "text": [
         [
+          "Start on the far side in the main picture.",
           "Push the long end in first."
         ],
         [
+          "Start på baksiden i hovedbildet.",
           "Skyv den lange enden inn først."
         ],
         [
+          "Начинайте с дальней стороны на основном рисунке.",
           "Вставьте длинный конец первым."
         ],
         [
+          "Beginne auf der im Hauptbild abgewandten Seite.",
           "Stecke das lange Ende zuerst ein."
         ]
       ],
@@ -7738,7 +7916,12 @@
         160
       ],
       "page": 46,
-      "sourceStep": 39
+      "sourceStep": 39,
+      "second": [
+        -0.67,
+        -0.65,
+        0.64
+      ]
     },
     {
       "id": "join-155-161",
@@ -7934,15 +8117,19 @@
       ],
       "text": [
         [
+          "Start on the far side in the main picture.",
           "Push the long end in first."
         ],
         [
+          "Start på baksiden i hovedbildet.",
           "Skyv den lange enden inn først."
         ],
         [
+          "Начинайте с дальней стороны на основном рисунке.",
           "Вставьте длинный конец первым."
         ],
         [
+          "Beginne auf der im Hauptbild abgewandten Seite.",
           "Stecke das lange Ende zuerst ein."
         ]
       ],
@@ -8029,9 +8216,9 @@
       "page": 49,
       "sourceStep": 42,
       "second": [
-        -0.714180282262391,
-        0.6156614753256583,
-        -0.3330277349222512
+        -0.67,
+        0.56,
+        -0.64
       ]
     },
     {
@@ -8238,7 +8425,7 @@
         162,
         163
       ],
-      "page": 49,
+      "page": 50,
       "sourceStep": 42
     },
     {
@@ -8343,7 +8530,7 @@
         163,
         164
       ],
-      "page": 49,
+      "page": 50,
       "sourceStep": 42
     },
     {
@@ -8460,15 +8647,19 @@
       ],
       "text": [
         [
+          "Start on the far side in the main picture.",
           "Push both pins in halfway."
         ],
         [
+          "Start på baksiden i hovedbildet.",
           "Skyv begge stiftene halvveis inn."
         ],
         [
+          "Начинайте с дальней стороны на основном рисунке.",
           "Вставьте оба штифта наполовину."
         ],
         [
+          "Beginne auf der im Hauptbild abgewandten Seite.",
           "Stecke beide Stifte halb ein."
         ]
       ],
@@ -8558,7 +8749,12 @@
         166
       ],
       "page": 51,
-      "sourceStep": 43
+      "sourceStep": 43,
+      "second": [
+        0.64,
+        0.8191520442889918,
+        0.3289899283371656
+      ]
     },
     {
       "id": "fit-169",
@@ -8567,22 +8763,22 @@
       ],
       "text": [
         [
-          "1 × L beam 3 × 5"
+          "Stand the long arm up at the outer edge of the frame, away from the motor."
         ],
         [
-          "1 × L-bjelke 3 × 5"
+          "Sett den lange armen opp langs ytterkanten av rammen, vekk fra motoren."
         ],
         [
-          "1 × Г-балка 3 × 5"
+          "Расположите длинное плечо вертикально у внешнего края рамы, дальше от мотора."
         ],
         [
-          "1 × L-Träger 3 × 5"
+          "Richte den langen Arm am äußeren Rahmenrand nach oben, vom Motor weg."
         ]
       ],
       "eye": [
-        -0.46984631039295427,
-        0.8191520442889918,
-        0.3289899283371656
+        0.55,
+        -0.28,
+        0.96
       ],
       "only": [
         89,
@@ -8666,7 +8862,7 @@
         167,
         168
       ],
-      "page": 51,
+      "page": 52,
       "sourceStep": 43
     },
     {
@@ -8776,7 +8972,7 @@
         168,
         169
       ],
-      "page": 51,
+      "page": 53,
       "sourceStep": 43,
       "detail": {
         "kind": "cutaway",
@@ -8803,16 +8999,20 @@
       ],
       "text": [
         [
-          "Face the deep recess away from the motor. Leave half a hole for the bush."
+          "Face the deep recess away from the motor.",
+          "Leave half a hole for the bush."
         ],
         [
-          "Vend den dype fordypningen bort fra motoren. La det være et halvt hull til hylsen."
+          "Vend den dype fordypningen bort fra motoren.",
+          "La det være et halvt hull til hylsen."
         ],
         [
-          "Поверните глубокую выемку от мотора. Оставьте полделения для втулки."
+          "Поверните глубокую выемку от мотора.",
+          "Оставьте полделения для втулки."
         ],
         [
-          "Die tiefe Mulde zeigt vom Motor weg. Lass eine halbe Lochbreite für die Buchse frei."
+          "Die tiefe Mulde zeigt vom Motor weg.",
+          "Lass eine halbe Lochbreite für die Buchse frei."
         ]
       ],
       "eye": [
@@ -9144,7 +9344,7 @@
         171,
         172
       ],
-      "page": 54,
+      "page": 55,
       "sourceStep": 44
     },
     {
@@ -9154,16 +9354,20 @@
       ],
       "text": [
         [
-          "Face the deep recess away from the motor. Leave half a hole for the bush."
+          "Face the deep recess away from the motor.",
+          "Leave half a hole for the bush."
         ],
         [
-          "Vend den dype fordypningen bort fra motoren. La det være et halvt hull til hylsen."
+          "Vend den dype fordypningen bort fra motoren.",
+          "La det være et halvt hull til hylsen."
         ],
         [
-          "Поверните глубокую выемку от мотора. Оставьте полделения для втулки."
+          "Поверните глубокую выемку от мотора.",
+          "Оставьте полделения для втулки."
         ],
         [
-          "Die tiefe Mulde zeigt vom Motor weg. Lass eine halbe Lochbreite für die Buchse frei."
+          "Die tiefe Mulde zeigt vom Motor weg.",
+          "Lass eine halbe Lochbreite für die Buchse frei."
         ]
       ],
       "eye": [
@@ -9258,7 +9462,7 @@
         172,
         173
       ],
-      "page": 54,
+      "page": 56,
       "sourceStep": 44,
       "turned": [
         174
@@ -9376,7 +9580,7 @@
         173,
         174
       ],
-      "page": 54,
+      "page": 56,
       "sourceStep": 44,
       "slide": [
         [
@@ -9680,7 +9884,7 @@
         0.56,
         -1
       ],
-      "page": 59,
+      "page": 60,
       "sourceStep": 47
     },
     {
@@ -9708,7 +9912,7 @@
         0.56,
         -1
       ],
-      "page": 59,
+      "page": 61,
       "sourceStep": 47
     },
     {
@@ -9763,7 +9967,7 @@
         0.56,
         -1
       ],
-      "page": 62,
+      "page": 63,
       "sourceStep": 48
     },
     {
@@ -9790,7 +9994,7 @@
         0.56,
         -1
       ],
-      "page": 62,
+      "page": 64,
       "sourceStep": 48
     },
     {
@@ -9818,7 +10022,10 @@
         0.56,
         -1
       ],
-      "page": 65,
+      "page": [
+        65,
+        66
+      ],
       "sourceStep": 49
     },
     {
@@ -9828,16 +10035,20 @@
       ],
       "text": [
         [
-          "1 × Axle 5L"
+          "Push the 5L axle through the bent beam only.",
+          "Leave four holes sticking out towards you."
         ],
         [
-          "1 × Aksel 5L"
+          "Skyv 5L-akslingen bare gjennom den bøyde bjelken.",
+          "La fire hull stikke ut mot deg."
         ],
         [
-          "1 × Ось 5L"
+          "Проденьте ось 5L только через изогнутую балку.",
+          "Оставьте с вашей стороны конец длиной в четыре отверстия."
         ],
         [
-          "1 × Achse 5L"
+          "Schiebe die 5L-Achse nur durch den gebogenen Balken.",
+          "Lass vier Lochbreiten zu dir hin herausragen."
         ]
       ],
       "eye": [
@@ -9845,8 +10056,22 @@
         0.56,
         -1
       ],
-      "page": 65,
-      "sourceStep": 49
+      "page": 67,
+      "sourceStep": 49,
+      "detail": {
+        "kind": "cutaway",
+        "axis": 188,
+        "show": [
+          179,
+          184
+        ],
+        "eye": [
+          1,
+          0,
+          0
+        ],
+        "overhang": 28
+      }
     },
     {
       "id": "fit-189",
@@ -9855,16 +10080,20 @@
       ],
       "text": [
         [
-          "1 × Axle 5L"
+          "Push the 5L axle through the bent beam only.",
+          "Leave four holes sticking out towards you."
         ],
         [
-          "1 × Aksel 5L"
+          "Skyv 5L-akslingen bare gjennom den bøyde bjelken.",
+          "La fire hull stikke ut mot deg."
         ],
         [
-          "1 × Ось 5L"
+          "Проденьте ось 5L только через изогнутую балку.",
+          "Оставьте с вашей стороны конец длиной в четыре отверстия."
         ],
         [
-          "1 × Achse 5L"
+          "Schiebe die 5L-Achse nur durch den gebogenen Balken.",
+          "Lass vier Lochbreiten zu dir hin herausragen."
         ]
       ],
       "eye": [
@@ -9872,8 +10101,22 @@
         0.56,
         -1
       ],
-      "page": 65,
-      "sourceStep": 49
+      "page": 67,
+      "sourceStep": 49,
+      "detail": {
+        "kind": "cutaway",
+        "axis": 189,
+        "show": [
+          179,
+          185
+        ],
+        "eye": [
+          1,
+          0,
+          0
+        ],
+        "overhang": 28
+      }
     },
     {
       "id": "fit-190",
@@ -9926,7 +10169,7 @@
         0.56,
         -1
       ],
-      "page": 68,
+      "page": 69,
       "sourceStep": 50
     },
     {
@@ -9953,7 +10196,7 @@
         0.56,
         -1
       ],
-      "page": 68,
+      "page": 70,
       "sourceStep": 50
     },
     {
@@ -10007,7 +10250,7 @@
         0.56,
         -1
       ],
-      "page": 71,
+      "page": 72,
       "sourceStep": 51
     },
     {
@@ -10035,7 +10278,7 @@
         0.56,
         -1
       ],
-      "page": 71,
+      "page": 73,
       "sourceStep": 51
     },
     {
@@ -10090,7 +10333,7 @@
         0.56,
         -1
       ],
-      "page": 74,
+      "page": 75,
       "sourceStep": 52
     },
     {
@@ -10117,7 +10360,7 @@
         0.56,
         -1
       ],
-      "page": 74,
+      "page": 76,
       "sourceStep": 52
     },
     {
@@ -10172,7 +10415,7 @@
         0.56,
         -1
       ],
-      "page": 77,
+      "page": 78,
       "sourceStep": 53
     },
     {
@@ -10199,7 +10442,7 @@
         0.56,
         -1
       ],
-      "page": 77,
+      "page": 79,
       "sourceStep": 53
     },
     {
@@ -10254,7 +10497,7 @@
         0.56,
         -1
       ],
-      "page": 80,
+      "page": 81,
       "sourceStep": 54
     },
     {
@@ -10264,16 +10507,16 @@
       ],
       "text": [
         [
-          "Hold the bush between the supports for the next axle."
+          "Hold the bush in the gap farthest from the touch sensor side until step 179."
         ],
         [
-          "Hold hylsen mellom støttene for neste aksling."
+          "Hold hylsen i åpningen lengst fra siden med trykksensoren til trinn 179."
         ],
         [
-          "Держите втулку между опорами до установки оси."
+          "Держите втулку в зазоре, самом дальнем от стороны с датчиком касания, до шага 179."
         ],
         [
-          "Halte die Buchse für die nächste Achse zwischen den Stützen."
+          "Halte die Buchse bis Schritt 179 in der Lücke, die am weitesten von der Tasterseite entfernt ist."
         ]
       ],
       "eye": [
@@ -10281,7 +10524,7 @@
         0.37,
         -0.92
       ],
-      "page": 80,
+      "page": 82,
       "sourceStep": 54,
       "slide": [
         [
@@ -10296,9 +10539,9 @@
         ]
       ],
       "second": [
-        -0.08,
-        0.37,
-        -0.92
+        1,
+        -0.12,
+        0.03
       ]
     },
     {
@@ -10374,7 +10617,7 @@
         -0.65,
         -1
       ],
-      "page": 83,
+      "page": 84,
       "sourceStep": 55
     },
     {
@@ -10401,7 +10644,7 @@
         -0.65,
         -1
       ],
-      "page": 83,
+      "page": 84,
       "sourceStep": 55
     },
     {
@@ -10428,7 +10671,7 @@
         -0.35,
         -0.53
       ],
-      "page": 83,
+      "page": 85,
       "sourceStep": 55,
       "second": [
         0.35,
@@ -10443,16 +10686,16 @@
       ],
       "text": [
         [
-          "Hold the bush between the supports for the next axle."
+          "Hold the bush in the gap farthest from the touch sensor side until step 184."
         ],
         [
-          "Hold hylsen mellom støttene for neste aksling."
+          "Hold hylsen i åpningen lengst fra siden med trykksensoren til trinn 184."
         ],
         [
-          "Держите втулку между опорами до установки оси."
+          "Держите втулку в зазоре, самом дальнем от стороны с датчиком касания, до шага 184."
         ],
         [
-          "Halte die Buchse für die nächste Achse zwischen den Stützen."
+          "Halte die Buchse bis Schritt 184 in der Lücke, die am weitesten von der Tasterseite entfernt ist."
         ]
       ],
       "eye": [
@@ -10463,9 +10706,9 @@
       "page": 86,
       "sourceStep": 56,
       "second": [
-        -0.08080939750840484,
-        0.37460659341591207,
-        -0.9236556400757018
+        -1,
+        -0.12,
+        0.03
       ],
       "slide": [
         [
@@ -10504,7 +10747,7 @@
         -0.573576436351046,
         -0.7424038765061041
       ],
-      "page": 86,
+      "page": 87,
       "sourceStep": 56,
       "detail": {
         "kind": "cutaway",
@@ -10604,7 +10847,7 @@
         0.56,
         1
       ],
-      "page": 88,
+      "page": 89,
       "sourceStep": 57
     },
     {
@@ -10669,16 +10912,24 @@
       ],
       "text": [
         [
-          "Lower the beam into the open frames. Slide it back one hole onto the three pins."
+          "Lower the beam into the open frames.",
+          "Slide it back one hole onto the three pins.",
+          "Use holes 1, 8 and 15."
         ],
         [
-          "Senk bjelken ned i de åpne rammene. Skyv den ett hull bakover på de tre stiftene."
+          "Senk bjelken ned i de åpne rammene.",
+          "Skyv den ett hull bakover på de tre stiftene.",
+          "Bruk hull 1, 8 og 15."
         ],
         [
-          "Опустите балку в открытые рамы. Сдвиньте её на одно отверстие назад на три штифта."
+          "Опустите балку в открытые рамы.",
+          "Сдвиньте её на одно отверстие назад на три штифта.",
+          "Используйте отверстия 1, 8 и 15."
         ],
         [
-          "Senke den Balken in die offenen Rahmen. Schiebe ihn ein Loch zurück auf die drei Stifte."
+          "Senke den Balken in die offenen Rahmen.",
+          "Schiebe ihn ein Loch zurück auf die drei Stifte.",
+          "Nimm die Löcher 1, 8 und 15."
         ]
       ],
       "eye": [
@@ -10686,7 +10937,7 @@
         0.819,
         0.5198
       ],
-      "page": 90,
+      "page": 91,
       "sourceStep": 58,
       "slide": [
         [
@@ -10902,16 +11153,24 @@
       ],
       "text": [
         [
-          "Lower this beam into the gap. Hold it there for the next two pins."
+          "Lower this beam into the gap.",
+          "Hold it through step 196.",
+          "The red pins in step 197 will hold it."
         ],
         [
-          "Senk bjelken ned i åpningen. Hold den på plass for de neste to stiftene."
+          "Senk bjelken ned i åpningen.",
+          "Hold den fast gjennom trinn 196.",
+          "De røde stiftene i trinn 197 holder den på plass."
         ],
         [
-          "Опустите балку в проём. Удерживайте её, пока не вставите два штифта."
+          "Опустите балку в зазор.",
+          "Продолжайте держать её на шаге 196.",
+          "Красные штифты на шаге 197 её закрепят."
         ],
         [
-          "Senke den Balken in die Lücke. Halte ihn fest, bis die nächsten zwei Stifte sitzen."
+          "Senke den Balken in die Lücke.",
+          "Halte ihn auch in Schritt 196 fest.",
+          "Die roten Stifte in Schritt 197 halten ihn fest."
         ]
       ],
       "eye": [
@@ -10919,7 +11178,7 @@
         0.56,
         1
       ],
-      "page": 93,
+      "page": 94,
       "sourceStep": 60,
       "slide": [
         [
@@ -10959,7 +11218,7 @@
         0.56,
         1
       ],
-      "page": 93,
+      "page": 95,
       "sourceStep": 60
     },
     {
@@ -11096,7 +11355,7 @@
         0.56,
         1
       ],
-      "page": 97,
+      "page": 98,
       "sourceStep": 62
     },
     {
@@ -11106,15 +11365,19 @@
       ],
       "text": [
         [
+          "Start from above.",
           "Push the cross end in first."
         ],
         [
+          "Start ovenfra.",
           "Skyv kryssenden inn først."
         ],
         [
+          "Начинайте сверху.",
           "Вставьте крестообразный конец первым."
         ],
         [
+          "Beginne von oben.",
           "Stecke das Kreuzende zuerst ein."
         ]
       ],
@@ -11123,8 +11386,13 @@
         0.56,
         1
       ],
-      "page": 97,
-      "sourceStep": 62
+      "page": 98,
+      "sourceStep": 62,
+      "second": [
+        -0.67,
+        -0.64,
+        1
+      ]
     },
     {
       "id": "fit-241",
@@ -11160,15 +11428,19 @@
       ],
       "text": [
         [
+          "Start from above.",
           "Push the cross end in first."
         ],
         [
+          "Start ovenfra.",
           "Skyv kryssenden inn først."
         ],
         [
+          "Начинайте сверху.",
           "Вставьте крестообразный конец первым."
         ],
         [
+          "Beginne von oben.",
           "Stecke das Kreuzende zuerst ein."
         ]
       ],
@@ -11178,7 +11450,12 @@
         1
       ],
       "page": 99,
-      "sourceStep": 63
+      "sourceStep": 63,
+      "second": [
+        -0.67,
+        -0.64,
+        1
+      ]
     },
     {
       "id": "fit-243",
@@ -11204,7 +11481,7 @@
         0.56,
         1
       ],
-      "page": 99,
+      "page": 100,
       "sourceStep": 63
     },
     {
@@ -11232,7 +11509,7 @@
         0.56,
         1
       ],
-      "page": 99,
+      "page": 101,
       "sourceStep": 63,
       "second": [
         -0.391844828931057,
@@ -11276,15 +11553,19 @@
       ],
       "text": [
         [
+          "Start underneath.",
           "Push the round end in first."
         ],
         [
+          "Start underfra.",
           "Skyv den runde enden inn først."
         ],
         [
+          "Начинайте снизу.",
           "Вставьте круглый конец первым."
         ],
         [
+          "Beginne von unten.",
           "Stecke das runde Ende zuerst ein."
         ]
       ],
@@ -11297,7 +11578,12 @@
         246
       ],
       "page": 102,
-      "sourceStep": 64
+      "sourceStep": 64,
+      "second": [
+        -0.67,
+        0.64,
+        -1
+      ]
     },
     {
       "id": "fit-249-250",
@@ -11307,15 +11593,19 @@
       ],
       "text": [
         [
+          "Start underneath.",
           "Push the round end in first."
         ],
         [
+          "Start underfra.",
           "Skyv den runde enden inn først."
         ],
         [
+          "Начинайте снизу.",
           "Вставьте круглый конец первым."
         ],
         [
+          "Beginne von unten.",
           "Stecke das runde Ende zuerst ein."
         ]
       ],
@@ -11330,7 +11620,12 @@
         248
       ],
       "page": 102,
-      "sourceStep": 64
+      "sourceStep": 64,
+      "second": [
+        -0.67,
+        0.64,
+        -1
+      ]
     },
     {
       "id": "fit-251-252",
@@ -11340,15 +11635,19 @@
       ],
       "text": [
         [
+          "Start underneath.",
           "Push the round end in first."
         ],
         [
+          "Start underfra.",
           "Skyv den runde enden inn først."
         ],
         [
+          "Начинайте снизу.",
           "Вставьте круглый конец первым."
         ],
         [
+          "Beginne von unten.",
           "Stecke das runde Ende zuerst ein."
         ]
       ],
@@ -11365,7 +11664,12 @@
         250
       ],
       "page": 102,
-      "sourceStep": 64
+      "sourceStep": 64,
+      "second": [
+        -0.67,
+        0.64,
+        -1
+      ]
     },
     {
       "id": "fit-253",
@@ -12132,16 +12436,24 @@
       "refs": [],
       "text": [
         [
-          "Hold the two rails. Lift the EV3 off all four pins."
+          "Hold the two rails.",
+          "Lift the EV3 off all four pins.",
+          "Leave both speaker pins in the EV3, even when hidden in the next pictures."
         ],
         [
-          "Hold begge skinnene. Løft EV3 av alle fire stiftene."
+          "Hold begge skinnene.",
+          "Løft EV3 av alle fire stiftene.",
+          "La de to stiftene ved høyttaleren stå i EV3 selv om de ikke vises på de neste bildene."
         ],
         [
-          "Держите обе направляющие. Снимите EV3 с четырёх штифтов."
+          "Держите обе направляющие.",
+          "Снимите EV3 с четырёх штифтов.",
+          "Оставьте в EV3 оба штифта у динамика. На следующих рисунках они скрыты."
         ],
         [
-          "Halte beide Schienen fest. Hebe den EV3 von den vier Stiften ab."
+          "Halte beide Schienen fest.",
+          "Hebe den EV3 von den vier Stiften ab.",
+          "Lass die beiden Stifte am Lautsprecher im EV3, auch wenn die nächsten Bilder sie ausblenden."
         ]
       ],
       "eye": [
@@ -12175,16 +12487,20 @@
       "refs": [],
       "text": [
         [
-          "Squeeze both tabs. Lift off the AA lid."
+          "Squeeze both tabs.",
+          "Lift off the AA lid."
         ],
         [
-          "Klem inn begge låsene. Løft av AA-lokket."
+          "Klem inn begge låsene.",
+          "Løft av AA-lokket."
         ],
         [
-          "Сожмите обе защёлки. Снимите крышку отсека AA."
+          "Сожмите обе защёлки.",
+          "Снимите крышку отсека AA."
         ],
         [
-          "Drücke beide Laschen zusammen. Hebe den Batteriedeckel ab."
+          "Drücke beide Laschen zusammen.",
+          "Hebe den Batteriedeckel ab."
         ]
       ],
       "eye": [
@@ -12257,16 +12573,20 @@
       "refs": [],
       "text": [
         [
-          "Clip the lid shut. Put everything back in reverse order."
+          "Clip the lid shut.",
+          "Put everything back in reverse order."
         ],
         [
-          "Klikk lokket på plass. Sett alt tilbake i omvendt rekkefølge."
+          "Klikk lokket på plass.",
+          "Sett alt tilbake i omvendt rekkefølge."
         ],
         [
-          "Защёлкните крышку. Соберите всё в обратном порядке."
+          "Защёлкните крышку.",
+          "Соберите всё в обратном порядке."
         ],
         [
-          "Raste den Deckel ein. Baue alles in umgekehrter Reihenfolge zusammen."
+          "Raste den Deckel ein.",
+          "Baue alles in umgekehrter Reihenfolge zusammen."
         ]
       ],
       "eye": [

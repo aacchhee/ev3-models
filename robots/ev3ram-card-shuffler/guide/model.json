@@ -13,10 +13,10 @@
   "optional": "",
   "boxed": true,
   "credit": [
-    "Design by EV3 Robots and More. Redrawn by Brick Studio. New steps and wiring. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).",
-    "Modell av EV3 Robots and More. Tegnet på nytt av Brick Studio. Nye trinn og kabler. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).",
-    "Модель EV3 Robots and More. Новые иллюстрации Brick Studio. Новые шаги и подключение. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).",
-    "Modell von EV3 Robots and More. Neu gezeichnet von Brick Studio. Neue Schritte und Kabelführung. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0)."
+    "© 2018 EV3 Robots and More · Brick Studio redrew and split the steps and added wiring, battery instructions and the program. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).",
+    "© 2018 EV3 Robots and More · Brick Studio tegnet trinnene på nytt, delte dem opp og la til kabling, batteribytte og program. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).",
+    "© 2018 EV3 Robots and More · В Brick Studio перерисовали и разделили шаги, добавили подключение кабелей, замену батареек и программу. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).",
+    "© 2018 EV3 Robots and More · Brick Studio zeichnete die Schritte neu, teilte sie auf und ergänzte Verkabelung, Batteriewechsel und Programm. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0)."
   ],
   "use": [
     [
@@ -115,12 +115,13 @@
     },
     {
       "text": [
-        "1 × Notched axle 2L",
-        "1 × Aksel 2L med spor",
-        "1 × Ось 2L с пазами",
-        "1 × Achse 2L mit Kerben"
+        "Push the red axle halfway in.\nLeave one hole sticking out above the connector.",
+        "Skyv den røde akslingen halvveis inn.\nLa ett hull stikke opp over koblingen.",
+        "Вставьте красную ось наполовину.\nСверху должна выступать часть оси длиной в одно отверстие.",
+        "Schiebe die rote Achse zur Hälfte hinein.\nLass oben eine Lochbreite über dem Verbinder frei."
       ],
-      "parts": "32062-4:1"
+      "parts": "32062-4:1",
+      "detail": 1
     },
     {
       "text": [
@@ -360,12 +361,13 @@
     },
     {
       "text": [
-        "Push both pins in halfway.",
-        "Skyv begge stiftene halvveis inn.",
-        "Вставьте оба штифта наполовину.",
-        "Stecke beide Stifte halb ein."
+        "Start underneath.\nPush both pins in halfway.",
+        "Start underfra.\nSkyv begge stiftene halvveis inn.",
+        "Начинайте снизу.\nВставьте оба штифта наполовину.",
+        "Beginne von unten.\nStecke beide Stifte halb ein."
       ],
-      "parts": "2780-0:2"
+      "parts": "2780-0:2",
+      "detail": 1
     },
     {
       "text": [
@@ -414,12 +416,13 @@
     },
     {
       "text": [
-        "Push the long end in first.",
-        "Skyv den lange enden inn først.",
-        "Вставьте длинный конец первым.",
-        "Stecke das lange Ende zuerst ein."
+        "Start on the far side in the main picture.\nPush the long end in first.",
+        "Start på baksiden i hovedbildet.\nSkyv den lange enden inn først.",
+        "Начинайте с дальней стороны на основном рисунке.\nВставьте длинный конец первым.",
+        "Beginne auf der im Hauptbild abgewandten Seite.\nStecke das lange Ende zuerst ein."
       ],
-      "parts": "6558-1:2"
+      "parts": "6558-1:2",
+      "detail": 1
     },
     {
       "text": [
@@ -441,21 +444,23 @@
     },
     {
       "text": [
-        "Push both pins in halfway.",
-        "Skyv begge stiftene halvveis inn.",
-        "Вставьте оба штифта наполовину.",
-        "Stecke beide Stifte halb ein."
+        "Start on the far side in the main picture.\nPush both pins in halfway.",
+        "Start på baksiden i hovedbildet.\nSkyv begge stiftene halvveis inn.",
+        "Начинайте с дальней стороны на основном рисунке.\nВставьте оба штифта наполовину.",
+        "Beginne auf der im Hauptbild abgewandten Seite.\nStecke beide Stifte halb ein."
       ],
-      "parts": "2780-0:2"
+      "parts": "2780-0:2",
+      "detail": 1
     },
     {
       "text": [
-        "Push the short end in first.",
-        "Skyv den korte enden inn først.",
-        "Вставьте короткий конец первым.",
-        "Stecke das kurze Ende zuerst ein."
+        "Start on the far side in the main picture.\nPush the short end in first.",
+        "Start på baksiden i hovedbildet.\nSkyv den korte enden inn først.",
+        "Начинайте с дальней стороны на основном рисунке.\nВставьте короткий конец первым.",
+        "Beginne auf der im Hauptbild abgewandten Seite.\nStecke das kurze Ende zuerst ein."
       ],
-      "parts": "6558-1:2"
+      "parts": "6558-1:2",
+      "detail": 1
     },
     {
       "text": [
@@ -468,21 +473,23 @@
     },
     {
       "text": [
-        "Push the short end in first.",
-        "Skyv den korte enden inn først.",
-        "Вставьте короткий конец первым.",
-        "Stecke das kurze Ende zuerst ein."
+        "Start on the far side in the main picture.\nPush the short end in first.",
+        "Start på baksiden i hovedbildet.\nSkyv den korte enden inn først.",
+        "Начинайте с дальней стороны на основном рисунке.\nВставьте короткий конец первым.",
+        "Beginne auf der im Hauptbild abgewandten Seite.\nStecke das kurze Ende zuerst ein."
       ],
-      "parts": "6558-1:1"
+      "parts": "6558-1:1",
+      "detail": 1
     },
     {
       "text": [
-        "Push the pin in halfway.",
-        "Skyv stiften halvveis inn.",
-        "Вставьте штифт наполовину.",
-        "Stecke den Stift halb ein."
+        "Start on the far side in the main picture.\nPush the pin in halfway.",
+        "Start på baksiden i hovedbildet.\nSkyv stiften halvveis inn.",
+        "Начинайте с дальней стороны на основном рисунке.\nВставьте штифт наполовину.",
+        "Beginne auf der im Hauptbild abgewandten Seite.\nStecke den Stift halb ein."
       ],
-      "parts": "2780-0:1"
+      "parts": "2780-0:1",
+      "detail": 1
     },
     {
       "text": [
@@ -513,10 +520,10 @@
     },
     {
       "text": [
-        "1 × Beam 3L",
-        "1 × Bjelke 3L",
-        "1 × Балка 3L",
-        "1 × Träger 3L"
+        "Press the 3-hole beam onto both pin tips.",
+        "Trykk bjelken med 3 hull inn på begge stiftene.",
+        "Наденьте балку с 3 отверстиями на оба штифта.",
+        "Drücke den Balken mit 3 Löchern auf beide Stifte."
       ],
       "parts": "32523-0:1"
     },
@@ -550,21 +557,23 @@
     },
     {
       "text": [
-        "Push the pin in halfway.",
-        "Skyv stiften halvveis inn.",
-        "Вставьте штифт наполовину.",
-        "Stecke den Stift halb ein."
+        "Start on the far side in the main picture.\nPush the pin in halfway.",
+        "Start på baksiden i hovedbildet.\nSkyv stiften halvveis inn.",
+        "Начинайте с дальней стороны на основном рисунке.\nВставьте штифт наполовину.",
+        "Beginne auf der im Hauptbild abgewandten Seite.\nStecke den Stift halb ein."
       ],
-      "parts": "2780-0:1"
+      "parts": "2780-0:1",
+      "detail": 1
     },
     {
       "text": [
-        "Push the short end in first.",
-        "Skyv den korte enden inn først.",
-        "Вставьте короткий конец первым.",
-        "Stecke das kurze Ende zuerst ein."
+        "Start on the far side in the main picture.\nPush the short end in first.",
+        "Start på baksiden i hovedbildet.\nSkyv den korte enden inn først.",
+        "Начинайте с дальней стороны на основном рисунке.\nВставьте короткий конец первым.",
+        "Beginne auf der im Hauptbild abgewandten Seite.\nStecke das kurze Ende zuerst ein."
       ],
-      "parts": "6558-1:1"
+      "parts": "6558-1:1",
+      "detail": 1
     },
     {
       "text": [
@@ -577,12 +586,13 @@
     },
     {
       "text": [
-        "Push the long end in first.",
-        "Skyv den lange enden inn først.",
-        "Вставьте длинный конец первым.",
-        "Stecke das lange Ende zuerst ein."
+        "Start on the far side in the main picture.\nPush the long end in first.",
+        "Start på baksiden i hovedbildet.\nSkyv den lange enden inn først.",
+        "Начинайте с дальней стороны на основном рисунке.\nВставьте длинный конец первым.",
+        "Beginne auf der im Hauptbild abgewandten Seite.\nStecke das lange Ende zuerst ein."
       ],
-      "parts": "6558-1:1"
+      "parts": "6558-1:1",
+      "detail": 1
     },
     {
       "text": [
@@ -605,10 +615,10 @@
     },
     {
       "text": [
-        "Push the long end in first.",
-        "Skyv den lange enden inn først.",
-        "Вставьте длинный конец первым.",
-        "Stecke das lange Ende zuerst ein."
+        "Start on the far side in the main picture.\nPush the long end in first.",
+        "Start på baksiden i hovedbildet.\nSkyv den lange enden inn først.",
+        "Начинайте с дальней стороны на основном рисунке.\nВставьте длинный конец первым.",
+        "Beginne auf der im Hauptbild abgewandten Seite.\nStecke das lange Ende zuerst ein."
       ],
       "parts": "6558-1:1",
       "detail": 1
@@ -651,19 +661,20 @@
     },
     {
       "text": [
-        "Push both pins in halfway.",
-        "Skyv begge stiftene halvveis inn.",
-        "Вставьте оба штифта наполовину.",
-        "Stecke beide Stifte halb ein."
+        "Start on the far side in the main picture.\nPush both pins in halfway.",
+        "Start på baksiden i hovedbildet.\nSkyv begge stiftene halvveis inn.",
+        "Начинайте с дальней стороны на основном рисунке.\nВставьте оба штифта наполовину.",
+        "Beginne auf der im Hauptbild abgewandten Seite.\nStecke beide Stifte halb ein."
       ],
-      "parts": "2780-0:2"
+      "parts": "2780-0:2",
+      "detail": 1
     },
     {
       "text": [
-        "1 × L beam 3 × 5",
-        "1 × L-bjelke 3 × 5",
-        "1 × Г-балка 3 × 5",
-        "1 × L-Träger 3 × 5"
+        "Stand the long arm up at the outer edge of the frame, away from the motor.",
+        "Sett den lange armen opp langs ytterkanten av rammen, vekk fra motoren.",
+        "Расположите длинное плечо вертикально у внешнего края рамы, дальше от мотора.",
+        "Richte den langen Arm am äußeren Rahmenrand nach oben, vom Motor weg."
       ],
       "parts": "32526-0:1"
     },
@@ -679,10 +690,10 @@
     },
     {
       "text": [
-        "Face the deep recess away from the motor. Leave half a hole for the bush.",
-        "Vend den dype fordypningen bort fra motoren. La det være et halvt hull til hylsen.",
-        "Поверните глубокую выемку от мотора. Оставьте полделения для втулки.",
-        "Die tiefe Mulde zeigt vom Motor weg. Lass eine halbe Lochbreite für die Buchse frei."
+        "Face the deep recess away from the motor.\nLeave half a hole for the bush.",
+        "Vend den dype fordypningen bort fra motoren.\nLa det være et halvt hull til hylsen.",
+        "Поверните глубокую выемку от мотора.\nОставьте полделения для втулки.",
+        "Die tiefe Mulde zeigt vom Motor weg.\nLass eine halbe Lochbreite für die Buchse frei."
       ],
       "parts": "56145-0:1"
     },
@@ -706,10 +717,10 @@
     },
     {
       "text": [
-        "Face the deep recess away from the motor. Leave half a hole for the bush.",
-        "Vend den dype fordypningen bort fra motoren. La det være et halvt hull til hylsen.",
-        "Поверните глубокую выемку от мотора. Оставьте полделения для втулки.",
-        "Die tiefe Mulde zeigt vom Motor weg. Lass eine halbe Lochbreite für die Buchse frei."
+        "Face the deep recess away from the motor.\nLeave half a hole for the bush.",
+        "Vend den dype fordypningen bort fra motoren.\nLa det være et halvt hull til hylsen.",
+        "Поверните глубокую выемку от мотора.\nОставьте полделения для втулки.",
+        "Die tiefe Mulde zeigt vom Motor weg.\nLass eine halbe Lochbreite für die Buchse frei."
       ],
       "parts": "56145-0:1"
     },
@@ -814,12 +825,13 @@
     },
     {
       "text": [
-        "1 × Notched axle 2L",
-        "1 × Aksel 2L med spor",
-        "1 × Ось 2L с пазами",
-        "1 × Achse 2L mit Kerben"
+        "Push the red axle halfway in.\nLeave one hole sticking out above the connector.",
+        "Skyv den røde akslingen halvveis inn.\nLa ett hull stikke opp over koblingen.",
+        "Вставьте красную ось наполовину.\nСверху должна выступать часть оси длиной в одно отверстие.",
+        "Schiebe die rote Achse zur Hälfte hinein.\nLass oben eine Lochbreite über dem Verbinder frei."
       ],
-      "parts": "32062-4:1"
+      "parts": "32062-4:1",
+      "detail": 1
     },
     {
       "text": [
@@ -1059,12 +1071,13 @@
     },
     {
       "text": [
-        "Push both pins in halfway.",
-        "Skyv begge stiftene halvveis inn.",
-        "Вставьте оба штифта наполовину.",
-        "Stecke beide Stifte halb ein."
+        "Start underneath.\nPush both pins in halfway.",
+        "Start underfra.\nSkyv begge stiftene halvveis inn.",
+        "Начинайте снизу.\nВставьте оба штифта наполовину.",
+        "Beginne von unten.\nStecke beide Stifte halb ein."
       ],
-      "parts": "2780-0:2"
+      "parts": "2780-0:2",
+      "detail": 1
     },
     {
       "text": [
@@ -1113,10 +1126,10 @@
     },
     {
       "text": [
-        "Push the long end in first.",
-        "Skyv den lange enden inn først.",
-        "Вставьте длинный конец первым.",
-        "Stecke das lange Ende zuerst ein."
+        "Start on the far side in the main picture.\nPush the long end in first.",
+        "Start på baksiden i hovedbildet.\nSkyv den lange enden inn først.",
+        "Начинайте с дальней стороны на основном рисунке.\nВставьте длинный конец первым.",
+        "Beginne auf der im Hauptbild abgewandten Seite.\nStecke das lange Ende zuerst ein."
       ],
       "parts": "6558-1:2",
       "detail": 1
@@ -1204,19 +1217,20 @@
     },
     {
       "text": [
-        "Push both pins in halfway.",
-        "Skyv begge stiftene halvveis inn.",
-        "Вставьте оба штифта наполовину.",
-        "Stecke beide Stifte halb ein."
+        "Start on the far side in the main picture.\nPush both pins in halfway.",
+        "Start på baksiden i hovedbildet.\nSkyv begge stiftene halvveis inn.",
+        "Начинайте с дальней стороны на основном рисунке.\nВставьте оба штифта наполовину.",
+        "Beginne auf der im Hauptbild abgewandten Seite.\nStecke beide Stifte halb ein."
       ],
-      "parts": "2780-0:2"
+      "parts": "2780-0:2",
+      "detail": 1
     },
     {
       "text": [
-        "1 × Beam 3L",
-        "1 × Bjelke 3L",
-        "1 × Балка 3L",
-        "1 × Träger 3L"
+        "Press the 3-hole beam onto both pin tips.",
+        "Trykk bjelken med 3 hull inn på begge stiftene.",
+        "Наденьте балку с 3 отверстиями на оба штифта.",
+        "Drücke den Balken mit 3 Löchern auf beide Stifte."
       ],
       "parts": "32523-0:1"
     },
@@ -1250,21 +1264,23 @@
     },
     {
       "text": [
-        "Push the short end in first.",
-        "Skyv den korte enden inn først.",
-        "Вставьте короткий конец первым.",
-        "Stecke das kurze Ende zuerst ein."
+        "Start on the far side in the main picture.\nPush the short end in first.",
+        "Start på baksiden i hovedbildet.\nSkyv den korte enden inn først.",
+        "Начинайте с дальней стороны на основном рисунке.\nВставьте короткий конец первым.",
+        "Beginne auf der im Hauptbild abgewandten Seite.\nStecke das kurze Ende zuerst ein."
       ],
-      "parts": "6558-1:1"
+      "parts": "6558-1:1",
+      "detail": 1
     },
     {
       "text": [
-        "Push the pin in halfway.",
-        "Skyv stiften halvveis inn.",
-        "Вставьте штифт наполовину.",
-        "Stecke den Stift halb ein."
+        "Start on the far side in the main picture.\nPush the pin in halfway.",
+        "Start på baksiden i hovedbildet.\nSkyv stiften halvveis inn.",
+        "Начинайте с дальней стороны на основном рисунке.\nВставьте штифт наполовину.",
+        "Beginne auf der im Hauptbild abgewandten Seite.\nStecke den Stift halb ein."
       ],
-      "parts": "2780-0:1"
+      "parts": "2780-0:1",
+      "detail": 1
     },
     {
       "text": [
@@ -1277,12 +1293,13 @@
     },
     {
       "text": [
-        "Push the long end in first.",
-        "Skyv den lange enden inn først.",
-        "Вставьте длинный конец первым.",
-        "Stecke das lange Ende zuerst ein."
+        "Start on the far side in the main picture.\nPush the long end in first.",
+        "Start på baksiden i hovedbildet.\nSkyv den lange enden inn først.",
+        "Начинайте с дальней стороны на основном рисунке.\nВставьте длинный конец первым.",
+        "Beginne auf der im Hauptbild abgewandten Seite.\nStecke das lange Ende zuerst ein."
       ],
-      "parts": "6558-1:1"
+      "parts": "6558-1:1",
+      "detail": 1
     },
     {
       "text": [
@@ -1305,10 +1322,10 @@
     },
     {
       "text": [
-        "Push the long end in first.",
-        "Skyv den lange enden inn først.",
-        "Вставьте длинный конец первым.",
-        "Stecke das lange Ende zuerst ein."
+        "Start on the far side in the main picture.\nPush the long end in first.",
+        "Start på baksiden i hovedbildet.\nSkyv den lange enden inn først.",
+        "Начинайте с дальней стороны на основном рисунке.\nВставьте длинный конец первым.",
+        "Beginne auf der im Hauptbild abgewandten Seite.\nStecke das lange Ende zuerst ein."
       ],
       "parts": "6558-1:1",
       "detail": 1
@@ -1351,19 +1368,20 @@
     },
     {
       "text": [
-        "Push both pins in halfway.",
-        "Skyv begge stiftene halvveis inn.",
-        "Вставьте оба штифта наполовину.",
-        "Stecke beide Stifte halb ein."
+        "Start on the far side in the main picture.\nPush both pins in halfway.",
+        "Start på baksiden i hovedbildet.\nSkyv begge stiftene halvveis inn.",
+        "Начинайте с дальней стороны на основном рисунке.\nВставьте оба штифта наполовину.",
+        "Beginne auf der im Hauptbild abgewandten Seite.\nStecke beide Stifte halb ein."
       ],
-      "parts": "2780-0:2"
+      "parts": "2780-0:2",
+      "detail": 1
     },
     {
       "text": [
-        "1 × L beam 3 × 5",
-        "1 × L-bjelke 3 × 5",
-        "1 × Г-балка 3 × 5",
-        "1 × L-Träger 3 × 5"
+        "Stand the long arm up at the outer edge of the frame, away from the motor.",
+        "Sett den lange armen opp langs ytterkanten av rammen, vekk fra motoren.",
+        "Расположите длинное плечо вертикально у внешнего края рамы, дальше от мотора.",
+        "Richte den langen Arm am äußeren Rahmenrand nach oben, vom Motor weg."
       ],
       "parts": "32526-0:1"
     },
@@ -1379,10 +1397,10 @@
     },
     {
       "text": [
-        "Face the deep recess away from the motor. Leave half a hole for the bush.",
-        "Vend den dype fordypningen bort fra motoren. La det være et halvt hull til hylsen.",
-        "Поверните глубокую выемку от мотора. Оставьте полделения для втулки.",
-        "Die tiefe Mulde zeigt vom Motor weg. Lass eine halbe Lochbreite für die Buchse frei."
+        "Face the deep recess away from the motor.\nLeave half a hole for the bush.",
+        "Vend den dype fordypningen bort fra motoren.\nLa det være et halvt hull til hylsen.",
+        "Поверните глубокую выемку от мотора.\nОставьте полделения для втулки.",
+        "Die tiefe Mulde zeigt vom Motor weg.\nLass eine halbe Lochbreite für die Buchse frei."
       ],
       "parts": "56145-0:1"
     },
@@ -1406,10 +1424,10 @@
     },
     {
       "text": [
-        "Face the deep recess away from the motor. Leave half a hole for the bush.",
-        "Vend den dype fordypningen bort fra motoren. La det være et halvt hull til hylsen.",
-        "Поверните глубокую выемку от мотора. Оставьте полделения для втулки.",
-        "Die tiefe Mulde zeigt vom Motor weg. Lass eine halbe Lochbreite für die Buchse frei."
+        "Face the deep recess away from the motor.\nLeave half a hole for the bush.",
+        "Vend den dype fordypningen bort fra motoren.\nLa det være et halvt hull til hylsen.",
+        "Поверните глубокую выемку от мотора.\nОставьте полделения для втулки.",
+        "Die tiefe Mulde zeigt vom Motor weg.\nLass eine halbe Lochbreite für die Buchse frei."
       ],
       "parts": "56145-0:1"
     },
@@ -1505,21 +1523,23 @@
     },
     {
       "text": [
-        "1 × Axle 5L",
-        "1 × Aksel 5L",
-        "1 × Ось 5L",
-        "1 × Achse 5L"
+        "Push the 5L axle through the bent beam only.\nLeave four holes sticking out towards you.",
+        "Skyv 5L-akslingen bare gjennom den bøyde bjelken.\nLa fire hull stikke ut mot deg.",
+        "Проденьте ось 5L только через изогнутую балку.\nОставьте с вашей стороны конец длиной в четыре отверстия.",
+        "Schiebe die 5L-Achse nur durch den gebogenen Balken.\nLass vier Lochbreiten zu dir hin herausragen."
       ],
-      "parts": "32073-71:1"
+      "parts": "32073-71:1",
+      "detail": 1
     },
     {
       "text": [
-        "1 × Axle 5L",
-        "1 × Aksel 5L",
-        "1 × Ось 5L",
-        "1 × Achse 5L"
+        "Push the 5L axle through the bent beam only.\nLeave four holes sticking out towards you.",
+        "Skyv 5L-akslingen bare gjennom den bøyde bjelken.\nLa fire hull stikke ut mot deg.",
+        "Проденьте ось 5L только через изогнутую балку.\nОставьте с вашей стороны конец длиной в четыре отверстия.",
+        "Schiebe die 5L-Achse nur durch den gebogenen Balken.\nLass vier Lochbreiten zu dir hin herausragen."
       ],
-      "parts": "32073-71:1"
+      "parts": "32073-71:1",
+      "detail": 1
     },
     {
       "text": [
@@ -1649,10 +1669,10 @@
     },
     {
       "text": [
-        "Hold the bush between the supports for the next axle.",
-        "Hold hylsen mellom støttene for neste aksling.",
-        "Держите втулку между опорами до установки оси.",
-        "Halte die Buchse für die nächste Achse zwischen den Stützen."
+        "Hold the bush in the gap farthest from the touch sensor side until step 179.",
+        "Hold hylsen i åpningen lengst fra siden med trykksensoren til trinn 179.",
+        "Держите втулку в зазоре, самом дальнем от стороны с датчиком касания, до шага 179.",
+        "Halte die Buchse bis Schritt 179 in der Lücke, die am weitesten von der Tasterseite entfernt ist."
       ],
       "parts": "6590-4:1",
       "detail": 1
@@ -1697,10 +1717,10 @@
     },
     {
       "text": [
-        "Hold the bush between the supports for the next axle.",
-        "Hold hylsen mellom støttene for neste aksling.",
-        "Держите втулку между опорами до установки оси.",
-        "Halte die Buchse für die nächste Achse zwischen den Stützen."
+        "Hold the bush in the gap farthest from the touch sensor side until step 184.",
+        "Hold hylsen i åpningen lengst fra siden med trykksensoren til trinn 184.",
+        "Держите втулку в зазоре, самом дальнем от стороны с датчиком касания, до шага 184.",
+        "Halte die Buchse bis Schritt 184 in der Lücke, die am weitesten von der Tasterseite entfernt ist."
       ],
       "parts": "6590-4:1",
       "detail": 1
@@ -1762,10 +1782,10 @@
     },
     {
       "text": [
-        "Lower the beam into the open frames. Slide it back one hole onto the three pins.",
-        "Senk bjelken ned i de åpne rammene. Skyv den ett hull bakover på de tre stiftene.",
-        "Опустите балку в открытые рамы. Сдвиньте её на одно отверстие назад на три штифта.",
-        "Senke den Balken in die offenen Rahmen. Schiebe ihn ein Loch zurück auf die drei Stifte."
+        "Lower the beam into the open frames.\nSlide it back one hole onto the three pins.\nUse holes 1, 8 and 15.",
+        "Senk bjelken ned i de åpne rammene.\nSkyv den ett hull bakover på de tre stiftene.\nBruk hull 1, 8 og 15.",
+        "Опустите балку в открытые рамы.\nСдвиньте её на одно отверстие назад на три штифта.\nИспользуйте отверстия 1, 8 и 15.",
+        "Senke den Balken in die offenen Rahmen.\nSchiebe ihn ein Loch zurück auf die drei Stifte.\nNimm die Löcher 1, 8 und 15."
       ],
       "parts": "32278-0:1"
     },
@@ -1809,10 +1829,10 @@
     },
     {
       "text": [
-        "Lower this beam into the gap. Hold it there for the next two pins.",
-        "Senk bjelken ned i åpningen. Hold den på plass for de neste to stiftene.",
-        "Опустите балку в проём. Удерживайте её, пока не вставите два штифта.",
-        "Senke den Balken in die Lücke. Halte ihn fest, bis die nächsten zwei Stifte sitzen."
+        "Lower this beam into the gap.\nHold it through step 196.\nThe red pins in step 197 will hold it.",
+        "Senk bjelken ned i åpningen.\nHold den fast gjennom trinn 196.\nDe røde stiftene i trinn 197 holder den på plass.",
+        "Опустите балку в зазор.\nПродолжайте держать её на шаге 196.\nКрасные штифты на шаге 197 её закрепят.",
+        "Senke den Balken in die Lücke.\nHalte ihn auch in Schritt 196 fest.\nDie roten Stifte in Schritt 197 halten ihn fest."
       ],
       "parts": "32278-0:1"
     },
@@ -1872,12 +1892,13 @@
     },
     {
       "text": [
-        "Push the cross end in first.",
-        "Skyv kryssenden inn først.",
-        "Вставьте крестообразный конец первым.",
-        "Stecke das Kreuzende zuerst ein."
+        "Start from above.\nPush the cross end in first.",
+        "Start ovenfra.\nSkyv kryssenden inn først.",
+        "Начинайте сверху.\nВставьте крестообразный конец первым.",
+        "Beginne von oben.\nStecke das Kreuzende zuerst ein."
       ],
-      "parts": "43093-1:1"
+      "parts": "43093-1:1",
+      "detail": 1
     },
     {
       "text": [
@@ -1890,12 +1911,13 @@
     },
     {
       "text": [
-        "Push the cross end in first.",
-        "Skyv kryssenden inn først.",
-        "Вставьте крестообразный конец первым.",
-        "Stecke das Kreuzende zuerst ein."
+        "Start from above.\nPush the cross end in first.",
+        "Start ovenfra.\nSkyv kryssenden inn først.",
+        "Начинайте сверху.\nВставьте крестообразный конец первым.",
+        "Beginne von oben.\nStecke das Kreuzende zuerst ein."
       ],
-      "parts": "43093-1:1"
+      "parts": "43093-1:1",
+      "detail": 1
     },
     {
       "text": [
@@ -1927,30 +1949,33 @@
     },
     {
       "text": [
-        "Push the round end in first.",
-        "Skyv den runde enden inn først.",
-        "Вставьте круглый конец первым.",
-        "Stecke das runde Ende zuerst ein."
+        "Start underneath.\nPush the round end in first.",
+        "Start underfra.\nSkyv den runde enden inn først.",
+        "Начинайте снизу.\nВставьте круглый конец первым.",
+        "Beginne von unten.\nStecke das runde Ende zuerst ein."
       ],
-      "parts": "43093-1:2"
+      "parts": "43093-1:2",
+      "detail": 1
     },
     {
       "text": [
-        "Push the round end in first.",
-        "Skyv den runde enden inn først.",
-        "Вставьте круглый конец первым.",
-        "Stecke das runde Ende zuerst ein."
+        "Start underneath.\nPush the round end in first.",
+        "Start underfra.\nSkyv den runde enden inn først.",
+        "Начинайте снизу.\nВставьте круглый конец первым.",
+        "Beginne von unten.\nStecke das runde Ende zuerst ein."
       ],
-      "parts": "43093-1:2"
+      "parts": "43093-1:2",
+      "detail": 1
     },
     {
       "text": [
-        "Push the round end in first.",
-        "Skyv den runde enden inn først.",
-        "Вставьте круглый конец первым.",
-        "Stecke das runde Ende zuerst ein."
+        "Start underneath.\nPush the round end in first.",
+        "Start underfra.\nSkyv den runde enden inn først.",
+        "Начинайте снизу.\nВставьте круглый конец первым.",
+        "Beginne von unten.\nStecke das runde Ende zuerst ein."
       ],
-      "parts": "43093-1:2"
+      "parts": "43093-1:2",
+      "detail": 1
     },
     {
       "text": [
@@ -2076,10 +2101,10 @@
     },
     {
       "text": [
-        "Hold the two rails. Lift the EV3 off all four pins.",
-        "Hold begge skinnene. Løft EV3 av alle fire stiftene.",
-        "Держите обе направляющие. Снимите EV3 с четырёх штифтов.",
-        "Halte beide Schienen fest. Hebe den EV3 von den vier Stiften ab."
+        "Hold the two rails.\nLift the EV3 off all four pins.\nLeave both speaker pins in the EV3, even when hidden in the next pictures.",
+        "Hold begge skinnene.\nLøft EV3 av alle fire stiftene.\nLa de to stiftene ved høyttaleren stå i EV3 selv om de ikke vises på de neste bildene.",
+        "Держите обе направляющие.\nСнимите EV3 с четырёх штифтов.\nОставьте в EV3 оба штифта у динамика. На следующих рисунках они скрыты.",
+        "Halte beide Schienen fest.\nHebe den EV3 von den vier Stiften ab.\nLass die beiden Stifte am Lautsprecher im EV3, auch wenn die nächsten Bilder sie ausblenden."
       ],
       "parts": "",
       "detail": 1,
@@ -2087,10 +2112,10 @@
     },
     {
       "text": [
-        "Squeeze both tabs. Lift off the AA lid.",
-        "Klem inn begge låsene. Løft av AA-lokket.",
-        "Сожмите обе защёлки. Снимите крышку отсека AA.",
-        "Drücke beide Laschen zusammen. Hebe den Batteriedeckel ab."
+        "Squeeze both tabs.\nLift off the AA lid.",
+        "Klem inn begge låsene.\nLøft av AA-lokket.",
+        "Сожмите обе защёлки.\nСнимите крышку отсека AA.",
+        "Drücke beide Laschen zusammen.\nHebe den Batteriedeckel ab."
       ],
       "parts": "",
       "optional": 1
@@ -2117,10 +2142,10 @@
     },
     {
       "text": [
-        "Clip the lid shut. Put everything back in reverse order.",
-        "Klikk lokket på plass. Sett alt tilbake i omvendt rekkefølge.",
-        "Защёлкните крышку. Соберите всё в обратном порядке.",
-        "Raste den Deckel ein. Baue alles in umgekehrter Reihenfolge zusammen."
+        "Clip the lid shut.\nPut everything back in reverse order.",
+        "Klikk lokket på plass.\nSett alt tilbake i omvendt rekkefølge.",
+        "Защёлкните крышку.\nСоберите всё в обратном порядке.",
+        "Raste den Deckel ein.\nBaue alles in umgekehrter Reihenfolge zusammen."
       ],
       "parts": "",
       "optional": 1

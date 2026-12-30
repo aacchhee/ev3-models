@@ -6,10 +6,10 @@ The rails are 64.8 mm apart. A 63 × 88 mm card fits by calculation. Try one on 
 
 Rest a short edge on each roller pair. Press the centre button. The motors take turns twice each.
 
-Hold the switch on 4 to skip the next turn. Card friction affects the feed.
+To skip one turn, hold the touch sensor on 4 until the next motor starts. Let one turn start with the sensor released before trying again. Card friction affects the feed.
 
 Charge the battery in place. For six AA cells, follow Change the batteries.
 
-Lift the EV3 and its rail together.
+For an AA change, hold both rails down and lift the EV3 off all four pins.
 
-Open [the blocks](blocks.json) or [the Python lesson](lesson.py) in Brick Studio. Try Simulate before connecting the EV3.
+Open [the blocks](blocks.json) or [the Python lesson](lesson.py) in Brick Studio. Before starting Simulate, select the centre button and set touch 4. Released gives four turns, pressed skips the first. Simulate reads the inputs once. Try a later skip only on the real machine.

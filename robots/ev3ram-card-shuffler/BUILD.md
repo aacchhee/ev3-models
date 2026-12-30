@@ -2,13 +2,13 @@
 
 [EV3 Robots and More](https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-card-shuffler/) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) · [LDraw](../../ldraw/AUTHORS.md)
 
-Design by EV3 Robots and More. Redrawn by Brick Studio. New steps and wiring. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).
+© 2018 EV3 Robots and More · Brick Studio redrew and split the steps and added wiring, battery instructions and the program. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).
 
-Modell av EV3 Robots and More. Tegnet på nytt av Brick Studio. Nye trinn og kabler. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).
+© 2018 EV3 Robots and More · Brick Studio tegnet trinnene på nytt, delte dem opp og la til kabling, batteribytte og program. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).
 
-Модель EV3 Robots and More. Новые иллюстрации Brick Studio. Новые шаги и подключение. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).
+© 2018 EV3 Robots and More · В Brick Studio перерисовали и разделили шаги, добавили подключение кабелей, замену батареек и программу. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).
 
-Modell von EV3 Robots and More. Neu gezeichnet von Brick Studio. Neue Schritte und Kabelführung. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).
+© 2018 EV3 Robots and More · Brick Studio zeichnete die Schritte neu, teilte sie auf und ergänzte Verkabelung, Batteriewechsel und Programm. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).
 
 Put the touch sensor nearest you. A is on your left, D on your right.
 
@@ -184,19 +184,23 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. 1 × Notched axle 2L
+1. Push the red axle halfway in.
+2. Leave one hole sticking out above the connector.
 
 **NB**
 
-1. 1 × Aksel 2L med spor
+1. Skyv den røde akslingen halvveis inn.
+2. La ett hull stikke opp over koblingen.
 
 **RU**
 
-1. 1 × Ось 2L с пазами
+1. Вставьте красную ось наполовину.
+2. Сверху должна выступать часть оси длиной в одно отверстие.
 
 **DE**
 
-1. 1 × Achse 2L mit Kerben
+1. Schiebe die rote Achse zur Hälfte hinein.
+2. Lass oben eine Lochbreite über dem Verbinder frei.
 
 ### 10 / 228
 
@@ -724,19 +728,23 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Push both pins in halfway.
+1. Start underneath.
+2. Push both pins in halfway.
 
 **NB**
 
-1. Skyv begge stiftene halvveis inn.
+1. Start underfra.
+2. Skyv begge stiftene halvveis inn.
 
 **RU**
 
-1. Вставьте оба штифта наполовину.
+1. Начинайте снизу.
+2. Вставьте оба штифта наполовину.
 
 **DE**
 
-1. Stecke beide Stifte halb ein.
+1. Beginne von unten.
+2. Stecke beide Stifte halb ein.
 
 ### 37 / 228
 
@@ -844,19 +852,23 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Push the long end in first.
+1. Start on the far side in the main picture.
+2. Push the long end in first.
 
 **NB**
 
-1. Skyv den lange enden inn først.
+1. Start på baksiden i hovedbildet.
+2. Skyv den lange enden inn først.
 
 **RU**
 
-1. Вставьте длинный конец первым.
+1. Начинайте с дальней стороны на основном рисунке.
+2. Вставьте длинный конец первым.
 
 **DE**
 
-1. Stecke das lange Ende zuerst ein.
+1. Beginne auf der im Hauptbild abgewandten Seite.
+2. Stecke das lange Ende zuerst ein.
 
 ### 43 / 228
 
@@ -904,19 +916,23 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Push both pins in halfway.
+1. Start on the far side in the main picture.
+2. Push both pins in halfway.
 
 **NB**
 
-1. Skyv begge stiftene halvveis inn.
+1. Start på baksiden i hovedbildet.
+2. Skyv begge stiftene halvveis inn.
 
 **RU**
 
-1. Вставьте оба штифта наполовину.
+1. Начинайте с дальней стороны на основном рисунке.
+2. Вставьте оба штифта наполовину.
 
 **DE**
 
-1. Stecke beide Stifte halb ein.
+1. Beginne auf der im Hauptbild abgewandten Seite.
+2. Stecke beide Stifte halb ein.
 
 ### 46 / 228
 
@@ -924,19 +940,23 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Push the short end in first.
+1. Start on the far side in the main picture.
+2. Push the short end in first.
 
 **NB**
 
-1. Skyv den korte enden inn først.
+1. Start på baksiden i hovedbildet.
+2. Skyv den korte enden inn først.
 
 **RU**
 
-1. Вставьте короткий конец первым.
+1. Начинайте с дальней стороны на основном рисунке.
+2. Вставьте короткий конец первым.
 
 **DE**
 
-1. Stecke das kurze Ende zuerst ein.
+1. Beginne auf der im Hauptbild abgewandten Seite.
+2. Stecke das kurze Ende zuerst ein.
 
 ### 47 / 228
 
@@ -964,19 +984,23 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Push the short end in first.
+1. Start on the far side in the main picture.
+2. Push the short end in first.
 
 **NB**
 
-1. Skyv den korte enden inn først.
+1. Start på baksiden i hovedbildet.
+2. Skyv den korte enden inn først.
 
 **RU**
 
-1. Вставьте короткий конец первым.
+1. Начинайте с дальней стороны на основном рисунке.
+2. Вставьте короткий конец первым.
 
 **DE**
 
-1. Stecke das kurze Ende zuerst ein.
+1. Beginne auf der im Hauptbild abgewandten Seite.
+2. Stecke das kurze Ende zuerst ein.
 
 ### 49 / 228
 
@@ -984,19 +1008,23 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Push the pin in halfway.
+1. Start on the far side in the main picture.
+2. Push the pin in halfway.
 
 **NB**
 
-1. Skyv stiften halvveis inn.
+1. Start på baksiden i hovedbildet.
+2. Skyv stiften halvveis inn.
 
 **RU**
 
-1. Вставьте штифт наполовину.
+1. Начинайте с дальней стороны на основном рисунке.
+2. Вставьте штифт наполовину.
 
 **DE**
 
-1. Stecke den Stift halb ein.
+1. Beginne auf der im Hauptbild abgewandten Seite.
+2. Stecke den Stift halb ein.
 
 ### 50 / 228
 
@@ -1064,19 +1092,19 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. 1 × Beam 3L
+1. Press the 3-hole beam onto both pin tips.
 
 **NB**
 
-1. 1 × Bjelke 3L
+1. Trykk bjelken med 3 hull inn på begge stiftene.
 
 **RU**
 
-1. 1 × Балка 3L
+1. Наденьте балку с 3 отверстиями на оба штифта.
 
 **DE**
 
-1. 1 × Träger 3L
+1. Drücke den Balken mit 3 Löchern auf beide Stifte.
 
 ### 54 / 228
 
@@ -1144,19 +1172,23 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Push the pin in halfway.
+1. Start on the far side in the main picture.
+2. Push the pin in halfway.
 
 **NB**
 
-1. Skyv stiften halvveis inn.
+1. Start på baksiden i hovedbildet.
+2. Skyv stiften halvveis inn.
 
 **RU**
 
-1. Вставьте штифт наполовину.
+1. Начинайте с дальней стороны на основном рисунке.
+2. Вставьте штифт наполовину.
 
 **DE**
 
-1. Stecke den Stift halb ein.
+1. Beginne auf der im Hauptbild abgewandten Seite.
+2. Stecke den Stift halb ein.
 
 ### 58 / 228
 
@@ -1164,19 +1196,23 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Push the short end in first.
+1. Start on the far side in the main picture.
+2. Push the short end in first.
 
 **NB**
 
-1. Skyv den korte enden inn først.
+1. Start på baksiden i hovedbildet.
+2. Skyv den korte enden inn først.
 
 **RU**
 
-1. Вставьте короткий конец первым.
+1. Начинайте с дальней стороны на основном рисунке.
+2. Вставьте короткий конец первым.
 
 **DE**
 
-1. Stecke das kurze Ende zuerst ein.
+1. Beginne auf der im Hauptbild abgewandten Seite.
+2. Stecke das kurze Ende zuerst ein.
 
 ### 59 / 228
 
@@ -1204,19 +1240,23 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Push the long end in first.
+1. Start on the far side in the main picture.
+2. Push the long end in first.
 
 **NB**
 
-1. Skyv den lange enden inn først.
+1. Start på baksiden i hovedbildet.
+2. Skyv den lange enden inn først.
 
 **RU**
 
-1. Вставьте длинный конец первым.
+1. Начинайте с дальней стороны на основном рисунке.
+2. Вставьте длинный конец первым.
 
 **DE**
 
-1. Stecke das lange Ende zuerst ein.
+1. Beginne auf der im Hauptbild abgewandten Seite.
+2. Stecke das lange Ende zuerst ein.
 
 ### 61 / 228
 
@@ -1264,19 +1304,23 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Push the long end in first.
+1. Start on the far side in the main picture.
+2. Push the long end in first.
 
 **NB**
 
-1. Skyv den lange enden inn først.
+1. Start på baksiden i hovedbildet.
+2. Skyv den lange enden inn først.
 
 **RU**
 
-1. Вставьте длинный конец первым.
+1. Начинайте с дальней стороны на основном рисунке.
+2. Вставьте длинный конец первым.
 
 **DE**
 
-1. Stecke das lange Ende zuerst ein.
+1. Beginne auf der im Hauptbild abgewandten Seite.
+2. Stecke das lange Ende zuerst ein.
 
 ### 64 / 228
 
@@ -1364,19 +1408,23 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Push both pins in halfway.
+1. Start on the far side in the main picture.
+2. Push both pins in halfway.
 
 **NB**
 
-1. Skyv begge stiftene halvveis inn.
+1. Start på baksiden i hovedbildet.
+2. Skyv begge stiftene halvveis inn.
 
 **RU**
 
-1. Вставьте оба штифта наполовину.
+1. Начинайте с дальней стороны на основном рисунке.
+2. Вставьте оба штифта наполовину.
 
 **DE**
 
-1. Stecke beide Stifte halb ein.
+1. Beginne auf der im Hauptbild abgewandten Seite.
+2. Stecke beide Stifte halb ein.
 
 ### 69 / 228
 
@@ -1384,19 +1432,19 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. 1 × L beam 3 × 5
+1. Stand the long arm up at the outer edge of the frame, away from the motor.
 
 **NB**
 
-1. 1 × L-bjelke 3 × 5
+1. Sett den lange armen opp langs ytterkanten av rammen, vekk fra motoren.
 
 **RU**
 
-1. 1 × Г-балка 3 × 5
+1. Расположите длинное плечо вертикально у внешнего края рамы, дальше от мотора.
 
 **DE**
 
-1. 1 × L-Träger 3 × 5
+1. Richte den langen Arm am äußeren Rahmenrand nach oben, vom Motor weg.
 
 ### 70 / 228
 
@@ -1424,19 +1472,23 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Face the deep recess away from the motor. Leave half a hole for the bush.
+1. Face the deep recess away from the motor.
+2. Leave half a hole for the bush.
 
 **NB**
 
-1. Vend den dype fordypningen bort fra motoren. La det være et halvt hull til hylsen.
+1. Vend den dype fordypningen bort fra motoren.
+2. La det være et halvt hull til hylsen.
 
 **RU**
 
-1. Поверните глубокую выемку от мотора. Оставьте полделения для втулки.
+1. Поверните глубокую выемку от мотора.
+2. Оставьте полделения для втулки.
 
 **DE**
 
-1. Die tiefe Mulde zeigt vom Motor weg. Lass eine halbe Lochbreite für die Buchse frei.
+1. Die tiefe Mulde zeigt vom Motor weg.
+2. Lass eine halbe Lochbreite für die Buchse frei.
 
 ### 72 / 228
 
@@ -1484,19 +1536,23 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Face the deep recess away from the motor. Leave half a hole for the bush.
+1. Face the deep recess away from the motor.
+2. Leave half a hole for the bush.
 
 **NB**
 
-1. Vend den dype fordypningen bort fra motoren. La det være et halvt hull til hylsen.
+1. Vend den dype fordypningen bort fra motoren.
+2. La det være et halvt hull til hylsen.
 
 **RU**
 
-1. Поверните глубокую выемку от мотора. Оставьте полделения для втулки.
+1. Поверните глубокую выемку от мотора.
+2. Оставьте полделения для втулки.
 
 **DE**
 
-1. Die tiefe Mulde zeigt vom Motor weg. Lass eine halbe Lochbreite für die Buchse frei.
+1. Die tiefe Mulde zeigt vom Motor weg.
+2. Lass eine halbe Lochbreite für die Buchse frei.
 
 ### 75 / 228
 
@@ -1724,19 +1780,23 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. 1 × Notched axle 2L
+1. Push the red axle halfway in.
+2. Leave one hole sticking out above the connector.
 
 **NB**
 
-1. 1 × Aksel 2L med spor
+1. Skyv den røde akslingen halvveis inn.
+2. La ett hull stikke opp over koblingen.
 
 **RU**
 
-1. 1 × Ось 2L с пазами
+1. Вставьте красную ось наполовину.
+2. Сверху должна выступать часть оси длиной в одно отверстие.
 
 **DE**
 
-1. 1 × Achse 2L mit Kerben
+1. Schiebe die rote Achse zur Hälfte hinein.
+2. Lass oben eine Lochbreite über dem Verbinder frei.
 
 ### 87 / 228
 
@@ -2264,19 +2324,23 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Push both pins in halfway.
+1. Start underneath.
+2. Push both pins in halfway.
 
 **NB**
 
-1. Skyv begge stiftene halvveis inn.
+1. Start underfra.
+2. Skyv begge stiftene halvveis inn.
 
 **RU**
 
-1. Вставьте оба штифта наполовину.
+1. Начинайте снизу.
+2. Вставьте оба штифта наполовину.
 
 **DE**
 
-1. Stecke beide Stifte halb ein.
+1. Beginne von unten.
+2. Stecke beide Stifte halb ein.
 
 ### 114 / 228
 
@@ -2384,19 +2448,23 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Push the long end in first.
+1. Start on the far side in the main picture.
+2. Push the long end in first.
 
 **NB**
 
-1. Skyv den lange enden inn først.
+1. Start på baksiden i hovedbildet.
+2. Skyv den lange enden inn først.
 
 **RU**
 
-1. Вставьте длинный конец первым.
+1. Начинайте с дальней стороны на основном рисунке.
+2. Вставьте длинный конец первым.
 
 **DE**
 
-1. Stecke das lange Ende zuerst ein.
+1. Beginne auf der im Hauptbild abgewandten Seite.
+2. Stecke das lange Ende zuerst ein.
 
 ### 120 / 228
 
@@ -2584,19 +2652,23 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Push both pins in halfway.
+1. Start on the far side in the main picture.
+2. Push both pins in halfway.
 
 **NB**
 
-1. Skyv begge stiftene halvveis inn.
+1. Start på baksiden i hovedbildet.
+2. Skyv begge stiftene halvveis inn.
 
 **RU**
 
-1. Вставьте оба штифта наполовину.
+1. Начинайте с дальней стороны на основном рисунке.
+2. Вставьте оба штифта наполовину.
 
 **DE**
 
-1. Stecke beide Stifte halb ein.
+1. Beginne auf der im Hauptbild abgewandten Seite.
+2. Stecke beide Stifte halb ein.
 
 ### 130 / 228
 
@@ -2604,19 +2676,19 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. 1 × Beam 3L
+1. Press the 3-hole beam onto both pin tips.
 
 **NB**
 
-1. 1 × Bjelke 3L
+1. Trykk bjelken med 3 hull inn på begge stiftene.
 
 **RU**
 
-1. 1 × Балка 3L
+1. Наденьте балку с 3 отверстиями на оба штифта.
 
 **DE**
 
-1. 1 × Träger 3L
+1. Drücke den Balken mit 3 Löchern auf beide Stifte.
 
 ### 131 / 228
 
@@ -2684,19 +2756,23 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Push the short end in first.
+1. Start on the far side in the main picture.
+2. Push the short end in first.
 
 **NB**
 
-1. Skyv den korte enden inn først.
+1. Start på baksiden i hovedbildet.
+2. Skyv den korte enden inn først.
 
 **RU**
 
-1. Вставьте короткий конец первым.
+1. Начинайте с дальней стороны на основном рисунке.
+2. Вставьте короткий конец первым.
 
 **DE**
 
-1. Stecke das kurze Ende zuerst ein.
+1. Beginne auf der im Hauptbild abgewandten Seite.
+2. Stecke das kurze Ende zuerst ein.
 
 ### 135 / 228
 
@@ -2704,19 +2780,23 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Push the pin in halfway.
+1. Start on the far side in the main picture.
+2. Push the pin in halfway.
 
 **NB**
 
-1. Skyv stiften halvveis inn.
+1. Start på baksiden i hovedbildet.
+2. Skyv stiften halvveis inn.
 
 **RU**
 
-1. Вставьте штифт наполовину.
+1. Начинайте с дальней стороны на основном рисунке.
+2. Вставьте штифт наполовину.
 
 **DE**
 
-1. Stecke den Stift halb ein.
+1. Beginne auf der im Hauptbild abgewandten Seite.
+2. Stecke den Stift halb ein.
 
 ### 136 / 228
 
@@ -2744,19 +2824,23 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Push the long end in first.
+1. Start on the far side in the main picture.
+2. Push the long end in first.
 
 **NB**
 
-1. Skyv den lange enden inn først.
+1. Start på baksiden i hovedbildet.
+2. Skyv den lange enden inn først.
 
 **RU**
 
-1. Вставьте длинный конец первым.
+1. Начинайте с дальней стороны на основном рисунке.
+2. Вставьте длинный конец первым.
 
 **DE**
 
-1. Stecke das lange Ende zuerst ein.
+1. Beginne auf der im Hauptbild abgewandten Seite.
+2. Stecke das lange Ende zuerst ein.
 
 ### 138 / 228
 
@@ -2804,19 +2888,23 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Push the long end in first.
+1. Start on the far side in the main picture.
+2. Push the long end in first.
 
 **NB**
 
-1. Skyv den lange enden inn først.
+1. Start på baksiden i hovedbildet.
+2. Skyv den lange enden inn først.
 
 **RU**
 
-1. Вставьте длинный конец первым.
+1. Начинайте с дальней стороны на основном рисунке.
+2. Вставьте длинный конец первым.
 
 **DE**
 
-1. Stecke das lange Ende zuerst ein.
+1. Beginne auf der im Hauptbild abgewandten Seite.
+2. Stecke das lange Ende zuerst ein.
 
 ### 141 / 228
 
@@ -2904,19 +2992,23 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Push both pins in halfway.
+1. Start on the far side in the main picture.
+2. Push both pins in halfway.
 
 **NB**
 
-1. Skyv begge stiftene halvveis inn.
+1. Start på baksiden i hovedbildet.
+2. Skyv begge stiftene halvveis inn.
 
 **RU**
 
-1. Вставьте оба штифта наполовину.
+1. Начинайте с дальней стороны на основном рисунке.
+2. Вставьте оба штифта наполовину.
 
 **DE**
 
-1. Stecke beide Stifte halb ein.
+1. Beginne auf der im Hauptbild abgewandten Seite.
+2. Stecke beide Stifte halb ein.
 
 ### 146 / 228
 
@@ -2924,19 +3016,19 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. 1 × L beam 3 × 5
+1. Stand the long arm up at the outer edge of the frame, away from the motor.
 
 **NB**
 
-1. 1 × L-bjelke 3 × 5
+1. Sett den lange armen opp langs ytterkanten av rammen, vekk fra motoren.
 
 **RU**
 
-1. 1 × Г-балка 3 × 5
+1. Расположите длинное плечо вертикально у внешнего края рамы, дальше от мотора.
 
 **DE**
 
-1. 1 × L-Träger 3 × 5
+1. Richte den langen Arm am äußeren Rahmenrand nach oben, vom Motor weg.
 
 ### 147 / 228
 
@@ -2964,19 +3056,23 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Face the deep recess away from the motor. Leave half a hole for the bush.
+1. Face the deep recess away from the motor.
+2. Leave half a hole for the bush.
 
 **NB**
 
-1. Vend den dype fordypningen bort fra motoren. La det være et halvt hull til hylsen.
+1. Vend den dype fordypningen bort fra motoren.
+2. La det være et halvt hull til hylsen.
 
 **RU**
 
-1. Поверните глубокую выемку от мотора. Оставьте полделения для втулки.
+1. Поверните глубокую выемку от мотора.
+2. Оставьте полделения для втулки.
 
 **DE**
 
-1. Die tiefe Mulde zeigt vom Motor weg. Lass eine halbe Lochbreite für die Buchse frei.
+1. Die tiefe Mulde zeigt vom Motor weg.
+2. Lass eine halbe Lochbreite für die Buchse frei.
 
 ### 149 / 228
 
@@ -3024,19 +3120,23 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Face the deep recess away from the motor. Leave half a hole for the bush.
+1. Face the deep recess away from the motor.
+2. Leave half a hole for the bush.
 
 **NB**
 
-1. Vend den dype fordypningen bort fra motoren. La det være et halvt hull til hylsen.
+1. Vend den dype fordypningen bort fra motoren.
+2. La det være et halvt hull til hylsen.
 
 **RU**
 
-1. Поверните глубокую выемку от мотора. Оставьте полделения для втулки.
+1. Поверните глубокую выемку от мотора.
+2. Оставьте полделения для втулки.
 
 **DE**
 
-1. Die tiefe Mulde zeigt vom Motor weg. Lass eine halbe Lochbreite für die Buchse frei.
+1. Die tiefe Mulde zeigt vom Motor weg.
+2. Lass eine halbe Lochbreite für die Buchse frei.
 
 ### 152 / 228
 
@@ -3244,19 +3344,23 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. 1 × Axle 5L
+1. Push the 5L axle through the bent beam only.
+2. Leave four holes sticking out towards you.
 
 **NB**
 
-1. 1 × Aksel 5L
+1. Skyv 5L-akslingen bare gjennom den bøyde bjelken.
+2. La fire hull stikke ut mot deg.
 
 **RU**
 
-1. 1 × Ось 5L
+1. Проденьте ось 5L только через изогнутую балку.
+2. Оставьте с вашей стороны конец длиной в четыре отверстия.
 
 **DE**
 
-1. 1 × Achse 5L
+1. Schiebe die 5L-Achse nur durch den gebogenen Balken.
+2. Lass vier Lochbreiten zu dir hin herausragen.
 
 ### 163 / 228
 
@@ -3264,19 +3368,23 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. 1 × Axle 5L
+1. Push the 5L axle through the bent beam only.
+2. Leave four holes sticking out towards you.
 
 **NB**
 
-1. 1 × Aksel 5L
+1. Skyv 5L-akslingen bare gjennom den bøyde bjelken.
+2. La fire hull stikke ut mot deg.
 
 **RU**
 
-1. 1 × Ось 5L
+1. Проденьте ось 5L только через изогнутую балку.
+2. Оставьте с вашей стороны конец длиной в четыре отверстия.
 
 **DE**
 
-1. 1 × Achse 5L
+1. Schiebe die 5L-Achse nur durch den gebogenen Balken.
+2. Lass vier Lochbreiten zu dir hin herausragen.
 
 ### 164 / 228
 
@@ -3564,19 +3672,19 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Hold the bush between the supports for the next axle.
+1. Hold the bush in the gap farthest from the touch sensor side until step 179.
 
 **NB**
 
-1. Hold hylsen mellom støttene for neste aksling.
+1. Hold hylsen i åpningen lengst fra siden med trykksensoren til trinn 179.
 
 **RU**
 
-1. Держите втулку между опорами до установки оси.
+1. Держите втулку в зазоре, самом дальнем от стороны с датчиком касания, до шага 179.
 
 **DE**
 
-1. Halte die Buchse für die nächste Achse zwischen den Stützen.
+1. Halte die Buchse bis Schritt 179 in der Lücke, die am weitesten von der Tasterseite entfernt ist.
 
 ### 179 / 228
 
@@ -3664,19 +3772,19 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Hold the bush between the supports for the next axle.
+1. Hold the bush in the gap farthest from the touch sensor side until step 184.
 
 **NB**
 
-1. Hold hylsen mellom støttene for neste aksling.
+1. Hold hylsen i åpningen lengst fra siden med trykksensoren til trinn 184.
 
 **RU**
 
-1. Держите втулку между опорами до установки оси.
+1. Держите втулку в зазоре, самом дальнем от стороны с датчиком касания, до шага 184.
 
 **DE**
 
-1. Halte die Buchse für die nächste Achse zwischen den Stützen.
+1. Halte die Buchse bis Schritt 184 in der Lücke, die am weitesten von der Tasterseite entfernt ist.
 
 ### 184 / 228
 
@@ -3804,19 +3912,27 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Lower the beam into the open frames. Slide it back one hole onto the three pins.
+1. Lower the beam into the open frames.
+2. Slide it back one hole onto the three pins.
+3. Use holes 1, 8 and 15.
 
 **NB**
 
-1. Senk bjelken ned i de åpne rammene. Skyv den ett hull bakover på de tre stiftene.
+1. Senk bjelken ned i de åpne rammene.
+2. Skyv den ett hull bakover på de tre stiftene.
+3. Bruk hull 1, 8 og 15.
 
 **RU**
 
-1. Опустите балку в открытые рамы. Сдвиньте её на одно отверстие назад на три штифта.
+1. Опустите балку в открытые рамы.
+2. Сдвиньте её на одно отверстие назад на три штифта.
+3. Используйте отверстия 1, 8 и 15.
 
 **DE**
 
-1. Senke den Balken in die offenen Rahmen. Schiebe ihn ein Loch zurück auf die drei Stifte.
+1. Senke den Balken in die offenen Rahmen.
+2. Schiebe ihn ein Loch zurück auf die drei Stifte.
+3. Nimm die Löcher 1, 8 und 15.
 
 ### 191 / 228
 
@@ -3904,19 +4020,27 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Lower this beam into the gap. Hold it there for the next two pins.
+1. Lower this beam into the gap.
+2. Hold it through step 196.
+3. The red pins in step 197 will hold it.
 
 **NB**
 
-1. Senk bjelken ned i åpningen. Hold den på plass for de neste to stiftene.
+1. Senk bjelken ned i åpningen.
+2. Hold den fast gjennom trinn 196.
+3. De røde stiftene i trinn 197 holder den på plass.
 
 **RU**
 
-1. Опустите балку в проём. Удерживайте её, пока не вставите два штифта.
+1. Опустите балку в зазор.
+2. Продолжайте держать её на шаге 196.
+3. Красные штифты на шаге 197 её закрепят.
 
 **DE**
 
-1. Senke den Balken in die Lücke. Halte ihn fest, bis die nächsten zwei Stifte sitzen.
+1. Senke den Balken in die Lücke.
+2. Halte ihn auch in Schritt 196 fest.
+3. Die roten Stifte in Schritt 197 halten ihn fest.
 
 ### 196 / 228
 
@@ -4044,19 +4168,23 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Push the cross end in first.
+1. Start from above.
+2. Push the cross end in first.
 
 **NB**
 
-1. Skyv kryssenden inn først.
+1. Start ovenfra.
+2. Skyv kryssenden inn først.
 
 **RU**
 
-1. Вставьте крестообразный конец первым.
+1. Начинайте сверху.
+2. Вставьте крестообразный конец первым.
 
 **DE**
 
-1. Stecke das Kreuzende zuerst ein.
+1. Beginne von oben.
+2. Stecke das Kreuzende zuerst ein.
 
 ### 203 / 228
 
@@ -4084,19 +4212,23 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Push the cross end in first.
+1. Start from above.
+2. Push the cross end in first.
 
 **NB**
 
-1. Skyv kryssenden inn først.
+1. Start ovenfra.
+2. Skyv kryssenden inn først.
 
 **RU**
 
-1. Вставьте крестообразный конец первым.
+1. Начинайте сверху.
+2. Вставьте крестообразный конец первым.
 
 **DE**
 
-1. Stecke das Kreuzende zuerst ein.
+1. Beginne von oben.
+2. Stecke das Kreuzende zuerst ein.
 
 ### 205 / 228
 
@@ -4164,19 +4296,23 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Push the round end in first.
+1. Start underneath.
+2. Push the round end in first.
 
 **NB**
 
-1. Skyv den runde enden inn først.
+1. Start underfra.
+2. Skyv den runde enden inn først.
 
 **RU**
 
-1. Вставьте круглый конец первым.
+1. Начинайте снизу.
+2. Вставьте круглый конец первым.
 
 **DE**
 
-1. Stecke das runde Ende zuerst ein.
+1. Beginne von unten.
+2. Stecke das runde Ende zuerst ein.
 
 ### 209 / 228
 
@@ -4184,19 +4320,23 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Push the round end in first.
+1. Start underneath.
+2. Push the round end in first.
 
 **NB**
 
-1. Skyv den runde enden inn først.
+1. Start underfra.
+2. Skyv den runde enden inn først.
 
 **RU**
 
-1. Вставьте круглый конец первым.
+1. Начинайте снизу.
+2. Вставьте круглый конец первым.
 
 **DE**
 
-1. Stecke das runde Ende zuerst ein.
+1. Beginne von unten.
+2. Stecke das runde Ende zuerst ein.
 
 ### 210 / 228
 
@@ -4204,19 +4344,23 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Push the round end in first.
+1. Start underneath.
+2. Push the round end in first.
 
 **NB**
 
-1. Skyv den runde enden inn først.
+1. Start underfra.
+2. Skyv den runde enden inn først.
 
 **RU**
 
-1. Вставьте круглый конец первым.
+1. Начинайте снизу.
+2. Вставьте круглый конец первым.
 
 **DE**
 
-1. Stecke das runde Ende zuerst ein.
+1. Beginne von unten.
+2. Stecke das runde Ende zuerst ein.
 
 ### 211 / 228
 
@@ -4490,19 +4634,27 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Hold the two rails. Lift the EV3 off all four pins.
+1. Hold the two rails.
+2. Lift the EV3 off all four pins.
+3. Leave both speaker pins in the EV3, even when hidden in the next pictures.
 
 **NB**
 
-1. Hold begge skinnene. Løft EV3 av alle fire stiftene.
+1. Hold begge skinnene.
+2. Løft EV3 av alle fire stiftene.
+3. La de to stiftene ved høyttaleren stå i EV3 selv om de ikke vises på de neste bildene.
 
 **RU**
 
-1. Держите обе направляющие. Снимите EV3 с четырёх штифтов.
+1. Держите обе направляющие.
+2. Снимите EV3 с четырёх штифтов.
+3. Оставьте в EV3 оба штифта у динамика. На следующих рисунках они скрыты.
 
 **DE**
 
-1. Halte beide Schienen fest. Hebe den EV3 von den vier Stiften ab.
+1. Halte beide Schienen fest.
+2. Hebe den EV3 von den vier Stiften ab.
+3. Lass die beiden Stifte am Lautsprecher im EV3, auch wenn die nächsten Bilder sie ausblenden.
 
 ### 225 / 228
 
@@ -4510,19 +4662,23 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Squeeze both tabs. Lift off the AA lid.
+1. Squeeze both tabs.
+2. Lift off the AA lid.
 
 **NB**
 
-1. Klem inn begge låsene. Løft av AA-lokket.
+1. Klem inn begge låsene.
+2. Løft av AA-lokket.
 
 **RU**
 
-1. Сожмите обе защёлки. Снимите крышку отсека AA.
+1. Сожмите обе защёлки.
+2. Снимите крышку отсека AA.
 
 **DE**
 
-1. Drücke beide Laschen zusammen. Hebe den Batteriedeckel ab.
+1. Drücke beide Laschen zusammen.
+2. Hebe den Batteriedeckel ab.
 
 ### 226 / 228
 
@@ -4570,16 +4726,20 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Clip the lid shut. Put everything back in reverse order.
+1. Clip the lid shut.
+2. Put everything back in reverse order.
 
 **NB**
 
-1. Klikk lokket på plass. Sett alt tilbake i omvendt rekkefølge.
+1. Klikk lokket på plass.
+2. Sett alt tilbake i omvendt rekkefølge.
 
 **RU**
 
-1. Защёлкните крышку. Соберите всё в обратном порядке.
+1. Защёлкните крышку.
+2. Соберите всё в обратном порядке.
 
 **DE**
 
-1. Raste den Deckel ein. Baue alles in umgekehrter Reihenfolge zusammen.
+1. Raste den Deckel ein.
+2. Baue alles in umgekehrter Reihenfolge zusammen.
