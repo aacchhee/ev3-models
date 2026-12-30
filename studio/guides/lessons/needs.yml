@@ -298,8 +298,10 @@ porter:
     - ["Home Set 31313 + the parts below", "Home-sett 31313 + delene nedenfor", "Домашний набор 31313 + детали ниже", "Home-Set 31313 + folgende Teile"]
   axles:
     - ["2 axles of length 12 (3708) and 1 of length 4 (3705).", "2 akslinger på 12 (3708) og 1 på 4 (3705).", "2 оси длиной 12 (3708) и 1 ось длиной 4 (3705).", "2 Achsen der Länge 12 (3708) und 1 der Länge 4 (3705)."]
+  parts:
+    - ["For the beacon build add 3 bushes (3713), 12 in total.", "Til oppsettet med IR-sender trenger du 3 ekstra bøssinger (3713), 12 i alt.", "Для сборки с маяком нужны ещё 3 втулки (3713), всего 12.", "Für den Senderaufbau brauchst du 3 zusätzliche Buchsen (3713), insgesamt 12."]
   source:
-    - ["Core Set 45544 has all 3 axles. Counts are based on the photos.", "Grunnsett 45544 har alle 3 akslingene. Antallet er telt på bildene.", "Все 3 оси есть в базовом наборе 45544. Количество определено по фото.", "Basis-Set 45544 enthält alle 3 Achsen. Die Anzahl ergibt sich aus den Fotos."]
+    - ["Core Set 45544 has all three axles and the extra bushes. See FOLLOW.md in Model files for the beacon build.", "Grunnsett 45544 har alle tre akslingene og ekstra bøssinger. Se FOLLOW.md i Modellfiler for oppsettet med IR-sender.", "В базовом наборе 45544 есть все три оси и дополнительные втулки. Для маяка см. FOLLOW.md в файлах модели.", "Das Basisset 45544 enthält alle drei Achsen und die zusätzlichen Buchsen. Siehe FOLLOW.md unter Modelldateien für den Senderaufbau."]
   code:
     - ["Use the infrared beacon (72156) from the Home Set on channel 1, with two AAA batteries.", "Bruk IR-senderen (72156) fra Home-settet på kanal 1 med to AAA-batterier.", "Используйте ИК-маяк (72156) из домашнего набора на канале 1 с двумя батарейками AAA.", "Nimm die IR-Fernsteuerung (72156) aus dem Home-Set als Bake auf Kanal 1 mit zwei AAA-Batterien."]
     - ["Two removable soft foam discs, each 12 mm across and 3 mm thick. Use a level rubber mat.", "To avtakbare, myke skumskiver med diameter 12 mm og tykkelse 3 mm. Bruk en vannrett gummimatte.", "Два съёмных диска из мягкого поролона диаметром 12 мм и толщиной 3 мм. Нужен ровный резиновый коврик.", "Zwei abnehmbare weiche Schaumstoffscheiben mit 12 mm Durchmesser und 3 mm Dicke. Nimm eine ebene Gummimatte."]
