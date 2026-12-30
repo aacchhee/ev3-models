@@ -179,6 +179,18 @@ four-wheel-sumo:
   cables:
     - ["Use the cables from set 45544. Take two 35 cm cables for motors B and C and two 25 cm cables for sensors 3 and 4.", "Bruk kablene fra sett 45544. Ta to på 35 cm til motor B og C og to på 25 cm til sensor 3 og 4.", "Возьмите кабели из набора 45544. Два по 35 см для моторов B и C и два по 25 см для датчиков 3 и 4.", "Nimm die Kabel aus Set 45544. Du brauchst zwei mit 35 cm für die Motoren B und C und zwei mit 25 cm für die Sensoren 3 und 4."]
     - ["Coloured lines show black cables. The sign on a cable names its port.", "Fargede linjer viser svarte kabler. Skiltet på en kabel viser porten.", "Цветные линии показывают чёрные кабели. Знак на кабеле называет его порт.", "Farbige Linien zeigen schwarze Kabel. Das Schild am Kabel nennt den Anschluss."]
+gripp3r:
+  base:
+    - ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
+  cables:
+    - ["Use 25 cm leads for A, B and C. Use 35 cm for 1 and 4.", "Bruk 25 cm til A, B og C og 35 cm til 1 og 4.", "Для A, B и C возьмите кабели 25 см, для 1 и 4 по 35 см.", "Nimm 25 cm für A, B und C und 35 cm für 1 und 4."]
+    - ["The coloured lines show where the black cables go.", "De fargede linjene viser hvor de svarte kablene skal ligge.", "Цветные линии показывают, как проложить чёрные провода.", "Die farbigen Linien zeigen den Weg der schwarzen Kabel."]
+    - ["Follow orange for A, yellow for B, blue for C, green for 1 and red for 4.", "Følg oransje for A, gult for B, blått for C, grønt for 1 og rødt for 4.", "Оранжевая линия ведёт к A, жёлтая к B, синяя к C, зелёная к 1, красная к 4.", "Folge der orangefarbenen Linie für A, der gelben für B, der blauen für C, der grünen für 1 und der roten für 4."]
+    - ["Leave earlier cables plugged in even when a close-up leaves them out.", "La kablene stå i selv om de ikke vises på et nærbilde.", "Не отключайте провода, даже если их не видно на крупном плане.", "Lass die Kabel eingesteckt, auch wenn sie in einer Nahaufnahme fehlen."]
+  code:
+    - ["Put two AAA batteries in the infrared remote (72156).", "Sett to AAA-batterier i IR-fjernkontrollen (72156).", "Вставьте две батарейки AAA в ИК-пульт (72156).", "Setze zwei AAA-Batterien in die Infrarot-Fernbedienung (72156) ein."]
+    - ["Before every start with power off, set a 48 mm gap between the rollers. Let the red button spring out. Keep fingers away.", "Før hver start må du slå av strømmen og stille inn 48 mm mellom rullene. Slipp den røde knappen. Hold fingrene unna.", "Перед каждым запуском при выключенном питании оставьте между роликами 48 мм. Отпустите красную кнопку. Уберите пальцы.", "Stelle vor jedem Start bei ausgeschaltetem EV3 48 mm Abstand zwischen den Rollen ein. Lass den roten Knopf los. Halte die Finger fern."]
+    - ["On channel 4 hold red up to close and red down to open. Let go as soon as the rollers hold the load. The centre button ends the program.", "På kanal 4 holder du inne rød opp for å lukke kloa og rød ned for å åpne den. Slipp så snart rullene holder lasten. Midtknappen avslutter programmet.", "На канале 4 удерживайте верхнюю красную кнопку, чтобы закрыть захват, и нижнюю, чтобы открыть. Отпустите, как только ролики удержат груз. Средняя кнопка завершает программу.", "Halte auf Kanal 4 Rot oben, um die Klaue zu schließen, und Rot unten, um sie zu öffnen. Lass los, sobald die Rollen die Last halten. Die Mitteltaste beendet das Programm."]
 gyro-boy:
   base:
     - ["Core Set 45544 with its rechargeable battery", "Grunnsett 45544 med oppladbart batteri", "Базовый набор 45544 с аккумулятором", "Basis-Set 45544 mit Akku"]
@@ -418,8 +430,6 @@ upright-rover-core:
     - ["Core Set 45544", "Grunnsett 45544", "Базовый набор 45544", "Basis-Set 45544"]
   cables:
     - ["Coloured lines show black cables. Leave earlier cables plugged in, even where a drawing leaves them out.", "Fargede linjer viser svarte kabler. La kablene du har koblet til før, stå i, også når tegningen ikke viser dem.", "Цветные линии показывают чёрные кабели. Не отключайте уже подключённые кабели, даже если их нет на рисунке.", "Farbige Linien zeigen schwarze Kabel. Lass schon angeschlossene Kabel stecken, auch wenn eine Zeichnung sie weglässt."]
-  code:
-    - ["The motors sit behind the EV3. With negative motor speeds the rover drives nose first.", "Motorene sitter bak EV3-klossen. Med negativ motorhastighet kjører roveren med nesen først.", "Моторы стоят позади блока EV3. При отрицательной скорости моторов ровер едет носом вперёд.", "Die Motoren sitzen hinter dem EV3. Bei negativer Motorgeschwindigkeit fährt der Rover mit der Nase voraus."]
 raised-load-cart:
   base:
     - ["Core Set 45544", "Grunnsett 45544", "Базовый набор 45544", "Basis-Set 45544"]
@@ -520,6 +530,15 @@ flipper-sumo-core:
     - ["For remote control, build the Home Set 31313 version.", "Bygg versjonen for Home-sett 31313 for å bruke fjernkontroll.", "Для управления с пульта соберите модель из домашнего набора 31313.", "Für die Fernbedienung baue die Version für das Home-Set 31313."]
   fit:
     - ["Use the rechargeable pack first. You can charge it in place. For 6 AA cells, follow steps 102–112 with a helper. Leave cable 4 connected.", "Bruk helst batteripakken. Du kan lade den på plass. For 6 AA-batterier følger du trinn 102–112 med en hjelper. La kabel 4 stå i.", "Лучше взять аккумулятор. Его можно заряжать на месте. Для 6 батареек AA выполните шаги 102–112 вдвоём. Оставьте кабель 4 подключённым.", "Nimm am besten den Akku. Du kannst ihn im Modell laden. Für 6 AA-Batterien macht ihr die Schritte 102–112 zu zweit. Lasst Kabel 4 angeschlossen."]
+ev3ram-radar:
+  base:
+    - ["Core Set 45544", "Grunnsett 45544", "Базовый набор 45544", "Basis-Set 45544"]
+  cables:
+    - ["2, 1 · 25 cm, A · 35 cm, 4 · 50 cm", "2, 1 · 25 cm, A · 35 cm, 4 · 50 cm", "2, 1 · 25 см, A · 35 см, 4 · 50 см", "2, 1 · 25 cm, A · 35 cm, 4 · 50 cm"]
+    - ["The coloured lines show black cables. Press each plug in until it clicks.", "De fargede linjene viser svarte kabler. Trykk inn hver plugg til den klikker.", "Цветные линии обозначают чёрные кабели. Вставляйте штекеры до щелчка.", "Die farbigen Linien zeigen schwarze Kabel. Drücke jeden Stecker ein, bis er einrastet."]
+  details:
+    - ["Fit the rechargeable battery first. Six AA batteries also fit.", "Sett først i det oppladbare batteriet. Det er også plass til seks AA-batterier.", "Сначала установите аккумулятор. Подойдут и шесть батареек AA.", "Setze zuerst den Akku ein. Sechs AA-Batterien passen auch."]
+    - ["The original from the Home Set has side panels. This version uses only the Core Set and has none.", "Originalen fra Home-settet har sidepaneler. Denne versjonen bruker bare Grunnsettet og har ingen.", "У оригинала из домашнего набора есть боковые панели. Эта версия собирается только из базового набора, и панелей в ней нет.", "Das Original aus dem Home-Set hat Seitenverkleidungen. Diese Version braucht nur das Basis-Set und hat keine."]
 spik3r:
   base:
     - ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
