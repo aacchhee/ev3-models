@@ -10,7 +10,7 @@
 
 **EN**
 
-Each large motor turns one wheel. Drive the wheels in opposite directions to turn on the spot. Two small wheels swivel under the back as you turn. Use the 25 cm cable for A and two 35 cm cables for B and C. The medium motor raises the fork through two 12-tooth gears.
+Each large motor turns one wheel. Drive the wheels in opposite directions to turn on the spot. Four red pins hold the lift steady while the fork moves. Use the 25 cm cable for A and two 35 cm cables for B and C. The medium motor raises the fork through two 12-tooth gears.
 
 Best with the rechargeable battery. You charge it in the finished robot, through the socket below ports 1 to 4. 6 AA batteries also fit, but some parts must come off to change them.
 
@@ -18,7 +18,7 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Redrawn by Brick 
 
 **NB**
 
-Hver stor motor driver ett hjul. Kjør hjulene hver sin vei for å snu på stedet. To små hjul under bakenden svinger med når du snur. Bruk kabelen på 25 cm til A og to kabler på 35 cm til B og C. Den mellomstore motoren løfter gaffelen med to tannhjul med 12 tenner hver.
+Hver stor motor driver ett hjul. Kjør hjulene hver sin vei for å snu på stedet. Fire røde pinner holder løftemekanismen fast når gaffelen beveger seg. Bruk kabelen på 25 cm til A og to kabler på 35 cm til B og C. Den mellomstore motoren løfter gaffelen med to tannhjul med 12 tenner hver.
 
 Det oppladbare batteriet passer best. Du lader det i den ferdige roboten, i kontakten under port 1 til 4. 6 AA-batterier passer også, men noen deler må av når du bytter dem.
 
@@ -26,7 +26,7 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Tegnet på nytt a
 
 **RU**
 
-Каждый большой мотор вращает одно колесо. Вращайте колёса в разные стороны для разворота на месте. Два маленьких колеса сзади поворачиваются вслед за роботом. Для A возьмите кабель 25 см, для B и C два кабеля по 35 см. Средний мотор поднимает вилку через две шестерни по 12 зубьев.
+Каждый большой мотор вращает одно колесо. Вращайте колёса в разные стороны для разворота на месте. Четыре красных штифта удерживают подъёмник на месте при движении вилки. Для A возьмите кабель 25 см, для B и C два кабеля по 35 см. Средний мотор поднимает вилку через две шестерни по 12 зубьев.
 
 Лучше всего подходит аккумулятор. Его можно заряжать прямо в роботе через гнездо под портами 1–4. 6 батареек AA тоже подходят, но для их замены придётся снять несколько деталей.
 
@@ -34,7 +34,7 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Перерисо�
 
 **DE**
 
-Jeder große Motor treibt ein Rad an. Drehe die Räder gegenläufig, um auf der Stelle zu wenden. Zwei kleine Räder hinten schwenken beim Wenden mit. Nimm das 25 cm lange Kabel für A und zwei 35 cm lange Kabel für B und C. Der mittlere Motor hebt die Gabel über zwei Zahnräder mit je 12 Zähnen.
+Jeder große Motor treibt ein Rad an. Drehe die Räder gegenläufig, um auf der Stelle zu wenden. Vier rote Stifte halten den Heber fest, wenn sich die Gabel bewegt. Nimm das 25 cm lange Kabel für A und zwei 35 cm lange Kabel für B und C. Der mittlere Motor hebt die Gabel über zwei Zahnräder mit je 12 Zähnen.
 
 Am besten passt der Akku. Du lädst ihn im fertigen Roboter, die Buchse liegt unter den Anschlüssen 1 bis 4. 6 AA-Batterien passen auch, aber zum Wechseln müssen einige Teile ab.
 
@@ -1218,19 +1218,19 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **EN**
 
-1. Push the round blue end in from inside. Add the black pin two holes below.
+1. Push the blue cross end in from inside. Add the black pin two holes below.
 
 **NB**
 
-1. Sett den runde blå enden inn fra innsiden. Sett den svarte pinnen to hull lavere.
+1. Sett den blå korsenden inn fra innsiden. Sett den svarte pinnen to hull lavere.
 
 **RU**
 
-1. Вставьте круглый синий конец изнутри. Поставьте чёрный штифт на два отверстия ниже.
+1. Вставьте синий штифт крестообразным концом изнутри. Поставьте чёрный штифт на два отверстия ниже.
 
 **DE**
 
-1. Drücke das runde blaue Ende von innen hinein. Setze den schwarzen Stift zwei Löcher tiefer ein.
+1. Drücke das blaue Kreuzende von innen hinein. Setze den schwarzen Stift zwei Löcher tiefer ein.
 
 ### 54
 
@@ -1326,19 +1326,19 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **EN**
 
-1. Push the round blue end in from inside. Add the black pin two holes below.
+1. Push the blue cross end in from inside. Add the black pin two holes below.
 
 **NB**
 
-1. Sett den runde blå enden inn fra innsiden. Sett den svarte pinnen to hull lavere.
+1. Sett den blå korsenden inn fra innsiden. Sett den svarte pinnen to hull lavere.
 
 **RU**
 
-1. Вставьте круглый синий конец изнутри. Поставьте чёрный штифт на два отверстия ниже.
+1. Вставьте синий штифт крестообразным концом изнутри. Поставьте чёрный штифт на два отверстия ниже.
 
 **DE**
 
-1. Drücke das runde blaue Ende von innen hinein. Setze den schwarzen Stift zwei Löcher tiefer ein.
+1. Drücke das blaue Kreuzende von innen hinein. Setze den schwarzen Stift zwei Löcher tiefer ein.
 
 ### 59
 
@@ -2077,22 +2077,26 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 **EN**
 
 1. Plug a 25 cm lead into the medium motor first. Guide its loose end through the frame with the motor.
+2. Hold the lift until step 92.
 
 **NB**
 
 1. Sett først en 25 cm kabel i den mellomstore motoren. Før den løse enden gjennom rammen med motoren.
+2. Hold løftemekanismen på plass til trinn 92.
 
 **RU**
 
 1. Сначала подключите кабель 25 см к среднему мотору. Проведите свободный конец сквозь раму вместе с мотором.
+2. Придерживайте подъёмник до шага 92.
 
 **DE**
 
 1. Stecke zuerst ein 25 cm langes Kabel in den mittleren Motor. Führe das freie Ende mit dem Motor durch den Rahmen.
+2. Halte den Heber bis Schritt 92 fest.
 
 ### 92
 
-2 × ![32054-4](../../studio/guides/own/parts/32054-4.webp)
+4 × ![32054-4](../../studio/guides/own/parts/32054-4.webp)
 
 ![92](guide/92.webp)
 
@@ -2100,19 +2104,19 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **EN**
 
-1. Push a red pin in from each side until the bush meets the frame.
+1. Push two red pins in on each side, one above the other. Press until all four bushes touch the frame.
 
 **NB**
 
-1. Skyv inn en rød pinne fra hver side til bøssingen møter rammen.
+1. Sett to røde pinner i hullene rett over hverandre på hver side. Trykk til alle fire bøssingene berører rammen.
 
 **RU**
 
-1. Вставьте красные штифты с двух сторон до упора втулок в раму.
+1. С каждой стороны вставьте два красных штифта один над другим. Прижмите все четыре втулки к раме.
 
 **DE**
 
-1. Schiebe von jeder Seite einen roten Stift ein, bis die Buchse am Rahmen anliegt.
+1. Stecke auf jeder Seite zwei rote Stifte übereinander ein. Drücke alle vier Buchsen bis an den Rahmen.
 
 ### 93
 
@@ -2148,23 +2152,27 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **EN**
 
-1. Click a 35 cm cable into the left motor and B. Loop it above the wheel.
-2. The colours show the routes of the black cables.
+1. Click a 35 cm cable into the left motor and B.
+2. Keep the loop close to the EV3, above the wheel and behind the fork.
+3. The colours show the routes of the black cables.
 
 **NB**
 
-1. Klikk en 35 cm kabel i venstre motor og B. Før den over hjulet.
-2. Fargene viser veien til de svarte kablene.
+1. Klikk en 35 cm kabel i venstre motor og B.
+2. Hold løkken nær EV3-klossen, over hjulet og bak gaffelen.
+3. Fargene viser veien til de svarte kablene.
 
 **RU**
 
-1. Подключите левый мотор к B кабелем 35 см. Проведите петлю над колесом.
-2. Цвета показывают пути чёрных кабелей.
+1. Подключите левый мотор к B кабелем 35 см.
+2. Уложите петлю у блока EV3 над колесом позади вилки.
+3. Цвета показывают пути чёрных кабелей.
 
 **DE**
 
-1. Verbinde den linken Motor über ein 35 cm langes Kabel mit B. Führe es über das Rad.
-2. Die Farben zeigen den Verlauf der schwarzen Kabel.
+1. Verbinde den linken Motor über ein 35 cm langes Kabel mit B.
+2. Lege die Schlaufe dicht am EV3 über das Rad und hinter die Gabel.
+3. Die Farben zeigen den Verlauf der schwarzen Kabel.
 
 ### 95
 
@@ -2178,19 +2186,27 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **EN**
 
-1. Connect the right motor to C with a 35 cm cable. Keep the loop above the tyre.
+1. Connect the right motor to C with a 35 cm cable.
+2. Keep the loop close to the EV3 above the tyre.
+3. Move the fork slowly by hand through its full travel. Keep all leads clear of the fork and wheels.
 
 **NB**
 
-1. Koble høyre motor til C med en 35 cm kabel. Hold løkken over dekket.
+1. Koble høyre motor til C med en 35 cm kabel.
+2. Hold løkken nær EV3-klossen over dekket.
+3. Beveg gaffelen sakte for hånd hele veien opp og ned. Hold alle kablene unna gaffelen og hjulene.
 
 **RU**
 
-1. Подключите правый мотор к C кабелем 35 см. Уложите петлю над шиной.
+1. Подключите правый мотор к C кабелем 35 см.
+2. Уложите петлю у блока EV3 над шиной.
+3. Медленно поднимите и опустите вилку рукой до упора. Проверьте, что вилка и колёса не задевают кабели.
 
 **DE**
 
-1. Verbinde den rechten Motor über ein 35 cm langes Kabel mit C. Halte die Schlaufe über dem Reifen.
+1. Verbinde den rechten Motor über ein 35 cm langes Kabel mit C.
+2. Lege die Schlaufe dicht am EV3 über den Reifen.
+3. Bewege die Gabel langsam von Hand ganz auf und ab. Halte alle Kabel von Gabel und Rädern fern.
 
 ## 2 · Change the batteries · Bytt batterier · Замена батареек · Batterien wechseln
 
@@ -2220,19 +2236,23 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **EN**
 
-1. Pull each black side brace straight out with its two upper pins. Leave both wheels on.
+1. The leads are hidden here and in the next step. Move the loose ends aside.
+2. Pull each black side brace straight out with its two upper pins. Leave both wheels on.
 
 **NB**
 
-1. Trekk hver sidestøtte rett ut med de to øvre pinnene. La hjulene sitte på.
+1. Kablene er skjult her og i neste trinn. Flytt de løse endene til siden.
+2. Trekk hver sidestøtte rett ut med de to øvre pinnene. La hjulene sitte på.
 
 **RU**
 
-1. Снимите боковые опоры с двумя верхними штифтами. Оба колеса оставьте на месте.
+1. Здесь и на следующем рисунке кабели не показаны. Отведите свободные концы в сторону.
+2. Снимите боковые опоры с двумя верхними штифтами. Оба колеса оставьте на месте.
 
 **DE**
 
-1. Ziehe beide Seitenstützen mit den beiden oberen Stiften gerade heraus. Lass die Räder montiert.
+1. Hier und im nächsten Schritt sind die Kabel ausgeblendet. Lege die losen Enden zur Seite.
+2. Ziehe beide Seitenstützen mit den beiden oberen Stiften gerade heraus. Lass die Räder montiert.
 
 ### 98
 
