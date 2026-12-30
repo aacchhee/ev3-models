@@ -20,6 +20,18 @@ draft.mkdir(exist_ok=True,parents=True)
 (draft/'steps').mkdir(exist_ok=True)
 i=plan['brick']
 parts[i]=('95646c01', *parts[i][1:])
+# The motor rim is chamfered. Mark its mouth, two LDU beyond the cylinder.
+ordinary_marks = v.socket_marks.marks
+
+
+def hub_marks(library, rows, shifts, joints):
+    marks = ordinary_marks(library, rows, shifts, joints)
+    return [(point + normal*2 if socket.part == '95658' and abs(normal[1]) > .99
+             and abs(socket.centre[0]) == 20 else point, normal, socket)
+            for point, normal, socket in marks]
+
+
+v.socket_marks.marks = hub_marks
 meta=Image.Exif()
 meta[0x8298]='Drawn by Brick Studio • Andrey Chesnokov • CC BY-SA 4.0 • LDraw.org CC BY 2.0 and 4.0'
 def save(im,name):
