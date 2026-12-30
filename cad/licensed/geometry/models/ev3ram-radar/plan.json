@@ -1,0 +1,4886 @@
+{
+  "format": "lessons",
+  "source": "model.ldr",
+  "reader": {
+    "name": "Radar System",
+    "designer": "EV3 Robots and More",
+    "kit": 45544,
+    "lesson": "ev3ram-radar",
+    "ports": {
+      "A": "large",
+      "1": "color",
+      "2": "touch",
+      "4": "ultrasonic"
+    },
+    "optional": "",
+    "boxed": true,
+    "credit": [
+      "© 2014-2020 EV3 robots and more · © EV3 Robots and More · 2016 · Redrawn by Brick Studio. Core head on two bent beams. · LDraw.org CC BY 2.0 / 4.0 · CC BY-NC-SA 4.0",
+      "© 2014-2020 EV3 robots and more · © EV3 Robots and More · 2016 · Tegnet på nytt av Brick Studio. To vinkelbjelker bærer sensoren. · LDraw.org CC BY 2.0 / 4.0 · CC BY-NC-SA 4.0",
+      "© 2014-2020 EV3 robots and more · © EV3 Robots and More · 2016 · Перерисовано Brick Studio. Датчик на двух угловых балках. · LDraw.org CC BY 2.0 / 4.0 · CC BY-NC-SA 4.0",
+      "© 2014-2020 EV3 robots and more · © EV3 Robots and More · 2016 · Neu gezeichnet von Brick Studio. Zwei Winkelbalken tragen den Sensor. · LDraw.org CC BY 2.0 / 4.0 · CC BY-NC-SA 4.0"
+    ],
+    "use": [
+      [
+        "Motor A turns the head with the ultrasonic sensor on 4. The touch sensor on 2 stops it. The ready programs do not use the colour sensor on 1.",
+        "Motor A dreier hodet med ultralydsensoren i port 4. Trykksensoren i port 2 stopper det. De ferdige programmene bruker ikke fargesensoren i port 1.",
+        "Мотор A поворачивает головку с ультразвуковым датчиком (порт 4). Датчик касания (порт 2) останавливает её. Готовые программы не используют датчик цвета (порт 1).",
+        "Motor A dreht den Kopf mit dem Ultraschallsensor an 4. Der Berührungssensor an 2 hält ihn an. Die fertigen Programme nutzen den Farbsensor an 1 nicht."
+      ],
+      [
+        "Put the robot on a table with ports 1 to 4 towards you. Turn the head by hand until the sensor looks straight ahead, away from you. Do this before every start, because the program counts from there.",
+        "Sett roboten på et bord med port 1 til 4 mot deg. Drei hodet for hånd til sensoren ser rett fram, bort fra deg. Gjør dette før hver start, for programmet teller derfra.",
+        "Поставьте робота на стол портами 1–4 к себе. Поверните головку рукой так, чтобы датчик смотрел прямо вперёд, от вас. Делайте это перед каждым запуском: программа считает углы от этого положения.",
+        "Stelle den Roboter auf einen Tisch, die Anschlüsse 1 bis 4 zu dir. Drehe den Kopf von Hand, bis der Sensor geradeaus schaut, weg von dir. Mach das vor jedem Start, denn das Programm zählt ab dort."
+      ],
+      [
+        "Download sweep.py, alarm.py or measure.py from Model files at the bottom of this page. Open the file in Brick Studio with Open code. Start it and press the centre button. The head turns 60° to each side and back to the middle.",
+        "Last ned sweep.py, alarm.py eller measure.py fra Modellfiler nederst på denne siden. Åpne filen i Brick Studio med Åpne kode. Start programmet og trykk på midtknappen. Hodet dreier 60° til hver side og tilbake til midten.",
+        "Скачайте sweep.py, alarm.py или measure.py: ссылка «Файлы модели» внизу этой страницы. Откройте файл в Brick Studio кнопкой «Открыть код». Запустите программу и нажмите центральную кнопку. Головка повернётся на 60° в обе стороны и вернётся в середину.",
+        "Lade sweep.py, alarm.py oder measure.py herunter, unter Modelldateien am Ende dieser Seite. Öffne die Datei in Brick Studio mit Code öffnen. Starte das Programm und drücke die Mitteltaste. Der Kopf dreht sich 60° zu jeder Seite und zurück in die Mitte."
+      ],
+      [
+        "sweep.py draws up to 13 lines on the screen. The picture stays for 10 seconds. A short line means that something is near. alarm.py beeps and lights up red when something is 25 cm away or nearer. measure.py shows the angle and the distance in cm.",
+        "sweep.py tegner opptil 13 streker på skjermen. Tegningen står i 10 sekunder. En kort strek betyr at noe er nær. alarm.py piper og lyser rødt når noe er 25 cm unna eller nærmere. measure.py viser vinkelen og avstanden i cm.",
+        "sweep.py рисует на экране до 13 линий. Рисунок остаётся на 10 секунд. Короткая линия означает, что предмет близко. alarm.py подаёт звуковой сигнал и включает красный свет, если до предмета 25 см или меньше. measure.py показывает угол и расстояние в см.",
+        "sweep.py zeichnet bis zu 13 Linien auf das Display. Das Bild bleibt 10 Sekunden stehen. Eine kurze Linie heißt, dass etwas nah ist. alarm.py piept und leuchtet rot, wenn etwas 25 cm entfernt oder näher ist. measure.py zeigt den Winkel und den Abstand in cm."
+      ],
+      [
+        "To stop, hold the centre button or press the touch sensor. The head also stops if something blocks it. The screen then shows Recenter. Turn the head back to the middle by hand before the next start.",
+        "Hold midtknappen inne eller trykk på trykksensoren for å stoppe. Hodet stopper også hvis noe er i veien. Da viser skjermen Recenter. Drei hodet tilbake til midten for hånd før neste start.",
+        "Чтобы остановить головку, удерживайте центральную кнопку или нажмите датчик касания. Она остановится и сама, если что-то ей мешает. На экране появится Recenter. Перед новым запуском верните головку рукой в середину.",
+        "Zum Anhalten hältst du die Mitteltaste gedrückt oder drückst den Berührungssensor. Der Kopf hält auch an, wenn ihn etwas blockiert. Dann steht Recenter auf dem Display. Drehe den Kopf vor dem nächsten Start von Hand zurück in die Mitte."
+      ],
+      [
+        "Put a book 30 cm in front of the sensor and start sweep.py. Which line is the shortest? Move the book to the left and try again.",
+        "Sett en bok 30 cm foran sensoren og start sweep.py. Hvilken strek er kortest? Flytt boka til venstre og prøv igjen.",
+        "Поставьте книгу в 30 см перед датчиком и запустите sweep.py. Какая линия самая короткая? Передвиньте книгу влево и попробуйте снова.",
+        "Stelle ein Buch 30 cm vor den Sensor und starte sweep.py. Welche Linie ist am kürzesten? Schiebe das Buch nach links und probiere es noch einmal."
+      ],
+      [
+        "Charge the battery in the robot. For six AA batteries, follow Change the batteries.",
+        "Lad batteriet i roboten. Følg Bytt batterier for seks AA-batterier.",
+        "Заряжайте аккумулятор в роботе. Для шести батареек AA откройте раздел «Замена батареек».",
+        "Lade den Akku im Roboter. Für sechs AA-Batterien folge dem Abschnitt Batterien wechseln."
+      ]
+    ],
+    "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "source": "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-radar-system/",
+    "extra": [
+      [
+        "Change the batteries",
+        "Bytt batterier",
+        "Замена батареек",
+        "Batterien wechseln"
+      ]
+    ]
+  },
+  "cover": {
+    "refs": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      43,
+      44,
+      45,
+      42,
+      31,
+      32,
+      35,
+      34,
+      33,
+      12,
+      4,
+      5,
+      6,
+      7,
+      48,
+      2,
+      3,
+      1,
+      46,
+      47,
+      13,
+      14,
+      15,
+      16,
+      9,
+      11,
+      8,
+      10,
+      19,
+      20,
+      17,
+      18,
+      28,
+      29,
+      30,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      57,
+      58,
+      59,
+      56,
+      103,
+      104,
+      105,
+      106,
+      101,
+      102,
+      79,
+      78,
+      83,
+      107,
+      113,
+      114,
+      108,
+      109,
+      111,
+      110,
+      112,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128
+    ],
+    "eye": [
+      -1,
+      -0.7,
+      1.4
+    ],
+    "routes": [
+      "2",
+      "1",
+      "A",
+      "4"
+    ]
+  },
+  "head": [
+    28,
+    29,
+    30,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    57,
+    58,
+    59,
+    56,
+    103,
+    104,
+    105,
+    106,
+    101,
+    102,
+    79,
+    78,
+    83,
+    107,
+    113,
+    114,
+    108,
+    109,
+    111,
+    110,
+    112
+  ],
+  "finished": 58,
+  "routes": {
+    "2": {
+      "plugs": [
+        121,
+        122
+      ],
+      "cm": 25,
+      "points": [
+        [
+          -210.0,
+          -56.0,
+          -156.0
+        ],
+        [
+          -210.0,
+          -40.0,
+          -156.0
+        ],
+        [
+          -208.0,
+          -12.0,
+          -200.0
+        ],
+        [
+          -190.0,
+          -12.0,
+          -310.0
+        ],
+        [
+          -145.0,
+          -60.0,
+          -395.0
+        ],
+        [
+          -112.0,
+          -110.0,
+          -330.0
+        ],
+        [
+          -109.0,
+          -92.0,
+          -210.0
+        ],
+        [
+          -109.0,
+          -92.0,
+          -174.0
+        ]
+      ],
+      "colour": 901
+    },
+    "1": {
+      "plugs": [
+        123,
+        124
+      ],
+      "cm": 25,
+      "points": [
+        [
+          -210.0,
+          -56.0,
+          96.0
+        ],
+        [
+          -210.0,
+          -40.0,
+          96.0
+        ],
+        [
+          -225.0,
+          -12.0,
+          60.0
+        ],
+        [
+          -262.0,
+          -10.0,
+          -20.0
+        ],
+        [
+          -275.0,
+          -20.0,
+          -120.0
+        ],
+        [
+          -262.0,
+          -60.0,
+          -215.0
+        ],
+        [
+          -200.0,
+          -95.0,
+          -250.0
+        ],
+        [
+          -147.0,
+          -92.0,
+          -210.0
+        ],
+        [
+          -147.0,
+          -92.0,
+          -174.0
+        ]
+      ],
+      "colour": 902
+    },
+    "A": {
+      "plugs": [
+        125,
+        126
+      ],
+      "cm": 35,
+      "points": [
+        [
+          69.0,
+          -90.0,
+          -74.0
+        ],
+        [
+          69.0,
+          -90.0,
+          -100.0
+        ],
+        [
+          100.0,
+          -85.0,
+          -130.0
+        ],
+        [
+          148.0,
+          -70.0,
+          -90.0
+        ],
+        [
+          155.0,
+          -55.0,
+          40.0
+        ],
+        [
+          130.0,
+          -55.0,
+          180.0
+        ],
+        [
+          60.0,
+          -55.0,
+          235.0
+        ],
+        [
+          -40.0,
+          -60.0,
+          235.0
+        ],
+        [
+          -130.0,
+          -80.0,
+          190.0
+        ],
+        [
+          -147.0,
+          -92.0,
+          140.0
+        ],
+        [
+          -147.0,
+          -92.0,
+          114.0
+        ]
+      ],
+      "colour": 904
+    },
+    "4": {
+      "plugs": [
+        127,
+        128
+      ],
+      "cm": 50,
+      "points": [
+        [
+          10.0,
+          -284.0,
+          156.0
+        ],
+        [
+          10.0,
+          -284.0,
+          130.0
+        ],
+        [
+          8.0,
+          -340.0,
+          0.0
+        ],
+        [
+          0.0,
+          -420.0,
+          -150.0
+        ],
+        [
+          -8.0,
+          -410.0,
+          -340.0
+        ],
+        [
+          -18.0,
+          -280.0,
+          -480.0
+        ],
+        [
+          -28.0,
+          -140.0,
+          -430.0
+        ],
+        [
+          -33.0,
+          -92.0,
+          -290.0
+        ],
+        [
+          -33.0,
+          -92.0,
+          -174.0
+        ]
+      ],
+      "colour": 907
+    },
+    "4-left": {
+      "plugs": [
+        128
+      ],
+      "cm": 50,
+      "points": [
+        [
+          -33.0,
+          -92.0,
+          -174.0
+        ],
+        [
+          -33.0,
+          -92.0,
+          -280.0
+        ],
+        [
+          -28.0,
+          -140.0,
+          -385.0
+        ],
+        [
+          -10.0,
+          -270.0,
+          -430.0
+        ],
+        [
+          52.0,
+          -385.0,
+          -290.0
+        ],
+        [
+          110.6,
+          -400.0,
+          -140.0
+        ],
+        [
+          108.7,
+          -329.0,
+          103.0
+        ],
+        [
+          44.6,
+          -284.0,
+          150.0
+        ],
+        [
+          22.1,
+          -284.0,
+          163.0
+        ]
+      ],
+      "colour": 907
+    },
+    "4-right": {
+      "plugs": [
+        128
+      ],
+      "cm": 50,
+      "points": [
+        [
+          -33.0,
+          -92.0,
+          -174.0
+        ],
+        [
+          -33.0,
+          -92.0,
+          -280.0
+        ],
+        [
+          -28.0,
+          -140.0,
+          -385.0
+        ],
+        [
+          -10.0,
+          -270.0,
+          -430.0
+        ],
+        [
+          -52.0,
+          -385.0,
+          -290.0
+        ],
+        [
+          -104.6,
+          -400.0,
+          -140.0
+        ],
+        [
+          -88.8,
+          -329.0,
+          103.0
+        ],
+        [
+          -24.7,
+          -284.0,
+          150.0
+        ],
+        [
+          -2.2,
+          -284.0,
+          163.0
+        ]
+      ],
+      "colour": 907
+    },
+    "A-out": {
+      "plugs": [
+        125,
+        126
+      ],
+      "moves": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          70
+        ]
+      ],
+      "cm": 35,
+      "colour": 904,
+      "points": [
+        [
+          69.0,
+          -90.0,
+          -74.0
+        ],
+        [
+          69.0,
+          -90.0,
+          -100.0
+        ],
+        [
+          100.0,
+          -85.0,
+          -130.0
+        ],
+        [
+          148.0,
+          -70.0,
+          -90.0
+        ],
+        [
+          155.0,
+          -55.0,
+          40.0
+        ],
+        [
+          130.0,
+          -55.0,
+          180.0
+        ],
+        [
+          60.0,
+          -55.0,
+          235.0
+        ],
+        [
+          -40.0,
+          -60.0,
+          235.0
+        ],
+        [
+          -135,
+          -86,
+          235
+        ],
+        [
+          -147,
+          -92,
+          214
+        ],
+        [
+          -147,
+          -92,
+          184
+        ]
+      ]
+    },
+    "4-apart": {
+      "plugs": [
+        127,
+        128
+      ],
+      "moves": [
+        [
+          130,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cm": 50,
+      "colour": 907,
+      "points": [
+        [
+          140.0,
+          -284.0,
+          156.0
+        ],
+        [
+          140.0,
+          -284.0,
+          130.0
+        ],
+        [
+          138,
+          -335,
+          10
+        ],
+        [
+          110,
+          -400,
+          -140
+        ],
+        [
+          70,
+          -390,
+          -320
+        ],
+        [
+          15,
+          -270,
+          -450
+        ],
+        [
+          -25,
+          -140,
+          -410
+        ],
+        [
+          -33,
+          -92,
+          -290
+        ],
+        [
+          -33,
+          -92,
+          -174
+        ]
+      ]
+    },
+    "A-apart": {
+      "plugs": [
+        125
+      ],
+      "moves": [
+        [
+          130,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cm": 35,
+      "colour": 904,
+      "points": [
+        [
+          199.0,
+          -90.0,
+          -74.0
+        ],
+        [
+          199.0,
+          -90.0,
+          -100.0
+        ],
+        [
+          235,
+          -60,
+          -140
+        ],
+        [
+          300,
+          -12,
+          -60
+        ],
+        [
+          310,
+          -8,
+          60
+        ],
+        [
+          285,
+          -8,
+          180
+        ],
+        [
+          285,
+          -8,
+          240
+        ]
+      ]
+    },
+    "2-in": {
+      "plugs": [
+        121,
+        122
+      ],
+      "moves": [
+        [
+          0.0,
+          46.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -46.0
+        ]
+      ],
+      "cm": 25,
+      "points": [
+        [
+          -210.0,
+          -10.0,
+          -156.0
+        ],
+        [
+          -210.0,
+          1.7,
+          -156.0
+        ],
+        [
+          -208.0,
+          15.5,
+          -200.0
+        ],
+        [
+          -190.0,
+          -12.0,
+          -310.0
+        ],
+        [
+          -145.0,
+          -60.0,
+          -395.0
+        ],
+        [
+          -112.0,
+          -110.0,
+          -333.4
+        ],
+        [
+          -109.0,
+          -92.0,
+          -246.3
+        ],
+        [
+          -109.0,
+          -92.0,
+          -220.0
+        ]
+      ],
+      "colour": 901
+    },
+    "1-in": {
+      "plugs": [
+        123,
+        124
+      ],
+      "moves": [
+        [
+          0.0,
+          46.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -46.0
+        ]
+      ],
+      "cm": 25,
+      "points": [
+        [
+          -210.0,
+          -10.0,
+          96.0
+        ],
+        [
+          -210.0,
+          1.7,
+          96.0
+        ],
+        [
+          -225.0,
+          16.7,
+          60.0
+        ],
+        [
+          -262.0,
+          -5.2,
+          -20.0
+        ],
+        [
+          -275.0,
+          -20.0,
+          -120.0
+        ],
+        [
+          -262.0,
+          -60.0,
+          -215.0
+        ],
+        [
+          -200.0,
+          -95.0,
+          -268.3
+        ],
+        [
+          -147.0,
+          -92.0,
+          -246.3
+        ],
+        [
+          -147.0,
+          -92.0,
+          -220.0
+        ]
+      ],
+      "colour": 902
+    },
+    "A-in": {
+      "plugs": [
+        125,
+        126
+      ],
+      "moves": [
+        [
+          0.0,
+          0.0,
+          -46.0
+        ],
+        [
+          0.0,
+          0.0,
+          46.0
+        ]
+      ],
+      "cm": 35,
+      "points": [
+        [
+          69.0,
+          -90.0,
+          -120.0
+        ],
+        [
+          69.0,
+          -90.0,
+          -139.0
+        ],
+        [
+          100.0,
+          -85.0,
+          -157.2
+        ],
+        [
+          148.0,
+          -70.0,
+          -99.8
+        ],
+        [
+          155.0,
+          -55.0,
+          40.0
+        ],
+        [
+          130.0,
+          -55.0,
+          180.0
+        ],
+        [
+          60.0,
+          -55.0,
+          235.0
+        ],
+        [
+          -40.0,
+          -60.0,
+          235.0
+        ],
+        [
+          -130.0,
+          -80.0,
+          214.3
+        ],
+        [
+          -147.0,
+          -92.0,
+          179.0
+        ],
+        [
+          -147.0,
+          -92.0,
+          160.0
+        ]
+      ],
+      "colour": 904
+    },
+    "4-in": {
+      "plugs": [
+        127,
+        128
+      ],
+      "moves": [
+        [
+          0.0,
+          0.0,
+          -46.0
+        ],
+        [
+          0.0,
+          0.0,
+          -46.0
+        ]
+      ],
+      "cm": 50,
+      "points": [
+        [
+          10.0,
+          -284.0,
+          110.0
+        ],
+        [
+          10.0,
+          -284.0,
+          91.0
+        ],
+        [
+          8.0,
+          -340.0,
+          -0.7
+        ],
+        [
+          0.0,
+          -420.0,
+          -150.0
+        ],
+        [
+          -8.0,
+          -410.0,
+          -340.0
+        ],
+        [
+          -18.0,
+          -280.0,
+          -480.0
+        ],
+        [
+          -28.0,
+          -140.0,
+          -430.0
+        ],
+        [
+          -33.0,
+          -92.0,
+          -304.6
+        ],
+        [
+          -33.0,
+          -92.0,
+          -220.0
+        ]
+      ],
+      "colour": 907
+    }
+  },
+  "routeEnds": {
+    "4-left": "1 0 9.9876 -283.991 169.962 -0.5 0 0.866 0 1 0 -0.866 0 -0.5 933c01.dat",
+    "4-right": "1 0 9.9732 -283.991 170.03 -0.5 0 -0.866 0 1 0 0.866 0 -0.5 933c01.dat",
+    "A-apart": "1 0 285 -8 240 1 0 0 0 -1 0 0 0 -1 933c01.dat"
+  },
+  "steps": [
+    {
+      "id": "fit-21",
+      "refs": [
+        21
+      ],
+      "eye": [
+        -1.0,
+        -0.7,
+        1.4
+      ],
+      "pull": [],
+      "text": [
+        [
+          "Lay motor A on its side."
+        ],
+        [
+          "Legg motor A på siden."
+        ],
+        [
+          "Положите мотор A на бок."
+        ],
+        [
+          "Lege Motor A auf die Seite."
+        ]
+      ],
+      "chapter": [
+        "Motor stand",
+        "Motorfot",
+        "Стойка мотора",
+        "Motorständer"
+      ]
+    },
+    {
+      "id": "fit-22",
+      "refs": [
+        22
+      ],
+      "eye": [
+        -1.0,
+        -0.7,
+        1.4
+      ],
+      "text": [
+        [
+          "Slide the 3L beam between the mounting ears.",
+          "It is loose until step 3."
+        ],
+        [
+          "Skyv 3L-bjelken mellom festene.",
+          "Den er løs til trinn 3."
+        ],
+        [
+          "Вставьте балку 3L между проушинами.",
+          "До шага 3 балка не закреплена."
+        ],
+        [
+          "Schiebe den 3L-Balken zwischen die Laschen.",
+          "Er ist bis Schritt 3 lose."
+        ]
+      ],
+      "slide": [
+        [
+          [
+            22
+          ],
+          [
+            -90,
+            0,
+            0
+          ],
+          []
+        ]
+      ],
+      "arrows": [
+        [
+          [
+            -78,
+            -90,
+            10
+          ],
+          [
+            0,
+            -90,
+            10
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "fit-23",
+      "refs": [
+        23,
+        24
+      ],
+      "eye": [
+        -1.0,
+        0.8,
+        1.4
+      ],
+      "pull": [
+        [
+          [
+            23
+          ],
+          [
+            0.0,
+            90.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            24
+          ],
+          [
+            0.0,
+            90.0,
+            0.0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Push both long ends through the lower ears."
+        ],
+        [
+          "Skyv de lange endene gjennom de nedre festene."
+        ],
+        [
+          "Проденьте длинные концы через нижние проушины."
+        ],
+        [
+          "Stecke die langen Enden durch die unteren Laschen."
+        ]
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 23,
+        "show": [
+          21,
+          22
+        ],
+        "eye": [
+          -0.5812381937190965,
+          0.0,
+          0.8137334712067349
+        ],
+        "width": 63,
+        "overhang": 15
+      }
+    },
+    {
+      "id": "fit-25",
+      "refs": [
+        25
+      ],
+      "eye": [
+        -1.0,
+        0.8,
+        1.4
+      ],
+      "pull": [
+        [
+          [
+            25
+          ],
+          [
+            0.0,
+            90.0,
+            0.0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Fit from below."
+        ],
+        [
+          "Sett inn fra undersiden."
+        ],
+        [
+          "Вставьте снизу."
+        ],
+        [
+          "Von unten einsetzen."
+        ]
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 23,
+        "show": [
+          21,
+          22,
+          25
+        ],
+        "eye": [
+          -0.5812381937190965,
+          0.0,
+          0.8137334712067349
+        ],
+        "width": 63,
+        "overhang": 15
+      }
+    },
+    {
+      "id": "fit-26",
+      "refs": [
+        26,
+        27
+      ],
+      "eye": [
+        -1.0,
+        0.8,
+        1.4
+      ],
+      "pull": [
+        [
+          [
+            26
+          ],
+          [
+            0.0,
+            90.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            27
+          ],
+          [
+            0.0,
+            90.0,
+            0.0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Fit from below."
+        ],
+        [
+          "Sett inn fra undersiden."
+        ],
+        [
+          "Вставьте снизу."
+        ],
+        [
+          "Von unten einsetzen."
+        ]
+      ]
+    },
+    {
+      "id": "fit-43",
+      "refs": [
+        43,
+        44
+      ],
+      "eye": [
+        -1.0,
+        0.8,
+        1.4
+      ],
+      "pull": [
+        [
+          [
+            43
+          ],
+          [
+            0.0,
+            90.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            44
+          ],
+          [
+            0.0,
+            90.0,
+            0.0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Fit from below."
+        ],
+        [
+          "Sett inn fra undersiden."
+        ],
+        [
+          "Вставьте снизу."
+        ],
+        [
+          "Von unten einsetzen."
+        ]
+      ]
+    },
+    {
+      "id": "fit-45",
+      "refs": [
+        45
+      ],
+      "eye": [
+        -1.0,
+        -0.7,
+        1.4
+      ],
+      "pull": [
+        [
+          [
+            45
+          ],
+          [
+            -90.0,
+            0.0,
+            0.0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Fit from the right."
+        ],
+        [
+          "Sett inn fra høyre."
+        ],
+        [
+          "Вставьте справа."
+        ],
+        [
+          "Von rechts einsetzen."
+        ]
+      ]
+    },
+    {
+      "id": "fit-42",
+      "refs": [
+        42
+      ],
+      "eye": [
+        1.0,
+        -0.7,
+        1.4
+      ],
+      "pull": [
+        [
+          [
+            42
+          ],
+          [
+            90.0,
+            0.0,
+            0.0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Fit from the left."
+        ],
+        [
+          "Sett inn fra venstre."
+        ],
+        [
+          "Вставьте слева."
+        ],
+        [
+          "Von links einsetzen."
+        ]
+      ]
+    },
+    {
+      "id": "fit-31",
+      "refs": [
+        31,
+        32
+      ],
+      "eye": [
+        -1.0,
+        -0.8,
+        1.4
+      ],
+      "pull": [
+        [
+          [
+            31
+          ],
+          [
+            0.0,
+            -90.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            32
+          ],
+          [
+            0.0,
+            -90.0,
+            0.0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Fit from above."
+        ],
+        [
+          "Sett inn fra oversiden."
+        ],
+        [
+          "Вставьте сверху."
+        ],
+        [
+          "Von oben einsetzen."
+        ]
+      ]
+    },
+    {
+      "id": "fit-35",
+      "refs": [
+        35
+      ],
+      "eye": [
+        -1.0,
+        -0.7,
+        1.4
+      ],
+      "pull": [],
+      "text": [
+        [
+          "Now build the top bar.",
+          "Start with this black 7L beam."
+        ],
+        [
+          "Nå bygger du toppbjelken.",
+          "Begynn med denne svarte 7L-bjelken."
+        ],
+        [
+          "Теперь соберите верхнюю планку.",
+          "Начните с этой чёрной балки 7L."
+        ],
+        [
+          "Jetzt baust du die obere Leiste.",
+          "Beginne mit diesem schwarzen 7L-Balken."
+        ]
+      ],
+      "only": []
+    },
+    {
+      "id": "fit-34",
+      "refs": [
+        34
+      ],
+      "eye": [
+        -1.0,
+        0.8,
+        1.4
+      ],
+      "pull": [
+        [
+          [
+            34
+          ],
+          [
+            0.0,
+            90.0,
+            0.0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Fit from below."
+        ],
+        [
+          "Sett inn fra undersiden."
+        ],
+        [
+          "Вставьте снизу."
+        ],
+        [
+          "Von unten einsetzen."
+        ]
+      ],
+      "only": [
+        35
+      ]
+    },
+    {
+      "id": "fit-33",
+      "refs": [
+        33
+      ],
+      "eye": [
+        -1.0,
+        0.8,
+        1.4
+      ],
+      "pull": [
+        [
+          [
+            33
+          ],
+          [
+            0.0,
+            90.0,
+            0.0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Fit from below."
+        ],
+        [
+          "Sett inn fra undersiden."
+        ],
+        [
+          "Вставьте снизу."
+        ],
+        [
+          "Von unten einsetzen."
+        ]
+      ],
+      "only": [
+        35,
+        34
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 34,
+        "show": [
+          33,
+          35
+        ],
+        "eye": [
+          -0.5812381937190965,
+          0.0,
+          0.8137334712067349
+        ],
+        "width": 63,
+        "overhang": 15
+      }
+    },
+    {
+      "id": "top-bar",
+      "refs": [],
+      "eye": [
+        -1.0,
+        -0.8,
+        1.4
+      ],
+      "pull": [
+        [
+          [
+            35,
+            34,
+            33
+          ],
+          [
+            0,
+            -120,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Lower the top bar onto both black pins."
+        ],
+        [
+          "Senk bjelken på begge svarte pinner."
+        ],
+        [
+          "Опустите планку на оба чёрных штифта."
+        ],
+        [
+          "Senke die Leiste auf beide schwarzen Stifte."
+        ]
+      ],
+      "join": [
+        35,
+        34,
+        33
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 31,
+        "show": [
+          21,
+          35
+        ],
+        "eye": [
+          -0.5812381937190965,
+          0.0,
+          0.8137334712067349
+        ],
+        "width": 63,
+        "overhang": 15
+      }
+    },
+    {
+      "id": "fit-12",
+      "refs": [
+        12
+      ],
+      "eye": [
+        -1.0,
+        -0.7,
+        1.4
+      ],
+      "pull": [],
+      "text": [
+        [
+          "Fit the rechargeable pack or six AA cells first."
+        ],
+        [
+          "Sett inn batteripakken eller seks AA-batterier først."
+        ],
+        [
+          "Сначала вставьте аккумулятор или шесть батареек AA."
+        ],
+        [
+          "Setze zuerst den Akku oder sechs AA-Zellen ein."
+        ]
+      ],
+      "only": [],
+      "chapter": [
+        "EV3 and switches",
+        "EV3 og brytere",
+        "EV3 и кнопки",
+        "EV3 und Taster"
+      ]
+    },
+    {
+      "id": "fit-4",
+      "refs": [
+        4,
+        5
+      ],
+      "eye": [
+        -1.0,
+        0.8,
+        1.4
+      ],
+      "pull": [
+        [
+          [
+            4
+          ],
+          [
+            0.0,
+            90.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            5
+          ],
+          [
+            0.0,
+            90.0,
+            0.0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Fit from below."
+        ],
+        [
+          "Sett inn fra undersiden."
+        ],
+        [
+          "Вставьте снизу."
+        ],
+        [
+          "Von unten einsetzen."
+        ]
+      ],
+      "only": [
+        12
+      ]
+    },
+    {
+      "id": "fit-6",
+      "refs": [
+        6,
+        7
+      ],
+      "eye": [
+        -1.0,
+        0.8,
+        1.4
+      ],
+      "pull": [
+        [
+          [
+            6
+          ],
+          [
+            0.0,
+            90.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            7
+          ],
+          [
+            0.0,
+            90.0,
+            0.0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Fit from below."
+        ],
+        [
+          "Sett inn fra undersiden."
+        ],
+        [
+          "Вставьте снизу."
+        ],
+        [
+          "Von unten einsetzen."
+        ]
+      ],
+      "only": [
+        12,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "fit-48",
+      "refs": [
+        48
+      ],
+      "eye": [
+        -1.0,
+        0.8,
+        1.4
+      ],
+      "pull": [
+        [
+          [
+            48
+          ],
+          [
+            0.0,
+            90.0,
+            0.0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Fit from below."
+        ],
+        [
+          "Sett inn fra undersiden."
+        ],
+        [
+          "Вставьте снизу."
+        ],
+        [
+          "Von unten einsetzen."
+        ]
+      ],
+      "only": [
+        12,
+        4,
+        5,
+        6,
+        7
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 4,
+        "show": [
+          12,
+          48
+        ],
+        "eye": [
+          -0.5812381937190965,
+          0.0,
+          0.8137334712067349
+        ],
+        "width": 63,
+        "overhang": 15
+      }
+    },
+    {
+      "id": "fit-2",
+      "refs": [
+        2,
+        3
+      ],
+      "eye": [
+        -1.0,
+        0.8,
+        1.4
+      ],
+      "pull": [
+        [
+          [
+            2
+          ],
+          [
+            0.0,
+            90.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            3
+          ],
+          [
+            0.0,
+            90.0,
+            0.0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Fit from below."
+        ],
+        [
+          "Sett inn fra undersiden."
+        ],
+        [
+          "Вставьте снизу."
+        ],
+        [
+          "Von unten einsetzen."
+        ]
+      ],
+      "only": [
+        12,
+        4,
+        5,
+        6,
+        7,
+        48
+      ]
+    },
+    {
+      "id": "fit-1",
+      "refs": [
+        1
+      ],
+      "eye": [
+        -1.0,
+        0.8,
+        1.4
+      ],
+      "pull": [
+        [
+          [
+            1
+          ],
+          [
+            0.0,
+            90.0,
+            0.0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Fit from below."
+        ],
+        [
+          "Sett inn fra undersiden."
+        ],
+        [
+          "Вставьте снизу."
+        ],
+        [
+          "Von unten einsetzen."
+        ]
+      ],
+      "only": [
+        12,
+        4,
+        5,
+        6,
+        7,
+        48,
+        2,
+        3
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 2,
+        "show": [
+          1,
+          12
+        ],
+        "eye": [
+          -0.5812381937190965,
+          0.0,
+          0.8137334712067349
+        ],
+        "width": 63,
+        "overhang": 15
+      }
+    },
+    {
+      "id": "fit-46",
+      "refs": [
+        46,
+        47
+      ],
+      "eye": [
+        1.0,
+        -0.7,
+        1.4
+      ],
+      "pull": [
+        [
+          [
+            46
+          ],
+          [
+            90.0,
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            47
+          ],
+          [
+            90.0,
+            0.0,
+            0.0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Fit from the left."
+        ],
+        [
+          "Sett inn fra venstre."
+        ],
+        [
+          "Вставьте слева."
+        ],
+        [
+          "Von links einsetzen."
+        ]
+      ],
+      "only": [
+        12,
+        4,
+        5,
+        6,
+        7,
+        48,
+        2,
+        3,
+        1
+      ]
+    },
+    {
+      "id": "fit-13",
+      "refs": [
+        13,
+        14
+      ],
+      "eye": [
+        -1.0,
+        -0.7,
+        1.4
+      ],
+      "pull": [
+        [
+          [
+            13
+          ],
+          [
+            -90.0,
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            14
+          ],
+          [
+            -90.0,
+            0.0,
+            0.0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Push the short ends into the EV3.",
+          "The long ends stay outside."
+        ],
+        [
+          "Trykk de korte endene inn i EV3.",
+          "De lange endene blir stående utenfor."
+        ],
+        [
+          "Вставьте короткие концы в EV3.",
+          "Длинные концы остаются снаружи."
+        ],
+        [
+          "Stecke die kurzen Enden in den EV3.",
+          "Die langen Enden bleiben draußen."
+        ]
+      ],
+      "only": [
+        12,
+        4,
+        5,
+        6,
+        7,
+        48,
+        2,
+        3,
+        1,
+        46,
+        47
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 13,
+        "show": [
+          12
+        ],
+        "eye": [
+          0.0,
+          -0.4472135954999579,
+          0.8944271909999159
+        ],
+        "width": 63,
+        "overhang": 15
+      }
+    },
+    {
+      "id": "fit-15",
+      "refs": [
+        15
+      ],
+      "eye": [
+        -1.0,
+        -0.7,
+        1.4
+      ],
+      "pull": [
+        [
+          [
+            15
+          ],
+          [
+            -90.0,
+            0.0,
+            0.0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Fit from the right."
+        ],
+        [
+          "Sett inn fra høyre."
+        ],
+        [
+          "Вставьте справа."
+        ],
+        [
+          "Von rechts einsetzen."
+        ]
+      ],
+      "only": [
+        12,
+        4,
+        5,
+        6,
+        7,
+        48,
+        2,
+        3,
+        1,
+        46,
+        47,
+        13,
+        14
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 13,
+        "show": [
+          12,
+          15
+        ],
+        "eye": [
+          0.0,
+          -0.4472135954999579,
+          0.8944271909999159
+        ],
+        "width": 63,
+        "overhang": 15
+      }
+    },
+    {
+      "id": "fit-16",
+      "refs": [
+        16
+      ],
+      "eye": [
+        -0.4,
+        -0.6,
+        1.4
+      ],
+      "pull": [
+        [
+          [
+            16
+          ],
+          [
+            -130,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Fit from the right.",
+          "The mounting holes of the sensor are on the hidden side."
+        ],
+        [
+          "Sett inn fra høyre.",
+          "Festehullene på sensoren er på siden du ikke ser."
+        ],
+        [
+          "Вставьте справа.",
+          "Крепёжные отверстия датчика находятся на невидимой стороне."
+        ],
+        [
+          "Von rechts einsetzen.",
+          "Die Befestigungslöcher des Sensors sind auf der verdeckten Seite."
+        ]
+      ],
+      "only": [
+        12,
+        4,
+        5,
+        6,
+        7,
+        48,
+        2,
+        3,
+        1,
+        46,
+        47,
+        13,
+        14,
+        15
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 13,
+        "show": [
+          12,
+          15,
+          16
+        ],
+        "eye": [
+          0.0,
+          -0.4472135954999579,
+          0.8944271909999159
+        ],
+        "width": 63,
+        "overhang": 15
+      }
+    },
+    {
+      "id": "fit-9",
+      "refs": [
+        9,
+        11
+      ],
+      "eye": [
+        -1.0,
+        -0.7,
+        1.4
+      ],
+      "pull": [
+        [
+          [
+            9
+          ],
+          [
+            -90.0,
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            11
+          ],
+          [
+            -90.0,
+            0.0,
+            0.0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Push the short ends into the EV3.",
+          "The long ends stay outside."
+        ],
+        [
+          "Trykk de korte endene inn i EV3.",
+          "De lange endene blir stående utenfor."
+        ],
+        [
+          "Вставьте короткие концы в EV3.",
+          "Длинные концы остаются снаружи."
+        ],
+        [
+          "Stecke die kurzen Enden in den EV3.",
+          "Die langen Enden bleiben draußen."
+        ]
+      ],
+      "only": [
+        12,
+        4,
+        5,
+        6,
+        7,
+        48,
+        2,
+        3,
+        1,
+        46,
+        47,
+        13,
+        14,
+        15,
+        16
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 9,
+        "show": [
+          12
+        ],
+        "eye": [
+          0.0,
+          -0.4472135954999579,
+          0.8944271909999159
+        ],
+        "width": 63,
+        "overhang": 15
+      }
+    },
+    {
+      "id": "fit-8",
+      "refs": [
+        8
+      ],
+      "eye": [
+        -1.0,
+        -0.7,
+        1.4
+      ],
+      "pull": [
+        [
+          [
+            8
+          ],
+          [
+            -90.0,
+            0.0,
+            0.0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Fit from the right."
+        ],
+        [
+          "Sett inn fra høyre."
+        ],
+        [
+          "Вставьте справа."
+        ],
+        [
+          "Von rechts einsetzen."
+        ]
+      ],
+      "only": [
+        12,
+        4,
+        5,
+        6,
+        7,
+        48,
+        2,
+        3,
+        1,
+        46,
+        47,
+        13,
+        14,
+        15,
+        16,
+        9,
+        11
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 9,
+        "show": [
+          8,
+          12
+        ],
+        "eye": [
+          0.0,
+          -0.4472135954999579,
+          0.8944271909999159
+        ],
+        "width": 63,
+        "overhang": 15
+      }
+    },
+    {
+      "id": "fit-10",
+      "refs": [
+        10
+      ],
+      "eye": [
+        -1.0,
+        -0.7,
+        1.4
+      ],
+      "pull": [
+        [
+          [
+            10
+          ],
+          [
+            -90.0,
+            0.0,
+            0.0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Fit from the right."
+        ],
+        [
+          "Sett inn fra høyre."
+        ],
+        [
+          "Вставьте справа."
+        ],
+        [
+          "Von rechts einsetzen."
+        ]
+      ],
+      "only": [
+        12,
+        4,
+        5,
+        6,
+        7,
+        48,
+        2,
+        3,
+        1,
+        46,
+        47,
+        13,
+        14,
+        15,
+        16,
+        9,
+        11,
+        8
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 9,
+        "show": [
+          8,
+          10,
+          12
+        ],
+        "eye": [
+          0.0,
+          -0.4472135954999579,
+          0.8944271909999159
+        ],
+        "width": 63,
+        "overhang": 15
+      }
+    },
+    {
+      "id": "fit-19",
+      "refs": [
+        19
+      ],
+      "eye": [
+        -1.0,
+        -0.7,
+        1.4
+      ],
+      "pull": [
+        [
+          [
+            19
+          ],
+          [
+            -90.0,
+            0.0,
+            0.0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Fit from the right."
+        ],
+        [
+          "Sett inn fra høyre."
+        ],
+        [
+          "Вставьте справа."
+        ],
+        [
+          "Von rechts einsetzen."
+        ]
+      ],
+      "only": [
+        12,
+        4,
+        5,
+        6,
+        7,
+        48,
+        2,
+        3,
+        1,
+        46,
+        47,
+        13,
+        14,
+        15,
+        16,
+        9,
+        11,
+        8,
+        10
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 19,
+        "show": [
+          8
+        ],
+        "eye": [
+          0.0,
+          -0.4472135954999579,
+          0.8944271909999159
+        ],
+        "width": 63,
+        "overhang": 15
+      }
+    },
+    {
+      "id": "fit-20",
+      "refs": [
+        20
+      ],
+      "eye": [
+        -1.0,
+        -0.7,
+        1.4
+      ],
+      "pull": [
+        [
+          [
+            20
+          ],
+          [
+            -90.0,
+            0.0,
+            0.0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Fit from the right."
+        ],
+        [
+          "Sett inn fra høyre."
+        ],
+        [
+          "Вставьте справа."
+        ],
+        [
+          "Von rechts einsetzen."
+        ]
+      ],
+      "only": [
+        12,
+        4,
+        5,
+        6,
+        7,
+        48,
+        2,
+        3,
+        1,
+        46,
+        47,
+        13,
+        14,
+        15,
+        16,
+        9,
+        11,
+        8,
+        10,
+        19
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 19,
+        "show": [
+          8,
+          20
+        ],
+        "eye": [
+          0.0,
+          -0.4472135954999579,
+          0.8944271909999159
+        ],
+        "width": 63,
+        "overhang": 15
+      }
+    },
+    {
+      "id": "fit-17",
+      "refs": [
+        17,
+        18
+      ],
+      "eye": [
+        1.0,
+        -0.7,
+        1.4
+      ],
+      "pull": [
+        [
+          [
+            17
+          ],
+          [
+            90.0,
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            18
+          ],
+          [
+            90.0,
+            0.0,
+            0.0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Fit from the left."
+        ],
+        [
+          "Sett inn fra venstre."
+        ],
+        [
+          "Вставьте слева."
+        ],
+        [
+          "Von links einsetzen."
+        ]
+      ],
+      "only": [
+        12,
+        4,
+        5,
+        6,
+        7,
+        48,
+        2,
+        3,
+        1,
+        46,
+        47,
+        13,
+        14,
+        15,
+        16,
+        9,
+        11,
+        8,
+        10,
+        19,
+        20
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 17,
+        "show": [
+          12
+        ],
+        "eye": [
+          3.833264136138542e-07,
+          -0.4472138510507811,
+          0.8944270632243765
+        ],
+        "width": 63,
+        "overhang": 15
+      }
+    },
+    {
+      "id": "seat-stand",
+      "refs": [],
+      "eye": [
+        -1.0,
+        -0.7,
+        1.4
+      ],
+      "pull": [
+        [
+          [
+            12,
+            4,
+            5,
+            6,
+            7,
+            48,
+            2,
+            3,
+            1,
+            46,
+            47,
+            13,
+            14,
+            15,
+            16,
+            9,
+            11,
+            8,
+            10,
+            19,
+            20,
+            17,
+            18
+          ],
+          [
+            -120,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Align two lower pins and two upper axle ends. Slide the halves together."
+        ],
+        [
+          "Rett inn to pinner nederst og to akselender øverst. Skyv halvdelene sammen."
+        ],
+        [
+          "Совместите два нижних штифта и два верхних конца осей. Соедините половины."
+        ],
+        [
+          "Richte unten zwei Stifte und oben zwei Achsenden aus. Schiebe die Hälften zusammen."
+        ]
+      ],
+      "join": [
+        12,
+        4,
+        5,
+        6,
+        7,
+        48,
+        2,
+        3,
+        1,
+        46,
+        47,
+        13,
+        14,
+        15,
+        16,
+        9,
+        11,
+        8,
+        10,
+        19,
+        20,
+        17,
+        18
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 17,
+        "show": [
+          12,
+          33
+        ],
+        "eye": [
+          -2.172177546531689e-06,
+          -0.44721333994901796,
+          0.8944273187727025
+        ],
+        "width": 63,
+        "overhang": 15
+      }
+    },
+    {
+      "id": "fit-28",
+      "refs": [
+        28,
+        29
+      ],
+      "eye": [
+        -1.0,
+        -0.8,
+        1.4
+      ],
+      "pull": [
+        [
+          [
+            28
+          ],
+          [
+            0.0,
+            -90.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            29
+          ],
+          [
+            0.0,
+            -90.0,
+            0.0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Fit from above."
+        ],
+        [
+          "Sett inn fra oversiden."
+        ],
+        [
+          "Вставьте сверху."
+        ],
+        [
+          "Von oben einsetzen."
+        ]
+      ],
+      "chapter": [
+        "Swivel",
+        "Dreiefeste",
+        "Поворотный узел",
+        "Drehkopf"
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 28,
+        "show": [
+          21
+        ],
+        "eye": [
+          -0.5812381937190965,
+          0.0,
+          0.8137334712067349
+        ],
+        "width": 63,
+        "overhang": 15
+      }
+    },
+    {
+      "id": "fit-30",
+      "refs": [
+        30
+      ],
+      "eye": [
+        -1.0,
+        -0.8,
+        1.4
+      ],
+      "pull": [
+        [
+          [
+            30
+          ],
+          [
+            0.0,
+            -90.0,
+            0.0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Fit from above."
+        ],
+        [
+          "Sett inn fra oversiden."
+        ],
+        [
+          "Вставьте сверху."
+        ],
+        [
+          "Von oben einsetzen."
+        ]
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 28,
+        "show": [
+          21,
+          30
+        ],
+        "eye": [
+          -0.5812381937190965,
+          0.0,
+          0.8137334712067349
+        ],
+        "width": 63,
+        "overhang": 15
+      }
+    },
+    {
+      "id": "fit-49",
+      "refs": [
+        49
+      ],
+      "eye": [
+        -1.0,
+        -0.8,
+        1.4
+      ],
+      "pull": [
+        [
+          [
+            49
+          ],
+          [
+            0.0,
+            -90.0,
+            0.0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Fit from above."
+        ],
+        [
+          "Sett inn fra oversiden."
+        ],
+        [
+          "Вставьте сверху."
+        ],
+        [
+          "Von oben einsetzen."
+        ]
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 28,
+        "show": [
+          21,
+          30,
+          49
+        ],
+        "eye": [
+          -0.5812381937190965,
+          0.0,
+          0.8137334712067349
+        ],
+        "width": 63,
+        "overhang": 15
+      }
+    },
+    {
+      "id": "fit-50",
+      "refs": [
+        50,
+        51
+      ],
+      "eye": [
+        -1.0,
+        -0.8,
+        1.4
+      ],
+      "pull": [
+        [
+          [
+            50
+          ],
+          [
+            0.0,
+            -90.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            51
+          ],
+          [
+            0.0,
+            -90.0,
+            0.0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Fit from above."
+        ],
+        [
+          "Sett inn fra oversiden."
+        ],
+        [
+          "Вставьте сверху."
+        ],
+        [
+          "Von oben einsetzen."
+        ]
+      ]
+    },
+    {
+      "id": "fit-52",
+      "refs": [
+        52
+      ],
+      "eye": [
+        -1.0,
+        -0.8,
+        1.4
+      ],
+      "pull": [
+        [
+          [
+            52
+          ],
+          [
+            0.0,
+            -90.0,
+            0.0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Fit from above."
+        ],
+        [
+          "Sett inn fra oversiden."
+        ],
+        [
+          "Вставьте сверху."
+        ],
+        [
+          "Von oben einsetzen."
+        ]
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 50,
+        "show": [
+          49,
+          52
+        ],
+        "eye": [
+          -0.5812381937190965,
+          0.0,
+          0.8137334712067349
+        ],
+        "width": 63,
+        "overhang": 15
+      }
+    },
+    {
+      "id": "fit-53",
+      "refs": [
+        53,
+        54
+      ],
+      "eye": [
+        -1.0,
+        -0.8,
+        1.4
+      ],
+      "pull": [
+        [
+          [
+            53
+          ],
+          [
+            0.0,
+            -90.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            54
+          ],
+          [
+            0.0,
+            -90.0,
+            0.0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Fit from above."
+        ],
+        [
+          "Sett inn fra oversiden."
+        ],
+        [
+          "Вставьте сверху."
+        ],
+        [
+          "Von oben einsetzen."
+        ]
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 54,
+        "show": [
+          52
+        ],
+        "eye": [
+          -0.5812381937190965,
+          0.0,
+          0.8137334712067349
+        ],
+        "width": 63,
+        "overhang": 15
+      }
+    },
+    {
+      "id": "fit-55",
+      "refs": [
+        55
+      ],
+      "eye": [
+        -1.0,
+        -0.7,
+        1.4
+      ],
+      "pull": [],
+      "text": [
+        [
+          "Now build the spacer for the head.",
+          "Start with this black 3L beam."
+        ],
+        [
+          "Nå bygger du avstandsstykket til hodet.",
+          "Begynn med denne svarte 3L-bjelken."
+        ],
+        [
+          "Теперь соберите проставку для головки.",
+          "Начните с этой чёрной балки 3L."
+        ],
+        [
+          "Jetzt baust du das Zwischenstück für den Kopf.",
+          "Beginne mit diesem schwarzen 3L-Balken."
+        ]
+      ],
+      "only": []
+    },
+    {
+      "id": "fit-57",
+      "refs": [
+        57
+      ],
+      "eye": [
+        -1.0,
+        -0.8,
+        1.4
+      ],
+      "pull": [
+        [
+          [
+            57
+          ],
+          [
+            0.0,
+            -90.0,
+            0.0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Fit from above."
+        ],
+        [
+          "Sett inn fra oversiden."
+        ],
+        [
+          "Вставьте сверху."
+        ],
+        [
+          "Von oben einsetzen."
+        ]
+      ],
+      "only": [
+        55
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 57,
+        "show": [
+          55
+        ],
+        "eye": [
+          -0.5812381937190965,
+          0.0,
+          0.8137334712067349
+        ],
+        "width": 63,
+        "overhang": 15
+      }
+    },
+    {
+      "id": "lower-spacer",
+      "refs": [],
+      "eye": [
+        -1.0,
+        -0.8,
+        1.4
+      ],
+      "pull": [
+        [
+          [
+            55,
+            57
+          ],
+          [
+            0,
+            -120,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Press the end holes onto both pins."
+        ],
+        [
+          "Trykk endehullene på begge pinnene."
+        ],
+        [
+          "Наденьте крайние отверстия на штифты."
+        ],
+        [
+          "Drücke die Endlöcher auf beide Stifte."
+        ]
+      ],
+      "join": [
+        55,
+        57
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 54,
+        "show": [
+          52,
+          55
+        ],
+        "eye": [
+          -0.5812381937190965,
+          0.0,
+          0.8137334712067349
+        ],
+        "width": 63,
+        "overhang": 15
+      }
+    },
+    {
+      "id": "fit-58",
+      "refs": [
+        58
+      ],
+      "eye": [
+        -1.0,
+        -0.8,
+        1.4
+      ],
+      "pull": [
+        [
+          [
+            58
+          ],
+          [
+            0.0,
+            -90.0,
+            0.0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Fit from above."
+        ],
+        [
+          "Sett inn fra oversiden."
+        ],
+        [
+          "Вставьте сверху."
+        ],
+        [
+          "Von oben einsetzen."
+        ]
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 54,
+        "show": [
+          52,
+          55,
+          58
+        ],
+        "eye": [
+          -0.5812381937190965,
+          0.0,
+          0.8137334712067349
+        ],
+        "width": 63,
+        "overhang": 15
+      }
+    },
+    {
+      "id": "fit-59",
+      "refs": [
+        59
+      ],
+      "eye": [
+        -1.0,
+        -0.8,
+        1.4
+      ],
+      "pull": [
+        [
+          [
+            59
+          ],
+          [
+            0.0,
+            -90.0,
+            0.0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Fit from above."
+        ],
+        [
+          "Sett inn fra oversiden."
+        ],
+        [
+          "Вставьте сверху."
+        ],
+        [
+          "Von oben einsetzen."
+        ]
+      ]
+    },
+    {
+      "id": "fit-56",
+      "refs": [
+        56
+      ],
+      "eye": [
+        -1.0,
+        -0.8,
+        1.4
+      ],
+      "pull": [
+        [
+          [
+            56
+          ],
+          [
+            0.0,
+            -90.0,
+            0.0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Fit from above."
+        ],
+        [
+          "Sett inn fra oversiden."
+        ],
+        [
+          "Вставьте сверху."
+        ],
+        [
+          "Von oben einsetzen."
+        ]
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 57,
+        "show": [
+          55,
+          56,
+          58
+        ],
+        "eye": [
+          -0.5812381937190965,
+          0.0,
+          0.8137334712067349
+        ],
+        "width": 63,
+        "overhang": 15
+      }
+    },
+    {
+      "id": "fit-103",
+      "refs": [
+        103,
+        104
+      ],
+      "eye": [
+        -1.0,
+        -0.7,
+        1.4
+      ],
+      "pull": [
+        [
+          [
+            103
+          ],
+          [
+            -90.0,
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            104
+          ],
+          [
+            -90.0,
+            0.0,
+            0.0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Fit from the right."
+        ],
+        [
+          "Sett inn fra høyre."
+        ],
+        [
+          "Вставьте справа."
+        ],
+        [
+          "Von rechts einsetzen."
+        ]
+      ],
+      "chapter": [
+        "Ultrasonic head",
+        "Ultralydhode",
+        "Ультразвуковая головка",
+        "Ultraschallkopf"
+      ]
+    },
+    {
+      "id": "fit-105",
+      "refs": [
+        105,
+        106
+      ],
+      "eye": [
+        1.0,
+        -0.7,
+        1.4
+      ],
+      "pull": [
+        [
+          [
+            105
+          ],
+          [
+            90.0,
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            106
+          ],
+          [
+            90.0,
+            0.0,
+            0.0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Fit from the left."
+        ],
+        [
+          "Sett inn fra venstre."
+        ],
+        [
+          "Вставьте слева."
+        ],
+        [
+          "Von links einsetzen."
+        ]
+      ]
+    },
+    {
+      "id": "fit-101",
+      "refs": [
+        101
+      ],
+      "eye": [
+        -1.0,
+        -0.7,
+        1.4
+      ],
+      "pull": [
+        [
+          [
+            101
+          ],
+          [
+            -90.0,
+            0.0,
+            0.0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Fit from the right."
+        ],
+        [
+          "Sett inn fra høyre."
+        ],
+        [
+          "Вставьте справа."
+        ],
+        [
+          "Von rechts einsetzen."
+        ]
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 103,
+        "show": [
+          56,
+          101
+        ],
+        "eye": [
+          0.0,
+          -0.4472135954999579,
+          0.8944271909999159
+        ],
+        "width": 63,
+        "overhang": 15
+      }
+    },
+    {
+      "id": "fit-102",
+      "refs": [
+        102
+      ],
+      "eye": [
+        1.0,
+        -0.7,
+        1.4
+      ],
+      "pull": [
+        [
+          [
+            102
+          ],
+          [
+            90.0,
+            0.0,
+            0.0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Fit from the left."
+        ],
+        [
+          "Sett inn fra venstre."
+        ],
+        [
+          "Вставьте слева."
+        ],
+        [
+          "Von links einsetzen."
+        ]
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 105,
+        "show": [
+          56,
+          102
+        ],
+        "eye": [
+          0.0,
+          -0.4472135954999579,
+          0.8944271909999159
+        ],
+        "width": 63,
+        "overhang": 15
+      }
+    },
+    {
+      "id": "fit-79",
+      "refs": [
+        79
+      ],
+      "eye": [
+        -1,
+        -0.6,
+        0.55
+      ],
+      "text": [
+        [
+          "Hold the sensor against the grey frame, eyes to the front.",
+          "It is loose. Keep holding it until step 49."
+        ],
+        [
+          "Hold sensoren mot den grå rammen med øynene fram.",
+          "Den er løs. Hold den helt til trinn 49."
+        ],
+        [
+          "Приставьте датчик к серой раме глазами вперёд.",
+          "Он не закреплён. Держите его до шага 49."
+        ],
+        [
+          "Halte den Sensor an den grauen Rahmen, Augen nach vorne.",
+          "Er ist noch lose. Halte ihn bis Schritt 49 fest."
+        ]
+      ],
+      "slide": [
+        [
+          [
+            79
+          ],
+          [
+            0,
+            0,
+            110
+          ],
+          [
+            [
+              10,
+              -330,
+              165
+            ]
+          ]
+        ]
+      ],
+      "over": true
+    },
+    {
+      "id": "fit-78",
+      "refs": [
+        78,
+        83
+      ],
+      "eye": [
+        -1,
+        -1.1,
+        0.8
+      ],
+      "text": [
+        [
+          "Put a black beam on each side of the middle ear of the sensor.",
+          "They are loose too. Line up all the holes."
+        ],
+        [
+          "Sett en svart bjelke på hver side av det midterste festet på sensoren.",
+          "De er også løse. Rett inn alle hullene."
+        ],
+        [
+          "Приставьте чёрные балки по обе стороны от среднего ушка датчика.",
+          "Они тоже не закреплены. Совместите все отверстия."
+        ],
+        [
+          "Setze links und rechts neben die mittlere Lasche des Sensors je einen schwarzen Balken.",
+          "Auch sie sind lose. Richte alle Löcher aus."
+        ]
+      ],
+      "slide": [
+        [
+          [
+            78
+          ],
+          [
+            0,
+            0,
+            110
+          ],
+          [
+            [
+              30,
+              -330,
+              161
+            ]
+          ]
+        ],
+        [
+          [
+            83
+          ],
+          [
+            0,
+            0,
+            110
+          ],
+          [
+            [
+              -10,
+              -330,
+              161
+            ]
+          ]
+        ]
+      ],
+      "over": true
+    },
+    {
+      "id": "fit-107",
+      "refs": [
+        107
+      ],
+      "eye": [
+        -1.0,
+        -0.7,
+        1.4
+      ],
+      "pull": [
+        [
+          [
+            107
+          ],
+          [
+            -170.0,
+            0.0,
+            0.0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Push the axle through all seven holes.",
+          "The same length sticks out on both sides.",
+          "Now the axle holds the sensor."
+        ],
+        [
+          "Skyv akslingen gjennom alle sju hullene.",
+          "Den stikker like langt ut på begge sider.",
+          "Nå holder akslingen sensoren."
+        ],
+        [
+          "Проденьте ось через все семь отверстий.",
+          "Она выступает одинаково с обеих сторон.",
+          "Теперь датчик держится на оси."
+        ],
+        [
+          "Schiebe die Achse durch alle sieben Löcher.",
+          "Sie steht auf beiden Seiten gleich weit heraus.",
+          "Jetzt hält die Achse den Sensor."
+        ]
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 107,
+        "show": [
+          56,
+          78,
+          79,
+          83,
+          101,
+          102
+        ],
+        "eye": [
+          0.0,
+          -0.4472135954999579,
+          0.8944271909999159
+        ],
+        "width": 63,
+        "overhang": 15
+      }
+    },
+    {
+      "id": "fit-113",
+      "refs": [
+        113,
+        114
+      ],
+      "eye": [
+        -1,
+        -1.1,
+        0.8
+      ],
+      "text": [
+        [
+          "Hold the two red bushes between the beams.",
+          "They are loose until the next axle goes through."
+        ],
+        [
+          "Hold de to røde bøssingene mellom bjelkene.",
+          "De er løse til neste aksling går gjennom."
+        ],
+        [
+          "Держите две красные втулки между балками.",
+          "Они не закреплены, пока не вставлена следующая ось."
+        ],
+        [
+          "Halte die zwei roten Buchsen zwischen die Balken.",
+          "Sie sind lose, bis die nächste Achse hindurchgeht."
+        ]
+      ],
+      "slide": [
+        [
+          [
+            113
+          ],
+          [
+            0,
+            0,
+            90
+          ],
+          [
+            [
+              -30,
+              -330,
+              201
+            ]
+          ]
+        ],
+        [
+          [
+            114
+          ],
+          [
+            0,
+            0,
+            90
+          ],
+          [
+            [
+              50,
+              -330,
+              201
+            ]
+          ]
+        ]
+      ],
+      "over": true
+    },
+    {
+      "id": "fit-108",
+      "refs": [
+        108
+      ],
+      "eye": [
+        -1.0,
+        -0.7,
+        1.4
+      ],
+      "pull": [
+        [
+          [
+            108
+          ],
+          [
+            -170.0,
+            0.0,
+            0.0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Push the second axle through the beams, the bushes and the sensor.",
+          "Both axles can still slide until step 53."
+        ],
+        [
+          "Skyv den andre akslingen gjennom bjelkene, bøssingene og sensoren.",
+          "Begge akslingene kan ennå gli fram til trinn 53."
+        ],
+        [
+          "Проденьте вторую ось через балки, втулки и датчик.",
+          "До шага 53 обе оси ещё могут сдвинуться."
+        ],
+        [
+          "Schiebe die zweite Achse durch Balken, Buchsen und Sensor.",
+          "Beide Achsen können bis Schritt 53 noch verrutschen."
+        ]
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 108,
+        "show": [
+          78,
+          79,
+          83,
+          101,
+          102,
+          113,
+          114
+        ],
+        "eye": [
+          0.0,
+          -0.4472135954999579,
+          0.8944271909999159
+        ],
+        "width": 63,
+        "overhang": 15
+      }
+    },
+    {
+      "id": "fit-109",
+      "refs": [
+        109,
+        111
+      ],
+      "eye": [
+        -1.0,
+        -0.7,
+        1.4
+      ],
+      "pull": [
+        [
+          [
+            109
+          ],
+          [
+            -90.0,
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            111
+          ],
+          [
+            -90.0,
+            0.0,
+            0.0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Push a half bush onto each axle end.",
+          "Hold the other ends so that the axles stay in the middle."
+        ],
+        [
+          "Skyv en halv bøssing inn på hver akselende.",
+          "Hold imot på den andre siden så akslingene blir i midten."
+        ],
+        [
+          "Наденьте на концы осей по половинной втулке.",
+          "Придерживайте оси с другой стороны, чтобы они не сдвинулись."
+        ],
+        [
+          "Schiebe auf jedes Achsende eine halbe Buchse.",
+          "Halte auf der anderen Seite dagegen, damit die Achsen in der Mitte bleiben."
+        ]
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 108,
+        "show": [
+          78,
+          79,
+          83,
+          101,
+          102,
+          111,
+          113,
+          114
+        ],
+        "eye": [
+          0.0,
+          -0.4472135954999579,
+          0.8944271909999159
+        ],
+        "width": 63,
+        "overhang": 15
+      }
+    },
+    {
+      "id": "fit-110",
+      "refs": [
+        110,
+        112
+      ],
+      "eye": [
+        1.0,
+        -0.7,
+        1.4
+      ],
+      "pull": [
+        [
+          [
+            110
+          ],
+          [
+            90.0,
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            112
+          ],
+          [
+            90.0,
+            0.0,
+            0.0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Push the last two half bushes on.",
+          "Now nothing in the head can slip out."
+        ],
+        [
+          "Skyv på de to siste halve bøssingene.",
+          "Nå kan ingenting i hodet gli ut."
+        ],
+        [
+          "Наденьте две последние половинные втулки.",
+          "Теперь детали головки не выпадут."
+        ],
+        [
+          "Schiebe die letzten zwei halben Buchsen auf.",
+          "Jetzt kann im Kopf nichts mehr herausrutschen."
+        ]
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 108,
+        "show": [
+          78,
+          79,
+          83,
+          101,
+          102,
+          111,
+          112,
+          113,
+          114
+        ],
+        "eye": [
+          0.0,
+          -0.4472135954999579,
+          0.8944271909999159
+        ],
+        "width": 63,
+        "overhang": 15
+      }
+    },
+    {
+      "id": "lead-2",
+      "refs": [
+        121,
+        122
+      ],
+      "eye": [
+        -0.8,
+        -0.75,
+        -1.1
+      ],
+      "text": [
+        [
+          "25 cm · Touch sensor → 2",
+          "The socket of the sensor is underneath. Tip the robot a little.",
+          "Push every plug in until it clicks."
+        ],
+        [
+          "25 cm · Trykksensor → 2",
+          "Kontakten på sensoren er på undersiden. Vipp roboten litt.",
+          "Skyv hver plugg inn til den klikker."
+        ],
+        [
+          "25 см · Датчик касания → 2",
+          "Разъём датчика находится снизу. Немного наклоните робота.",
+          "Вставляйте каждый штекер до щелчка."
+        ],
+        [
+          "25 cm · Berührungssensor → 2",
+          "Die Buchse am Sensor ist unten. Kippe den Roboter etwas.",
+          "Schiebe jeden Stecker hinein, bis er klickt."
+        ]
+      ],
+      "routes": [
+        "2-in"
+      ],
+      "fixedRoutes": [],
+      "cables": {
+        "11145": 1
+      },
+      "chapter": [
+        "Wiring",
+        "Kabler",
+        "Кабели",
+        "Kabel"
+      ],
+      "slide": [
+        [
+          [
+            121
+          ],
+          [
+            0.0,
+            46.0,
+            0.0
+          ],
+          [
+            [
+              -210.0,
+              -72.0,
+              -154.0
+            ]
+          ]
+        ],
+        [
+          [
+            122
+          ],
+          [
+            0.0,
+            0.0,
+            -46.0
+          ],
+          [
+            [
+              -109.0,
+              -90.0,
+              -158.0
+            ]
+          ]
+        ]
+      ],
+      "second": [
+        -1,
+        0.75,
+        -0.45
+      ]
+    },
+    {
+      "id": "lead-1",
+      "refs": [
+        123,
+        124
+      ],
+      "eye": [
+        -1,
+        -0.75,
+        -0.8
+      ],
+      "text": [
+        [
+          "25 cm · Colour sensor → 1",
+          "This socket is underneath too.",
+          "Lead the cable around the outside of the touch sensor."
+        ],
+        [
+          "25 cm · Fargesensor → 1",
+          "Denne kontakten er også på undersiden.",
+          "Før kabelen rundt utsiden av trykksensoren."
+        ],
+        [
+          "25 см · Датчик цвета → 1",
+          "Этот разъём тоже снизу.",
+          "Проведите кабель снаружи вокруг датчика касания."
+        ],
+        [
+          "25 cm · Farbsensor → 1",
+          "Auch diese Buchse ist unten.",
+          "Führe das Kabel außen um den Berührungssensor herum."
+        ]
+      ],
+      "routes": [
+        "2",
+        "1-in"
+      ],
+      "fixedRoutes": [
+        "2"
+      ],
+      "cables": {
+        "11145": 1
+      },
+      "slide": [
+        [
+          [
+            123
+          ],
+          [
+            0.0,
+            46.0,
+            0.0
+          ],
+          [
+            [
+              -210.0,
+              -72.0,
+              94.0
+            ]
+          ]
+        ],
+        [
+          [
+            124
+          ],
+          [
+            0.0,
+            0.0,
+            -46.0
+          ],
+          [
+            [
+              -147.0,
+              -90.0,
+              -158.0
+            ]
+          ]
+        ]
+      ],
+      "second": [
+        -1,
+        0.75,
+        0.45
+      ]
+    },
+    {
+      "id": "lead-a",
+      "refs": [
+        125,
+        126
+      ],
+      "eye": [
+        -1.0,
+        -0.7,
+        1.4
+      ],
+      "text": [
+        [
+          "35 cm · Motor → A",
+          "Start at the back of the motor. Go along the side away from the EV3 and around the front.",
+          "Keep the cable low, clear of the screen and the head."
+        ],
+        [
+          "35 cm · Motor → A",
+          "Start bak på motoren. Gå langs siden som vender bort fra EV3, og rundt foran.",
+          "Hold kabelen lavt, unna skjermen og hodet."
+        ],
+        [
+          "35 см · Мотор → A",
+          "Начните сзади мотора. Проведите кабель вдоль дальней от EV3 стороны и вокруг передней.",
+          "Ведите кабель низко, не закрывая экран и не задевая головку."
+        ],
+        [
+          "35 cm · Motor → A",
+          "Beginne hinten am Motor. Führe das Kabel an der Seite entlang, die vom EV3 weg zeigt, und vorne herum.",
+          "Halte das Kabel niedrig, weg von Display und Kopf."
+        ]
+      ],
+      "routes": [
+        "2",
+        "1",
+        "A-in"
+      ],
+      "fixedRoutes": [
+        "2",
+        "1"
+      ],
+      "cables": {
+        "11146": 1
+      },
+      "slide": [
+        [
+          [
+            125
+          ],
+          [
+            0.0,
+            0.0,
+            -46.0
+          ],
+          [
+            [
+              67.0,
+              -90.0,
+              -58.0
+            ]
+          ]
+        ],
+        [
+          [
+            126
+          ],
+          [
+            0.0,
+            0.0,
+            46.0
+          ],
+          [
+            [
+              -147.0,
+              -90.0,
+              98.0
+            ]
+          ]
+        ]
+      ],
+      "second": [
+        1,
+        -0.6,
+        -0.9
+      ]
+    },
+    {
+      "id": "lead-4",
+      "refs": [
+        127,
+        128
+      ],
+      "eye": [
+        -0.5,
+        -0.75,
+        -1.1
+      ],
+      "text": [
+        [
+          "50 cm · Ultrasonic sensor → 4",
+          "Turn the head so that the sensor looks straight ahead.",
+          "Let the cable stand in a high loop behind the head."
+        ],
+        [
+          "50 cm · Ultralydsensor → 4",
+          "Drei hodet så sensoren ser rett fram.",
+          "La kabelen stå i en høy bue bak hodet."
+        ],
+        [
+          "50 см · Ультразвуковой датчик → 4",
+          "Поверните головку так, чтобы датчик смотрел прямо вперёд.",
+          "Пусть кабель стоит высокой петлёй за головкой."
+        ],
+        [
+          "50 cm · Ultraschallsensor → 4",
+          "Drehe den Kopf, bis der Sensor geradeaus schaut.",
+          "Lass das Kabel in einem hohen Bogen hinter dem Kopf stehen."
+        ]
+      ],
+      "routes": [
+        "2",
+        "1",
+        "A",
+        "4-in"
+      ],
+      "fixedRoutes": [
+        "2",
+        "1",
+        "A"
+      ],
+      "cables": {
+        "11147": 1
+      },
+      "slide": [
+        [
+          [
+            127
+          ],
+          [
+            0.0,
+            0.0,
+            -46.0
+          ],
+          [
+            [
+              10.0,
+              -286.0,
+              172.0
+            ]
+          ]
+        ],
+        [
+          [
+            128
+          ],
+          [
+            0.0,
+            0.0,
+            -46.0
+          ],
+          [
+            [
+              -33.0,
+              -90.0,
+              -158.0
+            ]
+          ]
+        ]
+      ],
+      "second": [
+        0.55,
+        -0.45,
+        -1.2
+      ]
+    },
+    {
+      "id": "limits",
+      "refs": [],
+      "text": [
+        [
+          "Keep the EV3 off. Turn the head slowly by hand to both sides, as in the pictures.",
+          "The cable must stay loose and must not catch anywhere.",
+          "Turn the head back to the middle."
+        ],
+        [
+          "Ha EV3 avslått. Drei hodet sakte for hånd til begge sider, som på bildene.",
+          "Kabelen skal være slakk og ikke henge seg fast.",
+          "Drei hodet tilbake til midten."
+        ],
+        [
+          "EV3 должен быть выключен. Медленно поверните головку рукой в обе стороны, как на рисунках.",
+          "Кабель не должен натягиваться и за что-нибудь цепляться.",
+          "Верните головку в середину."
+        ],
+        [
+          "Lass den EV3 aus. Drehe den Kopf langsam von Hand zu beiden Seiten, wie auf den Bildern.",
+          "Das Kabel muss locker bleiben und darf nirgends hängen bleiben.",
+          "Drehe den Kopf zurück in die Mitte."
+        ]
+      ],
+      "eye": [
+        -0.35,
+        -0.8,
+        -1.1
+      ],
+      "routes": [
+        "2",
+        "1",
+        "A"
+      ],
+      "fixedRoutes": [
+        "2",
+        "1",
+        "A"
+      ]
+    },
+    {
+      "id": "release-a",
+      "refs": [],
+      "text": [
+        [
+          "Only for AA batteries. The rechargeable battery is charged in the finished robot.",
+          "Switch the EV3 off. Press the catch at port A and pull out the plug.",
+          "The other three cables stay in."
+        ],
+        [
+          "Bare for AA-batterier. Det oppladbare batteriet lades i den ferdige roboten.",
+          "Slå av EV3. Trykk inn låsen ved port A og trekk ut pluggen.",
+          "De tre andre kablene blir sittende."
+        ],
+        [
+          "Только для батареек AA. Аккумулятор заряжается в собранном роботе.",
+          "Выключите EV3. Нажмите на защёлку у порта A и выньте штекер.",
+          "Остальные три кабеля не отключайте."
+        ],
+        [
+          "Nur für AA-Batterien. Der Akku wird im fertigen Roboter geladen.",
+          "Schalte den EV3 aus. Drücke die Rastnase an Anschluss A und ziehe den Stecker heraus.",
+          "Die anderen drei Kabel bleiben stecken."
+        ]
+      ],
+      "eye": [
+        -1,
+        -0.8,
+        1.2
+      ],
+      "optional": 1,
+      "off": [
+        [
+          [
+            126
+          ],
+          [
+            0,
+            0,
+            70
+          ],
+          [
+            [
+              -158,
+              -96,
+              100
+            ]
+          ]
+        ]
+      ],
+      "routes": [
+        "2",
+        "1",
+        "4",
+        "A-out"
+      ],
+      "fixedRoutes": [
+        "2",
+        "1",
+        "4"
+      ],
+      "chapter": [
+        "Change the batteries",
+        "Bytt batterier",
+        "Замена батареек",
+        "Batterien wechseln"
+      ]
+    },
+    {
+      "id": "part-halves",
+      "refs": [],
+      "text": [
+        [
+          "Hold the EV3. Pull the motor half straight off to the side.",
+          "It comes off two blue axle ends at the top and two black pins at the bottom.",
+          "Cable 4 is long enough and stays in."
+        ],
+        [
+          "Hold EV3. Trekk motordelen rett ut til siden.",
+          "Den løsner fra to blå akselender øverst og to svarte pinner nederst.",
+          "Kabel 4 er lang nok og blir sittende."
+        ],
+        [
+          "Держите EV3. Снимите половину с мотором прямо в сторону.",
+          "Она сойдёт с двух синих концов осей вверху и двух чёрных штифтов внизу.",
+          "Кабель 4 достаточно длинный, не отключайте его."
+        ],
+        [
+          "Halte den EV3 fest. Ziehe die Motorhälfte gerade zur Seite ab.",
+          "Sie löst sich oben von zwei blauen Achsenden und unten von zwei schwarzen Stiften.",
+          "Kabel 4 ist lang genug und bleibt stecken."
+        ]
+      ],
+      "eye": [
+        0.3,
+        -0.9,
+        1.4
+      ],
+      "optional": 1,
+      "off": [
+        [
+          [
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            43,
+            44,
+            45,
+            42,
+            31,
+            32,
+            35,
+            34,
+            33,
+            28,
+            29,
+            30,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            57,
+            58,
+            59,
+            56,
+            103,
+            104,
+            105,
+            106,
+            101,
+            102,
+            79,
+            78,
+            83,
+            107,
+            113,
+            114,
+            108,
+            109,
+            111,
+            110,
+            112,
+            125,
+            127
+          ],
+          [
+            130,
+            0,
+            0
+          ],
+          []
+        ]
+      ],
+      "routes": [
+        "2",
+        "1",
+        "A-apart",
+        "4-apart"
+      ],
+      "fixedRoutes": [
+        "2",
+        "1"
+      ],
+      "second": [
+        -0.25,
+        -1,
+        -1.1
+      ],
+      "arrows": [
+        [
+          [
+            20,
+            -110,
+            -70
+          ],
+          [
+            95,
+            -110,
+            -70
+          ]
+        ],
+        [
+          [
+            20,
+            -110,
+            -110
+          ],
+          [
+            95,
+            -110,
+            -110
+          ]
+        ],
+        [
+          [
+            20,
+            -10,
+            110
+          ],
+          [
+            95,
+            -10,
+            110
+          ]
+        ],
+        [
+          [
+            20,
+            -10,
+            150
+          ],
+          [
+            95,
+            -10,
+            150
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "frame-off",
+      "refs": [],
+      "text": [
+        [
+          "Lay the EV3 on its screen at the edge of the table. Both sensors hang over the edge.",
+          "Pull off the grey frame and the black beam.",
+          "Cable 4 is not drawn here."
+        ],
+        [
+          "Legg EV3 på skjermen ved bordkanten. Begge sensorene henger utenfor kanten.",
+          "Trekk av den grå rammen og den svarte bjelken.",
+          "Kabel 4 er ikke tegnet her."
+        ],
+        [
+          "Положите EV3 экраном вниз у края стола. Оба датчика свисают за край.",
+          "Снимите серую раму и чёрную балку.",
+          "Кабель 4 здесь не показан."
+        ],
+        [
+          "Lege den EV3 mit dem Display nach unten an die Tischkante. Beide Sensoren hängen über die Kante.",
+          "Ziehe den grauen Rahmen und den schwarzen Balken ab.",
+          "Kabel 4 ist hier nicht gezeichnet."
+        ]
+      ],
+      "eye": [
+        -0.9,
+        1.1,
+        1.2
+      ],
+      "optional": 1,
+      "flip": true,
+      "off": [
+        [
+          [
+            48,
+            46,
+            47
+          ],
+          [
+            0,
+            90,
+            0
+          ],
+          [
+            [
+              -30,
+              8,
+              90
+            ],
+            [
+              -70,
+              8,
+              90
+            ],
+            [
+              -110,
+              8,
+              90
+            ],
+            [
+              -150,
+              8,
+              90
+            ]
+          ]
+        ],
+        [
+          [
+            1
+          ],
+          [
+            0,
+            90,
+            0
+          ],
+          [
+            [
+              -30,
+              8,
+              -150
+            ],
+            [
+              -150,
+              8,
+              -150
+            ]
+          ]
+        ]
+      ],
+      "away": [
+        128
+      ],
+      "routes": [
+        "2",
+        "1"
+      ],
+      "fixedRoutes": [
+        "2",
+        "1"
+      ]
+    },
+    {
+      "id": "lid",
+      "refs": [],
+      "text": [
+        [
+          "Press in both catches. Lift off the battery lid.",
+          "Only the EV3 is drawn here."
+        ],
+        [
+          "Trykk inn begge låsene. Løft av batterilokket.",
+          "Her er bare EV3 tegnet."
+        ],
+        [
+          "Нажмите на обе защёлки. Снимите крышку батарейного отсека.",
+          "Здесь показан только EV3."
+        ],
+        [
+          "Drücke beide Rastnasen ein. Hebe den Batteriedeckel ab.",
+          "Hier ist nur der EV3 gezeichnet."
+        ]
+      ],
+      "eye": [
+        -1,
+        -0.8,
+        1.4
+      ],
+      "draw": [
+        12
+      ],
+      "optional": 1
+    },
+    {
+      "id": "remove-aa",
+      "refs": [],
+      "text": [
+        [
+          "Take out all six batteries."
+        ],
+        [
+          "Ta ut alle seks batteriene."
+        ],
+        [
+          "Выньте все шесть батареек."
+        ],
+        [
+          "Nimm alle sechs Batterien heraus."
+        ]
+      ],
+      "eye": [
+        -1,
+        -0.8,
+        1.4
+      ],
+      "draw": [
+        12
+      ],
+      "optional": 1
+    },
+    {
+      "id": "replace-aa",
+      "refs": [],
+      "text": [
+        [
+          "Put in six new batteries. Match + and − with the picture."
+        ],
+        [
+          "Sett inn seks nye batterier. Snu + og − som på bildet."
+        ],
+        [
+          "Вставьте шесть новых батареек. Соблюдайте + и −, как на рисунке."
+        ],
+        [
+          "Lege sechs neue Batterien ein. Achte auf + und − wie im Bild."
+        ]
+      ],
+      "eye": [
+        -1,
+        -0.8,
+        1.4
+      ],
+      "draw": [
+        12
+      ],
+      "optional": 1
+    },
+    {
+      "id": "close-lid",
+      "refs": [],
+      "text": [
+        [
+          "Click the lid shut.",
+          "Then everything goes back in reverse order: frame and beam, motor half, plug A."
+        ],
+        [
+          "Klikk lokket på plass.",
+          "Sett så alt tilbake i omvendt rekkefølge: ramme og bjelke, motordel, plugg A."
+        ],
+        [
+          "Закройте крышку до щелчка.",
+          "Затем соберите всё в обратном порядке: рама и балка, половина с мотором, штекер A."
+        ],
+        [
+          "Klicke den Deckel zu.",
+          "Dann kommt alles in umgekehrter Reihenfolge zurück: Rahmen und Balken, Motorhälfte, Stecker A."
+        ]
+      ],
+      "eye": [
+        -1,
+        -0.8,
+        1.4
+      ],
+      "draw": [
+        12
+      ],
+      "optional": 1
+    }
+  ]
+}
