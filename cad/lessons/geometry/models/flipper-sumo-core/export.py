@@ -67,7 +67,7 @@ def packing(totals):
     return "\n".join(lines).encode()
 
 
-def export(folder, check):
+def export(folder, check, reuse_plates=False):
     def save(path, data):
         if check:
             if path.read_bytes() != data:
@@ -85,15 +85,18 @@ def export(folder, check):
     info = yaml.safe_load((LESSONS / "needs.yml").read_text())[HERE.name]
     model = dict(name=profile["name"], variantOf="flipper-sumo", kit=str(profile["kit"]),
                  lesson=HERE.name, ports=profile["ports"], drive=profile["drive"], optional="",
-                 projects=[], use=info["fit"] + info["code"], boxed=False,
+                 projects=[], replaceProjects=["ring", "radar", "shadow"], use=info["fit"] + info["code"], boxed=False,
                  credit=plan["reader"]["credit"], license=plan["reader"]["license"],
                  extra=guide["extra"], power=info["fit"][0], steps=[])
-    save(dest / "cover.webp", webp(np.array(Image.open(folder / (HERE.name + ".png")).convert("RGB"))))
+    if not reuse_plates:
+        save(dest / "cover.webp", webp(np.array(Image.open(folder / (HERE.name + ".png")).convert("RGB"))))
     totals = Counter()
     for n, step in enumerate(guide["steps"], 1):
         src = folder / step["pictures"][0]
         plate = LESSONS / "cad-tracked" / src.name
-        if n <= 35:
+        if reuse_plates:
+            src = plate
+        elif n <= 35:
             home = plate.with_name(plate.name.replace("-core", ""))
             if not check:
                 if not plate.exists():
@@ -110,7 +113,8 @@ def export(folder, check):
             totals[key.split("-")[0]] += value
         for j, picture in enumerate(pictures(np.array(Image.open(src).convert("RGB")))):
             suffix = "" if not j else "-d" if j == 1 else f"-d{j}"
-            save(dest / f"{n}{suffix}.webp", webp(picture))
+            if not reuse_plates:
+                save(dest / f"{n}{suffix}.webp", webp(picture))
             if j:
                 row["detail"] = j
         model["steps"].append(row)
@@ -122,5 +126,6 @@ if __name__ == "__main__":
     parser = ArgumentParser()
     parser.add_argument("--output", type=Path, default=ROOT / "build/core")
     parser.add_argument("--check", action="store_true")
+    parser.add_argument("--reuse-plates", action="store_true", help="Text changes only, keep all existing pictures")
     args = parser.parse_args()
-    export(args.output, args.check)
+    export(args.output, args.check, args.reuse_plates)

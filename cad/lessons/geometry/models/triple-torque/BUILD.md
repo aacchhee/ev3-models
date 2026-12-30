@@ -318,25 +318,25 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **EN**
 
-1. Hold the hub still and work from the right.
+1. Hold the hub still. Work from the robot’s right.
 2. Put one blue pin round end first at the top and the other cross end first in the centre.
 3. Add the black pin below.
 
 **NB**
 
-1. Hold navet i ro og jobb fra høyre.
+1. Hold navet i ro. Jobb fra robotens høyre side.
 2. Sett den blå runde enden øverst og den blå akselenden i midten.
 3. Sett den svarte pinnen nederst.
 
 **RU**
 
-1. Придерживайте ступицу и работайте справа.
+1. Держите ступицу. Работайте с правой стороны робота.
 2. Вставьте один синий штифт круглым концом в верхнее отверстие, а второй крестовым концом в центр.
 3. Вставьте чёрный штифт в нижнее отверстие.
 
 **DE**
 
-1. Halte die Nabe fest und arbeite von rechts.
+1. Halte die Nabe fest. Arbeite von der rechten Roboterseite.
 2. Stecke das runde blaue Ende oben und das blaue Achsende in die Mitte.
 3. Setze den schwarzen Stift unten ein.
 
@@ -2098,22 +2098,22 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **EN**
 
-1. Slide the 5-stud axle through all three crosses from the right.
+1. Slide the 5-stud axle through all three crosses from the robot’s right.
 2. Leave one stud on each side.
 
 **NB**
 
-1. Skyv akslingen på 5 knotter gjennom alle tre krysshullene fra høyre.
+1. Skyv akslingen på 5 knotter gjennom alle tre krysshullene fra robotens høyre side.
 2. La én knott stikke ut på hver side.
 
 **RU**
 
-1. Справа вставьте ось длиной 5 модулей через все три крестовых отверстия.
+1. С правой стороны робота вставьте ось длиной 5 модулей во все три крестовых отверстия.
 2. С каждой стороны оставьте по одному модулю.
 
 **DE**
 
-1. Schiebe die 5er-Achse von rechts durch alle drei Kreuzlöcher.
+1. Schiebe die 5er-Achse von der rechten Roboterseite durch alle drei Kreuzlöcher.
 2. Lass auf jeder Seite eine Noppe überstehen.
 
 ### 77 / 94
