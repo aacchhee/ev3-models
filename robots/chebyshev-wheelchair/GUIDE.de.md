@@ -18,7 +18,7 @@ Nimm für die Messungen eine ebene, mindestens 400 mm breite Wand und einen Mete
 
 Die lange graue Strebe bleibt fest. Die kurze rote Kurbel dreht die Hand und beugt den Ellbogen. Das Rad dreht sich andersherum.
 
-Augen an 2, Kreisel an 3. Vom Sitz aus bewegt C den linken Arm, B den rechten. Nutze beide Lehren in 123–130 vor jeder Fahrt. Entferne sie vor dem Einschalten. Prüfe zuerst die Richtung mit angehobenen Rädern.
+Augen an 2, Kreisel an 3. Vom Sitz aus bewegt C den linken Arm, B den rechten. Nutze beide Lehren in 123–130 vor jeder Fahrt. Entferne sie vor dem Einschalten. Auf freiem Boden in drive.py links drücken. Die Reifen müssen sich oben zu den Augen bewegen. Die Mitte stoppt.
 
 Lade unter den Anschlüssen 1–4 direkt am Modell. Zum Wechseln des Akkus oder der sechs AA-Zellen hebe den EV3 wie in Schritt 132–133 ab.
 
@@ -1196,9 +1196,9 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · P. L. C
 
 ![131](guide/131.webp)
 
-1. Die Kugel muss frei rollen. Halte den Stuhl ruhig.
-2. Lade unten bei Modelldateien drive.py herunter. Wähle in Brick Studio Code öffnen.
-3. Auf dem Boden starten. Hände weg. Rechts startet, Mitte stoppt.
+1. Lade unten bei Modelldateien drive.py herunter. Wähle in Brick Studio Code öffnen.
+2. Auf freiem Boden links drücken. Beide Reifen müssen oben zu den Augen laufen. Die Mitte stoppt.
+3. Rückwärts oder fest? Stopp. Nur nach erfolgreicher Probe wie in den Projekten zurücksetzen.
 
 [Problem melden](https://github.com/aacchhee/ev3-models/issues/new?title=Chebyshev-Wheelchair)
 
@@ -1217,7 +1217,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · P. L. C
 
 1. Hebe den EV3 zwei Lochbreiten von den Pins und ziehe ihn nach hinten heraus.
 2. Wechsle die Batterien und schließe den Deckel.
-3. Wiederhole Schritt 116–122.
+3. Wie in 116 einbauen. Lass den Kreisel montiert. Wiederhole 119–122 und 128–131.
 
 ## Projekte
 
@@ -1225,7 +1225,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · P. L. C
 
 Lade drive.py unten unter Modelldateien herunter. Wähle in Brick Studio „Code öffnen“.
 
-Drücke rechts. Beide Hände drehen sich einmal zusammen, dann die rechte noch einmal.
+Auf freiem Boden in drive.py links drücken. Die Reifen müssen sich oben zu den Augen bewegen. Die Mitte stoppt. Nur wenn beide Reifen vorwärts laufen, ausschalten, B und C abziehen und 128–130 wiederholen. Beide anschließen. Auf dem Boden neu starten und rechts drücken.
 
 Miss etwa 176 mm geradeaus und 115° nach links. Vergleiche die Anzeige mit den Bodenmarken. Beide Hände enden zusammen.
 

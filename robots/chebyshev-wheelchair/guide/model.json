@@ -36,10 +36,10 @@
       "Die lange graue Strebe bleibt fest. Die kurze rote Kurbel dreht die Hand und beugt den Ellbogen. Das Rad dreht sich andersherum."
     ],
     [
-      "Eyes on 2, gyro on 3. From the seat C drives the left arm, B the right. Use both guides at 123–130 before each run. Remove them before powering up. Check direction with the wheels raised first.",
-      "Øyne på 2 og gyro på 3. Fra setet driver C venstre arm og B høyre. Bruk begge støttene i 123–130 før hver tur. Fjern dem før du slår på. Prøv retningen med løftede hjul først.",
-      "Глаза на 2, гиродатчик на 3. Со стороны седока C ведёт левую руку, B правую. Перед каждым пуском проверьте обе опоры по шагам 123–130. Уберите их до включения. Сначала проверьте направление на весу.",
-      "Augen an 2, Kreisel an 3. Vom Sitz aus bewegt C den linken Arm, B den rechten. Nutze beide Lehren in 123–130 vor jeder Fahrt. Entferne sie vor dem Einschalten. Prüfe zuerst die Richtung mit angehobenen Rädern."
+      "Eyes on 2, gyro on 3. From the seat C drives the left arm, B the right. Use both guides at 123–130 before each run. Remove them before powering up. On a clear floor tap Left in drive.py. The tyre tops must move towards the eyes. Centre stops.",
+      "Øyne på 2 og gyro på 3. Fra setet driver C venstre arm og B høyre. Bruk begge støttene i 123–130 før hver tur. Fjern dem før du slår på. Trykk venstre i drive.py på et ryddig gulv. Toppen av dekkene skal gå mot øynene. Midtknappen stopper.",
+      "Глаза на 2, гиродатчик на 3. Со стороны седока C ведёт левую руку, B правую. Перед каждым пуском проверьте обе опоры по шагам 123–130. Уберите их до включения. На свободном полу в drive.py нажмите влево. Верх шин должен идти к глазам. Стоп — центр.",
+      "Augen an 2, Kreisel an 3. Vom Sitz aus bewegt C den linken Arm, B den rechten. Nutze beide Lehren in 123–130 vor jeder Fahrt. Entferne sie vor dem Einschalten. Auf freiem Boden in drive.py links drücken. Die Reifen müssen sich oben zu den Augen bewegen. Die Mitte stoppt."
     ],
     [
       "Charge in place below ports 1–4. To change the pack or six AA cells lift off the EV3 as in steps 132–133.",
@@ -1258,10 +1258,10 @@
     },
     {
       "text": [
-        "Check the rear ball rolls freely. Keep the chair still.\nDownload drive.py under Model files below. Choose Open code in Brick Studio.\nRun on the floor. Hands clear. Right starts, centre stops.",
-        "Sjekk at kula ruller fritt. Hold stolen i ro.\nLast ned drive.py under Modellfiler nederst. Velg Åpne kode i Brick Studio.\nKjør på gulvet. Hold hendene unna. Høyre starter, midten stopper.",
-        "Проверьте, что шарик свободно катится. Не двигайте кресло.\nСкачайте drive.py внизу из раздела «Файлы модели». В Brick Studio выберите «Открыть код».\nЗапустите на полу. Уберите руки. Вправо — пуск, центр — стоп.",
-        "Die Kugel muss frei rollen. Halte den Stuhl ruhig.\nLade unten bei Modelldateien drive.py herunter. Wähle in Brick Studio Code öffnen.\nAuf dem Boden starten. Hände weg. Rechts startet, Mitte stoppt."
+        "Download drive.py under Model files below. Choose Open code in Brick Studio.\nOn a clear floor tap Left. Both tyre tops must move towards the eyes. Centre stops.\nBackwards or stuck? Stop. Only after a good test reset as in Projects.",
+        "Last ned drive.py under Modellfiler nederst. Velg Åpne kode i Brick Studio.\nTrykk venstre på fritt gulv. Toppen av begge dekk skal gå mot øynene. Midtknappen stopper.\nBakover eller fast? Stopp. Bare etter en god prøve gjør du klart som i Prosjekter.",
+        "Скачайте drive.py внизу из раздела «Файлы модели». В Brick Studio выберите «Открыть код».\nНа свободном полу нажмите влево. Верх обеих шин должен идти к глазам. Стоп — центр.\nНазад или застряли? Остановитесь. Лишь после удачной пробы повторите настройку как в проектах.",
+        "Lade unten bei Modelldateien drive.py herunter. Wähle in Brick Studio Code öffnen.\nAuf freiem Boden links drücken. Beide Reifen müssen oben zu den Augen laufen. Die Mitte stoppt.\nRückwärts oder fest? Stopp. Nur nach erfolgreicher Probe wie in den Projekten zurücksetzen."
       ],
       "parts": ""
     },
@@ -1277,10 +1277,10 @@
     },
     {
       "text": [
-        "Lift the EV3 two holes off the pins and pull it out backwards.\nChange the batteries and close the cover.\nRepeat steps 116–122.",
-        "Løft EV3 to hull opp fra pinnene og trekk den ut bakover.\nBytt batterier og lukk dekselet.\nGjenta trinn 116–122.",
-        "Поднимите EV3 на два шага со штифтов и вытяните назад.\nЗамените батареи и закройте крышку.\nПовторите шаги 116–122.",
-        "Hebe den EV3 zwei Lochbreiten von den Pins und ziehe ihn nach hinten heraus.\nWechsle die Batterien und schließe den Deckel.\nWiederhole Schritt 116–122."
+        "Lift the EV3 two holes off the pins and pull it out backwards.\nChange the batteries and close the cover.\nReinstall as in 116. Leave the gyro on. Repeat 119–122 and 128–131.",
+        "Løft EV3 to hull opp fra pinnene og trekk den ut bakover.\nBytt batterier og lukk dekselet.\nMonter som i 116. La gyroen sitte. Gjenta 119–122 og 128–131.",
+        "Поднимите EV3 на два шага со штифтов и вытяните назад.\nЗамените батареи и закройте крышку.\nУстановите блок как в 116. Гиродатчик не снимайте. Повторите 119–122 и 128–131.",
+        "Hebe den EV3 zwei Lochbreiten von den Pins und ziehe ihn nach hinten heraus.\nWechsle die Batterien und schließe den Deckel.\nWie in 116 einbauen. Lass den Kreisel montiert. Wiederhole 119–122 und 128–131."
       ],
       "parts": "",
       "optional": 1

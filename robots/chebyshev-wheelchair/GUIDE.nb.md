@@ -18,7 +18,7 @@ Bruk en flat vegg som er minst 400 mm bred og en meterstokk til avstandsforsøke
 
 Den lange grå skråbjelken står fast. Den korte røde sveiven dreier hånden og bøyer albuen mens hjulet går motsatt vei.
 
-Øyne på 2 og gyro på 3. Fra setet driver C venstre arm og B høyre. Bruk begge støttene i 123–130 før hver tur. Fjern dem før du slår på. Prøv retningen med løftede hjul først.
+Øyne på 2 og gyro på 3. Fra setet driver C venstre arm og B høyre. Bruk begge støttene i 123–130 før hver tur. Fjern dem før du slår på. Trykk venstre i drive.py på et ryddig gulv. Toppen av dekkene skal gå mot øynene. Midtknappen stopper.
 
 Lad under port 1–4 uten å ta av EV3. Løft av EV3 som i trinn 132–133 for å bytte pakken eller seks AA-batterier.
 
@@ -1196,9 +1196,9 @@ Omlegging av veiledningen og tegninger ved Andrey Chesnokov
 
 ![131](guide/131.webp)
 
-1. Sjekk at kula ruller fritt. Hold stolen i ro.
-2. Last ned drive.py under Modellfiler nederst. Velg Åpne kode i Brick Studio.
-3. Kjør på gulvet. Hold hendene unna. Høyre starter, midten stopper.
+1. Last ned drive.py under Modellfiler nederst. Velg Åpne kode i Brick Studio.
+2. Trykk venstre på fritt gulv. Toppen av begge dekk skal gå mot øynene. Midtknappen stopper.
+3. Bakover eller fast? Stopp. Bare etter en god prøve gjør du klart som i Prosjekter.
 
 [Meld fra om et problem](https://github.com/aacchhee/ev3-models/issues/new?title=Chebyshev-Wheelchair)
 
@@ -1217,7 +1217,7 @@ Omlegging av veiledningen og tegninger ved Andrey Chesnokov
 
 1. Løft EV3 to hull opp fra pinnene og trekk den ut bakover.
 2. Bytt batterier og lukk dekselet.
-3. Gjenta trinn 116–122.
+3. Monter som i 116. La gyroen sitte. Gjenta 119–122 og 128–131.
 
 ## Prosjekter
 
@@ -1225,7 +1225,7 @@ Omlegging av veiledningen og tegninger ved Andrey Chesnokov
 
 Last ned drive.py fra Modellfiler nederst på siden. Velg Åpne kode i Brick Studio.
 
-Trykk til høyre. Begge hender går én runde i takt. Så går høyre hånd én runde til.
+Trykk venstre i drive.py på et ryddig gulv. Toppen av dekkene skal gå mot øynene. Midtknappen stopper. Bare hvis begge dekkene går framover, slå av, trekk ut B og C og gjenta 128–130. Koble til begge. Start på gulvet igjen og trykk høyre.
 
 Mål omtrent 176 mm rett fram og 115° til venstre. Sammenlikn vinkelen på skjermen med gulvmerkene. Hendene avslutter sammen.
 

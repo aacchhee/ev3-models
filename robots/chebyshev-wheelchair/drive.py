@@ -17,15 +17,23 @@ def lesson(robot: ClassroomRobot):
     stopped = False
     echo_fault = False
     at_wall = False
+    trial = False
     if safe:
-        robot.write("Ready? RIGHT")
+        robot.write("Test LEFT")
+        robot.write("Run RIGHT", 1)
         # Require release, a fresh selection and release again.
         arming = 0
         while safe and arming < 3:
             if robot.button_is("center", "pressed"):
                 safe = False
                 stopped = True
-            if robot.button_is("right", "pressed"):
+            if robot.button_is("right", "pressed") and robot.button_is("left", "pressed"):
+                safe = False
+            elif robot.button_is("left", "pressed"):
+                if arming == 1:
+                    trial = True
+                    arming = 2
+            elif robot.button_is("right", "pressed"):
                 if arming == 1:
                     arming = 2
             else:
@@ -60,6 +68,9 @@ def lesson(robot: ClassroomRobot):
     # One straight revolution. Then hold the inside hand for one outside revolution.
     end_left = 360
     end_right = 720
+    if trial:
+        end_left = 55
+        end_right = 55
     turning = False
     seated = 0
     pivot_time = 0
@@ -78,7 +89,7 @@ def lesson(robot: ClassroomRobot):
         if robot.button_is("center", "pressed"):
             stopped = True
             safe = False
-        if now > 34:
+        if now > 34 or trial and now > 3:
             safe = False
         if left < -4 or right < -4 or left > end_left + 6 or right > end_right + 6:
             safe = False
@@ -223,7 +234,7 @@ def lesson(robot: ClassroomRobot):
             right = 0 - robot.degrees(RIGHT)
             if left < end_left - 2 or left > end_left + 6 or right < end_right - 2 or right > end_right + 6:
                 safe = False
-    if safe:
+    if safe and not trial:
         yaw = reference - robot.angle(GYRO)
         if yaw < 104 or yaw > 123:
             safe = False
@@ -239,6 +250,9 @@ def lesson(robot: ClassroomRobot):
         robot.write(gap, 2)
     elif not safe:
         robot.write("Drive fault")
+    elif trial:
+        robot.write("Forward?")
+        robot.write("Reset 128-130", 1)
     else:
         robot.write("L / R degrees")
         robot.write(left, 2)

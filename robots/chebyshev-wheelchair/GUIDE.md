@@ -18,7 +18,7 @@ For the distance tests use a flat wall at least 400 mm wide and a metre rule.
 
 The long grey diagonal stays fixed. The short red crank turns the hand and bends the elbow as the wheel turns the other way.
 
-Eyes on 2, gyro on 3. From the seat C drives the left arm, B the right. Use both guides at 123–130 before each run. Remove them before powering up. Check direction with the wheels raised first.
+Eyes on 2, gyro on 3. From the seat C drives the left arm, B the right. Use both guides at 123–130 before each run. Remove them before powering up. On a clear floor tap Left in drive.py. The tyre tops must move towards the eyes. Centre stops.
 
 Charge in place below ports 1–4. To change the pack or six AA cells lift off the EV3 as in steps 132–133.
 
@@ -1196,9 +1196,9 @@ Guide redesign and drawings by Andrey Chesnokov
 
 ![131](guide/131.webp)
 
-1. Check the rear ball rolls freely. Keep the chair still.
-2. Download drive.py under Model files below. Choose Open code in Brick Studio.
-3. Run on the floor. Hands clear. Right starts, centre stops.
+1. Download drive.py under Model files below. Choose Open code in Brick Studio.
+2. On a clear floor tap Left. Both tyre tops must move towards the eyes. Centre stops.
+3. Backwards or stuck? Stop. Only after a good test reset as in Projects.
 
 [Report a problem](https://github.com/aacchhee/ev3-models/issues/new?title=Chebyshev-Wheelchair)
 
@@ -1217,7 +1217,7 @@ Guide redesign and drawings by Andrey Chesnokov
 
 1. Lift the EV3 two holes off the pins and pull it out backwards.
 2. Change the batteries and close the cover.
-3. Repeat steps 116–122.
+3. Reinstall as in 116. Leave the gyro on. Repeat 119–122 and 128–131.
 
 ## Projects
 
@@ -1225,7 +1225,7 @@ Guide redesign and drawings by Andrey Chesnokov
 
 Download drive.py under Model files at the bottom of the page. In Brick Studio choose Open code.
 
-Press right. Both hands turn together once, then the right hand turns once more.
+On a clear floor tap Left in drive.py. The tyre tops must move towards the eyes. Centre stops. Only after both tyres advance, switch off, unplug B and C and repeat 128–130. Reconnect both. Restart on the floor and tap Right.
 
 Measure about 176 mm straight and 115° left. Compare the angle on screen with floor marks. Both hands finish together.
 

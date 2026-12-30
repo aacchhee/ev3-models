@@ -69,6 +69,16 @@ class ChairTests(TestCase):
             self.assertTrue(all(-40 <= e[3][0] < 0 for e in events if e[1] == "power"))
         return sim
 
+    def test_short_floor_trial(self):
+        trace = [[.12, 1], [.28, 0]]
+        sim = self.ride("drive", button0=trace)
+        for port in "CB":
+            self.assertAlmostEqual(-sim.position[port], 55, delta=2)
+            self.assertGreater(travel(-sim.position[port]), 41)
+        for inputs in (dict(jam=True, button0=trace), dict(button0=trace + [[1.6, 2]])):
+            fault = self.ride("drive", **inputs)
+            self.assertLess(max(map(abs, fault.position.values())), 40)
+
     def test_angles(self):
         for name, left, right in [("drive", 360, 720), ("wall", 1080, 1080), ("smooth", 720, 720)]:
             sim = self.ride(name, wall=True, start=800 if name=="wall" else 700)
