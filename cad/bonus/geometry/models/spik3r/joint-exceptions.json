@@ -3,8 +3,8 @@
     "model": "spik3r/model.ldr",
     "finding": "solid-plastic",
     "placements": [
-      202,
-      201
+      199,
+      198
     ],
     "reason": "LEGO PDF page 47, middle-leg substep 6, shows the blue 43093 through the transverse round eye of the first middle leg's 87082. The solid-axis approximation of the grey connector spans its hollow eye."
   },
@@ -12,8 +12,8 @@
     "model": "spik3r/model.ldr",
     "finding": "solid-plastic",
     "placements": [
-      219,
-      218
+      216,
+      215
     ],
     "reason": "LEGO PDF page 51, middle-leg substep 6, shows the blue 43093 through the transverse round eye of the second middle leg's 87082. The solid-axis approximation of the grey connector spans its hollow eye."
   },

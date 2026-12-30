@@ -130,10 +130,10 @@
   },
   {
    "text": [
-    "Insert the axle end at the bend.",
-    "Stikk akselenden inn i bøyen.",
-    "Вставьте конец с крестом в изгиб.",
-    "Stecke das Achsende in den Knick."
+    "Push the axle end into the cross hole at the tip of the short arm.",
+    "Trykk akselenden inn i krysshullet ytterst på den korte armen.",
+    "Вставьте конец с осью в крестовое отверстие на конце короткого плеча.",
+    "Drücke das Achsende in das Kreuzloch an der Spitze des kurzen Arms."
    ],
    "pages": [
     6,
@@ -237,10 +237,10 @@
   },
   {
    "text": [
-    "Insert the axle end at the bend.",
-    "Stikk akselenden inn i bøyen.",
-    "Вставьте конец с крестом в изгиб.",
-    "Stecke das Achsende in den Knick."
+    "Push the axle end into the cross hole at the tip of the short arm.",
+    "Trykk akselenden inn i krysshullet ytterst på den korte armen.",
+    "Вставьте конец с осью в крестовое отверстие на конце короткого плеча.",
+    "Drücke das Achsende in das Kreuzloch an der Spitze des kurzen Arms."
    ],
    "pages": [
     7,
@@ -527,182 +527,6 @@
   },
   {
    "text": [
-    "Start with a 5-hole beam.",
-    "Start med en bjelke med 5 hull.",
-    "Возьмите балку на 5 отверстий.",
-    "Beginne mit einem Balken mit 5 Löchern."
-   ],
-   "pages": [
-    12,
-    12
-   ],
-   "pictures": [
-    "steps/spik3r-028.png"
-   ],
-   "parts": {
-    "32316-0": 1
-   }
-  },
-  {
-   "text": [
-    "Leave one hole empty near the end.",
-    "La ett hull stå tomt nær enden.",
-    "Оставьте одно отверстие пустым у края.",
-    "Lass ein Loch nahe dem Ende frei."
-   ],
-   "pages": [
-    12,
-    12
-   ],
-   "pictures": [
-    "steps/spik3r-029.png"
-   ],
-   "parts": {
-    "2780-0": 4
-   }
-  },
-  {
-   "text": [
-    "Press the 7-hole beam onto the two spaced pins.",
-    "Trykk bjelken med 7 hull på de to tappene med mellomrom.",
-    "Наденьте балку на 7 отверстий на два штифта с промежутком.",
-    "Drücke den Balken mit 7 Löchern auf die beiden Stifte mit Abstand."
-   ],
-   "pages": [
-    12,
-    12
-   ],
-   "pictures": [
-    "steps/spik3r-030.png"
-   ],
-   "parts": {
-    "32524-0": 1
-   }
-  },
-  {
-   "text": [
-    "Fit the red fork to the other pins.",
-    "Sett den røde gaffelen på de andre tappene.",
-    "Наденьте красную вилку на другие штифты.",
-    "Setze die rote Gabel auf die anderen Stifte."
-   ],
-   "pages": [
-    12,
-    12
-   ],
-   "pictures": [
-    "steps/spik3r-031.png"
-   ],
-   "parts": {
-    "41678-4": 1
-   }
-  },
-  {
-   "text": [
-    "Fit the arm to the lower blue pin. Hold the red fork level with the red tooth.",
-    "Sett armen på den nederste blå tappen. Hold den røde gaffelen på høyde med den røde tannen.",
-    "Наденьте рычаг на нижний синий штифт. Держите красную вилку на уровне красного зуба.",
-    "Setze den Arm auf den unteren blauen Stift. Halte die rote Gabel auf Höhe des roten Zahns."
-   ],
-   "pages": [
-    12,
-    12
-   ],
-   "pictures": [
-    "steps/spik3r-032.png"
-   ],
-   "parts": {}
-  },
-  {
-   "text": [
-    "Start with a 5-hole beam.",
-    "Start med en bjelke med 5 hull.",
-    "Возьмите балку на 5 отверстий.",
-    "Beginne mit einem Balken mit 5 Löchern."
-   ],
-   "pages": [
-    13,
-    13
-   ],
-   "pictures": [
-    "steps/spik3r-033.png"
-   ],
-   "parts": {
-    "32316-0": 1
-   }
-  },
-  {
-   "text": [
-    "Leave one hole empty near the end.",
-    "La ett hull stå tomt nær enden.",
-    "Оставьте одно отверстие пустым у края.",
-    "Lass ein Loch nahe dem Ende frei."
-   ],
-   "pages": [
-    13,
-    13
-   ],
-   "pictures": [
-    "steps/spik3r-034.png"
-   ],
-   "parts": {
-    "2780-0": 4
-   }
-  },
-  {
-   "text": [
-    "Press the 7-hole beam onto the two spaced pins.",
-    "Trykk bjelken med 7 hull på de to tappene med mellomrom.",
-    "Наденьте балку на 7 отверстий на два штифта с промежутком.",
-    "Drücke den Balken mit 7 Löchern auf die beiden Stifte mit Abstand."
-   ],
-   "pages": [
-    13,
-    13
-   ],
-   "pictures": [
-    "steps/spik3r-035.png"
-   ],
-   "parts": {
-    "32524-0": 1
-   }
-  },
-  {
-   "text": [
-    "Fit the red fork to the other pins.",
-    "Sett den røde gaffelen på de andre tappene.",
-    "Наденьте красную вилку на другие штифты.",
-    "Setze die rote Gabel auf die anderen Stifte."
-   ],
-   "pages": [
-    13,
-    13
-   ],
-   "pictures": [
-    "steps/spik3r-036.png"
-   ],
-   "parts": {
-    "41678-4": 1
-   }
-  },
-  {
-   "text": [
-    "Fit the arm to the lower blue pin. Hold the red fork level with the red tooth.",
-    "Sett armen på den nederste blå tappen. Hold den røde gaffelen på høyde med den røde tannen.",
-    "Наденьте рычаг на нижний синий штифт. Держите красную вилку на уровне красного зуба.",
-    "Setze den Arm auf den unteren blauen Stift. Halte die rote Gabel auf Höhe des roten Zahns."
-   ],
-   "pages": [
-    13,
-    13
-   ],
-   "pictures": [
-    "steps/spik3r-037.png"
-   ],
-   "parts": {}
-  },
-  {
-   "text": [
     "Take a small L beam.",
     "Ta en liten L-bjelke.",
     "Возьмите маленькую Г-образную балку.",
@@ -713,7 +537,7 @@
     14
    ],
    "pictures": [
-    "steps/spik3r-038.png"
+    "steps/spik3r-028.png"
    ],
    "parts": {
     "32140-0": 1
@@ -731,7 +555,7 @@
     14
    ],
    "pictures": [
-    "steps/spik3r-039.png"
+    "steps/spik3r-029.png"
    ],
    "parts": {
     "43093-1": 1
@@ -749,7 +573,7 @@
     14
    ],
    "pictures": [
-    "steps/spik3r-040.png"
+    "steps/spik3r-030.png"
    ],
    "parts": {}
   },
@@ -765,7 +589,7 @@
     15
    ],
    "pictures": [
-    "steps/spik3r-041.png"
+    "steps/spik3r-031.png"
    ],
    "parts": {
     "32039-71": 1
@@ -783,8 +607,8 @@
     15
    ],
    "pictures": [
-    "steps/spik3r-042.png",
-    "steps/spik3r-042a.png"
+    "steps/spik3r-032.png",
+    "steps/spik3r-032a.png"
    ],
    "parts": {
     "32073-71": 1
@@ -802,8 +626,8 @@
     15
    ],
    "pictures": [
-    "steps/spik3r-043.png",
-    "steps/spik3r-043a.png"
+    "steps/spik3r-033.png",
+    "steps/spik3r-033a.png"
    ],
    "parts": {
     "4519-71": 1
@@ -821,7 +645,7 @@
     15
    ],
    "pictures": [
-    "steps/spik3r-044.png"
+    "steps/spik3r-034.png"
    ],
    "parts": {
     "74695-0": 1
@@ -839,7 +663,7 @@
     15
    ],
    "pictures": [
-    "steps/spik3r-045.png"
+    "steps/spik3r-035.png"
    ],
    "parts": {
     "74695-0": 1
@@ -857,7 +681,7 @@
     15
    ],
    "pictures": [
-    "steps/spik3r-046.png"
+    "steps/spik3r-036.png"
    ],
    "parts": {}
   },
@@ -873,7 +697,7 @@
     16
    ],
    "pictures": [
-    "steps/spik3r-047.png"
+    "steps/spik3r-037.png"
    ],
    "parts": {
     "32140-0": 1
@@ -891,7 +715,7 @@
     16
    ],
    "pictures": [
-    "steps/spik3r-048.png"
+    "steps/spik3r-038.png"
    ],
    "parts": {
     "43093-1": 1
@@ -909,27 +733,204 @@
     16
    ],
    "pictures": [
-    "steps/spik3r-049.png"
+    "steps/spik3r-039.png"
    ],
    "parts": {}
   },
   {
    "text": [
-    "Cover the hub pins with the short beam.",
-    "Sett den korte bjelken over tappene i navet.",
-    "Соедините штифты втулки короткой балкой.",
-    "Verbinde die Nabenstifte mit dem kurzen Balken."
+    "Slide the launcher over the grey axle. Hold it with one ear on each side until both forks are locked.",
+    "Skyv utskyteren inn på den grå akslingen. Hold den med én tapp på hver side til begge gaflene er låst.",
+    "Наденьте пусковой механизм на серую ось выступами в стороны. Придерживайте его до закрепления обеих вилок.",
+    "Schiebe den Werfer auf die graue Achse. Halte ihn mit den Laschen nach außen fest, bis beide Gabeln gesichert sind."
    ],
    "pages": [
-    17,
-    17
+    18,
+    18
+   ],
+   "pictures": [
+    "steps/spik3r-040.png",
+    "steps/spik3r-040a.png"
+   ],
+   "parts": {
+    "54271-0": 1
+   }
+  },
+  {
+   "text": [
+    "Start with a 5-hole beam.",
+    "Start med en bjelke med 5 hull.",
+    "Возьмите балку на 5 отверстий.",
+    "Beginne mit einem Balken mit 5 Löchern."
+   ],
+   "pages": [
+    12,
+    12
+   ],
+   "pictures": [
+    "steps/spik3r-041.png"
+   ],
+   "parts": {
+    "32316-0": 1
+   }
+  },
+  {
+   "text": [
+    "Leave one hole empty near the end.",
+    "La ett hull stå tomt nær enden.",
+    "Оставьте одно отверстие пустым у края.",
+    "Lass ein Loch nahe dem Ende frei."
+   ],
+   "pages": [
+    12,
+    12
+   ],
+   "pictures": [
+    "steps/spik3r-042.png"
+   ],
+   "parts": {
+    "2780-0": 4
+   }
+  },
+  {
+   "text": [
+    "Press the 7-hole beam onto the two spaced pins.",
+    "Trykk bjelken med 7 hull på de to tappene med mellomrom.",
+    "Наденьте балку на 7 отверстий на два штифта с промежутком.",
+    "Drücke den Balken mit 7 Löchern auf die beiden Stifte mit Abstand."
+   ],
+   "pages": [
+    12,
+    12
+   ],
+   "pictures": [
+    "steps/spik3r-043.png"
+   ],
+   "parts": {
+    "32524-0": 1
+   }
+  },
+  {
+   "text": [
+    "Fit the red fork to the other pins.",
+    "Sett den røde gaffelen på de andre tappene.",
+    "Наденьте красную вилку на другие штифты.",
+    "Setze die rote Gabel auf die anderen Stifte."
+   ],
+   "pages": [
+    12,
+    12
+   ],
+   "pictures": [
+    "steps/spik3r-044.png"
+   ],
+   "parts": {
+    "41678-4": 1
+   }
+  },
+  {
+   "text": [
+    "From the side, slide the red fork over the ear of the launcher. Fit the arm on the lower blue pin.",
+    "Skyv den røde gaffelen inn fra siden over tappen på utskyteren. Sett armen på den nederste blå pinnen.",
+    "Заведите красную вилку сбоку на выступ пускового механизма. Наденьте рычаг на нижний синий штифт.",
+    "Schiebe die rote Gabel von der Seite über die Lasche des Werfers. Stecke den Arm auf den unteren blauen Stift."
+   ],
+   "pages": [
+    12,
+    12
+   ],
+   "pictures": [
+    "steps/spik3r-045.png"
+   ],
+   "parts": {}
+  },
+  {
+   "text": [
+    "Start with a 5-hole beam.",
+    "Start med en bjelke med 5 hull.",
+    "Возьмите балку на 5 отверстий.",
+    "Beginne mit einem Balken mit 5 Löchern."
+   ],
+   "pages": [
+    13,
+    13
+   ],
+   "pictures": [
+    "steps/spik3r-046.png"
+   ],
+   "parts": {
+    "32316-0": 1
+   }
+  },
+  {
+   "text": [
+    "Leave one hole empty near the end.",
+    "La ett hull stå tomt nær enden.",
+    "Оставьте одно отверстие пустым у края.",
+    "Lass ein Loch nahe dem Ende frei."
+   ],
+   "pages": [
+    13,
+    13
+   ],
+   "pictures": [
+    "steps/spik3r-047.png"
+   ],
+   "parts": {
+    "2780-0": 4
+   }
+  },
+  {
+   "text": [
+    "Press the 7-hole beam onto the two spaced pins.",
+    "Trykk bjelken med 7 hull på de to tappene med mellomrom.",
+    "Наденьте балку на 7 отверстий на два штифта с промежутком.",
+    "Drücke den Balken mit 7 Löchern auf die beiden Stifte mit Abstand."
+   ],
+   "pages": [
+    13,
+    13
+   ],
+   "pictures": [
+    "steps/spik3r-048.png"
+   ],
+   "parts": {
+    "32524-0": 1
+   }
+  },
+  {
+   "text": [
+    "Fit the red fork to the other pins.",
+    "Sett den røde gaffelen på de andre tappene.",
+    "Наденьте красную вилку на другие штифты.",
+    "Setze die rote Gabel auf die anderen Stifte."
+   ],
+   "pages": [
+    13,
+    13
+   ],
+   "pictures": [
+    "steps/spik3r-049.png"
+   ],
+   "parts": {
+    "41678-4": 1
+   }
+  },
+  {
+   "text": [
+    "From the side, slide the red fork over the ear of the launcher. Fit the arm on the lower blue pin.",
+    "Skyv den røde gaffelen inn fra siden over tappen på utskyteren. Sett armen på den nederste blå pinnen.",
+    "Заведите красную вилку сбоку на выступ пускового механизма. Наденьте рычаг на нижний синий штифт.",
+    "Schiebe die rote Gabel von der Seite über die Lasche des Werfers. Stecke den Arm auf den unteren blauen Stift."
+   ],
+   "pages": [
+    13,
+    13
    ],
    "pictures": [
     "steps/spik3r-050.png"
    ],
-   "parts": {
-    "32523-0": 1
-   }
+   "parts": {}
   },
   {
    "text": [
@@ -951,21 +952,20 @@
   },
   {
    "text": [
-    "Slide the launcher over the grey axle. Guide both ears into the red forks.",
-    "Skyv utskyteren over den grå akselen. Før begge ørene inn i de røde gaflene.",
-    "Наденьте пусковой механизм на серую ось. Заведите оба ушка в красные вилки.",
-    "Schiebe den Werfer auf die graue Achse. Führe beide Laschen in die roten Gabeln."
+    "Cover the hub pins with the short beam.",
+    "Sett den korte bjelken over tappene i navet.",
+    "Соедините штифты втулки короткой балкой.",
+    "Verbinde die Nabenstifte mit dem kurzen Balken."
    ],
    "pages": [
-    18,
-    18
+    17,
+    17
    ],
    "pictures": [
-    "steps/spik3r-052.png",
-    "steps/spik3r-052a.png"
+    "steps/spik3r-052.png"
    ],
    "parts": {
-    "54271-0": 1
+    "32523-0": 1
    }
   },
   {
@@ -1026,10 +1026,10 @@
   },
   {
    "text": [
-    "Press the narrow end onto the pin.",
-    "Trykk den smale enden på tappen.",
-    "Наденьте узкий конец на штифт.",
-    "Drücke das schmale Ende auf den Stift."
+    "Press the hole at the wide end of the panel onto the pin.",
+    "Trykk hullet i den brede enden av panelet på pinnen.",
+    "Наденьте панель на штифт отверстием на широком конце.",
+    "Drücke das Loch am breiten Ende der Verkleidung auf den Stift."
    ],
    "pages": [
     20,
@@ -1044,10 +1044,10 @@
   },
   {
    "text": [
-    "Press the narrow end onto the pin.",
-    "Trykk den smale enden på tappen.",
-    "Наденьте узкий конец на штифт.",
-    "Drücke das schmale Ende auf den Stift."
+    "Press the hole at the wide end of the panel onto the pin.",
+    "Trykk hullet i den brede enden av panelet på pinnen.",
+    "Наденьте панель на штифт отверстием на широком конце.",
+    "Drücke das Loch am breiten Ende der Verkleidung auf den Stift."
    ],
    "pages": [
     20,
@@ -1098,10 +1098,10 @@
   },
   {
    "text": [
-    "Centre the axle in the round hole.",
-    "Sentrer akselen i det runde hullet.",
-    "Выровняйте ось по центру круглого отверстия.",
-    "Richte die Achse mittig im runden Loch aus."
+    "Centre the 3L axle in the cross hole. Leave one hole sticking out on each side.",
+    "Sentrer 3L-akslingen i krysshullet. La ett hull stikke ut på hver side.",
+    "Вставьте ось 3L в крестовое отверстие. Оставьте с каждой стороны по одному делению.",
+    "Schiebe die 3L-Achse mittig ins Kreuzloch. Lass auf jeder Seite eine Lochbreite herausragen."
    ],
    "pages": [
     21,
@@ -1314,10 +1314,10 @@
   },
   {
    "text": [
-    "Push the round end of the blue pin into the motor.",
-    "Trykk den runde enden av den blå tappen inn i motoren.",
-    "Вставьте круглый конец синего штифта в мотор.",
-    "Drücke das runde Ende des blauen Stifts in den Motor."
+    "Push the axle end of the blue pin into the motor. Leave the round end outside.",
+    "Trykk akselenden av den blå pinnen inn i motoren. La den runde enden stikke ut.",
+    "Вставьте синий штифт концом с осью в мотор. Круглый конец оставьте снаружи.",
+    "Drücke das Achsende des blauen Stifts in den Motor. Das runde Ende bleibt außen."
    ],
    "pages": [
     29,
@@ -1332,10 +1332,10 @@
   },
   {
    "text": [
-    "Slide the long beam over both ends. Keep three holes free past the hub.",
-    "Skyv den lange bjelken over begge endene. La tre hull være ledige forbi navet.",
-    "Наденьте длинную балку на оба конца. Оставьте три отверстия за втулкой.",
-    "Schiebe den langen Balken über beide Enden. Lass hinter der Nabe drei Löcher frei."
+    "Count from the motor socket end of the beam. Fit hole 2 over the blue pin and hole 10 over the axle.",
+    "Tell fra enden av bjelken ved motorkontakten. Sett hull 2 på den blå pinnen og hull 10 på akslingen.",
+    "Считайте от конца балки со стороны разъёма мотора. Наденьте второе отверстие на синий штифт, а десятое на ось.",
+    "Zähle vom Balkenende an der Motorbuchse. Stecke Loch 2 auf den blauen Stift und Loch 10 auf die Achse."
    ],
    "pages": [
     30,
@@ -1915,10 +1915,10 @@
   },
   {
    "text": [
-    "Push the round end of the blue pin into the motor.",
-    "Trykk den runde enden av den blå tappen inn i motoren.",
-    "Вставьте круглый конец синего штифта в мотор.",
-    "Drücke das runde Ende des blauen Stifts in den Motor."
+    "Push the axle end of the blue pin into the motor. Leave the round end outside.",
+    "Trykk akselenden av den blå pinnen inn i motoren. La den runde enden stikke ut.",
+    "Вставьте синий штифт концом с осью в мотор. Круглый конец оставьте снаружи.",
+    "Drücke das Achsende des blauen Stifts in den Motor. Das runde Ende bleibt außen."
    ],
    "pages": [
     35,
@@ -1933,10 +1933,10 @@
   },
   {
    "text": [
-    "Slide the long beam over both ends. Keep three holes free past the hub.",
-    "Skyv den lange bjelken over begge endene. La tre hull være ledige forbi navet.",
-    "Наденьте длинную балку на оба конца. Оставьте три отверстия за втулкой.",
-    "Schiebe den langen Balken über beide Enden. Lass hinter der Nabe drei Löcher frei."
+    "Count from the motor socket end of the beam. Fit hole 2 over the blue pin and hole 10 over the axle.",
+    "Tell fra enden av bjelken ved motorkontakten. Sett hull 2 på den blå pinnen og hull 10 på akslingen.",
+    "Считайте от конца балки со стороны разъёма мотора. Наденьте второе отверстие на синий штифт, а десятое на ось.",
+    "Zähle vom Balkenende an der Motorbuchse. Stecke Loch 2 auf den blauen Stift und Loch 10 auf die Achse."
    ],
    "pages": [
     36,
@@ -2369,10 +2369,10 @@
   },
   {
    "text": [
-    "Fit the L beam over the drive axle and the black pins.",
-    "Sett L-bjelken over drivakselen og de svarte tappene.",
-    "Наденьте Г-образную балку на ведущую ось и чёрные штифты.",
-    "Setze den L-Balken auf die Antriebsachse und die schwarzen Stifte."
+    "Push the L beam onto the two black pins only. Point the short arm up and leave the axle below free.",
+    "Trykk L-bjelken på de to svarte pinnene. Vend den korte armen opp og la akslingen nedenfor være fri.",
+    "Наденьте уголок только на два чёрных штифта коротким плечом вверх. Оставьте ось под ним свободной.",
+    "Drücke den Winkel nur auf die beiden schwarzen Stifte. Der kurze Arm zeigt nach oben. Lass die Achse darunter frei."
    ],
    "pages": [
     41,
@@ -2387,10 +2387,10 @@
   },
   {
    "text": [
-    "Fit the L beam over the drive axle and the black pins.",
-    "Sett L-bjelken over drivakselen og de svarte tappene.",
-    "Наденьте Г-образную балку на ведущую ось и чёрные штифты.",
-    "Setze den L-Balken auf die Antriebsachse und die schwarzen Stifte."
+    "Push the L beam onto the two black pins only. Point the short arm up and leave the axle below free.",
+    "Trykk L-bjelken på de to svarte pinnene. Vend den korte armen opp og la akslingen nedenfor være fri.",
+    "Наденьте уголок только на два чёрных штифта коротким плечом вверх. Оставьте ось под ним свободной.",
+    "Drücke den Winkel nur auf die beiden schwarzen Stifte. Der kurze Arm zeigt nach oben. Lass die Achse darunter frei."
    ],
    "pages": [
     41,
@@ -3313,44 +3313,6 @@
   },
   {
    "text": [
-    "Centre the 7-hole axle through the two L beams.",
-    "Sentrer akselen på 7 hull gjennom begge L-bjelkene.",
-    "Проденьте ось длиной 7 отверстий через обе балки поровну.",
-    "Schiebe die 7 Löcher lange Achse mittig durch beide L-Balken."
-   ],
-   "pages": [
-    46,
-    46
-   ],
-   "pictures": [
-    "steps/spik3r-183.png",
-    "steps/spik3r-183a.png"
-   ],
-   "parts": {
-    "44294-71": 1
-   }
-  },
-  {
-   "text": [
-    "Fit a red bush against each beam. Leave one hole of axle showing at both ends.",
-    "Sett en rød bøssing inntil hver bjelke. La ett hull av akselen stikke ut i hver ende.",
-    "Прижмите по красной втулке к каждой балке. С каждой стороны оставьте длину одного отверстия.",
-    "Schiebe eine rote Buchse an jeden Balken. Lass die Achse beidseits ein Loch weit herausragen."
-   ],
-   "pages": [
-    46,
-    46
-   ],
-   "pictures": [
-    "steps/spik3r-184.png",
-    "steps/spik3r-184a.png"
-   ],
-   "parts": {
-    "3713-4": 2
-   }
-  },
-  {
-   "text": [
     "Point the long beam away from the axle. Fit its end on the grey axle and blue pin.",
     "Vend den lange bjelken bort fra akselen. Fest enden på den grå akselen og den blå tappen.",
     "Направьте длинную балку от оси. Наденьте конец на серую ось и синий штифт.",
@@ -3361,7 +3323,7 @@
     46
    ],
    "pictures": [
-    "steps/spik3r-185.png"
+    "steps/spik3r-183.png"
    ],
    "parts": {
     "32009-0": 1
@@ -3379,8 +3341,8 @@
     46
    ],
    "pictures": [
-    "steps/spik3r-186.png",
-    "steps/spik3r-186a.png"
+    "steps/spik3r-184.png",
+    "steps/spik3r-184a.png"
    ],
    "parts": {
     "4519-71": 1
@@ -3398,7 +3360,7 @@
     47
    ],
    "pictures": [
-    "steps/spik3r-187.png"
+    "steps/spik3r-185.png"
    ],
    "parts": {
     "32034-4": 1
@@ -3416,7 +3378,7 @@
     47
    ],
    "pictures": [
-    "steps/spik3r-188.png"
+    "steps/spik3r-186.png"
    ],
    "parts": {
     "43093-1": 1
@@ -3434,8 +3396,8 @@
     47
    ],
    "pictures": [
-    "steps/spik3r-189.png",
-    "steps/spik3r-189a.png"
+    "steps/spik3r-187.png",
+    "steps/spik3r-187a.png"
    ],
    "parts": {
     "87082-71": 1
@@ -3453,7 +3415,7 @@
     47
    ],
    "pictures": [
-    "steps/spik3r-190.png"
+    "steps/spik3r-188.png"
    ],
    "parts": {
     "98568p02-4": 1
@@ -3471,7 +3433,7 @@
     47
    ],
    "pictures": [
-    "steps/spik3r-191.png"
+    "steps/spik3r-189.png"
    ],
    "parts": {}
   },
@@ -3487,7 +3449,7 @@
     48
    ],
    "pictures": [
-    "steps/spik3r-192.png"
+    "steps/spik3r-190.png"
    ],
    "parts": {
     "32009-0": 1
@@ -3495,20 +3457,58 @@
   },
   {
    "text": [
-    "Guide the rear end of the long axle into the short black link. Support the leg until the crossbar is on.",
-    "Før bakenden av den lange akselen inn i den korte svarte armen. Støtt beinet til tverrbjelken er på.",
-    "Вставьте задний конец длинной оси в короткий чёрный рычаг. Поддерживайте ногу до установки поперечины.",
-    "Führe das hintere Ende der langen Achse in den kurzen schwarzen Hebel. Halte das Bein bis zum Einbau des Querbalkens fest."
+    "Lower the leg from above. Align its pivot holes with the short black link at the rear. Support the leg until the crossbar is on.",
+    "Senk beinet ovenfra. Rett inn leddhullene mot den korte svarte koblingen bak. Støtt beinet til tverrbjelken er på plass.",
+    "Опустите ногу сверху. Совместите отверстия шарнира с отверстием короткой чёрной тяги сзади. Придерживайте ногу до установки поперечины.",
+    "Senke das Bein von oben ab. Richte die Gelenklöcher am kurzen schwarzen Verbinder hinten aus. Stütze das Bein bis zum Einbau des Querbalkens."
    ],
    "pages": [
     48,
     48
    ],
    "pictures": [
+    "steps/spik3r-191.png",
+    "steps/spik3r-191a.png"
+   ],
+   "parts": {}
+  },
+  {
+   "text": [
+    "Hold one red bush against each side of the pivot. The rear bush goes between the leg and the black link.",
+    "Hold en rød hylse på hver side av leddet. Den bakre hylsen skal mellom beinet og den svarte koblingen.",
+    "Приложите по красной втулке с каждой стороны шарнира. Задняя втулка должна оказаться между ногой и чёрной тягой.",
+    "Halte je eine rote Buchse an beide Seiten des Gelenks. Die hintere Buchse gehört zwischen Bein und schwarzen Verbinder."
+   ],
+   "pages": [
+    46,
+    46
+   ],
+   "pictures": [
+    "steps/spik3r-192.png",
+    "steps/spik3r-192a.png"
+   ],
+   "parts": {
+    "3713-4": 2
+   }
+  },
+  {
+   "text": [
+    "Feed the 7L axle from the rear through the black link, a bush, both leg beams and the other bush. Leave one hole sticking out at the front.",
+    "Før 7L-akslingen inn bakfra gjennom den svarte koblingen, en hylse, begge beinbjelkene og den andre hylsen. La ett hull stikke ut foran.",
+    "Проденьте ось 7L сзади через чёрную тягу, втулку, обе балки ноги и вторую втулку. Оставьте спереди одно деление оси.",
+    "Schiebe die 7L-Achse von hinten durch den schwarzen Verbinder, eine Buchse, beide Beinbalken und die andere Buchse. Lass vorne eine Lochbreite herausragen."
+   ],
+   "pages": [
+    46,
+    46
+   ],
+   "pictures": [
     "steps/spik3r-193.png",
     "steps/spik3r-193a.png"
    ],
-   "parts": {}
+   "parts": {
+    "44294-71": 1
+   }
   },
   {
    "text": [
@@ -3604,44 +3604,6 @@
   },
   {
    "text": [
-    "Centre the 7-hole axle through the two L beams.",
-    "Sentrer akselen på 7 hull gjennom begge L-bjelkene.",
-    "Проденьте ось длиной 7 отверстий через обе балки поровну.",
-    "Schiebe die 7 Löcher lange Achse mittig durch beide L-Balken."
-   ],
-   "pages": [
-    50,
-    50
-   ],
-   "pictures": [
-    "steps/spik3r-199.png",
-    "steps/spik3r-199a.png"
-   ],
-   "parts": {
-    "44294-71": 1
-   }
-  },
-  {
-   "text": [
-    "Fit a red bush against each beam. Leave one hole of axle showing at both ends.",
-    "Sett en rød bøssing inntil hver bjelke. La ett hull av akselen stikke ut i hver ende.",
-    "Прижмите по красной втулке к каждой балке. С каждой стороны оставьте длину одного отверстия.",
-    "Schiebe eine rote Buchse an jeden Balken. Lass die Achse beidseits ein Loch weit herausragen."
-   ],
-   "pages": [
-    50,
-    50
-   ],
-   "pictures": [
-    "steps/spik3r-200.png",
-    "steps/spik3r-200a.png"
-   ],
-   "parts": {
-    "3713-4": 2
-   }
-  },
-  {
-   "text": [
     "Point the long beam away from the axle. Fit its end on the grey axle and blue pin.",
     "Vend den lange bjelken bort fra akselen. Fest enden på den grå akselen og den blå tappen.",
     "Направьте длинную балку от оси. Наденьте конец на серую ось и синий штифт.",
@@ -3652,7 +3614,7 @@
     50
    ],
    "pictures": [
-    "steps/spik3r-201.png"
+    "steps/spik3r-199.png"
    ],
    "parts": {
     "32009-0": 1
@@ -3670,8 +3632,8 @@
     50
    ],
    "pictures": [
-    "steps/spik3r-202.png",
-    "steps/spik3r-202a.png"
+    "steps/spik3r-200.png",
+    "steps/spik3r-200a.png"
    ],
    "parts": {
     "4519-71": 1
@@ -3689,7 +3651,7 @@
     51
    ],
    "pictures": [
-    "steps/spik3r-203.png"
+    "steps/spik3r-201.png"
    ],
    "parts": {
     "32034-4": 1
@@ -3707,7 +3669,7 @@
     51
    ],
    "pictures": [
-    "steps/spik3r-204.png"
+    "steps/spik3r-202.png"
    ],
    "parts": {
     "43093-1": 1
@@ -3725,8 +3687,8 @@
     51
    ],
    "pictures": [
-    "steps/spik3r-205.png",
-    "steps/spik3r-205a.png"
+    "steps/spik3r-203.png",
+    "steps/spik3r-203a.png"
    ],
    "parts": {
     "87082-71": 1
@@ -3744,7 +3706,7 @@
     51
    ],
    "pictures": [
-    "steps/spik3r-206.png"
+    "steps/spik3r-204.png"
    ],
    "parts": {
     "98568p02-4": 1
@@ -3762,7 +3724,7 @@
     51
    ],
    "pictures": [
-    "steps/spik3r-207.png"
+    "steps/spik3r-205.png"
    ],
    "parts": {}
   },
@@ -3778,7 +3740,7 @@
     51
    ],
    "pictures": [
-    "steps/spik3r-208.png"
+    "steps/spik3r-206.png"
    ],
    "parts": {
     "32009-0": 1
@@ -3786,21 +3748,58 @@
   },
   {
    "text": [
-    "Guide the rear end of the long axle into the short black link. Support the leg until the crossbar is on.",
-    "Før bakenden av den lange akselen inn i den korte svarte armen. Støtt beinet til tverrbjelken er på.",
-    "Вставьте задний конец длинной оси в короткий чёрный рычаг. Поддерживайте ногу до установки поперечины.",
-    "Führe das hintere Ende der langen Achse in den kurzen schwarzen Hebel. Halte das Bein bis zum Einbau des Querbalkens fest."
+    "Lower the leg from above. Align its pivot holes with the short black link at the rear. Support the leg until the crossbar is on.",
+    "Senk beinet ovenfra. Rett inn leddhullene mot den korte svarte koblingen bak. Støtt beinet til tverrbjelken er på plass.",
+    "Опустите ногу сверху. Совместите отверстия шарнира с отверстием короткой чёрной тяги сзади. Придерживайте ногу до установки поперечины.",
+    "Senke das Bein von oben ab. Richte die Gelenklöcher am kurzen schwarzen Verbinder hinten aus. Stütze das Bein bis zum Einbau des Querbalkens."
    ],
    "pages": [
     52,
     52
    ],
    "pictures": [
-    "steps/spik3r-209.png",
-    "steps/spik3r-209a.png",
-    "steps/spik3r-209b.png"
+    "steps/spik3r-207.png",
+    "steps/spik3r-207a.png"
    ],
    "parts": {}
+  },
+  {
+   "text": [
+    "Hold one red bush against each side of the pivot. The rear bush goes between the leg and the black link.",
+    "Hold en rød hylse på hver side av leddet. Den bakre hylsen skal mellom beinet og den svarte koblingen.",
+    "Приложите по красной втулке с каждой стороны шарнира. Задняя втулка должна оказаться между ногой и чёрной тягой.",
+    "Halte je eine rote Buchse an beide Seiten des Gelenks. Die hintere Buchse gehört zwischen Bein und schwarzen Verbinder."
+   ],
+   "pages": [
+    50,
+    50
+   ],
+   "pictures": [
+    "steps/spik3r-208.png",
+    "steps/spik3r-208a.png"
+   ],
+   "parts": {
+    "3713-4": 2
+   }
+  },
+  {
+   "text": [
+    "Feed the 7L axle from the rear through the black link, a bush, both leg beams and the other bush. Leave one hole sticking out at the front.",
+    "Før 7L-akslingen inn bakfra gjennom den svarte koblingen, en hylse, begge beinbjelkene og den andre hylsen. La ett hull stikke ut foran.",
+    "Проденьте ось 7L сзади через чёрную тягу, втулку, обе балки ноги и вторую втулку. Оставьте спереди одно деление оси.",
+    "Schiebe die 7L-Achse von hinten durch den schwarzen Verbinder, eine Buchse, beide Beinbalken und die andere Buchse. Lass vorne eine Lochbreite herausragen."
+   ],
+   "pages": [
+    50,
+    50
+   ],
+   "pictures": [
+    "steps/spik3r-209.png",
+    "steps/spik3r-209a.png"
+   ],
+   "parts": {
+    "44294-71": 1
+   }
   },
   {
    "text": [
@@ -3983,10 +3982,10 @@
   },
   {
    "text": [
-    "Fit two pins near the bend.",
-    "Sett inn to tapper ved bøyen.",
-    "Вставьте два штифта у изгиба.",
-    "Setze zwei Stifte am Knick ein."
+    "Push two black pins into the last two holes of the long arm, farthest from the bend.",
+    "Trykk to svarte pinner inn i de to ytterste hullene på den lange armen, lengst fra vinkelen.",
+    "Вставьте два чёрных штифта в два крайних отверстия длинного плеча, дальше всего от угла.",
+    "Drücke zwei schwarze Stifte in die beiden äußersten Löcher des langen Arms, am weitesten vom Knick entfernt."
    ],
    "pages": [
     55,
@@ -4054,10 +4053,10 @@
   },
   {
    "text": [
-    "Fit two pins near the bend.",
-    "Sett inn to tapper ved bøyen.",
-    "Вставьте два штифта у изгиба.",
-    "Setze zwei Stifte am Knick ein."
+    "Push two black pins into the last two holes of the long arm, farthest from the bend.",
+    "Trykk to svarte pinner inn i de to ytterste hullene på den lange armen, lengst fra vinkelen.",
+    "Вставьте два чёрных штифта в два крайних отверстия длинного плеча, дальше всего от угла.",
+    "Drücke zwei schwarze Stifte in die beiden äußersten Löcher des langen Arms, am weitesten vom Knick entfernt."
    ],
    "pages": [
     55,
@@ -4125,10 +4124,10 @@
   },
   {
    "text": [
-    "Insert the short end of the blue pin at the bend. Push the axle through until two holes of length stick out beside the pin.",
-    "Sett den korte enden av den blå tappen i bøyen. Skyv akselen gjennom til to hull stikker ut ved tappen.",
-    "Вставьте короткий конец синего штифта в изгиб. Проденьте ось так, чтобы со стороны штифта выступала длина двух отверстий.",
-    "Stecke das kurze Ende des blauen Stifts in den Knick. Schiebe die Achse so weit durch, dass neben dem Stift zwei Löcher herausragen."
+    "Count from the long end. Push the short end of the blue pin into hole 4. Leave two holes of axle sticking out on the pin side.",
+    "Tell fra den lange enden. Skyv den korte enden av den blå pinnen inn i hull 4. La to hull av akslingen stikke ut på samme side som pinnen.",
+    "Считайте от конца длинного плеча. Вставьте короткий конец синего штифта в четвёртое отверстие. Оставьте со стороны штифта два деления оси.",
+    "Zähle vom langen Ende aus. Drücke das kurze Ende des blauen Stifts in Loch 4. Lass die Achse auf der Stiftseite zwei Lochbreiten herausragen."
    ],
    "pages": [
     56,
@@ -4305,10 +4304,10 @@
   },
   {
    "text": [
-    "Insert the short end of the blue pin at the bend. Push the axle through until two holes of length stick out beside the pin.",
-    "Sett den korte enden av den blå tappen i bøyen. Skyv akselen gjennom til to hull stikker ut ved tappen.",
-    "Вставьте короткий конец синего штифта в изгиб. Проденьте ось так, чтобы со стороны штифта выступала длина двух отверстий.",
-    "Stecke das kurze Ende des blauen Stifts in den Knick. Schiebe die Achse so weit durch, dass neben dem Stift zwei Löcher herausragen."
+    "Count from the long end. Push the short end of the blue pin into hole 4. Leave two holes of axle sticking out on the pin side.",
+    "Tell fra den lange enden. Skyv den korte enden av den blå pinnen inn i hull 4. La to hull av akslingen stikke ut på samme side som pinnen.",
+    "Считайте от конца длинного плеча. Вставьте короткий конец синего штифта в четвёртое отверстие. Оставьте со стороны штифта два деления оси.",
+    "Zähle vom langen Ende aus. Drücke das kurze Ende des blauen Stifts in Loch 4. Lass die Achse auf der Stiftseite zwei Lochbreiten herausragen."
    ],
    "pages": [
     56,
@@ -4485,10 +4484,10 @@
   },
   {
    "text": [
-    "Insert the short end of the blue pin at the bend. Push the axle through until two holes of length stick out beside the pin.",
-    "Sett den korte enden av den blå tappen i bøyen. Skyv akselen gjennom til to hull stikker ut ved tappen.",
-    "Вставьте короткий конец синего штифта в изгиб. Проденьте ось так, чтобы со стороны штифта выступала длина двух отверстий.",
-    "Stecke das kurze Ende des blauen Stifts in den Knick. Schiebe die Achse so weit durch, dass neben dem Stift zwei Löcher herausragen."
+    "Count from the long end. Push the short end of the blue pin into hole 4. Leave two holes of axle sticking out on the pin side.",
+    "Tell fra den lange enden. Skyv den korte enden av den blå pinnen inn i hull 4. La to hull av akslingen stikke ut på samme side som pinnen.",
+    "Считайте от конца длинного плеча. Вставьте короткий конец синего штифта в четвёртое отверстие. Оставьте со стороны штифта два деления оси.",
+    "Zähle vom langen Ende aus. Drücke das kurze Ende des blauen Stifts in Loch 4. Lass die Achse auf der Stiftseite zwei Lochbreiten herausragen."
    ],
    "pages": [
     56,
@@ -4665,10 +4664,10 @@
   },
   {
    "text": [
-    "Insert the short end of the blue pin at the bend. Push the axle through until two holes of length stick out beside the pin.",
-    "Sett den korte enden av den blå tappen i bøyen. Skyv akselen gjennom til to hull stikker ut ved tappen.",
-    "Вставьте короткий конец синего штифта в изгиб. Проденьте ось так, чтобы со стороны штифта выступала длина двух отверстий.",
-    "Stecke das kurze Ende des blauen Stifts in den Knick. Schiebe die Achse so weit durch, dass neben dem Stift zwei Löcher herausragen."
+    "Count from the long end. Push the short end of the blue pin into hole 4. Leave two holes of axle sticking out on the pin side.",
+    "Tell fra den lange enden. Skyv den korte enden av den blå pinnen inn i hull 4. La to hull av akslingen stikke ut på samme side som pinnen.",
+    "Считайте от конца длинного плеча. Вставьте короткий конец синего штифта в четвёртое отверстие. Оставьте со стороны штифта два деления оси.",
+    "Zähle vom langen Ende aus. Drücke das kurze Ende des blauen Stifts in Loch 4. Lass die Achse auf der Stiftseite zwei Lochbreiten herausragen."
    ],
    "pages": [
     56,
@@ -5687,10 +5686,10 @@
   },
   {
    "text": [
-    "Press a small wheel onto the pin beside the ball.",
-    "Trykk et lite hjul på tappen ved kulen.",
-    "Наденьте маленькое колесо на штифт рядом с шариком.",
-    "Drücke ein kleines Rad auf den Stift neben der Kugel."
+    "Press a small wheel onto the post at the end farthest from the ball.",
+    "Trykk et lite hjul på tappen i enden lengst fra kulen.",
+    "Наденьте маленькое колесо на выступ на дальнем от шарика конце.",
+    "Drücke ein kleines Rad auf den Zapfen am Ende, das am weitesten von der Kugel entfernt ist."
    ],
    "pages": [
     72,
@@ -5706,10 +5705,10 @@
   },
   {
    "text": [
-    "Press a small wheel onto the pin beside the ball.",
-    "Trykk et lite hjul på tappen ved kulen.",
-    "Наденьте маленькое колесо на штифт рядом с шариком.",
-    "Drücke ein kleines Rad auf den Stift neben der Kugel."
+    "Press a small wheel onto the post at the end farthest from the ball.",
+    "Trykk et lite hjul på tappen i enden lengst fra kulen.",
+    "Наденьте маленькое колесо на выступ на дальнем от шарика конце.",
+    "Drücke ein kleines Rad auf den Zapfen am Ende, das am weitesten von der Kugel entfernt ist."
    ],
    "pages": [
     72,
@@ -5889,10 +5888,10 @@
   },
   {
    "text": [
-    "Press a small wheel onto the pin beside the ball.",
-    "Trykk et lite hjul på tappen ved kulen.",
-    "Наденьте маленькое колесо на штифт рядом с шариком.",
-    "Drücke ein kleines Rad auf den Stift neben der Kugel."
+    "Press a small wheel onto the post at the end farthest from the ball.",
+    "Trykk et lite hjul på tappen i enden lengst fra kulen.",
+    "Наденьте маленькое колесо на выступ на дальнем от шарика конце.",
+    "Drücke ein kleines Rad auf den Zapfen am Ende, das am weitesten von der Kugel entfernt ist."
    ],
    "pages": [
     72,
@@ -5908,10 +5907,10 @@
   },
   {
    "text": [
-    "Press a small wheel onto the pin beside the ball.",
-    "Trykk et lite hjul på tappen ved kulen.",
-    "Наденьте маленькое колесо на штифт рядом с шариком.",
-    "Drücke ein kleines Rad auf den Stift neben der Kugel."
+    "Press a small wheel onto the post at the end farthest from the ball.",
+    "Trykk et lite hjul på tappen i enden lengst fra kulen.",
+    "Наденьте маленькое колесо на выступ на дальнем от шарика конце.",
+    "Drücke ein kleines Rad auf den Zapfen am Ende, das am weitesten von der Kugel entfernt ist."
    ],
    "pages": [
     72,
@@ -6233,17 +6232,18 @@
   },
   {
    "text": [
-    "Turn the cam gently by hand until the claws touch. Turn it back to open them.",
-    "Drei kammen forsiktig for hånd til klørne møtes. Drei tilbake for å åpne dem.",
-    "Осторожно поверните кулачок рукой до смыкания клешней. Поверните назад, чтобы раскрыть их.",
-    "Drehe die Nocke vorsichtig von Hand, bis sich die Scheren berühren. Drehe zurück, um sie zu öffnen."
+    "With the EV3 off and the launcher empty, turn the cam gently until the red claw tips touch. Stop there. Turn it back to open the claws. The blue area shows their path.",
+    "Med EV3 avslått og utskyteren tom dreier du kammen forsiktig til de røde klospissene møtes. Stopp der. Drei tilbake for å åpne klørne. Det blå feltet viser banen.",
+    "Выключите EV3 и убедитесь, что пусковой механизм пуст. Осторожно поверните кулачок до касания красных концов клешней. Поверните кулачок обратно, чтобы раскрыть клешни. Голубая область показывает путь клешней.",
+    "Schalte den EV3 aus und leere den Werfer. Drehe die Nocke vorsichtig, bis sich die roten Spitzen berühren. Halte dort an. Drehe zurück, um die Scheren zu öffnen. Die blaue Fläche zeigt ihren Weg."
    ],
    "pages": [
     75,
     75
    ],
    "pictures": [
-    "steps/spik3r-345.png"
+    "steps/spik3r-345.png",
+    "steps/spik3r-345a.png"
    ],
    "parts": {}
   },
@@ -7059,17 +7059,18 @@
   },
   {
    "text": [
-    "Slide the red block onto the free axle end up to the bush.",
-    "Skyv den røde klossen inn på den ledige akselenden til bøssingen.",
-    "Наденьте красный блок на свободный конец оси до втулки.",
-    "Schiebe den roten Block auf das freie Achsende bis zur Buchse."
+    "Slide the red block on until its outer face is flush with the axle tip. Leave a one-hole gap to the bush.",
+    "Skyv den røde klossen på til utsiden flukter med akselenden. La det være ett hull mellom klossen og hylsen.",
+    "Наденьте красный блок заподлицо с концом оси. Оставьте между блоком и втулкой зазор в одно деление.",
+    "Schiebe den roten Verbinder bündig auf das Achsende. Lass eine Lochbreite Abstand zur Buchse."
    ],
    "pages": [
     86,
     86
    ],
    "pictures": [
-    "steps/spik3r-391.png"
+    "steps/spik3r-391.png",
+    "steps/spik3r-391a.png"
    ],
    "parts": {}
   },
@@ -7148,17 +7149,18 @@
   },
   {
    "text": [
-    "Slide the red block onto the free axle end up to the bush.",
-    "Skyv den røde klossen inn på den ledige akselenden til bøssingen.",
-    "Наденьте красный блок на свободный конец оси до втулки.",
-    "Schiebe den roten Block auf das freie Achsende bis zur Buchse."
+    "Slide the red block on until its outer face is flush with the axle tip. Leave a one-hole gap to the bush.",
+    "Skyv den røde klossen på til utsiden flukter med akselenden. La det være ett hull mellom klossen og hylsen.",
+    "Наденьте красный блок заподлицо с концом оси. Оставьте между блоком и втулкой зазор в одно деление.",
+    "Schiebe den roten Verbinder bündig auf das Achsende. Lass eine Lochbreite Abstand zur Buchse."
    ],
    "pages": [
     86,
     86
    ],
    "pictures": [
-    "steps/spik3r-396.png"
+    "steps/spik3r-396.png",
+    "steps/spik3r-396a.png"
    ],
    "parts": {}
   },

@@ -90,13 +90,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 6](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=6) · 1 × `43093-1`
 
-**EN** · Insert the axle end at the bend.
+**EN** · Push the axle end into the cross hole at the tip of the short arm.
 
-**NB** · Stikk akselenden inn i bøyen.
+**NB** · Trykk akselenden inn i krysshullet ytterst på den korte armen.
 
-**RU** · Вставьте конец с крестом в изгиб.
+**RU** · Вставьте конец с осью в крестовое отверстие на конце короткого плеча.
 
-**DE** · Stecke das Achsende in den Knick.
+**DE** · Drücke das Achsende in das Kreuzloch an der Spitze des kurzen Arms.
 
 ![SPIK3R · 006](steps/spik3r-006.png)
 
@@ -174,13 +174,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 7](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=7) · 1 × `43093-1`
 
-**EN** · Insert the axle end at the bend.
+**EN** · Push the axle end into the cross hole at the tip of the short arm.
 
-**NB** · Stikk akselenden inn i bøyen.
+**NB** · Trykk akselenden inn i krysshullet ytterst på den korte armen.
 
-**RU** · Вставьте конец с крестом в изгиб.
+**RU** · Вставьте конец с осью в крестовое отверстие на конце короткого плеча.
 
-**DE** · Stecke das Achsende in den Knick.
+**DE** · Drücke das Achsende in das Kreuzloch an der Spitze des kurzen Arms.
 
 ![SPIK3R · 012](steps/spik3r-012.png)
 
@@ -404,146 +404,6 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 ### 28 / 398
 
-[PDF 12](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=12) · 1 × `32316-0`
-
-**EN** · Start with a 5-hole beam.
-
-**NB** · Start med en bjelke med 5 hull.
-
-**RU** · Возьмите балку на 5 отверстий.
-
-**DE** · Beginne mit einem Balken mit 5 Löchern.
-
-![SPIK3R · 028](steps/spik3r-028.png)
-
-### 29 / 398
-
-[PDF 12](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=12) · 4 × `2780-0`
-
-**EN** · Leave one hole empty near the end.
-
-**NB** · La ett hull stå tomt nær enden.
-
-**RU** · Оставьте одно отверстие пустым у края.
-
-**DE** · Lass ein Loch nahe dem Ende frei.
-
-![SPIK3R · 029](steps/spik3r-029.png)
-
-### 30 / 398
-
-[PDF 12](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=12) · 1 × `32524-0`
-
-**EN** · Press the 7-hole beam onto the two spaced pins.
-
-**NB** · Trykk bjelken med 7 hull på de to tappene med mellomrom.
-
-**RU** · Наденьте балку на 7 отверстий на два штифта с промежутком.
-
-**DE** · Drücke den Balken mit 7 Löchern auf die beiden Stifte mit Abstand.
-
-![SPIK3R · 030](steps/spik3r-030.png)
-
-### 31 / 398
-
-[PDF 12](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=12) · 1 × `41678-4`
-
-**EN** · Fit the red fork to the other pins.
-
-**NB** · Sett den røde gaffelen på de andre tappene.
-
-**RU** · Наденьте красную вилку на другие штифты.
-
-**DE** · Setze die rote Gabel auf die anderen Stifte.
-
-![SPIK3R · 031](steps/spik3r-031.png)
-
-### 32 / 398
-
-[PDF 12](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=12)
-
-**EN** · Fit the arm to the lower blue pin. Hold the red fork level with the red tooth.
-
-**NB** · Sett armen på den nederste blå tappen. Hold den røde gaffelen på høyde med den røde tannen.
-
-**RU** · Наденьте рычаг на нижний синий штифт. Держите красную вилку на уровне красного зуба.
-
-**DE** · Setze den Arm auf den unteren blauen Stift. Halte die rote Gabel auf Höhe des roten Zahns.
-
-![SPIK3R · 032](steps/spik3r-032.png)
-
-### 33 / 398
-
-[PDF 13](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=13) · 1 × `32316-0`
-
-**EN** · Start with a 5-hole beam.
-
-**NB** · Start med en bjelke med 5 hull.
-
-**RU** · Возьмите балку на 5 отверстий.
-
-**DE** · Beginne mit einem Balken mit 5 Löchern.
-
-![SPIK3R · 033](steps/spik3r-033.png)
-
-### 34 / 398
-
-[PDF 13](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=13) · 4 × `2780-0`
-
-**EN** · Leave one hole empty near the end.
-
-**NB** · La ett hull stå tomt nær enden.
-
-**RU** · Оставьте одно отверстие пустым у края.
-
-**DE** · Lass ein Loch nahe dem Ende frei.
-
-![SPIK3R · 034](steps/spik3r-034.png)
-
-### 35 / 398
-
-[PDF 13](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=13) · 1 × `32524-0`
-
-**EN** · Press the 7-hole beam onto the two spaced pins.
-
-**NB** · Trykk bjelken med 7 hull på de to tappene med mellomrom.
-
-**RU** · Наденьте балку на 7 отверстий на два штифта с промежутком.
-
-**DE** · Drücke den Balken mit 7 Löchern auf die beiden Stifte mit Abstand.
-
-![SPIK3R · 035](steps/spik3r-035.png)
-
-### 36 / 398
-
-[PDF 13](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=13) · 1 × `41678-4`
-
-**EN** · Fit the red fork to the other pins.
-
-**NB** · Sett den røde gaffelen på de andre tappene.
-
-**RU** · Наденьте красную вилку на другие штифты.
-
-**DE** · Setze die rote Gabel auf die anderen Stifte.
-
-![SPIK3R · 036](steps/spik3r-036.png)
-
-### 37 / 398
-
-[PDF 13](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=13)
-
-**EN** · Fit the arm to the lower blue pin. Hold the red fork level with the red tooth.
-
-**NB** · Sett armen på den nederste blå tappen. Hold den røde gaffelen på høyde med den røde tannen.
-
-**RU** · Наденьте рычаг на нижний синий штифт. Держите красную вилку на уровне красного зуба.
-
-**DE** · Setze den Arm auf den unteren blauen Stift. Halte die rote Gabel auf Höhe des roten Zahns.
-
-![SPIK3R · 037](steps/spik3r-037.png)
-
-### 38 / 398
-
 [PDF 14](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=14) · 1 × `32140-0`
 
 **EN** · Take a small L beam.
@@ -554,9 +414,9 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **DE** · Nimm einen kleinen L-Balken.
 
-![SPIK3R · 038](steps/spik3r-038.png)
+![SPIK3R · 028](steps/spik3r-028.png)
 
-### 39 / 398
+### 29 / 398
 
 [PDF 14](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=14) · 1 × `43093-1`
 
@@ -568,9 +428,9 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **DE** · Stecke den blauen Stift mit dem Achsende zuerst ein.
 
-![SPIK3R · 039](steps/spik3r-039.png)
+![SPIK3R · 029](steps/spik3r-029.png)
 
-### 40 / 398
+### 30 / 398
 
 [PDF 14](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=14)
 
@@ -582,9 +442,9 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **DE** · Stecke den kurzen Schenkel auf den oberen Nabenstift.
 
-![SPIK3R · 040](steps/spik3r-040.png)
+![SPIK3R · 030](steps/spik3r-030.png)
 
-### 41 / 398
+### 31 / 398
 
 [PDF 15](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=15) · 1 × `32039-71`
 
@@ -596,9 +456,9 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **DE** · Nimm den grauen T-Verbinder.
 
-![SPIK3R · 041](steps/spik3r-041.png)
+![SPIK3R · 031](steps/spik3r-031.png)
 
-### 42 / 398
+### 32 / 398
 
 [PDF 15](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=15) · 1 × `32073-71`
 
@@ -610,11 +470,11 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **DE** · Schiebe die lange Achse bis zum Anschlag in den Schaft.
 
-![SPIK3R · 042](steps/spik3r-042.png)
+![SPIK3R · 032](steps/spik3r-032.png)
 
-![SPIK3R · 042a](steps/spik3r-042a.png)
+![SPIK3R · 032a](steps/spik3r-032a.png)
 
-### 43 / 398
+### 33 / 398
 
 [PDF 15](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=15) · 1 × `4519-71`
 
@@ -626,25 +486,11 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **DE** · Richte die kurze Achse mittig im anderen Loch aus.
 
-![SPIK3R · 043](steps/spik3r-043.png)
+![SPIK3R · 033](steps/spik3r-033.png)
 
-![SPIK3R · 043a](steps/spik3r-043a.png)
+![SPIK3R · 033a](steps/spik3r-033a.png)
 
-### 44 / 398
-
-[PDF 15](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=15) · 1 × `74695-0`
-
-**EN** · Slide the link up to the grey connector. Turn its round hole towards the motor.
-
-**NB** · Skyv armen inn til den grå koblingen. Vend det runde hullet mot motoren.
-
-**RU** · Сдвиньте рычаг до серого соединителя. Поверните круглое отверстие к мотору.
-
-**DE** · Schiebe den Hebel an den grauen Verbinder. Drehe das runde Loch zum Motor.
-
-![SPIK3R · 044](steps/spik3r-044.png)
-
-### 45 / 398
+### 34 / 398
 
 [PDF 15](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=15) · 1 × `74695-0`
 
@@ -656,9 +502,23 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **DE** · Schiebe den Hebel an den grauen Verbinder. Drehe das runde Loch zum Motor.
 
-![SPIK3R · 045](steps/spik3r-045.png)
+![SPIK3R · 034](steps/spik3r-034.png)
 
-### 46 / 398
+### 35 / 398
+
+[PDF 15](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=15) · 1 × `74695-0`
+
+**EN** · Slide the link up to the grey connector. Turn its round hole towards the motor.
+
+**NB** · Skyv armen inn til den grå koblingen. Vend det runde hullet mot motoren.
+
+**RU** · Сдвиньте рычаг до серого соединителя. Поверните круглое отверстие к мотору.
+
+**DE** · Schiebe den Hebel an den grauen Verbinder. Drehe das runde Loch zum Motor.
+
+![SPIK3R · 035](steps/spik3r-035.png)
+
+### 36 / 398
 
 [PDF 15](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=15)
 
@@ -670,9 +530,9 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **DE** · Drücke das runde Loch auf den blauen Stift.
 
-![SPIK3R · 046](steps/spik3r-046.png)
+![SPIK3R · 036](steps/spik3r-036.png)
 
-### 47 / 398
+### 37 / 398
 
 [PDF 16](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=16) · 1 × `32140-0`
 
@@ -684,9 +544,9 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **DE** · Nimm den zweiten kleinen L-Balken.
 
-![SPIK3R · 047](steps/spik3r-047.png)
+![SPIK3R · 037](steps/spik3r-037.png)
 
-### 48 / 398
+### 38 / 398
 
 [PDF 16](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=16) · 1 × `43093-1`
 
@@ -698,9 +558,9 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **DE** · Stecke den blauen Stift mit dem Achsende zuerst ein.
 
-![SPIK3R · 048](steps/spik3r-048.png)
+![SPIK3R · 038](steps/spik3r-038.png)
 
-### 49 / 398
+### 39 / 398
 
 [PDF 16](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=16)
 
@@ -712,19 +572,161 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **DE** · Richte beide blauen Stifte aus. Drücke den Balken an die Nabe.
 
+![SPIK3R · 039](steps/spik3r-039.png)
+
+### 40 / 398
+
+[PDF 18](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=18) · 1 × `54271-0`
+
+**EN** · Slide the launcher over the grey axle. Hold it with one ear on each side until both forks are locked.
+
+**NB** · Skyv utskyteren inn på den grå akslingen. Hold den med én tapp på hver side til begge gaflene er låst.
+
+**RU** · Наденьте пусковой механизм на серую ось выступами в стороны. Придерживайте его до закрепления обеих вилок.
+
+**DE** · Schiebe den Werfer auf die graue Achse. Halte ihn mit den Laschen nach außen fest, bis beide Gabeln gesichert sind.
+
+![SPIK3R · 040](steps/spik3r-040.png)
+
+![SPIK3R · 040a](steps/spik3r-040a.png)
+
+### 41 / 398
+
+[PDF 12](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=12) · 1 × `32316-0`
+
+**EN** · Start with a 5-hole beam.
+
+**NB** · Start med en bjelke med 5 hull.
+
+**RU** · Возьмите балку на 5 отверстий.
+
+**DE** · Beginne mit einem Balken mit 5 Löchern.
+
+![SPIK3R · 041](steps/spik3r-041.png)
+
+### 42 / 398
+
+[PDF 12](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=12) · 4 × `2780-0`
+
+**EN** · Leave one hole empty near the end.
+
+**NB** · La ett hull stå tomt nær enden.
+
+**RU** · Оставьте одно отверстие пустым у края.
+
+**DE** · Lass ein Loch nahe dem Ende frei.
+
+![SPIK3R · 042](steps/spik3r-042.png)
+
+### 43 / 398
+
+[PDF 12](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=12) · 1 × `32524-0`
+
+**EN** · Press the 7-hole beam onto the two spaced pins.
+
+**NB** · Trykk bjelken med 7 hull på de to tappene med mellomrom.
+
+**RU** · Наденьте балку на 7 отверстий на два штифта с промежутком.
+
+**DE** · Drücke den Balken mit 7 Löchern auf die beiden Stifte mit Abstand.
+
+![SPIK3R · 043](steps/spik3r-043.png)
+
+### 44 / 398
+
+[PDF 12](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=12) · 1 × `41678-4`
+
+**EN** · Fit the red fork to the other pins.
+
+**NB** · Sett den røde gaffelen på de andre tappene.
+
+**RU** · Наденьте красную вилку на другие штифты.
+
+**DE** · Setze die rote Gabel auf die anderen Stifte.
+
+![SPIK3R · 044](steps/spik3r-044.png)
+
+### 45 / 398
+
+[PDF 12](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=12)
+
+**EN** · From the side, slide the red fork over the ear of the launcher. Fit the arm on the lower blue pin.
+
+**NB** · Skyv den røde gaffelen inn fra siden over tappen på utskyteren. Sett armen på den nederste blå pinnen.
+
+**RU** · Заведите красную вилку сбоку на выступ пускового механизма. Наденьте рычаг на нижний синий штифт.
+
+**DE** · Schiebe die rote Gabel von der Seite über die Lasche des Werfers. Stecke den Arm auf den unteren blauen Stift.
+
+![SPIK3R · 045](steps/spik3r-045.png)
+
+### 46 / 398
+
+[PDF 13](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=13) · 1 × `32316-0`
+
+**EN** · Start with a 5-hole beam.
+
+**NB** · Start med en bjelke med 5 hull.
+
+**RU** · Возьмите балку на 5 отверстий.
+
+**DE** · Beginne mit einem Balken mit 5 Löchern.
+
+![SPIK3R · 046](steps/spik3r-046.png)
+
+### 47 / 398
+
+[PDF 13](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=13) · 4 × `2780-0`
+
+**EN** · Leave one hole empty near the end.
+
+**NB** · La ett hull stå tomt nær enden.
+
+**RU** · Оставьте одно отверстие пустым у края.
+
+**DE** · Lass ein Loch nahe dem Ende frei.
+
+![SPIK3R · 047](steps/spik3r-047.png)
+
+### 48 / 398
+
+[PDF 13](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=13) · 1 × `32524-0`
+
+**EN** · Press the 7-hole beam onto the two spaced pins.
+
+**NB** · Trykk bjelken med 7 hull på de to tappene med mellomrom.
+
+**RU** · Наденьте балку на 7 отверстий на два штифта с промежутком.
+
+**DE** · Drücke den Balken mit 7 Löchern auf die beiden Stifte mit Abstand.
+
+![SPIK3R · 048](steps/spik3r-048.png)
+
+### 49 / 398
+
+[PDF 13](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=13) · 1 × `41678-4`
+
+**EN** · Fit the red fork to the other pins.
+
+**NB** · Sett den røde gaffelen på de andre tappene.
+
+**RU** · Наденьте красную вилку на другие штифты.
+
+**DE** · Setze die rote Gabel auf die anderen Stifte.
+
 ![SPIK3R · 049](steps/spik3r-049.png)
 
 ### 50 / 398
 
-[PDF 17](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=17) · 1 × `32523-0`
+[PDF 13](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=13)
 
-**EN** · Cover the hub pins with the short beam.
+**EN** · From the side, slide the red fork over the ear of the launcher. Fit the arm on the lower blue pin.
 
-**NB** · Sett den korte bjelken over tappene i navet.
+**NB** · Skyv den røde gaffelen inn fra siden over tappen på utskyteren. Sett armen på den nederste blå pinnen.
 
-**RU** · Соедините штифты втулки короткой балкой.
+**RU** · Заведите красную вилку сбоку на выступ пускового механизма. Наденьте рычаг на нижний синий штифт.
 
-**DE** · Verbinde die Nabenstifte mit dem kurzen Balken.
+**DE** · Schiebe die rote Gabel von der Seite über die Lasche des Werfers. Stecke den Arm auf den unteren blauen Stift.
 
 ![SPIK3R · 050](steps/spik3r-050.png)
 
@@ -744,19 +746,17 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 ### 52 / 398
 
-[PDF 18](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=18) · 1 × `54271-0`
+[PDF 17](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=17) · 1 × `32523-0`
 
-**EN** · Slide the launcher over the grey axle. Guide both ears into the red forks.
+**EN** · Cover the hub pins with the short beam.
 
-**NB** · Skyv utskyteren over den grå akselen. Før begge ørene inn i de røde gaflene.
+**NB** · Sett den korte bjelken over tappene i navet.
 
-**RU** · Наденьте пусковой механизм на серую ось. Заведите оба ушка в красные вилки.
+**RU** · Соедините штифты втулки короткой балкой.
 
-**DE** · Schiebe den Werfer auf die graue Achse. Führe beide Laschen in die roten Gabeln.
+**DE** · Verbinde die Nabenstifte mit dem kurzen Balken.
 
 ![SPIK3R · 052](steps/spik3r-052.png)
-
-![SPIK3R · 052a](steps/spik3r-052a.png)
 
 ### 53 / 398
 
@@ -808,13 +808,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 20](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=20) · 1 × `64391-15`
 
-**EN** · Press the narrow end onto the pin.
+**EN** · Press the hole at the wide end of the panel onto the pin.
 
-**NB** · Trykk den smale enden på tappen.
+**NB** · Trykk hullet i den brede enden av panelet på pinnen.
 
-**RU** · Наденьте узкий конец на штифт.
+**RU** · Наденьте панель на штифт отверстием на широком конце.
 
-**DE** · Drücke das schmale Ende auf den Stift.
+**DE** · Drücke das Loch am breiten Ende der Verkleidung auf den Stift.
 
 ![SPIK3R · 056](steps/spik3r-056.png)
 
@@ -822,13 +822,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 20](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=20) · 1 × `64683-15`
 
-**EN** · Press the narrow end onto the pin.
+**EN** · Press the hole at the wide end of the panel onto the pin.
 
-**NB** · Trykk den smale enden på tappen.
+**NB** · Trykk hullet i den brede enden av panelet på pinnen.
 
-**RU** · Наденьте узкий конец на штифт.
+**RU** · Наденьте панель на штифт отверстием на широком конце.
 
-**DE** · Drücke das schmale Ende auf den Stift.
+**DE** · Drücke das Loch am breiten Ende der Verkleidung auf den Stift.
 
 ![SPIK3R · 057](steps/spik3r-057.png)
 
@@ -864,13 +864,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 21](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=21) · 1 × `4519-71`
 
-**EN** · Centre the axle in the round hole.
+**EN** · Centre the 3L axle in the cross hole. Leave one hole sticking out on each side.
 
-**NB** · Sentrer akselen i det runde hullet.
+**NB** · Sentrer 3L-akslingen i krysshullet. La ett hull stikke ut på hver side.
 
-**RU** · Выровняйте ось по центру круглого отверстия.
+**RU** · Вставьте ось 3L в крестовое отверстие. Оставьте с каждой стороны по одному делению.
 
-**DE** · Richte die Achse mittig im runden Loch aus.
+**DE** · Schiebe die 3L-Achse mittig ins Kreuzloch. Lass auf jeder Seite eine Lochbreite herausragen.
 
 ![SPIK3R · 060](steps/spik3r-060.png)
 
@@ -1040,13 +1040,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 29](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=29) · 1 × `43093-1`
 
-**EN** · Push the round end of the blue pin into the motor.
+**EN** · Push the axle end of the blue pin into the motor. Leave the round end outside.
 
-**NB** · Trykk den runde enden av den blå tappen inn i motoren.
+**NB** · Trykk akselenden av den blå pinnen inn i motoren. La den runde enden stikke ut.
 
-**RU** · Вставьте круглый конец синего штифта в мотор.
+**RU** · Вставьте синий штифт концом с осью в мотор. Круглый конец оставьте снаружи.
 
-**DE** · Drücke das runde Ende des blauen Stifts in den Motor.
+**DE** · Drücke das Achsende des blauen Stifts in den Motor. Das runde Ende bleibt außen.
 
 ![SPIK3R · 072](steps/spik3r-072.png)
 
@@ -1054,13 +1054,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 30](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=30) · 1 × `32278-0`
 
-**EN** · Slide the long beam over both ends. Keep three holes free past the hub.
+**EN** · Count from the motor socket end of the beam. Fit hole 2 over the blue pin and hole 10 over the axle.
 
-**NB** · Skyv den lange bjelken over begge endene. La tre hull være ledige forbi navet.
+**NB** · Tell fra enden av bjelken ved motorkontakten. Sett hull 2 på den blå pinnen og hull 10 på akslingen.
 
-**RU** · Наденьте длинную балку на оба конца. Оставьте три отверстия за втулкой.
+**RU** · Считайте от конца балки со стороны разъёма мотора. Наденьте второе отверстие на синий штифт, а десятое на ось.
 
-**DE** · Schiebe den langen Balken über beide Enden. Lass hinter der Nabe drei Löcher frei.
+**DE** · Zähle vom Balkenende an der Motorbuchse. Stecke Loch 2 auf den blauen Stift und Loch 10 auf die Achse.
 
 ![SPIK3R · 073](steps/spik3r-073.png)
 
@@ -1522,13 +1522,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 35](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=35) · 1 × `43093-1`
 
-**EN** · Push the round end of the blue pin into the motor.
+**EN** · Push the axle end of the blue pin into the motor. Leave the round end outside.
 
-**NB** · Trykk den runde enden av den blå tappen inn i motoren.
+**NB** · Trykk akselenden av den blå pinnen inn i motoren. La den runde enden stikke ut.
 
-**RU** · Вставьте круглый конец синего штифта в мотор.
+**RU** · Вставьте синий штифт концом с осью в мотор. Круглый конец оставьте снаружи.
 
-**DE** · Drücke das runde Ende des blauen Stifts in den Motor.
+**DE** · Drücke das Achsende des blauen Stifts in den Motor. Das runde Ende bleibt außen.
 
 ![SPIK3R · 105](steps/spik3r-105.png)
 
@@ -1536,13 +1536,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 36](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=36) · 1 × `32278-0`
 
-**EN** · Slide the long beam over both ends. Keep three holes free past the hub.
+**EN** · Count from the motor socket end of the beam. Fit hole 2 over the blue pin and hole 10 over the axle.
 
-**NB** · Skyv den lange bjelken over begge endene. La tre hull være ledige forbi navet.
+**NB** · Tell fra enden av bjelken ved motorkontakten. Sett hull 2 på den blå pinnen og hull 10 på akslingen.
 
-**RU** · Наденьте длинную балку на оба конца. Оставьте три отверстия за втулкой.
+**RU** · Считайте от конца балки со стороны разъёма мотора. Наденьте второе отверстие на синий штифт, а десятое на ось.
 
-**DE** · Schiebe den langen Balken über beide Enden. Lass hinter der Nabe drei Löcher frei.
+**DE** · Zähle vom Balkenende an der Motorbuchse. Stecke Loch 2 auf den blauen Stift und Loch 10 auf die Achse.
 
 ![SPIK3R · 106](steps/spik3r-106.png)
 
@@ -1888,13 +1888,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 41](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=41) · 1 × `32526-0`
 
-**EN** · Fit the L beam over the drive axle and the black pins.
+**EN** · Push the L beam onto the two black pins only. Point the short arm up and leave the axle below free.
 
-**NB** · Sett L-bjelken over drivakselen og de svarte tappene.
+**NB** · Trykk L-bjelken på de to svarte pinnene. Vend den korte armen opp og la akslingen nedenfor være fri.
 
-**RU** · Наденьте Г-образную балку на ведущую ось и чёрные штифты.
+**RU** · Наденьте уголок только на два чёрных штифта коротким плечом вверх. Оставьте ось под ним свободной.
 
-**DE** · Setze den L-Balken auf die Antriebsachse und die schwarzen Stifte.
+**DE** · Drücke den Winkel nur auf die beiden schwarzen Stifte. Der kurze Arm zeigt nach oben. Lass die Achse darunter frei.
 
 ![SPIK3R · 130](steps/spik3r-130.png)
 
@@ -1902,13 +1902,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 41](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=41) · 1 × `32526-0`
 
-**EN** · Fit the L beam over the drive axle and the black pins.
+**EN** · Push the L beam onto the two black pins only. Point the short arm up and leave the axle below free.
 
-**NB** · Sett L-bjelken over drivakselen og de svarte tappene.
+**NB** · Trykk L-bjelken på de to svarte pinnene. Vend den korte armen opp og la akslingen nedenfor være fri.
 
-**RU** · Наденьте Г-образную балку на ведущую ось и чёрные штифты.
+**RU** · Наденьте уголок только на два чёрных штифта коротким плечом вверх. Оставьте ось под ним свободной.
 
-**DE** · Setze den L-Balken auf die Antriebsachse und die schwarzen Stifte.
+**DE** · Drücke den Winkel nur auf die beiden schwarzen Stifte. Der kurze Arm zeigt nach oben. Lass die Achse darunter frei.
 
 ![SPIK3R · 131](steps/spik3r-131.png)
 
@@ -2648,38 +2648,6 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 ### 183 / 398
 
-[PDF 46](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=46) · 1 × `44294-71`
-
-**EN** · Centre the 7-hole axle through the two L beams.
-
-**NB** · Sentrer akselen på 7 hull gjennom begge L-bjelkene.
-
-**RU** · Проденьте ось длиной 7 отверстий через обе балки поровну.
-
-**DE** · Schiebe die 7 Löcher lange Achse mittig durch beide L-Balken.
-
-![SPIK3R · 183](steps/spik3r-183.png)
-
-![SPIK3R · 183a](steps/spik3r-183a.png)
-
-### 184 / 398
-
-[PDF 46](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=46) · 2 × `3713-4`
-
-**EN** · Fit a red bush against each beam. Leave one hole of axle showing at both ends.
-
-**NB** · Sett en rød bøssing inntil hver bjelke. La ett hull av akselen stikke ut i hver ende.
-
-**RU** · Прижмите по красной втулке к каждой балке. С каждой стороны оставьте длину одного отверстия.
-
-**DE** · Schiebe eine rote Buchse an jeden Balken. Lass die Achse beidseits ein Loch weit herausragen.
-
-![SPIK3R · 184](steps/spik3r-184.png)
-
-![SPIK3R · 184a](steps/spik3r-184a.png)
-
-### 185 / 398
-
 [PDF 46](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=46) · 1 × `32009-0`
 
 **EN** · Point the long beam away from the axle. Fit its end on the grey axle and blue pin.
@@ -2690,9 +2658,9 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **DE** · Richte den langen Balken von der Achse weg. Stecke sein Ende auf die graue Achse und den blauen Stift.
 
-![SPIK3R · 185](steps/spik3r-185.png)
+![SPIK3R · 183](steps/spik3r-183.png)
 
-### 186 / 398
+### 184 / 398
 
 [PDF 46](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=46) · 1 × `4519-71`
 
@@ -2704,11 +2672,11 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **DE** · Schiebe die Achse durch die Spitze. Lass sie zur offenen Seite zwei Löcher weit herausragen.
 
-![SPIK3R · 186](steps/spik3r-186.png)
+![SPIK3R · 184](steps/spik3r-184.png)
 
-![SPIK3R · 186a](steps/spik3r-186a.png)
+![SPIK3R · 184a](steps/spik3r-184a.png)
 
-### 187 / 398
+### 185 / 398
 
 [PDF 47](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=47) · 1 × `32034-4`
 
@@ -2720,9 +2688,9 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **DE** · Nimm den roten Klingenhalter.
 
-![SPIK3R · 187](steps/spik3r-187.png)
+![SPIK3R · 185](steps/spik3r-185.png)
 
-### 188 / 398
+### 186 / 398
 
 [PDF 47](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=47) · 1 × `43093-1`
 
@@ -2734,9 +2702,9 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **DE** · Stecke den blauen Stift mit dem Achsende zuerst ein.
 
-![SPIK3R · 188](steps/spik3r-188.png)
+![SPIK3R · 186](steps/spik3r-186.png)
 
-### 189 / 398
+### 187 / 398
 
 [PDF 47](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=47) · 1 × `87082-71`
 
@@ -2748,11 +2716,11 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **DE** · Drücke das runde Loch des grauen Verbinders auf den blauen Stift.
 
-![SPIK3R · 189](steps/spik3r-189.png)
+![SPIK3R · 187](steps/spik3r-187.png)
 
-![SPIK3R · 189a](steps/spik3r-189a.png)
+![SPIK3R · 187a](steps/spik3r-187a.png)
 
-### 190 / 398
+### 188 / 398
 
 [PDF 47](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=47) · 1 × `98568p02-4`
 
@@ -2764,9 +2732,9 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **DE** · Drücke die Klinge in den roten Halter.
 
-![SPIK3R · 190](steps/spik3r-190.png)
+![SPIK3R · 188](steps/spik3r-188.png)
 
-### 191 / 398
+### 189 / 398
 
 [PDF 47](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=47)
 
@@ -2778,9 +2746,9 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **DE** · Richte den grauen Verbinder und die Achse aus. Drücke die Klinge mit Halter auf den Balken.
 
-![SPIK3R · 191](steps/spik3r-191.png)
+![SPIK3R · 189](steps/spik3r-189.png)
 
-### 192 / 398
+### 190 / 398
 
 [PDF 48](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=48) · 1 × `32009-0`
 
@@ -2792,19 +2760,51 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **DE** · Schiebe den zweiten Balken auf alle Enden.
 
-![SPIK3R · 192](steps/spik3r-192.png)
+![SPIK3R · 190](steps/spik3r-190.png)
 
-### 193 / 398
+### 191 / 398
 
 [PDF 48](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=48)
 
-**EN** · Guide the rear end of the long axle into the short black link. Support the leg until the crossbar is on.
+**EN** · Lower the leg from above. Align its pivot holes with the short black link at the rear. Support the leg until the crossbar is on.
 
-**NB** · Før bakenden av den lange akselen inn i den korte svarte armen. Støtt beinet til tverrbjelken er på.
+**NB** · Senk beinet ovenfra. Rett inn leddhullene mot den korte svarte koblingen bak. Støtt beinet til tverrbjelken er på plass.
 
-**RU** · Вставьте задний конец длинной оси в короткий чёрный рычаг. Поддерживайте ногу до установки поперечины.
+**RU** · Опустите ногу сверху. Совместите отверстия шарнира с отверстием короткой чёрной тяги сзади. Придерживайте ногу до установки поперечины.
 
-**DE** · Führe das hintere Ende der langen Achse in den kurzen schwarzen Hebel. Halte das Bein bis zum Einbau des Querbalkens fest.
+**DE** · Senke das Bein von oben ab. Richte die Gelenklöcher am kurzen schwarzen Verbinder hinten aus. Stütze das Bein bis zum Einbau des Querbalkens.
+
+![SPIK3R · 191](steps/spik3r-191.png)
+
+![SPIK3R · 191a](steps/spik3r-191a.png)
+
+### 192 / 398
+
+[PDF 46](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=46) · 2 × `3713-4`
+
+**EN** · Hold one red bush against each side of the pivot. The rear bush goes between the leg and the black link.
+
+**NB** · Hold en rød hylse på hver side av leddet. Den bakre hylsen skal mellom beinet og den svarte koblingen.
+
+**RU** · Приложите по красной втулке с каждой стороны шарнира. Задняя втулка должна оказаться между ногой и чёрной тягой.
+
+**DE** · Halte je eine rote Buchse an beide Seiten des Gelenks. Die hintere Buchse gehört zwischen Bein und schwarzen Verbinder.
+
+![SPIK3R · 192](steps/spik3r-192.png)
+
+![SPIK3R · 192a](steps/spik3r-192a.png)
+
+### 193 / 398
+
+[PDF 46](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=46) · 1 × `44294-71`
+
+**EN** · Feed the 7L axle from the rear through the black link, a bush, both leg beams and the other bush. Leave one hole sticking out at the front.
+
+**NB** · Før 7L-akslingen inn bakfra gjennom den svarte koblingen, en hylse, begge beinbjelkene og den andre hylsen. La ett hull stikke ut foran.
+
+**RU** · Проденьте ось 7L сзади через чёрную тягу, втулку, обе балки ноги и вторую втулку. Оставьте спереди одно деление оси.
+
+**DE** · Schiebe die 7L-Achse von hinten durch den schwarzen Verbinder, eine Buchse, beide Beinbalken und die andere Buchse. Lass vorne eine Lochbreite herausragen.
 
 ![SPIK3R · 193](steps/spik3r-193.png)
 
@@ -2884,38 +2884,6 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 ### 199 / 398
 
-[PDF 50](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=50) · 1 × `44294-71`
-
-**EN** · Centre the 7-hole axle through the two L beams.
-
-**NB** · Sentrer akselen på 7 hull gjennom begge L-bjelkene.
-
-**RU** · Проденьте ось длиной 7 отверстий через обе балки поровну.
-
-**DE** · Schiebe die 7 Löcher lange Achse mittig durch beide L-Balken.
-
-![SPIK3R · 199](steps/spik3r-199.png)
-
-![SPIK3R · 199a](steps/spik3r-199a.png)
-
-### 200 / 398
-
-[PDF 50](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=50) · 2 × `3713-4`
-
-**EN** · Fit a red bush against each beam. Leave one hole of axle showing at both ends.
-
-**NB** · Sett en rød bøssing inntil hver bjelke. La ett hull av akselen stikke ut i hver ende.
-
-**RU** · Прижмите по красной втулке к каждой балке. С каждой стороны оставьте длину одного отверстия.
-
-**DE** · Schiebe eine rote Buchse an jeden Balken. Lass die Achse beidseits ein Loch weit herausragen.
-
-![SPIK3R · 200](steps/spik3r-200.png)
-
-![SPIK3R · 200a](steps/spik3r-200a.png)
-
-### 201 / 398
-
 [PDF 50](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=50) · 1 × `32009-0`
 
 **EN** · Point the long beam away from the axle. Fit its end on the grey axle and blue pin.
@@ -2926,9 +2894,9 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **DE** · Richte den langen Balken von der Achse weg. Stecke sein Ende auf die graue Achse und den blauen Stift.
 
-![SPIK3R · 201](steps/spik3r-201.png)
+![SPIK3R · 199](steps/spik3r-199.png)
 
-### 202 / 398
+### 200 / 398
 
 [PDF 50](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=50) · 1 × `4519-71`
 
@@ -2940,11 +2908,11 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **DE** · Schiebe die Achse durch die Spitze. Lass sie zur offenen Seite zwei Löcher weit herausragen.
 
-![SPIK3R · 202](steps/spik3r-202.png)
+![SPIK3R · 200](steps/spik3r-200.png)
 
-![SPIK3R · 202a](steps/spik3r-202a.png)
+![SPIK3R · 200a](steps/spik3r-200a.png)
 
-### 203 / 398
+### 201 / 398
 
 [PDF 51](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=51) · 1 × `32034-4`
 
@@ -2956,9 +2924,9 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **DE** · Nimm den roten Klingenhalter.
 
-![SPIK3R · 203](steps/spik3r-203.png)
+![SPIK3R · 201](steps/spik3r-201.png)
 
-### 204 / 398
+### 202 / 398
 
 [PDF 51](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=51) · 1 × `43093-1`
 
@@ -2970,9 +2938,9 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **DE** · Stecke den blauen Stift mit dem Achsende zuerst ein.
 
-![SPIK3R · 204](steps/spik3r-204.png)
+![SPIK3R · 202](steps/spik3r-202.png)
 
-### 205 / 398
+### 203 / 398
 
 [PDF 51](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=51) · 1 × `87082-71`
 
@@ -2984,11 +2952,11 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **DE** · Drücke das runde Loch des grauen Verbinders auf den blauen Stift.
 
-![SPIK3R · 205](steps/spik3r-205.png)
+![SPIK3R · 203](steps/spik3r-203.png)
 
-![SPIK3R · 205a](steps/spik3r-205a.png)
+![SPIK3R · 203a](steps/spik3r-203a.png)
 
-### 206 / 398
+### 204 / 398
 
 [PDF 51](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=51) · 1 × `98568p02-4`
 
@@ -3000,9 +2968,9 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **DE** · Drücke die Klinge in den roten Halter.
 
-![SPIK3R · 206](steps/spik3r-206.png)
+![SPIK3R · 204](steps/spik3r-204.png)
 
-### 207 / 398
+### 205 / 398
 
 [PDF 51](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=51)
 
@@ -3014,9 +2982,9 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **DE** · Richte den grauen Verbinder und die Achse aus. Drücke die Klinge mit Halter auf den Balken.
 
-![SPIK3R · 207](steps/spik3r-207.png)
+![SPIK3R · 205](steps/spik3r-205.png)
 
-### 208 / 398
+### 206 / 398
 
 [PDF 51](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=51) · 1 × `32009-0`
 
@@ -3028,25 +2996,55 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 **DE** · Schiebe den zweiten Balken auf alle Enden.
 
-![SPIK3R · 208](steps/spik3r-208.png)
+![SPIK3R · 206](steps/spik3r-206.png)
 
-### 209 / 398
+### 207 / 398
 
 [PDF 52](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=52)
 
-**EN** · Guide the rear end of the long axle into the short black link. Support the leg until the crossbar is on.
+**EN** · Lower the leg from above. Align its pivot holes with the short black link at the rear. Support the leg until the crossbar is on.
 
-**NB** · Før bakenden av den lange akselen inn i den korte svarte armen. Støtt beinet til tverrbjelken er på.
+**NB** · Senk beinet ovenfra. Rett inn leddhullene mot den korte svarte koblingen bak. Støtt beinet til tverrbjelken er på plass.
 
-**RU** · Вставьте задний конец длинной оси в короткий чёрный рычаг. Поддерживайте ногу до установки поперечины.
+**RU** · Опустите ногу сверху. Совместите отверстия шарнира с отверстием короткой чёрной тяги сзади. Придерживайте ногу до установки поперечины.
 
-**DE** · Führe das hintere Ende der langen Achse in den kurzen schwarzen Hebel. Halte das Bein bis zum Einbau des Querbalkens fest.
+**DE** · Senke das Bein von oben ab. Richte die Gelenklöcher am kurzen schwarzen Verbinder hinten aus. Stütze das Bein bis zum Einbau des Querbalkens.
+
+![SPIK3R · 207](steps/spik3r-207.png)
+
+![SPIK3R · 207a](steps/spik3r-207a.png)
+
+### 208 / 398
+
+[PDF 50](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=50) · 2 × `3713-4`
+
+**EN** · Hold one red bush against each side of the pivot. The rear bush goes between the leg and the black link.
+
+**NB** · Hold en rød hylse på hver side av leddet. Den bakre hylsen skal mellom beinet og den svarte koblingen.
+
+**RU** · Приложите по красной втулке с каждой стороны шарнира. Задняя втулка должна оказаться между ногой и чёрной тягой.
+
+**DE** · Halte je eine rote Buchse an beide Seiten des Gelenks. Die hintere Buchse gehört zwischen Bein und schwarzen Verbinder.
+
+![SPIK3R · 208](steps/spik3r-208.png)
+
+![SPIK3R · 208a](steps/spik3r-208a.png)
+
+### 209 / 398
+
+[PDF 50](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=50) · 1 × `44294-71`
+
+**EN** · Feed the 7L axle from the rear through the black link, a bush, both leg beams and the other bush. Leave one hole sticking out at the front.
+
+**NB** · Før 7L-akslingen inn bakfra gjennom den svarte koblingen, en hylse, begge beinbjelkene og den andre hylsen. La ett hull stikke ut foran.
+
+**RU** · Проденьте ось 7L сзади через чёрную тягу, втулку, обе балки ноги и вторую втулку. Оставьте спереди одно деление оси.
+
+**DE** · Schiebe die 7L-Achse von hinten durch den schwarzen Verbinder, eine Buchse, beide Beinbalken und die andere Buchse. Lass vorne eine Lochbreite herausragen.
 
 ![SPIK3R · 209](steps/spik3r-209.png)
 
 ![SPIK3R · 209a](steps/spik3r-209a.png)
-
-![SPIK3R · 209b](steps/spik3r-209b.png)
 
 ### 210 / 398
 
@@ -3206,13 +3204,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 55](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=55) · 2 × `2780-0`
 
-**EN** · Fit two pins near the bend.
+**EN** · Push two black pins into the last two holes of the long arm, farthest from the bend.
 
-**NB** · Sett inn to tapper ved bøyen.
+**NB** · Trykk to svarte pinner inn i de to ytterste hullene på den lange armen, lengst fra vinkelen.
 
-**RU** · Вставьте два штифта у изгиба.
+**RU** · Вставьте два чёрных штифта в два крайних отверстия длинного плеча, дальше всего от угла.
 
-**DE** · Setze zwei Stifte am Knick ein.
+**DE** · Drücke zwei schwarze Stifte in die beiden äußersten Löcher des langen Arms, am weitesten vom Knick entfernt.
 
 ![SPIK3R · 220](steps/spik3r-220.png)
 
@@ -3264,13 +3262,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 55](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=55) · 2 × `2780-0`
 
-**EN** · Fit two pins near the bend.
+**EN** · Push two black pins into the last two holes of the long arm, farthest from the bend.
 
-**NB** · Sett inn to tapper ved bøyen.
+**NB** · Trykk to svarte pinner inn i de to ytterste hullene på den lange armen, lengst fra vinkelen.
 
-**RU** · Вставьте два штифта у изгиба.
+**RU** · Вставьте два чёрных штифта в два крайних отверстия длинного плеча, дальше всего от угла.
 
-**DE** · Setze zwei Stifte am Knick ein.
+**DE** · Drücke zwei schwarze Stifte in die beiden äußersten Löcher des langen Arms, am weitesten vom Knick entfernt.
 
 ![SPIK3R · 224](steps/spik3r-224.png)
 
@@ -3322,13 +3320,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 56](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=56) · 1 × `6558-1` · 1 × `4519-71`
 
-**EN** · Insert the short end of the blue pin at the bend. Push the axle through until two holes of length stick out beside the pin.
+**EN** · Count from the long end. Push the short end of the blue pin into hole 4. Leave two holes of axle sticking out on the pin side.
 
-**NB** · Sett den korte enden av den blå tappen i bøyen. Skyv akselen gjennom til to hull stikker ut ved tappen.
+**NB** · Tell fra den lange enden. Skyv den korte enden av den blå pinnen inn i hull 4. La to hull av akslingen stikke ut på samme side som pinnen.
 
-**RU** · Вставьте короткий конец синего штифта в изгиб. Проденьте ось так, чтобы со стороны штифта выступала длина двух отверстий.
+**RU** · Считайте от конца длинного плеча. Вставьте короткий конец синего штифта в четвёртое отверстие. Оставьте со стороны штифта два деления оси.
 
-**DE** · Stecke das kurze Ende des blauen Stifts in den Knick. Schiebe die Achse so weit durch, dass neben dem Stift zwei Löcher herausragen.
+**DE** · Zähle vom langen Ende aus. Drücke das kurze Ende des blauen Stifts in Loch 4. Lass die Achse auf der Stiftseite zwei Lochbreiten herausragen.
 
 ![SPIK3R · 228](steps/spik3r-228.png)
 
@@ -3468,13 +3466,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 56](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=56) · 1 × `6558-1` · 1 × `4519-71`
 
-**EN** · Insert the short end of the blue pin at the bend. Push the axle through until two holes of length stick out beside the pin.
+**EN** · Count from the long end. Push the short end of the blue pin into hole 4. Leave two holes of axle sticking out on the pin side.
 
-**NB** · Sett den korte enden av den blå tappen i bøyen. Skyv akselen gjennom til to hull stikker ut ved tappen.
+**NB** · Tell fra den lange enden. Skyv den korte enden av den blå pinnen inn i hull 4. La to hull av akslingen stikke ut på samme side som pinnen.
 
-**RU** · Вставьте короткий конец синего штифта в изгиб. Проденьте ось так, чтобы со стороны штифта выступала длина двух отверстий.
+**RU** · Считайте от конца длинного плеча. Вставьте короткий конец синего штифта в четвёртое отверстие. Оставьте со стороны штифта два деления оси.
 
-**DE** · Stecke das kurze Ende des blauen Stifts in den Knick. Schiebe die Achse so weit durch, dass neben dem Stift zwei Löcher herausragen.
+**DE** · Zähle vom langen Ende aus. Drücke das kurze Ende des blauen Stifts in Loch 4. Lass die Achse auf der Stiftseite zwei Lochbreiten herausragen.
 
 ![SPIK3R · 238](steps/spik3r-238.png)
 
@@ -3614,13 +3612,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 56](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=56) · 1 × `6558-1` · 1 × `4519-71`
 
-**EN** · Insert the short end of the blue pin at the bend. Push the axle through until two holes of length stick out beside the pin.
+**EN** · Count from the long end. Push the short end of the blue pin into hole 4. Leave two holes of axle sticking out on the pin side.
 
-**NB** · Sett den korte enden av den blå tappen i bøyen. Skyv akselen gjennom til to hull stikker ut ved tappen.
+**NB** · Tell fra den lange enden. Skyv den korte enden av den blå pinnen inn i hull 4. La to hull av akslingen stikke ut på samme side som pinnen.
 
-**RU** · Вставьте короткий конец синего штифта в изгиб. Проденьте ось так, чтобы со стороны штифта выступала длина двух отверстий.
+**RU** · Считайте от конца длинного плеча. Вставьте короткий конец синего штифта в четвёртое отверстие. Оставьте со стороны штифта два деления оси.
 
-**DE** · Stecke das kurze Ende des blauen Stifts in den Knick. Schiebe die Achse so weit durch, dass neben dem Stift zwei Löcher herausragen.
+**DE** · Zähle vom langen Ende aus. Drücke das kurze Ende des blauen Stifts in Loch 4. Lass die Achse auf der Stiftseite zwei Lochbreiten herausragen.
 
 ![SPIK3R · 248](steps/spik3r-248.png)
 
@@ -3760,13 +3758,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 56](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=56) · 1 × `6558-1` · 1 × `4519-71`
 
-**EN** · Insert the short end of the blue pin at the bend. Push the axle through until two holes of length stick out beside the pin.
+**EN** · Count from the long end. Push the short end of the blue pin into hole 4. Leave two holes of axle sticking out on the pin side.
 
-**NB** · Sett den korte enden av den blå tappen i bøyen. Skyv akselen gjennom til to hull stikker ut ved tappen.
+**NB** · Tell fra den lange enden. Skyv den korte enden av den blå pinnen inn i hull 4. La to hull av akslingen stikke ut på samme side som pinnen.
 
-**RU** · Вставьте короткий конец синего штифта в изгиб. Проденьте ось так, чтобы со стороны штифта выступала длина двух отверстий.
+**RU** · Считайте от конца длинного плеча. Вставьте короткий конец синего штифта в четвёртое отверстие. Оставьте со стороны штифта два деления оси.
 
-**DE** · Stecke das kurze Ende des blauen Stifts in den Knick. Schiebe die Achse so weit durch, dass neben dem Stift zwei Löcher herausragen.
+**DE** · Zähle vom langen Ende aus. Drücke das kurze Ende des blauen Stifts in Loch 4. Lass die Achse auf der Stiftseite zwei Lochbreiten herausragen.
 
 ![SPIK3R · 258](steps/spik3r-258.png)
 
@@ -4606,13 +4604,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 72](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=72) · 1 × `42610-71`
 
-**EN** · Press a small wheel onto the pin beside the ball.
+**EN** · Press a small wheel onto the post at the end farthest from the ball.
 
-**NB** · Trykk et lite hjul på tappen ved kulen.
+**NB** · Trykk et lite hjul på tappen i enden lengst fra kulen.
 
-**RU** · Наденьте маленькое колесо на штифт рядом с шариком.
+**RU** · Наденьте маленькое колесо на выступ на дальнем от шарика конце.
 
-**DE** · Drücke ein kleines Rad auf den Stift neben der Kugel.
+**DE** · Drücke ein kleines Rad auf den Zapfen am Ende, das am weitesten von der Kugel entfernt ist.
 
 ![SPIK3R · 315](steps/spik3r-315.png)
 
@@ -4622,13 +4620,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 72](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=72) · 1 × `42610-71`
 
-**EN** · Press a small wheel onto the pin beside the ball.
+**EN** · Press a small wheel onto the post at the end farthest from the ball.
 
-**NB** · Trykk et lite hjul på tappen ved kulen.
+**NB** · Trykk et lite hjul på tappen i enden lengst fra kulen.
 
-**RU** · Наденьте маленькое колесо на штифт рядом с шариком.
+**RU** · Наденьте маленькое колесо на выступ на дальнем от шарика конце.
 
-**DE** · Drücke ein kleines Rad auf den Stift neben der Kugel.
+**DE** · Drücke ein kleines Rad auf den Zapfen am Ende, das am weitesten von der Kugel entfernt ist.
 
 ![SPIK3R · 316](steps/spik3r-316.png)
 
@@ -4770,13 +4768,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 72](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=72) · 1 × `42610-71`
 
-**EN** · Press a small wheel onto the pin beside the ball.
+**EN** · Press a small wheel onto the post at the end farthest from the ball.
 
-**NB** · Trykk et lite hjul på tappen ved kulen.
+**NB** · Trykk et lite hjul på tappen i enden lengst fra kulen.
 
-**RU** · Наденьте маленькое колесо на штифт рядом с шариком.
+**RU** · Наденьте маленькое колесо на выступ на дальнем от шарика конце.
 
-**DE** · Drücke ein kleines Rad auf den Stift neben der Kugel.
+**DE** · Drücke ein kleines Rad auf den Zapfen am Ende, das am weitesten von der Kugel entfernt ist.
 
 ![SPIK3R · 326](steps/spik3r-326.png)
 
@@ -4786,13 +4784,13 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 72](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=72) · 1 × `42610-71`
 
-**EN** · Press a small wheel onto the pin beside the ball.
+**EN** · Press a small wheel onto the post at the end farthest from the ball.
 
-**NB** · Trykk et lite hjul på tappen ved kulen.
+**NB** · Trykk et lite hjul på tappen i enden lengst fra kulen.
 
-**RU** · Наденьте маленькое колесо на штифт рядом с шариком.
+**RU** · Наденьте маленькое колесо на выступ на дальнем от шарика конце.
 
-**DE** · Drücke ein kleines Rad auf den Stift neben der Kugel.
+**DE** · Drücke ein kleines Rad auf den Zapfen am Ende, das am weitesten von der Kugel entfernt ist.
 
 ![SPIK3R · 327](steps/spik3r-327.png)
 
@@ -5056,15 +5054,17 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 75](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=75)
 
-**EN** · Turn the cam gently by hand until the claws touch. Turn it back to open them.
+**EN** · With the EV3 off and the launcher empty, turn the cam gently until the red claw tips touch. Stop there. Turn it back to open the claws. The blue area shows their path.
 
-**NB** · Drei kammen forsiktig for hånd til klørne møtes. Drei tilbake for å åpne dem.
+**NB** · Med EV3 avslått og utskyteren tom dreier du kammen forsiktig til de røde klospissene møtes. Stopp der. Drei tilbake for å åpne klørne. Det blå feltet viser banen.
 
-**RU** · Осторожно поверните кулачок рукой до смыкания клешней. Поверните назад, чтобы раскрыть их.
+**RU** · Выключите EV3 и убедитесь, что пусковой механизм пуст. Осторожно поверните кулачок до касания красных концов клешней. Поверните кулачок обратно, чтобы раскрыть клешни. Голубая область показывает путь клешней.
 
-**DE** · Drehe die Nocke vorsichtig von Hand, bis sich die Scheren berühren. Drehe zurück, um sie zu öffnen.
+**DE** · Schalte den EV3 aus und leere den Werfer. Drehe die Nocke vorsichtig, bis sich die roten Spitzen berühren. Halte dort an. Drehe zurück, um die Scheren zu öffnen. Die blaue Fläche zeigt ihren Weg.
 
 ![SPIK3R · 345](steps/spik3r-345.png)
+
+![SPIK3R · 345a](steps/spik3r-345a.png)
 
 ## Infrared sensor · IR-sensor · ИК-датчик · Infrarotsensor
 
@@ -5730,15 +5730,17 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 86](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=86)
 
-**EN** · Slide the red block onto the free axle end up to the bush.
+**EN** · Slide the red block on until its outer face is flush with the axle tip. Leave a one-hole gap to the bush.
 
-**NB** · Skyv den røde klossen inn på den ledige akselenden til bøssingen.
+**NB** · Skyv den røde klossen på til utsiden flukter med akselenden. La det være ett hull mellom klossen og hylsen.
 
-**RU** · Наденьте красный блок на свободный конец оси до втулки.
+**RU** · Наденьте красный блок заподлицо с концом оси. Оставьте между блоком и втулкой зазор в одно деление.
 
-**DE** · Schiebe den roten Block auf das freie Achsende bis zur Buchse.
+**DE** · Schiebe den roten Verbinder bündig auf das Achsende. Lass eine Lochbreite Abstand zur Buchse.
 
 ![SPIK3R · 391](steps/spik3r-391.png)
+
+![SPIK3R · 391a](steps/spik3r-391a.png)
 
 ### 392 / 398
 
@@ -5802,15 +5804,17 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 [PDF 86](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=86)
 
-**EN** · Slide the red block onto the free axle end up to the bush.
+**EN** · Slide the red block on until its outer face is flush with the axle tip. Leave a one-hole gap to the bush.
 
-**NB** · Skyv den røde klossen inn på den ledige akselenden til bøssingen.
+**NB** · Skyv den røde klossen på til utsiden flukter med akselenden. La det være ett hull mellom klossen og hylsen.
 
-**RU** · Наденьте красный блок на свободный конец оси до втулки.
+**RU** · Наденьте красный блок заподлицо с концом оси. Оставьте между блоком и втулкой зазор в одно деление.
 
-**DE** · Schiebe den roten Block auf das freie Achsende bis zur Buchse.
+**DE** · Schiebe den roten Verbinder bündig auf das Achsende. Lass eine Lochbreite Abstand zur Buchse.
 
 ![SPIK3R · 396](steps/spik3r-396.png)
+
+![SPIK3R · 396a](steps/spik3r-396a.png)
 
 ### 397 / 398
 

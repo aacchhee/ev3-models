@@ -46,7 +46,7 @@ def pictures(plan, rows, frames):
         s = frame.step
         plates = [f"steps/spik3r-{n:03}.png"]
         views = plan.get("views", {}).get(s["id"], [])
-        count = len(views) + int("detail" in s)
+        count = len(views) + int("detail" in s) + int(s["id"] == "claw-test")
         plates += [f"steps/spik3r-{n:03}{chr(97+k)}.png" for k in range(count)]
         # The motor hub has its own angle but comes attached to the motor.
         parts = Counter("95658-15" if i == 4 else f"{rows[i][0]}-{rows[i][1]}" for i in s["refs"] if i != 5)
@@ -84,6 +84,61 @@ def manual(plan, data):
 
 def translated(item, delta):
     return [*item[:2], (np.array(item[2])+delta).tolist(), item[3]]
+
+
+def claw_path(library, rows, dest, fields, source, page):
+    """Project the two unloaded claws at equal scale from above."""
+    from PIL import Image, ImageDraw, PngImagePlugin
+    faces = {}
+    for i in range(307, 331):
+        part, _, xyz, basis = rows[i]
+        mesh = np.asarray(library.triangles(part + '.dat')).reshape(-1, 3)
+        faces[i] = (mesh @ np.reshape(basis, (3, 3)).T + xyz)[:, [0, 2]]
+    pivots = [np.asarray(rows[i][2])[[0, 2]] for i in (332, 331)]
+
+    def position(i, angle):
+        side = int(i >= 319)
+        c, s = np.cos(angle), np.sin(-angle if side else angle)
+        return (faces[i] - pivots[side]) @ [[c, -s], [s, c]] + pivots[side]
+
+    # Solve for first tooth contact on the plane of symmetry.
+    lo, hi = 0., np.pi / 4
+    for _ in range(32):
+        angle = (lo + hi) / 2
+        if position(317, angle)[:, 0].min() > 0:
+            lo = angle
+        else:
+            hi = angle
+    size = 1080
+    path = Image.new('RGB', (size, 840), 'white')
+    pen = ImageDraw.Draw(path)
+    origin = np.array([size // 2, 1080])
+    def paint(angle, cover=False):
+        for i in faces:
+            points = np.rint(position(i, angle)*1.86 + origin).astype(int)
+            ink = '#bce2f5' if cover else ('#c52630' if rows[i][1] == 4 else '#223444')
+            for triangle in points.reshape(-1, 6).tolist():
+                pen.polygon(triangle, fill=ink)
+    for angle in np.linspace(0, lo, 45):
+        paint(angle, True)
+    for x in range(0, size, 72):
+        pen.line((x, 0, x, 840), '#d8e5ec', 2)
+    for y in range(0, 840, 72):
+        pen.line((0, y, size, y), '#d8e5ec', 2)
+    result = Image.new('RGB', (size, 2556), 'white')
+    for j, angle in enumerate((0., lo/2, lo)):
+        panel = path.copy()
+        pen = ImageDraw.Draw(panel)
+        paint(angle)
+        for pivot in pivots:
+            x, y = pivot*1.86 + origin
+            pen.ellipse((x-16, y-16, x+16, y+16), fill='#ffffff', outline='#098454', width=7)
+        result.paste(panel, (0, j*858))
+    info = PngImagePlugin.PngInfo()
+    for k, v in {**fields, 'Source': source + '#page=' + str(page)}.items():
+        info.add_text(k, v)
+    result.save(dest, pnginfo=info)
+
 
 
 def run(args, work):
@@ -170,6 +225,8 @@ def run(args, work):
         if name in ("lift", "lid"):
             shifts.update({i: plan["lift"]["vector"] for i in plan["lift"]["refs"]})
         seated = parts_at(shifts)
+        if name == "claw-test":
+            claw_path(library, rows, destination/media[-1], fields, data["source"], s["page"])
         if "detail" in s:
             detail = s["detail"]
             section = [seated.get(i) for i in range(1, max(rows)+1)]
