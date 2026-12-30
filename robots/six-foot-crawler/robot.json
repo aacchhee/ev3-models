@@ -1,0 +1,9 @@
+{
+  "name": "Six-foot Crawler",
+  "guide": "illustrated",
+  "model": "cad/animals/geometry/models/fll-372/model.ldr",
+  "api": [
+    "six-foot-crawler"
+  ],
+  "inspiration": "fll-372"
+}

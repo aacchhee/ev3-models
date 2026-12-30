@@ -1,0 +1,40 @@
+{
+  "power": [
+    "Charge in place below ports 1–4. To replace the rechargeable battery or six backup AA cells, remove two half bushes and lift off the left side, then the EV3.",
+    "Lad under portene 1–4 uten å demontere. For å skifte det oppladbare batteriet eller seks AA-batterier, ta av to halvbøssinger og løft av venstre side, så EV3.",
+    "Заряжайте под портами 1–4 без разборки. Для замены аккумулятора или шести батареек AA снимите две полувтулки, левую сторону, затем EV3.",
+    "Lade am fertigen Modell unter den Anschlüssen 1–4. Um den Akku oder sechs AA-Ersatzzellen zu wechseln, ziehe zwei Halbbuchsen ab und nimm die linke Seite und dann den EV3 ab."
+  ],
+  "steps": [
+    {
+      "id": "caps-off",
+      "text": [
+        "Switch off. Unplug all leads at the EV3 and lay the ant on its right side.\nPull the two half bushes off the left ends of the eye axles.",
+        "Slå av. Koble fra alle ledninger ved EV3 og legg mauren på høyre side.\nTrekk de to halvbøssingene av venstre ende av øyeakslene.",
+        "Выключите питание. Отсоедините провода от EV3 и положите муравья на правый бок.\nСнимите две полувтулки с левых концов осей глаз.",
+        "Schalte aus. Löse die Kabel am EV3 und lege die Ameise auf die rechte Seite.\nZiehe die beiden Halbbuchsen links von den Augenachsen ab."
+      ],
+      "image": "guide/89.webp"
+    },
+    {
+      "id": "lift-side",
+      "text": [
+        "Hold the eyes and EV3. Pull the whole left side straight off, keeping the legs and gears together.",
+        "Hold øynene og EV3 fast. Trekk av hele venstre side med beina og tannhjulene samlet.",
+        "Придержите глаза и EV3. Снимите всю левую сторону вместе с лапами и шестернями.",
+        "Halte Augen und EV3 fest. Ziehe die ganze linke Seite mit Beinen und Zahnrädern gerade ab."
+      ],
+      "image": "guide/90.webp"
+    },
+    {
+      "id": "lift-brick",
+      "text": [
+        "Pull the EV3 off the four pins on the right. Change the battery.\nRefit the EV3, the left side and the half bushes in reverse order. Reconnect C, B and 4.",
+        "Trekk EV3 av de fire pinnene til høyre. Bytt batteri.\nSett EV3, venstre side og halvbøssingene tilbake i omvendt rekkefølge. Koble til C, B og 4.",
+        "Снимите EV3 с четырёх правых штифтов. Замените батарею.\nСоберите в обратном порядке блок EV3, левый бок и полувтулки. Подключите C, B и 4.",
+        "Ziehe den EV3 von den vier rechten Stiften ab. Wechsle den Akku.\nSetze EV3, linke Seite und Halbbuchsen in umgekehrter Reihenfolge ein. Verbinde C, B und 4 wieder."
+      ],
+      "image": "guide/91.webp"
+    }
+  ]
+}
