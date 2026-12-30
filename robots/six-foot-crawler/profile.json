@@ -1,0 +1,26 @@
+{
+  "id": "six-foot-crawler",
+  "group": "Brick Studio",
+  "author": "Brick Studio",
+  "url": "https://www.fllcasts.com/materials/372-anty-lego-mindstorms-robot-that-behaves-like-an-ant",
+  "kind": "ownModel",
+  "profiles": [
+    {
+      "id": "six-foot-crawler",
+      "name": "Six-foot Crawler",
+      "kit": 45544,
+      "lesson": "six-foot-crawler",
+      "ports": {
+        "B": "large",
+        "C": "large",
+        "4": "ultrasonic"
+      },
+      "optional": "",
+      "roles": {
+        "C": "left",
+        "B": "right",
+        "4": "ultrasonic"
+      }
+    }
+  ]
+}

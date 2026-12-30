@@ -1,28 +1,31 @@
-# Inventory comparison
+# Six-foot Crawler · Core Set 45544
 
-One EV3 Education Core 45544 plus one Resource Set 45560. Counts group the actual placements by LDraw design and colour. Cables and batteries are separate.
+120 rigid placements, one rechargeable battery and three black leads. Each of the three leads is 25 cm long. See [colours and steps](parts.md).
 
-| Design | Colour | Used | Stock | Extra |
-|---|---:|---:|---:|---:|
-| 2780 | 0 | 36 | 230 | 0 |
-| 32123 | 14 | 4 | 26 | 0 |
-| 32278 | 15 | 2 | 19 | 0 |
-| 32316 | 71 | 2 | 9 | 0 |
-| 32523 | 4 | 2 | 6 | 0 |
-| 32524 | 71 | 2 | 20 | 0 |
-| 32525 | 71 | 4 | 10 | 0 |
-| 32526 | 15 | 4 | 4 | 0 |
-| 32526 | 71 | 4 | 8 | 0 |
-| 3648 | 72 | 4 | 7 | 0 |
-| 3649 | 71 | 2 | 4 | 0 |
-| 3673 | 71 | 4 | 10 | 0 |
-| 3713 | 71 | 12 | 55 | 0 |
-| 3737 | 0 | 2 | 3 | 0 |
-| 41239 | 71 | 2 | 6 | 0 |
-| 43093 | 1 | 2 | 77 | 0 |
-| 44294 | 71 | 2 | 7 | 0 |
-| 4519 | 71 | 4 | 26 | 0 |
-| 6558 | 1 | 2 | 63 | 0 |
-| 95646 | 15 | 1 | 1 | 0 |
-| 95652 | 15 | 1 | 1 | 0 |
-| 95658 | 15 | 2 | 2 | 0 |
+Counts use [the set list and equivalent designs](../../../../../tools/routine-check/sets.json).
+
+| Design | Used | Stock | Missing |
+|---|---:|---:|---:|
+| 2780 | 42 | 60 | 0 |
+| 32009 | 2 | 4 | 0 |
+| 32123 | 4 | 10 | 0 |
+| 32140 | 2 | 6 | 0 |
+| 32278 | 2 | 6 | 0 |
+| 32316 | 2 | 4 | 0 |
+| 32523 | 10 | 18 | 0 |
+| 32524 | 2 | 4 | 0 |
+| 32525 | 4 | 4 | 0 |
+| 32526 | 6 | 6 | 0 |
+| 3648 | 4 | 4 | 0 |
+| 3649 | 2 | 2 | 0 |
+| 3673 | 4 | 10 | 0 |
+| 3713 | 8 | 10 | 0 |
+| 3737 | 2 | 2 | 0 |
+| 41239 | 4 | 6 | 0 |
+| 43093 | 4 | 20 | 0 |
+| 44294 | 2 | 5 | 0 |
+| 4519 | 4 | 14 | 0 |
+| 6558 | 6 | 30 | 0 |
+| 95646 | 1 | 1 | 0 |
+| 95652 | 1 | 1 | 0 |
+| 95658 | 2 | 2 | 0 |
