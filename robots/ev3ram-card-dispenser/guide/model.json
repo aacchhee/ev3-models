@@ -145,19 +145,19 @@
     },
     {
       "text": [
-        "Push the short end in first.",
-        "Skyv den korte enden inn først.",
-        "Вставьте коротким концом вперёд.",
-        "Schiebe das kurze Ende zuerst hinein."
+        "Push down from above, short end first.",
+        "Trykk ned ovenfra med den korte enden først.",
+        "Вставьте сверху коротким концом вниз.",
+        "Drücke von oben das kurze Ende zuerst hinein."
       ],
       "parts": "6558-1:2 32556-19:2"
     },
     {
       "text": [
-        "Push the short end in first.",
-        "Skyv den korte enden inn først.",
-        "Вставьте коротким концом вперёд.",
-        "Schiebe das kurze Ende zuerst hinein."
+        "Push down from above, short end first.",
+        "Trykk ned ovenfra med den korte enden først.",
+        "Вставьте сверху коротким концом вниз.",
+        "Drücke von oben das kurze Ende zuerst hinein."
       ],
       "parts": "6558-1:2"
     },
@@ -262,10 +262,10 @@
     },
     {
       "text": [
-        "Place the short beam on the pin.",
-        "Sett den korte bjelken på pinnen.",
-        "Установите короткую балку на штифт.",
-        "Setze den kurzen Balken auf den Stift."
+        "Fit the short beam. It can turn until step 31.",
+        "Fest den korte bjelken. Den kan vri seg fram til steg 31.",
+        "Наденьте короткую балку. До шага 31 она может поворачиваться.",
+        "Stecke den kurzen Balken auf. Bis Schritt 31 bleibt er drehbar."
       ],
       "parts": "32316-0:1"
     },
@@ -437,10 +437,10 @@
     },
     {
       "text": [
-        "Start at the corner by the panels from step 38.\nLower the blue pin into hole 3 of the black end beam.\nThe panel can still turn.",
-        "Start ved hjørnet nær panelene fra trinn 38.\nSenk den blå pinnen ned i hull 3 på den svarte endebjelken.\nPanelet kan fortsatt dreie.",
-        "Начните с угла у панелей из шага 38.\nОпустите синий штифт в отверстие 3 чёрной торцевой балки.\nПанель может поворачиваться.",
-        "Beginne an der Ecke bei den Verkleidungen aus Schritt 38.\nSenke den blauen Stift in Loch 3 des schwarzen Querbalkens.\nDie Verkleidung bleibt drehbar."
+        "Start at the corner by the panels from step 38.\nLower the blue pin into hole 3 of the black end beam.\nThis panel stays adjustable.",
+        "Start ved hjørnet nær panelene fra trinn 38.\nSenk den blå pinnen ned i hull 3 på den svarte endebjelken.\nDette panelet kan fortsatt justeres senere.",
+        "Начните с угла у панелей из шага 38.\nОпустите синий штифт в отверстие 3 чёрной торцевой балки.\nЭта панель останется подвижной.",
+        "Beginne an der Ecke bei den Verkleidungen aus Schritt 38.\nSenke den blauen Stift in Loch 3 des schwarzen Querbalkens.\nDieses Paneel bleibt verstellbar."
       ],
       "parts": ""
     },
@@ -1323,10 +1323,10 @@
     },
     {
       "text": [
-        "Hold the seven-hole beam between the sleeves.\nCount from the end nearest the sleeves. Line up hole 2 with the shaft hole.\nHold the beam until the grey block sits over it in step 141.",
-        "Hold sjuhullsbjelken mellom hylsene.\nTell fra enden nærmest hylsene. Legg hull 2 rett over akselhullet.\nHold bjelken til den grå klossen sitter over den i trinn 141.",
-        "Держите балку с семью отверстиями между втулками.\nСчитайте от конца у втулок. Совместите отверстие 2 с отверстием для оси.\nУдерживайте балку до установки над ней серого блока на шаге 141.",
-        "Halte den Siebenlochbalken zwischen die Hülsen.\nZähle vom Ende bei den Hülsen. Richte Loch 2 über dem Achsloch aus.\nHalte den Balken fest, bis der graue Block in Schritt 141 darüber sitzt."
+        "Count from the sleeve end.\nAlign hole 2 with the shaft hole. Hold until 141.",
+        "Tell fra enden med hylsene.\nRett hull 2 mot akselhullet. Hold til 141.",
+        "Считайте от конца со втулками.\nСовместите второе отверстие с отверстием для оси. Держите до шага 141.",
+        "Zähle vom Ende mit den Hülsen.\nRichte Loch 2 am Achsloch aus. Halte bis 141 fest."
       ],
       "parts": "32524-0:1"
     },
@@ -2188,10 +2188,10 @@
     },
     {
       "text": [
-        "Download deal.py from Model files at the bottom of this page. Open it in Brick Studio with Open code.\nUse FEED.md to fit the gate and ramp. Centre C and load from above.\nStart and press Centre. Hold 2 through the pause to skip.",
-        "Last ned deal.py fra Modellfiler nederst på denne siden. Åpne filen i Brick Studio med Åpne kode.\nFølg FEED.md for sperren og rampen. Rett opp C og legg i ovenfra.\nStart og trykk på midtknappen. Hold 2 gjennom pausen for å stå over.",
-        "Скачайте deal.py: ссылка «Файлы модели» внизу этой страницы. Откройте файл в Brick Studio кнопкой «Открыть код».\nПо FEED.md установите планку и спуск. Выровняйте C и загрузите сверху.\nЗапустите и нажмите центр. Для пропуска удерживайте 2 всю паузу.",
-        "Lade deal.py herunter, unter Modelldateien am Ende dieser Seite. Öffne die Datei in Brick Studio mit Code öffnen.\nMontiere Sperre und Rampe nach FEED.md. Stelle C gerade und lade von oben.\nStarte und drücke die Mitteltaste. Halte 2 zum Aussetzen über die Pause."
+        "Model files below → FEED.md.\nFit the gate and ramp first.\nOpen deal.py in Brick Studio. See Projects.",
+        "Modellfiler nederst → FEED.md.\nMonter sperra og rampa først.\nÅpne deal.py i Brick Studio. Se Prosjekter.",
+        "Файлы модели внизу → FEED.md.\nПоставьте заслонку и горку.\nОткройте deal.py в Brick Studio. См. проекты.",
+        "Modelldateien unten → FEED.md.\nMontiere zuerst Sperre und Rampe.\nÖffne deal.py in Brick Studio. Siehe Projekte."
       ],
       "parts": ""
     },
@@ -2207,10 +2207,10 @@
     },
     {
       "text": [
-        "Open both catches and replace the six AA batteries.",
-        "Åpne begge låsene og bytt de seks AA-batteriene.",
-        "Откройте обе защёлки и замените шесть батареек AA.",
-        "Öffne beide Rasten und wechsle die sechs AA-Batterien."
+        "Open both catches.\nMatch all six AA cells to the + and − signs inside.",
+        "Åpne begge låsene.\nFølg + og − i holderen for alle seks AA-batteriene.",
+        "Откройте обе защёлки.\nВставьте шесть батареек AA по меткам + и − внутри.",
+        "Öffne beide Riegel.\nSetze alle sechs AA-Zellen nach den Zeichen + und − im Fach ein."
       ],
       "parts": "",
       "optional": 1

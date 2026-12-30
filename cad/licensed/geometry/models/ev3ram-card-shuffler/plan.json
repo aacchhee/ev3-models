@@ -1562,16 +1562,16 @@
       ],
       "text": [
         [
-          "1 × Beam 2L"
+          "Pivot the tab. Point the cross hole away from the motor."
         ],
         [
-          "1 × Bjelke 2L"
+          "Drei den lille bjelken. Krysshullet skal vende bort fra motoren."
         ],
         [
-          "1 × Балка 2L"
+          "Поверните короткую балку крестовым отверстием от мотора."
         ],
         [
-          "1 × Träger 2L"
+          "Drehe den kurzen Balken mit dem Kreuzloch vom Motor weg."
         ]
       ],
       "eye": [
@@ -2365,16 +2365,16 @@
       ],
       "text": [
         [
-          "1 × Beam 2L"
+          "Pivot the tab. Point the cross hole along the rail, past its end."
         ],
         [
-          "1 × Bjelke 2L"
+          "Drei den lille bjelken langs skinna med krysshullet utenfor enden."
         ],
         [
-          "1 × Балка 2L"
+          "Поверните балку вдоль направляющей. Крестовое отверстие выступает за край."
         ],
         [
-          "1 × Träger 2L"
+          "Drehe den Balken längs zur Schiene. Das Kreuzloch ragt über das Ende hinaus."
         ]
       ],
       "eye": [
@@ -5347,16 +5347,20 @@
       ],
       "text": [
         [
-          "Check that both tyres turn freely."
+          "Push the half bush up to the rim.",
+          "Check both tyres turn freely."
         ],
         [
+          "Skyv den halve bøssingen inn til felgen.",
           "Sjekk at begge dekkene går fritt."
         ],
         [
-          "Проверьте, свободно ли вращаются обе шины."
+          "Сдвиньте полувтулку к ободу.",
+          "Проверьте свободное вращение обеих шин."
         ],
         [
-          "Prüfe, ob beide Reifen frei laufen."
+          "Schiebe die halbe Buchse bis an die Felge.",
+          "Beide Reifen müssen frei laufen."
         ]
       ],
       "eye": [
@@ -6242,16 +6246,16 @@
       ],
       "text": [
         [
-          "1 × Beam 2L"
+          "Pivot the tab. Point the cross hole away from the motor."
         ],
         [
-          "1 × Bjelke 2L"
+          "Drei den lille bjelken. Krysshullet skal vende bort fra motoren."
         ],
         [
-          "1 × Балка 2L"
+          "Поверните короткую балку крестовым отверстием от мотора."
         ],
         [
-          "1 × Träger 2L"
+          "Drehe den kurzen Balken mit dem Kreuzloch vom Motor weg."
         ]
       ],
       "eye": [
@@ -7045,16 +7049,16 @@
       ],
       "text": [
         [
-          "1 × Beam 2L"
+          "Pivot the tab. Point the cross hole along the rail, past its end."
         ],
         [
-          "1 × Bjelke 2L"
+          "Drei den lille bjelken langs skinna med krysshullet utenfor enden."
         ],
         [
-          "1 × Балка 2L"
+          "Поверните балку вдоль направляющей. Крестовое отверстие выступает за край."
         ],
         [
-          "1 × Träger 2L"
+          "Drehe den Balken längs zur Schiene. Das Kreuzloch ragt über das Ende hinaus."
         ]
       ],
       "eye": [
@@ -10000,16 +10004,20 @@
       ],
       "text": [
         [
-          "Check that both tyres turn freely."
+          "Push the half bush up to the rim.",
+          "Check both tyres turn freely."
         ],
         [
+          "Skyv den halve bøssingen inn til felgen.",
           "Sjekk at begge dekkene går fritt."
         ],
         [
-          "Проверьте, свободно ли вращаются обе шины."
+          "Сдвиньте полувтулку к ободу.",
+          "Проверьте свободное вращение обеих шин."
         ],
         [
-          "Prüfe, ob beide Reifen frei laufen."
+          "Schiebe die halbe Buchse bis an die Felge.",
+          "Beide Reifen müssen frei laufen."
         ]
       ],
       "eye": [
@@ -11713,16 +11721,20 @@
       ],
       "text": [
         [
-          "Keep the red collar on the side shown."
+          "Push in from the side opposite the touch sensor.",
+          "Keep the red collar on that side."
         ],
         [
-          "Hold den røde kragen på siden som er vist."
+          "Skyv inn fra siden motsatt trykksensoren.",
+          "La den røde kragen være på den siden."
         ],
         [
-          "Оставьте красный буртик штифта с показанной стороны."
+          "Вставьте со стороны, противоположной датчику касания.",
+          "Красный буртик остаётся с этой стороны."
         ],
         [
-          "Lass den roten Kragen des Stifts auf der gezeigten Seite."
+          "Drücke von der Seite gegenüber dem Berührungssensor ein.",
+          "Der rote Bund bleibt auf dieser Seite."
         ]
       ],
       "eye": [
@@ -11740,16 +11752,20 @@
       ],
       "text": [
         [
-          "Keep the red collar on the side shown."
+          "Push in from the side opposite the touch sensor.",
+          "Keep the red collar on that side."
         ],
         [
-          "Hold den røde kragen på siden som er vist."
+          "Skyv inn fra siden motsatt trykksensoren.",
+          "La den røde kragen være på den siden."
         ],
         [
-          "Оставьте красный буртик штифта с показанной стороны."
+          "Вставьте со стороны, противоположной датчику касания.",
+          "Красный буртик остаётся с этой стороны."
         ],
         [
-          "Lass den roten Kragen des Stifts auf der gezeigten Seite."
+          "Drücke von der Seite gegenüber dem Berührungssensor ein.",
+          "Der rote Bund bleibt auf dieser Seite."
         ]
       ],
       "eye": [
@@ -11768,16 +11784,20 @@
       ],
       "text": [
         [
-          "Keep the red collar on the side shown."
+          "Push in from the side opposite the touch sensor.",
+          "Keep the red collar on that side."
         ],
         [
-          "Hold den røde kragen på siden som er vist."
+          "Skyv inn fra siden motsatt trykksensoren.",
+          "La den røde kragen være på den siden."
         ],
         [
-          "Оставьте красный буртик штифта с показанной стороны."
+          "Вставьте со стороны, противоположной датчику касания.",
+          "Красный буртик остаётся с этой стороны."
         ],
         [
-          "Lass den roten Kragen des Stifts auf der gezeigten Seite."
+          "Drücke von der Seite gegenüber dem Berührungssensor ein.",
+          "Der rote Bund bleibt auf dieser Seite."
         ]
       ],
       "eye": [
@@ -11795,16 +11815,20 @@
       ],
       "text": [
         [
-          "Keep the red collar on the side shown."
+          "Push in from the side opposite the touch sensor.",
+          "Keep the red collar on that side."
         ],
         [
-          "Hold den røde kragen på siden som er vist."
+          "Skyv inn fra siden motsatt trykksensoren.",
+          "La den røde kragen være på den siden."
         ],
         [
-          "Оставьте красный буртик штифта с показанной стороны."
+          "Вставьте со стороны, противоположной датчику касания.",
+          "Красный буртик остаётся с этой стороны."
         ],
         [
-          "Lass den roten Kragen des Stifts auf der gezeigten Seite."
+          "Drücke von der Seite gegenüber dem Berührungssensor ein.",
+          "Der rote Bund bleibt auf dieser Seite."
         ]
       ],
       "eye": [
@@ -12618,22 +12642,22 @@
         [
           "35 cm · Touch sensor → 4",
           "Tip the frame to reach the socket.",
-          "Set it upright. Fit both gates as in FEED.md and try lesson.py in Projects."
+          "Set upright. Model files below → FEED.md. Fit both gates. Open code → lesson.py."
         ],
         [
           "35 cm · Trykksensor → 4",
           "Vipp rammen for å nå kontakten.",
-          "Sett den opp igjen. Fest begge sperrene som i FEED.md og prøv lesson.py i Prosjekter."
+          "Sett opp modellen. Modellfiler nederst → FEED.md. Monter begge sperrene. Åpne kode → lesson.py."
         ],
         [
           "35 см · Датчик касания → 4",
           "Наклоните раму, чтобы добраться до разъёма.",
-          "Поставьте раму прямо. По FEED.md закрепите обе планки и попробуйте lesson.py из проектов."
+          "Поставьте прямо. Файлы модели внизу → FEED.md. Поставьте обе заслонки. Открыть код → lesson.py."
         ],
         [
           "35 cm · Berührungssensor → 4",
           "Kippe den Rahmen, damit du die Buchse erreichst.",
-          "Stelle den Rahmen auf. Montiere beide Sperren nach FEED.md und teste lesson.py unter Projekte."
+          "Stelle das Modell auf. Modelldateien unten → FEED.md. Montiere beide Sperren. Code öffnen → lesson.py."
         ]
       ],
       "eye": [

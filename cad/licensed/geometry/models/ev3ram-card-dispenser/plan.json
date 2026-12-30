@@ -431,16 +431,16 @@
    ],
    "text": [
     [
-     "Push the short end in first."
+     "Push down from above, short end first."
     ],
     [
-     "Skyv den korte enden inn først."
+     "Trykk ned ovenfra med den korte enden først."
     ],
     [
-     "Вставьте коротким концом вперёд."
+     "Вставьте сверху коротким концом вниз."
     ],
     [
-     "Schiebe das kurze Ende zuerst hinein."
+     "Drücke von oben das kurze Ende zuerst hinein."
     ]
    ],
    "eye": [
@@ -472,16 +472,16 @@
    ],
    "text": [
     [
-     "Push the short end in first."
+     "Push down from above, short end first."
     ],
     [
-     "Skyv den korte enden inn først."
+     "Trykk ned ovenfra med den korte enden først."
     ],
     [
-     "Вставьте коротким концом вперёд."
+     "Вставьте сверху коротким концом вниз."
     ],
     [
-     "Schiebe das kurze Ende zuerst hinein."
+     "Drücke von oben das kurze Ende zuerst hinein."
     ]
    ],
    "eye": [
@@ -937,16 +937,16 @@
    ],
    "text": [
     [
-     "Place the short beam on the pin."
+     "Fit the short beam. It can turn until step 31."
     ],
     [
-     "Sett den korte bjelken på pinnen."
+     "Fest den korte bjelken. Den kan vri seg fram til steg 31."
     ],
     [
-     "Установите короткую балку на штифт."
+     "Наденьте короткую балку. До шага 31 она может поворачиваться."
     ],
     [
-     "Setze den kurzen Balken auf den Stift."
+     "Stecke den kurzen Balken auf. Bis Schritt 31 bleibt er drehbar."
     ]
    ],
    "eye": [
@@ -1747,22 +1747,22 @@
     [
      "Start at the corner by the panels from step 38.",
      "Lower the blue pin into hole 3 of the black end beam.",
-     "The panel can still turn."
+     "This panel stays adjustable."
     ],
     [
      "Start ved hjørnet nær panelene fra trinn 38.",
      "Senk den blå pinnen ned i hull 3 på den svarte endebjelken.",
-     "Panelet kan fortsatt dreie."
+     "Dette panelet kan fortsatt justeres senere."
     ],
     [
      "Начните с угла у панелей из шага 38.",
      "Опустите синий штифт в отверстие 3 чёрной торцевой балки.",
-     "Панель может поворачиваться."
+     "Эта панель останется подвижной."
     ],
     [
      "Beginne an der Ecke bei den Verkleidungen aus Schritt 38.",
      "Senke den blauen Stift in Loch 3 des schwarzen Querbalkens.",
-     "Die Verkleidung bleibt drehbar."
+     "Dieses Paneel bleibt verstellbar."
     ]
    ],
    "eye": [
@@ -7834,24 +7834,20 @@
    ],
    "text": [
     [
-     "Hold the seven-hole beam between the sleeves.",
-     "Count from the end nearest the sleeves. Line up hole 2 with the shaft hole.",
-     "Hold the beam until the grey block sits over it in step 141."
+     "Count from the sleeve end.",
+     "Align hole 2 with the shaft hole. Hold until 141."
     ],
     [
-     "Hold sjuhullsbjelken mellom hylsene.",
-     "Tell fra enden nærmest hylsene. Legg hull 2 rett over akselhullet.",
-     "Hold bjelken til den grå klossen sitter over den i trinn 141."
+     "Tell fra enden med hylsene.",
+     "Rett hull 2 mot akselhullet. Hold til 141."
     ],
     [
-     "Держите балку с семью отверстиями между втулками.",
-     "Считайте от конца у втулок. Совместите отверстие 2 с отверстием для оси.",
-     "Удерживайте балку до установки над ней серого блока на шаге 141."
+     "Считайте от конца со втулками.",
+     "Совместите второе отверстие с отверстием для оси. Держите до шага 141."
     ],
     [
-     "Halte den Siebenlochbalken zwischen die Hülsen.",
-     "Zähle vom Ende bei den Hülsen. Richte Loch 2 über dem Achsloch aus.",
-     "Halte den Balken fest, bis der graue Block in Schritt 141 darüber sitzt."
+     "Zähle vom Ende mit den Hülsen.",
+     "Richte Loch 2 am Achsloch aus. Halte bis 141 fest."
     ]
    ],
    "eye": [
@@ -21693,24 +21689,24 @@
    "refs": [],
    "text": [
     [
-     "Download deal.py from Model files at the bottom of this page. Open it in Brick Studio with Open code.",
-     "Use FEED.md to fit the gate and ramp. Centre C and load from above.",
-     "Start and press Centre. Hold 2 through the pause to skip."
+     "Model files below → FEED.md.",
+     "Fit the gate and ramp first.",
+     "Open deal.py in Brick Studio. See Projects."
     ],
     [
-     "Last ned deal.py fra Modellfiler nederst på denne siden. Åpne filen i Brick Studio med Åpne kode.",
-     "Følg FEED.md for sperren og rampen. Rett opp C og legg i ovenfra.",
-     "Start og trykk på midtknappen. Hold 2 gjennom pausen for å stå over."
+     "Modellfiler nederst → FEED.md.",
+     "Monter sperra og rampa først.",
+     "Åpne deal.py i Brick Studio. Se Prosjekter."
     ],
     [
-     "Скачайте deal.py: ссылка «Файлы модели» внизу этой страницы. Откройте файл в Brick Studio кнопкой «Открыть код».",
-     "По FEED.md установите планку и спуск. Выровняйте C и загрузите сверху.",
-     "Запустите и нажмите центр. Для пропуска удерживайте 2 всю паузу."
+     "Файлы модели внизу → FEED.md.",
+     "Поставьте заслонку и горку.",
+     "Откройте deal.py в Brick Studio. См. проекты."
     ],
     [
-     "Lade deal.py herunter, unter Modelldateien am Ende dieser Seite. Öffne die Datei in Brick Studio mit Code öffnen.",
-     "Montiere Sperre und Rampe nach FEED.md. Stelle C gerade und lade von oben.",
-     "Starte und drücke die Mitteltaste. Halte 2 zum Aussetzen über die Pause."
+     "Modelldateien unten → FEED.md.",
+     "Montiere zuerst Sperre und Rampe.",
+     "Öffne deal.py in Brick Studio. Siehe Projekte."
     ]
    ],
    "eye": [
@@ -21764,16 +21760,20 @@
    "refs": [],
    "text": [
     [
-     "Open both catches and replace the six AA batteries."
+     "Open both catches.",
+     "Match all six AA cells to the + and − signs inside."
     ],
     [
-     "Åpne begge låsene og bytt de seks AA-batteriene."
+     "Åpne begge låsene.",
+     "Følg + og − i holderen for alle seks AA-batteriene."
     ],
     [
-     "Откройте обе защёлки и замените шесть батареек AA."
+     "Откройте обе защёлки.",
+     "Вставьте шесть батареек AA по меткам + и − внутри."
     ],
     [
-     "Öffne beide Rasten und wechsle die sechs AA-Batterien."
+     "Öffne beide Riegel.",
+     "Setze alle sechs AA-Zellen nach den Zeichen + und − im Fach ein."
     ]
    ],
    "eye": [
