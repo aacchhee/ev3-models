@@ -1648,25 +1648,25 @@ Page 31 of the author's guide.
 
 **EN**
 
-1. Lay the robot upside down on its white beams.
+1. Rest the robot upside down on the four long blue pins.
 2. Push a light grey joint half onto each upright axle, ball end up.
 3. Stop after 8 mm: four holes of the axle stay visible above the black U-shaped beam.
 
 **NB**
 
-1. Legg roboten opp ned på de hvite bjelkene.
+1. Legg roboten opp ned på de fire lange blå pinnene.
 2. Skyv en lysegrå leddhalvdel ned på hver av de loddrette akslingene, med kulen opp.
 3. Stopp etter 8 mm: Fire hull av akslingen er fortsatt synlige over den svarte U-formede bjelken.
 
 **RU**
 
-1. Положите робота вверх дном на белые балки.
+1. Переверните робота и поставьте его на четыре длинных синих штифта.
 2. На каждую вертикальную ось наденьте светло-серую половину шарнира шариком вверх.
 3. Остановитесь через 8 мм: над чёрной П-образной балкой остаётся виден участок оси длиной в четыре отверстия.
 
 **DE**
 
-1. Lege den Roboter kopfüber auf seine weißen Balken.
+1. Stelle den Roboter kopfüber auf die vier langen blauen Stifte.
 2. Stecke auf jede senkrechte Achse eine hellgraue Gelenkhälfte, die Kugel nach oben.
 3. Höre nach 8 mm auf: Über dem schwarzen U-Balken bleiben vier Löcher der Achse sichtbar.
 
