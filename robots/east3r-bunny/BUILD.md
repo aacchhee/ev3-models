@@ -10,33 +10,33 @@
 
 **EN**
 
-Two large motors drive the rabbit. The medium motor tips the head and its long ears. Two black 5L side beams and their braces replace the fork and bushes so the gears can turn. A small gear turns a larger one to slow the nod.
+Two large motors push the hind legs. The medium motor tips the head and its long ears. A small gear turns a larger one to slow the nod.
 
-Best with the rechargeable battery. You charge it in the finished robot, through the socket below ports 1 to 4. 6 AA batteries also fit, but some parts must come off to change them.
+Best with the rechargeable battery. You charge it in the finished robot, through the socket below ports 1 to 4. 6 AA batteries also fit. To change them, unplug the three cables and lift the EV3 off as shown in Change the batteries.
 
 Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Redrawn by Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · We raised the EV3 by one hole for the battery and adapted the ear supports. Two side beams replace the fork to clear the gears.
 
 **NB**
 
-To store motorer driver kaninen. Den mellomstore motoren vipper hodet og de lange ørene. To svarte 5L-bjelker på sidene med avstivere erstatter gaffelen og hylsene slik at tannhjulene kan dreie. Et lite tannhjul driver et større, så kaninen nikker langsomt.
+To store motorer driver bakbeina. Den mellomstore motoren vipper hodet og de lange ørene. Et lite tannhjul driver et større, så kaninen nikker langsomt.
 
-Det oppladbare batteriet passer best. Du lader det i den ferdige roboten, i kontakten under port 1 til 4. 6 AA-batterier passer også, men noen deler må av når du bytter dem.
+Det oppladbare batteriet passer best. Du lader det i den ferdige roboten, i kontakten under port 1 til 4. 6 AA-batterier passer også. Når du skal bytte dem, trekker du ut de tre kablene og løfter av EV3-en som vist i Bytt batterier.
 
 Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Tegnet på nytt av Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · Vi løftet EV3-en ett hull for å gi plass til batteriet og tilpasset ørefestene. To sidebjelker erstatter gaffelen for å gi plass til tannhjulene.
 
 **RU**
 
-Два больших мотора приводят кролика в движение. Средний мотор наклоняет голову вместе с длинными ушами. Вместо вилки и втулок мы поставили по бокам две чёрные балки 5L с распорками, чтобы шестерни могли вращаться. Маленькая шестерня вращает большую, поэтому кролик кивает медленно.
+Два больших мотора двигают задние лапы. Средний мотор наклоняет голову вместе с длинными ушами. Маленькая шестерня вращает большую, поэтому кролик кивает медленно.
 
-Лучше всего подходит аккумулятор. Его можно заряжать прямо в роботе через гнездо под портами 1–4. 6 батареек AA тоже подходят, но для их замены придётся снять несколько деталей.
+Лучше всего подходит аккумулятор. Его можно заряжать прямо в роботе через гнездо под портами 1–4. 6 батареек AA тоже подходят. Для замены отсоедините три кабеля и снимите блок EV3, как показано в разделе «Замена батареек».
 
 Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Перерисовано Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · Мы подняли EV3 на одно отверстие для батареи и изменили крепления ушей. Чтобы освободить место для шестерён, мы заменили вилку двумя боковыми балками.
 
 **DE**
 
-Zwei große Motoren treiben das Kaninchen an. Der mittlere Motor neigt den Kopf mitsamt den langen Ohren. Zwei schwarze 5L-Seitenbalken mit Streben ersetzen Gabel und Buchsen, damit die Zahnräder frei laufen. Ein kleines Zahnrad treibt ein größeres an. So nickt das Kaninchen langsam.
+Zwei große Motoren treiben die Hinterbeine an. Der mittlere Motor neigt den Kopf mitsamt den langen Ohren. Ein kleines Zahnrad treibt ein größeres an. So nickt das Kaninchen langsam.
 
-Am besten passt der Akku. Du lädst ihn im fertigen Roboter, die Buchse liegt unter den Anschlüssen 1 bis 4. 6 AA-Batterien passen auch, aber zum Wechseln müssen einige Teile ab.
+Am besten passt der Akku. Du lädst ihn im fertigen Roboter, die Buchse liegt unter den Anschlüssen 1 bis 4. 6 AA-Batterien passen auch. Zum Wechseln ziehst du die drei Kabel ab und hebst den EV3 ab, wie unter Batterien wechseln gezeigt.
 
 Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet von Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · Wir haben den EV3 für den Akku um ein Loch angehoben und die Ohrhalter angepasst. Zwei seitliche Balken ersetzen die Gabel und lassen den Zahnrädern Platz.
 
@@ -57,7 +57,7 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **NB**
 
-1. La alle motorene være frakoblet. Skyv den grå 3L-akslingen ett hull inn i den mellomstore motoren.
+1. La alle motorene være frakoblet. Skyv den grå 3L-akselen ett hull inn i den mellomstore motoren.
 2. La to hull stikke ut.
 
 **RU**
@@ -85,8 +85,8 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **NB**
 
-1. Skyv det beige tannhjulet med 12 tenner på akslingen med tennene bort fra motoren.
-2. La litt over et halvt hull av akslingen stikke ut ytterst.
+1. Skyv det beige tannhjulet med 12 tenner på akselen med tennene bort fra motoren.
+2. La litt over et halvt hull av akselen stikke ut ytterst.
 
 **RU**
 
@@ -1466,11 +1466,11 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **EN**
 
-1. On each side, push a red 2L axle halfway into the free cross hole at the short end of the bent rail.
+1. On each side, push a red 2L axle halfway into the free cross hole at the short end of the bent beam.
 
 **NB**
 
-1. På hver side skyver du en rød 2L-aksling halvveis inn i det ledige krysshullet i den korte enden av den vinklede skinnen.
+1. På hver side skyver du en rød 2L-aksel halvveis inn i det ledige krysshullet i den korte enden av vinkelbjelken.
 
 **RU**
 
@@ -1478,7 +1478,7 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **DE**
 
-1. Schiebe auf jeder Seite eine rote 2L-Achse halb in das freie Kreuzloch am kurzen Ende des gebogenen Balkens.
+1. Schiebe auf jeder Seite eine rote 2L-Achse halb in das freie Kreuzloch am kurzen Ende des Winkelbalkens.
 
 ### 63
 
@@ -1566,7 +1566,7 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **NB**
 
-1. Skyv 9L-akslingen gjennom de midterste hullene og tannhjulet. La to hull stikke ut på hver side.
+1. Skyv 9L-akselen gjennom de midterste hullene og tannhjulet. La to hull stikke ut på hver side.
 
 **RU**
 
@@ -1590,7 +1590,7 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **NB**
 
-1. Skyv en svart 5L-bjelke på hver ende av akslingen gjennom hull 2. La ett hull av akslingen stikke ut på hver side.
+1. Skyv en svart 5L-bjelke på hver ende av akselen gjennom hull 2. La ett hull av akselen stikke ut på hver side.
 
 **RU**
 
@@ -1615,7 +1615,7 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **NB**
 
-1. Vend de runde hullene mot de svarte pinnene. Skyv blokkene inn til de flukter med akselenden.
+1. Vend de runde hullene mot de svarte pinnene. Skyv klossene inn til de flukter med akselenden.
 2. 5L-bjelkene skal fortsatt kunne svinge fritt.
 
 **RU**
@@ -1688,7 +1688,7 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **NB**
 
-1. Trykk en svart pinne halvveis inn i hver 5L-bjelke fra utsiden. Bruk hull 2 fra enden lengst fra akslingen.
+1. Trykk en svart pinne halvveis inn i hver 5L-bjelke fra utsiden. Bruk hull 2 fra enden lengst fra akselen.
 
 **RU**
 
@@ -1757,7 +1757,7 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 **NB**
 
 1. Før tannhjulene forsiktig i inngrep.
-2. Plasser hver blå pinne ved siden av en rød aksling.
+2. Plasser hver blå pinne ved siden av en rød aksel.
 3. Hold begge sider til de korte koblingene er på plass i trinn 75.
 
 **RU**
@@ -1788,7 +1788,7 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **NB**
 
-1. Trykk hver svarte kobling på en rød aksling og den blå pinnen ved siden av. Sett krysshullet på akslingen.
+1. Trykk hver svarte kobling på en rød aksel og den blå pinnen ved siden av. Sett krysshullet på akselen.
 
 **RU**
 
@@ -1810,7 +1810,7 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **NB**
 
-1. Tell to hull ned fra den røde akslingen og to ned fra den blå pinnen på hver side. Trykk en svart pinne inn i hvert av disse hullene.
+1. Tell to hull ned fra den røde akselen og to ned fra den blå pinnen på hver side. Trykk en svart pinne inn i hvert av disse hullene.
 
 **RU**
 
@@ -3662,19 +3662,19 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **EN**
 
-1. Slide the bend onto the motor axle. Click both pegs into the long arm.
+1. Slide the cross hole at the end of the short arm onto the motor axle. Click both pegs into the long arm.
 
 **NB**
 
-1. Tre knekken på motorakselen. Klikk begge tappene inn i den lange armen.
+1. Tre krysshullet i enden av den korte armen på motorakselen. Klikk begge tappene inn i den lange armen.
 
 **RU**
 
-1. Наденьте сгиб на ось мотора. Вставьте оба выступа в длинное плечо.
+1. Наденьте короткое плечо крестовым отверстием на его конце на ось мотора. Вставьте оба выступа в длинное плечо.
 
 **DE**
 
-1. Schiebe den Knick auf die Motorachse. Drücke beide Zapfen in den langen Arm.
+1. Schiebe das Kreuzloch am Ende des kurzen Arms auf die Motorachse. Drücke beide Zapfen in den langen Arm.
 
 ### 160
 
@@ -3976,19 +3976,19 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **EN**
 
-1. Slide the bend onto the motor axle. Click both pegs into the long arm.
+1. Slide the cross hole at the end of the short arm onto the motor axle. Click both pegs into the long arm.
 
 **NB**
 
-1. Tre knekken på motorakselen. Klikk begge tappene inn i den lange armen.
+1. Tre krysshullet i enden av den korte armen på motorakselen. Klikk begge tappene inn i den lange armen.
 
 **RU**
 
-1. Наденьте сгиб на ось мотора. Вставьте оба выступа в длинное плечо.
+1. Наденьте короткое плечо крестовым отверстием на его конце на ось мотора. Вставьте оба выступа в длинное плечо.
 
 **DE**
 
-1. Schiebe den Knick auf die Motorachse. Drücke beide Zapfen in den langen Arm.
+1. Schiebe das Kreuzloch am Ende des kurzen Arms auf die Motorachse. Drücke beide Zapfen in den langen Arm.
 
 ### 174
 
@@ -4327,18 +4327,22 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 **EN**
 
 1. Lay two 5L beams across the rails. They raise the EV3 one hole for the rechargeable battery.
+2. They stay loose until step 190.
 
 **NB**
 
 1. Legg to 5L-bjelker på tvers. De løfter EV3-en ett hull for det oppladbare batteriet.
+2. De ligger løst til trinn 190.
 
 **RU**
 
 1. Положите поперёк две балки 5L. Они поднимают EV3 на одно отверстие для аккумулятора.
+2. До шага 190 они лежат свободно.
 
 **DE**
 
 1. Lege zwei 5L-Balken quer auf die Träger. Sie heben den EV3 für den Akku um ein Loch an.
+2. Sie liegen bis Schritt 190 lose.
 
 ### 190
 
@@ -4510,7 +4514,7 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **EN**
 
-1. Switch off the EV3. Press each latch and unplug the leads at the EV3.
+1. Switch off the EV3. Press each latch and unplug the cables at the EV3.
 
 **NB**
 

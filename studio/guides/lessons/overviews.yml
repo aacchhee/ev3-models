@@ -218,9 +218,8 @@ droidbot-model-c:
   - ["The gyro measures how far the robot turns.", "Gyrosensoren måler hvor mye roboten svinger.", "Гироскоп измеряет угол поворота робота.", "Der Kreisel misst, wie weit sich der Roboter dreht."]
   - ["Two medium motors turn the red sockets on top. Leave them empty for this program.", "To mellomstore motorer dreier de røde uttakene på toppen. La dem stå tomme i dette programmet.", "Два средних мотора вращают верхние красные гнёзда. Для программы оставьте их пустыми.", "Zwei mittlere Motoren drehen die roten Aufnahmen oben. Lass sie für dieses Programm frei."]
 east3r-bunny:
-  - ["Two large motors drive the rabbit.", "To store motorer driver kaninen.", "Два больших мотора приводят кролика в движение.", "Zwei große Motoren treiben das Kaninchen an."]
+  - ["Two large motors push the hind legs.", "To store motorer driver bakbeina.", "Два больших мотора двигают задние лапы.", "Zwei große Motoren treiben die Hinterbeine an."]
   - ["The medium motor tips the head and its long ears.", "Den mellomstore motoren vipper hodet og de lange ørene.", "Средний мотор наклоняет голову вместе с длинными ушами.", "Der mittlere Motor neigt den Kopf mitsamt den langen Ohren."]
-  - ["Two black 5L side beams and their braces replace the fork and bushes so the gears can turn.", "To svarte 5L-bjelker på sidene med avstivere erstatter gaffelen og hylsene slik at tannhjulene kan dreie.", "Вместо вилки и втулок мы поставили по бокам две чёрные балки 5L с распорками, чтобы шестерни могли вращаться.", "Zwei schwarze 5L-Seitenbalken mit Streben ersetzen Gabel und Buchsen, damit die Zahnräder frei laufen."]
   - ["A small gear turns a larger one to slow the nod.", "Et lite tannhjul driver et større, så kaninen nikker langsomt.", "Маленькая шестерня вращает большую, поэтому кролик кивает медленно.", "Ein kleines Zahnrad treibt ein größeres an. So nickt das Kaninchen langsam."]
 ev3d4:
   - ["Two large motors turn the wheels in the side feet.", "To store motorer driver hjulene i sideføttene.", "Два больших мотора вращают колёса в боковых опорах.", "Zwei große Motoren treiben die Räder in den Seitenfüßen an."]

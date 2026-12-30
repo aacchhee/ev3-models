@@ -1,16 +1,16 @@
 {
  "power": [
-  "Best with the rechargeable battery. You charge it in the finished robot, through the socket below ports 1 to 4. 6 AA batteries also fit, but some parts must come off to change them.",
-  "Det oppladbare batteriet passer best. Du lader det i den ferdige roboten, i kontakten under port 1 til 4. 6 AA-batterier passer også, men noen deler må av når du bytter dem.",
-  "Лучше всего подходит аккумулятор. Его можно заряжать прямо в роботе через гнездо под портами 1–4. 6 батареек AA тоже подходят, но для их замены придётся снять несколько деталей.",
-  "Am besten passt der Akku. Du lädst ihn im fertigen Roboter, die Buchse liegt unter den Anschlüssen 1 bis 4. 6 AA-Batterien passen auch, aber zum Wechseln müssen einige Teile ab."
+  "Best with the rechargeable battery. You charge it in the finished robot, through the socket below ports 1 to 4. 6 AA batteries also fit. To change them, unplug the three cables and lift the EV3 off as shown in Change the batteries.",
+  "Det oppladbare batteriet passer best. Du lader det i den ferdige roboten, i kontakten under port 1 til 4. 6 AA-batterier passer også. Når du skal bytte dem, trekker du ut de tre kablene og løfter av EV3-en som vist i Bytt batterier.",
+  "Лучше всего подходит аккумулятор. Его можно заряжать прямо в роботе через гнездо под портами 1–4. 6 батареек AA тоже подходят. Для замены отсоедините три кабеля и снимите блок EV3, как показано в разделе «Замена батареек».",
+  "Am besten passt der Akku. Du lädst ihn im fertigen Roboter, die Buchse liegt unter den Anschlüssen 1 bis 4. 6 AA-Batterien passen auch. Zum Wechseln ziehst du die drei Kabel ab und hebst den EV3 ab, wie unter Batterien wechseln gezeigt."
  ],
  "steps": [
   {
    "id": "release",
    "image": "guide/196.webp",
    "text": [
-    "Switch off the EV3. Press each latch and unplug the leads at the EV3.",
+    "Switch off the EV3. Press each latch and unplug the cables at the EV3.",
     "Slå av EV3-en. Trykk på låsene og trekk ut kablene på EV3-en.",
     "Выключите EV3. Нажмите на защёлки и отсоедините кабели от блока EV3.",
     "Schalte den EV3 aus. Drücke auf die Rastnasen und ziehe die Kabel am EV3 ab."
