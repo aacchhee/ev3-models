@@ -101,3 +101,7 @@ six-foot-crawler:
   colour: red
   text: ["Our own design, checked in CAD, not built yet. Check both foot cycles by hand.", "Vår egen modell, kontrollert i CAD, ennå ikke bygd. Sjekk begge sider for hånd.", "Наша разработка, проверена в САПР, ещё не собрана. Проверьте обе стороны вручную.", "Unser eigener Entwurf, im CAD geprüft, noch nicht gebaut. Prüfe beide Seiten von Hand."]
   models: [six-foot-crawler]
+three-axis-grabber:
+  colour: red
+  text: ["Our own design, checked in CAD, not built yet. Test the grip with soft paper first.", "Vår egen modell, kontrollert i CAD, ennå ikke bygd. Prøv grepet med mykt papir først.", "Наша разработка, проверена в САПР, ещё не собрана. Сначала проверьте захват на мягкой бумаге.", "Unser eigener Entwurf, im CAD geprüft, noch nicht gebaut. Teste den Griff zuerst mit weichem Papier."]
+  models: [three-axis-grabber]

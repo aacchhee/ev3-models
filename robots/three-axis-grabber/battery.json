@@ -1,0 +1,20 @@
+{
+  "power": [
+    "Charge below ports 1–4 with everything in place. For the rechargeable battery or six backup AA cells, lift off the moving jaw with its motor as shown at the end.",
+    "Lad under portene 1–4 med alt på plass. For å bytte det oppladbare batteriet eller seks AA-batterier, løft av den bevegelige kjeven med motor som vist til slutt.",
+    "Заряжайте под портами 1–4 без разборки. Для замены аккумулятора или шести батареек AA снимите подвижную губку с мотором, как показано в конце.",
+    "Lade unter den Anschlüssen 1–4 am fertigen Modell. Für den Akku oder die sechs AA-Ersatzzellen nimm die bewegliche Backe samt Motor ab, wie am Ende gezeigt."
+  ],
+  "steps": [
+    {
+      "id": "change",
+      "text": [
+        "Switch off. Unplug A and B at the EV3 and turn the robot over on the towels.\nPull the moving jaw unit straight up. Change the battery.\nPress it back onto the middle holes and reconnect A and B.",
+        "Slå av. Koble fra A og B ved EV3 og snu roboten på håndklærne.\nTrekk delen med den bevegelige kjeven rett opp. Bytt batteri.\nTrykk den på de midterste hullene igjen og koble til A og B.",
+        "Выключите питание. Отсоедините A и B от EV3 и переверните робота на полотенца.\nСнимите узел подвижной губки строго вверх. Замените батарею.\nВставьте узел в средние отверстия и подключите A и B.",
+        "Schalte aus. Löse A und B am EV3 und drehe den Roboter auf die Handtücher.\nZiehe die bewegliche Backe samt Motor gerade hoch. Wechsle den Akku.\nDrücke sie wieder in die mittleren Löcher und schließe A und B an."
+      ],
+      "image": "guide/119.webp"
+    }
+  ]
+}

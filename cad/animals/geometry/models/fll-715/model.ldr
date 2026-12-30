@@ -1,255 +1,455 @@
 0 Three-axis Grabber
 0 Name: model.ldr
 0 Author: Brick Studio
-0 // Design: Brick Studio
-0 Our own design. Model inspired by Fllcasts.
-0 // You need sets 45544 and 45560 and three 25 cm cables and one 35 cm cable. Put the battery into the EV3 now. The front is the end with ports 1–4. Left and right are the robot's own sides, seen from behind.
+0 // Model inspired by FLLCasts
+0 !BRICKSTUDIO ID 1
 1 15 0 0 0 1 0 0 0 1 0 0 0 1 95646.dat
 0 STEP
-0 // Each side of the EV3 has two groups of five holes. In each group push a black pin into the top corner hole and one into the hole below it.
-1 0 90 0 -80 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 90 20 -80 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 90 0 80 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 90 20 80 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -90 0 -80 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -90 20 -80 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -90 0 80 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -90 20 80 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 182
+1 71 -100 -40 0 0 -1 0 1 0 0 0 0 1 64179.dat
 0 STEP
-0 // Press a dark grey cross block onto each pair of pins. The cross hole is at the bottom and runs from front to rear.
-1 72 100 20 -80 0 0 1 0 -1 0 1 0 0 42003.dat
-1 72 100 20 80 0 0 1 0 -1 0 1 0 0 42003.dat
-1 72 -100 20 -80 0 0 1 0 -1 0 1 0 0 42003.dat
-1 72 -100 20 80 0 0 1 0 -1 0 1 0 0 42003.dat
-0 STEP
-0 // Build two mirrored front legs. Count a white double bent beam from the end of its short part. Push black pins into holes 2 and 3. Press on a grey 9L beam with its first two holes. It makes the short part longer.
-1 15 260 40 -100 0 0 1 1 0 0 0 1 0 32009.dat
-1 15 -260 40 -100 0 0 -1 1 0 0 0 -1 0 32009.dat
-1 0 260 80 -110 0 -1 0 0 0 -1 1 0 0 2780.dat
-1 0 260 100 -110 0 -1 0 0 0 -1 1 0 0 2780.dat
-1 0 -260 80 -110 0 -1 0 0 0 -1 1 0 0 2780.dat
-1 0 -260 100 -110 0 -1 0 0 0 -1 1 0 0 2780.dat
-1 71 260 160 -120 -1 0 0 0 0 1 0 1 0 40490.dat
-1 71 -260 160 -120 -1 0 0 0 0 1 0 1 0 40490.dat
-0 STEP
-0 // Now two rear legs. Push long blue pins, short end first, into holes 2 and 3 of a white double bent beam, counted as before. Press a grey 9L beam onto them with its first two holes.
-1 15 260 40 60 0 0 1 1 0 0 0 1 0 32009.dat
-1 15 -260 40 60 0 0 -1 1 0 0 0 -1 0 32009.dat
-1 1 260 80 80 0 -1 0 0 0 -1 1 0 0 6558.dat
-1 1 260 100 80 0 -1 0 0 0 -1 1 0 0 6558.dat
-1 1 -260 80 80 0 -1 0 0 0 -1 1 0 0 6558.dat
-1 1 -260 100 80 0 -1 0 0 0 -1 1 0 0 6558.dat
-1 71 260 160 80 -1 0 0 0 0 1 0 1 0 40490.dat
-1 71 -260 160 80 -1 0 0 0 0 1 0 1 0 40490.dat
-0 STEP
-0 // Press a second white bent beam onto the long blue pins of each rear leg. Both white beams lie exactly side by side.
-1 15 260 40 100 0 0 1 1 0 0 0 1 0 32009.dat
-1 15 -260 40 100 0 0 -1 1 0 0 0 -1 0 32009.dat
-0 STEP
-0 // Turn the EV3 upside down. Hold a front leg in front of each front block, the leg points up. Push a black 4L axle through leg and block. Push a grey bush onto both ends of the axle.
-1 0 100 40 -90 0 -1 0 0 0 -1 1 0 0 3705.dat
-1 0 -100 40 -90 0 -1 0 0 0 -1 1 0 0 3705.dat
-1 71 100 40 -120 1 0 0 0 1 0 0 0 1 3713.dat
-1 71 100 40 -60 1 0 0 0 1 0 0 0 1 3713.dat
-1 71 -100 40 -120 1 0 0 0 1 0 0 0 1 3713.dat
-1 71 -100 40 -60 1 0 0 0 1 0 0 0 1 3713.dat
-0 STEP
-0 // Push the two white beams of a rear leg over each rear block. Push a grey 5L axle through all three. Push a grey bush onto both ends of the axle. No leg can slide off now.
-1 71 100 40 80 0 -1 0 0 0 -1 1 0 0 32073.dat
-1 71 -100 40 80 0 -1 0 0 0 -1 1 0 0 32073.dat
-1 71 100 40 120 1 0 0 0 1 0 0 0 1 3713.dat
-1 71 100 40 40 1 0 0 0 1 0 0 0 1 3713.dat
-1 71 -100 40 120 1 0 0 0 1 0 0 0 1 3713.dat
-1 71 -100 40 40 1 0 0 0 1 0 0 0 1 3713.dat
-0 STEP
-0 // Lay the robot aside. The gripper is built in two halves, upside down. Push long blue pins from above, short end first, into both end holes of the short arm of a grey 3 x 5 L beam. Press a grey 3L beam onto them.
-1 71 -20 100 -120 0 0 1 0 -1 0 1 0 0 32526.dat
-1 1 60 120 -120 0 -1 0 1 0 0 0 0 1 6558.dat
-1 1 60 120 -80 0 -1 0 1 0 0 0 0 1 6558.dat
-1 71 60 120 -100 1 0 0 0 1 0 0 0 1 32523.dat
-0 STEP
-0 // Push black pins from below into holes 1 and 3 of the long arm, counted from its free end. These two pins will hold this half on the EV3.
-1 0 -20 90 -120 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 20 90 -120 0 -1 0 1 0 0 0 0 1 2780.dat
-0 STEP
-0 // Lay a large motor on its side, the red hub to the front, past the corner of the L beam. Press the two round holes of its fork onto the blue pins. Plug a 25 cm cable into it now.
-1 15 60 160 -260 0 1 0 1 0 0 0 0 -1 95658.dat
-0 STEP
-0 // Turn the red hub until its round holes are at the front, at the rear and on both sides. Push black pins from above and from below into its front hole and its rear hole.
-1 0 60 130 -240 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 60 130 -280 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 60 190 -240 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 60 190 -280 0 -1 0 1 0 0 0 0 1 2780.dat
-0 STEP
-0 // Press a white 3 x 5 L beam onto each pair of pins, from above and from below. Use holes 1 and 3 of the long arm, counted from the rear. The short arms are in front and point like the long grey arm.
-1 15 60 120 -240 -1 0 0 0 1 0 0 0 -1 32526.dat
-1 15 60 200 -240 -1 0 0 0 1 0 0 0 -1 32526.dat
-0 STEP
-0 // Hold three grey bushes in a row between the end holes of the two short arms. Push a black 6L axle through both arms and the bushes. Push a yellow half bush onto each end. This is the jaw that moves.
-1 0 20 160 -320 0 -1 0 1 0 0 0 0 1 3706.dat
-1 71 20 140 -320 0 1 0 0 0 1 1 0 0 3713.dat
-1 71 20 160 -320 0 1 0 0 0 1 1 0 0 3713.dat
-1 71 20 180 -320 0 1 0 0 0 1 1 0 0 3713.dat
-1 14 20 105 -320 0 1 0 0 0 1 1 0 0 32123a.dat
-1 14 20 215 -320 0 1 0 0 0 1 1 0 0 32123a.dat
-0 STEP
-0 // Build the other half upside down as well. Count the long arm of a grey 3 x 5 L beam from its free end. From below push a black pin into hole 1 and long blue pins into holes 2 and 4, long end first.
-1 71 -40 100 -120 0 0 -1 0 1 0 1 0 0 32526.dat
-1 0 -40 90 -120 0 -1 0 1 0 0 0 0 1 2780.dat
-1 1 -60 100 -120 0 -1 0 1 0 0 0 0 1 6558.dat
-1 1 -100 100 -120 0 -1 0 1 0 0 0 0 1 6558.dat
-0 STEP
-0 // From below press the end hole of a grey 3L beam onto the pin in hole 4, pointing forward. Push a black pin down into its middle. Press a grey 11L beam onto it with the second hole. It points sideways and stops the finger.
-1 71 -100 80 -140 1 0 0 0 1 0 0 0 1 32523.dat
-1 0 -100 90 -140 0 -1 0 1 0 0 0 0 1 2780.dat
-1 71 -180 100 -140 0 0 1 0 1 0 -1 0 0 32525.dat
-0 STEP
-0 // Build the lock. From below push black pins into the corner hole and the next two long-arm holes of a grey 2 x 4 L beam. Press a grey 3L beam onto the third pin by its end hole, pointing away from the short arm.
-1 71 -80 120 -180 -1 0 0 0 -1 0 0 0 1 32140.dat
-1 0 -80 110 -120 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 -80 110 -140 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 -80 110 -160 0 -1 0 1 0 0 0 0 1 2780.dat
-1 71 -60 100 -160 0 0 1 0 1 0 -1 0 0 32523.dat
-0 STEP
-0 // Press the lock on from above. Its short arm goes onto the blue pin in hole 4. The corner pin goes into hole 3 of the L beam, the next pin into the end hole of the 11L beam. Now the stop cannot turn.
-0 STEP
-0 // Push a black pin from above into the middle of the last 3L beam. Press a grey 11L beam onto it and the blue pin in hole 2. The end hole takes the blue pin, the third hole the black one. It points forward.
-1 0 -60 110 -160 0 -1 0 1 0 0 0 0 1 2780.dat
-1 71 -60 120 -220 1 0 0 0 1 0 0 0 1 32525.dat
-0 STEP
-0 // For the fixed jaw count the long arm of a grey 3 x 5 L beam from its free end. From above push black 6L axles through holes 1 and 3. Push a yellow half bush onto each axle from below, level with its end.
-1 71 -60 100 -240 1 0 0 0 -1 0 0 0 -1 32526.dat
-1 0 -60 140 -240 0 -1 0 1 0 0 0 0 1 3706.dat
-1 0 -60 140 -280 0 -1 0 1 0 0 0 0 1 3706.dat
-1 14 -60 85 -240 0 1 0 0 0 1 1 0 0 32123a.dat
-1 14 -60 85 -280 0 1 0 0 0 1 1 0 0 32123a.dat
-0 STEP
-0 // Push both axles from below through the 11L beam that points to the front. Counted from its front end they go through holes 3 and 5. The short arm of the L beam is at the front and points away from the stop.
-0 STEP
-0 // Push two grey bushes from above onto each axle. Push a second grey 3 x 5 L beam on in the same way as the first one. Push a yellow half bush onto each axle end.
-1 71 -60 140 -240 0 1 0 0 0 1 1 0 0 3713.dat
-1 71 -60 140 -280 0 1 0 0 0 1 1 0 0 3713.dat
-1 71 -60 160 -240 0 1 0 0 0 1 1 0 0 3713.dat
-1 71 -60 160 -280 0 1 0 0 0 1 1 0 0 3713.dat
-1 71 -60 180 -240 1 0 0 0 -1 0 0 0 -1 32526.dat
-1 14 -60 195 -240 0 1 0 0 0 1 1 0 0 32123a.dat
-1 14 -60 195 -280 0 1 0 0 0 1 1 0 0 32123a.dat
-0 STEP
-0 // Close this jaw like the first one. Hold three grey bushes between the end holes of the short arms. Push a black 6L axle through arms and bushes. Push a yellow half bush onto each end.
-1 0 -20 140 -320 0 -1 0 1 0 0 0 0 1 3706.dat
-1 71 -20 120 -320 0 1 0 0 0 1 1 0 0 3713.dat
-1 71 -20 140 -320 0 1 0 0 0 1 1 0 0 3713.dat
-1 71 -20 160 -320 0 1 0 0 0 1 1 0 0 3713.dat
-1 14 -20 85 -320 0 1 0 0 0 1 1 0 0 32123a.dat
-1 14 -20 195 -320 0 1 0 0 0 1 1 0 0 32123a.dat
-0 STEP
-0 // From above push blue axle pins, round end first, into the end holes of the first L beam's short arm. Press a grey cross block onto each axle end, round hole behind the axle. Push a black pin from outside into each round hole.
-1 1 -120 110 -120 0 -1 0 1 0 0 0 0 1 43093.dat
-1 1 -120 110 -80 0 -1 0 1 0 0 0 0 1 43093.dat
-1 71 -120 120 -120 0 0 1 1 0 0 0 1 0 6536.dat
-1 71 -120 120 -80 0 0 1 1 0 0 0 1 0 6536.dat
-1 0 -130 120 -100 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -130 120 -60 1 0 0 0 1 0 0 0 1 2780.dat
-0 STEP
-0 // Press the medium motor from outside onto the two black pins, its shaft to the front. Push a grey 3L axle into the shaft as far as it goes, 2L stick out. Plug a 25 cm cable into the motor.
-1 15 -160 160 -130 -1 0 0 0 -1 0 0 0 1 99455.dat
-1 71 -160 160 -140 0 -1 0 0 0 -1 1 0 0 4519.dat
-0 STEP
-0 // Push a grey double bent beam onto the axle with the cross hole at the end of its long part. This is the finger. It runs parallel to the stop, 2L away from it. Push a grey bush onto the axle.
-1 71 -320 160 -140 0 0 -1 -1 0 0 0 1 0 32009.dat
-1 71 -160 160 -160 1 0 0 0 1 0 0 0 1 3713.dat
-0 STEP
-0 // The robot still lies upside down. Below ports 1–4 six holes run along the front edge. Press the half with the finger on from above. The blue pin goes into the outer hole below port 1, the black pin into the next one.
-0 STEP
-0 // Press the half with the large motor on from above. Its two black pins go into the two middle holes of the same row.
-0 STEP
-0 // Lay the robot aside again. Hold the ultrasonic sensor with the eyes to the front. Push an 8L axle through its cross hole and one through the round hole in front, equally far out on both sides.
-1 15 0 -80 -180 1 0 0 0 1 0 0 0 1 95652.dat
-1 0 0 -80 -180 1 0 0 0 1 0 0 0 1 3707.dat
-1 0 0 -80 -200 1 0 0 0 1 0 0 0 1 3707.dat
-0 STEP
-0 // Push two grey bushes onto each end of the rear axle, up to the sensor. Push a grey 11L beam onto both axles on each side, with its first two holes. The beams point to the rear.
-1 71 20 -80 -180 0 0 1 0 1 0 -1 0 0 3713.dat
-1 71 40 -80 -180 0 0 1 0 1 0 -1 0 0 3713.dat
-1 71 -20 -80 -180 0 0 1 0 1 0 -1 0 0 3713.dat
-1 71 -40 -80 -180 0 0 1 0 1 0 -1 0 0 3713.dat
-1 71 60 -80 -100 0 1 0 -1 0 0 0 0 1 32525.dat
-1 71 -60 -80 -100 0 1 0 -1 0 0 0 0 1 32525.dat
-0 STEP
-0 // Push a yellow half bush onto each of the four axle ends. Push black pins from outside into the last two holes of each beam.
-1 14 75 -80 -180 0 0 1 0 1 0 -1 0 0 32123a.dat
-1 14 75 -80 -200 0 0 1 0 1 0 -1 0 0 32123a.dat
-1 14 -75 -80 -180 0 0 1 0 1 0 -1 0 0 32123a.dat
-1 14 -75 -80 -200 0 0 1 0 1 0 -1 0 0 32123a.dat
-1 0 70 -80 -20 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 70 -80 0 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -70 -80 -20 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -70 -80 0 1 0 0 0 1 0 0 0 1 2780.dat
-0 STEP
-0 // Hold the second large motor with the red hub to the rear, the grey rib up. Push 12L axles through both round holes of its fork, equally far out on both sides. Plug the 35 cm cable into the motor.
-1 15 0 -80 200 1 0 0 0 1 0 0 0 1 95658.dat
-1 0 0 -80 20 1 0 0 0 1 0 0 0 1 3708.dat
-1 0 0 -80 60 1 0 0 0 1 0 0 0 1 3708.dat
-0 STEP
-0 // Push two grey bushes onto each of the four axle ends, all the way to the motor. 3L of each axle end stays free.
-1 71 40 -80 20 0 0 1 0 1 0 -1 0 0 3713.dat
-1 71 60 -80 20 0 0 1 0 1 0 -1 0 0 3713.dat
-1 71 40 -80 60 0 0 1 0 1 0 -1 0 0 3713.dat
-1 71 60 -80 60 0 0 1 0 1 0 -1 0 0 3713.dat
-1 71 -40 -80 20 0 0 1 0 1 0 -1 0 0 3713.dat
-1 71 -60 -80 20 0 0 1 0 1 0 -1 0 0 3713.dat
-1 71 -40 -80 60 0 0 1 0 1 0 -1 0 0 3713.dat
-1 71 -60 -80 60 0 0 1 0 1 0 -1 0 0 3713.dat
-0 STEP
-0 // Lay the sensor arm in front of the motor. Press a grey 3 x 5 L beam onto axles and black pins from each side. The corner is on the rear axle, the short arm points down. Push a grey bush onto both front ends.
-1 71 80 -80 -20 0 -1 0 1 0 0 0 0 1 32526.dat
-1 71 -80 -80 -20 0 -1 0 1 0 0 0 0 1 32526.dat
-1 71 100 -80 20 0 0 1 0 1 0 -1 0 0 3713.dat
-1 71 -100 -80 20 0 0 1 0 1 0 -1 0 0 3713.dat
-0 STEP
-0 // Turn the robot onto its legs. On each side of the EV3 push black pins into the two free holes of the rear top row.
-1 0 90 0 40 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 90 0 60 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -90 0 40 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 183
+1 0 -90 0 -60 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 184
 1 0 -90 0 60 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // On the right press a white 3 x 5 L beam onto both pins, with the corner and the next hole of its short arm. The long arm stands up. From inside push black pins into its holes 2 and 3, counted from the top.
-1 15 -100 -80 60 0 -1 0 0 0 1 -1 0 0 32526.dat
-1 0 -90 -60 60 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -90 -40 60 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 204
+1 0 -90 -80 -60 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 205
+1 0 -90 -80 -20 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 206
+1 0 -90 -80 20 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 207
+1 0 -90 -80 60 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // Set the sensor arm on top of the EV3, the eyes to the front. Slide it to the right. The rear axle goes into the top hole of the white beam, the two black pins into the short grey arm.
 0 STEP
-0 // On the left push black pins into the two lower holes of the short grey arm. Press the second white 3 x 5 L beam onto these pins, the axle and both EV3 pins. Push a yellow half bush onto both ends of this axle.
-1 0 90 -60 60 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 90 -40 60 1 0 0 0 1 0 0 0 1 2780.dat
-1 15 100 -80 60 0 -1 0 0 0 1 -1 0 0 32526.dat
-1 14 115 -80 60 0 0 1 0 1 0 -1 0 0 32123a.dat
-1 14 -115 -80 60 0 0 1 0 1 0 -1 0 0 32123a.dat
+0 !BRICKSTUDIO ID 105
+1 15 0 -80 -180 1 0 0 0 1 0 0 0 1 95652.dat
 0 STEP
-0 // Turn the red hub until its round holes are at the top, at the bottom, at the front and at the rear. On both sides push black pins into the top hole and the bottom hole.
-1 0 30 -60 200 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 30 -100 200 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -30 -60 200 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -30 -100 200 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 106
+1 0 0 -80 -180 1 0 0 0 1 0 0 0 1 3737.dat
+0 !BRICKSTUDIO ID 107
+1 0 0 -80 -200 1 0 0 0 1 0 0 0 1 3737.dat
 0 STEP
-0 // Build the tail tip. Push long blue pins, long end first, through the corner and the farthest round hole of a red 2 x 4 L beam. Press a grey 3 x 5 L beam on, its long arm's free end at the red corner.
-1 4 0 -260 180 0 1 0 1 0 0 0 0 -1 32140.dat
-1 1 0 -260 120 1 0 0 0 1 0 0 0 1 6558.dat
-1 1 0 -260 160 1 0 0 0 1 0 0 0 1 6558.dat
-1 71 -20 -260 120 0 -1 0 1 0 0 0 0 1 32526.dat
+0 !BRICKSTUDIO ID 108
+1 71 20 -80 -180 0 0 1 0 1 0 -1 0 0 3713.dat
+0 !BRICKSTUDIO ID 110
+1 71 -20 -80 -180 0 0 1 0 1 0 -1 0 0 3713.dat
 0 STEP
-0 // Press a second grey 3 x 5 L beam onto the long pin ends in the same way. All short arms point down. Push black pins from outside into the corner hole and the end hole of each short grey arm.
-1 71 20 -260 120 0 -1 0 1 0 0 0 0 1 32526.dat
-1 0 30 -260 200 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 30 -220 200 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -30 -260 200 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -30 -220 200 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 109
+1 71 40 -80 -180 0 0 1 0 1 0 -1 0 0 3713.dat
+0 !BRICKSTUDIO ID 111
+1 71 -40 -80 -180 0 0 1 0 1 0 -1 0 0 3713.dat
 0 STEP
-0 // Hold the tip above the motor, the red arm to the front. Press a grey 11L beam on from each side. Counted from the top, holes 1 and 3 go onto the pins of the tip, holes 9 and 11 onto the hub pins.
-1 71 40 -160 200 0 1 0 0 0 -1 -1 0 0 32525.dat
-1 71 -40 -160 200 0 1 0 0 0 -1 -1 0 0 32525.dat
+0 !BRICKSTUDIO ID 198
+1 14 60 -80 -180 0 1 0 -1 0 0 0 0 1 32523.dat
+0 !BRICKSTUDIO ID 199
+1 14 -60 -80 -180 0 1 0 -1 0 0 0 0 1 32523.dat
 0 STEP
-0 // Lead the cable of the medium motor below the EV3 to port A at the rear. Lead the cable of the large motor below the EV3 to port B.
+0 !BRICKSTUDIO ID 112
+1 71 80 -80 -120 0 1 0 -1 0 0 0 0 1 32525.dat
+0 !BRICKSTUDIO ID 113
+1 71 -80 -80 -120 0 1 0 -1 0 0 0 0 1 32525.dat
 0 STEP
-0 // Lead the cable of the tail motor down one side of the EV3 to port C, away from the tail. Plug the sensor into port 4 with a 25 cm cable.
+0 !BRICKSTUDIO ID 114
+1 14 95 -80 -180 0 0 1 0 1 0 -1 0 0 32123a.dat
+0 !BRICKSTUDIO ID 115
+1 14 95 -80 -200 0 0 1 0 1 0 -1 0 0 32123a.dat
+0 !BRICKSTUDIO ID 116
+1 14 -95 -80 -180 0 0 1 0 1 0 -1 0 0 32123a.dat
+0 !BRICKSTUDIO ID 117
+1 14 -95 -80 -200 0 0 1 0 1 0 -1 0 0 32123a.dat
+0 STEP
+0 STEP
+0 !BRICKSTUDIO ID 122
+1 15 0 -80 360 1 0 0 0 1 0 0 0 1 95658.dat
+0 STEP
+0 !BRICKSTUDIO ID 123
+1 0 0 -80 180 1 0 0 0 1 0 0 0 1 3737.dat
+0 !BRICKSTUDIO ID 124
+1 0 0 -80 220 1 0 0 0 1 0 0 0 1 3737.dat
+0 STEP
+0 !BRICKSTUDIO ID 172
+1 14 40 -80 200 0 1 0 -1 0 0 0 0 1 32523.dat
+0 !BRICKSTUDIO ID 188
+1 14 -40 -80 200 0 1 0 -1 0 0 0 0 1 32523.dat
+0 STEP
+0 !BRICKSTUDIO ID 173
+1 14 60 -80 200 0 1 0 -1 0 0 0 0 1 32523.dat
+0 !BRICKSTUDIO ID 189
+1 14 -60 -80 200 0 1 0 -1 0 0 0 0 1 32523.dat
+0 STEP
+0 !BRICKSTUDIO ID 169
+1 71 80 -80 120 0 1 0 -1 0 0 0 0 1 41239.dat
+0 !BRICKSTUDIO ID 185
+1 71 -80 -80 120 0 1 0 -1 0 0 0 0 1 41239.dat
+0 STEP
+0 !BRICKSTUDIO ID 174
+1 14 95 -80 180 0 0 1 0 1 0 -1 0 0 32123a.dat
+0 !BRICKSTUDIO ID 175
+1 14 95 -80 220 0 0 1 0 1 0 -1 0 0 32123a.dat
+0 !BRICKSTUDIO ID 190
+1 14 -95 -80 180 0 0 1 0 1 0 -1 0 0 32123a.dat
+0 !BRICKSTUDIO ID 191
+1 14 -95 -80 220 0 0 1 0 1 0 -1 0 0 32123a.dat
+0 STEP
+0 !BRICKSTUDIO ID 149
+1 0 30 -60 360 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 150
+1 0 30 -100 360 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 151
+1 0 -30 -60 360 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 152
+1 0 -30 -100 360 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 !BRICKSTUDIO ID 153
+1 4 0 -260 340 0 1 0 1 0 0 0 0 -1 32140.dat
+0 STEP
+0 !BRICKSTUDIO ID 154
+1 1 0 -260 280 1 0 0 0 1 0 0 0 1 6558.dat
+0 !BRICKSTUDIO ID 155
+1 1 0 -260 320 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 !BRICKSTUDIO ID 156
+1 15 -20 -260 280 0 -1 0 1 0 0 0 0 1 32526.dat
+0 !BRICKSTUDIO ID 157
+1 15 20 -260 280 0 -1 0 1 0 0 0 0 1 32526.dat
+0 STEP
+0 !BRICKSTUDIO ID 158
+1 0 30 -260 360 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 159
+1 0 30 -220 360 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 160
+1 0 -30 -260 360 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 161
+1 0 -30 -220 360 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 !BRICKSTUDIO ID 162
+1 71 40 -160 360 0 1 0 0 0 -1 -1 0 0 32525.dat
+0 !BRICKSTUDIO ID 163
+1 71 -40 -160 360 0 1 0 0 0 -1 -1 0 0 32525.dat
+0 STEP
+0 STEP
+0 !BRICKSTUDIO ID 166
+1 71 100 -40 0 0 -1 0 1 0 0 0 0 1 64179.dat
+0 STEP
+0 !BRICKSTUDIO ID 167
+1 0 90 0 -60 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 168
+1 0 90 0 60 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 !BRICKSTUDIO ID 200
+1 0 90 -80 -60 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 201
+1 0 90 -80 -20 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 202
+1 0 90 -80 20 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 203
+1 0 90 -80 60 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 STEP
+0 !BRICKSTUDIO ID 14
+1 15 260 60 -100 0 0 1 1 0 0 0 1 0 32009.dat
+0 STEP
+0 !BRICKSTUDIO ID 16
+1 1 260 100 -80 0 -1 0 0 0 -1 1 0 0 6558.dat
+0 !BRICKSTUDIO ID 17
+1 1 260 120 -80 0 -1 0 0 0 -1 1 0 0 6558.dat
+0 STEP
+0 !BRICKSTUDIO ID 20
+1 71 260 180 -80 -1 0 0 0 0 1 0 1 0 40490.dat
+0 STEP
+0 !BRICKSTUDIO ID 32
+1 71 100 60 -80 0 -1 0 0 0 -1 1 0 0 32073.dat
+0 STEP
+0 !BRICKSTUDIO ID 10
+1 72 100 40 -80 0 0 1 0 -1 0 1 0 0 42003.dat
+0 STEP
+0 !BRICKSTUDIO ID 164
+1 15 260 60 -60 0 0 1 1 0 0 0 1 0 32009.dat
+0 STEP
+0 !BRICKSTUDIO ID 34
+1 71 100 60 -120 1 0 0 0 1 0 0 0 1 3713.dat
+0 !BRICKSTUDIO ID 35
+1 71 100 60 -40 1 0 0 0 1 0 0 0 1 3713.dat
+0 STEP
+0 !BRICKSTUDIO ID 2
+1 0 90 20 -80 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 3
+1 0 90 40 -80 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 STEP
+0 !BRICKSTUDIO ID 15
+1 15 -260 60 -100 0 0 -1 1 0 0 0 -1 0 32009.dat
+0 STEP
+0 !BRICKSTUDIO ID 18
+1 1 -260 100 -80 0 -1 0 0 0 -1 1 0 0 6558.dat
+0 !BRICKSTUDIO ID 19
+1 1 -260 120 -80 0 -1 0 0 0 -1 1 0 0 6558.dat
+0 STEP
+0 !BRICKSTUDIO ID 21
+1 71 -260 180 -80 -1 0 0 0 0 1 0 1 0 40490.dat
+0 STEP
+0 !BRICKSTUDIO ID 33
+1 71 -100 60 -80 0 -1 0 0 0 -1 1 0 0 32073.dat
+0 STEP
+0 !BRICKSTUDIO ID 12
+1 72 -100 40 -80 0 0 1 0 -1 0 1 0 0 42003.dat
+0 STEP
+0 !BRICKSTUDIO ID 165
+1 15 -260 60 -60 0 0 -1 1 0 0 0 -1 0 32009.dat
+0 STEP
+0 !BRICKSTUDIO ID 36
+1 71 -100 60 -120 1 0 0 0 1 0 0 0 1 3713.dat
+0 !BRICKSTUDIO ID 37
+1 71 -100 60 -40 1 0 0 0 1 0 0 0 1 3713.dat
+0 STEP
+0 !BRICKSTUDIO ID 6
+1 0 -90 20 -80 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 7
+1 0 -90 40 -80 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 STEP
+0 !BRICKSTUDIO ID 22
+1 15 260 60 60 0 0 1 1 0 0 0 1 0 32009.dat
+0 STEP
+0 !BRICKSTUDIO ID 24
+1 1 260 100 80 0 -1 0 0 0 -1 1 0 0 6558.dat
+0 !BRICKSTUDIO ID 25
+1 1 260 120 80 0 -1 0 0 0 -1 1 0 0 6558.dat
+0 STEP
+0 !BRICKSTUDIO ID 28
+1 71 260 180 80 -1 0 0 0 0 1 0 1 0 40490.dat
+0 STEP
+0 !BRICKSTUDIO ID 38
+1 71 100 60 80 0 -1 0 0 0 -1 1 0 0 32073.dat
+0 STEP
+0 !BRICKSTUDIO ID 11
+1 72 100 40 80 0 0 1 0 -1 0 1 0 0 42003.dat
+0 STEP
+0 !BRICKSTUDIO ID 30
+1 15 260 60 100 0 0 1 1 0 0 0 1 0 32009.dat
+0 STEP
+0 !BRICKSTUDIO ID 41
+1 71 100 60 40 1 0 0 0 1 0 0 0 1 3713.dat
+0 !BRICKSTUDIO ID 40
+1 71 100 60 120 1 0 0 0 1 0 0 0 1 3713.dat
+0 STEP
+0 !BRICKSTUDIO ID 4
+1 0 90 20 80 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 5
+1 0 90 40 80 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 STEP
+0 !BRICKSTUDIO ID 23
+1 15 -260 60 60 0 0 -1 1 0 0 0 -1 0 32009.dat
+0 STEP
+0 !BRICKSTUDIO ID 26
+1 1 -260 100 80 0 -1 0 0 0 -1 1 0 0 6558.dat
+0 !BRICKSTUDIO ID 27
+1 1 -260 120 80 0 -1 0 0 0 -1 1 0 0 6558.dat
+0 STEP
+0 !BRICKSTUDIO ID 29
+1 71 -260 180 80 -1 0 0 0 0 1 0 1 0 40490.dat
+0 STEP
+0 !BRICKSTUDIO ID 39
+1 71 -100 60 80 0 -1 0 0 0 -1 1 0 0 32073.dat
+0 STEP
+0 !BRICKSTUDIO ID 13
+1 72 -100 40 80 0 0 1 0 -1 0 1 0 0 42003.dat
+0 STEP
+0 !BRICKSTUDIO ID 31
+1 15 -260 60 100 0 0 -1 1 0 0 0 -1 0 32009.dat
+0 STEP
+0 !BRICKSTUDIO ID 43
+1 71 -100 60 40 1 0 0 0 1 0 0 0 1 3713.dat
+0 !BRICKSTUDIO ID 42
+1 71 -100 60 120 1 0 0 0 1 0 0 0 1 3713.dat
+0 STEP
+0 !BRICKSTUDIO ID 8
+1 0 -90 20 80 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 9
+1 0 -90 40 80 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 STEP
+0 STEP
+0 !BRICKSTUDIO ID 63
+1 71 -40 100 -120 0 0 -1 0 1 0 1 0 0 32526.dat
+0 STEP
+0 !BRICKSTUDIO ID 64
+1 0 -40 90 -120 0 -1 0 1 0 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 65
+1 1 -60 100 -120 0 -1 0 1 0 0 0 0 1 6558.dat
+0 !BRICKSTUDIO ID 66
+1 1 -100 100 -120 0 -1 0 1 0 0 0 0 1 6558.dat
+0 STEP
+0 !BRICKSTUDIO ID 67
+1 1 -100 80 -140 1 0 0 0 1 0 0 0 1 32523.dat
+0 STEP
+0 !BRICKSTUDIO ID 68
+1 0 -100 90 -140 0 -1 0 1 0 0 0 0 1 2780.dat
+0 STEP
+0 !BRICKSTUDIO ID 69
+1 71 -180 100 -140 0 0 1 0 1 0 -1 0 0 32525.dat
+0 STEP
+0 !BRICKSTUDIO ID 70
+1 4 -80 120 -180 -1 0 0 0 -1 0 0 0 1 32140.dat
+0 STEP
+0 !BRICKSTUDIO ID 71
+1 0 -80 110 -120 0 -1 0 1 0 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 72
+1 0 -80 110 -140 0 -1 0 1 0 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 73
+1 0 -80 110 -160 0 -1 0 1 0 0 0 0 1 2780.dat
+0 STEP
+0 !BRICKSTUDIO ID 74
+1 1 -60 100 -160 0 0 1 0 1 0 -1 0 0 32523.dat
+0 STEP
+0 STEP
+0 !BRICKSTUDIO ID 75
+1 0 -60 110 -160 0 -1 0 1 0 0 0 0 1 2780.dat
+0 STEP
+0 !BRICKSTUDIO ID 76
+1 71 -60 120 -220 1 0 0 0 1 0 0 0 1 32525.dat
+0 STEP
+0 !BRICKSTUDIO ID 77
+1 71 -60 100 -240 1 0 0 0 -1 0 0 0 -1 32526.dat
+0 STEP
+0 !BRICKSTUDIO ID 78
+1 0 -60 140 -240 0 -1 0 1 0 0 0 0 1 3706.dat
+0 !BRICKSTUDIO ID 79
+1 0 -60 140 -280 0 -1 0 1 0 0 0 0 1 3706.dat
+0 STEP
+0 !BRICKSTUDIO ID 80
+1 14 -60 85 -240 0 1 0 0 0 1 1 0 0 32123a.dat
+0 !BRICKSTUDIO ID 81
+1 14 -60 85 -280 0 1 0 0 0 1 1 0 0 32123a.dat
+0 STEP
+0 STEP
+0 !BRICKSTUDIO ID 82
+1 1 -60 140 -260 1 0 0 0 1 0 0 0 1 32523.dat
+0 STEP
+0 !BRICKSTUDIO ID 83
+1 1 -60 160 -260 1 0 0 0 1 0 0 0 1 32523.dat
+0 STEP
+0 !BRICKSTUDIO ID 86
+1 71 -60 180 -240 1 0 0 0 -1 0 0 0 -1 32526.dat
+0 STEP
+0 !BRICKSTUDIO ID 87
+1 14 -60 195 -240 0 1 0 0 0 1 1 0 0 32123a.dat
+0 !BRICKSTUDIO ID 88
+1 14 -60 195 -280 0 1 0 0 0 1 1 0 0 32123a.dat
+0 STEP
+0 !BRICKSTUDIO ID 193
+1 0 -40 90 -320 0 -1 0 1 0 0 0 0 1 2780.dat
+0 STEP
+0 !BRICKSTUDIO ID 192
+1 1 -20 80 -320 0 0 1 0 1 0 -1 0 0 32523.dat
+0 STEP
+0 !BRICKSTUDIO ID 90
+1 71 -20 120 -320 0 1 0 0 0 1 1 0 0 3713.dat
+0 !BRICKSTUDIO ID 91
+1 71 -20 140 -320 0 1 0 0 0 1 1 0 0 3713.dat
+0 !BRICKSTUDIO ID 92
+1 71 -20 160 -320 0 1 0 0 0 1 1 0 0 3713.dat
+0 STEP
+0 !BRICKSTUDIO ID 89
+1 71 -20 130 -320 0 -1 0 1 0 0 0 0 1 44294.dat
+0 STEP
+0 !BRICKSTUDIO ID 93
+1 14 -20 65 -320 0 1 0 0 0 1 1 0 0 32123a.dat
+0 !BRICKSTUDIO ID 94
+1 14 -20 195 -320 0 1 0 0 0 1 1 0 0 32123a.dat
+0 STEP
+0 !BRICKSTUDIO ID 194
+1 71 0 90 -320 0 -1 0 1 0 0 0 0 1 4519.dat
+0 STEP
+0 !BRICKSTUDIO ID 195
+1 14 0 65 -320 0 1 0 0 0 1 1 0 0 32123a.dat
+0 !BRICKSTUDIO ID 196
+1 71 0 100 -320 0 1 0 0 0 1 1 0 0 3713.dat
+0 STEP
+0 !BRICKSTUDIO ID 197
+1 14 0 115 -320 0 1 0 0 0 1 1 0 0 32123a.dat
+0 STEP
+0 !BRICKSTUDIO ID 95
+1 1 -120 110 -120 0 -1 0 1 0 0 0 0 1 43093.dat
+0 !BRICKSTUDIO ID 96
+1 1 -120 110 -80 0 -1 0 1 0 0 0 0 1 43093.dat
+0 STEP
+0 !BRICKSTUDIO ID 97
+1 71 -120 120 -120 0 0 1 1 0 0 0 1 0 6536.dat
+0 !BRICKSTUDIO ID 98
+1 71 -120 120 -80 0 0 1 1 0 0 0 1 0 6536.dat
+0 STEP
+0 !BRICKSTUDIO ID 99
+1 0 -130 120 -100 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 100
+1 0 -130 120 -60 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 !BRICKSTUDIO ID 101
+1 15 -160 160 -130 -1 0 0 0 -1 0 0 0 1 99455.dat
+0 STEP
+0 !BRICKSTUDIO ID 102
+1 71 -160 160 -140 0 -1 0 0 0 -1 1 0 0 4519.dat
+0 STEP
+0 !BRICKSTUDIO ID 103
+1 71 -160 160 -140 0 0 -1 1 0 0 0 -1 0 32271.dat
+0 STEP
+0 !BRICKSTUDIO ID 104
+1 71 -160 160 -160 1 0 0 0 1 0 0 0 1 3713.dat
+0 STEP
+0 STEP
+0 !BRICKSTUDIO ID 44
+1 71 -20 100 -120 0 0 1 0 -1 0 1 0 0 32526.dat
+0 STEP
+0 !BRICKSTUDIO ID 45
+1 1 60 120 -120 0 -1 0 1 0 0 0 0 1 6558.dat
+0 !BRICKSTUDIO ID 46
+1 1 60 120 -80 0 -1 0 1 0 0 0 0 1 6558.dat
+0 STEP
+0 !BRICKSTUDIO ID 47
+1 1 60 120 -100 1 0 0 0 1 0 0 0 1 32523.dat
+0 STEP
+0 !BRICKSTUDIO ID 48
+1 0 -20 90 -120 0 -1 0 1 0 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 49
+1 0 20 90 -120 0 -1 0 1 0 0 0 0 1 2780.dat
+0 STEP
+0 !BRICKSTUDIO ID 50
+1 15 60 160 -260 0 1 0 1 0 0 0 0 -1 95658.dat
+0 STEP
+0 !BRICKSTUDIO ID 51
+1 0 60 130 -240 0 -1 0 1 0 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 52
+1 0 60 130 -280 0 -1 0 1 0 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 53
+1 0 60 190 -240 0 -1 0 1 0 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 54
+1 0 60 190 -280 0 -1 0 1 0 0 0 0 1 2780.dat
+0 STEP
+0 !BRICKSTUDIO ID 55
+1 15 60 120 -240 -1 0 0 0 1 0 0 0 -1 32526.dat
+0 !BRICKSTUDIO ID 56
+1 15 60 200 -240 -1 0 0 0 1 0 0 0 -1 32526.dat
+0 STEP
+0 !BRICKSTUDIO ID 58
+1 71 20 140 -320 0 1 0 0 0 1 1 0 0 3713.dat
+0 !BRICKSTUDIO ID 59
+1 71 20 160 -320 0 1 0 0 0 1 1 0 0 3713.dat
+0 !BRICKSTUDIO ID 60
+1 71 20 180 -320 0 1 0 0 0 1 1 0 0 3713.dat
+0 STEP
+0 !BRICKSTUDIO ID 57
+1 0 20 160 -320 0 -1 0 1 0 0 0 0 1 3706.dat
+0 STEP
+0 !BRICKSTUDIO ID 61
+1 14 20 105 -320 0 1 0 0 0 1 1 0 0 32123a.dat
+0 !BRICKSTUDIO ID 62
+1 14 20 215 -320 0 1 0 0 0 1 1 0 0 32123a.dat
+0 STEP
+0 STEP
+0 STEP
+0 STEP
+0 STEP
+0 STEP

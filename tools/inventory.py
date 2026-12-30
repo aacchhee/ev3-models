@@ -77,9 +77,11 @@ def vehicle_steps(source, guide):
         work = count + 25 * geared
         level = ("Easy · Lett · Легко · Leicht" if work <= 85 else "Medium · Middels · Средне · Mittel"
                  if work <= 140 else "Hard · Krevende · Сложно · Schwer")
+    quantity = 2 if guide["kit"] == "2 × 45544" else 1
+    kit = "45544" if quantity == 2 else guide["kit"]
     lines = ["# " + guide["name"], "", "## 0 · Overview · Oversikt · Обзор · Überblick", "",
              "![EV3](guide/cover.webp)", "", f"**{level}** · {len(guide['steps'])} steps", "",
-             f"1 × LEGO MINDSTORMS Education EV3 · {guide['kit']} · "
+             f"{quantity} × LEGO MINDSTORMS Education EV3 · {kit} · "
              "No extra parts · Ingen ekstra deler · Дополнительные детали не нужны · Keine Zusatzteile", "",
              f"[Fllcasts]({source['url']}) · [CC BY-SA 4.0]({guide['license']}) · "
              f"[LDraw](../../ldraw/AUTHORS.md) · [Credits](../../{credits.as_posix()})", ""]
