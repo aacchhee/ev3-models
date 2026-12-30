@@ -265,3 +265,7 @@ wack3m:
   - ["Each motor lifts a different target.", "Hver motor løfter sitt eget mål.", "Каждый мотор поднимает свою мишень.", "Jeder Motor hebt ein eigenes Ziel."]
   - ["Two tyres soften the blow when you tap a target with the mallet.", "To dekk demper slaget når du treffer et mål med hammeren.", "Две шины смягчают удар молоточка по мишени.", "Zwei Reifen dämpfen den Schlag des Hammers auf das Ziel."]
   - ["The infrared sensor looks across all three targets.", "IR-sensoren ser langs rekken med tre mål.", "ИК-датчик направлен вдоль ряда из трёх мишеней.", "Der Infrarotsensor blickt an allen drei Zielen entlang."]
+trunk-lifter:
+  - ["The motor under the eyes lifts the trunk. A paper loop fits through the tip.", "Motoren under øynene løfter snabelen. En papirløkke passer gjennom spissen.", "Мотор под глазами поднимает хобот. Через кончик можно продеть бумажную петлю.", "Der Motor unter den Augen hebt den Rüssel. Eine Papierschlaufe passt durch die Spitze."]
+  - ["The motor on the forehead waves both ears on one axle.", "Motoren i pannen vifter med begge ørene på samme aksel.", "Мотор на лбу поворачивает оба уха на одной оси.", "Der Motor an der Stirn bewegt beide Ohren auf einer Achse."]
+  - ["The eyes measure distance. The elephant can wait for a moving book.", "Øynene måler avstand. Elefanten kan vente til en bok flytter seg.", "Глаза измеряют расстояние. Слон может ждать, пока книга сдвинется.", "Die Augen messen den Abstand. Der Elefant kann warten, bis sich ein Buch bewegt."]
