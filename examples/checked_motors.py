@@ -2,16 +2,38 @@
 
 import ev3_dc as ev
 from ev3libs.transport import read_ports
+from logic import SAMPLE_TRIES
 from outcomes import Result
 from robot import BRAKE_LIMIT_MS, RECHECK_MS, RECHECK_POLLS, _BrakeAll, _Lesson, _budget, _outputs
 from runner import _check_timeout, run_lesson
+from sensors import BEACON
 
 
 MOTOR_TYPES = {"large": ev.EV3_LARGE_MOTOR, "medium": ev.EV3_MEDIUM_MOTOR}
 
 
+# IR-SEEK may take 1100 ms to settle. Give just the initial sample
+# five more intervals, keeping the normal failure deadline while walking.
+_SEEK_EXTRA_POLLS = 5
+
+
 class _CoupledLesson(_Lesson):
     """Do not drive one axis after its supporting axis has disappeared."""
+
+    def __init__(self, actions):
+        super().__init__(actions)
+        self.cold = self.p.local()
+        self.p.emit(ev.opMove8_8, 1, self.cold)
+
+    def read_sensor(self, sensor, port, sample, again):
+        if sensor == BEACON:
+            # The recorder loads ticks once before the retry label. Clear
+            # this flag before the request so retries cannot reset the limit.
+            self.p.jump(ev.opJr_False, sample + "_poll", self.cold)
+            self.p.emit(ev.opMove8_8, 0, self.cold)
+            self.p.emit(ev.opMove8_8, SAMPLE_TRIES + _SEEK_EXTRA_POLLS, self.ticks)
+            self.p.label(sample + "_poll")
+        return super().read_sensor(sensor, port, sample, again)
 
     def drive(self, step, action):
         for port, family in self.coupled:
@@ -81,6 +103,8 @@ class CheckedMotors:
             raise ValueError(f"Check the device on port {conflict['port']}")
         self.check_spare_outputs(connected)
         budget_ms = _budget(actions)
+        if getattr(self, "_coupled_motion", False):
+            budget_ms += _SEEK_EXTRA_POLLS * BEACON.poll_ms
         if ports:
             budget_ms += max(BRAKE_LIMIT_MS, RECHECK_MS * RECHECK_POLLS)
         run_lesson(brick, image, ports, len(actions), budget_ms, loop_limits=self._loop_limits())

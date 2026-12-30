@@ -68,6 +68,24 @@ class WalkingPrograms(TestCase):
         self.assertEqual(status[-1], Result.NO_MOTOR)
         self.assertFalse(moves(events))
 
+    def test_porter_cold_seek_and_stuck_sensor(self):
+        # Start in proximity. IR-SEEK can still be busy at 1100 ms.
+        for busy, expected, waits in ((11, Result.DONE, 12), (20, Result.INVALID_SAMPLE, 14)):
+            events, status, _ = simulate(DEMOS["porter"].lesson(), buttons=(2,),
+                                         motor_types=TYPES["porter"], modes=[0, 1],
+                                         settling=[1] * busy, inputs={4: (33, repeat((0, 45)))})
+            self.assertEqual(status[-1], expected)
+            self.assertEqual(events.count(("wait", 100)), waits)
+            self.assertEqual(traced(events), [("D", -90)] * (16 if expected == Result.DONE else 0))
+
+        # The longer allowance is for startup only, even in a loop.
+        events, status, _ = simulate(DEMOS["porter"].lesson(), buttons=(2,),
+                                     motor_types=TYPES["porter"], settling=[0, 0] + [1] * 12,
+                                     inputs={4: (33, repeat((0, 45)))})
+        self.assertEqual(status[-1], Result.INVALID_SAMPLE)
+        self.assertEqual(traced(events), [("D", -90)])
+        self.assertEqual(events.count(("wait", 100)), 9)
+
     def test_steering_disconnect_prevents_next_crank_pulse(self):
         for replaced in (126, 7):
             motors = dict(TYPES["porter"])
