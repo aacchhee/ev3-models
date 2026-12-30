@@ -503,9 +503,9 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Les Gab
 
 ![54](guide/54.webp)
 
-1. Schalte den EV3 aus, sobald beide Motoren stehen. Binde höchstens 9 mm von jedem Ende des gedrehten Stücks ab.
-2. Umwickle jedes Ende zweimal. Knote rechts über links, dann links über rechts.
-3. Prüfe beide Knoten durch Ziehen, bevor du die Fäden löst und ausfädelst.
+1. Schalte nach Stillstand beider Motoren aus.
+2. Binde höchstens 9 mm von jedem Ende der Drehung ab. Wickle zweimal. Knote rechts über links, dann links über rechts.
+3. Prüfe beide Knoten vor dem Lösen und Ausfädeln.
 
 [Problem melden](https://github.com/aacchhee/ev3-models/issues/new?title=Rope-Maker)
 

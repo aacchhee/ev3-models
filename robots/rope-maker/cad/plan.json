@@ -3591,24 +3591,24 @@
       ],
       "text": [
         [
-          "After both motors stop, switch off the EV3. Bind within 9 mm of each end of the twist.",
-          "Wrap each rope end twice. Tie right over left, then left over right.",
-          "Tug-test both ties before untying the eyes and unthreading."
+          "After both motors stop, switch off.",
+          "Bind within 9 mm of each end of the twist. Wrap twice. Tie right over left, then left over right.",
+          "Test both ties before untying the eyes and unthreading."
         ],
         [
-          "Slå av EV3 når begge motorene har stoppet. Bind innen 9 mm fra hver ende av den tvinnede delen.",
-          "Surr to ganger rundt hver ende. Knyt høyre over venstre, så venstre over høyre.",
-          "Dra lett i begge knutene før du løsner trådene fra øynene og trer dem ut."
+          "Slå av når begge motorene står.",
+          "Bind innen 9 mm fra hver ende av tvisten. Surr to ganger. Knyt høyre over venstre, så venstre over høyre.",
+          "Prøv begge knutene før du løsner og trekker ut trådene."
         ],
         [
-          "Когда оба мотора остановятся, выключите EV3. Перевяжите в пределах 9 мм от обоих концов скрутки.",
-          "Обмотайте каждый конец дважды. Завяжите правый поверх левого, затем левый поверх правого.",
-          "Проверьте оба узла натяжением, затем отвяжите нити и вытяните их из разделителя."
+          "После остановки моторов выключите питание.",
+          "Перевяжите в пределах 9 мм от концов скрутки. Обмотайте дважды. Завяжите правый поверх левого, затем левый поверх правого.",
+          "Проверьте оба узла, затем отвяжите и вытяните нити."
         ],
         [
-          "Schalte den EV3 aus, sobald beide Motoren stehen. Binde höchstens 9 mm von jedem Ende des gedrehten Stücks ab.",
-          "Umwickle jedes Ende zweimal. Knote rechts über links, dann links über rechts.",
-          "Prüfe beide Knoten durch Ziehen, bevor du die Fäden löst und ausfädelst."
+          "Schalte nach Stillstand beider Motoren aus.",
+          "Binde höchstens 9 mm von jedem Ende der Drehung ab. Wickle zweimal. Knote rechts über links, dann links über rechts.",
+          "Prüfe beide Knoten vor dem Lösen und Ausfädeln."
         ]
       ]
     }

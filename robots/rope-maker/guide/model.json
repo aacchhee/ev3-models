@@ -604,10 +604,10 @@
     },
     {
       "text": [
-        "After both motors stop, switch off the EV3. Bind within 9 mm of each end of the twist.\nWrap each rope end twice. Tie right over left, then left over right.\nTug-test both ties before untying the eyes and unthreading.",
-        "Slå av EV3 når begge motorene har stoppet. Bind innen 9 mm fra hver ende av den tvinnede delen.\nSurr to ganger rundt hver ende. Knyt høyre over venstre, så venstre over høyre.\nDra lett i begge knutene før du løsner trådene fra øynene og trer dem ut.",
-        "Когда оба мотора остановятся, выключите EV3. Перевяжите в пределах 9 мм от обоих концов скрутки.\nОбмотайте каждый конец дважды. Завяжите правый поверх левого, затем левый поверх правого.\nПроверьте оба узла натяжением, затем отвяжите нити и вытяните их из разделителя.",
-        "Schalte den EV3 aus, sobald beide Motoren stehen. Binde höchstens 9 mm von jedem Ende des gedrehten Stücks ab.\nUmwickle jedes Ende zweimal. Knote rechts über links, dann links über rechts.\nPrüfe beide Knoten durch Ziehen, bevor du die Fäden löst und ausfädelst."
+        "After both motors stop, switch off.\nBind within 9 mm of each end of the twist. Wrap twice. Tie right over left, then left over right.\nTest both ties before untying the eyes and unthreading.",
+        "Slå av når begge motorene står.\nBind innen 9 mm fra hver ende av tvisten. Surr to ganger. Knyt høyre over venstre, så venstre over høyre.\nPrøv begge knutene før du løsner og trekker ut trådene.",
+        "После остановки моторов выключите питание.\nПеревяжите в пределах 9 мм от концов скрутки. Обмотайте дважды. Завяжите правый поверх левого, затем левый поверх правого.\nПроверьте оба узла, затем отвяжите и вытяните нити.",
+        "Schalte nach Stillstand beider Motoren aus.\nBinde höchstens 9 mm von jedem Ende der Drehung ab. Wickle zweimal. Knote rechts über links, dann links über rechts.\nPrüfe beide Knoten vor dem Lösen und Ausfädeln."
       ],
       "parts": ""
     }

@@ -503,9 +503,9 @@ Ny utforming og tegninger · Andrey Chesnokov
 
 ![54](guide/54.webp)
 
-1. Slå av EV3 når begge motorene har stoppet. Bind innen 9 mm fra hver ende av den tvinnede delen.
-2. Surr to ganger rundt hver ende. Knyt høyre over venstre, så venstre over høyre.
-3. Dra lett i begge knutene før du løsner trådene fra øynene og trer dem ut.
+1. Slå av når begge motorene står.
+2. Bind innen 9 mm fra hver ende av tvisten. Surr to ganger. Knyt høyre over venstre, så venstre over høyre.
+3. Prøv begge knutene før du løsner og trekker ut trådene.
 
 [Meld fra om et problem](https://github.com/aacchhee/ev3-models/issues/new?title=Rope-Maker)
 

@@ -503,9 +503,9 @@ Guide redesign and drawings · Andrey Chesnokov
 
 ![54](guide/54.webp)
 
-1. After both motors stop, switch off the EV3. Bind within 9 mm of each end of the twist.
-2. Wrap each rope end twice. Tie right over left, then left over right.
-3. Tug-test both ties before untying the eyes and unthreading.
+1. After both motors stop, switch off.
+2. Bind within 9 mm of each end of the twist. Wrap twice. Tie right over left, then left over right.
+3. Test both ties before untying the eyes and unthreading.
 
 [Report a problem](https://github.com/aacchhee/ev3-models/issues/new?title=Rope-Maker)
 
