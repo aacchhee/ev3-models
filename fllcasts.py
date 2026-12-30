@@ -54,6 +54,53 @@ class Steered(Mechanism):
         self.motor("B", degrees=45, speed=15)
 
 
+class Paddle(Base):
+    """The reversed paddle pair advances at negative shaft speed."""
+    ratio = -1
+    roles = {"left": "B", "right": "C", "gyro": "2"}
+
+    @command
+    def pivot(self, direction=1):
+        self._drive_wheels(.08, speed=10, turn=200 * direction)
+
+    @command
+    def trim(self, direction=1):
+        self._drive_wheels(.05, speed=7, turn=200 * direction)
+
+
+class Rolling(Mechanism):
+    roles = {"steering": "A", "drive": "B"}
+    speed = 16
+
+    @command
+    def mark(self):
+        for port in self.roles.values():
+            self.reset_motor_angle(port)
+
+    @command
+    def advance(self):
+        self.motor(self.roles["drive"], seconds=.14, speed=self.speed)
+
+    @command
+    def adjust(self, direction=1):
+        if direction not in (1, -1):
+            raise ValueError("Choose one steering direction")
+        self.motors(self.roles["drive"], self.roles["steering"], seconds=.05,
+                    first_speed=self.speed, second_speed=5 * direction)
+
+    @command
+    def coast_forward(self):
+        self.motor(self.roles["drive"], seconds=.32, speed=self.speed)
+
+    @command
+    def back_out(self):
+        self.motor(self.roles["drive"], seconds=.4, speed=-self.speed)
+
+
+class Shaft(Rolling):
+    speed = -13
+
+
 class Bench(Mechanism):
     @command
     def check_linkage(self):
@@ -149,8 +196,9 @@ FAMILIES = {
     "dual": Family(Base, dual, {
         69: "WRO Elementary",
     }),
+    "paddle": Family(Paddle, gyro, {747: "Gen"}),
     "gyro": Family(Base, gyro, {
-        747: "Gen", 750: "Barco", 794: "Competition Light Gyro",
+        750: "Barco", 794: "Competition Light Gyro",
     }),
     "light-gyro": Family(Base, light_gyro, {
         773: "Robotics Supreme",
@@ -180,8 +228,10 @@ FAMILIES = {
     "rack": Family(Tool, carrier, {
         403: "Boomer", 461: "Clank", 625: "Comet",
     }),
+    "trail": Family(Rolling, single, {642: "SkiD00"}),
+    "shaft": Family(Shaft, single, {404: "Small Boomer"}),
     "car": Family(Steered, single, {
-        404: "Small Boomer", 430: "Mack", 642: "SkiD00", 676: "Capa", 860: "Mack",
+        430: "Mack", 676: "Capa", 860: "Mack",
     }),
     "diff": Family(Steered, swapped, {
         405: "Francesco", 861: "Francesco 2",

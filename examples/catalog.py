@@ -54,8 +54,11 @@ def balance_inputs(keys):
 
 
 DEMOS = {
-    **{module.MODEL.lesson: Demo(community.rover_lesson(module.MODEL.lesson, module.example),
-                                str(module.MODEL.kit), module.DESCRIPTION, module.INPUTS)
+    **{module.MODEL.lesson: Demo(
+            community.rover_lesson(module.MODEL.lesson, module.example,
+                                   max_iterations=getattr(module, "MAX_ITERATIONS", community.MOTION_LIMIT)),
+            str(module.MODEL.kit), module.DESCRIPTION, module.INPUTS,
+            encoder_travel=getattr(module, "ENCODER_TRAVEL", ()))
        for module in VEHICLES},
     **dict(builders.cases(Demo)),
     **dict(fllcasts.cases(Demo)),
