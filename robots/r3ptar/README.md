@@ -8,6 +8,8 @@ Illustrated
 
 [Build notes](../../cad/bonus/geometry/models/r3ptar/BUILD.md)
 
+[Python example, simulation and changing ports](PYTHON.md)
+
 Source · [LEGO](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_R3PTAR.pdf) · [YouTube](https://www.youtube.com/watch?v=TA2F30RhipU)
 
 [Python profiles](profile.json) · `r3ptar`

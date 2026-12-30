@@ -32,8 +32,8 @@ porter:
 r3ptar:
   - ["The motor at the back drives the snake forwards and backwards.", "Motoren bak driver slangen fram og tilbake.", "Задний мотор ведёт змею вперёд и назад.", "Der hintere Motor treibt die Schlange vorwärts und rückwärts an."]
   - ["A smaller motor steers it through two gears.", "En mindre motor styrer den med to tannhjul.", "Мотор поменьше поворачивает её с помощью двух шестерёнок.", "Ein kleinerer Motor lenkt sie über zwei Zahnräder."]
-  - ["The infrared sensor takes turns looking for objects and listening to the remote.", "IR-sensoren bytter mellom å lete etter ting og å ta imot signaler fra fjernkontrollen.", "ИК-датчик по очереди ищет препятствия и принимает команды пульта.", "Der Infrarotsensor sucht abwechselnd nach Hindernissen und empfängt Signale der Fernbedienung."]
-  - ["The neck motor turns 5° and back when an object comes close.", "Halsmotoren dreier 5° og tilbake når noe kommer nær.", "Когда предмет приближается, мотор шеи поворачивается на 5° и обратно.", "Wenn sich etwas nähert, dreht sich der Halsmotor um 5° und zurück."]
+  - ["The infrared sensor in the head notices things nearby and listens to the remote.", "IR-sensoren i hodet merker ting i nærheten og tar imot signaler fra fjernkontrollen.", "ИК-датчик в голове замечает предметы рядом и принимает команды пульта.", "Der Infrarotsensor im Kopf bemerkt Dinge in der Nähe und empfängt Signale der Fernbedienung."]
+  - ["A large motor in the neck makes the head strike a little way forward.", "En stor motor i halsen får hodet til å hugge litt framover.", "Большой мотор в шее делает головой короткий бросок вперёд.", "Ein großer Motor im Hals lässt den Kopf ein Stück nach vorn stoßen."]
 rac3r:
   - ["The front wheels steer like on a real truck.","Forhjulene svinger som på en ekte lastebil.","Передние колёса поворачивают, как у настоящего грузовика.","Die Vorderräder lenken wie bei einem echten Lkw."]
   - ["Two large motors drive the rear wheels, one for each side.","To store motorer driver bakhjulene, én på hver side.","Два больших мотора крутят задние колёса, по одному на сторону.","Zwei große Motoren treiben die Hinterräder an, einer auf jeder Seite."]
@@ -73,10 +73,10 @@ robodoz3r:
   - ["Tracks and gear wheels give it a real bulldozer look.","Belter og tannhjul får den til å ligne en ekte bulldoser.","С гусеницами и большими шестернями он похож на настоящий бульдозер.","Mit Ketten und Zahnrädern sieht er aus wie eine echte Planierraupe."]
   - ["Drive it with the infrared remote control that comes with the set.","Kjør den med den infrarøde fjernkontrollen fra settet.","Им можно управлять с ИК-пульта из набора.","Steuere ihn mit der Infrarot-Fernbedienung aus dem Set."]
 ev3rstorm:
-  - ["Drive the tracks on channel 1.", "Kjør beltene på kanal 1.", "Управляй гусеницами на канале 1.", "Steuere die Ketten auf Kanal 1."]
+  - ["Drive the tracks on channel 1.", "Kjør beltene på kanal 1.", "Управляйте гусеницами на канале 1.", "Steuere die Ketten auf Kanal 1."]
   - ["The EV3 lights up green going forwards and red going backwards.", "EV3 lyser grønt når roboten kjører framover og rødt når den rygger.", "При езде вперёд EV3 светится зелёным, а при езде назад красным.", "Der EV3 leuchtet vorwärts grün und rückwärts rot."]
-  - ["On channel 2, choose which way the tool on the arm turns.", "På kanal 2 velger du hvilken vei verktøyet på armen skal dreie.", "На канале 2 выбери, в какую сторону повернуть инструмент на руке.", "Auf Kanal 2 bestimmst du die Drehrichtung des Werkzeugs am Arm."]
-  - ["Press the touch sensor to end the program.", "Trykk på trykksensoren for å avslutte programmet.", "Нажми на датчик касания, чтобы завершить программу.", "Drücke auf den Berührungssensor, um das Programm zu beenden."]
+  - ["On channel 2, choose which way the tool on the arm turns.", "På kanal 2 velger du hvilken vei verktøyet på armen skal dreie.", "На канале 2 выберите, в какую сторону повернуть инструмент на руке.", "Auf Kanal 2 bestimmst du die Drehrichtung des Werkzeugs am Arm."]
+  - ["Press the touch sensor to end the program.", "Trykk på trykksensoren for å avslutte programmet.", "Нажмите на датчик касания, чтобы завершить программу.", "Drücke auf den Berührungssensor, um das Programm zu beenden."]
 plott3r:
   - ["It draws on a strip of paper with an ordinary felt-tip pen.","Den tegner på en papirstrimmel med en vanlig tusj.","Он рисует на полоске бумаги обычным фломастером.","Er zeichnet mit einem normalen Filzstift auf einen Papierstreifen."]
   - ["One motor feeds the paper, one moves the pen and one lifts it.","Én motor mater papiret, én flytter pennen og én løfter den.","Один мотор подаёт бумагу, второй двигает фломастер, третий его поднимает.","Ein Motor schiebt das Papier, einer bewegt den Stift und einer hebt ihn an."]
@@ -154,8 +154,8 @@ color-sorter:
   - ["A chute holds the bricks, and a motor ejects them one by one.","En renne holder klossene, og en motor dytter dem ut én etter én.","Кубики лежат в лотке, а мотор выталкивает их по одному.","Eine Rutsche hält die Steine, und ein Motor schiebt sie einzeln heraus."]
   - ["A touch sensor at the end tells the belt where it starts.","En trykksensor i enden forteller beltet hvor det starter.","Датчик касания на краю показывает ленте её начальное положение.","Ein Berührungssensor am Ende zeigt dem Band seine Startposition."]
 gripp3r:
-  - ["On channel 1 you control the two large motors that drive the tracks.", "På kanal 1 styrer du de to store motorene som driver beltene.", "На канале 1 ты управляешь двумя большими моторами гусениц.", "Auf Kanal 1 steuerst du die beiden großen Kettenmotoren."]
-  - ["Switch to channel 4 to open or close the claw.", "Bytt til kanal 4 for å åpne eller lukke kloa.", "Переключись на канал 4, чтобы открыть или закрыть захват.", "Wechsle zu Kanal 4, um die Klaue zu öffnen oder zu schließen."]
+  - ["On channel 1 you control the two large motors that drive the tracks.", "På kanal 1 styrer du de to store motorene som driver beltene.", "На канале 1 вы управляете двумя большими моторами гусениц.", "Auf Kanal 1 steuerst du die beiden großen Kettenmotoren."]
+  - ["Switch to channel 4 to open or close the claw.", "Bytt til kanal 4 for å åpne eller lukke kloa.", "Переключитесь на канал 4, чтобы открыть или закрыть захват.", "Wechsle zu Kanal 4, um die Klaue zu öffnen oder zu schließen."]
   - ["We moved the touch sensor to the front crossbeam so a new press by the load closes the claw once.", "Vi flyttet trykksensoren til den fremre tverrbjelken slik at et nytt trykk fra lasten lukker kloa én gang.", "Мы перенесли датчик касания на переднюю поперечину. При новом нажатии груза захват закрывается один раз.", "Wir haben den Berührungssensor an den vorderen Querbalken versetzt. Ein neuer Druck der Last schließt die Klaue einmal."]
 gyro-boy:
   - ["It stands on only two wheels, and a gyro senses which way it tips.","Den står på bare to hjul, og en gyro merker hvilken vei den vipper.","Он стоит всего на двух колёсах, а гироскоп чувствует, куда он наклоняется.","Er steht auf nur zwei Rädern, und ein Gyro spürt, wohin er kippt."]
@@ -211,7 +211,6 @@ egg-decorator-core:
 driving-bas3:
   - ["Each large motor turns one wheel. Drive the wheels in opposite directions to turn on the spot.", "Hver stor motor driver ett hjul. Kjør hjulene hver sin vei for å snu på stedet.", "Каждый большой мотор вращает одно колесо. Вращайте колёса в разные стороны для разворота на месте.", "Jeder große Motor treibt ein Rad an. Drehe die Räder gegenläufig, um auf der Stelle zu wenden."]
   - ["Four red pins hold the lift steady while the fork moves.", "Fire røde pinner holder løftemekanismen fast når gaffelen beveger seg.", "Четыре красных штифта удерживают подъёмник на месте при движении вилки.", "Vier rote Stifte halten den Heber fest, wenn sich die Gabel bewegt."]
-  - ["Use the 25 cm cable for A and two 35 cm cables for B and C.", "Bruk kabelen på 25 cm til A og to kabler på 35 cm til B og C.", "Для A возьмите кабель 25 см, для B и C два кабеля по 35 см.", "Nimm das 25 cm lange Kabel für A und zwei 35 cm lange Kabel für B und C."]
   - ["The medium motor raises the fork through two 12-tooth gears.", "Den mellomstore motoren løfter gaffelen med to tannhjul med 12 tenner hver.", "Средний мотор поднимает вилку через две шестерни по 12 зубьев.", "Der mittlere Motor hebt die Gabel über zwei Zahnräder mit je 12 Zähnen."]
 droidbot-model-c:
   - ["A sliding axle presses the touch sensor when the bumper hits a box.", "En aksling trykker på trykksensoren når støtfangeren treffer en eske.", "При касании коробки ось бампера нажимает на датчик касания.", "Trifft die Stoßstange auf einen Karton, drückt eine Achse auf den Berührungssensor."]
@@ -278,7 +277,6 @@ flipper-sumo-core:
 roost3r:
   - ["One large motor drives both legs.", "Én stor motor driver begge beina.", "Один большой мотор приводит в движение обе ноги.", "Ein großer Motor bewegt beide Beine."]
   - ["The gears turn two cranks on each side. One foot moves forward as the other moves back.", "Tannhjulene dreier to sveiver på hver side. En fot går fram mens den andre går bakover.", "Шестерни вращают по два кривошипа с каждой стороны. Одна лапа идёт вперёд, другая назад.", "Die Zahnräder drehen auf jeder Seite zwei Kurbeln. Ein Fuß geht vor, der andere zurück."]
-  - ["Use the 50 cm cable for B and a 25 cm cable for 4. Some close-ups leave out the cables.", "Bruk kabelen på 50 cm til B og en kabel på 25 cm til 4. Noen nærbilder viser ikke kablene.", "Возьмите кабель 50 см для B и кабель 25 см для порта 4. На некоторых крупных планах кабели не показаны.", "Nimm das 50 cm lange Kabel für B und ein 25 cm langes für 4. Auf manchen Nahbildern fehlen die Kabel."]
   - ["The infrared sensor looks ahead for obstacles.", "Den infrarøde sensoren ser etter hindringer foran hanen.", "Инфракрасный датчик замечает препятствия перед петухом.", "Der Infrarotsensor erkennt Hindernisse vor dem Hahn."]
 wack3m:
   - ["Each motor lifts a different target.", "Hver motor løfter sitt eget mål.", "Каждый мотор поднимает свою мишень.", "Jeder Motor hebt ein eigenes Ziel."]

@@ -80,7 +80,7 @@ class Examples(unittest.TestCase):
         def tool(name, port):
             return [e[3] for e in replay(name).events if e[0] in ("time", "step") and e[2] == port]
 
-        self.assertEqual(tool("gripper", 1), [15, -15, 15, -15])
+        self.assertEqual(tool("gripper", 1), [-15, 15, -15, 15])
         self.assertEqual(tool("storm", 1), [-25, 25])
         self.assertEqual(tool("snake", 8), [15, -15])
         self.assertEqual(tool("scorpion", 8), [-20, 20])

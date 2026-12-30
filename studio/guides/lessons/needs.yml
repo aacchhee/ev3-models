@@ -92,7 +92,11 @@ domabot:
     - ["LEGO NXT motors and sensors", "Motorer og sensorer fra LEGO NXT", "Моторы и датчики LEGO NXT", "Motoren und Sensoren von LEGO NXT"]
   code:
     - ["Use the EV3 brick in place of the NXT brick.", "Bruk EV3-klossen i stedet for NXT-klossen.", "Используйте блок EV3 вместо блока NXT.", "Verwende den EV3-Stein anstelle des NXT-Steins."]
-driving-bas3: ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
+driving-bas3:
+  base:
+    - ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
+  cables:
+    - ["Use the 25 cm cable for A and two 35 cm cables for B and C.", "Bruk kabelen på 25 cm til A og to kabler på 35 cm til B og C.", "Для A возьмите кабель 25 см, для B и C два кабеля по 35 см.", "Nimm das 25 cm lange Kabel für A und zwei 35 cm lange Kabel für B und C."]
 driving-base:
   base:
     - ["Core Set 45544 with its rechargeable battery", "Grunnsett 45544 med oppladbart batteri", "Базовый набор 45544 с аккумулятором", "Basis-Set 45544 mit Akku"]
@@ -175,14 +179,14 @@ gripp3r:
   base:
     - ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
   cables:
-    - ["Use 25 cm leads for A, B and C. Use 35 cm for 1 and 4.", "Bruk 25 cm til A, B og C og 35 cm til 1 og 4.", "Для A, B и C возьми кабели 25 см, для 1 и 4 по 35 см.", "Nimm 25 cm für A, B und C und 35 cm für 1 und 4."]
+    - ["Use 25 cm leads for A, B and C. Use 35 cm for 1 and 4.", "Bruk 25 cm til A, B og C og 35 cm til 1 og 4.", "Для A, B и C возьмите кабели 25 см, для 1 и 4 по 35 см.", "Nimm 25 cm für A, B und C und 35 cm für 1 und 4."]
     - ["The coloured lines show where the black cables go.", "De fargede linjene viser hvor de svarte kablene skal ligge.", "Цветные линии показывают, как проложить чёрные провода.", "Die farbigen Linien zeigen den Weg der schwarzen Kabel."]
     - ["Follow orange for A, yellow for B, blue for C, green for 1 and red for 4.", "Følg oransje for A, gult for B, blått for C, grønt for 1 og rødt for 4.", "Оранжевая линия ведёт к A, жёлтая к B, синяя к C, зелёная к 1, красная к 4.", "Folge der orangefarbenen Linie für A, der gelben für B, der blauen für C, der grünen für 1 und der roten für 4."]
-    - ["Leave earlier cables plugged in even when a close-up leaves them out.", "La kablene stå i selv om de ikke vises på et nærbilde.", "Не отключай провода, даже если их не видно на крупном плане.", "Lass die Kabel eingesteckt, auch wenn sie in einer Nahaufnahme fehlen."]
+    - ["Leave earlier cables plugged in even when a close-up leaves them out.", "La kablene stå i selv om de ikke vises på et nærbilde.", "Не отключайте провода, даже если их не видно на крупном плане.", "Lass die Kabel eingesteckt, auch wenn sie in einer Nahaufnahme fehlen."]
   code:
-    - ["Put two AAA batteries in the infrared remote (72156).", "Sett to AAA-batterier i IR-fjernkontrollen (72156).", "Вставь две батарейки AAA в ИК-пульт (72156).", "Setze zwei AAA-Batterien in die Infrarot-Fernbedienung (72156) ein."]
-    - ["Before every start with power off, set a 48 mm gap between the rollers. Let the red button spring out. Keep fingers away.", "Før hver start må du slå av strømmen og stille inn 48 mm mellom rullene. Slipp den røde knappen. Hold fingrene unna.", "Перед каждым запуском при выключенном питании оставь между роликами 48 мм. Отпусти красную кнопку. Убери пальцы.", "Stelle vor jedem Start bei ausgeschaltetem EV3 48 mm Abstand zwischen den Rollen ein. Lass den roten Knopf los. Halte die Finger fern."]
-    - ["On channel 4, red up closes and red down opens. Each stroke turns A by 9°. A held key stops at that limit. The example ends after ten readings.", "På kanal 4 lukker rød opp kloa og rød ned åpner den. A dreier 9° og stopper selv om du holder knappen inne. Eksemplet slutter etter ti avlesninger.", "На канале 4 верхняя красная кнопка закрывает захват, нижняя открывает. A поворачивается на 9° и останавливается, даже если держать кнопку. Пример завершается после десяти опросов.", "Auf Kanal 4 schließt Rot oben die Klaue und Rot unten öffnet sie. A dreht sich um 9° und stoppt auch bei gehaltener Taste. Das Beispiel endet nach zehn Abfragen."]
+    - ["Put two AAA batteries in the infrared remote (72156).", "Sett to AAA-batterier i IR-fjernkontrollen (72156).", "Вставьте две батарейки AAA в ИК-пульт (72156).", "Setze zwei AAA-Batterien in die Infrarot-Fernbedienung (72156) ein."]
+    - ["Before every start with power off, set a 48 mm gap between the rollers. Let the red button spring out. Keep fingers away.", "Før hver start må du slå av strømmen og stille inn 48 mm mellom rullene. Slipp den røde knappen. Hold fingrene unna.", "Перед каждым запуском при выключенном питании оставьте между роликами 48 мм. Отпустите красную кнопку. Уберите пальцы.", "Stelle vor jedem Start bei ausgeschaltetem EV3 48 mm Abstand zwischen den Rollen ein. Lass den roten Knopf los. Halte die Finger fern."]
+    - ["On channel 4, red up closes and red down opens. Each stroke turns A by 15°. A held key stops at that limit. The example ends after ten readings.", "På kanal 4 lukker rød opp kloa og rød ned åpner den. A dreier 15° og stopper selv om du holder knappen inne. Eksemplet slutter etter ti avlesninger.", "На канале 4 верхняя красная кнопка закрывает захват, нижняя открывает. A поворачивается на 15° и останавливается, даже если держать кнопку. Пример завершается после десяти опросов.", "Auf Kanal 4 schließt Rot oben die Klaue und Rot unten öffnet sie. A dreht sich um 15° und stoppt auch bei gehaltener Taste. Das Beispiel endet nach zehn Abfragen."]
 gyro-boy:
   base:
     - ["Core Set 45544 with its rechargeable battery", "Grunnsett 45544 med oppladbart batteri", "Базовый набор 45544 с аккумулятором", "Basis-Set 45544 mit Akku"]
@@ -272,12 +276,12 @@ ev3rstorm:
   base:
     - ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
   cables:
-    - ["Use 25 cm for 1, 3 and 4, 35 cm for B and C, and 50 cm for A.", "Bruk 25 cm til 1, 3 og 4, 35 cm til B og C og 50 cm til A.", "Возьми по 25 см для 1, 3 и 4, по 35 см для B и C и 50 см для A.", "Nimm 25 cm für 1, 3 und 4, 35 cm für B und C und 50 cm für A."]
+    - ["Use 25 cm for 1, 3 and 4, 35 cm for B and C, and 50 cm for A.", "Bruk 25 cm til 1, 3 og 4, 35 cm til B og C og 50 cm til A.", "Возьмите по 25 см для 1, 3 и 4, по 35 см для B и C и 50 см для A.", "Nimm 25 cm für 1, 3 und 4, 35 cm für B und C und 50 cm für A."]
     - ["The coloured lines show where the black cables go.", "De fargede linjene viser hvor de svarte kablene skal ligge.", "Цветные линии показывают, как проложить чёрные провода.", "Die farbigen Linien zeigen den Weg der schwarzen Kabel."]
     - ["Follow orange for A, blue for B, red for C, green for 1, yellow for 3 and black for 4.", "Følg oransje for A, blått for B, rødt for C, grønt for 1, gult for 3 og svart for 4.", "Оранжевая линия ведёт к A, синяя к B, красная к C, зелёная к 1, жёлтая к 3, чёрная к 4.", "Folge der orangefarbenen Linie für A, der blauen für B, der roten für C, der grünen für 1, der gelben für 3 und der schwarzen für 4."]
-    - ["Leave earlier cables plugged in even when a close-up leaves them out.", "La kablene stå i selv om de ikke vises på et nærbilde.", "Не отключай провода, даже если их не видно на крупном плане.", "Lass die Kabel eingesteckt, auch wenn sie in einer Nahaufnahme fehlen."]
+    - ["Leave earlier cables plugged in even when a close-up leaves them out.", "La kablene stå i selv om de ikke vises på et nærbilde.", "Не отключайте провода, даже если их не видно на крупном плане.", "Lass die Kabel eingesteckt, auch wenn sie in einer Nahaufnahme fehlen."]
   code:
-    - ["Put two AAA batteries in the infrared remote (72156).", "Sett to AAA-batterier i IR-fjernkontrollen (72156).", "Вставь две батарейки AAA в ИК-пульт (72156).", "Setze zwei AAA-Batterien in die Infrarot-Fernbedienung (72156) ein."]
+    - ["Put two AAA batteries in the infrared remote (72156).", "Sett to AAA-batterier i IR-fjernkontrollen (72156).", "Вставьте две батарейки AAA в ИК-пульт (72156).", "Setze zwei AAA-Batterien in die Infrarot-Fernbedienung (72156) ein."]
 plott3r:
   base:
     - ["Home Set 31313 + the parts below", "Home-sett 31313 + delene nedenfor", "Домашний набор 31313 + детали ниже", "Home-Set 31313 + folgende Teile"]
@@ -312,13 +316,13 @@ r3ptar:
   base:
     - ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
   cables:
-    - ["Use 25 cm for B, 35 cm for A and D, and 50 cm for 4.", "Bruk 25 cm til B, 35 cm til A og D og 50 cm til 4.", "Возьми 25 см для B, по 35 см для A и D и 50 см для 4.", "Nimm 25 cm für B, 35 cm für A und D und 50 cm für 4."]
+    - ["Use 25 cm for B, 35 cm for A and D, and 50 cm for 4.", "Bruk 25 cm til B, 35 cm til A og D og 50 cm til 4.", "Возьмите 25 см для B, по 35 см для A и D и 50 см для 4.", "Nimm 25 cm für B, 35 cm für A und D und 50 cm für 4."]
     - ["The coloured lines show where the black cables go.", "De fargede linjene viser hvor de svarte kablene skal ligge.", "Цветные линии показывают, как проложить чёрные провода.", "Die farbigen Linien zeigen den Weg der schwarzen Kabel."]
     - ["Follow blue for B, yellow for D, orange for A and black for 4.", "Følg blått for B, gult for D, oransje for A og svart for 4.", "Синяя линия ведёт к B, жёлтая к D, оранжевая к A, чёрная к 4.", "Folge der blauen Linie für B, der gelben für D, der orangefarbenen für A und der schwarzen für 4."]
-    - ["Leave earlier cables plugged in even when a close-up leaves them out.", "La kablene stå i selv om de ikke vises på et nærbilde.", "Не отключай провода, даже если их не видно на крупном плане.", "Lass die Kabel eingesteckt, auch wenn sie in einer Nahaufnahme fehlen."]
+    - ["Leave earlier cables plugged in even when a close-up leaves them out.", "La kablene stå i selv om de ikke vises på et nærbilde.", "Не отключайте провода, даже если их не видно на крупном плане.", "Lass die Kabel eingesteckt, auch wenn sie in einer Nahaufnahme fehlen."]
   code:
-    - ["Put two AAA batteries in the infrared remote (72156).", "Sett to AAA-batterier i IR-fjernkontrollen (72156).", "Вставь две батарейки AAA в ИК-пульт (72156).", "Setze zwei AAA-Batterien in die Infrarot-Fernbedienung (72156) ein."]
-    - ["Keep the lower loop on 4 free to swing. Start with the steering straight and the locking holes aligned, pin out. Each new approach turns D by 5° and back.", "La den nedre løkken på 4 svinge fritt. Start med rett styring og låsehullene på linje uten pinnen. Hver ny tilnærming dreier D 5° og tilbake.", "Оставь нижнюю петлю кабеля 4 свободной. Перед запуском поставь руль прямо и совмести стопорные отверстия без штифта. При каждом новом приближении D поворачивается на 5° и обратно.", "Lass die untere Schlaufe an 4 frei schwingen. Stelle die Lenkung gerade und richte die Sicherungslöcher ohne Stift aus. Bei jeder neuen Annäherung dreht sich D um 5° und zurück."]
+    - ["Put two AAA batteries in the infrared remote (72156).", "Sett to AAA-batterier i IR-fjernkontrollen (72156).", "Вставьте две батарейки AAA в ИК-пульт (72156).", "Setze zwei AAA-Batterien in die Infrarot-Fernbedienung (72156) ein."]
+    - ["Keep the lower loop on 4 free to swing. Start with the steering straight and the locking holes aligned, pin out. Each new approach turns D by 5° and back.", "La den nedre løkken på 4 svinge fritt. Start med rett styring og låsehullene på linje uten pinnen. Hver ny tilnærming dreier D 5° og tilbake.", "Оставьте нижнюю петлю кабеля 4 свободной. Перед запуском поставьте руль прямо и совместите стопорные отверстия без штифта. При каждом новом приближении D поворачивается на 5° и обратно.", "Lass die untere Schlaufe an 4 frei schwingen. Stelle die Lenkung gerade und richte die Sicherungslöcher ohne Stift aus. Bei jeder neuen Annäherung dreht sich D um 5° und zurück."]
 rac3r: ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
 el3ctric-guitar:
   base:
@@ -337,7 +341,11 @@ robot-arm:
   materials:
     - ["A steady padded stand about 157 mm high with a narrow top (about 12 × 12 mm)", "En stødig, polstret støtte, ca. 157 mm høy med smal topp (ca. 12 × 12 mm)", "Устойчивая подставка высотой около 157 мм с мягким узким верхом (около 12 × 12 мм)", "Eine stabile, gepolsterte Stütze, etwa 157 mm hoch mit schmaler Oberseite (etwa 12 × 12 mm)"]
     - ["A soft spacer 16 mm thick", "Et mykt mellomlegg på 16 mm", "Мягкая прокладка толщиной 16 мм", "Eine weiche, 16 mm dicke Einlage"]
-roost3r: ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
+roost3r:
+  base:
+    - ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
+  cables:
+    - ["Use the 50 cm cable for B and a 25 cm cable for 4. Some close-ups leave out the cables.", "Bruk kabelen på 50 cm til B og en kabel på 25 cm til 4. Noen nærbilder viser ikke kablene.", "Возьмите кабель 50 см для B и кабель 25 см для порта 4. На некоторых крупных планах кабели не показаны.", "Nimm das 50 cm lange Kabel für B und ein 25 cm langes für 4. Auf manchen Nahbildern fehlen die Kabel."]
 sambot:
   base:
     - ["Core Set 45544 + the parts below", "Grunnsett 45544 + delene nedenfor", "Базовый набор 45544 + детали ниже", "Basis-Set 45544 + folgende Teile"]

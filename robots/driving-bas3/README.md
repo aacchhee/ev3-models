@@ -8,6 +8,8 @@ Illustrated
 
 [Build notes](../../cad/classroom/geometry/models/driving-bas3/BUILD.md)
 
+[Python example, simulation and changing ports](PYTHON.md)
+
 Source · [Ahmad Sahar](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf)
 
 [Python profiles](profile.json) · `driving-bas3`

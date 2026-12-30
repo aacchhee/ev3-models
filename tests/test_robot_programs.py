@@ -1,0 +1,176 @@
+"""Offline checks for the Brick Studio programs of GRIPP3R, R3PTAR, Roost3r and Driving Bas3."""
+from pathlib import Path
+from unittest import TestCase
+
+from ev3libs import Lesson
+from ev3libs.language import from_python
+
+ROOT = Path(__file__).parents[1]
+CENTRE = 2
+
+
+def lesson(path):
+    return Lesson(from_python((ROOT / 'robots' / path).read_text(encoding='utf8'), wrapper_module='studio'))
+
+
+def moves(data, port):
+    return [e[3] for e in data['events'] if e[1] == 'move' and e[2] == port]
+
+
+def cross(a, b):
+    return [a[1]*b[2] - a[2]*b[1], a[2]*b[0] - a[0]*b[2], a[0]*b[1] - a[1]*b[0]]
+
+
+def placed(model, part):
+    """Position and axes of a part. LDraw's y points down."""
+    text = (ROOT / 'cad' / model / 'model.ldr').read_text(encoding='utf8')
+    rows = [line.split() for line in text.splitlines()]
+    found = []
+    for row in rows:
+        if row[:1] == ['1'] and row[14] == part:
+            v = [float(n) for n in row[2:14]]
+            found.append((v[:3], [v[3::3], v[4::3], v[5::3]]))
+    return found
+
+
+class GripperProgramTests(TestCase):
+    program = lesson('gripp3r/remote.py')
+
+    def run_with(self, drive=0, claw=0, touch=0, stop=1, seconds=20):
+        return self.program.simulate({'remote4': drive, 'remote_4_4': claw, 'touch1': touch,
+                                      'button0': [[0, 0], [stop, CENTRE]]}, seconds=seconds)
+
+    def test_tracks_follow_channel_1(self):
+        self.assertTrue(self.program.compile().startswith(b'LEGO'))
+        for key, left, right in ((0, 0, 0), (1, 25, 0), (2, -25, 0), (3, 0, 25), (4, 0, -25), (5, 25, 25),
+                                 (6, 25, -25), (7, -25, 25), (8, -25, -25)):
+            data = self.run_with(key)
+            self.assertTrue(data['complete'])
+            speeds = {tuple(speed) for speed in moves(data, 'BC')}
+            self.assertEqual(speeds, {(left, right)} if left or right else set())
+            self.assertEqual((data['angles']['A'], data['led']), (0, 'off'))
+
+    def test_the_claw_moves_while_a_red_button_is_held(self):
+        for key, sign in ((1, -1), (2, 1)):
+            data = self.run_with(claw=[[0, 0], [.3, key], [.8, 0]], stop=2)
+            self.assertAlmostEqual(data['angles']['A'], sign*50, delta=12)
+            self.assertEqual((data['angles']['B'], data['angles']['C']), (0, 0))
+
+    def test_a_new_press_closes_the_claw_once(self):
+        self.assertEqual(self.run_with(touch=1, stop=2)['angles']['A'], 0)
+        once = self.run_with(5, touch=[[0, 0], [.5, 1]], stop=3)
+        self.assertAlmostEqual(once['angles']['A'], -30, delta=2)
+        twice = self.run_with(touch=[[0, 0], [.5, 1], [1.2, 0], [1.6, 1]], stop=3)
+        self.assertAlmostEqual(twice['angles']['A'], -60, delta=4)
+
+
+class SnakeProgramTests(TestCase):
+    program = lesson('r3ptar/remote.py')
+
+    def run_with(self, keys, stop=1, seconds=20):
+        return self.program.simulate({'remote4': keys, 'button0': [[0, 0], [stop, CENTRE]]}, seconds=seconds)
+
+    def test_red_buttons_drive(self):
+        self.assertTrue(self.program.compile().startswith(b'LEGO'))
+        for key, speed in ((1, 20), (2, -20), (3, 0), (4, 0), (5, 20), (6, 20), (7, -20), (8, -20)):
+            data = self.run_with(key)
+            self.assertTrue(data['complete'])
+            self.assertEqual({v for v, in moves(data, 'B')}, {speed} if speed else set())
+            self.assertEqual((data['angles']['A'], data['angles']['D'], data['led']), (0, 0, 'off'))
+
+    def test_steering_takes_two_steps_to_each_side_and_returns(self):
+        for key, sign in ((3, 1), (4, -1)):
+            presses = [[0, 0]] + [[.3 + .3*n, key if n % 2 == 0 else 0] for n in range(8)]
+            for stop, end in ((50, sign*30), (4, 0)):
+                data = self.run_with(presses, stop=stop, seconds=5)
+                self.assertAlmostEqual(data['angles']['A'], end, delta=.01)
+            held = self.run_with([[0, 0], [.3, key]], stop=50, seconds=3)
+            self.assertAlmostEqual(held['angles']['A'], sign*15, delta=.01)
+
+    def test_the_beacon_button_strikes_once(self):
+        data = self.run_with([[0, 0], [.3, 9]], stop=3)
+        self.assertEqual(moves(data, 'D'), [[15], [-15]])
+        self.assertAlmostEqual(data['angles']['D'], 0, delta=.01)
+
+
+class RoosterProgramTests(TestCase):
+    program = lesson('roost3r/walk.py')
+    press = [[0, 0], [.2, CENTRE], [.4, 0]]
+
+    def test_waits_for_the_centre_button(self):
+        self.assertTrue(self.program.compile().startswith(b'LEGO'))
+        data = self.program.simulate({'proximity4': 80}, seconds=3)
+        self.assertFalse(data['complete'])
+        self.assertEqual(moves(data, 'B'), [])
+
+    def test_walks_until_something_is_near(self):
+        free = self.program.simulate({'proximity4': 80, 'button0': self.press + [[3, CENTRE]]}, seconds=10)
+        self.assertTrue(free['complete'])
+        self.assertEqual({v for v, in moves(free, 'B')}, {30})
+        self.assertGreater(free['angles']['B'], 600)
+        near = self.program.simulate({'proximity4': 20, 'button0': self.press + [[3, CENTRE]]}, seconds=10)
+        self.assertTrue(near['complete'])
+        self.assertEqual((moves(near, 'B'), near['led']), ([], 'off'))
+
+
+class ForkProgramTests(TestCase):
+    def test_drives_lifts_returns_and_lowers(self):
+        program = lesson('driving-bas3/fork.py')
+        self.assertTrue(program.compile().startswith(b'LEGO'))
+        self.assertFalse(program.simulate({'button0': 0}, seconds=3)['complete'])
+        data = program.simulate({'button0': [[0, 0], [.2, CENTRE], [.4, 0]]}, seconds=30)
+        self.assertTrue(data['complete'])
+        self.assertEqual([(e[2], e[3]) for e in data['events'] if e[1] == 'move'],
+                         [('BC', [20, 20]), ('A', [10]), ('BC', [-20, -20]), ('A', [-10])])
+        for angle in data['angles'].values():
+            self.assertAlmostEqual(angle, 0, delta=.01)
+
+
+class DirectionTests(TestCase):
+    """Work out from the models which way the motors turn at a plus speed.
+
+    A large motor turns its hub about its own -x axis. A medium motor turns its hub
+    clockwise as seen from the hub, which sits at the part's -z end. In LDraw's axes
+    that is a turn about the part's +z axis.
+    """
+    tracks = 'bonus/geometry/models/gripp3r'
+    snake = 'bonus/geometry/models/r3ptar'
+    rooster = 'classroom/geometry/models/roost3r'
+    fork = 'classroom/geometry/models/driving-bas3'
+
+    def test_plus_goes_toward_the_infrared_sensor(self):
+        for model, count in ((self.tracks, 2), (self.snake, 1), (self.rooster, 1)):
+            (sensor,) = placed(model, '95654.dat')
+            looks = [-n for n in sensor[1][2]]
+            motors = placed(model, '95658.dat')
+            self.assertEqual(len(motors), count)
+            for _, axes in motors:
+                # The top of a wheel or crank moves the way the robot goes.
+                top = cross([-n for n in axes[0]], [0, -1, 0])
+                self.assertGreater(sum(a*b for a, b in zip(top, looks)), .9, model)
+
+    def test_the_claw_closes_at_a_minus_speed(self):
+        (motor,) = placed(self.tracks, '99455.dat')
+        self.assertEqual(motor[0], [0, 0, 0])
+        turn = motor[1][2]
+        self.assertEqual(turn, [0, 0, -1])
+        # The first 20-tooth gear stands on the robot's right side of the motor's gear.
+        gears = {p[0][2]: p[0][0] for p in placed(self.tracks, '32269.dat')}
+        self.assertEqual(gears, {90: -20, 50: 20, 130: 0})
+        rim = cross(turn, [gears[50], 0, 0])       # movement of the teeth that meet
+        axle = 1 if cross([1, 0, 0], [0, 0, -1])[1] * rim[1] > 0 else -1
+        # Two more pairs of gears turn the last axle the same way as the first.
+        for x in (100, -100):
+            top = cross([axle, 0, 0], [0, -1, 0])  # top of the knob wheel on the axle
+            jaw = 1 if cross([0, 1, 0], [-x, 0, 0])[2] * top[2] > 0 else -1
+            tip = cross([0, jaw, 0], [0, 0, 1])    # the jaws reach forward
+            self.assertGreater(tip[0] * x, 0)      # away from the middle at a plus speed
+
+    def test_plus_lifts_the_fork(self):
+        (motor,) = placed(self.fork, '99455.dat')
+        gears = placed(self.fork, '32270.dat')
+        (drive,) = [g for g in gears if g[0][0] == 0]
+        (driven,) = [g for g in gears if g[0][0] != 0]
+        rim = cross(motor[1][2], [driven[0][0] - drive[0][0], 0, 0])
+        axle = 1 if cross([1, 0, 0], [0, 0, -1])[1] * rim[1] > 0 else -1
+        self.assertLess(cross([axle, 0, 0], [0, 0, 1])[1], 0)
