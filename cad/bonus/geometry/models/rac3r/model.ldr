@@ -736,11 +736,11 @@
 0 STEP
 0 // 90 | PDF 30-30 | Turn the rear towards you. Lead the sensor cable from between the motors over the left motor to port 4. It is the lowest port on the left.
 0 STEP
-0 // 91 | PDF 31-31 | Look at the truck from behind. Plug a 25 cm cable into each large motor from the front (small picture from below). Lead the cable of the left motor under the EV3 to port B on the right. Lead the cable of the right motor up beside it to port C.
+0 // 91 | PDF 31-31 | Plug a 25 cm cable into each large motor from the front (small picture from below). From the rear, route the left lead under the EV3 to port B on the right. Lead the cable of the right motor up beside it to port C.
 0 STEP
-0 // 92 | PDF 32-32 | Plug a 25 cm cable into the medium motor and lead it up through the rear grey frame to port A. When you steer to both sides, no cable may touch a wheel or the steering. For remote control you also need the IR beacon.
+0 // 92 | PDF 32-32 | Plug a 25 cm cable into the medium motor (small picture from below). Run it under the front edge of the rear grey frame and up through the opening to A. Check both turns for cable rub before using the IR beacon.
 0 STEP
-0 // 93 | PDF 32-32 | Follow these steps only to change AA batteries. The rechargeable battery is charged in the finished truck. Switch off the EV3. Unplug cables A, B and C on the right and cable 4 on the left (small picture).
+0 // 93 | PDF 32-32 | Only follow these steps to replace AA cells. Charge a rechargeable pack in place. Switch off the EV3 and unplug A, B and C on the right and 4 on the left (small picture).
 0 STEP
 0 // 94 | PDF 32-32 | Turn the front towards you. Pull the upper end of each link outwards off the grey ball. The links stay on the black balls.
 0 STEP
