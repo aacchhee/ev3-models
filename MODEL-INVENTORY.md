@@ -57,7 +57,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Low Tower Crane](robots/low-tower-crane) | Work in progress | [LDraw](cad/machines/geometry/models/fll-576/model.ldr) |
 | [Medium Motor Chassis](robots/fllt-medium-motor-chassis) | Candidate | [LDraw](cad/licensed/geometry/models/fllt-medium-motor-chassis/model.ldr) |
 | [Medium Motor Robot](robots/fllt-medium-motor-robot) | Candidate | [LDraw](cad/licensed/geometry/models/fllt-medium-motor-robot/model.ldr) |
-| [MR B3AM](robots/mr-b3am) | Original guide only | [LDraw](cad/bonus/geometry/models/mr-b3am/model.ldr) |
+| [MR B3AM](robots/mr-b3am) | Illustrated | [LDraw](cad/bonus/geometry/models/mr-b3am/model.ldr) |
 | [NXT Camp Bot](robots/nxt-camp-bot) | Illustrated | [LDraw](cad/lessons/geometry/models/nxt-camp-bot/model.ldr) |
 | [NXT Driving Base](robots/nxt-driving-base) | Illustrated | [LDraw](cad/lessons/geometry/models/nxt-driving-base/model.ldr) |
 | [NXT Rov3r](robots/nxt-rov3r) | Illustrated | [LDraw](cad/classroom/geometry/models/nxt-rov3r/model.ldr) |

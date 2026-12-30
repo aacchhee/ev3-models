@@ -117,11 +117,12 @@ step,page,parts_box,holes,note
 116,83,same,same,LEGO 26
 117,84,same,same,"LEGO 27, part 1 of 2"
 118,84,same,same,"LEGO 27, part 2 of 2"
-119,85,same,same,"LEGO 28, part 1 of 2, red pins drawn back one hole as in the booklet"
-120,85,same,same,"LEGO 28, part 2 of 2"
-121,86,same,same,"LEGO 29, part 1 of 2"
-122,86,same,same,"LEGO 29, part 2 of 2, small picture shows port 3"
-123,87,same,same,LEGO 30
-124,88,same,same,"LEGO 31, part 1 of 3"
-125,88,same,same,"LEGO 31, part 2 of 3, text and test are ours"
-126,88,same,same,"LEGO 31, part 3 of 3, finished robot from both sides"
+119,85,same,same,Fit battery before mounting EV3
+120,87,same,same,Fit pins on loose EV3
+121,88,same,same,Fit panels before mounting to clear tray
+122,85,same,same,Place EV3 between rails
+123,85,same,same,Secure EV3
+124,86,same,same,Motor lead to A
+125,86,same,same,Colour sensor lead to 3
+126,88,same,same,Feed check
+127,88,same,same,Finished machine
