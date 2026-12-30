@@ -1,0 +1,92 @@
+[
+  {
+    "model": "ev3meg/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      39,
+      34
+    ],
+    "reason": "The end of the 5L axle enters the hollow stop end of the red pin, as drawn on EV3MEG PDF page 13. The red pin's bounding axis spans the hollow end."
+  },
+  {
+    "model": "ev3meg/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      40,
+      21
+    ],
+    "reason": "The end of the 4L axle with stop enters the hollow stop end of the red pin, as drawn on EV3MEG PDF page 13. The red pin's bounding axis spans the hollow end."
+  },
+  {
+    "model": "ev3meg/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      133,
+      347
+    ],
+    "reason": "The grey ball of the rear post snaps into a socket of the link 32293, as EV3MEG PDF page 117 shows. The flagged line is the axis of the ball's stem inside the socket."
+  },
+  {
+    "model": "ev3meg/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      144,
+      139
+    ],
+    "reason": "The end of the 5L axle enters the hollow stop end of the red pin, as drawn on EV3MEG PDF page 51. The red pin's bounding axis spans the hollow end."
+  },
+  {
+    "model": "ev3meg/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      145,
+      126
+    ],
+    "reason": "The end of the 4L axle with stop enters the hollow stop end of the red pin, as drawn on EV3MEG PDF page 51. The red pin's bounding axis spans the hollow end."
+  },
+  {
+    "model": "ev3meg/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      201,
+      205
+    ],
+    "reason": "The black pin runs through the round pin hole in the middle of the grey 87082 (EV3MEG PDF page 67). The checker reads the long axis of 87082 as solid, but this crossing is an open hole."
+  },
+  {
+    "model": "ev3meg/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      202,
+      201
+    ],
+    "reason": "The second grey 87082 runs through the round pin hole in the middle of the grey 87082 (EV3MEG PDF page 66). The checker reads the long axis of 87082 as solid, but this crossing is an open hole."
+  },
+  {
+    "model": "ev3meg/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      203,
+      206
+    ],
+    "reason": "The black pin runs through the round pin hole in the middle of the grey 87082 (EV3MEG PDF page 67). The checker reads the long axis of 87082 as solid, but this crossing is an open hole."
+  },
+  {
+    "model": "ev3meg/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      204,
+      203
+    ],
+    "reason": "The second grey 87082 runs through the round pin hole in the middle of the grey 87082 (EV3MEG PDF page 66). The checker reads the long axis of 87082 as solid, but this crossing is an open hole."
+  },
+  {
+    "model": "ev3meg/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      329,
+      347
+    ],
+    "reason": "The grey ball of the upper red block snaps into a socket of the link 32293, as EV3MEG PDF page 116 shows. The flagged line is the axis of the ball's stem inside the socket."
+  }
+]
