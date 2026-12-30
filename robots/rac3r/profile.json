@@ -16,7 +16,9 @@
         "C": "large",
         "4": "infrared"
       },
-      "optional": ""
+      "optional": "",
+      "drive": ["B", "C"],
+      "front": "minus"
     }
   ]
 }

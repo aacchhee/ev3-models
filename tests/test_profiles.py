@@ -111,6 +111,8 @@ def fixture(cls, name):
             samples = repeat(value)
         inputs[int(p)] = (KINDS[kind][0], samples)
     hardware = dict(inputs=inputs, buttons=repeat(2), motor_types=types(cls.profile))
+    if cls.profile.lesson == "rac3r" and name == "bend":
+        hardware["counts"] = encoder_counts(((20, "A", 25), (160, "A", -37), (280, "A", 12)), cls.connections)
     if cls.profile.lesson == "color-sorter" and name == "sort_bin":
         hardware["counts"] = encoder_counts(sorter_travel(18, delay_ms=0), cls.connections)
     if cls.profile.lesson == "driving-base" and name in ("lift", "lift_cycle"):

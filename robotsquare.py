@@ -5,7 +5,33 @@ from robot import Robot, command
 
 
 class Rac3r(Robot):
-    """Steering is on A. The rear wheel pair only receives straight commands."""
+    """A turns the front wheels. Both rear motors run negative toward the cab."""
+
+    ratio = -1
+
+    @command
+    def road_step(self, steering=0, *, reverse=0):
+        """One bounded driving interval. Match the inner rear wheel to the front angle."""
+        if type(steering) is not int or steering not in (-25, 0, 25):
+            raise ValueError("use the straight or one of the two marked steering positions")
+        # 12:20 gives up to 15° yaw. The outer rear wheel sets the speed.
+        turn = 16 if steering < 0 else -16 if steering > 0 else 0
+        if reverse not in (0, 1) or (reverse and steering):
+            raise ValueError("reverse only with straight steering")
+        super().drive(0.16, speed=self._shaft_speed(-24 if reverse else 24), turn=turn)
+
+    def _bend(self, degrees, travel_degrees):
+        """From the straight mark, approach the return from the left to take up slack."""
+        angle = travel(degrees, 25)
+        length = travel(travel_degrees, 980)
+        self.reset_motor_angle("A")
+        self.motor_to("A", degrees, speed=12)
+        turn = round(16 * angle / 25) * (-1 if degrees > 0 else 1)
+        speed = 24 if travel_degrees > 0 else -24
+        super().drive(degrees=length, speed=self._shaft_speed(speed), turn=turn)
+        if degrees > 0:
+            self.motor_to("A", -12, speed=12)
+        self.motor_to("A", 0, speed=12)
 
     @command
     def steer(self, degrees):

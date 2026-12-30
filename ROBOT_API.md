@@ -54,7 +54,7 @@ and the [complete method implementations](behaviors.py).
 | `gripp3r`, `track3r-claw` | `grip_on_contact()`, `engage()` | Act on contact or move the selected attachment |
 | `enterprise-dual`, `discovery-dual` | `follow_line_dual(2)`, `align_to_line()` | Steer on the two readings and square up |
 | `sambot`, `triple-torque` | `face_nearer(60)`, `at_edge()` | Compare two ranges or check either side of the ring |
-| `rac3r`, `robodoz3r` | `bend(10, 45)`, `blade(20)` | Recenter a linkage or move the blade |
+| `rac3r`, `robodoz3r` | `bend(25, 800)`, `blade(20)` | Recenter a linkage or move the blade |
 | `wack3m`, `mr-b3am` | `try_paddle(2)`, `feed_until_mark()` | Check clearance or index until a dark mark |
 | `plott3r` | `pen(180)`, `move_x(20)`, `move_y(20)` | Lift the pen with half a turn, move the carriage or feed the paper |
 | `fll-554`, `fll-354` | `drive_until_intersection()`, `path_clear()` | Check two outside sensors or all three echoes |

@@ -48,3 +48,14 @@ def scorpion_travel(port, delay_ms=0):
     count, stride = {"A": (6, 17), "D": (5, 16)}[port]
     return tuple((delay_ms + n * POLL_MS + (200 if n > count else 0),
                   port, stride if n <= count else -stride) for n in range(1, 2 * count + 1))
+
+
+def rac3r_travel(key, ticks=23):
+    """One neutral sample, one press and held rear-wheel intervals, then release."""
+    if key not in (1, 3):
+        return ()
+    first = 100 + POLL_MS
+    release = first + 100 + ticks * 160 + POLL_MS
+    if key == 1:
+        return ((first, "A", -25), (release, "A", 25))
+    return ((first, "A", 25), (release, "A", -37), (release + 100 + POLL_MS, "A", 12))
