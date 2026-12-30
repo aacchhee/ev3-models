@@ -219,7 +219,29 @@ class LavaR3x(Mechanism):
                 self.step_right()
 
 
+class Ev3RamNeverEndingGame(Mechanism):
+    """Check the touch input with the drive stopped."""
+
+    @command
+    def signal_switch(self):
+        self.led("green")
+        self.wait(0.15)
+        self.led("off")
+
+
+class Ev3RamNeverEndingGameCore(Mechanism):
+    """Check the touch input with the drive stopped."""
+
+    @command
+    def signal_switch(self):
+        self.led("green")
+        self.wait(0.15)
+        self.led("off")
+
+
 BUILDERS = {
+    "ev3ram-never-ending-game-core": Model(45544, "Never Ending Game · Core", Ev3RamNeverEndingGameCore, "ev3ram-never-ending-game-core", {"A": "medium", "1": "touch"}),
+    "ev3ram-never-ending-game": Model(31313, "Never Ending Game", Ev3RamNeverEndingGame, "ev3ram-never-ending-game", {"A": "medium", "1": "touch"}),
     "ev3ram-candy-machine": Model(31313, "EV3 Candy Machine", CandyMachine,
                                   "ev3ram-candy-machine", {"D": "large", "1": "touch", "4": "color"},
                                   roles=CANDY_PORTS),

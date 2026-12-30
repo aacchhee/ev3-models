@@ -85,3 +85,11 @@ incomplete:
   colour: white
   text: ["We have a program and only short notes for this robot. Build it from the original guide.", "Vi har et program og bare korte notater til denne roboten. Bygg den etter originalveiledningen.", "Для этого робота у нас есть программа и только короткие подсказки. Собирайте по оригинальной инструкции.", "Für diesen Roboter haben wir ein Programm und nur kurze Hinweise. Baue ihn nach der Originalanleitung."]
   models: [balanc3r, balanc3r-remote, dinor3x, domabot, egg-decorator, ev3d4, ev3meg, ev3rstorm, explor3r, explor3r-remote, gripp3r, mr-b3am, r3ptar, spik3r, wack3m]
+ev3ram-never-ending-game:
+  colour: red
+  text: ["Draft. Build without power. Do not operate until the assembly and cable paths have been checked.", "Utkast. Bygg uten strøm. Ikke start før montering og kabelføring er kontrollert.", "Черновик. Собирайте без питания. До проверки сборки и проводов не включайте.", "Entwurf. Stromlos bauen. Erst nach Prüfung von Aufbau und Kabelwegen betreiben."]
+  models: [ev3ram-never-ending-game]
+ev3ram-never-ending-game-core:
+  colour: red
+  text: ["Draft. Build without power. Do not operate until the assembly and cable paths have been checked.", "Utkast. Bygg uten strøm. Ikke start før montering og kabelføring er kontrollert.", "Черновик. Собирайте без питания. До проверки сборки и проводов не включайте.", "Entwurf. Stromlos bauen. Erst nach Prüfung von Aufbau und Kabelwegen betreiben."]
+  models: [ev3ram-never-ending-game-core]

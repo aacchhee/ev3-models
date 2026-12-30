@@ -1,6 +1,8 @@
 """A finite offline challenge for each additional build."""
 
 from builders import (
+    Ev3RamNeverEndingGame,
+    Ev3RamNeverEndingGameCore,
     CandyMachine, CardDispenser, ClockTwo, DroidBotModelC, EggDecorator, EggDecoratorCore,
     FormulaEV3, LavaR3x, Sk3tchBot, Snatch3r)
 from robot import brick_lesson
@@ -98,7 +100,25 @@ def fifty_seconds(r):
     r.fifty_seconds()
 
 
+@brick_lesson(robot=Ev3RamNeverEndingGame)
+def ev3ram_never_ending_game(r):
+    if r.pressed(1):
+        r.signal_switch()
+    else:
+        r.wait(0.1)
+
+
+@brick_lesson(robot=Ev3RamNeverEndingGameCore)
+def ev3ram_never_ending_game_core(r):
+    if r.pressed(1):
+        r.signal_switch()
+    else:
+        r.wait(0.1)
+
+
 def cases(demo):
+    yield "ev3ram-never-ending-game-core", demo(ev3ram_never_ending_game_core, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-never-ending-game/", "Show a green light for the touch input", {1: (16, [1])})
+    yield "ev3ram-never-ending-game", demo(ev3ram_never_ending_game, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-never-ending-game/", "Show a green light for the touch input", {1: (16, [1])})
     yield "ev3ram-clock-2", demo(fifty_seconds, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-clock-2-0/",
                                  "Advance the hands by 50 seconds", buttons=(2,))
     yield "droidbot-model-c", demo(test_sockets, "https://flltutorials.com/en/robotgame/building/one%20kit%20build/2018/06/18/DroidBot-Model-C.html",

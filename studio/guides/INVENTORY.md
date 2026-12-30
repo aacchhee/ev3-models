@@ -39,6 +39,8 @@
 | [I'm Possible Too](../../robots/im-possible-too) | [Stu Nicholls](https://ev3lessons.com/RobotDesigns/instructions/impossible-too.pdf) | `im-possible-too` |
 | [KRAZ3](../../robots/kraz3) | [Marc-André Bazergui](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf) | `kraz3` |
 | [MR B3AM](../../robots/mr-b3am) | [Kenneth R. Madsen](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf) · [YouTube](https://www.youtube.com/watch?v=cHqcVDHtjHk) | `mr-b3am` |
+| [Never Ending Game](../../robots/ev3ram-never-ending-game) | [EV3 Robots and More](https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-never-ending-game/) | `ev3ram-never-ending-game` |
+| [Never Ending Game · Core](../../robots/ev3ram-never-ending-game-core) | [EV3 Robots and More](https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-never-ending-game/) | `ev3ram-never-ending-game-core` |
 | [NXT Camp Bot](../../robots/nxt-camp-bot) | [Sam Last](https://ev3lessons.com/RobotDesigns/instructions/campbotNXT.lxf) | `nxt-camp-bot` |
 | [NXT Driving Base](../../robots/nxt-driving-base) | [Muhannad Al-Khodari](https://ev3lessons.com/RobotDesigns/instructions/NXTBase.pdf) | `nxt-driving-base` |
 | [NXT Rov3r](../../robots/nxt-rov3r) | [Ahmad Sahar](https://ev3lessons.com/RobotDesigns/instructions/NXTRov3r.pdf) | `nxt-rov3r` |
