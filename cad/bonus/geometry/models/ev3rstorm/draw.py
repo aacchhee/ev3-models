@@ -85,6 +85,8 @@ def run(dest, selected, check, draft):
     mouths = Mouths(lib)
     url = plan["reader"]["source"]
     jobs, cuts, steps, hidden = [], [], [], []
+    wheel = next(n for n, frame in enumerate(frames, 1) if frame.step["id"] == "launcher-eccentric")
+    eccentric = f"steps/ev3rstorm-{wheel:03}a.png"
     if selected:
         selected = {int(t) if t.isdigit() else next(i for i,f in enumerate(frames,1) if f.step["id"] == t)
                     for t in selected}
@@ -227,25 +229,6 @@ def run(dest, selected, check, draft):
                      [*arrows,*step.get("arrows", []),*cord_arrows],0,marks,
                      False,len(cord_arrows),labels])
         for other, side, circles in extra:
-            if step["id"] in ("unplug-a", "replug-a"):
-                # The connector first clears the catch, then passes below the head.
-                # Use the actual port frame. This close-up omits the flexible ribbon.
-                ev = rows[244]
-                seat = lead.seat(ev, "A")
-                up = seat[:3, 2]
-                front = -np.reshape(ev[3], (3, 3))[:, 1]
-                lifted = seat[:3, 3] + 25*up
-                connectors = [rows[k] for k in (244, 383, 404)]
-                plug = ["933c01", 47, lifted.tolist(), seat[:3, :3].ravel().tolist()]
-                offset = np.array([19., 0., 0.])
-                corner = lifted + offset
-                path = [[corner-25*up, corner], [corner, corner+80*front]]
-                if step["id"] == "replug-a":
-                    path = [pair[::-1] for pair in path[::-1]]
-                jobs.append([other, side, [*connectors, plug], len(connectors), 1200,
-                             page, [[v.tolist() for v in line] for line in path], 72, [],
-                             True, 0, []])
-                continue
             jobs.append([other,side,assembly,0 if n==plan.get("coverStep") else start+len(faint),1200,page,arrows,0,circles,False,0,[]])
         if "detail" in step:
             spec = step["detail"].copy()
@@ -278,7 +261,7 @@ def run(dest, selected, check, draft):
         for path,spec,page,assembly in cuts:
             fields = {"Source":url+f"#page={page}", "Copyright":CREDIT,
                       "License":"LDraw parts only: "+TERMS}
-            if path.endswith("-337a.png"):
+            if path == eccentric:
                 axle_faces(sections.draw, lib, assembly, spec, work/path, fields)
             else:
                 sections.draw(lib, assembly, spec, work/path, fields)

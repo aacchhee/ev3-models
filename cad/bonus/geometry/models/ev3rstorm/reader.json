@@ -1247,10 +1247,10 @@
   },
   {
    "text": [
-    "Push the top axle in.\nLeave one hole outside the 2L beam to clear the charging bridge.",
-    "Skyv inn den øverste akslingen.\nLa ett hull stikke ut fra 2L-bjelken for å gi plass til ladebroen.",
-    "Вдвиньте верхнюю ось.\nОставьте одно деление за балкой 2L для перемычки у зарядного гнезда.",
-    "Schiebe die obere Achse hinein.\nLass am 2er-Balken ein Loch Platz für den Steg am Ladeanschluss."
+    "Push the top axle in.\nLeave one hole outside the 2L beam. It makes room for the grey block that comes next.",
+    "Skyv inn den øverste akslingen.\nLa ett hull stikke ut fra 2L-bjelken. Det gir plass til den grå klossen som kommer etterpå.",
+    "Вдвиньте верхнюю ось.\nОставьте одно деление за балкой 2L. Это место для серого блока, который вы поставите дальше.",
+    "Schiebe die obere Achse hinein.\nLass am 2er-Balken eine Lochbreite überstehen. Das macht Platz für den grauen Block, der gleich folgt."
    ],
    "pages": [
     26,
@@ -2545,10 +2545,10 @@
   },
   {
    "text": [
-    "Push the top axle in.\nLeave one hole outside the 2L beam to clear the charging bridge.",
-    "Skyv inn den øverste akslingen.\nLa ett hull stikke ut fra 2L-bjelken for å gi plass til ladebroen.",
-    "Вдвиньте верхнюю ось.\nОставьте одно деление за балкой 2L для перемычки у зарядного гнезда.",
-    "Schiebe die obere Achse hinein.\nLass am 2er-Balken ein Loch Platz für den Steg am Ladeanschluss."
+    "Push the top axle in.\nLeave one hole outside the 2L beam. It makes room for the grey block by the charging socket.",
+    "Skyv inn den øverste akslingen.\nLa ett hull stikke ut fra 2L-bjelken. Det gir plass til den grå klossen ved ladekontakten.",
+    "Вдвиньте верхнюю ось.\nОставьте одно деление за балкой 2L. Это место для серого блока у зарядного гнезда.",
+    "Schiebe die obere Achse hinein.\nLass am 2er-Balken eine Lochbreite überstehen. Das macht Platz für den grauen Block am Ladeanschluss."
    ],
    "pages": [
     48,
@@ -2667,86 +2667,6 @@
   },
   {
    "text": [
-    "Hold the cables behind the frame.\nPress the lower holes on the back of the EV3 onto the two blue pins.",
-    "Hold kablene bak rammen.\nTrykk de nederste hullene bak på EV3 på de to blå pinnene.",
-    "Отведите кабели за раму.\nНаденьте блок EV3 нижними отверстиями на задней стенке на два синих штифта.",
-    "Halte die Kabel hinter dem Rahmen.\nDrücke die unteren Löcher der EV3-Rückseite auf die zwei blauen Stifte."
-   ],
-   "pages": [
-    51,
-    51
-   ],
-   "parts": {},
-   "pictures": [
-    "steps/ev3rstorm-148.png"
-   ]
-  },
-  {
-   "text": [
-    "Press both red pins into the EV3.",
-    "Trykk begge de røde pinnene inn i EV3.",
-    "Вдавите оба красных штифта в блок EV3.",
-    "Drücke beide roten Stifte in den EV3."
-   ],
-   "pages": [
-    51,
-    51
-   ],
-   "parts": {},
-   "pictures": [
-    "steps/ev3rstorm-149.png"
-   ]
-  },
-  {
-   "text": [
-    "Face the screen.\nRoute the cable on your left up the back to C.\nIt comes from the robot’s right motor.",
-    "Se på skjermen.\nFør kabelen til venstre for deg opp langs baksiden til C.\nDen kommer fra robotens høyre motor.",
-    "Поверните робота экраном к себе.\nПротяните провод слева от вас по спине робота вверх к C.\nОн идёт от правого мотора робота.",
-    "Schau auf das Display.\nFühre das Kabel links von dir hinten hoch zu C.\nEs kommt vom rechten Motor des Roboters."
-   ],
-   "pages": [
-    51,
-    51
-   ],
-   "parts": {},
-   "pictures": [
-    "steps/ev3rstorm-150.png"
-   ]
-  },
-  {
-   "text": [
-    "Route the cable on your right up the back to B.\nIt comes from the robot’s left motor.\nAt the crossing, pass B between the EV3 and cable C.",
-    "Før kabelen til høyre for deg opp langs baksiden til B.\nDen kommer fra robotens venstre motor.\nLegg B mellom EV3-klossen og kabel C der kablene krysser hverandre.",
-    "Протяните провод справа от вас по спине робота вверх к B.\nОн идёт от левого мотора робота.\nВ месте пересечения проложите провод B между блоком EV3 и проводом C.",
-    "Führe das Kabel rechts von dir hinten hoch zu B.\nEs kommt vom linken Motor des Roboters.\nFühre B an der Kreuzung zwischen dem EV3 und Kabel C hindurch."
-   ],
-   "pages": [
-    51,
-    51
-   ],
-   "parts": {},
-   "pictures": [
-    "steps/ev3rstorm-151.png"
-   ]
-  },
-  {
-   "text": [
-    "Unplug B and C at the top.\nPull the red pins out one hole and ease the EV3 off the blue pins.",
-    "Trekk ut B og C på toppen.\nTrekk de røde pinnene ut ett hull og løsne EV3 fra de blå pinnene.",
-    "Отсоедините B и C сверху.\nВыдвиньте красные штифты на одно деление и снимите блок EV3 с синих штифтов.",
-    "Ziehe B und C oben ab.\nZiehe die roten Stifte eine Lochbreite heraus und löse den EV3 von den blauen Stiften."
-   ],
-   "pages": [
-    55,
-    55
-   ],
-   "parts": {},
-   "pictures": [
-    "steps/ev3rstorm-152.png"
-   ]
-  },
-  {
-   "text": [
     "Plug a 25 cm cable into port 1.\nLeave its other end loose.",
     "Sett en kabel på 25 cm i port 1.\nLa den andre enden være løs.",
     "Подключите кабель 25 см к порту 1.\nОставьте другой конец свободным.",
@@ -2758,7 +2678,7 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-153.png"
+    "steps/ev3rstorm-148.png"
    ],
    "cables": {
     "25 cm": 1
@@ -2777,7 +2697,7 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-154.png"
+    "steps/ev3rstorm-149.png"
    ],
    "cables": {
     "25 cm": 1
@@ -2796,7 +2716,7 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-155.png"
+    "steps/ev3rstorm-150.png"
    ],
    "cables": {
     "25 cm": 1
@@ -2804,10 +2724,10 @@
   },
   {
    "text": [
-    "Run cables 1 and 3 forward.\nTuck cable 4 under the EV3 and up the back.\nPress the EV3 back onto both blue pins.",
-    "Før kabel 1 og 3 frem.\nLegg kabel 4 under EV3 og opp langs baksiden.\nTrykk EV3 på begge blå pinner igjen.",
-    "Направьте кабели 1 и 3 вперёд.\nПроведите кабель 4 под блоком EV3 и вверх сзади.\nУстановите EV3 на оба синих штифта.",
-    "Führe Kabel 1 und 3 nach vorne.\nLege Kabel 4 unter den EV3 und hinten hoch.\nDrücke den EV3 wieder auf beide blauen Stifte."
+    "Run cables 1 and 3 forward, cable 4 under the EV3 and up the back.\nHold the motor cables behind the frame.\nPress the lower holes on the back of the EV3 onto both blue pins.",
+    "Før kabel 1 og 3 frem og kabel 4 under EV3 og opp langs baksiden.\nHold motorkablene bak rammen.\nTrykk de nederste hullene på baksiden av EV3 på begge blå pinner.",
+    "Направьте кабели 1 и 3 вперёд, а кабель 4 под блоком EV3 и вверх сзади.\nДержите кабели моторов позади рамы.\nНаденьте нижние отверстия сзади на блоке EV3 на оба синих штифта.",
+    "Führe Kabel 1 und 3 nach vorne, Kabel 4 unter dem EV3 hindurch und hinten hoch.\nHalte die Motorkabel hinter dem Rahmen.\nDrücke die unteren Löcher hinten am EV3 auf beide blauen Stifte."
    ],
    "pages": [
     57,
@@ -2815,15 +2735,15 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-156.png"
+    "steps/ev3rstorm-151.png"
    ]
   },
   {
    "text": [
-    "Check that all three cables are free.\nPush both red pins back in.\nAs in steps 150–151, connect the robot’s right motor to C and its left motor to B.",
-    "Sjekk at alle tre kablene ligger fritt.\nTrykk begge røde pinner inn igjen.\nKoble robotens høyre motor til C og venstre motor til B som i trinn 150–151.",
-    "Проверьте, что все три кабеля свободны.\nВдавите оба красных штифта обратно.\nКак в шагах 150–151, подключите правый мотор робота к C, а левый к B.",
-    "Prüfe, dass alle drei Kabel frei liegen.\nSchiebe beide roten Stifte wieder hinein.\nSchließe wie in Schritt 150–151 den rechten Motor des Roboters an C und den linken an B an."
+    "Check that all three cables are free.\nPush both red pins into the EV3.\nLet the two motor cables hang loose at the back.",
+    "Sjekk at alle tre kablene ligger fritt.\nTrykk begge røde pinner inn i EV3.\nLa de to motorkablene henge løst bak.",
+    "Проверьте, что все три кабеля свободны.\nВдавите оба красных штифта в блок EV3.\nПусть оба кабеля моторов свободно висят сзади.",
+    "Prüfe, dass alle drei Kabel frei liegen.\nDrücke beide roten Stifte in den EV3.\nLass die beiden Motorkabel hinten lose hängen."
    ],
    "pages": [
     57,
@@ -2831,7 +2751,7 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-157.png"
+    "steps/ev3rstorm-152.png"
    ]
   },
   {
@@ -2850,7 +2770,7 @@
     "2780-0": 2
    },
    "pictures": [
-    "steps/ev3rstorm-158.png"
+    "steps/ev3rstorm-153.png"
    ]
   },
   {
@@ -2868,7 +2788,7 @@
     "43093-1": 1
    },
    "pictures": [
-    "steps/ev3rstorm-159.png"
+    "steps/ev3rstorm-154.png"
    ]
   },
   {
@@ -2886,7 +2806,7 @@
     "41669-15": 1
    },
    "pictures": [
-    "steps/ev3rstorm-160.png"
+    "steps/ev3rstorm-155.png"
    ]
   },
   {
@@ -2904,7 +2824,7 @@
     "2780-0": 3
    },
    "pictures": [
-    "steps/ev3rstorm-161.png"
+    "steps/ev3rstorm-156.png"
    ]
   },
   {
@@ -2920,7 +2840,7 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-162.png"
+    "steps/ev3rstorm-157.png"
    ]
   },
   {
@@ -2939,7 +2859,7 @@
     "2780-0": 2
    },
    "pictures": [
-    "steps/ev3rstorm-163.png"
+    "steps/ev3rstorm-158.png"
    ]
   },
   {
@@ -2957,7 +2877,7 @@
     "43093-1": 1
    },
    "pictures": [
-    "steps/ev3rstorm-164.png"
+    "steps/ev3rstorm-159.png"
    ]
   },
   {
@@ -2975,7 +2895,7 @@
     "41669-15": 1
    },
    "pictures": [
-    "steps/ev3rstorm-165.png"
+    "steps/ev3rstorm-160.png"
    ]
   },
   {
@@ -2993,7 +2913,7 @@
     "2780-0": 3
    },
    "pictures": [
-    "steps/ev3rstorm-166.png"
+    "steps/ev3rstorm-161.png"
    ]
   },
   {
@@ -3009,27 +2929,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-167.png"
+    "steps/ev3rstorm-162.png"
    ]
-  },
-  {
-   "text": [
-    "Plug a 50 cm cable into A.\nLeave its loose end by panel 5.",
-    "Sett en kabel på 50 cm i A.\nLa den løse enden ligge ved panel 5.",
-    "Подключите кабель 50 см к порту A.\nОставьте другой конец у панели 5.",
-    "Stecke ein 50 cm langes Kabel in A.\nLass das freie Ende an Verkleidung 5."
-   ],
-   "pages": [
-    62,
-    62
-   ],
-   "parts": {},
-   "pictures": [
-    "steps/ev3rstorm-168.png"
-   ],
-   "cables": {
-    "50 cm": 1
-   }
   },
   {
    "text": [
@@ -3047,7 +2948,7 @@
     "2780-0": 2
    },
    "pictures": [
-    "steps/ev3rstorm-169.png"
+    "steps/ev3rstorm-163.png"
    ]
   },
   {
@@ -3065,7 +2966,7 @@
     "2780-0": 2
    },
    "pictures": [
-    "steps/ev3rstorm-170.png"
+    "steps/ev3rstorm-164.png"
    ]
   },
   {
@@ -3083,7 +2984,7 @@
     "60483-0": 2
    },
    "pictures": [
-    "steps/ev3rstorm-171.png"
+    "steps/ev3rstorm-165.png"
    ]
   },
   {
@@ -3101,7 +3002,7 @@
     "87083-72": 2
    },
    "pictures": [
-    "steps/ev3rstorm-172.png"
+    "steps/ev3rstorm-166.png"
    ]
   },
   {
@@ -3119,7 +3020,7 @@
     "32009-0": 2
    },
    "pictures": [
-    "steps/ev3rstorm-173.png"
+    "steps/ev3rstorm-167.png"
    ]
   },
   {
@@ -3137,7 +3038,7 @@
     "87083-72": 2
    },
    "pictures": [
-    "steps/ev3rstorm-174.png"
+    "steps/ev3rstorm-168.png"
    ]
   },
   {
@@ -3153,6 +3054,115 @@
    ],
    "parts": {
     "32138-71": 1
+   },
+   "pictures": [
+    "steps/ev3rstorm-169.png"
+   ]
+  },
+  {
+   "text": [
+    "Push one grey pin into the last hole before the bend.\nLet the other pin stand above the beam.",
+    "Trykk én grå pinne inn i det siste hullet før vinkelen.\nLa den andre stikke opp over bjelken.",
+    "Вставьте один серый штифт в последнее отверстие перед изгибом.\nВторой оставьте над балкой.",
+    "Drücke einen grauen Stift ins letzte Loch vor dem Knick.\nLass den anderen über den Balken stehen."
+   ],
+   "pages": [
+    64,
+    64
+   ],
+   "parts": {
+    "32138-71": 1
+   },
+   "pictures": [
+    "steps/ev3rstorm-170.png"
+   ]
+  },
+  {
+   "text": [
+    "On the table, centre a grey 3L axle in the cross hole of the block.",
+    "På bordet, sentrer en grå 3L-aksling i krysshullet på klossen.",
+    "На столе установите серую ось 3L по центру в крестообразном отверстии блока.",
+    "Setze auf dem Tisch eine graue 3er-Achse mittig in das Kreuzloch des Blocks."
+   ],
+   "pages": [
+    65,
+    65
+   ],
+   "parts": {
+    "63869-71": 1,
+    "4519-71": 1
+   },
+   "pictures": [
+    "steps/ev3rstorm-171.png",
+    "steps/ev3rstorm-171a.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide the block onto both axles.\nKeep the free hole next to the double pin.",
+    "Skyv klossen på begge akslingene.\nLa det ledige hullet være ved dobbeltpinnen.",
+    "Наденьте блок на обе оси.\nОставьте свободное отверстие рядом с двойным штифтом.",
+    "Schiebe den Block auf beide Achsen.\nDas freie Loch liegt neben dem Doppelstift."
+   ],
+   "pages": [
+    65,
+    65
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/ev3rstorm-172.png"
+   ]
+  },
+  {
+   "text": [
+    "On the table, centre a grey 3L axle in the cross hole of the block.",
+    "På bordet, sentrer en grå 3L-aksling i krysshullet på klossen.",
+    "На столе установите серую ось 3L по центру в крестообразном отверстии блока.",
+    "Setze auf dem Tisch eine graue 3er-Achse mittig in das Kreuzloch des Blocks."
+   ],
+   "pages": [
+    65,
+    65
+   ],
+   "parts": {
+    "63869-71": 1,
+    "4519-71": 1
+   },
+   "pictures": [
+    "steps/ev3rstorm-173.png",
+    "steps/ev3rstorm-173a.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide the block onto both axles.\nKeep the free hole next to the double pin.",
+    "Skyv klossen på begge akslingene.\nLa det ledige hullet være ved dobbeltpinnen.",
+    "Наденьте блок на обе оси.\nОставьте свободное отверстие рядом с двойным штифтом.",
+    "Schiebe den Block auf beide Achsen.\nDas freie Loch liegt neben dem Doppelstift."
+   ],
+   "pages": [
+    65,
+    65
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/ev3rstorm-174.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide a red bush onto the inner axle.\nPush a black pin into the free hole.",
+    "Skyv en rød bøssing på den innerste akslingen.\nSett en svart pinne i det ledige hullet.",
+    "Наденьте красную втулку на внутреннюю ось.\nВставьте чёрный штифт в свободное отверстие.",
+    "Schiebe eine rote Buchse auf die innere Achse.\nStecke einen schwarzen Stift ins freie Loch."
+   ],
+   "pages": [
+    65,
+    65
+   ],
+   "parts": {
+    "3713-4": 1,
+    "2780-0": 1
    },
    "pictures": [
     "steps/ev3rstorm-175.png"
@@ -3160,17 +3170,18 @@
   },
   {
    "text": [
-    "Push one grey pin into the last hole before the bend.\nLet the other pin stand above the beam.",
-    "Trykk én grå pinne inn i det siste hullet før vinkelen.\nLa den andre stikke opp over bjelken.",
-    "Вставьте один серый штифт в последнее отверстие перед изгибом.\nВторой оставьте над балкой.",
-    "Drücke einen grauen Stift ins letzte Loch vor dem Knick.\nLass den anderen über den Balken stehen."
+    "Slide a red bush onto the inner axle.\nPush a black pin into the free hole.",
+    "Skyv en rød bøssing på den innerste akslingen.\nSett en svart pinne i det ledige hullet.",
+    "Наденьте красную втулку на внутреннюю ось.\nВставьте чёрный штифт в свободное отверстие.",
+    "Schiebe eine rote Buchse auf die innere Achse.\nStecke einen schwarzen Stift ins freie Loch."
    ],
    "pages": [
-    64,
-    64
+    65,
+    65
    ],
    "parts": {
-    "32138-71": 1
+    "3713-4": 1,
+    "2780-0": 1
    },
    "pictures": [
     "steps/ev3rstorm-176.png"
@@ -3178,90 +3189,89 @@
   },
   {
    "text": [
-    "On the table, centre a grey 3L axle in the cross hole of the block.",
-    "På bordet, sentrer en grå 3L-aksling i krysshullet på klossen.",
-    "На столе установите серую ось 3L по центру в крестообразном отверстии блока.",
-    "Setze auf dem Tisch eine graue 3er-Achse mittig in das Kreuzloch des Blocks."
+    "Fit a red block on this end of the grey axle.\nPoint the round hole forwards.",
+    "Sett en rød kloss på denne enden av den grå akslingen.\nLa det runde hullet vende fremover.",
+    "Наденьте красный блок на этот конец серой оси.\nНаправьте круглое отверстие вперёд.",
+    "Setze einen roten Block auf dieses Ende der grauen Achse.\nDas runde Loch zeigt nach vorn."
    ],
    "pages": [
-    65,
-    65
+    66,
+    66
    ],
    "parts": {
-    "63869-71": 1,
-    "4519-71": 1
+    "6536-4": 1
    },
    "pictures": [
-    "steps/ev3rstorm-177.png",
-    "steps/ev3rstorm-177a.png"
+    "steps/ev3rstorm-177.png"
    ]
   },
   {
    "text": [
-    "Slide the block onto both axles.\nKeep the free hole next to the double pin.",
-    "Skyv klossen på begge akslingene.\nLa det ledige hullet være ved dobbeltpinnen.",
-    "Наденьте блок на обе оси.\nОставьте свободное отверстие рядом с двойным штифтом.",
-    "Schiebe den Block auf beide Achsen.\nDas freie Loch liegt neben dem Doppelstift."
+    "Fit a red block on this end of the grey axle.\nPoint the round hole forwards.",
+    "Sett en rød kloss på denne enden av den grå akslingen.\nLa det runde hullet vende fremover.",
+    "Наденьте красный блок на этот конец серой оси.\nНаправьте круглое отверстие вперёд.",
+    "Setze einen roten Block auf dieses Ende der grauen Achse.\nDas runde Loch zeigt nach vorn."
    ],
    "pages": [
-    65,
-    65
+    66,
+    66
    ],
-   "parts": {},
+   "parts": {
+    "6536-4": 1
+   },
    "pictures": [
     "steps/ev3rstorm-178.png"
    ]
   },
   {
    "text": [
-    "On the table, centre a grey 3L axle in the cross hole of the block.",
-    "På bordet, sentrer en grå 3L-aksling i krysshullet på klossen.",
-    "На столе установите серую ось 3L по центру в крестообразном отверстии блока.",
-    "Setze auf dem Tisch eine graue 3er-Achse mittig in das Kreuzloch des Blocks."
+    "Fit a red block on this end of the grey axle.\nPoint the round hole forwards.",
+    "Sett en rød kloss på denne enden av den grå akslingen.\nLa det runde hullet vende fremover.",
+    "Наденьте красный блок на этот конец серой оси.\nНаправьте круглое отверстие вперёд.",
+    "Setze einen roten Block auf dieses Ende der grauen Achse.\nDas runde Loch zeigt nach vorn."
    ],
    "pages": [
-    65,
-    65
+    66,
+    66
    ],
    "parts": {
-    "63869-71": 1,
-    "4519-71": 1
+    "6536-4": 1
    },
    "pictures": [
-    "steps/ev3rstorm-179.png",
-    "steps/ev3rstorm-179a.png"
+    "steps/ev3rstorm-179.png"
    ]
   },
   {
    "text": [
-    "Slide the block onto both axles.\nKeep the free hole next to the double pin.",
-    "Skyv klossen på begge akslingene.\nLa det ledige hullet være ved dobbeltpinnen.",
-    "Наденьте блок на обе оси.\nОставьте свободное отверстие рядом с двойным штифтом.",
-    "Schiebe den Block auf beide Achsen.\nDas freie Loch liegt neben dem Doppelstift."
+    "Fit a red block on this end of the grey axle.\nPoint the round hole forwards.",
+    "Sett en rød kloss på denne enden av den grå akslingen.\nLa det runde hullet vende fremover.",
+    "Наденьте красный блок на этот конец серой оси.\nНаправьте круглое отверстие вперёд.",
+    "Setze einen roten Block auf dieses Ende der grauen Achse.\nDas runde Loch zeigt nach vorn."
    ],
    "pages": [
-    65,
-    65
+    66,
+    66
    ],
-   "parts": {},
+   "parts": {
+    "6536-4": 1
+   },
    "pictures": [
     "steps/ev3rstorm-180.png"
    ]
   },
   {
    "text": [
-    "Slide a red bush onto the inner axle.\nPush a black pin into the free hole.",
-    "Skyv en rød bøssing på den innerste akslingen.\nSett en svart pinne i det ledige hullet.",
-    "Наденьте красную втулку на внутреннюю ось.\nВставьте чёрный штифт в свободное отверстие.",
-    "Schiebe eine rote Buchse auf die innere Achse.\nStecke einen schwarzen Stift ins freie Loch."
+    "Count from the free end.\nPut the short ends of three long blue pins into holes 3, 4 and 6.",
+    "Tell fra den ledige enden.\nSett de korte endene av tre lange blå pinner i hull 3, 4 og 6.",
+    "Считайте от свободного конца.\nВставьте короткие концы трёх длинных синих штифтов в отверстия 3, 4 и 6.",
+    "Zähle vom freien Ende aus.\nStecke die kurzen Enden dreier langer blauer Stifte in Loch 3, 4 und 6."
    ],
    "pages": [
-    65,
-    65
+    66,
+    66
    ],
    "parts": {
-    "3713-4": 1,
-    "2780-0": 1
+    "6558-1": 3
    },
    "pictures": [
     "steps/ev3rstorm-181.png"
@@ -3269,18 +3279,17 @@
   },
   {
    "text": [
-    "Slide a red bush onto the inner axle.\nPush a black pin into the free hole.",
-    "Skyv en rød bøssing på den innerste akslingen.\nSett en svart pinne i det ledige hullet.",
-    "Наденьте красную втулку на внутреннюю ось.\nВставьте чёрный штифт в свободное отверстие.",
-    "Schiebe eine rote Buchse auf die innere Achse.\nStecke einen schwarzen Stift ins freie Loch."
+    "Insert a 3L axle in the end hole.\nLeave two holes on the side with the pins.",
+    "Sett en 3L-aksling i endehullet.\nLa to hull stikke ut på siden med pinnene.",
+    "Вставьте ось 3L в крайнее отверстие.\nОставьте два деления со стороны штифтов.",
+    "Stecke eine 3er-Achse ins Endloch.\nLass auf der Stiftseite zwei Lochbreiten stehen."
    ],
    "pages": [
-    65,
-    65
+    66,
+    66
    ],
    "parts": {
-    "3713-4": 1,
-    "2780-0": 1
+    "4519-71": 1
    },
    "pictures": [
     "steps/ev3rstorm-182.png"
@@ -3288,17 +3297,17 @@
   },
   {
    "text": [
-    "Fit a red block on this end of the grey axle.\nPoint the round hole forwards.",
-    "Sett en rød kloss på denne enden av den grå akslingen.\nLa det runde hullet vende fremover.",
-    "Наденьте красный блок на этот конец серой оси.\nНаправьте круглое отверстие вперёд.",
-    "Setze einen roten Block auf dieses Ende der grauen Achse.\nDas runde Loch zeigt nach vorn."
+    "Count from the free end.\nPut the short ends of three long blue pins into holes 3, 4 and 6.",
+    "Tell fra den ledige enden.\nSett de korte endene av tre lange blå pinner i hull 3, 4 og 6.",
+    "Считайте от свободного конца.\nВставьте короткие концы трёх длинных синих штифтов в отверстия 3, 4 и 6.",
+    "Zähle vom freien Ende aus.\nStecke die kurzen Enden dreier langer blauer Stifte in Loch 3, 4 und 6."
    ],
    "pages": [
     66,
     66
    ],
    "parts": {
-    "6536-4": 1
+    "6558-1": 3
    },
    "pictures": [
     "steps/ev3rstorm-183.png"
@@ -3306,17 +3315,17 @@
   },
   {
    "text": [
-    "Fit a red block on this end of the grey axle.\nPoint the round hole forwards.",
-    "Sett en rød kloss på denne enden av den grå akslingen.\nLa det runde hullet vende fremover.",
-    "Наденьте красный блок на этот конец серой оси.\nНаправьте круглое отверстие вперёд.",
-    "Setze einen roten Block auf dieses Ende der grauen Achse.\nDas runde Loch zeigt nach vorn."
+    "Insert a 3L axle in the end hole.\nLeave two holes on the side with the pins.",
+    "Sett en 3L-aksling i endehullet.\nLa to hull stikke ut på siden med pinnene.",
+    "Вставьте ось 3L в крайнее отверстие.\nОставьте два деления со стороны штифтов.",
+    "Stecke eine 3er-Achse ins Endloch.\nLass auf der Stiftseite zwei Lochbreiten stehen."
    ],
    "pages": [
     66,
     66
    ],
    "parts": {
-    "6536-4": 1
+    "4519-71": 1
    },
    "pictures": [
     "steps/ev3rstorm-184.png"
@@ -3324,17 +3333,17 @@
   },
   {
    "text": [
-    "Fit a red block on this end of the grey axle.\nPoint the round hole forwards.",
-    "Sett en rød kloss på denne enden av den grå akslingen.\nLa det runde hullet vende fremover.",
-    "Наденьте красный блок на этот конец серой оси.\nНаправьте круглое отверстие вперёд.",
-    "Setze einen roten Block auf dieses Ende der grauen Achse.\nDas runde Loch zeigt nach vorn."
+    "Slide the grey block over the axle and the nearest pin.\nKeep its two pairs of pins pointing sideways.",
+    "Skyv den grå klossen på akslingen og den nærmeste pinnen.\nDe to pinneparene peker til sidene.",
+    "Наденьте серый блок на ось и ближайший штифт.\nОбе пары штифтов направьте в стороны.",
+    "Schiebe den grauen Block auf die Achse und den nächsten Stift.\nBeide Stiftpaare zeigen zur Seite."
    ],
    "pages": [
-    66,
-    66
+    67,
+    67
    ],
    "parts": {
-    "6536-4": 1
+    "48989-71": 1
    },
    "pictures": [
     "steps/ev3rstorm-185.png"
@@ -3342,128 +3351,20 @@
   },
   {
    "text": [
-    "Fit a red block on this end of the grey axle.\nPoint the round hole forwards.",
-    "Sett en rød kloss på denne enden av den grå akslingen.\nLa det runde hullet vende fremover.",
-    "Наденьте красный блок на этот конец серой оси.\nНаправьте круглое отверстие вперёд.",
-    "Setze einen roten Block auf dieses Ende der grauen Achse.\nDas runde Loch zeigt nach vorn."
+    "Slide the grey block over the axle and the nearest pin.\nKeep its two pairs of pins pointing sideways.",
+    "Skyv den grå klossen på akslingen og den nærmeste pinnen.\nDe to pinneparene peker til sidene.",
+    "Наденьте серый блок на ось и ближайший штифт.\nОбе пары штифтов направьте в стороны.",
+    "Schiebe den grauen Block auf die Achse und den nächsten Stift.\nBeide Stiftpaare zeigen zur Seite."
    ],
    "pages": [
-    66,
-    66
+    67,
+    67
    ],
    "parts": {
-    "6536-4": 1
+    "48989-71": 1
    },
    "pictures": [
     "steps/ev3rstorm-186.png"
-   ]
-  },
-  {
-   "text": [
-    "Count from the free end.\nPut the short ends of three long blue pins into holes 3, 4 and 6.",
-    "Tell fra den ledige enden.\nSett de korte endene av tre lange blå pinner i hull 3, 4 og 6.",
-    "Считайте от свободного конца.\nВставьте короткие концы трёх длинных синих штифтов в отверстия 3, 4 и 6.",
-    "Zähle vom freien Ende aus.\nStecke die kurzen Enden dreier langer blauer Stifte in Loch 3, 4 und 6."
-   ],
-   "pages": [
-    66,
-    66
-   ],
-   "parts": {
-    "6558-1": 3
-   },
-   "pictures": [
-    "steps/ev3rstorm-187.png"
-   ]
-  },
-  {
-   "text": [
-    "Insert a 3L axle in the end hole.\nLeave two holes on the side with the pins.",
-    "Sett en 3L-aksling i endehullet.\nLa to hull stikke ut på siden med pinnene.",
-    "Вставьте ось 3L в крайнее отверстие.\nОставьте два деления со стороны штифтов.",
-    "Stecke eine 3er-Achse ins Endloch.\nLass auf der Stiftseite zwei Lochbreiten stehen."
-   ],
-   "pages": [
-    66,
-    66
-   ],
-   "parts": {
-    "4519-71": 1
-   },
-   "pictures": [
-    "steps/ev3rstorm-188.png"
-   ]
-  },
-  {
-   "text": [
-    "Count from the free end.\nPut the short ends of three long blue pins into holes 3, 4 and 6.",
-    "Tell fra den ledige enden.\nSett de korte endene av tre lange blå pinner i hull 3, 4 og 6.",
-    "Считайте от свободного конца.\nВставьте короткие концы трёх длинных синих штифтов в отверстия 3, 4 и 6.",
-    "Zähle vom freien Ende aus.\nStecke die kurzen Enden dreier langer blauer Stifte in Loch 3, 4 und 6."
-   ],
-   "pages": [
-    66,
-    66
-   ],
-   "parts": {
-    "6558-1": 3
-   },
-   "pictures": [
-    "steps/ev3rstorm-189.png"
-   ]
-  },
-  {
-   "text": [
-    "Insert a 3L axle in the end hole.\nLeave two holes on the side with the pins.",
-    "Sett en 3L-aksling i endehullet.\nLa to hull stikke ut på siden med pinnene.",
-    "Вставьте ось 3L в крайнее отверстие.\nОставьте два деления со стороны штифтов.",
-    "Stecke eine 3er-Achse ins Endloch.\nLass auf der Stiftseite zwei Lochbreiten stehen."
-   ],
-   "pages": [
-    66,
-    66
-   ],
-   "parts": {
-    "4519-71": 1
-   },
-   "pictures": [
-    "steps/ev3rstorm-190.png"
-   ]
-  },
-  {
-   "text": [
-    "Slide the grey block over the axle and the nearest pin.\nKeep its two pairs of pins pointing sideways.",
-    "Skyv den grå klossen på akslingen og den nærmeste pinnen.\nDe to pinneparene peker til sidene.",
-    "Наденьте серый блок на ось и ближайший штифт.\nОбе пары штифтов направьте в стороны.",
-    "Schiebe den grauen Block auf die Achse und den nächsten Stift.\nBeide Stiftpaare zeigen zur Seite."
-   ],
-   "pages": [
-    67,
-    67
-   ],
-   "parts": {
-    "48989-71": 1
-   },
-   "pictures": [
-    "steps/ev3rstorm-191.png"
-   ]
-  },
-  {
-   "text": [
-    "Slide the grey block over the axle and the nearest pin.\nKeep its two pairs of pins pointing sideways.",
-    "Skyv den grå klossen på akslingen og den nærmeste pinnen.\nDe to pinneparene peker til sidene.",
-    "Наденьте серый блок на ось и ближайший штифт.\nОбе пары штифтов направьте в стороны.",
-    "Schiebe den grauen Block auf die Achse und den nächsten Stift.\nBeide Stiftpaare zeigen zur Seite."
-   ],
-   "pages": [
-    67,
-    67
-   ],
-   "parts": {
-    "48989-71": 1
-   },
-   "pictures": [
-    "steps/ev3rstorm-192.png"
    ]
   },
   {
@@ -3481,8 +3382,8 @@
     "95650-15": 1
    },
    "pictures": [
-    "steps/ev3rstorm-193.png",
-    "steps/ev3rstorm-193b.png"
+    "steps/ev3rstorm-187.png",
+    "steps/ev3rstorm-187b.png"
    ]
   },
   {
@@ -3500,8 +3401,8 @@
     "95648-15": 1
    },
    "pictures": [
-    "steps/ev3rstorm-194.png",
-    "steps/ev3rstorm-194b.png"
+    "steps/ev3rstorm-188.png",
+    "steps/ev3rstorm-188b.png"
    ]
   },
   {
@@ -3519,7 +3420,7 @@
     "32009-0": 1
    },
    "pictures": [
-    "steps/ev3rstorm-195.png"
+    "steps/ev3rstorm-189.png"
    ]
   },
   {
@@ -3537,7 +3438,7 @@
     "32009-0": 1
    },
    "pictures": [
-    "steps/ev3rstorm-196.png"
+    "steps/ev3rstorm-190.png"
    ]
   },
   {
@@ -3555,7 +3456,7 @@
     "40490-0": 1
    },
    "pictures": [
-    "steps/ev3rstorm-197.png"
+    "steps/ev3rstorm-191.png"
    ]
   },
   {
@@ -3573,7 +3474,7 @@
     "43093-1": 1
    },
    "pictures": [
-    "steps/ev3rstorm-198.png"
+    "steps/ev3rstorm-192.png"
    ]
   },
   {
@@ -3591,7 +3492,7 @@
     "40490-0": 1
    },
    "pictures": [
-    "steps/ev3rstorm-199.png"
+    "steps/ev3rstorm-193.png"
    ]
   },
   {
@@ -3609,7 +3510,7 @@
     "43093-1": 1
    },
    "pictures": [
-    "steps/ev3rstorm-200.png"
+    "steps/ev3rstorm-194.png"
    ]
   },
   {
@@ -3626,6 +3527,115 @@
    "parts": {
     "55013-72": 1,
     "3713-4": 1
+   },
+   "pictures": [
+    "steps/ev3rstorm-195.png",
+    "steps/ev3rstorm-195a.png"
+   ]
+  },
+  {
+   "text": [
+    "Thread the axle through the round hole of the thin grey link.\nThe link must turn freely.",
+    "Før akslingen gjennom det runde hullet på det tynne grå leddet.\nLeddet må dreie fritt.",
+    "Проденьте ось в круглое отверстие тонкой серой планки.\nПланка должна свободно поворачиваться.",
+    "Schiebe die Achse durch das runde Loch der dünnen grauen Lasche.\nDie Lasche muss sich frei drehen."
+   ],
+   "pages": [
+    69,
+    69
+   ],
+   "parts": {
+    "32068-71": 1
+   },
+   "pictures": [
+    "steps/ev3rstorm-196.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide on a yellow half bush.",
+    "Skyv på en gul halvbøssing.",
+    "Наденьте жёлтую полувтулку.",
+    "Schiebe eine gelbe halbe Buchse auf."
+   ],
+   "pages": [
+    69,
+    69
+   ],
+   "parts": {
+    "32123b-14": 1
+   },
+   "pictures": [
+    "steps/ev3rstorm-197.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide the worm gear up to the half bush.",
+    "Skyv snekkeskruen inn til halvbøssingen.",
+    "Сдвиньте червяк до полувтулки.",
+    "Schiebe die Schnecke bis zur halben Buchse."
+   ],
+   "pages": [
+    69,
+    69
+   ],
+   "parts": {
+    "4716-71": 1
+   },
+   "pictures": [
+    "steps/ev3rstorm-198.png"
+   ]
+  },
+  {
+   "text": [
+    "Add the second yellow half bush.",
+    "Sett på den andre gule halvbøssingen.",
+    "Наденьте вторую жёлтую полувтулку.",
+    "Stecke die zweite gelbe halbe Buchse auf."
+   ],
+   "pages": [
+    69,
+    69
+   ],
+   "parts": {
+    "32123b-14": 1
+   },
+   "pictures": [
+    "steps/ev3rstorm-199.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit the second grey link by its round hole.\nLine it up with the first.",
+    "Skyv på det andre grå leddet med det runde hullet.\nRett det inn etter det første.",
+    "Наденьте вторую серую планку круглым отверстием на ось.\nВыровняйте обе планки.",
+    "Schiebe das runde Loch der zweiten Lasche auf die Achse.\nRichte beide Laschen gleich aus."
+   ],
+   "pages": [
+    69,
+    69
+   ],
+   "parts": {
+    "32068-71": 1
+   },
+   "pictures": [
+    "steps/ev3rstorm-200.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit the small bevel gear.\nLeave both grey links free to turn.",
+    "Sett på det lille koniske tannhjulet.\nBegge grå ledd må kunne dreie fritt.",
+    "Наденьте малую коническую шестерню.\nОбе серые планки должны свободно поворачиваться.",
+    "Stecke das kleine Kegelrad auf.\nBeide grauen Laschen müssen sich frei drehen."
+   ],
+   "pages": [
+    69,
+    69
+   ],
+   "parts": {
+    "32270-71": 1
    },
    "pictures": [
     "steps/ev3rstorm-201.png",
@@ -3634,115 +3644,6 @@
   },
   {
    "text": [
-    "Thread the axle through the round hole of the thin grey link.\nThe link must turn freely.",
-    "Før akslingen gjennom det runde hullet på det tynne grå leddet.\nLeddet må dreie fritt.",
-    "Проденьте ось в круглое отверстие тонкой серой планки.\nПланка должна свободно поворачиваться.",
-    "Schiebe die Achse durch das runde Loch der dünnen grauen Lasche.\nDie Lasche muss sich frei drehen."
-   ],
-   "pages": [
-    69,
-    69
-   ],
-   "parts": {
-    "32068-71": 1
-   },
-   "pictures": [
-    "steps/ev3rstorm-202.png"
-   ]
-  },
-  {
-   "text": [
-    "Slide on a yellow half bush.",
-    "Skyv på en gul halvbøssing.",
-    "Наденьте жёлтую полувтулку.",
-    "Schiebe eine gelbe halbe Buchse auf."
-   ],
-   "pages": [
-    69,
-    69
-   ],
-   "parts": {
-    "32123b-14": 1
-   },
-   "pictures": [
-    "steps/ev3rstorm-203.png"
-   ]
-  },
-  {
-   "text": [
-    "Slide the worm gear up to the half bush.",
-    "Skyv snekkeskruen inn til halvbøssingen.",
-    "Сдвиньте червяк до полувтулки.",
-    "Schiebe die Schnecke bis zur halben Buchse."
-   ],
-   "pages": [
-    69,
-    69
-   ],
-   "parts": {
-    "4716-71": 1
-   },
-   "pictures": [
-    "steps/ev3rstorm-204.png"
-   ]
-  },
-  {
-   "text": [
-    "Add the second yellow half bush.",
-    "Sett på den andre gule halvbøssingen.",
-    "Наденьте вторую жёлтую полувтулку.",
-    "Stecke die zweite gelbe halbe Buchse auf."
-   ],
-   "pages": [
-    69,
-    69
-   ],
-   "parts": {
-    "32123b-14": 1
-   },
-   "pictures": [
-    "steps/ev3rstorm-205.png"
-   ]
-  },
-  {
-   "text": [
-    "Fit the second grey link by its round hole.\nLine it up with the first.",
-    "Skyv på det andre grå leddet med det runde hullet.\nRett det inn etter det første.",
-    "Наденьте вторую серую планку круглым отверстием на ось.\nВыровняйте обе планки.",
-    "Schiebe das runde Loch der zweiten Lasche auf die Achse.\nRichte beide Laschen gleich aus."
-   ],
-   "pages": [
-    69,
-    69
-   ],
-   "parts": {
-    "32068-71": 1
-   },
-   "pictures": [
-    "steps/ev3rstorm-206.png"
-   ]
-  },
-  {
-   "text": [
-    "Fit the small bevel gear.\nLeave both grey links free to turn.",
-    "Sett på det lille koniske tannhjulet.\nBegge grå ledd må kunne dreie fritt.",
-    "Наденьте малую коническую шестерню.\nОбе серые планки должны свободно поворачиваться.",
-    "Stecke das kleine Kegelrad auf.\nBeide grauen Laschen müssen sich frei drehen."
-   ],
-   "pages": [
-    69,
-    69
-   ],
-   "parts": {
-    "32270-71": 1
-   },
-   "pictures": [
-    "steps/ev3rstorm-207.png",
-    "steps/ev3rstorm-207a.png"
-   ]
-  },
-  {
-   "text": [
     "Centre a 3L axle in each cross hole.",
     "Sentrer en 3L-aksling i hvert krysshull.",
     "Установите по оси 3L в каждое крестообразное отверстие по центру.",
@@ -3756,8 +3657,8 @@
     "4519-71": 2
    },
    "pictures": [
-    "steps/ev3rstorm-208.png",
-    "steps/ev3rstorm-208a.png"
+    "steps/ev3rstorm-202.png",
+    "steps/ev3rstorm-202a.png"
    ]
   },
   {
@@ -3773,8 +3674,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-209.png",
-    "steps/ev3rstorm-209b.png"
+    "steps/ev3rstorm-203.png",
+    "steps/ev3rstorm-203b.png"
    ]
   },
   {
@@ -3793,8 +3694,8 @@
     "3713-4": 1
    },
    "pictures": [
-    "steps/ev3rstorm-210.png",
-    "steps/ev3rstorm-210a.png"
+    "steps/ev3rstorm-204.png",
+    "steps/ev3rstorm-204a.png"
    ]
   },
   {
@@ -3812,7 +3713,7 @@
     "32068-71": 1
    },
    "pictures": [
-    "steps/ev3rstorm-211.png"
+    "steps/ev3rstorm-205.png"
    ]
   },
   {
@@ -3830,7 +3731,7 @@
     "32123b-14": 1
    },
    "pictures": [
-    "steps/ev3rstorm-212.png"
+    "steps/ev3rstorm-206.png"
    ]
   },
   {
@@ -3848,7 +3749,7 @@
     "4716-71": 1
    },
    "pictures": [
-    "steps/ev3rstorm-213.png"
+    "steps/ev3rstorm-207.png"
    ]
   },
   {
@@ -3866,7 +3767,7 @@
     "32123b-14": 1
    },
    "pictures": [
-    "steps/ev3rstorm-214.png"
+    "steps/ev3rstorm-208.png"
    ]
   },
   {
@@ -3884,7 +3785,7 @@
     "32068-71": 1
    },
    "pictures": [
-    "steps/ev3rstorm-215.png"
+    "steps/ev3rstorm-209.png"
    ]
   },
   {
@@ -3902,8 +3803,8 @@
     "32270-71": 1
    },
    "pictures": [
-    "steps/ev3rstorm-216.png",
-    "steps/ev3rstorm-216a.png"
+    "steps/ev3rstorm-210.png",
+    "steps/ev3rstorm-210a.png"
    ]
   },
   {
@@ -3921,8 +3822,8 @@
     "4519-71": 2
    },
    "pictures": [
-    "steps/ev3rstorm-217.png",
-    "steps/ev3rstorm-217a.png"
+    "steps/ev3rstorm-211.png",
+    "steps/ev3rstorm-211a.png"
    ]
   },
   {
@@ -3938,8 +3839,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-218.png",
-    "steps/ev3rstorm-218b.png"
+    "steps/ev3rstorm-212.png",
+    "steps/ev3rstorm-212b.png"
    ]
   },
   {
@@ -3955,6 +3856,115 @@
    ],
    "parts": {
     "41239-0": 1
+   },
+   "pictures": [
+    "steps/ev3rstorm-213.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the round end of the blue pin into the last hole from inside.",
+    "Trykk den runde enden av den blå pinnen inn i det siste hullet fra innsiden.",
+    "Вставьте круглый конец синего штифта в последнее отверстие изнутри.",
+    "Drücke das runde Ende des blauen Stifts von innen ins letzte Loch."
+   ],
+   "pages": [
+    70,
+    70
+   ],
+   "parts": {
+    "43093-1": 1
+   },
+   "pictures": [
+    "steps/ev3rstorm-214.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit the 13L beam over the two axles and the two grey pins.\nLine up the bottom ends of the black beams.",
+    "Sett 13L-bjelken på de to akslingene og de to grå pinnene.\nRett inn de nederste endene av de svarte bjelkene.",
+    "Наденьте балку 13L на две оси и два серых штифта.\nВыровняйте нижние концы чёрных балок.",
+    "Setze den 13er-Balken auf die zwei Achsen und die zwei grauen Stifte.\nRichte die unteren Enden der schwarzen Balken aus."
+   ],
+   "pages": [
+    70,
+    70
+   ],
+   "parts": {
+    "41239-0": 1
+   },
+   "pictures": [
+    "steps/ev3rstorm-215.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the round end of the blue pin into the last hole from inside.",
+    "Trykk den runde enden av den blå pinnen inn i det siste hullet fra innsiden.",
+    "Вставьте круглый конец синего штифта в последнее отверстие изнутри.",
+    "Drücke das runde Ende des blauen Stifts von innen ins letzte Loch."
+   ],
+   "pages": [
+    70,
+    70
+   ],
+   "parts": {
+    "43093-1": 1
+   },
+   "pictures": [
+    "steps/ev3rstorm-216.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide the black gear between the beams.\nHold it against the worm until the next step.",
+    "Skyv det svarte tannhjulet inn mellom bjelkene.\nHold det mot snekkeskruen til neste trinn.",
+    "Вставьте чёрную шестерню между балками.\nУдерживайте её у червяка до следующего шага.",
+    "Schiebe das schwarze Zahnrad zwischen die Balken.\nHalte es bis zum nächsten Schritt an die Schnecke."
+   ],
+   "pages": [
+    71,
+    71
+   ],
+   "parts": {
+    "3648b-0": 1
+   },
+   "pictures": [
+    "steps/ev3rstorm-217.png"
+   ]
+  },
+  {
+   "text": [
+    "Push the 5L axle through hole 4 from the blue pin and the gear.\nLeave one hole showing at each end.",
+    "Skyv 5L-akslingen gjennom hull 4 fra den blå pinnen og tannhjulet.\nLa én hulldybde stikke ut på hver side.",
+    "Вставьте ось 5L в четвёртое отверстие от синего штифта и проденьте через шестерню.\nОставьте с каждой стороны по одному делению.",
+    "Schiebe die 5er-Achse durch Loch 4 vom blauen Stift aus und durch das Zahnrad.\nLass auf beiden Seiten je eine Lochbreite überstehen."
+   ],
+   "pages": [
+    71,
+    71
+   ],
+   "parts": {
+    "32073-71": 1
+   },
+   "pictures": [
+    "steps/ev3rstorm-218.png",
+    "steps/ev3rstorm-218a.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide the black gear between the beams.\nHold it against the worm until the next step.",
+    "Skyv det svarte tannhjulet inn mellom bjelkene.\nHold det mot snekkeskruen til neste trinn.",
+    "Вставьте чёрную шестерню между балками.\nУдерживайте её у червяка до следующего шага.",
+    "Schiebe das schwarze Zahnrad zwischen die Balken.\nHalte es bis zum nächsten Schritt an die Schnecke."
+   ],
+   "pages": [
+    71,
+    71
+   ],
+   "parts": {
+    "3648b-0": 1
    },
    "pictures": [
     "steps/ev3rstorm-219.png"
@@ -3962,78 +3972,6 @@
   },
   {
    "text": [
-    "Press the round end of the blue pin into the last hole from inside.",
-    "Trykk den runde enden av den blå pinnen inn i det siste hullet fra innsiden.",
-    "Вставьте круглый конец синего штифта в последнее отверстие изнутри.",
-    "Drücke das runde Ende des blauen Stifts von innen ins letzte Loch."
-   ],
-   "pages": [
-    70,
-    70
-   ],
-   "parts": {
-    "43093-1": 1
-   },
-   "pictures": [
-    "steps/ev3rstorm-220.png"
-   ]
-  },
-  {
-   "text": [
-    "Fit the 13L beam over the two axles and the two grey pins.\nLine up the bottom ends of the black beams.",
-    "Sett 13L-bjelken på de to akslingene og de to grå pinnene.\nRett inn de nederste endene av de svarte bjelkene.",
-    "Наденьте балку 13L на две оси и два серых штифта.\nВыровняйте нижние концы чёрных балок.",
-    "Setze den 13er-Balken auf die zwei Achsen und die zwei grauen Stifte.\nRichte die unteren Enden der schwarzen Balken aus."
-   ],
-   "pages": [
-    70,
-    70
-   ],
-   "parts": {
-    "41239-0": 1
-   },
-   "pictures": [
-    "steps/ev3rstorm-221.png"
-   ]
-  },
-  {
-   "text": [
-    "Press the round end of the blue pin into the last hole from inside.",
-    "Trykk den runde enden av den blå pinnen inn i det siste hullet fra innsiden.",
-    "Вставьте круглый конец синего штифта в последнее отверстие изнутри.",
-    "Drücke das runde Ende des blauen Stifts von innen ins letzte Loch."
-   ],
-   "pages": [
-    70,
-    70
-   ],
-   "parts": {
-    "43093-1": 1
-   },
-   "pictures": [
-    "steps/ev3rstorm-222.png"
-   ]
-  },
-  {
-   "text": [
-    "Slide the black gear between the beams.\nHold it against the worm until the next step.",
-    "Skyv det svarte tannhjulet inn mellom bjelkene.\nHold det mot snekkeskruen til neste trinn.",
-    "Вставьте чёрную шестерню между балками.\nУдерживайте её у червяка до следующего шага.",
-    "Schiebe das schwarze Zahnrad zwischen die Balken.\nHalte es bis zum nächsten Schritt an die Schnecke."
-   ],
-   "pages": [
-    71,
-    71
-   ],
-   "parts": {
-    "3648b-0": 1
-   },
-   "pictures": [
-    "steps/ev3rstorm-223.png"
-   ]
-  },
-  {
-   "text": [
     "Push the 5L axle through hole 4 from the blue pin and the gear.\nLeave one hole showing at each end.",
     "Skyv 5L-akslingen gjennom hull 4 fra den blå pinnen og tannhjulet.\nLa én hulldybde stikke ut på hver side.",
     "Вставьте ось 5L в четвёртое отверстие от синего штифта и проденьте через шестерню.\nОставьте с каждой стороны по одному делению.",
@@ -4047,53 +3985,16 @@
     "32073-71": 1
    },
    "pictures": [
-    "steps/ev3rstorm-224.png",
-    "steps/ev3rstorm-224a.png"
+    "steps/ev3rstorm-220.png",
+    "steps/ev3rstorm-220a.png"
    ]
   },
   {
    "text": [
-    "Slide the black gear between the beams.\nHold it against the worm until the next step.",
-    "Skyv det svarte tannhjulet inn mellom bjelkene.\nHold det mot snekkeskruen til neste trinn.",
-    "Вставьте чёрную шестерню между балками.\nУдерживайте её у червяка до следующего шага.",
-    "Schiebe das schwarze Zahnrad zwischen die Balken.\nHalte es bis zum nächsten Schritt an die Schnecke."
-   ],
-   "pages": [
-    71,
-    71
-   ],
-   "parts": {
-    "3648b-0": 1
-   },
-   "pictures": [
-    "steps/ev3rstorm-225.png"
-   ]
-  },
-  {
-   "text": [
-    "Push the 5L axle through hole 4 from the blue pin and the gear.\nLeave one hole showing at each end.",
-    "Skyv 5L-akslingen gjennom hull 4 fra den blå pinnen og tannhjulet.\nLa én hulldybde stikke ut på hver side.",
-    "Вставьте ось 5L в четвёртое отверстие от синего штифта и проденьте через шестерню.\nОставьте с каждой стороны по одному делению.",
-    "Schiebe die 5er-Achse durch Loch 4 vom blauen Stift aus und durch das Zahnrad.\nLass auf beiden Seiten je eine Lochbreite überstehen."
-   ],
-   "pages": [
-    71,
-    71
-   ],
-   "parts": {
-    "32073-71": 1
-   },
-   "pictures": [
-    "steps/ev3rstorm-226.png",
-    "steps/ev3rstorm-226a.png"
-   ]
-  },
-  {
-   "text": [
-    "Slip the round holes of the four red blocks over the four black pins.\nPush the shoulder assembly down evenly.",
-    "Tre de runde hullene i de fire røde klossene over de fire svarte pinnene.\nSkyv skuldrene jevnt ned.",
-    "Совместите круглые отверстия четырёх красных блоков с четырьмя чёрными штифтами.\nРавномерно надавите на плечи сверху.",
-    "Stecke die runden Löcher der vier roten Blöcke auf die vier schwarzen Stifte.\nDrücke beide Schultern gleichmäßig nach unten."
+    "Hold the loose motor cables and cable 4 behind the robot.\nSlip the round holes of the four red blocks over the four black pins.\nPush the shoulder assembly down evenly.",
+    "Hold de løse motorkablene og kabel 4 bak roboten.\nTre de runde hullene i de fire røde klossene over de fire svarte pinnene.\nSkyv skuldrene jevnt ned.",
+    "Держите свободные кабели моторов и кабель 4 позади робота.\nСовместите круглые отверстия четырёх красных блоков с четырьмя чёрными штифтами.\nРавномерно надавите на плечи сверху.",
+    "Halte die losen Motorkabel und Kabel 4 hinter dem Roboter.\nStecke die runden Löcher der vier roten Blöcke auf die vier schwarzen Stifte.\nDrücke beide Schultern gleichmäßig nach unten."
    ],
    "pages": [
     72,
@@ -4101,8 +4002,61 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-227.png"
+    "steps/ev3rstorm-221.png"
    ]
+  },
+  {
+   "text": [
+    "Face the screen.\nRoute the cable on your left up the back and over the shoulder beam to C.\nIt comes from the robot’s right motor.",
+    "Se på skjermen.\nFør kabelen til venstre for deg opp langs baksiden og over skulderbjelken til C.\nDen kommer fra robotens høyre motor.",
+    "Поверните робота экраном к себе.\nПротяните кабель слева от вас по спине робота вверх и поверх плечевой балки к C.\nОн идёт от правого мотора робота.",
+    "Schau auf das Display.\nFühre das Kabel links von dir hinten hoch und über den Schulterbalken zu C.\nEs kommt vom rechten Motor des Roboters."
+   ],
+   "pages": [
+    51,
+    51
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/ev3rstorm-222.png",
+    "steps/ev3rstorm-222b.png"
+   ]
+  },
+  {
+   "text": [
+    "Route the cable on your right up the back and over the beam to B.\nIt comes from the robot’s left motor.\nAt the crossing, pass B between the EV3 and cable C.",
+    "Før kabelen til høyre for deg opp langs baksiden og over bjelken til B.\nDen kommer fra robotens venstre motor.\nLegg B mellom EV3 og kabel C der kablene krysser hverandre.",
+    "Протяните кабель справа от вас по спине робота вверх и поверх балки к B.\nОн идёт от левого мотора робота.\nВ месте пересечения проложите кабель B между блоком EV3 и кабелем C.",
+    "Führe das Kabel rechts von dir hinten hoch und über den Balken zu B.\nEs kommt vom linken Motor des Roboters.\nFühre B an der Kreuzung zwischen dem EV3 und Kabel C hindurch."
+   ],
+   "pages": [
+    51,
+    51
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/ev3rstorm-223.png",
+    "steps/ev3rstorm-223b.png"
+   ]
+  },
+  {
+   "text": [
+    "Plug a 50 cm cable into A.\nLay it over the beam and let its loose end hang at the back.",
+    "Sett en kabel på 50 cm i A.\nLegg den over bjelken og la den løse enden henge bak.",
+    "Подключите кабель 50 см к порту A.\nПерекиньте его через балку, пусть свободный конец висит сзади.",
+    "Stecke ein 50 cm langes Kabel in A.\nLege es über den Balken und lass das freie Ende hinten hängen."
+   ],
+   "pages": [
+    62,
+    62
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/ev3rstorm-224.png"
+   ],
+   "cables": {
+    "50 cm": 1
+   }
   },
   {
    "text": [
@@ -4117,7 +4071,7 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-228.png"
+    "steps/ev3rstorm-225.png"
    ]
   },
   {
@@ -4133,7 +4087,7 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-229.png"
+    "steps/ev3rstorm-226.png"
    ]
   },
   {
@@ -4150,6 +4104,59 @@
    "parts": {
     "41678-4": 1,
     "32062-4": 1
+   },
+   "pictures": [
+    "steps/ev3rstorm-227.png"
+   ]
+  },
+  {
+   "text": [
+    "Slip the single cross hole into the gap.\nLine up the red blocks.",
+    "Legg det enkle krysshullet i åpningen.\nRett inn de røde klossene.",
+    "Поместите одиночное крестообразное отверстие в зазор.\nВыровняйте красные блоки.",
+    "Setze das einzelne Kreuzloch in den Spalt.\nRichte die roten Blöcke aus."
+   ],
+   "pages": [
+    73,
+    73
+   ],
+   "parts": {
+    "32291-4": 1
+   },
+   "pictures": [
+    "steps/ev3rstorm-228.png"
+   ]
+  },
+  {
+   "text": [
+    "Push the axle through until both ends are flush.",
+    "Skyv akslingen gjennom til begge endene ligger i flukt.",
+    "Вдвиньте ось до конца и выровняйте оба края.",
+    "Schiebe die Achse durch, bis beide Enden bündig sind."
+   ],
+   "pages": [
+    73,
+    73
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/ev3rstorm-229.png",
+    "steps/ev3rstorm-229a.png"
+   ]
+  },
+  {
+   "text": [
+    "Push four black pins into the round holes from one side.",
+    "Trykk fire svarte pinner inn i de runde hullene fra samme side.",
+    "Вставьте четыре чёрных штифта в круглые отверстия с одной стороны.",
+    "Stecke vier schwarze Stifte von derselben Seite in die runden Löcher."
+   ],
+   "pages": [
+    73,
+    73
+   ],
+   "parts": {
+    "2780-0": 4
    },
    "pictures": [
     "steps/ev3rstorm-230.png"
@@ -4157,59 +4164,6 @@
   },
   {
    "text": [
-    "Slip the single cross hole into the gap.\nLine up the red blocks.",
-    "Legg det enkle krysshullet i åpningen.\nRett inn de røde klossene.",
-    "Поместите одиночное крестообразное отверстие в зазор.\nВыровняйте красные блоки.",
-    "Setze das einzelne Kreuzloch in den Spalt.\nRichte die roten Blöcke aus."
-   ],
-   "pages": [
-    73,
-    73
-   ],
-   "parts": {
-    "32291-4": 1
-   },
-   "pictures": [
-    "steps/ev3rstorm-231.png"
-   ]
-  },
-  {
-   "text": [
-    "Push the axle through until both ends are flush.",
-    "Skyv akslingen gjennom til begge endene ligger i flukt.",
-    "Вдвиньте ось до конца и выровняйте оба края.",
-    "Schiebe die Achse durch, bis beide Enden bündig sind."
-   ],
-   "pages": [
-    73,
-    73
-   ],
-   "parts": {},
-   "pictures": [
-    "steps/ev3rstorm-232.png",
-    "steps/ev3rstorm-232a.png"
-   ]
-  },
-  {
-   "text": [
-    "Push four black pins into the round holes from one side.",
-    "Trykk fire svarte pinner inn i de runde hullene fra samme side.",
-    "Вставьте четыре чёрных штифта в круглые отверстия с одной стороны.",
-    "Stecke vier schwarze Stifte von derselben Seite in die runden Löcher."
-   ],
-   "pages": [
-    73,
-    73
-   ],
-   "parts": {
-    "2780-0": 4
-   },
-   "pictures": [
-    "steps/ev3rstorm-233.png"
-   ]
-  },
-  {
-   "text": [
     "Push the top pins into the 15L beam.\nThe bottom pair fits the two outer holes on the back of the EV3.",
     "Trykk de øverste pinnene inn i 15L-bjelken.\nDet nederste paret går i de to ytterste hullene bak på EV3.",
     "Вставьте верхние штифты в балку 15L.\nНижняя пара входит в два крайних отверстия сзади блока EV3.",
@@ -4221,7 +4175,7 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-234.png"
+    "steps/ev3rstorm-231.png"
    ]
   },
   {
@@ -4240,7 +4194,7 @@
     "32062-4": 1
    },
    "pictures": [
-    "steps/ev3rstorm-235.png"
+    "steps/ev3rstorm-232.png"
    ]
   },
   {
@@ -4258,7 +4212,7 @@
     "32291-4": 1
    },
    "pictures": [
-    "steps/ev3rstorm-236.png"
+    "steps/ev3rstorm-233.png"
    ]
   },
   {
@@ -4274,8 +4228,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-237.png",
-    "steps/ev3rstorm-237a.png"
+    "steps/ev3rstorm-234.png",
+    "steps/ev3rstorm-234a.png"
    ]
   },
   {
@@ -4293,7 +4247,7 @@
     "2780-0": 4
    },
    "pictures": [
-    "steps/ev3rstorm-238.png"
+    "steps/ev3rstorm-235.png"
    ]
   },
   {
@@ -4309,7 +4263,7 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-239.png"
+    "steps/ev3rstorm-236.png"
    ]
   },
   {
@@ -4327,7 +4281,7 @@
     "32009-0": 1
    },
    "pictures": [
-    "steps/ev3rstorm-240.png"
+    "steps/ev3rstorm-237.png"
    ]
   },
   {
@@ -4345,7 +4299,7 @@
     "32009-0": 1
    },
    "pictures": [
-    "steps/ev3rstorm-241.png"
+    "steps/ev3rstorm-238.png"
    ]
   },
   {
@@ -4363,7 +4317,7 @@
     "32054-4": 1
    },
    "pictures": [
-    "steps/ev3rstorm-242.png"
+    "steps/ev3rstorm-239.png"
    ]
   },
   {
@@ -4382,7 +4336,7 @@
     "6558-1": 2
    },
    "pictures": [
-    "steps/ev3rstorm-243.png"
+    "steps/ev3rstorm-240.png"
    ]
   },
   {
@@ -4400,7 +4354,7 @@
     "6558-1": 2
    },
    "pictures": [
-    "steps/ev3rstorm-244.png"
+    "steps/ev3rstorm-241.png"
    ]
   },
   {
@@ -4418,7 +4372,7 @@
     "64391-15": 1
    },
    "pictures": [
-    "steps/ev3rstorm-245.png"
+    "steps/ev3rstorm-242.png"
    ]
   },
   {
@@ -4436,7 +4390,7 @@
     "64683-15": 1
    },
    "pictures": [
-    "steps/ev3rstorm-246.png"
+    "steps/ev3rstorm-243.png"
    ]
   },
   {
@@ -4454,7 +4408,7 @@
     "32140-0": 1
    },
    "pictures": [
-    "steps/ev3rstorm-247.png"
+    "steps/ev3rstorm-244.png"
    ]
   },
   {
@@ -4472,7 +4426,7 @@
     "32140-0": 1
    },
    "pictures": [
-    "steps/ev3rstorm-248.png"
+    "steps/ev3rstorm-245.png"
    ]
   },
   {
@@ -4491,8 +4445,8 @@
     "59426-72": 2
    },
    "pictures": [
-    "steps/ev3rstorm-249.png",
-    "steps/ev3rstorm-249a.png"
+    "steps/ev3rstorm-246.png",
+    "steps/ev3rstorm-246a.png"
    ]
   },
   {
@@ -4510,7 +4464,7 @@
     "32123b-14": 2
    },
    "pictures": [
-    "steps/ev3rstorm-250.png"
+    "steps/ev3rstorm-247.png"
    ]
   },
   {
@@ -4528,8 +4482,8 @@
     "32123b-14": 2
    },
    "pictures": [
-    "steps/ev3rstorm-251.png",
-    "steps/ev3rstorm-251a.png"
+    "steps/ev3rstorm-248.png",
+    "steps/ev3rstorm-248a.png"
    ]
   },
   {
@@ -4547,7 +4501,7 @@
     "32526-0": 1
    },
    "pictures": [
-    "steps/ev3rstorm-252.png"
+    "steps/ev3rstorm-249.png"
    ]
   },
   {
@@ -4565,79 +4519,79 @@
     "32526-0": 1
    },
    "pictures": [
+    "steps/ev3rstorm-250.png"
+   ]
+  },
+  {
+   "text": [
+    "Press a grey double pin into the two free holes on the short arm.",
+    "Trykk en grå dobbeltpinne inn i de to ledige hullene på den korte armen.",
+    "Вставьте серый двойной штифт в два свободных отверстия короткого плеча.",
+    "Drücke einen grauen Doppelstift in die beiden freien Löcher am kurzen Schenkel."
+   ],
+   "pages": [
+    77,
+    77
+   ],
+   "parts": {
+    "32138-71": 1
+   },
+   "pictures": [
+    "steps/ev3rstorm-251.png"
+   ]
+  },
+  {
+   "text": [
+    "Press a grey double pin into the two free holes on the short arm.",
+    "Trykk en grå dobbeltpinne inn i de to ledige hullene på den korte armen.",
+    "Вставьте серый двойной штифт в два свободных отверстия короткого плеча.",
+    "Drücke einen grauen Doppelstift in die beiden freien Löcher am kurzen Schenkel."
+   ],
+   "pages": [
+    77,
+    77
+   ],
+   "parts": {
+    "32138-71": 1
+   },
+   "pictures": [
+    "steps/ev3rstorm-252.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit the second beam over all three pins.",
+    "Trykk den andre bjelken på alle tre pinnene.",
+    "Наденьте вторую балку на все три штифта.",
+    "Setze den zweiten Balken auf alle drei Stifte."
+   ],
+   "pages": [
+    77,
+    77
+   ],
+   "parts": {
+    "32526-0": 1
+   },
+   "pictures": [
     "steps/ev3rstorm-253.png"
    ]
   },
   {
    "text": [
-    "Press a grey double pin into the two free holes on the short arm.",
-    "Trykk en grå dobbeltpinne inn i de to ledige hullene på den korte armen.",
-    "Вставьте серый двойной штифт в два свободных отверстия короткого плеча.",
-    "Drücke einen grauen Doppelstift in die beiden freien Löcher am kurzen Schenkel."
+    "Fit the second beam over all three pins.",
+    "Trykk den andre bjelken på alle tre pinnene.",
+    "Наденьте вторую балку на все три штифта.",
+    "Setze den zweiten Balken auf alle drei Stifte."
    ],
    "pages": [
     77,
     77
    ],
    "parts": {
-    "32138-71": 1
+    "32526-0": 1
    },
    "pictures": [
     "steps/ev3rstorm-254.png"
-   ]
-  },
-  {
-   "text": [
-    "Press a grey double pin into the two free holes on the short arm.",
-    "Trykk en grå dobbeltpinne inn i de to ledige hullene på den korte armen.",
-    "Вставьте серый двойной штифт в два свободных отверстия короткого плеча.",
-    "Drücke einen grauen Doppelstift in die beiden freien Löcher am kurzen Schenkel."
-   ],
-   "pages": [
-    77,
-    77
-   ],
-   "parts": {
-    "32138-71": 1
-   },
-   "pictures": [
-    "steps/ev3rstorm-255.png"
-   ]
-  },
-  {
-   "text": [
-    "Fit the second beam over all three pins.",
-    "Trykk den andre bjelken på alle tre pinnene.",
-    "Наденьте вторую балку на все три штифта.",
-    "Setze den zweiten Balken auf alle drei Stifte."
-   ],
-   "pages": [
-    77,
-    77
-   ],
-   "parts": {
-    "32526-0": 1
-   },
-   "pictures": [
-    "steps/ev3rstorm-256.png"
-   ]
-  },
-  {
-   "text": [
-    "Fit the second beam over all three pins.",
-    "Trykk den andre bjelken på alle tre pinnene.",
-    "Наденьте вторую балку на все три штифта.",
-    "Setze den zweiten Balken auf alle drei Stifte."
-   ],
-   "pages": [
-    77,
-    77
-   ],
-   "parts": {
-    "32526-0": 1
-   },
-   "pictures": [
-    "steps/ev3rstorm-257.png"
    ]
   },
   {
@@ -4655,7 +4609,7 @@
     "32184-4": 1
    },
    "pictures": [
-    "steps/ev3rstorm-258.png"
+    "steps/ev3rstorm-255.png"
    ]
   },
   {
@@ -4671,8 +4625,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-259.png",
-    "steps/ev3rstorm-259a.png"
+    "steps/ev3rstorm-256.png",
+    "steps/ev3rstorm-256a.png"
    ]
   },
   {
@@ -4690,7 +4644,7 @@
     "6628-0": 2
    },
    "pictures": [
-    "steps/ev3rstorm-260.png"
+    "steps/ev3rstorm-257.png"
    ]
   },
   {
@@ -4708,7 +4662,7 @@
     "85544-4": 1
    },
    "pictures": [
-    "steps/ev3rstorm-261.png"
+    "steps/ev3rstorm-258.png"
    ]
   },
   {
@@ -4724,7 +4678,7 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-262.png"
+    "steps/ev3rstorm-259.png"
    ]
   },
   {
@@ -4742,8 +4696,8 @@
     "32073-71": 1
    },
    "pictures": [
-    "steps/ev3rstorm-263.png",
-    "steps/ev3rstorm-263a.png"
+    "steps/ev3rstorm-260.png",
+    "steps/ev3rstorm-260a.png"
    ]
   },
   {
@@ -4759,7 +4713,7 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-264.png"
+    "steps/ev3rstorm-261.png"
    ]
   },
   {
@@ -4778,8 +4732,8 @@
     "4519-71": 1
    },
    "pictures": [
-    "steps/ev3rstorm-265.png",
-    "steps/ev3rstorm-265a.png"
+    "steps/ev3rstorm-262.png",
+    "steps/ev3rstorm-262a.png"
    ]
   },
   {
@@ -4797,7 +4751,7 @@
     "6558-1": 1
    },
    "pictures": [
-    "steps/ev3rstorm-266.png"
+    "steps/ev3rstorm-263.png"
    ]
   },
   {
@@ -4815,7 +4769,7 @@
     "64391-15": 1
    },
    "pictures": [
-    "steps/ev3rstorm-267.png"
+    "steps/ev3rstorm-264.png"
    ]
   },
   {
@@ -4831,7 +4785,7 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-268.png"
+    "steps/ev3rstorm-265.png"
    ]
   },
   {
@@ -4850,8 +4804,8 @@
     "4519-71": 1
    },
    "pictures": [
-    "steps/ev3rstorm-269.png",
-    "steps/ev3rstorm-269a.png"
+    "steps/ev3rstorm-266.png",
+    "steps/ev3rstorm-266a.png"
    ]
   },
   {
@@ -4869,7 +4823,7 @@
     "6558-1": 1
    },
    "pictures": [
-    "steps/ev3rstorm-270.png"
+    "steps/ev3rstorm-267.png"
    ]
   },
   {
@@ -4887,7 +4841,7 @@
     "64683-15": 1
    },
    "pictures": [
-    "steps/ev3rstorm-271.png"
+    "steps/ev3rstorm-268.png"
    ]
   },
   {
@@ -4903,7 +4857,7 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-272.png"
+    "steps/ev3rstorm-269.png"
    ]
   },
   {
@@ -4921,7 +4875,7 @@
     "64683-15": 1
    },
    "pictures": [
-    "steps/ev3rstorm-273.png"
+    "steps/ev3rstorm-270.png"
    ]
   },
   {
@@ -4939,7 +4893,7 @@
     "64391-15": 1
    },
    "pictures": [
-    "steps/ev3rstorm-274.png"
+    "steps/ev3rstorm-271.png"
    ]
   },
   {
@@ -4957,7 +4911,7 @@
     "32009-0": 1
    },
    "pictures": [
-    "steps/ev3rstorm-275.png"
+    "steps/ev3rstorm-272.png"
    ]
   },
   {
@@ -4976,8 +4930,8 @@
     "32073-71": 1
    },
    "pictures": [
-    "steps/ev3rstorm-276.png",
-    "steps/ev3rstorm-276a.png"
+    "steps/ev3rstorm-273.png",
+    "steps/ev3rstorm-273a.png"
    ]
   },
   {
@@ -4995,7 +4949,7 @@
     "2780-0": 1
    },
    "pictures": [
-    "steps/ev3rstorm-277.png"
+    "steps/ev3rstorm-274.png"
    ]
   },
   {
@@ -5013,7 +4967,7 @@
     "2780-0": 1
    },
    "pictures": [
-    "steps/ev3rstorm-278.png"
+    "steps/ev3rstorm-275.png"
    ]
   },
   {
@@ -5029,7 +4983,7 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-279.png"
+    "steps/ev3rstorm-276.png"
    ]
   },
   {
@@ -5045,7 +4999,7 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-280.png"
+    "steps/ev3rstorm-277.png"
    ]
   },
   {
@@ -5063,7 +5017,7 @@
     "32009-0": 1
    },
    "pictures": [
-    "steps/ev3rstorm-281.png"
+    "steps/ev3rstorm-278.png"
    ]
   },
   {
@@ -5079,7 +5033,7 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-282.png"
+    "steps/ev3rstorm-279.png"
    ]
   },
   {
@@ -5098,8 +5052,8 @@
     "3713-4": 1
    },
    "pictures": [
-    "steps/ev3rstorm-283.png",
-    "steps/ev3rstorm-283a.png"
+    "steps/ev3rstorm-280.png",
+    "steps/ev3rstorm-280a.png"
    ]
   },
   {
@@ -5117,8 +5071,8 @@
     "57585-71": 1
    },
    "pictures": [
-    "steps/ev3rstorm-284.png",
-    "steps/ev3rstorm-284a.png"
+    "steps/ev3rstorm-281.png",
+    "steps/ev3rstorm-281a.png"
    ]
   },
   {
@@ -5134,6 +5088,60 @@
    ],
    "parts": {
     "59443-4": 1
+   },
+   "pictures": [
+    "steps/ev3rstorm-282.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide a red sleeve onto the spoke.",
+    "Skyv en rød hylse på eiken.",
+    "Наденьте красную муфту на луч ступицы.",
+    "Schiebe eine rote Hülse auf die Speiche."
+   ],
+   "pages": [
+    90,
+    90
+   ],
+   "parts": {
+    "59443-4": 1
+   },
+   "pictures": [
+    "steps/ev3rstorm-283.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide a red sleeve onto the spoke.",
+    "Skyv en rød hylse på eiken.",
+    "Наденьте красную муфту на луч ступицы.",
+    "Schiebe eine rote Hülse auf die Speiche."
+   ],
+   "pages": [
+    90,
+    90
+   ],
+   "parts": {
+    "59443-4": 1
+   },
+   "pictures": [
+    "steps/ev3rstorm-284.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit a blade into the sleeve.\nKeep all three silver edges pointing the same way around the hub.",
+    "Sett et blad i hylsen.\nVend de tre sølvkantene samme vei rundt navet.",
+    "Вставьте лопасть в муфту.\nНаправьте все серебристые кромки в одну сторону по кругу.",
+    "Stecke ein Blatt in die Hülse.\nAlle drei Silberkanten zeigen in dieselbe Drehrichtung."
+   ],
+   "pages": [
+    90,
+    90
+   ],
+   "parts": {
+    "98568p02-4": 1
    },
    "pictures": [
     "steps/ev3rstorm-285.png"
@@ -5141,17 +5149,17 @@
   },
   {
    "text": [
-    "Slide a red sleeve onto the spoke.",
-    "Skyv en rød hylse på eiken.",
-    "Наденьте красную муфту на луч ступицы.",
-    "Schiebe eine rote Hülse auf die Speiche."
+    "Fit a blade into the sleeve.\nKeep all three silver edges pointing the same way around the hub.",
+    "Sett et blad i hylsen.\nVend de tre sølvkantene samme vei rundt navet.",
+    "Вставьте лопасть в муфту.\nНаправьте все серебристые кромки в одну сторону по кругу.",
+    "Stecke ein Blatt in die Hülse.\nAlle drei Silberkanten zeigen in dieselbe Drehrichtung."
    ],
    "pages": [
     90,
     90
    ],
    "parts": {
-    "59443-4": 1
+    "98568p02-4": 1
    },
    "pictures": [
     "steps/ev3rstorm-286.png"
@@ -5159,74 +5167,20 @@
   },
   {
    "text": [
-    "Slide a red sleeve onto the spoke.",
-    "Skyv en rød hylse på eiken.",
-    "Наденьте красную муфту на луч ступицы.",
-    "Schiebe eine rote Hülse auf die Speiche."
+    "Fit a blade into the sleeve.\nKeep all three silver edges pointing the same way around the hub.",
+    "Sett et blad i hylsen.\nVend de tre sølvkantene samme vei rundt navet.",
+    "Вставьте лопасть в муфту.\nНаправьте все серебристые кромки в одну сторону по кругу.",
+    "Stecke ein Blatt in die Hülse.\nAlle drei Silberkanten zeigen in dieselbe Drehrichtung."
    ],
    "pages": [
     90,
     90
    ],
    "parts": {
-    "59443-4": 1
+    "98568p02-4": 1
    },
    "pictures": [
     "steps/ev3rstorm-287.png"
-   ]
-  },
-  {
-   "text": [
-    "Fit a blade into the sleeve.\nKeep all three silver edges pointing the same way around the hub.",
-    "Sett et blad i hylsen.\nVend de tre sølvkantene samme vei rundt navet.",
-    "Вставьте лопасть в муфту.\nНаправьте все серебристые кромки в одну сторону по кругу.",
-    "Stecke ein Blatt in die Hülse.\nAlle drei Silberkanten zeigen in dieselbe Drehrichtung."
-   ],
-   "pages": [
-    90,
-    90
-   ],
-   "parts": {
-    "98568p02-4": 1
-   },
-   "pictures": [
-    "steps/ev3rstorm-288.png"
-   ]
-  },
-  {
-   "text": [
-    "Fit a blade into the sleeve.\nKeep all three silver edges pointing the same way around the hub.",
-    "Sett et blad i hylsen.\nVend de tre sølvkantene samme vei rundt navet.",
-    "Вставьте лопасть в муфту.\nНаправьте все серебристые кромки в одну сторону по кругу.",
-    "Stecke ein Blatt in die Hülse.\nAlle drei Silberkanten zeigen in dieselbe Drehrichtung."
-   ],
-   "pages": [
-    90,
-    90
-   ],
-   "parts": {
-    "98568p02-4": 1
-   },
-   "pictures": [
-    "steps/ev3rstorm-289.png"
-   ]
-  },
-  {
-   "text": [
-    "Fit a blade into the sleeve.\nKeep all three silver edges pointing the same way around the hub.",
-    "Sett et blad i hylsen.\nVend de tre sølvkantene samme vei rundt navet.",
-    "Вставьте лопасть в муфту.\nНаправьте все серебристые кромки в одну сторону по кругу.",
-    "Stecke ein Blatt in die Hülse.\nAlle drei Silberkanten zeigen in dieselbe Drehrichtung."
-   ],
-   "pages": [
-    90,
-    90
-   ],
-   "parts": {
-    "98568p02-4": 1
-   },
-   "pictures": [
-    "steps/ev3rstorm-290.png"
    ]
   },
   {
@@ -5242,8 +5196,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-291.png",
-    "steps/ev3rstorm-291a.png"
+    "steps/ev3rstorm-288.png",
+    "steps/ev3rstorm-288a.png"
    ]
   },
   {
@@ -5262,8 +5216,8 @@
     "4519-71": 1
    },
    "pictures": [
-    "steps/ev3rstorm-292.png",
-    "steps/ev3rstorm-292a.png"
+    "steps/ev3rstorm-289.png",
+    "steps/ev3rstorm-289a.png"
    ]
   },
   {
@@ -5282,7 +5236,7 @@
     "6558-1": 1
    },
    "pictures": [
-    "steps/ev3rstorm-293.png"
+    "steps/ev3rstorm-290.png"
    ]
   },
   {
@@ -5300,7 +5254,7 @@
     "60483-0": 1
    },
    "pictures": [
-    "steps/ev3rstorm-294.png"
+    "steps/ev3rstorm-291.png"
    ]
   },
   {
@@ -5316,7 +5270,7 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-295.png"
+    "steps/ev3rstorm-292.png"
    ]
   },
   {
@@ -5334,7 +5288,7 @@
     "42003-4": 1
    },
    "pictures": [
-    "steps/ev3rstorm-296.png"
+    "steps/ev3rstorm-293.png"
    ]
   },
   {
@@ -5352,8 +5306,8 @@
     "4519-71": 1
    },
    "pictures": [
-    "steps/ev3rstorm-297.png",
-    "steps/ev3rstorm-297a.png"
+    "steps/ev3rstorm-294.png",
+    "steps/ev3rstorm-294a.png"
    ]
   },
   {
@@ -5371,7 +5325,7 @@
     "6558-1": 1
    },
    "pictures": [
-    "steps/ev3rstorm-298.png"
+    "steps/ev3rstorm-295.png"
    ]
   },
   {
@@ -5389,7 +5343,7 @@
     "42003-4": 1
    },
    "pictures": [
-    "steps/ev3rstorm-299.png"
+    "steps/ev3rstorm-296.png"
    ]
   },
   {
@@ -5407,7 +5361,7 @@
     "42003-4": 1
    },
    "pictures": [
-    "steps/ev3rstorm-300.png"
+    "steps/ev3rstorm-297.png"
    ]
   },
   {
@@ -5426,7 +5380,7 @@
     "48989-71": 1
    },
    "pictures": [
-    "steps/ev3rstorm-301.png"
+    "steps/ev3rstorm-298.png"
    ]
   },
   {
@@ -5444,7 +5398,7 @@
     "62462-71": 1
    },
    "pictures": [
-    "steps/ev3rstorm-302.png"
+    "steps/ev3rstorm-299.png"
    ]
   },
   {
@@ -5462,7 +5416,7 @@
     "43093-1": 1
    },
    "pictures": [
-    "steps/ev3rstorm-303.png"
+    "steps/ev3rstorm-300.png"
    ]
   },
   {
@@ -5480,7 +5434,7 @@
     "41669-4": 1
    },
    "pictures": [
-    "steps/ev3rstorm-304.png"
+    "steps/ev3rstorm-301.png"
    ]
   },
   {
@@ -5498,7 +5452,7 @@
     "6558-1": 1
    },
    "pictures": [
-    "steps/ev3rstorm-305.png"
+    "steps/ev3rstorm-302.png"
    ]
   },
   {
@@ -5516,7 +5470,7 @@
     "61071-15": 1
    },
    "pictures": [
-    "steps/ev3rstorm-306.png"
+    "steps/ev3rstorm-303.png"
    ]
   },
   {
@@ -5534,7 +5488,7 @@
     "6558-1": 2
    },
    "pictures": [
-    "steps/ev3rstorm-307.png"
+    "steps/ev3rstorm-304.png"
    ]
   },
   {
@@ -5552,7 +5506,7 @@
     "32013-4": 1
    },
    "pictures": [
-    "steps/ev3rstorm-308.png"
+    "steps/ev3rstorm-305.png"
    ]
   },
   {
@@ -5570,7 +5524,7 @@
     "32013-4": 1
    },
    "pictures": [
-    "steps/ev3rstorm-309.png"
+    "steps/ev3rstorm-306.png"
    ]
   },
   {
@@ -5588,7 +5542,7 @@
     "32013-4": 1
    },
    "pictures": [
-    "steps/ev3rstorm-310.png"
+    "steps/ev3rstorm-307.png"
    ]
   },
   {
@@ -5606,7 +5560,7 @@
     "61070-15": 1
    },
    "pictures": [
-    "steps/ev3rstorm-311.png"
+    "steps/ev3rstorm-308.png"
    ]
   },
   {
@@ -5624,7 +5578,7 @@
     "2780-0": 1
    },
    "pictures": [
-    "steps/ev3rstorm-312.png"
+    "steps/ev3rstorm-309.png"
    ]
   },
   {
@@ -5643,7 +5597,7 @@
     "48989-71": 1
    },
    "pictures": [
-    "steps/ev3rstorm-313.png"
+    "steps/ev3rstorm-310.png"
    ]
   },
   {
@@ -5661,7 +5615,7 @@
     "62462-71": 1
    },
    "pictures": [
-    "steps/ev3rstorm-314.png"
+    "steps/ev3rstorm-311.png"
    ]
   },
   {
@@ -5679,7 +5633,7 @@
     "43093-1": 1
    },
    "pictures": [
-    "steps/ev3rstorm-315.png"
+    "steps/ev3rstorm-312.png"
    ]
   },
   {
@@ -5697,7 +5651,7 @@
     "41669-4": 1
    },
    "pictures": [
-    "steps/ev3rstorm-316.png"
+    "steps/ev3rstorm-313.png"
    ]
   },
   {
@@ -5713,61 +5667,61 @@
    ],
    "parts": {},
    "pictures": [
+    "steps/ev3rstorm-314.png"
+   ]
+  },
+  {
+   "text": [
+    "Seat the blade in the cross hole.\nPoint the silver edge towards the back.",
+    "Sett bladet i krysshullet.\nLa sølvkanten peke bakover.",
+    "Вставьте лопасть в крестовое отверстие.\nНаправьте серебристую кромку назад.",
+    "Stecke das Blatt ins Kreuzloch.\nDie Silberkante zeigt nach hinten."
+   ],
+   "pages": [
+    100,
+    100
+   ],
+   "parts": {
+    "98568p02-4": 1
+   },
+   "pictures": [
+    "steps/ev3rstorm-315.png"
+   ]
+  },
+  {
+   "text": [
+    "Seat the blade in the cross hole.\nPoint the silver edge towards the back.",
+    "Sett bladet i krysshullet.\nLa sølvkanten peke bakover.",
+    "Вставьте лопасть в крестовое отверстие.\nНаправьте серебристую кромку назад.",
+    "Stecke das Blatt ins Kreuzloch.\nDie Silberkante zeigt nach hinten."
+   ],
+   "pages": [
+    100,
+    100
+   ],
+   "parts": {
+    "98568p02-4": 1
+   },
+   "pictures": [
+    "steps/ev3rstorm-316.png"
+   ]
+  },
+  {
+   "text": [
+    "Seat the blade in the cross hole.\nPoint the silver edge towards the back.",
+    "Sett bladet i krysshullet.\nLa sølvkanten peke bakover.",
+    "Вставьте лопасть в крестовое отверстие.\nНаправьте серебристую кромку назад.",
+    "Stecke das Blatt ins Kreuzloch.\nDie Silberkante zeigt nach hinten."
+   ],
+   "pages": [
+    100,
+    100
+   ],
+   "parts": {
+    "98568p02-4": 1
+   },
+   "pictures": [
     "steps/ev3rstorm-317.png"
-   ]
-  },
-  {
-   "text": [
-    "Seat the blade in the cross hole.\nPoint the silver edge towards the back.",
-    "Sett bladet i krysshullet.\nLa sølvkanten peke bakover.",
-    "Вставьте лопасть в крестовое отверстие.\nНаправьте серебристую кромку назад.",
-    "Stecke das Blatt ins Kreuzloch.\nDie Silberkante zeigt nach hinten."
-   ],
-   "pages": [
-    100,
-    100
-   ],
-   "parts": {
-    "98568p02-4": 1
-   },
-   "pictures": [
-    "steps/ev3rstorm-318.png"
-   ]
-  },
-  {
-   "text": [
-    "Seat the blade in the cross hole.\nPoint the silver edge towards the back.",
-    "Sett bladet i krysshullet.\nLa sølvkanten peke bakover.",
-    "Вставьте лопасть в крестовое отверстие.\nНаправьте серебристую кромку назад.",
-    "Stecke das Blatt ins Kreuzloch.\nDie Silberkante zeigt nach hinten."
-   ],
-   "pages": [
-    100,
-    100
-   ],
-   "parts": {
-    "98568p02-4": 1
-   },
-   "pictures": [
-    "steps/ev3rstorm-319.png"
-   ]
-  },
-  {
-   "text": [
-    "Seat the blade in the cross hole.\nPoint the silver edge towards the back.",
-    "Sett bladet i krysshullet.\nLa sølvkanten peke bakover.",
-    "Вставьте лопасть в крестовое отверстие.\nНаправьте серебристую кромку назад.",
-    "Stecke das Blatt ins Kreuzloch.\nDie Silberkante zeigt nach hinten."
-   ],
-   "pages": [
-    100,
-    100
-   ],
-   "parts": {
-    "98568p02-4": 1
-   },
-   "pictures": [
-    "steps/ev3rstorm-320.png"
    ]
   },
   {
@@ -5783,7 +5737,7 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-321.png"
+    "steps/ev3rstorm-318.png"
    ]
   },
   {
@@ -5799,7 +5753,7 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-322.png"
+    "steps/ev3rstorm-319.png"
    ]
   },
   {
@@ -5817,8 +5771,8 @@
     "6587-19": 1
    },
    "pictures": [
-    "steps/ev3rstorm-323.png",
-    "steps/ev3rstorm-323a.png"
+    "steps/ev3rstorm-320.png",
+    "steps/ev3rstorm-320a.png"
    ]
   },
   {
@@ -5836,8 +5790,8 @@
     "6587-19": 1
    },
    "pictures": [
-    "steps/ev3rstorm-324.png",
-    "steps/ev3rstorm-324a.png"
+    "steps/ev3rstorm-321.png",
+    "steps/ev3rstorm-321a.png"
    ]
   },
   {
@@ -5853,7 +5807,7 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-325.png"
+    "steps/ev3rstorm-322.png"
    ]
   },
   {
@@ -5873,7 +5827,7 @@
     "2780-0": 1
    },
    "pictures": [
-    "steps/ev3rstorm-326.png"
+    "steps/ev3rstorm-323.png"
    ]
   },
   {
@@ -5891,7 +5845,7 @@
     "32316-0": 1
    },
    "pictures": [
-    "steps/ev3rstorm-327.png"
+    "steps/ev3rstorm-324.png"
    ]
   },
   {
@@ -5909,7 +5863,7 @@
     "2780-0": 2
    },
    "pictures": [
-    "steps/ev3rstorm-328.png"
+    "steps/ev3rstorm-325.png"
    ]
   },
   {
@@ -5927,8 +5881,8 @@
     "6587-19": 1
    },
    "pictures": [
-    "steps/ev3rstorm-329.png",
-    "steps/ev3rstorm-329a.png"
+    "steps/ev3rstorm-326.png",
+    "steps/ev3rstorm-326a.png"
    ]
   },
   {
@@ -5946,8 +5900,8 @@
     "32498-71": 1
    },
    "pictures": [
-    "steps/ev3rstorm-330.png",
-    "steps/ev3rstorm-330a.png"
+    "steps/ev3rstorm-327.png",
+    "steps/ev3rstorm-327a.png"
    ]
   },
   {
@@ -5966,7 +5920,7 @@
     "43093-1": 1
    },
    "pictures": [
-    "steps/ev3rstorm-331.png"
+    "steps/ev3rstorm-328.png"
    ]
   },
   {
@@ -5984,7 +5938,7 @@
     "43093-1": 1
    },
    "pictures": [
-    "steps/ev3rstorm-332.png"
+    "steps/ev3rstorm-329.png"
    ]
   },
   {
@@ -6003,8 +5957,8 @@
     "6589-19": 1
    },
    "pictures": [
-    "steps/ev3rstorm-333.png",
-    "steps/ev3rstorm-333a.png"
+    "steps/ev3rstorm-330.png",
+    "steps/ev3rstorm-330a.png"
    ]
   },
   {
@@ -6022,8 +5976,8 @@
     "32123b-14": 1
    },
    "pictures": [
-    "steps/ev3rstorm-334.png",
-    "steps/ev3rstorm-334a.png"
+    "steps/ev3rstorm-331.png",
+    "steps/ev3rstorm-331a.png"
    ]
   },
   {
@@ -6039,8 +5993,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-335.png",
-    "steps/ev3rstorm-335a.png"
+    "steps/ev3rstorm-332.png",
+    "steps/ev3rstorm-332a.png"
    ]
   },
   {
@@ -6056,15 +6010,15 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-336.png"
+    "steps/ev3rstorm-333.png"
    ]
   },
   {
    "text": [
-    "Push a 3L axle into the hole just above the centre of the gear.\nLeave two hole widths sticking out towards you, away from the black support beam.\nThe axle is loose until step 346, so hold the far end flush with the gear from behind.",
-    "Skyv en 3L-aksling inn i hullet rett over midten av tannhjulet.\nLa to hullbredder stikke ut mot deg, bort fra den svarte støttebjelken.\nAkslingen sitter løst frem til trinn 346, så hold den bakfra i flukt med tannhjulet.",
-    "Вставьте ось 3L в отверстие прямо над центром шестерни.\nОставьте два деления со своей стороны, напротив чёрной опорной балки.\nДо шага 346 ось держится свободно, поэтому придерживайте её сзади вровень с шестернёй.",
-    "Schiebe eine 3L-Achse in das Loch direkt über der Zahnradmitte.\nLass zwei Lochbreiten zu dir hin herausragen, weg vom schwarzen Stützbalken.\nDie Achse bleibt bis Schritt 346 lose. Halte sie von hinten bündig mit dem Zahnrad."
+    "Turn the gear until a cross hole is straight above its centre.\nPush a 3L axle into this hole until its far end is flush with the gear.\nTwo hole widths stick out towards you, away from the black support beam.",
+    "Drei tannhjulet til et krysshull står rett over midten.\nSkyv en 3L-aksling inn i dette hullet til den bakre enden ligger jevnt med tannhjulet.\nTo hullbredder stikker ut mot deg, bort fra den svarte støttebjelken.",
+    "Поверните шестерню так, чтобы крестовое отверстие оказалось прямо над центром.\nВставьте в него ось 3L, чтобы дальний конец был вровень с шестернёй.\nДва деления выступают в вашу сторону, напротив чёрной опорной балки.",
+    "Drehe das Zahnrad, bis ein Kreuzloch genau über der Mitte steht.\nSchiebe eine 3er-Achse hinein, bis das hintere Ende bündig mit dem Zahnrad ist.\nZwei Lochbreiten ragen zu dir heraus, weg vom schwarzen Stützbalken."
    ],
    "pages": [
     108,
@@ -6074,8 +6028,8 @@
     "4519-71": 1
    },
    "pictures": [
-    "steps/ev3rstorm-337.png",
-    "steps/ev3rstorm-337a.png"
+    "steps/ev3rstorm-334.png",
+    "steps/ev3rstorm-334a.png"
    ]
   },
   {
@@ -6094,7 +6048,7 @@
     "41678-4": 1
    },
    "pictures": [
-    "steps/ev3rstorm-338.png"
+    "steps/ev3rstorm-335.png"
    ]
   },
   {
@@ -6112,8 +6066,8 @@
     "32062-4": 1
    },
    "pictures": [
-    "steps/ev3rstorm-339.png",
-    "steps/ev3rstorm-339a.png"
+    "steps/ev3rstorm-336.png",
+    "steps/ev3rstorm-336a.png"
    ]
   },
   {
@@ -6131,7 +6085,7 @@
     "41678-4": 1
    },
    "pictures": [
-    "steps/ev3rstorm-340.png"
+    "steps/ev3rstorm-337.png"
    ]
   },
   {
@@ -6149,8 +6103,8 @@
     "32062-4": 1
    },
    "pictures": [
-    "steps/ev3rstorm-341.png",
-    "steps/ev3rstorm-341a.png"
+    "steps/ev3rstorm-338.png",
+    "steps/ev3rstorm-338a.png"
    ]
   },
   {
@@ -6169,8 +6123,8 @@
     "32013-4": 1
    },
    "pictures": [
-    "steps/ev3rstorm-342.png",
-    "steps/ev3rstorm-342a.png"
+    "steps/ev3rstorm-339.png",
+    "steps/ev3rstorm-339a.png"
    ]
   },
   {
@@ -6186,8 +6140,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-343.png",
-    "steps/ev3rstorm-343a.png"
+    "steps/ev3rstorm-340.png",
+    "steps/ev3rstorm-340a.png"
    ]
   },
   {
@@ -6203,7 +6157,7 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-344.png"
+    "steps/ev3rstorm-341.png"
    ]
   },
   {
@@ -6222,7 +6176,7 @@
     "32556-19": 1
    },
    "pictures": [
-    "steps/ev3rstorm-345.png"
+    "steps/ev3rstorm-342.png"
    ]
   },
   {
@@ -6238,8 +6192,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-346.png",
-    "steps/ev3rstorm-346a.png"
+    "steps/ev3rstorm-343.png",
+    "steps/ev3rstorm-343a.png"
    ]
   },
   {
@@ -6259,7 +6213,7 @@
     "2780-0": 1
    },
    "pictures": [
-    "steps/ev3rstorm-347.png"
+    "steps/ev3rstorm-344.png"
    ]
   },
   {
@@ -6277,7 +6231,7 @@
     "32316-0": 1
    },
    "pictures": [
-    "steps/ev3rstorm-348.png"
+    "steps/ev3rstorm-345.png"
    ]
   },
   {
@@ -6295,7 +6249,7 @@
     "2780-0": 1
    },
    "pictures": [
-    "steps/ev3rstorm-349.png"
+    "steps/ev3rstorm-346.png"
    ]
   },
   {
@@ -6313,7 +6267,7 @@
     "2780-0": 1
    },
    "pictures": [
-    "steps/ev3rstorm-350.png"
+    "steps/ev3rstorm-347.png"
    ]
   },
   {
@@ -6329,7 +6283,7 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-351.png"
+    "steps/ev3rstorm-348.png"
    ]
   },
   {
@@ -6348,8 +6302,8 @@
     "4519-71": 2
    },
    "pictures": [
-    "steps/ev3rstorm-352.png",
-    "steps/ev3rstorm-352a.png"
+    "steps/ev3rstorm-349.png",
+    "steps/ev3rstorm-349a.png"
    ]
   },
   {
@@ -6365,7 +6319,7 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-353.png"
+    "steps/ev3rstorm-350.png"
    ]
   },
   {
@@ -6384,8 +6338,8 @@
     "4519-71": 2
    },
    "pictures": [
-    "steps/ev3rstorm-354.png",
-    "steps/ev3rstorm-354a.png"
+    "steps/ev3rstorm-351.png",
+    "steps/ev3rstorm-351a.png"
    ]
   },
   {
@@ -6401,7 +6355,7 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-355.png"
+    "steps/ev3rstorm-352.png"
    ]
   },
   {
@@ -6420,7 +6374,7 @@
     "2780-0": 2
    },
    "pictures": [
-    "steps/ev3rstorm-356.png"
+    "steps/ev3rstorm-353.png"
    ]
   },
   {
@@ -6438,7 +6392,7 @@
     "6558-1": 1
    },
    "pictures": [
-    "steps/ev3rstorm-357.png"
+    "steps/ev3rstorm-354.png"
    ]
   },
   {
@@ -6456,7 +6410,7 @@
     "60484-0": 1
    },
    "pictures": [
-    "steps/ev3rstorm-358.png"
+    "steps/ev3rstorm-355.png"
    ]
   },
   {
@@ -6474,7 +6428,7 @@
     "6558-1": 1
    },
    "pictures": [
-    "steps/ev3rstorm-359.png"
+    "steps/ev3rstorm-356.png"
    ]
   },
   {
@@ -6492,7 +6446,7 @@
     "32524-0": 1
    },
    "pictures": [
-    "steps/ev3rstorm-360.png"
+    "steps/ev3rstorm-357.png"
    ]
   },
   {
@@ -6508,29 +6462,64 @@
    ],
    "parts": {},
    "pictures": [
+    "steps/ev3rstorm-358.png"
+   ]
+  },
+  {
+   "text": [
+    "Hold a red connector against the beam ends.\nLine up its holes with the two grey axles.",
+    "Hold et rødt ledd mot bjelkeendene.\nRett inn hullene etter de to grå akslingene.",
+    "Приложите красный соединитель к концам балок.\nСовместите отверстия с двумя серыми осями.",
+    "Halte den roten Verbinder an die Balkenenden.\nRichte die Löcher auf die beiden grauen Achsen aus."
+   ],
+   "pages": [
+    114,
+    114
+   ],
+   "parts": {
+    "32184-4": 1
+   },
+   "pictures": [
+    "steps/ev3rstorm-359.png"
+   ]
+  },
+  {
+   "text": [
+    "Push the two grey axles through until both ends are flush.",
+    "Skyv begge grå akslinger inn til endene ligger jevnt med sidene.",
+    "Утопите обе серые оси заподлицо с обеих сторон.",
+    "Schiebe beide grauen Achsen hinein, bis beide Enden bündig abschließen."
+   ],
+   "pages": [
+    114,
+    114
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/ev3rstorm-360.png",
+    "steps/ev3rstorm-360a.png"
+   ]
+  },
+  {
+   "text": [
+    "Hold a red connector against the beam ends.\nLine up its holes with the two grey axles.",
+    "Hold et rødt ledd mot bjelkeendene.\nRett inn hullene etter de to grå akslingene.",
+    "Приложите красный соединитель к концам балок.\nСовместите отверстия с двумя серыми осями.",
+    "Halte den roten Verbinder an die Balkenenden.\nRichte die Löcher auf die beiden grauen Achsen aus."
+   ],
+   "pages": [
+    114,
+    114
+   ],
+   "parts": {
+    "32184-4": 1
+   },
+   "pictures": [
     "steps/ev3rstorm-361.png"
    ]
   },
   {
    "text": [
-    "Hold a red connector against the beam ends.\nLine up its holes with the two grey axles.",
-    "Hold et rødt ledd mot bjelkeendene.\nRett inn hullene etter de to grå akslingene.",
-    "Приложите красный соединитель к концам балок.\nСовместите отверстия с двумя серыми осями.",
-    "Halte den roten Verbinder an die Balkenenden.\nRichte die Löcher auf die beiden grauen Achsen aus."
-   ],
-   "pages": [
-    114,
-    114
-   ],
-   "parts": {
-    "32184-4": 1
-   },
-   "pictures": [
-    "steps/ev3rstorm-362.png"
-   ]
-  },
-  {
-   "text": [
     "Push the two grey axles through until both ends are flush.",
     "Skyv begge grå akslinger inn til endene ligger jevnt med sidene.",
     "Утопите обе серые оси заподлицо с обеих сторон.",
@@ -6542,43 +6531,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-363.png",
-    "steps/ev3rstorm-363a.png"
-   ]
-  },
-  {
-   "text": [
-    "Hold a red connector against the beam ends.\nLine up its holes with the two grey axles.",
-    "Hold et rødt ledd mot bjelkeendene.\nRett inn hullene etter de to grå akslingene.",
-    "Приложите красный соединитель к концам балок.\nСовместите отверстия с двумя серыми осями.",
-    "Halte den roten Verbinder an die Balkenenden.\nRichte die Löcher auf die beiden grauen Achsen aus."
-   ],
-   "pages": [
-    114,
-    114
-   ],
-   "parts": {
-    "32184-4": 1
-   },
-   "pictures": [
-    "steps/ev3rstorm-364.png"
-   ]
-  },
-  {
-   "text": [
-    "Push the two grey axles through until both ends are flush.",
-    "Skyv begge grå akslinger inn til endene ligger jevnt med sidene.",
-    "Утопите обе серые оси заподлицо с обеих сторон.",
-    "Schiebe beide grauen Achsen hinein, bis beide Enden bündig abschließen."
-   ],
-   "pages": [
-    114,
-    114
-   ],
-   "parts": {},
-   "pictures": [
-    "steps/ev3rstorm-365.png",
-    "steps/ev3rstorm-365a.png"
+    "steps/ev3rstorm-362.png",
+    "steps/ev3rstorm-362a.png"
    ]
   },
   {
@@ -6596,61 +6550,61 @@
     "53550-72": 1
    },
    "pictures": [
+    "steps/ev3rstorm-363.png"
+   ]
+  },
+  {
+   "text": [
+    "Drop a ball into the magazine.\nKeep the launcher pointed away from faces.",
+    "Legg en ball i magasinet.\nRett aldri kasteren mot ansikter.",
+    "Опустите шарик в магазин.\nНе направляйте пусковую установку в лицо.",
+    "Lege einen Ball ins Magazin.\nRichte den Werfer nie auf Gesichter."
+   ],
+   "pages": [
+    115,
+    115
+   ],
+   "parts": {
+    "54821-4": 1
+   },
+   "pictures": [
+    "steps/ev3rstorm-364.png"
+   ]
+  },
+  {
+   "text": [
+    "Drop a ball into the magazine.\nKeep the launcher pointed away from faces.",
+    "Legg en ball i magasinet.\nRett aldri kasteren mot ansikter.",
+    "Опустите шарик в магазин.\nНе направляйте пусковую установку в лицо.",
+    "Lege einen Ball ins Magazin.\nRichte den Werfer nie auf Gesichter."
+   ],
+   "pages": [
+    115,
+    115
+   ],
+   "parts": {
+    "54821-4": 1
+   },
+   "pictures": [
+    "steps/ev3rstorm-365.png"
+   ]
+  },
+  {
+   "text": [
+    "Drop a ball into the magazine.\nKeep the launcher pointed away from faces.",
+    "Legg en ball i magasinet.\nRett aldri kasteren mot ansikter.",
+    "Опустите шарик в магазин.\nНе направляйте пусковую установку в лицо.",
+    "Lege einen Ball ins Magazin.\nRichte den Werfer nie auf Gesichter."
+   ],
+   "pages": [
+    115,
+    115
+   ],
+   "parts": {
+    "54821-4": 1
+   },
+   "pictures": [
     "steps/ev3rstorm-366.png"
-   ]
-  },
-  {
-   "text": [
-    "Drop a ball into the magazine.\nKeep the launcher pointed away from faces.",
-    "Legg en ball i magasinet.\nRett aldri kasteren mot ansikter.",
-    "Опустите шарик в магазин.\nНе направляйте пусковую установку в лицо.",
-    "Lege einen Ball ins Magazin.\nRichte den Werfer nie auf Gesichter."
-   ],
-   "pages": [
-    115,
-    115
-   ],
-   "parts": {
-    "54821-4": 1
-   },
-   "pictures": [
-    "steps/ev3rstorm-367.png"
-   ]
-  },
-  {
-   "text": [
-    "Drop a ball into the magazine.\nKeep the launcher pointed away from faces.",
-    "Legg en ball i magasinet.\nRett aldri kasteren mot ansikter.",
-    "Опустите шарик в магазин.\nНе направляйте пусковую установку в лицо.",
-    "Lege einen Ball ins Magazin.\nRichte den Werfer nie auf Gesichter."
-   ],
-   "pages": [
-    115,
-    115
-   ],
-   "parts": {
-    "54821-4": 1
-   },
-   "pictures": [
-    "steps/ev3rstorm-368.png"
-   ]
-  },
-  {
-   "text": [
-    "Drop a ball into the magazine.\nKeep the launcher pointed away from faces.",
-    "Legg en ball i magasinet.\nRett aldri kasteren mot ansikter.",
-    "Опустите шарик в магазин.\nНе направляйте пусковую установку в лицо.",
-    "Lege einen Ball ins Magazin.\nRichte den Werfer nie auf Gesichter."
-   ],
-   "pages": [
-    115,
-    115
-   ],
-   "parts": {
-    "54821-4": 1
-   },
-   "pictures": [
-    "steps/ev3rstorm-369.png"
    ]
   },
   {
@@ -6669,8 +6623,8 @@
     "4519-71": 1
    },
    "pictures": [
-    "steps/ev3rstorm-370.png",
-    "steps/ev3rstorm-370a.png"
+    "steps/ev3rstorm-367.png",
+    "steps/ev3rstorm-367a.png"
    ]
   },
   {
@@ -6686,7 +6640,7 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-371.png"
+    "steps/ev3rstorm-368.png"
    ]
   },
   {
@@ -6702,7 +6656,7 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-372.png"
+    "steps/ev3rstorm-369.png"
    ]
   },
   {
@@ -6718,8 +6672,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-373.png",
-    "steps/ev3rstorm-373a.png"
+    "steps/ev3rstorm-370.png",
+    "steps/ev3rstorm-370a.png"
    ]
   },
   {
@@ -6738,7 +6692,7 @@
     "2780-0": 2
    },
    "pictures": [
-    "steps/ev3rstorm-374.png"
+    "steps/ev3rstorm-371.png"
    ]
   },
   {
@@ -6757,7 +6711,7 @@
     "2780-0": 1
    },
    "pictures": [
-    "steps/ev3rstorm-375.png"
+    "steps/ev3rstorm-372.png"
    ]
   },
   {
@@ -6773,7 +6727,7 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-376.png"
+    "steps/ev3rstorm-373.png"
    ]
   },
   {
@@ -6791,8 +6745,8 @@
     "60485-71": 1
    },
    "pictures": [
-    "steps/ev3rstorm-377.png",
-    "steps/ev3rstorm-377a.png"
+    "steps/ev3rstorm-374.png",
+    "steps/ev3rstorm-374a.png"
    ]
   },
   {
@@ -6810,8 +6764,8 @@
     "41669-4": 1
    },
    "pictures": [
-    "steps/ev3rstorm-378.png",
-    "steps/ev3rstorm-378a.png"
+    "steps/ev3rstorm-375.png",
+    "steps/ev3rstorm-375a.png"
    ]
   },
   {
@@ -6829,7 +6783,7 @@
     "32140-0": 1
    },
    "pictures": [
-    "steps/ev3rstorm-379.png"
+    "steps/ev3rstorm-376.png"
    ]
   },
   {
@@ -6848,7 +6802,7 @@
     "32556-19": 1
    },
    "pictures": [
-    "steps/ev3rstorm-380.png"
+    "steps/ev3rstorm-377.png"
    ]
   },
   {
@@ -6866,8 +6820,8 @@
     "4519-71": 1
    },
    "pictures": [
-    "steps/ev3rstorm-381.png",
-    "steps/ev3rstorm-381a.png"
+    "steps/ev3rstorm-378.png",
+    "steps/ev3rstorm-378a.png"
    ]
   },
   {
@@ -6883,8 +6837,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-382.png",
-    "steps/ev3rstorm-382a.png"
+    "steps/ev3rstorm-379.png",
+    "steps/ev3rstorm-379a.png"
    ]
   },
   {
@@ -6903,7 +6857,7 @@
     "6558-1": 1
    },
    "pictures": [
-    "steps/ev3rstorm-383.png"
+    "steps/ev3rstorm-380.png"
    ]
   },
   {
@@ -6921,7 +6875,7 @@
     "6558-1": 1
    },
    "pictures": [
-    "steps/ev3rstorm-384.png"
+    "steps/ev3rstorm-381.png"
    ]
   },
   {
@@ -6939,7 +6893,7 @@
     "32140-0": 1
    },
    "pictures": [
-    "steps/ev3rstorm-385.png"
+    "steps/ev3rstorm-382.png"
    ]
   },
   {
@@ -6957,7 +6911,7 @@
     "2780-0": 1
    },
    "pictures": [
-    "steps/ev3rstorm-386.png"
+    "steps/ev3rstorm-383.png"
    ]
   },
   {
@@ -6975,7 +6929,7 @@
     "32556-19": 1
    },
    "pictures": [
-    "steps/ev3rstorm-387.png"
+    "steps/ev3rstorm-384.png"
    ]
   },
   {
@@ -6993,8 +6947,8 @@
     "4519-71": 1
    },
    "pictures": [
-    "steps/ev3rstorm-388.png",
-    "steps/ev3rstorm-388a.png"
+    "steps/ev3rstorm-385.png",
+    "steps/ev3rstorm-385a.png"
    ]
   },
   {
@@ -7012,8 +6966,8 @@
     "60483-0": 1
    },
    "pictures": [
-    "steps/ev3rstorm-389.png",
-    "steps/ev3rstorm-389a.png"
+    "steps/ev3rstorm-386.png",
+    "steps/ev3rstorm-386a.png"
    ]
   },
   {
@@ -7029,7 +6983,7 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-390.png"
+    "steps/ev3rstorm-387.png"
    ]
   },
   {
@@ -7047,8 +7001,8 @@
     "42610-71": 1
    },
    "pictures": [
-    "steps/ev3rstorm-391.png",
-    "steps/ev3rstorm-391a.png"
+    "steps/ev3rstorm-388.png",
+    "steps/ev3rstorm-388a.png"
    ]
   },
   {
@@ -7066,8 +7020,8 @@
     "3713-4": 1
    },
    "pictures": [
-    "steps/ev3rstorm-392.png",
-    "steps/ev3rstorm-392a.png"
+    "steps/ev3rstorm-389.png",
+    "steps/ev3rstorm-389a.png"
    ]
   },
   {
@@ -7085,8 +7039,8 @@
     "42610-71": 1
    },
    "pictures": [
-    "steps/ev3rstorm-393.png",
-    "steps/ev3rstorm-393a.png"
+    "steps/ev3rstorm-390.png",
+    "steps/ev3rstorm-390a.png"
    ]
   },
   {
@@ -7105,8 +7059,8 @@
     "32073-71": 1
    },
    "pictures": [
-    "steps/ev3rstorm-394.png",
-    "steps/ev3rstorm-394a.png"
+    "steps/ev3rstorm-391.png",
+    "steps/ev3rstorm-391a.png"
    ]
   },
   {
@@ -7124,8 +7078,8 @@
     "4185a-71": 1
    },
    "pictures": [
-    "steps/ev3rstorm-395.png",
-    "steps/ev3rstorm-395a.png"
+    "steps/ev3rstorm-392.png",
+    "steps/ev3rstorm-392a.png"
    ]
   },
   {
@@ -7143,8 +7097,8 @@
     "4185a-71": 1
    },
    "pictures": [
-    "steps/ev3rstorm-396.png",
-    "steps/ev3rstorm-396a.png"
+    "steps/ev3rstorm-393.png",
+    "steps/ev3rstorm-393a.png"
    ]
   },
   {
@@ -7162,8 +7116,8 @@
     "4185a-71": 1
    },
    "pictures": [
-    "steps/ev3rstorm-397.png",
-    "steps/ev3rstorm-397a.png"
+    "steps/ev3rstorm-394.png",
+    "steps/ev3rstorm-394a.png"
    ]
   },
   {
@@ -7181,7 +7135,7 @@
     "44309-256": 1
    },
    "pictures": [
-    "steps/ev3rstorm-398.png"
+    "steps/ev3rstorm-395.png"
    ]
   },
   {
@@ -7197,8 +7151,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-399.png",
-    "steps/ev3rstorm-399a.png"
+    "steps/ev3rstorm-396.png",
+    "steps/ev3rstorm-396a.png"
    ]
   },
   {
@@ -7216,8 +7170,8 @@
     "32271-0": 1
    },
    "pictures": [
-    "steps/ev3rstorm-400.png",
-    "steps/ev3rstorm-400a.png"
+    "steps/ev3rstorm-397.png",
+    "steps/ev3rstorm-397a.png"
    ]
   },
   {
@@ -7235,7 +7189,7 @@
     "2780-0": 1
    },
    "pictures": [
-    "steps/ev3rstorm-401.png"
+    "steps/ev3rstorm-398.png"
    ]
   },
   {
@@ -7253,7 +7207,7 @@
     "60483-0": 1
    },
    "pictures": [
-    "steps/ev3rstorm-402.png"
+    "steps/ev3rstorm-399.png"
    ]
   },
   {
@@ -7271,8 +7225,8 @@
     "41669-4": 1
    },
    "pictures": [
-    "steps/ev3rstorm-403.png",
-    "steps/ev3rstorm-403a.png"
+    "steps/ev3rstorm-400.png",
+    "steps/ev3rstorm-400a.png"
    ]
   },
   {
@@ -7290,8 +7244,8 @@
     "32348-0": 1
    },
    "pictures": [
-    "steps/ev3rstorm-404.png",
-    "steps/ev3rstorm-404a.png"
+    "steps/ev3rstorm-401.png",
+    "steps/ev3rstorm-401a.png"
    ]
   },
   {
@@ -7309,7 +7263,7 @@
     "2780-0": 1
    },
    "pictures": [
-    "steps/ev3rstorm-405.png"
+    "steps/ev3rstorm-402.png"
    ]
   },
   {
@@ -7327,15 +7281,15 @@
     "43093-1": 1
    },
    "pictures": [
-    "steps/ev3rstorm-406.png"
+    "steps/ev3rstorm-403.png"
    ]
   },
   {
    "text": [
-    "Loosen the screw under the beacon.\nFit two AAA cells as marked and fasten the lid.",
-    "Løsne skruen under IR-fyret.\nSett inn to AAA-batterier etter merkingen og fest lokket.",
-    "Ослабьте винт снизу ИК-маяка.\nУстановите две батарейки AAA по меткам и закрепите крышку.",
-    "Löse die Schraube unter dem Sender.\nSetze zwei AAA-Batterien wie markiert ein und schraube den Deckel fest."
+    "The beacon is also the remote control.\nLoosen the screw underneath and fit two AAA cells as marked.\nFasten the lid.",
+    "IR-fyret er også fjernkontrollen.\nLøsne skruen under og sett inn to AAA-batterier etter merkingen.\nFest lokket.",
+    "ИК-маяк служит и пультом.\nОслабьте винт снизу и установите две батарейки AAA по меткам.\nЗакрепите крышку.",
+    "Der Sender ist auch die Fernsteuerung.\nLöse die Schraube unten und setze zwei AAA-Batterien wie markiert ein.\nSchraube den Deckel fest."
    ],
    "pages": [
     125,
@@ -7345,7 +7299,7 @@
     "72156-15": 1
    },
    "pictures": [
-    "steps/ev3rstorm-407.png"
+    "steps/ev3rstorm-404.png"
    ]
   },
   {
@@ -7363,7 +7317,7 @@
     "6628-0": 1
    },
    "pictures": [
-    "steps/ev3rstorm-408.png"
+    "steps/ev3rstorm-405.png"
    ]
   },
   {
@@ -7381,7 +7335,7 @@
     "6628-0": 1
    },
    "pictures": [
-    "steps/ev3rstorm-409.png"
+    "steps/ev3rstorm-406.png"
    ]
   },
   {
@@ -7399,7 +7353,7 @@
     "2780-0": 1
    },
    "pictures": [
-    "steps/ev3rstorm-410.png"
+    "steps/ev3rstorm-407.png"
    ]
   },
   {
@@ -7415,7 +7369,7 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-411.png"
+    "steps/ev3rstorm-408.png"
    ]
   },
   {
@@ -7434,7 +7388,7 @@
     "43093-1": 1
    },
    "pictures": [
-    "steps/ev3rstorm-412.png"
+    "steps/ev3rstorm-409.png"
    ]
   },
   {
@@ -7450,8 +7404,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-413.png",
-    "steps/ev3rstorm-413a.png"
+    "steps/ev3rstorm-410.png",
+    "steps/ev3rstorm-410a.png"
    ]
   },
   {
@@ -7468,6 +7422,60 @@
    "parts": {
     "32523-0": 1,
     "2780-0": 2
+   },
+   "pictures": [
+    "steps/ev3rstorm-411.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit the bent beam on the pins.\nLeave its end hole free and align the bend with the end of the 3L beam.",
+    "Sett vinkelbjelken på pinnene.\nLa endehullet være ledig og plasser knekken ved enden av 3L-bjelken.",
+    "Наденьте угловую балку на штифты.\nОставьте крайнее отверстие свободным, а сгиб совместите с концом балки 3L.",
+    "Setze den Knickbalken auf die Stifte.\nLass das Endloch frei und richte den Knick am Ende des 3er-Balkens aus."
+   ],
+   "pages": [
+    127,
+    127
+   ],
+   "parts": {
+    "32348-0": 1
+   },
+   "pictures": [
+    "steps/ev3rstorm-412.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit the cross end of a blue pin in the free hole by the 3L beam.",
+    "Sett kryssenden av en blå pinne i det ledige hullet ved 3L-bjelken.",
+    "Вставьте крестовой конец синего штифта в свободное отверстие у балки 3L.",
+    "Stecke das Kreuzende eines blauen Stifts ins freie Loch neben dem 3er-Balken."
+   ],
+   "pages": [
+    127,
+    127
+   ],
+   "parts": {
+    "43093-1": 1
+   },
+   "pictures": [
+    "steps/ev3rstorm-413.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit a black pin in the second hole from the other end.",
+    "Sett en svart pinne i det andre hullet fra motsatt ende.",
+    "Вставьте чёрный штифт во второе отверстие с другого конца.",
+    "Stecke einen schwarzen Stift ins zweite Loch vom anderen Ende."
+   ],
+   "pages": [
+    127,
+    127
+   ],
+   "parts": {
+    "2780-0": 1
    },
    "pictures": [
     "steps/ev3rstorm-414.png"
@@ -7475,60 +7483,6 @@
   },
   {
    "text": [
-    "Fit the bent beam on the pins.\nLeave its end hole free and align the bend with the end of the 3L beam.",
-    "Sett vinkelbjelken på pinnene.\nLa endehullet være ledig og plasser knekken ved enden av 3L-bjelken.",
-    "Наденьте угловую балку на штифты.\nОставьте крайнее отверстие свободным, а сгиб совместите с концом балки 3L.",
-    "Setze den Knickbalken auf die Stifte.\nLass das Endloch frei und richte den Knick am Ende des 3er-Balkens aus."
-   ],
-   "pages": [
-    127,
-    127
-   ],
-   "parts": {
-    "32348-0": 1
-   },
-   "pictures": [
-    "steps/ev3rstorm-415.png"
-   ]
-  },
-  {
-   "text": [
-    "Fit the cross end of a blue pin in the free hole by the 3L beam.",
-    "Sett kryssenden av en blå pinne i det ledige hullet ved 3L-bjelken.",
-    "Вставьте крестовой конец синего штифта в свободное отверстие у балки 3L.",
-    "Stecke das Kreuzende eines blauen Stifts ins freie Loch neben dem 3er-Balken."
-   ],
-   "pages": [
-    127,
-    127
-   ],
-   "parts": {
-    "43093-1": 1
-   },
-   "pictures": [
-    "steps/ev3rstorm-416.png"
-   ]
-  },
-  {
-   "text": [
-    "Fit a black pin in the second hole from the other end.",
-    "Sett en svart pinne i det andre hullet fra motsatt ende.",
-    "Вставьте чёрный штифт во второе отверстие с другого конца.",
-    "Stecke einen schwarzen Stift ins zweite Loch vom anderen Ende."
-   ],
-   "pages": [
-    127,
-    127
-   ],
-   "parts": {
-    "2780-0": 1
-   },
-   "pictures": [
-    "steps/ev3rstorm-417.png"
-   ]
-  },
-  {
-   "text": [
     "Slide the lower claw over the pin.",
     "Skyv den nederste kloen på pinnen.",
     "Наденьте нижний коготь на штифт.",
@@ -7542,7 +7496,7 @@
     "98347-15": 1
    },
    "pictures": [
-    "steps/ev3rstorm-418.png"
+    "steps/ev3rstorm-415.png"
    ]
   },
   {
@@ -7560,7 +7514,7 @@
     "98347-15": 1
    },
    "pictures": [
-    "steps/ev3rstorm-419.png"
+    "steps/ev3rstorm-416.png"
    ]
   },
   {
@@ -7576,7 +7530,7 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-420.png"
+    "steps/ev3rstorm-417.png"
    ]
   },
   {
@@ -7595,7 +7549,7 @@
     "2780-0": 2
    },
    "pictures": [
-    "steps/ev3rstorm-421.png"
+    "steps/ev3rstorm-418.png"
    ]
   },
   {
@@ -7613,7 +7567,7 @@
     "32348-0": 1
    },
    "pictures": [
-    "steps/ev3rstorm-422.png"
+    "steps/ev3rstorm-419.png"
    ]
   },
   {
@@ -7631,7 +7585,7 @@
     "43093-1": 1
    },
    "pictures": [
-    "steps/ev3rstorm-423.png"
+    "steps/ev3rstorm-420.png"
    ]
   },
   {
@@ -7649,7 +7603,7 @@
     "2780-0": 1
    },
    "pictures": [
-    "steps/ev3rstorm-424.png"
+    "steps/ev3rstorm-421.png"
    ]
   },
   {
@@ -7667,7 +7621,7 @@
     "98347-15": 1
    },
    "pictures": [
-    "steps/ev3rstorm-425.png"
+    "steps/ev3rstorm-422.png"
    ]
   },
   {
@@ -7685,7 +7639,7 @@
     "98347-15": 1
    },
    "pictures": [
-    "steps/ev3rstorm-426.png"
+    "steps/ev3rstorm-423.png"
    ]
   },
   {
@@ -7701,15 +7655,15 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-427.png"
+    "steps/ev3rstorm-424.png"
    ]
   },
   {
    "text": [
     "Check that the beacon’s black window is clear.\nLeave the launcher pointing away from people and animals.",
-    "Sjekk at ingenting dekker det svarte vinduet på fjernkontrollen.\nLa kasteren peke bort fra mennesker og dyr.",
+    "Sjekk at ingenting dekker det svarte vinduet på IR-fyret.\nLa kasteren peke bort fra mennesker og dyr.",
     "Проверьте, что чёрное окно маяка ничем не закрыто.\nНаправьте пусковую установку в сторону от людей и животных.",
-    "Prüfe, ob das schwarze Fenster der Fernsteuerung frei ist.\nDer Werfer zeigt von Menschen und Tieren weg."
+    "Prüfe, ob das schwarze Fenster des Senders frei ist.\nDer Werfer zeigt von Menschen und Tieren weg."
    ],
    "pages": [
     129,
@@ -7717,7 +7671,7 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-428.png"
+    "steps/ev3rstorm-425.png"
    ]
   },
   {
@@ -7733,16 +7687,16 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-429.png"
+    "steps/ev3rstorm-426.png"
    ],
    "optional": 1
   },
   {
    "text": [
-    "Press the catch and lift plug A about 1 cm. Move it towards the screen.\nOther leads are hidden. Keep 1 and 3 connected.",
-    "Trykk inn låsen og løft plugg A omtrent 1 cm. Før den mot skjermen.\nAndre kabler er skjult. La 1 og 3 stå i.",
-    "Прижмите защёлку и поднимите штекер A примерно на 1 см. Отведите его к экрану.\nОстальные кабели скрыты. Оставьте 1 и 3 подключёнными.",
-    "Drücke die Rastnase und hebe Stecker A etwa 1 cm an. Ziehe ihn zur Bildschirmseite.\nAndere Kabel sind ausgeblendet. Lass 1 und 3 eingesteckt."
+    "Release the catch and pull plug B out of the EV3.\nLeave A, 1 and 3 plugged in.",
+    "Trykk inn låsen og trekk plugg B ut av EV3.\nLa A, 1 og 3 stå i.",
+    "Прижмите защёлку и выньте штекер B из блока EV3.\nКабели A, 1 и 3 не отключайте.",
+    "Drücke die Rastnase und ziehe Stecker B aus dem EV3.\nLass A, 1 und 3 eingesteckt."
    ],
    "pages": [
     129,
@@ -7750,25 +7704,7 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-430.png",
-    "steps/ev3rstorm-430b.png"
-   ],
-   "optional": 1
-  },
-  {
-   "text": [
-    "Release the catch and pull plug B out of the EV3.",
-    "Trykk inn låsen og trekk plugg B ut av EV3.",
-    "Прижмите защёлку и выньте штекер B из блока EV3.",
-    "Drücke die Rastnase und ziehe Stecker B aus dem EV3."
-   ],
-   "pages": [
-    129,
-    129
-   ],
-   "parts": {},
-   "pictures": [
-    "steps/ev3rstorm-431.png"
+    "steps/ev3rstorm-427.png"
    ],
    "optional": 1
   },
@@ -7785,7 +7721,7 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-432.png"
+    "steps/ev3rstorm-428.png"
    ],
    "optional": 1
   },
@@ -7802,16 +7738,16 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-433.png"
+    "steps/ev3rstorm-429.png"
    ],
    "optional": 1
   },
   {
    "text": [
-    "Move the loose leads to the sides.\nSupport the shoulders. Keep the EV3 on its lower pins.",
-    "Legg de løse kablene til sidene.\nStøtt skuldrene. La EV3 sitte på de nederste pinnene.",
-    "Отведите свободные кабели в стороны.\nПридерживайте плечи. Оставьте блок EV3 на нижних штифтах.",
-    "Lege die losen Kabel zur Seite.\nStütze die Schultern. Lass den EV3 auf den unteren Stiften."
+    "Move the loose cables B, C and 4 to the sides.\nSupport the shoulders. Keep the EV3 on its lower pins.",
+    "Legg de løse kablene B, C og 4 til sidene.\nStøtt skuldrene. La EV3 sitte på de nederste pinnene.",
+    "Отведите свободные кабели B, C и 4 в стороны.\nПридерживайте плечи. Оставьте блок EV3 на нижних штифтах.",
+    "Lege die losen Kabel B, C und 4 zur Seite.\nStütze die Schultern. Lass den EV3 auf den unteren Stiften."
    ],
    "pages": [
     129,
@@ -7819,24 +7755,7 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-434.png"
-   ],
-   "optional": 1
-  },
-  {
-   "text": [
-    "Pull the red clip straight back with its four pins.",
-    "Trekk det røde festet rett bakover med alle fire pinnene.",
-    "Потяните красное крепление прямо назад вместе с четырьмя штифтами.",
-    "Ziehe den roten Halter mit seinen vier Stiften gerade nach hinten."
-   ],
-   "pages": [
-    129,
-    129
-   ],
-   "parts": {},
-   "pictures": [
-    "steps/ev3rstorm-435.png"
+    "steps/ev3rstorm-430.png"
    ],
    "optional": 1
   },
@@ -7853,7 +7772,24 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-436.png"
+    "steps/ev3rstorm-431.png"
+   ],
+   "optional": 1
+  },
+  {
+   "text": [
+    "Pull the red clip straight back with its four pins.",
+    "Trekk det røde festet rett bakover med alle fire pinnene.",
+    "Потяните красное крепление прямо назад вместе с четырьмя штифтами.",
+    "Ziehe den roten Halter mit seinen vier Stiften gerade nach hinten."
+   ],
+   "pages": [
+    129,
+    129
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/ev3rstorm-432.png"
    ],
    "optional": 1
   },
@@ -7870,16 +7806,16 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-437.png"
+    "steps/ev3rstorm-433.png"
    ],
    "optional": 1
   },
   {
    "text": [
-    "Fit the rechargeable battery with the socket down.\nPress until both catches click.\nGo to step 441.",
-    "Sett batteriet inn med ladekontakten ned.\nTrykk til begge låsene klikker.\nGå til trinn 441.",
-    "Установите аккумулятор гнездом вниз.\nПрижмите до щелчка обеих защёлок.\nПерейдите к шагу 441.",
-    "Setze den Akku mit der Buchse nach unten ein.\nDrücke, bis beide Laschen einrasten.\nWeiter mit Schritt 441."
+    "Fit the rechargeable battery with the socket down.\nPress until both catches click.\nGo to step 437.",
+    "Sett batteriet inn med ladekontakten ned.\nTrykk til begge låsene klikker.\nGå til trinn 437.",
+    "Установите аккумулятор гнездом вниз.\nПрижмите до щелчка обеих защёлок.\nПерейдите к шагу 437.",
+    "Setze den Akku mit der Buchse nach unten ein.\nDrücke, bis beide Laschen einrasten.\nWeiter mit Schritt 437."
    ],
    "pages": [
     129,
@@ -7887,7 +7823,7 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-438.png"
+    "steps/ev3rstorm-434.png"
    ],
    "optional": 1
   },
@@ -7904,7 +7840,7 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-439.png"
+    "steps/ev3rstorm-435.png"
    ],
    "optional": 1
   },
@@ -7921,7 +7857,7 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-440.png"
+    "steps/ev3rstorm-436.png"
    ],
    "optional": 1
   },
@@ -7938,7 +7874,7 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-441.png"
+    "steps/ev3rstorm-437.png"
    ],
    "optional": 1
   },
@@ -7955,7 +7891,7 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-442.png"
+    "steps/ev3rstorm-438.png"
    ],
    "optional": 1
   },
@@ -7972,7 +7908,7 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-443.png"
+    "steps/ev3rstorm-439.png"
    ],
    "optional": 1
   },
@@ -7989,7 +7925,7 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-444.png"
+    "steps/ev3rstorm-440.png"
    ],
    "optional": 1
   },
@@ -8006,25 +7942,7 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3rstorm-445.png"
-   ],
-   "optional": 1
-  },
-  {
-   "text": [
-    "Bring plug A in from the screen side. Press it into port A.",
-    "Før plugg A inn fra skjermsiden. Trykk den inn i port A.",
-    "Подведите штекер A со стороны экрана. Вставьте его в порт A.",
-    "Führe Stecker A von der Bildschirmseite heran. Drücke ihn in Anschluss A."
-   ],
-   "pages": [
-    129,
-    129
-   ],
-   "parts": {},
-   "pictures": [
-    "steps/ev3rstorm-446.png",
-    "steps/ev3rstorm-446b.png"
+    "steps/ev3rstorm-441.png"
    ],
    "optional": 1
   }

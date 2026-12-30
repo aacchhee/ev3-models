@@ -1,10 +1,10 @@
 {
  "designer": "LEGO",
  "credit": [
-  "LEGO · Redrawn by Brick Studio. To reach the charging socket, move the grey connector 48989 two holes forward. Both 6L shin axles extend one hole outwards. The cables follow new routes. Parts from LDraw.org, CC BY 2.0 and 4.0.",
-  "LEGO · Tegnet på nytt av Brick Studio. Flytt den grå koblingen 48989 to hull frem for å komme til ladekontakten. Begge 6L-akslingene på leggene stikker ett hull ut. Kablene følger nye veier. Deler fra LDraw.org, CC BY 2.0 og 4.0.",
-  "LEGO · Новые рисунки Brick Studio. Для доступа к зарядному гнезду серый соединитель 48989 сдвинут на два отверстия вперёд. Обе оси 6L на голенях выступают наружу на одно деление. Провода проложены иначе. Детали LDraw.org, CC BY 2.0 и 4.0.",
-  "LEGO · Neu gezeichnet von Brick Studio. Für den Ladestecker sitzt der graue Verbinder 48989 zwei Löcher weiter vorn. Beide 6L-Achsen an den Schienbeinen ragen ein Loch nach außen. Die Kabel verlaufen anders. Teile von LDraw.org, CC BY 2.0 und 4.0."
+  "LEGO · Redrawn by Brick Studio. To clear the charging socket, the grey connector 48989 sits two holes farther forward. Both 6L shin axles extend one hole outwards. The cables follow new routes, and the EV3 goes on only once. Parts from LDraw.org, CC BY 2.0 and 4.0.",
+  "LEGO · Tegnet på nytt av Brick Studio. For å gi plass til ladepluggen sitter den grå koblingen 48989 to hull lenger frem. Begge 6L-akslingene på leggene stikker ett hull ut. Kablene følger nye veier, og EV3 festes bare én gang. Deler fra LDraw.org, CC BY 2.0 og 4.0.",
+  "LEGO · Новые рисунки Brick Studio. Для доступа к зарядному гнезду серый соединитель 48989 сдвинут на два отверстия вперёд. Обе оси 6L на голенях выступают наружу на одно деление. Кабели проложены иначе, а блок EV3 ставится только один раз. Детали LDraw.org, CC BY 2.0 и 4.0.",
+  "LEGO · Neu gezeichnet von Brick Studio. Für den Ladestecker sitzt der graue Verbinder 48989 zwei Löcher weiter vorn. Beide 6L-Achsen an den Schienbeinen ragen ein Loch nach außen. Die Kabel verlaufen anders, und der EV3 wird nur einmal aufgesetzt. Teile von LDraw.org, CC BY 2.0 und 4.0."
  ],
  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
  "extra": [
@@ -711,10 +711,10 @@
   },
   {
    "text": [
-    "Push the top axle in.\nLeave one hole outside the 2L beam to clear the charging bridge.",
-    "Skyv inn den øverste akslingen.\nLa ett hull stikke ut fra 2L-bjelken for å gi plass til ladebroen.",
-    "Вдвиньте верхнюю ось.\nОставьте одно деление за балкой 2L для перемычки у зарядного гнезда.",
-    "Schiebe die obere Achse hinein.\nLass am 2er-Balken ein Loch Platz für den Steg am Ladeanschluss."
+    "Push the top axle in.\nLeave one hole outside the 2L beam. It makes room for the grey block that comes next.",
+    "Skyv inn den øverste akslingen.\nLa ett hull stikke ut fra 2L-bjelken. Det gir plass til den grå klossen som kommer etterpå.",
+    "Вдвиньте верхнюю ось.\nОставьте одно деление за балкой 2L. Это место для серого блока, который вы поставите дальше.",
+    "Schiebe die obere Achse hinein.\nLass am 2er-Balken eine Lochbreite überstehen. Das macht Platz für den grauen Block, der gleich folgt."
    ],
    "parts": "",
    "page": 26,
@@ -1445,10 +1445,10 @@
   },
   {
    "text": [
-    "Push the top axle in.\nLeave one hole outside the 2L beam to clear the charging bridge.",
-    "Skyv inn den øverste akslingen.\nLa ett hull stikke ut fra 2L-bjelken for å gi plass til ladebroen.",
-    "Вдвиньте верхнюю ось.\nОставьте одно деление за балкой 2L для перемычки у зарядного гнезда.",
-    "Schiebe die obere Achse hinein.\nLass am 2er-Balken ein Loch Platz für den Steg am Ladeanschluss."
+    "Push the top axle in.\nLeave one hole outside the 2L beam. It makes room for the grey block by the charging socket.",
+    "Skyv inn den øverste akslingen.\nLa ett hull stikke ut fra 2L-bjelken. Det gir plass til den grå klossen ved ladekontakten.",
+    "Вдвиньте верхнюю ось.\nОставьте одно деление за балкой 2L. Это место для серого блока у зарядного гнезда.",
+    "Schiebe die obere Achse hinein.\nLass am 2er-Balken eine Lochbreite überstehen. Das macht Platz für den grauen Block am Ladeanschluss."
    ],
    "parts": "",
    "page": 48,
@@ -1517,56 +1517,6 @@
   },
   {
    "text": [
-    "Hold the cables behind the frame.\nPress the lower holes on the back of the EV3 onto the two blue pins.",
-    "Hold kablene bak rammen.\nTrykk de nederste hullene bak på EV3 på de to blå pinnene.",
-    "Отведите кабели за раму.\nНаденьте блок EV3 нижними отверстиями на задней стенке на два синих штифта.",
-    "Halte die Kabel hinter dem Rahmen.\nDrücke die unteren Löcher der EV3-Rückseite auf die zwei blauen Stifte."
-   ],
-   "parts": "",
-   "page": 51
-  },
-  {
-   "text": [
-    "Press both red pins into the EV3.",
-    "Trykk begge de røde pinnene inn i EV3.",
-    "Вдавите оба красных штифта в блок EV3.",
-    "Drücke beide roten Stifte in den EV3."
-   ],
-   "parts": "",
-   "page": 51
-  },
-  {
-   "text": [
-    "Face the screen.\nRoute the cable on your left up the back to C.\nIt comes from the robot’s right motor.",
-    "Se på skjermen.\nFør kabelen til venstre for deg opp langs baksiden til C.\nDen kommer fra robotens høyre motor.",
-    "Поверните робота экраном к себе.\nПротяните провод слева от вас по спине робота вверх к C.\nОн идёт от правого мотора робота.",
-    "Schau auf das Display.\nFühre das Kabel links von dir hinten hoch zu C.\nEs kommt vom rechten Motor des Roboters."
-   ],
-   "parts": "",
-   "page": 51
-  },
-  {
-   "text": [
-    "Route the cable on your right up the back to B.\nIt comes from the robot’s left motor.\nAt the crossing, pass B between the EV3 and cable C.",
-    "Før kabelen til høyre for deg opp langs baksiden til B.\nDen kommer fra robotens venstre motor.\nLegg B mellom EV3-klossen og kabel C der kablene krysser hverandre.",
-    "Протяните провод справа от вас по спине робота вверх к B.\nОн идёт от левого мотора робота.\nВ месте пересечения проложите провод B между блоком EV3 и проводом C.",
-    "Führe das Kabel rechts von dir hinten hoch zu B.\nEs kommt vom linken Motor des Roboters.\nFühre B an der Kreuzung zwischen dem EV3 und Kabel C hindurch."
-   ],
-   "parts": "",
-   "page": 51
-  },
-  {
-   "text": [
-    "Unplug B and C at the top.\nPull the red pins out one hole and ease the EV3 off the blue pins.",
-    "Trekk ut B og C på toppen.\nTrekk de røde pinnene ut ett hull og løsne EV3 fra de blå pinnene.",
-    "Отсоедините B и C сверху.\nВыдвиньте красные штифты на одно деление и снимите блок EV3 с синих штифтов.",
-    "Ziehe B und C oben ab.\nZiehe die roten Stifte eine Lochbreite heraus und löse den EV3 von den blauen Stiften."
-   ],
-   "parts": "",
-   "page": 55
-  },
-  {
-   "text": [
     "Plug a 25 cm cable into port 1.\nLeave its other end loose.",
     "Sett en kabel på 25 cm i port 1.\nLa den andre enden være løs.",
     "Подключите кабель 25 см к порту 1.\nОставьте другой конец свободным.",
@@ -1597,20 +1547,20 @@
   },
   {
    "text": [
-    "Run cables 1 and 3 forward.\nTuck cable 4 under the EV3 and up the back.\nPress the EV3 back onto both blue pins.",
-    "Før kabel 1 og 3 frem.\nLegg kabel 4 under EV3 og opp langs baksiden.\nTrykk EV3 på begge blå pinner igjen.",
-    "Направьте кабели 1 и 3 вперёд.\nПроведите кабель 4 под блоком EV3 и вверх сзади.\nУстановите EV3 на оба синих штифта.",
-    "Führe Kabel 1 und 3 nach vorne.\nLege Kabel 4 unter den EV3 und hinten hoch.\nDrücke den EV3 wieder auf beide blauen Stifte."
+    "Run cables 1 and 3 forward, cable 4 under the EV3 and up the back.\nHold the motor cables behind the frame.\nPress the lower holes on the back of the EV3 onto both blue pins.",
+    "Før kabel 1 og 3 frem og kabel 4 under EV3 og opp langs baksiden.\nHold motorkablene bak rammen.\nTrykk de nederste hullene på baksiden av EV3 på begge blå pinner.",
+    "Направьте кабели 1 и 3 вперёд, а кабель 4 под блоком EV3 и вверх сзади.\nДержите кабели моторов позади рамы.\nНаденьте нижние отверстия сзади на блоке EV3 на оба синих штифта.",
+    "Führe Kabel 1 und 3 nach vorne, Kabel 4 unter dem EV3 hindurch und hinten hoch.\nHalte die Motorkabel hinter dem Rahmen.\nDrücke die unteren Löcher hinten am EV3 auf beide blauen Stifte."
    ],
    "parts": "",
    "page": 57
   },
   {
    "text": [
-    "Check that all three cables are free.\nPush both red pins back in.\nAs in steps 150–151, connect the robot’s right motor to C and its left motor to B.",
-    "Sjekk at alle tre kablene ligger fritt.\nTrykk begge røde pinner inn igjen.\nKoble robotens høyre motor til C og venstre motor til B som i trinn 150–151.",
-    "Проверьте, что все три кабеля свободны.\nВдавите оба красных штифта обратно.\nКак в шагах 150–151, подключите правый мотор робота к C, а левый к B.",
-    "Prüfe, dass alle drei Kabel frei liegen.\nSchiebe beide roten Stifte wieder hinein.\nSchließe wie in Schritt 150–151 den rechten Motor des Roboters an C und den linken an B an."
+    "Check that all three cables are free.\nPush both red pins into the EV3.\nLet the two motor cables hang loose at the back.",
+    "Sjekk at alle tre kablene ligger fritt.\nTrykk begge røde pinner inn i EV3.\nLa de to motorkablene henge løst bak.",
+    "Проверьте, что все три кабеля свободны.\nВдавите оба красных штифта в блок EV3.\nПусть оба кабеля моторов свободно висят сзади.",
+    "Prüfe, dass alle drei Kabel frei liegen.\nDrücke beide roten Stifte in den EV3.\nLass die beiden Motorkabel hinten lose hängen."
    ],
    "parts": "",
    "page": 57
@@ -1714,16 +1664,6 @@
    ],
    "parts": "",
    "page": 61
-  },
-  {
-   "text": [
-    "Plug a 50 cm cable into A.\nLeave its loose end by panel 5.",
-    "Sett en kabel på 50 cm i A.\nLa den løse enden ligge ved panel 5.",
-    "Подключите кабель 50 см к порту A.\nОставьте другой конец у панели 5.",
-    "Stecke ein 50 cm langes Kabel in A.\nLass das freie Ende an Verkleidung 5."
-   ],
-   "parts": "11147-0:1",
-   "page": 62
   },
   {
    "text": [
@@ -2321,13 +2261,45 @@
   },
   {
    "text": [
-    "Slip the round holes of the four red blocks over the four black pins.\nPush the shoulder assembly down evenly.",
-    "Tre de runde hullene i de fire røde klossene over de fire svarte pinnene.\nSkyv skuldrene jevnt ned.",
-    "Совместите круглые отверстия четырёх красных блоков с четырьмя чёрными штифтами.\nРавномерно надавите на плечи сверху.",
-    "Stecke die runden Löcher der vier roten Blöcke auf die vier schwarzen Stifte.\nDrücke beide Schultern gleichmäßig nach unten."
+    "Hold the loose motor cables and cable 4 behind the robot.\nSlip the round holes of the four red blocks over the four black pins.\nPush the shoulder assembly down evenly.",
+    "Hold de løse motorkablene og kabel 4 bak roboten.\nTre de runde hullene i de fire røde klossene over de fire svarte pinnene.\nSkyv skuldrene jevnt ned.",
+    "Держите свободные кабели моторов и кабель 4 позади робота.\nСовместите круглые отверстия четырёх красных блоков с четырьмя чёрными штифтами.\nРавномерно надавите на плечи сверху.",
+    "Halte die losen Motorkabel und Kabel 4 hinter dem Roboter.\nStecke die runden Löcher der vier roten Blöcke auf die vier schwarzen Stifte.\nDrücke beide Schultern gleichmäßig nach unten."
    ],
    "parts": "",
    "page": 72
+  },
+  {
+   "text": [
+    "Face the screen.\nRoute the cable on your left up the back and over the shoulder beam to C.\nIt comes from the robot’s right motor.",
+    "Se på skjermen.\nFør kabelen til venstre for deg opp langs baksiden og over skulderbjelken til C.\nDen kommer fra robotens høyre motor.",
+    "Поверните робота экраном к себе.\nПротяните кабель слева от вас по спине робота вверх и поверх плечевой балки к C.\nОн идёт от правого мотора робота.",
+    "Schau auf das Display.\nFühre das Kabel links von dir hinten hoch und über den Schulterbalken zu C.\nEs kommt vom rechten Motor des Roboters."
+   ],
+   "parts": "",
+   "page": 51,
+   "detail": 1
+  },
+  {
+   "text": [
+    "Route the cable on your right up the back and over the beam to B.\nIt comes from the robot’s left motor.\nAt the crossing, pass B between the EV3 and cable C.",
+    "Før kabelen til høyre for deg opp langs baksiden og over bjelken til B.\nDen kommer fra robotens venstre motor.\nLegg B mellom EV3 og kabel C der kablene krysser hverandre.",
+    "Протяните кабель справа от вас по спине робота вверх и поверх балки к B.\nОн идёт от левого мотора робота.\nВ месте пересечения проложите кабель B между блоком EV3 и кабелем C.",
+    "Führe das Kabel rechts von dir hinten hoch und über den Balken zu B.\nEs kommt vom linken Motor des Roboters.\nFühre B an der Kreuzung zwischen dem EV3 und Kabel C hindurch."
+   ],
+   "parts": "",
+   "page": 51,
+   "detail": 1
+  },
+  {
+   "text": [
+    "Plug a 50 cm cable into A.\nLay it over the beam and let its loose end hang at the back.",
+    "Sett en kabel på 50 cm i A.\nLegg den over bjelken og la den løse enden henge bak.",
+    "Подключите кабель 50 см к порту A.\nПерекиньте его через балку, пусть свободный конец висит сзади.",
+    "Stecke ein 50 cm langes Kabel in A.\nLege es über den Balken und lass das freie Ende hinten hängen."
+   ],
+   "parts": "11147-0:1",
+   "page": 62
   },
   {
    "text": [
@@ -3442,10 +3414,10 @@
   },
   {
    "text": [
-    "Push a 3L axle into the hole just above the centre of the gear.\nLeave two hole widths sticking out towards you, away from the black support beam.\nThe axle is loose until step 346, so hold the far end flush with the gear from behind.",
-    "Skyv en 3L-aksling inn i hullet rett over midten av tannhjulet.\nLa to hullbredder stikke ut mot deg, bort fra den svarte støttebjelken.\nAkslingen sitter løst frem til trinn 346, så hold den bakfra i flukt med tannhjulet.",
-    "Вставьте ось 3L в отверстие прямо над центром шестерни.\nОставьте два деления со своей стороны, напротив чёрной опорной балки.\nДо шага 346 ось держится свободно, поэтому придерживайте её сзади вровень с шестернёй.",
-    "Schiebe eine 3L-Achse in das Loch direkt über der Zahnradmitte.\nLass zwei Lochbreiten zu dir hin herausragen, weg vom schwarzen Stützbalken.\nDie Achse bleibt bis Schritt 346 lose. Halte sie von hinten bündig mit dem Zahnrad."
+    "Turn the gear until a cross hole is straight above its centre.\nPush a 3L axle into this hole until its far end is flush with the gear.\nTwo hole widths stick out towards you, away from the black support beam.",
+    "Drei tannhjulet til et krysshull står rett over midten.\nSkyv en 3L-aksling inn i dette hullet til den bakre enden ligger jevnt med tannhjulet.\nTo hullbredder stikker ut mot deg, bort fra den svarte støttebjelken.",
+    "Поверните шестерню так, чтобы крестовое отверстие оказалось прямо над центром.\nВставьте в него ось 3L, чтобы дальний конец был вровень с шестернёй.\nДва деления выступают в вашу сторону, напротив чёрной опорной балки.",
+    "Drehe das Zahnrad, bis ein Kreuzloch genau über der Mitte steht.\nSchiebe eine 3er-Achse hinein, bis das hintere Ende bündig mit dem Zahnrad ist.\nZwei Lochbreiten ragen zu dir heraus, weg vom schwarzen Stützbalken."
    ],
    "parts": "4519-71:1",
    "page": 108,
@@ -4171,10 +4143,10 @@
   },
   {
    "text": [
-    "Loosen the screw under the beacon.\nFit two AAA cells as marked and fasten the lid.",
-    "Løsne skruen under IR-fyret.\nSett inn to AAA-batterier etter merkingen og fest lokket.",
-    "Ослабьте винт снизу ИК-маяка.\nУстановите две батарейки AAA по меткам и закрепите крышку.",
-    "Löse die Schraube unter dem Sender.\nSetze zwei AAA-Batterien wie markiert ein und schraube den Deckel fest."
+    "The beacon is also the remote control.\nLoosen the screw underneath and fit two AAA cells as marked.\nFasten the lid.",
+    "IR-fyret er også fjernkontrollen.\nLøsne skruen under og sett inn to AAA-batterier etter merkingen.\nFest lokket.",
+    "ИК-маяк служит и пультом.\nОслабьте винт снизу и установите две батарейки AAA по меткам.\nЗакрепите крышку.",
+    "Der Sender ist auch die Fernsteuerung.\nLöse die Schraube unten und setze zwei AAA-Batterien wie markiert ein.\nSchraube den Deckel fest."
    ],
    "parts": "72156-15:1",
    "page": 125
@@ -4383,9 +4355,9 @@
   {
    "text": [
     "Check that the beacon’s black window is clear.\nLeave the launcher pointing away from people and animals.",
-    "Sjekk at ingenting dekker det svarte vinduet på fjernkontrollen.\nLa kasteren peke bort fra mennesker og dyr.",
+    "Sjekk at ingenting dekker det svarte vinduet på IR-fyret.\nLa kasteren peke bort fra mennesker og dyr.",
     "Проверьте, что чёрное окно маяка ничем не закрыто.\nНаправьте пусковую установку в сторону от людей и животных.",
-    "Prüfe, ob das schwarze Fenster der Fernsteuerung frei ist.\nDer Werfer zeigt von Menschen und Tieren weg."
+    "Prüfe, ob das schwarze Fenster des Senders frei ist.\nDer Werfer zeigt von Menschen und Tieren weg."
    ],
    "parts": "",
    "page": 129
@@ -4402,21 +4374,10 @@
   },
   {
    "text": [
-    "Press the catch and lift plug A about 1 cm. Move it towards the screen.\nOther leads are hidden. Keep 1 and 3 connected.",
-    "Trykk inn låsen og løft plugg A omtrent 1 cm. Før den mot skjermen.\nAndre kabler er skjult. La 1 og 3 stå i.",
-    "Прижмите защёлку и поднимите штекер A примерно на 1 см. Отведите его к экрану.\nОстальные кабели скрыты. Оставьте 1 и 3 подключёнными.",
-    "Drücke die Rastnase und hebe Stecker A etwa 1 cm an. Ziehe ihn zur Bildschirmseite.\nAndere Kabel sind ausgeblendet. Lass 1 und 3 eingesteckt."
-   ],
-   "parts": "",
-   "optional": 1,
-   "detail": 1
-  },
-  {
-   "text": [
-    "Release the catch and pull plug B out of the EV3.",
-    "Trykk inn låsen og trekk plugg B ut av EV3.",
-    "Прижмите защёлку и выньте штекер B из блока EV3.",
-    "Drücke die Rastnase und ziehe Stecker B aus dem EV3."
+    "Release the catch and pull plug B out of the EV3.\nLeave A, 1 and 3 plugged in.",
+    "Trykk inn låsen og trekk plugg B ut av EV3.\nLa A, 1 og 3 stå i.",
+    "Прижмите защёлку и выньте штекер B из блока EV3.\nКабели A, 1 и 3 не отключайте.",
+    "Drücke die Rastnase und ziehe Stecker B aus dem EV3.\nLass A, 1 und 3 eingesteckt."
    ],
    "parts": "",
    "optional": 1
@@ -4443,10 +4404,10 @@
   },
   {
    "text": [
-    "Move the loose leads to the sides.\nSupport the shoulders. Keep the EV3 on its lower pins.",
-    "Legg de løse kablene til sidene.\nStøtt skuldrene. La EV3 sitte på de nederste pinnene.",
-    "Отведите свободные кабели в стороны.\nПридерживайте плечи. Оставьте блок EV3 на нижних штифтах.",
-    "Lege die losen Kabel zur Seite.\nStütze die Schultern. Lass den EV3 auf den unteren Stiften."
+    "Move the loose cables B, C and 4 to the sides.\nSupport the shoulders. Keep the EV3 on its lower pins.",
+    "Legg de løse kablene B, C og 4 til sidene.\nStøtt skuldrene. La EV3 sitte på de nederste pinnene.",
+    "Отведите свободные кабели B, C и 4 в стороны.\nПридерживайте плечи. Оставьте блок EV3 на нижних штифтах.",
+    "Lege die losen Kabel B, C und 4 zur Seite.\nStütze die Schultern. Lass den EV3 auf den unteren Stiften."
    ],
    "parts": "",
    "optional": 1
@@ -4483,10 +4444,10 @@
   },
   {
    "text": [
-    "Fit the rechargeable battery with the socket down.\nPress until both catches click.\nGo to step 441.",
-    "Sett batteriet inn med ladekontakten ned.\nTrykk til begge låsene klikker.\nGå til trinn 441.",
-    "Установите аккумулятор гнездом вниз.\nПрижмите до щелчка обеих защёлок.\nПерейдите к шагу 441.",
-    "Setze den Akku mit der Buchse nach unten ein.\nDrücke, bis beide Laschen einrasten.\nWeiter mit Schritt 441."
+    "Fit the rechargeable battery with the socket down.\nPress until both catches click.\nGo to step 437.",
+    "Sett batteriet inn med ladekontakten ned.\nTrykk til begge låsene klikker.\nGå til trinn 437.",
+    "Установите аккумулятор гнездом вниз.\nПрижмите до щелчка обеих защёлок.\nПерейдите к шагу 437.",
+    "Setze den Akku mit der Buchse nach unten ein.\nDrücke, bis beide Laschen einrasten.\nWeiter mit Schritt 437."
    ],
    "parts": "",
    "optional": 1
@@ -4560,17 +4521,6 @@
    ],
    "parts": "",
    "optional": 1
-  },
-  {
-   "text": [
-    "Bring plug A in from the screen side. Press it into port A.",
-    "Før plugg A inn fra skjermsiden. Trykk den inn i port A.",
-    "Подведите штекер A со стороны экрана. Вставьте его в порт A.",
-    "Führe Stecker A von der Bildschirmseite heran. Drücke ihn in Anschluss A."
-   ],
-   "parts": "",
-   "optional": 1,
-   "detail": 1
   }
  ]
 }

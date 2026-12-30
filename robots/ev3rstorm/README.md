@@ -461,8 +461,3 @@ Source · [LEGO](https://www.lego.com/cdn/product-assets/product.bi.additional.e
 [Step 439](guide/439.webp)
 [Step 440](guide/440.webp)
 [Step 441](guide/441.webp)
-[Step 442](guide/442.webp)
-[Step 443](guide/443.webp)
-[Step 444](guide/444.webp)
-[Step 445](guide/445.webp)
-[Step 446](guide/446.webp)

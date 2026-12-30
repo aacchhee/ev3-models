@@ -12,10 +12,10 @@ LEADS = {'25 cm': '11145-0', '35 cm': '11146-0', '50 cm': '11147-0'}
 TRAY = {'50951-256': '50951-0', '2815-256': '2815-0'}
 LICENSE = 'https://creativecommons.org/licenses/by-sa/4.0/'
 CREDIT = [
-    'LEGO · Redrawn by Brick Studio. To reach the charging socket, move the grey connector 48989 two holes forward. Both 6L shin axles extend one hole outwards. The cables follow new routes. Parts from LDraw.org, CC BY 2.0 and 4.0.',
-    'LEGO · Tegnet på nytt av Brick Studio. Flytt den grå koblingen 48989 to hull frem for å komme til ladekontakten. Begge 6L-akslingene på leggene stikker ett hull ut. Kablene følger nye veier. Deler fra LDraw.org, CC BY 2.0 og 4.0.',
-    'LEGO · Новые рисунки Brick Studio. Для доступа к зарядному гнезду серый соединитель 48989 сдвинут на два отверстия вперёд. Обе оси 6L на голенях выступают наружу на одно деление. Провода проложены иначе. Детали LDraw.org, CC BY 2.0 и 4.0.',
-    'LEGO · Neu gezeichnet von Brick Studio. Für den Ladestecker sitzt der graue Verbinder 48989 zwei Löcher weiter vorn. Beide 6L-Achsen an den Schienbeinen ragen ein Loch nach außen. Die Kabel verlaufen anders. Teile von LDraw.org, CC BY 2.0 und 4.0.',
+    'LEGO · Redrawn by Brick Studio. To clear the charging socket, the grey connector 48989 sits two holes farther forward. Both 6L shin axles extend one hole outwards. The cables follow new routes, and the EV3 goes on only once. Parts from LDraw.org, CC BY 2.0 and 4.0.',
+    'LEGO · Tegnet på nytt av Brick Studio. For å gi plass til ladepluggen sitter den grå koblingen 48989 to hull lenger frem. Begge 6L-akslingene på leggene stikker ett hull ut. Kablene følger nye veier, og EV3 festes bare én gang. Deler fra LDraw.org, CC BY 2.0 og 4.0.',
+    'LEGO · Новые рисунки Brick Studio. Для доступа к зарядному гнезду серый соединитель 48989 сдвинут на два отверстия вперёд. Обе оси 6L на голенях выступают наружу на одно деление. Кабели проложены иначе, а блок EV3 ставится только один раз. Детали LDraw.org, CC BY 2.0 и 4.0.',
+    'LEGO · Neu gezeichnet von Brick Studio. Für den Ladestecker sitzt der graue Verbinder 48989 zwei Löcher weiter vorn. Beide 6L-Achsen an den Schienbeinen ragen ein Loch nach außen. Die Kabel verlaufen anders, und der EV3 wird nur einmal aufgesetzt. Teile von LDraw.org, CC BY 2.0 und 4.0.',
 ]
 
 

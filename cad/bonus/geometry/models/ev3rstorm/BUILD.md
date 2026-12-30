@@ -2,7 +2,7 @@
 
 [Drawing index](../../../../../robots/ev3rstorm/README.md) · [Instructions and parts by step](reader.json) · [Source and credits](CREDITS.md) · [Editing the plan](../../../../../STEP-PLANS.md)
 
-Steps 1–428 build the tracks, torso, tools and beacon car. Steps 429–446 show charging and battery changes. The four text columns are English, Norwegian Bokmål, Russian and German. Green rings and crosses mark the holes to use. Small sections show insertion depths.
+Steps 1–425 build the tracks, torso, tools and beacon car. Steps 426–441 show charging and battery changes. The four text columns are English, Norwegian Bokmål, Russian and German. Green rings and crosses mark the holes to use. Small sections show insertion depths.
 
 The [LDraw file](model.ldr) gives each placement a stable ID. Use the [plan](plan.json) for assembly order, intermediate positions and leads. The rotor is shown beside the robot in the file because it comes off before the launcher goes on. The car is a separate model. Each track uses 36 sections to draw one rubber belt. The red band is a single part in the file. The drawings show it stretched between the two ball pins.
 
