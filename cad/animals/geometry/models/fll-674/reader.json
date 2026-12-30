@@ -1,466 +1,1556 @@
 {
- "kit": "45544,45560",
- "steps": [
-  {
-   "text": [
-    "You need sets 45544 and 45560 and two 25 cm cables. Put the battery into the EV3 now and lay it aside. The body is built upside down. Lay two white 15L beams side by side on the table.",
-    "Du trenger settene 45544 og 45560 og to kabler på 25 cm. Sett batteriet i EV3-klossen nå, og legg den til side. Kroppen bygges opp ned. Legg to hvite 15L-bjelker ved siden av hverandre på bordet.",
-    "Нужны наборы 45544 и 45560 и два кабеля по 25 см. Вставьте батарею в блок EV3 сейчас и отложите его. Корпус собирают вверх дном. Положите на стол рядом две белые балки 15L.",
-    "Du brauchst die Sets 45544 und 45560 und zwei Kabel mit 25 cm. Setze die Batterien oder den Akku jetzt in den EV3 ein und lege ihn zur Seite. Der Körper wird kopfüber gebaut. Lege zwei weiße 15L-Balken nebeneinander auf den Tisch."
-   ],
-   "parts": {
-    "32278-15": 2
-   },
-   "pictures": [
-    "steps/01.png"
-   ]
-  },
-  {
-   "text": [
-    "One end of the beams is the head end. Count from there and push black pins from above into holes 1, 3 and 5 of both beams.",
-    "Den ene enden av bjelkene er hodeenden. Tell derfra og skyv svarte pinner ovenfra inn i hull 1, 3 og 5 i begge bjelkene.",
-    "Один конец балок будет со стороны головы. Считайте от него и вставьте сверху чёрные штифты в отверстия 1, 3 и 5 обеих балок.",
-    "Ein Ende der Balken ist das Kopfende. Zähle von dort und stecke von oben schwarze Stifte in Loch 1, 3 und 5 beider Balken."
-   ],
-   "parts": {
-    "2780-0": 6
-   },
-   "pictures": [
-    "steps/02.png"
-   ]
-  },
-  {
-   "text": [
-    "Push black pins into holes 11 and 15 as well, counted from the head end.",
-    "Skyv svarte pinner inn i hull 11 og 15 også, talt fra hodeenden.",
-    "Вставьте чёрные штифты и в отверстия 11 и 15, считая от головы.",
-    "Stecke auch in Loch 11 und 15 schwarze Stifte, vom Kopfende gezählt."
-   ],
-   "parts": {
-    "2780-0": 4
-   },
-   "pictures": [
-    "steps/03.png"
-   ]
-  },
-  {
-   "text": [
-    "Join the two white beams with five grey 11L beams. Press each one onto a pair of pins with hole 3 from both ends. The three beams close together are at the head end.",
-    "Fest de to hvite bjelkene sammen med fem grå 11L-bjelker. Trykk hver av dem på et par pinner med hull 3 fra begge ender. De tre bjelkene som ligger tett, er ved hodeenden.",
-    "Соедините две белые балки пятью серыми балками 11L. Наденьте каждую на пару штифтов третьими отверстиями от обоих концов. Три балки рядом друг с другом находятся со стороны головы.",
-    "Verbinde die zwei weißen Balken mit fünf grauen 11L-Balken. Drücke jeden mit Loch 3 von beiden Enden auf ein Stiftpaar. Die drei Balken dicht beieinander liegen am Kopfende."
-   ],
-   "parts": {
-    "32525-71": 5
-   },
-   "pictures": [
-    "steps/04.png"
-   ]
-  },
-  {
-   "text": [
-    "Count the grey beams from the head end. Push the round end of a blue axle pin into the second hole from each end of beams 1, 3, 4 and 5. The axle ends point up.",
-    "Tell de grå bjelkene fra hodeenden. Skyv den runde enden av en blå akselpinne inn i det nest ytterste hullet i hver ende av bjelke 1, 3, 4 og 5. Akselendene peker opp.",
-    "Считайте серые балки от головы. Вставьте круглый конец синего осевого штифта во второе отверстие от каждого конца балок 1, 3, 4 и 5. Осевые концы смотрят вверх.",
-    "Zähle die grauen Balken vom Kopfende. Stecke das runde Ende eines blauen Achsstifts in das zweite Loch von jedem Ende der Balken 1, 3, 4 und 5. Die Achsenden zeigen nach oben."
-   ],
-   "parts": {
-    "43093-1": 8
-   },
-   "pictures": [
-    "steps/05.png"
-   ]
-  },
-  {
-   "text": [
-    "Push four more blue axle pins into holes 4 and 8 of grey beams 1 and 2, round end first. They stay free until the head comes.",
-    "Skyv fire blå akselpinner til inn i hull 4 og 8 i de grå bjelkene 1 og 2, med den runde enden først. De er ledige til hodet kommer.",
-    "Вставьте ещё четыре синих осевых штифта круглым концом в отверстия 4 и 8 серых балок 1 и 2. Они остаются свободными, пока не придёт черёд головы.",
-    "Stecke vier weitere blaue Achsstifte mit dem runden Ende voran in Loch 4 und 8 der grauen Balken 1 und 2. Sie bleiben frei, bis der Kopf kommt."
-   ],
-   "parts": {
-    "43093-1": 4
-   },
-   "pictures": [
-    "steps/06.png"
-   ]
-  },
-  {
-   "text": [
-    "Press the cross hole of a grey cross block onto each of the eight outer axle ends. The round hole of every block lies on the side nearest the middle of the body and points to the left and right.",
-    "Trykk krysshullet i en grå krysskloss på hver av de åtte ytre akselendene. Det runde hullet i hver kloss ligger på siden nærmest midten av kroppen og peker mot venstre og høyre.",
-    "На каждый из восьми наружных осевых концов наденьте серый крестовый блок крестовым отверстием. Круглое отверстие каждого блока находится со стороны середины корпуса и смотрит влево и вправо.",
-    "Drücke auf jedes der acht äußeren Achsenden einen grauen Kreuzblock mit dem Kreuzloch. Das runde Loch jedes Blocks liegt auf der Seite zur Körpermitte und zeigt nach links und rechts."
-   ],
-   "parts": {
-    "6536-71": 8
-   },
-   "pictures": [
-    "steps/07.png"
-   ]
-  },
-  {
-   "text": [
-    "Push pins from outside into the round holes of the blocks. The four blocks at the tail get black pins. The four at the head get long blue pins, short end first.",
-    "Skyv pinner utenfra inn i de runde hullene i klossene. De fire klossene ved halen får svarte pinner. De fire ved hodet får lange blå pinner, med den korte enden først.",
-    "Вставьте снаружи штифты в круглые отверстия блоков. В четыре блока у хвоста вставьте чёрные штифты. В четыре блока у головы вставьте длинные синие штифты коротким концом.",
-    "Stecke von außen Stifte in die runden Löcher der Blöcke. Die vier Blöcke am Schwanz bekommen schwarze Stifte. Die vier am Kopf bekommen lange blaue Stifte, das kurze Ende voran."
-   ],
-   "parts": {
-    "2780-0": 4,
-    "6558-1": 4
-   },
-   "pictures": [
-    "steps/08.png"
-   ]
-  },
-  {
-   "text": [
-    "These frames are the legs. Press the two corner holes of a short side of a grey 5 × 7 frame onto each pair of pins. All four frames stand upright.",
-    "Disse rammene er beina. Trykk de to hjørnehullene i en kortside av en grå 5 × 7-ramme på hvert par pinner. Alle fire rammene står loddrett.",
-    "Эти рамы станут ногами. На каждую пару штифтов наденьте серую раму 5 × 7 двумя угловыми отверстиями короткой стороны. Все четыре рамы стоят вертикально.",
-    "Diese Rahmen sind die Beine. Drücke auf jedes Stiftpaar die zwei Ecklöcher einer kurzen Seite eines grauen 5 × 7-Rahmens. Alle vier Rahmen stehen aufrecht."
-   ],
-   "parts": {
-    "64179-71": 4
-   },
-   "pictures": [
-    "steps/09.png"
-   ]
-  },
-  {
-   "text": [
-    "Push a 6L axle from above through the middle hole of the top bar of each frame. Push a grey bush onto its lower end inside the frame, up to the bar. The axle ends half a stud below the bush.",
-    "Skyv en 6L-aksel ovenfra gjennom det midterste hullet i den øverste stangen i hver ramme. Skyv en grå bøssing på den nedre enden inne i rammen, helt inntil stangen. Akselen slutter en halv knott under bøssingen.",
-    "Проденьте сверху ось 6L через среднее отверстие верхней перекладины каждой рамы. На её нижний конец внутри рамы наденьте серую втулку вплотную к перекладине. Ось выступает под втулкой на полмодуля.",
-    "Schiebe von oben eine 6L-Achse durch das mittlere Loch des oberen Stegs jedes Rahmens. Stecke innen im Rahmen eine graue Buchse auf ihr unteres Ende, bis an den Steg. Die Achse endet eine halbe Noppe unter der Buchse."
-   ],
-   "parts": {
-    "3706-0": 4,
-    "3713-71": 4
-   },
-   "pictures": [
-    "steps/10.png"
-   ]
-  },
-  {
-   "text": [
-    "Push two more grey bushes onto each axle from above. Press them tight against the bar and against each other.",
-    "Skyv to grå bøssinger til på hver aksel ovenfra. Trykk dem helt inntil stangen og hverandre.",
-    "Наденьте сверху на каждую ось ещё две серые втулки. Прижмите их вплотную к перекладине и друг к другу.",
-    "Schiebe von oben noch zwei graue Buchsen auf jede Achse. Drücke sie fest an den Steg und aneinander."
-   ],
-   "parts": {
-    "3713-71": 8
-   },
-   "pictures": [
-    "steps/11.png"
-   ]
-  },
-  {
-   "text": [
-    "Press a grey wheel rim without tyre onto each axle until it touches the bush. The cross hole goes on first, the side with the round middle hole faces up. These are the feet.",
-    "Trykk en grå felg uten dekk på hver aksel til den berører bøssingen. Krysshullet går på først, siden med det runde midthullet vender opp. Dette er føttene.",
-    "Наденьте на каждую ось серый обод без шины до касания с втулкой. Первым идёт крестовое отверстие, сторона с круглым средним отверстием смотрит вверх. Это ступни.",
-    "Drücke auf jede Achse eine graue Felge ohne Reifen, bis sie die Buchse berührt. Das Kreuzloch kommt zuerst auf, die Seite mit dem runden Mittelloch zeigt nach oben. Das sind die Füße."
-   ],
-   "parts": {
-    "56908-71": 4
-   },
-   "pictures": [
-    "steps/12.png"
-   ]
-  },
-  {
-   "text": [
-    "Build the head on the table. Lay a large motor down, red hub to the front, grey rib on top. Push one long blue pin through each round hole of the rib, long end first. 1L sticks out on each side.",
-    "Bygg hodet på bordet. Legg en stor motor ned med det røde navet fremover og den grå ribben opp. Skyv én lang blå pinne gjennom hvert av de to runde hullene i ribben, med den lange enden først. 1L stikker ut på hver side.",
-    "Соберите голову на столе. Положите большой мотор красной ступицей вперёд, серым ребром вверх. В оба круглых отверстия ребра проденьте по длинному синему штифту длинным концом вперёд. С каждой стороны торчит 1L.",
-    "Baue den Kopf auf dem Tisch. Lege einen großen Motor hin, die rote Nabe nach vorn und die graue Rippe nach oben. Schiebe je einen langen blauen Stift durch die zwei runden Löcher der Rippe, das lange Ende voran. Auf jeder Seite schaut 1L heraus."
-   ],
-   "parts": {
-    "95658-15": 1,
-    "6558-1": 2
-   },
-   "pictures": [
-    "steps/13.png"
-   ]
-  },
-  {
-   "text": [
-    "From each side press a grey L beam onto the two pins, with the end and corner hole of its short arm. The left long arm stands above the rear pin, the right one above the front pin. Left and right are seen from behind.",
-    "Trykk en grå L-bjelke på de to pinnene fra hver side, med endehullet og hjørnehullet i kortarmen. Den venstre langarmen står over den bakre pinnen, den høyre over den fremre. Venstre og høyre er robotens egne sider, sett bakfra.",
-    "С каждой стороны наденьте на два штифта серую угловую балку крайним и угловым отверстиями короткого плеча. Левое длинное плечо стоит над задним штифтом, правое над передним. Левая и правая стороны указаны для самого робота, если смотреть сзади.",
-    "Drücke von jeder Seite einen grauen Winkelbalken auf die zwei Stifte, mit dem Endloch und dem Eckloch des kurzen Arms. Der linke lange Arm steht über dem hinteren Stift, der rechte über dem vorderen. Links und rechts sind die eigenen Seiten des Roboters, von hinten gesehen."
-   ],
-   "parts": {
-    "32526-71": 2
-   },
-   "pictures": [
-    "steps/14.png"
-   ]
-  },
-  {
-   "text": [
-    "Turn the red hub until its round holes are at the front, at the rear, on top and at the bottom. On both sides push long blue pins into the front and the rear hole, short end first.",
-    "Drei det røde navet til de runde hullene er foran, bak, oppe og nede. Skyv lange blå pinner inn i det fremre og det bakre hullet på begge sider, med den korte enden først.",
-    "Поверните красную ступицу так, чтобы её круглые отверстия были спереди, сзади, сверху и снизу. С обеих сторон вставьте в переднее и заднее отверстия длинные синие штифты коротким концом.",
-    "Drehe die rote Nabe, bis ihre runden Löcher vorn, hinten, oben und unten liegen. Stecke auf beiden Seiten lange blaue Stifte in das vordere und das hintere Loch, das kurze Ende voran."
-   ],
-   "parts": {
-    "6558-1": 4
-   },
-   "pictures": [
-    "steps/15.png"
-   ]
-  },
-  {
-   "text": [
-    "Now the left cheek. Hold two grey cross blocks against the inside of a grey 9L beam. Push long blue pins, long end first, through their round holes into holes 1 and 3, from the rear. The cross holes point up, behind the pins.",
-    "Så kommer det venstre kinnet, også på bordet. Hold to grå kryssklosser mot innsiden av en grå 9L-bjelke. Skyv lange blå pinner, med den lange enden først, gjennom de runde hullene inn i hull 1 og 3 i bjelken, talt bakfra. Krysshullene peker opp, bak pinnene.",
-    "Теперь левая щека, тоже на столе. Приложите два серых крестовых блока к внутренней стороне серой балки 9L. Проденьте длинные синие штифты длинным концом через их круглые отверстия в отверстия 1 и 3 балки, считая сзади. Крестовые отверстия смотрят вверх, позади штифтов.",
-    "Jetzt kommt die linke Wange, auch auf dem Tisch. Halte zwei graue Kreuzblöcke an die Innenseite eines grauen 9L-Balkens. Stecke lange blaue Stifte, das lange Ende voran, durch ihre runden Löcher in Loch 1 und 3 des Balkens, von hinten gezählt. Die Kreuzlöcher zeigen nach oben, hinter den Stiften."
-   ],
-   "parts": {
-    "40490-71": 1,
-    "6536-71": 2,
-    "6558-1": 2
-   },
-   "pictures": [
-    "steps/16.png"
-   ]
-  },
-  {
-   "text": [
-    "Build the right cheek in the same way, as a mirror image.",
-    "Bygg det høyre kinnet på samme måte, som et speilbilde.",
-    "Так же соберите правую щеку, зеркально.",
-    "Baue die rechte Wange genauso, als Spiegelbild."
-   ],
-   "parts": {
-    "40490-71": 1,
-    "6536-71": 2,
-    "6558-1": 2
-   },
-   "pictures": [
-    "steps/17.png"
-   ]
-  },
-  {
-   "text": [
-    "Now the eyes. Hold the ultrasonic sensor with the eyes to the front. Push a 7L axle through its cross hole and one through the round hole in front of it, equally far out on both sides.",
-    "Så kommer øynene. Hold ultralydsensoren med øynene fremover. Skyv en 7L-aksel gjennom krysshullet og en gjennom det runde hullet foran, like langt ut på begge sider.",
-    "Теперь глаза. Держите ультразвуковой датчик глазами вперёд. Проденьте одну ось 7L через крестовое отверстие, другую через круглое перед ним, чтобы с обеих сторон торчало поровну.",
-    "Jetzt kommen die Augen. Halte den Ultraschallsensor mit den Augen nach vorn. Schiebe eine 7L-Achse durch das Kreuzloch und eine durch das runde Loch davor, auf beiden Seiten gleich weit."
-   ],
-   "parts": {
-    "95652-15": 1,
-    "44294-71": 2
-   },
-   "pictures": [
-    "steps/18.png"
-   ]
-  },
-  {
-   "text": [
-    "Push two grey bushes onto each of the four axle ends, up to the sensor. 1L of each axle still sticks out.",
-    "Skyv to grå bøssinger på hver av de fire akselendene, helt inn til sensoren. 1L av hver aksel stikker fortsatt ut.",
-    "На каждый из четырёх концов осей наденьте по две серые втулки вплотную к датчику. От каждой оси ещё торчит 1L.",
-    "Stecke auf jedes der vier Achsenden zwei graue Buchsen, bis an den Sensor. Von jeder Achse schaut noch 1L heraus."
-   ],
-   "parts": {
-    "3713-71": 8
-   },
-   "pictures": [
-    "steps/19.png"
-   ]
-  },
-  {
-   "text": [
-    "Press the left cheek onto the head. The short end of its rear pin goes into the top hole of the left L beam. The front pin stays free.",
-    "Trykk det venstre kinnet på hodet. Den korte enden av den bakre pinnen går inn i det øverste hullet i den venstre L-bjelken. Den fremre pinnen er ledig.",
-    "Наденьте левую щеку на голову. Короткий конец её заднего штифта входит в верхнее отверстие левой угловой балки. Передний штифт остаётся свободным.",
-    "Drücke die linke Wange an den Kopf. Das kurze Ende ihres hinteren Stifts kommt in das oberste Loch des linken Winkelbalkens. Der vordere Stift bleibt frei."
-   ],
-   "parts": {},
-   "pictures": [
-    "steps/20.png"
-   ]
-  },
-  {
-   "text": [
-    "Push the two axles of the eyes from the right into holes 7 and 8 of the left 9L beam, counted from the rear. The eyes look to the front.",
-    "Skyv de to akslene med øynene fra høyre inn i hull 7 og 8 i den venstre 9L-bjelken, talt bakfra. Øynene ser fremover.",
-    "Вставьте обе оси с глазами справа в отверстия 7 и 8 левой балки 9L, считая сзади. Глаза смотрят вперёд.",
-    "Schiebe die zwei Achsen der Augen von rechts in Loch 7 und 8 des linken 9L-Balkens, von hinten gezählt. Die Augen schauen nach vorn."
-   ],
-   "parts": {},
-   "pictures": [
-    "steps/21.png"
-   ]
-  },
-  {
-   "text": [
-    "Press the right cheek on. The two axles go into holes 7 and 8. The short end of its front pin goes into the top hole of the right L beam. The rear pin stays free.",
-    "Trykk på det høyre kinnet. De to akslene går i hull 7 og 8. Den korte enden av den fremre pinnen går inn i det øverste hullet i den høyre L-bjelken. Den bakre pinnen er ledig.",
-    "Наденьте правую щеку. Обе оси входят в отверстия 7 и 8. Короткий конец её переднего штифта входит в верхнее отверстие правой угловой балки. Задний штифт остаётся свободным.",
-    "Drücke die rechte Wange an. Die zwei Achsen kommen in Loch 7 und 8. Das kurze Ende ihres vorderen Stifts kommt in das oberste Loch des rechten Winkelbalkens. Der hintere Stift bleibt frei."
-   ],
-   "parts": {},
-   "pictures": [
-    "steps/22.png"
-   ]
-  },
-  {
-   "text": [
-    "The body still lies upside down. Turn the head upside down too, and bring it in from the front, between the front feet and just above the four free axle ends. Then press all four blocks down onto the axle ends together.",
-    "Kroppen ligger fortsatt opp ned. Snu hodet opp ned også, og før det inn forfra, mellom de fremre føttene og like over de fire ledige akselendene. Trykk så alle fire klossene ned på akselendene samtidig.",
-    "Корпус всё ещё лежит вверх дном. Переверните и голову, подведите её спереди между передними ступнями чуть выше четырёх свободных осевых концов. Затем наденьте все четыре блока сразу на осевые концы.",
-    "Der Körper liegt noch auf dem Kopf. Drehe auch den Kopf um und führe ihn von vorn zwischen die vorderen Füße, knapp über die vier freien Achsenden. Drücke dann alle vier Blöcke zusammen auf die Achsenden."
-   ],
-   "parts": {},
-   "pictures": [
-    "steps/23.png"
-   ]
-  },
-  {
-   "text": [
-    "Build the trunk tip. Push long blue pins, long end first, into both ends of an upright grey 3L beam. From each side press on a grey L beam with holes 1 and 3 of its long arm. The short arms below point back.",
-    "Bygg tuppen av snabelen på bordet. Skyv lange blå pinner, med den lange enden først, inn i begge endehullene i en loddrett grå 3L-bjelke. Trykk en grå L-bjelke på fra hver side, med hull 1 og 3 i langarmen. Kortarmene er nederst og peker bakover.",
-    "Соберите кончик хобота на столе. Вставьте длинные синие штифты длинным концом вперёд в оба крайних отверстия серой балки 3L, стоящей вертикально. С каждой стороны наденьте серую угловую балку отверстиями 1 и 3 длинного плеча. Короткие плечи внизу и смотрят назад.",
-    "Baue die Spitze des Rüssels auf dem Tisch. Stecke lange blaue Stifte mit dem langen Ende voran in beide Endlöcher eines aufrechten grauen 3L-Balkens. Drücke von jeder Seite einen grauen Winkelbalken auf, mit Loch 1 und 3 des langen Arms. Die kurzen Arme sind unten und zeigen nach hinten."
-   ],
-   "parts": {
-    "32523-71": 1,
-    "6558-1": 2,
-    "32526-71": 2
-   },
-   "pictures": [
-    "steps/24.png"
-   ]
-  },
-  {
-   "text": [
-    "Push black pins from outside into the corner hole and the end hole of both short arms. Press a grey 11L beam onto the two left pins with holes 1 and 3, counted from the front.",
-    "Skyv svarte pinner utenfra inn i hjørnehullet og endehullet i begge kortarmene. Trykk en grå 11L-bjelke på de to venstre pinnene med hull 1 og 3, talt forfra.",
-    "Снаружи вставьте чёрные штифты в угловое и крайнее отверстия обоих коротких плеч. На два левых штифта наденьте серую балку 11L отверстиями 1 и 3, считая спереди.",
-    "Stecke von außen schwarze Stifte in das Eckloch und das Endloch beider kurzen Arme. Drücke auf die zwei linken Stifte einen grauen 11L-Balken mit Loch 1 und 3, von vorn gezählt."
-   ],
-   "parts": {
-    "2780-0": 4,
-    "32525-71": 1
-   },
-   "pictures": [
-    "steps/25.png"
-   ]
-  },
-  {
-   "text": [
-    "Turn the robot the right way up. Hold the trunk in front of the red hub. Press its 11L beam from the left onto the two blue pins of the hub, with holes 9 and 11.",
-    "Snu roboten riktig vei. Hold snabelen foran det røde navet. Trykk 11L-bjelken fra venstre på de to blå pinnene i navet, med hull 9 og 11.",
-    "Поставьте робота правильно. Держите хобот перед красной ступицей. Наденьте слева его балку 11L на два синих штифта ступицы отверстиями 9 и 11.",
-    "Stelle den Roboter richtig herum hin. Halte den Rüssel vor die rote Nabe. Drücke seinen 11L-Balken von links auf die zwei blauen Stifte der Nabe, mit Loch 9 und 11."
-   ],
-   "parts": {},
-   "pictures": [
-    "steps/26.png"
-   ]
-  },
-  {
-   "text": [
-    "Press the second grey 11L beam on from the right. Holes 1 and 3 go onto the black pins of the trunk, holes 9 and 11 onto the blue pins of the hub.",
-    "Trykk på den andre grå 11L-bjelken fra høyre. Hull 1 og 3 går på de svarte pinnene i snabelen, hull 9 og 11 på de blå pinnene i navet.",
-    "Наденьте справа вторую серую балку 11L. Отверстия 1 и 3 идут на чёрные штифты хобота, отверстия 9 и 11 на синие штифты ступицы.",
-    "Drücke den zweiten grauen 11L-Balken von rechts auf. Loch 1 und 3 kommen auf die schwarzen Stifte des Rüssels, Loch 9 und 11 auf die blauen Stifte der Nabe."
-   ],
-   "parts": {
-    "32525-71": 1
-   },
-   "pictures": [
-    "steps/27.png"
-   ]
-  },
-  {
-   "text": [
-    "Add the two tusks. On each side press a white L beam onto the blue pins, with holes 1 and 3 of its long arm. Hole 1, the free end, sits on the rear pin. The short arm is in front and points up.",
-    "Sett på de to støttennene. Trykk en hvit L-bjelke på de blå pinnene på hver side, med hull 1 og 3 i langarmen. Hull 1 er den frie enden og sitter på den bakre pinnen. Kortarmen er foran og peker opp.",
-    "Добавьте два бивня. С каждой стороны наденьте на синие штифты белую угловую балку отверстиями 1 и 3 длинного плеча. Отверстие 1 на свободном конце, оно идёт на задний штифт. Короткое плечо впереди и смотрит вверх.",
-    "Setze die zwei Stoßzähne an. Drücke auf jeder Seite einen weißen Winkelbalken auf die blauen Stifte, mit Loch 1 und 3 des langen Arms. Loch 1 ist das freie Ende und sitzt auf dem hinteren Stift. Der kurze Arm ist vorn und zeigt nach oben."
-   ],
-   "parts": {
-    "32526-15": 2
-   },
-   "pictures": [
-    "steps/28.png"
-   ]
-  },
-  {
-   "text": [
-    "Now the ears. Press a grey 5 × 11 frame upright onto the two long blue pins of each front leg. Use the lowest holes on both long sides that go straight through.",
-    "Så kommer ørene. Trykk en grå 5 × 11-ramme loddrett på de to lange blå pinnene på hvert forbein. Bruk de nederste gjennomgående hullene på begge langsidene.",
-    "Теперь уши. Наденьте серую раму 5 × 11 вертикально на два длинных синих штифта каждой передней ноги. Используйте самые нижние сквозные отверстия на обеих длинных сторонах.",
-    "Jetzt kommen die Ohren. Drücke auf jedes Vorderbein einen grauen 5 × 11-Rahmen aufrecht auf die zwei langen blauen Stifte. Nimm die untersten Löcher auf beiden langen Seiten, die gerade hindurchgehen."
-   ],
-   "parts": {
-    "64178-71": 2
-   },
-   "pictures": [
-    "steps/29.png"
-   ]
-  },
-  {
-   "text": [
-    "Plug a 25 cm cable into the motor from behind. Lead it back under the last grey beam and up behind the tail. Plug the other 25 cm cable into the sensor. It stays above the grey beams.",
-    "Sett en kabel på 25 cm i motoren bakfra. Før den bakover under den siste grå bjelken og opp bak halen. Sett den andre kabelen på 25 cm i sensoren. Den ligger over de grå bjelkene.",
-    "Вставьте кабель 25 см в мотор сзади. Проведите его назад под последней серой балкой и вверх за хвостом. Второй кабель 25 см вставьте в датчик. Он лежит над серыми балками.",
-    "Stecke ein 25-cm-Kabel von hinten in den Motor. Führe es unter dem letzten grauen Balken nach hinten und hinter dem Schwanz nach oben. Stecke das andere 25-cm-Kabel in den Sensor. Es bleibt über den grauen Balken."
-   ],
-   "parts": {},
-   "pictures": [
-    "steps/30.png",
-    "steps/30-2.png"
-   ]
-  },
-  {
-   "text": [
-    "Push four black pins from above into the second hole from each end of the white beams.",
-    "Skyv fire svarte pinner ovenfra inn i det nest ytterste hullet i hver ende av de hvite bjelkene.",
-    "Вставьте сверху четыре чёрных штифта во вторые отверстия от концов белых балок.",
-    "Stecke von oben vier schwarze Stifte in das zweite Loch von jedem Ende der weißen Balken."
-   ],
-   "parts": {
-    "2780-0": 4
-   },
-   "pictures": [
-    "steps/31.png"
-   ]
-  },
-  {
-   "text": [
-    "Press the EV3 from above onto the four black pins, with ports 1–4 at the head end. The cable of the sensor comes out in front, the cable of the motor behind.",
-    "Trykk EV3-klossen ovenfra på de fire svarte pinnene, med portene 1–4 ved hodeenden. Kabelen til sensoren kommer ut foran, kabelen til motoren bak.",
-    "Наденьте сверху блок EV3 на четыре чёрных штифта портами 1–4 к голове. Кабель датчика выходит спереди, кабель мотора сзади.",
-    "Drücke den EV3 von oben auf die vier schwarzen Stifte, die Anschlüsse 1–4 am Kopfende. Das Kabel des Sensors kommt vorn heraus, das Kabel des Motors hinten."
-   ],
-   "parts": {
-    "95646-15": 1
-   },
-   "pictures": [
-    "steps/32.png"
-   ]
-  },
-  {
-   "text": [
-    "Plug the sensor into port 4 and the motor into port B. Set the trunk level by hand before you start a program. The motor may turn it at most 20° up or down from there.",
-    "Sett sensoren i port 4 og motoren i port B. Sett snabelen vannrett for hånd før du starter et program. Motoren kan dreie den høyst 20° opp eller ned derfra.",
-    "Подключите датчик к порту 4, а мотор к порту B. Перед запуском программы поставьте хобот рукой горизонтально. От этого положения мотор может поворачивать его не больше чем на 20° вверх или вниз.",
-    "Stecke den Sensor in Anschluss 4 und den Motor in Anschluss B. Stelle den Rüssel vor dem Programmstart von Hand waagerecht. Von dort darf der Motor ihn höchstens 20° nach oben oder unten drehen."
-   ],
-   "parts": {},
-   "pictures": [
-    "steps/33.png",
-    "steps/33-2.png"
-   ]
-  }
- ]
+  "kit": "45544",
+  "steps": [
+    {
+      "parts": {
+        "95658-15": 1
+      },
+      "text": [
+        "Lay the large trunk motor flat with the red hub at the front and the rib on top.\nLook from behind for left and right.",
+        "Legg den store snabelmotoren flatt med det røde navet foran og ribben opp.\nSe bakfra for å finne venstre og høyre.",
+        "Положите большой мотор хобота красной ступицей вперёд и ребром вверх.\nЛево и право определяйте сзади.",
+        "Lege den großen Rüsselmotor flach hin, mit der roten Nabe vorn und dem Steg oben.\nLinks und rechts gelten von hinten gesehen."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/1.webp"
+      ]
+    },
+    {
+      "parts": {
+        "6558-1": 2
+      },
+      "text": [
+        "From the right, push two long pins through the round rib holes, long ends first. Leave 1L on each side.",
+        "Skyv to lange pinner fra høyre gjennom de runde hullene i ribben, langenden først. La 1L stå igjen på hver side.",
+        "Справа вставьте длинные штифты длинным концом в круглые отверстия ребра. Оставьте по 1L с обеих сторон.",
+        "Schiebe zwei lange Stifte von rechts mit dem langen Ende durch die runden Steglöcher. Lass beidseits 1L frei."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/2.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32526-71": 2
+      },
+      "text": [
+        "From each side push the short arm of a grey L onto both pins, end and corner first.\nThe left upright rises over the rear pin, the right over the front pin.",
+        "Fra hver side trykker du kortarmen på en grå L inn på begge pinnene, med enden og hjørnet.\nTil venstre står langarmen over bakre pinne, til høyre over fremre pinne.",
+        "С двух сторон наденьте серые уголки концом и углом короткой стороны на оба штифта.\nЛевая стойка над задним штифтом, правая над передним.",
+        "Drücke von jeder Seite Ende und Ecke des kurzen grauen L-Arms auf beide Stifte.\nDer linke lange Arm steht über dem hinteren Stift, der rechte über dem vorderen."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/3.webp"
+      ]
+    },
+    {
+      "parts": {
+        "6558-1": 4
+      },
+      "text": [
+        "Turn the red hub until its round holes are at the front, at the rear, on top and at the bottom. On both sides push long blue pins into the front and the rear hole, short end first.",
+        "Drei det røde navet til de runde hullene er foran, bak, oppe og nede. Skyv lange blå pinner inn i det fremre og det bakre hullet på begge sider, med den korte enden først.",
+        "Поверните красную ступицу так, чтобы её круглые отверстия были спереди, сзади, сверху и снизу. С обеих сторон вставьте в переднее и заднее отверстия длинные синие штифты коротким концом.",
+        "Drehe die rote Nabe, bis ihre runden Löcher vorn, hinten, oben und unten liegen. Stecke auf beiden Seiten lange blaue Stifte in das vordere und das hintere Loch, das kurze Ende voran."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/4.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32525-71": 1
+      },
+      "text": [
+        "Lay a grey 11L beam on the table with its inside face up.\nThe left cheek needs the rear pin in step 8.",
+        "Legg en grå 11L-bjelke på bordet med innsiden opp.\nVenstre kinn bruker den bakerste pinnen i trinn 8.",
+        "Положите серую балку 11L внутренней стороной вверх.\nДля левой щеки на шаге 8 нужен задний штифт.",
+        "Lege einen grauen 11L-Balken mit der Innenseite nach oben hin.\nDie linke Wange braucht in Schritt 8 den hinteren Stift."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/5.webp"
+      ]
+    },
+    {
+      "parts": {
+        "6536-71": 2
+      },
+      "text": [
+        "Count from the rear. Hold two grey blocks with their round holes over holes 2 and 4.\nKeep each cross hole just behind its round hole until the next step.",
+        "Tell bakfra. Hold to grå klosser med de runde hullene over hull 2 og 4.\nHold hvert krysshull like bak det runde hullet til neste trinn.",
+        "Считайте сзади. Совместите круглые отверстия серых блоков с отверстиями 2 и 4.\nДо следующего шага держите каждое крестовое отверстие сразу за круглым.",
+        "Zähle von hinten. Halte die beiden grauen Blöcke mit den runden Löchern über Loch 2 und 4.\nHalte jedes Kreuzloch bis zum nächsten Schritt direkt hinter seinem runden Loch."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/6.webp"
+      ]
+    },
+    {
+      "parts": {
+        "6558-1": 2
+      },
+      "text": [
+        "From inside, push the long ends through the blocks and the beam. Keep the blocks in line until step 26.",
+        "Skyv langendene innenfra gjennom klossene og bjelken. Hold klossene på linje til trinn 26.",
+        "Изнутри вставьте длинные концы через блоки в балку. До шага 26 держите блоки ровно.",
+        "Drücke die langen Enden von innen durch die Blöcke in den Balken. Halte die Blöcke bis Schritt 26 in einer Linie."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/7.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "From the left, fit the rear pin into the top hole of the left L. The front pin stays free.\nRest the left side on the table. Support the cheek level with card until step 17.",
+        "Sett den bakre pinnen fra venstre i øverste hull i venstre L. Den fremste pinnen er fri.\nLegg venstre side på bordet. Støtt kinnet vannrett med papp til trinn 17.",
+        "Слева вставьте задний штифт в верхнее отверстие левого уголка. Передний штифт свободен.\nПоложите на левый бок. Подоприте щёку картоном до шага 17.",
+        "Stecke den hinteren Stift von links ins oberste Loch des linken L. Der vordere bleibt frei.\nLege die linke Seite auf den Tisch. Stütze die Wange bis Schritt 17 waagerecht mit Pappe ab."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/8.webp"
+      ]
+    },
+    {
+      "parts": {
+        "95652-15": 1
+      },
+      "text": [
+        "Set the motor aside and face the ultrasonic eyes forward.",
+        "Legg motoren til side og vend ultralydøynene fremover.",
+        "Отложите мотор и направьте глаза ультразвукового датчика вперёд.",
+        "Lege den Motor beiseite und richte die Ultraschallaugen nach vorn."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/9.webp"
+      ]
+    },
+    {
+      "parts": {
+        "44294-71": 2
+      },
+      "text": [
+        "From the left, centre a 7L axle in the cross hole and one in the round hole just ahead. Leave 3L each side.",
+        "Skyv en 7L-aksel fra venstre inn i krysshullet og en i det runde hullet like foran. La 3L stå på hver side.",
+        "Слева вставьте оси 7L в крестовое и соседнее круглое отверстие перед ним. Оставьте по 3L с обеих сторон.",
+        "Schiebe von links je eine 7L-Achse ins Kreuzloch und ins runde Loch davor. Lass beidseits 3L frei."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/10.webp"
+      ]
+    },
+    {
+      "parts": {
+        "3713-71": 4
+      },
+      "text": [
+        "Hold both axles centred. Slide one grey bush from each end up to the sensor.",
+        "Hold begge akslene sentrert. Skyv en grå bøssing fra hver ende inntil sensoren.",
+        "Удерживайте оси по центру. С каждого конца наденьте серую втулку до датчика.",
+        "Halte beide Achsen mittig. Schiebe von jedem Ende eine graue Buchse bis zum Sensor."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/11.webp"
+      ]
+    },
+    {
+      "parts": {
+        "3713-71": 4
+      },
+      "text": [
+        "Add a second bush against each first bush. Leave 1L at each end.",
+        "Sett en ny bøssing inntil hver av de første. La 1L stå igjen i hver ende.",
+        "Добавьте вплотную ещё по втулке. Оставьте по 1L на концах.",
+        "Schiebe eine zweite Buchse an jede erste. Lass an jedem Ende 1L frei."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/12.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "From the right, seat both axles in the two front holes of the left cheek.\nKeep the left side down. Support the eyes until step 17.",
+        "Før begge akslene fra høyre inn i de to fremste hullene i venstre kinn.\nLa venstre side ligge ned. Støtt øynene til trinn 17.",
+        "Справа вставьте оси в два передних отверстия левой щеки.\nОставьте левый бок внизу. Подоприте глаза до шага 17.",
+        "Setze beide Achsen von rechts in die zwei vordersten Löcher der linken Wange.\nLass die linke Seite unten. Stütze die Augen bis Schritt 17 ab."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/13.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32525-71": 1
+      },
+      "text": [
+        "Lay a grey 11L beam on the table with its inside face up.\nThe right cheek needs the front pin in step 17.",
+        "Legg en grå 11L-bjelke på bordet med innsiden opp.\nHøyre kinn bruker den fremste pinnen i trinn 17.",
+        "Положите серую балку 11L внутренней стороной вверх.\nДля правой щеки на шаге 17 нужен передний штифт.",
+        "Lege einen grauen 11L-Balken mit der Innenseite nach oben hin.\nDie rechte Wange braucht in Schritt 17 den vorderen Stift."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/14.webp"
+      ]
+    },
+    {
+      "parts": {
+        "6536-71": 2
+      },
+      "text": [
+        "Count from the rear. Hold two grey blocks with their round holes over holes 2 and 4.\nKeep each cross hole just behind its round hole until the next step.",
+        "Tell bakfra. Hold to grå klosser med de runde hullene over hull 2 og 4.\nHold hvert krysshull like bak det runde hullet til neste trinn.",
+        "Считайте сзади. Совместите круглые отверстия серых блоков с отверстиями 2 и 4.\nДо следующего шага держите каждое крестовое отверстие сразу за круглым.",
+        "Zähle von hinten. Halte die beiden grauen Blöcke mit den runden Löchern über Loch 2 und 4.\nHalte jedes Kreuzloch bis zum nächsten Schritt direkt hinter seinem runden Loch."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/15.webp"
+      ]
+    },
+    {
+      "parts": {
+        "6558-1": 2
+      },
+      "text": [
+        "From inside, push the long ends through the blocks and the beam. Keep the blocks in line until step 26.",
+        "Skyv langendene innenfra gjennom klossene og bjelken. Hold klossene på linje til trinn 26.",
+        "Изнутри вставьте длинные концы через блоки в балку. До шага 26 держите блоки ровно.",
+        "Drücke die langen Enden von innen durch die Blöcke in den Balken. Halte die Blöcke bis Schritt 26 in einer Linie."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/16.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "From the right, guide both front holes onto the axles and the front pin into the right L.\nThe rear pin stays free. Remove the card and turn the head upright.",
+        "Før de to fremste hullene fra høyre inn på akslene og den fremre pinnen inn i høyre L.\nDen bakre pinnen er fri. Ta bort pappen og snu hodet riktig vei.",
+        "Справа наденьте два передних отверстия на оси и вставьте передний штифт в правый уголок.\nЗадний штифт свободен. Уберите картон и поставьте голову прямо.",
+        "Setze von rechts die beiden vordersten Löcher auf die Achsen und den vorderen Stift ins rechte L.\nDer hintere Stift bleibt frei. Entferne die Pappe und stelle den Kopf aufrecht."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/17.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32278-15": 2
+      },
+      "text": [
+        "Lay two white 15L beams parallel, six holes apart centre to centre. Build the back upside down.",
+        "Legg to hvite 15L-bjelker parallelt med seks hullavstander mellom midtene. Bygg ryggen opp ned.",
+        "Положите параллельно две белые балки 15L с расстоянием в шесть шагов между центрами. Собирайте спину вверх дном.",
+        "Lege zwei weiße 15L-Balken parallel mit sechs Lochabständen zwischen den Mitten. Baue den Rücken kopfüber."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/18.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 4
+      },
+      "text": [
+        "Count from the head. From above put black pins in holes 1 and 3 of both beams.",
+        "Tell fra hodet. Sett svarte pinner ovenfra i hull 1 og 3 i begge bjelkene.",
+        "Считайте от головы. Сверху вставьте чёрные штифты в отверстия 1 и 3 обеих балок.",
+        "Zähle vom Kopf. Stecke schwarze Stifte von oben in Loch 1 und 3 beider Balken."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/19.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 6
+      },
+      "text": [
+        "From above add pins in holes 5, 11 and 15 from the head on both beams.",
+        "Sett pinner ovenfra i hull 5, 11 og 15 fra hodet på begge bjelkene.",
+        "Сверху добавьте штифты в отверстия 5, 11 и 15 обеих балок от головы.",
+        "Stecke von oben Stifte in Loch 5, 11 und 15 beider Balken vom Kopf aus."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/20.webp"
+      ]
+    },
+    {
+      "parts": {
+        "40490-71": 3
+      },
+      "text": [
+        "From above join the front three pairs with grey 9L beams. Use the second hole from each end.",
+        "Sett grå 9L-bjelker ovenfra på de tre fremste parene. Bruk andre hull fra hver ende.",
+        "Сверху соедините три передние пары серыми балками 9L. Используйте вторые отверстия с концов.",
+        "Verbinde die vorderen drei Paare von oben mit grauen 9L-Balken. Nimm das zweite Loch von jedem Ende."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/21.webp"
+      ]
+    },
+    {
+      "parts": {
+        "41239-71": 2
+      },
+      "text": [
+        "From above fit two 13L beams on the rear pairs. Use the fourth hole from each end.",
+        "Sett to 13L-bjelker ovenfra på de bakre parene. Bruk fjerde hull fra hver ende.",
+        "Сверху наденьте две балки 13L на задние пары. Используйте четвёртые отверстия с концов.",
+        "Setze zwei 13L-Balken von oben auf die hinteren Paare. Nimm das vierte Loch von jedem Ende."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/22.webp"
+      ]
+    },
+    {
+      "parts": {
+        "43093-1": 4
+      },
+      "text": [
+        "In both ends of the first and third 9L bars from the head, insert blue axle pins from above, round end first.",
+        "Sett blå akselpinner ovenfra i begge ender av første og tredje 9L-bjelke fra hodet, rund ende først.",
+        "В крайние отверстия первой и третьей балок 9L от головы вставьте сверху синие полуоси круглым концом.",
+        "Stecke von oben blaue Achsstifte mit dem runden Ende in beide Endlöcher des ersten und dritten 9L-Balkens vom Kopf."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/23.webp"
+      ]
+    },
+    {
+      "parts": {
+        "43093-1": 4
+      },
+      "text": [
+        "From above push axle pins round end first into the third hole from both ends of each 13L bar.",
+        "Sett akselpinner ovenfra med den runde enden først i tredje hull fra hver ende i begge 13L-bjelkene.",
+        "Сверху вставьте полуоси круглым концом в третьи отверстия с концов обеих балок 13L.",
+        "Stecke von oben Achsstifte mit dem runden Ende ins dritte Loch von jedem Ende beider 13L-Balken."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/24.webp"
+      ]
+    },
+    {
+      "parts": {
+        "43093-1": 4
+      },
+      "text": [
+        "In the two front 9L bars use the third hole from each end. Push axle pins in from above, round end first.",
+        "Bruk tredje hull fra hver ende i de to fremste 9L-bjelkene. Trykk akselpinnene inn ovenfra, rund ende først.",
+        "На двух передних балках 9L найдите третьи отверстия с концов. Вставьте сверху полуоси круглым концом.",
+        "Nimm das dritte Loch von beiden Enden der zwei vorderen 9L-Balken. Drücke von oben Achsstifte mit dem runden Ende hinein."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/25.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "Turn the back over with the three short bars towards the eyes. Align the four inner axle ends with the four grey blocks.\nHold the cheeks together and press straight down.",
+        "Snu ryggen med de tre korte bjelkene mot øynene. Rett de fire indre akselendene mot de fire grå klossene.\nHold kinnene sammen og trykk rett ned.",
+        "Переверните спину короткими балками к глазам. Совместите четыре внутренних конца осей с четырьмя серыми блоками.\nСожмите щёки и нажмите прямо вниз.",
+        "Drehe den Rücken um, die drei kurzen Balken zu den Augen. Richte die vier inneren Achsenden auf die vier grauen Blöcke aus.\nHalte die Wangen zusammen und drücke senkrecht nach unten."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/26.webp"
+      ]
+    },
+    {
+      "parts": {
+        "95658-15": 1
+      },
+      "text": [
+        "Set the head aside. Stand the second large motor with the socket up and the red hub below, towards the back.",
+        "Legg hodet til side. Sett den andre store motoren med kontakten opp og det røde navet nederst mot ryggen.",
+        "Отложите голову. Поставьте второй большой мотор разъёмом вверх и красной ступицей внизу со стороны спины.",
+        "Lege den Kopf beiseite. Stelle den zweiten großen Motor mit der Buchse oben und der roten Nabe unten zum Rücken hin auf."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/27.webp"
+      ]
+    },
+    {
+      "parts": {
+        "3708-0": 1
+      },
+      "text": [
+        "From the left, centre the black 12L axle in the red hub. Leave 4½L on each side.",
+        "Før den svarte 12L-akselen fra venstre inn i det røde navet. La 4½L stå igjen på hver side.",
+        "Слева вставьте чёрную ось 12L в красную ступицу. Оставьте по 4½L с обеих сторон.",
+        "Schiebe die schwarze 12L-Achse von links mittig in die rote Nabe. Lass beidseits 4½L frei."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/28.webp"
+      ]
+    },
+    {
+      "parts": {
+        "3713-71": 2
+      },
+      "text": [
+        "Hold the axle centred and slide a grey bush from each end up to the hub. Make sure it still turns.",
+        "Hold akselen sentrert og skyv en grå bøssing fra hver ende inn mot navet. Sjekk at den fortsatt kan dreie.",
+        "Удерживая ось по центру, с двух концов наденьте по серой втулке до ступицы. Проверьте вращение.",
+        "Halte die Achse mittig und schiebe von jedem Ende eine graue Buchse an die Nabe. Prüfe, ob sie sich noch dreht."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/29.webp"
+      ]
+    },
+    {
+      "parts": {
+        "3707-0": 1
+      },
+      "text": [
+        "Centre the black 8L axle from the left in the cross hole above the hub. Leave 2½L each side until step 34.",
+        "Før den svarte 8L-akselen fra venstre inn i krysshullet over navet. La 2½L stå på hver side til trinn 34.",
+        "Слева вставьте чёрную ось 8L по центру крестового отверстия над ступицей. Оставьте по 2½L до шага 34.",
+        "Schiebe die schwarze 8L-Achse von links mittig ins Kreuzloch über der Nabe. Lass bis Schritt 34 beidseits 2½L frei."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/30.webp"
+      ]
+    },
+    {
+      "parts": {
+        "6558-1": 2
+      },
+      "text": [
+        "On both sides push the short end of a long pin from outside into the round hole just below the 8L axle.",
+        "På begge sider trykker du kortenden av en lang pinne utenfra inn i det runde hullet rett under 8L-akselen.",
+        "С обеих сторон вставьте снаружи короткий конец длинного штифта в круглое отверстие сразу под осью 8L.",
+        "Stecke auf beiden Seiten von außen das kurze Ende eines langen Stifts ins runde Loch direkt unter der 8L-Achse."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/31.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32523-14": 2
+      },
+      "text": [
+        "Slide yellow beams on from both sides. Put the top hole over the 8L axle and the middle hole on the pin.",
+        "Skyv gule bjelker inn fra begge sider. Bruk øverste hull på 8L-akselen og midthullet på pinnen.",
+        "С обеих сторон наденьте жёлтые балки. Верхнее отверстие на ось 8L, среднее на штифт.",
+        "Schiebe gelbe Balken von beiden Seiten auf. Setze das oberste Loch auf die 8L-Achse und das mittlere auf den Stift."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/32.webp"
+      ]
+    },
+    {
+      "parts": {
+        "41239-71": 2
+      },
+      "text": [
+        "From outside slide a 13L beam on each side up to the yellow beam and grey bush.\nFrom the top use hole 2 for the 8L axle, 3 for the pin and 10 for the 12L axle.",
+        "Skyv en 13L-bjelke utenfra på hver side, inntil gul bjelke og grå bøssing.\nBruk hull 2 ovenfra til 8L-akselen, 3 til pinnen og 10 til 12L-akselen.",
+        "Снаружи с обеих сторон наденьте балки 13L до жёлтой балки и серой втулки.\nСчитая сверху, используйте отверстие 2 для оси 8L, 3 для штифта и 10 для оси 12L.",
+        "Schiebe von außen auf jeder Seite einen 13L-Balken bis an den gelben Balken und die graue Buchse.\nNimm von oben Loch 2 für die 8L-Achse, 3 für den Stift und 10 für die 12L-Achse."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/33.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32123a-14": 2
+      },
+      "text": [
+        "From both sides cap the 8L axle with yellow half bushes against the posts. The ends sit flush.",
+        "Sett gule halvbøssinger fra begge sider på 8L-akselen inntil stolpene. Endene skal flukte.",
+        "С обеих сторон наденьте жёлтые полувтулки на ось 8L до стоек. Концы оси вровень с втулками.",
+        "Drücke gelbe Halbbuchsen von beiden Seiten auf die 8L-Achse an die Pfosten. Die Enden schließen bündig ab."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/34.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 4
+      },
+      "text": [
+        "From outside put black pins in holes 1 and 3 from the bottom of both posts.",
+        "Sett svarte pinner utenfra i hull 1 og 3 nedenfra i begge stolpene.",
+        "Снаружи вставьте чёрные штифты в отверстия 1 и 3 снизу обеих стоек.",
+        "Stecke schwarze Stifte von außen in Loch 1 und 3 von unten an beiden Pfosten."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/35.webp"
+      ]
+    },
+    {
+      "parts": {
+        "64179-71": 1
+      },
+      "text": [
+        "From the left fit a frame by the two top through holes in its front edge. The rest reaches back.",
+        "Sett på en ramme fra venstre med de to øverste gjennomgående hullene i forkanten. Resten peker bakover.",
+        "Слева поставьте рамку двумя верхними сквозными отверстиями передней стойки на штифты. Рамка уходит назад.",
+        "Setze von links die zwei obersten Durchgangslöcher der vorderen Rahmenkante auf die Stifte. Der Rahmen reicht nach hinten."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/36.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 2
+      },
+      "text": [
+        "From inside put black pins into the two bottom corners of the frame.",
+        "Sett svarte pinner innenfra i de to nederste hjørnene av rammen.",
+        "Изнутри вставьте чёрные штифты в два нижних угла рамки.",
+        "Stecke schwarze Stifte von innen in die beiden unteren Ecken des Rahmens."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/37.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "Bring the whole motor across from the left over the eyes. Fit the frame pins into holes 3 and 7 from the front of the left cheek.\nHave a helper support the motor until step 40.",
+        "Før hele motoren fra venstre over øynene. Sett rammepinnene i hull 3 og 7 forfra på venstre kinn.\nFå hjelp til å støtte motoren til trinn 40.",
+        "Слева подведите весь мотор над глазами. Вставьте штифты рамки в отверстия 3 и 7 левой щеки, считая спереди.\nПопросите помощника держать мотор до шага 40.",
+        "Führe den ganzen Motor von links über die Augen. Stecke die Rahmenstifte von vorn gezählt in Loch 3 und 7 der linken Wange.\nLass den Motor bis Schritt 40 festhalten."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/38.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 2
+      },
+      "text": [
+        "From outside put two black pins in holes 3 and 7 from the front of the right cheek.",
+        "Sett to svarte pinner utenfra i hull 3 og 7 forfra på høyre kinn.",
+        "Снаружи вставьте чёрные штифты в отверстия 3 и 7 правой щеки, считая спереди.",
+        "Stecke von außen zwei schwarze Stifte in Loch 3 und 7 der rechten Wange, von vorn gezählt."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/39.webp"
+      ]
+    },
+    {
+      "parts": {
+        "64179-71": 1
+      },
+      "text": [
+        "From the right press the frame onto all four pins. The two bottom corners sit on the cheek.",
+        "Fra høyre trykker du rammen på alle fire pinnene. De to nederste hjørnene sitter på kinnet.",
+        "Справа наденьте рамку на все четыре штифта. Оба нижних угла сидят на щеке.",
+        "Drücke den Rahmen von rechts auf alle vier Stifte. Die unteren Ecken sitzen auf der Wange."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/40.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32123a-14": 2
+      },
+      "text": [
+        "On the left, slide two yellow half bushes along the 12L axle up to the post.",
+        "Skyv to gule halvbøssinger fra venstre på 12L-akselen inntil stolpen.",
+        "Слева наденьте две жёлтые полувтулки на ось 12L до стойки.",
+        "Schiebe von links zwei gelbe Halbbuchsen auf der 12L-Achse bis zum Pfosten."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/41.webp"
+      ]
+    },
+    {
+      "parts": {
+        "42003-72": 1
+      },
+      "text": [
+        "From outside slide the dark cross hole up to the bushes. Point both round holes straight up, facing forward.",
+        "Skyv det mørke krysshullet utenfra inntil bøssingene. De to runde hullene skal stå rett over akselen og vende fremover.",
+        "Снаружи наденьте тёмную деталь крестовым отверстием до втулок. Круглые отверстия расположите строго над осью, выходами вперёд.",
+        "Schiebe das dunkle Kreuzloch von außen bis an die Buchsen. Beide runden Löcher liegen senkrecht über der Achse und zeigen nach vorn."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/42.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32123a-14": 1
+      },
+      "text": [
+        "From outside press a half bush flush against the dark part. Check that the axle turns freely.",
+        "Trykk en halvbøssing utenfra inntil den mørke delen i flukt med akselenden. Sjekk at akselen går fritt.",
+        "Снаружи наденьте полувтулку до тёмной детали вровень с концом оси. Проверьте вращение оси.",
+        "Drücke von außen eine Halbbuchse bündig an das dunkle Teil. Prüfe, ob die Achse frei dreht."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/43.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 2
+      },
+      "text": [
+        "From the front put black pins into both round holes.",
+        "Sett svarte pinner forfra i begge runde hull.",
+        "Спереди вставьте чёрные штифты в оба круглых отверстия.",
+        "Stecke schwarze Stifte von vorn in beide runden Löcher."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/44.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32009-15": 1
+      },
+      "text": [
+        "From the front fit the long side of a bent beam on the pins, using holes 6 and 7 from the top.\nThe short end points away from the eyes.",
+        "Sett langsiden av en bøyd bjelke på pinnene forfra i hull 6 og 7 ovenfra.\nKortenden peker vekk fra øynene.",
+        "Спереди наденьте длинную сторону изогнутой балки отверстиями 6 и 7 сверху на штифты.\nКороткий конец направлен в сторону от глаз.",
+        "Stecke die lange Seite eines Knickbalkens von vorn mit Loch 6 und 7 von oben auf die Stifte.\nDas kurze Ende zeigt von den Augen weg."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/45.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 2
+      },
+      "text": [
+        "From the front put black pins in the third hole from the top and the second from the outer end.",
+        "Sett svarte pinner forfra i tredje hull ovenfra og andre hull fra ytterenden.",
+        "Спереди вставьте чёрные штифты в третье отверстие сверху и второе с наружного края.",
+        "Stecke von vorn schwarze Stifte ins dritte Loch von oben und ins zweite vom äußeren Ende."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/46.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32009-15": 1
+      },
+      "text": [
+        "Close the ear from the front. Use the third hole from the bottom and the second from the inner end.",
+        "Lukk øret forfra. Bruk tredje hull nedenfra og andre hull fra innerenden.",
+        "Замкните ухо спереди. Используйте третье отверстие снизу и второе от внутреннего конца.",
+        "Schließe das Ohr von vorn. Nimm das dritte Loch von unten und das zweite vom inneren Ende."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/47.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32123a-14": 2
+      },
+      "text": [
+        "On the right, slide two yellow half bushes along the 12L axle up to the post.",
+        "Skyv to gule halvbøssinger fra høyre på 12L-akselen inntil stolpen.",
+        "Справа наденьте две жёлтые полувтулки на ось 12L до стойки.",
+        "Schiebe von rechts zwei gelbe Halbbuchsen auf der 12L-Achse bis zum Pfosten."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/48.webp"
+      ]
+    },
+    {
+      "parts": {
+        "42003-72": 1
+      },
+      "text": [
+        "From outside slide the dark cross hole up to the bushes. Point both round holes straight up, facing forward.",
+        "Skyv det mørke krysshullet utenfra inntil bøssingene. De to runde hullene skal stå rett over akselen og vende fremover.",
+        "Снаружи наденьте тёмную деталь крестовым отверстием до втулок. Круглые отверстия расположите строго над осью, выходами вперёд.",
+        "Schiebe das dunkle Kreuzloch von außen bis an die Buchsen. Beide runden Löcher liegen senkrecht über der Achse und zeigen nach vorn."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/49.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32123a-14": 1
+      },
+      "text": [
+        "From outside press a half bush flush against the dark part. Check that the axle turns freely.",
+        "Trykk en halvbøssing utenfra inntil den mørke delen i flukt med akselenden. Sjekk at akselen går fritt.",
+        "Снаружи наденьте полувтулку до тёмной детали вровень с концом оси. Проверьте вращение оси.",
+        "Drücke von außen eine Halbbuchse bündig an das dunkle Teil. Prüfe, ob die Achse frei dreht."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/50.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 2
+      },
+      "text": [
+        "From the front put black pins into both round holes.",
+        "Sett svarte pinner forfra i begge runde hull.",
+        "Спереди вставьте чёрные штифты в оба круглых отверстия.",
+        "Stecke schwarze Stifte von vorn in beide runden Löcher."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/51.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32009-15": 1
+      },
+      "text": [
+        "From the front fit the long side of a bent beam on the pins, using holes 6 and 7 from the top.\nThe short end points away from the eyes.",
+        "Sett langsiden av en bøyd bjelke på pinnene forfra i hull 6 og 7 ovenfra.\nKortenden peker vekk fra øynene.",
+        "Спереди наденьте длинную сторону изогнутой балки отверстиями 6 и 7 сверху на штифты.\nКороткий конец направлен в сторону от глаз.",
+        "Stecke die lange Seite eines Knickbalkens von vorn mit Loch 6 und 7 von oben auf die Stifte.\nDas kurze Ende zeigt von den Augen weg."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/52.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 2
+      },
+      "text": [
+        "From the front put black pins in the third hole from the top and the second from the outer end.",
+        "Sett svarte pinner forfra i tredje hull ovenfra og andre hull fra ytterenden.",
+        "Спереди вставьте чёрные штифты в третье отверстие сверху и второе с наружного края.",
+        "Stecke von vorn schwarze Stifte ins dritte Loch von oben und ins zweite vom äußeren Ende."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/53.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32009-15": 1
+      },
+      "text": [
+        "Close the ear from the front. Use the third hole from the bottom and the second from the inner end.",
+        "Lukk øret forfra. Bruk tredje hull nedenfra og andre hull fra innerenden.",
+        "Замкните ухо спереди. Используйте третье отверстие снизу и второе от внутреннего конца.",
+        "Schließe das Ohr von vorn. Nimm das dritte Loch von unten und das zweite vom inneren Ende."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/54.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32523-0": 1
+      },
+      "text": [
+        "Start the trunk tip on the table with a black 3L beam upright.",
+        "Begynn på snabelspissen på bordet med en svart 3L-bjelke på høykant.",
+        "Начните кончик хобота на столе с вертикальной чёрной балки 3L.",
+        "Beginne die Rüsselspitze auf dem Tisch mit einem senkrechten schwarzen 3L-Balken."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/55.webp"
+      ]
+    },
+    {
+      "parts": {
+        "6558-1": 2
+      },
+      "text": [
+        "From the right push long pins into the top and bottom holes, long end first. Leave 1L on each side.",
+        "Fra høyre skyver du lange pinner inn i øverste og nederste hull, lang ende først. La 1L stå på hver side.",
+        "Справа вставьте длинные штифты длинным концом в верхнее и нижнее отверстия. Оставьте по 1L с обеих сторон.",
+        "Schiebe lange Stifte von rechts mit dem langen Ende ins oberste und unterste Loch. Lass beidseits 1L frei."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/56.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32526-15": 2
+      },
+      "text": [
+        "From both sides add white L beams with the short arms at the top pointing back. Count holes 1 and 3 from the bottom.",
+        "Sett hvite L-bjelker på fra begge sider med kortarmene øverst bakover. Bruk hull 1 og 3 nedenfra.",
+        "С двух сторон поставьте белые уголки короткими сторонами вверху назад. Используйте отверстия 1 и 3 снизу.",
+        "Setze von beiden Seiten weiße L-Balken mit den kurzen Armen oben nach hinten auf. Nimm Loch 1 und 3 von unten."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/57.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 4
+      },
+      "text": [
+        "From outside put black pins into both corners and the ends of both short arms.",
+        "Sett svarte pinner utenfra i begge hjørner og i endene på begge kortarmene.",
+        "Снаружи вставьте чёрные штифты в углы и концы обеих коротких сторон.",
+        "Stecke schwarze Stifte von außen in beide Ecken und an die Enden beider kurzer Arme."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/58.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32525-71": 1
+      },
+      "text": [
+        "From the left fit a grey 11L beam on the black pins, holes 1 and 3 from the front.",
+        "Sett en grå 11L-bjelke fra venstre på de svarte pinnene i hull 1 og 3 forfra.",
+        "Слева наденьте серую балку 11L на чёрные штифты отверстиями 1 и 3 спереди.",
+        "Setze von links einen grauen 11L-Balken mit Loch 1 und 3 von vorn auf die schwarzen Stifte."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/59.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "Hold the tip down. From the left press holes 9 and 11 from the front onto the blue hub pins.",
+        "Hold spissen ned. Trykk hull 9 og 11 forfra inn på de blå navpinnene fra venstre.",
+        "Направьте кончик вниз. Слева наденьте отверстия 9 и 11 спереди на синие штифты ступицы.",
+        "Halte die Spitze nach unten. Drücke von links Loch 9 und 11 von vorn auf die blauen Nabenstifte."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/60.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32525-71": 1
+      },
+      "text": [
+        "Press the second grey 11L beam on from the right. Holes 1 and 3 go onto the black pins of the trunk, holes 9 and 11 onto the blue pins of the hub.",
+        "Trykk på den andre grå 11L-bjelken fra høyre. Hull 1 og 3 går på de svarte pinnene i snabelen, hull 9 og 11 på de blå pinnene i navet.",
+        "Наденьте справа вторую серую балку 11L. Отверстия 1 и 3 идут на чёрные штифты хобота, отверстия 9 и 11 на синие штифты ступицы.",
+        "Drücke den zweiten grauen 11L-Balken von rechts auf. Loch 1 und 3 kommen auf die schwarzen Stifte des Rüssels, Loch 9 und 11 auf die blauen Stifte der Nabe."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/61.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32526-15": 2
+      },
+      "text": [
+        "From outside add a white tusk on each side. Use holes 1 and 3 from the rear of the long arm.\nThe short arm points up at the front.",
+        "Sett på en hvit støttann utenfra på hver side. Bruk hull 1 og 3 bakfra i langarmen.\nKortarmen peker opp foran.",
+        "Снаружи с обеих сторон добавьте по белому бивню. Используйте отверстия 1 и 3 сзади длинной стороны.\nКороткая сторона спереди направлена вверх.",
+        "Setze von außen auf jeder Seite einen weißen Stoßzahn auf. Nimm Loch 1 und 3 des langen Arms von hinten.\nDer kurze Arm zeigt vorn nach oben."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/62.webp"
+      ]
+    },
+    {
+      "parts": {
+        "6536-71": 4
+      },
+      "text": [
+        "Support the back on a box with the legs free. From below push four grey cross blocks onto the front outer axle ends.\nKeep the round hole behind each axle and facing sideways.",
+        "Støtt ryggen på en eske med beina fri. Skyv fire grå kryssklosser nedenfra på de fremre ytre akselendene.\nHold det runde hullet bak hver aksel, vendt til siden.",
+        "Подоприте спину коробкой, оставив место для ног. Снизу наденьте четыре серых блока на передние наружные концы осей.\nКруглое отверстие каждого блока направьте вбок за осью.",
+        "Stütze den Rücken auf einer Schachtel ab und lass Platz für die Beine. Schiebe vier graue Kreuzblöcke von unten auf die äußeren vorderen Achsenden.\nDas runde Loch liegt hinter jeder Achse und zeigt zur Seite."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/63.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32184-0": 4
+      },
+      "text": [
+        "From below use the rear cross hole of each black block on a remaining axle end. The other end points forward.",
+        "Sett det bakre krysshullet i hver svarte kloss nedenfra på en ledig akselende. Den andre enden peker fremover.",
+        "Снизу наденьте чёрные блоки задним крестовым отверстием на оставшиеся концы осей. Второй конец направьте вперёд.",
+        "Schiebe jeden schwarzen Block von unten mit dem hinteren Kreuzloch auf ein freies Achsende. Das andere Ende zeigt nach vorn."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/64.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 4
+      },
+      "text": [
+        "From outside push a black pin into the round hole of each grey block.",
+        "Trykk en svart pinne utenfra i det runde hullet i hver grå kloss.",
+        "Снаружи вставьте по чёрному штифту в круглые отверстия серых блоков.",
+        "Drücke von außen einen schwarzen Stift ins runde Loch jedes grauen Blocks."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/65.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 4
+      },
+      "text": [
+        "From outside push a black pin into the middle hole of each black block.",
+        "Sett en svart pinne utenfra i midthullet i hver svarte kloss.",
+        "Снаружи вставьте по чёрному штифту в средние отверстия чёрных блоков.",
+        "Stecke von außen einen schwarzen Stift ins mittlere Loch jedes schwarzen Blocks."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/66.webp"
+      ]
+    },
+    {
+      "parts": {
+        "60484-0": 1
+      },
+      "text": [
+        "On the table, lay a black T with the wide bar at the top, inside face up.",
+        "Legg en svart T på bordet med tverrbjelken øverst og innsiden opp.",
+        "Положите чёрную деталь T на стол перекладиной вверх, внутренней стороной к себе.",
+        "Lege ein schwarzes T mit dem Querbalken oben und der Innenseite nach oben auf den Tisch."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/67.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 4
+      },
+      "text": [
+        "From inside put four black pins into the T. Leave the middle of the wide bar empty.",
+        "Sett fire svarte pinner innenfra i T-en. La midten av tverrbjelken være tom.",
+        "Изнутри вставьте в деталь T четыре чёрных штифта. Середину перекладины оставьте пустой.",
+        "Stecke vier schwarze Stifte von innen ins T. Lass die Mitte des Querbalkens frei."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/68.webp"
+      ]
+    },
+    {
+      "parts": {
+        "40490-71": 1
+      },
+      "text": [
+        "From inside press holes 1 and 3 of a 9L beam onto the top pair, counting from the front. The long end reaches back.",
+        "Trykk hull 1 og 3 i en 9L-bjelke innenfra på det øverste paret, telt forfra. Langenden peker bakover.",
+        "Изнутри наденьте балку 9L на верхнюю пару отверстиями 1 и 3 спереди. Длинный конец направьте назад.",
+        "Drücke von innen Loch 1 und 3 eines 9L-Balkens von vorn gezählt auf das obere Paar. Das lange Ende zeigt nach hinten."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/69.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32278-15": 1
+      },
+      "text": [
+        "From inside fit the top two holes of a white 15L beam on the lower pins.",
+        "Sett de to øverste hullene i en hvit 15L-bjelke innenfra på de nedre pinnene.",
+        "Изнутри наденьте белую балку 15L двумя верхними отверстиями на нижние штифты.",
+        "Drücke die obersten zwei Löcher eines weißen 15L-Balkens von innen auf die unteren Stifte."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/70.webp"
+      ]
+    },
+    {
+      "parts": {
+        "6558-1": 2
+      },
+      "text": [
+        "From outside put long blue pins into holes 1 and 3 from the bottom, short ends first.",
+        "Sett lange blå pinner utenfra i hull 1 og 3 nedenfra, kortenden først.",
+        "Снаружи вставьте длинные синие штифты коротким концом в отверстия 1 и 3 снизу.",
+        "Stecke lange blaue Stifte von außen mit den kurzen Enden in Loch 1 und 3 von unten."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/71.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32140-4": 1
+      },
+      "text": [
+        "From outside push the red L onto the pins with its corner at the bottom. The toe points forward.",
+        "Skyv den røde L-en utenfra på pinnene med hjørnet nederst. Tåen peker fremover.",
+        "Снаружи наденьте красный уголок углом вниз. Носок смотрит вперёд.",
+        "Setze das rote L von außen mit der Ecke unten auf die Stifte. Die Zehe zeigt nach vorn."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/72.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32523-1": 1
+      },
+      "text": [
+        "From outside press both ends of a blue beam onto the pins against the red L.",
+        "Trykk begge endene av en blå bjelke utenfra inn mot den røde L-en på pinnene.",
+        "Снаружи наденьте синюю балку крайними отверстиями на штифты до красного уголка.",
+        "Drücke beide Enden eines blauen Balkens von außen auf die Stifte bis zum roten L."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/73.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "On the left, toe forward, push the leg in from outside.\nFit holes 5 and 9 from the front of the 9L beam to the two grey blocks.",
+        "Sett beinet på venstre side utenfra med tåen fremover.\nSett hull 5 og 9 forfra i 9L-bjelken på de to grå klossene.",
+        "Слева наденьте ногу снаружи, носком вперёд.\nСоедините отверстия 5 и 9 балки 9L, считая спереди, с двумя серыми блоками.",
+        "Drücke das Bein links von außen an, die Zehe nach vorn.\nSetze Loch 5 und 9 des 9L-Balkens von vorn gezählt auf die zwei grauen Blöcke."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/74.webp"
+      ]
+    },
+    {
+      "parts": {
+        "60484-0": 1
+      },
+      "text": [
+        "On the table, lay a black T with the wide bar at the top, inside face up.",
+        "Legg en svart T på bordet med tverrbjelken øverst og innsiden opp.",
+        "Положите чёрную деталь T на стол перекладиной вверх, внутренней стороной к себе.",
+        "Lege ein schwarzes T mit dem Querbalken oben und der Innenseite nach oben auf den Tisch."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/75.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 4
+      },
+      "text": [
+        "From inside put four black pins into the T. Leave the middle of the wide bar empty.",
+        "Sett fire svarte pinner innenfra i T-en. La midten av tverrbjelken være tom.",
+        "Изнутри вставьте в деталь T четыре чёрных штифта. Середину перекладины оставьте пустой.",
+        "Stecke vier schwarze Stifte von innen ins T. Lass die Mitte des Querbalkens frei."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/76.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32316-71": 1
+      },
+      "text": [
+        "From inside press holes 2 and 4 of a 5L beam onto the top pair. Leave both ends free.",
+        "Sett hull 2 og 4 i en 5L-bjelke innenfra på det øverste paret. La begge ender være fri.",
+        "Изнутри наденьте балку 5L на верхнюю пару отверстиями 2 и 4. Оставьте крайние отверстия свободными.",
+        "Drücke von innen Loch 2 und 4 eines 5L-Balkens auf das obere Paar. Lass die beiden Enden frei."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/77.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32278-15": 1
+      },
+      "text": [
+        "From inside fit the top two holes of a white 15L beam on the lower pins.",
+        "Sett de to øverste hullene i en hvit 15L-bjelke innenfra på de nedre pinnene.",
+        "Изнутри наденьте белую балку 15L двумя верхними отверстиями на нижние штифты.",
+        "Drücke die obersten zwei Löcher eines weißen 15L-Balkens von innen auf die unteren Stifte."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/78.webp"
+      ]
+    },
+    {
+      "parts": {
+        "6558-1": 2
+      },
+      "text": [
+        "From outside put long blue pins into holes 1 and 3 from the bottom, short ends first.",
+        "Sett lange blå pinner utenfra i hull 1 og 3 nedenfra, kortenden først.",
+        "Снаружи вставьте длинные синие штифты коротким концом в отверстия 1 и 3 снизу.",
+        "Stecke lange blaue Stifte von außen mit den kurzen Enden in Loch 1 und 3 von unten."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/79.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32140-4": 1
+      },
+      "text": [
+        "From outside push the red L onto the pins with its corner at the bottom. The toe points forward.",
+        "Skyv den røde L-en utenfra på pinnene med hjørnet nederst. Tåen peker fremover.",
+        "Снаружи наденьте красный уголок углом вниз. Носок смотрит вперёд.",
+        "Setze das rote L von außen mit der Ecke unten auf die Stifte. Die Zehe zeigt nach vorn."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/80.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32523-1": 1
+      },
+      "text": [
+        "From outside press both ends of a blue beam onto the pins against the red L.",
+        "Trykk begge endene av en blå bjelke utenfra inn mot den røde L-en på pinnene.",
+        "Снаружи наденьте синюю балку крайними отверстиями на штифты до красного уголка.",
+        "Drücke beide Enden eines blauen Balkens von außen auf die Stifte bis zum roten L."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/81.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "On the left, toe forward, push the leg in from outside.\nFit the end holes of the 5L beam on the pins of the black blocks.",
+        "Sett beinet på venstre side utenfra med tåen fremover.\nSett endehullene i 5L-bjelken på pinnene i de svarte klossene.",
+        "Слева наденьте ногу снаружи, носком вперёд.\nНаденьте балку 5L крайними отверстиями на штифты чёрных блоков.",
+        "Drücke das Bein links von außen an, die Zehe nach vorn.\nSetze die Endlöcher des 5L-Balkens auf die Stifte der schwarzen Blöcke."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/82.webp"
+      ]
+    },
+    {
+      "parts": {
+        "60484-0": 1
+      },
+      "text": [
+        "On the table, lay a black T with the wide bar at the top, inside face up.",
+        "Legg en svart T på bordet med tverrbjelken øverst og innsiden opp.",
+        "Положите чёрную деталь T на стол перекладиной вверх, внутренней стороной к себе.",
+        "Lege ein schwarzes T mit dem Querbalken oben und der Innenseite nach oben auf den Tisch."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/83.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 4
+      },
+      "text": [
+        "From inside put four black pins into the T. Leave the middle of the wide bar empty.",
+        "Sett fire svarte pinner innenfra i T-en. La midten av tverrbjelken være tom.",
+        "Изнутри вставьте в деталь T четыре чёрных штифта. Середину перекладины оставьте пустой.",
+        "Stecke vier schwarze Stifte von innen ins T. Lass die Mitte des Querbalkens frei."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/84.webp"
+      ]
+    },
+    {
+      "parts": {
+        "40490-71": 1
+      },
+      "text": [
+        "From inside press holes 1 and 3 of a 9L beam onto the top pair, counting from the front. The long end reaches back.",
+        "Trykk hull 1 og 3 i en 9L-bjelke innenfra på det øverste paret, telt forfra. Langenden peker bakover.",
+        "Изнутри наденьте балку 9L на верхнюю пару отверстиями 1 и 3 спереди. Длинный конец направьте назад.",
+        "Drücke von innen Loch 1 und 3 eines 9L-Balkens von vorn gezählt auf das obere Paar. Das lange Ende zeigt nach hinten."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/85.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32278-15": 1
+      },
+      "text": [
+        "From inside fit the top two holes of a white 15L beam on the lower pins.",
+        "Sett de to øverste hullene i en hvit 15L-bjelke innenfra på de nedre pinnene.",
+        "Изнутри наденьте белую балку 15L двумя верхними отверстиями на нижние штифты.",
+        "Drücke die obersten zwei Löcher eines weißen 15L-Balkens von innen auf die unteren Stifte."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/86.webp"
+      ]
+    },
+    {
+      "parts": {
+        "6558-1": 2
+      },
+      "text": [
+        "From outside put long blue pins into holes 1 and 3 from the bottom, short ends first.",
+        "Sett lange blå pinner utenfra i hull 1 og 3 nedenfra, kortenden først.",
+        "Снаружи вставьте длинные синие штифты коротким концом в отверстия 1 и 3 снизу.",
+        "Stecke lange blaue Stifte von außen mit den kurzen Enden in Loch 1 und 3 von unten."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/87.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32140-4": 1
+      },
+      "text": [
+        "From outside push the red L onto the pins with its corner at the bottom. The toe points forward.",
+        "Skyv den røde L-en utenfra på pinnene med hjørnet nederst. Tåen peker fremover.",
+        "Снаружи наденьте красный уголок углом вниз. Носок смотрит вперёд.",
+        "Setze das rote L von außen mit der Ecke unten auf die Stifte. Die Zehe zeigt nach vorn."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/88.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32523-1": 1
+      },
+      "text": [
+        "From outside press both ends of a blue beam onto the pins against the red L.",
+        "Trykk begge endene av en blå bjelke utenfra inn mot den røde L-en på pinnene.",
+        "Снаружи наденьте синюю балку крайними отверстиями на штифты до красного уголка.",
+        "Drücke beide Enden eines blauen Balkens von außen auf die Stifte bis zum roten L."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/89.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "On the right, toe forward, push the leg in from outside.\nFit holes 5 and 9 from the front of the 9L beam to the two grey blocks.",
+        "Sett beinet på høyre side utenfra med tåen fremover.\nSett hull 5 og 9 forfra i 9L-bjelken på de to grå klossene.",
+        "Справа наденьте ногу снаружи, носком вперёд.\nСоедините отверстия 5 и 9 балки 9L, считая спереди, с двумя серыми блоками.",
+        "Drücke das Bein rechts von außen an, die Zehe nach vorn.\nSetze Loch 5 und 9 des 9L-Balkens von vorn gezählt auf die zwei grauen Blöcke."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/90.webp"
+      ]
+    },
+    {
+      "parts": {
+        "60484-0": 1
+      },
+      "text": [
+        "On the table, lay a black T with the wide bar at the top, inside face up.",
+        "Legg en svart T på bordet med tverrbjelken øverst og innsiden opp.",
+        "Положите чёрную деталь T на стол перекладиной вверх, внутренней стороной к себе.",
+        "Lege ein schwarzes T mit dem Querbalken oben und der Innenseite nach oben auf den Tisch."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/91.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 4
+      },
+      "text": [
+        "From inside put four black pins into the T. Leave the middle of the wide bar empty.",
+        "Sett fire svarte pinner innenfra i T-en. La midten av tverrbjelken være tom.",
+        "Изнутри вставьте в деталь T четыре чёрных штифта. Середину перекладины оставьте пустой.",
+        "Stecke vier schwarze Stifte von innen ins T. Lass die Mitte des Querbalkens frei."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/92.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32316-71": 1
+      },
+      "text": [
+        "From inside press holes 2 and 4 of a 5L beam onto the top pair. Leave both ends free.",
+        "Sett hull 2 og 4 i en 5L-bjelke innenfra på det øverste paret. La begge ender være fri.",
+        "Изнутри наденьте балку 5L на верхнюю пару отверстиями 2 и 4. Оставьте крайние отверстия свободными.",
+        "Drücke von innen Loch 2 und 4 eines 5L-Balkens auf das obere Paar. Lass die beiden Enden frei."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/93.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32278-15": 1
+      },
+      "text": [
+        "From inside fit the top two holes of a white 15L beam on the lower pins.",
+        "Sett de to øverste hullene i en hvit 15L-bjelke innenfra på de nedre pinnene.",
+        "Изнутри наденьте белую балку 15L двумя верхними отверстиями на нижние штифты.",
+        "Drücke die obersten zwei Löcher eines weißen 15L-Balkens von innen auf die unteren Stifte."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/94.webp"
+      ]
+    },
+    {
+      "parts": {
+        "6558-1": 2
+      },
+      "text": [
+        "From outside put long blue pins into holes 1 and 3 from the bottom, short ends first.",
+        "Sett lange blå pinner utenfra i hull 1 og 3 nedenfra, kortenden først.",
+        "Снаружи вставьте длинные синие штифты коротким концом в отверстия 1 и 3 снизу.",
+        "Stecke lange blaue Stifte von außen mit den kurzen Enden in Loch 1 und 3 von unten."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/95.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32140-4": 1
+      },
+      "text": [
+        "From outside push the red L onto the pins with its corner at the bottom. The toe points forward.",
+        "Skyv den røde L-en utenfra på pinnene med hjørnet nederst. Tåen peker fremover.",
+        "Снаружи наденьте красный уголок углом вниз. Носок смотрит вперёд.",
+        "Setze das rote L von außen mit der Ecke unten auf die Stifte. Die Zehe zeigt nach vorn."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/96.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32523-1": 1
+      },
+      "text": [
+        "From outside press both ends of a blue beam onto the pins against the red L.",
+        "Trykk begge endene av en blå bjelke utenfra inn mot den røde L-en på pinnene.",
+        "Снаружи наденьте синюю балку крайними отверстиями на штифты до красного уголка.",
+        "Drücke beide Enden eines blauen Balkens von außen auf die Stifte bis zum roten L."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/97.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "On the right, toe forward, push the leg in from outside.\nFit the end holes of the 5L beam on the pins of the black blocks.",
+        "Sett beinet på høyre side utenfra med tåen fremover.\nSett endehullene i 5L-bjelken på pinnene i de svarte klossene.",
+        "Справа наденьте ногу снаружи, носком вперёд.\nНаденьте балку 5L крайними отверстиями на штифты чёрных блоков.",
+        "Drücke das Bein rechts von außen an, die Zehe nach vorn.\nSetze die Endlöcher des 5L-Balkens auf die Stifte der schwarzen Blöcke."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/98.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 4
+      },
+      "text": [
+        "Hold the elephant level. From above put black pins into the second hole from both ends of both back rails.",
+        "Hold elefanten vannrett. Sett svarte pinner ovenfra i andre hull fra begge ender av begge ryggbjelkene.",
+        "Держите слона ровно. Сверху вставьте чёрные штифты во вторые отверстия с обоих концов обеих балок спины.",
+        "Halte den Elefanten waagerecht. Stecke schwarze Stifte von oben ins zweite Loch von beiden Enden beider Rückenbalken."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/99.webp"
+      ]
+    },
+    {
+      "parts": {
+        "95646-15": 1
+      },
+      "text": [
+        "Fit the rechargeable battery or six AA cells. Point ports 1–4 towards the eyes.\nLower the EV3 onto all four pins, then stand the elephant on its feet.",
+        "Sett inn det oppladbare batteriet eller seks AA-batterier. Vend portene 1–4 mot øynene.\nSenk EV3 ned på alle fire pinnene og sett elefanten på føttene.",
+        "Установите аккумулятор или шесть батареек AA. Направьте порты 1–4 к глазам.\nОпустите EV3 на четыре штифта и поставьте слона на ноги.",
+        "Setze den Akku oder sechs AA-Batterien ein. Richte die Anschlüsse 1–4 zu den Augen.\nSetze den EV3 von oben auf alle vier Stifte und stelle den Elefanten auf seine Füße."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/100.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "From behind the eyes loop a 25 cm lead up behind the ear motor and back down to port 4.\nLeave the charging socket clear.",
+        "Før en 25 cm kabel fra baksiden av øynene opp bak øremotoren og ned til port 4.\nHold ladekontakten fri.",
+        "От глаз проложите кабель 25 см вверх за мотором ушей и обратно вниз к порту 4.\nОставьте гнездо зарядки свободным.",
+        "Führe ein 25-cm-Kabel von der Rückseite der Augen hinter dem Ohrenmotor hoch und wieder hinunter zu Anschluss 4.\nLass die Ladebuchse frei."
+      ],
+      "cables": {
+        "11145": 1
+      },
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/101.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "Run the other 25 cm lead from the lower motor under the back, then up to B.",
+        "Før den andre 25 cm kabelen fra den nedre motoren under ryggen og opp til B.",
+        "Проведите второй кабель 25 см от нижнего мотора под спиной и вверх к B.",
+        "Führe das zweite 25-cm-Kabel vom unteren Motor unter dem Rücken entlang und hinauf zu B."
+      ],
+      "cables": {
+        "11145": 1
+      },
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/102.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "Loop the 35 cm cable from the top motor along the right of the screen to A. Keep it behind the ear.",
+        "Før 35 cm kabelen fra toppmotoren langs høyre side av skjermen til A. Hold den bak øret.",
+        "Кабель 35 см проведите от верхнего мотора справа от экрана к A. Уложите его за ухом.",
+        "Führe das 35-cm-Kabel vom oberen Motor rechts am Bildschirm vorbei zu A. Halte es hinter dem Ohr."
+      ],
+      "cables": {
+        "11146": 1
+      },
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/103.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "Before every run, level the grey trunk beams by hand and stand the ears upright as shown.\nTry greet.py first. Move a book towards the eyes.",
+        "Før hver kjøring setter du de grå snabelbjelkene vannrett for hånd og ørene loddrett som vist.\nPrøv greet.py først. Før en bok mot øynene.",
+        "Перед каждым запуском вручную выставьте серые балки хобота горизонтально, а уши вертикально, как показано.\nСначала попробуйте greet.py. Поднесите книгу к глазам.",
+        "Stelle vor jedem Start die grauen Rüsselbalken von Hand waagerecht und die Ohren wie gezeigt senkrecht.\nProbiere zuerst greet.py. Bewege ein Buch auf die Augen zu."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/104.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "Switch off. Unplug A, B and 4 at the EV3.\nHold the back and lift the EV3 straight up. Change the battery.\nRefit in reverse order as in steps 100–103.",
+        "Slå av. Koble fra A, B og 4 ved EV3.\nHold ryggen og løft EV3 rett opp. Bytt batterier.\nSett på igjen i motsatt rekkefølge som i trinn 100–103.",
+        "Выключите питание. Отсоедините A, B и 4 от EV3.\nПридержите спину и снимите EV3 вверх. Замените батареи.\nСоберите в обратном порядке по шагам 100–103.",
+        "Schalte aus. Ziehe A, B und 4 am EV3 ab.\nHalte den Rücken und hebe den EV3 gerade ab. Wechsle die Batterien.\nBaue alles in umgekehrter Reihenfolge wie in Schritt 100–103 ein."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/trunk-lifter/guide/105.webp"
+      ]
+    }
+  ]
 }
