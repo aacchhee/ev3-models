@@ -4895,27 +4895,27 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 **EN**
 
-1. Switch off the EV3 and remote. Put a strip of paper under each jaw on a flat plate.
-2. From the front, turn the top yellow peg by hand from 10° left of vertical to vertical and back.
-3. Both strips must slide freely throughout. If a jaw sticks, check the pins before you go on.
+1. With EV3 and remote off, put paper under each jaw on a flat plate.
+2. Turn the top yellow peg by hand from 10° left of vertical to vertical and back.
+3. Stop if either jaw sticks or traps the paper.
 
 **NB**
 
-1. Slå av EV3 og fjernkontrollen. Legg en papirstrimmel under hver kjeve på en plan plate.
-2. Se forfra. Drei øverste gule tapp for hånd fra 10° til venstre for loddlinjen til loddrett og tilbake.
-3. Begge strimlene skal gli fritt hele veien. Sjekk tappene før du går videre hvis en kjeve sitter fast.
+1. Med EV3 og fjernkontrollen av, legg papir under hver kjeve på en plan plate.
+2. Drei øverste gule tapp for hånd fra 10° til venstre for loddlinjen til loddrett og tilbake.
+3. Stopp hvis en kjeve setter seg fast eller klemmer papiret.
 
 **RU**
 
-1. Выключите EV3 и пульт. На ровной плите подложите под каждую губку полоску бумаги.
-2. Глядя спереди, поверните верхний жёлтый штифт рукой от отметки 10° слева от вертикали до вертикали и обратно.
-3. Обе полоски должны свободно двигаться по всему ходу. Если губка заедает, проверьте штифты, прежде чем продолжить.
+1. Выключите EV3 и пульт, подложите бумагу под каждую губку на ровной плите.
+2. Поверните верхний жёлтый штифт рукой от отметки 10° слева от вертикали до вертикали и обратно.
+3. Остановитесь, если губка заедает или прижимает бумагу.
 
 **DE**
 
-1. Schalte EV3 und Fernbedienung aus. Lege auf einer ebenen Platte unter jede Backe einen Papierstreifen.
-2. Drehe den oberen gelben Stift von vorne von 10° links der Senkrechten von Hand bis zur Senkrechten und zurück.
-3. Beide Streifen müssen immer frei gleiten. Klemmt eine Backe, prüfe erst die Stifte.
+1. Schalte EV3 und Fernbedienung aus und lege auf einer ebenen Platte Papier unter beide Backen.
+2. Drehe den oberen gelben Stift von Hand von 10° links der Senkrechten bis zur Senkrechten und zurück.
+3. Stopp, wenn eine Backe klemmt oder das Papier festhält.
 
 ### 178 · LEGO p. 90
 
@@ -4951,27 +4951,27 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 **EN**
 
-1. See Projects for carry.py. Start empty with the remote idle and hands clear.
-2. Press the top grey button. The peg turns 10° to vertical. Press again to switch off the beacon.
-3. The jaws stay closed. Hold only blue down until they reopen. Stop with the EV3 centre button.
+1. Get carry.py from Model files below and use Open code in Brick Studio.
+2. Start empty with hands clear and remote idle.
+3. Press grey twice to grip and switch off the beacon, then hold blue down alone to open.
 
 **NB**
 
-1. Se Prosjekter for carry.py. Start med tom klo og uten å trykke på fjernkontrollen. Hold hendene unna.
-2. Trykk på øverste grå knapp. Tappen dreier 10° til loddrett. Trykk igjen for å slå av signalet.
-3. Kjevene holder seg lukket. Hold bare nedre blå knapp inne til de åpnes. Stopp med midtknappen på EV3.
+1. Hent carry.py fra Modellfiler nederst og bruk Åpne kode i Brick Studio.
+2. Start med tom klo, hendene unna og ingen knapper inne.
+3. Trykk grått to ganger for å gripe og slå av signalet, hold så bare nedre blå knapp for å åpne.
 
 **RU**
 
-1. Откройте «Проекты» и найдите carry.py. Начните с пустой клешнёй. Уберите руки и отпустите все кнопки пульта.
-2. Нажмите верхнюю серую кнопку. Штифт повернётся на 10° до вертикали. Нажмите снова, чтобы выключить маяк.
-3. Губки останутся сжатыми. Держите только нижнюю синюю кнопку до раскрытия. Для остановки нажмите среднюю кнопку EV3.
+1. Скачайте carry.py из раздела «Файлы модели» внизу и нажмите «Открыть код» в Brick Studio.
+2. Запустите программу с пустой клешнёй, убрав руки и отпустив кнопки пульта.
+3. Нажмите серую кнопку дважды для захвата и отключения маяка, затем держите только нижнюю синюю для раскрытия.
 
 **DE**
 
-1. Sieh unter Projekte bei carry.py nach. Starte mit leerem Greifer und ohne Tastendruck auf der Fernbedienung. Hände weg.
-2. Drücke die obere graue Taste. Der Stift dreht sich um 10° bis zur Senkrechten. Drücke erneut, um den Sender auszuschalten.
-3. Die Backen bleiben zu. Halte nur die untere blaue Taste, bis sie sich öffnen. Stoppe mit der EV3-Mitteltaste.
+1. Hole carry.py unten aus Modelldateien und nutze Code öffnen in Brick Studio.
+2. Starte mit leerem Greifer, Händen weg und ohne Tastendruck auf der Fernbedienung.
+3. Drücke Grau zweimal zum Greifen und Abschalten des Signals, dann halte nur Blau unten zum Öffnen.
 
 <a id="ball-rail"></a>
 

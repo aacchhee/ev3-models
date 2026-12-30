@@ -464,16 +464,20 @@ class BallArm(Track3r):
         self.motor(self.tool_motor, rotations=3, speed=25)
 
 
-class Claw(Track3r):
-    """Start in the open position shown in the guide. One stroke per beacon cycle."""
+class Claw(CheckedMotors, Track3r):
+    """Start open as in the guide. Pair each close with one explicit release."""
+
+    _motor_families = tuple((p, family) for p, family in TRACKS.items() if p in "ABCD")
 
     @command
     def engage(self):
-        self.motor(self.tool_motor, degrees=10, speed=20)
+        """Close from the open mark to vertical. Leave A braked during travel."""
+        self.motor(self.tool_motor, degrees=10, speed=8)
 
     @command
     def release(self):
-        self.motor(self.tool_motor, degrees=10, speed=-20)
+        """Reopen from vertical with both tracks stopped."""
+        self.motor(self.tool_motor, degrees=10, speed=-8)
 
 
 class Spinner(Track3r):

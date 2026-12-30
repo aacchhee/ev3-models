@@ -69,6 +69,8 @@ python "$model/assemble.py" --draw build/lib --output build/track3r
 python cad/lessons/geometry/models/partpics.py build/lib build/track3r/parts track3r:32014-4,50951-0,53550-0,54271-0,54821-4,6575-0,98347-15
 python tools/routine-check/battery.py build/track3r/order-*.ldr
 python -m unittest tests.test_track3r
+python "$model/check_claw.py"
+python tools/plate_guide.py track3r --check
 ```
 
 The scratch directory contains the reader data, BUILD.md, drawings, and separate ordered LDraw and reader files for each route. To draw only selected plates, add `--only cover,1-9,hammer-head`. Omit `--output` to update the published paths. Use the [routine checks](../../../../../tools/routine-check/README.md) with a matching pair such as `order-ball.ldr` and `reader-ball.json`. The flat LDraw projection places detached modules in their final positions. For insertion order use the separate module views and joins in the step plan. Two plug models represent each complete lead in the trays.
