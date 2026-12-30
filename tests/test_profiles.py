@@ -230,8 +230,8 @@ class Mechanics(TestCase):
             run = snippet(cls, ["r.drive_straight(0.1, gyro=True)"])
             events, _, _ = simulate(run, inputs={3: (32, [0, 0, 2, 5, 0])})
             self.assertEqual([e[4] for e in events if e[0] == "step_sync"], [0, -4, -10, 0])
-        for readings, expected in (([70, 10], [(6, 20, 2000), (1, -15, 20)]),
-                                   ([10], [(1, -15, 20)]), (repeat(75), [(6, 20, 2000)])):
+        for readings, expected in (([70, 10], [(6, -20, 2000), (1, -15, 20)]),
+                                   ([10], [(1, -15, 20)]), (repeat(75), [(6, -20, 2000)])):
             events, _, _ = simulate(examples.unload(), inputs={4: (33, readings)})
             self.assertEqual(moves(events), expected)
 

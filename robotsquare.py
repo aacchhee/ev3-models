@@ -16,7 +16,23 @@ class Rac3r(Robot):
         super().drive(seconds, speed=speed, degrees=degrees, rotations=rotations)
 
 
-class Robodoz3r(Robot):
+class FrontFirst(Robot):
+    """The sensor and the tool face against the motors' positive direction.
+
+    Forward power is therefore negative. Plain drive() and motors() keep the motors' own direction.
+    """
+
+    ratio = -1
+
+    @command
+    def go(self, seconds=0.2, *, speed=15):
+        """Drive straight. Positive speed goes toward the infrared sensor."""
+        self._drive_wheels(seconds, speed=speed)
+
+
+class Robodoz3r(FrontFirst):
+    """The blade is the front. C drives the left track by calculation."""
+
     def __init__(self):
         super().__init__("CB")
 
@@ -26,11 +42,14 @@ class Robodoz3r(Robot):
         rock(self, "A", 15)
 
 
-class Bobb3e(Robot):
-    """Positive speed drives the brick end first by calculation. C is then on the left."""
+class Bobb3e(FrontFirst):
+    """The forks are the front. A real build drove brick end first at positive motor speed.
+
+    Seen from the screen, B is on the left.
+    """
 
     def __init__(self):
-        super().__init__("CB")
+        super().__init__("BC")
 
     @command
     def try_tool(self):
@@ -75,7 +94,9 @@ class Ev3meg(Robot):
         super().__init__("CB")
 
 
-class Kraz3(Robot):
+class Kraz3(FrontFirst):
+    """The display and the infrared sensor are the front. C drives the left track by calculation."""
+
     def __init__(self):
         super().__init__("CB")
 

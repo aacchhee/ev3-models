@@ -28,9 +28,9 @@ def tool_carrier(robot):
     if key == 9:
         robot.try_tool()
     elif key == 5:
-        robot.drive(0.2, speed=15)
+        robot.go(0.2, speed=15)
     elif key == 8:
-        robot.drive(0.2, speed=-15)
+        robot.go(0.2, speed=-15)
 
 
 robodoz3r = brick_lesson(tool_carrier, robot=Robodoz3r)
@@ -62,7 +62,7 @@ def kraz3(robot):
     elif key == 9:
         robot.wag()
     elif key == 5:
-        robot.drive(0.2, speed=15)
+        robot.go(0.2, speed=15)
 
 
 @brick_lesson(robot=MrB3am, max_iterations=17)

@@ -15,6 +15,7 @@ class CatalogueImages(TestCase):
         # ROBODOZ3R, WACK3M and MR. B3AM, then Robot Educator, Color Sorter and the new SuGO builds.
         # The checked belt return now uses a loop. Renewed for Wytch3, which now drives the way the witch looks,
         # and for Flipper Sumo, which lifts with negative power through its bevel gears.
+        # Then for BOBB3E, ROBODOZ3R and KRAZ3, which now drive sensor end first.
         # Other loop-free images are unchanged.
         digest = sha256()
         count = 0
@@ -27,6 +28,6 @@ class CatalogueImages(TestCase):
             digest.update(name.encode() + b"\0" + sha256(lesson.compile()).digest())
             count += 1
         self.assertEqual(count, 73)
-        self.assertEqual(digest.hexdigest(), "5d58cd0e02c4494d8e42886b97e8e61410224cb795b930388bc5b0a7bcf0afff")
+        self.assertEqual(digest.hexdigest(), "b4bb09317b6438312e7b87467147cf864aebf162ae61d721dcd5688e53cd987c")
 
 
