@@ -15,12 +15,12 @@ MODEL = PROFILES['ev3ram-rudolph']
 
 class RudolphTests(TestCase):
     def test_profile(self):
-        self.assertEqual(MODEL.roles, {'left_front': 'A', 'head': 'B', 'right_front': 'D', 'nose': '1', 'beacon': '4'})
+        self.assertEqual(MODEL.roles, {'right_front': 'A', 'head': 'B', 'left_front': 'D', 'nose': '1', 'beacon': '4'})
         self.assertTrue(snippet(MODEL.configure(), ['r.tilt(6)']).compile().startswith(b'LEGO'))
-        self.assertEqual(MODEL.configure(left_front='C').profile.wiring['C'], 'large')
+        self.assertEqual(MODEL.configure(right_front='C').profile.wiring['C'], 'large')
         for wrong in ('B', '1', None):
             with self.assertRaises(ValueError):
-                MODEL.configure(left_front=wrong)
+                MODEL.configure(right_front=wrong)
         self.assertTrue(MODEL.mismatches({'A': 16}))
 
     def test_wait(self):

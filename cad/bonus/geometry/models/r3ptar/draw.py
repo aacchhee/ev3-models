@@ -180,6 +180,12 @@ def main():
                 missed = {reason for reason in missed if reason[0] == 'part'}
             if label in ('skid-wheel', 'other-tyre'):
                 marks = rim_marks(library, seats, moved, eye, marks, missed)
+            # Holes to line up before their axle comes. The third field names a part that is pulled out.
+            for at, normal, *owner in step.get('sockets', []):
+                if owner:
+                    i = order.index(owner[0])
+                    at = np.add(at, np.subtract(moved[i][2], parts[owner[0]][2]))
+                marks.append(holes.socket_marks.renderer_mark(at, normal, None))
             if alternatives:
                 print(n, alternatives[0], flush=True)
             unseen = missed if unseen is None else missed & unseen
@@ -233,7 +239,9 @@ def main():
             if label == 'support-fork' and eye == step.get('second'):
                 # Isolate the complete head support beside the centre beam.
                 support = [seats[order.index(i)] for i in (277, 270, 278, 279, 282, 284, 281)]
-                jobs.append([name, eye, support, 2, 1200, page])
+                aligned = [holes.socket_marks.renderer_mark(at, normal, None)
+                           for at, normal, *owner in step['sockets'] if owner]
+                jobs.append([name, eye, support, 2, 1200, page, [], 0, aligned])
                 continue
             zoom = step.get('closeup', 0)
             jobs.append([name, eye, moved[:count]+faded+moved[count:]+fresh, count+len(faded),

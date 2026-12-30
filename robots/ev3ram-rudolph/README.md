@@ -236,4 +236,3 @@ This is the designer's licence. The GPL of this repository covers only the progr
 [Step 208](guide/208.webp)
 [Step 209](guide/209.webp)
 [Step 210](guide/210.webp)
-[Step 211](guide/211.webp)

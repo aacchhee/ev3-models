@@ -86,7 +86,7 @@ class CardShuffler(Mechanism):
             self.motor(SHUFFLER_PORTS[side], degrees=245, speed=-15)
 
 
-REINDEER_PORTS = {"left_front": "A", "head": "B", "right_front": "D", "nose": "1", "beacon": "4"}
+REINDEER_PORTS = {"right_front": "A", "head": "B", "left_front": "D", "nose": "1", "beacon": "4"}
 
 
 class Rudolph(Mechanism):

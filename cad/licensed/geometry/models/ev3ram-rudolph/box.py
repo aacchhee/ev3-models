@@ -87,7 +87,7 @@ def page(source, number, step, reader, destination):
         save(image, destination, reader)
         return
     if step["id"] in {"remove-aa", "replace-aa"}:
-        image = cells(step["id"] == "remove-aa")
+        image = cells(step["id"] == "remove-aa", latches=False)
     if step["id"] in VIEWS:
         for index in range(1, VIEWS[step["id"]]+1):
             inset = Image.open(panel(source, index)).convert("RGB")

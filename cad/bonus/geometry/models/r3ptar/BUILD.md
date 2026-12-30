@@ -6,7 +6,7 @@ Use one Home Set 31313. The rechargeable EV3 battery (95656) comes with Educatio
 
 ## Clearance for charging
 
-The steering and neck assembly sits two holes (16 mm) farther forward than in LEGO’s version. The EV3, rear drive and tail stay in their original positions. Two red 11-hole beams under the side rails and four black 2L pins bridge the extra distance. Four red bushes on the grey axles replace four short red connectors. Charge with the steering straight.
+The steering and neck assembly sits two holes (16 mm) farther forward than in LEGO’s version. The EV3, rear drive and tail stay in their original positions. Two red 11-hole beams under the side rails and four black 2L pins bridge the extra distance. Four red bushes on the grey axles and the two 11-hole beams replace four short red connectors. Charge with the steering straight.
 
 ## Cables
 
@@ -19,7 +19,7 @@ The steering and neck assembly sits two holes (16 mm) farther forward than in LE
 
 Keep the cables clear of the gears, wheels and moving beams. Leave a little slack at each joint. The handheld infrared beacon needs no cable.
 
-Before each run, centre the steering. One steering command turns motor A through 15° and the front through about 9°. The example allows two turns either way from centre. Support the head and align the empty locking holes before starting. Each new approach below 30 triggers a 5° turn on D and a 5° return. Leave the lower loop on 4 free to swing as the front turns. Stop if any cable pulls tight.
+Before each run, centre the steering. One steering command turns motor A through 15° and the front through about 9°. The program allows two turns either way from centre. Support the head and align the empty locking holes before starting. In [remote.py](../../../../../robots/r3ptar/remote.py) one press of the beacon button turns D by 5° and back. The next press only gets it ready for another strike. The snake example in this repository strikes at each new approach below 30 instead. Leave the lower loop on 4 free to swing as the front turns. Stop if any cable pulls tight.
 
 ## Draw the steps
 

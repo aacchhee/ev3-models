@@ -15,4 +15,6 @@ python cad/licensed/geometry/models/ev3ram-rudolph/generate.py --package --outpu
 python cad/licensed/geometry/models/ev3ram-rudolph/generate.py --check --output robots/ev3ram-rudolph/guide
 ```
 
-Charge the battery in place. For six AA cells, follow Change the batteries. Unplug the leads at the EV3, hold down the two black beams under it and lift it off with its side panels.
+Charge the battery in place. For six AA cells, follow Change the batteries. Unplug 4, 1, D and A at the EV3. Leave B in. Hold down the two black beams under it and lift it off with its side panels.
+
+The guide names Rudolph’s legs from his own side. A is his right front leg and D his left.

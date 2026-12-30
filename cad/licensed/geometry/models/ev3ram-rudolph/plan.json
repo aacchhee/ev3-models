@@ -2410,10 +2410,10 @@
           "Hold den røde kragen på siden som er vist."
         ],
         [
-          "Оставьте красную втулку с показанной стороны."
+          "Красный буртик штифта должен остаться с показанной стороны."
         ],
         [
-          "Lass die rote Buchse auf der gezeigten Seite."
+          "Lass den roten Kragen des Stifts auf der gezeigten Seite."
         ]
       ],
       "eye": [
@@ -2448,10 +2448,10 @@
           "Hold den røde kragen på siden som er vist."
         ],
         [
-          "Оставьте красную втулку с показанной стороны."
+          "Красный буртик штифта должен остаться с показанной стороны."
         ],
         [
-          "Lass die rote Buchse auf der gezeigten Seite."
+          "Lass den roten Kragen des Stifts auf der gezeigten Seite."
         ]
       ],
       "eye": [
@@ -2483,10 +2483,10 @@
           "Hold den røde kragen på siden som er vist."
         ],
         [
-          "Оставьте красную втулку с показанной стороны."
+          "Красный буртик штифта должен остаться с показанной стороны."
         ],
         [
-          "Lass die rote Buchse auf der gezeigten Seite."
+          "Lass den roten Kragen des Stifts auf der gezeigten Seite."
         ]
       ],
       "eye": [
@@ -11026,16 +11026,20 @@
       ],
       "text": [
         [
-          "Fit the marked hole onto the black pin. Point the cable socket up."
+          "Fit the marked hole onto the black pin. Point the cable socket up.",
+          "The motor still swings. Step 191 holds it."
         ],
         [
-          "Sett det merkede hullet på den svarte stiften. La kabelkontakten vende opp."
+          "Sett det merkede hullet på den svarte stiften. La kabelkontakten vende opp.",
+          "Motoren svinger ennå. Trinn 191 låser den."
         ],
         [
-          "Наденьте отмеченное отверстие на чёрный штифт. Направьте разъём вверх."
+          "Наденьте отмеченное отверстие на чёрный штифт. Направьте разъём вверх.",
+          "Мотор пока качается. Его закрепит шаг 191."
         ],
         [
-          "Stecke das markierte Loch auf den schwarzen Stift. Die Kabelbuchse zeigt nach oben."
+          "Stecke das markierte Loch auf den schwarzen Stift. Die Kabelbuchse zeigt nach oben.",
+          "Der Motor schwenkt noch. Schritt 191 hält ihn."
         ]
       ],
       "eye": [
@@ -11547,16 +11551,20 @@
       ],
       "text": [
         [
-          "Fit the marked hole onto the black pin. Point the cable socket up."
+          "Fit the marked hole onto the black pin. Point the cable socket up.",
+          "The motor still swings. Step 191 holds it."
         ],
         [
-          "Sett det merkede hullet på den svarte stiften. La kabelkontakten vende opp."
+          "Sett det merkede hullet på den svarte stiften. La kabelkontakten vende opp.",
+          "Motoren svinger ennå. Trinn 191 låser den."
         ],
         [
-          "Наденьте отмеченное отверстие на чёрный штифт. Направьте разъём вверх."
+          "Наденьте отмеченное отверстие на чёрный штифт. Направьте разъём вверх.",
+          "Мотор пока качается. Его закрепит шаг 191."
         ],
         [
-          "Stecke das markierte Loch auf den schwarzen Stift. Die Kabelbuchse zeigt nach oben."
+          "Stecke das markierte Loch auf den schwarzen Stift. Die Kabelbuchse zeigt nach oben.",
+          "Der Motor schwenkt noch. Schritt 191 hält ihn."
         ]
       ],
       "eye": [
@@ -12238,10 +12246,10 @@
           "Hold den røde kragen på siden som er vist."
         ],
         [
-          "Оставьте красную втулку с показанной стороны."
+          "Красный буртик штифта должен остаться с показанной стороны."
         ],
         [
-          "Lass die rote Buchse auf der gezeigten Seite."
+          "Lass den roten Kragen des Stifts auf der gezeigten Seite."
         ]
       ],
       "eye": [
@@ -12569,10 +12577,10 @@
           "Hold den røde kragen på siden som er vist."
         ],
         [
-          "Оставьте красную втулку с показанной стороны."
+          "Красный буртик штифта должен остаться с показанной стороны."
         ],
         [
-          "Lass die rote Buchse auf der gezeigten Seite."
+          "Lass den roten Kragen des Stifts auf der gezeigten Seite."
         ]
       ],
       "eye": [
@@ -12684,10 +12692,10 @@
           "Hold den røde kragen på siden som er vist."
         ],
         [
-          "Оставьте красную втулку с показанной стороны."
+          "Красный буртик штифта должен остаться с показанной стороны."
         ],
         [
-          "Lass die rote Buchse auf der gezeigten Seite."
+          "Lass den roten Kragen des Stifts auf der gezeigten Seite."
         ]
       ],
       "eye": [
@@ -12795,19 +12803,23 @@
       ],
       "text": [
         [
-          "35 cm · Left front leg → A",
+          "35 cm · Right front leg → A",
+          "Right and left are Rudolph’s own.",
           "Plug in the motor only. Leave the other end free."
         ],
         [
-          "35 cm · Venstre forbein → A",
+          "35 cm · Høyre forbein → A",
+          "Høyre og venstre er sett fra Rudolf selv.",
           "Koble bare til motoren. La den andre enden være løs."
         ],
         [
-          "35 см · Левая передняя нога → A",
+          "35 см · Правая передняя нога → A",
+          "Правая и левая стороны даны с точки зрения Рудольфа.",
           "Подключите только мотор. Оставьте второй конец свободным."
         ],
         [
-          "35 cm · Linkes Vorderbein → A",
+          "35 cm · Rechtes Vorderbein → A",
+          "Rechts und links sind von Rudolph aus gesehen.",
           "Schließe nur den Motor an. Lass das andere Ende frei."
         ]
       ],
@@ -12967,19 +12979,19 @@
       ],
       "text": [
         [
-          "35 cm · Right front leg → D",
+          "35 cm · Left front leg → D",
           "Plug in the motor only. Leave the other end free."
         ],
         [
-          "35 cm · Høyre forbein → D",
+          "35 cm · Venstre forbein → D",
           "Koble bare til motoren. La den andre enden være løs."
         ],
         [
-          "35 см · Правая передняя нога → D",
+          "35 см · Левая передняя нога → D",
           "Подключите только мотор. Оставьте второй конец свободным."
         ],
         [
-          "35 cm · Rechtes Vorderbein → D",
+          "35 cm · Linkes Vorderbein → D",
           "Schließe nur den Motor an. Lass das andere Ende frei."
         ]
       ],
@@ -13969,73 +13981,6 @@
       "optional": 1
     },
     {
-      "id": "release-b",
-      "refs": [],
-      "text": [
-        [
-          "Unplug B at the EV3 only. Lay the lead aside."
-        ],
-        [
-          "Trekk ut B bare på EV3. Legg kabelen til side."
-        ],
-        [
-          "Выньте штекер B только из EV3. Отведите кабель в сторону."
-        ],
-        [
-          "Ziehe B nur am EV3 ab. Lege das Kabel zur Seite."
-        ]
-      ],
-      "eye": [
-        0.93,
-        -0.53,
-        0.74
-      ],
-      "off": [
-        [
-          [
-            229
-          ],
-          [
-            -0.0,
-            0.0,
-            44.0
-          ],
-          [
-            [
-              90.998,
-              -404.004,
-              140.004
-            ]
-          ]
-        ]
-      ],
-      "routes": [
-        "A",
-        "D",
-        "B-free"
-      ],
-      "fixedRoutes": [
-        "A",
-        "D"
-      ],
-      "tags": {
-        "B": [
-          91.0,
-          -372.0,
-          198.0
-        ]
-      },
-      "away": [
-        1
-      ],
-      "optional": 1,
-      "second": [
-        0.53,
-        -0.81,
-        0.6
-      ]
-    },
-    {
       "id": "release-d",
       "refs": [],
       "text": [
@@ -14078,10 +14023,12 @@
       ],
       "routes": [
         "A",
+        "B",
         "D-free"
       ],
       "fixedRoutes": [
-        "A"
+        "A",
+        "B"
       ],
       "tags": {
         "D": [
@@ -14137,9 +14084,12 @@
         ]
       ],
       "routes": [
+        "B",
         "A-free"
       ],
-      "fixedRoutes": [],
+      "fixedRoutes": [
+        "B"
+      ],
       "tags": {
         "A": [
           63.0,
@@ -14158,19 +14108,23 @@
       "text": [
         [
           "Hold the two black beams under the EV3 down.",
-          "Lift the EV3 with its side panels straight off (leads hidden)."
+          "Lift the EV3 with its side panels straight off (leads hidden).",
+          "B is long enough and stays in. Lay the EV3 on its screen behind the hind legs."
         ],
         [
           "Hold nede de to svarte bjelkene under EV3.",
-          "Løft EV3 med sidepanelene rett opp (kablene er skjult)."
+          "Løft EV3 med sidepanelene rett opp (kablene er skjult).",
+          "B er lang nok og blir sittende. Legg EV3 med skjermen ned bak bakbeina."
         ],
         [
           "Прижмите вниз две чёрные балки под EV3.",
-          "Снимите EV3 вместе с боковыми панелями движением вверх (кабели скрыты)."
+          "Снимите EV3 вместе с боковыми панелями движением вверх (кабели скрыты).",
+          "Кабель B достаточно длинный, не отключайте его. Положите EV3 экраном вниз позади задних ног."
         ],
         [
           "Halte die zwei schwarzen Träger unter dem EV3 unten fest.",
-          "Hebe den EV3 mit den Seitenverkleidungen gerade ab (Kabel ausgeblendet)."
+          "Hebe den EV3 mit den Seitenverkleidungen gerade ab (Kabel ausgeblendet).",
+          "Kabel B ist lang genug und bleibt stecken. Lege den EV3 mit dem Display nach unten hinter die Hinterbeine."
         ]
       ],
       "eye": [
