@@ -41,7 +41,7 @@
    <use href="#bar" x="100.5" y="168"/>
    <use href="#bar" x="196.5" y="168"/>
    <path d="M52.5 138v5 M52.5 140.5h192 M148.5 138v5 M244.5 138v5"/>
-   <path d="M188 36h30v1h-30z M199 26h8v1h-8z M201 27v9 M205 27v9" transform="translate(-203 -25) scale(2)"/>
+   <path d="M188 36h30v1h-30z M195 26h16v1h-16z M199 27v9 M207 27v9" transform="translate(-203 -25) scale(2)"/>
    <circle cx="247" cy="41" r="4"/>
    <circle cx="247" cy="41" r="3"/>
   </g>

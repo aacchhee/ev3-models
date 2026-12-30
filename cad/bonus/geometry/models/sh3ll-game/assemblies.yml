@@ -54,7 +54,7 @@ sh3ll-game:
       - plate: sh3ll-game-26
         text: ["Match the two bent beams to the first pair. Press them onto all four axles.", "Legg de knekte bjelkene likt med det første paret. Trykk dem på alle fire akslene.", "Поставьте изогнутые балки так же, как первую пару. Наденьте их на все четыре оси.", "Richte beide Knickbalken wie das erste Paar aus. Drücke sie auf alle vier Achsen."]
       - plate: sh3ll-game-27
-        text: ["Close the jaws and hold the 9L beam upright with its four empty holes at the bottom. Slide hole 3 from the bottom onto the 8L axle. Mesh the gears and hold the beam upright through step 30.", "Lukk kloa og hold 9L-bjelken loddrett med de fire tomme hullene nederst. Skyv hull 3 nedenfra inn på 8L-akselen. La tannhjulene gripe inn i hverandre og hold bjelken loddrett til og med trinn 30.", "Сомкните захват и держите балку 9L вертикально, четырьмя свободными отверстиями вниз. Наденьте её третьим отверстием снизу на ось 8L. Сцепите шестерни и держите балку вертикально до конца шага 30.", "Schließe die Backen und halte den 9L-Balken senkrecht mit den vier freien Löchern unten. Schiebe Loch 3 von unten auf die 8L-Achse. Lass die Zahnräder ineinandergreifen und halte den Balken bis zum Ende von Schritt 30 senkrecht."]
+        text: ["Bring the jaws partway together as shown and hold the 9L beam upright with its four empty holes at the bottom. Slide hole 3 from the bottom onto the 8L axle. Mesh the gears and hold the beam upright through step 30.", "Før kjevene litt sammen som vist og hold 9L-bjelken loddrett med de fire tomme hullene nederst. Skyv hull 3 nedenfra inn på 8L-akselen. La tannhjulene gripe inn i hverandre og hold bjelken loddrett til og med trinn 30.", "Частично сведите губки, как на рисунке, и держите балку 9L вертикально, четырьмя свободными отверстиями вниз. Наденьте её третьим отверстием снизу на ось 8L. Сцепите шестерни и держите балку вертикально до конца шага 30.", "Schiebe die Backen wie im Bild ein Stück zusammen und halte den 9L-Balken senkrecht mit den vier freien Löchern unten. Schiebe Loch 3 von unten auf die 8L-Achse. Lass die Zahnräder ineinandergreifen und halte den Balken bis zum Ende von Schritt 30 senkrecht."]
       - plate: sh3ll-game-28
         text: ["Slide the red bush up to the long beam. Leave room to turn.", "Skyv den røde bøssingen inn til den lange bjelken. La den kunne dreie.", "Придвиньте красную втулку к длинной балке. Оставьте зазор для вращения.", "Schiebe die rote Buchse bis zum langen Balken. Lass etwas Spiel."]
       - plate: sh3ll-game-29
@@ -238,7 +238,7 @@ sh3ll-game:
       - plate: sh3ll-game-118
         text: ["Take a 4L axle with a stop. Hold the stop at the bottom.", "Ta en 4L-aksel med stopp. Hold stoppen nederst.", "Возьмите ось 4L с упором. Держите упором вниз.", "Nimm eine 4L-Achse mit Anschlag. Halte den Anschlag unten."]
       - plate: sh3ll-game-119
-        text: ["Lower a 15-hole beam onto the axle through hole 8.", "Tre en bjelke med 15 hull på akselen gjennom hull 8.", "Наденьте балку на 15 отверстий на ось через отверстие 8.", "Stecke einen 15er-Balken mit Loch 8 auf die Achse."]
+        text: ["Lower a 15-hole beam onto the axle through hole 8. Keep the axle stop on the table until you fit the gear in step 122.", "Tre en bjelke med 15 hull på akselen gjennom hull 8. La akselstoppen hvile på bordet til du setter på tannhjulet i trinn 122.", "Наденьте балку на 15 отверстий на ось через отверстие 8. Держите упор оси на столе, пока не установите шестерню на шаге 122.", "Stecke einen 15er-Balken mit Loch 8 auf die Achse. Lass den Achsanschlag auf dem Tisch, bis du in Schritt 122 das Zahnrad aufsteckst."]
       - plate: sh3ll-game-120
         text: ["Put black pins in holes 7 and 9 beside the axle.", "Sett svarte pinner i hull 7 og 9 ved akselen.", "Вставьте чёрные штифты в отверстия 7 и 9 рядом с осью.", "Stecke schwarze Stifte in Loch 7 und 9 neben der Achse."]
       - plate: sh3ll-game-121
@@ -262,7 +262,7 @@ sh3ll-game:
       - plate: sh3ll-game-130
         text: ["Take a 4L axle with a stop. Hold the stop at the bottom.", "Ta en 4L-aksel med stopp. Hold stoppen nederst.", "Возьмите ось 4L с упором. Держите упором вниз.", "Nimm eine 4L-Achse mit Anschlag. Halte den Anschlag unten."]
       - plate: sh3ll-game-131
-        text: ["Lower a 15-hole beam onto the axle through hole 8.", "Tre en bjelke med 15 hull på akselen gjennom hull 8.", "Наденьте балку на 15 отверстий на ось через отверстие 8.", "Stecke einen 15er-Balken mit Loch 8 auf die Achse."]
+        text: ["Lower a 15-hole beam onto the axle through hole 8. Keep the axle stop on the table until you fit the gear in step 134.", "Tre en bjelke med 15 hull på akselen gjennom hull 8. La akselstoppen hvile på bordet til du setter på tannhjulet i trinn 134.", "Наденьте балку на 15 отверстий на ось через отверстие 8. Держите упор оси на столе, пока не установите шестерню на шаге 134.", "Stecke einen 15er-Balken mit Loch 8 auf die Achse. Lass den Achsanschlag auf dem Tisch, bis du in Schritt 134 das Zahnrad aufsteckst."]
       - plate: sh3ll-game-132
         text: ["Put black pins in holes 7 and 9 beside the axle.", "Sett svarte pinner i hull 7 og 9 ved akselen.", "Вставьте чёрные штифты в отверстия 7 и 9 рядом с осью.", "Stecke schwarze Stifte in Loch 7 und 9 neben der Achse."]
       - plate: sh3ll-game-133

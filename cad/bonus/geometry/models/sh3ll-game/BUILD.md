@@ -416,13 +416,13 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 [PDF 10](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=10)
 
-**EN** · Close the jaws and hold the 9L beam upright with its four empty holes at the bottom. Slide hole 3 from the bottom onto the 8L axle. Mesh the gears and hold the beam upright through step 30.
+**EN** · Bring the jaws partway together as shown and hold the 9L beam upright with its four empty holes at the bottom. Slide hole 3 from the bottom onto the 8L axle. Mesh the gears and hold the beam upright through step 30.
 
-**NB** · Lukk kloa og hold 9L-bjelken loddrett med de fire tomme hullene nederst. Skyv hull 3 nedenfra inn på 8L-akselen. La tannhjulene gripe inn i hverandre og hold bjelken loddrett til og med trinn 30.
+**NB** · Før kjevene litt sammen som vist og hold 9L-bjelken loddrett med de fire tomme hullene nederst. Skyv hull 3 nedenfra inn på 8L-akselen. La tannhjulene gripe inn i hverandre og hold bjelken loddrett til og med trinn 30.
 
-**RU** · Сомкните захват и держите балку 9L вертикально, четырьмя свободными отверстиями вниз. Наденьте её третьим отверстием снизу на ось 8L. Сцепите шестерни и держите балку вертикально до конца шага 30.
+**RU** · Частично сведите губки, как на рисунке, и держите балку 9L вертикально, четырьмя свободными отверстиями вниз. Наденьте её третьим отверстием снизу на ось 8L. Сцепите шестерни и держите балку вертикально до конца шага 30.
 
-**DE** · Schließe die Backen und halte den 9L-Balken senkrecht mit den vier freien Löchern unten. Schiebe Loch 3 von unten auf die 8L-Achse. Lass die Zahnräder ineinandergreifen und halte den Balken bis zum Ende von Schritt 30 senkrecht.
+**DE** · Schiebe die Backen wie im Bild ein Stück zusammen und halte den 9L-Balken senkrecht mit den vier freien Löchern unten. Schiebe Loch 3 von unten auf die 8L-Achse. Lass die Zahnräder ineinandergreifen und halte den Balken bis zum Ende von Schritt 30 senkrecht.
 
 ![SH3LL Game (EV3 GAME) · 27](steps/sh3ll-game-27.png)
 
@@ -1776,13 +1776,13 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 [PDF 36](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=36) · 1 × `32278:0`
 
-**EN** · Lower a 15-hole beam onto the axle through hole 8.
+**EN** · Lower a 15-hole beam onto the axle through hole 8. Keep the axle stop on the table until you fit the gear in step 122.
 
-**NB** · Tre en bjelke med 15 hull på akselen gjennom hull 8.
+**NB** · Tre en bjelke med 15 hull på akselen gjennom hull 8. La akselstoppen hvile på bordet til du setter på tannhjulet i trinn 122.
 
-**RU** · Наденьте балку на 15 отверстий на ось через отверстие 8.
+**RU** · Наденьте балку на 15 отверстий на ось через отверстие 8. Держите упор оси на столе, пока не установите шестерню на шаге 122.
 
-**DE** · Stecke einen 15er-Balken mit Loch 8 auf die Achse.
+**DE** · Stecke einen 15er-Balken mit Loch 8 auf die Achse. Lass den Achsanschlag auf dem Tisch, bis du in Schritt 122 das Zahnrad aufsteckst.
 
 ![SH3LL Game (EV3 GAME) · 119](steps/sh3ll-game-119.png)
 
@@ -1948,13 +1948,13 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 [PDF 36](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=36) · 1 × `32278:0`
 
-**EN** · Lower a 15-hole beam onto the axle through hole 8.
+**EN** · Lower a 15-hole beam onto the axle through hole 8. Keep the axle stop on the table until you fit the gear in step 134.
 
-**NB** · Tre en bjelke med 15 hull på akselen gjennom hull 8.
+**NB** · Tre en bjelke med 15 hull på akselen gjennom hull 8. La akselstoppen hvile på bordet til du setter på tannhjulet i trinn 134.
 
-**RU** · Наденьте балку на 15 отверстий на ось через отверстие 8.
+**RU** · Наденьте балку на 15 отверстий на ось через отверстие 8. Держите упор оси на столе, пока не установите шестерню на шаге 134.
 
-**DE** · Stecke einen 15er-Balken mit Loch 8 auf die Achse.
+**DE** · Stecke einen 15er-Balken mit Loch 8 auf die Achse. Lass den Achsanschlag auf dem Tisch, bis du in Schritt 134 das Zahnrad aufsteckst.
 
 ![SH3LL Game (EV3 GAME) · 131](steps/sh3ll-game-131.png)
 
