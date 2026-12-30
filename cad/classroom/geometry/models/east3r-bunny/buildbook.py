@@ -55,6 +55,8 @@ def export(plan, parts):
                 row['parts'] = (row['parts'] + ' ' + design + '-0:1').strip()
         count = len(plan['sections'].get(step['id'], []))
         count += sum(len(ends(route, step['id'])) for route in plan['routes'].values())
+        if step['id'] == 'thread':
+            count += 1
         if count:
             row['detail'] = count
     return data
@@ -66,6 +68,32 @@ def save(image, path):
 
 
 def section(items, detail):
+    import draw
+    from PIL import Image
+    from assembly import shift
+    if detail not in ([255, 1, 253], [37, 29, 254]):
+        return depth(items, detail)
+    # Compare the operating position with the gear pushed out to the stop.
+    canvas = Image.new('RGB', (1020, 388), 'white')
+    for wrong in (False, True):
+        scene = dict(items)
+        key = detail[-1]
+        name, colour, matrix = items[key]
+        movement = matrix[:3, 2] * (10 if wrong else 0)
+        scene[key] = name, colour, shift(*movement) @ matrix
+        if key == 253:
+            panel = draw.straight([(*scene[i], True) for i in (255, 253)],
+                                  [0, 0, -1], 496, 338, up=-items[255][2][:3, 1])
+        else:
+            panel = depth(scene, detail)
+            panel.thumbnail((496, 338))
+        left = 510 * int(wrong)
+        canvas.paste(panel, (left + (510 - panel.width)//2, 48 + (338 - panel.height)//2))
+        draw.tick(canvas, not wrong, xy=(left + 6, 6))
+    return canvas
+
+
+def depth(items, detail):
     """Show the seated connector at full scale through the receiving parts."""
     import numpy as np
     shaft, *seats = detail
@@ -250,6 +278,9 @@ def render(plan, parts, frames, dest, numbers, cover):
                 panel = plates.connector_detail(route, items)
                 for side in ends(route, key):
                     details.append(panel.crop((side*panel.width//2, 0, (1+side)*panel.width//2, panel.height)))
+            if key == 'thread':
+                detail = draw.step(file, n, before, [], [-.6, -1, .74], arrows=[], **(options | {'tags': []}))
+                details.append(detail)
             save(picture, dest/f'{n}.webp')
             for j, detail in enumerate(details, 1):
                 save(detail, dest/f'{n}-d{j if j > 1 else ""}.webp')
