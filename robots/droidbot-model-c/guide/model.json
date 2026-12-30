@@ -1838,10 +1838,10 @@
     },
     {
       "text": [
-        "Model files → dock.py.\nEmpty sockets, box tested per PYTHON.md 5 cm ahead.\nRun and tap centre.",
-        "Modellfiler → dock.py.\nTomme uttak, eske testet som i PYTHON.md 5 cm foran.\nKjør og trykk i midten.",
-        "Файлы модели → dock.py.\nГнёзда пусты, коробка после проверки по PYTHON.md в 5 см.\nПуск, нажмите центр.",
-        "Modelldateien → dock.py.\nBuchsen leer, geprüfter Karton (PYTHON.md) 5 cm davor.\nStart, Mitte drücken."
+        "Model files below → dock.py.\nBrick Studio → Open code.\nEmpty sockets, PYTHON.md test box 5 cm ahead.",
+        "Modellfiler nederst → dock.py.\nBrick Studio → Åpne kode.\nTomme uttak, testeske fra PYTHON.md 5 cm foran.",
+        "Внизу «Файлы модели» → dock.py.\nBrick Studio → «Открыть код».\nГнёзда пусты, коробка по PYTHON.md в 5 см.",
+        "Modelldateien unten → dock.py.\nBrick Studio → Code öffnen.\nBuchsen leer, Testkarton (PYTHON.md) 5 cm davor."
       ],
       "parts": ""
     }
