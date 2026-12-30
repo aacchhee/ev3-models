@@ -128,7 +128,7 @@
 0 !BRICKSTUDIO ID 45
 1 1 100 -180 0 -1 0 0 0 -1 0 0 0 1 6558.dat
 0 STEP
-0 // 18 | PDF 17-17 | From behind, push a dark grey 5.5L axle through hole 3 of the beam, counted from the end by the motor socket. The long end goes in first. The stop ends up in the beam.
+0 // 18 | PDF 17-17 | From behind, push a dark grey 5.5L axle through hole 3 of the beam, counted from the end by the motor socket. The long end goes in first. Push it in up to its stop.
 0 !BRICKSTUDIO ID 46
 1 72 105 -200 0 1 0 0 0 1 0 0 0 1 32209.dat
 0 STEP
@@ -158,7 +158,7 @@
 0 !BRICKSTUDIO ID 54
 1 0 120 -160 0 0 1 0 0 0 1 1 0 0 40490.dat
 0 STEP
-0 // 24 | PDF 21-21 | Slide a black gear with 36 teeth onto the axle. It must turn easily.
+0 // 24 | PDF 21-21 | Slide a black gear with 36 teeth onto the axle, its two round holes in line with the 9L beam. It must turn easily.
 0 !BRICKSTUDIO ID 55
 1 0 140 -200 0 0 0 1 1 0 0 0 1 0 32498.dat
 0 STEP
@@ -300,7 +300,7 @@
 0 !BRICKSTUDIO ID 104
 1 4 40 -120 0 0 0 1 0 -1 0 1 0 0 42003.dat
 0 STEP
-0 // 45 | PDF 36-36 | Turn the robot around. Press the post of the grey frame onto the two red pins that stick out of the motor. The T beam points up and to the rear.
+0 // 45 | PDF 36-36 | Turn the robot around. Press the post of the grey frame onto the two red pins that stick out of the motor. The T beam points up and sits at the rear.
 0 STEP
 0 // 46 | PDF 36-36 | Press the two free pins of the grey block into the side of the rear grey frame.
 0 STEP
@@ -326,7 +326,7 @@
 0 !BRICKSTUDIO ID 111
 1 1 -100 -180 0 1 0 0 0 1 0 0 0 1 6558.dat
 0 STEP
-0 // 51 | PDF 39-39 | From behind, push a dark grey 5.5L axle through hole 3 of the beam, counted from the end by the motor socket. The long end goes in first. The stop ends up in the beam.
+0 // 51 | PDF 39-39 | From behind, push a dark grey 5.5L axle through hole 3 of the beam, counted from the end by the motor socket. The long end goes in first. Push it in up to its stop.
 0 !BRICKSTUDIO ID 112
 1 72 -105 -200 0 -1 0 0 0 -1 0 0 0 1 32209.dat
 0 STEP
@@ -356,7 +356,7 @@
 0 !BRICKSTUDIO ID 120
 1 0 -120 -160 0 0 1 0 0 0 1 1 0 0 40490.dat
 0 STEP
-0 // 57 | PDF 43-43 | Slide a black gear with 36 teeth onto the axle. It must turn easily.
+0 // 57 | PDF 43-43 | Slide a black gear with 36 teeth onto the axle, its two round holes in line with the 9L beam. It must turn easily.
 0 !BRICKSTUDIO ID 121
 1 0 -140 -200 0 0 0 -1 1 0 0 0 -1 0 32498.dat
 0 STEP
@@ -762,7 +762,7 @@
 0 STEP
 0 // 119 | PDF 81-81 | Press this beam from below onto the two long blue pins and the black pin, holes 3, 7 and 11.
 0 STEP
-0 // 120 | PDF 82-82 | Lower the neck onto the robot, sensor to the front. Fit a red pin and a long blue pin into each motor. Keep the red blocks free. The two short blue pins go into the 13L beam behind.
+0 // 120 | PDF 82-82 | First lead the free end of cable A forwards between the two neck posts, above the 13L beam of the neck. Lower the neck, sensor to the front, and fit a red pin and a long blue pin into each motor. The red blocks must still move freely. The two short blue pins go into the 13L beam at the back of the robot.
 0 STEP
 0 // 121 | PDF 82-82 | Pull the four red pins with stop outwards by one hole: two at the front uprights, two at the T beams on top. They will hold the EV3 later.
 0 STEP

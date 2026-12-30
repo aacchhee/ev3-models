@@ -6,6 +6,7 @@
   "Martyn Boogaarts · LEGO · © 2013 Martyn Boogaarts. Brick Studio перерисовала шаги, изменила порядок, выбрала порт A для среднего мотора, изменила пути кабелей и показала замену батареек. Детали LDraw.org (CC BY 2.0 и 4.0).",
   "Martyn Boogaarts · LEGO · © 2013 Martyn Boogaarts. Brick Studio zeichnete die Schritte neu, änderte die Reihenfolge, wählte Anschluss A für den mittleren Motor, verlegte Kabel neu und ergänzte den Batteriewechsel. Teile von LDraw.org (CC BY 2.0 und 4.0)."
  ],
+ "license": "https://creativecommons.org/licenses/by-sa/4.0/",
  "extra": [
   [
    "Change the batteries",
@@ -176,10 +177,10 @@
   },
   {
    "text": [
-    "From behind, push a dark grey 5.5L axle through hole 3 of the beam, counted from the end by the motor socket.\nThe long end goes in first.\nThe stop ends up in the beam.",
-    "Skyv en mørkegrå 5,5L-aksel bakfra gjennom hull 3 i bjelken, talt fra enden ved motorkontakten.\nDen lange enden går inn først.\nStoppet havner i bjelken.",
-    "Сзади проденьте тёмно-серую ось 5,5L через отверстие 3 балки, считая от конца у разъёма мотора.\nДлинный конец идёт первым.\nУпор остаётся в балке.",
-    "Schiebe von hinten eine dunkelgraue 5,5L-Achse durch Loch 3 des Trägers, vom Ende an der Motorbuchse gezählt.\nDas lange Ende geht zuerst hinein.\nDer Anschlag sitzt am Ende im Träger."
+    "From behind, push a dark grey 5.5L axle through hole 3 of the beam, counted from the end by the motor socket.\nThe long end goes in first.\nPush it in up to its stop.",
+    "Skyv en mørkegrå 5,5L-aksel bakfra gjennom hull 3 i bjelken, talt fra enden ved motorkontakten.\nDen lange enden går inn først.\nSkyv den inn til stoppet.",
+    "Сзади проденьте тёмно-серую ось 5,5L через отверстие 3 балки, считая от конца у разъёма мотора.\nДлинный конец идёт первым.\nВставьте её до упора.",
+    "Schiebe von hinten eine dunkelgraue 5,5L-Achse durch Loch 3 des Trägers, vom Ende an der Motorbuchse gezählt.\nDas lange Ende geht zuerst hinein.\nSchiebe sie bis zum Anschlag hinein."
    ],
    "parts": "32209-72:1",
    "detail": 2
@@ -196,10 +197,10 @@
   },
   {
    "text": [
-    "Push two black pins into a 3L beam.\nPush a long blue pin into its third hole from the same side, long end first.\nPress the T-beam onto the two black pins only. Leave both ends of the blue pin free.",
-    "Skyv to svarte pinner inn i en 3L-bjelke.\nSkyv en lang blå pinne inn i det tredje hullet fra samme side, den lange enden først.\nTrykk T-bjelken bare på de to svarte pinnene. La begge endene på den blå pinnen være fri.",
-    "Вставьте два чёрных штифта в балку 3L.\nВ третье отверстие вставьте с той же стороны длинный синий штифт длинным концом.\nНаденьте Т-образную балку только на два чёрных штифта. Оставьте оба конца синего штифта свободными.",
-    "Stecke zwei schwarze Stifte in einen 3L-Träger.\nStecke von derselben Seite einen langen blauen Stift in das dritte Loch, langes Ende zuerst.\nDrücke den T-Balken nur auf die beiden schwarzen Stifte. Lass beide Enden des blauen Stifts frei."
+    "Push two black pins into a 3L beam.\nPush a long blue pin into its third hole from the same side, long end first.\nPress the T-beam onto the two black pins only.\nLeave both ends of the blue pin free.",
+    "Skyv to svarte pinner inn i en 3L-bjelke.\nSkyv en lang blå pinne inn i det tredje hullet fra samme side, den lange enden først.\nTrykk T-bjelken bare på de to svarte pinnene.\nLa begge endene på den blå pinnen være fri.",
+    "Вставьте два чёрных штифта в балку 3L.\nВ третье отверстие вставьте с той же стороны длинный синий штифт длинным концом.\nНаденьте Т-образную балку только на два чёрных штифта.\nОставьте оба конца синего штифта свободными.",
+    "Stecke zwei schwarze Stifte in einen 3L-Träger.\nStecke von derselben Seite einen langen blauen Stift in das dritte Loch, langes Ende zuerst.\nDrücke den T-Balken nur auf die beiden schwarzen Stifte.\nLass beide Enden des blauen Stifts frei."
    ],
    "parts": "2780-0:2 32523-0:1 60484-0:1 6558-1:1"
   },
@@ -233,10 +234,10 @@
   },
   {
    "text": [
-    "Slide a black gear with 36 teeth onto the axle.\nIt must turn easily.",
-    "Skyv et svart tannhjul med 36 tenner på akselen.\nDet skal snurre lett.",
-    "Наденьте на ось чёрную шестерню с 36 зубьями.\nОна должна легко вращаться.",
-    "Schiebe ein schwarzes Zahnrad mit 36 Zähnen auf die Achse.\nEs muss sich leicht drehen."
+    "Slide a black gear with 36 teeth onto the axle, its two round holes in line with the 9L beam.\nIt must turn easily.",
+    "Skyv et svart tannhjul med 36 tenner på akselen, med de to runde hullene på linje med 9L-bjelken.\nDet skal snurre lett.",
+    "Наденьте на ось чёрную шестерню с 36 зубьями так, чтобы два её круглых отверстия шли вдоль балки 9L.\nОна должна легко вращаться.",
+    "Schiebe ein schwarzes Zahnrad mit 36 Zähnen auf die Achse, die zwei runden Löcher in einer Linie mit dem 9L-Träger.\nEs muss sich leicht drehen."
    ],
    "parts": "32498-0:1",
    "detail": 1
@@ -435,7 +436,7 @@
   },
   {
    "text": [
-    "Turn the robot around.\nPress the post of the grey frame onto the two red pins that stick out of the motor.\nThe T beam points up and to the rear.",
+    "Turn the robot around.\nPress the post of the grey frame onto the two red pins that stick out of the motor.\nThe T beam points up and sits at the rear.",
     "Snu roboten.\nTrykk stolpen på den grå rammen på de to røde pinnene som stikker ut av motoren.\nT-bjelken peker opp og sitter bakerst.",
     "Поверните робота.\nНаденьте стойку серой рамы на два красных штифта, выступающих из мотора.\nТ-образная балка смотрит вверх и находится сзади.",
     "Drehe den Roboter um.\nDrücke den Pfosten des grauen Rahmens auf die zwei roten Stifte, die aus dem Motor ragen.\nDer T-Träger zeigt nach oben und sitzt hinten."
@@ -494,10 +495,10 @@
   },
   {
    "text": [
-    "From behind, push a dark grey 5.5L axle through hole 3 of the beam, counted from the end by the motor socket.\nThe long end goes in first.\nThe stop ends up in the beam.",
-    "Skyv en mørkegrå 5,5L-aksel bakfra gjennom hull 3 i bjelken, talt fra enden ved motorkontakten.\nDen lange enden går inn først.\nStoppet havner i bjelken.",
-    "Сзади проденьте тёмно-серую ось 5,5L через отверстие 3 балки, считая от конца у разъёма мотора.\nДлинный конец идёт первым.\nУпор остаётся в балке.",
-    "Schiebe von hinten eine dunkelgraue 5,5L-Achse durch Loch 3 des Trägers, vom Ende an der Motorbuchse gezählt.\nDas lange Ende geht zuerst hinein.\nDer Anschlag sitzt am Ende im Träger."
+    "From behind, push a dark grey 5.5L axle through hole 3 of the beam, counted from the end by the motor socket.\nThe long end goes in first.\nPush it in up to its stop.",
+    "Skyv en mørkegrå 5,5L-aksel bakfra gjennom hull 3 i bjelken, talt fra enden ved motorkontakten.\nDen lange enden går inn først.\nSkyv den inn til stoppet.",
+    "Сзади проденьте тёмно-серую ось 5,5L через отверстие 3 балки, считая от конца у разъёма мотора.\nДлинный конец идёт первым.\nВставьте её до упора.",
+    "Schiebe von hinten eine dunkelgraue 5,5L-Achse durch Loch 3 des Trägers, vom Ende an der Motorbuchse gezählt.\nDas lange Ende geht zuerst hinein.\nSchiebe sie bis zum Anschlag hinein."
    ],
    "parts": "32209-72:1",
    "detail": 1
@@ -514,10 +515,10 @@
   },
   {
    "text": [
-    "Push two black pins into a 3L beam.\nPush a long blue pin into its third hole from the same side, long end first.\nPress the T-beam onto the two black pins only. Leave both ends of the blue pin free.",
-    "Skyv to svarte pinner inn i en 3L-bjelke.\nSkyv en lang blå pinne inn i det tredje hullet fra samme side, den lange enden først.\nTrykk T-bjelken bare på de to svarte pinnene. La begge endene på den blå pinnen være fri.",
-    "Вставьте два чёрных штифта в балку 3L.\nВ третье отверстие вставьте с той же стороны длинный синий штифт длинным концом.\nНаденьте Т-образную балку только на два чёрных штифта. Оставьте оба конца синего штифта свободными.",
-    "Stecke zwei schwarze Stifte in einen 3L-Träger.\nStecke von derselben Seite einen langen blauen Stift in das dritte Loch, langes Ende zuerst.\nDrücke den T-Balken nur auf die beiden schwarzen Stifte. Lass beide Enden des blauen Stifts frei."
+    "Push two black pins into a 3L beam.\nPush a long blue pin into its third hole from the same side, long end first.\nPress the T-beam onto the two black pins only.\nLeave both ends of the blue pin free.",
+    "Skyv to svarte pinner inn i en 3L-bjelke.\nSkyv en lang blå pinne inn i det tredje hullet fra samme side, den lange enden først.\nTrykk T-bjelken bare på de to svarte pinnene.\nLa begge endene på den blå pinnen være fri.",
+    "Вставьте два чёрных штифта в балку 3L.\nВ третье отверстие вставьте с той же стороны длинный синий штифт длинным концом.\nНаденьте Т-образную балку только на два чёрных штифта.\nОставьте оба конца синего штифта свободными.",
+    "Stecke zwei schwarze Stifte in einen 3L-Träger.\nStecke von derselben Seite einen langen blauen Stift in das dritte Loch, langes Ende zuerst.\nDrücke den T-Balken nur auf die beiden schwarzen Stifte.\nLass beide Enden des blauen Stifts frei."
    ],
    "parts": "2780-0:2 32523-0:1 60484-0:1 6558-1:1"
   },
@@ -551,10 +552,10 @@
   },
   {
    "text": [
-    "Slide a black gear with 36 teeth onto the axle.\nIt must turn easily.",
-    "Skyv et svart tannhjul med 36 tenner på akselen.\nDet skal snurre lett.",
-    "Наденьте на ось чёрную шестерню с 36 зубьями.\nОна должна легко вращаться.",
-    "Schiebe ein schwarzes Zahnrad mit 36 Zähnen auf die Achse.\nEs muss sich leicht drehen."
+    "Slide a black gear with 36 teeth onto the axle, its two round holes in line with the 9L beam.\nIt must turn easily.",
+    "Skyv et svart tannhjul med 36 tenner på akselen, med de to runde hullene på linje med 9L-bjelken.\nDet skal snurre lett.",
+    "Наденьте на ось чёрную шестерню с 36 зубьями так, чтобы два её круглых отверстия шли вдоль балки 9L.\nОна должна легко вращаться.",
+    "Schiebe ein schwarzes Zahnrad mit 36 Zähnen auf die Achse, die zwei runden Löcher in einer Linie mit dem 9L-Träger.\nEs muss sich leicht drehen."
    ],
    "parts": "32498-0:1",
    "detail": 1
@@ -1080,7 +1081,7 @@
     "Press a third bent beam onto the near side: its long arm onto the two long blue pins, its short arm onto the 3L axle.\nBoth outer neck beams look the same.",
     "Trykk en tredje bøyd bjelke på fra denne siden: den lange armen på de to lange blå pinnene, den korte armen på 3L-akselen.\nBegge de ytre halsbjelkene er like.",
     "С ближней стороны наденьте третью изогнутую балку: длинным плечом на два длинных синих штифта, коротким на ось 3L.\nОбе наружные балки шеи выглядят одинаково.",
-    "Drücke einen dritten gebogenen Träger auf die vordere Seite: den langen Arm auf die zwei langen blauen Stifte, den kurzen Arm auf die 3L-Achse.\nBeide äußeren Halsträger sehen gleich aus."
+    "Drücke einen dritten gebogenen Träger auf die dir zugewandte Seite: den langen Arm auf die zwei langen blauen Stifte, den kurzen Arm auf die 3L-Achse.\nBeide äußeren Halsträger sehen gleich aus."
    ],
    "parts": "32271-0:1",
    "detail": 2
@@ -1155,13 +1156,13 @@
   },
   {
    "text": [
-    "Lower the neck onto the robot, sensor to the front.\nFit a red pin and a long blue pin into each motor.\nKeep the red blocks free.\nThe two short blue pins go into the 13L beam behind.",
-    "Senk halsen ned på roboten med sensoren frem.\nSett en rød og en lang blå pinne i hver motor.\nLa de røde klossene bevege seg fritt.\nDe to korte blå pinnene går inn i 13L-bjelken bak.",
-    "Опустите шею на робота датчиком вперёд.\nВставьте в каждый мотор красный и длинный синий штифты.\nКрасные блоки должны двигаться свободно.\nДва коротких синих штифта входят в балку 13L сзади.",
-    "Senke den Hals auf den Roboter, Sensor nach vorn.\nStecke je einen roten und einen langen blauen Stift in jeden Motor.\nDie roten Blöcke bleiben beweglich.\nDie zwei kurzen blauen Stifte kommen in den 13L-Träger dahinter."
+    "First lead the free end of cable A forwards between the two neck posts, above the 13L beam of the neck.\nLower the neck, sensor to the front, and fit a red pin and a long blue pin into each motor.\nThe red blocks must still move freely.\nThe two short blue pins go into the 13L beam at the back of the robot.",
+    "Før først den frie enden av kabel A fremover mellom de to stolpene på halsen, over halsens 13L-bjelke.\nSenk halsen med sensoren frem, og sett en rød og en lang blå pinne i hver motor.\nDe røde klossene skal fortsatt kunne bevege seg fritt.\nDe to korte blå pinnene går inn i 13L-bjelken bak på roboten.",
+    "Сначала проведите свободный конец кабеля A вперёд между двумя стойками шеи, над её балкой 13L.\nОпустите шею датчиком вперёд и вставьте в каждый мотор красный и длинный синий штифты.\nКрасные блоки должны двигаться свободно.\nДва коротких синих штифта входят в балку 13L сзади у робота.",
+    "Führe zuerst das freie Ende von Kabel A zwischen den zwei Stützen des Halses nach vorn, über den 13L-Träger des Halses.\nSenke den Hals, Sensor nach vorn, und stecke je einen roten und einen langen blauen Stift in jeden Motor.\nDie roten Blöcke müssen beweglich bleiben.\nDie zwei kurzen blauen Stifte kommen in den 13L-Träger hinten am Roboter."
    ],
    "parts": "",
-   "detail": 2
+   "detail": 3
   },
   {
    "text": [
@@ -1705,6 +1706,5 @@
    "parts": "",
    "optional": 1
   }
- ],
- "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+ ]
 }
