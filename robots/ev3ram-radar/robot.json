@@ -1,0 +1,9 @@
+{
+ "name": "Radar System",
+ "guide": "illustrated",
+ "model": "cad/licensed/geometry/models/ev3ram-radar/model.ldr",
+ "api": [
+  "ev3ram-radar"
+ ],
+ "boxedGuide": true
+}

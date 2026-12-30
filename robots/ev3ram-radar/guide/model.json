@@ -1,0 +1,636 @@
+{
+  "name": "Radar System",
+  "designer": "EV3 Robots and More",
+  "kit": 45544,
+  "lesson": "ev3ram-radar",
+  "ports": {
+    "A": "large",
+    "1": "color",
+    "2": "touch",
+    "4": "ultrasonic"
+  },
+  "optional": "",
+  "boxed": true,
+  "credit": [
+    "© 2014-2020 EV3 robots and more · © EV3 Robots and More · 2016 · Redrawn by Brick Studio. Core head on two bent beams. · LDraw.org CC BY 2.0 / 4.0 · CC BY-NC-SA 4.0",
+    "© 2014-2020 EV3 robots and more · © EV3 Robots and More · 2016 · Tegnet på nytt av Brick Studio. To vinkelbjelker bærer sensoren. · LDraw.org CC BY 2.0 / 4.0 · CC BY-NC-SA 4.0",
+    "© 2014-2020 EV3 robots and more · © EV3 Robots and More · 2016 · Перерисовано Brick Studio. Датчик на двух угловых балках. · LDraw.org CC BY 2.0 / 4.0 · CC BY-NC-SA 4.0",
+    "© 2014-2020 EV3 robots and more · © EV3 Robots and More · 2016 · Neu gezeichnet von Brick Studio. Zwei Winkelbalken tragen den Sensor. · LDraw.org CC BY 2.0 / 4.0 · CC BY-NC-SA 4.0"
+  ],
+  "use": [
+    [
+      "Draft. Build without power. Do not operate until the assembly and cable paths have been checked.",
+      "Utkast. Bygg uten strøm. Ikke start før montering og kabelføring er kontrollert.",
+      "Черновик. Собирайте без питания. До проверки сборки и проводов не включайте.",
+      "Entwurf. Stromlos bauen. Erst nach Prüfung von Aufbau und Kabelwegen betreiben."
+    ],
+    [
+      "Select a .py file under Model files. In Brick Studio choose Open code. Press and release the centre button to start. Press it again to stop.",
+      "Velg en .py-fil under Modellfiler. Velg Åpne kode i Brick Studio. Trykk på midtknappen og slipp for å starte. Trykk igjen for å stoppe.",
+      "Выберите файл .py в разделе «Файлы модели». В Brick Studio нажмите «Открыть код». Нажмите и отпустите центральную кнопку для запуска. Нажмите снова для остановки.",
+      "Wähle unter Modelldateien eine .py-Datei. Wähle in Brick Studio Code öffnen. Zum Start die Mitteltaste drücken und loslassen. Zum Stoppen erneut drücken."
+    ],
+    [
+      "Leave the 50 cm lead in a high loop behind the head. Turn by hand from −60° to +60°. Check slack at both ends and centre the head before every start.",
+      "Legg kabelen på 50 cm i en høy bue bak hodet. Drei for hånd fra −60° til +60°. Sjekk slakk i begge ender og still hodet i midten før hver start.",
+      "Сделайте высокую петлю из провода 50 см за головкой. Вручную поверните от −60° до +60°. Проверьте запас на краях и перед каждым стартом верните в центр.",
+      "Lege das 50-cm-Kabel in einem hohen Bogen hinter den Kopf. Von Hand von −60° bis +60° drehen. Spiel an beiden Enden prüfen und vor jedem Start zentrieren."
+    ],
+    [
+      "sweep.py draws 13 rays. alarm.py sounds for valid readings up to 25 cm. Both return through 30° to zero after a complete scan.",
+      "sweep.py tegner 13 stråler. alarm.py gir lyd ved gyldige målinger opptil 25 cm. Begge går tilbake via 30° til null etter fullført søk.",
+      "sweep.py рисует 13 лучей. alarm.py подаёт сигнал при достоверном измерении до 25 см. После полного прохода головка вернётся через 30° к нулю.",
+      "sweep.py zeichnet 13 Strahlen. alarm.py meldet gültige Werte bis 25 cm. Nach dem Durchlauf geht es über 30° zurück auf null."
+    ],
+    [
+      "measure.py shows angle and cm. Enable recording for A (degrees), index and cm at 100 ms for 45 s. Export CSV. Keep one settled sample at each index 0–12 and discard invalid ranges.",
+      "measure.py viser vinkel og cm. Logg A (grader), index og cm hvert 100 ms i 45 s. Eksporter CSV. Ta én stabil prøve per index 0–12 og forkast ugyldige avstander.",
+      "measure.py показывает угол и см. Записывайте A (градусы), index и cm каждые 100 мс в течение 45 с. Выгрузите CSV. Оставьте по одной установившейся точке на index 0–12, исключите неверные расстояния.",
+      "measure.py zeigt Winkel und cm. A (Grad), index und cm alle 100 ms für 45 s aufzeichnen. CSV exportieren. Pro index 0–12 einen ruhigen Messpunkt wählen und ungültige Abstände streichen."
+    ],
+    [
+      "Place a book 30 cm ahead. Compare the middle reading with the two beside it. Which ray sees the edge first?",
+      "Sett en bok 30 cm foran. Sammenlign midtmålet med nabomålene. Hvilken stråle finner kanten først?",
+      "Поставьте книгу в 30 см впереди. Сравните середину и соседние точки. Какой луч первым обнаружит край?",
+      "Stelle ein Buch 30 cm davor. Vergleiche die Mitte mit den beiden Nachbarwerten. Welcher Strahl erkennt zuerst die Kante?"
+    ]
+  ],
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "steps": [
+    {
+      "text": [
+        "Lay motor A on its side.",
+        "Legg motor A på siden.",
+        "Положите мотор A на бок.",
+        "Lege Motor A auf die Seite."
+      ],
+      "parts": "95658-71:1",
+      "chapter": [
+        "Motor stand",
+        "Motorfot",
+        "Стойка мотора",
+        "Motorständer"
+      ]
+    },
+    {
+      "text": [
+        "Slide the 3L beam between the mounting ears.",
+        "Skyv 3L-bjelken mellom festene.",
+        "Вставьте балку 3L между проушинами.",
+        "Schiebe den 3L-Balken zwischen die Laschen."
+      ],
+      "parts": "32523-0:1"
+    },
+    {
+      "text": [
+        "Push both long ends through the lower ears.",
+        "Skyv de lange endene gjennom de nedre festene.",
+        "Проденьте длинные концы через нижние проушины.",
+        "Stecke die langen Enden durch die unteren Laschen."
+      ],
+      "parts": "6558-1:2",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit from below.",
+        "Sett inn fra undersiden.",
+        "Вставьте снизу.",
+        "Von unten einsetzen."
+      ],
+      "parts": "32525-4:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit from below.",
+        "Sett inn fra undersiden.",
+        "Вставьте снизу.",
+        "Von unten einsetzen."
+      ],
+      "parts": "48989-71:2"
+    },
+    {
+      "text": [
+        "Fit from below.",
+        "Sett inn fra undersiden.",
+        "Вставьте снизу.",
+        "Von unten einsetzen."
+      ],
+      "parts": "48989-71:2"
+    },
+    {
+      "text": [
+        "Fit from the left.",
+        "Sett inn fra venstre.",
+        "Вставьте слева.",
+        "Von links einsetzen."
+      ],
+      "parts": "32525-4:1"
+    },
+    {
+      "text": [
+        "Fit from the right.",
+        "Sett inn fra høyre.",
+        "Вставьте справа.",
+        "Von rechts einsetzen."
+      ],
+      "parts": "32525-4:1"
+    },
+    {
+      "text": [
+        "Fit from above.",
+        "Sett inn fra oversiden.",
+        "Вставьте сверху.",
+        "Von oben einsetzen."
+      ],
+      "parts": "2780-0:2"
+    },
+    {
+      "text": [
+        "Match the coloured parts to the picture.",
+        "Legg de fargede delene som vist.",
+        "Расположите цветные детали по рисунку.",
+        "Lege die farbigen Teile wie im Bild an."
+      ],
+      "parts": "32524-0:1"
+    },
+    {
+      "text": [
+        "Fit from below.",
+        "Sett inn fra undersiden.",
+        "Вставьте снизу.",
+        "Von unten einsetzen."
+      ],
+      "parts": "2780-0:1"
+    },
+    {
+      "text": [
+        "Fit from below.",
+        "Sett inn fra undersiden.",
+        "Вставьте снизу.",
+        "Von unten einsetzen."
+      ],
+      "parts": "32184-4:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Lower the top bar onto both black pins.",
+        "Senk bjelken på begge svarte pinner.",
+        "Опустите планку на оба чёрных штифта.",
+        "Senke die Leiste auf beide schwarzen Stifte."
+      ],
+      "parts": "",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit the rechargeable pack or six AA cells first.",
+        "Sett inn batteripakken eller seks AA-batterier først.",
+        "Сначала вставьте аккумулятор или шесть батареек AA.",
+        "Setze zuerst den Akku oder sechs AA-Zellen ein."
+      ],
+      "parts": "95646-15:1",
+      "chapter": [
+        "EV3 and switches",
+        "EV3 og brytere",
+        "EV3 и кнопки",
+        "EV3 und Taster"
+      ]
+    },
+    {
+      "text": [
+        "Fit from below.",
+        "Sett inn fra undersiden.",
+        "Вставьте снизу.",
+        "Von unten einsetzen."
+      ],
+      "parts": "2780-0:2"
+    },
+    {
+      "text": [
+        "Fit from below.",
+        "Sett inn fra undersiden.",
+        "Вставьте снизу.",
+        "Von unten einsetzen."
+      ],
+      "parts": "2780-0:2"
+    },
+    {
+      "text": [
+        "Fit from below.",
+        "Sett inn fra undersiden.",
+        "Вставьте снизу.",
+        "Von unten einsetzen."
+      ],
+      "parts": "64179-71:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit from below.",
+        "Sett inn fra undersiden.",
+        "Вставьте снизу.",
+        "Von unten einsetzen."
+      ],
+      "parts": "2780-0:2"
+    },
+    {
+      "text": [
+        "Fit from below.",
+        "Sett inn fra undersiden.",
+        "Вставьте снизу.",
+        "Von unten einsetzen."
+      ],
+      "parts": "32524-0:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit from the right.",
+        "Sett inn fra høyre.",
+        "Вставьте справа.",
+        "Von rechts einsetzen."
+      ],
+      "parts": "2780-0:2"
+    },
+    {
+      "text": [
+        "Insert the short ends into the EV3. Leave 2L out.",
+        "Sett de korte endene i EV3. La 2L stikke ut.",
+        "Вставьте короткие концы в EV3. Оставьте 2L.",
+        "Stecke die kurzen Enden in den EV3. Lass 2L herausragen."
+      ],
+      "parts": "6558-1:2",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit from the left.",
+        "Sett inn fra venstre.",
+        "Вставьте слева.",
+        "Von links einsetzen."
+      ],
+      "parts": "32523-0:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit from the left.",
+        "Sett inn fra venstre.",
+        "Вставьте слева.",
+        "Von links einsetzen."
+      ],
+      "parts": "95650-71:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Insert the short ends into the EV3. Leave 2L out.",
+        "Sett de korte endene i EV3. La 2L stikke ut.",
+        "Вставьте короткие концы в EV3. Оставьте 2L.",
+        "Stecke die kurzen Enden in den EV3. Lass 2L herausragen."
+      ],
+      "parts": "6558-1:2",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit from the left.",
+        "Sett inn fra venstre.",
+        "Вставьте слева.",
+        "Von links einsetzen."
+      ],
+      "parts": "32524-0:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit from the left.",
+        "Sett inn fra venstre.",
+        "Вставьте слева.",
+        "Von links einsetzen."
+      ],
+      "parts": "95648-71:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit from the left.",
+        "Sett inn fra venstre.",
+        "Вставьте слева.",
+        "Von links einsetzen."
+      ],
+      "parts": "3673-71:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit from the left.",
+        "Sett inn fra venstre.",
+        "Вставьте слева.",
+        "Von links einsetzen."
+      ],
+      "parts": "42003-4:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit from the right.",
+        "Sett inn fra høyre.",
+        "Вставьте справа.",
+        "Von rechts einsetzen."
+      ],
+      "parts": "43093-1:2",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Align two lower pins and two upper axle ends. Slide the halves together.",
+        "Rett inn to pinner nederst og to akselender øverst. Skyv halvdelene sammen.",
+        "Совместите два нижних штифта и два верхних конца осей. Соедините половины.",
+        "Richte unten zwei Stifte und oben zwei Achsenden aus. Schiebe die Hälften zusammen."
+      ],
+      "parts": "",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit from above.",
+        "Sett inn fra oversiden.",
+        "Вставьте сверху.",
+        "Von oben einsetzen."
+      ],
+      "parts": "6558-1:2",
+      "chapter": [
+        "Swivel",
+        "Dreiefeste",
+        "Поворотный узел",
+        "Drehkopf"
+      ],
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit from above.",
+        "Sett inn fra oversiden.",
+        "Вставьте сверху.",
+        "Von oben einsetzen."
+      ],
+      "parts": "32523-0:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit from above.",
+        "Sett inn fra oversiden.",
+        "Вставьте сверху.",
+        "Von oben einsetzen."
+      ],
+      "parts": "32316-0:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit from above.",
+        "Sett inn fra oversiden.",
+        "Вставьте сверху.",
+        "Von oben einsetzen."
+      ],
+      "parts": "2780-0:2"
+    },
+    {
+      "text": [
+        "Fit from above.",
+        "Sett inn fra oversiden.",
+        "Вставьте сверху.",
+        "Von oben einsetzen."
+      ],
+      "parts": "32316-0:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit from above.",
+        "Sett inn fra oversiden.",
+        "Вставьте сверху.",
+        "Von oben einsetzen."
+      ],
+      "parts": "2780-0:1 6558-1:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Match the coloured parts to the picture.",
+        "Legg de fargede delene som vist.",
+        "Расположите цветные детали по рисунку.",
+        "Lege die farbigen Teile wie im Bild an."
+      ],
+      "parts": "32523-0:1"
+    },
+    {
+      "text": [
+        "Fit from above.",
+        "Sett inn fra oversiden.",
+        "Вставьте сверху.",
+        "Von oben einsetzen."
+      ],
+      "parts": "6558-1:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Press the end holes onto both pins.",
+        "Trykk endehullene på begge pinnene.",
+        "Наденьте крайние отверстия на штифты.",
+        "Drücke die Endlöcher auf beide Stifte."
+      ],
+      "parts": "",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit from above.",
+        "Sett inn fra oversiden.",
+        "Вставьте сверху.",
+        "Von oben einsetzen."
+      ],
+      "parts": "32523-0:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit from above.",
+        "Sett inn fra oversiden.",
+        "Вставьте сверху.",
+        "Von oben einsetzen."
+      ],
+      "parts": "2780-0:1"
+    },
+    {
+      "text": [
+        "Fit from above.",
+        "Sett inn fra oversiden.",
+        "Вставьте сверху.",
+        "Von oben einsetzen."
+      ],
+      "parts": "64178-71:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit from the left.",
+        "Sett inn fra venstre.",
+        "Вставьте слева.",
+        "Von links einsetzen."
+      ],
+      "parts": "2780-0:2",
+      "chapter": [
+        "Ultrasonic head",
+        "Ultralydhode",
+        "Ультразвуковая головка",
+        "Ultraschallkopf"
+      ]
+    },
+    {
+      "text": [
+        "Fit from the right.",
+        "Sett inn fra høyre.",
+        "Вставьте справа.",
+        "Von rechts einsetzen."
+      ],
+      "parts": "2780-0:2"
+    },
+    {
+      "text": [
+        "Fit from the left.",
+        "Sett inn fra venstre.",
+        "Вставьте слева.",
+        "Von links einsetzen."
+      ],
+      "parts": "32526-0:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit from the right.",
+        "Sett inn fra høyre.",
+        "Вставьте справа.",
+        "Von rechts einsetzen."
+      ],
+      "parts": "32526-0:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit from the front.",
+        "Sett inn fra forsiden.",
+        "Вставьте спереди.",
+        "Von vorne einsetzen."
+      ],
+      "parts": "95652-71:1"
+    },
+    {
+      "text": [
+        "Fit from the front.",
+        "Sett inn fra forsiden.",
+        "Вставьте спереди.",
+        "Von vorne einsetzen."
+      ],
+      "parts": "32523-0:2"
+    },
+    {
+      "text": [
+        "Fit from the left.",
+        "Sett inn fra venstre.",
+        "Вставьте слева.",
+        "Von links einsetzen."
+      ],
+      "parts": "3707-0:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit from the front.",
+        "Sett inn fra forsiden.",
+        "Вставьте спереди.",
+        "Von vorne einsetzen."
+      ],
+      "parts": "3713-4:2"
+    },
+    {
+      "text": [
+        "Fit from the left.",
+        "Sett inn fra venstre.",
+        "Вставьте слева.",
+        "Von links einsetzen."
+      ],
+      "parts": "3707-0:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit from the left.",
+        "Sett inn fra venstre.",
+        "Вставьте слева.",
+        "Von links einsetzen."
+      ],
+      "parts": "32123a-14:2",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit from the right.",
+        "Sett inn fra høyre.",
+        "Вставьте справа.",
+        "Von rechts einsetzen."
+      ],
+      "parts": "32123a-14:2",
+      "detail": 1
+    },
+    {
+      "text": [
+        "25 cm to 2. Keep the latch clear.",
+        "25 cm til 2. Hold låsefliken fri.",
+        "Кабель 25 см в порт 2. Оставьте доступ к защёлке.",
+        "25 cm an 2. Lass die Rastnase frei."
+      ],
+      "parts": "11145-0:1",
+      "chapter": [
+        "Wiring",
+        "Kabler",
+        "Кабели",
+        "Kabel"
+      ]
+    },
+    {
+      "text": [
+        "25 cm to 1. Keep the latch clear.",
+        "25 cm til 1. Hold låsefliken fri.",
+        "Кабель 25 см в порт 1. Оставьте доступ к защёлке.",
+        "25 cm an 1. Lass die Rastnase frei."
+      ],
+      "parts": "11145-0:1"
+    },
+    {
+      "text": [
+        "35 cm to A. Keep the latch clear.",
+        "35 cm til A. Hold låsefliken fri.",
+        "Кабель 35 см в порт A. Оставьте доступ к защёлке.",
+        "35 cm an A. Lass die Rastnase frei."
+      ],
+      "parts": "11146-0:1"
+    },
+    {
+      "text": [
+        "50 cm → 4. Centre the head. Leave a tall loop behind it. Check both limits by hand.",
+        "50 cm → 4. Still hodet i midten. La kabelen gå i en høy bue bak. Prøv begge ytterstillingene for hånd.",
+        "50 см → 4. Поставьте головку в центр. Оставьте сзади высокую петлю. Проверьте оба края вручную.",
+        "50 cm → 4. Kopf zentrieren. Kabel in hohem Bogen nach hinten legen. Beide Endlagen von Hand prüfen."
+      ],
+      "parts": "11147-0:1",
+      "detail": 2
+    }
+  ]
+}

@@ -2,7 +2,8 @@
 
 from builders import (
     CandyMachine, CardDispenser, CardShuffler, ClockTwo, DroidBotModelC, EggDecorator,
-    EggDecoratorCore, FormulaEV3, LavaR3x, Rudolph, Sk3tchBot, Snatch3r)
+    EggDecoratorCore, Ev3RamRadar, FormulaEV3,
+    LavaR3x, Rudolph, Sk3tchBot, Snatch3r)
 from robot import brick_lesson
 
 
@@ -117,7 +118,16 @@ def nod(r):
     r.tilt(6)
 
 
+@brick_lesson(robot=Ev3RamRadar)
+def ev3ram_radar(r):
+    if r.pressed(2):
+        r.signal_switch()
+    else:
+        r.wait(0.1)
+
+
 def cases(demo):
+    yield "ev3ram-radar", demo(ev3ram_radar, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-radar-system/", "Show a green light for the touch input", {2: (16, [1])})
     yield "ev3ram-clock-2", demo(fifty_seconds, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-clock-2-0/",
                                  "Advance the hands by 50 seconds", buttons=(2,))
     yield "droidbot-model-c", demo(test_sockets, "https://flltutorials.com/en/robotgame/building/one%20kit%20build/2018/06/18/DroidBot-Model-C.html",
