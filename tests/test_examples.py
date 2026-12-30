@@ -84,7 +84,7 @@ class Examples(unittest.TestCase):
         self.assertEqual(tool("storm", 1), [-25, 25])
         self.assertEqual(tool("snake", 8), [20, -20])
         self.assertEqual(tool("scorpion", 8), [-20, 20])
-        self.assertEqual(tool("dinosaur", 1), [15, -15])
+        self.assertEqual(tool("dinosaur", 1), [-15, 15])
         self.assertEqual(tool("distance-motor", 1), [-30, -30, 30, 30, -30])
         self.assertEqual([e[4] for e in replay("explore").events if e[0] == "sync" and e[4]],
                          [-200, 200])

@@ -103,6 +103,27 @@ class BonusBuilds(TestCase):
             events, _, _ = simulate(robots.dinosaur(), inputs={1: (16, [0]), 4: (33, [key] + [0] * 9)})
             self.assertEqual([e[3:5] for e in events if e[0] == "sync"], [expected])
 
+    def test_dinor3x_opens_its_jaw_downwards(self):
+        """A positive turn is clockwise when you look at the hub, which is on the -z side of the medium motor."""
+        rows = [line.split() for line in (CAD / "dinor3x/model.ldr").read_text(encoding="utf8").splitlines()]
+        def at(name):
+            row, = [row for row in rows if row[:1] == ["1"] and row[14] == name]
+            return [float(v) for v in row[2:5]], [float(v) for v in row[5:14]]
+        (motor, turn), (pinion, _), (gear, _) = at("99455.dat"), at("6589.dat"), at("32198a.dat")
+        axis = turn[2], turn[5], turn[8]
+        self.assertEqual((axis, pinion[:2], gear[1]), ((0, 0, -1), motor[:2], motor[1]))
+        # The pinion meets the bigger gear beside its own shaft, at the rear rim. LDraw's y points down.
+        self.assertLess(pinion[2], gear[2])
+        front = -axis[2] * (gear[0] - pinion[0])
+        # The jaw hangs in front of the shaft, at the same height.
+        jaw = [float(row[4]) for row in rows if row[14:] == ["32184.dat"] and abs(float(row[3]) - gear[1]) < 10]
+        self.assertEqual([round(z) for z in sorted(jaw)], [280, 280, 360, 360])
+        self.assertLess(gear[2], min(jaw))
+        events, _, _ = simulate(snippet(robot_for("dinor3x"), ["r.open_jaw()", "r.close_jaw()"]))
+        opens, closes = (e[3] for e in events if e[0] == "step" and e[2] == 1)
+        self.assertGreater(opens * front, 0)
+        self.assertLess(closes * front, 0)
+
     def test_kraz3_follows_a_line_with_its_rear_sensor_ahead(self):
         rows = [line.split() for line in (CAD / "kraz3/model.ldr").read_text(encoding="utf8").splitlines()]
         spot = {row[14]: float(row[4]) for row in rows if row[:1] == ["1"]}

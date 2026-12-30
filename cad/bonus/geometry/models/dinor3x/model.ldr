@@ -278,7 +278,7 @@
 0 STEP
 0 // 33 | PDF 26-26 | Turn the model around. Press this beam on from the right. It goes onto the two blue pins of the right motor, the two black pins of the box and the front axle.
 0 STEP
-0 // 34 | PDF 27-27 | Point the inner crank back. In detail 1, push the long end of the tan axle through the rail into the hub. Fit the 2L crank pointing down and insert the tan pin from outside.
+0 // 34 | PDF 27-27 | Turn the model around and point the inner crank on the left side back. In detail 1, push the long end of the tan axle through the rail into the hub. Fit the 2L crank pointing down and insert the tan pin from outside.
 0 !BRICKSTUDIO ID 105
 1 0 -120 0 0 0 1 0 0 0 1 1 0 0 60483.dat
 0 !BRICKSTUDIO ID 106
@@ -286,7 +286,7 @@
 0 !BRICKSTUDIO ID 107
 1 19 -140 20 0 -1 0 0 0 1 0 0 0 -1 32556a.dat
 0 STEP
-0 // 35 | PDF 28-28 | Point the inner crank back. In detail 1, push the long end of the tan axle through the rail into the hub. Fit the 2L crank pointing down and insert the tan pin from outside.
+0 // 35 | PDF 28-28 | Turn the model around and point the inner crank on the right side back. In detail 1, push the long end of the tan axle through the rail into the hub. Fit the 2L crank pointing down and insert the tan pin from outside.
 0 !BRICKSTUDIO ID 108
 1 0 120 0 0 0 1 0 0 0 1 1 0 0 60483.dat
 0 !BRICKSTUDIO ID 109
@@ -318,7 +318,7 @@
 0 !BRICKSTUDIO ID 120
 1 0 150 66.183295 38.302784 -1 0 0 0 1 0 0 0 -1 6628.dat
 0 STEP
-0 // 38 | PDF 30-30 | Slide the corner of the L beam onto the rear axle on the right side. Hole 6 of the 9L beam, counted from the grey pin, goes onto the tan crank pin.
+0 // 38 | PDF 30-30 | Slide the corner of the L beam onto the rear axle on the right side. Hole 6 of the 9L beam, counted from the grey pin, goes onto the tan crank pin. Hold the rocker on until the leg in step 57 locks it.
 0 STEP
 0 // 39 | PDF 31-31 | Join the long arm, 3L and 9L beams with the tan pin. Link both straight beams at hole 3 with a black pin. Insert the ball pin from outside.
 0 !BRICKSTUDIO ID 121
@@ -334,7 +334,7 @@
 0 !BRICKSTUDIO ID 126
 1 0 170 66.183295 -38.302784 -1 0 0 0 1 0 0 0 -1 6628.dat
 0 STEP
-0 // 40 | PDF 31-31 | Slide the corner of this L beam onto the front axle on the right side. Hole 6 of the 9L beam goes onto the same crank pin, outside the first rocker. The two rockers cross.
+0 // 40 | PDF 31-31 | Slide the corner of this L beam onto the front axle on the right side. Hole 6 of the 9L beam goes onto the same crank pin, outside the first rocker. The two rockers cross, and this one is loose until step 49.
 0 STEP
 0 // 41 | PDF 32-32 | Build the front right leg on the table. Insert the blue axle pin cross end first. Add the black pins beside it and at the short end.
 0 !BRICKSTUDIO ID 127
@@ -462,7 +462,7 @@
 0 !BRICKSTUDIO ID 171
 1 0 -150 66.183295 38.302784 1 0 0 0 1 0 0 0 1 6628.dat
 0 STEP
-0 // 60 | PDF 48-48 | Turn the model around. Slide the corner of the L beam onto the rear axle on the left side. Hole 6 of the 9L beam, counted from the grey pin, goes onto the tan crank pin.
+0 // 60 | PDF 48-48 | Turn the model around and slide the corner of the L beam onto the rear axle on the left side. Hole 6 of the 9L beam, counted from the grey pin, goes onto the tan crank pin. The rocker is loose until step 79.
 0 STEP
 0 // 61 | PDF 49-49 | Join the long arm, 3L and 9L beams with the tan pin. Link both straight beams at hole 3 with a black pin. Insert the ball pin from outside.
 0 !BRICKSTUDIO ID 172
@@ -478,7 +478,7 @@
 0 !BRICKSTUDIO ID 177
 1 0 -170 66.183295 -38.302784 1 0 0 0 1 0 0 0 1 6628.dat
 0 STEP
-0 // 62 | PDF 49-49 | Slide the corner of this L beam onto the front axle on the left side. Hole 6 of the 9L beam goes onto the same crank pin, outside the first rocker. The two rockers cross.
+0 // 62 | PDF 49-49 | Slide the corner of this L beam onto the front axle on the left side. Hole 6 of the 9L beam goes onto the same crank pin, outside the first rocker. The two rockers cross, and this one is loose until step 71.
 0 STEP
 0 // 63 | PDF 50-50 | Build the front left leg on the table. Insert the blue axle pin cross end first. Add the black pins beside it and at the short end.
 0 !BRICKSTUDIO ID 178
@@ -1062,7 +1062,7 @@
 0 !BRICKSTUDIO ID 389
 1 1 70 0 240 1 0 0 0 1 0 0 0 1 43093.dat
 0 STEP
-0 // 143 | PDF 115-115 | Press the blue pin into the right L beam, into the hole between the two black pins and the lower end. The arm must swing easily up and down.
+0 // 143 | PDF 115-115 | Press the blue pin into the right L beam, into the hole just below the corner. The arm must swing easily up and down.
 0 STEP
 0 // 144 | PDF 116-116 | Place the 1×2 block inside the split block. Push the 2L axle through both. From the front insert one black pin above and two below.
 0 !BRICKSTUDIO ID 390
@@ -1078,7 +1078,7 @@
 0 !BRICKSTUDIO ID 395
 1 0 10 -107.870092 259.597021 0 0 -1 -0.660918 0.750458 0 0.750458 0.660918 0 2780.dat
 0 STEP
-0 // 145 | PDF 116-116 | Fit the red block on the lower pins. Centre a 3L axle and add a joiner at each end. Fit a 3L axle and a 1×2 block on each side.
+0 // 145 | PDF 116-116 | Fit the red block on the lower pins. Centre a 3L axle and add a joiner at each end. On each side fit a 3L axle and push a 1×2 block up to the joiner, with one stud of the axle left free.
 0 !BRICKSTUDIO ID 396
 1 4 0 -99.470101 280.319959 1 0 0 0 -0.750458 0.660918 0 -0.660918 -0.750458 32291.dat
 0 !BRICKSTUDIO ID 397
@@ -1164,7 +1164,7 @@
 0 STEP
 0 // 155 | PDF 122-122 | Turn the model around. Push the long blue pin into the red block and the blue axle pins into the lower frame. Keep cable A clear.
 0 STEP
-0 // 156 | PDF 123-123 | Plug a 25 cm cable into the back of the infrared sensor. Lead it over the EV3 to port 4, the sensor port farthest from the USB side.
+0 // 156 | PDF 123-123 | Plug a 25 cm cable into the back of the infrared sensor. Lead it over the EV3 to port 4, the sensor port farthest from the USB side. Lower the plug in front of the red block, then push it forward into the port.
 0 STEP
 0 // 157 | PDF 124-124 | Turn the model around. Press a short white panel onto each red pin at the top of the grey frame. Tilt the tips up slightly to clear the plugs in 1 and 4.
 0 !BRICKSTUDIO ID 428

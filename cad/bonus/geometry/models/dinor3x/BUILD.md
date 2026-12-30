@@ -510,13 +510,13 @@ LEGO MINDSTORMS EV3 · 31313 · Lasse S. Lauesen · [PDF](https://www.lego.com/c
 
 [PDF 27](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf#page=27) · 1 × `32556a:19` · 1 × `60483:0` · 1 × `99008:19`
 
-**EN** · Point the inner crank back. In detail 1, push the long end of the tan axle through the rail into the hub. Fit the 2L crank pointing down and insert the tan pin from outside.
+**EN** · Turn the model around and point the inner crank on the left side back. In detail 1, push the long end of the tan axle through the rail into the hub. Fit the 2L crank pointing down and insert the tan pin from outside.
 
-**NB** · La den indre sveiven peke bakover. På bilde 1 skyver du den lange enden av den beige akselen gjennom sidebjelken og inn i navet. Sett 2L-sveiven på med armen ned og skyv den beige pinnen inn fra utsiden.
+**NB** · Snu modellen og la den indre sveiven på venstre side peke bakover. På bilde 1 skyver du den lange enden av den beige akselen gjennom sidebjelken og inn i navet. Sett 2L-sveiven på med armen ned og skyv den beige pinnen inn fra utsiden.
 
-**RU** · Направьте внутренний кривошип назад. На рисунке 1 вставьте длинный конец бежевой оси через боковую балку в ступицу. Наденьте кривошип 2L концом вниз и вставьте бежевый штифт снаружи.
+**RU** · Поверните модель и направьте внутренний кривошип с левой стороны назад. На рисунке 1 вставьте длинный конец бежевой оси через боковую балку в ступицу. Наденьте кривошип 2L концом вниз и вставьте бежевый штифт снаружи.
 
-**DE** · Richte die innere Kurbel nach hinten. Schiebe wie in Bild 1 das lange Ende der beigen Achse durch den Seitenträger in die Nabe. Setze die 2L-Kurbel nach unten auf und stecke den beigen Stift von außen ein.
+**DE** · Drehe das Modell um und richte die innere Kurbel links nach hinten. Schiebe wie in Bild 1 das lange Ende der beigen Achse durch den Seitenträger in die Nabe. Setze die 2L-Kurbel nach unten auf und stecke den beigen Stift von außen ein.
 
 ![DINOR3X · 34](steps/dinor3x-34.png)
 
@@ -528,13 +528,13 @@ LEGO MINDSTORMS EV3 · 31313 · Lasse S. Lauesen · [PDF](https://www.lego.com/c
 
 [PDF 28](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf#page=28) · 1 × `32556a:19` · 1 × `60483:0` · 1 × `99008:19`
 
-**EN** · Point the inner crank back. In detail 1, push the long end of the tan axle through the rail into the hub. Fit the 2L crank pointing down and insert the tan pin from outside.
+**EN** · Turn the model around and point the inner crank on the right side back. In detail 1, push the long end of the tan axle through the rail into the hub. Fit the 2L crank pointing down and insert the tan pin from outside.
 
-**NB** · La den indre sveiven peke bakover. På bilde 1 skyver du den lange enden av den beige akselen gjennom sidebjelken og inn i navet. Sett 2L-sveiven på med armen ned og skyv den beige pinnen inn fra utsiden.
+**NB** · Snu modellen og la den indre sveiven på høyre side peke bakover. På bilde 1 skyver du den lange enden av den beige akselen gjennom sidebjelken og inn i navet. Sett 2L-sveiven på med armen ned og skyv den beige pinnen inn fra utsiden.
 
-**RU** · Направьте внутренний кривошип назад. На рисунке 1 вставьте длинный конец бежевой оси через боковую балку в ступицу. Наденьте кривошип 2L концом вниз и вставьте бежевый штифт снаружи.
+**RU** · Поверните модель и направьте внутренний кривошип с правой стороны назад. На рисунке 1 вставьте длинный конец бежевой оси через боковую балку в ступицу. Наденьте кривошип 2L концом вниз и вставьте бежевый штифт снаружи.
 
-**DE** · Richte die innere Kurbel nach hinten. Schiebe wie in Bild 1 das lange Ende der beigen Achse durch den Seitenträger in die Nabe. Setze die 2L-Kurbel nach unten auf und stecke den beigen Stift von außen ein.
+**DE** · Drehe das Modell um und richte die innere Kurbel rechts nach hinten. Schiebe wie in Bild 1 das lange Ende der beigen Achse durch den Seitenträger in die Nabe. Setze die 2L-Kurbel nach unten auf und stecke den beigen Stift von außen ein.
 
 ![DINOR3X · 35](steps/dinor3x-35.png)
 
@@ -574,13 +574,13 @@ LEGO MINDSTORMS EV3 · 31313 · Lasse S. Lauesen · [PDF](https://www.lego.com/c
 
 [PDF 30](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf#page=30)
 
-**EN** · Slide the corner of the L beam onto the rear axle on the right side. Hole 6 of the 9L beam, counted from the grey pin, goes onto the tan crank pin.
+**EN** · Slide the corner of the L beam onto the rear axle on the right side. Hole 6 of the 9L beam, counted from the grey pin, goes onto the tan crank pin. Hold the rocker on until the leg in step 57 locks it.
 
-**NB** · Skyv hjørnet på L-bjelken inn på den bakre akselen på høyre side. Hull 6 i 9L-bjelken, talt fra den grå pinnen, går på den beige sveivpinnen.
+**NB** · Skyv hjørnet på L-bjelken inn på den bakre akselen på høyre side. Hull 6 i 9L-bjelken, talt fra den grå pinnen, går på den beige sveivpinnen. Hold vippen på plass til beinet låser den i trinn 57.
 
-**RU** · Наденьте угол Г-образной балки на заднюю ось с правой стороны. Отверстие 6 балки 9L, считая от серого штифта, надевается на бежевый палец кривошипа.
+**RU** · Наденьте угол Г-образной балки на заднюю ось с правой стороны. Отверстие 6 балки 9L, считая от серого штифта, надевается на бежевый палец кривошипа. Придерживайте рычаг, пока на шаге 57 его не закрепит нога.
 
-**DE** · Schiebe die Ecke des L-Trägers auf die hintere Achse der rechten Seite. Loch 6 des 9L-Trägers, vom grauen Stift aus gezählt, kommt auf den beigen Kurbelstift.
+**DE** · Schiebe die Ecke des L-Trägers auf die hintere Achse der rechten Seite. Loch 6 des 9L-Trägers, vom grauen Stift aus gezählt, kommt auf den beigen Kurbelstift. Halte die Schwinge fest, bis das Bein sie in Schritt 57 sichert.
 
 ![DINOR3X · 38](steps/dinor3x-38.png)
 
@@ -602,13 +602,13 @@ LEGO MINDSTORMS EV3 · 31313 · Lasse S. Lauesen · [PDF](https://www.lego.com/c
 
 [PDF 31](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf#page=31)
 
-**EN** · Slide the corner of this L beam onto the front axle on the right side. Hole 6 of the 9L beam goes onto the same crank pin, outside the first rocker. The two rockers cross.
+**EN** · Slide the corner of this L beam onto the front axle on the right side. Hole 6 of the 9L beam goes onto the same crank pin, outside the first rocker. The two rockers cross, and this one is loose until step 49.
 
-**NB** · Skyv hjørnet på denne L-bjelken inn på den fremre akselen på høyre side. Hull 6 i 9L-bjelken går på den samme sveivpinnen, utenfor den første vippen. De to vippene krysser hverandre.
+**NB** · Skyv hjørnet på denne L-bjelken inn på den fremre akselen på høyre side. Hull 6 i 9L-bjelken går på den samme sveivpinnen, utenfor den første vippen. De to vippene krysser hverandre, og denne sitter løst til trinn 49.
 
-**RU** · Наденьте угол этой Г-образной балки на переднюю ось с правой стороны. Отверстие 6 балки 9L надевается на тот же палец кривошипа снаружи первого рычага. Рычаги перекрещиваются.
+**RU** · Наденьте угол этой Г-образной балки на переднюю ось с правой стороны. Отверстие 6 балки 9L надевается на тот же палец кривошипа снаружи первого рычага. Рычаги перекрещиваются, и этот держится свободно до шага 49.
 
-**DE** · Schiebe die Ecke dieses L-Trägers auf die vordere Achse der rechten Seite. Loch 6 des 9L-Trägers kommt auf denselben Kurbelstift, außen vor die erste Schwinge. Die beiden Schwingen kreuzen sich.
+**DE** · Schiebe die Ecke dieses L-Trägers auf die vordere Achse der rechten Seite. Loch 6 des 9L-Trägers kommt auf denselben Kurbelstift, außen vor die erste Schwinge. Die beiden Schwingen kreuzen sich, und diese sitzt bis Schritt 49 locker.
 
 ![DINOR3X · 40](steps/dinor3x-40.png)
 
@@ -812,7 +812,7 @@ LEGO MINDSTORMS EV3 · 31313 · Lasse S. Lauesen · [PDF](https://www.lego.com/c
 
 **NB** · Sett 3L-bjelken på de nederste pinnene. Skyv den glatte enden av 3L-akselen med knott fra innsiden gjennom toppen av 7L-bjelken. Skyv den lange armen på slik at leddet kan dreie fritt.
 
-**RU** · Наденьте балку 3L на нижние штифты. Изнутри вставьте гладкий конец оси 3L с выступом в верхнее отверстие балки 7L. Наденьте длинный рычаг так, чтобы шарнир свободно вращался.
+**RU** · Наденьте балку 3L на нижние штифты. Изнутри вставьте гладкий конец оси 3L с выступом в верхнее отверстие балки 7L. Наденьте длинное плечо так, чтобы шарнир свободно вращался.
 
 **DE** · Setze den 3L-Träger auf die unteren Stifte. Schiebe das glatte Ende der 3L-Achse mit Noppe von innen durch das oberste Loch des 7L-Trägers. Schiebe den langen Arm so auf, dass sich das Gelenk frei dreht.
 
@@ -894,13 +894,13 @@ LEGO MINDSTORMS EV3 · 31313 · Lasse S. Lauesen · [PDF](https://www.lego.com/c
 
 [PDF 48](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf#page=48)
 
-**EN** · Turn the model around. Slide the corner of the L beam onto the rear axle on the left side. Hole 6 of the 9L beam, counted from the grey pin, goes onto the tan crank pin.
+**EN** · Turn the model around and slide the corner of the L beam onto the rear axle on the left side. Hole 6 of the 9L beam, counted from the grey pin, goes onto the tan crank pin. The rocker is loose until step 79.
 
-**NB** · Snu modellen. Skyv hjørnet på L-bjelken inn på den bakre akselen på venstre side. Hull 6 i 9L-bjelken, talt fra den grå pinnen, går på den beige sveivpinnen.
+**NB** · Snu modellen og skyv hjørnet på L-bjelken inn på den bakre akselen på venstre side. Hull 6 i 9L-bjelken, talt fra den grå pinnen, går på den beige sveivpinnen. Vippen sitter løst til trinn 79.
 
-**RU** · Поверните модель. Наденьте угол Г-образной балки на заднюю ось с левой стороны. Отверстие 6 балки 9L, считая от серого штифта, надевается на бежевый палец кривошипа.
+**RU** · Поверните модель и наденьте угол Г-образной балки на заднюю ось с левой стороны. Отверстие 6 балки 9L, считая от серого штифта, надевается на бежевый палец кривошипа. Рычаг держится свободно до шага 79.
 
-**DE** · Drehe das Modell um. Schiebe die Ecke des L-Trägers auf die hintere Achse der linken Seite. Loch 6 des 9L-Trägers, vom grauen Stift aus gezählt, kommt auf den beigen Kurbelstift.
+**DE** · Drehe das Modell um und schiebe die Ecke des L-Trägers auf die hintere Achse der linken Seite. Loch 6 des 9L-Trägers, vom grauen Stift aus gezählt, kommt auf den beigen Kurbelstift. Die Schwinge sitzt bis Schritt 79 locker.
 
 ![DINOR3X · 60](steps/dinor3x-60.png)
 
@@ -922,13 +922,13 @@ LEGO MINDSTORMS EV3 · 31313 · Lasse S. Lauesen · [PDF](https://www.lego.com/c
 
 [PDF 49](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf#page=49)
 
-**EN** · Slide the corner of this L beam onto the front axle on the left side. Hole 6 of the 9L beam goes onto the same crank pin, outside the first rocker. The two rockers cross.
+**EN** · Slide the corner of this L beam onto the front axle on the left side. Hole 6 of the 9L beam goes onto the same crank pin, outside the first rocker. The two rockers cross, and this one is loose until step 71.
 
-**NB** · Skyv hjørnet på denne L-bjelken inn på den fremre akselen på venstre side. Hull 6 i 9L-bjelken går på den samme sveivpinnen, utenfor den første vippen. De to vippene krysser hverandre.
+**NB** · Skyv hjørnet på denne L-bjelken inn på den fremre akselen på venstre side. Hull 6 i 9L-bjelken går på den samme sveivpinnen, utenfor den første vippen. De to vippene krysser hverandre, og denne sitter løst til trinn 71.
 
-**RU** · Наденьте угол этой Г-образной балки на переднюю ось с левой стороны. Отверстие 6 балки 9L надевается на тот же палец кривошипа снаружи первого рычага. Рычаги перекрещиваются.
+**RU** · Наденьте угол этой Г-образной балки на переднюю ось с левой стороны. Отверстие 6 балки 9L надевается на тот же палец кривошипа снаружи первого рычага. Рычаги перекрещиваются, и этот держится свободно до шага 71.
 
-**DE** · Schiebe die Ecke dieses L-Trägers auf die vordere Achse der linken Seite. Loch 6 des 9L-Trägers kommt auf denselben Kurbelstift, außen vor die erste Schwinge. Die beiden Schwingen kreuzen sich.
+**DE** · Schiebe die Ecke dieses L-Trägers auf die vordere Achse der linken Seite. Loch 6 des 9L-Trägers kommt auf denselben Kurbelstift, außen vor die erste Schwinge. Die beiden Schwingen kreuzen sich, und diese sitzt bis Schritt 71 locker.
 
 ![DINOR3X · 62](steps/dinor3x-62.png)
 
@@ -1128,7 +1128,7 @@ LEGO MINDSTORMS EV3 · 31313 · Lasse S. Lauesen · [PDF](https://www.lego.com/c
 
 **NB** · Sett 3L-bjelken på de nederste pinnene. Skyv den glatte enden av 3L-akselen med knott fra innsiden gjennom toppen av 7L-bjelken. Skyv den lange armen på slik at leddet kan dreie fritt.
 
-**RU** · Наденьте балку 3L на нижние штифты. Изнутри вставьте гладкий конец оси 3L с выступом в верхнее отверстие балки 7L. Наденьте длинный рычаг так, чтобы шарнир свободно вращался.
+**RU** · Наденьте балку 3L на нижние штифты. Изнутри вставьте гладкий конец оси 3L с выступом в верхнее отверстие балки 7L. Наденьте длинное плечо так, чтобы шарнир свободно вращался.
 
 **DE** · Setze den 3L-Träger auf die unteren Stifte. Schiebe das glatte Ende der 3L-Achse mit Noppe von innen durch das oberste Loch des 7L-Trägers. Schiebe den langen Arm so auf, dass sich das Gelenk frei dreht.
 
@@ -2172,7 +2172,7 @@ LEGO MINDSTORMS EV3 · 31313 · Lasse S. Lauesen · [PDF](https://www.lego.com/c
 
 [PDF 115](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf#page=115)
 
-**EN** · Press the blue pin into the right L beam, into the hole between the two black pins and the lower end. The arm must swing easily up and down.
+**EN** · Press the blue pin into the right L beam, into the hole just below the corner. The arm must swing easily up and down.
 
 **NB** · Trykk den blå pinnen inn i den høyre L-bjelken, i hullet under hjørnet. Armen skal gå lett opp og ned.
 
@@ -2200,13 +2200,13 @@ LEGO MINDSTORMS EV3 · 31313 · Lasse S. Lauesen · [PDF](https://www.lego.com/c
 
 [PDF 116](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf#page=116) · 1 × `32291:4` · 3 × `4519:71` · 2 × `59443:4` · 2 × `6536:4`
 
-**EN** · Fit the red block on the lower pins. Centre a 3L axle and add a joiner at each end. Fit a 3L axle and a 1×2 block on each side.
+**EN** · Fit the red block on the lower pins. Centre a 3L axle and add a joiner at each end. On each side fit a 3L axle and push a 1×2 block up to the joiner, with one stud of the axle left free.
 
-**NB** · Sett den røde blokken på de nederste pinnene. Sentrer en 3L-aksel og sett et skjøtestykke på hver ende. Fest en 3L-aksel og en 1×2-blokk på hver side.
+**NB** · Sett den røde blokken på de nederste pinnene. Sentrer en 3L-aksel og sett et skjøtestykke på hver ende. Sett en 3L-aksel på hver side og skyv en 1×2-blokk helt inn til skjøtestykket, slik at én knott av akselen stikker ut.
 
-**RU** · Наденьте красный блок на нижние штифты. Выровняйте ось 3L и наденьте муфты на концы. С каждой стороны поставьте ось 3L и блок 1×2.
+**RU** · Наденьте красный блок на нижние штифты. Выровняйте ось 3L и наденьте муфты на концы. С каждой стороны вставьте ось 3L и придвиньте блок 1×2 к муфте так, чтобы снаружи остался свободным один модуль оси.
 
-**DE** · Setze den roten Block auf die unteren Stifte. Zentriere eine 3L-Achse und stecke auf jedes Ende eine Hülse. Setze auf jeder Seite eine 3L-Achse und einen 1×2-Block ein.
+**DE** · Setze den roten Block auf die unteren Stifte. Zentriere eine 3L-Achse und stecke auf jedes Ende eine Hülse. Setze auf jeder Seite eine 3L-Achse ein und schiebe einen 1×2-Block bis an die Hülse, sodass eine Noppe der Achse frei bleibt.
 
 ![DINOR3X · 145](steps/dinor3x-145.png)
 
@@ -2372,13 +2372,13 @@ LEGO MINDSTORMS EV3 · 31313 · Lasse S. Lauesen · [PDF](https://www.lego.com/c
 
 [PDF 123](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf#page=123) · 1 × 25 cm
 
-**EN** · Plug a 25 cm cable into the back of the infrared sensor. Lead it over the EV3 to port 4, the sensor port farthest from the USB side.
+**EN** · Plug a 25 cm cable into the back of the infrared sensor. Lead it over the EV3 to port 4, the sensor port farthest from the USB side. Lower the plug in front of the red block, then push it forward into the port.
 
-**NB** · Koble en 25 cm-kabel til baksiden av den infrarøde sensoren. Før den over EV3 til port 4, sensorporten lengst fra USB-siden.
+**NB** · Koble en 25 cm-kabel til baksiden av den infrarøde sensoren. Før den over EV3 til port 4, sensorporten lengst fra USB-siden. Senk pluggen foran den røde blokken og skyv den så fremover inn i porten.
 
-**RU** · Подключите кабель 25 см к задней стороне инфракрасного датчика. Проведите его над EV3 к порту 4, самому дальнему от стороны USB разъёму датчиков.
+**RU** · Подключите кабель 25 см к задней стороне инфракрасного датчика. Проведите его над EV3 к порту 4, самому дальнему от стороны USB разъёму датчиков. Опустите штекер перед красным блоком, затем вставьте его вперёд в порт.
 
-**DE** · Stecke ein 25-cm-Kabel hinten in den Infrarotsensor. Führe es über den EV3 zu Anschluss 4, dem Sensoranschluss am weitesten von der USB-Seite.
+**DE** · Stecke ein 25-cm-Kabel hinten in den Infrarotsensor. Führe es über den EV3 zu Anschluss 4, dem Sensoranschluss am weitesten von der USB-Seite. Senke den Stecker vor dem roten Block ab und schiebe ihn dann nach vorn in den Anschluss.
 
 ![DINOR3X · 156](steps/dinor3x-156.png)
 
