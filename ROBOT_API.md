@@ -49,12 +49,12 @@ and the [complete method implementations](behaviors.py).
 | Build | Try | What the brick does |
 |---|---|---|
 | `driving-base` | `lift(30)` | Raise and return the fitted lift |
-| `robot-arm` | `at_home()`, `mission()` | Read the switch and the elbow reference, or run the unloaded homing and linkage check |
+| `robot-arm` | `at_home()`, `mission()`, `transfer_foam()` | Check the switch, reflector and unloaded motion. The adult foam trial is separate. |
 | `color-sorter` | `bin_number()`, `sort_if_home()` | Resolve a color to a slot and guard the feeder |
 | `gripp3r`, `track3r-claw` | `grip_on_contact()`, `engage()` | Act on contact or move the selected attachment |
 | `enterprise-dual`, `discovery-dual` | `follow_line_dual(2)`, `align_to_line()` | Steer on the two readings and square up |
 | `sambot`, `triple-torque` | `face_nearer(60)`, `at_edge()` | Compare two ranges or check either side of the ring |
-| `rac3r`, `robodoz3r` | `bend(10, 45)`, `blade(20)` | Recenter a linkage or move the blade |
+| `rac3r`, `robodoz3r` | `bend(25, 800)`, `blade(20)` | Recenter a linkage or move the blade |
 | `wack3m`, `mr-b3am` | `try_paddle(2)`, `feed_until_mark()` | Check clearance or index until a dark mark |
 | `plott3r` | `pen(180)`, `move_x(20)`, `move_y(20)` | Lift the pen with half a turn, move the carriage or feed the paper |
 | `fll-554`, `fll-354` | `drive_until_intersection()`, `path_clear()` | Check two outside sensors or all three echoes |
@@ -131,7 +131,12 @@ calls `stop_all()` before reporting its result.
   degrees, which gives a quarter wheel turn with the original 3:1 gearing.
   Calls to `drive()`, `motor()` and `motors()` in your own lessons and
   methods keep their raw motor directions.
-- RAC3R uses a steering linkage and straight rear axle. Walkers and paired
+- RAC3R has a steering linkage. Start straight and use `mark_straight()`
+  before `steer_to(-25)` for left or `steer_to(25)` for right. Its
+  `bend()` also drives and returns to centre. The default logical roles
+  are steering A, left B, right C and infrared 4. Remap them with
+  `robot_for("rac3r", roles={"steering": "D", "infrared": 1})`.
+  Walkers and paired
   linkages retain bounded shaft commands. Stationary mechanisms expose
   their individual axes. Input-only builds reject motor and brake actions.
 - `mission()` expands the existing exercise inline, preserving the tighter
@@ -157,7 +162,7 @@ Arm = robot_for("robot-arm", ports={"A": grip_motor, "B": lift_motor,
 For the default wiring, follow the [adult setup and stop check](robots/robot-arm/START.md).
 The program checks all three motor sizes on entry. A missing or wrong-size
 motor gives the same “No motor” fault. Trace the large motors by hand.
-The transfer command uses the default example only. Leave the unused output
+The checked uploader uses only the default wiring. Leave the unused output
 empty, including on remapped builds. The final stop covers all four outputs.
 
 The profile requires the medium gripper motor, both large motors, the touch
@@ -166,8 +171,12 @@ light from the two yellow rings on the white bracket. Level the links by eye
 first. Reflected light alone cannot determine the angle. Set the mechanical start pose by hand as described in the [model
 notes](MODELS.md#education-core--45544-1). `index_arm()` records software zeros
 and confirms that all three encoders are accessible without moving the arm.
-Call `home_base()` from just clear of the switch. The catalog mission checks
-release first, then uses a 0.6-second seek and requires contact after braking.
+After `index_arm()` and `swivel(10)`, check that the switch has released.
+Only then call `home_base()`. It requires −30 ± 2 shaft counts and takes up to
+four steps of at most eight counts with a 150 ms deadline each. It checks
+contact between steps and requires both the switch and the original count
+within two degrees after braking. The empty check reads both sensors again
+after the elbow and fingers return.
 
 The axis commands are relative jogs. Base `swivel(degrees)` allows up to 30°
 per call through the 12-to-36 gear pair. Positive joint travel moves away from
@@ -186,8 +195,23 @@ closing and reopening the fingers, then returns to level. The underlying
 `empty_stroke(6)` checks only that the motors turn. Use it only after confirming
 the same start pose, empty fingers and full clearance. `grasp()` closes the empty
 gripper 35 motor degrees at positive
-speed, and `open_grip()` reverses that stroke. Use `mission()` for the full
-checked sequence.
+speed, and `open_grip()` reverses that stroke. The catalogue `mission()`
+is the unloaded check.
+
+Only after the [adult preflight](robots/robot-arm/START.md), the separate
+`examples.core.arm_transfer` example calls `transfer_foam()`. It requires
+Enter at launch, then Enter released and Up held. It verifies all three
+signed shaft angles to ±2 counts at each pose, including the two
+holding axes. It checks switch state and requires at least 32% reflection
+at the raised positions. It cannot detect a slipping jaw or a missed gear.
+Motor B targets +30 at pickup, +2 in transit and +34 at placement.
+After opening, B returns to its original zero. A reading above level aborts.
+C targets −78 during placement. From 10° clear, C approaches the original
+index in up to four steps of at most 8 motor degrees (150 ms per step).
+The switch and index must agree after braking. A stays at +35 until set-down.
+Release of Up is sampled between moves only. Use Back to stop immediately.
+Power loss or a fault can release the arm and load. Follow the full reset
+procedure before any restart.
 
 ## Limits of the offline evidence
 

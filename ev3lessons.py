@@ -291,25 +291,87 @@ class TripleTorque(Robot):
             Test(REFLECTION, self._sensor_port("reflection", pin, None) - 1, ">=", level)
             for pin in (self.wiring.left_edge, self.wiring.right_edge)))
 
-    @brick_method
+    @brick_method(max_iterations=31)
     def mission(self):
-        # Brake between short moves, sampling both edges before each restart.
-        for _ in range(9):
-            left = self.left_border_light()
-            right = self.right_border_light()
-            mm = self.front_distance_mm()
-            self.log(left, right, mm)
-            if max(left, right) >= 60:
-                self.show("Edge")
-                break
-            if mm == 2550:
-                self.show("No echo")
-                break
-            if mm <= 200:
-                if self.button(2):
-                    self.try_flipper()
-                break
-            self.advance_step()
+        # Arm from the centre button only. Allow time to take hands away.
+        running = 0
+        ticks = 0
+        while running == 0 and ticks < 25:
+            ticks += 1
+            if self.button(2):
+                running = 1
+                self.wait(1)
+            else:
+                self.wait(0.2)
+        last = 0
+        steps = 0
+        while running == 1 and steps < 30:
+            steps += 1
+            self.wait(0.1)
+            # Read the floor first. A bad echo must never suppress escape.
+            if self.left_border_light() >= 60 or self.right_border_light() >= 60:
+                running = 2
+            else:
+                mm = self.front_distance_mm()
+                if mm < 44 or mm >= 2550:
+                    running = 0
+                elif mm > 240 or (last == 0 and mm < 90):
+                    running = 0
+                elif last > 0 and (mm >= last or last - mm > 17):
+                    # Lost target, frozen reading, slip or obstruction.
+                    running = 0
+                elif mm > 67:
+                    last = mm
+                    self.close_gap()
+                elif mm > 51:
+                    last = mm
+                    self.creep()
+                else:
+                    # Confirm the overlap with the wheels stopped.
+                    self.wait(0.1)
+                    if self.left_border_light() >= 60 or self.right_border_light() >= 60:
+                        running = 2
+                    else:
+                        check = self.front_distance_mm()
+                        if check >= 44 and check <= 51 and abs(mm - check) <= 2:
+                            running = 3
+                        else:
+                            running = 0
+        if running == 3:
+            self.motor("A", degrees=5, speed=15)
+            if self.left_border_light() >= 60 or self.right_border_light() >= 60:
+                self.motor("A", degrees=5, speed=-15)
+            else:
+                self.motor("A", degrees=5, speed=15)
+                self.wait(0.15)
+                self.motor("A", degrees=10, speed=-15)
+        # Lower before reversing. Three short moves free the tool.
+        # Keep checking the floor until all eyes see dark or the limit is hit.
+        if running == 2 or running == 3:
+            backs = 0
+            floor = 100
+            while backs < 11 and (backs < 3 or floor >= 40):
+                backs += 1
+                self.retreat()
+                self.wait(0.1)
+                left_light = self.left_border_light()
+                right_light = self.right_border_light()
+                floor = max(left_light, right_light)
+            if floor >= 40:
+                self.led("red")
+                self.wait(2)
+
+    @command
+    def close_gap(self):
+        self._drive_wheels(degrees=60, speed=15)
+
+    @command
+    def creep(self):
+        self._drive_wheels(degrees=24, speed=12)
+
+    @command
+    def retreat(self):
+        self._drive_wheels(degrees=84, speed=-12)
 
     @command
     def advance_step(self):
@@ -618,16 +680,20 @@ class Wytch3(Robot):
         self.motor("A", degrees=90, speed=20)
 
 
-class Seesaw(Mechanism):
-    """The legs reach about 10° to 65° below level, by calculation. Raise both by hand before a run.
+class Seesaw(CheckedMotors, Mechanism):
+    """Start both links at 16° below the beam, with 19 ±1 mm landing platforms."""
 
-    Positive power is meant to push a leg down, as in the author's own program.
-    """
+    screen_motor = "B"
+    far_motor = "C"
+    _motor_families = ((screen_motor, "large"), (far_motor, "large"))
 
     @command
     def rock_once(self):
-        rock(self, "B", 20)
-        rock(self, "C", 20)
+        for port in (self.screen_motor, self.far_motor):
+            self.motor(port, degrees=32, speed=10)
+            self.wait(0.2)
+            self.motor(port, degrees=32, speed=-10)
+            self.wait(0.4)
 
 
 class Porter(Mechanism):
@@ -640,12 +706,16 @@ class Porter(Mechanism):
         rock(self, "A", 15)
 
 
-class ImPossibleToo(Mechanism):
-    """The gears in the feet divide by three, so both soles turn 80 degrees and back."""
+class ImPossibleToo(CheckedMotors, Mechanism):
+    """From square soles, move through +15°, −15° and back using the 3:1 drive."""
+
+    feet_motor = "A"
+    _motor_families = ((feet_motor, "medium"),)
 
     @command
     def advance_crank(self):
-        rock(self, "A", 240)
+        for degrees in (45, -90, 45):
+            self.motor(self.feet_motor, degrees=abs(degrees), speed=10 if degrees > 0 else -10)
 
 
 class Roost3r(Mechanism):

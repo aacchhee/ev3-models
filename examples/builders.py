@@ -1,31 +1,77 @@
 """A finite offline challenge for each additional build."""
 
 from builders import (
+    ChebyshevWalker,
+    ChebyshevWheelchair,
+    Spirograph,
     CandyMachine, CardDispenser, CardShuffler, ClockTwo, DroidBotModelC, EggDecorator,
-    EggDecoratorCore, Ev3RamRadar, FormulaEV3,
+    EggDecoratorCore, Ev3RamNeverEndingGame, Ev3RamNeverEndingGameCore, Ev3RamRadar, FormulaEV3,
     LavaR3x, Rudolph, Sk3tchBot, Snatch3r)
 from robot import brick_lesson
 
 
+@brick_lesson(robot=ChebyshevWalker)
+def check_crank(r):
+    if r.button(3):
+        r.test_crank()
+
+
+@brick_lesson(robot=ChebyshevWheelchair)
+def check_hands(r):
+    r.test_hands()
+
+
+@brick_lesson(robot=Spirograph)
+def check_table_turn(r):
+    r.try_table()
+
+
 @brick_lesson(robot=CandyMachine)
 def candy(r):
-    while not r.button(2):
-        r.wait(0.05)
-    if r.pressed():
-        r.dispense()
+    """Empty test only. Hold Enter at start and release before pressing the switch."""
+    if r.button(2):
+        empty = r.reflection()
+        released = 0
+        pressed = 0
+        ticks = 0
+        while ticks < 100:
+            r.wait(0.1)
+            ticks += 1
+            if r.button(2) or abs(r.reflection() - empty) >= 12:
+                released = 0
+                pressed = 0
+            elif not r.pressed():
+                released += 1
+                pressed = 0
+            elif released >= 3:
+                pressed += 1
+                if pressed == 3:
+                    break
+            else:
+                released = 0
+        if pressed == 3:
+            r.dispense()
 
 
 @brick_lesson(robot=DroidBotModelC)
 def test_sockets(r):
+    blocked = r.pressed()
     while not r.button(2):
         r.wait(0.1)
-    r.try_sockets()
+    while r.button(2):
+        r.wait(0.05)
+    if not blocked:
+        r.dock()
+    else:
+        r.show("Check bumper")
+        r.stop_all()
 
 
 @brick_lesson(robot=CardDispenser)
 def deal(r):
-    if r.button(2):
-        r.deal_pair()
+    while not r.button(2):
+        r.wait(0.05)
+    r.deal_pair()
 
 
 @brick_lesson(robot=EggDecoratorCore)
@@ -103,8 +149,7 @@ def fifty_seconds(r):
 def shuffle_cards(r):
     while not r.button(2):
         r.wait(0.05)
-    for _ in range(2):
-        r.alternate()
+    r.alternate(2)
 
 
 @brick_lesson(robot=Rudolph)
@@ -126,22 +171,48 @@ def ev3ram_radar(r):
         r.wait(0.1)
 
 
+@brick_lesson(robot=Ev3RamNeverEndingGame)
+def ev3ram_never_ending_game(r):
+    if r.pressed(1):
+        r.signal_switch()
+    else:
+        r.wait(0.1)
+
+
+@brick_lesson(robot=Ev3RamNeverEndingGameCore)
+def ev3ram_never_ending_game_core(r):
+    if r.pressed(1):
+        r.signal_switch()
+    else:
+        r.wait(0.1)
+
+
 def cases(demo):
     yield "ev3ram-radar", demo(ev3ram_radar, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-radar-system/", "Show a green light for the touch input", {2: (16, [1])})
+    yield "ev3ram-never-ending-game-core", demo(ev3ram_never_ending_game_core, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-never-ending-game/", "Show a green light for the touch input", {1: (16, [1])})
+    yield "ev3ram-never-ending-game", demo(ev3ram_never_ending_game, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-never-ending-game/", "Show a green light for the touch input", {1: (16, [1])})
     yield "ev3ram-clock-2", demo(fifty_seconds, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-clock-2-0/",
                                  "Advance the hands by 50 seconds", buttons=(2,))
     yield "droidbot-model-c", demo(test_sockets, "https://flltutorials.com/en/robotgame/building/one%20kit%20build/2018/06/18/DroidBot-Model-C.html",
-                                "Turn the two empty sockets in opposite directions", buttons=(2,))
+                                "Dock at 5 cm, back off and turn both empty sockets",
+                                {4: (16, [0] * 23 + [100, 0, 0, 0])}, buttons=(2, 0))
     yield "ev3ram-card-dispenser", demo(deal, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-card-dispenser/",
-                                       "Feed two cards and centre the chute", buttons=(2,))
+                                       "Feed two cards and centre the chute", {1: (29, [60, 55]), 2: (16, [0, 0])}, (2,))
     yield "ev3ram-card-shuffler", demo(shuffle_cards, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-card-shuffler/",
-                                 "Alternate the rollers twice", buttons=(2,))
+                                 "Alternate the rollers twice", {4: (16, [0, 0, 0, 0])}, (2,))
     yield "ev3ram-rudolph", demo(nod, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-rudolpf-the-rendeer/",
                                  "Tilt the antlers and return to the starting angle", buttons=(2,))
     book = "https://robotsquare.com/books/ev3discovery/"
+    yield "chebyshev-walker", demo(check_crank, "https://en.tcheb.ru/plantigrade-machine/",
+                                  "Check the crank with the feet clear", buttons=(3,))
+    yield "chebyshev-wheelchair", demo(check_hands, "https://en.tcheb.ru/wheelchair/",
+                                  "Hold the wheels clear for the hand test")
+    yield "spirograph", demo(check_table_turn, "https://www.bartneck.de/2017/07/18/easy-lego-mindstorms-spirograph/",
+                                  "Remove the pen before the table test")
     yield "ev3ram-candy-machine", demo(
         candy, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-sweet-machine/",
-        "One dry run with the touch switch", {1: (16, (100,))}, (2,))
+        "One empty stroke after a new press", {1: (16, (0, 0, 0, 100, 100, 100)), 4: (29, (40,) * 7)},
+        (2, 0, 0, 0, 0, 0, 0), ((620, "D", 50), (940, "D", -50)))
     yield "egg-decorator-core", demo(three_dots, "https://www.youtube.com/watch?v=1yc62Ku6-4I",
                                       "Draw three dots one eighth of a turn apart", buttons=(2,))
     yield "egg-decorator", demo(decorate, "https://www.youtube.com/watch?v=1yc62Ku6-4I",

@@ -5,22 +5,39 @@ from robot import brick_lesson
 from robotsquare import Bobb3e, Kraz3, MrB3am, Plott3r, Rac3r, Robodoz3r, Sh3llGame, Wack3m
 
 
-@brick_lesson(robot=Rac3r)
+@brick_lesson(robot=Rac3r, max_iterations=24)
 def rac3r(robot):
-    key = robot.remote(4)
-    robot.log(key)
-    if key == 1:
-        robot.steer(10)
-        robot.drive(0.2, speed=15)
-        robot.steer(-10)
-    elif key == 3:
-        robot.steer(-10)
-        robot.drive(0.2, speed=15)
-        robot.steer(10)
-    elif key == 5:
-        robot.drive(0.2, speed=15)
-    elif key == 8:
-        robot.drive(0.2, speed=-15)
+    """One held command from a marked straight start. Use remote.py for repeated driving."""
+    robot.mark_straight()
+    key = robot.remote()
+    if key == 0:
+        count = 0
+        while key == 0 and count < 23:
+            robot.wait(0.1)
+            key = robot.remote()
+            count += 1
+        robot.log(key)
+        if key == 1:
+            robot.steer_to(-25)
+        elif key == 3:
+            robot.steer_to(25)
+        ticks = 0
+        while ticks < 23 and robot.remote() == key:
+            if key == 1:
+                robot.road_step(-25)
+            elif key == 3:
+                robot.road_step(25)
+            elif key == 5:
+                robot.road_step()
+            elif key == 8:
+                robot.road_step(0, reverse=1)
+            else:
+                break
+            ticks += 1
+        if key == 3:
+            robot.steer_to(-12)
+        if key == 1 or key == 3:
+            robot.steer_to(0)
 
 
 def tool_carrier(robot):
@@ -117,20 +134,16 @@ def wack3m(robot):
 
 @brick_lesson(robot=Sh3llGame)
 def sh3ll_game(robot):
-    """Track a virtual ball starting at the left. Try a pair of empty swaps."""
+    """Empty bars only. The CSV predicts which place a cup from the left would reach."""
     if robot.button(2):
-        position = 1
-        robot.log(position)
+        predicted = 1
+        robot.log(predicted)
         robot.swap_left()
-        position = 2
-        robot.log(position)
+        predicted = 2
+        robot.log(predicted)
         robot.swap_right()
-        position = 3
-        robot.log(position)
-        robot.wait(0.3)
-        if robot.button(4):
-            robot.show("Found", position)
-        else:
-            robot.show("Right", position)
+        predicted = 3
+        robot.log(predicted)
+        robot.show("Predicted", predicted)
     else:
-        robot.show("Start on left")
+        robot.show("Clear the bars")
