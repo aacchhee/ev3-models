@@ -24,7 +24,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Start med en bjelke med 13 hull.
 
-**RU** · Возьми балку на 13 отверстий.
+**RU** · Возьмите балку на 13 отверстий.
 
 **DE** · Nimm einen Balken mit 13 Löchern.
 
@@ -38,7 +38,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Tell fra venstre. Sett svarte pinner i hull 4 og 6.
 
-**RU** · Считай слева. Вставь чёрные штифты в отверстия 4 и 6.
+**RU** · Считайте слева. Вставьте чёрные штифты в отверстия 4 и 6.
 
 **DE** · Zähle von links. Stecke schwarze Stifte in Loch 4 und 6.
 
@@ -52,7 +52,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Trykk den grå blokken i hull 7 og 9.
 
-**RU** · Вставь серый блок в отверстия 7 и 9.
+**RU** · Вставьте серый блок в отверстия 7 и 9.
 
 **DE** · Drücke den grauen Block in Loch 7 und 9.
 
@@ -66,7 +66,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Skyv en 3L-aksel halvveis gjennom det røde leddet.
 
-**RU** · Вставь ось 3L до середины в красный соединитель.
+**RU** · Вставьте ось 3L до середины в красный соединитель.
 
 **DE** · Schiebe eine 3L-Achse zur Hälfte durch den roten Verbinder.
 
@@ -82,7 +82,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Sett de to korte bjelkene på akselen. Rett inn de runde hullene.
 
-**RU** · Надень две короткие балки на ось. Совмести круглые отверстия.
+**RU** · Наденьте две короткие балки на ось. Совместите круглые отверстия.
 
 **DE** · Stecke beide kurzen Balken auf die Achse. Richte die runden Löcher aus.
 
@@ -98,7 +98,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Sett en svart pinne øverst og en under.
 
-**RU** · Вставь по чёрному штифту сверху и снизу.
+**RU** · Вставьте по чёрному штифту сверху и снизу.
 
 **DE** · Stecke oben und unten je einen schwarzen Stift ein.
 
@@ -114,7 +114,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Trykk den nedre pinnen i hull 3. La det røde leddet peke fremover.
 
-**RU** · Вставь нижний штифт в отверстие 3. Направь красный соединитель вперёд.
+**RU** · Вставьте нижний штифт в отверстие 3. Направьте красный соединитель вперёд.
 
 **DE** · Drücke den unteren Stift in Loch 3. Richte den roten Verbinder nach vorn.
 
@@ -130,7 +130,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Senk den mellomstore motoren ned på de to svarte pinnene.
 
-**RU** · Опусти средний мотор на оба чёрных штифта.
+**RU** · Опустите средний мотор на оба чёрных штифта.
 
 **DE** · Setze den mittleren Motor auf beide schwarzen Stifte.
 
@@ -146,7 +146,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Rett inn kryssene. Skyv en 3L-aksel inn i det røde motornavet.
 
-**RU** · Совмести кресты. Вставь ось 3L в красную ступицу мотора.
+**RU** · Совместите кресты. Вставьте ось 3L в красную ступицу мотора.
 
 **DE** · Richte die Kreuze aus. Schiebe eine 3L-Achse in die rote Motornabe.
 
@@ -162,7 +162,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Sett en svart pinne over akselen. Sett den lange blå pinnen i den grå blokken med kort ende først.
 
-**RU** · Вставь чёрный штифт над осью. Вставь длинный синий штифт коротким концом в серый блок.
+**RU** · Вставьте чёрный штифт над осью. Вставьте длинный синий штифт коротким концом в серый блок.
 
 **DE** · Stecke einen schwarzen Stift über die Achse. Stecke den langen blauen Stift mit dem kurzen Ende in den grauen Block.
 
@@ -176,7 +176,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Trykk den store L-bjelken på begge pinnene.
 
-**RU** · Прижми большую Г-образную балку к обоим штифтам.
+**RU** · Прижмите большую Г-образную балку к обоим штифтам.
 
 **DE** · Drücke den großen L-Balken auf beide Stifte.
 
@@ -190,7 +190,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Sett to svarte pinner oppå motoren.
 
-**RU** · Вставь два чёрных штифта сверху в мотор.
+**RU** · Вставьте два чёрных штифта сверху в мотор.
 
 **DE** · Stecke zwei schwarze Stifte oben in den Motor.
 
@@ -204,7 +204,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Sett en svart pinne i hjørnet på L-bjelken.
 
-**RU** · Вставь чёрный штифт в угол Г-образной балки.
+**RU** · Вставьте чёрный штифт в угол Г-образной балки.
 
 **DE** · Stecke einen schwarzen Stift in die Ecke des L-Balkens.
 
@@ -218,7 +218,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Sett to blå akselpinner i gaffelen med kryssendene først.
 
-**RU** · Вставь два синих штифта с осью в вилку крестовыми концами вперёд.
+**RU** · Вставьте два синих штифта с полуосью в вилку крестовыми концами вперёд.
 
 **DE** · Stecke zwei blaue Achsstifte mit den Kreuzenden in die Gabel.
 
@@ -232,7 +232,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Tre gaffelen på akselen. Trykk begge pinnene inn i motoren.
 
-**RU** · Надень вилку на ось. Вставь оба штифта в мотор.
+**RU** · Наденьте вилку на ось. Вставьте оба штифта в мотор.
 
 **DE** · Schiebe die Gabel über die Achse. Drücke beide Stifte in den Motor.
 
@@ -248,7 +248,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Sett det lille beige tannhjulet mellom armene. Vend tennene fremover. Skyv det helt inn til gaffelen.
 
-**RU** · Надень маленькую бежевую шестерню между рожками вилки. Направь зубья вперёд. Придвинь её вплотную к вилке.
+**RU** · Наденьте маленькую бежевую шестерню между рожками вилки. Направьте зубья вперёд. Придвиньте её вплотную к вилке.
 
 **DE** · Setze das kleine beige Zahnrad zwischen die Arme. Die Zähne zeigen nach vorn. Schiebe es bis an die Gabel.
 
@@ -264,7 +264,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Hold det store beige tannhjulet i gaffelen med tennene mot det lille hjulet. Skyv 8L-akselen gjennom den røde koblingen, gaffelen og tannhjulet. Stopp når enden er i flukt med utsiden av gaffelen.
 
-**RU** · Держи большую бежевую шестерню в вилке зубьями к малой. Продень ось 8L через красный соединитель, вилку и шестерню. Остановись, когда кончик оси будет вровень с внешней стороной вилки.
+**RU** · Держите большую бежевую шестерню в вилке зубьями к малой. Проденьте ось 8L через красный соединитель, вилку и шестерню. Остановитесь, когда кончик оси будет вровень с внешней стороной вилки.
 
 **DE** · Halte das große beige Zahnrad in der Gabel, die Zähne zum kleinen Zahnrad. Schiebe die 8L-Achse durch den roten Verbinder, die Gabel und das Zahnrad. Halte an, sobald die Spitze mit der Außenseite der Gabel bündig ist.
 
@@ -280,7 +280,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Senk det svarte tannhjulet med 20 tenner ned langs utsiden av gaffelen. Rett inn krysshullet og skyv 8L-akselen helt inn til stoppen. Sjekk at tannhjulene går lett rundt.
 
-**RU** · Опусти чёрную шестерню с 20 зубьями снаружи вплотную к вилке. Совмести крестообразное отверстие и вдвинь ось 8L до упора. Проверь, легко ли вращаются шестерни.
+**RU** · Опустите чёрную шестерню с 20 зубьями снаружи вплотную к вилке. Совместите крестообразное отверстие и вдвиньте ось 8L до упора. Проверьте, легко ли вращаются шестерни.
 
 **DE** · Setze das schwarze Zahnrad mit 20 Zähnen von oben außen an die Gabel. Richte das Kreuzloch aus und schiebe die 8L-Achse bis zum Anschlag hinein. Prüfe, ob sich die Zahnräder leicht drehen.
 
@@ -298,7 +298,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Sett to røde vinkelledd på den svarte og den blå pinnen. Rett inn de to krysshullene.
 
-**RU** · Надень два красных уголка на чёрный и синий штифты. Совмести два крестовых отверстия.
+**RU** · Наденьте два красных уголка на чёрный и синий штифты. Совместите два крестовых отверстия.
 
 **DE** · Stecke zwei rote Winkel auf den schwarzen und den blauen Stift. Richte beide Kreuzlöcher aus.
 
@@ -308,13 +308,13 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 [PDF 10](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=10) · 2 × `32073:71` · 1 × `32316:0`
 
-**EN** · Slide two 5L axles through holes 3 and 5 of a 5-hole beam. Leave one hole width on this side.
+**EN** · Slide two 5L axles through holes 3 and 5 of a 5-hole beam. Leave one hole width on this side. Steady both loose axles until step 22.
 
-**NB** · Skyv to 5L-aksler gjennom hull 3 og 5 i en bjelke med 5 hull. La én hullbredde stå igjen på denne siden.
+**NB** · Skyv to 5L-aksler gjennom hull 3 og 5 i en bjelke med 5 hull. La én hullbredde stå igjen på denne siden. Hold begge løse akslene til trinn 22.
 
-**RU** · Продень две оси 5L в отверстия 3 и 5 балки на 5 отверстий. Оставь с этой стороны длину одного отверстия.
+**RU** · Проденьте две оси 5L в отверстия 3 и 5 балки на 5 отверстий. Оставьте с этой стороны длину одного отверстия. Придерживайте обе оси до шага 22.
 
-**DE** · Schiebe zwei 5L-Achsen durch Loch 3 und 5 eines 5er-Balkens. Lass auf dieser Seite eine Lochbreite frei.
+**DE** · Schiebe zwei 5L-Achsen durch Loch 3 und 5 eines 5er-Balkens. Lass auf dieser Seite eine Lochbreite frei. Halte beide losen Achsen bis Schritt 22 fest.
 
 ![SH3LL Game (EV3 GAME) · 20](steps/sh3ll-game-20.png)
 
@@ -324,13 +324,13 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 [PDF 10](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=10) · 1 × `4519:71`
 
-**EN** · Push a 3L axle through the free end hole. Make it flush here.
+**EN** · Push a 3L axle through the free end hole. Make it flush here. Hold it until the first gear in step 24.
 
-**NB** · Skyv en 3L-aksel gjennom det ledige endehullet. La den flukte her.
+**NB** · Skyv en 3L-aksel gjennom det ledige endehullet. La den flukte her. Hold den til det første tannhjulet i trinn 24.
 
-**RU** · Вставь ось 3L в свободное крайнее отверстие. Выровняй конец оси с этой стороны.
+**RU** · Вставьте ось 3L в свободное крайнее отверстие. Выровняйте конец оси с этой стороны. Придерживайте её до первой шестерни на шаге 24.
 
-**DE** · Schiebe eine 3L-Achse durch das freie Endloch. Lass sie hier bündig abschließen.
+**DE** · Schiebe eine 3L-Achse durch das freie Endloch. Lass sie hier bündig abschließen. Halte sie bis zum ersten Zahnrad in Schritt 24 fest.
 
 ![SH3LL Game (EV3 GAME) · 21](steps/sh3ll-game-21.png)
 
@@ -344,7 +344,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Sett på to knekte bjelker. Bøyene skal peke ned og fra hverandre.
 
-**RU** · Надень две изогнутые балки. Направь концы вниз и в разные стороны.
+**RU** · Наденьте две изогнутые балки. Направьте концы вниз и в разные стороны.
 
 **DE** · Stecke zwei Knickbalken auf. Beide Spitzen zeigen nach unten und voneinander weg.
 
@@ -358,7 +358,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Skyv en 5L-aksel inn i hver bøyde spiss til enden flukter med baksiden. La fire hullbredder stikke ut på denne siden.
 
-**RU** · Вставь по оси 5L в концы изогнутых балок заподлицо с дальней стороной. С этой стороны оставь по четыре ширины отверстия.
+**RU** · Вставьте по оси 5L в концы изогнутых балок заподлицо с дальней стороной. С этой стороны оставьте по четыре ширины отверстия.
 
 **DE** · Schiebe je eine 5L-Achse in die abgewinkelten Spitzen, bis sie auf der Rückseite bündig ist. Lass auf dieser Seite vier Lochbreiten überstehen.
 
@@ -374,7 +374,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Sett på tannhjulene i rekkefølgen 12, 20 og 12 tenner. La tennene gripe i hverandre.
 
-**RU** · Надень шестерни с 12, 20 и 12 зубьями по порядку. Совмести зубья.
+**RU** · Наденьте шестерни с 12, 20 и 12 зубьями по порядку. Совместите зубья.
 
 **DE** · Stecke die Zahnräder mit 12, 20 und 12 Zähnen der Reihe nach auf. Lass sie ineinandergreifen.
 
@@ -388,7 +388,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Tre bjelken med 9 hull på alle tre akslene. La fire hull stå fri ved den korte akselen.
 
-**RU** · Надень балку на 9 отверстий на три оси. Оставь четыре свободных отверстия у короткой оси.
+**RU** · Наденьте балку на 9 отверстий на три оси. Оставьте четыре свободных отверстия у короткой оси.
 
 **DE** · Stecke den 9er-Balken auf alle drei Achsen. Lass vier Löcher an der kurzen Achse frei.
 
@@ -402,7 +402,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Legg de knekte bjelkene likt med det første paret. Trykk dem på alle fire akslene.
 
-**RU** · Поставь изогнутые балки так же, как первую пару. Надень их на все четыре оси.
+**RU** · Поставьте изогнутые балки так же, как первую пару. Наденьте их на все четыре оси.
 
 **DE** · Richte beide Knickbalken wie das erste Paar aus. Drücke sie auf alle vier Achsen.
 
@@ -420,9 +420,9 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Lukk kloa og hold 9L-bjelken loddrett med de fire tomme hullene nederst. Skyv hull 3 nedenfra inn på 8L-akselen. La tannhjulene gripe inn i hverandre og hold bjelken loddrett til og med trinn 30.
 
-**RU** · Сомкни захват и держи балку 9L вертикально, четырьмя свободными отверстиями вниз. Надень её третьим отверстием снизу на ось 8L. Сцепи шестерни и держи балку вертикально до конца шага 30.
+**RU** · Сомкните захват и держите балку 9L вертикально, четырьмя свободными отверстиями вниз. Наденьте её третьим отверстием снизу на ось 8L. Сцепите шестерни и держите балку вертикально до конца шага 30.
 
-**DE** · Schließe die Backen und halte den 9L-Träger senkrecht mit den vier freien Löchern unten. Schiebe Loch 3 von unten auf die 8L-Achse. Lass die Zahnräder ineinandergreifen und halte den Träger bis zum Ende von Schritt 30 senkrecht.
+**DE** · Schließe die Backen und halte den 9L-Balken senkrecht mit den vier freien Löchern unten. Schiebe Loch 3 von unten auf die 8L-Achse. Lass die Zahnräder ineinandergreifen und halte den Balken bis zum Ende von Schritt 30 senkrecht.
 
 ![SH3LL Game (EV3 GAME) · 27](steps/sh3ll-game-27.png)
 
@@ -436,7 +436,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Skyv den røde bøssingen inn til den lange bjelken. La den kunne dreie.
 
-**RU** · Придвинь красную втулку к длинной балке. Оставь зазор для вращения.
+**RU** · Придвиньте красную втулку к длинной балке. Оставьте зазор для вращения.
 
 **DE** · Schiebe die rote Buchse bis zum langen Balken. Lass etwas Spiel.
 
@@ -450,7 +450,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Tre det røde vinkelleddet på akselen. Still krysshullet loddrett.
 
-**RU** · Надень красный уголок на ось. Разверни крестовое отверстие вертикально.
+**RU** · Наденьте красный уголок на ось. Разверните крестовое отверстие вертикально.
 
 **DE** · Schiebe den roten Winkel auf die Achse. Stelle das Kreuzloch senkrecht.
 
@@ -464,7 +464,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Skyv en 3L-aksel gjennom alle tre vinkelleddene.
 
-**RU** · Продень ось 3L через все три уголка.
+**RU** · Проденьте ось 3L через все три уголка.
 
 **DE** · Schiebe eine 3L-Achse durch alle drei Winkel.
 
@@ -480,9 +480,9 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Sving bjelken ned og la tannhjulene gå rundt. Drei forsiktig på det svarte tannhjulet for å lukke og åpne kloa. Stopp før den bøyde bjelken treffer den røde bøssingen.
 
-**RU** · Опусти балку, давая шестерням вращаться. Плавно поверни чёрную шестерню, чтобы закрыть и снова открыть захват. Остановись, прежде чем изогнутая балка коснётся красной втулки.
+**RU** · Опустите балку, давая шестерням вращаться. Плавно поверните чёрную шестерню, чтобы закрыть и снова открыть захват. Остановитесь, прежде чем изогнутая балка коснётся красной втулки.
 
-**DE** · Schwenke den Träger nach unten und lass die Zahnräder mitdrehen. Drehe das schwarze Zahnrad behutsam, um die Backen zu schließen und wieder zu öffnen. Halte an, bevor der gebogene Träger die rote Buchse berührt.
+**DE** · Schwenke den Balken nach unten und lass die Zahnräder mitdrehen. Drehe das schwarze Zahnrad behutsam, um die Backen zu schließen und wieder zu öffnen. Halte an, bevor der gebogene Balken die rote Buchse berührt.
 
 ![SH3LL Game (EV3 GAME) · 31](steps/sh3ll-game-31.png)
 
@@ -494,7 +494,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Ta en stor motor. Finn de to festene ved kabelkontakten.
 
-**RU** · Возьми большой мотор. Найди два выступа около разъёма.
+**RU** · Возьмите большой мотор. Найдите два выступа около разъёма.
 
 **DE** · Nimm einen großen Motor. Suche die beiden Laschen neben der Kabelbuchse.
 
@@ -508,7 +508,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Sett svarte pinner i begge endehullene på det øvre festet.
 
-**RU** · Вставь чёрные штифты в крайние отверстия верхнего выступа.
+**RU** · Вставьте чёрные штифты в крайние отверстия верхнего выступа.
 
 **DE** · Stecke schwarze Stifte in beide Endlöcher der oberen Lasche.
 
@@ -522,7 +522,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Sett på den store L-bjelken. Rett den korte armen mot kabelkontakten.
 
-**RU** · Надень большую Г-образную балку. Направь короткий конец к разъёму.
+**RU** · Наденьте большую Г-образную балку. Направьте короткий конец к разъёму.
 
 **DE** · Stecke den großen L-Balken auf. Richte den kurzen Arm zur Kabelbuchse.
 
@@ -536,7 +536,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Sett en svart pinne i hjørnet.
 
-**RU** · Вставь чёрный штифт в угол.
+**RU** · Вставьте чёрный штифт в угол.
 
 **DE** · Stecke einen schwarzen Stift in die Ecke.
 
@@ -546,13 +546,13 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 [PDF 14](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=14)
 
-**EN** · Slide the end of the long beam between the tabs. Line up the middle holes with the end hole. Support the motor until the tan pin secures it in step 38.
+**EN** · Slide the end of the long beam between the tabs. Line up the middle holes with the end hole. Hold the motor until the tan axle locks it in step 38.
 
-**NB** · Skyv enden av den lange bjelken mellom festene. Rett inn midthullene mot endehullet. Støtt motoren til den beige pinnen låser den i trinn 38.
+**NB** · Skyv enden av den lange bjelken mellom festene. Rett inn midthullene mot endehullet. Støtt motoren til den beige akselen låser den i trinn 38.
 
-**RU** · Вдвинь конец длинной балки между выступами. Совмести средние отверстия с крайним отверстием балки. Придерживай мотор, пока не закрепишь его бежевым штифтом на шаге 38.
+**RU** · Вдвиньте конец длинной балки между выступами. Совместите средние отверстия с крайним отверстием балки. Придерживайте мотор до установки бежевой оси на шаге 38.
 
-**DE** · Schiebe das Ende des langen Balkens zwischen die Laschen. Richte beide Mittellöcher am Endloch aus. Stütze den Motor, bis der beige Stift ihn in Schritt 38 sichert.
+**DE** · Schiebe das Ende des langen Balkens zwischen die Laschen. Richte beide Mittellöcher am Endloch aus. Stütze den Motor, bis ihn die beige Achse in Schritt 38 sichert.
 
 ![SH3LL Game (EV3 GAME) · 36](steps/sh3ll-game-36.png)
 
@@ -566,7 +566,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Skyv den røde pinnen opp i det bakerste hullet på den mellomstore motoren med lang ende først.
 
-**RU** · Вставь красный штифт снизу в заднее отверстие среднего мотора длинным концом вперёд.
+**RU** · Вставьте красный штифт снизу в заднее отверстие среднего мотора длинным концом вперёд.
 
 **DE** · Stecke den roten Stift von unten mit dem langen Ende ins hintere Loch des mittleren Motors.
 
@@ -580,7 +580,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Skyv den beige akselen opp gjennom begge festene og bjelken med kryssenden først.
 
-**RU** · Продень бежевую ось снизу через выступы и балку крестовым концом вперёд.
+**RU** · Проденьте бежевую ось снизу через выступы и балку крестовым концом вперёд.
 
 **DE** · Schiebe die beige Achse mit dem Kreuzende von unten durch beide Laschen und den Balken.
 
@@ -596,7 +596,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Sett den grå rammen på kortsiden.
 
-**RU** · Поставь серую рамку на короткую сторону.
+**RU** · Поставьте серую рамку на короткую сторону.
 
 **DE** · Stelle den grauen Rahmen auf die kurze Seite.
 
@@ -610,7 +610,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Sett inn begge blå pinnene med lang ende først. Bruk det andre hullparet ovenfra.
 
-**RU** · Вставь оба синих штифта длинными концами вперёд. Используй вторую пару отверстий сверху.
+**RU** · Вставьте оба синих штифта длинными концами вперёд. Используйте вторую пару отверстий сверху.
 
 **DE** · Stecke beide blauen Stifte mit den langen Enden ein. Nimm das zweite Lochpaar von oben.
 
@@ -624,7 +624,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Snu rammen. Sett fire svarte pinner i de merkede hullene.
 
-**RU** · Переверни рамку. Вставь четыре чёрных штифта в отмеченные отверстия.
+**RU** · Переверните рамку. Вставьте четыре чёрных штифта в отмеченные отверстия.
 
 **DE** · Drehe den Rahmen um. Stecke vier schwarze Stifte in die markierten Löcher.
 
@@ -638,7 +638,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Sett tre svarte pinner i ytterkanten.
 
-**RU** · Вставь три чёрных штифта в наружное ребро.
+**RU** · Вставьте три чёрных штифта в наружное ребро.
 
 **DE** · Stecke drei schwarze Stifte in die Außenkante.
 
@@ -652,7 +652,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Trykk en bjelke med 9 hull på pinnene. La fire hull være ledige under den nederste pinnen.
 
-**RU** · Надень балку на 9 отверстий. Под нижним штифтом оставь четыре свободных отверстия.
+**RU** · Наденьте балку на 9 отверстий. Под нижним штифтом оставьте четыре свободных отверстия.
 
 **DE** · Drücke einen 9er-Balken auf die Stifte. Lasse vier Löcher unter dem letzten Stift frei.
 
@@ -666,7 +666,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Sett to svarte pinner i de nederste hullene på motsatt kant.
 
-**RU** · Вставь два чёрных штифта в нижние отверстия другого ребра.
+**RU** · Вставьте два чёрных штифта в нижние отверстия другого ребра.
 
 **DE** · Stecke zwei schwarze Stifte in die unteren Löcher der anderen Kante.
 
@@ -680,7 +680,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Sett på den dobbeltknekte bjelken med foten mot de svarte pinnene.
 
-**RU** · Надень балку с двумя изгибами ножкой к чёрным штифтам.
+**RU** · Наденьте балку с двумя изгибами ножкой к чёрным штифтам.
 
 **DE** · Setze den doppelt geknickten Balken mit dem Fuß zu den schwarzen Stiften ein.
 
@@ -694,7 +694,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Trykk begge blå pinnene i hullene ved motorkontakten.
 
-**RU** · Вставь оба синих штифта в отверстия по бокам разъёма мотора.
+**RU** · Вставьте оба синих штифта в отверстия по бокам разъёма мотора.
 
 **DE** · Drücke beide blauen Stifte in die Löcher neben der Motorbuchse.
 
@@ -712,7 +712,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Skyv en 3L-aksel gjennom det røde vinkelleddet til den flukter på baksiden.
 
-**RU** · Продень ось 3L в красный уголок заподлицо с дальней стороной.
+**RU** · Проденьте ось 3L в красный уголок заподлицо с дальней стороной.
 
 **DE** · Schiebe eine 3L-Achse durch den roten Winkel, bis sie hinten bündig ist.
 
@@ -726,7 +726,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Sett en svart pinne i det runde hullet.
 
-**RU** · Вставь чёрный штифт в круглое отверстие.
+**RU** · Вставьте чёрный штифт в круглое отверстие.
 
 **DE** · Stecke einen schwarzen Stift in das runde Loch.
 
@@ -740,7 +740,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Tre trykksensoren på akselen gjennom midthullet. La den røde knappen vende opp.
 
-**RU** · Надень датчик касания на ось средним отверстием. Красная кнопка смотрит вверх.
+**RU** · Наденьте датчик касания на ось средним отверстием. Красная кнопка смотрит вверх.
 
 **DE** · Schiebe den Berührungssensor mit dem Mittelloch auf die Achse. Der rote Knopf zeigt nach oben.
 
@@ -754,7 +754,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Trykk den grå blokken på akselen og inn i de to andre hullene.
 
-**RU** · Надень серый блок на ось и вставь в два свободных отверстия.
+**RU** · Наденьте серый блок на ось и вставьте в два свободных отверстия.
 
 **DE** · Drücke den grauen Block auf die Achse und in beide freien Löcher.
 
@@ -770,7 +770,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Sett inn en svart pinne på høyde med den første.
 
-**RU** · Вставь чёрный штифт на уровне первого.
+**RU** · Вставьте чёрный штифт на уровне первого.
 
 **DE** · Stecke einen schwarzen Stift auf Höhe des ersten ein.
 
@@ -784,7 +784,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Tell fra toppen av bjelken med 9 hull. Trykk pinnene på sensoren inn i hull 2 og 4.
 
-**RU** · Считай сверху на балке с 9 отверстиями. Вставь штифты датчика во второе и четвёртое отверстия.
+**RU** · Считайте сверху на балке с 9 отверстиями. Вставьте штифты датчика во второе и четвёртое отверстия.
 
 **DE** · Zähle am 9er-Balken von oben. Drücke die Sensorstifte in Loch 2 und 4.
 
@@ -798,7 +798,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Legg to kammer oppå hverandre. Tre en 3L-aksel gjennom hver ende til den flukter under.
 
-**RU** · Сложи два кулачка. Вставь с каждого края по оси 3L заподлицо снизу.
+**RU** · Сложите два кулачка. Вставьте с каждого края по оси 3L заподлицо снизу.
 
 **DE** · Lege zwei Nocken aufeinander. Schiebe an jedem Ende eine 3L-Achse unten bündig durch.
 
@@ -814,7 +814,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Tre et tannhjul med 36 tenner på begge akslene.
 
-**RU** · Надень шестерню с 36 зубьями на обе оси.
+**RU** · Наденьте шестерню с 36 зубьями на обе оси.
 
 **DE** · Schiebe ein Zahnrad mit 36 Zähnen auf beide Achsen.
 
@@ -828,7 +828,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Skyv en beige aksel gjennom midten med kryssenden først.
 
-**RU** · Продень бежевую ось через центр крестовым концом вперёд.
+**RU** · Проденьте бежевую ось через центр крестовым концом вперёд.
 
 **DE** · Schiebe eine beige Achse mit dem Kreuzende durch die Mitte.
 
@@ -844,7 +844,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Skyv to røde aksler inn i de ledige hullene. La alle fire endene stå like høyt.
 
-**RU** · Вставь две красные оси в свободные отверстия. Выровняй все четыре конца.
+**RU** · Вставьте две красные оси в свободные отверстия. Выровняйте все четыре конца.
 
 **DE** · Stecke zwei rote Achsen in die freien Löcher. Richte alle vier Enden auf gleicher Höhe aus.
 
@@ -858,7 +858,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Sett på de fire røde bladene. La spissene peke bort fra midten.
 
-**RU** · Надень четыре красные лопасти. Направь концы от центра.
+**RU** · Наденьте четыре красные лопасти. Направьте концы от центра.
 
 **DE** · Stecke die vier roten Blätter auf. Die Spitzen zeigen nach außen.
 
@@ -872,7 +872,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Trykk den beige akselen i den røde knappen. Sjekk at knappen spretter tilbake.
 
-**RU** · Вставь бежевую ось в красную кнопку. Проверь, что кнопка возвращается на место.
+**RU** · Вставьте бежевую ось в красную кнопку. Проверьте, что кнопка возвращается на место.
 
 **DE** · Drücke die beige Achse in den roten Knopf. Prüfe, ob er zurückfedert.
 
@@ -888,7 +888,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Trykk en stor L-bjelke på de fire pinnene ved knappen.
 
-**RU** · Надень большую Г-образную балку на четыре штифта рядом с кнопкой.
+**RU** · Наденьте большую Г-образную балку на четыре штифта рядом с кнопкой.
 
 **DE** · Drücke einen großen L-Balken auf die vier Stifte neben dem Knopf.
 
@@ -902,7 +902,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Ta en stor motor. Finn de to festene ved kabelkontakten.
 
-**RU** · Возьми большой мотор. Найди два выступа около разъёма.
+**RU** · Возьмите большой мотор. Найдите два выступа около разъёма.
 
 **DE** · Nimm einen großen Motor. Suche die beiden Laschen neben der Kabelbuchse.
 
@@ -916,7 +916,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Sett svarte pinner i begge endehullene på det øvre festet.
 
-**RU** · Вставь чёрные штифты в крайние отверстия верхнего выступа.
+**RU** · Вставьте чёрные штифты в крайние отверстия верхнего выступа.
 
 **DE** · Stecke schwarze Stifte in beide Endlöcher der oberen Lasche.
 
@@ -930,7 +930,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Sett på bjelken med 5 hull. La to hull stå fri ved kontakten.
 
-**RU** · Надень балку на 5 отверстий. Оставь два отверстия свободными у разъёма.
+**RU** · Наденьте балку на 5 отверстий. Оставьте два отверстия свободными у разъёма.
 
 **DE** · Stecke den 5er-Balken auf. Lass zwei Löcher an der Buchse frei.
 
@@ -944,7 +944,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Sett en svart pinne i det ledige endehullet.
 
-**RU** · Вставь чёрный штифт в свободное крайнее отверстие.
+**RU** · Вставьте чёрный штифт в свободное крайнее отверстие.
 
 **DE** · Stecke einen schwarzen Stift ins freie Endloch.
 
@@ -954,13 +954,13 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 [PDF 22](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=22)
 
-**EN** · Slide the end of the long beam between the tabs. Line up the middle holes with the end hole. Support the motor until the tan pin secures it in step 65.
+**EN** · Slide the end of the long beam between the tabs. Line up the middle holes with the end hole. Hold the motor until the tan axle locks it in step 65.
 
-**NB** · Skyv enden av den lange bjelken mellom festene. Rett inn midthullene mot endehullet. Støtt motoren til den beige pinnen låser den i trinn 65.
+**NB** · Skyv enden av den lange bjelken mellom festene. Rett inn midthullene mot endehullet. Støtt motoren til den beige akselen låser den i trinn 65.
 
-**RU** · Вдвинь конец длинной балки между выступами. Совмести средние отверстия с крайним отверстием балки. Придерживай мотор, пока не закрепишь его бежевым штифтом на шаге 65.
+**RU** · Вдвиньте конец длинной балки между выступами. Совместите средние отверстия с крайним отверстием балки. Придерживайте мотор до установки бежевой оси на шаге 65.
 
-**DE** · Schiebe das Ende des langen Balkens zwischen die Laschen. Richte beide Mittellöcher am Endloch aus. Stütze den Motor, bis der beige Stift ihn in Schritt 65 sichert.
+**DE** · Schiebe das Ende des langen Balkens zwischen die Laschen. Richte beide Mittellöcher am Endloch aus. Stütze den Motor, bis ihn die beige Achse in Schritt 65 sichert.
 
 ![SH3LL Game (EV3 GAME) · 64](steps/sh3ll-game-64.png)
 
@@ -974,7 +974,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Skyv den beige akselen opp gjennom begge festene og bjelken med kryssenden først.
 
-**RU** · Продень бежевую ось снизу через выступы и балку крестовым концом вперёд.
+**RU** · Проденьте бежевую ось снизу через выступы и балку крестовым концом вперёд.
 
 **DE** · Schiebe die beige Achse mit dem Kreuzende von unten durch beide Laschen und den Balken.
 
@@ -990,7 +990,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Sett den grå rammen på kortsiden.
 
-**RU** · Поставь серую рамку на короткую сторону.
+**RU** · Поставьте серую рамку на короткую сторону.
 
 **DE** · Stelle den grauen Rahmen auf die kurze Seite.
 
@@ -1004,7 +1004,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Sett inn begge blå pinnene med lang ende først. Bruk det andre hullparet ovenfra.
 
-**RU** · Вставь оба синих штифта длинными концами вперёд. Используй вторую пару отверстий сверху.
+**RU** · Вставьте оба синих штифта длинными концами вперёд. Используйте вторую пару отверстий сверху.
 
 **DE** · Stecke beide blauen Stifte mit den langen Enden ein. Nimm das zweite Lochpaar von oben.
 
@@ -1018,7 +1018,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Snu rammen. Sett fire svarte pinner i de merkede hullene.
 
-**RU** · Переверни рамку. Вставь четыре чёрных штифта в отмеченные отверстия.
+**RU** · Переверните рамку. Вставьте четыре чёрных штифта в отмеченные отверстия.
 
 **DE** · Drehe den Rahmen um. Stecke vier schwarze Stifte in die markierten Löcher.
 
@@ -1032,7 +1032,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Sett tre svarte pinner i ytterkanten.
 
-**RU** · Вставь три чёрных штифта в наружное ребро.
+**RU** · Вставьте три чёрных штифта в наружное ребро.
 
 **DE** · Stecke drei schwarze Stifte in die Außenkante.
 
@@ -1046,7 +1046,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Trykk en bjelke med 9 hull på pinnene. La fire hull være ledige under den nederste pinnen.
 
-**RU** · Надень балку на 9 отверстий. Под нижним штифтом оставь четыре свободных отверстия.
+**RU** · Наденьте балку на 9 отверстий. Под нижним штифтом оставьте четыре свободных отверстия.
 
 **DE** · Drücke einen 9er-Balken auf die Stifte. Lasse vier Löcher unter dem letzten Stift frei.
 
@@ -1060,7 +1060,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Sett to svarte pinner i de nederste hullene på motsatt kant.
 
-**RU** · Вставь два чёрных штифта в нижние отверстия другого ребра.
+**RU** · Вставьте два чёрных штифта в нижние отверстия другого ребра.
 
 **DE** · Stecke zwei schwarze Stifte in die unteren Löcher der anderen Kante.
 
@@ -1074,7 +1074,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Sett på den dobbeltknekte bjelken med foten mot de svarte pinnene.
 
-**RU** · Надень балку с двумя изгибами ножкой к чёрным штифтам.
+**RU** · Наденьте балку с двумя изгибами ножкой к чёрным штифтам.
 
 **DE** · Setze den doppelt geknickten Balken mit dem Fuß zu den schwarzen Stiften ein.
 
@@ -1088,7 +1088,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Trykk begge blå pinnene i hullene ved motorkontakten.
 
-**RU** · Вставь оба синих штифта в отверстия по бокам разъёма мотора.
+**RU** · Вставьте оба синих штифта в отверстия по бокам разъёма мотора.
 
 **DE** · Drücke beide blauen Stifte in die Löcher neben der Motorbuchse.
 
@@ -1106,7 +1106,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Ta en ny bjelke med 13 hull.
 
-**RU** · Возьми ещё одну балку на 13 отверстий.
+**RU** · Возьмите ещё одну балку на 13 отверстий.
 
 **DE** · Nimm einen weiteren 13er-Balken.
 
@@ -1120,7 +1120,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Sett svarte pinner i de to hullene i hver ende.
 
-**RU** · Вставь по два чёрных штифта с каждого конца.
+**RU** · Вставьте по два чёрных штифта с каждого конца.
 
 **DE** · Stecke an jedem Ende zwei schwarze Stifte ein.
 
@@ -1134,7 +1134,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Sett de korte armene på to L-bjelker på pinnene. De lange armene henger ned.
 
-**RU** · Надень короткие концы двух Г-образных балок на штифты. Длинные концы направь вниз.
+**RU** · Наденьте короткие концы двух Г-образных балок на штифты. Длинные концы направьте вниз.
 
 **DE** · Setze die kurzen Arme zweier L-Balken auf die Stifte. Die langen Arme hängen nach unten.
 
@@ -1148,7 +1148,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Trykk begge L-bjelkene på rammene. Bruk tre pinner på hver side.
 
-**RU** · Прижми Г-образные балки к рамкам. Используй по три штифта с каждой стороны.
+**RU** · Прижмите Г-образные балки к рамкам. Используйте по три штифта с каждой стороны.
 
 **DE** · Drücke die L-Balken auf die Rahmen. Nimm auf jeder Seite drei Stifte.
 
@@ -1164,7 +1164,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Ta en liten L-bjelke. Sett inn den blå pinnen med kryssenden først. Sett en svart pinne ved siden av.
 
-**RU** · Возьми маленькую Г-образную балку. Вставь синий штифт крестовым концом. Рядом вставь чёрный.
+**RU** · Возьмите маленькую Г-образную балку. Вставьте синий штифт с полуосью крестовым концом. Рядом вставьте чёрный.
 
 **DE** · Nimm einen kleinen L-Balken. Stecke den blauen Stift mit dem Kreuzende ein. Setze daneben einen schwarzen Stift.
 
@@ -1178,7 +1178,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Sett en svart pinne i den korte armen ovenfra.
 
-**RU** · Вставь чёрный штифт сверху в короткий конец.
+**RU** · Вставьте чёрный штифт сверху в короткий конец.
 
 **DE** · Stecke von oben einen schwarzen Stift in den kurzen Arm.
 
@@ -1192,7 +1192,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Sett den lille L-bjelken på rammen og den svarte pinnen ved siden av.
 
-**RU** · Надень маленькую Г-образную балку на рамку и соседний чёрный штифт.
+**RU** · Наденьте маленькую Г-образную балку на рамку и соседний чёрный штифт.
 
 **DE** · Stecke den kleinen L-Balken auf den Rahmen und den schwarzen Stift daneben.
 
@@ -1206,7 +1206,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Ta en liten L-bjelke. Sett inn den blå pinnen med kryssenden først. Sett en svart pinne ved siden av.
 
-**RU** · Возьми маленькую Г-образную балку. Вставь синий штифт крестовым концом. Рядом вставь чёрный.
+**RU** · Возьмите маленькую Г-образную балку. Вставьте синий штифт с полуосью крестовым концом. Рядом вставьте чёрный.
 
 **DE** · Nimm einen kleinen L-Balken. Stecke den blauen Stift mit dem Kreuzende ein. Setze daneben einen schwarzen Stift.
 
@@ -1220,7 +1220,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Sett en svart pinne i den korte armen ovenfra.
 
-**RU** · Вставь чёрный штифт сверху в короткий конец.
+**RU** · Вставьте чёрный штифт сверху в короткий конец.
 
 **DE** · Stecke von oben einen schwarzen Stift in den kurzen Arm.
 
@@ -1234,7 +1234,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Sett den lille L-bjelken på rammen og den svarte pinnen ved siden av.
 
-**RU** · Надень маленькую Г-образную балку на рамку и соседний чёрный штифт.
+**RU** · Наденьте маленькую Г-образную балку на рамку и соседний чёрный штифт.
 
 **DE** · Stecke den kleinen L-Balken auf den Rahmen und den schwarzen Stift daneben.
 
@@ -1248,7 +1248,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Trykk det korte hvite panelet på den øverste pinnen. La spissen hvile på motoren.
 
-**RU** · Надень короткую белую панель на верхний штифт. Положи кончик на мотор.
+**RU** · Наденьте короткую белую панель на верхний штифт. Положите кончик на мотор.
 
 **DE** · Stecke die kurze weiße Verkleidung auf den oberen Stift. Lege die Spitze auf den Motor.
 
@@ -1262,7 +1262,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Trykk det korte hvite panelet på den øverste pinnen. La spissen hvile på motoren.
 
-**RU** · Надень короткую белую панель на верхний штифт. Положи кончик на мотор.
+**RU** · Наденьте короткую белую панель на верхний штифт. Положите кончик на мотор.
 
 **DE** · Stecke die kurze weiße Verkleidung auf den oberen Stift. Lege die Spitze auf den Motor.
 
@@ -1276,7 +1276,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Sett en 3L-aksel ovenfra i det grå leddet. La to hullbredder stå over.
 
-**RU** · Вставь ось 3L сверху в серый соединитель. Оставь сверху длину двух отверстий.
+**RU** · Вставьте ось 3L сверху в серый соединитель. Оставьте сверху длину двух отверстий.
 
 **DE** · Stecke eine 3L-Achse von oben in den grauen Verbinder. Lass oben zwei Lochbreiten frei.
 
@@ -1292,7 +1292,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Senk endehullet på den infrarøde sensoren ned på akselen. Vend det svarte vinduet bort fra de tre hullene.
 
-**RU** · Надень инфракрасный датчик крайним отверстием на ось. Направь чёрное окно от трёх отверстий.
+**RU** · Наденьте инфракрасный датчик крайним отверстием на ось. Направьте чёрное окно от трёх отверстий.
 
 **DE** · Setze den Infrarotsensor mit dem Endloch auf die Achse. Das schwarze Fenster zeigt von den drei Löchern weg.
 
@@ -1306,7 +1306,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Sett en blå akselpinne i midthullet med kryssenden først.
 
-**RU** · Вставь синий штифт с осью в среднее отверстие крестовым концом.
+**RU** · Вставьте синий штифт с полуосью в среднее отверстие крестовым концом.
 
 **DE** · Stecke einen blauen Achsstift mit dem Kreuzende ins Mittelloch.
 
@@ -1320,7 +1320,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Trykk en kort bjelke på pinnen og akselen.
 
-**RU** · Надень короткую балку на штифт и ось.
+**RU** · Наденьте короткую балку на штифт и ось.
 
 **DE** · Drücke einen kurzen Balken auf Stift und Achse.
 
@@ -1336,7 +1336,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Trykk leddet med tre hull på begge pinnene ved motorkontakten. La vinduet vende utover.
 
-**RU** · Надень соединитель с тремя отверстиями на два штифта у разъёма мотора. Окно смотрит наружу.
+**RU** · Наденьте соединитель с тремя отверстиями на два штифта у разъёма мотора. Окно смотрит наружу.
 
 **DE** · Stecke den Verbinder mit drei Löchern auf beide Stifte neben der Motorbuchse. Das Fenster zeigt nach außen.
 
@@ -1368,7 +1368,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **RU** · Наденьте балку с тремя отверстиями на оба штифта. Вставьте чёрный штифт в свободное отверстие со стороны выступающего синего конца.
 
-**DE** · Drücke einen Träger mit drei Löchern auf beide Stifte. Stecke einen schwarzen Stift von der Seite mit dem vorstehenden blauen Ende ins freie Loch.
+**DE** · Drücke einen Balken mit drei Löchern auf beide Stifte. Stecke einen schwarzen Stift von der Seite mit dem vorstehenden blauen Ende ins freie Loch.
 
 ![SH3LL Game (EV3 GAME) · 92](steps/sh3ll-game-92.png)
 
@@ -1394,13 +1394,13 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 [PDF 32](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=32) · 1 × `64393:15`
 
-**EN** · Hold the tall panel against the outside of the beam. Hold the panel until you join it to the upright in step 97.
+**EN** · Hold the tall panel against the outside of the beam. Hold it until you fit the double-bent beam in step 97.
 
-**NB** · Hold det høye panelet mot utsiden av bjelken. Hold panelet til du fester det til stolpen i trinn 97.
+**NB** · Hold det høye panelet mot utsiden av bjelken. Hold det til du fester den dobbeltknekte bjelken i trinn 97.
 
-**RU** · Прижмите высокую панель к балке снаружи. Придерживай панель, пока не прикрепишь её к стойке на шаге 97.
+**RU** · Прижмите высокую панель к балке снаружи. Придерживайте её до установки балки с двумя изгибами на шаге 97.
 
-**DE** · Halte das hohe Paneel außen an den Träger. Halte das Paneel fest, bis du es in Schritt 97 am Pfosten befestigst.
+**DE** · Halte das hohe Paneel außen an den Balken. Halte es bis zum Einbau des doppelt geknickten Balkens in Schritt 97 fest.
 
 ![SH3LL Game (EV3 GAME) · 94](steps/sh3ll-game-94.png)
 
@@ -1412,9 +1412,9 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Hold panelet mot bjelken. Skyv én pinne på den grå blokken opp i panelet.
 
-**RU** · Придерживай панель у балки. Вставь один штифт серого блока снизу в панель.
+**RU** · Придерживайте панель у балки. Вставьте один штифт серого блока снизу в панель.
 
-**DE** · Halte die Verkleidung am Balken fest. Schiebe einen Stift des grauen Blocks von unten in die Verkleidung.
+**DE** · Halte das Paneel am Balken fest. Schiebe einen Stift des grauen Blocks von unten in das Paneel.
 
 ![SH3LL Game (EV3 GAME) · 95](steps/sh3ll-game-95.png)
 
@@ -1426,9 +1426,9 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Sett en svart pinne under panelet. Sett en blå akselpinne i det andre endehullet med rund ende først.
 
-**RU** · Вставь чёрный штифт под панель. В другое крайнее отверстие вставь синий штифт круглым концом.
+**RU** · Вставьте чёрный штифт под панель. В другое крайнее отверстие вставьте синий штифт с полуосью круглым концом.
 
-**DE** · Stecke einen schwarzen Stift unter die Verkleidung. Stecke einen blauen Achsstift mit dem runden Ende ins andere Endloch.
+**DE** · Stecke einen schwarzen Stift unter das Paneel. Stecke einen blauen Achsstift mit dem runden Ende ins andere Endloch.
 
 ![SH3LL Game (EV3 GAME) · 96](steps/sh3ll-game-96.png)
 
@@ -1442,7 +1442,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **RU** · Наденьте балку с двумя изгибами на все четыре штифта. Совместите крестообразные отверстия с синими концами осей.
 
-**DE** · Drücke den doppelt geknickten Träger auf alle vier Stifte. Richte die Kreuzlöcher an den blauen Achsenden aus.
+**DE** · Drücke den doppelt geknickten Balken auf alle vier Stifte. Richte die Kreuzlöcher an den blauen Achsenden aus.
 
 ![SH3LL Game (EV3 GAME) · 97](steps/sh3ll-game-97.png)
 
@@ -1472,7 +1472,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **RU** · Наденьте балку с тремя отверстиями на оба штифта. Вставьте чёрный штифт в свободное отверстие со стороны выступающего синего конца.
 
-**DE** · Drücke einen Träger mit drei Löchern auf beide Stifte. Stecke einen schwarzen Stift von der Seite mit dem vorstehenden blauen Ende ins freie Loch.
+**DE** · Drücke einen Balken mit drei Löchern auf beide Stifte. Stecke einen schwarzen Stift von der Seite mit dem vorstehenden blauen Ende ins freie Loch.
 
 ![SH3LL Game (EV3 GAME) · 99](steps/sh3ll-game-99.png)
 
@@ -1498,13 +1498,13 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 [PDF 32](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=32) · 1 × `64681:15`
 
-**EN** · Hold the tall panel against the outside of the beam. Hold the panel until you join it to the upright in step 104.
+**EN** · Hold the tall panel against the outside of the beam. Hold it until you fit the double-bent beam in step 104.
 
-**NB** · Hold det høye panelet mot utsiden av bjelken. Hold panelet til du fester det til stolpen i trinn 104.
+**NB** · Hold det høye panelet mot utsiden av bjelken. Hold det til du fester den dobbeltknekte bjelken i trinn 104.
 
-**RU** · Прижмите высокую панель к балке снаружи. Придерживай панель, пока не прикрепишь её к стойке на шаге 104.
+**RU** · Прижмите высокую панель к балке снаружи. Придерживайте её до установки балки с двумя изгибами на шаге 104.
 
-**DE** · Halte das hohe Paneel außen an den Träger. Halte das Paneel fest, bis du es in Schritt 104 am Pfosten befestigst.
+**DE** · Halte das hohe Paneel außen an den Balken. Halte es bis zum Einbau des doppelt geknickten Balkens in Schritt 104 fest.
 
 ![SH3LL Game (EV3 GAME) · 101](steps/sh3ll-game-101.png)
 
@@ -1516,9 +1516,9 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Hold panelet mot bjelken. Skyv én pinne på den grå blokken opp i panelet.
 
-**RU** · Придерживай панель у балки. Вставь один штифт серого блока снизу в панель.
+**RU** · Придерживайте панель у балки. Вставьте один штифт серого блока снизу в панель.
 
-**DE** · Halte die Verkleidung am Balken fest. Schiebe einen Stift des grauen Blocks von unten in die Verkleidung.
+**DE** · Halte das Paneel am Balken fest. Schiebe einen Stift des grauen Blocks von unten in das Paneel.
 
 ![SH3LL Game (EV3 GAME) · 102](steps/sh3ll-game-102.png)
 
@@ -1530,9 +1530,9 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Sett en svart pinne under panelet. Sett en blå akselpinne i det andre endehullet med rund ende først.
 
-**RU** · Вставь чёрный штифт под панель. В другое крайнее отверстие вставь синий штифт круглым концом.
+**RU** · Вставьте чёрный штифт под панель. В другое крайнее отверстие вставьте синий штифт с полуосью круглым концом.
 
-**DE** · Stecke einen schwarzen Stift unter die Verkleidung. Stecke einen blauen Achsstift mit dem runden Ende ins andere Endloch.
+**DE** · Stecke einen schwarzen Stift unter das Paneel. Stecke einen blauen Achsstift mit dem runden Ende ins andere Endloch.
 
 ![SH3LL Game (EV3 GAME) · 103](steps/sh3ll-game-103.png)
 
@@ -1546,7 +1546,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **RU** · Наденьте балку с двумя изгибами на все четыре штифта. Совместите крестообразные отверстия с синими концами осей.
 
-**DE** · Drücke den doppelt geknickten Träger auf alle vier Stifte. Richte die Kreuzlöcher an den blauen Achsenden aus.
+**DE** · Drücke den doppelt geknickten Balken auf alle vier Stifte. Richte die Kreuzlöcher an den blauen Achsenden aus.
 
 ![SH3LL Game (EV3 GAME) · 104](steps/sh3ll-game-104.png)
 
@@ -1560,7 +1560,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Sett i det oppladbare batteriet eller seks AA-batterier. Hold EV3-klossen med port 1 til 4 foran.
 
-**RU** · Установи аккумулятор или шесть батареек AA. Держи EV3 портами с 1 по 4 вперёд.
+**RU** · Установите аккумулятор или шесть батареек AA. Держите EV3 портами с 1 по 4 вперёд.
 
 **DE** · Setze den Akku oder sechs AA-Batterien ein. Halte den EV3 mit den Anschlüssen 1 bis 4 nach vorn.
 
@@ -1570,13 +1570,13 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 [PDF 31](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=31)
 
-**EN** · Count from the end with ports 1 to 4. Press the blue pin into the second side hole and the black pin into the third.
+**EN** · Count from the hidden end with ports 1–4. Press the blue pin into the second side hole and the black pin into the third.
 
-**NB** · Tell fra enden med portene 1 til 4. Trykk den blå pinnen inn i det andre hullet på siden og den svarte i det tredje.
+**NB** · Tell fra den skjulte enden med port 1–4. Trykk den blå pinnen inn i det andre hullet på siden og den svarte i det tredje.
 
-**RU** · Считайте от края с портами 1–4. Вставьте синий штифт во второе боковое отверстие, а чёрный в третье.
+**RU** · Считайте от скрытого края с портами 1–4. Вставьте синий штифт во второе боковое отверстие, а чёрный в третье.
 
-**DE** · Zähle vom Ende mit den Anschlüssen 1 bis 4. Drücke den blauen Stift ins zweite Seitenloch und den schwarzen ins dritte.
+**DE** · Zähle vom verdeckten Ende mit den Anschlüssen 1–4. Drücke den blauen Stift ins zweite Seitenloch und den schwarzen ins dritte.
 
 ![SH3LL Game (EV3 GAME) · 106](steps/sh3ll-game-106.png)
 
@@ -1606,7 +1606,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Sett endehullene på den siste bjelken med 13 hull på de to grå pinnene under EV3-klossen.
 
-**RU** · Надень последнюю балку на 13 отверстий крайними отверстиями на два серых штифта под EV3.
+**RU** · Наденьте последнюю балку на 13 отверстий крайними отверстиями на два серых штифта под EV3.
 
 **DE** · Drücke die Endlöcher des letzten 13er-Balkens auf die beiden grauen Stifte unter dem EV3.
 
@@ -1622,9 +1622,9 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Senk begge støttene. Sett bjelken på tre svarte pinner og panelene på de bakre pinnene. Trykk alle fire grå pinner på plass.
 
-**RU** · Опусти обе стойки. Надень балку на три чёрных штифта, а панели на задние штифты. Вставь все четыре серых штифта.
+**RU** · Опустите обе стойки. Наденьте балку на три чёрных штифта, а панели на задние штифты. Вставьте все четыре серых штифта.
 
-**DE** · Senke beide Stützen ab. Setze den Balken auf drei schwarze Stifte und die Verkleidungen auf die hinteren Stifte. Drücke alle vier grauen Stifte fest.
+**DE** · Senke beide Stützen ab. Setze den Balken auf drei schwarze Stifte und die Paneele auf die hinteren Stifte. Drücke alle vier grauen Stifte fest.
 
 ![SH3LL Game (EV3 GAME) · 109](steps/sh3ll-game-109.png)
 
@@ -1654,7 +1654,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Fargene hjelper deg å følge hver kabel. Sett en 25 cm kabel i trykksensoren nedenfra. Før den løse pluggen opp foran.
 
-**RU** · Цвета помогают проследить путь каждого кабеля. Вставь кабель 25 см в датчик касания снизу. Подними свободный штекер спереди.
+**RU** · Цвета помогают проследить путь каждого кабеля. Вставьте кабель 25 см в датчик касания снизу. Поднимите свободный штекер спереди.
 
 **DE** · Die Farben zeigen den Weg der Kabel. Stecke ein 25-cm-Kabel von unten in den Berührungssensor. Führe den freien Stecker vorne nach oben.
 
@@ -1670,7 +1670,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Koble en 25 cm kabel til den infrarøde sensoren. Hold motorkontakten fri.
 
-**RU** · Подключи кабель 25 см к инфракрасному датчику. Оставь разъём мотора свободным.
+**RU** · Подключите кабель 25 см к инфракрасному датчику. Оставьте разъём мотора свободным.
 
 **DE** · Stecke ein 25-cm-Kabel in den Infrarotsensor. Lass die Motorbuchse frei.
 
@@ -1686,7 +1686,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Koble trykksensoren til port 1. Hold løkken over de bevegelige bjelkene.
 
-**RU** · Подключи датчик касания к порту 1. Оставь петлю над подвижными балками.
+**RU** · Подключите датчик касания к порту 1. Оставьте петлю над подвижными балками.
 
 **DE** · Verbinde den Berührungssensor mit Anschluss 1. Halte die Schlaufe über den beweglichen Balken.
 
@@ -1702,7 +1702,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Før kabelen fra den infrarøde sensoren innenfor støtten til port 4. Hold den unna kloen.
 
-**RU** · Проведи кабель инфракрасного датчика с внутренней стороны стойки к порту 4. Не задевай захват.
+**RU** · Проведите кабель инфракрасного датчика с внутренней стороны стойки к порту 4. Не задевайте захват.
 
 **DE** · Führe das Infrarotkabel innen an der Stütze zu Anschluss 4. Halte es vom Greifer fern.
 
@@ -1718,7 +1718,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Bruk en 35 cm kabel fra den mellomstore motoren til A. Legg løkken bak EV3-klossen.
 
-**RU** · Соедини средний мотор с портом A кабелем 35 см. Уложи петлю позади EV3.
+**RU** · Соедините средний мотор с портом A кабелем 35 см. Уложите петлю позади EV3.
 
 **DE** · Verbinde den mittleren Motor mit A über ein 35-cm-Kabel. Lege die Schlaufe hinter den EV3.
 
@@ -1734,7 +1734,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Se mot skjermen. Koble den store motoren til venstre til B med en 25 cm kabel.
 
-**RU** · Встань лицом к экрану. Подключи левый большой мотор к B кабелем 25 см.
+**RU** · Встаньте лицом к экрану. Подключите левый большой мотор к B кабелем 25 см.
 
 **DE** · Schau auf das Display. Verbinde den großen Motor links mit B über ein 25-cm-Kabel.
 
@@ -1746,13 +1746,13 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 [PDF 34](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=34) · 1 × 25 cm
 
-**EN** · Hold the infrared cable aside. Connect the other large motor to C with a 25 cm cable. Check that all plugs click in.
+**EN** · Hold the infrared cable aside. Facing the screen, connect the right motor to C with a 25 cm cable. Check that all plugs click in.
 
-**NB** · Hold kabelen til den infrarøde sensoren til side. Koble den andre store motoren til C med en 25 cm kabel. Sjekk at alle pluggene klikker på plass.
+**NB** · Hold den infrarøde kabelen til side. Sett mot skjermen går høyre motor til C med 25 cm kabel. Sjekk at alle pluggene klikker på plass.
 
-**RU** · Отведи кабель инфракрасного датчика в сторону. Подключи второй большой мотор к C кабелем 25 см. Проверь, что все штекеры защёлкнулись.
+**RU** · Отведите кабель инфракрасного датчика в сторону. Стоя лицом к экрану, подключите правый мотор к C кабелем 25 см. Проверьте защёлки всех штекеров.
 
-**DE** · Halte das Kabel des Infrarotsensors zur Seite. Verbinde den anderen großen Motor mit C über ein 25-cm-Kabel. Prüfe, ob alle Stecker einrasten.
+**DE** · Halte das Infrarotkabel beiseite. Verbinde beim Blick aufs Display den rechten Motor mit C über ein 25 cm langes Kabel. Prüfe alle Stecker auf festen Sitz.
 
 ![SH3LL Game (EV3 GAME) · 117](steps/sh3ll-game-117.png)
 
@@ -1766,7 +1766,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Ta en 4L-aksel med stopp. Hold stoppen nederst.
 
-**RU** · Возьми ось 4L с упором. Держи упором вниз.
+**RU** · Возьмите ось 4L с упором. Держите упором вниз.
 
 **DE** · Nimm eine 4L-Achse mit Anschlag. Halte den Anschlag unten.
 
@@ -1780,7 +1780,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Tre en bjelke med 15 hull på akselen gjennom hull 8.
 
-**RU** · Надень балку на 15 отверстий на ось через отверстие 8.
+**RU** · Наденьте балку на 15 отверстий на ось через отверстие 8.
 
 **DE** · Stecke einen 15er-Balken mit Loch 8 auf die Achse.
 
@@ -1796,7 +1796,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Sett svarte pinner i hull 7 og 9 ved akselen.
 
-**RU** · Вставь чёрные штифты в отверстия 7 и 9 рядом с осью.
+**RU** · Вставьте чёрные штифты в отверстия 7 и 9 рядом с осью.
 
 **DE** · Stecke schwarze Stifte in Loch 7 und 9 neben der Achse.
 
@@ -1810,7 +1810,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Sett to svarte pinner i hver ende.
 
-**RU** · Вставь по два чёрных штифта с каждого конца.
+**RU** · Вставьте по два чёрных штифта с каждого конца.
 
 **DE** · Stecke an jedem Ende zwei schwarze Stifte ein.
 
@@ -1824,7 +1824,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Tre tannhjulet med 36 tenner på akselen og trykk det på de to midterste pinnene.
 
-**RU** · Надень шестерню с 36 зубьями на ось и два средних штифта.
+**RU** · Наденьте шестерню с 36 зубьями на ось и два средних штифта.
 
 **DE** · Drücke das Zahnrad mit 36 Zähnen auf die Achse und beide mittleren Stifte.
 
@@ -1838,7 +1838,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Skyv en rød bøssing ned til tannhjulet.
 
-**RU** · Сдвинь красную втулку до шестерни.
+**RU** · Сдвиньте красную втулку до шестерни.
 
 **DE** · Schiebe eine rote Buchse bis zum Zahnrad.
 
@@ -1852,7 +1852,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Trykk den røde akselskjøten på akselen.
 
-**RU** · Надень красную муфту на ось.
+**RU** · Наденьте красную муфту на ось.
 
 **DE** · Drücke den roten Achsverbinder auf die Achse.
 
@@ -1866,7 +1866,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Skyv en 6L-aksel inn i den åpne enden av skjøten til den stopper.
 
-**RU** · Вставь ось 6L в открытый конец муфты до упора.
+**RU** · Вставьте ось 6L в открытый конец муфты до упора.
 
 **DE** · Schiebe eine 6L-Achse bis zum Anschlag ins offene Ende des Verbinders.
 
@@ -1882,7 +1882,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Skyv enda en rød bøssing ned til skjøten.
 
-**RU** · Сдвинь ещё одну красную втулку до муфты.
+**RU** · Сдвиньте ещё одну красную втулку до муфты.
 
 **DE** · Schiebe eine weitere rote Buchse bis zum Verbinder.
 
@@ -1896,7 +1896,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Trykk en T-bjelke på hvert pinnepar i endene. Vend de brede endene bort fra tannhjulet.
 
-**RU** · Надень Т-образные балки на крайние пары штифтов. Направь широкие концы от шестерни.
+**RU** · Наденьте Т-образные балки на крайние пары штифтов. Направьте широкие концы от шестерни.
 
 **DE** · Drücke je einen T-Balken auf die äußeren Stiftpaare. Die breiten Enden zeigen vom Zahnrad weg.
 
@@ -1910,7 +1910,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Sett svarte pinner nedenfra i de ytterste hullene på begge T-bjelkene.
 
-**RU** · Вставь чёрные штифты снизу в крайние отверстия обеих Т-образных балок.
+**RU** · Вставьте чёрные штифты снизу в крайние отверстия обеих Т-образных балок.
 
 **DE** · Stecke von unten schwarze Stifte in die äußeren Löcher beider T-Balken.
 
@@ -1924,7 +1924,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Legg en bjelke med 9 hull midt under hver T-bjelke. Trykk dem på pinnene i hull 4 og 6.
 
-**RU** · Поставь под каждой Т-образной балкой балку на 9 отверстий. Надень на штифты отверстиями 4 и 6.
+**RU** · Поставьте под каждой Т-образной балкой балку на 9 отверстий. Наденьте на штифты отверстиями 4 и 6.
 
 **DE** · Setze unter jeden T-Balken einen 9er-Balken. Drücke Loch 4 und 6 auf die Stifte.
 
@@ -1938,7 +1938,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Ta en 4L-aksel med stopp. Hold stoppen nederst.
 
-**RU** · Возьми ось 4L с упором. Держи упором вниз.
+**RU** · Возьмите ось 4L с упором. Держите упором вниз.
 
 **DE** · Nimm eine 4L-Achse mit Anschlag. Halte den Anschlag unten.
 
@@ -1952,7 +1952,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Tre en bjelke med 15 hull på akselen gjennom hull 8.
 
-**RU** · Надень балку на 15 отверстий на ось через отверстие 8.
+**RU** · Наденьте балку на 15 отверстий на ось через отверстие 8.
 
 **DE** · Stecke einen 15er-Balken mit Loch 8 auf die Achse.
 
@@ -1968,7 +1968,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Sett svarte pinner i hull 7 og 9 ved akselen.
 
-**RU** · Вставь чёрные штифты в отверстия 7 и 9 рядом с осью.
+**RU** · Вставьте чёрные штифты в отверстия 7 и 9 рядом с осью.
 
 **DE** · Stecke schwarze Stifte in Loch 7 und 9 neben der Achse.
 
@@ -1982,7 +1982,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Sett to svarte pinner i hver ende.
 
-**RU** · Вставь по два чёрных штифта с каждого конца.
+**RU** · Вставьте по два чёрных штифта с каждого конца.
 
 **DE** · Stecke an jedem Ende zwei schwarze Stifte ein.
 
@@ -1996,7 +1996,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Tre tannhjulet med 36 tenner på akselen og trykk det på de to midterste pinnene.
 
-**RU** · Надень шестерню с 36 зубьями на ось и два средних штифта.
+**RU** · Наденьте шестерню с 36 зубьями на ось и два средних штифта.
 
 **DE** · Drücke das Zahnrad mit 36 Zähnen auf die Achse und beide mittleren Stifte.
 
@@ -2010,7 +2010,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Skyv en rød bøssing ned til tannhjulet.
 
-**RU** · Сдвинь красную втулку до шестерни.
+**RU** · Сдвиньте красную втулку до шестерни.
 
 **DE** · Schiebe eine rote Buchse bis zum Zahnrad.
 
@@ -2024,7 +2024,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Trykk den røde akselskjøten på akselen.
 
-**RU** · Надень красную муфту на ось.
+**RU** · Наденьте красную муфту на ось.
 
 **DE** · Drücke den roten Achsverbinder auf die Achse.
 
@@ -2038,7 +2038,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Skyv en 6L-aksel inn i den åpne enden av skjøten til den stopper.
 
-**RU** · Вставь ось 6L в открытый конец муфты до упора.
+**RU** · Вставьте ось 6L в открытый конец муфты до упора.
 
 **DE** · Schiebe eine 6L-Achse bis zum Anschlag ins offene Ende des Verbinders.
 
@@ -2054,7 +2054,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Skyv enda en rød bøssing ned til skjøten.
 
-**RU** · Сдвинь ещё одну красную втулку до муфты.
+**RU** · Сдвиньте ещё одну красную втулку до муфты.
 
 **DE** · Schiebe eine weitere rote Buchse bis zum Verbinder.
 
@@ -2068,7 +2068,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Trykk en T-bjelke på hvert pinnepar i endene. Vend de brede endene bort fra tannhjulet.
 
-**RU** · Надень Т-образные балки на крайние пары штифтов. Направь широкие концы от шестерни.
+**RU** · Наденьте Т-образные балки на крайние пары штифтов. Направьте широкие концы от шестерни.
 
 **DE** · Drücke je einen T-Balken auf die äußeren Stiftpaare. Die breiten Enden zeigen vom Zahnrad weg.
 
@@ -2082,7 +2082,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Sett svarte pinner nedenfra i de ytterste hullene på begge T-bjelkene.
 
-**RU** · Вставь чёрные штифты снизу в крайние отверстия обеих Т-образных балок.
+**RU** · Вставьте чёрные штифты снизу в крайние отверстия обеих Т-образных балок.
 
 **DE** · Stecke von unten schwarze Stifte in die äußeren Löcher beider T-Balken.
 
@@ -2096,7 +2096,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Legg en bjelke med 9 hull midt under hver T-bjelke. Trykk dem på pinnene i hull 4 og 6.
 
-**RU** · Поставь под каждой Т-образной балкой балку на 9 отверстий. Надень на штифты отверстиями 4 и 6.
+**RU** · Поставьте под каждой Т-образной балкой балку на 9 отверстий. Наденьте на штифты отверстиями 4 и 6.
 
 **DE** · Setze unter jeden T-Balken einen 9er-Balken. Drücke Loch 4 und 6 auf die Stifte.
 
@@ -2110,7 +2110,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Løft roboten. Skyv den lange akselen opp gjennom det røde motornavet. Hold begge tverrbjelkene unna føttene.
 
-**RU** · Приподними робота. Введи длинную ось снизу в красную ступицу мотора. Не задевай ножки поперечинами.
+**RU** · Приподнимите робота. Введите длинную ось снизу в красную ступицу мотора. Не задевайте ножки поперечинами.
 
 **DE** · Hebe den Roboter an. Schiebe die lange Achse von unten durch die rote Motornabe. Halte die Querbalken von den Füßen fern.
 
@@ -2128,7 +2128,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Løft roboten. Skyv den lange akselen opp gjennom det røde motornavet. Hold begge tverrbjelkene unna føttene.
 
-**RU** · Приподними робота. Введи длинную ось снизу в красную ступицу мотора. Не задевай ножки поперечинами.
+**RU** · Приподнимите робота. Введите длинную ось снизу в красную ступицу мотора. Не задевайте ножки поперечинами.
 
 **DE** · Hebe den Roboter an. Schiebe die lange Achse von unten durch die rote Motornabe. Halte die Querbalken von den Füßen fern.
 
@@ -2146,7 +2146,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Tre et grått tannhjul med 24 tenner på toppen av akselen. Drei tverrbjelken og sjekk at den går fritt.
 
-**RU** · Сверху надень серую шестерню с 24 зубьями. Поверни поперечину и проверь свободный ход.
+**RU** · Сверху наденьте серую шестерню с 24 зубьями. Поверните поперечину и проверьте свободный ход.
 
 **DE** · Stecke ein graues Zahnrad mit 24 Zähnen oben auf die Achse. Drehe den Querbalken und prüfe den freien Lauf.
 
@@ -2160,11 +2160,11 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **EN** · Fit the second grey 24-tooth gear. Turn one bar at a time. Park the bars parallel again.
 
-**NB** · Sett på det andre grå tannhjulet med 24 tenner. Drei én stang om gangen. Still stengene parallelt igjen.
+**NB** · Sett på det andre grå tannhjulet med 24 tenner. Drei én tverrbjelke om gangen. Still tverrbjelkene parallelt igjen.
 
-**RU** · Надень вторую серую шестерню с 24 зубьями. Вращай поперечины по одной. Снова поставь их параллельно.
+**RU** · Наденьте вторую серую шестерню с 24 зубьями. Вращайте поперечины по одной. Снова поставьте их параллельно.
 
-**DE** · Stecke das zweite graue Zahnrad mit 24 Zähnen auf. Drehe immer nur einen Balken. Stelle beide wieder parallel.
+**DE** · Stecke das zweite graue Zahnrad mit 24 Zähnen auf. Drehe immer nur einen Querbalken. Stelle beide wieder parallel.
 
 ![SH3LL Game (EV3 GAME) · 145](steps/sh3ll-game-145.png)
 
@@ -2178,7 +2178,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 **NB** · Legg tre dekk flatt på rad ved siden av roboten.
 
-**RU** · Положи три шины в ряд рядом с роботом.
+**RU** · Положите три шины в ряд рядом с роботом.
 
 **DE** · Lege drei Reifen flach nebeneinander neben den Roboter.
 
@@ -2188,13 +2188,13 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 [PDF 43](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=43) · 3 × `56145:0`
 
-**EN** · Press each rim halfway into a tyre. Leave enough space inside to hide the ball.
+**EN** · Press each rim into a tyre. Measure 27 mm from the table to the top of the rim.
 
-**NB** · Trykk hver felg halvveis inn i et dekk. La det være plass til å skjule ballen.
+**NB** · Trykk hver felg inn i et dekk. Mål 27 mm fra bordet til toppen av felgen.
 
-**RU** · Вставь каждый обод в шину наполовину. Оставь внутри место для шарика.
+**RU** · Вставьте обода в шины. От стола до верха обода должно быть 27 мм.
 
-**DE** · Drücke jede Felge halb in einen Reifen. Lass innen Platz für die Kugel.
+**DE** · Drücke jede Felge in einen Reifen. Vom Tisch bis zur Felgenoberkante sind es 27 mm.
 
 ![SH3LL Game (EV3 GAME) · 147](steps/sh3ll-game-147.png)
 
@@ -2202,29 +2202,31 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 ## 148 / 155
 
-[PDF 43](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=43) · 1 × `54821:4`
+[PDF 43](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=43)
 
-**EN** · Line up the cups between the bars. Lay the ball in front. Keep fingers clear of the moving bars.
+**EN** · Cut three pairs of discs 30 and 16 mm across from 1 mm card. Roll three paper tubes, each 8 mm across and 9 mm tall. Glue the tube between the disc centres.
 
-**NB** · Sett koppene på rad mellom stengene. Legg ballen foran. Hold fingrene unna stengene når de beveger seg.
+**NB** · Klipp tre par skiver på 30 og 16 mm i diameter fra 1 mm papp. Rull tre papirrør, 8 mm i diameter og 9 mm høye. Lim røret mellom midten av skivene.
 
-**RU** · Поставь стаканчики в ряд между поперечинами. Положи шарик спереди. Береги пальцы от движущихся поперечин.
+**RU** · Вырежьте из картона толщиной 1 мм три пары дисков диаметром 30 и 16 мм. Сверните три бумажные трубки диаметром 8 мм и высотой 9 мм. Приклейте трубку между центрами дисков.
 
-**DE** · Stelle die Becher in einer Reihe zwischen die Balken. Lege die Kugel davor. Halte die Finger von den beweglichen Balken fern.
+**DE** · Schneide drei Scheibenpaare mit 30 und 16 mm Durchmesser aus 1 mm dickem Karton aus. Rolle drei Papierröhrchen mit 8 mm Durchmesser und 9 mm Höhe. Klebe das Rohr mittig zwischen die Scheiben.
 
 ![SH3LL Game (EV3 GAME) · 148](steps/sh3ll-game-148.png)
 
+![SH3LL Game (EV3 GAME) · 148a](steps/sh3ll-game-148a.png)
+
 ## 149 / 155
 
-[PDF 31](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=31)
+[PDF 43](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=43)
 
-**EN** · Switch the EV3 off. Press the clips and unplug 1 and 4 at the EV3.
+**EN** · Tape each large disc flat on the rim. Check that each cup is 38 mm tall. With power off, test that the claw lifts each cup by the handle.
 
-**NB** · Slå av EV3-klossen. Trykk inn låsene og trekk ut 1 og 4 på EV3-klossen.
+**NB** · Fest den store skiven flatt på felgen med teip. Sjekk at hver kopp er 38 mm høy. Slå av strømmen og prøv om kloa løfter hver kopp i håndtaket.
 
-**RU** · Выключи EV3. Нажми защёлки и вынь штекеры из портов 1 и 4 на блоке.
+**RU** · Закрепите большие диски на ободах скотчем. Проверьте высоту каждого стаканчика — 38 мм. Отключите питание и проверьте, поднимает ли захват каждый стаканчик за ручку.
 
-**DE** · Schalte den EV3 aus. Drücke die Laschen und ziehe die Stecker 1 und 4 am EV3 ab.
+**DE** · Klebe die großen Scheiben flach auf die Felgen. Prüfe die Höhe jedes Bechers von 38 mm. Prüfe bei ausgeschaltetem EV3, ob der Greifer jeden Becher am Griff hebt.
 
 ![SH3LL Game (EV3 GAME) · 149](steps/sh3ll-game-149.png)
 
@@ -2232,45 +2234,45 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 ## 150 / 155
 
-[PDF 31](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=31)
+[PDF 43](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=43) · 1 × `54821:4`
 
-**EN** · Unplug A, B and C at the EV3. Lay the cables to the sides.
+**EN** · Facing the screen, B is left and C right. Put one cup between the bars and one outside each bar. Set the red ball aside and keep hands clear.
 
-**NB** · Trekk ut A, B og C på EV3-klossen. Legg kablene til sidene.
+**NB** · Sett mot skjermen er B til venstre og C til høyre. Sett én kopp mellom tverrbjelkene og én utenfor hver. Legg den røde ballen til side og hold hendene unna.
 
-**RU** · Отключи A, B и C на блоке EV3. Отведи кабели в стороны.
+**RU** · Если смотреть на экран, B слева, C справа. Поставьте один стаканчик между поперечинами и по одному снаружи каждой. Отложите красный шарик и уберите руки.
 
-**DE** · Ziehe A, B und C am EV3 ab. Lege die Kabel zur Seite.
+**DE** · Beim Blick aufs Display ist B links und C rechts. Stelle einen Becher zwischen die Querbalken und je einen außen daneben. Lege die rote Kugel beiseite und halte die Hände fern.
 
 ![SH3LL Game (EV3 GAME) · 150](steps/sh3ll-game-150.png)
-
-![SH3LL Game (EV3 GAME) · 150a](steps/sh3ll-game-150a.png)
 
 ## 151 / 155
 
 [PDF 31](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=31)
 
-**EN** · Leave the EV3 fixed to its supports. Move all five loose plugs away from the battery.
+**EN** · Switch off the EV3. Press the clips to unplug only B and C at the EV3. Leave A, 1 and 4 connected.
 
-**NB** · La EV3-klossen sitte på støttene. Flytt alle fem løse plugger vekk fra batteriet.
+**NB** · Slå av EV3-klossen. Trykk inn låsene og trekk ut bare B og C på EV3-klossen. La A, 1 og 4 sitte.
 
-**RU** · Оставьте EV3 на стойках. Отведите все пять свободных штекеров от батарейного отсека.
+**RU** · Выключите EV3. Нажмите защёлки и отсоедините только B и C от EV3. Оставьте A, 1 и 4 подключёнными.
 
-**DE** · Lass den EV3 an den Stützen befestigt. Halte alle fünf losen Stecker vom Batteriefach fern.
+**DE** · Schalte den EV3 aus. Drücke die Laschen und ziehe nur B und C am EV3 ab. Lass A, 1 und 4 angeschlossen.
 
 ![SH3LL Game (EV3 GAME) · 151](steps/sh3ll-game-151.png)
+
+![SH3LL Game (EV3 GAME) · 151a](steps/sh3ll-game-151a.png)
 
 ## 152 / 155
 
 [PDF 31](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=31)
 
-**EN** · Release the clips and pull the pack or lid straight away from the back of the EV3. Replace the pack or all six AA cells.
+**EN** · Keep the EV3 fixed to both supports. Move the two loose plugs to the sides. Keep A clear of the lid.
 
-**NB** · Løsne låsene og trekk batteriet eller lokket rett ut fra baksiden av EV3-klossen. Bytt batteripakken eller alle seks AA-batteriene.
+**NB** · La EV3-klossen sitte på begge støttene. Legg de to løse pluggene til sidene. Hold A unna lokket.
 
-**RU** · Отожмите защёлки и снимите аккумулятор или крышку перпендикулярно задней стенке EV3. Замените аккумулятор или все шесть батареек AA.
+**RU** · Оставьте EV3 на обеих стойках. Отведите два свободных штекера в стороны. Отведите кабель A от крышки.
 
-**DE** · Löse die Laschen und ziehe den Akku oder Deckel gerade von der Rückseite des EV3 ab. Wechsle den Akku oder alle sechs AA-Batterien.
+**DE** · Lass den EV3 an beiden Stützen befestigt. Lege die beiden losen Stecker zur Seite. Halte A vom Deckel fern.
 
 ![SH3LL Game (EV3 GAME) · 152](steps/sh3ll-game-152.png)
 
@@ -2278,43 +2280,41 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 [PDF 31](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=31)
 
-**EN** · Keep the cables clear. Press the pack or lid into place until both clips click.
+**EN** · Press both clips on the speaker side. Swing that side out first and free the two lugs. Replace the pack or all six AA cells.
 
-**NB** · Hold kablene unna. Trykk batteripakken eller lokket på plass til begge låsene klikker.
+**NB** · Trykk inn begge låsene på høyttalersiden. Vipp denne siden ut først og løsne begge tappene. Bytt batteripakken eller alle seks AA-batteriene.
 
-**RU** · Отведите провода в сторону. Прижмите аккумулятор или крышку до щелчка обеих защёлок.
+**RU** · Нажмите обе защёлки со стороны динамика. Сначала откиньте эту сторону и освободите оба выступа. Замените аккумулятор или все шесть батареек AA.
 
-**DE** · Halte die Kabel frei. Drücke den Akku oder Deckel fest, bis beide Laschen einrasten.
+**DE** · Drücke beide Laschen auf der Lautsprecherseite. Klappe diese Seite zuerst heraus und löse beide Nasen. Wechsle den Akku oder alle sechs AA-Batterien.
 
 ![SH3LL Game (EV3 GAME) · 153](steps/sh3ll-game-153.png)
 
 ## 154 / 155
 
-[PDF 34](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=34)
+[PDF 31](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=31)
 
-**EN** · Reconnect A, B and C. Keep the cables behind the motors.
+**EN** · Keep the cables clear. Hook both lugs in on the USB side first. Press the speaker side until both clips click.
 
-**NB** · Koble til A, B og C igjen. Hold kablene bak motorene.
+**NB** · Hold kablene unna. Hekt inn begge tappene på USB-siden først. Trykk på høyttalersiden til begge låsene klikker.
 
-**RU** · Снова подключи A, B и C. Оставь кабели позади моторов.
+**RU** · Отведите провода в сторону. Сначала вставьте оба выступа со стороны USB. Прижмите край у динамика до щелчка обеих защёлок.
 
-**DE** · Schließe A, B und C wieder an. Lass die Kabel hinter den Motoren.
+**DE** · Halte die Kabel frei. Hake zuerst beide Nasen auf der USB-Seite ein. Drücke die Lautsprecherseite an, bis beide Laschen einrasten.
 
 ![SH3LL Game (EV3 GAME) · 154](steps/sh3ll-game-154.png)
 
-![SH3LL Game (EV3 GAME) · 154a](steps/sh3ll-game-154a.png)
-
 ## 155 / 155
 
-[PDF 31](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=31)
+[PDF 34](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=34)
 
-**EN** · Connect the touch sensor to 1 and the infrared sensor to 4. Check that both loops clear the bars.
+**EN** · Face the screen. Reconnect the left motor to B and the right to C. Keep both loops clear of the bars.
 
-**NB** · Koble trykksensoren til 1 og den infrarøde sensoren til 4. Sjekk at løkkene går klar av tverrbjelkene.
+**NB** · Se mot skjermen. Koble venstre motor til B og høyre til C igjen. Hold begge løkkene unna tverrbjelkene.
 
-**RU** · Подключи датчик касания к 1, инфракрасный датчик к 4. Проверь, что петли не задевают поперечины.
+**RU** · Встаньте лицом к экрану. Подключите левый мотор к B, правый к C. Не допускайте касания проводов и поперечин.
 
-**DE** · Schließe den Berührungssensor an 1 und den Infrarotsensor an 4 an. Halte beide Schlaufen von den Querbalken fern.
+**DE** · Schau aufs Display. Schließe den linken Motor wieder an B an und den rechten an C. Halte beide Schlaufen von den Querbalken fern.
 
 ![SH3LL Game (EV3 GAME) · 155](steps/sh3ll-game-155.png)
 
