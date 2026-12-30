@@ -45,15 +45,21 @@ def lesson(robot: ClassroomRobot):
         robot.reset_degrees(STEERING)
         robot.reset_timer()
         robot.led("orange")
+        while robot.button_is("center") and robot.timer() < 2:
+            robot.wait(0.02)
+        if robot.button_is("center"):
+            finish()
         trim = 0
         previous = -1
         stable = 0
         ready = False
         driving = False
+        last_read = 0
         target = 0
         # A release is required before each new command, also after the limit.
         while robot.timer() < 90:
             key = robot.remote(EYES, 1)
+            last_read = robot.timer()
             if key != previous:
                 brake()
                 driving = False
@@ -96,6 +102,7 @@ def lesson(robot: ClassroomRobot):
                             right = 24
                         position(target)
                         if robot.remote(EYES, 1) == key:
+                            last_read = robot.timer()
                             robot.reset_degrees(LEFT)
                             robot.reset_degrees(RIGHT)
                             robot.motor_start_at(LEFT, left)
@@ -123,6 +130,14 @@ def lesson(robot: ClassroomRobot):
                 if abs(b) >= 980 or abs(c) >= 980 or now - start >= 6:
                     brake()
                     driving = False
+            robot.wait(0.02)
+        finish()
+
+    with robot.start():
+        # An IR read can wait for the sensor. Brake even while it is waiting.
+        while robot.timer() < 90:
+            if driving and robot.timer() - last_read > 0.15:
+                finish()
             robot.wait(0.02)
         finish()
 
