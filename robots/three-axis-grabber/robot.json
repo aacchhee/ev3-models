@@ -1,0 +1,9 @@
+{
+  "name": "Three-axis Grabber",
+  "guide": "illustrated",
+  "model": "cad/animals/geometry/models/fll-715/model.ldr",
+  "api": [
+    "three-axis-grabber"
+  ],
+  "inspiration": "fll-715"
+}
