@@ -4,11 +4,13 @@ Orientation reference: LEGO MINDSTORMS EV3 User Guide, p. 10, diagrams 1–3.
 Draw the contacts and six cells independently. The pair of positive terminals
 at top left and bottom right stays in place if the brick is turned end for end.
 With "left", the EV3 stands on its long edge and the latches are on the left.
+Set "latches" to False when an earlier step has taken the lid off. The two
+arrows that press the catches then stay out.
 """
 from PIL import Image, ImageDraw
 
 
-def cells(remove=False, left=False):
+def cells(remove=False, left=False, latches=True):
     ink, edge, paper = '#243347', '#7a8a9c', '#e5ebf1'
     green, copper = '#008657', '#b45519'
     panel = Image.new('RGB', (1460, 1010), 'white')
@@ -45,7 +47,7 @@ def cells(remove=False, left=False):
     for x in (332, 1128):
         box((x-79, 906, x+79, 984), 10, fill=edge)
         box((x-60, 914, x+60, 956), 7, fill=ink)
-        if remove:
+        if remove and latches:
             pen.line((x, 1005, x, 919), green, 22)
             pen.polygon([(x-44, 935), (x+44, 935), (x, 879)], fill=green)
     panel = panel.resize((730,505), Image.Resampling.LANCZOS)
