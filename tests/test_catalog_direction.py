@@ -1,14 +1,18 @@
 """Exercise the direction of catalog moves offline, including reusable missions."""
 
 from dataclasses import replace
+from pathlib import Path
 from unittest import TestCase
 from unittest.mock import patch
+
+import yaml
 
 from examples.catalog import DEMOS
 from models import PROFILES, robot_for
 from motion import Drive
 from outcomes import Result
 from robot import brick_method
+from studio.guides.catalogue import catalogue
 from ev3libs.testing import simulate
 from tests.test_models import moves
 from tests.test_profiles import fixture, method_source, settings, snippet, types
@@ -96,3 +100,24 @@ class CatalogDirection(TestCase):
         lesson = snippet(Custom, ["r.raw()", "r.back_away()", "r.drive(0.3, speed=-10)"])
         self.assertEqual(moves(simulate(lesson)[0]),
                          [(6, 15, 400), (6, 15, 60), (6, -10, 300)])
+
+    def test_guides_name_the_front_of_robots_that_need_minus(self):
+        # Brick Studio reads "front" beside "drive" and suggests it in the wheels block.
+        lessons = Path(__file__).resolve().parents[1] / "studio" / "guides" / "lessons" / "projects.yml"
+        notes = {alias: row.get("use", []) for row in yaml.safe_load(lessons.read_text(encoding="utf8"))["robots"]
+                 for alias in row["models"]}
+        turned = set()
+        for entry in catalogue():
+            for profile in entry["profiles"]:
+                alias = profile["id"]
+                with self.subTest(profile=alias):
+                    self.assertEqual(profile.get("front"), "minus" if robot_for(alias).ratio < 0 else None)
+                    if "front" not in profile:
+                        continue
+                    turned.add(alias)
+                    if alias in notes:
+                        left, right = profile.get("drive", "BC")
+                        self.assertTrue(any(all(f"{left}, {right}" in text and "↑−" in text for text in note)
+                                            for note in notes[alias]))
+        self.assertEqual(turned, {"bobb3e", "dinor3x", "droidbot-model-c", "ev3d4", "ev3meg", "kraz3",
+                                  "robodoz3r", "upright-rover-core", "wytch3"})
