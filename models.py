@@ -12,9 +12,9 @@ from classroom_vehicles import VEHICLE_MODELS
 from ev3lessons import COMMUNITY_MODELS, COMMUNITY_PROFILES, Discovery, Enterprise
 from examples.checked_motors import CheckedMotors
 from fllcasts import FLL_MODELS
-from logic import Assign, Block, Compare, Expr, Log, Marker
+from logic import Assign, Block, Compare, Expr, Log, Logic, Marker
 from model_base import BASE, KINDS, Mechanism, Model, travel
-from motion import Drive
+from motion import Drive, Guard
 from robot import Robot, command
 from robotsquare import BONUS_MODELS
 from vehicle import TwoWheelVehicle
@@ -274,6 +274,79 @@ class RobotArmH25(CheckedMotors, Mechanism):
         and 10 degrees below it. The per-call check cannot track travel.
         """
         self.motor(ARM_LIFT, degrees=5 * travel(degrees, 10), speed=-10 if degrees > 0 else 10)
+
+    def _arm_gate(self, errors, label):
+        """Abort the entire lesson on any bad reading. Never seek a missing target."""
+        step = len(self._actions) + 1
+        self._record(Block("if", label, Logic("or", tuple(errors))))
+        self._record(Assign("goal.result", Expr("int", 0), label))
+        self._require_target()
+        self._record(Marker("end", step))
+
+    @command
+    def transfer_foam(self):
+        """One adult-only transfer from the open, level, just-pressed pose in START.md."""
+        self._check_spare_at_start = True
+        base = self._sensor_port("pressed", ARM_BASE_SWITCH) - 1
+        reference = self._sensor_port("reflection", ARM_ELBOW_REFERENCE) - 1
+        switch, light = Expr("pressed", base), Expr("reflection", reference)
+        enter, up = Expr("button", 2), Expr("button", 1)
+        zero = Expr("int", 0)
+        self._arm_gate([Compare(switch, "==", zero), Compare(light, "<", Expr("int", 32)),
+                        Compare(enter, "==", zero), Compare(up, "!=", zero)], "Check start and Enter")
+        self.index_arm()
+        self.show("Enter off. Hold UP")
+        self.wait(3)
+
+        # The pose is in signed motor degrees relative to the original zeros.
+        # Each gate checks all shafts, including the two currently holding.
+        pose = {ARM_GRIP: 0, ARM_LIFT: 0, ARM_BASE: 0}
+
+        def check(next_port=None):
+            expected = int(pose[ARM_BASE] == 0)
+            threshold = 32 if pose[ARM_LIFT] <= 2 else 0
+            errors = [Compare(switch, "!=", Expr("int", expected)),
+                      Compare(light, "<", Expr("int", threshold)),
+                      Compare(enter, "!=", zero), Compare(up, "==", zero)]
+            for port, target in pose.items():
+                reading = self._motor_angle(port)
+                if port == next_port:
+                    # Only use a count that passes this same check for the next move.
+                    self._record(Assign("arm.here", reading, "Read shaft position"))
+                    reading = Expr("var", "arm.here")
+                delta = Expr("-", args=(reading, Expr("int", target)))
+                errors.append(Compare(Expr("abs", args=(delta,)), ">", Expr("int", 2)))
+            self._arm_gate(errors, "Check keys, references and grip, lift and swivel angles")
+
+        def move(port, target):
+            check(port)
+            speed = 10 if target > pose[port] else -10
+            distance = Expr("abs", args=(Expr("-", args=(Expr("int", target),
+                                                         Expr("var", "arm.here"))),))
+            # End the last 10° of each return on contact OR the indexed
+            # distance, whichever comes first. Require contact after settling.
+            home = port == ARM_BASE and target == 0
+            guard = Guard((("pressed", base),), ">=", 50) if home else None
+            self._record(Drive(speed, 600 if home else 1500, (self._output(port),),
+                               degrees=distance, guard=guard))
+            self.wait(0.1)
+            pose[port] = target
+
+        move(ARM_BASE, -30)  # First verify switch release and the return, empty.
+        move(ARM_BASE, 0)
+        move(ARM_LIFT, 30)
+        move(ARM_GRIP, 35)
+        move(ARM_LIFT, 2)    # Leave two counts below level for the stop tolerance.
+        move(ARM_BASE, -30)
+        move(ARM_BASE, -78)
+        move(ARM_LIFT, 34)   # Seat the foam before opening, even with ±2 counts.
+        move(ARM_GRIP, 0)
+        move(ARM_LIFT, 2)
+        move(ARM_BASE, -30)
+        move(ARM_BASE, 0)
+        check()
+        self.show("Check block and home")
+        self.stop_all()
 
     @command
     def empty_stroke(self, degrees=6):
