@@ -18,6 +18,7 @@ def lesson(robot: ClassroomRobot):
     robot.write("Centre: stop", 1)
     robot.wait_button("center", "released")
     touched = 1
+    hold = 0
     while robot.button_is("center", "released"):
         key = robot.remote(EYES, 1)
         left = 0
@@ -32,7 +33,8 @@ def lesson(robot: ClassroomRobot):
             right = 0 - SPEED
         if left == 0 and right == 0:
             robot.stop_moving()
-        else:
+            hold = 0
+        elif hold == 0:
             robot.start_tank(left, right)
         claw = robot.remote(EYES, 4)
         if claw == 1:
@@ -42,8 +44,10 @@ def lesson(robot: ClassroomRobot):
         else:
             robot.motor_stop(CLAW)
         # A new press by the load stops the robot and closes the claw a little.
+        # The tracks then wait until you let go of the drive buttons.
         if robot.pressed(TOUCH, "pressed"):
             if touched == 0:
+                hold = 1
                 robot.stop_moving()
                 robot.motor_start_at(CLAW, 10)
                 robot.wait(0.3)

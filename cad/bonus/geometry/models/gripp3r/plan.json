@@ -1046,22 +1046,26 @@
       ],
       "text": [
         [
-          "Slide the gear against the half bush."
+          "Teeth towards the yellow half bush.",
+          "Slide the gear right up to it."
         ],
         [
-          "Skyv tannhjulet mot halvbøssingen."
+          "Tennene mot den gule halvbøssingen.",
+          "Skyv tannhjulet helt inntil."
         ],
         [
-          "Сдвиньте шестерню до полувтулки."
+          "Зубьями к жёлтой полувтулке.",
+          "Сдвиньте шестерню вплотную."
         ],
         [
-          "Schiebe das Zahnrad bis zur Halbbuchse."
+          "Zähne zur gelben Halbbuchse.",
+          "Schiebe das Zahnrad ganz heran."
         ]
       ],
       "eye": [
-        -0.7,
-        -0.6,
-        -1
+        -0.8,
+        -0.5,
+        0.6
       ],
       "only": [
         13,
@@ -3518,7 +3522,7 @@
         ],
         [
           "Schiebe die Achse von unten hinein.",
-          "Halte die Greifbacke bis die obere Achse sitzt."
+          "Halte die Greifbacke, bis die obere Achse sitzt."
         ]
       ],
       "eye": [
@@ -3560,7 +3564,7 @@
         ],
         [
           "Schiebe das Rad zwischen die oberen beiden Balken.",
-          "Drehe es bis es ins andere Rad greift."
+          "Drehe es, bis es ins andere Rad greift."
         ]
       ],
       "eye": [
@@ -4049,7 +4053,7 @@
         ],
         [
           "Schiebe die Achse von unten hinein.",
-          "Halte die Greifbacke bis die obere Achse sitzt."
+          "Halte die Greifbacke, bis die obere Achse sitzt."
         ]
       ],
       "eye": [
@@ -4091,7 +4095,7 @@
         ],
         [
           "Schiebe das Rad zwischen die oberen beiden Balken.",
-          "Drehe es bis es ins andere Rad greift."
+          "Drehe es, bis es ins andere Rad greift."
         ]
       ],
       "eye": [
@@ -9218,19 +9222,19 @@
       "text": [
         [
           "Lower the EV3 and chest together between the hinges. Keep ports A to D at the top.",
-          "Hold them until the two red pins go in next."
+          "Hold them while the two red pins go in next."
         ],
         [
-          "Senk EV3 og brystet sammen mellom hengslene med portene A til D øverst.",
-          "Hold delene til begge røde pinner er på plass i neste trinn."
+          "Senk EV3 og brystet sammen mellom hengslene. Hold portene A til D øverst.",
+          "Hold delene mens begge de røde pinnene settes inn i neste trinn."
         ],
         [
-          "Опустите EV3 вместе с нагрудником между шарнирами портами A–D вверх.",
-          "Придерживайте детали до установки двух красных штифтов на следующем шаге."
+          "Опустите EV3 вместе с нагрудником между шарнирами. Порты A–D держите сверху.",
+          "Придерживайте детали, пока вставляете два красных штифта на следующем шаге."
         ],
         [
-          "Senke den EV3 mit der Brustplatte zwischen die Scharniere. Die Anschlüsse A bis D zeigen nach oben.",
-          "Halte beides fest, bis im nächsten Schritt die beiden roten Stifte sitzen."
+          "Senke den EV3 mit dem Bruststück zwischen die Scharniere. Die Anschlüsse A bis D zeigen nach oben.",
+          "Halte beides fest, während du im nächsten Schritt die beiden roten Stifte einsetzt."
         ]
       ],
       "eye": [
@@ -9299,19 +9303,23 @@
       "text": [
         [
           "For battery clearance, use the holes one position closer to the battery than on LEGO page 51.",
-          "Fit both red hinge pins."
+          "Fit both red hinge pins.",
+          "Hold the EV3. It still tips until step 167."
         ],
         [
           "Bruk hullene ett trinn nærmere batteriet enn på LEGO-side 51 for å gi det plass.",
-          "Sett inn begge røde hengselpinner."
+          "Sett inn begge røde hengselpinner.",
+          "Hold EV3 fast. Den kan vippe helt til trinn 167."
         ],
         [
           "Чтобы поместился аккумулятор, выберите отверстия на одно деление ближе к нему, чем на странице 51 LEGO.",
-          "Вставьте оба красных штифта шарниров."
+          "Вставьте оба красных штифта шарниров.",
+          "Придерживайте EV3. До шага 167 он ещё может наклониться."
         ],
         [
           "Für den Akku nimm die Löcher eine Position näher am Batteriefach als auf LEGO-Seite 51.",
-          "Setze beide roten Scharnierstifte ein."
+          "Setze beide roten Scharnierstifte ein.",
+          "Halte den EV3 fest. Er kann bis Schritt 167 noch kippen."
         ]
       ],
       "eye": [
@@ -15585,7 +15593,7 @@
           "Skyv akslingen gjennom begge bjelkene til enden flukter."
         ],
         [
-          "Вставьте ось до конца через обе балки."
+          "Вставьте ось через обе балки вровень с краем."
         ],
         [
           "Drücke die Achse bündig durch beide Balken."
@@ -20238,7 +20246,7 @@
         ],
         [
           "Stecke ein 35 cm langes Kabel in den Berührungssensor.",
-          "Führe das Kabel von hinten gesehen außen am linken Arm über der Raupe entlang."
+          "Führe das Kabel von hinten gesehen außen am linken Arm über der Kette entlang."
         ]
       ]
     },
@@ -20261,7 +20269,7 @@
         ],
         [
           "Lass das freie Ende in Anschluss 1 einrasten.",
-          "Halte das Kabel von beiden Greifarmen, Zahnrädern und Raupen fern."
+          "Halte das Kabel von beiden Greifarmen, Zahnrädern und Ketten fern."
         ]
       ],
       "eye": [
@@ -21869,23 +21877,23 @@
       "text": [
         [
           "For the rechargeable pack, press both tabs.",
-          "Lift a little and slide towards ports 1 to 4.",
-          "Fit the new pack in place of the lid."
+          "Lift the pack straight out, about 2 cm. Only then slide it towards ports 1 to 4.",
+          "Put the new pack straight in."
         ],
         [
           "For det oppladbare batteriet, trykk inn begge tappene.",
-          "Løft litt og skyv mot portene 1 til 4.",
-          "Sett inn det nye batteriet i stedet for lokket."
+          "Løft batteriet rett ut, omtrent 2 cm. Skyv det først da mot portene 1 til 4.",
+          "Sett det nye batteriet rett inn."
         ],
         [
           "У аккумулятора нажмите оба фиксатора.",
-          "Приподнимите и сдвиньте его к портам 1–4.",
-          "Вставьте новый аккумулятор вместо крышки."
+          "Вытяните его прямо наружу примерно на 2 см. Только потом сдвиньте к портам 1–4.",
+          "Вставьте новый аккумулятор так же прямо."
         ],
         [
           "Drücke beim Akku beide Laschen.",
-          "Hebe ihn etwas an und schiebe ihn zu den Anschlüssen 1 bis 4.",
-          "Setze den neuen Akku anstelle des Deckels ein."
+          "Hebe den Akku etwa 2 cm gerade heraus. Schiebe ihn erst dann zu den Anschlüssen 1 bis 4.",
+          "Setze den neuen Akku gerade ein."
         ]
       ],
       "eye": [
