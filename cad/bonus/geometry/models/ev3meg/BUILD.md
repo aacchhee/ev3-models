@@ -16,7 +16,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **347** × LDraw · ID : [Colour / Farge / Цвет / Farbe](https://library.ldraw.org/colours)
 
-## 1 / 156
+## 1 / 176
 
 [PDF 2](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=2) · 2 × `2780:0` · 1 × `32278:0` · 3 × `6558:1`
 
@@ -30,7 +30,7 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![EV3MEG · 1](steps/ev3meg-01.png)
 
-## 2 / 156
+## 2 / 176
 
 [PDF 3](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=3) · 1 × `2780:0` · 1 × `32526:0`
 
@@ -44,21 +44,35 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![EV3MEG · 2](steps/ev3meg-02.png)
 
-## 3 / 156
+## 3 / 176
 
-[PDF 4](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=4) · 1 × `32054:4` · 1 × `32271:0`
+[PDF 4](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=4) · 1 × `32271:0`
 
-**EN** · Fit the bent beam on both pins at holes 2 and 6 from below. Bend it towards the front wheel. Insert the red pin from the other side, one hole from the tip.
+**EN** · Fit the bent beam on both pins at holes 2 and 6 from below. Point the bend towards the front wheel.
 
-**NB** · Sett den bøyde bjelken på pinnene i hull 2 og 6 nedenfra. Vend bøyen mot forhjulet. Sett den røde pinnen inn fra motsatt side i nest ytterste hull.
+**NB** · Sett den bøyde bjelken på pinnene i hull 2 og 6 nedenfra. Vend bøyen mot forhjulet.
 
-**RU** · Наденьте изогнутую балку на штифты отверстиями 2 и 6 снизу. Изгиб направьте к переднему колесу. С другой стороны вставьте красный штифт в предпоследнее отверстие.
+**RU** · Наденьте изогнутую балку на штифты отверстиями 2 и 6 снизу. Изгиб направьте к переднему колесу.
 
-**DE** · Stecke den gebogenen Träger mit Loch 2 und 6 von unten auf die Stifte. Die Biegung zeigt zum Vorderrad. Stecke den roten Stift von der Gegenseite ins vorletzte Loch.
+**DE** · Stecke den gebogenen Träger mit Loch 2 und 6 von unten auf die Stifte. Die Biegung zeigt zum Vorderrad.
 
 ![EV3MEG · 3](steps/ev3meg-03.png)
 
-## 4 / 156
+## 4 / 176
+
+[PDF 4](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=4) · 1 × `32054:4`
+
+**EN** · Insert the red pin from the other side, one hole from the tip.
+
+**NB** · Sett den røde pinnen inn fra motsatt side i nest ytterste hull.
+
+**RU** · С другой стороны вставьте красный штифт в предпоследнее отверстие.
+
+**DE** · Stecke den roten Stift von der Gegenseite ins vorletzte Loch.
+
+![EV3MEG · 4](steps/ev3meg-04.png)
+
+## 5 / 176
 
 [PDF 5](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=5) · 1 × `2780:0` · 1 × `48989:71` · 1 × `62462:71`
 
@@ -70,9 +84,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Drücke einen grauen Block mit vier Stiften in Loch 1 und 3 des 15L-Trägers. Schiebe ein graues Rohr auf den Stift neben dem gebogenen Träger. Stecke einen schwarzen Stift in das Rohr.
 
-![EV3MEG · 4](steps/ev3meg-04.png)
+![EV3MEG · 5](steps/ev3meg-05.png)
 
-## 5 / 156
+## 6 / 176
 
 [PDF 6](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=6) · 2 × `32123a:14` · 1 × `3706:0`
 
@@ -84,27 +98,27 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Schiebe eine 6L-Achse durch Loch 2 und den grauen Block. Schiebe auf jede Seite eine gelbe Halbbuchse. Außen bleiben zwei Noppen der Achse für das Rad frei.
 
-![EV3MEG · 5](steps/ev3meg-05.png)
-
-![EV3MEG · 5a](steps/ev3meg-05a.png)
-
-## 6 / 156
-
-[PDF 7](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=7) · 1 × `3713:4` · 1 × `44309:0` · 1 × `56145:0`
-
-**EN** · Turn the model around. Pull a tyre over a black rim and slide the wheel onto the axle. Lock it with a red bush, the wheel must turn easily.
-
-**NB** · Snu modellen. Trekk et dekk over en svart felg, og skyv hjulet på akselen. Lås med en rød bøssing, hjulet skal snurre lett.
-
-**RU** · Поверните модель. Натяните шину на чёрный диск и наденьте колесо на ось. Закрепите красной втулкой, колесо должно легко вращаться.
-
-**DE** · Drehe das Modell um. Ziehe einen Reifen auf eine schwarze Felge und schiebe das Rad auf die Achse. Sichere es mit einer roten Buchse, das Rad muss sich leicht drehen.
-
 ![EV3MEG · 6](steps/ev3meg-06.png)
 
 ![EV3MEG · 6a](steps/ev3meg-06a.png)
 
-## 7 / 156
+## 7 / 176
+
+[PDF 7](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=7) · 1 × `3713:4` · 1 × `44309:0` · 1 × `56145:0`
+
+**EN** · Turn the model around. Fit the tyre and slide the wheel onto the axle, deep recess facing out. Lock it with a red bush, the wheel must turn easily.
+
+**NB** · Snu modellen. Sett på dekket og skyv hjulet inn på akselen med den dype siden ut. Lås med en rød bøssing, hjulet skal snurre lett.
+
+**RU** · Поверните модель. Наденьте шину и насадите колесо на ось глубоким углублением наружу. Закрепите красной втулкой, колесо должно легко вращаться.
+
+**DE** · Drehe das Modell um. Ziehe den Reifen auf und schiebe das Rad mit der tiefen Mulde nach außen auf die Achse. Sichere es mit einer roten Buchse, das Rad muss sich leicht drehen.
+
+![EV3MEG · 7](steps/ev3meg-07.png)
+
+![EV3MEG · 7a](steps/ev3meg-07a.png)
+
+## 8 / 176
 
 [PDF 8](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=8) · 1 × `32009:0` · 1 × `6558:1` · 1 × `87083:72`
 
@@ -116,9 +130,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Beginne auf dem Tisch mit der hinteren Stütze. Schiebe eine graue 4L-Achse mit Anschlag durch Loch 3 eines doppelt gebogenen Trägers, von unten gezählt. Stecke von der anderen Seite einen langen blauen Stift in Loch 2, kurzes Ende zuerst.
 
-![EV3MEG · 7](steps/ev3meg-07.png)
+![EV3MEG · 8](steps/ev3meg-08.png)
 
-## 8 / 156
+## 9 / 176
 
 [PDF 9](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=9) · 2 × `2780:0` · 1 × `32140:0`
 
@@ -130,9 +144,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Schiebe das Kreuzloch eines 2×4-Winkelträgers auf die Achse. Er zeigt zu der Seite, zu der sich die Stütze biegt, kurzer Arm nach oben. Stecke schwarze Stifte in das Eckloch und das Endloch.
 
-![EV3MEG · 8](steps/ev3meg-08.png)
+![EV3MEG · 9](steps/ev3meg-09.png)
 
-## 9 / 156
+## 10 / 176
 
 [PDF 10](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=10) · 1 × `2736:71` · 2 × `2780:0` · 1 × `32062:4` · 1 × `32184:4` · 1 × `6536:4`
 
@@ -144,11 +158,11 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Stecke von unten eine rote 2L-Achse und eine graue Kugel in die zwei Endlöcher eines langen roten Blocks. Drücke das Kreuzloch eines kleinen roten Blocks auf die Achse. Stecke in beide runden Löcher von derselben Seite einen schwarzen Stift.
 
-![EV3MEG · 9](steps/ev3meg-09.png)
+![EV3MEG · 10](steps/ev3meg-10.png)
 
-![EV3MEG · 9a](steps/ev3meg-09a.png)
+![EV3MEG · 10a](steps/ev3meg-10a.png)
 
-## 10 / 156
+## 11 / 176
 
 [PDF 10](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=10)
 
@@ -160,11 +174,11 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Drehe die Stütze um. Drücke die zwei schwarzen Stifte in Loch 5 und 6, von unten gezählt. Die Kugel zeigt nach unten und sitzt auf der Seite, zu der sich die Stütze biegt.
 
-![EV3MEG · 10](steps/ev3meg-10.png)
+![EV3MEG · 11](steps/ev3meg-11.png)
 
-![EV3MEG · 10a](steps/ev3meg-10a.png)
+![EV3MEG · 11a](steps/ev3meg-11a.png)
 
-## 11 / 156
+## 12 / 176
 
 [PDF 11](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=11) · 1 × `32073:71` · 2 × `42003:4`
 
@@ -176,11 +190,11 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Drehe die Stütze um. Drücke einen roten Block auf den blauen Stift, Kreuzloch unten. Halte einen zweiten roten Block außen mit dem Kreuzloch an das unterste Loch und schiebe eine graue 5L-Achse durch alle drei.
 
-![EV3MEG · 11](steps/ev3meg-11.png)
+![EV3MEG · 12](steps/ev3meg-12.png)
 
-![EV3MEG · 11a](steps/ev3meg-11a.png)
+![EV3MEG · 12a](steps/ev3meg-12a.png)
 
-## 12 / 156
+## 13 / 176
 
 [PDF 12](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=12) · 2 × `2780:0` · 1 × `43093:1`
 
@@ -192,9 +206,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Stecke von hinten zwei schwarze Stifte in die runden Löcher des äußeren Blocks. Stecke einen blauen Achsstift mit dem Kreuzende zuerst in das unterste Loch des inneren Blocks.
 
-![EV3MEG · 12](steps/ev3meg-12.png)
+![EV3MEG · 13](steps/ev3meg-13.png)
 
-## 13 / 156
+## 14 / 176
 
 [PDF 13](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=13) · 1 × `32009:0` · 2 × `32054:4`
 
@@ -206,11 +220,11 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Schiebe das kurze Ende eines zweiten doppelt gebogenen Trägers auf die zwei Achsen und den blauen Stift. Der lange Arm zeigt in dieselbe Richtung wie der Winkelträger. Schiebe auf jedes Achsende einen roten Stift mit Anschlag, hohles Ende zuerst.
 
-![EV3MEG · 13](steps/ev3meg-13.png)
+![EV3MEG · 14](steps/ev3meg-14.png)
 
-![EV3MEG · 13a](steps/ev3meg-13a.png)
+![EV3MEG · 14a](steps/ev3meg-14a.png)
 
-## 14 / 156
+## 15 / 176
 
 [PDF 14](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=14)
 
@@ -222,9 +236,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Nimm die Schiene, Rad nach links. Drücke den langen Arm der hinteren Stütze von dieser Seite auf die drei freien Stifte. Der schwarze Stift kommt in das erste Loch nach dem Knick.
 
-![EV3MEG · 14](steps/ev3meg-14.png)
+![EV3MEG · 15](steps/ev3meg-15.png)
 
-## 15 / 156
+## 16 / 176
 
 [PDF 15](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=15) · 1 × `32316:0` · 1 × `48989:71`
 
@@ -236,9 +250,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Drücke einen 5L-Träger mit den letzten zwei Löchern auf die zwei langen blauen Stifte. Drücke einen grauen Block mit vier Stiften in Loch 1 und 3, vom Rad aus gezählt. Das Ende mit dem Rad ist die Vorderseite des Roboters.
 
-![EV3MEG · 15](steps/ev3meg-15.png)
+![EV3MEG · 16](steps/ev3meg-16.png)
 
-## 16 / 156
+## 17 / 176
 
 [PDF 16](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=16) · 1 × `32524:0` · 1 × `6558:1` · 1 × `95658:15`
 
@@ -250,9 +264,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Lege einen großen Motor wie gezeigt auf den Tisch. Lege einen 7L-Träger zwischen seine Laschen. Stecke einen langen blauen Stift mit dem langen Ende zuerst durch die vordere Lasche in Loch 4 des Trägers.
 
-![EV3MEG · 16](steps/ev3meg-16.png)
+![EV3MEG · 17](steps/ev3meg-17.png)
 
-## 17 / 156
+## 18 / 176
 
 [PDF 17](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=17) · 1 × `32209:72`
 
@@ -264,11 +278,13 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Schiebe von hinten eine dunkelgraue 5,5L-Achse durch Loch 3 des Trägers, vom Ende an der Motorbuchse gezählt. Das lange Ende geht zuerst hinein. Der Anschlag sitzt am Ende im Träger.
 
-![EV3MEG · 17](steps/ev3meg-17.png)
+![EV3MEG · 18](steps/ev3meg-18.png)
 
-![EV3MEG · 17a](steps/ev3meg-17a.png)
+![EV3MEG · 18a](steps/ev3meg-18a.png)
 
-## 18 / 156
+![EV3MEG · 18b](steps/ev3meg-18b.png)
+
+## 19 / 176
 
 [PDF 18](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=18) · 1 × `6536:4`
 
@@ -280,39 +296,55 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Schiebe das Kreuzloch eines kleinen roten Blocks auf die Achse bis an den Träger. Sein anderes Loch zeigt zur Motorbuchse.
 
-![EV3MEG · 18](steps/ev3meg-18.png)
-
-![EV3MEG · 18a](steps/ev3meg-18a.png)
-
-## 19 / 156
-
-[PDF 19](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=19) · 2 × `2780:0` · 1 × `32054:4` · 1 × `32523:0` · 1 × `60484:0` · 1 × `6558:1`
-
-**EN** · Push two black pins into a 3L beam. Push a long blue pin into its third hole from the same side, long end first. Press on a T beam and push a red pin with stop into the end of its crossbar.
-
-**NB** · Skyv to svarte pinner inn i en 3L-bjelke. Skyv en lang blå pinne inn i det tredje hullet fra samme side, den lange enden først. Trykk på en T-bjelke, og skyv en rød pinne med stopp inn i enden av tverrstykket.
-
-**RU** · Вставьте два чёрных штифта в балку 3L. В третье отверстие вставьте с той же стороны длинный синий штифт длинным концом. Наденьте Т-образную балку и вставьте красный штифт с упором в конец её перекладины.
-
-**DE** · Stecke zwei schwarze Stifte in einen 3L-Träger. Stecke von derselben Seite einen langen blauen Stift in das dritte Loch, langes Ende zuerst. Drücke einen T-Träger auf und stecke einen roten Stift mit Anschlag in das Ende seines Querstücks.
-
 ![EV3MEG · 19](steps/ev3meg-19.png)
 
-## 20 / 156
+![EV3MEG · 19a](steps/ev3meg-19a.png)
 
-[PDF 19](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=19)
+![EV3MEG · 19b](steps/ev3meg-19b.png)
 
-**EN** · Press the blue pin into the end hole of the 7L beam. The bracket can still turn on this pin.
+## 20 / 176
 
-**NB** · Trykk den blå pinnen inn i endehullet på 7L-bjelken. Festet kan fortsatt svinge på denne pinnen.
+[PDF 19](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=19) · 2 × `2780:0` · 1 × `32523:0` · 1 × `60484:0` · 1 × `6558:1`
 
-**RU** · Вставьте синий штифт в крайнее отверстие балки 7L. Кронштейн пока может поворачиваться на этом штифте.
+**EN** · Push two black pins into a 3L beam. Push a long blue pin into its third hole from the same side, long end first. Press the T-beam onto all three pins.
 
-**DE** · Drücke den blauen Stift in das Endloch des 7L-Trägers. Der Halter kann sich auf diesem Stift noch drehen.
+**NB** · Skyv to svarte pinner inn i en 3L-bjelke. Skyv en lang blå pinne inn i det tredje hullet fra samme side, den lange enden først. Trykk T-bjelken på alle tre pinnene.
+
+**RU** · Вставьте два чёрных штифта в балку 3L. В третье отверстие вставьте с той же стороны длинный синий штифт длинным концом. Наденьте Т-образную балку на все три штифта.
+
+**DE** · Stecke zwei schwarze Stifte in einen 3L-Träger. Stecke von derselben Seite einen langen blauen Stift in das dritte Loch, langes Ende zuerst. Drücke den T-Balken auf alle drei Stifte.
 
 ![EV3MEG · 20](steps/ev3meg-20.png)
 
-## 21 / 156
+## 21 / 176
+
+[PDF 19](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=19) · 1 × `32054:4`
+
+**EN** · Push a red pin with stop into the end of the crossbar.
+
+**NB** · Skyv en rød pinne med stopp inn i enden av tverrbjelken.
+
+**RU** · Вставьте красный штифт с упором в крайнее отверстие перекладины.
+
+**DE** · Stecke einen roten Stift mit Anschlag ins Ende des Querbalkens.
+
+![EV3MEG · 21](steps/ev3meg-21.png)
+
+## 22 / 176
+
+[PDF 19](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=19)
+
+**EN** · Press the blue pin into the end hole of the 7L beam. Let the bracket turn until step 126.
+
+**NB** · Trykk den blå pinnen inn i endehullet på 7L-bjelken. La braketten dreie fritt til trinn 126.
+
+**RU** · Вставьте синий штифт в крайнее отверстие балки 7L. Оставьте кронштейн подвижным до шага 126.
+
+**DE** · Drücke den blauen Stift in das Endloch des 7L-Trägers. Lass die Halterung bis Schritt 126 beweglich.
+
+![EV3MEG · 22](steps/ev3meg-22.png)
+
+## 23 / 176
 
 [PDF 20](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=20) · 1 × `40490:0`
 
@@ -324,11 +356,11 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Drücke einen 9L-Träger auf beide blauen Stifte und die Achse, Loch 1, 3 und 4 vom Ende an der Motorbuchse.
 
-![EV3MEG · 21](steps/ev3meg-21.png)
+![EV3MEG · 23](steps/ev3meg-23.png)
 
-![EV3MEG · 21a](steps/ev3meg-21a.png)
+![EV3MEG · 23a](steps/ev3meg-23a.png)
 
-## 22 / 156
+## 24 / 176
 
 [PDF 21](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=21) · 1 × `32498:0`
 
@@ -340,11 +372,11 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Schiebe ein schwarzes Zahnrad mit 36 Zähnen auf die Achse. Es muss sich leicht drehen.
 
-![EV3MEG · 22](steps/ev3meg-22.png)
+![EV3MEG · 24](steps/ev3meg-24.png)
 
-![EV3MEG · 22a](steps/ev3meg-22a.png)
+![EV3MEG · 24a](steps/ev3meg-24a.png)
 
-## 23 / 156
+## 25 / 176
 
 [PDF 22](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=22)
 
@@ -356,29 +388,31 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Schau den Rahmen von hinten an. Stelle den Motor senkrecht, Buchse nach oben, Zahnrad nach außen. Drücke ihn von innen auf die zwei roten und zwei schwarzen Stifte der hinteren Stütze.
 
-![EV3MEG · 23](steps/ev3meg-23.png)
+![EV3MEG · 25](steps/ev3meg-25.png)
 
-![EV3MEG · 23a](steps/ev3meg-23a.png)
+![EV3MEG · 25a](steps/ev3meg-25a.png)
 
-![EV3MEG · 23b](steps/ev3meg-23b.png)
+![EV3MEG · 25b](steps/ev3meg-25b.png)
 
-## 24 / 156
+![EV3MEG · 25c](steps/ev3meg-25c.png)
+
+## 26 / 176
 
 [PDF 23](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=23) · 1 × `32123a:14` · 1 × `44309:0` · 1 × `55013:72` · 1 × `56145:0`
 
-**EN** · Pull a tyre over a black rim. Push an 8L axle with stop through the wheel from outside, up to its stop. Slide on a yellow half bush from inside.
+**EN** · Fit the tyre on the black rim and face the deep recess out. Push an 8L axle with stop through the wheel from outside, up to its stop. Slide on a yellow half bush from inside.
 
-**NB** · Trekk et dekk over en svart felg. Skyv en 8L-aksel med stopp gjennom hjulet utenfra, helt til stoppet. Skyv på en gul halvbøssing fra innsiden.
+**NB** · Tre dekket på den svarte felgen og vend den dype siden ut. Skyv en 8L-aksel med stopp gjennom hjulet utenfra, helt til stoppet. Skyv på en gul halvbøssing fra innsiden.
 
-**RU** · Натяните шину на чёрный диск. Снаружи проденьте через колесо ось 8L с упором до упора. С внутренней стороны наденьте жёлтую полувтулку.
+**RU** · Наденьте шину на чёрный диск и поверните его глубоким углублением наружу. Снаружи проденьте через колесо ось 8L с упором до упора. С внутренней стороны наденьте жёлтую полувтулку.
 
-**DE** · Ziehe einen Reifen auf eine schwarze Felge. Schiebe eine 8L-Achse mit Anschlag von außen bis zum Anschlag durch das Rad. Schiebe von innen eine gelbe Halbbuchse auf.
+**DE** · Ziehe den Reifen auf die schwarze Felge und drehe die tiefe Mulde nach außen. Schiebe eine 8L-Achse mit Anschlag von außen bis zum Anschlag durch das Rad. Schiebe von innen eine gelbe Halbbuchse auf.
 
-![EV3MEG · 24](steps/ev3meg-24.png)
+![EV3MEG · 26](steps/ev3meg-26.png)
 
-![EV3MEG · 24a](steps/ev3meg-24a.png)
+![EV3MEG · 26a](steps/ev3meg-26a.png)
 
-## 25 / 156
+## 27 / 176
 
 [PDF 23](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=23)
 
@@ -390,27 +424,29 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Schiebe die Achse von außen durch das freie Loch 14 des 15L-Trägers und durch die rote Motornabe. Drehe die Nabe etwas, bis die Achse hineingleitet.
 
-![EV3MEG · 25](steps/ev3meg-25.png)
+![EV3MEG · 27](steps/ev3meg-27.png)
 
-![EV3MEG · 25a](steps/ev3meg-25a.png)
+![EV3MEG · 27a](steps/ev3meg-27a.png)
 
-![EV3MEG · 25b](steps/ev3meg-25b.png)
+![EV3MEG · 27b](steps/ev3meg-27b.png)
 
-## 26 / 156
+![EV3MEG · 27c](steps/ev3meg-27c.png)
+
+## 28 / 176
 
 [PDF 24](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=24) · 2 × `2780:0` · 2 × `64179:71`
 
-**EN** · Join two grey 5×7 frames at their long sides with two black pins. The pins go into the second hole from each end.
+**EN** · Join two grey 5×7 frames at their long sides with two black pins. Use the two outer holes of the three on the long side. Leave the middle hole free.
 
-**NB** · Koble to grå 5×7-rammer langs langsidene med to svarte pinner. Pinnene går i det andre hullet fra hver ende.
+**NB** · Koble to grå 5×7-rammer langs langsidene med to svarte pinner. Bruk de to ytterste av de tre hullene på langsiden. La det midterste være åpent.
 
-**RU** · Соедините две серые рамы 5×7 длинными сторонами двумя чёрными штифтами. Штифты идут во второе отверстие от каждого конца.
+**RU** · Соедините две серые рамы 5×7 длинными сторонами двумя чёрными штифтами. Из трёх отверстий на длинной стороне используйте два крайних. Среднее оставьте свободным.
 
-**DE** · Verbinde zwei graue 5×7-Rahmen an den langen Seiten mit zwei schwarzen Stiften. Die Stifte kommen in das zweite Loch von jedem Ende.
+**DE** · Verbinde zwei graue 5×7-Rahmen an den langen Seiten mit zwei schwarzen Stiften. Nimm von den drei Löchern an der langen Seite die beiden äußeren. Lass das mittlere frei.
 
-![EV3MEG · 26](steps/ev3meg-26.png)
+![EV3MEG · 28](steps/ev3meg-28.png)
 
-## 27 / 156
+## 29 / 176
 
 [PDF 24](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=24)
 
@@ -422,23 +458,23 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Drücke die kurzen Rahmenseiten an den Träger. Nimm beide Stifte am grauen Block und den schwarzen im Rohr.
 
-![EV3MEG · 27](steps/ev3meg-27.png)
+![EV3MEG · 29](steps/ev3meg-29.png)
 
-## 28 / 156
+## 30 / 176
 
 [PDF 25](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=25) · 4 × `2780:0` · 1 × `32524:0` · 1 × `64683:15`
 
-**EN** · Push four black pins into a 7L beam: two down into holes 2 and 4, two up into holes 5 and 6. Press the white panel onto the upper pins.
+**EN** · Count from the end away from the white panel. Put pins in holes 2 and 4 from below. Put pins in holes 5 and 6 from above. Press the panel onto the upper pair.
 
-**NB** · Skyv fire svarte pinner inn i en 7L-bjelke: to ned i hull 2 og 4, to opp i hull 5 og 6. Trykk det hvite panelet på de øvre pinnene.
+**NB** · Tell fra enden lengst fra det hvite panelet. Sett pinner i hull 2 og 4 nedenfra. Sett pinner i hull 5 og 6 ovenfra. Trykk panelet på de to øverste pinnene.
 
-**RU** · Вставьте четыре чёрных штифта в балку 7L: два вниз в отверстия 2 и 4, два вверх в отверстия 5 и 6. Наденьте белую панель на верхние штифты.
+**RU** · Считайте от дальнего от белой панели конца. Вставьте штифты снизу в отверстия 2 и 4. Вставьте штифты сверху в отверстия 5 и 6. Наденьте панель на верхнюю пару.
 
-**DE** · Stecke vier schwarze Stifte in einen 7L-Träger: zwei nach unten in Loch 2 und 4, zwei nach oben in Loch 5 und 6. Drücke die weiße Verkleidung auf die oberen Stifte.
+**DE** · Zähle vom Ende gegenüber der weißen Verkleidung. Stecke von unten Stifte in Loch 2 und 4. Stecke von oben Stifte in Loch 5 und 6. Drücke die Verkleidung auf das obere Paar.
 
-![EV3MEG · 28](steps/ev3meg-28.png)
+![EV3MEG · 30](steps/ev3meg-30.png)
 
-## 29 / 156
+## 31 / 176
 
 [PDF 25](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=25)
 
@@ -450,9 +486,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Drücke die Einheit von oben auf den grauen Block neben der Schiene. Das hohe Ende der Verkleidung steht am Motor.
 
-![EV3MEG · 29](steps/ev3meg-29.png)
+![EV3MEG · 31](steps/ev3meg-31.png)
 
-## 30 / 156
+## 32 / 176
 
 [PDF 25](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=25) · 1 × `32316:0` · 1 × `48989:71`
 
@@ -464,39 +500,23 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Nun dasselbe für die andere Seite. Drücke einen grauen Block mit vier Stiften in Loch 1 und 3 eines 5L-Trägers.
 
-![EV3MEG · 30](steps/ev3meg-30.png)
+![EV3MEG · 32](steps/ev3meg-32.png)
 
-## 31 / 156
+## 33 / 176
 
 [PDF 25](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=25) · 4 × `2780:0` · 1 × `32524:0` · 1 × `64391:15`
 
-**EN** · Push two black pins from above into the grey block, press a 7L beam onto them with holes 2 and 4. Push two more pins into holes 5 and 6. Press on the second white panel, a mirror image of the first.
+**EN** · Push two black pins from above into the grey block, press a 7L beam onto them with holes 2 and 4. Push two more pins into holes 5 and 6. Press on the second white panel, a mirror image of the first. Set aside until step 46.
 
-**NB** · Skyv to svarte pinner ovenfra inn i den grå blokken, og trykk en 7L-bjelke på dem med hull 2 og 4. Skyv to pinner til inn i hull 5 og 6. Trykk på det andre hvite panelet, speilvendt av det første.
+**NB** · Skyv to svarte pinner ovenfra inn i den grå blokken, og trykk en 7L-bjelke på dem med hull 2 og 4. Skyv to pinner til inn i hull 5 og 6. Trykk på det andre hvite panelet, speilvendt av det første. Legg til side til trinn 46.
 
-**RU** · Сверху вставьте в серый блок два чёрных штифта и наденьте на них балку 7L отверстиями 2 и 4. Вставьте ещё два штифта в отверстия 5 и 6. Наденьте вторую белую панель, зеркальную первой.
+**RU** · Сверху вставьте в серый блок два чёрных штифта и наденьте на них балку 7L отверстиями 2 и 4. Вставьте ещё два штифта в отверстия 5 и 6. Наденьте вторую белую панель, зеркальную первой. Отложите до шага 46.
 
-**DE** · Stecke von oben zwei schwarze Stifte in den grauen Block und drücke einen 7L-Träger mit Loch 2 und 4 darauf. Stecke zwei weitere Stifte in Loch 5 und 6. Drücke die zweite weiße Verkleidung auf, spiegelbildlich zur ersten.
+**DE** · Stecke von oben zwei schwarze Stifte in den grauen Block und drücke einen 7L-Träger mit Loch 2 und 4 darauf. Stecke zwei weitere Stifte in Loch 5 und 6. Drücke die zweite weiße Verkleidung auf, spiegelbildlich zur ersten. Lege es bis Schritt 46 beiseite.
 
-![EV3MEG · 31](steps/ev3meg-31.png)
+![EV3MEG · 33](steps/ev3meg-33.png)
 
-## 32 / 156
-
-[PDF 25](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=25)
-
-**EN** · Press the two free pins of the grey block into the side of the rear grey frame.
-
-**NB** · Trykk de to ledige pinnene på den grå blokken inn i siden på den bakre grå rammen.
-
-**RU** · Вставьте два свободных штифта серого блока в боковую сторону задней серой рамы.
-
-**DE** · Drücke die zwei freien Stifte des grauen Blocks in die Seite des hinteren grauen Rahmens.
-
-![EV3MEG · 32](steps/ev3meg-32.png)
-
-![EV3MEG · 32a](steps/ev3meg-32a.png)
-
-## 33 / 156
+## 34 / 176
 
 [PDF 26](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=26) · 1 × `2780:0` · 1 × `64178:71`
 
@@ -508,9 +528,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Jetzt das Getriebe, auf dem Tisch. Stelle einen langen grauen Rahmen auf die lange Seite. Stecke von oben einen schwarzen Stift in den unteren Balken, direkt neben dem rechten Pfosten.
 
-![EV3MEG · 33](steps/ev3meg-33.png)
+![EV3MEG · 34](steps/ev3meg-34.png)
 
-## 34 / 156
+## 35 / 176
 
 [PDF 27](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=27) · 1 × `32526:0`
 
@@ -522,11 +542,11 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Drücke das Endloch des kurzen Arms eines 3×5-Winkelträgers auf den Stift. Die Ecke liegt auf dem unteren Balken, der lange Arm zeigt zu dir.
 
-![EV3MEG · 34](steps/ev3meg-34.png)
+![EV3MEG · 35](steps/ev3meg-35.png)
 
-![EV3MEG · 34a](steps/ev3meg-34a.png)
+![EV3MEG · 35a](steps/ev3meg-35a.png)
 
-## 35 / 156
+## 36 / 176
 
 [PDF 28](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=28) · 1 × `32072:0` · 1 × `3648b:72` · 1 × `44294:71`
 
@@ -538,11 +558,11 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Schiebe ein schwarzes Knopfrad auf das Ende einer 7L-Achse. Lege ein dunkelgraues Zahnrad mit 24 Zähnen über die Ecke des Winkelträgers. Schiebe die Achse von unten durch den Rahmen, den Winkelträger und nur eben in das Zahnrad.
 
-![EV3MEG · 35](steps/ev3meg-35.png)
+![EV3MEG · 36](steps/ev3meg-36.png)
 
-![EV3MEG · 35a](steps/ev3meg-35a.png)
+![EV3MEG · 36a](steps/ev3meg-36a.png)
 
-## 36 / 156
+## 37 / 176
 
 [PDF 29](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=29) · 1 × `32524:0` · 1 × `3648b:72`
 
@@ -554,11 +574,11 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Schiebe von vorn ein zweites Zahnrad mit 24 Zähnen hinein, seine Zähne zwischen die des ersten. Schiebe einen 7L-Träger über beide Zahnräder unter den oberen grauen Balken. Ein Loch ragt hinter dem Rahmen heraus.
 
-![EV3MEG · 36](steps/ev3meg-36.png)
+![EV3MEG · 37](steps/ev3meg-37.png)
 
-![EV3MEG · 36a](steps/ev3meg-36a.png)
+![EV3MEG · 37a](steps/ev3meg-37a.png)
 
-## 37 / 156
+## 38 / 176
 
 [PDF 29](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=29) · 1 × `32073:71`
 
@@ -570,13 +590,13 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Schiebe die 7L-Achse ganz nach oben, bis das Knopfrad am Rahmen anliegt. Schiebe eine 5L-Achse von oben durch den Träger, das zweite Zahnrad und den Winkelträger darunter.
 
-![EV3MEG · 37](steps/ev3meg-37.png)
+![EV3MEG · 38](steps/ev3meg-38.png)
 
-![EV3MEG · 37a](steps/ev3meg-37a.png)
+![EV3MEG · 38a](steps/ev3meg-38a.png)
 
-![EV3MEG · 37b](steps/ev3meg-37b.png)
+![EV3MEG · 38b](steps/ev3meg-38b.png)
 
-## 38 / 156
+## 39 / 176
 
 [PDF 30](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=30) · 2 × `2780:0` · 2 × `6558:1`
 
@@ -588,11 +608,11 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Stecke von oben vier Stifte in den 7L-Träger. Lange blaue Stifte kommen direkt hinter und direkt vor den grauen Balken, kurzes Ende zuerst. Schwarze Stifte kommen auf beide Seiten der 5L-Achse, der vordere in das Endloch.
 
-![EV3MEG · 38](steps/ev3meg-38.png)
+![EV3MEG · 39](steps/ev3meg-39.png)
 
-![EV3MEG · 38a](steps/ev3meg-38a.png)
+![EV3MEG · 39a](steps/ev3meg-39a.png)
 
-## 39 / 156
+## 40 / 176
 
 [PDF 31](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=31) · 5 × `32184:4`
 
@@ -604,13 +624,13 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Drücke fünf lange rote Blöcke mit den runden Mittellöchern auf die vier Stifte und die 5L-Achse. Sie liegen quer, einer hinter dem grauen Balken und vier davor. Zwischen den zwei vordersten bleibt ein Loch frei.
 
-![EV3MEG · 39](steps/ev3meg-39.png)
+![EV3MEG · 40](steps/ev3meg-40.png)
 
-![EV3MEG · 39a](steps/ev3meg-39a.png)
+![EV3MEG · 40a](steps/ev3meg-40a.png)
 
-![EV3MEG · 39b](steps/ev3meg-39b.png)
+![EV3MEG · 40b](steps/ev3meg-40b.png)
 
-## 40 / 156
+## 41 / 176
 
 [PDF 32](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=32) · 1 × `32316:0` · 2 × `43093:1`
 
@@ -622,9 +642,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Stecke in beide Endlöcher eines 5L-Trägers einen blauen Achsstift, rundes Ende zuerst. Senke den Träger in die Lücke zwischen den zwei vordersten roten Blöcken. Die Kreuzenden zeigen nach hinten zum grauen Rahmen.
 
-![EV3MEG · 40](steps/ev3meg-40.png)
+![EV3MEG · 41](steps/ev3meg-41.png)
 
-## 41 / 156
+## 42 / 176
 
 [PDF 33](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=33) · 2 × `55013:72` · 1 × `60484:0`
 
@@ -636,11 +656,11 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Halte einen T-Träger kopfüber hinter den Rahmen, Querstück am hinteren roten Block. Schiebe von hinten zwei 8L-Achsen mit Anschlag durch die Enden des Querstücks, alle roten Blöcke und den 5L-Träger.
 
-![EV3MEG · 41](steps/ev3meg-41.png)
+![EV3MEG · 42](steps/ev3meg-42.png)
 
-![EV3MEG · 41a](steps/ev3meg-41a.png)
+![EV3MEG · 42a](steps/ev3meg-42a.png)
 
-## 42 / 156
+## 43 / 176
 
 [PDF 34](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=34) · 1 × `32072:0`
 
@@ -652,27 +672,27 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Schiebe ein schwarzes Knopfrad auf die 5L-Achse bis zum roten Block. Drehe das untere Knopfrad von Hand, das obere muss sich mitdrehen.
 
-![EV3MEG · 42](steps/ev3meg-42.png)
-
-![EV3MEG · 42a](steps/ev3meg-42a.png)
-
-## 43 / 156
-
-[PDF 35](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=35) · 2 × `42003:4`
-
-**EN** · Push the cross hole of a red block onto each blue axle pin from behind. Both blocks stand up.
-
-**NB** · Skyv krysshullet i en rød kloss på hver blå akselpinne bakfra. Begge klossene står opp.
-
-**RU** · Сзади наденьте на каждый синий осевой штифт красный блок крестовым отверстием. Оба блока стоят вертикально.
-
-**DE** · Schiebe von hinten auf jeden blauen Achsstift das Kreuzloch eines roten Blocks. Beide Blöcke stehen aufrecht.
-
 ![EV3MEG · 43](steps/ev3meg-43.png)
 
 ![EV3MEG · 43a](steps/ev3meg-43a.png)
 
-## 44 / 156
+## 44 / 176
+
+[PDF 35](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=35) · 2 × `42003:4`
+
+**EN** · With cross holes down, lower two red blocks behind the blue axle tips. Push both blocks forward onto the tips.
+
+**NB** · Med krysshullene ned senker du to røde klosser bak de blå akseltuppene. Skyv begge klossene frem på tuppene.
+
+**RU** · Опустите два красных блока крестовыми отверстиями вниз за синие концы осей. Надвиньте оба блока вперёд на концы осей.
+
+**DE** · Senke zwei rote Blöcke mit den Kreuzlöchern unten hinter die blauen Achsspitzen. Schiebe beide Blöcke nach vorne auf die Spitzen.
+
+![EV3MEG · 44](steps/ev3meg-44.png)
+
+![EV3MEG · 44a](steps/ev3meg-44a.png)
+
+## 45 / 176
 
 [PDF 36](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=36)
 
@@ -684,11 +704,27 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Drehe den Roboter um. Drücke den Pfosten des grauen Rahmens auf die zwei roten Stifte, die aus dem Motor ragen. Der T-Träger zeigt nach oben und sitzt hinten.
 
-![EV3MEG · 44](steps/ev3meg-44.png)
+![EV3MEG · 45](steps/ev3meg-45.png)
 
-![EV3MEG · 44a](steps/ev3meg-44a.png)
+![EV3MEG · 45a](steps/ev3meg-45a.png)
 
-## 45 / 156
+## 46 / 176
+
+[PDF 36](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=36)
+
+**EN** · Press the two free pins of the grey block into the side of the rear grey frame.
+
+**NB** · Trykk de to ledige pinnene på den grå blokken inn i siden på den bakre grå rammen.
+
+**RU** · Вставьте два свободных штифта серого блока в боковую сторону задней серой рамы.
+
+**DE** · Drücke die zwei freien Stifte des grauen Blocks in die Seite des hinteren grauen Rahmens.
+
+![EV3MEG · 46](steps/ev3meg-46.png)
+
+![EV3MEG · 46a](steps/ev3meg-46a.png)
+
+## 47 / 176
 
 [PDF 37](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=37) · 1 × `32270:0` · 1 × `55013:72`
 
@@ -700,27 +736,45 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Schiebe ein schwarzes Zahnrad mit 12 Zähnen auf eine 8L-Achse mit Anschlag, bis an den Anschlag.
 
-![EV3MEG · 45](steps/ev3meg-45.png)
+![EV3MEG · 47](steps/ev3meg-47.png)
 
-![EV3MEG · 45a](steps/ev3meg-45a.png)
+![EV3MEG · 47a](steps/ev3meg-47a.png)
 
-## 46 / 156
+## 48 / 176
 
 [PDF 37](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=37) · 1 × `32072:0` · 1 × `59443:4`
 
-**EN** · Push the axle from outside through the 9L beam under the big gear, the motor and the red block. Slide a knob wheel onto it, then a red joiner, until the axle touches the wall inside. The knobs of both wheels stand between each other.
+**EN** · Lower the knob wheel and red joiner between the upright blocks. Mesh the knobs and hold both parts in line until step 49.
 
-**NB** · Skyv akselen utenfra gjennom 9L-bjelken under det store tannhjulet, motoren og den røde klossen. Skyv på et knasthjul og så en rød kobling, til akselen når veggen inni. Knastene på de to hjulene står mellom hverandre.
+**NB** · Senk knasthjulet og den røde skjøten mellom de stående klossene. La knastene gripe i hverandre og hold delene på linje til trinn 49.
 
-**RU** · Снаружи проденьте ось через балку 9L под большой шестернёй, мотор и красный блок. Наденьте на неё кулачковое колесо, затем красный соединитель, пока ось не упрётся в стенку внутри. Кулачки обоих колёс стоят между собой.
+**RU** · Опустите кулачковую шестерню и красную муфту между вертикальными блоками. Совместите кулачки и удерживайте детали на одной оси до шага 49.
 
-**DE** · Schiebe die Achse von außen durch den 9L-Träger unter dem großen Zahnrad, den Motor und den roten Block. Schiebe ein Knopfrad darauf und dann einen roten Verbinder, bis die Achse an der Wand innen anliegt. Die Nocken beider Räder stehen zwischeneinander.
+**DE** · Senke das Knopfrad und die rote Muffe zwischen die stehenden Blöcke. Verzahne die Noppen und halte beide Teile bis Schritt 49 in einer Linie.
 
-![EV3MEG · 46](steps/ev3meg-46.png)
+![EV3MEG · 48](steps/ev3meg-48.png)
 
-![EV3MEG · 46a](steps/ev3meg-46a.png)
+![EV3MEG · 48a](steps/ev3meg-48a.png)
 
-## 47 / 156
+## 49 / 176
+
+[PDF 37](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=37)
+
+**EN** · Feed the axle from outside through the 9L beam under the big gear, the motor and the red block. Slide it through the knob wheel to the wall inside the red joiner.
+
+**NB** · Skyv akselen utenfra gjennom 9L-bjelken under det store tannhjulet, motoren og den røde klossen. Skyv den gjennom knasthjulet til veggen inni den røde skjøten.
+
+**RU** · Снаружи проденьте ось через балку 9L под большой шестернёй, мотор и красный блок. Проведите её через кулачковую шестерню до перегородки в красной муфте.
+
+**DE** · Schiebe die Achse von außen durch den 9L-Balken unter dem großen Zahnrad, den Motor und den roten Block. Schiebe sie durch das Knopfrad bis zur Wand in der roten Muffe.
+
+![EV3MEG · 49](steps/ev3meg-49.png)
+
+![EV3MEG · 49a](steps/ev3meg-49a.png)
+
+![EV3MEG · 49b](steps/ev3meg-49b.png)
+
+## 50 / 176
 
 [PDF 38](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=38) · 1 × `32524:0` · 1 × `6558:1` · 1 × `95658:15`
 
@@ -732,9 +786,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Lege den zweiten Motor spiegelbildlich hin. Lege einen 7L-Träger zwischen die Laschen. Schiebe den langen blauen Stift mit dem langen Ende zuerst durch die vordere Lasche in Loch 4.
 
-![EV3MEG · 47](steps/ev3meg-47.png)
+![EV3MEG · 50](steps/ev3meg-50.png)
 
-## 48 / 156
+## 51 / 176
 
 [PDF 39](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=39) · 1 × `32209:72`
 
@@ -746,9 +800,11 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Schiebe von hinten eine dunkelgraue 5,5L-Achse durch Loch 3 des Trägers, vom Ende an der Motorbuchse gezählt. Das lange Ende geht zuerst hinein. Der Anschlag sitzt am Ende im Träger.
 
-![EV3MEG · 48](steps/ev3meg-48.png)
+![EV3MEG · 51](steps/ev3meg-51.png)
 
-## 49 / 156
+![EV3MEG · 51a](steps/ev3meg-51a.png)
+
+## 52 / 176
 
 [PDF 40](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=40) · 1 × `6536:4`
 
@@ -760,39 +816,55 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Schiebe das Kreuzloch eines kleinen roten Blocks auf die Achse bis an den Träger. Sein anderes Loch zeigt zur Motorbuchse.
 
-![EV3MEG · 49](steps/ev3meg-49.png)
+![EV3MEG · 52](steps/ev3meg-52.png)
 
-![EV3MEG · 49a](steps/ev3meg-49a.png)
+![EV3MEG · 52a](steps/ev3meg-52a.png)
 
-## 50 / 156
+![EV3MEG · 52b](steps/ev3meg-52b.png)
 
-[PDF 41](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=41) · 2 × `2780:0` · 1 × `32054:4` · 1 × `32523:0` · 1 × `60484:0` · 1 × `6558:1`
+## 53 / 176
 
-**EN** · Push two black pins into a 3L beam. Push a long blue pin into its third hole from the same side, long end first. Press on a T beam and push a red pin with stop into the end of its crossbar.
+[PDF 41](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=41) · 2 × `2780:0` · 1 × `32523:0` · 1 × `60484:0` · 1 × `6558:1`
 
-**NB** · Skyv to svarte pinner inn i en 3L-bjelke. Skyv en lang blå pinne inn i det tredje hullet fra samme side, den lange enden først. Trykk på en T-bjelke, og skyv en rød pinne med stopp inn i enden av tverrstykket.
+**EN** · Push two black pins into a 3L beam. Push a long blue pin into its third hole from the same side, long end first. Press the T-beam onto all three pins.
 
-**RU** · Вставьте два чёрных штифта в балку 3L. В третье отверстие вставьте с той же стороны длинный синий штифт длинным концом. Наденьте Т-образную балку и вставьте красный штифт с упором в конец её перекладины.
+**NB** · Skyv to svarte pinner inn i en 3L-bjelke. Skyv en lang blå pinne inn i det tredje hullet fra samme side, den lange enden først. Trykk T-bjelken på alle tre pinnene.
 
-**DE** · Stecke zwei schwarze Stifte in einen 3L-Träger. Stecke von derselben Seite einen langen blauen Stift in das dritte Loch, langes Ende zuerst. Drücke einen T-Träger auf und stecke einen roten Stift mit Anschlag in das Ende seines Querstücks.
+**RU** · Вставьте два чёрных штифта в балку 3L. В третье отверстие вставьте с той же стороны длинный синий штифт длинным концом. Наденьте Т-образную балку на все три штифта.
 
-![EV3MEG · 50](steps/ev3meg-50.png)
+**DE** · Stecke zwei schwarze Stifte in einen 3L-Träger. Stecke von derselben Seite einen langen blauen Stift in das dritte Loch, langes Ende zuerst. Drücke den T-Balken auf alle drei Stifte.
 
-## 51 / 156
+![EV3MEG · 53](steps/ev3meg-53.png)
+
+## 54 / 176
+
+[PDF 41](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=41) · 1 × `32054:4`
+
+**EN** · Push a red pin with stop into the end of the crossbar.
+
+**NB** · Skyv en rød pinne med stopp inn i enden av tverrbjelken.
+
+**RU** · Вставьте красный штифт с упором в крайнее отверстие перекладины.
+
+**DE** · Stecke einen roten Stift mit Anschlag ins Ende des Querbalkens.
+
+![EV3MEG · 54](steps/ev3meg-54.png)
+
+## 55 / 176
 
 [PDF 41](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=41)
 
-**EN** · Press the blue pin into the end hole of the 7L beam. The bracket can still turn on this pin.
+**EN** · Press the blue pin into the end hole of the 7L beam. Let the bracket turn until step 126.
 
-**NB** · Trykk den blå pinnen inn i endehullet på 7L-bjelken. Festet kan fortsatt svinge på denne pinnen.
+**NB** · Trykk den blå pinnen inn i endehullet på 7L-bjelken. La braketten dreie fritt til trinn 126.
 
-**RU** · Вставьте синий штифт в крайнее отверстие балки 7L. Кронштейн пока может поворачиваться на этом штифте.
+**RU** · Вставьте синий штифт в крайнее отверстие балки 7L. Оставьте кронштейн подвижным до шага 126.
 
-**DE** · Drücke den blauen Stift in das Endloch des 7L-Trägers. Der Halter kann sich auf diesem Stift noch drehen.
+**DE** · Drücke den blauen Stift in das Endloch des 7L-Trägers. Lass die Halterung bis Schritt 126 beweglich.
 
-![EV3MEG · 51](steps/ev3meg-51.png)
+![EV3MEG · 55](steps/ev3meg-55.png)
 
-## 52 / 156
+## 56 / 176
 
 [PDF 42](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=42) · 1 × `40490:0`
 
@@ -804,11 +876,11 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Drücke einen 9L-Träger auf beide blauen Stifte und die Achse, Loch 1, 3 und 4 vom Ende an der Motorbuchse.
 
-![EV3MEG · 52](steps/ev3meg-52.png)
+![EV3MEG · 56](steps/ev3meg-56.png)
 
-![EV3MEG · 52a](steps/ev3meg-52a.png)
+![EV3MEG · 56a](steps/ev3meg-56a.png)
 
-## 53 / 156
+## 57 / 176
 
 [PDF 43](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=43) · 1 × `32498:0`
 
@@ -820,25 +892,25 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Schiebe ein schwarzes Zahnrad mit 36 Zähnen auf die Achse. Es muss sich leicht drehen.
 
-![EV3MEG · 53](steps/ev3meg-53.png)
+![EV3MEG · 57](steps/ev3meg-57.png)
 
-![EV3MEG · 53a](steps/ev3meg-53a.png)
+![EV3MEG · 57a](steps/ev3meg-57a.png)
 
-## 54 / 156
+## 58 / 176
 
 [PDF 44](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=44)
 
-**EN** · Stand the second motor upright next to the gearbox, gear outside. Its lug with holes lies against the post of the grey frame. Hold it there, the next steps lock it.
+**EN** · Stand the second motor upright next to the gearbox, gear outside. Its lug with holes lies against the post of the grey frame. Hold it through step 60. Step 68 locks the other side.
 
-**NB** · Still den andre motoren loddrett ved siden av girkassen, med tannhjulet ut. Øret med hullene ligger mot stolpen på den grå rammen. Hold den der, de neste trinnene låser den.
+**NB** · Still den andre motoren loddrett ved siden av girkassen, med tannhjulet ut. Øret med hullene ligger mot stolpen på den grå rammen. Hold den til og med trinn 60. Trinn 68 låser den andre siden.
 
-**RU** · Поставьте второй мотор вертикально рядом с редуктором, шестернёй наружу. Его проушина с отверстиями прилегает к стойке серой рамы. Придерживайте его, следующие шаги его закрепят.
+**RU** · Поставьте второй мотор вертикально рядом с редуктором, шестернёй наружу. Его проушина с отверстиями прилегает к стойке серой рамы. Удерживайте мотор до конца шага 60. На шаге 68 закрепите другую сторону.
 
-**DE** · Stelle den zweiten Motor senkrecht neben das Getriebe, Zahnrad nach außen. Seine Lasche mit den Löchern liegt am Pfosten des grauen Rahmens an. Halte ihn dort, die nächsten Schritte sichern ihn.
+**DE** · Stelle den zweiten Motor senkrecht neben das Getriebe, Zahnrad nach außen. Seine Lasche mit den Löchern liegt am Pfosten des grauen Rahmens an. Halte ihn bis zum Ende von Schritt 60. Schritt 68 sichert die andere Seite.
 
-![EV3MEG · 54](steps/ev3meg-54.png)
+![EV3MEG · 58](steps/ev3meg-58.png)
 
-## 55 / 156
+## 59 / 176
 
 [PDF 45](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=45) · 1 × `32270:0` · 1 × `3713:4` · 1 × `55013:72`
 
@@ -850,11 +922,11 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Schiebe eine rote Buchse auf eine 8L-Achse mit Anschlag, bis an den Anschlag. Schiebe ein schwarzes Zahnrad mit 12 Zähnen auf.
 
-![EV3MEG · 55](steps/ev3meg-55.png)
+![EV3MEG · 59](steps/ev3meg-59.png)
 
-![EV3MEG · 55a](steps/ev3meg-55a.png)
+![EV3MEG · 59a](steps/ev3meg-59a.png)
 
-## 56 / 156
+## 60 / 176
 
 [PDF 45](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=45)
 
@@ -866,11 +938,11 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Schiebe die Achse von außen durch den 9L-Träger, den Motor und den roten Block in die freie Hälfte des roten Verbinders. Das kleine Zahnrad greift in das große darüber. Drehe ein großes Zahnrad von Hand, das andere muss mitlaufen.
 
-![EV3MEG · 56](steps/ev3meg-56.png)
+![EV3MEG · 60](steps/ev3meg-60.png)
 
-![EV3MEG · 56a](steps/ev3meg-56a.png)
+![EV3MEG · 60a](steps/ev3meg-60a.png)
 
-## 57 / 156
+## 61 / 176
 
 [PDF 46](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=46) · 1 × `32009:0` · 1 × `6558:1` · 1 × `87083:72`
 
@@ -882,9 +954,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Baue die hintere Stütze spiegelbildlich auf dem Tisch. Schiebe die 4L-Achse mit Anschlag durch das dritte Loch von unten. Stecke von der Gegenseite einen langen blauen Stift mit dem kurzen Ende zuerst in Loch 2.
 
-![EV3MEG · 57](steps/ev3meg-57.png)
+![EV3MEG · 61](steps/ev3meg-61.png)
 
-## 58 / 156
+## 62 / 176
 
 [PDF 47](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=47) · 2 × `2780:0` · 1 × `32140:0`
 
@@ -896,9 +968,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Schiebe das Kreuzloch eines 2×4-Winkelträgers auf die Achse. Er zeigt zu der Seite, zu der sich die Stütze biegt, kurzer Arm nach oben. Stecke schwarze Stifte in das Eckloch und das Endloch.
 
-![EV3MEG · 58](steps/ev3meg-58.png)
+![EV3MEG · 62](steps/ev3meg-62.png)
 
-## 59 / 156
+## 63 / 176
 
 [PDF 48](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=48) · 1 × `2736:71` · 2 × `2780:0` · 1 × `32062:4` · 1 × `32184:4` · 1 × `6536:4`
 
@@ -910,11 +982,11 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Stecke von unten eine rote 2L-Achse und eine graue Kugel in die zwei Endlöcher eines langen roten Blocks. Drücke das Kreuzloch eines kleinen roten Blocks auf die Achse. Stecke in beide runden Löcher von derselben Seite einen schwarzen Stift.
 
-![EV3MEG · 59](steps/ev3meg-59.png)
+![EV3MEG · 63](steps/ev3meg-63.png)
 
-![EV3MEG · 59a](steps/ev3meg-59a.png)
+![EV3MEG · 63a](steps/ev3meg-63a.png)
 
-## 60 / 156
+## 64 / 176
 
 [PDF 48](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=48)
 
@@ -926,11 +998,11 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Drehe die Stütze um. Drücke die zwei schwarzen Stifte in Loch 5 und 6, von unten gezählt. Die Kugel zeigt nach unten und sitzt auf der Seite, zu der sich die Stütze biegt.
 
-![EV3MEG · 60](steps/ev3meg-60.png)
+![EV3MEG · 64](steps/ev3meg-64.png)
 
-![EV3MEG · 60a](steps/ev3meg-60a.png)
+![EV3MEG · 64a](steps/ev3meg-64a.png)
 
-## 61 / 156
+## 65 / 176
 
 [PDF 49](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=49) · 1 × `32073:71` · 2 × `42003:4`
 
@@ -942,11 +1014,11 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Drehe die Stütze um. Drücke einen roten Block auf den blauen Stift, Kreuzloch unten. Halte einen zweiten roten Block außen mit dem Kreuzloch an das unterste Loch und schiebe eine graue 5L-Achse durch alle drei.
 
-![EV3MEG · 61](steps/ev3meg-61.png)
+![EV3MEG · 65](steps/ev3meg-65.png)
 
-![EV3MEG · 61a](steps/ev3meg-61a.png)
+![EV3MEG · 65a](steps/ev3meg-65a.png)
 
-## 62 / 156
+## 66 / 176
 
 [PDF 50](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=50) · 2 × `2780:0` · 1 × `43093:1`
 
@@ -958,9 +1030,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Stecke von hinten zwei schwarze Stifte in die runden Löcher des äußeren Blocks. Stecke einen blauen Achsstift mit dem Kreuzende zuerst in das unterste Loch des inneren Blocks.
 
-![EV3MEG · 62](steps/ev3meg-62.png)
+![EV3MEG · 66](steps/ev3meg-66.png)
 
-## 63 / 156
+## 67 / 176
 
 [PDF 51](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=51) · 1 × `32009:0` · 2 × `32054:4`
 
@@ -972,11 +1044,11 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Schiebe das kurze Ende eines zweiten doppelt gebogenen Trägers auf die zwei Achsen und den blauen Stift. Der lange Arm zeigt in dieselbe Richtung wie der Winkelträger. Schiebe auf jedes Achsende einen roten Stift mit Anschlag, hohles Ende zuerst.
 
-![EV3MEG · 63](steps/ev3meg-63.png)
+![EV3MEG · 67](steps/ev3meg-67.png)
 
-![EV3MEG · 63a](steps/ev3meg-63a.png)
+![EV3MEG · 67a](steps/ev3meg-67a.png)
 
-## 64 / 156
+## 68 / 176
 
 [PDF 52](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=52)
 
@@ -988,13 +1060,13 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Drücke die Stütze von außen an den zweiten Motor. Die zwei roten Stifte gehen durch den Motor in den grauen Rahmen, die zwei schwarzen in den 9L-Träger. Die Achse des Zahnrads kommt in das zweite Loch vom oberen Ende.
 
-![EV3MEG · 64](steps/ev3meg-64.png)
+![EV3MEG · 68](steps/ev3meg-68.png)
 
-![EV3MEG · 64a](steps/ev3meg-64a.png)
+![EV3MEG · 68a](steps/ev3meg-68a.png)
 
-![EV3MEG · 64b](steps/ev3meg-64b.png)
+![EV3MEG · 68b](steps/ev3meg-68b.png)
 
-## 65 / 156
+## 69 / 176
 
 [PDF 53](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=53) · 2 × `2780:0` · 2 × `32009:0` · 2 × `43093:1`
 
@@ -1006,11 +1078,15 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Drehe die Rückseite zu dir. Stecke in beide Träger einen schwarzen Stift in Loch 3 und einen blauen Achsstift mit dem Kreuzende zuerst ins Endloch. Drücke sie um die roten Blöcke auf den Rahmen.
 
-![EV3MEG · 65](steps/ev3meg-65.png)
+![EV3MEG · 69](steps/ev3meg-69.png)
 
-![EV3MEG · 65a](steps/ev3meg-65a.png)
+![EV3MEG · 69a](steps/ev3meg-69a.png)
 
-## 66 / 156
+![EV3MEG · 69b](steps/ev3meg-69b.png)
+
+![EV3MEG · 69c](steps/ev3meg-69c.png)
+
+## 70 / 176
 
 [PDF 54](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=54) · 2 × `2780:0` · 1 × `32278:0` · 3 × `6558:1`
 
@@ -1022,9 +1098,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Baue die zweite Seite spiegelbildlich auf dem Tisch. Stecke schwarze Stifte in Loch 4 und 15 des 15L-Trägers. Stecke von derselben Seite lange blaue Stifte mit dem kurzen Ende zuerst in Loch 6, 10 und 11.
 
-![EV3MEG · 66](steps/ev3meg-66.png)
+![EV3MEG · 70](steps/ev3meg-70.png)
 
-## 67 / 156
+## 71 / 176
 
 [PDF 55](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=55) · 1 × `2780:0` · 1 × `32526:0`
 
@@ -1036,23 +1112,37 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Drücke den kurzen Arm eines 3×5-Winkelträgers auf den schwarzen Stift in Loch 4 und den blauen in Loch 6. Der lange Arm zeigt nach oben. Stecke einen schwarzen Stift in das oberste Loch.
 
-![EV3MEG · 67](steps/ev3meg-67.png)
+![EV3MEG · 71](steps/ev3meg-71.png)
 
-## 68 / 156
+## 72 / 176
 
-[PDF 56](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=56) · 1 × `32054:4` · 1 × `32271:0`
+[PDF 56](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=56) · 1 × `32271:0`
 
-**EN** · Fit the bent beam on both pins at holes 2 and 6 from below. Bend it towards the front wheel. Insert the red pin from the other side, one hole from the tip.
+**EN** · Fit the bent beam on both pins at holes 2 and 6 from below. Point the bend towards the front wheel.
 
-**NB** · Sett den bøyde bjelken på pinnene i hull 2 og 6 nedenfra. Vend bøyen mot forhjulet. Sett den røde pinnen inn fra motsatt side i nest ytterste hull.
+**NB** · Sett den bøyde bjelken på pinnene i hull 2 og 6 nedenfra. Vend bøyen mot forhjulet.
 
-**RU** · Наденьте изогнутую балку на штифты отверстиями 2 и 6 снизу. Изгиб направьте к переднему колесу. С другой стороны вставьте красный штифт в предпоследнее отверстие.
+**RU** · Наденьте изогнутую балку на штифты отверстиями 2 и 6 снизу. Изгиб направьте к переднему колесу.
 
-**DE** · Stecke den gebogenen Träger mit Loch 2 und 6 von unten auf die Stifte. Die Biegung zeigt zum Vorderrad. Stecke den roten Stift von der Gegenseite ins vorletzte Loch.
+**DE** · Stecke den gebogenen Träger mit Loch 2 und 6 von unten auf die Stifte. Die Biegung zeigt zum Vorderrad.
 
-![EV3MEG · 68](steps/ev3meg-68.png)
+![EV3MEG · 72](steps/ev3meg-72.png)
 
-## 69 / 156
+## 73 / 176
+
+[PDF 56](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=56) · 1 × `32054:4`
+
+**EN** · Insert the red pin from the other side, one hole from the tip.
+
+**NB** · Sett den røde pinnen inn fra motsatt side i nest ytterste hull.
+
+**RU** · С другой стороны вставьте красный штифт в предпоследнее отверстие.
+
+**DE** · Stecke den roten Stift von der Gegenseite ins vorletzte Loch.
+
+![EV3MEG · 73](steps/ev3meg-73.png)
+
+## 74 / 176
 
 [PDF 57](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=57) · 1 × `2780:0` · 1 × `48989:71` · 1 × `62462:71`
 
@@ -1064,9 +1154,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Drücke einen grauen Block mit vier Stiften in Loch 1 und 3 des 15L-Trägers. Schiebe ein graues Rohr auf den Stift neben dem gebogenen Träger. Stecke einen schwarzen Stift in das Rohr.
 
-![EV3MEG · 69](steps/ev3meg-69.png)
+![EV3MEG · 74](steps/ev3meg-74.png)
 
-## 70 / 156
+## 75 / 176
 
 [PDF 58](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=58) · 2 × `32123a:14` · 1 × `3706:0`
 
@@ -1078,59 +1168,59 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Schiebe eine 6L-Achse durch Loch 2 und den grauen Block. Schiebe auf jede Seite eine gelbe Halbbuchse. Außen bleiben zwei Noppen der Achse für das Rad frei.
 
-![EV3MEG · 70](steps/ev3meg-70.png)
+![EV3MEG · 75](steps/ev3meg-75.png)
 
-![EV3MEG · 70a](steps/ev3meg-70a.png)
+![EV3MEG · 75a](steps/ev3meg-75a.png)
 
-## 71 / 156
+## 76 / 176
 
 [PDF 59](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=59) · 1 × `3713:4` · 1 × `44309:0` · 1 × `56145:0`
 
-**EN** · Turn the model around. Pull a tyre over a black rim and slide the wheel onto the axle. Lock it with a red bush, the wheel must turn easily.
+**EN** · Turn the model around. Fit the tyre and slide the wheel onto the axle, deep recess facing out. Lock it with a red bush, the wheel must turn easily.
 
-**NB** · Snu modellen. Trekk et dekk over en svart felg, og skyv hjulet på akselen. Lås med en rød bøssing, hjulet skal snurre lett.
+**NB** · Snu modellen. Sett på dekket og skyv hjulet inn på akselen med den dype siden ut. Lås med en rød bøssing, hjulet skal snurre lett.
 
-**RU** · Поверните модель. Натяните шину на чёрный диск и наденьте колесо на ось. Закрепите красной втулкой, колесо должно легко вращаться.
+**RU** · Поверните модель. Наденьте шину и насадите колесо на ось глубоким углублением наружу. Закрепите красной втулкой, колесо должно легко вращаться.
 
-**DE** · Drehe das Modell um. Ziehe einen Reifen auf eine schwarze Felge und schiebe das Rad auf die Achse. Sichere es mit einer roten Buchse, das Rad muss sich leicht drehen.
+**DE** · Drehe das Modell um. Ziehe den Reifen auf und schiebe das Rad mit der tiefen Mulde nach außen auf die Achse. Sichere es mit einer roten Buchse, das Rad muss sich leicht drehen.
 
-![EV3MEG · 71](steps/ev3meg-71.png)
+![EV3MEG · 76](steps/ev3meg-76.png)
 
-![EV3MEG · 71a](steps/ev3meg-71a.png)
+![EV3MEG · 76a](steps/ev3meg-76a.png)
 
-## 72 / 156
+## 77 / 176
 
 [PDF 60](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=60)
 
-**EN** · Press the rail onto the robot from outside. The black and the long blue pins go into the rear post and the 5L beam. The grey block and the pin in the tube go into the front grey frame.
+**EN** · Press the rail onto the robot from outside. The black and the long blue pins go into the rear post and the 5L beam. Only the black pin in the tube enters the front frame. The tube bridges the gap.
 
-**NB** · Trykk skinnen på roboten utenfra. De svarte og de lange blå pinnene går inn i bakstolpen og 5L-bjelken. Den grå blokken og pinnen i røret går inn i den fremste grå rammen.
+**NB** · Trykk skinnen på roboten utenfra. De svarte og de lange blå pinnene går inn i bakstolpen og 5L-bjelken. Bare den svarte pinnen i røret går inn i rammen foran. Røret fyller mellomrommet.
 
-**RU** · Снаружи наденьте длинную балку на робота. Чёрный и длинные синие штифты входят в заднюю стойку и балку 5L. Серый блок и штифт в трубке входят в переднюю серую раму.
+**RU** · Снаружи наденьте длинную балку на робота. Чёрный и длинные синие штифты входят в заднюю стойку и балку 5L. В переднюю раму входит только чёрный штифт в трубке. Трубка заполняет зазор.
 
-**DE** · Drücke die Schiene von außen an den Roboter. Der schwarze und die langen blauen Stifte kommen in die hintere Stütze und den 5L-Träger. Der graue Block und der Stift im Rohr kommen in den vorderen grauen Rahmen.
+**DE** · Drücke die Schiene von außen an den Roboter. Der schwarze und die langen blauen Stifte kommen in die hintere Stütze und den 5L-Träger. Nur der schwarze Stift im Rohr geht in den vorderen Rahmen. Das Rohr überbrückt die Lücke.
 
-![EV3MEG · 72](steps/ev3meg-72.png)
+![EV3MEG · 77](steps/ev3meg-77.png)
 
-![EV3MEG · 72a](steps/ev3meg-72a.png)
+![EV3MEG · 77a](steps/ev3meg-77a.png)
 
-## 73 / 156
+## 78 / 176
 
 [PDF 61](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=61) · 1 × `32123a:14` · 1 × `44309:0` · 1 × `55013:72` · 1 × `56145:0`
 
-**EN** · Pull a tyre over a black rim. Push an 8L axle with stop through the wheel from outside, up to its stop. Slide on a yellow half bush from inside.
+**EN** · Fit the tyre on the black rim and face the deep recess out. Push an 8L axle with stop through the wheel from outside, up to its stop. Slide on a yellow half bush from inside.
 
-**NB** · Trekk et dekk over en svart felg. Skyv en 8L-aksel med stopp gjennom hjulet utenfra, helt til stoppet. Skyv på en gul halvbøssing fra innsiden.
+**NB** · Tre dekket på den svarte felgen og vend den dype siden ut. Skyv en 8L-aksel med stopp gjennom hjulet utenfra, helt til stoppet. Skyv på en gul halvbøssing fra innsiden.
 
-**RU** · Натяните шину на чёрный диск. Снаружи проденьте через колесо ось 8L с упором до упора. С внутренней стороны наденьте жёлтую полувтулку.
+**RU** · Наденьте шину на чёрный диск и поверните его глубоким углублением наружу. Снаружи проденьте через колесо ось 8L с упором до упора. С внутренней стороны наденьте жёлтую полувтулку.
 
-**DE** · Ziehe einen Reifen auf eine schwarze Felge. Schiebe eine 8L-Achse mit Anschlag von außen bis zum Anschlag durch das Rad. Schiebe von innen eine gelbe Halbbuchse auf.
+**DE** · Ziehe den Reifen auf die schwarze Felge und drehe die tiefe Mulde nach außen. Schiebe eine 8L-Achse mit Anschlag von außen bis zum Anschlag durch das Rad. Schiebe von innen eine gelbe Halbbuchse auf.
 
-![EV3MEG · 73](steps/ev3meg-73.png)
+![EV3MEG · 78](steps/ev3meg-78.png)
 
-![EV3MEG · 73a](steps/ev3meg-73a.png)
+![EV3MEG · 78a](steps/ev3meg-78a.png)
 
-## 74 / 156
+## 79 / 176
 
 [PDF 61](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=61)
 
@@ -1142,13 +1232,13 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Schiebe die Achse von außen durch das freie Loch 14 des 15L-Trägers und durch die rote Motornabe. Drehe die Nabe etwas, bis die Achse hineingleitet.
 
-![EV3MEG · 74](steps/ev3meg-74.png)
+![EV3MEG · 79](steps/ev3meg-79.png)
 
-![EV3MEG · 74a](steps/ev3meg-74a.png)
+![EV3MEG · 79a](steps/ev3meg-79a.png)
 
-![EV3MEG · 74b](steps/ev3meg-74b.png)
+![EV3MEG · 79b](steps/ev3meg-79b.png)
 
-## 75 / 156
+## 80 / 176
 
 [PDF 62](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=62) · 1 × `32525:4` · 4 × `6558:1`
 
@@ -1160,9 +1250,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Stecke von hinten vier lange blaue Stifte in einen roten 11L-Träger, in die zwei äußeren Löcher an jedem Ende, langes Ende zuerst. Sie stehen auf beiden Seiten heraus.
 
-![EV3MEG · 75](steps/ev3meg-75.png)
+![EV3MEG · 80](steps/ev3meg-80.png)
 
-## 76 / 156
+## 81 / 176
 
 [PDF 62](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=62) · 4 × `42003:4` · 1 × `48989:71`
 
@@ -1174,11 +1264,11 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Drücke auf jedes Stiftpaar vorn und hinten einen roten Block, Kreuzlöcher außen. Drücke vorn einen grauen Block mit vier Stiften in Loch 5 und 7.
 
-![EV3MEG · 76](steps/ev3meg-76.png)
+![EV3MEG · 81](steps/ev3meg-81.png)
 
-![EV3MEG · 76a](steps/ev3meg-76a.png)
+![EV3MEG · 81a](steps/ev3meg-81a.png)
 
-## 77 / 156
+## 82 / 176
 
 [PDF 62](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=62) · 2 × `2780:0` · 4 × `43093:1`
 
@@ -1190,9 +1280,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Stecke von unten in das Kreuzloch jedes roten Blocks einen blauen Achsstift, Kreuzende zuerst. Stecke zwei schwarze Stifte ebenfalls von unten in den grauen Block.
 
-![EV3MEG · 77](steps/ev3meg-77.png)
+![EV3MEG · 82](steps/ev3meg-82.png)
 
-## 78 / 156
+## 83 / 176
 
 [PDF 62](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=62)
 
@@ -1204,11 +1294,11 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Drücke den Querträger von oben auf die Vorderseite des Roboters. Die vier blauen Stifte kommen in die grauen Blöcke an den Rädern, die zwei schwarzen in den vorderen grauen Rahmen.
 
-![EV3MEG · 78](steps/ev3meg-78.png)
+![EV3MEG · 83](steps/ev3meg-83.png)
 
-![EV3MEG · 78a](steps/ev3meg-78a.png)
+![EV3MEG · 83a](steps/ev3meg-83a.png)
 
-## 79 / 156
+## 84 / 176
 
 [PDF 63](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=63) · 1 × `4519:71` · 2 × `6536:4` · 1 × `95650:15`
 
@@ -1220,11 +1310,11 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Schiebe eine graue 3L-Achse durch das Loch hinten am Farbsensor. Schiebe auf jedes Ende das Kreuzloch eines kleinen roten Blocks, runde Löcher unten.
 
-![EV3MEG · 79](steps/ev3meg-79.png)
+![EV3MEG · 84](steps/ev3meg-84.png)
 
-![EV3MEG · 79a](steps/ev3meg-79a.png)
+![EV3MEG · 84a](steps/ev3meg-84a.png)
 
-## 80 / 156
+## 85 / 176
 
 [PDF 63](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=63)
 
@@ -1236,43 +1326,47 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Drücke die runden Löcher der zwei roten Blöcke auf die freien Stifte vorn. Die Linse schaut auf den Boden.
 
-![EV3MEG · 80](steps/ev3meg-80.png)
+![EV3MEG · 85](steps/ev3meg-85.png)
 
-![EV3MEG · 80a](steps/ev3meg-80a.png)
+![EV3MEG · 85a](steps/ev3meg-85a.png)
 
-## 81 / 156
+## 86 / 176
 
 [PDF 63](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=63) · 1 × 25 cm
 
-**EN** · Plug a 25 cm cable into the top of the colour sensor. Lay it back over the grey frames and leave the other end free for now.
+**EN** · Plug a 25 cm cable into the top of the colour sensor. Loop the cable forward in front of the wheels. Leave the end free until step 127.
 
-**NB** · Koble en 25 cm-kabel til toppen av fargesensoren. Legg den bakover over de grå rammene, og la den andre enden være ledig foreløpig.
+**NB** · Koble en 25 cm-kabel til toppen av fargesensoren. Legg kabelen i en løkke foran hjulene. La enden være fri til trinn 127.
 
-**RU** · Вставьте кабель 25 см в датчик цвета сверху. Проложите его назад над серыми рамами, другой конец пока оставьте свободным.
+**RU** · Вставьте кабель 25 см в датчик цвета сверху. Сделайте петлю перед колёсами. Оставьте конец свободным до шага 127.
 
-**DE** · Stecke ein 25-cm-Kabel oben in den Farbsensor. Lege es nach hinten über die grauen Rahmen und lass das andere Ende vorerst frei.
+**DE** · Stecke ein 25-cm-Kabel oben in den Farbsensor. Lege das Kabel in einer Schlaufe vor die Räder. Lass das Ende frei bis Schritt 127.
 
-![EV3MEG · 81](steps/ev3meg-81.png)
+![EV3MEG · 86](steps/ev3meg-86.png)
 
-![EV3MEG · 81a](steps/ev3meg-81a.png)
+![EV3MEG · 86a](steps/ev3meg-86a.png)
 
-## 82 / 156
+## 87 / 176
 
 [PDF 64](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=64) · 1 × `32184:4` · 2 × `4519:71` · 1 × `99455:15`
 
-**EN** · Lay the medium motor on the table, the two lugs up. Put a long red block between them. Push two grey 3L axles through the lugs and the end holes of the block, the same length sticks out on both sides.
+**EN** · With the motor lugs up, put the red block between them. Fit a grey 3L axle flush through both lugs and the block. Centre the other 3L axle in the free end of the block, one stud out each side.
 
-**NB** · Legg den mellomstore motoren på bordet med de to festeørene opp. Sett en lang rød kloss mellom dem. Skyv to grå 3L-aksler gjennom ørene og endehullene i klossen, like mye stikker ut på begge sider.
+**NB** · Legg den røde klossen mellom festene på motoren, med festene opp. Sett en grå 3L-aksel gjennom begge festene og klossen, i flukt med festene. Sentrer den andre 3L-akselen i den frie enden av klossen, én knott ut på hver side.
 
-**RU** · Положите средний мотор на стол двумя проушинами вверх. Вставьте между ними длинный красный блок. Проденьте две серые оси 3L через проушины и крайние отверстия блока, концы выступают с обеих сторон одинаково.
+**RU** · Положите мотор ушками вверх и поместите между ними красный блок. Проденьте серую ось 3L через оба ушка и блок заподлицо с ушками. Вставьте вторую ось 3L в свободный конец блока, оставив по модулю с обеих сторон.
 
-**DE** · Lege den mittleren Motor auf den Tisch, die zwei Laschen nach oben. Setze einen langen roten Block dazwischen. Schiebe zwei graue 3L-Achsen durch die Laschen und die Endlöcher des Blocks, auf beiden Seiten steht gleich viel heraus.
+**DE** · Lege den roten Block zwischen die nach oben zeigenden Motorlaschen. Schiebe eine graue 3L-Achse bündig durch beide Laschen und den Block. Zentriere die zweite 3L-Achse im freien Ende des Blocks. Je eine Noppe steht über.
 
-![EV3MEG · 82](steps/ev3meg-82.png)
+![EV3MEG · 87](steps/ev3meg-87.png)
 
-![EV3MEG · 82a](steps/ev3meg-82a.png)
+![EV3MEG · 87a](steps/ev3meg-87a.png)
 
-## 83 / 156
+![EV3MEG · 87b](steps/ev3meg-87b.png)
+
+![EV3MEG · 87c](steps/ev3meg-87c.png)
+
+## 88 / 176
 
 [PDF 65](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=65) · 2 × `60483:0`
 
@@ -1284,13 +1378,13 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Schiebe auf jedes Ende der Achse, die weiter von der roten Nabe entfernt ist, das Kreuzloch eines schwarzen 2L-Trägers. Die runden Löcher zeigen von der Nabe weg.
 
-![EV3MEG · 83](steps/ev3meg-83.png)
+![EV3MEG · 88](steps/ev3meg-88.png)
 
-![EV3MEG · 83a](steps/ev3meg-83a.png)
+![EV3MEG · 88a](steps/ev3meg-88a.png)
 
-![EV3MEG · 83b](steps/ev3meg-83b.png)
+![EV3MEG · 88b](steps/ev3meg-88b.png)
 
-## 84 / 156
+## 89 / 176
 
 [PDF 66](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=66) · 4 × `87082:71`
 
@@ -1302,9 +1396,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Stecke in jedes runde Loch einen grauen Stift mit einem Loch in der Mitte. Schiebe auf sein freies Ende einen zweiten gleichen Stift, so gedreht, dass dessen Enden zur Nabe und von ihr weg zeigen.
 
-![EV3MEG · 84](steps/ev3meg-84.png)
+![EV3MEG · 89](steps/ev3meg-89.png)
 
-## 85 / 156
+## 90 / 176
 
 [PDF 67](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=67) · 2 × `2780:0`
 
@@ -1316,25 +1410,39 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Stecke einen schwarzen Stift in das mittlere Loch jedes inneren grauen Stifts, auf der von der roten Nabe abgewandten Seite.
 
-![EV3MEG · 85](steps/ev3meg-85.png)
+![EV3MEG · 90](steps/ev3meg-90.png)
 
-![EV3MEG · 85a](steps/ev3meg-85a.png)
+![EV3MEG · 90a](steps/ev3meg-90a.png)
 
-## 86 / 156
+## 91 / 176
 
 [PDF 68](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=68) · 2 × `2780:0` · 1 × `41239:0` · 2 × `6558:1`
 
-**EN** · Push black pins into the end holes of a 13L beam and long blue pins into the holes next to them, short end first. Press the beam onto the four pins behind the motor, all pins point towards the red hub.
+**EN** · Push black pins into the end holes of a 13L beam and long blue pins into the holes next to them, short end first.
 
-**NB** · Skyv svarte pinner inn i endehullene på en 13L-bjelke og lange blå pinner inn i hullene ved siden av, den korte enden først. Trykk bjelken på de fire pinnene bak motoren, alle pinnene peker mot det røde navet.
+**NB** · Skyv svarte pinner inn i endehullene på en 13L-bjelke og lange blå pinner inn i hullene ved siden av, den korte enden først.
 
-**RU** · Вставьте в крайние отверстия балки 13L чёрные штифты, а в соседние длинные синие коротким концом. Наденьте балку на четыре штифта позади мотора, все штифты смотрят к красной ступице.
+**RU** · Вставьте в крайние отверстия балки 13L чёрные штифты, а в соседние длинные синие коротким концом.
 
-**DE** · Stecke in die Endlöcher eines 13L-Trägers schwarze Stifte und in die Löcher daneben lange blaue, kurzes Ende zuerst. Drücke den Träger auf die vier Stifte hinter dem Motor, alle Stifte zeigen zur roten Nabe.
+**DE** · Stecke in die Endlöcher eines 13L-Trägers schwarze Stifte und in die Löcher daneben lange blaue, kurzes Ende zuerst.
 
-![EV3MEG · 86](steps/ev3meg-86.png)
+![EV3MEG · 91](steps/ev3meg-91.png)
 
-## 87 / 156
+## 92 / 176
+
+[PDF 68](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=68)
+
+**EN** · Press the beam onto the four pins behind the motor, all pins point towards the red hub.
+
+**NB** · Trykk bjelken på de fire pinnene bak motoren, alle pinnene peker mot det røde navet.
+
+**RU** · Наденьте балку на четыре штифта позади мотора, все штифты смотрят к красной ступице.
+
+**DE** · Drücke den Träger auf die vier Stifte hinter dem Motor, alle Stifte zeigen zur roten Nabe.
+
+![EV3MEG · 92](steps/ev3meg-92.png)
+
+## 93 / 176
 
 [PDF 69](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=69) · 1 × `61070:15` · 1 × `61071:15`
 
@@ -1346,9 +1454,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Drehe den Motor um. Drücke an jedem Ende eine gebogene weiße Verkleidung auf den blauen und den schwarzen Stift. Die Verkleidungen biegen sich vom Motor weg.
 
-![EV3MEG · 87](steps/ev3meg-87.png)
+![EV3MEG · 93](steps/ev3meg-93.png)
 
-## 88 / 156
+## 94 / 176
 
 [PDF 70](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=70)
 
@@ -1360,17 +1468,17 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Drehe die Rückseite des Roboters zu dir. Senke den Motor zwischen die zwei großen Motoren, rote Nabe nach unten. Die Nabe kommt auf die 7L-Achse, die zwei langen blauen Stifte des Getriebes in die runden Löcher daneben.
 
-![EV3MEG · 88](steps/ev3meg-88.png)
+![EV3MEG · 94](steps/ev3meg-94.png)
 
-![EV3MEG · 88a](steps/ev3meg-88a.png)
+![EV3MEG · 94a](steps/ev3meg-94a.png)
 
-![EV3MEG · 88b](steps/ev3meg-88b.png)
+![EV3MEG · 94b](steps/ev3meg-94b.png)
 
-![EV3MEG · 88c](steps/ev3meg-88c.png)
+![EV3MEG · 94c](steps/ev3meg-94c.png)
 
-![EV3MEG · 88d](steps/ev3meg-88d.png)
+![EV3MEG · 94d](steps/ev3meg-94d.png)
 
-## 89 / 156
+## 95 / 176
 
 [PDF 71](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=71) · 4 × `2780:0` · 1 × `64393:15`
 
@@ -1382,9 +1490,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Nimm eine lange weiße Verkleidung ohne Aufkleber. Stecke zwei schwarze Stifte ins breite Ende und zwei in die seitlichen Löcher 1 und 3.
 
-![EV3MEG · 89](steps/ev3meg-89.png)
+![EV3MEG · 95](steps/ev3meg-95.png)
 
-## 90 / 156
+## 96 / 176
 
 [PDF 71](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=71) · 1 × `40490:0` · 2 × `48989:71`
 
@@ -1396,9 +1504,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Drücke einen 9L-Träger mit Loch 2 und 4 auf die zwei Seitenstifte, vom breiten Ende gezählt. Drücke zwei graue Blöcke mit vier Stiften in Loch 3 und 5 und in Loch 7 und 9.
 
-![EV3MEG · 90](steps/ev3meg-90.png)
+![EV3MEG · 96](steps/ev3meg-96.png)
 
-## 91 / 156
+## 97 / 176
 
 [PDF 71](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=71) · 3 × `2780:0` · 1 × `40490:0`
 
@@ -1410,9 +1518,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Stecke zwei schwarze Stifte von oben ins breite Ende. Stecke den dritten ins nähere Loch des anderen Blocks. Drücke einen zweiten 9L-Träger neben den ersten.
 
-![EV3MEG · 91](steps/ev3meg-91.png)
+![EV3MEG · 97](steps/ev3meg-97.png)
 
-## 92 / 156
+## 98 / 176
 
 [PDF 71](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=71) · 4 × `2780:0` · 1 × `64681:15`
 
@@ -1424,9 +1532,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Stecke vier schwarze Stifte in die lange weiße Verkleidung mit dem EV3-Aufkleber, an dieselben Stellen wie bei der ersten. Drücke ihre Seitenstifte in Loch 2 und 4 des Trägers.
 
-![EV3MEG · 92](steps/ev3meg-92.png)
+![EV3MEG · 98](steps/ev3meg-98.png)
 
-## 93 / 156
+## 99 / 176
 
 [PDF 71](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=71) · 1 × `40490:0`
 
@@ -1438,9 +1546,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Drücke einen 9L-Träger quer auf die vier Stifte an den breiten Enden. Die drei mittleren Löcher bleiben frei, ebenso das zweite Loch von jedem Ende.
 
-![EV3MEG · 93](steps/ev3meg-93.png)
+![EV3MEG · 99](steps/ev3meg-99.png)
 
-## 94 / 156
+## 100 / 176
 
 [PDF 71](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=71)
 
@@ -1452,25 +1560,25 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Drehe die Rückseite des Roboters zu dir, breites Ende der Abdeckung nach unten. Drücke ihre drei freien Stifte in den T-Träger und in den roten Block des Motors darüber.
 
-![EV3MEG · 94](steps/ev3meg-94.png)
+![EV3MEG · 100](steps/ev3meg-100.png)
 
-![EV3MEG · 94a](steps/ev3meg-94a.png)
+![EV3MEG · 100a](steps/ev3meg-100a.png)
 
-## 95 / 156
+## 101 / 176
 
 [PDF 72](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=72) · 1 × 25 cm
 
-**EN** · Plug a 25 cm cable into the medium motor from above. Let it hang forward over the gearbox and leave the other end free for now.
+**EN** · Plug a 25 cm cable into the medium motor from above. Drape it forwards over the gearbox. Keep the end free until step 128.
 
-**NB** · Koble en 25 cm-kabel til den mellomstore motoren ovenfra. La den henge fremover over girkassen, og la den andre enden være ledig foreløpig.
+**NB** · Koble en 25 cm-kabel til den mellomstore motoren ovenfra. Legg den frem over girkassen. La enden være fri til trinn 128.
 
-**RU** · Вставьте кабель 25 см в средний мотор сверху. Перекиньте его вперёд через редуктор, другой конец пока оставьте свободным.
+**RU** · Вставьте кабель 25 см в средний мотор сверху. Перебросьте кабель вперёд через редуктор. Оставьте конец свободным до шага 128.
 
-**DE** · Stecke von oben ein 25-cm-Kabel in den mittleren Motor. Lass es nach vorn über das Getriebe hängen und lass das andere Ende vorerst frei.
+**DE** · Stecke von oben ein 25-cm-Kabel in den mittleren Motor. Lege es nach vorne über das Getriebe. Lass das Ende frei bis Schritt 128.
 
-![EV3MEG · 95](steps/ev3meg-95.png)
+![EV3MEG · 101](steps/ev3meg-101.png)
 
-## 96 / 156
+## 102 / 176
 
 [PDF 73](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=73) · 1 × `32271:0` · 2 × `6558:1`
 
@@ -1482,9 +1590,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Beginne den Hals mit einem gebogenen Träger. Schiebe einen langen blauen Stift mittig in Loch 4 des langen Arms. Schiebe einen zweiten mittig ins runde Loch des kurzen Arms.
 
-![EV3MEG · 96](steps/ev3meg-96.png)
+![EV3MEG · 102](steps/ev3meg-102.png)
 
-## 97 / 156
+## 103 / 176
 
 [PDF 74](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=74) · 2 × `32013:4` · 2 × `43093:1`
 
@@ -1496,11 +1604,11 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Schiebe auf jedes Ende des unteren Stifts das runde Loch eines kurzen roten Verbinders. Stecke von unten in jeden Verbinder einen blauen Achsstift, Kreuzende zuerst.
 
-![EV3MEG · 97](steps/ev3meg-97.png)
+![EV3MEG · 103](steps/ev3meg-103.png)
 
-![EV3MEG · 97a](steps/ev3meg-97a.png)
+![EV3MEG · 103a](steps/ev3meg-103a.png)
 
-## 98 / 156
+## 104 / 176
 
 [PDF 75](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=75) · 1 × `32271:0`
 
@@ -1512,27 +1620,61 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Drücke einen zweiten gebogenen Träger auf das hintere Ende des oberen blauen Stifts, mit Loch 2 vom Ende seines langen Arms. Sein kurzer Arm hängt vorn nach unten.
 
-![EV3MEG · 98](steps/ev3meg-98.png)
+![EV3MEG · 104](steps/ev3meg-104.png)
 
-![EV3MEG · 98a](steps/ev3meg-98a.png)
+![EV3MEG · 104a](steps/ev3meg-104a.png)
 
-## 99 / 156
+## 105 / 176
 
-[PDF 76](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=76) · 1 × `2780:0` · 1 × `32013:4` · 1 × `32271:0` · 1 × `43093:1` · 1 × `4519:71` · 1 × `6558:1`
+[PDF 76](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=76) · 1 × `2780:0` · 1 × `32271:0` · 1 × `43093:1`
 
-**EN** · Fit the blue axle pin cross first at the short tip and a black pin beside it. From behind, fit a 3L axle at the long tip. Add the red joiner and push the blue pin up, short end first.
+**EN** · Fit the blue axle pin cross end first at the short tip. Put a black pin in the next hole on the same side.
 
-**NB** · Sett en blå akselpinne i enden av den korte armen, kryssenden først, og en svart pinne ved siden av. Sett en 3L-aksel i den lange enden fra motsatt side. Sett på den røde skjøten og skyv den blå pinnen inn nedenfra, kort ende først.
+**NB** · Sett inn den blå akselpinnen med kryssenden først ytterst på den korte armen. Sett en svart pinne i neste hull fra samme side.
 
-**RU** · В конец короткого плеча вставьте синий осевой штифт крестовым концом вперёд, рядом чёрный. С другой стороны вставьте ось 3L в конец длинного плеча. Наденьте красный соединитель и вставьте снизу синий штифт коротким концом вперёд.
+**RU** · В крайнее отверстие короткого плеча вставьте синий штифт крестовым концом вперёд. В соседнее отверстие с той же стороны вставьте чёрный штифт.
 
-**DE** · Stecke den blauen Achsstift mit dem Kreuzende zuerst ins kurze Armende und einen schwarzen Stift daneben. Stecke die 3L-Achse von der Gegenseite ins lange Armende. Setze den roten Verbinder auf und stecke den blauen Stift von unten mit dem kurzen Ende zuerst ein.
+**DE** · Stecke den blauen Achsstift mit dem Kreuzende zuerst in das Endloch des kurzen Arms. Setze von derselben Seite einen schwarzen Stift ins nächste Loch.
 
-![EV3MEG · 99](steps/ev3meg-99.png)
+![EV3MEG · 105](steps/ev3meg-105.png)
 
-![EV3MEG · 99a](steps/ev3meg-99a.png)
+![EV3MEG · 105a](steps/ev3meg-105a.png)
 
-## 100 / 156
+## 106 / 176
+
+[PDF 76](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=76) · 1 × `4519:71`
+
+**EN** · Centre the grey 3L axle in the end hole of the long arm.
+
+**NB** · Sentrer den grå 3L-akselen i endehullet på den lange armen.
+
+**RU** · Вставьте серую ось 3L в крайнее отверстие длинного плеча и выровняйте по центру.
+
+**DE** · Zentriere die graue 3L-Achse im Endloch des langen Arms.
+
+![EV3MEG · 106](steps/ev3meg-106.png)
+
+![EV3MEG · 106a](steps/ev3meg-106a.png)
+
+## 107 / 176
+
+[PDF 76](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=76) · 1 × `32013:4` · 1 × `6558:1`
+
+**EN** · Push the long blue pin up into the red connector, short end first. Slide the connector onto the outer end of the axle.
+
+**NB** · Skyv den lange blå pinnen opp i den røde koblingen med kortenden først. Tre koblingen på den ytre enden av akselen.
+
+**RU** · Вставьте длинный синий штифт снизу в красный соединитель коротким концом вперёд. Наденьте соединитель на наружный конец оси.
+
+**DE** · Drücke den langen blauen Stift mit dem kurzen Ende zuerst von unten in den roten Verbinder. Schiebe den Verbinder auf das äußere Achsende.
+
+![EV3MEG · 107](steps/ev3meg-107.png)
+
+![EV3MEG · 107a](steps/ev3meg-107a.png)
+
+![EV3MEG · 107b](steps/ev3meg-107b.png)
+
+## 108 / 176
 
 [PDF 76](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=76)
 
@@ -1544,11 +1686,11 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Drücke die zwei kurzen Stifte von der Rückseite in den zweiten Halsträger, in die zwei Löcher direkt hinter dem Knick. Die Stütze steht senkrecht.
 
-![EV3MEG · 100](steps/ev3meg-100.png)
+![EV3MEG · 108](steps/ev3meg-108.png)
 
-![EV3MEG · 100a](steps/ev3meg-100a.png)
+![EV3MEG · 108a](steps/ev3meg-108a.png)
 
-## 101 / 156
+## 109 / 176
 
 [PDF 77](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=77) · 1 × `4519:71` · 1 × `6558:1`
 
@@ -1560,41 +1702,41 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Stecke einen langen blauen Stift in das Loch am Knick desselben Halsträgers, kurzes Ende zuerst. Schiebe eine graue 3L-Achse in das Endloch seines kurzen Arms.
 
-![EV3MEG · 101](steps/ev3meg-101.png)
+![EV3MEG · 109](steps/ev3meg-109.png)
 
-## 102 / 156
+## 110 / 176
 
 [PDF 78](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=78) · 1 × `95654:15`
 
-**EN** · Slide the hole at the back of the infrared sensor onto the 3L axle. The black window looks forward, away from the neck.
+**EN** · Face the black window forward, away from the neck. Slide the front hole onto the grey axle and the rear hole onto the blue pin.
 
-**NB** · Skyv hullet bak på den infrarøde sensoren på 3L-akselen. Det svarte vinduet ser forover, bort fra halsen.
+**NB** · Vend det svarte vinduet frem, bort fra halsen. Skyv det fremre hullet inn på den grå akselen og det bakre inn på den blå pinnen.
 
-**RU** · Наденьте инфракрасный датчик отверстием сзади на ось 3L. Чёрное окно смотрит вперёд, от шеи.
+**RU** · Направьте чёрное окно вперёд, от шеи. Насадите переднее отверстие на серую ось, а заднее на синий штифт.
 
-**DE** · Schiebe das Loch hinten am Infrarotsensor auf die 3L-Achse. Das schwarze Fenster schaut nach vorn, vom Hals weg.
+**DE** · Das schwarze Fenster zeigt nach vorne, vom Hals weg. Schiebe das vordere Loch auf die graue Achse und das hintere auf den blauen Stift.
 
-![EV3MEG · 102](steps/ev3meg-102.png)
+![EV3MEG · 110](steps/ev3meg-110.png)
 
-![EV3MEG · 102a](steps/ev3meg-102a.png)
+![EV3MEG · 110a](steps/ev3meg-110a.png)
 
-![EV3MEG · 102b](steps/ev3meg-102b.png)
+![EV3MEG · 110b](steps/ev3meg-110b.png)
 
-## 103 / 156
+## 111 / 176
 
 [PDF 78](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=78) · 1 × 35 cm
 
-**EN** · Turn the back of the neck to you. Plug a 35 cm cable into the back of the infrared sensor. Let it hang down in front of the neck and leave the other end free.
+**EN** · Turn the back of the neck to you. Plug a 35 cm cable into the back of the infrared sensor. Loop it out to the side with port D. Leave the end free until step 127.
 
-**NB** · Snu baksiden av halsen mot deg. Koble en 35 cm-kabel til baksiden av den infrarøde sensoren. La den henge ned foran halsen, og la den andre enden være ledig.
+**NB** · Snu baksiden av halsen mot deg. Koble en 35 cm-kabel til baksiden av den infrarøde sensoren. Legg kabelen ut på siden med port D. La enden være fri til trinn 127.
 
-**RU** · Поверните шею к себе задней стороной. Вставьте кабель 35 см сзади в инфракрасный датчик. Пусть он свисает перед шеей, другой конец оставьте свободным.
+**RU** · Поверните шею к себе задней стороной. Вставьте кабель 35 см сзади в инфракрасный датчик. Отведите кабель в сторону порта D. Оставьте конец свободным до шага 127.
 
-**DE** · Drehe die Rückseite des Halses zu dir. Stecke ein 35-cm-Kabel hinten in den Infrarotsensor. Lass es vor dem Hals hängen und lass das andere Ende frei.
+**DE** · Drehe die Rückseite des Halses zu dir. Stecke ein 35-cm-Kabel hinten in den Infrarotsensor. Lege es auf die Seite mit Anschluss D. Lass das Ende frei bis Schritt 127.
 
-![EV3MEG · 103](steps/ev3meg-103.png)
+![EV3MEG · 111](steps/ev3meg-111.png)
 
-## 104 / 156
+## 112 / 176
 
 [PDF 79](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=79) · 1 × `32271:0`
 
@@ -1606,27 +1748,79 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Drücke einen dritten gebogenen Träger auf die vordere Seite: den langen Arm auf die zwei langen blauen Stifte, den kurzen Arm auf die 3L-Achse. Beide äußeren Halsträger sehen gleich aus.
 
-![EV3MEG · 104](steps/ev3meg-104.png)
+![EV3MEG · 112](steps/ev3meg-112.png)
 
-![EV3MEG · 104a](steps/ev3meg-104a.png)
+![EV3MEG · 112a](steps/ev3meg-112a.png)
 
-![EV3MEG · 104b](steps/ev3meg-104b.png)
+![EV3MEG · 112b](steps/ev3meg-112b.png)
 
-## 105 / 156
+## 113 / 176
 
-[PDF 80](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=80) · 2 × `2780:0` · 1 × `32013:4` · 1 × `32034:4` · 1 × `32271:0` · 1 × `43093:1` · 1 × `4519:71` · 1 × `6558:1`
+[PDF 80](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=80) · 1 × `2780:0` · 1 × `32271:0` · 1 × `43093:1`
 
-**EN** · Build the second post as a mirror image of the first. Slide a long red joiner halfway onto the inner end of its 3L axle. Push a black pin into the middle hole of the joiner from below.
+**EN** · Fit the blue axle pin cross end first at the short tip. Put a black pin in the next hole on the same side.
 
-**NB** · Bygg den andre stolpen speilvendt av den første. Skyv en lang rød kobling halvveis på den indre enden av 3L-akselen. Skyv en svart pinne nedenfra inn i midthullet på koblingen.
+**NB** · Sett inn den blå akselpinnen med kryssenden først ytterst på den korte armen. Sett en svart pinne i neste hull fra samme side.
 
-**RU** · Соберите вторую стойку зеркально первой. На внутренний конец её оси 3L наденьте до середины длинный красный соединитель. Снизу вставьте в среднее отверстие соединителя чёрный штифт.
+**RU** · В крайнее отверстие короткого плеча вставьте синий штифт крестовым концом вперёд. В соседнее отверстие с той же стороны вставьте чёрный штифт.
 
-**DE** · Baue die zweite Stütze spiegelbildlich zur ersten. Schiebe einen langen roten Verbinder halb auf das innere Ende ihrer 3L-Achse. Stecke von unten einen schwarzen Stift in das mittlere Loch des Verbinders.
+**DE** · Stecke den blauen Achsstift mit dem Kreuzende zuerst in das Endloch des kurzen Arms. Setze von derselben Seite einen schwarzen Stift ins nächste Loch.
 
-![EV3MEG · 105](steps/ev3meg-105.png)
+![EV3MEG · 113](steps/ev3meg-113.png)
 
-## 106 / 156
+![EV3MEG · 113a](steps/ev3meg-113a.png)
+
+## 114 / 176
+
+[PDF 80](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=80) · 1 × `4519:71`
+
+**EN** · Centre the grey 3L axle in the end hole of the long arm.
+
+**NB** · Sentrer den grå 3L-akselen i endehullet på den lange armen.
+
+**RU** · Вставьте серую ось 3L в крайнее отверстие длинного плеча и выровняйте по центру.
+
+**DE** · Zentriere die graue 3L-Achse im Endloch des langen Arms.
+
+![EV3MEG · 114](steps/ev3meg-114.png)
+
+![EV3MEG · 114a](steps/ev3meg-114a.png)
+
+## 115 / 176
+
+[PDF 80](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=80) · 1 × `32013:4` · 1 × `6558:1`
+
+**EN** · Push the long blue pin up into the red connector, short end first. Slide the connector onto the outer end of the axle.
+
+**NB** · Skyv den lange blå pinnen opp i den røde koblingen med kortenden først. Tre koblingen på den ytre enden av akselen.
+
+**RU** · Вставьте длинный синий штифт снизу в красный соединитель коротким концом вперёд. Наденьте соединитель на наружный конец оси.
+
+**DE** · Drücke den langen blauen Stift mit dem kurzen Ende zuerst von unten in den roten Verbinder. Schiebe den Verbinder auf das äußere Achsende.
+
+![EV3MEG · 115](steps/ev3meg-115.png)
+
+![EV3MEG · 115a](steps/ev3meg-115a.png)
+
+![EV3MEG · 115b](steps/ev3meg-115b.png)
+
+## 116 / 176
+
+[PDF 80](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=80) · 1 × `2780:0` · 1 × `32034:4`
+
+**EN** · Slide a long red joiner halfway onto the inner end of its 3L axle. Push a black pin into the middle hole of the joiner from below.
+
+**NB** · Skyv en lang rød kobling halvveis på den indre enden av 3L-akselen. Skyv en svart pinne nedenfra inn i midthullet på koblingen.
+
+**RU** · На внутренний конец её оси 3L наденьте до середины длинный красный соединитель. Снизу вставьте в среднее отверстие соединителя чёрный штифт.
+
+**DE** · Schiebe einen langen roten Verbinder halb auf das innere Ende ihrer 3L-Achse. Stecke von unten einen schwarzen Stift in das mittlere Loch des Verbinders.
+
+![EV3MEG · 116](steps/ev3meg-116.png)
+
+![EV3MEG · 116a](steps/ev3meg-116a.png)
+
+## 117 / 176
 
 [PDF 80](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=80)
 
@@ -1638,45 +1832,59 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Drücke die Stütze an den vorderen Halsträger, in die zwei Löcher hinter dem Knick. Der rote Verbinder nimmt dabei die Achse der ersten Stütze auf.
 
-![EV3MEG · 106](steps/ev3meg-106.png)
+![EV3MEG · 117](steps/ev3meg-117.png)
 
-![EV3MEG · 106a](steps/ev3meg-106a.png)
+![EV3MEG · 117a](steps/ev3meg-117a.png)
 
-![EV3MEG · 106b](steps/ev3meg-106b.png)
+![EV3MEG · 117b](steps/ev3meg-117b.png)
 
-## 107 / 156
+## 118 / 176
 
 [PDF 81](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=81) · 2 × `32054:4` · 1 × `41239:0`
 
-**EN** · Press a 13L beam from below onto the two long blue pins and the black pin, holes 3, 7 and 11. Push a red pin with stop from above into holes 2 and 12.
+**EN** · Push two red pins with stops down into holes 2 and 12 of a 13L beam.
 
-**NB** · Trykk en 13L-bjelke nedenfra på de to lange blå pinnene og den svarte pinnen, hull 3, 7 og 11. Skyv en rød pinne med stopp ovenfra inn i hull 2 og 12.
+**NB** · Sett to røde pinner med stopp ovenfra i hull 2 og 12 på en 13L-bjelke.
 
-**RU** · Снизу наденьте балку 13L на два длинных синих штифта и чёрный штифт, отверстия 3, 7 и 11. Сверху вставьте в отверстия 2 и 12 по красному штифту с упором.
+**RU** · Вставьте два красных штифта с упором сверху в отверстия 2 и 12 балки 13L.
 
-**DE** · Drücke einen 13L-Träger von unten auf die zwei langen blauen Stifte und den schwarzen Stift, Loch 3, 7 und 11. Stecke von oben in Loch 2 und 12 je einen roten Stift mit Anschlag.
+**DE** · Stecke zwei rote Stifte mit Anschlag von oben in Loch 2 und 12 eines 13L-Trägers.
 
-![EV3MEG · 107](steps/ev3meg-107.png)
+![EV3MEG · 118](steps/ev3meg-118.png)
 
-## 108 / 156
+## 119 / 176
+
+[PDF 81](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=81)
+
+**EN** · Press this beam from below onto the two long blue pins and the black pin, holes 3, 7 and 11.
+
+**NB** · Trykk bjelken nedenfra på de to lange blå pinnene og den svarte pinnen, hull 3, 7 og 11.
+
+**RU** · Снизу наденьте балку на два длинных синих штифта и чёрный штифт, отверстия 3, 7 и 11.
+
+**DE** · Drücke diesen Träger von unten auf die zwei langen blauen Stifte und den schwarzen Stift, Loch 3, 7 und 11.
+
+![EV3MEG · 119](steps/ev3meg-119.png)
+
+## 120 / 176
 
 [PDF 82](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=82)
 
-**EN** · Lower the neck onto the robot, sensor to the front. The red pins go into the small red blocks beside the big gears, the long blue pins into the motors. The two short blue pins go into the 13L beam behind.
+**EN** · Lower the neck onto the robot, sensor to the front. Fit a red pin and a long blue pin into each motor. Keep the red blocks free. The two short blue pins go into the 13L beam behind.
 
-**NB** · Senk halsen ned på roboten med sensoren frem. De røde pinnene går inn i de små røde klossene ved de store tannhjulene, de lange blå inn i motorene. De to korte blå pinnene går inn i 13L-bjelken bak.
+**NB** · Senk halsen ned på roboten med sensoren frem. Sett en rød og en lang blå pinne i hver motor. La de røde klossene bevege seg fritt. De to korte blå pinnene går inn i 13L-bjelken bak.
 
-**RU** · Опустите шею на робота датчиком вперёд. Красные штифты входят в маленькие красные блоки у больших шестерён, длинные синие в моторы. Два коротких синих штифта входят в балку 13L сзади.
+**RU** · Опустите шею на робота датчиком вперёд. Вставьте в каждый мотор красный и длинный синий штифты. Красные блоки должны двигаться свободно. Два коротких синих штифта входят в балку 13L сзади.
 
-**DE** · Senke den Hals auf den Roboter, Sensor nach vorn. Die roten Stifte kommen in die kleinen roten Blöcke neben den großen Zahnrädern, die langen blauen in die Motoren. Die zwei kurzen blauen Stifte kommen in den 13L-Träger dahinter.
+**DE** · Senke den Hals auf den Roboter, Sensor nach vorn. Stecke je einen roten und einen langen blauen Stift in jeden Motor. Die roten Blöcke bleiben beweglich. Die zwei kurzen blauen Stifte kommen in den 13L-Träger dahinter.
 
-![EV3MEG · 108](steps/ev3meg-108.png)
+![EV3MEG · 120](steps/ev3meg-120.png)
 
-![EV3MEG · 108a](steps/ev3meg-108a.png)
+![EV3MEG · 120a](steps/ev3meg-120a.png)
 
-![EV3MEG · 108b](steps/ev3meg-108b.png)
+![EV3MEG · 120b](steps/ev3meg-120b.png)
 
-## 109 / 156
+## 121 / 176
 
 [PDF 82](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=82)
 
@@ -1688,23 +1896,23 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Ziehe die vier roten Stifte mit Anschlag um ein Loch nach außen: zwei an den vorderen Stützen, zwei an den T-Trägern oben. Sie halten später den EV3.
 
-![EV3MEG · 109](steps/ev3meg-109.png)
+![EV3MEG · 121](steps/ev3meg-121.png)
 
-## 110 / 156
+## 122 / 176
 
 [PDF 83](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=83) · 4 × `2780:0` · 1 × `64391:15` · 1 × `64683:15`
 
-**EN** · Build two shoulders on the table, each from two short white panels. Push two black pins into the side of a panel and two into its short end. Press a mirror image panel onto the side pins, smooth sides out.
+**EN** · Build one shoulder with two short white panels. Push two black pins into the side of a panel and two into its short end. Press a mirror image panel onto the side pins, smooth sides out.
 
-**NB** · Bygg to skuldre på bordet, hver av to korte hvite paneler. Skyv to svarte pinner inn i siden på et panel og to inn i kortenden. Trykk et speilvendt panel på sidepinnene, med de glatte sidene ut.
+**NB** · Bygg én skulder av to korte hvite paneler. Skyv to svarte pinner inn i siden på et panel og to inn i kortenden. Trykk et speilvendt panel på sidepinnene, med de glatte sidene ut.
 
-**RU** · Соберите на столе два плеча, каждое из двух коротких белых панелей. Вставьте два чёрных штифта сбоку в панель и два в её короткий конец. Наденьте на боковые штифты зеркальную панель, гладкими сторонами наружу.
+**RU** · Соберите одно плечо из двух коротких белых панелей. Вставьте два чёрных штифта сбоку в панель и два в её короткий конец. Наденьте на боковые штифты зеркальную панель, гладкими сторонами наружу.
 
-**DE** · Baue auf dem Tisch zwei Schultern aus je zwei kurzen weißen Verkleidungen. Stecke zwei schwarze Stifte in die Seite einer Verkleidung und zwei in ihr kurzes Ende. Drücke eine spiegelbildliche Verkleidung auf die Seitenstifte, glatte Seiten außen.
+**DE** · Baue eine Schulter aus zwei kurzen weißen Verkleidungen. Stecke zwei schwarze Stifte in die Seite einer Verkleidung und zwei in ihr kurzes Ende. Drücke eine spiegelbildliche Verkleidung auf die Seitenstifte, glatte Seiten außen.
 
-![EV3MEG · 110](steps/ev3meg-110.png)
+![EV3MEG · 122](steps/ev3meg-122.png)
 
-## 111 / 156
+## 123 / 176
 
 [PDF 83](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=83) · 4 × `2780:0` · 1 × `64391:15` · 1 × `64683:15`
 
@@ -1716,11 +1924,11 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Baue die zweite Schulter spiegelbildlich. Die zwei freien Stifte jeder Schulter zeigen zum EV3.
 
-![EV3MEG · 111](steps/ev3meg-111.png)
+![EV3MEG · 123](steps/ev3meg-123.png)
 
-![EV3MEG · 111a](steps/ev3meg-111a.png)
+![EV3MEG · 123a](steps/ev3meg-123a.png)
 
-## 112 / 156
+## 124 / 176
 
 [PDF 83](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=83) · 1 × `95646:15`
 
@@ -1732,25 +1940,25 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Setze den Akku oder sechs AA-Batterien ein. Drücke beide Schultern bei den Anschlüssen A bis D an. Nimm die Lochreihe am Display.
 
-![EV3MEG · 112](steps/ev3meg-112.png)
+![EV3MEG · 124](steps/ev3meg-124.png)
 
-![EV3MEG · 112a](steps/ev3meg-112a.png)
+![EV3MEG · 124a](steps/ev3meg-124a.png)
 
-## 113 / 156
+## 125 / 176
 
 [PDF 84](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=84)
 
-**EN** · Slide the EV3 in between the uprights, screen forward. Keep the sensor leads clear. Its side holes stand behind the four red pins.
+**EN** · Slide the EV3 in between the uprights, screen forward. Keep the sensor leads clear. Line up the two lower red pins with the EV3 side holes, the upper two with the shoulders.
 
-**NB** · Skyv EV3 inn mellom stolpene med skjermen frem. Hold sensorkablene unna. Sidehullene står rett bak de fire røde pinnene.
+**NB** · Skyv EV3 inn mellom stolpene med skjermen frem. Hold sensorkablene unna. Rett inn de to nedre røde pinnene etter sidehullene i EV3 og de øvre etter skuldrene.
 
-**RU** · Вдвиньте EV3 между стойками экраном вперёд. Отведите кабели датчиков в сторону. Его боковые отверстия стоят напротив четырёх красных штифтов.
+**RU** · Вдвиньте EV3 между стойками экраном вперёд. Отведите кабели датчиков в сторону. Совместите два нижних красных штифта с боковыми отверстиями EV3, два верхних — с отверстиями в плечах.
 
-**DE** · Schiebe den EV3 zwischen die Stützen, Display nach vorn. Halte die Sensorkabel frei. Seine seitlichen Löcher stehen hinter den vier roten Stiften.
+**DE** · Schiebe den EV3 zwischen die Stützen, Display nach vorn. Halte die Sensorkabel frei. Richte die beiden unteren roten Stifte auf die Seitenlöcher des EV3 aus und die oberen auf die Schultern.
 
-![EV3MEG · 113](steps/ev3meg-113.png)
+![EV3MEG · 125](steps/ev3meg-125.png)
 
-## 114 / 156
+## 126 / 176
 
 [PDF 84](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=84)
 
@@ -1762,15 +1970,15 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Schiebe die vier roten Stifte ganz hinein. Die zwei unteren kommen in den EV3, die zwei oberen in die Schultern.
 
-![EV3MEG · 114](steps/ev3meg-114.png)
+![EV3MEG · 126](steps/ev3meg-126.png)
 
-![EV3MEG · 114a](steps/ev3meg-114a.png)
+![EV3MEG · 126a](steps/ev3meg-126a.png)
 
-![EV3MEG · 114b](steps/ev3meg-114b.png)
+![EV3MEG · 126b](steps/ev3meg-126b.png)
 
-![EV3MEG · 114c](steps/ev3meg-114c.png)
+![EV3MEG · 126c](steps/ev3meg-126c.png)
 
-## 115 / 156
+## 127 / 176
 
 [PDF 84](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=84)
 
@@ -1782,11 +1990,11 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Hebe die Vorderseite an. Schließe den Farbsensor an Anschluss 3 und den Infrarotsensor an Anschluss 4 an.
 
-![EV3MEG · 115](steps/ev3meg-115.png)
+![EV3MEG · 127](steps/ev3meg-127.png)
 
-![EV3MEG · 115a](steps/ev3meg-115a.png)
+![EV3MEG · 127a](steps/ev3meg-127a.png)
 
-## 116 / 156
+## 128 / 176
 
 [PDF 84](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=84)
 
@@ -1798,9 +2006,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Stecke das Kabel des mittleren Motors in Anschluss A am oberen Ende des EV3.
 
-![EV3MEG · 116](steps/ev3meg-116.png)
+![EV3MEG · 128](steps/ev3meg-128.png)
 
-## 117 / 156
+## 129 / 176
 
 [PDF 85](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=85) · 1 × 25 cm
 
@@ -1812,9 +2020,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Stecke ein 25-cm-Kabel in Anschluss B. Stecke das andere Ende in den großen Motor auf der Seite von Anschluss A.
 
-![EV3MEG · 117](steps/ev3meg-117.png)
+![EV3MEG · 129](steps/ev3meg-129.png)
 
-## 118 / 156
+## 130 / 176
 
 [PDF 86](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=86) · 1 × 25 cm
 
@@ -1826,9 +2034,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Stecke das letzte 25-cm-Kabel in Anschluss C und in den anderen großen Motor. Halte alle Kabel über den Zahnrädern und von ihnen weg.
 
-![EV3MEG · 118](steps/ev3meg-118.png)
+![EV3MEG · 130](steps/ev3meg-130.png)
 
-## 119 / 156
+## 131 / 176
 
 [PDF 87](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=87) · 1 × `32034:4` · 1 × `32062:4` · 1 × `43093:1`
 
@@ -1840,11 +2048,11 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Baue den ersten Arm auf dem Tisch. Schiebe eine rote 2L-Achse halb in ein Ende eines langen roten Verbinders. Stecke in das andere Ende einen blauen Achsstift, Kreuzende zuerst.
 
-![EV3MEG · 119](steps/ev3meg-119.png)
+![EV3MEG · 131](steps/ev3meg-131.png)
 
-![EV3MEG · 119a](steps/ev3meg-119a.png)
+![EV3MEG · 131a](steps/ev3meg-131a.png)
 
-## 120 / 156
+## 132 / 176
 
 [PDF 88](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=88) · 1 × `2780:0` · 1 × `32192:4`
 
@@ -1856,11 +2064,11 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Schiebe einen gewinkelten roten Verbinder auf die rote Achse, sein freies Ende zeigt nach vorn. Stecke von oben einen schwarzen Stift in sein rundes Loch.
 
-![EV3MEG · 120](steps/ev3meg-120.png)
+![EV3MEG · 132](steps/ev3meg-132.png)
 
-![EV3MEG · 120a](steps/ev3meg-120a.png)
+![EV3MEG · 132a](steps/ev3meg-132a.png)
 
-## 121 / 156
+## 133 / 176
 
 [PDF 89](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=89) · 1 × `32348:0` · 1 × `4519:71`
 
@@ -1872,11 +2080,11 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Drücke einen kurzen gebogenen Träger mit Loch 4 vom Ende auf den schwarzen Stift, Knick über dem gewinkelten Verbinder. Schiebe eine graue 3L-Achse von oben durch das Endloch und den roten Verbinder.
 
-![EV3MEG · 121](steps/ev3meg-121.png)
+![EV3MEG · 133](steps/ev3meg-133.png)
 
-![EV3MEG · 121a](steps/ev3meg-121a.png)
+![EV3MEG · 133a](steps/ev3meg-133a.png)
 
-## 122 / 156
+## 134 / 176
 
 [PDF 90](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=90) · 1 × `32039:71` · 2 × `43093:1`
 
@@ -1888,25 +2096,39 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Schiebe einen kleinen grauen Verbinder von oben auf die Achse und stecke in seine offene Seite einen blauen Achsstift, Kreuzende zuerst. Stecke einen weiteren blauen Achsstift von unten in das freie Endloch des Trägers, Kreuzende zuerst.
 
-![EV3MEG · 122](steps/ev3meg-122.png)
+![EV3MEG · 134](steps/ev3meg-134.png)
 
-![EV3MEG · 122a](steps/ev3meg-122a.png)
+![EV3MEG · 134a](steps/ev3meg-134a.png)
 
-## 123 / 156
+## 135 / 176
 
 [PDF 91](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=91) · 1 × `2780:0` · 1 × `32348:0` · 1 × `43093:1`
 
-**EN** · Push a blue axle pin from above, cross end first, into the end hole of a second short bent beam. Push a black pin into hole 3. Press this beam onto the arm from below, the two blue pins lock each other's beam.
+**EN** · Push a blue axle pin from above, cross end first, into the end hole of a second short bent beam. Push a black pin into hole 3.
 
-**NB** · Skyv en blå akselpinne ovenfra, kryssenden først, inn i endehullet på en ny kort bøyd bjelke. Skyv en svart pinne inn i hull 3. Trykk bjelken på armen nedenfra, de to blå pinnene låser hverandres bjelke.
+**NB** · Skyv en blå akselpinne ovenfra, kryssenden først, inn i endehullet på en ny kort bøyd bjelke. Skyv en svart pinne inn i hull 3.
 
-**RU** · Вставьте сверху синий осевой штифт крестовым концом в крайнее отверстие второй короткой изогнутой балки. В отверстие 3 вставьте чёрный штифт. Снизу наденьте эту балку на руку, два синих штифта входят в отверстия другой балки.
+**RU** · Вставьте сверху синий осевой штифт крестовым концом в крайнее отверстие второй короткой изогнутой балки. В отверстие 3 вставьте чёрный штифт.
 
-**DE** · Stecke von oben einen blauen Achsstift mit dem Kreuzende zuerst in das Endloch eines zweiten kurzen gebogenen Trägers. Stecke einen schwarzen Stift in Loch 3. Drücke diesen Träger von unten an den Arm, jeder blaue Stift greift in den anderen Träger.
+**DE** · Stecke von oben einen blauen Achsstift mit dem Kreuzende zuerst in das Endloch eines zweiten kurzen gebogenen Trägers. Stecke einen schwarzen Stift in Loch 3.
 
-![EV3MEG · 123](steps/ev3meg-123.png)
+![EV3MEG · 135](steps/ev3meg-135.png)
 
-## 124 / 156
+## 136 / 176
+
+[PDF 91](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=91)
+
+**EN** · Press this beam onto the arm from below, the two blue pins lock each other's beam.
+
+**NB** · Trykk bjelken på armen nedenfra, de to blå pinnene låser hverandres bjelke.
+
+**RU** · Снизу наденьте эту балку на руку, два синих штифта входят в отверстия другой балки.
+
+**DE** · Drücke diesen Träger von unten an den Arm, jeder blaue Stift greift in den anderen Träger.
+
+![EV3MEG · 136](steps/ev3meg-136.png)
+
+## 137 / 176
 
 [PDF 92](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=92) · 1 × `92907:71`
 
@@ -1918,69 +2140,135 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Drücke einen gespaltenen grauen Block von oben auf den schwarzen Stift. Seine zwei Schenkel greifen auf beiden Seiten des Trägers nach unten.
 
-![EV3MEG · 124](steps/ev3meg-124.png)
+![EV3MEG · 137](steps/ev3meg-137.png)
 
-## 125 / 156
+## 138 / 176
 
-[PDF 93](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=93) · 2 × `2736:71` · 2 × `32184:4` · 1 × `4519:71`
+[PDF 93](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=93) · 1 × `2736:71` · 1 × `32184:4` · 1 × `4519:71`
 
-**EN** · Fit a grey ball in each long red block. Hold one above the split block and one under the beam, balls facing each other. Push a 3L axle down through all layers.
+**EN** · Fit a grey ball at one end of a red double block, ball up. Hold the other end under the bent beam, one hole beyond the grey split block. Push the 3L axle down through the beam and red block, leaving one stud above.
 
-**NB** · Sett en grå kule i hver lange røde kloss. Hold én over den delte klossen og én under bjelken, med kulene mot hverandre. Skyv en 3L-aksel ned gjennom alle lagene.
+**NB** · Sett en grå kule i den ene enden av en rød dobbeltkloss, med kulen opp. Hold den andre enden under den bøyde bjelken, ett hull forbi den grå delte klossen. Skyv 3L-akselen ned gjennom bjelken og den røde klossen, med én knott igjen over.
 
-**RU** · Вставьте серый шарик в каждый длинный красный блок. Держите один над разрезным блоком, другой под балкой, шариками друг к другу. Вставьте ось 3L сверху через все слои.
+**RU** · Вставьте в один конец красного двойного блока серый шарик, направив его вверх. Подведите второй конец под изогнутую балку на одно отверстие дальше серого разрезного блока. Проденьте ось 3L сверху через балку и красный блок, оставив сверху один модуль.
 
-**DE** · Setze je eine graue Kugel in die langen roten Blöcke. Halte einen über den geteilten Block und einen unter den Träger, Kugeln zueinander. Schiebe eine 3L-Achse von oben durch alle Teile.
+**DE** · Setze eine graue Kugel in ein Ende eines roten Doppelblocks. Die Kugel zeigt nach oben. Halte das andere Ende unter den gebogenen Balken, ein Loch hinter dem grauen geteilten Block. Drücke die 3L-Achse durch Balken und roten Block nach unten. Oben steht eine Noppe über.
 
-![EV3MEG · 125](steps/ev3meg-125.png)
+![EV3MEG · 138](steps/ev3meg-138.png)
 
-![EV3MEG · 125a](steps/ev3meg-125a.png)
+![EV3MEG · 138a](steps/ev3meg-138a.png)
 
-## 126 / 156
+![EV3MEG · 138b](steps/ev3meg-138b.png)
 
-[PDF 94](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=94) · 1 × `32005:0` · 1 × `6628:0`
+## 139 / 176
 
-**EN** · Press one end of a short black link onto the grey ball that points up. Press a black ball pin from below into the other end, its pin points down.
+[PDF 93](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=93) · 1 × `2736:71` · 1 × `32184:4`
 
-**NB** · Trykk den ene enden av et kort svart stag på den grå kulen som peker opp. Trykk en svart kulepinne nedenfra inn i den andre enden, med pinnen ned.
+**EN** · Push a grey ball into one end of a second long red block. Press the other end from above onto the axle, the ball points down.
 
-**RU** · Наденьте один конец короткой чёрной тяги на серый шар, который смотрит вверх. В другой конец вставьте снизу чёрный шаровой штифт, штифтом вниз.
+**NB** · Skyv en grå kule inn i den ene enden av en ny lang rød kloss. Trykk den andre enden ovenfra på akselen, med kulen ned.
 
-**DE** · Drücke ein Ende einer kurzen schwarzen Stange auf die graue Kugel, die nach oben zeigt. Drücke einen schwarzen Kugelstift von unten in das andere Ende, sein Stift zeigt nach unten.
+**RU** · Вставьте серый шар в один конец второго длинного красного блока. Другим концом наденьте блок сверху на ось, шар смотрит вниз.
 
-![EV3MEG · 126](steps/ev3meg-126.png)
+**DE** · Stecke eine graue Kugel in ein Ende eines zweiten langen roten Blocks. Drücke das andere Ende von oben auf die Achse, die Kugel zeigt nach unten.
 
-## 127 / 156
+![EV3MEG · 139](steps/ev3meg-139.png)
 
-[PDF 95](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=95) · 1 × `32140:0` · 2 × `4519:71` · 1 × `6558:1`
+![EV3MEG · 139a](steps/ev3meg-139a.png)
 
-**EN** · Insert the long blue pin from above into the 2×4 corner, short end first. Hold it below the bent beam, short arm towards the black link. Push two 3L axles down through the last two holes.
+![EV3MEG · 139b](steps/ev3meg-139b.png)
 
-**NB** · Sett den lange blå pinnen ovenfra i hjørnet på 2×4-bjelken, kort ende først. Hold den under den bøyde bjelken, kort arm mot den svarte lenken. Skyv to 3L-aksler ned i de to siste hullene.
+## 140 / 176
 
-**RU** · Вставьте сверху длинный синий штифт в угол балки 2×4 коротким концом вперёд. Держите её под изогнутой балкой коротким плечом к чёрной тяге. Вставьте сверху две оси 3L в последние два отверстия.
+[PDF 94](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=94) · 1 × `32005:0`
 
-**DE** · Stecke den langen blauen Stift von oben mit dem kurzen Ende zuerst in die 2×4-Ecke. Halte sie unter den gebogenen Träger, kurzer Arm zur schwarzen Stange. Schiebe zwei 3L-Achsen von oben durch die letzten beiden Löcher.
+**EN** · Press one end of a short black link onto the grey ball that points up.
 
-![EV3MEG · 127](steps/ev3meg-127.png)
+**NB** · Trykk den ene enden av et kort svart stag på den grå kulen som peker opp.
 
-![EV3MEG · 127a](steps/ev3meg-127a.png)
+**RU** · Наденьте один конец короткой чёрной тяги на серый шар, который смотрит вверх.
 
-## 128 / 156
+**DE** · Drücke ein Ende einer kurzen schwarzen Stange auf die graue Kugel, die nach oben zeigt.
+
+![EV3MEG · 140](steps/ev3meg-140.png)
+
+## 141 / 176
+
+[PDF 94](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=94) · 1 × `6628:0`
+
+**EN** · Press a black ball pin from below into the other end, its pin points down.
+
+**NB** · Trykk en svart kulepinne nedenfra inn i den andre enden, med pinnen ned.
+
+**RU** · В другой конец вставьте снизу чёрный шаровой штифт, штифтом вниз.
+
+**DE** · Drücke einen schwarzen Kugelstift von unten in das andere Ende, sein Stift zeigt nach unten.
+
+![EV3MEG · 141](steps/ev3meg-141.png)
+
+![EV3MEG · 141a](steps/ev3meg-141a.png)
+
+## 142 / 176
+
+[PDF 95](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=95) · 1 × `32140:0` · 1 × `6558:1`
+
+**EN** · Insert the long blue pin from above into the 2×4 corner, short end first.
+
+**NB** · Sett den lange blå pinnen ovenfra i hjørnet på 2×4-bjelken, kort ende først.
+
+**RU** · Вставьте сверху длинный синий штифт в угол балки 2×4 коротким концом вперёд.
+
+**DE** · Stecke den langen blauen Stift von oben mit dem kurzen Ende zuerst in die 2×4-Ecke.
+
+![EV3MEG · 142](steps/ev3meg-142.png)
+
+## 143 / 176
+
+[PDF 95](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=95) · 2 × `4519:71`
+
+**EN** · Hold it below the bent beam, short arm towards the black link. Push two 3L axles down through the last two holes.
+
+**NB** · Hold den under den bøyde bjelken, kort arm mot den svarte lenken. Skyv to 3L-aksler ned i de to siste hullene.
+
+**RU** · Держите её под изогнутой балкой коротким плечом к чёрной тяге. Вставьте сверху две оси 3L в последние два отверстия.
+
+**DE** · Halte sie unter den gebogenen Träger, kurzer Arm zur schwarzen Stange. Schiebe zwei 3L-Achsen von oben durch die letzten beiden Löcher.
+
+![EV3MEG · 143](steps/ev3meg-143.png)
+
+![EV3MEG · 143a](steps/ev3meg-143a.png)
+
+## 144 / 176
 
 [PDF 96](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=96) · 2 × `2780:0` · 1 × `32140:0`
 
-**EN** · Push two black pins from above into a small L beam, into the corner hole and the hole two further along. Press the end hole of its short arm from below onto the ball pin.
+**EN** · Push two black pins from above into a small L beam, into the corner hole and the hole two further along.
 
-**NB** · Skyv to svarte pinner ovenfra inn i en liten vinkelbjelke, i hjørnehullet og to hull lenger bort. Trykk endehullet på den korte armen nedenfra på kulepinnen.
+**NB** · Skyv to svarte pinner ovenfra inn i en liten vinkelbjelke, i hjørnehullet og to hull lenger bort.
 
-**RU** · Вставьте сверху два чёрных штифта в маленькую угловую балку: в угловое отверстие и через одно от него. Снизу наденьте крайнее отверстие короткого плеча на шаровой штифт.
+**RU** · Вставьте сверху два чёрных штифта в маленькую угловую балку: в угловое отверстие и через одно от него.
 
-**DE** · Stecke zwei schwarze Stifte von oben in einen kleinen Winkelträger, in das Eckloch und zwei Löcher weiter. Drücke das Endloch des kurzen Arms von unten auf den Kugelstift.
+**DE** · Stecke zwei schwarze Stifte von oben in einen kleinen Winkelträger, in das Eckloch und zwei Löcher weiter.
 
-![EV3MEG · 128](steps/ev3meg-128.png)
+![EV3MEG · 144](steps/ev3meg-144.png)
 
-## 129 / 156
+## 145 / 176
+
+[PDF 96](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=96)
+
+**EN** · Press the end hole of its short arm from below onto the ball pin.
+
+**NB** · Trykk endehullet på den korte armen nedenfra på kulepinnen.
+
+**RU** · Снизу наденьте крайнее отверстие короткого плеча на шаровой штифт.
+
+**DE** · Drücke das Endloch des kurzen Arms von unten auf den Kugelstift.
+
+![EV3MEG · 145](steps/ev3meg-145.png)
+
+![EV3MEG · 145a](steps/ev3meg-145a.png)
+
+## 146 / 176
 
 [PDF 97](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=97) · 1 × `32271:0`
 
@@ -1992,9 +2280,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Drücke den langen Arm eines gebogenen Trägers auf die zwei schwarzen Stifte, mit Loch 3 und 5 vom Ende. Das ist die erste Backe der Hand. Ihr Knick liegt vorn und zeigt zur Mitte der Hand.
 
-![EV3MEG · 129](steps/ev3meg-129.png)
+![EV3MEG · 146](steps/ev3meg-146.png)
 
-## 130 / 156
+## 147 / 176
 
 [PDF 98](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=98) · 1 × `32271:0` · 1 × `4519:71`
 
@@ -2006,275 +2294,13 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Drücke einen zweiten gebogenen Träger von oben auf den langen blauen Stift, mit Loch 2 seines langen Arms. Sein Knick liegt vorn und zeigt zur ersten Backe. Schiebe eine graue 3L-Achse von oben durch sein Endloch in den Winkelträger.
 
-![EV3MEG · 130](steps/ev3meg-130.png)
-
-![EV3MEG · 130a](steps/ev3meg-130a.png)
-
-## 131 / 156
-
-[PDF 99](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=99) · 1 × `32140:0` · 1 × `6587:28`
-
-**EN** · Press a small L beam from above onto the three axles and the blue pin. Push a tan 3L axle with stud from above through the end holes of both short arms and of the first jaw. The jaw turns on this axle.
-
-**NB** · Trykk en liten vinkelbjelke ovenfra på de tre akslene og den blå pinnen. Skyv en beige 3L-aksel med knott ovenfra gjennom endehullene i begge de korte armene og i den første kjeven. Kjeven dreier på denne akselen.
-
-**RU** · Сверху наденьте маленькую угловую балку на три оси и синий штифт. Сверху проденьте бежевую ось 3L со штырьком через крайние отверстия обоих коротких плеч и первой губки. На этой оси поворачивается губка.
-
-**DE** · Drücke einen kleinen Winkelträger von oben auf die drei Achsen und den blauen Stift. Schiebe eine beige 3L-Achse mit Noppe von oben durch die Endlöcher beider kurzen Arme und der ersten Backe. Auf dieser Achse dreht sich die Backe.
-
-![EV3MEG · 131](steps/ev3meg-131.png)
-
-![EV3MEG · 131a](steps/ev3meg-131a.png)
-
-## 132 / 156
-
-[PDF 100](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=100) · 2 × `41669:4` · 1 × `4519:71`
-
-**EN** · Push a grey 3L axle halfway down through the front hole of the second bent beam. Slide a red tooth onto it from above and one from below, both points to the front.
-
-**NB** · Skyv en grå 3L-aksel halvveis ned gjennom det fremste hullet på den andre bøyde bjelken. Skyv en rød klo på den ovenfra og én nedenfra, med begge spissene fremover.
-
-**RU** · Вставьте сверху серую ось 3L до середины в переднее отверстие второй изогнутой балки. Наденьте на неё красный зуб сверху и ещё один снизу, остриями вперёд.
-
-**DE** · Schiebe eine graue 3L-Achse von oben halb durch das vordere Loch des zweiten gebogenen Trägers. Schiebe einen roten Zahn von oben und einen von unten darauf, beide Spitzen nach vorn.
-
-![EV3MEG · 132](steps/ev3meg-132.png)
-
-![EV3MEG · 132a](steps/ev3meg-132a.png)
-
-## 133 / 156
-
-[PDF 100](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=100) · 1 × `32293:0`
-
-**EN** · Press one end of a long black link from below onto the grey ball that points down. Its other end stays free and points back towards the shoulder.
-
-**NB** · Trykk den ene enden av et langt svart stag nedenfra på den grå kulen som peker ned. Den andre enden er ledig og peker bakover mot skulderen.
-
-**RU** · Снизу наденьте один конец длинной чёрной тяги на серый шар, который смотрит вниз. Другой её конец остаётся свободным и смотрит назад, к плечу.
-
-**DE** · Drücke ein Ende einer langen schwarzen Stange von unten auf die graue Kugel, die nach unten zeigt. Ihr anderes Ende bleibt frei und zeigt zurück zur Schulter.
-
-![EV3MEG · 133](steps/ev3meg-133.png)
-
-## 134 / 156
-
-[PDF 101](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=101)
-
-**EN** · Hold the arm by port A, hand forwards. Press the blue pins into the big gear above and below its axle. Clip the long link onto the rear ball from below.
-
-**NB** · Hold armen ved port A med hånden frem. Trykk de blå pinnene i det store tannhjulet over og under akselen. Klikk den lange lenken på den bakre kulen nedenfra.
-
-**RU** · Держите руку у порта A кистью вперёд. Вставьте синие штифты в большую шестерню над и под осью. Защёлкните длинную тягу на заднем шарике снизу.
-
-**DE** · Halte den Arm an Anschluss A, Hand nach vorn. Drücke die blauen Stifte über und unter der Achse ins große Zahnrad. Klicke die lange Stange von unten auf die hintere Kugel.
-
-![EV3MEG · 134](steps/ev3meg-134.png)
-
-![EV3MEG · 134a](steps/ev3meg-134a.png)
-
-## 135 / 156
-
-[PDF 102](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=102) · 1 × `32034:4` · 1 × `32062:4` · 1 × `43093:1`
-
-**EN** · Build the opposite arm. Fit a red 2L axle halfway into one end of a long red joiner. Push a blue axle pin into the other end, cross end first.
-
-**NB** · Bygg den andre armen. Skyv en rød 2L-aksel halvveis inn i en lang rød skjøt. Sett en blå akselpinne i den andre enden, kryssenden først.
-
-**RU** · Соберите вторую руку. Вставьте красную ось 2L до середины в длинный красный соединитель. С другого конца вставьте синий осевой штифт крестовым концом вперёд.
-
-**DE** · Baue den anderen Arm. Schiebe eine rote 2L-Achse halb in einen langen roten Verbinder. Stecke den blauen Achsstift mit dem Kreuzende zuerst ins andere Ende.
-
-![EV3MEG · 135](steps/ev3meg-135.png)
-
-![EV3MEG · 135a](steps/ev3meg-135a.png)
-
-## 136 / 156
-
-[PDF 103](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=103) · 1 × `2780:0` · 1 × `32192:4`
-
-**EN** · Slide a bent red joiner onto the red axle, its free end points forward. Push a black pin into its round hole from above.
-
-**NB** · Skyv en vinklet rød kobling på den røde akselen, med den ledige enden pekende forover. Skyv en svart pinne ovenfra inn i det runde hullet.
-
-**RU** · Наденьте на красную ось угловой красный соединитель, его свободный конец смотрит вперёд. Сверху вставьте в круглое отверстие чёрный штифт.
-
-**DE** · Schiebe einen gewinkelten roten Verbinder auf die rote Achse, sein freies Ende zeigt nach vorn. Stecke von oben einen schwarzen Stift in sein rundes Loch.
-
-![EV3MEG · 136](steps/ev3meg-136.png)
-
-![EV3MEG · 136a](steps/ev3meg-136a.png)
-
-## 137 / 156
-
-[PDF 104](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=104) · 1 × `32348:0` · 1 × `4519:71`
-
-**EN** · Press a short bent beam with hole 4 from its end onto the black pin, its bend over the bent joiner. Push a grey 3L axle down through the end hole and the red joiner.
-
-**NB** · Trykk en kort bøyd bjelke med hull 4 fra enden på den svarte pinnen, med bøyen over den vinklede koblingen. Skyv en grå 3L-aksel ned gjennom endehullet og den røde koblingen.
-
-**RU** · Наденьте короткую изогнутую балку четвёртым от конца отверстием на чёрный штифт, изгиб над угловым соединителем. Сверху проденьте серую ось 3L через крайнее отверстие и красный соединитель.
-
-**DE** · Drücke einen kurzen gebogenen Träger mit Loch 4 vom Ende auf den schwarzen Stift, Knick über dem gewinkelten Verbinder. Schiebe eine graue 3L-Achse von oben durch das Endloch und den roten Verbinder.
-
-![EV3MEG · 137](steps/ev3meg-137.png)
-
-![EV3MEG · 137a](steps/ev3meg-137a.png)
-
-## 138 / 156
-
-[PDF 105](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=105) · 1 × `32039:71` · 2 × `43093:1`
-
-**EN** · Slide a small grey joiner onto the axle from above and push a blue axle pin into its open side, cross end first. Push another blue axle pin from below into the free end hole of the beam, cross end first.
-
-**NB** · Skyv en liten grå kobling på akselen ovenfra, og skyv en blå akselpinne inn i den åpne siden, kryssenden først. Skyv en blå akselpinne til nedenfra inn i det ledige endehullet på bjelken, kryssenden først.
-
-**RU** · Сверху наденьте на ось маленький серый соединитель и вставьте в его боковое отверстие синий осевой штифт крестовым концом. Ещё один синий осевой штифт вставьте снизу крестовым концом в свободное крайнее отверстие балки.
-
-**DE** · Schiebe einen kleinen grauen Verbinder von oben auf die Achse und stecke in seine offene Seite einen blauen Achsstift, Kreuzende zuerst. Stecke einen weiteren blauen Achsstift von unten in das freie Endloch des Trägers, Kreuzende zuerst.
-
-![EV3MEG · 138](steps/ev3meg-138.png)
-
-![EV3MEG · 138a](steps/ev3meg-138a.png)
-
-## 139 / 156
-
-[PDF 106](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=106) · 1 × `2780:0` · 1 × `32348:0` · 1 × `43093:1`
-
-**EN** · Push a blue axle pin from above, cross end first, into the end hole of a second short bent beam. Push a black pin into hole 3. Press this beam onto the arm from below, the two blue pins lock each other's beam.
-
-**NB** · Skyv en blå akselpinne ovenfra, kryssenden først, inn i endehullet på en ny kort bøyd bjelke. Skyv en svart pinne inn i hull 3. Trykk bjelken på armen nedenfra, de to blå pinnene låser hverandres bjelke.
-
-**RU** · Вставьте сверху синий осевой штифт крестовым концом в крайнее отверстие второй короткой изогнутой балки. В отверстие 3 вставьте чёрный штифт. Снизу наденьте эту балку на руку, два синих штифта входят в отверстия другой балки.
-
-**DE** · Stecke von oben einen blauen Achsstift mit dem Kreuzende zuerst in das Endloch eines zweiten kurzen gebogenen Trägers. Stecke einen schwarzen Stift in Loch 3. Drücke diesen Träger von unten an den Arm, jeder blaue Stift greift in den anderen Träger.
-
-![EV3MEG · 139](steps/ev3meg-139.png)
-
-## 140 / 156
-
-[PDF 107](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=107) · 1 × `2736:71` · 1 × `32184:4` · 1 × `4519:71` · 1 × `92907:71`
-
-**EN** · Press the split grey block onto the pin from above. Hold the long red block under the beam with a grey ball facing up. Push a 3L axle down through both.
-
-**NB** · Trykk den delte grå klossen på pinnen ovenfra. Hold den lange røde klossen under bjelken med en grå kule opp. Skyv en 3L-aksel ned gjennom begge.
-
-**RU** · Прижмите разрезной серый блок к штифту сверху. Держите длинный красный блок под балкой серым шариком вверх. Проденьте сверху ось 3L через обе детали.
-
-**DE** · Drücke den geteilten grauen Block von oben auf den Stift. Halte den langen roten Block unter den Träger, graue Kugel nach oben. Schiebe eine 3L-Achse von oben durch beide Teile.
-
-![EV3MEG · 140](steps/ev3meg-140.png)
-
-![EV3MEG · 140a](steps/ev3meg-140a.png)
-
-## 141 / 156
-
-[PDF 108](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=108) · 1 × `2736:71` · 1 × `32184:4`
-
-**EN** · Push a grey ball into one end of a second long red block. Press the other end from above onto the axle, the ball points down.
-
-**NB** · Skyv en grå kule inn i den ene enden av en ny lang rød kloss. Trykk den andre enden ovenfra på akselen, med kulen ned.
-
-**RU** · Вставьте серый шар в один конец второго длинного красного блока. Другим концом наденьте блок сверху на ось, шар смотрит вниз.
-
-**DE** · Stecke eine graue Kugel in ein Ende eines zweiten langen roten Blocks. Drücke das andere Ende von oben auf die Achse, die Kugel zeigt nach unten.
-
-![EV3MEG · 141](steps/ev3meg-141.png)
-
-![EV3MEG · 141a](steps/ev3meg-141a.png)
-
-## 142 / 156
-
-[PDF 109](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=109) · 1 × `32005:0` · 1 × `6628:0`
-
-**EN** · Press one end of a short black link onto the grey ball that points up. Press a black ball pin from below into the other end, its pin points down.
-
-**NB** · Trykk den ene enden av et kort svart stag på den grå kulen som peker opp. Trykk en svart kulepinne nedenfra inn i den andre enden, med pinnen ned.
-
-**RU** · Наденьте один конец короткой чёрной тяги на серый шар, который смотрит вверх. В другой конец вставьте снизу чёрный шаровой штифт, штифтом вниз.
-
-**DE** · Drücke ein Ende einer kurzen schwarzen Stange auf die graue Kugel, die nach oben zeigt. Drücke einen schwarzen Kugelstift von unten in das andere Ende, sein Stift zeigt nach unten.
-
-![EV3MEG · 142](steps/ev3meg-142.png)
-
-## 143 / 156
-
-[PDF 110](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=110) · 2 × `2780:0` · 1 × `32140:0`
-
-**EN** · Push two black pins from above into a small L beam, into the corner hole and the hole two further along. Press the end hole of its short arm from below onto the ball pin.
-
-**NB** · Skyv to svarte pinner ovenfra inn i en liten vinkelbjelke, i hjørnehullet og to hull lenger bort. Trykk endehullet på den korte armen nedenfra på kulepinnen.
-
-**RU** · Вставьте сверху два чёрных штифта в маленькую угловую балку: в угловое отверстие и через одно от него. Снизу наденьте крайнее отверстие короткого плеча на шаровой штифт.
-
-**DE** · Stecke zwei schwarze Stifte von oben in einen kleinen Winkelträger, in das Eckloch und zwei Löcher weiter. Drücke das Endloch des kurzen Arms von unten auf den Kugelstift.
-
-![EV3MEG · 143](steps/ev3meg-143.png)
-
-## 144 / 156
-
-[PDF 111](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=111) · 1 × `32271:0`
-
-**EN** · Press the long arm of a bent beam onto the two black pins, with holes 3 and 5 from its end. This is the first jaw of the hand. Its bend is in front and turns towards the middle of the hand.
-
-**NB** · Trykk den lange armen på en bøyd bjelke på de to svarte pinnene, med hull 3 og 5 fra enden. Dette er den første kjeven på hånden. Bøyen er foran og vender mot midten av hånden.
-
-**RU** · Наденьте длинное плечо изогнутой балки на два чёрных штифта, отверстиями 3 и 5 от конца. Это первая губка захвата. Её изгиб впереди и направлен к середине захвата.
-
-**DE** · Drücke den langen Arm eines gebogenen Trägers auf die zwei schwarzen Stifte, mit Loch 3 und 5 vom Ende. Das ist die erste Backe der Hand. Ihr Knick liegt vorn und zeigt zur Mitte der Hand.
-
-![EV3MEG · 144](steps/ev3meg-144.png)
-
-## 145 / 156
-
-[PDF 112](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=112) · 1 × `32140:0` · 2 × `4519:71`
-
-**EN** · Hold a small 2x4 L beam from below against the end of the bent beam, its short arm towards the first jaw. Push two grey 3L axles down through the last two holes of both.
-
-**NB** · Hold en liten 2x4-vinkelbjelke nedenfra mot enden av den bøyde bjelken, med den korte armen mot den første kjeven. Skyv to grå 3L-aksler ned gjennom de to siste hullene i begge.
-
-**RU** · Приложите маленькую угловую балку 2×4 снизу к концу изогнутой балки, коротким плечом к первой губке. Сверху проденьте две серые оси 3L через два последних отверстия обеих балок.
-
-**DE** · Halte einen kleinen 2x4-Winkelträger von unten an das Ende des gebogenen Trägers, sein kurzer Arm zeigt zur ersten Backe. Schiebe zwei graue 3L-Achsen von oben durch die letzten zwei Löcher von beiden.
-
-![EV3MEG · 145](steps/ev3meg-145.png)
-
-![EV3MEG · 145a](steps/ev3meg-145a.png)
-
-## 146 / 156
-
-[PDF 113](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=113) · 1 × `32271:0` · 1 × `4519:71` · 1 × `6558:1`
-
-**EN** · Push a long blue pin down into the corner, short end first. Fit the long arm on it at hole 2, bend towards the first jaw. Push a 3L axle down through the end hole into the L beam.
-
-**NB** · Skyv en lang blå pinne ned i hjørnet, kort ende først. Trykk den lange armen på i hull 2, bøyen mot den første kjeven. Skyv en 3L-aksel ned gjennom endehullet i L-bjelken.
-
-**RU** · Вставьте сверху в угол длинный синий штифт коротким концом вперёд. Наденьте длинное плечо вторым отверстием, изгибом к первой губке. Через крайнее отверстие вставьте ось 3L сверху в Г-образную балку.
-
-**DE** · Drücke einen langen blauen Stift mit dem kurzen Ende zuerst von oben in die Ecke. Stecke den langen Arm mit Loch 2 auf, Biegung zur ersten Backe. Schiebe eine 3L-Achse von oben durchs Endloch in den L-Träger.
-
-![EV3MEG · 146](steps/ev3meg-146.png)
-
-![EV3MEG · 146a](steps/ev3meg-146a.png)
-
-## 147 / 156
-
-[PDF 114](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=114) · 2 × `41669:4` · 1 × `4519:71`
-
-**EN** · Push a grey 3L axle halfway down through the front hole of the second bent beam. Slide a red tooth onto it from above and one from below, both points to the front.
-
-**NB** · Skyv en grå 3L-aksel halvveis ned gjennom det fremste hullet på den andre bøyde bjelken. Skyv en rød klo på den ovenfra og én nedenfra, med begge spissene fremover.
-
-**RU** · Вставьте сверху серую ось 3L до середины в переднее отверстие второй изогнутой балки. Наденьте на неё красный зуб сверху и ещё один снизу, остриями вперёд.
-
-**DE** · Schiebe eine graue 3L-Achse von oben halb durch das vordere Loch des zweiten gebogenen Trägers. Schiebe einen roten Zahn von oben und einen von unten darauf, beide Spitzen nach vorn.
-
 ![EV3MEG · 147](steps/ev3meg-147.png)
 
 ![EV3MEG · 147a](steps/ev3meg-147a.png)
 
-## 148 / 156
+## 148 / 176
 
-[PDF 115](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=115) · 1 × `32140:0` · 1 × `6587:28`
+[PDF 99](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=99) · 1 × `32140:0` · 1 × `6587:28`
 
 **EN** · Press a small L beam from above onto the three axles and the blue pin. Push a tan 3L axle with stud from above through the end holes of both short arms and of the first jaw. The jaw turns on this axle.
 
@@ -2288,21 +2314,335 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![EV3MEG · 148a](steps/ev3meg-148a.png)
 
-## 149 / 156
+## 149 / 176
 
-[PDF 116](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=116) · 1 × `32293:0`
+[PDF 100](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=100) · 2 × `41669:4` · 1 × `4519:71`
 
-**EN** · Press one end of a long black link from below onto the grey ball that points down. Its other end stays free and points back towards the shoulder.
+**EN** · Push a grey 3L axle halfway down through the front hole of the second bent beam. Slide a red tooth onto it from above and one from below, both points to the front.
 
-**NB** · Trykk den ene enden av et langt svart stag nedenfra på den grå kulen som peker ned. Den andre enden er ledig og peker bakover mot skulderen.
+**NB** · Skyv en grå 3L-aksel halvveis ned gjennom det fremste hullet på den andre bøyde bjelken. Skyv en rød klo på den ovenfra og én nedenfra, med begge spissene fremover.
 
-**RU** · Снизу наденьте один конец длинной чёрной тяги на серый шар, который смотрит вниз. Другой её конец остаётся свободным и смотрит назад, к плечу.
+**RU** · Вставьте сверху серую ось 3L до середины в переднее отверстие второй изогнутой балки. Наденьте на неё красный зуб сверху и ещё один снизу, остриями вперёд.
 
-**DE** · Drücke ein Ende einer langen schwarzen Stange von unten auf die graue Kugel, die nach unten zeigt. Ihr anderes Ende bleibt frei und zeigt zurück zur Schulter.
+**DE** · Schiebe eine graue 3L-Achse von oben halb durch das vordere Loch des zweiten gebogenen Trägers. Schiebe einen roten Zahn von oben und einen von unten darauf, beide Spitzen nach vorn.
 
 ![EV3MEG · 149](steps/ev3meg-149.png)
 
-## 150 / 156
+![EV3MEG · 149a](steps/ev3meg-149a.png)
+
+## 150 / 176
+
+[PDF 100](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=100) · 1 × `32293:0`
+
+**EN** · Press one end of a long black link from below onto the grey ball that points down. Leave the back end free by the shoulder until step 151.
+
+**NB** · Trykk den ene enden av et langt svart stag nedenfra på den grå kulen som peker ned. La den bakre enden være fri ved skulderen til trinn 151.
+
+**RU** · Снизу наденьте один конец длинной чёрной тяги на серый шар, который смотрит вниз. Оставьте задний конец свободным у плеча до шага 151.
+
+**DE** · Drücke ein Ende einer langen schwarzen Stange von unten auf die graue Kugel, die nach unten zeigt. Lass das hintere Ende an der Schulter bis Schritt 151 frei.
+
+![EV3MEG · 150](steps/ev3meg-150.png)
+
+## 151 / 176
+
+[PDF 101](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=101)
+
+**EN** · Hold the arm by port A, hand forwards. Press the blue pins into the big gear above and below its axle. Clip the long link onto the rear ball from below.
+
+**NB** · Hold armen ved port A med hånden frem. Trykk de blå pinnene i det store tannhjulet over og under akselen. Klikk den lange lenken på den bakre kulen nedenfra.
+
+**RU** · Держите руку у порта A кистью вперёд. Вставьте синие штифты в большую шестерню над и под осью. Защёлкните длинную тягу на заднем шарике снизу.
+
+**DE** · Halte den Arm an Anschluss A, Hand nach vorn. Drücke die blauen Stifte über und unter der Achse ins große Zahnrad. Klicke die lange Stange von unten auf die hintere Kugel.
+
+![EV3MEG · 151](steps/ev3meg-151.png)
+
+![EV3MEG · 151a](steps/ev3meg-151a.png)
+
+![EV3MEG · 151b](steps/ev3meg-151b.png)
+
+## 152 / 176
+
+[PDF 102](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=102) · 1 × `32034:4` · 1 × `32062:4` · 1 × `43093:1`
+
+**EN** · Build the opposite arm. Fit a red 2L axle halfway into one end of a long red joiner. Push a blue axle pin into the other end, cross end first.
+
+**NB** · Bygg den andre armen. Skyv en rød 2L-aksel halvveis inn i en lang rød skjøt. Sett en blå akselpinne i den andre enden, kryssenden først.
+
+**RU** · Соберите вторую руку. Вставьте красную ось 2L до середины в длинный красный соединитель. С другого конца вставьте синий осевой штифт крестовым концом вперёд.
+
+**DE** · Baue den anderen Arm. Schiebe eine rote 2L-Achse halb in einen langen roten Verbinder. Stecke den blauen Achsstift mit dem Kreuzende zuerst ins andere Ende.
+
+![EV3MEG · 152](steps/ev3meg-152.png)
+
+![EV3MEG · 152a](steps/ev3meg-152a.png)
+
+## 153 / 176
+
+[PDF 103](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=103) · 1 × `2780:0` · 1 × `32192:4`
+
+**EN** · Slide a bent red joiner onto the red axle, its free end points forward. Push a black pin into its round hole from above.
+
+**NB** · Skyv en vinklet rød kobling på den røde akselen, med den ledige enden pekende forover. Skyv en svart pinne ovenfra inn i det runde hullet.
+
+**RU** · Наденьте на красную ось угловой красный соединитель, его свободный конец смотрит вперёд. Сверху вставьте в круглое отверстие чёрный штифт.
+
+**DE** · Schiebe einen gewinkelten roten Verbinder auf die rote Achse, sein freies Ende zeigt nach vorn. Stecke von oben einen schwarzen Stift in sein rundes Loch.
+
+![EV3MEG · 153](steps/ev3meg-153.png)
+
+![EV3MEG · 153a](steps/ev3meg-153a.png)
+
+## 154 / 176
+
+[PDF 104](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=104) · 1 × `32348:0` · 1 × `4519:71`
+
+**EN** · Press a short bent beam with hole 4 from its end onto the black pin, its bend over the bent joiner. Push a grey 3L axle down through the end hole and the red joiner.
+
+**NB** · Trykk en kort bøyd bjelke med hull 4 fra enden på den svarte pinnen, med bøyen over den vinklede koblingen. Skyv en grå 3L-aksel ned gjennom endehullet og den røde koblingen.
+
+**RU** · Наденьте короткую изогнутую балку четвёртым от конца отверстием на чёрный штифт, изгиб над угловым соединителем. Сверху проденьте серую ось 3L через крайнее отверстие и красный соединитель.
+
+**DE** · Drücke einen kurzen gebogenen Träger mit Loch 4 vom Ende auf den schwarzen Stift, Knick über dem gewinkelten Verbinder. Schiebe eine graue 3L-Achse von oben durch das Endloch und den roten Verbinder.
+
+![EV3MEG · 154](steps/ev3meg-154.png)
+
+![EV3MEG · 154a](steps/ev3meg-154a.png)
+
+## 155 / 176
+
+[PDF 105](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=105) · 1 × `32039:71` · 2 × `43093:1`
+
+**EN** · Slide a small grey joiner onto the axle from above and push a blue axle pin into its open side, cross end first. Push another blue axle pin from below into the free end hole of the beam, cross end first.
+
+**NB** · Skyv en liten grå kobling på akselen ovenfra, og skyv en blå akselpinne inn i den åpne siden, kryssenden først. Skyv en blå akselpinne til nedenfra inn i det ledige endehullet på bjelken, kryssenden først.
+
+**RU** · Сверху наденьте на ось маленький серый соединитель и вставьте в его боковое отверстие синий осевой штифт крестовым концом. Ещё один синий осевой штифт вставьте снизу крестовым концом в свободное крайнее отверстие балки.
+
+**DE** · Schiebe einen kleinen grauen Verbinder von oben auf die Achse und stecke in seine offene Seite einen blauen Achsstift, Kreuzende zuerst. Stecke einen weiteren blauen Achsstift von unten in das freie Endloch des Trägers, Kreuzende zuerst.
+
+![EV3MEG · 155](steps/ev3meg-155.png)
+
+![EV3MEG · 155a](steps/ev3meg-155a.png)
+
+## 156 / 176
+
+[PDF 106](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=106) · 1 × `2780:0` · 1 × `32348:0` · 1 × `43093:1`
+
+**EN** · Push a blue axle pin from above, cross end first, into the end hole of a second short bent beam. Push a black pin into hole 3.
+
+**NB** · Skyv en blå akselpinne ovenfra, kryssenden først, inn i endehullet på en ny kort bøyd bjelke. Skyv en svart pinne inn i hull 3.
+
+**RU** · Вставьте сверху синий осевой штифт крестовым концом в крайнее отверстие второй короткой изогнутой балки. В отверстие 3 вставьте чёрный штифт.
+
+**DE** · Stecke von oben einen blauen Achsstift mit dem Kreuzende zuerst in das Endloch eines zweiten kurzen gebogenen Trägers. Stecke einen schwarzen Stift in Loch 3.
+
+![EV3MEG · 156](steps/ev3meg-156.png)
+
+## 157 / 176
+
+[PDF 106](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=106)
+
+**EN** · Press this beam onto the arm from below, the two blue pins lock each other's beam.
+
+**NB** · Trykk bjelken på armen nedenfra, de to blå pinnene låser hverandres bjelke.
+
+**RU** · Снизу наденьте эту балку на руку, два синих штифта входят в отверстия другой балки.
+
+**DE** · Drücke diesen Träger von unten an den Arm, jeder blaue Stift greift in den anderen Träger.
+
+![EV3MEG · 157](steps/ev3meg-157.png)
+
+## 158 / 176
+
+[PDF 107](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=107) · 1 × `2736:71` · 1 × `32184:4` · 1 × `4519:71` · 1 × `92907:71`
+
+**EN** · Press the split grey block onto the pin from above. Hold the long red block under the beam with a grey ball facing up. Push a 3L axle down through both.
+
+**NB** · Trykk den delte grå klossen på pinnen ovenfra. Hold den lange røde klossen under bjelken med en grå kule opp. Skyv en 3L-aksel ned gjennom begge.
+
+**RU** · Прижмите разрезной серый блок к штифту сверху. Держите длинный красный блок под балкой серым шариком вверх. Проденьте сверху ось 3L через обе детали.
+
+**DE** · Drücke den geteilten grauen Block von oben auf den Stift. Halte den langen roten Block unter den Träger, graue Kugel nach oben. Schiebe eine 3L-Achse von oben durch beide Teile.
+
+![EV3MEG · 158](steps/ev3meg-158.png)
+
+![EV3MEG · 158a](steps/ev3meg-158a.png)
+
+![EV3MEG · 158b](steps/ev3meg-158b.png)
+
+## 159 / 176
+
+[PDF 108](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=108) · 1 × `2736:71` · 1 × `32184:4`
+
+**EN** · Push a grey ball into one end of a second long red block. Press the other end from above onto the axle, the ball points down.
+
+**NB** · Skyv en grå kule inn i den ene enden av en ny lang rød kloss. Trykk den andre enden ovenfra på akselen, med kulen ned.
+
+**RU** · Вставьте серый шар в один конец второго длинного красного блока. Другим концом наденьте блок сверху на ось, шар смотрит вниз.
+
+**DE** · Stecke eine graue Kugel in ein Ende eines zweiten langen roten Blocks. Drücke das andere Ende von oben auf die Achse, die Kugel zeigt nach unten.
+
+![EV3MEG · 159](steps/ev3meg-159.png)
+
+![EV3MEG · 159a](steps/ev3meg-159a.png)
+
+![EV3MEG · 159b](steps/ev3meg-159b.png)
+
+## 160 / 176
+
+[PDF 109](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=109) · 1 × `32005:0`
+
+**EN** · Press one end of a short black link onto the grey ball that points up.
+
+**NB** · Trykk den ene enden av et kort svart stag på den grå kulen som peker opp.
+
+**RU** · Наденьте один конец короткой чёрной тяги на серый шар, который смотрит вверх.
+
+**DE** · Drücke ein Ende einer kurzen schwarzen Stange auf die graue Kugel, die nach oben zeigt.
+
+![EV3MEG · 160](steps/ev3meg-160.png)
+
+## 161 / 176
+
+[PDF 109](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=109) · 1 × `6628:0`
+
+**EN** · Press a black ball pin from below into the other end, its pin points down.
+
+**NB** · Trykk en svart kulepinne nedenfra inn i den andre enden, med pinnen ned.
+
+**RU** · В другой конец вставьте снизу чёрный шаровой штифт, штифтом вниз.
+
+**DE** · Drücke einen schwarzen Kugelstift von unten in das andere Ende, sein Stift zeigt nach unten.
+
+![EV3MEG · 161](steps/ev3meg-161.png)
+
+![EV3MEG · 161a](steps/ev3meg-161a.png)
+
+## 162 / 176
+
+[PDF 110](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=110) · 2 × `2780:0` · 1 × `32140:0`
+
+**EN** · Push two black pins from above into a small L beam, into the corner hole and the hole two further along.
+
+**NB** · Skyv to svarte pinner ovenfra inn i en liten vinkelbjelke, i hjørnehullet og to hull lenger bort.
+
+**RU** · Вставьте сверху два чёрных штифта в маленькую угловую балку: в угловое отверстие и через одно от него.
+
+**DE** · Stecke zwei schwarze Stifte von oben in einen kleinen Winkelträger, in das Eckloch und zwei Löcher weiter.
+
+![EV3MEG · 162](steps/ev3meg-162.png)
+
+## 163 / 176
+
+[PDF 110](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=110)
+
+**EN** · Press the end hole of its short arm from below onto the ball pin.
+
+**NB** · Trykk endehullet på den korte armen nedenfra på kulepinnen.
+
+**RU** · Снизу наденьте крайнее отверстие короткого плеча на шаровой штифт.
+
+**DE** · Drücke das Endloch des kurzen Arms von unten auf den Kugelstift.
+
+![EV3MEG · 163](steps/ev3meg-163.png)
+
+![EV3MEG · 163a](steps/ev3meg-163a.png)
+
+## 164 / 176
+
+[PDF 111](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=111) · 1 × `32271:0`
+
+**EN** · Press the long arm of a bent beam onto the two black pins, with holes 3 and 5 from its end. This is the first jaw of the hand. Its bend is in front and turns towards the middle of the hand.
+
+**NB** · Trykk den lange armen på en bøyd bjelke på de to svarte pinnene, med hull 3 og 5 fra enden. Dette er den første kjeven på hånden. Bøyen er foran og vender mot midten av hånden.
+
+**RU** · Наденьте длинное плечо изогнутой балки на два чёрных штифта, отверстиями 3 и 5 от конца. Это первая губка захвата. Её изгиб впереди и направлен к середине захвата.
+
+**DE** · Drücke den langen Arm eines gebogenen Trägers auf die zwei schwarzen Stifte, mit Loch 3 und 5 vom Ende. Das ist die erste Backe der Hand. Ihr Knick liegt vorn und zeigt zur Mitte der Hand.
+
+![EV3MEG · 164](steps/ev3meg-164.png)
+
+## 165 / 176
+
+[PDF 112](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=112) · 1 × `32140:0` · 2 × `4519:71`
+
+**EN** · Hold a small 2x4 L beam from below against the end of the bent beam, its short arm towards the first jaw. Push two grey 3L axles down through the last two holes of both.
+
+**NB** · Hold en liten 2x4-vinkelbjelke nedenfra mot enden av den bøyde bjelken, med den korte armen mot den første kjeven. Skyv to grå 3L-aksler ned gjennom de to siste hullene i begge.
+
+**RU** · Приложите маленькую угловую балку 2×4 снизу к концу изогнутой балки, коротким плечом к первой губке. Сверху проденьте две серые оси 3L через два последних отверстия обеих балок.
+
+**DE** · Halte einen kleinen 2x4-Winkelträger von unten an das Ende des gebogenen Trägers, sein kurzer Arm zeigt zur ersten Backe. Schiebe zwei graue 3L-Achsen von oben durch die letzten zwei Löcher von beiden.
+
+![EV3MEG · 165](steps/ev3meg-165.png)
+
+![EV3MEG · 165a](steps/ev3meg-165a.png)
+
+## 166 / 176
+
+[PDF 113](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=113) · 1 × `32271:0` · 1 × `4519:71` · 1 × `6558:1`
+
+**EN** · Push a long blue pin down into the corner, short end first. Fit the long arm on it at hole 2, bend towards the first jaw. Push a 3L axle down through the end hole into the L beam.
+
+**NB** · Skyv en lang blå pinne ned i hjørnet, kort ende først. Trykk den lange armen på i hull 2, bøyen mot den første kjeven. Skyv en 3L-aksel ned gjennom endehullet i L-bjelken.
+
+**RU** · Вставьте сверху в угол длинный синий штифт коротким концом вперёд. Наденьте длинное плечо вторым отверстием, изгибом к первой губке. Через крайнее отверстие вставьте ось 3L сверху в Г-образную балку.
+
+**DE** · Drücke einen langen blauen Stift mit dem kurzen Ende zuerst von oben in die Ecke. Stecke den langen Arm mit Loch 2 auf, Biegung zur ersten Backe. Schiebe eine 3L-Achse von oben durchs Endloch in den L-Träger.
+
+![EV3MEG · 166](steps/ev3meg-166.png)
+
+![EV3MEG · 166a](steps/ev3meg-166a.png)
+
+## 167 / 176
+
+[PDF 114](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=114) · 2 × `41669:4` · 1 × `4519:71`
+
+**EN** · Push a grey 3L axle halfway down through the front hole of the second bent beam. Slide a red tooth onto it from above and one from below, both points to the front.
+
+**NB** · Skyv en grå 3L-aksel halvveis ned gjennom det fremste hullet på den andre bøyde bjelken. Skyv en rød klo på den ovenfra og én nedenfra, med begge spissene fremover.
+
+**RU** · Вставьте сверху серую ось 3L до середины в переднее отверстие второй изогнутой балки. Наденьте на неё красный зуб сверху и ещё один снизу, остриями вперёд.
+
+**DE** · Schiebe eine graue 3L-Achse von oben halb durch das vordere Loch des zweiten gebogenen Trägers. Schiebe einen roten Zahn von oben und einen von unten darauf, beide Spitzen nach vorn.
+
+![EV3MEG · 167](steps/ev3meg-167.png)
+
+![EV3MEG · 167a](steps/ev3meg-167a.png)
+
+## 168 / 176
+
+[PDF 115](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=115) · 1 × `32140:0` · 1 × `6587:28`
+
+**EN** · Press a small L beam from above onto the three axles and the blue pin. Push a tan 3L axle with stud from above through the end holes of both short arms and of the first jaw. The jaw turns on this axle.
+
+**NB** · Trykk en liten vinkelbjelke ovenfra på de tre akslene og den blå pinnen. Skyv en beige 3L-aksel med knott ovenfra gjennom endehullene i begge de korte armene og i den første kjeven. Kjeven dreier på denne akselen.
+
+**RU** · Сверху наденьте маленькую угловую балку на три оси и синий штифт. Сверху проденьте бежевую ось 3L со штырьком через крайние отверстия обоих коротких плеч и первой губки. На этой оси поворачивается губка.
+
+**DE** · Drücke einen kleinen Winkelträger von oben auf die drei Achsen und den blauen Stift. Schiebe eine beige 3L-Achse mit Noppe von oben durch die Endlöcher beider kurzen Arme und der ersten Backe. Auf dieser Achse dreht sich die Backe.
+
+![EV3MEG · 168](steps/ev3meg-168.png)
+
+![EV3MEG · 168a](steps/ev3meg-168a.png)
+
+## 169 / 176
+
+[PDF 116](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=116) · 1 × `32293:0`
+
+**EN** · Press one end of a long black link from below onto the grey ball that points down. Leave the back end free by the shoulder until step 170.
+
+**NB** · Trykk den ene enden av et langt svart stag nedenfra på den grå kulen som peker ned. La den bakre enden være fri ved skulderen til trinn 170.
+
+**RU** · Снизу наденьте один конец длинной чёрной тяги на серый шар, который смотрит вниз. Оставьте задний конец свободным у плеча до шага 170.
+
+**DE** · Drücke ein Ende einer langen schwarzen Stange von unten auf die graue Kugel, die nach unten zeigt. Lass das hintere Ende an der Schulter bis Schritt 170 frei.
+
+![EV3MEG · 169](steps/ev3meg-169.png)
+
+## 170 / 176
 
 [PDF 117](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=117)
 
@@ -2314,25 +2654,27 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Halte den Arm an Anschluss D, Hand nach vorn. Drücke die blauen Stifte über und unter der Achse ins große Zahnrad. Klicke die lange Stange von unten auf die hintere Kugel.
 
-![EV3MEG · 150](steps/ev3meg-150.png)
+![EV3MEG · 170](steps/ev3meg-170.png)
 
-![EV3MEG · 150a](steps/ev3meg-150a.png)
+![EV3MEG · 170a](steps/ev3meg-170a.png)
 
-## 151 / 156
+![EV3MEG · 170b](steps/ev3meg-170b.png)
+
+## 171 / 176
 
 [PDF 118](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=118)
 
-**EN** · Turn one big gear slowly. Both arms should move and both hands should open and close. Keep cables clear of gears and wheels.
+**EN** · Rock a big gear gently a few degrees. Stop at the first resistance. Both arms should move and both hands should open and close. Keep cables clear of gears and wheels.
 
-**NB** · Drei ett stort tannhjul sakte. Begge armene skal bevege seg og begge hendene åpne og lukke seg. Hold kablene unna tannhjul og hjul.
+**NB** · Vipp et stort tannhjul forsiktig noen grader. Stopp straks du merker motstand. Begge armene skal bevege seg og begge hendene åpne og lukke seg. Hold kablene unna tannhjul og hjul.
 
-**RU** · Медленно поверните большую шестерню. Обе руки должны двигаться, а кисти открываться и закрываться. Отведите кабели от шестерён и колёс.
+**RU** · Осторожно покачайте большую шестерню на несколько градусов. Остановитесь при первом сопротивлении. Обе руки должны двигаться, а кисти открываться и закрываться. Отведите кабели от шестерён и колёс.
 
-**DE** · Drehe ein großes Zahnrad langsam. Beide Arme sollen sich bewegen und beide Hände öffnen und schließen. Halte Kabel von Zahnrädern und Rädern fern.
+**DE** · Bewege ein großes Zahnrad vorsichtig ein paar Grad hin und her. Halte beim ersten Widerstand an. Beide Arme sollen sich bewegen und beide Hände öffnen und schließen. Halte Kabel von Zahnrädern und Rädern fern.
 
-![EV3MEG · 151](steps/ev3meg-151.png)
+![EV3MEG · 171](steps/ev3meg-171.png)
 
-## 152 / 156
+## 172 / 176
 
 [PDF 118](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=118)
 
@@ -2344,27 +2686,27 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Schalte den EV3 aus. Drücke die Rastnasen und ziehe oben A, B und C ab.
 
-![EV3MEG · 152](steps/ev3meg-152.png)
+![EV3MEG · 172](steps/ev3meg-172.png)
 
-![EV3MEG · 152a](steps/ev3meg-152a.png)
+![EV3MEG · 172a](steps/ev3meg-172a.png)
 
-## 153 / 156
+## 173 / 176
 
 [PDF 118](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=118)
 
-**EN** · Lift the front. Unplug 3 and 4 at the EV3.
+**EN** · Lift the front. Unplug 3 and 4 at the EV3. Lay 3 ahead of the wheels and 4 outside the shoulder by D.
 
-**NB** · Løft fronten. Trekk ut 3 og 4 på EV3.
+**NB** · Løft fronten. Trekk ut 3 og 4 på EV3. Legg 3 foran hjulene og 4 utenfor skulderen ved D.
 
-**RU** · Приподнимите переднюю часть. Выньте штекеры 3 и 4 из EV3.
+**RU** · Приподнимите переднюю часть. Выньте штекеры 3 и 4 из EV3. Отведите кабель 3 вперёд за колёса, а 4 наружу за плечо со стороны D.
 
-**DE** · Hebe die Vorderseite an. Ziehe 3 und 4 am EV3 ab.
+**DE** · Hebe die Vorderseite an. Ziehe 3 und 4 am EV3 ab. Lege Kabel 3 vor die Räder und 4 außen um die Schulter bei D.
 
-![EV3MEG · 153](steps/ev3meg-153.png)
+![EV3MEG · 173](steps/ev3meg-173.png)
 
-![EV3MEG · 153a](steps/ev3meg-153a.png)
+![EV3MEG · 173a](steps/ev3meg-173a.png)
 
-## 154 / 156
+## 174 / 176
 
 [PDF 118](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=118)
 
@@ -2376,11 +2718,11 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Halte den EV3 fest. Ziehe beide roten Stifte auf jeder Seite um ein Loch heraus.
 
-![EV3MEG · 154](steps/ev3meg-154.png)
+![EV3MEG · 174](steps/ev3meg-174.png)
 
-![EV3MEG · 154a](steps/ev3meg-154a.png)
+![EV3MEG · 174a](steps/ev3meg-174a.png)
 
-## 155 / 156
+## 175 / 176
 
 [PDF 118](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=118)
 
@@ -2392,9 +2734,9 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Hebe den EV3 mit beiden Schultern nach vorne heraus. Lass die Arme am Roboter.
 
-![EV3MEG · 155](steps/ev3meg-155.png)
+![EV3MEG · 175](steps/ev3meg-175.png)
 
-## 156 / 156
+## 176 / 176
 
 [PDF 118](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=118)
 
@@ -2406,12 +2748,12 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 **DE** · Öffne den Deckel und wechsle alle sechs AA-Batterien. Schließe den Deckel. Baue alles in umgekehrter Reihenfolge wieder ein.
 
-![EV3MEG · 156](steps/ev3meg-156.png)
+![EV3MEG · 176](steps/ev3meg-176.png)
 
 ## Inventory · Deleliste · Детали · Teileliste
 
 6 × `2736:71` · 75 × `2780:0` · 2 × `32005:0` · 6 × `32009:0` · 4 × `32013:4` · 3 × `32034:4` · 2 × `32039:71` · 10 × `32054:4` · 4 × `32062:4` · 3 × `32072:0` · 3 × `32073:71` · 6 × `32123a:14` · 8 × `32140:0` · 12 × `32184:4` · 2 × `32192:4` · 2 × `32209:72` · 2 × `32270:0` · 11 × `32271:0` · 2 × `32278:0` · 2 × `32293:0` · 3 × `32316:0` · 4 × `32348:0` · 2 × `32498:0` · 2 × `32523:0` · 5 × `32524:0` · 1 × `32525:4` · 3 × `32526:0` · 2 × `3648b:72` · 2 × `3706:0` · 3 × `3713:4` · 5 × `40490:0` · 2 × `41239:0` · 4 × `41669:4` · 10 × `42003:4` · 22 × `43093:1` · 1 × `44294:71` · 4 × `44309:0` · 18 × `4519:71` · 7 × `48989:71` · 6 × `55013:72` · 4 × `56145:0` · 1 × `59443:4` · 2 × `60483:0` · 3 × `60484:0` · 1 × `61070:15` · 1 × `61071:15` · 2 × `62462:71` · 1 × `64178:71` · 2 × `64179:71` · 3 × `64391:15` · 1 × `64393:15` · 1 × `64681:15` · 3 × `64683:15` · 6 × `6536:4` · 27 × `6558:1` · 2 × `6587:28` · 2 × `6628:0` · 4 × `87082:71` · 2 × `87083:72` · 2 × `92907:71` · 1 × `95646:15` · 1 × `95650:15` · 1 × `95654:15` · 2 × `95658:15` · 1 × `99455:15`
 
-[EV3MEG](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf) design, building and programming instructions ©2013 Martyn Boogaarts, made for The LEGO Group · [Collection](https://robotsquare.com/2013/08/01/lego-mindstorms-ev3-bonus-models/) · [LDraw](https://library.ldraw.org/documentation/licenses-and-legal/legal-information)
+[EV3MEG](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf) design, building and programming instructions © 2013 Martyn Boogaarts, made for The LEGO Group. Redrawn, regrouped and annotated by Brick Studio · [Collection](https://robotsquare.com/2013/08/01/lego-mindstorms-ev3-bonus-models/) · [LDraw](https://library.ldraw.org/documentation/licenses-and-legal/legal-information)
 
 PDF SHA-256 `81a81534edac4f7a188a52a23859eb6075ae1b386e3fdf5da18938b6e7e0b0a7` · [Reproduction](https://robotsquare.com/2013/08/01/lego-mindstorms-ev3-bonus-models/)

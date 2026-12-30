@@ -2,151 +2,171 @@ step,page,parts_box,holes,note
 1,2,same,same,
 2,3,same,same,
 3,4,same,same,
-4,5,same,same,
-5,6,same,same,
-6,7,same,same,
-7,8,same,same,
-8,9,same,same,
-9,10,same,same,"p. 10, part 1 of 2"
-10,10,same,same,"p. 10, part 2 of 2"
-11,11,same,same,
-12,12,same,same,
-13,13,same,same,
-14,14,same,same,
-15,15,same,same,
-16,16,same,same,
-17,17,same,same,
-18,18,same,same,
-19,19,same,same,"p. 19, part 1 of 2"
-20,19,same,same,"p. 19, part 2 of 2"
-21,20,same,same,
-22,21,same,same,
-23,22,same,same,
-24,23,same,same,"p. 23, part 1 of 2"
-25,23,same,same,"p. 23, part 2 of 2"
-26,24,same,same,"p. 24, part 1 of 2"
-27,24,same,same,"p. 24, part 2 of 2"
-28,25,same,same,"p. 25, part 1 of 5"
-29,25,same,same,"p. 25, part 2 of 5"
-30,25,same,same,"p. 25, part 3 of 5"
-31,25,same,same,"p. 25, part 4 of 5"
-32,25,same,same,"p. 25, part 5 of 5"
-33,26,same,same,
-34,27,same,same,
-35,28,same,same,
-36,29,same,same,"p. 29, part 1 of 2"
-37,29,same,same,"p. 29, part 2 of 2"
-38,30,same,same,
-39,31,same,same,
-40,32,same,same,
-41,33,same,same,
-42,34,same,same,
-43,35,same,same,
-44,36,same,same,
-45,37,same,same,"p. 37, part 1 of 2"
-46,37,same,same,"p. 37, part 2 of 2"
-47,38,same,same,
-48,39,same,same,
-49,40,same,same,
-50,41,same,same,"p. 41, part 1 of 2"
-51,41,same,same,"p. 41, part 2 of 2"
-52,42,same,same,
-53,43,same,same,
-54,44,same,same,
-55,45,same,same,"p. 45, part 1 of 2"
-56,45,same,same,"p. 45, part 2 of 2"
-57,46,same,same,
-58,47,same,same,
-59,48,same,same,"p. 48, part 1 of 2"
-60,48,same,same,"p. 48, part 2 of 2"
-61,49,same,same,
-62,50,same,same,
-63,51,same,same,
-64,52,same,same,
-65,53,same,same,
-66,54,same,same,
-67,55,same,same,
-68,56,same,same,
-69,57,same,same,
-70,58,same,same,
-71,59,same,same,
-72,60,same,same,
-73,61,same,same,"p. 61, part 1 of 2"
-74,61,same,same,"p. 61, part 2 of 2"
-75,62,same,same,"p. 62, part 1 of 4"
-76,62,same,same,"p. 62, part 2 of 4"
-77,62,same,same,"p. 62, part 3 of 4"
-78,62,same,same,"p. 62, part 4 of 4"
-79,63,same,same,"p. 63, part 1 of 3"
-80,63,same,same,"p. 63, part 2 of 3"
-81,63,same,same,"p. 63, part 3 of 3"
-82,64,same,same,
-83,65,same,same,
-84,66,same,same,
-85,67,same,same,
-86,68,same,same,
-87,69,same,same,
-88,70,same,same,
-89,71,same,same,"p. 71, part 1 of 6"
-90,71,same,same,"p. 71, part 2 of 6"
-91,71,same,same,"p. 71, part 3 of 6"
-92,71,same,same,"p. 71, part 4 of 6"
-93,71,same,same,"p. 71, part 5 of 6"
-94,71,same,same,"p. 71, part 6 of 6"
-95,72,same,same,
-96,73,same,same,
-97,74,same,same,
-98,75,same,same,
-99,76,same,same,"p. 76, part 1 of 2"
-100,76,same,same,"p. 76, part 2 of 2"
-101,77,same,same,
-102,78,same,same,"p. 78, part 1 of 2"
-103,78,same,same,"p. 78, part 2 of 2"
-104,79,same,same,
-105,80,same,same,"p. 80, part 1 of 2"
-106,80,same,same,"p. 80, part 2 of 2"
-107,81,same,same,
-108,82,same,same,"p. 82, part 1 of 2"
-109,82,same,same,"p. 82, part 2 of 2"
-110,83,same,same,"p. 83, part 1 of 3"
-111,83,same,same,"p. 83, part 2 of 3"
-112,83,same,same,"p. 83, part 3 of 3"
-113,84,same,same,"p. 84, part 1 of 4"
-114,84,same,same,"p. 84, part 2 of 4"
-115,84,same,same,"p. 84, part 3 of 4"
-116,84,same,same,"p. 84, part 4 of 4"
-117,85,same,same,
-118,86,same,same,
-119,87,same,same,
-120,88,same,same,
-121,89,same,same,
-122,90,same,same,
-123,91,same,same,
-124,92,same,same,
-125,93,same,same,
-126,94,same,same,
-127,95,same,same,
-128,96,same,same,
-129,97,same,same,
-130,98,same,same,
-131,99,same,same,
-132,100,same,same,"p. 100, part 1 of 2"
-133,100,same,same,"p. 100, part 2 of 2"
-134,101,same,same,
-135,102,same,same,
-136,103,same,same,
-137,104,same,same,
-138,105,same,same,
-139,106,same,same,
-140,107,same,same,
-141,108,same,same,
-142,109,same,same,
-143,110,same,same,
-144,111,same,same,
-145,112,same,same,
-146,113,same,same,
-147,114,same,same,
-148,115,same,same,
-149,116,same,same,
-150,117,same,same,
-151,118,same,same,
+4,4,same,same,Split for assembly order.
+5,5,same,same,
+6,6,same,same,
+7,7,same,same,
+8,8,same,same,
+9,9,same,same,
+10,10,same,same,"p. 10, part 1 of 2"
+11,10,same,same,"p. 10, part 2 of 2"
+12,11,same,same,
+13,12,same,same,
+14,13,same,same,
+15,14,same,same,
+16,15,same,same,
+17,16,same,same,
+18,17,same,same,
+19,18,same,same,
+20,19,same,same,"p. 19, part 1 of 2"
+21,19,same,same,Split for assembly order.
+22,19,same,same,"p. 19, part 2 of 2"
+23,20,same,same,
+24,21,same,same,
+25,22,same,same,
+26,23,same,same,"p. 23, part 1 of 2"
+27,23,same,same,"p. 23, part 2 of 2"
+28,24,same,same,"p. 24, part 1 of 2"
+29,24,same,same,"p. 24, part 2 of 2"
+30,25,same,same,"p. 25, part 1 of 5"
+31,25,same,same,"p. 25, part 2 of 5"
+32,25,same,same,"p. 25, part 3 of 5"
+33,25,same,same,"p. 25, part 4 of 5"
+34,26,same,same,
+35,27,same,same,
+36,28,same,same,
+37,29,same,same,"p. 29, part 1 of 2"
+38,29,same,same,"p. 29, part 2 of 2"
+39,30,same,same,
+40,31,same,same,
+41,32,same,same,
+42,33,same,same,
+43,34,same,same,
+44,35,same,same,
+45,36,same,same,
+46,36,same,same,Fit the unit from page 25 after the gearbox on page 36.
+47,37,same,same,"p. 37, part 1 of 2"
+48,37,same,same,"p. 37, part 2 of 2"
+49,37,same,same,Split for assembly order.
+50,38,same,same,
+51,39,same,same,
+52,40,same,same,
+53,41,same,same,"p. 41, part 1 of 2"
+54,41,same,same,Split for assembly order.
+55,41,same,same,"p. 41, part 2 of 2"
+56,42,same,same,
+57,43,same,same,
+58,44,same,same,
+59,45,same,same,"p. 45, part 1 of 2"
+60,45,same,same,"p. 45, part 2 of 2"
+61,46,same,same,
+62,47,same,same,
+63,48,same,same,"p. 48, part 1 of 2"
+64,48,same,same,"p. 48, part 2 of 2"
+65,49,same,same,
+66,50,same,same,
+67,51,same,same,
+68,52,same,same,
+69,53,same,same,
+70,54,same,same,
+71,55,same,same,
+72,56,same,same,
+73,56,same,same,Split for assembly order.
+74,57,same,same,
+75,58,same,same,
+76,59,same,same,
+77,60,same,same,
+78,61,same,same,"p. 61, part 1 of 2"
+79,61,same,same,"p. 61, part 2 of 2"
+80,62,same,same,"p. 62, part 1 of 4"
+81,62,same,same,"p. 62, part 2 of 4"
+82,62,same,same,"p. 62, part 3 of 4"
+83,62,same,same,"p. 62, part 4 of 4"
+84,63,same,same,"p. 63, part 1 of 3"
+85,63,same,same,"p. 63, part 2 of 3"
+86,63,same,same,"p. 63, part 3 of 3"
+87,64,same,same,
+88,65,same,same,
+89,66,same,same,
+90,67,same,same,
+91,68,same,same,
+92,68,same,same,Split for assembly order.
+93,69,same,same,
+94,70,same,same,
+95,71,same,same,"p. 71, part 1 of 6"
+96,71,same,same,"p. 71, part 2 of 6"
+97,71,same,same,"p. 71, part 3 of 6"
+98,71,same,same,"p. 71, part 4 of 6"
+99,71,same,same,"p. 71, part 5 of 6"
+100,71,same,same,"p. 71, part 6 of 6"
+101,72,same,same,
+102,73,same,same,
+103,74,same,same,
+104,75,same,same,
+105,76,same,same,"p. 76, part 1 of 2"
+106,76,same,same,Split for assembly order.
+107,76,same,same,Split for assembly order.
+108,76,same,same,"p. 76, part 2 of 2"
+109,77,same,same,
+110,78,same,same,"p. 78, part 1 of 2"
+111,78,same,same,"p. 78, part 2 of 2"
+112,79,same,same,
+113,80,same,same,"p. 80, part 1 of 2"
+114,80,same,same,Split for assembly order.
+115,80,same,same,Split for assembly order.
+116,80,same,same,Split for assembly order.
+117,80,same,same,"p. 80, part 2 of 2"
+118,81,same,same,
+119,81,same,same,Split for assembly order.
+120,82,same,same,"p. 82, part 1 of 2"
+121,82,same,same,"p. 82, part 2 of 2"
+122,83,same,same,"p. 83, part 1 of 3"
+123,83,same,same,"p. 83, part 2 of 3"
+124,83,same,same,"p. 83, part 3 of 3"
+125,84,same,same,"p. 84, part 1 of 4"
+126,84,same,same,"p. 84, part 2 of 4"
+127,84,same,same,"p. 84, part 3 of 4"
+128,84,same,same,"p. 84, part 4 of 4"
+129,85,same,same,
+130,86,same,same,
+131,87,same,same,
+132,88,same,same,
+133,89,same,same,
+134,90,same,same,
+135,91,same,same,
+136,91,same,same,Split for assembly order.
+137,92,same,same,
+138,93,same,same,
+139,93,same,same,Split for assembly order.
+140,94,same,same,
+141,94,same,same,Split for assembly order.
+142,95,same,same,
+143,95,same,same,Split for assembly order.
+144,96,same,same,
+145,96,same,same,Split for assembly order.
+146,97,same,same,
+147,98,same,same,
+148,99,same,same,
+149,100,same,same,"p. 100, part 1 of 2"
+150,100,same,same,"p. 100, part 2 of 2"
+151,101,same,same,
+152,102,same,same,
+153,103,same,same,
+154,104,same,same,
+155,105,same,same,
+156,106,same,same,
+157,106,same,same,Split for assembly order.
+158,107,same,same,
+159,108,same,same,
+160,109,same,same,
+161,109,same,same,Split for assembly order.
+162,110,same,same,
+163,110,same,same,Split for assembly order.
+164,111,same,same,
+165,112,same,same,
+166,113,same,same,
+167,114,same,same,
+168,115,same,same,
+169,116,same,same,
+170,117,same,same,
+171,118,same,same,
