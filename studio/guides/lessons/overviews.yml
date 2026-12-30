@@ -204,6 +204,11 @@ ev3d4:
   - ["Two large motors turn the wheels in the side feet.", "To store motorer driver hjulene i sideføttene.", "Два больших мотора вращают колёса в боковых опорах.", "Zwei große Motoren treiben die Räder in den Seitenfüßen an."]
   - ["The medium motor turns the head through two gears.", "Den mellomstore motoren dreier hodet via to tannhjul.", "Средний мотор поворачивает голову через две шестерни.", "Der mittlere Motor dreht den Kopf über zwei Zahnräder."]
   - ["The infrared sensor in the head receives signals from the handheld remote.", "IR-sensoren i hodet mottar signaler fra fjernkontrollen.", "ИК-датчик в голове принимает сигналы с пульта.", "Der Infrarotsensor im Kopf empfängt die Signale der Fernsteuerung."]
+ev3meg:
+  - ["Two large motors drive the wheels on opposite sides.", "To store motorer driver hjulene på hver sin side.", "Два больших мотора вращают колёса по бокам.", "Zwei große Motoren treiben die Räder auf je einer Seite an."]
+  - ["The medium motor moves both arms through the large gears.", "Den mellomstore motoren beveger begge armene via de store tannhjulene.", "Средний мотор двигает обе руки через большие шестерни.", "Der mittlere Motor bewegt beide Arme über die großen Zahnräder."]
+  - ["The colour sensor under the nose reads the line on the floor.", "Fargesensoren under nesen leser linjen på gulvet.", "Датчик цвета под носом видит линию на полу.", "Der Farbsensor unter der Nase erkennt die Linie am Boden."]
+  - ["The infrared eyes spot obstacles ahead.", "IR-øynene oppdager hindringer foran roboten.", "ИК-датчик видит препятствия впереди.", "Die Infrarotaugen erkennen Hindernisse vor dem Roboter."]
 ev3ram-card-dispenser:
   - ["The lower motor aims the chute at two players.", "Den nedre motoren dreier kortsjakten mot to spillere.", "Нижний мотор поворачивает лоток к двум игрокам.", "Der untere Motor richtet die Rutsche auf zwei Spieler."]
   - ["The upper motor rolls two tyres under the bottom card.", "Den øvre motoren ruller to dekk under det nederste kortet.", "Верхний мотор вращает две шины под нижней картой.", "Der obere Motor dreht zwei Reifen unter der untersten Karte."]

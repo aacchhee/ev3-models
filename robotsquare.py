@@ -163,7 +163,7 @@ BONUS_MODELS = {
     "bobb3e": Model(31313, "BOBB3E", Bobb3e, "bobb3e", _REMOTE),
     "dinor3x": Model(31313, "DINOR3X", Dinor3x, "dinosaur", {**_REMOTE, "1": "touch"}),
     "ev3d4": Model(31313, "EV3D4", Ev3d4, "droid", _ALL, "A13"),
-    "ev3meg": Model(31313, "EV3MEG", Ev3meg, "ev3meg", {**BASE, "3": "color", "4": "infrared"}),
+    "ev3meg": Model(31313, "EV3MEG", Ev3meg, "ev3meg", {**_PAIR, "3": "color", "4": "infrared"}, "A"),
     "kraz3": Model(31313, "KRAZ3", Kraz3, "kraz3", _ALL),
     "mr-b3am": Model(31313, "MR. B3AM", MrB3am, "mr-b3am", {"A": "medium", "3": "color"}),
     "plott3r": Model(31313, "PLOTT3R", Plott3r, "plott3r", _PAIR),
