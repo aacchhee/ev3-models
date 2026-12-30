@@ -1,0 +1,21 @@
+{
+  "id": "spirograph",
+  "group": "Brick Studio",
+  "author": "Brick Studio",
+  "url": "https://www.bartneck.de/2017/07/18/easy-lego-mindstorms-spirograph/",
+  "kind": "ownModel",
+  "profiles": [
+    {
+      "id": "spirograph",
+      "name": "Spirograph",
+      "kit": 45544,
+      "lesson": "spirograph",
+      "ports": {
+        "A": "large",
+        "D": "large",
+        "C": "medium"
+      },
+      "optional": ""
+    }
+  ]
+}
