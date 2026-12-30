@@ -4885,26 +4885,26 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 **EN**
 
 1. Download deal.py from Model files at the bottom of this page. Open it in Brick Studio with Open code.
-2. Before loading, open FEED.md in Model files. Centre the chute and load two cards. Start the program and press the centre button.
-3. To skip, hold the touch sensor through the pause until the next turn starts.
+2. Use FEED.md to fit the gate and ramp. Centre C and load from above.
+3. Start and press Centre. Hold 2 through the pause to skip.
 
 **NB**
 
 1. Last ned deal.py fra Modellfiler nederst på denne siden. Åpne filen i Brick Studio med Åpne kode.
-2. Åpne FEED.md i Modellfiler før du legger i kort. Rett opp kortsjakten og legg i to kort. Start programmet og trykk på midtknappen.
-3. For å stå over, hold trykksensoren inne gjennom pausen til neste dreining starter.
+2. Følg FEED.md for sperren og rampen. Rett opp C og legg i ovenfra.
+3. Start og trykk på midtknappen. Hold 2 gjennom pausen for å stå over.
 
 **RU**
 
 1. Скачайте deal.py: ссылка «Файлы модели» внизу этой страницы. Откройте файл в Brick Studio кнопкой «Открыть код».
-2. Перед загрузкой откройте FEED.md в разделе «Файлы модели». Выровняйте лоток и вложите две карты. Запустите программу и нажмите центральную кнопку.
-3. Чтобы пропустить ход, держите датчик касания нажатым всю паузу до начала следующего поворота.
+2. По FEED.md установите планку и спуск. Выровняйте C и загрузите сверху.
+3. Запустите и нажмите центр. Для пропуска удерживайте 2 всю паузу.
 
 **DE**
 
 1. Lade deal.py herunter, unter Modelldateien am Ende dieser Seite. Öffne die Datei in Brick Studio mit Code öffnen.
-2. Öffne vor dem Einlegen FEED.md unter Modelldateien. Stelle die Rutsche gerade und lege zwei Karten ein. Starte das Programm und drücke die Mitteltaste.
-3. Zum Aussetzen halte den Berührungssensor über die Pause bis zum nächsten Schwenk gedrückt.
+2. Montiere Sperre und Rampe nach FEED.md. Stelle C gerade und lade von oben.
+3. Starte und drücke die Mitteltaste. Halte 2 zum Aussetzen über die Pause.
 
 ## Change the batteries · Bytt batterier · Замена батареек · Batterien wechseln
 

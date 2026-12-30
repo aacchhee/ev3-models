@@ -85,7 +85,7 @@ def credited_render(tasks, source):
             x = foot[2][0]
             sign = 1 if x < 0 else -1
             pins = [row for row in rows[:before] if row[0] == "2780"
-                    and abs(row[2][0] - (x + sign*105)) < 1
+                    and abs(row[2][0] - (x + sign*60)) < 1
                     and row[2][1] == -10 and row[2][2] in (-60, -100)]
             assert len(pins) == 2
             task[2:4] = [pins + [foot], 2]
@@ -101,7 +101,7 @@ def credited_render(tasks, source):
             assert len(supports) == 4
             task[2:4] = [supports + rows[before:], len(supports)]
             task[8] = None
-        elif file.endswith("-190-second.png"):
+        elif file.endswith("-192-second.png"):
             # Isolate the final one-hole press after lifting from below.
             pins = [row for row in rows[:before] if row[0] == "2780"
                     and abs(row[2][2] + 110) < 1 and abs(row[2][1] + 10) < 1]
@@ -109,7 +109,7 @@ def credited_render(tasks, source):
             task[2:4] = [pins + rows[before:], len(pins)]
             task[5] = task[5][:3]
             task[8] = None
-        elif file.endswith("-190.png"):
+        elif file.endswith("-192.png"):
             task[5] = task[5][3:]
     script = r"""
     process.env.EV3_CAD_SOURCE = process.argv[1]

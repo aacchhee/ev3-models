@@ -1441,18 +1441,22 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 **EN**
 
 1. Stand the long arm up at the outer edge of the frame, away from the motor.
+2. Lift the foot through the frame from below, then slide it onto the pins.
 
 **NB**
 
 1. Sett den lange armen opp langs ytterkanten av rammen, vekk fra motoren.
+2. Løft foten gjennom rammen nedenfra og skyv den inn på pinnene.
 
 **RU**
 
 1. Расположите длинное плечо вертикально у внешнего края рамы, дальше от мотора.
+2. Поднимите опору в раму снизу и надвиньте на штифты.
 
 **DE**
 
 1. Richte den langen Arm am äußeren Rahmenrand nach oben, vom Motor weg.
+2. Hebe den Fuß von unten durch den Rahmen und schiebe ihn auf die Stifte.
 
 ### 70 / 228
 
@@ -3033,18 +3037,22 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 **EN**
 
 1. Stand the long arm up at the outer edge of the frame, away from the motor.
+2. Lift the foot through the frame from below, then slide it onto the pins.
 
 **NB**
 
 1. Sett den lange armen opp langs ytterkanten av rammen, vekk fra motoren.
+2. Løft foten gjennom rammen nedenfra og skyv den inn på pinnene.
 
 **RU**
 
 1. Расположите длинное плечо вертикально у внешнего края рамы, дальше от мотора.
+2. Поднимите опору в раму снизу и надвиньте на штифты.
 
 **DE**
 
 1. Richte den langen Arm am äußeren Rahmenrand nach oben, vom Motor weg.
+2. Hebe den Fuß von unten durch den Rahmen und schiebe ihn auf die Stifte.
 
 ### 147 / 228
 
@@ -3936,6 +3944,46 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 
 **EN**
 
+1. Work separately. In the 15-hole beam push pins halfway into holes 2 and 4 from one end.
+
+**NB**
+
+1. Bygg for seg. Trykk pinnene halvveis inn i hull 2 og 4 fra én ende av bjelken med 15 hull.
+
+**RU**
+
+1. Соберите отдельно. Вставьте штифты наполовину в отверстия 2 и 4 от края балки с 15 отверстиями.
+
+**DE**
+
+1. Baue separat. Drücke die Stifte von einem Ende des 15-Loch-Balkens aus halb in Loch 2 und 4.
+
+### 191 / 228
+
+![191](guide/191.webp)
+
+**EN**
+
+1. On the same face use holes 2 and 4 from the other end. All four pins stick out equally.
+
+**NB**
+
+1. Bruk hull 2 og 4 fra motsatt ende på samme side. Alle fire pinnene stikker like langt ut.
+
+**RU**
+
+1. На той же стороне используйте отверстия 2 и 4 от другого конца. Все четыре штифта выступают поровну.
+
+**DE**
+
+1. Nimm auf derselben Seite Loch 2 und 4 vom anderen Ende. Alle vier Stifte stehen gleich weit vor.
+
+### 192 / 228
+
+![192](guide/192.webp)
+
+**EN**
+
 1. Tip the model to see the two open frames from below.
 2. Lift the beam into the frames from underneath.
 3. Slide it one hole onto the three pins, using holes 1, 8 and 15.
@@ -3957,46 +4005,6 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 1. Kippe das Modell so, dass du beide offenen Rahmen von unten siehst.
 2. Hebe den Träger von unten in die Rahmen.
 3. Schiebe den Träger mit den Löchern 1, 8 und 15 um eine Lochbreite auf die drei Stifte.
-
-### 191 / 228
-
-![191](guide/191.webp)
-
-**EN**
-
-1. Push both pins in halfway.
-
-**NB**
-
-1. Skyv begge stiftene halvveis inn.
-
-**RU**
-
-1. Вставьте оба штифта наполовину.
-
-**DE**
-
-1. Stecke beide Stifte halb ein.
-
-### 192 / 228
-
-![192](guide/192.webp)
-
-**EN**
-
-1. Push both pins in halfway.
-
-**NB**
-
-1. Skyv begge stiftene halvveis inn.
-
-**RU**
-
-1. Вставьте оба штифта наполовину.
-
-**DE**
-
-1. Stecke beide Stifte halb ein.
 
 ### 193 / 228
 
@@ -4574,21 +4582,25 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 
 1. 35 cm · Touch sensor → 4
 2. Tip the frame to reach the socket.
+3. Set it upright. Fit both gates as in FEED.md and try lesson.py in Projects.
 
 **NB**
 
 1. 35 cm · Trykksensor → 4
 2. Vipp rammen for å nå kontakten.
+3. Sett den opp igjen. Fest begge sperrene som i FEED.md og prøv lesson.py i Prosjekter.
 
 **RU**
 
 1. 35 см · Датчик касания → 4
 2. Наклоните раму, чтобы добраться до разъёма.
+3. Поставьте раму прямо. По FEED.md закрепите обе планки и попробуйте lesson.py из проектов.
 
 **DE**
 
 1. 35 cm · Berührungssensor → 4
 2. Kippe den Rahmen, damit du die Buchse erreichst.
+3. Stelle den Rahmen auf. Montiere beide Sperren nach FEED.md und teste lesson.py unter Projekte.
 
 ## Change the batteries · Bytt batterier · Замена батареек · Batterien wechseln
 
@@ -4598,23 +4610,27 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Press the catch. Unplug 4 at the EV3 only.
-2. Support the loose end beside the frame.
+1. Switch off. Empty both sides.
+2. Press the catch. Unplug 4 at the EV3 only.
+3. Support the loose end beside the frame.
 
 **NB**
 
-1. Trykk inn låsen. Koble fra 4 bare på EV3.
-2. Legg den løse enden ved siden av rammen.
+1. Slå av. Tøm begge sider.
+2. Trykk inn låsen. Koble fra 4 bare på EV3.
+3. Legg den løse enden ved siden av rammen.
 
 **RU**
 
-1. Прижмите защёлку. Отсоедините 4 только от EV3.
-2. Положите свободный конец рядом с рамой.
+1. Выключите EV3. Уберите карты с обеих сторон.
+2. Прижмите защёлку. Отсоедините 4 только от EV3.
+3. Положите свободный конец рядом с рамой.
 
 **DE**
 
-1. Drücke die Rastnase. Ziehe 4 nur am EV3 ab.
-2. Lege das lose Ende neben den Rahmen.
+1. Schalte aus. Leere beide Seiten.
+2. Drücke die Rastnase. Ziehe 4 nur am EV3 ab.
+3. Lege das lose Ende neben den Rahmen.
 
 ### 222 / 228
 

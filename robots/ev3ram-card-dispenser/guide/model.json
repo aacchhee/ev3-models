@@ -2188,10 +2188,10 @@
     },
     {
       "text": [
-        "Download deal.py from Model files at the bottom of this page. Open it in Brick Studio with Open code.\nBefore loading, open FEED.md in Model files. Centre the chute and load two cards. Start the program and press the centre button.\nTo skip, hold the touch sensor through the pause until the next turn starts.",
-        "Last ned deal.py fra Modellfiler nederst på denne siden. Åpne filen i Brick Studio med Åpne kode.\nÅpne FEED.md i Modellfiler før du legger i kort. Rett opp kortsjakten og legg i to kort. Start programmet og trykk på midtknappen.\nFor å stå over, hold trykksensoren inne gjennom pausen til neste dreining starter.",
-        "Скачайте deal.py: ссылка «Файлы модели» внизу этой страницы. Откройте файл в Brick Studio кнопкой «Открыть код».\nПеред загрузкой откройте FEED.md в разделе «Файлы модели». Выровняйте лоток и вложите две карты. Запустите программу и нажмите центральную кнопку.\nЧтобы пропустить ход, держите датчик касания нажатым всю паузу до начала следующего поворота.",
-        "Lade deal.py herunter, unter Modelldateien am Ende dieser Seite. Öffne die Datei in Brick Studio mit Code öffnen.\nÖffne vor dem Einlegen FEED.md unter Modelldateien. Stelle die Rutsche gerade und lege zwei Karten ein. Starte das Programm und drücke die Mitteltaste.\nZum Aussetzen halte den Berührungssensor über die Pause bis zum nächsten Schwenk gedrückt."
+        "Download deal.py from Model files at the bottom of this page. Open it in Brick Studio with Open code.\nUse FEED.md to fit the gate and ramp. Centre C and load from above.\nStart and press Centre. Hold 2 through the pause to skip.",
+        "Last ned deal.py fra Modellfiler nederst på denne siden. Åpne filen i Brick Studio med Åpne kode.\nFølg FEED.md for sperren og rampen. Rett opp C og legg i ovenfra.\nStart og trykk på midtknappen. Hold 2 gjennom pausen for å stå over.",
+        "Скачайте deal.py: ссылка «Файлы модели» внизу этой страницы. Откройте файл в Brick Studio кнопкой «Открыть код».\nПо FEED.md установите планку и спуск. Выровняйте C и загрузите сверху.\nЗапустите и нажмите центр. Для пропуска удерживайте 2 всю паузу.",
+        "Lade deal.py herunter, unter Modelldateien am Ende dieser Seite. Öffne die Datei in Brick Studio mit Code öffnen.\nMontiere Sperre und Rampe nach FEED.md. Stelle C gerade und lade von oben.\nStarte und drücke die Mitteltaste. Halte 2 zum Aussetzen über die Pause."
       ],
       "parts": ""
     },

@@ -483,6 +483,7 @@ ev3ram-card-dispenser:
     - ["Home Set 31313", "Hjemmesett 31313", "Домашний набор 31313", "Heimset 31313"]
   materials:
     - ["Smooth thin plastic folder, stiff card, removable tape and a ruler", "Glatt plastmappe, kartong, avtakbar teip og linjal", "Гладкая пластиковая папка, картон, съёмная лента и линейка", "Glatte Kunststoffmappe, fester Karton, ablösbares Klebeband und Lineal"]
+    - ["0.12 mm shim, calliper, straightedge and gram scale", "0,12 mm mellomlegg, skyvelære, rett kant og gramvekt", "Прокладка 0,12 мм, штангенциркуль, линейка и весы с делениями в граммах", "0,12 mm Lehre, Messschieber, Richtkante und Grammwaage"]
     - ["Two padded stops and a firm board for the landing area", "To polstrede stoppere og et fast brett der kortene lander", "Два мягких упора и жёсткая подставка для приёма карт", "Zwei gepolsterte Anschläge und eine feste Landeplatte"]
     - ["Two flat playing cards, 57 × 88 mm", "To flate spillkort på 57 × 88 mm", "Две ровные игральные карты 57 × 88 мм", "Zwei flache Spielkarten, 57 × 88 mm"]
   cables:
@@ -490,7 +491,7 @@ ev3ram-card-dispenser:
     - ["Keep earlier cables plugged in when a drawing leaves them out.", "La kablene være tilkoblet selv når tegningen ikke viser dem.", "Не отключайте кабели, даже если их нет на рисунке.", "Lass die Kabel eingesteckt, auch wenn die Zeichnung sie weglässt."]
   details:
     - ["Centre the chute before pressing the middle button. Keep turns within 8° on each side.", "Rett opp kortsjakten før du trykker på midtknappen. Drei høyst 8° til hver side.", "Выровняйте лоток перед нажатием центральной кнопки. Поворачивайте его не более чем на 8° в каждую сторону.", "Stelle die Rutsche vor dem Drücken der Mitteltaste gerade. Schwenke sie höchstens 8° zu jeder Seite."]
-    - ["Try two 57 × 88 mm cards. Slide them in lengthways from the roller end, over both tyres. This size comes from the model.", "Prøv to kort på 57 × 88 mm. Skyv dem inn på langs fra siden med rullene, over begge dekkene. Størrelsen er beregnet fra modellen.", "Попробуйте две карты 57 × 88 мм. Вставьте их вдоль со стороны роликов поверх обеих шин. Размер рассчитан по модели.", "Probiere zwei Karten mit 57 × 88 mm. Schiebe sie von der Rollenseite längs über beide Reifen. Die Größe ist am Modell berechnet."]
+    - ["Load two marked cards from above as in FEED.md. Start the lower one 1 mm through the gate.", "Legg i to merkede kort ovenfra som i FEED.md. Skyv det nederste 1 mm forbi sperren.", "Положите две меченые карты сверху по FEED.md. Заведите нижнюю на 1 мм за планку.", "Lege wie in FEED.md zwei markierte Karten von oben ein. Schiebe die unterste 1 mm durch die Sperre."]
     - ["We left the centre hole open for the long axle.", "Vi lot midthullet stå åpent for den lange akslingen.", "Мы оставили центральное отверстие свободным для длинной оси.", "Wir ließen das mittlere Loch für die lange Achse frei."]
     - ["We raised the colour sensor by one hole and moved the 7-hole beam back one hole to clear the plug.", "Vi hevet fargesensoren ett hull og flyttet bjelken med 7 hull ett hull bakover for å gi plass til pluggen.", "Чтобы освободить место для штекера, мы подняли датчик цвета на одно отверстие и сдвинули балку с 7 отверстиями на одно отверстие назад.", "Für den Stecker haben wir den Farbsensor ein Loch höher gesetzt und den Balken mit 7 Löchern ein Loch nach hinten versetzt."]
     - ["We routed the leads using C and D from the digital model and 1 and 2 from the printed guide.", "Vi la kablene til C og D som i den digitale modellen og til 1 og 2 som i den trykte veiledningen.", "Мы подключили кабели к C и D по цифровой модели, а к 1 и 2 по печатной инструкции.", "Wir verlegten die Kabel zu C und D wie im digitalen Modell und zu 1 und 2 wie in der gedruckten Anleitung."]
@@ -499,7 +500,8 @@ ev3ram-card-shuffler:
     - ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
   materials:
     - ["Smooth thin plastic folder, stiff card, removable tape and a ruler", "Glatt plastmappe, kartong, avtakbar teip og linjal", "Гладкая пластиковая папка, картон, съёмная лента и линейка", "Glatte Kunststoffmappe, fester Karton, ablösbares Klebeband und Lineal"]
-    - ["Playing cards, 63 × 88 mm", "Spillekort, 63 × 88 mm", "Игральные карты 63 × 88 мм", "Spielkarten, 63 × 88 mm"]
+    - ["0.12 mm shim, calliper, straightedge and gram scale", "0,12 mm mellomlegg, skyvelære, rett kant og gramvekt", "Прокладка 0,12 мм, штангенциркуль, линейка и весы с делениями в граммах", "0,12 mm Lehre, Messschieber, Richtkante und Grammwaage"]
+    - ["Four marked cards, 63 × 88 mm", "Fire merkede kort, 63 × 88 mm", "Четыре меченые карты 63 × 88 мм", "Vier markierte Karten, 63 × 88 mm"]
   cables:
     - ["A · 25 cm, D · 50 cm, 4 · 35 cm", "A · 25 cm, D · 50 cm, 4 · 35 cm", "A · 25 см, D · 50 см, 4 · 35 см", "A · 25 cm, D · 50 cm, 4 · 35 cm"]
     - ["The coloured lines show black cables. Press each plug in until it clicks.", "De fargede linjene viser svarte kabler. Trykk inn hver plugg til den klikker.", "Цветные линии обозначают чёрные кабели. Вставляйте штекеры до щелчка.", "Die farbigen Linien zeigen schwarze Kabel. Drücke jeden Stecker ein, bis er einrastet."]

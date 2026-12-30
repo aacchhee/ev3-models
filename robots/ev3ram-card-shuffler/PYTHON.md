@@ -6,7 +6,7 @@ Face the touch sensor. A drives the left rollers and D drives the right ones.
 
 The rails are 64.8 mm apart. A 63 × 88 mm card fits by calculation. Try one on each side first.
 
-Rest a short edge on each roller pair. Press the centre button. The motors take turns twice each.
+Fit the gates as in FEED.md. Load two marked cards per side from above. Press the centre button. The motors take turns twice each.
 
 To skip one turn, hold the touch sensor on 4 until the next motor starts. Let one turn start with the sensor released before trying again. Card friction affects the feed.
 

@@ -683,10 +683,10 @@
     },
     {
       "text": [
-        "Stand the long arm up at the outer edge of the frame, away from the motor.",
-        "Sett den lange armen opp langs ytterkanten av rammen, vekk fra motoren.",
-        "Расположите длинное плечо вертикально у внешнего края рамы, дальше от мотора.",
-        "Richte den langen Arm am äußeren Rahmenrand nach oben, vom Motor weg."
+        "Stand the long arm up at the outer edge of the frame, away from the motor.\nLift the foot through the frame from below, then slide it onto the pins.",
+        "Sett den lange armen opp langs ytterkanten av rammen, vekk fra motoren.\nLøft foten gjennom rammen nedenfra og skyv den inn på pinnene.",
+        "Расположите длинное плечо вертикально у внешнего края рамы, дальше от мотора.\nПоднимите опору в раму снизу и надвиньте на штифты.",
+        "Richte den langen Arm am äußeren Rahmenrand nach oben, vom Motor weg.\nHebe den Fuß von unten durch den Rahmen und schiebe ihn auf die Stifte."
       ],
       "parts": "32526-0:1",
       "detail": 2
@@ -1393,10 +1393,10 @@
     },
     {
       "text": [
-        "Stand the long arm up at the outer edge of the frame, away from the motor.",
-        "Sett den lange armen opp langs ytterkanten av rammen, vekk fra motoren.",
-        "Расположите длинное плечо вертикально у внешнего края рамы, дальше от мотора.",
-        "Richte den langen Arm am äußeren Rahmenrand nach oben, vom Motor weg."
+        "Stand the long arm up at the outer edge of the frame, away from the motor.\nLift the foot through the frame from below, then slide it onto the pins.",
+        "Sett den lange armen opp langs ytterkanten av rammen, vekk fra motoren.\nLøft foten gjennom rammen nedenfra og skyv den inn på pinnene.",
+        "Расположите длинное плечо вертикально у внешнего края рамы, дальше от мотора.\nПоднимите опору в раму снизу и надвиньте на штифты.",
+        "Richte den langen Arm am äußeren Rahmenrand nach oben, vom Motor weg.\nHebe den Fuß von unten durch den Rahmen und schiebe ihn auf die Stifte."
       ],
       "parts": "32526-0:1",
       "detail": 2
@@ -1800,31 +1800,31 @@
     },
     {
       "text": [
+        "Work separately. In the 15-hole beam push pins halfway into holes 2 and 4 from one end.",
+        "Bygg for seg. Trykk pinnene halvveis inn i hull 2 og 4 fra én ende av bjelken med 15 hull.",
+        "Соберите отдельно. Вставьте штифты наполовину в отверстия 2 и 4 от края балки с 15 отверстиями.",
+        "Baue separat. Drücke die Stifte von einem Ende des 15-Loch-Balkens aus halb in Loch 2 und 4."
+      ],
+      "parts": "32278-0:1 2780-0:2"
+    },
+    {
+      "text": [
+        "On the same face use holes 2 and 4 from the other end. All four pins stick out equally.",
+        "Bruk hull 2 og 4 fra motsatt ende på samme side. Alle fire pinnene stikker like langt ut.",
+        "На той же стороне используйте отверстия 2 и 4 от другого конца. Все четыре штифта выступают поровну.",
+        "Nimm auf derselben Seite Loch 2 und 4 vom anderen Ende. Alle vier Stifte stehen gleich weit vor."
+      ],
+      "parts": "2780-0:2"
+    },
+    {
+      "text": [
         "Tip the model to see the two open frames from below.\nLift the beam into the frames from underneath.\nSlide it one hole onto the three pins, using holes 1, 8 and 15.",
         "Vipp modellen så du ser de to åpne rammene nedenfra.\nLøft bjelken inn i rammene nedenfra.\nSkyv den ett hull inn på de tre stiftene gjennom hull 1, 8 og 15.",
         "Наклоните модель, чтобы увидеть обе открытые рамы снизу.\nПодведите балку снизу и поднимите её внутрь рам.\nСдвиньте её на одно отверстие, надев на три штифта отверстиями 1, 8 и 15.",
         "Kippe das Modell so, dass du beide offenen Rahmen von unten siehst.\nHebe den Träger von unten in die Rahmen.\nSchiebe den Träger mit den Löchern 1, 8 und 15 um eine Lochbreite auf die drei Stifte."
       ],
-      "parts": "32278-0:1",
+      "parts": "",
       "detail": 1
-    },
-    {
-      "text": [
-        "Push both pins in halfway.",
-        "Skyv begge stiftene halvveis inn.",
-        "Вставьте оба штифта наполовину.",
-        "Stecke beide Stifte halb ein."
-      ],
-      "parts": "2780-0:2"
-    },
-    {
-      "text": [
-        "Push both pins in halfway.",
-        "Skyv begge stiftene halvveis inn.",
-        "Вставьте оба штифта наполовину.",
-        "Stecke beide Stifte halb ein."
-      ],
-      "parts": "2780-0:2"
     },
     {
       "text": [
@@ -2082,20 +2082,20 @@
     },
     {
       "text": [
-        "35 cm · Touch sensor → 4\nTip the frame to reach the socket.",
-        "35 cm · Trykksensor → 4\nVipp rammen for å nå kontakten.",
-        "35 см · Датчик касания → 4\nНаклоните раму, чтобы добраться до разъёма.",
-        "35 cm · Berührungssensor → 4\nKippe den Rahmen, damit du die Buchse erreichst."
+        "35 cm · Touch sensor → 4\nTip the frame to reach the socket.\nSet it upright. Fit both gates as in FEED.md and try lesson.py in Projects.",
+        "35 cm · Trykksensor → 4\nVipp rammen for å nå kontakten.\nSett den opp igjen. Fest begge sperrene som i FEED.md og prøv lesson.py i Prosjekter.",
+        "35 см · Датчик касания → 4\nНаклоните раму, чтобы добраться до разъёма.\nПоставьте раму прямо. По FEED.md закрепите обе планки и попробуйте lesson.py из проектов.",
+        "35 cm · Berührungssensor → 4\nKippe den Rahmen, damit du die Buchse erreichst.\nStelle den Rahmen auf. Montiere beide Sperren nach FEED.md und teste lesson.py unter Projekte."
       ],
       "parts": "11146-0:1",
       "detail": 1
     },
     {
       "text": [
-        "Press the catch. Unplug 4 at the EV3 only.\nSupport the loose end beside the frame.",
-        "Trykk inn låsen. Koble fra 4 bare på EV3.\nLegg den løse enden ved siden av rammen.",
-        "Прижмите защёлку. Отсоедините 4 только от EV3.\nПоложите свободный конец рядом с рамой.",
-        "Drücke die Rastnase. Ziehe 4 nur am EV3 ab.\nLege das lose Ende neben den Rahmen."
+        "Switch off. Empty both sides.\nPress the catch. Unplug 4 at the EV3 only.\nSupport the loose end beside the frame.",
+        "Slå av. Tøm begge sider.\nTrykk inn låsen. Koble fra 4 bare på EV3.\nLegg den løse enden ved siden av rammen.",
+        "Выключите EV3. Уберите карты с обеих сторон.\nПрижмите защёлку. Отсоедините 4 только от EV3.\nПоложите свободный конец рядом с рамой.",
+        "Schalte aus. Leere beide Seiten.\nDrücke die Rastnase. Ziehe 4 nur am EV3 ab.\nLege das lose Ende neben den Rahmen."
       ],
       "parts": "",
       "detail": 1,
