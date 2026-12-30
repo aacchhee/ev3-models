@@ -43,12 +43,12 @@ class Lane(Simulator):
             return super().read(kind, port)
         if self.name != SAM:
             return round(self.distance)
-        # Eye centres 96 mm apart, 90 mm forward of axle. Target face 120 mm wide.
+        # Ultrasonic mouths 128 mm apart, 90 mm ahead of axle. Target width 136 mm.
         yaw = radians(self.bearing - self.yaw)
         centre = (self.distance + 90) * sin(yaw)
-        lateral = abs(centre - (48 if port == 2 else -48))
+        lateral = abs(centre - (64 if port == 2 else -64))
         echo = (self.distance + 90) * cos(yaw) - 90
-        return round(echo) if lateral <= 60 + echo * tan(radians(10)) else 800
+        return round(echo) if lateral <= 68 + echo * tan(radians(10)) else 800
 
     def motor(self, ports, speeds, duration, power=False):
         super().motor(ports, speeds, duration, power)
