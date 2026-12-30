@@ -12,6 +12,8 @@ Illustrated
 
 [Parts and cables](PARTS.md)
 
+[Python example, simulation and changing ports](PYTHON.md)
+
 Source · Brick Studio · [Fllcasts](https://www.fllcasts.com/materials/404-small-boomer-lego-mindstorms-car-with-two-wheel-drive-with-one-large-motor)
 
 [Python profiles](profile.json) · `through-shaft`
