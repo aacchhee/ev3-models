@@ -3,5 +3,6 @@
   "api": [
     "dinor3x"
   ],
-  "guide": "incomplete"
+  "guide": "illustrated",
+  "model": "cad/bonus/geometry/models/dinor3x/model.ldr"
 }
