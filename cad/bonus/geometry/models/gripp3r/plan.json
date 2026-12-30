@@ -1195,33 +1195,29 @@
       }
     },
     {
-      "id": "stack-1",
+      "id": "first-gear",
       "page": 7,
       "refs": [
         18
       ],
       "text": [
         [
-          "Push each piece against the centre piece."
+          "Hold the gear in the frame, beside the yellow half bush."
         ],
         [
-          "Skyv hver del mot delen i midten."
+          "Hold tannhjulet inne i rammen, ved siden av den gule halvbøssingen."
         ],
         [
-          "Придвиньте детали вплотную к средней."
+          "Держите шестерню внутри рамы рядом с жёлтой полувтулкой."
         ],
         [
-          "Schiebe jedes Teil bis zum Mittelstück."
+          "Halte das Zahnrad in den Rahmen, neben die gelbe Halbbuchse."
         ]
       ],
       "eye": [
-        -1,
-        -0.6,
-        0.4
-      ],
-      "only": [
-        16,
-        17
+        -0.671,
+        -0.574,
+        0.47
       ],
       "pull": [
         [
@@ -1229,9 +1225,23 @@
             18
           ],
           [
-            110,
             0,
+            -95,
             0
+          ]
+        ]
+      ],
+      "arrows": [
+        [
+          [
+            20,
+            -76,
+            50
+          ],
+          [
+            20,
+            -8,
+            50
           ]
         ]
       ]
@@ -1242,20 +1252,20 @@
       "refs": [],
       "text": [
         [
-          "Seat the axle in the frame.",
-          "Keep the gears together."
+          "Push the axle through the gear into the frame.",
+          "The axle is loose until step 22."
         ],
         [
-          "Sett akslingen i rammen.",
-          "Hold tannhjulene sammen."
+          "Skyv akslingen gjennom tannhjulet og inn i rammen.",
+          "Akslingen er løs til trinn 22."
         ],
         [
-          "Вставьте ось в раму.",
-          "Придерживайте шестерни."
+          "Вставьте ось через шестерню в раму.",
+          "До шага 22 ось не закреплена."
         ],
         [
-          "Stecke die Achse in den Rahmen.",
-          "Halte die Zahnräder zusammen."
+          "Schiebe die Achse durch das Zahnrad in den Rahmen.",
+          "Die Achse ist bis Schritt 22 lose."
         ]
       ],
       "eye": [
@@ -1265,15 +1275,13 @@
       ],
       "join": [
         16,
-        17,
-        18
+        17
       ],
       "pull": [
         [
           [
             16,
-            17,
-            18
+            17
           ],
           [
             -150,
@@ -1394,20 +1402,20 @@
       "refs": [],
       "text": [
         [
-          "Seat the axle in the frame.",
-          "Keep the gears together."
+          "Seat the axle in the frame. Keep the gears together.",
+          "The axle is loose until step 22."
         ],
         [
-          "Sett akslingen i rammen.",
-          "Hold tannhjulene sammen."
+          "Sett akslingen i rammen. Hold tannhjulene sammen.",
+          "Akslingen er løs til trinn 22."
         ],
         [
-          "Вставьте ось в раму.",
-          "Придерживайте шестерни."
+          "Вставьте ось в раму. Держите шестерни вместе.",
+          "До шага 22 ось не закреплена."
         ],
         [
-          "Stecke die Achse in den Rahmen.",
-          "Halte die Zahnräder zusammen."
+          "Stecke die Achse in den Rahmen. Halte die Zahnräder zusammen.",
+          "Die Achse ist bis Schritt 22 lose."
         ]
       ],
       "eye": [
@@ -1586,20 +1594,20 @@
       "refs": [],
       "text": [
         [
-          "Seat the axle in the frame.",
-          "Keep the gears together."
+          "Seat the axle in the frame. Keep the gears together.",
+          "The axle is loose until step 22."
         ],
         [
-          "Sett akslingen i rammen.",
-          "Hold tannhjulene sammen."
+          "Sett akslingen i rammen. Hold tannhjulene sammen.",
+          "Akslingen er løs til trinn 22."
         ],
         [
-          "Вставьте ось в раму.",
-          "Придерживайте шестерни."
+          "Вставьте ось в раму. Держите шестерни вместе.",
+          "До шага 22 ось не закреплена."
         ],
         [
-          "Stecke die Achse in den Rahmen.",
-          "Halte die Zahnräder zusammen."
+          "Stecke die Achse in den Rahmen. Halte die Zahnräder zusammen.",
+          "Die Achse ist bis Schritt 22 lose."
         ]
       ],
       "eye": [
@@ -2017,16 +2025,20 @@
       ],
       "text": [
         [
-          "Slide the frame in along the axle."
+          "Slide the frame in along the axle.",
+          "The frame can still turn until step 47."
         ],
         [
-          "Skyv rammen inn langs akslingen."
+          "Skyv rammen inn langs akslingen.",
+          "Rammen kan fortsatt dreie til trinn 47."
         ],
         [
-          "Продвиньте раму по оси."
+          "Продвиньте раму по оси.",
+          "До шага 47 рама ещё поворачивается."
         ],
         [
-          "Schiebe den Rahmen auf die Achse."
+          "Schiebe den Rahmen auf die Achse.",
+          "Der Rahmen lässt sich bis Schritt 47 noch drehen."
         ]
       ],
       "eye": [
@@ -2130,16 +2142,20 @@
       ],
       "text": [
         [
-          "Slide the frame in along the axle."
+          "Slide the frame in along the axle.",
+          "The frame can still turn until step 47."
         ],
         [
-          "Skyv rammen inn langs akslingen."
+          "Skyv rammen inn langs akslingen.",
+          "Rammen kan fortsatt dreie til trinn 47."
         ],
         [
-          "Продвиньте раму по оси."
+          "Продвиньте раму по оси.",
+          "До шага 47 рама ещё поворачивается."
         ],
         [
-          "Schiebe den Rahmen auf die Achse."
+          "Schiebe den Rahmen auf die Achse.",
+          "Der Rahmen lässt sich bis Schritt 47 noch drehen."
         ]
       ],
       "eye": [
@@ -3509,19 +3525,19 @@
       ],
       "text": [
         [
-          "Push the axle in from below.",
+          "Push the axle in from below until it is flush.",
           "Hold the jaw until the top axle is in."
         ],
         [
-          "Skyv akslingen inn nedenfra.",
+          "Skyv akslingen inn nedenfra til enden flukter.",
           "Hold kloa til øvre aksling er på plass."
         ],
         [
-          "Вставьте ось снизу.",
+          "Вставьте ось снизу заподлицо.",
           "Держите захват до установки верхней оси."
         ],
         [
-          "Schiebe die Achse von unten hinein.",
+          "Schiebe die Achse von unten bündig hinein.",
           "Halte die Greifbacke, bis die obere Achse sitzt."
         ]
       ],
@@ -4040,19 +4056,19 @@
       ],
       "text": [
         [
-          "Push the axle in from below.",
+          "Push the axle in from below until it is flush.",
           "Hold the jaw until the top axle is in."
         ],
         [
-          "Skyv akslingen inn nedenfra.",
+          "Skyv akslingen inn nedenfra til enden flukter.",
           "Hold kloa til øvre aksling er på plass."
         ],
         [
-          "Вставьте ось снизу.",
+          "Вставьте ось снизу заподлицо.",
           "Держите захват до установки верхней оси."
         ],
         [
-          "Schiebe die Achse von unten hinein.",
+          "Schiebe die Achse von unten bündig hinein.",
           "Halte die Greifbacke, bis die obere Achse sitzt."
         ]
       ],
@@ -9086,19 +9102,19 @@
       "text": [
         [
           "Press the second cam onto both axles.",
-          "Add the decorations if you like."
+          "Add the stickers if you like."
         ],
         [
           "Trykk den andre kammen på begge akslingene.",
-          "Pynt om du vil."
+          "Lim på klistremerkene om du vil."
         ],
         [
           "Наденьте второй кулачок на обе оси.",
-          "Можете приклеить наклейку."
+          "При желании приклейте наклейки."
         ],
         [
           "Setze die zweite Nocke auf beide Achsen.",
-          "Verziere die Teile, wenn du magst."
+          "Klebe die Aufkleber auf, wenn du magst."
         ]
       ],
       "eye": [
@@ -9291,6 +9307,32 @@
         406,
         407,
         408
+      ],
+      "arrows": [
+        [
+          [
+            100.0,
+            -323.0,
+            -234.0
+          ],
+          [
+            100.0,
+            -106.0,
+            -234.0
+          ]
+        ],
+        [
+          [
+            -100.0,
+            -323.0,
+            -234.0
+          ],
+          [
+            -100.0,
+            -106.0,
+            -234.0
+          ]
+        ]
       ]
     },
     {
@@ -10537,7 +10579,7 @@
           "Push the thin beam onto both axle ends."
         ],
         [
-          "Trykk den tynne bjelken på begge akselendene."
+          "Trykk den tynne bjelken på begge akslingendene."
         ],
         [
           "Наденьте тонкую балку на концы обеих осей."
@@ -14787,7 +14829,7 @@
         ],
         [
           "Ta en ny rød kloss.",
-          "Sett den blå akselenden i krysshullet."
+          "Sett den blå akslingenden i krysshullet."
         ],
         [
           "Возьмите второй красный блок.",
@@ -14970,7 +15012,7 @@
           "Insert the axle ends into both sockets of the red angle connector."
         ],
         [
-          "Sett akselendene inn i begge åpningene i den røde vinkelkoblingen."
+          "Sett akslingendene inn i begge åpningene i den røde vinkelkoblingen."
         ],
         [
           "Вставьте полуоси в оба гнезда красного уголка."
@@ -15600,9 +15642,9 @@
         ]
       ],
       "eye": [
-        -0.951,
-        -0.174,
-        0.255
+        0.8,
+        -0.5,
+        0.4
       ],
       "only": [
         411,
@@ -15644,9 +15686,9 @@
             443
           ],
           [
-            -64.01080278611828,
-            55.925102831167614,
-            0.0
+            96.01620417917741,
+            -83.88765424675142,
+            -0.0
           ]
         ]
       ]
@@ -16336,7 +16378,7 @@
         ],
         [
           "Ta en ny rød kloss.",
-          "Sett den blå akselenden i krysshullet."
+          "Sett den blå akslingenden i krysshullet."
         ],
         [
           "Возьмите второй красный блок.",
@@ -16519,7 +16561,7 @@
           "Insert the axle ends into both sockets of the red angle connector."
         ],
         [
-          "Sett akselendene inn i begge åpningene i den røde vinkelkoblingen."
+          "Sett akslingendene inn i begge åpningene i den røde vinkelkoblingen."
         ],
         [
           "Вставьте полуоси в оба гнезда красного уголка."
@@ -17142,16 +17184,16 @@
           "Skyv akslingen gjennom begge bjelkene til enden flukter."
         ],
         [
-          "Вставьте ось до конца через обе балки."
+          "Вставьте ось через обе балки вровень с краем."
         ],
         [
           "Drücke die Achse bündig durch beide Balken."
         ]
       ],
       "eye": [
-        0.951,
-        -0.174,
-        0.255
+        -0.8,
+        -0.5,
+        0.4
       ],
       "only": [
         445,
@@ -17193,9 +17235,9 @@
             477
           ],
           [
-            64.01080278611828,
-            55.925102831167614,
-            0.0
+            -96.01620417917741,
+            -83.88765424675142,
+            -0.0
           ]
         ]
       ]
@@ -17427,7 +17469,7 @@
           "Point the open socket away from the panel."
         ],
         [
-          "Trykk den røde koblingen på akselenden.",
+          "Trykk den røde koblingen på akslingenden.",
           "La den åpne enden peke bort fra panelet."
         ],
         [
@@ -17477,7 +17519,7 @@
           "Press the cross end of the blue pin into the free socket."
         ],
         [
-          "Trykk den blå akselenden i den ledige åpningen."
+          "Trykk den blå akslingenden i den ledige åpningen."
         ],
         [
           "Вставьте синюю полуось в свободное гнездо."
@@ -17708,7 +17750,7 @@
           "Point the open socket away from the panel."
         ],
         [
-          "Trykk den røde koblingen på akselenden.",
+          "Trykk den røde koblingen på akslingenden.",
           "La den åpne enden peke bort fra panelet."
         ],
         [
@@ -17758,7 +17800,7 @@
           "Press the cross end of the blue pin into the free socket."
         ],
         [
-          "Trykk den blå akselenden i den ledige åpningen."
+          "Trykk den blå akslingenden i den ledige åpningen."
         ],
         [
           "Вставьте синюю полуось в свободное гнездо."
@@ -19828,7 +19870,7 @@
           "Centre a grey 3L axle in the cross hole under the touch sensor."
         ],
         [
-          "Sett en grå 3L-aksel midt i krysshullet under trykksensoren."
+          "Sett en grå 3L-aksling midt i krysshullet under trykksensoren."
         ],
         [
           "Вставьте серую ось 3L по центру в крестовое отверстие снизу датчика касания."
@@ -19879,7 +19921,7 @@
           "Hold it through the next step."
         ],
         [
-          "Sett en grå 5L-aksel midt i det runde hullet nærmest kabelkontakten.",
+          "Sett en grå 5L-aksling midt i det runde hullet nærmest kabelkontakten.",
           "Hold den fast gjennom neste trinn."
         ],
         [
@@ -19923,7 +19965,7 @@
       ],
       "text": [
         [
-          "Slide both black links up to the sensor. The cross holes go on the long axle.",
+          "Slide both black connectors up to the sensor. The cross holes go on the long axle.",
           "The short axle ends sit flush."
         ],
         [
@@ -20000,7 +20042,7 @@
         ],
         [
           "Schiebe die roten Verbinder bündig auf die Enden der langen Achse.",
-          "Die freien Enden zeigen parallel zur Kabelbuchse."
+          "Beide freien Enden zeigen zur Kabelbuchse und stehen parallel zueinander."
         ]
       ],
       "eye": [
@@ -20234,7 +20276,7 @@
       "text": [
         [
           "Plug a 35 cm cable into the touch sensor.",
-          "From behind, run it outside the left arm and above the track."
+          "Seen from behind, run it outside the left arm and above the track."
         ],
         [
           "Sett en 35 cm kabel i trykksensoren.",
@@ -20955,36 +20997,32 @@
       "refs": [],
       "text": [
         [
-          "The head, arms and trim are hidden here. Leave them on.",
-          "Release A, B and C at the EV3.",
-          "Leave the other ends in the motors and lay the cables behind the tracks."
+          "Press the latches and unplug A, B and C at the motors.",
+          "Leave them plugged into the EV3. They come off with the upper body."
         ],
         [
-          "Hodet, armene og pynten er skjult her. La dem sitte på.",
-          "Løsne A, B og C på EV3.",
-          "La den andre enden stå i hver motor og legg kablene bak beltene."
+          "Trykk på låsene og trekk ut A, B og C fra motorene.",
+          "La dem sitte i EV3. De løftes av sammen med overkroppen."
         ],
         [
-          "Голова, руки и накладки скрыты на рисунке. Оставьте их на месте.",
-          "Выньте штекеры A, B и C из блока EV3.",
-          "Оставьте другие концы в моторах и уложите кабели за гусеницами."
+          "Нажмите на защёлки и выньте кабели A, B и C из моторов.",
+          "В блоке EV3 их не трогайте. Они снимаются вместе с верхней частью."
         ],
         [
-          "Kopf, Arme und Verkleidung sind hier ausgeblendet. Lass sie am Modell.",
-          "Ziehe A, B und C am EV3 ab.",
-          "Lass die anderen Enden in den Motoren und lege die Kabel hinter die Ketten."
+          "Drücke die Laschen und ziehe A, B und C an den Motoren ab.",
+          "Am EV3 bleiben sie stecken. Sie gehen mit dem Oberkörper ab."
         ]
       ],
       "eye": [
-        -0.23,
-        -1,
-        -0.17
+        0.5,
+        0.6,
+        -1
       ],
       "optional": 1,
       "routes": [
-        "A-free",
-        "B-free",
-        "C-free"
+        "A-loose",
+        "B-loose",
+        "C-loose"
       ],
       "away": [
         290,
@@ -21011,225 +21049,7 @@
         311,
         312,
         313,
-        544,
-        314,
-        315,
-        316,
-        317,
-        318,
-        319,
-        320,
-        321,
-        322,
-        323,
-        324,
-        325,
-        326,
-        327,
-        328,
-        329,
-        330,
-        331,
-        332,
-        333,
-        334,
-        335,
-        336,
-        337,
-        338,
-        339,
-        340,
-        341,
-        342,
-        343,
-        344,
-        345,
-        346,
-        347,
-        348,
-        349,
-        350,
-        351,
-        352,
-        353,
-        354,
-        355,
-        356,
-        357,
-        358,
-        359,
-        360,
-        361,
-        362,
-        363,
-        364,
-        365,
-        366,
-        367,
-        368,
-        369,
-        370,
-        371,
-        372,
-        373,
-        374,
-        375,
-        376,
-        377,
-        378,
-        379,
-        380,
-        381,
-        382,
-        383,
-        384,
-        385,
-        386,
-        387,
-        388,
-        389,
-        390,
-        391,
-        392,
-        393,
-        394,
-        395,
-        396,
-        397,
-        398,
-        399,
-        400,
-        401,
-        402,
-        403,
-        404,
-        405,
-        406,
-        407,
-        408,
-        409,
-        410,
-        411,
-        412,
-        413,
-        414,
-        415,
-        416,
-        417,
-        418,
-        419,
-        420,
-        421,
-        422,
-        423,
-        424,
-        425,
-        426,
-        427,
-        428,
-        429,
-        430,
-        431,
-        432,
-        433,
-        434,
-        435,
-        436,
-        437,
-        438,
-        439,
-        440,
-        441,
-        442,
-        443,
-        444,
-        445,
-        446,
-        447,
-        448,
-        449,
-        450,
-        451,
-        452,
-        453,
-        454,
-        455,
-        456,
-        457,
-        458,
-        459,
-        460,
-        461,
-        462,
-        463,
-        464,
-        465,
-        466,
-        467,
-        468,
-        469,
-        470,
-        471,
-        472,
-        473,
-        474,
-        475,
-        476,
-        477,
-        478,
-        479,
-        480,
-        481,
-        482,
-        483,
-        484,
-        485,
-        486,
-        487,
-        488,
-        489,
-        490,
-        491,
-        492,
-        493,
-        494,
-        495,
-        496,
-        497,
-        498,
-        499,
-        500,
-        501,
-        502,
-        503,
-        504,
-        505,
-        506,
-        507,
-        508,
-        509,
-        510,
-        511,
-        512,
-        513,
-        514,
-        515,
-        516,
-        517,
-        518,
-        519,
-        520,
-        521,
-        522,
-        523,
-        524,
-        525,
-        526,
-        527,
-        528,
-        529,
-        530,
-        531
+        544
       ]
     },
     {
@@ -22425,138 +22245,183 @@
         -1
       ]
     },
-    "A-free": {
-      "ends": "device",
+    "A-loose": {
+      "ends": "brick",
+      "level": [
+        0,
+        0,
+        -1
+      ],
       "points": [
         [
-          0.0,
-          2.0,
-          -186.0
+          -80,
+          -85,
+          -435
         ],
         [
-          0.0,
-          2.0,
-          -196.0
-        ],
-        [
-          0,
-          2,
-          -216
-        ],
-        [
-          0,
-          24,
-          -272
-        ],
-        [
-          30,
-          52,
-          -330
-        ],
-        [
-          120,
-          73,
+          -83,
+          -91,
           -423
         ],
         [
-          212,
-          85,
-          -513
+          -110,
+          -125,
+          -340
         ],
         [
-          232,
-          85,
-          -535
+          -135,
+          -148,
+          -235
+        ],
+        [
+          -142.273,
+          -151.99,
+          -159.013
+        ],
+        [
+          -138.814,
+          -222.297,
+          -96.539
+        ],
+        [
+          -111.493,
+          -265.015,
+          -60.066
+        ],
+        [
+          -68.259,
+          -277.217,
+          -66.241
+        ],
+        [
+          -57.0,
+          -265.044,
+          -83.999
+        ],
+        [
+          -57.0,
+          -260.157,
+          -89.01
         ]
       ]
     },
-    "B-free": {
-      "ends": "device",
+    "B-loose": {
+      "ends": "brick",
+      "level": [
+        0,
+        0,
+        -1
+      ],
       "points": [
         [
-          -100.0,
-          21.0,
-          -154.0
+          -190,
+          -85,
+          -400
         ],
         [
-          -100.0,
-          21.0,
-          -164.0
+          -189,
+          -91,
+          -388
         ],
         [
-          -106,
-          30,
-          -190
+          -187,
+          -128,
+          -300
         ],
         [
-          -144,
-          34,
-          -255
+          -182,
+          -155,
+          -200
         ],
         [
-          -274,
-          56,
-          -329
+          -165.892,
+          -161.248,
+          -113.223
         ],
         [
-          -445,
-          76,
-          -356
+          -116.92,
+          -227.976,
+          -60.383
         ],
         [
-          -530,
-          88,
-          -380
+          -80.702,
+          -263.173,
+          -47.1
         ],
         [
-          -550,
-          88,
-          -383
+          -40.527,
+          -277.115,
+          -63.318
+        ],
+        [
+          -29.0,
+          -265.044,
+          -83.999
+        ],
+        [
+          -29.0,
+          -260.157,
+          -89.01
         ]
       ]
     },
-    "C-free": {
-      "ends": "device",
+    "C-loose": {
+      "ends": "brick",
+      "level": [
+        0,
+        0,
+        -1
+      ],
       "points": [
         [
-          100.0,
-          21.0,
-          -154.0
+          258,
+          -85,
+          -352
         ],
         [
-          100.0,
-          21.0,
-          -164.0
+          254,
+          -90,
+          -341
         ],
         [
-          106,
-          30,
-          -190
-        ],
-        [
-          144,
-          34,
+          238,
+          -118,
           -255
         ],
         [
-          274,
-          56,
-          -329
+          205,
+          -152,
+          -170
         ],
         [
-          445,
-          76,
-          -356
+          142.942,
+          -182.413,
+          -114.463
         ],
         [
-          530,
-          88,
-          -380
+          94.231,
+          -227.292,
+          -61.453
         ],
         [
-          550,
-          88,
-          -383
+          38.842,
+          -248.839,
+          -40.222
+        ],
+        [
+          6.255,
+          -272.335,
+          -61.465
+        ],
+        [
+          -1.0,
+          -265.044,
+          -83.999
+        ],
+        [
+          -1.0,
+          -260.157,
+          -89.01
         ]
       ]
     }
@@ -22666,25 +22531,25 @@
       [
         0,
         [
-          -0.468,
-          -0.883,
-          0.041
+          -0.452,
+          0.616,
+          -0.646
         ]
       ],
       [
         1,
         [
-          -0.468,
-          -0.883,
-          0.041
+          0.452,
+          0.616,
+          -0.646
         ]
       ],
       [
         2,
         [
-          -0.468,
-          -0.883,
-          0.041
+          0.452,
+          0.616,
+          -0.646
         ]
       ]
     ],
@@ -23396,7 +23261,6 @@
   },
   "tip_gap": [
     "shaft-1",
-    "stack-1",
     "shaft-2",
     "stack-2"
   ],

@@ -48,6 +48,9 @@ class Leads(cables.Leads):
 def wiring(library, plan):
     table = {name: dict(device=key, cm=35 if name in ('1', '4') else 25, brick=plan['brick'], ways=[])
              for name, key in plan['devices'].items()}
+    # These three stay in the EV3 when it leaves the motors for a battery change.
+    for name in 'ABC':
+        table[name]['by'] = plan['brick']
     poses = {}
     for n, step in enumerate(plan['steps'], 1):
         for key in step.get('routes', []):
@@ -222,8 +225,9 @@ def build(folder, dest, only, geometry, render):
                 # Keep leads attached to the assembly when it moves as a unit.
                 active = {i: offset for group, offset in removed for i in group}
                 for port, cable, *_ in cords:
-                    if leads.table[port]['device'] in active:
-                        cable[2] = active[leads.table[port]['device']]
+                    end = leads.table[port]['device' if 'device' in leads.way(port, n)[0]['ends'] else 'brick']
+                    if end in active:
+                        cable[2] = active[end]
             faint = [r for _, r, new, *_ in cords if not new]
             vivid = [r for _, r, new, *_ in cords if new]
             tags, lines = [], []
