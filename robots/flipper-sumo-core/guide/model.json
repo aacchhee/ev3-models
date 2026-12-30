@@ -29,6 +29,12 @@
       "Nimm am besten den Akku. Du kannst ihn im Modell laden. Für 6 AA-Batterien macht ihr die Schritte 102–112 zu zweit. Lasst Kabel 4 angeschlossen."
     ],
     [
+      "Before every run connect the EV3. Open Map ports, select this exact model, choose Use guide ports, then Read EV3 ports. Stop on any mismatch. Check motor sizes and sides by hand too. Run alone accepts either size.",
+      "Koble til EV3 før hver kjøring. Åpne Velg porter, velg riktig modell og Bruk portene i veiledningen, så Les EV3-porter. Stopp ved avvik. Sjekk også motorstørrelser og sider selv. Kjør alene godtar begge størrelser.",
+      "Перед каждым пуском подключите EV3. Откройте «Настроить порты», выберите точную модель, «Как на схеме» и «Прочитать порты EV3». При несовпадении остановитесь. Проверьте размер и сторону каждого мотора вручную. Сам запуск допускает оба размера.",
+      "Verbinde vor jeder Fahrt den EV3. Öffne Anschlüsse zuordnen, wähle das genaue Modell, dann Anleitung übernehmen und EV3 auslesen. Bei Abweichungen stoppen. Prüfe auch Motorgrößen und Seiten selbst. Start allein akzeptiert beide Größen."
+    ],
+    [
       "Download ring.py and PYTHON.md from Model files at the bottom. Read the setup, then choose Open code in Brick Studio and open ring.py.",
       "Last ned ring.py og PYTHON.md fra Modellfiler nederst. Les oppsettet og åpne ring.py med Åpne kode i Brick Studio.",
       "Скачайте ring.py и PYTHON.md в разделе «Файлы модели» внизу. Прочтите инструкцию и откройте ring.py кнопкой «Открыть код» в Brick Studio.",
