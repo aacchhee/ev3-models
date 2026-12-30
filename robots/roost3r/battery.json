@@ -1,0 +1,50 @@
+{
+ "power": [
+  "Best with the rechargeable battery. You charge it in the finished robot, through the socket below ports 1 to 4. 6 AA batteries also fit, but some parts must come off to change them.",
+  "Det oppladbare batteriet passer best. Du lader det i den ferdige roboten, i kontakten under port 1 til 4. 6 AA-batterier passer også, men noen deler må av når du bytter dem.",
+  "Лучше всего подходит аккумулятор. Его можно заряжать прямо в роботе через гнездо под портами 1–4. 6 батареек AA тоже подходят, но для их замены придётся снять несколько деталей.",
+  "Am besten passt der Akku. Du lädst ihn im fertigen Roboter, die Buchse liegt unter den Anschlüssen 1 bis 4. 6 AA-Batterien passen auch, aber zum Wechseln müssen einige Teile ab."
+ ],
+ "steps": [
+  {
+   "id": "release-b",
+   "image": "guide/242.webp",
+   "text": [
+    "Switch off the EV3. At the large motor, press the latch of cable B and pull out the plug.\nLeave the other end in B and cable 4 plugged in.",
+    "Slå av EV3-en. Trykk på låsen på kabel B ved den store motoren, og trekk ut pluggen.\nLa den andre enden stå i B, og la kabel 4 stå i.",
+    "Выключите блок EV3. У большого мотора нажмите защёлку кабеля B и выньте штекер.\nДругой конец оставьте в порту B. Кабель 4 не отключайте.",
+    "Schalte den EV3 aus. Drücke am großen Motor die Rastnase von Kabel B und ziehe den Stecker heraus.\nLass das andere Ende in B und Kabel 4 eingesteckt."
+   ]
+  },
+  {
+   "id": "lift",
+   "image": "guide/243.webp",
+   "text": [
+    "Hold the EV3 and tail together. Lift them about seven holes straight up.\nCable B comes along. Feed the loop of cable 4 upwards. Do not pull on it.",
+    "Hold EV3-en og halen sammen. Løft dem omtrent sju hull rett opp.\nKabel B følger med. Før løkken på kabel 4 oppover. Ikke dra i kabelen.",
+    "Придерживайте блок EV3 и хвост вместе. Поднимите их прямо вверх примерно на семь отверстий.\nКабель B поднимается вместе с ними. Направляйте петлю кабеля 4 вверх. Не тяните за кабель.",
+    "Halte EV3 und Schwanz zusammen. Hebe sie etwa sieben Löcher gerade hoch.\nKabel B geht mit. Führe die Schlaufe von Kabel 4 nach oben. Ziehe nicht am Kabel."
+   ]
+  },
+  {
+   "id": "release-4",
+   "image": "guide/244.webp",
+   "text": [
+    "Support the EV3. Press the latch and pull the plug out of 4.\nEverything else on the EV3 is hidden here. Leave it on.",
+    "Støtt EV3-en. Trykk på låsen og trekk pluggen ut av 4.\nAlt annet på EV3-en er skjult her. La det sitte på.",
+    "Придерживая блок EV3, нажмите защёлку и выньте штекер из порта 4.\nОстальные детали на блоке EV3 здесь не показаны. Не снимайте их.",
+    "Stütze den EV3 ab. Drücke die Rastnase und ziehe den Stecker aus Anschluss 4.\nAlles andere am EV3 ist hier ausgeblendet. Lass es dran."
+   ]
+  },
+  {
+   "id": "lid",
+   "image": "guide/245.webp",
+   "text": [
+    "Press both tabs and lift off the lid. Replace all six AA cells.\nClose the lid and put everything back in reverse order.\nEverything else on the EV3 is hidden here. Leave it on.",
+    "Trykk på begge tappene og løft av lokket. Bytt alle seks AA-batteriene.\nLukk lokket og sett alt tilbake i motsatt rekkefølge.\nAlt annet på EV3-en er skjult her. La det sitte på.",
+    "Нажмите на обе защёлки и снимите крышку. Замените все шесть батареек AA.\nЗакройте крышку и соберите всё в обратном порядке.\nОстальные детали на блоке EV3 здесь не показаны. Не снимайте их.",
+    "Drücke auf beide Laschen und hebe den Deckel ab. Wechsle alle sechs AA-Batterien.\nSchließe den Deckel und baue alles in umgekehrter Reihenfolge zusammen.\nAlles andere am EV3 ist hier ausgeblendet. Lass es dran."
+   ]
+  }
+ ]
+}
