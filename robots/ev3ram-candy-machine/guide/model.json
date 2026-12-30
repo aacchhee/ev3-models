@@ -25,10 +25,10 @@
       "Schalte den EV3 aus. Stelle beide Abstände in Schritt 170 auf 3–3,5 mm ein. Teste zuerst ohne Bonbons. Drehe die Kurbel nie ganz herum."
     ],
     [
-      "On a level table, leave 17 mm of axle beyond each red stop in steps 102 and 114. Check the gate touches both stops. Mark the home angle and the end of a 50° push.",
-      "Sett automaten på et plant bord. La 17 mm av hver aksel stikke ut forbi de røde stopperne i trinn 102 og 114. Porten skal ligge mot begge. Merk av startstillingen og slutten av et skyv på 50°.",
-      "Поставьте автомат на ровный стол. В шагах 102 и 114 оставьте 17 мм каждой оси за красным упором. Заслонка должна касаться обоих упоров. Отметьте начальное положение и конец хода на 50°.",
-      "Stelle den Automaten auf einen ebenen Tisch. Lass in Schritt 102 und 114 je 17 mm Achse über den roten Anschlag hinausragen. Die Sperre soll an beiden Anschlägen anliegen. Markiere die Startstellung und das Ende des 50°-Hubs."
+      "On a level table, leave 17 mm of axle beyond each red stop in steps 102 and 114. Check the gate touches both stops. Mark home and 50° in the direction that widens both gaps.",
+      "Sett automaten på et plant bord. La 17 mm av hver aksel stikke ut forbi de røde stopperne i trinn 102 og 114. Porten skal ligge mot begge. Merk av startstillingen og 50° i retningen som øker begge avstandene.",
+      "Поставьте автомат на ровный стол. В шагах 102 и 114 оставьте 17 мм каждой оси за красным упором. Заслонка должна касаться обоих упоров. Отметьте начальное положение и 50° в сторону увеличения обоих зазоров.",
+      "Stelle den Automaten auf einen ebenen Tisch. Lass in Schritt 102 und 114 je 17 mm Achse über den roten Anschlag hinausragen. Die Sperre soll an beiden Anschlägen anliegen. Markiere die Startstellung und 50° in der Richtung, in der beide Spalte größer werden."
     ],
     [
       "Reverse step 137 with the power off. Unclip the two top sockets and pull the gate straight off. Tape the 4 mm backing in step 170 to the rear uprights, flush with the bed. Centre the notch over the slider.",
@@ -1669,10 +1669,10 @@
     },
     {
       "text": [
-        "Power off. Set both red bush gaps to 3–3.5 mm.\nCheck the empty slider by hand over 50° and back. Never make a full turn.\nSee Projects for the backing and catch strip.",
-        "Slå av EV3. Still inn 3–3,5 mm mellom de røde hylsene på hver side.\nPrøv den tomme sleiden for hånd, 50° ut og tilbake. Drei aldri en hel runde.\nSe Prosjekter for bakplaten og stripen.",
-        "Выключите EV3. Оставьте по 3–3,5 мм между красными втулками с обеих сторон.\nПроверьте пустой ползунок рукой на 50° и обратно. Не делайте полный оборот.\nУстановите пластину и полоску по разделу «Проекты».",
-        "Schalte den EV3 aus. Lass auf beiden Seiten 3–3,5 mm Luft zwischen den roten Buchsen.\nPrüfe den leeren Schieber von Hand, 50° hin und zurück. Drehe nie ganz herum.\nRückwand und Streifen sind unter Projekte erklärt."
+        "Power off. Set both red bush gaps to 3–3.5 mm.\nTurn the empty crank by hand 50° to widen both gaps, then back. Never make a full turn.\nSee Projects for the backing and catch strip.",
+        "Slå av EV3. Still inn 3–3,5 mm mellom de røde hylsene på hver side.\nDrei sveiva for hånd uten last, 50° så begge avstandene øker, og tilbake. Drei aldri en hel runde.\nSe Prosjekter for bakplaten og stripen.",
+        "Выключите EV3. Оставьте по 3–3,5 мм между красными втулками с обеих сторон.\nБез груза поверните кривошип рукой на 50° в сторону увеличения зазоров и обратно. Не делайте полный оборот.\nУстановите пластину и полоску по разделу «Проекты».",
+        "Schalte den EV3 aus. Lass auf beiden Seiten 3–3,5 mm Luft zwischen den roten Buchsen.\nDrehe die Kurbel ohne Last von Hand 50°, sodass beide Spalte größer werden, dann zurück. Drehe nie ganz herum.\nRückwand und Streifen sind unter Projekte erklärt."
       ],
       "parts": ""
     }
