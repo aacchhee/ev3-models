@@ -257,23 +257,53 @@ def wytch3(robot):
 @brick_lesson(robot=build.Seesaw)
 def seesaw(robot):
     if robot.button(2):
-        robot.rock_once()
+        for _ in range(5):
+            robot.rock_once()
 
 
-@brick_lesson(robot=build.Porter)
+@brick_lesson(robot=build.Porter, max_iterations=16)
 def porter(robot):
-    key = robot.remote(4)
-    robot.log(key)
-    if key == 5:
-        robot.step()
-    elif key == 9:
-        robot.steer_barrow()
+    # Channel 1. beacon() returns bearing and presence from one IR-SEEK frame.
+    if robot.button(2):
+        side = 0
+        steps = 0
+        while steps < 16:
+            heading, distance = robot.beacon()
+            robot.log(heading, distance)
+            if distance < 15 or distance > 85:
+                break
+            target = 0
+            if heading < -4:
+                target = -1
+            elif heading > 4:
+                target = 1
+            if target != side:
+                if side == 1:
+                    robot.turn_roller(-1)
+                elif side == -1:
+                    robot.turn_roller(1)
+                if target == 1:
+                    robot.turn_roller(1)
+                elif target == -1:
+                    robot.turn_roller(-1)
+                side = target
+            check, present = robot.beacon()
+            if present < 15 or present > 85:
+                break
+            robot.step()
+            steps += 1
+        if steps == 16:
+            if side == 1:
+                robot.turn_roller(-1)
+            elif side == -1:
+                robot.turn_roller(1)
 
 
 @brick_lesson(robot=build.ImPossibleToo)
 def im_possible_too(robot):
     if robot.button(2):
-        robot.advance_crank()
+        for _ in range(5):
+            robot.advance_crank()
 
 
 @brick_lesson(robot=build.Roost3r)

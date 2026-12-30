@@ -44,24 +44,24 @@ class Designs(TestCase):
                 self.assertFalse(moves(simulate(DEMOS[name].lesson(), buttons=[0])[0]))
 
     def test_seesaw_legs_stay_between_their_stops(self):
-        # By calculation a leg swings from 10° to 65° below level. The guide leaves it at 12°.
+        # By calculation a leg swings from 10° to 65° below level. Set it to 16° for the landing platforms.
         # Forward power pushes it down.
         tilt = snippet(robot_for("seesaw"), ["r.tilt()", "r.tilt(20)", "r.tilt(-20)", "r.tilt(-15)"])
         for events in (replay("seesaw").events, simulate(tilt)[0]):
-            legs = {2: 12, 4: 12}
+            legs = {2: 16, 4: 16}
             for port, speed, degrees in moves(events):
                 legs[port] += degrees if speed > 0 else -degrees
                 self.assertTrue(10 < legs[port] < 65, (port, legs))
-            self.assertEqual(legs, {2: 12, 4: 12})
+            self.assertEqual(legs, {2: 16, 4: 16})
         self.assertEqual([m[0] for m in moves(simulate(tilt)[0])], [2, 2, 2, 2, 4, 4, 4, 4])
 
     def test_single_remote_sample_and_idle(self):
-        for name in ("wytch3", "porter", "flipper-sumo"):
+        for name in ("wytch3", "flipper-sumo"):
             self.assertFalse(moves(replay(name, keys=[0]).events))
             with self.assertRaisesRegex(ValueError, "one remote"):
                 replay(name, keys=[5, 9])
-        self.assertEqual(moves(replay("porter", keys=[9]).events), [(1, 15, 15), (1, -15, 15)])
-        self.assertEqual(moves(replay("porter", keys=[5]).events), [(8, 15, 90)])
+        with self.assertRaisesRegex(ValueError, "remote-control"):
+            replay("porter", keys=[5])
         self.assertEqual(moves(replay("flipper-sumo", keys=[5]).events), [(6, 15, 45)])
 
     def test_balance_of_mixer_and_no_motor_commands(self):
