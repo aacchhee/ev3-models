@@ -90,7 +90,7 @@ class MotorStartTests(TestCase):
 
         for robot in ("ev3ram-never-ending-game", "ev3ram-never-ending-game-core"):
             for name in ("plain", "moods"):
-                for roll in (0, 3, 6):
+                for roll in (0, 3, 6, 8):
                     with self.subTest(robot=robot, program=name, roll=roll):
                         sim = Lever()
                         sim.roll = roll

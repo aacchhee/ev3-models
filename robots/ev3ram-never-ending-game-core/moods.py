@@ -47,7 +47,7 @@ def lesson(robot: ClassroomRobot):
                     sign = -1
                 while safe and (goal - here) * sign > 3:
                     now = robot.timer()
-                    if now - start >= 1.55 or here < -8 or here > 91 or robot.button_is("center"):
+                    if now - start >= 1.55 or here < -11 or here > 91 or robot.button_is("center"):
                         safe = False
                     elif now - sample >= 0.24:
                         if (here - previous) * sign < 3:
@@ -75,7 +75,7 @@ def lesson(robot: ClassroomRobot):
                         sign = -1
                     while safe and (goal - here) * sign > 3:
                         now = robot.timer()
-                        if now - start >= 1.55 or here < -8 or here > 91 or robot.button_is("center"):
+                        if now - start >= 1.55 or here < -11 or here > 91 or robot.button_is("center"):
                             safe = False
                         elif now - sample >= 0.24:
                             if (here - previous) * sign < 3:
@@ -102,7 +102,7 @@ def lesson(robot: ClassroomRobot):
                         sign = -1
                     while safe and (goal - here) * sign > 3:
                         now = robot.timer()
-                        if now - start >= 1.5 or here < -8 or here > 99 or robot.button_is("center"):
+                        if now - start >= 1.5 or here < -11 or here > 99 or robot.button_is("center"):
                             safe = False
                         elif now - sample >= 0.24:
                             if (here - previous) * sign < 3:
