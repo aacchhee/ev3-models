@@ -32,7 +32,7 @@
 1 0 30 -180 -500 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 30 -140 -500 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // Step 6. Press a grey 9-hole beam onto the two black pins on each side, with its first and third holes from the top. Push a grey pin into the fifth and the seventh hole of each beam, from the outside. The author's page shows hole 4. By our calculation the arm would then be about 2 mm too short.
+0 // Step 6. Press a grey 9-hole beam onto the two black pins on each side, with its first and third holes from the top. Push a grey pin into the fifth and the seventh hole of each beam, from the outside. The author's page shows hole 4. By our calculation the arm would then be about 2 mm too short. Short of six grey pins? Point the white beam away from you. On each rider use black pins in both fifth holes and the left seventh hole. Keep the right seventh pin grey.
 1 71 -40 -100 -500 0 1 0 0 0 1 1 0 0 40490.dat
 1 71 -50 -100 -500 1 0 0 0 1 0 0 0 1 3673.dat
 1 71 -50 -60 -500 1 0 0 0 1 0 0 0 1 3673.dat
@@ -54,13 +54,13 @@
 1 71 50 24.949403 -382.622288 1 0 0 0 1 0 0 0 1 3673.dat
 1 0 50 16.632935 -421.748192 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // Step 10. Put the first hole of a 7-hole beam on the lower grey pin of the back beam. Push a grey pin into its last hole, from the outside. Do the same on the other side. Both beams still swing loosely. Step 14 holds them.
+0 // Step 10. Put the first hole of a 7-hole beam on the pin in hole 7 of the back beam. It may be black on the left. Push a grey pin into its last hole, from the outside. Repeat on the other side. The beams must swing until step 14.
 1 71 -60 -47.525299 -441.311144 0 -1 0 0.978148 0 0.207912 -0.207912 0 0.978148 32524.dat
 1 71 -70 -35.050597 -382.622288 1 0 0 0 1 0 0 0 1 3673.dat
 1 71 60 -47.525299 -441.311144 0 -1 0 0.978148 0 0.207912 -0.207912 0 0.978148 32524.dat
 1 71 70 -35.050597 -382.622288 1 0 0 0 1 0 0 0 1 3673.dat
 0 STEP
-0 // Step 11. Push black pins into holes 1, 2, 4 and 7 of a 7-hole beam, all from the same side. Make two of these.
+0 // Step 11. Push black pins into holes 1, 2, 4 and 7 of a 7-hole beam, all from the same side. Make two of these. The parts list covers both copies.
 1 71 -60 44.949403 -382.622288 0 1 0 0 0 1 1 0 0 32524.dat
 1 0 -70 -15.050597 -382.622288 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 -70 4.949403 -382.622288 1 0 0 0 1 0 0 0 1 2780.dat
@@ -76,11 +76,11 @@
 1 71 -60 8.316468 -460.874096 0 -1 0 0.978148 0 0.207912 -0.207912 0 0.978148 32316.dat
 1 71 60 8.316468 -460.874096 0 -1 0 0.978148 0 0.207912 -0.207912 0 0.978148 32316.dat
 0 STEP
-0 // Step 14. Fit a 3-hole beam as a knee on each side. Its top hole goes on the grey pin of the upper beam, the other two on the two upper black pins.
+0 // Step 14. Fit a 3-hole beam as a knee on each side. Its top hole goes on the grey pin of the upper beam, the other two on the two upper black pins. Move both legs gently together. If one binds, replace the black pin in hole 7 with a smooth grey pin (3673).
 1 71 -80 -15.050597 -382.622288 0 1 0 0 0 1 1 0 0 32523.dat
 1 71 80 -15.050597 -382.622288 0 1 0 0 0 1 1 0 0 32523.dat
 0 STEP
-0 // Step 15. Push two black pins into the short arm of an L-beam: into the corner hole and the end hole. Press a 3-hole beam onto the pins. Build the second foot as a mirror image.
+0 // Step 15. Push two black pins into the short arm of an L-beam: into the corner hole and the end hole. Press a 3-hole beam onto the pins. Build the second foot as a mirror image. The parts list covers both copies.
 1 71 -80 44.949403 -382.622288 0 1 0 0 0 1 1 0 0 32526.dat
 1 0 -70 124.949403 -382.622288 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 -70 124.949403 -342.622288 1 0 0 0 1 0 0 0 1 2780.dat
@@ -90,7 +90,7 @@
 1 0 70 124.949403 -342.622288 1 0 0 0 1 0 0 0 1 2780.dat
 1 71 60 124.949403 -362.622288 0 -1 0 1 0 0 0 0 1 32523.dat
 0 STEP
-0 // Step 17. Push one long blue pin through hole 6 and one through hole 8 of the white beam, counted from the motor end. Both ends stick out equally far.
+0 // Step 17. Push one long blue pin through hole 6 and one through hole 8 of the white beam, counted from the motor end. Both ends stick out equally far. Leave 8 mm free on each side.
 1 1 0 60 -340 1 0 0 0 1 0 0 0 1 6558.dat
 1 1 0 60 -300 1 0 0 0 1 0 0 0 1 6558.dat
 0 STEP
@@ -98,7 +98,7 @@
 1 71 -20 -20 -340 0 1 0 0 0 1 1 0 0 32526.dat
 1 71 20 -20 -340 0 1 0 0 0 1 1 0 0 32526.dat
 0 STEP
-0 // Step 19. Hold a grey bush between the two top holes. Push a 5L axle through both beams and the bush. Both ends stick out equally far.
+0 // Step 19. Hold a grey bush between the two top holes. Push a 5L axle through both beams and the bush. Both ends stick out equally far. Leave 8 mm free on each side.
 1 71 0 -20 -340 1 0 0 0 1 0 0 0 1 32073.dat
 1 71 0 -20 -340 0 0 1 0 1 0 -1 0 0 3713.dat
 0 STEP
@@ -116,7 +116,7 @@
 1 19 70 -63.8523 -385.57385 1 0 0 0 0.902869 0.429916 0 -0.429916 0.902869 3749.dat
 1 71 80 -63.8523 -385.57385 0 -1 0 0.902869 0 0.429916 -0.429916 0 0.902869 32140.dat
 0 STEP
-0 // Step 23. Build a second rider in exactly the same way, steps 1 to 22.
+0 // Step 23. Build a second rider in exactly the same way, steps 1 to 22. Repeat the same choice at step 6 before turning the rider around. Compare both riders with power off. They must move equally freely.
 1 15 0 0 500 -1 0 0 0 0 1 0 1 0 99550c01.dat
 1 4 0 0 500 -1 0 0 0 -0.207912 0.978148 0 0.978148 0.207912 99617c01.dat
 1 71 20 60 440 0 -1 0 0 0 1 -1 0 0 32009.dat
@@ -192,7 +192,7 @@
 1 19 -70 -63.8523 385.57385 -1 0 0 0 0.902869 0.429916 0 0.429916 -0.902869 3749.dat
 1 71 -80 -63.8523 385.57385 0 1 0 0.902869 0 0.429916 0.429916 0 -0.902869 32140.dat
 0 STEP
-0 // Step 24. Push four long blue pins, short end first, into a grey 5-hole beam: into holes 1, 2, 3 and 5. Make two of these.
+0 // Step 24. Push four long blue pins, short end first, into a grey 5-hole beam: into holes 1, 2, 3 and 5. Make two of these. The parts list covers both copies.
 1 71 -20 60 -140 0 -1 0 1 0 0 0 0 1 32316.dat
 1 1 0 60 -100 1 0 0 0 1 0 0 0 1 6558.dat
 1 1 0 60 -140 1 0 0 0 1 0 0 0 1 6558.dat
@@ -211,7 +211,7 @@
 1 71 20 60 -140 0 -1 0 1 0 0 0 0 1 32316.dat
 1 71 20 60 140 0 -1 0 1 0 0 0 0 1 32316.dat
 0 STEP
-0 // Step 28. Push a 5L axle through the free hole of each joint. Both ends stick out equally far.
+0 // Step 28. Push a 5L axle through the free hole of each joint. Both ends stick out equally far. Leave 8 mm free on each side.
 1 71 0 60 -120 1 0 0 0 1 0 0 0 1 32073.dat
 1 71 0 60 120 1 0 0 0 1 0 0 0 1 32073.dat
 0 STEP
@@ -232,7 +232,7 @@
 0 // Step 32. Put the rechargeable battery or six AA batteries into the EV3 first. The lid is out of reach later. Press the EV3 down onto the four blue pins, screen up.
 1 15 0 -60 0 -1 0 0 0 1 0 0 0 -1 95646.dat
 0 STEP
-0 // Step 33. Push the cross end of a blue axle pin into the end hole of the short arm of a white bent beam. Push a long blue pin through the hole nearest the bend, until it sticks out on both sides. Make two of these.
+0 // Step 33. Push the cross end of a blue axle pin into the end hole of the short arm of a white bent beam. Push a long blue pin through the hole nearest the bend, until it sticks out on both sides. Make two of these. Leave 8 mm free on each side.
 1 15 -20 220 0 0 1 0 0 0 1 1 0 0 32009.dat
 1 1 -10 220 80 -1 0 0 0 1 0 0 0 -1 43093.dat
 1 1 -20 220 40 1 0 0 0 1 0 0 0 1 6558.dat
@@ -261,7 +261,7 @@
 1 71 -100 220 0 1 0 0 0 1 0 0 0 1 64178.dat
 1 71 100 220 0 1 0 0 0 1 0 0 0 1 64178.dat
 0 STEP
-0 // Step 40. Push a grey bush onto one end of a 5L axle. Push the axle through the first post, the middle hole and the second post. Push the second bush onto the other end, until both bushes touch the posts. The riders are left out of the drawing.
+0 // Step 40. Push a grey bush onto one end of a 5L axle. Push the axle through the first post, the middle hole and the second post. Push the second bush onto the other end, until both bushes touch the posts. The riders are left out of the drawing. Only now let go of the beam.
 1 71 0 60 0 1 0 0 0 1 0 0 0 1 32073.dat
 1 71 -40 60 0 0 0 1 0 1 0 -1 0 0 3713.dat
 1 71 40 60 0 0 0 1 0 1 0 -1 0 0 3713.dat
