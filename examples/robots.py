@@ -147,21 +147,14 @@ def storm(robot):
 
 @brick_lesson(robot=Dinor3x, max_iterations=10)
 def dinosaur(robot):
-    """Change gait speed by color. The beacon opens the jaw, release closes it."""
+    """Walk with the remote. Press the beacon to open the jaw and release it to close."""
     ticks = 0
     speed = 20
     previous = 0
     while ticks < 10:
         ticks += 1
-        shade = robot.color(3)
         key = robot.remote(4)
-        if shade == 5:
-            speed = 30
-        elif shade == 3:
-            speed = 20
-        elif shade == 6:
-            speed = 10
-        robot.log(key, shade, speed)
+        robot.log(key, speed)
         if previous == 9 and key != 9:
             robot.close_jaw()
         if key == 9 and previous != 9:
@@ -181,6 +174,8 @@ def dinosaur(robot):
         else:
             robot.wait(0.1)
         previous = key
+    if previous == 9:
+        robot.close_jaw()
 
 
 @brick_lesson(robot=R3ptar, max_iterations=8)

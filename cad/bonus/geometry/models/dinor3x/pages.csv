@@ -1,0 +1,159 @@
+step,page,parts_box,holes,note
+1,2,same,same,LEGO 1
+2,3,same,same,LEGO 2
+3,4,same,same,"LEGO 3, part 1 of 3"
+4,4,same,same,"LEGO 3, part 2 of 3"
+5,4,same,same,"LEGO 3, part 3 of 3"
+6,5,same,same,LEGO 4
+7,6,same,same,LEGO 5
+8,7,same,same,"LEGO 6, part 1 of 2"
+9,7,same,same,"LEGO 6, part 2 of 2"
+10,8,same,same,"LEGO 7, part 1 of 2"
+11,8,same,same,"LEGO 7, part 2 of 2"
+12,9,same,same,LEGO 8
+13,10,same,same,"LEGO 9, part 1 of 2"
+14,10,same,same,"LEGO 9, part 2 of 2"
+15,11,same,same,LEGO 10
+16,12,same,same,LEGO 11
+17,13,same,same,LEGO 12
+18,14,same,same,"LEGO 13, part 1 of 2"
+19,14,same,same,"LEGO 13, part 2 of 2"
+20,15,same,same,LEGO 1 of the front box
+21,16-17,same,same,LEGO 2 and 3 of the front box
+22,18,same,same,"LEGO 4 of the front box, part 1 of 2"
+23,18,same,same,"LEGO 4 of the front box, part 2 of 2"
+24,19,same,same,"LEGO 5 of the front box, part 1 of 2"
+25,19,same,same,"LEGO 5 of the front box, part 2 of 2"
+26,20,same,same,"LEGO 6 of the front box, part 1 of 2"
+27,20,same,same,"LEGO 6 of the front box, part 2 of 2"
+28,21,same,same,LEGO 7 of the front box
+29,22,same,same,LEGO 8 of the front box
+30,23-24,same,same,LEGO 9 and 10 of the front box
+31,25,same,same,LEGO 14
+32,26,same,same,"LEGO 15, part 1 of 2"
+33,26,same,same,"LEGO 15, part 2 of 2"
+34,27,same,same,LEGO 16
+35,28,same,same,LEGO 17
+36,29,same,same,LEGO 18
+37,30,same,same,"LEGO 19, part 1 of 2"
+38,30,same,same,"LEGO 19, part 2 of 2"
+39,31,same,same,"LEGO 20, part 1 of 2"
+40,31,same,same,"LEGO 20, part 2 of 2"
+41,32,same,same,LEGO 1 of the right front leg
+42,33,same,same,LEGO 2 of the right front leg
+43,34,same,same,LEGO 3 of the right front leg
+44,35,same,same,LEGO 4 of the right front leg
+45,36,same,same,LEGO 5 of the right front leg
+46,37,same,same,LEGO 6 of the right front leg
+47,38,same,same,"LEGO 7 of the right front leg, part 1 of 2"
+48,38,same,same,"LEGO 7 of the right front leg, part 2 of 2"
+49,39,same,same,LEGO 21
+50,40,same,same,LEGO 22
+51,41,same,same,LEGO 1 of the right rear leg
+52,42,same,same,LEGO 2 of the right rear leg
+53,43,same,same,LEGO 3 of the right rear leg
+54,44,same,same,LEGO 4 of the right rear leg
+55,45,same,same,"LEGO 5 of the right rear leg, part 1 of 2"
+56,45,same,same,"LEGO 5 of the right rear leg, part 2 of 2"
+57,46,same,same,LEGO 23
+58,47,same,same,LEGO 24
+59,48,same,same,"LEGO 25, part 1 of 2"
+60,48,same,same,"LEGO 25, part 2 of 2"
+61,49,same,same,"LEGO 26, part 1 of 2"
+62,49,same,same,"LEGO 26, part 2 of 2"
+63,50,same,same,LEGO 1 of the left front leg
+64,51,same,same,LEGO 2 of the left front leg
+65,52,same,same,LEGO 3 of the left front leg
+66,53,same,same,LEGO 4 of the left front leg
+67,54,same,same,LEGO 5 of the left front leg
+68,55,same,same,LEGO 6 of the left front leg
+69,56,same,same,"LEGO 7 of the left front leg, part 1 of 2"
+70,56,same,same,"LEGO 7 of the left front leg, part 2 of 2"
+71,57,same,same,LEGO 27
+72,58,same,same,LEGO 28
+73,59,same,same,LEGO 1 of the left rear leg
+74,60,same,same,LEGO 2 of the left rear leg
+75,61,same,same,LEGO 3 of the left rear leg
+76,62,same,same,LEGO 4 of the left rear leg
+77,63,same,same,"LEGO 5 of the left rear leg, part 1 of 2"
+78,63,same,same,"LEGO 5 of the left rear leg, part 2 of 2"
+79,64,same,same,LEGO 29
+80,65,same,same,LEGO 30
+81,66,same,same,LEGO 31
+82,67,same,same,LEGO 32
+83,68,same,same,"LEGO 33, part 1 of 2, cable B runs to the left of the grey frame"
+84,68,same,same,"LEGO 33, part 2 of 2, cable C runs to the right of the grey frame"
+85,69-70,same,same,"LEGO 34 and 35, LEGO 35 only shows which way the robot walks"
+86,71,same,same,"LEGO 36, cable A goes through the grey frame"
+87,72,same,same,LEGO 37
+88,73,same,same,LEGO 38
+89,74,same,same,LEGO 39
+90,75,same,same,"LEGO 40, part 1 of 2"
+91,75,same,same,"LEGO 40, part 2 of 2"
+92,76,same,same,"LEGO 41, part 1 of 2"
+93,76,same,same,"LEGO 41, part 2 of 2"
+94,77,same,same,"LEGO 42, part 1 of 2"
+95,77,same,same,"LEGO 42, part 2 of 2"
+96,78,same,same,"LEGO 43, part 1 of 4"
+97,78,same,same,"LEGO 43, part 2 of 4"
+98,78,same,same,"LEGO 43, part 3 of 4"
+99,78,same,same,"LEGO 43, part 4 of 4"
+100,79,same,same,LEGO 44
+101,80,same,same,LEGO 45
+102,81,same,same,LEGO 46
+103,82,same,same,LEGO 47
+104,83,same,same,LEGO 48
+105,84,same,same,LEGO 49
+106,85,same,same,LEGO 50
+107,86,same,same,LEGO 51
+108,87,same,same,LEGO 52
+109,88,same,same,"LEGO 53, part 1 of 2"
+110,88,same,same,"LEGO 53, part 2 of 2"
+111,89,same,same,LEGO 54
+112,90,same,same,LEGO 55
+113,91,same,same,LEGO 56
+114,92,same,same,"LEGO 57, part 1 of 2"
+115,92,same,same,"LEGO 57, part 2 of 2"
+116,93,same,same,LEGO 1 of the head
+117,94,same,same,LEGO 2 of the head
+118,95,same,same,LEGO 3 of the head
+119,96,same,same,LEGO 4 of the head
+120,97,same,same,LEGO 5 of the head
+121,98,same,same,LEGO 6 of the head
+122,99,same,same,LEGO 7 of the head
+123,100,same,same,LEGO 8 of the head
+124,101,same,same,LEGO 9 of the head
+125,102,same,same,LEGO 10 of the head
+126,103,same,same,LEGO 11 of the head
+127,104,same,same,LEGO 12 of the head
+128,105,same,same,LEGO 13 of the head
+129,106,same,same,LEGO 14 of the head
+130,107,same,same,"LEGO 15 of the head, part 1 of 2"
+131,107,same,same,"LEGO 15 of the head, part 2 of 2"
+132,108,same,same,LEGO 16 of the head
+133,109,same,same,"LEGO 17 of the head, part 1 of 4"
+134,109,same,same,"LEGO 17 of the head, part 2 of 4"
+135,109,same,same,"LEGO 17 of the head, part 3 of 4"
+136,109,same,same,"LEGO 17 of the head, part 4 of 4"
+137,110,same,same,LEGO 18 of the head
+138,111,same,same,LEGO 19 of the head
+139,112,same,same,LEGO 20 of the head
+140,113,same,same,LEGO 21 of the head
+141,114,same,same,LEGO 22 of the head
+142,115,same,same,"LEGO 23 of the head, part 1 of 2"
+143,115,same,same,"LEGO 23 of the head, part 2 of 2"
+144,116,same,same,"LEGO 24 of the head, part 1 of 3"
+145,116,same,same,"LEGO 24 of the head, part 2 of 3"
+146,116,same,same,"LEGO 24 of the head, part 3 of 3"
+147,117,same,same,LEGO 25 of the head
+148,118,same,same,"LEGO 26 of the head, part 1 of 2"
+149,118,same,same,"LEGO 26 of the head, part 2 of 2"
+150,119,same,same,"LEGO 27 of the head, part 1 of 2"
+151,119,same,same,"LEGO 27 of the head, part 2 of 2"
+152,120,same,same,LEGO 28 of the head
+153,121,same,same,LEGO 29 of the head
+154,122,same,same,"LEGO 58, part 1 of 2"
+155,122,same,same,"LEGO 58, part 2 of 2"
+156,123,same,same,LEGO 59
+157,124,same,same,"LEGO 60, white panel tips turned up about 5 degrees for the plug latches"
+158,125,same,same,"LEGO 61, finished robot, the test in the text is ours"

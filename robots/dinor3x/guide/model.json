@@ -1,0 +1,1573 @@
+{
+ "designer": "Lasse S. Lauesen",
+ "credit": [
+  "© 2013 Lasse S. Lauesen for The LEGO Group. Redrawn by Brick Studio. Rear legs use 3L studded axles instead of plain axles and half bushes. Revised assembly order, wiring and battery access. LDraw.org · CC BY 2.0 / 4.0.",
+  "© 2013 Lasse S. Lauesen for The LEGO Group. Tegnet på nytt av Brick Studio. Bakbeina har 3L-aksler med knott i stedet for vanlige aksler og halve bøssinger. Endret rekkefølge, kabling og tilgang til batteriet. LDraw.org · CC BY 2.0 / 4.0.",
+  "© 2013 Lasse S. Lauesen для LEGO Group. Новые рисунки Brick Studio. На задних ногах вместо обычных осей и полувтулок стоят оси 3L с выступом. Изменены порядок сборки, прокладка проводов и доступ к батарее. LDraw.org · CC BY 2.0 / 4.0.",
+  "© 2013 Lasse S. Lauesen für die LEGO Gruppe. Neu gezeichnet von Brick Studio. Die Hinterbeine haben 3L-Achsen mit Noppe statt einfacher Achsen und Halbbuchsen. Geänderte Reihenfolge, Kabelführung und Batteriezugang. LDraw.org · CC BY 2.0 / 4.0."
+ ],
+ "extra": [
+  [
+   "Change the batteries",
+   "Bytt batterier",
+   "Замена батареек",
+   "Batterien wechseln"
+  ]
+ ],
+ "steps": [
+  {
+   "text": [
+    "Left, holes 1 and 3 from below, blue pins short end first.\nLeft, hole 4 from above, axle pin round end first.\nRight, holes 5 and 6 from above, black pins.",
+    "Venstre, hull 1 og 3 nedenfra, blå pinner med kort ende først.\nVenstre, hull 4 ovenfra, akselpinne med rund ende først.\nHøyre, hull 5 og 6 ovenfra, svarte pinner.",
+    "Слева в отверстия 1 и 3 снизу вставьте синие штифты коротким концом.\nСлева в отверстие 4 сверху вставьте осевой штифт круглым концом.\nСправа в отверстия 5 и 6 сверху вставьте чёрные штифты.",
+    "Links in Loch 1 und 3 von unten blaue Stifte stecken, kurzes Ende zuerst.\nLinks in Loch 4 von oben den Achsstift stecken, rundes Ende zuerst.\nRechts in Loch 5 und 6 von oben schwarze Stifte stecken."
+   ],
+   "parts": "2780-0:2 40490-0:1 43093-1:1 6558-1:2"
+  },
+  {
+   "text": [
+    "Slide the touch sensor onto the two long blue pins.\nIts red button points up.",
+    "Skyv trykksensoren inn på de to lange blå pinnene.\nDen røde knappen peker opp.",
+    "Наденьте датчик касания на два длинных синих штифта.\nКрасная кнопка смотрит вверх.",
+    "Schiebe den Berührungssensor auf die zwei langen blauen Stifte.\nDer rote Taster zeigt nach oben."
+   ],
+   "parts": "95648-15:1"
+  },
+  {
+   "text": [
+    "Build the rocker on the table.\nJoin two grey fork pieces with a black pin.",
+    "Bygg vippearmen på bordet.\nSett sammen to grå gaffelstykker med en svart pinne.",
+    "Соберите качалку на столе.\nСоедините две серые вилки чёрным штифтом.",
+    "Baue die Wippe auf dem Tisch.\nVerbinde zwei graue Gabelstücke mit einem schwarzen Stift."
+   ],
+   "parts": "2780-0:1 92907-71:2"
+  },
+  {
+   "text": [
+    "Lay a 7L beam into the forks, three holes free behind them.\nPush red 2L axles through the two outer cross holes of the forks and the beam.",
+    "Legg en 7L-bjelke i gaflene med tre ledige hull bak.\nSkyv røde 2L-aksler gjennom de to ytterste krysshullene i gaflene og gjennom bjelken.",
+    "Вложите в вилки балку 7L, сзади остаются три свободных отверстия.\nПроденьте красные оси 2L через два крайних крестовых отверстия вилок и балку.",
+    "Lege einen 7L-Träger in die Gabeln, dahinter bleiben drei Löcher frei.\nSchiebe rote 2L-Achsen durch die zwei äußeren Kreuzlöcher der Gabeln und durch den Träger."
+   ],
+   "parts": "32062-4:2 32524-0:1"
+  },
+  {
+   "text": [
+    "Hang the free end hole of the rocker on the blue axle pin.\nThe rocker rests on the red button and must turn easily.",
+    "Heng det ledige endehullet i vippearmen på den blå akselpinnen.\nArmen hviler på den røde knappen og skal gå lett.",
+    "Наденьте качалку свободным крайним отверстием на синий осевой штифт.\nОна лежит на красной кнопке и должна легко поворачиваться.",
+    "Hänge die Wippe mit dem freien Endloch auf den blauen Achsstift.\nSie liegt auf dem roten Taster und muss sich leicht drehen."
+   ],
+   "parts": ""
+  },
+  {
+   "text": [
+    "Press a second 9L beam onto the two long blue pins.\nIt keeps the rocker on its pin.\nPush black pins into holes 5 and 6 from the top.",
+    "Trykk en ny 9L-bjelke på de to lange blå pinnene.\nDen holder vippearmen på pinnen.\nSkyv svarte pinner inn i hull 5 og 6 ovenfra.",
+    "Наденьте на два длинных синих штифта вторую балку 9L.\nОна удерживает качалку на штифте.\nВставьте чёрные штифты в отверстия 5 и 6 сверху.",
+    "Drücke einen zweiten 9L-Träger auf die zwei langen blauen Stifte.\nEr hält die Wippe auf ihrem Stift.\nStecke schwarze Stifte in Loch 5 und 6 von oben."
+   ],
+   "parts": "2780-0:2 40490-0:1"
+  },
+  {
+   "text": [
+    "Push a blue axle pin, cross end first, into the cross hole of two 2×4 L beams and a black pin beside the corner.\nPress one L beam onto the black pins on each side.\nThe long arms point forward.",
+    "Skyv en blå akselpinne, kryssenden først, inn i krysshullet i to 2×4 L-bjelker og en svart pinne ved siden av hjørnet.\nTrykk en L-bjelke på de svarte pinnene på hver side.\nDe lange armene peker fremover.",
+    "В крестовое отверстие двух Г-образных балок 2×4 вставьте синий осевой штифт крестовым концом, рядом с углом чёрный штифт.\nС каждой стороны наденьте по балке на чёрные штифты.\nДлинные плечи смотрят вперёд.",
+    "Stecke in das Kreuzloch von zwei 2×4-L-Trägern einen blauen Achsstift, Kreuzende zuerst, und neben die Ecke einen schwarzen Stift.\nDrücke auf jeder Seite einen L-Träger auf die schwarzen Stifte.\nDie langen Arme zeigen nach vorn."
+   ],
+   "parts": "2780-0:2 32140-0:2 43093-1:2",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Prepare the left large motor on the table.\nPin a 2L beam to the inner red hub with a red 2L axle in the middle and a black pin.\nThe beam points towards the cable socket.",
+    "Gjør klar den venstre store motoren på bordet.\nFest en 2L-bjelke til det indre røde navet med en rød 2L-aksel i midten og en svart pinne.\nBjelken peker mot kabelkontakten.",
+    "Подготовьте на столе корпус левого большого мотора.\nЗакрепите балку 2L на внутренней красной ступице красной осью 2L в центре и чёрным штифтом.\nБалка смотрит к разъёму кабеля.",
+    "Bereite den linken großen Motor auf dem Tisch vor.\nBefestige einen 2L-Träger mit einer roten 2L-Achse in der Mitte und einem schwarzen Stift an der inneren roten Nabe.\nDer Träger zeigt zur Kabelbuchse."
+   ],
+   "parts": "2780-0:1 32062-4:1 60483-0:1 95658-15:1"
+  },
+  {
+   "text": [
+    "Turn the model around.\nPress the motor onto the blue and the black pin on the left.\nThe cable socket points back, away from the rocker.",
+    "Snu modellen.\nTrykk motoren på den blå og den svarte pinnen på venstre side.\nKabelkontakten peker bakover, bort fra vippearmen.",
+    "Поверните модель.\nНаденьте мотор на синий и чёрный штифты слева.\nРазъём кабеля смотрит назад, от качалки.",
+    "Drehe das Modell um.\nDrücke den Motor auf den blauen und den schwarzen Stift links.\nDie Kabelbuchse zeigt nach hinten, weg von der Wippe."
+   ],
+   "parts": "",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Prepare the right large motor on the table.\nPin a 2L beam to the inner red hub with a red 2L axle in the middle and a black pin.\nThe beam points towards the cable socket.",
+    "Gjør klar den høyre store motoren på bordet.\nFest en 2L-bjelke til det indre røde navet med en rød 2L-aksel i midten og en svart pinne.\nBjelken peker mot kabelkontakten.",
+    "Подготовьте на столе корпус правого большого мотора.\nЗакрепите балку 2L на внутренней красной ступице красной осью 2L в центре и чёрным штифтом.\nБалка смотрит к разъёму кабеля.",
+    "Bereite den rechten großen Motor auf dem Tisch vor.\nBefestige einen 2L-Träger mit einer roten 2L-Achse in der Mitte und einem schwarzen Stift an der inneren roten Nabe.\nDer Träger zeigt zur Kabelbuchse."
+   ],
+   "parts": "2780-0:1 32062-4:1 60483-0:1 95658-15:1"
+  },
+  {
+   "text": [
+    "Turn the model around.\nPress the other motor onto the two pins on the right.\nBoth cranks stand at the same angle and point back.",
+    "Snu modellen.\nTrykk den andre motoren på de to pinnene på høyre side.\nBegge sveivene står i samme vinkel og peker bakover.",
+    "Поверните модель.\nНаденьте второй мотор на два штифта справа.\nОба кривошипа стоят под одним углом и смотрят назад.",
+    "Drehe das Modell um.\nDrücke den anderen Motor auf die zwei Stifte rechts.\nBeide Kurbeln stehen im selben Winkel und zeigen nach hinten."
+   ],
+   "parts": "",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit the frame between the motor tabs.\nOn each side insert the long blue pin long end first.\nAdd the axle pin cross end first, then the red pin.",
+    "Legg rammen mellom motorfestene.\nPå hver side setter du inn den lange blå pinnen med lang ende først.\nSett inn akselpinnen med kryssenden først, så den røde pinnen.",
+    "Вложите раму между ушками моторов.\nС обеих сторон вставьте длинный синий штифт длинным концом.\nВставьте осевой штифт крестовым концом, затем красный штифт.",
+    "Lege den Rahmen zwischen die Motorlaschen.\nStecke auf jeder Seite den langen blauen Stift mit dem langen Ende zuerst ein.\nStecke den Achsstift mit dem Kreuzende zuerst ein, dann den roten Stift."
+   ],
+   "parts": "32054-4:2 43093-1:2 64179-71:1 6558-1:2",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Push two long blue pins, short end first, into the front bar of the frame, beside its middle.\nPush black pins into the four corners and beside the middle of the rear bar.",
+    "Skyv to lange blå pinner, den korte enden først, ned i den fremre siden av rammen, på hver side av midten.\nSkyv svarte pinner ned i de fire hjørnene og på hver side av midten bak.",
+    "В переднюю сторону рамы по бокам от середины вставьте два длинных синих штифта коротким концом.\nЧёрные штифты вставьте в четыре угла и по бокам от середины сзади.",
+    "Stecke zwei lange blaue Stifte, kurzes Ende zuerst, neben die Mitte der vorderen Rahmenseite.\nStecke schwarze Stifte in die vier Ecken und neben die Mitte der hinteren Seite."
+   ],
+   "parts": "2780-0:6 6558-1:2"
+  },
+  {
+   "text": [
+    "Push six black pins in from behind: one into each end of the frame and two into the upper row of holes of each motor.",
+    "Skyv seks svarte pinner inn bakfra: én i hver ende av rammen og to i den øverste hullraden på hver motor.",
+    "Сзади вставьте шесть чёрных штифтов: по одному у каждого конца рамы и по два в верхний ряд отверстий каждого мотора.",
+    "Stecke von hinten sechs schwarze Stifte ein: je einen an jedem Ende des Rahmens und je zwei in die obere Lochreihe jedes Motors."
+   ],
+   "parts": "2780-0:6"
+  },
+  {
+   "text": [
+    "Put the grey cross block onto the two long blue pins, cross hole to the front.\nPush a 3L axle through it and through the top holes of both uprights.",
+    "Sett den grå kryssblokken på de to lange blå pinnene med krysshullet fremover.\nSkyv en 3L-aksel gjennom den og gjennom de øverste hullene i begge stolpene.",
+    "Наденьте серый переходник на два длинных синих штифта крестовым отверстием вперёд.\nПроденьте ось 3L через него и через верхние отверстия обеих стоек.",
+    "Stecke den grauen Kreuzblock auf die zwei langen blauen Stifte, Kreuzloch nach vorn.\nSchiebe eine 3L-Achse durch ihn und durch die obersten Löcher beider Streben."
+   ],
+   "parts": "4519-71:1 63869-71:1",
+   "detail": 3
+  },
+  {
+   "text": [
+    "Press a 3L beam onto the long blue pins, on top of the grey block.\nPress a T beam onto the three rear pins of each motor, stem up.",
+    "Trykk en 3L-bjelke på de lange blå pinnene, oppå den grå blokken.\nTrykk en T-bjelke på de tre pinnene bak på hver motor med stammen opp.",
+    "Наденьте балку 3L на длинные синие штифты поверх серого переходника.\nНа три задних штифта каждого мотора наденьте Т-образную балку ножкой вверх.",
+    "Drücke einen 3L-Träger auf die langen blauen Stifte, oben auf den grauen Block.\nDrücke einen T-Träger auf die drei hinteren Stifte jedes Motors, den Stiel nach oben."
+   ],
+   "parts": "32523-0:1 60484-0:2"
+  },
+  {
+   "text": [
+    "Press a 5L beam onto the two outer pins on each side of the frame.\nPush a black pin into its middle hole.",
+    "Trykk en 5L-bjelke på de to ytterste pinnene på hver side av rammen.\nSkyv en svart pinne ned i det midterste hullet.",
+    "На каждой стороне рамы наденьте балку 5L на два крайних штифта.\nВ её среднее отверстие вставьте чёрный штифт.",
+    "Drücke auf jeder Seite des Rahmens einen 5L-Träger auf die zwei äußeren Stifte.\nStecke einen schwarzen Stift in sein mittleres Loch."
+   ],
+   "parts": "2780-0:2 32316-0:2"
+  },
+  {
+   "text": [
+    "Push a red bush onto the short end of a 5.5L axle with stop.\nPush the long end from the inside through hole 3 from the rear of a 15L beam, up to the stop.",
+    "Skyv en rød bøssing på den korte enden av en 5,5L-aksel med stopp.\nSkyv den lange enden fra innsiden gjennom hull 3 bakfra i en 15L-bjelke, helt til stoppen.",
+    "Наденьте красную втулку на короткий конец оси 5,5L с упором.\nДлинный конец проденьте изнутри до упора через отверстие 3 сзади в балке 15L.",
+    "Schiebe eine rote Buchse auf das kurze Ende einer 5,5L-Achse mit Anschlag.\nSchiebe das lange Ende von innen bis zum Anschlag durch Loch 3 von hinten eines 15L-Trägers."
+   ],
+   "parts": "32209-72:1 32278-0:1 3713-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Press the beam onto the two blue pins of the left motor with its holes 1 and 2 from the rear.\nThe axle sticks out to the left.",
+    "Trykk bjelken på de to blå pinnene på venstre motor med hull 1 og 2 bakfra.\nAkselen stikker ut mot venstre.",
+    "Наденьте балку отверстиями 1 и 2 сзади на два синих штифта левого мотора.\nОсь выступает влево.",
+    "Drücke den Träger mit Loch 1 und 2 von hinten auf die zwei blauen Stifte des linken Motors.\nDie Achse ragt nach links heraus."
+   ],
+   "parts": ""
+  },
+  {
+   "text": [
+    "Build the front box on the table.\nHold a red 3L cross block flat at each end of a 5×11 frame, just inside the front bar.\nPush a 5L axle from the front through the frame and the block, no further.",
+    "Bygg frontkassen på bordet.\nHold en rød 3L-kryssblokk flatt ved hver ende av en 5×11-ramme, like innenfor den fremre siden.\nSkyv en 5L-aksel forfra gjennom rammen og blokken, ikke lenger.",
+    "Соберите на столе переднюю коробку.\nУ каждого конца рамы 5×11 сразу за передней стороной держите плоско красный переходник 3L.\nСпереди проденьте ось 5L через раму и переходник, но не дальше.",
+    "Baue den vorderen Kasten auf dem Tisch.\nHalte an jedem Ende eines 5×11-Rahmens einen roten 3L-Kreuzblock flach direkt hinter die vordere Seite.\nSchiebe eine 5L-Achse von vorn durch Rahmen und Block, nicht weiter."
+   ],
+   "parts": "32073-71:2 32184-4:2 64178-71:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Lay a 3L beam and a second red block beside the first one at each end.\nPush both axles home.\nAll blocks must swing up easily.",
+    "Legg en 3L-bjelke og en ny rød blokk ved siden av den første i hver ende.\nSkyv begge akslene helt inn.\nAlle blokkene skal lett kunne svinges opp.",
+    "С каждого конца положите рядом с первым переходником балку 3L и второй красный переходник.\nВдвиньте обе оси до конца.\nВсе блоки должны легко откидываться вверх.",
+    "Lege an jedem Ende einen 3L-Träger und einen zweiten roten Block neben den ersten.\nSchiebe beide Achsen ganz hinein.\nAlle Blöcke müssen sich leicht hochschwenken lassen."
+   ],
+   "parts": "32184-4:2 32523-0:2",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Push a black pin into the bottom hole and a blue axle pin, round end first, into the middle hole of a 3L beam.\nSlide two yellow half bushes onto the cross end.",
+    "Skyv en svart pinne inn i det nederste hullet og en blå akselpinne, den runde enden først, inn i det midterste hullet i en 3L-bjelke.\nSkyv to gule halvbøssinger på kryssenden.",
+    "Вставьте в нижнее отверстие балки 3L чёрный штифт, а в среднее синий осевой штифт круглым концом.\nНа крестовый конец наденьте две жёлтые полувтулки.",
+    "Stecke in das untere Loch eines 3L-Trägers einen schwarzen Stift und in das mittlere einen blauen Achsstift, rundes Ende zuerst.\nSchiebe zwei gelbe Halbbuchsen auf das Kreuzende."
+   ],
+   "parts": "2780-0:1 32123a-14:2 32523-0:1 43093-1:1"
+  },
+  {
+   "text": [
+    "Press the black pin from the inside into the middle hole of the front bar.\nThe half bushes lie on top of the bar.",
+    "Trykk den svarte pinnen fra innsiden inn i det midterste hullet i den fremre siden.\nHalvbøssingene ligger oppå rammen.",
+    "Вставьте чёрный штифт изнутри в среднее отверстие передней стороны рамы.\nПолувтулки лежат на раме.",
+    "Drücke den schwarzen Stift von innen in das mittlere Loch der vorderen Seite.\nDie Halbbuchsen liegen oben auf dem Rahmen."
+   ],
+   "parts": ""
+  },
+  {
+   "text": [
+    "Press two grey blocks with four pins together at a right angle.\nPush two grey pulleys onto the pins that point forward.",
+    "Trykk sammen to grå blokker med fire pinner i rett vinkel.\nSkyv to grå trinser på pinnene som peker fremover.",
+    "Соедините под прямым углом два серых блока с четырьмя штифтами.\nНа штифты, направленные вперёд, наденьте два серых шкива.",
+    "Drücke zwei graue Blöcke mit vier Stiften im rechten Winkel zusammen.\nSchiebe zwei graue Riemenscheiben auf die Stifte, die nach vorn zeigen."
+   ],
+   "parts": "4185a-71:2 48989-71:2"
+  },
+  {
+   "text": [
+    "Press the lower pins of the unit into the rear bar, into the holes beside its middle.\nThe pulleys stand between the two bars, close to the black beam.",
+    "Trykk de nedre pinnene på enheten ned i den bakre siden, i hullene ved siden av midten.\nTrinsene står mellom de to sidene, tett ved den svarte bjelken.",
+    "Вставьте нижние штифты узла в заднюю сторону рамы, в отверстия рядом с серединой.\nШкивы стоят между двумя сторонами вплотную к чёрной балке.",
+    "Drücke die unteren Stifte der Einheit in die hintere Seite, in die Löcher neben der Mitte.\nDie Scheiben stehen zwischen den beiden Seiten, dicht am schwarzen Träger."
+   ],
+   "parts": ""
+  },
+  {
+   "text": [
+    "Slide a grey pin holder, a red bush, a second holder and a second bush onto an 8L axle with stop, up to the stop.\nBuild two such axles.",
+    "Skyv en grå pinneholder, en rød bøssing, en ny holder og en ny bøssing på en 8L-aksel med stopp, helt inn til stoppen.\nBygg to slike aksler.",
+    "Наденьте на ось 8L с упором серый держатель со штифтами, красную втулку, второй держатель и вторую втулку вплотную к упору.\nСоберите две такие оси.",
+    "Schiebe einen grauen Stifthalter, eine rote Buchse, einen zweiten Halter und eine zweite Buchse auf eine 8L-Achse mit Anschlag, bis an den Anschlag.\nBaue zwei solche Achsen."
+   ],
+   "parts": "3713-4:4 55013-72:2 87082-71:4",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Press the lower pins of both axles into the front bar.\nThe stops meet in the middle, the long ends stick out on both sides.",
+    "Trykk de nedre pinnene på begge akslene ned i den fremre siden.\nStoppene møtes i midten, og de lange endene stikker ut på begge sider.",
+    "Вставьте нижние штифты обеих осей в переднюю сторону рамы.\nУпоры встречаются в середине, длинные концы выступают с двух сторон.",
+    "Drücke die unteren Stifte beider Achsen in die vordere Seite.\nDie Anschläge treffen sich in der Mitte, die langen Enden ragen auf beiden Seiten heraus."
+   ],
+   "parts": ""
+  },
+  {
+   "text": [
+    "Press the second 5×11 frame onto the upright pins from above.",
+    "Trykk den andre 5×11-rammen ned på de stående pinnene.",
+    "Сверху наденьте на вертикальные штифты вторую раму 5×11.",
+    "Drücke den zweiten 5×11-Rahmen von oben auf die aufrechten Stifte."
+   ],
+   "parts": "64178-71:1"
+  },
+  {
+   "text": [
+    "Swing the red and black blocks up between the frames.\nPush a 5L axle from behind through the upper frame and the blocks on each side.\nPush a long blue pin, long end first, into the middle hole of the upper front bar.",
+    "Sving de røde og svarte blokkene opp mellom rammene.\nSkyv en 5L-aksel bakfra gjennom den øvre rammen og blokkene på hver side.\nSkyv en lang blå pinne, den lange enden først, inn i det midterste hullet foran i den øvre rammen.",
+    "Поднимите красные и чёрные блоки между рамами.\nС каждой стороны проденьте сзади ось 5L через верхнюю раму и блоки.\nВ среднее отверстие верхней передней стороны вставьте длинный синий штифт длинным концом.",
+    "Schwenke die roten und schwarzen Blöcke zwischen die Rahmen hoch.\nSchiebe auf jeder Seite von hinten eine 5L-Achse durch den oberen Rahmen und die Blöcke.\nStecke einen langen blauen Stift, langes Ende zuerst, in das mittlere Loch der oberen vorderen Seite."
+   ],
+   "parts": "32073-71:2 6558-1:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Push black pins from outside into the middle holes of the four red blocks.\nPush two black pins into the rear bar of the upper frame from above, one hole in from each red block.",
+    "Skyv svarte pinner utenfra inn i midthullene på de fire røde blokkene.\nSkyv to svarte pinner ovenfra ned i den bakre siden av den øvre rammen, ett hull innenfor hver rød blokk.",
+    "Вставьте снаружи чёрные штифты в средние отверстия четырёх красных блоков.\nДва чёрных штифта вставьте сверху в заднюю сторону верхней рамы, на одно отверстие ближе к середине от красных блоков.",
+    "Stecke von außen schwarze Stifte in die mittleren Löcher der vier roten Blöcke.\nStecke zwei schwarze Stifte von oben in die hintere Seite des oberen Rahmens, je ein Loch weiter innen als der rote Block."
+   ],
+   "parts": "2780-0:6",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Slide the box against the long beam from the right.\nThe axle goes through hole 1 from the front, the black pins into holes 2 and 4.",
+    "Skyv kassen inn mot den lange bjelken fra høyre.\nAkselen går gjennom hull 1 forfra, de svarte pinnene inn i hull 2 og 4.",
+    "Придвиньте коробку справа к длинной балке.\nОсь проходит через отверстие 1 спереди, чёрные штифты входят в отверстия 2 и 4.",
+    "Schiebe den Kasten von rechts an den langen Träger.\nDie Achse geht durch Loch 1 von vorn, die schwarzen Stifte kommen in Loch 2 und 4."
+   ],
+   "parts": ""
+  },
+  {
+   "text": [
+    "Push a red bush onto the short end of a 5.5L axle with stop.\nPush the long end from the inside through hole 3 from the rear of a 15L beam, up to the stop.",
+    "Skyv en rød bøssing på den korte enden av en 5,5L-aksel med stopp.\nSkyv den lange enden fra innsiden gjennom hull 3 bakfra i en 15L-bjelke, helt til stoppen.",
+    "Наденьте красную втулку на короткий конец оси 5,5L с упором.\nДлинный конец проденьте изнутри до упора через отверстие 3 сзади в балке 15L.",
+    "Schiebe eine rote Buchse auf das kurze Ende einer 5,5L-Achse mit Anschlag.\nSchiebe das lange Ende von innen bis zum Anschlag durch Loch 3 von hinten eines 15L-Trägers."
+   ],
+   "parts": "32209-72:1 32278-0:1 3713-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Turn the model around.\nPress this beam on from the right.\nIt goes onto the two blue pins of the right motor, the two black pins of the box and the front axle.",
+    "Snu modellen.\nTrykk denne bjelken på fra høyre.\nDen går på de to blå pinnene på høyre motor, de to svarte pinnene på kassen og den fremre akselen.",
+    "Поверните модель.\nНаденьте эту балку справа.\nОна надевается на два синих штифта правого мотора, два чёрных штифта коробки и переднюю ось.",
+    "Drehe das Modell um.\nDrücke diesen Träger von rechts auf.\nEr kommt auf die zwei blauen Stifte des rechten Motors, die zwei schwarzen Stifte des Kastens und die vordere Achse."
+   ],
+   "parts": ""
+  },
+  {
+   "text": [
+    "Point the inner crank back.\nIn detail 1, push the long end of the tan axle through the rail into the hub.\nFit the 2L crank pointing down and insert the tan pin from outside.",
+    "La den indre sveiven peke bakover.\nPå bilde 1 skyver du den lange enden av den beige akselen gjennom sidebjelken og inn i navet.\nSett 2L-sveiven på med armen ned og skyv den beige pinnen inn fra utsiden.",
+    "Направьте внутренний кривошип назад.\nНа рисунке 1 вставьте длинный конец бежевой оси через боковую балку в ступицу.\nНаденьте кривошип 2L концом вниз и вставьте бежевый штифт снаружи.",
+    "Richte die innere Kurbel nach hinten.\nSchiebe wie in Bild 1 das lange Ende der beigen Achse durch den Seitenträger in die Nabe.\nSetze die 2L-Kurbel nach unten auf und stecke den beigen Stift von außen ein."
+   ],
+   "parts": "32556a-19:1 60483-0:1 99008-19:1",
+   "detail": 2
+  },
+  {
+   "text": [
+    "Point the inner crank back.\nIn detail 1, push the long end of the tan axle through the rail into the hub.\nFit the 2L crank pointing down and insert the tan pin from outside.",
+    "La den indre sveiven peke bakover.\nPå bilde 1 skyver du den lange enden av den beige akselen gjennom sidebjelken og inn i navet.\nSett 2L-sveiven på med armen ned og skyv den beige pinnen inn fra utsiden.",
+    "Направьте внутренний кривошип назад.\nНа рисунке 1 вставьте длинный конец бежевой оси через боковую балку в ступицу.\nНаденьте кривошип 2L концом вниз и вставьте бежевый штифт снаружи.",
+    "Richte die innere Kurbel nach hinten.\nSchiebe wie in Bild 1 das lange Ende der beigen Achse durch den Seitenträger in die Nabe.\nSetze die 2L-Kurbel nach unten auf und stecke den beigen Stift von außen ein."
+   ],
+   "parts": "32556a-19:1 60483-0:1 99008-19:1",
+   "detail": 2
+  },
+  {
+   "text": [
+    "Press two 15L beams onto the four upright pins, with holes 1 and 11 from the rear.\nPush black pins into holes 3 and 15 of each beam.\nThe front end is hole 15.",
+    "Trykk to 15L-bjelker på de fire stående pinnene, med hull 1 og 11 bakfra.\nSkyv svarte pinner ned i hull 3 og 15 i hver bjelke.\nDen fremre enden er hull 15.",
+    "Наденьте две балки 15L на четыре вертикальных штифта отверстиями 1 и 11 сзади.\nВ отверстия 3 и 15 каждой балки вставьте чёрные штифты.\nНа переднем конце находится отверстие 15.",
+    "Drücke zwei 15L-Träger auf die vier aufrechten Stifte, mit Loch 1 und 11 von hinten.\nStecke schwarze Stifte in Loch 3 und 15 jedes Trägers.\nDas vordere Ende ist Loch 15."
+   ],
+   "parts": "2780-0:4 32278-0:2"
+  },
+  {
+   "text": [
+    "Build the first rocker on the table.\nJoin the long arm to the 9L beam with the grey pin.\nInsert the ball pin from outside at the other end.",
+    "Bygg den første vippen på bordet.\nFest den lange armen til 9L-bjelken med den grå pinnen.\nSett inn kulepinnen utenfra i den andre enden.",
+    "Соберите первый рычаг на столе.\nСоедините длинное плечо с балкой 9L серым штифтом.\nС другого конца вставьте шаровой штифт снаружи.",
+    "Baue die erste Schwinge auf dem Tisch.\nVerbinde den langen Arm und den 9L-Träger mit dem grauen Stift.\nStecke am anderen Ende den Kugelstift von außen ein."
+   ],
+   "parts": "32526-0:1 3673-71:1 40490-0:1 6628-0:1"
+  },
+  {
+   "text": [
+    "Slide the corner of the L beam onto the rear axle on the right side.\nHole 6 of the 9L beam, counted from the grey pin, goes onto the tan crank pin.",
+    "Skyv hjørnet på L-bjelken inn på den bakre akselen på høyre side.\nHull 6 i 9L-bjelken, talt fra den grå pinnen, går på den beige sveivpinnen.",
+    "Наденьте угол Г-образной балки на заднюю ось с правой стороны.\nОтверстие 6 балки 9L, считая от серого штифта, надевается на бежевый палец кривошипа.",
+    "Schiebe die Ecke des L-Trägers auf die hintere Achse der rechten Seite.\nLoch 6 des 9L-Trägers, vom grauen Stift aus gezählt, kommt auf den beigen Kurbelstift."
+   ],
+   "parts": ""
+  },
+  {
+   "text": [
+    "Join the long arm, 3L and 9L beams with the tan pin.\nLink both straight beams at hole 3 with a black pin.\nInsert the ball pin from outside.",
+    "Fest den lange armen, 3L- og 9L-bjelken med den beige pinnen.\nKoble de rette bjelkene i hull 3 med en svart pinne.\nSett inn kulepinnen utenfra.",
+    "Соедините длинное плечо и балки 3L и 9L бежевым штифтом.\nСкрепите прямые балки чёрным штифтом в отверстии 3.\nВставьте шаровой штифт снаружи.",
+    "Verbinde den langen Arm und die Träger 3L und 9L mit dem beigen Stift.\nVerbinde die geraden Träger in Loch 3 mit einem schwarzen Stift.\nStecke den Kugelstift von außen ein."
+   ],
+   "parts": "2780-0:1 32523-0:1 32526-0:1 32556a-19:1 40490-0:1 6628-0:1"
+  },
+  {
+   "text": [
+    "Slide the corner of this L beam onto the front axle on the right side.\nHole 6 of the 9L beam goes onto the same crank pin, outside the first rocker.\nThe two rockers cross.",
+    "Skyv hjørnet på denne L-bjelken inn på den fremre akselen på høyre side.\nHull 6 i 9L-bjelken går på den samme sveivpinnen, utenfor den første vippen.\nDe to vippene krysser hverandre.",
+    "Наденьте угол этой Г-образной балки на переднюю ось с правой стороны.\nОтверстие 6 балки 9L надевается на тот же палец кривошипа снаружи первого рычага.\nРычаги перекрещиваются.",
+    "Schiebe die Ecke dieses L-Trägers auf die vordere Achse der rechten Seite.\nLoch 6 des 9L-Trägers kommt auf denselben Kurbelstift, außen vor die erste Schwinge.\nDie beiden Schwingen kreuzen sich."
+   ],
+   "parts": ""
+  },
+  {
+   "text": [
+    "Build the front right leg on the table.\nInsert the blue axle pin cross end first.\nAdd the black pins beside it and at the short end.",
+    "Bygg det fremre høyre beinet på bordet.\nSett inn den blå akselpinnen med kryssenden først.\nSett svarte pinner ved siden av den og i den korte enden.",
+    "Соберите на столе переднюю правую ногу.\nВставьте синий осевой штифт крестовым концом.\nВставьте чёрные штифты рядом и на конце короткого плеча.",
+    "Baue das vordere rechte Bein auf dem Tisch.\nStecke den blauen Achsstift mit dem Kreuzende zuerst ein.\nStecke schwarze Stifte daneben und ans kurze Ende."
+   ],
+   "parts": "2780-0:2 32140-0:1 43093-1:1"
+  },
+  {
+   "text": [
+    "Fit a 5L beam, with its two lowest holes.\nPress the end of the 7L beam onto the last pin.\nHold the loose 7L beam until step 44 locks it.",
+    "Fest en 5L-bjelke, med de to nederste hullene.\nTrykk enden av 7L-bjelken på den siste pinnen.\nHold den løse 7L-bjelken til du fester den i trinn 44.",
+    "Установите балку 5L, двумя нижними отверстиями.\nНаденьте конец балки 7L на последний штифт.\nПридерживайте свободную балку 7L до крепления на шаге 44.",
+    "Befestige einen 5L-Träger, mit den zwei untersten Löchern.\nDrücke das Ende des 7L-Trägers auf den letzten Stift.\nHalte den losen 7L-Träger bis zur Befestigung in Schritt 44."
+   ],
+   "parts": "32316-0:1 32524-0:1"
+  },
+  {
+   "text": [
+    "Turn the leg around.\nPush black pins into hole 3 of the 5L beam and into hole 5 of the 7L beam, counted from the foot.\nPush the last black pin into the top hole of the 5L beam.",
+    "Snu beinet.\nSkyv svarte pinner inn i hull 3 i 5L-bjelken og i hull 5 i 7L-bjelken, talt fra foten.\nSkyv den siste svarte pinnen inn i det øverste hullet i 5L-bjelken.",
+    "Поверните ногу.\nВставьте чёрные штифты в отверстие 3 балки 5L и в отверстие 5 балки 7L, считая от стопы.\nВставьте последний чёрный штифт в верхнее отверстие балки 5L.",
+    "Drehe das Bein um.\nStecke schwarze Stifte in Loch 3 des 5L-Trägers und in Loch 5 des 7L-Trägers, vom Fuß aus gezählt.\nStecke den letzten schwarzen Stift ins oberste Loch des 5L-Trägers."
+   ],
+   "parts": "2780-0:3"
+  },
+  {
+   "text": [
+    "Fit the 3L beam on the lower pins.\nInsert the axle with its half bush from inside the top hole.\nSlide the long arm onto the axle.",
+    "Fest 3L-bjelken på de nederste pinnene.\nFør akselen med halvbøssingen innenfra gjennom det øverste hullet.\nSkyv den lange armen inn på akselen.",
+    "Наденьте балку 3L на нижние штифты.\nИзнутри вставьте ось с полувтулкой в верхнее отверстие.\nНаденьте длинное плечо на ось.",
+    "Setze den 3L-Träger auf die unteren Stifte.\nSchiebe die Achse mit der Halbbuchse von innen durch das oberste Loch.\nSchiebe den langen Arm auf die Achse."
+   ],
+   "parts": "32123a-14:1 32271-0:1 32523-0:1 4519-71:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Turn the leg back and insert the blue axle pin cross end first.\nFit the black pin in hole 5 from the axle.\nInsert the red pin from outside at the bend.",
+    "Snu beinet tilbake og sett inn den blå akselpinnen med kryssenden først.\nSett den svarte pinnen i hull 5 fra akselen.\nSett den røde pinnen inn utenfra ved bøyen.",
+    "Поверните ногу обратно и вставьте синий осевой штифт крестовым концом.\nВставьте чёрный штифт в отверстие 5 от оси.\nНа изгибе вставьте красный штифт снаружи.",
+    "Drehe das Bein zurück und stecke den blauen Achsstift mit dem Kreuzende zuerst ein.\nStecke den schwarzen Stift in Loch 5 ab der Achse.\nSetze den roten Stift am Knick von außen ein."
+   ],
+   "parts": "2780-0:1 32054-4:1 43093-1:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Press the white panel onto the red and the black pin from the inside.\nIts wide end points up and forward.",
+    "Trykk den hvite skjermen på den røde og den svarte pinnen fra innsiden.\nDen brede enden peker opp og fremover.",
+    "Изнутри наденьте белую панель на красный и чёрный штифты.\nЕё широкий край смотрит вверх и вперёд.",
+    "Drücke die weiße Verkleidung von innen auf den roten und den schwarzen Stift.\nIhr breites Ende zeigt nach oben und vorn."
+   ],
+   "parts": "61071-15:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Insert the ball axle from outside into the long arm.\nInsert the blue axle pin cross end first into the short arm.\nPress the 2L beam onto the pin.",
+    "Sett kuleakselen inn utenfra i den lange armen.\nSett den blå akselpinnen inn i den korte armen med kryssenden først.\nTrykk 2L-bjelken på pinnen.",
+    "Вставьте ось с шариком снаружи в длинное плечо.\nВ короткое плечо вставьте синий осевой штифт крестовым концом.\nНаденьте балку 2L на штифт.",
+    "Setze die Kugelachse von außen in den langen Arm ein.\nStecke den blauen Achsstift mit dem Kreuzende zuerst in den kurzen Arm.\nDrücke den 2L-Träger auf den Stift."
+   ],
+   "parts": "2736-71:1 32271-0:1 43093-1:1 60483-0:1"
+  },
+  {
+   "text": [
+    "Press this arm onto the upper black pin of the leg, with the hole next to the ball.\nBoth arms must swing easily.",
+    "Trykk denne armen på den øverste svarte pinnen på beinet med hullet ved siden av kulen.\nBegge armene skal svinge lett.",
+    "Наденьте это плечо отверстием рядом с шариком на верхний чёрный штифт ноги.\nОба плеча должны легко качаться.",
+    "Drücke diesen Arm mit dem Loch neben der Kugel auf den oberen schwarzen Stift des Beins.\nBeide Arme müssen leicht schwingen."
+   ],
+   "parts": ""
+  },
+  {
+   "text": [
+    "Hang the leg on the front axle on the right side with the cross hole of its 2L beam.\nAt the same time press the blue pin into the short arm of the L beam on that axle.",
+    "Heng beinet på den fremre akselen på høyre side med krysshullet i 2L-bjelken.\nTrykk samtidig den blå pinnen inn i den korte armen på L-bjelken på den akselen.",
+    "Наденьте ногу крестовым отверстием балки 2L на переднюю ось с правой стороны.\nОдновременно вставьте синий штифт в короткое плечо Г-образной балки на этой оси.",
+    "Hänge das Bein mit dem Kreuzloch des 2L-Trägers auf die vordere Achse der rechten Seite.\nDrücke gleichzeitig den blauen Stift in den kurzen Arm des L-Trägers auf dieser Achse."
+   ],
+   "parts": "",
+   "detail": 2
+  },
+  {
+   "text": [
+    "Snap the ball link onto the grey ball of the leg and the black ball of the inner rocker.\nTurn the crank by hand through one full turn.\nThe leg must move freely.",
+    "Klikk kulestaget på den grå kulen på beinet og den svarte kulen på den indre vippen.\nDrei sveiven én hel runde for hånd.\nBeinet skal bevege seg fritt.",
+    "Защёлкните тягу на сером шарике ноги и чёрном шарике внутреннего рычага.\nПоверните кривошип рукой на полный оборот.\nНога должна двигаться свободно.",
+    "Raste die Kugelstange auf der grauen Kugel des Beins und der schwarzen Kugel der inneren Schwinge ein.\nDrehe die Kurbel von Hand einmal ganz herum.\nDas Bein muss sich frei bewegen."
+   ],
+   "parts": "32293-0:1"
+  },
+  {
+   "text": [
+    "Build the rear right leg on the table.\nInsert the blue axle pin cross end first.\nAdd the black pins beside it and at the short end.",
+    "Bygg det bakre høyre beinet på bordet.\nSett inn den blå akselpinnen med kryssenden først.\nSett svarte pinner ved siden av den og i den korte enden.",
+    "Соберите на столе заднюю правую ногу.\nВставьте синий осевой штифт крестовым концом.\nВставьте чёрные штифты рядом и на конце короткого плеча.",
+    "Baue das hintere rechte Bein auf dem Tisch.\nStecke den blauen Achsstift mit dem Kreuzende zuerst ein.\nStecke schwarze Stifte daneben und ans kurze Ende."
+   ],
+   "parts": "2780-0:2 32140-0:1 43093-1:1"
+  },
+  {
+   "text": [
+    "Fit a long bent beam, with holes 2 and 3 of its long arm, the bend at the top.\nPress the end of the 7L beam onto the last pin.\nHold the loose 7L beam until step 54 locks it.",
+    "Fest en lang bøyd bjelke, med hull 2 og 3 i den lange armen og bøyen øverst.\nTrykk enden av 7L-bjelken på den siste pinnen.\nHold den løse 7L-bjelken til du fester den i trinn 54.",
+    "Установите длинную изогнутую балку, отверстиями 2 и 3 длинного плеча, изгибом вверх.\nНаденьте конец балки 7L на последний штифт.\nПридерживайте свободную балку 7L до крепления на шаге 54.",
+    "Befestige einen langen gebogenen Träger, mit Loch 2 und 3 des langen Arms, die Biegung oben.\nDrücke das Ende des 7L-Trägers auf den letzten Stift.\nHalte den losen 7L-Träger bis zur Befestigung in Schritt 54."
+   ],
+   "parts": "32271-0:1 32524-0:1"
+  },
+  {
+   "text": [
+    "Turn the leg around.\nPush black pins into hole 4 of the bent beam and into hole 5 of the 7L beam, counted from the foot.\nPush the grey pin into hole 6 of the bent beam from the foot.",
+    "Snu beinet.\nSkyv svarte pinner inn i hull 4 i den bøyde bjelken og i hull 5 i 7L-bjelken, talt fra foten.\nSkyv den grå pinnen inn i hull 6 på den bøyde bjelken, telt fra foten.",
+    "Поверните ногу.\nВставьте чёрные штифты в отверстие 4 изогнутой балки и в отверстие 5 балки 7L, считая от стопы.\nВставьте серый штифт в отверстие 6 изогнутой балки, считая от стопы.",
+    "Drehe das Bein um.\nStecke schwarze Stifte in Loch 4 des gebogenen Trägers und in Loch 5 des 7L-Trägers, vom Fuß aus gezählt.\nStecke den grauen Stift in Loch 6 des gebogenen Trägers, vom Fuß aus gezählt."
+   ],
+   "parts": "2780-0:2 3673-71:1"
+  },
+  {
+   "text": [
+    "Fit the 3L beam on the lower pins.\nFrom inside, push the plain end of the studded 3L axle through the top of the 7L beam.\nSlide the long arm on, leaving the joint free to turn.",
+    "Sett 3L-bjelken på de nederste pinnene.\nSkyv den glatte enden av 3L-akselen med knott fra innsiden gjennom toppen av 7L-bjelken.\nSkyv den lange armen på slik at leddet kan dreie fritt.",
+    "Наденьте балку 3L на нижние штифты.\nИзнутри вставьте гладкий конец оси 3L с выступом в верхнее отверстие балки 7L.\nНаденьте длинный рычаг так, чтобы шарнир свободно вращался.",
+    "Setze den 3L-Träger auf die unteren Stifte.\nSchiebe das glatte Ende der 3L-Achse mit Noppe von innen durch das oberste Loch des 7L-Trägers.\nSchiebe den langen Arm so auf, dass sich das Gelenk frei dreht."
+   ],
+   "parts": "32271-0:1 32523-0:1 6587-28:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Insert the ball axle from outside into the long arm.\nPut a black pin at the bend.\nPress the 2L beam onto the pin.",
+    "Sett kuleakselen inn utenfra i den lange armen.\nSett en svart pinne i bøyen.\nTrykk 2L-bjelken på pinnen.",
+    "Вставьте ось с шариком снаружи в длинное плечо.\nНа изгибе вставьте чёрный штифт.\nНаденьте балку 2L на штифт.",
+    "Setze die Kugelachse von außen in den langen Arm ein.\nSetze einen schwarzen Stift am Knick ein.\nDrücke den 2L-Träger auf den Stift."
+   ],
+   "parts": "2736-71:1 2780-0:1 32271-0:1 60483-0:1"
+  },
+  {
+   "text": [
+    "Press this arm onto the grey pin of the leg, with the hole next to the ball.\nPush a blue axle pin from the inside, cross end first, into the end cross hole of the other upper arm.",
+    "Trykk denne armen på den grå pinnen på beinet med hullet ved siden av kulen.\nSkyv en blå akselpinne fra innsiden, kryssenden først, inn i krysshullet ytterst i den andre øvre armen.",
+    "Наденьте это плечо отверстием рядом с шариком на серый штифт ноги.\nВ крайнее крестовое отверстие другого верхнего плеча вставьте изнутри синий осевой штифт крестовым концом.",
+    "Drücke diesen Arm mit dem Loch neben der Kugel auf den grauen Stift des Beins.\nStecke einen blauen Achsstift von innen, Kreuzende zuerst, in das äußerste Kreuzloch des anderen oberen Arms."
+   ],
+   "parts": "43093-1:1"
+  },
+  {
+   "text": [
+    "Turn the model around.\nHang the leg on the rear axle on the right side with the cross hole of its 2L beam.\nAt the same time press the blue pin into the short arm of the L beam on that axle.",
+    "Snu modellen.\nHeng beinet på den bakre akselen på høyre side med krysshullet i 2L-bjelken.\nTrykk samtidig den blå pinnen inn i den korte armen på L-bjelken på den akselen.",
+    "Поверните модель.\nНаденьте ногу крестовым отверстием балки 2L на заднюю ось с правой стороны.\nОдновременно вставьте синий штифт в короткое плечо Г-образной балки на этой оси.",
+    "Drehe das Modell um.\nHänge das Bein mit dem Kreuzloch des 2L-Trägers auf die hintere Achse der rechten Seite.\nDrücke gleichzeitig den blauen Stift in den kurzen Arm des L-Trägers auf dieser Achse."
+   ],
+   "parts": ""
+  },
+  {
+   "text": [
+    "Snap the ball link onto the grey ball of the leg and the black ball of the outer rocker.\nTurn the crank by hand through one full turn.\nThe leg must move freely.",
+    "Klikk kulestaget på den grå kulen på beinet og den svarte kulen på den ytre vippen.\nDrei sveiven én hel runde for hånd.\nBeinet skal bevege seg fritt.",
+    "Защёлкните тягу на сером шарике ноги и чёрном шарике наружного рычага.\nПоверните кривошип рукой на полный оборот.\nНога должна двигаться свободно.",
+    "Raste die Kugelstange auf der grauen Kugel des Beins und der schwarzen Kugel der äußeren Schwinge ein.\nDrehe die Kurbel von Hand einmal ganz herum.\nDas Bein muss sich frei bewegen."
+   ],
+   "parts": "32293-0:1"
+  },
+  {
+   "text": [
+    "Build the first rocker on the table.\nJoin the long arm to the 9L beam with the grey pin.\nInsert the ball pin from outside at the other end.",
+    "Bygg den første vippen på bordet.\nFest den lange armen til 9L-bjelken med den grå pinnen.\nSett inn kulepinnen utenfra i den andre enden.",
+    "Соберите первый рычаг на столе.\nСоедините длинное плечо с балкой 9L серым штифтом.\nС другого конца вставьте шаровой штифт снаружи.",
+    "Baue die erste Schwinge auf dem Tisch.\nVerbinde den langen Arm und den 9L-Träger mit dem grauen Stift.\nStecke am anderen Ende den Kugelstift von außen ein."
+   ],
+   "parts": "32526-0:1 3673-71:1 40490-0:1 6628-0:1"
+  },
+  {
+   "text": [
+    "Turn the model around.\nSlide the corner of the L beam onto the rear axle on the left side.\nHole 6 of the 9L beam, counted from the grey pin, goes onto the tan crank pin.",
+    "Snu modellen.\nSkyv hjørnet på L-bjelken inn på den bakre akselen på venstre side.\nHull 6 i 9L-bjelken, talt fra den grå pinnen, går på den beige sveivpinnen.",
+    "Поверните модель.\nНаденьте угол Г-образной балки на заднюю ось с левой стороны.\nОтверстие 6 балки 9L, считая от серого штифта, надевается на бежевый палец кривошипа.",
+    "Drehe das Modell um.\nSchiebe die Ecke des L-Trägers auf die hintere Achse der linken Seite.\nLoch 6 des 9L-Trägers, vom grauen Stift aus gezählt, kommt auf den beigen Kurbelstift."
+   ],
+   "parts": ""
+  },
+  {
+   "text": [
+    "Join the long arm, 3L and 9L beams with the tan pin.\nLink both straight beams at hole 3 with a black pin.\nInsert the ball pin from outside.",
+    "Fest den lange armen, 3L- og 9L-bjelken med den beige pinnen.\nKoble de rette bjelkene i hull 3 med en svart pinne.\nSett inn kulepinnen utenfra.",
+    "Соедините длинное плечо и балки 3L и 9L бежевым штифтом.\nСкрепите прямые балки чёрным штифтом в отверстии 3.\nВставьте шаровой штифт снаружи.",
+    "Verbinde den langen Arm und die Träger 3L und 9L mit dem beigen Stift.\nVerbinde die geraden Träger in Loch 3 mit einem schwarzen Stift.\nStecke den Kugelstift von außen ein."
+   ],
+   "parts": "2780-0:1 32523-0:1 32526-0:1 32556a-19:1 40490-0:1 6628-0:1"
+  },
+  {
+   "text": [
+    "Slide the corner of this L beam onto the front axle on the left side.\nHole 6 of the 9L beam goes onto the same crank pin, outside the first rocker.\nThe two rockers cross.",
+    "Skyv hjørnet på denne L-bjelken inn på den fremre akselen på venstre side.\nHull 6 i 9L-bjelken går på den samme sveivpinnen, utenfor den første vippen.\nDe to vippene krysser hverandre.",
+    "Наденьте угол этой Г-образной балки на переднюю ось с левой стороны.\nОтверстие 6 балки 9L надевается на тот же палец кривошипа снаружи первого рычага.\nРычаги перекрещиваются.",
+    "Schiebe die Ecke dieses L-Trägers auf die vordere Achse der linken Seite.\nLoch 6 des 9L-Trägers kommt auf denselben Kurbelstift, außen vor die erste Schwinge.\nDie beiden Schwingen kreuzen sich."
+   ],
+   "parts": ""
+  },
+  {
+   "text": [
+    "Build the front left leg on the table.\nInsert the blue axle pin cross end first.\nAdd the black pins beside it and at the short end.",
+    "Bygg det fremre venstre beinet på bordet.\nSett inn den blå akselpinnen med kryssenden først.\nSett svarte pinner ved siden av den og i den korte enden.",
+    "Соберите на столе переднюю левую ногу.\nВставьте синий осевой штифт крестовым концом.\nВставьте чёрные штифты рядом и на конце короткого плеча.",
+    "Baue das vordere linke Bein auf dem Tisch.\nStecke den blauen Achsstift mit dem Kreuzende zuerst ein.\nStecke schwarze Stifte daneben und ans kurze Ende."
+   ],
+   "parts": "2780-0:2 32140-0:1 43093-1:1"
+  },
+  {
+   "text": [
+    "Fit a 5L beam, with its two lowest holes.\nPress the end of the 7L beam onto the last pin.\nHold the loose 7L beam until step 66 locks it.",
+    "Fest en 5L-bjelke, med de to nederste hullene.\nTrykk enden av 7L-bjelken på den siste pinnen.\nHold den løse 7L-bjelken til du fester den i trinn 66.",
+    "Установите балку 5L, двумя нижними отверстиями.\nНаденьте конец балки 7L на последний штифт.\nПридерживайте свободную балку 7L до крепления на шаге 66.",
+    "Befestige einen 5L-Träger, mit den zwei untersten Löchern.\nDrücke das Ende des 7L-Trägers auf den letzten Stift.\nHalte den losen 7L-Träger bis zur Befestigung in Schritt 66."
+   ],
+   "parts": "32316-0:1 32524-0:1"
+  },
+  {
+   "text": [
+    "Turn the leg around.\nPush black pins into hole 3 of the 5L beam and into hole 5 of the 7L beam, counted from the foot.\nPush the last black pin into the top hole of the 5L beam.",
+    "Snu beinet.\nSkyv svarte pinner inn i hull 3 i 5L-bjelken og i hull 5 i 7L-bjelken, talt fra foten.\nSkyv den siste svarte pinnen inn i det øverste hullet i 5L-bjelken.",
+    "Поверните ногу.\nВставьте чёрные штифты в отверстие 3 балки 5L и в отверстие 5 балки 7L, считая от стопы.\nВставьте последний чёрный штифт в верхнее отверстие балки 5L.",
+    "Drehe das Bein um.\nStecke schwarze Stifte in Loch 3 des 5L-Trägers und in Loch 5 des 7L-Trägers, vom Fuß aus gezählt.\nStecke den letzten schwarzen Stift ins oberste Loch des 5L-Trägers."
+   ],
+   "parts": "2780-0:3"
+  },
+  {
+   "text": [
+    "Fit the 3L beam on the lower pins.\nInsert the axle with its half bush from inside the top hole.\nSlide the long arm onto the axle.",
+    "Fest 3L-bjelken på de nederste pinnene.\nFør akselen med halvbøssingen innenfra gjennom det øverste hullet.\nSkyv den lange armen inn på akselen.",
+    "Наденьте балку 3L на нижние штифты.\nИзнутри вставьте ось с полувтулкой в верхнее отверстие.\nНаденьте длинное плечо на ось.",
+    "Setze den 3L-Träger auf die unteren Stifte.\nSchiebe die Achse mit der Halbbuchse von innen durch das oberste Loch.\nSchiebe den langen Arm auf die Achse."
+   ],
+   "parts": "32123a-14:1 32271-0:1 32523-0:1 4519-71:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Turn the leg back and insert the blue axle pin cross end first.\nFit the black pin in hole 5 from the axle.\nInsert the red pin from outside at the bend.",
+    "Snu beinet tilbake og sett inn den blå akselpinnen med kryssenden først.\nSett den svarte pinnen i hull 5 fra akselen.\nSett den røde pinnen inn utenfra ved bøyen.",
+    "Поверните ногу обратно и вставьте синий осевой штифт крестовым концом.\nВставьте чёрный штифт в отверстие 5 от оси.\nНа изгибе вставьте красный штифт снаружи.",
+    "Drehe das Bein zurück und stecke den blauen Achsstift mit dem Kreuzende zuerst ein.\nStecke den schwarzen Stift in Loch 5 ab der Achse.\nSetze den roten Stift am Knick von außen ein."
+   ],
+   "parts": "2780-0:1 32054-4:1 43093-1:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Press the white panel onto the red and the black pin from the inside.\nIts wide end points up and forward.",
+    "Trykk den hvite skjermen på den røde og den svarte pinnen fra innsiden.\nDen brede enden peker opp og fremover.",
+    "Изнутри наденьте белую панель на красный и чёрный штифты.\nЕё широкий край смотрит вверх и вперёд.",
+    "Drücke die weiße Verkleidung von innen auf den roten und den schwarzen Stift.\nIhr breites Ende zeigt nach oben und vorn."
+   ],
+   "parts": "61070-15:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Insert the ball axle from outside into the long arm.\nInsert the blue axle pin cross end first into the short arm.\nPress the 2L beam onto the pin.",
+    "Sett kuleakselen inn utenfra i den lange armen.\nSett den blå akselpinnen inn i den korte armen med kryssenden først.\nTrykk 2L-bjelken på pinnen.",
+    "Вставьте ось с шариком снаружи в длинное плечо.\nВ короткое плечо вставьте синий осевой штифт крестовым концом.\nНаденьте балку 2L на штифт.",
+    "Setze die Kugelachse von außen in den langen Arm ein.\nStecke den blauen Achsstift mit dem Kreuzende zuerst in den kurzen Arm.\nDrücke den 2L-Träger auf den Stift."
+   ],
+   "parts": "2736-71:1 32271-0:1 43093-1:1 60483-0:1"
+  },
+  {
+   "text": [
+    "Press this arm onto the upper black pin of the leg, with the hole next to the ball.\nBoth arms must swing easily.",
+    "Trykk denne armen på den øverste svarte pinnen på beinet med hullet ved siden av kulen.\nBegge armene skal svinge lett.",
+    "Наденьте это плечо отверстием рядом с шариком на верхний чёрный штифт ноги.\nОба плеча должны легко качаться.",
+    "Drücke diesen Arm mit dem Loch neben der Kugel auf den oberen schwarzen Stift des Beins.\nBeide Arme müssen leicht schwingen."
+   ],
+   "parts": ""
+  },
+  {
+   "text": [
+    "Hang the leg on the front axle on the left side with the cross hole of its 2L beam.\nAt the same time press the blue pin into the short arm of the L beam on that axle.",
+    "Heng beinet på den fremre akselen på venstre side med krysshullet i 2L-bjelken.\nTrykk samtidig den blå pinnen inn i den korte armen på L-bjelken på den akselen.",
+    "Наденьте ногу крестовым отверстием балки 2L на переднюю ось с левой стороны.\nОдновременно вставьте синий штифт в короткое плечо Г-образной балки на этой оси.",
+    "Hänge das Bein mit dem Kreuzloch des 2L-Trägers auf die vordere Achse der linken Seite.\nDrücke gleichzeitig den blauen Stift in den kurzen Arm des L-Trägers auf dieser Achse."
+   ],
+   "parts": ""
+  },
+  {
+   "text": [
+    "Snap the ball link onto the grey ball of the leg and the black ball of the inner rocker.\nTurn the crank by hand through one full turn.\nThe leg must move freely.",
+    "Klikk kulestaget på den grå kulen på beinet og den svarte kulen på den indre vippen.\nDrei sveiven én hel runde for hånd.\nBeinet skal bevege seg fritt.",
+    "Защёлкните тягу на сером шарике ноги и чёрном шарике внутреннего рычага.\nПоверните кривошип рукой на полный оборот.\nНога должна двигаться свободно.",
+    "Raste die Kugelstange auf der grauen Kugel des Beins und der schwarzen Kugel der inneren Schwinge ein.\nDrehe die Kurbel von Hand einmal ganz herum.\nDas Bein muss sich frei bewegen."
+   ],
+   "parts": "32293-0:1"
+  },
+  {
+   "text": [
+    "Build the rear left leg on the table.\nInsert the blue axle pin cross end first.\nAdd the black pins beside it and at the short end.",
+    "Bygg det bakre venstre beinet på bordet.\nSett inn den blå akselpinnen med kryssenden først.\nSett svarte pinner ved siden av den og i den korte enden.",
+    "Соберите на столе заднюю левую ногу.\nВставьте синий осевой штифт крестовым концом.\nВставьте чёрные штифты рядом и на конце короткого плеча.",
+    "Baue das hintere linke Bein auf dem Tisch.\nStecke den blauen Achsstift mit dem Kreuzende zuerst ein.\nStecke schwarze Stifte daneben und ans kurze Ende."
+   ],
+   "parts": "2780-0:2 32140-0:1 43093-1:1"
+  },
+  {
+   "text": [
+    "Fit a long bent beam, with holes 2 and 3 of its long arm, the bend at the top.\nPress the end of the 7L beam onto the last pin.\nHold the loose 7L beam until step 76 locks it.",
+    "Fest en lang bøyd bjelke, med hull 2 og 3 i den lange armen og bøyen øverst.\nTrykk enden av 7L-bjelken på den siste pinnen.\nHold den løse 7L-bjelken til du fester den i trinn 76.",
+    "Установите длинную изогнутую балку, отверстиями 2 и 3 длинного плеча, изгибом вверх.\nНаденьте конец балки 7L на последний штифт.\nПридерживайте свободную балку 7L до крепления на шаге 76.",
+    "Befestige einen langen gebogenen Träger, mit Loch 2 und 3 des langen Arms, die Biegung oben.\nDrücke das Ende des 7L-Trägers auf den letzten Stift.\nHalte den losen 7L-Träger bis zur Befestigung in Schritt 76."
+   ],
+   "parts": "32271-0:1 32524-0:1"
+  },
+  {
+   "text": [
+    "Turn the leg around.\nPush black pins into hole 4 of the bent beam and into hole 5 of the 7L beam, counted from the foot.\nPush the grey pin into hole 6 of the bent beam from the foot.",
+    "Snu beinet.\nSkyv svarte pinner inn i hull 4 i den bøyde bjelken og i hull 5 i 7L-bjelken, talt fra foten.\nSkyv den grå pinnen inn i hull 6 på den bøyde bjelken, telt fra foten.",
+    "Поверните ногу.\nВставьте чёрные штифты в отверстие 4 изогнутой балки и в отверстие 5 балки 7L, считая от стопы.\nВставьте серый штифт в отверстие 6 изогнутой балки, считая от стопы.",
+    "Drehe das Bein um.\nStecke schwarze Stifte in Loch 4 des gebogenen Trägers und in Loch 5 des 7L-Trägers, vom Fuß aus gezählt.\nStecke den grauen Stift in Loch 6 des gebogenen Trägers, vom Fuß aus gezählt."
+   ],
+   "parts": "2780-0:2 3673-71:1"
+  },
+  {
+   "text": [
+    "Fit the 3L beam on the lower pins.\nFrom inside, push the plain end of the studded 3L axle through the top of the 7L beam.\nSlide the long arm on, leaving the joint free to turn.",
+    "Sett 3L-bjelken på de nederste pinnene.\nSkyv den glatte enden av 3L-akselen med knott fra innsiden gjennom toppen av 7L-bjelken.\nSkyv den lange armen på slik at leddet kan dreie fritt.",
+    "Наденьте балку 3L на нижние штифты.\nИзнутри вставьте гладкий конец оси 3L с выступом в верхнее отверстие балки 7L.\nНаденьте длинный рычаг так, чтобы шарнир свободно вращался.",
+    "Setze den 3L-Träger auf die unteren Stifte.\nSchiebe das glatte Ende der 3L-Achse mit Noppe von innen durch das oberste Loch des 7L-Trägers.\nSchiebe den langen Arm so auf, dass sich das Gelenk frei dreht."
+   ],
+   "parts": "32271-0:1 32523-0:1 6587-28:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Insert the ball axle from outside into the long arm.\nPut a black pin at the bend.\nPress the 2L beam onto the pin.",
+    "Sett kuleakselen inn utenfra i den lange armen.\nSett en svart pinne i bøyen.\nTrykk 2L-bjelken på pinnen.",
+    "Вставьте ось с шариком снаружи в длинное плечо.\nНа изгибе вставьте чёрный штифт.\nНаденьте балку 2L на штифт.",
+    "Setze die Kugelachse von außen in den langen Arm ein.\nSetze einen schwarzen Stift am Knick ein.\nDrücke den 2L-Träger auf den Stift."
+   ],
+   "parts": "2736-71:1 2780-0:1 32271-0:1 60483-0:1"
+  },
+  {
+   "text": [
+    "Press this arm onto the grey pin of the leg, with the hole next to the ball.\nPush a blue axle pin from the inside, cross end first, into the end cross hole of the other upper arm.",
+    "Trykk denne armen på den grå pinnen på beinet med hullet ved siden av kulen.\nSkyv en blå akselpinne fra innsiden, kryssenden først, inn i krysshullet ytterst i den andre øvre armen.",
+    "Наденьте это плечо отверстием рядом с шариком на серый штифт ноги.\nВ крайнее крестовое отверстие другого верхнего плеча вставьте изнутри синий осевой штифт крестовым концом.",
+    "Drücke diesen Arm mit dem Loch neben der Kugel auf den grauen Stift des Beins.\nStecke einen blauen Achsstift von innen, Kreuzende zuerst, in das äußerste Kreuzloch des anderen oberen Arms."
+   ],
+   "parts": "43093-1:1"
+  },
+  {
+   "text": [
+    "Turn the model around.\nHang the leg on the rear axle on the left side with the cross hole of its 2L beam.\nAt the same time press the blue pin into the short arm of the L beam on that axle.",
+    "Snu modellen.\nHeng beinet på den bakre akselen på venstre side med krysshullet i 2L-bjelken.\nTrykk samtidig den blå pinnen inn i den korte armen på L-bjelken på den akselen.",
+    "Поверните модель.\nНаденьте ногу крестовым отверстием балки 2L на заднюю ось с левой стороны.\nОдновременно вставьте синий штифт в короткое плечо Г-образной балки на этой оси.",
+    "Drehe das Modell um.\nHänge das Bein mit dem Kreuzloch des 2L-Trägers auf die hintere Achse der linken Seite.\nDrücke gleichzeitig den blauen Stift in den kurzen Arm des L-Trägers auf dieser Achse."
+   ],
+   "parts": ""
+  },
+  {
+   "text": [
+    "Snap the ball link onto the grey ball of the leg and the black ball of the outer rocker.\nTurn the crank by hand through one full turn.\nThe leg must move freely.",
+    "Klikk kulestaget på den grå kulen på beinet og den svarte kulen på den ytre vippen.\nDrei sveiven én hel runde for hånd.\nBeinet skal bevege seg fritt.",
+    "Защёлкните тягу на сером шарике ноги и чёрном шарике наружного рычага.\nПоверните кривошип рукой на полный оборот.\nНога должна двигаться свободно.",
+    "Raste die Kugelstange auf der grauen Kugel des Beins und der schwarzen Kugel der äußeren Schwinge ein.\nDrehe die Kurbel von Hand einmal ganz herum.\nDas Bein muss sich frei bewegen."
+   ],
+   "parts": "32293-0:1"
+  },
+  {
+   "text": [
+    "Turn the model around.\nPush the red pins one hole into the lower corners of the frame.\nStand it in front of the T beams and push both pins home.",
+    "Snu modellen.\nSkyv de røde pinnene ett hull inn i de nedre hjørnene av rammen.\nSett den foran T-bjelkene og skyv begge pinnene helt inn.",
+    "Поверните модель.\nВставьте красные штифты в нижние углы рамы на одно отверстие.\nПоставьте раму перед Т-образными балками и вдвиньте оба штифта до упора.",
+    "Drehe das Modell um.\nSchiebe die roten Stifte ein Loch tief in die unteren Rahmenecken.\nStelle den Rahmen vor die T-Träger und schiebe beide Stifte ganz hinein."
+   ],
+   "parts": "32054-4:2 64179-71:1",
+   "detail": 2
+  },
+  {
+   "text": [
+    "Fit the rechargeable battery or 6 AA batteries.\nFace the screen towards the head.\nPress the EV3 down onto all four pins.",
+    "Sett inn det oppladbare batteriet eller 6 AA-batterier.\nVend skjermen mot hodet.\nTrykk EV3 ned på alle fire pinnene.",
+    "Установите аккумулятор или 6 батареек AA.\nПоверните блок экраном к голове.\nПрижмите EV3 к четырём штифтам.",
+    "Setze den Akku oder 6 AA-Batterien ein.\nRichte das Display zum Kopf.\nDrücke den EV3 auf alle vier Stifte."
+   ],
+   "parts": "95646-15:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Run a 35 cm cable from B over the EV3.\nPass it beside the grey frame to the left motor.\nConnected cables look pale or are left out.",
+    "Før en 35 cm-kabel fra B over EV3.\nFør den langs den grå rammen til venstre motor.\nTilkoblede kabler er bleke eller skjult.",
+    "Проведите кабель 35 см от B над EV3.\nПроложите его рядом с серой рамой к левому мотору.\nПодключённые кабели показаны бледно или скрыты.",
+    "Führe ein 35-cm-Kabel von B über den EV3.\nFühre es neben dem grauen Rahmen zum linken Motor.\nAngeschlossene Kabel sind blass oder ausgeblendet."
+   ],
+   "parts": "11146-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Run a 35 cm cable from C over the EV3.\nPass it beside the grey frame to the right motor.\nConnected cables look pale or are left out.",
+    "Før en 35 cm-kabel fra C over EV3.\nFør den langs den grå rammen til høyre motor.\nTilkoblede kabler er bleke eller skjult.",
+    "Проведите кабель 35 см от C над EV3.\nПроложите его рядом с серой рамой к правому мотору.\nПодключённые кабели показаны бледно или скрыты.",
+    "Führe ein 35-cm-Kabel von C über den EV3.\nFühre es neben dem grauen Rahmen zum rechten Motor.\nAngeschlossene Kabel sind blass oder ausgeblendet."
+   ],
+   "parts": "11146-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Plug a 25 cm cable into the touch sensor under the robot.\nRun it up through the grey frame to port 1, nearest the USB side.",
+    "Koble en 25 cm-kabel til trykksensoren under roboten.\nFør den opp gjennom den grå rammen til port 1, nærmest USB-siden.",
+    "Подключите кабель 25 см к датчику касания под роботом.\nПроведите его вверх через серую раму к порту 1 со стороны USB.",
+    "Stecke ein 25-cm-Kabel in den Berührungssensor unter dem Roboter.\nFühre es durch den grauen Rahmen hoch zu Anschluss 1 an der USB-Seite."
+   ],
+   "parts": "11145-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Turn the model around.\nRun the 50 cm cable from A over the EV3 and down through the grey frame.\nLeave the plug under the belly for step 154.",
+    "Snu modellen.\nFør 50 cm-kabelen fra A over EV3 og ned gjennom den grå rammen.\nLa pluggen ligge under magen til trinn 154.",
+    "Поверните модель.\nПроведите кабель 50 см от A над EV3 и вниз через серую раму.\nОставьте штекер под животом до шага 154.",
+    "Drehe das Modell um.\nFühre das 50-cm-Kabel von A über den EV3 und durch den grauen Rahmen nach unten.\nLass den Stecker bis Schritt 154 unter dem Bauch."
+   ],
+   "parts": "11147-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Turn the model around.\nInsert the black pin from outside the short arm.\nHold the beam inside the right post and push the red pin through the post into hole 3.",
+    "Snu modellen.\nSett den svarte pinnen inn fra utsiden av den korte armen.\nHold bjelken innenfor den høyre stolpen og skyv den røde pinnen gjennom stolpen inn i hull 3.",
+    "Поверните модель.\nВставьте чёрный штифт снаружи в короткое плечо.\nДержите балку с внутренней стороны правой стойки и вставьте красный штифт через стойку в отверстие 3.",
+    "Drehe das Modell um.\nStecke den schwarzen Stift von außen in den kurzen Arm.\nHalte den Träger innen am rechten Pfosten und schiebe den roten Stift durch den Pfosten in Loch 3."
+   ],
+   "parts": "2780-0:1 32054-4:1 32140-0:1",
+   "detail": 2
+  },
+  {
+   "text": [
+    "Turn the model around.\nInsert the black pin from outside the short arm.\nHold the beam inside the left post and push the red pin through the post into hole 3.",
+    "Snu modellen.\nSett den svarte pinnen inn fra utsiden av den korte armen.\nHold bjelken innenfor den venstre stolpen og skyv den røde pinnen gjennom stolpen inn i hull 3.",
+    "Поверните модель.\nВставьте чёрный штифт снаружи в короткое плечо.\nДержите балку с внутренней стороны левой стойки и вставьте красный штифт через стойку в отверстие 3.",
+    "Drehe das Modell um.\nStecke den schwarzen Stift von außen in den kurzen Arm.\nHalte den Träger innen am linken Pfosten und schiebe den roten Stift durch den Pfosten in Loch 3."
+   ],
+   "parts": "2780-0:1 32054-4:1 32140-0:1",
+   "detail": 2
+  },
+  {
+   "text": [
+    "Turn the model around.\nHold the bent beam between the L beams, bend up.\nSlide the 9L axle through from the right and centre it.",
+    "Snu modellen.\nHold den bøyde bjelken mellom L-bjelkene med bøyen opp.\nSkyv 9L-akselen gjennom fra høyre og sentrer den.",
+    "Поверните модель.\nДержите балку между Г-образными балками изгибом вверх.\nВставьте ось 9L справа и выровняйте концы.",
+    "Drehe das Modell um.\nHalte den gebogenen Träger mit dem Knick nach oben zwischen die L-Träger.\nSchiebe die 9L-Achse von rechts durch und richte sie mittig aus."
+   ],
+   "parts": "32348-0:1 60485-71:1",
+   "detail": 2
+  },
+  {
+   "text": [
+    "Centre a 3L axle in the red 1×2 block.\nFit a red pin by its stop and a 1×3 block on each end.\nInsert the blue axle pins cross end first.",
+    "Sentrer en 3L-aksel i den røde 1×2-blokken.\nFest en rød pinne med stoppen og en 1×3-blokk på hver ende.\nSett inn de blå akselpinnene med kryssenden først.",
+    "Выровняйте ось 3L в красном блоке 1×2.\nНа каждый конец наденьте красный штифт упором к оси и блок 1×3.\nВставьте синие осевые штифты крестовым концом.",
+    "Zentriere eine 3L-Achse im roten 1×2-Block.\nStecke auf jedes Ende einen roten Stift mit dem Anschlag zuerst und einen 1×3-Block.\nSetze die blauen Achsstifte mit dem Kreuzende zuerst ein."
+   ],
+   "parts": "32054-4:2 42003-4:2 43093-1:2 4519-71:1 6536-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Press the two blue pins from behind into the posts of the grey frame, into hole 3 from the top.\nThe red bridge lies behind the top of the frame.",
+    "Trykk de to blå pinnene bakfra inn i stolpene på den grå rammen, i hull 3 ovenfra.\nDen røde broen ligger bak toppen av rammen.",
+    "Вставьте сзади два синих штифта в стойки серой рамы, в отверстие 3 сверху.\nКрасный мостик находится за верхом рамы.",
+    "Drücke die zwei blauen Stifte von hinten in die Pfosten des grauen Rahmens, in Loch 3 von oben.\nDie rote Brücke liegt hinter der Oberseite des Rahmens."
+   ],
+   "parts": "",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Prepare a 13L beam for the right side of the tail.\nPush long blue pins, long end first, from the left into holes 3 and 5 from the top.\nPush black pins from the left into holes 10 and 13.",
+    "Gjør klar en 13L-bjelke til høyre side av halen.\nSkyv lange blå pinner, den lange enden først, fra venstre inn i hull 3 og 5 ovenfra.\nSkyv svarte pinner fra venstre inn i hull 10 og 13.",
+    "Подготовьте балку 13L для правой стороны хвоста.\nСлева вставьте длинные синие штифты длинным концом в отверстия 3 и 5 сверху.\nСлева вставьте чёрные штифты в отверстия 10 и 13.",
+    "Bereite einen 13L-Träger für die rechte Seite des Schwanzes vor.\nStecke lange blaue Stifte, langes Ende zuerst, von links in Loch 3 und 5 von oben.\nStecke schwarze Stifte von links in Loch 10 und 13."
+   ],
+   "parts": "2780-0:2 41239-0:1 6558-1:2"
+  },
+  {
+   "text": [
+    "Turn the model around.\nPress hole 1 of the beam onto the black pin behind the right post of the grey frame.\nThe beam hangs down and back.",
+    "Snu modellen.\nTrykk hull 1 i bjelken på den svarte pinnen bak den høyre stolpen på den grå rammen.\nBjelken henger ned og bakover.",
+    "Поверните модель.\nНаденьте балку отверстием 1 на чёрный штифт за правой стойкой серой рамы.\nБалка свисает вниз и назад.",
+    "Drehe das Modell um.\nDrücke Loch 1 des Trägers auf den schwarzen Stift hinter dem rechten Pfosten des grauen Rahmens.\nDer Träger hängt nach unten und hinten."
+   ],
+   "parts": ""
+  },
+  {
+   "text": [
+    "Press a 5L beam onto each side of a grey block with four pins, with holes 2 and 4.",
+    "Trykk en 5L-bjelke på hver side av en grå blokk med fire pinner, med hull 2 og 4.",
+    "Наденьте с двух сторон серого блока с четырьмя штифтами по балке 5L отверстиями 2 и 4.",
+    "Drücke auf jede Seite eines grauen Blocks mit vier Stiften einen 5L-Träger, mit Loch 2 und 4."
+   ],
+   "parts": "32316-0:2 48989-71:1"
+  },
+  {
+   "text": [
+    "Press this unit from the left onto the two long blue pins, with holes 1 and 3 of the 5L beam.\nKeep the cables in front of it.",
+    "Trykk denne enheten fra venstre på de to lange blå pinnene, med hull 1 og 3 i 5L-bjelken.\nHold kablene foran den.",
+    "Наденьте этот узел слева на два длинных синих штифта отверстиями 1 и 3 балки 5L.\nКабели проходят перед ним.",
+    "Drücke diese Einheit von links auf die zwei langen blauen Stifte, mit Loch 1 und 3 des 5L-Trägers.\nHalte die Kabel davor."
+   ],
+   "parts": ""
+  },
+  {
+   "text": [
+    "Insert the 5L axle at the top and the 3L axle at the bottom.\nPush the blue pin into hole 7 at the bend, short end first.",
+    "Sett 5L-akselen øverst og 3L-akselen nederst.\nSett den blå pinnen i hull 7 ved knekken, kort ende først.",
+    "Сверху вставьте ось 5L, снизу ось 3L.\nВставьте синий штифт коротким концом в отверстие 7 на изгибе.",
+    "Stecke oben die 5L-Achse und unten die 3L-Achse ein.\nSetze den blauen Stift am Knick in Loch 7 ein, kurzes Ende zuerst."
+   ],
+   "parts": "32009-0:1 32073-71:1 4519-71:1 6558-1:1",
+   "detail": 2
+  },
+  {
+   "text": [
+    "Fit the bush on the 5L axle and the 13L beam on the blue pin.\nPush a blue pin through the slot, short end first.\nFit the 7L beam on this pin, hole 4 on the 3L axle.",
+    "Sett bøssingen på 5L-akselen og 13L-bjelken på den blå pinnen.\nSkyv en blå pinne gjennom sporet, kort ende først.\nSett 7L-bjelken på denne pinnen, hull 4 på 3L-akselen.",
+    "Наденьте втулку на ось 5L и балку 13L на синий штифт.\nВставьте в прорезь синий штифт коротким концом.\nНаденьте на него балку 7L, отверстием 4 на ось 3L.",
+    "Stecke die Buchse auf die 5L-Achse und den 13L-Träger auf den blauen Stift.\nSchiebe einen blauen Stift durch den Schlitz, kurzes Ende zuerst.\nSetze den 7L-Träger auf diesen Stift, Loch 4 auf die 3L-Achse."
+   ],
+   "parts": "32524-0:1 3713-4:1 41239-0:1 6558-1:1",
+   "detail": 2
+  },
+  {
+   "text": [
+    "Close the tip with a second double-bent beam.\nIt goes onto both axles and both blue pins.",
+    "Lukk tuppen med en ny dobbeltbøyd bjelke.\nDen går på begge akslene og begge de blå pinnene.",
+    "Закройте кончик второй балкой с двумя изгибами.\nОна надевается на обе оси и оба синих штифта.",
+    "Schließe die Spitze mit einem zweiten doppelt gebogenen Träger.\nEr kommt auf beide Achsen und beide blauen Stifte."
+   ],
+   "parts": "32009-0:1",
+   "detail": 2
+  },
+  {
+   "text": [
+    "Press the tip from the left onto the right tail beam.\nThe 5L axle goes into hole 9, the two black pins into the double-bent beam.\nThe free 13L beam stands up behind the grey block.",
+    "Trykk tuppen fra venstre på den høyre halebjelken.\n5L-akselen går inn i hull 9, og de to svarte pinnene går inn i den dobbeltbøyde bjelken.\nDen løse 13L-bjelken står opp bak den grå blokken.",
+    "Наденьте кончик слева на правую балку хвоста.\nОсь 5L входит в отверстие 9, два чёрных штифта входят в балку с двумя изгибами.\nСвободная балка 13L стоит за серым блоком.",
+    "Drücke die Spitze von links auf den rechten Schwanzträger.\nDie 5L-Achse kommt in Loch 9, die zwei schwarzen Stifte kommen in den doppelt gebogenen Träger.\nDer freie 13L-Träger steht hinter dem grauen Block nach oben."
+   ],
+   "parts": ""
+  },
+  {
+   "text": [
+    "Turn the model around.\nPush two long blue pins, short end first, into holes 1 and 3 of the left 5L beam.\nPush black pins into holes 2 and 5 of the left double-bent beam.",
+    "Snu modellen.\nSkyv to lange blå pinner, den korte enden først, inn i hull 1 og 3 i den venstre 5L-bjelken.\nSkyv svarte pinner inn i hull 2 og 5 i den venstre dobbeltbøyde bjelken.",
+    "Поверните модель.\nВставьте два длинных синих штифта коротким концом в отверстия 1 и 3 левой балки 5L.\nВставьте чёрные штифты в отверстия 2 и 5 левой балки с двумя изгибами.",
+    "Drehe das Modell um.\nStecke zwei lange blaue Stifte, kurzes Ende zuerst, in Loch 1 und 3 des linken 5L-Trägers.\nStecke schwarze Stifte in Loch 2 und 5 des linken doppelt gebogenen Trägers."
+   ],
+   "parts": "2780-0:2 6558-1:2"
+  },
+  {
+   "text": [
+    "Fit the left 13L beam.\nHole 1 goes on the black pin and hole 9 on the axle.\nUse holes 3, 5, 10 and 13 for the other pins.",
+    "Sett på den venstre 13L-bjelken.\nSett hull 1 på den svarte pinnen og hull 9 på akselen.\nBruk hull 3, 5, 10 og 13 til de andre pinnene.",
+    "Установите левую балку 13L.\nНаденьте её отверстием 1 на чёрный штифт и отверстием 9 на ось.\nОстальные штифты входят в отверстия 3, 5, 10 и 13.",
+    "Setze den linken 13L-Träger auf.\nLoch 1 kommt auf den schwarzen Stift und Loch 9 auf die Achse.\nNimm für die anderen Stifte Loch 3, 5, 10 und 13."
+   ],
+   "parts": "41239-0:1"
+  },
+  {
+   "text": [
+    "Press a long white panel onto the two long blue pins on each side of the tail.\nThe tips point down.",
+    "Trykk et langt hvitt panel på de to lange blå pinnene på hver side av halen.\nSpissene peker ned.",
+    "С каждой стороны хвоста наденьте длинную белую панель на два длинных синих штифта.\nОстрые концы смотрят вниз.",
+    "Drücke auf jeder Seite des Schwanzes eine lange weiße Verkleidung auf die zwei langen blauen Stifte.\nDie Spitzen zeigen nach unten."
+   ],
+   "parts": "64393-15:1 64681-15:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Centre the 3L axle in the cross hole at the end of the bent beam, one stud on each side.\nPush the blue pins in from the left, long end first.\nUse the hole above the axle and holes 1, 4 and 6 from the top of the middle beam.",
+    "Sentrer 3L-akselen i krysshullet i enden av den bøyde bjelken med én knott på hver side.\nSett inn de blå pinnene fra venstre, lang ende først.\nBruk hullet over akselen og hull 1, 4 og 6 ovenfra i midtbjelken.",
+    "Вставьте ось 3L в крестовое отверстие на конце изогнутой балки, оставив по одному модулю с каждой стороны.\nВставьте синие штифты слева длинным концом.\nИспользуйте отверстие над осью и отверстия 1, 4 и 6 сверху в средней балке.",
+    "Setze die 3L-Achse mittig ins Kreuzloch am Ende des gebogenen Trägers, auf jeder Seite steht eine Noppe über.\nStecke die blauen Stifte von links ein, langes Ende zuerst.\nNimm das Loch über der Achse und Loch 1, 4 und 6 von oben im mittleren Träger."
+   ],
+   "parts": "4519-71:1 6558-1:4",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Press long white panels from both sides onto the two lower long pins of the middle beam.\nThe tips point down.",
+    "Trykk lange hvite paneler fra begge sider på de to nederste lange pinnene i den midterste bjelken.\nSpissene peker ned.",
+    "С двух сторон наденьте длинные белые панели на два нижних длинных штифта средней балки.\nОстрые концы смотрят вниз.",
+    "Drücke lange weiße Verkleidungen von beiden Seiten auf die zwei unteren langen Stifte des mittleren Trägers.\nDie Spitzen zeigen nach unten."
+   ],
+   "parts": "64393-15:1 64681-15:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Press short white panels from both sides onto the 3L axle and the two pins beside it.\nThey lock the middle beam to the bent beam and overlap the long panels.",
+    "Trykk korte hvite paneler fra begge sider på 3L-akselen og de to pinnene ved siden av.\nDe låser den midterste bjelken til den bøyde bjelken og overlapper de lange panelene.",
+    "С двух сторон наденьте короткие белые панели на ось 3L и два соседних штифта.\nОни скрепляют среднюю балку с изогнутой и перекрывают длинные панели.",
+    "Drücke kurze weiße Verkleidungen von beiden Seiten auf die 3L-Achse und die zwei Stifte daneben.\nSie verbinden den mittleren Träger mit dem gebogenen Träger und überlappen die langen Verkleidungen."
+   ],
+   "parts": "64391-15:1 64683-15:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Slide the red 1×2 block onto the left end of the axle.\nFit three black pins on the EV3.\nInsert both blue axle pins from above, round end first.",
+    "Skyv den røde 1×2-blokken på venstre akselende.\nSett tre svarte pinner i EV3.\nSett inn begge de blå akselpinnene ovenfra med rund ende først.",
+    "Наденьте красный блок 1×2 на левый конец оси.\nВставьте три чёрных штифта в EV3.\nВставьте оба синих осевых штифта сверху круглым концом.",
+    "Schiebe den roten 1×2-Block auf das linke Achsende.\nSetze drei schwarze Stifte in den EV3.\nStecke beide blauen Achsstifte von oben ein, rundes Ende zuerst."
+   ],
+   "parts": "2780-0:3 43093-1:2 6536-4:1"
+  },
+  {
+   "text": [
+    "Slide a red 3L cross block onto the end of the 9L axle.\nPush a blue axle pin, cross end first, into its front end.\nPut a white tooth on each blue pin on top of the frame, the tips pointing back.",
+    "Skyv en rød 3L-kryssblokk på enden av 9L-akselen.\nSkyv en blå akselpinne, kryssenden først, inn i den fremre enden.\nSett en hvit tann på hver blå pinne på toppen av rammen med spissene bakover.",
+    "Наденьте красный переходник 3L на конец оси 9L.\nВ его передний конец вставьте синий осевой штифт крестовым концом.\nНа каждый синий штифт на верху рамы наденьте белый зуб остриём назад.",
+    "Schiebe einen roten 3L-Kreuzblock auf das Ende der 9L-Achse.\nStecke einen blauen Achsstift, Kreuzende zuerst, in sein vorderes Ende.\nSetze auf jeden blauen Stift oben am Rahmen einen weißen Zahn, die Spitzen nach hinten."
+   ],
+   "parts": "32184-4:1 41669-15:2 43093-1:1"
+  },
+  {
+   "text": [
+    "Press a 5L beam onto the blue pin and the lowest black pin in the EV3.",
+    "Trykk en 5L-bjelke på den blå pinnen og den nederste svarte pinnen i EV3.",
+    "Наденьте балку 5L на синий штифт и нижний чёрный штифт в EV3.",
+    "Drücke einen 5L-Träger auf den blauen Stift und den untersten schwarzen Stift im EV3."
+   ],
+   "parts": "32316-0:1"
+  },
+  {
+   "text": [
+    "Insert both blue pins into the short panel, short end first.\nAdd the red block and the long panel.\nSecure the red tooth with the 2L axle.",
+    "Sett begge de blå pinnene i det korte panelet med kort ende først.\nSett på den røde blokken og det lange panelet.\nFest den røde tannen med 2L-akselen.",
+    "Вставьте оба синих штифта в короткую панель коротким концом.\nНаденьте красный блок и длинную панель.\nЗакрепите красный зуб осью 2L.",
+    "Stecke beide blauen Stifte mit dem kurzen Ende zuerst in die kurze Verkleidung.\nSetze den roten Block und die lange Verkleidung auf.\nBefestige den roten Zahn mit der 2L-Achse."
+   ],
+   "parts": "32062-4:1 41669-4:1 42003-4:1 64391-15:1 64681-15:1 6558-1:2"
+  },
+  {
+   "text": [
+    "Press the flank onto the two upper black pins in the EV3.\nThe long tip points to the tail.",
+    "Trykk flanken på de to øvre svarte pinnene i EV3.\nDen lange spissen peker mot halen.",
+    "Наденьте боковину на два верхних чёрных штифта в EV3.\nДлинный острый конец смотрит к хвосту.",
+    "Drücke die Flanke auf die zwei oberen schwarzen Stifte im EV3.\nDie lange Spitze zeigt zum Schwanz."
+   ],
+   "parts": ""
+  },
+  {
+   "text": [
+    "Turn the model around.\nDo the same on the right side of the EV3.\nSlide a red 1×2 cross block onto the 9L axle and push three black pins into the EV3.",
+    "Snu modellen.\nGjør det samme på høyre side av EV3.\nSkyv en rød 1×2 kryssblokk på 9L-akselen og tre svarte pinner inn i EV3.",
+    "Поверните модель.\nТо же сделайте справа от EV3.\nНаденьте красный переходник 1×2 на ось 9L и вставьте в EV3 три чёрных штифта.",
+    "Drehe das Modell um.\nMache dasselbe auf der rechten Seite des EV3.\nSchiebe einen roten 1×2-Kreuzblock auf die 9L-Achse und stecke drei schwarze Stifte in den EV3."
+   ],
+   "parts": "2780-0:3 6536-4:1"
+  },
+  {
+   "text": [
+    "Slide a red 3L cross block onto the end of the 9L axle.\nPush a blue axle pin, cross end first, into its front end.",
+    "Skyv en rød 3L-kryssblokk på enden av 9L-akselen.\nSkyv en blå akselpinne, kryssenden først, inn i den fremre enden.",
+    "Наденьте красный переходник 3L на конец оси 9L.\nВ его передний конец вставьте синий осевой штифт крестовым концом.",
+    "Schiebe einen roten 3L-Kreuzblock auf das Ende der 9L-Achse.\nStecke einen blauen Achsstift, Kreuzende zuerst, in sein vorderes Ende."
+   ],
+   "parts": "32184-4:1 43093-1:1"
+  },
+  {
+   "text": [
+    "Press a 5L beam onto the blue pin and the lowest black pin in the EV3.",
+    "Trykk en 5L-bjelke på den blå pinnen og den nederste svarte pinnen i EV3.",
+    "Наденьте балку 5L на синий штифт и нижний чёрный штифт в EV3.",
+    "Drücke einen 5L-Träger auf den blauen Stift und den untersten schwarzen Stift im EV3."
+   ],
+   "parts": "32316-0:1"
+  },
+  {
+   "text": [
+    "Insert both blue pins into the long panel, short end first.\nAdd the red block and the short panel.\nSecure the red tooth with the 2L axle.",
+    "Sett begge de blå pinnene i det lange panelet med kort ende først.\nSett på den røde blokken og det korte panelet.\nFest den røde tannen med 2L-akselen.",
+    "Вставьте оба синих штифта в длинную панель коротким концом.\nНаденьте красный блок и короткую панель.\nЗакрепите красный зуб осью 2L.",
+    "Stecke beide blauen Stifte mit dem kurzen Ende zuerst in die lange Verkleidung.\nSetze den roten Block und die kurze Verkleidung auf.\nBefestige den roten Zahn mit der 2L-Achse."
+   ],
+   "parts": "32062-4:1 41669-4:1 42003-4:1 64393-15:1 64683-15:1 6558-1:2"
+  },
+  {
+   "text": [
+    "Press the flank onto the two upper black pins in the EV3.\nThe long tip points to the tail.",
+    "Trykk flanken på de to øvre svarte pinnene i EV3.\nDen lange spissen peker mot halen.",
+    "Наденьте боковину на два верхних чёрных штифта в EV3.\nДлинный острый конец смотрит к хвосту.",
+    "Drücke die Flanke auf die zwei oberen schwarzen Stifte im EV3.\nDie lange Spitze zeigt zum Schwanz."
+   ],
+   "parts": ""
+  },
+  {
+   "text": [
+    "Build the head on the table, the ears of the medium motor up.\nPush blue axle pins, cross end first, into the two outer cross holes of the black fork.\nPress the round ends into the motor, beside the red hub.",
+    "Bygg hodet på bordet med ørene på den mellomstore motoren opp.\nSkyv blå akselpinner, kryssenden først, inn i de to ytre krysshullene i den svarte gaffelen.\nTrykk de runde endene inn i motoren, på hver side av det røde navet.",
+    "Соберите голову на столе, проушины среднего мотора вверху.\nВ два крайних крестовых отверстия чёрной вилки вставьте синие осевые штифты крестовым концом.\nКруглые концы вставьте в мотор по бокам от красной ступицы.",
+    "Baue den Kopf auf dem Tisch, die Ohren des mittleren Motors oben.\nStecke blaue Achsstifte, Kreuzende zuerst, in die zwei äußeren Kreuzlöcher der schwarzen Gabel.\nDrücke die runden Enden neben der roten Nabe in den Motor."
+   ],
+   "parts": "43093-1:2 87408-0:1 99455-15:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Push a 3L axle through the fork into the red hub.\nSlide on the small tan bevel gear, teeth forward, and a yellow half bush.",
+    "Skyv en 3L-aksel gjennom gaffelen inn i det røde navet.\nSkyv på det lille beige koniske tannhjulet med tennene fremover og en gul halvbøssing.",
+    "Проденьте ось 3L через вилку в красную ступицу.\nНаденьте малую бежевую коническую шестерню зубьями вперёд и жёлтую полувтулку.",
+    "Schiebe eine 3L-Achse durch die Gabel in die rote Nabe.\nSchiebe das kleine beige Kegelrad, Zähne nach vorn, und eine gelbe Halbbuchse auf."
+   ],
+   "parts": "32123a-14:1 4519-71:1 6589-19:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Hold a yellow half bush inside the right cheek of the fork.\nPush a 5L axle from the right through the cheek and the bush, no further.",
+    "Hold en gul halvbøssing innenfor det høyre kinnet på gaffelen.\nSkyv en 5L-aksel fra høyre gjennom kinnet og bøssingen, ikke lenger.",
+    "Держите жёлтую полувтулку у правой щеки вилки изнутри.\nПроденьте справа ось 5L через щеку и втулку, но не дальше.",
+    "Halte eine gelbe Halbbuchse innen an die rechte Wange der Gabel.\nSchiebe eine 5L-Achse von rechts durch Wange und Buchse, nicht weiter."
+   ],
+   "parts": "32073-71:1 32123a-14:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Bring the long bent beam, the lower jaw, into the fork from the front, bend up.\nPush the axle on through the cross hole at its end.",
+    "Før den lange bøyde bjelken, underkjeven, inn i gaffelen forfra med bøyen opp.\nSkyv akselen videre gjennom krysshullet i enden av den.",
+    "Введите в вилку спереди длинную изогнутую балку, нижнюю челюсть, изгибом вверх.\nВдвиньте ось дальше через крестовое отверстие на её конце.",
+    "Führe den langen gebogenen Träger, den Unterkiefer, von vorn in die Gabel, die Biegung nach oben.\nSchiebe die Achse weiter durch das Kreuzloch an seinem Ende."
+   ],
+   "parts": "32271-0:1"
+  },
+  {
+   "text": [
+    "Put the larger tan gear between the jaw and the left cheek, its teeth in the small gear.\nPush the axle home through the gear and the left cheek.\nThe jaw must turn with the gear.",
+    "Sett det større beige tannhjulet mellom kjeven og det venstre kinnet med tennene i det lille tannhjulet.\nSkyv akselen helt inn gjennom tannhjulet og det venstre kinnet.\nKjeven skal følge tannhjulet rundt.",
+    "Поставьте большую бежевую шестерню между челюстью и левой щекой так, чтобы её зубья вошли в малую шестерню.\nВдвиньте ось до конца через шестерню и левую щеку.\nЧелюсть должна поворачиваться вместе с шестернёй.",
+    "Setze das größere beige Zahnrad zwischen Kiefer und linke Wange, die Zähne im kleinen Zahnrad.\nSchiebe die Achse ganz durch das Zahnrad und die linke Wange.\nDer Kiefer muss sich mit dem Zahnrad drehen."
+   ],
+   "parts": "32198a-19:1",
+   "detail": 2
+  },
+  {
+   "text": [
+    "Press a red 3L cross block onto each end of the axle.\nBoth point forward along the jaw.",
+    "Trykk en rød 3L-kryssblokk på hver ende av akselen.\nBegge peker fremover langs kjeven.",
+    "На каждый конец оси наденьте красный переходник 3L.\nОба смотрят вперёд вдоль челюсти.",
+    "Drücke auf jedes Ende der Achse einen roten 3L-Kreuzblock.\nBeide zeigen nach vorn, am Kiefer entlang."
+   ],
+   "parts": "32184-4:2"
+  },
+  {
+   "text": [
+    "Hold a red 3L cross block on each side of the jaw.\nPush a 5L axle through hole 5 of the jaw and a 3L axle through hole 7 at the bend.\nBoth go through the end holes of the red blocks.",
+    "Hold en rød 3L-kryssblokk på hver side av kjeven.\nSkyv en 5L-aksel gjennom hull 5 i kjeven og en 3L-aksel gjennom hull 7 ved bøyen.\nBegge går gjennom endehullene i de røde blokkene.",
+    "Держите с каждой стороны челюсти по красному переходнику 3L.\nПроденьте ось 5L через отверстие 5 челюсти, а ось 3L через отверстие 7 у изгиба.\nОбе проходят через крайние отверстия красных переходников.",
+    "Halte auf jede Seite des Kiefers einen roten 3L-Kreuzblock.\nSchiebe eine 5L-Achse durch Loch 5 des Kiefers und eine 3L-Achse durch Loch 7 an der Biegung.\nBeide gehen durch die Endlöcher der roten Blöcke."
+   ],
+   "parts": "32073-71:1 32184-4:2 4519-71:1",
+   "detail": 2
+  },
+  {
+   "text": [
+    "Press a red tooth onto each end of the 5L axle, tips forward.\nPush black pins from above into the middle holes of the inner red blocks.\nPush a 3L axle through the cross hole at the tip of the jaw.",
+    "Trykk en rød tann på hver ende av 5L-akselen med spissene fremover.\nSkyv svarte pinner ovenfra ned i midthullene på de indre røde blokkene.\nSkyv en 3L-aksel gjennom krysshullet i spissen av kjeven.",
+    "На каждый конец оси 5L наденьте красный зуб остриём вперёд.\nСверху вставьте чёрные штифты в средние отверстия внутренних красных переходников.\nПроденьте ось 3L через крестовое отверстие на конце челюсти.",
+    "Drücke auf jedes Ende der 5L-Achse einen roten Zahn, die Spitzen nach vorn.\nStecke schwarze Stifte von oben in die mittleren Löcher der inneren roten Blöcke.\nSchiebe eine 3L-Achse durch das Kreuzloch an der Kieferspitze."
+   ],
+   "parts": "2780-0:2 41669-4:2 4519-71:1",
+   "detail": 2
+  },
+  {
+   "text": [
+    "Push a black ball pin into the round hole of each red 1×2 cross block.\nPress the blocks onto the ends of the front axle, the balls pointing up and back.",
+    "Skyv en svart kulepinne inn i det runde hullet i hver røde 1×2 kryssblokk.\nTrykk blokkene på endene av den fremre akselen med kulene opp og bakover.",
+    "Вставьте чёрный штифт с шариком в круглое отверстие каждого красного переходника 1×2.\nНаденьте переходники на концы передней оси шариками вверх и назад.",
+    "Stecke einen schwarzen Kugelstift in das runde Loch jedes roten 1×2-Kreuzblocks.\nDrücke die Blöcke auf die Enden der vorderen Achse, die Kugeln nach oben und hinten."
+   ],
+   "parts": "6536-4:2 6628-0:2"
+  },
+  {
+   "text": [
+    "Insert two black pins from inside each T beam.\nInsert the third from outside at the end of the stem.\nFit both beams with the stems forward.",
+    "Sett inn to svarte pinner fra innsiden av hver T-bjelke.\nSett den tredje i enden av stammen utenfra.\nFest begge bjelkene med stammen fremover.",
+    "Вставьте по два чёрных штифта изнутри в каждую Т-образную балку.\nТретий вставьте снаружи в конец ножки.\nУстановите обе балки ножками вперёд.",
+    "Setze je zwei schwarze Stifte von innen in jeden T-Träger ein.\nSetze den dritten von außen in das Stegende ein.\nBefestige beide Träger mit den Stegen nach vorn."
+   ],
+   "parts": "2780-0:6 60484-0:2",
+   "detail": 2
+  },
+  {
+   "text": [
+    "Hold the grey cross block between the ears of the motor.\nPush a 5L axle through the middle cross holes of the ears and the block.\nPush a long blue pin, long end first, from the front into the middle hole of the block.",
+    "Hold den grå kryssblokken mellom ørene på motoren.\nSkyv en 5L-aksel gjennom de midterste krysshullene i ørene og blokken.\nSkyv en lang blå pinne, den lange enden først, forfra inn i det midterste hullet i blokken.",
+    "Держите серый переходник между проушинами мотора.\nПроденьте ось 5L через средние крестовые отверстия проушин и переходник.\nСпереди вставьте длинный синий штифт длинным концом в среднее отверстие переходника.",
+    "Halte den grauen Kreuzblock zwischen die Ohren des Motors.\nSchiebe eine 5L-Achse durch die mittleren Kreuzlöcher der Ohren und den Block.\nStecke einen langen blauen Stift, langes Ende zuerst, von vorn in das mittlere Loch des Blocks."
+   ],
+   "parts": "32073-71:1 63869-71:1 6558-1:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Stand the red blocks on the blue pin, 1×3 behind and 3L in front.\nPush both 3L axles through the motor tabs and lower cross holes.",
+    "Sett de røde blokkene på høykant på den blå pinnen, 1×3 bak og 3L foran.\nSkyv begge 3L-akslene gjennom motorfestene og de nedre krysshullene.",
+    "Поставьте красные блоки вертикально на синий штифт, 1×3 сзади и 3L спереди.\nВставьте обе оси 3L через ушки мотора и нижние крестовые отверстия.",
+    "Setze die roten Blöcke hochkant auf den blauen Stift, 1×3 hinten und 3L vorn.\nSchiebe beide 3L-Achsen durch die Motorlaschen und die unteren Kreuzlöcher."
+   ],
+   "parts": "32184-4:1 42003-4:1 4519-71:2",
+   "detail": 3
+  },
+  {
+   "text": [
+    "Push a blue axle pin, cross end first, into the end of each grey connector.\nPress the connectors onto the ends of the 5L axle, the blue pins pointing back.",
+    "Skyv en blå akselpinne, kryssenden først, inn i enden av hvert grå koblingsstykke.\nTrykk stykkene på endene av 5L-akselen med de blå pinnene bakover.",
+    "Вставьте синий осевой штифт крестовым концом в торец каждого серого соединителя.\nНаденьте соединители на концы оси 5L синими штифтами назад.",
+    "Stecke einen blauen Achsstift, Kreuzende zuerst, in das Ende jedes grauen Verbinders.\nDrücke die Verbinder auf die Enden der 5L-Achse, die blauen Stifte nach hinten."
+   ],
+   "parts": "32039-71:2 43093-1:2",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Push a black 6L axle through the top cross hole of the front red block.\nIt sticks out equally on both sides.",
+    "Skyv en svart 6L-aksel gjennom det øverste krysshullet i den fremre røde blokken.\nDen stikker like langt ut på begge sider.",
+    "Проденьте чёрную ось 6L через верхнее крестовое отверстие переднего красного переходника.\nОна выступает одинаково с двух сторон.",
+    "Schiebe eine schwarze 6L-Achse durch das obere Kreuzloch des vorderen roten Blocks.\nSie ragt auf beiden Seiten gleich weit heraus."
+   ],
+   "parts": "3706-0:1"
+  },
+  {
+   "text": [
+    "Build the left cheek on the table.\nPin a 3×5 L beam outside a double-bent beam, with black pins in holes 3 and 5 of the double-bent beam.\nPin a 9L beam to its inner side, hole 7 on a black pin in hole 6.",
+    "Bygg det venstre kinnet på bordet.\nFest en 3×5 L-bjelke utenpå en dobbeltbøyd bjelke med svarte pinner i hull 3 og 5 i den dobbeltbøyde bjelken.\nFest en 9L-bjelke på innsiden med hull 7 på en svart pinne i hull 6.",
+    "Соберите на столе левую щеку.\nСнаружи к балке с двумя изгибами закрепите Г-образную балку 3×5 чёрными штифтами в отверстиях 3 и 5.\nИзнутри закрепите балку 9L отверстием 7 на чёрном штифте в отверстии 6.",
+    "Baue die linke Wange auf dem Tisch.\nBefestige einen 3×5-L-Träger außen an einem doppelt gebogenen Träger, mit schwarzen Stiften in Loch 3 und 5 des doppelt gebogenen Trägers.\nBefestige innen einen 9L-Träger mit Loch 7 auf einem schwarzen Stift in Loch 6."
+   ],
+   "parts": "2780-0:3 32009-0:1 32526-0:1 40490-0:1"
+  },
+  {
+   "text": [
+    "Press the cheek on from the left.\nThe black 6L axle goes through the 9L beam and hole 2 of the double-bent beam.\nThe black pin of the T beam goes into the end of the L beam.",
+    "Trykk kinnet på fra venstre.\nDen svarte 6L-akselen går gjennom 9L-bjelken og hull 2 i den dobbeltbøyde bjelken.\nDen svarte pinnen på T-bjelken går inn i enden av L-bjelken.",
+    "Наденьте щеку слева.\nЧёрная ось 6L проходит через балку 9L и отверстие 2 балки с двумя изгибами.\nЧёрный штифт Т-образной балки входит в конец Г-образной балки.",
+    "Drücke die Wange von links an.\nDie schwarze 6L-Achse geht durch den 9L-Träger und Loch 2 des doppelt gebogenen Trägers.\nDer schwarze Stift des T-Trägers kommt in das Ende des L-Trägers."
+   ],
+   "parts": ""
+  },
+  {
+   "text": [
+    "Push three long blue pins, short end first, from the right into holes 4, 6 and 9 of the 9L beam, counted from the back.",
+    "Skyv tre lange blå pinner, den korte enden først, fra høyre inn i hull 4, 6 og 9 i 9L-bjelken, talt bakfra.",
+    "Справа вставьте три длинных синих штифта коротким концом в отверстия 4, 6 и 9 балки 9L, считая сзади.",
+    "Stecke drei lange blaue Stifte, kurzes Ende zuerst, von rechts in Loch 4, 6 und 9 des 9L-Trägers, von hinten gezählt."
+   ],
+   "parts": "6558-1:3"
+  },
+  {
+   "text": [
+    "Hold the red blocks against both sides of the 5L beam.\nCentre the upper 5L axle in hole 3, one stud out on each side.\nCentre the lower 6L axle with 1½ studs out on each side.",
+    "Hold de røde blokkene på hver side av 5L-bjelken.\nSentrer den øvre 5L-akselen i hull 3 med én knott ut på hver side.\nSentrer den nedre 6L-akselen med 1½ knott ut på hver side.",
+    "Прижмите красные блоки к балке 5L с обеих сторон.\nВставьте верхнюю ось 5L в отверстие 3, оставив по одному модулю с обеих сторон.\nНа нижней оси 6L оставьте по 1½ модуля с обеих сторон.",
+    "Halte die roten Blöcke an beide Seiten des 5L-Trägers.\nZentriere die obere 5L-Achse in Loch 3 mit einer Noppe Überstand je Seite.\nLass die untere 6L-Achse auf beiden Seiten 1½ Noppen überstehen."
+   ],
+   "parts": "32073-71:1 32184-4:2 32316-0:1 3706-0:1",
+   "detail": 3
+  },
+  {
+   "text": [
+    "Push three long blue pins, short end first, into a 3L beam.\nPress it onto the 5L beam so that two pins go through holes 4 and 5.",
+    "Skyv tre lange blå pinner, den korte enden først, inn i en 3L-bjelke.\nTrykk den på 5L-bjelken slik at to pinner går gjennom hull 4 og 5.",
+    "Вставьте три длинных синих штифта коротким концом в балку 3L.\nПрижмите её к балке 5L так, чтобы два штифта прошли через отверстия 4 и 5.",
+    "Stecke drei lange blaue Stifte, kurzes Ende zuerst, in einen 3L-Träger.\nDrücke ihn so an den 5L-Träger, dass zwei Stifte durch Loch 4 und 5 gehen."
+   ],
+   "parts": "32523-0:1 6558-1:3",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Put both white claws on the third pin, points up.\nClose with a second 3L beam.",
+    "Sett begge de hvite klørne på den tredje pinnen med spissene opp.\nLukk med en ny 3L-bjelke.",
+    "На третий штифт наденьте оба белых когтя остриём вверх.\nЗакройте второй балкой 3L.",
+    "Setze beide weißen Krallen auf den dritten Stift, die Spitzen nach oben.\nSchließe mit einem zweiten 3L-Träger."
+   ],
+   "parts": "32523-0:1 98347-15:2",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Turn the head around.\nFit the red teeth pointing down.\nFrom the right, press the snout onto the front pin and the 6L axle into the lower bend.",
+    "Snu hodet.\nSett på de røde tennene med spissene ned.\nFra høyre trykker du snuten på den fremre pinnen og 6L-akselen inn i den nedre bøyen.",
+    "Поверните голову.\nНаденьте красные зубы остриём вниз.\nСправа наденьте морду на передний штифт и вставьте ось 6L в нижний изгиб.",
+    "Drehe den Kopf um.\nSetze die roten Zähne mit den Spitzen nach unten auf.\nDrücke die Schnauze von rechts auf den vorderen Stift und die 6L-Achse in den unteren Knick."
+   ],
+   "parts": "41669-4:2",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Turn the head around.\nSlide the infrared sensor onto the two rear blue pins, its black window to the front.",
+    "Snu hodet.\nSkyv den infrarøde sensoren inn på de to bakre blå pinnene med det svarte vinduet fremover.",
+    "Поверните голову.\nНаденьте инфракрасный датчик на два задних синих штифта чёрным окном вперёд.",
+    "Drehe den Kopf um.\nSchiebe den Infrarotsensor auf die zwei hinteren blauen Stifte, das schwarze Fenster nach vorn."
+   ],
+   "parts": "95654-15:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Press a second 9L beam onto the black axle and the three blue pins.\nPush a black pin into hole 7, counted from the back.",
+    "Trykk en ny 9L-bjelke på den svarte akselen og de tre blå pinnene.\nSkyv en svart pinne inn i hull 7, talt bakfra.",
+    "Наденьте вторую балку 9L на чёрную ось и три синих штифта.\nВставьте чёрный штифт в отверстие 7, считая сзади.",
+    "Drücke einen zweiten 9L-Träger auf die schwarze Achse und die drei blauen Stifte.\nStecke einen schwarzen Stift in Loch 7, von hinten gezählt."
+   ],
+   "parts": "2780-0:1 40490-0:1"
+  },
+  {
+   "text": [
+    "Press a double-bent beam onto the black pin and both black axles.\nPush black pins into its holes 3 and 5, counted from the back.",
+    "Trykk en dobbeltbøyd bjelke på den svarte pinnen og begge de svarte akslene.\nSkyv svarte pinner inn i hull 3 og 5 i den, talt bakfra.",
+    "Наденьте балку с двумя изгибами на чёрный штифт и обе чёрные оси.\nВставьте чёрные штифты в её отверстия 3 и 5, считая сзади.",
+    "Drücke einen doppelt gebogenen Träger auf den schwarzen Stift und beide schwarzen Achsen.\nStecke schwarze Stifte in seine Löcher 3 und 5, von hinten gezählt."
+   ],
+   "parts": "2780-0:2 32009-0:1"
+  },
+  {
+   "text": [
+    "Centre the 3L axle in hole 2 from the rear end of the middle 5L beam.\nLeave one stud on each side.\nSlide the red elbows onto the ends with their open sockets pointing up and back.",
+    "Sentrer 3L-akselen i hull 2 fra bakenden av den midtre 5L-bjelken.\nLa én knott stikke ut på hver side.\nSkyv de røde vinkelstykkene inn på endene med de åpne hullene opp og bakover.",
+    "Вставьте ось 3L в отверстие 2 средней балки 5L, считая от заднего конца.\nОставьте по одному модулю с каждой стороны.\nНаденьте красные уголки на концы оси свободными гнёздами вверх и назад.",
+    "Stecke die 3L-Achse in Loch 2 des mittleren 5L-Trägers, vom hinteren Ende aus gezählt.\nLass auf beiden Seiten eine Noppe überstehen.\nSchiebe die roten Winkelverbinder auf die Enden, die freien Öffnungen zeigen nach oben und hinten."
+   ],
+   "parts": "32192-4:2 4519-71:1",
+   "detail": 3
+  },
+  {
+   "text": [
+    "Press a 3×5 L beam onto the two black pins and the pin of the T beam.\nPress a black cam with a cross hole onto the end of the lower 6L axle, its round side up and back.",
+    "Trykk en 3×5 L-bjelke på de to svarte pinnene og pinnen på T-bjelken.\nTrykk en svart kam med et krysshull på enden av den nedre 6L-akselen med den runde siden opp og bakover.",
+    "Наденьте Г-образную балку 3×5 на два чёрных штифта и штифт Т-образной балки.\nНа конец нижней оси 6L наденьте крестовым отверстием чёрный кулачок круглой стороной вверх и назад.",
+    "Drücke einen 3×5-L-Träger auf die zwei schwarzen Stifte und den Stift des T-Trägers.\nDrücke eine schwarze Nocke mit einem Kreuzloch auf das Ende der unteren 6L-Achse, die runde Seite nach oben und hinten."
+   ],
+   "parts": "32526-0:1 6575a-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Slide the red bush into the gap in the split block.\nPush the blade axle through the near side into the bush until the blade stops.\nPin the block at hole 4 of the bend and insert the blue pin cross end first.",
+    "Skyv den røde bøssingen inn i spalten i blokken.\nSkyv akselen på bladet gjennom den nærmeste veggen og inn i bøssingen til bladet stopper.\nFest blokken i hull 4 i bøyen og sett inn den blå pinnen med kryssenden først.",
+    "Вставьте красную втулку в зазор между стенками блока.\nВставьте ось лезвия через ближнюю стенку во втулку до упора.\nЗакрепите блок в отверстии 4 на сгибе и вставьте синий штифт крестовым концом вперёд.",
+    "Schiebe die rote Buchse in den Spalt des Blocks.\nSchiebe die Klingenachse durch die dir zugewandte Wand in die Buchse, bis die Klinge anliegt.\nBefestige den Block an Loch 4 im Knick und stecke den blauen Stift mit dem Kreuzende zuerst ein."
+   ],
+   "parts": "2780-0:1 32348-0:1 3713-4:1 41678-4:1 43093-1:1 98568-4:1",
+   "detail": 2
+  },
+  {
+   "text": [
+    "Press the blue pin into the right L beam, into the hole between the two black pins and the lower end.\nThe arm must swing easily up and down.",
+    "Trykk den blå pinnen inn i den høyre L-bjelken, i hullet under hjørnet.\nArmen skal gå lett opp og ned.",
+    "Вставьте синий штифт в правую Г-образную балку, в отверстие под углом.\nПлечо должно легко двигаться вверх и вниз.",
+    "Drücke den blauen Stift in den rechten L-Träger, in das Loch unter der Ecke.\nDer Arm muss sich leicht auf und ab bewegen."
+   ],
+   "parts": ""
+  },
+  {
+   "text": [
+    "Place the 1×2 block inside the split block.\nPush the 2L axle through both.\nFrom the front insert one black pin above and two below.",
+    "Legg 1×2-blokken i den delte blokken.\nSkyv 2L-akselen gjennom begge.\nSett inn én svart pinne øverst og to nederst forfra.",
+    "Вложите блок 1×2 в раздвоенный блок.\nВведите ось 2L через оба блока.\nСпереди вставьте один чёрный штифт сверху и два снизу.",
+    "Lege den 1×2-Block in den geteilten Block.\nSchiebe die 2L-Achse durch beide.\nStecke von vorn oben einen schwarzen Stift ein und unten zwei."
+   ],
+   "parts": "2780-0:3 32062-4:1 41678-4:1 6536-4:1"
+  },
+  {
+   "text": [
+    "Fit the red block on the lower pins.\nCentre a 3L axle and add a joiner at each end.\nFit a 3L axle and a 1×2 block on each side.",
+    "Sett den røde blokken på de nederste pinnene.\nSentrer en 3L-aksel og sett et skjøtestykke på hver ende.\nFest en 3L-aksel og en 1×2-blokk på hver side.",
+    "Наденьте красный блок на нижние штифты.\nВыровняйте ось 3L и наденьте муфты на концы.\nС каждой стороны поставьте ось 3L и блок 1×2.",
+    "Setze den roten Block auf die unteren Stifte.\nZentriere eine 3L-Achse und stecke auf jedes Ende eine Hülse.\nSetze auf jeder Seite eine 3L-Achse und einen 1×2-Block ein."
+   ],
+   "parts": "32291-4:1 4519-71:3 59443-4:2 6536-4:2",
+   "detail": 3
+  },
+  {
+   "text": [
+    "Press the right end of the crest bar from the left into the free cross hole of the blade arm.\nThe three black pins point forward and up.",
+    "Trykk den høyre enden av kamstangen fra venstre inn i det ledige krysshullet i bladarmen.\nDe tre svarte pinnene peker fremover og opp.",
+    "Вставьте слева правый конец перекладины в свободное крестовое отверстие плеча с лезвием.\nТри чёрных штифта смотрят вперёд и вверх.",
+    "Drücke das rechte Ende der Kammstange von links in das freie Kreuzloch des Klingenarms.\nDie drei schwarzen Stifte zeigen nach vorn und oben."
+   ],
+   "parts": ""
+  },
+  {
+   "text": [
+    "Turn the head around.\nPress the second black cam onto the left end of the lower 6L axle, at the same angle as the first one.",
+    "Snu hodet.\nTrykk den andre svarte kammen på den venstre enden av den nedre 6L-akselen, i samme vinkel som den første.",
+    "Поверните голову.\nНаденьте второй чёрный кулачок на левый конец нижней оси 6L под тем же углом, что и первый.",
+    "Drehe den Kopf um.\nDrücke die zweite schwarze Nocke auf das linke Ende der unteren 6L-Achse, im selben Winkel wie die erste."
+   ],
+   "parts": "6575a-0:1"
+  },
+  {
+   "text": [
+    "Slide the red bush into the gap in the split block.\nPush the blade axle through the near side into the bush until the blade stops.\nPin the block at hole 4 of the bend and insert the blue pin cross end first.",
+    "Skyv den røde bøssingen inn i spalten i blokken.\nSkyv akselen på bladet gjennom den nærmeste veggen og inn i bøssingen til bladet stopper.\nFest blokken i hull 4 i bøyen og sett inn den blå pinnen med kryssenden først.",
+    "Вставьте красную втулку в зазор между стенками блока.\nВставьте ось лезвия через ближнюю стенку во втулку до упора.\nЗакрепите блок в отверстии 4 на сгибе и вставьте синий штифт крестовым концом вперёд.",
+    "Schiebe die rote Buchse in den Spalt des Blocks.\nSchiebe die Klingenachse durch die dir zugewandte Wand in die Buchse, bis die Klinge anliegt.\nBefestige den Block an Loch 4 im Knick und stecke den blauen Stift mit dem Kreuzende zuerst ein."
+   ],
+   "parts": "2780-0:1 32348-0:1 3713-4:1 41678-4:1 43093-1:1 98568-4:1",
+   "detail": 2
+  },
+  {
+   "text": [
+    "Press the left arm on.\nIts blue pin goes into the left L beam, its free cross hole onto the end of the crest bar.\nThe crest must swing easily.",
+    "Trykk på den venstre armen.\nDen blå pinnen går inn i den venstre L-bjelken, og det ledige krysshullet går på enden av kamstangen.\nKammen skal svinge lett.",
+    "Наденьте левое плечо.\nСиний штифт входит в левую Г-образную балку, свободное крестовое отверстие надевается на конец перекладины.\nГребень должен легко качаться.",
+    "Drücke den linken Arm an.\nDer blaue Stift kommt in den linken L-Träger, das freie Kreuzloch auf das Ende der Kammstange.\nDer Kamm muss leicht schwingen."
+   ],
+   "parts": ""
+  },
+  {
+   "text": [
+    "Put a 2L axle in each end of the bent beam.\nFit two black pins on each arm.\nLeave the bend free.",
+    "Sett en 2L-aksel i hver ende av den bøyde bjelken.\nSett to svarte pinner i hver arm.\nLa bøyen være ledig.",
+    "Вставьте по оси 2L в концы изогнутой балки.\nВставьте по два чёрных штифта в каждое плечо.\nОставьте отверстие на изгибе свободным.",
+    "Setze in jedes Ende des gebogenen Trägers eine 2L-Achse.\nStecke zwei schwarze Stifte in jeden Arm.\nLass den Knick frei."
+   ],
+   "parts": "2780-0:4 32062-4:2 32348-0:1"
+  },
+  {
+   "text": [
+    "Turn the head around.\nPress the hole at the bend from the front onto the top black pin of the crest bar.\nThe arms fall equally to both sides.",
+    "Snu hodet.\nTrykk hullet i bøyen forfra på den øverste svarte pinnen på kamstangen.\nArmene faller likt til begge sider.",
+    "Поверните голову.\nНаденьте балку спереди отверстием на изгибе на верхний чёрный штифт перекладины.\nПлечи одинаково опускаются в обе стороны.",
+    "Drehe den Kopf um.\nDrücke das Loch an der Biegung von vorn auf den oberen schwarzen Stift der Kammstange.\nDie Arme fallen nach beiden Seiten gleich ab."
+   ],
+   "parts": ""
+  },
+  {
+   "text": [
+    "Press the two straight red connectors onto the inner black pins and the two angled ones onto the outer pins.\nPress a white tooth onto each red axle.\nSpread all four connectors like a fan.",
+    "Trykk de to rette røde koblingsstykkene på de indre svarte pinnene og de to med ett hull i enden på de ytre.\nTrykk en hvit tann på hver røde aksel.\nSpre alle fire stykkene som en vifte.",
+    "Наденьте два длинных красных соединителя на внутренние чёрные штифты, а два коротких на наружные.\nНа каждую красную ось наденьте белый зуб.\nРазверните все четыре соединителя веером.",
+    "Drücke die zwei langen roten Verbinder auf die inneren schwarzen Stifte und die zwei kurzen auf die äußeren.\nDrücke auf jede rote Achse einen weißen Zahn.\nSpreize alle vier Verbinder wie einen Fächer."
+   ],
+   "parts": "32013-4:2 32034-4:2 41669-15:2"
+  },
+  {
+   "text": [
+    "Push the axle of a red blade into each of the four red connectors.\nAll the serrated edges face the same way as in the picture.",
+    "Skyv akselen på et rødt blad inn i hvert av de fire røde koblingsstykkene.\nAlle de taggete kantene vender som på bildet.",
+    "В каждый из четырёх красных соединителей вставьте ось красного лезвия.\nВсе зубчатые края направлены, как на рисунке.",
+    "Stecke die Achse einer roten Klinge in jeden der vier roten Verbinder.\nAlle gezackten Kanten zeigen wie im Bild."
+   ],
+   "parts": "98568-4:4",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Turn the model around.\nHold the head in front of the robot.\nPlug the free end of the 50 cm cable into the back of the jaw motor.",
+    "Snu modellen.\nHold hodet foran roboten.\nKoble den ledige enden av 50 cm-kabelen til baksiden av kjevemotoren.",
+    "Поверните модель.\nДержите голову перед роботом.\nПодключите свободный конец кабеля 50 см к задней стороне мотора челюсти.",
+    "Drehe das Modell um.\nHalte den Kopf vor den Roboter.\nStecke das freie Ende des 50-cm-Kabels hinten in den Kiefermotor."
+   ],
+   "parts": "",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Turn the model around.\nPush the long blue pin into the red block and the blue axle pins into the lower frame.\nKeep cable A clear.",
+    "Snu modellen.\nTrykk den lange blå pinnen inn i den røde blokken og de blå akselpinnene inn i den nedre rammen.\nHold kabel A unna.",
+    "Поверните модель.\nВставьте длинный синий штифт в красный блок, а синие осевые штифты в нижнюю раму.\nНе зажмите кабель A.",
+    "Drehe das Modell um.\nDrücke den langen blauen Stift in den roten Block und die blauen Achsstifte in den unteren Rahmen.\nKlemme Kabel A nicht ein."
+   ],
+   "parts": "",
+   "detail": 2
+  },
+  {
+   "text": [
+    "Plug a 25 cm cable into the back of the infrared sensor.\nLead it over the EV3 to port 4, the sensor port farthest from the USB side.",
+    "Koble en 25 cm-kabel til baksiden av den infrarøde sensoren.\nFør den over EV3 til port 4, sensorporten lengst fra USB-siden.",
+    "Подключите кабель 25 см к задней стороне инфракрасного датчика.\nПроведите его над EV3 к порту 4, самому дальнему от стороны USB разъёму датчиков.",
+    "Stecke ein 25-cm-Kabel hinten in den Infrarotsensor.\nFühre es über den EV3 zu Anschluss 4, dem Sensoranschluss am weitesten von der USB-Seite."
+   ],
+   "parts": "11145-0:1",
+   "detail": 2
+  },
+  {
+   "text": [
+    "Turn the model around.\nPress a short white panel onto each red pin at the top of the grey frame.\nTilt the tips up slightly to clear the plugs in 1 and 4.",
+    "Snu modellen.\nTrykk et kort hvitt panel på hver røde pinne øverst på den grå rammen.\nVipp spissene litt opp så pluggene i 1 og 4 går fri.",
+    "Поверните модель.\nНаденьте короткие белые панели на красные штифты вверху серой рамы.\nСлегка приподнимите концы панелей, чтобы они не касались штекеров в портах 1 и 4.",
+    "Drehe das Modell um.\nDrücke oben am grauen Rahmen eine kurze weiße Verkleidung auf jeden roten Stift.\nHebe die Spitzen leicht an, damit sie die Stecker in 1 und 4 freilassen."
+   ],
+   "parts": "64391-15:1 64683-15:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "DINOR3X is finished.\nTurn both cranks and move the jaw by hand.\nNothing may rub, and no cable may touch a leg.",
+    "DINOR3X er ferdig.\nDrei begge sveivene og beveg kjeven for hånd.\nIngenting skal gni, og ingen kabel skal berøre et bein.",
+    "DINOR3X готов.\nПоверните рукой оба кривошипа и подвигайте челюсть.\nНичего не должно задевать, и ни один кабель не должен касаться ног.",
+    "DINOR3X ist fertig.\nDrehe beide Kurbeln und bewege den Kiefer von Hand.\nNichts darf reiben, und kein Kabel darf ein Bein berühren."
+   ],
+   "parts": ""
+  },
+  {
+   "text": [
+    "Turn the model around.\nSwitch off the EV3.\nPull the two short top panels sideways off the red pins.",
+    "Snu modellen.\nSlå av EV3.\nTrekk de to korte toppanelene ut til siden fra de røde pinnene.",
+    "Поверните модель.\nВыключите EV3.\nСнимите две короткие верхние панели с красных штифтов в стороны.",
+    "Drehe das Modell um.\nSchalte den EV3 aus.\nZiehe die beiden kurzen oberen Verkleidungen seitlich von den roten Stiften."
+   ],
+   "parts": "",
+   "detail": 1,
+   "optional": 1
+  },
+  {
+   "text": [
+    "Pull both white sides off the EV3.\nKeep each pair of panels together.",
+    "Trekk begge de hvite sidene av EV3.\nLa hvert par med paneler henge sammen.",
+    "Снимите обе белые боковины с EV3.\nНе разделяйте панели в каждой паре.",
+    "Ziehe beide weißen Seitenteile vom EV3 ab.\nLass die Verkleidungen paarweise zusammen."
+   ],
+   "parts": "",
+   "detail": 1,
+   "optional": 1
+  },
+  {
+   "text": [
+    "Pull the two black 5L beams off sideways.\nLeave the black pins in the EV3.",
+    "Trekk de to svarte 5L-bjelkene ut til siden.\nLa de svarte pinnene sitte i EV3.",
+    "Снимите две чёрные балки 5L в стороны.\nОставьте чёрные штифты в EV3.",
+    "Ziehe beide schwarzen 5L-Träger seitlich ab.\nLass die schwarzen Stifte im EV3."
+   ],
+   "parts": "",
+   "detail": 1,
+   "optional": 1
+  },
+  {
+   "text": [
+    "Press the latches and pull all five plugs straight out of the EV3.\nAt ports 1 and 4, pull about 11 mm, then lift.\nHold the loose ends clear of the EV3.",
+    "Trykk inn låsene og trekk alle fem pluggene rett ut av EV3.\nVed port 1 og 4 trekker du omtrent 11 mm ut og løfter så opp.\nHold de løse endene unna EV3.",
+    "Нажмите защёлки и вытяните все пять штекеров из EV3 прямо.\nВ портах 1 и 4 вытяните штекеры примерно на 11 мм и поднимите.\nОтведите свободные концы от EV3.",
+    "Drücke die Laschen und ziehe alle fünf Stecker gerade aus dem EV3.\nZiehe die Stecker an 1 und 4 etwa 11 mm heraus und hebe sie dann an.\nHalte die losen Enden vom EV3 fern."
+   ],
+   "parts": "",
+   "detail": 2,
+   "optional": 1
+  },
+  {
+   "text": [
+    "Keep the unplugged leads clear.\nLift the EV3 just above the four pins, about three holes.\nSlide it to the robot’s right under the crest.",
+    "Hold de løse kablene unna.\nLøft EV3 rett over de fire pinnene, omtrent tre hull opp.\nSkyv den mot robotens høyre side under kammen.",
+    "Отведите свободные провода в сторону.\nПоднимите EV3 над четырьмя штифтами примерно на три отверстия.\nСдвиньте его вправо по ходу робота под гребнем.",
+    "Halte die losen Kabel zur Seite.\nHebe den EV3 knapp über die vier Stifte, etwa drei Löcher hoch.\nSchiebe ihn unter dem Kamm zur rechten Seite des Roboters."
+   ],
+   "parts": "",
+   "detail": 1,
+   "optional": 1
+  },
+  {
+   "text": [
+    "Open the lid and replace all 6 AA batteries.\nPut everything back in reverse order.\nCheck the cables against steps 83 to 86 and 156.",
+    "Åpne lokket og bytt alle 6 AA-batteriene.\nSett alt tilbake i motsatt rekkefølge.\nSjekk kablene i trinn 83 til 86 og 156.",
+    "Откройте крышку и замените все 6 батареек AA.\nСоберите всё в обратном порядке.\nСверьте кабели с шагами 83–86 и 156.",
+    "Öffne den Deckel und wechsle alle 6 AA-Batterien.\nBaue alles in umgekehrter Reihenfolge zusammen.\nPrüfe die Kabel in Schritt 83 bis 86 und 156."
+   ],
+   "parts": "",
+   "optional": 1
+  }
+ ],
+ "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+}
