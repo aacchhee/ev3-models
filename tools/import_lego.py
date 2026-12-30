@@ -9,7 +9,7 @@ from PIL import Image
 models, repo, drawn = map(Path, sys.argv[1:4])
 dest = repo/'studio/guides/own'
 exif = Image.Exif()
-exif[0x8298] = "Original design by LEGO. Redrawn by Brick Studio. Parts from LDraw.org, CC BY 2.0 and CC BY 4.0."
+DEFAULT_COPYRIGHT = "Original design by LEGO. Redrawn by Brick Studio. Parts from LDraw.org, CC BY 2.0 and CC BY 4.0."
 SHARED = 'https://creativecommons.org/licenses/by-sa/4.0/'
 CABLES = {'25 cm': '11145-0', '35 cm': '11146-0', '50 cm': '11147-0'}
 
@@ -20,6 +20,7 @@ def save(src, dst):
     picture.convert('RGB').save(dst, 'WEBP', quality=84, method=6, exif=exif)
 for robot in sys.argv[4:]:
     data = json.loads((models/robot/'reader.json').read_text('utf8'))
+    exif[0x8298] = data.get('imageCopyright', DEFAULT_COPYRIGHT)
     out = repo/'robots'/robot/'guide'
     out.mkdir(parents=True, exist_ok=True)
     for old in out.glob('*'): old.unlink()

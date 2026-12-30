@@ -493,7 +493,10 @@ function box(name,...content) {
 }
 function printCredits() {
   const credits=el('attribution').cloneNode(true);
-  for (const extra of credits.querySelectorAll('#videoLink,#modelDirectory,[hidden]')) extra.remove();
+  // Keep the selected model's program directory. paper() prints its URL.
+  for (const extra of credits.querySelectorAll('#videoLink,[hidden]')) extra.remove();
+  const directory=credits.querySelector('#modelDirectory');
+  if (directory) directory.textContent=directory.textContent.trim();
   // Page numbers belong to the source named before them. Separators would be left alone on their lines.
   for (const link of credits.querySelectorAll('#sourcePages a')) link.replaceWith(link.textContent);
   for (const text of credits.querySelectorAll('#plateSource,#changes'))

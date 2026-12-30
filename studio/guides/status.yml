@@ -8,7 +8,7 @@
 built:
   colour: green
   text: ["Somebody has built this model with these steps.", "Noen har bygd denne modellen med disse trinnene.", "Эту модель уже собрали по этим шагам.", "Dieses Modell wurde mit diesen Schritten schon gebaut."]
-  models: [simple-sugo-standard, bobb3e]
+  models: [bobb3e]
 redrawn:
   colour: yellow
   text: ["Our drawings follow the author's guide and 3D model. Nobody has built this version from them yet.", "Tegningene våre følger forfatterens veiledning og 3D-modell. Ingen har bygd denne versjonen etter dem ennå.", "Наши рисунки повторяют инструкцию и 3D-модель автора. По ним ещё никто не собирал эту версию.", "Unsere Zeichnungen folgen der Anleitung und dem 3D-Modell des Autors. Noch hat niemand diese Version danach gebaut."]
@@ -16,7 +16,7 @@ redrawn:
 lego-pages:
   colour: yellow
   text: ["We redrew LEGO's guide page by page in small steps, and an independent check passed. Nobody has built this version from our drawings yet.", "Vi har tegnet LEGOs veiledning på nytt, side for side i små trinn, og en uavhengig kontroll er bestått. Ingen har bygd denne versjonen etter tegningene våre ennå.", "Мы перерисовали инструкцию LEGO страница за страницей, маленькими шагами. Независимая проверка пройдена. По нашим рисункам ещё никто не собирал эту версию.", "Wir haben die Anleitung von LEGO Seite für Seite in kleinen Schritten neu gezeichnet, und eine unabhängige Prüfung ist bestanden. Noch hat niemand diese Version nach unseren Zeichnungen gebaut."]
-  models: [rac3r]
+  models: []
 author-pages:
   colour: yellow
   text: ["We drew the author's guide again in small steps, and an independent check passed. Nobody has built this version from our drawings yet.", "Vi har tegnet forfatterens veiledning på nytt i små trinn, og en uavhengig kontroll er bestått. Ingen har bygd denne versjonen etter tegningene våre ennå.", "Мы перерисовали инструкцию автора маленькими шагами. Независимая проверка пройдена. По нашим рисункам ещё никто не собирал эту версию.", "Wir haben die Anleitung des Autors in kleinen Schritten neu gezeichnet, und eine unabhängige Prüfung ist bestanden. Noch hat niemand diese Version nach unseren Zeichnungen gebaut."]
@@ -24,7 +24,7 @@ author-pages:
 checked:
   colour: yellow
   text: ["Our instructions are complete and passed all checks and independent reviews. Nobody has built this version from them yet.", "Veiledningen vår er komplett og har bestått alle kontroller og uavhengige gjennomganger. Ingen har bygd denne versjonen etter den ennå.", "Наша инструкция полная и прошла все проверки, включая независимую. По ней ещё никто не собирал эту версию.", "Unsere Anleitung ist vollständig und hat alle Prüfungen einschließlich der unabhängigen Begutachtung bestanden. Noch hat niemand diese Version danach gebaut."]
-  models: [sambot, discovery, discovery-range, discovery-dual, endeavour, droidbot-2, compact-bot, triple-torque, color-sorter, gyro-boy, quadcopter, cor3, wytch3, droidbot-jr, robot-arm, puppy, upright-rover-core, raised-load-cart, passive-scoop, enterprise, enterprise-range, enterprise-dual, flipper-sumo, track3r, track3r-ball, track3r-claw, track3r-hammer, track3r-spinner, driving-base, cyberbot, seesaw, egg-decorator-core, nxt-camp-bot, four-wheel-sumo, nxtbot, nxt-driving-base, im-possible-too, el3ctric-guitar, ev3ram-candy-machine, ev3ram-clock-2, flipper-sumo-core, kraz3, droidbot-model-c, ev3ram-card-dispenser, sh3ll-game, ev3d4, mr-b3am, ev3meg, wack3m, ev3ram-card-shuffler, dinor3x, ev3rstorm, driving-bas3, r3ptar, spik3r, east3r-bunny, ev3ram-rudolph, roost3r, gripp3r, ev3ram-radar]
+  models: [sambot, discovery, discovery-range, discovery-dual, endeavour, droidbot-2, compact-bot, triple-torque, gyro-boy, quadcopter, cor3, wytch3, droidbot-jr, puppy, upright-rover-core, raised-load-cart, passive-scoop, enterprise, enterprise-range, enterprise-dual, flipper-sumo, track3r, track3r-ball, track3r-hammer, track3r-spinner, driving-base, cyberbot, seesaw, egg-decorator-core, nxt-camp-bot, four-wheel-sumo, nxtbot, nxt-driving-base, im-possible-too, el3ctric-guitar, ev3ram-clock-2, flipper-sumo-core, kraz3, ev3ram-card-dispenser, ev3d4, mr-b3am, ev3meg, wack3m, ev3ram-card-shuffler, dinor3x, ev3rstorm, driving-bas3, r3ptar, east3r-bunny, ev3ram-rudolph, roost3r, gripp3r, ev3ram-radar, robot-arm, spik3r, droidbot-model-c, rac3r, track3r-claw, color-sorter, ev3ram-candy-machine, sh3ll-game, simple-sugo-standard, chebyshev-walker, chebyshev-wheelchair, spirograph, desert-walker, ev3ram-never-ending-game, ev3ram-never-ending-game-core, low-tower-crane, six-foot-crawler, three-axis-grabber, trunk-lifter]
 changed:
   colour: yellow
   text: ["This is LEGO's robot, but we moved two beams so the rechargeable battery fits. The steps passed an independent check. Nobody has built this version from them yet.", "Dette er LEGOs robot, men vi har flyttet to bjelker så det oppladbare batteriet får plass. Trinnene har bestått en uavhengig kontroll. Ingen har bygd denne versjonen etter dem ennå.", "Это робот LEGO, но мы сдвинули две балки, чтобы поместился аккумулятор. Шаги прошли независимую проверку. По ним ещё никто не собирал эту версию.", "Das ist der Roboter von LEGO, aber wir haben zwei Balken versetzt, damit der Akku passt. Die Schritte haben eine unabhängige Prüfung bestanden. Noch hat niemand diese Version danach gebaut."]

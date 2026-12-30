@@ -69,9 +69,19 @@ def vehicle_steps(source, guide):
         raise ValueError("Missing status for " + robot)
     count = sum(int(item.split(":")[1]) for step in guide["steps"] for item in step["parts"].split())
     level = "Easy · Lett · Легко · Leicht" if count <= 85 else "Medium · Middels · Средне · Mittel"
+    # Boxed designs use the same work allowance for meshing gears as levels.cjs.
+    if guide.get("boxed"):
+        gears = {"10928", "3647", "94925", "32269", "32270", "18575", "3648", "32198", "32498",
+                 "3649", "32072", "4716", "27938", "62821", "65413", "65414", "48168", "48452"}
+        geared = any(key.split("-")[0] in gears for step in guide["steps"] for key in step["parts"].split())
+        work = count + 25 * geared
+        level = ("Easy · Lett · Легко · Leicht" if work <= 85 else "Medium · Middels · Средне · Mittel"
+                 if work <= 140 else "Hard · Krevende · Сложно · Schwer")
+    quantity = 2 if guide["kit"] == "2 × 45544" else 1
+    kit = "45544" if quantity == 2 else guide["kit"]
     lines = ["# " + guide["name"], "", "## 0 · Overview · Oversikt · Обзор · Überblick", "",
              "![EV3](guide/cover.webp)", "", f"**{level}** · {len(guide['steps'])} steps", "",
-             f"1 × LEGO MINDSTORMS Education EV3 · {guide['kit']} · "
+             f"{quantity} × LEGO MINDSTORMS Education EV3 · {kit} · "
              "No extra parts · Ingen ekstra deler · Дополнительные детали не нужны · Keine Zusatzteile", "",
              f"[Fllcasts]({source['url']}) · [CC BY-SA 4.0]({guide['license']}) · "
              f"[LDraw](../../ldraw/AUTHORS.md) · [Credits](../../{credits.as_posix()})", ""]
