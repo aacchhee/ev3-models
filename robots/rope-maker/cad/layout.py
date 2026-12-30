@@ -26,12 +26,12 @@ def layout(items,kind):
         pen.line((x,y,w,y),fill=green,width=4)
         pen.text(((x+w)/2,y-8),label,font=v.draw.F(38),fill=ink,anchor='mb',stroke_width=5,stroke_fill='white')
     if kind=='table':
-        measure((0,0,-790),(0,0,-90),'280 mm',80)
+        measure((0,0,-940),(0,0,-90),'340 mm',80)
         for x,y,z in [(x,40,z) for x in (-100,100) for z in (10,-70)]+[(167,40,-92),(207,40,-92),(309,-59,-370),(509,-59,-370)]:
             a,b=point(x,y,z)
             pen.rounded_rectangle((a-16,b-34,a+16,b+34),4,outline=green,width=6)
     else:
-        measure((187,-40,-777),(187,0,-182),'≈ 25 cm',1120)
+        measure((187,-40,-927),(187,0,-182),'≈ 30 cm',1120)
         # The target as seen by the sensor. The two tape strips are on the back.
         pen.rounded_rectangle((856, 54, 1770, 765), 22, outline=green, width=5)
         pen.rectangle((1050, 232, 1610, 652), fill='#ffcc35', outline=ink, width=4)
@@ -84,7 +84,7 @@ def knot(done):
         p.line((857, 342, 967, 342), fill='#bc9641', width=14)
         for x in (881,1230):p.line((x,330,x,400),fill=green,width=4)
         p.line((881,378,1230,378),fill=green,width=4)
-        p.text((1055,368),'18 mm',font=v.draw.F(38),fill=ink,anchor='mb')
+        p.text((1055,368),'68 mm',font=v.draw.F(38),fill=ink,anchor='mb')
     # Show the knot loose. Knockouts distinguish the over- and underpasses.
     p.line((90,430,1260,430), fill='#ccd7dc', width=3)
 
@@ -134,14 +134,25 @@ def surfaces(shoe=True, rails=True):
             face(name + str(edge), colour, [(edge, top, front), (edge, 49, front),
                                              (edge, 49, back), (edge, top, back)])
     # A 1 mm base. The skids touch it at Y=46.5.
-    plate('base', 19, -100, 225, -790, -1040, 46.5)
+    plate('base', 19, -100, 225, -940, -1190, 46.5)
     if rails:
-        plate('rail1', 72, -126.25, -101.25, -677.5, -1052.5, 41.5)
-        plate('rail2', 72, 226.25, 251.25, -677.5, -1052.5, 41.5)
+        # Two 2 mm spacers capped with half-millimetre card. The
+        # overhang holds each base down but leaves it free to slide.
+        def track(name, left, right, front, back):
+            for side,x in ((-1,left-1.25),(1,right+1.25)):
+                key=name+str(side)
+                edge=x+25*side
+                plate(key, 72, min(edge,x),max(edge,x),front,back,44)
+                inner=x-7.5*side
+                face('lip'+key, 14, [(edge,42.75,front),(inner,42.75,front),
+                                     (inner,42.75,back),(edge,42.75,back)])
+        track('sled',-100,225,-802.5,-1202.5)
+        if shoe:
+            track('guide',-75,75,-127.5,-802.5)
     if shoe:
-        plate('foot', 19, -75, 75, -724, -774, 48)
-        face('fold', 19, [(-75, 49, -749), (75, 49, -749),
-                          (75, 19, -749), (-75, 19, -749)])
+        plate('foot', 19, -75, 75, -748.5, -798.5, 48)
+        face('fold', 19, [(-75, 49, -773.5), (75, 49, -773.5),
+                          (75, 19, -773.5), (-75, 19, -773.5)])
     return items
 
 
@@ -213,7 +224,7 @@ def platform(sled, kind):
         (*part, True) for part in surfaces(False, not base)]
     eye, up = (0, -1, 0), (0, 0, 1)
     lo, hi = v.draw.frame(items, eye, up=up)
-    w, h, s = 1420, 1260, 2.6
+    w, h, s = 1420, 1260, 2.25
     im = v.draw.straight(items, eye, w, h, zoom=s, up=up)
     p = ImageDraw.Draw(im)
 
@@ -222,13 +233,13 @@ def platform(sled, kind):
 
     if not base:
         # This thin vertical card would disappear in a straight overhead view.
-        p.line((*xy(34.8, -310.8), *xy(114.8, -310.8)), fill='#dfa613', width=11)
+        p.line((*xy(34.8, -370.8), *xy(114.8, -370.8)), fill='#dfa613', width=11)
     if base:
-        dimension(p, xy(-40, -424), xy(90, -424), '130 mm', (0, 33))
-        dimension(p, xy(-48, -316), xy(-48, -416), '100 mm', (-51, 0))
-        dimension(p, xy(-40, -298), xy(0, -298), '40 mm')
+        dimension(p, xy(-40, -484), xy(90, -484), '130 mm', (0, 33))
+        dimension(p, xy(-48, -376), xy(-48, -476), '100 mm', (-51, 0))
+        dimension(p, xy(-40, -358), xy(0, -358), '40 mm')
         for x in (-40, 0):
-            p.line((*xy(x, -298), *xy(x, -316)), fill=green, width=4)
+            p.line((*xy(x, -358), *xy(x, -376)), fill=green, width=4)
         # Inset from below shows where tape grips both hidden 9L skids.
         detail = v.draw.straight([(*part, True) for part in sled],
                                  (0, 1, 0), 800, 450, up=(0, 0, -1))
@@ -236,37 +247,72 @@ def platform(sled, kind):
                               up=(0, 0, -1))
         scale = min(770/(high[0]-low[0]), 420/(high[1]-low[1]))
         pen = ImageDraw.Draw(detail)
-        for z in (-810, -890):
+        for z in (-960, -1040):
             x, y = ((np.array((100, z)) - (low + high)/2)*scale + [400, 225])
             pen.rounded_rectangle((x-68*scale, y-7*scale, x+68*scale, y+7*scale),
                                   8, fill='#f4eab5', outline=green, width=5)
         detail.thumbnail((445, 245))
-        x, y = xy(25, -395)
+        x, y = xy(25, -455)
         im.paste(detail, (int(x - detail.width/2), int(y - detail.height/2)))
         p.rounded_rectangle((x-detail.width/2-3, y-detail.height/2-3,
                              x+detail.width/2+3, y+detail.height/2+3), 8,
                             outline=green, width=5)
     elif not scales:
-        dimension(p, xy(-66, -271), xy(-66, -421), '150 mm', (0, 0))
-        dimension(p, xy(6, -271), xy(6, -316), '45 mm', (0, 0))
+        dimension(p, xy(-66, -321), xy(-66, -481), '160 mm', (0, 0))
+        dimension(p, xy(6, -321), xy(6, -376), '55 mm', (0, 0))
         for x in (-45.5, 95.5):
-            for z in (-283, -402):
+            for z in (-333, -462):
                 p.rounded_rectangle((*xy(x-4, z+6), *xy(x+4, z-6)),
                                     5, outline=green, width=6)
         for x in (-40, 90):
-            label(p, *xy(x, -435), '½ mm')
-            p.line((*xy(x, -430), *xy(x, -407)), fill=green, width=5)
+            label(p, *xy(x, -495), '½ mm')
+            p.line((*xy(x, -490), *xy(x, -467)), fill=green, width=5)
     else:
         # Printed scales stay on the table, just outside the strips and target.
-        for x, origin in ((-58, -316), (122, -310.8)):
-            p.rectangle((*xy(x-5, origin+47), *xy(x+5, origin-14)), fill='#e1f2f8', outline=ink, width=3)
-            for mm in range(-10, 46):
+        for x, origin in ((-58, -376), (122, -370.8)):
+            p.rectangle((*xy(x-5, origin+56), *xy(x+5, origin-14)), fill='#e1f2f8', outline=ink, width=3)
+            for mm in range(-10, 51):
                 z = origin + mm
                 dx = 4 if mm % 5 == 0 else 2
                 p.line((*xy(x-dx, z), *xy(x+dx, z)), fill=ink, width=2)
-            for mm in (0, 15, 36):
+            for mm in (0, 15, 48):
                 label(p, *xy(x + (-12 if x < 0 else 12), origin+mm), str(mm), 28)
-        for a, b, z in ((-58, 0, -316), (75, 122, -310.8)):
+        for a, b, z in ((-58, 0, -376), (75, 122, -370.8)):
             p.line((*xy(a, z), *xy(b, z)), fill=green, width=4)
-        dimension(p, xy(30, -280), xy(30, -316), '36 mm', (0, 0))
+        dimension(p, xy(30, -328), xy(30, -376), '48 mm', (0, 0))
     return v.trim(im)
+
+
+def tracks():
+    """Top view of the second slide and a common end section."""
+    im=Image.new("RGB",(1420,840),"white")
+    p=ImageDraw.Draw(im)
+    # Left is the single eye. The right end is the twisting head.
+    def x(mm):
+        return 90+3.6*mm
+    for a,b in ((55,325),):
+        for y in (126,346):
+            p.rectangle((x(a),y,x(b),y+36),fill="#635f61")
+            p.rectangle((x(a),y+(-10 if y>200 else 10),x(b),y+36+(0 if y>200 else 10)),fill="#ffd334",outline=ink,width=3)
+    p.rectangle((x(57),164,x(77),344),fill="#dab677",outline=ink,width=4)
+    p.line((x(68),164,x(68),344),fill=ink,width=7)
+    p.ellipse((x(0)-18,236,x(0)+18,272),outline=ink,width=9)
+    for y in [196,254,312]:
+        p.ellipse((x(340)-15,y-15,x(340)+15,y+15),outline=ink,width=8)
+    dimension(p,(x(55),85),(x(325),85),"270 mm")
+    dimension(p,(x(0),450),(x(55),450),"55 mm")
+    dimension(p,(x(0),520),(x(68),520),"68 mm")
+    for u in (0,55,68):
+        p.line((x(u),386,x(u),448 if u==55 else 518),fill=green,width=3)
+    # Enlarged end view. Never tape the moving card to the fixed lip.
+    p.line((395,710,1370,710),fill=ink,width=8)
+    p.rectangle((480,630,880,706),fill="#635f61",outline=ink,width=4)
+    p.rectangle((900,670,1350,706),fill="#dab677",outline=ink,width=4)
+    p.rectangle((480,610,1000,630),fill="#ffd334",outline=ink,width=4)
+    dimension(p,(480,562),(1000,562),"13 mm")
+    dimension(p,(480,790),(880,790),"10 mm")
+    dimension(p,(880,790),(900,790),"½ mm",(90,-10))
+    dimension(p,(426,630),(426,710),"2 mm",(-66,0))
+    label(p,1210,592,"0.5 mm")
+    p.line((1000,615,1100,592),fill=green,width=4)
+    return im

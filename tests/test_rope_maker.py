@@ -23,7 +23,7 @@ class RopeMakerTests(TestCase):
                 model.configure(**settings)
         self.assertTrue(model.mismatches({}))
 
-    def cycle(self, name, button=3, stop=None, distance=240):
+    def cycle(self, name, button=3, stop=None, distance=298):
         program = from_python((FOLDER / (name + ".py")).read_text(), wrapper_module="studio")
         self.assertTrue(Lesson(program).compile().startswith(b"LEGO"))
         keys = [[.1, button], [.3, 0]]
@@ -39,7 +39,7 @@ class RopeMakerTests(TestCase):
         return result
 
     def test_turns(self):
-        for name, key, turns in [("turns",3,(16,12)),("compare",1,(12,8)),("compare",3,(20,16))]:
+        for name, key, turns in [("turns",3,(16,12)),("compare",1,(14,10)),("compare",3,(20,16))]:
             angles = self.cycle(name,key)["angles"]
             for port,target in zip("BC",turns):
                 self.assertAlmostEqual(angles[port], target*360, delta=4)
@@ -49,7 +49,7 @@ class RopeMakerTests(TestCase):
             result = self.cycle("turns",stop=stamp)
             self.assertLessEqual(max(e[0] for e in result["events"] if e[1]=="stop"),stamp+.04)
         self.assertEqual(self.cycle("travel", distance=2550)["angles"]["C"],0)
-        result = self.cycle("travel",distance=[[0,240],[49,220]])
+        result = self.cycle("travel",distance=[[0,298],[49,278]])
         self.assertIn("Check echo", [e[2] for e in result["events"] if e[1]=="write"])
         self.assertTrue(300 < result["angles"]["C"] < 370)
 
@@ -60,7 +60,7 @@ class RopeMakerTests(TestCase):
                 self.assertIn('SLED = "C"', source)
                 program = from_python(source.replace('SLED = "C"', 'SLED = "B"'), wrapper_module="studio")
                 self.assertTrue(Lesson(program).compile().startswith(b"LEGO"))
-                sim = Simulator({"button0": [[.1, 3], [.3, 0]], "distance1": 240, "distance2": 700})
+                sim = Simulator({"button0": [[.1, 3], [.3, 0]], "distance1": 298, "distance2": 700})
                 result = Machine(program, sim).run(120)
                 self.assertTrue(result["complete"])
                 self.assertFalse(any(e[1] == "power" for e in result["events"]))
@@ -107,7 +107,7 @@ class Ropewalk(Simulator):
         if self.thrust > 0 and self.head < self.winder <= 0:
             # The guide can slide up to a 30 mm fan. Reserve 10 mm at C.
             # Spread per turn is a material parameter, not a measured result.
-            self.front = min(240, abs(self.winder) * self.pitch)
+            self.front = min(300, abs(self.winder) * self.pitch)
 
     @property
     def length(self):
@@ -129,7 +129,7 @@ class Ropewalk(Simulator):
 
     def read(self, kind, port=0):
         if kind == "distance":
-            return round(238 - self.card)
+            return round(298 - self.card)
         if kind == "button":
             if self.now >= self.abort:
                 return 2
@@ -158,7 +158,7 @@ class LoadedRopeTests(TestCase):
         return rig, [e[2] for e in rig.trace if e[1] == "write"]
 
     def test_useful_lay_and_fresh_samples(self):
-        for name, key, b, c in [("turns", 3, 16, 12), ("compare", 1, 12, 8),
+        for name, key, b, c in [("turns", 3, 16, 12), ("compare", 1, 14, 10),
                                  ("compare", 3, 20, 16), ("travel", 3, 20, None)]:
             for loss in (6, 8):
                 rig, screen = self.run_lesson(name, key=key, loss=loss)
@@ -166,15 +166,29 @@ class LoadedRopeTests(TestCase):
                 self.assertAlmostEqual(-rig.head, b, delta=.02)
                 self.assertGreater(rig.winder - rig.head, 3.9)
                 # The 20/16 comparison is deliberately shorter than 16/12.
-                self.assertGreater(rig.length - 10, 190 if c == 16 else 200)
+                self.assertGreater((rig.length - 18)*.95, 225)
                 if c:
                     self.assertAlmostEqual(-rig.winder, c, delta=.02)
                 else:
                     self.assertAlmostEqual(rig.eye, 15, delta=1)
                     self.assertLess(-rig.winder, 16)
 
+    def test_reserve(self):
+        # 35 mm fan, 12 mm pre-twist loss and a 10 mm tail.
+        # Allow opposed 9 mm bindings and 5 percent relaxation.
+        for c in (10, 12, 16):
+            for diameter in (1.9, 2.0, 2.2):
+                a = 340 - 35 - 12 - 10
+                length = sqrt(a*a - (2*pi*diameter*c/sqrt(3))**2)
+                self.assertLess(12 + a - length, 48)
+                self.assertGreater((length - 18)*.95, 220)
+        for key in (1,3):
+            rig, screen = self.run_lesson("compare", key=key, pitch=28, tilt=.56, diameter=2.2, loss=8)
+            self.assertIn("OFF. Check lay", screen)
+            self.assertGreater((rig.length - 18)*.95, 220)
+
     def test_counts_cannot_certify_output(self):
-        for name, key, c in [("turns", 3, 12), ("compare", 1, 8),
+        for name, key, c in [("turns", 3, 12), ("compare", 1, 10),
                               ("compare", 3, 16), ("travel", 3, 16)]:
             for fault in (dict(grip=False), dict(friction=.45)):
                 rig, screen = self.run_lesson(name, key=key, **fault)
@@ -182,6 +196,8 @@ class LoadedRopeTests(TestCase):
                 self.assertEqual(rig.length, 0)
                 if name == "travel":
                     self.assertIn("Turn cap", screen)
+                else:
+                    self.assertIn("Check yarn", screen)
             for blocked in "BC":
                 rig, screen = self.run_lesson(name, key=key, blocked=blocked)
                 self.assertIn("Drive stalled", screen)

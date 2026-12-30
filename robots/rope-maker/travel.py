@@ -58,7 +58,7 @@ def lesson(robot: ClassroomRobot):
                         if robot.button_is("center", "pressed"):
                             ok = False
                             reason = "Stopped"
-                        elif origin < 180 or origin > 300 or abs(robot.distance(RANGE, "mm") - origin) > 2:
+                        elif origin < 225 or origin > 335 or abs(robot.distance(RANGE, "mm") - origin) > 2:
                             ok = False
                             reason = "Check echo"
             last = origin

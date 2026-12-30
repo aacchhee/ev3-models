@@ -10,7 +10,7 @@ import step_plan
 import numpy as np
 sys.path.insert(0,str(ROOT/'cad/vehicles'))
 from vehicles.connectors import append_wiring
-from layout import layout, knot, fold, platform, surfaces
+from layout import tracks, layout, knot, fold, platform, surfaces
 
 plan,rows,frames=step_plan.load(HERE)
 parts={k:v.placement(row) for k,row in rows.items()}
@@ -32,10 +32,10 @@ def dressing():
     extras=[]
     # A card fastened to the side of the sled and three yarn centrelines.
     for i,(x,y,u,w,colour) in enumerate([(-40,0,-17.32,10,4),(0,-40,0,-20,1),(40,0,17.32,10,2)]):
-        pts=[[x,y,-90],[x,y,-115],[(x+u)/2,(y+w)/2,-420],[u,w,-734],[u,w,-751],[0,-2.5,-790]]
+        pts=[[x,y,-90],[x,y,-115],[(x+u)/2,(y+w)/2,-420],[u,w,-758.5],[u,w,-775.5],[0,-2.5,-940]]
         extras.append((v.draw.tube('strand'+str(i),pts,2.5,0),colour,np.eye(4)))
     extras += surfaces()
-    a,b,c,d=[[x,y,-777] for x,y in [(87,36.5),(287,36.5),(287,-113.5),(87,-113.5)]]
+    a,b,c,d=[[x,y,-927] for x,y in [(87,36.5),(287,36.5),(287,-113.5),(87,-113.5)]]
     v.draw.TUBE['target.dat']=(np.array([[a,b,c],[c,d,a]]),np.full(2,16))
     extras.append(('target',14,np.eye(4)))
     return extras
@@ -62,6 +62,8 @@ for n,f in enumerate(frames,1):
         if kind!='base':
             sled+=dressing()[-1:]
         image=platform(sled,kind)
+        if kind=='lane':
+            image=v.stack(image,tracks())
     elif kind in ('card','table'):
         image=layout([parts[k] for k in step['draw']]+surfaces(False,False)+dressing()[-1:],kind)
     elif kind=='tie-off':

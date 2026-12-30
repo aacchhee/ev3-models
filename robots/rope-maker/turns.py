@@ -6,6 +6,7 @@ from studio import classroom, ClassroomRobot
 def lesson(robot: ClassroomRobot):
     HEAD = "B"
     SLED = "C"
+    RANGE = 1
     robot.motor_stop(HEAD)
     robot.motor_stop(SLED)
     if HEAD == SLED:
@@ -36,6 +37,11 @@ def lesson(robot: ClassroomRobot):
         robot.reset_degrees(SLED)
         phase = 0
         reason = "Stopped"
+        first = robot.distance(RANGE, "mm")
+        last = first
+        if first < 225 or first > 335:
+            ok = False
+            reason = "Check echo"
         while phase < 2 and ok:
             goal = twist * 360
             if phase == 1:
@@ -44,6 +50,7 @@ def lesson(robot: ClassroomRobot):
             progress = 0
             previous = 0
             stamp = 0
+            origin = last
             power = 16
             running = False
             robot.reset_timer()
@@ -58,6 +65,12 @@ def lesson(robot: ClassroomRobot):
                     progress = robot.degrees(HEAD)
                 else:
                     progress = robot.degrees(SLED)
+                if ok:
+                    gap = robot.distance(RANGE, "mm")
+                    if abs(last - gap) > 4 or gap > first + 3 or first - gap >= 48:
+                        ok = False
+                        reason = "Check sled"
+                    last = gap
                 if ok and progress < goal:
                     elapsed = robot.timer() - stamp
                     if elapsed > 0.45:
@@ -78,6 +91,9 @@ def lesson(robot: ClassroomRobot):
                     robot.wait(0.02)
             robot.motor_stop(HEAD)
             robot.motor_stop(SLED)
+            if ok and phase == 1 and origin - last < 3:
+                ok = False
+                reason = "Check yarn"
             robot.write(robot.round(progress / 360), phase + 2)
             phase = phase + 1
         if ok:
