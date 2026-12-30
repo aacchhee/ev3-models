@@ -186,25 +186,25 @@ Gib bei „Pass baton“ den Papierstab an das nächste Team. Nur dessen Fahne s
 
 1. Use the long leg of each grey angle.
 2. Push a blue 3L pin, short end first, into hole 2 from the bend.
-3. Push a grey 3L axle into hole 3.
+3. Push a grey 3L axle into hole 3, flush on the inside.
 
 **NB**
 
 1. Bruk langarmen på hver grå vinkel.
 2. Trykk en blå 3L-pinne med kortenden først i hull 2 fra knekken.
-3. Trykk en grå 3L-aksel i hull 3.
+3. Skyv en grå 3L-aksling i hull 3, i flukt på innsiden.
 
 **RU**
 
 1. Используйте длинное плечо каждого серого уголка.
 2. Вставьте синий штифт 3L коротким концом в отверстие 2 от сгиба.
-3. Вставьте серую ось 3L в отверстие 3.
+3. Вставьте серую ось 3L в отверстие 3 заподлицо с внутренней стороной.
 
 **DE**
 
 1. Nimm den langen Schenkel jedes grauen Winkels.
 2. Stecke einen blauen 3L-Stift, kurzes Ende voran, in Loch 2 ab dem Knick.
-3. Stecke eine graue 3L-Achse in Loch 3.
+3. Stecke eine graue 3L-Achse innen bündig in Loch 3.
 
 ### 4 / 45
 
@@ -615,21 +615,25 @@ Gib bei „Pass baton“ den Papierstab an das nächste Team. Nur dessen Fahne s
 
 1. On the same beam, push a grey 3L axle into hole 6 and the short end of a blue 3L pin into hole 7.
 2. Slide the touch sensor on with its red button towards you.
+3. Leave one hole of the axle showing past the sensor.
 
 **NB**
 
 1. På samme bjelke trykker du en grå 3L-aksel i hull 6 og kortenden av en blå 3L-pinne i hull 7.
 2. Tre på trykksensoren med den røde knappen mot deg.
+3. La ett hull av akslingen stikke ut forbi sensoren.
 
 **RU**
 
 1. В ту же балку вставьте серую ось 3L в отверстие 6 и короткий конец синего штифта 3L в отверстие 7.
 2. Наденьте датчик касания красной кнопкой к себе.
+3. За датчиком должен выступать один шаг оси.
 
 **DE**
 
 1. Stecke in denselben Balken eine graue 3L-Achse in Loch 6 und das kurze Ende eines blauen 3L-Stifts in Loch 7.
 2. Schiebe den Tastsensor auf, roter Knopf zu dir.
+3. Lass die Achse ein Loch über den Sensor hinausragen.
 
 ### 18 / 45
 

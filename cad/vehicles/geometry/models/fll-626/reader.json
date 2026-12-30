@@ -32,10 +32,10 @@
   },
   {
    "text": [
-    "Use the long leg of each grey angle.\nPush a blue 3L pin, short end first, into hole 2 from the bend.\nPush a grey 3L axle into hole 3.",
-    "Bruk langarmen på hver grå vinkel.\nTrykk en blå 3L-pinne med kortenden først i hull 2 fra knekken.\nTrykk en grå 3L-aksel i hull 3.",
-    "Используйте длинное плечо каждого серого уголка.\nВставьте синий штифт 3L коротким концом в отверстие 2 от сгиба.\nВставьте серую ось 3L в отверстие 3.",
-    "Nimm den langen Schenkel jedes grauen Winkels.\nStecke einen blauen 3L-Stift, kurzes Ende voran, in Loch 2 ab dem Knick.\nStecke eine graue 3L-Achse in Loch 3."
+    "Use the long leg of each grey angle.\nPush a blue 3L pin, short end first, into hole 2 from the bend.\nPush a grey 3L axle into hole 3, flush on the inside.",
+    "Bruk langarmen på hver grå vinkel.\nTrykk en blå 3L-pinne med kortenden først i hull 2 fra knekken.\nSkyv en grå 3L-aksling i hull 3, i flukt på innsiden.",
+    "Используйте длинное плечо каждого серого уголка.\nВставьте синий штифт 3L коротким концом в отверстие 2 от сгиба.\nВставьте серую ось 3L в отверстие 3 заподлицо с внутренней стороной.",
+    "Nimm den langen Schenkel jedes grauen Winkels.\nStecke einen blauen 3L-Stift, kurzes Ende voran, in Loch 2 ab dem Knick.\nStecke eine graue 3L-Achse innen bündig in Loch 3."
    ],
    "parts": {
     "6558-1": 2,
@@ -236,10 +236,10 @@
   },
   {
    "text": [
-    "On the same beam, push a grey 3L axle into hole 6 and the short end of a blue 3L pin into hole 7.\nSlide the touch sensor on with its red button towards you.",
-    "På samme bjelke trykker du en grå 3L-aksel i hull 6 og kortenden av en blå 3L-pinne i hull 7.\nTre på trykksensoren med den røde knappen mot deg.",
-    "В ту же балку вставьте серую ось 3L в отверстие 6 и короткий конец синего штифта 3L в отверстие 7.\nНаденьте датчик касания красной кнопкой к себе.",
-    "Stecke in denselben Balken eine graue 3L-Achse in Loch 6 und das kurze Ende eines blauen 3L-Stifts in Loch 7.\nSchiebe den Tastsensor auf, roter Knopf zu dir."
+    "On the same beam, push a grey 3L axle into hole 6 and the short end of a blue 3L pin into hole 7.\nSlide the touch sensor on with its red button towards you.\nLeave one hole of the axle showing past the sensor.",
+    "På samme bjelke trykker du en grå 3L-aksel i hull 6 og kortenden av en blå 3L-pinne i hull 7.\nTre på trykksensoren med den røde knappen mot deg.\nLa ett hull av akslingen stikke ut forbi sensoren.",
+    "В ту же балку вставьте серую ось 3L в отверстие 6 и короткий конец синего штифта 3L в отверстие 7.\nНаденьте датчик касания красной кнопкой к себе.\nЗа датчиком должен выступать один шаг оси.",
+    "Stecke in denselben Balken eine graue 3L-Achse in Loch 6 und das kurze Ende eines blauen 3L-Stifts in Loch 7.\nSchiebe den Tastsensor auf, roter Knopf zu dir.\nLass die Achse ein Loch über den Sensor hinausragen."
    ],
    "parts": {
     "95648-15": 1,

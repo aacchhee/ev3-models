@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="640" viewBox="0 0 1180 640">
+ <defs>
+  <marker id="arr" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto-start-reverse"><path d="M0 0 8 4 0 8Z" fill="#06675e"/></marker>
+  <style>text{font: bold 22px sans-serif;fill:#163555}.dim{fill:none;stroke:#06675e;stroke-width:2.6;marker-start:url(#arr);marker-end:url(#arr)}.dash{fill:none;stroke:#527489;stroke-width:2;stroke-dasharray:6 6}.box{fill:#e8f1f7;stroke:#446382;stroke-width:3}</style>
+ </defs>
+ <rect width="1180" height="640" fill="white"/>
+ <rect x="12" y="12" width="1156" height="334" rx="14" fill="#f4f9fb"/>
+ <text x="36" y="47">1</text>
+ <path d="M112 177H786" stroke="#222a33" stroke-width="30"/>
+ <path d="M300 162H866" class="dash"/>
+ <rect x="36" y="91" width="196" height="142" rx="16" class="box"/>
+ <rect x="73" y="112" width="76" height="100" rx="8" fill="#6b8599"/>
+ <rect x="48" y="58" width="130" height="34" rx="9" fill="#253542"/>
+ <rect x="48" y="232" width="130" height="34" rx="9" fill="#253542"/>
+ <rect x="225" y="115" width="87" height="95" rx="14" class="box"/>
+ <path d="M312 124V153M312 171V200" stroke="#d75035" stroke-width="9"/>
+ <circle cx="283" cy="162" r="11" fill="#ffc347" stroke="#193e5d" stroke-width="4"/>
+ <path d="M312 86V44M687 122V44M777 120V44" class="dash"/>
+ <path d="M323 62H676M697 62H767" class="dim"/>
+ <text x="454" y="50">250 mm</text><text x="691" y="50">60 mm</text>
+ <path d="M466 143V115M466 211V238" fill="none" stroke="#06675e" stroke-width="3" marker-start="url(#arr)"/>
+ <text x="424" y="267">20 mm</text>
+ <rect x="777" y="101" width="302" height="126" rx="17" class="box"/>
+ <rect x="838" y="114" width="116" height="97" rx="6" fill="white"/>
+ <rect x="831" y="73" width="146" height="28" rx="9" fill="#253542"/><rect x="831" y="227" width="146" height="28" rx="9" fill="#253542"/>
+ <path d="M687 85V282" stroke="#d75035" stroke-width="10"/><path d="M777 85V282" stroke="#21907b" stroke-width="10"/>
+ <path d="M690 91H772M690 277H772" stroke="#9b7137" stroke-width="13"/>
+ <path d="M315 162H681" stroke="#ffc347" stroke-width="4" stroke-dasharray="8 7"/>
+ <path d="M266 287L283 181" class="dash"/><text x="174" y="311">3 · 40–50</text>
+ <text x="866" y="172">OFF</text>
+ <path d="M955 299H1059" stroke="#06675e" stroke-width="6" marker-end="url(#arr)"/>
+ <rect x="12" y="361" width="573" height="267" rx="14" fill="#f4f9fb"/><text x="36" y="397">2</text>
+ <rect x="110" y="430" width="185" height="139" rx="2" fill="#f6dbce" stroke="#d75035" stroke-width="5"/>
+ <path d="M188 430V390H217V430" fill="#f6dbce" stroke="#d75035" stroke-width="5"/>
+ <path d="M120 595H285M77 440V560" class="dim"/>
+ <text x="157" y="621">160 mm</text><text transform="translate(62 550) rotate(-90)">120 mm</text>
+ <path d="M319 500H554M318 607H554" class="dash"/>
+ <path d="M455 511V596" class="dim"/>
+ <text x="342" y="557">116 mm</text>
+ <path d="M203 500H342" class="dash"/>
+ <rect x="480" y="470" width="72" height="62" rx="8" class="box"/>
+ <path d="M479 481V520" stroke="#d75035" stroke-width="8"/>
+ <rect x="601" y="361" width="567" height="267" rx="14" fill="#f4f9fb"/><text x="625" y="397">3</text>
+ <text x="687" y="403">Lift flag</text><path d="M837 456V390" stroke="#06675e" stroke-width="5" marker-end="url(#arr)"/>
+ <path d="M885 389V469" stroke="#d75035" stroke-width="10"/><path d="M952 436V555" stroke="#21907b" stroke-width="10"/>
+ <path d="M885 473V555" stroke="#d75035" stroke-width="3" stroke-dasharray="5 6"/>
+ <rect x="660" y="462" width="60" height="76" rx="8" class="box"/><path d="M720 478V521" stroke="#d75035" stroke-width="9"/>
+ <path d="M730 500H942" stroke="#ffc347" stroke-width="6" stroke-dasharray="8 6"/>
+ <path d="M896 562H941" class="dim"/><text x="977" y="510">+60 mm</text>
+ <text x="670" y="598">3 ×</text><path d="M746 590H811" stroke="#06675e" stroke-width="4" marker-end="url(#arr)"/>
+ <text x="856" y="598">Pass baton</text>
+</svg>

@@ -8,6 +8,10 @@ Illustrated
 
 [Step plan](../../cad/vehicles/geometry/models/fll-626/plan.json) · [Editing instructions](../../STEP-PLANS.md)
 
+[Parts and cables](PARTS.md)
+
+[Python example, simulation and changing ports](PYTHON.md)
+
 Source · Brick Studio · [Fllcasts](https://www.fllcasts.com/materials/626-umjaho-the-relay-line-following-robot-built-with-lego-mindstorms-ev3)
 
 [Python profiles](profile.json) · `relay-rover`

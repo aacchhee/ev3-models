@@ -581,22 +581,22 @@
         [
           "Use the long leg of each grey angle.",
           "Push a blue 3L pin, short end first, into hole 2 from the bend.",
-          "Push a grey 3L axle into hole 3."
+          "Push a grey 3L axle into hole 3, flush on the inside."
         ],
         [
           "Bruk langarmen på hver grå vinkel.",
           "Trykk en blå 3L-pinne med kortenden først i hull 2 fra knekken.",
-          "Trykk en grå 3L-aksel i hull 3."
+          "Skyv en grå 3L-aksling i hull 3, i flukt på innsiden."
         ],
         [
           "Используйте длинное плечо каждого серого уголка.",
           "Вставьте синий штифт 3L коротким концом в отверстие 2 от сгиба.",
-          "Вставьте серую ось 3L в отверстие 3."
+          "Вставьте серую ось 3L в отверстие 3 заподлицо с внутренней стороной."
         ],
         [
           "Nimm den langen Schenkel jedes grauen Winkels.",
           "Stecke einen blauen 3L-Stift, kurzes Ende voran, in Loch 2 ab dem Knick.",
-          "Stecke eine graue 3L-Achse in Loch 3."
+          "Stecke eine graue 3L-Achse innen bündig in Loch 3."
         ]
       ],
       "eye": [
@@ -1362,19 +1362,23 @@
       "text": [
         [
           "On the same beam, push a grey 3L axle into hole 6 and the short end of a blue 3L pin into hole 7.",
-          "Slide the touch sensor on with its red button towards you."
+          "Slide the touch sensor on with its red button towards you.",
+          "Leave one hole of the axle showing past the sensor."
         ],
         [
           "På samme bjelke trykker du en grå 3L-aksel i hull 6 og kortenden av en blå 3L-pinne i hull 7.",
-          "Tre på trykksensoren med den røde knappen mot deg."
+          "Tre på trykksensoren med den røde knappen mot deg.",
+          "La ett hull av akslingen stikke ut forbi sensoren."
         ],
         [
           "В ту же балку вставьте серую ось 3L в отверстие 6 и короткий конец синего штифта 3L в отверстие 7.",
-          "Наденьте датчик касания красной кнопкой к себе."
+          "Наденьте датчик касания красной кнопкой к себе.",
+          "За датчиком должен выступать один шаг оси."
         ],
         [
           "Stecke in denselben Balken eine graue 3L-Achse in Loch 6 und das kurze Ende eines blauen 3L-Stifts in Loch 7.",
-          "Schiebe den Tastsensor auf, roter Knopf zu dir."
+          "Schiebe den Tastsensor auf, roter Knopf zu dir.",
+          "Lass die Achse ein Loch über den Sensor hinausragen."
         ]
       ],
       "eye": [
@@ -3072,6 +3076,154 @@
           95
         ],
         "hideBack": true
+      }
+    },
+    "seat-pins": {
+      "section": {
+        "parts": [
+          2
+        ],
+        "axle": 9,
+        "eye": [
+          0,
+          1,
+          0.05
+        ],
+        "scale": 5.1,
+        "size": [
+          474,
+          312
+        ],
+        "pins": [
+          8
+        ]
+      }
+    },
+    "links": {
+      "section": {
+        "parts": [
+          2,
+          12
+        ],
+        "axle": 9,
+        "eye": [
+          0,
+          1,
+          0.05
+        ],
+        "scale": 5.1,
+        "size": [
+          474,
+          312
+        ],
+        "pins": [
+          8
+        ]
+      }
+    },
+    "feet-axles": {
+      "section": {
+        "parts": [
+          21
+        ],
+        "axle": 27,
+        "eye": [
+          1,
+          0,
+          0.05
+        ],
+        "scale": 6,
+        "size": [
+          474,
+          312
+        ]
+      }
+    },
+    "switch": {
+      "section": {
+        "parts": [
+          47,
+          56
+        ],
+        "axle": 57,
+        "eye": [
+          0,
+          1,
+          0.05
+        ],
+        "scale": 5,
+        "size": [
+          474,
+          312
+        ],
+        "pins": [
+          58
+        ]
+      }
+    },
+    "button": {
+      "section": {
+        "parts": [
+          56,
+          61
+        ],
+        "axle": 60,
+        "eye": [
+          1,
+          0,
+          0
+        ],
+        "scale": 5,
+        "size": [
+          474,
+          312
+        ]
+      }
+    },
+    "grips": {
+      "section": {
+        "parts": [
+          61,
+          63,
+          64,
+          66,
+          67
+        ],
+        "axle": 62,
+        "eye": [
+          0,
+          0,
+          1
+        ],
+        "scale": 5,
+        "size": [
+          474,
+          312
+        ],
+        "pins": [
+          65
+        ]
+      }
+    },
+    "drive-axles": {
+      "section": {
+        "parts": [
+          14,
+          97
+        ],
+        "axle": 96,
+        "eye": [
+          0,
+          0,
+          -1
+        ],
+        "scale": 3.28,
+        "size": [
+          474,
+          312
+        ],
+        "motor": 14,
+        "hub": "99617c01"
       }
     }
   }
