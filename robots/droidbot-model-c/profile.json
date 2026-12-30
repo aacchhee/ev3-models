@@ -1,0 +1,30 @@
+{
+  "id": "droidbot-model-c",
+  "group": "FLL Tutorials",
+  "author": "Sanjay and Arvind Seshan / FLL Tutorials",
+  "url": "https://flltutorials.com/en/robotgame/building/one%20kit%20build/2018/06/18/DroidBot-Model-C.html",
+  "kind": "site",
+  "profiles": [
+    {
+      "id": "droidbot-model-c",
+      "name": "DroidBot Model C",
+      "kit": 45544,
+      "lesson": "droidbot-model-c",
+      "ports": {
+        "A": "medium",
+        "B": "large",
+        "C": "large",
+        "D": "medium",
+        "1": "color",
+        "2": "gyro",
+        "3": "color",
+        "4": "touch"
+      },
+      "optional": "",
+      "drive": [
+        "B",
+        "C"
+      ]
+    }
+  ]
+}
