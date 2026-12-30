@@ -4,5 +4,6 @@
   "api": [
     "spik3r"
   ],
-  "guide": "incomplete"
+  "guide": "illustrated",
+  "model": "cad/bonus/geometry/models/spik3r/model.ldr"
 }
