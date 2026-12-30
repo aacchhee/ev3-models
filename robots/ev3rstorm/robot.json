@@ -4,6 +4,6 @@
   "api": [
     "ev3rstorm"
   ],
-  "guide": "incomplete",
-  "model": "cad/rovers/geometry/models/ev3rstorm/model.ldr"
+  "guide": "illustrated",
+  "model": "cad/bonus/geometry/models/ev3rstorm/model.ldr"
 }
