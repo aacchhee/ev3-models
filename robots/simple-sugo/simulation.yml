@@ -1,0 +1,8 @@
+# Original classroom preset for the author's guide. See profile.json for wiring.
+# Wheel dimensions and direction are teaching estimates without a local CAD model.
+simple-sugo:
+  ports: AD
+  sign: 1
+  diameter: 56
+  spacing: 144
+  sensors: [color, '', '', color]

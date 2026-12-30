@@ -1,0 +1,9 @@
+# In model.ldr the 41897 tyres are centred at x = ±180 LDU (144 mm apart).
+# BUILD.md steps 32–34 add the right sensor. See profile.json for left and right.
+simple-sugo-standard:
+  ports: BC
+  sign: 1
+  diameter: 56
+  spacing: 144
+  sensors: [color, '', color, ultrasonic]
+  colorOrder: [3, 1]

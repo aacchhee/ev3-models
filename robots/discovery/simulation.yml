@@ -1,0 +1,9 @@
+# GUIDE.md specifies 56 mm tyres, 118 mm spacing and the colour sensor ports.
+# In assembly.ldr the 41897 tyre centres differ by 295 LDU (0.4 mm each).
+# Include the optional sensors from profile.json for classroom programs.
+discovery:
+  ports: BC
+  sign: 1
+  diameter: 56
+  spacing: 118
+  sensors: [touch, gyro, color, ultrasonic]

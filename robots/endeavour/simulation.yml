@@ -1,0 +1,8 @@
+# The 41897 tyres in model.ldr have centres at z = -87.5 and 167.5 LDU.
+# Their nominal diameter is 56 mm. GUIDE.md and profile.json give the wiring.
+endeavour:
+  ports: BC
+  sign: 1
+  diameter: 56
+  spacing: 102
+  sensors: [touch, gyro, color, ultrasonic]
