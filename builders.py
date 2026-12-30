@@ -6,6 +6,16 @@ from robot import Robot, _PORTS, brick_method, command
 from robotsquare import Rac3r
 
 
+REINDEER_PORTS = {"left_front": "A", "head": "B", "right_front": "D", "nose": "1", "beacon": "4"}
+
+
+class Rudolph(Mechanism):
+
+    @command
+    def tilt(self, degrees=6):
+        self.motor(REINDEER_PORTS["head"], degrees=travel(degrees, 12), speed=8 if degrees > 0 else -8)
+
+
 CORE_PORTS = {"egg": "A", "pen": "B", "arm": "C"}
 
 
@@ -151,6 +161,8 @@ class LavaR3x(Mechanism):
 
 
 BUILDERS = {
+    "ev3ram-rudolph": Model(31313, "Rudolph the Reindeer", Rudolph, "ev3ram-rudolph",
+                                  {"A": "large", "B": "medium", "D": "large", "1": "touch", "4": "infrared"}, roles=REINDEER_PORTS),
     "egg-decorator-core": Model(45544, "Egg Decorator Core", EggDecoratorCore,
                                 "egg-decorator-core", {"A": "large", "B": "medium", "C": "large"},
                                 roles=CORE_PORTS),

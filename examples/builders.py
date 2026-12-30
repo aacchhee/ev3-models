@@ -1,5 +1,6 @@
 """A finite offline challenge for each additional build."""
 
+from builders import Rudolph
 from builders import EggDecorator, EggDecoratorCore, FormulaEV3, LavaR3x, Sk3tchBot, Snatch3r
 from robot import brick_lesson
 
@@ -68,7 +69,20 @@ def walk(r):
         r.look(-15)
 
 
+@brick_lesson(robot=Rudolph)
+def nod(r):
+    while not r.button(2):
+        r.wait(0.05)
+    r.tilt(6)
+    r.wait(0.3)
+    r.tilt(-12)
+    r.wait(0.3)
+    r.tilt(6)
+
+
 def cases(demo):
+    yield "ev3ram-rudolph", demo(nod, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-rudolpf-the-rendeer/",
+                                 "Tilt the antlers and return to the starting angle", buttons=(2,))
     book = "https://robotsquare.com/books/ev3discovery/"
     yield "egg-decorator-core", demo(three_dots, "https://www.youtube.com/watch?v=1yc62Ku6-4I",
                                       "Draw three dots one eighth of a turn apart", buttons=(2,))
