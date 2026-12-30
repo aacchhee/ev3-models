@@ -17,6 +17,12 @@
         "4": "infrared"
       },
       "optional": "",
+      "roles": {
+        "A": "steering",
+        "B": "left",
+        "C": "right",
+        "4": "infrared"
+      },
       "drive": [
         "B",
         "C"
