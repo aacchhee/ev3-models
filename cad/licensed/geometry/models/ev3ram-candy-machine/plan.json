@@ -15,17 +15,71 @@
   "boxed": true,
   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "credit": [
-   "Design by EV3 Robots and More · © 2017 EV3 Robots and More · Redrawn by Brick Studio with smaller steps, a raised EV3, new feet and cable routes · LDraw.org (CC BY 2.0 and 4.0) · CC BY-NC-SA 4.0",
-   "Design av EV3 Robots and More · © 2017 EV3 Robots and More · Tegnet på nytt av Brick Studio med kortere trinn, hevet EV3, nye føtter og ny kabelføring · LDraw.org (CC BY 2.0 og 4.0) · CC BY-NC-SA 4.0",
-   "Автор модели EV3 Robots and More · © 2017 EV3 Robots and More · Перерисовано Brick Studio. Шаги разделены, блок EV3 поднят, добавлены опоры и схемы кабелей · LDraw.org (CC BY 2.0 и 4.0) · CC BY-NC-SA 4.0",
-   "Entwurf von EV3 Robots and More · © 2017 EV3 Robots and More · Neu gezeichnet von Brick Studio mit kleineren Schritten, höherem EV3, neuen Füßen und Kabelwegen · LDraw.org (CC BY 2.0 und 4.0) · CC BY-NC-SA 4.0"
+   "Design by EV3 Robots and More · © 2017 EV3 Robots and More · Redrawn by Brick Studio with smaller steps, a raised EV3, new feet, gate stops and cable routes · LDraw.org (CC BY 2.0 and 4.0) · CC BY-NC-SA 4.0",
+   "Design av EV3 Robots and More · © 2017 EV3 Robots and More · Tegnet på nytt av Brick Studio med kortere trinn, hevet EV3, nye føtter, portstoppere og ny kabelføring · LDraw.org (CC BY 2.0 og 4.0) · CC BY-NC-SA 4.0",
+   "Автор модели EV3 Robots and More · © 2017 EV3 Robots and More · Перерисовано Brick Studio. Шаги разделены, блок EV3 поднят, добавлены опоры, упоры заслонки и схемы кабелей · LDraw.org (CC BY 2.0 и 4.0) · CC BY-NC-SA 4.0",
+   "Entwurf von EV3 Robots and More · © 2017 EV3 Robots and More · Neu gezeichnet von Brick Studio mit kleineren Schritten, höherem EV3, neuen Füßen, Anschlägen und Kabelwegen · LDraw.org (CC BY 2.0 und 4.0) · CC BY-NC-SA 4.0"
   ],
   "use": [
    [
-    "Test the empty slider first. Never turn the crank all the way round.",
-    "Prøv sleiden uten godteri først. Ikke vri sveiven helt rundt.",
-    "Сначала проверьте ползунок без конфет. Не делайте полный оборот кривошипа.",
-    "Teste den Schieber zuerst ohne Süßigkeiten. Drehe die Kurbel nie ganz herum."
+    "With the EV3 off, set the two gaps in step 170 to 3–3.5 mm. Test empty first. Never turn the crank all the way round.",
+    "Slå av EV3 og still inn begge åpningene i trinn 170 på 3–3,5 mm. Prøv først uten godteri. Drei aldri sveiven helt rundt.",
+    "Выключите EV3. В шаге 170 выставьте оба зазора на 3–3,5 мм. Сначала проверьте пустой автомат. Не делайте полный оборот кривошипа.",
+    "Schalte den EV3 aus. Stelle beide Abstände in Schritt 170 auf 3–3,5 mm ein. Teste zuerst ohne Bonbons. Drehe die Kurbel nie ganz herum."
+   ],
+   [
+    "On a level table, leave 17 mm of axle beyond each red stop in steps 102 and 114. Check the gate touches both stops. Mark home and 50° in the direction that widens both gaps.",
+    "Sett automaten på et plant bord. La 17 mm av hver aksel stikke ut forbi de røde stopperne i trinn 102 og 114. Porten skal ligge mot begge. Merk av startstillingen og 50° i retningen som øker begge avstandene.",
+    "Поставьте автомат на ровный стол. В шагах 102 и 114 оставьте 17 мм каждой оси за красным упором. Заслонка должна касаться обоих упоров. Отметьте начальное положение и 50° в сторону увеличения обоих зазоров.",
+    "Stelle den Automaten auf einen ebenen Tisch. Lass in Schritt 102 und 114 je 17 mm Achse über den roten Anschlag hinausragen. Die Sperre soll an beiden Anschlägen anliegen. Markiere die Startstellung und 50° in der Richtung, in der beide Spalte größer werden."
+   ],
+   [
+    "Reverse step 137 with the power off. Unclip the two top sockets and pull the gate straight off. Tape the 4 mm backing in step 170 to the rear uprights, flush with the bed. Centre the notch over the slider.",
+    "Gå baklengs gjennom trinn 137 med EV3 avslått. Løsne de to kuleskålene øverst og trekk porten rett av. Teip den 4 mm tykke bakplaten i trinn 170 til de bakre stolpene, helt ned til banen. Sentrer hakket over sleiden.",
+    "При выключенном EV3 выполните шаг 137 в обратном порядке. Отщёлкните два верхних шарнира и снимите заслонку с осей. Приклейте скотчем пластину толщиной 4 мм из шага 170 к задним стойкам вплотную к настилу. Вырез по центру над ползунком.",
+    "Gehe Schritt 137 bei ausgeschaltetem EV3 rückwärts durch. Löse oben beide Kugelpfannen und ziehe die Sperre gerade ab. Klebe die 4 mm dicke Rückwand aus Schritt 170 an die hinteren Stützen bis an die Bahn. Richte die Aussparung mittig über dem Schieber aus."
+   ],
+   [
+    "Centre the smooth strip under the outlet. Start 15 mm inside. Leave 40 mm below the lip. Support it on two blocks beyond the EV3 and tape it down. Drop 18 mm per 100 mm into a tray. Keep at least 3 mm clear of wires. Leave Back and the other buttons free.",
+    "Legg den glatte stripen midt under utløpet. Start 15 mm innenfor kanten, med 40 mm klaring under kanten. Fest stripen med teip på to klosser utenfor EV3. La den falle 18 mm per 100 mm ned mot en skål. Hold minst 3 mm avstand til kablene. Hold Tilbake og de andre knappene fri.",
+    "Расположите гладкую полоску по центру под выходом. Заведите её на 15 мм внутрь. Оставьте 40 мм под краем настила. Закрепите полоску скотчем на двух подставках за пределами EV3 с уклоном в лоток на 18 мм каждые 100 мм. До кабелей оставьте не менее 3 мм. Не закрывайте кнопку «Назад» и другие кнопки.",
+    "Lege den glatten Streifen mittig unter den Auslass. Schiebe ihn 15 mm nach innen. Lass 40 mm Platz unter der Kante. Klebe ihn auf zwei Stützen außerhalb des EV3. Er soll zur Schale hin um 18 mm je 100 mm fallen. Halte mindestens 3 mm Abstand zu Kabeln. Lass die Zurück-Taste und alle anderen Tasten frei."
+   ],
+   [
+    "Use a soft, flat wrapped sweet, at most 12 g. Allow 79–81 mm across the bed, 30.5–31.5 mm along it and 13–13.5 mm high even under two more. Choose smooth, evenly filled packets with square ends. Fold and tape loose seams flat.",
+    "Bruk mykt, flatt godteri i papir, høyst 12 g. Pakken skal måle 79–81 mm på tvers, 30,5–31,5 mm langs banen og 13–13,5 mm i høyden selv under to andre. Velg glatte, jevnt fylte pakker med rette kanter. Brett og teip løse skjøter flate.",
+    "Возьмите мягкую плоскую конфету в обёртке весом до 12 г. Размеры упаковки поперёк настила 79–81 мм, вдоль него 30,5–31,5 мм, высота 13–13,5 мм даже под двумя другими. Нужны гладкие, равномерно заполненные пакеты с прямыми торцами. Загните и заклейте края обёртки.",
+    "Nimm ein weiches, flach verpacktes Bonbon bis 12 g. Das Päckchen soll quer zur Bahn 79–81 mm, längs 30,5–31,5 mm und auch unter zwei weiteren 13–13,5 mm in der Höhe messen. Wähle glatte, gleichmäßig gefüllte Päckchen mit geraden Kanten. Falte lose Nähte flach und klebe sie fest."
+   ],
+   [
+    "Test for drag. A packet must slide on another packet and on a smooth LEGO beam tilted 25 mm per 100 mm. On a sample of the strip it must slide at 16 mm per 100 mm. Keep the slot empty and the light steady.",
+    "Prøv friksjonen. En pakke må gli på en annen pakke og på en glatt LEGO-bjelke ved et fall på 25 mm per 100 mm. På en bit av stripen må den gli ved 16 mm per 100 mm. Hold myntsporet tomt og lyset jevnt.",
+    "Проверьте трение. Пакет должен сам соскальзывать с другого пакета и гладкой балки LEGO при уклоне 25 мм на 100 мм, а с образца полоски при уклоне 16 мм на 100 мм. Оставьте прорезь для монет пустой. Освещение должно быть постоянным.",
+    "Prüfe die Reibung. Das Päckchen muss auf einem zweiten und auf einem glatten LEGO-Balken bei 25 mm Gefälle je 100 mm rutschen. Auf einem Stück des Streifens muss es schon bei 16 mm je 100 mm rutschen. Lass den Münzschlitz leer. Sorge für gleichmäßiges Licht."
+   ],
+   [
+    "For each load, switch off and remove the gate as above. Stack the packets flat and centred against the backing, long side across. Refit the gate as in step 137. Turn the crank slowly by hand from mark to mark and back for each packet. Only power up after all clear the gate and the next drops flat. Reload with power off.",
+    "Slå av og ta av porten som over hver gang du fyller på. Legg pakkene flatt i en stabel midt mot bakplaten, med langsiden på tvers. Sett porten på igjen som i trinn 137. Drei sveiven sakte for hånd fra merke til merke og tilbake for hver pakke. Slå på først når alle passerer fritt og den neste faller flatt ned. Fyll på med EV3 avslått.",
+    "Перед каждой загрузкой выключите EV3 и снимите заслонку. Уложите пакеты ровной стопкой по центру вплотную к пластине, длинной стороной поперёк. Верните заслонку по шагу 137. Для каждого пакета медленно поверните кривошип рукой от метки до метки и обратно. Включайте EV3 лишь после того, как все пакеты вышли по одному и каждый следующий лёг ровно. Загружайте при выключенном EV3.",
+    "Schalte vor jedem Befüllen den EV3 aus und löse die Sperre wie oben. Staple die Päckchen flach und mittig an der Rückwand, lange Seite quer. Setze die Sperre wie in Schritt 137 ein. Drehe die Kurbel für jedes Päckchen langsam von Hand von Marke zu Marke und zurück. Schalte erst ein, wenn alle frei durchlaufen und das nächste jeweils flach nachrückt. Fülle bei ausgeschaltetem EV3 nach."
+   ],
+   [
+    "Download dispense.py from Model files at the bottom of this page. In Brick Studio choose Open code, connect the EV3 and run it. Use D for the large motor, 1 for touch and 4 for colour. Keep hands away from moving parts. Have an adult supervise.",
+    "Last ned dispense.py fra Modellfiler nederst på siden. Velg Åpne kode i Brick Studio, koble til EV3 og kjør programmet. Bruk D til den store motoren, 1 til trykksensoren og 4 til fargesensoren. Hold hendene unna deler som beveger seg. Ha en voksen til stede.",
+    "Скачайте dispense.py из раздела «Файлы модели» внизу страницы. В Brick Studio нажмите «Открыть код», подключите EV3 и запустите программу. Подключите большой мотор к D, датчик касания к 1 и датчик цвета к 4. Держите руки подальше от движущихся деталей. Проводите опыты под присмотром взрослого.",
+    "Lade dispense.py unter Modelldateien am Ende dieser Seite herunter. Wähle in Brick Studio Code öffnen, verbinde den EV3 und starte das Programm. Schließe den großen Motor an D, den Berührungssensor an 1 und den Farbsensor an 4 an. Halte die Hände von beweglichen Teilen fern. Lass dir von einem Erwachsenen helfen."
+   ],
+   [
+    "Each choice or press has ten seconds. Release all buttons. On green, press the touch sensor for half a second and release. A change of 12 light points blocks the start. Watch the tray yourself.",
+    "Du har ti sekunder til hvert valg og trykk. Slipp alle knapper. Når det lyser grønt, trykk på trykksensoren i et halvt sekund og slipp. En endring på 12 lyspoeng sperrer starten. Se selv etter i skålen.",
+    "На каждый выбор и нажатие даётся десять секунд. Отпустите все кнопки. При зелёном свете нажмите датчик касания на полсекунды и отпустите. Изменение отражения на 12 пунктов блокирует пуск. Сами проверьте лоток.",
+    "Du hast zehn Sekunden pro Auswahl und Tastendruck. Lass alle Tasten los. Drücke bei Grün den Berührungssensor eine halbe Sekunde und lass ihn los. Eine Änderung um 12 Lichtpunkte sperrt den Start. Schau selbst in die Schale."
+   ],
+   [
+    "If a packet sticks, two come out or a mark is missed, press Back. On a fault or timeout switch off before touching the mechanism. Clear it, reset both gaps and repeat the empty test. Never force the crank.",
+    "Trykk Tilbake hvis en pakke sitter fast, to kommer ut eller sveiven bommer på et merke. Ved feil eller tidsavbrudd må du slå av før du tar på mekanismen. Tøm den, still inn begge åpningene og gjenta tomtesten. Bruk aldri makt.",
+    "При застревании, выходе двух пакетов или несовпадении меток нажмите «Назад». При ошибке или истечении времени выключите EV3, прежде чем касаться механизма. Освободите его, восстановите оба зазора и повторите пустую проверку. Не применяйте силу.",
+    "Drücke Zurück, falls ein Päckchen klemmt, zwei herausfallen oder die Kurbel eine Marke verfehlt. Schalte bei Fehler oder Zeitablauf den EV3 aus, bevor du ins Gerät greifst. Leere es, stelle beide Abstände ein und wiederhole den Leertest. Wende keine Gewalt an."
    ],
    [
     "Keep the loose colour sensor cable outside the frame. To unplug it later, take off the coin slot unit first.",
@@ -38,12 +92,6 @@
     "Vi løftet EV3 og trykksensoren ett hull og satte på føtter på 5L og 9L for å få plass til det oppladbare batteriet.",
     "Чтобы поместился аккумулятор, мы подняли блок EV3 и датчик касания на одно отверстие и добавили опоры 5L и 9L.",
     "Damit der Akku passt, sitzen EV3 und Berührungssensor ein Loch höher. Als Füße dienen zwei Balken mit 5 und 9 Löchern."
-   ],
-   [
-    "Download dispense.py from Model files at the bottom of this page. Start it with the slot empty. Press the centre button, then tap the touch sensor within ten seconds for one push.",
-    "Last ned dispense.py fra Modellfiler nederst på denne siden. Start programmet med tomt myntspor. Trykk på midtknappen og deretter på trykksensoren innen ti sekunder for ett skyv.",
-    "Скачайте dispense.py: ссылка «Файлы модели» внизу этой страницы. Запустите программу без монеты. Нажмите центральную кнопку, а затем в течение десяти секунд нажмите датчик касания для одного хода.",
-    "Lade dispense.py herunter, unter Modelldateien am Ende dieser Seite. Starte das Programm mit leerem Münzschlitz. Drücke die Mitteltaste und dann innerhalb von zehn Sekunden den Berührungssensor für einen Schub."
    ]
   ]
  },
@@ -5242,23 +5290,32 @@
   {
    "id": "fit-190",
    "refs": [
-    190
+    190,
+    316
    ],
    "eye": [0.84, -0.41, -1],
    "sourceStep": 55,
    "page": 67,
    "text": [
     [
-     "Slide the 13L beam onto the 8L axle and blue pin together."
+     "Slide the 13L beam onto the 8L axle and blue pin together.",
+     "Then slide a red block onto the axle, round hole above it.",
+     "Leave 17 mm of axle free."
     ],
     [
-     "Tre 13L-bjelken på både 8L-akselen og blå pinne."
+     "Tre 13L-bjelken på både 8L-akselen og blå pinne.",
+     "Tre på en rød kloss med det runde hullet over akselen.",
+     "La 17 mm av akselen stikke ut."
     ],
     [
-     "Наденьте балку 13L на ось 8L и синий штифт."
+     "Наденьте балку 13L на ось 8L и синий штифт.",
+     "Наденьте красный блок круглым отверстием вверх.",
+     "Оставьте снаружи 17 мм оси."
     ],
     [
-     "Schiebe den 13L-Balken zugleich auf 8L-Achse und blauen Stift."
+     "Schiebe den 13L-Balken zugleich auf 8L-Achse und blauen Stift.",
+     "Schiebe einen roten Block auf die Achse, rundes Loch nach oben.",
+     "Lass 17 mm der Achse frei."
     ]
    ],
    "only": [
@@ -5276,8 +5333,27 @@
       190
      ],
      [172, -63.29, 0.02]
+    ],
+    [
+     [
+      316
+     ],
+     [239.31, -88.06, 0.02]
     ]
-   ]
+   ],
+   "detail": {
+    "kind": "cutaway",
+    "axis": 183,
+    "show": [
+     183,
+     190,
+     316,
+     184,
+     185
+    ],
+    "eye": [0, 0, -1],
+    "width": 80
+   }
   },
   {
    "id": "fit-191",
@@ -5310,7 +5386,8 @@
     186,
     187,
     188,
-    189
+    189,
+    316
    ],
    "pull": [
     [
@@ -5361,7 +5438,8 @@
     188,
     189,
     191,
-    192
+    192,
+    316
    ],
    "pull": [
     [
@@ -5424,7 +5502,8 @@
     192,
     193,
     194,
-    195
+    195,
+    316
    ],
    "pull": [
     [
@@ -5480,7 +5559,8 @@
     194,
     195,
     196,
-    197
+    197,
+    316
    ],
    "pull": [
     [
@@ -5548,7 +5628,8 @@
     197,
     198,
     199,
-    200
+    200,
+    316
    ],
    "pull": [
     [
@@ -5609,7 +5690,8 @@
     199,
     200,
     201,
-    202
+    202,
+    316
    ],
    "pull": [
     [
@@ -5633,7 +5715,8 @@
       199,
       200,
       201,
-      202
+      202,
+      316
      ],
      [0, -0.04, -156]
     ]
@@ -5902,23 +5985,32 @@
   {
    "id": "fit-213",
    "refs": [
-    213
+    213,
+    317
    ],
    "eye": [0.84, -0.41, 1],
    "sourceStep": 61,
    "page": 77,
    "text": [
     [
-     "Fit the next 13L beam over the long axle and blue pin."
+     "Fit the next 13L beam over the long axle and blue pin.",
+     "Then slide a red block onto the axle, round hole above it.",
+     "Leave 17 mm of axle free."
     ],
     [
-     "Tre 13L-bjelken på den lange akselen og blå pinne."
+     "Tre 13L-bjelken på den lange akselen og blå pinne.",
+     "Tre på en rød kloss med det runde hullet over akselen.",
+     "La 17 mm av akselen stikke ut."
     ],
     [
-     "Наденьте следующую балку 13L на длинную ось и синий штифт."
+     "Наденьте следующую балку 13L на длинную ось и синий штифт.",
+     "Наденьте красный блок круглым отверстием вверх.",
+     "Оставьте снаружи 17 мм оси."
     ],
     [
-     "Stecke den nächsten 13L-Balken auf lange Achse und blauen Stift."
+     "Stecke den nächsten 13L-Balken auf lange Achse und blauen Stift.",
+     "Schiebe einen roten Block auf die Achse, rundes Loch nach oben.",
+     "Lass 17 mm der Achse frei."
     ]
    ],
    "only": [
@@ -5936,8 +6028,27 @@
       213
      ],
      [172, -63.29, 0.02]
+    ],
+    [
+     [
+      317
+     ],
+     [239.31, -88.06, 0.02]
     ]
-   ]
+   ],
+   "detail": {
+    "kind": "cutaway",
+    "axis": 206,
+    "show": [
+     206,
+     213,
+     317,
+     207,
+     208
+    ],
+    "eye": [0, 0, 1],
+    "width": 80
+   }
   },
   {
    "id": "fit-214",
@@ -5970,7 +6081,8 @@
     209,
     210,
     211,
-    212
+    212,
+    317
    ],
    "pull": [
     [
@@ -6021,7 +6133,8 @@
     211,
     212,
     214,
-    215
+    215,
+    317
    ],
    "pull": [
     [
@@ -6084,7 +6197,8 @@
     215,
     216,
     217,
-    218
+    218,
+    317
    ],
    "pull": [
     [
@@ -6140,7 +6254,8 @@
     217,
     218,
     219,
-    220
+    220,
+    317
    ],
    "pull": [
     [
@@ -6208,7 +6323,8 @@
     220,
     221,
     222,
-    223
+    223,
+    317
    ],
    "pull": [
     [
@@ -6273,7 +6389,8 @@
     222,
     223,
     224,
-    225
+    225,
+    317
    ],
    "pull": [
     [
@@ -6297,7 +6414,8 @@
       222,
       223,
       224,
-      225
+      225,
+      317
      ],
      [0, 0.04, 156]
     ]
@@ -6461,12 +6579,12 @@
    ],
    "arrows": [
     [
-     [37.53, -412.7, -159.9],
-     [37.53, -412.7, -61.9]
+     [58.64, -420.47, -159.9],
+     [58.64, -420.47, -61.9]
     ],
     [
-     [37.53, -412.65, 36.6],
-     [37.53, -412.65, 0]
+     [58.64, -420.42, 36.6],
+     [58.64, -420.42, 0.0]
     ]
    ]
   },
@@ -6517,12 +6635,12 @@
    ],
    "arrows": [
     [
-     [96.39, -391.74, -243.69],
-     [62.6, -379.3, -243.69]
+     [117.5, -399.51, -243.69],
+     [83.71, -387.07, -243.69]
     ],
     [
-     [169.59, -418.67, -243.69],
-     [135.81, -406.24, -243.69]
+     [190.7, -426.44, -243.69],
+     [156.92, -414.01, -243.69]
     ]
    ],
    "detail": {
@@ -6637,12 +6755,12 @@
    ],
    "arrows": [
     [
-     [37.53, -412.7, -96.4],
-     [37.53, -412.7, -21.9]
+     [58.64, -420.47, -96.4],
+     [58.64, -420.47, -21.9]
     ],
     [
-     [37.53, -412.65, 100.1],
-     [37.53, -412.65, 40]
+     [58.64, -420.42, 100.1],
+     [58.64, -420.42, 40.0]
     ]
    ]
   },
@@ -6749,12 +6867,12 @@
    ],
    "arrows": [
     [
-     [96.39, -391.74, 183.91],
-     [62.6, -379.3, 183.91]
+     [117.5, -399.51, 183.91],
+     [83.71, -387.07, 183.91]
     ],
     [
-     [169.59, -418.67, 183.91],
-     [135.81, -406.24, 183.91]
+     [190.7, -426.44, 183.91],
+     [156.92, -414.01, 183.91]
     ]
    ],
    "detail": {
@@ -6855,20 +6973,20 @@
    ],
    "arrows": [
     [
-     [62.39, -345.08, 35.1],
-     [62.39, -345.08, 2.1]
+     [83.5, -352.85, 35.1],
+     [83.5, -352.85, 2.1]
     ],
     [
-     [62.39, -345.05, 110.1],
-     [62.39, -345.05, 85]
+     [83.5, -352.82, 110.1],
+     [83.5, -352.82, 85.0]
     ],
     [
-     [48.58, -382.61, 35.1],
-     [48.58, -382.61, 2.1]
+     [69.69, -390.38, 35.1],
+     [69.69, -390.38, 2.1]
     ],
     [
-     [48.58, -382.59, 110.1],
-     [48.58, -382.59, 85]
+     [69.69, -390.36, 110.1],
+     [69.69, -390.36, 85.0]
     ]
    ]
   },
@@ -6930,8 +7048,8 @@
    ],
    "arrows": [
     [
-     [112, -268, -30],
-     [74, -371, -30]
+     [133.11, -275.77, -30.0],
+     [95.11, -378.77, -30.0]
     ]
    ]
   },
@@ -7191,12 +7309,12 @@
    ],
    "arrows": [
     [
-     [-74.54, -676.28, -25.81],
-     [-74.54, -676.28, -46]
+     [-72.93, -666.44, -25.81],
+     [-72.93, -666.44, -46.0]
     ],
     [
-     [-74.54, -676.28, 54.19],
-     [-74.54, -676.28, 14.19]
+     [-72.93, -666.44, 54.19],
+     [-72.93, -666.44, 14.19]
     ]
    ]
   },
@@ -7270,22 +7388,22 @@
    "text": [
     [
      "Adjust the two sliding stops to the spacing of the projecting support axles.",
-     "Slide both on together.",
+     "Slide both up to the red blocks.",
      "Snap the free sockets onto the two balls inside the top frame."
     ],
     [
      "Tilpass de to skyvbare stopperne til avstanden mellom støtteakslene.",
-     "Tre dem på samtidig.",
+     "Skyv begge inn mot de røde klossene.",
      "Trykk de frie skålene på kulene inne i topprammen."
     ],
     [
      "Раздвиньте подвижные упоры по ширине выступающих осей опор.",
-     "Наденьте оба одновременно.",
+     "Сдвиньте оба до красных блоков.",
      "Защёлкните свободные гнёзда на шариках внутри верхней рамы."
     ],
     [
      "Richte die Schiebeanschläge auf den Abstand der Stützachsen aus.",
-     "Schiebe beide zugleich auf.",
+     "Schiebe beide bis an die roten Blöcke.",
      "Drücke die freien Pfannen auf die Kugeln im oberen Rahmen."
     ]
    ],
@@ -9247,24 +9365,24 @@
    ],
    "text": [
     [
-     "With the EV3 off, leave a 1 mm gap between the red bushes at each stop.",
-     "Never turn the crank all the way round.",
-     "Start the program with the machine empty."
+     "Power off. Set both red bush gaps to 3–3.5 mm.",
+     "Turn the empty crank by hand 50° to widen both gaps, then back. Never make a full turn.",
+     "See Projects for the backing and catch strip."
     ],
     [
-     "Slå av EV3 og la det være 1 mm mellom de røde hylsene ved hver stopper.",
-     "Drei aldri sveiven helt rundt.",
-     "Start programmet med tom automat."
+     "Slå av EV3. Still inn 3–3,5 mm mellom de røde hylsene på hver side.",
+     "Drei sveiva for hånd uten last, 50° så begge avstandene øker, og tilbake. Drei aldri en hel runde.",
+     "Se Prosjekter for bakplaten og stripen."
     ],
     [
-     "Выключите EV3 и оставьте зазор 1 мм между красными втулками у каждого упора.",
-     "Не делайте полный оборот кривошипа.",
-     "Запустите программу с пустым автоматом."
+     "Выключите EV3. Оставьте по 3–3,5 мм между красными втулками с обеих сторон.",
+     "Без груза поверните кривошип рукой на 50° в сторону увеличения зазоров и обратно. Не делайте полный оборот.",
+     "Установите пластину и полоску по разделу «Проекты»."
     ],
     [
-     "Lass bei ausgeschaltetem EV3 an jedem Anschlag 1 mm Abstand zwischen den roten Buchsen.",
-     "Drehe die Kurbel nie ganz herum.",
-     "Starte das Programm mit leerem Automaten."
+     "Schalte den EV3 aus. Lass auf beiden Seiten 3–3,5 mm Luft zwischen den roten Buchsen.",
+     "Drehe die Kurbel ohne Last von Hand 50°, sodass beide Spalte größer werden, dann zurück. Drehe nie ganz herum.",
+     "Rückwand und Streifen sind unter Projekte erklärt."
     ]
    ]
   }
@@ -9584,7 +9702,9 @@
    310,
    311,
    315,
-   313
+   313,
+   316,
+   317
   ],
   "eye": [-0.65, -0.47, 1],
   "routes": [
@@ -9592,5 +9712,6 @@
    "1",
    "4"
   ]
- }
+ },
+ "homeAdvance": 3
 }

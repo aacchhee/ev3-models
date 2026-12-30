@@ -8,6 +8,8 @@ Illustrated
 
 [Build notes](../../cad/lessons/geometry/models/sambot/BUILD.md)
 
+[Python example, simulation and changing ports](PYTHON.md)
+
 Source · [Anderson Harayashiki Moreira](https://ev3lessons.com/RobotDesigns/instructions/SamBot.pdf)
 
 [Python profiles](profile.json) · `sambot`

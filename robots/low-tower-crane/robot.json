@@ -1,0 +1,9 @@
+{
+  "name": "Low Tower Crane",
+  "guide": "illustrated",
+  "model": "cad/machines/geometry/models/fll-576/model.ldr",
+  "api": [
+    "low-tower-crane"
+  ],
+  "inspiration": "fll-576"
+}

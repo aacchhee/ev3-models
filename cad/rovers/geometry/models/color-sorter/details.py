@@ -237,8 +237,8 @@ def bins(parts, num, angles):
         x = x0+mm*2.5*scale
         tint = '#'+draw.PAL[colour]
         d.line([(x,919),(x,964)],fill=tint,width=6)
-        d.polygon([(x-84,965),(x-65,1070),(x+65,1070),(x+84,965)],fill=tint)
-        d.ellipse((x-84,945,x+84,985),fill='white',outline=tint,width=7)
+        d.rectangle((x-83,965,x+83,1070),fill=tint)
+        d.rectangle((x-83,943,x+83,1000),fill='white',outline=tint,width=7)
         d.text((x,1116),f'D {mm*3}°' if angles else f'{mm} mm',anchor='mm',
                font=draw.F(35),fill=draw.DARK)
     return im

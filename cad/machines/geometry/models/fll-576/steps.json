@@ -1,0 +1,414 @@
+[
+  {
+    "id": "tower",
+    "first": 1,
+    "last": 1
+  },
+  {
+    "id": "left-pins",
+    "first": 2,
+    "last": 3
+  },
+  {
+    "id": "left-frame",
+    "first": 4,
+    "last": 4
+  },
+  {
+    "id": "left-back-pin",
+    "first": 5,
+    "last": 5
+  },
+  {
+    "id": "left-back-post",
+    "first": 6,
+    "last": 6
+  },
+  {
+    "id": "left-front-pins",
+    "first": 7,
+    "last": 8
+  },
+  {
+    "id": "left-front-post",
+    "first": 9,
+    "last": 9
+  },
+  {
+    "id": "left-foot-pins",
+    "first": 10,
+    "last": 11
+  },
+  {
+    "id": "left-foot",
+    "first": 12,
+    "last": 12
+  },
+  {
+    "id": "right-pins",
+    "first": 13,
+    "last": 14
+  },
+  {
+    "id": "right-frame",
+    "first": 15,
+    "last": 15
+  },
+  {
+    "id": "right-back-pin",
+    "first": 16,
+    "last": 16
+  },
+  {
+    "id": "right-back-post",
+    "first": 17,
+    "last": 17
+  },
+  {
+    "id": "right-front-pins",
+    "first": 18,
+    "last": 19
+  },
+  {
+    "id": "right-front-post",
+    "first": 20,
+    "last": 20
+  },
+  {
+    "id": "right-foot-pins",
+    "first": 21,
+    "last": 22
+  },
+  {
+    "id": "right-foot",
+    "first": 23,
+    "last": 23
+  },
+  {
+    "id": "lift-pins",
+    "first": 24,
+    "last": 25
+  },
+  {
+    "id": "lift-seat",
+    "first": 26,
+    "last": 26
+  },
+  {
+    "id": "drive",
+    "first": 27,
+    "last": 27
+  },
+  {
+    "id": "hub-left",
+    "first": 28,
+    "last": 29
+  },
+  {
+    "id": "hub-right",
+    "first": 30,
+    "last": 31
+  },
+  {
+    "id": "near-beam",
+    "first": 32,
+    "last": 32,
+    "unit": "near-hub"
+  },
+  {
+    "id": "near-rear-pins",
+    "first": 33,
+    "last": 34,
+    "unit": "near-hub"
+  },
+  {
+    "id": "near-rear",
+    "first": 35,
+    "last": 35,
+    "unit": "near-hub"
+  },
+  {
+    "id": "near-front-pins",
+    "first": 36,
+    "last": 37,
+    "unit": "near-hub"
+  },
+  {
+    "id": "near-front",
+    "first": 38,
+    "last": 38,
+    "unit": "near-hub"
+  },
+  {
+    "id": "near-post-pins0",
+    "first": 39,
+    "last": 40,
+    "unit": "near-hub"
+  },
+  {
+    "id": "near-post0",
+    "first": 41,
+    "last": 41,
+    "unit": "near-hub"
+  },
+  {
+    "id": "near-post-pins1",
+    "first": 42,
+    "last": 43,
+    "unit": "near-hub"
+  },
+  {
+    "id": "near-post1",
+    "first": 44,
+    "last": 44,
+    "unit": "near-hub"
+  },
+  {
+    "id": "near-chin-pins",
+    "first": 45,
+    "last": 46,
+    "unit": "near-hub"
+  },
+  {
+    "id": "near-chin",
+    "first": 47,
+    "last": 47,
+    "unit": "near-hub"
+  },
+  {
+    "id": "near-pad-pins",
+    "first": 48,
+    "last": 49,
+    "unit": "near-hub"
+  },
+  {
+    "id": "near-pad",
+    "first": 50,
+    "last": 50,
+    "unit": "near-hub"
+  },
+  {
+    "id": "near-hub",
+    "first": 51,
+    "last": 50,
+    "join": [
+      "near-hub"
+    ]
+  },
+  {
+    "id": "weight-axle",
+    "first": 51,
+    "last": 51
+  },
+  {
+    "id": "middle-bush",
+    "first": 52,
+    "last": 52
+  },
+  {
+    "id": "far-beam",
+    "first": 53,
+    "last": 53,
+    "unit": "far-hub"
+  },
+  {
+    "id": "far-rear-pins",
+    "first": 54,
+    "last": 55,
+    "unit": "far-hub"
+  },
+  {
+    "id": "far-rear",
+    "first": 56,
+    "last": 56,
+    "unit": "far-hub"
+  },
+  {
+    "id": "far-front-pins",
+    "first": 57,
+    "last": 58,
+    "unit": "far-hub"
+  },
+  {
+    "id": "far-front",
+    "first": 59,
+    "last": 59,
+    "unit": "far-hub"
+  },
+  {
+    "id": "far-post-pins0",
+    "first": 60,
+    "last": 61,
+    "unit": "far-hub"
+  },
+  {
+    "id": "far-post0",
+    "first": 62,
+    "last": 62,
+    "unit": "far-hub"
+  },
+  {
+    "id": "far-post-pins1",
+    "first": 63,
+    "last": 64,
+    "unit": "far-hub"
+  },
+  {
+    "id": "far-post1",
+    "first": 65,
+    "last": 65,
+    "unit": "far-hub"
+  },
+  {
+    "id": "far-chin-pins",
+    "first": 66,
+    "last": 67,
+    "unit": "far-hub"
+  },
+  {
+    "id": "far-chin",
+    "first": 68,
+    "last": 68,
+    "unit": "far-hub"
+  },
+  {
+    "id": "far-hub",
+    "first": 69,
+    "last": 68,
+    "join": [
+      "far-hub"
+    ]
+  },
+  {
+    "id": "inside",
+    "first": 69,
+    "last": 70
+  },
+  {
+    "id": "upper-rim",
+    "first": 71,
+    "last": 71,
+    "unit": "upper-wheel"
+  },
+  {
+    "id": "upper-tyre",
+    "first": 72,
+    "last": 72,
+    "unit": "upper-wheel"
+  },
+  {
+    "id": "upper-wheel",
+    "first": 73,
+    "last": 72,
+    "join": [
+      "upper-wheel"
+    ]
+  },
+  {
+    "id": "upper-cap",
+    "first": 73,
+    "last": 73
+  },
+  {
+    "id": "lower-rim",
+    "first": 74,
+    "last": 74,
+    "unit": "lower-wheel"
+  },
+  {
+    "id": "lower-tyre",
+    "first": 75,
+    "last": 75,
+    "unit": "lower-wheel"
+  },
+  {
+    "id": "lower-wheel",
+    "first": 76,
+    "last": 75,
+    "join": [
+      "lower-wheel"
+    ]
+  },
+  {
+    "id": "lower-cap",
+    "first": 76,
+    "last": 76
+  },
+  {
+    "id": "grip-pins",
+    "first": 77,
+    "last": 78
+  },
+  {
+    "id": "tool",
+    "first": 79,
+    "last": 79
+  },
+  {
+    "id": "jaw",
+    "first": 80,
+    "last": 80,
+    "unit": "jaw-seat"
+  },
+  {
+    "id": "jaw-pins",
+    "first": 81,
+    "last": 82,
+    "unit": "jaw-seat"
+  },
+  {
+    "id": "jaw-left",
+    "first": 83,
+    "last": 83,
+    "unit": "jaw-seat"
+  },
+  {
+    "id": "jaw-right",
+    "first": 84,
+    "last": 84,
+    "unit": "jaw-seat"
+  },
+  {
+    "id": "jaw-seat",
+    "first": 85,
+    "last": 84,
+    "join": [
+      "jaw-seat"
+    ]
+  },
+  {
+    "id": "inner-sleeve",
+    "first": 85,
+    "last": 85
+  },
+  {
+    "id": "grip-axle",
+    "first": 86,
+    "last": 86
+  },
+  {
+    "id": "axle-lock",
+    "first": 87,
+    "last": 87
+  },
+  {
+    "id": "test",
+    "first": 88,
+    "last": 87
+  },
+  {
+    "id": "wire-d",
+    "first": 88,
+    "last": 87
+  },
+  {
+    "id": "wire-a",
+    "first": 88,
+    "last": 87
+  },
+  {
+    "id": "ready",
+    "first": 88,
+    "last": 87
+  }
+]

@@ -1,0 +1,1391 @@
+# Tschebyschow-Läufer
+
+[EN](GUIDE.md) · [NB](GUIDE.nb.md) · [RU](GUIDE.ru.md) · [DE](GUIDE.de.md)
+
+## 0 · Überblick
+
+![45544](guide/cover.webp)
+
+🔴 ? · 151 Schritte · [304 + 4](PARTS.md)
+
+Unser eigener Entwurf, in CAD geprüft, noch nicht gebaut. Schritt 145 zeigt ein einzelnes Getriebe.
+
+Zwei Basis-Sets 45544. Drei Kabel mit 25 cm und eins mit 35 cm. Sichere lose Schlaufen mit 10 mm Papierklebeband.
+
+Für cup.py brauchst du einen leeren Pappbecher bis 4 g, 32 mm hoch, oben 32 mm und unten 24 mm breit. Karte 36 × 32 mm und 10 mm Papierklebeband. Teste die Füße zuerst ohne Band. Bei Schlupf probiere eine gleich dicke Lage ablösbares Antirutschband bis 0,2 mm an Ferse und Spitze aller vier Füße. Schneide die Ränder bündig ab.
+
+Für distance.py brauchst du ein 500-mm-Lineal und eine Kamera.
+
+**Arbeite auf ebenem Boden fern von Treppen. Halte die Hände fern. Stoppe mit dem roten Taster an 3. Kein Wasser.**
+
+Die Augen an 2 zeigen nach vorn. Der große Motor an B treibt die hintere Achse an. Gyro 1 misst die seitliche Neigung.
+
+Teste zuerst ohne Last. In Schritt 144 trägt ein Fußpaar das Gestell, während das andere schwingt. Stoppe bei schleifenden Spitzen.
+
+Vor dem Laden ausschalten. Die Buchse liegt unter 1–4. Halte Kabel fern. Zum Wechseln von Akku oder sechs AA-Zellen siehe 152–154.
+
+![λ](guide/145.webp)
+
+- Alle halbe Umdrehung übernimmt das andere Fußpaar die Last. Schau unter dem Akku zu.
+
+- Das letzte Loch läuft 64 mm fast gerade. Die schwarzen Beine übertragen diese Bahn auf den Boden.
+
+- Können die Augen den Läufer rechtzeitig vor einer Wand stoppen?
+
+- Klebe oben einen trockenen Becher fest. Wie viel Seitenneigung misst der Gyro?
+
+Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · P. L. Chebyshev · Mathematical Etudes · Artem 16 · jemunoz0 · Stu Nicholls · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [SOURCES](SOURCES.md) · [LDraw](../../ldraw/AUTHORS.md) · Andrey Chesnokov
+
+## 1 / 151
+
+<img src="../../studio/guides/own/parts/40490-71.webp" width="73" alt="40490"> **1×** 40490 <img src="../../studio/guides/length-9.svg" width="25" alt="9">
+
+![1](guide/1.webp)
+
+1. Beginne mit einem grauen 9L Balken.
+2. Lass den Motor ausgesteckt.
+
+## 2 / 151
+
+<img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **2×** 6558
+
+![2](guide/2.webp)
+
+1. Stecke die kurzen Enden von oben gezählt in Loch 1 und 8.
+
+## 3 / 151
+
+<img src="../../studio/guides/own/parts/4519-71.webp" width="73" alt="4519"> **2×** 4519 <img src="../../studio/guides/length-3.svg" width="25" alt="3">
+
+![3](guide/3.webp)
+
+1. Halte die 3L Achsen in Loch 2 und 9.
+2. Hinten schließen sie bündig ab.
+
+## 4 / 151
+
+<img src="../../studio/guides/own/parts/99380-15.webp" width="73" alt="99380"> **1×** 99380
+
+![4](guide/4.webp)
+
+1. Schiebe den Gyrosensor auf das untere Paar.
+2. Die Achse passt ins Kreuz. Die Buchse zeigt nach unten.
+
+## 5 / 151
+
+<img src="../../studio/guides/own/parts/95648-15.webp" width="73" alt="95648"> **1×** 95648
+
+![5](guide/5.webp)
+
+1. Raste ein 25 cm langes Kabel am losen Taster ein.
+2. Setze ihn über den Gyro, rote Taste nach oben.
+3. Lass hinten eine Schlaufe ohne Druck auf den Gyro. Spätere Bilder blenden das Kabel aus.
+
+## 6 / 151
+
+<img src="../../studio/guides/own/parts/40490-71.webp" width="73" alt="40490"> **1×** 40490 <img src="../../studio/guides/length-9.svg" width="25" alt="9">
+
+![6](guide/6.webp)
+
+1. Schließe die zweite Seite.
+2. Richte beide Achsen bündig aus.
+
+## 7 / 151
+
+<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
+
+![7](guide/7.webp)
+
+1. Nimm von oben Loch 5 und 7.
+
+## 8 / 151
+
+<img src="../../studio/guides/own/parts/32526-4.webp" width="73" alt="32526"> **1×** 32526
+
+![8](guide/8.webp)
+
+1. Drücke den langen Arm auf die Stifte.
+2. Der kurze zeigt nach vorn, weg von den Buchsen.
+
+## 9 / 151
+
+<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **3×** 2780
+
+![9](guide/9.webp)
+
+1. Belege die drei Löcher der unteren Reihe.
+
+## 10 / 151
+
+<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
+
+![10](guide/10.webp)
+
+1. Nimm von oben Loch 5 und 7.
+
+## 11 / 151
+
+<img src="../../studio/guides/own/parts/32526-4.webp" width="73" alt="32526"> **1×** 32526
+
+![11](guide/11.webp)
+
+1. Drücke den langen Arm auf die Stifte.
+2. Der kurze zeigt nach vorn, weg von den Buchsen.
+
+## 12 / 151
+
+<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **3×** 2780
+
+![12](guide/12.webp)
+
+1. Belege die drei Löcher der unteren Reihe.
+
+## 13 / 151
+
+<img src="../../studio/guides/own/parts/95658-15.webp" width="73" alt="95658"> **1×** 95658
+
+![13](guide/13.webp)
+
+1. Lege den großen Motor flach hin.
+2. Die Buchse zeigt nach vorn, die rote Nabe nach hinten.
+
+## 14 / 151
+
+<img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **2×** 6558
+
+![14](guide/14.webp)
+
+1. Drücke die kurzen Enden in die beiden runden Löcher.
+2. Lass das Kreuz frei.
+
+## 15 / 151
+
+<img src="../../studio/guides/own/parts/32524-0.webp" width="73" alt="32524"> **1×** 32524 <img src="../../studio/guides/length-7.svg" width="25" alt="7">
+
+![15](guide/15.webp)
+
+1. Stecke einen 7L Balken auf die blauen Stifte.
+2. Lass an jedem Ende zwei Löcher frei.
+
+## 16 / 151
+
+<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **4×** 2780
+
+![16](guide/16.webp)
+
+1. Fülle die beiden Lochpaare an den Enden.
+
+## 17 / 151
+
+<img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **2×** 6558
+
+![17](guide/17.webp)
+
+1. Drücke die kurzen Enden in die beiden runden Löcher.
+2. Lass das Kreuz frei.
+
+## 18 / 151
+
+<img src="../../studio/guides/own/parts/32524-0.webp" width="73" alt="32524"> **1×** 32524 <img src="../../studio/guides/length-7.svg" width="25" alt="7">
+
+![18](guide/18.webp)
+
+1. Stecke einen 7L Balken auf die blauen Stifte.
+2. Lass an jedem Ende zwei Löcher frei.
+
+## 19 / 151
+
+<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **4×** 2780
+
+![19](guide/19.webp)
+
+1. Fülle die beiden Lochpaare an den Enden.
+
+## 20 / 151
+
+<img src="../../studio/guides/own/parts/32278-0.webp" width="73" alt="32278"> **1×** 32278 <img src="../../studio/guides/length-15.svg" width="25" alt="15">
+
+![20](guide/20.webp)
+
+1. Baue die lange hintere Wand einzeln.
+2. Nimm einen schwarzen 15L Balken.
+
+## 21 / 151
+
+<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
+
+![21](guide/21.webp)
+
+1. Nimm Loch 7 und 9 am 15L Balken.
+
+## 22 / 151
+
+<img src="../../studio/guides/own/parts/32526-4.webp" width="73" alt="32526"> **1×** 32526
+
+![22](guide/22.webp)
+
+1. Drücke den langen Arm auf die Stifte.
+2. Der kurze hängt vorn nach unten.
+
+## 23 / 151
+
+<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
+
+![23](guide/23.webp)
+
+1. Setze von der Schienenseite zwei Stifte in den hängenden Arm.
+
+## 24 / 151
+
+<img src="../../studio/guides/own/parts/40490-71.webp" width="73" alt="40490"> **1×** 40490 <img src="../../studio/guides/length-9.svg" width="25" alt="9">
+
+![24](guide/24.webp)
+
+1. Hänge einen grauen 9L Balken an den ersten zwei Löchern auf.
+
+## 25 / 151
+
+<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
+
+![25](guide/25.webp)
+
+1. Belege innen von oben Loch 4 und 9.
+2. Diese Stifte halten den EV3.
+
+## 26 / 151
+
+![26](guide/26.webp)
+
+1. Drücke die lange Wand auf die drei Stifte am Gyro.
+2. Dahinter bleibt ein Loch frei.
+
+## 27 / 151
+
+![27](guide/27.webp)
+
+1. Setze den Motor mit den vier hinteren Stiften an die Wand.
+2. Die rote Nabe zeigt zum Gyro.
+
+## 28 / 151
+
+<img src="../../studio/guides/own/parts/40490-71.webp" width="73" alt="40490"> **1×** 40490 <img src="../../studio/guides/length-9.svg" width="25" alt="9">
+
+![28](guide/28.webp)
+
+1. Baue eine einzelne vordere Wand mit einem 9L Balken.
+
+## 29 / 151
+
+<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
+
+![29](guide/29.webp)
+
+1. Nimm Loch 4 und 6 am 9L Balken.
+
+## 30 / 151
+
+<img src="../../studio/guides/own/parts/32526-4.webp" width="73" alt="32526"> **1×** 32526
+
+![30](guide/30.webp)
+
+1. Drücke den langen Arm auf die Stifte.
+2. Der kurze hängt vorn nach unten.
+
+## 31 / 151
+
+<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
+
+![31](guide/31.webp)
+
+1. Setze von der Schienenseite zwei Stifte in den hängenden Arm.
+
+## 32 / 151
+
+<img src="../../studio/guides/own/parts/40490-71.webp" width="73" alt="40490"> **1×** 40490 <img src="../../studio/guides/length-9.svg" width="25" alt="9">
+
+![32](guide/32.webp)
+
+1. Hänge einen grauen 9L Balken an den ersten zwei Löchern auf.
+
+## 33 / 151
+
+<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
+
+![33](guide/33.webp)
+
+1. Belege innen von oben Loch 4 und 9.
+2. Diese Stifte halten den EV3.
+
+## 34 / 151
+
+<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **1×** 2780
+
+![34](guide/34.webp)
+
+1. Stecke einen Stift ins zweite Loch von vorn.
+
+## 35 / 151
+
+<img src="../../studio/guides/own/parts/32316-0.webp" width="73" alt="32316"> **1×** 32316 <img src="../../studio/guides/length-5.svg" width="25" alt="5">
+
+![35](guide/35.webp)
+
+1. Befestige das Ende des 5L Balkens.
+2. Er kann schwenken. Halte ihn bis Schritt 49 gerade.
+
+## 36 / 151
+
+![36](guide/36.webp)
+
+1. Verbinde die kurze Wand mit dem vorderen Stiftpaar am Motor.
+
+## 37 / 151
+
+<img src="../../studio/guides/own/parts/32278-0.webp" width="73" alt="32278"> **1×** 32278 <img src="../../studio/guides/length-15.svg" width="25" alt="15">
+
+![37](guide/37.webp)
+
+1. Baue die lange hintere Wand einzeln.
+2. Nimm einen schwarzen 15L Balken.
+
+## 38 / 151
+
+<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
+
+![38](guide/38.webp)
+
+1. Nimm Loch 7 und 9 am 15L Balken.
+
+## 39 / 151
+
+<img src="../../studio/guides/own/parts/32316-0.webp" width="73" alt="32316"> **1×** 32316 <img src="../../studio/guides/length-5.svg" width="25" alt="5">
+
+![39](guide/39.webp)
+
+1. Stecke den schwarzen 5L Balken mit Loch 2 und 4 auf.
+
+## 40 / 151
+
+![40](guide/40.webp)
+
+1. Setze die lange Wand gleichzeitig auf Mast und Motor.
+2. Prüfe alle sieben Stifte.
+
+## 41 / 151
+
+<img src="../../studio/guides/own/parts/40490-71.webp" width="73" alt="40490"> **1×** 40490 <img src="../../studio/guides/length-9.svg" width="25" alt="9">
+
+![41](guide/41.webp)
+
+1. Baue eine einzelne vordere Wand mit einem 9L Balken.
+
+## 42 / 151
+
+<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
+
+![42](guide/42.webp)
+
+1. Nimm Loch 4 und 6 am 9L Balken.
+
+## 43 / 151
+
+<img src="../../studio/guides/own/parts/32316-0.webp" width="73" alt="32316"> **1×** 32316 <img src="../../studio/guides/length-5.svg" width="25" alt="5">
+
+![43](guide/43.webp)
+
+1. Stecke den schwarzen 5L Balken mit Loch 2 und 4 auf.
+
+## 44 / 151
+
+<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **1×** 2780
+
+![44](guide/44.webp)
+
+1. Stecke einen Stift ins zweite Loch von vorn.
+
+## 45 / 151
+
+<img src="../../studio/guides/own/parts/32316-0.webp" width="73" alt="32316"> **1×** 32316 <img src="../../studio/guides/length-5.svg" width="25" alt="5">
+
+![45](guide/45.webp)
+
+1. Befestige das Ende des 5L Balkens.
+2. Er kann schwenken. Halte ihn bis Schritt 49 gerade.
+
+## 46 / 151
+
+![46](guide/46.webp)
+
+1. Verbinde die kurze Wand mit dem vorderen Stiftpaar am Motor.
+
+## 47 / 151
+
+<img src="../../studio/guides/own/parts/95652-15.webp" width="73" alt="95652"> **1×** 95652
+
+![47](guide/47.webp)
+
+1. Halte den Abstandssensor zwischen die Balken.
+2. Die Augen schauen nach vorn und die Buchse zum Motor.
+
+## 48 / 151
+
+<img src="../../studio/guides/own/parts/32523-0.webp" width="73" alt="32523"> **2×** 32523
+
+![48](guide/48.webp)
+
+1. Schiebe je einen 3L Balken von unten neben den Sensorfuß.
+2. Halte beide 5L-Balken gerade und richte die Löcher aus.
+
+## 49 / 151
+
+<img src="../../studio/guides/own/parts/3707-0.webp" width="73" alt="3707"> **1×** 3707 <img src="../../studio/guides/length-8.svg" width="25" alt="8">  <img src="../../studio/guides/own/parts/3706-0.webp" width="73" alt="3706"> **1×** 3706 <img src="../../studio/guides/length-6.svg" width="25" alt="6">
+
+![49](guide/49.webp)
+
+1. Zentriere die hintere 8L Achse durch sieben Lagen.
+2. Zentriere die vordere 6L Achse durch fünf Lagen.
+
+## 50 / 151
+
+<img src="../../studio/guides/own/parts/32123-14.webp" width="73" alt="32123"> **2×** 32123
+
+![50](guide/50.webp)
+
+1. Schiebe eine dünne Buchse auf jede Spitze.
+
+## 51 / 151
+
+<img src="../../studio/guides/own/parts/32123-14.webp" width="73" alt="32123"> **2×** 32123
+
+![51](guide/51.webp)
+
+1. Schiebe eine dünne Buchse auf jede Spitze.
+
+## 52 / 151
+
+<img src="../../studio/guides/own/parts/60485-71.webp" width="73" alt="60485"> **2×** 60485 <img src="../../studio/guides/length-9.svg" width="25" alt="9">  <img src="../../studio/guides/own/parts/3737-0.webp" width="73" alt="3737"> **1×** 3737 <img src="../../studio/guides/length-10.svg" width="25" alt="10">
+
+![52](guide/52.webp)
+
+1. Schiebe eine 9L-Achse durch den Motor und eine durch Loch 3 von hinten an jeder grauen Schiene.
+2. Zentriere beide mit je einem Lochabstand Überstand an jedem Ende.
+3. Zentriere die 10L-Achse in Loch 7 von hinten mit je 1½ Lochabständen Überstand.
+
+## 53 / 151
+
+<img src="../../studio/guides/own/parts/95646-15.webp" width="73" alt="95646"> **1×** 95646
+
+![53](guide/53.webp)
+
+1. Setze zuerst den Akku oder sechs AA-Zellen ein.
+2. Richte A–D zu den Augen und drücke die vier Löcher der Rückseite auf die Pins.
+3. Stecke das Kabel aus Schritt 5 jetzt in 3. Klebe die Schlaufe hinter dem Gyro fern der Beine fest.
+
+## 54 / 151
+
+<img src="../../studio/guides/own/parts/41239-72.webp" width="73" alt="41239"> **1×** 41239 <img src="../../studio/guides/length-13.svg" width="25" alt="13">
+
+![54](guide/54.webp)
+
+1. Baue die Bildschirmseite separat.
+2. Lege die innere 13L Schiene bereit.
+
+## 55 / 151
+
+<img src="../../studio/guides/own/parts/32556-19.webp" width="73" alt="32556"> **2×** 32556
+
+![55](guide/55.webp)
+
+1. Stecke die glatten beigen Pins von außen mit dem kurzen Ende voran ein.
+2. Die langen Enden zeigen nach außen.
+
+## 56 / 151
+
+<img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **4×** 6558
+
+![56](guide/56.webp)
+
+1. Drücke die kurzen Enden jeweils in Loch 3 und 5 von beiden Enden aus.
+
+## 57 / 151
+
+<img src="../../studio/guides/own/parts/32523-0.webp" width="73" alt="32523"> **2×** 32523
+
+![57](guide/57.webp)
+
+1. Setze je ein 3L Zwischenstück auf jedes blaue Paar.
+
+## 58 / 151
+
+<img src="../../studio/guides/own/parts/32525-71.webp" width="73" alt="32525"> **2×** 32525 <img src="../../studio/guides/length-11.svg" width="25" alt="11">
+
+![58](guide/58.webp)
+
+1. Hänge die beiden 11L Stangen an die glatten Stifte.
+2. Die unteren Enden schwingen frei.
+
+## 59 / 151
+
+<img src="../../studio/guides/own/parts/32278-14.webp" width="73" alt="32278"> **1×** 32278 <img src="../../studio/guides/length-15.svg" width="25" alt="15">
+
+![59](guide/59.webp)
+
+1. Schließe mit der 15L Schiene.
+2. An jedem Ende steht ein Loch über.
+
+## 60 / 151
+
+<img src="../../studio/guides/own/parts/32556-19.webp" width="73" alt="32556"> **2×** 32556
+
+![60](guide/60.webp)
+
+1. Schiebe die glatten beigen Pins von innen mit dem langen Ende durch Loch 6 jeder Stange.
+
+## 61 / 151
+
+<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **4×** 2780
+
+![61](guide/61.webp)
+
+1. Zähle vom freien Ende der hinteren grauen Stange.
+2. Nimm von außen Loch 3, 5, 7 und 9.
+
+## 62 / 151
+
+<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **4×** 2780
+
+![62](guide/62.webp)
+
+1. Zähle vom freien Ende der vorderen grauen Stange.
+2. Nimm von außen Loch 5, 7, 8 und 9.
+
+## 63 / 151
+
+<img src="../../studio/guides/own/parts/32524-0.webp" width="73" alt="32524"> **1×** 32524 <img src="../../studio/guides/length-7.svg" width="25" alt="7">  <img src="../../studio/guides/own/parts/32316-0.webp" width="73" alt="32316"> **1×** 32316 <img src="../../studio/guides/length-5.svg" width="25" alt="5">
+
+![63](guide/63.webp)
+
+1. Stecke den 7L Balken hinten und den 5L Balken vorn auf die Stangen.
+2. Beide glatten Gelenke müssen frei drehen.
+
+## 64 / 151
+
+<img src="../../studio/guides/own/parts/32524-0.webp" width="73" alt="32524"> **2×** 32524 <img src="../../studio/guides/length-7.svg" width="25" alt="7">
+
+![64](guide/64.webp)
+
+1. Hänge die beiden 7L Schwingen mit einem Ende auf.
+2. Hinter dem unteren Drehpunkt bleibt ein Loch frei.
+
+## 65 / 151
+
+<img src="../../studio/guides/own/parts/3673-71.webp" width="73" alt="3673"> **1×** 3673
+
+![65](guide/65.webp)
+
+1. Nimm die hintere Schwinge.
+2. Setze den glatten Stift ins vorletzte Loch.
+
+## 66 / 151
+
+<img src="../../studio/guides/own/parts/3705-0.webp" width="73" alt="3705"> **2×** 3705 <img src="../../studio/guides/length-4.svg" width="25" alt="4">
+
+![66](guide/66.webp)
+
+1. Schiebe eine 4L Achse durch jedes freie Stangenende.
+2. Lass innen einen und außen zwei Lochabstände frei.
+3. Halte beide Achsen, bis Kurbeln und Buchsen in Schritt 69 sitzen.
+
+## 67 / 151
+
+<img src="../../studio/guides/own/parts/32184-4.webp" width="73" alt="32184"> **2×** 32184
+
+![67](guide/67.webp)
+
+1. Drücke beide Kurbeln bündig auf die kurzen Enden.
+2. Die freien Kreuze zeigen zu den Augen, die Zapfen nach hinten.
+
+## 68 / 151
+
+<img src="../../studio/guides/own/parts/41239-72.webp" width="73" alt="41239"> **1×** 41239 <img src="../../studio/guides/length-13.svg" width="25" alt="13">
+
+![68](guide/68.webp)
+
+1. Schiebe die Endlöcher eines 13L Balkens über beide Achsen.
+
+## 69 / 151
+
+<img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **2×** 3713
+
+![69](guide/69.webp)
+
+1. Setze beide Buchsen bündig auf.
+2. Klemme die Schiene nicht ein. Die Stangen müssen frei schwingen.
+
+## 70 / 151
+
+<img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **2×** 6558
+
+![70](guide/70.webp)
+
+1. Stecke die kurzen Enden in der 15L Schiene in Loch 1 von hinten und Loch 3 von vorn.
+
+## 71 / 151
+
+<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
+
+![71](guide/71.webp)
+
+1. Setze je einen schwarzen Stift zwei Lochabstände weiter zur Mitte.
+
+## 72 / 151
+
+<img src="../../studio/guides/own/parts/32526-4.webp" width="73" alt="32526"> **2×** 32526
+
+![72](guide/72.webp)
+
+1. Stecke die langen Arme waagerecht auf.
+2. Hinten ragt die Ecke zwei Löcher über die Schiene.
+
+## 73 / 151
+
+<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
+
+![73](guide/73.webp)
+
+1. Setze schwarze Stifte neben die blauen, jeweils zum Ende hin.
+
+## 74 / 151
+
+<img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **4×** 6558
+
+![74](guide/74.webp)
+
+1. Fülle die zwei Löcher unter jeder Ecke mit den kurzen blauen Enden.
+
+## 75 / 151
+
+<img src="../../studio/guides/own/parts/32526-4.webp" width="73" alt="32526"> **2×** 32526
+
+![75](guide/75.webp)
+
+1. Drehe die nächsten Winkel mit dem langen Arm nach unten.
+2. Drücke jeden auf alle vier Stifte.
+
+## 76 / 151
+
+<img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **4×** 6558
+
+![76](guide/76.webp)
+
+1. Drücke die kurzen blauen Enden von außen in die beiden unteren Löcher jedes roten Arms.
+
+## 77 / 151
+
+<img src="../../studio/guides/own/parts/32278-0.webp" width="73" alt="32278"> **2×** 32278 <img src="../../studio/guides/length-15.svg" width="25" alt="15">
+
+![77](guide/77.webp)
+
+1. Hänge die schwarzen 15L Stützen an den ersten vier Löchern auf.
+
+## 78 / 151
+
+<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **6×** 2780
+
+![78](guide/78.webp)
+
+1. Zähle an jedem schwarzen Pfosten von oben.
+2. Drücke Pins von außen in Loch 6, 9 und 11.
+
+## 79 / 151
+
+<img src="../../studio/guides/own/parts/40490-71.webp" width="73" alt="40490"> **2×** 40490 <img src="../../studio/guides/length-9.svg" width="25" alt="9">
+
+![79](guide/79.webp)
+
+1. Setze jeden grauen 9L Balken auf die beiden blauen Enden.
+2. Drücke ihn auf die drei schwarzen Pins darunter.
+
+## 80 / 151
+
+<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **6×** 2780
+
+![80](guide/80.webp)
+
+1. Zähle an jeder Stütze von unten.
+2. Setze Stifte in Loch 1, 3 und 4.
+
+## 81 / 151
+
+<img src="../../studio/guides/own/parts/32525-71.webp" width="73" alt="32525"> **2×** 32525 <img src="../../studio/guides/length-11.svg" width="25" alt="11">
+
+![81](guide/81.webp)
+
+1. Lass jeden 11L Balken vier Löcher der Stütze überdecken.
+
+## 82 / 151
+
+<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **6×** 2780
+
+![82](guide/82.webp)
+
+1. Am hinteren Pfosten zähle an jedem grauen Balken von oben.
+2. Nimm Loch 6 und 8 am 9L Balken.
+3. Nimm 3, 5, 8 und 10 am 11L Balken.
+
+## 83 / 151
+
+<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **6×** 2780
+
+![83](guide/83.webp)
+
+1. Am vorderen Pfosten zähle an jedem grauen Balken von oben.
+2. Nimm Loch 6 und 8 am 9L Balken.
+3. Nimm 3, 5, 8 und 10 am 11L Balken.
+
+## 84 / 151
+
+<img src="../../studio/guides/own/parts/32278-0.webp" width="73" alt="32278"> **2×** 32278 <img src="../../studio/guides/length-15.svg" width="25" alt="15">
+
+![84](guide/84.webp)
+
+1. Überbrücke jede Fuge von außen mit einem schwarzen 15L Balken.
+2. Richte die unteren Enden an den grauen Balken aus.
+
+## 85 / 151
+
+<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **6×** 2780
+
+![85](guide/85.webp)
+
+1. Drehe die Seite um.
+2. Nimm an beiden grauen Balken von unten Loch 1, 3 und 5.
+
+## 86 / 151
+
+<img src="../../studio/guides/own/parts/64179-71.webp" width="73" alt="64179"> **2×** 64179
+
+![86](guide/86.webp)
+
+1. Drücke von innen einen Rahmen auf jede Reihe.
+2. Die Unterkante steht ein Loch nach unten über.
+
+## 87 / 151
+
+<img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **2×** 6558
+
+![87](guide/87.webp)
+
+1. Beginne mit dem hinteren Fuß.
+2. Stecke die langen Enden von außen durch die unteren Ecken.
+
+## 88 / 151
+
+<img src="../../studio/guides/own/parts/41239-72.webp" width="73" alt="41239"> **1×** 41239 <img src="../../studio/guides/length-13.svg" width="25" alt="13">
+
+![88](guide/88.webp)
+
+1. Nimm Loch 1 und 5 des 13L Balkens von der Ferse aus.
+
+## 89 / 151
+
+<img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **4×** 6558
+
+![89](guide/89.webp)
+
+1. Zähle von der Spitze Loch 2, 3, 5 und 6.
+2. Stecke von innen die kurzen Enden ein.
+
+## 90 / 151
+
+<img src="../../studio/guides/own/parts/42003-72.webp" width="73" alt="42003"> **2×** 42003
+
+![90](guide/90.webp)
+
+1. Nutze die beiden Rundlöcher jedes Blocks.
+2. Die Kreuze zeigen nach oben und liegen weit auseinander.
+
+## 91 / 151
+
+<img src="../../studio/guides/own/parts/41239-72.webp" width="73" alt="41239"> **1×** 41239 <img src="../../studio/guides/length-13.svg" width="25" alt="13">
+
+![91](guide/91.webp)
+
+1. Schließe die Sohle mit dem zweiten 13L Balken.
+2. Drücke alle sechs Stellen fest zusammen.
+
+## 92 / 151
+
+<img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **2×** 6558
+
+![92](guide/92.webp)
+
+1. Beginne mit dem vorderen Fuß.
+2. Stecke die langen Enden von außen durch die unteren Ecken.
+
+## 93 / 151
+
+<img src="../../studio/guides/own/parts/41239-72.webp" width="73" alt="41239"> **1×** 41239 <img src="../../studio/guides/length-13.svg" width="25" alt="13">
+
+![93](guide/93.webp)
+
+1. Nimm Loch 1 und 5 des 13L Balkens von der Ferse aus.
+
+## 94 / 151
+
+<img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **4×** 6558
+
+![94](guide/94.webp)
+
+1. Zähle von der Spitze Loch 2, 3, 5 und 6.
+2. Stecke von innen die kurzen Enden ein.
+
+## 95 / 151
+
+<img src="../../studio/guides/own/parts/42003-72.webp" width="73" alt="42003"> **2×** 42003
+
+![95](guide/95.webp)
+
+1. Nutze die beiden Rundlöcher jedes Blocks.
+2. Die Kreuze zeigen nach oben und liegen weit auseinander.
+
+## 96 / 151
+
+<img src="../../studio/guides/own/parts/41239-72.webp" width="73" alt="41239"> **1×** 41239 <img src="../../studio/guides/length-13.svg" width="25" alt="13">
+
+![96](guide/96.webp)
+
+1. Schließe die Sohle mit dem zweiten 13L Balken.
+2. Drücke alle sechs Stellen fest zusammen.
+3. Bitte jemanden, die drei Achsen beim Ansetzen am anderen Ende festzuhalten.
+
+## 97 / 151
+
+![97](guide/97.webp)
+
+1. Hebe die Füße an. Beide Kurbelzapfen zeigen von den Augen weg.
+2. Richte vor dem Andrücken beide roten Kreuze und den hinteren Pin aus.
+3. Nimm das vorletzte Loch der vorderen Schwinge. Schiebe die Seite gerade auf.
+
+## 98 / 151
+
+<img src="../../studio/guides/own/parts/32123-14.webp" width="73" alt="32123"> **1×** 32123
+
+![98](guide/98.webp)
+
+1. Setze eine dünne Buchse an die vordere Schwinge.
+2. Zentriere die 10L Achse. Die Schwinge bleibt beweglich.
+
+## 99 / 151
+
+<img src="../../studio/guides/own/parts/41239-72.webp" width="73" alt="41239"> **1×** 41239 <img src="../../studio/guides/length-13.svg" width="25" alt="13">
+
+![99](guide/99.webp)
+
+1. Baue die Akkuseite separat.
+2. Spiegle die Schiene. Die Kurbeln zeigen später zu den Augen.
+
+## 100 / 151
+
+<img src="../../studio/guides/own/parts/32556-19.webp" width="73" alt="32556"> **2×** 32556
+
+![100](guide/100.webp)
+
+1. Stecke die glatten beigen Pins von außen mit dem kurzen Ende voran ein.
+2. Die langen Enden zeigen nach außen.
+
+## 101 / 151
+
+<img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **4×** 6558
+
+![101](guide/101.webp)
+
+1. Drücke die kurzen Enden jeweils in Loch 3 und 5 von beiden Enden aus.
+
+## 102 / 151
+
+<img src="../../studio/guides/own/parts/32523-0.webp" width="73" alt="32523"> **2×** 32523
+
+![102](guide/102.webp)
+
+1. Setze je ein 3L Zwischenstück auf jedes blaue Paar.
+
+## 103 / 151
+
+<img src="../../studio/guides/own/parts/32525-71.webp" width="73" alt="32525"> **2×** 32525 <img src="../../studio/guides/length-11.svg" width="25" alt="11">
+
+![103](guide/103.webp)
+
+1. Hänge die beiden 11L Stangen an die glatten Stifte.
+2. Die unteren Enden schwingen frei.
+
+## 104 / 151
+
+<img src="../../studio/guides/own/parts/32278-14.webp" width="73" alt="32278"> **1×** 32278 <img src="../../studio/guides/length-15.svg" width="25" alt="15">
+
+![104](guide/104.webp)
+
+1. Schließe mit der 15L Schiene.
+2. An jedem Ende steht ein Loch über.
+
+## 105 / 151
+
+<img src="../../studio/guides/own/parts/32556-19.webp" width="73" alt="32556"> **2×** 32556
+
+![105](guide/105.webp)
+
+1. Schiebe die glatten beigen Pins von innen mit dem langen Ende durch Loch 6 jeder Stange.
+
+## 106 / 151
+
+<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **4×** 2780
+
+![106](guide/106.webp)
+
+1. Zähle vom freien Ende der hinteren grauen Stange.
+2. Nimm von außen Loch 3, 5, 7 und 9.
+
+## 107 / 151
+
+<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **4×** 2780
+
+![107](guide/107.webp)
+
+1. Zähle vom freien Ende der vorderen grauen Stange.
+2. Nimm von außen Loch 5, 7, 8 und 9.
+
+## 108 / 151
+
+<img src="../../studio/guides/own/parts/32524-0.webp" width="73" alt="32524"> **1×** 32524 <img src="../../studio/guides/length-7.svg" width="25" alt="7">  <img src="../../studio/guides/own/parts/32316-0.webp" width="73" alt="32316"> **1×** 32316 <img src="../../studio/guides/length-5.svg" width="25" alt="5">
+
+![108](guide/108.webp)
+
+1. Stecke den 7L Balken hinten und den 5L Balken vorn auf die Stangen.
+2. Beide glatten Gelenke müssen frei drehen.
+
+## 109 / 151
+
+<img src="../../studio/guides/own/parts/32524-0.webp" width="73" alt="32524"> **2×** 32524 <img src="../../studio/guides/length-7.svg" width="25" alt="7">
+
+![109](guide/109.webp)
+
+1. Hänge die beiden 7L Schwingen mit einem Ende auf.
+2. Hinter dem unteren Drehpunkt bleibt ein Loch frei.
+
+## 110 / 151
+
+<img src="../../studio/guides/own/parts/3673-71.webp" width="73" alt="3673"> **1×** 3673
+
+![110](guide/110.webp)
+
+1. Nimm die hintere Schwinge.
+2. Setze den glatten Stift ins vorletzte Loch.
+
+## 111 / 151
+
+<img src="../../studio/guides/own/parts/3705-0.webp" width="73" alt="3705"> **2×** 3705 <img src="../../studio/guides/length-4.svg" width="25" alt="4">
+
+![111](guide/111.webp)
+
+1. Schiebe eine 4L Achse durch jedes freie Stangenende.
+2. Lass innen einen und außen zwei Lochabstände frei.
+3. Halte beide Achsen, bis Kurbeln und Buchsen in Schritt 114 sitzen.
+
+## 112 / 151
+
+<img src="../../studio/guides/own/parts/32184-4.webp" width="73" alt="32184"> **2×** 32184
+
+![112](guide/112.webp)
+
+1. Setze beide Kurbeln bündig auf, entgegengesetzt zur ersten Seite.
+2. Die Zapfen zeigen jetzt zu den Augen.
+
+## 113 / 151
+
+<img src="../../studio/guides/own/parts/41239-72.webp" width="73" alt="41239"> **1×** 41239 <img src="../../studio/guides/length-13.svg" width="25" alt="13">
+
+![113](guide/113.webp)
+
+1. Schiebe die Endlöcher eines 13L Balkens über beide Achsen.
+
+## 114 / 151
+
+<img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **2×** 3713
+
+![114](guide/114.webp)
+
+1. Setze beide Buchsen bündig auf.
+2. Klemme die Schiene nicht ein. Die Stangen müssen frei schwingen.
+
+## 115 / 151
+
+<img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **2×** 6558
+
+![115](guide/115.webp)
+
+1. Stecke die kurzen Enden in der 15L Schiene in Loch 1 von hinten und Loch 3 von vorn.
+
+## 116 / 151
+
+<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
+
+![116](guide/116.webp)
+
+1. Setze je einen schwarzen Stift zwei Lochabstände weiter zur Mitte.
+
+## 117 / 151
+
+<img src="../../studio/guides/own/parts/32526-4.webp" width="73" alt="32526"> **2×** 32526
+
+![117](guide/117.webp)
+
+1. Stecke die langen Arme waagerecht auf.
+2. Hinten ragt die Ecke zwei Löcher über die Schiene.
+
+## 118 / 151
+
+<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
+
+![118](guide/118.webp)
+
+1. Setze schwarze Stifte neben die blauen, jeweils zum Ende hin.
+
+## 119 / 151
+
+<img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **4×** 6558
+
+![119](guide/119.webp)
+
+1. Fülle die zwei Löcher unter jeder Ecke mit den kurzen blauen Enden.
+
+## 120 / 151
+
+<img src="../../studio/guides/own/parts/32526-4.webp" width="73" alt="32526"> **2×** 32526
+
+![120](guide/120.webp)
+
+1. Drehe die nächsten Winkel mit dem langen Arm nach unten.
+2. Drücke jeden auf alle vier Stifte.
+
+## 121 / 151
+
+<img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **4×** 6558
+
+![121](guide/121.webp)
+
+1. Drücke die kurzen blauen Enden von außen in die beiden unteren Löcher jedes roten Arms.
+
+## 122 / 151
+
+<img src="../../studio/guides/own/parts/32278-0.webp" width="73" alt="32278"> **2×** 32278 <img src="../../studio/guides/length-15.svg" width="25" alt="15">
+
+![122](guide/122.webp)
+
+1. Hänge die schwarzen 15L Stützen an den ersten vier Löchern auf.
+
+## 123 / 151
+
+<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **6×** 2780
+
+![123](guide/123.webp)
+
+1. Zähle an jedem schwarzen Pfosten von oben.
+2. Drücke Pins von außen in Loch 6, 9 und 11.
+
+## 124 / 151
+
+<img src="../../studio/guides/own/parts/40490-71.webp" width="73" alt="40490"> **2×** 40490 <img src="../../studio/guides/length-9.svg" width="25" alt="9">
+
+![124](guide/124.webp)
+
+1. Setze jeden grauen 9L Balken auf die beiden blauen Enden.
+2. Drücke ihn auf die drei schwarzen Pins darunter.
+
+## 125 / 151
+
+<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **6×** 2780
+
+![125](guide/125.webp)
+
+1. Zähle an jeder Stütze von unten.
+2. Setze Stifte in Loch 1, 3 und 4.
+
+## 126 / 151
+
+<img src="../../studio/guides/own/parts/32525-71.webp" width="73" alt="32525"> **2×** 32525 <img src="../../studio/guides/length-11.svg" width="25" alt="11">
+
+![126](guide/126.webp)
+
+1. Lass jeden 11L Balken vier Löcher der Stütze überdecken.
+
+## 127 / 151
+
+<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **6×** 2780
+
+![127](guide/127.webp)
+
+1. Am hinteren Pfosten zähle an jedem grauen Balken von oben.
+2. Nimm Loch 6 und 8 am 9L Balken.
+3. Nimm 3, 5, 8 und 10 am 11L Balken.
+
+## 128 / 151
+
+<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **6×** 2780
+
+![128](guide/128.webp)
+
+1. Am vorderen Pfosten zähle an jedem grauen Balken von oben.
+2. Nimm Loch 6 und 8 am 9L Balken.
+3. Nimm 3, 5, 8 und 10 am 11L Balken.
+
+## 129 / 151
+
+<img src="../../studio/guides/own/parts/32278-0.webp" width="73" alt="32278"> **2×** 32278 <img src="../../studio/guides/length-15.svg" width="25" alt="15">
+
+![129](guide/129.webp)
+
+1. Überbrücke jede Fuge von außen mit einem schwarzen 15L Balken.
+2. Richte die unteren Enden an den grauen Balken aus.
+
+## 130 / 151
+
+<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **6×** 2780
+
+![130](guide/130.webp)
+
+1. Drehe die Seite um.
+2. Nimm an beiden grauen Balken von unten Loch 1, 3 und 5.
+
+## 131 / 151
+
+<img src="../../studio/guides/own/parts/64179-71.webp" width="73" alt="64179"> **2×** 64179
+
+![131](guide/131.webp)
+
+1. Drücke von innen einen Rahmen auf jede Reihe.
+2. Die Unterkante steht ein Loch nach unten über.
+
+## 132 / 151
+
+<img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **2×** 6558
+
+![132](guide/132.webp)
+
+1. Beginne mit dem hinteren Fuß.
+2. Stecke die langen Enden von außen durch die unteren Ecken.
+
+## 133 / 151
+
+<img src="../../studio/guides/own/parts/41239-72.webp" width="73" alt="41239"> **1×** 41239 <img src="../../studio/guides/length-13.svg" width="25" alt="13">
+
+![133](guide/133.webp)
+
+1. Nimm Loch 1 und 5 des 13L Balkens von der Ferse aus.
+
+## 134 / 151
+
+<img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **4×** 6558
+
+![134](guide/134.webp)
+
+1. Zähle von der Spitze Loch 2, 3, 5 und 6.
+2. Stecke von innen die kurzen Enden ein.
+
+## 135 / 151
+
+<img src="../../studio/guides/own/parts/42003-72.webp" width="73" alt="42003"> **2×** 42003
+
+![135](guide/135.webp)
+
+1. Nutze die beiden Rundlöcher jedes Blocks.
+2. Die Kreuze zeigen nach oben und liegen weit auseinander.
+
+## 136 / 151
+
+<img src="../../studio/guides/own/parts/41239-72.webp" width="73" alt="41239"> **1×** 41239 <img src="../../studio/guides/length-13.svg" width="25" alt="13">
+
+![136](guide/136.webp)
+
+1. Schließe die Sohle mit dem zweiten 13L Balken.
+2. Drücke alle sechs Stellen fest zusammen.
+
+## 137 / 151
+
+<img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **2×** 6558
+
+![137](guide/137.webp)
+
+1. Beginne mit dem vorderen Fuß.
+2. Stecke die langen Enden von außen durch die unteren Ecken.
+
+## 138 / 151
+
+<img src="../../studio/guides/own/parts/41239-72.webp" width="73" alt="41239"> **1×** 41239 <img src="../../studio/guides/length-13.svg" width="25" alt="13">
+
+![138](guide/138.webp)
+
+1. Nimm Loch 1 und 5 des 13L Balkens von der Ferse aus.
+
+## 139 / 151
+
+<img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **4×** 6558
+
+![139](guide/139.webp)
+
+1. Zähle von der Spitze Loch 2, 3, 5 und 6.
+2. Stecke von innen die kurzen Enden ein.
+
+## 140 / 151
+
+<img src="../../studio/guides/own/parts/42003-72.webp" width="73" alt="42003"> **2×** 42003
+
+![140](guide/140.webp)
+
+1. Nutze die beiden Rundlöcher jedes Blocks.
+2. Die Kreuze zeigen nach oben und liegen weit auseinander.
+
+## 141 / 151
+
+<img src="../../studio/guides/own/parts/41239-72.webp" width="73" alt="41239"> **1×** 41239 <img src="../../studio/guides/length-13.svg" width="25" alt="13">
+
+![141](guide/141.webp)
+
+1. Schließe die Sohle mit dem zweiten 13L Balken.
+2. Drücke alle sechs Stellen fest zusammen.
+3. Bitte jemanden, die drei Achsen beim Ansetzen am anderen Ende festzuhalten.
+
+## 142 / 151
+
+![142](guide/142.webp)
+
+1. Halte das erste Paar unten. Beide neuen Zapfen zeigen zu den Augen.
+2. Richte vor dem Andrücken beide roten Kreuze und den hinteren Pin aus.
+3. Nimm das vorletzte Loch der vorderen Schwinge. Schiebe die Seite gerade auf.
+
+## 143 / 151
+
+<img src="../../studio/guides/own/parts/32123-14.webp" width="73" alt="32123"> **1×** 32123
+
+![143](guide/143.webp)
+
+1. Setze eine dünne Buchse an die vordere Schwinge.
+2. Zentriere die 10L Achse. Die Schwinge bleibt beweglich.
+
+## 144 / 151
+
+![144](guide/144.webp)
+
+1. Strom aus. Prüfe den festen Sitz des Kabels. Drehe von Hand je eine Runde, erst abgestützt, dann unter Last.
+2. Prüfe beide Wechsel. Die Füße müssen aneinander und am EV3 vorbeikommen.
+3. Stopp, wenn sich eine Stütze verdreht, eine Buchse rutscht oder ein Fuß hakt.
+
+## 145 / 151
+
+![145](guide/145.webp)
+
+1. Folge dem Stangenende. Es läuft fast gerade und hebt dann ab.
+2. Unten läuft der Zapfen zu den Augen, die Füße streichen zurück.
+
+## 146 / 151
+
+![146](guide/146.webp)
+
+1. Lass den Strom aus. Die Bilder blenden die Beine aus und färben die Kabel.
+2. Prüfe, ob das Kabel des Stopptasters aus Schritt 5 noch in 3 eingerastet ist.
+3. Halte die Schlaufe hinter dem Gyro von beiden Seiten fern.
+
+## 147 / 151
+
+![147](guide/147.webp)
+
+1. Verbinde den unteren Gyrosensor mit 1 über 25 cm.
+2. Halte die Schlaufe hinter dem EV3 zwischen den Beinen.
+
+## 148 / 151
+
+![148](guide/148.webp)
+
+1. Stecke 25 cm in den Motor.
+2. Führe den Stecker zwischen der vorderen 9L und 10L Achse nach unten und unter den Augen zu B.
+3. Die Schlaufe bleibt unter den Augen.
+
+## 149 / 151
+
+![149](guide/149.webp)
+
+1. Verbinde die Augen mit 2. Lege das 35 cm lange Kabel flach an die Akkuseite des Motors.
+2. Klebe lose Bögen am festen Rahmen fern von Kurbeln und Ladebuchse fest.
+3. Drehe vor dem Einschalten von Hand.
+
+## 150 / 151
+
+![150](guide/150.webp)
+
+1. Nur für cup.py nach zwei Läufen ohne Last. Kein Wasser.
+2. Lege die Karte auf die flache Motorfläche vor der erhöhten Kante.
+3. Klebe den trockenen Becher beidseitig über die Karte am Motor fest.
+
+## 151 / 151
+
+![151](guide/151.webp)
+
+1. Lade distance.py unten unter Modelldateien herunter. Wähle in Brick Studio „Code öffnen“.
+2. Die Augen zeigen nach vorn. Prüfe die Richtung mit angehobenen Füßen.
+3. Drücke Rechts (zeigt nach unten) und lass los. Hände weg. Rot stoppt.
+
+[Problem melden](https://github.com/aacchhee/ev3-models/issues/new?title=Chebyshev-Walker)
+
+## Batterien wechseln
+
+## 152 · 1 / 3
+
+![152](guide/152.webp)
+
+1. Schalte aus und nimm den Becher ab.
+2. Löse B, 1, 2 und 3 am EV3. Entferne das Klebeband am Gehäuse.
+
+## 153 · 2 / 3
+
+![153](guide/153.webp)
+
+1. Stütze den Rahmen wie in Schritt 97 mit den Füßen auf der Displayseite unten ab.
+2. Entferne die dünne Buchse aus Schritt 98.
+3. Ziehe die ganze Seite gerade ab.
+
+## 154 · 3 / 3
+
+![154](guide/154.webp)
+
+1. Ziehe den EV3 seitlich von vier Stiften.
+2. Setze Akku oder sechs AA-Zellen ein und schließe den Deckel.
+3. Wiederhole 53, 97–98 und 144–149.
+
+## Projekte
+
+### Schrittlänge messen
+
+Lade distance.py unten unter Modelldateien herunter. Wähle in Brick Studio „Code öffnen“.
+
+Lege ein 500 mm langes Lineal daneben. Drücke Rechts und lass los. Filme zwei freie Läufe mit je drei Umdrehungen. Rutscht ein Fuß bei angehobenem Gegenpaar? Achte getrennt auf kurzes Reiben beim Wechsel.
+
+Prüfe jedes Mal sechs Wechsel und mindestens 300 mm am selben Rahmenpin. Ideal sind 384 mm. Wiederhole 144 mit Haftband und entferne es, wenn ein Fuß hakt. Teile den Weg für stride_mm durch drei.
+
+### Vor der Wand anhalten
+
+Lade obstacle.py unten unter Modelldateien herunter. Wähle in Brick Studio „Code öffnen“.
+
+Stelle die Augen nach zwei guten Läufen 400 mm vor eine breite Wand. Drücke Rechts und lass los.
+
+Prüfe, ob der Abstand unter 180 mm liegt. Auch Echoverlust, zu wenig Fortschritt, die Weggrenze oder fünf Umdrehungen stoppen ihn.
+
+### Becher tragen
+
+Lade cup.py unten unter Modelldateien herunter. Wähle in Brick Studio „Code öffnen“.
+
+Befestige den trockenen Becher wie in Schritt 150. Drücke Rechts und lass los. Vier Sekunden ruhig halten.
+
+Hält der Becher zwei Umdrehungen? Über 6° stoppt der Läufer. Lies den Höchstwert innerhalb von 25 Sekunden ab.
+
+## Modelldateien
+
+[distance.py](distance.py) · [obstacle.py](obstacle.py) · [cup.py](cup.py)

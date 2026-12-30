@@ -1,0 +1,28 @@
+{
+  "id": "three-axis-grabber",
+  "group": "Brick Studio",
+  "author": "Brick Studio",
+  "url": "https://www.fllcasts.com/materials/715-antares-a-simple-lego-mindstorms-ev3-scorpion-robot",
+  "kind": "ownModel",
+  "profiles": [
+    {
+      "id": "three-axis-grabber",
+      "name": "Three-axis Grabber",
+      "kit": "2 × 45544",
+      "lesson": "three-axis-grabber",
+      "ports": {
+        "A": "medium",
+        "B": "large",
+        "C": "large",
+        "4": "ultrasonic"
+      },
+      "optional": "",
+      "roles": {
+        "A": "finger",
+        "B": "jaw",
+        "C": "tail",
+        "4": "ultrasonic"
+      }
+    }
+  ]
+}

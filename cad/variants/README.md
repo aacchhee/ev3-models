@@ -4,10 +4,10 @@ Follow the [LDraw and JSON standard](../../STEP-PLANS.md) for new and converted 
 
 | Model | Folder | Steps | Parts |
 | --- | --- | ---: | ---: |
-| Simple SuGO | [simple-sugo-standard](simple-sugo-standard) | 39 | 138 |
+| Simple SuGO | [simple-sugo-standard](simple-sugo-standard) | 45 | 148 |
 | Upright Rover | [upright-rover-core](upright-rover-core) | 32 | 100 |
 
-Simple SuGO uses 111 parts through step 31. The six parts for the second colour sensor in steps 32–34 are in `second-sensor.ldr`, in the same coordinate system as the main model. The 21 parts for the optional flag follow the step break in `model.ldr`.
+Simple SuGO uses 114 parts through step 33. The six parts for the second colour sensor in steps 34–36 are in `second-sensor.ldr`, in the same coordinate system as the main model. The 28 parts for the optional flag follow the step break in `model.ldr`.
 
 ## Rebuild
 
@@ -39,7 +39,7 @@ Render a few views from the same recipe used by a full build. Use a fresh output
 
 ```sh
 python cad/step_plan.py cad/variants/simple-sugo-standard --step flag-axle --output build/review/flag-axle.ldr
-python cad/variants/generate.py simple-sugo-standard --check --only 5-8,28-30,flag-axle --output build/review
+python cad/variants/generate.py simple-sugo-standard --check --only 5-8,9-16,30-32,37-45 --output build/review
 python cad/variants/generate.py upright-rover-core --only 1,3 --output build/review
 ```
 
@@ -47,7 +47,7 @@ The selector accepts one-based step numbers, inclusive ranges and stable IDs for
 
 Review the visibility output, including any hidden attachment or fixed view, and compare every changed image with the reader at phone and desktop widths. Include the inset views. Only copy reviewed assets to the guide folder. Keep any unresolved finding open in the work record. Use a full rebuild when a change affects every step.
 
-In Simple SuGO Standard step 37 the long beam hides the socket of the medium motor in the main view. Keep the green circle on the beam, the cross and circle on the black two-hole liftarm, and one side cutaway with the axle fully seated in the red hub. The visibility report covers the main view, so inspect the cutaway separately. The CAD check verifies both the axle path and the support pin four studs from the long beam. Rebuild with `python cad/variants/generate.py simple-sugo-standard --check --only flag-axle --output build/review`.
+Simple SuGO Standard uses two long blue pins and a green beam at step 41 and one rotating 3L axle at step 42. The short bent end goes on at step 43, followed by the second green beam as a stationary bearing. Rebuild with `python cad/variants/generate.py simple-sugo-standard --check --only 39-45 --output build/review`.
 
 ## Credits
 

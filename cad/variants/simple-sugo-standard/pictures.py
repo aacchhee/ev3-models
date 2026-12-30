@@ -5,7 +5,7 @@ from PIL import Image, ImageDraw, ImageChops
 import assembly as g
 import draw
 from draw import REPORT, raster, straight, tick
-from steps import FRAMES, PLAN, PARTS, leads, pieces, scene
+from steps import FRAMES, PLAN, PARTS, leads, pieces, positioned, scene
 
 # A cable reaches draw.step as the centreline, rings and plugs of leads.lead.
 draw.tube = lambda name, cable: leads.solid(draw, f"{name}-{len(draw.TUBE)}", *cable)
@@ -65,14 +65,15 @@ def panels(detail):
     return views
 
 
-def axle_section(file, section, new):
-    """Show the shoulder, exposed length and both ends in their installed positions."""
+def axle_section(file, section, frame):
+    """Show the shoulder and exposed length at the end of this step."""
+    new = frame.step["refs"] + frame.step.get("join", [])
     width, height = section["size"]
     x, y = section["at"]
     eye = section["eye"]
     body = [(*PARTS[index], "window" in section and index in new) for index in section["parts"]]
     key = section["axle"]
-    shaft = [(*PARTS[key], key in new or "window" in section)]
+    shaft = [(*positioned(key, frame.end_offsets), key in new or "window" in section)]
     if "motor" in section:
         motor = PARTS[section["motor"]]
         hub = next(m for name, m in g.lib.refs(motor[0] + ".dat") if name == section["hub"] + ".dat")
@@ -103,6 +104,17 @@ def axle_section(file, section, new):
     cx, cy = (low + high) / 2
     box = (cx - width / scale / 2, cy - height / scale / 2, scale)
     pixels, _ = raster(body, eye, width, height, box, 2)
+    if "opening" in section:
+        # Cut away the near and far rails across the clear span of the frame.
+        rim, left, right = section["opening"]
+        inner = [item for key, item in zip(section["parts"], body) if key != rim]
+        columns = box[0] + (np.arange(width) + .5) / scale
+        span = (columns > left) & (columns < right)
+        if inner:
+            interior, _ = raster(inner, eye, width, height, box, 2)
+            pixels[:, span] = interior[:, span]
+        else:
+            pixels[:, span] = 255
     panel = Image.fromarray(pixels.astype(np.uint8))
     pixels, mask = raster(shaft, eye, width, height, box, 2)
     panel.paste(Image.fromarray(pixels.astype(np.uint8)),
@@ -175,8 +187,8 @@ def flag_motion(spec):
     pivot = PARTS[PLAN["flagDrive"]["axle"]][2][:3, 3]
     frame = next(f for f in FRAMES if f.step["id"] == "flag-cable")
     base = PLAN["cover"]["refs"]
-    fixed = [(*part, False) for part in pieces(base)]
-    flag = pieces([key for key in frame.before if key not in base])
+    fixed = [(*part, False) for part in pieces(base + PLAN["flagDrive"]["fixed"])]
+    flag = pieces([key for key in frame.before if key not in base and key not in PLAN["flagDrive"]["fixed"]])
     poses = {}
     for angle in (*spec["angles"], 0):
         # +Z is forward and +Y is down, so a forward lean turns about -X.
@@ -278,7 +290,7 @@ def frames(directory, numbers):
             beside(file, flag_motion(motion))
         section = settings.get("section")
         if section:
-            axle_section(file, section, frame.step["refs"] + frame.step.get("join", []))
+            axle_section(file, section, frame)
         # Some tall subassemblies fill the height but leave a wide blank side strip.
         with Image.open(file) as page:
             right = ImageChops.difference(page, Image.new("RGB", page.size, "white")).getbbox()[2]

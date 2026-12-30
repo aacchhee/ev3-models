@@ -138,26 +138,133 @@ class ForkProgramTests(TestCase):
 
 class ScorpionProgramTests(TestCase):
     program = lesson('spik3r/remote.py')
+    armed = [[0, 0], [.1, 3], [.2, 0]]  # simulator button 3 = Right
 
-    def run_with(self, keys, stop=1, seconds=20):
-        return self.program.simulate({'remote4': keys, 'button0': [[0, 0], [stop, CENTRE]]}, seconds=seconds)
+    def run_with(self, keys, stop=5, seconds=10):
+        return self.program.simulate({'remote4': keys,
+                                      'button0': self.armed + [[stop, CENTRE], [stop+.2, 0]]}, seconds=seconds)
 
-    def test_red_buttons_move_the_legs(self):
+    def test_duplicate_outputs_in_studio_cannot_arm(self):
+        source = (ROOT / 'robots/spik3r/remote.py').read_text('utf8')
+        for before, after in [('LEGS = "B"', 'LEGS = "A"'), ('LEGS = "B"', 'LEGS = "D"'),
+                              ('TAIL = "D"', 'TAIL = "A"')]:
+            with self.subTest(after=after):
+                program = Lesson(from_python(source.replace(before, after), wrapper_module='studio'))
+                program.compile()
+                data = program.simulate({'remote4': [[0, 0], [.5, 1]], 'button0': self.armed}, seconds=2)
+                self.assertTrue(data['complete'])
+                self.assertFalse(any(e[1] in ('move', 'power') for e in data['events']))
+
+    def test_requires_confirmation_then_a_fresh_request(self):
         self.assertTrue(self.program.compile().startswith(b'LEGO'))
-        for key, speed in ((0, 0), (1, 30), (2, -30), (4, 0)):
-            data = self.run_with(key)
-            self.assertTrue(data['complete'])
-            self.assertEqual({v for v, in moves(data, 'B')}, {speed} if speed else set())
-            self.assertEqual((data['angles']['A'], data['angles']['D'], data['led']), (0, 0, 'off'))
+        for keys, buttons in ((1, self.armed), ([[0, 0], [.5, 3]], [[0, 0]]),
+                              ([[0, 0], [.5, 9]], [[0, 3], [.2, 0]])):
+            data = self.program.simulate({'remote4': keys, 'button0': buttons}, seconds=3)
+            self.assertFalse(any(e[1] in ('move', 'power') for e in data['events']))
 
-    def test_claws_and_tail_move_once_and_return(self):
-        for key, port, speed, degrees in ((3, 'A', 25, 150), (9, 'D', -20, -220)):
-            data = self.run_with([[0, 0], [.3, key]], stop=6)
-            (start, out), (back, home) = [(e[0], e[3][0]) for e in data['events'] if e[1] == 'move']
-            self.assertEqual((out, home), (speed, -speed))
-            self.assertAlmostEqual((back - start) * speed * 10, degrees, delta=2)
-            self.assertAlmostEqual(data['angles'][port], 0, delta=2)
+    def test_red_buttons_drive_a_full_cycle_and_release(self):
+        for key, speed in ((1, 30), (2, -30)):
+            data = self.run_with([[0, 0], [.5, key], [2.2, 0]])
+            self.assertTrue(data['complete'])
+            self.assertEqual({v for v, in moves(data, 'B')}, {speed})
+            self.assertGreater(data['angles']['B'] * speed / 30, 360)
+            self.assertTrue(all(t < 2.2 and duration <= .06
+                                for t, op, _, _, duration in (e for e in data['events'] if e[1] == 'move')))
+            self.assertEqual((data['angles']['A'], data['angles']['D'], data['led']), (0, 0, 'off'))
+        self.assertFalse(moves(self.run_with([[0, 0], [.5, 5]]), 'B'))
+
+    def test_full_strokes_once_per_press_return_to_the_original_mark(self):
+        for key, port, speed, goal in ((3, 'A', 15, 102), (9, 'D', 10, 80)):
+            keys = [[0, 0], [.5, key], [4, 4], [4.2, 0], [4.4, key], [8, 4], [8.2, 0], [8.4, key]]
+            data = self.run_with(keys, stop=12, seconds=14)
+            self.assertTrue(data['complete'])
+            commands = [e for e in data['events'] if e[1] in ('power', 'move')]
+            self.assertEqual([(e[2], e[3][0]) for e in commands], [(port, speed), (port, -speed)] * 3)
+            angle = 0
+            for start, _, _, (v,), _ in commands:
+                end = next(t for t, op, motor, *_ in data['events'] if t > start and op == 'stop' and motor == port)
+                angle += (end - start) * v * 10
+                self.assertAlmostEqual(angle, goal if v > 0 else 0, delta=5)
+            self.assertAlmostEqual(data['angles'][port], 0, delta=5)
             self.assertEqual(data['angles']['B'], 0)
+
+    def test_reappearing_signal_cannot_start_a_second_move(self):
+        for key in (1, 2, 3, 9):
+            run = self.run_with([[0, 0], [.5, key], [1, 0], [3.2, key]])
+            events = [e for e in run['events'] if e[1] in ('move', 'power')]
+            self.assertTrue(events)
+            self.assertFalse(any(e[0] >= 3.2 for e in events))
+            self.assertEqual(run['led'], 'off')
+
+    def test_mixed_cycle_under_asymmetric_shaft_speeds(self):
+        from ev3libs.machine import Machine, Simulator
+
+        class Uneven(Simulator):
+            def motor(self, ports, speeds, duration, power=False):
+                # Different travel rates in each direction, not a timed reversal.
+                rate = {"A": (.6, 1.5), "D": (1.15, .7), "B": (.8, .8)}
+                actual = [v * rate[p][v < 0] for p, v in zip(ports, speeds)]
+                super().motor(ports, actual, duration, power)
+
+        keys = [[0, 0], [.5, 1], [3, 0], [3.1, 4], [3.3, 0], [3.5, 2], [5, 0],
+                [5.1, 4], [5.3, 0], [5.5, 3], [6, 0], [8.6, 4], [8.8, 0],
+                [9, 9], [9.1, 0], [12.1, 4], [12.3, 0], [12.5, 3], [12.6, 0]]
+        rig = Uneven({'remote4': keys, 'button0': self.armed + [[16, CENTRE]]})
+        data = Machine(self.program.program, rig).run(18)
+        self.assertTrue(data['complete'])
+        self.assertGreaterEqual(data['seconds'], 16)
+        self.assertFalse(rig.running)
+        commands = [(e[2], e[3][0] > 0) for e in data['events'] if e[1] in ('move', 'power')]
+        self.assertIn(('B', True), commands)
+        self.assertIn(('B', False), commands)
+        self.assertEqual([c for c in commands if c[0] != 'B'],
+                         [(p, forward) for p in 'ADA' for forward in (True, False)])
+        for p in 'AD':
+            self.assertLessEqual(abs(rig.position[p]), 5)
+
+    def test_continuous_walk_times_out_and_needs_release(self):
+        data = self.run_with([[0, 0], [.5, 1], [6.5, 2], [7, 4], [7.2, 0], [7.5, 2]], stop=8)
+        starts = [(e[0], e[3][0]) for e in data['events'] if e[1] == 'move' and e[2] == 'B']
+        self.assertLess(max(t for t, v in starts if v > 0), 5.6)
+        self.assertGreaterEqual(min(t for t, v in starts if v < 0), 7.5)
+        self.assertTrue(data['complete'])
+
+    def test_short_centre_press_stops_during_motion_or_pause_without_returning(self):
+        for key in (1, 2, 3, 9):
+            for stop in (.65, 1.35, 1.85):
+                data = self.run_with([[0, 0], [.5, key]], stop=stop)
+                self.assertTrue(data['complete'])
+                self.assertLessEqual(data['seconds'], stop+.1)
+                self.assertEqual(data['led'], 'off')
+                self.assertEqual([e[2] for e in data['events'][-5:-2]], ['B', 'A', 'D'])
+                self.assertTrue(any(e[1] in ('move', 'power') for e in data['events']))
+
+    def test_missed_return_stall_and_drift_disarm_all_motors(self):
+        from ev3libs.machine import Machine, Simulator
+
+        for key, axis in ((3, 'A'), (9, 'D')):
+            for fault in ('freeze', 'drift', 'reverse', 'stuck'):
+                class Fault(Simulator):
+                    def read(self, kind, port=0):
+                        value = super().read(kind, port)
+                        if kind == 'degrees' and port == axis:
+                            if fault == 'freeze':
+                                return 0
+                            if fault == 'drift' and self.now >= 3:
+                                return value + 9
+                            if fault == 'reverse':
+                                return -value
+                            if fault == 'stuck' and self.now >= 1.6:
+                                return max(value, 10)
+                        return value
+
+                rig = Fault({'remote4': [[0, 0], [.5, key], [3, 0], [3.5, 1]], 'button0': self.armed})
+                data = Machine(self.program.program, rig).run(5)
+                self.assertTrue(data['complete'])
+                self.assertEqual(data['variables']['safe'], 0)
+                self.assertFalse(rig.running)
+                self.assertFalse(moves(data, 'B'))
+                self.assertLess(data['seconds'], 3.5)
 
 
 class BunnyProgramTests(TestCase):

@@ -13,23 +13,35 @@
   "optional": "",
   "boxed": true,
   "credit": [
-    "© 2018 EV3 Robots and More · Brick Studio redrew and split the steps and added wiring, battery instructions and the program. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).",
-    "© 2018 EV3 Robots and More · Brick Studio tegnet trinnene på nytt, delte dem opp og la til kabling, batteribytte og program. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).",
-    "© 2018 EV3 Robots and More · В Brick Studio перерисовали и разделили шаги, добавили подключение кабелей, замену батареек и программу. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).",
-    "© 2018 EV3 Robots and More · Brick Studio zeichnete die Schritte neu, teilte sie auf und ergänzte Verkabelung, Batteriewechsel und Programm. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0)."
+    "© 2018 EV3 Robots and More · Brick Studio redrew and split the steps and added wiring, battery instructions and the program. LDraw.org (CC BY 2.0, 4.0). Classroom gate · Brick Studio.",
+    "© 2018 EV3 Robots and More · Brick Studio tegnet trinnene på nytt, delte dem opp og la til kabling, batteribytte og program. LDraw.org (CC BY 2.0, 4.0). Sperre til forsøket · Brick Studio.",
+    "© 2018 EV3 Robots and More · В Brick Studio перерисовали и разделили шаги, добавили подключение кабелей, замену батареек и программу. LDraw.org (CC BY 2.0, 4.0). Планка для опыта · Brick Studio.",
+    "© 2018 EV3 Robots and More · Brick Studio zeichnete die Schritte neu, teilte sie auf und ergänzte Verkabelung, Batteriewechsel und Programm. LDraw.org (CC BY 2.0, 4.0). Sperre für den Versuch · Brick Studio."
   ],
   "use": [
     [
       "Put the touch sensor nearest you. A is on your left, D on your right.",
       "Sett trykksensoren nærmest deg. A er til venstre og D til høyre.",
       "Поставьте датчик касания к себе. A слева, D справа.",
-      "Stelle den Taster zu dir. A ist links, D rechts."
+      "Stelle den Berührungssensor zu dir. A ist links, D rechts."
     ],
     [
       "Try 63 × 88 mm cards. This size is calculated from the rails.",
       "Prøv kort på 63 × 88 mm. Størrelsen er beregnet ut fra skinnene.",
       "Попробуйте карты 63 × 88 мм. Размер рассчитан по направляющим.",
       "Probiere Karten mit 63 × 88 mm. Das Maß ist aus dem Schienenabstand berechnet."
+    ],
+    [
+      "Open FEED.md in Model files. Fit both gates. Square two marked cards on each side. The turns alternate in a fixed order.",
+      "Åpne FEED.md i Modellfiler. Fest begge sperrene. Rett inn to merkede kort på hver side. Sidene veksler i fast rekkefølge.",
+      "Откройте FEED.md в разделе «Файлы модели». Установите оба ограничителя. Выровняйте по две меченые карты с каждой стороны. Порядок чередования постоянный.",
+      "Öffne FEED.md unter Modelldateien. Befestige beide Sperren. Richte je zwei markierte Karten gerade aus. Die Seiten wechseln in fester Reihenfolge."
+    ],
+    [
+      "If a card sticks, press Back. Switch off before clearing the rollers or resetting.",
+      "Trykk på Tilbake hvis et kort sitter fast. Slå av før du rydder ved rullene eller stiller inn på nytt.",
+      "При заедании нажмите «Назад». Перед очисткой роликов или возвратом в исходное положение выключите питание.",
+      "Drücke bei einem Stau Zurück. Schalte zum Freimachen oder Zurücksetzen erst den EV3 aus."
     ]
   ],
   "extra": [
@@ -198,10 +210,10 @@
     },
     {
       "text": [
-        "1 × Beam 2L",
-        "1 × Bjelke 2L",
-        "1 × Балка 2L",
-        "1 × Träger 2L"
+        "Pivot the tab. Point the cross hole away from the motor.",
+        "Drei den lille bjelken. Krysshullet skal vende bort fra motoren.",
+        "Поверните короткую балку крестовым отверстием от мотора.",
+        "Drehe den kurzen Balken mit dem Kreuzloch vom Motor weg."
       ],
       "parts": "60483-0:1"
     },
@@ -334,10 +346,10 @@
     },
     {
       "text": [
-        "1 × Beam 2L",
-        "1 × Bjelke 2L",
-        "1 × Балка 2L",
-        "1 × Träger 2L"
+        "Pivot the tab. Point the cross hole along the rail, past its end.",
+        "Drei den lille bjelken langs skinna med krysshullet utenfor enden.",
+        "Поверните балку вдоль направляющей. Крестовое отверстие выступает за край.",
+        "Drehe den Balken längs zur Schiene. Das Kreuzloch ragt über das Ende hinaus."
       ],
       "parts": "60483-0:1"
     },
@@ -597,9 +609,9 @@
     {
       "text": [
         "Join the two units at the marked holes.\nThe red beam still turns. Step 63 locks it.",
-        "Sett sammen de to delene ved de merkede hullene.\nDen røde bjelken kan fortsatt dreies. Steg 63 låser den.",
+        "Sett sammen de to delene ved de merkede hullene.\nDen røde bjelken kan fortsatt dreies. Trinn 63 låser den.",
         "Соедините узлы по отмеченным отверстиям.\nКрасная балка пока поворачивается. Её закрепит шаг 63.",
-        "Verbinde die Baugruppen an den markierten Löchern.\nDer rote Träger lässt sich noch drehen. Schritt 63 sperrt ihn."
+        "Verbinde die Baugruppen an den markierten Löchern.\nDer rote Balken lässt sich noch drehen. Schritt 63 sperrt ihn."
       ],
       "parts": ""
     },
@@ -635,9 +647,9 @@
     {
       "text": [
         "1 × Double bend 3 × 3.8 × 7\nThe beam still turns. Step 67 locks it.",
-        "1 × Dobbeltbøyd bjelke 3 × 3,8 × 7\nBjelken kan fortsatt dreies. Steg 67 låser den.",
+        "1 × Dobbeltbøyd bjelke 3 × 3,8 × 7\nBjelken kan fortsatt dreies. Trinn 67 låser den.",
         "1 × Дважды согнутая балка 3 × 3,8 × 7\nБалка пока поворачивается. Её закрепит шаг 67.",
-        "1 × Doppelwinkelträger 3 × 3,8 × 7\nDer Träger lässt sich noch drehen. Schritt 67 sperrt ihn."
+        "1 × Doppelwinkelträger 3 × 3,8 × 7\nDer Balken lässt sich noch drehen. Schritt 67 sperrt ihn."
       ],
       "parts": "32009-0:1"
     },
@@ -671,12 +683,13 @@
     },
     {
       "text": [
-        "Stand the long arm up at the outer edge of the frame, away from the motor.",
-        "Sett den lange armen opp langs ytterkanten av rammen, vekk fra motoren.",
-        "Расположите длинное плечо вертикально у внешнего края рамы, дальше от мотора.",
-        "Richte den langen Arm am äußeren Rahmenrand nach oben, vom Motor weg."
+        "Stand the long arm up at the outer edge of the frame, away from the motor.\nLift the foot through the frame from below, then slide it onto the pins.",
+        "Sett den lange armen opp langs ytterkanten av rammen, vekk fra motoren.\nLøft foten gjennom rammen nedenfra og skyv den inn på pinnene.",
+        "Расположите длинное плечо вертикально у внешнего края рамы, дальше от мотора.\nПоднимите опору в раму снизу и надвиньте на штифты.",
+        "Richte den langen Arm am äußeren Rahmenrand nach oben, vom Motor weg.\nHebe den Fuß von unten durch den Rahmen und schiebe ihn auf die Stifte."
       ],
-      "parts": "32526-0:1"
+      "parts": "32526-0:1",
+      "detail": 2
     },
     {
       "text": [
@@ -695,7 +708,8 @@
         "Поверните глубокую выемку от мотора.\nОставьте полделения для втулки.",
         "Die tiefe Mulde zeigt vom Motor weg.\nLass eine halbe Lochbreite für die Buchse frei."
       ],
-      "parts": "56145-0:1"
+      "parts": "56145-0:1",
+      "detail": 2
     },
     {
       "text": [
@@ -722,7 +736,8 @@
         "Поверните глубокую выемку от мотора.\nОставьте полделения для втулки.",
         "Die tiefe Mulde zeigt vom Motor weg.\nLass eine halbe Lochbreite für die Buchse frei."
       ],
-      "parts": "56145-0:1"
+      "parts": "56145-0:1",
+      "detail": 2
     },
     {
       "text": [
@@ -735,10 +750,10 @@
     },
     {
       "text": [
-        "Check that both tyres turn freely.",
-        "Sjekk at begge dekkene går fritt.",
-        "Проверьте, свободно ли вращаются обе шины.",
-        "Prüfe, ob beide Reifen frei laufen."
+        "Push the half bush up to the rim.\nCheck both tyres turn freely.",
+        "Skyv den halve bøssingen inn til felgen.\nSjekk at begge dekkene går fritt.",
+        "Сдвиньте полувтулку к ободу.\nПроверьте свободное вращение обеих шин.",
+        "Schiebe die halbe Buchse bis an die Felge.\nBeide Reifen müssen frei laufen."
       ],
       "parts": "32123a-14:1"
     },
@@ -908,10 +923,10 @@
     },
     {
       "text": [
-        "1 × Beam 2L",
-        "1 × Bjelke 2L",
-        "1 × Балка 2L",
-        "1 × Träger 2L"
+        "Pivot the tab. Point the cross hole away from the motor.",
+        "Drei den lille bjelken. Krysshullet skal vende bort fra motoren.",
+        "Поверните короткую балку крестовым отверстием от мотора.",
+        "Drehe den kurzen Balken mit dem Kreuzloch vom Motor weg."
       ],
       "parts": "60483-0:1"
     },
@@ -1044,10 +1059,10 @@
     },
     {
       "text": [
-        "1 × Beam 2L",
-        "1 × Bjelke 2L",
-        "1 × Балка 2L",
-        "1 × Träger 2L"
+        "Pivot the tab. Point the cross hole along the rail, past its end.",
+        "Drei den lille bjelken langs skinna med krysshullet utenfor enden.",
+        "Поверните балку вдоль направляющей. Крестовое отверстие выступает за край.",
+        "Drehe den Balken längs zur Schiene. Das Kreuzloch ragt über das Ende hinaus."
       ],
       "parts": "60483-0:1"
     },
@@ -1304,9 +1319,9 @@
     {
       "text": [
         "Join the two units at the marked holes.\nThe red beam still turns. Step 140 locks it.",
-        "Sett sammen de to delene ved de merkede hullene.\nDen røde bjelken kan fortsatt dreies. Steg 140 låser den.",
+        "Sett sammen de to delene ved de merkede hullene.\nDen røde bjelken kan fortsatt dreies. Trinn 140 låser den.",
         "Соедините узлы по отмеченным отверстиям.\nКрасная балка пока поворачивается. Её закрепит шаг 140.",
-        "Verbinde die Baugruppen an den markierten Löchern.\nDer rote Träger lässt sich noch drehen. Schritt 140 sperrt ihn."
+        "Verbinde die Baugruppen an den markierten Löchern.\nDer rote Balken lässt sich noch drehen. Schritt 140 sperrt ihn."
       ],
       "parts": ""
     },
@@ -1342,9 +1357,9 @@
     {
       "text": [
         "1 × Double bend 3 × 3.8 × 7\nThe beam still turns. Step 144 locks it.",
-        "1 × Dobbeltbøyd bjelke 3 × 3,8 × 7\nBjelken kan fortsatt dreies. Steg 144 låser den.",
+        "1 × Dobbeltbøyd bjelke 3 × 3,8 × 7\nBjelken kan fortsatt dreies. Trinn 144 låser den.",
         "1 × Дважды согнутая балка 3 × 3,8 × 7\nБалка пока поворачивается. Её закрепит шаг 144.",
-        "1 × Doppelwinkelträger 3 × 3,8 × 7\nDer Träger lässt sich noch drehen. Schritt 144 sperrt ihn."
+        "1 × Doppelwinkelträger 3 × 3,8 × 7\nDer Balken lässt sich noch drehen. Schritt 144 sperrt ihn."
       ],
       "parts": "32009-0:1"
     },
@@ -1378,12 +1393,13 @@
     },
     {
       "text": [
-        "Stand the long arm up at the outer edge of the frame, away from the motor.",
-        "Sett den lange armen opp langs ytterkanten av rammen, vekk fra motoren.",
-        "Расположите длинное плечо вертикально у внешнего края рамы, дальше от мотора.",
-        "Richte den langen Arm am äußeren Rahmenrand nach oben, vom Motor weg."
+        "Stand the long arm up at the outer edge of the frame, away from the motor.\nLift the foot through the frame from below, then slide it onto the pins.",
+        "Sett den lange armen opp langs ytterkanten av rammen, vekk fra motoren.\nLøft foten gjennom rammen nedenfra og skyv den inn på pinnene.",
+        "Расположите длинное плечо вертикально у внешнего края рамы, дальше от мотора.\nПоднимите опору в раму снизу и надвиньте на штифты.",
+        "Richte den langen Arm am äußeren Rahmenrand nach oben, vom Motor weg.\nHebe den Fuß von unten durch den Rahmen und schiebe ihn auf die Stifte."
       ],
-      "parts": "32526-0:1"
+      "parts": "32526-0:1",
+      "detail": 2
     },
     {
       "text": [
@@ -1402,7 +1418,8 @@
         "Поверните глубокую выемку от мотора.\nОставьте полделения для втулки.",
         "Die tiefe Mulde zeigt vom Motor weg.\nLass eine halbe Lochbreite für die Buchse frei."
       ],
-      "parts": "56145-0:1"
+      "parts": "56145-0:1",
+      "detail": 2
     },
     {
       "text": [
@@ -1429,7 +1446,8 @@
         "Поверните глубокую выемку от мотора.\nОставьте полделения для втулки.",
         "Die tiefe Mulde zeigt vom Motor weg.\nLass eine halbe Lochbreite für die Buchse frei."
       ],
-      "parts": "56145-0:1"
+      "parts": "56145-0:1",
+      "detail": 2
     },
     {
       "text": [
@@ -1442,10 +1460,10 @@
     },
     {
       "text": [
-        "Check that both tyres turn freely.",
-        "Sjekk at begge dekkene går fritt.",
-        "Проверьте, свободно ли вращаются обе шины.",
-        "Prüfe, ob beide Reifen frei laufen."
+        "Push the half bush up to the rim.\nCheck both tyres turn freely.",
+        "Skyv den halve bøssingen inn til felgen.\nSjekk at begge dekkene går fritt.",
+        "Сдвиньте полувтулку к ободу.\nПроверьте свободное вращение обеих шин.",
+        "Schiebe die halbe Buchse bis an die Felge.\nBeide Reifen müssen frei laufen."
       ],
       "parts": "32123a-14:1"
     },
@@ -1669,10 +1687,10 @@
     },
     {
       "text": [
-        "Push the red bush up from below into the gap between the two tyres.\nHold it between the two bent beams for step 179.",
-        "Skyv den røde hylsen opp nedenfra i åpningen mellom de to dekkene.\nHold den mellom de to bøyde bjelkene til trinn 179.",
-        "Снизу вставьте красную втулку в зазор между двумя шинами.\nУдерживайте её между двумя изогнутыми балками на шаге 179.",
-        "Schiebe die rote Buchse von unten in die Lücke zwischen den beiden Reifen.\nHalte sie für Schritt 179 zwischen den beiden gebogenen Trägern."
+        "Slide the red bush in from the tray side between the tyres.\nHold it between the two bent beams for step 179.",
+        "Skyv den røde bøssingen inn fra brettsiden mellom dekkene.\nHold den mellom de to bøyde bjelkene til trinn 179.",
+        "Вставьте красную втулку между шинами со стороны лотка.\nУдерживайте её между двумя изогнутыми балками на шаге 179.",
+        "Schiebe die rote Buchse von der Ablage aus zwischen die Reifen.\nHalte sie für Schritt 179 zwischen den beiden gebogenen Trägern."
       ],
       "parts": "6590-4:1",
       "detail": 1
@@ -1717,10 +1735,10 @@
     },
     {
       "text": [
-        "Push the red bush up from below into the gap between the two tyres.\nHold it between the two bent beams for step 184.",
-        "Skyv den røde hylsen opp nedenfra i åpningen mellom de to dekkene.\nHold den mellom de to bøyde bjelkene til trinn 184.",
-        "Снизу вставьте красную втулку в зазор между двумя шинами.\nУдерживайте её между двумя изогнутыми балками на шаге 184.",
-        "Schiebe die rote Buchse von unten in die Lücke zwischen den beiden Reifen.\nHalte sie für Schritt 184 zwischen den beiden gebogenen Trägern."
+        "Slide the red bush in from the tray side between the tyres.\nHold it between the two bent beams for step 184.",
+        "Skyv den røde bøssingen inn fra brettsiden mellom dekkene.\nHold den mellom de to bøyde bjelkene til trinn 184.",
+        "Вставьте красную втулку между шинами со стороны лотка.\nУдерживайте её между двумя изогнутыми балками на шаге 184.",
+        "Schiebe die rote Buchse von der Ablage aus zwischen die Reifen.\nHalte sie für Schritt 184 zwischen den beiden gebogenen Trägern."
       ],
       "parts": "6590-4:1",
       "detail": 1
@@ -1782,31 +1800,31 @@
     },
     {
       "text": [
+        "Work separately. In the 15-hole beam push pins halfway into holes 2 and 4 from one end.",
+        "Bygg for seg. Trykk pinnene halvveis inn i hull 2 og 4 fra én ende av bjelken med 15 hull.",
+        "Соберите отдельно. Вставьте штифты наполовину в отверстия 2 и 4 от края балки с 15 отверстиями.",
+        "Baue separat. Drücke die Stifte von einem Ende des 15-Loch-Balkens aus halb in Loch 2 und 4."
+      ],
+      "parts": "32278-0:1 2780-0:2"
+    },
+    {
+      "text": [
+        "On the same face use holes 2 and 4 from the other end. All four pins stick out equally.",
+        "Bruk hull 2 og 4 fra motsatt ende på samme side. Alle fire pinnene stikker like langt ut.",
+        "На той же стороне используйте отверстия 2 и 4 от другого конца. Все четыре штифта выступают поровну.",
+        "Nimm auf derselben Seite Loch 2 und 4 vom anderen Ende. Alle vier Stifte stehen gleich weit vor."
+      ],
+      "parts": "2780-0:2"
+    },
+    {
+      "text": [
         "Tip the model to see the two open frames from below.\nLift the beam into the frames from underneath.\nSlide it one hole onto the three pins, using holes 1, 8 and 15.",
         "Vipp modellen så du ser de to åpne rammene nedenfra.\nLøft bjelken inn i rammene nedenfra.\nSkyv den ett hull inn på de tre stiftene gjennom hull 1, 8 og 15.",
         "Наклоните модель, чтобы увидеть обе открытые рамы снизу.\nПодведите балку снизу и поднимите её внутрь рам.\nСдвиньте её на одно отверстие, надев на три штифта отверстиями 1, 8 и 15.",
         "Kippe das Modell so, dass du beide offenen Rahmen von unten siehst.\nHebe den Träger von unten in die Rahmen.\nSchiebe den Träger mit den Löchern 1, 8 und 15 um eine Lochbreite auf die drei Stifte."
       ],
-      "parts": "32278-0:1",
+      "parts": "",
       "detail": 1
-    },
-    {
-      "text": [
-        "Push both pins in halfway.",
-        "Skyv begge stiftene halvveis inn.",
-        "Вставьте оба штифта наполовину.",
-        "Stecke beide Stifte halb ein."
-      ],
-      "parts": "2780-0:2"
-    },
-    {
-      "text": [
-        "Push both pins in halfway.",
-        "Skyv begge stiftene halvveis inn.",
-        "Вставьте оба штифта наполовину.",
-        "Stecke beide Stifte halb ein."
-      ],
-      "parts": "2780-0:2"
     },
     {
       "text": [
@@ -1848,37 +1866,37 @@
     },
     {
       "text": [
-        "Keep the red collar on the side shown.",
-        "Hold den røde kragen på siden som er vist.",
-        "Оставьте красный буртик штифта с показанной стороны.",
-        "Lass den roten Kragen des Stifts auf der gezeigten Seite."
+        "Push in from the side opposite the touch sensor.\nKeep the red collar on that side.",
+        "Skyv inn fra siden motsatt trykksensoren.\nLa den røde kragen være på den siden.",
+        "Вставьте со стороны, противоположной датчику касания.\nКрасный буртик остаётся с этой стороны.",
+        "Drücke von der Seite gegenüber dem Berührungssensor ein.\nDer rote Bund bleibt auf dieser Seite."
       ],
       "parts": "32054-4:2"
     },
     {
       "text": [
-        "Keep the red collar on the side shown.",
-        "Hold den røde kragen på siden som er vist.",
-        "Оставьте красный буртик штифта с показанной стороны.",
-        "Lass den roten Kragen des Stifts auf der gezeigten Seite."
+        "Push in from the side opposite the touch sensor.\nKeep the red collar on that side.",
+        "Skyv inn fra siden motsatt trykksensoren.\nLa den røde kragen være på den siden.",
+        "Вставьте со стороны, противоположной датчику касания.\nКрасный буртик остаётся с этой стороны.",
+        "Drücke von der Seite gegenüber dem Berührungssensor ein.\nDer rote Bund bleibt auf dieser Seite."
       ],
       "parts": "32054-4:1"
     },
     {
       "text": [
-        "Keep the red collar on the side shown.",
-        "Hold den røde kragen på siden som er vist.",
-        "Оставьте красный буртик штифта с показанной стороны.",
-        "Lass den roten Kragen des Stifts auf der gezeigten Seite."
+        "Push in from the side opposite the touch sensor.\nKeep the red collar on that side.",
+        "Skyv inn fra siden motsatt trykksensoren.\nLa den røde kragen være på den siden.",
+        "Вставьте со стороны, противоположной датчику касания.\nКрасный буртик остаётся с этой стороны.",
+        "Drücke von der Seite gegenüber dem Berührungssensor ein.\nDer rote Bund bleibt auf dieser Seite."
       ],
       "parts": "32054-4:2"
     },
     {
       "text": [
-        "Keep the red collar on the side shown.",
-        "Hold den røde kragen på siden som er vist.",
-        "Оставьте красный буртик штифта с показанной стороны.",
-        "Lass den roten Kragen des Stifts auf der gezeigten Seite."
+        "Push in from the side opposite the touch sensor.\nKeep the red collar on that side.",
+        "Skyv inn fra siden motsatt trykksensoren.\nLa den røde kragen være på den siden.",
+        "Вставьте со стороны, противоположной датчику касания.\nКрасный буртик остаётся с этой стороны.",
+        "Drücke von der Seite gegenüber dem Berührungssensor ein.\nDer rote Bund bleibt auf dieser Seite."
       ],
       "parts": "32054-4:1"
     },
@@ -2035,10 +2053,10 @@
     },
     {
       "text": [
-        "Lower the EV3 and its rail onto the two pins on the tray.",
-        "Senk EV3 og skinnen ned på de to stiftene på brettet.",
-        "Опустите EV3 с направляющей на два штифта лотка.",
-        "Senke den EV3 mit der Schiene auf die zwei Stifte der Ablage."
+        "Lower the EV3 and its cradle onto the two tray pins.",
+        "Senk EV3 med holderen ned på de to stiftene på brettet.",
+        "Опустите EV3 с держателем на два штифта лотка.",
+        "Setze den EV3 mit dem Halter auf die beiden Stifte der Ablage."
       ],
       "parts": ""
     },
@@ -2046,16 +2064,17 @@
       "text": [
         "25 cm · Left feeder → A",
         "25 cm · Venstre mater → A",
-        "25 cm · Левый механизм подачи → A",
+        "25 см · Левый механизм подачи → A",
         "25 cm · Linker Einzug → A"
       ],
-      "parts": "11145-0:1"
+      "parts": "11145-0:1",
+      "detail": 1
     },
     {
       "text": [
         "50 cm · Right feeder → D",
         "50 cm · Høyre mater → D",
-        "50 cm · Правый механизм подачи → D",
+        "50 см · Правый механизм подачи → D",
         "50 cm · Rechter Einzug → D"
       ],
       "parts": "11147-0:1",
@@ -2063,49 +2082,53 @@
     },
     {
       "text": [
-        "35 cm · Touch sensor → 4\nTip the frame to reach the socket.",
-        "35 cm · Trykksensor → 4\nVipp rammen for å nå kontakten.",
-        "35 cm · Датчик касания → 4\nНаклоните раму, чтобы добраться до разъёма.",
-        "35 cm · Berührungssensor → 4\nKippe den Rahmen, damit du die Buchse erreichst."
+        "35 cm · Touch sensor → 4\nTip the frame to reach the socket.\nSet upright. Model files below → FEED.md. Fit both gates. Open code → lesson.py.",
+        "35 cm · Trykksensor → 4\nVipp rammen for å nå kontakten.\nSett opp modellen. Modellfiler nederst → FEED.md. Monter begge sperrene. Åpne kode → lesson.py.",
+        "35 см · Датчик касания → 4\nНаклоните раму, чтобы добраться до разъёма.\nПоставьте прямо. Файлы модели внизу → FEED.md. Поставьте обе заслонки. Открыть код → lesson.py.",
+        "35 cm · Berührungssensor → 4\nKippe den Rahmen, damit du die Buchse erreichst.\nStelle das Modell auf. Modelldateien unten → FEED.md. Montiere beide Sperren. Code öffnen → lesson.py."
       ],
-      "parts": "11146-0:1"
+      "parts": "11146-0:1",
+      "detail": 1
     },
     {
       "text": [
-        "Press the catches. Remove both ends of cable 4.",
-        "Trykk inn låsene. Ta ut begge ender av kabel 4.",
-        "Прижмите защёлки. Отсоедините оба конца кабеля 4.",
-        "Drücke die Rastnasen. Löse beide Enden von Kabel 4."
+        "Switch off. Empty both sides.\nPress the catch. Unplug 4 at the EV3 only.\nSupport the loose end beside the frame.",
+        "Slå av. Tøm begge sider.\nTrykk inn låsen. Koble fra 4 bare på EV3.\nLegg den løse enden ved siden av rammen.",
+        "Выключите EV3. Уберите карты с обеих сторон.\nПрижмите защёлку. Отсоедините 4 только от EV3.\nПоложите свободный конец рядом с рамой.",
+        "Schalte aus. Leere beide Seiten.\nDrücke die Rastnase. Ziehe 4 nur am EV3 ab.\nLege das lose Ende neben den Rahmen."
       ],
       "parts": "",
+      "detail": 1,
       "optional": 1
     },
     {
       "text": [
-        "Press the catches. Remove both ends of cable D.",
-        "Trykk inn låsene. Ta ut begge ender av kabel D.",
-        "Прижмите защёлки. Отсоедините оба конца кабеля D.",
-        "Drücke die Rastnasen. Löse beide Enden von Kabel D."
+        "Press the catch. Unplug D at the EV3 only.\nSupport the loose end beside the frame.",
+        "Trykk inn låsen. Koble fra D bare på EV3.\nLegg den løse enden ved siden av rammen.",
+        "Прижмите защёлку. Отсоедините D только от EV3.\nПоложите свободный конец рядом с рамой.",
+        "Drücke die Rastnase. Ziehe D nur am EV3 ab.\nLege das lose Ende neben den Rahmen."
       ],
       "parts": "",
+      "detail": 1,
       "optional": 1
     },
     {
       "text": [
-        "Press the catches. Remove both ends of cable A.",
-        "Trykk inn låsene. Ta ut begge ender av kabel A.",
-        "Прижмите защёлки. Отсоедините оба конца кабеля A.",
-        "Drücke die Rastnasen. Löse beide Enden von Kabel A."
+        "Press the catch. Unplug A at the EV3 only.\nSupport the loose end beside the frame.",
+        "Trykk inn låsen. Koble fra A bare på EV3.\nLegg den løse enden ved siden av rammen.",
+        "Прижмите защёлку. Отсоедините A только от EV3.\nПоложите свободный конец рядом с рамой.",
+        "Drücke die Rastnase. Ziehe A nur am EV3 ab.\nLege das lose Ende neben den Rahmen."
       ],
       "parts": "",
+      "detail": 1,
       "optional": 1
     },
     {
       "text": [
-        "Hold the two rails.\nLift the EV3 off all four pins.\nLeave both speaker pins in the EV3, even when hidden in the next pictures.",
-        "Hold begge skinnene.\nLøft EV3 av alle fire stiftene.\nLa de to stiftene ved høyttaleren stå i EV3 selv om de ikke vises på de neste bildene.",
-        "Держите обе направляющие.\nСнимите EV3 с четырёх штифтов.\nОставьте в EV3 оба штифта у динамика. На следующих рисунках они скрыты.",
-        "Halte beide Schienen fest.\nHebe den EV3 von den vier Stiften ab.\nLass die beiden Stifte am Lautsprecher im EV3, auch wenn die nächsten Bilder sie ausblenden."
+        "Hold down the cradle.\nLift the EV3 off all four pins.\nLeave both speaker pins in the EV3, even when hidden in the next pictures.",
+        "Hold holderen nede.\nLøft EV3 av alle fire stiftene.\nLa de to stiftene ved høyttaleren stå i EV3 selv om de ikke vises på de neste bildene.",
+        "Прижмите держатель.\nСнимите EV3 с четырёх штифтов.\nОставьте в EV3 оба штифта у динамика. На следующих рисунках они скрыты.",
+        "Halte den Halter unten.\nHebe den EV3 von den vier Stiften ab.\nLass die beiden Stifte am Lautsprecher im EV3, auch wenn die nächsten Bilder sie ausblenden."
       ],
       "parts": "",
       "detail": 1,

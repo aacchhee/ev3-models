@@ -12,33 +12,49 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **Base set** · Core Set 45544
 
-**Cables** · Use 25 cm for A, B, C and 3, and 35 cm for 4. Colours show the paths of the black cables. The drawings leave out spare loops. Some close-ups in 109–111 show only cable 4. Leave the other cables connected unless they pull tight.
+**Cables** · Use 25 cm for A, B, C and 3, and 35 cm for 4. Colours show the paths of the black cables. The drawings leave out spare loops. Some pictures in 109–111 show only cable 4. Leave the other cables connected unless they pull tight.
 
-**For the programs** · For remote control, build the Home Set 31313 version.
+**For the programs**
+
+- Download ring.py and PYTHON.md from Model files at the bottom. Read the setup, then choose Open code in Brick Studio and open ring.py.
+- Fork A down, colour 3, ultrasound 4. Use one light cardboard target with a raised lip. The fork turns through 15°.
+- Use a clear, level floor. Press Centre within 5 s. Back stops the run. Switch off before touching the robot or resetting it.
 
 **Fit** · Use the rechargeable pack first. You can charge it in place. For 6 AA cells, follow steps 102–112 with a helper. Leave cable 4 connected.
 
 **Startsett** · Grunnsett 45544
 
-**Kabler** · Bruk 25 cm til A, B, C og 3 og 35 cm til 4. Fargene viser hvor de svarte kablene går. Ekstra løkker er utelatt. Noen nærbilder i trinn 109–111 viser bare kabel 4. La de andre kablene stå i med mindre de strammes.
+**Kabler** · Bruk 25 cm til A, B, C og 3 og 35 cm til 4. Fargene viser hvor de svarte kablene går. Ekstra løkker er utelatt. Noen bilder i trinn 109–111 viser bare kabel 4. La de andre kablene stå i med mindre de strammes.
 
-**Til programmene** · Bygg versjonen for Home-sett 31313 for å bruke fjernkontroll.
+**Til programmene**
+
+- Last ned ring.py og PYTHON.md fra Modellfiler nederst. Les oppsettet og åpne ring.py med Åpne kode i Brick Studio.
+- Gaffel A nede, farge 3, ultralyd 4. Bruk ett lett pappmål med hevet kant. Gaffelen dreier 15°.
+- Bruk et flatt, ryddig gulv. Trykk på midtknappen innen 5 s. Tilbake stopper programmet. Slå av før du tar på eller stiller inn roboten igjen.
 
 **Passform** · Bruk helst batteripakken. Du kan lade den på plass. For 6 AA-batterier følger du trinn 102–112 med en hjelper. La kabel 4 stå i.
 
 **Основной набор** · Базовый набор 45544
 
-**Кабели** · Возьмите кабели 25 см для A, B, C и 3 и 35 см для 4. Цветные линии показывают путь чёрных кабелей без лишних петель. На некоторых крупных планах в шагах 109–111 показан только кабель 4. Отсоединяйте остальные кабели лишь при натяжении.
+**Кабели** · Возьмите кабели 25 см для A, B, C и 3 и 35 см для 4. Цветные линии показывают путь чёрных кабелей без лишних петель. На некоторых рисунках в шагах 109–111 показан только кабель 4. Отсоединяйте остальные кабели лишь при натяжении.
 
-**Для программ** · Для управления с пульта соберите модель из домашнего набора 31313.
+**Для программ**
+
+- Скачайте ring.py и PYTHON.md в разделе «Файлы модели» внизу. Прочтите инструкцию и откройте ring.py кнопкой «Открыть код» в Brick Studio.
+- Вилка A опущена, цвет 3, ультразвук 4. Нужна одна лёгкая картонная цель с приподнятым краем. Вилка поворачивается на 15°.
+- Работайте на свободном ровном полу. За 5 с нажмите центр. Назад останавливает программу. Выключайте питание перед касанием или повторной установкой.
 
 **Совместимость** · Лучше взять аккумулятор. Его можно заряжать на месте. Для 6 батареек AA выполните шаги 102–112 вдвоём. Оставьте кабель 4 подключённым.
 
 **Ausgangsset** · Basis-Set 45544
 
-**Kabel** · Nimm 25 cm für A, B, C und 3 und 35 cm für 4. Die Farben zeigen den Verlauf der schwarzen Kabel. Lose Schlaufen sind nicht abgebildet. Einige Nahansichten in Schritt 109–111 zeigen nur Kabel 4. Lasst die anderen Kabel angeschlossen, solange sie nicht spannen.
+**Kabel** · Nimm 25 cm für A, B, C und 3 und 35 cm für 4. Die Farben zeigen den Verlauf der schwarzen Kabel. Lose Schlaufen sind nicht abgebildet. Einige Bilder in Schritt 109–111 zeigen nur Kabel 4. Lasst die anderen Kabel angeschlossen, solange sie nicht spannen.
 
-**Für die Programme** · Für die Fernbedienung baue die Version für das Home-Set 31313.
+**Für die Programme**
+
+- Lade unten unter Modelldateien ring.py und PYTHON.md herunter. Lies die Anleitung und öffne ring.py mit Code öffnen in Brick Studio.
+- Gabel A unten, Farbe 3, Ultraschall 4. Verwende ein leichtes Pappziel mit erhöhter Kante. Die Gabel dreht sich um 15°.
+- Nutze eine freie, ebene Bodenfläche. Drücke innerhalb von 5 s die Mitte. Zurück stoppt den Lauf. Schalte vor Berührung und Rückstellung aus.
 
 **Passform** · Nimm am besten den Akku. Du kannst ihn im Modell laden. Für 6 AA-Batterien macht ihr die Schritte 102–112 zu zweit. Lasst Kabel 4 angeschlossen.
 
@@ -1088,17 +1104,17 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **EN**
 
-1. Slide both blocks up to the half bushes.
+1. Slide both connectors up to the half bushes.
 2. Point the round holes towards each other.
 
 **NB**
 
-1. Skyv begge klossene inn til de halve bøssingene.
+1. Skyv begge koblingene inn til de halve bøssingene.
 2. La rundhullene vende mot hverandre.
 
 **RU**
 
-1. Сдвиньте оба блока до полувтулок.
+1. Сдвиньте оба соединителя до полувтулок.
 2. Направьте концы с круглыми отверстиями друг к другу.
 
 **DE**
@@ -1116,15 +1132,15 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **EN**
 
-1. Slide a half bush onto each axle up to the block.
+1. Slide a half bush onto each axle up to the connector.
 
 **NB**
 
-1. Skyv en halv bøssing på hver aksel inn til klossen.
+1. Skyv en halv bøssing på hver aksel inn til koblingen.
 
 **RU**
 
-1. Наденьте по полувтулке на каждую ось до блока.
+1. Наденьте по полувтулке на каждую ось до соединителя.
 
 **DE**
 
@@ -1173,7 +1189,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **NB**
 
-1. Sett en svart pinne bakfra i hvert av de ytre rundhullene.
+1. Sett en svart tapp bakfra i hvert av de ytre rundhullene.
 2. La det midterste hullet stå åpent.
 
 **RU**
@@ -1202,7 +1218,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 **NB**
 
 1. Skyv inn en 3L-aksel bakfra.
-2. Hold enden på linje med pinnene til trinn 44.
+2. Hold enden på linje med tappene til trinn 44.
 
 **RU**
 
@@ -1224,15 +1240,15 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **EN**
 
-1. From the front, slide a half bush up to the red block.
+1. From the front, slide a half bush up to the red connector.
 
 **NB**
 
-1. Skyv en halv bøssing inn forfra til den røde klossen.
+1. Skyv en halv bøssing inn forfra til den røde koblingen.
 
 **RU**
 
-1. Спереди наденьте полувтулку до красного блока.
+1. Спереди наденьте полувтулку до красного соединителя.
 
 **DE**
 
@@ -1517,7 +1533,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 **NB**
 
 1. Sentrer en 3L-aksel i det nest bakerste hullet.
-2. Skyv en blå pinne inn i det siste hullet fra samme side, lang ende først.
+2. Skyv en blå tapp inn i det siste hullet fra samme side, lang ende først.
 3. Hold begge til trinn 56.
 
 **RU**
@@ -1547,7 +1563,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **NB**
 
-1. Skyv krysshullet over akselen og neste hull over pinnen.
+1. Skyv krysshullet over akselen og neste hull over tappen.
 2. La den korte enden peke ned.
 
 **RU**
@@ -1575,7 +1591,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **NB**
 
-1. Skyv krysshullet over akselen og neste hull over pinnen.
+1. Skyv krysshullet over akselen og neste hull over tappen.
 2. La den korte enden peke ned.
 
 **RU**

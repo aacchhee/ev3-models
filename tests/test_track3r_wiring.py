@@ -45,7 +45,7 @@ class TrackedBuilds(TestCase):
     def test_each_tool_on_remapped_outputs(self):
         settings = dict(left_motor="D", right_motor="A", tool_motor="C", infrared=1)
         for tool, speeds in (("hammer", [15, -15]), ("spinner", [15, 15]),
-                             ("ball", [25]), ("claw", [20, -20])):
+                             ("ball", [25])):
             with self.subTest(tool=tool):
                 cls = robot_for("track3r-" + tool, **settings)
                 lesson = DEMOS[tool].lesson(**settings)
@@ -55,9 +55,36 @@ class TrackedBuilds(TestCase):
                 self.assertEqual(status[-1], Result.DONE)
                 self.assertEqual([(mask, speed) for mask, speed, _ in moves(events)],
                                  [(4, s) for s in speeds] + [(9, 25), (9, -25)])
-                if tool == "claw":
-                    self.assertEqual(moves(events)[:2], [(4, 20, 10), (4, -20, 10)])
-                elif tool == "hammer":
+                if tool == "hammer":
                     self.assertEqual(moves(events)[:2], [(4, 15, 175), (4, -15, 175)])
                 elif tool == "ball":
                     self.assertEqual(moves(events)[0], (4, 25, 1080))
+
+    def test_claw_keeps_grip_through_turn_on_remapped_outputs(self):
+        settings = dict(left_motor="D", right_motor="A", tool_motor="C", infrared=1)
+        cls = robot_for("track3r-claw", **settings)
+        lesson = DEMOS["claw"].lesson(**settings)
+        self.assertEqual(lesson.compile(), snippet(cls, ["r.mission()"]).compile())
+        self.assertEqual(lesson.compile_with_ports()[1].devices,
+                         {"A": (7,), "C": (8,), "D": (7,), "1": (33,)})
+        hardware = {0: 7, 2: 8, 3: 7}
+        inputs = {1: (33, [5, 9, 0, 5, 1, 4, 4, 4, 4, 8])}
+        events, status, _ = simulate(lesson, inputs=inputs, motor_types=hardware)
+        self.assertEqual(status[-1], Result.DONE)
+        self.assertEqual(moves(events), [(9, 12, 150), (4, 8, 10), (9, 12, 150),
+                                        (9, 10, 150), (4, -8, 10), (9, -12, 150)])
+        self.assertIn(("sync", 0, 9, 10, -100, 150, 1), events)
+        for port in hardware:
+            events, status, _ = simulate(lesson, inputs=inputs,
+                                         motor_types={**hardware, port: 15-hardware[port]})
+            self.assertEqual(status[-1], Result.NO_MOTOR)
+            self.assertEqual(moves(events), [])
+
+    def test_claw_neutral_and_incomplete_release(self):
+        lesson = DEMOS["claw"].lesson()
+        for keys in ([9, 9, 0, 5, 8, 4, 4, 4, 0, 4], [9, 5, 6, 7, 2, 8, 0, 0, 0, 0]):
+            events, status, _ = simulate(lesson, inputs={4: (33, keys)}, motor_types={0: 8})
+            self.assertEqual(status[-1], Result.DONE)
+            self.assertEqual(moves(events), [(1, 8, 10), (6, 12, 150)])
+            self.assertEqual([e for e in events if e[0] in ("sync", "step", "stop")][-1],
+                             ("stop", 0, 7, 0))

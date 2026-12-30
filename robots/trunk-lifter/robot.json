@@ -1,0 +1,9 @@
+{
+  "name": "Trunk Lifter",
+  "guide": "illustrated",
+  "model": "cad/animals/geometry/models/fll-674/model.ldr",
+  "api": [
+    "trunk-lifter"
+  ],
+  "inspiration": "fll-674"
+}

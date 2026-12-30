@@ -1,0 +1,721 @@
+[
+  {
+    "id": "brick",
+    "first": 1,
+    "last": 1
+  },
+  {
+    "id": "right-frame",
+    "first": 2,
+    "last": 2,
+    "unit": "right-wall"
+  },
+  {
+    "id": "right-lower",
+    "first": 3,
+    "last": 4,
+    "unit": "right-wall"
+  },
+  {
+    "id": "right-upper",
+    "first": 5,
+    "last": 8,
+    "unit": "right-wall"
+  },
+  {
+    "id": "right-wall",
+    "first": 9,
+    "last": 8,
+    "join": [
+      "right-wall"
+    ]
+  },
+  {
+    "id": "eyes",
+    "first": 9,
+    "last": 9,
+    "unit": "head"
+  },
+  {
+    "id": "eye-shafts",
+    "first": 10,
+    "last": 11,
+    "unit": "head"
+  },
+  {
+    "id": "eye-bush-0",
+    "first": 12,
+    "last": 13,
+    "unit": "head"
+  },
+  {
+    "id": "eye-bush-1",
+    "first": 14,
+    "last": 15,
+    "unit": "head"
+  },
+  {
+    "id": "eye-sides",
+    "first": 16,
+    "last": 17,
+    "unit": "head"
+  },
+  {
+    "id": "head-rails",
+    "first": 18,
+    "last": 19,
+    "unit": "head"
+  },
+  {
+    "id": "eye-ends",
+    "first": 20,
+    "last": 23,
+    "unit": "head"
+  },
+  {
+    "id": "head",
+    "first": 24,
+    "last": 23,
+    "join": [
+      "head"
+    ]
+  },
+  {
+    "id": "tail-motor",
+    "first": 24,
+    "last": 24,
+    "unit": "tail"
+  },
+  {
+    "id": "tail-axes",
+    "first": 25,
+    "last": 26,
+    "unit": "tail"
+  },
+  {
+    "id": "spacers-0",
+    "first": 27,
+    "last": 28,
+    "unit": "tail"
+  },
+  {
+    "id": "spacers-1",
+    "first": 29,
+    "last": 30,
+    "unit": "tail"
+  },
+  {
+    "id": "tail-rails",
+    "first": 31,
+    "last": 32,
+    "unit": "tail"
+  },
+  {
+    "id": "tail-caps",
+    "first": 33,
+    "last": 36,
+    "unit": "tail"
+  },
+  {
+    "id": "hub-pins",
+    "first": 37,
+    "last": 40,
+    "unit": "tail"
+  },
+  {
+    "id": "sting",
+    "first": 41,
+    "last": 41,
+    "unit": "tail"
+  },
+  {
+    "id": "sting-pins",
+    "first": 42,
+    "last": 43,
+    "unit": "tail"
+  },
+  {
+    "id": "white-tip",
+    "first": 44,
+    "last": 45,
+    "unit": "tail"
+  },
+  {
+    "id": "sting-anchors",
+    "first": 46,
+    "last": 49,
+    "unit": "tail"
+  },
+  {
+    "id": "tail-bones",
+    "first": 50,
+    "last": 51,
+    "unit": "tail"
+  },
+  {
+    "id": "tail",
+    "first": 52,
+    "last": 51,
+    "join": [
+      "tail"
+    ]
+  },
+  {
+    "id": "left-frame",
+    "first": 52,
+    "last": 52,
+    "unit": "left-wall"
+  },
+  {
+    "id": "left-lower",
+    "first": 53,
+    "last": 54,
+    "unit": "left-wall"
+  },
+  {
+    "id": "left-upper",
+    "first": 55,
+    "last": 58,
+    "unit": "left-wall"
+  },
+  {
+    "id": "left-wall",
+    "first": 59,
+    "last": 58,
+    "join": [
+      "left-wall"
+    ]
+  },
+  {
+    "id": "leg-0-bend",
+    "first": 59,
+    "last": 59,
+    "unit": "leg-0-mount"
+  },
+  {
+    "id": "leg-0-blue",
+    "first": 60,
+    "last": 61,
+    "unit": "leg-0-mount"
+  },
+  {
+    "id": "leg-0-foot",
+    "first": 62,
+    "last": 62,
+    "unit": "leg-0-mount"
+  },
+  {
+    "id": "leg-0-shaft",
+    "first": 63,
+    "last": 63,
+    "unit": "leg-0-mount"
+  },
+  {
+    "id": "leg-0-block",
+    "first": 64,
+    "last": 64,
+    "unit": "leg-0-mount"
+  },
+  {
+    "id": "leg-0-sandwich",
+    "first": 65,
+    "last": 65,
+    "unit": "leg-0-mount"
+  },
+  {
+    "id": "leg-0-caps",
+    "first": 66,
+    "last": 67,
+    "unit": "leg-0-mount"
+  },
+  {
+    "id": "leg-0-black",
+    "first": 68,
+    "last": 69,
+    "unit": "leg-0-mount"
+  },
+  {
+    "id": "leg-0-mount",
+    "first": 70,
+    "last": 69,
+    "join": [
+      "leg-0-mount"
+    ]
+  },
+  {
+    "id": "leg-1-bend",
+    "first": 70,
+    "last": 70,
+    "unit": "leg-1-mount"
+  },
+  {
+    "id": "leg-1-blue",
+    "first": 71,
+    "last": 72,
+    "unit": "leg-1-mount"
+  },
+  {
+    "id": "leg-1-foot",
+    "first": 73,
+    "last": 73,
+    "unit": "leg-1-mount"
+  },
+  {
+    "id": "leg-1-shaft",
+    "first": 74,
+    "last": 74,
+    "unit": "leg-1-mount"
+  },
+  {
+    "id": "leg-1-block",
+    "first": 75,
+    "last": 75,
+    "unit": "leg-1-mount"
+  },
+  {
+    "id": "leg-1-sandwich",
+    "first": 76,
+    "last": 76,
+    "unit": "leg-1-mount"
+  },
+  {
+    "id": "leg-1-caps",
+    "first": 77,
+    "last": 78,
+    "unit": "leg-1-mount"
+  },
+  {
+    "id": "leg-1-black",
+    "first": 79,
+    "last": 80,
+    "unit": "leg-1-mount"
+  },
+  {
+    "id": "leg-1-mount",
+    "first": 81,
+    "last": 80,
+    "join": [
+      "leg-1-mount"
+    ]
+  },
+  {
+    "id": "leg-2-bend",
+    "first": 81,
+    "last": 81,
+    "unit": "leg-2-mount"
+  },
+  {
+    "id": "leg-2-blue",
+    "first": 82,
+    "last": 83,
+    "unit": "leg-2-mount"
+  },
+  {
+    "id": "leg-2-foot",
+    "first": 84,
+    "last": 84,
+    "unit": "leg-2-mount"
+  },
+  {
+    "id": "leg-2-shaft",
+    "first": 85,
+    "last": 85,
+    "unit": "leg-2-mount"
+  },
+  {
+    "id": "leg-2-block",
+    "first": 86,
+    "last": 86,
+    "unit": "leg-2-mount"
+  },
+  {
+    "id": "leg-2-sandwich",
+    "first": 87,
+    "last": 87,
+    "unit": "leg-2-mount"
+  },
+  {
+    "id": "leg-2-caps",
+    "first": 88,
+    "last": 89,
+    "unit": "leg-2-mount"
+  },
+  {
+    "id": "leg-2-black",
+    "first": 90,
+    "last": 91,
+    "unit": "leg-2-mount"
+  },
+  {
+    "id": "leg-2-mount",
+    "first": 92,
+    "last": 91,
+    "join": [
+      "leg-2-mount"
+    ]
+  },
+  {
+    "id": "leg-3-bend",
+    "first": 92,
+    "last": 92,
+    "unit": "leg-3-mount"
+  },
+  {
+    "id": "leg-3-blue",
+    "first": 93,
+    "last": 94,
+    "unit": "leg-3-mount"
+  },
+  {
+    "id": "leg-3-foot",
+    "first": 95,
+    "last": 95,
+    "unit": "leg-3-mount"
+  },
+  {
+    "id": "leg-3-shaft",
+    "first": 96,
+    "last": 96,
+    "unit": "leg-3-mount"
+  },
+  {
+    "id": "leg-3-block",
+    "first": 97,
+    "last": 97,
+    "unit": "leg-3-mount"
+  },
+  {
+    "id": "leg-3-sandwich",
+    "first": 98,
+    "last": 98,
+    "unit": "leg-3-mount"
+  },
+  {
+    "id": "leg-3-caps",
+    "first": 99,
+    "last": 100,
+    "unit": "leg-3-mount"
+  },
+  {
+    "id": "leg-3-black",
+    "first": 101,
+    "last": 102,
+    "unit": "leg-3-mount"
+  },
+  {
+    "id": "leg-3-mount",
+    "first": 103,
+    "last": 102,
+    "join": [
+      "leg-3-mount"
+    ]
+  },
+  {
+    "id": "battery",
+    "first": 103,
+    "last": 102
+  },
+  {
+    "id": "bar",
+    "first": 103,
+    "last": 103,
+    "unit": "grip"
+  },
+  {
+    "id": "bar-pins",
+    "first": 104,
+    "last": 106,
+    "unit": "grip"
+  },
+  {
+    "id": "block-base",
+    "first": 107,
+    "last": 107,
+    "unit": "grip"
+  },
+  {
+    "id": "block-pin",
+    "first": 108,
+    "last": 108,
+    "unit": "grip"
+  },
+  {
+    "id": "limit",
+    "first": 109,
+    "last": 109,
+    "unit": "grip"
+  },
+  {
+    "id": "red-lock",
+    "first": 110,
+    "last": 110,
+    "unit": "grip"
+  },
+  {
+    "id": "lock-pins",
+    "first": 111,
+    "last": 113,
+    "unit": "grip"
+  },
+  {
+    "id": "lock-spacer",
+    "first": 114,
+    "last": 114,
+    "unit": "grip"
+  },
+  {
+    "id": "lock",
+    "first": 115,
+    "last": 114
+  },
+  {
+    "id": "jaw-pin",
+    "first": 115,
+    "last": 115,
+    "unit": "grip"
+  },
+  {
+    "id": "jaw-beam",
+    "first": 116,
+    "last": 116,
+    "unit": "grip"
+  },
+  {
+    "id": "fixed",
+    "first": 117,
+    "last": 117,
+    "unit": "grip"
+  },
+  {
+    "id": "fixed-axles",
+    "first": 118,
+    "last": 119,
+    "unit": "grip"
+  },
+  {
+    "id": "fixed-caps",
+    "first": 120,
+    "last": 121,
+    "unit": "grip"
+  },
+  {
+    "id": "fixed-fit",
+    "first": 122,
+    "last": 121
+  },
+  {
+    "id": "pack-82",
+    "first": 122,
+    "last": 122,
+    "unit": "grip"
+  },
+  {
+    "id": "pack-83",
+    "first": 123,
+    "last": 123,
+    "unit": "grip"
+  },
+  {
+    "id": "fixed-lid",
+    "first": 124,
+    "last": 124,
+    "unit": "grip"
+  },
+  {
+    "id": "fixed-end",
+    "first": 125,
+    "last": 126,
+    "unit": "grip"
+  },
+  {
+    "id": "stop-pin",
+    "first": 127,
+    "last": 127,
+    "unit": "grip"
+  },
+  {
+    "id": "stop-beam",
+    "first": 128,
+    "last": 128,
+    "unit": "grip"
+  },
+  {
+    "id": "fixed-roller-bushes",
+    "first": 129,
+    "last": 131,
+    "unit": "grip"
+  },
+  {
+    "id": "fixed-roller",
+    "first": 132,
+    "last": 132,
+    "unit": "grip"
+  },
+  {
+    "id": "fixed-roller-ends",
+    "first": 133,
+    "last": 134,
+    "unit": "grip"
+  },
+  {
+    "id": "stop-shaft",
+    "first": 135,
+    "last": 135,
+    "unit": "grip"
+  },
+  {
+    "id": "stop-bush",
+    "first": 136,
+    "last": 137,
+    "unit": "grip"
+  },
+  {
+    "id": "stop-cap",
+    "first": 138,
+    "last": 138,
+    "unit": "grip"
+  },
+  {
+    "id": "cross-pins",
+    "first": 139,
+    "last": 140,
+    "unit": "grip"
+  },
+  {
+    "id": "cross-blocks",
+    "first": 141,
+    "last": 142,
+    "unit": "grip"
+  },
+  {
+    "id": "finger-pins",
+    "first": 143,
+    "last": 144,
+    "unit": "grip"
+  },
+  {
+    "id": "finger-motor",
+    "first": 145,
+    "last": 145,
+    "unit": "grip"
+  },
+  {
+    "id": "finger-axle",
+    "first": 146,
+    "last": 146,
+    "unit": "grip"
+  },
+  {
+    "id": "finger",
+    "first": 147,
+    "last": 147,
+    "unit": "grip"
+  },
+  {
+    "id": "finger-cap",
+    "first": 148,
+    "last": 148,
+    "unit": "grip"
+  },
+  {
+    "id": "grip",
+    "first": 149,
+    "last": 148,
+    "join": [
+      "grip"
+    ]
+  },
+  {
+    "id": "swing-base",
+    "first": 149,
+    "last": 149,
+    "unit": "drive"
+  },
+  {
+    "id": "swing-blue",
+    "first": 150,
+    "last": 151,
+    "unit": "drive"
+  },
+  {
+    "id": "swing-spacer",
+    "first": 152,
+    "last": 152,
+    "unit": "drive"
+  },
+  {
+    "id": "swing-black",
+    "first": 153,
+    "last": 154,
+    "unit": "drive"
+  },
+  {
+    "id": "jaw-drive",
+    "first": 155,
+    "last": 155,
+    "unit": "drive"
+  },
+  {
+    "id": "drive-pins",
+    "first": 156,
+    "last": 159,
+    "unit": "drive"
+  },
+  {
+    "id": "drive-ends",
+    "first": 160,
+    "last": 161,
+    "unit": "drive"
+  },
+  {
+    "id": "roller-bushes",
+    "first": 162,
+    "last": 164,
+    "unit": "drive"
+  },
+  {
+    "id": "roller",
+    "first": 165,
+    "last": 165,
+    "unit": "drive"
+  },
+  {
+    "id": "roller-caps",
+    "first": 166,
+    "last": 167,
+    "unit": "drive"
+  },
+  {
+    "id": "drive",
+    "first": 168,
+    "last": 167,
+    "join": [
+      "drive"
+    ]
+  },
+  {
+    "id": "wire-a",
+    "first": 168,
+    "last": 167
+  },
+  {
+    "id": "wire-b",
+    "first": 168,
+    "last": 167
+  },
+  {
+    "id": "wire-c",
+    "first": 168,
+    "last": 167
+  },
+  {
+    "id": "wire-4",
+    "first": 168,
+    "last": 167
+  },
+  {
+    "id": "ready",
+    "first": 168,
+    "last": 167
+  }
+]

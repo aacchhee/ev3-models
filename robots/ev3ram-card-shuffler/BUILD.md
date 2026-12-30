@@ -2,13 +2,13 @@
 
 [EV3 Robots and More](https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-card-shuffler/) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) · [LDraw](../../ldraw/AUTHORS.md)
 
-© 2018 EV3 Robots and More · Brick Studio redrew and split the steps and added wiring, battery instructions and the program. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).
+© 2018 EV3 Robots and More · Brick Studio redrew and split the steps and added wiring, battery instructions and the program. LDraw.org (CC BY 2.0, 4.0). Classroom gate · Brick Studio.
 
-© 2018 EV3 Robots and More · Brick Studio tegnet trinnene på nytt, delte dem opp og la til kabling, batteribytte og program. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).
+© 2018 EV3 Robots and More · Brick Studio tegnet trinnene på nytt, delte dem opp og la til kabling, batteribytte og program. LDraw.org (CC BY 2.0, 4.0). Sperre til forsøket · Brick Studio.
 
-© 2018 EV3 Robots and More · В Brick Studio перерисовали и разделили шаги, добавили подключение кабелей, замену батареек и программу. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).
+© 2018 EV3 Robots and More · В Brick Studio перерисовали и разделили шаги, добавили подключение кабелей, замену батареек и программу. LDraw.org (CC BY 2.0, 4.0). Планка для опыта · Brick Studio.
 
-© 2018 EV3 Robots and More · Brick Studio zeichnete die Schritte neu, teilte sie auf und ergänzte Verkabelung, Batteriewechsel und Programm. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).
+© 2018 EV3 Robots and More · Brick Studio zeichnete die Schritte neu, teilte sie auf und ergänzte Verkabelung, Batteriewechsel und Programm. LDraw.org (CC BY 2.0, 4.0). Sperre für den Versuch · Brick Studio.
 
 Put the touch sensor nearest you. A is on your left, D on your right.
 
@@ -16,7 +16,7 @@ Sett trykksensoren nærmest deg. A er til venstre og D til høyre.
 
 Поставьте датчик касания к себе. A слева, D справа.
 
-Stelle den Taster zu dir. A ist links, D rechts.
+Stelle den Berührungssensor zu dir. A ist links, D rechts.
 
 ### 1 / 228
 
@@ -368,19 +368,19 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. 1 × Beam 2L
+1. Pivot the tab. Point the cross hole away from the motor.
 
 **NB**
 
-1. 1 × Bjelke 2L
+1. Drei den lille bjelken. Krysshullet skal vende bort fra motoren.
 
 **RU**
 
-1. 1 × Балка 2L
+1. Поверните короткую балку крестовым отверстием от мотора.
 
 **DE**
 
-1. 1 × Träger 2L
+1. Drehe den kurzen Balken mit dem Kreuzloch vom Motor weg.
 
 ### 19 / 228
 
@@ -668,19 +668,19 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. 1 × Beam 2L
+1. Pivot the tab. Point the cross hole along the rail, past its end.
 
 **NB**
 
-1. 1 × Bjelke 2L
+1. Drei den lille bjelken langs skinna med krysshullet utenfor enden.
 
 **RU**
 
-1. 1 × Балка 2L
+1. Поверните балку вдоль направляющей. Крестовое отверстие выступает за край.
 
 **DE**
 
-1. 1 × Träger 2L
+1. Drehe den Balken längs zur Schiene. Das Kreuzloch ragt über das Ende hinaus.
 
 ### 34 / 228
 
@@ -1270,7 +1270,7 @@ Stelle den Taster zu dir. A ist links, D rechts.
 **NB**
 
 1. Sett sammen de to delene ved de merkede hullene.
-2. Den røde bjelken kan fortsatt dreies. Steg 63 låser den.
+2. Den røde bjelken kan fortsatt dreies. Trinn 63 låser den.
 
 **RU**
 
@@ -1280,7 +1280,7 @@ Stelle den Taster zu dir. A ist links, D rechts.
 **DE**
 
 1. Verbinde die Baugruppen an den markierten Löchern.
-2. Der rote Träger lässt sich noch drehen. Schritt 63 sperrt ihn.
+2. Der rote Balken lässt sich noch drehen. Schritt 63 sperrt ihn.
 
 ### 62 / 228
 
@@ -1358,7 +1358,7 @@ Stelle den Taster zu dir. A ist links, D rechts.
 **NB**
 
 1. 1 × Dobbeltbøyd bjelke 3 × 3,8 × 7
-2. Bjelken kan fortsatt dreies. Steg 67 låser den.
+2. Bjelken kan fortsatt dreies. Trinn 67 låser den.
 
 **RU**
 
@@ -1368,7 +1368,7 @@ Stelle den Taster zu dir. A ist links, D rechts.
 **DE**
 
 1. 1 × Doppelwinkelträger 3 × 3,8 × 7
-2. Der Träger lässt sich noch drehen. Schritt 67 sperrt ihn.
+2. Der Balken lässt sich noch drehen. Schritt 67 sperrt ihn.
 
 ### 66 / 228
 
@@ -1441,18 +1441,22 @@ Stelle den Taster zu dir. A ist links, D rechts.
 **EN**
 
 1. Stand the long arm up at the outer edge of the frame, away from the motor.
+2. Lift the foot through the frame from below, then slide it onto the pins.
 
 **NB**
 
 1. Sett den lange armen opp langs ytterkanten av rammen, vekk fra motoren.
+2. Løft foten gjennom rammen nedenfra og skyv den inn på pinnene.
 
 **RU**
 
 1. Расположите длинное плечо вертикально у внешнего края рамы, дальше от мотора.
+2. Поднимите опору в раму снизу и надвиньте на штифты.
 
 **DE**
 
 1. Richte den langen Arm am äußeren Rahmenrand nach oben, vom Motor weg.
+2. Hebe den Fuß von unten durch den Rahmen und schiebe ihn auf die Stifte.
 
 ### 70 / 228
 
@@ -1588,19 +1592,23 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Check that both tyres turn freely.
+1. Push the half bush up to the rim.
+2. Check both tyres turn freely.
 
 **NB**
 
-1. Sjekk at begge dekkene går fritt.
+1. Skyv den halve bøssingen inn til felgen.
+2. Sjekk at begge dekkene går fritt.
 
 **RU**
 
-1. Проверьте, свободно ли вращаются обе шины.
+1. Сдвиньте полувтулку к ободу.
+2. Проверьте свободное вращение обеих шин.
 
 **DE**
 
-1. Prüfe, ob beide Reifen frei laufen.
+1. Schiebe die halbe Buchse bis an die Felge.
+2. Beide Reifen müssen frei laufen.
 
 ### 77 / 228
 
@@ -1972,19 +1980,19 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. 1 × Beam 2L
+1. Pivot the tab. Point the cross hole away from the motor.
 
 **NB**
 
-1. 1 × Bjelke 2L
+1. Drei den lille bjelken. Krysshullet skal vende bort fra motoren.
 
 **RU**
 
-1. 1 × Балка 2L
+1. Поверните короткую балку крестовым отверстием от мотора.
 
 **DE**
 
-1. 1 × Träger 2L
+1. Drehe den kurzen Balken mit dem Kreuzloch vom Motor weg.
 
 ### 96 / 228
 
@@ -2272,19 +2280,19 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. 1 × Beam 2L
+1. Pivot the tab. Point the cross hole along the rail, past its end.
 
 **NB**
 
-1. 1 × Bjelke 2L
+1. Drei den lille bjelken langs skinna med krysshullet utenfor enden.
 
 **RU**
 
-1. 1 × Балка 2L
+1. Поверните балку вдоль направляющей. Крестовое отверстие выступает за край.
 
 **DE**
 
-1. 1 × Träger 2L
+1. Drehe den Balken längs zur Schiene. Das Kreuzloch ragt über das Ende hinaus.
 
 ### 111 / 228
 
@@ -2862,7 +2870,7 @@ Stelle den Taster zu dir. A ist links, D rechts.
 **NB**
 
 1. Sett sammen de to delene ved de merkede hullene.
-2. Den røde bjelken kan fortsatt dreies. Steg 140 låser den.
+2. Den røde bjelken kan fortsatt dreies. Trinn 140 låser den.
 
 **RU**
 
@@ -2872,7 +2880,7 @@ Stelle den Taster zu dir. A ist links, D rechts.
 **DE**
 
 1. Verbinde die Baugruppen an den markierten Löchern.
-2. Der rote Träger lässt sich noch drehen. Schritt 140 sperrt ihn.
+2. Der rote Balken lässt sich noch drehen. Schritt 140 sperrt ihn.
 
 ### 139 / 228
 
@@ -2950,7 +2958,7 @@ Stelle den Taster zu dir. A ist links, D rechts.
 **NB**
 
 1. 1 × Dobbeltbøyd bjelke 3 × 3,8 × 7
-2. Bjelken kan fortsatt dreies. Steg 144 låser den.
+2. Bjelken kan fortsatt dreies. Trinn 144 låser den.
 
 **RU**
 
@@ -2960,7 +2968,7 @@ Stelle den Taster zu dir. A ist links, D rechts.
 **DE**
 
 1. 1 × Doppelwinkelträger 3 × 3,8 × 7
-2. Der Träger lässt sich noch drehen. Schritt 144 sperrt ihn.
+2. Der Balken lässt sich noch drehen. Schritt 144 sperrt ihn.
 
 ### 143 / 228
 
@@ -3033,18 +3041,22 @@ Stelle den Taster zu dir. A ist links, D rechts.
 **EN**
 
 1. Stand the long arm up at the outer edge of the frame, away from the motor.
+2. Lift the foot through the frame from below, then slide it onto the pins.
 
 **NB**
 
 1. Sett den lange armen opp langs ytterkanten av rammen, vekk fra motoren.
+2. Løft foten gjennom rammen nedenfra og skyv den inn på pinnene.
 
 **RU**
 
 1. Расположите длинное плечо вертикально у внешнего края рамы, дальше от мотора.
+2. Поднимите опору в раму снизу и надвиньте на штифты.
 
 **DE**
 
 1. Richte den langen Arm am äußeren Rahmenrand nach oben, vom Motor weg.
+2. Hebe den Fuß von unten durch den Rahmen und schiebe ihn auf die Stifte.
 
 ### 147 / 228
 
@@ -3180,19 +3192,23 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Check that both tyres turn freely.
+1. Push the half bush up to the rim.
+2. Check both tyres turn freely.
 
 **NB**
 
-1. Sjekk at begge dekkene går fritt.
+1. Skyv den halve bøssingen inn til felgen.
+2. Sjekk at begge dekkene går fritt.
 
 **RU**
 
-1. Проверьте, свободно ли вращаются обе шины.
+1. Сдвиньте полувтулку к ободу.
+2. Проверьте свободное вращение обеих шин.
 
 **DE**
 
-1. Prüfe, ob beide Reifen frei laufen.
+1. Schiebe die halbe Buchse bis an die Felge.
+2. Beide Reifen müssen frei laufen.
 
 ### 154 / 228
 
@@ -3688,22 +3704,22 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Push the red bush up from below into the gap between the two tyres.
+1. Slide the red bush in from the tray side between the tyres.
 2. Hold it between the two bent beams for step 179.
 
 **NB**
 
-1. Skyv den røde hylsen opp nedenfra i åpningen mellom de to dekkene.
+1. Skyv den røde bøssingen inn fra brettsiden mellom dekkene.
 2. Hold den mellom de to bøyde bjelkene til trinn 179.
 
 **RU**
 
-1. Снизу вставьте красную втулку в зазор между двумя шинами.
+1. Вставьте красную втулку между шинами со стороны лотка.
 2. Удерживайте её между двумя изогнутыми балками на шаге 179.
 
 **DE**
 
-1. Schiebe die rote Buchse von unten in die Lücke zwischen den beiden Reifen.
+1. Schiebe die rote Buchse von der Ablage aus zwischen die Reifen.
 2. Halte sie für Schritt 179 zwischen den beiden gebogenen Trägern.
 
 ### 179 / 228
@@ -3792,22 +3808,22 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Push the red bush up from below into the gap between the two tyres.
+1. Slide the red bush in from the tray side between the tyres.
 2. Hold it between the two bent beams for step 184.
 
 **NB**
 
-1. Skyv den røde hylsen opp nedenfra i åpningen mellom de to dekkene.
+1. Skyv den røde bøssingen inn fra brettsiden mellom dekkene.
 2. Hold den mellom de to bøyde bjelkene til trinn 184.
 
 **RU**
 
-1. Снизу вставьте красную втулку в зазор между двумя шинами.
+1. Вставьте красную втулку между шинами со стороны лотка.
 2. Удерживайте её между двумя изогнутыми балками на шаге 184.
 
 **DE**
 
-1. Schiebe die rote Buchse von unten in die Lücke zwischen den beiden Reifen.
+1. Schiebe die rote Buchse von der Ablage aus zwischen die Reifen.
 2. Halte sie für Schritt 184 zwischen den beiden gebogenen Trägern.
 
 ### 184 / 228
@@ -3936,6 +3952,46 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
+1. Work separately. In the 15-hole beam push pins halfway into holes 2 and 4 from one end.
+
+**NB**
+
+1. Bygg for seg. Trykk pinnene halvveis inn i hull 2 og 4 fra én ende av bjelken med 15 hull.
+
+**RU**
+
+1. Соберите отдельно. Вставьте штифты наполовину в отверстия 2 и 4 от края балки с 15 отверстиями.
+
+**DE**
+
+1. Baue separat. Drücke die Stifte von einem Ende des 15-Loch-Balkens aus halb in Loch 2 und 4.
+
+### 191 / 228
+
+![191](guide/191.webp)
+
+**EN**
+
+1. On the same face use holes 2 and 4 from the other end. All four pins stick out equally.
+
+**NB**
+
+1. Bruk hull 2 og 4 fra motsatt ende på samme side. Alle fire pinnene stikker like langt ut.
+
+**RU**
+
+1. На той же стороне используйте отверстия 2 и 4 от другого конца. Все четыре штифта выступают поровну.
+
+**DE**
+
+1. Nimm auf derselben Seite Loch 2 und 4 vom anderen Ende. Alle vier Stifte stehen gleich weit vor.
+
+### 192 / 228
+
+![192](guide/192.webp)
+
+**EN**
+
 1. Tip the model to see the two open frames from below.
 2. Lift the beam into the frames from underneath.
 3. Slide it one hole onto the three pins, using holes 1, 8 and 15.
@@ -3957,46 +4013,6 @@ Stelle den Taster zu dir. A ist links, D rechts.
 1. Kippe das Modell so, dass du beide offenen Rahmen von unten siehst.
 2. Hebe den Träger von unten in die Rahmen.
 3. Schiebe den Träger mit den Löchern 1, 8 und 15 um eine Lochbreite auf die drei Stifte.
-
-### 191 / 228
-
-![191](guide/191.webp)
-
-**EN**
-
-1. Push both pins in halfway.
-
-**NB**
-
-1. Skyv begge stiftene halvveis inn.
-
-**RU**
-
-1. Вставьте оба штифта наполовину.
-
-**DE**
-
-1. Stecke beide Stifte halb ein.
-
-### 192 / 228
-
-![192](guide/192.webp)
-
-**EN**
-
-1. Push both pins in halfway.
-
-**NB**
-
-1. Skyv begge stiftene halvveis inn.
-
-**RU**
-
-1. Вставьте оба штифта наполовину.
-
-**DE**
-
-1. Stecke beide Stifte halb ein.
 
 ### 193 / 228
 
@@ -4092,19 +4108,23 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Keep the red collar on the side shown.
+1. Push in from the side opposite the touch sensor.
+2. Keep the red collar on that side.
 
 **NB**
 
-1. Hold den røde kragen på siden som er vist.
+1. Skyv inn fra siden motsatt trykksensoren.
+2. La den røde kragen være på den siden.
 
 **RU**
 
-1. Оставьте красный буртик штифта с показанной стороны.
+1. Вставьте со стороны, противоположной датчику касания.
+2. Красный буртик остаётся с этой стороны.
 
 **DE**
 
-1. Lass den roten Kragen des Stifts auf der gezeigten Seite.
+1. Drücke von der Seite gegenüber dem Berührungssensor ein.
+2. Der rote Bund bleibt auf dieser Seite.
 
 ### 198 / 228
 
@@ -4112,19 +4132,23 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Keep the red collar on the side shown.
+1. Push in from the side opposite the touch sensor.
+2. Keep the red collar on that side.
 
 **NB**
 
-1. Hold den røde kragen på siden som er vist.
+1. Skyv inn fra siden motsatt trykksensoren.
+2. La den røde kragen være på den siden.
 
 **RU**
 
-1. Оставьте красный буртик штифта с показанной стороны.
+1. Вставьте со стороны, противоположной датчику касания.
+2. Красный буртик остаётся с этой стороны.
 
 **DE**
 
-1. Lass den roten Kragen des Stifts auf der gezeigten Seite.
+1. Drücke von der Seite gegenüber dem Berührungssensor ein.
+2. Der rote Bund bleibt auf dieser Seite.
 
 ### 199 / 228
 
@@ -4132,19 +4156,23 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Keep the red collar on the side shown.
+1. Push in from the side opposite the touch sensor.
+2. Keep the red collar on that side.
 
 **NB**
 
-1. Hold den røde kragen på siden som er vist.
+1. Skyv inn fra siden motsatt trykksensoren.
+2. La den røde kragen være på den siden.
 
 **RU**
 
-1. Оставьте красный буртик штифта с показанной стороны.
+1. Вставьте со стороны, противоположной датчику касания.
+2. Красный буртик остаётся с этой стороны.
 
 **DE**
 
-1. Lass den roten Kragen des Stifts auf der gezeigten Seite.
+1. Drücke von der Seite gegenüber dem Berührungssensor ein.
+2. Der rote Bund bleibt auf dieser Seite.
 
 ### 200 / 228
 
@@ -4152,19 +4180,23 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Keep the red collar on the side shown.
+1. Push in from the side opposite the touch sensor.
+2. Keep the red collar on that side.
 
 **NB**
 
-1. Hold den røde kragen på siden som er vist.
+1. Skyv inn fra siden motsatt trykksensoren.
+2. La den røde kragen være på den siden.
 
 **RU**
 
-1. Оставьте красный буртик штифта с показанной стороны.
+1. Вставьте со стороны, противоположной датчику касания.
+2. Красный буртик остаётся с этой стороны.
 
 **DE**
 
-1. Lass den roten Kragen des Stifts auf der gezeigten Seite.
+1. Drücke von der Seite gegenüber dem Berührungssensor ein.
+2. Der rote Bund bleibt auf dieser Seite.
 
 ### 201 / 228
 
@@ -4512,19 +4544,19 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Lower the EV3 and its rail onto the two pins on the tray.
+1. Lower the EV3 and its cradle onto the two tray pins.
 
 **NB**
 
-1. Senk EV3 og skinnen ned på de to stiftene på brettet.
+1. Senk EV3 med holderen ned på de to stiftene på brettet.
 
 **RU**
 
-1. Опустите EV3 с направляющей на два штифта лотка.
+1. Опустите EV3 с держателем на два штифта лотка.
 
 **DE**
 
-1. Senke den EV3 mit der Schiene auf die zwei Stifte der Ablage.
+1. Setze den EV3 mit dem Halter auf die beiden Stifte der Ablage.
 
 ### 218 / 228
 
@@ -4540,7 +4572,7 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **RU**
 
-1. 25 cm · Левый механизм подачи → A
+1. 25 см · Левый механизм подачи → A
 
 **DE**
 
@@ -4560,7 +4592,7 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **RU**
 
-1. 50 cm · Правый механизм подачи → D
+1. 50 см · Правый механизм подачи → D
 
 **DE**
 
@@ -4574,21 +4606,25 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 1. 35 cm · Touch sensor → 4
 2. Tip the frame to reach the socket.
+3. Set upright. Model files below → FEED.md. Fit both gates. Open code → lesson.py.
 
 **NB**
 
 1. 35 cm · Trykksensor → 4
 2. Vipp rammen for å nå kontakten.
+3. Sett opp modellen. Modellfiler nederst → FEED.md. Monter begge sperrene. Åpne kode → lesson.py.
 
 **RU**
 
-1. 35 cm · Датчик касания → 4
+1. 35 см · Датчик касания → 4
 2. Наклоните раму, чтобы добраться до разъёма.
+3. Поставьте прямо. Файлы модели внизу → FEED.md. Поставьте обе заслонки. Открыть код → lesson.py.
 
 **DE**
 
 1. 35 cm · Berührungssensor → 4
 2. Kippe den Rahmen, damit du die Buchse erreichst.
+3. Stelle das Modell auf. Modelldateien unten → FEED.md. Montiere beide Sperren. Code öffnen → lesson.py.
 
 ## Change the batteries · Bytt batterier · Замена батареек · Batterien wechseln
 
@@ -4598,19 +4634,27 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Press the catches. Remove both ends of cable 4.
+1. Switch off. Empty both sides.
+2. Press the catch. Unplug 4 at the EV3 only.
+3. Support the loose end beside the frame.
 
 **NB**
 
-1. Trykk inn låsene. Ta ut begge ender av kabel 4.
+1. Slå av. Tøm begge sider.
+2. Trykk inn låsen. Koble fra 4 bare på EV3.
+3. Legg den løse enden ved siden av rammen.
 
 **RU**
 
-1. Прижмите защёлки. Отсоедините оба конца кабеля 4.
+1. Выключите EV3. Уберите карты с обеих сторон.
+2. Прижмите защёлку. Отсоедините 4 только от EV3.
+3. Положите свободный конец рядом с рамой.
 
 **DE**
 
-1. Drücke die Rastnasen. Löse beide Enden von Kabel 4.
+1. Schalte aus. Leere beide Seiten.
+2. Drücke die Rastnase. Ziehe 4 nur am EV3 ab.
+3. Lege das lose Ende neben den Rahmen.
 
 ### 222 / 228
 
@@ -4618,19 +4662,23 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Press the catches. Remove both ends of cable D.
+1. Press the catch. Unplug D at the EV3 only.
+2. Support the loose end beside the frame.
 
 **NB**
 
-1. Trykk inn låsene. Ta ut begge ender av kabel D.
+1. Trykk inn låsen. Koble fra D bare på EV3.
+2. Legg den løse enden ved siden av rammen.
 
 **RU**
 
-1. Прижмите защёлки. Отсоедините оба конца кабеля D.
+1. Прижмите защёлку. Отсоедините D только от EV3.
+2. Положите свободный конец рядом с рамой.
 
 **DE**
 
-1. Drücke die Rastnasen. Löse beide Enden von Kabel D.
+1. Drücke die Rastnase. Ziehe D nur am EV3 ab.
+2. Lege das lose Ende neben den Rahmen.
 
 ### 223 / 228
 
@@ -4638,19 +4686,23 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Press the catches. Remove both ends of cable A.
+1. Press the catch. Unplug A at the EV3 only.
+2. Support the loose end beside the frame.
 
 **NB**
 
-1. Trykk inn låsene. Ta ut begge ender av kabel A.
+1. Trykk inn låsen. Koble fra A bare på EV3.
+2. Legg den løse enden ved siden av rammen.
 
 **RU**
 
-1. Прижмите защёлки. Отсоедините оба конца кабеля A.
+1. Прижмите защёлку. Отсоедините A только от EV3.
+2. Положите свободный конец рядом с рамой.
 
 **DE**
 
-1. Drücke die Rastnasen. Löse beide Enden von Kabel A.
+1. Drücke die Rastnase. Ziehe A nur am EV3 ab.
+2. Lege das lose Ende neben den Rahmen.
 
 ### 224 / 228
 
@@ -4658,25 +4710,25 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Hold the two rails.
+1. Hold down the cradle.
 2. Lift the EV3 off all four pins.
 3. Leave both speaker pins in the EV3, even when hidden in the next pictures.
 
 **NB**
 
-1. Hold begge skinnene.
+1. Hold holderen nede.
 2. Løft EV3 av alle fire stiftene.
 3. La de to stiftene ved høyttaleren stå i EV3 selv om de ikke vises på de neste bildene.
 
 **RU**
 
-1. Держите обе направляющие.
+1. Прижмите держатель.
 2. Снимите EV3 с четырёх штифтов.
 3. Оставьте в EV3 оба штифта у динамика. На следующих рисунках они скрыты.
 
 **DE**
 
-1. Halte beide Schienen fest.
+1. Halte den Halter unten.
 2. Hebe den EV3 von den vier Stiften ab.
 3. Lass die beiden Stifte am Lautsprecher im EV3, auch wenn die nächsten Bilder sie ausblenden.
 

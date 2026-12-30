@@ -11,7 +11,7 @@ from classroom_vehicles import VEHICLE_MODELS
 from examples import profile as examples
 from examples.__main__ import main
 from examples.catalog import DEMOS
-from examples.encoder_samples import encoder_counts, lift_travel, sorter_travel
+from examples.encoder_samples import encoder_counts, lift_travel, scorpion_travel, sorter_travel
 from models import KINDS, PROFILES, robot_for
 from outcomes import Result
 from robot import brick_lesson
@@ -64,6 +64,12 @@ VALUES = set("""
 
 def method_source(cls, name):
     lines = ["r.reset_heading()"] if name in ("drifted", "heading", "turn_to") else []
+    if cls.profile.lesson == "scorpion" and name in ("snap", "tail", "crawl", "follow_red", "react"):
+        lines.append("r.index_scorpion()")
+    if name == "steer_to" and cls.profile.lesson == "rac3r":
+        lines.append("r.mark_straight()")
+    if name == "home_base" and cls.profile.lesson == "robot-arm":
+        lines.extend(["r.index_arm()", "r.swivel(10)"])
     if name == "move_flag":
         lines.append("r.zero_flag()")
     args = ARGS.get(name, "")
@@ -86,6 +92,10 @@ def method_source(cls, name):
 
 
 def fixture(cls, name):
+    if name == "transfer_foam":
+        from tests.test_arm_transfer import KEYS, SWITCH, TRAVEL
+        return dict(inputs={1: (16, SWITCH), 3: (29, repeat(50))}, buttons=KEYS,
+                    motor_types={**types(cls.profile), 3: 126}, counts=encoder_counts(TRAVEL))
     inputs = {}
     for p, kind in cls.profile.wiring.items():
         if p in "ABCD":
@@ -105,17 +115,33 @@ def fixture(cls, name):
             samples = repeat(value)
         inputs[int(p)] = (KINDS[kind][0], samples)
     hardware = dict(inputs=inputs, buttons=repeat(2), motor_types=types(cls.profile))
+    if cls.profile.lesson == "robot-arm" and name == "home_base":
+        hardware["counts"] = encoder_counts(DEMOS["robot-arm"].encoder_travel, cls.connections)
+        inputs[int(cls.connections["1"])] = (16, [0, 0, 0, 0, 100])
+    if cls.profile.lesson == "rac3r" and name == "bend":
+        hardware["counts"] = encoder_counts(((20, "A", 25), (160, "A", -37), (280, "A", 12)), cls.connections)
     if cls.profile.lesson == "color-sorter" and name == "sort_bin":
         hardware["counts"] = encoder_counts(sorter_travel(18, delay_ms=0), cls.connections)
+    if cls.profile.lesson == "ev3ram-candy-machine" and name == "dispense":
+        hardware["counts"] = encoder_counts(((20, "D", 50), (340, "D", -50)), cls.connections)
     if cls.profile.lesson == "driving-base" and name in ("lift", "lift_cycle"):
         hardware["counts"] = encoder_counts(lift_travel(45, port=cls.connections[cls.roles["lift"]]))
+    if cls.profile.lesson == "scorpion":
+        hardware["buttons"] = [4]
+        if name == "react":
+            hardware["inputs"] = {1: (16, [0, 100, 100]), 4: (33, [4, 0, 0, 0])}
+        if name == "await_request":
+            hardware["inputs"] = {1: (16, [0, 100]), 4: (33, [4, 0, 0])}
+        if name in ("snap", "tail", "crawl", "follow_red", "react"):
+            travel = scorpion_travel({"snap": "A", "react": "A", "tail": "D"}[name]) if name in ("snap", "react", "tail") else ()
+            hardware["counts"] = encoder_counts((*travel, (0, "D", 0), (0, "A", 0)), cls.connections)
     return hardware
 
 
 @patch("ev3libs.transport.ev.FileSystem", side_effect=AssertionError("unexpected connection"))
 class Catalog(TestCase):
     def test_all_missions_and_port_permutations(self, connection):
-        self.assertEqual(len(PROFILES.keys() - VEHICLE_MODELS.keys()), 216)
+        self.assertEqual(len(PROFILES.keys() - VEHICLE_MODELS.keys()), 221)
         for alias, model in PROFILES.items():
             with self.subTest(alias=alias):
                 demo = DEMOS[model.lesson]

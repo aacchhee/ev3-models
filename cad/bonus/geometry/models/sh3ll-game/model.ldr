@@ -696,17 +696,19 @@
 0 STEP
 0 // rims
 0 !BRICKSTUDIO ID 188
-1 0 240.0 134.0 160.0 1 0 0 0 0 1 0 -1 0 56145.dat
+1 0 240.0 147.5 160.0 1 0 0 0 0 1 0 -1 0 56145.dat
 0 !BRICKSTUDIO ID 190
-1 0 0.0 134.0 160.0 1 0 0 0 0 1 0 -1 0 56145.dat
+1 0 0.0 147.5 160.0 1 0 0 0 0 1 0 -1 0 56145.dat
 0 !BRICKSTUDIO ID 192
-1 0 -240.0 134.0 160.0 1 0 0 0 0 1 0 -1 0 56145.dat
+1 0 -240.0 147.5 160.0 1 0 0 0 0 1 0 -1 0 56145.dat
+0 STEP
+0 // cut-handles
+0 STEP
+0 // fit-handles
 0 STEP
 0 // ball
 0 !BRICKSTUDIO ID 193
 1 4 0.0 170.0 340.0 1 0 0 0 1 0 0 0 1 54821.dat
-0 STEP
-0 // unplug-sensors
 0 STEP
 0 // unplug-motors
 0 STEP
@@ -717,5 +719,3 @@
 0 // return-screen
 0 STEP
 0 // restore-motors
-0 STEP
-0 // restore-sensors

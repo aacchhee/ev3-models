@@ -1,0 +1,614 @@
+[
+  {
+    "id": "motor",
+    "first": 1,
+    "last": 1
+  },
+  {
+    "id": "rib",
+    "first": 2,
+    "last": 3
+  },
+  {
+    "id": "hooks",
+    "first": 4,
+    "last": 5
+  },
+  {
+    "id": "hubs",
+    "first": 6,
+    "last": 9
+  },
+  {
+    "id": "left-cheek",
+    "first": 10,
+    "last": 10,
+    "unit": "left-cheek-seat"
+  },
+  {
+    "id": "left-blocks",
+    "first": 11,
+    "last": 12,
+    "unit": "left-cheek-seat"
+  },
+  {
+    "id": "left-plugs",
+    "first": 13,
+    "last": 14,
+    "unit": "left-cheek-seat"
+  },
+  {
+    "id": "left-cheek-seat",
+    "first": 15,
+    "last": 14,
+    "join": [
+      "left-cheek-seat"
+    ]
+  },
+  {
+    "id": "eyes",
+    "first": 15,
+    "last": 15,
+    "unit": "eyes-seat"
+  },
+  {
+    "id": "eye-shafts",
+    "first": 16,
+    "last": 17,
+    "unit": "eyes-seat"
+  },
+  {
+    "id": "inside-bushes",
+    "first": 18,
+    "last": 21,
+    "unit": "eyes-seat"
+  },
+  {
+    "id": "outside-bushes",
+    "first": 22,
+    "last": 25,
+    "unit": "eyes-seat"
+  },
+  {
+    "id": "eyes-seat",
+    "first": 26,
+    "last": 25,
+    "join": [
+      "eyes-seat"
+    ]
+  },
+  {
+    "id": "right-cheek",
+    "first": 26,
+    "last": 26,
+    "unit": "right-cheek-seat"
+  },
+  {
+    "id": "right-blocks",
+    "first": 27,
+    "last": 28,
+    "unit": "right-cheek-seat"
+  },
+  {
+    "id": "right-plugs",
+    "first": 29,
+    "last": 30,
+    "unit": "right-cheek-seat"
+  },
+  {
+    "id": "right-cheek-seat",
+    "first": 31,
+    "last": 30,
+    "join": [
+      "right-cheek-seat"
+    ]
+  },
+  {
+    "id": "rails",
+    "first": 31,
+    "last": 32,
+    "unit": "neck"
+  },
+  {
+    "id": "front-pins",
+    "first": 33,
+    "last": 36,
+    "unit": "neck"
+  },
+  {
+    "id": "other-pins",
+    "first": 37,
+    "last": 42,
+    "unit": "neck"
+  },
+  {
+    "id": "front-bars",
+    "first": 43,
+    "last": 45,
+    "unit": "neck"
+  },
+  {
+    "id": "back-bars",
+    "first": 46,
+    "last": 47,
+    "unit": "neck"
+  },
+  {
+    "id": "blue-front",
+    "first": 48,
+    "last": 51,
+    "unit": "neck"
+  },
+  {
+    "id": "blue-rear",
+    "first": 52,
+    "last": 55,
+    "unit": "neck"
+  },
+  {
+    "id": "blue-neck",
+    "first": 56,
+    "last": 59,
+    "unit": "neck"
+  },
+  {
+    "id": "neck",
+    "first": 60,
+    "last": 59,
+    "join": [
+      "neck"
+    ]
+  },
+  {
+    "id": "high-motor",
+    "first": 60,
+    "last": 60,
+    "unit": "crown"
+  },
+  {
+    "id": "ear-axle",
+    "first": 61,
+    "last": 61,
+    "unit": "crown"
+  },
+  {
+    "id": "ear-collars",
+    "first": 62,
+    "last": 63,
+    "unit": "crown"
+  },
+  {
+    "id": "rail-axle",
+    "first": 64,
+    "last": 64,
+    "unit": "crown"
+  },
+  {
+    "id": "top-pins",
+    "first": 65,
+    "last": 66,
+    "unit": "crown"
+  },
+  {
+    "id": "yellow",
+    "first": 67,
+    "last": 68,
+    "unit": "crown"
+  },
+  {
+    "id": "posts",
+    "first": 69,
+    "last": 70,
+    "unit": "crown"
+  },
+  {
+    "id": "caps",
+    "first": 71,
+    "last": 72,
+    "unit": "crown"
+  },
+  {
+    "id": "post-pins",
+    "first": 73,
+    "last": 76,
+    "unit": "crown"
+  },
+  {
+    "id": "frame",
+    "first": 77,
+    "last": 77,
+    "unit": "crown"
+  },
+  {
+    "id": "lower",
+    "first": 78,
+    "last": 79,
+    "unit": "crown"
+  },
+  {
+    "id": "crown",
+    "first": 80,
+    "last": 79,
+    "join": [
+      "crown"
+    ]
+  },
+  {
+    "id": "lower-right",
+    "first": 80,
+    "last": 81
+  },
+  {
+    "id": "frame-right",
+    "first": 82,
+    "last": 82
+  },
+  {
+    "id": "left-shims",
+    "first": 83,
+    "last": 84
+  },
+  {
+    "id": "left-root",
+    "first": 85,
+    "last": 85
+  },
+  {
+    "id": "left-tip",
+    "first": 86,
+    "last": 86
+  },
+  {
+    "id": "left-root-pins",
+    "first": 87,
+    "last": 88
+  },
+  {
+    "id": "left-ear",
+    "first": 89,
+    "last": 89
+  },
+  {
+    "id": "left-ear-pins",
+    "first": 90,
+    "last": 91
+  },
+  {
+    "id": "left-edge",
+    "first": 92,
+    "last": 92
+  },
+  {
+    "id": "right-shims",
+    "first": 93,
+    "last": 94
+  },
+  {
+    "id": "right-root",
+    "first": 95,
+    "last": 95
+  },
+  {
+    "id": "right-tip",
+    "first": 96,
+    "last": 96
+  },
+  {
+    "id": "right-root-pins",
+    "first": 97,
+    "last": 98
+  },
+  {
+    "id": "right-ear",
+    "first": 99,
+    "last": 99
+  },
+  {
+    "id": "right-ear-pins",
+    "first": 100,
+    "last": 101
+  },
+  {
+    "id": "right-edge",
+    "first": 102,
+    "last": 102
+  },
+  {
+    "id": "tip",
+    "first": 103,
+    "last": 103,
+    "unit": "trunk"
+  },
+  {
+    "id": "tip-pins",
+    "first": 104,
+    "last": 105,
+    "unit": "trunk"
+  },
+  {
+    "id": "white",
+    "first": 106,
+    "last": 107,
+    "unit": "trunk"
+  },
+  {
+    "id": "tip-ends",
+    "first": 108,
+    "last": 111,
+    "unit": "trunk"
+  },
+  {
+    "id": "long-left",
+    "first": 112,
+    "last": 112,
+    "unit": "trunk"
+  },
+  {
+    "id": "trunk",
+    "first": 113,
+    "last": 112,
+    "join": [
+      "trunk"
+    ]
+  },
+  {
+    "id": "long-right",
+    "first": 113,
+    "last": 113
+  },
+  {
+    "id": "tusks",
+    "first": 114,
+    "last": 115
+  },
+  {
+    "id": "fore-blocks",
+    "first": 116,
+    "last": 119
+  },
+  {
+    "id": "aft-blocks",
+    "first": 120,
+    "last": 123
+  },
+  {
+    "id": "fore-joints",
+    "first": 124,
+    "last": 127
+  },
+  {
+    "id": "aft-joints",
+    "first": 128,
+    "last": 131
+  },
+  {
+    "id": "lf-top",
+    "first": 132,
+    "last": 132,
+    "unit": "lf-join"
+  },
+  {
+    "id": "lf-upper-pins",
+    "first": 133,
+    "last": 136,
+    "unit": "lf-join"
+  },
+  {
+    "id": "lf-hip",
+    "first": 137,
+    "last": 137,
+    "unit": "lf-join"
+  },
+  {
+    "id": "lf-leg",
+    "first": 138,
+    "last": 138,
+    "unit": "lf-join"
+  },
+  {
+    "id": "lf-ankle",
+    "first": 139,
+    "last": 140,
+    "unit": "lf-join"
+  },
+  {
+    "id": "lf-toe",
+    "first": 141,
+    "last": 141,
+    "unit": "lf-join"
+  },
+  {
+    "id": "lf-blue",
+    "first": 142,
+    "last": 142,
+    "unit": "lf-join"
+  },
+  {
+    "id": "lf-join",
+    "first": 143,
+    "last": 142,
+    "join": [
+      "lf-join"
+    ]
+  },
+  {
+    "id": "lb-top",
+    "first": 143,
+    "last": 143,
+    "unit": "lb-join"
+  },
+  {
+    "id": "lb-upper-pins",
+    "first": 144,
+    "last": 147,
+    "unit": "lb-join"
+  },
+  {
+    "id": "lb-hip",
+    "first": 148,
+    "last": 148,
+    "unit": "lb-join"
+  },
+  {
+    "id": "lb-leg",
+    "first": 149,
+    "last": 149,
+    "unit": "lb-join"
+  },
+  {
+    "id": "lb-ankle",
+    "first": 150,
+    "last": 151,
+    "unit": "lb-join"
+  },
+  {
+    "id": "lb-toe",
+    "first": 152,
+    "last": 152,
+    "unit": "lb-join"
+  },
+  {
+    "id": "lb-blue",
+    "first": 153,
+    "last": 153,
+    "unit": "lb-join"
+  },
+  {
+    "id": "lb-join",
+    "first": 154,
+    "last": 153,
+    "join": [
+      "lb-join"
+    ]
+  },
+  {
+    "id": "rf-top",
+    "first": 154,
+    "last": 154,
+    "unit": "rf-join"
+  },
+  {
+    "id": "rf-upper-pins",
+    "first": 155,
+    "last": 158,
+    "unit": "rf-join"
+  },
+  {
+    "id": "rf-hip",
+    "first": 159,
+    "last": 159,
+    "unit": "rf-join"
+  },
+  {
+    "id": "rf-leg",
+    "first": 160,
+    "last": 160,
+    "unit": "rf-join"
+  },
+  {
+    "id": "rf-ankle",
+    "first": 161,
+    "last": 162,
+    "unit": "rf-join"
+  },
+  {
+    "id": "rf-toe",
+    "first": 163,
+    "last": 163,
+    "unit": "rf-join"
+  },
+  {
+    "id": "rf-blue",
+    "first": 164,
+    "last": 164,
+    "unit": "rf-join"
+  },
+  {
+    "id": "rf-join",
+    "first": 165,
+    "last": 164,
+    "join": [
+      "rf-join"
+    ]
+  },
+  {
+    "id": "rb-top",
+    "first": 165,
+    "last": 165,
+    "unit": "rb-join"
+  },
+  {
+    "id": "rb-upper-pins",
+    "first": 166,
+    "last": 169,
+    "unit": "rb-join"
+  },
+  {
+    "id": "rb-hip",
+    "first": 170,
+    "last": 170,
+    "unit": "rb-join"
+  },
+  {
+    "id": "rb-leg",
+    "first": 171,
+    "last": 171,
+    "unit": "rb-join"
+  },
+  {
+    "id": "rb-ankle",
+    "first": 172,
+    "last": 173,
+    "unit": "rb-join"
+  },
+  {
+    "id": "rb-toe",
+    "first": 174,
+    "last": 174,
+    "unit": "rb-join"
+  },
+  {
+    "id": "rb-blue",
+    "first": 175,
+    "last": 175,
+    "unit": "rb-join"
+  },
+  {
+    "id": "rb-join",
+    "first": 176,
+    "last": 175,
+    "join": [
+      "rb-join"
+    ]
+  },
+  {
+    "id": "brick-pins",
+    "first": 176,
+    "last": 179
+  },
+  {
+    "id": "brick",
+    "first": 180,
+    "last": 180
+  },
+  {
+    "id": "wire-4",
+    "first": 181,
+    "last": 180
+  },
+  {
+    "id": "wire-b",
+    "first": 181,
+    "last": 180
+  },
+  {
+    "id": "wire-a",
+    "first": 181,
+    "last": 180
+  },
+  {
+    "id": "ready",
+    "first": 181,
+    "last": 180
+  }
+]

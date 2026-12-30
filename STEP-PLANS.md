@@ -23,11 +23,11 @@ A drawing revision can be run a few times a year. Keep the inputs understandable
 A part number identifies a type of brick. A **part ID** identifies one physical instance. Two identical black pins have different IDs. Give each instance a positive integer, unique across the base and all its options. Put its ID directly before the type-1 placement.
 
 ```text
-0 !BRICKSTUDIO ID 129
-1 71 120 0 -260 1 0 0 0 1 0 0 0 1 32073.dat
+0 !BRICKSTUDIO ID 194
+1 71 100 0 -280 1 0 0 0 0.8 0.6 0 -0.6 0.8 4519.dat
 ```
 
-Here 129 is this axle, 32073 is the design and 71 is the colour. Move both lines together. An editor that strips the ID comments loses the mapping. Check a round trip before adopting a new editor. Allocate new IDs for new parts. Never recycle a retired ID, derive it from a line number or renumber surviving parts.
+Here 194 is this axle, 4519 is the design and 71 is the colour. Move both lines together. An editor that strips the ID comments loses the mapping. Check a round trip before adopting a new editor. Allocate new IDs for new parts. Never recycle a retired ID, derive it from a line number or renumber surviving parts.
 
 A **step ID** is a short descriptive name such as `flag-axle`. Its array position gives the displayed number. Reordering the array changes the number while the ID stays with the action. Record the robot, version, revision, step ID, displayed number and relevant part IDs when reporting a finding. Preserve earlier reports with their original revision.
 
@@ -41,6 +41,7 @@ Give the plan a local `source` filename, optional `additionalSources`, and an or
 | `only` | Work on a loose module. Start with `[]`, then list its already built pieces. It stays separate until joined. |
 | `join` | Previously built loose parts now moving into place. Do not count them in the tray again. |
 | `draw`, `away` | Restrict the illustration to the listed parts, or omit earlier parts from the current view. Explain repeated builds and omissions. Never alter the inventory to simplify the picture. |
+| `offsets` | For a partial insertion, pair each group of IDs with its actual translation from the finished position in LDraw units. Snapshots use these positions. Repeat or update the offsets in successive steps until seated. The next step starts at the preceding positions. Omit the group when it is fully seated. |
 | `pull`, `fixed` | Each pull pairs a list of IDs with an exploded-view offset in LDraw units. A zero vector leaves the group in place. A stationary new part used as a support can be listed in `fixed`. |
 | `eye`, `arrows`, `detail` | Camera direction, any explicit insertion arrows and a detail when needed. Use [rules 2.4–2.9](BUILDING-GUIDE-RULES.md#2-drawings) for the marks, depth and optional end view. |
 | `text` | Four lists of short actions in English, Norwegian Bokmål, Russian and German, in that order. Keep each translation beside the same action. |
@@ -63,9 +64,7 @@ For older plans without IDs, run the [existing family recipe](cad/README.md#rege
 
 ## Example of a revision
 
-In Simple SuGO Standard, `flag-axle` introduces axle 129, short beam 130 and pin 131. The drawing shows the axle entering the long beam. A side cutaway shows the axle seated in the motor. The black beam has a green cross and a green circle. The next step, `mount-flag`, brings in the flag made earlier.
-
-To split that step, keep `flag-axle` for part 129, its pull and the cutaway. Create `flag-arm` for parts 130 and 131 with their pulls. Move the corresponding actions in all four languages. Reuse the camera and cable routes if still clear. The axle is already fitted in the second view. The later `mount-flag` ID stays the same.
+In Simple SuGO Standard, `flag-arm` fits three pins (104, 105 and 131) and the bent beam (195) to the loose flag. To split that step, keep the pins in the first step. Add a step for the beam with a new ID. Include the three fitted pins in its `only` list and keep the pull for the beam. Move the actions in all four languages. The later `flag-axle` step installs axle 194 in the motor. The `mount-flag` step joins the complete flag.
 
 To merge adjacent steps, retain the ID of the main action and record which earlier ID it absorbs. Combine the tray entries once, resolve any intervening joins and recheck the insertion order. Keep at most three short actions. The assembled part IDs and placements after the merged step must match the previous end state. Renumber generated output, update cross-references and verify all later steps.
 

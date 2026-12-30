@@ -3,8 +3,7 @@
 from methods import wheel_method
 from model_base import BASE, Mechanism, Model, rock, travel
 from robot import Robot, _PORTS, brick_method, command
-from robotsquare import Rac3r
-
+from robotsquare import SteeredPair
 
 CLOCK_PORTS = {"minutes": "A", "hours": "B", "switch": "1"}
 
@@ -23,14 +22,25 @@ CANDY_PORTS = {"crank": "D", "switch": "1", "chute": "4"}
 
 
 class CandyMachine(Mechanism):
-    """Start with the slider just clear of the two red stops."""
+    """One dry check from the 3 mm marks. Use dispense.py for the loaded stack."""
+
+    def _sensor_port(self, method, port, default=None):
+        if port is None and method in ("reflection", "pressed"):
+            port = int(CANDY_PORTS["chute" if method == "reflection" else "switch"])
+        return super()._sensor_port(method, port, default)
+
+    def home_motor(self, *args, **kwargs):
+        raise ValueError("set the two crank gaps by hand with the EV3 off")
 
     @command
     def dispense(self):
-        """One push and return. A full turn would jam the crank."""
-        self.motor(CANDY_PORTS["crank"], degrees=50, speed=8)
-        self.wait(0.3)
-        self.motor(CANDY_PORTS["crank"], degrees=50, speed=-8)
+        """Check each target, measured from the same indexed start."""
+        crank = CANDY_PORTS["crank"]
+        self.reset_motor_angle(crank)
+        self.motor_to(crank, 50, speed=8, tolerance=1)
+        self.wait(0.2)
+        self.motor_to(crank, 0, speed=6, tolerance=1)
+        self.wait(0.2)
 
 
 MODEL_C_PORTS = {"left_motor": "B", "right_motor": "C", "left_tool": "D", "right_tool": "A",
@@ -45,10 +55,58 @@ class DroidBotModelC(Robot):
     def __init__(self):
         super().__init__(MODEL_C_PORTS["left_motor"] + MODEL_C_PORTS["right_motor"])
 
+    def _sensor_port(self, method, port, default=None):
+        if method == "pressed":
+            default = int(MODEL_C_PORTS["bumper"])
+        return super()._sensor_port(method, port, default)
+
+    @wheel_method
+    def dock(self):
+        """Start 50 mm from the free-standing test carton, both red sockets empty."""
+        if self.pressed():
+            self.show("Check bumper")
+        else:
+            hit = 0
+            for _ in range(8):
+                if self.pressed():
+                    hit = 1
+                    break
+                self.drive(degrees=10, speed=10)
+            if not hit:
+                for _ in range(18):
+                    if self.pressed():
+                        hit = 1
+                        break
+                    self.drive(degrees=2, speed=6)
+            if hit or self.pressed():
+                self.drive(degrees=24, speed=-10)
+                blocked = self.pressed()
+                self.wait(0.15)
+                if blocked or self.pressed():
+                    self.show("Check bumper")
+                else:
+                    self.turn_left_socket()
+                    if self.pressed():
+                        self.show("Check bumper")
+                    else:
+                        self.turn_right_socket()
+                        self.show("Docked")
+            else:
+                self.show("Limit")
+        self.stop_all()
+
     @command
     def try_sockets(self):
         """Leave both upward facing hubs empty for this short test."""
+        self.turn_left_socket()
+        self.turn_right_socket()
+
+    @command
+    def turn_left_socket(self):
         self.motor(MODEL_C_PORTS["left_tool"], degrees=45, speed=10)
+
+    @command
+    def turn_right_socket(self):
         self.motor(MODEL_C_PORTS["right_tool"], degrees=45, speed=-10)
 
 
@@ -63,16 +121,37 @@ class CardDispenser(Mechanism):
         self.motor(DISPENSER_PORTS["rollers"], degrees=245, speed=-10)
 
     @command
+    def turn_chute(self, spread=8, left=0):
+        """One leg between the centre mark and a player."""
+        self.motor(DISPENSER_PORTS["base"], degrees=travel(spread, 8), speed=-5 if left else 5)
+
+    def _sensor_port(self, method, port, default):
+        role = {"pressed": "skip", "reflection": "card"}.get(method)
+        if role:
+            default = int(DISPENSER_PORTS[role])
+        return super()._sensor_port(method, port, default)
+
+    @brick_method
     def deal_pair(self, spread=8):
-        """Move out and back to the same home position with each pair."""
-        angle = travel(spread, 8)
-        turning = DISPENSER_PORTS["base"]
-        for side in (-5, 5):
-            self.motor(turning, degrees=angle, speed=side)
-            self.wait(.3)
+        """Sample at each player. A held switch skips both feeds."""
+        self.turn_chute(spread, left=1)
+        self.wait(.3)
+        value = self.reflection()
+        self.show("Light", value)
+        if not self.pressed():
             self.feed_card()
-            self.motor(turning, degrees=angle, speed=-side)
-            self.wait(.3)
+            self.wait(.8)
+        self.wait(.4)
+        self.turn_chute(spread)
+        self.turn_chute(spread)
+        self.wait(.3)
+        value = self.reflection()
+        self.show("Light", value)
+        if not self.pressed():
+            self.feed_card()
+            self.wait(.8)
+        self.wait(.4)
+        self.turn_chute(spread, left=1)
 
 
 SHUFFLER_PORTS = {"left_feed": "A", "right_feed": "D", "pause": "4"}
@@ -80,10 +159,34 @@ SHUFFLER_PORTS = {"left_feed": "A", "right_feed": "D", "pause": "4"}
 
 class CardShuffler(Mechanism):
 
+    def _sensor_port(self, method, port, default):
+        if method == "pressed":
+            default = int(SHUFFLER_PORTS["pause"])
+        return super()._sensor_port(method, port, default)
+
     @command
-    def alternate(self):
-        for side in ("left_feed", "right_feed"):
-            self.motor(SHUFFLER_PORTS[side], degrees=245, speed=-15)
+    def feed_left(self):
+        self.motor(SHUFFLER_PORTS["left_feed"], degrees=245, speed=-15)
+
+    @command
+    def feed_right(self):
+        self.motor(SHUFFLER_PORTS["right_feed"], degrees=245, speed=-15)
+
+    @brick_method
+    def alternate(self, pairs=1):
+        """Keep the latch across pairs. Release for a turn to arm it again."""
+        held = 0
+        for _ in range(pairs):
+            down = self.pressed()
+            if held == 1 or down == 0:
+                self.feed_left()
+                self.wait(.35)
+            held = down
+            down = self.pressed()
+            if held == 1 or down == 0:
+                self.feed_right()
+                self.wait(.35)
+            held = down
 
 
 REINDEER_PORTS = {"right_front": "A", "head": "B", "left_front": "D", "nose": "1", "beacon": "4"}
@@ -137,7 +240,7 @@ class EggDecorator(Mechanism):
             self.motors("B", "C", first_speed=15, second_speed=-10, seconds=0.3)
 
 
-class FormulaEV3(Rac3r):
+class FormulaEV3(SteeredPair):
     @command
     def corner(self, steering=10, degrees=60):
         self.steer(steering)
@@ -253,9 +356,75 @@ class Ev3RamRadar(Mechanism):
         self.led("off")
 
 
+class Ev3RamNeverEndingGame(Mechanism):
+    """Check the touch input with the drive stopped."""
+
+    @command
+    def signal_switch(self):
+        self.led("green")
+        self.wait(0.15)
+        self.led("off")
+
+
+class Ev3RamNeverEndingGameCore(Mechanism):
+    """Check the touch input with the drive stopped."""
+
+    @command
+    def signal_switch(self):
+        self.led("green")
+        self.wait(0.15)
+        self.led("off")
+
+
+WALKER_PORTS = {"crank": "B", "gyro": "1", "eyes": "2", "halt": "3"}
+
+
+class ChebyshevWalker(Mechanism):
+    """Move the suspended linkage slowly with the feet clear."""
+
+    @command
+    def test_crank(self):
+        self.motor(WALKER_PORTS["crank"], seconds=0.25, speed=6)
+
+
+CHAIR_PORTS = {"left_motor": "C", "right_motor": "B", "eyes": "2"}
+
+
+class ChebyshevWheelchair(Robot):
+    """The two motor shafts rotate opposite to the wheels."""
+
+    ratio = -1
+
+    def __init__(self):
+        super().__init__(CHAIR_PORTS["left_motor"] + CHAIR_PORTS["right_motor"])
+
+    @command
+    def test_hands(self):
+        self._drive_wheels(seconds=0.25, speed=6)
+
+
+SPIRO_PORTS = {"left_crank": "A", "right_crank": "D", "table": "C"}
+
+
+class Spirograph(Mechanism):
+    """Turn the bare table a short way before adding the pen."""
+
+    @command
+    def try_table(self):
+        self.motor(SPIRO_PORTS["table"], degrees=60, speed=8)
+
+
 BUILDERS = {
     "ev3ram-radar": Model(45544, "Radar System", Ev3RamRadar, "ev3ram-radar",
                           {"A": "large", "1": "color", "2": "touch", "4": "ultrasonic"}, roles=RADAR_PORTS),
+    "ev3ram-never-ending-game-core": Model(45544, "Never Ending Game · Core", Ev3RamNeverEndingGameCore, "ev3ram-never-ending-game-core", {"A": "medium", "1": "touch"}),
+    "ev3ram-never-ending-game": Model(31313, "Never Ending Game", Ev3RamNeverEndingGame, "ev3ram-never-ending-game", {"A": "medium", "1": "touch"}),
+    "chebyshev-walker": Model("2 × 45544", "Chebyshev Walker", ChebyshevWalker, "chebyshev-walker",
+                              {"B": "large", "1": "gyro", "2": "ultrasonic", "3": "touch"}, roles=WALKER_PORTS),
+    "chebyshev-wheelchair": Model(45544, "Chebyshev Wheelchair", ChebyshevWheelchair, "chebyshev-wheelchair",
+                              {"B": "large", "C": "large", "2": "ultrasonic"}, roles=CHAIR_PORTS),
+    "spirograph": Model(45544, "Spirograph", Spirograph, "spirograph",
+                        {"A": "large", "D": "large", "C": "medium"}, roles=SPIRO_PORTS),
     "ev3ram-candy-machine": Model(31313, "EV3 Candy Machine", CandyMachine,
                                   "ev3ram-candy-machine", {"D": "large", "1": "touch", "4": "color"},
                                   roles=CANDY_PORTS),

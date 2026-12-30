@@ -343,6 +343,7 @@ def plate(index, temp):
     draw.raster = wired
     try:
         image = draw.auto(temp/'plate.png', index, old, groups, step['eye'],
+                      full_inset=step['id'] == 'centre-90',
                       whole=bool(step.get('join')), view='side' not in step.get('detail', {}), boxparts=tray(step["refs"]),
                       hand=step.get('arrows',()), W=1240,H=960)
     finally:

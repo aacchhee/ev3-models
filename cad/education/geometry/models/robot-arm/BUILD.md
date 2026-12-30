@@ -464,13 +464,13 @@
 
 ![H25 · 24](../../../../../studio/guides/lessons/cad-tracked/robot-arm-24.png)
 
-**EN** · 1. Leave the long end below the green beam.
+**EN** · 1. Push the short end up through the green beam. Leave the long end below.
 
-**NB** · 1. La den lange enden stikke ned under den grønne bjelken.
+**NB** · 1. Skyv den korte enden opp gjennom den grønne bjelken. La den lange enden stikke ned.
 
-**RU** · 1. Оставьте длинный конец под зелёной балкой.
+**RU** · 1. Вставьте короткий конец снизу в зелёную балку. Длинный конец оставьте внизу.
 
-**DE** · 1. Das lange Ende ragt unter dem grünen Balken hervor.
+**DE** · 1. Drücke das kurze Ende von unten durch den grünen Balken. Das lange Ende bleibt unten.
 
 <a id="step-25"></a>
 
@@ -3182,13 +3182,13 @@
 
 ![H25 · 194](../../../../../studio/guides/lessons/cad-tracked/robot-arm-194.png)
 
-**EN** · 1. With the gripper empty, an adult tips the robot and holds it by the EV3 and motor A until step 196.<br>2. A helper pulls the white beam under the numbered ports straight off, together with its two red feet.<br>3. If a pin comes along, leave it in the beam.
+**EN** · 1. With the gripper empty, an adult tilts the robot, holding EV3 and motor A until step 196.<br>2. A helper pulls the white beam below the numbered ports straight off with both red feet.<br>3. Leave any loose pin in the beam.
 
-**NB** · 1. Med tom klo vipper en voksen roboten og holder den i EV3 og motor A til trinn 196.<br>2. En hjelper drar den hvite bjelken under tallportene rett av sammen med de to røde føttene.<br>3. Hvis en pinne følger med, skal den bli sittende i bjelken.
+**NB** · 1. Med tom klo vipper en voksen roboten og holder EV3 og motor A til trinn 196.<br>2. En hjelper drar den hvite bjelken under tallportene rett av med begge røde føtter.<br>3. La pinner som følger med, sitte i bjelken.
 
-**RU** · 1. При пустом захвате взрослый наклоняет робота и держит его за EV3 и мотор A до шага 196.<br>2. Помощник без перекоса снимает белую балку под цифровыми портами вместе с двумя красными ножками.<br>3. Если вместе с балкой вышел штифт, оставьте его в ней.
+**RU** · 1. При пустом захвате взрослый наклоняет робота и держит EV3 и мотор A до шага 196.<br>2. Помощник без перекоса снимает белую балку под цифровыми портами вместе с обеими красными ножками.<br>3. Если штифт вышел с балкой, оставьте его в ней.
 
-**DE** · 1. Bei leerem Greifer kippt ein Erwachsener den Roboter und hält ihn bis Schritt 196 am EV3 und an Motor A.<br>2. Ein Helfer zieht den weißen Balken unter den Zahlenanschlüssen mit den beiden roten Füßen gerade ab.<br>3. Kommt ein Stift mit, lass ihn im Balken stecken.
+**DE** · 1. Bei leerem Greifer kippt ein Erwachsener den Roboter und hält EV3 und Motor A bis Schritt 196.<br>2. Ein Helfer zieht den weißen Balken unter den Zahlenanschlüssen mit beiden roten Füßen gerade ab.<br>3. Bleibt ein Stift im Balken, lass ihn dort.
 
 <a id="step-195"></a>
 

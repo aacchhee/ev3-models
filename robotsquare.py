@@ -1,11 +1,13 @@
 """Twelve LEGO 31313 bonus builds in Robotsquare's collection."""
 
+from types import MappingProxyType
+
 from model_base import BASE, Mechanism, Model, rock, travel
 from robot import Robot, command
 
 
-class Rac3r(Robot):
-    """Steering is on A. The rear wheel pair only receives straight commands."""
+class SteeredPair(Robot):
+    """Small relative steering moves on A and a straight rear axle."""
 
     @command
     def steer(self, degrees):
@@ -14,6 +16,52 @@ class Rac3r(Robot):
     @command
     def drive(self, seconds=None, *, speed=25, degrees=None, rotations=None):
         super().drive(seconds, speed=speed, degrees=degrees, rotations=rotations)
+
+
+class Rac3r(SteeredPair):
+    """A turns the front wheels. Both rear motors run negative toward the cab."""
+
+    roles = dict(steering="A", left="B", right="C", infrared=4)
+    ratio = -1
+
+    def __init__(self):
+        super().__init__(self.roles["left"] + self.roles["right"])
+
+    @command
+    def mark_straight(self):
+        """Record the starting angle with both wheels on their marks."""
+        self.reset_motor_angle(self.roles["steering"])
+
+    @command
+    def steer_to(self, degrees=0):
+        """Use the steering mark established by mark_straight()."""
+        if type(degrees) is not int or abs(degrees) > 25:
+            raise ValueError("choose whole steering degrees from -25 to 25")
+        self.motor_to(self.roles["steering"], degrees, speed=12)
+
+    @command
+    def road_step(self, steering=0, *, reverse=0):
+        """One bounded driving interval. Match the inner rear wheel to the front angle."""
+        if type(steering) is not int or steering not in (-25, 0, 25):
+            raise ValueError("use the straight or one of the two marked steering positions")
+        # 12:20 gives up to 15° yaw. The outer rear wheel sets the speed.
+        turn = 16 if steering < 0 else -16 if steering > 0 else 0
+        if reverse not in (0, 1) or (reverse and steering):
+            raise ValueError("reverse only with straight steering")
+        Robot.drive(self, 0.16, speed=self._shaft_speed(-24 if reverse else 24), turn=turn)
+
+    def _bend(self, degrees, travel_degrees):
+        """From the straight mark, approach the return from the left to take up slack."""
+        angle = travel(degrees, 25)
+        length = travel(travel_degrees, 980)
+        self.mark_straight()
+        self.steer_to(degrees)
+        turn = round(16 * angle / 25) * (-1 if degrees > 0 else 1)
+        speed = 24 if travel_degrees > 0 else -24
+        Robot.drive(self, degrees=length, speed=self._shaft_speed(speed), turn=turn)
+        if degrees > 0:
+            self.steer_to(-12)
+        self.steer_to()
 
 
 class FrontFirst(Robot):
@@ -142,17 +190,28 @@ class Wack3m(Mechanism):
 
 
 class Sh3llGame(Mechanism):
+    """Empty setup checks. See robots/sh3ll-game/shuffle.py for the supervised game."""
+
+    roles = MappingProxyType(dict(lift="A", left_bar="B", right_bar="C", touch=1, infrared=4))
+
+    def _index(self, port):
+        # The cup trails the bar by about 57 degrees. Back away to park parallel.
+        self.motor(port, degrees=237, speed=8)
+        self.wait(0.2)
+        self.motor(port, degrees=57, speed=-8)
+        self.wait(0.25)
+
     @command
     def swap_left(self):
-        self.motor("B", degrees=180, speed=15)
+        self._index(self.roles["left_bar"])
 
     @command
     def swap_right(self):
-        self.motor("C", degrees=180, speed=15)
+        self._index(self.roles["right_bar"])
 
     @command
     def try_lift(self):
-        rock(self, "A", 15)
+        rock(self, self.roles["lift"], 15)
 
 
 class El3ctricGuitar(Mechanism):

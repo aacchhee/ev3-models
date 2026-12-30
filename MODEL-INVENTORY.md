@@ -6,10 +6,13 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 |---|---|---|
 | [BALANC3R](robots/balanc3r) | Original guide only | — |
 | [BOBB3E](robots/bobb3e) | Illustrated | [LDraw](cad/bonus/geometry/models/bobb3e/model.ldr) |
+| [Chebyshev Walker](robots/chebyshev-walker) | Illustrated | [LDraw](robots/chebyshev-walker/cad/model.ldr) |
+| [Chebyshev Wheelchair](robots/chebyshev-wheelchair) | Illustrated | [LDraw](robots/chebyshev-wheelchair/cad/model.ldr) |
 | [Color Sorter](robots/color-sorter) | Illustrated | [LDraw](cad/rovers/geometry/models/color-sorter/model.ldr) |
 | [Compact Bot](robots/compact-bot) | Illustrated | [LDraw](cad/lessons/geometry/models/compact-bot/model.ldr) |
 | [COR3](robots/cor3) | Illustrated | [LDraw](cad/classroom/geometry/models/cor3/model.ldr) |
 | [CyberBot](robots/cyberbot) | Illustrated | [LDraw](cad/lessons/geometry/models/cyberbot/model.ldr) |
+| [Desert Walker](robots/desert-walker) | Illustrated | [LDraw](cad/animals/geometry/models/fll-416/model.ldr) |
 | [DINOR3X](robots/dinor3x) | Illustrated | [LDraw](cad/bonus/geometry/models/dinor3x/model.ldr) |
 | [Discovery](robots/discovery) | Illustrated | [LDraw](cad/lessons/geometry/models/discovery/assembly.ldr) |
 | [DomaBot](robots/domabot) | Original guide only | — |
@@ -39,7 +42,10 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [HOMI3](robots/homi3) | Illustrated | — |
 | [I'm Possible Too](robots/im-possible-too) | Illustrated | [LDraw](cad/lessons/geometry/models/im-possible-too/model.ldr) |
 | [KRAZ3](robots/kraz3) | Illustrated | [LDraw](cad/bonus/geometry/models/kraz3/model.ldr) |
+| [Low Tower Crane](robots/low-tower-crane) | Illustrated | [LDraw](cad/machines/geometry/models/fll-576/model.ldr) |
 | [MR. B3AM](robots/mr-b3am) | Illustrated | [LDraw](cad/bonus/geometry/models/mr-b3am/model.ldr) |
+| [Never Ending Game](robots/ev3ram-never-ending-game) | Illustrated | [LDraw](cad/licensed/geometry/models/ev3ram-never-ending-game/model.ldr) |
+| [Never Ending Game · Core](robots/ev3ram-never-ending-game-core) | Illustrated | [LDraw](cad/licensed/geometry/models/ev3ram-never-ending-game-core/model.ldr) |
 | [NXT Camp Bot](robots/nxt-camp-bot) | Illustrated | [LDraw](cad/lessons/geometry/models/nxt-camp-bot/model.ldr) |
 | [NXT Driving Base](robots/nxt-driving-base) | Illustrated | [LDraw](cad/lessons/geometry/models/nxt-driving-base/model.ldr) |
 | [NXT Rov3r](robots/nxt-rov3r) | Illustrated | — |
@@ -63,9 +69,13 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [SH3LL Game](robots/sh3ll-game) | Illustrated | [LDraw](cad/bonus/geometry/models/sh3ll-game/model.ldr) |
 | [Simple SuGo Bot](robots/simple-sugo) | Illustrated | — |
 | [Simple SuGO with standard parts](robots/simple-sugo-standard) | Illustrated | [LDraw](cad/variants/simple-sugo-standard/model.ldr) |
+| [Six-foot Crawler](robots/six-foot-crawler) | Illustrated | [LDraw](cad/animals/geometry/models/fll-372/model.ldr) |
 | [SPIK3R](robots/spik3r) | Illustrated | [LDraw](cad/bonus/geometry/models/spik3r/model.ldr) |
+| [Spirograph](robots/spirograph) | Illustrated | [LDraw](robots/spirograph/cad/model.ldr) |
+| [Three-axis Grabber](robots/three-axis-grabber) | Illustrated | [LDraw](cad/animals/geometry/models/fll-715/model.ldr) |
 | [TRACK3R](robots/track3r) | Illustrated | [LDraw](cad/lessons/geometry/models/track3r/model.ldr) |
 | [Triple Torque](robots/triple-torque) | Illustrated | [LDraw](cad/lessons/geometry/models/triple-torque/model.ldr) |
+| [Trunk Lifter](robots/trunk-lifter) | Illustrated | [LDraw](cad/animals/geometry/models/fll-674/model.ldr) |
 | [Upright Rover, one core set](robots/upright-rover-core) | Illustrated | [LDraw](cad/variants/upright-rover-core/model.ldr) |
 | [WACK3M](robots/wack3m) | Illustrated | [LDraw](cad/bonus/geometry/models/wack3m/model.ldr) |
 | [Wytch3](robots/wytch3) | Illustrated | [LDraw](cad/classroom/geometry/models/wytch3/model.ldr) |

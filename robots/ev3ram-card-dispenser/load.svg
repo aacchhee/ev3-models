@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480">
+<title>EV3 · 57 × 88 mm · 216 + 218</title>
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#008152"/></marker>
+<style>text{font:20px sans-serif;fill:#182d43}.a{stroke:#008152;stroke-width:4;fill:none;marker-end:url(#arr)}.b{stroke:#286fc4;stroke-width:6}.c{fill:#203449}.f{fill:#e9973f}</style>
+<g id="base"><path class="c" d="M15 208V101H84L56 130H31V208Z"/><rect x="51" y="211" width="245" height="9" class="f"/><circle cx="338" cy="248" r="37" class="c"/><rect x="336" y="151" width="6" height="52" class="f"/></g></defs>
+<rect width="900" height="480" fill="white"/>
+<g transform="translate(20 30)"><use href="#base"/><text x="15" y="23">6a · 45°</text><text x="0" y="90">216 + 218</text><path class="b" d="M100 207L318 -11"/><path class="a" d="M112 185H36"/><text x="336" y="70">D</text></g>
+<g transform="translate(464 30)"><use href="#base"/><text x="15" y="23">6b</text><path d="M23 207L241 -11" stroke="#286fc4" stroke-dasharray="7 6" stroke-width="3"/><path class="a" d="M218 50 Q297 77 310 185"/><path d="M23 207H331" class="b"/><text x="144" y="242">2 mm</text><path class="a" d="M210 237L331 211"/></g>
+<g transform="translate(32 312)"><text x="4" y="23">6c · 1 + 2</text><rect class="f" x="307" y="8" width="9" height="98"/><rect class="c" x="210" y="136" width="200" height="20" rx="10"/><rect x="35" y="112" width="307" height="22" fill="#286fc4"/><rect x="12" y="87" width="295" height="22" fill="#72aedc"/><path class="a" d="M158 60H295"/><text x="345" y="108">1 mm</text></g>
+<g transform="translate(477 315)"><text x="0" y="20">7 · ±8°</text><path d="M8 81H380" stroke="#687987" stroke-dasharray="5 5"/><circle cx="8" cy="81" r="5" class="c"/>
+<g transform="translate(8 81)"><g id="lane" transform="rotate(8)"><path d="M0 0H355" stroke="#286fc4" stroke-width="2"/><rect x="272" y="-24" width="74" height="48" fill="#d2eaff" stroke="#286fc4"/><path class="a" d="M136 0H260"/><rect x="346" y="-25" width="8" height="50" class="c"/></g><use href="#lane" transform="scale(1 -1)"/></g><text x="144" y="24">405 mm</text></g></svg>
