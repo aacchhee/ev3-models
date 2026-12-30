@@ -7,7 +7,7 @@ import sys
 
 from examples import classroom, control, cube
 from examples.catalog import DEMOS, REMOTE, STICKERS, ir
-from examples.encoder_samples import encoder_counts
+from examples.encoder_samples import encoder_counts, rac3r_travel
 from models import (BONUS_MODELS, BUILDERS, COMMUNITY_PROFILES, EXAMPLE_PROFILES, FLL_MODELS, KINDS,
                     PROFILES, STANDARD_MODELS)
 from outcomes import Result
@@ -20,7 +20,7 @@ COLLECTIONS = {"sets": STANDARD_MODELS, "ev3dev2": EXAMPLE_PROFILES,
                "builders": BUILDERS,
                "community": {**COMMUNITY_PROFILES, **BONUS_MODELS, **FLL_MODELS},
                "ev3lessons": COMMUNITY_PROFILES, "robotsquare": BONUS_MODELS, "fllcasts": FLL_MODELS}
-SINGLE_KEY = {"wytch3", "porter", "flipper-sumo", "rac3r", "robodoz3r", "bobb3e", "kraz3"}
+SINGLE_KEY = {"wytch3", "flipper-sumo", "rac3r", "robodoz3r", "bobb3e", "kraz3"}
 
 
 @dataclass
@@ -37,6 +37,7 @@ def replay(name, *, keys=None, jog=None):
     lesson = classroom.jog(*jog) if jog else demo.lesson()
     image, status, files = lesson.compile(), bytearray(4), {}
     inputs = demo.inputs
+    feedback = demo.encoder_travel
     if keys is not None:
         if not 1 <= len(keys) <= 10 or any(type(k) is not int or k not in range(12) for k in keys):
             raise ValueError("expected one to ten remote codes from 0 through 11")
@@ -46,7 +47,11 @@ def replay(name, *, keys=None, jog=None):
         elif name in SINGLE_KEY:
             if len(keys) != 1:
                 raise ValueError(f"{name} takes one remote code")
-            inputs = {**inputs, **ir(keys)}
+            if name == "rac3r":
+                feedback = rac3r_travel(keys[0])
+                inputs = ir((0,) + tuple(keys) * 24 + (0,))
+            else:
+                inputs = {**inputs, **ir(keys)}
         elif name == "balance-remote":
             inputs = {**inputs, **ir(tuple(key for key in padded for _ in range(6)))}
         else:
@@ -56,7 +61,7 @@ def replay(name, *, keys=None, jog=None):
         "ABCD".index(p): KINDS[role][0] for p, role in model.wiring.items() if p in "ABCD"
     }
     events = trace(image, inputs=inputs, buttons=demo.buttons, mask=lesson.motor_mask, motor_types=types,
-                   reply=status, files=files, busy_ticks=None, counts=encoder_counts(demo.encoder_travel))
+                   reply=status, files=files, busy_ticks=None, counts=encoder_counts(feedback))
     if status[3] != Result.DONE:
         raise ValueError(f"{name} step {status[1]} failed with code {status[3]}")
     data = decode(files[LOG_PATH]) if files else None

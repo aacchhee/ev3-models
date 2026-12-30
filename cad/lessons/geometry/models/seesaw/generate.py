@@ -171,6 +171,29 @@ def open_battery(job):
     return n, file, eye, [*old, *([p, 0, at, m] if p == "933c01" else [p, c, at, m] for p, c, at, m in [body, *ends]), lid], len(old), new, arrows, near
 
 
+def arm_options(source, file):
+    """Rotate the two links to the other intersection of the elbow circles."""
+    right = [parts[i-1] for i in (15, 16, 65, 66, 67, 68, 69)]
+    shoulder, hand, elbow = [np.array(right[i][2]) for i in (1, 3, 5)]
+    span = hand[1:] - shoulder[1:]
+    arm = elbow[1:] - shoulder[1:]
+    low = shoulder[1:] + 2 * span * (arm @ span) / (span @ span) - arm
+    wrong = right[:4]
+    for row, joint in zip(right[4:], (shoulder, hand, hand)):
+        part, colour, point, turn = row
+        dy, dz = elbow[1:] - joint[1:]
+        ly, lz = low - joint[1:]
+        angle = np.arctan2(lz, ly) - np.arctan2(dz, dy)
+        c, s = np.cos(angle), np.sin(angle)
+        rot = np.array([[1, 0, 0], [0, c, -s], [0, s, c]])
+        wrong.append([part, colour, (joint+rot@(point-joint)).tolist(),
+                      (rot @ np.reshape(turn, (3, 3))).ravel().tolist()])
+    files = [file.with_name(f"seesaw-step-22-{i}.png") for i in range(2)]
+    sheets.render([[str(path), [-1, -.075, .15], rows, 0, True, [], False, [], None, 510]
+                   for path, rows in zip(files, (right, wrong))], source)
+    return sheets.compare(*files)
+
+
 def draw(folder, output, only):
     import prepare
     plan = step_plan()
@@ -216,6 +239,8 @@ def draw(folder, output, only):
     for job in jobs:
         step, file = plan[job[0]-1], output / "steps" / job[1]
         panels = details(step, file, source) if "closeups" in step else []
+        if job[0] == 22:
+            panels.extend(arm_options(source, file))
         if step.get("cells"):
             from battery_detail import cells
             wide = step.get("size", 620)

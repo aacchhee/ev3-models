@@ -1,0 +1,1171 @@
+{
+ "name": "Never Ending Game",
+ "designer": "EV3 Robots and More",
+ "kit": 31313,
+ "lesson": "ev3ram-never-ending-game",
+ "ports": {
+  "A": "medium",
+  "1": "touch"
+ },
+ "optional": "",
+ "boxed": true,
+ "credit": [
+  "© 2014-2020 EV3 robots and more · EV3 Robots and More · © Copyright 2018 · Redrawn by Brick Studio. New step layout and lead routes. · LDraw.org CC BY 2.0 / 4.0 · CC BY-NC-SA 4.0",
+  "© 2014-2020 EV3 robots and more · EV3 Robots and More · © Copyright 2018 · Tegnet på nytt av Brick Studio. Nye trinn og kabelveier. · LDraw.org CC BY 2.0 / 4.0 · CC BY-NC-SA 4.0",
+  "© 2014-2020 EV3 robots and more · EV3 Robots and More · © Copyright 2018 · Перерисовано Brick Studio. Новые шаги и прокладка кабелей. · LDraw.org CC BY 2.0 / 4.0 · CC BY-NC-SA 4.0",
+  "© 2014-2020 EV3 robots and more · EV3 Robots and More · © Copyright 2018 · Neu gezeichnet von Brick Studio. Neue Schritte und Kabelwege. · LDraw.org CC BY 2.0 / 4.0 · CC BY-NC-SA 4.0"
+ ],
+ "use": [
+  [
+   "Before you switch on, check both cables and turn the arm by hand.",
+   "Sjekk begge kablene og drei armen for hånd før du slår på.",
+   "До включения проверьте оба провода и поверните плечо рукой.",
+   "Prüfe vor dem Einschalten beide Kabel und drehe den Arm von Hand."
+  ],
+  [
+   "Select a .py file under Model files. In Brick Studio choose Open code. Press and release the centre button to start. Press it again to stop.",
+   "Velg en .py-fil under Modellfiler. Velg Åpne kode i Brick Studio. Trykk på midtknappen og slipp for å starte. Trykk igjen for å stoppe.",
+   "Выберите файл .py в разделе «Файлы модели». В Brick Studio нажмите «Открыть код». Нажмите и отпустите центральную кнопку для запуска. Нажмите снова для остановки.",
+   "Wähle unter Modelldateien eine .py-Datei. Wähle in Brick Studio Code öffnen. Zum Start die Mitteltaste drücken und loslassen. Zum Stoppen erneut drücken."
+  ],
+  [
+   "plain.py • Park the arm as drawn. Tap and withdraw your finger. Stop if the lever binds before 88°.",
+   "plain.py • Still armen som vist. Trykk kort og fjern fingeren. Stopp hvis spaken kiler seg før 88°.",
+   "plain.py • Поставьте рычаг как на рисунке. Нажмите и сразу уберите палец. При заедании до 88° остановитесь.",
+   "plain.py • Arm wie gezeigt parken. Kurz tippen und Finger wegnehmen. Bei Klemmen vor 88° abbrechen."
+  ],
+  [
+   "moods.py • Quick, slow, hesitant, annoyed. Hesitation pauses at 48°. A low tone announces the last mood.",
+   "moods.py • Rask, langsom, nølende, irritert. Armen nøler ved 48°. En dyp tone varsler siste humør.",
+   "moods.py • Быстро, медленно, нерешительно, сердито. Пауза при 48° означает сомнение. Низкий тон означает раздражение.",
+   "moods.py • Schnell, langsam, zögerlich, verärgert. Bei 48° zögert der Arm. Ein tiefer Ton kündigt den letzten Zustand an."
+  ],
+  [
+   "Set zero with the arm horizontal and pointing away from the EV3. Turn it upwards by hand. Stop if it rubs, flexes the base or fails to reset the lever within 88°.",
+   "Legg armen vannrett ut fra EV3 i nullstilling. Drei den opp for hånd. Stopp hvis den subber, bøyer sokkelen eller ikke tilbakestiller spaken innen 88°.",
+   "В нулевом положении направьте плечо горизонтально от EV3. Поверните его рукой вверх. Остановитесь при трении, изгибе основания или если рычаг не возвращается за 88°.",
+   "Richte den Arm in der Nullstellung waagerecht vom EV3 weg. Drehe ihn von Hand nach oben. Halte bei Reibung, Verformung des Sockels oder fehlender Rückstellung innerhalb von 88° an."
+  ],
+  [
+   "The blue lead joins A to the motor. The orange lead joins 1 to the switch. Each pair of close-ups shows the two ends of one 25 cm cable.",
+   "Den blå kabelen kobler A til motoren. Den oransje kobler 1 til bryteren. Hvert bildepar viser begge ender av én kabel på 25 cm.",
+   "Синий кабель соединяет A с мотором, оранжевый соединяет 1 с датчиком касания. Каждая пара крупных планов показывает оба конца одного кабеля 25 см.",
+   "Die blaue Leitung verbindet A mit dem Motor, die orangefarbene 1 mit dem Taster. Jedes Bildpaar zeigt die beiden Enden desselben 25-cm-Kabels."
+  ],
+  [
+   "Time four returns. Which mood can you recognise with the sound off?",
+   "Ta tiden på fire returer. Hvilket humør kjenner du igjen uten lyd?",
+   "Засеките четыре возврата. Какое настроение вы узнаете без звука?",
+   "Miss vier Rückläufe. Welche Stimmung erkennst du ohne Ton?"
+  ]
+ ],
+ "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "steps": [
+  {
+   "text": [
+    "Match the coloured parts to the picture.",
+    "Legg de fargede delene som vist.",
+    "Расположите цветные детали по рисунку.",
+    "Lege die farbigen Teile wie im Bild an."
+   ],
+   "parts": "32524-0:1",
+   "chapter": [
+    "Base",
+    "Sokkel",
+    "Основание",
+    "Sockel"
+   ]
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn fra oversiden.",
+    "Вставьте сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "2780-0:2"
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn fra oversiden.",
+    "Вставьте сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "32523-0:2",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn fra oversiden.",
+    "Вставьте сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "6558-1:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn fra oversiden.",
+    "Вставьте сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "43093-1:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn fra oversiden.",
+    "Вставьте сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "6558-1:2",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn fra oversiden.",
+    "Вставьте сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "60483-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn fra oversiden.",
+    "Вставьте сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "43093-1:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Build the 7L switch support separately.",
+    "Bygg bryterfestet på 7L separat.",
+    "Соберите опору датчика 7L отдельно.",
+    "Baue den 7L-Schalterträger getrennt."
+   ],
+   "parts": "32524-0:1",
+   "chapter": [
+    "Switch",
+    "Bryter",
+    "Выключатель",
+    "Schalter"
+   ]
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn fra oversiden.",
+    "Вставьте сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "2780-0:1"
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn fra oversiden.",
+    "Вставьте сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "6558-1:2",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn fra oversiden.",
+    "Вставьте сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "2780-0:1"
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn fra oversiden.",
+    "Вставьте сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "6558-1:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn fra oversiden.",
+    "Вставьте сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "95648-15:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn fra oversiden.",
+    "Вставьте сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "43093-1:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn fra oversiden.",
+    "Вставьте сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "32523-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn fra oversiden.",
+    "Вставьте сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "32009-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Lower the whole support onto the three pins of the base.",
+    "Senk hele festet på de tre pinnene i sokkelen.",
+    "Опустите опору на три штифта основания.",
+    "Senke den Träger auf die drei Stifte am Sockel."
+   ],
+   "parts": "",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Build the lever frame separately.",
+    "Bygg spakrammen separat.",
+    "Соберите раму рычага отдельно.",
+    "Baue den Hebelrahmen separat."
+   ],
+   "parts": "64179-71:1"
+  },
+  {
+   "text": [
+    "Hold a half bush inside the frame, in line with the centre holes.",
+    "Hold en halvbøssing inne i rammen på linje med midthullene.",
+    "Внутри рамы удерживайте полувтулку напротив центральных отверстий.",
+    "Halte eine halbe Buchse innen vor die mittleren Löcher."
+   ],
+   "parts": "32123a-14:1"
+  },
+  {
+   "text": [
+    "Slide the 3L axle through the near rail, yellow half bush and far rail.\nKeep its tail flush with the bush. Leave 4 mm to the far rail.",
+    "Skyv 3L-akselen gjennom nærmeste rammeside, gul halvbøssing og motsatt rammeside.\nLa enden flukte med bøssingen. La det være 4 mm til motsatt rammeside.",
+    "Проденьте ось 3L через ближнюю стенку, жёлтую полувтулку и дальнюю стенку.\nВыставьте торец заподлицо с ней. Оставьте до дальней стенки 4 мм.",
+    "Schiebe die 3L-Achse durch den nahen Steg, die gelbe Halbbuchse und den fernen Steg.\nDas Ende schließt bündig ab. Halte 4 mm Abstand zum gegenüberliegenden Rahmensteg."
+   ],
+   "parts": "4519-71:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Вставьте слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "32062-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Start inside the frame and press the bush onto the short red axle.",
+    "Trykk bøssingen på den korte røde akselen fra innsiden.",
+    "Изнутри рамы наденьте втулку на короткую красную ось.",
+    "Drücke die Buchse von innen auf die kurze rote Achse."
+   ],
+   "parts": "32123a-14:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Вставьте слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "32123a-14:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from below.",
+    "Sett inn fra undersiden.",
+    "Вставьте снизу.",
+    "Von unten einsetzen."
+   ],
+   "parts": "2780-0:2"
+  },
+  {
+   "text": [
+    "Fit from below.",
+    "Sett inn fra undersiden.",
+    "Вставьте снизу.",
+    "Von unten einsetzen."
+   ],
+   "parts": "41239-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn fra oversiden.",
+    "Вставьте сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "2780-0:2"
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn fra oversiden.",
+    "Вставьте сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "32524-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Slide in the frame from the motor side. Seat the free end in the red button.\nThe yellow bush faces the lever. Check the 4 mm gap again.",
+    "Skyv rammen inn fra motorsiden. Før den frie enden inn i den røde knappen.\nDen gule bøssingen vender mot spaken. Sjekk avstanden på 4 mm igjen.",
+    "Надвиньте раму со стороны мотора. Вставьте свободный конец в красную кнопку.\nЖёлтая втулка обращена к рычагу. Снова проверьте зазор 4 мм.",
+    "Schiebe den Rahmen von der Motorseite ein. Führe das freie Ende in die rote Taste.\nDie gelbe Buchse zeigt zum Hebel. Prüfe die 4 mm Abstand erneut."
+   ],
+   "parts": "",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn fra oversiden.",
+    "Вставьте сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "2780-0:2"
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn fra oversiden.",
+    "Вставьте сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "60484-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn fra oversiden.",
+    "Вставьте сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "2780-0:1"
+  },
+  {
+   "text": [
+    "Fit from the front.",
+    "Sett inn fra forsiden.",
+    "Вставьте спереди.",
+    "Von vorne einsetzen."
+   ],
+   "parts": "2780-0:2"
+  },
+  {
+   "text": [
+    "Fit from the front.",
+    "Sett inn fra forsiden.",
+    "Вставьте спереди.",
+    "Von vorne einsetzen."
+   ],
+   "parts": "60484-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Insert just the black pin from the back. Stop at its collar.",
+    "Sett bare den svarte pinnen inn bakfra til kragen.",
+    "Вставьте сзади только чёрный штифт до буртика.",
+    "Stecke nur den schwarzen Stift von hinten bis zum Bund ein."
+   ],
+   "parts": "2780-0:1"
+  },
+  {
+   "text": [
+    "Slide the T-beam onto the pin. Hold the two free holes in line.",
+    "Skyv T-bjelken på pinnen. Hold de to frie hullene på linje.",
+    "Наденьте Т-балку на штифт. Совместите два свободных отверстия.",
+    "Schiebe den T-Balken auf den Stift. Halte die zwei freien Löcher in Flucht."
+   ],
+   "parts": "60484-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit the black pin in the middle. Insert the blue pin long end first.\nSeat both collars against the back of the T-beam.",
+    "Sett den svarte pinnen i midten. Før den lange enden av den blå inn først.\nLegg begge kragene mot baksiden av T-bjelken.",
+    "Вставьте чёрный штифт в середину, синий — длинным концом вперёд.\nОба буртика должны касаться Т-балки сзади.",
+    "Setze den schwarzen Stift mittig ein. Stecke den blauen mit dem langen Ende zuerst ein.\nBeide Bünde liegen hinten am T-Balken an."
+   ],
+   "parts": "2780-0:1 6558-1:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "On the table, point the long end up.",
+    "Legg spaken på bordet med den lange enden opp.",
+    "На столе направьте длинное плечо вверх.",
+    "Richte auf dem Tisch das lange Ende nach oben."
+   ],
+   "parts": "32525-4:1"
+  },
+  {
+   "text": [
+    "Fit from the back.",
+    "Sett inn fra baksiden.",
+    "Вставьте сзади.",
+    "Von hinten einsetzen."
+   ],
+   "parts": "43093-1:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the back.",
+    "Sett inn fra baksiden.",
+    "Вставьте сзади.",
+    "Von hinten einsetzen."
+   ],
+   "parts": "32184-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Start the 9L axle through the first support. Stop just inside the frame.",
+    "Før 9L-akselen gjennom første feste. Stopp rett innenfor rammen.",
+    "Вставьте ось 9L в первую опору. Остановитесь у внутренней стенки.",
+    "Führe die 9L-Achse durch die erste Stütze. Halte direkt innen an."
+   ],
+   "parts": "60485-71:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Add one bush at a time. Advance the axle 1L through each bush.",
+    "Sett på én bøssing om gangen. Skyv akselen 1L gjennom hver.",
+    "Добавляйте втулки по одной. Продвигайте ось на 1L через каждую.",
+    "Lege die Buchsen einzeln ein. Schiebe die Achse jeweils um 1L weiter."
+   ],
+   "parts": "3713-71:1 3713-4:2",
+   "detail": 3
+  },
+  {
+   "text": [
+    "Lower the short end between the stops. Slide the axle through both lever pieces.",
+    "Senk den korte enden mellom stoppene. Skyv akselen gjennom begge spakdelene.",
+    "Опустите короткий конец между упорами. Проденьте ось через обе детали рычага.",
+    "Senke das kurze Ende zwischen die Anschläge. Schiebe die Achse durch beide Hebelteile."
+   ],
+   "parts": "",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Add the last two bushes one by one. Push through the far support until both ends are flush. Check the lever swings freely.",
+    "Legg i de to siste bøssingene én etter én. Skyv gjennom siste feste til endene flukter. Sjekk at spaken går fritt.",
+    "По очереди добавьте две втулки. Протолкните ось через вторую опору заподлицо. Проверьте свободный ход рычага.",
+    "Setze die letzten beiden Buchsen einzeln ein. Schiebe die Achse bündig durch die zweite Stütze. Prüfe den freien Hebelweg."
+   ],
+   "parts": "3713-4:1 3713-71:1",
+   "detail": 2
+  },
+  {
+   "text": [
+    "Fit from below.",
+    "Sett inn fra undersiden.",
+    "Вставьте снизу.",
+    "Von unten einsetzen."
+   ],
+   "parts": "2780-0:2"
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn fra oversiden.",
+    "Вставьте сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "64179-71:1",
+   "chapter": [
+    "Deck",
+    "Plattform",
+    "Площадка",
+    "Plattform"
+   ],
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn fra oversiden.",
+    "Вставьте сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "2780-0:3"
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn fra oversiden.",
+    "Вставьте сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "2780-0:1"
+  },
+  {
+   "text": [
+    "Insert the black pin from the front up to its collar.",
+    "Sett inn den svarte pinnen forfra til kragen.",
+    "Вставьте чёрный штифт спереди до буртика.",
+    "Stecke den schwarzen Stift von vorn bis zum Bund ein."
+   ],
+   "parts": "2780-0:1"
+  },
+  {
+   "text": [
+    "Press the red connector onto the exposed end. Face its cross hole up.",
+    "Trykk den røde koblingen på den frie enden. Vend krysshullet opp.",
+    "Наденьте красный соединитель на выступающий конец. Крестовое отверстие направьте вверх.",
+    "Drücke den roten Verbinder auf das freie Ende. Das Kreuzloch zeigt nach oben."
+   ],
+   "parts": "32013-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn fra oversiden.",
+    "Вставьте сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "43093-1:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn fra oversiden.",
+    "Вставьте сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "41239-0:2",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn fra oversiden.",
+    "Вставьте сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "2780-0:3"
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn fra oversiden.",
+    "Вставьте сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "2780-0:3"
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn fra oversiden.",
+    "Вставьте сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "2780-0:3"
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn fra oversiden.",
+    "Вставьте сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "2780-0:3"
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn fra oversiden.",
+    "Вставьте сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "2780-0:1"
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn fra oversiden.",
+    "Вставьте сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "32316-0:3",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn fra oversiden.",
+    "Вставьте сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "32316-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn fra oversiden.",
+    "Вставьте сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "32523-0:2",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Work on the table. Insert two black pins from the back of this panel.",
+    "Arbeid på bordet. Sett inn to svarte pinner fra baksiden av panelet.",
+    "На столе вставьте два чёрных штифта с обратной стороны панели.",
+    "Setze am Tisch zwei schwarze Stifte von hinten in die Verkleidung ein."
+   ],
+   "parts": "64683-15:1 2780-0:2"
+  },
+  {
+   "text": [
+    "Slide the second panel onto both pins. Keep the pair off the base.",
+    "Skyv det andre panelet inn på begge pinnene. Hold paret utenfor sokkelen.",
+    "Наденьте вторую панель на оба штифта. Пока не ставьте панели на основание.",
+    "Schiebe die zweite Verkleidung auf beide Stifte. Lass das Paar noch auf dem Tisch."
+   ],
+   "parts": "64391-15:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Lower both panels together onto the upright pins.",
+    "Senk begge panelene samtidig på de loddrette pinnene.",
+    "Опустите обе панели вместе на вертикальные штифты.",
+    "Drücke beide Verkleidungen zusammen auf die senkrechten Stifte."
+   ],
+   "parts": "",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from below.",
+    "Sett inn fra undersiden.",
+    "Вставьте снизу.",
+    "Von unten einsetzen."
+   ],
+   "parts": "32316-0:1",
+   "chapter": [
+    "Motor",
+    "Motor",
+    "Мотор",
+    "Motor"
+   ],
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn fra oversiden.",
+    "Вставьте сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "2780-0:2"
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn fra oversiden.",
+    "Вставьте сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "40490-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn fra oversiden.",
+    "Вставьте сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "6558-1:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from below.",
+    "Sett inn fra undersiden.",
+    "Вставьте снизу.",
+    "Von unten einsetzen."
+   ],
+   "parts": "2780-0:1"
+  },
+  {
+   "text": [
+    "Fit from below.",
+    "Sett inn fra undersiden.",
+    "Вставьте снизу.",
+    "Von unten einsetzen."
+   ],
+   "parts": "32523-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn fra oversiden.",
+    "Вставьте сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "6558-1:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn fra oversiden.",
+    "Вставьте сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "32523-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn fra oversiden.",
+    "Вставьте сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "2780-0:1"
+  },
+  {
+   "text": [
+    "On the table, point the axle stop to the rear.\nLeave this loose until the next step.",
+    "Legg akselen med stopperen bakover.\nHold delen løs til neste trinn.",
+    "Направьте упор оси назад.\nДо следующего шага не закрепляйте деталь.",
+    "Lege die Achse mit dem Anschlag nach hinten hin.\nLass das Teil bis zum nächsten Schritt lose."
+   ],
+   "parts": "55013-72:1"
+  },
+  {
+   "text": [
+    "Fit from the front.",
+    "Sett inn fra forsiden.",
+    "Вставьте спереди.",
+    "Von vorne einsetzen."
+   ],
+   "parts": "32316-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the front.",
+    "Sett inn fra forsiden.",
+    "Вставьте спереди.",
+    "Von vorne einsetzen."
+   ],
+   "parts": "32039-71:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the front.",
+    "Sett inn fra forsiden.",
+    "Вставьте спереди.",
+    "Von vorne einsetzen."
+   ],
+   "parts": "32123a-14:2",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the front.",
+    "Sett inn fra forsiden.",
+    "Вставьте спереди.",
+    "Von vorne einsetzen."
+   ],
+   "parts": "59443-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the front.",
+    "Sett inn fra forsiden.",
+    "Вставьте спереди.",
+    "Von vorne einsetzen."
+   ],
+   "parts": "4519-71:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Вставьте слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "32062-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Вставьте слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "59443-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Вставьте слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "32062-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Вставьте слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "32192-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Match the coloured parts to the picture.",
+    "Legg de fargede delene som vist.",
+    "Расположите цветные детали по рисунку.",
+    "Lege die farbigen Teile wie im Bild an."
+   ],
+   "parts": "32062-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Match the coloured parts to the picture.",
+    "Legg de fargede delene som vist.",
+    "Расположите цветные детали по рисунку.",
+    "Lege die farbigen Teile wie im Bild an."
+   ],
+   "parts": "32192-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn fra oversiden.",
+    "Вставьте сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "43093-1:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn fra oversiden.",
+    "Вставьте сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "32013-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the front.",
+    "Sett inn fra forsiden.",
+    "Вставьте спереди.",
+    "Von vorne einsetzen."
+   ],
+   "parts": "44294-71:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the front.",
+    "Sett inn fra forsiden.",
+    "Вставьте спереди.",
+    "Von vorne einsetzen."
+   ],
+   "parts": "32184-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the front.",
+    "Sett inn fra forsiden.",
+    "Вставьте спереди.",
+    "Von vorne einsetzen."
+   ],
+   "parts": "42003-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the front.",
+    "Sett inn fra forsiden.",
+    "Вставьте спереди.",
+    "Von vorne einsetzen."
+   ],
+   "parts": "32184-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the front.",
+    "Sett inn fra forsiden.",
+    "Вставьте спереди.",
+    "Von vorne einsetzen."
+   ],
+   "parts": "42003-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the front.",
+    "Sett inn fra forsiden.",
+    "Вставьте спереди.",
+    "Von vorne einsetzen."
+   ],
+   "parts": "32184-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Assemble the second arm separately. Match the first bend.",
+    "Bygg den andre armen separat med samme vinkel.",
+    "Соберите второе плечо отдельно с тем же изгибом.",
+    "Baue den zweiten Arm getrennt mit dem gleichen Knick."
+   ],
+   "parts": "32039-71:1"
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Вставьте слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "32062-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Вставьте слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "59443-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Вставьте слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "32062-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Вставьте слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "32192-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Match the coloured parts to the picture.",
+    "Legg de fargede delene som vist.",
+    "Расположите цветные детали по рисунку.",
+    "Lege die farbigen Teile wie im Bild an."
+   ],
+   "parts": "32062-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Match the coloured parts to the picture.",
+    "Legg de fargede delene som vist.",
+    "Расположите цветные детали по рисунку.",
+    "Lege die farbigen Teile wie im Bild an."
+   ],
+   "parts": "32192-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn fra oversiden.",
+    "Вставьте сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "43093-1:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn fra oversiden.",
+    "Вставьте сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "32013-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Slide both ends onto the open axles together.",
+    "Skyv begge endene inn på de åpne akslene samtidig.",
+    "Одновременно наденьте оба конца на открытые оси.",
+    "Schiebe beide Enden zugleich auf die freien Achsen."
+   ],
+   "parts": "",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Seat the bearing beam on both pins. Support the free axle end.",
+    "Trykk lagerbjelken på begge pinnene. Støtt den frie akselenden.",
+    "Наденьте балку на оба штифта. Поддерживайте ось.",
+    "Setze den Lagerbalken auf beide Stifte. Stütze das freie Achsende."
+   ],
+   "parts": "",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Move the motor in from the arm end, 1L ahead of the axle.\nSlide it back 1L onto the axle. Keep the arm level.",
+    "Før motoren inn fra armsiden, 1L foran akselen.\nSkyv den 1L bakover på akselen. Hold armen vannrett.",
+    "Подведите мотор со стороны рычага на 1L перед осью.\nСдвиньте мотор назад на 1L на ось. Держите рычаг горизонтально.",
+    "Führe den Motor von der Armseite her 1L vor der Achse ein.\nSchiebe ihn 1L zurück auf die Achse. Halte den Arm waagerecht."
+   ],
+   "parts": "99455-15:1",
+   "detail": 2
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn fra oversiden.",
+    "Вставьте сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "4519-71:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn fra oversiden.",
+    "Вставьте сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "2780-0:2"
+  },
+  {
+   "text": [
+    "Fit the rechargeable pack or six AA cells.\nLower the EV3 evenly onto both rows of pins.",
+    "Sett inn batteripakken eller seks AA-batterier.\nSenk EV3 jevnt ned på begge pinnerekkene.",
+    "Установите аккумулятор или шесть батареек AA.\nРовно опустите EV3 на оба ряда штифтов.",
+    "Setze den Akku oder sechs AA-Zellen ein.\nDrücke den EV3 gleichmäßig auf beide Stiftreihen."
+   ],
+   "parts": "95646-15:1",
+   "detail": 2
+  },
+  {
+   "text": [
+    "25 cm to A. Keep the latch clear.\nKeep the loop outside the end of the base, away from the arm. Leave the clips facing out.",
+    "25 cm til A. Hold låsefliken fri.\nHold løkken utenfor enden av basen og unna armen. La låsetappene vende ut.",
+    "Кабель 25 см в порт A. Оставьте доступ к защёлке.\nОставьте петлю за торцом основания, вдали от рычага. Защёлки должны быть доступны.",
+    "25 cm an A. Lass die Rastnase frei.\nHalte die Schlaufe außen am Sockelende vom Arm fern. Lass die Laschen frei."
+   ],
+   "parts": "11145-0:1",
+   "chapter": [
+    "Leads",
+    "Kabler",
+    "Кабели",
+    "Kabel"
+   ],
+   "detail": 2
+  },
+  {
+   "text": [
+    "25 cm to 1. Keep the latch clear.\nKeep the loop outside the end of the base, away from the arm. Leave the clips facing out.",
+    "25 cm til 1. Hold låsefliken fri.\nHold løkken utenfor enden av basen og unna armen. La låsetappene vende ut.",
+    "Кабель 25 см в порт 1. Оставьте доступ к защёлке.\nОставьте петлю за торцом основания, вдали от рычага. Защёлки должны быть доступны.",
+    "25 cm an 1. Lass die Rastnase frei.\nHalte die Schlaufe außen am Sockelende vom Arm fern. Lass die Laschen frei."
+   ],
+   "parts": "11145-0:1",
+   "detail": 2
+  },
+  {
+   "parts": "",
+   "chapter": [
+    "Change the batteries",
+    "Bytt batterier",
+    "Замена батареек",
+    "Batterien wechseln"
+   ],
+   "detail": 2,
+   "text": [
+    "Switch off and unplug A and 1. Lift the brick off both rows.\nRelease both clips and change the pack or six AA cells.\nLatch the cover, press both rows home and reconnect A and 1.",
+    "Slå av og trekk ut A og 1. Løft klossen fra begge rekker.\nLøsne begge klipsene og bytt pakken eller seks AA-batterier.\nLås dekselet, trykk på begge rekker og koble til A og 1.",
+    "Выключите блок, отсоедините A и 1. Снимите блок с обоих рядов.\nОтожмите обе защёлки и замените аккумулятор или шесть батареек AA.\nЗакройте крышку, посадите блок на оба ряда и подключите A и 1.",
+    "Schalte aus und ziehe A und 1 ab. Hebe den Stein von beiden Reihen ab.\nLöse beide Rasten und wechsle den Akku oder sechs AA-Zellen.\nRaste den Deckel ein, drücke beide Reihen fest und stecke A und 1 ein."
+   ]
+  }
+ ]
+}

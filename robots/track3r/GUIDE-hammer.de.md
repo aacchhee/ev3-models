@@ -257,6 +257,7 @@ Für die Fernsteuerung brauchst du die Infrarot-Fernbedienung (72156), auch Infr
 *Baue diese Baugruppe separat. Grüner Rahmen: derselbe Schritt von vorn gesehen.*
 
 1. Schiebe die Felge vom kurzen Balken her mit den Speichen zu dir auf.
+2. Schiebe die Felge bis an den kurzen Balken. Sie muss sich frei drehen.
 
 ![Schritt 20](../../studio/guides/lessons/cad-tracked/track3r-step-20.png)
 
@@ -471,6 +472,7 @@ Für die Fernsteuerung brauchst du die Infrarot-Fernbedienung (72156), auch Infr
 *Baue diese Baugruppe separat. Grüner Rahmen: derselbe Schritt von vorn gesehen.*
 
 1. Schiebe die Felge vom kurzen Balken her mit den Speichen zu dir auf.
+2. Schiebe die Felge bis an den kurzen Balken. Sie muss sich frei drehen.
 
 ![Schritt 40](../../studio/guides/lessons/cad-tracked/track3r-step-40.png)
 

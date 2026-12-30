@@ -29,6 +29,7 @@ def lesson(robot: ClassroomRobot):
         if robot.pressed(SKIP, "released"):
             feed = feed - 245
             robot.motor_to(ROLLERS, feed, 10)
+            robot.wait(0.8)
         robot.wait(0.4)
         angle = 8
     robot.motor_to(BASE, 0, 5)

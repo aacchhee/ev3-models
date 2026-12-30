@@ -1,4 +1,4 @@
-"""Sample the actual H25 plugs and flat runs at assembly and during the empty check."""
+"""Sample the actual H25 plugs and flat runs at assembly and during both programs."""
 import numpy as np
 import open3d as o3d
 
@@ -156,9 +156,11 @@ def travel(plan, pieces, model):
     anchors = {"C": "fixed", "1": "fixed", "A": "wrist", "B": "swivel", "3": "upper"}
     worst = {port: [0., 100., 0.] for port in anchors}
     gap = 10.
-    # The empty exercise swivels and returns, then dips and returns. The
-    # jaws close while lowered. No fixture at the wrist carries a wire.
-    poses = [(yaw, 0) for yaw in range(0, -11, -1)] + [(0, dip) for dip in range(1, 7)]
+    # The empty check covers an initial 10° yaw and a dip at home. The
+    # transfer adds a longer arc and dips at the destination too.
+    # Include the B +34 set-down and adjacent endpoint poses for play.
+    poses = [(yaw, 0) for yaw in range(0, -29, -1)]
+    poses.extend((yaw, dip) for yaw in (0, -1, -24, -26, -28) for dip in range(1, 9))
     for yaw, dip in poses:
         swivel = assembly.rotation(yaw, "y", [0, 0, 0])
         lower = assembly.rotation(dip, "x", [0, -402, 176])
@@ -189,7 +191,7 @@ def travel(plan, pieces, model):
                 for host, plug in zip((spec["device"], 7), plugs, strict=True):
                     nearby = {k: m for k, m in parts.items() if k != host}
                     gap = min(gap, clearance(assembly.placed(plug, back), nearby, label))
-                if name == "wrist" and dip == 6:
+                if name == "wrist":
                     # Bound the full swivel of each finger in its working
                     # plane, independently of the programmed crank angle.
                     for i in (233, 237, 241, 245):

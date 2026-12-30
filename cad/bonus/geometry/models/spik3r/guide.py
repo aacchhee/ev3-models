@@ -58,7 +58,12 @@ def pictures(plan, rows, frames):
 
 def manual(plan, data):
     url = data["source"]
-    intro = [text.format(more) for text, more in zip(bonus.SITE_INTRO, bonus.SMALLER)]
+    extra = (
+        " Step 397 and the battery instructions are new and have no booklet links.",
+        " Trinn 397 og batteriveiledningen er nye og har ingen lenker til heftet.",
+        " Шаг 397 и указания по замене батареек добавлены здесь, поэтому ссылок на буклет у них нет.",
+        " Schritt 397 und die Anleitung zum Batteriewechsel sind neu und haben keine Links zum Heft.")
+    intro = [text.format(more + note) for text, more, note in zip(bonus.SITE_INTRO, bonus.SMALLER, extra)]
     lines = ["# SPIK3R", f"LEGO MINDSTORMS EV3 · 31313 · [PDF]({url}) · "
              "[LDraw](model.ldr) · [Credits](CREDITS.md) · [Parts](PARTS.md)",
              "LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0]"
@@ -73,8 +78,12 @@ def manual(plan, data):
         page = step["page"]
         tray = {**shown["parts"], **shown.get("cables", {})}
         title = f"{n} / {built}" if n <= built else f"2.{n-built}"
-        lines.extend([f"### {title}", " · ".join([f"[PDF {page}]({url}#page={page})",
-                      *(f"{v} × `{k}`" for k, v in tray.items())]), bonus.captions(shown["text"])])
+        lines.append(f"### {title}")
+        references = [f"[PDF {page}]({url}#page={page})"] if n <= built and step["id"] != "load" else []
+        references.extend(f"{v} × `{k}`" for k, v in tray.items())
+        if references:
+            lines.append(" · ".join(references))
+        lines.append(bonus.captions(shown["text"]))
         for filename in shown["pictures"]:
             lines.append(f"![SPIK3R · {Path(filename).stem[7:]}]({filename})")
         chapters += ["      - plate: " + Path(shown["pictures"][0]).stem,
@@ -165,6 +174,35 @@ def right_or_wrong(panels, dest, fields):
     result.save(dest, pnginfo=info)
 
 
+def rotate_group(rows, refs, centre, rotation):
+    """Pose a movable group for just this illustration."""
+    for i in refs:
+        part, colour, location, axes = rows[i]
+        rows[i] = [part, colour, (centre + rotation @ (location - centre)).tolist(),
+                   (rotation @ np.reshape(axes, (3, 3))).ravel().tolist()]
+
+
+def at_index(rows, spec):
+    from scipy.spatial.transform import Rotation
+    rows = rows.copy()
+    hub = np.array(rows[spec["hub"]][2])
+    joint = np.array(rows[spec["joint"]][2])
+    angle = np.arctan2(*(joint-hub)[[2, 1]]) + np.pi
+    rotate_group(rows, spec["refs"], hub, Rotation.from_euler("x", -angle).as_matrix())
+    return rows
+
+
+def swing_link(drawn, j, swing):
+    """The inner socket is already on its ball. Rotate the outer socket about it."""
+    from scipy.spatial.transform import Rotation
+    pivot = np.array(drawn[j][2])
+    arm = np.reshape(drawn[j][3], (3, 3))[:, 2] * swing["length"]
+    axis = np.cross(arm, [0, -1, 0])
+    rotation = Rotation.from_rotvec(axis / np.linalg.norm(axis) * np.deg2rad(swing["angle"]))
+    rotate_group(drawn, [j], pivot, rotation.as_matrix())
+    return [(pivot + (rotation ** t).apply(arm)).tolist() for t in (.73, .6, .46, .32, .2)]
+
+
 def run(args, work):
     plan, lines, frames = step_plan.load(HERE)
     rows = {i: row(line) for i, line in lines.items()}
@@ -249,6 +287,14 @@ def run(args, work):
         if name in ("lift", "lid"):
             shifts.update({i: plan["lift"]["vector"] for i in plan["lift"]["refs"]})
         seated = parts_at(shifts)
+        if name in plan["tailIndex"]["steps"]:
+            seated = at_index(seated, plan["tailIndex"])
+        swing = plan["swings"].get(name)
+        if swing and "lift" in swing:
+            from scipy.spatial.transform import Rotation
+            lift = swing["lift"]
+            rotate_group(seated, lift["refs"], np.array(seated[lift["pivot"]][2]),
+                         Rotation.from_euler("z", lift["angle"], degrees=True).as_matrix())
         if name == "claw-test":
             claw_path(library, rows, destination/media[-1], fields, data["source"], s["page"])
         if "detail" in s:
@@ -258,6 +304,8 @@ def run(args, work):
                           {**fields, "Source": data["source"]+f"#page={s['page']}"})
         base_moves = s.get("pull", []) + s.get("slide", []) + s.get("off", [])
 
+        if name == "power-off":
+            base_moves = plan["removeForCheck"]
         previous = list(dict.fromkeys(frame.before + s["refs"] + s.get("join", [])))
         expected, seen = set(), set()
         views = [{"eye":s["eye"], "zoom":s.get("closeup", 0)}, *plan.get("views", {}).get(name, [])]
@@ -274,13 +322,20 @@ def run(args, work):
                 continue
             moves = v.get("moves", base_moves)
             bright = set(s["refs"] + s.get("join", []) + [i for a, _ in moves for i in a])
+            if name == "load":
+                bright.update([5, 64, 334, 336, 338, 339])
+            if name == "claw-test":
+                bright.update([334, 336, 338, 339])
             bright.update({"seat-axles": [195, 212], "front-lock": [285, 288],
                            "rear-lock": [230, 234], "lift": plan["lift"]["refs"]}.get(name, []))
             eye = v["eye"]
             shown = v.get("refs", previous)
-            if name == "power-off" and not k:
-                # Set the white tip aside when emptying the magazine.
-                shown = [i for i in shown if i not in range(63, 73)]
+            if name == "lid":
+                # The EV3 was lifted out in 401. Show only that separate assembly.
+                shown = plan["views"]["lid"][0]["refs"]
+            if name == "load":
+                # The three loose kit balls stay in storage.
+                shown = [i for i in shown if i not in s["join"]]
             if not set(shown) <= set(previous):
                 raise ValueError((n, "not yet placed", set(shown)-set(previous)))
             order = sorted(shown, key=bright.__contains__)
@@ -294,7 +349,9 @@ def run(args, work):
                 continue
             if "path" in v:
                 arrows = [v["path"]]
-            if s.get("off") or v.get("remove"):
+            if swing:
+                arrows = [swing_link(drawn, order.index(s["refs"][0]), swing)]
+            if s.get("off") or v.get("remove") or (name == "power-off" and not k):
                 arrows = [line[::-1] for line in arrows]
             if not k or not v.get("moves"):
                 arrows.extend(s.get("arrows", []))
@@ -306,7 +363,8 @@ def run(args, work):
                 drawn[j] = ["99141c01", colour, place, turn]
                 gap = plan["lift"]["lid"]
                 drawn.append(["99143", 71, spot(0, 90+gap, 0), turn])
-                arrows += [[spot(-90, 96, z), spot(-90, 70+gap, z)] for z in (-90, 90)]
+                # LDraw 99143, s/11142s01, latch grip centre x 86 and z ±50.
+                arrows += [[spot(130, 85+gap, z), spot(88, 85+gap, z)] for z in (-50, 50)]
             # A lead on the moving unit shares the translation of the device.
             shifted = []
             for port, lead in leads.table.items():
@@ -337,9 +395,31 @@ def run(args, work):
                 seen.update(key(t) for t in all_marks-hidden)
                 if better:
                     print(n,k,"other sides", [(lost,side) for lost,_,side,_ in better[:3]],flush=True)
+            if name == "claw-bridge":
+                import socket_marks
+                for x, i in [(-60, 328), (60, 307)]:
+                    ends = np.array([[x, -68, -220], [x, -48, -220]])
+                    normal = np.array([0, -1, 0])
+                    marks.append(socket_marks.renderer_mark(ends[0], normal,
+                                 socket_marks.cross_arm(library, seated[i], ends)))
+                    marks.append([[x, -178, -220], [0, -1, 0]])
+            if name == "claw-test":
+                marks.append([[0, -38, -286], [0, 0, -1]])
+            if name == "load" and k:
+                if k == 1:
+                    marks.extend([[[x, -38, -292], [0, 0, -1]] for x in (-20, 20)])
+                else:
+                    for i in (5, 64):
+                        marks.append([[84, *seated[i][2][1:]], [1, 0, 0]])
+            if name == "lid":
+                for z in (-50, 50):
+                    marks.append([spot(87, 85+gap, z), list(np.reshape(turn, (3, 3))[:, 0])])
             faint, new, tags, devices, plugs = [], [], [], [], []
             for port, cable, fresh, lines_, tags_, _ in cords:
                 (new if fresh else faint).append([cable[0], COLOURS[port], *cable[2:]])
+                if name == "plug-four" and port == "4":
+                    # Port 4 is outermost. Put its short insertion arrow beside the plug.
+                    lines_ = (np.array(lines_) + [28, -18, -6]).tolist()
                 devices.extend([port]*len(lines_))
                 tags.extend((letter, at, arrow+len(plugs) if arrow>=0 else arrow) for letter,at,arrow in tags_)
                 plugs.extend(lines_)
@@ -353,7 +433,8 @@ def run(args, work):
             print(n,"draw",name,flush=True)
     if not selected or "cover" in selected:
         cover = plan["cover"]
-        done = [rows[i] for i in cover["refs"]]
+        indexed = at_index(rows, plan["tailIndex"])
+        done = [indexed[i] for i in cover["refs"]]
         latest = max(n for n,s in enumerate(plan["steps"],1) if not s.get("optional"))
         done.extend([item[0],COLOURS[p],*item[2:]] for p,item,*_ in leads.picture(latest,rows,seated=True))
         jobs.append(["spik3r-reference.png",cover["eye"],done,0,1200,1])

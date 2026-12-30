@@ -1,0 +1,22 @@
+{
+  "id": "chebyshev-walker",
+  "group": "Brick Studio",
+  "author": "Brick Studio",
+  "url": "https://en.tcheb.ru/plantigrade-machine/",
+  "kind": "ownModel",
+  "profiles": [
+    {
+      "id": "chebyshev-walker",
+      "name": "Chebyshev Walker",
+      "kit": "2 × 45544",
+      "lesson": "chebyshev-walker",
+      "ports": {
+        "B": "large",
+        "1": "gyro",
+        "2": "ultrasonic",
+        "3": "touch"
+      },
+      "optional": ""
+    }
+  ]
+}

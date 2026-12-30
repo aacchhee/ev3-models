@@ -1,0 +1,26 @@
+{
+  "id": "trunk-lifter",
+  "group": "Brick Studio",
+  "author": "Brick Studio",
+  "url": "https://www.fllcasts.com/materials/674-elephant-lego-mindstorms-ev3-robot-that-looks-like-an-elephant",
+  "kind": "ownModel",
+  "profiles": [
+    {
+      "id": "trunk-lifter",
+      "name": "Trunk Lifter",
+      "kit": 45544,
+      "lesson": "trunk-lifter",
+      "ports": {
+        "A": "large",
+        "B": "large",
+        "4": "ultrasonic"
+      },
+      "optional": "",
+      "roles": {
+        "A": "ears",
+        "B": "trunk",
+        "4": "ultrasonic"
+      }
+    }
+  ]
+}

@@ -106,7 +106,7 @@ track3r:
           page: 12
           tray: 56145-0:1
           hint: "moduleView secondFront"
-          text: ["Slide the rim on from the short beam side, spokes towards you.", "Skyv felgen på fra siden med kortbjelken, med eikene mot deg.", "Наденьте обод со стороны короткой балки спицами к себе.", "Schiebe die Felge vom kurzen Balken her mit den Speichen zu dir auf."]
+          text: ["Slide the rim on from the short beam side, spokes towards you.\nStop at the short beam. Leave the rim free to turn.", "Skyv felgen på fra siden med kortbjelken, med eikene mot deg.\nStopp ved kortbjelken. Felgen må kunne dreie fritt.", "Наденьте обод со стороны короткой балки спицами к себе.\nДоведите обод до короткой балки. Он должен свободно вращаться.", "Schiebe die Felge vom kurzen Balken her mit den Speichen zu dir auf.\nSchiebe die Felge bis an den kurzen Balken. Sie muss sich frei drehen."]
         - plate: track3r-step-21
           page: 12
           tray: 32123b-14:1
@@ -204,7 +204,7 @@ track3r:
           page: 12
           tray: 56145-0:1
           hint: "moduleView secondFront"
-          text: ["Slide the rim on from the short beam side, spokes towards you.", "Skyv felgen på fra siden med kortbjelken, med eikene mot deg.", "Наденьте обод со стороны короткой балки спицами к себе.", "Schiebe die Felge vom kurzen Balken her mit den Speichen zu dir auf."]
+          text: ["Slide the rim on from the short beam side, spokes towards you.\nStop at the short beam. Leave the rim free to turn.", "Skyv felgen på fra siden med kortbjelken, med eikene mot deg.\nStopp ved kortbjelken. Felgen må kunne dreie fritt.", "Наденьте обод со стороны короткой балки спицами к себе.\nДоведите обод до короткой балки. Он должен свободно вращаться.", "Schiebe die Felge vom kurzen Balken her mit den Speichen zu dir auf.\nSchiebe die Felge bis an den kurzen Balken. Sie muss sich frei drehen."]
         - plate: track3r-step-41
           page: 12
           tray: 32123b-14:1
@@ -524,7 +524,7 @@ track3r-spinner:
           page: 12
           tray: 56145-0:1
           hint: "moduleView secondFront"
-          text: ["Slide the rim on from the short beam side, spokes towards you.", "Skyv felgen på fra siden med kortbjelken, med eikene mot deg.", "Наденьте обод со стороны короткой балки спицами к себе.", "Schiebe die Felge vom kurzen Balken her mit den Speichen zu dir auf."]
+          text: ["Slide the rim on from the short beam side, spokes towards you.\nStop at the short beam. Leave the rim free to turn.", "Skyv felgen på fra siden med kortbjelken, med eikene mot deg.\nStopp ved kortbjelken. Felgen må kunne dreie fritt.", "Наденьте обод со стороны короткой балки спицами к себе.\nДоведите обод до короткой балки. Он должен свободно вращаться.", "Schiebe die Felge vom kurzen Balken her mit den Speichen zu dir auf.\nSchiebe die Felge bis an den kurzen Balken. Sie muss sich frei drehen."]
         - plate: track3r-step-21
           page: 12
           tray: 32123b-14:1
@@ -622,7 +622,7 @@ track3r-spinner:
           page: 12
           tray: 56145-0:1
           hint: "moduleView secondFront"
-          text: ["Slide the rim on from the short beam side, spokes towards you.", "Skyv felgen på fra siden med kortbjelken, med eikene mot deg.", "Наденьте обод со стороны короткой балки спицами к себе.", "Schiebe die Felge vom kurzen Balken her mit den Speichen zu dir auf."]
+          text: ["Slide the rim on from the short beam side, spokes towards you.\nStop at the short beam. Leave the rim free to turn.", "Skyv felgen på fra siden med kortbjelken, med eikene mot deg.\nStopp ved kortbjelken. Felgen må kunne dreie fritt.", "Наденьте обод со стороны короткой балки спицами к себе.\nДоведите обод до короткой балки. Он должен свободно вращаться.", "Schiebe die Felge vom kurzen Balken her mit den Speichen zu dir auf.\nSchiebe die Felge bis an den kurzen Balken. Sie muss sich frei drehen."]
         - plate: track3r-step-41
           page: 12
           tray: 32123b-14:1
@@ -1236,7 +1236,7 @@ track3r-claw:
           page: 12
           tray: 56145-0:1
           hint: "moduleView secondFront"
-          text: ["Slide the rim on from the short beam side, spokes towards you.", "Skyv felgen på fra siden med kortbjelken, med eikene mot deg.", "Наденьте обод со стороны короткой балки спицами к себе.", "Schiebe die Felge vom kurzen Balken her mit den Speichen zu dir auf."]
+          text: ["Slide the rim on from the short beam side, spokes towards you.\nStop at the short beam. Leave the rim free to turn.", "Skyv felgen på fra siden med kortbjelken, med eikene mot deg.\nStopp ved kortbjelken. Felgen må kunne dreie fritt.", "Наденьте обод со стороны короткой балки спицами к себе.\nДоведите обод до короткой балки. Он должен свободно вращаться.", "Schiebe die Felge vom kurzen Balken her mit den Speichen zu dir auf.\nSchiebe die Felge bis an den kurzen Balken. Sie muss sich frei drehen."]
         - plate: track3r-step-21
           page: 12
           tray: 32123b-14:1
@@ -1334,7 +1334,7 @@ track3r-claw:
           page: 12
           tray: 56145-0:1
           hint: "moduleView secondFront"
-          text: ["Slide the rim on from the short beam side, spokes towards you.", "Skyv felgen på fra siden med kortbjelken, med eikene mot deg.", "Наденьте обод со стороны короткой балки спицами к себе.", "Schiebe die Felge vom kurzen Balken her mit den Speichen zu dir auf."]
+          text: ["Slide the rim on from the short beam side, spokes towards you.\nStop at the short beam. Leave the rim free to turn.", "Skyv felgen på fra siden med kortbjelken, med eikene mot deg.\nStopp ved kortbjelken. Felgen må kunne dreie fritt.", "Наденьте обод со стороны короткой балки спицами к себе.\nДоведите обод до короткой балки. Он должен свободно вращаться.", "Schiebe die Felge vom kurzen Balken her mit den Speichen zu dir auf.\nSchiebe die Felge bis an den kurzen Balken. Sie muss sich frei drehen."]
         - plate: track3r-step-41
           page: 12
           tray: 32123b-14:1
@@ -1804,7 +1804,7 @@ track3r-claw:
           page: 63
           tray: 99008-19:1 4185a-71:1
           hint: "moduleView"
-          text: ["Slide the wheel onto the short cross end.\nStop at the smooth section.\nFrom the front, set one hole just right of the top.", "Skyv hjulet på den korte kryssenden.\nStopp ved den glatte delen.\nSett ett hull like til høyre for toppen sett forfra.", "Наденьте колесо на короткий крестовой конец.\nОстановитесь у гладкой части.\nЕсли смотреть спереди, верхнее отверстие чуть правее центра.", "Schiebe das Rad auf das kurze Kreuzende.\nHalte am glatten Abschnitt an.\nVon vorne liegt ein Loch knapp rechts vom höchsten Punkt."]
+          text: ["Slide the wheel onto the short cross end.\nStop at the smooth section.\nFrom the front, set the upper hole 10° anticlockwise from vertical.", "Skyv hjulet på den korte kryssenden.\nStopp ved den glatte delen.\nSett det øverste hullet 10° mot klokken fra loddlinjen sett forfra.", "Наденьте колесо на короткий крестовой конец.\nОстановитесь у гладкой части.\nГлядя спереди, сместите верхнее отверстие от вертикали на 10° против часовой стрелки.", "Schiebe das Rad auf das kurze Kreuzende.\nHalte am glatten Abschnitt an.\nStelle das obere Loch von vorne gesehen 10° gegen den Uhrzeigersinn zur Senkrechten ein."]
         - plate: track3r-step-169
           page: 63
           tray: 4185a-71:1
@@ -1814,7 +1814,7 @@ track3r-claw:
           page: 63
           tray: 3673-71:2
           hint: "moduleView"
-          text: ["Seen from the front, place grey pins at 10 and 4 o’clock.", "Sett grå tapper ved klokken 10 og 4 sett forfra.", "Спереди серые штифты должны быть на 10 и 4 часах.", "Von vorne sitzen die grauen Stifte auf 10 und 4 Uhr."]
+          text: ["From the front, fit the grey pins just before 10 and 4 o’clock.", "Sett de grå tappene like før klokken 10 og 4 sett forfra.", "Установите серые штифты чуть раньше отметок 10 и 4 на циферблате, если смотреть спереди.", "Stecke die grauen Stifte von vorne gesehen kurz vor 10 und 4 Uhr ein."]
         - plate: track3r-step-171
           page: 63
           tray: 43093-1:2
@@ -1824,12 +1824,12 @@ track3r-claw:
           page: 63
           tray: 32123b-14:2
           hint: "moduleView secondBelow"
-          text: ["Press a yellow half bush onto each pin from the front.", "Trykk en gul halvbøssing på hver tapp forfra.", "Наденьте спереди по жёлтой полувтулке на каждый штифт.", "Drücke von vorn je eine gelbe Halbbuchse auf die Stifte."]
+          text: ["From the front, slide a yellow half bush onto each cross end up to the front grey wheel.\nLeave half a stud showing on each end.", "Skyv en gul halvbøssing forfra inn til det fremre grå hjulet på hver kryssende.\nLa en halv knott stikke ut på hver side.", "Спереди наденьте на каждый крестообразный конец жёлтую полувтулку до переднего серого колеса.\nОставьте снаружи по половине модуля.", "Schiebe von vorn je eine gelbe Halbbuchse auf beide Kreuzenden bis zum vorderen grauen Rad.\nLass jedes Ende eine halbe Noppe herausragen."]
         - plate: track3r-step-173
           page: 63
           tray: 32123b-14:2
           hint: "moduleView secondBehind"
-          text: ["Press a yellow half bush onto each pin from the front.", "Trykk en gul halvbøssing på hver tapp forfra.", "Наденьте спереди по жёлтой полувтулке на каждый штифт.", "Drücke von vorn je eine gelbe Halbbuchse auf die Stifte."]
+          text: ["From the front, slide a second yellow half bush onto each end until it touches the first.", "Skyv en gul halvbøssing til inn på hver ende forfra til den møter den første.", "Спереди наденьте на каждый конец вторую жёлтую полувтулку вплотную к первой.", "Schiebe von vorn eine zweite gelbe Halbbuchse auf jedes Ende, bis sie die erste berührt."]
         - plate: track3r-step-174
           page: 63
           hint: "moduleView"
@@ -1846,7 +1846,7 @@ track3r-claw:
         - plate: track3r-step-177
           page: 66
           hint: "fromFront"
-          text: ["On level ground with power off, turn the top pin by hand from 5° to 15°.\nIf a jaw scrapes or sticks, press all pins of the arms and the claw fully in. Run no program until both jaws move freely.\nReset to 5° clockwise from vertical only with the EV3 and the remote off.", "På flatt gulv med strømmen av, drei øverste tapp fra 5° til 15° for hånd.\nSkraper en kjeve, eller sitter den fast? Trykk alle tappene i armene og kloen helt inn. Kjør ikke noe program før begge går fritt.\nStill tilbake til 5° med klokken fra loddrett bare med EV3 og fjernkontrollen av.", "На ровном полу без питания поверните верхний штифт рукой с 5° до 15°.\nЕсли губка трётся или заедает, вдавите до упора все штифты рычагов и клешни. Не запускайте программу, пока обе губки не ходят свободно.\nВозвращайте штифт на 5° по часовой стрелке от вертикали только при выключенных EV3 и пульте.", "Drehe den oberen Stift auf ebenem Boden ohne Strom von Hand von 5° auf 15°.\nSchleift oder klemmt eine Greifbacke? Drücke alle Stifte der Arme und des Greifers ganz ein. Starte kein Programm, bis beide frei laufen.\nStelle nur bei ausgeschaltetem EV3 und ausgeschalteter Fernbedienung auf 5° im Uhrzeigersinn neben der Senkrechten zurück."]
+          text: ["With EV3 and remote off, put paper under each jaw on a flat plate.\nTurn the upper yellow peg by hand 10° clockwise from the green line to vertical and back.\nStop if either jaw sticks or traps the paper.", "Med EV3 og fjernkontrollen av, legg papir under hver kjeve på en plan plate.\nDrei øverste gule tapp for hånd 10° med klokken fra den grønne linjen til loddrett og tilbake.\nStopp hvis en kjeve setter seg fast eller klemmer papiret.", "Выключите EV3 и пульт, подложите бумагу под каждую губку на ровной плите.\nПоверните верхний жёлтый штифт рукой на 10° по часовой стрелке от зелёной линии до вертикали и обратно.\nОстановитесь, если губка заедает или прижимает бумагу.", "Schalte EV3 und Fernbedienung aus und lege auf einer ebenen Platte Papier unter beide Backen.\nDrehe den oberen gelben Stift von Hand 10° im Uhrzeigersinn von der grünen Linie zur Senkrechten und zurück.\nStopp, wenn eine Backe klemmt oder das Papier festhält."]
         - plate: track3r-step-178
           page: 90
           hint: "fromBehind"
@@ -1854,7 +1854,7 @@ track3r-claw:
         - plate: track3r-step-179
           page: 66
           hint: "fromFront"
-          text: ["Start the program with the top pin at 5° and fingers clear.\nPress the top grey button on the remote at once. A turns 10° clockwise.\nPress it again at once to reopen. The program ends about one second after the start.", "Start programmet med øvre tapp på 5°. Hold fingrene unna.\nTrykk straks på den øvre grå knappen på fjernkontrollen. A dreier 10° med klokken.\nTrykk igjen med en gang for å åpne. Programmet slutter omtrent ett sekund etter start.", "Уберите пальцы. Запустите программу с верхним штифтом на 5°.\nСразу нажмите верхнюю серую кнопку пульта. A повернётся на 10° по часовой стрелке.\nТут же нажмите снова, чтобы раскрыть клешню. Программа закончится примерно через секунду после запуска.", "Halte die Finger fern. Starte das Programm mit dem oberen Stift bei 5°.\nDrücke sofort die obere graue Taste der Fernbedienung. A dreht sich 10° im Uhrzeigersinn.\nDrücke zum Öffnen gleich nochmal. Das Programm endet etwa eine Sekunde nach dem Start."]
+          text: ["Get carry.py from Model files below and use Open code in Brick Studio.\nStart empty with hands clear and remote idle.\nPress grey to grip, press again at orange, then hold only blue down to open.", "Hent carry.py fra Modellfiler nederst og bruk Åpne kode i Brick Studio.\nStart med tom klo, hendene unna og ingen knapper inne.\nTrykk grått for å gripe, trykk igjen ved oransje lys og hold bare nedre blå knapp for å åpne.", "Скачайте carry.py из раздела «Файлы модели» внизу и нажмите «Открыть код» в Brick Studio.\nЗапустите программу с пустой клешнёй, убрав руки и отпустив кнопки пульта.\nНажмите серую кнопку для захвата, при оранжевом свете нажмите снова, затем держите только нижнюю синюю для раскрытия.", "Hole carry.py unten aus Modelldateien und nutze Code öffnen in Brick Studio.\nStarte mit leerem Greifer, Händen weg und ohne Tastendruck auf der Fernbedienung.\nDrücke Grau zum Greifen, bei Orange nochmals, dann halte nur Blau unten zum Öffnen."]
     - title: ["Change the batteries", "Bytt batterier", "Замена батареек", "Batterien wechseln"]
       steps:
         - plate: track3r-step-260
@@ -1981,7 +1981,7 @@ track3r-ball:
           page: 12
           tray: 56145-0:1
           hint: "moduleView secondFront"
-          text: ["Slide the rim on from the short beam side, spokes towards you.", "Skyv felgen på fra siden med kortbjelken, med eikene mot deg.", "Наденьте обод со стороны короткой балки спицами к себе.", "Schiebe die Felge vom kurzen Balken her mit den Speichen zu dir auf."]
+          text: ["Slide the rim on from the short beam side, spokes towards you.\nStop at the short beam. Leave the rim free to turn.", "Skyv felgen på fra siden med kortbjelken, med eikene mot deg.\nStopp ved kortbjelken. Felgen må kunne dreie fritt.", "Наденьте обод со стороны короткой балки спицами к себе.\nДоведите обод до короткой балки. Он должен свободно вращаться.", "Schiebe die Felge vom kurzen Balken her mit den Speichen zu dir auf.\nSchiebe die Felge bis an den kurzen Balken. Sie muss sich frei drehen."]
         - plate: track3r-step-21
           page: 12
           tray: 32123b-14:1
@@ -2079,7 +2079,7 @@ track3r-ball:
           page: 12
           tray: 56145-0:1
           hint: "moduleView secondFront"
-          text: ["Slide the rim on from the short beam side, spokes towards you.", "Skyv felgen på fra siden med kortbjelken, med eikene mot deg.", "Наденьте обод со стороны короткой балки спицами к себе.", "Schiebe die Felge vom kurzen Balken her mit den Speichen zu dir auf."]
+          text: ["Slide the rim on from the short beam side, spokes towards you.\nStop at the short beam. Leave the rim free to turn.", "Skyv felgen på fra siden med kortbjelken, med eikene mot deg.\nStopp ved kortbjelken. Felgen må kunne dreie fritt.", "Наденьте обод со стороны короткой балки спицами к себе.\nДоведите обод до короткой балки. Он должен свободно вращаться.", "Schiebe die Felge vom kurzen Balken her mit den Speichen zu dir auf.\nSchiebe die Felge bis an den kurzen Balken. Sie muss sich frei drehen."]
         - plate: track3r-step-41
           page: 12
           tray: 32123b-14:1
@@ -2753,7 +2753,7 @@ track3r-hammer:
           page: 12
           tray: 56145-0:1
           hint: "moduleView secondFront"
-          text: ["Slide the rim on from the short beam side, spokes towards you.", "Skyv felgen på fra siden med kortbjelken, med eikene mot deg.", "Наденьте обод со стороны короткой балки спицами к себе.", "Schiebe die Felge vom kurzen Balken her mit den Speichen zu dir auf."]
+          text: ["Slide the rim on from the short beam side, spokes towards you.\nStop at the short beam. Leave the rim free to turn.", "Skyv felgen på fra siden med kortbjelken, med eikene mot deg.\nStopp ved kortbjelken. Felgen må kunne dreie fritt.", "Наденьте обод со стороны короткой балки спицами к себе.\nДоведите обод до короткой балки. Он должен свободно вращаться.", "Schiebe die Felge vom kurzen Balken her mit den Speichen zu dir auf.\nSchiebe die Felge bis an den kurzen Balken. Sie muss sich frei drehen."]
         - plate: track3r-step-21
           page: 12
           tray: 32123b-14:1
@@ -2851,7 +2851,7 @@ track3r-hammer:
           page: 12
           tray: 56145-0:1
           hint: "moduleView secondFront"
-          text: ["Slide the rim on from the short beam side, spokes towards you.", "Skyv felgen på fra siden med kortbjelken, med eikene mot deg.", "Наденьте обод со стороны короткой балки спицами к себе.", "Schiebe die Felge vom kurzen Balken her mit den Speichen zu dir auf."]
+          text: ["Slide the rim on from the short beam side, spokes towards you.\nStop at the short beam. Leave the rim free to turn.", "Skyv felgen på fra siden med kortbjelken, med eikene mot deg.\nStopp ved kortbjelken. Felgen må kunne dreie fritt.", "Наденьте обод со стороны короткой балки спицами к себе.\nДоведите обод до короткой балки. Он должен свободно вращаться.", "Schiebe die Felge vom kurzen Balken her mit den Speichen zu dir auf.\nSchiebe die Felge bis an den kurzen Balken. Sie muss sich frei drehen."]
         - plate: track3r-step-41
           page: 12
           tray: 32123b-14:1

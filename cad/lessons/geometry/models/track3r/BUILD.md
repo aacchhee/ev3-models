@@ -600,18 +600,22 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 **EN**
 
 1. Slide the rim on from the short beam side, spokes towards you.
+2. Stop at the short beam. Leave the rim free to turn.
 
 **NB**
 
 1. Skyv felgen på fra siden med kortbjelken, med eikene mot deg.
+2. Stopp ved kortbjelken. Felgen må kunne dreie fritt.
 
 **RU**
 
 1. Наденьте обод со стороны короткой балки спицами к себе.
+2. Доведите обод до короткой балки. Он должен свободно вращаться.
 
 **DE**
 
 1. Schiebe die Felge vom kurzen Balken her mit den Speichen zu dir auf.
+2. Schiebe die Felge bis an den kurzen Balken. Sie muss sich frei drehen.
 
 ### 21 · LEGO p. 12
 
@@ -1148,18 +1152,22 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 **EN**
 
 1. Slide the rim on from the short beam side, spokes towards you.
+2. Stop at the short beam. Leave the rim free to turn.
 
 **NB**
 
 1. Skyv felgen på fra siden med kortbjelken, med eikene mot deg.
+2. Stopp ved kortbjelken. Felgen må kunne dreie fritt.
 
 **RU**
 
 1. Наденьте обод со стороны короткой балки спицами к себе.
+2. Доведите обод до короткой балки. Он должен свободно вращаться.
 
 **DE**
 
 1. Schiebe die Felge vom kurzen Balken her mit den Speichen zu dir auf.
+2. Schiebe die Felge bis an den kurzen Balken. Sie muss sich frei drehen.
 
 ### 41 · LEGO p. 12
 
@@ -4661,25 +4669,25 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 1. Slide the wheel onto the short cross end.
 2. Stop at the smooth section.
-3. From the front, set one hole just right of the top.
+3. From the front, set the upper hole 10° anticlockwise from vertical.
 
 **NB**
 
 1. Skyv hjulet på den korte kryssenden.
 2. Stopp ved den glatte delen.
-3. Sett ett hull like til høyre for toppen sett forfra.
+3. Sett det øverste hullet 10° mot klokken fra loddlinjen sett forfra.
 
 **RU**
 
 1. Наденьте колесо на короткий крестовой конец.
 2. Остановитесь у гладкой части.
-3. Если смотреть спереди, верхнее отверстие чуть правее центра.
+3. Глядя спереди, сместите верхнее отверстие от вертикали на 10° против часовой стрелки.
 
 **DE**
 
 1. Schiebe das Rad auf das kurze Kreuzende.
 2. Halte am glatten Abschnitt an.
-3. Von vorne liegt ein Loch knapp rechts vom höchsten Punkt.
+3. Stelle das obere Loch von vorne gesehen 10° gegen den Uhrzeigersinn zur Senkrechten ein.
 
 ### 169 · LEGO p. 63
 
@@ -4719,19 +4727,19 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 **EN**
 
-1. Seen from the front, place grey pins at 10 and 4 o’clock.
+1. From the front, fit the grey pins just before 10 and 4 o’clock.
 
 **NB**
 
-1. Sett grå tapper ved klokken 10 og 4 sett forfra.
+1. Sett de grå tappene like før klokken 10 og 4 sett forfra.
 
 **RU**
 
-1. Спереди серые штифты должны быть на 10 и 4 часах.
+1. Установите серые штифты чуть раньше отметок 10 и 4 на циферблате, если смотреть спереди.
 
 **DE**
 
-1. Von vorne sitzen die grauen Stifte auf 10 und 4 Uhr.
+1. Stecke die grauen Stifte von vorne gesehen kurz vor 10 und 4 Uhr ein.
 
 ### 171 · LEGO p. 63
 
@@ -4767,19 +4775,23 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 **EN**
 
-1. Press a yellow half bush onto each pin from the front.
+1. From the front, slide a yellow half bush onto each cross end up to the front grey wheel.
+2. Leave half a stud showing on each end.
 
 **NB**
 
-1. Trykk en gul halvbøssing på hver tapp forfra.
+1. Skyv en gul halvbøssing forfra inn til det fremre grå hjulet på hver kryssende.
+2. La en halv knott stikke ut på hver side.
 
 **RU**
 
-1. Наденьте спереди по жёлтой полувтулке на каждый штифт.
+1. Спереди наденьте на каждый крестообразный конец жёлтую полувтулку до переднего серого колеса.
+2. Оставьте снаружи по половине модуля.
 
 **DE**
 
-1. Drücke von vorn je eine gelbe Halbbuchse auf die Stifte.
+1. Schiebe von vorn je eine gelbe Halbbuchse auf beide Kreuzenden bis zum vorderen grauen Rad.
+2. Lass jedes Ende eine halbe Noppe herausragen.
 
 ### 173 · LEGO p. 63
 
@@ -4791,19 +4803,19 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 **EN**
 
-1. Press a yellow half bush onto each pin from the front.
+1. From the front, slide a second yellow half bush onto each end until it touches the first.
 
 **NB**
 
-1. Trykk en gul halvbøssing på hver tapp forfra.
+1. Skyv en gul halvbøssing til inn på hver ende forfra til den møter den første.
 
 **RU**
 
-1. Наденьте спереди по жёлтой полувтулке на каждый штифт.
+1. Спереди наденьте на каждый конец вторую жёлтую полувтулку вплотную к первой.
 
 **DE**
 
-1. Drücke von vorn je eine gelbe Halbbuchse auf die Stifte.
+1. Schiebe von vorn eine zweite gelbe Halbbuchse auf jedes Ende, bis sie die erste berührt.
 
 ### 174 · LEGO p. 63
 
@@ -4895,27 +4907,27 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 **EN**
 
-1. On level ground with power off, turn the top pin by hand from 5° to 15°.
-2. If a jaw scrapes or sticks, press all pins of the arms and the claw fully in. Run no program until both jaws move freely.
-3. Reset to 5° clockwise from vertical only with the EV3 and the remote off.
+1. With EV3 and remote off, put paper under each jaw on a flat plate.
+2. Turn the upper yellow peg by hand 10° clockwise from the green line to vertical and back.
+3. Stop if either jaw sticks or traps the paper.
 
 **NB**
 
-1. På flatt gulv med strømmen av, drei øverste tapp fra 5° til 15° for hånd.
-2. Skraper en kjeve, eller sitter den fast? Trykk alle tappene i armene og kloen helt inn. Kjør ikke noe program før begge går fritt.
-3. Still tilbake til 5° med klokken fra loddrett bare med EV3 og fjernkontrollen av.
+1. Med EV3 og fjernkontrollen av, legg papir under hver kjeve på en plan plate.
+2. Drei øverste gule tapp for hånd 10° med klokken fra den grønne linjen til loddrett og tilbake.
+3. Stopp hvis en kjeve setter seg fast eller klemmer papiret.
 
 **RU**
 
-1. На ровном полу без питания поверните верхний штифт рукой с 5° до 15°.
-2. Если губка трётся или заедает, вдавите до упора все штифты рычагов и клешни. Не запускайте программу, пока обе губки не ходят свободно.
-3. Возвращайте штифт на 5° по часовой стрелке от вертикали только при выключенных EV3 и пульте.
+1. Выключите EV3 и пульт, подложите бумагу под каждую губку на ровной плите.
+2. Поверните верхний жёлтый штифт рукой на 10° по часовой стрелке от зелёной линии до вертикали и обратно.
+3. Остановитесь, если губка заедает или прижимает бумагу.
 
 **DE**
 
-1. Drehe den oberen Stift auf ebenem Boden ohne Strom von Hand von 5° auf 15°.
-2. Schleift oder klemmt eine Greifbacke? Drücke alle Stifte der Arme und des Greifers ganz ein. Starte kein Programm, bis beide frei laufen.
-3. Stelle nur bei ausgeschaltetem EV3 und ausgeschalteter Fernbedienung auf 5° im Uhrzeigersinn neben der Senkrechten zurück.
+1. Schalte EV3 und Fernbedienung aus und lege auf einer ebenen Platte Papier unter beide Backen.
+2. Drehe den oberen gelben Stift von Hand 10° im Uhrzeigersinn von der grünen Linie zur Senkrechten und zurück.
+3. Stopp, wenn eine Backe klemmt oder das Papier festhält.
 
 ### 178 · LEGO p. 90
 
@@ -4951,27 +4963,27 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 **EN**
 
-1. Start the program with the top pin at 5° and fingers clear.
-2. Press the top grey button on the remote at once. A turns 10° clockwise.
-3. Press it again at once to reopen. The program ends about one second after the start.
+1. Get carry.py from Model files below and use Open code in Brick Studio.
+2. Start empty with hands clear and remote idle.
+3. Press grey to grip, press again at orange, then hold only blue down to open.
 
 **NB**
 
-1. Start programmet med øvre tapp på 5°. Hold fingrene unna.
-2. Trykk straks på den øvre grå knappen på fjernkontrollen. A dreier 10° med klokken.
-3. Trykk igjen med en gang for å åpne. Programmet slutter omtrent ett sekund etter start.
+1. Hent carry.py fra Modellfiler nederst og bruk Åpne kode i Brick Studio.
+2. Start med tom klo, hendene unna og ingen knapper inne.
+3. Trykk grått for å gripe, trykk igjen ved oransje lys og hold bare nedre blå knapp for å åpne.
 
 **RU**
 
-1. Уберите пальцы. Запустите программу с верхним штифтом на 5°.
-2. Сразу нажмите верхнюю серую кнопку пульта. A повернётся на 10° по часовой стрелке.
-3. Тут же нажмите снова, чтобы раскрыть клешню. Программа закончится примерно через секунду после запуска.
+1. Скачайте carry.py из раздела «Файлы модели» внизу и нажмите «Открыть код» в Brick Studio.
+2. Запустите программу с пустой клешнёй, убрав руки и отпустив кнопки пульта.
+3. Нажмите серую кнопку для захвата, при оранжевом свете нажмите снова, затем держите только нижнюю синюю для раскрытия.
 
 **DE**
 
-1. Halte die Finger fern. Starte das Programm mit dem oberen Stift bei 5°.
-2. Drücke sofort die obere graue Taste der Fernbedienung. A dreht sich 10° im Uhrzeigersinn.
-3. Drücke zum Öffnen gleich nochmal. Das Programm endet etwa eine Sekunde nach dem Start.
+1. Hole carry.py unten aus Modelldateien und nutze Code öffnen in Brick Studio.
+2. Starte mit leerem Greifer, Händen weg und ohne Tastendruck auf der Fernbedienung.
+3. Drücke Grau zum Greifen, bei Orange nochmals, dann halte nur Blau unten zum Öffnen.
 
 <a id="ball-rail"></a>
 

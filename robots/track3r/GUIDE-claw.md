@@ -257,6 +257,7 @@ Remote control uses the infrared remote (72156), also called the beacon, from th
 *Build this part separately. Green frame: the same step seen from the front.*
 
 1. Slide the rim on from the short beam side, spokes towards you.
+2. Stop at the short beam. Leave the rim free to turn.
 
 ![Step 20](../../studio/guides/lessons/cad-tracked/track3r-step-20.png)
 
@@ -471,6 +472,7 @@ Remote control uses the infrared remote (72156), also called the beacon, from th
 *Build this part separately. Green frame: the same step seen from the front.*
 
 1. Slide the rim on from the short beam side, spokes towards you.
+2. Stop at the short beam. Leave the rim free to turn.
 
 ![Step 40](../../studio/guides/lessons/cad-tracked/track3r-step-40.png)
 
@@ -1508,7 +1510,7 @@ Remote control uses the infrared remote (72156), also called the beacon, from th
 
 1. Slide the wheel onto the short cross end.
 2. Stop at the smooth section.
-3. From the front, set one hole just right of the top.
+3. From the front, set the upper hole 10° anticlockwise from vertical.
 
 ![Step 136](../../studio/guides/lessons/cad-tracked/track3r-step-168.png)
 
@@ -1529,7 +1531,7 @@ Remote control uses the infrared remote (72156), also called the beacon, from th
 
 *Build this part separately.*
 
-1. Seen from the front, place grey pins at 10 and 4 o’clock.
+1. From the front, fit the grey pins just before 10 and 4 o’clock.
 
 ![Step 138](../../studio/guides/lessons/cad-tracked/track3r-step-170.png)
 
@@ -1549,7 +1551,8 @@ Remote control uses the infrared remote (72156), also called the beacon, from th
 
 *Build this part separately. Green frame: the same step seen from below.*
 
-1. Press a yellow half bush onto each pin from the front.
+1. From the front, slide a yellow half bush onto each cross end up to the front grey wheel.
+2. Leave half a stud showing on each end.
 
 ![Step 140](../../studio/guides/lessons/cad-tracked/track3r-step-172.png)
 
@@ -1559,7 +1562,7 @@ Remote control uses the infrared remote (72156), also called the beacon, from th
 
 *Build this part separately. Green frame: the same step seen from behind.*
 
-1. Press a yellow half bush onto each pin from the front.
+1. From the front, slide a second yellow half bush onto each end until it touches the first.
 
 ![Step 141](../../studio/guides/lessons/cad-tracked/track3r-step-173.png)
 
@@ -1598,9 +1601,9 @@ Remote control uses the infrared remote (72156), also called the beacon, from th
 
 *Seen from the front.*
 
-1. On level ground with power off, turn the top pin by hand from 5° to 15°.
-2. If a jaw scrapes or sticks, press all pins of the arms and the claw fully in. Run no program until both jaws move freely.
-3. Reset to 5° clockwise from vertical only with the EV3 and the remote off.
+1. With EV3 and remote off, put paper under each jaw on a flat plate.
+2. Turn the upper yellow peg by hand 10° clockwise from the green line to vertical and back.
+3. Stop if either jaw sticks or traps the paper.
 
 ![Step 145](../../studio/guides/lessons/cad-tracked/track3r-step-177.png)
 
@@ -1618,9 +1621,9 @@ Remote control uses the infrared remote (72156), also called the beacon, from th
 
 *Seen from the front.*
 
-1. Start the program with the top pin at 5° and fingers clear.
-2. Press the top grey button on the remote at once. A turns 10° clockwise.
-3. Press it again at once to reopen. The program ends about one second after the start.
+1. Get carry.py from Model files below and use Open code in Brick Studio.
+2. Start empty with hands clear and remote idle.
+3. Press grey to grip, press again at orange, then hold only blue down to open.
 
 ![Step 147](../../studio/guides/lessons/cad-tracked/track3r-step-179.png)
 

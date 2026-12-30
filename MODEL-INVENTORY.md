@@ -10,6 +10,8 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Bevel-wing Bird](robots/bevel-wing-bird) | Work in progress | [LDraw](cad/animals/geometry/models/fll-646/model.ldr) |
 | [BOBB3E](robots/bobb3e) | Illustrated | [LDraw](cad/bonus/geometry/models/bobb3e/model.ldr) |
 | [Braill3 Mk2](robots/jander-braill3-mk2) | Candidate | [LDraw](cad/licensed/geometry/models/jander-braill3-mk2/model.ldr) |
+| [Chebyshev Walker](robots/chebyshev-walker) | Illustrated | [LDraw](robots/chebyshev-walker/cad/model.ldr) |
+| [Chebyshev Wheelchair](robots/chebyshev-wheelchair) | Illustrated | [LDraw](robots/chebyshev-wheelchair/cad/model.ldr) |
 | [Color Sorter](robots/color-sorter) | Illustrated | [LDraw](cad/rovers/geometry/models/color-sorter/model.ldr) |
 | [Compact Bot](robots/compact-bot) | Illustrated | [LDraw](cad/lessons/geometry/models/compact-bot/model.ldr) |
 | [Compact Maze Rover](robots/compact-maze-rover) | Work in progress | [LDraw](cad/vehicles/geometry/models/fll-393/model.ldr) |
@@ -17,7 +19,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [COR3](robots/cor3) | Illustrated | [LDraw](cad/classroom/geometry/models/cor3/model.ldr) |
 | [Curve Gauge](robots/curve-gauge) | Work in progress | [LDraw](cad/chassis/geometry/models/fll-757/model.ldr) |
 | [CyberBot](robots/cyberbot) | Illustrated | [LDraw](cad/lessons/geometry/models/cyberbot/model.ldr) |
-| [Desert Walker](robots/desert-walker) | Work in progress | [LDraw](cad/animals/geometry/models/fll-416/model.ldr) |
+| [Desert Walker](robots/desert-walker) | Illustrated | [LDraw](cad/animals/geometry/models/fll-416/model.ldr) |
 | [DINOR3X](robots/dinor3x) | Illustrated | [LDraw](cad/bonus/geometry/models/dinor3x/model.ldr) |
 | [Discovery](robots/discovery) | Illustrated | [LDraw](cad/lessons/geometry/models/discovery/assembly.ldr) |
 | [DomaBot](robots/domabot) | Original guide only | [LDraw](cad/projects/geometry/models/domabot/model.ldr) |
@@ -54,10 +56,12 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [KRAZ3](robots/kraz3) | Illustrated | [LDraw](cad/bonus/geometry/models/kraz3/model.ldr) |
 | [Locking Frame Carrier](robots/locking-frame-carrier) | Work in progress | [LDraw](cad/vehicles/geometry/models/fll-975/model.ldr) |
 | [Long Frame](robots/long-frame) | Work in progress | [LDraw](cad/chassis/geometry/models/fll-406/model.ldr) |
-| [Low Tower Crane](robots/low-tower-crane) | Work in progress | [LDraw](cad/machines/geometry/models/fll-576/model.ldr) |
+| [Low Tower Crane](robots/low-tower-crane) | Illustrated | [LDraw](cad/machines/geometry/models/fll-576/model.ldr) |
 | [Medium Motor Chassis](robots/fllt-medium-motor-chassis) | Candidate | [LDraw](cad/licensed/geometry/models/fllt-medium-motor-chassis/model.ldr) |
 | [Medium Motor Robot](robots/fllt-medium-motor-robot) | Candidate | [LDraw](cad/licensed/geometry/models/fllt-medium-motor-robot/model.ldr) |
 | [MR. B3AM](robots/mr-b3am) | Illustrated | [LDraw](cad/bonus/geometry/models/mr-b3am/model.ldr) |
+| [Never Ending Game](robots/ev3ram-never-ending-game) | Illustrated | [LDraw](cad/licensed/geometry/models/ev3ram-never-ending-game/model.ldr) |
+| [Never Ending Game · Core](robots/ev3ram-never-ending-game-core) | Illustrated | [LDraw](cad/licensed/geometry/models/ev3ram-never-ending-game-core/model.ldr) |
 | [NXT Camp Bot](robots/nxt-camp-bot) | Illustrated | [LDraw](cad/lessons/geometry/models/nxt-camp-bot/model.ldr) |
 | [NXT Driving Base](robots/nxt-driving-base) | Illustrated | [LDraw](cad/lessons/geometry/models/nxt-driving-base/model.ldr) |
 | [NXT Rov3r](robots/nxt-rov3r) | Illustrated | [LDraw](cad/classroom/geometry/models/nxt-rov3r/model.ldr) |
@@ -95,18 +99,19 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Simple EV3 chassis](robots/techmonkey-simple-chassis) | Candidate | [LDraw](cad/licensed/geometry/models/techmonkey-simple-chassis/model.ldr) |
 | [Simple SuGo Bot](robots/simple-sugo) | Illustrated | [LDraw](cad/classroom/geometry/models/simple-sugo/model.ldr) |
 | [Simple SuGO with standard parts](robots/simple-sugo-standard) | Illustrated | [LDraw](cad/variants/simple-sugo-standard/model.ldr) |
-| [Six-foot Crawler](robots/six-foot-crawler) | Work in progress | [LDraw](cad/animals/geometry/models/fll-372/model.ldr) |
+| [Six-foot Crawler](robots/six-foot-crawler) | Illustrated | [LDraw](cad/animals/geometry/models/fll-372/model.ldr) |
 | [Snow Scout](robots/snow-scout) | Work in progress | [LDraw](cad/animals/geometry/models/fll-431/model.ldr) |
 | [SPIK3R](robots/spik3r) | Illustrated | [LDraw](cad/bonus/geometry/models/spik3r/model.ldr) |
+| [Spirograph](robots/spirograph) | Illustrated | [LDraw](robots/spirograph/cad/model.ldr) |
 | [Three Arm](robots/three-arm) | Work in progress | [LDraw](cad/chassis/geometry/models/fll-625/model.ldr) |
-| [Three-axis Grabber](robots/three-axis-grabber) | Work in progress | [LDraw](cad/animals/geometry/models/fll-715/model.ldr) |
+| [Three-axis Grabber](robots/three-axis-grabber) | Illustrated | [LDraw](cad/animals/geometry/models/fll-715/model.ldr) |
 | [Three-finger Collector](robots/three-finger-collector) | Work in progress | [LDraw](cad/vehicles/geometry/models/fll-429/model.ldr) |
 | [Three-light Door](robots/three-light-door) | Work in progress | [LDraw](cad/machines/geometry/models/fll-641/model.ldr) |
 | [Through Shaft](robots/through-shaft) | Work in progress | [LDraw](cad/chassis/geometry/models/fll-404/model.ldr) |
 | [Tidepool Crab](robots/tidepool-crab) | Work in progress | [LDraw](cad/animals/geometry/models/fll-746/model.ldr) |
 | [TRACK3R](robots/track3r) | Illustrated | [LDraw](cad/lessons/geometry/models/track3r/model.ldr) |
 | [Triple Torque](robots/triple-torque) | Illustrated | [LDraw](cad/lessons/geometry/models/triple-torque/model.ldr) |
-| [Trunk Lifter](robots/trunk-lifter) | Work in progress | [LDraw](cad/animals/geometry/models/fll-674/model.ldr) |
+| [Trunk Lifter](robots/trunk-lifter) | Illustrated | [LDraw](cad/animals/geometry/models/fll-674/model.ldr) |
 | [Twin Ball Collector](robots/twin-ball-collector) | Work in progress | [LDraw](cad/machines/geometry/models/fll-159/model.ldr) |
 | [Twin Deck](robots/twin-deck) | Work in progress | [LDraw](cad/chassis/geometry/models/fll-403/model.ldr) |
 | [Twin Roller Rover](robots/twin-roller-rover) | Work in progress | [LDraw](cad/rovers/geometry/models/fll-338/model.ldr) |

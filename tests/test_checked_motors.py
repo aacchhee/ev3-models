@@ -6,6 +6,7 @@ from unittest.mock import Mock, patch
 import ev3_dc as ev
 
 from examples.catalog import DEMOS
+from examples.encoder_samples import encoder_counts
 from examples.checked_motors import CheckedMotors
 from examples.profile import mission
 from examples.send_checked import FILENAMES, PROJECT, available_models, transfer_checked
@@ -54,10 +55,13 @@ class RuntimeChecks:
                                   if "ABCD".index(port) in types},
                                  {"ABCD"[port]: (kind,) for port, kind in types.items()})
                 status = bytearray(4)
+                samples = DEMOS[self.model].encoder_travel
+                ports = REMAP[self.model] if profile != PROFILES[self.model] else {}
                 events = trace(image, reply=status, inputs=inputs, motor_types=types,
+                               counts=encoder_counts(samples, ports),
                                mask=lesson.motor_mask, buttons=(2,), busy_ticks=None)
                 self.assertEqual(status[-1], Result.DONE)
-                self.assertEqual(len(drive_events(events)), 6 if self.model == "robot-arm" else 4)
+                self.assertEqual(len(drive_events(events)), 9 if self.model == "robot-arm" else 4)
 
     def test_wrong_or_missing_family_exits_before_sensor_read_or_motor_reset(self):
         for lesson, profile, _ in self.cases():

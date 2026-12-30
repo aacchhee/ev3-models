@@ -23,6 +23,7 @@ def moves(events):
 
 
 def simulate_arm(robot, *, motor_types=None, **hardware):
+    hardware.setdefault("counts", encoder_counts(DEMOS["robot-arm"].encoder_travel))
     types = {0: 8, **(motor_types or {})}
     return simulate(robot, motor_types=types, **hardware)
 
@@ -154,18 +155,31 @@ class Lessons(unittest.TestCase):
 
     def test_arm_checks_switch_and_moves_each_axis_in_the_verified_direction(self):
         run = replay("robot-arm")
-        self.assertEqual(moves(run.events), [(4, -10, 30), (4, 10, 600),
+        self.assertEqual(moves(run.events), [(4, -10, 30), (4, 10, 8), (4, 10, 8), (4, 10, 8), (4, 10, 6),
                                             (2, 10, 30), (1, 10, 35),
                                             (1, -10, 35), (2, -10, 30)])
         self.assertIn(("show", "Returned", 0), run.events)
-        self.assertIn(("stop", 0, 4, 1), run.events)
+        # Measured steps apply the brake at the target in the STEP command.
+        self.assertEqual([e[-1] for e in run.events if e[0] == "step" and e[2] == 4], [1]*5)
         self.assertIn(("stop", 0, 15, 0), run.events)
 
-    def test_arm_stuck_switch_timeout_and_lost_contact_prevent_lift_or_grip(self):
+    def test_arm_rechecks_the_base_after_the_unloaded_stroke(self):
+        # It found home and still held contact just after braking C.
+        # The switch then opened while the gripper and elbow were moving.
+        events, _, _ = simulate_arm(core.robot_arm(), buttons=[2], inputs={
+            1: (16, [100, 0, 0, 0, 0, 0, 100, 0]), 3: (29, [50, 50])})
+        self.assertEqual(moves(events)[-1], (2, -10, 30))
+        self.assertNotIn(("show", "Returned", 0), events)
+        self.assertIn(("show", "Check arm home", 0), events)
+        self.assertIn(("stop", 0, 15, 0), events)
+
+    def test_arm_failed_switch_never_drives_past_the_index_or_powers_the_elbow(self):
+        approach = [(4, -10, 30), (4, 10, 8), (4, 10, 8), (4, 10, 8), (4, 10, 6)]
         for touch, result, expected in (
             ([100, 100], Result.DONE, [(4, -10, 30)]),
-            ((100, *([0] * 48)), Result.TARGET, [(4, -10, 30), (4, 10, 600)]),
-            ([100, 0, 0, 100, 0], Result.TARGET, [(4, -10, 30), (4, 10, 600)]),
+            ((100, *([0] * 48)), Result.TARGET, approach),
+            ([100, 0, 0, 100, 100], Result.TARGET, approach[:2]),
+            ([100, 0, 0, 100, 0], Result.TARGET, approach[:2]),
         ):
             with self.subTest(result=result, touch=touch):
                 events, status, _ = simulate_arm(core.robot_arm(), buttons=[2], inputs={
@@ -198,16 +212,19 @@ class Lessons(unittest.TestCase):
         self.assertEqual(moves(events), [(4, -10, 30)])
         self.assertIn(("stop", 0, 15, 0), events)
 
-    def test_arm_cannot_detect_a_reversed_encoder(self):
-        """Document a limit. An adult must watch the first move of each motor."""
+    def test_arm_rejects_bad_swivel_feedback_but_still_needs_visual_elbow_checks(self):
+        counts = encoder_counts(DEMOS["robot-arm"].encoder_travel)
         for reversed_port in range(3):
             with self.subTest(port="ABC"[reversed_port]):
                 events, status, _ = simulate_arm(
-                    core.robot_arm(), buttons=[2],
-                    inputs={1: (16, [100, 0, 0, 100, 100]), 3: (29, repeat(50))},
-                    counts=lambda port, ms: (-ms if port == reversed_port else ms) // 10)
-                self.assertEqual(status[-1], Result.DONE)
-                self.assertIn(("show", "Returned", 0), events)
+                    core.robot_arm(), buttons=[2], inputs=DEMOS["robot-arm"].inputs,
+                    counts=lambda port, ms: counts(port, ms) * (-1 if port == reversed_port else 1))
+                if reversed_port == 2:
+                    self.assertEqual(status[-1], Result.TARGET)
+                    self.assertEqual(moves(events), [(4, -10, 30)])
+                else:
+                    self.assertEqual(status[-1], Result.DONE)
+                    self.assertIn(("show", "Returned", 0), events)
 
     def test_arm_base_that_stays_on_the_switch_never_reaches_the_lift_or_grip(self):
         """A base turning the wrong way, or B and C swapped, leaves the switch pressed."""
@@ -234,7 +251,7 @@ class Lessons(unittest.TestCase):
 
     def test_arm_checks_elbow_reference_after_its_return(self):
         events, _, _ = simulate_arm(core.robot_arm(), buttons=[2], inputs={
-            1: (16, [100, 0, 0, 100, 100]), 3: (29, [50, 15])})
+            1: (16, [100, 0, 0, 0, 0, 0, 100, 100]), 3: (29, [50, 15])})
         self.assertIn(("show", "Check elbow", 0), events)
         self.assertNotIn(("show", "Returned", 0), events)
 
@@ -249,9 +266,10 @@ class Lessons(unittest.TestCase):
             r.mission()
 
         events, status, _ = simulate(check(), buttons=[2], motor_types={0: 7, 1: 7, 3: 8},
-                                     inputs={4: (16, [100, 0, 0, 100, 100]), 2: (29, repeat(50))})
+                                     inputs={4: (16, [100, 0, 0, 0, 0, 0, 100, 100]), 2: (29, repeat(50))},
+                                     counts=encoder_counts(DEMOS["robot-arm"].encoder_travel, cls.connections))
         self.assertEqual(status[-1], Result.DONE)
-        self.assertEqual(moves(events), [(2, -10, 30), (2, 10, 600),
+        self.assertEqual(moves(events), [(2, -10, 30), (2, 10, 8), (2, 10, 8), (2, 10, 8), (2, 10, 6),
                                          (1, 10, 30), (8, 10, 35), (8, -10, 35), (1, -10, 30)])
         events, status, _ = simulate(check(), buttons=[2], inputs={},
                                      motor_types={0: 7, 1: 8, 3: 7})

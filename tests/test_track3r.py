@@ -135,7 +135,7 @@ class TrackedGuides(TestCase):
         _, rows, _ = load(MODEL, "claw")
         _, y, z = centre(rows, 435)
         _, upper_y, upper_z = centre(rows, 439)
-        self.assertAlmostEqual(degrees(atan2(z - upper_z, y - upper_y)), 5, places=3)
+        self.assertAlmostEqual(degrees(atan2(z - upper_z, y - upper_y)), -10, places=3)
 
     def test_forks_use_gear_side_holes(self):
         # Keep the gear-side fork holes and extend the two outer rails.

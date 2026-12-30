@@ -136,7 +136,7 @@ def project(folder=HERE):
                     pose[1].insert(pose[2], [part, colour, np.add(at, delta).tolist(), turn])
                     pose[2] += 1
             if name == "claw-start":
-                end = claw_end(parts)
+                end = claw_pose(parts, 10)
                 for index, row in parts.items():
                     if row is not end[index]:
                         pose[1][pose[1].index(row)] = end[index]
@@ -249,8 +249,8 @@ def select(only, steps):
     return wanted
 
 
-def claw_end(parts):
-    """Solve each jaw at the end of motor A's 10 degree stroke."""
+def claw_pose(parts, degrees):
+    """Solve both jaws for a motor rotation from the illustrated open position."""
     result = dict(parts)
 
     def point(ref):
@@ -267,7 +267,7 @@ def claw_end(parts):
     def angle(v):
         return np.arctan2(v[2], v[1])
 
-    rotate(range(433, 444), point(435), np.deg2rad(10))
+    rotate(range(433, 444), point(435), np.deg2rad(degrees))
     for i, side in enumerate((-1, 1)):
         first = 411 + 10*i
         pivot = point(431+i).copy()
@@ -382,7 +382,7 @@ def plug_views(folder, source, parts, steps, jobs):
             if step["id"] == "hammer-park":
                 hammer_arc(folder/file, source, parts, tmp)
             if step["id"] == "claw-start":
-                claw_start(folder/file, source, claw_end(parts), tmp, beacon=True)
+                claw_start(folder/file, source, claw_pose(parts, 10), tmp, beacon=True)
             elif step["id"] == "claw-check":
                 claw_start(folder/file, source, parts, tmp)
             if step["id"] not in {"lead-a", "colour-port"}:

@@ -8,6 +8,8 @@ Illustrated
 
 [Build notes](../../cad/bonus/geometry/models/sh3ll-game/BUILD.md)
 
+[Python example, simulation and changing ports](PYTHON.md)
+
 Source · [Ricardo Oliveira](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf)
 
 [Python profiles](profile.json) · `sh3ll-game`

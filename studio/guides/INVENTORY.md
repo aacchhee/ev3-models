@@ -6,10 +6,13 @@
 |---|---|---|
 | [BALANC3R](../../robots/balanc3r) | [Laurens Valk](https://robotsquare.com/2014/06/23/tutorial-building-balanc3r/) · [YouTube](https://www.youtube.com/watch?v=P6b60zf1g18) | `balanc3r`, `balanc3r-remote` |
 | [BOBB3E](../../robots/bobb3e) | [Kenneth R. Madsen](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf) · [YouTube](https://www.youtube.com/watch?v=DZeCm7LZRc4) | `bobb3e` |
+| [Chebyshev Walker](../../robots/chebyshev-walker) | [Brick Studio](https://en.tcheb.ru/plantigrade-machine/) | `chebyshev-walker` |
+| [Chebyshev Wheelchair](../../robots/chebyshev-wheelchair) | [Brick Studio](https://en.tcheb.ru/wheelchair/) | `chebyshev-wheelchair` |
 | [Color Sorter](../../robots/color-sorter) | [LEGO](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us) · [YouTube](https://www.youtube.com/watch?v=PQcxRmU_dY8) | `color-sorter` |
 | [Compact Bot](../../robots/compact-bot) | [Brian Wheeler](https://ev3lessons.com/RobotDesigns/instructions/compact-bot_ball-caster.lxf) | `compact-bot` |
 | [COR3](../../robots/cor3) | [Michael Buss Andersen](https://ev3lessons.com/RobotDesigns/instructions/COR3.pdf) · [YouTube](https://www.youtube.com/watch?v=WeGljInfG8w) | `cor3` |
 | [CyberBot](../../robots/cyberbot) | [Seshan brothers](https://ev3lessons.com/RobotDesigns/instructions/cyberbot.lxf) | `cyberbot` |
+| [Desert Walker](../../robots/desert-walker) | Brick Studio · [Fllcasts](https://www.fllcasts.com/materials/416-camel-built-from-lego-ev3-mindstorms) | `desert-walker` |
 | [DINOR3X](../../robots/dinor3x) | [Lasse Lauesen](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf) | `dinor3x` |
 | [Discovery](../../robots/discovery) | [Seshan brothers](https://ev3lessons.com/RobotDesigns/instructions/discovery.pdf) | `discovery`, `discovery-range`, `discovery-dual` |
 | [DomaBot](../../robots/domabot) | [Damien Kee](https://damienkee.com/blog/domabot-classroom-robot-design-damien-kee/) | `domabot` |
@@ -39,7 +42,10 @@
 | [HOMI3](../../robots/homi3) | [Markus Böge](https://ev3lessons.com/RobotDesigns/instructions/HOMI.pdf) | `homi3` |
 | [I'm Possible Too](../../robots/im-possible-too) | [Stu Nicholls](https://ev3lessons.com/RobotDesigns/instructions/impossible-too.pdf) | `im-possible-too` |
 | [KRAZ3](../../robots/kraz3) | [Marc-André Bazergui](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf) | `kraz3` |
+| [Low Tower Crane](../../robots/low-tower-crane) | Brick Studio · [Fllcasts](https://www.fllcasts.com/materials/576-cron-lego-mindstorms-ev3-crane) | `low-tower-crane` |
 | [MR. B3AM](../../robots/mr-b3am) | [Kenneth R. Madsen](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf) · [YouTube](https://www.youtube.com/watch?v=cHqcVDHtjHk) | `mr-b3am` |
+| [Never Ending Game](../../robots/ev3ram-never-ending-game) | [EV3 Robots and More](https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-never-ending-game/) | `ev3ram-never-ending-game` |
+| [Never Ending Game · Core](../../robots/ev3ram-never-ending-game-core) | [EV3 Robots and More](https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-never-ending-game/) | `ev3ram-never-ending-game-core` |
 | [NXT Camp Bot](../../robots/nxt-camp-bot) | [Sam Last](https://ev3lessons.com/RobotDesigns/instructions/campbotNXT.lxf) | `nxt-camp-bot` |
 | [NXT Driving Base](../../robots/nxt-driving-base) | [Muhannad Al-Khodari](https://ev3lessons.com/RobotDesigns/instructions/NXTBase.pdf) | `nxt-driving-base` |
 | [NXT Rov3r](../../robots/nxt-rov3r) | [Ahmad Sahar](https://ev3lessons.com/RobotDesigns/instructions/NXTRov3r.pdf) | `nxt-rov3r` |
@@ -63,9 +69,13 @@
 | [SH3LL Game](../../robots/sh3ll-game) | [Ricardo Oliveira](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf) | `sh3ll-game` |
 | [Simple SuGo Bot](../../robots/simple-sugo) | [Phil Malone](https://ev3lessons.com/RobotDesigns/instructions/EV3SuGo.pdf) · [YouTube](https://www.youtube.com/watch?v=WTfB839J_Ew) | `simple-sugo` |
 | [Simple SuGO with standard parts](../../robots/simple-sugo-standard) | [Phil Malone, GEARS](https://ev3lessons.com/RobotDesigns/instructions/EV3SuGo.pdf) | `simple-sugo-standard` |
+| [Six-foot Crawler](../../robots/six-foot-crawler) | Brick Studio · [Fllcasts](https://www.fllcasts.com/materials/372-anty-lego-mindstorms-robot-that-behaves-like-an-ant) | `six-foot-crawler` |
 | [SPIK3R](../../robots/spik3r) | [LEGO](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf) · [YouTube](https://www.youtube.com/watch?v=U1-bemOiQwo) | `spik3r` |
+| [Spirograph](../../robots/spirograph) | [Brick Studio](https://www.bartneck.de/2017/07/18/easy-lego-mindstorms-spirograph/) | `spirograph` |
+| [Three-axis Grabber](../../robots/three-axis-grabber) | Brick Studio · [Fllcasts](https://www.fllcasts.com/materials/715-antares-a-simple-lego-mindstorms-ev3-scorpion-robot) | `three-axis-grabber` |
 | [TRACK3R](../../robots/track3r) | [LEGO](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_TRACK3R.pdf) · [YouTube](https://www.youtube.com/watch?v=gxCQ3Chke2U) | `track3r`, `track3r-ball`, `track3r-claw`, `track3r-hammer`, `track3r-spinner` |
 | [Triple Torque](../../robots/triple-torque) | [David Luders](https://ev3lessons.com/RobotDesigns/instructions/TripleTorqueBattlebot.lxf) | `triple-torque` |
+| [Trunk Lifter](../../robots/trunk-lifter) | Brick Studio · [Fllcasts](https://www.fllcasts.com/materials/674-elephant-lego-mindstorms-ev3-robot-that-looks-like-an-elephant) | `trunk-lifter` |
 | [Upright Rover, one core set](../../robots/upright-rover-core) | Brick Studio · [Fllcasts](https://www.fllcasts.com/materials/377-space-explorer-lego-mindstorms-robot-for-exploring-the-space) | `upright-rover-core` |
 | [WACK3M](../../robots/wack3m) | [Martyn Boogaarts](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf) · [YouTube](https://www.youtube.com/watch?v=Imvu4S8AM2w) | `wack3m` |
 | [Wytch3](../../robots/wytch3) | [Ahmad Sahar](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf) · [YouTube](https://www.youtube.com/watch?v=feP-9Xp7YA4) | `wytch3` |

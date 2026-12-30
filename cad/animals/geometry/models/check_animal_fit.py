@@ -67,6 +67,10 @@ class Build:
         self.pid = [Path(s).stem for s in self.part]
         # The units that are built on the table, by name, and the step in which each goes in.
         info = json.loads((folder/'steps.json').read_text('utf8'))
+        if folder.name == "fll-416":
+            self.camel_plan = json.loads((folder/"plan.json").read_text("utf8"))
+        if folder.name == "fll-674":
+            self.plan = json.loads((folder/"plan.json").read_text("utf8"))
         self.unit = [s.get('unit') for s in info for _ in range(s['first'],s['last']+1)]
         self.joined = {name:n for n,s in enumerate(info,1) for name in s.get('join',())}
         self.p = np.array([t[:3,3] for t in self.pose])
@@ -170,7 +174,17 @@ class Build:
             d += vector
 
     def staging(self, n):
-        if n in (372,416,646):
+        if n == 416:
+            for name, nstep in self.joined.items():
+                group = [i for i in self.all if self.unit[i] == name]
+                fixed = [i for i in self.all if self.joined.get(self.unit[i], self.step[i]) < nstep]
+                self.travel(group, fixed, (-205 if name == 'right-seat' else 205)*X)
+        if n == 372:
+            for name, step in self.joined.items():
+                parts = [i for i in self.all if self.unit[i] == name]
+                fixed = [i for i in self.all if self.joined.get(self.unit[i],self.step[i]) < step]
+                self.travel(parts, fixed, (-138 if name=='right-seat' else 138)*X)
+        if n == 646:
             # Each side frame with sole and gear axles goes on from outside.
             for d in (-1,1):
                 side = [i for i in self.all if self.unit[i]=='frames' and self.p[i,0]*d>0]
@@ -181,16 +195,22 @@ class Build:
                 arm = [i for i in self.all if self.unit[i]=='arms' and self.p[i,0]*sign>0]
                 self.travel(arm,[i for i in self.all if self.step[i]<self.joined['arms'] and self.unit[i]!='arms'],160*sign*X)
         if n == 674:
-            # The head goes onto the four axle ends below the first two bars.
-            head = [i for i in self.all if self.unit[i] in ('head','cheekL','cheekR','eyes')]
-            self.travel(head,[i for i in self.all if self.step[i]<self.joined['head'] and i not in head],24*Y,-320*Z)
+            # The travel of each finished subassembly is in the step plan.
+            for step in self.plan['steps']:
+                if 'join' in step:
+                    moving = [i for i in self.all if self.unit[i] == step['id']]
+                    fixed = [i for i in self.all if self.step[i] < self.joined[step['id']] and i not in moving]
+                    self.travel(moving, fixed, np.array(step['pull'][0][1]))
         if n == 715:
-            # Both halves of the gripper come down off the EV3, the sensor arm slides on from the left.
-            table = {'grip','lock','jaw','drive','top','eyes','tip'}
-            for name, units, way in (('grip',{'grip','lock','jaw'},160*Y), ('drive',{'drive'},160*Y), ('top',{'top','eyes'},160*X)):
-                moving = [i for i in self.all if self.unit[i] in units]
-                self.travel(moving,[i for i in self.all if self.step[i]<=self.joined[name] and i not in moving
-                                    and (self.unit[i] not in table or any(self.joined.get(u,99)<self.joined[name] for u in [self.unit[i]]))],way)
+            # Resolve the table assemblies in their recorded order.
+            for name, step in self.joined.items():
+                moving = [i for i in self.all if self.unit[i] == name]
+                seated = [i for i in self.all if self.joined.get(self.unit[i],self.step[i]) < step]
+                if name in ('grip', 'drive'):
+                    way = 174*Y
+                else:
+                    way = (-100 if name in ('right-wall','leg-1-mount','leg-3-mount') else 100)*X
+                self.travel(moving, seated, way)
         if n == 680:
             # The mast with motor and sensor is lowered onto the black axle and two blue pins.
             mast = [i for i in self.all if self.unit[i] in ('mast','eyes','postL','postR')]
@@ -222,17 +242,20 @@ class Build:
 
         cycle = range(0,360,5)
         if n == 674:
-            # The pins in the hub, the tip with its two arms and the tusks.
-            trunk = [i for i in self.all if self.unit[i]=='trunk' or self.pid[i]=='6558' and self.p[i,1]==80
-                     or self.step[i]>self.joined['trunk'] and self.pid[i] in ('32525','32526')]
-            sector('trunk',self.find('95658')[0],-X,-24,24,trunk)
+            trunk_motor, ear_motor = self.find('95658')
+            ids = [i for step in self.plan['steps'] for i in step['refs']]
+            trunk = [k for k, i in enumerate(ids) if 75 <= i <= 78 or 100 <= i <= 112]
+            ears = [k for k, i in enumerate(ids) if i == 171 or 189 <= i <= 202 or 219 <= i <= 232]
+            sector('trunk', trunk_motor, X, -24, 24, trunk)
+            sector('ears', ear_motor, X, -32, 32, ears)
         if n == 715:
-            drive, swing = self.find('95658')
-            finger = [i for i in self.all if self.pid[i] in ('4519','32009','3713') and self.unit[i]=='grip' and self.p[i,0]<=-160]
-            tail = [i for i in self.all if self.unit[i]=='tip' or self.step[i]>self.joined['top']+1]
-            sector('finger',self.find('99455')[0],Z,-35,9,finger)
-            sector('tail',swing,X,-45,20,tail)
-            sector('pincer',drive,Y,-60,18,[i for i in self.all if self.unit[i]=='drive' and i>drive])
+            swing, drive = self.find('95658')
+            finger = [i for i in self.all if self.unit[i]=='grip' and i>self.find('99455')[0]]
+            tail = [i for i in self.all if self.unit[i]=='tail' and self.step[i]>=self.step[swing]
+                    and (self.p[i,2] > 260 and i != swing)]
+            sector('finger',self.find('99455')[0],Z,-18,19,finger)
+            sector('tail',swing,X,-65,26,tail)
+            sector('pincer',drive,Y,-65,2,[i for i in self.all if self.unit[i]=='drive' and i>drive])
         if n == 746:
             # The beams with the four walking legs run in a circle on the cranks.
             walk = {i for i in self.all if self.pid[i]=='32271' or (self.pid[i],abs(self.p[i,2])) in (('32278',140),('2780',150))}
@@ -267,7 +290,32 @@ class Build:
             ankle = self.p[self.find('95658')[0]]
             sweep('rock',legs,set(self.all)-set(legs),range(-45,46),
                   lambda i,a:turn(self.pose[i],X,ankle,a))
-        if n in (372,416,646):
+        if n == 416:
+            # The common shaft turns the rear gears. Each 40-tooth idler
+            # reverses once, so the two 24-tooth cranks agree on each side.
+            ids = [i for s in self.camel_plan['steps'] for i in s['refs']]
+            at = {key: i for i, key in enumerate(ids)}
+            groups = []
+            def rotate(keys, ratio=1):
+                centre = self.p[at[keys[0]]]
+                groups.append(([at[k] for k in keys], lambda i,a: turn(self.pose[i],X,centre,ratio*a)))
+            rotate([51,52,53,200,76,79,85,88])
+            for j in (0,1):
+                rotate([55+3*j,64+4*j,74+3*j,84+3*j])
+                rotate([56+3*j,65+4*j,75+3*j],-.6)
+                for first in (112+50*j,122+50*j):
+                    rotate(range(first,first+4))
+                v = (self.p[at[84+3*j]]-self.p[at[74+3*j]])*[0,1,1]
+                rear = (self.p[at[85+3*j]]-self.p[at[76+3*j]])*[0,1,1]
+                if not np.allclose(v,rear) or (j == 1 and not np.allclose(v,-other)):
+                    self.errors.append('check the phase of the four camel crank pins')
+                other = v
+                feet = [at[86+3*j]] + [at[n+50*j+k] for n in (130,140) for k in range(9)]
+                groups.append((feet,lambda i,a,v=v: offset(self.pose[i],spin(X,a)@v-v)))
+            self.cycle(groups,cycle)
+        if n == 372:
+            self.cycle(self.crawler(separate=True), cycle)
+        if n == 646:
             self.cycle(self.crawler(), cycle)
         if n == 680:
             # Each arm turns with its gear axle, the bushes under the beam hold it.
@@ -284,7 +332,7 @@ class Build:
             sweep('wheels',tyres,set(self.all)-set(tyres),range(0,360,15),
                   lambda i,a:turn(self.pose[i],X,self.p[i],a))
 
-    def crawler(self):
+    def crawler(self, separate=False):
         # The links and feet move on a circle without turning, the gears and crank pins spin.
         groups = []
         for d in (-1,1):
@@ -298,6 +346,10 @@ class Build:
             first = self.step[pins[0]]
             last = min((self.step[i] for i in self.find('32009')),default=1000)  # the wings of 646
             feet = [i for i in side if first<=self.step[i]<last and i not in pins and abs(self.p[i,0])!=140]
+            if separate:
+                # Feelers are stationary. The crank beams, their pins and both
+                # white feet lie outboard of the gears throughout the stroke.
+                feet = [i for i in side if abs(self.p[i,0]) >= 160]
             groups.append((feet,lambda i,a,v=v:offset(self.pose[i],spin(X,a)@v-v)))
             groups.append((list(hub),lambda i,a,hub=hub:turn(
                 self.pose[i],X,self.p[hub[i]],{'3648b':1,'3649':-.6,'10928':-3}[self.pid[hub[i]]]*a)))

@@ -51,6 +51,8 @@ def sources():
     add("mindcub3r", "MindCuber", "David Gilday", base + "v1p0.pdf",
         modules={"45544": base + "Ed-v1p1.pdf"})
     add("ev3ram-radar", "EV3 Robots and More", "EV3 Robots and More", "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-radar-system/")
+    add("ev3ram-never-ending-game", "EV3 Robots and More", "EV3 Robots and More", "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-never-ending-game/")
+    add("ev3ram-never-ending-game-core", "EV3 Robots and More", "EV3 Robots and More", "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-never-ending-game/")
     add("ev3ram-candy-machine", "EV3 Robots and More", "EV3 Robots and More",
         "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-sweet-machine/")
     add("droidbot-model-c", "FLL Tutorials", "Sanjay and Arvind Seshan / FLL Tutorials",
@@ -67,6 +69,12 @@ def sources():
         "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-card-shuffler/")
     add("ev3ram-rudolph", "EV3 Robots and More", "EV3 Robots and More",
         "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-rudolpf-the-rendeer/")
+    add("chebyshev-walker", "Brick Studio", "Brick Studio",
+        "https://en.tcheb.ru/plantigrade-machine/", "ownModel")
+    add("chebyshev-wheelchair", "Brick Studio", "Brick Studio",
+        "https://en.tcheb.ru/wheelchair/", "ownModel")
+    add("spirograph", "Brick Studio", "Brick Studio",
+        "https://www.bartneck.de/2017/07/18/easy-lego-mindstorms-spirograph/", "ownModel")
     # Independent designs have their own API and drawings. Link the inspiration
     # without inheriting its profile, wiring or instruction licence.
     for key in sorted(PROFILES):

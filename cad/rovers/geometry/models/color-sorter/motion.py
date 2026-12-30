@@ -324,8 +324,9 @@ def feed(parts):
     slide = set(range(308,318))
     fixed = set(local)-moving-slide
     for angle in range(0,181,15):
-        # The cam pin has a one-stud throw. Leave 1 LDU of take-up at the follower.
-        height = max(0,-20*np.cos(np.radians(angle))-1)
+        # At full lift the cam end (200) reaches y=29 and the follower (316)
+        # starts at y=11 in the motor frame. Their 9 LDU radii leave 2 LDU of play.
+        height = max(0,-20*np.cos(np.radians(angle))-2)
         carrier = g.shift(0,height,0)
         cam = g.rotation(angle,'z',[0,0,0])
         scene = {i:(p,cam@m if i in moving else carrier@m if i in slide else m)
@@ -335,7 +336,7 @@ def feed(parts):
                 hit = g.shared(scene[i],scene[j])
                 if hit and hit[0]>50:
                     raise ValueError(('Cam',angle,height,i,j,hit))
-    print('Feeder sampled every 15 degrees with a 19 LDU follower rise')
+    print('Feeder sampled every 15 degrees with an 18 LDU follower rise')
 
 
 def trial(parts):

@@ -1,0 +1,24 @@
+{
+  "id": "low-tower-crane",
+  "group": "Brick Studio",
+  "author": "Brick Studio",
+  "url": "https://www.fllcasts.com/materials/576-cron-lego-mindstorms-ev3-crane",
+  "kind": "ownModel",
+  "profiles": [
+    {
+      "id": "low-tower-crane",
+      "name": "Low Tower Crane",
+      "kit": 45544,
+      "lesson": "low-tower-crane",
+      "ports": {
+        "A": "medium",
+        "D": "large"
+      },
+      "optional": "",
+      "roles": {
+        "A": "gripper",
+        "D": "arm"
+      }
+    }
+  ]
+}

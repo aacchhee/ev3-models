@@ -31,8 +31,41 @@ def tracks(robot):
     robot.led("off")
 
 
+def carry(robot):
+    """Ten-sample replay of the Claw controls. Use carry.py for a full run."""
+    closed = 0
+    blue = 0
+    ticks = 0
+    while ticks < 10:
+        ticks += 1
+        if robot.button(2):
+            break
+        key = robot.remote()
+        robot.log(key)
+        if key != 4:
+            blue = 0
+        if key == 9 and closed == 0:
+            robot.engage()
+            closed = 1
+        elif key == 4 and closed == 1:
+            blue += 1
+            if blue == 4:
+                robot.release()
+                closed = 0
+        elif key == 5:
+            robot.drive(0.15, speed=12)
+        elif key == 1:
+            robot.drive(0.15, speed=10, turn=-100)
+        elif key == 3:
+            robot.drive(0.15, speed=10, turn=100)
+        elif key == 8 and closed == 0:
+            robot.drive(0.15, speed=-12)
+        robot.wait(0.1)
+    robot.led("off")
+
+
 tracker = rover_lesson("track3r", tracks, max_iterations=10)
-claw = rover_lesson("track3r-claw", tracks, max_iterations=10)
+claw = rover_lesson("track3r-claw", carry, max_iterations=10)
 spinner = rover_lesson("track3r-spinner", tracks, max_iterations=10)
 hammer = rover_lesson("track3r-hammer", tracks, max_iterations=10)
 ball = rover_lesson("track3r-ball", tracks, max_iterations=10)
@@ -222,23 +255,23 @@ def snake(robot):
         robot.wait(0.1)
 
 
-@brick_lesson(robot=Spik3r, max_iterations=10)
+@brick_lesson(robot=Spik3r, max_iterations=3)
 def scorpion(robot):
+    """Confirm both start marks with Right. Accept up to three fresh requests."""
+    robot.index_scorpion()
     ticks = 0
-    last = 0
-    while ticks < 10:
+    while ticks < 3:
         ticks += 1
-        hit = robot.pressed(1)
-        key = robot.remote(4)
+        robot.await_request()
+        hit = robot.pressed()
+        key = robot.remote()
         robot.log(hit, key)
-        if hit:
+        if robot.button(2):
+            break
+        if hit and key == 0:
             robot.snap()
-        if key == 5:
-            robot.crawl(30)
-        elif key == 3:
-            robot.crawl(-30)
-        elif key == 9 and last != 9:
+        elif not hit and key == 9:
             robot.tail()
-        else:
-            robot.wait(0.1)
-        last = key
+        elif not hit and (key == 1 or key == 2):
+            robot.follow_red()
+        robot.wait(0.1)

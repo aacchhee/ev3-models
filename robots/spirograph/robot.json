@@ -1,0 +1,6 @@
+{
+  "name": "Spirograph",
+  "api": ["spirograph"],
+  "guide": "illustrated",
+  "model": "robots/spirograph/cad/model.ldr"
+}

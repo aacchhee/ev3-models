@@ -1,25 +1,33 @@
-# Inventory comparison
+# Trunk Lifter · Core Set 45544
 
-One EV3 Education Core 45544 plus one Resource Set 45560. Counts group the actual placements by LDraw design and colour. Cables and batteries are separate.
+180 rigid placements, one rechargeable battery and three black leads. Two leads are 25 cm long and one is 35 cm long. See [colours and steps](parts.md).
 
-| Design | Colour | Used | Stock | Extra |
-|---|---:|---:|---:|---:|
-| 2780 | 0 | 22 | 230 | 0 |
-| 32278 | 15 | 2 | 19 | 0 |
-| 32523 | 71 | 1 | 10 | 0 |
-| 32525 | 71 | 7 | 10 | 0 |
-| 32526 | 15 | 2 | 4 | 0 |
-| 32526 | 71 | 4 | 8 | 0 |
-| 3706 | 0 | 4 | 5 | 0 |
-| 3713 | 71 | 20 | 55 | 0 |
-| 40490 | 71 | 2 | 13 | 0 |
-| 43093 | 1 | 12 | 77 | 0 |
-| 44294 | 71 | 2 | 7 | 0 |
-| 56908 | 71 | 4 | 4 | 0 |
-| 64178 | 71 | 2 | 7 | 0 |
-| 64179 | 71 | 4 | 12 | 0 |
-| 6536 | 71 | 12 | 12 | 0 |
-| 6558 | 1 | 16 | 63 | 0 |
-| 95646 | 15 | 1 | 1 | 0 |
-| 95652 | 15 | 1 | 1 | 0 |
-| 95658 | 15 | 1 | 2 | 0 |
+Counts use [the set list and equivalent designs](../../../../../tools/routine-check/sets.json).
+
+| Design | Used | Stock | Missing |
+|---|---:|---:|---:|
+| 2780 | 58 | 60 | 0 |
+| 32009 | 4 | 4 | 0 |
+| 32123 | 8 | 10 | 0 |
+| 32140 | 4 | 6 | 0 |
+| 32184 | 4 | 8 | 0 |
+| 32278 | 6 | 6 | 0 |
+| 32316 | 2 | 4 | 0 |
+| 32523 | 7 | 18 | 0 |
+| 32525 | 4 | 4 | 0 |
+| 32526 | 6 | 6 | 0 |
+| 3707 | 1 | 2 | 0 |
+| 3708 | 1 | 2 | 0 |
+| 3713 | 10 | 10 | 0 |
+| 40490 | 5 | 6 | 0 |
+| 41239 | 4 | 6 | 0 |
+| 42003 | 2 | 8 | 0 |
+| 43093 | 12 | 20 | 0 |
+| 44294 | 2 | 5 | 0 |
+| 60484 | 4 | 4 | 0 |
+| 64179 | 2 | 3 | 0 |
+| 6536 | 8 | 8 | 0 |
+| 6558 | 22 | 30 | 0 |
+| 95646 | 1 | 1 | 0 |
+| 95652 | 1 | 1 | 0 |
+| 95658 | 2 | 2 | 0 |
