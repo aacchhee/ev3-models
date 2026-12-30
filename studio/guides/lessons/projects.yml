@@ -617,11 +617,14 @@ robots:
   - models: ["robodoz3r"]
     summary: ["A bulldozer on tracks can raise its blade to clear a path.","En bulldoser på belter kan løfte skjæret for å rydde vei.","Гусеничный бульдозер поднимает отвал и расчищает путь.","Eine Planierraupe kann ihr Schild heben und einen Weg freiräumen."]
     projects: ["push","lift","grip"]
+    use:
+      - ["In the Movement blocks, choose C as the left motor and B as the right motor.", "Velg C som venstre motor og B som høyre motor i blokkene under Bevegelse.", "В блоках «Движение» выберите C левым мотором, а B правым.", "Wähle in den Blöcken unter Bewegung C als linken und B als rechten Motor."]
+      - ["The blade is the front. In the Movement blocks, choose a minus speed to go forward or turn on the spot.", "Skjæret er foran. Velg minus foran farten i blokkene under Bevegelse for å kjøre forover eller snu på stedet.", "Отвал спереди. В блоках «Движение» выбирайте скорость со знаком минус, чтобы ехать вперёд или разворачиваться на месте.", "Das Schild ist vorn. Wähle in den Blöcken unter Bewegung eine Geschwindigkeit mit Minus, um vorwärts zu fahren oder auf der Stelle zu drehen."]
   - models: ["bobb3e"]
     summary: ["A tracked forklift can line up with a pallet and raise its forks.","En gaffeltruck på belter kan rette seg inn mot en pall og løfte gaflene.","Гусеничный погрузчик подъезжает к поддону и поднимает вилы.","Ein Gabelstapler auf Ketten kann an eine Palette heranfahren und die Gabel heben."]
     projects: ["fork","dock","lift"]
     use:
-      - ["At a plus speed it drives screen first. Choose a minus speed to drive forks first.", "Med pluss foran farten kjører den med skjermen først. Velg minus for å kjøre med gaflene først.", "При скорости со знаком плюс он едет экраном вперёд. Чтобы он ехал вилами вперёд, выберите минус.", "Bei Plus fährt er mit dem Display voran. Wähle Minus, damit er mit der Gabel voran fährt."]
+      - ["The forks are the front. In the Movement blocks, choose a minus speed to go forward or turn on the spot.", "Gaflene er foran. Velg minus foran farten i blokkene under Bevegelse for å kjøre forover eller snu på stedet.", "Вилы спереди. В блоках «Движение» выбирайте скорость со знаком минус, чтобы ехать вперёд или разворачиваться на месте.", "Die Gabel ist vorn. Wähle in den Blöcken unter Bewegung eine Geschwindigkeit mit Minus, um vorwärts zu fahren oder auf der Stelle zu drehen."]
   - models: ["dinor3x"]
     summary: ["A walking dinosaur combines moving legs with a motorised jaw.","En gående dinosaur har bevegelige bein og motorstyrt kjeve.","Шагающий динозавр двигает ногами и управляет челюстью с помощью мотора.","Ein laufender Dinosaurier hat bewegliche Beine und einen motorisierten Kiefer."]
     projects: ["stride","tracks","freeze"]
@@ -635,7 +638,8 @@ robots:
     summary: ["KRAZ3 nods and reacts to colours and touch.","KRAZ3 nikker og reagerer på farger og berøring.","KRAZ3 кивает и реагирует на цвета и касания.","KRAZ3 nickt und reagiert auf Farben und Berührungen."]
     projects: ["pet","ir","dance"]
     use:
-      - ["At a plus speed it drives backwards, away from the display. Choose a minus speed to drive display first.", "Med pluss foran farten kjører den bakover, bort fra skjermen. Velg minus for å kjøre med skjermen først.", "При скорости со знаком плюс он едет назад, в сторону от экрана. Чтобы он ехал экраном вперёд, выберите минус.", "Bei Plus fährt er rückwärts, vom Display weg. Wähle Minus, damit er mit dem Display voran fährt."]
+      - ["In the Movement blocks, choose C as the left motor and B as the right motor.", "Velg C som venstre motor og B som høyre motor i blokkene under Bevegelse.", "В блоках «Движение» выберите C левым мотором, а B правым.", "Wähle in den Blöcken unter Bewegung C als linken und B als rechten Motor."]
+      - ["The display is on the front. In the Movement blocks, choose a minus speed to go forward or turn on the spot.", "Skjermen er foran. Velg minus foran farten i blokkene under Bevegelse for å kjøre forover eller snu på stedet.", "Экран спереди. В блоках «Движение» выбирайте скорость со знаком минус, чтобы ехать вперёд или разворачиваться на месте.", "Das Display ist vorn. Wähle in den Blöcken unter Bewegung eine Geschwindigkeit mit Minus, um vorwärts zu fahren oder auf der Stelle zu drehen."]
   - models: ["mr-b3am"]
     summary: ["A motor feeds a beam past a sensor to estimate its length.","En motor mater en bjelke forbi en sensor for å anslå lengden.","Мотор протягивает балку мимо датчика для оценки длины.","Ein Motor führt einen Balken am Sensor vorbei, um seine Länge zu schätzen."]
     projects: ["measure","bins","repeat"]
