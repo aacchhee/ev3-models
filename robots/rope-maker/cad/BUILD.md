@@ -32,3 +32,6 @@ With 10 mm of yarn converging from a radius of 8 mm, the bend angle is β = atan
 The C cable bends outwards during motion. Samples every 12 mm from 0 to 48 mm need 46.55 cm or less including plugs. Keep the outside loop free to expand with no tape on the wire. The sensor lead uses 34.18 cm. Check both latches before powering up. The reader labels the two scales independently. Measure only travel after pre-twist for the distance project. The target starts 5.2 mm ahead of the single eye.
 
 Rebuild the revised bench pictures with python robots/rope-maker/cad/render.py and the step numbers 39 through 53. Use a full render when changing any of the kit assemblies.
+
+
+The 60 × 44 mm blank has a 6 × 24 mm notch in the middle of each short end. Only the flat feet reach full width. A full-width upright would intersect each overhang by 2.5 mm. The 48 mm web now clears the two lids by 3.5 mm per side when centred, or 3 mm when pushed against one rail. At 3.1° yaw even a 2 mm thick web adds under 0.06 mm to the half width. Keep tape clear of the notches. Each 60 mm foot remains under at least 2 mm of lip when displaced to the other side.

@@ -6,13 +6,13 @@
 
 ![45544](guide/cover.webp)
 
-🔴 ? · 53 trinn · [80 + 3](PARTS.md)
+🔴 ? · 54 trinn · [80 + 3](PARTS.md)
 
 Vår egen modell, kontrollert i CAD, ennå ikke bygd. Trinn 17 viser hele tvinnehodet.
 
 Grunnsett 45544. Bruk kabler på 2 × 35 cm og 1 × 50 cm.
 
-3 myke bomullstråder i ulike farger, hver 480 mm lang og ca. 2 mm tykk. Linjal på 500 mm, kort på 80 × 60 mm og 15 mm bred maskeringsteip. Bruk to ekstra bomullstråder på 100 mm til å binde endene. Tynn dobbeltsidig teip, glatt kort 130 × 100 × 1 mm og tynt kort 60 × 44 mm. To glatte lister av hver lengde, 160 og 270 mm. De skal være 10 mm brede og 2 mm tykke. Klipp fire like lange lokk av kartong, 13 mm brede og 0,5 mm tykke. To millimeterskalaer av papir.
+3 myke bomullstråder i ulike farger, hver 480 mm lang og ca. 2 mm tykk. Linjal på 500 mm, kort på 80 × 60 mm og 15 mm bred maskeringsteip. Bruk to ekstra bomullstråder på 100 mm til å binde endene. Tynn dobbeltsidig teip, glatt kort 130 × 100 × 1 mm og tynt kort 60 × 44 mm. To glatte lister av hver lengde, 160 og 270 mm. De skal være 10 mm brede og 2 mm tykke. Klipp to lokk på 160 mm og to på 270 mm av kartong, 13 mm brede og 0,5 mm tykke. To millimeterskalaer av papir.
 
 Bruk kamera til travel.py. Sett det opp før du trær i trådene.
 
@@ -48,7 +48,7 @@ Tegnet av Brick Studio med deler fra LDraw.org (CC BY 2.0, 4.0) · Les Gabiers c
 
 Ny utforming og tegninger · Andrey Chesnokov
 
-## 1 / 53
+## 1 / 54
 
 <img src="../../studio/guides/own/parts/32525-71.webp" width="73" alt="32525"> **1×** 32525 <img src="../../studio/guides/length-11.svg" width="25" alt="11">
 
@@ -56,7 +56,7 @@ Ny utforming og tegninger · Andrey Chesnokov
 
 1. Legg en bjelke med 11 hull flatt.
 
-## 2 / 53
+## 2 / 54
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **4×** 2780
 
@@ -64,7 +64,7 @@ Ny utforming og tegninger · Andrey Chesnokov
 
 1. Sett svarte pinner i hull 1, 3, 9 og 11 bakfra.
 
-## 3 / 53
+## 3 / 54
 
 <img src="../../studio/guides/own/parts/32526-4.webp" width="73" alt="32526"> **2×** 32526
 
@@ -73,7 +73,7 @@ Ny utforming og tegninger · Andrey Chesnokov
 1. Trykk begge røde vinklene på bakfra.
 2. La de lange armene peke ned.
 
-## 4 / 53
+## 4 / 54
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
 
@@ -81,7 +81,7 @@ Ny utforming og tegninger · Andrey Chesnokov
 
 1. Sett en pinne foran i midten av hver lange arm.
 
-## 5 / 53
+## 5 / 54
 
 <img src="../../studio/guides/own/parts/32525-71.webp" width="73" alt="32525"> **1×** 32525 <img src="../../studio/guides/length-11.svg" width="25" alt="11">
 
@@ -89,7 +89,7 @@ Ny utforming og tegninger · Andrey Chesnokov
 
 1. Trykk den andre bjelken med 11 hull på forfra.
 
-## 6 / 53
+## 6 / 54
 
 <img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **4×** 6558
 
@@ -97,7 +97,7 @@ Ny utforming og tegninger · Andrey Chesnokov
 
 1. Trykk kortendene inn forfra i hull 2 og 10 i begge bjelkene.
 
-## 7 / 53
+## 7 / 54
 
 <img src="../../studio/guides/own/parts/32523-0.webp" width="73" alt="32523"> **2×** 32523
 
@@ -106,7 +106,7 @@ Ny utforming og tegninger · Andrey Chesnokov
 1. Skyv begge svarte bjelkene på forfra.
 2. La én hullbredde av hver pinne stikke ut.
 
-## 8 / 53
+## 8 / 54
 
 <img src="../../studio/guides/own/parts/32073-71.webp" width="73" alt="32073"> **3×** 32073 <img src="../../studio/guides/length-5.svg" width="25" alt="5">
 
@@ -116,7 +116,7 @@ Ny utforming og tegninger · Andrey Chesnokov
 2. La én hullbredde stikke ut bak hver bjelke.
 3. Trinn 9 holder dem.
 
-## 9 / 53
+## 9 / 54
 
 <img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **3×** 3713
 
@@ -124,7 +124,7 @@ Ny utforming og tegninger · Andrey Chesnokov
 
 1. Sett på hylsene bakfra helt i flukt med akselspissene.
 
-## 10 / 53
+## 10 / 54
 
 <img src="../../studio/guides/own/parts/3705-0.webp" width="73" alt="3705"> **1×** 3705 <img src="../../studio/guides/length-4.svg" width="25" alt="4">
 
@@ -134,7 +134,7 @@ Ny utforming og tegninger · Andrey Chesnokov
 2. La én hullbredde stikke ut bak den nedre bjelken.
 3. Hold til trinn 11.
 
-## 11 / 53
+## 11 / 54
 
 <img src="../../studio/guides/own/parts/94925-72.webp" width="73" alt="94925"> **1×** 94925
 
@@ -142,7 +142,7 @@ Ny utforming og tegninger · Andrey Chesnokov
 
 1. Skyv det første tannhjulet inn til bjelken forfra.
 
-## 12 / 53
+## 12 / 54
 
 <img src="../../studio/guides/own/parts/94925-72.webp" width="73" alt="94925"> **3×** 94925
 
@@ -152,7 +152,7 @@ Ny utforming og tegninger · Andrey Chesnokov
 2. Vri hver aksel til tennene griper inn.
 3. La det være plass til ett tannhjul mellom bjelkene i 13.
 
-## 13 / 53
+## 13 / 54
 
 <img src="../../studio/guides/own/parts/32525-71.webp" width="73" alt="32525"> **2×** 32525 <img src="../../studio/guides/length-11.svg" width="25" alt="11">
 
@@ -161,7 +161,7 @@ Ny utforming og tegninger · Andrey Chesnokov
 1. Tre begge fremre bjelker over akslene og pinnene.
 2. Trykk mot de svarte avstandsstykkene.
 
-## 14 / 53
+## 14 / 54
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **6×** 2780
 
@@ -170,7 +170,7 @@ Ny utforming og tegninger · Andrey Chesnokov
 1. Sett inn pinner forfra i begge ender av hver bjelke.
 2. Sett to til øverst i hull 3 og 9.
 
-## 15 / 53
+## 15 / 54
 
 <img src="../../studio/guides/own/parts/32526-4.webp" width="73" alt="32526"> **2×** 32526
 
@@ -179,7 +179,7 @@ Ny utforming og tegninger · Andrey Chesnokov
 1. Trykk de røde vinklene på forfra.
 2. Sett rammen på de fire føttene.
 
-## 16 / 53
+## 16 / 54
 
 <img src="../../studio/guides/own/parts/32013-0.webp" width="73" alt="32013"> **3×** 32013
 
@@ -188,7 +188,7 @@ Ny utforming og tegninger · Andrey Chesnokov
 1. Skyv et svart øye på hver aksel forfra.
 2. La det være en hårfin glipe så øyet kan dreie.
 
-## 17 / 53
+## 17 / 54
 
 ![17](guide/17.webp)
 
@@ -196,7 +196,7 @@ Ny utforming og tegninger · Andrey Chesnokov
 2. Alle tre øynene skal gå én gang motsatt vei.
 3. Løsne hylsene litt hvis de gnisser.
 
-## 18 / 53
+## 18 / 54
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
 
@@ -204,7 +204,7 @@ Ny utforming og tegninger · Andrey Chesnokov
 
 1. Sett en pinne på hver side av den korte akselen bakfra.
 
-## 19 / 53
+## 19 / 54
 
 <img src="../../studio/guides/own/parts/99455-15.webp" width="73" alt="99455"> **1×** 99455
 
@@ -213,7 +213,7 @@ Ny utforming og tegninger · Andrey Chesnokov
 1. Før den mellomstore motoren inn bakfra.
 2. Vri øynene til akselen passer, og trykk på begge pinnene.
 
-## 20 / 53
+## 20 / 54
 
 <img src="../../studio/guides/own/parts/95658-15.webp" width="73" alt="95658"> **1×** 95658
 
@@ -222,7 +222,7 @@ Ny utforming og tegninger · Andrey Chesnokov
 1. Begynn på sleden på bordet.
 2. Legg den store motoren med det røde navet nederst.
 
-## 21 / 53
+## 21 / 54
 
 <img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **4×** 6558
 
@@ -231,7 +231,7 @@ Ny utforming og tegninger · Andrey Chesnokov
 1. Trykk kortendene av de blå pinnene inn fra begge sider av motoren.
 2. La midthullet stå tomt.
 
-## 22 / 53
+## 22 / 54
 
 <img src="../../studio/guides/own/parts/32140-4.webp" width="73" alt="32140"> **2×** 32140
 
@@ -240,7 +240,7 @@ Ny utforming og tegninger · Andrey Chesnokov
 1. Sett på de røde vinklene utenfra med kortendene ned.
 2. La én hullbredde av de blå pinnene stikke ut.
 
-## 23 / 53
+## 23 / 54
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
 
@@ -248,7 +248,7 @@ Ny utforming og tegninger · Andrey Chesnokov
 
 1. Trykk en svart pinne inn i hver røde spiss utenfra.
 
-## 24 / 53
+## 24 / 54
 
 <img src="../../studio/guides/own/parts/40490-71.webp" width="73" alt="40490"> **2×** 40490 <img src="../../studio/guides/length-9.svg" width="25" alt="9">
 
@@ -256,7 +256,7 @@ Ny utforming og tegninger · Andrey Chesnokov
 
 1. Legg skinnene med 9 hull ved siden av hverandre på bordet.
 
-## 25 / 53
+## 25 / 54
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **4×** 2780
 
@@ -264,7 +264,7 @@ Ny utforming og tegninger · Andrey Chesnokov
 
 1. Sett pinner utenfra i hull 1 og 3 i samme ende på begge skinnene.
 
-## 26 / 53
+## 26 / 54
 
 <img src="../../studio/guides/own/parts/32523-0.webp" width="73" alt="32523"> **4×** 32523
 
@@ -273,7 +273,7 @@ Ny utforming og tegninger · Andrey Chesnokov
 1. Trykk de korte bjelkene på utenfra.
 2. Hold dem loddrett til trinn 27.
 
-## 27 / 53
+## 27 / 54
 
 ![27](guide/27.webp)
 
@@ -281,7 +281,7 @@ Ny utforming og tegninger · Andrey Chesnokov
 2. La langendene peke mot det røde navet.
 3. Sjekk at navet går klar av bordet.
 
-## 28 / 53
+## 28 / 54
 
 <img src="../../studio/guides/own/parts/3705-0.webp" width="73" alt="3705"> **1×** 3705 <img src="../../studio/guides/length-4.svg" width="25" alt="4">
 
@@ -290,7 +290,7 @@ Ny utforming og tegninger · Andrey Chesnokov
 1. Sett inn 4L-akselen fra siden mot de tre øynene.
 2. La én hullbredde stikke ut på denne siden.
 
-## 29 / 53
+## 29 / 54
 
 <img src="../../studio/guides/own/parts/32013-0.webp" width="73" alt="32013"> **1×** 32013
 
@@ -299,7 +299,7 @@ Ny utforming og tegninger · Andrey Chesnokov
 1. Skyv det siste øyet på denne enden.
 2. Sjekk at det går klar av navet.
 
-## 30 / 53
+## 30 / 54
 
 <img src="../../studio/guides/own/parts/95652-15.webp" width="73" alt="95652"> **1×** 95652
 
@@ -307,7 +307,7 @@ Ny utforming og tegninger · Andrey Chesnokov
 
 1. Sett avstandssensoren på bordet med øynene mot sleden.
 
-## 31 / 53
+## 31 / 54
 
 <img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **2×** 6558
 
@@ -316,7 +316,7 @@ Ny utforming og tegninger · Andrey Chesnokov
 1. Skyv langendene gjennom de ytterste hullene fra siden som er vist.
 2. Stopp ved kragene.
 
-## 32 / 53
+## 32 / 54
 
 <img src="../../studio/guides/own/parts/32316-0.webp" width="73" alt="32316"> **2×** 32316 <img src="../../studio/guides/length-5.svg" width="25" alt="5">
 
@@ -325,7 +325,7 @@ Ny utforming og tegninger · Andrey Chesnokov
 1. Sett på en svart fot fra hver side.
 2. Bruk hull 2 og 4.
 
-## 33 / 53
+## 33 / 54
 
 <img src="../../studio/guides/own/parts/95646-15.webp" width="73" alt="95646"> **1×** 95646
 
@@ -334,7 +334,7 @@ Ny utforming og tegninger · Andrey Chesnokov
 1. Sett inn det oppladbare batteriet eller 6 AA-batterier.
 2. Legg skjermen opp ved siden av garnet.
 
-## 34 / 53
+## 34 / 54
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **4×** 2780
 
@@ -343,7 +343,7 @@ Ny utforming og tegninger · Andrey Chesnokov
 1. Sett to svarte pinner inn fra hver side i høyde med skjermen.
 2. Bruk hullene nærmest endene.
 
-## 35 / 53
+## 35 / 54
 
 <img src="../../studio/guides/own/parts/32278-71.webp" width="73" alt="32278"> **2×** 32278 <img src="../../studio/guides/length-15.svg" width="25" alt="15">
 
@@ -352,7 +352,7 @@ Ny utforming og tegninger · Andrey Chesnokov
 1. Trykk sideskinnene på utenfra.
 2. Bruk hull 4 og 12.
 
-## 36 / 53
+## 36 / 54
 
 <img src="../../studio/guides/own/parts/4185-71.webp" width="73" alt="4185"> **1×** 4185
 
@@ -361,7 +361,7 @@ Ny utforming og tegninger · Andrey Chesnokov
 1. Ta det lille trinsehjulet som bevegelig skillehjul.
 2. Vend ett rundt hull opp.
 
-## 37 / 53
+## 37 / 54
 
 <img src="../../studio/guides/own/parts/32062-4.webp" width="73" alt="32062"> **1×** 32062
 
@@ -370,7 +370,7 @@ Ny utforming og tegninger · Andrey Chesnokov
 1. Sett inn 2L-akselen fra siden med tre øyne.
 2. La én hullbredde stå ut på den siden.
 
-## 38 / 53
+## 38 / 54
 
 <img src="../../studio/guides/own/parts/32123-14.webp" width="73" alt="32123"> **1×** 32123  <img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **1×** 3713
 
@@ -379,15 +379,15 @@ Ny utforming og tegninger · Andrey Chesnokov
 1. Sett den lange hylsen på fra siden med tre øyne.
 2. Sett på den tynne fra sledesiden.
 
-## 39 / 53
+## 39 / 54
 
 ![39](guide/39.webp)
 
-1. Brett kortet på 60 × 44 mm på tvers som vist.
-2. Teip sammen de to flatene på 12 mm.
-3. Begge føttene på 10 mm skal være flate og glatte.
+1. Klipp et hakk på 6 × 24 mm midt på hver kortside av kortet på 60 × 44 mm.
+2. Brett langs strekene. Teip de to 12 mm flatene sammen.
+3. La begge 10 mm føtter være flate og 60 mm brede.
 
-## 40 / 53
+## 40 / 54
 
 ![40](guide/40.webp)
 
@@ -395,7 +395,7 @@ Ny utforming og tegninger · Andrey Chesnokov
 2. Teip nedre kant til bretten med akselen 20 mm over bordet.
 3. Hold de tre merkede hullene åpne.
 
-## 41 / 53
+## 41 / 54
 
 ![41](guide/41.webp)
 
@@ -403,7 +403,7 @@ Ny utforming og tegninger · Andrey Chesnokov
 2. Still øyet på forkanten, 40 mm fra siden.
 3. Fest under begge meiene med tynn dobbeltsidig teip.
 
-## 42 / 53
+## 42 / 54
 
 ![42](guide/42.webp)
 
@@ -411,7 +411,7 @@ Ny utforming og tegninger · Andrey Chesnokov
 2. La underkanten være 5 mm over bordet.
 3. Rett sensoren mot kortet omtrent 30 cm unna.
 
-## 43 / 53
+## 43 / 54
 
 ![43](guide/43.webp)
 
@@ -419,7 +419,7 @@ Ny utforming og tegninger · Andrey Chesnokov
 2. Teip rammeføttene, sensorføttene og EV3-skinnene til bordet.
 3. La sleden være fri.
 
-## 44 / 53
+## 44 / 54
 
 ![44](guide/44.webp)
 
@@ -427,7 +427,7 @@ Ny utforming og tegninger · Andrey Chesnokov
 2. La det være ½ mm på hver side og 55 mm foran.
 3. Skyv sleden. Målkortet må gå klar av begge listene.
 
-## 45 / 53
+## 45 / 54
 
 ![45](guide/45.webp)
 
@@ -435,7 +435,7 @@ Ny utforming og tegninger · Andrey Chesnokov
 2. Teip de to 270 mm listene langs føttene. Begynn 55 mm fra øyet.
 3. La det være ½ mm på hver side.
 
-## 46 / 53
+## 46 / 54
 
 ![46](guide/46.webp)
 
@@ -443,7 +443,7 @@ Ny utforming og tegninger · Andrey Chesnokov
 2. Hold teipen unna glideflatene.
 3. Skyv begge delene til merkene og tilbake. De skal ikke løfte seg eller hekte seg fast.
 
-## 47 / 53
+## 47 / 54
 
 ![47](guide/47.webp)
 
@@ -451,7 +451,7 @@ Ny utforming og tegninger · Andrey Chesnokov
 2. Koble den mellomstore motoren til B med 35 cm.
 3. Legg ledningen i en bue bak rammen.
 
-## 48 / 53
+## 48 / 54
 
 ![48](guide/48.webp)
 
@@ -459,7 +459,7 @@ Ny utforming og tegninger · Andrey Chesnokov
 2. La en løkke ligge utenfor EV3-en så sleden glir fritt.
 3. Med strømmen av, sjekk at foten på skillehjulet glir lett.
 
-## 49 / 53
+## 49 / 54
 
 ![49](guide/49.webp)
 
@@ -467,7 +467,7 @@ Ny utforming og tegninger · Andrey Chesnokov
 2. Sikt mot kortet på sleden.
 3. Kjør bare med en voksen. Skillehjulet går mye lenger enn sleden.
 
-## 50 / 53
+## 50 / 54
 
 ![50](guide/50.webp)
 
@@ -475,7 +475,7 @@ Ny utforming og tegninger · Andrey Chesnokov
 2. Tilbake til 340 mm. Sett ett nullmerke ved øyet og ett ved kortet.
 3. Trykk midtknappen ved 48 mm samlet sledevei med forsnurring.
 
-## 51 / 53
+## 51 / 54
 
 ![51](guide/51.webp)
 
@@ -483,19 +483,27 @@ Ny utforming og tegninger · Andrey Chesnokov
 2. Tre hver ende gjennom det merkede runde hullet.
 3. Tre alle tre gjennom sledeøyet til de er akkurat rette.
 
-## 52 / 53
+## 52 / 54
 
 ![52](guide/52.webp)
 
-1. Med strømmen av, fest hver som i 51 med 8 mm fri ende. Dra lett for å teste.
-2. Skillehjul 68 mm fra sledeøyet. Hold hendene unna under kjøring.
-3. Last ned turns.py fra Modellfiler nederst på siden. Velg Åpne kode i Brick Studio. Se Prosjekter.
+1. Slå av. Fest hver farge for seg i sledeøyet med to halvstikk som vist.
+2. Prøv hver knute. La en voksen klippe alle seks endene til 8 mm.
+3. Sett skillehjulet 68 mm fra sledeøyet.
 
-## 53 / 53
+## 53 / 54
 
 ![53](guide/53.webp)
 
-1. Slå av EV3 når begge motorene har stoppet.
+1. Last ned turns.py fra Modellfiler nederst på siden. Velg Åpne kode i Brick Studio. Se Prosjekter.
+2. Merk av de siste 35 mm før de tre øynene. Hold hendene unna.
+3. Trykk høyre. Stopp med midtknappen hvis noe sitter fast eller sleden går 48 mm.
+
+## 54 / 54
+
+![54](guide/54.webp)
+
+1. Slå av EV3 når begge motorene har stoppet. Bind innen 9 mm fra hver ende av den tvinnede delen.
 2. Surr to ganger rundt hver ende. Knyt høyre over venstre, så venstre over høyre.
 3. Dra lett i begge knutene før du løsner trådene fra øynene og trer dem ut.
 
@@ -509,7 +517,7 @@ Last ned turns.py fra Modellfiler nederst på siden. Velg Åpne kode i Brick Stu
 
 Start på EV3-en. Trykk og slipp høyre knapp. Se de tre øynene gå 16 runder og det ene 12.
 
-Stopp hvis skillehjulet setter seg fast. Slå av og bind som i 53. Holder minst 200 mm seg tvunnet etterpå? Still tilbake og gjenta med nytt garn.
+Stopp hvis skillehjulet setter seg fast. Slå av og bind som i 54. Holder minst 200 mm seg tvunnet etterpå? Still tilbake og gjenta med nytt garn.
 
 ### Stopp etter avstand
 
@@ -527,13 +535,13 @@ Trykk venstre for 14 og 10 runder. Start igjen med nytt garn og trykk høyre for
 
 Hvilken prøve er kortest? Krøller noen seg når du slipper?
 
-| Garntykkelse | lengde | sledeomdreininger | ferdig tau |
+| Diameter | spenn | omdreininger | ideell lengde |
 |---|---|---|---|
 | 2 mm | 340 mm | 10 | ≈ 332 mm |
 | 2 mm | 340 mm | 12 | ≈ 329 mm |
 | 2 mm | 340 mm | 16 | ≈ 320 mm |
 
-Bare beregnede verdier. Mål mellom knutene.
+Ideell spiral over alle 340 mm. Viften, knutene og avspenningen gjør tauet kortere. Mål mellom knutene når tauet er løst.
 
 ## Modellfiler
 

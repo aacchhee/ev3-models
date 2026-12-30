@@ -53,6 +53,25 @@ class RopeMakerTests(TestCase):
         self.assertIn("Check echo", [e[2] for e in result["events"] if e[1]=="write"])
         self.assertTrue(300 < result["angles"]["C"] < 370)
 
+    def test_combined_travel(self):
+        for name in ("turns", "compare", "travel"):
+            self.assertEqual(self.cycle(name, distance=2550)["angles"]["B"], 0)
+            early = self.cycle(name, distance=[[0,298]] + [[i/10 + 1, 298-i] for i in range(55)])
+            self.assertEqual(early["angles"]["C"], 0)
+            self.assertLess(early["angles"]["B"], 1000)
+        for start in (47, 49):
+            data = [[0,298]] + [[i/10 + 1, 298-i] for i in range(48)]
+            data.extend([[start,250],[start+1,249]])
+            result = self.cycle("travel", distance=data)
+            self.assertIn("Check sled", [e[2] for e in result["events"] if e[1]=="write"])
+
+    def test_lip_clearance(self):
+        for offset in (-.5, .5):
+            for sign in (-1, 1):
+                inside = 61/2 - 3
+                self.assertGreaterEqual(60/2 + sign*offset - inside, 2)
+                self.assertGreater(inside - 48/2 - sign*offset - sin(radians(3.1)), 2.94)
+
     def test_duplicate_standalone_motor(self):
         for path in FOLDER.glob("*.py"):
             with self.subTest(path=path.name):

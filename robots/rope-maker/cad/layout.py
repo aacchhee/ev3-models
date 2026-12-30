@@ -44,7 +44,7 @@ def layout(items,kind):
         dimension(pen, (1640, 652), (1640, 687), '5 mm', (40, 43))
     return v.trim(panel)
 
-def knot(done):
+def knot(done, start=False):
     im=Image.new('RGB',(1350,745),'white')
     p=ImageDraw.Draw(im)
     for x in (1230,):
@@ -85,6 +85,28 @@ def knot(done):
         for x in (881,1230):p.line((x,330,x,400),fill=green,width=4)
         p.line((881,378,1230,378),fill=green,width=4)
         p.text((1055,368),'68 mm',font=v.draw.F(38),fill=ink,anchor='mb')
+    if done:
+        for x,end in [(423,370),(1053,1110)]:
+            dimension(p,(x,81),(end,81),'≤ 9 mm',(0,-36))
+    else:
+        dimension(p,(94,43),(211,43),'35 mm',(157,0))
+        p.line((211,55,211,319), fill=green, width=5)
+        if start:
+            p.line((90,430,1260,430), fill='#ccd7dc', width=3)
+            p.text((234,561),'340 mm',font=v.draw.F(54),fill=ink,anchor='mm')
+            p.polygon([(556,498),(666,560),(556,622)], fill=green)
+            p.rectangle((962,524,1034,596),fill='#b72824')
+            p.text((998,664),'48 mm',font=v.draw.F(50),fill=ink,anchor='mm')
+            return v.trim(im)
+        # Separated in the detail so all three knots on the same eye are visible.
+        p.rounded_rectangle((1071,449,1308,705),72,fill='#3b4550')
+        p.rounded_rectangle((1122,483,1260,670),40,fill='white')
+        for j,col in enumerate(colors):
+            y=519+j*55
+            p.line((900,y,1186,y,1186,y-18,978,y-18),fill=col,width=9)
+            for x in (1006,1034):
+                p.ellipse((x-9,y-21,x+9,y+13),outline=col,width=7)
+            p.line((979,y-18,979,y+20),fill=col,width=9)
     # Show the knot loose. Knockouts distinguish the over- and underpasses.
     p.line((90,430,1260,430), fill='#ccd7dc', width=3)
 
@@ -114,7 +136,7 @@ def knot(done):
         cord([(610,556),(610,481)], red)
         p.polygon([(590,490),(630,490),(610,452)], fill=red)
         p.text((537,458),'8 mm',font=v.draw.F(27),anchor='mm',fill=ink)
-        p.text((970,513),'2×',font=v.draw.F(52),anchor='mm',fill=ink)
+        p.text((865,489),'2×',font=v.draw.F(52),anchor='mm',fill=ink)
     return v.trim(im)
 
 
@@ -151,8 +173,8 @@ def surfaces(shoe=True, rails=True):
             track('guide',-75,75,-127.5,-802.5)
     if shoe:
         plate('foot', 19, -75, 75, -748.5, -798.5, 48)
-        face('fold', 19, [(-75, 49, -773.5), (75, 49, -773.5),
-                          (75, 19, -773.5), (-75, 19, -773.5)])
+        face('fold', 19, [(-60, 49, -773.5), (60, 49, -773.5),
+                          (60, 19, -773.5), (-60, 19, -773.5)])
     return items
 
 
@@ -174,11 +196,17 @@ def fold(shoe):
     p = ImageDraw.Draw(im)
     card = '#ead49a'
     if not shoe:
-        p.rectangle((84, 94, 744, 578), fill=card, outline=ink, width=5)
-        dimension(p, (84, 73), (744, 73), '60 mm')
-        for y in (204, 336, 468):
-            for x in range(85, 739, 34):
-                p.line((x, y, x+20, y), fill=green, width=5)
+        outline=[(84,94),(744,94),(744,204),(678,204),(678,468),
+                 (744,468),(744,578),(84,578),(84,468),(150,468),(150,204),(84,204)]
+        p.polygon(outline,fill=card)
+        p.line(outline+[outline[0]],fill=ink,width=5)
+        dimension(p,(84,73),(744,73),'60 mm')
+        for y in (204,336,468):
+            for x in range(151,665,34):
+                p.line((x,y,x+19,y),fill=green,width=5)
+        dimension(p,(84,274),(150,274),'6 mm',(0,-31))
+        dimension(p,(678,401),(744,401),'6 mm',(0,-31))
+        dimension(p,(150,373),(678,373),'48 mm',(0,-38))
         for y, mm in ((149, 10), (270, 12), (402, 12), (523, 10)):
             label(p, 413, y, f'{mm} mm')
         p.line((780, 336, 897, 336), fill=green, width=12)
@@ -192,7 +220,9 @@ def fold(shoe):
         dimension(p, (1270, 274), (1270, 466), '12 mm', (0, 0))
     else:
         # View from the head, then a section through the lower rim.
-        p.rectangle((30, 348, 870, 516), fill=card, outline=ink, width=4)
+        p.rectangle((114, 348, 786, 510), fill=card, outline=ink, width=4)
+        p.rectangle((30, 510, 870, 516), fill=card, outline=ink, width=3)
+        dimension(p,(114,565),(786,565),'48 mm',(0,34))
         p.ellipse((282, 68, 618, 404), fill='#b6c4ce', outline=ink, width=5)
         p.ellipse((304, 90, 596, 382), outline='#8598a6', width=4)
         for i in range(6):
@@ -295,7 +325,7 @@ def tracks(lids=True):
             p.rectangle((x(a),y,x(b),y+36),fill="#635f61")
             if lids: p.rectangle((x(a),y+(-10 if y>200 else 10),x(b),y+36+(0 if y>200 else 10)),fill="#ffd334",outline=ink,width=3)
     p.rectangle((x(57),164,x(77),344),fill="#dab677",outline=ink,width=4)
-    p.line((x(68),164,x(68),344),fill=ink,width=7)
+    p.line((x(68),182,x(68),326),fill=ink,width=7)
     p.ellipse((x(0)-18,236,x(0)+18,272),outline=ink,width=9)
     for y in [196,254,312]:
         p.ellipse((x(340)-15,y-15,x(340)+15,y+15),outline=ink,width=8)
@@ -315,6 +345,8 @@ def tracks(lids=True):
     dimension(p,(480,790),(880,790),"10 mm")
     dimension(p,(880,790),(900,790),"½ mm",(90,-10))
     dimension(p,(426,630),(426,710),"2 mm",(-66,0))
-    label(p,1210,592,"0.5 mm")
-    p.line((1000,615,1100,592),fill=green,width=4)
+    p.rectangle((1140,468,1176,675),fill="#dab677",outline=ink,width=4)
+    dimension(p,(1000,501),(1140,501),"3.5 mm",(0,-36))
+    label(p,1288,591,"0.5 mm")
+    p.line((1000,615,1090,592),fill=green,width=4)
     return im

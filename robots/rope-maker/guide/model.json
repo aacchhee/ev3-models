@@ -89,10 +89,10 @@
       "Lade compare.py unten unter Modelldateien herunter. Wähle in Brick Studio „Code öffnen“."
     ],
     [
-      "Estimates for cotton after pre-twist. Yarn diameter · length · sled turns · finished rope",
-      "Anslag for bomull etter forsnurring. Garntykkelse · lengde · sledeomdreininger · ferdig tau",
-      "Расчёт для хлопка после скрутки нитей. Диаметр · длина · обороты салазок · длина каната",
-      "Schätzung für Baumwolle nach dem Vordrehen. Garnstärke · Länge · Schlittenumdrehungen · Seillänge"
+      "Ideal helix over all 340 mm. The fan, ties and relaxation shorten the result. Measure between ties after release. Diameter · span · sled turns · ideal length",
+      "Ideell spiral over alle 340 mm. Viften, knutene og avspenningen gjør tauet kortere. Mål mellom knutene når tauet er løst. Diameter · spenn · omdreininger · ideell lengde",
+      "Идеальная спираль на всех 340 мм. Веер, обвязки и усадка уменьшают длину. После снятия измерьте между обвязками. Диаметр · пролёт · обороты · идеальная длина",
+      "Ideale Spirale über alle 340 mm. Fächer, Knoten und Entspannung verkürzen das Seil. Miss nach dem Lösen zwischen den Knoten. Durchmesser · Abstand · Umdrehungen · ideale Länge"
     ],
     [
       "2 mm · 340 mm · 10 · ≈ 332 mm",
@@ -469,10 +469,10 @@
     },
     {
       "text": [
-        "Crease the 60 × 44 mm card across as shown.\nTape the two 12 mm faces together.\nLeave both 10 mm feet flat and smooth.",
-        "Brett kortet på 60 × 44 mm på tvers som vist.\nTeip sammen de to flatene på 12 mm.\nBegge føttene på 10 mm skal være flate og glatte.",
-        "Согните карточку 60 × 44 мм поперёк по схеме.\nСклейте лентой две полосы по 12 мм.\nОставьте обе лапки по 10 мм плоскими и гладкими.",
-        "Falze die Karte 60 × 44 mm wie gezeigt quer.\nKlebe die beiden 12-mm-Flächen zusammen.\nLass die beiden 10-mm-Füße flach und glatt."
+        "From each side of the 60 × 44 mm card cut a 6 × 24 mm notch in the middle.\nCrease along the dashed lines. Tape the 12 mm faces together.\nKeep both 10 mm feet flat and 60 mm wide.",
+        "Klipp et hakk på 6 × 24 mm midt på hver kortside av kortet på 60 × 44 mm.\nBrett langs strekene. Teip de to 12 mm flatene sammen.\nLa begge 10 mm føtter være flate og 60 mm brede.",
+        "На каждой короткой стороне карточки 60 × 44 мм вырежьте посередине выемку 6 × 24 мм.\nСогните по пунктиру. Склейте две грани по 12 мм.\nОбе ножки по 10 мм остаются плоскими, ширина 60 мм.",
+        "Schneide mittig aus beiden kurzen Seiten der Karte von 60 × 44 mm je 6 × 24 mm aus.\nFalte an den gestrichelten Linien. Klebe die beiden 12-mm-Flächen zusammen.\nLass beide 10-mm-Füße flach und 60 mm breit."
       ],
       "parts": ""
     },
@@ -586,19 +586,28 @@
     },
     {
       "text": [
-        "Still off, hitch each as in 51 with an 8 mm tail. Test each knot.\nSeparator 68 mm from sled eye. Hands off during the run.\nDownload turns.py under Model files at the bottom of the page. In Brick Studio choose Open code. See Projects.",
-        "Med strømmen av, fest hver som i 51 med 8 mm fri ende. Dra lett for å teste.\nSkillehjul 68 mm fra sledeøyet. Hold hendene unna under kjøring.\nLast ned turns.py fra Modellfiler nederst på siden. Velg Åpne kode i Brick Studio. Se Prosjekter.",
-        "Не включая питание, закрепите каждую как в 51, оставив 8 мм свободного конца. Слегка потяните для проверки.\nРазделитель в 68 мм от ушка салазок. Не касайтесь при работе.\nСкачайте turns.py из раздела «Файлы модели» внизу страницы. В Brick Studio выберите «Открыть код». Смотрите раздел «Проекты».",
-        "Strom aus. Wie in 51 knoten, 8 mm frei lassen. Zugprobe.\nTrenner 68 mm vor die Öse. Hände weg.\nLade turns.py unten unter Modelldateien herunter. Wähle in Brick Studio „Code öffnen“. Siehe Projekte."
+        "Power off. Tie each colour separately at the sled eye, twice around itself as shown.\nTug each knot. Have an adult trim all six tails to 8 mm.\nSet the separator 68 mm from the sled eye.",
+        "Slå av. Fest hver farge for seg i sledeøyet med to halvstikk som vist.\nPrøv hver knute. La en voksen klippe alle seks endene til 8 mm.\nSett skillehjulet 68 mm fra sledeøyet.",
+        "Питание выключено. Каждую нить закрепите на ушке салазок отдельно двумя полуштыками по рисунку.\nПроверьте узлы. Попросите взрослого обрезать все шесть хвостиков до 8 мм.\nПоставьте разделитель в 68 мм от ушка салазок.",
+        "Strom aus. Knote jede Farbe einzeln mit zwei halben Schlägen an die Schlittenöse.\nPrüfe alle Knoten. Lass einen Erwachsenen die sechs Enden auf 8 mm kürzen.\nSetze den Trenner 68 mm vor die Schlittenöse."
       ],
       "parts": ""
     },
     {
       "text": [
-        "After both motors stop, switch off the EV3.\nWrap each rope end twice. Tie right over left, then left over right.\nTug-test both ties before untying the eyes and unthreading.",
-        "Slå av EV3 når begge motorene har stoppet.\nSurr to ganger rundt hver ende. Knyt høyre over venstre, så venstre over høyre.\nDra lett i begge knutene før du løsner trådene fra øynene og trer dem ut.",
-        "Когда оба мотора остановятся, выключите EV3.\nОбмотайте каждый конец дважды. Завяжите правый поверх левого, затем левый поверх правого.\nПроверьте оба узла натяжением, затем отвяжите нити и вытяните их из разделителя.",
-        "Schalte den EV3 aus, sobald beide Motoren stehen.\nUmwickle jedes Ende zweimal. Knote rechts über links, dann links über rechts.\nPrüfe beide Knoten durch Ziehen, bevor du die Fäden löst und ausfädelst."
+        "Download turns.py under Model files at the bottom of the page. In Brick Studio choose Open code. See Projects.\nMark the last 35 mm before the three eyes. Keep hands clear.\nPress right. Stop with centre if it sticks or the sled moves 48 mm.",
+        "Last ned turns.py fra Modellfiler nederst på siden. Velg Åpne kode i Brick Studio. Se Prosjekter.\nMerk av de siste 35 mm før de tre øynene. Hold hendene unna.\nTrykk høyre. Stopp med midtknappen hvis noe sitter fast eller sleden går 48 mm.",
+        "Скачайте turns.py из раздела «Файлы модели» внизу страницы. В Brick Studio выберите «Открыть код». Смотрите раздел «Проекты».\nОтметьте последние 35 мм до трёх ушек. Уберите руки.\nНажмите вправо. При заедании или ходе салазок 48 мм нажмите центр.",
+        "Lade turns.py unten unter Modelldateien herunter. Wähle in Brick Studio „Code öffnen“. Siehe Projekte.\nMarkiere die letzten 35 mm vor den drei Ösen. Hände weg.\nDrück rechts. Bei Klemmen oder 48 mm Schlittenweg mit der Mitte stoppen."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "After both motors stop, switch off the EV3. Bind within 9 mm of each end of the twist.\nWrap each rope end twice. Tie right over left, then left over right.\nTug-test both ties before untying the eyes and unthreading.",
+        "Slå av EV3 når begge motorene har stoppet. Bind innen 9 mm fra hver ende av den tvinnede delen.\nSurr to ganger rundt hver ende. Knyt høyre over venstre, så venstre over høyre.\nDra lett i begge knutene før du løsner trådene fra øynene og trer dem ut.",
+        "Когда оба мотора остановятся, выключите EV3. Перевяжите в пределах 9 мм от обоих концов скрутки.\nОбмотайте каждый конец дважды. Завяжите правый поверх левого, затем левый поверх правого.\nПроверьте оба узла натяжением, затем отвяжите нити и вытяните их из разделителя.",
+        "Schalte den EV3 aus, sobald beide Motoren stehen. Binde höchstens 9 mm von jedem Ende des gedrehten Stücks ab.\nUmwickle jedes Ende zweimal. Knote rechts über links, dann links über rechts.\nPrüfe beide Knoten durch Ziehen, bevor du die Fäden löst und ausfädelst."
       ],
       "parts": ""
     }

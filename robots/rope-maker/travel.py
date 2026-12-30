@@ -37,6 +37,11 @@ def lesson(robot: ClassroomRobot):
         robot.reset_degrees(SLED)
         phase = 0
         reason = "Stopped"
+        first = robot.distance(RANGE, "mm")
+        last = first
+        if first < 225 or first > 335:
+            ok = False
+            reason = "Check echo"
         while phase < 2 and ok:
             goal = twist * 360
             if phase == 1:
@@ -48,20 +53,23 @@ def lesson(robot: ClassroomRobot):
             power = 16
             running = False
             matches = 0
-            origin = 0
+            origin = last
             if phase == 1:
                 robot.write("Read both scales", 5)
-                origin = robot.distance(RANGE, "mm")
                 for sample in range(30):
                     if ok:
                         robot.wait(0.05)
+                        gap = robot.distance(RANGE, "mm")
                         if robot.button_is("center", "pressed"):
                             ok = False
                             reason = "Stopped"
-                        elif origin < 225 or origin > 335 or abs(robot.distance(RANGE, "mm") - origin) > 2:
+                        elif first - gap >= 48:
+                            ok = False
+                            reason = "Check sled"
+                        elif gap > first + 3 or abs(gap - origin) > 2:
                             ok = False
                             reason = "Check echo"
-            last = origin
+                        last = gap
             robot.reset_timer()
             while ok and progress < goal and matches < 3:
                 if robot.button_is("center", "pressed"):
@@ -74,11 +82,18 @@ def lesson(robot: ClassroomRobot):
                     progress = robot.degrees(HEAD)
                 else:
                     progress = robot.degrees(SLED)
+                if ok:
                     gap = robot.distance(RANGE, "mm")
-                    if abs(last - gap) > 3 or gap > origin + 3 or origin - gap > 20:
+                    if first - gap >= 48:
+                        ok = False
+                        reason = "Check sled"
+                    elif abs(last - gap) > 3 or gap > first + 3:
                         ok = False
                         reason = "Check echo"
-                    elif origin - gap >= 15:
+                    elif phase == 1 and (gap > origin + 3 or origin - gap > 20):
+                        ok = False
+                        reason = "Check echo"
+                    elif phase == 1 and origin - gap >= 15:
                         if progress < 8 * 360:
                             ok = False
                             reason = "Check sled"

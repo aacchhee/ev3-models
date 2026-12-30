@@ -77,3 +77,4 @@ Source · [Brick Studio](https://ropesandpoles.blogspot.com/2016/12/lego-machine
 [Step 51](guide/51.webp)
 [Step 52](guide/52.webp)
 [Step 53](guide/53.webp)
+[Step 54](guide/54.webp)

@@ -70,8 +70,8 @@ for n,f in enumerate(frames,1):
         image=layout([parts[k] for k in step['draw']]+surfaces(False,False)+dressing()[-1:],kind)
     elif kind=='tie-off':
         image=knot(True)
-    elif kind=='load':
-        image=knot(False)
+    elif kind in ('load','start'):
+        image=knot(False,kind=='start')
     elif kind != 'thread':
         image=v.draw_step(draft/name,plan,parts,f,settings,scene,False)
     if kind=='lead-1':
