@@ -36,7 +36,8 @@ def lesson(robot: ClassroomRobot):
         while moving and robot.degrees(EARS) > -22 and robot.timer() < 1.20:
             before = robot.degrees(EARS)
             robot.wait(0.04)
-            moving = robot.degrees(EARS) < before
+            # A motor needs a moment to start. After that, no turning means something blocks it.
+            moving = robot.timer() < 0.3 or robot.degrees(EARS) < before
         robot.motor_stop(EARS)
         ready = abs(robot.degrees(EARS) - -22) <= 4
 
@@ -47,7 +48,7 @@ def lesson(robot: ClassroomRobot):
         while moving and robot.degrees(EARS) < 0 and robot.timer() < 1.20:
             before = robot.degrees(EARS)
             robot.wait(0.04)
-            moving = robot.degrees(EARS) > before
+            moving = robot.timer() < 0.3 or robot.degrees(EARS) > before
         robot.motor_stop(EARS)
         ready = abs(robot.degrees(EARS) - 0) <= 4
 
@@ -58,7 +59,7 @@ def lesson(robot: ClassroomRobot):
         while moving and robot.degrees(TRUNK) > -16 and robot.timer() < 1.20:
             before = robot.degrees(TRUNK)
             robot.wait(0.04)
-            moving = robot.degrees(TRUNK) < before
+            moving = robot.timer() < 0.3 or robot.degrees(TRUNK) < before
         robot.motor_stop(TRUNK)
         ready = abs(robot.degrees(TRUNK) - -16) <= 4
 
@@ -69,7 +70,7 @@ def lesson(robot: ClassroomRobot):
         while moving and robot.degrees(TRUNK) < 0 and robot.timer() < 1.20:
             before = robot.degrees(TRUNK)
             robot.wait(0.04)
-            moving = robot.degrees(TRUNK) > before
+            moving = robot.timer() < 0.3 or robot.degrees(TRUNK) > before
         robot.motor_stop(TRUNK)
         ready = abs(robot.degrees(TRUNK) - 0) <= 4
     robot.motor_stop(TRUNK)

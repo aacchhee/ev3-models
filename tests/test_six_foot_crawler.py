@@ -42,7 +42,7 @@ class CrawlerTest(TestCase):
 
     def test_jammed_right_stops_both(self):
         for name in ("walk", "turn", "phase"):
-            self.assertEqual(self.run_file(name, 500, Jammed), (-9, 0))
+            self.assertEqual(self.run_file(name, 500, Jammed), (-45, 0))
 
     def test_ports(self):
         cls = robot_for("six-foot-crawler", left="D", ultrasonic=2)

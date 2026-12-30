@@ -17,10 +17,10 @@
  ],
  "use": [
   [
-   "Draft. Build without power. Do not operate until the assembly and cable paths have been checked.",
-   "Utkast. Bygg uten strøm. Ikke start før montering og kabelføring er kontrollert.",
-   "Черновик. Собирайте без питания. До проверки сборки и проводов не включайте.",
-   "Entwurf. Stromlos bauen. Erst nach Prüfung von Aufbau und Kabelwegen betreiben."
+   "Before you switch on, check both cables and turn the arm by hand.",
+   "Sjekk begge kablene og drei armen for hånd før du slår på.",
+   "До включения проверьте оба провода и поверните рычаг рукой.",
+   "Prüfe vor dem Einschalten beide Kabel und drehe den Arm von Hand."
   ],
   [
    "Select a .py file under Model files. In Brick Studio choose Open code. Press and release the centre button to start. Press it again to stop.",

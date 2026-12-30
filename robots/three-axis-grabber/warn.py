@@ -130,7 +130,8 @@ def lesson(robot: ClassroomRobot):
         while moving and robot.degrees(JAW) > 3 and robot.timer() < 0.72:
             before = robot.degrees(JAW)
             robot.wait(0.04)
-            moving = robot.degrees(JAW) < before
+            # A motor needs a moment to start. After that, no turning means something blocks it.
+            moving = robot.timer() < 0.3 or robot.degrees(JAW) < before
         robot.motor_stop(JAW)
         robot.wait(0.6)
 

@@ -36,7 +36,8 @@ def lesson(robot: ClassroomRobot):
         while moving and robot.degrees(JAW) < 38 and robot.timer() < 0.95:
             previous = robot.degrees(JAW)
             robot.wait(0.04)
-            moving = robot.degrees(JAW) != previous
+            # A motor needs a moment to start. After that, no turning means something blocks it.
+            moving = robot.timer() < 0.3 or robot.degrees(JAW) != previous
         robot.motor_stop(JAW)
         ready = abs(robot.degrees(JAW) - 38) <= 5
 
@@ -65,7 +66,7 @@ def lesson(robot: ClassroomRobot):
         while moving and robot.degrees(ARM) > -21 and robot.timer() < 0.55:
             previous = robot.degrees(ARM)
             robot.wait(0.04)
-            moving = robot.degrees(ARM) != previous
+            moving = robot.timer() < 0.3 or robot.degrees(ARM) != previous
         robot.motor_stop(ARM)
         ready = abs(robot.degrees(ARM) - -21) <= 5
 
@@ -88,7 +89,7 @@ def lesson(robot: ClassroomRobot):
         while moving and robot.degrees(JAW) > 2 and robot.timer() < 0.95:
             previous = robot.degrees(JAW)
             robot.wait(0.04)
-            moving = robot.degrees(JAW) < previous
+            moving = robot.timer() < 0.3 or robot.degrees(JAW) < previous
         robot.motor_stop(JAW)
         ready = robot.degrees(JAW) <= 16
 
@@ -99,7 +100,7 @@ def lesson(robot: ClassroomRobot):
         while moving and robot.degrees(ARM) > -55 and robot.timer() < 0.9:
             previous = robot.degrees(ARM)
             robot.wait(0.04)
-            moving = robot.degrees(ARM) != previous
+            moving = robot.timer() < 0.3 or robot.degrees(ARM) != previous
         robot.motor_stop(ARM)
         ready = abs(robot.degrees(ARM) - -55) <= 5
 
@@ -115,7 +116,7 @@ def lesson(robot: ClassroomRobot):
         while moving and robot.degrees(JAW) < 38 and robot.timer() < 1.05:
             previous = robot.degrees(JAW)
             robot.wait(0.04)
-            moving = robot.degrees(JAW) != previous
+            moving = robot.timer() < 0.3 or robot.degrees(JAW) != previous
         robot.motor_stop(JAW)
         ready = abs(robot.degrees(JAW) - 38) <= 5
 

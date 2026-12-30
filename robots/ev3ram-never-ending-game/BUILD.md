@@ -10,13 +10,13 @@
 
 © 2014-2020 EV3 robots and more · EV3 Robots and More · © Copyright 2018 · Neu gezeichnet von Brick Studio. Neue Schritte und Kabelwege. · LDraw.org CC BY 2.0 / 4.0 · CC BY-NC-SA 4.0
 
-Draft. Build without power. Do not operate until the assembly and cable paths have been checked.
+Before you switch on, check both cables and turn the arm by hand.
 
-Utkast. Bygg uten strøm. Ikke start før montering og kabelføring er kontrollert.
+Sjekk begge kablene og drei armen for hånd før du slår på.
 
-Черновик. Собирайте без питания. До проверки сборки и проводов не включайте.
+До включения проверьте оба провода и поверните рычаг рукой.
 
-Entwurf. Stromlos bauen. Erst nach Prüfung von Aufbau und Kabelwegen betreiben.
+Prüfe vor dem Einschalten beide Kabel und drehe den Arm von Hand.
 
 ### 1 / 110
 

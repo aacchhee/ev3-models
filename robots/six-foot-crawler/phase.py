@@ -21,7 +21,8 @@ def lesson(robot: ClassroomRobot):
         leftBefore = robot.degrees(LEFT)
         rightBefore = robot.degrees(RIGHT)
         robot.wait(0.06)
-        clear = robot.degrees(LEFT) < leftBefore and robot.degrees(RIGHT) < rightBefore
+        # A motor needs a moment to start. After that, no turning means something blocks it.
+        clear = robot.timer() < 0.3 or (robot.degrees(LEFT) < leftBefore and robot.degrees(RIGHT) < rightBefore)
     robot.motor_stop(LEFT)
     robot.motor_stop(RIGHT)
     if robot.degrees(LEFT) > -420 or robot.degrees(RIGHT) > -420:
@@ -37,7 +38,7 @@ def lesson(robot: ClassroomRobot):
         while clear and robot.degrees(RIGHT) > -108 and robot.timer() < 1.1:
             rightBefore = robot.degrees(RIGHT)
             robot.wait(0.06)
-            clear = robot.degrees(RIGHT) < rightBefore
+            clear = robot.timer() < 0.3 or robot.degrees(RIGHT) < rightBefore
         robot.motor_stop(RIGHT)
         if not (robot.degrees(RIGHT) <= -96):
             clear = False
@@ -55,7 +56,7 @@ def lesson(robot: ClassroomRobot):
             leftBefore = robot.degrees(LEFT)
             rightBefore = robot.degrees(RIGHT)
             robot.wait(0.06)
-            clear = robot.degrees(LEFT) < leftBefore and robot.degrees(RIGHT) < rightBefore
+            clear = robot.timer() < 0.3 or (robot.degrees(LEFT) < leftBefore and robot.degrees(RIGHT) < rightBefore)
         robot.motor_stop(LEFT)
         robot.motor_stop(RIGHT)
         if not (robot.degrees(LEFT) <= -420 and robot.degrees(RIGHT) <= -420):
@@ -71,7 +72,7 @@ def lesson(robot: ClassroomRobot):
         while clear and robot.degrees(RIGHT) > -108 and robot.timer() < 1.1:
             rightBefore = robot.degrees(RIGHT)
             robot.wait(0.06)
-            clear = robot.degrees(RIGHT) < rightBefore
+            clear = robot.timer() < 0.3 or robot.degrees(RIGHT) < rightBefore
         robot.motor_stop(RIGHT)
         if not (robot.degrees(RIGHT) <= -96):
             clear = False

@@ -1,6 +1,6 @@
 # Never Ending Game
 
-Draft. Build without power. Do not operate until the assembly and cable paths have been checked.
+Before you switch on, check both cables and turn the arm by hand.
 
 Select a .py file under Model files. In Brick Studio choose Open code. Press and release the centre button to start. Press it again to stop.
 

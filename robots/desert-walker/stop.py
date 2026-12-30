@@ -24,7 +24,8 @@ def lesson(robot: ClassroomRobot):
             rightBefore = robot.degrees(RIGHT)
             leftBefore = robot.degrees(LEFT)
             robot.wait(0.08)
-            moving = robot.degrees(RIGHT) > rightBefore and robot.degrees(LEFT) > leftBefore
+            # A motor needs a moment to start. After that, no turning means something blocks it.
+            moving = robot.timer() < 0.3 or (robot.degrees(RIGHT) > rightBefore and robot.degrees(LEFT) > leftBefore)
             if abs(robot.degrees(LEFT) - robot.degrees(RIGHT)) > 20:
                 moving = False
             gap = robot.distance(EYES, "mm")

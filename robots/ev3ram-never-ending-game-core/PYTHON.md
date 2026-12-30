@@ -1,6 +1,6 @@
 # Never Ending Game · Core
 
-Draft. Build without power. Do not operate until the assembly and cable paths have been checked.
+Before you switch on, check both cables and turn the arm by hand.
 
 Core • Leave off the panels and two deck beams. Two 32009 beams and axle 60485 form the arm.
 

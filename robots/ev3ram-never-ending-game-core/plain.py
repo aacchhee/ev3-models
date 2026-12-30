@@ -53,6 +53,7 @@ def lesson(robot: ClassroomRobot):
                 if abs(robot.degrees(ARM) - goal) > 10:
                     safe = False
                 if safe:
+                    # The arm may have rolled on to 98 degrees after braking.
                     goal = 0
                     start = robot.timer()
                     here = robot.degrees(ARM)
@@ -63,7 +64,7 @@ def lesson(robot: ClassroomRobot):
                         sign = -1
                     while safe and (goal - here) * sign > 3:
                         now = robot.timer()
-                        if now - start >= 1.5 or here < -8 or here > 91 or robot.button_is("center"):
+                        if now - start >= 1.5 or here < -8 or here > 99 or robot.button_is("center"):
                             safe = False
                         elif now - sample >= 0.24:
                             if (here - previous) * sign < 3:

@@ -48,6 +48,8 @@ def lesson(robot: ClassroomRobot):
     stamp = 0
     old_left = 0
     old_right = 0
+    finish_left = 8
+    finish_right = 8
     left = 0
     right = 0
     gap = 0
@@ -106,11 +108,21 @@ def lesson(robot: ClassroomRobot):
                 safe = False
         power_left = robot.round((left_goal - left) * 3)
         power_right = robot.round((demand - right) * 3)
-        # Overcome low duty losses near the final two counts.
-        if left_goal == end_left and power_left < 10:
-            power_left = 10
-        if (demand == end_right or demand == 360) and power_right < 10 and right < demand - 1:
-            power_right = 10
+        # Add power step by step if the last degrees need more to overcome friction.
+        if left_goal == end_left and left < end_left - 1:
+            if finish_left < 26:
+                finish_left = finish_left + 2
+            if power_left < finish_left:
+                power_left = finish_left
+        else:
+            finish_left = 8
+        if (demand == end_right or demand == 360) and right < demand - 1:
+            if finish_right < 26:
+                finish_right = finish_right + 2
+            if power_right < finish_right:
+                power_right = finish_right
+        else:
+            finish_right = 8
         if power_left > 40:
             power_left = 40
         if power_right > 40:

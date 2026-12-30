@@ -20,7 +20,8 @@ def lesson(robot: ClassroomRobot):
         leftBefore = robot.degrees(LEFT)
         rightBefore = robot.degrees(RIGHT)
         robot.wait(0.06)
-        clear = robot.degrees(LEFT) < leftBefore and robot.degrees(RIGHT) < rightBefore
+        # A motor needs a moment to start. After that, no turning means something blocks it.
+        clear = robot.timer() < 0.3 or (robot.degrees(LEFT) < leftBefore and robot.degrees(RIGHT) < rightBefore)
     robot.motor_stop(LEFT)
     robot.motor_stop(RIGHT)
     robot.motor_stop(LEFT)
