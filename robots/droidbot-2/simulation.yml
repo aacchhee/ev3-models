@@ -1,0 +1,13 @@
+# In model.ldr the 41897 tyre centres differ by 260 LDU along z.
+# GUIDE.md assigns 1 to the left and 3 to the right, about 96 mm apart.
+# Estimate forward offsets from the 95650 lenses and 95652 transducers.
+droidbot-2:
+  ports: BC
+  sign: 1
+  diameter: 56
+  spacing: 104
+  sensors: [color, gyro, color, ultrasonic]
+  colorOrder: [1, 3]
+  rangeOffset: 52
+  colorOffset: 48
+  colorSpacing: 96

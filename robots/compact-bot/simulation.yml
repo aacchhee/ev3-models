@@ -1,0 +1,9 @@
+# In model.ldr the two drive motors carry 41897 tyres centred at
+# z = -187.5 and 107.5 LDU. Use the nominal diameter and profile.json
+# wiring. The middle motor on A runs the attachment.
+compact-bot:
+  ports: BC
+  sign: 1
+  diameter: 56
+  spacing: 118
+  sensors: ['', gyro, '', '']

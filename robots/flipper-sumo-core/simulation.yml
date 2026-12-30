@@ -1,0 +1,12 @@
+# In model.ldr the 41897 tyres are centred at z = ±170 LDU.
+# Use the Core Set wiring in profile.json. Estimate offsets from the
+# 95650 lenses and 95652 transducers, with the range beam centred.
+flipper-sumo-core:
+  ports: BC
+  sign: 1
+  diameter: 56
+  spacing: 136
+  sensors: ['', '', color, ultrasonic]
+  rangeOffset: 20
+  colorOffset: 24
+  sideOffset: -32

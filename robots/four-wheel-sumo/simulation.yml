@@ -1,0 +1,13 @@
+# In model.ldr the 55976 tyres span 142 LDU in diameter, with about
+# 420.5 LDU between sides. BUILD.md shows equal end gears with an idler,
+# so both axles turn together. Estimate turns around their midpoint.
+# The 95650 lenses are about 40 mm ahead. The simulated range origin
+# stops at 80 mm, short of the 95652 transducers at about 108 mm.
+four-wheel-sumo:
+  ports: BC
+  sign: 1
+  diameter: 56.8
+  spacing: 168.2
+  sensors: ['', '', color, ultrasonic]
+  rangeOffset: 80
+  colorOffset: 40

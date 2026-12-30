@@ -1,0 +1,13 @@
+# In model.ldr each side carries two 44309 tyres of diameter 108 LDU,
+# at 140 and 195 LDU from the centre. Use the midpoint for each pair.
+# Estimate offsets from the 95650 and 95654 lenses. The simulated range
+# beam is centred. See profile.json for the Home Set wiring.
+flipper-sumo:
+  ports: BC
+  sign: 1
+  diameter: 43.2
+  spacing: 134
+  sensors: ['', '', color, infrared]
+  rangeOffset: 22
+  colorOffset: 24
+  sideOffset: -32

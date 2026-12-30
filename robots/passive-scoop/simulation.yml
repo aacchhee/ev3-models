@@ -1,0 +1,10 @@
+# CREDITS.md specifies 56 mm tyres and the ports in profile.json.
+# In model.ldr the 41897 tyres sit at x = ±210 LDU. Estimate the
+# range origin from the 95652 transducers above the scoop.
+passive-scoop:
+  ports: BC
+  sign: 1
+  diameter: 56
+  spacing: 168
+  sensors: ['', '', '', ultrasonic]
+  rangeOffset: 12

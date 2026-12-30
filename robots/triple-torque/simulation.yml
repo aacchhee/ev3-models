@@ -1,0 +1,16 @@
+# In model.ldr the 41897 tyres are 340 LDU apart. A 12-tooth pinion
+# drives a 36-tooth gear, reversing the inverted motors (ev3lessons.py).
+# See profile.json for the left and right inputs. Estimate offsets from
+# 95650 and 95652. The range origin is limited to 80 mm (about 84 mm
+# in the model).
+triple-torque:
+  ports: BC
+  sign: 1
+  diameter: 56
+  spacing: 136
+  sensors: [color, '', color, ultrasonic]
+  colorOrder: [3, 1]
+  driveRatio: 0.3333333333333333
+  rangeOffset: 80
+  colorOffset: 40
+  colorSpacing: 96

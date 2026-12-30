@@ -1,0 +1,11 @@
+# In model.ldr the 41897 tyres are centred at x = ±160 LDU. Follow
+# profile.json and classroom_vehicles/upright_rover_core.py for the
+# drive order and reversed motors. The 95652 transducers sit about
+# 140 mm ahead of the axle. The simulated range origin stops at 80 mm.
+upright-rover-core:
+  ports: BC
+  sign: -1
+  diameter: 56
+  spacing: 128
+  sensors: ['', '', '', ultrasonic]
+  rangeOffset: 80

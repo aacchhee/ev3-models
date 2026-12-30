@@ -1,9 +1,35 @@
 # GUIDE.md specifies 56 mm tyres, 118 mm spacing and the colour sensor ports.
 # In assembly.ldr the 41897 tyre centres differ by 295 LDU (0.4 mm each).
-# Include the optional sensors from profile.json for classroom programs.
+# Include the optional sensors in profile.json. Estimate offsets from
+# the 95650 lens midpoints and 95652 transducers, with one sensor on
+# the right or a pair 96 mm apart.
 discovery:
   ports: BC
   sign: 1
   diameter: 56
   spacing: 118
   sensors: [touch, gyro, color, ultrasonic]
+  rangeOffset: 60
+  colorOffset: 48
+  sideOffset: 48
+
+discovery-range:
+  ports: BC
+  sign: 1
+  diameter: 56
+  spacing: 118
+  sensors: [touch, gyro, color, ultrasonic]
+  rangeOffset: 60
+  colorOffset: 48
+  sideOffset: 48
+
+discovery-dual:
+  ports: BC
+  sign: 1
+  diameter: 56
+  spacing: 118
+  sensors: [color, gyro, color, ultrasonic]
+  colorOrder: [1, 3]
+  rangeOffset: 60
+  colorOffset: 48
+  colorSpacing: 96

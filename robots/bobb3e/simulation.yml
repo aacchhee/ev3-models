@@ -3,10 +3,12 @@
 # Step 23 places the belts at x = ±160 LDU. The drawn segments span 8 mm
 # on the straight and 30° around a rim. Estimate the equivalent diameter
 # as 12 × 8 mm / pi. Actual belt travel and slip have not been measured.
+# The 95654 lens sits about 10 mm ahead of the midpoint between the rims.
 bobb3e:
   ports: BC
   sign: -1
-  driveRatio: 0.6
   diameter: 30.56
   spacing: 128
   sensors: ['', '', '', infrared]
+  driveRatio: 0.6
+  rangeOffset: 10

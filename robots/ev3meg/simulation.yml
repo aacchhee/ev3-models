@@ -1,0 +1,13 @@
+# In model.ldr the 44309 tyres span 108 LDU in diameter and sit at
+# x = ±180 LDU. Steps 27 and 79 put the rear wheels on the motor hubs.
+# Use profile.json and tests/test_robotsquare.py for C on the left and
+# negative forward power. Estimate offsets from the 95650 and 95654
+# lenses relative to the driven axle.
+ev3meg:
+  ports: CB
+  sign: -1
+  diameter: 43.2
+  spacing: 144
+  sensors: ['', '', color, infrared]
+  rangeOffset: 55
+  colorOffset: 128

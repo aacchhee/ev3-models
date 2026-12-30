@@ -1,0 +1,34 @@
+# In assembly.ldr the 44309 tyres span 108 LDU in diameter and sit
+# at z = -62 and 180 LDU. GUIDE.md assigns 3 to the right and 1 to the
+# optional left sensor. Estimate offsets from the 95650 and 95654 lenses.
+# The simulation centres the range beam and uses the profile.json options.
+enterprise:
+  ports: BC
+  sign: 1
+  diameter: 43.2
+  spacing: 96.8
+  sensors: [touch, gyro, color, infrared]
+  rangeOffset: 46
+  colorOffset: 48
+  sideOffset: 32
+
+enterprise-range:
+  ports: BC
+  sign: 1
+  diameter: 43.2
+  spacing: 96.8
+  sensors: [touch, gyro, color, infrared]
+  rangeOffset: 46
+  colorOffset: 48
+  sideOffset: 32
+
+enterprise-dual:
+  ports: BC
+  sign: 1
+  diameter: 43.2
+  spacing: 96.8
+  sensors: [color, gyro, color, infrared]
+  colorOrder: [1, 3]
+  rangeOffset: 46
+  colorOffset: 48
+  colorSpacing: 64
