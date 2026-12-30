@@ -1,27 +1,7 @@
-# Inventory comparison
+# Paddle Skiff · 45544
 
-One EV3 Education Core 45544 plus one Resource Set 45560. Counts group the actual placements by LDraw design and colour. A question mark means the local stock table has no entry. Cables and batteries are separate.
+One 45544 with the rechargeable pack. The AA option uses six matching cells and the flat cover. The [bill of materials](parts.md) counts each device once. A thin non-slip strip, paper and a ruler are course materials.
 
-| Design | Colour | Used | Stock | Extra |
-|---|---:|---:|---:|---:|
-| 2780 | 0 | 24 | 230 | 0 |
-| 32062 | 4 | 4 | 32 | 0 |
-| 32123 | 14 | 8 | 26 | 0 |
-| 32278 | 15 | 2 | 19 | 0 |
-| 32523 | 0 | 2 | 2 | 0 |
-| 32523 | 1 | 4 | 4 | 0 |
-| 32523 | 4 | 6 | 6 | 0 |
-| 32523 | 71 | 3 | 10 | 0 |
-| 3649 | 71 | 2 | 4 | 0 |
-| 3705 | 0 | 4 | 9 | 0 |
-| 3707 | 0 | 2 | 3 | 0 |
-| 3708 | 0 | 2 | 3 | 0 |
-| 3713 | 71 | 8 | 55 | 0 |
-| 40490 | 71 | 4 | 13 | 0 |
-| 41239 | 71 | 4 | 6 | 0 |
-| 4519 | 71 | 4 | 26 | 0 |
-| 6536 | 71 | 4 | 12 | 0 |
-| 6558 | 1 | 10 | 63 | 0 |
-| 95646 | 15 | 1 | 1 | 0 |
-| 95658 | 15 | 2 | 2 | 0 |
-| 99380 | 15 | 1 | 1 | 0 |
+All 115 placements fit the stock list including colours. The runners use two green 3L beams. The two spacers and cable clip use three yellow 3L beams. This leaves the four red 3L beams for the starting feet and all four blue ones for the transverse feet. The three bridge layers use the four 7L beams and the last two 9L beams. The other four 9L beams form the forks.
+
+The three extra layers between the EV3 and its supports lift the USB socket by 24 mm. Load the four end pins with their short tips up. Keep the middle of the forward bar free beneath the charger.

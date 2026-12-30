@@ -1,0 +1,3385 @@
+{
+  "source": "model.ldr",
+  "reader": {
+    "name": "Paddle Skiff",
+    "kit": "45544",
+    "lesson": "paddle-skiff",
+    "leadSteps": [
+      23,
+      24,
+      26
+    ],
+    "ports": {
+      "B": "large",
+      "C": "large",
+      "2": "gyro"
+    },
+    "optional": "",
+    "summary": [
+      "Two paddle wheels turn the skiff on dry land.",
+      "To skovlhjul snur båten på land.",
+      "Два гребных колеса поворачивают лодку на суше.",
+      "Zwei Schaufelräder drehen das Boot an Land."
+    ],
+    "projects": [
+      "skiff-turn",
+      "skiff-aim",
+      "skiff-check"
+    ],
+    "use": [
+      [
+        "Download heading.py from Model files at the bottom of the page and choose Open code in Brick Studio.",
+        "Last ned heading.py fra Modellfiler nederst på siden og velg Åpne kode i Brick Studio.",
+        "Скачайте heading.py в разделе «Файлы модели» внизу страницы и выберите «Открыть код» в Brick Studio.",
+        "Lade heading.py unten auf der Seite unter Modelldateien herunter und wähle in Brick Studio „Code öffnen“."
+      ],
+      [
+        "The nose is the EV3 end. For the wheels choose B, C and ↑− so that minus goes forwards.",
+        "EV3 er i baugen. Velg B, C og ↑− for hjulene slik at minus går fremover.",
+        "Нос со стороны EV3. Для колёс выберите B, C и ↑−, чтобы минус означал движение вперёд.",
+        "Vorn ist der EV3. Wähle für die Räder B, C und ↑−, damit Minus vorwärts fährt."
+      ],
+      [
+        "Keep the skiff dry. Use a hard smooth floor away from edges. Lay a flat non-slip strip 300 × 120 mm, at most 1 mm thick, under both paddle wheels.",
+        "Hold båten tørr. Bruk et hardt, glatt gulv langt fra kanter. Legg en flat, sklisikker strimmel på 300 × 120 mm, høyst 1 mm tykk, under begge skovlhjulene.",
+        "Не мочите лодку. Выберите гладкий твёрдый пол вдали от краёв. Подложите под оба колеса нескользящую полоску 300 × 120 мм толщиной до 1 мм.",
+        "Halte das Boot trocken. Wähle glatten, harten Boden fern von Kanten. Lege einen flachen Antirutschstreifen von 300 × 120 mm und höchstens 1 mm Dicke unter beide Schaufelräder."
+      ],
+      [
+        "Centre one red foot of each wheel on the strip. Both black shoes must slide on the bare floor. Keep a metre free all round.",
+        "Sett én rød fot på hvert hjul midt på strimmelen. Begge svarte sko skal gli på bart gulv. Ha en meter fri plass rundt.",
+        "Поставьте по одной красной опоре каждого колеса на середину полоски. Обе чёрные накладки должны скользить по голому полу. Освободите метр со всех сторон.",
+        "Stelle je einen roten Fuß beider Räder mittig auf den Streifen. Beide schwarzen Schuhe müssen auf dem blanken Boden gleiten. Lass ringsum einen Meter frei."
+      ],
+      [
+        "Look from the gyro towards the EV3. B is on the left and C on the right. Keep the skiff still while switching on and starting heading.py.",
+        "Se fra gyrosensoren mot EV3. B er til venstre og C til høyre. La båten stå stille når du slår på og starter heading.py.",
+        "Смотрите от гиродатчика к EV3. B слева, C справа. Не трогайте лодку при включении и запуске heading.py.",
+        "Blicke vom Gyrosensor zum EV3. B liegt links und C rechts. Lass das Boot beim Einschalten und beim Start von heading.py ruhig stehen."
+      ],
+      [
+        "Watch the nose turn 12° clockwise and back. If you see red, check for slipping feet, drift or swapped leads before you try again.",
+        "Se baugen dreie 12° med klokka og tilbake. Ved rødt lys sjekker du om føttene glipper, vinkelen driver eller kablene er byttet om.",
+        "Нос должен повернуться на 12° по часовой стрелке и обратно. При красном свете проверьте сцепление опор, дрейф угла и подключение моторов.",
+        "Der Bug dreht sich 12° im Uhrzeigersinn und zurück. Prüfe bei Rot, ob die Füße rutschen, der Winkel wandert oder die Kabel vertauscht sind."
+      ]
+    ],
+    "credit": [
+      "Model inspired by Fllcasts. Drawn by Brick Studio, with parts from LDraw.org (CC BY 2.0 and 4.0)",
+      "Modell inspirert av Fllcasts. Tegnet av Brick Studio, med deler fra LDraw.org (CC BY 2.0 og 4.0)",
+      "Модель создана по мотивам проекта Fllcasts. Нарисовано Brick Studio, детали LDraw.org (CC BY 2.0 и 4.0)",
+      "Modell nach einer Idee von Fllcasts. Gezeichnet von Brick Studio, mit Teilen von LDraw.org (CC BY 2.0 und 4.0)"
+    ],
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "start": {
+    "name": "Paddle Skiff",
+    "sets": [
+      "45544"
+    ],
+    "extra_parts": [],
+    "from_expansion_set": [],
+    "overview": [
+      "Two paddle wheels turn the skiff on dry land.\nThe front runners slide while the red feet grip.\nThe rear gyro measures the turn and the way back.",
+      "To skovlhjul snur båten på land.\nMeiene foran glir mens de røde føttene får feste.\nGyrosensoren bak måler svingen og veien tilbake.",
+      "Два гребных колеса поворачивают лодку на суше.\nПередние полозья скользят, а красные опоры цепляются за коврик.\nГиродатчик сзади измеряет поворот и возврат.",
+      "Zwei Schaufelräder drehen das Boot an Land.\nDie Kufen vorn gleiten, während die roten Füße greifen.\nDer Gyrosensor hinten misst die Drehung und den Rückweg."
+    ],
+    "before_you_start": [
+      "Download heading.py from Model files at the bottom of the page and choose Open code in Brick Studio.\nThe nose is the EV3 end. For the wheels choose B, C and ↑− so that minus goes forwards.\nKeep the skiff dry. Use a hard smooth floor away from edges. Lay a flat non-slip strip 300 × 120 mm, at most 1 mm thick, under both paddle wheels.\nCentre one red foot of each wheel on the strip. Both black shoes must slide on the bare floor. Keep a metre free all round.\nLook from the gyro towards the EV3. B is on the left and C on the right. Keep the skiff still while switching on and starting heading.py.\nWatch the nose turn 12° clockwise and back. If you see red, check for slipping feet, drift or swapped leads before you try again.",
+      "Last ned heading.py fra Modellfiler nederst på siden og velg Åpne kode i Brick Studio.\nEV3 er i baugen. Velg B, C og ↑− for hjulene slik at minus går fremover.\nHold båten tørr. Bruk et hardt, glatt gulv langt fra kanter. Legg en flat, sklisikker strimmel på 300 × 120 mm, høyst 1 mm tykk, under begge skovlhjulene.\nSett én rød fot på hvert hjul midt på strimmelen. Begge svarte sko skal gli på bart gulv. Ha en meter fri plass rundt.\nSe fra gyrosensoren mot EV3. B er til venstre og C til høyre. La båten stå stille når du slår på og starter heading.py.\nSe baugen dreie 12° med klokka og tilbake. Ved rødt lys sjekker du om føttene glipper, vinkelen driver eller kablene er byttet om.",
+      "Скачайте heading.py в разделе «Файлы модели» внизу страницы и выберите «Открыть код» в Brick Studio.\nНос со стороны EV3. Для колёс выберите B, C и ↑−, чтобы минус означал движение вперёд.\nНе мочите лодку. Выберите гладкий твёрдый пол вдали от краёв. Подложите под оба колеса нескользящую полоску 300 × 120 мм толщиной до 1 мм.\nПоставьте по одной красной опоре каждого колеса на середину полоски. Обе чёрные накладки должны скользить по голому полу. Освободите метр со всех сторон.\nСмотрите от гиродатчика к EV3. B слева, C справа. Не трогайте лодку при включении и запуске heading.py.\nНос должен повернуться на 12° по часовой стрелке и обратно. При красном свете проверьте сцепление опор, дрейф угла и подключение моторов.",
+      "Lade heading.py unten auf der Seite unter Modelldateien herunter und wähle in Brick Studio „Code öffnen“.\nVorn ist der EV3. Wähle für die Räder B, C und ↑−, damit Minus vorwärts fährt.\nHalte das Boot trocken. Wähle glatten, harten Boden fern von Kanten. Lege einen flachen Antirutschstreifen von 300 × 120 mm und höchstens 1 mm Dicke unter beide Schaufelräder.\nStelle je einen roten Fuß beider Räder mittig auf den Streifen. Beide schwarzen Schuhe müssen auf dem blanken Boden gleiten. Lass ringsum einen Meter frei.\nBlicke vom Gyrosensor zum EV3. B liegt links und C rechts. Lass das Boot beim Einschalten und beim Start von heading.py ruhig stehen.\nDer Bug dreht sich 12° im Uhrzeigersinn und zurück. Prüfe bei Rot, ob die Füße rutschen, der Winkel wandert oder die Kabel vertauscht sind."
+    ],
+    "pictures": [
+      "front.png",
+      "back.png"
+    ],
+    "credit": "Model inspired by Fllcasts"
+  },
+  "cover": {
+    "eye": [
+      0.85,
+      -0.64,
+      1
+    ],
+    "refs": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      104,
+      106,
+      108,
+      109,
+      112,
+      113,
+      103,
+      105,
+      107,
+      110,
+      111,
+      114,
+      115
+    ],
+    "routes": [
+      "left",
+      "right",
+      "gyro"
+    ]
+  },
+  "routes": {
+    "left": {
+      "port": "B",
+      "device": 1,
+      "cm": 25,
+      "colour": 901,
+      "points": [
+        [
+          -60,
+          44,
+          -270
+        ],
+        [
+          -60,
+          -14,
+          -264
+        ],
+        [
+          -60,
+          -61,
+          -215
+        ],
+        [
+          -54,
+          -77,
+          -100
+        ],
+        [
+          5,
+          -85,
+          -12
+        ],
+        [
+          29,
+          -82,
+          43
+        ]
+      ]
+    },
+    "right": {
+      "port": "C",
+      "device": 6,
+      "cm": 25,
+      "colour": 902,
+      "points": [
+        [
+          60,
+          44,
+          -270
+        ],
+        [
+          60,
+          -14,
+          -264
+        ],
+        [
+          60,
+          -61,
+          -215
+        ],
+        [
+          67,
+          -89,
+          -106
+        ],
+        [
+          36,
+          -125,
+          -40
+        ],
+        [
+          2,
+          -95,
+          35
+        ]
+      ]
+    },
+    "gyro": {
+      "port": "2",
+      "device": 48,
+      "cm": 35,
+      "colour": 904,
+      "points": [
+        [
+          0,
+          -61,
+          -97
+        ],
+        [
+          0,
+          -140,
+          -60
+        ],
+        [
+          54,
+          -157,
+          -2
+        ],
+        [
+          106,
+          -110,
+          100
+        ],
+        [
+          100,
+          -80,
+          220
+        ],
+        [
+          100,
+          -80,
+          302
+        ],
+        [
+          99,
+          -78,
+          360
+        ],
+        [
+          72,
+          -74,
+          405
+        ],
+        [
+          34,
+          -81,
+          416
+        ],
+        [
+          19,
+          -82,
+          391
+        ]
+      ]
+    }
+  },
+  "steps": [
+    {
+      "id": "motor-one",
+      "refs": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "eye": [
+        0.3,
+        0.4,
+        1
+      ],
+      "text": [
+        [
+          "Hold one motor upside down, red hub in front.",
+          "Centre blue 3L pins in both end holes of the narrow rib below it.",
+          "Press holes 1 and 3 of a grey 9L beam onto each side, long end forward."
+        ],
+        [
+          "Hold motoren opp ned med det røde navet foran.",
+          "Sett blå 3L-pinner midt i begge endehullene på den smale listen under.",
+          "Trykk hull 1 og 3 i en grå 9L-bjelke på hver side, lang ende frem."
+        ],
+        [
+          "Держите мотор вверх дном, красной ступицей вперёд.",
+          "По центру обоих крайних отверстий нижней узкой планки установите синие штифты 3L.",
+          "С обеих сторон наденьте серые балки 9L отверстиями 1 и 3, длинным концом вперёд."
+        ],
+        [
+          "Halte einen Motor kopfüber mit der roten Nabe vorn.",
+          "Setze blaue 3L-Stifte mittig in beide Endlöcher der schmalen Leiste unten.",
+          "Stecke auf beiden Seiten einen grauen 9L-Balken mit Loch 1 und 3 auf, langes Ende nach vorn."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            2
+          ],
+          [
+            -72,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            3
+          ],
+          [
+            -72,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            4
+          ],
+          [
+            -135.8,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            5
+          ],
+          [
+            48,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "only": []
+    },
+    {
+      "id": "motor-two",
+      "refs": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "eye": [
+        0.3,
+        0.4,
+        1
+      ],
+      "text": [
+        [
+          "Prepare the second large motor in the same way."
+        ],
+        [
+          "Gjør den andre store motoren klar på samme måte."
+        ],
+        [
+          "Так же подготовьте второй большой мотор."
+        ],
+        [
+          "Bereite den zweiten großen Motor genauso vor."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            7
+          ],
+          [
+            -72,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            8
+          ],
+          [
+            -72,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            9
+          ],
+          [
+            -135.8,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            10
+          ],
+          [
+            48,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            6
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "only": []
+    },
+    {
+      "id": "rail-one",
+      "refs": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "eye": [
+        -0.5,
+        -0.55,
+        -0.87
+      ],
+      "text": [
+        [
+          "Build a runner on the table.",
+          "Push black pins from above into holes 1 and 13 of a white 15L beam.",
+          "Push black pins from below into holes 12 and 14."
+        ],
+        [
+          "Bygg en mei på bordet.",
+          "Trykk svarte pinner ovenfra inn i hull 1 og 13 på en hvit 15L-bjelke.",
+          "Trykk svarte pinner nedenfra inn i hull 12 og 14."
+        ],
+        [
+          "Соберите на столе полоз.",
+          "Вставьте сверху чёрные штифты в отверстия 1 и 13 белой балки 15L.",
+          "Вставьте снизу чёрные штифты в отверстия 12 и 14."
+        ],
+        [
+          "Baue auf dem Tisch eine Kufe.",
+          "Stecke von oben schwarze Stifte in Loch 1 und 13 eines weißen 15L-Balkens.",
+          "Stecke von unten schwarze Stifte in Loch 12 und 14."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            11
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            12,
+            13
+          ],
+          [
+            0,
+            -70,
+            0
+          ]
+        ],
+        [
+          [
+            14,
+            15
+          ],
+          [
+            0,
+            90,
+            0
+          ]
+        ]
+      ],
+      "only": []
+    },
+    {
+      "id": "spacers",
+      "refs": [
+        16,
+        17,
+        18
+      ],
+      "eye": [
+        -0.5,
+        -0.55,
+        -0.87
+      ],
+      "text": [
+        [
+          "Press a grey block onto the rear pin, cross hole behind it.",
+          "Press the rear hole of a green 3L beam onto pin 13.",
+          "Press the black 3L shoe onto the two lower pins."
+        ],
+        [
+          "Trykk en grå kloss på bakerste pinne med krysshullet bak.",
+          "Trykk det bakerste hullet på en grønn 3L-bjelke på pinne 13.",
+          "Trykk den svarte 3L-skoen på de to pinnene under."
+        ],
+        [
+          "Наденьте на задний штифт серый блок, крестовое отверстие сзади.",
+          "На штифт в отверстии 13 наденьте зелёную балку 3L задним отверстием.",
+          "Наденьте чёрную опору 3L на два нижних штифта."
+        ],
+        [
+          "Drücke einen grauen Block auf den hinteren Stift, Kreuzloch dahinter.",
+          "Drücke das hintere Loch eines grünen 3L-Balkens auf den Stift in Loch 13.",
+          "Setze den schwarzen 3L-Gleitschuh auf die beiden unteren Stifte."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            16
+          ],
+          [
+            0,
+            -49.8,
+            0
+          ]
+        ],
+        [
+          [
+            17
+          ],
+          [
+            0,
+            -51.8,
+            0
+          ]
+        ],
+        [
+          [
+            18
+          ],
+          [
+            0,
+            51.8,
+            0
+          ]
+        ]
+      ],
+      "only": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "id": "blocks",
+      "refs": [
+        19,
+        20,
+        21
+      ],
+      "eye": [
+        -0.71,
+        -0.55,
+        -0.71
+      ],
+      "text": [
+        [
+          "Hold a second grey block over hole 3, turned the same way.",
+          "Push a long blue pin from above through its round hole into hole 3, long end first.",
+          "Push another through the green beam into hole 15."
+        ],
+        [
+          "Hold en grå kloss til over hull 3, vendt samme vei.",
+          "Trykk en lang blå pinne ovenfra gjennom det runde hullet og inn i hull 3, lang ende først.",
+          "Trykk en til gjennom den grønne bjelken og inn i hull 15."
+        ],
+        [
+          "Держите второй серый блок над отверстием 3, повернув его так же.",
+          "Вставьте сверху длинный синий штифт длинным концом через его круглое отверстие в отверстие 3.",
+          "Ещё один вставьте через зелёную балку в отверстие 15."
+        ],
+        [
+          "Halte einen zweiten grauen Block genauso gedreht über Loch 3.",
+          "Schiebe einen langen blauen Stift mit dem langen Ende voran von oben durch sein rundes Loch in Loch 3.",
+          "Schiebe einen weiteren durch den grünen Balken in Loch 15."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            19
+          ],
+          [
+            0,
+            -60,
+            0
+          ]
+        ],
+        [
+          [
+            20,
+            21
+          ],
+          [
+            0,
+            -135,
+            0
+          ]
+        ]
+      ],
+      "only": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "id": "rail-two",
+      "refs": [
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "eye": [
+        0.71,
+        -0.55,
+        -0.71
+      ],
+      "text": [
+        [
+          "Build a second runner in the same way.",
+          "Start again with a white 15L beam and four black pins."
+        ],
+        [
+          "Bygg en mei til på samme måte.",
+          "Start igjen med en hvit 15L-bjelke og fire svarte pinner."
+        ],
+        [
+          "Так же соберите второй полоз.",
+          "Снова начните с белой балки 15L и четырёх чёрных штифтов."
+        ],
+        [
+          "Baue eine zweite Kufe auf dieselbe Weise.",
+          "Beginne wieder mit einem weißen 15L-Balken und vier schwarzen Stiften."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            22
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            23,
+            24
+          ],
+          [
+            0,
+            -70,
+            0
+          ]
+        ],
+        [
+          [
+            25,
+            26
+          ],
+          [
+            0,
+            90,
+            0
+          ]
+        ]
+      ],
+      "only": []
+    },
+    {
+      "id": "second-blocks",
+      "refs": [
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "eye": [
+        0.71,
+        -0.55,
+        -0.71
+      ],
+      "text": [
+        [
+          "Add two grey blocks, a green 3L beam and the black shoe, as in steps 4 and 5.",
+          "Push in the two long blue pins from above, long end first, into holes 3 and 15."
+        ],
+        [
+          "Sett på to grå klosser, en grønn 3L-bjelke og den svarte skoen, som i trinn 4 og 5.",
+          "Trykk de to lange blå pinnene ovenfra, lang ende først, inn i hull 3 og 15."
+        ],
+        [
+          "Добавьте два серых блока, зелёную балку 3L и чёрный башмак, как в шагах 4 и 5.",
+          "Вставьте сверху два длинных синих штифта длинным концом в отверстия 3 и 15."
+        ],
+        [
+          "Setze zwei graue Blöcke, einen grünen 3L-Balken und den schwarzen Schuh auf, wie in Schritt 4 und 5.",
+          "Schiebe die zwei langen blauen Stifte mit dem langen Ende voran von oben in Loch 3 und 15."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            27,
+            28,
+            29
+          ],
+          [
+            0,
+            -60,
+            0
+          ]
+        ],
+        [
+          [
+            30
+          ],
+          [
+            0,
+            60,
+            0
+          ]
+        ],
+        [
+          [
+            31,
+            32
+          ],
+          [
+            0,
+            -135,
+            0
+          ]
+        ]
+      ],
+      "only": [
+        22,
+        23,
+        24,
+        25,
+        26
+      ]
+    },
+    {
+      "id": "runner-one",
+      "refs": [],
+      "eye": [
+        -0.5,
+        -0.55,
+        0.87
+      ],
+      "text": [
+        [
+          "Lower one motor onto one runner.",
+          "Fit both grey blocks between the two 9L beams in front of the motor.",
+          "Hold them until the axles go in."
+        ],
+        [
+          "Senk den ene motoren ned på en meie.",
+          "Sett begge grå klossene mellom 9L-bjelkene foran motoren.",
+          "Hold dem til akslingene er på plass."
+        ],
+        [
+          "Поставьте мотор на один полоз.",
+          "Поставьте оба серых блока между балками 9L перед мотором.",
+          "Придерживайте их до установки осей."
+        ],
+        [
+          "Setze einen Motor auf eine Kufe.",
+          "Die grauen Blöcke passen vorn zwischen beide 9L-Balken.",
+          "Halte sie bis zum Einbau der Achsen fest."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21
+          ],
+          [
+            0,
+            110,
+            0
+          ]
+        ]
+      ],
+      "only": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "join": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "arrows": [
+        [
+          [
+            -60,
+            136,
+            80
+          ],
+          [
+            -60,
+            90,
+            80
+          ]
+        ],
+        [
+          [
+            -60,
+            136,
+            180
+          ],
+          [
+            -60,
+            90,
+            180
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "runner-two",
+      "refs": [],
+      "eye": [
+        -0.83,
+        -0.45,
+        0.77
+      ],
+      "text": [
+        [
+          "Put the other motor on the second runner in the same way.",
+          "Lay the units side by side with both sockets towards you."
+        ],
+        [
+          "Sett den andre motoren på den andre meien på samme måte.",
+          "Legg delene ved siden av hverandre med begge kontaktene mot deg."
+        ],
+        [
+          "Так же поставьте второй мотор на другой полоз.",
+          "Положите узлы рядом разъёмами к себе."
+        ],
+        [
+          "Setze den anderen Motor genauso auf die zweite Kufe.",
+          "Lege beide Teile nebeneinander, beide Buchsen zu dir."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32
+          ],
+          [
+            0,
+            110,
+            0
+          ]
+        ]
+      ],
+      "only": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "join": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "arrows": [
+        [
+          [
+            60,
+            136,
+            80
+          ],
+          [
+            60,
+            90,
+            80
+          ]
+        ],
+        [
+          [
+            60,
+            136,
+            180
+          ],
+          [
+            60,
+            90,
+            180
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "first-fork",
+      "refs": [
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "eye": [
+        -0.5,
+        -0.55,
+        0.87
+      ],
+      "text": [
+        [
+          "Left motor: push a 4L axle through hole 7 of both beams and the block.",
+          "Push another through hole 9.",
+          "Press a yellow half bush onto each axle end."
+        ],
+        [
+          "Venstre motor: Skyv en 4L-aksel gjennom hull 7 på begge bjelkene og klossen.",
+          "Skyv en til gjennom hull 9.",
+          "Trykk en gul halvbøssing på hver akselende."
+        ],
+        [
+          "Левый мотор: вставьте ось 4L через отверстие 7 обеих балок и блок.",
+          "Вторую вставьте через отверстие 9.",
+          "Наденьте на каждый конец осей жёлтую полувтулку."
+        ],
+        [
+          "Linker Motor: Schiebe eine 4L-Achse durch Loch 7 beider Balken und den Block.",
+          "Schiebe eine zweite durch Loch 9.",
+          "Stecke auf jedes Achsende eine gelbe halbe Buchse."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            33
+          ],
+          [
+            -103.4,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            34
+          ],
+          [
+            48,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            35
+          ],
+          [
+            -140.7,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            36
+          ],
+          [
+            -103.4,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            37
+          ],
+          [
+            48,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            38
+          ],
+          [
+            -140.7,
+            0,
+            0
+          ]
+        ]
+      ],
+      "only": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "id": "second-fork",
+      "refs": [
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "eye": [
+        0.5,
+        -0.55,
+        0.87
+      ],
+      "text": [
+        [
+          "Lock the blocks of the right motor in the same way."
+        ],
+        [
+          "Lås klossene på høyre motor på samme måte."
+        ],
+        [
+          "Так же закрепите блоки правого мотора."
+        ],
+        [
+          "Sichere die Blöcke des rechten Motors genauso."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            39
+          ],
+          [
+            103.4,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            40
+          ],
+          [
+            -48,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            41
+          ],
+          [
+            140.7,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            42
+          ],
+          [
+            103.4,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            43
+          ],
+          [
+            -48,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            44
+          ],
+          [
+            140.7,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            6,
+            7,
+            8,
+            9,
+            10,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "join": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "draw": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ]
+    },
+    {
+      "id": "axles",
+      "refs": [
+        45,
+        46
+      ],
+      "eye": [
+        0.5,
+        -0.45,
+        -0.87
+      ],
+      "text": [
+        [
+          "Take the right motor.",
+          "Push two 12L axles from the right through the front and the rear hole of its fork at the back.",
+          "On the right, one and a half hole lengths stick out."
+        ],
+        [
+          "Ta den høyre motoren.",
+          "Skyv to 12L-aksler fra høyre gjennom det fremre og det bakre hullet i gaffelen bak på motoren.",
+          "Til høyre stikker halvannen hullengde ut."
+        ],
+        [
+          "Возьмите правый мотор.",
+          "Вставьте справа две оси 12L через переднее и заднее отверстие вилки в задней части мотора.",
+          "Справа выступает полтора модуля."
+        ],
+        [
+          "Nimm den rechten Motor.",
+          "Schiebe von rechts zwei 12L-Achsen durch das vordere und das hintere Loch der Gabel hinten am Motor.",
+          "Rechts stehen eineinhalb Lochlängen über."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            45,
+            46
+          ],
+          [
+            255.5,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "compass",
+      "refs": [
+        47,
+        48,
+        49
+      ],
+      "eye": [
+        -0.45,
+        -0.75,
+        -0.65
+      ],
+      "text": [
+        [
+          "From the left, slide a yellow 3L beam onto both axles with its end holes.",
+          "Slide on the gyro sensor, arrows up and socket to the front.",
+          "Slide on a second yellow 3L beam."
+        ],
+        [
+          "Skyv en gul 3L-bjelke fra venstre på begge akslene med endehullene.",
+          "Skyv på gyrosensoren med pilene opp og kontakten foran.",
+          "Skyv på en gul 3L-bjelke til."
+        ],
+        [
+          "Наденьте слева на обе оси жёлтую балку 3L крайними отверстиями.",
+          "Наденьте гироскоп стрелками вверх, гнездом вперёд.",
+          "Наденьте вторую жёлтую балку 3L."
+        ],
+        [
+          "Schiebe von links einen gelben 3L-Balken mit den Endlöchern auf beide Achsen.",
+          "Schiebe den Gyrosensor auf, Pfeile nach oben, Buchse nach vorn.",
+          "Schiebe einen zweiten gelben 3L-Balken auf."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            47
+          ],
+          [
+            -190,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            48
+          ],
+          [
+            -275,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            49
+          ],
+          [
+            -355,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "join-forks",
+      "refs": [],
+      "eye": [
+        -0.6,
+        -0.6,
+        -0.7
+      ],
+      "text": [
+        [
+          "Slide the left motor onto both axles from the left.",
+          "Push everything together until no gap is left.",
+          "Both axles stick out equally far on the left and right."
+        ],
+        [
+          "Skyv den venstre motoren på begge akslene fra venstre.",
+          "Skyv alt sammen til det ikke er noe mellomrom igjen.",
+          "Begge akslene stikker like langt ut til venstre og høyre."
+        ],
+        [
+          "Наденьте слева на обе оси левый мотор.",
+          "Сдвиньте всё вместе, чтобы не осталось зазоров.",
+          "Обе оси выступают слева и справа одинаково."
+        ],
+        [
+          "Schiebe von links den linken Motor auf beide Achsen.",
+          "Schiebe alles zusammen, bis keine Lücke bleibt.",
+          "Beide Achsen stehen links und rechts gleich weit über."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38
+          ],
+          [
+            -170,
+            0,
+            0
+          ]
+        ]
+      ],
+      "join": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ]
+    },
+    {
+      "id": "lock-forks",
+      "refs": [
+        50,
+        51,
+        52,
+        53
+      ],
+      "eye": [
+        0.5,
+        -0.35,
+        -0.87
+      ],
+      "text": [
+        [
+          "Slide grey bushes onto the four axle ends up to the motors.",
+          "Hold the motors and check the gyro stays still."
+        ],
+        [
+          "Skyv grå bøssinger inn på de fire akselender helt til motorene.",
+          "Hold i motorene og sjekk at gyrosensoren sitter fast."
+        ],
+        [
+          "На четыре конца осей наденьте серые втулки вплотную к моторам.",
+          "Держите за моторы и проверьте, что гиродатчик не шатается."
+        ],
+        [
+          "Schiebe graue Buchsen auf die vier Achsenden bis an die Motoren.",
+          "Halte die Motoren und prüfe, ob der Gyrosensor fest sitzt."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            50
+          ],
+          [
+            -57.5,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            51
+          ],
+          [
+            -57.5,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            52
+          ],
+          [
+            57.5,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            53
+          ],
+          [
+            57.5,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "crossbars",
+      "refs": [
+        102,
+        103
+      ],
+      "eye": [
+        0.6,
+        -0.9,
+        1
+      ],
+      "text": [
+        [
+          "Find the four blue tips on top of the runners.",
+          "Press a grey 7L beam across each pair, using both end holes."
+        ],
+        [
+          "Finn de fire blå tuppene oppå meiene.",
+          "Trykk en grå 7L-bjelke på tvers over hvert par med begge endehullene."
+        ],
+        [
+          "Найдите четыре синих конца сверху на полозьях.",
+          "Соедините каждую пару поперечной серой балкой 7L за крайние отверстия."
+        ],
+        [
+          "Suche die vier blauen Spitzen oben auf den Kufen.",
+          "Setze je einen grauen 7L-Balken quer mit den Endlöchern auf ein Paar."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            102,
+            103
+          ],
+          [
+            0,
+            -60,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "doublers",
+      "refs": [
+        104,
+        105
+      ],
+      "eye": [
+        0.6,
+        -0.9,
+        1
+      ],
+      "text": [
+        [
+          "Lay two more grey 7L beams directly on the first pair.",
+          "Line up the holes."
+        ],
+        [
+          "Legg to grå 7L-bjelker rett oppå de to første.",
+          "Legg hullene over hverandre."
+        ],
+        [
+          "Положите ещё две серые балки 7L точно поверх первых.",
+          "Совместите отверстия."
+        ],
+        [
+          "Lege zwei weitere graue 7L-Balken genau auf die ersten beiden.",
+          "Richte die Löcher aus."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            104,
+            105
+          ],
+          [
+            0,
+            -50,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "locks",
+      "refs": [
+        108,
+        109,
+        110,
+        111
+      ],
+      "eye": [
+        0.6,
+        -0.9,
+        1
+      ],
+      "text": [
+        [
+          "In each pair count one hole in from both ends.",
+          "Push four blue 3L pins down through holes 2 and 6, long end first.",
+          "Leave the short ends up."
+        ],
+        [
+          "Tell ett hull innover fra begge ender på hvert par.",
+          "Skyv fire blå 3L-pinner ned gjennom hull 2 og 6, lang ende først.",
+          "La de korte endene peke opp."
+        ],
+        [
+          "В каждой паре отступите по одному отверстию от обоих концов.",
+          "Вставьте сверху четыре синих штифта 3L в отверстия 2 и 6 длинным концом вперёд.",
+          "Короткие концы остаются сверху."
+        ],
+        [
+          "Gehe bei jedem Paar von beiden Enden ein Loch nach innen.",
+          "Drücke vier blaue 3L-Stifte mit dem langen Ende durch Loch 2 und 6 nach unten.",
+          "Die kurzen Enden stehen oben heraus."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            108,
+            109,
+            110,
+            111
+          ],
+          [
+            0,
+            -65,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "tops",
+      "refs": [
+        106,
+        107
+      ],
+      "eye": [
+        0.6,
+        -0.9,
+        1
+      ],
+      "text": [
+        [
+          "Centre one grey 9L beam on each bridge.",
+          "Press holes 3 and 7 onto the pins."
+        ],
+        [
+          "Legg en grå 9L-bjelke midt på hver bro.",
+          "Trykk hull 3 og 7 ned på pinnene."
+        ],
+        [
+          "По центру каждой перемычки положите серую балку 9L.",
+          "Наденьте отверстия 3 и 7 на штифты."
+        ],
+        [
+          "Lege einen grauen 9L-Balken mittig auf jede Brücke.",
+          "Drücke Loch 3 und 7 auf die Stifte."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            106,
+            107
+          ],
+          [
+            0,
+            -45,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "studs",
+      "refs": [
+        112,
+        113,
+        114,
+        115
+      ],
+      "eye": [
+        0.6,
+        -0.9,
+        1
+      ],
+      "text": [
+        [
+          "Push a blue 3L pin into holes 2 and 8 of each 9L beam, long end first.",
+          "Four short tips point up."
+        ],
+        [
+          "Skyv en blå 3L-pinne i hull 2 og 8 i hver 9L-bjelke med den lange enden først.",
+          "Fire korte tupper peker opp."
+        ],
+        [
+          "Вставьте синие штифты 3L длинным концом в отверстия 2 и 8 обеих балок 9L.",
+          "Четыре коротких конца смотрят вверх."
+        ],
+        [
+          "Stecke je einen blauen 3L-Stift mit dem langen Ende in Loch 2 und 8 beider 9L-Balken.",
+          "Vier kurze Spitzen zeigen nach oben."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            112,
+            113,
+            114,
+            115
+          ],
+          [
+            0,
+            -65,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "brick",
+      "refs": [
+        54
+      ],
+      "eye": [
+        0.3,
+        -0.45,
+        -0.95
+      ],
+      "text": [
+        [
+          "Fit the charged battery or six matching AA cells and the lid.",
+          "Check both catches."
+        ],
+        [
+          "Sett inn det ladede batteriet eller seks like AA-batterier og lokket.",
+          "Sjekk begge låsene."
+        ],
+        [
+          "Установите заряженный аккумулятор или шесть одинаковых батареек AA и крышку.",
+          "Проверьте обе защёлки."
+        ],
+        [
+          "Setze den geladenen Akku oder sechs gleiche AA-Zellen mit Deckel ein.",
+          "Prüfe beide Laschen."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            54
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "only": []
+    },
+    {
+      "id": "mount-brick",
+      "refs": [],
+      "eye": [
+        0.5,
+        -0.55,
+        -0.87
+      ],
+      "text": [
+        [
+          "Hold the EV3 screen up with ports A–D towards the motors.",
+          "Press the four outer holes underneath onto the blue tips."
+        ],
+        [
+          "Hold EV3 med skjermen opp og portene A–D mot motorene.",
+          "Trykk de fire ytterste hullene under på de blå tuppene."
+        ],
+        [
+          "Держите EV3 экраном вверх, портами A–D к моторам.",
+          "Наденьте четыре крайних отверстия снизу на синие концы."
+        ],
+        [
+          "Halte den EV3 mit dem Display nach oben und den Anschlüssen A–D zu den Motoren.",
+          "Drücke die vier äußeren Löcher unten auf die blauen Spitzen."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            54
+          ],
+          [
+            0,
+            -66,
+            0
+          ]
+        ]
+      ],
+      "join": [
+        54
+      ]
+    },
+    {
+      "id": "left",
+      "refs": [],
+      "eye": [
+        0.45,
+        -0.9,
+        -1
+      ],
+      "text": [
+        [
+          "Look from behind, with the gyro nearest you.",
+          "Plug a 25 cm lead into the left motor, latch down.",
+          "Loop it above the motor into B, latch up."
+        ],
+        [
+          "Se bakfra med gyrosensoren nærmest deg.",
+          "Sett en kabel på 25 cm i venstre motor med låsen ned.",
+          "Legg det i en bue over motoren til B, låsen opp."
+        ],
+        [
+          "Смотрите сзади, гиродатчиком к себе.",
+          "Подключите кабель 25 см к левому мотору защёлкой вниз.",
+          "Проведите его над мотором к B, защёлкой вверх."
+        ],
+        [
+          "Schau von hinten, mit dem Gyrosensor zu dir.",
+          "Stecke ein 25-cm-Kabel in den linken Motor, Rastnase unten.",
+          "Führe es über den Motor zu B, Rastnase oben."
+        ]
+      ],
+      "pull": [],
+      "routes": [
+        "left"
+      ],
+      "fixedRoutes": []
+    },
+    {
+      "id": "right",
+      "refs": [],
+      "eye": [
+        0.25,
+        -1.1,
+        -0.65
+      ],
+      "text": [
+        [
+          "Run a second 25 cm lead from the right motor to C.",
+          "The latch faces down at the motor and up at the EV3.",
+          "Keep both loops inboard."
+        ],
+        [
+          "Legg en ny kabel på 25 cm fra høyre motor til C.",
+          "Låsen peker ned ved motoren og opp ved EV3.",
+          "Hold begge løkkene på innsiden."
+        ],
+        [
+          "Соедините правый мотор с C вторым кабелем 25 см.",
+          "У мотора защёлка смотрит вниз, у EV3 вверх.",
+          "Уложите обе петли ближе к центру."
+        ],
+        [
+          "Verbinde den rechten Motor mit C über ein zweites 25-cm-Kabel.",
+          "Die Rastnase zeigt am Motor nach unten und am EV3 nach oben.",
+          "Halte beide Schlaufen innen."
+        ]
+      ],
+      "pull": [],
+      "routes": [
+        "left",
+        "right"
+      ],
+      "fixedRoutes": [
+        "left"
+      ]
+    },
+    {
+      "id": "clip-ends",
+      "refs": [
+        55,
+        56
+      ],
+      "eye": [
+        1,
+        -0.6,
+        0.45
+      ],
+      "text": [
+        [
+          "On the right side of the EV3, find the upright row of three holes at the front.",
+          "Push long blue pins, short end first, into its top and bottom hole."
+        ],
+        [
+          "Finn den loddrette raden med tre hull foran på høyre side av EV3-klossen.",
+          "Trykk lange blå pinner, kort ende først, inn i det øverste og det nederste hullet."
+        ],
+        [
+          "Найдите спереди на правой стороне блока EV3 вертикальный ряд из трёх отверстий.",
+          "Вставьте в верхнее и нижнее отверстие длинные синие штифты коротким концом."
+        ],
+        [
+          "Suche vorn an der rechten Seite des EV3-Steins die senkrechte Reihe mit drei Löchern.",
+          "Stecke lange blaue Stifte mit dem kurzen Ende voran ins oberste und unterste Loch."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            55,
+            56
+          ],
+          [
+            65,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "gyro-cable",
+      "eye": [
+        0.82,
+        -0.62,
+        1
+      ],
+      "text": [
+        [
+          "Connect the gyro to port 2 with a 35 cm cable, both latches up.",
+          "Pass the cable between the two blue pins on the right."
+        ],
+        [
+          "Koble gyrosensoren til port 2 med en kabel på 35 cm, begge låser opp.",
+          "Legg kabelen mellom de to blå pinnene på høyre side."
+        ],
+        [
+          "Соедините гиродатчик с портом 2 кабелем 35 см, обе защёлки вверх.",
+          "Проведите кабель между двумя синими штифтами справа."
+        ],
+        [
+          "Verbinde den Gyrosensor über ein 35-cm-Kabel mit Anschluss 2, beide Rastnasen oben.",
+          "Führe das Kabel zwischen die beiden blauen Stifte rechts."
+        ]
+      ],
+      "refs": [],
+      "pull": [],
+      "routes": [
+        "left",
+        "right",
+        "gyro"
+      ],
+      "fixedRoutes": [
+        "left",
+        "right"
+      ]
+    },
+    {
+      "id": "close-clip",
+      "refs": [
+        57
+      ],
+      "eye": [
+        1,
+        -0.6,
+        0.45
+      ],
+      "text": [
+        [
+          "Pull the slack forwards.",
+          "Press a yellow 3L beam onto the pins without trapping the lead."
+        ],
+        [
+          "Trekk den løse delen frem.",
+          "Trykk en gul 3L-bjelke på pinnene uten å klemme kabelen."
+        ],
+        [
+          "Переместите свободную петлю вперёд.",
+          "Наденьте жёлтую балку 3L на штифты, не зажимая кабель."
+        ],
+        [
+          "Ziehe die Schlaufe nach vorn.",
+          "Drücke einen gelben 3L-Balken auf die Stifte, ohne das Kabel einzuklemmen."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            57
+          ],
+          [
+            80,
+            0,
+            0
+          ]
+        ]
+      ],
+      "routes": [
+        "left",
+        "right",
+        "gyro"
+      ],
+      "fixedRoutes": [
+        "left",
+        "right",
+        "gyro"
+      ]
+    },
+    {
+      "id": "red-hub",
+      "refs": [
+        58,
+        59,
+        60,
+        61,
+        62
+      ],
+      "eye": [
+        -1,
+        -0.4,
+        0.6
+      ],
+      "text": [
+        [
+          "Build a paddle wheel on the table.",
+          "Push red 2L axles into two opposite cross holes next to the middle of a 40-tooth gear and grey 3L axles into the other two.",
+          "On one side of the gear all four end flush."
+        ],
+        [
+          "Bygg et skovlhjul på bordet.",
+          "Trykk røde 2L-aksler inn i to motstående krysshull nær midten på et tannhjul med 40 tenner, og grå 3L-aksler inn i de to andre.",
+          "Alle fire er i flukt på den ene siden av tannhjulet."
+        ],
+        [
+          "Соберите на столе лопастное колесо.",
+          "Вставьте красные оси 2L в два противоположных крестовых отверстия рядом с центром шестерни на 40 зубьев, а серые оси 3L в два других.",
+          "С одной стороны шестерни все четыре оси заподлицо."
+        ],
+        [
+          "Baue auf dem Tisch ein Schaufelrad.",
+          "Schiebe rote 2L-Achsen in zwei gegenüberliegende Kreuzlöcher neben der Mitte eines 40er-Zahnrads und graue 3L-Achsen in die beiden anderen.",
+          "Alle vier enden auf einer Seite des Zahnrads bündig."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            59
+          ],
+          [
+            -48,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            60
+          ],
+          [
+            -48,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            61
+          ],
+          [
+            -49.2,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            62
+          ],
+          [
+            -49.2,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            58
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "only": []
+    },
+    {
+      "id": "arms",
+      "refs": [
+        63,
+        64
+      ],
+      "eye": [
+        -0.65,
+        -0.45,
+        1
+      ],
+      "text": [
+        [
+          "Slide a grey 13L beam onto the red axles with the two holes next to its middle.",
+          "Slide a second one onto the grey axles, crosswise over the first.",
+          "The middle holes of both beams and the gear line up."
+        ],
+        [
+          "Skyv en grå 13L-bjelke på de røde akslene med de to hullene ved siden av midten.",
+          "Skyv en til på de grå akslene, på tvers over den første.",
+          "Midthullene i begge bjelkene og tannhjulet ligger på linje."
+        ],
+        [
+          "Наденьте серую балку 13L на красные оси двумя отверстиями рядом со средним.",
+          "Вторую наденьте на серые оси поперёк первой.",
+          "Средние отверстия обеих балок и шестерни совпадают."
+        ],
+        [
+          "Schiebe einen grauen 13L-Balken mit den beiden Löchern neben seiner Mitte auf die roten Achsen.",
+          "Schiebe einen zweiten quer darüber auf die grauen Achsen.",
+          "Die mittleren Löcher beider Balken und des Zahnrads fluchten."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            63
+          ],
+          [
+            -70,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            64
+          ],
+          [
+            -150,
+            0,
+            0
+          ]
+        ]
+      ],
+      "only": [
+        58,
+        59,
+        60,
+        61,
+        62
+      ]
+    },
+    {
+      "id": "pins",
+      "refs": [
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72
+      ],
+      "eye": [
+        -1,
+        -0.4,
+        0.6
+      ],
+      "text": [
+        [
+          "Push black pins from the outside into all four arms: into the last hole and the third hole from the end."
+        ],
+        [
+          "Trykk svarte pinner utenfra inn i alle fire armene: i det siste hullet og det tredje hullet fra enden."
+        ],
+        [
+          "Вставьте снаружи чёрные штифты во все четыре плеча: в крайнее отверстие и в третье от конца."
+        ],
+        [
+          "Stecke von außen schwarze Stifte in alle vier Arme: in das letzte Loch und in das dritte Loch vom Ende."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            65
+          ],
+          [
+            -50,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            66
+          ],
+          [
+            -50,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            67
+          ],
+          [
+            -50,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            68
+          ],
+          [
+            -50,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            69
+          ],
+          [
+            -50,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            70
+          ],
+          [
+            -50,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            71
+          ],
+          [
+            -50,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            72
+          ],
+          [
+            -50,
+            0,
+            0
+          ]
+        ]
+      ],
+      "only": [
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64
+      ]
+    },
+    {
+      "id": "shoes",
+      "refs": [
+        73,
+        74,
+        75,
+        76
+      ],
+      "eye": [
+        -1,
+        -0.4,
+        0.6
+      ],
+      "text": [
+        [
+          "Press red 3L beams onto the beam next to the gear.",
+          "Press blue 3L beams onto the outer beam.",
+          "These are the feet."
+        ],
+        [
+          "Trykk røde 3L-bjelker på bjelken nærmest tannhjulet.",
+          "Trykk blå 3L-bjelker på den ytre bjelken.",
+          "Dette er føttene."
+        ],
+        [
+          "Наденьте красные балки 3L на балку рядом с шестернёй.",
+          "Наденьте синие балки 3L на наружную балку.",
+          "Это ступни."
+        ],
+        [
+          "Drücke rote 3L-Balken auf den Balken neben dem Zahnrad.",
+          "Drücke blaue 3L-Balken auf den äußeren Balken.",
+          "Das sind die Füße."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            73
+          ],
+          [
+            -51.8,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            74
+          ],
+          [
+            -51.8,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            75
+          ],
+          [
+            -51.8,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            76
+          ],
+          [
+            -51.8,
+            0,
+            0
+          ]
+        ]
+      ],
+      "only": [
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72
+      ]
+    },
+    {
+      "id": "axle",
+      "refs": [
+        77,
+        78,
+        79
+      ],
+      "eye": [
+        -0.65,
+        -0.45,
+        1
+      ],
+      "text": [
+        [
+          "Push a grey bush onto an 8L axle flush with the end.",
+          "Slide the axle through both beams and the gear from outside.",
+          "Push a second bush up to the gear and leave three holes free."
+        ],
+        [
+          "Skyv en grå bøssing inn på en 8L-aksling i flukt med enden.",
+          "Skyv akslingen gjennom begge bjelkene og tannhjulet utenfra.",
+          "Skyv en bøssing til inn mot tannhjulet og la tre hull stikke ut."
+        ],
+        [
+          "Наденьте серую втулку на ось 8L заподлицо с концом.",
+          "Снаружи проденьте ось через обе балки и шестерню.",
+          "Прижмите вторую втулку к шестерне и оставьте три шага оси свободными."
+        ],
+        [
+          "Schiebe eine graue Buchse bündig auf das Ende einer 8L-Achse.",
+          "Schiebe die Achse von außen durch beide Balken und das Zahnrad.",
+          "Schiebe eine zweite Buchse bis ans Zahnrad und lass drei Löcher überstehen."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            77,
+            78
+          ],
+          [
+            -165,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            79
+          ],
+          [
+            115,
+            0,
+            0
+          ]
+        ]
+      ],
+      "only": [
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76
+      ]
+    },
+    {
+      "id": "blue-hub",
+      "refs": [
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86
+      ],
+      "eye": [
+        0.65,
+        -0.45,
+        1
+      ],
+      "text": [
+        [
+          "Build a second wheel in the same way.",
+          "Start with the gear, the four short axles and the two crossed beams."
+        ],
+        [
+          "Bygg et hjul til på samme måte.",
+          "Start med tannhjulet, de fire korte akslene og de to kryssede bjelkene."
+        ],
+        [
+          "Так же соберите второе колесо.",
+          "Начните с шестерни, четырёх коротких осей и двух скрещённых балок."
+        ],
+        [
+          "Baue ein zweites Rad auf dieselbe Weise.",
+          "Beginne mit dem Zahnrad, den vier kurzen Achsen und den zwei gekreuzten Balken."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            81,
+            82
+          ],
+          [
+            70,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            83,
+            84
+          ],
+          [
+            80,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            85
+          ],
+          [
+            160,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            86
+          ],
+          [
+            245,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            80
+          ],
+          [
+            -48,
+            0,
+            0
+          ]
+        ]
+      ],
+      "only": []
+    },
+    {
+      "id": "pegs",
+      "refs": [
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94
+      ],
+      "eye": [
+        1,
+        -0.4,
+        0.6
+      ],
+      "text": [
+        [
+          "Push the eight black pins from the outside into the four arms."
+        ],
+        [
+          "Trykk de åtte svarte pinnene utenfra inn i de fire armene."
+        ],
+        [
+          "Вставьте снаружи восемь чёрных штифтов в четыре плеча."
+        ],
+        [
+          "Stecke von außen die acht schwarzen Stifte in die vier Arme."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            87
+          ],
+          [
+            50,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            88
+          ],
+          [
+            50,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            89
+          ],
+          [
+            50,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            90
+          ],
+          [
+            50,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            91
+          ],
+          [
+            50,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            92
+          ],
+          [
+            50,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            93
+          ],
+          [
+            50,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            94
+          ],
+          [
+            50,
+            0,
+            0
+          ]
+        ]
+      ],
+      "only": [
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86
+      ]
+    },
+    {
+      "id": "feet",
+      "refs": [
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101
+      ],
+      "eye": [
+        0.65,
+        -0.45,
+        1
+      ],
+      "text": [
+        [
+          "Press on the two red and two blue feet.",
+          "Push the 8L axle with its bush through the middle.",
+          "Slide the second bush on, tight against the gear."
+        ],
+        [
+          "Trykk på de to røde og de to blå føttene.",
+          "Skyv 8L-akselen med bøssingen gjennom midten.",
+          "Skyv på den andre bøssingen, tett inntil tannhjulet."
+        ],
+        [
+          "Наденьте две красные и две синие ступни.",
+          "Вставьте ось 8L с втулкой через середину.",
+          "Наденьте вторую втулку вплотную к шестерне."
+        ],
+        [
+          "Drücke die zwei roten und zwei blauen Füße auf.",
+          "Schiebe die 8L-Achse mit ihrer Buchse durch die Mitte.",
+          "Schiebe die zweite Buchse dicht an das Zahnrad."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            95,
+            96,
+            97,
+            98
+          ],
+          [
+            45,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            99,
+            100
+          ],
+          [
+            165,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            101
+          ],
+          [
+            -115,
+            0,
+            0
+          ]
+        ]
+      ],
+      "only": [
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94
+      ]
+    },
+    {
+      "id": "wheels",
+      "refs": [],
+      "eye": [
+        0.71,
+        -0.55,
+        0.71
+      ],
+      "text": [
+        [
+          "Lift the model.",
+          "Push the long axle of each wheel into a red motor hub from the outside, up to the grey bush.",
+          "Turn the wheels so that all red feet stand straight up and down."
+        ],
+        [
+          "Løft modellen.",
+          "Skyv den lange akselen på hvert hjul utenfra inn i et rødt motornav, helt til den grå bøssingen.",
+          "Vri hjulene så alle de røde føttene står rett opp og ned."
+        ],
+        [
+          "Поднимите модель.",
+          "Вставьте снаружи длинную ось каждого колеса в красную ступицу мотора до серой втулки.",
+          "Поверните колёса так, чтобы все красные ступни стояли вертикально."
+        ],
+        [
+          "Hebe das Modell an.",
+          "Schiebe die lange Achse jedes Rades von außen bis zur grauen Buchse in eine rote Motornabe.",
+          "Drehe die Räder so, dass alle roten Füße senkrecht stehen."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          [
+            -130,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101
+          ],
+          [
+            130,
+            0,
+            0
+          ]
+        ]
+      ],
+      "join": [
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101
+      ]
+    },
+    {
+      "id": "check",
+      "refs": [],
+      "eye": [
+        1,
+        -0.55,
+        -0.35
+      ],
+      "text": [
+        [
+          "With power off turn each wheel once by hand.",
+          "Clear all leads and check the four small axles in each gear.",
+          "Before every start stand both wheels on a red foot."
+        ],
+        [
+          "Slå av og drei hvert hjul én runde for hånd.",
+          "Hold kablene unna og sjekk de fire korte akslingene i hvert tannhjul.",
+          "Sett begge hjulene på en rød fot før hver start."
+        ],
+        [
+          "Выключите питание и проверните каждое колесо рукой на оборот.",
+          "Уберите кабели с пути и проверьте четыре короткие оси каждой шестерни.",
+          "Перед каждым запуском поставьте оба колеса на красные опоры."
+        ],
+        [
+          "Drehe bei ausgeschaltetem Gerät jedes Rad einmal von Hand.",
+          "Halte Kabel frei und prüfe die vier kurzen Achsen in jedem Zahnrad.",
+          "Stelle vor jedem Start beide Räder auf je einen roten Fuß."
+        ]
+      ],
+      "pull": [],
+      "whole": true,
+      "routes": [
+        "left",
+        "right",
+        "gyro"
+      ],
+      "fixedRoutes": [
+        "left",
+        "right",
+        "gyro"
+      ]
+    }
+  ],
+  "inspiration": "https://www.fllcasts.com/materials/747-gen-lego-mindstorms-ev3-pedalo-robot",
+  "brick": 54,
+  "drawing": {
+    "brick": {
+      "rechargeable": true
+    },
+    "first-fork": {
+      "section": {
+        "parts": [
+          4,
+          5,
+          16
+        ],
+        "axle": 33,
+        "eye": [
+          0,
+          0,
+          1
+        ],
+        "covered": [
+          16,
+          19
+        ],
+        "hideBack": true,
+        "scale": 4.8
+      }
+    },
+    "second-fork": {
+      "section": {
+        "parts": [
+          9,
+          10,
+          27
+        ],
+        "axle": 39,
+        "eye": [
+          0,
+          0,
+          1
+        ],
+        "covered": [
+          27,
+          28
+        ],
+        "hideBack": true,
+        "scale": 4.8
+      }
+    },
+    "studs": {
+      "section": {
+        "parts": [
+          104,
+          106
+        ],
+        "axle": 112,
+        "eye": [
+          0,
+          0,
+          -1
+        ],
+        "covered": [
+          104,
+          105
+        ],
+        "hideBack": true,
+        "scale": 5
+      }
+    },
+    "axle": {
+      "section": {
+        "parts": [
+          58,
+          63,
+          64,
+          78,
+          79
+        ],
+        "axle": 77,
+        "eye": [
+          0,
+          0,
+          1
+        ],
+        "covered": [
+          63
+        ],
+        "hideBack": true,
+        "scale": 2.7
+      }
+    },
+    "feet": {
+      "section": {
+        "parts": [
+          80,
+          85,
+          86,
+          100,
+          101
+        ],
+        "axle": 99,
+        "eye": [
+          0,
+          0,
+          1
+        ],
+        "covered": [
+          85
+        ],
+        "hideBack": true,
+        "scale": 2.7
+      }
+    },
+    "motor-one": {
+      "section": {
+        "parts": [
+          1,
+          4,
+          5
+        ],
+        "axle": 2,
+        "eye": [
+          0,
+          0,
+          -1
+        ],
+        "scale": 4.6,
+        "size": [
+          430,
+          302
+        ]
+      }
+    },
+    "motor-two": {
+      "section": {
+        "parts": [
+          6,
+          9,
+          10
+        ],
+        "axle": 7,
+        "eye": [
+          0,
+          0,
+          -1
+        ],
+        "scale": 4.6,
+        "size": [
+          430,
+          302
+        ]
+      }
+    },
+    "axles": {
+      "section": {
+        "parts": [
+          6
+        ],
+        "axle": 45,
+        "eye": [
+          0,
+          -1,
+          0.06
+        ],
+        "scale": 2.45,
+        "size": [
+          654,
+          302
+        ]
+      }
+    },
+    "compass": {
+      "section": {
+        "parts": [
+          6,
+          47,
+          48,
+          49
+        ],
+        "axle": 45,
+        "eye": [
+          0,
+          -1,
+          0.06
+        ],
+        "scale": 2.45,
+        "size": [
+          654,
+          302
+        ]
+      }
+    },
+    "red-hub": {
+      "section": {
+        "parts": [
+          58
+        ],
+        "axle": 59,
+        "eye": [
+          0,
+          0,
+          1
+        ],
+        "scale": 4.6,
+        "size": [
+          430,
+          302
+        ]
+      }
+    },
+    "arms": {
+      "section": {
+        "parts": [
+          58,
+          63,
+          64
+        ],
+        "axle": 61,
+        "eye": [
+          0,
+          1,
+          0.05
+        ],
+        "scale": 4.6,
+        "size": [
+          430,
+          302
+        ]
+      }
+    },
+    "blue-hub": {
+      "section": {
+        "parts": [
+          80,
+          85,
+          86
+        ],
+        "axle": 83,
+        "eye": [
+          0,
+          1,
+          0.05
+        ],
+        "scale": 4.6,
+        "size": [
+          430,
+          302
+        ]
+      }
+    },
+    "wheels": {
+      "section": {
+        "parts": [
+          1,
+          79
+        ],
+        "axle": 77,
+        "eye": [
+          0,
+          0,
+          1
+        ],
+        "scale": 2.45,
+        "size": [
+          654,
+          302
+        ],
+        "motor": 1,
+        "hub": "99617c01"
+      }
+    },
+    "left": {
+      "second": [
+        0.83,
+        -0.55,
+        1
+      ]
+    },
+    "right": {
+      "second": [
+        -0.83,
+        -0.55,
+        1
+      ]
+    }
+  }
+}

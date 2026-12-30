@@ -71,7 +71,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Open Differential](robots/open-differential) | Work in progress | [LDraw](cad/chassis/geometry/models/fll-405/model.ldr) |
 | [Open Rocker](robots/open-rocker) | Work in progress | [LDraw](cad/machines/geometry/models/fll-662/model.ldr) |
 | [Open-frame Drive](robots/open-frame-drive) | Work in progress | [LDraw](cad/vehicles/geometry/models/fll-394/model.ldr) |
-| [Paddle Skiff](robots/paddle-skiff) | Work in progress | [LDraw](cad/chassis/geometry/models/fll-747/model.ldr) |
+| [Paddle Skiff](robots/paddle-skiff) | Illustrated | [LDraw](cad/chassis/geometry/models/fll-747/model.ldr) |
 | [Passive Scoop](robots/passive-scoop) | Illustrated | [LDraw](cad/vehicles/geometry/models/fll-363/model.ldr) |
 | [Pattern Board Scanner](robots/jander-pattern-board-scanner) | Candidate | [LDraw](cad/licensed/geometry/models/jander-pattern-board-scanner/model.ldr) |
 | [Perimeter Chassis](robots/perimeter-chassis) | Work in progress | [LDraw](cad/vehicles/geometry/models/fll-741/model.ldr) |
