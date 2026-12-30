@@ -503,10 +503,10 @@
         "6558-1": 2
       },
       "text": [
-        "Put the short ends of two blue pins into the corner and the next hole towards the tip. Leave the tip empty.",
-        "Sett de korte endene av to blå pinner i hjørnet og neste hull mot spissen. La det ytterste hullet stå tomt.",
-        "Вставь короткие концы двух синих штифтов в угол и соседнее отверстие к концу. Крайнее отверстие оставь пустым.",
-        "Kurze Enden der blauen Stifte ins Eckloch und das nächste Loch zur Spitze stecken. Spitzenloch frei lassen."
+        "Put the short blue ends into the second and third holes down the upright grey arm. Leave the horizontal shelf clear.",
+        "Sett de korte blå endene i andre og tredje hull ovenfra i det loddrette grå beinet. La hyllen være fri.",
+        "Вставь короткие синие концы во второе и третье отверстия сверху вертикальной серой стойки. Оставь полку свободной.",
+        "Kurze blaue Enden von oben gezählt in Loch zwei und drei des senkrechten grauen Schenkels stecken. Ablage frei lassen."
       ],
       "cables": {},
       "pictures": [
@@ -518,10 +518,10 @@
         "32523-2": 1
       },
       "text": [
-        "Slide the middle and front holes of the green 3L beam onto the pins. Leave 8 mm of grey tip in front.",
-        "Skyv det midtre og fremste hullet på den grønne 3L-bjelken inn på pinnene. La 8 mm av den grå spissen stikke fram.",
-        "Надень зелёную балку 3L средним и передним отверстиями на штифты. Серый конец выступает на 8 мм.",
-        "Grünen 3L-Balken mit mittlerem und vorderem Loch aufstecken. Die graue Spitze steht 8 mm vor."
+        "Fit the green 3L beam upright over the blue pins. Its bottom hole stays free.",
+        "Sett den grønne 3L-bjelken loddrett over de blå pinnene. La nederste hull stå tomt.",
+        "Надень зелёную балку 3L вертикально на синие штифты. Оставь нижнее отверстие пустым.",
+        "Grünen 3L-Balken senkrecht auf die blauen Stifte setzen. Unteres Loch frei lassen."
       ],
       "cables": {},
       "pictures": [
@@ -1018,10 +1018,10 @@
         "3713-71": 1
       },
       "text": [
-        "Push a bush flush on the right. The red jaw should touch the two grey tips. Check the slot above it.",
-        "Skyv hylsen helt inn til høyre. Den røde kjeften skal møte begge grå spisser. Sjekk spalten over.",
-        "Надень втулку справа вровень с торцом. Красная губка касается обоих серых концов. Проверь щель сверху.",
-        "Rechte Buchse bündig aufschieben. Rotes Maul berührt beide grauen Spitzen. Schlitz darüber prüfen."
+        "Press the right bush flush. The picture shows the gate partly open. Turn gently until both red sides meet the grey tips.",
+        "Trykk høyre hylse i flukt. Bildet viser porten litt åpen. Drei forsiktig til begge røde sider når de grå spissene.",
+        "Надень правую втулку заподлицо. На рисунке створка приоткрыта. Поверни до касания обеих красных сторон с серыми концами.",
+        "Rechte Buchse bündig aufschieben. Das Bild zeigt die halb offene Klappe. Vorsichtig drehen bis beide roten Seiten die grauen Spitzen berühren."
       ],
       "cables": {},
       "pictures": [
@@ -1059,10 +1059,10 @@
     {
       "parts": {},
       "text": [
-        "Connect the medium motor to A. Leave a wide 35 cm cable loop on the left. Tilt the arm by hand to check the slack.",
-        "Koble den mellomstore motoren til A. Lag en stor løkke til venstre med kabelen på 35 cm. Vipp armen for hånd og sjekk kabelen.",
-        "Подключите средний мотор к A. Оставьте слева широкую петлю из кабеля 35 см. Наклоните стрелу рукой и проверьте запас кабеля.",
-        "Verbinde den mittleren Motor mit A. Lege das 35-cm-Kabel links in eine weite Schlaufe. Prüfe die Bewegungsfreiheit von Hand."
+        "With power off route the 35 cm lead to A in a wide left loop. Check slack at level and unplug both motors before tilting.",
+        "Med strømmen av legger du 35 cm kabel til A i en vid løkke til venstre. Sjekk slakk med vannrett arm og trekk ut begge motorer før vipping.",
+        "При выключенном питании проведи кабель 35 см к A широкой петлёй слева. Проверь запас при горизонтальной стреле и отключи оба мотора перед наклоном.",
+        "Strom aus. 35-cm-Kabel links in weitem Bogen zu A legen. Bei waagerechtem Arm Spiel prüfen und vor dem Kippen beide Motoren abstecken."
       ],
       "cables": {
         "11146": 1

@@ -20,7 +20,7 @@
 
 A motor tilts the arm while two wheels balance the gripper at the front. Feel by hand what changes with one wheel off.
 
-- The EV3 is the tower. D lifts and lowers the arm. The gripper travels in an arc.
+- D raises the arm. Support and lower the empty arm by hand.
 - The red gate keeps the paper handle on two grey shelves.
 - The wheels pull the rear down and help lift the cup. Keep both on whenever the motors run.
 
@@ -32,21 +32,29 @@ A moves the red gate. Negative D lifts the arm. Keep both wheels on.
 
 Both leads are black. Colours show the routes. Use both wheels for every powered lift.
 
-Under Model files select Open code. Simulate only. Switch off and unplug both motors for hand tests. Keep hands out of the arc.
+Hand trial only. Power off. Unplug both motors. Fit both wheels. Keep out of the arc. Get an adult to help.
 
-An adult fits a ratchet stand under the middle of motor A. Its roller follows the lift. A pawl blocks a fall. Test the stand alone with 210 g. Never hang that weight on the crane.
+Clamp a roller stand 130 mm ahead of D, 56 mm inwards from the jaw centre. Width under 26 mm. At level the roller touches A at 112 mm.
 
-Start level, 112 mm under A. Open the gate 60° from closed. See PYTHON.md. Try the whole path by hand without the cup. Stop for drag, cable pull or a loose catch.
+Use a pawl with 1 mm pitch or less. Test 112–170 mm travel away from the crane. A spring scale must show 0–0.05 N upward force.
 
-Make a 30 mm paper cup. Tape a 3 mm paper neck to a stiff bar 18 × 10 × 5 mm. Measure 115 mm from base to bar underside with the neck taut. Keep under 4 g. Fix the neck 4 mm ahead of the bar centre.
+Test just the stand with 210 g at all heights for a minute. Reject more than 1 mm settlement or any creep. Never put this mass on the crane.
 
-Use long tongs. Lift the bar through the open mouth. Slide it back onto both grey shelves. Centre the neck in the 8 mm slot. The cup stays on the table.
+Open the gate 60° from the empty stop. Check by hand up to 23° lift. Support the arm before resetting the pawl.
 
-Tap Centre for cup.py or Up for load.py. Check the bar, gate and ratchet before tapping Right to lift. Hold Left to stop. On red support the arm and check A and D.
+Make a 30 mm paper cup under 4 g with a stiff 18 × 5 × 5 mm bar. Centre the 3 mm neck underneath. Base to bar underside 115 mm. Test just the handle at 12 g for a minute.
 
-Wait for “On tray?”. Slide the tray in from the side. Raise it with a wedge until the cup stands and the neck hangs loose. Only then tap Down. If unsure let the timer expire.
+Use long tongs. Raise the bar centre to 116 mm high and 116 mm ahead of D. Slide back to 96 mm and rest on both shelves. Compare empty and loaded stops. Reject a pinch or any difference.
 
-Check the base is flat on the tray. With power off use tongs to slide the bar forward and out. Remove the cup. Support the arm before releasing the catch.
+Raise the arm by hand. Slide a 60 × 60 mm tray in from the side with a 25 cm handle. Lift it level on a wedge from 5 to 50 mm until the base rests flat with 6–8 mm slack. Lock the wedge.
+
+Support cup and arm if anything slips. Open only on the tray. Remove the bar with tongs and take the cup away before lowering the supported arm by hand.
+
+Simulation only. Check A and D are different. Open code shows the program. Run the following command in the models folder with ev3libs installed. It adds the gate stop and presses the keys.
+
+python cad/machines/geometry/models/fll-576/trial.py
+
+Expect two landings and six fault stops. Without a gate stop the plain simulator stops red too.
 
 🟡 **NB** · Veiledningen vår er komplett og har bestått alle kontroller og uavhengige gjennomganger. Ingen har bygd denne versjonen etter den ennå.
 
@@ -54,7 +62,7 @@ Check the base is flat on the tray. With power off use tongs to slide the bar fo
 
 En motor vipper armen mens to hjul balanserer griperen foran. Kjenn for hånd hva som endrer seg uten det ene hjulet.
 
-- EV3 er tårnet. D hever og senker armen. Griperen følger en bue.
+- D løfter armen. Støtt og senk den tomme armen for hånd.
 - Den røde porten holder papirhanken på to grå hyller.
 - Hjulene trekker bakenden ned og hjelper til med å løfte koppen. Ha begge på når motorene går.
 
@@ -66,21 +74,29 @@ A beveger den røde porten. Negativ D løfter armen. Behold begge hjulene.
 
 Begge kablene er svarte. Fargene viser veien. Bruk begge hjulene når motoren går.
 
-Velg Åpne kode under Modellfiler. Bare simulering. Ved håndprøve må du slå av og koble fra begge motorene. Hold hendene unna armen.
+Bare håndprøve. Slå av, koble fra begge motorer og sett på begge hjul. Hold avstand og be en voksen hjelpe.
 
-En voksen setter et stativ med sperre under midten av motor A. Rullen følger løftet. Sperren hindrer fall. Prøv stativet alene med 210 g. Heng aldri vekten i kranen.
+Fest rullestøtten 130 mm foran D og 56 mm innover fra midten av kjeven. Bredde under 26 mm. Rullen berører A ved 112 mm med vannrett arm.
 
-Start vannrett med 112 mm under A. Åpne porten 60° fra lukket stilling. Se PYTHON.md. Prøv hele banen for hånd uten kopp. Stopp ved motstand, stram kabel eller løs sperre.
+Bruk sperre med trinn på høyst 1 mm. Test 112–170 mm uten kranen. En fjærvekt skal vise 0–0,05 N oppover.
 
-Lag en papirkopp på 30 mm. Teip en 3 mm papirhank til en stiv stang på 18 × 10 × 5 mm. Med stram hank er det 115 mm fra bunnen til undersiden av stangen. Hold totalen under 4 g. Fest hanken 4 mm foran midten av stangen.
+Test kun stativet med 210 g i alle høyder i ett minutt. Stopp ved mer enn 1 mm fall eller videre sig. Aldri bruk denne vekten på kranen.
 
-Bruk en lang tang. Løft stangen gjennom åpningen. Skyv den bakover på begge grå hyller. Sentrer hanken i spalten på 8 mm. Koppen står på bordet.
+Åpne porten 60° fra tomt stopp. Sjekk opptil 23° løft for hånd. Støtt armen før du løser ut sperren.
 
-Trykk midtknappen for cup.py eller Opp for load.py. Sjekk stangen, porten og sperren før du trykker Høyre for løft. Hold Venstre for stopp. Ved rødt støtt armen og sjekk A og D.
+Lag en 30 mm papirkopp under 4 g med fast tverrstykke 18 × 5 × 5 mm. Fest en 3 mm bred hals midt under. Fra bunn til undersiden er det 115 mm. Test hanken alene med 12 g i ett minutt.
 
-Vent på «On tray?». Skyv brettet inn fra siden. Hev det med en kile til koppen står og hanken er slakk. Trykk først da Ned. Ved tvil vent på tidsavbrudd.
+Bruk lang tang. Løft midten til 116 mm høyde og 116 mm foran D. Skyv tilbake til 96 mm og legg på begge hyllene. Sammenlign stopp med og uten last. Stopp ved klem eller ulik stilling.
 
-Se at bunnen står flatt på brettet. Med strømmen av trekker du stangen fram og ut med tangen. Ta bort koppen. Støtt armen før du åpner sperren.
+Løft armen for hånd. Skyv et brett 60 × 60 mm inn fra siden med 25 cm håndtak. Hev vannrett med kile fra 5 til 50 mm til bunnen står flatt med 6–8 mm slakk. Lås kilen.
+
+Støtt kopp og arm hvis noe glipper. Åpne bare på brettet. Fjern hanken med tang og ta bort koppen før du senker den støttede armen for hånd.
+
+Bare simulering. A og D må være ulike. Åpne kode viser programmet. Kjør kommandoen i modellmappen med ev3libs installert. Den legger til stopp og trykker på knappene.
+
+python cad/machines/geometry/models/fll-576/trial.py
+
+Vent to landinger og seks feilstopp. Uten stopp for porten viser enkel simulator også rødt.
 
 🟡 **RU** · Наша инструкция полная и прошла все проверки, включая независимую. По ней ещё никто не собирал эту версию.
 
@@ -88,7 +104,7 @@ Se at bunnen står flatt på brettet. Med strømmen av trekker du stangen fram o
 
 Мотор наклоняет стрелу, а два колеса уравновешивают передний захват. Снимите одно колесо и рукой сравните усилие.
 
-- Блок EV3 служит башней. Мотор D поднимает и опускает стрелу. Захват движется по дуге.
+- D поднимает стрелу. Поддержи пустую стрелу и опусти её рукой.
 - Красная заслонка удерживает бумажную ручку на двух серых полках.
 - Колёса тянут заднюю часть вниз и помогают поднимать стаканчик. При работе моторов нужны оба колеса.
 
@@ -100,21 +116,29 @@ A двигает красную заслонку. Минус на D подним
 
 Оба кабеля чёрные. Цвет показывает путь. При работе мотора оставляйте оба колеса.
 
-Выбери «Открыть код» в файлах модели. Только симуляция. Для ручной проверки выключи питание и отключи оба мотора. Не подставляй руки под стрелу.
+Ручная проверка. Выключи питание и отключи оба мотора. Поставь оба колеса. Не стой под стрелой. Позови взрослого.
 
-Взрослый ставит опору с храповиком под середину мотора A. Ролик следует за подъёмом. Собачка не даёт стреле упасть. Проверьте опору отдельно грузом 210 г. Не вешайте его на кран.
+Закрепи стойку на 130 мм впереди D и 56 мм к центру от середины захвата. Ширина до 26 мм. При горизонтальной стреле ролик касается A на высоте 112 мм.
 
-Выровняй стрелу. Под A оставь 112 мм. Открой заслонку на 60° от упора. См. PYTHON.md. Пройди путь рукой без стакана. Остановись при заедании, натяжении кабеля или слабой опоре.
+Шаг стопора до 1 мм. Отдельно от крана проверь ход 112–170 мм. Усилие вверх по динамометру 0–0,05 Н.
 
-Сделай бумажный стаканчик 30 мм. Приклей ленту шириной 3 мм к жёсткой перекладине 18 × 10 × 5 мм. От дна до низа перекладины при натянутой ленте 115 мм. Масса меньше 4 г. Закрепи ленту на 4 мм впереди середины перекладины.
+Испытай только стойку грузом 210 г по минуте на всех высотах. Допуск 1 мм без дальнейшего сползания. На кран этот груз не ставь.
 
-Длинным пинцетом подними перекладину между губками. Сдвинь её назад на обе серые полки. Лента идёт по центру щели 8 мм. Стакан остаётся на столе.
+Открой створку на 60° от упора без груза. Вручную проверь подъём до 23°. Поддержи стрелу перед снятием стопора.
 
-Нажми центр для cup.py или Вверх для load.py. Проверь перекладину, заслонку и храповик. Нажми Вправо для подъёма. Для остановки удерживай Влево. При красном свете подопри стрелу и проверь A и D.
+Сделай бумажный стаканчик 30 мм легче 4 г с жёсткой планкой 18 × 5 × 5 мм. Подклей шейку шириной 3 мм по центру снизу. От дна до низа планки 115 мм. Отдельно испытай ручку грузом 12 г минуту.
 
-Дождись «On tray?». Задвинь поднос сбоку. Подними его клином, чтобы стакан стоял, а лента провисла. Только тогда нажми Вниз. При сомнении дождись остановки.
+Длинными щипцами подними центр планки на высоту 116 мм в 116 мм перед D. Сдвинь к башне до 96 мм и положи на обе полки. Сравни упор с грузом и без. При зажиме или разнице остановись.
 
-Проверь, что дно ровно стоит на подносе. Выключи питание. Пинцетом выдвинь перекладину вперёд и вынь её. Убери стакан. Подопри стрелу и освободи фиксатор.
+Подними стрелу рукой. Сбоку подведи площадку 60 × 60 мм ручкой 25 см. Подними клином в пределах 5–50 мм без наклона до полной опоры дна с провисом 6–8 мм. Зафиксируй клин.
+
+При срыве поддержи стаканчик и стрелу. Открывай только на площадке. Вынь планку щипцами и убери стаканчик. Придерживая стрелу, опусти её вручную.
+
+Только симуляция. Проверь, что A и D различны. «Открыть код» показывает программу. Выполни команду в папке моделей с установленной ev3libs. Она добавляет упор и нажимает кнопки.
+
+python cad/machines/geometry/models/fll-576/trial.py
+
+Ожидай две посадки и шесть остановок при сбоях. Обычный симулятор без упора тоже остановится с красным сигналом.
 
 🟡 **DE** · Unsere Anleitung ist vollständig und hat alle Prüfungen einschließlich der unabhängigen Begutachtung bestanden. Noch hat niemand diese Version danach gebaut.
 
@@ -122,7 +146,7 @@ A двигает красную заслонку. Минус на D подним
 
 Ein Motor neigt den Arm und zwei Räder gleichen den Greifer vorne aus. Spüre von Hand, was sich ohne ein Rad ändert.
 
-- Der EV3 ist der Turm. D hebt und senkt den Arm. Der Greifer bewegt sich auf einem Bogen.
+- D hebt den Arm. Leeren Arm abstützen und von Hand senken.
 - Das rote Tor hält den Papierhenkel auf zwei grauen Auflagen.
 - Die Räder ziehen das hintere Ende nach unten und helfen beim Heben. Bei Motorbetrieb müssen beide Räder dranbleiben.
 
@@ -134,21 +158,29 @@ A bewegt das rote Tor. D hebt bei negativer Drehung. Beide Räder bleiben dran.
 
 Beide Kabel sind schwarz. Die Farben zeigen den Verlauf. Bei Motorbetrieb müssen beide Räder sitzen.
 
-Unter Modelldateien Code öffnen. Nur simulieren. Zum Handtest ausschalten und beide Motoren abstecken. Nie unter den Arm greifen.
+Handprobe. Ausschalten, beide Motoren abstecken und beide Räder aufsetzen. Hebebereich meiden. Erwachsene helfen.
 
-Eine erwachsene Person stellt eine Stütze mit Sperrklinke unter die Mitte von Motor A. Rolle folgt dem Hub. Klinke verhindert Absinken. Stütze allein mit 210 g prüfen. Gewicht nie an den Kran hängen.
+Rollenstütze 130 mm vor D und 56 mm von der Greifermitte nach innen festklemmen. Unter 26 mm breit. Bei waagerechtem Arm berührt die Rolle A bei 112 mm.
 
-Arm waagerecht, 112 mm unter A. Tor vom geschlossenen Anschlag um 60° öffnen. Siehe PYTHON.md. Weg zuerst ohne Becher von Hand prüfen. Bei Klemmen, Kabelzug oder lockerer Sperre anhalten.
+Sperrklinke mit höchstens 1 mm Teilung verwenden. Hub von 112 bis 170 mm getrennt vom Kran prüfen. Federwaage soll 0–0,05 N nach oben zeigen.
 
-Papierbecher von 30 mm falten. Einen 3 mm breiten Papierhenkel an einen festen Balken von 18 × 10 × 5 mm kleben. Bei straffem Henkel 115 mm vom Boden bis zur Unterseite des Balkens. Zusammen unter 4 g. Henkel 4 mm vor der Balkenmitte befestigen.
+Nur die Stütze in allen Höhen eine Minute mit 210 g prüfen. Höchstens 1 mm Absinken ohne Nachrutschen. Dieses Gewicht nie an den Kran hängen.
 
-Balken mit langer Zange durch das offene Maul anheben. Nach hinten auf beide grauen Auflagen schieben. Henkel im 8-mm-Spalt zentrieren. Becher steht auf dem Tisch.
+Klappe vom leeren Anschlag aus 60° öffnen. Bis 23° Hub von Hand prüfen. Vor dem Lösen der Sperre Arm abstützen.
 
-Mitte für cup.py oder Hoch für load.py drücken. Balken, Tor und Sperre prüfen. Rechts hebt an. Zum Stoppen Links halten. Bei Rot Arm stützen und A und D prüfen.
+30-mm-Papierbecher unter 4 g mit steifem Steg 18 × 5 × 5 mm falten. 3 mm breiten Hals mittig darunter befestigen. Boden bis Stegunterseite 115 mm. Nur Griff eine Minute mit 12 g prüfen.
 
-Auf „On tray?“ warten. Ablage seitlich einschieben. Mit Keil anheben, bis der Becher steht und der Henkel locker ist. Erst dann Ab drücken. Im Zweifel Zeit ablaufen lassen.
+Mit langer Zange Stegmitte auf 116 mm Höhe und 116 mm vor D heben. Auf 96 mm zurückschieben und auf beide Ablagen legen. Anschlag mit und ohne Last vergleichen. Bei Klemmen oder Unterschied abbrechen.
 
-Der Becherboden muss flach aufliegen. Ausschalten. Balken mit der Zange nach vorn herausschieben. Becher entfernen. Arm stützen und erst dann die Sperre lösen.
+Arm von Hand heben. Platte 60 × 60 mm mit 25 cm Griff seitlich einschieben. Mit Keil waagerecht zwischen 5 und 50 mm anheben bis der Boden flach steht und der Hals 6–8 mm Spiel hat. Keil sichern.
+
+Bei Rutschen Becher und Arm stützen. Erst auf der Platte öffnen. Steg mit Zange lösen und Becher entfernen. Abgestützten Arm von Hand senken.
+
+Nur Simulation. A und D müssen verschieden sein. Code öffnen zeigt das Programm. Befehl im Modellordner mit installiertem ev3libs ausführen. Er ergänzt Anschlag und Tastendrücke.
+
+python cad/machines/geometry/models/fll-576/trial.py
+
+Zwei Landungen und sechs Fehlerstopps erwarten. Ohne Anschlag stoppt auch der einfache Simulator mit Rot.
 
 ## 1 · Build · Bygg · Сборка · Bauen
 
@@ -972,19 +1004,19 @@ Der Becherboden muss flach aufliegen. Ausschalten. Balken mit der Zange nach vor
 
 **EN**
 
-1. Put the short ends of two blue pins into the corner and the next hole towards the tip. Leave the tip empty.
+1. Put the short blue ends into the second and third holes down the upright grey arm. Leave the horizontal shelf clear.
 
 **NB**
 
-1. Sett de korte endene av to blå pinner i hjørnet og neste hull mot spissen. La det ytterste hullet stå tomt.
+1. Sett de korte blå endene i andre og tredje hull ovenfra i det loddrette grå beinet. La hyllen være fri.
 
 **RU**
 
-1. Вставь короткие концы двух синих штифтов в угол и соседнее отверстие к концу. Крайнее отверстие оставь пустым.
+1. Вставь короткие синие концы во второе и третье отверстия сверху вертикальной серой стойки. Оставь полку свободной.
 
 **DE**
 
-1. Kurze Enden der blauen Stifte ins Eckloch und das nächste Loch zur Spitze stecken. Spitzenloch frei lassen.
+1. Kurze blaue Enden von oben gezählt in Loch zwei und drei des senkrechten grauen Schenkels stecken. Ablage frei lassen.
 
 ### 35 / 73
 
@@ -996,19 +1028,19 @@ Der Becherboden muss flach aufliegen. Ausschalten. Balken mit der Zange nach vor
 
 **EN**
 
-1. Slide the middle and front holes of the green 3L beam onto the pins. Leave 8 mm of grey tip in front.
+1. Fit the green 3L beam upright over the blue pins. Its bottom hole stays free.
 
 **NB**
 
-1. Skyv det midtre og fremste hullet på den grønne 3L-bjelken inn på pinnene. La 8 mm av den grå spissen stikke fram.
+1. Sett den grønne 3L-bjelken loddrett over de blå pinnene. La nederste hull stå tomt.
 
 **RU**
 
-1. Надень зелёную балку 3L средним и передним отверстиями на штифты. Серый конец выступает на 8 мм.
+1. Надень зелёную балку 3L вертикально на синие штифты. Оставь нижнее отверстие пустым.
 
 **DE**
 
-1. Grünen 3L-Balken mit mittlerem und vorderem Loch aufstecken. Die graue Spitze steht 8 mm vor.
+1. Grünen 3L-Balken senkrecht auf die blauen Stifte setzen. Unteres Loch frei lassen.
 
 ### 36 / 73
 
@@ -1805,19 +1837,19 @@ Der Becherboden muss flach aufliegen. Ausschalten. Balken mit der Zange nach vor
 
 **EN**
 
-1. Push a bush flush on the right. The red jaw should touch the two grey tips. Check the slot above it.
+1. Press the right bush flush. The picture shows the gate partly open. Turn gently until both red sides meet the grey tips.
 
 **NB**
 
-1. Skyv hylsen helt inn til høyre. Den røde kjeften skal møte begge grå spisser. Sjekk spalten over.
+1. Trykk høyre hylse i flukt. Bildet viser porten litt åpen. Drei forsiktig til begge røde sider når de grå spissene.
 
 **RU**
 
-1. Надень втулку справа вровень с торцом. Красная губка касается обоих серых концов. Проверь щель сверху.
+1. Надень правую втулку заподлицо. На рисунке створка приоткрыта. Поверни до касания обеих красных сторон с серыми концами.
 
 **DE**
 
-1. Rechte Buchse bündig aufschieben. Rotes Maul berührt beide grauen Spitzen. Schlitz darüber prüfen.
+1. Rechte Buchse bündig aufschieben. Das Bild zeigt die halb offene Klappe. Vorsichtig drehen bis beide roten Seiten die grauen Spitzen berühren.
 
 ### 70 / 73
 
@@ -1882,25 +1914,25 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 
 **EN**
 
-1. Connect the medium motor to A. Leave a wide 35 cm cable loop on the left. Tilt the arm by hand to check the slack.
+1. With power off route the 35 cm lead to A in a wide left loop. Check slack at level and unplug both motors before tilting.
 
 The real cables are black. The colours show their routes.
 
 **NB**
 
-1. Koble den mellomstore motoren til A. Lag en stor løkke til venstre med kabelen på 35 cm. Vipp armen for hånd og sjekk kabelen.
+1. Med strømmen av legger du 35 cm kabel til A i en vid løkke til venstre. Sjekk slakk med vannrett arm og trekk ut begge motorer før vipping.
 
 Kablene er svarte. Fargene viser hvor kablene skal gå.
 
 **RU**
 
-1. Подключите средний мотор к A. Оставьте слева широкую петлю из кабеля 35 см. Наклоните стрелу рукой и проверьте запас кабеля.
+1. При выключенном питании проведи кабель 35 см к A широкой петлёй слева. Проверь запас при горизонтальной стреле и отключи оба мотора перед наклоном.
 
 Все кабели чёрные. Цвета показывают, как их проложить.
 
 **DE**
 
-1. Verbinde den mittleren Motor mit A. Lege das 35-cm-Kabel links in eine weite Schlaufe. Prüfe die Bewegungsfreiheit von Hand.
+1. Strom aus. 35-cm-Kabel links in weitem Bogen zu A legen. Bei waagerechtem Arm Spiel prüfen und vor dem Kippen beide Motoren abstecken.
 
 Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 

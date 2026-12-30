@@ -7,6 +7,8 @@ ARM = "D"
 
 @classroom
 def lesson(robot: ClassroomRobot):
+    # The paired port declaration rejects duplicate motor assignments.
+    robot.wheels(JAW, ARM)
     # Begin level on the one-way support. Set A 60 degrees from closed.
     robot.motor_stop(JAW)
     robot.motor_stop(ARM)

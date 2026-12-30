@@ -259,6 +259,14 @@ def plate(index, temp):
         x,y = image.width+14,image.height-298
         sheet.paste(close,(x+8,y+8))
         ImageDraw.Draw(sheet).rounded_rectangle((x,y,x+416,y+274),14,outline=(90,169,136),width=5)
+        if index in (54, 58):
+            other = [-view[0], view[1], view[2]]
+            reverse = draw.straight([(*parts[item], True)], other, 400, 258)
+            sheet.paste(reverse, (x+8, y-294))
+            stamp = ImageDraw.Draw(sheet)
+            stamp.rounded_rectangle((x, y-302, x+416, y-28), 14, outline=(198, 50, 48), width=5)
+            stamp.line((x+15, y-285, x+398, y-45), fill=(198, 50, 48), width=8)
+            stamp.line((x+398, y-285, x+15, y-45), fill=(198, 50, 48), width=8)
         image = sheet
     return image
 

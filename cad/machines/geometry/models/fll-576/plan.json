@@ -61,52 +61,76 @@
         "Beide Kabel sind schwarz. Die Farben zeigen den Verlauf. Bei Motorbetrieb müssen beide Räder sitzen."
       ],
       [
-        "Under Model files select Open code. Simulate only. Switch off and unplug both motors for hand tests. Keep hands out of the arc.",
-        "Velg Åpne kode under Modellfiler. Bare simulering. Ved håndprøve må du slå av og koble fra begge motorene. Hold hendene unna armen.",
-        "Выбери «Открыть код» в файлах модели. Только симуляция. Для ручной проверки выключи питание и отключи оба мотора. Не подставляй руки под стрелу.",
-        "Unter Modelldateien Code öffnen. Nur simulieren. Zum Handtest ausschalten und beide Motoren abstecken. Nie unter den Arm greifen."
+        "Hand trial only. Power off. Unplug both motors. Fit both wheels. Keep out of the arc. Get an adult to help.",
+        "Bare håndprøve. Slå av, koble fra begge motorer og sett på begge hjul. Hold avstand og be en voksen hjelpe.",
+        "Ручная проверка. Выключи питание и отключи оба мотора. Поставь оба колеса. Не стой под стрелой. Позови взрослого.",
+        "Handprobe. Ausschalten, beide Motoren abstecken und beide Räder aufsetzen. Hebebereich meiden. Erwachsene helfen."
       ],
       [
-        "An adult fits a ratchet stand under the middle of motor A. Its roller follows the lift. A pawl blocks a fall. Test the stand alone with 210 g. Never hang that weight on the crane.",
-        "En voksen setter et stativ med sperre under midten av motor A. Rullen følger løftet. Sperren hindrer fall. Prøv stativet alene med 210 g. Heng aldri vekten i kranen.",
-        "Взрослый ставит опору с храповиком под середину мотора A. Ролик следует за подъёмом. Собачка не даёт стреле упасть. Проверьте опору отдельно грузом 210 г. Не вешайте его на кран.",
-        "Eine erwachsene Person stellt eine Stütze mit Sperrklinke unter die Mitte von Motor A. Rolle folgt dem Hub. Klinke verhindert Absinken. Stütze allein mit 210 g prüfen. Gewicht nie an den Kran hängen."
+        "Clamp a roller stand 130 mm ahead of D, 56 mm inwards from the jaw centre. Width under 26 mm. At level the roller touches A at 112 mm.",
+        "Fest rullestøtten 130 mm foran D og 56 mm innover fra midten av kjeven. Bredde under 26 mm. Rullen berører A ved 112 mm med vannrett arm.",
+        "Закрепи стойку на 130 мм впереди D и 56 мм к центру от середины захвата. Ширина до 26 мм. При горизонтальной стреле ролик касается A на высоте 112 мм.",
+        "Rollenstütze 130 mm vor D und 56 mm von der Greifermitte nach innen festklemmen. Unter 26 mm breit. Bei waagerechtem Arm berührt die Rolle A bei 112 mm."
       ],
       [
-        "Start level, 112 mm under A. Open the gate 60° from closed. See PYTHON.md. Try the whole path by hand without the cup. Stop for drag, cable pull or a loose catch.",
-        "Start vannrett med 112 mm under A. Åpne porten 60° fra lukket stilling. Se PYTHON.md. Prøv hele banen for hånd uten kopp. Stopp ved motstand, stram kabel eller løs sperre.",
-        "Выровняй стрелу. Под A оставь 112 мм. Открой заслонку на 60° от упора. См. PYTHON.md. Пройди путь рукой без стакана. Остановись при заедании, натяжении кабеля или слабой опоре.",
-        "Arm waagerecht, 112 mm unter A. Tor vom geschlossenen Anschlag um 60° öffnen. Siehe PYTHON.md. Weg zuerst ohne Becher von Hand prüfen. Bei Klemmen, Kabelzug oder lockerer Sperre anhalten."
+        "Use a pawl with 1 mm pitch or less. Test 112–170 mm travel away from the crane. A spring scale must show 0–0.05 N upward force.",
+        "Bruk sperre med trinn på høyst 1 mm. Test 112–170 mm uten kranen. En fjærvekt skal vise 0–0,05 N oppover.",
+        "Шаг стопора до 1 мм. Отдельно от крана проверь ход 112–170 мм. Усилие вверх по динамометру 0–0,05 Н.",
+        "Sperrklinke mit höchstens 1 mm Teilung verwenden. Hub von 112 bis 170 mm getrennt vom Kran prüfen. Federwaage soll 0–0,05 N nach oben zeigen."
       ],
       [
-        "Make a 30 mm paper cup. Tape a 3 mm paper neck to a stiff bar 18 × 10 × 5 mm. Measure 115 mm from base to bar underside with the neck taut. Keep under 4 g. Fix the neck 4 mm ahead of the bar centre.",
-        "Lag en papirkopp på 30 mm. Teip en 3 mm papirhank til en stiv stang på 18 × 10 × 5 mm. Med stram hank er det 115 mm fra bunnen til undersiden av stangen. Hold totalen under 4 g. Fest hanken 4 mm foran midten av stangen.",
-        "Сделай бумажный стаканчик 30 мм. Приклей ленту шириной 3 мм к жёсткой перекладине 18 × 10 × 5 мм. От дна до низа перекладины при натянутой ленте 115 мм. Масса меньше 4 г. Закрепи ленту на 4 мм впереди середины перекладины.",
-        "Papierbecher von 30 mm falten. Einen 3 mm breiten Papierhenkel an einen festen Balken von 18 × 10 × 5 mm kleben. Bei straffem Henkel 115 mm vom Boden bis zur Unterseite des Balkens. Zusammen unter 4 g. Henkel 4 mm vor der Balkenmitte befestigen."
+        "Test just the stand with 210 g at all heights for a minute. Reject more than 1 mm settlement or any creep. Never put this mass on the crane.",
+        "Test kun stativet med 210 g i alle høyder i ett minutt. Stopp ved mer enn 1 mm fall eller videre sig. Aldri bruk denne vekten på kranen.",
+        "Испытай только стойку грузом 210 г по минуте на всех высотах. Допуск 1 мм без дальнейшего сползания. На кран этот груз не ставь.",
+        "Nur die Stütze in allen Höhen eine Minute mit 210 g prüfen. Höchstens 1 mm Absinken ohne Nachrutschen. Dieses Gewicht nie an den Kran hängen."
       ],
       [
-        "Use long tongs. Lift the bar through the open mouth. Slide it back onto both grey shelves. Centre the neck in the 8 mm slot. The cup stays on the table.",
-        "Bruk en lang tang. Løft stangen gjennom åpningen. Skyv den bakover på begge grå hyller. Sentrer hanken i spalten på 8 mm. Koppen står på bordet.",
-        "Длинным пинцетом подними перекладину между губками. Сдвинь её назад на обе серые полки. Лента идёт по центру щели 8 мм. Стакан остаётся на столе.",
-        "Balken mit langer Zange durch das offene Maul anheben. Nach hinten auf beide grauen Auflagen schieben. Henkel im 8-mm-Spalt zentrieren. Becher steht auf dem Tisch."
+        "Open the gate 60° from the empty stop. Check by hand up to 23° lift. Support the arm before resetting the pawl.",
+        "Åpne porten 60° fra tomt stopp. Sjekk opptil 23° løft for hånd. Støtt armen før du løser ut sperren.",
+        "Открой створку на 60° от упора без груза. Вручную проверь подъём до 23°. Поддержи стрелу перед снятием стопора.",
+        "Klappe vom leeren Anschlag aus 60° öffnen. Bis 23° Hub von Hand prüfen. Vor dem Lösen der Sperre Arm abstützen."
       ],
       [
-        "Tap Centre for cup.py or Up for load.py. Check the bar, gate and ratchet before tapping Right to lift. Hold Left to stop. On red support the arm and check A and D.",
-        "Trykk midtknappen for cup.py eller Opp for load.py. Sjekk stangen, porten og sperren før du trykker Høyre for løft. Hold Venstre for stopp. Ved rødt støtt armen og sjekk A og D.",
-        "Нажми центр для cup.py или Вверх для load.py. Проверь перекладину, заслонку и храповик. Нажми Вправо для подъёма. Для остановки удерживай Влево. При красном свете подопри стрелу и проверь A и D.",
-        "Mitte für cup.py oder Hoch für load.py drücken. Balken, Tor und Sperre prüfen. Rechts hebt an. Zum Stoppen Links halten. Bei Rot Arm stützen und A und D prüfen."
+        "Make a 30 mm paper cup under 4 g with a stiff 18 × 5 × 5 mm bar. Centre the 3 mm neck underneath. Base to bar underside 115 mm. Test just the handle at 12 g for a minute.",
+        "Lag en 30 mm papirkopp under 4 g med fast tverrstykke 18 × 5 × 5 mm. Fest en 3 mm bred hals midt under. Fra bunn til undersiden er det 115 mm. Test hanken alene med 12 g i ett minutt.",
+        "Сделай бумажный стаканчик 30 мм легче 4 г с жёсткой планкой 18 × 5 × 5 мм. Подклей шейку шириной 3 мм по центру снизу. От дна до низа планки 115 мм. Отдельно испытай ручку грузом 12 г минуту.",
+        "30-mm-Papierbecher unter 4 g mit steifem Steg 18 × 5 × 5 mm falten. 3 mm breiten Hals mittig darunter befestigen. Boden bis Stegunterseite 115 mm. Nur Griff eine Minute mit 12 g prüfen."
       ],
       [
-        "Wait for “On tray?”. Slide the tray in from the side. Raise it with a wedge until the cup stands and the neck hangs loose. Only then tap Down. If unsure let the timer expire.",
-        "Vent på «On tray?». Skyv brettet inn fra siden. Hev det med en kile til koppen står og hanken er slakk. Trykk først da Ned. Ved tvil vent på tidsavbrudd.",
-        "Дождись «On tray?». Задвинь поднос сбоку. Подними его клином, чтобы стакан стоял, а лента провисла. Только тогда нажми Вниз. При сомнении дождись остановки.",
-        "Auf „On tray?“ warten. Ablage seitlich einschieben. Mit Keil anheben, bis der Becher steht und der Henkel locker ist. Erst dann Ab drücken. Im Zweifel Zeit ablaufen lassen."
+        "Use long tongs. Raise the bar centre to 116 mm high and 116 mm ahead of D. Slide back to 96 mm and rest on both shelves. Compare empty and loaded stops. Reject a pinch or any difference.",
+        "Bruk lang tang. Løft midten til 116 mm høyde og 116 mm foran D. Skyv tilbake til 96 mm og legg på begge hyllene. Sammenlign stopp med og uten last. Stopp ved klem eller ulik stilling.",
+        "Длинными щипцами подними центр планки на высоту 116 мм в 116 мм перед D. Сдвинь к башне до 96 мм и положи на обе полки. Сравни упор с грузом и без. При зажиме или разнице остановись.",
+        "Mit langer Zange Stegmitte auf 116 mm Höhe und 116 mm vor D heben. Auf 96 mm zurückschieben und auf beide Ablagen legen. Anschlag mit und ohne Last vergleichen. Bei Klemmen oder Unterschied abbrechen."
       ],
       [
-        "Check the base is flat on the tray. With power off use tongs to slide the bar forward and out. Remove the cup. Support the arm before releasing the catch.",
-        "Se at bunnen står flatt på brettet. Med strømmen av trekker du stangen fram og ut med tangen. Ta bort koppen. Støtt armen før du åpner sperren.",
-        "Проверь, что дно ровно стоит на подносе. Выключи питание. Пинцетом выдвинь перекладину вперёд и вынь её. Убери стакан. Подопри стрелу и освободи фиксатор.",
-        "Der Becherboden muss flach aufliegen. Ausschalten. Balken mit der Zange nach vorn herausschieben. Becher entfernen. Arm stützen und erst dann die Sperre lösen."
+        "Raise the arm by hand. Slide a 60 × 60 mm tray in from the side with a 25 cm handle. Lift it level on a wedge from 5 to 50 mm until the base rests flat with 6–8 mm slack. Lock the wedge.",
+        "Løft armen for hånd. Skyv et brett 60 × 60 mm inn fra siden med 25 cm håndtak. Hev vannrett med kile fra 5 til 50 mm til bunnen står flatt med 6–8 mm slakk. Lås kilen.",
+        "Подними стрелу рукой. Сбоку подведи площадку 60 × 60 мм ручкой 25 см. Подними клином в пределах 5–50 мм без наклона до полной опоры дна с провисом 6–8 мм. Зафиксируй клин.",
+        "Arm von Hand heben. Platte 60 × 60 mm mit 25 cm Griff seitlich einschieben. Mit Keil waagerecht zwischen 5 und 50 mm anheben bis der Boden flach steht und der Hals 6–8 mm Spiel hat. Keil sichern."
+      ],
+      [
+        "Support cup and arm if anything slips. Open only on the tray. Remove the bar with tongs and take the cup away before lowering the supported arm by hand.",
+        "Støtt kopp og arm hvis noe glipper. Åpne bare på brettet. Fjern hanken med tang og ta bort koppen før du senker den støttede armen for hånd.",
+        "При срыве поддержи стаканчик и стрелу. Открывай только на площадке. Вынь планку щипцами и убери стаканчик. Придерживая стрелу, опусти её вручную.",
+        "Bei Rutschen Becher und Arm stützen. Erst auf der Platte öffnen. Steg mit Zange lösen und Becher entfernen. Abgestützten Arm von Hand senken."
+      ],
+      [
+        "Simulation only. Check A and D are different. Open code shows the program. Run the following command in the models folder with ev3libs installed. It adds the gate stop and presses the keys.",
+        "Bare simulering. A og D må være ulike. Åpne kode viser programmet. Kjør kommandoen i modellmappen med ev3libs installert. Den legger til stopp og trykker på knappene.",
+        "Только симуляция. Проверь, что A и D различны. «Открыть код» показывает программу. Выполни команду в папке моделей с установленной ev3libs. Она добавляет упор и нажимает кнопки.",
+        "Nur Simulation. A und D müssen verschieden sein. Code öffnen zeigt das Programm. Befehl im Modellordner mit installiertem ev3libs ausführen. Er ergänzt Anschlag und Tastendrücke."
+      ],
+      [
+        "python cad/machines/geometry/models/fll-576/trial.py",
+        "python cad/machines/geometry/models/fll-576/trial.py",
+        "python cad/machines/geometry/models/fll-576/trial.py",
+        "python cad/machines/geometry/models/fll-576/trial.py"
+      ],
+      [
+        "Expect two landings and six fault stops. Without a gate stop the plain simulator stops red too.",
+        "Vent to landinger og seks feilstopp. Uten stopp for porten viser enkel simulator også rødt.",
+        "Ожидай две посадки и шесть остановок при сбоях. Обычный симулятор без упора тоже остановится с красным сигналом.",
+        "Zwei Landungen und sechs Fehlerstopps erwarten. Ohne Anschlag stoppt auch der einfache Simulator mit Rot."
       ]
     ],
     "power": [
@@ -1898,16 +1922,16 @@
       ],
       "text": [
         [
-          "Put the short ends of two blue pins into the corner and the next hole towards the tip. Leave the tip empty."
+          "Put the short blue ends into the second and third holes down the upright grey arm. Leave the horizontal shelf clear."
         ],
         [
-          "Sett de korte endene av to blå pinner i hjørnet og neste hull mot spissen. La det ytterste hullet stå tomt."
+          "Sett de korte blå endene i andre og tredje hull ovenfra i det loddrette grå beinet. La hyllen være fri."
         ],
         [
-          "Вставь короткие концы двух синих штифтов в угол и соседнее отверстие к концу. Крайнее отверстие оставь пустым."
+          "Вставь короткие синие концы во второе и третье отверстия сверху вертикальной серой стойки. Оставь полку свободной."
         ],
         [
-          "Kurze Enden der blauen Stifte ins Eckloch und das nächste Loch zur Spitze stecken. Spitzenloch frei lassen."
+          "Kurze blaue Enden von oben gezählt in Loch zwei und drei des senkrechten grauen Schenkels stecken. Ablage frei lassen."
         ]
       ],
       "eye": [
@@ -1965,16 +1989,16 @@
       ],
       "text": [
         [
-          "Slide the middle and front holes of the green 3L beam onto the pins. Leave 8 mm of grey tip in front."
+          "Fit the green 3L beam upright over the blue pins. Its bottom hole stays free."
         ],
         [
-          "Skyv det midtre og fremste hullet på den grønne 3L-bjelken inn på pinnene. La 8 mm av den grå spissen stikke fram."
+          "Sett den grønne 3L-bjelken loddrett over de blå pinnene. La nederste hull stå tomt."
         ],
         [
-          "Надень зелёную балку 3L средним и передним отверстиями на штифты. Серый конец выступает на 8 мм."
+          "Надень зелёную балку 3L вертикально на синие штифты. Оставь нижнее отверстие пустым."
         ],
         [
-          "Grünen 3L-Balken mit mittlerem und vorderem Loch aufstecken. Die graue Spitze steht 8 mm vor."
+          "Grünen 3L-Balken senkrecht auf die blauen Stifte setzen. Unteres Loch frei lassen."
         ]
       ],
       "eye": [
@@ -3699,16 +3723,16 @@
       ],
       "text": [
         [
-          "Push a bush flush on the right. The red jaw should touch the two grey tips. Check the slot above it."
+          "Press the right bush flush. The picture shows the gate partly open. Turn gently until both red sides meet the grey tips."
         ],
         [
-          "Skyv hylsen helt inn til høyre. Den røde kjeften skal møte begge grå spisser. Sjekk spalten over."
+          "Trykk høyre hylse i flukt. Bildet viser porten litt åpen. Drei forsiktig til begge røde sider når de grå spissene."
         ],
         [
-          "Надень втулку справа вровень с торцом. Красная губка касается обоих серых концов. Проверь щель сверху."
+          "Надень правую втулку заподлицо. На рисунке створка приоткрыта. Поверни до касания обеих красных сторон с серыми концами."
         ],
         [
-          "Rechte Buchse bündig aufschieben. Rotes Maul berührt beide grauen Spitzen. Schlitz darüber prüfen."
+          "Rechte Buchse bündig aufschieben. Das Bild zeigt die halb offene Klappe. Vorsichtig drehen bis beide roten Seiten die grauen Spitzen berühren."
         ]
       ],
       "eye": [
@@ -3801,16 +3825,16 @@
       "pull": [],
       "text": [
         [
-          "Connect the medium motor to A. Leave a wide 35 cm cable loop on the left. Tilt the arm by hand to check the slack."
+          "With power off route the 35 cm lead to A in a wide left loop. Check slack at level and unplug both motors before tilting."
         ],
         [
-          "Koble den mellomstore motoren til A. Lag en stor løkke til venstre med kabelen på 35 cm. Vipp armen for hånd og sjekk kabelen."
+          "Med strømmen av legger du 35 cm kabel til A i en vid løkke til venstre. Sjekk slakk med vannrett arm og trekk ut begge motorer før vipping."
         ],
         [
-          "Подключите средний мотор к A. Оставьте слева широкую петлю из кабеля 35 см. Наклоните стрелу рукой и проверьте запас кабеля."
+          "При выключенном питании проведи кабель 35 см к A широкой петлёй слева. Проверь запас при горизонтальной стреле и отключи оба мотора перед наклоном."
         ],
         [
-          "Verbinde den mittleren Motor mit A. Lege das 35-cm-Kabel links in eine weite Schlaufe. Prüfe die Bewegungsfreiheit von Hand."
+          "Strom aus. 35-cm-Kabel links in weitem Bogen zu A legen. Bei waagerechtem Arm Spiel prüfen und vor dem Kippen beide Motoren abstecken."
         ]
       ],
       "eye": [
