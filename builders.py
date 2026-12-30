@@ -219,7 +219,18 @@ class LavaR3x(Mechanism):
                 self.step_right()
 
 
+class Ev3RamRadar(Mechanism):
+    """Check the touch input with the drive stopped."""
+
+    @command
+    def signal_switch(self):
+        self.led("green")
+        self.wait(0.15)
+        self.led("off")
+
+
 BUILDERS = {
+    "ev3ram-radar": Model(45544, "Radar System", Ev3RamRadar, "ev3ram-radar", {"A": "large", "1": "color", "2": "touch", "4": "ultrasonic"}),
     "ev3ram-candy-machine": Model(31313, "EV3 Candy Machine", CandyMachine,
                                   "ev3ram-candy-machine", {"D": "large", "1": "touch", "4": "color"},
                                   roles=CANDY_PORTS),
