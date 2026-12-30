@@ -2,7 +2,7 @@
 vehicles:
   name: [Vehicles, Kjøretøy, Транспорт, Fahrzeuge]
   cover: enterprise
-  robots: [driving-base, droidbot-2, cor3, droidbot-jr, droidbot-model-c, homi3, enterprise, endeavour, discovery, compact-bot, cyberbot, nxt-rov3r, nxtbot, nxt-driving-base, nxt-camp-bot, domabot, ev3meg, explor3r, balanc3r, upright-rover-core, raised-load-cart, passive-scoop, rac3r, track3r, simple-sugo, triple-torque, sambot, flipper-sumo, four-wheel-sumo, chebyshev-wheelchair]
+  robots: [driving-base, droidbot-2, cor3, droidbot-jr, droidbot-model-c, homi3, enterprise, endeavour, discovery, compact-bot, cyberbot, nxt-rov3r, nxtbot, nxt-driving-base, nxt-camp-bot, domabot, ev3meg, explor3r, balanc3r, upright-rover-core, raised-load-cart, passive-scoop, rac3r, track3r, simple-sugo, triple-torque, sambot, flipper-sumo, four-wheel-sumo, chebyshev-wheelchair, one-motor-rover]
 machines:
   name: [Working machines, Maskiner, Рабочие машины, Maschinen]
   cover: bobb3e

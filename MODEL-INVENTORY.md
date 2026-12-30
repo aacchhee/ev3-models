@@ -66,6 +66,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [NXT Driving Base](robots/nxt-driving-base) | Illustrated | [LDraw](cad/lessons/geometry/models/nxt-driving-base/model.ldr) |
 | [NXT Rov3r](robots/nxt-rov3r) | Illustrated | [LDraw](cad/classroom/geometry/models/nxt-rov3r/model.ldr) |
 | [NXTBot](robots/nxtbot) | Illustrated | [LDraw](cad/lessons/geometry/models/nxtbot/model.ldr) |
+| [One-motor Rover](robots/one-motor-rover) | Illustrated | [LDraw](robots/one-motor-rover/cad/model.ldr) |
 | [Open Axle](robots/open-axle) | Work in progress | [LDraw](cad/chassis/geometry/models/fll-383/model.ldr) |
 | [Open Bed](robots/open-bed) | Work in progress | [LDraw](cad/chassis/geometry/models/fll-430/model.ldr) |
 | [Open Differential](robots/open-differential) | Work in progress | [LDraw](cad/chassis/geometry/models/fll-405/model.ldr) |

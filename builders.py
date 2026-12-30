@@ -387,6 +387,19 @@ class ChebyshevWalker(Mechanism):
         self.motor(WALKER_PORTS["crank"], seconds=0.25, speed=6)
 
 
+ROVER_PORTS = {"selector": "B", "heading": "2", "floor": "3"}
+
+
+class OneMotorRover(Mechanism):
+    """Reverse to advance the other wheel."""
+
+    @command
+    def try_selector(self):
+        self.motor(ROVER_PORTS["selector"], degrees=165, speed=15)
+        self.wait(0.15)
+        self.motor(ROVER_PORTS["selector"], degrees=165, speed=-15)
+
+
 CHAIR_PORTS = {"left_motor": "C", "right_motor": "B", "eyes": "2"}
 
 
@@ -421,6 +434,8 @@ BUILDERS = {
     "ev3ram-never-ending-game": Model(31313, "Never Ending Game", Ev3RamNeverEndingGame, "ev3ram-never-ending-game", {"A": "medium", "1": "touch"}),
     "chebyshev-walker": Model("2 × 45544", "Chebyshev Walker", ChebyshevWalker, "chebyshev-walker",
                               {"B": "large", "1": "gyro", "2": "ultrasonic", "3": "touch"}, roles=WALKER_PORTS),
+    "one-motor-rover": Model(45544, "One-motor Rover", OneMotorRover, "one-motor-rover",
+                             {"B": "large", "2": "gyro", "3": "color"}, roles=ROVER_PORTS),
     "chebyshev-wheelchair": Model(45544, "Chebyshev Wheelchair", ChebyshevWheelchair, "chebyshev-wheelchair",
                               {"B": "large", "C": "large", "2": "ultrasonic"}, roles=CHAIR_PORTS),
     "spirograph": Model(45544, "Spirograph", Spirograph, "spirograph",

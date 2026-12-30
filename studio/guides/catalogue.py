@@ -71,6 +71,8 @@ def sources():
         "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-rudolpf-the-rendeer/")
     add("chebyshev-walker", "Brick Studio", "Brick Studio",
         "https://en.tcheb.ru/plantigrade-machine/", "ownModel")
+    add("one-motor-rover", "Brick Studio", "Brick Studio",
+        "https://rebrickable.com/mocs/MOC-35999/Will_Heredia/single-motor-line-follower-with-ev3/", "ownModel")
     add("chebyshev-wheelchair", "Brick Studio", "Brick Studio",
         "https://en.tcheb.ru/wheelchair/", "ownModel")
     add("spirograph", "Brick Studio", "Brick Studio",

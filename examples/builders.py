@@ -2,6 +2,7 @@
 
 from builders import (
     ChebyshevWalker,
+    OneMotorRover,
     ChebyshevWheelchair,
     Spirograph,
     CandyMachine, CardDispenser, CardShuffler, ClockTwo, DroidBotModelC, EggDecorator,
@@ -14,6 +15,11 @@ from robot import brick_lesson
 def check_crank(r):
     if r.button(3):
         r.test_crank()
+
+
+@brick_lesson(robot=OneMotorRover)
+def check_selector(r):
+    r.try_selector()
 
 
 @brick_lesson(robot=ChebyshevWheelchair)
@@ -205,6 +211,8 @@ def cases(demo):
     book = "https://robotsquare.com/books/ev3discovery/"
     yield "chebyshev-walker", demo(check_crank, "https://en.tcheb.ru/plantigrade-machine/",
                                   "Check the crank with the feet clear", buttons=(3,))
+    yield "one-motor-rover", demo(check_selector, "https://rebrickable.com/mocs/MOC-35999/Will_Heredia/single-motor-line-follower-with-ev3/",
+                                  "Hold the wheels clear for the selector test")
     yield "chebyshev-wheelchair", demo(check_hands, "https://en.tcheb.ru/wheelchair/",
                                   "Hold the wheels clear for the hand test")
     yield "spirograph", demo(check_table_turn, "https://www.bartneck.de/2017/07/18/easy-lego-mindstorms-spirograph/",
