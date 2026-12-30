@@ -86,43 +86,76 @@ def lesson(robot: ClassroomRobot):
         if span < 2 or span > 94 or robot.button_is("center", "pressed"):
             safe = False
         if safe:
-            robot.reset_degrees(SELECTOR)
-            start = robot.timer()
-            stamp = start
-            old = 0
-            remaining = span
-            while safe and remaining > 0:
-                # A delayed gyro read must never extend a powered pulse.
-                robot.motor_stop(SELECTOR)
-                now = robot.timer()
-                angle = side * robot.degrees(SELECTOR)
-                remaining = side * (target - robot.angle(HEADING))
-                demand = (now - start) * rate
-                if demand > limit:
-                    demand = limit
-                if robot.button_is("center", "pressed") or now > 125:
-                    safe = False
-                if angle < -5 or angle > limit + 9 or demand - angle > 45:
-                    safe = False
-                if remaining > span + 2 or remaining < -2:
-                    safe = False
-                if angle > allowance + 50 and remaining >= span:
-                    safe = False
-                if angle >= limit - 1 and remaining > 0:
-                    safe = False
-                if now - stamp >= 0.32:
-                    if angle - old < 3 and remaining > 0:
-                        safe = False
-                    old = angle
-                    stamp = now
-                power = robot.round((demand - angle) * 3)
-                if power > 38:
-                    power = 38
-                if safe and power > 0 and remaining > 0:
-                    robot.motor_power(SELECTOR, side * power)
-                else:
+            attempt = 0
+            retry = True
+            while safe and retry and attempt < 2:
+                attempt = attempt + 1
+                retry = False
+                robot.reset_degrees(SELECTOR)
+                start = robot.timer()
+                stamp = start
+                old = 0
+                remaining = span
+                while safe and not retry and remaining > 0:
+                    # A delayed gyro read must never extend a powered pulse.
                     robot.motor_stop(SELECTOR)
-                robot.wait(0.02)
+                    now = robot.timer()
+                    angle = side * robot.degrees(SELECTOR)
+                    remaining = side * (target - robot.angle(HEADING))
+                    demand = (now - start) * rate
+                    if demand > limit:
+                        demand = limit
+                    if robot.button_is("center", "pressed") or now > 125:
+                        safe = False
+                    if angle < -5 or angle > limit + 9 or demand - angle > 45:
+                        safe = False
+                    if remaining > span + 2 or remaining < -2:
+                        safe = False
+                    if angle > allowance + 42 and remaining >= span:
+                        if attempt == 1 and remaining == span:
+                            retry = True
+                        else:
+                            safe = False
+                    if angle >= limit - 1 and remaining > 0:
+                        safe = False
+                    if now - stamp >= 0.32:
+                        if angle - old < 3 and remaining > 0:
+                            safe = False
+                        old = angle
+                        stamp = now
+                    power = robot.round((demand - angle) * 3)
+                    if power > 38:
+                        power = 38
+                    if stroke == 12 and remaining <= 4 and power > 21:
+                        power = 21
+                    if safe and not retry and power > 0 and remaining > 0:
+                        robot.motor_power(SELECTOR, side * power)
+                    else:
+                        robot.motor_stop(SELECTOR)
+                    robot.wait(0.02)
+                robot.motor_stop(SELECTOR)
+                if safe and retry:
+                    # Unload tooth tips. Stay inside the free travel of the other side.
+                    robot.wait(0.10)
+                    robot.reset_degrees(SELECTOR)
+                    start = robot.timer()
+                    relief = 0
+                    while safe and relief < 18:
+                        if robot.button_is("center", "pressed") or robot.timer() - start > 0.36:
+                            safe = False
+                        if abs(robot.angle(HEADING) - before) > 1 or relief < -3:
+                            safe = False
+                        if safe:
+                            robot.motor_power(SELECTOR, 0 - side * 20)
+                            robot.wait(0.02)
+                            robot.motor_stop(SELECTOR)
+                        relief = 0 - side * robot.degrees(SELECTOR)
+                    robot.wait(0.10)
+                    if 0 - side * robot.degrees(SELECTOR) > 30 or abs(robot.angle(HEADING) - before) > 1:
+                        safe = False
+                    if allowance == 0:
+                        allowance = 60
+                        limit = limit + allowance
             robot.motor_stop(SELECTOR)
             robot.wait(0.06)
             if abs(robot.angle(HEADING) - target) > 1 or side * robot.degrees(SELECTOR) > limit + 9:

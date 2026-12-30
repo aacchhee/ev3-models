@@ -4439,20 +4439,20 @@
       ],
       "text": [
         [
-          "Push the red axle from inside through the tip of the long arm.",
-          "Make the outer end flush."
+          "Slide a grey 3L axle through the tip of the long red arm.",
+          "Leave one hole width on each side."
         ],
         [
-          "Skyv den røde akselen innenfra gjennom spissen på den lange armen.",
-          "La den flukte på utsiden."
+          "Skyv en grå 3L-aksel gjennom enden på den lange røde armen.",
+          "La ett hull stikke ut på hver side."
         ],
         [
-          "Изнутри вставьте красную ось в конец длинного рычага.",
-          "Выровняйте заподлицо снаружи."
+          "Вставьте серую ось 3L в конец длинного красного рычага.",
+          "Оставьте с каждой стороны по ширине отверстия."
         ],
         [
-          "Schiebe die rote Achse von innen durch die Spitze des langen Arms.",
-          "Sie schließt außen bündig ab."
+          "Stecke eine graue 3L-Achse durch das Ende des langen roten Arms.",
+          "Lass auf jeder Seite eine Lochbreite frei."
         ]
       ],
       "pull": [
@@ -4474,7 +4474,8 @@
     {
       "id": "tooth-a",
       "refs": [
-        23
+        23,
+        173
       ],
       "eye": [
         1,
@@ -4483,20 +4484,24 @@
       ],
       "text": [
         [
-          "Press the small gear on from inside to the red beam.",
-          "It must stay locked to the arm."
+          "Press the small gear on the inside.",
+          "Press the black 20-tooth gear on the outside as a weight.",
+          "Both sit tight against the red arm."
         ],
         [
-          "Trykk det lille tannhjulet innenfra til den røde bjelken.",
-          "Det skal sitte fast på armen."
+          "Trykk det lille tannhjulet på innsiden.",
+          "Trykk det svarte hjulet med 20 tenner på utsiden som vekt.",
+          "Begge skal sitte fast mot den røde armen."
         ],
         [
-          "Изнутри наденьте маленькую шестерню до красной балки.",
-          "Она закреплена на рычаге и не должна крутиться."
+          "Наденьте маленькую шестерню изнутри.",
+          "Снаружи наденьте чёрную шестерню с 20 зубьями как груз.",
+          "Обе плотно прилегают к красному рычагу."
         ],
         [
-          "Drücke das kleine Zahnrad von innen bis zum roten Balken.",
-          "Es muss fest am Arm sitzen."
+          "Drücke das kleine Zahnrad innen auf.",
+          "Stecke das schwarze Rad mit 20 Zähnen außen als Gewicht auf.",
+          "Beide sitzen fest am roten Arm."
         ]
       ],
       "pull": [
@@ -4506,6 +4511,16 @@
           ],
           [
             57,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            173
+          ],
+          [
+            -57,
             0,
             0
           ]
@@ -4547,7 +4562,8 @@
           [
             21,
             22,
-            23
+            23,
+            173
           ],
           [
             -74,
@@ -4559,7 +4575,8 @@
       "join": [
         21,
         22,
-        23
+        23,
+        173
       ]
     },
     {
@@ -4639,7 +4656,8 @@
         23,
         75,
         76,
-        78
+        78,
+        173
       ]
     },
     {
@@ -5359,20 +5377,20 @@
       ],
       "text": [
         [
-          "Push the red axle from inside through the tip of the long arm.",
-          "Make the outer end flush."
+          "Slide a grey 3L axle through the tip of the long red arm.",
+          "Leave one hole width on each side."
         ],
         [
-          "Skyv den røde akselen innenfra gjennom spissen på den lange armen.",
-          "La den flukte på utsiden."
+          "Skyv en grå 3L-aksel gjennom enden på den lange røde armen.",
+          "La ett hull stikke ut på hver side."
         ],
         [
-          "Изнутри вставьте красную ось в конец длинного рычага.",
-          "Выровняйте заподлицо снаружи."
+          "Вставьте серую ось 3L в конец длинного красного рычага.",
+          "Оставьте с каждой стороны по ширине отверстия."
         ],
         [
-          "Schiebe die rote Achse von innen durch die Spitze des langen Arms.",
-          "Sie schließt außen bündig ab."
+          "Stecke eine graue 3L-Achse durch das Ende des langen roten Arms.",
+          "Lass auf jeder Seite eine Lochbreite frei."
         ]
       ],
       "pull": [
@@ -5394,7 +5412,8 @@
     {
       "id": "tooth-b",
       "refs": [
-        39
+        39,
+        174
       ],
       "eye": [
         -1,
@@ -5403,20 +5422,24 @@
       ],
       "text": [
         [
-          "Press the small gear on from inside to the red beam.",
-          "It must stay locked to the arm."
+          "Press the small gear on the inside.",
+          "Press the black 20-tooth gear on the outside as a weight.",
+          "Both sit tight against the red arm."
         ],
         [
-          "Trykk det lille tannhjulet innenfra til den røde bjelken.",
-          "Det skal sitte fast på armen."
+          "Trykk det lille tannhjulet på innsiden.",
+          "Trykk det svarte hjulet med 20 tenner på utsiden som vekt.",
+          "Begge skal sitte fast mot den røde armen."
         ],
         [
-          "Изнутри наденьте маленькую шестерню до красной балки.",
-          "Она закреплена на рычаге и не должна крутиться."
+          "Наденьте маленькую шестерню изнутри.",
+          "Снаружи наденьте чёрную шестерню с 20 зубьями как груз.",
+          "Обе плотно прилегают к красному рычагу."
         ],
         [
-          "Drücke das kleine Zahnrad von innen bis zum roten Balken.",
-          "Es muss fest am Arm sitzen."
+          "Drücke das kleine Zahnrad innen auf.",
+          "Stecke das schwarze Rad mit 20 Zähnen außen als Gewicht auf.",
+          "Beide sitzen fest am roten Arm."
         ]
       ],
       "pull": [
@@ -5426,6 +5449,16 @@
           ],
           [
             -57,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            174
+          ],
+          [
+            57,
             0,
             0
           ]
@@ -5467,7 +5500,8 @@
           [
             37,
             38,
-            39
+            39,
+            174
           ],
           [
             74,
@@ -5479,7 +5513,8 @@
       "join": [
         37,
         38,
-        39
+        39,
+        174
       ]
     },
     {
@@ -5559,7 +5594,8 @@
         39,
         133,
         134,
-        136
+        136,
+        174
       ]
     },
     {
@@ -5627,7 +5663,9 @@
         36,
         37,
         38,
-        39
+        39,
+        173,
+        174
       ]
     },
     {
@@ -6409,7 +6447,9 @@
         169,
         170,
         171,
-        172
+        172,
+        173,
+        174
       ]
     },
     {
@@ -6635,7 +6675,9 @@
         169,
         170,
         171,
-        172
+        172,
+        173,
+        174
       ]
     },
     {
@@ -7799,6 +7841,50 @@
     },
     "gyro-pins": {
       "focus": "new"
+    },
+    "tooth-a": {
+      "vertical": true,
+      "section": {
+        "axle": 22,
+        "parts": [
+          21,
+          23,
+          173
+        ],
+        "pins": [],
+        "eye": [
+          0,
+          -1,
+          0.05
+        ],
+        "scale": 8,
+        "size": [
+          850,
+          600
+        ]
+      }
+    },
+    "tooth-b": {
+      "vertical": true,
+      "section": {
+        "axle": 38,
+        "parts": [
+          37,
+          39,
+          174
+        ],
+        "pins": [],
+        "eye": [
+          0,
+          -1,
+          0.05
+        ],
+        "scale": 8,
+        "size": [
+          850,
+          600
+        ]
+      }
     }
   },
   "cover": {
@@ -7984,7 +8070,9 @@
       169,
       170,
       171,
-      172
+      172,
+      173,
+      174
     ]
   }
 }

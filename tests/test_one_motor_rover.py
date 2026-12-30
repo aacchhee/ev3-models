@@ -71,11 +71,11 @@ class Floor(Simulator):
                 self.turns += 1
             travel = max(0, abs(delta) - self.lost) * MM
             self.lost = max(0, self.lost - abs(delta))
-            if self.inputs.get("miss") == self.turns:
+            if self.inputs.get("miss") == self.turns or self.turns in self.inputs.get("lost_shifts", ()):
                 travel = 0
             coast = self.inputs.get("coasting", (0,))
             passive = travel * coast[(self.turns - 1) % len(coast)]
-            if self.inputs.get("double") == self.turns:
+            if self.turns in self.inputs.get("double", ()):
                 passive = travel
             left, right = (travel, passive) if sign > 0 else (passive, travel)
             self.left += left
@@ -155,12 +155,26 @@ class RoverTests(TestCase):
             self.assertEqual(sim.count, 5)
             self.assertEqual(sim.theta > 0, level < 35)
 
+    def test_reseat(self):
+        for name, n in (("line", 32), ("switch", 24), ("square", 52)):
+            for shift in (1, 2, 7):
+                sim = execute(name, miss=shift, pickup=(48, 80, 62), drag=9)
+                self.assertEqual(sim.count, n, (name, shift, sim.count))
+                if name == "switch":
+                    self.assertAlmostEqual(sim.pose.real, 147, delta=15)
+                elif name == "square":
+                    self.assertLess(abs(sim.pose), 25)
+                    self.assertAlmostEqual(math.degrees(sim.theta), 360, delta=2)
+                else:
+                    self.assertLess(sim.peak, 10)
+                    self.assertGreater(sim.pose.real, 190)
+
     def test_stop(self):
         for name in ("line", "switch", "square"):
             for inputs in (dict(disabled=True), dict(drift=4), dict(frozen=True),
                            dict(button0=[[.1, 3], [.3, 0], [1.55, 2]])):
                 self.assertEqual(execute(name, **inputs).count, 0)
-            for inputs in (dict(miss=2), dict(double=2)):
+            for inputs in (dict(lost_shifts=(2,4)), dict(double=(2,4))):
                 sim = execute(name, **inputs)
                 self.assertGreater(sim.shaft, 160)
                 self.assertEqual(sim.count, 1)
@@ -174,5 +188,5 @@ class RoverTests(TestCase):
         self.assertEqual(sim.count, 2)
         self.assertAlmostEqual(sim.shaft, 330, delta=10)
         self.assertEqual(execute("switch", {"HEADING = 2": "HEADING = 3"}).shaft, 0)
-        self.assertEqual(execute("switch", miss=2).count, 1)
+        self.assertEqual(execute("switch", miss=2).count, 24)
         self.assertEqual(execute("switch").count, 24)
