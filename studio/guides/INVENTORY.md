@@ -73,6 +73,7 @@
 | [SPIK3R](../../robots/spik3r) | [LEGO](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf) · [YouTube](https://www.youtube.com/watch?v=U1-bemOiQwo) | `spik3r` |
 | [Spirograph](../../robots/spirograph) | [Brick Studio](https://www.bartneck.de/2017/07/18/easy-lego-mindstorms-spirograph/) | `spirograph` |
 | [Three-axis Grabber](../../robots/three-axis-grabber) | Brick Studio · [Fllcasts](https://www.fllcasts.com/materials/715-antares-a-simple-lego-mindstorms-ev3-scorpion-robot) | `three-axis-grabber` |
+| [Through Shaft](../../robots/through-shaft) | Brick Studio · [Fllcasts](https://www.fllcasts.com/materials/404-small-boomer-lego-mindstorms-car-with-two-wheel-drive-with-one-large-motor) | `through-shaft` |
 | [TRACK3R](../../robots/track3r) | [LEGO](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_TRACK3R.pdf) · [YouTube](https://www.youtube.com/watch?v=gxCQ3Chke2U) | `track3r`, `track3r-ball`, `track3r-claw`, `track3r-hammer`, `track3r-spinner` |
 | [Triple Torque](../../robots/triple-torque) | [David Luders](https://ev3lessons.com/RobotDesigns/instructions/TripleTorqueBattlebot.lxf) | `triple-torque` |
 | [Trunk Lifter](../../robots/trunk-lifter) | Brick Studio · [Fllcasts](https://www.fllcasts.com/materials/674-elephant-lego-mindstorms-ev3-robot-that-looks-like-an-elephant) | `trunk-lifter` |

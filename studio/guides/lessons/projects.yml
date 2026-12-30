@@ -12,6 +12,21 @@ sources:
   balance: ["Robotsquare","https://robotsquare.com/2014/07/01/tutorial-ev3-self-balancing-robot/"]
 
 activities:
+  shaft-curve:
+    name: ["Two bends", "To svinger", "Два поворота", "Zwei Kurven"]
+    setup: ["Download bends.py from Model files at the bottom of the page and choose Open code in Brick Studio. Transfer it to the EV3 and run there. Start with straight wheels.", "Last ned bends.py fra Modellfiler nederst på siden og velg Åpne kode i Brick Studio. Overfør til EV3 og kjør der. Start med rette hjul.", "Скачайте bends.py в разделе «Файлы модели» внизу страницы и выберите «Открыть код» в Brick Studio. Перенесите на EV3 и запустите там. Поставьте колёса прямо.", "Lade bends.py unten auf der Seite unter Modelldateien herunter und wähle in Brick Studio „Code öffnen“. Übertrage es auf den EV3 und starte es dort. Stelle die Räder gerade."]
+    task: ["Watch the front wheels as the rear wheels drive.", "Se på forhjulene når bakhjulene går fremover.", "Следите за передними колёсами, пока задние колёса движутся вперёд.", "Beobachte die vorderen Räder bei der Fahrt."]
+    check: ["Does the nose turn both ways, straighten and back up?", "Svinger fronten begge veier før den retter seg opp og rygger?", "Повернулся ли нос в обе стороны, выпрямился и поехал назад?", "Dreht die Spitze in beide Richtungen und fährt der Schlitten dann gerade zurück?"]
+  shaft-drift:
+    name: ["Beside the line", "Langs linjen", "Вдоль линии", "Neben der Linie"]
+    setup: ["Download bends.py from Model files at the bottom of the page and choose Open code in Brick Studio. Transfer it to the EV3 and run there. Aim along a floor seam.", "Last ned bends.py fra Modellfiler nederst på siden og velg Åpne kode i Brick Studio. Overfør til EV3 og kjør der. Sikt langs en gulvfuge.", "Скачайте bends.py в разделе «Файлы модели» внизу страницы и выберите «Открыть код» в Brick Studio. Перенесите на EV3 и запустите там. Выставьте модель вдоль шва на полу.", "Lade bends.py unten auf der Seite unter Modelldateien herunter und wähle in Brick Studio „Code öffnen“. Übertrage es auf den EV3 und starte es dort. Starte entlang einer Bodenfuge."]
+    task: ["Mark the first change of direction from the side.", "Merk det første retningsskiftet fra siden.", "Отметьте сбоку первое изменение направления.", "Markiere von der Seite den ersten Richtungswechsel."]
+    check: ["How far from the seam does the nose finish?", "Hvor langt fra fugen ender fronten?", "На каком расстоянии от шва остановился нос?", "Wie weit von der Fuge hält die Spitze?"]
+  shaft-turn:
+    name: ["Three runs", "Tre spor", "Три следа", "Drei Spuren"]
+    setup: ["Download bends.py from Model files at the bottom of the page and choose Open code in Brick Studio. Transfer it to the EV3 and run there. Use the same start mark.", "Last ned bends.py fra Modellfiler nederst på siden og velg Åpne kode i Brick Studio. Overfør til EV3 og kjør der. Bruk samme startmerke.", "Скачайте bends.py в разделе «Файлы модели» внизу страницы и выберите «Открыть код» в Brick Studio. Перенесите на EV3 и запустите там. Используйте одну стартовую метку.", "Lade bends.py unten auf der Seite unter Modelldateien herunter und wähle in Brick Studio „Code öffnen“. Übertrage es auf den EV3 und starte es dort. Nutze dieselbe Startmarke."]
+    task: ["Run three times and mark the stops.", "Kjør tre ganger og merk stoppene.", "Запустите трижды и отметьте остановки.", "Fahre dreimal und markiere die Haltepunkte."]
+    check: ["Measure the largest gap between marks.", "Mål største avstand mellom merkene.", "Измерьте самое большое расстояние между отметками.", "Miss den größten Abstand der Marken."]
   claw-gap:
     name: ["The paper test", "Papirprøven", "Проверка бумагой", "Die Papierprobe"]
     setup: ["Use a flat plate with the EV3 and remote off. See step 145.", "Bruk en plan plate med EV3 og fjernkontrollen av. Se trinn 145.", "Выключите EV3 и пульт. Возьмите ровную плиту, как на шаге 145.", "Schalte EV3 und Fernbedienung aus und nimm eine ebene Platte wie in Schritt 145."]

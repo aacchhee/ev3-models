@@ -1,134 +1,234 @@
 0 Through Shaft
 0 Name: model.ldr
 0 Author: Brick Studio
-0 // Design: Brick Studio
-0 // Model inspired by Fllcasts. See credits.json.
-0 // Lay the large motor on the table. The red hub is at the rear and the cable socket points to the front. The tab with three holes stands upright above the hub.
+0 // Model inspired by Fllcasts
+0 // https://www.fllcasts.com/materials/404-small-boomer-lego-mindstorms-car-with-two-wheel-drive-with-one-large-motor
+0 // drive
+0 !BRICKSTUDIO ID 1
 1 15 0 0 0 -1 0 0 0 1 0 0 0 -1 95658.dat
 0 STEP
-0 // Push a 12L axle through the red hub until both sides stick out equally far. Slide two grey bushes onto each side, up to the motor.
+0 // power
+0 !BRICKSTUDIO ID 2
 1 0 0 0 0 1 0 0 0 1 0 0 0 1 3708.dat
+0 !BRICKSTUDIO ID 3
 1 71 40 0 0 0 0 1 0 1 0 -1 0 0 3713.dat
+0 !BRICKSTUDIO ID 4
 1 71 60 0 0 0 0 1 0 1 0 -1 0 0 3713.dat
+0 !BRICKSTUDIO ID 5
 1 71 -40 0 0 0 0 -1 0 1 0 1 0 0 3713.dat
+0 !BRICKSTUDIO ID 6
 1 71 -60 0 0 0 0 -1 0 1 0 1 0 0 3713.dat
 0 STEP
-0 // Push two long blue pins halfway through the first and last hole of the upper tab. Stand a 5 × 7 frame on edge on each side. The last two side holes of its lower edge, nearest the front, go onto the pins.
+0 // frame
+0 !BRICKSTUDIO ID 7
 1 1 0 -60 40 1 0 0 0 1 0 0 0 1 6558.dat
+0 !BRICKSTUDIO ID 8
 1 1 0 -60 80 1 0 0 0 1 0 0 0 1 6558.dat
+0 !BRICKSTUDIO ID 9
 1 71 -20 -100 20 0 1 0 1 0 0 0 0 -1 64179.dat
+0 !BRICKSTUDIO ID 10
 1 71 20 -100 20 0 1 0 1 0 0 0 0 -1 64179.dat
 0 STEP
-0 // Put the tyres on the rims. Slide on both rear wheels, deep side out, up to the grey bushes. Lock each one with a yellow half bush.
+0 // wheels
+0 !BRICKSTUDIO ID 11
 1 71 -90 0 0 0 0 -1 0 1 0 1 0 0 56908.dat
+0 !BRICKSTUDIO ID 12
 1 0 -90 0 0 0 0 -1 0 1 0 1 0 0 41897.dat
+0 !BRICKSTUDIO ID 13
 1 71 90 0 0 0 0 1 0 1 0 -1 0 0 56908.dat
+0 !BRICKSTUDIO ID 14
 1 0 90 0 0 0 0 1 0 1 0 -1 0 0 41897.dat
+0 !BRICKSTUDIO ID 15
 1 14 -115 0 0 0 0 -1 0 1 0 1 0 0 32123b.dat
+0 !BRICKSTUDIO ID 16
 1 14 115 0 0 0 0 1 0 1 0 -1 0 0 32123b.dat
 0 STEP
-0 // Push two black pins from the outside into the top edge of each frame. Use the last two side holes again, nearest the front.
+0 // pegs
+0 !BRICKSTUDIO ID 17
 1 0 -30 -140 40 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 18
 1 0 -30 -140 80 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 19
 1 0 30 -140 40 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 20
 1 0 30 -140 80 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // Lay two white 15L beams side by side on the table. Push black pins from the outside into holes 12 and 15, counted from the rear. Push one pin from the inside into hole 13.
+0 // rails
+0 !BRICKSTUDIO ID 21
 1 15 -40 -140 180 0 1 0 -1 0 0 0 0 1 32278.dat
+0 !BRICKSTUDIO ID 22
 1 0 -50 -140 260 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 23
 1 0 -50 -140 320 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 24
 1 0 -30 -140 280 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 25
 1 15 40 -140 180 0 1 0 -1 0 0 0 0 1 32278.dat
+0 !BRICKSTUDIO ID 26
 1 0 50 -140 260 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 27
 1 0 50 -140 320 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 28
 1 0 30 -140 280 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // Press a grey block onto each inner pin. Its cross hole stands upright and is one hole further forward.
+0 // catches
+0 !BRICKSTUDIO ID 29
 1 71 -20 -140 300 0 0 1 -1 0 0 0 -1 0 6536.dat
+0 !BRICKSTUDIO ID 30
 1 71 20 -140 300 0 0 1 -1 0 0 0 -1 0 6536.dat
 0 STEP
-0 // Press each white beam from the outside onto the frame pins with holes 1 and 3. The long ends point forward, the grey blocks face each other.
+0 // join-rails
 0 STEP
-0 // Stand a black pin in the top of each frame, in the hole between the two side pins. Push a blue axle pin into each grey block, cross end down.
+0 // deck-pins
+0 !BRICKSTUDIO ID 31
 1 0 -20 -150 60 0 -1 0 1 0 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 32
 1 0 20 -150 60 0 -1 0 1 0 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 33
 1 1 -20 -150 300 0 -1 0 1 0 0 0 0 1 43093.dat
+0 !BRICKSTUDIO ID 34
 1 1 20 -150 300 0 -1 0 1 0 0 0 0 1 43093.dat
 0 STEP
-0 // Press a grey 7L beam across the two black pins at the rear. Press another across the two blue pins at the front. Use holes 3 and 5 of each beam.
+0 // bars
+0 !BRICKSTUDIO ID 35
 1 71 0 -160 60 0 0 1 0 1 0 -1 0 0 32524.dat
+0 !BRICKSTUDIO ID 36
 1 71 0 -160 300 0 0 1 0 1 0 -1 0 0 32524.dat
 0 STEP
-0 // Stand a black pin in every end hole of the two grey beams. They will carry the EV3.
+0 // mount
+0 !BRICKSTUDIO ID 37
 1 0 -60 -170 60 0 -1 0 1 0 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 38
 1 0 -60 -170 300 0 -1 0 1 0 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 39
 1 0 60 -170 60 0 -1 0 1 0 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 40
 1 0 60 -170 300 0 -1 0 1 0 0 0 0 1 2780.dat
 0 STEP
-0 // Hold the medium motor: red output down, the tabs with three holes to the rear. Push a black pin from the outside into the lowest hole of each tab. Press a black T beam onto each pin with the end of its stem.
+0 // motor
+0 !BRICKSTUDIO ID 41
 1 15 0 -70 440 -1 0 0 0 0 -1 0 -1 0 99455.dat
+0 !BRICKSTUDIO ID 42
 1 0 -30 -100 400 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 43
 1 0 30 -100 400 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 44
 1 0 -40 -100 400 0 1 0 0 0 -1 -1 0 0 60484.dat
+0 !BRICKSTUDIO ID 45
 1 0 40 -100 400 0 1 0 0 0 -1 -1 0 0 60484.dat
 0 STEP
-0 // The bar of each T is on top. Push a long blue pin from the outside, long end first, through its middle hole into the motor. Push a black pin from the outside into its rear hole.
+0 // sockets
+0 !BRICKSTUDIO ID 46
 1 1 -40 -140 400 1 0 0 0 1 0 0 0 1 6558.dat
+0 !BRICKSTUDIO ID 47
 1 1 40 -140 400 -1 0 0 0 1 0 0 0 -1 6558.dat
+0 !BRICKSTUDIO ID 48
 1 0 -50 -140 380 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 49
 1 0 50 -140 380 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // Press a grey 9L beam onto the two pins on the left. Hole 7 takes the black pin and hole 8 the blue pin, counted from the rear.
+0 // left
+0 !BRICKSTUDIO ID 50
 1 71 -60 -140 340 0 1 0 -1 0 0 0 0 1 40490.dat
 0 STEP
-0 // Hold the motor in front of the white beams, red output down. Press the grey beam from the left onto the two free pins of the left white beam. They go into holes 1 and 4.
+0 // fit
 0 STEP
-0 // Press the other grey 9L beam onto the four pins on the right. Holes 1 and 4 go onto the white beam, holes 7 and 8 onto the T beam.
+0 // right
+0 !BRICKSTUDIO ID 51
 1 71 60 -140 340 0 1 0 -1 0 0 0 0 1 40490.dat
 0 STEP
-0 // Lay two grey 5L beams on the table. Push the round ends of five blue axle pins into them from above. One beam gets three pins in holes 1, 3 and 5, the other gets two in its end holes.
-1 71 0 20 400 0 0 1 0 1 0 -1 0 0 32316.dat
-1 71 0 20 440 0 0 1 0 1 0 -1 0 0 32316.dat
-1 1 -40 10 400 0 1 0 -1 0 0 0 0 1 43093.dat
-1 1 0 10 400 0 1 0 -1 0 0 0 0 1 43093.dat
-1 1 40 10 400 0 1 0 -1 0 0 0 0 1 43093.dat
-1 1 -40 10 440 0 1 0 -1 0 0 0 0 1 43093.dat
-1 1 40 10 440 0 1 0 -1 0 0 0 0 1 43093.dat
+0 // bearing
+0 !BRICKSTUDIO ID 77
+1 0 -20 -70 440 0 -1 0 1 0 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 78
+1 0 20 -70 440 0 -1 0 1 0 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 79
+1 4 0 -60 440 0 0 1 0 1 0 -1 0 0 32523.dat
 0 STEP
-0 // Press three black blocks onto the cross ends. Their round holes point to the wheels.
-1 0 -40 0 420 0 0 1 1 0 0 0 1 0 32184.dat
-1 0 0 0 420 0 0 1 1 0 0 0 1 0 32184.dat
-1 0 40 0 420 0 0 1 1 0 0 0 1 0 32184.dat
+0 // carrier
+0 !BRICKSTUDIO ID 52
+1 71 0 0 400 0 0 1 0 1 0 -1 0 0 32316.dat
+0 !BRICKSTUDIO ID 53
+1 71 0 0 440 0 0 1 0 1 0 -1 0 0 32316.dat
+0 !BRICKSTUDIO ID 54
+1 1 -40 10 400 0 -1 0 1 0 0 0 0 1 43093.dat
+0 !BRICKSTUDIO ID 55
+1 1 0 10 400 0 -1 0 1 0 0 0 0 1 43093.dat
+0 !BRICKSTUDIO ID 56
+1 1 40 10 400 0 -1 0 1 0 0 0 0 1 43093.dat
+0 !BRICKSTUDIO ID 57
+1 1 -40 10 440 0 -1 0 1 0 0 0 0 1 43093.dat
+0 !BRICKSTUDIO ID 58
+1 1 40 10 440 0 -1 0 1 0 0 0 0 1 43093.dat
 0 STEP
-0 // Put a grey bush flush on one end of a 7L axle. Push the other end up from below, through the empty middle hole of the beam and through the block.
+0 // blocks
+0 !BRICKSTUDIO ID 59
+1 0 -40 20 420 0 0 1 1 0 0 0 1 0 32184.dat
+0 !BRICKSTUDIO ID 60
+1 0 0 20 420 0 0 1 1 0 0 0 1 0 32184.dat
+0 !BRICKSTUDIO ID 61
+1 0 40 20 420 0 0 1 1 0 0 0 1 0 32184.dat
+0 STEP
+0 // shaft
+0 !BRICKSTUDIO ID 62
 1 71 0 -20 440 0 -1 0 1 0 0 0 0 1 44294.dat
+0 !BRICKSTUDIO ID 63
 1 71 0 40 440 1 0 0 0 0 -1 0 1 0 3713.dat
 0 STEP
-0 // Slide three grey bushes down onto the axle, one after the other. One hole length of the axle stays free at the top.
+0 // bushes
+0 !BRICKSTUDIO ID 64
 1 71 0 -20 440 1 0 0 0 0 -1 0 1 0 3713.dat
+0 !BRICKSTUDIO ID 65
 1 71 0 -40 440 1 0 0 0 0 -1 0 1 0 3713.dat
-1 71 0 -60 440 1 0 0 0 0 -1 0 1 0 3713.dat
 0 STEP
-0 // Slide a 12L axle through all three blocks, behind the upright axle. Put a grey bush on each side, close to the block. The axle must turn easily.
-1 0 0 0 420 1 0 0 0 1 0 0 0 1 3708.dat
-1 71 -60 0 420 0 0 -1 0 1 0 1 0 0 3713.dat
-1 71 60 0 420 0 0 1 0 1 0 -1 0 0 3713.dat
+0 // rim-left
+0 !BRICKSTUDIO ID 67
+1 0 -60 20 420 1 0 0 0 1 0 0 0 1 3705.dat
+0 !BRICKSTUDIO ID 71
+1 71 -60 20 420 0 0 1 0 1 0 -1 0 0 3713.dat
+0 !BRICKSTUDIO ID 73
+1 14 -75 20 420 0 0 -1 0 1 0 1 0 0 32123b.dat
+0 !BRICKSTUDIO ID 80
+1 72 -85 20 420 0 0 -1 0 1 0 1 0 0 4185b.dat
+0 !BRICKSTUDIO ID 82
+1 0 -85 20 420 0 0 -1 0 1 0 1 0 0 2815.dat
+0 !BRICKSTUDIO ID 84
+1 14 -95 20 420 0 0 -1 0 1 0 1 0 0 32123b.dat
 0 STEP
-0 // Slide on both front wheels, deep side out. Lock each one with a yellow half bush. Leave a little play.
-1 71 -90 0 420 0 0 -1 0 1 0 1 0 0 56908.dat
-1 0 -90 0 420 0 0 -1 0 1 0 1 0 0 41897.dat
-1 71 90 0 420 0 0 1 0 1 0 -1 0 0 56908.dat
-1 0 90 0 420 0 0 1 0 1 0 -1 0 0 41897.dat
-1 14 -115 0 420 0 0 -1 0 1 0 1 0 0 32123b.dat
-1 14 115 0 420 0 0 1 0 1 0 -1 0 0 32123b.dat
+0 // hold-left
+0 !BRICKSTUDIO ID 69
+1 14 -25 20 420 0 0 -1 0 1 0 1 0 0 32123b.dat
 0 STEP
-0 // Lift the car and push the upright axle from below into the red motor output, up to the bush. The wheels sit behind the upright axle. Pull down gently: the axle must hold.
+0 // wheel-left
 0 STEP
-0 // Lower the EV3 onto the four black pins, ports A–D to the front. For a new battery, unplug both cables and pull it straight up again.
+0 // rim-right
+0 !BRICKSTUDIO ID 68
+1 0 60 20 420 1 0 0 0 1 0 0 0 1 3705.dat
+0 !BRICKSTUDIO ID 72
+1 71 60 20 420 0 0 1 0 1 0 -1 0 0 3713.dat
+0 !BRICKSTUDIO ID 74
+1 14 75 20 420 0 0 -1 0 1 0 1 0 0 32123b.dat
+0 !BRICKSTUDIO ID 81
+1 72 85 20 420 0 0 -1 0 1 0 1 0 0 4185b.dat
+0 !BRICKSTUDIO ID 83
+1 0 85 20 420 0 0 -1 0 1 0 1 0 0 2815.dat
+0 !BRICKSTUDIO ID 85
+1 14 95 20 420 0 0 -1 0 1 0 1 0 0 32123b.dat
+0 STEP
+0 // hold-right
+0 !BRICKSTUDIO ID 70
+1 14 25 20 420 0 0 -1 0 1 0 1 0 0 32123b.dat
+0 STEP
+0 // wheel-right
+0 STEP
+0 // join-shaft
+0 STEP
+0 // brick
+0 !BRICKSTUDIO ID 76
 1 15 0 -260 180 1 0 0 0 1 0 0 0 1 95646.dat
 0 STEP
-0 // Plug a 25 cm cable into the steering motor. Plug its other end into port A.
+0 // cable-a
 0 STEP
-0 // Plug the second 25 cm cable into the drive motor. Lead it up between the EV3 and the steering motor and into port B.
+0 // cable-b
 0 STEP
-0 // Turn the front wheels 12° to each side by hand: nothing may touch them. Press the EV3 gently sideways: if the frames rock, push in the blue pins of step 3.
+0 // check

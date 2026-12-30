@@ -1,5 +1,9 @@
 {
   "name": "Through Shaft",
-  "guide": "work-in-progress",
-  "model": "cad/chassis/geometry/models/fll-404/model.ldr"
+  "guide": "illustrated",
+  "model": "cad/chassis/geometry/models/fll-404/model.ldr",
+  "api": [
+    "through-shaft"
+  ],
+  "inspiration": "fll-404"
 }

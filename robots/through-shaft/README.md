@@ -1,10 +1,22 @@
 # Through Shaft
 
-Work in progress
+Illustrated
+
+[Illustrated building instructions · EN / NB / RU / DE](BUILD.md)
 
 [LDraw model](../../cad/chassis/geometry/models/fll-404/model.ldr)
 
+[Step plan](../../cad/chassis/geometry/models/fll-404/plan.json) · [Editing instructions](../../STEP-PLANS.md)
+
 [Build notes](../../cad/chassis/geometry/models/fll-404/BUILD.md)
+
+[Parts and cables](PARTS.md)
+
+Source · Brick Studio · [Fllcasts](https://www.fllcasts.com/materials/404-small-boomer-lego-mindstorms-car-with-two-wheel-drive-with-one-large-motor)
+
+[Python profiles](profile.json) · `through-shaft`
+
+[Report a problem](https://github.com/aacchhee/ev3-models/issues/new?title=%5Bthrough-shaft%5D%20&body=https://github.com/aacchhee/ev3-models/tree/main/robots/through-shaft)
 
 [Step descriptions and parts](guide/model.json)
 
@@ -28,3 +40,26 @@ Work in progress
 [Step 16](guide/16.webp)
 [Step 17](guide/17.webp)
 [Step 18](guide/18.webp)
+[Step 19](guide/19.webp)
+[Step 20](guide/20.webp)
+[Step 21](guide/21.webp)
+[Step 22](guide/22.webp)
+[Step 23](guide/23.webp)
+[Step 24](guide/24.webp)
+[Step 25](guide/25.webp)
+[Step 26](guide/26.webp)
+[Step 27](guide/27.webp)
+[Step 28](guide/28.webp)
+[Step 29](guide/29.webp)
+[Step 30](guide/30.webp)
+[Step 31](guide/31.webp)
+[Step 32](guide/32.webp)
+
+## Change the batteries · Bytt batterier · Замена батарей · Batterien wechseln
+
+[2.1](guide/33.webp)
+[2.2](guide/34.webp)
+[2.3](guide/35.webp)
+[2.4](guide/36.webp)
+[2.5](guide/37.webp)
+[2.6](guide/38.webp)

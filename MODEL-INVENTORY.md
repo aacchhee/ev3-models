@@ -107,7 +107,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Three-axis Grabber](robots/three-axis-grabber) | Illustrated | [LDraw](cad/animals/geometry/models/fll-715/model.ldr) |
 | [Three-finger Collector](robots/three-finger-collector) | Work in progress | [LDraw](cad/vehicles/geometry/models/fll-429/model.ldr) |
 | [Three-light Door](robots/three-light-door) | Work in progress | [LDraw](cad/machines/geometry/models/fll-641/model.ldr) |
-| [Through Shaft](robots/through-shaft) | Work in progress | [LDraw](cad/chassis/geometry/models/fll-404/model.ldr) |
+| [Through Shaft](robots/through-shaft) | Illustrated | [LDraw](cad/chassis/geometry/models/fll-404/model.ldr) |
 | [Tidepool Crab](robots/tidepool-crab) | Work in progress | [LDraw](cad/animals/geometry/models/fll-746/model.ldr) |
 | [TRACK3R](robots/track3r) | Illustrated | [LDraw](cad/lessons/geometry/models/track3r/model.ldr) |
 | [Triple Torque](robots/triple-torque) | Illustrated | [LDraw](cad/lessons/geometry/models/triple-torque/model.ldr) |

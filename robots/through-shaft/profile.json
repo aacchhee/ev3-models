@@ -1,0 +1,24 @@
+{
+  "id": "through-shaft",
+  "group": "Brick Studio",
+  "author": "Brick Studio",
+  "url": "https://www.fllcasts.com/materials/404-small-boomer-lego-mindstorms-car-with-two-wheel-drive-with-one-large-motor",
+  "kind": "ownModel",
+  "profiles": [
+    {
+      "id": "through-shaft",
+      "name": "Through Shaft",
+      "kit": 45544,
+      "lesson": "through-shaft",
+      "ports": {
+        "A": "medium",
+        "B": "large"
+      },
+      "optional": "",
+      "roles": {
+        "A": "steering",
+        "B": "drive"
+      }
+    }
+  ]
+}

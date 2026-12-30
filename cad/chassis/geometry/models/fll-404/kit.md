@@ -1,26 +1,5 @@
-# Inventory comparison
+# Through Shaft · 45544
 
-One EV3 Education Core 45544 plus one Resource Set 45560. Counts group the actual placements by LDraw design and colour. A question mark means the local stock table has no entry. Cables and batteries are separate.
+One Core Set supplies the [83 placements](parts.md), two 25 cm leads and the rechargeable pack. The flat cover and six matching AA cells also fit. Use a ruler and paper markers beside the lane.
 
-| Design | Colour | Used | Stock | Extra |
-|---|---:|---:|---:|---:|
-| 2780 | 0 | 20 | 230 | 0 |
-| 32123b | 14 | 4 | 26 | 0 |
-| 32184 | 0 | 3 | 12 | 0 |
-| 32278 | 15 | 2 | 19 | 0 |
-| 32316 | 71 | 2 | 9 | 0 |
-| 32524 | 71 | 2 | 20 | 0 |
-| 3708 | 0 | 2 | 3 | 0 |
-| 3713 | 71 | 10 | 55 | 0 |
-| 40490 | 71 | 2 | 13 | 0 |
-| 41897 | 0 | 4 | 4 | 0 |
-| 43093 | 1 | 7 | 77 | 0 |
-| 44294 | 71 | 1 | 7 | 0 |
-| 56908 | 71 | 4 | 4 | 0 |
-| 60484 | 0 | 2 | 6 | 0 |
-| 64179 | 71 | 2 | 12 | 0 |
-| 6536 | 71 | 2 | 12 | 0 |
-| 6558 | 1 | 4 | 63 | 0 |
-| 95646 | 15 | 1 | 1 | 0 |
-| 95658 | 15 | 1 | 2 | 0 |
-| 99455 | 15 | 1 | 1 | 0 |
+Keep both 56 mm tyres on the rear axle. The front pair are pulleys with narrow 2815 tyres. Each stub axle uses one full bush and three half bushes. The extra red 3L bearing beam and two small pins are in the same set.
