@@ -1412,26 +1412,26 @@ Rolle eine lockere Papierkugel von 32–34 mm Durchmesser und höchstens 2 g üb
 
 <table><tr>
 <td align="center"><img alt="32073" width="88" src="../../studio/guides/own/parts/32073-71.webp"><br><strong>1×</strong><br><img width="28" alt="5" src="../../studio/guides/length-5.svg"><br>32073</td>
-<td align="center"><img alt="3706" width="88" src="../../studio/guides/own/parts/3706-0.webp"><br><strong>1×</strong><br><img width="28" alt="6" src="../../studio/guides/length-6.svg"><br>3706</td>
+<td align="center"><img alt="44294" width="88" src="../../studio/guides/own/parts/44294-71.webp"><br><strong>1×</strong><br><img width="28" alt="7" src="../../studio/guides/length-7.svg"><br>44294</td>
 </tr></table>
 
 ![55](guide/55.webp)
 
 **EN**
 
-1. On the table, put the grey 5L axle on the left and the black 6L axle on the right, seen from behind.
+1. Lay the two grey axles side by side. Seen from behind, the 5L goes on the left and the 7L on the right.
 
 **NB**
 
-1. Legg den grå 5L-akselen til venstre og den svarte 6L-akselen til høyre på bordet, sett bakfra.
+1. Legg de to grå akslene ved siden av hverandre. Sett bakfra skal 5L til venstre og 7L til høyre.
 
 **RU**
 
-1. Положите серую ось 5L слева, а чёрную 6L справа, если смотреть сзади.
+1. Положите две серые оси рядом. Если смотреть сзади, ось 5L слева, 7L справа.
 
 **DE**
 
-1. Lege von hinten gesehen die graue 5L-Achse links und die schwarze 6L-Achse rechts auf den Tisch.
+1. Lege die zwei grauen Achsen nebeneinander. Von hinten gesehen liegt die 5L links und die 7L rechts.
 
 ### 56 / 91
 
@@ -1491,19 +1491,19 @@ Rolle eine lockere Papierkugel von 32–34 mm Durchmesser und höchstens 2 g üb
 
 **EN**
 
-1. Slide the other gear down the black axle. Leave 2L above and 3L below.
+1. Slide the other gear down the 7L axle. Leave 3L on each side.
 
 **NB**
 
-1. Skyv det andre tannhjulet ned på den svarte akselen. La 2L stå over og 3L under.
+1. Skyv det andre tannhjulet ned på 7L-akselen. La 3L stå ut på hver side.
 
 **RU**
 
-1. Наденьте вторую шестерню сверху на чёрную ось. Оставьте 2L сверху и 3L снизу.
+1. Наденьте вторую шестерню на ось 7L. Оставьте с каждой стороны по 3L.
 
 **DE**
 
-1. Schiebe das zweite Zahnrad von oben auf die schwarze Achse. Oben bleiben 2L und unten 3L frei.
+1. Schiebe das zweite Zahnrad auf die 7L-Achse. Lasse auf jeder Seite 3L frei.
 
 ### 59 / 91
 
@@ -1512,22 +1512,22 @@ Rolle eine lockere Papierkugel von 32–34 mm Durchmesser und höchstens 2 g üb
 
 **EN**
 
-1. Count from the right on the front beam. Lower the black axle into hole 4 and the grey one into 6.
+1. Count from the right on the front beam. Lower the 7L axle into hole 4 and the 5L into 6.
 2. Mesh the teeth. Hold the gears down until step 62.
 
 **NB**
 
-1. Tell fra høyre på den fremste bjelken. Senk den svarte akselen ned i hull 4 og den grå i hull 6.
+1. Tell fra høyre på fremste bjelke. Senk 7L-akselen ned i hull 4 og 5L-akselen i 6.
 2. La tennene gripe i hverandre. Hold tannhjulene nede til trinn 62.
 
 **RU**
 
-1. Считайте справа на передней балке. Опустите чёрную ось в отверстие 4, серую в отверстие 6.
+1. Считайте справа на передней балке. Опустите ось 7L в отверстие 4, а 5L в отверстие 6.
 2. Сцепите зубья. Прижимайте шестерни до шага 62.
 
 **DE**
 
-1. Zähle am vorderen Balken von rechts. Senke die schwarze Achse in Loch 4 und die graue in Loch 6.
+1. Zähle am vorderen Balken von rechts. Senke die 7L-Achse in Loch 4 und die 5L in Loch 6.
 2. Verzahne die Räder. Halte sie bis Schritt 62 unten.
 
 ### 60 / 91
@@ -1537,19 +1537,19 @@ Rolle eine lockere Papierkugel von 32–34 mm Durchmesser und höchstens 2 g üb
 
 **EN**
 
-1. From below, push the long end onto the black axle. Aim straight ahead.
+1. From below, push the long end onto the 7L axle. Aim straight ahead.
 
 **NB**
 
-1. Trykk den lange enden opp på den svarte akselen nedenfra. La armen peke rett frem.
+1. Trykk den lange enden opp på 7L-akselen nedenfra. La armen peke rett frem.
 
 **RU**
 
-1. Снизу наденьте длинный конец на чёрную ось. Направьте лапу прямо вперёд.
+1. Снизу наденьте длинный конец на ось 7L. Направьте лапу прямо вперёд.
 
 **DE**
 
-1. Drücke das lange Ende von unten auf die schwarze Achse. Richte den Arm gerade nach vorn.
+1. Drücke das lange Ende von unten auf die 7L-Achse. Richte den Arm gerade nach vorn.
 
 ### 61 / 91
 
@@ -1558,19 +1558,27 @@ Rolle eine lockere Papierkugel von 32–34 mm Durchmesser und höchstens 2 g üb
 
 **EN**
 
-1. Push the long end up onto the grey axle. The arm points slightly outwards.
+1. Hold the left arm below the 5L axle. Match the small outward angle marked ✓.
+2. Wrong angle? With the arm off, lift the 5L axle and shift its gear one tooth towards ✓.
+3. Mesh again and press the arm up.
 
 **NB**
 
-1. Trykk den lange enden opp på den grå akselen. Armen peker litt utover.
+1. Hold venstre arm under 5L-akselen. Den skal peke litt utover som ved ✓.
+2. Feil vinkel? Løft 5L-akselen uten armen og flytt tannhjulet én tann mot ✓.
+3. La hjulene gripe igjen og trykk armen opp.
 
 **RU**
 
-1. Снизу наденьте длинный конец на серую ось. Лапа немного отклонена наружу.
+1. Держите левую лапу под осью 5L. Слегка отклоните наружу как на рисунке ✓.
+2. Угол неверный? Без лапы поднимите ось 5L и поверните шестерню на зуб в сторону ✓.
+3. Сцепите зубья и прижмите лапу снизу.
 
 **DE**
 
-1. Drücke das lange Ende von unten auf die graue Achse. Der Arm zeigt leicht nach außen.
+1. Halte den linken Arm unter die 5L-Achse. Er zeigt wie bei ✓ leicht nach außen.
+2. Falscher Winkel? Hebe die 5L-Achse ohne Arm an und drehe ihr Zahnrad einen Zahn in Richtung ✓.
+3. Verzahne die Räder und drücke den Arm hoch.
 
 ### 62 / 91
 
@@ -1582,23 +1590,19 @@ Rolle eine lockere Papierkugel von 32–34 mm Durchmesser und höchstens 2 g üb
 
 **EN**
 
-1. If the left arm points inward, pull it off. Lift the grey axle with its gear, turn one tooth outwards and refit the arm.
-2. Push both bushes up against the arms.
+1. Check the gap between the pads, about 3 cm. Push both bushes up against the arms.
 
 **NB**
 
-1. Peker venstre arm innover, trekk den av. Løft den grå akselen med tannhjulet, drei én tann utover og sett armen på igjen.
-2. Skyv begge bøssingene opp mot armene.
+1. Sjekk avstanden mellom putene, omtrent 3 cm. Trykk begge bøssingene opp mot armene.
 
 **RU**
 
-1. Если левая лапа направлена внутрь, снимите её. Поднимите серую ось с шестернёй, поверните на зуб наружу и верните лапу.
-2. Прижмите обе втулки снизу к лапам.
+1. Проверьте зазор между накладками, около 3 см. Прижмите обе втулки снизу к лапам.
 
 **DE**
 
-1. Zeigt der linke Arm nach innen, ziehe ihn ab. Hebe die graue Achse samt Zahnrad an, drehe einen Zahn nach außen und stecke den Arm auf.
-2. Schiebe beide Buchsen nach oben an die Arme.
+1. Prüfe den Abstand zwischen den Polstern, etwa 3 cm. Schiebe beide Buchsen nach oben an die Arme.
 
 ### 63 / 91
 
@@ -1607,22 +1611,22 @@ Rolle eine lockere Papierkugel von 32–34 mm Durchmesser und höchstens 2 g üb
 
 **EN**
 
-1. Turn the black axle a little by hand. The two gears turn opposite ways.
+1. Turn the 7L axle a little by hand. The two gears turn opposite ways.
 2. Set the right arm straight again.
 
 **NB**
 
-1. Drei den svarte akselen litt for hånd. Tannhjulene går hver sin vei.
+1. Drei 7L-akselen litt for hånd. Tannhjulene går hver sin vei.
 2. Rett høyre arm frem igjen.
 
 **RU**
 
-1. Слегка поверните чёрную ось рукой. Шестерни вращаются в разные стороны.
+1. Слегка поверните ось 7L рукой. Шестерни вращаются в разные стороны.
 2. Снова направьте правую лапу прямо.
 
 **DE**
 
-1. Drehe die schwarze Achse leicht von Hand. Die Zahnräder drehen sich gegeneinander.
+1. Drehe die 7L-Achse leicht von Hand. Die Zahnräder drehen sich gegeneinander.
 2. Richte den rechten Arm wieder gerade aus.
 
 ### 64 / 91
@@ -1652,26 +1656,31 @@ Rolle eine lockere Papierkugel von 32–34 mm Durchmesser und höchstens 2 g üb
 ### 65 / 91
 
 <table><tr>
-<td align="center"><img alt="2780" width="88" src="../../studio/guides/own/parts/2780-0.webp"><br><strong>4×</strong><br>2780</td>
+<td align="center"><img alt="2780" width="88" src="../../studio/guides/own/parts/2780-0.webp"><br><strong>3×</strong><br>2780</td>
+<td align="center"><img alt="43093" width="88" src="../../studio/guides/own/parts/43093-1.webp"><br><strong>1×</strong><br>43093</td>
 </tr></table>
 
 ![65](guide/65.webp)
 
 **EN**
 
-1. Push pins into both round holes of each rib from outside.
+1. From outside, push black pins into the two round holes on the left and the lower one on the right.
+2. Push the blue pin into the right cross hole, axle end first. Leave the upper hole empty.
 
 **NB**
 
-1. Trykk pinner inn i begge runde hull på hver ribbe fra utsiden.
+1. Sett svarte pinner utenfra i begge de runde hullene til venstre og det nederste til høyre.
+2. Sett den blå pinnen i krysshullet til høyre, akselenden først. La det øverste hullet stå tomt.
 
 **RU**
 
-1. Снаружи вставьте штифты в оба круглых отверстия каждого ребра.
+1. Снаружи вставьте чёрные штифты в оба круглых отверстия слева и нижнее справа.
+2. Вставьте синий штифт осевым концом в правое крестовое отверстие. Верхнее оставьте свободным.
 
 **DE**
 
-1. Stecke von außen Stifte in beide runden Löcher jeder Rippe.
+1. Stecke schwarze Stifte von außen in beide runden Löcher links und das untere rechts.
+2. Drücke das blaue Achsende ins rechte Kreuzloch. Lass das obere Loch frei.
 
 ### 66 / 91
 
@@ -1683,19 +1692,19 @@ Rolle eine lockere Papierkugel von 32–34 mm Durchmesser und höchstens 2 g üb
 
 **EN**
 
-1. From the right, fit holes 4 and 6 of the 15L beam, counting from the bottom.
+1. Fit the right 15L post using holes 5 and 6 from the bottom.
 
 **NB**
 
-1. Sett på 15L-bjelken fra høyre med hull 4 og 6 telt nedenfra.
+1. Sett på høyre 15L-stolpe med hull 5 og 6 nedenfra.
 
 **RU**
 
-1. Справа наденьте балку 15L отверстиями 4 и 6 снизу.
+1. Справа установите стойку 15L отверстиями 5 и 6 снизу.
 
 **DE**
 
-1. Drücke den 15L-Balken von rechts mit Loch 4 und 6 von unten auf.
+1. Stecke den rechten 15L-Pfosten mit Loch 5 und 6 von unten auf.
 
 ### 67 / 91
 
@@ -1978,19 +1987,19 @@ Rolle eine lockere Papierkugel von 32–34 mm Durchmesser und höchstens 2 g üb
 
 **EN**
 
-1. Press the left post onto the three left pins, with holes 4, 6 and 13 counted from the bottom.
+1. Press the left post onto all three pins. Count holes 5, 7 and 13 from the bottom.
 
 **NB**
 
-1. Trykk den venstre stolpen på de tre venstre pinnene, med hull 4, 6 og 13 talt nedenfra.
+1. Trykk venstre stolpe på alle tre pinnene. Tell hull 5, 7 og 13 nedenfra.
 
 **RU**
 
-1. Наденьте левую стойку на три левых штифта отверстиями 4, 6 и 13, считая снизу.
+1. Наденьте левую стойку на три штифта. Отсчитайте отверстия 5, 7 и 13 снизу.
 
 **DE**
 
-1. Drücke den linken Pfosten auf die drei linken Stifte, mit Loch 4, 6 und 13 von unten gezählt.
+1. Drücke den linken Pfosten auf alle drei Stifte. Zähle Loch 5, 7 und 13 von unten.
 
 ### 79 / 91
 
@@ -2075,22 +2084,22 @@ Rolle eine lockere Papierkugel von 32–34 mm Durchmesser und höchstens 2 g üb
 
 **EN**
 
-1. Lower both blocks onto the blue pins and the motor onto the black axle.
+1. Lower both blocks onto the blue pins and the motor onto the 7L axle.
 2. Turn the hub a little to match. Hold the neck until step 86.
 
 **NB**
 
-1. Senk begge klossene på de blå pinnene og motoren på den svarte akselen.
+1. Senk begge klossene på de blå pinnene og motoren på 7L-akselen.
 2. Vri navet litt så det passer. Hold halsen til trinn 86.
 
 **RU**
 
-1. Опустите оба блока на синие штифты, а мотор на чёрную ось.
+1. Опустите оба блока на синие штифты, а мотор на ось 7L.
 2. Слегка поверните ступицу для совмещения. Держите шею до шага 86.
 
 **DE**
 
-1. Senke beide Verbinder auf die blauen Stifte und den Motor auf die schwarze Achse.
+1. Senke beide Verbinder auf die blauen Stifte und den Motor auf die 7L-Achse.
 2. Drehe die Nabe leicht, bis sie passt. Halte den Hals bis Schritt 86.
 
 ### 83 / 91

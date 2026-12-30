@@ -215,12 +215,24 @@ def plate(index, temp):
     if step.get('routes'):
         return wiring(step)
     if name == 'gear-test':
-        focus = [35, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85]
+        focus = [35, *range(73, 90), 98, 99, *range(130, 142)]
         return draw.straight([(*parts[i], True) for i in focus], step['eye'], 1280, 960)
     moves = plan.get('mates', {}).get(name, step.get('off', frame.pull))
     removed = {i for ids, _ in moves for i in ids}
     old = [parts[i] for i in frame.before if i not in removed]
     groups = [([parts[i] for i in ids],shift) for ids,shift in moves]
+    if name == 'close-neck':
+        # Only the three protruding pins meet the post. Its foot is already fitted.
+        ps, v = groups[0]
+        ordered = old + ps
+        points = [[p,c,m[:3,3].tolist(),m[:3,:3].ravel().tolist()] for p,c,m in ordered]
+        offsets = np.zeros((len(ordered),3))
+        offsets[len(old):] = v
+        rings = draw.marks(points, offsets)
+        arrows = [(np.array([96,y,-80]),np.array([32,y,-80]))
+                  for y in (parts[i][2][1,3] for i in (107,108,104))]
+        return draw.step(temp/'post.png',index,old,[(*p,np.array(v)) for p in ps],
+                         step['eye'],arrows=arrows,rings=rings,boxparts=[])
     if 'off' in step:
         # Service views point out from the seated part.
         new = [(*p, np.array(v, float)) for group,v in groups for p in group]
@@ -235,6 +247,24 @@ def plate(index, temp):
         image = orientation(image)
     if 'detail' in step:
         image = section(image,step['detail'],step['eye'])
+    if name == 'left-seat':
+        # Compare the two adjacent tooth positions before committing the loose arm.
+        # The arm stays below the assembly so the crossed pose is never shown seated.
+        out = Image.new('RGB',(max(1400,image.width),image.height+500),'white')
+        out.paste(image,((out.width-image.width)//2,0))
+        for col, angle in enumerate((0,22.5,-22.5)):
+            turn = assembly.rotation(angle,'y',[20,0,-120])
+            pose = []
+            for k in [35, *range(73,90), *range(130,142)]:
+                p,c,m = parts[k]
+                if k in step['join']:
+                    m = assembly.shift(0,110,0) @ turn @ m
+                if k in (73,75,77):
+                    m = turn @ m
+                pose.append((p,c,m,True))
+            pair = draw.straight(pose,[0,-1,-.015],430,470)
+            out.paste(draw.tick(pair,col==0),(out.width//2-675+col*460,image.height+15))
+        return out
     return image
 
 
