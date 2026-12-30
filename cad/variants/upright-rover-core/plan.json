@@ -18,10 +18,10 @@
     "optional": "",
     "use": [
       [
-        "The nose is the front. In the Movement block for the left and right motor, choose B, C and ↑− (negative motor speed). A plus speed in the Movement blocks then drives nose first.",
-        "Nesen er foran. Velg B, C og ↑− (negativ motorfart) i blokken for venstre og høyre motor under Bevegelse. Med plussfart kjører roveren da framover i blokkene under Bevegelse.",
-        "Нос спереди. В блоке «Движение» для левого и правого мотора выберите B, C и ↑− (минус на моторах). Тогда при положительной скорости в блоках «Движение» ровер едет вперёд.",
-        "Die Nase ist vorn. Wähle im Block für den linken und rechten Motor unter Bewegung B, C und ↑− (negative Motordrehzahl). Mit positivem Tempo fährt der Rover in den Blöcken unter Bewegung dann vorwärts."
+        "The nose is the front. In the Movement block for the left and right motor, choose B, C and ↑− (negative motor speed). A plus speed in the Movement blocks then drives nose first. Motors blocks always use the motor’s own direction.",
+        "Nesen er foran. Velg B, C og ↑− (negativ motorfart) i blokken for venstre og høyre motor under Bevegelse. Med plussfart kjører roveren da framover i blokkene under Bevegelse. Blokkene i Motorer bruker alltid motorens egen retning.",
+        "Нос спереди. В блоке «Движение» для левого и правого мотора выберите B, C и ↑− (минус на моторах). Тогда при положительной скорости в блоках «Движение» ровер едет вперёд. В блоках «Моторы» всегда действует собственное направление мотора.",
+        "Die Nase ist vorn. Wähle im Block für den linken und rechten Motor unter Bewegung B, C und ↑− (negative Motordrehzahl). Mit positivem Tempo fährt der Rover in den Blöcken unter Bewegung dann vorwärts. Die Blöcke unter Motoren verwenden immer die eigene Drehrichtung des Motors."
       ],
       [
         "Start slowly because a sudden start can lift the nose.",
