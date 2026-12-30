@@ -72,6 +72,21 @@ class BonusBuilds(TestCase):
         for key in (1, 3, 5, 8):
             self.assertFalse(moves(simulate(sq.rac3r(), inputs={4: (33, [key])})[0]))
 
+    def test_rac3r_roles_and_angle_limit(self):
+        cls = robot_for("rac3r", roles={"steering": "D", "infrared": 1})
+        program = snippet(cls, ["r.mission()"])
+        events, status, _ = simulate(program, inputs={1: (33, [0, 1, 1, 0])},
+                                     counts=encoder_counts(rac3r_travel(1, 1), cls.connections))
+        self.assertEqual(status[-1], Result.DONE)
+        self.assertEqual(moves(events), [(8, -12, 25), (6, -24, 160), (8, 12, 25)])
+        for bad in ({"left": "C"}, {"steering": "4"}, {"infrared": "D"}, {"right": None}):
+            with self.assertRaises(ValueError):
+                robot_for("rac3r", roles=bad)
+        with self.assertRaises(ValueError):
+            snippet(cls, ["r.steer_to(10)"])
+        with self.assertRaises(ValueError):
+            snippet(cls, ["r.mark_straight()", "r.steer_to(26)"])
+
     def test_truck_polarity_and_linkage(self):
         # In this model +X is the truck's left, +Y down and -Z toward the sensor.
         rows = [line.split() for line in (CAD / "rac3r/model.ldr").read_text().splitlines() if line.startswith("1 ")]

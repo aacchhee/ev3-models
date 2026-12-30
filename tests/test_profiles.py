@@ -64,6 +64,8 @@ VALUES = set("""
 
 def method_source(cls, name):
     lines = ["r.reset_heading()"] if name in ("drifted", "heading", "turn_to") else []
+    if name == "steer_to" and cls.profile.lesson == "rac3r":
+        lines.append("r.mark_straight()")
     if name == "move_flag":
         lines.append("r.zero_flag()")
     args = ARGS.get(name, "")

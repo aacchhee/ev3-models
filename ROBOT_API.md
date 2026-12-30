@@ -131,7 +131,12 @@ calls `stop_all()` before reporting its result.
   degrees, which gives a quarter wheel turn with the original 3:1 gearing.
   Calls to `drive()`, `motor()` and `motors()` in your own lessons and
   methods keep their raw motor directions.
-- RAC3R uses a steering linkage and straight rear axle. Walkers and paired
+- RAC3R has a steering linkage. Start straight and use `mark_straight()`
+  before `steer_to(-25)` for left or `steer_to(25)` for right. Its
+  `bend()` also drives and returns to centre. The default logical roles
+  are steering A, left B, right C and infrared 4. Remap them with
+  `robot_for("rac3r", roles={"steering": "D", "infrared": 1})`.
+  Walkers and paired
   linkages retain bounded shaft commands. Stationary mechanisms expose
   their individual axes. Input-only builds reject motor and brake actions.
 - `mission()` expands the existing exercise inline, preserving the tighter

@@ -8,21 +8,21 @@ from robotsquare import Bobb3e, Kraz3, MrB3am, Plott3r, Rac3r, Robodoz3r, Sh3llG
 @brick_lesson(robot=Rac3r, max_iterations=24)
 def rac3r(robot):
     """One held command from a marked straight start. Use remote.py for repeated driving."""
-    robot.reset_motor_angle("A")
-    key = robot.remote(4)
+    robot.mark_straight()
+    key = robot.remote()
     if key == 0:
         count = 0
         while key == 0 and count < 23:
             robot.wait(0.1)
-            key = robot.remote(4)
+            key = robot.remote()
             count += 1
         robot.log(key)
         if key == 1:
-            robot.motor_to("A", -25, speed=12)
+            robot.steer_to(-25)
         elif key == 3:
-            robot.motor_to("A", 25, speed=12)
+            robot.steer_to(25)
         ticks = 0
-        while ticks < 23 and robot.remote(4) == key:
+        while ticks < 23 and robot.remote() == key:
             if key == 1:
                 robot.road_step(-25)
             elif key == 3:
@@ -35,9 +35,9 @@ def rac3r(robot):
                 break
             ticks += 1
         if key == 3:
-            robot.motor_to("A", -12, speed=12)
+            robot.steer_to(-12)
         if key == 1 or key == 3:
-            robot.motor_to("A", 0, speed=12)
+            robot.steer_to(0)
 
 
 def tool_carrier(robot):
