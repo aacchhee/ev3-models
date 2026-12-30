@@ -1208,27 +1208,27 @@ Page 15 of the author's guide.
 
 **EN**
 
-1. The seesaw is finished.
-2. Turn both legs gently by hand and feel where they stop. They swing about 55 degrees.
-3. Leave both legs in the upper position before you start the program.
+1. Switch off. Keep fingers clear of the pivot.
+2. Both legs must swing freely. Never force them against a stop.
+3. For the 16° start and the blocks, see Projects.
 
 **NB**
 
-1. Vippen er ferdig.
-2. Vri begge beina forsiktig for hånd og kjenn hvor de stopper. De svinger omtrent 55 grader.
-3. La begge beina stå i den øverste stillingen før du starter programmet.
+1. Slå av. Hold fingrene unna akslingen.
+2. Begge beina må svinge fritt. Ikke press mot endestoppene.
+3. Se Prosjekter for start ved 16° og klossene.
 
 **RU**
 
-1. Качели готовы.
-2. Осторожно поверните обе ноги рукой и почувствуйте, где они останавливаются. Они качаются примерно на 55 градусов.
-3. Перед запуском программы оставьте обе ноги в верхнем положении.
+1. Выключите питание. Держите пальцы подальше от оси.
+2. Ноги должны двигаться свободно. Не давите на упоры.
+3. Начальный угол 16° и подставки описаны в разделе «Проекты».
 
 **DE**
 
-1. Die Wippe ist fertig.
-2. Drehe beide Beine vorsichtig von Hand und fühle, wo sie anstoßen. Sie schwingen etwa 55 Grad.
-3. Lass beide Beine in der oberen Stellung, bevor du das Programm startest.
+1. Schalte aus. Halte die Finger vom Drehpunkt fern.
+2. Beide Beine müssen frei schwingen. Drücke sie nie gegen einen Anschlag.
+3. Siehe Projekte für den Start bei 16° und die Klötze.
 
 
 
@@ -1240,27 +1240,27 @@ Page 15 of the author's guide.
 
 **EN**
 
-1. The page shows the author's program. It moves motors B and C with 10 % power for 0.5 to 0.7 seconds, one way and back.
-2. Never program a full turn. The knee would push against the arm.
-3. Does a motor hum at the end of a stroke? Change 0.7 seconds to 0.5.
+1. This is the original timed example. For the blocks use rock.py.
+2. Download rock.py from Model files at the bottom of the page. Choose Open code in Brick Studio.
+3. Check Projects first. Stop with Back if a motor hums.
 
 **NB**
 
-1. Siden viser forfatterens program. Det kjører motor B og C med 10 % effekt i 0,5 til 0,7 sekunder, fram og tilbake.
-2. Programmer aldri en hel runde. Kneet ville presse mot armen.
-3. Brummer en motor på slutten av en bevegelse? Endre 0,7 sekunder til 0,5.
+1. Dette er originalens tidseksempel. Bruk rock.py med klossene.
+2. Last ned rock.py fra Modellfiler nederst på siden. Velg Åpne kode i Brick Studio.
+3. Les Prosjekter først. Trykk Tilbake hvis en motor brummer.
 
 **RU**
 
-1. На странице показана программа автора. Моторы B и C работают на 10 % мощности по 0,5–0,7 секунды, туда и обратно.
-2. Не программируйте полный оборот: колено упрётся в руку.
-3. Мотор гудит в конце движения? Замените 0,7 секунды на 0,5.
+1. На странице оригинальная программа с таймером. Для подставок используйте rock.py.
+2. Скачайте rock.py в разделе «Файлы модели» внизу страницы. Выберите «Открыть код» в Brick Studio.
+3. Сначала прочтите «Проекты». Если мотор гудит, нажмите «Назад».
 
 **DE**
 
-1. Die Seite zeigt das Programm des Autors. Es bewegt die Motoren B und C mit 10 % Leistung 0,5 bis 0,7 Sekunden hin und zurück.
-2. Programmiere nie eine ganze Umdrehung. Das Knie würde gegen den Arm drücken.
-3. Brummt ein Motor am Ende der Bewegung? Ändere 0,7 Sekunden in 0,5.
+1. Hier steht das ursprüngliche Zeitprogramm. Nutze für die Klötze rock.py.
+2. Lade rock.py unter Modelldateien unten auf der Seite herunter. Wähle in Brick Studio Code öffnen.
+3. Lies zuerst Projekte. Drücke Zurück, wenn ein Motor brummt.
 
 
 

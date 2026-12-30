@@ -39,6 +39,8 @@ Entwurf von Stu Nicholls · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 - If a ball with axle (2736) is loose in step 50, use a black pin with a ball (6628). Set 31313 has both.
 - Two extra 5-hole beams (32316) from these sets raise the EV3 one hole higher than in the original.
 
+**For the programs** · Four 6 × 8 mm pads of directional lint brush fabric and four smooth pads. Match their loaded thickness at 2 mm. Use a level, firm felt mat.
+
 **Startsett**
 
 - Grunnsett 45544 + Home-sett 31313 + delene nedenfor
@@ -67,6 +69,8 @@ Entwurf von Stu Nicholls · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 - Sitter en kule med aksling (2736) løst i trinn 50, bruker du en svart pinne med kule (6628). Sett 31313 har begge.
 - To ekstra bjelker med 5 hull (32316) fra disse settene løfter EV3 ett hull høyere enn i originalen.
+
+**Til programmene** · Fire biter retningsbestemt stoff fra en klesbørste og fire glatte puter, alle 6 × 8 mm og 2 mm tykke under belastning. Bruk en fast, vannrett filtmatte.
 
 **Основные наборы**
 
@@ -97,6 +101,8 @@ Entwurf von Stu Nicholls · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 - Если шарик с осью (2736) выпадает в шаге 50, возьмите чёрный штифт с шариком (6628). В наборе 31313 есть обе детали.
 - Две дополнительные балки на 5 отверстий (32316) из этих наборов поднимают EV3 на одно отверстие выше, чем у автора.
 
+**Для программ** · Четыре кусочка направленного ворса от щётки для одежды и четыре гладкие накладки. Размер 6 × 8 мм, толщина под нагрузкой 2 мм. Нужен ровный жёсткий фетровый коврик.
+
 **Ausgangssets**
 
 - Basis-Set 45544 + Home-Set 31313 + folgende Teile
@@ -125,6 +131,8 @@ Entwurf von Stu Nicholls · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 - Sitzt eine Kugel mit Achse (2736) in Schritt 50 locker, nimm einen schwarzen Stift mit Kugel (6628). Set 31313 enthält beide.
 - Zwei zusätzliche 5-Loch-Balken (32316) aus diesen Sets heben den EV3 ein Loch höher als im Original.
+
+**Für die Programme** · Vier Stücke gerichteter Flor einer Fusselbürste und vier glatte Pads, je 6 × 8 mm und unter Last 2 mm dick. Nimm eine ebene feste Filzmatte.
 
 ## Single-motor drive · Drift med én motor · Привод с одним мотором · Antrieb mit einem Motor
 
@@ -1648,25 +1656,25 @@ Page 31 of the author's guide.
 
 **EN**
 
-1. Lay the robot upside down on its white beams.
+1. Rest the robot upside down on the four long blue pins.
 2. Push a light grey joint half onto each upright axle, ball end up.
 3. Stop after 8 mm: four holes of the axle stay visible above the black U-shaped beam.
 
 **NB**
 
-1. Legg roboten opp ned på de hvite bjelkene.
+1. Legg roboten opp ned på de fire lange blå pinnene.
 2. Skyv en lysegrå leddhalvdel ned på hver av de loddrette akslingene, med kulen opp.
 3. Stopp etter 8 mm: Fire hull av akslingen er fortsatt synlige over den svarte U-formede bjelken.
 
 **RU**
 
-1. Положите робота вверх дном на белые балки.
+1. Переверните робота и поставьте его на четыре длинных синих штифта.
 2. На каждую вертикальную ось наденьте светло-серую половину шарнира шариком вверх.
 3. Остановитесь через 8 мм: над чёрной П-образной балкой остаётся виден участок оси длиной в четыре отверстия.
 
 **DE**
 
-1. Lege den Roboter kopfüber auf seine weißen Balken.
+1. Stelle den Roboter kopfüber auf die vier langen blauen Stifte.
 2. Stecke auf jede senkrechte Achse eine hellgraue Gelenkhälfte, die Kugel nach oben.
 3. Höre nach 8 mm auf: Über dem schwarzen U-Balken bleiben vier Löcher der Achse sichtbar.
 
@@ -2755,18 +2763,22 @@ Page 59 of the author's guide.
 **EN**
 
 1. Keep both cables clear of the legs and gears.
+2. See Projects for the pads and the walking test.
 
 **NB**
 
 1. Pass på at kablene går klar av beina og tannhjulene.
+2. Se Prosjekter for putene og gangprøven.
 
 **RU**
 
 1. Кабели не должны задевать ноги и шестерни.
+2. Накладки и проверка ходьбы описаны в разделе «Проекты».
 
 **DE**
 
 1. Halte beide Kabel von den Beinen und Zahnrädern fern.
+2. Siehe Projekte für die Pads und den Lauftest.
 
 Page 59 of the author's guide.
 

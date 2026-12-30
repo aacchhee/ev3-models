@@ -668,34 +668,58 @@ class Wytch3(Robot):
         self.motor("A", degrees=90, speed=20)
 
 
-class Seesaw(Mechanism):
-    """The legs reach about 10° to 65° below level, by calculation. Raise both by hand before a run.
+class Seesaw(CheckedMotors, Mechanism):
+    """Start both links at 16° below the beam, with 22 mm landing platforms."""
 
-    Positive power is meant to push a leg down, as in the author's own program.
-    """
+    screen_motor = "B"
+    far_motor = "C"
+    _motor_families = ((screen_motor, "large"), (far_motor, "large"))
 
     @command
     def rock_once(self):
-        rock(self, "B", 20)
-        rock(self, "C", 20)
+        for port in (self.screen_motor, self.far_motor):
+            self.motor(port, degrees=32, speed=10)
+            self.wait(0.2)
+            self.motor(port, degrees=32, speed=-10)
+            self.wait(0.4)
 
 
-class Porter(Mechanism):
+class Porter(CheckedMotors, Mechanism):
+    """Page 16 roller pair above its shaft at rest. Positive A selects the right."""
+
+    steering_motor = "A"
+    crank_motor = "D"
+    _motor_families = ((steering_motor, "medium"), (crank_motor, "large"))
+
     @command
     def step(self):
-        self.motor("D", degrees=90, speed=15)
+        """One quarter of a crank revolution. Read the beacon before each pulse."""
+        self.motor(self.crank_motor, degrees=90, speed=-20)
+
+    @command
+    def turn_roller(self, direction=1):
+        """Move between neutral and one side. Use the opposite sign to return."""
+        if type(direction) is not int or direction not in (-1, 1):
+            raise ValueError("choose -1 or 1")
+        self.motor(self.steering_motor, degrees=88, speed=20 * direction)
 
     @command
     def steer_barrow(self):
-        rock(self, "A", 15)
+        """One isolated steering check with the cart supported."""
+        self.turn_roller(1)
+        self.turn_roller(-1)
 
 
-class ImPossibleToo(Mechanism):
-    """The gears in the feet divide by three, so both soles turn 80 degrees and back."""
+class ImPossibleToo(CheckedMotors, Mechanism):
+    """From square soles, move through +15°, −15° and back using the 3:1 drive."""
+
+    feet_motor = "A"
+    _motor_families = ((feet_motor, "medium"),)
 
     @command
     def advance_crank(self):
-        rock(self, "A", 240)
+        for degrees in (45, -90, 45):
+            self.motor(self.feet_motor, degrees=abs(degrees), speed=10 if degrees > 0 else -10)
 
 
 class Roost3r(Mechanism):

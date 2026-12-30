@@ -11,14 +11,14 @@ and do not require the designers' programs.
 ```powershell
 python -m examples ev3lessons
 python -m examples droidbot-2 --csv simulated-stripe.csv
-python -m examples porter --keys 9 --steps
+python -m examples porter --steps
 python -m examples quadcopter --csv simulated-mixer.csv
 ```
 
 **Keep these exercises offline.** The commands above compile and trace
 locally. They do not connect to an EV3. Each replay uses fixed samples from
 [the catalog](examples/catalog.py). `--keys` takes one IR remote code for
-Porter, Wytch3 and Flipper SumoBot. Try 0 for idle, 5 for forward or 9 for
+Wytch3 and Flipper SumoBot. Try 0 for idle, 5 for forward or 9 for
 the alternate action. Enter in the table means one simulated press of
 the brick's center button. [CSV files](https://github.com/aacchhee/ev3-libs/blob/main/SENSORS.md) record synthetic data
 here. If a lesson is later run on an EV3 it reads real inputs.
@@ -189,13 +189,15 @@ described in the individual ring programs on the floor.
 
 ## Mechanisms and other builds
 
+For Seesaw, Porter and I'm Possible Too, use the setup in Projects before opening the linked file in Brick Studio. These exercises add removable floor or contact materials. Check strokes with power off. Connect the EV3, choose Run on robot, then press and release the centre button. Keep hands and cables clear. Press Back immediately if the model jams, slides out of control or pulls a cable tight. Switch off and restore the start pose before every run.
+
 | Design and instructions | Lesson | What to inspect |
 |---|---|---|
 | [Quadcopter](https://ev3lessons.com/RobotDesigns/instructions/Quadcopter.pdf) · Seshan brothers | `quadcopter` | Two 45544 sets cover the 185-piece display and optional 51-piece [controller](https://ev3lessons.com/RobotDesigns/instructions/Controller.pdf). Keep both EV3s off and all cables out. Four large motors on the airframe, one medium on the separate controller. The virtual mixer logs requests only. |
 | [Wytch3](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf) · Ahmad Sahar | `wytch3` | 31313 tracked base. IR on 4 selects a twirl or a short ride forwards. C is on the witch's left, B on her right. By calculation she looks away from the motors' positive direction, so forward power is negative. A turns the broom blades. |
-| [Seesaw](https://ev3lessons.com/RobotDesigns/instructions/Seesaw.pdf) · Young-jun Yi | `seesaw` | 45544 + 45560. Enter lets the rider on B push off, then the one on C. Raise both legs by hand first. By calculation they swing only from about 10° to 65° below level. |
-| [Porter Robot](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf) · Young-jun Yi | `porter` | 31313. IR on 4 selects the leg crank on D or steering on A. |
-| [I'm Possible Too](https://ev3lessons.com/RobotDesigns/instructions/impossible-too.pdf) · Stu Nicholls | `im-possible-too` | 31313 plus expansion and additional Technic parts. Enter turns the single medium motor A by 240° and back. The gears in the feet divide by three, so both soles turn 80° and back (calculated, not tested on a robot). |
+| [Seesaw](https://ev3lessons.com/RobotDesigns/instructions/Seesaw.pdf) · Young-jun Yi | `seesaw` | 45544 + 45560. [rock.py](robots/seesaw/rock.py) alternates B (display end) and C five times. Tape a 100 × 80 × 22 mm block under each pair of shoes, centred 150 mm from the pivot. Start with both links 16° down (knee pins 13 mm below motor shafts). With power off check the full stroke to 48° and back, past level both ways. Keep clear of the pivot. |
+| [Porter Robot](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf) · Young-jun Yi | `porter` | 31313 plus two 12L axles and one 4L axle. [follow.py](robots/porter/follow.py) needs the EV3 with six AA cells in the cart, an empty tray and a channel 1 beacon. Fit 12 × 3 mm soft foam discs to the outer faces of the little wheels. On level rubber check ±88° by hand from rollers up (A). Only the lower pad should rub. Check a full turn of D each way the cart steers. Start with opposite horizontal cranks. IR on 4 adjusts steering every quarter turn. Four turns at most. A lost or out-of-range sample ends the run. |
+| [I'm Possible Too](https://ev3lessons.com/RobotDesigns/instructions/impossible-too.pdf) · Stu Nicholls | `im-possible-too` | 31313 plus expansion and extra Technic parts. [walk.py](robots/im-possible-too/walk.py) runs five cycles on firm felt. Start with both soles straight. Under holes 2 and 6 of each 7L beam put 6 × 8 mm pads, 2 mm thick under load. Use directional lint brush cloth inside (slides towards the sensor, grips backwards), smooth pads outside. A drives both feet through 3:1 gears from centre to +15°, −15° and home. |
 | [Roost3r](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf) · Ahmad Sahar | `roost3r` | 31313. Nearby IR reading on 4 advances the large crank B. In Brick Studio use [walk.py](robots/roost3r/walk.py). |
 | [East3r Bunny](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf) · Ahmad Sahar | `east3r-bunny` | 31313. Enter exercises the head linkage on A and the paired legs on B and C. In Brick Studio use [dance.py](robots/east3r-bunny/dance.py). |
 
