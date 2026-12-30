@@ -1,14 +1,14 @@
-# 45544 · 170 + 3
+# 45544 · 187 + 4
 
 <img src="../../studio/guides/own/parts/10928-72.webp" width="73" alt="10928"> **2×** 10928
 
-<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **40×** 2780
+<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **46×** 2780
 
 <img src="../../studio/guides/own/parts/32034-0.webp" width="73" alt="32034"> **4×** 32034
 
 <img src="../../studio/guides/own/parts/32073-71.webp" width="73" alt="32073"> **4×** 32073 <img src="../../studio/guides/length-5.svg" width="25" alt="5">
 
-<img src="../../studio/guides/own/parts/32123-14.webp" width="73" alt="32123"> **4×** 32123
+<img src="../../studio/guides/own/parts/32123-14.webp" width="73" alt="32123"> **6×** 32123
 
 <img src="../../studio/guides/own/parts/32140-4.webp" width="73" alt="32140"> **2×** 32140
 
@@ -22,7 +22,7 @@
 
 <img src="../../studio/guides/own/parts/32316-0.webp" width="73" alt="32316"> **4×** 32316 <img src="../../studio/guides/length-5.svg" width="25" alt="5">
 
-<img src="../../studio/guides/own/parts/32523-0.webp" width="73" alt="32523"> **8×** 32523
+<img src="../../studio/guides/own/parts/32523-0.webp" width="73" alt="32523"> **14×** 32523
 
 <img src="../../studio/guides/own/parts/32524-0.webp" width="73" alt="32524"> **4×** 32524 <img src="../../studio/guides/length-7.svg" width="25" alt="7">
 
@@ -33,6 +33,8 @@
 <img src="../../studio/guides/own/parts/32556-19.webp" width="73" alt="32556"> **2×** 32556
 
 <img src="../../studio/guides/own/parts/3673-71.webp" width="73" alt="3673"> **6×** 3673
+
+<img src="../../studio/guides/own/parts/3705-0.webp" width="73" alt="3705"> **2×** 3705 <img src="../../studio/guides/length-4.svg" width="25" alt="4">
 
 <img src="../../studio/guides/own/parts/3706-0.webp" width="73" alt="3706"> **4×** 3706 <img src="../../studio/guides/length-6.svg" width="25" alt="6">
 
@@ -74,9 +76,19 @@
 
 <img src="../../studio/guides/own/parts/95658-15.webp" width="73" alt="95658"> **2×** 95658
 
+<img src="../../studio/guides/own/parts/99380-15.webp" width="73" alt="99380"> **1×** 99380
+
 <img src="../../studio/guides/own/parts/99948-494.webp" width="73" alt="99948"> **1×** 99948
 
-**B + C + 2** 3 × 25 cm
+**B + C + 2** 3 × 25 cm **3** 1 × 35 cm
+
+One Core 45544. Use three 25 cm leads, one 35 cm lead, 10 mm paper tape and a 3 mm card pad.
+
+Ett grunnsett 45544. Bruk tre kabler på 25 cm, én på 35 cm, 10 mm papirteip og 3 mm kartong.
+
+Один набор 45544. Нужны три провода 25 см, один 35 см, бумажная лента 10 мм и картон 3 мм.
+
+Ein Basisset 45544. Nimm drei Kabel mit 25 cm, eines mit 35 cm, 10 mm Papierklebeband und 3 mm Pappe.
 
 For the distance tests use a flat wall at least 400 mm wide and a metre rule.
 

@@ -7,11 +7,12 @@ def lesson(robot: ClassroomRobot):
     LEFT = "C"
     RIGHT = "B"
     EYES = 2
+    GYRO = 3
     # Both wheel cranks point forward. Negative hand angles roll the wheels forward.
     rate = 45
     robot.motor_stop(LEFT)
     robot.motor_stop(RIGHT)
-    ports_ok = LEFT != RIGHT
+    ports_ok = LEFT != RIGHT and GYRO != EYES
     safe = ports_ok and rate >= 35 and rate <= 50
     stopped = False
     echo_fault = False
@@ -36,9 +37,12 @@ def lesson(robot: ClassroomRobot):
                 robot.wait(0.02)
         robot.clear()
         robot.write("STOP centre")
+        robot.reset_angle(GYRO)
         for tick in range(50):
             if robot.button_is("center", "pressed"):
                 stopped = True
+                safe = False
+            if abs(robot.angle(GYRO)) > 1:
                 safe = False
             if safe:
                 robot.wait(0.02)
@@ -59,7 +63,15 @@ def lesson(robot: ClassroomRobot):
     turning = False
     seated = 0
     pivot_time = 0
+    phase = 0
+    heading = 0
+    yaw = 0
+    reference = 0
     while safe and (left < end_left - 1 or right < end_right - 1):
+        # Read the chair with both drives braked.
+        robot.motor_stop(LEFT)
+        robot.motor_stop(RIGHT)
+        heading = robot.angle(GYRO)
         now = robot.timer()
         left = 0 - robot.degrees(LEFT)
         right = 0 - robot.degrees(RIGHT)
@@ -80,6 +92,8 @@ def lesson(robot: ClassroomRobot):
             old_right = right
         # Start a fresh ramp after both hands stay at the forward index.
         if not turning:
+            if abs(heading) > 7:
+                safe = False
             demand = min(now * rate, 360)
             if left >= 359 and right >= 359:
                 seated = seated + 1
@@ -88,10 +102,71 @@ def lesson(robot: ClassroomRobot):
             if seated >= 10:
                 turning = True
                 pivot_time = now
+                reference = heading
                 old_right = right
                 stamp = now
         else:
-            demand = 360 + (now - pivot_time) * rate
+            # Positive EV3 readings turn right. B turns us left.
+            yaw = reference - heading
+            error = phase * 28 / 88 - yaw
+            if error > 13 or error < -9 or yaw < -3 or yaw > 123:
+                safe = False
+            pace = 36
+            if error > 4 or phase >= 335:
+                pace = 24
+            phase = phase + (now - pivot_time) * pace
+            pivot_time = now
+            if phase > 360:
+                phase = 360
+            # Use the same 15 degree wheel table as the speed experiment.
+            if phase >= 0:
+                demand = 360 + 0.0 + (phase - 0) * 14.9 / 15
+            if phase >= 15:
+                demand = 360 + 14.9 + (phase - 15) * 9.4 / 15
+            if phase >= 30:
+                demand = 360 + 24.3 + (phase - 30) * 5.7 / 15
+            if phase >= 45:
+                demand = 360 + 30.0 + (phase - 45) * 4.8 / 15
+            if phase >= 60:
+                demand = 360 + 34.8 + (phase - 60) * 7.2 / 15
+            if phase >= 75:
+                demand = 360 + 42.0 + (phase - 75) * 12.6 / 15
+            if phase >= 90:
+                demand = 360 + 54.6 + (phase - 90) * 18.7 / 15
+            if phase >= 105:
+                demand = 360 + 73.3 + (phase - 105) * 20.1 / 15
+            if phase >= 120:
+                demand = 360 + 93.4 + (phase - 120) * 17.2 / 15
+            if phase >= 135:
+                demand = 360 + 110.6 + (phase - 135) * 13.9 / 15
+            if phase >= 150:
+                demand = 360 + 124.5 + (phase - 150) * 12.8 / 15
+            if phase >= 165:
+                demand = 360 + 137.3 + (phase - 165) * 14.9 / 15
+            if phase >= 180:
+                demand = 360 + 152.2 + (phase - 180) * 19.7 / 15
+            if phase >= 195:
+                demand = 360 + 171.9 + (phase - 195) * 22.5 / 15
+            if phase >= 210:
+                demand = 360 + 194.4 + (phase - 210) * 21.2 / 15
+            if phase >= 225:
+                demand = 360 + 215.6 + (phase - 225) * 17.7 / 15
+            if phase >= 240:
+                demand = 360 + 233.3 + (phase - 240) * 14.6 / 15
+            if phase >= 255:
+                demand = 360 + 247.9 + (phase - 255) * 12.3 / 15
+            if phase >= 270:
+                demand = 360 + 260.2 + (phase - 270) * 10.8 / 15
+            if phase >= 285:
+                demand = 360 + 271.0 + (phase - 285) * 11.2 / 15
+            if phase >= 300:
+                demand = 360 + 282.2 + (phase - 300) * 14.7 / 15
+            if phase >= 315:
+                demand = 360 + 296.9 + (phase - 315) * 20.0 / 15
+            if phase >= 330:
+                demand = 360 + 316.9 + (phase - 330) * 22.8 / 15
+            if phase >= 345:
+                demand = 360 + 339.7 + (phase - 345) * 20.3 / 15
             if left < 358:
                 safe = False
         if demand > end_right:
@@ -148,6 +223,10 @@ def lesson(robot: ClassroomRobot):
             right = 0 - robot.degrees(RIGHT)
             if left < end_left - 2 or left > end_left + 6 or right < end_right - 2 or right > end_right + 6:
                 safe = False
+    if safe:
+        yaw = reference - robot.angle(GYRO)
+        if yaw < 104 or yaw > 123:
+            safe = False
     robot.clear()
     if not ports_ok:
         robot.write("Two motor ports")
@@ -164,6 +243,8 @@ def lesson(robot: ClassroomRobot):
         robot.write("L / R degrees")
         robot.write(left, 2)
         robot.write(right, 3)
+        robot.write("Left turn", 4)
+        robot.write(yaw, 5)
     robot.wait(5)
 
 

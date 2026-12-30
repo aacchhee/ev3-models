@@ -1,6 +1,6 @@
 # Chebyshev Wheelchair
 
-One 45544, 170 pieces plus three 25 cm leads. One pitch is 8 mm. In the drawing +z points forward and +y down. In the side plane (z,y), take the axle A = (0,0), rocker pin D = (7,−4), motor C = (3,−11) and wheel crank pin B = 2(cos θ, sin θ).
+One 45544, 175 moving and fixed pieces, 12 pieces for removable tools, three 25 cm leads and one 35 cm lead. One pitch is 8 mm. In the drawing +z points forward and +y down. In the side plane (z,y), take the axle A = (0,0), rocker pin D = (7,−4), motor C = (3,−11) and wheel crank pin B = 2(cos θ, sin θ).
 
 ## From a wheel angle to the hand
 
@@ -22,9 +22,19 @@ The software interpolates φ(0) − φ(θ) at 15° wheel intervals for the secon
 
 ## Balance and leads
 
-A 1° sweep of the moving meshes found contacts at the fitted joints and motor hubs. The moving layers lie at 7, 8, 9 and 10 pitches from the centreline. The forearm covers the handle from the outside. The upper arm and main rod share a layer and remain over eight pitches apart at their centrelines. The three leads use about 20.5 cm on 2, 16.2 cm on B and 20.5 cm on C including plug allowances. Keep the motor loops behind the elbows and tape slack to the fixed body away from the charging groove, latch tabs and display. Open bends as far as the spare length permits. Check for rubbing through a complete turn.
+A 1° sweep of the moving meshes found contacts at the fitted joints and motor hubs. The moving layers lie at 7, 8, 9 and 10 pitches from the centreline. The forearm covers the handle from the outside. The upper arm and main rod share a layer and remain over eight pitches apart at their centrelines. The first three leads use about 20.5 cm on 2, 16.2 cm on B and 20.5 cm on C including plug allowances. The gyro on 3 uses 30.67 cm including the plug ends, leaving 4.33 cm spare. The mounted sensor faces up with its socket to the rider’s left. Keep the motor loops behind the elbows and tape slack to the fixed body away from the charging groove, latch tabs and display. Open bends as far as the spare length permits. Check for rubbing through a complete turn.
 
-The wheel centres stand 28 mm above the floor. The rear ball has a radius of 9 mm. Their separation puts the chair at a rearward slope of 1.66°. With estimated 265 or 330 g for the loaded brick, 90 g per motor and approximate part masses the total is 854–919 g. The nearest side of the support triangle stays at least 18.5 mm from the projected centre of mass. Allowing 4 mm uncertainty gives a static tip angle about 10.3° and acceleration limit about 1.79 m/s². The theoretical fastest straight motion at a hand rate of 45°/s is about 72 mm/s. Starting that speed in 0.1 s would require 0.72 m/s². Test starts and stops on level ground. With 3% rolling resistance, raising the links and rolling take up to about 16.4 mNm per motor before pivot losses, acceleration and tyre scrub.
+The wheel centres stand 28 mm above the floor. The steel ball radius is 9 mm. Its centre is 16 mm down and 128 mm aft of the front axle. The nominal pitch is about 1.34°. A temporary 3 mm shim below the ball levels the wheel cranks on hard tyres. With power off fit both 4L handles down through the central vertical pin holes on the two 32184 cranks into the paired 3L guides below. Both stacks are 16 mm high, noses towards the ultrasonic sensor. Put the rear holes directly below the main wheel axles. The two vertical gauges then intersect the cranks 8 mm forward of each axle. A reversed crank misses its gauge by 16 mm. A tool inserted at 10° instead of vertical shifts by 2.82 mm across 16 mm. Even with 0.4 mm total lateral play that is too far. Clearance of 0.4 mm alone allows about 1.4° and 0.5 mm tyre compression changes pitch by 0.22°. Check both handles stand square. Remove both and both guides before moving the wheels. The model includes these temporary parts in the locked position at 129. Steps 131–133 and the cover omit them.
+
+For a total mass of 0.89–0.97 kg with the two battery options, take the centre 51–70 mm aft. At 70 mm the support triangle leaves (128 − 70) × 44 / 135.35 = 18.85 mm from centre to side. Allow another 4 mm transverse error. At a 100 mm centre height the resulting static tip angle is about 8.4°. Even 40 g added at 240 mm to an 850 g chassis with an 85 mm centre shifts it up only 7 mm. Check actual balance with the taller head and leads.
+
+## Turning under load
+
+Let L be ball setback, a the centre of mass setback and W the weight. The ball carries Wa/L. Each tyre carries W(L−a)/(2L) on level ground. An inside-wheel pivot requires force at the outer tyre equal to ball drag times √(L²+44²)/88, before scrub. At tyre friction 0.4 the limiting ball drag coefficient becomes 0.4(L−a)44/(a√(L²+44²)). At a = 51, 58 and 70 mm this improves from 0.162, 0.124 and 0.076 to 0.196, 0.157 and 0.108. Even if tyre friction falls to 0.32 the adverse new case allows about 0.086. A seized ball can still break traction.
+
+At 0.9 kg, a = 58 mm and a ball drag coefficient of 0.08, ball drag falls from 0.394 to 0.320 N. The new wheel force is 0.493 N. At peak amplification 3.276 and 60% efficiency this takes about 75 mNm at the hand. Compare an illustrative 106 mNm fresh and 80 mNm with 25% loss before other loads. Bearing friction, a weak battery and impact can erase the margin. Clean the ball and check that it rolls in every direction. The longer rails each use two anchoring pins plus the seat rods, with the two cross axles passing through five layers of spacers and socket between them.
+
+The right-hand turn of the crank uses the 15° wheel table during the left pivot. A constant 36°/s wheel target limits ideal tread speed to 17.6 mm/s versus about 72 at 45°/s constant hand speed. If the gyro falls 4° behind, slow the wheel target to 24°/s. Both motors brake before each reading. Keep both hands indexed at the end. Six percent slip on the outside tyre gives 107.7°, and 16% gives only 96.2°. Reject a lag over 13°, a lead over 9° or final yaw outside 104–123°. Never keep turning the crank to hide a short turn. Check physical travel against the marks on the floor.
 
 ## Rebuild
 
@@ -38,4 +48,4 @@ python tools/routine-check/routine.py robots/chebyshev-wheelchair/cad/model.ldr 
 python tools/routine-check/battery.py robots/chebyshev-wheelchair/cad/model.ldr
 ```
 
-For battery service follow 121–122. Release the leads, lift the EV3 just over the pins, then pull it backwards. Both power options clear the frame on this path. See [drawing terms](../../../DRAWINGS.md).
+For battery service follow 132–133. Release the leads, lift the EV3 just over the pins, then pull it backwards. Both power options clear the frame on this path. See [drawing terms](../../../DRAWINGS.md).

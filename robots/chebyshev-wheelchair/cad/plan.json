@@ -5981,50 +5981,436 @@
       ]
     },
     {
-      "id": "keys",
-      "refs": [],
+      "id": "key-bases",
+      "refs": [
+        176,
+        177
+      ],
       "eye": [
-        1,
-        -0.3,
-        0.3
+        0.44,
+        -1,
+        0.75
       ],
       "pull": [],
       "text": [
         [
-          "..."
+          "Make two removable guides.",
+          "Lay two black 3L beams flat on the table."
         ],
         [
-          "..."
+          "Lag to løse støtter.",
+          "Legg to svarte 3L-bjelker flatt på bordet."
         ],
         [
-          "..."
+          "Соберите две съёмные опоры.",
+          "Положите две чёрные балки 3L плашмя на стол."
         ],
         [
-          "..."
+          "Baue zwei abnehmbare Lehren.",
+          "Lege zwei schwarze 3L-Balken flach hin."
         ]
-      ]
+      ],
+      "only": [],
+      "fixed": [
+        176,
+        177
+      ],
+      "spread": -126
+    },
+    {
+      "id": "key-pins",
+      "refs": [
+        178,
+        179,
+        180,
+        181
+      ],
+      "eye": [
+        0.44,
+        -1,
+        0.75
+      ],
+      "pull": [
+        [
+          [
+            178,
+            179,
+            180,
+            181
+          ],
+          [
+            0,
+            -60,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Press black pins down into both ends of each beam.",
+          "Leave the middle holes open."
+        ],
+        [
+          "Trykk svarte pinner ned i begge ender av hver bjelke.",
+          "La midthullene være åpne."
+        ],
+        [
+          "Вставьте сверху чёрные штифты по краям обеих балок.",
+          "Средние отверстия оставьте свободными."
+        ],
+        [
+          "Drücke schwarze Stifte von oben in beide Enden jedes Balkens.",
+          "Lass die Mitte frei."
+        ]
+      ],
+      "only": [
+        176,
+        177
+      ],
+      "spread": -126
+    },
+    {
+      "id": "key-tops",
+      "refs": [
+        182,
+        183
+      ],
+      "eye": [
+        0.44,
+        -1,
+        0.75
+      ],
+      "pull": [
+        [
+          [
+            182,
+            183
+          ],
+          [
+            0,
+            -75,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Push a black 3L beam down over each pair.",
+          "Both stacks are two beams high."
+        ],
+        [
+          "Trykk en svart 3L-bjelke ned på hvert par.",
+          "Begge stablene er to bjelker høye."
+        ],
+        [
+          "Прижмите по чёрной балке 3L к каждой паре.",
+          "В каждой стопке две балки."
+        ],
+        [
+          "Drücke je einen schwarzen 3L-Balken auf jedes Paar.",
+          "Jeder Stapel ist zwei Balken hoch."
+        ]
+      ],
+      "only": [
+        176,
+        177,
+        178,
+        179,
+        180,
+        181
+      ],
+      "spread": -126
+    },
+    {
+      "id": "key-sticks",
+      "refs": [
+        184,
+        185
+      ],
+      "eye": [
+        0.44,
+        -1,
+        0.75
+      ],
+      "pull": [],
+      "text": [
+        [
+          "Take two black 4L axles for the guides."
+        ],
+        [
+          "Ta to svarte 4L-aksler til støttene."
+        ],
+        [
+          "Возьмите две чёрные оси 4L для опор."
+        ],
+        [
+          "Nimm zwei schwarze 4L-Achsen für die Lehren."
+        ]
+      ],
+      "only": [],
+      "fixed": [
+        184,
+        185
+      ],
+      "spread": -126
+    },
+    {
+      "id": "key-tips",
+      "refs": [
+        186,
+        187
+      ],
+      "eye": [
+        0.44,
+        -1,
+        0.75
+      ],
+      "pull": [
+        [
+          [
+            186,
+            187
+          ],
+          [
+            0,
+            -55,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Press a yellow half bush flush with one end of each axle."
+        ],
+        [
+          "Trykk en gul halvforing helt ut til enden på hver aksel."
+        ],
+        [
+          "Прижмите по жёлтой полувтулке заподлицо с одним концом каждой оси."
+        ],
+        [
+          "Schiebe je eine gelbe Halbbuchse bündig auf ein Achsende."
+        ]
+      ],
+      "only": [
+        184,
+        185
+      ],
+      "spread": -126
     },
     {
       "id": "index",
       "refs": [],
       "eye": [
-        1,
-        -0.3,
-        0.3
+        0.4,
+        0.35,
+        1
+      ],
+      "pull": [
+        [
+          [
+            176,
+            177,
+            178,
+            179,
+            180,
+            181,
+            182,
+            183
+          ],
+          [
+            0,
+            104,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Power off. Lift the rear ball on 3 mm of card.",
+          "Turn both black cranks towards the eyes.",
+          "Slide one stack under each crank, rear hole below the wheel axle."
+        ],
+        [
+          "Slå av. Legg 3 mm kartong under kula.",
+          "Drei begge svarte sveiver mot øynene.",
+          "Skyv en støtte under hver sveiv med bakerste hull under hjulakselen."
+        ],
+        [
+          "Выключите питание. Подложите под шарик картон толщиной 3 мм.",
+          "Поверните оба чёрных кривошипа к глазам.",
+          "Подведите опоры под кривошипы задним отверстием под ось колеса."
+        ],
+        [
+          "Schalte aus. Lege 3 mm Pappe unter die Kugel.",
+          "Drehe beide schwarzen Kurbeln zu den Augen.",
+          "Schiebe je einen Stapel unter eine Kurbel, hinteres Loch unter der Radachse."
+        ]
+      ],
+      "join": [
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183
+      ],
+      "draw": [
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        10,
+        11,
+        49,
+        50,
+        28,
+        67,
+        88,
+        89,
+        85,
+        21,
+        60
+      ]
+    },
+    {
+      "id": "lock",
+      "refs": [],
+      "eye": [
+        0.22,
+        -0.68,
+        1
+      ],
+      "pull": [
+        [
+          [
+            184,
+            185,
+            186,
+            187
+          ],
+          [
+            0,
+            -86,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Lower both 4L axles through the middle holes of the cranks into the stacks.",
+          "Yellow ends up. Both must slide straight in together.",
+          "If one tilts, turn that wheel a little. Never force it."
+        ],
+        [
+          "Før begge 4L-akslene ned gjennom midthullene i sveivene og inn i støttene.",
+          "Gult opp. Begge må gli rett inn samtidig.",
+          "Hvis en heller, drei litt på hjulet uten å bruke makt."
+        ],
+        [
+          "Опустите оси 4L через средние отверстия кривошипов в опоры.",
+          "Жёлтые концы сверху. Обе оси должны стоять прямо.",
+          "При наклоне слегка поверните колесо. Не давите."
+        ],
+        [
+          "Senke beide 4L-Achsen durch die Mittellöcher der Kurbeln in die Stapel.",
+          "Gelb oben. Beide müssen gleichzeitig gerade sitzen.",
+          "Bei Schräglage drehe das Rad ein wenig. Keine Gewalt."
+        ]
+      ],
+      "join": [
+        184,
+        185,
+        186,
+        187
+      ],
+      "draw": [
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        131,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        151,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        10,
+        11,
+        49,
+        50,
+        85,
+        21,
+        60
+      ]
+    },
+    {
+      "id": "unlock",
+      "refs": [],
+      "eye": [
+        0.44,
+        -1,
+        0.75
       ],
       "pull": [],
       "text": [
         [
-          "..."
+          "Pull both yellow handles up and out.",
+          "Remove both stacks and the card without rolling the tyres.",
+          "Check before each run. Never start with the guides fitted."
         ],
         [
-          "..."
+          "Trekk begge gule håndtak opp og ut.",
+          "Ta vekk støttene og kartongen uten å rulle hjulene.",
+          "Sjekk før hver tur. Start aldri med støttene på."
         ],
         [
-          "..."
+          "Вытяните обе жёлтые ручки вверх.",
+          "Уберите опоры и картон, не прокручивая колёса.",
+          "Проверяйте перед каждым пуском. Не запускайте с опорами."
         ],
         [
-          "..."
+          "Ziehe beide gelben Griffe nach oben heraus.",
+          "Entferne Stapel und Pappe, ohne die Räder zu drehen.",
+          "Prüfe vor jeder Fahrt. Starte nie mit Lehren."
         ]
       ]
     },
@@ -6033,22 +6419,22 @@
       "refs": [],
       "text": [
         [
-          "Point both black wheel cranks level and forward.",
+          "Check the rear ball rolls freely. Keep the chair still.",
           "Download drive.py under Model files below. Choose Open code in Brick Studio.",
           "Run on the floor. Hands clear. Right starts, centre stops."
         ],
         [
-          "Rett begge svarte hjulsveiver vannrett frem.",
+          "Sjekk at kula ruller fritt. Hold stolen i ro.",
           "Last ned drive.py under Modellfiler nederst. Velg Åpne kode i Brick Studio.",
           "Kjør på gulvet. Hold hendene unna. Høyre starter, midten stopper."
         ],
         [
-          "Поставьте оба чёрных кривошипа колёс горизонтально вперёд.",
+          "Проверьте, что шарик свободно катится. Не двигайте кресло.",
           "Скачайте drive.py внизу из раздела «Файлы модели». В Brick Studio выберите «Открыть код».",
           "Запустите на полу. Уберите руки. Вправо — пуск, центр — стоп."
         ],
         [
-          "Richte beide schwarzen Radkurbeln waagerecht nach vorn.",
+          "Die Kugel muss frei rollen. Halte den Stuhl ruhig.",
           "Lade unten bei Modelldateien drive.py herunter. Wähle in Brick Studio Code öffnen.",
           "Auf dem Boden starten. Hände weg. Rechts startet, Mitte stoppt."
         ]
@@ -6064,6 +6450,20 @@
         "B",
         "C",
         "3"
+      ],
+      "away": [
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187
       ]
     },
     {
@@ -6072,19 +6472,19 @@
       "text": [
         [
           "Change the batteries. Switch off and release the tape.",
-          "Unplug 2, B and C at the EV3 by their latches."
+          "Unplug 3, 2, B and C at the EV3 by their latches."
         ],
         [
           "Bytt batteriene. Slå av og løsne teipen.",
-          "Trykk inn låsene og trekk ut 2, B og C ved EV3."
+          "Trykk inn låsene og trekk ut 3, 2, B og C ved EV3."
         ],
         [
           "Замена батареек. Выключите питание и снимите ленту.",
-          "Нажмите защёлки и отсоедините 2, B и C от EV3."
+          "Нажмите защёлки и отсоедините 3, 2, B и C от EV3."
         ],
         [
           "Batterien wechseln. Schalte aus und löse das Band.",
-          "Drücke die Rastnasen und ziehe 2, B und C am EV3 ab."
+          "Drücke die Rastnasen und ziehe 3, 2, B und C am EV3 ab."
         ]
       ],
       "eye": [
@@ -6099,7 +6499,21 @@
         "C",
         "3"
       ],
-      "optional": 1
+      "optional": 1,
+      "away": [
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187
+      ]
     },
     {
       "id": "lift",
@@ -6108,22 +6522,22 @@
         [
           "Lift the EV3 two holes off the pins and pull it out backwards.",
           "Change the batteries and close the cover.",
-          "Repeat steps 116–119."
+          "Repeat steps 116–122."
         ],
         [
           "Løft EV3 to hull opp fra pinnene og trekk den ut bakover.",
           "Bytt batterier og lukk dekselet.",
-          "Gjenta trinn 116–119."
+          "Gjenta trinn 116–122."
         ],
         [
           "Поднимите EV3 на два шага со штифтов и вытяните назад.",
           "Замените батареи и закройте крышку.",
-          "Повторите шаги 116–119."
+          "Повторите шаги 116–122."
         ],
         [
           "Hebe den EV3 zwei Lochbreiten von den Pins und ziehe ihn nach hinten heraus.",
           "Wechsle die Batterien und schließe den Deckel.",
-          "Wiederhole Schritt 116–119."
+          "Wiederhole Schritt 116–122."
         ]
       ],
       "eye": [
@@ -6133,7 +6547,21 @@
       ],
       "pull": [],
       "routes": [],
-      "optional": 1
+      "optional": 1,
+      "away": [
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187
+      ]
     }
   ],
   "brick": 92,
@@ -6151,10 +6579,10 @@
       "3": "gyro"
     },
     "summary": [
-      "The same kind of linkage gives the Walker a nearly straight step and this rider a nearly circular hand path.",
-      "Samme type ledd gir gåmaskinen et nesten rett skritt og førerens hånd en nesten rund bane.",
-      "Та же схема рычагов у стопохода даёт почти прямой шаг, а здесь рука движется почти по кругу.",
-      "Das gleiche Gelenkprinzip führt den Fuß des Läufers fast gerade und die Hand der Figur fast im Kreis."
+      "The Walker uses this linkage for a nearly straight step. Here the hand traces a rounded triangle.",
+      "Gåmaskinen bruker dette leddet til et nesten rett skritt. Her tegner hånden en trekant med runde hjørner.",
+      "У стопохода такой механизм даёт почти прямой шаг. Здесь рука описывает треугольник со скруглёнными углами.",
+      "Beim Läufer führt das Gelenk zu einem fast geraden Schritt. Hier zeichnet die Hand ein abgerundetes Dreieck."
     ],
     "use": [
       [
@@ -6176,16 +6604,16 @@
         "Die lange graue Strebe bleibt fest. Die kurze rote Kurbel dreht die Hand und beugt den Ellbogen. Das Rad dreht sich andersherum."
       ],
       [
-        "The eyes on 2 face forward. From the seat, C is the left arm and B the right. Start with both black wheel cranks pointing forward. Check direction with the wheels raised first.",
-        "Øynene på 2 ser fram. Sett fra setet er C venstre arm og B høyre. Start med begge svarte hjulsveivene rett fram. Sjekk retningen først med hjulene løftet.",
-        "Глаза на порту 2 смотрят вперёд. С места водителя C слева, B справа. Оба чёрных кривошипа колёс направьте вперёд. Сначала проверьте направление на весу.",
-        "Die Augen an 2 sehen nach vorn. Vom Sitz aus ist C links und B rechts. Richte beide schwarzen Radkurbeln nach vorn. Prüfe zuerst mit angehobenen Rädern die Richtung."
+        "Eyes on 2, gyro on 3. From the seat C drives the left arm, B the right. Use both guides at 123–130 before each run. Remove them before powering up. Check direction with the wheels raised first.",
+        "Øyne på 2 og gyro på 3. Fra setet driver C venstre arm og B høyre. Bruk begge støttene i 123–130 før hver tur. Fjern dem før du slår på. Prøv retningen med løftede hjul først.",
+        "Глаза на 2, гиродатчик на 3. Со стороны седока C ведёт левую руку, B правую. Перед каждым пуском проверьте обе опоры по шагам 123–130. Уберите их до включения. Сначала проверьте направление на весу.",
+        "Augen an 2, Kreisel an 3. Vom Sitz aus bewegt C den linken Arm, B den rechten. Nutze beide Lehren in 123–130 vor jeder Fahrt. Entferne sie vor dem Einschalten. Prüfe zuerst die Richtung mit angehobenen Rädern."
       ],
       [
-        "Charge in place below ports 1–4. To change the pack or six AA cells lift off the EV3 as in steps 121–122.",
-        "Lad under port 1–4 uten å ta av EV3. Løft av EV3 som i trinn 121–122 for å bytte pakken eller seks AA-batterier.",
-        "Заряжайте через гнездо под портами 1–4. Для замены аккумулятора или шести батареек AA снимите EV3 по шагам 121–122.",
-        "Lade unter den Anschlüssen 1–4 direkt am Modell. Zum Wechseln des Akkus oder der sechs AA-Zellen hebe den EV3 wie in Schritt 121–122 ab."
+        "Charge in place below ports 1–4. To change the pack or six AA cells lift off the EV3 as in steps 132–133.",
+        "Lad under port 1–4 uten å ta av EV3. Løft av EV3 som i trinn 132–133 for å bytte pakken eller seks AA-batterier.",
+        "Заряжайте через гнездо под портами 1–4. Для замены аккумулятора или шести батареек AA снимите EV3 по шагам 132–133.",
+        "Lade unter den Anschlüssen 1–4 direkt am Modell. Zum Wechseln des Akkus oder der sechs AA-Zellen hebe den EV3 wie in Schritt 132–133 ab."
       ],
       [
         "Download drive.py under Model files at the bottom of the page. In Brick Studio choose Open code.",

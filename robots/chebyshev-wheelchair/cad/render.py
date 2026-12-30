@@ -33,9 +33,17 @@ def extras(kind):
     from assembly import shift
     if kind=='lift':
         a,c,m=parts[92]
-        rest=[(*parts[k],False) for k in parts if k!=92]
+        rest=[(*parts[k],False) for k in parts if k!=92 and k<=175]
         panel=v.trim(v.draw.straight(rest+[(a,c,shift(0,-45,-172)@m,True)],[.77,-.5,-1],1450,1350))
         return v.beside(panel,power_panel(draft/name,m,opening=True))
+    if kind=='unlock':
+        a=[]
+        for k in (131,132,133,134,135,136,137,138,151,152,153,154,155,156,157,158,10,11,49,50,85,21,60,*range(176,188)):
+            p,c,m=parts[k]
+            if k>=184:m=shift(0,-86,0)@m
+            elif k>=176:m=shift(0,94,0)@m
+            a.append((p,c,m,k>=176))
+        return v.trim(v.draw.straight(a,[.24,-.28,1],1350,1040))
     if kind=='lambda':
         items=[(*parts[k],True) for k in step['draw']]
         return v.trim(v.draw.straight(items,[1,-.08,.08],1520,1100))
@@ -55,15 +63,28 @@ for n,f in enumerate(frames,1):
     scene=v.view(f,parts,settings)
     if scene[-1]:missing.append((n,scene[-1]))
     kind=step['id']
-    if kind in ('lift','lambda'):
+    if kind in ('lift','lambda','unlock'):
         image=extras(kind)
     else:
         image=v.draw_step(draft/name,plan,parts,f,settings,scene,False)
     if kind=='remove':
         plan2={**plan,'routes':{k:{**r,'ends':[1]} for k,r in plan['routes'].items()}}
-        image=append_wiring(image,plan2,parts,['B','C','2'],[],unplug=True)
+        image=append_wiring(image,plan2,parts,['3','2','B','C'],[],unplug=True)
     if step["id"].startswith("lead-"):
         image=append_wiring(image,plan,parts,[step["routes"][-1]],None)
+    if kind=='index':
+        # The ball sits 3 mm above the floor through the keying operation.
+        shim=[]
+        pts=[[x,y,z] for x in [-55,55] for y in [62.5,70] for z in [-360,-280]]
+        for a,b,c,g in [(0,1,3,2),(4,6,7,5),(0,4,5,1),(2,3,7,6),(0,2,6,4),(1,5,7,3)]:
+            shim+=[[pts[a],pts[b],pts[c]],[pts[a],pts[c],pts[g]]]
+        v.draw.TUBE['shim.dat']=(np.array(shim),np.full(len(shim),16))
+        panel=[(*parts[k],k>=176 or k in (136,156)) for k in (10,11,28,49,50,67,88,89,90,91,25,64,171,172,131,132,133,134,135,136,137,138,151,152,153,154,155,156,157,158,*range(176,184))]
+        panel+=[('shim',14,np.eye(4),True)]
+        image=v.stack(image,v.framed(v.trim(v.draw.straight(panel,[1,.015,.045],1250,540))))
+    if kind=='lock':
+        detail=[(*parts[k],k in (185,187)) for k in [151,155,156,157,158,177,180,181,183,185,187]]
+        image=v.stack(image,v.framed(v.trim(v.draw.straight(detail,[1,-.02,.10],980,580))))
     image.save(draft/name)
     save(image,str(n))
 write(draft/'reader.json',dict(kit='45544',steps=trays))
