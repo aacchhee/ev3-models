@@ -795,10 +795,10 @@
   },
   {
    "text": [
-    "Bring the head to the motor. Mesh the gears gently. Place the blue pins beside the red axles.\nHold both sides until the short links are on.",
-    "Før hodet mot motoren. La tannhjulene gripe forsiktig inn i hverandre. Plasser de blå pinnene ved siden av de røde akslingene.\nHold begge sider til de korte koblingene er på plass.",
-    "Подведите голову к мотору. Осторожно введите шестерни в зацепление. Совместите синие штифты с соседними красными осями в один ряд.\nПридерживайте обе стороны до установки коротких соединителей.",
-    "Führe den Kopf zum Motor. Lass die Zahnräder vorsichtig ineinandergreifen. Lege die blauen Stifte neben die roten Achsen.\nHalte beide Seiten fest, bis die kurzen Verbinder sitzen."
+    "Mesh the gears gently.\nLine up each blue pin beside a red axle.\nHold both sides until you fit the short links in step 75.",
+    "Før tannhjulene forsiktig i inngrep.\nPlasser hver blå pinne ved siden av en rød aksling.\nHold begge sider til de korte koblingene er på plass i trinn 75.",
+    "Осторожно введите шестерни в зацепление.\nРасположите каждый синий штифт рядом с красной осью.\nПридерживайте обе стороны, пока не установите короткие соединители на шаге 75.",
+    "Bringe die Zahnräder vorsichtig in Eingriff.\nRichte jeden blauen Stift neben einer roten Achse aus.\nHalte beide Seiten fest, bis die kurzen Verbinder in Schritt 75 sitzen."
    ],
    "parts": "",
    "page": 5
@@ -2007,10 +2007,10 @@
   },
   {
    "text": [
-    "Click a 25 cm cable into the medium motor from below.\nPass the plug up between the rails on the head side of the front 5L beam. Keep it clear of the pins.\nColours show the routes of the black cables.",
-    "Klikk en 25 cm kabel inn i den mellomstore motoren nedenfra.\nFør pluggen opp mellom skinnene på den siden av den fremre 5L-bjelken som vender mot hodet. Hold den unna pinnene.\nFargene viser hvor de svarte kablene går.",
-    "Снизу подключите кабель 25 см к среднему мотору.\nПроведите штекер вверх между направляющими со стороны головы перед передней балкой 5L. Отведите его от штифтов.\nЦветами показаны пути чёрных кабелей.",
-    "Stecke von unten ein 25 cm langes Kabel in den mittleren Motor.\nFühre den Stecker zwischen den Schienen auf der Kopfseite des vorderen 5L-Balkens nach oben. Halte ihn von den Stiften fern.\nDie Farben zeigen den Verlauf der schwarzen Kabel."
+    "Click a 25 cm cable into the medium motor from below.\nPass the plug up between the rails on the head side of the front 5L beam. Keep it clear of the pins.\nColours show the routes of the black cables. Leave the hidden parts in place.",
+    "Klikk en 25 cm kabel inn i den mellomstore motoren nedenfra.\nFør pluggen opp mellom skinnene på den siden av den fremre 5L-bjelken som vender mot hodet. Hold den unna pinnene.\nFargene viser hvor de svarte kablene går. La de skjulte delene sitte på.",
+    "Снизу подключите кабель 25 см к среднему мотору.\nПроведите штекер вверх между направляющими со стороны головы перед передней балкой 5L. Отведите его от штифтов.\nЦветами показаны пути чёрных кабелей. Не снимайте скрытые на рисунке детали.",
+    "Stecke von unten ein 25 cm langes Kabel in den mittleren Motor.\nFühre den Stecker zwischen den Schienen auf der Kopfseite des vorderen 5L-Balkens nach oben. Halte ihn von den Stiften fern.\nDie Farben zeigen den Verlauf der schwarzen Kabel. Lass die ausgeblendeten Teile am Modell."
    ],
    "parts": "11145-0:1",
    "page": 51,

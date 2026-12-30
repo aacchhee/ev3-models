@@ -1750,23 +1750,27 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **EN**
 
-1. Bring the head to the motor. Mesh the gears gently. Place the blue pins beside the red axles.
-2. Hold both sides until the short links are on.
+1. Mesh the gears gently.
+2. Line up each blue pin beside a red axle.
+3. Hold both sides until you fit the short links in step 75.
 
 **NB**
 
-1. Før hodet mot motoren. La tannhjulene gripe forsiktig inn i hverandre. Plasser de blå pinnene ved siden av de røde akslingene.
-2. Hold begge sider til de korte koblingene er på plass.
+1. Før tannhjulene forsiktig i inngrep.
+2. Plasser hver blå pinne ved siden av en rød aksling.
+3. Hold begge sider til de korte koblingene er på plass i trinn 75.
 
 **RU**
 
-1. Подведите голову к мотору. Осторожно введите шестерни в зацепление. Совместите синие штифты с соседними красными осями в один ряд.
-2. Придерживайте обе стороны до установки коротких соединителей.
+1. Осторожно введите шестерни в зацепление.
+2. Расположите каждый синий штифт рядом с красной осью.
+3. Придерживайте обе стороны, пока не установите короткие соединители на шаге 75.
 
 **DE**
 
-1. Führe den Kopf zum Motor. Lass die Zahnräder vorsichtig ineinandergreifen. Lege die blauen Stifte neben die roten Achsen.
-2. Halte beide Seiten fest, bis die kurzen Verbinder sitzen.
+1. Bringe die Zahnräder vorsichtig in Eingriff.
+2. Richte jeden blauen Stift neben einer roten Achse aus.
+3. Halte beide Seiten fest, bis die kurzen Verbinder in Schritt 75 sitzen.
 
 ### 75
 
@@ -4374,25 +4378,25 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 1. Click a 25 cm cable into the medium motor from below.
 2. Pass the plug up between the rails on the head side of the front 5L beam. Keep it clear of the pins.
-3. Colours show the routes of the black cables.
+3. Colours show the routes of the black cables. Leave the hidden parts in place.
 
 **NB**
 
 1. Klikk en 25 cm kabel inn i den mellomstore motoren nedenfra.
 2. Før pluggen opp mellom skinnene på den siden av den fremre 5L-bjelken som vender mot hodet. Hold den unna pinnene.
-3. Fargene viser hvor de svarte kablene går.
+3. Fargene viser hvor de svarte kablene går. La de skjulte delene sitte på.
 
 **RU**
 
 1. Снизу подключите кабель 25 см к среднему мотору.
 2. Проведите штекер вверх между направляющими со стороны головы перед передней балкой 5L. Отведите его от штифтов.
-3. Цветами показаны пути чёрных кабелей.
+3. Цветами показаны пути чёрных кабелей. Не снимайте скрытые на рисунке детали.
 
 **DE**
 
 1. Stecke von unten ein 25 cm langes Kabel in den mittleren Motor.
 2. Führe den Stecker zwischen den Schienen auf der Kopfseite des vorderen 5L-Balkens nach oben. Halte ihn von den Stiften fern.
-3. Die Farben zeigen den Verlauf der schwarzen Kabel.
+3. Die Farben zeigen den Verlauf der schwarzen Kabel. Lass die ausgeblendeten Teile am Modell.
 
 ### 192
 
