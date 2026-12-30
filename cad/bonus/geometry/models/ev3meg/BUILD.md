@@ -306,13 +306,13 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 [PDF 19](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=19) · 2 × `2780:0` · 1 × `32523:0` · 1 × `60484:0` · 1 × `6558:1`
 
-**EN** · Push two black pins into a 3L beam. Push a long blue pin into its third hole from the same side, long end first. Press the T-beam onto all three pins.
+**EN** · Push two black pins into a 3L beam. Push a long blue pin into its third hole from the same side, long end first. Press the T-beam onto the two black pins only. Leave both ends of the blue pin free.
 
-**NB** · Skyv to svarte pinner inn i en 3L-bjelke. Skyv en lang blå pinne inn i det tredje hullet fra samme side, den lange enden først. Trykk T-bjelken på alle tre pinnene.
+**NB** · Skyv to svarte pinner inn i en 3L-bjelke. Skyv en lang blå pinne inn i det tredje hullet fra samme side, den lange enden først. Trykk T-bjelken bare på de to svarte pinnene. La begge endene på den blå pinnen være fri.
 
-**RU** · Вставьте два чёрных штифта в балку 3L. В третье отверстие вставьте с той же стороны длинный синий штифт длинным концом. Наденьте Т-образную балку на все три штифта.
+**RU** · Вставьте два чёрных штифта в балку 3L. В третье отверстие вставьте с той же стороны длинный синий штифт длинным концом. Наденьте Т-образную балку только на два чёрных штифта. Оставьте оба конца синего штифта свободными.
 
-**DE** · Stecke zwei schwarze Stifte in einen 3L-Träger. Stecke von derselben Seite einen langen blauen Stift in das dritte Loch, langes Ende zuerst. Drücke den T-Balken auf alle drei Stifte.
+**DE** · Stecke zwei schwarze Stifte in einen 3L-Träger. Stecke von derselben Seite einen langen blauen Stift in das dritte Loch, langes Ende zuerst. Drücke den T-Balken nur auf die beiden schwarzen Stifte. Lass beide Enden des blauen Stifts frei.
 
 ![EV3MEG · 20](steps/ev3meg-20.png)
 
@@ -826,13 +826,13 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 [PDF 41](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=41) · 2 × `2780:0` · 1 × `32523:0` · 1 × `60484:0` · 1 × `6558:1`
 
-**EN** · Push two black pins into a 3L beam. Push a long blue pin into its third hole from the same side, long end first. Press the T-beam onto all three pins.
+**EN** · Push two black pins into a 3L beam. Push a long blue pin into its third hole from the same side, long end first. Press the T-beam onto the two black pins only. Leave both ends of the blue pin free.
 
-**NB** · Skyv to svarte pinner inn i en 3L-bjelke. Skyv en lang blå pinne inn i det tredje hullet fra samme side, den lange enden først. Trykk T-bjelken på alle tre pinnene.
+**NB** · Skyv to svarte pinner inn i en 3L-bjelke. Skyv en lang blå pinne inn i det tredje hullet fra samme side, den lange enden først. Trykk T-bjelken bare på de to svarte pinnene. La begge endene på den blå pinnen være fri.
 
-**RU** · Вставьте два чёрных штифта в балку 3L. В третье отверстие вставьте с той же стороны длинный синий штифт длинным концом. Наденьте Т-образную балку на все три штифта.
+**RU** · Вставьте два чёрных штифта в балку 3L. В третье отверстие вставьте с той же стороны длинный синий штифт длинным концом. Наденьте Т-образную балку только на два чёрных штифта. Оставьте оба конца синего штифта свободными.
 
-**DE** · Stecke zwei schwarze Stifte in einen 3L-Träger. Stecke von derselben Seite einen langen blauen Stift in das dritte Loch, langes Ende zuerst. Drücke den T-Balken auf alle drei Stifte.
+**DE** · Stecke zwei schwarze Stifte in einen 3L-Träger. Stecke von derselben Seite einen langen blauen Stift in das dritte Loch, langes Ende zuerst. Drücke den T-Balken nur auf die beiden schwarzen Stifte. Lass beide Enden des blauen Stifts frei.
 
 ![EV3MEG · 53](steps/ev3meg-53.png)
 

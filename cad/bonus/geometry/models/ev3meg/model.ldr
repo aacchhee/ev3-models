@@ -136,7 +136,7 @@
 0 !BRICKSTUDIO ID 47
 1 4 100 -200 0 1 0 0 0 -1 0 0 0 -1 6536.dat
 0 STEP
-0 // 20 | PDF 19-19 | Push two black pins into a 3L beam. Push a long blue pin into its third hole from the same side, long end first. Press the T-beam onto all three pins.
+0 // 20 | PDF 19-19 | Push two black pins into a 3L beam. Push a long blue pin into its third hole from the same side, long end first. Press the T-beam onto the two black pins only. Leave both ends of the blue pin free.
 0 !BRICKSTUDIO ID 48
 1 0 100 -244.185545 19.557127 0 1 0 -0.977856 0 -0.209277 -0.209277 0 0.977856 32523.dat
 0 !BRICKSTUDIO ID 49
@@ -334,7 +334,7 @@
 0 !BRICKSTUDIO ID 113
 1 4 -100 -200 0 1 0 0 0 -1 0 0 0 -1 6536.dat
 0 STEP
-0 // 53 | PDF 41-41 | Push two black pins into a 3L beam. Push a long blue pin into its third hole from the same side, long end first. Press the T-beam onto all three pins.
+0 // 53 | PDF 41-41 | Push two black pins into a 3L beam. Push a long blue pin into its third hole from the same side, long end first. Press the T-beam onto the two black pins only. Leave both ends of the blue pin free.
 0 !BRICKSTUDIO ID 114
 1 0 -100 -244.185545 19.557127 0 1 0 -0.977856 0 -0.209277 -0.209277 0 0.977856 32523.dat
 0 !BRICKSTUDIO ID 115

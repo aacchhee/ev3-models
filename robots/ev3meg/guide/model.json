@@ -196,10 +196,10 @@
   },
   {
    "text": [
-    "Push two black pins into a 3L beam.\nPush a long blue pin into its third hole from the same side, long end first.\nPress the T-beam onto all three pins.",
-    "Skyv to svarte pinner inn i en 3L-bjelke.\nSkyv en lang blå pinne inn i det tredje hullet fra samme side, den lange enden først.\nTrykk T-bjelken på alle tre pinnene.",
-    "Вставьте два чёрных штифта в балку 3L.\nВ третье отверстие вставьте с той же стороны длинный синий штифт длинным концом.\nНаденьте Т-образную балку на все три штифта.",
-    "Stecke zwei schwarze Stifte in einen 3L-Träger.\nStecke von derselben Seite einen langen blauen Stift in das dritte Loch, langes Ende zuerst.\nDrücke den T-Balken auf alle drei Stifte."
+    "Push two black pins into a 3L beam.\nPush a long blue pin into its third hole from the same side, long end first.\nPress the T-beam onto the two black pins only. Leave both ends of the blue pin free.",
+    "Skyv to svarte pinner inn i en 3L-bjelke.\nSkyv en lang blå pinne inn i det tredje hullet fra samme side, den lange enden først.\nTrykk T-bjelken bare på de to svarte pinnene. La begge endene på den blå pinnen være fri.",
+    "Вставьте два чёрных штифта в балку 3L.\nВ третье отверстие вставьте с той же стороны длинный синий штифт длинным концом.\nНаденьте Т-образную балку только на два чёрных штифта. Оставьте оба конца синего штифта свободными.",
+    "Stecke zwei schwarze Stifte in einen 3L-Träger.\nStecke von derselben Seite einen langen blauen Stift in das dritte Loch, langes Ende zuerst.\nDrücke den T-Balken nur auf die beiden schwarzen Stifte. Lass beide Enden des blauen Stifts frei."
    ],
    "parts": "2780-0:2 32523-0:1 60484-0:1 6558-1:1"
   },
@@ -514,10 +514,10 @@
   },
   {
    "text": [
-    "Push two black pins into a 3L beam.\nPush a long blue pin into its third hole from the same side, long end first.\nPress the T-beam onto all three pins.",
-    "Skyv to svarte pinner inn i en 3L-bjelke.\nSkyv en lang blå pinne inn i det tredje hullet fra samme side, den lange enden først.\nTrykk T-bjelken på alle tre pinnene.",
-    "Вставьте два чёрных штифта в балку 3L.\nВ третье отверстие вставьте с той же стороны длинный синий штифт длинным концом.\nНаденьте Т-образную балку на все три штифта.",
-    "Stecke zwei schwarze Stifte in einen 3L-Träger.\nStecke von derselben Seite einen langen blauen Stift in das dritte Loch, langes Ende zuerst.\nDrücke den T-Balken auf alle drei Stifte."
+    "Push two black pins into a 3L beam.\nPush a long blue pin into its third hole from the same side, long end first.\nPress the T-beam onto the two black pins only. Leave both ends of the blue pin free.",
+    "Skyv to svarte pinner inn i en 3L-bjelke.\nSkyv en lang blå pinne inn i det tredje hullet fra samme side, den lange enden først.\nTrykk T-bjelken bare på de to svarte pinnene. La begge endene på den blå pinnen være fri.",
+    "Вставьте два чёрных штифта в балку 3L.\nВ третье отверстие вставьте с той же стороны длинный синий штифт длинным концом.\nНаденьте Т-образную балку только на два чёрных штифта. Оставьте оба конца синего штифта свободными.",
+    "Stecke zwei schwarze Stifte in einen 3L-Träger.\nStecke von derselben Seite einen langen blauen Stift in das dritte Loch, langes Ende zuerst.\nDrücke den T-Balken nur auf die beiden schwarzen Stifte. Lass beide Enden des blauen Stifts frei."
    ],
    "parts": "2780-0:2 32523-0:1 60484-0:1 6558-1:1"
   },
