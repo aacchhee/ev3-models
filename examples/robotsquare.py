@@ -117,20 +117,16 @@ def wack3m(robot):
 
 @brick_lesson(robot=Sh3llGame)
 def sh3ll_game(robot):
-    """Track a virtual ball starting at the left. Try a pair of empty swaps."""
+    """Empty bars only. The CSV predicts which place a cup from the left would reach."""
     if robot.button(2):
-        position = 1
-        robot.log(position)
+        predicted = 1
+        robot.log(predicted)
         robot.swap_left()
-        position = 2
-        robot.log(position)
+        predicted = 2
+        robot.log(predicted)
         robot.swap_right()
-        position = 3
-        robot.log(position)
-        robot.wait(0.3)
-        if robot.button(4):
-            robot.show("Found", position)
-        else:
-            robot.show("Right", position)
+        predicted = 3
+        robot.log(predicted)
+        robot.show("Predicted", predicted)
     else:
-        robot.show("Start on left")
+        robot.show("Clear the bars")

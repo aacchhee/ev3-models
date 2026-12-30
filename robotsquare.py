@@ -1,5 +1,7 @@
 """Twelve LEGO 31313 bonus builds in Robotsquare's collection."""
 
+from types import MappingProxyType
+
 from model_base import BASE, Mechanism, Model, rock, travel
 from robot import Robot, command
 
@@ -142,17 +144,28 @@ class Wack3m(Mechanism):
 
 
 class Sh3llGame(Mechanism):
+    """Empty setup checks. See robots/sh3ll-game/shuffle.py for the supervised game."""
+
+    roles = MappingProxyType(dict(lift="A", left_bar="B", right_bar="C", touch=1, infrared=4))
+
+    def _index(self, port):
+        # The cup trails the bar by about 57 degrees. Back away to park parallel.
+        self.motor(port, degrees=237, speed=8)
+        self.wait(0.2)
+        self.motor(port, degrees=57, speed=-8)
+        self.wait(0.25)
+
     @command
     def swap_left(self):
-        self.motor("B", degrees=180, speed=15)
+        self._index(self.roles["left_bar"])
 
     @command
     def swap_right(self):
-        self.motor("C", degrees=180, speed=15)
+        self._index(self.roles["right_bar"])
 
     @command
     def try_lift(self):
-        rock(self, "A", 15)
+        rock(self, self.roles["lift"], 15)
 
 
 class El3ctricGuitar(Mechanism):

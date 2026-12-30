@@ -71,7 +71,7 @@ DEMOS = {
     "plott3r": Demo(sq.plott3r, BONUS, "Check three empty axes", buttons=(2,)),
     "wack3m": Demo(sq.wack3m, BONUS, "One center paddle and a simulated hit",
                    {1: (16, (0, 100)), **ir((80,))}, (2,)),
-    "sh3ll-game": Demo(sq.sh3ll_game, BONUS, "Trace a virtual ball through two swaps", buttons=(2, 4)),
+    "sh3ll-game": Demo(sq.sh3ll_game, BONUS, "Index the empty bars and log a prediction", buttons=(2,)),
     "enterprise": Demo(community.enterprise, ENTERPRISE, "Home base, half a rotation out and back"),
     "discovery": Demo(community.discovery, DISCOVERY, "Core base, half a rotation out and back"),
     "enterprise-range": Demo(community.enterprise_range, ENTERPRISE, "Approach using infrared proximity",
