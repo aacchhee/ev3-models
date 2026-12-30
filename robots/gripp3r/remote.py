@@ -8,14 +8,14 @@ def lesson(robot: ClassroomRobot):
     CLAW = "A"
     TOUCH = 1
     EYES = 4
+    robot.wheels(LEFT, RIGHT)
     if LEFT == RIGHT or CLAW == LEFT or CLAW == RIGHT or TOUCH == EYES:
         robot.stop("exit program")
     # Set 74 mm with the power off. Approach this mark from the open side.
     # A positive turn closes both jaws. Use the practice sleeve in PYTHON.md.
-    robot.wheels(LEFT, RIGHT)
     robot.led("orange")
     robot.write("74 mm / keys off", 1)
-    robot.write("Centre: stop", 2)
+    robot.write("Hold Centre: stop", 2)
     robot.wait_button("center", "released")
     robot.reset_degrees(CLAW)
     robot.reset_timer()

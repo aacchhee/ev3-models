@@ -40,6 +40,22 @@ class GripperProgramTests(TestCase):
         return self.program.simulate({'remote4': drive, 'remote_4_4': claw, 'touch1': touch,
                                       'button0': [[0, 0], [stop, CENTRE]]}, seconds=seconds)
 
+    def test_remap_all_motors_without_phantom_wheel_ports(self):
+        from itertools import permutations
+        text = (ROOT/'robots/gripp3r/remote.py').read_text()
+        for left, right, claw in permutations('ABCD', 3):
+            code = text.replace('LEFT = "B"', f'LEFT = "{left}"')
+            code = code.replace('RIGHT = "C"', f'RIGHT = "{right}"')
+            code = code.replace('CLAW = "A"', f'CLAW = "{claw}"')
+            code = code.replace('TOUCH = 1', 'TOUCH = 3').replace('EYES = 4', 'EYES = 2')
+            p = Lesson(from_python(code, wrapper_module='studio'))
+            _, ports = p.robot().compile_with_ports()
+            found = dict.fromkeys('ABCD1234', 126)
+            found.update({left: 7, right: 7, claw: 8, '3': 16, '2': 33})
+            self.assertIsNone(ports.mismatch(found))
+            for device in (left, right, claw, '3', '2'):
+                self.assertIsNotNone(ports.mismatch({**found, device: 126}))
+
     def test_no_motion_with_a_shared_socket(self):
         text = (ROOT/'robots/gripp3r/remote.py').read_text()
         for src, dst in [('CLAW = "A"', 'CLAW = "B"'), ('CLAW = "A"', 'CLAW = "C"'),
