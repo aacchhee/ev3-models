@@ -8,7 +8,7 @@
  "steps": [
   {
    "id": "release",
-   "image": "guide/194.webp",
+   "image": "guide/196.webp",
    "text": [
     "Switch off the EV3. Press each latch and unplug the leads at the EV3.",
     "Slå av EV3-en. Trykk på låsene og trekk ut kablene på EV3-en.",
@@ -18,7 +18,7 @@
   },
   {
    "id": "lift-off",
-   "image": "guide/195.webp",
+   "image": "guide/197.webp",
    "text": [
     "Hold the plugs clear. Lift the EV3 off all four blue pins.",
     "Hold pluggene unna. Løft EV3-en av alle fire blå pinner.",
@@ -28,7 +28,7 @@
   },
   {
    "id": "lid",
-   "image": "guide/196.webp",
+   "image": "guide/198.webp",
    "text": [
     "Press both tabs and lift off the lid. Replace all six AA cells.\nClose the lid and put everything back in reverse order.",
     "Trykk på begge tappene og løft av lokket. Bytt alle seks AA-batteriene.\nLukk lokket og sett alt tilbake i motsatt rekkefølge.",

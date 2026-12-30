@@ -568,79 +568,75 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 ### 23
 
-1 × ![64178-71](../../studio/guides/own/parts/64178-71.webp)　2 × ![6558-1](../../studio/guides/own/parts/6558-1.webp)
+1 × ![95658-15](../../studio/guides/own/parts/95658-15.webp)　1 × ![41239-0](../../studio/guides/own/parts/41239-0.webp)
 
 ![23](guide/23.webp)
 
-![23](guide/23-d.webp)
-
 **EN**
 
-1. Push the long ends in first, up to the collars.
+1. Slide a black 13L rail between the lugs of a large motor. Align its first three holes with the lug holes. The red hub stays on the motor.
 
 **NB**
 
-1. Skyv inn de lange endene først, helt til ringene.
+1. Skyv en svart 13L-bjelke mellom festene på en stor motor. Rett inn de tre første hullene etter festehullene. Det røde navet blir på motoren.
 
 **RU**
 
-1. Вставьте длинные концы до упора в буртики.
+1. Заведите чёрную балку 13L между ушками большого мотора. Совместите первые три отверстия с отверстиями ушек. Красную ступицу оставьте на моторе.
 
 **DE**
 
-1. Schiebe die langen Enden zuerst bis zu den Ringen hinein.
+1. Schiebe einen schwarzen 13L-Balken zwischen die Laschen eines großen Motors. Richte die ersten drei Löcher an den Laschen aus. Die rote Nabe bleibt am Motor.
 
 ### 24
 
-2 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
+2 × ![32054-4](../../studio/guides/own/parts/32054-4.webp)
 
 ![24](guide/24.webp)
 
+![24](guide/24-d.webp)
+
 **EN**
 
-1. Press in the black pins.
+1. Push two red bush pins from inside through the lug and into rail holes 1 and 3. Seat both bushes against the lug.
 
 **NB**
 
-1. Trykk inn de svarte pinnene.
+1. Skyv to røde pinner med bøssing innenfra gjennom festet og inn i hull 1 og 3 i bjelken. Trykk begge bøssingene inntil festet.
 
 **RU**
 
-1. Вставьте чёрные штифты.
+1. Изнутри проведите два красных штифта со втулкой через ушко в отверстия 1 и 3 балки. Прижмите втулки к ушку.
 
 **DE**
 
-1. Drücke die schwarzen Stifte ein.
+1. Drücke zwei rote Buchsenstifte von innen durch die Lasche in Loch 1 und 3 des Balkens. Beide Buchsen liegen an der Lasche.
 
 ### 25
 
-1 × ![32198a-19](../../studio/guides/own/parts/32198a-19.webp)
+1 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
 
 ![25](guide/25.webp)
 
 **EN**
 
-1. Hold the 20-tooth gear between the middle holes of the frame. Turn the teeth towards the centre of the frame.
-2. Leave half a hole between its flat back and the frame.
+1. Put a black pin five holes from the free end, counting the end as 1.
 
 **NB**
 
-1. Hold tannhjulet med 20 tenner mellom de midterste hullene i rammen. Vend tennene mot midten av rammen.
-2. La det være et halvt hull mellom den flate baksiden og rammen.
+1. Sett en svart pinne i femte hull fra den frie enden.
 
 **RU**
 
-1. Держите шестерню с 20 зубьями между средними отверстиями рамы. Направьте зубья к центру рамы.
-2. Оставьте между плоской стороной шестерни и рамой зазор в половину деления.
+1. Вставьте чёрный штифт в пятое отверстие от свободного конца, считая крайнее первым.
 
 **DE**
 
-1. Halte das Zahnrad mit 20 Zähnen zwischen die mittleren Löcher des Rahmens. Die Zähne zeigen zur Rahmenmitte.
-2. Lass eine halbe Lochbreite Platz zwischen der flachen Rückseite und dem Rahmen.
+1. Setze einen schwarzen Stift in das fünfte Loch vom freien Ende.
 
 ### 26
 
-1 × ![60485-71](../../studio/guides/own/parts/60485-71.webp)
+2 × ![32073-71](../../studio/guides/own/parts/32073-71.webp)
 
 ![26](guide/26.webp)
 
@@ -648,23 +644,23 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **EN**
 
-1. Slide the 9L axle through the middle holes and the gear. Leave two holes on each side.
+1. Push one 5L axle into each red socket.
 
 **NB**
 
-1. Skyv 9L-akslingen gjennom de midterste hullene og tannhjulet. La to hull stikke ut på hver side.
+1. Skyv en 5L-aksel inn i hver røde hylse.
 
 **RU**
 
-1. Проденьте ось 9L через средние отверстия и шестерню. Оставьте с каждой стороны по два деления.
+1. Вставьте по оси 5L в каждую красную втулку.
 
 **DE**
 
-1. Schiebe die 9L-Achse durch die mittleren Löcher und das Zahnrad. Lass auf jeder Seite zwei Lochbreiten herausragen.
+1. Stecke in jede rote Buchse eine 5L-Achse.
 
 ### 27
 
-2 × ![32316-0](../../studio/guides/own/parts/32316-0.webp)
+1 × ![6536-4](../../studio/guides/own/parts/6536-4.webp)
 
 ![27](guide/27.webp)
 
@@ -672,27 +668,23 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **EN**
 
-1. On each side, slide hole 2 of a black 5L beam onto the axle. Point the longer ends towards the motor as shown.
-2. Leave one hole of axle on each side.
+1. Centre the red block on the axle nearest the hub. Turn the round hole upwards.
 
 **NB**
 
-1. Skyv hull 2 på en svart 5L-bjelke inn på akslingen på hver side. Rett de lange endene mot motoren som vist.
-2. La ett hull av akslingen stikke ut på hver side.
+1. Midtstill den røde klossen på akselen nærmest navet. Vend rundhullet opp.
 
 **RU**
 
-1. С каждой стороны наденьте чёрную балку 5L вторым отверстием на ось. Направьте длинные концы к мотору, как на рисунке.
-2. Оставьте по одному делению оси с каждой стороны.
+1. Поместите красный блок в центр ближней к ступице оси. Поверните круглое отверстие вверх.
 
 **DE**
 
-1. Stecke auf jeder Seite einen schwarzen 5L-Balken mit dem zweiten Loch auf die Achse. Die längeren Enden zeigen wie im Bild zum Motor.
-2. Lass auf jeder Seite eine Lochbreite der Achse herausragen.
+1. Schiebe den roten Verbinder in die Mitte der Achse an der Nabe. Drehe das Rundloch nach oben.
 
 ### 28
 
-2 × ![6536-4](../../studio/guides/own/parts/6536-4.webp)
+1 × ![32525-4](../../studio/guides/own/parts/32525-4.webp)　1 × ![32209-72](../../studio/guides/own/parts/32209-72.webp)
 
 ![28](guide/28.webp)
 
@@ -700,197 +692,27 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **EN**
 
-1. Point the round holes towards the black pins. Slide the blocks onto the axle until flush.
-2. The 5L beams must still swing freely.
+1. Insert the long end of a 5.5L stop axle through hole 2 of a red 11L beam from outside. Seat the collar in the recess.
 
 **NB**
 
-1. Vend de runde hullene mot de svarte pinnene. Skyv blokkene inn til de flukter med akselenden.
-2. 5L-bjelkene skal fortsatt kunne svinge fritt.
+1. Før den lange enden av en 5,5L-stoppaksel utenfra gjennom hull 2 i en rød 11L-bjelke. Sett kragen i fordypningen.
 
 **RU**
 
-1. Поверните круглые отверстия к чёрным штифтам. Наденьте блоки заподлицо с концами оси.
-2. Балки 5L должны свободно поворачиваться.
+1. Снаружи вставьте длинный конец оси 5,5L с упором во второе отверстие красной балки 11L. Посадите упор в углубление.
 
 **DE**
 
-1. Richte die runden Löcher zu den schwarzen Stiften aus. Schiebe die Verbinder bündig auf die Achsenden.
-2. Die 5L-Balken müssen frei schwenken können.
+1. Schiebe das lange Ende einer 5,5L-Anschlagachse von außen durch Loch 2 eines roten 11L-Balkens. Setze den Kragen in die Vertiefung.
 
 ### 29
 
-2 × ![6558-1](../../studio/guides/own/parts/6558-1.webp)
+1 × ![6558-1](../../studio/guides/own/parts/6558-1.webp)
 
 ![29](guide/29.webp)
 
 ![29](guide/29-d.webp)
-
-**EN**
-
-1. Push the long ends in first, up to the collars.
-
-**NB**
-
-1. Skyv inn de lange endene først, helt til ringene.
-
-**RU**
-
-1. Вставьте длинные концы до упора в буртики.
-
-**DE**
-
-1. Schiebe die langen Enden zuerst bis zu den Ringen hinein.
-
-### 30
-
-2 × ![32526-0](../../studio/guides/own/parts/32526-0.webp)
-
-![30](guide/30.webp)
-
-![30](guide/30-d.webp)
-
-**EN**
-
-1. Press both Ls onto all three pins. Turn their short arms outwards.
-
-**NB**
-
-1. Trykk begge L-ene på alle tre pinnene. Vend de korte armene utover.
-
-**RU**
-
-1. Наденьте каждый уголок на три штифта. Поверните короткие плечи наружу.
-
-**DE**
-
-1. Drücke jeden Winkel auf drei Stifte. Drehe die kurzen Arme nach außen.
-
-### 31
-
-![31](guide/31.webp)
-
-**EN**
-
-1. Slip the 5L beams outside the motor brackets. Mesh the gears gently.
-2. Line up the free end holes with the holes in the brackets. Hold both sides in place.
-
-**NB**
-
-1. Før 5L-bjelkene på utsiden av motorfestene. La tannhjulene gripe forsiktig inn i hverandre.
-2. Rett inn de frie endehullene mot hullene i festene. Hold begge sider på plass.
-
-**RU**
-
-1. Проведите балки 5L снаружи креплений мотора. Осторожно введите шестерни в зацепление.
-2. Совместите свободные крайние отверстия с отверстиями креплений. Придерживайте обе стороны.
-
-**DE**
-
-1. Führe die 5L-Balken außen an den Motorhaltern entlang. Lass die Zahnräder vorsichtig ineinandergreifen.
-2. Richte die freien Endlöcher an den Löchern der Halter aus. Halte beide Seiten fest.
-
-### 32
-
-2 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
-
-![32](guide/32.webp)
-
-**EN**
-
-1. Keep holding the head. On each 5L beam, press a black pin into the second hole from the motor end.
-
-**NB**
-
-1. Hold fortsatt hodet. Trykk en svart pinne inn i hull 2 fra motorenden på hver 5L-bjelke.
-
-**RU**
-
-1. Придерживайте голову. Вставьте чёрный штифт во второе отверстие каждой балки 5L со стороны мотора.
-
-**DE**
-
-1. Halte den Kopf weiter fest. Drücke je einen schwarzen Stift ins zweite Loch jedes 5L-Balkens vom Motor aus.
-
-### 33
-
-2 × ![32140-0](../../studio/guides/own/parts/32140-0.webp)
-
-![33](guide/33.webp)
-
-**EN**
-
-1. Fit the tip of each short arm over the pin. Align the cross hole at the corner with the end hole of the 5L beam.
-
-**NB**
-
-1. Sett spissen av hver korte arm på pinnen. Rett inn krysshullet i hjørnet mot endehullet på 5L-bjelken.
-
-**RU**
-
-1. Наденьте концы коротких плеч на штифты. Совместите крестовое отверстие каждого уголка с крайним отверстием балки 5L.
-
-**DE**
-
-1. Setze die Enden der kurzen Arme auf die Stifte. Richte jedes Kreuzloch in der Ecke am Endloch des 5L-Balkens aus.
-
-### 34
-
-2 × ![4519-71](../../studio/guides/own/parts/4519-71.webp)
-
-![34](guide/34.webp)
-
-![34](guide/34-d.webp)
-
-**EN**
-
-1. Push a grey 3L axle through each corner, the 5L beam and the motor bracket. Stop flush with the corner.
-2. Hold the supports steady. If the gears drag, ease the small gear slightly towards the motor and try again by hand.
-
-**NB**
-
-1. Skyv en grå 3L-aksling gjennom hvert hjørne, 5L-bjelken og motorfestet. Stopp når enden flukter med hjørnet.
-2. Hold støttene i ro. Hvis tannhjulene går tregt, skyv det lille litt mot motoren og prøv igjen for hånd.
-
-**RU**
-
-1. Проденьте серую ось 3L через каждый уголок, балку 5L и крепление мотора. Остановитесь заподлицо с уголком.
-2. Придерживайте опоры. Если шестерни заедают, слегка сдвиньте маленькую к мотору и снова поверните рукой.
-
-**DE**
-
-1. Schiebe je eine graue 3L-Achse durch die Ecke, den 5L-Balken und den Motorhalter. Schließe bündig mit der Ecke ab.
-2. Halte die Stützen fest. Klemmen die Zahnräder, schiebe das kleine etwas zum Motor und drehe erneut von Hand.
-
-### 35
-
-1 × ![32524-0](../../studio/guides/own/parts/32524-0.webp)
-
-![35](guide/35.webp)
-
-**EN**
-
-1. Fit the black 7L crossbar above the rear bridge. Leave one hole free at each end.
-
-**NB**
-
-1. Sett den svarte 7L-tverrbjelken over den bakre broen. La ett hull stå ledig i hver ende.
-
-**RU**
-
-1. Установите чёрную поперечину 7L над задней перемычкой. Оставьте свободными оба крайних отверстия.
-
-**DE**
-
-1. Setze den schwarzen 7L-Querbalken auf die hintere Strebe. An beiden Enden bleibt ein Loch frei.
-
-### 36
-
-1 × ![32271-0](../../studio/guides/own/parts/32271-0.webp)　1 × ![6558-1](../../studio/guides/own/parts/6558-1.webp)
-
-![36](guide/36.webp)
-
-![36](guide/36-d.webp)
 
 **EN**
 
@@ -908,9 +730,165 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 1. Schiebe das lange Ende zuerst bis zum Ring hinein.
 
+### 30
+
+2 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
+
+![30](guide/30.webp)
+
+**EN**
+
+1. Press in the black pins.
+
+**NB**
+
+1. Trykk inn de svarte pinnene.
+
+**RU**
+
+1. Вставьте чёрные штифты.
+
+**DE**
+
+1. Drücke die schwarzen Stifte ein.
+
+### 31
+
+1 × ![42003-4](../../studio/guides/own/parts/42003-4.webp)
+
+![31](guide/31.webp)
+
+**EN**
+
+1. Press the red block onto both pins.
+
+**NB**
+
+1. Trykk den røde klossen på begge pinnene.
+
+**RU**
+
+1. Наденьте красный блок на оба штифта.
+
+**DE**
+
+1. Drücke den roten Verbinder auf beide Stifte.
+
+### 32
+
+![32](guide/32.webp)
+
+![32](guide/32-d.webp)
+
+**EN**
+
+1. Align the hub with the axle. Press the two pins into the motor.
+
+**NB**
+
+1. Rett inn navet mot akselen. Trykk de to pinnene inn i motoren.
+
+**RU**
+
+1. Совместите ступицу с осью. Вставьте оба штифта в мотор.
+
+**DE**
+
+1. Richte die Nabe an der Achse aus. Drücke beide Stifte in den Motor.
+
+### 33
+
+1 × ![32271-0](../../studio/guides/own/parts/32271-0.webp)
+
+![33](guide/33.webp)
+
+![33](guide/33-d.webp)
+
+**EN**
+
+1. Slide the short arm onto the axle. Turn the hub by hand to match the picture.
+
+**NB**
+
+1. Skyv den korte armen på akselen. Drei navet for hånd som vist.
+
+**RU**
+
+1. Наденьте короткое плечо на ось. Поверните ступицу рукой как на рисунке.
+
+**DE**
+
+1. Schiebe den kurzen Arm auf die Achse. Drehe die Nabe von Hand wie gezeigt.
+
+### 34
+
+![34](guide/34.webp)
+
+**EN**
+
+1. Line up the long rail with the blue pin. Press the black pin into the bracket.
+
+**NB**
+
+1. Rett inn den lange bjelken mot den blå pinnen. Trykk den svarte pinnen inn i festet.
+
+**RU**
+
+1. Совместите длинную балку с синим штифтом. Вставьте чёрный штифт в опору.
+
+**DE**
+
+1. Richte den langen Balken am blauen Stift aus. Drücke den schwarzen Stift in die Stütze.
+
+### 35
+
+1 × ![6587-28](../../studio/guides/own/parts/6587-28.webp)
+
+![35](guide/35.webp)
+
+![35](guide/35-d.webp)
+
+**EN**
+
+1. Push the tan axle through the end of the long rail into the small L. Stop at the stud.
+
+**NB**
+
+1. Skyv den lysebrune akselen gjennom enden av bjelken og inn i den lille L-en. Stopp ved knotten.
+
+**RU**
+
+1. Проденьте бежевую ось через конец длинной балки в малый уголок до выступа.
+
+**DE**
+
+1. Schiebe die beige Achse durch das Ende des langen Balkens in den kleinen Winkel. Schiebe sie bis zur Noppe ein.
+
+### 36
+
+1 × ![95658-15](../../studio/guides/own/parts/95658-15.webp)　1 × ![41239-0](../../studio/guides/own/parts/41239-0.webp)
+
+![36](guide/36.webp)
+
+**EN**
+
+1. Slide a black 13L rail between the lugs of a large motor. Align its first three holes with the lug holes. The red hub stays on the motor.
+
+**NB**
+
+1. Skyv en svart 13L-bjelke mellom festene på en stor motor. Rett inn de tre første hullene etter festehullene. Det røde navet blir på motoren.
+
+**RU**
+
+1. Заведите чёрную балку 13L между ушками большого мотора. Совместите первые три отверстия с отверстиями ушек. Красную ступицу оставьте на моторе.
+
+**DE**
+
+1. Schiebe einen schwarzen 13L-Balken zwischen die Laschen eines großen Motors. Richte die ersten drei Löcher an den Laschen aus. Die rote Nabe bleibt am Motor.
+
 ### 37
 
-1 × ![6558-1](../../studio/guides/own/parts/6558-1.webp)
+2 × ![32054-4](../../studio/guides/own/parts/32054-4.webp)
 
 ![37](guide/37.webp)
 
@@ -918,67 +896,69 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **EN**
 
-1. Push the short end of the blue pin in first.
+1. Push two red bush pins from inside through the lug and into rail holes 1 and 3. Seat both bushes against the lug.
 
 **NB**
 
-1. Trykk inn den korte enden av den blå pinnen først.
+1. Skyv to røde pinner med bøssing innenfra gjennom festet og inn i hull 1 og 3 i bjelken. Trykk begge bøssingene inntil festet.
 
 **RU**
 
-1. Вставьте синий штифт коротким концом вперёд.
+1. Изнутри проведите два красных штифта со втулкой через ушко в отверстия 1 и 3 балки. Прижмите втулки к ушку.
 
 **DE**
 
-1. Stecke den blauen Stift mit dem kurzen Ende zuerst ein.
+1. Drücke zwei rote Buchsenstifte von innen durch die Lasche in Loch 1 und 3 des Balkens. Beide Buchsen liegen an der Lasche.
 
 ### 38
 
-1 × ![32271-0](../../studio/guides/own/parts/32271-0.webp)
+1 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
 
 ![38](guide/38.webp)
 
-![38](guide/38-d.webp)
-
 **EN**
 
-1. Press the second bend onto the pins. Match the first bend.
+1. On this side use hole 4 from the free end for the black pin.
 
 **NB**
 
-1. Trykk den andre vinkelbjelken på pinnene. Legg den likt med den første.
+1. På denne siden bruker du hull 4 fra den frie enden til den svarte pinnen.
 
 **RU**
 
-1. Наденьте вторую изогнутую балку на штифты. Совместите сгибы.
+1. С этой стороны вставьте чёрный штифт в четвёртое отверстие от свободного конца.
 
 **DE**
 
-1. Drücke den zweiten Winkelbalken auf die Stifte. Richte beide Knicke gleich aus.
+1. Setze auf dieser Seite den schwarzen Stift ins vierte Loch vom freien Ende.
 
 ### 39
 
+1 × ![32525-4](../../studio/guides/own/parts/32525-4.webp)　1 × ![32209-72](../../studio/guides/own/parts/32209-72.webp)
+
 ![39](guide/39.webp)
+
+![39](guide/39-d.webp)
 
 **EN**
 
-1. Press the rear pin into the last hole of the crossbar.
+1. Insert the long end of a 5.5L stop axle through hole 2 of a red 11L beam from outside. Seat the collar in the recess.
 
 **NB**
 
-1. Trykk den bakerste pinnen inn i det ytterste hullet på tverrbjelken.
+1. Før den lange enden av en 5,5L-stoppaksel utenfra gjennom hull 2 i en rød 11L-bjelke. Sett kragen i fordypningen.
 
 **RU**
 
-1. Вставьте задний штифт в крайнее отверстие поперечной балки.
+1. Снаружи вставьте длинный конец оси 5,5L с упором во второе отверстие красной балки 11L. Посадите упор в углубление.
 
 **DE**
 
-1. Drücke den hinteren Stift ins letzte Loch des Querbalkens.
+1. Schiebe das lange Ende einer 5,5L-Anschlagachse von außen durch Loch 2 eines roten 11L-Balkens. Setze den Kragen in die Vertiefung.
 
 ### 40
 
-1 × ![32271-0](../../studio/guides/own/parts/32271-0.webp)　1 × ![6558-1](../../studio/guides/own/parts/6558-1.webp)
+1 × ![6558-1](../../studio/guides/own/parts/6558-1.webp)
 
 ![40](guide/40.webp)
 
@@ -1002,77 +982,9 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 ### 41
 
-1 × ![6558-1](../../studio/guides/own/parts/6558-1.webp)
+2 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
 
 ![41](guide/41.webp)
-
-![41](guide/41-d.webp)
-
-**EN**
-
-1. Push the short end of the blue pin in first.
-
-**NB**
-
-1. Trykk inn den korte enden av den blå pinnen først.
-
-**RU**
-
-1. Вставьте синий штифт коротким концом вперёд.
-
-**DE**
-
-1. Stecke den blauen Stift mit dem kurzen Ende zuerst ein.
-
-### 42
-
-1 × ![32271-0](../../studio/guides/own/parts/32271-0.webp)
-
-![42](guide/42.webp)
-
-![42](guide/42-d.webp)
-
-**EN**
-
-1. Press the second bend onto the pins. Match the first bend.
-
-**NB**
-
-1. Trykk den andre vinkelbjelken på pinnene. Legg den likt med den første.
-
-**RU**
-
-1. Наденьте вторую изогнутую балку на штифты. Совместите сгибы.
-
-**DE**
-
-1. Drücke den zweiten Winkelbalken auf die Stifte. Richte beide Knicke gleich aus.
-
-### 43
-
-![43](guide/43.webp)
-
-**EN**
-
-1. Press the rear pin into the last hole of the crossbar.
-
-**NB**
-
-1. Trykk den bakerste pinnen inn i det ytterste hullet på tverrbjelken.
-
-**RU**
-
-1. Вставьте задний штифт в крайнее отверстие поперечной балки.
-
-**DE**
-
-1. Drücke den hinteren Stift ins letzte Loch des Querbalkens.
-
-### 44
-
-1 × ![32524-0](../../studio/guides/own/parts/32524-0.webp)　2 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
-
-![44](guide/44.webp)
 
 **EN**
 
@@ -1090,9 +1002,75 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 1. Drücke die schwarzen Stifte ein.
 
-### 45
+### 42
 
-1 × ![6536-4](../../studio/guides/own/parts/6536-4.webp)　1 × ![60483-0](../../studio/guides/own/parts/60483-0.webp)　1 × ![32062-4](../../studio/guides/own/parts/32062-4.webp)
+1 × ![42003-4](../../studio/guides/own/parts/42003-4.webp)
+
+![42](guide/42.webp)
+
+**EN**
+
+1. Press the red block onto both pins.
+
+**NB**
+
+1. Trykk den røde klossen på begge pinnene.
+
+**RU**
+
+1. Наденьте красный блок на оба штифта.
+
+**DE**
+
+1. Drücke den roten Verbinder auf beide Stifte.
+
+### 43
+
+![43](guide/43.webp)
+
+![43](guide/43-d.webp)
+
+**EN**
+
+1. Align the hub with the axle. Press the two pins into the motor.
+
+**NB**
+
+1. Rett inn navet mot akselen. Trykk de to pinnene inn i motoren.
+
+**RU**
+
+1. Совместите ступицу с осью. Вставьте оба штифта в мотор.
+
+**DE**
+
+1. Richte die Nabe an der Achse aus. Drücke beide Stifte in den Motor.
+
+### 44
+
+1 × ![32271-0](../../studio/guides/own/parts/32271-0.webp)
+
+![44](guide/44.webp)
+
+![44](guide/44-d.webp)
+
+**EN**
+
+1. Slide the short arm onto the axle. Turn the hub by hand to match the picture.
+
+**NB**
+
+1. Skyv den korte armen på akselen. Drei navet for hånd som vist.
+
+**RU**
+
+1. Наденьте короткое плечо на ось. Поверните ступицу рукой как на рисунке.
+
+**DE**
+
+1. Schiebe den kurzen Arm auf die Achse. Drehe die Nabe von Hand wie gezeigt.
+
+### 45
 
 ![45](guide/45.webp)
 
@@ -1100,155 +1078,161 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **EN**
 
-1. Push the axle through until both ends are flush.
+1. Slide the rail onto the blue pin. Seat the black pin in the bracket. Press both grey axles into the red sockets.
 
 **NB**
 
-1. Skyv akselen inn til begge endene ligger i flukt.
+1. Skyv bjelken på den blå pinnen. Trykk den svarte pinnen inn i festet. Trykk begge grå aksler inn i de røde hylsene.
 
 **RU**
 
-1. Вставьте ось заподлицо с обеих сторон.
+1. Наденьте балку на синий штифт. Вставьте чёрный штифт в опору. Введите серые оси в красные втулки.
 
 **DE**
 
-1. Schiebe die Achse ein, bis beide Enden bündig sind.
+1. Schiebe den Balken auf den blauen Stift. Drücke den schwarzen Stift in die Stütze. Drücke beide grauen Achsen in die roten Buchsen.
 
 ### 46
 
+1 × ![6587-28](../../studio/guides/own/parts/6587-28.webp)
+
 ![46](guide/46.webp)
+
+![46](guide/46-d.webp)
 
 **EN**
 
-1. Press the red block onto the pin. Turn the black beam inwards.
+1. Push the tan axle through the end of the long rail into the small L. Stop at the stud.
 
 **NB**
 
-1. Trykk den røde klossen på pinnen. Vend den svarte bjelken innover.
+1. Skyv den lysebrune akselen gjennom enden av bjelken og inn i den lille L-en. Stopp ved knotten.
 
 **RU**
 
-1. Наденьте красный блок на штифт. Поверните чёрную балку внутрь.
+1. Проденьте бежевую ось через конец длинной балки в малый уголок до выступа.
 
 **DE**
 
-1. Drücke den roten Verbinder auf den Stift. Drehe den schwarzen Balken nach innen.
+1. Schiebe die beige Achse durch das Ende des langen Balkens in den kleinen Winkel. Schiebe sie bis zur Noppe ein.
 
 ### 47
 
-1 × ![42003-4](../../studio/guides/own/parts/42003-4.webp)
+1 × ![32009-0](../../studio/guides/own/parts/32009-0.webp)　1 × ![3673-71](../../studio/guides/own/parts/3673-71.webp)
 
 ![47](guide/47.webp)
 
 **EN**
 
-1. Press the longer red block onto the other pin.
+1. Push the light grey pin into the marked hole.
 
 **NB**
 
-1. Trykk den lengre røde klossen på den andre pinnen.
+1. Trykk den lysegrå pinnen inn i det merkede hullet.
 
 **RU**
 
-1. Наденьте длинный красный блок на другой штифт.
+1. Вставьте светло-серый штифт в отмеченное отверстие.
 
 **DE**
 
-1. Drücke den längeren roten Verbinder auf den anderen Stift.
+1. Drücke den hellgrauen Stift ins markierte Loch.
 
 ### 48
 
-1 × ![3706-0](../../studio/guides/own/parts/3706-0.webp)
-
 ![48](guide/48.webp)
-
-![48](guide/48-d.webp)
 
 **EN**
 
-1. Slide the 6L axle through both blocks until the tip is flush.
+1. Push the second hole from the short end onto the blue pin. Leave the cross hole free.
+2. Hold the long arm parallel to the motor.
 
 **NB**
 
-1. Skyv 6L-akselen gjennom begge klossene til spissen ligger i flukt.
+1. Trykk det andre hullet fra den korte enden på den blå pinnen. La krysshullet være fritt.
+2. Hold den lange armen parallelt med motoren.
 
 **RU**
 
-1. Проденьте ось 6L через оба блока до края.
+1. Наденьте на синий штифт второе отверстие от конца короткого плеча. Крестовое отверстие оставьте свободным.
+2. Держите длинное плечо параллельно мотору.
 
 **DE**
 
-1. Schiebe die 6L-Achse durch beide Verbinder, bis die Spitze bündig ist.
+1. Drücke das zweite Loch vom kurzen Ende auf den blauen Stift. Lass das Kreuzloch frei.
+2. Halte den langen Arm parallel zum Motor.
 
 ### 49
 
-1 × ![57585-71](../../studio/guides/own/parts/57585-71.webp)
+1 × ![32009-0](../../studio/guides/own/parts/32009-0.webp)　1 × ![3673-71](../../studio/guides/own/parts/3673-71.webp)
 
 ![49](guide/49.webp)
 
-![49](guide/49-d.webp)
-
 **EN**
 
-1. Slide the grey nose onto the end of the axle.
+1. Push the light grey pin into the marked hole.
 
 **NB**
 
-1. Skyv den grå nesen inn på enden av akselen.
+1. Trykk den lysegrå pinnen inn i det merkede hullet.
 
 **RU**
 
-1. Наденьте серый нос на конец оси.
+1. Вставьте светло-серый штифт в отмеченное отверстие.
 
 **DE**
 
-1. Schiebe die graue Nase auf das Achsende.
+1. Drücke den hellgrauen Stift ins markierte Loch.
 
 ### 50
+
+1 × ![64179-71](../../studio/guides/own/parts/64179-71.webp)　4 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
 
 ![50](guide/50.webp)
 
 **EN**
 
-1. Press the ends of the crossbar onto the blue pins.
+1. Press in the black pins.
 
 **NB**
 
-1. Trykk endene av tverrbjelken på de blå pinnene.
+1. Trykk inn de svarte pinnene.
 
 **RU**
 
-1. Наденьте концы поперечной балки на синие штифты.
+1. Вставьте чёрные штифты.
 
 **DE**
 
-1. Drücke die Enden des Querbalkens auf die blauen Stifte.
+1. Drücke die schwarzen Stifte ein.
 
 ### 51
 
-1 × ![64391-15](../../studio/guides/own/parts/64391-15.webp)　1 × ![64683-15](../../studio/guides/own/parts/64683-15.webp)
+1 × ![40490-0](../../studio/guides/own/parts/40490-0.webp)　1 × ![6558-1](../../studio/guides/own/parts/6558-1.webp)
 
 ![51](guide/51.webp)
 
+![51](guide/51-d.webp)
+
 **EN**
 
-1. Clip the white cheeks onto the blue pins.
+1. Push the short end of the blue pin in first.
 
 **NB**
 
-1. Fest de hvite kinnene på de blå pinnene.
+1. Trykk inn den korte enden av den blå pinnen først.
 
 **RU**
 
-1. Наденьте белые щёки на синие штифты.
+1. Вставьте синий штифт коротким концом вперёд.
 
 **DE**
 
-1. Stecke die weißen Wangen auf die blauen Stifte.
+1. Stecke den blauen Stift mit dem kurzen Ende zuerst ein.
 
 ### 52
 
-4 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
+2 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
 
 ![52](guide/52.webp)
 
@@ -1270,9 +1254,1005 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 ### 53
 
-2 × ![32526-0](../../studio/guides/own/parts/32526-0.webp)
+1 × ![32316-0](../../studio/guides/own/parts/32316-0.webp)
 
 ![53](guide/53.webp)
+
+![53](guide/53-d.webp)
+
+**EN**
+
+1. Press the end of the short beam onto the blue pin. Line up both beams.
+
+**NB**
+
+1. Trykk enden av den korte bjelken på den blå pinnen. Legg bjelkene langs hverandre.
+
+**RU**
+
+1. Наденьте конец короткой балки на синий штифт. Выровняйте обе балки.
+
+**DE**
+
+1. Drücke das Ende des kurzen Balkens auf den blauen Stift. Richte beide Balken gleich aus.
+
+### 54
+
+1 × ![3673-71](../../studio/guides/own/parts/3673-71.webp)
+
+![54](guide/54.webp)
+
+![54](guide/54-d.webp)
+
+**EN**
+
+1. Press the grey pin into the frame from inside.
+
+**NB**
+
+1. Trykk den grå pinnen inn i rammen fra innsiden.
+
+**RU**
+
+1. Вставьте серый штифт в раму изнутри.
+
+**DE**
+
+1. Drücke den grauen Stift von innen in den Rahmen.
+
+### 55
+
+![55](guide/55.webp)
+
+![55](guide/55-d.webp)
+
+**EN**
+
+1. Slip the long beam into the frame. Press its end onto the grey pin.
+
+**NB**
+
+1. Før den lange bjelken inn i rammen. Trykk enden på den grå pinnen.
+
+**RU**
+
+1. Заведите длинную балку в раму. Наденьте конец на серый штифт.
+
+**DE**
+
+1. Führe den langen Balken in den Rahmen. Drücke das Ende auf den grauen Stift.
+
+### 56
+
+1 × ![40490-0](../../studio/guides/own/parts/40490-0.webp)　1 × ![6558-1](../../studio/guides/own/parts/6558-1.webp)
+
+![56](guide/56.webp)
+
+![56](guide/56-d.webp)
+
+**EN**
+
+1. Push the short end of the blue pin in first.
+
+**NB**
+
+1. Trykk inn den korte enden av den blå pinnen først.
+
+**RU**
+
+1. Вставьте синий штифт коротким концом вперёд.
+
+**DE**
+
+1. Stecke den blauen Stift mit dem kurzen Ende zuerst ein.
+
+### 57
+
+1 × ![32316-0](../../studio/guides/own/parts/32316-0.webp)
+
+![57](guide/57.webp)
+
+![57](guide/57-d.webp)
+
+**EN**
+
+1. Press the end of the short beam onto the blue pin. Line up both beams.
+
+**NB**
+
+1. Trykk enden av den korte bjelken på den blå pinnen. Legg bjelkene langs hverandre.
+
+**RU**
+
+1. Наденьте конец короткой балки на синий штифт. Выровняйте обе балки.
+
+**DE**
+
+1. Drücke das Ende des kurzen Balkens auf den blauen Stift. Richte beide Balken gleich aus.
+
+### 58
+
+1 × ![3673-71](../../studio/guides/own/parts/3673-71.webp)
+
+![58](guide/58.webp)
+
+![58](guide/58-d.webp)
+
+**EN**
+
+1. Press the grey pin into the frame from inside.
+
+**NB**
+
+1. Trykk den grå pinnen inn i rammen fra innsiden.
+
+**RU**
+
+1. Вставьте серый штифт в раму изнутри.
+
+**DE**
+
+1. Drücke den grauen Stift von innen in den Rahmen.
+
+### 59
+
+![59](guide/59.webp)
+
+![59](guide/59-d.webp)
+
+**EN**
+
+1. Slip the long beam into the frame. Press its end onto the grey pin.
+
+**NB**
+
+1. Før den lange bjelken inn i rammen. Trykk enden på den grå pinnen.
+
+**RU**
+
+1. Заведите длинную балку в раму. Наденьте конец на серый штифт.
+
+**DE**
+
+1. Führe den langen Balken in den Rahmen. Drücke das Ende auf den grauen Stift.
+
+### 60
+
+![60](guide/60.webp)
+
+**EN**
+
+1. Press the two black pins of the frame into the bent beam.
+
+**NB**
+
+1. Trykk de to svarte pinnene på rammen inn i vinkelbjelken.
+
+**RU**
+
+1. Вставьте два чёрных штифта рамы в изогнутую балку.
+
+**DE**
+
+1. Drücke die beiden schwarzen Stifte des Rahmens in den Winkelbalken.
+
+### 61
+
+![61](guide/61.webp)
+
+**EN**
+
+1. Close the other side. Fit all three pins.
+
+**NB**
+
+1. Lukk den andre siden. Treff alle tre pinnene.
+
+**RU**
+
+1. Закройте вторую сторону. Совместите все три штифта.
+
+**DE**
+
+1. Schließe die andere Seite. Setze den Balken auf alle drei Stifte.
+
+### 62
+
+2 × ![32062-4](../../studio/guides/own/parts/32062-4.webp)
+
+![62](guide/62.webp)
+
+![62](guide/62-d.webp)
+
+**EN**
+
+1. On each side, push a red 2L axle halfway into the free cross hole at the short end of the bent rail.
+
+**NB**
+
+1. På hver side skyver du en rød 2L-aksling halvveis inn i det ledige krysshullet i den korte enden av den vinklede skinnen.
+
+**RU**
+
+1. С каждой стороны вставьте красную ось 2L наполовину в свободное крестовое отверстие на коротком конце изогнутой балки.
+
+**DE**
+
+1. Schiebe auf jeder Seite eine rote 2L-Achse halb in das freie Kreuzloch am kurzen Ende des gebogenen Balkens.
+
+### 63
+
+1 × ![64178-71](../../studio/guides/own/parts/64178-71.webp)　2 × ![6558-1](../../studio/guides/own/parts/6558-1.webp)
+
+![63](guide/63.webp)
+
+![63](guide/63-d.webp)
+
+**EN**
+
+1. Push the long ends in first, up to the collars.
+
+**NB**
+
+1. Skyv inn de lange endene først, helt til ringene.
+
+**RU**
+
+1. Вставьте длинные концы до упора в буртики.
+
+**DE**
+
+1. Schiebe die langen Enden zuerst bis zu den Ringen hinein.
+
+### 64
+
+2 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
+
+![64](guide/64.webp)
+
+**EN**
+
+1. Press in the black pins.
+
+**NB**
+
+1. Trykk inn de svarte pinnene.
+
+**RU**
+
+1. Вставьте чёрные штифты.
+
+**DE**
+
+1. Drücke die schwarzen Stifte ein.
+
+### 65
+
+1 × ![32198a-19](../../studio/guides/own/parts/32198a-19.webp)
+
+![65](guide/65.webp)
+
+**EN**
+
+1. Hold the 20-tooth gear between the middle holes of the frame. Turn the teeth towards the centre of the frame.
+2. Leave half a hole between its flat back and the frame.
+
+**NB**
+
+1. Hold tannhjulet med 20 tenner mellom de midterste hullene i rammen. Vend tennene mot midten av rammen.
+2. La det være et halvt hull mellom den flate baksiden og rammen.
+
+**RU**
+
+1. Держите шестерню с 20 зубьями между средними отверстиями рамы. Направьте зубья к центру рамы.
+2. Оставьте между плоской стороной шестерни и рамой зазор в половину деления.
+
+**DE**
+
+1. Halte das Zahnrad mit 20 Zähnen zwischen die mittleren Löcher des Rahmens. Die Zähne zeigen zur Rahmenmitte.
+2. Lass eine halbe Lochbreite Platz zwischen der flachen Rückseite und dem Rahmen.
+
+### 66
+
+1 × ![60485-71](../../studio/guides/own/parts/60485-71.webp)
+
+![66](guide/66.webp)
+
+![66](guide/66-d.webp)
+
+**EN**
+
+1. Slide the 9L axle through the middle holes and the gear. Leave two holes on each side.
+
+**NB**
+
+1. Skyv 9L-akslingen gjennom de midterste hullene og tannhjulet. La to hull stikke ut på hver side.
+
+**RU**
+
+1. Проденьте ось 9L через средние отверстия и шестерню. Оставьте с каждой стороны по два деления.
+
+**DE**
+
+1. Schiebe die 9L-Achse durch die mittleren Löcher und das Zahnrad. Lass auf jeder Seite zwei Lochbreiten herausragen.
+
+### 67
+
+2 × ![32316-0](../../studio/guides/own/parts/32316-0.webp)
+
+![67](guide/67.webp)
+
+![67](guide/67-d.webp)
+
+**EN**
+
+1. Slide a black 5L beam onto each end of the axle through its second hole. Leave one hole of axle showing on each side.
+
+**NB**
+
+1. Skyv en svart 5L-bjelke på hver ende av akslingen gjennom hull 2. La ett hull av akslingen stikke ut på hver side.
+
+**RU**
+
+1. На каждый конец оси наденьте чёрную балку 5L вторым отверстием. Оставьте по одному делению оси с каждой стороны.
+
+**DE**
+
+1. Stecke auf jedes Achsende einen schwarzen 5L-Balken mit dem zweiten Loch. Lass auf jeder Seite eine Lochbreite der Achse herausragen.
+
+### 68
+
+2 × ![6536-4](../../studio/guides/own/parts/6536-4.webp)
+
+![68](guide/68.webp)
+
+![68](guide/68-d.webp)
+
+**EN**
+
+1. Point the round holes towards the black pins. Slide the blocks onto the axle until flush.
+2. The 5L beams must still swing freely.
+
+**NB**
+
+1. Vend de runde hullene mot de svarte pinnene. Skyv blokkene inn til de flukter med akselenden.
+2. 5L-bjelkene skal fortsatt kunne svinge fritt.
+
+**RU**
+
+1. Поверните круглые отверстия к чёрным штифтам. Наденьте блоки заподлицо с концами оси.
+2. Балки 5L должны свободно поворачиваться.
+
+**DE**
+
+1. Richte die runden Löcher zu den schwarzen Stiften aus. Schiebe die Verbinder bündig auf die Achsenden.
+2. Die 5L-Balken müssen frei schwenken können.
+
+### 69
+
+2 × ![6558-1](../../studio/guides/own/parts/6558-1.webp)
+
+![69](guide/69.webp)
+
+![69](guide/69-d.webp)
+
+**EN**
+
+1. Push the long ends in first, up to the collars.
+
+**NB**
+
+1. Skyv inn de lange endene først, helt til ringene.
+
+**RU**
+
+1. Вставьте длинные концы до упора в буртики.
+
+**DE**
+
+1. Schiebe die langen Enden zuerst bis zu den Ringen hinein.
+
+### 70
+
+2 × ![32526-0](../../studio/guides/own/parts/32526-0.webp)
+
+![70](guide/70.webp)
+
+![70](guide/70-d.webp)
+
+**EN**
+
+1. Press both Ls onto all three pins. Turn their short arms outwards.
+
+**NB**
+
+1. Trykk begge L-ene på alle tre pinnene. Vend de korte armene utover.
+
+**RU**
+
+1. Наденьте каждый уголок на три штифта. Поверните короткие плечи наружу.
+
+**DE**
+
+1. Drücke jeden Winkel auf drei Stifte. Drehe die kurzen Arme nach außen.
+
+### 71
+
+2 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
+
+![71](guide/71.webp)
+
+**EN**
+
+1. From outside, push a black pin halfway into each 5L beam. Use the second hole from the end farthest from the axle.
+
+**NB**
+
+1. Trykk en svart pinne halvveis inn i hver 5L-bjelke fra utsiden. Bruk hull 2 fra enden lengst fra akslingen.
+
+**RU**
+
+1. Снаружи вставьте чёрный штифт наполовину в каждую балку 5L. Считайте второе отверстие от дальнего от оси конца.
+
+**DE**
+
+1. Drücke von außen einen schwarzen Stift halb in jeden 5L-Balken. Nimm das zweite Loch vom achsfernen Ende.
+
+### 72
+
+2 × ![32140-0](../../studio/guides/own/parts/32140-0.webp)
+
+![72](guide/72.webp)
+
+**EN**
+
+1. Press the tip of each short arm onto a black pin. Line up the round corner hole with the end hole of the 5L beam.
+
+**NB**
+
+1. Trykk enden av hver korte arm på en svart pinne. Rett inn det runde hjørnehullet mot endehullet i 5L-bjelken.
+
+**RU**
+
+1. Наденьте концы коротких плеч на чёрные штифты. Совместите круглое отверстие в углу с крайним отверстием балки 5L.
+
+**DE**
+
+1. Drücke jedes kurze Armende auf einen schwarzen Stift. Richte das runde Eckloch am Endloch des 5L-Balkens aus.
+
+### 73
+
+2 × ![6558-1](../../studio/guides/own/parts/6558-1.webp)
+
+![73](guide/73.webp)
+
+![73](guide/73-d.webp)
+
+**EN**
+
+1. Push the long end of each blue pin through the corner and the 5L beam. Leave the short ends outside.
+
+**NB**
+
+1. Trykk den lange enden av hver blå pinne gjennom hjørnet og 5L-bjelken. La de korte endene stikke ut.
+
+**RU**
+
+1. Вставьте длинные концы синих штифтов через уголки и балки 5L. Короткие концы оставьте снаружи.
+
+**DE**
+
+1. Drücke die langen Enden der blauen Stifte durch die Ecken und die 5L-Balken. Die kurzen Enden bleiben außen.
+
+### 74
+
+![74](guide/74.webp)
+
+**EN**
+
+1. Bring the head to the motor. Mesh the gears gently. Place the blue pins beside the red axles.
+2. Hold both sides until the short links are on.
+
+**NB**
+
+1. Før hodet mot motoren. La tannhjulene gripe forsiktig inn i hverandre. Plasser de blå pinnene ved siden av de røde akslingene.
+2. Hold begge sider til de korte koblingene er på plass.
+
+**RU**
+
+1. Подведите голову к мотору. Осторожно введите шестерни в зацепление. Совместите синие штифты с соседними красными осями в один ряд.
+2. Придерживайте обе стороны до установки коротких соединителей.
+
+**DE**
+
+1. Führe den Kopf zum Motor. Lass die Zahnräder vorsichtig ineinandergreifen. Lege die blauen Stifte neben die roten Achsen.
+2. Halte beide Seiten fest, bis die kurzen Verbinder sitzen.
+
+### 75
+
+2 × ![60483-0](../../studio/guides/own/parts/60483-0.webp)
+
+![75](guide/75.webp)
+
+![75](guide/75-d.webp)
+
+![75](guide/75-d2.webp)
+
+**EN**
+
+1. Push each black link over a red axle and the blue pin beside it. Put the cross hole on the axle.
+
+**NB**
+
+1. Trykk hver svarte kobling på en rød aksling og den blå pinnen ved siden av. Sett krysshullet på akslingen.
+
+**RU**
+
+1. Наденьте каждый чёрный соединитель на красную ось и соседний синий штифт. Крестовое отверстие должно сесть на ось.
+
+**DE**
+
+1. Drücke jeden schwarzen Verbinder auf eine rote Achse und den blauen Stift daneben. Das Kreuzloch gehört auf die Achse.
+
+### 76
+
+4 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
+
+![76](guide/76.webp)
+
+**EN**
+
+1. On each side, count two holes down from the red axle and two down from the blue pin. Press a black pin into each of these holes.
+
+**NB**
+
+1. Tell to hull ned fra den røde akslingen og to ned fra den blå pinnen på hver side. Trykk en svart pinne inn i hvert av disse hullene.
+
+**RU**
+
+1. С каждой стороны отсчитайте по два отверстия вниз от красной оси и от синего штифта. Вставьте в эти отверстия чёрные штифты.
+
+**DE**
+
+1. Gehe auf jeder Seite von der roten Achse und vom blauen Stift jeweils zwei Löcher nach unten. Drücke dort je einen schwarzen Stift ein.
+
+### 77
+
+2 × ![32523-0](../../studio/guides/own/parts/32523-0.webp)
+
+![77](guide/77.webp)
+
+**EN**
+
+1. Fit a 3L beam over each pair of pins. Leave the hole nearest the motor socket empty.
+2. Turn the gears slowly by hand. The head should nod without catching.
+
+**NB**
+
+1. Sett en 3L-bjelke på hvert pinnepar. La hullet nærmest motorkontakten være tomt.
+2. Drei tannhjulene sakte for hånd. Hodet skal nikke uten å sette seg fast.
+
+**RU**
+
+1. Наденьте на каждую пару штифтов балку 3L. Оставьте свободным отверстие, ближайшее к разъёму мотора.
+2. Медленно поверните шестерни рукой. Голова должна кивать без заеданий.
+
+**DE**
+
+1. Setze auf jedes Stiftpaar einen 3L-Balken. Lass das Loch am nächsten zur Motorbuchse frei.
+2. Drehe die Zahnräder langsam von Hand. Der Kopf muss sich ohne Haken neigen.
+
+### 78
+
+1 × ![32524-0](../../studio/guides/own/parts/32524-0.webp)
+
+![78](guide/78.webp)
+
+**EN**
+
+1. Fit the black 7L crossbar above the rear bridge. Leave one hole free at each end.
+
+**NB**
+
+1. Sett den svarte 7L-tverrbjelken over den bakre broen. La ett hull stå ledig i hver ende.
+
+**RU**
+
+1. Установите чёрную поперечину 7L над задней перемычкой. Оставьте свободными оба крайних отверстия.
+
+**DE**
+
+1. Setze den schwarzen 7L-Querbalken auf die hintere Strebe. An beiden Enden bleibt ein Loch frei.
+
+### 79
+
+1 × ![32271-0](../../studio/guides/own/parts/32271-0.webp)　1 × ![6558-1](../../studio/guides/own/parts/6558-1.webp)
+
+![79](guide/79.webp)
+
+![79](guide/79-d.webp)
+
+**EN**
+
+1. Push the long end in first, up to the collar.
+
+**NB**
+
+1. Skyv den lange enden inn først, helt til ringen.
+
+**RU**
+
+1. Вставьте длинный конец до упора в буртик.
+
+**DE**
+
+1. Schiebe das lange Ende zuerst bis zum Ring hinein.
+
+### 80
+
+1 × ![6558-1](../../studio/guides/own/parts/6558-1.webp)
+
+![80](guide/80.webp)
+
+![80](guide/80-d.webp)
+
+**EN**
+
+1. Push the short end of the blue pin in first.
+
+**NB**
+
+1. Trykk inn den korte enden av den blå pinnen først.
+
+**RU**
+
+1. Вставьте синий штифт коротким концом вперёд.
+
+**DE**
+
+1. Stecke den blauen Stift mit dem kurzen Ende zuerst ein.
+
+### 81
+
+1 × ![32271-0](../../studio/guides/own/parts/32271-0.webp)
+
+![81](guide/81.webp)
+
+![81](guide/81-d.webp)
+
+**EN**
+
+1. Press the second bend onto the pins. Match the first bend.
+
+**NB**
+
+1. Trykk den andre vinkelbjelken på pinnene. Legg den likt med den første.
+
+**RU**
+
+1. Наденьте вторую изогнутую балку на штифты. Совместите сгибы.
+
+**DE**
+
+1. Drücke den zweiten Winkelbalken auf die Stifte. Richte beide Knicke gleich aus.
+
+### 82
+
+![82](guide/82.webp)
+
+**EN**
+
+1. Press the rear pin into the last hole of the crossbar.
+
+**NB**
+
+1. Trykk den bakerste pinnen inn i det ytterste hullet på tverrbjelken.
+
+**RU**
+
+1. Вставьте задний штифт в крайнее отверстие поперечной балки.
+
+**DE**
+
+1. Drücke den hinteren Stift ins letzte Loch des Querbalkens.
+
+### 83
+
+1 × ![32271-0](../../studio/guides/own/parts/32271-0.webp)　1 × ![6558-1](../../studio/guides/own/parts/6558-1.webp)
+
+![83](guide/83.webp)
+
+![83](guide/83-d.webp)
+
+**EN**
+
+1. Push the long end in first, up to the collar.
+
+**NB**
+
+1. Skyv den lange enden inn først, helt til ringen.
+
+**RU**
+
+1. Вставьте длинный конец до упора в буртик.
+
+**DE**
+
+1. Schiebe das lange Ende zuerst bis zum Ring hinein.
+
+### 84
+
+1 × ![6558-1](../../studio/guides/own/parts/6558-1.webp)
+
+![84](guide/84.webp)
+
+![84](guide/84-d.webp)
+
+**EN**
+
+1. Push the short end of the blue pin in first.
+
+**NB**
+
+1. Trykk inn den korte enden av den blå pinnen først.
+
+**RU**
+
+1. Вставьте синий штифт коротким концом вперёд.
+
+**DE**
+
+1. Stecke den blauen Stift mit dem kurzen Ende zuerst ein.
+
+### 85
+
+1 × ![32271-0](../../studio/guides/own/parts/32271-0.webp)
+
+![85](guide/85.webp)
+
+![85](guide/85-d.webp)
+
+**EN**
+
+1. Press the second bend onto the pins. Match the first bend.
+
+**NB**
+
+1. Trykk den andre vinkelbjelken på pinnene. Legg den likt med den første.
+
+**RU**
+
+1. Наденьте вторую изогнутую балку на штифты. Совместите сгибы.
+
+**DE**
+
+1. Drücke den zweiten Winkelbalken auf die Stifte. Richte beide Knicke gleich aus.
+
+### 86
+
+![86](guide/86.webp)
+
+**EN**
+
+1. Press the rear pin into the last hole of the crossbar.
+
+**NB**
+
+1. Trykk den bakerste pinnen inn i det ytterste hullet på tverrbjelken.
+
+**RU**
+
+1. Вставьте задний штифт в крайнее отверстие поперечной балки.
+
+**DE**
+
+1. Drücke den hinteren Stift ins letzte Loch des Querbalkens.
+
+### 87
+
+1 × ![32524-0](../../studio/guides/own/parts/32524-0.webp)　2 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
+
+![87](guide/87.webp)
+
+**EN**
+
+1. Press in the black pins.
+
+**NB**
+
+1. Trykk inn de svarte pinnene.
+
+**RU**
+
+1. Вставьте чёрные штифты.
+
+**DE**
+
+1. Drücke die schwarzen Stifte ein.
+
+### 88
+
+1 × ![6536-4](../../studio/guides/own/parts/6536-4.webp)　1 × ![60483-0](../../studio/guides/own/parts/60483-0.webp)　1 × ![32062-4](../../studio/guides/own/parts/32062-4.webp)
+
+![88](guide/88.webp)
+
+![88](guide/88-d.webp)
+
+**EN**
+
+1. Push the axle through until both ends are flush.
+
+**NB**
+
+1. Skyv akselen inn til begge endene ligger i flukt.
+
+**RU**
+
+1. Вставьте ось заподлицо с обеих сторон.
+
+**DE**
+
+1. Schiebe die Achse ein, bis beide Enden bündig sind.
+
+### 89
+
+![89](guide/89.webp)
+
+**EN**
+
+1. Press the red block onto the pin. Turn the black beam inwards.
+
+**NB**
+
+1. Trykk den røde klossen på pinnen. Vend den svarte bjelken innover.
+
+**RU**
+
+1. Наденьте красный блок на штифт. Поверните чёрную балку внутрь.
+
+**DE**
+
+1. Drücke den roten Verbinder auf den Stift. Drehe den schwarzen Balken nach innen.
+
+### 90
+
+1 × ![42003-4](../../studio/guides/own/parts/42003-4.webp)
+
+![90](guide/90.webp)
+
+**EN**
+
+1. Press the longer red block onto the other pin.
+
+**NB**
+
+1. Trykk den lengre røde klossen på den andre pinnen.
+
+**RU**
+
+1. Наденьте длинный красный блок на другой штифт.
+
+**DE**
+
+1. Drücke den längeren roten Verbinder auf den anderen Stift.
+
+### 91
+
+1 × ![3706-0](../../studio/guides/own/parts/3706-0.webp)
+
+![91](guide/91.webp)
+
+![91](guide/91-d.webp)
+
+**EN**
+
+1. Slide the 6L axle through both blocks until the tip is flush.
+
+**NB**
+
+1. Skyv 6L-akselen gjennom begge klossene til spissen ligger i flukt.
+
+**RU**
+
+1. Проденьте ось 6L через оба блока до края.
+
+**DE**
+
+1. Schiebe die 6L-Achse durch beide Verbinder, bis die Spitze bündig ist.
+
+### 92
+
+1 × ![57585-71](../../studio/guides/own/parts/57585-71.webp)
+
+![92](guide/92.webp)
+
+![92](guide/92-d.webp)
+
+**EN**
+
+1. Slide the grey nose onto the end of the axle.
+
+**NB**
+
+1. Skyv den grå nesen inn på enden av akselen.
+
+**RU**
+
+1. Наденьте серый нос на конец оси.
+
+**DE**
+
+1. Schiebe die graue Nase auf das Achsende.
+
+### 93
+
+![93](guide/93.webp)
+
+**EN**
+
+1. Press the ends of the crossbar onto the blue pins.
+
+**NB**
+
+1. Trykk endene av tverrbjelken på de blå pinnene.
+
+**RU**
+
+1. Наденьте концы поперечной балки на синие штифты.
+
+**DE**
+
+1. Drücke die Enden des Querbalkens auf die blauen Stifte.
+
+### 94
+
+1 × ![64391-15](../../studio/guides/own/parts/64391-15.webp)　1 × ![64683-15](../../studio/guides/own/parts/64683-15.webp)
+
+![94](guide/94.webp)
+
+**EN**
+
+1. Clip the white cheeks onto the blue pins.
+
+**NB**
+
+1. Fest de hvite kinnene på de blå pinnene.
+
+**RU**
+
+1. Наденьте белые щёки на синие штифты.
+
+**DE**
+
+1. Stecke die weißen Wangen auf die blauen Stifte.
+
+### 95
+
+4 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
+
+![95](guide/95.webp)
+
+**EN**
+
+1. Press in the black pins.
+
+**NB**
+
+1. Trykk inn de svarte pinnene.
+
+**RU**
+
+1. Вставьте чёрные штифты.
+
+**DE**
+
+1. Drücke die schwarzen Stifte ein.
+
+### 96
+
+2 × ![32526-0](../../studio/guides/own/parts/32526-0.webp)
+
+![96](guide/96.webp)
 
 **EN**
 
@@ -1290,1083 +2270,117 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 1. Stecke einen 3 × 5-Winkel an die beiden hintersten Seitenlöcher. Der lange Arm steht hinter dem Querbalken aufrecht.
 
-### 54
-
-1 × ![32009-0](../../studio/guides/own/parts/32009-0.webp)　2 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
-
-![54](guide/54.webp)
-
-**EN**
-
-1. Press in the black pins.
-
-**NB**
-
-1. Trykk inn de svarte pinnene.
-
-**RU**
-
-1. Вставьте чёрные штифты.
-
-**DE**
-
-1. Drücke die schwarzen Stifte ein.
-
-### 55
-
-1 × ![6628-0](../../studio/guides/own/parts/6628-0.webp)
-
-![55](guide/55.webp)
-
-**EN**
-
-1. Press the pin into the beam. Keep the ball on the inside.
-
-**NB**
-
-1. Trykk pinnen inn i bjelken. Hold kulen på innsiden.
-
-**RU**
-
-1. Вставьте штифт в балку шариком внутрь.
-
-**DE**
-
-1. Drücke den Stift in den Balken. Halte die Kugel auf der Innenseite.
-
-### 56
-
-1 × ![61071-15](../../studio/guides/own/parts/61071-15.webp)
-
-![56](guide/56.webp)
-
-**EN**
-
-1. Press the white curved panel over both black pins. Its lip curves down around the front.
-
-**NB**
-
-1. Trykk det hvite buede panelet over begge svarte pinner. Kanten bøyer ned foran.
-
-**RU**
-
-1. Наденьте белую изогнутую панель на оба чёрных штифта. Передний край загибается вниз.
-
-**DE**
-
-1. Drücke das gebogene weiße Paneel auf beide schwarzen Stifte. Die Vorderkante biegt sich nach unten.
-
-### 57
-
-1 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
-
-![57](guide/57.webp)
-
-**EN**
-
-1. Press in the black pin.
-
-**NB**
-
-1. Trykk inn den svarte pinnen.
-
-**RU**
-
-1. Вставьте чёрный штифт.
-
-**DE**
-
-1. Drücke den schwarzen Stift ein.
-
-### 58
-
-1 × ![42610-71](../../studio/guides/own/parts/42610-71.webp)　1 × ![50951-256](../../studio/guides/own/parts/50951-256.webp)
-
-![58](guide/58.webp)
-
-**EN**
-
-1. Stretch the tyre over the grey rim.
-
-**NB**
-
-1. Tre dekket over den grå felgen.
-
-**RU**
-
-1. Натяните шину на серый обод.
-
-**DE**
-
-1. Ziehe den Reifen auf die graue Felge.
-
-### 59
-
-![59](guide/59.webp)
-
-![59](guide/59-d.webp)
-
-**EN**
-
-1. Press the eye onto the pin.
-
-**NB**
-
-1. Trykk øyet på pinnen.
-
-**RU**
-
-1. Наденьте глаз на штифт.
-
-**DE**
-
-1. Drücke das Auge auf den Stift.
-
-### 60
-
-1 × ![6558-1](../../studio/guides/own/parts/6558-1.webp)
-
-![60](guide/60.webp)
-
-![60](guide/60-d.webp)
-
-**EN**
-
-1. Push the long end in first, up to the collar.
-
-**NB**
-
-1. Skyv den lange enden inn først, helt til ringen.
-
-**RU**
-
-1. Вставьте длинный конец до упора в буртик.
-
-**DE**
-
-1. Schiebe das lange Ende zuerst bis zum Ring hinein.
-
-### 61
-
-1 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
-
-![61](guide/61.webp)
-
-**EN**
-
-1. Press in the black pin.
-
-**NB**
-
-1. Trykk inn den svarte pinnen.
-
-**RU**
-
-1. Вставьте чёрный штифт.
-
-**DE**
-
-1. Drücke den schwarzen Stift ein.
-
-### 62
-
-1 × ![32525-4](../../studio/guides/own/parts/32525-4.webp)　2 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
-
-![62](guide/62.webp)
-
-**EN**
-
-1. Press in the black pins.
-
-**NB**
-
-1. Trykk inn de svarte pinnene.
-
-**RU**
-
-1. Вставьте чёрные штифты.
-
-**DE**
-
-1. Drücke die schwarzen Stifte ein.
-
-### 63
-
-1 × ![32523-0](../../studio/guides/own/parts/32523-0.webp)
-
-![63](guide/63.webp)
-
-**EN**
-
-1. Press the beam onto the pins.
-
-**NB**
-
-1. Trykk bjelken på pinnene.
-
-**RU**
-
-1. Наденьте балку на штифты.
-
-**DE**
-
-1. Drücke den Balken auf die Stifte.
-
-### 64
-
-1 × ![6628-0](../../studio/guides/own/parts/6628-0.webp)
-
-![64](guide/64.webp)
-
-**EN**
-
-1. Press the pin into the beam. Keep the ball on the inside.
-
-**NB**
-
-1. Trykk pinnen inn i bjelken. Hold kulen på innsiden.
-
-**RU**
-
-1. Вставьте штифт в балку шариком внутрь.
-
-**DE**
-
-1. Drücke den Stift in den Balken. Halte die Kugel auf der Innenseite.
-
-### 65
-
-2 × ![6558-1](../../studio/guides/own/parts/6558-1.webp)
-
-![65](guide/65.webp)
-
-![65](guide/65-d.webp)
-
-**EN**
-
-1. Push the long ends in first, up to the collars.
-
-**NB**
-
-1. Skyv inn de lange endene først, helt til ringene.
-
-**RU**
-
-1. Вставьте длинные концы до упора в буртики.
-
-**DE**
-
-1. Schiebe die langen Enden zuerst bis zu den Ringen hinein.
-
-### 66
-
-1 × ![64681-15](../../studio/guides/own/parts/64681-15.webp)　1 × ![64393-15](../../studio/guides/own/parts/64393-15.webp)
-
-![66](guide/66.webp)
-
-![66](guide/66-d.webp)
-
-**EN**
-
-1. Press the two white panels onto the pins, one on each side.
-
-**NB**
-
-1. Trykk de to hvite panelene på pinnene, ett på hver side.
-
-**RU**
-
-1. Наденьте белые панели на штифты с обеих сторон.
-
-**DE**
-
-1. Drücke auf jeder Seite eine weiße Verkleidung auf die Stifte.
-
-### 67
-
-![67](guide/67.webp)
-
-**EN**
-
-1. Press the end of the ear onto the blue pin. Turn both balls to the same side.
-
-**NB**
-
-1. Trykk enden av øret på den blå pinnen. Vend begge kulene samme vei.
-
-**RU**
-
-1. Наденьте конец уха на синий штифт. Оба шарика должны быть с одной стороны.
-
-**DE**
-
-1. Drücke das Ohrende auf den blauen Stift. Beide Kugeln zeigen zur gleichen Seite.
-
-### 68
-
-1 × ![32005-0](../../studio/guides/own/parts/32005-0.webp)
-
-![68](guide/68.webp)
-
-**EN**
-
-1. Snap the link onto both balls. The ear now moves with the head.
-
-**NB**
-
-1. Klikk staget på begge kulene. Øret følger nå hodet.
-
-**RU**
-
-1. Защёлкните тягу на обоих шариках. Теперь ухо движется вместе с головой.
-
-**DE**
-
-1. Drücke die Stange auf beide Kugeln. Das Ohr bewegt sich nun mit dem Kopf.
-
-### 69
-
-![69](guide/69.webp)
-
-**EN**
-
-1. Press both pins into the upright. Tip the head gently and check that the gears turn.
-
-**NB**
-
-1. Trykk begge pinnene inn i den loddrette bjelken. Vipp hodet forsiktig og se at tannhjulene går rundt.
-
-**RU**
-
-1. Вставьте оба штифта в стойку. Плавно наклоните голову и проверьте вращение шестерён.
-
-**DE**
-
-1. Drücke beide Stifte in die Stütze. Neige den Kopf vorsichtig und prüfe, ob sich die Zahnräder drehen.
-
-### 70
-
-1 × ![32009-0](../../studio/guides/own/parts/32009-0.webp)　2 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
-
-![70](guide/70.webp)
-
-**EN**
-
-1. Press in the black pins.
-
-**NB**
-
-1. Trykk inn de svarte pinnene.
-
-**RU**
-
-1. Вставьте чёрные штифты.
-
-**DE**
-
-1. Drücke die schwarzen Stifte ein.
-
-### 71
-
-1 × ![6628-0](../../studio/guides/own/parts/6628-0.webp)
-
-![71](guide/71.webp)
-
-**EN**
-
-1. Press the pin into the beam. Keep the ball on the inside.
-
-**NB**
-
-1. Trykk pinnen inn i bjelken. Hold kulen på innsiden.
-
-**RU**
-
-1. Вставьте штифт в балку шариком внутрь.
-
-**DE**
-
-1. Drücke den Stift in den Balken. Halte die Kugel auf der Innenseite.
-
-### 72
-
-1 × ![61070-15](../../studio/guides/own/parts/61070-15.webp)
-
-![72](guide/72.webp)
-
-**EN**
-
-1. Press the white curved panel over both black pins. Its lip curves down around the front.
-
-**NB**
-
-1. Trykk det hvite buede panelet over begge svarte pinner. Kanten bøyer ned foran.
-
-**RU**
-
-1. Наденьте белую изогнутую панель на оба чёрных штифта. Передний край загибается вниз.
-
-**DE**
-
-1. Drücke das gebogene weiße Paneel auf beide schwarzen Stifte. Die Vorderkante biegt sich nach unten.
-
-### 73
-
-1 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
-
-![73](guide/73.webp)
-
-**EN**
-
-1. Press in the black pin.
-
-**NB**
-
-1. Trykk inn den svarte pinnen.
-
-**RU**
-
-1. Вставьте чёрный штифт.
-
-**DE**
-
-1. Drücke den schwarzen Stift ein.
-
-### 74
-
-1 × ![42610-71](../../studio/guides/own/parts/42610-71.webp)　1 × ![50951-256](../../studio/guides/own/parts/50951-256.webp)
-
-![74](guide/74.webp)
-
-**EN**
-
-1. Stretch the tyre over the grey rim.
-
-**NB**
-
-1. Tre dekket over den grå felgen.
-
-**RU**
-
-1. Натяните шину на серый обод.
-
-**DE**
-
-1. Ziehe den Reifen auf die graue Felge.
-
-### 75
-
-![75](guide/75.webp)
-
-![75](guide/75-d.webp)
-
-**EN**
-
-1. Press the eye onto the pin.
-
-**NB**
-
-1. Trykk øyet på pinnen.
-
-**RU**
-
-1. Наденьте глаз на штифт.
-
-**DE**
-
-1. Drücke das Auge auf den Stift.
-
-### 76
-
-1 × ![6558-1](../../studio/guides/own/parts/6558-1.webp)
-
-![76](guide/76.webp)
-
-![76](guide/76-d.webp)
-
-**EN**
-
-1. Push the long end in first, up to the collar.
-
-**NB**
-
-1. Skyv den lange enden inn først, helt til ringen.
-
-**RU**
-
-1. Вставьте длинный конец до упора в буртик.
-
-**DE**
-
-1. Schiebe das lange Ende zuerst bis zum Ring hinein.
-
-### 77
-
-1 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
-
-![77](guide/77.webp)
-
-**EN**
-
-1. Press in the black pin.
-
-**NB**
-
-1. Trykk inn den svarte pinnen.
-
-**RU**
-
-1. Вставьте чёрный штифт.
-
-**DE**
-
-1. Drücke den schwarzen Stift ein.
-
-### 78
-
-1 × ![32525-4](../../studio/guides/own/parts/32525-4.webp)　2 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
-
-![78](guide/78.webp)
-
-**EN**
-
-1. Press in the black pins.
-
-**NB**
-
-1. Trykk inn de svarte pinnene.
-
-**RU**
-
-1. Вставьте чёрные штифты.
-
-**DE**
-
-1. Drücke die schwarzen Stifte ein.
-
-### 79
-
-1 × ![32523-0](../../studio/guides/own/parts/32523-0.webp)
-
-![79](guide/79.webp)
-
-**EN**
-
-1. Press the beam onto the pins.
-
-**NB**
-
-1. Trykk bjelken på pinnene.
-
-**RU**
-
-1. Наденьте балку на штифты.
-
-**DE**
-
-1. Drücke den Balken auf die Stifte.
-
-### 80
-
-1 × ![6628-0](../../studio/guides/own/parts/6628-0.webp)
-
-![80](guide/80.webp)
-
-**EN**
-
-1. Press the pin into the beam. Keep the ball on the inside.
-
-**NB**
-
-1. Trykk pinnen inn i bjelken. Hold kulen på innsiden.
-
-**RU**
-
-1. Вставьте штифт в балку шариком внутрь.
-
-**DE**
-
-1. Drücke den Stift in den Balken. Halte die Kugel auf der Innenseite.
-
-### 81
-
-2 × ![6558-1](../../studio/guides/own/parts/6558-1.webp)
-
-![81](guide/81.webp)
-
-![81](guide/81-d.webp)
-
-**EN**
-
-1. Push the long ends in first, up to the collars.
-
-**NB**
-
-1. Skyv inn de lange endene først, helt til ringene.
-
-**RU**
-
-1. Вставьте длинные концы до упора в буртики.
-
-**DE**
-
-1. Schiebe die langen Enden zuerst bis zu den Ringen hinein.
-
-### 82
-
-1 × ![64681-15](../../studio/guides/own/parts/64681-15.webp)　1 × ![64393-15](../../studio/guides/own/parts/64393-15.webp)
-
-![82](guide/82.webp)
-
-![82](guide/82-d.webp)
-
-**EN**
-
-1. Press the two white panels onto the pins, one on each side.
-
-**NB**
-
-1. Trykk de to hvite panelene på pinnene, ett på hver side.
-
-**RU**
-
-1. Наденьте белые панели на штифты с обеих сторон.
-
-**DE**
-
-1. Drücke auf jeder Seite eine weiße Verkleidung auf die Stifte.
-
-### 83
-
-![83](guide/83.webp)
-
-**EN**
-
-1. Press the end of the ear onto the blue pin. Turn both balls to the same side.
-
-**NB**
-
-1. Trykk enden av øret på den blå pinnen. Vend begge kulene samme vei.
-
-**RU**
-
-1. Наденьте конец уха на синий штифт. Оба шарика должны быть с одной стороны.
-
-**DE**
-
-1. Drücke das Ohrende auf den blauen Stift. Beide Kugeln zeigen zur gleichen Seite.
-
-### 84
-
-1 × ![32005-0](../../studio/guides/own/parts/32005-0.webp)
-
-![84](guide/84.webp)
-
-**EN**
-
-1. Snap the link onto both balls. The ear now moves with the head.
-
-**NB**
-
-1. Klikk staget på begge kulene. Øret følger nå hodet.
-
-**RU**
-
-1. Защёлкните тягу на обоих шариках. Теперь ухо движется вместе с головой.
-
-**DE**
-
-1. Drücke die Stange auf beide Kugeln. Das Ohr bewegt sich nun mit dem Kopf.
-
-### 85
-
-![85](guide/85.webp)
-
-**EN**
-
-1. Press both pins into the upright. Tip the head gently and check that the gears turn.
-
-**NB**
-
-1. Trykk begge pinnene inn i den loddrette bjelken. Vipp hodet forsiktig og se at tannhjulene går rundt.
-
-**RU**
-
-1. Вставьте оба штифта в стойку. Плавно наклоните голову и проверьте вращение шестерён.
-
-**DE**
-
-1. Drücke beide Stifte in die Stütze. Neige den Kopf vorsichtig und prüfe, ob sich die Zahnräder drehen.
-
-### 86
-
-1 × ![95658-15](../../studio/guides/own/parts/95658-15.webp)　1 × ![41239-0](../../studio/guides/own/parts/41239-0.webp)
-
-![86](guide/86.webp)
-
-**EN**
-
-1. Slide a black 13L rail between the lugs of a large motor. Align its first three holes with the lug holes. The red hub stays on the motor.
-
-**NB**
-
-1. Skyv en svart 13L-bjelke mellom festene på en stor motor. Rett inn de tre første hullene etter festehullene. Det røde navet blir på motoren.
-
-**RU**
-
-1. Заведите чёрную балку 13L между ушками большого мотора. Совместите первые три отверстия с отверстиями ушек. Красную ступицу оставьте на моторе.
-
-**DE**
-
-1. Schiebe einen schwarzen 13L-Balken zwischen die Laschen eines großen Motors. Richte die ersten drei Löcher an den Laschen aus. Die rote Nabe bleibt am Motor.
-
-### 87
-
-2 × ![32054-4](../../studio/guides/own/parts/32054-4.webp)
-
-![87](guide/87.webp)
-
-![87](guide/87-d.webp)
-
-**EN**
-
-1. Push two red bush pins from inside through the lug and into rail holes 1 and 3. Seat both bushes against the lug.
-
-**NB**
-
-1. Skyv to røde pinner med bøssing innenfra gjennom festet og inn i hull 1 og 3 i bjelken. Trykk begge bøssingene inntil festet.
-
-**RU**
-
-1. Изнутри проведите два красных штифта со втулкой через ушко в отверстия 1 и 3 балки. Прижмите втулки к ушку.
-
-**DE**
-
-1. Drücke zwei rote Buchsenstifte von innen durch die Lasche in Loch 1 und 3 des Balkens. Beide Buchsen liegen an der Lasche.
-
-### 88
-
-1 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
-
-![88](guide/88.webp)
-
-**EN**
-
-1. Put a black pin five holes from the free end, counting the end as 1.
-
-**NB**
-
-1. Sett en svart pinne i femte hull fra den frie enden.
-
-**RU**
-
-1. Вставьте чёрный штифт в пятое отверстие от свободного конца, считая крайнее первым.
-
-**DE**
-
-1. Setze einen schwarzen Stift in das fünfte Loch vom freien Ende.
-
-### 89
-
-2 × ![32073-71](../../studio/guides/own/parts/32073-71.webp)
-
-![89](guide/89.webp)
-
-![89](guide/89-d.webp)
-
-**EN**
-
-1. Push one 5L axle into each red socket.
-
-**NB**
-
-1. Skyv en 5L-aksel inn i hver røde hylse.
-
-**RU**
-
-1. Вставьте по оси 5L в каждую красную втулку.
-
-**DE**
-
-1. Stecke in jede rote Buchse eine 5L-Achse.
-
-### 90
-
-1 × ![6536-4](../../studio/guides/own/parts/6536-4.webp)
-
-![90](guide/90.webp)
-
-![90](guide/90-d.webp)
-
-**EN**
-
-1. Centre the red block on the axle nearest the hub. Turn the round hole upwards.
-
-**NB**
-
-1. Midtstill den røde klossen på akselen nærmest navet. Vend rundhullet opp.
-
-**RU**
-
-1. Поместите красный блок в центр ближней к ступице оси. Поверните круглое отверстие вверх.
-
-**DE**
-
-1. Schiebe den roten Verbinder in die Mitte der Achse an der Nabe. Drehe das Rundloch nach oben.
-
-### 91
-
-1 × ![32525-4](../../studio/guides/own/parts/32525-4.webp)　1 × ![32209-72](../../studio/guides/own/parts/32209-72.webp)
-
-![91](guide/91.webp)
-
-![91](guide/91-d.webp)
-
-**EN**
-
-1. Insert the long end of a 5.5L stop axle through hole 2 of a red 11L beam from outside. Seat the collar in the recess.
-
-**NB**
-
-1. Før den lange enden av en 5,5L-stoppaksel utenfra gjennom hull 2 i en rød 11L-bjelke. Sett kragen i fordypningen.
-
-**RU**
-
-1. Снаружи вставьте длинный конец оси 5,5L с упором во второе отверстие красной балки 11L. Посадите упор в углубление.
-
-**DE**
-
-1. Schiebe das lange Ende einer 5,5L-Anschlagachse von außen durch Loch 2 eines roten 11L-Balkens. Setze den Kragen in die Vertiefung.
-
-### 92
-
-1 × ![6558-1](../../studio/guides/own/parts/6558-1.webp)
-
-![92](guide/92.webp)
-
-![92](guide/92-d.webp)
-
-**EN**
-
-1. Push the long end in first, up to the collar.
-
-**NB**
-
-1. Skyv den lange enden inn først, helt til ringen.
-
-**RU**
-
-1. Вставьте длинный конец до упора в буртик.
-
-**DE**
-
-1. Schiebe das lange Ende zuerst bis zum Ring hinein.
-
-### 93
-
-2 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
-
-![93](guide/93.webp)
-
-**EN**
-
-1. Press in the black pins.
-
-**NB**
-
-1. Trykk inn de svarte pinnene.
-
-**RU**
-
-1. Вставьте чёрные штифты.
-
-**DE**
-
-1. Drücke die schwarzen Stifte ein.
-
-### 94
-
-1 × ![42003-4](../../studio/guides/own/parts/42003-4.webp)
-
-![94](guide/94.webp)
-
-**EN**
-
-1. Press the red block onto both pins.
-
-**NB**
-
-1. Trykk den røde klossen på begge pinnene.
-
-**RU**
-
-1. Наденьте красный блок на оба штифта.
-
-**DE**
-
-1. Drücke den roten Verbinder auf beide Stifte.
-
-### 95
-
-![95](guide/95.webp)
-
-![95](guide/95-d.webp)
-
-**EN**
-
-1. Align the hub with the axle. Press the two pins into the motor.
-
-**NB**
-
-1. Rett inn navet mot akselen. Trykk de to pinnene inn i motoren.
-
-**RU**
-
-1. Совместите ступицу с осью. Вставьте оба штифта в мотор.
-
-**DE**
-
-1. Richte die Nabe an der Achse aus. Drücke beide Stifte in den Motor.
-
-### 96
-
-1 × ![32271-0](../../studio/guides/own/parts/32271-0.webp)
-
-![96](guide/96.webp)
-
-![96](guide/96-d.webp)
-
-**EN**
-
-1. Slide the short arm onto the axle. Turn the hub by hand to match the picture.
-
-**NB**
-
-1. Skyv den korte armen på akselen. Drei navet for hånd som vist.
-
-**RU**
-
-1. Наденьте короткое плечо на ось. Поверните ступицу рукой как на рисунке.
-
-**DE**
-
-1. Schiebe den kurzen Arm auf die Achse. Drehe die Nabe von Hand wie gezeigt.
-
 ### 97
+
+1 × ![32009-0](../../studio/guides/own/parts/32009-0.webp)　2 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
 
 ![97](guide/97.webp)
 
 **EN**
 
-1. Line up the long rail with the blue pin. Press the black pin into the bracket.
+1. Press in the black pins.
 
 **NB**
 
-1. Rett inn den lange bjelken mot den blå pinnen. Trykk den svarte pinnen inn i festet.
+1. Trykk inn de svarte pinnene.
 
 **RU**
 
-1. Совместите длинную балку с синим штифтом. Вставьте чёрный штифт в опору.
+1. Вставьте чёрные штифты.
 
 **DE**
 
-1. Richte den langen Balken am blauen Stift aus. Drücke den schwarzen Stift in die Stütze.
+1. Drücke die schwarzen Stifte ein.
 
 ### 98
 
-1 × ![6587-28](../../studio/guides/own/parts/6587-28.webp)
+1 × ![6628-0](../../studio/guides/own/parts/6628-0.webp)
 
 ![98](guide/98.webp)
 
-![98](guide/98-d.webp)
-
 **EN**
 
-1. Push the tan axle through the end of the long rail into the small L. Stop at the stud.
+1. Press the pin into the beam. Keep the ball on the inside.
 
 **NB**
 
-1. Skyv den lysebrune akselen gjennom enden av bjelken og inn i den lille L-en. Stopp ved knotten.
+1. Trykk pinnen inn i bjelken. Hold kulen på innsiden.
 
 **RU**
 
-1. Проденьте бежевую ось через конец длинной балки в малый уголок до выступа.
+1. Вставьте штифт в балку шариком внутрь.
 
 **DE**
 
-1. Schiebe die beige Achse durch das Ende des langen Balkens in den kleinen Winkel. Schiebe sie bis zur Noppe ein.
+1. Drücke den Stift in den Balken. Halte die Kugel auf der Innenseite.
 
 ### 99
 
-1 × ![95658-15](../../studio/guides/own/parts/95658-15.webp)　1 × ![41239-0](../../studio/guides/own/parts/41239-0.webp)
+1 × ![61071-15](../../studio/guides/own/parts/61071-15.webp)
 
 ![99](guide/99.webp)
 
 **EN**
 
-1. Slide a black 13L rail between the lugs of a large motor. Align its first three holes with the lug holes. The red hub stays on the motor.
+1. Press the white curved panel over both black pins. Its lip curves down around the front.
 
 **NB**
 
-1. Skyv en svart 13L-bjelke mellom festene på en stor motor. Rett inn de tre første hullene etter festehullene. Det røde navet blir på motoren.
+1. Trykk det hvite buede panelet over begge svarte pinner. Kanten bøyer ned foran.
 
 **RU**
 
-1. Заведите чёрную балку 13L между ушками большого мотора. Совместите первые три отверстия с отверстиями ушек. Красную ступицу оставьте на моторе.
+1. Наденьте белую изогнутую панель на оба чёрных штифта. Передний край загибается вниз.
 
 **DE**
 
-1. Schiebe einen schwarzen 13L-Balken zwischen die Laschen eines großen Motors. Richte die ersten drei Löcher an den Laschen aus. Die rote Nabe bleibt am Motor.
+1. Drücke das gebogene weiße Paneel auf beide schwarzen Stifte. Die Vorderkante biegt sich nach unten.
 
 ### 100
 
-2 × ![32054-4](../../studio/guides/own/parts/32054-4.webp)
+1 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
 
 ![100](guide/100.webp)
 
-![100](guide/100-d.webp)
-
 **EN**
 
-1. Push two red bush pins from inside through the lug and into rail holes 1 and 3. Seat both bushes against the lug.
+1. Press in the black pin.
 
 **NB**
 
-1. Skyv to røde pinner med bøssing innenfra gjennom festet og inn i hull 1 og 3 i bjelken. Trykk begge bøssingene inntil festet.
+1. Trykk inn den svarte pinnen.
 
 **RU**
 
-1. Изнутри проведите два красных штифта со втулкой через ушко в отверстия 1 и 3 балки. Прижмите втулки к ушку.
+1. Вставьте чёрный штифт.
 
 **DE**
 
-1. Drücke zwei rote Buchsenstifte von innen durch die Lasche in Loch 1 und 3 des Balkens. Beide Buchsen liegen an der Lasche.
+1. Drücke den schwarzen Stift ein.
 
 ### 101
 
-1 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
+1 × ![42610-71](../../studio/guides/own/parts/42610-71.webp)　1 × ![50951-256](../../studio/guides/own/parts/50951-256.webp)
 
 ![101](guide/101.webp)
 
 **EN**
 
-1. On this side use hole 4 from the free end for the black pin.
+1. Stretch the tyre over the grey rim.
 
 **NB**
 
-1. På denne siden bruker du hull 4 fra den frie enden til den svarte pinnen.
+1. Tre dekket over den grå felgen.
 
 **RU**
 
-1. С этой стороны вставьте чёрный штифт в четвёртое отверстие от свободного конца.
+1. Натяните шину на серый обод.
 
 **DE**
 
-1. Setze auf dieser Seite den schwarzen Stift ins vierte Loch vom freien Ende.
+1. Ziehe den Reifen auf die graue Felge.
 
 ### 102
-
-1 × ![32525-4](../../studio/guides/own/parts/32525-4.webp)　1 × ![32209-72](../../studio/guides/own/parts/32209-72.webp)
 
 ![102](guide/102.webp)
 
@@ -2374,19 +2388,19 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **EN**
 
-1. Insert the long end of a 5.5L stop axle through hole 2 of a red 11L beam from outside. Seat the collar in the recess.
+1. Press the eye onto the pin.
 
 **NB**
 
-1. Før den lange enden av en 5,5L-stoppaksel utenfra gjennom hull 2 i en rød 11L-bjelke. Sett kragen i fordypningen.
+1. Trykk øyet på pinnen.
 
 **RU**
 
-1. Снаружи вставьте длинный конец оси 5,5L с упором во второе отверстие красной балки 11L. Посадите упор в углубление.
+1. Наденьте глаз на штифт.
 
 **DE**
 
-1. Schiebe das lange Ende einer 5,5L-Anschlagachse von außen durch Loch 2 eines roten 11L-Balkens. Setze den Kragen in die Vertiefung.
+1. Drücke das Auge auf den Stift.
 
 ### 103
 
@@ -2414,9 +2428,31 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 ### 104
 
-2 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
+1 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
 
 ![104](guide/104.webp)
+
+**EN**
+
+1. Press in the black pin.
+
+**NB**
+
+1. Trykk inn den svarte pinnen.
+
+**RU**
+
+1. Вставьте чёрный штифт.
+
+**DE**
+
+1. Drücke den schwarzen Stift ein.
+
+### 105
+
+1 × ![32525-4](../../studio/guides/own/parts/32525-4.webp)　2 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
+
+![105](guide/105.webp)
 
 **EN**
 
@@ -2434,75 +2470,53 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 1. Drücke die schwarzen Stifte ein.
 
-### 105
-
-1 × ![42003-4](../../studio/guides/own/parts/42003-4.webp)
-
-![105](guide/105.webp)
-
-**EN**
-
-1. Press the red block onto both pins.
-
-**NB**
-
-1. Trykk den røde klossen på begge pinnene.
-
-**RU**
-
-1. Наденьте красный блок на оба штифта.
-
-**DE**
-
-1. Drücke den roten Verbinder auf beide Stifte.
-
 ### 106
+
+1 × ![32523-0](../../studio/guides/own/parts/32523-0.webp)
 
 ![106](guide/106.webp)
 
-![106](guide/106-d.webp)
-
 **EN**
 
-1. Align the hub with the axle. Press the two pins into the motor.
+1. Press the beam onto the pins.
 
 **NB**
 
-1. Rett inn navet mot akselen. Trykk de to pinnene inn i motoren.
+1. Trykk bjelken på pinnene.
 
 **RU**
 
-1. Совместите ступицу с осью. Вставьте оба штифта в мотор.
+1. Наденьте балку на штифты.
 
 **DE**
 
-1. Richte die Nabe an der Achse aus. Drücke beide Stifte in den Motor.
+1. Drücke den Balken auf die Stifte.
 
 ### 107
 
-1 × ![32271-0](../../studio/guides/own/parts/32271-0.webp)
+1 × ![6628-0](../../studio/guides/own/parts/6628-0.webp)
 
 ![107](guide/107.webp)
 
-![107](guide/107-d.webp)
-
 **EN**
 
-1. Slide the short arm onto the axle. Turn the hub by hand to match the picture.
+1. Press the pin into the beam. Keep the ball on the inside.
 
 **NB**
 
-1. Skyv den korte armen på akselen. Drei navet for hånd som vist.
+1. Trykk pinnen inn i bjelken. Hold kulen på innsiden.
 
 **RU**
 
-1. Наденьте короткое плечо на ось. Поверните ступицу рукой как на рисунке.
+1. Вставьте штифт в балку шариком внутрь.
 
 **DE**
 
-1. Schiebe den kurzen Arm auf die Achse. Drehe die Nabe von Hand wie gezeigt.
+1. Drücke den Stift in den Balken. Halte die Kugel auf der Innenseite.
 
 ### 108
+
+2 × ![6558-1](../../studio/guides/own/parts/6558-1.webp)
 
 ![108](guide/108.webp)
 
@@ -2510,23 +2524,23 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **EN**
 
-1. Slide the rail onto the blue pin. Seat the black pin in the bracket. Press both grey axles into the red sockets.
+1. Push the long ends in first, up to the collars.
 
 **NB**
 
-1. Skyv bjelken på den blå pinnen. Trykk den svarte pinnen inn i festet. Trykk begge grå aksler inn i de røde hylsene.
+1. Skyv inn de lange endene først, helt til ringene.
 
 **RU**
 
-1. Наденьте балку на синий штифт. Вставьте чёрный штифт в опору. Введите серые оси в красные втулки.
+1. Вставьте длинные концы до упора в буртики.
 
 **DE**
 
-1. Schiebe den Balken auf den blauen Stift. Drücke den schwarzen Stift in die Stütze. Drücke beide grauen Achsen in die roten Buchsen.
+1. Schiebe die langen Enden zuerst bis zu den Ringen hinein.
 
 ### 109
 
-1 × ![6587-28](../../studio/guides/own/parts/6587-28.webp)
+1 × ![64681-15](../../studio/guides/own/parts/64681-15.webp)　1 × ![64393-15](../../studio/guides/own/parts/64393-15.webp)
 
 ![109](guide/109.webp)
 
@@ -2534,91 +2548,85 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **EN**
 
-1. Push the tan axle through the end of the long rail into the small L. Stop at the stud.
+1. Press the two white panels onto the pins, one on each side.
 
 **NB**
 
-1. Skyv den lysebrune akselen gjennom enden av bjelken og inn i den lille L-en. Stopp ved knotten.
+1. Trykk de to hvite panelene på pinnene, ett på hver side.
 
 **RU**
 
-1. Проденьте бежевую ось через конец длинной балки в малый уголок до выступа.
+1. Наденьте белые панели на штифты с обеих сторон.
 
 **DE**
 
-1. Schiebe die beige Achse durch das Ende des langen Balkens in den kleinen Winkel. Schiebe sie bis zur Noppe ein.
+1. Drücke auf jeder Seite eine weiße Verkleidung auf die Stifte.
 
 ### 110
-
-1 × ![32009-0](../../studio/guides/own/parts/32009-0.webp)　1 × ![3673-71](../../studio/guides/own/parts/3673-71.webp)
 
 ![110](guide/110.webp)
 
 **EN**
 
-1. Push the light grey pin into the marked hole.
+1. Press the end of the ear onto the blue pin. Turn both balls to the same side.
 
 **NB**
 
-1. Trykk den lysegrå pinnen inn i det merkede hullet.
+1. Trykk enden av øret på den blå pinnen. Vend begge kulene samme vei.
 
 **RU**
 
-1. Вставьте светло-серый штифт в отмеченное отверстие.
+1. Наденьте конец уха на синий штифт. Оба шарика должны быть с одной стороны.
 
 **DE**
 
-1. Drücke den hellgrauen Stift ins markierte Loch.
+1. Drücke das Ohrende auf den blauen Stift. Beide Kugeln zeigen zur gleichen Seite.
 
 ### 111
+
+1 × ![32005-0](../../studio/guides/own/parts/32005-0.webp)
 
 ![111](guide/111.webp)
 
 **EN**
 
-1. Push the second hole from the short end onto the blue pin. Leave the cross hole free.
-2. Hold the long arm parallel to the motor.
+1. Snap the link onto both balls. The ear now moves with the head.
 
 **NB**
 
-1. Trykk det andre hullet fra den korte enden på den blå pinnen. La krysshullet være fritt.
-2. Hold den lange armen parallelt med motoren.
+1. Klikk staget på begge kulene. Øret følger nå hodet.
 
 **RU**
 
-1. Наденьте на синий штифт второе отверстие от конца короткого плеча. Крестовое отверстие оставьте свободным.
-2. Держите длинное плечо параллельно мотору.
+1. Защёлкните тягу на обоих шариках. Теперь ухо движется вместе с головой.
 
 **DE**
 
-1. Drücke das zweite Loch vom kurzen Ende auf den blauen Stift. Lass das Kreuzloch frei.
-2. Halte den langen Arm parallel zum Motor.
+1. Drücke die Stange auf beide Kugeln. Das Ohr bewegt sich nun mit dem Kopf.
 
 ### 112
-
-1 × ![32009-0](../../studio/guides/own/parts/32009-0.webp)　1 × ![3673-71](../../studio/guides/own/parts/3673-71.webp)
 
 ![112](guide/112.webp)
 
 **EN**
 
-1. Push the light grey pin into the marked hole.
+1. Press both pins into the upright. Tip the head gently and check that the gears turn.
 
 **NB**
 
-1. Trykk den lysegrå pinnen inn i det merkede hullet.
+1. Trykk begge pinnene inn i den loddrette bjelken. Vipp hodet forsiktig og se at tannhjulene går rundt.
 
 **RU**
 
-1. Вставьте светло-серый штифт в отмеченное отверстие.
+1. Вставьте оба штифта в стойку. Плавно наклоните голову и проверьте вращение шестерён.
 
 **DE**
 
-1. Drücke den hellgrauen Stift ins markierte Loch.
+1. Drücke beide Stifte in die Stütze. Neige den Kopf vorsichtig und prüfe, ob sich die Zahnräder drehen.
 
 ### 113
 
-1 × ![64179-71](../../studio/guides/own/parts/64179-71.webp)　4 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
+1 × ![32009-0](../../studio/guides/own/parts/32009-0.webp)　2 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
 
 ![113](guide/113.webp)
 
@@ -2640,97 +2648,91 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 ### 114
 
-1 × ![40490-0](../../studio/guides/own/parts/40490-0.webp)　1 × ![6558-1](../../studio/guides/own/parts/6558-1.webp)
+1 × ![6628-0](../../studio/guides/own/parts/6628-0.webp)
 
 ![114](guide/114.webp)
 
-![114](guide/114-d.webp)
-
 **EN**
 
-1. Push the short end of the blue pin in first.
+1. Press the pin into the beam. Keep the ball on the inside.
 
 **NB**
 
-1. Trykk inn den korte enden av den blå pinnen først.
+1. Trykk pinnen inn i bjelken. Hold kulen på innsiden.
 
 **RU**
 
-1. Вставьте синий штифт коротким концом вперёд.
+1. Вставьте штифт в балку шариком внутрь.
 
 **DE**
 
-1. Stecke den blauen Stift mit dem kurzen Ende zuerst ein.
+1. Drücke den Stift in den Balken. Halte die Kugel auf der Innenseite.
 
 ### 115
 
-2 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
+1 × ![61070-15](../../studio/guides/own/parts/61070-15.webp)
 
 ![115](guide/115.webp)
 
 **EN**
 
-1. Press in the black pins.
+1. Press the white curved panel over both black pins. Its lip curves down around the front.
 
 **NB**
 
-1. Trykk inn de svarte pinnene.
+1. Trykk det hvite buede panelet over begge svarte pinner. Kanten bøyer ned foran.
 
 **RU**
 
-1. Вставьте чёрные штифты.
+1. Наденьте белую изогнутую панель на оба чёрных штифта. Передний край загибается вниз.
 
 **DE**
 
-1. Drücke die schwarzen Stifte ein.
+1. Drücke das gebogene weiße Paneel auf beide schwarzen Stifte. Die Vorderkante biegt sich nach unten.
 
 ### 116
 
-1 × ![32316-0](../../studio/guides/own/parts/32316-0.webp)
+1 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
 
 ![116](guide/116.webp)
 
-![116](guide/116-d.webp)
-
 **EN**
 
-1. Press the end of the short beam onto the blue pin. Line up both beams.
+1. Press in the black pin.
 
 **NB**
 
-1. Trykk enden av den korte bjelken på den blå pinnen. Legg bjelkene langs hverandre.
+1. Trykk inn den svarte pinnen.
 
 **RU**
 
-1. Наденьте конец короткой балки на синий штифт. Выровняйте обе балки.
+1. Вставьте чёрный штифт.
 
 **DE**
 
-1. Drücke das Ende des kurzen Balkens auf den blauen Stift. Richte beide Balken gleich aus.
+1. Drücke den schwarzen Stift ein.
 
 ### 117
 
-1 × ![3673-71](../../studio/guides/own/parts/3673-71.webp)
+1 × ![42610-71](../../studio/guides/own/parts/42610-71.webp)　1 × ![50951-256](../../studio/guides/own/parts/50951-256.webp)
 
 ![117](guide/117.webp)
 
-![117](guide/117-d.webp)
-
 **EN**
 
-1. Press the grey pin into the frame from inside.
+1. Stretch the tyre over the grey rim.
 
 **NB**
 
-1. Trykk den grå pinnen inn i rammen fra innsiden.
+1. Tre dekket over den grå felgen.
 
 **RU**
 
-1. Вставьте серый штифт в раму изнутри.
+1. Натяните шину на серый обод.
 
 **DE**
 
-1. Drücke den grauen Stift von innen in den Rahmen.
+1. Ziehe den Reifen auf die graue Felge.
 
 ### 118
 
@@ -2740,475 +2742,27 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **EN**
 
-1. Slip the long beam into the frame. Press its end onto the grey pin.
+1. Press the eye onto the pin.
 
 **NB**
 
-1. Før den lange bjelken inn i rammen. Trykk enden på den grå pinnen.
+1. Trykk øyet på pinnen.
 
 **RU**
 
-1. Заведите длинную балку в раму. Наденьте конец на серый штифт.
+1. Наденьте глаз на штифт.
 
 **DE**
 
-1. Führe den langen Balken in den Rahmen. Drücke das Ende auf den grauen Stift.
+1. Drücke das Auge auf den Stift.
 
 ### 119
 
-1 × ![40490-0](../../studio/guides/own/parts/40490-0.webp)　1 × ![6558-1](../../studio/guides/own/parts/6558-1.webp)
+1 × ![6558-1](../../studio/guides/own/parts/6558-1.webp)
 
 ![119](guide/119.webp)
 
 ![119](guide/119-d.webp)
-
-**EN**
-
-1. Push the short end of the blue pin in first.
-
-**NB**
-
-1. Trykk inn den korte enden av den blå pinnen først.
-
-**RU**
-
-1. Вставьте синий штифт коротким концом вперёд.
-
-**DE**
-
-1. Stecke den blauen Stift mit dem kurzen Ende zuerst ein.
-
-### 120
-
-1 × ![32316-0](../../studio/guides/own/parts/32316-0.webp)
-
-![120](guide/120.webp)
-
-![120](guide/120-d.webp)
-
-**EN**
-
-1. Press the end of the short beam onto the blue pin. Line up both beams.
-
-**NB**
-
-1. Trykk enden av den korte bjelken på den blå pinnen. Legg bjelkene langs hverandre.
-
-**RU**
-
-1. Наденьте конец короткой балки на синий штифт. Выровняйте обе балки.
-
-**DE**
-
-1. Drücke das Ende des kurzen Balkens auf den blauen Stift. Richte beide Balken gleich aus.
-
-### 121
-
-1 × ![3673-71](../../studio/guides/own/parts/3673-71.webp)
-
-![121](guide/121.webp)
-
-![121](guide/121-d.webp)
-
-**EN**
-
-1. Press the grey pin into the frame from inside.
-
-**NB**
-
-1. Trykk den grå pinnen inn i rammen fra innsiden.
-
-**RU**
-
-1. Вставьте серый штифт в раму изнутри.
-
-**DE**
-
-1. Drücke den grauen Stift von innen in den Rahmen.
-
-### 122
-
-![122](guide/122.webp)
-
-![122](guide/122-d.webp)
-
-**EN**
-
-1. Slip the long beam into the frame. Press its end onto the grey pin.
-
-**NB**
-
-1. Før den lange bjelken inn i rammen. Trykk enden på den grå pinnen.
-
-**RU**
-
-1. Заведите длинную балку в раму. Наденьте конец на серый штифт.
-
-**DE**
-
-1. Führe den langen Balken in den Rahmen. Drücke das Ende auf den grauen Stift.
-
-### 123
-
-![123](guide/123.webp)
-
-**EN**
-
-1. Press the two black pins of the frame into the bent beam.
-
-**NB**
-
-1. Trykk de to svarte pinnene på rammen inn i vinkelbjelken.
-
-**RU**
-
-1. Вставьте два чёрных штифта рамы в изогнутую балку.
-
-**DE**
-
-1. Drücke die beiden schwarzen Stifte des Rahmens in den Winkelbalken.
-
-### 124
-
-![124](guide/124.webp)
-
-**EN**
-
-1. Close the other side. Fit all three pins.
-
-**NB**
-
-1. Lukk den andre siden. Treff alle tre pinnene.
-
-**RU**
-
-1. Закройте вторую сторону. Совместите все три штифта.
-
-**DE**
-
-1. Schließe die andere Seite. Setze den Balken auf alle drei Stifte.
-
-### 125
-
-4 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
-
-![125](guide/125.webp)
-
-**EN**
-
-1. On each side, count from the cross hole on each of the two bent beams. Press a black pin into hole 3 of each beam.
-
-**NB**
-
-1. Tell fra krysshullet på hver av de to vinklede bjelkene på hver side. Trykk en svart pinne inn i hull 3 på hver bjelke.
-
-**RU**
-
-1. С каждой стороны отсчитайте на обеих изогнутых балках по три отверстия, начиная с крестового. Вставьте в третьи отверстия чёрные штифты.
-
-**DE**
-
-1. Zähle auf jeder Seite bei beiden Winkeln vom Kreuzloch aus. Drücke je einen schwarzen Stift in Loch 3.
-
-### 126
-
-2 × ![32523-0](../../studio/guides/own/parts/32523-0.webp)
-
-![126](guide/126.webp)
-
-**EN**
-
-1. Fit a 3L beam over each pair of pins. Leave the hole nearest the motor socket empty.
-2. Turn the gears slowly by hand. The head should nod without catching.
-
-**NB**
-
-1. Sett en 3L-bjelke på hvert pinnepar. La hullet nærmest motorkontakten være tomt.
-2. Drei tannhjulene sakte for hånd. Hodet skal nikke uten å sette seg fast.
-
-**RU**
-
-1. Наденьте на каждую пару штифтов балку 3L. Оставьте свободным отверстие, ближайшее к разъёму мотора.
-2. Медленно поверните шестерни рукой. Голова должна кивать без заеданий.
-
-**DE**
-
-1. Setze auf jedes Stiftpaar einen 3L-Balken. Lass das Loch am nächsten zur Motorbuchse frei.
-2. Drehe die Zahnräder langsam von Hand. Der Kopf muss sich ohne Haken neigen.
-
-### 127
-
-1 × ![63869-71](../../studio/guides/own/parts/63869-71.webp)　2 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
-
-![127](guide/127.webp)
-
-**EN**
-
-1. Press in the black pins.
-
-**NB**
-
-1. Trykk inn de svarte pinnene.
-
-**RU**
-
-1. Вставьте чёрные штифты.
-
-**DE**
-
-1. Drücke die schwarzen Stifte ein.
-
-### 128
-
-![128](guide/128.webp)
-
-**EN**
-
-1. Press both pins into the grey motor lugs. The bent beam is hidden here.
-
-**NB**
-
-1. Trykk begge pinnene inn i de grå motorfestene. Vinkelbjelken er skjult her.
-
-**RU**
-
-1. Вставьте оба штифта в серые ушки мотора. Изогнутая балка здесь не показана.
-
-**DE**
-
-1. Drücke beide Stifte in die grauen Motorlaschen. Der Winkelbalken ist hier ausgeblendet.
-
-### 129
-
-1 × ![32062-4](../../studio/guides/own/parts/32062-4.webp)
-
-![129](guide/129.webp)
-
-![129](guide/129-d.webp)
-
-**EN**
-
-1. Push the axle through until both ends are flush.
-
-**NB**
-
-1. Skyv akselen inn til begge endene ligger i flukt.
-
-**RU**
-
-1. Вставьте ось заподлицо с обеих сторон.
-
-**DE**
-
-1. Schiebe die Achse ein, bis beide Enden bündig sind.
-
-### 130
-
-1 × ![63869-71](../../studio/guides/own/parts/63869-71.webp)　2 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
-
-![130](guide/130.webp)
-
-**EN**
-
-1. Press in the black pins.
-
-**NB**
-
-1. Trykk inn de svarte pinnene.
-
-**RU**
-
-1. Вставьте чёрные штифты.
-
-**DE**
-
-1. Drücke die schwarzen Stifte ein.
-
-### 131
-
-![131](guide/131.webp)
-
-**EN**
-
-1. Press both pins into the grey motor lugs. The bent beam is hidden here.
-
-**NB**
-
-1. Trykk begge pinnene inn i de grå motorfestene. Vinkelbjelken er skjult her.
-
-**RU**
-
-1. Вставьте оба штифта в серые ушки мотора. Изогнутая балка здесь не показана.
-
-**DE**
-
-1. Drücke beide Stifte in die grauen Motorlaschen. Der Winkelbalken ist hier ausgeblendet.
-
-### 132
-
-1 × ![32062-4](../../studio/guides/own/parts/32062-4.webp)
-
-![132](guide/132.webp)
-
-![132](guide/132-d.webp)
-
-**EN**
-
-1. Push the axle through until both ends are flush.
-
-**NB**
-
-1. Skyv akselen inn til begge endene ligger i flukt.
-
-**RU**
-
-1. Вставьте ось заподлицо с обеих сторон.
-
-**DE**
-
-1. Schiebe die Achse ein, bis beide Enden bündig sind.
-
-### 133
-
-1 × ![32271-0](../../studio/guides/own/parts/32271-0.webp)　2 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
-
-![133](guide/133.webp)
-
-**EN**
-
-1. Press in the black pins.
-
-**NB**
-
-1. Trykk inn de svarte pinnene.
-
-**RU**
-
-1. Вставьте чёрные штифты.
-
-**DE**
-
-1. Drücke die schwarzen Stifte ein.
-
-### 134
-
-1 × ![4519-71](../../studio/guides/own/parts/4519-71.webp)
-
-![134](guide/134.webp)
-
-![134](guide/134-d.webp)
-
-**EN**
-
-1. Centre the grey axle in the tip. Leave one stud on each side.
-
-**NB**
-
-1. Midtstill den grå akselen i spissen. La én knott stikke ut på hver side.
-
-**RU**
-
-1. Выровняйте серую ось на конце. Оставьте по одному делению с каждой стороны.
-
-**DE**
-
-1. Schiebe die graue Achse mittig in die Spitze. Lass auf jeder Seite eine Noppe überstehen.
-
-### 135
-
-2 × ![41669-15](../../studio/guides/own/parts/41669-15.webp)
-
-![135](guide/135.webp)
-
-![135](guide/135-d.webp)
-
-**EN**
-
-1. Press a white toe onto each end of the axle.
-
-**NB**
-
-1. Trykk en hvit tå på hver ende av akselen.
-
-**RU**
-
-1. Наденьте по белому пальцу на каждый конец оси.
-
-**DE**
-
-1. Stecke auf jedes Achsende eine weiße Zehe.
-
-### 136
-
-![136](guide/136.webp)
-
-**EN**
-
-1. Press the bent beam onto the blue pin. Point the toes forwards.
-
-**NB**
-
-1. Trykk vinkelbjelken på den blå pinnen. Vend tærne framover.
-
-**RU**
-
-1. Наденьте изогнутую балку на синий штифт. Направьте пальцы вперёд.
-
-**DE**
-
-1. Drücke den Winkelbalken auf den blauen Stift. Die Zehen zeigen nach vorn.
-
-### 137
-
-1 × ![40490-0](../../studio/guides/own/parts/40490-0.webp)
-
-![137](guide/137.webp)
-
-**EN**
-
-1. Press the top hole onto the grey pin. Fit the other pins at the same time.
-
-**NB**
-
-1. Trykk det øverste hullet på den grå pinnen. Treff de andre pinnene samtidig.
-
-**RU**
-
-1. Наденьте верхнее отверстие на серый штифт. Одновременно вставьте остальные штифты.
-
-**DE**
-
-1. Drücke das oberste Loch auf den grauen Stift. Setze gleichzeitig die anderen Stifte ein.
-
-### 138
-
-1 × ![32271-0](../../studio/guides/own/parts/32271-0.webp)　2 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
-
-![138](guide/138.webp)
-
-**EN**
-
-1. Press in the black pins.
-
-**NB**
-
-1. Trykk inn de svarte pinnene.
-
-**RU**
-
-1. Вставьте чёрные штифты.
-
-**DE**
-
-1. Drücke die schwarzen Stifte ein.
-
-### 139
-
-1 × ![6558-1](../../studio/guides/own/parts/6558-1.webp)
-
-![139](guide/139.webp)
-
-![139](guide/139-d.webp)
 
 **EN**
 
@@ -3226,13 +2780,365 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 1. Schiebe das lange Ende zuerst bis zum Ring hinein.
 
-### 140
+### 120
+
+1 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
+
+![120](guide/120.webp)
+
+**EN**
+
+1. Press in the black pin.
+
+**NB**
+
+1. Trykk inn den svarte pinnen.
+
+**RU**
+
+1. Вставьте чёрный штифт.
+
+**DE**
+
+1. Drücke den schwarzen Stift ein.
+
+### 121
+
+1 × ![32525-4](../../studio/guides/own/parts/32525-4.webp)　2 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
+
+![121](guide/121.webp)
+
+**EN**
+
+1. Press in the black pins.
+
+**NB**
+
+1. Trykk inn de svarte pinnene.
+
+**RU**
+
+1. Вставьте чёрные штифты.
+
+**DE**
+
+1. Drücke die schwarzen Stifte ein.
+
+### 122
+
+1 × ![32523-0](../../studio/guides/own/parts/32523-0.webp)
+
+![122](guide/122.webp)
+
+**EN**
+
+1. Press the beam onto the pins.
+
+**NB**
+
+1. Trykk bjelken på pinnene.
+
+**RU**
+
+1. Наденьте балку на штифты.
+
+**DE**
+
+1. Drücke den Balken auf die Stifte.
+
+### 123
+
+1 × ![6628-0](../../studio/guides/own/parts/6628-0.webp)
+
+![123](guide/123.webp)
+
+**EN**
+
+1. Press the pin into the beam. Keep the ball on the inside.
+
+**NB**
+
+1. Trykk pinnen inn i bjelken. Hold kulen på innsiden.
+
+**RU**
+
+1. Вставьте штифт в балку шариком внутрь.
+
+**DE**
+
+1. Drücke den Stift in den Balken. Halte die Kugel auf der Innenseite.
+
+### 124
+
+2 × ![6558-1](../../studio/guides/own/parts/6558-1.webp)
+
+![124](guide/124.webp)
+
+![124](guide/124-d.webp)
+
+**EN**
+
+1. Push the long ends in first, up to the collars.
+
+**NB**
+
+1. Skyv inn de lange endene først, helt til ringene.
+
+**RU**
+
+1. Вставьте длинные концы до упора в буртики.
+
+**DE**
+
+1. Schiebe die langen Enden zuerst bis zu den Ringen hinein.
+
+### 125
+
+1 × ![64681-15](../../studio/guides/own/parts/64681-15.webp)　1 × ![64393-15](../../studio/guides/own/parts/64393-15.webp)
+
+![125](guide/125.webp)
+
+![125](guide/125-d.webp)
+
+**EN**
+
+1. Press the two white panels onto the pins, one on each side.
+
+**NB**
+
+1. Trykk de to hvite panelene på pinnene, ett på hver side.
+
+**RU**
+
+1. Наденьте белые панели на штифты с обеих сторон.
+
+**DE**
+
+1. Drücke auf jeder Seite eine weiße Verkleidung auf die Stifte.
+
+### 126
+
+![126](guide/126.webp)
+
+**EN**
+
+1. Press the end of the ear onto the blue pin. Turn both balls to the same side.
+
+**NB**
+
+1. Trykk enden av øret på den blå pinnen. Vend begge kulene samme vei.
+
+**RU**
+
+1. Наденьте конец уха на синий штифт. Оба шарика должны быть с одной стороны.
+
+**DE**
+
+1. Drücke das Ohrende auf den blauen Stift. Beide Kugeln zeigen zur gleichen Seite.
+
+### 127
+
+1 × ![32005-0](../../studio/guides/own/parts/32005-0.webp)
+
+![127](guide/127.webp)
+
+**EN**
+
+1. Snap the link onto both balls. The ear now moves with the head.
+
+**NB**
+
+1. Klikk staget på begge kulene. Øret følger nå hodet.
+
+**RU**
+
+1. Защёлкните тягу на обоих шариках. Теперь ухо движется вместе с головой.
+
+**DE**
+
+1. Drücke die Stange auf beide Kugeln. Das Ohr bewegt sich nun mit dem Kopf.
+
+### 128
+
+![128](guide/128.webp)
+
+**EN**
+
+1. Press both pins into the upright. Tip the head gently and check that the gears turn.
+
+**NB**
+
+1. Trykk begge pinnene inn i den loddrette bjelken. Vipp hodet forsiktig og se at tannhjulene går rundt.
+
+**RU**
+
+1. Вставьте оба штифта в стойку. Плавно наклоните голову и проверьте вращение шестерён.
+
+**DE**
+
+1. Drücke beide Stifte in die Stütze. Neige den Kopf vorsichtig und prüfe, ob sich die Zahnräder drehen.
+
+### 129
+
+1 × ![63869-71](../../studio/guides/own/parts/63869-71.webp)　2 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
+
+![129](guide/129.webp)
+
+**EN**
+
+1. Press in the black pins.
+
+**NB**
+
+1. Trykk inn de svarte pinnene.
+
+**RU**
+
+1. Вставьте чёрные штифты.
+
+**DE**
+
+1. Drücke die schwarzen Stifte ein.
+
+### 130
+
+![130](guide/130.webp)
+
+**EN**
+
+1. Press both pins into the grey motor lugs. The bent beam is hidden here.
+
+**NB**
+
+1. Trykk begge pinnene inn i de grå motorfestene. Vinkelbjelken er skjult her.
+
+**RU**
+
+1. Вставьте оба штифта в серые ушки мотора. Изогнутая балка здесь не показана.
+
+**DE**
+
+1. Drücke beide Stifte in die grauen Motorlaschen. Der Winkelbalken ist hier ausgeblendet.
+
+### 131
+
+1 × ![32062-4](../../studio/guides/own/parts/32062-4.webp)
+
+![131](guide/131.webp)
+
+![131](guide/131-d.webp)
+
+**EN**
+
+1. Push the axle through until both ends are flush.
+
+**NB**
+
+1. Skyv akselen inn til begge endene ligger i flukt.
+
+**RU**
+
+1. Вставьте ось заподлицо с обеих сторон.
+
+**DE**
+
+1. Schiebe die Achse ein, bis beide Enden bündig sind.
+
+### 132
+
+1 × ![63869-71](../../studio/guides/own/parts/63869-71.webp)　2 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
+
+![132](guide/132.webp)
+
+**EN**
+
+1. Press in the black pins.
+
+**NB**
+
+1. Trykk inn de svarte pinnene.
+
+**RU**
+
+1. Вставьте чёрные штифты.
+
+**DE**
+
+1. Drücke die schwarzen Stifte ein.
+
+### 133
+
+![133](guide/133.webp)
+
+**EN**
+
+1. Press both pins into the grey motor lugs. The bent beam is hidden here.
+
+**NB**
+
+1. Trykk begge pinnene inn i de grå motorfestene. Vinkelbjelken er skjult her.
+
+**RU**
+
+1. Вставьте оба штифта в серые ушки мотора. Изогнутая балка здесь не показана.
+
+**DE**
+
+1. Drücke beide Stifte in die grauen Motorlaschen. Der Winkelbalken ist hier ausgeblendet.
+
+### 134
+
+1 × ![32062-4](../../studio/guides/own/parts/32062-4.webp)
+
+![134](guide/134.webp)
+
+![134](guide/134-d.webp)
+
+**EN**
+
+1. Push the axle through until both ends are flush.
+
+**NB**
+
+1. Skyv akselen inn til begge endene ligger i flukt.
+
+**RU**
+
+1. Вставьте ось заподлицо с обеих сторон.
+
+**DE**
+
+1. Schiebe die Achse ein, bis beide Enden bündig sind.
+
+### 135
+
+1 × ![32271-0](../../studio/guides/own/parts/32271-0.webp)　2 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
+
+![135](guide/135.webp)
+
+**EN**
+
+1. Press in the black pins.
+
+**NB**
+
+1. Trykk inn de svarte pinnene.
+
+**RU**
+
+1. Вставьте чёрные штифты.
+
+**DE**
+
+1. Drücke die schwarzen Stifte ein.
+
+### 136
 
 1 × ![4519-71](../../studio/guides/own/parts/4519-71.webp)
 
-![140](guide/140.webp)
+![136](guide/136.webp)
 
-![140](guide/140-d.webp)
+![136](guide/136-d.webp)
 
 **EN**
 
@@ -3250,13 +3156,13 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 1. Schiebe die graue Achse mittig in die Spitze. Lass auf jeder Seite eine Noppe überstehen.
 
-### 141
+### 137
 
 2 × ![41669-15](../../studio/guides/own/parts/41669-15.webp)
 
-![141](guide/141.webp)
+![137](guide/137.webp)
 
-![141](guide/141-d.webp)
+![137](guide/137-d.webp)
 
 **EN**
 
@@ -3274,31 +3180,31 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 1. Stecke auf jedes Achsende eine weiße Zehe.
 
-### 142
+### 138
 
-![142](guide/142.webp)
+![138](guide/138.webp)
 
 **EN**
 
-1. Fit both blue pins at once. Point the toes forwards.
+1. Press the bent beam onto the blue pin. Point the toes forwards.
 
 **NB**
 
-1. Treff begge de blå pinnene samtidig. Vend tærne framover.
+1. Trykk vinkelbjelken på den blå pinnen. Vend tærne framover.
 
 **RU**
 
-1. Вставьте оба синих штифта одновременно. Направьте пальцы вперёд.
+1. Наденьте изогнутую балку на синий штифт. Направьте пальцы вперёд.
 
 **DE**
 
-1. Setze beide blauen Stifte gleichzeitig ein. Die Zehen zeigen nach vorn.
+1. Drücke den Winkelbalken auf den blauen Stift. Die Zehen zeigen nach vorn.
 
-### 143
+### 139
 
 1 × ![40490-0](../../studio/guides/own/parts/40490-0.webp)
 
-![143](guide/143.webp)
+![139](guide/139.webp)
 
 **EN**
 
@@ -3316,11 +3222,11 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 1. Drücke das oberste Loch auf den grauen Stift. Setze gleichzeitig die anderen Stifte ein.
 
-### 144
+### 140
 
-1 × ![40490-0](../../studio/guides/own/parts/40490-0.webp)　2 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
+1 × ![32271-0](../../studio/guides/own/parts/32271-0.webp)　2 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
 
-![144](guide/144.webp)
+![140](guide/140.webp)
 
 **EN**
 
@@ -3337,6 +3243,98 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 **DE**
 
 1. Drücke die schwarzen Stifte ein.
+
+### 141
+
+1 × ![6558-1](../../studio/guides/own/parts/6558-1.webp)
+
+![141](guide/141.webp)
+
+![141](guide/141-d.webp)
+
+**EN**
+
+1. Push the long end in first, up to the collar.
+
+**NB**
+
+1. Skyv den lange enden inn først, helt til ringen.
+
+**RU**
+
+1. Вставьте длинный конец до упора в буртик.
+
+**DE**
+
+1. Schiebe das lange Ende zuerst bis zum Ring hinein.
+
+### 142
+
+1 × ![4519-71](../../studio/guides/own/parts/4519-71.webp)
+
+![142](guide/142.webp)
+
+![142](guide/142-d.webp)
+
+**EN**
+
+1. Centre the grey axle in the tip. Leave one stud on each side.
+
+**NB**
+
+1. Midtstill den grå akselen i spissen. La én knott stikke ut på hver side.
+
+**RU**
+
+1. Выровняйте серую ось на конце. Оставьте по одному делению с каждой стороны.
+
+**DE**
+
+1. Schiebe die graue Achse mittig in die Spitze. Lass auf jeder Seite eine Noppe überstehen.
+
+### 143
+
+2 × ![41669-15](../../studio/guides/own/parts/41669-15.webp)
+
+![143](guide/143.webp)
+
+![143](guide/143-d.webp)
+
+**EN**
+
+1. Press a white toe onto each end of the axle.
+
+**NB**
+
+1. Trykk en hvit tå på hver ende av akselen.
+
+**RU**
+
+1. Наденьте по белому пальцу на каждый конец оси.
+
+**DE**
+
+1. Stecke auf jedes Achsende eine weiße Zehe.
+
+### 144
+
+![144](guide/144.webp)
+
+**EN**
+
+1. Fit both blue pins at once. Point the toes forwards.
+
+**NB**
+
+1. Treff begge de blå pinnene samtidig. Vend tærne framover.
+
+**RU**
+
+1. Вставьте оба синих штифта одновременно. Направьте пальцы вперёд.
+
+**DE**
+
+1. Setze beide blauen Stifte gleichzeitig ein. Die Zehen zeigen nach vorn.
 
 ### 145
 
@@ -3346,295 +3344,25 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **EN**
 
-1. Press the beam onto the pins.
+1. Press the top hole onto the grey pin. Fit the other pins at the same time.
 
 **NB**
 
-1. Trykk bjelken på pinnene.
+1. Trykk det øverste hullet på den grå pinnen. Treff de andre pinnene samtidig.
 
 **RU**
 
-1. Наденьте балку на штифты.
+1. Наденьте верхнее отверстие на серый штифт. Одновременно вставьте остальные штифты.
 
 **DE**
 
-1. Drücke den Balken auf die Stifte.
+1. Drücke das oberste Loch auf den grauen Stift. Setze gleichzeitig die anderen Stifte ein.
 
 ### 146
 
-2 × ![48989-71](../../studio/guides/own/parts/48989-71.webp)
-
-![146](guide/146.webp)
-
-**EN**
-
-1. Press a grey block onto each side. Fit the pegs on either side of the first black pin.
-
-**NB**
-
-1. Trykk en grå kloss på hver side. Sett tappene på hver side av den første svarte pinnen.
-
-**RU**
-
-1. Установите серые блоки с обеих сторон. Вставьте выступы по обе стороны от первого чёрного штифта.
-
-**DE**
-
-1. Drücke auf jede Seite einen grauen Verbinder. Setze die Zapfen beidseits des ersten schwarzen Stifts ein.
-
-### 147
-
-1 × ![32073-71](../../studio/guides/own/parts/32073-71.webp)
-
-![147](guide/147.webp)
-
-![147](guide/147-d.webp)
-
-**EN**
-
-1. Centre the 5L axle in the second hole from the toe.
-
-**NB**
-
-1. Midtstill 5L-akselen i det andre hullet fra tåen.
-
-**RU**
-
-1. Выровняйте ось 5L во втором отверстии от носка.
-
-**DE**
-
-1. Schiebe die 5L-Achse mittig ins zweite Loch von der Zehe aus.
-
-### 148
-
-2 × ![98347-15](../../studio/guides/own/parts/98347-15.webp)
-
-![148](guide/148.webp)
-
-![148](guide/148-d.webp)
-
-**EN**
-
-1. Slide a white claw onto each end. Point both tips down.
-
-**NB**
-
-1. Skyv en hvit klo på hver ende. Vend begge spissene ned.
-
-**RU**
-
-1. Наденьте белые когти на концы оси остриём вниз.
-
-**DE**
-
-1. Schiebe auf jedes Ende eine weiße Kralle. Beide Spitzen zeigen nach unten.
-
-### 149
-
-2 × ![3713-4](../../studio/guides/own/parts/3713-4.webp)
-
-![149](guide/149.webp)
-
-![149](guide/149-d.webp)
-
-**EN**
-
-1. Slide the red bushes up to the claws. Check the claws can turn.
-
-**NB**
-
-1. Skyv de røde ringene inn mot klørne. Sjekk at klørne kan dreie.
-
-**RU**
-
-1. Подведите красные втулки к когтям. Проверьте, что когти поворачиваются.
-
-**DE**
-
-1. Schiebe die roten Buchsen an die Krallen. Prüfe, ob sich die Krallen drehen lassen.
-
-### 150
-
-![150](guide/150.webp)
-
-**EN**
-
-1. Press the two grey pegs into the inner leg. Hold the foot steady.
-
-**NB**
-
-1. Trykk de to grå tappene inn i det innerste beinet. Hold foten i ro.
-
-**RU**
-
-1. Вставьте два серых выступа во внутреннюю часть ноги. Придерживайте стопу.
-
-**DE**
-
-1. Drücke die grauen Zapfen in den inneren Beinbalken. Halte den Fuß fest.
-
-### 151
-
-1 × ![32009-0](../../studio/guides/own/parts/32009-0.webp)　1 × ![6587-28](../../studio/guides/own/parts/6587-28.webp)
-
-![151](guide/151.webp)
-
-![151](guide/151-d.webp)
-
-**EN**
-
-1. Slide the tan axle into the end hole up to the stud.
-
-**NB**
-
-1. Skyv den lysebrune akselen inn i endehullet helt til knotten.
-
-**RU**
-
-1. Вставьте бежевую ось в крайнее отверстие до выступа.
-
-**DE**
-
-1. Schiebe die beige Achse bis zur Noppe ins Endloch.
-
-### 152
-
-1 × ![32271-0](../../studio/guides/own/parts/32271-0.webp)
-
-![152](guide/152.webp)
-
-![152](guide/152-d.webp)
-
-**EN**
-
-1. Slide the end of the shorter beam onto the axle. Push the beams together.
-
-**NB**
-
-1. Skyv enden av den korte bjelken inn på akselen. Trykk bjelkene sammen.
-
-**RU**
-
-1. Наденьте конец короткой балки на ось. Прижмите балки друг к другу.
-
-**DE**
-
-1. Schiebe das Ende des kürzeren Balkens auf die Achse. Drücke die Balken zusammen.
-
-### 153
-
-1 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
-
-![153](guide/153.webp)
-
-**EN**
-
-1. Press in the black pin.
-
-**NB**
-
-1. Trykk inn den svarte pinnen.
-
-**RU**
-
-1. Вставьте чёрный штифт.
-
-**DE**
-
-1. Drücke den schwarzen Stift ein.
-
-### 154
-
-1 × ![32524-0](../../studio/guides/own/parts/32524-0.webp)
-
-![154](guide/154.webp)
-
-**EN**
-
-1. Press the end hole onto the black pin.
-
-**NB**
-
-1. Trykk det ytterste hullet på den svarte pinnen.
-
-**RU**
-
-1. Наденьте балку крайним отверстием на чёрный штифт.
-
-**DE**
-
-1. Drücke das Endloch auf den schwarzen Stift.
-
-### 155
-
-1 × ![32271-0](../../studio/guides/own/parts/32271-0.webp)　2 × ![43093-1](../../studio/guides/own/parts/43093-1.webp)
-
-![155](guide/155.webp)
-
-**EN**
-
-1. Push the cross ends into the cross holes.
-
-**NB**
-
-1. Skyv kryssendene inn i krysshullene.
-
-**RU**
-
-1. Вставьте крестообразные концы в крестовые отверстия.
-
-**DE**
-
-1. Drücke die Kreuzenden in die Kreuzlöcher.
-
-### 156
-
-![156](guide/156.webp)
-
-**EN**
-
-1. Turn the beams until both pins line up. Press the round ends into the holes.
-
-**NB**
-
-1. Drei bjelkene til begge pinnene passer. Trykk de runde endene inn i hullene.
-
-**RU**
-
-1. Поверните балки до совмещения отверстий. Вставьте круглые концы штифтов.
-
-**DE**
-
-1. Drehe die Balken, bis beide Stifte passen. Drücke die runden Enden in die Löcher.
-
-### 157
-
-![157](guide/157.webp)
-
-![157](guide/157-d.webp)
-
-**EN**
-
-1. Slide the bend onto the motor axle. Click both pegs into the long arm.
-
-**NB**
-
-1. Tre knekken på motorakselen. Klikk begge tappene inn i den lange armen.
-
-**RU**
-
-1. Наденьте сгиб на ось мотора. Вставьте оба выступа в длинное плечо.
-
-**DE**
-
-1. Schiebe den Knick auf die Motorachse. Drücke beide Zapfen in den langen Arm.
-
-### 158
-
 1 × ![40490-0](../../studio/guides/own/parts/40490-0.webp)　2 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
 
-![158](guide/158.webp)
+![146](guide/146.webp)
 
 **EN**
 
@@ -3652,11 +3380,11 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 1. Drücke die schwarzen Stifte ein.
 
-### 159
+### 147
 
 1 × ![40490-0](../../studio/guides/own/parts/40490-0.webp)
 
-![159](guide/159.webp)
+![147](guide/147.webp)
 
 **EN**
 
@@ -3674,11 +3402,11 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 1. Drücke den Balken auf die Stifte.
 
-### 160
+### 148
 
 2 × ![48989-71](../../studio/guides/own/parts/48989-71.webp)
 
-![160](guide/160.webp)
+![148](guide/148.webp)
 
 **EN**
 
@@ -3696,13 +3424,13 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 1. Drücke auf jede Seite einen grauen Verbinder. Setze die Zapfen beidseits des ersten schwarzen Stifts ein.
 
-### 161
+### 149
 
 1 × ![32073-71](../../studio/guides/own/parts/32073-71.webp)
 
-![161](guide/161.webp)
+![149](guide/149.webp)
 
-![161](guide/161-d.webp)
+![149](guide/149-d.webp)
 
 **EN**
 
@@ -3720,13 +3448,13 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 1. Schiebe die 5L-Achse mittig ins zweite Loch von der Zehe aus.
 
-### 162
+### 150
 
 2 × ![98347-15](../../studio/guides/own/parts/98347-15.webp)
 
-![162](guide/162.webp)
+![150](guide/150.webp)
 
-![162](guide/162-d.webp)
+![150](guide/150-d.webp)
 
 **EN**
 
@@ -3744,13 +3472,13 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 1. Schiebe auf jedes Ende eine weiße Kralle. Beide Spitzen zeigen nach unten.
 
-### 163
+### 151
 
 2 × ![3713-4](../../studio/guides/own/parts/3713-4.webp)
 
-![163](guide/163.webp)
+![151](guide/151.webp)
 
-![163](guide/163-d.webp)
+![151](guide/151-d.webp)
 
 **EN**
 
@@ -3768,9 +3496,9 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 1. Schiebe die roten Buchsen an die Krallen. Prüfe, ob sich die Krallen drehen lassen.
 
-### 164
+### 152
 
-![164](guide/164.webp)
+![152](guide/152.webp)
 
 **EN**
 
@@ -3788,13 +3516,13 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 1. Drücke die grauen Zapfen in den inneren Beinbalken. Halte den Fuß fest.
 
-### 165
+### 153
 
 1 × ![32009-0](../../studio/guides/own/parts/32009-0.webp)　1 × ![6587-28](../../studio/guides/own/parts/6587-28.webp)
 
-![165](guide/165.webp)
+![153](guide/153.webp)
 
-![165](guide/165-d.webp)
+![153](guide/153-d.webp)
 
 **EN**
 
@@ -3812,13 +3540,13 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 1. Schiebe die beige Achse bis zur Noppe ins Endloch.
 
-### 166
+### 154
 
 1 × ![32271-0](../../studio/guides/own/parts/32271-0.webp)
 
-![166](guide/166.webp)
+![154](guide/154.webp)
 
-![166](guide/166-d.webp)
+![154](guide/154-d.webp)
 
 **EN**
 
@@ -3836,11 +3564,11 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 1. Schiebe das Ende des kürzeren Balkens auf die Achse. Drücke die Balken zusammen.
 
-### 167
+### 155
 
 1 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
 
-![167](guide/167.webp)
+![155](guide/155.webp)
 
 **EN**
 
@@ -3858,11 +3586,11 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 1. Drücke den schwarzen Stift ein.
 
-### 168
+### 156
 
 1 × ![32524-0](../../studio/guides/own/parts/32524-0.webp)
 
-![168](guide/168.webp)
+![156](guide/156.webp)
 
 **EN**
 
@@ -3880,11 +3608,11 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 1. Drücke das Endloch auf den schwarzen Stift.
 
-### 169
+### 157
 
 1 × ![32271-0](../../studio/guides/own/parts/32271-0.webp)　2 × ![43093-1](../../studio/guides/own/parts/43093-1.webp)
 
-![169](guide/169.webp)
+![157](guide/157.webp)
 
 **EN**
 
@@ -3902,9 +3630,9 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 1. Drücke die Kreuzenden in die Kreuzlöcher.
 
-### 170
+### 158
 
-![170](guide/170.webp)
+![158](guide/158.webp)
 
 **EN**
 
@@ -3922,11 +3650,11 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 1. Drehe die Balken, bis beide Stifte passen. Drücke die runden Enden in die Löcher.
 
-### 171
+### 159
 
-![171](guide/171.webp)
+![159](guide/159.webp)
 
-![171](guide/171-d.webp)
+![159](guide/159-d.webp)
 
 **EN**
 
@@ -3944,33 +3672,299 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 1. Schiebe den Knick auf die Motorachse. Drücke beide Zapfen in den langen Arm.
 
-### 172
+### 160
 
-1 × ![42003-4](../../studio/guides/own/parts/42003-4.webp)　1 × ![32062-4](../../studio/guides/own/parts/32062-4.webp)
+1 × ![40490-0](../../studio/guides/own/parts/40490-0.webp)　2 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
 
-![172](guide/172.webp)
-
-![172](guide/172-d.webp)
+![160](guide/160.webp)
 
 **EN**
 
-1. Insert the red axle halfway into the red block.
+1. Press in the black pins.
 
 **NB**
 
-1. Skyv den røde akselen halvveis inn i den røde klossen.
+1. Trykk inn de svarte pinnene.
 
 **RU**
 
-1. Вставьте красную ось до половины в красный блок.
+1. Вставьте чёрные штифты.
 
 **DE**
 
-1. Stecke die rote Achse zur Hälfte in den roten Verbinder.
+1. Drücke die schwarzen Stifte ein.
+
+### 161
+
+1 × ![40490-0](../../studio/guides/own/parts/40490-0.webp)
+
+![161](guide/161.webp)
+
+**EN**
+
+1. Press the beam onto the pins.
+
+**NB**
+
+1. Trykk bjelken på pinnene.
+
+**RU**
+
+1. Наденьте балку на штифты.
+
+**DE**
+
+1. Drücke den Balken auf die Stifte.
+
+### 162
+
+2 × ![48989-71](../../studio/guides/own/parts/48989-71.webp)
+
+![162](guide/162.webp)
+
+**EN**
+
+1. Press a grey block onto each side. Fit the pegs on either side of the first black pin.
+
+**NB**
+
+1. Trykk en grå kloss på hver side. Sett tappene på hver side av den første svarte pinnen.
+
+**RU**
+
+1. Установите серые блоки с обеих сторон. Вставьте выступы по обе стороны от первого чёрного штифта.
+
+**DE**
+
+1. Drücke auf jede Seite einen grauen Verbinder. Setze die Zapfen beidseits des ersten schwarzen Stifts ein.
+
+### 163
+
+1 × ![32073-71](../../studio/guides/own/parts/32073-71.webp)
+
+![163](guide/163.webp)
+
+![163](guide/163-d.webp)
+
+**EN**
+
+1. Centre the 5L axle in the second hole from the toe.
+
+**NB**
+
+1. Midtstill 5L-akselen i det andre hullet fra tåen.
+
+**RU**
+
+1. Выровняйте ось 5L во втором отверстии от носка.
+
+**DE**
+
+1. Schiebe die 5L-Achse mittig ins zweite Loch von der Zehe aus.
+
+### 164
+
+2 × ![98347-15](../../studio/guides/own/parts/98347-15.webp)
+
+![164](guide/164.webp)
+
+![164](guide/164-d.webp)
+
+**EN**
+
+1. Slide a white claw onto each end. Point both tips down.
+
+**NB**
+
+1. Skyv en hvit klo på hver ende. Vend begge spissene ned.
+
+**RU**
+
+1. Наденьте белые когти на концы оси остриём вниз.
+
+**DE**
+
+1. Schiebe auf jedes Ende eine weiße Kralle. Beide Spitzen zeigen nach unten.
+
+### 165
+
+2 × ![3713-4](../../studio/guides/own/parts/3713-4.webp)
+
+![165](guide/165.webp)
+
+![165](guide/165-d.webp)
+
+**EN**
+
+1. Slide the red bushes up to the claws. Check the claws can turn.
+
+**NB**
+
+1. Skyv de røde ringene inn mot klørne. Sjekk at klørne kan dreie.
+
+**RU**
+
+1. Подведите красные втулки к когтям. Проверьте, что когти поворачиваются.
+
+**DE**
+
+1. Schiebe die roten Buchsen an die Krallen. Prüfe, ob sich die Krallen drehen lassen.
+
+### 166
+
+![166](guide/166.webp)
+
+**EN**
+
+1. Press the two grey pegs into the inner leg. Hold the foot steady.
+
+**NB**
+
+1. Trykk de to grå tappene inn i det innerste beinet. Hold foten i ro.
+
+**RU**
+
+1. Вставьте два серых выступа во внутреннюю часть ноги. Придерживайте стопу.
+
+**DE**
+
+1. Drücke die grauen Zapfen in den inneren Beinbalken. Halte den Fuß fest.
+
+### 167
+
+1 × ![32009-0](../../studio/guides/own/parts/32009-0.webp)　1 × ![6587-28](../../studio/guides/own/parts/6587-28.webp)
+
+![167](guide/167.webp)
+
+![167](guide/167-d.webp)
+
+**EN**
+
+1. Slide the tan axle into the end hole up to the stud.
+
+**NB**
+
+1. Skyv den lysebrune akselen inn i endehullet helt til knotten.
+
+**RU**
+
+1. Вставьте бежевую ось в крайнее отверстие до выступа.
+
+**DE**
+
+1. Schiebe die beige Achse bis zur Noppe ins Endloch.
+
+### 168
+
+1 × ![32271-0](../../studio/guides/own/parts/32271-0.webp)
+
+![168](guide/168.webp)
+
+![168](guide/168-d.webp)
+
+**EN**
+
+1. Slide the end of the shorter beam onto the axle. Push the beams together.
+
+**NB**
+
+1. Skyv enden av den korte bjelken inn på akselen. Trykk bjelkene sammen.
+
+**RU**
+
+1. Наденьте конец короткой балки на ось. Прижмите балки друг к другу.
+
+**DE**
+
+1. Schiebe das Ende des kürzeren Balkens auf die Achse. Drücke die Balken zusammen.
+
+### 169
+
+1 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
+
+![169](guide/169.webp)
+
+**EN**
+
+1. Press in the black pin.
+
+**NB**
+
+1. Trykk inn den svarte pinnen.
+
+**RU**
+
+1. Вставьте чёрный штифт.
+
+**DE**
+
+1. Drücke den schwarzen Stift ein.
+
+### 170
+
+1 × ![32524-0](../../studio/guides/own/parts/32524-0.webp)
+
+![170](guide/170.webp)
+
+**EN**
+
+1. Press the end hole onto the black pin.
+
+**NB**
+
+1. Trykk det ytterste hullet på den svarte pinnen.
+
+**RU**
+
+1. Наденьте балку крайним отверстием на чёрный штифт.
+
+**DE**
+
+1. Drücke das Endloch auf den schwarzen Stift.
+
+### 171
+
+1 × ![32271-0](../../studio/guides/own/parts/32271-0.webp)　2 × ![43093-1](../../studio/guides/own/parts/43093-1.webp)
+
+![171](guide/171.webp)
+
+**EN**
+
+1. Push the cross ends into the cross holes.
+
+**NB**
+
+1. Skyv kryssendene inn i krysshullene.
+
+**RU**
+
+1. Вставьте крестообразные концы в крестовые отверстия.
+
+**DE**
+
+1. Drücke die Kreuzenden in die Kreuzlöcher.
+
+### 172
+
+![172](guide/172.webp)
+
+**EN**
+
+1. Turn the beams until both pins line up. Press the round ends into the holes.
+
+**NB**
+
+1. Drei bjelkene til begge pinnene passer. Trykk de runde endene inn i hullene.
+
+**RU**
+
+1. Поверните балки до совмещения отверстий. Вставьте круглые концы штифтов.
+
+**DE**
+
+1. Drehe die Balken, bis beide Stifte passen. Drücke die runden Enden in die Löcher.
 
 ### 173
-
-1 × ![60483-0](../../studio/guides/own/parts/60483-0.webp)
 
 ![173](guide/173.webp)
 
@@ -3978,69 +3972,27 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **EN**
 
-1. Slide the cross hole over the axle. Turn the round hole down.
+1. Slide the bend onto the motor axle. Click both pegs into the long arm.
 
 **NB**
 
-1. Tre krysshullet på akselen. Vend rundhullet ned.
+1. Tre knekken på motorakselen. Klikk begge tappene inn i den lange armen.
 
 **RU**
 
-1. Наденьте балку крестовым отверстием на ось. Направьте круглое отверстие вниз.
+1. Наденьте сгиб на ось мотора. Вставьте оба выступа в длинное плечо.
 
 **DE**
 
-1. Schiebe das Kreuzloch auf die Achse. Drehe das Rundloch nach unten.
+1. Schiebe den Knick auf die Motorachse. Drücke beide Zapfen in den langen Arm.
 
 ### 174
 
-1 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
+1 × ![42003-4](../../studio/guides/own/parts/42003-4.webp)　1 × ![32062-4](../../studio/guides/own/parts/32062-4.webp)
 
 ![174](guide/174.webp)
 
-**EN**
-
-1. Press in the black pin.
-
-**NB**
-
-1. Trykk inn den svarte pinnen.
-
-**RU**
-
-1. Вставьте чёрный штифт.
-
-**DE**
-
-1. Drücke den schwarzen Stift ein.
-
-### 175
-
-![175](guide/175.webp)
-
-**EN**
-
-1. Press the pin into the rail from inside. Keep the red block above the rail.
-
-**NB**
-
-1. Trykk pinnen inn i bjelken fra innsiden. Hold den røde klossen over bjelken.
-
-**RU**
-
-1. Вставьте штифт изнутри в балку. Держите красный блок над балкой.
-
-**DE**
-
-1. Drücke den Stift von innen in den Balken. Halte den roten Verbinder darüber.
-
-### 176
-
-1 × ![42003-4](../../studio/guides/own/parts/42003-4.webp)　1 × ![32062-4](../../studio/guides/own/parts/32062-4.webp)
-
-![176](guide/176.webp)
-
-![176](guide/176-d.webp)
+![174](guide/174-d.webp)
 
 **EN**
 
@@ -4058,13 +4010,13 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 1. Stecke die rote Achse zur Hälfte in den roten Verbinder.
 
-### 177
+### 175
 
 1 × ![60483-0](../../studio/guides/own/parts/60483-0.webp)
 
-![177](guide/177.webp)
+![175](guide/175.webp)
 
-![177](guide/177-d.webp)
+![175](guide/175-d.webp)
 
 **EN**
 
@@ -4082,11 +4034,11 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 1. Schiebe das Kreuzloch auf die Achse. Drehe das Rundloch nach unten.
 
-### 178
+### 176
 
 1 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
 
-![178](guide/178.webp)
+![176](guide/176.webp)
 
 **EN**
 
@@ -4104,9 +4056,9 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 1. Drücke den schwarzen Stift ein.
 
-### 179
+### 177
 
-![179](guide/179.webp)
+![177](guide/177.webp)
 
 **EN**
 
@@ -4124,11 +4076,101 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 1. Drücke den Stift von innen in den Balken. Halte den roten Verbinder darüber.
 
+### 178
+
+1 × ![42003-4](../../studio/guides/own/parts/42003-4.webp)　1 × ![32062-4](../../studio/guides/own/parts/32062-4.webp)
+
+![178](guide/178.webp)
+
+![178](guide/178-d.webp)
+
+**EN**
+
+1. Insert the red axle halfway into the red block.
+
+**NB**
+
+1. Skyv den røde akselen halvveis inn i den røde klossen.
+
+**RU**
+
+1. Вставьте красную ось до половины в красный блок.
+
+**DE**
+
+1. Stecke die rote Achse zur Hälfte in den roten Verbinder.
+
+### 179
+
+1 × ![60483-0](../../studio/guides/own/parts/60483-0.webp)
+
+![179](guide/179.webp)
+
+![179](guide/179-d.webp)
+
+**EN**
+
+1. Slide the cross hole over the axle. Turn the round hole down.
+
+**NB**
+
+1. Tre krysshullet på akselen. Vend rundhullet ned.
+
+**RU**
+
+1. Наденьте балку крестовым отверстием на ось. Направьте круглое отверстие вниз.
+
+**DE**
+
+1. Schiebe das Kreuzloch auf die Achse. Drehe das Rundloch nach unten.
+
 ### 180
+
+1 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
+
+![180](guide/180.webp)
+
+**EN**
+
+1. Press in the black pin.
+
+**NB**
+
+1. Trykk inn den svarte pinnen.
+
+**RU**
+
+1. Вставьте чёрный штифт.
+
+**DE**
+
+1. Drücke den schwarzen Stift ein.
+
+### 181
+
+![181](guide/181.webp)
+
+**EN**
+
+1. Press the pin into the rail from inside. Keep the red block above the rail.
+
+**NB**
+
+1. Trykk pinnen inn i bjelken fra innsiden. Hold den røde klossen over bjelken.
+
+**RU**
+
+1. Вставьте штифт изнутри в балку. Держите красный блок над балкой.
+
+**DE**
+
+1. Drücke den Stift von innen in den Balken. Halte den roten Verbinder darüber.
+
+### 182
 
 1 × ![32278-0](../../studio/guides/own/parts/32278-0.webp)　2 × ![43093-1](../../studio/guides/own/parts/43093-1.webp)
 
-![180](guide/180.webp)
+![182](guide/182.webp)
 
 **EN**
 
@@ -4146,11 +4188,11 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 1. Drücke die runden Enden in die beiden Endlöcher des langen Balkens.
 
-### 181
+### 183
 
 1 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
 
-![181](guide/181.webp)
+![183](guide/183.webp)
 
 **EN**
 
@@ -4168,9 +4210,9 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 1. Drücke den schwarzen Stift ins mittlere Loch.
 
-### 182
+### 184
 
-![182](guide/182.webp)
+![184](guide/184.webp)
 
 **EN**
 
@@ -4187,48 +4229,6 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 **DE**
 
 1. Drehe den mittleren Verbinder, bis alle drei Löcher passen. Drücke den Querbalken herunter.
-
-### 183
-
-1 × ![32278-0](../../studio/guides/own/parts/32278-0.webp)　3 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
-
-![183](guide/183.webp)
-
-**EN**
-
-1. Press in the black pins.
-
-**NB**
-
-1. Trykk inn de svarte pinnene.
-
-**RU**
-
-1. Вставьте чёрные штифты.
-
-**DE**
-
-1. Drücke die schwarzen Stifte ein.
-
-### 184
-
-![184](guide/184.webp)
-
-**EN**
-
-1. Fit the single pin in the crossbar. Press the other two into the red block.
-
-**NB**
-
-1. Sett den ene pinnen i tverrbjelken. Trykk de to andre inn i den røde klossen.
-
-**RU**
-
-1. Вставьте одиночный штифт в поперечную балку, а два других в красный блок.
-
-**DE**
-
-1. Stecke den einzelnen Stift in den Querbalken. Drücke die beiden anderen in den roten Verbinder.
 
 ### 185
 
@@ -4274,9 +4274,51 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 ### 187
 
-2 × ![32316-0](../../studio/guides/own/parts/32316-0.webp)
+1 × ![32278-0](../../studio/guides/own/parts/32278-0.webp)　3 × ![2780-0](../../studio/guides/own/parts/2780-0.webp)
 
 ![187](guide/187.webp)
+
+**EN**
+
+1. Press in the black pins.
+
+**NB**
+
+1. Trykk inn de svarte pinnene.
+
+**RU**
+
+1. Вставьте чёрные штифты.
+
+**DE**
+
+1. Drücke die schwarzen Stifte ein.
+
+### 188
+
+![188](guide/188.webp)
+
+**EN**
+
+1. Fit the single pin in the crossbar. Press the other two into the red block.
+
+**NB**
+
+1. Sett den ene pinnen i tverrbjelken. Trykk de to andre inn i den røde klossen.
+
+**RU**
+
+1. Вставьте одиночный штифт в поперечную балку, а два других в красный блок.
+
+**DE**
+
+1. Stecke den einzelnen Stift in den Querbalken. Drücke die beiden anderen in den roten Verbinder.
+
+### 189
+
+2 × ![32316-0](../../studio/guides/own/parts/32316-0.webp)
+
+![189](guide/189.webp)
 
 **EN**
 
@@ -4294,13 +4336,13 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 1. Lege zwei 5L-Balken quer auf die Träger. Sie heben den EV3 für den Akku um ein Loch an.
 
-### 188
+### 190
 
 4 × ![6558-1](../../studio/guides/own/parts/6558-1.webp)
 
-![188](guide/188.webp)
+![190](guide/190.webp)
 
-![188](guide/188-d.webp)
+![190](guide/190-d.webp)
 
 **EN**
 
@@ -4318,15 +4360,15 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 1. Schiebe die langen Enden zuerst bis zu den Ringen hinein.
 
-### 189
+### 191
 
 1 × ![11145-0](../../studio/guides/own/parts/11145-0.webp)
 
-![189](guide/189.webp)
+![191](guide/191.webp)
 
-![189](guide/189-d.webp)
+![191](guide/191-d.webp)
 
-![189](guide/189-d2.webp)
+![191](guide/191-d2.webp)
 
 **EN**
 
@@ -4352,11 +4394,11 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 2. Führe den Stecker zwischen den Schienen auf der Kopfseite des vorderen 5L-Balkens nach oben. Halte ihn von den Stiften fern.
 3. Die Farben zeigen den Verlauf der schwarzen Kabel.
 
-### 190
+### 192
 
 1 × ![95646-15](../../studio/guides/own/parts/95646-15.webp)
 
-![190](guide/190.webp)
+![192](guide/192.webp)
 
 **EN**
 
@@ -4382,11 +4424,11 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 2. Die Tasten zeigen zum Schwanz. Achte darauf, dass das Kabel nicht unter den EV3 gerät.
 3. Drücke den EV3 auf alle vier Stifte.
 
-### 191
+### 193
 
-![191](guide/191.webp)
+![193](guide/193.webp)
 
-![191](guide/191-d.webp)
+![193](guide/193-d.webp)
 
 **EN**
 
@@ -4404,15 +4446,15 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 1. Stecke den freien Stecker in A. Lass vor dem EV3 eine lockere Schlaufe.
 
-### 192
+### 194
 
 1 × ![11145-0](../../studio/guides/own/parts/11145-0.webp)
 
-![192](guide/192.webp)
+![194](guide/194.webp)
 
-![192](guide/192-d.webp)
+![194](guide/194-d.webp)
 
-![192](guide/192-d2.webp)
+![194](guide/194-d2.webp)
 
 **EN**
 
@@ -4430,15 +4472,15 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 1. Verbinde den linken großen Motor über ein 25 cm langes Kabel mit B. Lege die Schlaufe über den Balken.
 
-### 193
+### 195
 
 1 × ![11145-0](../../studio/guides/own/parts/11145-0.webp)
 
-![193](guide/193.webp)
+![195](guide/195.webp)
 
-![193](guide/193-d.webp)
+![195](guide/195-d.webp)
 
-![193](guide/193-d2.webp)
+![195](guide/195-d2.webp)
 
 **EN**
 
@@ -4458,9 +4500,9 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 ## 2 · Change the batteries · Bytt batterier · Замена батареек · Batterien wechseln
 
-### 194
+### 196
 
-![194](guide/194.webp)
+![196](guide/196.webp)
 
 **EN**
 
@@ -4478,9 +4520,9 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 1. Schalte den EV3 aus. Drücke auf die Rastnasen und ziehe die Kabel am EV3 ab.
 
-### 195
+### 197
 
-![195](guide/195.webp)
+![197](guide/197.webp)
 
 **EN**
 
@@ -4498,9 +4540,9 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 1. Halte die Stecker zur Seite. Hebe den EV3 von den vier blauen Stiften ab.
 
-### 196
+### 198
 
-![196](guide/196.webp)
+![198](guide/198.webp)
 
 **EN**
 
