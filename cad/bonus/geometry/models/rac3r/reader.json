@@ -1765,10 +1765,10 @@
   },
   {
    "text": [
-    "Look at the truck from behind. Plug a 25 cm cable into each large motor from the front (small picture from below). Lead the cable of the left motor under the EV3 to port B on the right. Lead the cable of the right motor up beside it to port C.",
-    "Se på bilen bakfra. Sett en 25 cm-kabel i hver av de store motorene forfra (lite bilde nedenfra). Før kabelen fra venstre motor under EV3-klossen til port B på høyre side. Før kabelen fra høyre motor opp ved siden av til port C.",
-    "Смотрите на машину сзади. Подключите к каждому большому мотору спереди кабель 25 см (малый рисунок снизу). Кабель левого мотора проведите под блоком EV3 направо к порту B. Кабель правого мотора проведите рядом вверх к порту C.",
-    "Schau von hinten auf den Truck. Stecke in jeden großen Motor von vorn ein 25-cm-Kabel (kleines Bild von unten). Führe das Kabel des linken Motors unter dem EV3-Stein nach rechts zu Anschluss B. Führe das Kabel des rechten Motors daneben nach oben zu Anschluss C."
+    "Plug a 25 cm cable into each large motor from the front (small picture from below). From the rear, route the left lead under the EV3 to port B on the right. Lead the cable of the right motor up beside it to port C.",
+    "Sett en 25 cm-kabel i hver av de store motorene forfra (lite bilde nedenfra). Sett bakfra fører du venstre kabel under EV3-klossen til port B på høyre side. Før kabelen fra høyre motor opp ved siden av til port C.",
+    "Подключите к каждому большому мотору спереди кабель 25 см (малый рисунок снизу). Если смотреть сзади, кабель левого мотора идёт под блоком EV3 направо к порту B. Кабель правого мотора проведите рядом вверх к порту C.",
+    "Stecke in jeden großen Motor von vorn ein 25-cm-Kabel (kleines Bild von unten). Führe von hinten gesehen das linke Kabel unter dem EV3-Stein nach rechts zu Anschluss B. Führe das Kabel des rechten Motors daneben nach oben zu Anschluss C."
    ],
    "pages": [
     31,
@@ -1785,10 +1785,10 @@
   },
   {
    "text": [
-    "Plug a 25 cm cable into the medium motor and lead it up through the rear grey frame to port A. When you steer to both sides, no cable may touch a wheel or the steering. For remote control you also need the IR beacon.",
-    "Sett en 25 cm-kabel i den mellomstore motoren, og før den opp gjennom den bakre grå rammen til port A. Når du svinger til begge sider, skal ingen kabel ta borti hjul eller styring. For å fjernstyre bilen trenger du også IR-senderen.",
-    "Подключите кабель 25 см к среднему мотору и проведите его вверх через заднюю серую раму к порту A. При повороте в обе стороны кабели не должны задевать колёса и рулевое управление. Для дистанционного управления нужен ещё ИК-маяк.",
-    "Stecke ein 25-cm-Kabel in den mittleren Motor und führe es durch den hinteren grauen Rahmen nach oben zu Anschluss A. Wenn du nach beiden Seiten lenkst, darf kein Kabel Räder oder Lenkung berühren. Zum Fernsteuern brauchst du noch die IR-Fernsteuerung."
+    "Plug a 25 cm cable into the medium motor (small picture from below). Run it under the front edge of the rear grey frame and up through the opening to A. Check both turns for cable rub before using the IR beacon.",
+    "Sett en 25 cm-kabel i den mellomstore motoren (lite bilde nedenfra). Før den under forkanten av den bakre grå rammen og opp gjennom åpningen til A. Sjekk at ingen kabler gnisser når du svinger begge veier før du bruker IR-senderen.",
+    "Подключите кабель 25 см к среднему мотору (малый рисунок снизу). Проведите его под передним краем задней серой рамы и вверх через отверстие к порту A. Перед использованием ИК-маяка проверьте, что при повороте в обе стороны кабели не трутся.",
+    "Stecke ein 25-cm-Kabel in den mittleren Motor (kleines Bild von unten). Führe es unter der Vorderkante des hinteren grauen Rahmens hindurch, dann durch die Öffnung nach oben zu A. Prüfe vor dem Fernsteuern mit der IR-Fernbedienung beide Lenkrichtungen auf schleifende Kabel."
    ],
    "pages": [
     32,
@@ -1805,10 +1805,10 @@
   },
   {
    "text": [
-    "Follow these steps only to change AA batteries. The rechargeable battery is charged in the finished truck. Switch off the EV3. Unplug cables A, B and C on the right and cable 4 on the left (small picture).",
-    "Følg disse trinnene bare når du skal bytte AA-batterier. Det oppladbare batteriet lades i den ferdige bilen. Slå av EV3. Trekk ut kabel A, B og C til høyre og kabel 4 til venstre (lite bilde).",
-    "Эти шаги нужны только для замены батареек AA. Аккумулятор заряжается прямо в готовой машине. Выключите EV3. Отсоедините справа кабели A, B и C, а слева кабель 4 (малый рисунок).",
-    "Folge diesen Schritten nur, um AA-Batterien zu wechseln. Der Akku wird im fertigen Truck geladen. Schalte den EV3 aus. Ziehe rechts die Kabel A, B und C und links das Kabel 4 ab (kleines Bild)."
+    "Only follow these steps to replace AA cells. Charge a rechargeable pack in place. Switch off the EV3 and unplug A, B and C on the right and 4 on the left (small picture).",
+    "Følg disse trinnene bare når du skal bytte AA-batterier. Lad det oppladbare batteriet i bilen. Slå av EV3 og trekk ut A, B og C til høyre og 4 til venstre (lite bilde).",
+    "Эти шаги нужны только для замены батареек AA. Заряжайте аккумулятор прямо в машине. Выключите EV3 и отсоедините справа кабели A, B и C, а слева кабель 4 (малый рисунок).",
+    "Folge diesen Schritten nur, um AA-Batterien zu wechseln. Lade den Akku im fertigen Truck. Schalte den EV3 aus und ziehe rechts die Kabel A, B und C und links das Kabel 4 ab (kleines Bild)."
    ],
    "pages": [
     32,

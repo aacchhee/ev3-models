@@ -42,6 +42,10 @@ def lesson(robot: ClassroomRobot):
         robot.motor_brake(RIGHT, "brake")
         brake()
         robot.motor_stop(STEERING)
+        if STEERING == LEFT or STEERING == RIGHT or LEFT == RIGHT:
+            finish()
+        robot.reset_degrees(LEFT)
+        robot.reset_degrees(RIGHT)
         robot.reset_degrees(STEERING)
         robot.reset_timer()
         robot.led("orange")

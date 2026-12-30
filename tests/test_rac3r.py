@@ -83,6 +83,26 @@ class Remote(TestCase):
         compiled = Lesson(PROGRAM).compile()
         self.assertTrue(compiled.startswith(b"LEGO"))
 
+    def test_port_changes_and_duplicate_motor_inhibit(self):
+        source = SOURCE.read_text(encoding="utf8")
+
+        def changed(old, new):
+            return Lesson(from_python(source.replace(old, new), wrapper_module="studio"))
+
+        for original, invalid in [('STEERING = "A"', 'STEERING = "3"'), ("EYES = 4", "EYES = 5")]:
+            with self.assertRaises(ValueError):
+                changed(original, invalid).compile()
+        inputs = {"remote4": [[0, 0], [.5, 1]], "button0": [[0, 0], [2, 2]]}
+        for role, duplicate in [('STEERING = "A"', 'STEERING = "B"'), ('STEERING = "A"', 'STEERING = "C"'),
+                                ('RIGHT = "C"', 'RIGHT = "B"')]:
+            result = changed(role, duplicate).simulate(inputs, seconds=3)
+            self.assertTrue(result["complete"])
+            self.assertFalse(any(e[1] == "move" for e in result["events"]))
+        remapped = changed('STEERING = "A"', 'STEERING = "D"').simulate(inputs, seconds=3)
+        self.assertAlmostEqual(remapped["angles"]["D"], -25)
+        self.assertEqual(remapped["angles"]["A"], 0)
+        self.assertLess(remapped["angles"]["C"], -200)
+
     def test_three_powered_courses_after_correcting_different_start_marks(self):
         for offset in (0, 4, -4):
             with self.subTest(offset=offset):

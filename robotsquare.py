@@ -7,7 +7,23 @@ from robot import Robot, command
 class Rac3r(Robot):
     """A turns the front wheels. Both rear motors run negative toward the cab."""
 
+    roles = dict(steering="A", left="B", right="C", infrared=4)
     ratio = -1
+
+    def __init__(self):
+        super().__init__(self.roles["left"] + self.roles["right"])
+
+    @command
+    def mark_straight(self):
+        """Record the starting angle with both wheels on their marks."""
+        self.reset_motor_angle(self.roles["steering"])
+
+    @command
+    def steer_to(self, degrees=0):
+        """Use the steering mark established by mark_straight()."""
+        if type(degrees) is not int or abs(degrees) > 25:
+            raise ValueError("choose whole steering degrees from -25 to 25")
+        self.motor_to(self.roles["steering"], degrees, speed=12)
 
     @command
     def road_step(self, steering=0, *, reverse=0):
@@ -24,18 +40,18 @@ class Rac3r(Robot):
         """From the straight mark, approach the return from the left to take up slack."""
         angle = travel(degrees, 25)
         length = travel(travel_degrees, 980)
-        self.reset_motor_angle("A")
-        self.motor_to("A", degrees, speed=12)
+        self.mark_straight()
+        self.steer_to(degrees)
         turn = round(16 * angle / 25) * (-1 if degrees > 0 else 1)
         speed = 24 if travel_degrees > 0 else -24
         super().drive(degrees=length, speed=self._shaft_speed(speed), turn=turn)
         if degrees > 0:
-            self.motor_to("A", -12, speed=12)
-        self.motor_to("A", 0, speed=12)
+            self.steer_to(-12)
+        self.steer_to()
 
     @command
     def steer(self, degrees):
-        self.motor("A", degrees=travel(degrees, 15), speed=15 if degrees > 0 else -15)
+        self.motor(self.roles["steering"], degrees=travel(degrees, 15), speed=15 if degrees > 0 else -15)
 
     @command
     def drive(self, seconds=None, *, speed=25, degrees=None, rotations=None):
