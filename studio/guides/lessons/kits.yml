@@ -1560,28 +1560,6 @@ dinor3x:
         - page: 122
           text: ["Follow the coloured cable paths. Keep the loops above the moving leg joints.", "Følg de fargede kabelstrekene. Legg buene over de bevegelige beinleddene.", "Проложите кабели по цветным линиям. Оставьте петли над подвижными суставами ног.", "Folge den farbigen Kabelwegen. Lege die Schlaufen über die beweglichen Beingelenke."]
 
-ev3d4:
-  credit: ["Vassilis Chryssanthakopoulos · LEGO · 31313", "Vassilis Chryssanthakopoulos · LEGO · 31313", "Vassilis Chryssanthakopoulos · LEGO · 31313", "Vassilis Chryssanthakopoulos · LEGO · 31313"]
-  chapters:
-    - title: ["Three feet", "Tre føtter", "Три опоры", "Drei Füße"]
-      steps:
-        - page: 2
-          text: ["Build the small grey frame around the medium motor. Attach the long red and black supports below it.", "Bygg den lille grå rammen rundt den mellomstore motoren. Fest de lange røde og svarte støttene under.", "Соберите маленькую серую раму вокруг среднего мотора. Снизу закрепите длинные красные и чёрные опоры.", "Baue den kleinen grauen Rahmen um den mittleren Motor. Befestige darunter die langen roten und schwarzen Stützen."]
-        - page: 15
-          text: ["Build the white centre foot separately. Pin it to the bottom of the sloping supports.", "Bygg den hvite midtfoten for seg. Fest den nederst på de skrå støttene.", "Соберите белую центральную опору отдельно. Прикрепите её к нижним концам наклонных стоек.", "Baue den weißen Mittelfuß separat. Stecke ihn unten an die schrägen Stützen."]
-        - page: 33
-          text: ["Fit the first outer foot under its large motor. Run the cable up the side before adding the curved trim.", "Fest den første ytre foten under den store motoren. Før kabelen opp langs siden før du setter på de buede listene.", "Закрепите первую боковую опору под большим мотором. Перед установкой изогнутых планок проведите кабель вверх сбоку.", "Befestige den ersten Außenfuß unter seinem großen Motor. Führe das Kabel vor dem Anbringen der gebogenen Leisten seitlich nach oben."]
-        - page: 57
-          text: ["Build the other side from its own drawings. Join both sides to the centre with all three feet on the table.", "Bygg den andre siden etter de egne tegningene. Fest begge sider til midten med alle tre føttene på bordet.", "Вторую сторону соберите по её рисункам. Соедините обе стороны с серединой, поставив все три опоры на стол.", "Baue die Gegenseite nach ihren eigenen Bildern. Verbinde beide Seiten mit der Mitte, während alle drei Füße auf dem Tisch stehen."]
-    - title: ["Head and companion", "Hode og følgesvenn", "Голова и спутник", "Kopf und Begleiter"]
-      steps:
-        - page: 84
-          text: ["Build the head around the black infrared eyes. Fit the lower gear assembly before adding the white shell.", "Bygg hodet rundt de svarte IR-øynene. Monter giret under før du fester det hvite skallet.", "Соберите голову вокруг чёрных глазков ИК-датчика. Установите нижнюю передачу до белой обшивки.", "Baue den Kopf um die schwarzen Infrarotaugen. Bringe vor der weißen Verkleidung das Getriebe unten an."]
-        - page: 99
-          text: ["Plug in the head cables. Line up the pins with the top of the body and leave room for the head to turn.", "Koble til hodekablene. Rett pinnene inn mot toppen av kroppen og gi hodet plass til å snu seg.", "Подключите кабели головы. Совместите штифты с верхом корпуса и оставьте место для поворота головы.", "Schließe die Kopfkabel an. Richte die Stifte an der Oberseite des Körpers aus und lass Platz zum Drehen."]
-        - page: 105
-          text: ["Use the infrared beacon for the separate little vehicle. Fit its white sides, wheels and black underside.", "Bruk IR-senderen til det lille kjøretøyet som bygges for seg. Sett på de hvite sidene, hjulene og den svarte undersiden.", "Соберите отдельную машинку вокруг ИК-маяка. Добавьте белые борта, колёса и чёрное днище.", "Baue das kleine Fahrzeug separat um die Infrarotfernbedienung. Montiere die weißen Seiten, Räder und die schwarze Unterseite."]
-
 ev3meg:
   credit: ["Martijn Boogaarts · LEGO · 31313", "Martijn Boogaarts · LEGO · 31313", "Martijn Boogaarts · LEGO · 31313", "Martijn Boogaarts · LEGO · 31313"]
   chapters:
