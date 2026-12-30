@@ -10,13 +10,13 @@
 
 Our own design, checked in CAD, not built yet. Inspired by Will_Heredia, Dean Hystad and Oton Ribic.
 
-Beam colours can vary. Match the shape and hole count. Prepare a paper angle scale for the motor hub.
+Match beam shapes and hole counts. Beam colours can vary.
 
 One Core Set 45544 with three 25 cm leads. Use 10 mm paper tape for slack and tyre marks. Prepare a steady support to raise both wheels.
 
 Use a 1 m ruler and a 20 mm wide strip of matte black tape, 80 cm long, on a white floor.
 
-Use a paper angle scale and a camera.
+Use a camera and a stand with two 8 × 36 × 78 mm strips.
 
 **Use a level floor. Keep fingers, hair and sleeves clear of gears. Hold centre to stop.**
 
@@ -1304,33 +1304,33 @@ Guide redesign and drawings by Andrey Chesnokov
 
 ![145](guide/145.webp)
 
-1. Connect the gyro to 2 with the last 25 cm lead.
-2. Follow green above the wheel.
-3. Tape all slack to the case away from gears and sockets.
+1. Hold lead 3 aside.
+2. Connect the gyro to 2 with the last 25 cm lead above the wheel.
+3. Tape slack clear of gears and sockets.
 
 ## 146 / 148
 
 ![146](guide/146.webp)
 
-1. With an adult, raise both wheels on a steady stand.
-2. With B unplugged, measure five reversals per side as in Projects.
-3. Download switch.py under Model files at the bottom. Choose Open code in Brick Studio.
+1. Switch off and unplug B.
+2. With an adult set up the stand and tyre marks as in Projects.
+3. Under Model files download switch.py. Choose Open code in Brick Studio.
 
 ## 147 / 148
 
 ![147](guide/147.webp)
 
-1. Reconnect B with power off. Set both slacks and stand = True.
-2. Wheels raised, choose Run on robot. Tap right. Left tyre rolls forward, then right.
-3. Hold centre to stop if either change fails.
+1. Reconnect B while off. Keep wheels raised.
+2. In switch.py set stand = True. Choose Run on robot.
+3. Tap right. Film six left–right pairs. Hold centre to stop.
 
 ## 148 / 148
 
 ![148](guide/148.webp)
 
-1. On level ground set stand = False and choose Run on robot again.
-2. Tap right and watch all 24 changes from a safe distance.
-3. Check 147 mm before trying turns limited to 1510° in Projects.
+1. On level ground enter the four measured values in switch.py. Set stand = False.
+2. Choose Run on robot and tap right.
+3. Watch 12 pairs, 24 strokes. Aim for 147 mm.
 
 [Report a problem](https://github.com/aacchhee/ev3-models/issues/new?title=One-motor-Rover)
 
@@ -1340,9 +1340,9 @@ Guide redesign and drawings by Andrey Chesnokov
 
 ![149](guide/149.webp)
 
-1. Switch off and peel the tape from the case.
-2. Release the latches at B, 2 and 3.
-3. Move the three leads aside.
+1. Switch off and peel off the tape.
+2. Unplug 3 and move it aside.
+3. Release 2 and B and move the leads away.
 
 ### 150 · 2 / 2
 
@@ -1354,15 +1354,15 @@ Guide redesign and drawings by Andrey Chesnokov
 
 ## Projects
 
-For step 146, switch off and unplug B. With an adult, support the frame upright on a steady stand, both wheels free. Mark both tyres.
+Power off, B out. Ask an adult to fix two equal strips 8 × 36 × 78 mm on a wide board, centres 56 mm apart. Rest the two low black rails on them between ball and axle. Secure the frame. Both wheels and the ball must hang free. Mark both treads with tape.
 
-Set the paper scale at the motor hub. Turn the hub by hand until one tyre moves. Reverse and measure the angle to first movement of the other tyre.
+With power off reconnect B. Film the display and both marks from above during the stand run. Keep clear. Left moves first, then right. Skip the first pair. For each of the next five pairs, note the last angle before each tyre starts and the first reading after. Stop for a skip or backwards roll.
 
-Measure five reversals per side. Sort each set and use the middle angle for left_slack and right_slack (0–110°) in switch.py, line.py and square.py. Stop and inspect if outside that range.
+For each side take the smallest “before” reading for left_min or right_min. Sort the five “after” readings. Put the middle one in left_slack or right_slack. Use all four values in each program. Keep to 0–110°. Repeat if a gap exceeds 10°.
 
 Download the file under Model files and choose Open code in Brick Studio. Check the ports. Choose Run on robot to transfer and start after every edit. Keep still for one second after releasing right.
 
-On the floor the gyro checks each turn. If the hub turns but the rover does not, the motor backs off a little and tries once more. Hold centre if it still misses, rolls backwards or drives both wheels. Switch off and unplug B before clearing a jam. Check the gears and restart from your mark.
+The gyro checks turns on the floor. If the rover fails to turn, B backs off and tries once more only with at least 40° free on the opposite side. Hold centre for any wrong movement. Switch off and unplug B before inspection.
 
 ### Follow an edge
 

@@ -10,13 +10,13 @@
 
 Vår egen modell, kontrollert i CAD, ennå ikke bygd. Inspirert av Will_Heredia, Dean Hystad og Oton Ribic.
 
-Bjelkefargene kan variere. Bruk formen og antall hull. Gjør klar en gradskive av papir til motornavet.
+Se på form og antall hull. Bjelkene kan ha andre farger.
 
 Ett grunnsett 45544 med tre kabler på 25 cm. Bruk 10 mm papirteip til slakk og dekkmerker. Finn en stødig støtte som løfter begge hjul.
 
 Bruk en meterstokk og en 20 mm bred, 80 cm lang stripe matt svart teip på hvitt gulv.
 
-Bruk en vinkelskala i papir og et kamera.
+Bruk kamera og støtte med to lister på 8 × 36 × 78 mm.
 
 **Bruk et flatt gulv. Hold fingre, hår og ermer unna tannhjulene. Hold midtknappen inne for å stoppe.**
 
@@ -1304,33 +1304,33 @@ Veiledning og tegninger av Andrey Chesnokov
 
 ![145](guide/145.webp)
 
-1. Koble gyroen til 2 med den siste kabelen på 25 cm.
-2. Følg grønt over hjulet.
-3. Teip all slakk til huset unna tannhjul og kontakter.
+1. Hold kabel 3 til side.
+2. Koble gyroen til 2 med siste 25 cm kabel over hjulet.
+3. Teip løkkene unna tannhjul og porter.
 
 ## 146 / 148
 
 ![146](guide/146.webp)
 
-1. Løft begge hjul klar av underlaget på en stødig støtte sammen med en voksen.
-2. Mål fem vendinger per side med B frakoblet som i Prosjekter.
-3. Last ned switch.py fra Modellfiler nederst. Velg Åpne kode i Brick Studio.
+1. Slå av og trekk ut B.
+2. Sett opp støtten og merk dekkene med en voksen som i Prosjekter.
+3. Last ned switch.py fra Modellfiler. Velg Åpne kode i Brick Studio.
 
 ## 147 / 148
 
 ![147](guide/147.webp)
 
-1. Koble til B med strømmen av. Sett begge slakkverdier og stand = True.
-2. Med hjulene hevet, velg Kjør på roboten. Trykk høyre. Venstre dekk går fram først, så høyre.
-3. Hold midtknappen inne for å stoppe hvis byttet svikter.
+1. Koble til B mens strømmen er av. La hjulene henge fritt.
+2. Sett stand = True i switch.py. Velg Kjør på robot.
+3. Trykk høyre. Film seks par, venstre så høyre. Hold midtknappen for stopp.
 
 ## 148 / 148
 
 ![148](guide/148.webp)
 
-1. På flatt gulv setter du stand = False og velger Kjør på roboten på nytt.
-2. Trykk kort til høyre og se på alle 24 bytter på avstand.
-3. Sjekk 147 mm før du prøver svinger med grense 1510° i Prosjekter.
+1. På flatt gulv skriver du de fire målene i switch.py. Sett stand = False.
+2. Velg Kjør på robot og trykk høyre.
+3. Se etter 12 par, 24 slag. Sikt mot 147 mm.
 
 [Meld fra om et problem](https://github.com/aacchhee/ev3-models/issues/new?title=One-motor-Rover)
 
@@ -1340,9 +1340,9 @@ Veiledning og tegninger av Andrey Chesnokov
 
 ![149](guide/149.webp)
 
-1. Slå av og ta teipen av huset.
-2. Løsne låsene ved B, 2 og 3.
-3. Legg de tre kablene til side.
+1. Slå av og fjern teipen.
+2. Trekk ut 3 og legg kabelen til side.
+3. Løsne 2 og B og flytt kablene.
 
 ### 150 · 2 / 2
 
@@ -1354,15 +1354,15 @@ Veiledning og tegninger av Andrey Chesnokov
 
 ## Prosjekter
 
-Før trinn 146 slår du av og kobler fra B. Sett rammen på en stødig støtte med begge hjul fri sammen med en voksen. Merk begge dekk.
+Slå av og koble fra B. Be en voksen feste to lister på 8 × 36 × 78 mm på en bred plate, 56 mm fra midtlinje til midtlinje. Legg de to nedre svarte bjelkene på listene mellom kule og aksel. Fest rammen. Hjul og kule skal henge fritt. Merk dekkene med teip.
 
-Legg gradskiven ved motornavet. Drei navet for hånd til ett dekk rører seg. Snu og mål vinkelen til det andre dekket begynner å rulle.
+Koble til B mens strømmen er av. Film skjermen og begge merkene ovenfra under testen på støtten. Hold avstand. Først går venstre, så høyre. Hopp over første par. For de fem neste parene skriver du vinkelen rett før hvert dekk starter, og første tall etterpå. Stopp ved feil eller baklengs rulling.
 
-Mål fem vendinger per side. Sorter hver serie og bruk midtverdien for left_slack og right_slack (0–110°) i switch.py, line.py og square.py. Stopp og sjekk ved avvik.
+Bruk laveste tall før start på hver side til left_min og right_min. Sorter de fem tallene etter start. Bruk det midterste til left_slack eller right_slack. Bruk alle fire i hvert program. Hold deg til 0–110°. Gjenta ved sprang over 10°.
 
 Last ned filen under Modellfiler og velg Åpne kode i Brick Studio. Sjekk portene. Velg Kjør på roboten for å overføre og starte etter hver endring. Hold i ro i ett sekund etter at du slipper høyre knapp.
 
-På gulvet måler gyroen hver sving. Hvis navet dreier uten at bilen svinger, går motoren litt tilbake og prøver én gang til. Hold midtknappen inne hvis det svikter igjen, et hjul går bakover eller begge drives. Slå av og trekk ut B før du løsner noe. Sjekk girene og start fra merket.
+Gyroen sjekker svingene på gulvet. Hvis bilen ikke svinger, går B litt tilbake og prøver én gang til bare med minst 40° frigang på motsatt side. Hold midtknappen inne ved feil. Slå av og trekk ut B før du sjekker.
 
 ### Følg en kant
 

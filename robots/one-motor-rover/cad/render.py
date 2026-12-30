@@ -40,6 +40,22 @@ def extras(kind):
         items=[(*parts[k],True) for k in step['draw']]
         return v.trim(v.draw.straight(items,[.56,-.34,1],1520,1100))
 
+def raised(active,eye):
+    # Two equal cheeks bonded to a base. The ball and tyres hang clear.
+    mesh=[]
+    def block(x,y,z,w,h,l):
+        ps=[[x+i*w,y+j*h,z+k*l] for i in (0,1) for j in (0,1) for k in (0,1)]
+        for a,b,c,d in ((0,1,3,2),(4,6,7,5),(0,4,5,1),(2,3,7,6),(0,2,6,4),(1,5,7,3)):
+            mesh.extend([[ps[a],ps[b],ps[c]],[ps[a],ps[c],ps[d]]])
+    for x in (-70,70):
+        block(x-10,10,-175,20,90,195)
+    block(-160,100,-260,320,15,345)
+    v.draw.TUBE['stand.dat']=(np.array(mesh),np.full(len(mesh),16))
+    cables=v.cables(plan,{'routes':['B','3','2'] if active else ['3','2']},parts)
+    scene=[(*part,True) for part in list(parts.values())+cables]
+    scene.append(('stand',14,np.eye(4),True))
+    return v.trim(v.draw.straight(scene,eye,1520,1320))
+
 trays=[]
 missing=[]
 for n,f in enumerate(frames,1):
@@ -55,7 +71,14 @@ for n,f in enumerate(frames,1):
     scene=v.view(f,parts,settings)
     if scene[-1]:missing.append((n,scene[-1]))
     kind=step['id']
-    if kind in ('lift','mechanism'):
+    if kind in ('complete','floor-test'):
+        live=kind=='floor-test'
+        image=raised(live,[-.96,-.28,-.64] if live else [1,-.29,.63])
+        if not live:
+            image=v.stack(image,v.framed(raised(False,[.5,.55,-1])))
+        lead={**plan,'routes':{'B':{**plan['routes']['B'],'ends':[1]}}}
+        image=append_wiring(image,lead,parts,['B'],[],unplug=not live)
+    elif kind in ('lift','mechanism'):
         image=extras(kind)
     else:
         if settings.get("vertical"):
@@ -92,7 +115,7 @@ for n,f in enumerate(frames,1):
         image=v.stack(v.framed(locator),image)
     if kind=='remove':
         plan2={**plan,'routes':{k:{**r,'ends':[1]} for k,r in plan['routes'].items()}}
-        image=append_wiring(image,plan2,parts,['B','3','2'],[],unplug=True)
+        image=append_wiring(image,plan2,parts,['3','2','B'],[],unplug=True)
     if step["id"].startswith("lead-"):
         image=append_wiring(image,plan,parts,[step["routes"][-1]],None)
     image.save(draft/name)

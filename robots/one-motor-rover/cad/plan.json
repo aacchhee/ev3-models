@@ -6691,24 +6691,24 @@
       "pull": [],
       "text": [
         [
-          "Connect the gyro to 2 with the last 25 cm lead.",
-          "Follow green above the wheel.",
-          "Tape all slack to the case away from gears and sockets."
+          "Hold lead 3 aside.",
+          "Connect the gyro to 2 with the last 25 cm lead above the wheel.",
+          "Tape slack clear of gears and sockets."
         ],
         [
-          "Koble gyroen til 2 med den siste kabelen på 25 cm.",
-          "Følg grønt over hjulet.",
-          "Teip all slakk til huset unna tannhjul og kontakter."
+          "Hold kabel 3 til side.",
+          "Koble gyroen til 2 med siste 25 cm kabel over hjulet.",
+          "Teip løkkene unna tannhjul og porter."
         ],
         [
-          "Подключите гиродатчик к порту 2 последним проводом 25 см.",
-          "Ведите по зелёной линии над колесом.",
-          "Закрепите все петли лентой на корпусе вдали от шестерён и разъёмов."
+          "Отведите провод 3.",
+          "Соедините гиродатчик с портом 2 последним проводом 25 см над колесом.",
+          "Приклейте петли вдали от шестерён и портов."
         ],
         [
-          "Verbinde den Gyro mit 2 über das letzte 25-cm-Kabel.",
-          "Folge der grünen Linie über dem Rad.",
-          "Klebe alle Schlaufen fern von Zahnrädern und Buchsen am Gehäuse fest."
+          "Halte Kabel 3 beiseite.",
+          "Verbinde den Kreisel über dem Rad mit 2, letztes Kabel 25 cm.",
+          "Klebe Schlaufen fern von Zahnrädern und Buchsen fest."
         ]
       ],
       "routes": [
@@ -6739,24 +6739,24 @@
       "refs": [],
       "text": [
         [
-          "With an adult, raise both wheels on a steady stand.",
-          "With B unplugged, measure five reversals per side as in Projects.",
-          "Download switch.py under Model files at the bottom. Choose Open code in Brick Studio."
+          "Switch off and unplug B.",
+          "With an adult set up the stand and tyre marks as in Projects.",
+          "Under Model files download switch.py. Choose Open code in Brick Studio."
         ],
         [
-          "Løft begge hjul klar av underlaget på en stødig støtte sammen med en voksen.",
-          "Mål fem vendinger per side med B frakoblet som i Prosjekter.",
-          "Last ned switch.py fra Modellfiler nederst. Velg Åpne kode i Brick Studio."
+          "Slå av og trekk ut B.",
+          "Sett opp støtten og merk dekkene med en voksen som i Prosjekter.",
+          "Last ned switch.py fra Modellfiler. Velg Åpne kode i Brick Studio."
         ],
         [
-          "Со взрослым поставьте раму на устойчивую опору, оба колеса на весу.",
-          "Отключив B, измерьте по пять смен направления на сторону, как в «Проектах».",
-          "Скачайте switch.py внизу из «Файлов модели». В Brick Studio выберите «Открыть код»."
+          "Выключите питание и отключите B.",
+          "Вместе со взрослым установите опору и отметьте шины, как в проектах.",
+          "Скачайте switch.py из раздела «Файлы модели». В Brick Studio выберите «Открыть код»."
         ],
         [
-          "Bocke mit einem Erwachsenen den Rahmen sicher auf, beide Räder frei.",
-          "Miss bei abgezogenem B je fünf Richtungswechsel wie unter Projekte.",
-          "Lade switch.py unten unter Modelldateien. Wähle in Brick Studio „Code öffnen“."
+          "Schalte aus und ziehe B ab.",
+          "Baue mit einem Erwachsenen den Ständer und markiere die Reifen wie in den Projekten.",
+          "Lade switch.py unter Modelldateien herunter. Wähle in Brick Studio „Code öffnen“."
         ]
       ],
       "eye": [
@@ -6783,24 +6783,24 @@
       "pull": [],
       "text": [
         [
-          "Reconnect B with power off. Set both slacks and stand = True.",
-          "Wheels raised, choose Run on robot. Tap right. Left tyre rolls forward, then right.",
-          "Hold centre to stop if either change fails."
+          "Reconnect B while off. Keep wheels raised.",
+          "In switch.py set stand = True. Choose Run on robot.",
+          "Tap right. Film six left–right pairs. Hold centre to stop."
         ],
         [
-          "Koble til B med strømmen av. Sett begge slakkverdier og stand = True.",
-          "Med hjulene hevet, velg Kjør på roboten. Trykk høyre. Venstre dekk går fram først, så høyre.",
-          "Hold midtknappen inne for å stoppe hvis byttet svikter."
+          "Koble til B mens strømmen er av. La hjulene henge fritt.",
+          "Sett stand = True i switch.py. Velg Kjør på robot.",
+          "Trykk høyre. Film seks par, venstre så høyre. Hold midtknappen for stopp."
         ],
         [
-          "При выключенном питании подключите B. Задайте оба люфта и stand = True.",
-          "Колёса на весу. Выберите «Запуск на роботе». Нажмите вправо. Вперёд катится левое, затем правое колесо.",
-          "Если переключение не удалось, для остановки удерживайте центр."
+          "При выключенном питании подключите B. Колёса остаются на весу.",
+          "В switch.py задайте stand = True. Выберите запуск на роботе.",
+          "Нажмите вправо. Снимите шесть пар слева направо. Для остановки удерживайте среднюю кнопку."
         ],
         [
-          "B stromlos anschließen. Beide Spielwerte und stand = True setzen.",
-          "Räder frei. Auf Roboter starten. Rechts drücken. Links rollt zuerst vor, dann rechts.",
-          "Bei Schaltfehler zum Stoppen die Mitte gedrückt halten."
+          "Schließe B bei ausgeschaltetem Gerät an. Lass die Räder frei hängen.",
+          "Setze in switch.py stand = True. Wähle „Auf Roboter ausführen“.",
+          "Drücke rechts. Filme sechs Paare, links dann rechts. Halte zum Stoppen die Mitteltaste."
         ]
       ],
       "routes": [
@@ -6821,24 +6821,24 @@
       "pull": [],
       "text": [
         [
-          "On level ground set stand = False and choose Run on robot again.",
-          "Tap right and watch all 24 changes from a safe distance.",
-          "Check 147 mm before trying turns limited to 1510° in Projects."
+          "On level ground enter the four measured values in switch.py. Set stand = False.",
+          "Choose Run on robot and tap right.",
+          "Watch 12 pairs, 24 strokes. Aim for 147 mm."
         ],
         [
-          "På flatt gulv setter du stand = False og velger Kjør på roboten på nytt.",
-          "Trykk kort til høyre og se på alle 24 bytter på avstand.",
-          "Sjekk 147 mm før du prøver svinger med grense 1510° i Prosjekter."
+          "På flatt gulv skriver du de fire målene i switch.py. Sett stand = False.",
+          "Velg Kjør på robot og trykk høyre.",
+          "Se etter 12 par, 24 slag. Sikt mot 147 mm."
         ],
         [
-          "На ровном полу задайте stand = False и снова выберите «Запуск на роботе».",
-          "Коротко нажмите вправо и издали следите за всеми 24 переключениями.",
-          "Проверьте 147 мм до поворотов с пределом 1510° в «Проектах»."
+          "На ровном полу введите четыре значения в switch.py. Задайте stand = False.",
+          "Выберите запуск на роботе и нажмите вправо.",
+          "Следите за 12 парами, всего 24 хода. Цель — 147 мм."
         ],
         [
-          "Setze auf ebenem Boden stand = False und wähle erneut „Auf Roboter starten“.",
-          "Drücke kurz rechts und beobachte alle 24 Wechsel mit Abstand.",
-          "Prüfe 147 mm vor den Kurven mit 1510° Grenze unter Projekte."
+          "Trage auf ebenem Boden die vier Messwerte in switch.py ein. Setze stand = False.",
+          "Wähle „Auf Roboter ausführen“ und drücke rechts.",
+          "Beobachte 12 Paare, 24 Hübe. Ziel sind 147 mm."
         ]
       ],
       "routes": [
@@ -6853,24 +6853,24 @@
       "refs": [],
       "text": [
         [
-          "Switch off and peel the tape from the case.",
-          "Release the latches at B, 2 and 3.",
-          "Move the three leads aside."
+          "Switch off and peel off the tape.",
+          "Unplug 3 and move it aside.",
+          "Release 2 and B and move the leads away."
         ],
         [
-          "Slå av og ta teipen av huset.",
-          "Løsne låsene ved B, 2 og 3.",
-          "Legg de tre kablene til side."
+          "Slå av og fjern teipen.",
+          "Trekk ut 3 og legg kabelen til side.",
+          "Løsne 2 og B og flytt kablene."
         ],
         [
-          "Выключите питание и снимите ленту с корпуса.",
-          "Освободите защёлки B, 2 и 3.",
-          "Отведите все три провода в сторону."
+          "Выключите питание и снимите ленту.",
+          "Отсоедините 3 и отведите провод.",
+          "Отключите 2 и B и уберите провода."
         ],
         [
-          "Schalte aus und ziehe das Klebeband vom Gehäuse ab.",
-          "Löse die Laschen an B, 2 und 3.",
-          "Lege die drei Kabel beiseite."
+          "Schalte aus und löse das Klebeband.",
+          "Ziehe 3 ab und lege das Kabel zur Seite.",
+          "Löse 2 und B und lege die Kabel weg."
         ]
       ],
       "eye": [
@@ -6948,10 +6948,10 @@
         "Unser eigener Entwurf, in CAD geprüft, noch nicht gebaut. Ideen von Will_Heredia, Dean Hystad und Oton Ribic."
       ],
       [
-        "Beam colours can vary. Match the shape and hole count. Prepare a paper angle scale for the motor hub.",
-        "Bjelkefargene kan variere. Bruk formen og antall hull. Gjør klar en gradskive av papir til motornavet.",
-        "Цвета балок могут отличаться. Сверяйте форму и число отверстий. Приготовьте бумажный транспортир для ступицы мотора.",
-        "Balkenfarben können abweichen. Vergleiche Form und Lochzahl. Lege eine Winkelskala aus Papier für die Motornabe bereit."
+        "Match beam shapes and hole counts. Beam colours can vary.",
+        "Se på form og antall hull. Bjelkene kan ha andre farger.",
+        "Сверяйте форму и число отверстий. Цвета балок могут отличаться.",
+        "Achte auf Form und Lochzahl. Die Balkenfarben können abweichen."
       ],
       [
         "Use a level floor. Keep fingers, hair and sleeves clear of gears. Hold centre to stop.",
@@ -6978,22 +6978,22 @@
         "Prüfe 83–84, 105–106 und 127–129 zuerst von Hand. Stoppe bei klemmender Klinke oder beidseitigem Eingriff. Vor dem Einstellen abstecken."
       ],
       [
-        "For step 146, switch off and unplug B. With an adult, support the frame upright on a steady stand, both wheels free. Mark both tyres.",
-        "Før trinn 146 slår du av og kobler fra B. Sett rammen på en stødig støtte med begge hjul fri sammen med en voksen. Merk begge dekk.",
-        "Перед шагом 146 выключите питание и отключите B. Со взрослым поставьте раму на устойчивую опору, оба колеса на весу. Отметьте обе шины.",
-        "Schalte vor Schritt 146 aus und ziehe B ab. Bocke den Rahmen mit einem Erwachsenen sicher auf, beide Räder frei. Markiere beide Reifen."
+        "Power off, B out. Ask an adult to fix two equal strips 8 × 36 × 78 mm on a wide board, centres 56 mm apart. Rest the two low black rails on them between ball and axle. Secure the frame. Both wheels and the ball must hang free. Mark both treads with tape.",
+        "Slå av og koble fra B. Be en voksen feste to lister på 8 × 36 × 78 mm på en bred plate, 56 mm fra midtlinje til midtlinje. Legg de to nedre svarte bjelkene på listene mellom kule og aksel. Fest rammen. Hjul og kule skal henge fritt. Merk dekkene med teip.",
+        "Выключите питание и отсоедините B. Попросите взрослого закрепить на широкой доске две рейки 8 × 36 × 78 мм с расстоянием 56 мм между серединами. Положите на них нижние чёрные балки между шариком и осью. Закрепите раму. Оба колеса и шарик висят свободно. Наклейте метки на шины.",
+        "Schalte aus und ziehe B ab. Lass einen Erwachsenen zwei Leisten von 8 × 36 × 78 mm auf einem breiten Brett befestigen, Mitte zu Mitte 56 mm. Lege die unteren schwarzen Balken zwischen Kugel und Achse darauf. Sichere den Rahmen. Räder und Kugel hängen frei. Markiere beide Reifen mit Klebeband."
       ],
       [
-        "Set the paper scale at the motor hub. Turn the hub by hand until one tyre moves. Reverse and measure the angle to first movement of the other tyre.",
-        "Legg gradskiven ved motornavet. Drei navet for hånd til ett dekk rører seg. Snu og mål vinkelen til det andre dekket begynner å rulle.",
-        "Поставьте шкалу у ступицы мотора. Вручную поверните ступицу до движения одной шины. Смените направление и измерьте угол до начала движения другой.",
-        "Lege die Skala an die Motornabe. Drehe die Nabe von Hand, bis sich ein Reifen bewegt. Kehre um und miss den Winkel bis zur ersten Bewegung des anderen Reifens."
+        "With power off reconnect B. Film the display and both marks from above during the stand run. Keep clear. Left moves first, then right. Skip the first pair. For each of the next five pairs, note the last angle before each tyre starts and the first reading after. Stop for a skip or backwards roll.",
+        "Koble til B mens strømmen er av. Film skjermen og begge merkene ovenfra under testen på støtten. Hold avstand. Først går venstre, så høyre. Hopp over første par. For de fem neste parene skriver du vinkelen rett før hvert dekk starter, og første tall etterpå. Stopp ved feil eller baklengs rulling.",
+        "При выключенном питании подключите B. Снимите экран и обе метки сверху во время проверки на опоре. Держитесь в стороне. Сначала левое колесо, потом правое. Пропустите первую пару. Для следующих пяти пар запишите угол перед стартом каждой шины и первое показание после. При пропуске или обратном ходе остановитесь.",
+        "Schließe B bei ausgeschaltetem Gerät an. Filme Anzeige und beide Marken von oben beim Test auf dem Ständer. Halte Abstand. Erst links, dann rechts. Überspringe das erste Paar. Notiere für die nächsten fünf Paare je Reifen den letzten Winkel vor der Bewegung und den ersten danach. Stoppe bei Aussetzern oder Rücklauf."
       ],
       [
-        "Measure five reversals per side. Sort each set and use the middle angle for left_slack and right_slack (0–110°) in switch.py, line.py and square.py. Stop and inspect if outside that range.",
-        "Mål fem vendinger per side. Sorter hver serie og bruk midtverdien for left_slack og right_slack (0–110°) i switch.py, line.py og square.py. Stopp og sjekk ved avvik.",
-        "Сделайте по пять замеров для каждого колеса. Упорядочьте каждую серию и возьмите среднее по порядку значение для left_slack и right_slack (0–110°) в switch.py, line.py и square.py. При выходе за пределы проверьте механизм.",
-        "Miss je fünf Richtungswechsel pro Seite. Sortiere jede Reihe und übernimm den mittleren Winkel für left_slack und right_slack (0–110°) in switch.py, line.py und square.py. Prüfe bei Abweichungen die Mechanik."
+        "For each side take the smallest “before” reading for left_min or right_min. Sort the five “after” readings. Put the middle one in left_slack or right_slack. Use all four values in each program. Keep to 0–110°. Repeat if a gap exceeds 10°.",
+        "Bruk laveste tall før start på hver side til left_min og right_min. Sorter de fem tallene etter start. Bruk det midterste til left_slack eller right_slack. Bruk alle fire i hvert program. Hold deg til 0–110°. Gjenta ved sprang over 10°.",
+        "Для каждой стороны возьмите наименьшее значение до старта для left_min или right_min. Упорядочьте пять значений после старта. Впишите среднее по порядку в left_slack или right_slack. Введите все четыре числа в каждую программу. Диапазон 0–110°. При скачке больше 10° повторите.",
+        "Nutze je Seite den kleinsten Wert davor für left_min oder right_min. Ordne die fünf Werte danach. Trage den mittleren als left_slack oder right_slack ein. Nutze alle vier Werte in jedem Programm. Bleibe bei 0–110°. Wiederhole bei Sprüngen über 10°."
       ],
       [
         "Download the file under Model files and choose Open code in Brick Studio. Check the ports. Choose Run on robot to transfer and start after every edit. Keep still for one second after releasing right.",
@@ -7002,10 +7002,10 @@
         "Lade die Datei unter Modelldateien herunter und wähle in Brick Studio „Code öffnen“. Prüfe die Anschlüsse. Wähle nach jeder Änderung „Auf Roboter starten“ zum Übertragen und Starten. Halte nach dem Loslassen der rechten Taste eine Sekunde still."
       ],
       [
-        "On the floor the gyro checks each turn. If the hub turns but the rover does not, the motor backs off a little and tries once more. Hold centre if it still misses, rolls backwards or drives both wheels. Switch off and unplug B before clearing a jam. Check the gears and restart from your mark.",
-        "På gulvet måler gyroen hver sving. Hvis navet dreier uten at bilen svinger, går motoren litt tilbake og prøver én gang til. Hold midtknappen inne hvis det svikter igjen, et hjul går bakover eller begge drives. Slå av og trekk ut B før du løsner noe. Sjekk girene og start fra merket.",
-        "На полу гиродатчик проверяет каждый поворот. Если ступица вращается, а машина не поворачивает, мотор чуть отступает и пробует ещё раз. При повторном сбое, ходе назад или приводе обоих колёс удерживайте центр. Перед устранением заедания выключите питание и отключите B. Проверьте шестерни и начните с метки.",
-        "Am Boden misst der Kreisel jede Kurve. Dreht sich nur die Nabe, läuft der Motor kurz zurück und versucht es einmal erneut. Halte bei erneutem Ausfall, Rückwärtslauf oder doppeltem Eingriff die Mitteltaste gedrückt. Schalte vor dem Lösen einer Blockade aus und ziehe B ab. Prüfe die Zahnräder und starte an der Markierung."
+        "The gyro checks turns on the floor. If the rover fails to turn, B backs off and tries once more only with at least 40° free on the opposite side. Hold centre for any wrong movement. Switch off and unplug B before inspection.",
+        "Gyroen sjekker svingene på gulvet. Hvis bilen ikke svinger, går B litt tilbake og prøver én gang til bare med minst 40° frigang på motsatt side. Hold midtknappen inne ved feil. Slå av og trekk ut B før du sjekker.",
+        "На полу гиродатчик проверяет повороты. Если робот не поворачивает, B отступает и повторяет попытку один раз, только если с другой стороны ход не меньше 40°. При ошибке удерживайте среднюю кнопку. Перед проверкой выключите питание и отключите B.",
+        "Am Boden prüft der Kreisel die Kurven. Bleibt die Drehung aus, läuft B kurz zurück und versucht es einmal neu, nur bei mindestens 40° Spiel auf der Gegenseite. Halte bei falscher Bewegung die Mitteltaste. Schalte vor der Prüfung aus und ziehe B ab."
       ],
       [
         "Charge in place below ports 1–4. To change the pack or six AA cells lift off the EV3 as in steps 149–150.",

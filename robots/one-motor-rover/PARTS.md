@@ -82,18 +82,18 @@
 
 **B + 2 + 3** 3 × 25 cm
 
-One Core Set 45544 with three 25 cm leads. Use 10 mm paper tape for slack and tyre marks. Prepare a steady support to raise both wheels. Use a 1 m ruler and a 20 mm wide strip of matte black tape, 80 cm long, on a white floor. Beam colours can vary. Match the shape and hole count. Prepare a paper angle scale for the motor hub.
+One Core Set 45544 with three 25 cm leads. Use 10 mm paper tape for slack and tyre marks. Prepare a steady support to raise both wheels. Use a 1 m ruler and a 20 mm wide strip of matte black tape, 80 cm long, on a white floor. Match beam shapes and hole counts. Beam colours can vary.
 
-Ett grunnsett 45544 med tre kabler på 25 cm. Bruk 10 mm papirteip til slakk og dekkmerker. Finn en stødig støtte som løfter begge hjul. Bruk en meterstokk og en 20 mm bred, 80 cm lang stripe matt svart teip på hvitt gulv. Bjelkefargene kan variere. Bruk formen og antall hull. Gjør klar en gradskive av papir til motornavet.
+Ett grunnsett 45544 med tre kabler på 25 cm. Bruk 10 mm papirteip til slakk og dekkmerker. Finn en stødig støtte som løfter begge hjul. Bruk en meterstokk og en 20 mm bred, 80 cm lang stripe matt svart teip på hvitt gulv. Se på form og antall hull. Bjelkene kan ha andre farger.
 
-Один набор 45544 и три провода из него по 25 см. Нужна бумажная лента 10 мм для петель и меток на шинах. Подготовьте устойчивую опору под раму. Нужны метровая линейка и матовая чёрная лента шириной 20 мм и длиной 80 см на белом полу. Цвета балок могут отличаться. Сверяйте форму и число отверстий. Приготовьте бумажный транспортир для ступицы мотора.
+Один набор 45544 и три провода из него по 25 см. Нужна бумажная лента 10 мм для петель и меток на шинах. Подготовьте устойчивую опору под раму. Нужны метровая линейка и матовая чёрная лента шириной 20 мм и длиной 80 см на белом полу. Сверяйте форму и число отверстий. Цвета балок могут отличаться.
 
-Ein Basisset 45544 mit drei 25-cm-Kabeln. Nutze 10 mm Papierklebeband für Schlaufen und Reifenmarken. Bereite eine feste Stütze für den Rahmen vor. Nimm einen Meterstab und 80 cm mattes schwarzes Klebeband, 20 mm breit, auf weißem Boden. Balkenfarben können abweichen. Vergleiche Form und Lochzahl. Lege eine Winkelskala aus Papier für die Motornabe bereit.
+Ein Basisset 45544 mit drei 25-cm-Kabeln. Nutze 10 mm Papierklebeband für Schlaufen und Reifenmarken. Bereite eine feste Stütze für den Rahmen vor. Nimm einen Meterstab und 80 cm mattes schwarzes Klebeband, 20 mm breit, auf weißem Boden. Achte auf Form und Lochzahl. Die Balkenfarben können abweichen.
 
-Use a paper angle scale and a camera.
+Use a camera and a stand with two 8 × 36 × 78 mm strips.
 
-Bruk en vinkelskala i papir og et kamera.
+Bruk kamera og støtte med to lister på 8 × 36 × 78 mm.
 
-Нужны бумажная угловая шкала и камера.
+Нужны камера и опора с двумя рейками 8 × 36 × 78 мм.
 
-Lege eine Winkelskala aus Papier und eine Kamera bereit.
+Lege eine Kamera und einen Ständer mit zwei Leisten von 8 × 36 × 78 mm bereit.

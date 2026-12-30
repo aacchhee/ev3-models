@@ -10,6 +10,8 @@ def lesson(robot: ClassroomRobot):
     # Measure pickup on each side and free tyre travel on the floor.
     left_slack = 60
     right_slack = 60
+    left_min = 50
+    right_min = 50
     rate = 185
     edge = 35
     robot.motor_stop(SELECTOR)
@@ -17,6 +19,8 @@ def lesson(robot: ClassroomRobot):
     if HEADING == FLOOR:
         safe = False
     if rate < 155 or rate > 210 or left_slack < 0 or right_slack < 0:
+        safe = False
+    if left_min < 0 or right_min < 0 or left_min > 110 or right_min > 110:
         safe = False
     if left_slack > 110 or right_slack > 110:
         safe = False
@@ -130,6 +134,16 @@ def lesson(robot: ClassroomRobot):
                         robot.motor_stop(SELECTOR)
                     robot.wait(0.02)
                 robot.motor_stop(SELECTOR)
+                # Reserve 12 degrees for the last pulse and braking,
+                # then 10 more for variation between measured pickups.
+                opposite = right_slack
+                if side == -1:
+                    opposite = left_slack
+                floor_pickup = right_min
+                if side == -1:
+                    floor_pickup = left_min
+                if retry and (opposite < 40 or floor_pickup < 40):
+                    safe = False
                 if safe and retry:
                     # Unload tooth tips. Stay inside the free travel of the other side.
                     robot.wait(0.10)
@@ -149,9 +163,12 @@ def lesson(robot: ClassroomRobot):
                     robot.wait(0.10)
                     if 0 - side * robot.degrees(SELECTOR) > 30 or abs(robot.angle(HEADING) - before) > 1:
                         safe = False
-                    if allowance == 0:
-                        allowance = 60
-                        limit = limit + allowance
+                    # The next stroke changes side even after consecutive turns.
+                    limit = limit - allowance
+                    allowance = left_slack
+                    if side == -1:
+                        allowance = right_slack
+                    limit = limit + allowance
             robot.motor_stop(SELECTOR)
             robot.wait(0.06)
             if abs(robot.angle(HEADING) - target) > 1 or side * robot.degrees(SELECTOR) > limit + 9:

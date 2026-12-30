@@ -10,13 +10,13 @@
 
 Unser eigener Entwurf, in CAD geprüft, noch nicht gebaut. Ideen von Will_Heredia, Dean Hystad und Oton Ribic.
 
-Balkenfarben können abweichen. Vergleiche Form und Lochzahl. Lege eine Winkelskala aus Papier für die Motornabe bereit.
+Achte auf Form und Lochzahl. Die Balkenfarben können abweichen.
 
 Ein Basisset 45544 mit drei 25-cm-Kabeln. Nutze 10 mm Papierklebeband für Schlaufen und Reifenmarken. Bereite eine feste Stütze für den Rahmen vor.
 
 Nimm einen Meterstab und 80 cm mattes schwarzes Klebeband, 20 mm breit, auf weißem Boden.
 
-Lege eine Winkelskala aus Papier und eine Kamera bereit.
+Lege eine Kamera und einen Ständer mit zwei Leisten von 8 × 36 × 78 mm bereit.
 
 **Nutze einen ebenen Boden. Halte Finger, Haare und Ärmel von Zahnrädern fern. Zum Stoppen die Mitteltaste halten.**
 
@@ -1304,33 +1304,33 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · [CC BY-
 
 ![145](guide/145.webp)
 
-1. Verbinde den Gyro mit 2 über das letzte 25-cm-Kabel.
-2. Folge der grünen Linie über dem Rad.
-3. Klebe alle Schlaufen fern von Zahnrädern und Buchsen am Gehäuse fest.
+1. Halte Kabel 3 beiseite.
+2. Verbinde den Kreisel über dem Rad mit 2, letztes Kabel 25 cm.
+3. Klebe Schlaufen fern von Zahnrädern und Buchsen fest.
 
 ## 146 / 148
 
 ![146](guide/146.webp)
 
-1. Bocke mit einem Erwachsenen den Rahmen sicher auf, beide Räder frei.
-2. Miss bei abgezogenem B je fünf Richtungswechsel wie unter Projekte.
-3. Lade switch.py unten unter Modelldateien. Wähle in Brick Studio „Code öffnen“.
+1. Schalte aus und ziehe B ab.
+2. Baue mit einem Erwachsenen den Ständer und markiere die Reifen wie in den Projekten.
+3. Lade switch.py unter Modelldateien herunter. Wähle in Brick Studio „Code öffnen“.
 
 ## 147 / 148
 
 ![147](guide/147.webp)
 
-1. B stromlos anschließen. Beide Spielwerte und stand = True setzen.
-2. Räder frei. Auf Roboter starten. Rechts drücken. Links rollt zuerst vor, dann rechts.
-3. Bei Schaltfehler zum Stoppen die Mitte gedrückt halten.
+1. Schließe B bei ausgeschaltetem Gerät an. Lass die Räder frei hängen.
+2. Setze in switch.py stand = True. Wähle „Auf Roboter ausführen“.
+3. Drücke rechts. Filme sechs Paare, links dann rechts. Halte zum Stoppen die Mitteltaste.
 
 ## 148 / 148
 
 ![148](guide/148.webp)
 
-1. Setze auf ebenem Boden stand = False und wähle erneut „Auf Roboter starten“.
-2. Drücke kurz rechts und beobachte alle 24 Wechsel mit Abstand.
-3. Prüfe 147 mm vor den Kurven mit 1510° Grenze unter Projekte.
+1. Trage auf ebenem Boden die vier Messwerte in switch.py ein. Setze stand = False.
+2. Wähle „Auf Roboter ausführen“ und drücke rechts.
+3. Beobachte 12 Paare, 24 Hübe. Ziel sind 147 mm.
 
 [Problem melden](https://github.com/aacchhee/ev3-models/issues/new?title=One-motor-Rover)
 
@@ -1340,9 +1340,9 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · [CC BY-
 
 ![149](guide/149.webp)
 
-1. Schalte aus und ziehe das Klebeband vom Gehäuse ab.
-2. Löse die Laschen an B, 2 und 3.
-3. Lege die drei Kabel beiseite.
+1. Schalte aus und löse das Klebeband.
+2. Ziehe 3 ab und lege das Kabel zur Seite.
+3. Löse 2 und B und lege die Kabel weg.
 
 ### 150 · 2 / 2
 
@@ -1354,15 +1354,15 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · [CC BY-
 
 ## Projekte
 
-Schalte vor Schritt 146 aus und ziehe B ab. Bocke den Rahmen mit einem Erwachsenen sicher auf, beide Räder frei. Markiere beide Reifen.
+Schalte aus und ziehe B ab. Lass einen Erwachsenen zwei Leisten von 8 × 36 × 78 mm auf einem breiten Brett befestigen, Mitte zu Mitte 56 mm. Lege die unteren schwarzen Balken zwischen Kugel und Achse darauf. Sichere den Rahmen. Räder und Kugel hängen frei. Markiere beide Reifen mit Klebeband.
 
-Lege die Skala an die Motornabe. Drehe die Nabe von Hand, bis sich ein Reifen bewegt. Kehre um und miss den Winkel bis zur ersten Bewegung des anderen Reifens.
+Schließe B bei ausgeschaltetem Gerät an. Filme Anzeige und beide Marken von oben beim Test auf dem Ständer. Halte Abstand. Erst links, dann rechts. Überspringe das erste Paar. Notiere für die nächsten fünf Paare je Reifen den letzten Winkel vor der Bewegung und den ersten danach. Stoppe bei Aussetzern oder Rücklauf.
 
-Miss je fünf Richtungswechsel pro Seite. Sortiere jede Reihe und übernimm den mittleren Winkel für left_slack und right_slack (0–110°) in switch.py, line.py und square.py. Prüfe bei Abweichungen die Mechanik.
+Nutze je Seite den kleinsten Wert davor für left_min oder right_min. Ordne die fünf Werte danach. Trage den mittleren als left_slack oder right_slack ein. Nutze alle vier Werte in jedem Programm. Bleibe bei 0–110°. Wiederhole bei Sprüngen über 10°.
 
 Lade die Datei unter Modelldateien herunter und wähle in Brick Studio „Code öffnen“. Prüfe die Anschlüsse. Wähle nach jeder Änderung „Auf Roboter starten“ zum Übertragen und Starten. Halte nach dem Loslassen der rechten Taste eine Sekunde still.
 
-Am Boden misst der Kreisel jede Kurve. Dreht sich nur die Nabe, läuft der Motor kurz zurück und versucht es einmal erneut. Halte bei erneutem Ausfall, Rückwärtslauf oder doppeltem Eingriff die Mitteltaste gedrückt. Schalte vor dem Lösen einer Blockade aus und ziehe B ab. Prüfe die Zahnräder und starte an der Markierung.
+Am Boden prüft der Kreisel die Kurven. Bleibt die Drehung aus, läuft B kurz zurück und versucht es einmal neu, nur bei mindestens 40° Spiel auf der Gegenseite. Halte bei falscher Bewegung die Mitteltaste. Schalte vor der Prüfung aus und ziehe B ab.
 
 ### Einer Kante folgen
 

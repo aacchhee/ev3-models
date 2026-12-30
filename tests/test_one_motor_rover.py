@@ -169,6 +169,29 @@ class RoverTests(TestCase):
                     self.assertLess(sim.peak, 10)
                     self.assertGreater(sim.pose.real, 190)
 
+    def test_no_reverse_without_clearance(self):
+        for name in ("line", "switch", "square"):
+            for slack in (0, 12, 39):
+                for shift in (1, 2):
+                    settings = {"left_slack = 60": f"left_slack = {slack}",
+                                "right_slack = 60": f"right_slack = {slack}"}
+                    sim = execute(name, settings, pickup=(slack,), miss=shift)
+                    self.assertEqual(sim.turns, shift, (name, slack, shift))
+                    self.assertEqual(sim.count, shift - 1)
+                    self.assertEqual(min(sim.right, sim.left), 0)
+            sim = execute(name, {"left_min = 50" if name == "line" else "right_min = 50":
+                               "left_min = 12" if name == "line" else "right_min = 12"},
+                          pickup=(60, 12), miss=1)
+            self.assertEqual(sim.turns, 1)
+            self.assertEqual(sim.count, 0)
+
+    def test_stand_at_low_power(self):
+        for drag in (6, 9, 12):
+            sim = execute("switch", {"stand = False": "stand = True"},
+                          frozen=True, drag=drag, gain=8)
+            self.assertEqual(sim.count, 12)
+            self.assertAlmostEqual(sim.shaft, 1980, delta=42)
+
     def test_loaded_corners(self):
         for coast, drag, gain in [(8, 9, 8), (12, 6, 10)]:
             sim = execute("square", {"coast = 0": f"coast = {coast}"}, coasting=(coast/100,),
@@ -193,8 +216,8 @@ class RoverTests(TestCase):
 
     def test_stand_and_restart(self):
         sim = execute("switch", {"stand = False": "stand = True"}, frozen=True)
-        self.assertEqual(sim.count, 2)
-        self.assertAlmostEqual(sim.shaft, 330, delta=10)
+        self.assertEqual(sim.count, 12)
+        self.assertAlmostEqual(sim.shaft, 1980, delta=42)
         self.assertEqual(execute("switch", {"HEADING = 2": "HEADING = 3"}).shaft, 0)
         self.assertEqual(execute("switch", miss=2).count, 24)
         self.assertEqual(execute("switch").count, 24)

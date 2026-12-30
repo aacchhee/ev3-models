@@ -10,6 +10,8 @@ def lesson(robot: ClassroomRobot):
     # Measure pickup on each side and free tyre travel on the floor.
     left_slack = 60
     right_slack = 60
+    left_min = 50
+    right_min = 50
     rate = 185
     stand = False
     pairs = 12
@@ -19,6 +21,8 @@ def lesson(robot: ClassroomRobot):
     if HEADING == FLOOR:
         safe = False
     if rate < 155 or rate > 210 or left_slack < 0 or right_slack < 0:
+        safe = False
+    if left_min < 0 or right_min < 0 or left_min > 110 or right_min > 110:
         safe = False
     if left_slack > 110 or right_slack > 110:
         safe = False
@@ -62,7 +66,7 @@ def lesson(robot: ClassroomRobot):
     side = 1
     strokes = 2 * pairs
     if stand:
-        strokes = 2
+        strokes = 12
     while safe and count < strokes:
         useful = 900 / pairs
         limit = robot.round(useful + 55)
@@ -97,6 +101,17 @@ def lesson(robot: ClassroomRobot):
                 start = robot.timer()
                 stamp = start
                 old = 0
+                reading = 0
+                if stand:
+                    robot.clear()
+                    robot.write("Hold centre to stop")
+                    if side == 1:
+                        robot.write("Left degrees", 2)
+                    else:
+                        robot.write("Right degrees", 2)
+                    robot.write(0, 3)
+                    start = robot.timer()
+                    stamp = start
                 remaining = span
                 while safe and not retry and remaining > 0:
                     # A delayed gyro read must never extend a powered pulse.
@@ -106,16 +121,29 @@ def lesson(robot: ClassroomRobot):
                     remaining = side * (target - robot.angle(HEADING))
                     if stand:
                         remaining = 164 - angle
+                        if angle >= reading + 4 or remaining <= 0:
+                            robot.wait(0.04)
+                            reading = side * robot.degrees(SELECTOR)
+                            robot.write(reading, 3)
+                            robot.wait(0.14)
+                            pause_time = robot.timer() - now
+                            start = start + pause_time
+                            stamp = stamp + pause_time
+                            now = robot.timer()
+                            angle = reading
+                            remaining = 164 - angle
                     demand = (now - start) * rate
                     if demand > limit:
                         demand = limit
                     if robot.button_is("center", "pressed") or now > 125:
                         safe = False
+                    if stand and demand > angle + 12:
+                        demand = angle + 12
                     if angle < -5 or angle > limit + 9 or demand - angle > 45:
                         safe = False
                     if not stand and (remaining > span + 2 or remaining < -2):
                         safe = False
-                    if angle > allowance + 42 and remaining >= span:
+                    if not stand and angle > allowance + 42 and remaining >= span:
                         if attempt == 1 and remaining == span:
                             retry = True
                         else:
@@ -128,6 +156,10 @@ def lesson(robot: ClassroomRobot):
                         old = angle
                         stamp = now
                     power = robot.round((demand - angle) * 3)
+                    if stand and demand >= 164 and remaining > 0 and power < 16:
+                        power = 16
+                    if stand and power > 24:
+                        power = 24
                     if power > 38:
                         power = 38
                     if safe and not retry and power > 0 and remaining > 0:
@@ -136,6 +168,16 @@ def lesson(robot: ClassroomRobot):
                         robot.motor_stop(SELECTOR)
                     robot.wait(0.02)
                 robot.motor_stop(SELECTOR)
+                # Reserve 12 degrees for the last pulse and braking,
+                # then 10 more for variation between measured pickups.
+                opposite = right_slack
+                if side == -1:
+                    opposite = left_slack
+                floor_pickup = right_min
+                if side == -1:
+                    floor_pickup = left_min
+                if retry and (opposite < 40 or floor_pickup < 40):
+                    safe = False
                 if safe and retry:
                     # Unload tooth tips. Stay inside the free travel of the other side.
                     robot.wait(0.10)
@@ -155,9 +197,12 @@ def lesson(robot: ClassroomRobot):
                     robot.wait(0.10)
                     if 0 - side * robot.degrees(SELECTOR) > 30 or abs(robot.angle(HEADING) - before) > 1:
                         safe = False
-                    if allowance == 0:
-                        allowance = 60
-                        limit = limit + allowance
+                    # The next stroke changes side even after consecutive turns.
+                    limit = limit - allowance
+                    allowance = left_slack
+                    if side == -1:
+                        allowance = right_slack
+                    limit = limit + allowance
             robot.motor_stop(SELECTOR)
             robot.wait(0.06)
             if (not stand and abs(robot.angle(HEADING) - target) > 1) or side * robot.degrees(SELECTOR) > limit + 9:
