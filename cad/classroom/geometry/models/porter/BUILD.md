@@ -478,13 +478,13 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 ## 30 / 52
 
-**EN** · Start the cart separately. Insert four pins on each side of the EV3.
+**EN** · Fit the rechargeable pack or six AA cells. Insert four pins on each side of the EV3.
 
-**NB** · Begynn å bygge vognen for seg. Sett fire pinner på hver side av EV3-klossen.
+**NB** · Sett inn det oppladbare batteriet eller seks AA-batterier. Sett fire pinner på hver side av EV3.
 
-**RU** · Начните собирать тележку отдельно. Вставьте по четыре штифта с каждой стороны блока EV3.
+**RU** · Установите аккумулятор или шесть батареек AA. Вставьте по четыре штифта с каждой стороны EV3.
 
-**DE** · Beginne mit dem separaten Bau des Wagens. Stecke auf jeder Seite des EV3-Steins vier Stifte ein.
+**DE** · Setze den Akku oder sechs AA-Batterien ein. Stecke auf jeder Seite des EV3 vier Stifte ein.
 
 1 × `95646` · 6 × `2780` · 2 × `43093`
 
@@ -542,15 +542,15 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 ## 34 / 52
 
-**EN** · Turn the cart over. Insert four pins in the holes below the numbered inputs.
+**EN** · Under ports 1–4, fit four blue 3L pins short end first. Press a 7L beam onto holes 1, 3, 5 and 7. Leave one hole length showing.
 
-**NB** · Snu vognen. Sett fire pinner i hullene under de nummererte inngangene.
+**NB** · Under portene 1–4 setter du inn fire blå 3L-pinner med kortenden først. Trykk på en 7L-bjelke med hull 1, 3, 5 og 7. La én hulllengde stikke ut.
 
-**RU** · Переверните тележку. Вставьте четыре штифта в отверстия под пронумерованными входами.
+**RU** · Под портами 1–4 вставьте четыре синих штифта 3L коротким концом. Наденьте балку 7L отверстиями 1, 3, 5 и 7. Оставьте снаружи по одному делению.
 
-**DE** · Drehe den Wagen um. Stecke vier Stifte in die Löcher unter den nummerierten Eingängen.
+**DE** · Setze unter den Anschlüssen 1–4 vier blaue 3L-Stifte mit dem kurzen Ende ein. Drücke einen 7L-Balken mit den Löchern 1, 3, 5 und 7 darauf. Lass eine Lochlänge frei.
 
-4 × `2780`
+4 × `6558` · 1 × `32524`
 
 ![Porter Robot · 34](steps/porter-reference-34.png)
 
