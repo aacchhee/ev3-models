@@ -150,27 +150,27 @@ Page 3 of the author's guide.
 
 **EN**
 
-1. Press a grey 9-hole beam onto the two black pins on each side, with its first and third holes from the top.
-2. Push a grey pin into the fifth and the seventh hole of each beam, from the outside.
-3. The author's page shows hole 4. By our calculation the arm would then be about 2 mm too short.
+1. Press a grey 9-hole beam onto the two black pins on each side, with its first and third holes from the top. Push a grey pin into the fifth and the seventh hole of each beam, from the outside.
+2. The author's page shows hole 4. By our calculation the arm would then be about 2 mm too short.
+3. Short of six grey pins? Point the white beam away from you. On each rider use black pins in both fifth holes and the left seventh hole. Keep the right seventh pin grey.
 
 **NB**
 
-1. Trykk en grå bjelke med 9 hull på de to svarte pinnene på hver side, med hull 1 og 3 ovenfra.
-2. Skyv en grå pinne inn i hull 5 og hull 7 på hver bjelke, utenfra.
-3. Siden til forfatteren viser hull 4. Etter våre beregninger ville armen da bli omtrent 2 mm for kort.
+1. Trykk en grå bjelke med 9 hull på de to svarte pinnene på hver side, med hull 1 og 3 ovenfra. Skyv en grå pinne inn i hull 5 og hull 7 på hver bjelke, utenfra.
+2. Siden til forfatteren viser hull 4. Etter våre beregninger ville armen da bli omtrent 2 mm for kort.
+3. Mangler du seks grå pinner? La den hvite bjelken peke fra deg. På hver figur bruker du svarte pinner i begge hull 5 og venstre hull 7. Bruk grå i høyre hull 7.
 
 **RU**
 
-1. С каждой стороны наденьте на два чёрных штифта серую балку на 9 отверстий: отверстиями 1 и 3 сверху.
-2. В отверстия 5 и 7 каждой балки вставьте снаружи по серому штифту.
-3. На странице автора показано отверстие 4. По нашим расчётам, тогда рука была бы примерно на 2 мм короче, чем нужно.
+1. С каждой стороны наденьте на два чёрных штифта серую балку на 9 отверстий: отверстиями 1 и 3 сверху. В отверстия 5 и 7 каждой балки вставьте снаружи по серому штифту.
+2. На странице автора показано отверстие 4. По нашим расчётам, тогда рука была бы примерно на 2 мм короче, чем нужно.
+3. Не хватает шести серых штифтов? Направьте белую балку от себя. На каждой фигурке поставьте чёрные в оба отверстия 5 и в левое отверстие 7. В правое отверстие 7 поставьте серый.
 
 **DE**
 
-1. Drücke auf jeder Seite einen grauen 9-Loch-Balken auf die zwei schwarzen Stifte, mit den Löchern 1 und 3 von oben.
-2. Stecke in Loch 5 und Loch 7 jedes Balkens von außen je einen grauen Stift.
-3. Die Seite des Autors zeigt Loch 4. Nach unserer Berechnung wäre der Arm dann etwa 2 mm zu kurz.
+1. Drücke auf jeder Seite einen grauen 9-Loch-Balken auf die zwei schwarzen Stifte, mit den Löchern 1 und 3 von oben. Stecke in Loch 5 und Loch 7 jedes Balkens von außen je einen grauen Stift.
+2. Die Seite des Autors zeigt Loch 4. Nach unserer Berechnung wäre der Arm dann etwa 2 mm zu kurz.
+3. Fehlen sechs graue Stifte? Richte den weißen Balken von dir weg. Nimm bei jeder Figur schwarze Stifte in beiden Löchern 5 und links in Loch 7. Rechts in Loch 7 bleibt der graue Stift.
 
 40490-71 × 2 3673-71 × 4
 
@@ -276,27 +276,27 @@ Page 4 of the author's guide.
 
 **EN**
 
-1. Put the first hole of a 7-hole beam on the lower grey pin of the back beam.
+1. Put the first hole of a 7-hole beam on the pin in hole 7 of the back beam. It may be black on the left.
 2. Push a grey pin into its last hole, from the outside.
-3. Do the same on the other side. Both beams still swing loosely. Step 14 holds them.
+3. Repeat on the other side. The beams must swing until step 14.
 
 **NB**
 
-1. Sett det første hullet på en bjelke med 7 hull på den nederste grå pinnen på ryggbjelken.
+1. Sett det første hullet i en bjelke med 7 hull på pinnen i hull 7 på ryggbjelken. Til venstre kan pinnen være svart.
 2. Skyv en grå pinne inn i det siste hullet, utenfra.
-3. Gjør det samme på den andre siden. Begge bjelkene henger fortsatt løst. Trinn 14 holder dem fast.
+3. Gjenta på den andre siden. Bjelkene må kunne svinge frem til trinn 14.
 
 **RU**
 
-1. Наденьте балку на 7 отверстий первым отверстием на нижний серый штифт задней балки.
+1. Наденьте первое отверстие балки на 7 отверстий на штифт в отверстии 7 задней балки. Слева он может быть чёрным.
 2. В последнее отверстие вставьте снаружи серый штифт.
-3. С другой стороны сделайте так же. Обе балки пока болтаются. Их закрепит шаг 14.
+3. Повторите с другой стороны. До шага 14 балки должны качаться.
 
 **DE**
 
-1. Stecke einen 7-Loch-Balken mit dem ersten Loch auf den unteren grauen Stift des hinteren Balkens.
+1. Stecke das erste Loch eines 7-Loch-Balkens auf den Stift in Loch 7 des Rückenbalkens. Links kann er schwarz sein.
 2. Stecke von außen einen grauen Stift in das letzte Loch.
-3. Mache es auf der anderen Seite genauso. Beide Balken hängen noch lose. Schritt 14 hält sie fest.
+3. Wiederhole das auf der anderen Seite. Die Balken müssen bis Schritt 14 schwingen können.
 
 32524-71 × 2 3673-71 × 2
 
@@ -310,21 +310,25 @@ Page 4 of the author's guide.
 
 1. Push black pins into holes 1, 2, 4 and 7 of a 7-hole beam, all from the same side.
 2. Make two of these.
+3. The parts list covers both copies.
 
 **NB**
 
 1. Skyv svarte pinner inn i hull 1, 2, 4 og 7 på en bjelke med 7 hull, alle fra samme side.
 2. Lag to slike.
+3. Delelisten gjelder begge til sammen.
 
 **RU**
 
 1. В отверстия 1, 2, 4 и 7 балки на 7 отверстий вставьте чёрные штифты, все с одной стороны.
 2. Соберите две такие детали.
+3. Детали указаны на обе сборки вместе.
 
 **DE**
 
 1. Stecke schwarze Stifte in die Löcher 1, 2, 4 und 7 eines 7-Loch-Balkens, alle von derselben Seite.
 2. Baue das zweimal.
+3. Die Teileliste gilt für beide zusammen.
 
 32524-71 × 2 2780-0 × 8
 
@@ -398,21 +402,25 @@ Page 5 of the author's guide.
 
 1. Fit a 3-hole beam as a knee on each side.
 2. Its top hole goes on the grey pin of the upper beam, the other two on the two upper black pins.
+3. Move both legs gently together. If one binds, replace the black pin in hole 7 with a smooth grey pin (3673).
 
 **NB**
 
 1. Sett på en bjelke med 3 hull som kne på hver side.
 2. Det øverste hullet går på den grå pinnen på den øverste bjelken, de to andre på de to øverste svarte pinnene.
+3. Beveg begge beina forsiktig sammen. Hvis et bein kiler seg, bytt den svarte pinnen i hull 7 med en glatt grå pinne (3673).
 
 **RU**
 
 1. С каждой стороны поставьте балку на 3 отверстия: это колено.
 2. Верхнее отверстие садится на серый штифт верхней балки, два других на два верхних чёрных штифта.
+3. Осторожно подвигайте обе ноги вместе. Если одна заедает, замените чёрный штифт в отверстии 7 гладким серым (3673).
 
 **DE**
 
 1. Setze auf jeder Seite einen 3-Loch-Balken als Knie an.
 2. Das obere Loch kommt auf den grauen Stift des oberen Balkens, die anderen zwei auf die zwei oberen schwarzen Stifte.
+3. Bewege beide Beine vorsichtig zusammen. Klemmt eines, ersetze den schwarzen Stift in Loch 7 durch einen glatten grauen (3673).
 
 32523-71 × 2
 
@@ -426,25 +434,25 @@ Page 5 of the author's guide.
 
 1. Push two black pins into the short arm of an L-beam: into the corner hole and the end hole.
 2. Press a 3-hole beam onto the pins.
-3. Build the second foot as a mirror image.
+3. Build the second foot as a mirror image. The parts list covers both copies.
 
 **NB**
 
 1. Skyv to svarte pinner inn i den korte armen på en L-bjelke: i hjørnehullet og i endehullet.
 2. Trykk en bjelke med 3 hull på pinnene.
-3. Bygg den andre foten speilvendt.
+3. Bygg den andre foten speilvendt. Delelisten gjelder begge til sammen.
 
 **RU**
 
 1. В короткое плечо Г-образной балки вставьте два чёрных штифта: в угловое и крайнее отверстия.
 2. Наденьте на штифты балку на 3 отверстия.
-3. Вторую ступню соберите зеркально.
+3. Вторую ступню соберите зеркально. Детали указаны на обе сборки вместе.
 
 **DE**
 
 1. Stecke zwei schwarze Stifte in den kurzen Arm eines L-Balkens: in das Eckloch und das Endloch.
 2. Drücke einen 3-Loch-Balken auf die Stifte.
-3. Baue den zweiten Fuß spiegelverkehrt.
+3. Baue den zweiten Fuß spiegelverkehrt. Die Teileliste gilt für beide zusammen.
 
 32526-71 × 2 2780-0 × 4 32523-71 × 2
 
@@ -488,21 +496,25 @@ Page 5 of the author's guide.
 
 1. Push one long blue pin through hole 6 and one through hole 8 of the white beam, counted from the motor end.
 2. Both ends stick out equally far.
+3. Leave 8 mm free on each side.
 
 **NB**
 
 1. Skyv én lang blå pinne gjennom hull 6 og én gjennom hull 8 på den hvite bjelken, talt fra motorenden.
 2. Begge endene stikker like langt ut.
+3. La 8 mm stikke ut på hver side.
 
 **RU**
 
 1. Проденьте по длинному синему штифту через отверстия 6 и 8 белой балки, считая от конца у мотора.
 2. Концы выступают с обеих сторон одинаково.
+3. Оставьте по 8 мм с каждой стороны.
 
 **DE**
 
 1. Stecke je einen langen blauen Stift durch die Löcher 6 und 8 des weißen Balkens, vom Ende am Motor gezählt.
 2. Beide Enden stehen gleich weit heraus.
+3. Lass auf jeder Seite 8 mm überstehen.
 
 6558-1 × 2
 
@@ -544,21 +556,25 @@ Page 6 of the author's guide.
 
 1. Hold a grey bush between the two top holes.
 2. Push a 5L axle through both beams and the bush. Both ends stick out equally far.
+3. Leave 8 mm free on each side.
 
 **NB**
 
 1. Hold en grå bøssing mellom de to øverste hullene.
 2. Skyv en 5L-aksling gjennom begge bjelkene og bøssingen. Begge endene stikker like langt ut.
+3. La 8 mm stikke ut på hver side.
 
 **RU**
 
 1. Держите серую втулку между двумя верхними отверстиями.
 2. Проденьте ось 5L через обе балки и втулку. Концы выступают одинаково.
+3. Оставьте по 8 мм с каждой стороны.
 
 **DE**
 
 1. Halte eine graue Buchse zwischen die zwei obersten Löcher.
 2. Schiebe eine 5L-Achse durch beide Balken und die Buchse. Beide Enden stehen gleich weit heraus.
+3. Lass auf jeder Seite 8 mm überstehen.
 
 32073-71 × 1 3713-71 × 1
 
@@ -631,25 +647,25 @@ Page 7 of the author's guide.
 **EN**
 
 1. Push both feet down about 1 cm, or the knees are in the way.
-2. Put the free end of each long beam on the upper grey pin and the small L-beam on the blue pin of the handle.
+2. Fit the long beams onto the pins in hole 5 and the small L-beams onto the blue handle pins.
 3. The elbow points up. If it points down, the leg hits the arm.
 
 **NB**
 
 1. Skyv begge føttene omtrent 1 cm ned, ellers står knærne i veien.
-2. Sett den frie enden av hver lange bjelke på den øverste grå pinnen og den lille L-bjelken på den blå pinnen på håndtaket.
+2. Fest de lange bjelkene på pinnene i hull 5 og de små L-bjelkene på de blå pinnene i håndtaket.
 3. Albuen skal peke opp. Peker den ned, støter beinet mot armen.
 
 **RU**
 
 1. Опустите обе ступни примерно на 1 см, иначе колени помешают.
-2. Свободный конец каждой длинной балки наденьте на верхний серый штифт, а маленькую Г-образную балку на синий штифт ручки.
+2. Наденьте длинные балки на штифты в отверстиях 5, малые Г-образные балки на синие штифты ручки.
 3. Локоть должен смотреть вверх. Если он смотрит вниз, нога упрётся в руку.
 
 **DE**
 
 1. Drücke beide Füße etwa 1 cm nach unten, sonst sind die Knie im Weg.
-2. Stecke das freie Ende jedes langen Balkens auf den oberen grauen Stift und den kleinen L-Balken auf den blauen Stift am Griff.
+2. Setze die langen Balken auf die Stifte in Loch 5 und die kleinen L-Balken auf die blauen Stifte am Griff.
 3. Der Ellbogen zeigt nach oben. Zeigt er nach unten, stößt das Bein gegen den Arm.
 
 
@@ -665,18 +681,22 @@ Page 7 of the author's guide.
 **EN**
 
 1. Build a second rider in exactly the same way, steps 1 to 22.
+2. Repeat the same choice at step 6 before turning the rider around. Compare both riders with power off. They must move equally freely.
 
 **NB**
 
 1. Bygg en figur til på nøyaktig samme måte, trinn 1 til 22.
+2. Velg samme pinner i trinn 6 før du snur figuren. Sammenlign begge figurene med strømmen av. De må bevege seg like lett.
 
 **RU**
 
 1. Соберите вторую фигурку точно так же, шаги 1–22.
+2. До разворота фигурки повторите выбор штифтов на шаге 6. При выключенном питании сравните обе фигурки. Они должны двигаться одинаково легко.
 
 **DE**
 
 1. Baue eine zweite Figur genau gleich, Schritte 1 bis 22.
+2. Wähle in Schritt 6 dieselben Stifte, bevor du die Figur umdrehst. Vergleiche beide Figuren bei ausgeschaltetem Motor. Sie müssen sich gleich leicht bewegen.
 
 95658-15 × 1 32009-71 × 2 6558-1 × 10 32009-15 × 1 32278-15 × 1 2780-0 × 18 40490-71 × 2 3673-71 × 8 43093-1 × 4 32524-71 × 8 32316-71 × 2 32523-71 × 4 32526-71 × 4 32073-71 × 1 3713-71 × 1 59443-4 × 2 3749-19 × 2 32140-71 × 2
 
@@ -692,21 +712,25 @@ Page 8 of the author's guide.
 
 1. Push four long blue pins, short end first, into a grey 5-hole beam: into holes 1, 2, 3 and 5.
 2. Make two of these.
+3. The parts list covers both copies.
 
 **NB**
 
 1. Skyv fire lange blå pinner, med den korte enden først, inn i en grå bjelke med 5 hull: i hull 1, 2, 3 og 5.
 2. Lag to slike.
+3. Delelisten gjelder begge til sammen.
 
 **RU**
 
 1. В серую балку на 5 отверстий вставьте коротким концом четыре длинных синих штифта: в отверстия 1, 2, 3 и 5.
 2. Соберите две такие детали.
+3. Детали указаны на обе сборки вместе.
 
 **DE**
 
 1. Stecke vier lange blaue Stifte, das kurze Ende voran, in einen grauen 5-Loch-Balken: in die Löcher 1, 2, 3 und 5.
 2. Baue das zweimal.
+3. Die Teileliste gilt für beide zusammen.
 
 32316-71 × 2 6558-1 × 8
 
@@ -800,21 +824,25 @@ Page 9 of the author's guide.
 
 1. Push a 5L axle through the free hole of each joint.
 2. Both ends stick out equally far.
+3. Leave 8 mm free on each side.
 
 **NB**
 
 1. Skyv en 5L-aksling gjennom det ledige hullet i hver skjøt.
 2. Begge endene stikker like langt ut.
+3. La 8 mm stikke ut på hver side.
 
 **RU**
 
 1. Через свободное отверстие каждого стыка проденьте ось 5L.
 2. Концы выступают с обеих сторон одинаково.
+3. Оставьте по 8 мм с каждой стороны.
 
 **DE**
 
 1. Schiebe durch das freie Loch jeder Verbindungsstelle eine 5L-Achse.
 2. Beide Enden stehen gleich weit heraus.
+3. Lass auf jeder Seite 8 mm überstehen.
 
 32073-71 × 2
 
@@ -940,25 +968,25 @@ Page 11 of the author's guide.
 
 1. Push the cross end of a blue axle pin into the end hole of the short arm of a white bent beam.
 2. Push a long blue pin through the hole nearest the bend, until it sticks out on both sides.
-3. Make two of these.
+3. Make two of these. Leave 8 mm free on each side.
 
 **NB**
 
 1. Skyv kryssenden av en blå akselpinne inn i endehullet på den korte armen på en hvit, bøyd bjelke.
 2. Skyv en lang blå pinne gjennom hullet nærmest bøyen, til den stikker ut på begge sider.
-3. Lag to slike.
+3. Lag to slike. La 8 mm stikke ut på hver side.
 
 **RU**
 
 1. В крайнее отверстие короткого плеча белой изогнутой балки вставьте крестовым концом синий штифт с осью.
 2. Через отверстие у изгиба проденьте длинный синий штифт, чтобы он выступал с обеих сторон.
-3. Соберите две такие детали.
+3. Соберите две такие детали. Оставьте по 8 мм с каждой стороны.
 
 **DE**
 
 1. Stecke das Kreuzende eines blauen Achsstifts in das Endloch am kurzen Arm eines weißen geknickten Balkens.
 2. Schiebe einen langen blauen Stift durch das Loch an der Biegung, bis er auf beiden Seiten heraussteht.
-3. Baue das zweimal.
+3. Baue das zweimal. Lass auf jeder Seite 8 mm überstehen.
 
 32009-15 × 2 43093-1 × 2 6558-1 × 2
 
@@ -1114,23 +1142,27 @@ Page 13 of the author's guide.
 
 **EN**
 
-1. Push the stand up under the seesaw, until the long beam is between its two posts.
-2. The middle hole of the long beam is level with the top holes of the posts.
+1. Ask a helper to hold the beam level until both bushes are on in step 40.
+2. Push the stand up under the seesaw, until the long beam is between its two posts.
+3. The middle hole of the long beam is level with the top holes of the posts.
 
 **NB**
 
-1. Skyv stativet opp under vippen, til den lange bjelken står mellom de to stolpene.
-2. Midthullet i den lange bjelken er på høyde med de øverste hullene i stolpene.
+1. Be en hjelper holde bjelken vannrett til begge bøssingene er på i trinn 40.
+2. Skyv stativet opp under vippen, til den lange bjelken står mellom de to stolpene.
+3. Midthullet i den lange bjelken er på høyde med de øverste hullene i stolpene.
 
 **RU**
 
-1. Подведите подставку снизу под качели, чтобы длинная балка оказалась между двумя стойками.
-2. Среднее отверстие длинной балки находится напротив верхних отверстий стоек.
+1. Попросите помощника держать балку горизонтально до установки обеих втулок на шаге 40.
+2. Подведите подставку снизу под качели, чтобы длинная балка оказалась между двумя стойками.
+3. Среднее отверстие длинной балки находится напротив верхних отверстий стоек.
 
 **DE**
 
-1. Schiebe den Ständer von unten unter die Wippe, bis der lange Balken zwischen den zwei Pfosten ist.
-2. Das mittlere Loch des langen Balkens liegt auf Höhe der obersten Löcher der Pfosten.
+1. Bitte jemanden, den Balken waagerecht zu halten, bis in Schritt 40 beide Buchsen sitzen.
+2. Schiebe den Ständer von unten unter die Wippe, bis der lange Balken zwischen den zwei Pfosten ist.
+3. Das mittlere Loch des langen Balkens liegt auf Höhe der obersten Löcher der Pfosten.
 
 
 
@@ -1142,27 +1174,27 @@ Page 14 of the author's guide.
 
 **EN**
 
-1. Push a grey bush onto one end of a 5L axle.
-2. Push the axle through the first post, the middle hole and the second post.
-3. Push the second bush onto the other end, until both bushes touch the posts. The riders are left out of the drawing.
+1. Push a grey bush onto one end of a 5L axle. Push the axle through the first post, the middle hole and the second post.
+2. Push the second bush onto the other end, until both bushes touch the posts. The riders are left out of the drawing.
+3. Only now let go of the beam.
 
 **NB**
 
-1. Skyv en grå bøssing på den ene enden av en 5L-aksling.
-2. Skyv akslingen gjennom den første stolpen, midthullet og den andre stolpen.
-3. Skyv den andre bøssingen på den andre enden, til begge bøssingene ligger inntil stolpene. Figurene er utelatt på tegningen.
+1. Skyv en grå bøssing på den ene enden av en 5L-aksling. Skyv akslingen gjennom den første stolpen, midthullet og den andre stolpen.
+2. Skyv den andre bøssingen på den andre enden, til begge bøssingene ligger inntil stolpene. Figurene er utelatt på tegningen.
+3. Slipp bjelken først nå.
 
 **RU**
 
-1. На один конец оси 5L наденьте серую втулку.
-2. Проденьте ось через первую стойку, среднее отверстие и вторую стойку.
-3. На другой конец наденьте вторую втулку, чтобы обе втулки касались стоек. Фигурки на рисунке не показаны.
+1. На один конец оси 5L наденьте серую втулку. Проденьте ось через первую стойку, среднее отверстие и вторую стойку.
+2. На другой конец наденьте вторую втулку, чтобы обе втулки касались стоек. Фигурки на рисунке не показаны.
+3. Только теперь отпустите балку.
 
 **DE**
 
-1. Stecke eine graue Buchse auf ein Ende einer 5L-Achse.
-2. Schiebe die Achse durch den ersten Pfosten, das mittlere Loch und den zweiten Pfosten.
-3. Stecke die zweite Buchse auf das andere Ende, bis beide Buchsen die Pfosten berühren. Die Figuren sind auf der Zeichnung weggelassen.
+1. Stecke eine graue Buchse auf ein Ende einer 5L-Achse. Schiebe die Achse durch den ersten Pfosten, das mittlere Loch und den zweiten Pfosten.
+2. Stecke die zweite Buchse auf das andere Ende, bis beide Buchsen die Pfosten berühren. Die Figuren sind auf der Zeichnung weggelassen.
+3. Lass den Balken erst jetzt los.
 
 32073-71 × 1 3713-71 × 2
 
@@ -1208,27 +1240,27 @@ Page 15 of the author's guide.
 
 **EN**
 
-1. The seesaw is finished.
-2. Turn both legs gently by hand and feel where they stop. They swing about 55 degrees.
-3. Leave both legs in the upper position before you start the program.
+1. Switch off. Keep fingers clear of the pivot. Both legs must swing freely. Never force them against a stop.
+2. For the 16° start and the blocks, see Projects.
+3. Page 16 is for reference only.
 
 **NB**
 
-1. Vippen er ferdig.
-2. Vri begge beina forsiktig for hånd og kjenn hvor de stopper. De svinger omtrent 55 grader.
-3. La begge beina stå i den øverste stillingen før du starter programmet.
+1. Slå av. Hold fingrene unna akslingen. Begge beina må svinge fritt. Ikke press mot endestoppene.
+2. Se Prosjekter for start ved 16° og klossene.
+3. Side 16 er bare til sammenligning.
 
 **RU**
 
-1. Качели готовы.
-2. Осторожно поверните обе ноги рукой и почувствуйте, где они останавливаются. Они качаются примерно на 55 градусов.
-3. Перед запуском программы оставьте обе ноги в верхнем положении.
+1. Выключите питание. Держите пальцы подальше от оси. Ноги должны двигаться свободно. Не давите на упоры.
+2. Начальный угол 16° и подставки описаны в разделе «Проекты».
+3. Страница 16 дана только для сравнения.
 
 **DE**
 
-1. Die Wippe ist fertig.
-2. Drehe beide Beine vorsichtig von Hand und fühle, wo sie anstoßen. Sie schwingen etwa 55 Grad.
-3. Lass beide Beine in der oberen Stellung, bevor du das Programm startest.
+1. Schalte aus. Halte die Finger vom Drehpunkt fern. Beide Beine müssen frei schwingen. Drücke sie nie gegen einen Anschlag.
+2. Siehe Projekte für den Start bei 16° und die Klötze.
+3. Seite 16 dient nur zum Vergleich.
 
 
 
@@ -1240,27 +1272,27 @@ Page 15 of the author's guide.
 
 **EN**
 
-1. The page shows the author's program. It moves motors B and C with 10 % power for 0.5 to 0.7 seconds, one way and back.
-2. Never program a full turn. The knee would push against the arm.
-3. Does a motor hum at the end of a stroke? Change 0.7 seconds to 0.5.
+1. Page 16 is for reference only. Skip the timed loop. Use rock.py for five cycles.
+2. Download rock.py from Model files at the bottom of the page. Choose Open code in Brick Studio.
+3. Check Projects first. Stop with Back if a motor hums.
 
 **NB**
 
-1. Siden viser forfatterens program. Det kjører motor B og C med 10 % effekt i 0,5 til 0,7 sekunder, fram og tilbake.
-2. Programmer aldri en hel runde. Kneet ville presse mot armen.
-3. Brummer en motor på slutten av en bevegelse? Endre 0,7 sekunder til 0,5.
+1. Side 16 er bare til sammenligning. Hopp over tidsløkken. Bruk rock.py i fem runder.
+2. Last ned rock.py fra Modellfiler nederst på siden. Velg Åpne kode i Brick Studio.
+3. Les Prosjekter først. Trykk Tilbake hvis en motor brummer.
 
 **RU**
 
-1. На странице показана программа автора. Моторы B и C работают на 10 % мощности по 0,5–0,7 секунды, туда и обратно.
-2. Не программируйте полный оборот: колено упрётся в руку.
-3. Мотор гудит в конце движения? Замените 0,7 секунды на 0,5.
+1. Страница 16 дана для сравнения. Пропустите цикл с таймером. Запустите rock.py на пять циклов.
+2. Скачайте rock.py в разделе «Файлы модели» внизу страницы. Выберите «Открыть код» в Brick Studio.
+3. Сначала прочтите «Проекты». Если мотор гудит, нажмите «Назад».
 
 **DE**
 
-1. Die Seite zeigt das Programm des Autors. Es bewegt die Motoren B und C mit 10 % Leistung 0,5 bis 0,7 Sekunden hin und zurück.
-2. Programmiere nie eine ganze Umdrehung. Das Knie würde gegen den Arm drücken.
-3. Brummt ein Motor am Ende der Bewegung? Ändere 0,7 Sekunden in 0,5.
+1. Seite 16 dient nur zum Vergleich. Überspringe die Zeitschleife. Nutze rock.py für fünf Durchgänge.
+2. Lade rock.py unter Modelldateien unten auf der Seite herunter. Wähle in Brick Studio Code öffnen.
+3. Lies zuerst Projekte. Drücke Zurück, wenn ein Motor brummt.
 
 
 

@@ -122,16 +122,37 @@ class CardDispenser(Mechanism):
         self.motor(DISPENSER_PORTS["rollers"], degrees=245, speed=-10)
 
     @command
+    def turn_chute(self, spread=8, left=0):
+        """One leg between the centre mark and a player."""
+        self.motor(DISPENSER_PORTS["base"], degrees=travel(spread, 8), speed=-5 if left else 5)
+
+    def _sensor_port(self, method, port, default):
+        role = {"pressed": "skip", "reflection": "card"}.get(method)
+        if role:
+            default = int(DISPENSER_PORTS[role])
+        return super()._sensor_port(method, port, default)
+
+    @brick_method
     def deal_pair(self, spread=8):
-        """Move out and back to the same home position with each pair."""
-        angle = travel(spread, 8)
-        turning = DISPENSER_PORTS["base"]
-        for side in (-5, 5):
-            self.motor(turning, degrees=angle, speed=side)
-            self.wait(.3)
+        """Sample at each player. A held switch skips both feeds."""
+        self.turn_chute(spread, left=1)
+        self.wait(.3)
+        value = self.reflection()
+        self.show("Light", value)
+        if not self.pressed():
             self.feed_card()
-            self.motor(turning, degrees=angle, speed=-side)
-            self.wait(.3)
+            self.wait(.8)
+        self.wait(.4)
+        self.turn_chute(spread)
+        self.turn_chute(spread)
+        self.wait(.3)
+        value = self.reflection()
+        self.show("Light", value)
+        if not self.pressed():
+            self.feed_card()
+            self.wait(.8)
+        self.wait(.4)
+        self.turn_chute(spread, left=1)
 
 
 SHUFFLER_PORTS = {"left_feed": "A", "right_feed": "D", "pause": "4"}
@@ -139,10 +160,34 @@ SHUFFLER_PORTS = {"left_feed": "A", "right_feed": "D", "pause": "4"}
 
 class CardShuffler(Mechanism):
 
+    def _sensor_port(self, method, port, default):
+        if method == "pressed":
+            default = int(SHUFFLER_PORTS["pause"])
+        return super()._sensor_port(method, port, default)
+
     @command
-    def alternate(self):
-        for side in ("left_feed", "right_feed"):
-            self.motor(SHUFFLER_PORTS[side], degrees=245, speed=-15)
+    def feed_left(self):
+        self.motor(SHUFFLER_PORTS["left_feed"], degrees=245, speed=-15)
+
+    @command
+    def feed_right(self):
+        self.motor(SHUFFLER_PORTS["right_feed"], degrees=245, speed=-15)
+
+    @brick_method
+    def alternate(self, pairs=1):
+        """Keep the latch across pairs. Release for a turn to arm it again."""
+        held = 0
+        for _ in range(pairs):
+            down = self.pressed()
+            if held == 1 or down == 0:
+                self.feed_left()
+                self.wait(.35)
+            held = down
+            down = self.pressed()
+            if held == 1 or down == 0:
+                self.feed_right()
+                self.wait(.35)
+            held = down
 
 
 REINDEER_PORTS = {"right_front": "A", "head": "B", "left_front": "D", "nose": "1", "beacon": "4"}

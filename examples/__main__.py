@@ -20,7 +20,7 @@ COLLECTIONS = {"sets": STANDARD_MODELS, "ev3dev2": EXAMPLE_PROFILES,
                "builders": BUILDERS,
                "community": {**COMMUNITY_PROFILES, **BONUS_MODELS, **FLL_MODELS},
                "ev3lessons": COMMUNITY_PROFILES, "robotsquare": BONUS_MODELS, "fllcasts": FLL_MODELS}
-SINGLE_KEY = {"wytch3", "porter", "flipper-sumo", "rac3r", "robodoz3r", "bobb3e", "kraz3"}
+SINGLE_KEY = {"wytch3", "flipper-sumo", "rac3r", "robodoz3r", "bobb3e", "kraz3"}
 
 
 @dataclass

@@ -318,25 +318,25 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **EN**
 
-1. Hold the hub still and work from the right.
+1. Hold the hub still. Work from the robot’s right.
 2. Put one blue pin round end first at the top and the other cross end first in the centre.
 3. Add the black pin below.
 
 **NB**
 
-1. Hold navet i ro og jobb fra høyre.
+1. Hold navet i ro. Jobb fra robotens høyre side.
 2. Sett den blå runde enden øverst og den blå akselenden i midten.
 3. Sett den svarte pinnen nederst.
 
 **RU**
 
-1. Придерживайте ступицу и работайте справа.
+1. Держите ступицу. Работайте с правой стороны робота.
 2. Вставьте один синий штифт круглым концом в верхнее отверстие, а второй крестовым концом в центр.
 3. Вставьте чёрный штифт в нижнее отверстие.
 
 **DE**
 
-1. Halte die Nabe fest und arbeite von rechts.
+1. Halte die Nabe fest. Arbeite von der rechten Roboterseite.
 2. Stecke das runde blaue Ende oben und das blaue Achsende in die Mitte.
 3. Setze den schwarzen Stift unten ein.
 
@@ -730,22 +730,22 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **EN**
 
-1. From the side facing you, push both pins through the holes next to the corner, long ends first.
+1. Count the corner as hole 1. From your side, push both pins into holes 2 and 3 of the long arm, long ends first.
 2. Leave both end holes and the corner free.
 
 **NB**
 
-1. Skyv begge pinnene inn fra siden som vender mot deg, med de lange endene først i hullene ved hjørnet.
+1. Tell hjørnet som hull 1. Skyv pinnene inn fra din side i hull 2 og 3 på den lange armen, med de lange endene først.
 2. La begge endehullene og hjørnet være ledige.
 
 **RU**
 
-1. Со своей стороны вставьте оба штифта длинными концами вперёд в отверстия рядом с углом.
+1. Считайте угол отверстием 1. Со своей стороны вставьте штифты длинными концами вперёд в отверстия 2 и 3 длинного плеча.
 2. Оставьте крайние отверстия и угол свободными.
 
 **DE**
 
-1. Schiebe beide Stifte von deiner Seite durch die Löcher neben der Ecke, die langen Enden zuerst.
+1. Zähle die Ecke als Loch 1. Schiebe beide Stifte von deiner Seite in Loch 2 und 3 des langen Arms, die langen Enden zuerst.
 2. Lass beide Endlöcher und die Ecke frei.
 
 ### 26 / 94
@@ -1258,22 +1258,22 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **EN**
 
-1. From the side facing you, push both pins through the holes next to the corner, long ends first.
+1. Count the corner as hole 1. From your side, push both pins into holes 2 and 3 of the long arm, long ends first.
 2. Leave both end holes and the corner free.
 
 **NB**
 
-1. Skyv begge pinnene inn fra siden som vender mot deg, med de lange endene først i hullene ved hjørnet.
+1. Tell hjørnet som hull 1. Skyv pinnene inn fra din side i hull 2 og 3 på den lange armen, med de lange endene først.
 2. La begge endehullene og hjørnet være ledige.
 
 **RU**
 
-1. Со своей стороны вставьте оба штифта длинными концами вперёд в отверстия рядом с углом.
+1. Считайте угол отверстием 1. Со своей стороны вставьте штифты длинными концами вперёд в отверстия 2 и 3 длинного плеча.
 2. Оставьте крайние отверстия и угол свободными.
 
 **DE**
 
-1. Schiebe beide Stifte von deiner Seite durch die Löcher neben der Ecke, die langen Enden zuerst.
+1. Zähle die Ecke als Loch 1. Schiebe beide Stifte von deiner Seite in Loch 2 und 3 des langen Arms, die langen Enden zuerst.
 2. Lass beide Endlöcher und die Ecke frei.
 
 ### 46 / 94
@@ -2098,22 +2098,22 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **EN**
 
-1. Slide the 5-stud axle through all three crosses from the right.
+1. Slide the 5-stud axle through all three crosses from the robot’s right.
 2. Leave one stud on each side.
 
 **NB**
 
-1. Skyv akslingen på 5 knotter gjennom alle tre krysshullene fra høyre.
+1. Skyv akslingen på 5 knotter gjennom alle tre krysshullene fra robotens høyre side.
 2. La én knott stikke ut på hver side.
 
 **RU**
 
-1. Справа вставьте ось длиной 5 модулей через все три крестовых отверстия.
+1. С правой стороны робота вставьте ось длиной 5 модулей во все три крестовых отверстия.
 2. С каждой стороны оставьте по одному модулю.
 
 **DE**
 
-1. Schiebe die 5er-Achse von rechts durch alle drei Kreuzlöcher.
+1. Schiebe die 5er-Achse von der rechten Roboterseite durch alle drei Kreuzlöcher.
 2. Lass auf jeder Seite eine Noppe überstehen.
 
 ### 77 / 94

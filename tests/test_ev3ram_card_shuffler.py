@@ -48,8 +48,8 @@ class CardShufflerTests(TestCase):
 
     def test_skip_feeder(self):
         self.assertEqual(self.motion({'touch4': 1}), [('D', -245), ('A', -245), ('D', -245)])
-        for signal in ([[0, 0], [1, 1]], [[0, 0], [1, 1], [2.2, 0]]):
+        for signal in ([[0, 0], [1, 1]], [[0, 0], [1, 1], [2.55, 0]]):
             self.assertEqual(self.motion({'touch4': signal}), [('A', -245), ('A', -245), ('D', -245)])
         # Release for a complete turn boundary before requesting another skip.
-        signal = [[0, 1], [1, 0], [2.3, 1]]
+        signal = [[0, 1], [1, 0], [2.8, 1]]
         self.assertEqual(self.motion({'touch4': signal}), [('D', -245), ('A', -245)])

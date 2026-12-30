@@ -169,7 +169,10 @@ module.exports = function stage(dist) {
     if (designer) continue;
     if (variantOf) {
       assert.ok(use.every(translated),id);
-      introductions[id]={projects:[...introductions[variantOf].projects,...projects||[]],use};
+      const selected=own[id].replaceProjects ?? [...introductions[variantOf].projects,...projects||[]];
+      assert.ok(selected.every(key=>Object.hasOwn(activities,key)),id);
+      selected.forEach(key=>used.add(key));
+      introductions[id]={projects:selected,use};
       continue;
     }
     assert.ok(translated(summary) && use.every(translated) && projects.every(key=>Object.hasOwn(activities,key)),id);
