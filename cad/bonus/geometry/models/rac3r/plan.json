@@ -879,7 +879,7 @@
      }
     ]
    ],
-   "deviceOut": 24
+   "deviceOut": 38
   },
   "B": {
    "cm": 25,
@@ -1785,7 +1785,7 @@
      }
     ]
    ],
-   "deviceOut": 26
+   "deviceOut": 28
   }
  },
  "steps": [
@@ -5318,9 +5318,9 @@
     ]
    ],
    "eye": [
-    0.78,
-    -0.52,
-    -1
+    0.3,
+    -1,
+    -0.29
    ],
    "pull": [
     [
@@ -5330,7 +5330,7 @@
      [
       0,
       0,
-      -140
+      -70
      ]
     ]
    ]
@@ -7910,24 +7910,24 @@
    "refs": [],
    "text": [
     [
-     "Plug a 25 cm cable into the medium motor and feed it under the front edge of the rear grey frame and up through the opening to A.",
-     "When you steer to both sides, no cable may touch a wheel or the steering.",
-     "For remote control you also need the IR beacon."
+     "Plug a 25 cm cable into the medium motor (small picture from below).",
+     "Run it under the front edge of the rear grey frame and up through the opening to A.",
+     "Check both turns for cable rub before using the IR beacon."
     ],
     [
-     "Sett en 25 cm-kabel i den mellomstore motoren og før den under forkanten av den bakre grå rammen og opp gjennom åpningen til A.",
-     "Når du svinger til begge sider, skal ingen kabel ta borti hjul eller styring.",
-     "For å fjernstyre bilen trenger du også IR-senderen."
+     "Sett en 25 cm-kabel i den mellomstore motoren (lite bilde nedenfra).",
+     "Før den under forkanten av den bakre grå rammen og opp gjennom åpningen til A.",
+     "Sjekk at ingen kabler gnisser når du svinger begge veier før du bruker IR-senderen."
     ],
     [
-     "Подключите кабель 25 см к среднему мотору и проведите его под передним краем задней серой рамы и вверх через отверстие к порту A.",
-     "При повороте в обе стороны кабели не должны задевать колёса и рулевое управление.",
-     "Для дистанционного управления нужен ещё ИК-маяк."
+     "Подключите кабель 25 см к среднему мотору (малый рисунок снизу).",
+     "Проведите его под передним краем задней серой рамы и вверх через отверстие к порту A.",
+     "Перед использованием ИК-маяка проверьте, что при повороте в обе стороны кабели не трутся."
     ],
     [
-     "Stecke ein 25-cm-Kabel in den mittleren Motor und führe es unter dem vorderen Rand des hinteren grauen Rahmens hindurch, dann durch die Öffnung nach oben zu A.",
-     "Wenn du nach beiden Seiten lenkst, darf kein Kabel Räder oder Lenkung berühren.",
-     "Zum Fernsteuern brauchst du noch die IR-Fernsteuerung."
+     "Stecke ein 25-cm-Kabel in den mittleren Motor (kleines Bild von unten).",
+     "Führe es unter der Vorderkante des hinteren grauen Rahmens hindurch, dann durch die Öffnung nach oben zu A.",
+     "Prüfe vor dem Fernsteuern mit der IR-Fernbedienung beide Lenkrichtungen auf schleifende Kabel."
     ]
    ],
    "eye": [
@@ -11785,7 +11785,7 @@
       [
        0,
        0,
-       0
+       -70
       ]
      ]
     ],
@@ -11797,13 +11797,13 @@
       [
        0,
        0,
-       -140
+       -70
       ]
      ]
     ]
    },
    "ZOOM": {
-    "a": 110
+    "a": 70
    },
    "CLOSE": {
     "b": 60
@@ -14241,9 +14241,9 @@
    "DETAILS": [
     [
      [
-      0.1,
-      -0.81,
-      0.57
+      0.4,
+      1,
+      0.92
      ],
      [
       0,
@@ -14527,12 +14527,12 @@
      276
     ]
    ],
-   "ZOOM": {
+   "CLOSE": {
     "a": [
-     40,
-     40,
-     40,
-     38.83
+     45,
+     -63,
+     -15,
+     50
     ]
    }
   },
