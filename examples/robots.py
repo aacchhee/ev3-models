@@ -92,18 +92,27 @@ def explorer_remote(robot):
 
 @brick_lesson(robot=Gripp3r, max_iterations=10)
 def gripper(robot):
-    """Channel 4 controls the claw. A fresh touch closes it by one increment."""
+    """Start at the 48 mm gap. Command one short stroke per change of state."""
     ticks = 0
-    previous = 0
+    previous = 1
+    closed = 0
     while ticks < 10:
         ticks += 1
         key, ch2, ch3, claw = robot.remote_channels(4)
         hit = robot.pressed(1)
         robot.log(key, claw, hit)
         if claw == 2:
-            robot.open_claw()
+            if closed:
+                robot.open_claw()
+                closed = 0
+            else:
+                robot.wait(0.1)
         elif claw == 1 or (hit and not previous):
-            robot.close_claw()
+            if not closed:
+                robot.close_claw()
+                closed = 1
+            else:
+                robot.wait(0.1)
         elif 0 < key and key <= 8:
             speed = (0, 25, -25, 25, -25, 25, 25, 25, -25)[key]
             turn = (0, -100, -100, 100, 100, 0, -200, 200, 0)[key]

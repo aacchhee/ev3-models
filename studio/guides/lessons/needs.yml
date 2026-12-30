@@ -171,6 +171,18 @@ four-wheel-sumo:
   cables:
     - ["Use the cables from set 45544. Take two 35 cm cables for motors B and C and two 25 cm cables for sensors 3 and 4.", "Bruk kablene fra sett 45544. Ta to på 35 cm til motor B og C og to på 25 cm til sensor 3 og 4.", "Возьмите кабели из набора 45544. Два по 35 см для моторов B и C и два по 25 см для датчиков 3 и 4.", "Nimm die Kabel aus Set 45544. Du brauchst zwei mit 35 cm für die Motoren B und C und zwei mit 25 cm für die Sensoren 3 und 4."]
     - ["Coloured lines show black cables. The sign on a cable names its port.", "Fargede linjer viser svarte kabler. Skiltet på en kabel viser porten.", "Цветные линии показывают чёрные кабели. Знак на кабеле называет его порт.", "Farbige Linien zeigen schwarze Kabel. Das Schild am Kabel nennt den Anschluss."]
+gripp3r:
+  base:
+    - ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
+  cables:
+    - ["Use 25 cm leads for A, B and C. Use 35 cm for 1 and 4.", "Bruk 25 cm til A, B og C og 35 cm til 1 og 4.", "Для A, B и C возьми кабели 25 см, для 1 и 4 по 35 см.", "Nimm 25 cm für A, B und C und 35 cm für 1 und 4."]
+    - ["The coloured lines show where the black cables go.", "De fargede linjene viser hvor de svarte kablene skal ligge.", "Цветные линии показывают, как проложить чёрные провода.", "Die farbigen Linien zeigen den Weg der schwarzen Kabel."]
+    - ["Follow orange for A, yellow for B, blue for C, green for 1 and red for 4.", "Følg oransje for A, gult for B, blått for C, grønt for 1 og rødt for 4.", "Оранжевая линия ведёт к A, жёлтая к B, синяя к C, зелёная к 1, красная к 4.", "Folge der orangefarbenen Linie für A, der gelben für B, der blauen für C, der grünen für 1 und der roten für 4."]
+    - ["Leave earlier cables plugged in even when a close-up leaves them out.", "La kablene stå i selv om de ikke vises på et nærbilde.", "Не отключай провода, даже если их не видно на крупном плане.", "Lass die Kabel eingesteckt, auch wenn sie in einer Nahaufnahme fehlen."]
+  code:
+    - ["Put two AAA batteries in the infrared remote (72156).", "Sett to AAA-batterier i IR-fjernkontrollen (72156).", "Вставь две батарейки AAA в ИК-пульт (72156).", "Setze zwei AAA-Batterien in die Infrarot-Fernbedienung (72156) ein."]
+    - ["Before every start with power off, set a 48 mm gap between the rollers. Let the red button spring out. Keep fingers away.", "Før hver start må du slå av strømmen og stille inn 48 mm mellom rullene. Slipp den røde knappen. Hold fingrene unna.", "Перед каждым запуском при выключенном питании оставь между роликами 48 мм. Отпусти красную кнопку. Убери пальцы.", "Stelle vor jedem Start bei ausgeschaltetem EV3 48 mm Abstand zwischen den Rollen ein. Lass den roten Knopf los. Halte die Finger fern."]
+    - ["On channel 4, red up closes and red down opens. Each stroke turns A by 9°. A held key stops at that limit. The example ends after ten readings.", "På kanal 4 lukker rød opp kloa og rød ned åpner den. A dreier 9° og stopper selv om du holder knappen inne. Eksemplet slutter etter ti avlesninger.", "На канале 4 верхняя красная кнопка закрывает захват, нижняя открывает. A поворачивается на 9° и останавливается, даже если держать кнопку. Пример завершается после десяти опросов.", "Auf Kanal 4 schließt Rot oben die Klaue und Rot unten öffnet sie. A dreht sich um 9° und stoppt auch bei gehaltener Taste. Das Beispiel endet nach zehn Abfragen."]
 gyro-boy:
   base:
     - ["Core Set 45544 with its rechargeable battery", "Grunnsett 45544 med oppladbart batteri", "Базовый набор 45544 с аккумулятором", "Basis-Set 45544 mit Akku"]

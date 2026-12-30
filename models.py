@@ -350,11 +350,11 @@ class Track3r(Robot):
 class Gripp3r(Robot):
     @command
     def close_claw(self):
-        self.motor("A", degrees=30, speed=15)
+        self.motor("A", degrees=9, speed=15)
 
     @command
     def open_claw(self):
-        self.motor("A", degrees=30, speed=-15)
+        self.motor("A", degrees=9, speed=-15)
 
 
 class Ev3rstorm(Robot):
