@@ -22,7 +22,7 @@ color-sorter:
   base:
     - ["Core Set 45544 with its rechargeable battery", "Grunnsett 45544 med oppladbart batteri", "Базовый набор 45544 с аккумулятором", "Basis-Set 45544 mit Akku"]
   materials:
-    - ["4 shallow cups (40 mm diameter) and a ruler, separate from the set", "4 lave kopper (40 mm i diameter) og en linjal utenom settet", "4 низкие чашки (диаметр 40 мм) и линейка, в набор не входят", "4 flache Schalen (40 mm Durchmesser) und ein Lineal zusätzlich zum Set"]
+    - ["A ruler and 4 felt-lined card trays, 44 × 120 mm inside, 25 mm high", "Linjal og 4 pappskåler med filt, 44 × 120 mm innvendig og 25 mm høye", "Линейка и 4 картонных лотка с фетром, внутри 44 × 120 мм, высота 25 мм", "Lineal und 4 Pappschalen mit Filz, innen 44 × 120 mm, 25 mm hoch"]
   start:
     - ["Have a helper ready for steps 67–73, 103, 112–114, 199–203 and 224–230.", "Be noen hjelpe deg i trinn 67–73, 103, 112–114, 199–203 og 224–230.", "Попросите кого-нибудь помочь на шагах 67–73, 103, 112–114, 199–203 и 224–230.", "Bitte jemanden, dir bei den Schritten 67–73, 103, 112–114, 199–203 und 224–230 zu helfen."]
     - ["Switch off for assembly and hand checks. Leave hidden parts and leads in place.", "Slå av under bygging og manuell kontroll. La skjulte deler og kabler sitte på.", "Отключите питание при сборке и ручной проверке. Не снимайте скрытые детали и кабели.", "Schalte zum Bauen und Prüfen von Hand den EV3 aus. Lass verdeckte Teile und Kabel montiert."]

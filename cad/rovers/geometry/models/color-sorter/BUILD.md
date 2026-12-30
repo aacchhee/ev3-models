@@ -2,15 +2,15 @@
 
 [Design and drawing credits](CREDITS.md) · [Model](model.ldr) · [Build plan](plan.json) · [Parts by colour and length](PARTS.md)
 
-Original design by LEGO Education, © 2013 The LEGO Group. Redrawn by Brick Studio, with parts from LDraw.org (CC BY 2.0 and 4.0). Brick Studio changed the build order and lead paths and added the touch sensor limits, cup positions, motor angles and return checks.
+Original design by LEGO Education, © 2013 The LEGO Group. Redrawn by Brick Studio, with parts from LDraw.org (CC BY 2.0 and 4.0). Brick Studio changed the build order and lead paths and added the touch sensor limits, tray positions, motor angles and return checks.
 
 ![Completed Color Sorter](../../../../../robots/color-sorter/guide/cover.webp)
 
-Use one LEGO Education EV3 Core Set 45544 with the rechargeable battery. Bring four shallow cups, each 40 mm in diameter.
-The cups are separate. Keep the power off during assembly and hand checks.
+Use Core Set 45544 with its rechargeable battery. Add four felt-lined card trays, 44 × 120 mm inside, 25 mm high.
+The trays are separate. Keep the power off during assembly and hand checks.
 Blue numbers show part lengths in studs and lead lengths are in cm. Coloured lines show black leads.
 Count 392 parts with the rechargeable battery and four leads. Keep a ruler handy. Close-ups omit some parts and leads. Leave them attached.
-Reuse the two samples of each colour for longer projects. For three colours use blue, green and yellow in cups 1–3. Red goes in cup 4.
+Reuse the two samples of each colour for longer projects. For three colours use blue, green and yellow in trays 1–3. Red goes in tray 4.
 Steps 234–243 are Brick Studio trials. Run motors only in steps 241 and 242, with the chute empty and hands clear. Never seek the touch sensor under power.
 
 The 387 placements include eight loose colour samples and one EV3 with its pack. Count the brick and pack separately for 388 pieces. Add four black leads for 392 items.
@@ -22,7 +22,7 @@ The 387 placements include eight loose colour samples and one EV3 with its pack.
 | 1 | Touch sensor at the left end of the belt | 35 cm |
 | 3 | Colour sensor beside the screen | 25 cm |
 
-Keep the feed gate empty during the hand checks and the motor test. The cup positions, motor directions, travel of the black arm and click of the touch sensor need a trial on the physical model. Index the belt by hand.
+Keep the feed gate empty during the hand checks and the motor test. The tray positions, motor directions, travel of the black arm and click of the touch sensor need a trial on the physical model. Index the belt by hand.
 
 ## Samples and console
 
@@ -1950,16 +1950,16 @@ Keep the feed gate empty during the hand checks and the motor test. The cup posi
 
 ### 236 · [LEGO p. 114](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=114)
 
-1. Only after a click, mark the outlet centre at that position.
-2. Set the cup centres 68 mm in front of the belt centreline and 48 mm apart.
-3. Measure from the mark away from the touch sensor, blue 6 mm, green 54, yellow 102, red 150.
+1. Mark the outlet at first click (11 mm minimum for powered runs).
+2. Space trays 48 mm apart, centres 100 mm ahead of belt centre.
+3. From the mark away from the switch, blue 6 mm, green 54, yellow 102, red 150.
 
 ![Step 236](../../../../../robots/color-sorter/guide/236.webp)
 
 ### 237 · [LEGO p. 114](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=114)
 
 1. Leave power off and the black arm down (angles show expected motor D travel).
-2. Roll the empty feeder by hand until the outlet is over each cup centre.
+2. Hand-roll the empty outlet over each tray in turn.
 3. Each time, return to the first click or the 10 mm limit, as in step 235.
 
 ![Step 237](../../../../../robots/color-sorter/guide/237.webp)

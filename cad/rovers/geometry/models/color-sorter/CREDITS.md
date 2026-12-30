@@ -4,7 +4,7 @@ Original design by LEGO Education, © 2013 The LEGO Group. [LEGO Education EV3 C
 
 Redrawn by Brick Studio, with parts from [LDraw.org](https://www.ldraw.org/) under [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) and [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See the [individual authors and licences](../../../../../ldraw/AUTHORS.md).
 
-The independent drawings and captions are available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The build order, lead paths, manual touch sensor check, cup positions, empty motor test and single-sample procedure are Brick Studio’s interpretation. Source links identify the relevant original PDF pages, including both halves of combined roller steps and the earlier introductions of the two red pivots in step 140. LEGO shows the eight samples on a flat surface and illustrates scanning and loading on its final page. Cup spacing and encoder angles are trial settings for this guide.
+The independent drawings and captions are available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The build order, lead paths, manual touch sensor check, tray positions, empty motor test and batch procedure are Brick Studio’s interpretation. Source links identify the relevant original PDF pages, including both halves of combined roller steps and the earlier introductions of the two red pivots in step 140. LEGO shows the eight samples on a flat surface and illustrates scanning and loading on its final page. Cup spacing and encoder angles are trial settings for this guide.
 
 ## Rebuild
 
@@ -39,9 +39,9 @@ Step 219 uses four five-link strips and step 226 uses three four-link strips. Ea
 
 Steps 234–235 use the two visible orange marks. Look straight at the front, with the touch sensor on your left. Measure horizontally from the centre of the exposed sprocket axle end (73) to the centre of the nearer open hole in the dark grey moving foot (256). The foot hides the hinge of link 6 on the touch sensor side. The marked hole is 6.8 mm farther from the touch sensor than that hinge. At first contact with the button, the visible centres are nominally 12 mm apart. At 10 mm the hinge is still 3.2 mm from the sprocket axis. These are calculated positions. A ruler cannot establish that the touch sensor has clicked.
 
-Roll by hand with power off. Stop at the first click or when the horizontal spacing reaches 10 mm, whichever comes first. Stop sooner if unsure. Without a click, end the trial and recheck the touch sensor, bumper, belt and clearance. Only after a click, mark the outlet centre. Measure the four cup positions in step 236 from that mark. The angles in step 237 are estimates for the large motor on D. The distance diagrams omit the belt to avoid showing stationary mounts at a different feeder position. Repeat the empty hand test before a lesson as in step 243.
+Roll by hand with power off. Stop at the first click or when the horizontal spacing reaches 10 mm, whichever comes first. Stop sooner if unsure. Without a click, end the trial and recheck the touch sensor, bumper, belt and clearance. Only after a click, mark the outlet centre. Measure the four tray positions in step 236 from that mark. The angles in step 237 are estimates for the large motor on D. The distance diagrams omit the belt to avoid showing stationary mounts at a different feeder position. Repeat the empty hand test before a lesson as in step 243.
 
-The touch sensor checks and limit, cup dimensions, motor angles, direction test and return procedure are additions by Brick Studio. The manual shows the complete sorter on page 114 and the yellow sample on page 115. Test the touch sensor, feeder motion and cup positions with the actual parts before relying on the calibration.
+The touch sensor checks and limit, tray dimensions, motor angles, direction test and return procedure are additions by Brick Studio. The manual shows the complete sorter on page 114 and the yellow sample on page 115. Test the touch sensor, feeder motion and tray positions with the actual parts before relying on the calibration.
 
 ## Unpowered gate check
 
@@ -51,7 +51,7 @@ With the slide and side walls in place, clearance near the raised arm is only ab
 
 ## Empty direction test
 
-Steps 240–242 check both motor directions once before any powered lesson. The chute stays empty. The outlet starts above the yellow cup, 102 mm from the click mark, so either sign of motor D has room to move. One belt link is 12 mm and one turn is ten links, so 36° at 10 % moves the feeder 12 mm. With the wrong sign the outlet still ends 90 mm from the click mark. Motor A then turns the black arm 10° and back.
+Steps 240–242 check both motor directions once before any powered lesson. The chute stays empty. The outlet starts above the yellow tray, 102 mm from the click mark, so either sign of motor D has room to move. One belt link is 12 mm and one turn is ten links, so 36° at 10 % moves the feeder 12 mm. With the wrong sign the outlet still ends 90 mm from the click mark. Motor A then turns the black arm 10° and back.
 
 The published [Pybricks example](https://pybricks.com/ev3-micropython/examples/color_sorter.html) for the same LEGO model seeks the touch sensor with a negative conveyor speed and lifts the gate with a positive feeder speed. This agrees with the signs expected here, but it is not a test of this build. With the wrong sign the black arm would meet the grey block (198) after about 16°, so the test stops at 10°. The gate starts to lift only at about 93°, well beyond this test. From behind, 92 % of the round end remains visible over the EV3 in the calculated view.
 
@@ -79,3 +79,11 @@ Input 1 opens beside the light grey 5 × 7 frame from step 16. The side view in 
 Lengths run from nose to nose of the plugs. Each plug slides 24 mm out of its socket without touching a part, with at least 7 mm of room beside its latch. The loose leads of steps 20 to 33 are drawn at their full length. Later parts pass the fitted leads with at least 1.8 mm to spare. A has no spare length in this estimate. Its loop opens and closes through 49 sampled poses and stays at least 15 mm from the other leads.
 
 Check real lead length, stiffness, slack and balance at both ends of travel. No program runs during the manual trials in steps 234–240 and 243. Before a powered lesson verify the click of the touch sensor, braking distance, free gate return and discharge with a supervisor.
+
+## Catch trays and feed order
+
+Use [batch.py and the loading instructions](../../../../../robots/color-sorter/BATCH.md)
+after the empty trials. The long trays allow for forward motion after the
+sample leaves the sloping chute. Draw the three revised trial views with
+`python "$D/illustrate.py" --only 236,237,240` and rebuild the text with
+`python "$D/illustrate.py"`. Parts, wires, cam and step IDs are unchanged.
