@@ -1008,25 +1008,25 @@ Motor A dreht den Kopf mit dem Ultraschallsensor an 4. Der Berührungssensor an 
 
 **EN**
 
-1. Push the axle through all five holes.
+1. Push the axle through all seven holes.
 2. The same length sticks out on both sides.
 3. Now the axle holds the sensor.
 
 **NB**
 
-1. Skyv akslingen gjennom alle fem hullene.
+1. Skyv akslingen gjennom alle sju hullene.
 2. Den stikker like langt ut på begge sider.
 3. Nå holder akslingen sensoren.
 
 **RU**
 
-1. Проденьте ось через все пять отверстий.
+1. Проденьте ось через все семь отверстий.
 2. Она выступает одинаково с обеих сторон.
 3. Теперь датчик держится на оси.
 
 **DE**
 
-1. Schiebe die Achse durch alle fünf Löcher.
+1. Schiebe die Achse durch alle sieben Löcher.
 2. Sie steht auf beiden Seiten gleich weit heraus.
 3. Jetzt hält die Achse den Sensor.
 
