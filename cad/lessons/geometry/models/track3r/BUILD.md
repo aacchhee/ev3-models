@@ -4661,25 +4661,25 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 1. Slide the wheel onto the short cross end.
 2. Stop at the smooth section.
-3. From the front, set the upper hole 10° left of vertical.
+3. From the front, set the upper hole 10° anticlockwise from vertical.
 
 **NB**
 
 1. Skyv hjulet på den korte kryssenden.
 2. Stopp ved den glatte delen.
-3. Sett det øverste hullet 10° til venstre for loddlinjen sett forfra.
+3. Sett det øverste hullet 10° mot klokken fra loddlinjen sett forfra.
 
 **RU**
 
 1. Наденьте колесо на короткий крестовой конец.
 2. Остановитесь у гладкой части.
-3. Если смотреть спереди, верхнее отверстие должно быть на 10° левее вертикали.
+3. Глядя спереди, сместите верхнее отверстие от вертикали на 10° против часовой стрелки.
 
 **DE**
 
 1. Schiebe das Rad auf das kurze Kreuzende.
 2. Halte am glatten Abschnitt an.
-3. Stelle das obere Loch von vorne gesehen 10° links von der Senkrechten ein.
+3. Stelle das obere Loch von vorne gesehen 10° gegen den Uhrzeigersinn zur Senkrechten ein.
 
 ### 169 · LEGO p. 63
 
@@ -4896,25 +4896,25 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 **EN**
 
 1. With EV3 and remote off, put paper under each jaw on a flat plate.
-2. Turn the top yellow peg by hand from 10° left of vertical to vertical and back.
+2. Turn the upper yellow peg by hand 10° clockwise from the green line to vertical and back.
 3. Stop if either jaw sticks or traps the paper.
 
 **NB**
 
 1. Med EV3 og fjernkontrollen av, legg papir under hver kjeve på en plan plate.
-2. Drei øverste gule tapp for hånd fra 10° til venstre for loddlinjen til loddrett og tilbake.
+2. Drei øverste gule tapp for hånd 10° med klokken fra den grønne linjen til loddrett og tilbake.
 3. Stopp hvis en kjeve setter seg fast eller klemmer papiret.
 
 **RU**
 
 1. Выключите EV3 и пульт, подложите бумагу под каждую губку на ровной плите.
-2. Поверните верхний жёлтый штифт рукой от отметки 10° слева от вертикали до вертикали и обратно.
+2. Поверните верхний жёлтый штифт рукой на 10° по часовой стрелке от зелёной линии до вертикали и обратно.
 3. Остановитесь, если губка заедает или прижимает бумагу.
 
 **DE**
 
 1. Schalte EV3 und Fernbedienung aus und lege auf einer ebenen Platte Papier unter beide Backen.
-2. Drehe den oberen gelben Stift von Hand von 10° links der Senkrechten bis zur Senkrechten und zurück.
+2. Drehe den oberen gelben Stift von Hand 10° im Uhrzeigersinn von der grünen Linie zur Senkrechten und zurück.
 3. Stopp, wenn eine Backe klemmt oder das Papier festhält.
 
 ### 178 · LEGO p. 90
@@ -4953,25 +4953,25 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 1. Get carry.py from Model files below and use Open code in Brick Studio.
 2. Start empty with hands clear and remote idle.
-3. Press grey twice to grip and switch off the beacon, then hold blue down alone to open.
+3. Press grey to grip, press again at orange, then hold only blue down to open.
 
 **NB**
 
 1. Hent carry.py fra Modellfiler nederst og bruk Åpne kode i Brick Studio.
 2. Start med tom klo, hendene unna og ingen knapper inne.
-3. Trykk grått to ganger for å gripe og slå av signalet, hold så bare nedre blå knapp for å åpne.
+3. Trykk grått for å gripe, trykk igjen ved oransje lys og hold bare nedre blå knapp for å åpne.
 
 **RU**
 
 1. Скачайте carry.py из раздела «Файлы модели» внизу и нажмите «Открыть код» в Brick Studio.
 2. Запустите программу с пустой клешнёй, убрав руки и отпустив кнопки пульта.
-3. Нажмите серую кнопку дважды для захвата и отключения маяка, затем держите только нижнюю синюю для раскрытия.
+3. Нажмите серую кнопку для захвата, при оранжевом свете нажмите снова, затем держите только нижнюю синюю для раскрытия.
 
 **DE**
 
 1. Hole carry.py unten aus Modelldateien und nutze Code öffnen in Brick Studio.
 2. Starte mit leerem Greifer, Händen weg und ohne Tastendruck auf der Fernbedienung.
-3. Drücke Grau zweimal zum Greifen und Abschalten des Signals, dann halte nur Blau unten zum Öffnen.
+3. Drücke Grau zum Greifen, bei Orange nochmals, dann halte nur Blau unten zum Öffnen.
 
 <a id="ball-rail"></a>
 

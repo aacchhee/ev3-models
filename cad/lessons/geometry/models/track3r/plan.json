@@ -13473,22 +13473,22 @@
         [
           "Slide the wheel onto the short cross end.",
           "Stop at the smooth section.",
-          "From the front, set the upper hole 10° left of vertical."
+          "From the front, set the upper hole 10° anticlockwise from vertical."
         ],
         [
           "Skyv hjulet på den korte kryssenden.",
           "Stopp ved den glatte delen.",
-          "Sett det øverste hullet 10° til venstre for loddlinjen sett forfra."
+          "Sett det øverste hullet 10° mot klokken fra loddlinjen sett forfra."
         ],
         [
           "Наденьте колесо на короткий крестовой конец.",
           "Остановитесь у гладкой части.",
-          "Если смотреть спереди, верхнее отверстие должно быть на 10° левее вертикали."
+          "Глядя спереди, сместите верхнее отверстие от вертикали на 10° против часовой стрелки."
         ],
         [
           "Schiebe das Rad auf das kurze Kreuzende.",
           "Halte am glatten Abschnitt an.",
-          "Stelle das obere Loch von vorne gesehen 10° links von der Senkrechten ein."
+          "Stelle das obere Loch von vorne gesehen 10° gegen den Uhrzeigersinn zur Senkrechten ein."
         ]
       ],
       "only": [],
@@ -14181,22 +14181,22 @@
       "text": [
         [
           "With EV3 and remote off, put paper under each jaw on a flat plate.",
-          "Turn the top yellow peg by hand from 10° left of vertical to vertical and back.",
+          "Turn the upper yellow peg by hand 10° clockwise from the green line to vertical and back.",
           "Stop if either jaw sticks or traps the paper."
         ],
         [
           "Med EV3 og fjernkontrollen av, legg papir under hver kjeve på en plan plate.",
-          "Drei øverste gule tapp for hånd fra 10° til venstre for loddlinjen til loddrett og tilbake.",
+          "Drei øverste gule tapp for hånd 10° med klokken fra den grønne linjen til loddrett og tilbake.",
           "Stopp hvis en kjeve setter seg fast eller klemmer papiret."
         ],
         [
           "Выключите EV3 и пульт, подложите бумагу под каждую губку на ровной плите.",
-          "Поверните верхний жёлтый штифт рукой от отметки 10° слева от вертикали до вертикали и обратно.",
+          "Поверните верхний жёлтый штифт рукой на 10° по часовой стрелке от зелёной линии до вертикали и обратно.",
           "Остановитесь, если губка заедает или прижимает бумагу."
         ],
         [
           "Schalte EV3 und Fernbedienung aus und lege auf einer ebenen Platte Papier unter beide Backen.",
-          "Drehe den oberen gelben Stift von Hand von 10° links der Senkrechten bis zur Senkrechten und zurück.",
+          "Drehe den oberen gelben Stift von Hand 10° im Uhrzeigersinn von der grünen Linie zur Senkrechten und zurück.",
           "Stopp, wenn eine Backe klemmt oder das Papier festhält."
         ]
       ],
@@ -14258,22 +14258,22 @@
         [
           "Get carry.py from Model files below and use Open code in Brick Studio.",
           "Start empty with hands clear and remote idle.",
-          "Press grey twice to grip and switch off the beacon, then hold blue down alone to open."
+          "Press grey to grip, press again at orange, then hold only blue down to open."
         ],
         [
           "Hent carry.py fra Modellfiler nederst og bruk Åpne kode i Brick Studio.",
           "Start med tom klo, hendene unna og ingen knapper inne.",
-          "Trykk grått to ganger for å gripe og slå av signalet, hold så bare nedre blå knapp for å åpne."
+          "Trykk grått for å gripe, trykk igjen ved oransje lys og hold bare nedre blå knapp for å åpne."
         ],
         [
           "Скачайте carry.py из раздела «Файлы модели» внизу и нажмите «Открыть код» в Brick Studio.",
           "Запустите программу с пустой клешнёй, убрав руки и отпустив кнопки пульта.",
-          "Нажмите серую кнопку дважды для захвата и отключения маяка, затем держите только нижнюю синюю для раскрытия."
+          "Нажмите серую кнопку для захвата, при оранжевом свете нажмите снова, затем держите только нижнюю синюю для раскрытия."
         ],
         [
           "Hole carry.py unten aus Modelldateien und nutze Code öffnen in Brick Studio.",
           "Starte mit leerem Greifer, Händen weg und ohne Tastendruck auf der Fernbedienung.",
-          "Drücke Grau zweimal zum Greifen und Abschalten des Signals, dann halte nur Blau unten zum Öffnen."
+          "Drücke Grau zum Greifen, bei Orange nochmals, dann halte nur Blau unten zum Öffnen."
         ]
       ],
       "routes": [
