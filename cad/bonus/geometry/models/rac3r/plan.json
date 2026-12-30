@@ -878,7 +878,8 @@
       ]
      }
     ]
-   ]
+   ],
+   "deviceOut": 24
   },
   "B": {
    "cm": 25,
@@ -1512,29 +1513,29 @@
         172
        ],
        [
-        -23.1,
-        -61.5,
-        165.1
+        0,
+        -2,
+        237
        ],
        [
-        -16.5,
-        -53.1,
-        209.3
+        -10,
+        -40,
+        260
        ],
        [
-        -18.1,
+        -20,
         -85,
-        206.1
+        248
        ],
        [
         -91.9,
         -132.3,
-        225.4
+        235
        ],
        [
         -129.2,
         -147.3,
-        227.9
+        231
        ],
        [
         -179.2,
@@ -1542,7 +1543,7 @@
         229.7
        ],
        [
-        -217.3,
+        -207.3,
         -240.1,
         184.2
        ],
@@ -1559,14 +1560,14 @@
       ],
       "flat": {
        "2": [
-        -0.72,
-        -0.64,
-        -0.27
+        -1,
+        0,
+        0
        ],
        "3": [
-        -0.51,
-        -0.01,
-        -0.86
+        -0.84,
+        0.3,
+        -0.45
        ],
        "4": [
         -0.4,
@@ -1588,11 +1589,7 @@
         0.38,
         0.37
        ]
-      },
-      "carry": [
-       300,
-       0
-      ]
+      }
      }
     ],
     [
@@ -1606,29 +1603,29 @@
         172
        ],
        [
-        -23.1,
-        -61.5,
-        165.1
+        0,
+        -2,
+        237
        ],
        [
-        -16.5,
-        -53.1,
-        209.3
+        -10,
+        -40,
+        260
        ],
        [
-        -18.1,
+        -20,
         -85,
-        206.1
+        248
        ],
        [
         -91.1,
         -131.9,
-        225.1
+        235
        ],
        [
         -118.2,
         -145.1,
-        228.1
+        231
        ],
        [
         -155.3,
@@ -1636,12 +1633,12 @@
         219.7
        ],
        [
-        -248.5,
+        -223.5,
         -242.6,
         207.2
        ],
        [
-        -235,
+        -210,
         -237,
         92
        ],
@@ -1653,14 +1650,14 @@
       ],
       "flat": {
        "2": [
-        -0.72,
-        -0.64,
-        -0.27
+        -1,
+        0,
+        0
        ],
        "3": [
-        -0.51,
-        -0.01,
-        -0.86
+        -0.84,
+        0.3,
+        -0.45
        ],
        "4": [
         0.2,
@@ -1708,29 +1705,29 @@
         172
        ],
        [
-        -23.1,
-        -61.5,
-        165.1
+        0,
+        -2,
+        237
        ],
        [
-        -16.5,
-        -53.1,
-        209.3
+        -10,
+        -40,
+        260
        ],
        [
-        -18.1,
+        -20,
         -85,
-        206.1
+        248
        ],
        [
         -91.9,
         -132.3,
-        225.4
+        235
        ],
        [
         -129.2,
         -147.3,
-        227.9
+        231
        ],
        [
         -179.2,
@@ -1738,7 +1735,7 @@
         229.7
        ],
        [
-        -217.3,
+        -207.3,
         -240.1,
         184.2
        ],
@@ -1755,14 +1752,14 @@
       ],
       "flat": {
        "2": [
-        -0.72,
-        -0.64,
-        -0.27
+        -1,
+        0,
+        0
        ],
        "3": [
-        -0.51,
-        -0.01,
-        -0.86
+        -0.84,
+        0.3,
+        -0.45
        ],
        "4": [
         -0.4,
@@ -1784,14 +1781,11 @@
         0.38,
         0.37
        ]
-      },
-      "carry": [
-       300,
-       0
-      ]
+      }
      }
     ]
-   ]
+   ],
+   "deviceOut": 26
   }
  },
  "steps": [
@@ -7885,24 +7879,24 @@
    "refs": [],
    "text": [
     [
-     "Look at the truck from behind.",
      "Plug a 25 cm cable into each large motor from the front (small picture from below).",
-     "Lead the cable of the left motor under the EV3 to port B on the right. Lead the cable of the right motor up beside it to port C."
+     "From the rear, route the left lead under the EV3 to port B on the right.",
+     "Lead the cable of the right motor up beside it to port C."
     ],
     [
-     "Se på bilen bakfra.",
      "Sett en 25 cm-kabel i hver av de store motorene forfra (lite bilde nedenfra).",
-     "Før kabelen fra venstre motor under EV3-klossen til port B på høyre side. Før kabelen fra høyre motor opp ved siden av til port C."
+     "Sett bakfra fører du venstre kabel under EV3-klossen til port B på høyre side.",
+     "Før kabelen fra høyre motor opp ved siden av til port C."
     ],
     [
-     "Смотрите на машину сзади.",
      "Подключите к каждому большому мотору спереди кабель 25 см (малый рисунок снизу).",
-     "Кабель левого мотора проведите под блоком EV3 направо к порту B. Кабель правого мотора проведите рядом вверх к порту C."
+     "Если смотреть сзади, кабель левого мотора идёт под блоком EV3 направо к порту B.",
+     "Кабель правого мотора проведите рядом вверх к порту C."
     ],
     [
-     "Schau von hinten auf den Truck.",
      "Stecke in jeden großen Motor von vorn ein 25-cm-Kabel (kleines Bild von unten).",
-     "Führe das Kabel des linken Motors unter dem EV3-Stein nach rechts zu Anschluss B. Führe das Kabel des rechten Motors daneben nach oben zu Anschluss C."
+     "Führe von hinten gesehen das linke Kabel unter dem EV3-Stein nach rechts zu Anschluss B.",
+     "Führe das Kabel des rechten Motors daneben nach oben zu Anschluss C."
     ]
    ],
    "eye": [
@@ -7916,22 +7910,22 @@
    "refs": [],
    "text": [
     [
-     "Plug a 25 cm cable into the medium motor and lead it up through the rear grey frame to port A.",
+     "Plug a 25 cm cable into the medium motor and feed it under the front edge of the rear grey frame and up through the opening to A.",
      "When you steer to both sides, no cable may touch a wheel or the steering.",
      "For remote control you also need the IR beacon."
     ],
     [
-     "Sett en 25 cm-kabel i den mellomstore motoren, og før den opp gjennom den bakre grå rammen til port A.",
+     "Sett en 25 cm-kabel i den mellomstore motoren og før den under forkanten av den bakre grå rammen og opp gjennom åpningen til A.",
      "Når du svinger til begge sider, skal ingen kabel ta borti hjul eller styring.",
      "For å fjernstyre bilen trenger du også IR-senderen."
     ],
     [
-     "Подключите кабель 25 см к среднему мотору и проведите его вверх через заднюю серую раму к порту A.",
+     "Подключите кабель 25 см к среднему мотору и проведите его под передним краем задней серой рамы и вверх через отверстие к порту A.",
      "При повороте в обе стороны кабели не должны задевать колёса и рулевое управление.",
      "Для дистанционного управления нужен ещё ИК-маяк."
     ],
     [
-     "Stecke ein 25-cm-Kabel in den mittleren Motor und führe es durch den hinteren grauen Rahmen nach oben zu Anschluss A.",
+     "Stecke ein 25-cm-Kabel in den mittleren Motor und führe es unter dem vorderen Rand des hinteren grauen Rahmens hindurch, dann durch die Öffnung nach oben zu A.",
      "Wenn du nach beiden Seiten lenkst, darf kein Kabel Räder oder Lenkung berühren.",
      "Zum Fernsteuern brauchst du noch die IR-Fernsteuerung."
     ]
@@ -7947,24 +7941,24 @@
    "refs": [],
    "text": [
     [
-     "Follow these steps only to change AA batteries.",
-     "The rechargeable battery is charged in the finished truck.",
-     "Switch off the EV3. Unplug cables A, B and C on the right and cable 4 on the left (small picture)."
+     "Only follow these steps to replace AA cells.",
+     "Charge a rechargeable pack in place.",
+     "Switch off the EV3 and unplug A, B and C on the right and 4 on the left (small picture)."
     ],
     [
      "Følg disse trinnene bare når du skal bytte AA-batterier.",
-     "Det oppladbare batteriet lades i den ferdige bilen.",
-     "Slå av EV3. Trekk ut kabel A, B og C til høyre og kabel 4 til venstre (lite bilde)."
+     "Lad det oppladbare batteriet i bilen.",
+     "Slå av EV3 og trekk ut A, B og C til høyre og 4 til venstre (lite bilde)."
     ],
     [
      "Эти шаги нужны только для замены батареек AA.",
-     "Аккумулятор заряжается прямо в готовой машине.",
-     "Выключите EV3. Отсоедините справа кабели A, B и C, а слева кабель 4 (малый рисунок)."
+     "Заряжайте аккумулятор прямо в машине.",
+     "Выключите EV3 и отсоедините справа кабели A, B и C, а слева кабель 4 (малый рисунок)."
     ],
     [
      "Folge diesen Schritten nur, um AA-Batterien zu wechseln.",
-     "Der Akku wird im fertigen Truck geladen.",
-     "Schalte den EV3 aus. Ziehe rechts die Kabel A, B und C und links das Kabel 4 ab (kleines Bild)."
+     "Lade den Akku im fertigen Truck.",
+     "Schalte den EV3 aus und ziehe rechts die Kabel A, B und C und links das Kabel 4 ab (kleines Bild)."
     ]
    ],
    "eye": [
@@ -13934,22 +13928,7 @@
     30,
     30
    ],
-   "focus": 1,
-   "PULL": {
-    "main": [
-     [
-      [
-       164,
-       264
-      ],
-      [
-       0,
-       0,
-       0
-      ]
-     ]
-    ]
-   }
+   "focus": 1
   },
   "drive-leads": {
    "pages": [
@@ -14248,23 +14227,7 @@
      276,
      276
     ]
-   ],
-   "PULL": {
-    "main": [
-     [
-      [
-       72,
-       74,
-       264
-      ],
-      [
-       0,
-       0,
-       0
-      ]
-     ]
-    ]
-   }
+   ]
   },
   "steering-lead": {
    "pages": [
@@ -14564,21 +14527,6 @@
      276
     ]
    ],
-   "PULL": {
-    "main": [
-     [
-      [
-       1,
-       264
-      ],
-      [
-       0,
-       0,
-       0
-      ]
-     ]
-    ]
-   },
    "ZOOM": {
     "a": [
      40,
