@@ -56,6 +56,16 @@ class ShellGameTests(TestCase):
             with self.assertRaises(ValueError):
                 robot_for("sh3ll-game", roles=roles)
 
+    def test_shared_motor_port_never_moves(self):
+        for first, duplicate in (("A", "B"), ("A", "C"), ("B", "C")):
+            with self.subTest(first=first, duplicate=duplicate):
+                source = SOURCE.read_text(encoding="utf8").replace(f'"{first}"', f'"{duplicate}"')
+                program = Lesson(from_python(source, wrapper_module="studio"))
+                self.assertTrue(program.compile().startswith(b"LEGO"))
+                result = program.simulate(keys(1, 4, 3, 4, 4), seconds=30)
+                self.assertTrue(result["complete"])
+                self.assertFalse(strokes(result))
+
     def test_all_starts_and_guesses(self):
         for start, answer, order in ((1, 3, "BCC"), (2, 1, "BCB"), (3, 2, "BC")):
             for guess in (1, 2, 3):
