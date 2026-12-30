@@ -1774,7 +1774,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 **NB** · Snu skjermen mot deg. Sett svarte pinner i hull 1 og 3 i den nederste raden foran på hver side.
 
-**RU** · Поверните экран к себе. С каждой стороны вставьте чёрные штифты в отверстия 1 и 3 нижнего ряда у экрана.
+**RU** · Поверните экран к себе. С каждой стороны вставьте чёрные штифты в отверстия 1 и 3 нижнего ряда со стороны экрана.
 
 **DE** · Drehe den Bildschirm zu dir. Stecke auf beiden Seiten vorne unten schwarze Stifte in Loch 1 und 3.
 
@@ -1834,13 +1834,13 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 [PDF 86](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=86) · 1 × 25 cm
 
-**EN** · Turn the back towards you. Connect the medium motor to A with a 25 cm cable. Keep the loop clear of the rollers.
+**EN** · Turn the back towards you. Connect the medium motor to A with a 25 cm cable. Keep the loop clear of the wheels.
 
-**NB** · Snu baksiden mot deg. Koble den mellomstore motoren til A med en kabel på 25 cm. Hold løkken unna valsene.
+**NB** · Snu baksiden mot deg. Koble den mellomstore motoren til A med en kabel på 25 cm. Hold løkken unna hjulene.
 
-**RU** · Поверните робота задней стороной к себе. Подключите средний мотор к порту A кабелем 25 см. Отведите петлю от роликов.
+**RU** · Поверните робота задней стороной к себе. Подключите средний мотор к порту A кабелем 25 см. Отведите петлю от колёс.
 
-**DE** · Drehe die Rückseite zu dir. Verbinde den mittleren Motor mit A über ein 25 cm langes Kabel. Halte die Schlaufe von den Rollen fern.
+**DE** · Drehe die Rückseite zu dir. Verbinde den mittleren Motor mit A über ein 25 cm langes Kabel. Halte die Schlaufe von den Rädern fern.
 
 ![MR. B3AM (MR-B3AM) · 124](steps/mr-b3am-124.png)
 
@@ -1866,13 +1866,13 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 [PDF 88](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=88)
 
-**EN** · Feed a loose beam in from the back. The tyres should grip it and the guides should let it pass. Push short beams along with the next one.
+**EN** · Feed a loose beam in from the back and turn a wheel by hand. The tyres should grip it and the guides should let it pass. Push short beams along with the next one.
 
-**NB** · Før en løs bjelke inn bakfra. Dekkene skal gripe den uten at den hekter seg i føringene. Skyv korte bjelker videre med den neste.
+**NB** · Før en løs bjelke inn bakfra mens du dreier et hjul for hånd. Dekkene skal gripe den uten at den hekter seg i føringene. Skyv korte bjelker videre med den neste.
 
-**RU** · Вставьте сзади свободную балку. Шины должны захватить её, а направляющие пропустить. Короткую балку подтолкните следующей.
+**RU** · Вставьте сзади свободную балку и вращайте колесо рукой. Шины должны захватить её, а направляющие пропустить. Короткую балку подтолкните следующей.
 
-**DE** · Schiebe hinten einen losen Träger ein. Die Reifen sollen ihn greifen, die Führungen ihn durchlassen. Schiebe kurze Träger mit dem nächsten weiter.
+**DE** · Schiebe hinten einen losen Träger ein und drehe ein Rad mit der Hand. Die Reifen sollen ihn greifen, die Führungen ihn durchlassen. Schiebe kurze Träger mit dem nächsten weiter.
 
 ![MR. B3AM (MR-B3AM) · 126](steps/mr-b3am-126.png)
 
@@ -1880,13 +1880,13 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 [PDF 88](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=88)
 
-**EN** · Your MR B3AM is ready. Check both cables from the back.
+**EN** · Your MR B3AM is ready. Check both cables from the back. Download measure.py from Model files at the bottom of this page. Open it in Brick Studio with Open code and start it. Hold the end of a red or white beam with at least seven holes against the rear tyres. Press the centre button and read the number of holes.
 
-**NB** · Din MR B3AM er ferdig. Sjekk begge kablene bakfra.
+**NB** · Din MR B3AM er ferdig. Sjekk begge kablene bakfra. Last ned measure.py fra Modellfiler nederst på denne siden. Åpne filen i Brick Studio med Åpne kode, og start programmet. Hold enden av en rød eller hvit bjelke med minst sju hull mot dekkene bak. Trykk på midtknappen og les av antall hull.
 
-**RU** · Ваш MR B3AM готов. Проверьте оба кабеля сзади.
+**RU** · Ваш MR B3AM готов. Проверьте оба кабеля сзади. Скачайте measure.py: ссылка «Файлы модели» внизу этой страницы. Откройте файл в Brick Studio кнопкой «Открыть код» и запустите программу. Приставьте к задним шинам конец красной или белой балки, в которой не меньше семи отверстий. Нажмите центральную кнопку и прочитайте число отверстий.
 
-**DE** · Dein MR B3AM ist fertig. Prüfe beide Kabel von hinten.
+**DE** · Dein MR B3AM ist fertig. Prüfe beide Kabel von hinten. Lade measure.py herunter, unter Modelldateien am Ende dieser Seite. Öffne die Datei in Brick Studio mit Code öffnen und starte das Programm. Halte das Ende eines roten oder weißen Trägers mit mindestens sieben Löchern an die hinteren Reifen. Drücke die Mitteltaste und lies die Zahl der Löcher ab.
 
 ![MR. B3AM (MR-B3AM) · 127](steps/mr-b3am-127.png)
 

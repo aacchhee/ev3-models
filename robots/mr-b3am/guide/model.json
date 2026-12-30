@@ -1124,7 +1124,7 @@
    "text": [
     "Face the screen towards you.\nIn the lower front row on each side, put black pins in the first and third holes.",
     "Snu skjermen mot deg.\nSett svarte pinner i hull 1 og 3 i den nederste raden foran på hver side.",
-    "Поверните экран к себе.\nС каждой стороны вставьте чёрные штифты в отверстия 1 и 3 нижнего ряда у экрана.",
+    "Поверните экран к себе.\nС каждой стороны вставьте чёрные штифты в отверстия 1 и 3 нижнего ряда со стороны экрана.",
     "Drehe den Bildschirm zu dir.\nStecke auf beiden Seiten vorne unten schwarze Stifte in Loch 1 und 3."
    ],
    "parts": "2780-0:4",
@@ -1162,10 +1162,10 @@
   },
   {
    "text": [
-    "Turn the back towards you.\nConnect the medium motor to A with a 25 cm cable.\nKeep the loop clear of the rollers.",
-    "Snu baksiden mot deg.\nKoble den mellomstore motoren til A med en kabel på 25 cm.\nHold løkken unna valsene.",
-    "Поверните робота задней стороной к себе.\nПодключите средний мотор к порту A кабелем 25 см.\nОтведите петлю от роликов.",
-    "Drehe die Rückseite zu dir.\nVerbinde den mittleren Motor mit A über ein 25 cm langes Kabel.\nHalte die Schlaufe von den Rollen fern."
+    "Turn the back towards you.\nConnect the medium motor to A with a 25 cm cable.\nKeep the loop clear of the wheels.",
+    "Snu baksiden mot deg.\nKoble den mellomstore motoren til A med en kabel på 25 cm.\nHold løkken unna hjulene.",
+    "Поверните робота задней стороной к себе.\nПодключите средний мотор к порту A кабелем 25 см.\nОтведите петлю от колёс.",
+    "Drehe die Rückseite zu dir.\nVerbinde den mittleren Motor mit A über ein 25 cm langes Kabel.\nHalte die Schlaufe von den Rädern fern."
    ],
    "parts": "11145-0:1",
    "detail": 1
@@ -1182,19 +1182,19 @@
   },
   {
    "text": [
-    "Feed a loose beam in from the back.\nThe tyres should grip it and the guides should let it pass.\nPush short beams along with the next one.",
-    "Før en løs bjelke inn bakfra.\nDekkene skal gripe den uten at den hekter seg i føringene.\nSkyv korte bjelker videre med den neste.",
-    "Вставьте сзади свободную балку.\nШины должны захватить её, а направляющие пропустить.\nКороткую балку подтолкните следующей.",
-    "Schiebe hinten einen losen Träger ein.\nDie Reifen sollen ihn greifen, die Führungen ihn durchlassen.\nSchiebe kurze Träger mit dem nächsten weiter."
+    "Feed a loose beam in from the back and turn a wheel by hand.\nThe tyres should grip it and the guides should let it pass.\nPush short beams along with the next one.",
+    "Før en løs bjelke inn bakfra mens du dreier et hjul for hånd.\nDekkene skal gripe den uten at den hekter seg i føringene.\nSkyv korte bjelker videre med den neste.",
+    "Вставьте сзади свободную балку и вращайте колесо рукой.\nШины должны захватить её, а направляющие пропустить.\nКороткую балку подтолкните следующей.",
+    "Schiebe hinten einen losen Träger ein und drehe ein Rad mit der Hand.\nDie Reifen sollen ihn greifen, die Führungen ihn durchlassen.\nSchiebe kurze Träger mit dem nächsten weiter."
    ],
    "parts": ""
   },
   {
    "text": [
-    "Your MR B3AM is ready.\nCheck both cables from the back.",
-    "Din MR B3AM er ferdig.\nSjekk begge kablene bakfra.",
-    "Ваш MR B3AM готов.\nПроверьте оба кабеля сзади.",
-    "Dein MR B3AM ist fertig.\nPrüfe beide Kabel von hinten."
+    "Your MR B3AM is ready.\nCheck both cables from the back.\nDownload measure.py from Model files at the bottom of this page.\nOpen it in Brick Studio with Open code and start it.\nHold the end of a red or white beam with at least seven holes against the rear tyres.\nPress the centre button and read the number of holes.",
+    "Din MR B3AM er ferdig.\nSjekk begge kablene bakfra.\nLast ned measure.py fra Modellfiler nederst på denne siden.\nÅpne filen i Brick Studio med Åpne kode, og start programmet.\nHold enden av en rød eller hvit bjelke med minst sju hull mot dekkene bak.\nTrykk på midtknappen og les av antall hull.",
+    "Ваш MR B3AM готов.\nПроверьте оба кабеля сзади.\nСкачайте measure.py: ссылка «Файлы модели» внизу этой страницы.\nОткройте файл в Brick Studio кнопкой «Открыть код» и запустите программу.\nПриставьте к задним шинам конец красной или белой балки, в которой не меньше семи отверстий.\nНажмите центральную кнопку и прочитайте число отверстий.",
+    "Dein MR B3AM ist fertig.\nPrüfe beide Kabel von hinten.\nLade measure.py herunter, unter Modelldateien am Ende dieser Seite.\nÖffne die Datei in Brick Studio mit Code öffnen und starte das Programm.\nHalte das Ende eines roten oder weißen Trägers mit mindestens sieben Löchern an die hinteren Reifen.\nDrücke die Mitteltaste und lies die Zahl der Löcher ab."
    ],
    "parts": "",
    "detail": 1

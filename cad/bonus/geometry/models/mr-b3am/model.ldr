@@ -938,13 +938,13 @@
 0 STEP
 0 // 123 | PDF 85-85 | Push the red pins into all four corner holes of the EV3.
 0 STEP
-0 // 124 | PDF 86-86 | Turn the back towards you. Connect the medium motor to A with a 25 cm cable. Keep the loop clear of the rollers.
+0 // 124 | PDF 86-86 | Turn the back towards you. Connect the medium motor to A with a 25 cm cable. Keep the loop clear of the wheels.
 0 STEP
 0 // 125 | PDF 86-86 | Connect a 25 cm cable to the colour sensor. Run it between the foot and the EV3. Tilt the robot back to plug it into port 3.
 0 STEP
-0 // 126 | PDF 88-88 | Feed a loose beam in from the back. The tyres should grip it and the guides should let it pass. Push short beams along with the next one.
+0 // 126 | PDF 88-88 | Feed a loose beam in from the back and turn a wheel by hand. The tyres should grip it and the guides should let it pass. Push short beams along with the next one.
 0 STEP
-0 // 127 | PDF 88-88 | Your MR B3AM is ready. Check both cables from the back.
+0 // 127 | PDF 88-88 | Your MR B3AM is ready. Check both cables from the back. Download measure.py from Model files at the bottom of this page. Open it in Brick Studio with Open code and start it. Hold the end of a red or white beam with at least seven holes against the rear tyres. Press the centre button and read the number of holes.
 0 STEP
 0 // 128 | PDF 88-88 | Only for AA batteries. Switch off the EV3. Unplug A at the top. Tilt the robot back and unplug 3 below.
 0 STEP
