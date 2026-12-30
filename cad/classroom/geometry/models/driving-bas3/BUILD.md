@@ -6,19 +6,19 @@
 
 [LDraw](model.ldr) · [Plan](plan.json) · [Sources and rebuilding](CREDITS.md)
 
-**EN** · Each large motor turns one wheel. Drive the wheels in opposite directions to turn on the spot. Two small wheels swivel under the back as you turn. Use the 25 cm cable for A and two 35 cm cables for B and C. The medium motor raises the fork through two 12-tooth gears.
+**EN** · Each large motor turns one wheel. Drive the wheels in opposite directions to turn on the spot. Four red pins hold the lift steady while the fork moves. Use the 25 cm cable for A and two 35 cm cables for B and C. The medium motor raises the fork through two 12-tooth gears.
 
 Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Redrawn by Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · Two 12-tooth gears replace the knob wheels.
 
-**NB** · Hver stor motor driver ett hjul. Kjør hjulene hver sin vei for å snu på stedet. To små hjul under bakenden svinger med når du snur. Bruk kabelen på 25 cm til A og to kabler på 35 cm til B og C. Den mellomstore motoren løfter gaffelen med to tannhjul med 12 tenner hver.
+**NB** · Hver stor motor driver ett hjul. Kjør hjulene hver sin vei for å snu på stedet. Fire røde pinner holder løftemekanismen fast når gaffelen beveger seg. Bruk kabelen på 25 cm til A og to kabler på 35 cm til B og C. Den mellomstore motoren løfter gaffelen med to tannhjul med 12 tenner hver.
 
 Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Tegnet på nytt av Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · To tannhjul med 12 tenner erstatter knasthjulene.
 
-**RU** · Каждый большой мотор вращает одно колесо. Вращайте колёса в разные стороны для разворота на месте. Два маленьких колеса сзади поворачиваются вслед за роботом. Для A возьмите кабель 25 см, для B и C два кабеля по 35 см. Средний мотор поднимает вилку через две шестерни по 12 зубьев.
+**RU** · Каждый большой мотор вращает одно колесо. Вращайте колёса в разные стороны для разворота на месте. Четыре красных штифта удерживают подъёмник на месте при движении вилки. Для A возьмите кабель 25 см, для B и C два кабеля по 35 см. Средний мотор поднимает вилку через две шестерни по 12 зубьев.
 
 Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Перерисовано Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · Две шестерни по 12 зубьев заменяют кулачковые колёса.
 
-**DE** · Jeder große Motor treibt ein Rad an. Drehe die Räder gegenläufig, um auf der Stelle zu wenden. Zwei kleine Räder hinten schwenken beim Wenden mit. Nimm das 25 cm lange Kabel für A und zwei 35 cm lange Kabel für B und C. Der mittlere Motor hebt die Gabel über zwei Zahnräder mit je 12 Zähnen.
+**DE** · Jeder große Motor treibt ein Rad an. Drehe die Räder gegenläufig, um auf der Stelle zu wenden. Vier rote Stifte halten den Heber fest, wenn sich die Gabel bewegt. Nimm das 25 cm lange Kabel für A und zwei 35 cm lange Kabel für B und C. Der mittlere Motor hebt die Gabel über zwei Zahnräder mit je 12 Zähnen.
 
 Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet von Brick Studio · LDraw.org (CC BY 2.0, 4.0) · CC BY-NC-SA 4.0 · Zwei Zahnräder mit je 12 Zähnen ersetzen die Knopfräder.
 
@@ -684,13 +684,13 @@ Setze den Akku oder sechs AA-Batterien ein. Drücke den EV3 auf alle vier Stifte
 
 ### 53
 
-Push the round blue end in from inside. Add the black pin two holes below.
+Push the blue cross end in from inside. Add the black pin two holes below.
 
-Sett den runde blå enden inn fra innsiden. Sett den svarte pinnen to hull lavere.
+Sett den blå korsenden inn fra innsiden. Sett den svarte pinnen to hull lavere.
 
-Вставьте круглый синий конец изнутри. Поставьте чёрный штифт на два отверстия ниже.
+Вставьте синий штифт крестообразным концом изнутри. Поставьте чёрный штифт на два отверстия ниже.
 
-Drücke das runde blaue Ende von innen hinein. Setze den schwarzen Stift zwei Löcher tiefer ein.
+Drücke das blaue Kreuzende von innen hinein. Setze den schwarzen Stift zwei Löcher tiefer ein.
 
 ![53](../../../../../robots/driving-bas3/guide/53.webp)
 
@@ -746,13 +746,13 @@ Drücke die weiße Spitze auf die Achse. Drehe das Rad und prüfe den Abstand.
 
 ### 58
 
-Push the round blue end in from inside. Add the black pin two holes below.
+Push the blue cross end in from inside. Add the black pin two holes below.
 
-Sett den runde blå enden inn fra innsiden. Sett den svarte pinnen to hull lavere.
+Sett den blå korsenden inn fra innsiden. Sett den svarte pinnen to hull lavere.
 
-Вставьте круглый синий конец изнутри. Поставьте чёрный штифт на два отверстия ниже.
+Вставьте синий штифт крестообразным концом изнутри. Поставьте чёрный штифт на два отверстия ниже.
 
-Drücke das runde blaue Ende von innen hinein. Setze den schwarzen Stift zwei Löcher tiefer ein.
+Drücke das blaue Kreuzende von innen hinein. Setze den schwarzen Stift zwei Löcher tiefer ein.
 
 ![58](../../../../../robots/driving-bas3/guide/58.webp)
 
@@ -1179,12 +1179,16 @@ Schiebe den zweiten Arm auf beide Achsen. Halte die Arme parallel.
 ### 91
 
 Plug a 25 cm lead into the medium motor first. Guide its loose end through the frame with the motor.
+Hold the lift until step 92.
 
 Sett først en 25 cm kabel i den mellomstore motoren. Før den løse enden gjennom rammen med motoren.
+Hold løftemekanismen på plass til trinn 92.
 
 Сначала подключите кабель 25 см к среднему мотору. Проведите свободный конец сквозь раму вместе с мотором.
+Придерживайте подъёмник до шага 92.
 
 Stecke zuerst ein 25 cm langes Kabel in den mittleren Motor. Führe das freie Ende mit dem Motor durch den Rahmen.
+Halte den Heber bis Schritt 92 fest.
 
 ![91](../../../../../robots/driving-bas3/guide/91.webp)
 
@@ -1192,13 +1196,13 @@ Stecke zuerst ein 25 cm langes Kabel in den mittleren Motor. Führe das freie En
 
 ### 92
 
-Push a red pin in from each side until the bush meets the frame.
+Push two red pins in on each side, one above the other. Press until all four bushes touch the frame.
 
-Skyv inn en rød pinne fra hver side til bøssingen møter rammen.
+Sett to røde pinner i hullene rett over hverandre på hver side. Trykk til alle fire bøssingene berører rammen.
 
-Вставьте красные штифты с двух сторон до упора втулок в раму.
+С каждой стороны вставьте два красных штифта один над другим. Прижмите все четыре втулки к раме.
 
-Schiebe von jeder Seite einen roten Stift ein, bis die Buchse am Rahmen anliegt.
+Stecke auf jeder Seite zwei rote Stifte übereinander ein. Drücke alle vier Buchsen bis an den Rahmen.
 
 ![92](../../../../../robots/driving-bas3/guide/92.webp)
 
@@ -1220,16 +1224,20 @@ Führe das 25 cm lange Kabel links heraus und stecke es in A. Drehe die Gabel vo
 
 ### 94
 
-Click a 35 cm cable into the left motor and B. Loop it above the wheel.
+Click a 35 cm cable into the left motor and B.
+Keep the loop close to the EV3, above the wheel and behind the fork.
 The colours show the routes of the black cables.
 
-Klikk en 35 cm kabel i venstre motor og B. Før den over hjulet.
+Klikk en 35 cm kabel i venstre motor og B.
+Hold løkken nær EV3-klossen, over hjulet og bak gaffelen.
 Fargene viser veien til de svarte kablene.
 
-Подключите левый мотор к B кабелем 35 см. Проведите петлю над колесом.
+Подключите левый мотор к B кабелем 35 см.
+Уложите петлю у блока EV3 над колесом позади вилки.
 Цвета показывают пути чёрных кабелей.
 
-Verbinde den linken Motor über ein 35 cm langes Kabel mit B. Führe es über das Rad.
+Verbinde den linken Motor über ein 35 cm langes Kabel mit B.
+Lege die Schlaufe dicht am EV3 über das Rad und hinter die Gabel.
 Die Farben zeigen den Verlauf der schwarzen Kabel.
 
 ![94](../../../../../robots/driving-bas3/guide/94.webp)
@@ -1240,13 +1248,21 @@ Die Farben zeigen den Verlauf der schwarzen Kabel.
 
 ### 95
 
-Connect the right motor to C with a 35 cm cable. Keep the loop above the tyre.
+Connect the right motor to C with a 35 cm cable.
+Keep the loop close to the EV3 above the tyre.
+Move the fork slowly by hand through its full travel. Keep all leads clear of the fork and wheels.
 
-Koble høyre motor til C med en 35 cm kabel. Hold løkken over dekket.
+Koble høyre motor til C med en 35 cm kabel.
+Hold løkken nær EV3-klossen over dekket.
+Beveg gaffelen sakte for hånd hele veien opp og ned. Hold alle kablene unna gaffelen og hjulene.
 
-Подключите правый мотор к C кабелем 35 см. Уложите петлю над шиной.
+Подключите правый мотор к C кабелем 35 см.
+Уложите петлю у блока EV3 над шиной.
+Медленно поднимите и опустите вилку рукой до упора. Проверьте, что вилка и колёса не задевают кабели.
 
-Verbinde den rechten Motor über ein 35 cm langes Kabel mit C. Halte die Schlaufe über dem Reifen.
+Verbinde den rechten Motor über ein 35 cm langes Kabel mit C.
+Lege die Schlaufe dicht am EV3 über den Reifen.
+Bewege die Gabel langsam von Hand ganz auf und ab. Halte alle Kabel von Gabel und Rädern fern.
 
 ![95](../../../../../robots/driving-bas3/guide/95.webp)
 
@@ -1270,12 +1286,16 @@ Schalte den EV3 aus. Drücke auf die Rastnasen und ziehe die Kabel am EV3 ab.
 
 ### 97
 
+The leads are hidden here and in the next step. Move the loose ends aside.
 Pull each black side brace straight out with its two upper pins. Leave both wheels on.
 
+Kablene er skjult her og i neste trinn. Flytt de løse endene til siden.
 Trekk hver sidestøtte rett ut med de to øvre pinnene. La hjulene sitte på.
 
+Здесь и на следующем рисунке кабели не показаны. Отведите свободные концы в сторону.
 Снимите боковые опоры с двумя верхними штифтами. Оба колеса оставьте на месте.
 
+Hier und im nächsten Schritt sind die Kabel ausgeblendet. Lege die losen Enden zur Seite.
 Ziehe beide Seitenstützen mit den beiden oberen Stiften gerade heraus. Lass die Räder montiert.
 
 ![97](../../../../../robots/driving-bas3/guide/97.webp)
