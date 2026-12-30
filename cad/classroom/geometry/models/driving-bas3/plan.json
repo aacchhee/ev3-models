@@ -696,6 +696,22 @@
     18,
     102
    ]
+  ],
+  "wheel-1-tip": [
+   [
+    13,
+    81,
+    83,
+    14
+   ]
+  ],
+  "wheel-2-tip": [
+   [
+    38,
+    87,
+    89,
+    39
+   ]
   ]
  },
  "steps": [
@@ -3225,12 +3241,12 @@
    "arrows": [
     [
      [
-      295.0,
+      277.0,
       0.0,
       0.0
      ],
      [
-      223.0,
+      205.0,
       0.0,
       0.0
      ]
@@ -3242,16 +3258,20 @@
    "refs": [],
    "text": [
     [
-     "Slide the wheel on from outside with the spokes facing you. Leave a turning gap."
+     "Slide the wheel on from outside with the spokes facing you, until the hub almost touches the beam.",
+     "About one hole of the axle sticks out past the tyre."
     ],
     [
-     "Skyv hjulet på utenfra med eikene mot deg. La hjulet gå fritt."
+     "Skyv hjulet på utenfra med eikene mot deg, til navet nesten berører bjelken.",
+     "Akselen stikker omtrent ett hull ut forbi dekket."
     ],
     [
-     "Наденьте колесо снаружи спицами к себе. Оставьте зазор для вращения."
+     "Наденьте колесо снаружи спицами к себе так, чтобы ступица почти касалась балки.",
+     "Ось выступает за шину примерно на одно отверстие."
     ],
     [
-     "Schiebe das Rad von außen mit den Speichen zu dir auf. Lass etwas Spiel."
+     "Schiebe das Rad von außen mit den Speichen zu dir auf, bis die Nabe den Träger fast berührt.",
+     "Die Achse steht etwa ein Loch weit über den Reifen hinaus."
     ]
    ],
    "eye": [
@@ -3285,16 +3305,16 @@
    ],
    "text": [
     [
-     "Press the white tip onto the axle. Spin the wheel to check the gap."
+     "Press the white tip onto the axle, right up to the hub. Spin the wheel to check that it does not rub on the beam."
     ],
     [
-     "Trykk den hvite spissen på akselen. Drei hjulet for å sjekke klaringen."
+     "Trykk den hvite spissen på akselen, helt inntil navet. Drei hjulet og sjekk at det ikke gnisser mot bjelken."
     ],
     [
-     "Наденьте белый наконечник на ось. Прокрутите колесо и проверьте зазор."
+     "Наденьте белый наконечник на ось вплотную к ступице. Прокрутите колесо и проверьте, что оно не трётся о балку."
     ],
     [
-     "Drücke die weiße Spitze auf die Achse. Drehe das Rad und prüfe den Abstand."
+     "Drücke die weiße Spitze auf die Achse, bis an die Nabe. Drehe das Rad und prüfe, dass es nicht am Träger schleift."
     ]
    ],
    "eye": [
@@ -3446,12 +3466,12 @@
    "arrows": [
     [
      [
-      -295.0,
+      -277.0,
       0.0,
       0.0
      ],
      [
-      -223.0,
+      -205.0,
       0.0,
       0.0
      ]
@@ -3463,16 +3483,20 @@
    "refs": [],
    "text": [
     [
-     "Slide the wheel on from outside with the spokes facing you. Leave a turning gap."
+     "Slide the wheel on from outside with the spokes facing you, until the hub almost touches the beam.",
+     "About one hole of the axle sticks out past the tyre."
     ],
     [
-     "Skyv hjulet på utenfra med eikene mot deg. La hjulet gå fritt."
+     "Skyv hjulet på utenfra med eikene mot deg, til navet nesten berører bjelken.",
+     "Akselen stikker omtrent ett hull ut forbi dekket."
     ],
     [
-     "Наденьте колесо снаружи спицами к себе. Оставьте зазор для вращения."
+     "Наденьте колесо снаружи спицами к себе так, чтобы ступица почти касалась балки.",
+     "Ось выступает за шину примерно на одно отверстие."
     ],
     [
-     "Schiebe das Rad von außen mit den Speichen zu dir auf. Lass etwas Spiel."
+     "Schiebe das Rad von außen mit den Speichen zu dir auf, bis die Nabe den Träger fast berührt.",
+     "Die Achse steht etwa ein Loch weit über den Reifen hinaus."
     ]
    ],
    "eye": [
@@ -3506,22 +3530,22 @@
    ],
    "text": [
     [
-     "Press the white tip onto the axle. Spin the wheel to check the gap."
+     "Press the white tip onto the axle, right up to the hub. Spin the wheel to check that it does not rub on the beam."
     ],
     [
-     "Trykk den hvite spissen på akselen. Drei hjulet for å sjekke klaringen."
+     "Trykk den hvite spissen på akselen, helt inntil navet. Drei hjulet og sjekk at det ikke gnisser mot bjelken."
     ],
     [
-     "Наденьте белый наконечник на ось. Прокрутите колесо и проверьте зазор."
+     "Наденьте белый наконечник на ось вплотную к ступице. Прокрутите колесо и проверьте, что оно не трётся о балку."
     ],
     [
-     "Drücke die weiße Spitze auf die Achse. Drehe das Rad und prüfe den Abstand."
+     "Drücke die weiße Spitze auf die Achse, bis an die Nabe. Drehe das Rad und prüfe, dass es nicht am Träger schleift."
     ]
    ],
    "eye": [
     -1,
-    -0.65,
-    -0.72
+    -0.9,
+    -0.3
    ],
    "pull": [
     [
@@ -3647,7 +3671,7 @@
      "Use a 12-tooth bevel gear here instead of the knob wheel. Slide it up to the hub."
     ],
     [
-     "Bruk et konisk tannhjul med 12 tenner i stedet for knotthjulet. Skyv det inntil navet."
+     "Bruk et konisk tannhjul med 12 tenner i stedet for knasthjulet. Skyv det inntil navet."
     ],
     [
      "Вместо кулачкового колеса возьмите коническую шестерню с 12 зубьями. Сдвиньте её до ступицы."
@@ -5135,7 +5159,7 @@
    "refs": [],
    "text": [
     [
-     "Plug a 25 cm lead into the medium motor first. Guide its loose end through the frame with the motor.",
+     "Plug a 25 cm cable into the medium motor first. Guide its loose end through the frame with the motor.",
      "Hold the lift until step 92."
     ],
     [
@@ -5328,16 +5352,20 @@
    "refs": [],
    "text": [
     [
-     "Bring the 25 cm cable out on the left and click it into A. Turn the fork by hand and check the cable stays clear."
+     "Bring the 25 cm cable out on the left and click it into A. Turn the fork by hand and check the cable stays clear.",
+     "Left and right are as seen from behind, looking towards the fork."
     ],
     [
-     "Før kabelen på 25 cm ut til venstre og klikk den i A. Drei gaffelen for hånd og sjekk at kabelen går fritt."
+     "Før kabelen på 25 cm ut til venstre og klikk den i A. Drei gaffelen for hånd og sjekk at kabelen går fritt.",
+     "Venstre og høyre er sett bakfra, mot gaffelen."
     ],
     [
-     "Выведите кабель 25 см слева и вставьте в A. Поверните вилку рукой и проверьте зазор до кабеля."
+     "Выведите кабель 25 см слева и вставьте в A. Поверните вилку рукой и проверьте зазор до кабеля.",
+     "Лево и право указаны, если смотреть сзади в сторону вилки."
     ],
     [
-     "Führe das 25 cm lange Kabel links heraus und stecke es in A. Drehe die Gabel von Hand und prüfe den Abstand zum Kabel."
+     "Führe das 25 cm lange Kabel links heraus und stecke es in A. Drehe die Gabel von Hand und prüfe den Abstand zum Kabel.",
+     "Links und rechts gelten von hinten gesehen, mit Blick zur Gabel."
     ]
    ],
    "eye": [
@@ -5441,7 +5469,7 @@
     [
      "Connect the right motor to C with a 35 cm cable.",
      "Keep the loop close to the EV3 above the tyre.",
-     "Move the fork slowly by hand through its full travel. Keep all leads clear of the fork and wheels."
+     "Move the fork slowly by hand through its full travel. Keep all cables clear of the fork and wheels."
     ],
     [
      "Koble høyre motor til C med en 35 cm kabel.",
@@ -5501,7 +5529,7 @@
    "id": "release",
    "text": [
     [
-     "Switch off the EV3. Press each latch and unplug the leads at the EV3."
+     "Switch off the EV3. Press each latch and unplug the cables at the EV3."
     ],
     [
      "Slå av EV3-en. Trykk på låsene og trekk ut kablene på EV3-en."
@@ -5514,8 +5542,8 @@
     ]
    ],
    "eye": [
-    0.8,
-    -0.78,
+    0.2,
+    -1,
     1
    ],
    "routes": [
@@ -5524,22 +5552,54 @@
     "A"
    ],
    "unplug": {
-    "B": [
-     1
+    "B": [],
+    "C": [],
+    "A": []
+   },
+   "arrows": [
+    [
+     [
+      -57,
+      -236,
+      92
+     ],
+     [
+      -57,
+      -236,
+      166
+     ]
     ],
-    "C": [
-     1
+    [
+     [
+      -28,
+      -236,
+      92
+     ],
+     [
+      -28,
+      -236,
+      166
+     ]
     ],
-    "A": [
-     1
+    [
+     [
+      1,
+      -236,
+      92
+     ],
+     [
+      1,
+      -236,
+      166
+     ]
     ]
-   }
+   ]
   },
   {
    "id": "release-sides",
    "text": [
     [
-     "The leads are hidden here and in the next step. Move the loose ends aside.",
+     "The cables are hidden here and in the next step. Move the loose ends aside.",
      "Pull each black side brace straight out with its two upper pins. Leave both wheels on."
     ],
     [
@@ -5548,7 +5608,7 @@
     ],
     [
      "Здесь и на следующем рисунке кабели не показаны. Отведите свободные концы в сторону.",
-     "Снимите боковые опоры с двумя верхними штифтами. Оба колеса оставьте на месте."
+     "Снимите боковые опоры прямо в стороны вместе с двумя верхними штифтами. Оба колеса оставьте на месте."
     ],
     [
      "Hier und im nächsten Schritt sind die Kabel ausgeblendet. Lege die losen Enden zur Seite.",
@@ -5598,7 +5658,7 @@
      "Løft EV3-en rett opp fra de fire pinnene."
     ],
     [
-     "Поднимите блок EV3 с четырёх штифтов."
+     "Поднимите блок EV3 прямо вверх с четырёх штифтов."
     ],
     [
      "Hebe den EV3 gerade von den vier Stiften ab."

@@ -63,6 +63,16 @@ def save(image, path):
     image.save(path, quality=91, method=4)
 
 
+def entry_marks(marks):
+    """Mark only the mouths where a pin comes in from the side. Leave out far ends and cross holes too small to read."""
+    def outside(rows, shifts):
+        for centre, axis, hole in marks(rows, shifts):
+            inwards = -1 if shifts[hole.row].any() else 1
+            if hole.arm is None and centre[0] * axis[0] * inwards > 0:
+                yield centre, axis, hole
+    return lambda rows, shifts: list(outside(rows, shifts))
+
+
 def section(items, detail):
     """Show the seated connector at full scale through the receiving parts."""
     import numpy as np
@@ -124,6 +134,7 @@ def render(plan, parts, frames, dest, numbers, cover):
     draw.thumb = cache(draw.thumb)
     threshold = draw.SMALL
     with plates.drawing_views(), TemporaryDirectory(dir=dest) as folder:
+        every_mark = draw.marks
         routes = {key: (leads.lead(route, items), route['colour']) for key, route in plan['routes'].items()}
         if cover:
             scene = [(*items[i], True) for i in plan['cover']['refs']]
@@ -148,6 +159,7 @@ def render(plan, parts, frames, dest, numbers, cover):
             file = Path(folder) / 'view.png'
             print(n, key, flush=True)
             if groups:
+                draw.marks = entry_marks(every_mark) if key in ('lift-motor', 'release-sides') else every_mark
                 draw.SMALL = 0 if key == 'join-motors' else threshold
                 pull.joints = partial(plates.grips, moulded=not hand)
                 with outwards(step):

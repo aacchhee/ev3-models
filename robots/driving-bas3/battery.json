@@ -10,7 +10,7 @@
    "id": "release",
    "image": "guide/96.webp",
    "text": [
-    "Switch off the EV3. Press each latch and unplug the leads at the EV3.",
+    "Switch off the EV3. Press each latch and unplug the cables at the EV3.",
     "Slå av EV3-en. Trykk på låsene og trekk ut kablene på EV3-en.",
     "Выключите EV3. Нажмите на защёлки и отсоедините кабели от блока EV3.",
     "Schalte den EV3 aus. Drücke auf die Rastnasen und ziehe die Kabel am EV3 ab."
@@ -20,9 +20,9 @@
    "id": "release-sides",
    "image": "guide/97.webp",
    "text": [
-    "The leads are hidden here and in the next step. Move the loose ends aside.\nPull each black side brace straight out with its two upper pins. Leave both wheels on.",
+    "The cables are hidden here and in the next step. Move the loose ends aside.\nPull each black side brace straight out with its two upper pins. Leave both wheels on.",
     "Kablene er skjult her og i neste trinn. Flytt de løse endene til siden.\nTrekk hver sidestøtte rett ut med de to øvre pinnene. La hjulene sitte på.",
-    "Здесь и на следующем рисунке кабели не показаны. Отведите свободные концы в сторону.\nСнимите боковые опоры с двумя верхними штифтами. Оба колеса оставьте на месте.",
+    "Здесь и на следующем рисунке кабели не показаны. Отведите свободные концы в сторону.\nСнимите боковые опоры прямо в стороны вместе с двумя верхними штифтами. Оба колеса оставьте на месте.",
     "Hier und im nächsten Schritt sind die Kabel ausgeblendet. Lege die losen Enden zur Seite.\nZiehe beide Seitenstützen mit den beiden oberen Stiften gerade heraus. Lass die Räder montiert."
    ]
   },
@@ -32,7 +32,7 @@
    "text": [
     "Lift the EV3 straight up off its four pins.",
     "Løft EV3-en rett opp fra de fire pinnene.",
-    "Поднимите блок EV3 с четырёх штифтов.",
+    "Поднимите блок EV3 прямо вверх с четырёх штифтов.",
     "Hebe den EV3 gerade von den vier Stiften ab."
    ]
   },

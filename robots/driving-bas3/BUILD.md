@@ -10,7 +10,7 @@
 
 **EN**
 
-Each large motor turns one wheel. Drive the wheels in opposite directions to turn on the spot. Four red pins hold the lift steady while the fork moves. Use the 25 cm cable for A and two 35 cm cables for B and C. The medium motor raises the fork through two 12-tooth gears.
+Each large motor turns one wheel. Drive the wheels in opposite directions to turn on the spot. Four red pins hold the lift steady while the fork moves. The medium motor raises the fork through two 12-tooth gears.
 
 Best with the rechargeable battery. You charge it in the finished robot, through the socket below ports 1 to 4. 6 AA batteries also fit, but some parts must come off to change them.
 
@@ -18,7 +18,7 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Redrawn by Brick 
 
 **NB**
 
-Hver stor motor driver ett hjul. Kjør hjulene hver sin vei for å snu på stedet. Fire røde pinner holder løftemekanismen fast når gaffelen beveger seg. Bruk kabelen på 25 cm til A og to kabler på 35 cm til B og C. Den mellomstore motoren løfter gaffelen med to tannhjul med 12 tenner hver.
+Hver stor motor driver ett hjul. Kjør hjulene hver sin vei for å snu på stedet. Fire røde pinner holder løftemekanismen fast når gaffelen beveger seg. Den mellomstore motoren løfter gaffelen med to tannhjul med 12 tenner hver.
 
 Det oppladbare batteriet passer best. Du lader det i den ferdige roboten, i kontakten under port 1 til 4. 6 AA-batterier passer også, men noen deler må av når du bytter dem.
 
@@ -26,7 +26,7 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Tegnet på nytt a
 
 **RU**
 
-Каждый большой мотор вращает одно колесо. Вращайте колёса в разные стороны для разворота на месте. Четыре красных штифта удерживают подъёмник на месте при движении вилки. Для A возьмите кабель 25 см, для B и C два кабеля по 35 см. Средний мотор поднимает вилку через две шестерни по 12 зубьев.
+Каждый большой мотор вращает одно колесо. Вращайте колёса в разные стороны для разворота на месте. Четыре красных штифта удерживают подъёмник на месте при движении вилки. Средний мотор поднимает вилку через две шестерни по 12 зубьев.
 
 Лучше всего подходит аккумулятор. Его можно заряжать прямо в роботе через гнездо под портами 1–4. 6 батареек AA тоже подходят, но для их замены придётся снять несколько деталей.
 
@@ -34,7 +34,7 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Перерисо�
 
 **DE**
 
-Jeder große Motor treibt ein Rad an. Drehe die Räder gegenläufig, um auf der Stelle zu wenden. Vier rote Stifte halten den Heber fest, wenn sich die Gabel bewegt. Nimm das 25 cm lange Kabel für A und zwei 35 cm lange Kabel für B und C. Der mittlere Motor hebt die Gabel über zwei Zahnräder mit je 12 Zähnen.
+Jeder große Motor treibt ein Rad an. Drehe die Räder gegenläufig, um auf der Stelle zu wenden. Vier rote Stifte halten den Heber fest, wenn sich die Gabel bewegt. Der mittlere Motor hebt die Gabel über zwei Zahnräder mit je 12 Zähnen.
 
 Am besten passt der Akku. Du lädst ihn im fertigen Roboter, die Buchse liegt unter den Anschlüssen 1 bis 4. 6 AA-Batterien passen auch, aber zum Wechseln müssen einige Teile ab.
 
@@ -1282,19 +1282,23 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **EN**
 
-1. Slide the wheel on from outside with the spokes facing you. Leave a turning gap.
+1. Slide the wheel on from outside with the spokes facing you, until the hub almost touches the beam.
+2. About one hole of the axle sticks out past the tyre.
 
 **NB**
 
-1. Skyv hjulet på utenfra med eikene mot deg. La hjulet gå fritt.
+1. Skyv hjulet på utenfra med eikene mot deg, til navet nesten berører bjelken.
+2. Akselen stikker omtrent ett hull ut forbi dekket.
 
 **RU**
 
-1. Наденьте колесо снаружи спицами к себе. Оставьте зазор для вращения.
+1. Наденьте колесо снаружи спицами к себе так, чтобы ступица почти касалась балки.
+2. Ось выступает за шину примерно на одно отверстие.
 
 **DE**
 
-1. Schiebe das Rad von außen mit den Speichen zu dir auf. Lass etwas Spiel.
+1. Schiebe das Rad von außen mit den Speichen zu dir auf, bis die Nabe den Träger fast berührt.
+2. Die Achse steht etwa ein Loch weit über den Reifen hinaus.
 
 ### 57
 
@@ -1302,21 +1306,23 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 ![57](guide/57.webp)
 
+![57](guide/57-d.webp)
+
 **EN**
 
-1. Press the white tip onto the axle. Spin the wheel to check the gap.
+1. Press the white tip onto the axle, right up to the hub. Spin the wheel to check that it does not rub on the beam.
 
 **NB**
 
-1. Trykk den hvite spissen på akselen. Drei hjulet for å sjekke klaringen.
+1. Trykk den hvite spissen på akselen, helt inntil navet. Drei hjulet og sjekk at det ikke gnisser mot bjelken.
 
 **RU**
 
-1. Наденьте белый наконечник на ось. Прокрутите колесо и проверьте зазор.
+1. Наденьте белый наконечник на ось вплотную к ступице. Прокрутите колесо и проверьте, что оно не трётся о балку.
 
 **DE**
 
-1. Drücke die weiße Spitze auf die Achse. Drehe das Rad und prüfe den Abstand.
+1. Drücke die weiße Spitze auf die Achse, bis an die Nabe. Drehe das Rad und prüfe, dass es nicht am Träger schleift.
 
 ### 58
 
@@ -1390,19 +1396,23 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **EN**
 
-1. Slide the wheel on from outside with the spokes facing you. Leave a turning gap.
+1. Slide the wheel on from outside with the spokes facing you, until the hub almost touches the beam.
+2. About one hole of the axle sticks out past the tyre.
 
 **NB**
 
-1. Skyv hjulet på utenfra med eikene mot deg. La hjulet gå fritt.
+1. Skyv hjulet på utenfra med eikene mot deg, til navet nesten berører bjelken.
+2. Akselen stikker omtrent ett hull ut forbi dekket.
 
 **RU**
 
-1. Наденьте колесо снаружи спицами к себе. Оставьте зазор для вращения.
+1. Наденьте колесо снаружи спицами к себе так, чтобы ступица почти касалась балки.
+2. Ось выступает за шину примерно на одно отверстие.
 
 **DE**
 
-1. Schiebe das Rad von außen mit den Speichen zu dir auf. Lass etwas Spiel.
+1. Schiebe das Rad von außen mit den Speichen zu dir auf, bis die Nabe den Träger fast berührt.
+2. Die Achse steht etwa ein Loch weit über den Reifen hinaus.
 
 ### 62
 
@@ -1410,21 +1420,23 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 ![62](guide/62.webp)
 
+![62](guide/62-d.webp)
+
 **EN**
 
-1. Press the white tip onto the axle. Spin the wheel to check the gap.
+1. Press the white tip onto the axle, right up to the hub. Spin the wheel to check that it does not rub on the beam.
 
 **NB**
 
-1. Trykk den hvite spissen på akselen. Drei hjulet for å sjekke klaringen.
+1. Trykk den hvite spissen på akselen, helt inntil navet. Drei hjulet og sjekk at det ikke gnisser mot bjelken.
 
 **RU**
 
-1. Наденьте белый наконечник на ось. Прокрутите колесо и проверьте зазор.
+1. Наденьте белый наконечник на ось вплотную к ступице. Прокрутите колесо и проверьте, что оно не трётся о балку.
 
 **DE**
 
-1. Drücke die weiße Spitze auf die Achse. Drehe das Rad und prüfe den Abstand.
+1. Drücke die weiße Spitze auf die Achse, bis an die Nabe. Drehe das Rad und prüfe, dass es nicht am Träger schleift.
 
 ### 63
 
@@ -1486,7 +1498,7 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **NB**
 
-1. Bruk et konisk tannhjul med 12 tenner i stedet for knotthjulet. Skyv det inntil navet.
+1. Bruk et konisk tannhjul med 12 tenner i stedet for knasthjulet. Skyv det inntil navet.
 
 **RU**
 
@@ -2076,7 +2088,7 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **EN**
 
-1. Plug a 25 cm lead into the medium motor first. Guide its loose end through the frame with the motor.
+1. Plug a 25 cm cable into the medium motor first. Guide its loose end through the frame with the motor.
 2. Hold the lift until step 92.
 
 **NB**
@@ -2127,18 +2139,22 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 **EN**
 
 1. Bring the 25 cm cable out on the left and click it into A. Turn the fork by hand and check the cable stays clear.
+2. Left and right are as seen from behind, looking towards the fork.
 
 **NB**
 
 1. Før kabelen på 25 cm ut til venstre og klikk den i A. Drei gaffelen for hånd og sjekk at kabelen går fritt.
+2. Venstre og høyre er sett bakfra, mot gaffelen.
 
 **RU**
 
 1. Выведите кабель 25 см слева и вставьте в A. Поверните вилку рукой и проверьте зазор до кабеля.
+2. Лево и право указаны, если смотреть сзади в сторону вилки.
 
 **DE**
 
 1. Führe das 25 cm lange Kabel links heraus und stecke es in A. Drehe die Gabel von Hand und prüfe den Abstand zum Kabel.
+2. Links und rechts gelten von hinten gesehen, mit Blick zur Gabel.
 
 ### 94
 
@@ -2188,7 +2204,7 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 1. Connect the right motor to C with a 35 cm cable.
 2. Keep the loop close to the EV3 above the tyre.
-3. Move the fork slowly by hand through its full travel. Keep all leads clear of the fork and wheels.
+3. Move the fork slowly by hand through its full travel. Keep all cables clear of the fork and wheels.
 
 **NB**
 
@@ -2216,7 +2232,7 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **EN**
 
-1. Switch off the EV3. Press each latch and unplug the leads at the EV3.
+1. Switch off the EV3. Press each latch and unplug the cables at the EV3.
 
 **NB**
 
@@ -2236,7 +2252,7 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **EN**
 
-1. The leads are hidden here and in the next step. Move the loose ends aside.
+1. The cables are hidden here and in the next step. Move the loose ends aside.
 2. Pull each black side brace straight out with its two upper pins. Leave both wheels on.
 
 **NB**
@@ -2247,7 +2263,7 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 **RU**
 
 1. Здесь и на следующем рисунке кабели не показаны. Отведите свободные концы в сторону.
-2. Снимите боковые опоры с двумя верхними штифтами. Оба колеса оставьте на месте.
+2. Снимите боковые опоры прямо в стороны вместе с двумя верхними штифтами. Оба колеса оставьте на месте.
 
 **DE**
 
@@ -2268,7 +2284,7 @@ Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neu gezeichnet vo
 
 **RU**
 
-1. Поднимите блок EV3 с четырёх штифтов.
+1. Поднимите блок EV3 прямо вверх с четырёх штифтов.
 
 **DE**
 
