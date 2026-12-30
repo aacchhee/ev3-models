@@ -24,6 +24,9 @@ def lesson(robot: ClassroomRobot):
 
     # Begin at the first click, arm down, empty chute. Back stops the EV3.
     # Keep the same origin throughout both batches, including after each click.
+    if BELT == FEEDER or HOME == SCANNER:
+        robot.write("Check ports", 1)
+        robot.stop("exit program")
     robot.reset_degrees(BELT)
     robot.reset_degrees(FEEDER)
     for batch in range(2):
