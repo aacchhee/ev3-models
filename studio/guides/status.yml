@@ -97,6 +97,10 @@ ev3ram-never-ending-game-core:
   colour: red
   text: ["Draft. Build without power. Do not operate until the assembly and cable paths have been checked.", "Utkast. Bygg uten strøm. Ikke start før montering og kabelføring er kontrollert.", "Черновик. Собирайте без питания. До проверки сборки и проводов не включайте.", "Entwurf. Stromlos bauen. Erst nach Prüfung von Aufbau und Kabelwegen betreiben."]
   models: [ev3ram-never-ending-game-core]
+low-tower-crane:
+  colour: red
+  text: ["Our own design, checked in CAD, not built yet. Try the arm empty first.", "Vår egen modell, kontrollert i CAD, ennå ikke bygd. Prøv armen uten last først.", "Наша разработка, проверена в САПР, ещё не собрана. Сначала проверьте стрелу без груза.", "Unser eigener Entwurf, im CAD geprüft, noch nicht gebaut. Teste den Arm zuerst ohne Last."]
+  models: [low-tower-crane]
 six-foot-crawler:
   colour: red
   text: ["Our own design, checked in CAD, not built yet. Check both foot cycles by hand.", "Vår egen modell, kontrollert i CAD, ennå ikke bygd. Sjekk begge sider for hånd.", "Наша разработка, проверена в САПР, ещё не собрана. Проверьте обе стороны вручную.", "Unser eigener Entwurf, im CAD geprüft, noch nicht gebaut. Prüfe beide Seiten von Hand."]

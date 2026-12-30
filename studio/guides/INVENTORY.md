@@ -40,6 +40,7 @@
 | [HOMI3](../../robots/homi3) | [Markus Böge](https://ev3lessons.com/RobotDesigns/instructions/HOMI.pdf) | `homi3` |
 | [I'm Possible Too](../../robots/im-possible-too) | [Stu Nicholls](https://ev3lessons.com/RobotDesigns/instructions/impossible-too.pdf) | `im-possible-too` |
 | [KRAZ3](../../robots/kraz3) | [Marc-André Bazergui](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf) | `kraz3` |
+| [Low Tower Crane](../../robots/low-tower-crane) | Brick Studio · [Fllcasts](https://www.fllcasts.com/materials/576-cron-lego-mindstorms-ev3-crane) | `low-tower-crane` |
 | [MR. B3AM](../../robots/mr-b3am) | [Kenneth R. Madsen](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf) · [YouTube](https://www.youtube.com/watch?v=cHqcVDHtjHk) | `mr-b3am` |
 | [NXT Camp Bot](../../robots/nxt-camp-bot) | [Sam Last](https://ev3lessons.com/RobotDesigns/instructions/campbotNXT.lxf) | `nxt-camp-bot` |
 | [NXT Driving Base](../../robots/nxt-driving-base) | [Muhannad Al-Khodari](https://ev3lessons.com/RobotDesigns/instructions/NXTBase.pdf) | `nxt-driving-base` |

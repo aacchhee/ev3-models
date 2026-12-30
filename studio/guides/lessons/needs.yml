@@ -581,6 +581,13 @@ ev3ram-radar:
   details:
     - ["Fit the rechargeable battery first. Six AA batteries also fit.", "Sett først i det oppladbare batteriet. Det er også plass til seks AA-batterier.", "Сначала установите аккумулятор. Подойдут и шесть батареек AA.", "Setze zuerst den Akku ein. Sechs AA-Batterien passen auch."]
     - ["The original from the Home Set has side panels. This version uses only the Core Set and has none.", "Originalen fra Home-settet har sidepaneler. Denne versjonen bruker bare Grunnsettet og har ingen.", "У оригинала из домашнего набора есть боковые панели. Эта версия собирается только из базового набора, и панелей в ней нет.", "Das Original aus dem Home-Set hat Seitenverkleidungen. Diese Version braucht nur das Basis-Set und hat keine."]
+low-tower-crane:
+  base:
+    - ["Core Set 45544", "Grunnsett 45544", "Базовый набор 45544", "Grundset 45544"]
+  cables:
+    - ["One 25 cm lead and one 35 cm lead. Both are black.", "Én kabel på 25 cm og én på 35 cm. Begge er svarte.", "Чёрные кабели 25 см и 35 см, по одному.", "Ein 25-cm-Kabel und ein 35-cm-Kabel, beide schwarz."]
+  materials:
+    - ["Tiny empty paper cup with a paper handle, up to 4 g. A low box about 5 cm high.", "Liten tom pappkopp med papirhank, høyst 4 g. En eske på omtrent 5 cm.", "Пустой бумажный стаканчик с бумажной ручкой до 4 г. Коробка высотой около 5 см.", "Kleiner leerer Pappbecher mit Papierhenkel, höchstens 4 g. Schachtel von etwa 5 cm Höhe."]
 six-foot-crawler:
   base:
     - ["Core Set 45544", "Grunnsett 45544", "Базовый набор 45544", "Basis-Set 45544"]

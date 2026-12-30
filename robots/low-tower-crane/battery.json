@@ -1,0 +1,20 @@
+{
+  "power": [
+    "Switch off and support the crane on its side to charge from below. Pull the pack or the AA lid out of the open back between the wheels and the feet.",
+    "Slå av og støtt kranen på siden for å lade nedenfra. Ta ut batteripakken eller AA-dekselet bak, mellom hjulene og føttene.",
+    "Выключите кран и положите на бок на опору для зарядки снизу. Выньте аккумулятор или крышку AA сзади между колёсами и опорами.",
+    "Schalte den Kran aus und stütze ihn zum Laden von unten auf der Seite ab. Ziehe Akku oder AA-Deckel hinten zwischen Rädern und Füßen heraus."
+  ],
+  "steps": [
+    {
+      "id": "open-back",
+      "text": [
+        "Switch off and unplug both leads at the EV3. Keep the arm level and move the loops aside.\nRelease the catches and pull the battery or AA lid straight out of the back.\nRefit it and reconnect D and A.",
+        "Slå av og koble begge kablene fra EV3. Hold armen vannrett og flytt løkkene til side.\nLøsne låsene og trekk batteriet eller AA-dekselet rett ut bak.\nSett det tilbake og koble til D og A.",
+        "Выключите питание и отсоедините оба кабеля от EV3. Держите стрелу горизонтально и отведите провода в сторону.\nОсвободите защёлки и выньте аккумулятор или крышку AA прямо назад.\nУстановите обратно и подключите D и A.",
+        "Schalte aus und ziehe beide Kabel am EV3 ab. Halte den Arm waagerecht und lege die Kabel zur Seite.\nLöse die Rasten und ziehe Akku oder AA-Deckel gerade nach hinten heraus.\nSetze ihn wieder ein und schließe D und A an."
+      ],
+      "image": "guide/74.webp"
+    }
+  ]
+}

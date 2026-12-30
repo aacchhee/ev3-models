@@ -1,131 +1,250 @@
 0 Low Tower Crane
 0 Name: model.ldr
 0 Author: Brick Studio
-0 // Model inspired by Fllcasts.
-0 // You need sets 45544 and 45560 and two 25 cm cables. Put the battery into the EV3. Stand the EV3 upright, screen towards you, ports A–D on top. Left and right are as you see them now.
+0 // Model inspired by FLLCasts
+0 !BRICKSTUDIO ID 1
 1 15 0 -150 0 -1 0 0 0 0 -1 0 -1 0 95646c01.dat
 0 STEP
-0 // Near the bottom of each side are three holes above each other. Push a black pin into the two lower ones on both sides.
-1 0 90 -70 0 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 90 -90 0 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -90 -70 0 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -90 -90 0 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 3
+1 0 90 -110 0 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 2
+1 1 100 -70 0 1 0 0 0 1 0 0 0 1 6558.dat
 0 STEP
-0 // Press a grey L beam onto the pins on each side with the two end holes of its long arm. The short arm is at the bottom and points to the front.
-1 71 100 -90 0 0 1 0 0 0 1 1 0 0 32526.dat
-1 71 -100 -90 0 0 1 0 0 0 1 1 0 0 32526.dat
+0 !BRICKSTUDIO ID 6
+1 71 100 -90 40 0 1 0 0 0 1 1 0 0 64179.dat
 0 STEP
-0 // On each side, push black pins from outside into the first and the last hole of the short arm.
-1 0 110 -10 0 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 110 -10 40 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -110 -10 0 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -110 -10 40 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 91
+1 0 110 -30 0 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // Press a white 15L beam onto the pins on each side as a foot. Count from the back. Use holes 8 and 10.
-1 15 120 -10 0 0 1 0 1 0 0 0 0 -1 32278.dat
-1 15 -120 -10 0 0 1 0 1 0 0 0 0 -1 32278.dat
+0 !BRICKSTUDIO ID 90
+1 71 120 -50 0 0 1 0 0 0 1 1 0 0 32316.dat
 0 STEP
-0 // Near the top of the left side are three holes above each other. Push the short end of a long blue pin into the upper and the lower one. Slide a black 3L beam onto both pins, tight against the EV3.
-1 1 100 -230 0 1 0 0 0 1 0 0 0 1 6558.dat
-1 1 100 -190 0 1 0 0 0 1 0 0 0 1 6558.dat
-1 0 100 -210 0 0 1 0 0 0 1 1 0 0 32523.dat
+0 !BRICKSTUDIO ID 94
+1 0 110 -30 80 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 95
+1 0 110 -70 80 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // Hold the large motor upright, red hub on top, flat face to the front. Press it onto the two blue pins. Its cross hole is between them.
-1 15 140 -370 0 1 0 0 0 0 -1 0 1 0 95658.dat
+0 !BRICKSTUDIO ID 93
+1 71 120 -50 80 0 1 0 0 0 1 1 0 0 32316.dat
 0 STEP
-0 // Look from behind. The socket of the large motor points down. Connect it to port A with a 25 cm cable. Lead the cable up behind the EV3.
+0 !BRICKSTUDIO ID 8
+1 0 130 -10 0 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 9
+1 0 130 -10 80 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // Build the arm on the table as two mirrored halves. Take two white 15L beams. Push black pins into holes 1, 3, 13 and 15 of each, on the sides that face each other.
-1 15 180 -370 0 0 1 0 1 0 0 0 0 -1 32278.dat
-1 15 100 -370 0 0 1 0 1 0 0 0 0 -1 32278.dat
-1 0 170 -370 -140 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 170 -370 -100 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 170 -370 100 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 170 -370 140 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 110 -370 -140 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 110 -370 -100 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 110 -370 100 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 110 -370 140 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 12
+1 15 140 -10 0 0 1 0 1 0 0 0 0 -1 32278.dat
 0 STEP
-0 // Press a grey 9L beam onto the pins in holes 1 and 3 of each white beam. Use holes 7 and 9 of the grey beam, counted from its free end.
-1 71 160 -370 -180 0 1 0 1 0 0 0 0 -1 40490.dat
-1 71 120 -370 -180 0 1 0 1 0 0 0 0 -1 40490.dat
+0 !BRICKSTUDIO ID 5
+1 0 -90 -110 0 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 4
+1 1 -100 -70 0 -1 0 0 0 1 0 0 0 -1 6558.dat
 0 STEP
-0 // Press a grey 13L beam onto the pins in holes 13 and 15 of each white beam. Use holes 1 and 3 of the grey beam. The ends with the 13L beams are the front.
-1 71 160 -370 220 0 1 0 1 0 0 0 0 -1 41239.dat
-1 71 120 -370 220 0 1 0 1 0 0 0 0 -1 41239.dat
+0 !BRICKSTUDIO ID 7
+1 71 -100 -90 40 0 1 0 0 0 1 1 0 0 64179.dat
 0 STEP
-0 // Turn to the other side of the grey 13L beams, where the white beams are. Count from the back. Push black pins into holes 7, 9, 10 and 12.
-1 0 170 -370 220 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 170 -370 260 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 170 -370 280 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 170 -370 320 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 110 -370 220 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 110 -370 260 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 110 -370 280 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 110 -370 320 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 97
+1 0 -110 -30 0 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // Press two white L beams onto these pins on each half. One corner goes onto hole 7, the other corner onto hole 12. The short arms point to each other, the long arms point down.
-1 15 180 -290 220 0 -1 0 0 0 -1 1 0 0 32526.dat
-1 15 180 -290 320 0 1 0 0 0 -1 -1 0 0 32526.dat
-1 15 100 -290 220 0 -1 0 0 0 -1 1 0 0 32526.dat
-1 15 100 -290 320 0 1 0 0 0 -1 -1 0 0 32526.dat
+0 !BRICKSTUDIO ID 96
+1 71 -120 -50 0 0 1 0 0 0 1 1 0 0 32316.dat
 0 STEP
-0 // On each half take the rear white L beam. Count down from its corner. Push black pins from the grey side into the first and the fourth hole below the corner.
-1 0 170 -350 220 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 170 -290 220 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 110 -350 220 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 110 -290 220 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 100
+1 0 -110 -30 80 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 101
+1 0 -110 -70 80 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // Press a grey L beam onto these two pins on each half. The short arm is at the bottom and points to the front.
-1 71 160 -350 220 0 1 0 0 0 1 1 0 0 32526.dat
-1 71 120 -350 220 0 1 0 0 0 1 1 0 0 32526.dat
+0 !BRICKSTUDIO ID 99
+1 71 -120 -50 80 0 1 0 0 0 1 1 0 0 32316.dat
 0 STEP
-0 // Turn the red hub until two round holes are level with the cross. Push black pins into these two holes on each side.
-1 0 170 -370 -20 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 170 -370 20 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 110 -370 -20 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 110 -370 20 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 10
+1 0 -130 -10 0 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 11
+1 0 -130 -10 80 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // Press one arm half onto each side of the hub. Use holes 7 and 9 of the white beam, counted from the back. Hold the arm level while you build on.
+0 !BRICKSTUDIO ID 13
+1 15 -140 -10 0 0 1 0 1 0 0 0 0 -1 32278.dat
 0 STEP
-0 // Go to the back. Push a black 12L axle through the end holes of the grey beams. Between them it goes through a grey bush. Slide one more bush onto each side, tight against the beams.
-1 0 140 -370 -260 1 0 0 0 1 0 0 0 1 3708.dat
-1 71 140 -370 -260 0 0 -1 0 1 0 1 0 0 3713.dat
-1 71 180 -370 -260 0 0 -1 0 1 0 1 0 0 3713.dat
-1 71 100 -370 -260 0 0 -1 0 1 0 1 0 0 3713.dat
+0 !BRICKSTUDIO ID 14
+1 1 -100 -230 0 -1 0 0 0 1 0 0 0 -1 6558.dat
+0 !BRICKSTUDIO ID 15
+1 1 -100 -190 0 -1 0 0 0 1 0 0 0 -1 6558.dat
 0 STEP
-0 // Take two rims and two tyres. Pull a tyre onto each rim.
-1 71 210 -370 -260 0 0 1 0 1 0 -1 0 0 56908.dat
-1 71 70 -370 -260 0 0 -1 0 1 0 1 0 0 56908.dat
-1 0 210 -370 -260 0 0 1 0 1 0 -1 0 0 41897.dat
-1 0 70 -370 -260 0 0 -1 0 1 0 1 0 0 41897.dat
+0 !BRICKSTUDIO ID 16
+1 0 -100 -210 0 0 1 0 0 0 1 1 0 0 32523.dat
 0 STEP
-0 // Slide a wheel onto each end of the axle. The round tube in the middle of the rim points outwards. Push a grey bush on after it, so that the wheel cannot slide off. The two wheels balance the gripper.
-1 71 240 -370 -260 0 0 -1 0 1 0 1 0 0 3713.dat
-1 71 40 -370 -260 0 0 -1 0 1 0 1 0 0 3713.dat
+0 !BRICKSTUDIO ID 17
+1 15 -140 -370 0 1 0 0 0 0 -1 0 1 0 95658.dat
 0 STEP
-0 // Look at the screen. On the right front L beam, push black pins from the right into the second and the fourth hole below the corner. Press the medium motor onto them, in front of the EV3.
-1 0 90 -330 320 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 90 -290 320 1 0 0 0 1 0 0 0 1 2780.dat
-1 15 90 -310 320 0 0 -1 -1 0 0 0 1 0 99455.dat
+0 !BRICKSTUDIO ID 50
+1 0 -110 -370 -20 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 51
+1 0 -110 -370 20 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // Connect the medium motor to port D with the other 25 cm cable. Leave a loose loop so that the arm can move.
+0 !BRICKSTUDIO ID 52
+1 0 -170 -370 -20 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 53
+1 0 -170 -370 20 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // Build the moving gripper half on the table. Push two long blue pins, long end first, through holes 2 and 3 of a red 3L beam. Push them on into the short arm of a red L beam.
-1 4 160 -310 320 0 -1 0 0 0 1 -1 0 0 32140.dat
-1 4 140 -250 300 0 1 0 1 0 0 0 0 -1 32523.dat
-1 1 140 -250 300 1 0 0 0 1 0 0 0 1 6558.dat
-1 1 140 -250 320 1 0 0 0 1 0 0 0 1 6558.dat
+0 !BRICKSTUDIO ID 18
+1 15 -100 -370 0 0 1 0 1 0 0 0 0 -1 32278.dat
 0 STEP
-0 // Press a second red L beam onto the short ends of the pins. The long arms stand side by side. Both cross holes are at the top.
-1 4 120 -310 320 0 -1 0 0 0 1 -1 0 0 32140.dat
+0 !BRICKSTUDIO ID 20
+1 0 -110 -370 -140 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 21
+1 0 -110 -370 -100 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // Push a grey bush flush onto the end of a grey 7L axle.
-1 71 140 -310 320 1 0 0 0 1 0 0 0 1 44294.dat
-1 71 200 -310 320 0 0 -1 0 1 0 1 0 0 3713.dat
+0 !BRICKSTUDIO ID 28
+1 71 -120 -370 -180 0 1 0 1 0 0 0 0 -1 40490.dat
 0 STEP
-0 // Hold the red gripper between the front L beams, short arms to the back, a grey bush between its cross holes. Push the axle from the left through everything. Turn the gripper a little until the axle slides into the red hub of the motor.
-1 71 140 -310 320 0 0 -1 0 1 0 1 0 0 3713.dat
+0 !BRICKSTUDIO ID 22
+1 0 -110 -370 100 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 23
+1 0 -110 -370 140 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // Swing the gripper open to the front and back by hand. Move the arm up and down. Both must move freely and no cable may be pulled tight.
+0 !BRICKSTUDIO ID 30
+1 71 -120 -370 220 0 1 0 1 0 0 0 0 -1 41239.dat
+0 STEP
+0 !BRICKSTUDIO ID 32
+1 0 -110 -370 220 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 33
+1 0 -110 -370 260 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 !BRICKSTUDIO ID 40
+1 15 -100 -290 220 0 -1 0 0 0 -1 1 0 0 32526.dat
+0 STEP
+0 !BRICKSTUDIO ID 34
+1 0 -110 -370 280 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 35
+1 0 -110 -370 320 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 !BRICKSTUDIO ID 41
+1 15 -100 -290 320 0 1 0 0 0 -1 -1 0 0 32526.dat
+0 STEP
+0 !BRICKSTUDIO ID 44
+1 0 -110 -350 220 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 45
+1 0 -110 -290 220 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 !BRICKSTUDIO ID 48
+1 71 -120 -350 220 0 1 0 0 0 1 1 0 0 32526.dat
+0 STEP
+0 !BRICKSTUDIO ID 76
+1 1 -140 -270 240 -1 0 0 0 1 0 0 0 -1 6558.dat
+0 !BRICKSTUDIO ID 77
+1 1 -140 -270 260 -1 0 0 0 1 0 0 0 -1 6558.dat
+0 STEP
+0 !BRICKSTUDIO ID 75
+1 2 -140 -270 240 0 1 0 1 0 0 0 0 -1 32523.dat
+0 STEP
+0 STEP
+0 !BRICKSTUDIO ID 54
+1 0 -140 -370 -260 1 0 0 0 1 0 0 0 1 3708.dat
+0 STEP
+0 !BRICKSTUDIO ID 55
+1 71 -140 -370 -260 0 0 -1 0 1 0 1 0 0 3713.dat
+0 STEP
+0 !BRICKSTUDIO ID 19
+1 15 -180 -370 0 0 1 0 1 0 0 0 0 -1 32278.dat
+0 STEP
+0 !BRICKSTUDIO ID 24
+1 0 -170 -370 -140 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 25
+1 0 -170 -370 -100 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 !BRICKSTUDIO ID 29
+1 71 -160 -370 -180 0 1 0 1 0 0 0 0 -1 40490.dat
+0 STEP
+0 !BRICKSTUDIO ID 26
+1 0 -170 -370 100 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 27
+1 0 -170 -370 140 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 !BRICKSTUDIO ID 31
+1 71 -160 -370 220 0 1 0 1 0 0 0 0 -1 41239.dat
+0 STEP
+0 !BRICKSTUDIO ID 36
+1 0 -170 -370 220 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 37
+1 0 -170 -370 260 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 !BRICKSTUDIO ID 42
+1 15 -180 -290 220 0 -1 0 0 0 -1 1 0 0 32526.dat
+0 STEP
+0 !BRICKSTUDIO ID 38
+1 0 -170 -370 280 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 39
+1 0 -170 -370 320 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 !BRICKSTUDIO ID 43
+1 15 -180 -290 320 0 1 0 0 0 -1 -1 0 0 32526.dat
+0 STEP
+0 !BRICKSTUDIO ID 46
+1 0 -170 -350 220 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 47
+1 0 -170 -290 220 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 !BRICKSTUDIO ID 49
+1 71 -160 -350 220 0 1 0 0 0 1 1 0 0 32526.dat
+0 STEP
+0 STEP
+0 !BRICKSTUDIO ID 56
+1 71 -100 -370 -260 0 0 -1 0 1 0 1 0 0 3713.dat
+0 !BRICKSTUDIO ID 57
+1 71 -180 -370 -260 0 0 -1 0 1 0 1 0 0 3713.dat
+0 STEP
+0 !BRICKSTUDIO ID 58
+1 71 -70 -370 -260 0 0 1 0 1 0 -1 0 0 56908.dat
+0 STEP
+0 !BRICKSTUDIO ID 60
+1 0 -70 -370 -260 0 0 1 0 1 0 -1 0 0 41897.dat
+0 STEP
+0 STEP
+0 !BRICKSTUDIO ID 62
+1 71 -40 -370 -260 0 0 -1 0 1 0 1 0 0 3713.dat
+0 STEP
+0 !BRICKSTUDIO ID 59
+1 71 -210 -370 -260 0 0 -1 0 1 0 1 0 0 56908.dat
+0 STEP
+0 !BRICKSTUDIO ID 61
+1 0 -210 -370 -260 0 0 -1 0 1 0 1 0 0 41897.dat
+0 STEP
+0 STEP
+0 !BRICKSTUDIO ID 63
+1 71 -240 -370 -260 0 0 -1 0 1 0 1 0 0 3713.dat
+0 STEP
+0 !BRICKSTUDIO ID 64
+1 0 -90 -290 320 -1 0 0 0 -1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 65
+1 0 -90 -330 320 -1 0 0 0 -1 0 0 0 1 2780.dat
+0 STEP
+0 !BRICKSTUDIO ID 66
+1 15 -90 -310 320 0 0 1 1 0 0 0 1 0 99455.dat
+0 STEP
+0 !BRICKSTUDIO ID 68
+1 4 -140 -250 300 0 1 0 1 0 0 0 0 -1 32523.dat
+0 STEP
+0 !BRICKSTUDIO ID 69
+1 1 -140 -250 300 1 0 0 0 1 0 0 0 1 6558.dat
+0 !BRICKSTUDIO ID 70
+1 1 -140 -250 320 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 !BRICKSTUDIO ID 67
+1 4 -120 -310 320 0 -1 0 0 0 1 -1 0 0 32140.dat
+0 STEP
+0 !BRICKSTUDIO ID 71
+1 4 -160 -310 320 0 -1 0 0 0 1 -1 0 0 32140.dat
+0 STEP
+0 STEP
+0 !BRICKSTUDIO ID 74
+1 71 -140 -310 320 0 0 -1 0 1 0 1 0 0 3713.dat
+0 STEP
+0 !BRICKSTUDIO ID 72
+1 71 -140 -310 320 1 0 0 0 1 0 0 0 1 44294.dat
+0 STEP
+0 !BRICKSTUDIO ID 73
+1 71 -200 -310 320 0 0 1 0 -1 0 1 0 0 3713.dat
+0 STEP
+0 STEP
+0 STEP
+0 STEP
