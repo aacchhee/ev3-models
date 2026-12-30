@@ -340,6 +340,19 @@ h2{font-size:1.2rem;margin:0}
 html:not(.side) #portrait .portrait>img{height:auto;min-height:8rem;max-height:var(--lead)}
 #portrait .portrait .cutout{max-width:min(calc(var(--lead) * var(--ratio)),calc(var(--natural) * 2.5))}
 #aboutText>*{margin:0 0 .8rem}
+#printGuide{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;font-weight:600;color:#125a51;border-color:#91c9bc}
+#printGuide:hover{background:#eef8f6}
+#printOptions{width:min(30rem,94vw);max-width:94vw;max-height:92dvh;border:1px solid #cbd4e3;border-radius:1rem;padding:1.25rem;color:inherit}
+#printOptions::backdrop{background:#11254470}
+#printOptions h2{font-size:1.2rem;margin:0}
+#printOptions .bar{justify-content:flex-end}
+.printRange{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(11rem,100%),1fr));gap:.6rem}
+.printRange label{min-width:0;font-weight:600}
+.printRange select{display:block;width:100%;margin-top:.25rem;font-weight:400}
+#printStatus{font-variant-numeric:tabular-nums}
+#preparePrint{background:#8be6cf;border-color:#8be6cf;color:#103a33;font-weight:650}
+#preparePrint:hover{background:#b3ffed}
+:root:not(.narrow-guide) #printOptions{zoom:calc(1 / var(--zoom))}
 #summary{font-size:1.15rem;line-height:1.4;max-width:58ch}
 #facts{display:flex;flex-wrap:wrap;gap:.2rem 1rem;color:#37516a;font-size:.95rem}
 #abilities h2{font-size:1.1rem}
@@ -741,10 +754,20 @@ h2+.grid{margin-top:0}
 #printSheet{display:none}
 @media print{
   @page{margin:10mm}
+  @page guideA4{size:A4 portrait;margin:10mm}
+  #printSheet.printBook{display:block;page:guideA4}
+  #printSheet.printLeaf{display:flex}
+  /* Keep the parts tray and its drawing together. Leave 1 mm for page rounding. */
+  .printBook .printLeaf{height:276mm;min-height:0;overflow:hidden;break-inside:avoid;break-after:page}
+  .printBook :is(.printMain,.printFigure,.printPicture){min-height:0}
+  .printBook :is(.printMain,.printFigure){flex:1 1 0}
+  .printBook :is(.printWords,.printCredits){flex:none}
+  .printBook .printFigure:empty{display:none}
+  .printBook .printLeaf:last-child{break-after:auto}
   html:root{overflow:visible;background:white}
   body{background:white}
   body:has(>#printSheet)>:not(#printSheet){display:none!important}
-  #printSheet{display:flex;flex-direction:column;gap:3mm;min-height:calc(100vh - 1mm);
+  .printLeaf{display:flex;flex-direction:column;gap:3mm;min-height:calc(100vh - 1mm);
     color:black;font-size:12pt;line-height:1.35;-webkit-print-color-adjust:exact;print-color-adjust:exact}
   #printSheet h1{margin:0;font-size:17pt;line-height:1.2}
   #printSheet h2{margin:0 0 1mm;font-size:13pt;letter-spacing:0}
@@ -778,7 +801,9 @@ h2+.grid{margin-top:0}
   .printDetails{display:flex;flex-wrap:wrap;justify-content:center;gap:4mm}
   #printSheet .printDetails>*{flex:1 1 60mm;min-width:0}
   #printSheet .insets{display:flex;justify-content:center;gap:4mm}
-  #printSheet .insets>span{flex:1 1 0;min-width:0}
+  #printSheet .insets>span{flex:1 1 0;min-width:0;display:flex;align-items:flex-start}
+  #printSheet .insets strong{position:static}
+  #printSheet .insets img{min-width:0}
   #printSheet .printDetails img{width:100%;height:42mm;max-height:none;object-fit:contain}
   .printWords:empty{display:none}
   #printSheet p:has(>.mark){display:flex;flex-wrap:wrap;gap:0 3mm}
@@ -792,13 +817,13 @@ h2+.grid{margin-top:0}
   .printCredits{padding-top:1.5mm;border-top:1px solid #777;font-size:8pt;line-height:1.35;break-inside:avoid}
 }
 @media print and (orientation:landscape){
-  .printMain{flex-direction:row;gap:6mm}
-  .printFigure{flex:2 1 0}
-  .printWords{flex:1 1 0;min-width:0}
+  #printSheet.printLeaf .printMain{flex-direction:row;gap:6mm}
+  #printSheet.printLeaf .printFigure{flex:2 1 0}
+  #printSheet.printLeaf .printWords{flex:1 1 0;min-width:0}
   /* Long notes need the width, so that the credits below stay on the same sheet. */
-  .printMain:has(.printNotes)>.printFigure{flex-grow:1}
-  .printMain:has(.printNotes)>.printWords{flex-grow:1.6}
-  .printNotes{font-size:9.5pt}
-  .printPicture{min-height:34vh}
-  #printSheet .printDetails img{height:32mm}
+  #printSheet.printLeaf .printMain:has(.printNotes)>.printFigure{flex-grow:1}
+  #printSheet.printLeaf .printMain:has(.printNotes)>.printWords{flex-grow:1.6}
+  #printSheet.printLeaf .printNotes{font-size:9.5pt}
+  #printSheet.printLeaf .printPicture{min-height:34vh}
+  #printSheet.printLeaf .printDetails img{height:32mm}
 }
