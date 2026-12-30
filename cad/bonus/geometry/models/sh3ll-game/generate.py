@@ -44,11 +44,12 @@ def drawing_options(enabled):
             pictures = super().picture(n, rows, off, eye, seated)
             for port, row, _, arrows, *_ in pictures:
                 row[1] = assemble.plan['cableColours'][port]
-                if off:
-                    # Leave room for each arrowhead beside the loose plug.
-                    space = .5 if port in 'ABC' else .34
+                if n in {assemble.number[k] for k in ('port-1', 'unplug-motors', 'restore-motors')}:
                     for line in arrows:
-                        line[1] = tuple(space*a + (1-space)*b for a, b in zip(*line))
+                        # Draw the insertion vector alongside the plug, clear of both its latch and label.
+                        start, end = np.asarray(line)
+                        shift = np.array([0, 0.8, -0.6]) * (-31 if port in 'BC' else -34)
+                        line[:] = [(start + shift + (start-end)*.22).tolist(), (end + shift + (start-end)*(.4 if not off else -.12)).tolist()]
             return pictures
 
     import sections
@@ -79,12 +80,35 @@ def drawing_options(enabled):
         return draw_section(Rim(), rows, detail, file, fields)
 
     sections.draw = cup
+    annotate = cables.annotate
+
+    def label_ports(file, tags):
+        # Scale labels to the actual projected pitch on this face, even beside a moving plug.
+        from PIL import Image, ImageDraw, ImageFont, PngImagePlugin
+        labels = [(name[5:], at) for name, at in tags if name.startswith('face-')]
+        annotate(file, [(name, at) for name, at in tags if not name.startswith('face-')])
+        if not labels:
+            return
+        image = Image.open(file)
+        info = PngImagePlugin.PngInfo()
+        for key, value in image.text.items():
+            info.add_text(key, value)
+        draw = ImageDraw.Draw(image)
+        gap = min(abs(b[0]-a[0]) for (_, a), (_, b) in zip(labels, labels[1:]))
+        size = round(min(45, gap*.68))
+        for name, (x, y) in labels:
+            font = ImageFont.truetype('DejaVuSans-Bold.ttf', round(size * (.85 if name == 'PC' else 1)))
+            draw.text((x, y), name, font=font, anchor='mm', fill='#1d3042', stroke_width=2, stroke_fill='white')
+        image.save(file, pnginfo=info)
+
     original = cables.Leads, bonus.Library
     try:
         cables.Leads, bonus.Library = Leads, Library
+        cables.annotate = label_ports
         yield
     finally:
         cables.Leads, bonus.Library = original
+        cables.annotate = annotate
         sections.draw = draw_section
 
 

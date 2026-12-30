@@ -207,7 +207,7 @@ def generate(robot, tmp, library, check, draft=None, only=()):
         n = int(re.match(r"\d+",label)[0])
         faint, vivid = [], []
         for prop,(step,colour,pos,_) in props.items():
-            if n >= step and starts[step-1] in order and not any(
+            if n >= step and source.get("PROP_ANCHOR", {}).get(prop, starts[step-1]) in order and not any(
                     prop in ids for since,until,ids in gone if since <= n <= until):
                 ways = [way for ids,way in pulls.get(label,[]) if prop in ids]
                 row = [prop,colour,[sum(v) for v in zip(pos,*ways)],[1,0,0,0,1,0,0,0,1]]
@@ -234,8 +234,19 @@ def generate(robot, tmp, library, check, draft=None, only=()):
             pid, colour, at, m = rows[order.index(brick)]
             spot = lambda x, y, z: [a+m[3*k]*x+m[3*k+1]*y+m[3*k+2]*z for k,a in enumerate(at)]
             rows = [["99141c01",*row[1:]] if i == brick else row for i,row in zip(order,rows)]
-            vivid.append(["99143",71,spot(0,90+way,0),m])
-            arrows += [(spot(side,96,z),spot(side,70+way,z)) for z in (-90,90)]
+            if swing := source.get("LID_SWING", {}).get(label):
+                # Pivot on the USB-side lugs. Positive opens the speaker side, negative closes it.
+                theta = math.radians(abs(swing))
+                c, s = math.cos(theta), math.sin(theta)
+                pose = [v for a,b,d in zip(m[::3],m[1::3],m[2::3]) for v in (a*c+b*s,b*c-a*s,d)]
+                vivid.append(["99143",71,spot(80*c-80,90+80*s,0),pose])
+                for z in (-85,85):
+                    arc = [spot(172*math.cos(theta*i/6)-80,90+172*math.sin(theta*i/6),z)
+                           for i in range(1,6)]
+                    arrows.append(arc if swing > 0 else arc[::-1])
+            else:
+                vivid.append(["99143",71,spot(0,90+way,0),m])
+                arrows += [(spot(side,96,z),spot(side,70+way,z)) for z in (-90,90)]
         cords = leads.picture(n, dict(zip(order,rows)), n in off, view) if leads and joints and wired else []
         for _,row,new,*_ in cords:
             (vivid if new or not prior else faint).append(row)
@@ -245,6 +256,7 @@ def generate(robot, tmp, library, check, draft=None, only=()):
             past = sum(tag[2] >= 0 for tag in tagged)
             # The finished robot in full colour stays free of letters. The small pictures beside it name the ports.
             tagged += [(*tag[:2], tag[2] if tag[2] < 0 else past+tag[2]) for tag in tags if prior or lines]
+        tagged.extend(source.get("TAGS", {}).get(label, []))
         marks = []
         # A step that takes parts off needs no marks: nothing goes into the holes.
         if joints and marked and n not in off and (not only or label in only or not draft):
