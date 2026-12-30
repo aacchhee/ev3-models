@@ -1,0 +1,128 @@
+step,page,parts_box,holes,note
+1,2,same,same,LEGO 1
+2,3,same,same,"LEGO 2, part 1 of 2"
+3,3,same,same,"LEGO 2, part 2 of 2"
+4,4,same,same,LEGO 3
+5,5,same,same,LEGO 4
+6,6,same,same,LEGO 5
+7,7,same,same,LEGO 6
+8,8,same,same,"LEGO 7, part 1 of 2"
+9,8,same,same,"LEGO 7, part 2 of 2"
+10,9,same,same,LEGO 8
+11,10,same,same,LEGO 9
+12,11,same,same,LEGO second wall 1
+13,12,same,same,LEGO second wall 2
+14,13,same,same,LEGO second wall 3
+15,14,same,same,LEGO second wall 4
+16,15,same,same,LEGO second wall 5
+17,16,same,same,LEGO 10
+18,17,same,same,LEGO 11
+19,18,same,same,"LEGO 12, part 1 of 2"
+20,18,same,same,"LEGO 12, part 2 of 2, small picture from below shows the pins"
+21,19,same,same,"LEGO 13, part 1 of 2"
+22,19,same,same,"LEGO 13, part 2 of 2"
+23,20,same,same,LEGO tray 1
+24,21,same,same,"LEGO tray 2, part 1 of 2"
+25,21,same,same,"LEGO tray 2, part 2 of 2"
+26,22,same,same,LEGO tray 3
+27,23,same,same,"LEGO tray 4, part 1 of 3"
+28,23,same,same,"LEGO tray 4, part 2 of 3"
+29,23,same,same,"LEGO tray 4, part 3 of 3"
+30,24,same,same,"LEGO tray 5, part 1 of 2"
+31,24,same,same,"LEGO tray 5, part 2 of 2"
+32,25,same,same,"LEGO tray 6, part 1 of 2"
+33,25,same,same,"LEGO tray 6, part 2 of 2"
+34,26,same,same,LEGO 14
+35,27,same,same,"LEGO 15, small picture shows the lever on the ball pin"
+36,28,same,same,LEGO inner foot 1
+37,29,same,same,LEGO inner foot 2
+38,30,same,same,LEGO inner foot 3
+39,31,same,same,"LEGO inner foot 4, part 1 of 2"
+40,31,same,same,"LEGO inner foot 4, part 2 of 2"
+41,32,same,same,LEGO inner foot 5
+42,33,same,same,LEGO 16
+43,34,same,same,LEGO sensor frame 1
+44,35,same,same,LEGO sensor frame 2
+45,36,same,same,"LEGO sensor frame 3, long blue pin was turned round in our model"
+46,37,same,same,LEGO sensor frame 4
+47,38,same,same,"LEGO sensor frame 5, part 1 of 2"
+48,38,same,same,"LEGO sensor frame 5, part 2 of 2"
+49,39,same,same,"LEGO sensor frame 6, part 1 of 4"
+50,39,same,same,"LEGO sensor frame 6, part 2 of 4"
+51,39,same,same,"LEGO sensor frame 6, part 3 of 4"
+52,39,same,same,"LEGO sensor frame 6, part 4 of 4"
+53,40,same,same,LEGO sensor frame 7
+54,41,same,same,LEGO sensor frame 8
+55,42,same,same,LEGO 17
+56,43,same,same,LEGO 18
+57,44,same,same,"LEGO 19, part 1 of 3"
+58,44,same,same,"LEGO 19, part 2 of 3"
+59,44,same,same,"LEGO 19, part 3 of 3"
+60,45,same,same,LEGO tower 1
+61,46,same,same,"LEGO tower 2, part 1 of 3"
+62,46,same,same,"LEGO tower 2, part 2 of 3"
+63,46,same,same,"LEGO tower 2, part 3 of 3"
+64,47,same,same,"LEGO tower 3, part 1 of 3"
+65,47,same,same,"LEGO tower 3, part 2 of 3"
+66,47,same,same,"LEGO tower 3, part 3 of 3"
+67,48,same,same,LEGO tower 4
+68,49,same,same,LEGO tower 5
+69,50,same,same,"LEGO tower 6, part 1 of 2"
+70,50,same,same,"LEGO tower 6, part 2 of 2"
+71,51,same,same,LEGO tower 7
+72,52,same,same,LEGO tower 8
+73,53,same,same,LEGO shaft 1
+74,54,same,same,LEGO shaft 2
+75,55,same and 1 half bush,same,"LEGO shaft 3, part 1 of 2, yellow half bush added, only the preview on p. 53 shows it"
+76,55,same,same,"LEGO shaft 3, part 2 of 2"
+77,56,same,same,"LEGO tower 9, part 1 of 2"
+78,56,same,same,"LEGO tower 9, part 2 of 2, text and test are ours"
+79,57,same,same,LEGO guard 1
+80,58,same,same,"LEGO guard 2, both long blue pins were turned round in our model"
+81,59,same,same,LEGO guard 3
+82,60,same,same,LEGO tower 10
+83,61,same,same,LEGO tower 11
+84,62,same,same,"LEGO tower 12, part 1 of 2"
+85,62,same,same,"LEGO tower 12, part 2 of 2"
+86,63,same,same,"LEGO tower 13, part 1 of 2"
+87,63,same,same,"LEGO tower 13, part 2 of 2"
+88,64,same,same,LEGO 20
+89,65,same,same,"LEGO 21, part 1 of 2"
+90,65,same,same,"LEGO 21, part 2 of 2"
+91,66,same,same,LEGO guide 1
+92,67,same,same,LEGO guide 2
+93,68,same,same,"LEGO guide 3, part 1 of 2"
+94,68,same,same,"LEGO guide 3, part 2 of 2"
+95,69,same,same,LEGO guide 4
+96,70,same,same,"LEGO 22, part 1 of 2, the lean past the tray is ours"
+97,70,same,same,"LEGO 22, part 2 of 2, small picture shows the last push"
+98,71,same,same,LEGO second guide 1
+99,72,same,same,LEGO second guide 2
+100,73,same,same,"LEGO second guide 3, part 1 of 2"
+101,73,same,same,"LEGO second guide 3, part 2 of 2"
+102,74,same,same,LEGO second guide 4
+103,75,same,same,LEGO 23
+104,76,same,same,"LEGO 24, part 1 of 2"
+105,76,same,same,"LEGO 24, part 2 of 2"
+106,77,same,same,"LEGO 25, part 1 of 2"
+107,77,same,same,"LEGO 25, part 2 of 2"
+108,78,same,same,LEGO outer foot 1
+109,79,same,same,"LEGO outer foot 2, part 1 of 2"
+110,79,same,same,"LEGO outer foot 2, part 2 of 2"
+111,80,same,same,LEGO outer foot 3
+112,81,same,same,"LEGO outer foot 4, part 1 of 2"
+113,81,same,same,"LEGO outer foot 4, part 2 of 2"
+114,82,same,same,"LEGO outer foot 5, part 1 of 2"
+115,82,same,same,"LEGO outer foot 5, part 2 of 2"
+116,83,same,same,LEGO 26
+117,84,same,same,"LEGO 27, part 1 of 2"
+118,84,same,same,"LEGO 27, part 2 of 2"
+119,85,same,same,Fit battery before mounting EV3
+120,87,same,same,Fit pins on loose EV3
+121,88,same,same,Fit panels before mounting to clear tray
+122,85,same,same,Place EV3 between rails
+123,85,same,same,Secure EV3
+124,86,same,same,Motor lead to A
+125,86,same,same,Colour sensor lead to 3
+126,88,same,same,Feed check
+127,88,same,same,Finished machine

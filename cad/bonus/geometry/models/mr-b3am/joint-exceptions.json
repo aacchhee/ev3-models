@@ -1,0 +1,38 @@
+[
+  {
+    "model": "mr-b3am/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      243,
+      249
+    ],
+    "reason": "The black pin runs straight through the round pin hole in the middle of the grey 87082 (PDF page 58). The checker reads the long axis of 87082 as solid, but this crossing is an open hole."
+  },
+  {
+    "model": "mr-b3am/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      268,
+      203
+    ],
+    "reason": "The long blue pin runs straight through the round pin hole in the middle of the grey 87082 (PDF page 65). The checker reads the long axis of 87082 as solid, but this crossing is an open hole."
+  },
+  {
+    "model": "mr-b3am/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      277,
+      272
+    ],
+    "reason": "The end of the 3L axle enters the hollow stop end of the red pin, as drawn on PDF pages 66–67. The red pin's bounding axis spans the hollow end."
+  },
+  {
+    "model": "mr-b3am/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      291,
+      286
+    ],
+    "reason": "The end of the 3L axle enters the hollow stop end of the red pin, as drawn on PDF pages 71–72. The red pin's bounding axis spans the hollow end."
+  }
+]
