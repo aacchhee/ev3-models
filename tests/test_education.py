@@ -197,7 +197,7 @@ class Education(unittest.TestCase):
         nominal = sorter_travel(162, feeder="B", conveyor="C", delay_ms=0)
         motions = [(4, 20, 162), (2, 20, 180), (2, -20, 180)]
         motions += [(4, -10, 18)] * 8 + [(4, -10, 6)] * 3
-        for index, degrees in ((0, 1), (0, -162), (1, 1), (2, -1), (3, -1), (13, -1)):
+        for index, degrees in ((0, 1), (0, -162), (1, 1), (2, -1), (3, -1), (13, -1), (0, 159), (3, -15)):
             with self.subTest(stroke=index, degrees=degrees):
                 samples = list(nominal)
                 elapsed, port, _ = samples[index]
@@ -209,10 +209,33 @@ class Education(unittest.TestCase):
                 self.assertIn(("stop", 0, 6, 0), events)
                 self.assertNotIn(("show", "Complete", 0), events)
 
+    def test_sorter_absolute_error_window(self):
+        cls = robot_for("color-sorter")
+        run = snippet(cls, ["r.sort_bin(4)"])
+        nominal = sorter_travel(450, delay_ms=0)
+        for index, error in product((0, 1, 2, 3, 13, 29), (0, -1, 1, -2, 2, -3, 3, -6, 6)):
+            with self.subTest(index=index, error=error):
+                samples = list(nominal)
+                elapsed, port, degrees = samples[index]
+                samples[index] = elapsed, port, degrees + error
+                events, status, _ = simulate(run, inputs={1: (16, [100] + [0]*28 + [100])},
+                                             motor_types=types(cls.profile), counts=encoder_counts(samples))
+                expected = Result.DONE if abs(error) <= 2 else Result.TARGET
+                if degrees + error == 0:
+                    expected = Result.NO_ROTATION
+                self.assertEqual(status[-1], expected)
+                self.assertEqual(len(moves(events)), 30 if abs(error) <= 2 else index + 1)
+        # Three consecutive short return steps must not reset the reference.
+        drift = [(t, port, angle + (angle < 0 and port == "D")) for t, port, angle in nominal]
+        events, status, _ = simulate(run, inputs={1: (16, [100] + [0]*28 + [100])},
+                                     motor_types=types(cls.profile), counts=encoder_counts(drift))
+        self.assertEqual(status[-1], Result.TARGET)
+        self.assertEqual(len(moves(events)), 6)
+
     def test_sorter_rechecks_carriage_after_the_feeder_cycles(self):
         cls = robot_for("color-sorter", roles=dict(feeder="B", conveyor="C", index=4, color=2))
         run = snippet(cls, ["r.sort_bin(2)"])
-        samples = (*sorter_travel(162, feeder="B", conveyor="C", delay_ms=0), (3 * POLL_MS, "C", -1))
+        samples = (*sorter_travel(162, feeder="B", conveyor="C", delay_ms=0), (3 * POLL_MS, "C", -3))
         events, status, _ = simulate(run, inputs={4: (16, [100] + [0]*12 + [100])},
                                      motor_types=types(cls.profile), counts=encoder_counts(samples))
         self.assertEqual(status[-1], Result.TARGET)

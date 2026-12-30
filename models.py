@@ -130,6 +130,19 @@ class ColorSorter(_EducationMotors, Mechanism):
     # carriage and feeder manually before using a sample.
     bin_angles = (18, 162, 306, 450)
 
+    def _check_angle(self, port, start, offset):
+        # Two counts on D span 0.67 mm, against 48 mm bin pitch. At
+        # first click require >= 1 mm before the ruler limit. On A the
+        # cam loses <0.005 mm of lift within 2 degrees of top centre.
+        # Compare to the original zero throughout, never to the last stop.
+        travelled = Expr("-", args=(self._motor_angle(port), start))
+        error = Expr("abs", args=(Expr("-", args=(travelled, offset)),))
+        zero, one, tolerance = (Expr("int", n) for n in (0, 1, 2))
+        excess = Expr("max", args=(zero, Expr("-", args=(error, tolerance))))
+        valid = Expr("-", args=(one, Expr("min", args=(one, excess))))
+        self._record(Assign("goal.result", valid, f"Check motor {self._angle_label(port)} travel"))
+        self._require_target()
+
     def _check_index(self, expected):
         # Emit a fresh test on the brick. A mismatch terminates this run,
         # including any later commands, without trying to find the switch.
