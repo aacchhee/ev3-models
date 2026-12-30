@@ -14,7 +14,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 [Rear · Bakfra · Сзади · Rückseite](sh3ll-game-rear.png) · [Underside · Underside · Снизу · Unterseite](sh3ll-game-underside.png)
 
-**201** × LDraw · ID : [Colour / Farge / Цвет / Farbe](https://library.ldraw.org/colours)
+**203** × LDraw · ID : [Colour / Farge / Цвет / Farbe](https://library.ldraw.org/colours)
 
 ## 1 / 155
 
@@ -1346,45 +1346,47 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 ## 91 / 155
 
-[PDF 27](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=27) · 1 × `2780:0` · 1 × `32009:0` · 1 × `6558:1`
+[PDF 27](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=27) · 1 × `2780:0` · 1 × `32271:0` · 1 × `6558:1`
 
-**EN** · Fit the long blue pin in the middle of the short arm, short end first. Add a black pin beside the bend.
+**EN** · Push the short end of the long blue pin into the middle hole of the short arm. Put a black pin at the bend.
 
-**NB** · Sett den lange blå pinnen i midten av den korte armen med kort ende først. Sett en svart pinne ved knekken.
+**NB** · Sett den korte enden av den lange blå pinnen i det midterste hullet på den korte armen. Sett en svart pinne i knekken.
 
-**RU** · Вставь длинный синий штифт коротким концом в середину короткого плеча. Вставь чёрный штифт у изгиба.
+**RU** · Вставьте длинный синий штифт коротким концом в среднее отверстие короткого плеча. Вставьте чёрный штифт в отверстие на сгибе.
 
-**DE** · Stecke den langen blauen Stift mit dem kurzen Ende in die Mitte des kurzen Arms. Setze einen schwarzen Stift neben den Knick.
+**DE** · Stecke das kurze Ende des langen blauen Stifts ins mittlere Loch des kurzen Arms. Setze einen schwarzen Stift in den Knick.
 
 ![SH3LL Game (EV3 GAME) · 91](steps/sh3ll-game-91.png)
 
 ## 92 / 155
 
-[PDF 27](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=27) · 1 × `32523:0`
+[PDF 27](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=27) · 1 × `2780:0` · 1 × `32523:0`
 
-**EN** · Press a 3-hole beam onto both pins.
+**EN** · Press a 3-hole beam onto both pins. Push a black pin into its free hole from the side where the blue pin sticks out.
 
-**NB** · Trykk en bjelke med 3 hull på begge pinnene.
+**NB** · Trykk en bjelke med tre hull på begge pinnene. Sett en svart pinne i det ledige hullet fra siden der den blå pinnen stikker ut.
 
-**RU** · Надень балку на 3 отверстия на оба штифта.
+**RU** · Наденьте балку с тремя отверстиями на оба штифта. Вставьте чёрный штифт в свободное отверстие со стороны выступающего синего конца.
 
-**DE** · Drücke einen 3er-Balken auf beide Stifte.
+**DE** · Drücke einen Träger mit drei Löchern auf beide Stifte. Stecke einen schwarzen Stift von der Seite mit dem vorstehenden blauen Ende ins freie Loch.
 
 ![SH3LL Game (EV3 GAME) · 92](steps/sh3ll-game-92.png)
 
 ![SH3LL Game (EV3 GAME) · 92a](steps/sh3ll-game-92a.png)
 
+![SH3LL Game (EV3 GAME) · 92b](steps/sh3ll-game-92b.png)
+
 ## 93 / 155
 
 [PDF 27](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=27) · 2 × `43093:1`
 
-**EN** · Use two blue axle pins. Insert the cross end at the bottom and the round end just below the bend.
+**EN** · Push the cross end of a blue axle pin into the bottom cross hole. Put the round end of the other in the fifth hole from the bottom.
 
-**NB** · Bruk to blå akselpinner. Sett kryssenden nederst og den runde enden rett under knekken.
+**NB** · Sett korsenden av en blå akselpinne i det nederste krysshullet. Sett den runde enden av den andre i det femte hullet nedenfra.
 
-**RU** · Возьми два синих штифта с осью. Внизу вставь крестовый конец, у изгиба круглый.
+**RU** · Вставьте синий штифт с полуосью крестообразным концом в нижнее крестообразное отверстие. Вставьте второй круглым концом в пятое отверстие снизу.
 
-**DE** · Nimm zwei blaue Achsstifte. Stecke unten das Kreuzende ein und direkt unter dem Knick das runde Ende.
+**DE** · Stecke das Kreuzende eines blauen Achsstifts ins unterste Kreuzloch. Stecke das runde Ende des anderen ins fünfte Loch von unten.
 
 ![SH3LL Game (EV3 GAME) · 93](steps/sh3ll-game-93.png)
 
@@ -1392,13 +1394,13 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 [PDF 32](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=32) · 1 × `64393:15`
 
-**EN** · Hold a tall panel beside the beam. Tuck its bottom edge under the blue pin. Hold the panel until you join it to the upright in step 97.
+**EN** · Hold the tall panel against the outside of the beam. Hold the panel until you join it to the upright in step 97.
 
-**NB** · Hold et høyt panel ved siden av bjelken. Før den nedre kanten under den blå pinnen. Hold panelet til du fester det til stolpen i trinn 97.
+**NB** · Hold det høye panelet mot utsiden av bjelken. Hold panelet til du fester det til stolpen i trinn 97.
 
-**RU** · Приложи высокую панель к балке. Заведи нижний край под синий штифт. Придерживай панель, пока не прикрепишь её к стойке на шаге 97.
+**RU** · Прижмите высокую панель к балке снаружи. Придерживай панель, пока не прикрепишь её к стойке на шаге 97.
 
-**DE** · Halte die hohe Verkleidung neben den Balken. Schiebe den unteren Rand unter den blauen Stift. Halte das Paneel fest, bis du es in Schritt 97 am Pfosten befestigst.
+**DE** · Halte das hohe Paneel außen an den Träger. Halte das Paneel fest, bis du es in Schritt 97 am Pfosten befestigst.
 
 ![SH3LL Game (EV3 GAME) · 94](steps/sh3ll-game-94.png)
 
@@ -1434,13 +1436,13 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 [PDF 27](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=27) · 1 × `32009:0`
 
-**EN** · Press the other double-bent beam onto all four pins. Match the cross holes to the blue cross ends.
+**EN** · Press the double-bent beam onto all four pins. Match the cross holes to the blue cross ends.
 
-**NB** · Trykk den andre dobbeltknekte bjelken på de fire pinnene. Rett krysshullene mot de blå akselendene.
+**NB** · Trykk den dobbeltknekte bjelken på alle fire pinnene. Rett krysshullene mot de blå akselendene.
 
-**RU** · Надень вторую балку с двумя изгибами на четыре штифта. Совмести крестовые отверстия с синими концами осей.
+**RU** · Наденьте балку с двумя изгибами на все четыре штифта. Совместите крестообразные отверстия с синими концами осей.
 
-**DE** · Drücke den zweiten Doppelknickbalken auf die vier Stifte. Richte die Kreuzlöcher an den blauen Achsenden aus.
+**DE** · Drücke den doppelt geknickten Träger auf alle vier Stifte. Richte die Kreuzlöcher an den blauen Achsenden aus.
 
 ![SH3LL Game (EV3 GAME) · 97](steps/sh3ll-game-97.png)
 
@@ -1448,45 +1450,47 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 ## 98 / 155
 
-[PDF 28](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=28) · 1 × `2780:0` · 1 × `32009:0` · 1 × `6558:1`
+[PDF 28](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=28) · 1 × `2780:0` · 1 × `32271:0` · 1 × `6558:1`
 
-**EN** · Fit the long blue pin in the middle of the short arm, short end first. Add a black pin beside the bend.
+**EN** · Push the short end of the long blue pin into the middle hole of the short arm. Put a black pin at the bend.
 
-**NB** · Sett den lange blå pinnen i midten av den korte armen med kort ende først. Sett en svart pinne ved knekken.
+**NB** · Sett den korte enden av den lange blå pinnen i det midterste hullet på den korte armen. Sett en svart pinne i knekken.
 
-**RU** · Вставь длинный синий штифт коротким концом в середину короткого плеча. Вставь чёрный штифт у изгиба.
+**RU** · Вставьте длинный синий штифт коротким концом в среднее отверстие короткого плеча. Вставьте чёрный штифт в отверстие на сгибе.
 
-**DE** · Stecke den langen blauen Stift mit dem kurzen Ende in die Mitte des kurzen Arms. Setze einen schwarzen Stift neben den Knick.
+**DE** · Stecke das kurze Ende des langen blauen Stifts ins mittlere Loch des kurzen Arms. Setze einen schwarzen Stift in den Knick.
 
 ![SH3LL Game (EV3 GAME) · 98](steps/sh3ll-game-98.png)
 
 ## 99 / 155
 
-[PDF 28](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=28) · 1 × `32523:0`
+[PDF 28](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=28) · 1 × `2780:0` · 1 × `32523:0`
 
-**EN** · Press a 3-hole beam onto both pins.
+**EN** · Press a 3-hole beam onto both pins. Push a black pin into its free hole from the side where the blue pin sticks out.
 
-**NB** · Trykk en bjelke med 3 hull på begge pinnene.
+**NB** · Trykk en bjelke med tre hull på begge pinnene. Sett en svart pinne i det ledige hullet fra siden der den blå pinnen stikker ut.
 
-**RU** · Надень балку на 3 отверстия на оба штифта.
+**RU** · Наденьте балку с тремя отверстиями на оба штифта. Вставьте чёрный штифт в свободное отверстие со стороны выступающего синего конца.
 
-**DE** · Drücke einen 3er-Balken auf beide Stifte.
+**DE** · Drücke einen Träger mit drei Löchern auf beide Stifte. Stecke einen schwarzen Stift von der Seite mit dem vorstehenden blauen Ende ins freie Loch.
 
 ![SH3LL Game (EV3 GAME) · 99](steps/sh3ll-game-99.png)
 
 ![SH3LL Game (EV3 GAME) · 99a](steps/sh3ll-game-99a.png)
 
+![SH3LL Game (EV3 GAME) · 99b](steps/sh3ll-game-99b.png)
+
 ## 100 / 155
 
 [PDF 28](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=28) · 2 × `43093:1`
 
-**EN** · Use two blue axle pins. Insert the cross end at the bottom and the round end just below the bend.
+**EN** · Push the cross end of a blue axle pin into the bottom cross hole. Put the round end of the other in the fifth hole from the bottom.
 
-**NB** · Bruk to blå akselpinner. Sett kryssenden nederst og den runde enden rett under knekken.
+**NB** · Sett korsenden av en blå akselpinne i det nederste krysshullet. Sett den runde enden av den andre i det femte hullet nedenfra.
 
-**RU** · Возьми два синих штифта с осью. Внизу вставь крестовый конец, у изгиба круглый.
+**RU** · Вставьте синий штифт с полуосью крестообразным концом в нижнее крестообразное отверстие. Вставьте второй круглым концом в пятое отверстие снизу.
 
-**DE** · Nimm zwei blaue Achsstifte. Stecke unten das Kreuzende ein und direkt unter dem Knick das runde Ende.
+**DE** · Stecke das Kreuzende eines blauen Achsstifts ins unterste Kreuzloch. Stecke das runde Ende des anderen ins fünfte Loch von unten.
 
 ![SH3LL Game (EV3 GAME) · 100](steps/sh3ll-game-100.png)
 
@@ -1494,13 +1498,13 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 [PDF 32](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=32) · 1 × `64681:15`
 
-**EN** · Hold a tall panel beside the beam. Tuck its bottom edge under the blue pin. Hold the panel until you join it to the upright in step 104.
+**EN** · Hold the tall panel against the outside of the beam. Hold the panel until you join it to the upright in step 104.
 
-**NB** · Hold et høyt panel ved siden av bjelken. Før den nedre kanten under den blå pinnen. Hold panelet til du fester det til stolpen i trinn 104.
+**NB** · Hold det høye panelet mot utsiden av bjelken. Hold panelet til du fester det til stolpen i trinn 104.
 
-**RU** · Приложи высокую панель к балке. Заведи нижний край под синий штифт. Придерживай панель, пока не прикрепишь её к стойке на шаге 104.
+**RU** · Прижмите высокую панель к балке снаружи. Придерживай панель, пока не прикрепишь её к стойке на шаге 104.
 
-**DE** · Halte die hohe Verkleidung neben den Balken. Schiebe den unteren Rand unter den blauen Stift. Halte das Paneel fest, bis du es in Schritt 104 am Pfosten befestigst.
+**DE** · Halte das hohe Paneel außen an den Träger. Halte das Paneel fest, bis du es in Schritt 104 am Pfosten befestigst.
 
 ![SH3LL Game (EV3 GAME) · 101](steps/sh3ll-game-101.png)
 
@@ -1536,13 +1540,13 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 [PDF 28](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=28) · 1 × `32009:0`
 
-**EN** · Press the other double-bent beam onto all four pins. Match the cross holes to the blue cross ends.
+**EN** · Press the double-bent beam onto all four pins. Match the cross holes to the blue cross ends.
 
-**NB** · Trykk den andre dobbeltknekte bjelken på de fire pinnene. Rett krysshullene mot de blå akselendene.
+**NB** · Trykk den dobbeltknekte bjelken på alle fire pinnene. Rett krysshullene mot de blå akselendene.
 
-**RU** · Надень вторую балку с двумя изгибами на четыре штифта. Совмести крестовые отверстия с синими концами осей.
+**RU** · Наденьте балку с двумя изгибами на все четыре штифта. Совместите крестообразные отверстия с синими концами осей.
 
-**DE** · Drücke den zweiten Doppelknickbalken auf die vier Stifte. Richte die Kreuzlöcher an den blauen Achsenden aus.
+**DE** · Drücke den doppelt geknickten Träger auf alle vier Stifte. Richte die Kreuzlöcher an den blauen Achsenden aus.
 
 ![SH3LL Game (EV3 GAME) · 104](steps/sh3ll-game-104.png)
 
@@ -1566,13 +1570,13 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 [PDF 31](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=31)
 
-**EN** · Count along the side from the end with ports A to D. Insert the blue pin in the third hole beside the screen.
+**EN** · Count from the end with ports 1 to 4. Press the blue pin into the second side hole and the black pin into the third.
 
-**NB** · Tell langs siden fra enden med port A til D. Skyv den blå pinnen inn i det tredje hullet ved skjermen.
+**NB** · Tell fra enden med portene 1 til 4. Trykk den blå pinnen inn i det andre hullet på siden og den svarte i det tredje.
 
-**RU** · Считай вдоль боковой стороны от разъёмов A–D. Вставь синий штифт в третье отверстие у экрана.
+**RU** · Считайте от края с портами 1–4. Вставьте синий штифт во второе боковое отверстие, а чёрный в третье.
 
-**DE** · Zähle an der Seite vom Ende mit den Anschlüssen A bis D aus. Schiebe den blauen Stift ins dritte Loch neben dem Display.
+**DE** · Zähle vom Ende mit den Anschlüssen 1 bis 4. Drücke den blauen Stift ins zweite Seitenloch und den schwarzen ins dritte.
 
 ![SH3LL Game (EV3 GAME) · 106](steps/sh3ll-game-106.png)
 
@@ -1582,13 +1586,13 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 [PDF 31](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=31)
 
-**EN** · Count along the side from the end with ports A to D. Insert the blue pin in the third hole beside the screen.
+**EN** · Count from the end with ports 1 to 4. Press the blue pin into the second side hole and the black pin into the third.
 
-**NB** · Tell langs siden fra enden med port A til D. Skyv den blå pinnen inn i det tredje hullet ved skjermen.
+**NB** · Tell fra enden med portene 1 til 4. Trykk den blå pinnen inn i det andre hullet på siden og den svarte i det tredje.
 
-**RU** · Считай вдоль боковой стороны от разъёмов A–D. Вставь синий штифт в третье отверстие у экрана.
+**RU** · Считайте от края с портами 1–4. Вставьте синий штифт во второе боковое отверстие, а чёрный в третье.
 
-**DE** · Zähle an der Seite vom Ende mit den Anschlüssen A bis D aus. Schiebe den blauen Stift ins dritte Loch neben dem Display.
+**DE** · Zähle vom Ende mit den Anschlüssen 1 bis 4. Drücke den blauen Stift ins zweite Seitenloch und den schwarzen ins dritte.
 
 ![SH3LL Game (EV3 GAME) · 107](steps/sh3ll-game-107.png)
 
@@ -1614,7 +1618,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 [PDF 29](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=29)
 
-**EN** · Lower both towers. Fit the beam on three black pins and the panels on the rear pins. Press all four grey pins into place.
+**EN** · Lower both supports. Fit the beam on three black pins and the panels on the rear pins. Press all four grey pins into place.
 
 **NB** · Senk begge støttene. Sett bjelken på tre svarte pinner og panelene på de bakre pinnene. Trykk alle fire grå pinner på plass.
 
@@ -1632,13 +1636,13 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 [PDF 31](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=31)
 
-**EN** · Set the screen about 23° above horizontal. Keep the charging socket clear above the beam.
+**EN** · Check that both pins on each side hold the screen at about 37° above horizontal. Keep the charging socket clear.
 
-**NB** · Vipp skjermen omtrent 23° opp fra vannrett. Hold ladekontakten fri over bjelken.
+**NB** · Sjekk at begge pinnene på hver side holder skjermen omtrent 37° over vannrett. Hold ladekontakten fri.
 
-**RU** · Наклони экран примерно на 23° к горизонтали. Оставь разъём зарядки свободным над балкой.
+**RU** · Проверьте, что два штифта с каждой стороны удерживают экран под углом около 37° к горизонтали. Оставьте разъём зарядки свободным.
 
-**DE** · Neige das Display um etwa 23° zur Waagerechten. Halte die Ladebuchse über dem Balken frei.
+**DE** · Prüfe, ob beide Stifte auf jeder Seite das Display etwa 37° über der Waagerechten halten. Lass die Ladebuchse frei.
 
 ![SH3LL Game (EV3 GAME) · 110](steps/sh3ll-game-110.png)
 
@@ -1694,7 +1698,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 [PDF 31](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=31)
 
-**EN** · Run the infrared cable inside the upright to port 4. Keep it clear of the claw.
+**EN** · Run the infrared cable inside the support to port 4. Keep it clear of the claw.
 
 **NB** · Før kabelen fra den infrarøde sensoren innenfor støtten til port 4. Hold den unna kloen.
 
@@ -2246,13 +2250,13 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 [PDF 31](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=31)
 
-**EN** · Lift the towers slightly as you tip the EV3 up. Turn until the battery faces back.
+**EN** · Leave the EV3 fixed to its supports. Move all five loose plugs away from the battery.
 
-**NB** · Løft støttene litt mens du vipper EV3-klossen opp. Vipp til batteriet vender bakover.
+**NB** · La EV3-klossen sitte på støttene. Flytt alle fem løse plugger vekk fra batteriet.
 
-**RU** · Слегка приподними стойки и поверни EV3 вверх. Батарейный отсек должен смотреть назад.
+**RU** · Оставьте EV3 на стойках. Отведите все пять свободных штекеров от батарейного отсека.
 
-**DE** · Hebe die Stützen beim Kippen des EV3 leicht an. Kippe ihn, bis das Batteriefach nach hinten zeigt.
+**DE** · Lass den EV3 an den Stützen befestigt. Halte alle fünf losen Stecker vom Batteriefach fern.
 
 ![SH3LL Game (EV3 GAME) · 151](steps/sh3ll-game-151.png)
 
@@ -2260,13 +2264,13 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 [PDF 31](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=31)
 
-**EN** · Release the clips. Replace the rechargeable pack or change all six AA cells. Snap the pack or lid shut.
+**EN** · Release the clips and pull the pack or lid straight away from the back of the EV3. Replace the pack or all six AA cells.
 
-**NB** · Løsne låsene. Bytt det oppladbare batteriet eller alle seks AA-batteriene. Klikk batteriet eller lokket på plass.
+**NB** · Løsne låsene og trekk batteriet eller lokket rett ut fra baksiden av EV3-klossen. Bytt batteripakken eller alle seks AA-batteriene.
 
-**RU** · Отожми защёлки. Замени аккумулятор или все шесть батареек AA. Защёлкни аккумулятор или крышку.
+**RU** · Отожмите защёлки и снимите аккумулятор или крышку перпендикулярно задней стенке EV3. Замените аккумулятор или все шесть батареек AA.
 
-**DE** · Löse die Laschen. Wechsle den Akku oder alle sechs AA-Batterien. Raste den Akku oder Deckel ein.
+**DE** · Löse die Laschen und ziehe den Akku oder Deckel gerade von der Rückseite des EV3 ab. Wechsle den Akku oder alle sechs AA-Batterien.
 
 ![SH3LL Game (EV3 GAME) · 152](steps/sh3ll-game-152.png)
 
@@ -2274,13 +2278,13 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 [PDF 31](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=31)
 
-**EN** · Lift the towers slightly as you tip the EV3 back to 23°. Press the towers down again.
+**EN** · Keep the cables clear. Press the pack or lid into place until both clips click.
 
-**NB** · Løft støttene litt mens du vipper EV3-klossen tilbake til 23°. Trykk støttene ned igjen.
+**NB** · Hold kablene unna. Trykk batteripakken eller lokket på plass til begge låsene klikker.
 
-**RU** · Слегка приподними стойки и верни EV3 под углом 23°. Снова прижми стойки.
+**RU** · Отведите провода в сторону. Прижмите аккумулятор или крышку до щелчка обеих защёлок.
 
-**DE** · Hebe die Stützen beim Zurückkippen des EV3 auf 23° leicht an. Drücke die Stützen wieder fest.
+**DE** · Halte die Kabel frei. Drücke den Akku oder Deckel fest, bis beide Laschen einrasten.
 
 ![SH3LL Game (EV3 GAME) · 153](steps/sh3ll-game-153.png)
 
@@ -2318,7 +2322,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ricardo Oliveira · [PDF](https://www.lego.com/c
 
 ## Inventory · Deleliste · Детали · Teileliste
 
-66 × `2780:0` · 6 × `32009:0` · 1 × `32054:4` · 2 × `32062:4` · 4 × `32073:71` · 2 × `32140:0` · 1 × `32198a:19` · 2 × `32269:0` · 2 × `32270:0` · 2 × `32278:0` · 2 × `32316:0` · 4 × `32348:0` · 3 × `32498:0` · 2 × `32523:0` · 5 × `32526:0` · 2 × `3648b:72` · 2 × `3706:0` · 5 × `3713:4` · 7 × `40490:0` · 3 × `41239:0` · 4 × `41669:4` · 1 × `42003:4` · 11 × `43093:1` · 3 × `44309:0` · 8 × `4519:71` · 4 × `48989:71` · 1 × `54821:4` · 1 × `55013:72` · 3 × `56145:0` · 2 × `59443:4` · 3 × `60483:0` · 4 × `60484:0` · 1 × `63869:71` · 2 × `64179:71` · 1 × `64391:15` · 1 × `64393:15` · 1 × `64681:15` · 1 × `64683:15` · 4 × `6536:4` · 7 × `6558:1` · 2 × `6575a:0` · 3 × `6587:28` · 1 × `6589:19` · 2 × `87083:72` · 1 × `87408:0` · 1 × `95646:15` · 1 × `95648:15` · 1 × `95654:15` · 2 × `95658:15` · 1 × `99455:15`
+68 × `2780:0` · 4 × `32009:0` · 1 × `32054:4` · 2 × `32062:4` · 4 × `32073:71` · 2 × `32140:0` · 1 × `32198a:19` · 2 × `32269:0` · 2 × `32270:0` · 2 × `32271:0` · 2 × `32278:0` · 2 × `32316:0` · 4 × `32348:0` · 3 × `32498:0` · 2 × `32523:0` · 5 × `32526:0` · 2 × `3648b:72` · 2 × `3706:0` · 5 × `3713:4` · 7 × `40490:0` · 3 × `41239:0` · 4 × `41669:4` · 1 × `42003:4` · 11 × `43093:1` · 3 × `44309:0` · 8 × `4519:71` · 4 × `48989:71` · 1 × `54821:4` · 1 × `55013:72` · 3 × `56145:0` · 2 × `59443:4` · 3 × `60483:0` · 4 × `60484:0` · 1 × `63869:71` · 2 × `64179:71` · 1 × `64391:15` · 1 × `64393:15` · 1 × `64681:15` · 1 × `64683:15` · 4 × `6536:4` · 7 × `6558:1` · 2 × `6575a:0` · 3 × `6587:28` · 1 × `6589:19` · 2 × `87083:72` · 1 × `87408:0` · 1 × `95646:15` · 1 × `95648:15` · 1 × `95654:15` · 2 × `95658:15` · 1 × `99455:15`
 
 [EV3 GAME](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf) design, building and programming instructions ©2013 Ricardo Oliveira, made for The LEGO Group · [Collection](https://robotsquare.com/2013/08/01/lego-mindstorms-ev3-bonus-models/) · [LDraw](https://library.ldraw.org/documentation/licenses-and-legal/legal-information)
 

@@ -20,12 +20,11 @@ while they are still loose. Fit both supports to the EV3 on the table before
 lowering them together onto the motors. These changes leave room to insert
 the pins. The two turning bars are built separately.
 
-We set the EV3 at about 23° from horizontal on the blue pivot pins in place
-of the steeper angle of our earlier model. This keeps the charging socket
-accessible above the beam. The pivot holes stay the same. With the power
-off and all five plugs out of the EV3, lift the supports slightly as you
-tip it up on the same pins. This gives the lower corner room to pass the
-medium motor. Release the clips and remove the pack or the AA cover.
+The supports use the double-bent 32271 beams and two pins per side from
+pages 27–30. We moved the blue and black pins to the second and third side
+holes from ports 1–4 to keep the charger clear. The screen sits about 37°
+above horizontal. Leave the supports attached. Switch off, unplug all five
+leads at the EV3 and pull the pack or AA cover straight away from the back.
 
 We chose the cable lengths and loops for this layout. Use 35 cm for A and
 25 cm each for B, C, 1 and 4. Facing the screen, B turns the left bar beside

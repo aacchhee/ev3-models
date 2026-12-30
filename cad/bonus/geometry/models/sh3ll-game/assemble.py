@@ -78,20 +78,7 @@ for port, lead in plan.get('routes', {}).items():
                        ways=[(number[name], way) for name, way in lead['ways']])
 
 
-def pivot(angle):
-    """Rotate the brick around the two pins, including its factory battery cover."""
-    from assembly import tilt
-
-    def turn(at, matrix):
-        x, y, z = at
-        direction = tilt('xyz', angle)
-        return [x, -220 + direction[4]*(y+220) + direction[5]*(z+140),
-                -140 + direction[7]*(y+220) + direction[8]*(z+140)], tilt(matrix, angle)
-    return turn
-
-
-POSE = {f'{number[name]:02}': [(ids([136]), pivot(spec['tip']))]
-        for name, spec in plan['drawings'].items() if spec.get('tip')}
+POSE = {}
 
 
 def upright(ref):

@@ -178,6 +178,7 @@
    125,
    202,
    124,
+   221,
    121,
    122,
    137,
@@ -189,6 +190,7 @@
    134,
    212,
    133,
+   219,
    130,
    131,
    140,
@@ -4437,20 +4439,20 @@
    ],
    "text": [
     [
-     "Fit the long blue pin in the middle of the short arm, short end first.",
-     "Add a black pin beside the bend."
+     "Push the short end of the long blue pin into the middle hole of the short arm.",
+     "Put a black pin at the bend."
     ],
     [
-     "Sett den lange blå pinnen i midten av den korte armen med kort ende først.",
-     "Sett en svart pinne ved knekken."
+     "Sett den korte enden av den lange blå pinnen i det midterste hullet på den korte armen.",
+     "Sett en svart pinne i knekken."
     ],
     [
-     "Вставь длинный синий штифт коротким концом в середину короткого плеча.",
-     "Вставь чёрный штифт у изгиба."
+     "Вставьте длинный синий штифт коротким концом в среднее отверстие короткого плеча.",
+     "Вставьте чёрный штифт в отверстие на сгибе."
     ],
     [
-     "Stecke den langen blauen Stift mit dem kurzen Ende in die Mitte des kurzen Arms.",
-     "Setze einen schwarzen Stift neben den Knick."
+     "Stecke das kurze Ende des langen blauen Stifts ins mittlere Loch des kurzen Arms.",
+     "Setze einen schwarzen Stift in den Knick."
     ]
    ],
    "eye": [
@@ -4479,20 +4481,25 @@
   {
    "id": "left-pivot-beam",
    "refs": [
-    124
+    124,
+    221
    ],
    "text": [
     [
-     "Press a 3-hole beam onto both pins."
+     "Press a 3-hole beam onto both pins.",
+     "Push a black pin into its free hole from the side where the blue pin sticks out."
     ],
     [
-     "Trykk en bjelke med 3 hull på begge pinnene."
+     "Trykk en bjelke med tre hull på begge pinnene.",
+     "Sett en svart pinne i det ledige hullet fra siden der den blå pinnen stikker ut."
     ],
     [
-     "Надень балку на 3 отверстия на оба штифта."
+     "Наденьте балку с тремя отверстиями на оба штифта.",
+     "Вставьте чёрный штифт в свободное отверстие со стороны выступающего синего конца."
     ],
     [
-     "Drücke einen 3er-Balken auf beide Stifte."
+     "Drücke einen Träger mit drei Löchern auf beide Stifte.",
+     "Stecke einen schwarzen Stift von der Seite mit dem vorstehenden blauen Ende ins freie Loch."
     ]
    ],
    "eye": [
@@ -4515,6 +4522,16 @@
       0,
       0
      ]
+    ],
+    [
+     [
+      221
+     ],
+     [
+      -153,
+      0,
+      0
+     ]
     ]
    ]
   },
@@ -4526,20 +4543,20 @@
    ],
    "text": [
     [
-     "Use two blue axle pins.",
-     "Insert the cross end at the bottom and the round end just below the bend."
+     "Push the cross end of a blue axle pin into the bottom cross hole.",
+     "Put the round end of the other in the fifth hole from the bottom."
     ],
     [
-     "Bruk to blå akselpinner.",
-     "Sett kryssenden nederst og den runde enden rett under knekken."
+     "Sett korsenden av en blå akselpinne i det nederste krysshullet.",
+     "Sett den runde enden av den andre i det femte hullet nedenfra."
     ],
     [
-     "Возьми два синих штифта с осью.",
-     "Внизу вставь крестовый конец, у изгиба круглый."
+     "Вставьте синий штифт с полуосью крестообразным концом в нижнее крестообразное отверстие.",
+     "Вставьте второй круглым концом в пятое отверстие снизу."
     ],
     [
-     "Nimm zwei blaue Achsstifte.",
-     "Stecke unten das Kreuzende ein und direkt unter dem Knick das runde Ende."
+     "Stecke das Kreuzende eines blauen Achsstifts ins unterste Kreuzloch.",
+     "Stecke das runde Ende des anderen ins fünfte Loch von unten."
     ]
    ],
    "eye": [
@@ -4551,7 +4568,8 @@
     123,
     125,
     202,
-    124
+    124,
+    221
    ],
    "pull": [
     [
@@ -4574,23 +4592,19 @@
    ],
    "text": [
     [
-     "Hold a tall panel beside the beam.",
-     "Tuck its bottom edge under the blue pin.",
+     "Hold the tall panel against the outside of the beam.",
      "Hold the panel until you join it to the upright in step 97."
     ],
     [
-     "Hold et høyt panel ved siden av bjelken.",
-     "Før den nedre kanten under den blå pinnen.",
+     "Hold det høye panelet mot utsiden av bjelken.",
      "Hold panelet til du fester det til stolpen i trinn 97."
     ],
     [
-     "Приложи высокую панель к балке.",
-     "Заведи нижний край под синий штифт.",
-     "Придерживай панель, пока не прикрепишь её к стойке на шаге 97."
+     "Прижмите высокую панель к балке снаружи.",
+     "Придерживайте панель, пока не прикрепите её к стойке на шаге 97."
     ],
     [
-     "Halte die hohe Verkleidung neben den Balken.",
-     "Schiebe den unteren Rand unter den blauen Stift.",
+     "Halte das hohe Paneel außen an den Träger.",
      "Halte das Paneel fest, bis du es in Schritt 97 am Pfosten befestigst."
     ]
    ],
@@ -4604,6 +4618,7 @@
     125,
     202,
     124,
+    221,
     121,
     122
    ],
@@ -4667,6 +4682,7 @@
     125,
     202,
     124,
+    221,
     121,
     122,
     137
@@ -4718,6 +4734,7 @@
     125,
     202,
     124,
+    221,
     121,
     122,
     137,
@@ -4744,19 +4761,19 @@
    ],
    "text": [
     [
-     "Press the other double-bent beam onto all four pins.",
+     "Press the double-bent beam onto all four pins.",
      "Match the cross holes to the blue cross ends."
     ],
     [
-     "Trykk den andre dobbeltknekte bjelken på de fire pinnene.",
+     "Trykk den dobbeltknekte bjelken på alle fire pinnene.",
      "Rett krysshullene mot de blå akselendene."
     ],
     [
-     "Надень вторую балку с двумя изгибами на четыре штифта.",
-     "Совмести крестовые отверстия с синими концами осей."
+     "Наденьте балку с двумя изгибами на все четыре штифта.",
+     "Совместите крестообразные отверстия с синими концами осей."
     ],
     [
-     "Drücke den zweiten Doppelknickbalken auf die vier Stifte.",
+     "Drücke den doppelt geknickten Träger auf alle vier Stifte.",
      "Richte die Kreuzlöcher an den blauen Achsenden aus."
     ]
    ],
@@ -4770,6 +4787,7 @@
     125,
     202,
     124,
+    221,
     121,
     122,
     137,
@@ -4799,20 +4817,20 @@
    ],
    "text": [
     [
-     "Fit the long blue pin in the middle of the short arm, short end first.",
-     "Add a black pin beside the bend."
+     "Push the short end of the long blue pin into the middle hole of the short arm.",
+     "Put a black pin at the bend."
     ],
     [
-     "Sett den lange blå pinnen i midten av den korte armen med kort ende først.",
-     "Sett en svart pinne ved knekken."
+     "Sett den korte enden av den lange blå pinnen i det midterste hullet på den korte armen.",
+     "Sett en svart pinne i knekken."
     ],
     [
-     "Вставь длинный синий штифт коротким концом в середину короткого плеча.",
-     "Вставь чёрный штифт у изгиба."
+     "Вставьте длинный синий штифт коротким концом в среднее отверстие короткого плеча.",
+     "Вставьте чёрный штифт в отверстие на сгибе."
     ],
     [
-     "Stecke den langen blauen Stift mit dem kurzen Ende in die Mitte des kurzen Arms.",
-     "Setze einen schwarzen Stift neben den Knick."
+     "Stecke das kurze Ende des langen blauen Stifts ins mittlere Loch des kurzen Arms.",
+     "Setze einen schwarzen Stift in den Knick."
     ]
    ],
    "eye": [
@@ -4841,20 +4859,25 @@
   {
    "id": "right-pivot-beam",
    "refs": [
-    133
+    133,
+    219
    ],
    "text": [
     [
-     "Press a 3-hole beam onto both pins."
+     "Press a 3-hole beam onto both pins.",
+     "Push a black pin into its free hole from the side where the blue pin sticks out."
     ],
     [
-     "Trykk en bjelke med 3 hull på begge pinnene."
+     "Trykk en bjelke med tre hull på begge pinnene.",
+     "Sett en svart pinne i det ledige hullet fra siden der den blå pinnen stikker ut."
     ],
     [
-     "Надень балку на 3 отверстия на оба штифта."
+     "Наденьте балку с тремя отверстиями на оба штифта.",
+     "Вставьте чёрный штифт в свободное отверстие со стороны выступающего синего конца."
     ],
     [
-     "Drücke einen 3er-Balken auf beide Stifte."
+     "Drücke einen Träger mit drei Löchern auf beide Stifte.",
+     "Stecke einen schwarzen Stift von der Seite mit dem vorstehenden blauen Ende ins freie Loch."
     ]
    ],
    "eye": [
@@ -4877,6 +4900,16 @@
       0,
       0
      ]
+    ],
+    [
+     [
+      219
+     ],
+     [
+      153,
+      0,
+      0
+     ]
     ]
    ]
   },
@@ -4888,20 +4921,20 @@
    ],
    "text": [
     [
-     "Use two blue axle pins.",
-     "Insert the cross end at the bottom and the round end just below the bend."
+     "Push the cross end of a blue axle pin into the bottom cross hole.",
+     "Put the round end of the other in the fifth hole from the bottom."
     ],
     [
-     "Bruk to blå akselpinner.",
-     "Sett kryssenden nederst og den runde enden rett under knekken."
+     "Sett korsenden av en blå akselpinne i det nederste krysshullet.",
+     "Sett den runde enden av den andre i det femte hullet nedenfra."
     ],
     [
-     "Возьми два синих штифта с осью.",
-     "Внизу вставь крестовый конец, у изгиба круглый."
+     "Вставьте синий штифт с полуосью крестообразным концом в нижнее крестообразное отверстие.",
+     "Вставьте второй круглым концом в пятое отверстие снизу."
     ],
     [
-     "Nimm zwei blaue Achsstifte.",
-     "Stecke unten das Kreuzende ein und direkt unter dem Knick das runde Ende."
+     "Stecke das Kreuzende eines blauen Achsstifts ins unterste Kreuzloch.",
+     "Stecke das runde Ende des anderen ins fünfte Loch von unten."
     ]
    ],
    "eye": [
@@ -4913,7 +4946,8 @@
     132,
     134,
     212,
-    133
+    133,
+    219
    ],
    "pull": [
     [
@@ -4936,23 +4970,19 @@
    ],
    "text": [
     [
-     "Hold a tall panel beside the beam.",
-     "Tuck its bottom edge under the blue pin.",
+     "Hold the tall panel against the outside of the beam.",
      "Hold the panel until you join it to the upright in step 104."
     ],
     [
-     "Hold et høyt panel ved siden av bjelken.",
-     "Før den nedre kanten under den blå pinnen.",
+     "Hold det høye panelet mot utsiden av bjelken.",
      "Hold panelet til du fester det til stolpen i trinn 104."
     ],
     [
-     "Приложи высокую панель к балке.",
-     "Заведи нижний край под синий штифт.",
-     "Придерживай панель, пока не прикрепишь её к стойке на шаге 104."
+     "Прижмите высокую панель к балке снаружи.",
+     "Придерживайте панель, пока не прикрепите её к стойке на шаге 104."
     ],
     [
-     "Halte die hohe Verkleidung neben den Balken.",
-     "Schiebe den unteren Rand unter den blauen Stift.",
+     "Halte das hohe Paneel außen an den Träger.",
      "Halte das Paneel fest, bis du es in Schritt 104 am Pfosten befestigst."
     ]
    ],
@@ -4966,6 +4996,7 @@
     134,
     212,
     133,
+    219,
     130,
     131
    ],
@@ -5029,6 +5060,7 @@
     134,
     212,
     133,
+    219,
     130,
     131,
     140
@@ -5080,6 +5112,7 @@
     134,
     212,
     133,
+    219,
     130,
     131,
     140,
@@ -5106,19 +5139,19 @@
    ],
    "text": [
     [
-     "Press the other double-bent beam onto all four pins.",
+     "Press the double-bent beam onto all four pins.",
      "Match the cross holes to the blue cross ends."
     ],
     [
-     "Trykk den andre dobbeltknekte bjelken på de fire pinnene.",
+     "Trykk den dobbeltknekte bjelken på alle fire pinnene.",
      "Rett krysshullene mot de blå akselendene."
     ],
     [
-     "Надень вторую балку с двумя изгибами на четыре штифта.",
-     "Совмести крестовые отверстия с синими концами осей."
+     "Наденьте балку с двумя изгибами на все четыре штифта.",
+     "Совместите крестообразные отверстия с синими концами осей."
     ],
     [
-     "Drücke den zweiten Doppelknickbalken auf die vier Stifte.",
+     "Drücke den doppelt geknickten Träger auf alle vier Stifte.",
      "Richte die Kreuzlöcher an den blauen Achsenden aus."
     ]
    ],
@@ -5132,6 +5165,7 @@
     134,
     212,
     133,
+    219,
     130,
     131,
     140,
@@ -5190,20 +5224,20 @@
    "refs": [],
    "text": [
     [
-     "Count along the side from the end with ports A to D.",
-     "Insert the blue pin in the third hole beside the screen."
+     "Count from the end with ports 1 to 4.",
+     "Press the blue pin into the second side hole and the black pin into the third."
     ],
     [
-     "Tell langs siden fra enden med port A til D.",
-     "Skyv den blå pinnen inn i det tredje hullet ved skjermen."
+     "Tell fra enden med portene 1 til 4.",
+     "Trykk den blå pinnen inn i det andre hullet på siden og den svarte i det tredje."
     ],
     [
-     "Считай вдоль боковой стороны от разъёмов A–D.",
-     "Вставь синий штифт в третье отверстие у экрана."
+     "Считайте от края с портами 1–4.",
+     "Вставьте синий штифт во второе боковое отверстие, а чёрный в третье."
     ],
     [
-     "Zähle an der Seite vom Ende mit den Anschlüssen A bis D aus.",
-     "Schiebe den blauen Stift ins dritte Loch neben dem Display."
+     "Zähle vom Ende mit den Anschlüssen 1 bis 4.",
+     "Drücke den blauen Stift ins zweite Seitenloch und den schwarzen ins dritte."
     ]
    ],
    "eye": [
@@ -5217,6 +5251,7 @@
     125,
     202,
     124,
+    221,
     121,
     122,
     137,
@@ -5231,20 +5266,20 @@
    "refs": [],
    "text": [
     [
-     "Count along the side from the end with ports A to D.",
-     "Insert the blue pin in the third hole beside the screen."
+     "Count from the end with ports 1 to 4.",
+     "Press the blue pin into the second side hole and the black pin into the third."
     ],
     [
-     "Tell langs siden fra enden med port A til D.",
-     "Skyv den blå pinnen inn i det tredje hullet ved skjermen."
+     "Tell fra enden med portene 1 til 4.",
+     "Trykk den blå pinnen inn i det andre hullet på siden og den svarte i det tredje."
     ],
     [
-     "Считай вдоль боковой стороны от разъёмов A–D.",
-     "Вставь синий штифт в третье отверстие у экрана."
+     "Считайте от края с портами 1–4.",
+     "Вставьте синий штифт во второе боковое отверстие, а чёрный в третье."
     ],
     [
-     "Zähle an der Seite vom Ende mit den Anschlüssen A bis D aus.",
-     "Schiebe den blauen Stift ins dritte Loch neben dem Display."
+     "Zähle vom Ende mit den Anschlüssen 1 bis 4.",
+     "Drücke den blauen Stift ins zweite Seitenloch und den schwarzen ins dritte."
     ]
    ],
    "eye": [
@@ -5258,6 +5293,7 @@
     125,
     202,
     124,
+    221,
     121,
     122,
     137,
@@ -5269,6 +5305,7 @@
     134,
     212,
     133,
+    219,
     130,
     131,
     140,
@@ -5308,6 +5345,7 @@
     125,
     202,
     124,
+    221,
     121,
     122,
     137,
@@ -5319,6 +5357,7 @@
     134,
     212,
     133,
+    219,
     130,
     131,
     140,
@@ -5345,7 +5384,7 @@
    "refs": [],
    "text": [
     [
-     "Lower both towers.",
+     "Lower both supports.",
      "Fit the beam on three black pins and the panels on the rear pins.",
      "Press all four grey pins into place."
     ],
@@ -5376,6 +5415,7 @@
     125,
     202,
     124,
+    221,
     121,
     122,
     137,
@@ -5387,6 +5427,7 @@
     134,
     212,
     133,
+    219,
     130,
     131,
     140,
@@ -5404,6 +5445,7 @@
       125,
       202,
       124,
+      221,
       121,
       122,
       137,
@@ -5415,6 +5457,7 @@
       134,
       212,
       133,
+      219,
       130,
       131,
       140,
@@ -5437,20 +5480,20 @@
    "refs": [],
    "text": [
     [
-     "Set the screen about 23° above horizontal.",
-     "Keep the charging socket clear above the beam."
+     "Check that both pins on each side hold the screen at about 37° above horizontal.",
+     "Keep the charging socket clear."
     ],
     [
-     "Vipp skjermen omtrent 23° opp fra vannrett.",
-     "Hold ladekontakten fri over bjelken."
+     "Sjekk at begge pinnene på hver side holder skjermen omtrent 37° over vannrett.",
+     "Hold ladekontakten fri."
     ],
     [
-     "Наклони экран примерно на 23° к горизонтали.",
-     "Оставь разъём зарядки свободным над балкой."
+     "Проверьте, что два штифта с каждой стороны удерживают экран под углом около 37° к горизонтали.",
+     "Оставьте разъём зарядки свободным."
     ],
     [
-     "Neige das Display um etwa 23° zur Waagerechten.",
-     "Halte die Ladebuchse über dem Balken frei."
+     "Prüfe, ob beide Stifte auf jeder Seite das Display etwa 37° über der Waagerechten halten.",
+     "Lass die Ladebuchse frei."
     ]
    ],
    "eye": [
@@ -5549,7 +5592,7 @@
    "refs": [],
    "text": [
     [
-     "Run the infrared cable inside the upright to port 4.",
+     "Run the infrared cable inside the support to port 4.",
      "Keep it clear of the claw."
     ],
     [
@@ -7339,45 +7382,26 @@
    "refs": [],
    "text": [
     [
-     "Lift the towers slightly as you tip the EV3 up.",
-     "Turn until the battery faces back."
+     "Leave the EV3 fixed to its supports.",
+     "Move all five loose plugs away from the battery."
     ],
     [
-     "Løft støttene litt mens du vipper EV3-klossen opp.",
-     "Vipp til batteriet vender bakover."
+     "La EV3-klossen sitte på støttene.",
+     "Flytt alle fem løse plugger vekk fra batteriet."
     ],
     [
-     "Слегка приподними стойки и поверни EV3 вверх.",
-     "Батарейный отсек должен смотреть назад."
+     "Оставьте EV3 на стойках.",
+     "Отведите все пять свободных штекеров от батарейного отсека."
     ],
     [
-     "Hebe die Stützen beim Kippen des EV3 leicht an.",
-     "Kippe ihn, bis das Batteriefach nach hinten zeigt."
+     "Lass den EV3 an den Stützen befestigt.",
+     "Halte alle fünf losen Stecker vom Batteriefach fern."
     ]
    ],
    "eye": [
-    1,
-    -0.3,
-    -0.48
-   ],
-   "arrows": [
-    [
-     [
-      181,
-      -225,
-      8
-     ],
-     [
-      181,
-      -145,
-      43
-     ],
-     [
-      181,
-      -63,
-      -67
-     ]
-    ]
+    0.64,
+    0.4,
+    -1.3
    ]
   },
   {
@@ -7385,29 +7409,25 @@
    "refs": [],
    "text": [
     [
-     "Release the clips.",
-     "Replace the rechargeable pack or change all six AA cells.",
-     "Snap the pack or lid shut."
+     "Release the clips and pull the pack or lid straight away from the back of the EV3.",
+     "Replace the pack or all six AA cells."
     ],
     [
-     "Løsne låsene.",
-     "Bytt det oppladbare batteriet eller alle seks AA-batteriene.",
-     "Klikk batteriet eller lokket på plass."
+     "Løsne låsene og trekk batteriet eller lokket rett ut fra baksiden av EV3-klossen.",
+     "Bytt batteripakken eller alle seks AA-batteriene."
     ],
     [
-     "Отожми защёлки.",
-     "Замени аккумулятор или все шесть батареек AA.",
-     "Защёлкни аккумулятор или крышку."
+     "Отожмите защёлки и снимите аккумулятор или крышку перпендикулярно задней стенке EV3.",
+     "Замените аккумулятор или все шесть батареек AA."
     ],
     [
-     "Löse die Laschen.",
-     "Wechsle den Akku oder alle sechs AA-Batterien.",
-     "Raste den Akku oder Deckel ein."
+     "Löse die Laschen und ziehe den Akku oder Deckel gerade von der Rückseite des EV3 ab.",
+     "Wechsle den Akku oder alle sechs AA-Batterien."
     ]
    ],
    "eye": [
-    1,
-    -0.65,
+    0.64,
+    0.4,
     -1.3
    ]
   },
@@ -7416,45 +7436,26 @@
    "refs": [],
    "text": [
     [
-     "Lift the towers slightly as you tip the EV3 back to 23°.",
-     "Press the towers down again."
+     "Keep the cables clear.",
+     "Press the pack or lid into place until both clips click."
     ],
     [
-     "Løft støttene litt mens du vipper EV3-klossen tilbake til 23°.",
-     "Trykk støttene ned igjen."
+     "Hold kablene unna.",
+     "Trykk batteripakken eller lokket på plass til begge låsene klikker."
     ],
     [
-     "Слегка приподними стойки и верни EV3 под углом 23°.",
-     "Снова прижми стойки."
+     "Отведите провода в сторону.",
+     "Прижмите аккумулятор или крышку до щелчка обеих защёлок."
     ],
     [
-     "Hebe die Stützen beim Zurückkippen des EV3 auf 23° leicht an.",
-     "Drücke die Stützen wieder fest."
+     "Halte die Kabel frei.",
+     "Drücke den Akku oder Deckel fest, bis beide Laschen einrasten."
     ]
    ],
    "eye": [
-    1,
-    -0.42,
-    0.5
-   ],
-   "arrows": [
-    [
-     [
-      106,
-      -58,
-      -78
-     ],
-     [
-      106,
-      -76,
-      16
-     ],
-     [
-      106,
-      -145,
-      52
-     ]
-    ]
+    -0.8,
+    0.35,
+    -1.3
    ]
   },
   {
@@ -8701,7 +8702,8 @@
      ],
      "width": 92
     }
-   ]
+   ],
+   "zoom": 58
   },
   "right-mount-rotor": {
    "page": 41,
@@ -8731,7 +8733,8 @@
      ],
      "width": 92
     }
-   ]
+   ],
+   "zoom": 58
   },
   "left-top-gear": {
    "page": 42,
@@ -8830,7 +8833,6 @@
   },
   "tip-screen": {
    "page": 31,
-   "tip": -55,
    "move": [
     [
      [
@@ -8847,7 +8849,6 @@
   },
   "change-cells": {
    "page": 31,
-   "tip": -55,
    "lid": [
     136,
     102
@@ -8930,6 +8931,17 @@
       0
      ]
     }
+   ],
+   "details": [
+    {
+     "eye": [
+      -0.52,
+      0.92,
+      -0.64
+     ],
+     "zoom": 0,
+     "close": 75
+    }
    ]
   },
   "left-links": {
@@ -8980,6 +8992,17 @@
       0
      ]
     }
+   ],
+   "details": [
+    {
+     "eye": [
+      0.52,
+      0.92,
+      -0.64
+     ],
+     "zoom": 0,
+     "close": 75
+    }
    ]
   },
   "right-links": {
@@ -9022,6 +9045,7 @@
       125,
       202,
       124,
+      221,
       121,
       122,
       137,
@@ -9058,6 +9082,7 @@
       134,
       212,
       133,
+      219,
       130,
       131,
       140,
@@ -9139,7 +9164,9 @@
       ]
      ]
     }
-   ]
+   ],
+   "zoom": 0,
+   "close": 38
   }
  },
  "routes": {
@@ -9207,54 +9234,54 @@
      {
       "points": [
        [
-        280,
-        80,
-        -14
+        280.0,
+        80.0,
+        -14.0
        ],
        [
-        280,
-        125,
-        -14
+        280.0,
+        125.0,
+        -14.0
        ],
        [
-        280,
-        142,
-        23
+        280.0,
+        142.0,
+        23.0
        ],
        [
-        275,
-        100,
-        57
+        275.0,
+        100.0,
+        57.0
        ],
        [
-        248,
-        40,
-        72
+        248.0,
+        40.0,
+        72.0
        ],
        [
-        212,
-        -30,
-        75
+        212.0,
+        -30.0,
+        75.0
        ],
        [
-        140,
-        -79,
-        72
+        140.0,
+        -79.0,
+        72.0
        ],
        [
-        88,
-        -85,
-        78
+        75.0,
+        -110.2,
+        14.4
        ],
        [
-        57,
-        -107,
-        79
+        57.0,
+        -131.2,
+        8.4
        ],
        [
-        57,
-        -137,
-        10
+        57.0,
+        -167.2,
+        -39.6
        ]
       ],
       "flat": {},
@@ -9320,54 +9347,54 @@
      {
       "points": [
        [
-        280,
-        80,
-        -14
+        280.0,
+        80.0,
+        -14.0
        ],
        [
-        280,
-        125,
-        -14
+        280.0,
+        125.0,
+        -14.0
        ],
        [
-        280,
-        142,
-        23
+        280.0,
+        142.0,
+        23.0
        ],
        [
-        275,
-        100,
-        57
+        275.0,
+        100.0,
+        57.0
        ],
        [
-        248,
-        40,
-        72
+        248.0,
+        40.0,
+        72.0
        ],
        [
-        212,
-        -30,
-        75
+        212.0,
+        -30.0,
+        75.0
        ],
        [
-        140,
-        -79,
-        72
+        140.0,
+        -79.0,
+        72.0
        ],
        [
-        88,
-        -85,
-        78
+        75.0,
+        -110.2,
+        14.4
        ],
        [
-        57,
-        -107,
-        79
+        57.0,
+        -131.2,
+        8.4
        ],
        [
-        57,
-        -137,
-        10
+        57.0,
+        -167.2,
+        -39.6
        ]
       ],
       "flat": {},
@@ -9441,59 +9468,59 @@
      {
       "points": [
        [
-        -240,
-        40,
-        -126
+        -240.0,
+        40.0,
+        -126.0
        ],
        [
-        -219,
-        40,
-        -126
+        -219.0,
+        40.0,
+        -126.0
        ],
        [
-        -194,
-        21,
-        -136
+        -194.0,
+        21.0,
+        -136.0
        ],
        [
-        -151,
-        -10,
-        -154
+        -151.0,
+        -10.0,
+        -154.0
        ],
        [
-        -109,
-        -14,
-        -151
+        -109.0,
+        -14.0,
+        -151.0
        ],
        [
-        -68,
-        -39,
-        -104
+        -68.0,
+        -39.0,
+        -104.0
        ],
        [
-        -62,
-        -55,
-        -44
+        -62.0,
+        -55.0,
+        -44.0
        ],
        [
-        -59,
-        -59,
-        12
+        -59.0,
+        -78.0,
+        12.0
        ],
        [
-        -57,
-        -73,
-        67
+        -57.0,
+        -110.2,
+        14.4
        ],
        [
-        -57,
-        -105,
-        84
+        -57.0,
+        -131.2,
+        8.4
        ],
        [
-        -57,
-        -137,
-        10
+        -57.0,
+        -167.2,
+        -39.6
        ]
       ],
       "flat": {
@@ -9511,44 +9538,44 @@
      {
       "points": [
        [
-        -240,
-        40,
-        -126
+        -240.0,
+        40.0,
+        -126.0
        ],
        [
-        -219,
-        40,
-        -126
+        -219.0,
+        40.0,
+        -126.0
        ],
        [
-        -194,
-        21,
-        -136
+        -194.0,
+        21.0,
+        -136.0
        ],
        [
-        -175,
-        -26,
-        -125
+        -197.0,
+        -26.0,
+        -125.0
        ],
        [
-        -210,
-        -68,
-        -117
+        -210.0,
+        -68.0,
+        -117.0
        ],
        [
-        -319,
-        -118,
-        -122
+        -319.0,
+        -118.0,
+        -122.0
        ],
        [
-        -402,
-        -148,
-        -69
+        -402.0,
+        -148.0,
+        -69.0
        ],
        [
-        -453,
-        -218,
-        34
+        -453.0,
+        -218.0,
+        34.0
        ]
       ],
       "flat": {
@@ -9566,59 +9593,59 @@
      {
       "points": [
        [
-        -240,
-        40,
-        -126
+        -240.0,
+        40.0,
+        -126.0
        ],
        [
-        -219,
-        40,
-        -126
+        -219.0,
+        40.0,
+        -126.0
        ],
        [
-        -194,
-        21,
-        -136
+        -194.0,
+        21.0,
+        -136.0
        ],
        [
-        -151,
-        -10,
-        -154
+        -151.0,
+        -10.0,
+        -154.0
        ],
        [
-        -109,
-        -14,
-        -151
+        -109.0,
+        -14.0,
+        -151.0
        ],
        [
-        -68,
-        -39,
-        -104
+        -68.0,
+        -39.0,
+        -104.0
        ],
        [
-        -62,
-        -55,
-        -44
+        -62.0,
+        -55.0,
+        -44.0
        ],
        [
-        -59,
-        -59,
-        12
+        -59.0,
+        -78.0,
+        12.0
        ],
        [
-        -57,
-        -73,
-        67
+        -57.0,
+        -110.2,
+        14.4
        ],
        [
-        -57,
-        -105,
-        84
+        -57.0,
+        -131.2,
+        8.4
        ],
        [
-        -57,
-        -137,
-        10
+        -57.0,
+        -167.2,
+        -39.6
        ]
       ],
       "flat": {
@@ -9643,54 +9670,54 @@
      {
       "points": [
        [
-        42,
-        0,
-        -162
+        42.0,
+        0.0,
+        -162.0
        ],
        [
-        42,
-        0,
-        -220
+        42.0,
+        0.0,
+        -220.0
        ],
        [
-        42,
-        16,
-        -310
+        42.0,
+        16.0,
+        -310.0
        ],
        [
-        56,
-        50,
-        -390
+        56.0,
+        50.0,
+        -390.0
        ],
        [
-        73,
-        21,
-        -434
+        73.0,
+        21.0,
+        -434.0
        ],
        [
-        82,
-        -65,
-        -430
+        82.0,
+        -65.0,
+        -430.0
        ],
        [
-        78,
-        -191,
-        -400
+        78.0,
+        -208.0,
+        -408.0
        ],
        [
-        60,
-        -263,
-        -370
+        63.0,
+        -325.0,
+        -394.0
        ],
        [
-        57,
-        -274,
-        -313
+        57.0,
+        -359.2,
+        -295.6
        ],
        [
-        57,
-        -239,
-        -230
+        57.0,
+        -340.0,
+        -270.0
        ]
       ],
       "flat": {},
@@ -9756,54 +9783,54 @@
      {
       "points": [
        [
-        42,
-        0,
-        -162
+        42.0,
+        0.0,
+        -162.0
        ],
        [
-        42,
-        0,
-        -220
+        42.0,
+        0.0,
+        -220.0
        ],
        [
-        42,
-        16,
-        -310
+        42.0,
+        16.0,
+        -310.0
        ],
        [
-        56,
-        50,
-        -390
+        56.0,
+        50.0,
+        -390.0
        ],
        [
-        73,
-        21,
-        -434
+        73.0,
+        21.0,
+        -434.0
        ],
        [
-        82,
-        -65,
-        -430
+        82.0,
+        -65.0,
+        -430.0
        ],
        [
-        78,
-        -191,
-        -400
+        78.0,
+        -208.0,
+        -408.0
        ],
        [
-        60,
-        -263,
-        -370
+        63.0,
+        -325.0,
+        -394.0
        ],
        [
-        57,
-        -274,
-        -313
+        57.0,
+        -359.2,
+        -295.6
        ],
        [
-        57,
-        -239,
-        -230
+        57.0,
+        -340.0,
+        -270.0
        ]
       ],
       "flat": {},
@@ -9822,49 +9849,49 @@
      {
       "points": [
        [
-        179,
-        40,
-        -70
+        179.0,
+        40.0,
+        -70.0
        ],
        [
-        179,
-        40,
-        -125
+        167.0,
+        31.0,
+        -78.0
        ],
        [
-        178,
-        34,
-        -175
+        153.0,
+        4.0,
+        -128.0
        ],
        [
-        136,
-        0,
-        -201
+        131.0,
+        -105.0,
+        -216.0
        ],
        [
-        73,
-        -20,
-        -235
+        67.0,
+        -244.0,
+        -294.0
        ],
        [
-        38,
-        -130,
-        -263
+        34.0,
+        -314.0,
+        -320.0
        ],
        [
-        29,
-        -225,
-        -305
+        29.0,
+        -357.0,
+        -302.0
        ],
        [
-        29,
-        -260,
-        -287
+        26.0,
+        -348.0,
+        -289.0
        ],
        [
-        29,
-        -239,
-        -230
+        29.0,
+        -340.0,
+        -270.0
        ]
       ],
       "flat": {},
@@ -9920,49 +9947,49 @@
      {
       "points": [
        [
-        179,
-        40,
-        -70
+        179.0,
+        40.0,
+        -70.0
        ],
        [
-        179,
-        40,
-        -125
+        167.0,
+        31.0,
+        -78.0
        ],
        [
-        178,
-        34,
-        -175
+        153.0,
+        4.0,
+        -128.0
        ],
        [
-        136,
-        0,
-        -201
+        131.0,
+        -105.0,
+        -216.0
        ],
        [
-        73,
-        -20,
-        -235
+        67.0,
+        -244.0,
+        -294.0
        ],
        [
-        38,
-        -130,
-        -263
+        34.0,
+        -314.0,
+        -320.0
        ],
        [
-        29,
-        -225,
-        -305
+        29.0,
+        -357.0,
+        -302.0
        ],
        [
-        29,
-        -260,
-        -287
+        26.0,
+        -348.0,
+        -289.0
        ],
        [
-        29,
-        -239,
-        -230
+        29.0,
+        -340.0,
+        -270.0
        ]
       ],
       "flat": {},
@@ -9981,49 +10008,49 @@
      {
       "points": [
        [
-        -179,
-        40,
-        -70
+        -179.0,
+        40.0,
+        -70.0
        ],
        [
-        -179,
-        40,
-        -125
+        -182.0,
+        56.0,
+        -53.0
        ],
        [
-        -178,
-        33,
-        -176
+        -176.0,
+        -21.0,
+        -136.0
        ],
        [
-        -120,
-        0,
-        -201
+        -149.0,
+        -99.0,
+        -216.0
        ],
        [
-        -67,
-        -48,
-        -244
+        -63.0,
+        -250.0,
+        -300.0
        ],
        [
-        -30,
-        -148,
-        -263
+        -21.0,
+        -324.0,
+        -315.0
        ],
        [
-        -9,
-        -225,
-        -305
+        -11.0,
+        -341.0,
+        -305.0
        ],
        [
-        1,
-        -260,
-        -287
+        -7.0,
+        -335.0,
+        -273.0
        ],
        [
-        1,
-        -239,
-        -230
+        1.0,
+        -340.0,
+        -270.0
        ]
       ],
       "flat": {},
@@ -10079,49 +10106,49 @@
      {
       "points": [
        [
-        -179,
-        40,
-        -70
+        -179.0,
+        40.0,
+        -70.0
        ],
        [
-        -179,
-        40,
-        -125
+        -182.0,
+        56.0,
+        -53.0
        ],
        [
-        -178,
-        33,
-        -176
+        -176.0,
+        -21.0,
+        -136.0
        ],
        [
-        -120,
-        0,
-        -201
+        -149.0,
+        -99.0,
+        -216.0
        ],
        [
-        -67,
-        -48,
-        -244
+        -63.0,
+        -250.0,
+        -300.0
        ],
        [
-        -30,
-        -148,
-        -263
+        -21.0,
+        -324.0,
+        -315.0
        ],
        [
-        -9,
-        -225,
-        -305
+        -11.0,
+        -341.0,
+        -305.0
        ],
        [
-        1,
-        -260,
-        -287
+        -7.0,
+        -335.0,
+        -273.0
        ],
        [
-        1,
-        -239,
-        -230
+        1.0,
+        -340.0,
+        -270.0
        ]
       ],
       "flat": {},
@@ -10175,6 +10202,7 @@
     134,
     212,
     133,
+    219,
     130,
     131,
     140,

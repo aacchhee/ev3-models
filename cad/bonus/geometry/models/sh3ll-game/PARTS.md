@@ -8,7 +8,7 @@
 - Franklin W. Cain [fwcain] — `1-4con7.dat`, `1-4ring2.dat`, `1-4ring5.dat`, `1-4ring8.dat`, `1-4ring9.dat`, `48/1-4cyls.dat`, `48/1-4ndis.dat`
 - Gerald Lasser [GeraldLasser] — `1-16tang.dat`, `48/1-8aring.dat`, `bush0a.dat`, `s/60483s02.dat`
 - Guy Vivan [guyvivan] — `2780.dat`, `32054.dat`, `32140.dat`, `41239.dat`, `41669.dat`, `48989.dat`
-- Ishino Keiichiro — `32278.dat`, `32348.dat`
+- Ishino Keiichiro — `32271.dat`, `32278.dat`, `32348.dat`
 - J.C. Tchang [tchang] — `3-16cylo.dat`, `3-8cylo.dat`, `axl3hole.dat`
 - James Jessiman — `1-4cyli.dat`, `1-4cyls.dat`, `1-4disc.dat`, `1-4edge.dat`, `1-4ndis.dat`, `1-8cyli.dat`, `1-8disc.dat`, `1-8edge.dat`, `1-8ndis.dat`, `1-8sphe.dat`, `2-4cyli.dat`, `2-4disc.dat`, `2-4edge.dat`, `2-4ndis.dat`, `2-4ring3.dat`, `3-4ndis.dat`, `3-8cyli.dat`, `3-8edge.dat`, `3706.dat`, `3713.dat`, `4-4cyli.dat`, `4-4disc.dat`, `4-4edge.dat`, `4-4ndis.dat`, `4-4ring1.dat`, `4-4ring2.dat`, `4-4ring3.dat`, `4-4ring4.dat`, `4-8sphe.dat`, `4519.dat`, `6536.dat`, `6558.dat`, `6587.dat`, `axlehol2.dat`, `axlehol3.dat`, `axlehol4.dat`, `axlehol5.dat`, `axlehole.dat`, `box.dat`, `box3u8p.dat`, `box4.dat`, `box5.dat`, `connect.dat`, `peghole.dat`, `rect.dat`, `stud2.dat`, `tri3.dat`
 - Jeff Boen [onyx] — `6575a.dat`
