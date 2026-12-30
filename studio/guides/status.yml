@@ -24,7 +24,7 @@ author-pages:
 checked:
   colour: yellow
   text: ["Our instructions are complete and passed all checks and independent reviews. Nobody has built this version from them yet.", "Veiledningen vår er komplett og har bestått alle kontroller og uavhengige gjennomganger. Ingen har bygd denne versjonen etter den ennå.", "Наша инструкция полная и прошла все проверки, включая независимую. По ней ещё никто не собирал эту версию.", "Unsere Anleitung ist vollständig und hat alle Prüfungen einschließlich der unabhängigen Begutachtung bestanden. Noch hat niemand diese Version danach gebaut."]
-  models: [sambot, discovery, discovery-range, discovery-dual, endeavour, droidbot-2, compact-bot, triple-torque, color-sorter, gyro-boy, quadcopter, cor3, wytch3, droidbot-jr, robot-arm, puppy, upright-rover-core, raised-load-cart, passive-scoop, enterprise, enterprise-range, enterprise-dual, flipper-sumo, track3r, track3r-ball, track3r-claw, track3r-hammer, track3r-spinner, driving-base, cyberbot, seesaw, egg-decorator-core, nxt-camp-bot, four-wheel-sumo, nxtbot, nxt-driving-base, im-possible-too, el3ctric-guitar, ev3ram-candy-machine, ev3ram-clock-2, flipper-sumo-core, kraz3, droidbot-model-c, ev3ram-card-dispenser]
+  models: [sambot, discovery, discovery-range, discovery-dual, endeavour, droidbot-2, compact-bot, triple-torque, color-sorter, gyro-boy, quadcopter, cor3, wytch3, droidbot-jr, robot-arm, puppy, upright-rover-core, raised-load-cart, passive-scoop, enterprise, enterprise-range, enterprise-dual, flipper-sumo, track3r, track3r-ball, track3r-claw, track3r-hammer, track3r-spinner, driving-base, cyberbot, seesaw, egg-decorator-core, nxt-camp-bot, four-wheel-sumo, nxtbot, nxt-driving-base, im-possible-too, el3ctric-guitar, ev3ram-candy-machine, ev3ram-clock-2, flipper-sumo-core, kraz3, droidbot-model-c, ev3ram-card-dispenser, sh3ll-game, ev3d4, mr-b3am, ev3meg, wack3m, ev3ram-card-shuffler, dinor3x]
 changed:
   colour: yellow
   text: ["This is LEGO's robot, but we moved two beams so the rechargeable battery fits. The steps passed an independent check. Nobody has built this version from them yet.", "Dette er LEGOs robot, men vi har flyttet to bjelker så det oppladbare batteriet får plass. Trinnene har bestått en uavhengig kontroll. Ingen har bygd denne versjonen etter dem ennå.", "Это робот LEGO, но мы сдвинули две балки, чтобы поместился аккумулятор. Шаги прошли независимую проверку. По ним ещё никто не собирал эту версию.", "Das ist der Roboter von LEGO, aber wir haben zwei Balken versetzt, damit der Akku passt. Die Schritte haben eine unabhängige Prüfung bestanden. Noch hat niemand diese Version danach gebaut."]
@@ -36,7 +36,7 @@ raised:
 review-pending:
   colour: red
   text: ["We still need to verify all the steps in this version.", "Vi må fortsatt kontrollere alle trinnene i denne versjonen.", "Проверка всех шагов этой версии ещё не завершена.", "Die Prüfung aller Schritte dieser Version ist noch nicht abgeschlossen."]
-  models: [ev3d4, dinor3x, ev3meg]
+  models: []
 mistakes:
   colour: red
   text: ["Our check found mistakes in our drawings or texts. Follow the author's own pages until the next version.", "Kontrollen vår fant feil i tegningene eller tekstene våre. Følg forfatterens egne sider til neste versjon.", "При проверке нашлись ошибки в наших рисунках или текстах. До следующей версии собирайте по страницам автора.", "Unsere Kontrolle fand Fehler in unseren Zeichnungen oder Texten. Folge bis zur nächsten Version den Seiten des Autors."]
@@ -44,7 +44,7 @@ mistakes:
 lego:
   colour: red
   text: ["We redrew LEGO's guide and are still checking our drawings. If a step does not fit, follow LEGO's own guide.", "Vi har tegnet LEGOs veiledning på nytt og kontrollerer fortsatt tegningene. Hvis et trinn ikke passer, følger du LEGOs egen veiledning.", "Мы перерисовали инструкцию LEGO и ещё проверяем рисунки. Если шаг не сходится, собирайте по инструкции LEGO.", "Wir haben die Anleitung von LEGO neu gezeichnet und prüfen die Bilder noch. Wenn ein Schritt nicht passt, folge der Anleitung von LEGO."]
-  models: [mr-b3am, wack3m, ev3rstorm]
+  models: [ev3rstorm]
 checking:
   colour: red
   text: ["We designed this version and are still checking it. Some steps may not fit.", "Vi har laget denne versjonen og kontrollerer den fortsatt. Noen trinn passer kanskje ikke.", "Эту версию придумали мы и ещё проверяем её. Некоторые шаги могут не сойтись.", "Diese Version haben wir entworfen und prüfen sie noch. Manche Schritte passen vielleicht nicht."]
@@ -56,7 +56,7 @@ repaired:
 repair:
   colour: red
   text: ["Our check found a part of this design that has to change. Wait for the next version before you build it.", "Kontrollen vår fant noe i konstruksjonen som må endres. Vent på neste versjon før du bygger.", "При проверке нашлась деталь конструкции, которую надо изменить. Подождите новую версию, прежде чем собирать.", "Bei der Prüfung fanden wir eine Stelle, die geändert werden muss. Warte mit dem Bauen auf die nächste Version."]
-  models: [sh3ll-game]
+  models: []
 battery:
   colour: red
   text: ["This version does not fit an EV3 with the rechargeable battery. It fits only with the plain battery cover.", "Denne versjonen passer ikke med det oppladbare batteriet på EV3. Den passer bare med det vanlige batteridekselet.", "Эта версия не подходит к EV3 с аккумулятором, только с обычной крышкой для батареек.", "Diese Version passt nicht zum EV3 mit Akku, nur mit dem normalen Batteriedeckel."]
@@ -85,10 +85,6 @@ incomplete:
   colour: white
   text: ["We have a program and only short notes for this robot. Build it from the original guide.", "Vi har et program og bare korte notater til denne roboten. Bygg den etter originalveiledningen.", "Для этого робота у нас есть программа и только короткие подсказки. Собирайте по оригинальной инструкции.", "Für diesen Roboter haben wir ein Programm und nur kurze Hinweise. Baue ihn nach der Originalanleitung."]
   models: [balanc3r, balanc3r-remote, domabot, egg-decorator, explor3r, explor3r-remote, gripp3r, r3ptar, spik3r]
-ev3ram-card-shuffler:
-  colour: red
-  text: ["These drawings are new. We have yet to build from them.", "Disse tegningene er nye. Vi har ennå ikke bygd etter dem.", "Это новые рисунки. Мы ещё не собирали по ним модель.", "Diese Zeichnungen sind neu. Wir haben noch nicht danach gebaut."]
-  models: [ev3ram-card-shuffler]
 ev3ram-rudolph:
   colour: red
   text: ["These drawings are new. We have yet to build from them.", "Disse tegningene er nye. Vi har ennå ikke bygd etter dem.", "Это новые рисунки. Мы ещё не собирали по ним модель.", "Diese Zeichnungen sind neu. Wir haben noch nicht danach gebaut."]
