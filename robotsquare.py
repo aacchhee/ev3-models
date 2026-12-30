@@ -56,7 +56,12 @@ class Bobb3e(FrontFirst):
         rock(self, "A", 40)
 
 
-class Dinor3x(Robot):
+class Dinor3x(FrontFirst):
+    """The head is the front. B drives the left legs. Set the cranks half a turn apart first.
+
+    By calculation the feet on the floor then move toward the head at positive power.
+    """
+
     @command
     def open_jaw(self):
         self.motor("A", degrees=45, speed=15)
@@ -89,8 +94,8 @@ class Ev3d4(FrontFirst):
         rock(self, "A", 20)
 
 
-class Ev3meg(Robot):
-    """Downward reflected light on 3, forward IR on 4."""
+class Ev3meg(FrontFirst):
+    """The display and both sensors are the front. C drives the left wheel by calculation."""
 
     def __init__(self):
         super().__init__("CB")

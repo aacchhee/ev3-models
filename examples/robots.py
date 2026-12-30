@@ -3,7 +3,6 @@
 from examples.community import rover_lesson
 from models import Ev3rstorm, Explor3r, Gripp3r, R3ptar, Spik3r
 from robot import brick_lesson, command
-from robotsquare import Dinor3x
 
 
 def tracks(robot):
@@ -145,7 +144,6 @@ def storm(robot):
     robot.led("off")
 
 
-@brick_lesson(robot=Dinor3x, max_iterations=10)
 def dinosaur(robot):
     """Walk with the remote. Press the beacon to open the jaw and release it to close."""
     ticks = 0
@@ -165,7 +163,7 @@ def dinosaur(robot):
         elif key == 8:
             robot.drive(0.2, speed=-speed)
         elif key == 1 or key == 3:
-            turn = (0, 200, 0, -200)[key]
+            turn = (0, -200, 0, 200)[key]
             robot.drive(0.2, speed=speed, turn=turn)
         elif key == 4:
             robot.show("Check leg switch")
@@ -176,6 +174,9 @@ def dinosaur(robot):
         previous = key
     if previous == 9:
         robot.close_jaw()
+
+
+dinosaur = rover_lesson("dinor3x", dinosaur, max_iterations=10)
 
 
 @brick_lesson(robot=R3ptar, max_iterations=8)

@@ -520,6 +520,9 @@ robots:
   - models: ["ev3rstorm"]
     summary: ["A humanoid on tracked feet can turn, react to obstacles and perform a routine.","En menneskelignende robot med belteføtter kan svinge, reagere på hindringer og danse.","Человекоподобный робот на гусеницах умеет поворачивать, реагировать на преграды и танцевать.","Ein Roboter mit Kettenfüßen kann wenden, auf Hindernisse reagieren und tanzen."]
     projects: ["ir","freeze","dance"]
+    use:
+      - ["Download remote.py from Model files at the bottom of this page. Open it in Brick Studio with Open code. Channel 1 drives the tracks. Channel 2 turns the tool on the arm. The touch sensor ends the program.", "Last ned remote.py fra Modellfiler nederst på denne siden. Åpne filen i Brick Studio med Åpne kode. Kanal 1 kjører beltene. Kanal 2 dreier verktøyet på armen. Trykksensoren avslutter programmet.", "Скачайте remote.py: ссылка «Файлы модели» внизу этой страницы. Откройте файл в Brick Studio кнопкой «Открыть код». Канал 1 управляет гусеницами. Канал 2 поворачивает инструмент на руке. Датчик касания завершает программу.", "Lade remote.py herunter, unter Modelldateien am Ende dieser Seite. Öffne die Datei in Brick Studio mit Code öffnen. Kanal 1 steuert die Ketten. Kanal 2 dreht das Werkzeug am Arm. Der Berührungssensor beendet das Programm."]
+      - ["B drives the robot’s left track and C the right one. Point the launcher away from people and animals.", "B driver robotens venstre belte og C det høyre. Pek kasteren bort fra mennesker og dyr.", "B вращает левую гусеницу робота, C правую. Не направляйте пусковую установку на людей и животных.", "B treibt die linke Kette des Roboters an, C die rechte. Richte den Werfer nicht auf Menschen oder Tiere."]
   - models: ["r3ptar"]
     summary: ["A mechanical snake uses infrared vision to notice visitors near its head.","En mekanisk slange merker besøkende nær hodet med en infrarød sensor.","Механическая змея замечает гостей у головы с помощью ИК-датчика.","Eine mechanische Schlange erkennt Besucher vor ihrem Kopf mit Infrarot."]
     projects: ["range","visitor","story"]
@@ -628,6 +631,9 @@ robots:
   - models: ["dinor3x"]
     summary: ["A walking dinosaur combines moving legs with a motorised jaw.","En gående dinosaur har bevegelige bein og motorstyrt kjeve.","Шагающий динозавр двигает ногами и управляет челюстью с помощью мотора.","Ein laufender Dinosaurier hat bewegliche Beine und einen motorisierten Kiefer."]
     projects: ["stride","tracks","freeze"]
+    use:
+      - ["Before the first walk, switch off the EV3 and turn one crank half a turn by hand. The left and right legs then take turns.", "Slå av EV3 før den første turen og drei den ene sveiven en halv omdreining for hånd. Da beveger venstre og høyre bein seg etter tur.", "Перед первой прогулкой выключите EV3 и поверните рукой один кривошип на пол-оборота. Тогда левые и правые ноги будут шагать по очереди.", "Schalte vor dem ersten Lauf den EV3 aus und drehe eine der Kurbeln von Hand eine halbe Umdrehung weiter. Dann bewegen sich die linken und die rechten Beine abwechselnd."]
+      - ["B drives the left legs and C the right ones. The head is on the front. By calculation the dinosaur walks forward at a minus speed.", "B driver beina til venstre og C dem til høyre. Hodet er foran. Ifølge beregningen går dinosauren forover når farten har minus foran.", "B двигает левые ноги, C правые. Голова спереди. По расчёту динозавр идёт вперёд при скорости со знаком минус.", "B bewegt die linken Beine, C die rechten. Der Kopf ist vorn. Laut Berechnung läuft der Dinosaurier bei einer Geschwindigkeit mit Minus vorwärts."]
   - models: ["ev3d4"]
     summary: ["A remote-controlled droid rolls around and can signal with its lights.","En fjernstyrt droide ruller rundt og kan gi lyssignaler.","Колёсный дроид управляется с пульта и подаёт световые сигналы.","Ein ferngesteuerter Droide rollt umher und gibt Lichtsignale."]
     projects: ["ir","return","dance"]
@@ -638,6 +644,9 @@ robots:
   - models: ["ev3meg"]
     summary: ["This rolling robot can follow a stripe and watch for obstacles ahead.","Denne roboten kan følge en stripe og se etter hindringer foran seg.","Этот робот едет по полосе и замечает преграды впереди.","Dieser Roboter folgt einem Streifen und achtet auf Hindernisse."]
     projects: ["line","freeze","warehouse"]
+    use:
+      - ["In the Movement blocks, choose C as the left motor and B as the right motor.", "Velg C som venstre motor og B som høyre motor i blokkene under Bevegelse.", "В блоках «Движение» выберите C левым мотором, а B правым.", "Wähle in den Blöcken unter Bewegung C als linken und B als rechten Motor."]
+      - ["The display is on the front. In the Movement blocks, choose a minus speed to go forward or turn on the spot.", "Skjermen er foran. Velg minus foran farten i blokkene under Bevegelse for å kjøre forover eller snu på stedet.", "Экран спереди. В блоках «Движение» выбирайте скорость со знаком минус, чтобы ехать вперёд или разворачиваться на месте.", "Das Display ist vorn. Wähle in den Blöcken unter Bewegung eine Geschwindigkeit mit Minus, um vorwärts zu fahren oder auf der Stelle zu drehen."]
   - models: ["kraz3"]
     summary: ["KRAZ3 nods and reacts to colours and touch.","KRAZ3 nikker og reagerer på farger og berøring.","KRAZ3 кивает и реагирует на цвета и касания.","KRAZ3 nickt und reagiert auf Farben und Berührungen."]
     projects: ["pet","ir","dance"]
@@ -656,11 +665,15 @@ robots:
   - models: ["wack3m"]
     summary: ["Three moving targets turn the build into a reaction game.","Tre bevegelige mål gjør modellen til et reaksjonsspill.","Три подвижные мишени превращают модель в игру на реакцию.","Drei bewegliche Ziele machen das Modell zum Reaktionsspiel."]
     projects: ["react","memory","buttons"]
+    use:
+      - ["C lifts the target next to the EV3, A the middle one and B the one farthest away.", "C løfter målet ved siden av EV3, A det i midten og B det som er lengst unna.", "C поднимает мишень рядом с EV3, A среднюю, B самую дальнюю.", "C hebt das Ziel neben dem EV3, A das mittlere und B das am weitesten entfernte."]
+      - ["Start with all targets down. Turn B or C 25 degrees, or A 90 degrees, with a plus speed. Turn back by the same angle to lower the target.", "Start med alle målene nede. Drei B eller C 25 grader, eller A 90 grader, med pluss foran farten. Drei like langt tilbake for å senke målet.", "Начинайте, когда все мишени внизу. Поверните B или C на 25 градусов либо A на 90 градусов с положительной скоростью. Чтобы опустить мишень, поверните мотор назад на тот же угол.", "Beginne mit allen Zielen unten. Drehe B oder C um 25 Grad oder A um 90 Grad, mit positiver Geschwindigkeit. Drehe um denselben Winkel zurück, um das Ziel zu senken."]
   - models: ["sh3ll-game"]
     summary: ["Moving cups hide a token and test your memory.","Begre som flytter seg skjuler en brikke og tester hukommelsen.","Подвижные стаканчики прячут фишку и проверяют память.","Bewegliche Becher verstecken einen Spielstein und testen dein Gedächtnis."]
     projects: ["shell","undo","buttons"]
     use:
       - ["Open examples/robotsquare.py in a text editor and find sh3ll_game. Follow the EV3 Models README to install the examples. In the project folder run python -m examples sh3ll-game --steps to follow two swaps offline.", "Åpne examples/robotsquare.py i et tekstredigeringsprogram og finn sh3ll_game. Følg oppsettet i README for EV3 Models og kjør python -m examples sh3ll-game --steps i prosjektmappen. Følg to bytter uten å koble til EV3.", "Откройте examples/robotsquare.py в текстовом редакторе и найдите sh3ll_game. Выполните установку по README проекта EV3 Models и запустите в папке проекта команду python -m examples sh3ll-game --steps. Проследите за двумя перестановками без подключения EV3.", "Öffne examples/robotsquare.py im Texteditor und suche sh3ll_game. Folge der Einrichtung in der README von EV3 Models und führe im Projektordner python -m examples sh3ll-game --steps aus. Verfolge zwei Wechsel ohne angeschlossenen EV3."]
+      - ["Facing the screen, B is on the left and swaps the left pair of cups. C on the right swaps the right pair. Keep your hands clear while they turn.", "Sett mot skjermen er B til venstre og bytter plass på de to venstre koppene. C til høyre bytter de to høyre. Hold hendene unna mens de dreier.", "Если смотреть на экран, B слева меняет местами левую пару стаканчиков, C справа меняет правую. Не подносите руки, пока они вращаются.", "Beim Blick auf das Display ist B links und vertauscht das linke Becherpaar. C rechts vertauscht das rechte. Halte die Hände fern, solange sie sich drehen."]
   - models: ["el3ctric-guitar"]
     summary: ["A sensor reads hand position along the neck. A touch switch acts as the pick.","En sensor måler håndstillingen på halsen. En bryter fungerer som plekter.","Датчик определяет положение руки на грифе. Кнопка заменяет медиатор.","Ein Sensor erkennt die Handposition am Hals. Ein Taster dient als Plektrum."]
     projects: ["fret","range","dots"]

@@ -1,7 +1,8 @@
 """Bounded bonus-model exercises. Use empty, manually centered mechanisms."""
 
+from examples.community import rover_lesson
 from robot import brick_lesson
-from robotsquare import Bobb3e, Ev3meg, Kraz3, MrB3am, Plott3r, Rac3r, Robodoz3r, Sh3llGame, Wack3m
+from robotsquare import Bobb3e, Kraz3, MrB3am, Plott3r, Rac3r, Robodoz3r, Sh3llGame, Wack3m
 
 
 @brick_lesson(robot=Rac3r)
@@ -37,7 +38,6 @@ robodoz3r = brick_lesson(tool_carrier, robot=Robodoz3r)
 bobb3e = brick_lesson(tool_carrier, robot=Bobb3e)
 
 
-@brick_lesson(robot=Ev3meg)
 def ev3meg(robot):
     for _ in range(8):
         light = robot.reflection(3)
@@ -48,6 +48,9 @@ def ev3meg(robot):
             robot.show("Obstacle", proximity)
             break
         robot.drive(0.15, speed=15, turn=turn)
+
+
+ev3meg = rover_lesson("ev3meg", ev3meg)
 
 
 @brick_lesson(robot=Kraz3)
