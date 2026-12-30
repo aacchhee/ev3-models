@@ -61,6 +61,7 @@ v=build/verification/models/robot-arm
 python "$h/check_fit.py"
 python -O "$h/check_fit.py"
 python "$h/check_routes.py"
+python "$h/check_transfer.py"
 python "$h/check_pulls.py"
 python tools/routine-check/routine.py "$v/model.ldr" "$v/reader.json" --sets 45544 --library ldraw/used-parts.zip --json build/h25-checks.json
 python tools/hole-marks/check_shapes.py
@@ -79,3 +80,20 @@ Use `check_pulls.py` to sample relative approaches including separated loose gro
 `check_fit.py` also follows the sign of both large motors through the gears. Negative C leaves the touch sensor and swings the arm away from the EV3. Positive B lowers the arm. `initial_pose.py` draws the moves in steps 188 and 189, in the order the program makes them. Pale parts show the start, full colour shows the pose after the move, and blue arrows show motion. Green arrows always mean insertion. The program notices a motor that stands still, but no sensor sees which way a joint moves. An arm that swings the wrong way should keep the touch sensor pressed, which ends the test. The same goes for swapped B and C cables. A lift that moves the wrong way goes unnoticed, and the final reading can still pass. The open gripper sits at the end of its travel, so it closes by the same amount whichever way A turns. The adult must watch each first move.
 
 `leads.py` draws each flat cable between two keyed 933c01 plugs, using [flat_cable.py](../../../../flat_cable.py). The cable section is 6.4 × 2.4 mm with rounded edges. `check_routes.py` checks the plug direction, the whole cable width, cable lengths, insertion paths and space around each latch. It then moves the devices through 69 sampled poses covering the empty check, the foam transfer and neighbouring positions. The loops between the plugs are assumed shapes. Real cables bend differently, so watch them on the bench. Leave the spare length in broad outside loops. Keep cable 1 clear of both red locking pins. At the motor ports keep C low, B outside the turntable and A above both. Place the colour sensor cable 3 above cable 1 on the other side. The bench check must cover cable flex, touch sensor release and return, light at level, lift direction, clearance and settling after release. Keep the gripper empty and all hands outside the travel area. A low light reading at level must stop the exercise. Never raise the arm to find a brighter reading.
+
+
+## Separate foam trial
+
+The [adult instructions](../../../../../robots/robot-arm/START.md) use the same
+45544 assembly. Keep steps 183–192 unloaded. The block is a test material.
+The foam path extends past the 10° empty check shown in step 190.
+
+`check_transfer.py` uses the actual link length, four finger meshes, six loose
+load pieces set aside and the eight foot centres. It evaluates ±2 shaft counts
+and adds ±4° of crank play for the grip. It assumes soft material giving
+0.20–0.75 N per side across the calculated gap and dry contact with friction
+coefficient at least 0.20. The estimates use 0.08 Nm for A and 0.20 Nm for B
+with 75% and 65% transmission efficiency respectively. These are running
+assumptions. No static holding torque is guaranteed with the power off.
+The mass and acceleration estimates in the script must be checked against
+the assembled arm. Stop for any slip, sag, drag, cable pull or base movement.
