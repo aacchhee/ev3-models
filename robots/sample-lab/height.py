@@ -24,9 +24,9 @@ def lesson(robot: ClassroomRobot):
                 robot.write("Sample A")
             else:
                 robot.write("Sample B")
-            robot.write("Load 100 g", 1)
-            robot.write("Ready? RIGHT", 2)
-            robot.write("STOP centre", 3)
+            robot.write("Load 100 g", 2)
+            robot.write("Ready? RIGHT", 3)
+            robot.write("STOP centre", 4)
             robot.reset_timer()
             key = 0
             while ok and key < 3:
@@ -42,7 +42,7 @@ def lesson(robot: ClassroomRobot):
                         key = 3
                 robot.wait(0.04)
             if ok:
-                robot.write("Hands clear", 4)
+                robot.write("Hands clear", 5)
                 robot.reset_timer()
                 while ok and robot.timer() < 5:
                     if robot.button_is("center", "pressed"):
@@ -85,8 +85,8 @@ def lesson(robot: ClassroomRobot):
                         ok = False
                 else:
                     height = 12 + robot.round(24 * (low - gap) / span)
-                    robot.write("Loaded mm", 5)
-                    robot.write(height, 6)
+                    robot.write("Loaded mm", 6)
+                    robot.write(height, 7)
                     if height < 10 or height > 43:
                         why = "Check height"
                         ok = False
@@ -113,14 +113,14 @@ def lesson(robot: ClassroomRobot):
         robot.write("Too close")
     else:
         robot.write("100 g / mm")
-        robot.write("A", 1)
-        robot.write(a, 2)
-        robot.write("B", 3)
-        robot.write(b, 4)
+        robot.write("A", 2)
+        robot.write(a, 3)
+        robot.write("B", 4)
+        robot.write(b, 5)
         if a > b:
-            robot.write("A thicker", 5)
+            robot.write("A thicker", 6)
         else:
-            robot.write("B thicker", 5)
+            robot.write("B thicker", 6)
     robot.wait(20)
 
 
