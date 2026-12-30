@@ -2,21 +2,21 @@
 
 [EV3 Robots and More](https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-rudolpf-the-rendeer/) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) · [LDraw](../../ldraw/AUTHORS.md)
 
-Design by EV3 Robots and More. Redrawn by Brick Studio. Rear uprights lowered one hole. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).
+© 2014–2020 EV3 Robots and More. Brick Studio redrew and reordered the steps, lowered the rear uprights one hole, reversed four blue pins and used longer leads on A, D and B. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).
 
-Modell av EV3 Robots and More. Tegnet på nytt av Brick Studio. Bakstolpene er senket ett hull. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).
+© 2014–2020 EV3 Robots and More. Brick Studio tegnet trinnene på nytt, endret rekkefølgen, senket bakstolpene ett hull, snudde fire blå pinner og brukte lengre kabler på A, D og B. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).
 
-Модель EV3 Robots and More. Новые иллюстрации Brick Studio. Задние стойки опущены на одно отверстие. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).
+© 2014–2020 EV3 Robots and More. Brick Studio заново нарисовала шаги и изменила их порядок, опустила задние стойки на одно отверстие, развернула четыре синих штифта и удлинила кабели A, D и B. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).
 
-Modell von EV3 Robots and More. Neu gezeichnet von Brick Studio. Hintere Stützen um ein Loch versetzt, nach unten. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).
+© 2014–2020 EV3 Robots and More. Brick Studio zeichnete die Schritte neu, änderte die Reihenfolge, setzte die hinteren Stützen ein Loch tiefer, drehte vier blaue Stifte um und verwendete längere Kabel an A, D und B. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).
 
-Keep clear of the antlers. Press the centre button for one nod.
+Keep clear of the antlers. Press the centre button to tilt the head from side to side.
 
-Hold avstand til geviret. Trykk på midtknappen for ett nikk.
+Hold avstand til geviret. Trykk på midtknappen for å vippe hodet fra side til side.
 
-Не касайтесь рогов. Для одного кивка нажмите центральную кнопку.
+Не касайтесь рогов. Нажмите центральную кнопку, чтобы голова наклонилась в одну сторону, затем в другую.
 
-Halte Abstand zum Geweih. Drücke für ein Nicken die Mitteltaste.
+Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer Seite zur anderen neigt.
 
 ### 1 / 212
 
@@ -724,26 +724,6 @@ Halte Abstand zum Geweih. Drücke für ein Nicken die Mitteltaste.
 
 **EN**
 
-1. Push both pins in halfway.
-
-**NB**
-
-1. Skyv begge stiftene halvveis inn.
-
-**RU**
-
-1. Вставьте оба штифта наполовину.
-
-**DE**
-
-1. Stecke beide Stifte halb ein.
-
-### 37 / 212
-
-![37](guide/37.webp)
-
-**EN**
-
 1. 1 × Frame 5 × 7
 
 **NB**
@@ -757,6 +737,30 @@ Halte Abstand zum Geweih. Drücke für ein Nicken die Mitteltaste.
 **DE**
 
 1. 1 × Rahmen 5 × 7
+
+### 37 / 212
+
+![37](guide/37.webp)
+
+**EN**
+
+1. Push both pins halfway into the short side from outside.
+2. Leave the middle hole empty.
+
+**NB**
+
+1. Skyv begge pinnene halvveis inn i kortsiden fra utsiden.
+2. La det midterste hullet stå tomt.
+
+**RU**
+
+1. Снаружи вставьте оба штифта до половины в короткую сторону рамы.
+2. Оставьте среднее отверстие свободным.
+
+**DE**
+
+1. Drücke beide Stifte von außen halb in die kurze Seite.
+2. Lass das mittlere Loch frei.
 
 ### 38 / 212
 
@@ -984,19 +988,23 @@ Halte Abstand zum Geweih. Drücke für ein Nicken die Mitteltaste.
 
 **EN**
 
-1. 1 × Axle with stud 3L
+1. Push the 3L axle through the large gear and the black beam into the motor.
+2. Seat the stud against the gear.
 
 **NB**
 
-1. 1 × Aksel med knott 3L
+1. Skyv 3L-akselen gjennom det store tannhjulet og den svarte bjelken inn i motoren.
+2. Skyv knotten helt inntil tannhjulet.
 
 **RU**
 
-1. 1 × Ось со штифтом 3L
+1. Пропустите ось 3L через большую шестерню и чёрную балку в мотор.
+2. Доведите шляпку оси до шестерни.
 
 **DE**
 
-1. 1 × Achse mit Noppe 3L
+1. Schiebe die 3L-Achse durch das große Zahnrad und den schwarzen Balken in den Motor.
+2. Schiebe die Noppe bis ans Zahnrad.
 
 ### 50 / 212
 
@@ -1005,18 +1013,26 @@ Halte Abstand zum Geweih. Drücke für ein Nicken die Mitteltaste.
 **EN**
 
 1. Hold the first L beam beside the frame.
+2. Support the loose head through step 60.
+3. The red bush secures it at step 61.
 
 **NB**
 
 1. Hold den første L-bjelken ved rammen.
+2. Støtt det løse hodet til og med trinn 60.
+3. Den røde bøssingen låser hodet i trinn 61.
 
 **RU**
 
 1. Придержите первую Г-образную балку у рамы.
+2. Поддерживайте свободную голову до конца шага 60.
+3. Красная втулка закрепит голову на шаге 61.
 
 **DE**
 
 1. Halte den ersten L-Balken neben den Rahmen.
+2. Stütze den losen Kopf bis zum Ende von Schritt 60.
+3. Die rote Buchse sichert ihn in Schritt 61.
 
 ### 51 / 212
 
@@ -1204,19 +1220,27 @@ Halte Abstand zum Geweih. Drücke für ein Nicken die Mitteltaste.
 
 **EN**
 
-1. 1 × Axle 4L with stop
+1. Support the head.
+2. Push the 4L axle through the middle of the beam, the small gear and the red cross hole.
+3. With the stop against the beam, about 5 mm sticks out beyond the red part.
 
 **NB**
 
-1. 1 × Aksel 4L med stopp
+1. Støtt hodet.
+2. Skyv 4L-akselen gjennom midten av bjelken, det lille tannhjulet og det røde krysshullet.
+3. Når stoppen ligger mot bjelken, stikker omtrent 5 mm ut forbi den røde delen.
 
 **RU**
 
-1. 1 × Ось 4L с упором
+1. Придерживайте голову.
+2. Вставьте ось 4L в среднее отверстие балки, затем в малую шестерню и крестообразное отверстие красной детали.
+3. Когда упор коснётся балки, за красной деталью останется около 5 мм оси.
 
 **DE**
 
-1. 1 × Achse 4L mit Anschlag
+1. Stütze den Kopf.
+2. Schiebe die 4L-Achse durch die Mitte des Balkens, das kleine Zahnrad und das rote Kreuzloch.
+3. Liegt der Anschlag am Balken an, stehen etwa 5 mm über das rote Teil hinaus.
 
 ### 61 / 212
 
@@ -1224,19 +1248,23 @@ Halte Abstand zum Geweih. Drücke für ein Nicken die Mitteltaste.
 
 **EN**
 
-1. 1 × Bush
+1. Push the red bush onto the tip until it touches the red connector.
+2. Release the head.
 
 **NB**
 
-1. 1 × Hylse
+1. Skyv den røde bøssingen på spissen helt inn til den røde koblingen.
+2. Slipp hodet.
 
 **RU**
 
-1. 1 × Втулка
+1. Наденьте красную втулку на конец оси до красного соединителя.
+2. Отпустите голову.
 
 **DE**
 
-1. 1 × Buchse
+1. Drücke die rote Buchse auf das Ende bis zum roten Verbinder.
+2. Lass den Kopf los.
 
 ### 62 / 212
 
@@ -1524,19 +1552,23 @@ Halte Abstand zum Geweih. Drücke für ein Nicken die Mitteltaste.
 
 **EN**
 
-1. Hold the gear between the tips of the two bent beams.
+1. Hold the gear against the button on the nose sensor.
+2. The 2L axle secures it in step 77.
 
 **NB**
 
-1. Hold tannhjulet mellom endene på de to bøyde bjelkene.
+1. Hold tannhjulet mot knappen på nesesensoren.
+2. 2L-akselen låser det i trinn 77.
 
 **RU**
 
-1. Держите шестерню между концами двух изогнутых балок.
+1. Прижмите шестерню к кнопке датчика на носу.
+2. На шаге 77 ось 2L закрепит шестерню.
 
 **DE**
 
-1. Halte das Zahnrad zwischen die Enden der beiden gebogenen Balken.
+1. Halte das Zahnrad an den Knopf des Nasensensors.
+2. Die 2L-Achse sichert es in Schritt 77.
 
 ### 77 / 212
 
@@ -1544,19 +1576,23 @@ Halte Abstand zum Geweih. Drücke für ein Nicken die Mitteltaste.
 
 **EN**
 
-1. 1 × Notched axle 2L
+1. Push the 2L axle through the gear into the button.
+2. Press the nose and check that it springs back.
 
 **NB**
 
-1. 1 × Aksel 2L med spor
+1. Skyv 2L-akselen gjennom tannhjulet og inn i knappen.
+2. Trykk på nesen og sjekk at den spretter tilbake.
 
 **RU**
 
-1. 1 × Ось 2L с пазами
+1. Вставьте ось 2L через шестерню в кнопку.
+2. Нажмите на нос и проверьте, возвращается ли он в исходное положение.
 
 **DE**
 
-1. 1 × Achse 2L mit Kerben
+1. Schiebe die 2L-Achse durch das Zahnrad in den Knopf.
+2. Drücke die Nase und prüfe, ob sie zurückfedert.
 
 ### 78 / 212
 
@@ -3893,22 +3929,26 @@ Halte Abstand zum Geweih. Drücke für ein Nicken die Mitteltaste.
 **EN**
 
 1. 50 cm · Head → B
-2. Plug in the motor only. Leave the other end free.
+2. Plug in the motor only.
+3. Keep the loose end above the motor, clear of the gears.
 
 **NB**
 
 1. 50 cm · Hode → B
-2. Koble bare til motoren. La den andre enden være løs.
+2. Koble bare til motoren.
+3. Hold den løse enden over motoren, unna tannhjulene.
 
 **RU**
 
-1. 50 cm · Голова → B
-2. Подключите только мотор. Оставьте второй конец свободным.
+1. 50 см · Голова → B
+2. Подключите только мотор.
+3. Держите свободный конец над мотором, вдали от шестерён.
 
 **DE**
 
 1. 50 cm · Kopf → B
-2. Schließe nur den Motor an. Lass das andere Ende frei.
+2. Stecke nur den Motorstecker ein.
+3. Halte das freie Ende über dem Motor, weg von den Zahnrädern.
 
 ### 195 / 212
 
@@ -3916,19 +3956,27 @@ Halte Abstand zum Geweih. Drücke für ein Nicken die Mitteltaste.
 
 **EN**
 
-1. Place the EV3 behind the head. Lower both onto the leg frame. Keep the leads outside.
+1. Hold A and D out to the sides and B up (wires hidden).
+2. Lower the head frame onto the legs, four black pins per motor.
+3. Lower the EV3 behind it, both blue pins into the grey frame beside the motors.
 
 **NB**
 
-1. Sett EV3 bak hodet. Senk begge ned på beinrammen. Hold kablene utenfor.
+1. Hold A og D ut til sidene og B opp (ledningene er skjult).
+2. Senk hoderammen ned på beina, fire svarte pinner per motor.
+3. Senk EV3 bak hodet med begge blå pinnene i den grå rammen ved motorene.
 
 **RU**
 
-1. Поставьте EV3 за головой. Опустите их на раму ног. Оставьте кабели снаружи.
+1. Отведите A и D в стороны, а B вверх (провода скрыты).
+2. Опустите раму головы на ноги, по четыре чёрных штифта на мотор.
+3. Опустите EV3 за головой, вставив оба синих штифта в серую раму рядом с моторами.
 
 **DE**
 
-1. Setze den EV3 hinter den Kopf. Senke beide auf das Beingestell. Halte die Kabel außen.
+1. Halte A und D seitlich weg und B nach oben (Kabel ausgeblendet).
+2. Senke den Kopfrahmen auf die Beine, vier schwarze Stifte je Motor.
+3. Senke den EV3 dahinter ab, beide blauen Stifte in den grauen Rahmen neben den Motoren.
 
 ### 196 / 212
 
@@ -3977,18 +4025,22 @@ Halte Abstand zum Geweih. Drücke für ein Nicken die Mitteltaste.
 **EN**
 
 1. Click the free plug into B.
+2. Loop the spare 13 cm high at the side, clear of the buttons and gears.
 
 **NB**
 
-1. Sett den løse pluggen i B.
+1. Klikk den løse pluggen inn i B.
+2. Legg de siste 13 cm i en høy løkke på siden, unna knappene og tannhjulene.
 
 **RU**
 
-1. Вставьте свободный штекер в порт B.
+1. Вставьте свободный штекер в B до щелчка.
+2. Сверните лишние 13 см в петлю сбоку вверху, подальше от кнопок и шестерён.
 
 **DE**
 
-1. Stecke das freie Ende in B.
+1. Stecke den freien Stecker in B, bis er einrastet.
+2. Lege die übrigen 13 cm als hohe Schlaufe zur Seite, fern von Tasten und Zahnrädern.
 
 ### 199 / 212
 
@@ -4017,18 +4069,26 @@ Halte Abstand zum Geweih. Drücke für ein Nicken die Mitteltaste.
 **EN**
 
 1. 25 cm · IR sensor → 4
+2. Connect the sensor first.
+3. Run the lead outside the frame to port 4.
 
 **NB**
 
 1. 25 cm · IR-sensor → 4
+2. Koble til sensoren først.
+3. Før ledningen utenfor rammen til port 4.
 
 **RU**
 
-1. 25 cm · ИК-датчик → 4
+1. 25 см · ИК-датчик → 4
+2. Сначала подключите датчик.
+3. Проведите кабель снаружи рамы к порту 4.
 
 **DE**
 
 1. 25 cm · IR-Sensor → 4
+2. Schließe zuerst den Sensor an.
+3. Führe das Kabel außen am Rahmen zu Anschluss 4.
 
 ## Change the batteries · Bytt batterier · Замена батареек · Batterien wechseln
 
@@ -4038,19 +4098,23 @@ Halte Abstand zum Geweih. Drücke für ein Nicken die Mitteltaste.
 
 **EN**
 
-1. Press the catches. Remove both ends of cable 4.
+1. Press the catch at port 4 and unplug the lead.
+2. Release the sensor end the same way.
 
 **NB**
 
-1. Trykk inn låsene. Ta ut begge ender av kabel 4.
+1. Trykk inn låsen ved port 4 og trekk ut pluggen.
+2. Løsne pluggen ved sensoren på samme måte.
 
 **RU**
 
-1. Прижмите защёлки. Отсоедините оба конца кабеля 4.
+1. Нажмите на защёлку у порта 4 и выньте штекер.
+2. Так же отсоедините штекер от датчика.
 
 **DE**
 
-1. Drücke die Rastnasen. Löse beide Enden von Kabel 4.
+1. Drücke die Rastnase an Anschluss 4 und ziehe den Stecker ab.
+2. Löse den Stecker am Sensor genauso.
 
 ### 202 / 212
 

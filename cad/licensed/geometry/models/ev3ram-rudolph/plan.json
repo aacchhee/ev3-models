@@ -18,17 +18,17 @@
     "optional": "",
     "boxed": true,
     "credit": [
-      "Design by EV3 Robots and More. Redrawn by Brick Studio. Rear uprights lowered one hole. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).",
-      "Modell av EV3 Robots and More. Tegnet på nytt av Brick Studio. Bakstolpene er senket ett hull. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).",
-      "Модель EV3 Robots and More. Новые иллюстрации Brick Studio. Задние стойки опущены на одно отверстие. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).",
-      "Modell von EV3 Robots and More. Neu gezeichnet von Brick Studio. Hintere Stützen um ein Loch versetzt, nach unten. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0)."
+      "© 2014–2020 EV3 Robots and More. Brick Studio redrew and reordered the steps, lowered the rear uprights one hole, reversed four blue pins and used longer leads on A, D and B. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).",
+      "© 2014–2020 EV3 Robots and More. Brick Studio tegnet trinnene på nytt, endret rekkefølgen, senket bakstolpene ett hull, snudde fire blå pinner og brukte lengre kabler på A, D og B. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).",
+      "© 2014–2020 EV3 Robots and More. Brick Studio заново нарисовала шаги и изменила их порядок, опустила задние стойки на одно отверстие, развернула четыре синих штифта и удлинила кабели A, D и B. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).",
+      "© 2014–2020 EV3 Robots and More. Brick Studio zeichnete die Schritte neu, änderte die Reihenfolge, setzte die hinteren Stützen ein Loch tiefer, drehte vier blaue Stifte um und verwendete längere Kabel an A, D und B. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0)."
     ],
     "use": [
       [
-        "Keep clear of the antlers. Press the centre button for one nod.",
-        "Hold avstand til geviret. Trykk på midtknappen for ett nikk.",
-        "Не касайтесь рогов. Для одного кивка нажмите центральную кнопку.",
-        "Halte Abstand zum Geweih. Drücke für ein Nicken die Mitteltaste."
+        "Keep clear of the antlers. Press the centre button to tilt the head from side to side.",
+        "Hold avstand til geviret. Trykk på midtknappen for å vippe hodet fra side til side.",
+        "Не касайтесь рогов. Нажмите центральную кнопку, чтобы голова наклонилась в одну сторону, затем в другую.",
+        "Halte Abstand zum Geweih. Drücke die Mitteltaste, damit sich der Kopf von einer Seite zur anderen neigt."
       ]
     ],
     "extra": [
@@ -823,73 +823,6 @@
       ],
       "colour": 907
     },
-    "4-free": {
-      "plugs": [
-        232,
-        233
-      ],
-      "cm": 25,
-      "points": [
-        [
-          120.0,
-          -237.2,
-          -57.4
-        ],
-        [
-          120.0,
-          -251.2,
-          -67.9
-        ],
-        [
-          142.0,
-          -206.0,
-          -78.0
-        ],
-        [
-          186.0,
-          -192.0,
-          -76.0
-        ],
-        [
-          237.0,
-          -213.0,
-          -103.0
-        ],
-        [
-          281.0,
-          -271.0,
-          -168.0
-        ],
-        [
-          239.0,
-          -360.0,
-          -224.0
-        ],
-        [
-          177.0,
-          -372.0,
-          -223.0
-        ],
-        [
-          177.0,
-          -372.0,
-          -178.0
-        ]
-      ],
-      "colour": 907,
-      "moves": [
-        [
-          0.0,
-          -35.2,
-          -26.4
-        ],
-        [
-          0.0,
-          0.0,
-          -44.0
-        ]
-      ]
-    },
     "A-start": {
       "plugs": [
         224,
@@ -949,68 +882,6 @@
           -0.0,
           0.0,
           44.0
-        ]
-      ]
-    },
-    "A-join": {
-      "plugs": [
-        224,
-        225
-      ],
-      "cm": 35,
-      "points": [
-        [
-          60.0,
-          -204.0,
-          -248.0
-        ],
-        [
-          60.0,
-          -233.0,
-          -248.0
-        ],
-        [
-          43.0,
-          -290.0,
-          -186.0
-        ],
-        [
-          -67.0,
-          -270.0,
-          -27.0
-        ],
-        [
-          -88.0,
-          -260.0,
-          141.0
-        ],
-        [
-          -12.0,
-          -276.0,
-          222.0
-        ],
-        [
-          63.0,
-          -303.0,
-          240.0
-        ],
-        [
-          63.0,
-          -303.0,
-          199.0
-        ]
-      ],
-      "colour": 901,
-      "moves": [
-        [
-          0,
-          69,
-          1
-        ],
-        [
-          0.0,
-          69.0,
-          45.0
         ]
       ]
     },
@@ -1076,68 +947,6 @@
         ]
       ]
     },
-    "D-join": {
-      "plugs": [
-        226,
-        227
-      ],
-      "cm": 35,
-      "points": [
-        [
-          180.0,
-          -204.0,
-          -248.0
-        ],
-        [
-          180.0,
-          -233.0,
-          -248.0
-        ],
-        [
-          197.0,
-          -290.0,
-          -186.0
-        ],
-        [
-          307.0,
-          -241.0,
-          -34.0
-        ],
-        [
-          327.0,
-          -264.0,
-          117.0
-        ],
-        [
-          237.0,
-          -280.0,
-          221.0
-        ],
-        [
-          147.0,
-          -303.0,
-          232.0
-        ],
-        [
-          147.0,
-          -303.0,
-          199.0
-        ]
-      ],
-      "colour": 902,
-      "moves": [
-        [
-          0,
-          69,
-          1
-        ],
-        [
-          0.0,
-          69.0,
-          45.0
-        ]
-      ]
-    },
     "B-start": {
       "plugs": [
         228,
@@ -1156,14 +965,14 @@
           -102.00698
         ],
         [
-          120.0,
-          -373.0,
-          -136.0
+          119.99899,
+          -373.78358,
+          -92.00698
         ],
         [
-          120.0,
-          -410.0,
-          -138.0
+          119.99899,
+          -410.78358,
+          -94.00698
         ],
         [
           142.0,
@@ -2385,41 +2194,6 @@
       ]
     },
     {
-      "id": "fit-41-42",
-      "refs": [
-        41,
-        42
-      ],
-      "text": [
-        [
-          "Push both pins in halfway."
-        ],
-        [
-          "Skyv begge stiftene halvveis inn."
-        ],
-        [
-          "Вставьте оба штифта наполовину."
-        ],
-        [
-          "Stecke beide Stifte halb ein."
-        ]
-      ],
-      "eye": [
-        0.67,
-        -0.65,
-        -1
-      ],
-      "only": [],
-      "page": 18,
-      "sourceStep": 16,
-      "chapter": [
-        "Head motor",
-        "Hodemotor",
-        "Мотор головы",
-        "Kopfmotor"
-      ]
-    },
-    {
       "id": "fit-43",
       "refs": [
         43
@@ -2443,12 +2217,63 @@
         -0.65,
         -1
       ],
-      "only": [
+      "only": [],
+      "page": 18,
+      "sourceStep": 16,
+      "chapter": [
+        "Head motor",
+        "Hodemotor",
+        "Мотор головы",
+        "Kopfmotor"
+      ]
+    },
+    {
+      "id": "fit-41-42",
+      "refs": [
         41,
         42
       ],
+      "text": [
+        [
+          "Push both pins halfway into the short side from outside.",
+          "Leave the middle hole empty."
+        ],
+        [
+          "Skyv begge pinnene halvveis inn i kortsiden fra utsiden.",
+          "La det midterste hullet stå tomt."
+        ],
+        [
+          "Снаружи вставьте оба штифта до половины в короткую сторону рамы.",
+          "Оставьте среднее отверстие свободным."
+        ],
+        [
+          "Drücke beide Stifte von außen halb in die kurze Seite.",
+          "Lass das mittlere Loch frei."
+        ]
+      ],
+      "eye": [
+        0.67,
+        -0.65,
+        -1
+      ],
+      "only": [
+        43
+      ],
       "page": 18,
-      "sourceStep": 16
+      "sourceStep": 16,
+      "pull": [
+        [
+          [
+            41,
+            42
+          ],
+          [
+            0,
+            0.75,
+            -42
+          ]
+        ]
+      ]
     },
     {
       "id": "fit-44",
@@ -2917,16 +2742,20 @@
       ],
       "text": [
         [
-          "1 × Axle with stud 3L"
+          "Push the 3L axle through the large gear and the black beam into the motor.",
+          "Seat the stud against the gear."
         ],
         [
-          "1 × Aksel med knott 3L"
+          "Skyv 3L-akselen gjennom det store tannhjulet og den svarte bjelken inn i motoren.",
+          "Skyv knotten helt inntil tannhjulet."
         ],
         [
-          "1 × Ось со штифтом 3L"
+          "Пропустите ось 3L через большую шестерню и чёрную балку в мотор.",
+          "Доведите шляпку оси до шестерни."
         ],
         [
-          "1 × Achse mit Noppe 3L"
+          "Schiebe die 3L-Achse durch das große Zahnrad und den schwarzen Balken in den Motor.",
+          "Schiebe die Noppe bis ans Zahnrad."
         ]
       ],
       "eye": [
@@ -2955,7 +2784,23 @@
         55
       ],
       "page": 23,
-      "sourceStep": 20
+      "sourceStep": 20,
+      "detail": {
+        "kind": "cutaway",
+        "axis": 56,
+        "show": [
+          44,
+          53,
+          55
+        ],
+        "eye": [
+          1,
+          0,
+          0
+        ],
+        "width": 68,
+        "overhang": 15
+      }
     },
     {
       "id": "fit-61",
@@ -2964,16 +2809,24 @@
       ],
       "text": [
         [
-          "Hold the first L beam beside the frame."
+          "Hold the first L beam beside the frame.",
+          "Support the loose head through step 60.",
+          "The red bush secures it at step 61."
         ],
         [
-          "Hold den første L-bjelken ved rammen."
+          "Hold den første L-bjelken ved rammen.",
+          "Støtt det løse hodet til og med trinn 60.",
+          "Den røde bøssingen låser hodet i trinn 61."
         ],
         [
-          "Придержите первую Г-образную балку у рамы."
+          "Придержите первую Г-образную балку у рамы.",
+          "Поддерживайте свободную голову до конца шага 60.",
+          "Красная втулка закрепит голову на шаге 61."
         ],
         [
-          "Halte den ersten L-Balken neben den Rahmen."
+          "Halte den ersten L-Balken neben den Rahmen.",
+          "Stütze den losen Kopf bis zum Ende von Schritt 60.",
+          "Die rote Buchse sichert ihn in Schritt 61."
         ]
       ],
       "eye": [
@@ -3530,16 +3383,24 @@
       ],
       "text": [
         [
-          "1 × Axle 4L with stop"
+          "Support the head.",
+          "Push the 4L axle through the middle of the beam, the small gear and the red cross hole.",
+          "With the stop against the beam, about 5 mm sticks out beyond the red part."
         ],
         [
-          "1 × Aksel 4L med stopp"
+          "Støtt hodet.",
+          "Skyv 4L-akselen gjennom midten av bjelken, det lille tannhjulet og det røde krysshullet.",
+          "Når stoppen ligger mot bjelken, stikker omtrent 5 mm ut forbi den røde delen."
         ],
         [
-          "1 × Ось 4L с упором"
+          "Придерживайте голову.",
+          "Вставьте ось 4L в среднее отверстие балки, затем в малую шестерню и крестообразное отверстие красной детали.",
+          "Когда упор коснётся балки, за красной деталью останется около 5 мм оси."
         ],
         [
-          "1 × Achse 4L mit Anschlag"
+          "Stütze den Kopf.",
+          "Schiebe die 4L-Achse durch die Mitte des Balkens, das kleine Zahnrad und das rote Kreuzloch.",
+          "Liegt der Anschlag am Balken an, stehen etwa 5 mm über das rote Teil hinaus."
         ]
       ],
       "eye": [
@@ -3582,11 +3443,23 @@
       ],
       "page": 32,
       "sourceStep": 23,
-      "second": [
-        0.7424038765061041,
-        -0.573576436351046,
-        0.34618861305875415
-      ]
+      "detail": {
+        "kind": "cutaway",
+        "axis": 72,
+        "show": [
+          55,
+          64,
+          71,
+          63
+        ],
+        "eye": [
+          1,
+          0,
+          0
+        ],
+        "width": 84,
+        "overhang": 14
+      }
     },
     {
       "id": "fit-78",
@@ -3595,16 +3468,20 @@
       ],
       "text": [
         [
-          "1 × Bush"
+          "Push the red bush onto the tip until it touches the red connector.",
+          "Release the head."
         ],
         [
-          "1 × Hylse"
+          "Skyv den røde bøssingen på spissen helt inn til den røde koblingen.",
+          "Slipp hodet."
         ],
         [
-          "1 × Втулка"
+          "Наденьте красную втулку на конец оси до красного соединителя.",
+          "Отпустите голову."
         ],
         [
-          "1 × Buchse"
+          "Drücke die rote Buchse auf das Ende bis zum roten Verbinder.",
+          "Lass den Kopf los."
         ]
       ],
       "eye": [
@@ -3647,7 +3524,25 @@
         72
       ],
       "page": 32,
-      "sourceStep": 23
+      "sourceStep": 23,
+      "detail": {
+        "kind": "cutaway",
+        "axis": 72,
+        "show": [
+          55,
+          64,
+          71,
+          63,
+          78
+        ],
+        "eye": [
+          1,
+          0,
+          0
+        ],
+        "width": 84,
+        "overhang": 14
+      }
     },
     {
       "id": "fit-70",
@@ -4621,16 +4516,20 @@
       ],
       "text": [
         [
-          "Hold the gear between the tips of the two bent beams."
+          "Hold the gear against the button on the nose sensor.",
+          "The 2L axle secures it in step 77."
         ],
         [
-          "Hold tannhjulet mellom endene på de to bøyde bjelkene."
+          "Hold tannhjulet mot knappen på nesesensoren.",
+          "2L-akselen låser det i trinn 77."
         ],
         [
-          "Держите шестерню между концами двух изогнутых балок."
+          "Прижмите шестерню к кнопке датчика на носу.",
+          "На шаге 77 ось 2L закрепит шестерню."
         ],
         [
-          "Halte das Zahnrad zwischen die Enden der beiden gebogenen Balken."
+          "Halte das Zahnrad an den Knopf des Nasensensors.",
+          "Die 2L-Achse sichert es in Schritt 77."
         ]
       ],
       "eye": [
@@ -4709,16 +4608,20 @@
       ],
       "text": [
         [
-          "1 × Notched axle 2L"
+          "Push the 2L axle through the gear into the button.",
+          "Press the nose and check that it springs back."
         ],
         [
-          "1 × Aksel 2L med spor"
+          "Skyv 2L-akselen gjennom tannhjulet og inn i knappen.",
+          "Trykk på nesen og sjekk at den spretter tilbake."
         ],
         [
-          "1 × Ось 2L с пазами"
+          "Вставьте ось 2L через шестерню в кнопку.",
+          "Нажмите на нос и проверьте, возвращается ли он в исходное положение."
         ],
         [
-          "1 × Achse 2L mit Kerben"
+          "Schiebe die 2L-Achse durch das Zahnrad in den Knopf.",
+          "Drücke die Nase und prüfe, ob sie zurückfedert."
         ]
       ],
       "eye": [
@@ -4777,7 +4680,22 @@
         88
       ],
       "page": 38,
-      "sourceStep": 28
+      "sourceStep": 28,
+      "detail": {
+        "kind": "cutaway",
+        "axis": 89,
+        "show": [
+          87,
+          88
+        ],
+        "eye": [
+          1,
+          0,
+          0
+        ],
+        "width": 72,
+        "overhang": 14
+      }
     },
     {
       "id": "fit-91",
@@ -13128,19 +13046,23 @@
       "text": [
         [
           "50 cm · Head → B",
-          "Plug in the motor only. Leave the other end free."
+          "Plug in the motor only.",
+          "Keep the loose end above the motor, clear of the gears."
         ],
         [
           "50 cm · Hode → B",
-          "Koble bare til motoren. La den andre enden være løs."
+          "Koble bare til motoren.",
+          "Hold den løse enden over motoren, unna tannhjulene."
         ],
         [
-          "50 cm · Голова → B",
-          "Подключите только мотор. Оставьте второй конец свободным."
+          "50 см · Голова → B",
+          "Подключите только мотор.",
+          "Держите свободный конец над мотором, вдали от шестерён."
         ],
         [
           "50 cm · Kopf → B",
-          "Schließe nur den Motor an. Lass das andere Ende frei."
+          "Stecke nur den Motorstecker ein.",
+          "Halte das freie Ende über dem Motor, weg von den Zahnrädern."
         ]
       ],
       "eye": [
@@ -13235,22 +13157,30 @@
       "refs": [],
       "text": [
         [
-          "Place the EV3 behind the head. Lower both onto the leg frame. Keep the leads outside."
+          "Hold A and D out to the sides and B up (wires hidden).",
+          "Lower the head frame onto the legs, four black pins per motor.",
+          "Lower the EV3 behind it, both blue pins into the grey frame beside the motors."
         ],
         [
-          "Sett EV3 bak hodet. Senk begge ned på beinrammen. Hold kablene utenfor."
+          "Hold A og D ut til sidene og B opp (ledningene er skjult).",
+          "Senk hoderammen ned på beina, fire svarte pinner per motor.",
+          "Senk EV3 bak hodet med begge blå pinnene i den grå rammen ved motorene."
         ],
         [
-          "Поставьте EV3 за головой. Опустите их на раму ног. Оставьте кабели снаружи."
+          "Отведите A и D в стороны, а B вверх (провода скрыты).",
+          "Опустите раму головы на ноги, по четыре чёрных штифта на мотор.",
+          "Опустите EV3 за головой, вставив оба синих штифта в серую раму рядом с моторами."
         ],
         [
-          "Setze den EV3 hinter den Kopf. Senke beide auf das Beingestell. Halte die Kabel außen."
+          "Halte A und D seitlich weg und B nach oben (Kabel ausgeblendet).",
+          "Senke den Kopfrahmen auf die Beine, vier schwarze Stifte je Motor.",
+          "Senke den EV3 dahinter ab, beide blauen Stifte in den grauen Rahmen neben den Motoren."
         ]
       ],
       "eye": [
-        0.67,
-        0.56,
-        1
+        1,
+        -0.29,
+        0.37
       ],
       "join": [
         140,
@@ -13345,12 +13275,8 @@
       "page": 94,
       "sourceStep": 63,
       "away": [
-        1
-      ],
-      "second": [
-        -0.9236556400757017,
-        -0.374606593415912,
-        0.08080939750840477
+        1,
+        229
       ],
       "pull": [
         [
@@ -13446,20 +13372,10 @@
           ],
           [
             0,
-            69,
-            1
+            0,
+            0
           ]
         ]
-      ],
-      "routes": [
-        "A-join",
-        "D-join",
-        "B-free"
-      ],
-      "fixedRoutes": [
-        "A-join",
-        "D-join",
-        "B-free"
       ]
     },
     {
@@ -13561,16 +13477,20 @@
       "refs": [],
       "text": [
         [
-          "Click the free plug into B."
+          "Click the free plug into B.",
+          "Loop the spare 13 cm high at the side, clear of the buttons and gears."
         ],
         [
-          "Sett den løse pluggen i B."
+          "Klikk den løse pluggen inn i B.",
+          "Legg de siste 13 cm i en høy løkke på siden, unna knappene og tannhjulene."
         ],
         [
-          "Вставьте свободный штекер в порт B."
+          "Вставьте свободный штекер в B до щелчка.",
+          "Сверните лишние 13 см в петлю сбоку вверху, подальше от кнопок и шестерён."
         ],
         [
-          "Stecke das freie Ende in B."
+          "Stecke den freien Stecker in B, bis er einrastet.",
+          "Lege die übrigen 13 cm als hohe Schlaufe zur Seite, fern von Tasten und Zahnrädern."
         ]
       ],
       "eye": [
@@ -13702,59 +13622,32 @@
       ],
       "text": [
         [
-          "25 cm · IR sensor → 4"
+          "25 cm · IR sensor → 4",
+          "Connect the sensor first.",
+          "Run the lead outside the frame to port 4."
         ],
         [
-          "25 cm · IR-sensor → 4"
+          "25 cm · IR-sensor → 4",
+          "Koble til sensoren først.",
+          "Før ledningen utenfor rammen til port 4."
         ],
         [
-          "25 cm · ИК-датчик → 4"
+          "25 см · ИК-датчик → 4",
+          "Сначала подключите датчик.",
+          "Проведите кабель снаружи рамы к порту 4."
         ],
         [
-          "25 cm · IR-Sensor → 4"
+          "25 cm · IR-Sensor → 4",
+          "Schließe zuerst den Sensor an.",
+          "Führe das Kabel außen am Rahmen zu Anschluss 4."
         ]
       ],
       "eye": [
-        0.981060262190407,
-        -0.17364817766693036,
-        -0.08583165117743137
+        0.95,
+        -0.34,
+        -0.27
       ],
-      "slide": [
-        [
-          [
-            232
-          ],
-          [
-            0.0,
-            -35.2,
-            -26.4
-          ],
-          [
-            [
-              120.0,
-              -190.4,
-              -22.8
-            ]
-          ]
-        ],
-        [
-          [
-            233
-          ],
-          [
-            0.0,
-            0.0,
-            -44.0
-          ],
-          [
-            [
-              176.998,
-              -372.004,
-              -119.996
-            ]
-          ]
-        ]
-      ],
+      "slide": [],
       "cables": {
         "11145": 1
       },
@@ -13763,7 +13656,7 @@
         "D",
         "B",
         "1",
-        "4-free"
+        "4"
       ],
       "fixedRoutes": [
         "A",
@@ -13771,15 +13664,21 @@
         "B",
         "1"
       ],
-      "tags": {
-        "4": [
-          177.0,
-          -372.0,
-          -178.0
-        ]
-      },
       "away": [
         1
+      ],
+      "pull": [
+        [
+          [
+            232,
+            233
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
       ]
     },
     {
@@ -13787,22 +13686,26 @@
       "refs": [],
       "text": [
         [
-          "Press the catches. Remove both ends of cable 4."
+          "Press the catch at port 4 and unplug the lead.",
+          "Release the sensor end the same way."
         ],
         [
-          "Trykk inn låsene. Ta ut begge ender av kabel 4."
+          "Trykk inn låsen ved port 4 og trekk ut pluggen.",
+          "Løsne pluggen ved sensoren på samme måte."
         ],
         [
-          "Прижмите защёлки. Отсоедините оба конца кабеля 4."
+          "Нажмите на защёлку у порта 4 и выньте штекер.",
+          "Так же отсоедините штекер от датчика."
         ],
         [
-          "Drücke die Rastnasen. Löse beide Enden von Kabel 4."
+          "Drücke die Rastnase an Anschluss 4 und ziehe den Stecker ab.",
+          "Löse den Stecker am Sensor genauso."
         ]
       ],
       "eye": [
-        0.7,
-        -0.24,
-        -1
+        0.95,
+        -0.34,
+        -0.27
       ],
       "off": [
         [
@@ -13810,9 +13713,9 @@
             232
           ],
           [
-            0.0,
-            -35.2,
-            -26.4
+            0,
+            0,
+            0
           ],
           [
             [
@@ -13827,9 +13730,9 @@
             233
           ],
           [
-            0.0,
-            0.0,
-            -44.0
+            0,
+            0,
+            0
           ],
           [
             [
@@ -13845,7 +13748,7 @@
         "D",
         "B",
         "1",
-        "4-free"
+        "4"
       ],
       "fixedRoutes": [
         "A",
@@ -13853,13 +13756,6 @@
         "B",
         "1"
       ],
-      "tags": {
-        "4": [
-          177.0,
-          -372.0,
-          -178.0
-        ]
-      },
       "away": [
         1
       ],

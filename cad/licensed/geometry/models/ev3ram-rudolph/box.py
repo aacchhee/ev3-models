@@ -1,5 +1,6 @@
 """Add step numbers, part counts, length badges and image credits."""
 from functools import cache
+from alignment import panel
 from pathlib import Path
 import sys
 
@@ -11,6 +12,7 @@ original_path = sys.path.copy()
 previous = {name: sys.modules.pop(name) for name in ("sight", "pull") if name in sys.modules}
 sys.path[:0] = [str(ROOT / loc) for loc in ("cad/variants", "tools/hole-marks", "cad")]
 import draw
+draw.PAL.setdefault(28, "897d62")
 import lengths
 from lead_tray import add_leads
 from battery_detail import cells
@@ -46,6 +48,8 @@ def save(image, destination, reader):
 
 def views(step):
     """The secondary camera and section go into separate reader slots."""
+    if step["id"] in {"join-140-223", "plug-4", "release-4"}:
+        return 2
     return int(bool(step.get("second"))) + int(bool(step.get("detail")))
 
 
@@ -84,7 +88,12 @@ def page(source, number, step, reader, destination):
         return
     if step["id"] in {"remove-aa", "replace-aa"}:
         image = cells(step["id"] == "remove-aa")
-    image = separate(image, step, number, destination, reader)
+    if number in {195, 200, 201}:
+        for index in (1, 2):
+            inset = Image.open(panel(source, index)).convert("RGB")
+            save(inset, destination.with_name(f"{number}-d{index if index > 1 else ''}.webp"), reader)
+    else:
+        image = separate(image, step, number, destination, reader)
     tray = reader["steps"][number-1]["parts"].split()
     entries = []
     for pair in tray:

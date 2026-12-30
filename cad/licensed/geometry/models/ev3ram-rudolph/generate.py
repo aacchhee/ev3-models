@@ -20,6 +20,7 @@ import step_plan
 import cutaway
 cutaway.COLOURS.setdefault(7, (162, 166, 175))
 import box
+import alignment
 
 
 class ModelLibrary(lesson.LessonLibrary):
@@ -157,6 +158,12 @@ def main():
         rows = lesson.routed([parts[k-1] for k in cover["refs"]], cover.get("routes", []))
         b.render([[str(image), cover["eye"], rows, 0, False, [], False, [], None, 1200]], src)
         webp(image, "cover")
+    special = {195, 200, 201}
+    for n, filename, *_ in jobs:
+        if n in special:
+            alignment.draw(n, parts, b.render, src, out / filename, lesson.routed)
+            webp(out / filename, n)
+    jobs = [job for job in jobs if job[0] not in special]
     for j in range(0, len(jobs), 8):
         batch = [b.pulled(library, item, steps[item[0]-1]) for item in jobs[j:j+8]]
         b.draw(batch, steps, parts, {}, {}, library, out, src, routes)
