@@ -6,7 +6,7 @@
 
 ![45544](guide/cover.webp)
 
-🔴 ? · Krevende · 148 byggetrinn + 2 batteritrinn · [172 + 3](PARTS.md)
+🔴 ? · Krevende · 148 byggetrinn + 2 batteritrinn · [174 + 3](PARTS.md)
 
 Vår egen modell, kontrollert i CAD, ennå ikke bygd. Inspirert av Will_Heredia, Dean Hystad og Oton Ribic.
 
@@ -926,10 +926,10 @@ Veiledning og tegninger av Andrey Chesnokov
 
 ![102](guide/102.webp)
 
-<img src="../../studio/guides/own/parts/32062-4.webp" width="73" alt="32062"> **1×** 32062
+<img src="../../studio/guides/own/parts/4519-71.webp" width="73" alt="4519"> **1×** 4519 <img src="../../studio/guides/length-3.svg" width="25" alt="3">
 
-1. Skyv den røde akselen innenfra gjennom spissen på den lange armen.
-2. La den flukte på utsiden.
+1. Skyv en grå 3L-aksel gjennom enden på den lange røde armen.
+2. La ett hull stikke ut på hver side.
 
 ## 103 / 148
 
@@ -937,8 +937,11 @@ Veiledning og tegninger av Andrey Chesnokov
 
 <img src="../../studio/guides/own/parts/10928-72.webp" width="73" alt="10928"> **1×** 10928
 
-1. Trykk det lille tannhjulet innenfra til den røde bjelken.
-2. Det skal sitte fast på armen.
+<img src="../../studio/guides/own/parts/32269-0.webp" width="73" alt="32269"> **1×** 32269
+
+1. Trykk det lille tannhjulet på innsiden.
+2. Trykk det svarte hjulet med 20 tenner på utsiden som vekt.
+3. Begge skal sitte fast mot den røde armen.
 
 ## 104 / 148
 
@@ -1114,10 +1117,10 @@ Veiledning og tegninger av Andrey Chesnokov
 
 ![124](guide/124.webp)
 
-<img src="../../studio/guides/own/parts/32062-4.webp" width="73" alt="32062"> **1×** 32062
+<img src="../../studio/guides/own/parts/4519-71.webp" width="73" alt="4519"> **1×** 4519 <img src="../../studio/guides/length-3.svg" width="25" alt="3">
 
-1. Skyv den røde akselen innenfra gjennom spissen på den lange armen.
-2. La den flukte på utsiden.
+1. Skyv en grå 3L-aksel gjennom enden på den lange røde armen.
+2. La ett hull stikke ut på hver side.
 
 ## 125 / 148
 
@@ -1125,8 +1128,11 @@ Veiledning og tegninger av Andrey Chesnokov
 
 <img src="../../studio/guides/own/parts/10928-72.webp" width="73" alt="10928"> **1×** 10928
 
-1. Trykk det lille tannhjulet innenfra til den røde bjelken.
-2. Det skal sitte fast på armen.
+<img src="../../studio/guides/own/parts/32269-0.webp" width="73" alt="32269"> **1×** 32269
+
+1. Trykk det lille tannhjulet på innsiden.
+2. Trykk det svarte hjulet med 20 tenner på utsiden som vekt.
+3. Begge skal sitte fast mot den røde armen.
 
 ## 126 / 148
 
@@ -1324,7 +1330,7 @@ Veiledning og tegninger av Andrey Chesnokov
 
 1. På flatt gulv setter du stand = False og velger Kjør på roboten på nytt.
 2. Trykk kort til høyre og se på alle 24 bytter på avstand.
-3. Sjekk 147 mm før du prøver svinger med grense 1440° i Prosjekter.
+3. Sjekk 147 mm før du prøver svinger med grense 1510° i Prosjekter.
 
 [Meld fra om et problem](https://github.com/aacchhee/ev3-models/issues/new?title=One-motor-Rover)
 
@@ -1356,7 +1362,7 @@ Mål fem vendinger per side. Sorter hver serie og bruk midtverdien for left_slac
 
 Last ned filen under Modellfiler og velg Åpne kode i Brick Studio. Sjekk portene. Velg Kjør på roboten for å overføre og starte etter hver endring. Hold i ro i ett sekund etter at du slipper høyre knapp.
 
-Hold midtknappen inne ved uteblitt bytte, baklengs gange eller dobbelt inngrep. Slå av og koble fra B etter stopp før du løsner noe. Sjekk drivverket, sett tilbake på start og gjenta kontrollene fra begynnelsen.
+På gulvet måler gyroen hver sving. Hvis navet dreier uten at bilen svinger, går motoren litt tilbake og prøver én gang til. Hold midtknappen inne hvis det svikter igjen, et hjul går bakover eller begge drives. Slå av og trekk ut B før du løsner noe. Sjekk girene og start fra merket.
 
 ### Følg en kant
 
@@ -1372,7 +1378,7 @@ Last ned square.py fra Modellfiler nederst på siden. Velg Åpne kode i Brick St
 
 Bruk coast fra byttetesten. Merk start og trykk til høyre. Mål seks par per side før en lang sving.
 
-Sikt mot 117 mm sider og fire 90° høyresvinger. Gyroen stopper hver sving. Grensen corner er 1440° nyttig motorgang. Ved over ca. 12 % frirulling sjekker du gir og gulv.
+Sikt mot 117 mm sider og fire 90° høyresvinger. Gyroen stopper hver sving. Grensen corner er 1510° nyttig motorgang. Ved over ca. 12 % frirulling sjekker du gir og gulv.
 
 ### Hvor ofte skal den bytte?
 

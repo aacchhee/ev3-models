@@ -51,7 +51,7 @@ class Floor(Simulator):
     def advance(self, seconds):
         duty = self.running.get("B", (0,))[0]
         # 6 duty points lost to drag and a 30 ms time constant under load.
-        speed = math.copysign(max(0, abs(duty) - self.inputs.get("drag", 6)) * 10, duty)
+        speed = math.copysign(max(0, abs(duty) - self.inputs.get("drag", 6)) * self.inputs.get("gain", 10), duty)
         if self.inputs.get("disabled"):
             speed = 0
         tau = .03 if duty else .012
@@ -69,7 +69,7 @@ class Floor(Simulator):
                 pickup = self.inputs.get("pickup", (60, 60))
                 self.lost = pickup[self.turns % len(pickup)]
                 self.turns += 1
-            travel = max(0, abs(delta) - self.lost) * MM
+            travel = max(0, abs(delta) - self.lost) * MM * (1 - self.inputs.get("slip", 0))
             self.lost = max(0, self.lost - abs(delta))
             if self.inputs.get("miss") == self.turns or self.turns in self.inputs.get("lost_shifts", ()):
                 travel = 0
@@ -168,6 +168,14 @@ class RoverTests(TestCase):
                 else:
                     self.assertLess(sim.peak, 10)
                     self.assertGreater(sim.pose.real, 190)
+
+    def test_loaded_corners(self):
+        for coast, drag, gain in [(8, 9, 8), (12, 6, 10)]:
+            sim = execute("square", {"coast = 0": f"coast = {coast}"}, coasting=(coast/100,),
+                          slip=.02, drag=drag, gain=gain, pickup=(44, 100, 53, 93), miss=2)
+            self.assertEqual(sim.count, 52)
+            self.assertLess(abs(sim.pose), 25)
+            self.assertAlmostEqual(math.degrees(sim.theta), 360, delta=2)
 
     def test_stop(self):
         for name in ("line", "switch", "square"):

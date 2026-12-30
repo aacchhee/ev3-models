@@ -1,6 +1,6 @@
 # One-motor Rover
 
-One 45544, 172 pieces plus three 25 cm leads. See [sources](../SOURCES.md). The arrows in the instructions show insertion. In step 129 the chassis, tyres and motor case are left out to reveal both drives.
+One 45544, 174 pieces plus three 25 cm leads. See [sources](../SOURCES.md). The arrows in the instructions show insertion. In step 129 the chassis, tyres and motor case are left out to reveal both drives.
 
 ## Which side moves?
 
@@ -44,6 +44,17 @@ See [drawing terms](../../../DRAWINGS.md).
 
 The gyro on 2 faces upwards, fixed to the upper outer 13-hole rail on the left from step 96 at two holes 16 mm apart. The 2.16° pitch reduces the vertical reading by about 0.07%. Check that a right turn gives a positive angle. Keep the rover stationary during startup. Sampling can take longer when a device loses contact, so every powered pulse ends in a brake command before another gyro sample.
 
-If the idle tyre rolls a fraction k of the selected tyre's distance, the heading change per motor degree after engagement is 28 × (1 − k) / (3 × 130.88) degrees. Forward travel instead scales with 1 + k. The short steering strokes use the ratio (1 − k) / (1 + k) to keep travel approximately constant. A half-degree offset allows for whole-degree reporting and brake travel. Carrying the rounding remainder into the next pair shares the error. For the long turns, aim directly at 90°, 180°, 270° and 360° from the start. A 1440° cap allows 90° up to a theoretical 12.36% coast with perfect pickup calibration. A delayed pickup, tyre slip, gyro drift or movement during braking can reduce this margin. Abort and check the catches when the turn cannot finish.
+If the idle tyre rolls a fraction k of the selected tyre's distance, the heading change per motor degree after engagement is 28 × (1 − k) / (3 × 130.88) degrees. Forward travel instead scales with 1 + k. The short steering strokes use the ratio (1 − k) / (1 + k) to keep travel approximately constant. A half-degree offset allows for whole-degree reporting and brake travel. Carrying the rounding remainder into the next pair shares the error. For the long turns, aim directly at 90°, 180°, 270° and 360° from the start. A 1510° cap allows 90° up to a theoretical 12.36% coast with perfect pickup calibration. A delayed pickup, tyre slip, gyro drift or movement during braking can reduce this margin. Abort and check the catches when the turn cannot finish.
 
 The floor check is essential. A gyro can detect the absence of the requested turn while the motor turns. It cannot tell whether a wheel slid or rolled, and drift can imitate slow motion. Film the marks on both sidewalls. Do not run with a sticky or skipping catch, poor release or unstable readings.
+
+
+## Weighted catches and a second attempt
+
+The two black 20-tooth gears are weights. Each rides outside the red arm on a 3L axle. Its inner face is 104 mm from the centre plane, beyond the frame and the 40-tooth wheel. It cannot mesh with that wheel. Even at maximum drop, a 12 mm radius leaves about 38 mm to the floor. Keep the two outer faces clear, including when using the stand.
+
+At 47° plus 3° pitch and play the tip has a horizontal lever of at least 15.4 mm. Even 1 g of added mass gives 0.151 mNm more restoring torque, before counting the longer axle. A larger mass alone cannot shorten a frictionless fall. With half that extra torque lost to pin drag the tip alone would still cover 4.4° in about 35 ms. At 210°/s the 3:1 drive allows 129 ms per tooth. This estimate assumes a loose grey pivot. The 40 manual drops per side test the assumption.
+
+At 850 g on the heavier battery, 6% rolling resistance and 60% efficiency, tyre demand reflected to B is 7.8 mNm. Two 20 mNm idler drags at one third speed add about 13.3 mNm. Even lifting two extra 2 g weights by 1.31 mm each tooth only adds 0.19 mNm on average at that efficiency. Breakaway and scrubbing can be higher. The encoder lag limit stops a stalled shaft.
+
+A level heading after the slack setting plus 42° can mean tooth tips meeting. Brake, unload by 18° with a 30° measured ceiling, then try once towards the original heading. The opposite side normally needs at least 39° to pick up. Check both tyres because a gyro cannot distinguish straight rolling from a missed change. A second miss stops. Long turns reduce power for the last 4°. At 12% coast 90° needs 1434° before slip. With another 2% loss it needs 1463°. Allow another 40° for a late pickup. The 1510° ceiling covers this combination with 7° remaining. At 18% coast even without slip it needs 1539°. Check drag and the floor above 12%. At 8% coast and 2% slip the estimate is 1400°.

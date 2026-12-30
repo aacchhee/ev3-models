@@ -6,7 +6,7 @@
 
 ![45544](guide/cover.webp)
 
-🔴 ? · Hard · 148 build steps + 2 battery steps · [172 + 3](PARTS.md)
+🔴 ? · Hard · 148 build steps + 2 battery steps · [174 + 3](PARTS.md)
 
 Our own design, checked in CAD, not built yet. Inspired by Will_Heredia, Dean Hystad and Oton Ribic.
 
@@ -926,10 +926,10 @@ Guide redesign and drawings by Andrey Chesnokov
 
 ![102](guide/102.webp)
 
-<img src="../../studio/guides/own/parts/32062-4.webp" width="73" alt="32062"> **1×** 32062
+<img src="../../studio/guides/own/parts/4519-71.webp" width="73" alt="4519"> **1×** 4519 <img src="../../studio/guides/length-3.svg" width="25" alt="3">
 
-1. Push the red axle from inside through the tip of the long arm.
-2. Make the outer end flush.
+1. Slide a grey 3L axle through the tip of the long red arm.
+2. Leave one hole width on each side.
 
 ## 103 / 148
 
@@ -937,8 +937,11 @@ Guide redesign and drawings by Andrey Chesnokov
 
 <img src="../../studio/guides/own/parts/10928-72.webp" width="73" alt="10928"> **1×** 10928
 
-1. Press the small gear on from inside to the red beam.
-2. It must stay locked to the arm.
+<img src="../../studio/guides/own/parts/32269-0.webp" width="73" alt="32269"> **1×** 32269
+
+1. Press the small gear on the inside.
+2. Press the black 20-tooth gear on the outside as a weight.
+3. Both sit tight against the red arm.
 
 ## 104 / 148
 
@@ -1114,10 +1117,10 @@ Guide redesign and drawings by Andrey Chesnokov
 
 ![124](guide/124.webp)
 
-<img src="../../studio/guides/own/parts/32062-4.webp" width="73" alt="32062"> **1×** 32062
+<img src="../../studio/guides/own/parts/4519-71.webp" width="73" alt="4519"> **1×** 4519 <img src="../../studio/guides/length-3.svg" width="25" alt="3">
 
-1. Push the red axle from inside through the tip of the long arm.
-2. Make the outer end flush.
+1. Slide a grey 3L axle through the tip of the long red arm.
+2. Leave one hole width on each side.
 
 ## 125 / 148
 
@@ -1125,8 +1128,11 @@ Guide redesign and drawings by Andrey Chesnokov
 
 <img src="../../studio/guides/own/parts/10928-72.webp" width="73" alt="10928"> **1×** 10928
 
-1. Press the small gear on from inside to the red beam.
-2. It must stay locked to the arm.
+<img src="../../studio/guides/own/parts/32269-0.webp" width="73" alt="32269"> **1×** 32269
+
+1. Press the small gear on the inside.
+2. Press the black 20-tooth gear on the outside as a weight.
+3. Both sit tight against the red arm.
 
 ## 126 / 148
 
@@ -1324,7 +1330,7 @@ Guide redesign and drawings by Andrey Chesnokov
 
 1. On level ground set stand = False and choose Run on robot again.
 2. Tap right and watch all 24 changes from a safe distance.
-3. Check 147 mm before trying turns limited to 1440° in Projects.
+3. Check 147 mm before trying turns limited to 1510° in Projects.
 
 [Report a problem](https://github.com/aacchhee/ev3-models/issues/new?title=One-motor-Rover)
 
@@ -1356,7 +1362,7 @@ Measure five reversals per side. Sort each set and use the middle angle for left
 
 Download the file under Model files and choose Open code in Brick Studio. Check the ports. Choose Run on robot to transfer and start after every edit. Keep still for one second after releasing right.
 
-Hold centre if a wheel misses, turns backwards or both drive. After a stop, switch off and unplug B before clearing a jam. Inspect the drive, reset the start position and repeat the checks from the beginning.
+On the floor the gyro checks each turn. If the hub turns but the rover does not, the motor backs off a little and tries once more. Hold centre if it still misses, rolls backwards or drives both wheels. Switch off and unplug B before clearing a jam. Check the gears and restart from your mark.
 
 ### Follow an edge
 
@@ -1372,7 +1378,7 @@ Download square.py under Model files at the bottom of the page. In Brick Studio 
 
 Use coast from the switching trial. Mark the start and press right. Measure six pairs per side, then one long turn.
 
-Aim for 117 mm sides and four 90° right turns. The gyro stops each turn. The corner limit is 1440° of useful motor travel. Above about 12% coast, check the gears and floor.
+Aim for 117 mm sides and four 90° right turns. The gyro stops each turn. The corner limit is 1510° of useful motor travel. Above about 12% coast, check the gears and floor.
 
 ### How often to switch?
 

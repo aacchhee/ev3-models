@@ -73,6 +73,12 @@ for n,f in enumerate(frames,1):
             image=v.stack(*panels)
         else:
             image=v.draw_step(draft/name,plan,parts,f,settings,scene,False)
+    if kind in ('check-a','check-b'):
+        # Inside face of the catch, with both gears still on the axle.
+        ids = (19,21,22,23,173) if kind=='check-a' else (35,37,38,39,174)
+        inside = 1 if kind=='check-a' else -1
+        detail=v.trim(v.draw.straight([(*parts[k],True) for k in ids],[inside,-.08,.05],900,840))
+        image=v.stack(image,v.framed(detail))
     if kind=='mesh':
         # Show the two 16-tooth gears in their seated positions from the right.
         seated=[(*parts[k],True) for k in (3,5)]

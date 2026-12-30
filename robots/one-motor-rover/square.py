@@ -11,7 +11,7 @@ def lesson(robot: ClassroomRobot):
     left_slack = 60
     right_slack = 60
     rate = 185
-    corner = 1440
+    corner = 1510
     coast = 0
     robot.motor_stop(SELECTOR)
     safe = True
@@ -21,7 +21,7 @@ def lesson(robot: ClassroomRobot):
         safe = False
     if left_slack > 110 or right_slack > 110:
         safe = False
-    if corner < 1000 or corner > 1440 or coast < 0 or coast > 12:
+    if corner < 1000 or corner > 1510 or coast < 0 or coast > 12:
         safe = False
     count = 0
     last_side = 0
@@ -94,6 +94,8 @@ def lesson(robot: ClassroomRobot):
                 robot.reset_degrees(SELECTOR)
                 start = robot.timer()
                 stamp = start
+                last = start
+                demand = 0
                 old = 0
                 remaining = span
                 while safe and not retry and remaining > 0:
@@ -102,7 +104,11 @@ def lesson(robot: ClassroomRobot):
                     now = robot.timer()
                     angle = side * robot.degrees(SELECTOR)
                     remaining = side * (target - robot.angle(HEADING))
-                    demand = (now - start) * rate
+                    pace = rate
+                    if stroke == 12 and remaining <= 4:
+                        pace = 76
+                    demand = demand + (now - last) * pace
+                    last = now
                     if demand > limit:
                         demand = limit
                     if robot.button_is("center", "pressed") or now > 125:

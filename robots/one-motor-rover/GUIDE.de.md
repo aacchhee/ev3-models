@@ -6,7 +6,7 @@
 
 ![45544](guide/cover.webp)
 
-🔴 ? · Schwer · 148 Bauschritte + 2 Schritte zum Batteriewechsel · [172 + 3](PARTS.md)
+🔴 ? · Schwer · 148 Bauschritte + 2 Schritte zum Batteriewechsel · [174 + 3](PARTS.md)
 
 Unser eigener Entwurf, in CAD geprüft, noch nicht gebaut. Ideen von Will_Heredia, Dean Hystad und Oton Ribic.
 
@@ -926,10 +926,10 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · [CC BY-
 
 ![102](guide/102.webp)
 
-<img src="../../studio/guides/own/parts/32062-4.webp" width="73" alt="32062"> **1×** 32062
+<img src="../../studio/guides/own/parts/4519-71.webp" width="73" alt="4519"> **1×** 4519 <img src="../../studio/guides/length-3.svg" width="25" alt="3">
 
-1. Schiebe die rote Achse von innen durch die Spitze des langen Arms.
-2. Sie schließt außen bündig ab.
+1. Stecke eine graue 3L-Achse durch das Ende des langen roten Arms.
+2. Lass auf jeder Seite eine Lochbreite frei.
 
 ## 103 / 148
 
@@ -937,8 +937,11 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · [CC BY-
 
 <img src="../../studio/guides/own/parts/10928-72.webp" width="73" alt="10928"> **1×** 10928
 
-1. Drücke das kleine Zahnrad von innen bis zum roten Balken.
-2. Es muss fest am Arm sitzen.
+<img src="../../studio/guides/own/parts/32269-0.webp" width="73" alt="32269"> **1×** 32269
+
+1. Drücke das kleine Zahnrad innen auf.
+2. Stecke das schwarze Rad mit 20 Zähnen außen als Gewicht auf.
+3. Beide sitzen fest am roten Arm.
 
 ## 104 / 148
 
@@ -1114,10 +1117,10 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · [CC BY-
 
 ![124](guide/124.webp)
 
-<img src="../../studio/guides/own/parts/32062-4.webp" width="73" alt="32062"> **1×** 32062
+<img src="../../studio/guides/own/parts/4519-71.webp" width="73" alt="4519"> **1×** 4519 <img src="../../studio/guides/length-3.svg" width="25" alt="3">
 
-1. Schiebe die rote Achse von innen durch die Spitze des langen Arms.
-2. Sie schließt außen bündig ab.
+1. Stecke eine graue 3L-Achse durch das Ende des langen roten Arms.
+2. Lass auf jeder Seite eine Lochbreite frei.
 
 ## 125 / 148
 
@@ -1125,8 +1128,11 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · [CC BY-
 
 <img src="../../studio/guides/own/parts/10928-72.webp" width="73" alt="10928"> **1×** 10928
 
-1. Drücke das kleine Zahnrad von innen bis zum roten Balken.
-2. Es muss fest am Arm sitzen.
+<img src="../../studio/guides/own/parts/32269-0.webp" width="73" alt="32269"> **1×** 32269
+
+1. Drücke das kleine Zahnrad innen auf.
+2. Stecke das schwarze Rad mit 20 Zähnen außen als Gewicht auf.
+3. Beide sitzen fest am roten Arm.
 
 ## 126 / 148
 
@@ -1324,7 +1330,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · [CC BY-
 
 1. Setze auf ebenem Boden stand = False und wähle erneut „Auf Roboter starten“.
 2. Drücke kurz rechts und beobachte alle 24 Wechsel mit Abstand.
-3. Prüfe 147 mm vor den Kurven mit 1440° Grenze unter Projekte.
+3. Prüfe 147 mm vor den Kurven mit 1510° Grenze unter Projekte.
 
 [Problem melden](https://github.com/aacchhee/ev3-models/issues/new?title=One-motor-Rover)
 
@@ -1356,7 +1362,7 @@ Miss je fünf Richtungswechsel pro Seite. Sortiere jede Reihe und übernimm den 
 
 Lade die Datei unter Modelldateien herunter und wähle in Brick Studio „Code öffnen“. Prüfe die Anschlüsse. Wähle nach jeder Änderung „Auf Roboter starten“ zum Übertragen und Starten. Halte nach dem Loslassen der rechten Taste eine Sekunde still.
 
-Halte bei Aussetzern, Rückwärtslauf oder doppeltem Eingriff die Mitteltaste gedrückt. Schalte nach einem Stopp aus und ziehe B ab, bevor du eine Blockade löst. Prüfe den Antrieb, kehre zum Start zurück und wiederhole alle Prüfungen von vorn.
+Am Boden misst der Kreisel jede Kurve. Dreht sich nur die Nabe, läuft der Motor kurz zurück und versucht es einmal erneut. Halte bei erneutem Ausfall, Rückwärtslauf oder doppeltem Eingriff die Mitteltaste gedrückt. Schalte vor dem Lösen einer Blockade aus und ziehe B ab. Prüfe die Zahnräder und starte an der Markierung.
 
 ### Einer Kante folgen
 
@@ -1372,7 +1378,7 @@ Lade square.py unten unter Modelldateien herunter. Wähle in Brick Studio „Cod
 
 Übernimm coast aus der Schaltprobe. Markiere den Start und drücke rechts. Miss sechs Paare pro Seite vor jeder langen Kurve.
 
-Ziel sind 117 mm je Seite und vier 90° Rechtskurven. Der Gyro beendet jede Kurve. Die Grenze corner liegt bei 1440° nutzbarem Motorweg. Bei mehr als etwa 12 % Nachlauf prüfe Getriebe und Boden.
+Ziel sind 117 mm je Seite und vier 90° Rechtskurven. Der Gyro beendet jede Kurve. Die Grenze corner liegt bei 1510° nutzbarem Motorweg. Bei mehr als etwa 12 % Nachlauf prüfe Getriebe und Boden.
 
 ### Wie oft umschalten?
 

@@ -77,10 +77,10 @@
       "Lade die Datei unter Modelldateien herunter und wähle in Brick Studio „Code öffnen“. Prüfe die Anschlüsse. Wähle nach jeder Änderung „Auf Roboter starten“ zum Übertragen und Starten. Halte nach dem Loslassen der rechten Taste eine Sekunde still."
     ],
     [
-      "Hold centre if a wheel misses, turns backwards or both drive. After a stop, switch off and unplug B before clearing a jam. Inspect the drive, reset the start position and repeat the checks from the beginning.",
-      "Hold midtknappen inne ved uteblitt bytte, baklengs gange eller dobbelt inngrep. Slå av og koble fra B etter stopp før du løsner noe. Sjekk drivverket, sett tilbake på start og gjenta kontrollene fra begynnelsen.",
-      "При пропуске, движении назад или одновременном приводе колёс удерживайте среднюю кнопку. После остановки выключите питание и отключите B до устранения заедания. Осмотрите привод, верните модель на старт и повторите все проверки с начала.",
-      "Halte bei Aussetzern, Rückwärtslauf oder doppeltem Eingriff die Mitteltaste gedrückt. Schalte nach einem Stopp aus und ziehe B ab, bevor du eine Blockade löst. Prüfe den Antrieb, kehre zum Start zurück und wiederhole alle Prüfungen von vorn."
+      "On the floor the gyro checks each turn. If the hub turns but the rover does not, the motor backs off a little and tries once more. Hold centre if it still misses, rolls backwards or drives both wheels. Switch off and unplug B before clearing a jam. Check the gears and restart from your mark.",
+      "På gulvet måler gyroen hver sving. Hvis navet dreier uten at bilen svinger, går motoren litt tilbake og prøver én gang til. Hold midtknappen inne hvis det svikter igjen, et hjul går bakover eller begge drives. Slå av og trekk ut B før du løsner noe. Sjekk girene og start fra merket.",
+      "На полу гиродатчик проверяет каждый поворот. Если ступица вращается, а машина не поворачивает, мотор чуть отступает и пробует ещё раз. При повторном сбое, ходе назад или приводе обоих колёс удерживайте центр. Перед устранением заедания выключите питание и отключите B. Проверьте шестерни и начните с метки.",
+      "Am Boden misst der Kreisel jede Kurve. Dreht sich nur die Nabe, läuft der Motor kurz zurück und versucht es einmal erneut. Halte bei erneutem Ausfall, Rückwärtslauf oder doppeltem Eingriff die Mitteltaste gedrückt. Schalte vor dem Lösen einer Blockade aus und ziehe B ab. Prüfe die Zahnräder und starte an der Markierung."
     ],
     [
       "Charge in place below ports 1–4. To change the pack or six AA cells lift off the EV3 as in steps 149–150.",
@@ -1434,10 +1434,10 @@
     },
     {
       "text": [
-        "On level ground set stand = False and choose Run on robot again.\nTap right and watch all 24 changes from a safe distance.\nCheck 147 mm before trying turns limited to 1440° in Projects.",
-        "På flatt gulv setter du stand = False og velger Kjør på roboten på nytt.\nTrykk kort til høyre og se på alle 24 bytter på avstand.\nSjekk 147 mm før du prøver svinger med grense 1440° i Prosjekter.",
-        "На ровном полу задайте stand = False и снова выберите «Запуск на роботе».\nКоротко нажмите вправо и издали следите за всеми 24 переключениями.\nПроверьте 147 мм до поворотов с пределом 1440° в «Проектах».",
-        "Setze auf ebenem Boden stand = False und wähle erneut „Auf Roboter starten“.\nDrücke kurz rechts und beobachte alle 24 Wechsel mit Abstand.\nPrüfe 147 mm vor den Kurven mit 1440° Grenze unter Projekte."
+        "On level ground set stand = False and choose Run on robot again.\nTap right and watch all 24 changes from a safe distance.\nCheck 147 mm before trying turns limited to 1510° in Projects.",
+        "På flatt gulv setter du stand = False og velger Kjør på roboten på nytt.\nTrykk kort til høyre og se på alle 24 bytter på avstand.\nSjekk 147 mm før du prøver svinger med grense 1510° i Prosjekter.",
+        "На ровном полу задайте stand = False и снова выберите «Запуск на роботе».\nКоротко нажмите вправо и издали следите за всеми 24 переключениями.\nПроверьте 147 мм до поворотов с пределом 1510° в «Проектах».",
+        "Setze auf ebenem Boden stand = False und wähle erneut „Auf Roboter starten“.\nDrücke kurz rechts und beobachte alle 24 Wechsel mit Abstand.\nPrüfe 147 mm vor den Kurven mit 1510° Grenze unter Projekte."
       ],
       "parts": ""
     },
