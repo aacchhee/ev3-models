@@ -1536,30 +1536,6 @@ spik3r:
         - page: 71
           text: ["Build the two front pincers. Mount the infrared eyes between them and build the separate beacon holder last.", "Bygg begge klørne foran. Fest IR-øynene mellom dem og bygg den løse holderen til IR-senderen til slutt.", "Соберите передние клешни. Между ними поставьте ИК-датчик. В конце соберите отдельную подставку для маяка.", "Baue beide Scheren vorn. Setze die Infrarotaugen dazwischen und baue zuletzt den separaten Halter für die Fernsteuerung."]
 
-dinor3x:
-  credit: ["Lasse Lauesen · LEGO · 31313", "Lasse Lauesen · LEGO · 31313", "Lasse Lauesen · LEGO · 31313", "Lasse Lauesen · LEGO · 31313"]
-  chapters:
-    - title: ["Four walking legs", "Fire gåbein", "Четыре ноги", "Vier Laufbeine"]
-      steps:
-        - page: 2
-          text: ["Mount the touch sensor on its narrow bracket. Fit it beside the pair of large motors with room for the red button.", "Fest trykksensoren på den smale holderen. Sett den ved de to store motorene med plass til den røde knappen.", "Соберите узкое крепление датчика касания. Поставьте его у пары больших моторов, оставив место для красной кнопки.", "Setze den Berührungssensor auf den schmalen Halter. Stecke ihn neben die großen Motoren und lass Platz für die rote Taste."]
-        - page: 15
-          text: ["Build the rectangular supports. Slide the axles across the body and attach the long side beams.", "Bygg de rektangulære støttene. Skyv akslingene på tvers av kroppen og fest de lange sidebjelkene.", "Соберите прямоугольные опоры. Проденьте оси поперёк корпуса и закрепите длинные боковые балки.", "Baue die rechteckigen Stützen. Schiebe die Achsen quer durch den Körper und befestige die langen Seitenbalken."]
-        - page: 30
-          text: ["Fit the first crank and bent leg. Match the direction of each bend to the inset before adding the foot.", "Fest den første sveiven og det bøyde beinet. Sjekk retningen på hver bøy mot detaljbildet før du monterer foten.", "Установите первый кривошип и согнутую ногу. Перед установкой стопы сверьте каждый изгиб с маленьким рисунком.", "Befestige die erste Kurbel und das gebogene Bein. Vergleiche jede Biegung mit dem Detailbild, bevor du den Fuß anbringst."]
-        - page: 42
-          text: ["Follow the separate views for the other three legs. Check the crank positions on both sides before adding the brick.", "Følg de egne bildene for de tre andre beina. Sjekk sveivene på begge sider før du setter på klossen.", "Остальные три ноги соберите по отдельным рисункам. Перед установкой блока сверьте положения кривошипов с обеих сторон.", "Folge den einzelnen Ansichten für die drei übrigen Beine. Prüfe vor dem Aufsetzen des Steins die Kurbelstellungen auf beiden Seiten."]
-    - title: ["Tail and jaws", "Hale og kjever", "Хвост и челюсти", "Schwanz und Kiefer"]
-      steps:
-        - page: 69
-          text: ["Attach the EV3 above the legs. Build the tapered tail from long black beams and white panels.", "Fest EV3 over beina. Bygg den smale halen av lange svarte bjelker og hvite plater.", "Закрепите EV3 над ногами. Соберите сужающийся хвост из длинных чёрных балок и белых панелей.", "Setze den EV3 über die Beine. Baue den spitz zulaufenden Schwanz aus langen schwarzen Balken und weißen Platten."]
-        - page: 93
-          text: ["Start the head on the medium motor. Add the lower jaw and fit the curved upper supports around it.", "Begynn hodet på den mellomstore motoren. Fest underkjeven og sett de buede øvre støttene rundt den.", "Начните сборку головы со среднего мотора. Добавьте нижнюю челюсть и установите вокруг неё изогнутые верхние опоры.", "Beginne den Kopf am mittleren Motor. Setze den Unterkiefer ein und montiere die gebogenen oberen Stützen darum."]
-        - page: 111
-          text: ["Fit the infrared sensor above the mouth. Spread the red spines like a fan and attach the head to the body.", "Fest IR-sensoren over munnen. Spre de røde piggene som en vifte og fest hodet til kroppen.", "Установите ИК-датчик над пастью. Расправьте красные шипы веером и прикрепите голову к корпусу.", "Montiere den Infrarotsensor über dem Maul. Spreize die roten Stacheln wie einen Fächer und befestige den Kopf am Körper."]
-        - page: 122
-          text: ["Follow the coloured cable paths. Keep the loops above the moving leg joints.", "Følg de fargede kabelstrekene. Legg buene over de bevegelige beinleddene.", "Проложите кабели по цветным линиям. Оставьте петли над подвижными суставами ног.", "Folge den farbigen Kabelwegen. Lege die Schlaufen über die beweglichen Beingelenke."]
-
 ev3d4:
   credit: ["Vassilis Chryssanthakopoulos · LEGO · 31313", "Vassilis Chryssanthakopoulos · LEGO · 31313", "Vassilis Chryssanthakopoulos · LEGO · 31313", "Vassilis Chryssanthakopoulos · LEGO · 31313"]
   chapters:
