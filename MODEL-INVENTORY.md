@@ -16,6 +16,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Driving Bas3](robots/driving-bas3) | Illustrated | — |
 | [DroidBot 2.0](robots/droidbot-2) | Illustrated | [LDraw](cad/classroom/geometry/models/droidbot-2/model.ldr) |
 | [DroidBot Jr](robots/droidbot-jr) | Illustrated | [LDraw](cad/lessons/geometry/models/droidbot-jr/model.ldr) |
+| [DroidBot Model C](robots/droidbot-model-c) | Illustrated | [LDraw](cad/licensed/geometry/models/droidbot-model-c/model.ldr) |
 | [East3r Bunny](robots/east3r-bunny) | Illustrated | — |
 | [Egg Decorator](robots/egg-decorator) | Original guide only | — |
 | [Egg Decorator Core](robots/egg-decorator-core) | Illustrated | [LDraw](cad/variants/egg-decorator-core/model.ldr) |
@@ -23,6 +24,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Endeavour](robots/endeavour) | Illustrated | [LDraw](cad/lessons/geometry/models/endeavour/model.ldr) |
 | [Enterprise](robots/enterprise) | Illustrated | [LDraw](cad/lessons/geometry/models/enterprise/assembly.ldr) |
 | [EV3 Candy Machine](robots/ev3ram-candy-machine) | Illustrated | [LDraw](cad/licensed/geometry/models/ev3ram-candy-machine/model.ldr) |
+| [EV3 Card Dispenser](robots/ev3ram-card-dispenser) | Illustrated | [LDraw](cad/licensed/geometry/models/ev3ram-card-dispenser/model.ldr) |
 | [EV3 Clock 2.0](robots/ev3ram-clock-2) | Illustrated | [LDraw](cad/licensed/geometry/models/ev3ram-clock-2/model.ldr) |
 | [EV3D4](robots/ev3d4) | Original guide only | — |
 | [EV3MEG](robots/ev3meg) | Original guide only | — |

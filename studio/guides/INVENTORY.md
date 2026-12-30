@@ -16,6 +16,7 @@
 | [Driving Bas3](../../robots/driving-bas3) | [Ahmad Sahar](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf) | `driving-bas3` |
 | [DroidBot 2.0](../../robots/droidbot-2) | [Seshan brothers](https://ev3lessons.com/RobotDesigns/instructions/droidbot2instructions.pdf) | `droidbot-2` |
 | [DroidBot Jr](../../robots/droidbot-jr) | [Seshan brothers](https://ev3lessons.com/RobotDesigns/instructions/DroidJR.pdf) | `droidbot-jr` |
+| [DroidBot Model C](../../robots/droidbot-model-c) | [Sanjay and Arvind Seshan / FLL Tutorials](https://flltutorials.com/en/robotgame/building/one%20kit%20build/2018/06/18/DroidBot-Model-C.html) | `droidbot-model-c` |
 | [East3r Bunny](../../robots/east3r-bunny) | [Ahmad Sahar](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf) | `east3r-bunny` |
 | [Egg Decorator](../../robots/egg-decorator) | [Filipp Sudanov](https://www.youtube.com/watch?v=1yc62Ku6-4I) | `egg-decorator` |
 | [Egg Decorator Core](../../robots/egg-decorator-core) | [Filipp Sudanov](https://www.youtube.com/watch?v=1yc62Ku6-4I) | `egg-decorator-core` |
@@ -23,6 +24,7 @@
 | [Endeavour](../../robots/endeavour) | [Seshan brothers](https://ev3lessons.com/RobotDesigns/instructions/Endeavour.lxf) | `endeavour` |
 | [Enterprise](../../robots/enterprise) | [Seshan brothers](https://ev3lessons.com/RobotDesigns/instructions/Enterprise.pdf) | `enterprise`, `enterprise-range`, `enterprise-dual` |
 | [EV3 Candy Machine](../../robots/ev3ram-candy-machine) | [EV3 Robots and More](https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-sweet-machine/) | `ev3ram-candy-machine` |
+| [EV3 Card Dispenser](../../robots/ev3ram-card-dispenser) | [EV3 Robots and More](https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-card-dispenser/) | `ev3ram-card-dispenser` |
 | [EV3 Clock 2.0](../../robots/ev3ram-clock-2) | [EV3 Robots and More](https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-clock-2-0/) | `ev3ram-clock-2` |
 | [EV3D4](../../robots/ev3d4) | [Vassilis Chryssanthakopoulos](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf) · [YouTube](https://www.youtube.com/watch?v=LOcPcsER4_w) | `ev3d4` |
 | [EV3MEG](../../robots/ev3meg) | [Martijn Boogaarts](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf) · [YouTube](https://www.youtube.com/watch?v=2YFsItxF64U) | `ev3meg` |

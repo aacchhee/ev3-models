@@ -52,12 +52,16 @@ def sources():
         modules={"45544": base + "Ed-v1p1.pdf"})
     add("ev3ram-candy-machine", "EV3 Robots and More", "EV3 Robots and More",
         "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-sweet-machine/")
+    add("droidbot-model-c", "FLL Tutorials", "Sanjay and Arvind Seshan / FLL Tutorials",
+        "https://flltutorials.com/en/robotgame/building/one%20kit%20build/2018/06/18/DroidBot-Model-C.html")
     add("egg-decorator", "YouTube", "Filipp Sudanov",
         "https://www.youtube.com/watch?v=1yc62Ku6-4I", "video")
     add("egg-decorator-core", "YouTube", "Filipp Sudanov",
         "https://www.youtube.com/watch?v=1yc62Ku6-4I", "video")
     add("ev3ram-clock-2", "EV3 Robots and More", "EV3 Robots and More",
         "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-clock-2-0/")
+    add("ev3ram-card-dispenser", "EV3 Robots and More", "EV3 Robots and More",
+        "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-card-dispenser/")
     # Independent designs have their own API and drawings. Link the inspiration
     # without inheriting its profile, wiring or instruction licence.
     for key in sorted(PROFILES):
@@ -129,6 +133,9 @@ def catalogue():
                 }
             if profile["id"] == "ev3ram-clock-2":
                 profile["roles"] = {"A": "wireClockTwoA", "B": "wireClockTwoB", "1": "wireClockTwo1"}
+            if profile["id"] == "ev3ram-card-dispenser":
+                profile["roles"] = {"C": "wireDispenserBase", "D": "wireDispenserFeed",
+                                    "1": "wireCardLight", "2": "wireCardSkip"}
             if profile["id"] == "egg-decorator-core":
                 profile["roles"] = {"A": "wireEgg", "B": "wirePen", "C": "wireSweep"}
             if profile["id"] == "compact-bot":

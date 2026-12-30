@@ -15,6 +15,7 @@ driving-bas3: home
 driving-base: core
 droidbot-2: core-colour
 droidbot-jr: home
+droidbot-model-c: core-plus
 east3r-bunny: home
 el3ctric-guitar: home
 endeavour: core
@@ -54,5 +55,6 @@ raised-load-cart: core
 passive-scoop: core
 egg-decorator-core: core
 ev3ram-candy-machine: home
+ev3ram-card-dispenser: home
 ev3ram-clock-2: home-plus
 flipper-sumo-core: core

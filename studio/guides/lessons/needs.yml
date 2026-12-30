@@ -391,12 +391,38 @@ egg-decorator-core:
   details:
     - ["Use one 35 cm cable and two 25 cm cables. Colours help you trace the black cables.", "Bruk én kabel på 35 cm og to på 25 cm. Fargene hjelper deg å følge de svarte kablene.", "Нужны один кабель 35 см и два по 25 см. Цвета помогают проследить путь чёрных кабелей.", "Nimm ein Kabel mit 35 cm und zwei mit 25 cm. Die Farben zeigen den Verlauf der schwarzen Kabel."]
     - ["Take the egg out before you tip or carry the machine.", "Ta ut egget før du vipper eller bærer maskinen.", "Прежде чем наклонить или перенести машину, выньте яйцо.", "Nimm das Ei heraus, bevor du die Maschine kippst oder trägst."]
+droidbot-model-c:
+  base:
+    - ["Core Set 45544 + the parts below", "Grunnsett 45544 + delene nedenfor", "Базовый набор 45544 + детали ниже", "Basis-Set 45544 + folgende Teile"]
+  devices:
+    - ["1 medium motor (99455)", "1 mellomstor motor (99455)", "1 средний мотор (99455)", "1 mittlerer Motor (99455)"]
+    - ["1 colour sensor (95650)", "1 fargesensor (95650)", "1 датчик цвета (95650)", "1 Farbsensor (95650)"]
+    - ["1 cable, 25 cm (11145)", "1 kabel på 25 cm (11145)", "1 кабель 25 см (11145)", "1 Kabel, 25 cm (11145)"]
+  details:
+    - ["All three extras come in Core 45544 and Home 31313.", "Alle tre delene finnes i 45544 og 31313.", "Все три детали есть в наборах 45544 и 31313.", "Alle drei Teile gibt es in 45544 und 31313."]
+    - ["Use 5 × 25 cm, 2 × 35 cm and 1 × 50 cm in all. The colours trace the cables.", "Bruk i alt 5 × 25 cm, 2 × 35 cm og 1 × 50 cm. Fargene viser kablene.", "Всего нужно 5 × 25 см, 2 × 35 см и 1 × 50 см. Цвета показывают путь кабелей.", "Insgesamt brauchst du 5 × 25 cm, 2 × 35 cm und 1 × 50 cm. Die Farben zeigen die Kabelwege."]
+    - ["Build the base without the attachment. Some close views leave out earlier parts and cables. Numbered details show the holes in the order the pin or axle passes through them.", "Bygg understellet uten tilleggsutstyret. Noen nærbilder utelater tidligere deler og kabler. Nummererte nærbilder viser hullene i den rekkefølgen pinnen eller akslingen går gjennom dem.", "Соберите базу без насадки. На некоторых крупных планах прежние детали и кабели скрыты. Номера на крупных планах показывают, в каком порядке штифт или ось проходит через отверстия.", "Baue das Fahrgestell ohne Aufsatz. Manche Nahansichten blenden frühere Teile und Kabel aus. Die Zahlen in den Nahansichten zeigen die Reihenfolge, in der der Stift oder die Achse durch die Löcher geht."]
+    - ["The base uses 3-hole motor guides instead of 5-hole guides. We omitted both rear pins, split the rail with one extra pin for charging and added eight cables.", "Understellet har motorføringer med 3 hull i stedet for 5. Vi sløyfet begge de bakre pinnene, delte skinnen med én ekstra pinne for lading og la til åtte kabler.", "Направляющие моторов на базе имеют 3 отверстия вместо 5. Мы не ставили два задних штифта, разделили балку для зарядки, добавили один штифт и восемь кабелей.", "Die Motorführungen haben 3 statt 5 Löcher. Wir ließen beide hinteren Stifte weg, teilten die Schiene für den Ladestecker und ergänzten einen Stift und acht Kabel."]
 ev3ram-candy-machine:
   base:
     - ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
   details:
     - ["Two 25 cm cables and one 35 cm cable. The colours show the paths of the black cables.", "To kabler på 25 cm og én på 35 cm. Fargene viser hvor de svarte kablene går.", "Два кабеля по 25 см и один на 35 см. Цвета показывают путь чёрных кабелей.", "Zwei Kabel mit 25 cm und eines mit 35 cm. Die Farben zeigen den Verlauf der schwarzen Kabel."]
     - ["The model alone cannot tell us which sweets or coins will work. Try the touch sensor with the machine empty first.", "Modellen alene viser ikke hvilke søtsaker og mynter som virker. Prøv trykksensoren med tom automat først.", "По одной модели нельзя определить, какие конфеты и монеты подойдут. Сначала нажмите датчик касания на пустом автомате.", "Welche Süßigkeiten und Münzen funktionieren, lässt sich am Modell allein nicht bestimmen. Probiere zuerst den Berührungssensor am leeren Automaten aus."]
+ev3ram-card-dispenser:
+  base:
+    - ["Home Set 31313", "Hjemmesett 31313", "Домашний набор 31313", "Heimset 31313"]
+  materials:
+    - ["Two flat playing cards, 57 × 88 mm", "To flate spillkort på 57 × 88 mm", "Две ровные игральные карты 57 × 88 мм", "Zwei flache Spielkarten, 57 × 88 mm"]
+  cables:
+    - ["2 × 25 cm, 1 × 35 cm, 1 × 50 cm. Colours show the routes of the black cables.", "2 × 25 cm, 1 × 35 cm, 1 × 50 cm. Fargene viser hvor de svarte kablene går.", "2 × 25 см, 1 × 35 см, 1 × 50 см. Цвета показывают, как проложить чёрные кабели.", "2 × 25 cm, 1 × 35 cm, 1 × 50 cm. Die Farben zeigen den Verlauf der schwarzen Kabel."]
+    - ["Keep earlier cables plugged in when a drawing leaves them out.", "La kablene være tilkoblet selv når tegningen ikke viser dem.", "Не отключайте кабели, даже если их нет на рисунке.", "Lass die Kabel eingesteckt, auch wenn die Zeichnung sie weglässt."]
+  details:
+    - ["Centre the chute before pressing the middle button. Keep turns within 8° on each side.", "Rett opp kortsjakten før du trykker på midtknappen. Drei høyst 8° til hver side.", "Выровняйте лоток перед нажатием центральной кнопки. Поворачивайте его не более чем на 8° в каждую сторону.", "Stelle die Rutsche vor dem Drücken der Mitteltaste gerade. Schwenke sie höchstens 8° zu jeder Seite."]
+    - ["Try two 57 × 88 mm cards. Slide them in lengthways from the roller end, over both tyres. This size comes from the model.", "Prøv to kort på 57 × 88 mm. Skyv dem inn på langs fra siden med rullene, over begge dekkene. Størrelsen er beregnet fra modellen.", "Попробуйте две карты 57 × 88 мм. Вставьте их вдоль со стороны роликов поверх обеих шин. Размер рассчитан по модели.", "Probiere zwei Karten mit 57 × 88 mm. Schiebe sie von der Rollenseite längs über beide Reifen. Die Größe ist am Modell berechnet."]
+    - ["We left the centre hole open for the long axle.", "Vi lot midthullet stå åpent for den lange akslingen.", "Мы оставили центральное отверстие свободным для длинной оси.", "Wir ließen das mittlere Loch für die lange Achse frei."]
+    - ["We raised the colour sensor by one hole and moved the 7-hole beam back one hole to clear the plug.", "Vi hevet fargesensoren ett hull og flyttet bjelken med 7 hull ett hull bakover for å gi plass til pluggen.", "Чтобы освободить место для штекера, мы подняли датчик цвета на одно отверстие и сдвинули балку с 7 отверстиями на одно отверстие назад.", "Für den Stecker haben wir den Farbsensor ein Loch höher gesetzt und den Balken mit 7 Löchern ein Loch nach hinten versetzt."]
+    - ["We routed the leads using C and D from the digital model and 1 and 2 from the printed guide.", "Vi la kablene til C og D som i den digitale modellen og til 1 og 2 som i den trykte veiledningen.", "Мы подключили кабели к C и D по цифровой модели, а к 1 и 2 по печатной инструкции.", "Wir verlegten die Kabel zu C und D wie im digitalen Modell und zu 1 und 2 wie in der gedruckten Anleitung."]
 ev3ram-clock-2:
   base:
     - ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]

@@ -34,7 +34,7 @@ centered mechanisms. Motor release does not hold a suspended load.
 | [DINOR3X](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf) · Lasse Lauesen | `dinor3x` · B+C legs, A jaw, 1 touch, 3 color, 4 IR | Color changes gait, the beacon opens the jaw and release closes it. Key 4 checks the leg switch. Set the leg index manually. |
 | [EV3D4](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf) · Vassilis Chryssanthakopoulos | `ev3d4` · C+B wheels, 4 IR, optional A head, 1 touch, 3 color | Drive from ten simulated channel-one codes. Beacon changes the LED. Head travel is a separate class command. |
 | [EV3MEG](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf) · Martijn Boogaarts | `ev3meg` · C+B wheels, 3 color, 4 IR | Follow a light boundary at target 45. Stop at proximity 25 or lower. The log includes the proposed turn even on the last, inhibited sample. |
-| [KRAZ3](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf) · Marc-André Bazergui | `kraz3` · C+B tracks, A wag, 1 touch, 3 color, 4 IR | Red or touch inhibits key 5 travel and key 9 wag. |
+| [KRAZ3](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf) · Marc-André Bazergui | `kraz3` · C+B tracks, A wag, 1 touch, 3 color, 4 IR | Red or touch inhibits key 5 travel and key 9 wag. By calculation, a positive speed drives backward, away from the display and the infrared sensor. |
 
 For `rac3r`, `robodoz3r`, `bobb3e` and `kraz3`, use one remote code with
 `--keys`. Code 0 is idle. The [existing dinosaur and droid lessons](examples/robots.py)

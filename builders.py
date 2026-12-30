@@ -33,6 +33,48 @@ class CandyMachine(Mechanism):
         self.motor(CANDY_PORTS["crank"], degrees=50, speed=-8)
 
 
+MODEL_C_PORTS = {"left_motor": "B", "right_motor": "C", "left_tool": "D", "right_tool": "A",
+                 "left_floor": "1", "right_floor": "3", "gyro": "2", "bumper": "4"}
+
+
+class DroidBotModelC(Robot):
+    """Drive toward the front bumper with negative shaft speed."""
+
+    ratio = -1
+
+    def __init__(self):
+        super().__init__(MODEL_C_PORTS["left_motor"] + MODEL_C_PORTS["right_motor"])
+
+    @command
+    def try_sockets(self):
+        """Leave both upward facing hubs empty for this short test."""
+        self.motor(MODEL_C_PORTS["left_tool"], degrees=45, speed=10)
+        self.motor(MODEL_C_PORTS["right_tool"], degrees=45, speed=-10)
+
+
+DISPENSER_PORTS = {"base": "C", "rollers": "D", "card": "1", "skip": "2"}
+
+
+class CardDispenser(Mechanism):
+    """Centre the chute by hand before the first deal."""
+
+    @command
+    def feed_card(self):
+        self.motor(DISPENSER_PORTS["rollers"], degrees=245, speed=-10)
+
+    @command
+    def deal_pair(self, spread=8):
+        """Move out and back to the same home position with each pair."""
+        angle = travel(spread, 8)
+        turning = DISPENSER_PORTS["base"]
+        for side in (-5, 5):
+            self.motor(turning, degrees=angle, speed=side)
+            self.wait(.3)
+            self.feed_card()
+            self.motor(turning, degrees=angle, speed=-side)
+            self.wait(.3)
+
+
 CORE_PORTS = {"egg": "A", "pen": "B", "arm": "C"}
 
 
@@ -183,6 +225,13 @@ BUILDERS = {
                                   roles=CANDY_PORTS),
     "ev3ram-clock-2": Model(31313, "EV3 Clock 2.0", ClockTwo, "ev3ram-clock-2",
                                   {"A": "medium", "B": "large", "1": "touch"}, roles=CLOCK_PORTS),
+    "droidbot-model-c": Model(45544, "DroidBot Model C", DroidBotModelC, "droidbot-model-c",
+                              {"A": "medium", **BASE, "D": "medium", "1": "color", "2": "gyro",
+                               "3": "color", "4": "touch"}, roles=MODEL_C_PORTS),
+    "ev3ram-card-dispenser": Model(31313, "EV3 Card Dispenser", CardDispenser,
+                                    "ev3ram-card-dispenser",
+                                    {"C": "large", "D": "large", "1": "color", "2": "touch"},
+                                    roles=DISPENSER_PORTS),
     "egg-decorator-core": Model(45544, "Egg Decorator Core", EggDecoratorCore,
                                 "egg-decorator-core", {"A": "large", "B": "medium", "C": "large"},
                                 roles=CORE_PORTS),
