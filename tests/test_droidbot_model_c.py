@@ -106,6 +106,9 @@ class ModelC(TestCase):
 
     def test_duplicate_roles_in_studio_inhibit_start(self):
         for old, new in [('LEFT_SOCKET = "D"', 'LEFT_SOCKET = "B"'),
+                         ('LEFT_SOCKET = "D"', 'LEFT_SOCKET = "AD"'),
+                         ('RIGHT_SOCKET = "A"', 'RIGHT_SOCKET = "BC"'),
+                         ('RIGHT_SOCKET = "A"', 'RIGHT_SOCKET = "AB"'),
                          ('LEFT_SOCKET = "D"', 'LEFT_SOCKET = "C"'),
                          ('LEFT_SOCKET = "D"', 'LEFT_SOCKET = "A"'),
                          ('RIGHT_SOCKET = "A"', 'RIGHT_SOCKET = "B"'),

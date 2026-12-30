@@ -15,7 +15,8 @@ def lesson(robot: ClassroomRobot):
     # Set a tested, non-slip carton 5 cm ahead on a level floor (see PYTHON.md).
     # Leave the two red tool sockets empty.
     robot.wheels(LEFT_WHEEL, RIGHT_WHEEL)
-    if (LEFT_WHEEL == RIGHT_WHEEL or LEFT_SOCKET == RIGHT_SOCKET or
+    if (len(LEFT_SOCKET) != 1 or len(RIGHT_SOCKET) != 1 or
+            LEFT_WHEEL == RIGHT_WHEEL or LEFT_SOCKET == RIGHT_SOCKET or
             LEFT_SOCKET == LEFT_WHEEL or LEFT_SOCKET == RIGHT_WHEEL or
             RIGHT_SOCKET == LEFT_WHEEL or RIGHT_SOCKET == RIGHT_WHEEL):
         robot.write("Check motors", 1)
