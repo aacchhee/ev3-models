@@ -89,6 +89,15 @@ class BonusBuilds(TestCase):
                 bend = {"B": -50, "C": 50}[left]
                 self.assertEqual([e[3:5] for e in events if e[0] == "sync"], [(-15, bend), (-15, 0), (25, 0)])
 
+    def test_kraz3_follows_a_line_with_its_rear_sensor_ahead(self):
+        rows = [line.split() for line in (CAD / "kraz3/model.ldr").read_text(encoding="utf8").splitlines()]
+        spot = {row[14]: float(row[4]) for row in rows if row[:1] == ["1"]}
+        # The motors turn at z = 0. The infrared sensor looks to +z, the colour sensor stands at -z.
+        self.assertLess(spot["95650.dat"], spot["95658.dat"])
+        for name, reading, expected in (("kraz3", 20, (25, 50)), ("kraz3", 45, (25, 0)), ("ev3meg", 45, (25, 0))):
+            events, _, _ = simulate(snippet(robot_for(name), ["r.follow_line(0.2)"]), inputs={3: (29, [reading])})
+            self.assertEqual([e[3:5] for e in events if e[0] == "sync"], [expected])
+
     def test_proximity_overrides_turn_and_bad_reading_stops(self):
         run = replay("ev3meg")
         self.assertEqual([e[4] for e in run.events if e[0] == "sync"], [0, 60, -20, -60])

@@ -164,6 +164,10 @@ class Approach(Inputs):
 class Navigation(Approach):
     """Differential drive on a known pair. Controller parameters are build-time literals."""
 
+    # A line can only be followed with the colour sensor ahead of the wheels.
+    # A build with the sensor behind them sets -1 and follows the line rear end first.
+    line_first = 1
+
     @_goal
     def turn_to(self, heading, *, speed=15, timeout=5, tolerance=3):
         target = _op("-", ZERO, _integer(heading, -32767, 32767, "heading"))
@@ -189,7 +193,8 @@ class Navigation(Approach):
         size, extra = divmod(ms, n)
         for count, duration in ((n - extra, size), (extra, size + 1)):
             if count:
-                self._repeat(count, lambda: self._control(Drive(speed, duration, self._ports, turn)))
+                self._repeat(count, lambda: self._control(
+                    Drive(speed * self.line_first, duration, self._ports, turn)))
 
     @command
     def follow_line(self, seconds, *, speed=25, target=45, kp=2, port=None):
