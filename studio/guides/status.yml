@@ -36,7 +36,7 @@ raised:
 review-pending:
   colour: red
   text: ["We still need to verify all the steps in this version.", "Vi må fortsatt kontrollere alle trinnene i denne versjonen.", "Проверка всех шагов этой версии ещё не завершена.", "Die Prüfung aller Schritte dieser Version ist noch nicht abgeschlossen."]
-  models: [nxt-camp-bot, four-wheel-sumo, nxtbot, nxt-driving-base, im-possible-too]
+  models: [gripp3r, nxt-camp-bot, four-wheel-sumo, nxtbot, nxt-driving-base, im-possible-too]
 mistakes:
   colour: red
   text: ["Our check found mistakes in our drawings or texts. Follow the author's own pages until the next version.", "Kontrollen vår fant feil i tegningene eller tekstene våre. Følg forfatterens egne sider til neste versjon.", "При проверке нашлись ошибки в наших рисунках или текстах. До следующей версии собирайте по страницам автора.", "Unsere Kontrolle fand Fehler in unseren Zeichnungen oder Texten. Folge bis zur nächsten Version den Seiten des Autors."]
@@ -84,4 +84,4 @@ picture:
 incomplete:
   colour: white
   text: ["We have a program and only short notes for this robot. Build it from the original guide.", "Vi har et program og bare korte notater til denne roboten. Bygg den etter originalveiledningen.", "Для этого робота у нас есть программа и только короткие подсказки. Собирайте по оригинальной инструкции.", "Für diesen Roboter haben wir ein Programm und nur kurze Hinweise. Baue ihn nach der Originalanleitung."]
-  models: [balanc3r, balanc3r-remote, dinor3x, domabot, egg-decorator, el3ctric-guitar, ev3d4, ev3meg, ev3rstorm, explor3r, explor3r-remote, gripp3r, kraz3, mr-b3am, r3ptar, sh3ll-game, spik3r, wack3m]
+  models: [balanc3r, balanc3r-remote, dinor3x, domabot, egg-decorator, el3ctric-guitar, ev3d4, ev3meg, ev3rstorm, explor3r, explor3r-remote, kraz3, mr-b3am, r3ptar, sh3ll-game, spik3r, wack3m]

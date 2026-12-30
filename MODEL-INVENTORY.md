@@ -46,7 +46,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Frame Clock, core + one extra frame](robots/frame-clock-home) | Work in progress | [LDraw](cad/variants/frame-clock-home/model.ldr) |
 | [Geared Mantis](robots/geared-mantis) | Work in progress | [LDraw](cad/animals/geometry/models/fll-680/model.ldr) |
 | [Geared Rim Rover](robots/geared-rim-rover) | Work in progress | [LDraw](cad/rovers/geometry/models/fll-412/model.ldr) |
-| [GRIPP3R](robots/gripp3r) | Original guide only | [LDraw](cad/rovers/geometry/models/gripp3r/model.ldr) |
+| [GRIPP3R](robots/gripp3r) | Illustrated | [LDraw](cad/bonus/geometry/models/gripp3r/model.ldr) |
 | [Gyro Boy](robots/gyro-boy) | Illustrated | [LDraw](cad/rovers/geometry/models/gyro-boy/model.ldr) |
 | [HOMI3](robots/homi3) | Illustrated | [LDraw](cad/classroom/geometry/models/homi3/model.ldr) |
 | [I'm Possible Too](robots/im-possible-too) | Illustrated | [LDraw](cad/lessons/geometry/models/im-possible-too/model.ldr) |
