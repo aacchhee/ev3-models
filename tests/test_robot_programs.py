@@ -164,7 +164,7 @@ class ScorpionProgramTests(TestCase):
 
     def test_full_strokes_once_per_press_return_to_the_original_mark(self):
         for key, port, speed, goal in ((3, 'A', 15, 102), (9, 'D', 10, 80)):
-            keys = [[0, 0], [.5, key], [4, 0], [4.4, key], [8, 0], [8.4, key]]
+            keys = [[0, 0], [.5, key], [4, 4], [4.2, 0], [4.4, key], [8, 4], [8.2, 0], [8.4, key]]
             data = self.run_with(keys, stop=12, seconds=14)
             self.assertTrue(data['complete'])
             commands = [e for e in data['events'] if e[1] in ('power', 'move')]
@@ -177,6 +177,14 @@ class ScorpionProgramTests(TestCase):
             self.assertAlmostEqual(data['angles'][port], 0, delta=5)
             self.assertEqual(data['angles']['B'], 0)
 
+    def test_reappearing_signal_cannot_start_a_second_move(self):
+        for key in (1, 2, 3, 9):
+            run = self.run_with([[0, 0], [.5, key], [1, 0], [3.2, key]])
+            events = [e for e in run['events'] if e[1] in ('move', 'power')]
+            self.assertTrue(events)
+            self.assertFalse(any(e[0] >= 3.2 for e in events))
+            self.assertEqual(run['led'], 'off')
+
     def test_mixed_cycle_under_asymmetric_shaft_speeds(self):
         from ev3libs.machine import Machine, Simulator
 
@@ -187,8 +195,9 @@ class ScorpionProgramTests(TestCase):
                 actual = [v * rate[p][v < 0] for p, v in zip(ports, speeds)]
                 super().motor(ports, actual, duration, power)
 
-        keys = [[0, 0], [.5, 1], [3, 0], [3.5, 2], [5, 0], [5.5, 3], [6, 0],
-                [9, 9], [9.1, 0], [12.5, 3], [12.6, 0]]
+        keys = [[0, 0], [.5, 1], [3, 0], [3.1, 4], [3.3, 0], [3.5, 2], [5, 0],
+                [5.1, 4], [5.3, 0], [5.5, 3], [6, 0], [8.6, 4], [8.8, 0],
+                [9, 9], [9.1, 0], [12.1, 4], [12.3, 0], [12.5, 3], [12.6, 0]]
         rig = Uneven({'remote4': keys, 'button0': self.armed + [[16, CENTRE]]})
         data = Machine(self.program.program, rig).run(18)
         self.assertTrue(data['complete'])
@@ -203,7 +212,7 @@ class ScorpionProgramTests(TestCase):
             self.assertLessEqual(abs(rig.position[p]), 5)
 
     def test_continuous_walk_times_out_and_needs_release(self):
-        data = self.run_with([[0, 0], [.5, 1], [6.5, 2], [7, 0], [7.5, 2]], stop=8)
+        data = self.run_with([[0, 0], [.5, 1], [6.5, 2], [7, 4], [7.2, 0], [7.5, 2]], stop=8)
         starts = [(e[0], e[3][0]) for e in data['events'] if e[1] == 'move' and e[2] == 'B']
         self.assertLess(max(t for t, v in starts if v > 0), 5.6)
         self.assertGreaterEqual(min(t for t, v in starts if v < 0), 7.5)

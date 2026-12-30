@@ -2,7 +2,7 @@
 from unittest import TestCase
 
 from ev3libs.testing import simulate
-from examples.catalog import DEMOS
+from examples.catalog import DEMOS, ir
 from examples.encoder_samples import encoder_counts
 from models import robot_for
 from outcomes import Result
@@ -26,6 +26,14 @@ class ScorpionTests(TestCase):
                          [(8, 15, 16, 1)] * 5 + [(8, -15, 16, 1)] * 5)
         self.assertIn(("time", 0, 2, 30, 0, 130, 0, 1), events)
         self.assertIn(("stop", 0, 11, 0), events)
+
+    def test_signal_gap_never_rearms_the_package(self):
+        inputs = {1: (16, (0, 100, 100, 0)), **ir((4, 0, 0, 0) + (0, 9) * 128)}
+        events, status, _ = simulate(self.demo.lesson(), inputs=inputs, buttons=(4,),
+                                     counts=encoder_counts(self.demo.encoder_travel), motor_types={0: 8})
+        self.assertEqual([e[2] for e in events if e[0] == "step"], [1] * 12)
+        self.assertFalse(any(e[0] == "time" for e in events))
+        self.assertNotEqual(status[-1], Result.DONE)
 
     def test_no_index_wrong_motor_and_no_confirm(self):
         cls = robot_for("spik3r")

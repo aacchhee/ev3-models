@@ -4,13 +4,13 @@ LEGO MINDSTORMS EV3 · 31313 · [PDF](https://www.lego.com/cdn/product-assets/pr
 
 LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
 
-**EN** · Pale parts are already in place. New parts are in full colour, white and light grey ones with a thin dark line around them. Green arrows show where parts go. Smaller pictures show the same step from another side or in building order. Each link opens the matching page of the LEGO booklet. This redrawn version has not been built with real bricks yet.
+**EN** · Pale parts are already in place. New parts are in full colour, white and light grey ones with a thin dark line around them. Green arrows show where parts go. Smaller pictures show the same step from another side or in building order. Step 397 and the battery instructions are new and have no booklet links. Each link opens the matching page of the LEGO booklet. This redrawn version has not been built with real bricks yet.
 
-**NB** · Bleke deler sitter allerede på plass. Nye deler vises i full farge, hvite og lysegrå deler med en tynn mørk strek rundt. Grønne piler viser hvor delene skal. Mindre bilder viser det samme trinnet fra en annen side eller i byggerekkefølge. Hver lenke åpner riktig side i LEGO-heftet. Denne nytegnede versjonen er ikke bygd med ekte klosser ennå.
+**NB** · Bleke deler sitter allerede på plass. Nye deler vises i full farge, hvite og lysegrå deler med en tynn mørk strek rundt. Grønne piler viser hvor delene skal. Mindre bilder viser det samme trinnet fra en annen side eller i byggerekkefølge. Trinn 397 og batteriveiledningen er nye og har ingen lenker til heftet. Hver lenke åpner riktig side i LEGO-heftet. Denne nytegnede versjonen er ikke bygd med ekte klosser ennå.
 
-**RU** · Бледные детали уже установлены. Новые детали показаны в полном цвете, белые и светло-серые обведены тонкой тёмной линией. Зелёные стрелки показывают, куда вставлять детали. Рисунки поменьше показывают тот же шаг с другой стороны или по порядку сборки. Каждая ссылка открывает нужную страницу инструкции LEGO. По этой перерисованной версии из настоящих деталей ещё не собирали.
+**RU** · Бледные детали уже установлены. Новые детали показаны в полном цвете, белые и светло-серые обведены тонкой тёмной линией. Зелёные стрелки показывают, куда вставлять детали. Рисунки поменьше показывают тот же шаг с другой стороны или по порядку сборки. Шаг 397 и указания по замене батареек добавлены здесь, поэтому ссылок на буклет у них нет. Каждая ссылка открывает нужную страницу инструкции LEGO. По этой перерисованной версии из настоящих деталей ещё не собирали.
 
-**DE** · Blasse Teile sitzen schon. Neue Teile haben ihre volle Farbe, weiße und hellgraue zusätzlich eine dünne dunkle Linie. Grüne Pfeile zeigen, wohin die Teile kommen. Kleinere Bilder zeigen denselben Schritt von einer anderen Seite oder in Baureihenfolge. Jeder Link öffnet die passende Seite im LEGO-Heft. Diese neu gezeichnete Fassung wurde noch nicht mit echten Steinen gebaut.
+**DE** · Blasse Teile sitzen schon. Neue Teile haben ihre volle Farbe, weiße und hellgraue zusätzlich eine dünne dunkle Linie. Grüne Pfeile zeigen, wohin die Teile kommen. Kleinere Bilder zeigen denselben Schritt von einer anderen Seite oder in Baureihenfolge. Schritt 397 und die Anleitung zum Batteriewechsel sind neu und haben keine Links zum Heft. Jeder Link öffnet die passende Seite im LEGO-Heft. Diese neu gezeichnete Fassung wurde noch nicht mit echten Steinen gebaut.
 
 ![SPIK3R](spik3r-reference.png)
 
@@ -5826,8 +5826,6 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 ### 397 / 398
 
-[PDF 26](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=26)
-
 **EN** · Switch off the EV3 and keep the launcher empty. Open the claws with the cam pins level. Swing the circled hole in the white tip directly above the tail hub.
 
 **NB** · Slå av EV3 og hold utskyteren tom. Åpne klørne med kamtappene i samme høyde. Sving det markerte hullet i den hvite spissen rett over halenavet.
@@ -5860,8 +5858,6 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 ### 2.1
 
-[PDF 26](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=26)
-
 **EN** · Switch off the EV3, aim away from people and tilt the tail forward as shown. Lift off the white tip. Check that the launcher is empty and refit the tip.
 
 **NB** · Slå av EV3, sikt bort fra folk og vipp halen frem som vist. Løft av den hvite spissen. Sjekk at utskyteren er tom og sett spissen tilbake.
@@ -5875,8 +5871,6 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 ![SPIK3R · 399a](steps/spik3r-399a.png)
 
 ### 2.2
-
-[PDF 62](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=62)
 
 **EN** · Hold the EV3. Pull the two front red pins out to the sides. Leave the two rear pins in place.
 
@@ -5892,8 +5886,6 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 
 ### 2.3
 
-[PDF 24](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=24)
-
 **EN** · Leave the cables plugged in. Lift the EV3 and both panels off the four grey pins by at most 38 mm. Ask someone to hold it clear of the launcher.
 
 **NB** · La kablene stå i. Løft EV3 med begge sidepanelene høyst 38 mm av de fire grå tappene. Be noen holde den unna utskyteren.
@@ -5905,8 +5897,6 @@ LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0](https://creat
 ![SPIK3R · 401](steps/spik3r-401.png)
 
 ### 2.4
-
-[PDF 24](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=24)
 
 **EN** · Release both speaker-side clips and support the cells as you lift the lid. Replace all six AA cells. Refit everything in reverse order.
 

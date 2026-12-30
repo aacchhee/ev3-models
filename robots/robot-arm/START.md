@@ -25,7 +25,7 @@ Wait for **Verified**. This checks the default wiring and reads the saved progra
 
 ### Empty check
 
-Keep everyone outside the swept area and away from gears. Allow for a drop when power releases. Only proceed if Back is safely reachable.
+Keep everyone outside the swept area and away from gears. Allow for a drop when power releases. Only proceed if Back is safely reachable. Before the empty run, set up a front view along the arm as in step 189, picture 2. Align a millimetre scale with the fingertips outside the sweep. Record the gap and pickup height on video.
 Compare the first move of each motor with steps 188 and 189.
 
 - **C** swings the arm 10° away from the EV3, then back to the touch sensor.
@@ -46,7 +46,7 @@ Select **File Navigation → PyRBF → RobotArm** and hold **Enter** as it opens
 
 1. Use a firm, level, nonslip table. With power off, mark all eight feet. Mark **1** under the centre of the open fingers, 113 mm from the swivel. For **2**, go 49 mm across away from the EV3 and 12 mm back towards the swivel. Mark centre crosses within 1 mm. Clear the entire 26° arc and the space below it. Allow more room than the red area in step 190.
 2. Use one dry, soft open-cell foam block **43 mm across the jaws × 46 mm along the arm × 52 mm tall**, each within 0.5 mm, **2–2.5 g**. Weigh it. Mark the centre on top. With power isolated, support the wrist by motor A's casing. Check the empty path with a soft gauge at both marks. Keep hands out of the jaws. Never force a gear.
-3. Record the gap and pickup height during the empty check using side video and a millimetre scale outside the sweep. Disconnect power. Centre the block at mark 1 over a soft mat. Support motor A by its casing and gently lower the open fingers around the block to the recorded pickup height (6° down). Stop if you feel resistance. Use a padded tool to close the jaws to the same gap as in the empty check (28–39 mm). The block must stay upright, held at all four tips, without slip for 15 s when lifted 10 mm by the supported wrist. With everyone clear, ease support away for 15 s. Require no movement, then support again and check free release. Any binding, sag when support is withdrawn, rocking or taut cable ends the trial.
+3. Disconnect power. Centre the block at mark 1 over a soft mat. Support motor A by its casing and gently lower the open fingers around the block to the recorded pickup height (6° down). Stop if you feel resistance. Use a padded tool to close the jaws to the same gap as in the empty check (28–39 mm). The block must stay upright, held at all four tips, without slip for 15 s when lifted 10 mm by the supported wrist. With everyone clear, ease support away for 15 s. Require no movement, then support again and check free release. Any binding, sag when support is withdrawn, rocking or taut cable ends the trial.
 
 Use the same PC setup, with the arm empty. Send the second file without starting it.
 
@@ -85,7 +85,7 @@ Vent på **Verified**. Verktøyet sjekker standardkoblingen og leser tilbake pro
 
 ### Test uten last
 
-Hold alle unna tannhjul og hele bevegelsesområdet. Deler kan falle når motorene slipper. Du må nå Back trygt.
+Hold alle unna tannhjul og hele bevegelsesområdet. Deler kan falle når motorene slipper. Du må nå Back trygt. Før tomtesten setter du kameraet rett foran kloen langs armen som på bilde 2 i trinn 189. Rett inn en millimeterskala ved fingerspissene utenfor svingområdet. Film åpningen og gripehøyden.
 Sammenlign den første bevegelsen til hver motor med trinn 188 og 189.
 
 - **C** svinger armen 10° bort fra EV3 og så tilbake til trykksensoren.
@@ -106,7 +106,7 @@ Velg **File Navigation → PyRBF → RobotArm** og hold **Enter** inne mens det 
 
 1. Bruk et fast, vannrett og sklisikkert bord. Slå av og merk alle åtte føttene. Merk **1** under midten av den åpne kloen, 113 mm fra dreieaksen. For **2** måler du 49 mm på tvers bort fra EV3 og 12 mm tilbake mot aksen. Sett kryss med 1 mm nøyaktighet. Rydd hele buen på 26° og rommet under den, også utenfor det røde feltet i trinn 190.
 2. Bruk én tørr, myk skumgummikloss med åpne celler, **43 mm mellom kjevene × 46 mm langs armen × 52 mm høy**, avvik høyst 0,5 mm, **2–2,5 g**. Vei den. Merk midten på toppen. Koble fra strømmen og støtt håndleddet ved huset til motor A. Kontroller den tomme banen ved begge merkene med en myk mal. Hold hendene unna kloen. Bruk aldri makt på tannhjulene.
-3. Film tomtesten fra siden med en millimeterskala utenfor svingen. Noter åpningen og gripehøyden. Koble fra strømmen. Sentrer klossen på merke 1 over en myk matte. Støtt motor A i huset og senk de åpne fingrene forsiktig rundt klossen til samme høyde (6° ned). Stopp ved motstand. Bruk et polstret verktøy til å lukke kloen til samme åpning som i tomtesten (28–39 mm). Løft 10 mm ved å støtte håndleddet. Alle fire spissene skal holde klossen oppreist uten glidning i 15 s. Hold alle unna og trekk støtten rolig bort i 15 s. Krev at alt står stille, støtt igjen og sjekk at kloen slipper fritt. Avslutt ved motstand, sig uten støtte, vingling eller stram kabel.
+3. Koble fra strømmen. Sentrer klossen på merke 1 over en myk matte. Støtt motor A i huset og senk de åpne fingrene forsiktig rundt klossen til samme høyde (6° ned). Stopp ved motstand. Bruk et polstret verktøy til å lukke kloen til samme åpning som i tomtesten (28–39 mm). Løft 10 mm ved å støtte håndleddet. Alle fire spissene skal holde klossen oppreist uten glidning i 15 s. Hold alle unna og trekk støtten rolig bort i 15 s. Krev at alt står stille, støtt igjen og sjekk at kloen slipper fritt. Avslutt ved motstand, sig uten støtte, vingling eller stram kabel.
 
 Bruk samme PC-oppsett med tom klo. Send den andre filen uten å starte.
 
@@ -145,7 +145,7 @@ python -m examples.send_checked --usb robot-arm BRICK_ID
 
 ### Проверка без груза
 
-Освободите всю зону движения и держитесь подальше от шестерён. При отпускании моторов механизм может опуститься. Нужен безопасный доступ к Back.
+Освободите всю зону движения и держитесь подальше от шестерён. При отпускании моторов механизм может опуститься. Нужен безопасный доступ к Back. Перед проверкой без груза поставьте камеру перед захватом вдоль руки, как на втором рисунке шага 189. Совместите миллиметровую шкалу с кончиками пальцев вне зоны поворота. Снимите на видео зазор и высоту захвата.
 Сравните первое движение каждого мотора с шагами 188 и 189.
 
 - **C** поворачивает стрелу на 10° от EV3, затем обратно к датчику касания.
@@ -166,7 +166,7 @@ python -m examples.send_checked --usb robot-arm BRICK_ID
 
 1. Нужен твёрдый горизонтальный нескользкий стол. Выключите питание и отметьте все восемь ножек. Поставьте метку **1** под центром открытого захвата в 113 мм от оси поворота. Для метки **2** отмерьте 49 мм поперёк от EV3 и 12 мм назад к оси. Точность крестиков 1 мм. Освободите всю дугу 26° и место под ней, в том числе за красной зоной шага 190.
 2. Возьмите сухой мягкий поролон **43 мм между губками × 46 мм вдоль стрелы × 52 мм в высоту**, допуск 0,5 мм, **2–2,5 г**. Взвесьте его и отметьте центр сверху. Отключите питание и поддерживайте запястье за корпус мотора A. Мягким шаблоном проверьте свободный ход без груза у обеих меток. Держите руки вдали от захвата. Не крутите шестерни силой.
-3. Снимите проверку без груза сбоку, поставив миллиметровую шкалу вне зоны поворота. Запишите зазор и высоту захвата. Отключите питание. Установите блок по центру метки 1 над мягким ковриком. Поддерживая мотор A за корпус, плавно опустите раскрытые пальцы вокруг блока на измеренную высоту (на 6° вниз). При сопротивлении остановитесь. Инструментом с мягкой накладкой закройте захват до зазора из проверки без груза (28–39 мм). Поддерживая запястье, приподнимите его на 10 мм. Все четыре конца должны удерживать блок вертикально 15 с без скольжения. Отведите всех в сторону и плавно уберите опору на 15 с. Убедитесь в неподвижности, снова подоприте и проверьте свободное отпускание. При заедании, проседании без опоры, качании или натяжении кабеля прекратите опыт.
+3. Отключите питание. Установите блок по центру метки 1 над мягким ковриком. Поддерживая мотор A за корпус, плавно опустите раскрытые пальцы вокруг блока на измеренную высоту (на 6° вниз). При сопротивлении остановитесь. Инструментом с мягкой накладкой закройте захват до зазора из проверки без груза (28–39 мм). Поддерживая запястье, приподнимите его на 10 мм. Все четыре конца должны удерживать блок вертикально 15 с без скольжения. Отведите всех в сторону и плавно уберите опору на 15 с. Убедитесь в неподвижности, снова подоприте и проверьте свободное отпускание. При заедании, проседании без опоры, качании или натяжении кабеля прекратите опыт.
 
 На том же ПК передайте второй файл без запуска. Захват оставьте пустым.
 
@@ -205,7 +205,7 @@ Warte auf **Verified**. Das Werkzeug prüft die Standardbelegung und liest die g
 
 ### Test ohne Last
 
-Halte den Bewegungsbereich frei und Abstand zu Zahnrädern. Beim Freigeben der Motoren können Teile absinken. Back muss sicher erreichbar sein.
+Halte den Bewegungsbereich frei und Abstand zu Zahnrädern. Beim Freigeben der Motoren können Teile absinken. Back muss sicher erreichbar sein. Richte die Kamera vor dem Leertest von vorn längs des Arms aus wie auf Bild 2 in Schritt 189. Richte eine Millimeterskala außerhalb des Schwenkbereichs an den Fingerspitzen aus. Filme den Abstand der Backen und die Greifhöhe.
 Vergleiche die erste Bewegung jedes Motors mit Schritt 188 und 189.
 
 - **C** schwenkt den Arm 10° vom EV3 weg und dann zurück zum Berührungssensor.
@@ -226,7 +226,7 @@ Wähle **File Navigation → PyRBF → RobotArm** und halte **Enter** beim Öffn
 
 1. Nimm einen festen, waagerechten, rutschfesten Tisch. Schalte aus und markiere alle acht Füße. Setze Marke **1** unter die Mitte des offenen Greifers, 113 mm von der Drehachse. Gehe für **2** quer 49 mm vom EV3 weg und 12 mm zurück zur Achse. Markiere die Mittelpunkte auf 1 mm genau. Räume den gesamten Bogen von 26° und den Raum darunter frei, auch außerhalb des roten Feldes in Schritt 190.
 2. Nimm einen trockenen, weichen, offenporigen Schaumstoffblock **43 mm zwischen den Backen × 46 mm längs des Arms × 52 mm hoch**, jeweils auf 0,5 mm genau, **2–2,5 g**. Wiege ihn. Markiere die Mitte oben. Trenne die Stromversorgung und stütze das Handgelenk am Gehäuse von Motor A. Prüfe den freien Weg ohne Last mit einer weichen Schablone an beiden Marken. Hände weg vom Greifer. Keine Gewalt an Zahnrädern.
-3. Filme den Leertest von der Seite mit einer Millimeterskala außerhalb des Schwenkbereichs. Notiere den Abstand der Backen und die Greifhöhe. Trenne die Stromversorgung. Zentriere den Block auf Markierung 1 über einer weichen Matte. Stütze Motor A am Gehäuse und senke die offenen Backen vorsichtig um den Block auf die gemessene Greifhöhe (6° nach unten). Stoppe bei Widerstand. Schließe die Backen mit einem gepolsterten Werkzeug auf den Abstand aus dem Leertest (28–39 mm). Hebe das gestützte Handgelenk um 10 mm. Alle vier Spitzen müssen den Block 15 s aufrecht ohne Rutschen halten. Halte alle fern und nimm die Stütze vorsichtig für 15 s weg. Alles muss stillstehen. Stütze erneut und prüfe das freie Lösen. Bei Klemmen, Absinken ohne Stütze, Kippeln oder Kabelzug abbrechen.
+3. Trenne die Stromversorgung. Zentriere den Block auf Markierung 1 über einer weichen Matte. Stütze Motor A am Gehäuse und senke die offenen Backen vorsichtig um den Block auf die gemessene Greifhöhe (6° nach unten). Stoppe bei Widerstand. Schließe die Backen mit einem gepolsterten Werkzeug auf den Abstand aus dem Leertest (28–39 mm). Hebe das gestützte Handgelenk um 10 mm. Alle vier Spitzen müssen den Block 15 s aufrecht ohne Rutschen halten. Halte alle fern und nimm die Stütze vorsichtig für 15 s weg. Alles muss stillstehen. Stütze erneut und prüfe das freie Lösen. Bei Klemmen, Absinken ohne Stütze, Kippeln oder Kabelzug abbrechen.
 
 Nutze denselben PC und den leeren Greifer. Übertrage die zweite Datei ohne Start.
 

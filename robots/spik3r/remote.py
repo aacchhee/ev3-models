@@ -16,6 +16,7 @@ def lesson(robot: ClassroomRobot):
     robot.reset_timer()
     ready = 0
     neutral = 0
+    locked = False
     drive = 0
     action = 0
     safe = 1
@@ -42,8 +43,15 @@ def lesson(robot: ClassroomRobot):
                 if key == 0:
                     drive = 0
                     neutral = neutral + 1
-                elif neutral >= 5 or drive == key:
+                elif key == 4:
+                    # Loss of IR also reads as zero. Only a deliberate blue-down
+                    # request can permit another movement after a stop.
+                    drive = 0
                     neutral = 0
+                    locked = False
+                elif drive == key or (not locked and neutral >= 5):
+                    neutral = 0
+                    locked = True
                     if key == 1 or key == 2:
                         if drive == 0:
                             drive = key

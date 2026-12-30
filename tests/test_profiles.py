@@ -129,7 +129,7 @@ def fixture(cls, name):
         if name == "react":
             hardware["inputs"] = {1: (16, [0, 100, 100]), 4: (33, [0, 0, 0])}
         if name == "await_request":
-            hardware["inputs"] = {1: (16, [0, 100]), 4: (33, [0, 0])}
+            hardware["inputs"] = {1: (16, [0, 100]), 4: (33, [4, 0, 0])}
         if name in ("snap", "tail", "crawl", "follow_red", "react"):
             travel = scorpion_travel({"snap": "A", "react": "A", "tail": "D"}[name]) if name in ("snap", "react", "tail") else ()
             hardware["counts"] = encoder_counts((*travel, (0, "D", 0), (0, "A", 0)), cls.connections)

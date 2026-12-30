@@ -58,7 +58,12 @@ def pictures(plan, rows, frames):
 
 def manual(plan, data):
     url = data["source"]
-    intro = [text.format(more) for text, more in zip(bonus.SITE_INTRO, bonus.SMALLER)]
+    extra = (
+        " Step 397 and the battery instructions are new and have no booklet links.",
+        " Trinn 397 og batteriveiledningen er nye og har ingen lenker til heftet.",
+        " Шаг 397 и указания по замене батареек добавлены здесь, поэтому ссылок на буклет у них нет.",
+        " Schritt 397 und die Anleitung zum Batteriewechsel sind neu und haben keine Links zum Heft.")
+    intro = [text.format(more + note) for text, more, note in zip(bonus.SITE_INTRO, bonus.SMALLER, extra)]
     lines = ["# SPIK3R", f"LEGO MINDSTORMS EV3 · 31313 · [PDF]({url}) · "
              "[LDraw](model.ldr) · [Credits](CREDITS.md) · [Parts](PARTS.md)",
              "LDraw model by Philippe Hurbain (Philo), adapted under [CC BY 2.0]"
@@ -73,8 +78,12 @@ def manual(plan, data):
         page = step["page"]
         tray = {**shown["parts"], **shown.get("cables", {})}
         title = f"{n} / {built}" if n <= built else f"2.{n-built}"
-        lines.extend([f"### {title}", " · ".join([f"[PDF {page}]({url}#page={page})",
-                      *(f"{v} × `{k}`" for k, v in tray.items())]), bonus.captions(shown["text"])])
+        lines.append(f"### {title}")
+        references = [f"[PDF {page}]({url}#page={page})"] if n <= built and step["id"] != "load" else []
+        references.extend(f"{v} × `{k}`" for k, v in tray.items())
+        if references:
+            lines.append(" · ".join(references))
+        lines.append(bonus.captions(shown["text"]))
         for filename in shown["pictures"]:
             lines.append(f"![SPIK3R · {Path(filename).stem[7:]}]({filename})")
         chapters += ["      - plate: " + Path(shown["pictures"][0]).stem,

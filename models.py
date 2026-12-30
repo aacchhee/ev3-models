@@ -536,7 +536,13 @@ class Spik3r(CheckedMotors, Mechanism):
 
     @command
     def await_request(self):
-        """Release the hand switch and IR controls before every new request."""
+        """Require a distinct IR code between actions. A lost signal also reads as zero."""
+        loop = len(self._actions) + 1
+        wait = Compare(self._remote_key(), "!=", Expr("int", 4))
+        self._record(Block("while", "Press blue down", wait, limit=100))
+        self._clear()
+        self.wait(0.05)
+        self._finish_loop(loop)
         touch = Expr("pressed", self._sensor_port("pressed", None, SCORPION["touch"]) - 1)
         active = Expr("+", args=(touch, self._remote_key()))
         for op, label in (("!=", "Release controls"), ("==", "New request")):
