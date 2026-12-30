@@ -28,6 +28,7 @@ class CatalogueImages(TestCase):
             digest.update(name.encode() + b"\0" + sha256(lesson.compile()).digest())
             count += 1
         self.assertEqual(count, 74)
-        self.assertEqual(digest.hexdigest(), "eeb8c74a0841afc8ba6ba6fdfb90257d7b46c0319dd2a78692bfd00ce3bcf56e")
+        # Renewed for the handling lessons. All other lesson images are unchanged.
+        self.assertEqual(digest.hexdigest(), "07450c0df5067d0c065db0bbb734aa4bba2e80c4ca9d9e17f785253e087974b2")
 
 
