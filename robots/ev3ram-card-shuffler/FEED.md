@@ -4,9 +4,11 @@
 
 ![mm](feed.svg)
 
+![EV3](load.svg)
+
 ## EN
 
-**1** Load from above. Centre cards between rails, 4 mm towards the EV3 from each motor centre. Keep the runner on the motor centreline. A feeds right and D feeds left.
+**1** Lower each card flat 2 mm behind its gate, then slide forward. Centre cards between rails, 4 mm towards the EV3 from each motor centre. Keep the runner on the motor centreline. A feeds right and D feeds left.
 
 Removable classroom addition. Use flat, dry, marked cards. Stop with Back on a jam, double or missed drop. Switch off, empty, square and reload before repeating.
 
@@ -18,7 +20,7 @@ Set the slot to 0.42 ± 0.03 mm above **both** tyres. Use one card plus a 0.12 m
 
 ## NB
 
-**1** Legg i ovenfra. Sentrer kortene mellom skinnene, 4 mm fra midten av motoren mot EV3. Stripa ligger midt på motoren. A mater mot høyre og D mot venstre.
+**1** Senk hvert kort flatt 2 mm bak sperra og skyv fram. Sentrer kortene mellom skinnene, 4 mm fra midten av motoren mot EV3. Stripa ligger midt på motoren. A mater mot høyre og D mot venstre.
 
 Avtakbart tillegg. Bruk flate, tørre, merkede kort. Trykk på Tilbake ved stopp, doble eller manglende kort. Slå av, tøm, rett opp og legg i på nytt.
 
@@ -30,7 +32,7 @@ Lag en åpning på 0,42 ± 0,03 mm over begge dekkene. Legg ett kort og 0,12 mm 
 
 ## RU
 
-**1** Загружайте сверху. С обеих сторон сместите карты между направляющими на 4 мм от центра мотора к EV3. Полоску оставьте по центру мотора. A подаёт вправо, D влево.
+**1** Опустите каждую карту плашмя в 2 мм за планкой и сдвиньте вперёд. С обеих сторон сместите карты между направляющими на 4 мм от центра мотора к EV3. Полоску оставьте по центру мотора. A подаёт вправо, D влево.
 
 Съёмное дополнение. Возьмите плоские сухие меченые карты. При заедании, двойной или пропущенной подаче нажмите «Назад». Выключите питание, уберите карты, выровняйте и загрузите снова.
 
@@ -42,7 +44,7 @@ Lag en åpning på 0,42 ± 0,03 mm over begge dekkene. Legg ett kort og 0,12 mm 
 
 ## DE
 
-**1** Lege von oben ein. Zentriere die Karten auf beiden Seiten zwischen den Schienen, 4 mm von der Motormitte zum EV3. Die Bahn bleibt auf der Motormitte. A fördert nach rechts und D nach links.
+**1** Lege jede Karte flach 2 mm hinter die Sperre und schiebe sie vor. Zentriere die Karten auf beiden Seiten zwischen den Schienen, 4 mm von der Motormitte zum EV3. Die Bahn bleibt auf der Motormitte. A fördert nach rechts und D nach links.
 
 Abnehmbare Ergänzung. Nimm flache, trockene, markierte Karten. Drücke bei Stau, Doppelzug oder Ausfall Zurück. Schalte aus, entleere, richte neu aus und lade wieder.
 

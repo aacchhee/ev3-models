@@ -10,7 +10,7 @@ Open [deal.py](deal.py) in Brick Studio. Switch between Python and blocks to see
 
 **DE** Wähle vor dem Start der Simulation die Mitteltaste. Bei freiem Berührungssensor 2 gibt die Maschine zwei Karten aus, bei gedrücktem keine. Der Simulator liest die Werte nur beim Start. Um an der echten Maschine nur die erste Karte auszulassen, halte Berührungssensor 2 während der ersten Drehung und Pause gedrückt. Lass ihn los, wenn die Rutsche zurückschwenkt.
 
-For the model, check that the chute points straight ahead. Lower two flat cards from above as shown in FEED.md. Check the gate with one card before loading the second. Keep both loops outside the magazine and fingers clear of the rollers. The program records the starting position at the button press, turns to −8° and +8°, returns to centre and stops. It advances the rollers by 245° per feed. With both feeds enabled, the simulator ends at C = 0° and D = −490°. It does not model the cards.
+For the model, check that the chute points straight ahead. Slide the rear edges under both panels as shown in FEED.md. Check the gate with one card before loading the second. Keep both loops outside the magazine and fingers clear of the rollers. The program records the starting position at the button press, turns to −8° and +8°, returns to centre and stops. It advances the rollers by 245° per feed. With both feeds enabled, the simulator ends at C = 0° and D = −490°. It does not model the cards.
 
 | Name | Device | Port | Lead |
 |---|---|---|---|
