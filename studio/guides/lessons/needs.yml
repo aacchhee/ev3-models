@@ -221,6 +221,16 @@ nxtbot:
   details:
     - ["NXT Education 9797 lacks the narrow wheels.", "NXT Education 9797 har ikke de smale hjulene.", "В наборе NXT Education 9797 нет узких колёс.", "Die schmalen Räder fehlen im NXT Education 9797."]
     - ["Home 31313 and Expansion 45560 both include the extra beams and small grey wheel.", "Både Home-sett 31313 og utvidelsessett 45560 har de ekstra bjelkene og det lille grå hjulet.", "Дополнительные балки и маленькое серое колесо есть и в домашнем наборе 31313, и в ресурсном 45560.", "Die zusätzlichen Balken und das kleine graue Rad gibt es im Home-Set 31313 und im Ergänzungsset 45560."]
+ev3rstorm:
+  base:
+    - ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
+  cables:
+    - ["Use 25 cm for 1, 3 and 4, 35 cm for B and C, and 50 cm for A.", "Bruk 25 cm til 1, 3 og 4, 35 cm til B og C og 50 cm til A.", "Возьми по 25 см для 1, 3 и 4, по 35 см для B и C и 50 см для A.", "Nimm 25 cm für 1, 3 und 4, 35 cm für B und C und 50 cm für A."]
+    - ["The coloured lines show where the black cables go.", "De fargede linjene viser hvor de svarte kablene skal ligge.", "Цветные линии показывают, как проложить чёрные провода.", "Die farbigen Linien zeigen den Weg der schwarzen Kabel."]
+    - ["Follow orange for A, blue for B, red for C, green for 1, yellow for 3 and black for 4.", "Følg oransje for A, blått for B, rødt for C, grønt for 1, gult for 3 og svart for 4.", "Оранжевая линия ведёт к A, синяя к B, красная к C, зелёная к 1, жёлтая к 3, чёрная к 4.", "Folge der orangefarbenen Linie für A, der blauen für B, der roten für C, der grünen für 1, der gelben für 3 und der schwarzen für 4."]
+    - ["Leave earlier cables plugged in even when a close-up leaves them out.", "La kablene stå i selv om de ikke vises på et nærbilde.", "Не отключай провода, даже если их не видно на крупном плане.", "Lass die Kabel eingesteckt, auch wenn sie in einer Nahaufnahme fehlen."]
+  code:
+    - ["Put two AAA batteries in the infrared remote (72156).", "Sett to AAA-batterier i IR-fjernkontrollen (72156).", "Вставь две батарейки AAA в ИК-пульт (72156).", "Setze zwei AAA-Batterien in die Infrarot-Fernbedienung (72156) ein."]
 plott3r:
   base:
     - ["Home Set 31313 + the parts below", "Home-sett 31313 + delene nedenfor", "Домашний набор 31313 + детали ниже", "Home-Set 31313 + folgende Teile"]

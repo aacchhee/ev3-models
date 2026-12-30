@@ -38,7 +38,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [EV3 Clock 2.0](robots/ev3ram-clock-2) | Candidate | [LDraw](cad/licensed/geometry/models/ev3ram-clock-2/model.ldr) |
 | [EV3D4](robots/ev3d4) | Original guide only | [LDraw](cad/ev3d4/geometry/models/ev3d4/model.ldr) |
 | [EV3MEG](robots/ev3meg) | Original guide only | [LDraw](cad/ev3meg/geometry/models/ev3meg/model.ldr) |
-| [EV3RSTORM](robots/ev3rstorm) | Original guide only | [LDraw](cad/rovers/geometry/models/ev3rstorm/model.ldr) |
+| [EV3RSTORM](robots/ev3rstorm) | Illustrated | [LDraw](cad/bonus/geometry/models/ev3rstorm/model.ldr) |
 | [EXPLOR3R](robots/explor3r) | Original guide only | [LDraw](cad/projects/geometry/models/explor3r/model.ldr) |
 | [Flipper Sumo](robots/flipper-sumo) | Illustrated | [LDraw](cad/lessons/geometry/models/flipper-sumo/model.ldr) |
 | [Four-wheel Sumo](robots/four-wheel-sumo) | Illustrated | [LDraw](cad/lessons/geometry/models/four-wheel-sumo/model.ldr) |
