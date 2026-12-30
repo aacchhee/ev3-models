@@ -1,13 +1,12 @@
 from studio import classroom, ClassroomRobot
 
 
-LIFT = "A"
-LEFT = "B"
-RIGHT = "C"
-
-
 @classroom
 def lesson(robot: ClassroomRobot):
+    LIFT = "A"
+    LEFT = "B"
+    RIGHT = "C"
+
     # Face the screen. Start with the claw down and open and the bars parallel.
     # Each choice needs a fresh button press. Back stops the program at any time.
     if LEFT == RIGHT or LIFT == LEFT or LIFT == RIGHT:

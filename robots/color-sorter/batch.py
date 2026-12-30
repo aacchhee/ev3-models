@@ -1,14 +1,13 @@
 from studio import classroom, ClassroomRobot
 
 
-FEEDER = "A"
-BELT = "D"
-HOME = 1
-SCANNER = 3
-
-
 @classroom
 def lesson(robot: ClassroomRobot):
+    FEEDER = "A"
+    BELT = "D"
+    HOME = 1
+    SCANNER = 3
+
     def fresh_key():
         robot.reset_timer()
         while robot.button() != 0 and robot.timer() < 5:

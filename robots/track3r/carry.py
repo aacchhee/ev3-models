@@ -1,14 +1,13 @@
 from studio import classroom, ClassroomRobot
 
 
-LEFT = "B"
-RIGHT = "C"
-JAWS = "A"
-RECEIVER = 4
-
-
 @classroom
 def lesson(robot: ClassroomRobot):
+    LEFT = "B"
+    RIGHT = "C"
+    JAWS = "A"
+    RECEIVER = 4
+
     # Claw only. Upper yellow peg 10 degrees left of vertical, viewed from
     # the front. Start empty with channel 1 quiet. Keep fingers clear.
     robot.wheels(LEFT, RIGHT)

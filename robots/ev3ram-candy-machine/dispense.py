@@ -1,13 +1,12 @@
 from studio import classroom, ClassroomRobot
 
 
-CRANK = "D"
-SWITCH = 1
-CHUTE = 4
-
-
 @classroom
 def lesson(robot: ClassroomRobot):
+    CRANK = "D"
+    SWITCH = 1
+    CHUTE = 4
+
     # Step 170, power off first. Set both gaps to 3 mm. Test empty before loading.
     if SWITCH == CHUTE:
         robot.stop("exit program")
