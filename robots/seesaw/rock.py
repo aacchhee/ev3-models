@@ -6,7 +6,7 @@ def lesson(robot: ClassroomRobot):
     SCREEN = "B"
     OTHER = "C"
 
-    # Put equal 22 mm platforms under both pairs of shoes. Set both links
+    # Put equal 19 mm platforms under both pairs of shoes. Set both links
     # 16 degrees below the beam. The limit at each end must still be free.
     robot.write("Check platforms", 1)
     robot.write("Set both legs", 2)
