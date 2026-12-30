@@ -47,7 +47,7 @@
         - plate: triple-torque-step-10
           tray: 43093-1:2 2780-0:1
           hint: fromFront mirrored
-          text: ["Hold the hub still and work from the right.\nPut one blue pin round end first at the top and the other cross end first in the centre.\nAdd the black pin below.", "Hold navet i ro og jobb fra høyre.\nSett den blå runde enden øverst og den blå akselenden i midten.\nSett den svarte pinnen nederst.", "Придерживайте ступицу и работайте справа.\nВставьте один синий штифт круглым концом в верхнее отверстие, а второй крестовым концом в центр.\nВставьте чёрный штифт в нижнее отверстие.", "Halte die Nabe fest und arbeite von rechts.\nStecke das runde blaue Ende oben und das blaue Achsende in die Mitte.\nSetze den schwarzen Stift unten ein."]
+          text: ["Hold the hub still. Work from the robot’s right.\nPut one blue pin round end first at the top and the other cross end first in the centre.\nAdd the black pin below.", "Hold navet i ro. Jobb fra robotens høyre side.\nSett den blå runde enden øverst og den blå akselenden i midten.\nSett den svarte pinnen nederst.", "Держите ступицу. Работайте с правой стороны робота.\nВставьте один синий штифт круглым концом в верхнее отверстие, а второй крестовым концом в центр.\nВставьте чёрный штифт в нижнее отверстие.", "Halte die Nabe fest. Arbeite von der rechten Roboterseite.\nStecke das runde blaue Ende oben und das blaue Achsende in die Mitte.\nSetze den schwarzen Stift unten ein."]
         - plate: triple-torque-step-11
           tray: 32271-0:1
           hint: fromFront
@@ -317,7 +317,7 @@
         - plate: triple-torque-step-76
           tray: 32073-71:1
           hint: fromFront mirrored
-          text: ["Slide the 5-stud axle through all three crosses from the right.\nLeave one stud on each side.", "Skyv akslingen på 5 knotter gjennom alle tre krysshullene fra høyre.\nLa én knott stikke ut på hver side.", "Справа вставьте ось длиной 5 модулей через все три крестовых отверстия.\nС каждой стороны оставьте по одному модулю.", "Schiebe die 5er-Achse von rechts durch alle drei Kreuzlöcher.\nLass auf jeder Seite eine Noppe überstehen."]
+          text: ["Slide the 5-stud axle through all three crosses from the robot’s right.\nLeave one stud on each side.", "Skyv akslingen på 5 knotter gjennom alle tre krysshullene fra robotens høyre side.\nLa én knott stikke ut på hver side.", "С правой стороны робота вставьте ось длиной 5 модулей во все три крестовых отверстия.\nС каждой стороны оставьте по одному модулю.", "Schiebe die 5er-Achse von der rechten Roboterseite durch alle drei Kreuzlöcher.\nLass auf jeder Seite eine Noppe überstehen."]
         - plate: triple-torque-step-77
           tray: 63869-71:2
           hint: fromFront

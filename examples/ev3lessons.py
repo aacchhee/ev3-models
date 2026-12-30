@@ -143,19 +143,79 @@ def simple_sugo_standard(robot):
     robot.mission()
 
 
-@brick_lesson(robot=build.SamBot)
 def sambot(robot):
-    left = robot.distance_mm(2)
-    right = robot.distance_mm(4)
-    robot.log(left, right)
-    if max(left, right) == 2550 or min(left, right) < 150:
-        robot.show("Check range")
-    elif left + 50 < right:
-        robot.face_left()
-    elif right + 50 < left:
-        robot.face_right()
-    else:
-        robot.show("Centered")
+    # Arm from the centre button only. Allow time to take hands away.
+    running = 0
+    ticks = 0
+    while running == 0 and ticks < 25:
+        ticks += 1
+        if robot.button(2):
+            running = 1
+            robot.wait(1)
+        else:
+            robot.wait(0.2)
+    # A single near echo and one distant backdrop select the first turn.
+    inside = 0
+    if running == 1:
+        left = robot.distance_mm(2)
+        robot.wait(0.08)
+        right = robot.distance_mm(4)
+        if min(left, right) < 120 or max(left, right) >= 2550:
+            running = 0
+        elif left <= 240 and right > 450:
+            robot.drive(degrees=52, speed=15, turn=200)
+        elif right <= 240 and left > 450:
+            robot.drive(degrees=52, speed=15, turn=-200)
+        elif max(left, right) > 240 or abs(left - right) > 15:
+            running = 0
+
+    # A box leaves opposite eyes looking past it on opposite headings.
+    # A wide wall or two frozen values cannot satisfy this scan.
+    if running == 1:
+        robot.drive(degrees=52, speed=15, turn=200)
+        robot.wait(0.1)
+        outside = robot.distance_mm(2)
+        robot.wait(0.08)
+        inside = robot.distance_mm(4)
+        if outside <= 450 or outside >= 2550 or inside < 100 or inside > 270:
+            running = 0
+        else:
+            robot.drive(degrees=104, speed=15, turn=-200)
+            robot.wait(0.1)
+            opposite = robot.distance_mm(2)
+            robot.wait(0.08)
+            far = robot.distance_mm(4)
+            if far <= 450 or far >= 2550 or opposite < 100 or opposite > 270 or abs(opposite - inside) > 25:
+                running = 0
+            else:
+                robot.drive(degrees=52, speed=15, turn=200)
+
+    last = 0
+    steps = 0
+    while running == 1 and steps < 26:
+        steps += 1
+        robot.wait(0.1)
+        left = robot.distance_mm(2)
+        robot.wait(0.08)
+        right = robot.distance_mm(4)
+        mm = min(left, right)
+        if mm < 31 or max(left, right) > 260 or abs(left - right) > 12:
+            running = 0
+        elif last == 0 and (mm < 90 or abs(inside - mm) > 40):
+            running = 0
+        elif last > 0 and (mm >= last or last - mm > 20):
+            running = 0
+        elif mm > 58:
+            last = mm
+            robot.drive(degrees=42, speed=18)
+        elif mm > 39:
+            last = mm
+            robot.drive(degrees=14, speed=12)
+        else:
+            running = 0
+
+
+sambot = rover_lesson("sambot", sambot, max_iterations=27)
 
 
 @brick_lesson(robot=build.FourWheelSumo)
@@ -170,37 +230,69 @@ def four_wheel_sumo(robot):
 
 
 def flipper_sumo_core(robot):
+    # Arm from the centre button only. Allow time to take hands away.
     running = 0
-    for _ in range(25):
-        if running == 0:
-            if robot.button(2):
-                running = 1
-            else:
-                robot.wait(0.2)
-    turns = 0
-    while running == 1 and turns < 15:
-        turns += 1
-        light = robot.reflection(3)
-        mm = robot.distance_mm(4)
-        if light >= 60:
-            robot.drive(degrees=70, speed=-12)
-            robot.drive(degrees=364, speed=12, turn=200)
-            running = 0
-        elif mm < 30:
-            running = 0
-        elif mm <= 55:
-            robot.motor("A", degrees=15, speed=-10)
-            robot.wait(0.2)
-            robot.motor("A", degrees=15, speed=10)
-            running = 0
-        elif mm <= 600:
-            robot.drive(degrees=35, speed=12)
+    ticks = 0
+    while running == 0 and ticks < 25:
+        ticks += 1
+        if robot.button(2):
+            running = 1
+            robot.wait(1)
         else:
-            robot.drive(degrees=36, speed=10, turn=200)
-        robot.wait(0.05)
+            robot.wait(0.2)
+    turns = 0
+    last = 0
+    steps = 0
+    while running == 1 and steps < 30:
+        steps += 1
+        robot.wait(0.1)
+        # Read the floor first. A bad echo must never suppress escape.
+        if robot.reflection(3) >= 60:
+            running = 2
+        else:
+            mm = robot.distance_mm(4)
+            if mm < 44 or mm >= 2550:
+                running = 0
+            elif last == 0 and mm > 250 and mm <= 1200 and turns < 4:
+                # Search a small sector only while we have a valid background echo.
+                robot.drive(degrees=24, speed=10, turn=200)
+                turns += 1
+            elif mm > 240 or (last == 0 and mm < 90):
+                running = 0
+            elif last > 0 and (mm >= last or last - mm > 17):
+                # Lost target, frozen reading, slip or obstruction.
+                running = 0
+            elif mm > 67:
+                last = mm
+                robot.drive(degrees=26, speed=15)
+            elif mm > 51:
+                last = mm
+                robot.drive(degrees=8, speed=12)
+            else:
+                # Confirm the overlap with the wheels stopped.
+                robot.wait(0.1)
+                if robot.reflection(3) >= 60:
+                    running = 2
+                else:
+                    check = robot.distance_mm(4)
+                    if check >= 44 and check <= 51 and abs(mm - check) <= 2:
+                        running = 3
+                    else:
+                        running = 0
+    if running == 3:
+        robot.motor("A", degrees=8, speed=-10)
+        if robot.reflection(3) >= 60:
+            robot.motor("A", degrees=8, speed=10)
+        else:
+            robot.motor("A", degrees=7, speed=-10)
+            robot.wait(0.15)
+            robot.motor("A", degrees=15, speed=10)
+    # Lower before reversing, even if the border appears.
+    if running == 2 or running == 3:
+        robot.drive(degrees=86, speed=-12)
 
 
-flipper_sumo_core = rover_lesson("flipper-sumo-core", flipper_sumo_core, max_iterations=16)
+flipper_sumo_core = rover_lesson("flipper-sumo-core", flipper_sumo_core, max_iterations=31)
 
 
 def flipper_sumo(robot):

@@ -132,21 +132,22 @@ class Designs(TestCase):
                 self.assertIn(("stop", 0, 15, 0), events)
 
     def test_ring_edge_precedes_tool_and_motion(self):
-        self.assertEqual(moves(replay("triple-torque").events), [(6, 15, 30)] * 9)
-        for a, b, mm, button, masks in ((60, 30, 100, 2, []), (30, 60, 100, 2, []),
-                                        (30, 30, 2550, 2, []), (30, 30, 100, 0, []),
-                                        (30, 30, 100, 2, [1, 1])):
+        self.assertEqual(moves(replay("triple-torque").events),
+                         [(6, 15, 60)] * 4 + [(6, 12, 24)] * 3 +
+                         [(1, 15, 5), (1, 15, 5), (1, -15, 10), (6, -12, 252)])
+        for a, b, mm, button, expected in ((60, 30, 100, 2, [(6, -12, 252)]),
+                                           (30, 60, 2550, 2, [(6, -12, 252)]),
+                                           (30, 30, 2550, 2, []), (30, 30, 100, 0, []),
+                                           (30, 30, 50, 2, [])):
             inputs = {1: (29, [a]), 3: (29, [b]), 4: (30, [mm])}
             events, _, _ = simulate(e.triple_torque(), inputs=inputs, buttons=[button])
-            self.assertEqual([m[0] for m in moves(events)], masks)
+            self.assertEqual(moves(events), expected)
         events, _, _ = simulate(e.flipper_sumo(), inputs={3: (29, [60]), 4: (33, [9])})
         self.assertEqual(moves(events), [(6, -15, 45)])
         self.assertEqual(moves(replay("simple-sugo").events), [(9, -15, 60)])
         self.assertEqual(moves(replay("four-wheel-sumo").events), [(6, -15, 45)])
 
-    def test_paired_ultrasonic_deadband_and_no_echo(self):
-        for left, right, expected in ((400, 400, []), (350, 400, []), (149, 400, []),
-                                      (2550, 400, []), (400, 2550, []),
-                                      (349, 400, [-100]), (400, 349, [100])):
-            events, _, _ = simulate(e.sambot(), inputs={2: (30, [left]), 4: (30, [right])})
-            self.assertEqual([event[4] for event in events if event[0] == "sync"], expected)
+    def test_paired_ultrasonic_ambiguous_and_no_echo(self):
+        for left, right in ((400, 400), (350, 400), (119, 400), (2550, 150), (150, 2550), (150, 200)):
+            events, _, _ = simulate(e.sambot(), buttons=[2], inputs={2: (30, [left]), 4: (30, [right])})
+            self.assertEqual(moves(events), [])

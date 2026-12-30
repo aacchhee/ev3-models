@@ -67,9 +67,10 @@ class Torque(TestCase):
         self.assertEqual(cls.ratio, 3)
         lesson = snippet(cls, ["r.mission()"])
         for left, right, mm, expected in [
-            (60, 30, 201, []), (30, 60, 201, []), (60, 30, 200, []), (30, 60, 200, []),
-            (59, 59, 2550, []), (59, 59, 201, [(9, 15, 30)] * 9),
-            (59, 59, 200, [(4, 15, 10), (4, -15, 10)]),
+            (60, 30, 201, [(9, -12, 252)]), (30, 60, 201, [(9, -12, 252)]),
+            (60, 30, 48, [(9, -12, 252)]), (30, 60, 48, [(9, -12, 252)]),
+            (59, 59, 2550, []), (59, 59, 201, [(9, 15, 60)]),
+            (59, 59, 200, [(9, 15, 60)]), (59, 59, 48, []),
         ]:
             events, status, _ = simulate(lesson, inputs={4: (29, [left]*9), 2: (29, [right]*9), 1: (30, [mm]*9)},
                                          buttons=[2], motor_types=types(cls.profile))
@@ -88,11 +89,11 @@ class Torque(TestCase):
         cls = robot_for("triple-torque")
         lesson = snippet(cls, ["r.mission()"])
         for port in (1, 3):
-            inputs = {1: (29, [5]*9), 3: (29, [5]*9), 4: (30, [400]*9)}
+            inputs = {1: (29, [5]*9), 3: (29, [5]*9), 4: (30, [200, 190, 180])}
             inputs[port] = (29, [5, 5, 60])
-            events, status, _ = simulate(lesson, inputs=inputs)
+            events, status, _ = simulate(lesson, inputs=inputs, buttons=[2])
             self.assertEqual(status[-1], Result.DONE)
-            self.assertEqual(moves(events), [(6, 15, 30)] * 2)
+            self.assertEqual(moves(events), [(6, 15, 60)] * 2 + [(6, -12, 252)])
             self.assertIn(("stop", 0, 7, 0), events)
         events, _, _ = simulate(snippet(cls, ["r.quarter_wheel()"]))
         self.assertEqual(moves(events), [(6, 15, 270)])
@@ -101,13 +102,13 @@ class Torque(TestCase):
         cls = robot_for("triple-torque")
         lesson = snippet(cls, ["r.mission()"])
         for bad in ("1", "3", "4", "B", "C"):
-            inputs = {1: (29, [20]), 3: (29, [30]), 4: (30, [400])}
+            inputs = {1: (29, [20]), 3: (29, [30]), 4: (30, [180])}
             motors = types(cls.profile)
             if bad.isdigit():
                 inputs[int(bad)] = (126, [])
             else:
                 motors["ABCD".index(bad)] = 126
-            events, status, _ = simulate(lesson, inputs=inputs, motor_types=motors)
+            events, status, _ = simulate(lesson, inputs=inputs, motor_types=motors, buttons=[2])
             self.assertNotEqual(status[-1], Result.DONE)
             self.assertFalse(moves(events))
             self.assertIn(("stop", 0, 7, 0), events)
