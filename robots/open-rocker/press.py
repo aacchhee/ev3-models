@@ -8,7 +8,7 @@ def lesson(robot: ClassroomRobot):
     SWITCH = 1
     robot.motor_stop(ARM)
     robot.write("Clear? RIGHT")
-    robot.write("STOP: centre", 1)
+    robot.write("STOP: centre", 2)
     ready = 0
     safe = True
     message = "Stopped"
@@ -53,8 +53,21 @@ def lesson(robot: ClassroomRobot):
                     message = "Too early"
                 else:
                     peak = max(peak, pos)
-                    stage = 1
-                    stuck = 0
+                    # Include late closures at the last sample of a brake.
+                    # The arm remains braked. Do not advance to chase a lost contact.
+                    for hold in range(20):
+                        robot.wait(0.005)
+                        travel = -robot.degrees(ARM)
+                        peak = max(peak, travel)
+                        if not robot.pressed(SWITCH) or travel < 5 or travel > 13:
+                            safe = False
+                            message = "Check switch"
+                        if robot.button_is("center", "pressed") or robot.timer() > 5:
+                            safe = False
+                            message = "Stopped"
+                    if safe:
+                        stage = 1
+                        stuck = 0
             elif touched:
                 safe = False
                 message = "Check switch"
@@ -133,8 +146,8 @@ def lesson(robot: ClassroomRobot):
     robot.clear()
     if safe:
         robot.write("Press + reset")
-        robot.write(peak, 1)
-        robot.write("Check 28 mm", 2)
+        robot.write(peak, 2)
+        robot.write("Check 28 mm", 3)
     else:
         robot.write(message)
     robot.wait(4)

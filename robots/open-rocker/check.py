@@ -6,7 +6,7 @@ from studio import classroom, ClassroomRobot
 def lesson(robot: ClassroomRobot):
     SWITCH = 1
     robot.write("Motor out")
-    robot.write("Hand test", 1)
+    robot.write("Hand test", 2)
     robot.reset_timer()
     count = 0
     ok = not robot.pressed(SWITCH)

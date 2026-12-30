@@ -120,6 +120,9 @@ class RockerTests(TestCase):
                 for play in (0, .5):
                     rig, screen = self.exercise(voltage=v, start=start, play=play)
                     self.assertIn("Press + reset", screen, (v,start,play,rig.curve))
+                    self.assertEqual(rig.screen["0,0"][0], "Press + reset")
+                    self.assertGreaterEqual(int(rig.screen["0,10"][0]), 5)
+                    self.assertEqual(rig.screen["0,20"][0], "Check 28 mm")
                     self.assertEqual(rig.transitions, ["down","up"])
                     self.assertLessEqual(abs(rig.position["A"]), 2)
                     self.assertGreater(min(a for a,d,f in rig.curve), 15)
@@ -155,6 +158,32 @@ class RockerTests(TestCase):
         self.assertEqual(rig.taps, 8)
         self.assertFalse(rig.running)
         self.assertEqual(rig.screen["0,0"][0], "Check switch")
+
+    def test_last_brake_sample(self):
+        class Flash(Tab):
+            taps = 0
+            brake = -1
+            def advance(self, seconds):
+                pushing = self.running.get("A", (0,))[0] < 0
+                super().advance(seconds)
+                if pushing:
+                    self.taps += 1
+                    self.brake = self.now
+
+            def read(self, kind, port=0):
+                if kind == "touch" and self.taps == 7:
+                    return int(self.start_ms <= round(1000*(self.now-self.brake)) < self.end_ms)
+                return super().read(kind, port)
+
+        for left, right in [(74, 79), (74, 82), (79, 82), (80, 159)]:
+            rig = Flash()
+            rig.start_ms, rig.end_ms = left, right
+            result = Machine(load("press"), rig).run(45)
+            self.assertTrue(result["complete"])
+            self.assertEqual(rig.taps, 7)
+            self.assertFalse(rig.running)
+            self.assertEqual(rig.transitions, [])
+            self.assertEqual(rig.screen["0,0"][0], "Check switch")
 
     def test_clearance(self):
         stop = degrees(asin((9+10)/80))
