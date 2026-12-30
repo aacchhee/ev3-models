@@ -632,9 +632,12 @@ function showCredits(course) {
   const redrawn=models[section]||pageViews[section];
   const hasPlates=!!course?.querySelector('[data-plate]');
   const shareAlike=info?.license==='https://creativecommons.org/licenses/by-sa/4.0/';
+  // For illustrated EV3Lessons guides the translated byline and changes belong together.
+  const originalCredit=info?.designer && info.credit?.[locale]?.includes('© 2020 EV3Lessons.com');
   let credit;
   if (!course) credit=selected.author || selected.group;
   else if (shareAlike) credit=info.credit[locale];
+  else if (originalCredit) credit=info.credit[locale].replace(' · CC BY-NC-SA 4.0','');
   else if (info?.designer) credit=info.designer+' · LEGO · '+t('redrawnGuide');
   else if (info?.own && !info.license) credit=t('ownCredit');
   else credit=info ? info.credit[locale].replace(/ · CC BY-NC-SA 4\.0$/,'') : t('credits');
@@ -642,7 +645,7 @@ function showCredits(course) {
   // Copyright ends the original byline. Changes to the guide stay outside the link.
   let byline=credit;
   if (shareAlike) byline=credit.split('. ')[0];
-  else if (info?.designer) byline=info.designer+' · LEGO';
+  else if (info?.designer && !originalCredit) byline=info.designer+' · LEGO';
   else if (credit.includes('©')) byline=credit.match(/^.*?©[^·]+/u)[0].trimEnd();
   else if (selected.kind==='video') byline=credit.split('. ')[0];
   el('creditText').textContent=link.hidden ? credit : '';
