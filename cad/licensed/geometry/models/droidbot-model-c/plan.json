@@ -255,24 +255,24 @@
    ],
    "text": [
     [
-     "Stand the large motors with their red hubs facing out.",
-     "Lay the middle of a 35 cm cable flat between them, one plug in front and one behind.",
-     "Press the motors onto the pins without trapping cable 4."
+     "Red hubs out.",
+     "Lay cable 4 (35 cm) flat between motors, plugs front and back.",
+     "Press on without pinching."
     ],
     [
-     "Sett de store motorene med de røde navene utover.",
-     "Legg midten av en 35 cm kabel flatt mellom dem, med én plugg foran og én bak.",
-     "Trykk motorene på pinnene uten å klemme kabel 4."
+     "Røde nav ut.",
+     "Legg kabel 4 (35 cm) flatt mellom motorene, plugg foran og bak.",
+     "Trykk på uten å klemme."
     ],
     [
-     "Поставьте большие моторы красными ступицами наружу.",
-     "Проложите середину кабеля 35 см плашмя между ними, один штекер спереди, другой сзади.",
-     "Наденьте моторы на штифты, не зажав кабель 4."
+     "Красные ступицы наружу.",
+     "Уложите кабель 4 (35 см) плоско между моторами, штекеры спереди и сзади.",
+     "Не зажмите его."
     ],
     [
-     "Stelle die großen Motoren mit den roten Naben nach außen auf.",
-     "Lege die Mitte eines 35-cm-Kabels flach dazwischen, einen Stecker vorn und einen hinten.",
-     "Drücke die Motoren auf die Stifte, ohne Kabel 4 einzuklemmen."
+     "Rote Naben nach außen.",
+     "Kabel 4 (35 cm) flach dazwischen, Stecker vorn und hinten.",
+     "Beim Aufstecken frei lassen."
     ]
    ],
    "only": [
@@ -7387,24 +7387,24 @@
    "refs": [],
    "text": [
     [
-     "Swing the foot forward two holes.",
+     "Swing the foot two holes forward.",
      "Start the top pin.",
-     "Gently pull the foot down as you swing it back past the plug."
+     "Pull down gently and swing back past the plug."
     ],
     [
      "Sving foten to hull fram.",
-     "Sett inn den øverste pinnen litt.",
-     "Trekk foten forsiktig ned mens du svinger den tilbake forbi pluggen."
+     "Sett i øvre pinne litt.",
+     "Trekk lett ned og sving tilbake forbi pluggen."
     ],
     [
-     "Отведите низ на два отверстия вперёд.",
-     "Слегка вставьте верхний штифт.",
-     "Осторожно тяните низ стойки вниз и поверните её обратно мимо штекера."
+     "Стопу на два отверстия вперёд.",
+     "Наживите верхний штифт.",
+     "Слегка потяните вниз и заведите за штекер."
     ],
     [
-     "Schwenke den Fuß zwei Löcher vor.",
-     "Stecke den oberen Stift leicht ein.",
-     "Ziehe den Fuß beim Zurückschwenken am Stecker vorbei vorsichtig nach unten."
+     "Fuß zwei Löcher vor.",
+     "Oberen Stift ansetzen.",
+     "Sanft nach unten ziehen und am Stecker vorbei zurückschwenken."
     ]
    ],
    "only": [
@@ -8195,24 +8195,24 @@
    "refs": [],
    "text": [
     [
-     "Swing the foot forward two holes.",
+     "Swing the foot two holes forward.",
      "Start the top pin.",
-     "Gently pull the foot down as you swing it back past the plug."
+     "Pull down gently and swing back past the plug."
     ],
     [
      "Sving foten to hull fram.",
-     "Sett inn den øverste pinnen litt.",
-     "Trekk foten forsiktig ned mens du svinger den tilbake forbi pluggen."
+     "Sett i øvre pinne litt.",
+     "Trekk lett ned og sving tilbake forbi pluggen."
     ],
     [
-     "Отведите низ на два отверстия вперёд.",
-     "Слегка вставьте верхний штифт.",
-     "Осторожно тяните низ стойки вниз и поверните её обратно мимо штекера."
+     "Стопу на два отверстия вперёд.",
+     "Наживите верхний штифт.",
+     "Слегка потяните вниз и заведите за штекер."
     ],
     [
-     "Schwenke den Fuß zwei Löcher vor.",
-     "Stecke den oberen Stift leicht ein.",
-     "Ziehe den Fuß beim Zurückschwenken am Stecker vorbei vorsichtig nach unten."
+     "Fuß zwei Löcher vor.",
+     "Oberen Stift ansetzen.",
+     "Sanft nach unten ziehen und am Stecker vorbei zurückschwenken."
     ]
    ],
    "only": [
@@ -9064,24 +9064,24 @@
    "refs": [],
    "text": [
     [
-     "Slide the nose in from the front one hole high.",
-     "Draw the slack in cable 4 back between the motors.",
-     "Lower the nose onto all five tips."
+     "Slide in one hole high.",
+     "Pull slack in lead 4 back between motors.",
+     "Lower onto all five tips."
     ],
     [
-     "Skyv fronten inn forfra ett hull høyere.",
-     "Trekk den løse delen av kabel 4 bakover mellom motorene.",
-     "Senk fronten ned på alle fem tappene."
+     "Før inn ett hull for høyt.",
+     "Trekk slakk i kabel 4 bak mellom motorene.",
+     "Senk på alle fem tappene."
     ],
     [
-     "Подведите переднюю часть спереди на одно отверстие выше.",
-     "Подтяните свободную часть кабеля 4 назад между моторами.",
-     "Опустите переднюю часть на все пять выступов."
+     "Вдвиньте на отверстие выше.",
+     "Уберите слабину кабеля 4 назад между моторами.",
+     "Опустите на пять концов."
     ],
     [
-     "Schiebe den Vorbau von vorn ein Loch höher heran.",
-     "Ziehe die lose Kabellänge von Kabel 4 zwischen den Motoren nach hinten.",
-     "Senke den Vorbau auf alle fünf Zapfen."
+     "Ein Loch höher einschieben.",
+     "Kabel 4 zwischen den Motoren zurückziehen.",
+     "Auf alle fünf Spitzen senken."
     ]
    ],
    "join": [
@@ -10277,24 +10277,24 @@
    "refs": [],
    "text": [
     [
-     "Open dock.py from Model files below with Open code in Brick Studio.",
-     "With both red sockets empty, set the box tested in PYTHON.md 5 cm ahead of the bumper.",
-     "Run on the EV3 and tap centre at “Press center”."
+     "Model files → dock.py.",
+     "Empty sockets, box tested per PYTHON.md 5 cm ahead.",
+     "Run and tap centre."
     ],
     [
-     "Åpne dock.py fra Modellfiler nederst med Åpne kode i Brick Studio.",
-     "La de røde uttakene stå tomme og sett esken du testet i PYTHON.md 5 cm foran støtfangeren.",
-     "Kjør på EV3 og trykk kort på midtknappen ved «Press center»."
+     "Modellfiler → dock.py.",
+     "Tomme uttak, eske testet som i PYTHON.md 5 cm foran.",
+     "Kjør og trykk i midten."
     ],
     [
-     "В Brick Studio откройте dock.py из «Файлов модели» внизу кнопкой «Открыть код».",
-     "Оставьте красные гнёзда пустыми и поставьте проверенную по PYTHON.md коробку в 5 см перед бампером.",
-     "Запустите на EV3 и при «Press center» нажмите и отпустите центральную кнопку."
+     "Файлы модели → dock.py.",
+     "Гнёзда пусты, коробка после проверки по PYTHON.md в 5 см.",
+     "Пуск, нажмите центр."
     ],
     [
-     "Öffne dock.py aus Modelldateien unten in Brick Studio mit Code öffnen.",
-     "Lass beide roten Aufnahmen frei und stelle den nach PYTHON.md geprüften Karton 5 cm vor die Stoßstange.",
-     "Starte auf dem EV3 und drücke bei „Press center“ kurz die Mitteltaste."
+     "Modelldateien → dock.py.",
+     "Buchsen leer, geprüfter Karton (PYTHON.md) 5 cm davor.",
+     "Start, Mitte drücken."
     ]
    ],
    "routes": [

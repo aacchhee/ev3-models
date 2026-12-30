@@ -71,10 +71,22 @@ def alignment(frame):
     # The part nearest the camera goes first. Show up to four positions per line.
     if not marks:
         raise ValueError(frame.step['id'])
-    cols = (len(marks)+1)//2 if len(marks) > 4 else len(marks)
+    # Parallel axles have separate insertion paths, each starting at the near face.
+    split = frame.step['id'] in ('right-shafts', 'left-shafts')
+    if split:
+        top = round(cam[1] @ marks[0][0])
+        boundary = sum(round(cam[1] @ point) == top for point, _ in marks)
+        if boundary == len(marks):
+            raise ValueError(frame.step['id'])
+        cols = max(boundary, len(marks) - boundary)
+    else:
+        cols = (len(marks)+1)//2 if len(marks) > 4 else len(marks)
     size, scale = 360, 5.
     panel = Image.new('RGB', (size*cols, size*((len(marks)+cols-1)//cols)), 'white')
     for k, (target, hole) in enumerate(marks):
+        row, column = divmod(k, cols)
+        if split and k >= boundary:
+            row, column = 1, k - boundary
         p = parts[ids[hole.row]]
         centre = (cam @ target)[:2]
         px, _ = draw.raster([(*p, False)], direction, 324, 324,
@@ -89,12 +101,12 @@ def alignment(frame):
             pen.ellipse((116, 116, 208, 208), outline='white', width=14)
             pen.ellipse((119, 119, 205, 205), outline=draw.GREEN, width=8)
         pen.rounded_rectangle((0, 0, 63, 63), 9, fill=draw.DARK)
-        pen.text((32, 32), str(k+1), font=draw.F(35), fill='white', anchor='mm')
-        panel.paste(tile, ((k % cols)*size+18, (k // cols)*size+18))
+        pen.text((32, 32), str((column if split else k)+1), font=draw.F(35), fill='white', anchor='mm')
+        panel.paste(tile, (column*size+18, row*size+18))
     return panel
 
 
-EXTRA = {'drives', 'fit-drive', 'left-frame-join', 'right-frame-join', 'right-top-join',
+EXTRA = {'right-wheel', 'left-wheel', 'drives', 'fit-drive', 'left-frame-join', 'right-frame-join', 'right-top-join',
          'left-top-join', 'charge-gap', 'left-middle', 'right-corner', 'left-corner'}
 
 
@@ -106,6 +118,20 @@ def sliding_lead(x, y):
 
 def assembly_detail(index, frame, *, face=False):
     """Supplement an axial view with the side approach or exposed tips."""
+    if index in (21, 29):
+        # Looking straight at the outer face of the installed rim, then the reverse.
+        rim, tyre = frame.step['join'][1], frame.step['join'][0]
+        pair = Image.new('RGB', (1520, 760), 'white')
+        for column, sign in enumerate([1, -1]):
+            eye = (0, 0, sign * np.sign(parts[rim][2][2, 3]))
+            view = draw.straight([(*parts[k], True) for k in (rim, tyre)], eye, 680, 680)
+            pair.paste(view, (column*760+40, 40))
+        pen = ImageDraw.Draw(pair)
+        pen.line([(35, 79), (71, 115), (137, 30)], fill=draw.GREEN, width=19, joint='curve')
+        for y in (35, 120):
+            pen.line([(807, y), (892, 155-y)], fill='#bd3030', width=18)
+        return pair
+
     if index in (6, 15):
         from threading_lead import between
         lead4 = lead.solid(draw, 'between', *between())
