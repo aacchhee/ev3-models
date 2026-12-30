@@ -72,9 +72,32 @@ def separate(image, step, number, destination, reader):
             used = np.where(np.any(panel < 253, axis=(1, 2)))[0]
             crop = np.moveaxis(panel[used[0]:used[-1]+1], 0, axis)
             dest = destination.with_name(f"{number}-d{index if index > 1 else ''}.webp")
-            save(Image.fromarray(crop), dest, reader)
+            detail = Image.fromarray(crop)
+            if step.get("turned") and step.get("detail") and index == 2:
+                detail = bush_clearance(detail, step["detail"])
+            save(detail, dest, reader)
         return Image.fromarray(np.moveaxis(row[:start], 0, axis))
     raise ValueError(f"Check the secondary views for step {number}")
+
+
+def bush_clearance(section, spec):
+    """Dimension the recessed half hole between the hub face and 6L axle tip."""
+    width = section.width
+    lo, hi = spec["window"]
+    scale = (width-20) / (hi-lo+2*spec["overhang"])
+    face, tip = (50, 60) if lo > 0 else (-50, -60)
+    x, y = sorted(round(10+(v-lo+spec["overhang"])*scale) for v in (face, tip))
+    panel = Image.new("RGB", (width, section.height+60), "white")
+    panel.paste(section)
+    ink = (49, 73, 89)
+    pen = ImageDraw.Draw(panel)
+    bottom = section.height+30
+    pen.line((x, bottom, y, bottom), fill=ink, width=3)
+    for pos in (x, y):
+        pen.line((pos, section.height//2+32, pos, bottom+10), fill=ink, width=3)
+    pen.text((x-12 if lo>0 else y+12, bottom), "½", fill=ink,
+             font=font(42), anchor="rm" if lo>0 else "lm")
+    return panel
 
 
 def page(source, number, step, reader, destination):

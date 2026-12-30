@@ -68,19 +68,36 @@ def credited_render(tasks, source):
         # The motor hides the support gaps from outside and the opposite roller
         # hides them from inside. Isolate the four supports on the active side.
         file, _, rows, before = task[:4]
+        if any(file.endswith(f"-{n}{suffix}.png") for n in (221, 222, 223)
+               for suffix in ("", "-second")):
+            # End the removal arrow before the near edge of the loose plug.
+            start, end = task[5][0]
+            task[5] = [[start, np.add(start, .47*np.subtract(end, start)).tolist()]]
         if file.endswith(("-69-right.png", "-69-wrong.png", "-146-right.png", "-146-wrong.png")):
             # The long arm belongs over the outer pin. Turn about the midpoint
             # of the two pins (Z = -80), not about the LDraw origin at -60.
-            task[1] = [-1 if "-69-" in file else 1, -.32, .44]
+            task[1] = [1 if "-69-" in file else -1, -.32, .44]
             if file.endswith("-wrong.png"):
                 rows[0][2][2] -= 40
+        elif file.endswith(("-69-second.png", "-146-second.png")):
+            # From the pin side the foot of the upright presents two round holes.
+            foot = rows[before]
+            x = foot[2][0]
+            sign = 1 if x < 0 else -1
+            pins = [row for row in rows[:before] if row[0] == "2780"
+                    and abs(row[2][0] - (x + sign*105)) < 1
+                    and row[2][1] == -10 and row[2][2] in (-60, -100)]
+            assert len(pins) == 2
+            task[2:4] = [pins + [foot], 2]
+            task[7] = [[[x + sign*9, -10, z], [sign, 0, 0]] for z in (-60, -100)]
+            task[8] = None
         elif file.endswith(("-218-second.png", "-219-second.png", "-220-second.png")):
             # Look into the brick end without the label covering its catch.
             at = np.array(rows[before + 1][2])
             task[8] = (at + 65*np.vstack((np.eye(3), -np.eye(3)))).tolist()
         elif file.endswith(("-178-second.png", "-183-second.png")):
             supports = [row for row in rows[:before] if row[0] == "32009"
-                        and abs(row[2][0] - rows[before][2][0]) < 1]
+                        and abs(row[2][0] - (-230 if "-178-" in file else 170)) < 1]
             assert len(supports) == 4
             task[2:4] = [supports + rows[before:], len(supports)]
             task[8] = None

@@ -26,7 +26,7 @@
         "Put the touch sensor nearest you. A is on your left, D on your right.",
         "Sett trykksensoren nærmest deg. A er til venstre og D til høyre.",
         "Поставьте датчик касания к себе. A слева, D справа.",
-        "Stelle den Taster zu dir. A ist links, D rechts."
+        "Stelle den Berührungssensor zu dir. A ist links, D rechts."
       ],
       [
         "Try 63 × 88 mm cards. This size is calculated from the rails.",
@@ -3986,7 +3986,7 @@
         ],
         [
           "1 × Doppelwinkelträger 3 × 3,8 × 7",
-          "Der Träger lässt sich noch drehen. Schritt 67 sperrt ihn."
+          "Der Balken lässt sich noch drehen. Schritt 67 sperrt ihn."
         ]
       ],
       "eye": [
@@ -4422,9 +4422,9 @@
         ]
       ],
       "eye": [
-        -0.85,
-        -0.92,
-        0.36
+        -0.55,
+        -0.24,
+        1
       ],
       "only": [
         1,
@@ -4525,7 +4525,12 @@
           ]
         ]
       ],
-      "over": true
+      "over": true,
+      "second": [
+        0.86,
+        -0.94,
+        0.33
+      ]
     },
     {
       "id": "fit-82",
@@ -4791,11 +4796,11 @@
         ],
         "hub": 83,
         "eye": [
-          1,
-          0,
+          0.966,
+          0.259,
           0
         ],
-        "width": 47,
+        "width": 35,
         "window": [
           15,
           65
@@ -5180,11 +5185,11 @@
         ],
         "hub": 86,
         "eye": [
-          1,
-          0,
+          0.966,
+          0.259,
           0
         ],
-        "width": 47,
+        "width": 35,
         "window": [
           -65,
           -15
@@ -8630,7 +8635,7 @@
         ],
         [
           "1 × Doppelwinkelträger 3 × 3,8 × 7",
-          "Der Träger lässt sich noch drehen. Schritt 144 sperrt ihn."
+          "Der Balken lässt sich noch drehen. Schritt 144 sperrt ihn."
         ]
       ],
       "eye": [
@@ -9066,9 +9071,9 @@
         ]
       ],
       "eye": [
-        0.85,
-        -0.92,
-        0.36
+        0.55,
+        -0.24,
+        1
       ],
       "only": [
         89,
@@ -9169,7 +9174,12 @@
           ]
         ]
       ],
-      "over": true
+      "over": true,
+      "second": [
+        -0.86,
+        -0.94,
+        0.33
+      ]
     },
     {
       "id": "fit-170",
@@ -9435,11 +9445,11 @@
         ],
         "hub": 171,
         "eye": [
-          1,
-          0,
+          0.966,
+          0.259,
           0
         ],
-        "width": 47,
+        "width": 35,
         "window": [
           15,
           65
@@ -9824,11 +9834,11 @@
         ],
         "hub": 174,
         "eye": [
-          1,
-          0,
+          0.966,
+          0.259,
           0
         ],
-        "width": 47,
+        "width": 35,
         "window": [
           -65,
           -15
@@ -11397,9 +11407,9 @@
         ]
       ],
       "eye": [
-        -0.27,
-        0.99,
-        0.52
+        0,
+        0.97,
+        0.56
       ],
       "page": 92,
       "sourceStep": 59,
@@ -11424,7 +11434,8 @@
             66
           ]
         ]
-      ]
+      ],
+      "over": true
     },
     {
       "id": "fit-226-227",
@@ -11447,9 +11458,9 @@
         ]
       ],
       "eye": [
-        -0.27,
-        0.99,
-        0.52
+        0,
+        0.97,
+        0.56
       ],
       "page": 92,
       "sourceStep": 59,
@@ -11474,7 +11485,8 @@
             66
           ]
         ]
-      ]
+      ],
+      "over": true
     },
     {
       "id": "fit-228",
@@ -12398,9 +12410,9 @@
         ]
       ],
       "eye": [
-        -0.6064382790875886,
-        -0.7431448254773942,
-        -0.2827868137368807
+        -0.62,
+        -1,
+        0.26
       ],
       "slide": [
         [
@@ -12459,9 +12471,9 @@
         "Kabel anschließen"
       ],
       "second": [
-        -0.43,
-        -0.84,
-        -0.92
+        -0.45,
+        -1,
+        0.37
       ]
     },
     {
@@ -12800,9 +12812,9 @@
         ]
       ],
       "eye": [
-        -0.43,
-        -0.84,
-        -0.92
+        -0.62,
+        -1,
+        0.26
       ],
       "off": [
         [
@@ -12836,9 +12848,9 @@
       },
       "optional": 1,
       "second": [
-        -0.43,
-        -0.84,
-        -0.92
+        -0.45,
+        -1,
+        0.37
       ]
     },
     {

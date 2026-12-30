@@ -16,7 +16,7 @@ Sett trykksensoren nærmest deg. A er til venstre og D til høyre.
 
 Поставьте датчик касания к себе. A слева, D справа.
 
-Stelle den Taster zu dir. A ist links, D rechts.
+Stelle den Berührungssensor zu dir. A ist links, D rechts.
 
 ### 1 / 228
 
@@ -1270,7 +1270,7 @@ Stelle den Taster zu dir. A ist links, D rechts.
 **NB**
 
 1. Sett sammen de to delene ved de merkede hullene.
-2. Den røde bjelken kan fortsatt dreies. Steg 63 låser den.
+2. Den røde bjelken kan fortsatt dreies. Trinn 63 låser den.
 
 **RU**
 
@@ -1280,7 +1280,7 @@ Stelle den Taster zu dir. A ist links, D rechts.
 **DE**
 
 1. Verbinde die Baugruppen an den markierten Löchern.
-2. Der rote Träger lässt sich noch drehen. Schritt 63 sperrt ihn.
+2. Der rote Balken lässt sich noch drehen. Schritt 63 sperrt ihn.
 
 ### 62 / 228
 
@@ -1358,7 +1358,7 @@ Stelle den Taster zu dir. A ist links, D rechts.
 **NB**
 
 1. 1 × Dobbeltbøyd bjelke 3 × 3,8 × 7
-2. Bjelken kan fortsatt dreies. Steg 67 låser den.
+2. Bjelken kan fortsatt dreies. Trinn 67 låser den.
 
 **RU**
 
@@ -1368,7 +1368,7 @@ Stelle den Taster zu dir. A ist links, D rechts.
 **DE**
 
 1. 1 × Doppelwinkelträger 3 × 3,8 × 7
-2. Der Träger lässt sich noch drehen. Schritt 67 sperrt ihn.
+2. Der Balken lässt sich noch drehen. Schritt 67 sperrt ihn.
 
 ### 66 / 228
 
@@ -2862,7 +2862,7 @@ Stelle den Taster zu dir. A ist links, D rechts.
 **NB**
 
 1. Sett sammen de to delene ved de merkede hullene.
-2. Den røde bjelken kan fortsatt dreies. Steg 140 låser den.
+2. Den røde bjelken kan fortsatt dreies. Trinn 140 låser den.
 
 **RU**
 
@@ -2872,7 +2872,7 @@ Stelle den Taster zu dir. A ist links, D rechts.
 **DE**
 
 1. Verbinde die Baugruppen an den markierten Löchern.
-2. Der rote Träger lässt sich noch drehen. Schritt 140 sperrt ihn.
+2. Der rote Balken lässt sich noch drehen. Schritt 140 sperrt ihn.
 
 ### 139 / 228
 
@@ -2950,7 +2950,7 @@ Stelle den Taster zu dir. A ist links, D rechts.
 **NB**
 
 1. 1 × Dobbeltbøyd bjelke 3 × 3,8 × 7
-2. Bjelken kan fortsatt dreies. Steg 144 låser den.
+2. Bjelken kan fortsatt dreies. Trinn 144 låser den.
 
 **RU**
 
@@ -2960,7 +2960,7 @@ Stelle den Taster zu dir. A ist links, D rechts.
 **DE**
 
 1. 1 × Doppelwinkelträger 3 × 3,8 × 7
-2. Der Träger lässt sich noch drehen. Schritt 144 sperrt ihn.
+2. Der Balken lässt sich noch drehen. Schritt 144 sperrt ihn.
 
 ### 143 / 228
 
@@ -3688,22 +3688,22 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Push the red bush up from below into the gap between the two tyres.
+1. Slide the red bush in from the tray side between the tyres.
 2. Hold it between the two bent beams for step 179.
 
 **NB**
 
-1. Skyv den røde hylsen opp nedenfra i åpningen mellom de to dekkene.
+1. Skyv den røde bøssingen inn fra brettsiden mellom dekkene.
 2. Hold den mellom de to bøyde bjelkene til trinn 179.
 
 **RU**
 
-1. Снизу вставьте красную втулку в зазор между двумя шинами.
+1. Вставьте красную втулку между шинами со стороны лотка.
 2. Удерживайте её между двумя изогнутыми балками на шаге 179.
 
 **DE**
 
-1. Schiebe die rote Buchse von unten in die Lücke zwischen den beiden Reifen.
+1. Schiebe die rote Buchse von der Ablage aus zwischen die Reifen.
 2. Halte sie für Schritt 179 zwischen den beiden gebogenen Trägern.
 
 ### 179 / 228
@@ -3792,22 +3792,22 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Push the red bush up from below into the gap between the two tyres.
+1. Slide the red bush in from the tray side between the tyres.
 2. Hold it between the two bent beams for step 184.
 
 **NB**
 
-1. Skyv den røde hylsen opp nedenfra i åpningen mellom de to dekkene.
+1. Skyv den røde bøssingen inn fra brettsiden mellom dekkene.
 2. Hold den mellom de to bøyde bjelkene til trinn 184.
 
 **RU**
 
-1. Снизу вставьте красную втулку в зазор между двумя шинами.
+1. Вставьте красную втулку между шинами со стороны лотка.
 2. Удерживайте её между двумя изогнутыми балками на шаге 184.
 
 **DE**
 
-1. Schiebe die rote Buchse von unten in die Lücke zwischen den beiden Reifen.
+1. Schiebe die rote Buchse von der Ablage aus zwischen die Reifen.
 2. Halte sie für Schritt 184 zwischen den beiden gebogenen Trägern.
 
 ### 184 / 228
@@ -4512,19 +4512,19 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Lower the EV3 and its rail onto the two pins on the tray.
+1. Lower the EV3 and its cradle onto the two tray pins.
 
 **NB**
 
-1. Senk EV3 og skinnen ned på de to stiftene på brettet.
+1. Senk EV3 med holderen ned på de to stiftene på brettet.
 
 **RU**
 
-1. Опустите EV3 с направляющей на два штифта лотка.
+1. Опустите EV3 с держателем на два штифта лотка.
 
 **DE**
 
-1. Senke den EV3 mit der Schiene auf die zwei Stifte der Ablage.
+1. Setze den EV3 mit dem Halter auf die beiden Stifte der Ablage.
 
 ### 218 / 228
 
@@ -4540,7 +4540,7 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **RU**
 
-1. 25 cm · Левый механизм подачи → A
+1. 25 см · Левый механизм подачи → A
 
 **DE**
 
@@ -4560,7 +4560,7 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **RU**
 
-1. 50 cm · Правый механизм подачи → D
+1. 50 см · Правый механизм подачи → D
 
 **DE**
 
@@ -4582,7 +4582,7 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **RU**
 
-1. 35 cm · Датчик касания → 4
+1. 35 см · Датчик касания → 4
 2. Наклоните раму, чтобы добраться до разъёма.
 
 **DE**
@@ -4598,19 +4598,23 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Press the catches. Remove both ends of cable 4.
+1. Press the catch. Unplug 4 at the EV3 only.
+2. Support the loose end beside the frame.
 
 **NB**
 
-1. Trykk inn låsene. Ta ut begge ender av kabel 4.
+1. Trykk inn låsen. Koble fra 4 bare på EV3.
+2. Legg den løse enden ved siden av rammen.
 
 **RU**
 
-1. Прижмите защёлки. Отсоедините оба конца кабеля 4.
+1. Прижмите защёлку. Отсоедините 4 только от EV3.
+2. Положите свободный конец рядом с рамой.
 
 **DE**
 
-1. Drücke die Rastnasen. Löse beide Enden von Kabel 4.
+1. Drücke die Rastnase. Ziehe 4 nur am EV3 ab.
+2. Lege das lose Ende neben den Rahmen.
 
 ### 222 / 228
 
@@ -4618,19 +4622,23 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Press the catches. Remove both ends of cable D.
+1. Press the catch. Unplug D at the EV3 only.
+2. Support the loose end beside the frame.
 
 **NB**
 
-1. Trykk inn låsene. Ta ut begge ender av kabel D.
+1. Trykk inn låsen. Koble fra D bare på EV3.
+2. Legg den løse enden ved siden av rammen.
 
 **RU**
 
-1. Прижмите защёлки. Отсоедините оба конца кабеля D.
+1. Прижмите защёлку. Отсоедините D только от EV3.
+2. Положите свободный конец рядом с рамой.
 
 **DE**
 
-1. Drücke die Rastnasen. Löse beide Enden von Kabel D.
+1. Drücke die Rastnase. Ziehe D nur am EV3 ab.
+2. Lege das lose Ende neben den Rahmen.
 
 ### 223 / 228
 
@@ -4638,19 +4646,23 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Press the catches. Remove both ends of cable A.
+1. Press the catch. Unplug A at the EV3 only.
+2. Support the loose end beside the frame.
 
 **NB**
 
-1. Trykk inn låsene. Ta ut begge ender av kabel A.
+1. Trykk inn låsen. Koble fra A bare på EV3.
+2. Legg den løse enden ved siden av rammen.
 
 **RU**
 
-1. Прижмите защёлки. Отсоедините оба конца кабеля A.
+1. Прижмите защёлку. Отсоедините A только от EV3.
+2. Положите свободный конец рядом с рамой.
 
 **DE**
 
-1. Drücke die Rastnasen. Löse beide Enden von Kabel A.
+1. Drücke die Rastnase. Ziehe A nur am EV3 ab.
+2. Lege das lose Ende neben den Rahmen.
 
 ### 224 / 228
 
@@ -4658,25 +4670,25 @@ Stelle den Taster zu dir. A ist links, D rechts.
 
 **EN**
 
-1. Hold the two rails.
+1. Hold down the cradle.
 2. Lift the EV3 off all four pins.
 3. Leave both speaker pins in the EV3, even when hidden in the next pictures.
 
 **NB**
 
-1. Hold begge skinnene.
+1. Hold holderen nede.
 2. Løft EV3 av alle fire stiftene.
 3. La de to stiftene ved høyttaleren stå i EV3 selv om de ikke vises på de neste bildene.
 
 **RU**
 
-1. Держите обе направляющие.
+1. Прижмите держатель.
 2. Снимите EV3 с четырёх штифтов.
 3. Оставьте в EV3 оба штифта у динамика. На следующих рисунках они скрыты.
 
 **DE**
 
-1. Halte beide Schienen fest.
+1. Halte den Halter unten.
 2. Hebe den EV3 von den vier Stiften ab.
 3. Lass die beiden Stifte am Lautsprecher im EV3, auch wenn die nächsten Bilder sie ausblenden.
 
