@@ -68,6 +68,8 @@ def method_source(cls, name):
         lines.append("r.index_scorpion()")
     if name == "steer_to" and cls.profile.lesson == "rac3r":
         lines.append("r.mark_straight()")
+    if name == "home_base" and cls.profile.lesson == "robot-arm":
+        lines.extend(["r.index_arm()", "r.swivel(10)"])
     if name == "move_flag":
         lines.append("r.zero_flag()")
     args = ARGS.get(name, "")
@@ -113,6 +115,9 @@ def fixture(cls, name):
             samples = repeat(value)
         inputs[int(p)] = (KINDS[kind][0], samples)
     hardware = dict(inputs=inputs, buttons=repeat(2), motor_types=types(cls.profile))
+    if cls.profile.lesson == "robot-arm" and name == "home_base":
+        hardware["counts"] = encoder_counts(DEMOS["robot-arm"].encoder_travel, cls.connections)
+        inputs[int(cls.connections["1"])] = (16, [0, 0, 0, 0, 100])
     if cls.profile.lesson == "rac3r" and name == "bend":
         hardware["counts"] = encoder_counts(((20, "A", 25), (160, "A", -37), (280, "A", 12)), cls.connections)
     if cls.profile.lesson == "color-sorter" and name == "sort_bin":

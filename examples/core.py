@@ -64,7 +64,12 @@ def robot_arm(robot):
         else:
             robot.home_base()
             robot.empty_stroke(6)
-            if robot.reflection() >= 32:
+            # The base can move while the wrist and fingers are cycling.
+            home = robot.pressed()
+            light = robot.reflection()
+            if not home:
+                robot.show("Check arm home")
+            elif light >= 32:
                 robot.show("Returned")
             else:
                 robot.show("Check elbow")

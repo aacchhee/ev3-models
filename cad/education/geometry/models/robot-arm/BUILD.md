@@ -464,13 +464,13 @@
 
 ![H25 · 24](../../../../../studio/guides/lessons/cad-tracked/robot-arm-24.png)
 
-**EN** · 1. Leave the long end below the green beam.
+**EN** · 1. Push the short end up through the green beam. Leave the long end below.
 
-**NB** · 1. La den lange enden stikke ned under den grønne bjelken.
+**NB** · 1. Skyv den korte enden opp gjennom den grønne bjelken. La den lange enden stikke ned.
 
-**RU** · 1. Оставьте длинный конец под зелёной балкой.
+**RU** · 1. Вставьте короткий конец снизу в зелёную балку. Длинный конец оставьте внизу.
 
-**DE** · 1. Das lange Ende ragt unter dem grünen Balken hervor.
+**DE** · 1. Drücke das kurze Ende von unten durch den grünen Balken. Das lange Ende bleibt unten.
 
 <a id="step-25"></a>
 

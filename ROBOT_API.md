@@ -171,8 +171,12 @@ light from the two yellow rings on the white bracket. Level the links by eye
 first. Reflected light alone cannot determine the angle. Set the mechanical start pose by hand as described in the [model
 notes](MODELS.md#education-core--45544-1). `index_arm()` records software zeros
 and confirms that all three encoders are accessible without moving the arm.
-Call `home_base()` from just clear of the switch. The catalog mission checks
-release first, then uses a 0.6-second seek and requires contact after braking.
+After `index_arm()` and `swivel(10)`, check that the switch has released.
+Only then call `home_base()`. It requires −30 ± 2 shaft counts and takes up to
+four steps of at most eight counts with a 150 ms deadline each. It checks
+contact between steps and requires both the switch and the original count
+within two degrees after braking. The empty check reads both sensors again
+after the elbow and fingers return.
 
 The axis commands are relative jogs. Base `swivel(degrees)` allows up to 30°
 per call through the 12-to-36 gear pair. Positive joint travel moves away from

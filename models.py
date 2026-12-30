@@ -263,8 +263,34 @@ class RobotArmH25(CheckedMotors, Mechanism):
 
     @command
     def home_base(self):
-        """From just clear of the switch, seek toward it and confirm contact."""
-        self.home_motor(ARM_BASE, touch=ARM_BASE_SWITCH, speed=10, timeout=0.6)
+        """After index_arm and swivel(10), return only as far as the original zero."""
+        zero = Expr("int", 0)
+        switch = Expr("pressed", self._sensor_port("pressed", ARM_BASE_SWITCH) - 1)
+        self._record(Assign("goal.result", zero, "Require the home switch and index"))
+        self._record(Assign("arm.here", self._motor_angle(ARM_BASE), "Read base"))
+        here = Expr("var", "arm.here")
+        self._arm_gate([Compare(here, "<", Expr("int", -32)),
+                        Compare(here, ">", Expr("int", -28))], "Check swivel away from home")
+        self._approach_index(here, switch)
+        self._arm_gate([Compare(Expr("abs", args=(here,)), ">", Expr("int", 2))],
+                       "Reject early contact or a short return")
+        self.wait(0.1)
+        error = Expr("abs", args=(self._motor_angle(ARM_BASE),))
+        self._arm_gate([Compare(switch, "==", zero),
+                        Compare(error, ">", Expr("int", 2))], "Check contact after braking")
+
+    def _approach_index(self, here, switch, extra=()):
+        """Never command a step past the original index if the switch goes missing."""
+        zero = Expr("int", 0)
+        start = len(self._actions) + 1
+        seek = Logic("and", (Compare(here, ">=", Expr("int", -32)), Compare(here, "<", zero),
+                             Compare(switch, "==", zero), *extra))
+        self._record(Block("while", "Approach home", seek, limit=4))
+        remaining = Expr("-", args=(zero, here))
+        stride = Expr("min", args=(Expr("int", 8), remaining))
+        self._record(Drive(10, 150, (self._output(ARM_BASE),), degrees=stride))
+        self._record(Assign("arm.here", self._motor_angle(ARM_BASE), "Read base"))
+        self._finish_loop(start)
 
     @command
     def elbow(self, degrees):
@@ -327,18 +353,8 @@ class RobotArmH25(CheckedMotors, Mechanism):
             here = Expr("var", "arm.here")
             delta = Expr("-", args=(Expr("int", target), here))
             if port == ARM_BASE and target == 0:
-                # Approach from 10° clear. Check the switch between steps.
-                # Never command travel past the original index, even with a
-                # missing switch. The next gate requires both references.
-                start = len(self._actions) + 1
-                seek = Logic("and", (Compare(here, ">=", Expr("int", -32)), Compare(here, "<", zero),
-                                     Compare(switch, "==", zero),
-                                     Compare(enter, "==", zero), Compare(up, "!=", zero)))
-                self._record(Block("while", "Approach home", seek, limit=4))
-                stride = Expr("min", args=(Expr("int", 8), delta))
-                self._record(Drive(10, 150, (self._output(port),), degrees=stride))
-                self._record(Assign("arm.here", self._motor_angle(port), "Read base"))
-                self._finish_loop(start)
+                self._approach_index(here, switch, (Compare(enter, "==", zero),
+                                                    Compare(up, "!=", zero)))
             else:
                 speed = 10 if target > pose[port] else -10
                 distance = Expr("abs", args=(delta,))
