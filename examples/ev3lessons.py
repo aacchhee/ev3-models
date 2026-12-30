@@ -377,41 +377,38 @@ def seesaw(robot):
             robot.rock_once()
 
 
-@brick_lesson(robot=build.Porter, max_iterations=16)
+@brick_lesson(robot=build.Porter, max_iterations=24)
 def porter(robot):
-    # Channel 1. beacon() returns bearing and presence from one IR-SEEK frame.
+    # Channel 1. Wait for the hand to leave the controls before motion.
     if robot.button(2):
+        robot.wait(1)
         side = 0
         steps = 0
-        while steps < 16:
+        phase = 0
+        while steps < 24:
             heading, distance = robot.beacon()
             if distance < 15 or distance > 85:
                 break
             target = 0
-            if heading < -4:
+            # Drag only on the forward stroke of the opposite foot.
+            if heading < -4 and phase == 4:
                 target = 1
-            elif heading > 4:
+            elif heading > 4 and phase == 1:
                 target = -1
-            if target != side:
-                if side == 1:
-                    robot.turn_roller(-1)
-                elif side == -1:
-                    robot.turn_roller(1)
-                if target == 1:
-                    robot.turn_roller(1)
-                elif target == -1:
-                    robot.turn_roller(-1)
-                side = target
+            # A neutral phase always separates the two contact phases.
+            if target > side:
+                robot.turn_roller(1)
+            elif target < side:
+                robot.turn_roller(-1)
+            side = target
             check, present = robot.beacon()
             if present < 15 or present > 85:
                 break
             robot.step()
             steps += 1
-        if steps == 16:
-            if side == 1:
-                robot.turn_roller(-1)
-            elif side == -1:
-                robot.turn_roller(1)
+            phase += 1
+            if phase == 6:
+                phase = 0
 
 
 @brick_lesson(robot=build.ImPossibleToo)

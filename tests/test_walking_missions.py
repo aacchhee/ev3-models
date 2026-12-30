@@ -1,5 +1,6 @@
 """Run the three floor exercises with the Studio simulator and EV3 instruction tracer."""
-from itertools import repeat
+from itertools import chain, repeat
+from vm_trace import trace
 from pathlib import Path
 from unittest import TestCase
 
@@ -76,42 +77,65 @@ class WalkingPrograms(TestCase):
                                          settling=[1] * busy, inputs={4: (33, repeat((0, 45)))})
             self.assertEqual(status[-1], expected)
             self.assertEqual(events.count(("wait", 100)), waits)
-            self.assertEqual(traced(events), [("D", -90)] * (16 if expected == Result.DONE else 0))
+            self.assertEqual(traced(events), [("D", -60)] * (24 if expected == Result.DONE else 0))
 
         # The longer allowance is for startup only, even in a loop.
         events, status, _ = simulate(DEMOS["porter"].lesson(), buttons=(2,),
                                      motor_types=TYPES["porter"], settling=[0, 0] + [1] * 12,
                                      inputs={4: (33, repeat((0, 45)))})
         self.assertEqual(status[-1], Result.INVALID_SAMPLE)
-        self.assertEqual(traced(events), [("D", -90)])
-        self.assertEqual(events.count(("wait", 100)), 9)
+        self.assertEqual(traced(events), [("D", -60)])
+        self.assertEqual(events.count(("wait", 100)), 0)
 
     def test_steering_disconnect_prevents_next_crank_pulse(self):
         for replaced in (126, 7):
             motors = dict(TYPES["porter"])
 
             def beacon():
-                yield (-8, 50)
+                yield from repeat((8, 50), 5)
                 motors[0] = replaced
-                yield from repeat((-8, 50))
+                yield from repeat((8, 50))
 
             events, status, _ = simulate(DEMOS["porter"].lesson(), buttons=(2,),
                                          motor_types=motors, inputs={4: (33, beacon())})
             self.assertEqual(status[-1], Result.NO_MOTOR)
-            self.assertEqual(traced(events), [("A", 88)])
+            self.assertEqual(traced(events), [("D", -60), ("A", -88)])
 
     def test_beacon_following(self):
-        # Each bearing covers one complete crank turn. The roller must remain
-        # on the chosen side as D turns. A button code does not select a side.
-        pulse = [("D", -90)] * 4
-        expected = ([("A", 88)] + pulse + [("A", -88)] + pulse
-                    + [("A", -88)] + pulse + [("A", 88)] + pulse)
-        data = load("porter").simulate({**START, "beacon_distance4": 45,
-                                       "beacon_heading4": [[0, -12], [2, 0], [4.3, 12], [6.55, 0]]}, seconds=30)
-        self.assertTrue(data["complete"])
-        self.assertEqual(travel(data), expected)
-        self.assertEqual(traced(replay("porter").events), expected)
-        self.assertEqual(data["angles"]["D"], -1440)
+        pulse = [("D", -60)]
+        straight = pulse * 6
+        left = pulse * 4 + [("A", 88)] + pulse + [("A", -88)] + pulse
+        right = pulse + [("A", -88)] + pulse + [("A", 88)] + pulse * 4
+        for h, turn in ((-12, left), (12, right), (0, straight)):
+            data = load("porter").simulate({**START, "beacon_distance4": 45,
+                                            "beacon_heading4": h}, seconds=30)
+            self.assertTrue(data["complete"])
+            self.assertEqual(travel(data), turn * 4)
+            self.assertEqual(data["angles"]["D"], -1440)
+            events, status, _ = simulate(DEMOS["porter"].lesson(), buttons=(2,),
+                                         motor_types=TYPES["porter"], inputs={4: (33, repeat((h, 45)))})
+            self.assertEqual(status[-1], Result.DONE)
+            self.assertEqual(traced(events), turn * 4)
+        self.assertEqual(traced(replay("porter").events), left + straight + right + straight)
+
+    def test_one_missing_frame_brakes_both_axes_and_latches(self):
+        image = DEMOS["porter"].lesson().compile()
+        for bad in ((0, -2147483648), (26, 45), (0, 86), (0, 0), (0, 14)):
+            for n in (2, 5, 9, 14, 20, 24, 31):
+                status = bytearray(4)
+                frames = chain(repeat((12, 45), n), [bad], repeat((12, 45)))
+                events = trace(image, mask=9, reply=status, buttons=[2], busy_ticks=40,
+                               motor_types=TYPES["porter"], inputs={4: (33, frames)})
+                self.assertEqual(status[-1], Result.INVALID_SAMPLE)
+                self.assertEqual(traced(events), [("D", -60)])
+                self.assertIn(("stop", 0, 9, 1), events)
+        # First in-motion sample during steering, after D has stopped.
+        frames = chain(repeat((12, 45), 4), [(0, -2147483648)], repeat((12, 45)))
+        events, status, _ = simulate(DEMOS["porter"].lesson(), buttons=(2,),
+                                     inputs={4: (33, frames)}, motor_types=TYPES["porter"])
+        self.assertEqual(status[-1], Result.INVALID_SAMPLE)
+        self.assertEqual(traced(events), [("D", -60), ("A", -88)])
+        self.assertIn(("stop", 0, 9, 1), events)
 
     def test_no_restart_before_reset(self):
         lesson = load("porter")
@@ -120,16 +144,16 @@ class WalkingPrograms(TestCase):
         for bearing in (-4, 0, 4):
             data = lesson.simulate({**START, "beacon_heading4": bearing,
                                     "beacon_distance4": [[0, 35], [.2, -1], [.8, 40]]})
-            self.assertEqual(travel(data), [("D", -90)])
+            self.assertEqual(travel(data), [("D", -60)])
         # A new start with a valid signal can walk again.
-        self.assertEqual(travel(lesson.simulate({**START, "beacon_distance4": 35})), [("D", -90)] * 16)
-        for sign in (-1, 1):
+        self.assertEqual(travel(lesson.simulate({**START, "beacon_distance4": 35})), [("D", -60)] * 24)
+        for sign, count in ((1, 1), (-1, 4)):
             data = lesson.simulate({**START, "beacon_heading4": sign * 5,
-                                    "beacon_distance4": [[0, 35], [.2, -1]]})
-            self.assertEqual(travel(data), [("A", -sign * 88)])
+                                    "beacon_distance4": [[0, 35], [.2 + .3 * count, -1]]})
+            self.assertEqual(travel(data), [("D", -60)] * count + [("A", -sign * 88)])
+            frames = chain(repeat((sign * 5, 35), count * 3 + 2), [(0, -2147483648)])
             events, status, _ = simulate(DEMOS["porter"].lesson(), buttons=(2,),
-                                         inputs={4: (33, [(sign * 5, 35), (0, -2147483648)])},
-                                         motor_types=TYPES["porter"])
+                                         inputs={4: (33, frames)}, motor_types=TYPES["porter"])
             self.assertEqual(status[-1], Result.DONE)
             self.assertEqual(traced(events), travel(data))
 
@@ -138,8 +162,9 @@ class WalkingPrograms(TestCase):
         for sign in (-1, 1):
             inputs = {**START, "beacon_distance4": 45, "beacon_heading4": 26 * sign}
             self.assertFalse(travel(lesson.simulate(inputs)))
-            inputs["beacon_heading4"] = [[0, 25 * sign], [.2, 26 * sign]]
-            self.assertEqual(travel(lesson.simulate(inputs)), [("A", -sign * 88)])
+            inputs["beacon_heading4"] = [[0, 25 * sign], [.5 if sign > 0 else 1.4, 26 * sign]]
+            self.assertEqual(travel(lesson.simulate(inputs)),
+                             [("D", -60)] * (1 if sign > 0 else 4) + [("A", -sign * 88)])
 
     def test_infrared_fault_blocks_propulsion(self):
         for kind, sample, fault in ((126, (0, 0), Result.WRONG_SENSOR),

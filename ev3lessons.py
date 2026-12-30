@@ -706,8 +706,8 @@ class Porter(CheckedMotors, Mechanism):
 
     @command
     def step(self):
-        """One quarter of a crank revolution. Read the beacon before each pulse."""
-        self.motor(self.crank_motor, degrees=90, speed=-20)
+        """One sixth of a revolution. Monitor the beacon during the pulse."""
+        self.motor(self.crank_motor, degrees=60, speed=-20)
 
     @command
     def turn_roller(self, direction=1):
