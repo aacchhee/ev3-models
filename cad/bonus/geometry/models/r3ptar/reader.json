@@ -1429,14 +1429,14 @@
   },
   {
    "text": [
-    "Slide the black 6L axle through the stack. Leave two holes above the fork.\nAdd the red axle on the right. Leave half a hole above the thin beam.",
-    "Skyv den svarte 6L-akslingen gjennom delene. La to hull stikke opp over gaffelen.\nSett den røde akslingen til høyre. La et halvt hull stikke opp over den tynne bjelken.",
-    "Продень чёрную ось 6L через детали. Оставь над вилкой длину в два отверстия.\nВставь справа красную ось. Оставь над тонкой балкой длину в половину отверстия.",
-    "Schiebe die schwarze 6L-Achse durch die Teile. Lass sie zwei Löcher über die Gabel hinausragen.\nStecke rechts die rote Achse ein. Lass sie ein halbes Loch über den dünnen Balken hinausragen."
+    "Slide the black 6L axle through the stack. Leave two holes above the fork.\nPush both blue pins into the fork, cross ends first.",
+    "Skyv den svarte 6L-akslingen gjennom delene. La to hull stikke opp over gaffelen.\nSkyv begge blå pinner inn i gaffelen med kryssendene først.",
+    "Продень чёрную ось 6L через детали. Оставь над вилкой длину в два отверстия.\nВставь оба синих штифта в вилку крестообразными концами вперёд.",
+    "Schiebe die schwarze 6L-Achse durch die Teile. Lass sie zwei Löcher über die Gabel hinausragen.\nDrücke beide blauen Stifte mit den Kreuzenden zuerst in die Gabel."
    ],
    "parts": {
     "3706-0": 1,
-    "32062-4": 1
+    "43093-1": 2
    },
    "pages": [
     33,
@@ -1450,14 +1450,12 @@
   },
   {
    "text": [
-    "Push both blue pins into the fork, cross ends first.",
-    "Skyv begge blå pinner inn i gaffelen med kryssendene først.",
-    "Вставь оба синих штифта в вилку крестообразными концами вперёд.",
-    "Drücke beide blauen Stifte mit den Kreuzenden zuerst in die Gabel."
+    "Slide the bent end under the thin beam from the side. Align their end holes and hold them together.",
+    "Skyv den bøyde enden inn fra siden under den tynne bjelken. Rett inn endehullene og hold delene sammen.",
+    "Заведи изогнутый конец сбоку под тонкую балку. Совмести крайние отверстия и придерживай детали.",
+    "Schiebe das gebogene Ende seitlich unter den dünnen Balken. Richte die Endlöcher aufeinander aus und halte die Teile fest."
    ],
-   "parts": {
-    "43093-1": 2
-   },
+   "parts": {},
    "pages": [
     33,
     33
@@ -1468,18 +1466,21 @@
   },
   {
    "text": [
-    "Slide the red axle into the end hole. The grey tubes lie behind the bend.",
-    "Skyv den røde akselen ned i endehullet. De grå rørene ligger bak knekken.",
-    "Вставь красную ось в крайнее отверстие. Серые трубки находятся за изгибом.",
-    "Schiebe die rote Achse ins Endloch. Die grauen Hülsen liegen hinter dem Knick."
+    "Push the red axle down through both beams. Leave half a hole above the thin beam.",
+    "Skyv den røde akslingen ned gjennom begge bjelkene. La et halvt hull stikke opp over den tynne bjelken.",
+    "Вставь красную ось сверху через обе балки. Оставь над тонкой балкой длину в половину отверстия.",
+    "Schiebe die rote Achse von oben durch beide Balken. Lass sie ein halbes Loch über den dünnen Balken hinausragen."
    ],
-   "parts": {},
+   "parts": {
+    "32062-4": 1
+   },
    "pages": [
     33,
     33
    ],
    "pictures": [
-    "steps/r3ptar-79.png"
+    "steps/r3ptar-79.png",
+    "steps/r3ptar-79a.png"
    ]
   },
   {
@@ -3560,10 +3561,10 @@
   },
   {
    "text": [
-    "Point the short arm at the top towards the long centre beam of the head.\nPlace the long ends around the short straight beam. Align the end holes.\nHold until the next axle is in.",
-    "La den korte armen øverst peke mot den lange midtbjelken i hodet.\nSett de lange endene rundt den korte rette bjelken. Rett inn endehullene.\nHold fast til neste aksling er på plass.",
-    "Направь короткое плечо наверху к длинной центральной балке головы.\nПомести короткую прямую балку между длинными концами. Совмести крайние отверстия.\nПридерживай детали до установки следующей оси.",
-    "Richte den kurzen Arm oben zum langen Mittelbalken des Kopfes aus.\nSetze die langen Enden um den kurzen geraden Balken. Richte die Endlöcher aus.\nHalte alles fest, bis die nächste Achse sitzt."
+    "Point the short arm at the top towards the long centre beam of the head.\nFit the 5L beam between the two 13L beams. Align its top hole with the third hole from the bottom on each side.\nHold until the next axle is in.",
+    "La den korte armen øverst peke mot den lange midtbjelken i hodet.\nPlasser 5L-bjelken mellom de to 13L-bjelkene. Rett inn det øverste hullet på 5L-bjelken mot det tredje hullet nedenfra på hver side.\nHold fast til neste aksling er på plass.",
+    "Направь короткое плечо наверху к длинной центральной балке головы.\nПомести балку 5L между двумя балками 13L. Совмести верхнее отверстие балки 5L с третьим отверстием снизу с каждой стороны.\nПридерживай детали до установки следующей оси.",
+    "Richte den kurzen Arm oben zum langen Mittelbalken des Kopfes aus.\nSetze den 5L-Balken zwischen die beiden 13L-Balken. Richte sein oberstes Loch auf beiden Seiten am dritten Loch von unten aus.\nHalte alles fest, bis die nächste Achse sitzt."
    ],
    "parts": {},
    "pages": [
