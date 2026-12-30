@@ -1,0 +1,819 @@
+spik3r:
+  - title: ["Tail and launcher", "Hale og utskyter", "Хвост и пусковой механизм", "Schwanz und Abschussvorrichtung"]
+    steps:
+      - plate: spik3r-001
+        text: ["Lay the frame flat.", "Legg rammen flatt.", "Положите рамку плашмя.", "Lege den Rahmen flach hin."]
+      - plate: spik3r-002
+        text: ["Push both pins down into the frame.", "Trykk begge tappene ned i rammen.", "Вставьте оба штифта в рамку сверху.", "Drücke beide Stifte von oben in den Rahmen."]
+      - plate: spik3r-003
+        text: ["Stand the large motor on the pins. Aim its socket away from the frame.", "Sett den store motoren på tappene. Vend kontakten bort fra rammen.", "Поставьте большой мотор на штифты. Направьте разъём от рамки.", "Stelle den großen Motor auf die Stifte. Die Buchse zeigt vom Rahmen weg."]
+      - plate: spik3r-004
+        text: ["Take the beam with two bends.", "Ta bjelken med to bøyer.", "Возьмите балку с двумя изгибами.", "Nimm den doppelt gebogenen Balken."]
+      - plate: spik3r-005
+        text: ["Press the grey block into the long arm.", "Trykk den grå klossen inn i den lange armen.", "Вставьте серый блок в длинное плечо.", "Drücke den grauen Block in den langen Schenkel."]
+      - plate: spik3r-006
+        text: ["Push the axle end into the cross hole at the tip of the short arm.", "Trykk akselenden inn i krysshullet ytterst på den korte armen.", "Вставьте конец с осью в крестовое отверстие на конце короткого плеча.", "Drücke das Achsende in das Kreuzloch an der Spitze des kurzen Arms."]
+      - plate: spik3r-007
+        text: ["Fit the shorter beam over the pin.", "Sett den kortere bjelken på tappen.", "Наденьте короткую балку на штифт.", "Stecke den kürzeren Balken auf den Stift."]
+      - plate: spik3r-008
+        text: ["Fit the blue pin at the tip, axle end first. Add the black pin beside it.", "Sett den blå tappen i spissen med akselenden først. Sett den svarte ved siden av.", "Вставьте синий штифт в крайнее отверстие крестом вперёд. Рядом вставьте чёрный.", "Stecke den blauen Stift mit dem Achsende zuerst in die Spitze. Setze den schwarzen daneben."]
+      - plate: spik3r-009
+        text: ["Line up the four pins with the motor and frame. Press the brace on.", "Rett inn de fire tappene mot motoren og rammen. Trykk støtten på.", "Совместите четыре штифта с мотором и рамкой. Прижмите опору.", "Richte die vier Stifte an Motor und Rahmen aus. Drücke die Stütze an."]
+      - plate: spik3r-010
+        text: ["Take the beam with two bends.", "Ta bjelken med to bøyer.", "Возьмите балку с двумя изгибами.", "Nimm den doppelt gebogenen Balken."]
+      - plate: spik3r-011
+        text: ["Press the grey block into the long arm.", "Trykk den grå klossen inn i den lange armen.", "Вставьте серый блок в длинное плечо.", "Drücke den grauen Block in den langen Schenkel."]
+      - plate: spik3r-012
+        text: ["Push the axle end into the cross hole at the tip of the short arm.", "Trykk akselenden inn i krysshullet ytterst på den korte armen.", "Вставьте конец с осью в крестовое отверстие на конце короткого плеча.", "Drücke das Achsende in das Kreuzloch an der Spitze des kurzen Arms."]
+      - plate: spik3r-013
+        text: ["Fit the shorter beam over the pin.", "Sett den kortere bjelken på tappen.", "Наденьте короткую балку на штифт.", "Stecke den kürzeren Balken auf den Stift."]
+      - plate: spik3r-014
+        text: ["Fit the blue pin at the tip, axle end first. Add the black pin beside it.", "Sett den blå tappen i spissen med akselenden først. Sett den svarte ved siden av.", "Вставьте синий штифт в крайнее отверстие крестом вперёд. Рядом вставьте чёрный.", "Stecke den blauen Stift mit dem Achsende zuerst in die Spitze. Setze den schwarzen daneben."]
+      - plate: spik3r-015
+        text: ["Line up the four pins with the motor and frame. Press the brace on.", "Rett inn de fire tappene mot motoren og rammen. Trykk støtten på.", "Совместите четыре штифта с мотором и рамкой. Прижмите опору.", "Richte die vier Stifte an Motor und Rahmen aus. Drücke die Stütze an."]
+      - plate: spik3r-016
+        text: ["Push both long pins through the motor, long ends first.", "Skyv begge lange tappene gjennom motoren med lang ende først.", "Вставьте оба длинных штифта в мотор длинным концом вперёд.", "Schiebe beide langen Stifte mit dem langen Ende zuerst durch den Motor."]
+      - plate: spik3r-017
+        text: ["Find the short link with one cross hole.", "Finn den korte armen med ett krysshull.", "Возьмите короткий рычаг с одним крестообразным отверстием.", "Nimm den kurzen Hebel mit einem Kreuzloch."]
+      - plate: spik3r-018
+        text: ["Put the long end of the pin through the round hole. Centre the axle in the other hole.", "Stikk den lange enden gjennom det runde hullet. Sentrer akselen i det andre hullet.", "Вставьте длинный конец штифта в круглое отверстие. Выровняйте ось по центру второго отверстия.", "Schiebe das lange Stiftende durch das runde Loch. Richte die Achse mittig im anderen Loch aus."]
+      - plate: spik3r-019
+        text: ["Slide the L beam over the short end and the axle.", "Skyv L-bjelken over den korte enden og akselen.", "Наденьте Г-образную балку на короткий конец и ось.", "Schiebe den L-Balken auf das kurze Ende und die Achse."]
+      - plate: spik3r-020
+        text: ["Push two pins into the foot of the L.", "Trykk to tapper inn nederst på L-en.", "Вставьте два штифта в короткое плечо.", "Drücke zwei Stifte in den kurzen Schenkel."]
+      - plate: spik3r-021
+        text: ["Press the L beam onto both pins on the motor.", "Trykk L-bjelken på begge motortappene.", "Наденьте балку на оба штифта мотора.", "Drücke den L-Balken auf beide Motorstifte."]
+      - plate: spik3r-022
+        text: ["Slide the second L beam over all four ends.", "Skyv den andre L-bjelken over alle fire endene.", "Наденьте вторую балку на все четыре конца.", "Schiebe den zweiten L-Balken auf alle vier Enden."]
+      - plate: spik3r-023
+        text: ["Push two pins into the short arm.", "Sett to tapper i den korte armen.", "Вставьте два штифта в короткое плечо.", "Stecke zwei Stifte in den kurzen Schenkel."]
+      - plate: spik3r-024
+        text: ["Slide the red tooth up to the beam. Point it forwards.", "Skyv den røde tannen inn til bjelken. Vend den framover.", "Сдвиньте красный зуб до балки. Направьте его вперёд.", "Schiebe den roten Zahn bis zum Balken. Die Spitze zeigt nach vorn."]
+      - plate: spik3r-025
+        text: ["Insert the short ends into opposite holes in the red hub.", "Stikk de korte endene i motsatte hull i det røde navet.", "Вставьте короткие концы в противоположные отверстия красной втулки.", "Stecke die kurzen Enden in gegenüberliegende Löcher der roten Nabe."]
+      - plate: spik3r-026
+        text: ["Slide the red tooth up to the beam. Point it forwards.", "Skyv den røde tannen inn til bjelken. Vend den framover.", "Сдвиньте красный зуб до балки. Направьте его вперёд.", "Schiebe den roten Zahn bis zum Balken. Die Spitze zeigt nach vorn."]
+      - plate: spik3r-027
+        text: ["Insert the short ends into opposite holes in the red hub.", "Stikk de korte endene i motsatte hull i det røde navet.", "Вставьте короткие концы в противоположные отверстия красной втулки.", "Stecke die kurzen Enden in gegenüberliegende Löcher der roten Nabe."]
+      - plate: spik3r-028
+        text: ["Take a small L beam.", "Ta en liten L-bjelke.", "Возьмите маленькую Г-образную балку.", "Nimm einen kleinen L-Balken."]
+      - plate: spik3r-029
+        text: ["Insert the blue pin, axle end first.", "Stikk inn den blå tappen med akselenden først.", "Вставьте синий штифт крестом вперёд.", "Stecke den blauen Stift mit dem Achsende zuerst ein."]
+      - plate: spik3r-030
+        text: ["Fit the short arm on the upper hub pin.", "Sett den korte armen på den øverste tappen i navet.", "Наденьте короткое плечо на верхний штифт втулки.", "Stecke den kurzen Schenkel auf den oberen Nabenstift."]
+      - plate: spik3r-031
+        text: ["Take the grey T connector.", "Ta den grå T-koblingen.", "Возьмите серый Т-образный соединитель.", "Nimm den grauen T-Verbinder."]
+      - plate: spik3r-032
+        text: ["Push the long axle all the way into the stem.", "Skyv den lange akselen helt inn i stammen.", "Вставьте длинную ось в ножку до упора.", "Schiebe die lange Achse bis zum Anschlag in den Schaft."]
+      - plate: spik3r-033
+        text: ["Centre the short axle in the other hole.", "Sentrer den korte akselen i det andre hullet.", "Выровняйте короткую ось по центру второго отверстия.", "Richte die kurze Achse mittig im anderen Loch aus."]
+      - plate: spik3r-034
+        text: ["Slide the link up to the grey connector. Turn its round hole towards the motor.", "Skyv armen inn til den grå koblingen. Vend det runde hullet mot motoren.", "Сдвиньте рычаг до серого соединителя. Поверните круглое отверстие к мотору.", "Schiebe den Hebel an den grauen Verbinder. Drehe das runde Loch zum Motor."]
+      - plate: spik3r-035
+        text: ["Slide the link up to the grey connector. Turn its round hole towards the motor.", "Skyv armen inn til den grå koblingen. Vend det runde hullet mot motoren.", "Сдвиньте рычаг до серого соединителя. Поверните круглое отверстие к мотору.", "Schiebe den Hebel an den grauen Verbinder. Drehe das runde Loch zum Motor."]
+      - plate: spik3r-036
+        text: ["Push the round hole onto the blue pin.", "Trykk det runde hullet på den blå tappen.", "Наденьте круглое отверстие на синий штифт.", "Drücke das runde Loch auf den blauen Stift."]
+      - plate: spik3r-037
+        text: ["Take the other small L beam.", "Ta den andre lille L-bjelken.", "Возьмите вторую маленькую Г-образную балку.", "Nimm den zweiten kleinen L-Balken."]
+      - plate: spik3r-038
+        text: ["Insert the blue pin, axle end first.", "Stikk inn den blå tappen med akselenden først.", "Вставьте синий штифт крестом вперёд.", "Stecke den blauen Stift mit dem Achsende zuerst ein."]
+      - plate: spik3r-039
+        text: ["Line up both blue pins. Press the beam against the hub.", "Rett inn begge de blå tappene. Trykk bjelken mot navet.", "Совместите оба синих штифта. Прижмите балку к втулке.", "Richte beide blauen Stifte aus. Drücke den Balken an die Nabe."]
+      - plate: spik3r-040
+        text: ["Slide the launcher over the grey axle. Hold it with one ear on each side until both forks are locked.", "Skyv utskyteren inn på den grå akslingen. Hold den med én tapp på hver side til begge gaflene er låst.", "Наденьте пусковой механизм на серую ось выступами в стороны. Придерживайте его до закрепления обеих вилок.", "Schiebe den Werfer auf die graue Achse. Halte ihn mit den Laschen nach außen fest, bis beide Gabeln gesichert sind."]
+      - plate: spik3r-041
+        text: ["Start with a 5-hole beam.", "Start med en bjelke med 5 hull.", "Возьмите балку на 5 отверстий.", "Beginne mit einem Balken mit 5 Löchern."]
+      - plate: spik3r-042
+        text: ["Leave one hole empty near the end.", "La ett hull stå tomt nær enden.", "Оставьте одно отверстие пустым у края.", "Lass ein Loch nahe dem Ende frei."]
+      - plate: spik3r-043
+        text: ["Press the 7-hole beam onto the two spaced pins.", "Trykk bjelken med 7 hull på de to tappene med mellomrom.", "Наденьте балку на 7 отверстий на два штифта с промежутком.", "Drücke den Balken mit 7 Löchern auf die beiden Stifte mit Abstand."]
+      - plate: spik3r-044
+        text: ["Fit the red fork to the other pins.", "Sett den røde gaffelen på de andre tappene.", "Наденьте красную вилку на другие штифты.", "Setze die rote Gabel auf die anderen Stifte."]
+      - plate: spik3r-045
+        text: ["From the side, slide the red fork over the ear of the launcher. Fit the arm on the lower blue pin.", "Skyv den røde gaffelen inn fra siden over tappen på utskyteren. Sett armen på den nederste blå pinnen.", "Заведите красную вилку сбоку на выступ пускового механизма. Наденьте рычаг на нижний синий штифт.", "Schiebe die rote Gabel von der Seite über die Lasche des Werfers. Stecke den Arm auf den unteren blauen Stift."]
+      - plate: spik3r-046
+        text: ["Start with a 5-hole beam.", "Start med en bjelke med 5 hull.", "Возьмите балку на 5 отверстий.", "Beginne mit einem Balken mit 5 Löchern."]
+      - plate: spik3r-047
+        text: ["Leave one hole empty near the end.", "La ett hull stå tomt nær enden.", "Оставьте одно отверстие пустым у края.", "Lass ein Loch nahe dem Ende frei."]
+      - plate: spik3r-048
+        text: ["Press the 7-hole beam onto the two spaced pins.", "Trykk bjelken med 7 hull på de to tappene med mellomrom.", "Наденьте балку на 7 отверстий на два штифта с промежутком.", "Drücke den Balken mit 7 Löchern auf die beiden Stifte mit Abstand."]
+      - plate: spik3r-049
+        text: ["Fit the red fork to the other pins.", "Sett den røde gaffelen på de andre tappene.", "Наденьте красную вилку на другие штифты.", "Setze die rote Gabel auf die anderen Stifte."]
+      - plate: spik3r-050
+        text: ["From the side, slide the red fork over the ear of the launcher. Fit the arm on the lower blue pin.", "Skyv den røde gaffelen inn fra siden over tappen på utskyteren. Sett armen på den nederste blå pinnen.", "Заведите красную вилку сбоку на выступ пускового механизма. Наденьте рычаг на нижний синий штифт.", "Schiebe die rote Gabel von der Seite über die Lasche des Werfers. Stecke den Arm auf den unteren blauen Stift."]
+      - plate: spik3r-051
+        text: ["Cover the hub pins with the short beam.", "Sett den korte bjelken over tappene i navet.", "Соедините штифты втулки короткой балкой.", "Verbinde die Nabenstifte mit dem kurzen Balken."]
+      - plate: spik3r-052
+        text: ["Cover the hub pins with the short beam.", "Sett den korte bjelken over tappene i navet.", "Соедините штифты втулки короткой балкой.", "Verbinde die Nabenstifte mit dem kurzen Balken."]
+      - plate: spik3r-053
+        text: ["Push the two red axles into the forks from the front.", "Skyv begge de røde akslene inn i gaflene forfra.", "Вставьте обе красные оси в вилки спереди.", "Schiebe beide roten Achsen von vorn in die Gabeln."]
+      - plate: spik3r-054
+        text: ["Stand the red connector upright.", "Sett den røde koblingen på høykant.", "Поставьте красный соединитель вертикально.", "Stelle den roten Verbinder hochkant."]
+      - plate: spik3r-055
+        text: ["Centre the long pin, long end first.", "Sentrer den lange tappen med lang ende først.", "Вставьте длинный штифт длинным концом вперёд и выровняйте по центру.", "Schiebe den langen Stift mit dem langen Ende zuerst mittig hinein."]
+      - plate: spik3r-056
+        text: ["Press the hole at the wide end of the panel onto the pin.", "Trykk hullet i den brede enden av panelet på pinnen.", "Наденьте панель на штифт отверстием на широком конце.", "Drücke das Loch am breiten Ende der Verkleidung auf den Stift."]
+      - plate: spik3r-057
+        text: ["Press the hole at the wide end of the panel onto the pin.", "Trykk hullet i den brede enden av panelet på pinnen.", "Наденьте панель на штифт отверстием на широком конце.", "Drücke das Loch am breiten Ende der Verkleidung auf den Stift."]
+      - plate: spik3r-058
+        text: ["Fit the black pins from below.", "Sett inn de svarte tappene nedenfra.", "Вставьте чёрные штифты снизу.", "Stecke die schwarzen Stifte von unten ein."]
+      - plate: spik3r-059
+        text: ["Take the second grey T connector.", "Ta den andre grå T-koblingen.", "Возьмите второй серый Т-образный соединитель.", "Nimm den zweiten grauen T-Verbinder."]
+      - plate: spik3r-060
+        text: ["Centre the 3L axle in the cross hole. Leave one hole sticking out on each side.", "Sentrer 3L-akslingen i krysshullet. La ett hull stikke ut på hver side.", "Вставьте ось 3L в крестовое отверстие. Оставьте с каждой стороны по одному делению.", "Schiebe die 3L-Achse mittig ins Kreuzloch. Lass auf jeder Seite eine Lochbreite herausragen."]
+      - plate: spik3r-061
+        text: ["Slide the red block up to the grey one.", "Skyv den røde klossen inn til den grå.", "Сдвиньте красный блок до серого.", "Schiebe den roten Block bis zum grauen."]
+      - plate: spik3r-062
+        text: ["Slide the red block up to the grey one.", "Skyv den røde klossen inn til den grå.", "Сдвиньте красный блок до серого.", "Schiebe den roten Block bis zum grauen."]
+      - plate: spik3r-063
+        text: ["Press both red blocks onto the pins.", "Trykk begge røde klossene på tappene.", "Наденьте оба красных блока на штифты.", "Drücke beide roten Blöcke auf die Stifte."]
+      - plate: spik3r-064
+        text: ["Push the magazine into the grey connector.", "Trykk magasinet inn i den grå koblingen.", "Вставьте магазин в серый соединитель.", "Drücke das Magazin in den grauen Verbinder."]
+      - plate: spik3r-065
+        text: ["Clip the magazine to the launcher. Never aim it at a person or animal.", "Fest magasinet på utskyteren. Sikt aldri på mennesker eller dyr.", "Защёлкните магазин на пусковом механизме. Не направляйте его на людей или животных.", "Raste das Magazin am Werfer ein. Ziele nie auf Menschen oder Tiere."]
+      - plate: spik3r-066
+        text: ["Fit the grey blocks on the free edge of the frame.", "Sett de grå klossene på den frie kanten av rammen.", "Поставьте серые блоки на свободный край рамки.", "Stecke die grauen Blöcke auf die freie Rahmenkante."]
+      - plate: spik3r-067
+        text: ["Fit the rechargeable battery or 6 AA cells. Push the EV3 onto the four pins with ports A to D towards the tail.", "Sett inn det oppladbare batteriet eller 6 AA-batterier. Trykk EV3 på de fire tappene med portene A til D mot halen.", "Установите аккумулятор или 6 батареек AA. Наденьте EV3 на четыре штифта портами A–D к хвосту.", "Setze den Akku oder 6 AA-Batterien ein. Drücke den EV3 mit den Anschlüssen A bis D zum Schwanz auf die vier Stifte."]
+      - plate: spik3r-068
+        text: ["Click a 25 cm cable into the tail motor and D. Follow the letters and numbers. Each cable has its own colour.", "Klikk en kabel på 25 cm inn i halemotoren og D. Følg bokstavene og tallene. Hver kabel har sin egen farge.", "Подключите кабель 25 см к мотору хвоста и порту D. Следите за буквами и цифрами. У каждого кабеля свой цвет.", "Stecke ein 25 cm langes Kabel in den Schwanzmotor und D. Achte auf Buchstaben und Zahlen. Jedes Kabel hat seine eigene Farbe."]
+      - plate: spik3r-069
+        text: ["Set the three balls aside. Leave the launcher empty while building.", "Legg de tre ballene til side. La utskyteren være tom mens du bygger.", "Отложите три шарика. Оставьте пусковой механизм пустым до конца сборки.", "Lege die drei Kugeln beiseite. Lass den Werfer beim Bauen leer."]
+  - title: ["Walking drive", "Gangverk", "Шагающий механизм", "Laufwerk"]
+    steps:
+      - plate: spik3r-070
+        text: ["Set the tail aside. Lay the second large motor flat.", "Legg halen til side. Legg den andre store motoren flatt.", "Отложите хвост. Положите второй большой мотор плашмя.", "Lege den Schwanz beiseite. Lege den zweiten großen Motor flach hin."]
+      - plate: spik3r-071
+        text: ["Insert the short end of the stop axle into the red hub.", "Stikk den korte enden av stoppakselen inn i det røde navet.", "Вставьте короткий конец оси с упором в красную втулку.", "Stecke das kurze Ende der Achse mit Anschlag in die rote Nabe."]
+      - plate: spik3r-072
+        text: ["Push the axle end of the blue pin into the motor. Leave the round end outside.", "Trykk akselenden av den blå pinnen inn i motoren. La den runde enden stikke ut.", "Вставьте синий штифт концом с осью в мотор. Круглый конец оставьте снаружи.", "Drücke das Achsende des blauen Stifts in den Motor. Das runde Ende bleibt außen."]
+      - plate: spik3r-073
+        text: ["Count from the motor socket end of the beam. Fit hole 2 over the blue pin and hole 10 over the axle.", "Tell fra enden av bjelken ved motorkontakten. Sett hull 2 på den blå pinnen og hull 10 på akslingen.", "Считайте от конца балки со стороны разъёма мотора. Наденьте второе отверстие на синий штифт, а десятое на ось.", "Zähle vom Balkenende an der Motorbuchse. Stecke Loch 2 auf den blauen Stift und Loch 10 auf die Achse."]
+      - plate: spik3r-074
+        text: ["Press the grey block into the last two holes by the socket.", "Trykk den grå klossen inn i de to siste hullene ved kontakten.", "Вставьте серый блок в два крайних отверстия у разъёма.", "Drücke den grauen Block in die beiden letzten Löcher bei der Buchse."]
+      - plate: spik3r-075
+        text: ["Push in two blue pins, short ends first.", "Trykk inn to blå tapper med kort ende først.", "Вставьте два синих штифта короткими концами вперёд.", "Drücke zwei blaue Stifte mit dem kurzen Ende zuerst hinein."]
+      - plate: spik3r-076
+        text: ["Push in two blue pins, short ends first.", "Trykk inn to blå tapper med kort ende først.", "Вставьте два синих штифта короткими концами вперёд.", "Drücke zwei blaue Stifte mit dem kurzen Ende zuerst hinein."]
+      - plate: spik3r-077
+        text: ["Slide the bush up to the beam.", "Skyv bøssingen inn til bjelken.", "Сдвиньте втулку до балки.", "Schiebe die Buchse an den Balken."]
+      - plate: spik3r-078
+        text: ["Push the bottom hole over the blue pin. Keep the cross hole at the top.", "Skyv det nederste hullet over den blå tappen. Hold krysshullet øverst.", "Наденьте нижнее отверстие на синий штифт. Крест должен быть сверху.", "Schiebe das untere Loch auf den blauen Stift. Halte das Kreuzloch oben."]
+      - plate: spik3r-079
+        text: ["Push the bottom hole over the blue pin. Keep the cross hole at the top.", "Skyv det nederste hullet over den blå tappen. Hold krysshullet øverst.", "Наденьте нижнее отверстие на синий штифт. Крест должен быть сверху.", "Schiebe das untere Loch auf den blauen Stift. Halte das Kreuzloch oben."]
+      - plate: spik3r-080
+        text: ["Push black pins into both middle holes.", "Trykk svarte tapper inn i begge midtre hull.", "Вставьте чёрные штифты в оба средних отверстия.", "Drücke schwarze Stifte in beide mittleren Löcher."]
+      - plate: spik3r-081
+        text: ["Find the short black link.", "Finn den korte svarte armen.", "Возьмите короткий чёрный рычаг.", "Nimm den kurzen schwarzen Hebel."]
+      - plate: spik3r-082
+        text: ["Push the tan axle through the cross hole up to the stud.", "Skyv den beige akselen gjennom krysshullet helt til knotten.", "Проденьте бежевую ось в крест до выступа.", "Schiebe die beige Achse bis zur Noppe durch das Kreuzloch."]
+      - plate: spik3r-083
+        text: ["Slide the red block along the axle. Keep the pin holes below it.", "Skyv den røde klossen inn på akselen. Hold de runde hullene under den.", "Наденьте красный блок на ось. Круглые отверстия должны быть внизу.", "Schiebe den roten Block auf die Achse. Halte die runden Löcher unten."]
+      - plate: spik3r-084
+        text: ["Slide the red block along the axle. Keep the pin holes below it.", "Skyv den røde klossen inn på akselen. Hold de runde hullene under den.", "Наденьте красный блок на ось. Круглые отверстия должны быть внизу.", "Schiebe den roten Block auf die Achse. Halte die runden Löcher unten."]
+      - plate: spik3r-085
+        text: ["Push the black pins into the middle holes.", "Trykk de svarte tappene inn i de midtre hullene.", "Вставьте чёрные штифты в средние отверстия.", "Drücke die schwarzen Stifte in die mittleren Löcher."]
+      - plate: spik3r-086
+        text: ["Press the red blocks onto the blue pins. Point the black link towards the hub.", "Trykk de røde klossene på de blå tappene. Vend den svarte armen mot navet.", "Наденьте красные блоки на синие штифты. Направьте чёрный рычаг к втулке.", "Drücke die roten Blöcke auf die blauen Stifte. Richte den schwarzen Hebel zur Nabe."]
+      - plate: spik3r-087
+        text: ["Insert the grey axle. Leave two holes of length outside.", "Sett inn den grå akselen. La den stikke ut to hull.", "Вставьте серую ось. Снаружи оставьте длину двух отверстий.", "Schiebe die graue Achse ein. Lass sie zwei Löcher weit herausragen."]
+      - plate: spik3r-088
+        text: ["Slide the bent beam up to the long beam.", "Skyv den bøyde bjelken inn til den lange.", "Сдвиньте изогнутую балку до длинной.", "Schiebe den gebogenen Balken an den langen."]
+      - plate: spik3r-089
+        text: ["Add a black pin beside the other two.", "Sett inn en svart tapp ved siden av de to andre.", "Вставьте чёрный штифт рядом с двумя другими.", "Setze einen schwarzen Stift neben die beiden anderen."]
+      - plate: spik3r-090
+        text: ["Press the short beam onto all three pins.", "Trykk den korte bjelken på alle tre tappene.", "Наденьте короткую балку на все три штифта.", "Drücke den kurzen Balken auf alle drei Stifte."]
+      - plate: spik3r-091
+        text: ["Cover the axle and pins with the 5-hole beam.", "Sett bjelken med 5 hull over akselen og tappene.", "Наденьте балку на 5 отверстий на ось и штифты.", "Stecke den Balken mit 5 Löchern auf Achse und Stifte."]
+      - plate: spik3r-092
+        text: ["Slide the long beam onto the axle and three pins. Let the long end reach forwards.", "Skyv den lange bjelken på akselen og tre tapper. La den lange enden gå framover.", "Наденьте длинную балку на ось и три штифта. Направьте длинный конец вперёд.", "Schiebe den langen Balken auf die Achse und drei Stifte. Richte das lange Ende nach vorn."]
+      - plate: spik3r-093
+        text: ["Turn the medium motor so the cross hole faces you.", "Snu den mellomstore motoren med krysshullet mot deg.", "Поверните средний мотор крестом к себе.", "Drehe den mittleren Motor mit dem Kreuzloch zu dir."]
+      - plate: spik3r-094
+        text: ["Push two black pins in beside the shaft.", "Sett inn to svarte tapper ved akselen.", "Вставьте два чёрных штифта рядом с валом.", "Stecke zwei schwarze Stifte neben die Welle."]
+      - plate: spik3r-095
+        text: ["Press the T beam onto both pins. Point the stem towards the socket.", "Trykk T-bjelken på begge tappene. Vend stammen mot kontakten.", "Наденьте Т-образную балку на оба штифта. Направьте ножку к разъёму.", "Drücke den T-Balken auf beide Stifte. Richte den Schaft zur Buchse."]
+      - plate: spik3r-096
+        text: ["Push two black pins in beside the shaft.", "Sett inn to svarte tapper ved akselen.", "Вставьте два чёрных штифта рядом с валом.", "Stecke zwei schwarze Stifte neben die Welle."]
+      - plate: spik3r-097
+        text: ["Press the T beam onto both pins. Point the stem towards the socket.", "Trykk T-bjelken på begge tappene. Vend stammen mot kontakten.", "Наденьте Т-образную балку на оба штифта. Направьте ножку к разъёму.", "Drücke den T-Balken auf beide Stifte. Richte den Schaft zur Buchse."]
+      - plate: spik3r-098
+        text: ["Press the grey block onto the T beam.", "Trykk den grå klossen på T-bjelken.", "Прижмите серый блок к балке.", "Drücke den grauen Block auf den T-Balken."]
+      - plate: spik3r-099
+        text: ["Insert the long end through the block and the beam.", "Stikk den lange enden gjennom klossen og bjelken.", "Проденьте длинный конец через блок и балку.", "Schiebe das lange Ende durch Block und Balken."]
+      - plate: spik3r-100
+        text: ["Press the grey block onto the T beam.", "Trykk den grå klossen på T-bjelken.", "Прижмите серый блок к балке.", "Drücke den grauen Block auf den T-Balken."]
+      - plate: spik3r-101
+        text: ["Insert the long end through the block and the beam.", "Stikk den lange enden gjennom klossen og bjelken.", "Проденьте длинный конец через блок и балку.", "Schiebe das lange Ende durch Block und Balken."]
+      - plate: spik3r-102
+        text: ["Plug a 35 cm cable into the medium motor. Keep its free plug for A.", "Sett en kabel på 35 cm i den mellomstore motoren. La den ledige pluggen være til A.", "Подключите кабель 35 см к среднему мотору. Свободный штекер пойдёт в A.", "Stecke ein 35 cm langes Kabel in den mittleren Motor. Lasse das freie Ende für A."]
+      - plate: spik3r-103
+        text: ["Press the motor onto the front of the long beam. Lead the cable over the large motor.", "Trykk motoren på den lange bjelken foran. Før kabelen over den store motoren.", "Прижмите мотор к передней части длинной балки. Проведите кабель над большим мотором.", "Drücke den Motor vorn an den langen Balken. Führe das Kabel über den großen Motor."]
+      - plate: spik3r-104
+        text: ["Insert the short end of the stop axle into the red hub.", "Stikk den korte enden av stoppakselen inn i det røde navet.", "Вставьте короткий конец оси с упором в красную втулку.", "Stecke das kurze Ende der Achse mit Anschlag in die rote Nabe."]
+      - plate: spik3r-105
+        text: ["Push the axle end of the blue pin into the motor. Leave the round end outside.", "Trykk akselenden av den blå pinnen inn i motoren. La den runde enden stikke ut.", "Вставьте синий штифт концом с осью в мотор. Круглый конец оставьте снаружи.", "Drücke das Achsende des blauen Stifts in den Motor. Das runde Ende bleibt außen."]
+      - plate: spik3r-106
+        text: ["Count from the motor socket end of the beam. Fit hole 2 over the blue pin and hole 10 over the axle.", "Tell fra enden av bjelken ved motorkontakten. Sett hull 2 på den blå pinnen og hull 10 på akslingen.", "Считайте от конца балки со стороны разъёма мотора. Наденьте второе отверстие на синий штифт, а десятое на ось.", "Zähle vom Balkenende an der Motorbuchse. Stecke Loch 2 auf den blauen Stift und Loch 10 auf die Achse."]
+      - plate: spik3r-107
+        text: ["Press the grey block into the last two holes by the socket.", "Trykk den grå klossen inn i de to siste hullene ved kontakten.", "Вставьте серый блок в два крайних отверстия у разъёма.", "Drücke den grauen Block in die beiden letzten Löcher bei der Buchse."]
+      - plate: spik3r-108
+        text: ["Push in two blue pins, short ends first.", "Trykk inn to blå tapper med kort ende først.", "Вставьте два синих штифта короткими концами вперёд.", "Drücke zwei blaue Stifte mit dem kurzen Ende zuerst hinein."]
+      - plate: spik3r-109
+        text: ["Push in two blue pins, short ends first.", "Trykk inn to blå tapper med kort ende først.", "Вставьте два синих штифта короткими концами вперёд.", "Drücke zwei blaue Stifte mit dem kurzen Ende zuerst hinein."]
+      - plate: spik3r-110
+        text: ["Slide the bush up to the beam.", "Skyv bøssingen inn til bjelken.", "Сдвиньте втулку до балки.", "Schiebe die Buchse an den Balken."]
+      - plate: spik3r-111
+        text: ["Find the short black link.", "Finn den korte svarte armen.", "Возьмите короткий чёрный рычаг.", "Nimm den kurzen schwarzen Hebel."]
+      - plate: spik3r-112
+        text: ["Push the tan axle through the cross hole up to the stud.", "Skyv den beige akselen gjennom krysshullet helt til knotten.", "Проденьте бежевую ось в крест до выступа.", "Schiebe die beige Achse bis zur Noppe durch das Kreuzloch."]
+      - plate: spik3r-113
+        text: ["Slide the red block along the axle. Keep the pin holes below it.", "Skyv den røde klossen inn på akselen. Hold de runde hullene under den.", "Наденьте красный блок на ось. Круглые отверстия должны быть внизу.", "Schiebe den roten Block auf die Achse. Halte die runden Löcher unten."]
+      - plate: spik3r-114
+        text: ["Slide the red block along the axle. Keep the pin holes below it.", "Skyv den røde klossen inn på akselen. Hold de runde hullene under den.", "Наденьте красный блок на ось. Круглые отверстия должны быть внизу.", "Schiebe den roten Block auf die Achse. Halte die runden Löcher unten."]
+      - plate: spik3r-115
+        text: ["Push the black pins into the middle holes.", "Trykk de svarte tappene inn i de midtre hullene.", "Вставьте чёрные штифты в средние отверстия.", "Drücke die schwarzen Stifte in die mittleren Löcher."]
+      - plate: spik3r-116
+        text: ["Press the red blocks onto the blue pins. Point the black link towards the hub.", "Trykk de røde klossene på de blå tappene. Vend den svarte armen mot navet.", "Наденьте красные блоки на синие штифты. Направьте чёрный рычаг к втулке.", "Drücke die roten Blöcke auf die blauen Stifte. Richte den schwarzen Hebel zur Nabe."]
+      - plate: spik3r-117
+        text: ["Insert the grey axle. Leave two holes of length outside.", "Sett inn den grå akselen. La den stikke ut to hull.", "Вставьте серую ось. Снаружи оставьте длину двух отверстий.", "Schiebe die graue Achse ein. Lass sie zwei Löcher weit herausragen."]
+      - plate: spik3r-118
+        text: ["Slide the bent beam up to the long beam.", "Skyv den bøyde bjelken inn til den lange.", "Сдвиньте изогнутую балку до длинной.", "Schiebe den gebogenen Balken an den langen."]
+      - plate: spik3r-119
+        text: ["Add a black pin beside the other two.", "Sett inn en svart tapp ved siden av de to andre.", "Вставьте чёрный штифт рядом с двумя другими.", "Setze einen schwarzen Stift neben die beiden anderen."]
+      - plate: spik3r-120
+        text: ["Press the short beam onto all three pins.", "Trykk den korte bjelken på alle tre tappene.", "Наденьте короткую балку на все три штифта.", "Drücke den kurzen Balken auf alle drei Stifte."]
+      - plate: spik3r-121
+        text: ["Cover the axle and pins with the 5-hole beam.", "Sett bjelken med 5 hull over akselen og tappene.", "Наденьте балку на 5 отверстий на ось и штифты.", "Stecke den Balken mit 5 Löchern auf Achse und Stifte."]
+      - plate: spik3r-122
+        text: ["Push the bottom hole over the blue pin. Keep the cross hole at the top.", "Skyv det nederste hullet over den blå tappen. Hold krysshullet øverst.", "Наденьте нижнее отверстие на синий штифт. Крест должен быть сверху.", "Schiebe das untere Loch auf den blauen Stift. Halte das Kreuzloch oben."]
+      - plate: spik3r-123
+        text: ["Push the bottom hole over the blue pin. Keep the cross hole at the top.", "Skyv det nederste hullet over den blå tappen. Hold krysshullet øverst.", "Наденьте нижнее отверстие на синий штифт. Крест должен быть сверху.", "Schiebe das untere Loch auf den blauen Stift. Halte das Kreuzloch oben."]
+      - plate: spik3r-124
+        text: ["Push black pins into both middle holes.", "Trykk svarte tapper inn i begge midtre hull.", "Вставьте чёрные штифты в оба средних отверстия.", "Drücke schwarze Stifte in beide mittleren Löcher."]
+      - plate: spik3r-125
+        text: ["Take a grey pulley.", "Ta et grått remhjul.", "Возьмите серый шкив.", "Nimm eine graue Riemenscheibe."]
+      - plate: spik3r-126
+        text: ["Stretch a tyre into the groove all the way round.", "Strekk dekket rundt hele sporet.", "Натяните шину по всей канавке.", "Ziehe den Reifen rundum in die Rille."]
+      - plate: spik3r-127
+        text: ["Push the round end into a rim hole. Leave the next hole free for the axle.", "Stikk den runde enden i et hull langs kanten. La neste hull stå ledig til akselen.", "Вставьте круглый конец в отверстие у обода. Оставьте соседнее отверстие для оси.", "Stecke das runde Ende in ein Loch am Rand. Lass das nächste Loch für die Achse frei."]
+      - plate: spik3r-128
+        text: ["Slide the next round hole onto the axle. The blue pin fits beside the yellow bush.", "Skyv det neste runde hullet på akselen. Den blå tappen passer ved den gule bøssingen.", "Наденьте на ось соседнее круглое отверстие. Синий штифт встанет рядом с жёлтой втулкой.", "Schiebe das nächste runde Loch auf die Achse. Der blaue Stift passt neben die gelbe Buchse."]
+      - plate: spik3r-129
+        text: ["Slide the 15-hole beam onto both motors. Keep the cable above them.", "Skyv bjelken med 15 hull på begge motorene. Hold kabelen over dem.", "Наденьте балку на 15 отверстий на оба мотора. Оставьте кабель над ними.", "Schiebe den Balken mit 15 Löchern auf beide Motoren. Halte das Kabel darüber."]
+      - plate: spik3r-130
+        text: ["Push the L beam onto the two black pins only. Point the short arm up and leave the axle below free.", "Trykk L-bjelken på de to svarte pinnene. Vend den korte armen opp og la akslingen nedenfor være fri.", "Наденьте уголок только на два чёрных штифта коротким плечом вверх. Оставьте ось под ним свободной.", "Drücke den Winkel nur auf die beiden schwarzen Stifte. Der kurze Arm zeigt nach oben. Lass die Achse darunter frei."]
+      - plate: spik3r-131
+        text: ["Push the L beam onto the two black pins only. Point the short arm up and leave the axle below free.", "Trykk L-bjelken på de to svarte pinnene. Vend den korte armen opp og la akslingen nedenfor være fri.", "Наденьте уголок только на два чёрных штифта коротким плечом вверх. Оставьте ось под ним свободной.", "Drücke den Winkel nur auf die beiden schwarzen Stifte. Der kurze Arm zeigt nach oben. Lass die Achse darunter frei."]
+      - plate: spik3r-132
+        text: ["Turn the base over. Press two pins into the grey blocks.", "Snu understellet. Trykk to tapper inn i de grå klossene.", "Переверните основание. Вставьте два штифта в серые блоки.", "Drehe das Fahrgestell um. Drücke zwei Stifte in die grauen Blöcke."]
+      - plate: spik3r-133
+        text: ["Press the 9-hole beam onto the pins. Leave one hole free at each end.", "Trykk bjelken med 9 hull på tappene. La ett hull stå fritt i hver ende.", "Наденьте балку на 9 отверстий на штифты. Оставьте по свободному отверстию на концах.", "Drücke den Balken mit 9 Löchern auf die Stifte. Lass an jedem Ende ein Loch frei."]
+      - plate: spik3r-134
+        text: ["Take a 5-hole beam for the next pivot.", "Ta en bjelke med 5 hull til neste ledd.", "Возьмите балку на 5 отверстий для шарнира.", "Nimm einen Balken mit 5 Löchern für das nächste Gelenk."]
+      - plate: spik3r-135
+        text: ["Insert the short end of the tan pin at one end.", "Sett den korte enden av den beige tappen i endehullet.", "Вставьте короткий конец бежевого штифта в крайнее отверстие.", "Stecke das kurze Ende des beigen Stifts ins Endloch."]
+      - plate: spik3r-136
+        text: ["Fit the double pin at the other end.", "Sett dobbelttappen i den andre enden.", "Вставьте двойной штифт с другого конца.", "Stecke den Doppelstift ans andere Ende."]
+      - plate: spik3r-137
+        text: ["Push the tan pin through the grey block from below.", "Skyv den beige tappen gjennom den grå klossen nedenfra.", "Проденьте бежевый штифт через серый блок снизу.", "Schiebe den beigen Stift von unten durch den grauen Block."]
+      - plate: spik3r-138
+        text: ["Take a 5-hole beam for the next pivot.", "Ta en bjelke med 5 hull til neste ledd.", "Возьмите балку на 5 отверстий для шарнира.", "Nimm einen Balken mit 5 Löchern für das nächste Gelenk."]
+      - plate: spik3r-139
+        text: ["Insert the short end of the tan pin at one end.", "Sett den korte enden av den beige tappen i endehullet.", "Вставьте короткий конец бежевого штифта в крайнее отверстие.", "Stecke das kurze Ende des beigen Stifts ins Endloch."]
+      - plate: spik3r-140
+        text: ["Fit the double pin at the other end.", "Sett dobbelttappen i den andre enden.", "Вставьте двойной штифт с другого конца.", "Stecke den Doppelstift ans andere Ende."]
+      - plate: spik3r-141
+        text: ["Push the tan pin through the grey block from below.", "Skyv den beige tappen gjennom den grå klossen nedenfra.", "Проденьте бежевый штифт через серый блок снизу.", "Schiebe den beigen Stift von unten durch den grauen Block."]
+      - plate: spik3r-142
+        text: ["Take a 5-hole beam for the next pivot.", "Ta en bjelke med 5 hull til neste ledd.", "Возьмите балку на 5 отверстий для шарнира.", "Nimm einen Balken mit 5 Löchern für das nächste Gelenk."]
+      - plate: spik3r-143
+        text: ["Insert the short end of the tan pin at one end.", "Sett den korte enden av den beige tappen i endehullet.", "Вставьте короткий конец бежевого штифта в крайнее отверстие.", "Stecke das kurze Ende des beigen Stifts ins Endloch."]
+      - plate: spik3r-144
+        text: ["Fit the double pin at the other end.", "Sett dobbelttappen i den andre enden.", "Вставьте двойной штифт с другого конца.", "Stecke den Doppelstift ans andere Ende."]
+      - plate: spik3r-145
+        text: ["Push the tan pin through the grey block from below.", "Skyv den beige tappen gjennom den grå klossen nedenfra.", "Проденьте бежевый штифт через серый блок снизу.", "Schiebe den beigen Stift von unten durch den grauen Block."]
+      - plate: spik3r-146
+        text: ["Take a 5-hole beam for the next pivot.", "Ta en bjelke med 5 hull til neste ledd.", "Возьмите балку на 5 отверстий для шарнира.", "Nimm einen Balken mit 5 Löchern für das nächste Gelenk."]
+      - plate: spik3r-147
+        text: ["Insert the short end of the tan pin at one end.", "Sett den korte enden av den beige tappen i endehullet.", "Вставьте короткий конец бежевого штифта в крайнее отверстие.", "Stecke das kurze Ende des beigen Stifts ins Endloch."]
+      - plate: spik3r-148
+        text: ["Fit the double pin at the other end.", "Sett dobbelttappen i den andre enden.", "Вставьте двойной штифт с другого конца.", "Stecke den Doppelstift ans andere Ende."]
+      - plate: spik3r-149
+        text: ["Push the tan pin through the grey block from below.", "Skyv den beige tappen gjennom den grå klossen nedenfra.", "Проденьте бежевый штифт через серый блок снизу.", "Schiebe den beigen Stift von unten durch den grauen Block."]
+      - plate: spik3r-150
+        text: ["Take a 7-hole beam for the top of this pivot.", "Ta en bjelke med 7 hull til toppen av leddet.", "Возьмите балку на 7 отверстий для верха шарнира.", "Nimm einen Balken mit 7 Löchern für die Oberseite des Gelenks."]
+      - plate: spik3r-151
+        text: ["Fit two black pins at one end.", "Sett to svarte tapper i den ene enden.", "Вставьте два чёрных штифта с одного конца.", "Stecke zwei schwarze Stifte an ein Ende."]
+      - plate: spik3r-152
+        text: ["Press the red block onto both pins. Point its cross hole inwards.", "Trykk den røde klossen på begge tappene. Vend krysshullet innover.", "Наденьте красный блок на оба штифта. Направьте крест к середине.", "Drücke den roten Block auf beide Stifte. Richte das Kreuzloch zur Mitte."]
+      - plate: spik3r-153
+        text: ["Push the ball pin into the third hole from the free end.", "Trykk kuletappen inn i det tredje hullet fra den frie enden.", "Вставьте шаровой штифт в третье отверстие от свободного конца.", "Drücke den Kugelstift ins dritte Loch vom freien Ende."]
+      - plate: spik3r-154
+        text: ["Press the beam onto the three pins from above. The ball sits towards the motor.", "Trykk bjelken på de tre tappene ovenfra. Kulen sitter mot motoren.", "Наденьте балку на три штифта сверху. Шарик ближе к мотору.", "Drücke den Balken von oben auf die drei Stifte. Die Kugel liegt näher am Motor."]
+      - plate: spik3r-155
+        text: ["Take a 7-hole beam for the top of this pivot.", "Ta en bjelke med 7 hull til toppen av leddet.", "Возьмите балку на 7 отверстий для верха шарнира.", "Nimm einen Balken mit 7 Löchern für die Oberseite des Gelenks."]
+      - plate: spik3r-156
+        text: ["Fit two black pins at one end.", "Sett to svarte tapper i den ene enden.", "Вставьте два чёрных штифта с одного конца.", "Stecke zwei schwarze Stifte an ein Ende."]
+      - plate: spik3r-157
+        text: ["Press the red block onto both pins. Point its cross hole inwards.", "Trykk den røde klossen på begge tappene. Vend krysshullet innover.", "Наденьте красный блок на оба штифта. Направьте крест к середине.", "Drücke den roten Block auf beide Stifte. Richte das Kreuzloch zur Mitte."]
+      - plate: spik3r-158
+        text: ["Push the ball pin into the third hole from the free end.", "Trykk kuletappen inn i det tredje hullet fra den frie enden.", "Вставьте шаровой штифт в третье отверстие от свободного конца.", "Drücke den Kugelstift ins dritte Loch vom freien Ende."]
+      - plate: spik3r-159
+        text: ["Press the beam onto the three pins from above. The ball sits towards the motor.", "Trykk bjelken på de tre tappene ovenfra. Kulen sitter mot motoren.", "Наденьте балку на три штифта сверху. Шарик ближе к мотору.", "Drücke den Balken von oben auf die drei Stifte. Die Kugel liegt näher am Motor."]
+      - plate: spik3r-160
+        text: ["Take a 7-hole beam for the top of this pivot.", "Ta en bjelke med 7 hull til toppen av leddet.", "Возьмите балку на 7 отверстий для верха шарнира.", "Nimm einen Balken mit 7 Löchern für die Oberseite des Gelenks."]
+      - plate: spik3r-161
+        text: ["Fit two black pins at one end.", "Sett to svarte tapper i den ene enden.", "Вставьте два чёрных штифта с одного конца.", "Stecke zwei schwarze Stifte an ein Ende."]
+      - plate: spik3r-162
+        text: ["Press the red block onto both pins. Point its cross hole inwards.", "Trykk den røde klossen på begge tappene. Vend krysshullet innover.", "Наденьте красный блок на оба штифта. Направьте крест к середине.", "Drücke den roten Block auf beide Stifte. Richte das Kreuzloch zur Mitte."]
+      - plate: spik3r-163
+        text: ["Push the ball pin into the third hole from the free end.", "Trykk kuletappen inn i det tredje hullet fra den frie enden.", "Вставьте шаровой штифт в третье отверстие от свободного конца.", "Drücke den Kugelstift ins dritte Loch vom freien Ende."]
+      - plate: spik3r-164
+        text: ["Press the beam onto the three pins from above. The ball sits towards the motor.", "Trykk bjelken på de tre tappene ovenfra. Kulen sitter mot motoren.", "Наденьте балку на три штифта сверху. Шарик ближе к мотору.", "Drücke den Balken von oben auf die drei Stifte. Die Kugel liegt näher am Motor."]
+      - plate: spik3r-165
+        text: ["Take a 7-hole beam for the top of this pivot.", "Ta en bjelke med 7 hull til toppen av leddet.", "Возьмите балку на 7 отверстий для верха шарнира.", "Nimm einen Balken mit 7 Löchern für die Oberseite des Gelenks."]
+      - plate: spik3r-166
+        text: ["Fit two black pins at one end.", "Sett to svarte tapper i den ene enden.", "Вставьте два чёрных штифта с одного конца.", "Stecke zwei schwarze Stifte an ein Ende."]
+      - plate: spik3r-167
+        text: ["Press the red block onto both pins. Point its cross hole inwards.", "Trykk den røde klossen på begge tappene. Vend krysshullet innover.", "Наденьте красный блок на оба штифта. Направьте крест к середине.", "Drücke den roten Block auf beide Stifte. Richte das Kreuzloch zur Mitte."]
+      - plate: spik3r-168
+        text: ["Push the ball pin into the third hole from the free end.", "Trykk kuletappen inn i det tredje hullet fra den frie enden.", "Вставьте шаровой штифт в третье отверстие от свободного конца.", "Drücke den Kugelstift ins dritte Loch vom freien Ende."]
+      - plate: spik3r-169
+        text: ["Press the beam onto the three pins from above. The ball sits towards the motor.", "Trykk bjelken på de tre tappene ovenfra. Kulen sitter mot motoren.", "Наденьте балку на три штифта сверху. Шарик ближе к мотору.", "Drücke den Balken von oben auf die drei Stifte. Die Kugel liegt näher am Motor."]
+      - plate: spik3r-170
+        text: ["Take a grey pulley.", "Ta et grått remhjul.", "Возьмите серый шкив.", "Nimm eine graue Riemenscheibe."]
+      - plate: spik3r-171
+        text: ["Stretch a tyre into the groove all the way round.", "Strekk dekket rundt hele sporet.", "Натяните шину по всей канавке.", "Ziehe den Reifen rundum in die Rille."]
+      - plate: spik3r-172
+        text: ["Slide the centre of the pulley up to the beam.", "Skyv midten av remhjulet inn til bjelken.", "Наденьте шкив центральным отверстием и сдвиньте до балки.", "Schiebe die Riemenscheibe mit dem Mittelloch bis an den Balken."]
+      - plate: spik3r-173
+        text: ["Turn the axle until the round hole points straight up.", "Drei akselen til det runde hullet peker rett opp.", "Поверните ось так, чтобы круглое отверстие оказалось точно сверху.", "Drehe die Achse, bis das runde Loch genau oben steht."]
+      - plate: spik3r-174
+        text: ["Take a grey pulley.", "Ta et grått remhjul.", "Возьмите серый шкив.", "Nimm eine graue Riemenscheibe."]
+      - plate: spik3r-175
+        text: ["Stretch a tyre into the groove all the way round.", "Strekk dekket rundt hele sporet.", "Натяните шину по всей канавке.", "Ziehe den Reifen rundum in die Rille."]
+      - plate: spik3r-176
+        text: ["Slide the centre of the pulley up to the beam.", "Skyv midten av remhjulet inn til bjelken.", "Наденьте шкив центральным отверстием и сдвиньте до балки.", "Schiebe die Riemenscheibe mit dem Mittelloch bis an den Balken."]
+      - plate: spik3r-177
+        text: ["Point this round hole straight down. The two cranks must be opposite.", "Vend dette runde hullet rett ned. De to veivene skal stå motsatt.", "Направьте это круглое отверстие вниз. Кривошипы должны стоять напротив друг друга.", "Richte dieses runde Loch senkrecht nach unten. Die Kurbeln müssen entgegengesetzt stehen."]
+  - title: ["Legs", "Bein", "Ноги", "Beine"]
+    steps:
+      - plate: spik3r-178
+        text: ["Take a small L beam.", "Ta en liten L-bjelke.", "Возьмите маленькую Г-образную балку.", "Nimm einen kleinen L-Balken."]
+      - plate: spik3r-179
+        text: ["Insert two long blue pins, short ends first.", "Sett inn to lange blå tapper med kort ende først.", "Вставьте два длинных синих штифта короткими концами вперёд.", "Stecke zwei lange blaue Stifte mit dem kurzen Ende zuerst ein."]
+      - plate: spik3r-180
+        text: ["Press the bent beam over both pins.", "Trykk den bøyde bjelken over begge tappene.", "Наденьте изогнутую балку на оба штифта.", "Drücke den gebogenen Balken auf beide Stifte."]
+      - plate: spik3r-181
+        text: ["Centre the axle at the tip. Insert the long end of the blue pin beside it.", "Sentrer akselen i spissen. Sett inn den lange enden av den blå tappen ved siden av.", "Выровняйте ось по центру крайнего отверстия. Рядом вставьте синий штифт длинным концом вперёд.", "Richte die Achse an der Spitze mittig aus. Stecke das lange Ende des blauen Stifts daneben."]
+      - plate: spik3r-182
+        text: ["Fit the other L beam to the two pins.", "Sett den andre L-bjelken på de to tappene.", "Наденьте другую Г-образную балку на два штифта.", "Setze den zweiten L-Balken auf die beiden Stifte."]
+      - plate: spik3r-183
+        text: ["Point the long beam away from the axle. Fit its end on the grey axle and blue pin.", "Vend den lange bjelken bort fra akselen. Fest enden på den grå akselen og den blå tappen.", "Направьте длинную балку от оси. Наденьте конец на серую ось и синий штифт.", "Richte den langen Balken von der Achse weg. Stecke sein Ende auf die graue Achse und den blauen Stift."]
+      - plate: spik3r-184
+        text: ["Push the axle through the tip. Leave two holes of length towards the open side.", "Skyv akselen gjennom spissen. La to hull stikke ut mot den åpne siden.", "Проденьте ось сквозь конец балки. Со свободной стороны оставьте длину двух отверстий.", "Schiebe die Achse durch die Spitze. Lass sie zur offenen Seite zwei Löcher weit herausragen."]
+      - plate: spik3r-185
+        text: ["Take the red blade holder.", "Ta den røde bladholderen.", "Возьмите красный держатель лезвия.", "Nimm den roten Klingenhalter."]
+      - plate: spik3r-186
+        text: ["Insert the blue pin, axle end first.", "Stikk inn den blå tappen med akselenden først.", "Вставьте синий штифт крестом вперёд.", "Stecke den blauen Stift mit dem Achsende zuerst ein."]
+      - plate: spik3r-187
+        text: ["Press the round hole of the grey connector onto the blue pin.", "Trykk det runde hullet i den grå koblingen på den blå tappen.", "Наденьте серый соединитель круглым отверстием на синий штифт.", "Drücke das runde Loch des grauen Verbinders auf den blauen Stift."]
+      - plate: spik3r-188
+        text: ["Press the blade into the red holder.", "Trykk bladet inn i den røde holderen.", "Вставьте лезвие в красный держатель.", "Drücke die Klinge in den roten Halter."]
+      - plate: spik3r-189
+        text: ["Line up the grey connector and the axle. Press the blade unit onto the beam.", "Rett inn den grå koblingen og akselen. Trykk bladet med holderen på bjelken.", "Совместите серый соединитель и ось. Прижмите держатель с лезвием к балке.", "Richte den grauen Verbinder und die Achse aus. Drücke die Klinge mit Halter auf den Balken."]
+      - plate: spik3r-190
+        text: ["Slide the matching beam over all the ends.", "Skyv den andre bjelken over alle endene.", "Наденьте такую же балку на все концы.", "Schiebe den zweiten Balken auf alle Enden."]
+      - plate: spik3r-191
+        text: ["Lower the leg from above. Align its pivot holes with the short black link at the rear. Support the leg until the crossbar is on.", "Senk beinet ovenfra. Rett inn leddhullene mot den korte svarte koblingen bak. Støtt beinet til tverrbjelken er på plass.", "Опустите ногу сверху. Совместите отверстия шарнира с отверстием короткой чёрной тяги сзади. Придерживайте ногу до установки поперечины.", "Senke das Bein von oben ab. Richte die Gelenklöcher am kurzen schwarzen Verbinder hinten aus. Stütze das Bein bis zum Einbau des Querbalkens."]
+      - plate: spik3r-192
+        text: ["Hold one red bush against each side of the pivot. The rear bush goes between the leg and the black link.", "Hold en rød hylse på hver side av leddet. Den bakre hylsen skal mellom beinet og den svarte koblingen.", "Приложите по красной втулке с каждой стороны шарнира. Задняя втулка должна оказаться между ногой и чёрной тягой.", "Halte je eine rote Buchse an beide Seiten des Gelenks. Die hintere Buchse gehört zwischen Bein und schwarzen Verbinder."]
+      - plate: spik3r-193
+        text: ["Feed the 7L axle from the rear through the black link, a bush, both leg beams and the other bush. Leave one hole sticking out at the front.", "Før 7L-akslingen inn bakfra gjennom den svarte koblingen, en hylse, begge beinbjelkene og den andre hylsen. La ett hull stikke ut foran.", "Проденьте ось 7L сзади через чёрную тягу, втулку, обе балки ноги и вторую втулку. Оставьте спереди одно деление оси.", "Schiebe die 7L-Achse von hinten durch den schwarzen Verbinder, eine Buchse, beide Beinbalken und die andere Buchse. Lass vorne eine Lochbreite herausragen."]
+      - plate: spik3r-194
+        text: ["Take a small L beam.", "Ta en liten L-bjelke.", "Возьмите маленькую Г-образную балку.", "Nimm einen kleinen L-Balken."]
+      - plate: spik3r-195
+        text: ["Insert two long blue pins, short ends first.", "Sett inn to lange blå tapper med kort ende først.", "Вставьте два длинных синих штифта короткими концами вперёд.", "Stecke zwei lange blaue Stifte mit dem kurzen Ende zuerst ein."]
+      - plate: spik3r-196
+        text: ["Press the bent beam over both pins.", "Trykk den bøyde bjelken over begge tappene.", "Наденьте изогнутую балку на оба штифта.", "Drücke den gebogenen Balken auf beide Stifte."]
+      - plate: spik3r-197
+        text: ["Centre the axle at the tip. Insert the long end of the blue pin beside it.", "Sentrer akselen i spissen. Sett inn den lange enden av den blå tappen ved siden av.", "Выровняйте ось по центру крайнего отверстия. Рядом вставьте синий штифт длинным концом вперёд.", "Richte die Achse an der Spitze mittig aus. Stecke das lange Ende des blauen Stifts daneben."]
+      - plate: spik3r-198
+        text: ["Fit the other L beam to the two pins.", "Sett den andre L-bjelken på de to tappene.", "Наденьте другую Г-образную балку на два штифта.", "Setze den zweiten L-Balken auf die beiden Stifte."]
+      - plate: spik3r-199
+        text: ["Point the long beam away from the axle. Fit its end on the grey axle and blue pin.", "Vend den lange bjelken bort fra akselen. Fest enden på den grå akselen og den blå tappen.", "Направьте длинную балку от оси. Наденьте конец на серую ось и синий штифт.", "Richte den langen Balken von der Achse weg. Stecke sein Ende auf die graue Achse und den blauen Stift."]
+      - plate: spik3r-200
+        text: ["Push the axle through the tip. Leave two holes of length towards the open side.", "Skyv akselen gjennom spissen. La to hull stikke ut mot den åpne siden.", "Проденьте ось сквозь конец балки. Со свободной стороны оставьте длину двух отверстий.", "Schiebe die Achse durch die Spitze. Lass sie zur offenen Seite zwei Löcher weit herausragen."]
+      - plate: spik3r-201
+        text: ["Take the red blade holder.", "Ta den røde bladholderen.", "Возьмите красный держатель лезвия.", "Nimm den roten Klingenhalter."]
+      - plate: spik3r-202
+        text: ["Insert the blue pin, axle end first.", "Stikk inn den blå tappen med akselenden først.", "Вставьте синий штифт крестом вперёд.", "Stecke den blauen Stift mit dem Achsende zuerst ein."]
+      - plate: spik3r-203
+        text: ["Press the round hole of the grey connector onto the blue pin.", "Trykk det runde hullet i den grå koblingen på den blå tappen.", "Наденьте серый соединитель круглым отверстием на синий штифт.", "Drücke das runde Loch des grauen Verbinders auf den blauen Stift."]
+      - plate: spik3r-204
+        text: ["Press the blade into the red holder.", "Trykk bladet inn i den røde holderen.", "Вставьте лезвие в красный держатель.", "Drücke die Klinge in den roten Halter."]
+      - plate: spik3r-205
+        text: ["Line up the grey connector and the axle. Press the blade unit onto the beam.", "Rett inn den grå koblingen og akselen. Trykk bladet med holderen på bjelken.", "Совместите серый соединитель и ось. Прижмите держатель с лезвием к балке.", "Richte den grauen Verbinder und die Achse aus. Drücke die Klinge mit Halter auf den Balken."]
+      - plate: spik3r-206
+        text: ["Slide the matching beam over all the ends.", "Skyv den andre bjelken over alle endene.", "Наденьте такую же балку на все концы.", "Schiebe den zweiten Balken auf alle Enden."]
+      - plate: spik3r-207
+        text: ["Lower the leg from above. Align its pivot holes with the short black link at the rear. Support the leg until the crossbar is on.", "Senk beinet ovenfra. Rett inn leddhullene mot den korte svarte koblingen bak. Støtt beinet til tverrbjelken er på plass.", "Опустите ногу сверху. Совместите отверстия шарнира с отверстием короткой чёрной тяги сзади. Придерживайте ногу до установки поперечины.", "Senke das Bein von oben ab. Richte die Gelenklöcher am kurzen schwarzen Verbinder hinten aus. Stütze das Bein bis zum Einbau des Querbalkens."]
+      - plate: spik3r-208
+        text: ["Hold one red bush against each side of the pivot. The rear bush goes between the leg and the black link.", "Hold en rød hylse på hver side av leddet. Den bakre hylsen skal mellom beinet og den svarte koblingen.", "Приложите по красной втулке с каждой стороны шарнира. Задняя втулка должна оказаться между ногой и чёрной тягой.", "Halte je eine rote Buchse an beide Seiten des Gelenks. Die hintere Buchse gehört zwischen Bein und schwarzen Verbinder."]
+      - plate: spik3r-209
+        text: ["Feed the 7L axle from the rear through the black link, a bush, both leg beams and the other bush. Leave one hole sticking out at the front.", "Før 7L-akslingen inn bakfra gjennom den svarte koblingen, en hylse, begge beinbjelkene og den andre hylsen. La ett hull stikke ut foran.", "Проденьте ось 7L сзади через чёрную тягу, втулку, обе балки ноги и вторую втулку. Оставьте спереди одно деление оси.", "Schiebe die 7L-Achse von hinten durch den schwarzen Verbinder, eine Buchse, beide Beinbalken und die andere Buchse. Lass vorne eine Lochbreite herausragen."]
+      - plate: spik3r-210
+        text: ["Slide both grey axles back one hole towards the large motor. Keep the red bushes against the beams.", "Skyv begge grå akslene ett hull bakover mot den store motoren. Hold de røde bøssingene mot bjelkene.", "Сдвиньте обе серые оси на одно отверстие назад к большому мотору. Удерживайте красные втулки у балок.", "Schiebe beide grauen Achsen ein Loch nach hinten zum großen Motor. Halte die roten Buchsen an den Balken."]
+      - plate: spik3r-211
+        text: ["Lower the 9-hole crossbar between the red blocks. Keep the end holes level with both grey axles.", "Senk tverrbjelken med 9 hull mellom de røde klossene. Rett inn endehullene mot begge de grå akslene.", "Опустите поперечину на 9 отверстий между красными блоками. Совместите крайние отверстия с серыми осями.", "Senke den Querbalken mit 9 Löchern zwischen die roten Blöcke. Richte die Endlöcher an den grauen Achsen aus."]
+      - plate: spik3r-212
+        text: ["Push both grey axles forwards into the end holes of the crossbar. Stop when both tips are flush.", "Skyv begge grå akslene fram i tverrbjelkens endehull. Stopp når begge spissene ligger kant i kant med bjelken.", "Сдвиньте обе серые оси вперёд в крайние отверстия поперечины. Концы должны быть вровень с балкой.", "Schiebe beide grauen Achsen nach vorn in die Endlöcher des Querbalkens. Stoppe, wenn beide Enden bündig sind."]
+      - plate: spik3r-213
+        text: ["Take a dark grey stop axle.", "Ta en mørkegrå stoppaksel.", "Возьмите тёмно-серую ось с упором.", "Nimm eine dunkelgraue Achse mit Anschlag."]
+      - plate: spik3r-214
+        text: ["Slide the yellow half bush up to the stop.", "Skyv den gule halvbøssingen inn til stoppen.", "Сдвиньте жёлтую полувтулку до упора.", "Schiebe die gelbe Halbbuchse bis zum Anschlag."]
+      - plate: spik3r-215
+        text: ["Push the axle in from the front through the red blocks and crossbar.", "Skyv akselen inn forfra gjennom de røde klossene og tverrbjelken.", "Вставьте ось спереди через красные блоки и поперечину.", "Schiebe die Achse von vorn durch die roten Blöcke und den Querbalken."]
+      - plate: spik3r-216
+        text: ["Take a dark grey stop axle.", "Ta en mørkegrå stoppaksel.", "Возьмите тёмно-серую ось с упором.", "Nimm eine dunkelgraue Achse mit Anschlag."]
+      - plate: spik3r-217
+        text: ["Slide the yellow half bush up to the stop.", "Skyv den gule halvbøssingen inn til stoppen.", "Сдвиньте жёлтую полувтулку до упора.", "Schiebe die gelbe Halbbuchse bis zum Anschlag."]
+      - plate: spik3r-218
+        text: ["Push the axle in from the front through the red blocks and crossbar.", "Skyv akselen inn forfra gjennom de røde klossene og tverrbjelken.", "Вставьте ось спереди через красные блоки и поперечину.", "Schiebe die Achse von vorn durch die roten Blöcke und den Querbalken."]
+      - plate: spik3r-219
+        text: ["Take a large L beam.", "Ta en stor L-bjelke.", "Возьмите большую Г-образную балку.", "Nimm einen großen L-Balken."]
+      - plate: spik3r-220
+        text: ["Push two black pins into the last two holes of the long arm, farthest from the bend.", "Trykk to svarte pinner inn i de to ytterste hullene på den lange armen, lengst fra vinkelen.", "Вставьте два чёрных штифта в два крайних отверстия длинного плеча, дальше всего от угла.", "Drücke zwei schwarze Stifte in die beiden äußersten Löcher des langen Arms, am weitesten vom Knick entfernt."]
+      - plate: spik3r-221
+        text: ["Start the long end of the red pin in the top hole. Stop before it sticks through.", "Sett den lange enden av den røde tappen i det øverste hullet. Stopp før den stikker gjennom.", "Вставьте длинный конец красного штифта в верхнее отверстие. С другой стороны он пока не должен выступать.", "Stecke das lange Ende des roten Stifts ins obere Loch. Es soll noch nicht durchragen."]
+      - plate: spik3r-222
+        text: ["Press both black pins into the bent beam at the back.", "Trykk begge svarte tappene inn i den bøyde bjelken bak.", "Вставьте оба чёрных штифта в заднюю изогнутую балку.", "Drücke beide schwarzen Stifte in den hinteren gebogenen Balken."]
+      - plate: spik3r-223
+        text: ["Take a large L beam.", "Ta en stor L-bjelke.", "Возьмите большую Г-образную балку.", "Nimm einen großen L-Balken."]
+      - plate: spik3r-224
+        text: ["Push two black pins into the last two holes of the long arm, farthest from the bend.", "Trykk to svarte pinner inn i de to ytterste hullene på den lange armen, lengst fra vinkelen.", "Вставьте два чёрных штифта в два крайних отверстия длинного плеча, дальше всего от угла.", "Drücke zwei schwarze Stifte in die beiden äußersten Löcher des langen Arms, am weitesten vom Knick entfernt."]
+      - plate: spik3r-225
+        text: ["Start the long end of the red pin in the top hole. Stop before it sticks through.", "Sett den lange enden av den røde tappen i det øverste hullet. Stopp før den stikker gjennom.", "Вставьте длинный конец красного штифта в верхнее отверстие. С другой стороны он пока не должен выступать.", "Stecke das lange Ende des roten Stifts ins obere Loch. Es soll noch nicht durchragen."]
+      - plate: spik3r-226
+        text: ["Press both black pins into the bent beam at the back.", "Trykk begge svarte tappene inn i den bøyde bjelken bak.", "Вставьте оба чёрных штифта в заднюю изогнутую балку.", "Drücke beide schwarzen Stifte in den hinteren gebogenen Balken."]
+      - plate: spik3r-227
+        text: ["Take a bent beam for an outer leg.", "Ta en bøyd bjelke til et ytre bein.", "Возьмите изогнутую балку для крайней ноги.", "Nimm einen gebogenen Balken für ein äußeres Bein."]
+      - plate: spik3r-228
+        text: ["Count from the long end. Push the short end of the blue pin into hole 4. Leave two holes of axle sticking out on the pin side.", "Tell fra den lange enden. Skyv den korte enden av den blå pinnen inn i hull 4. La to hull av akslingen stikke ut på samme side som pinnen.", "Считайте от конца длинного плеча. Вставьте короткий конец синего штифта в четвёртое отверстие. Оставьте со стороны штифта два деления оси.", "Zähle vom langen Ende aus. Drücke das kurze Ende des blauen Stifts in Loch 4. Lass die Achse auf der Stiftseite zwei Lochbreiten herausragen."]
+      - plate: spik3r-229
+        text: ["Take the red blade holder.", "Ta den røde bladholderen.", "Возьмите красный держатель лезвия.", "Nimm den roten Klingenhalter."]
+      - plate: spik3r-230
+        text: ["Insert the blue pin, axle end first.", "Stikk inn den blå tappen med akselenden først.", "Вставьте синий штифт крестом вперёд.", "Stecke den blauen Stift mit dem Achsende zuerst ein."]
+      - plate: spik3r-231
+        text: ["Press the round hole of the grey connector onto the blue pin.", "Trykk det runde hullet i den grå koblingen på den blå tappen.", "Наденьте серый соединитель круглым отверстием на синий штифт.", "Drücke das runde Loch des grauen Verbinders auf den blauen Stift."]
+      - plate: spik3r-232
+        text: ["Press the blade into the red holder.", "Trykk bladet inn i den røde holderen.", "Вставьте лезвие в красный держатель.", "Drücke die Klinge in den roten Halter."]
+      - plate: spik3r-233
+        text: ["Line up the grey connector and the axle. Press the blade unit onto the beam.", "Rett inn den grå koblingen og akselen. Trykk bladet med holderen på bjelken.", "Совместите серый соединитель и ось. Прижмите держатель с лезвием к балке.", "Richte den grauen Verbinder und die Achse aus. Drücke die Klinge mit Halter auf den Balken."]
+      - plate: spik3r-234
+        text: ["Slide the matching beam over all the ends.", "Skyv den andre bjelken over alle endene.", "Наденьте такую же балку на все концы.", "Schiebe den zweiten Balken auf alle Enden."]
+      - plate: spik3r-235
+        text: ["Lower the leg over the red block. Align the second hole in each beam with the cross hole.", "Senk beinet over den røde klossen. Rett inn det andre hullet i hver bjelke mot krysshullet.", "Опустите ногу на красный блок. Совместите второе отверстие каждой балки с крестом.", "Senke das Bein über den roten Block. Richte das zweite Loch jedes Balkens am Kreuzloch aus."]
+      - plate: spik3r-236
+        text: ["Hold the leg in place. Centre the axle through both beams and the red block.", "Hold beinet på plass. Sentrer akselen gjennom begge bjelkene og den røde klossen.", "Придержите ногу. Вставьте ось в обе балки и красный блок поровну.", "Halte das Bein fest. Schiebe die Achse mittig durch beide Balken und den roten Block."]
+      - plate: spik3r-237
+        text: ["Take a bent beam for an outer leg.", "Ta en bøyd bjelke til et ytre bein.", "Возьмите изогнутую балку для крайней ноги.", "Nimm einen gebogenen Balken für ein äußeres Bein."]
+      - plate: spik3r-238
+        text: ["Count from the long end. Push the short end of the blue pin into hole 4. Leave two holes of axle sticking out on the pin side.", "Tell fra den lange enden. Skyv den korte enden av den blå pinnen inn i hull 4. La to hull av akslingen stikke ut på samme side som pinnen.", "Считайте от конца длинного плеча. Вставьте короткий конец синего штифта в четвёртое отверстие. Оставьте со стороны штифта два деления оси.", "Zähle vom langen Ende aus. Drücke das kurze Ende des blauen Stifts in Loch 4. Lass die Achse auf der Stiftseite zwei Lochbreiten herausragen."]
+      - plate: spik3r-239
+        text: ["Take the red blade holder.", "Ta den røde bladholderen.", "Возьмите красный держатель лезвия.", "Nimm den roten Klingenhalter."]
+      - plate: spik3r-240
+        text: ["Insert the blue pin, axle end first.", "Stikk inn den blå tappen med akselenden først.", "Вставьте синий штифт крестом вперёд.", "Stecke den blauen Stift mit dem Achsende zuerst ein."]
+      - plate: spik3r-241
+        text: ["Press the round hole of the grey connector onto the blue pin.", "Trykk det runde hullet i den grå koblingen på den blå tappen.", "Наденьте серый соединитель круглым отверстием на синий штифт.", "Drücke das runde Loch des grauen Verbinders auf den blauen Stift."]
+      - plate: spik3r-242
+        text: ["Press the blade into the red holder.", "Trykk bladet inn i den røde holderen.", "Вставьте лезвие в красный держатель.", "Drücke die Klinge in den roten Halter."]
+      - plate: spik3r-243
+        text: ["Line up the grey connector and the axle. Press the blade unit onto the beam.", "Rett inn den grå koblingen og akselen. Trykk bladet med holderen på bjelken.", "Совместите серый соединитель и ось. Прижмите держатель с лезвием к балке.", "Richte den grauen Verbinder und die Achse aus. Drücke die Klinge mit Halter auf den Balken."]
+      - plate: spik3r-244
+        text: ["Slide the matching beam over all the ends.", "Skyv den andre bjelken over alle endene.", "Наденьте такую же балку на все концы.", "Schiebe den zweiten Balken auf alle Enden."]
+      - plate: spik3r-245
+        text: ["Lower the leg over the red block. Align the second hole in each beam with the cross hole.", "Senk beinet over den røde klossen. Rett inn det andre hullet i hver bjelke mot krysshullet.", "Опустите ногу на красный блок. Совместите второе отверстие каждой балки с крестом.", "Senke das Bein über den roten Block. Richte das zweite Loch jedes Balkens am Kreuzloch aus."]
+      - plate: spik3r-246
+        text: ["Hold the leg in place. Centre the axle through both beams and the red block.", "Hold beinet på plass. Sentrer akselen gjennom begge bjelkene og den røde klossen.", "Придержите ногу. Вставьте ось в обе балки и красный блок поровну.", "Halte das Bein fest. Schiebe die Achse mittig durch beide Balken und den roten Block."]
+      - plate: spik3r-247
+        text: ["Take a bent beam for an outer leg.", "Ta en bøyd bjelke til et ytre bein.", "Возьмите изогнутую балку для крайней ноги.", "Nimm einen gebogenen Balken für ein äußeres Bein."]
+      - plate: spik3r-248
+        text: ["Count from the long end. Push the short end of the blue pin into hole 4. Leave two holes of axle sticking out on the pin side.", "Tell fra den lange enden. Skyv den korte enden av den blå pinnen inn i hull 4. La to hull av akslingen stikke ut på samme side som pinnen.", "Считайте от конца длинного плеча. Вставьте короткий конец синего штифта в четвёртое отверстие. Оставьте со стороны штифта два деления оси.", "Zähle vom langen Ende aus. Drücke das kurze Ende des blauen Stifts in Loch 4. Lass die Achse auf der Stiftseite zwei Lochbreiten herausragen."]
+      - plate: spik3r-249
+        text: ["Take the red blade holder.", "Ta den røde bladholderen.", "Возьмите красный держатель лезвия.", "Nimm den roten Klingenhalter."]
+      - plate: spik3r-250
+        text: ["Insert the blue pin, axle end first.", "Stikk inn den blå tappen med akselenden først.", "Вставьте синий штифт крестом вперёд.", "Stecke den blauen Stift mit dem Achsende zuerst ein."]
+      - plate: spik3r-251
+        text: ["Press the round hole of the grey connector onto the blue pin.", "Trykk det runde hullet i den grå koblingen på den blå tappen.", "Наденьте серый соединитель круглым отверстием на синий штифт.", "Drücke das runde Loch des grauen Verbinders auf den blauen Stift."]
+      - plate: spik3r-252
+        text: ["Press the blade into the red holder.", "Trykk bladet inn i den røde holderen.", "Вставьте лезвие в красный держатель.", "Drücke die Klinge in den roten Halter."]
+      - plate: spik3r-253
+        text: ["Line up the grey connector and the axle. Press the blade unit onto the beam.", "Rett inn den grå koblingen og akselen. Trykk bladet med holderen på bjelken.", "Совместите серый соединитель и ось. Прижмите держатель с лезвием к балке.", "Richte den grauen Verbinder und die Achse aus. Drücke die Klinge mit Halter auf den Balken."]
+      - plate: spik3r-254
+        text: ["Slide the matching beam over all the ends.", "Skyv den andre bjelken over alle endene.", "Наденьте такую же балку на все концы.", "Schiebe den zweiten Balken auf alle Enden."]
+      - plate: spik3r-255
+        text: ["Hold cable A clear. Lower the leg over the red block. Align the second hole in each beam with the cross hole.", "Hold kabel A unna. Senk beinet over den røde klossen. Rett inn det andre hullet i hver bjelke mot krysshullet.", "Отведите кабель A в сторону. Опустите ногу на красный блок. Совместите второе отверстие каждой балки с крестом.", "Halte Kabel A zur Seite. Senke das Bein über den roten Block. Richte das zweite Loch jedes Balkens am Kreuzloch aus."]
+      - plate: spik3r-256
+        text: ["Lay A back over the leg. Hold the leg in place. Centre the axle through both beams and the red block.", "Legg A tilbake over beinet. Hold beinet på plass. Sentrer akselen gjennom begge bjelkene og den røde klossen.", "Снова положите кабель A поверх ноги. Придержите ногу. Вставьте ось в обе балки и красный блок поровну.", "Lege Kabel A wieder über das Bein. Halte das Bein fest. Schiebe die Achse mittig durch beide Balken und den roten Block."]
+      - plate: spik3r-257
+        text: ["Take a bent beam for an outer leg.", "Ta en bøyd bjelke til et ytre bein.", "Возьмите изогнутую балку для крайней ноги.", "Nimm einen gebogenen Balken für ein äußeres Bein."]
+      - plate: spik3r-258
+        text: ["Count from the long end. Push the short end of the blue pin into hole 4. Leave two holes of axle sticking out on the pin side.", "Tell fra den lange enden. Skyv den korte enden av den blå pinnen inn i hull 4. La to hull av akslingen stikke ut på samme side som pinnen.", "Считайте от конца длинного плеча. Вставьте короткий конец синего штифта в четвёртое отверстие. Оставьте со стороны штифта два деления оси.", "Zähle vom langen Ende aus. Drücke das kurze Ende des blauen Stifts in Loch 4. Lass die Achse auf der Stiftseite zwei Lochbreiten herausragen."]
+      - plate: spik3r-259
+        text: ["Take the red blade holder.", "Ta den røde bladholderen.", "Возьмите красный держатель лезвия.", "Nimm den roten Klingenhalter."]
+      - plate: spik3r-260
+        text: ["Insert the blue pin, axle end first.", "Stikk inn den blå tappen med akselenden først.", "Вставьте синий штифт крестом вперёд.", "Stecke den blauen Stift mit dem Achsende zuerst ein."]
+      - plate: spik3r-261
+        text: ["Press the round hole of the grey connector onto the blue pin.", "Trykk det runde hullet i den grå koblingen på den blå tappen.", "Наденьте серый соединитель круглым отверстием на синий штифт.", "Drücke das runde Loch des grauen Verbinders auf den blauen Stift."]
+      - plate: spik3r-262
+        text: ["Press the blade into the red holder.", "Trykk bladet inn i den røde holderen.", "Вставьте лезвие в красный держатель.", "Drücke die Klinge in den roten Halter."]
+      - plate: spik3r-263
+        text: ["Line up the grey connector and the axle. Press the blade unit onto the beam.", "Rett inn den grå koblingen og akselen. Trykk bladet med holderen på bjelken.", "Совместите серый соединитель и ось. Прижмите держатель с лезвием к балке.", "Richte den grauen Verbinder und die Achse aus. Drücke die Klinge mit Halter auf den Balken."]
+      - plate: spik3r-264
+        text: ["Slide the matching beam over all the ends.", "Skyv den andre bjelken over alle endene.", "Наденьте такую же балку на все концы.", "Schiebe den zweiten Balken auf alle Enden."]
+      - plate: spik3r-265
+        text: ["Lower the leg over the red block. Align the second hole in each beam with the cross hole.", "Senk beinet over den røde klossen. Rett inn det andre hullet i hver bjelke mot krysshullet.", "Опустите ногу на красный блок. Совместите второе отверстие каждой балки с крестом.", "Senke das Bein über den roten Block. Richte das zweite Loch jedes Balkens am Kreuzloch aus."]
+      - plate: spik3r-266
+        text: ["Hold the leg in place. Centre the axle through both beams and the red block.", "Hold beinet på plass. Sentrer akselen gjennom begge bjelkene og den røde klossen.", "Придержите ногу. Вставьте ось в обе балки и красный блок поровну.", "Halte das Bein fest. Schiebe die Achse mittig durch beide Balken und den roten Block."]
+      - plate: spik3r-267
+        text: ["Take the red block for the crank.", "Ta den røde klossen til veiven.", "Возьмите красный блок для кривошипа.", "Nimm den roten Block für die Kurbel."]
+      - plate: spik3r-268
+        text: ["Push the ball ends into the two end holes.", "Trykk kuleendene inn i de to endehullene.", "Вставьте шаровые наконечники в крайние отверстия.", "Drücke die Kugelköpfe in die beiden Endlöcher."]
+      - plate: spik3r-269
+        text: ["Insert the smooth grey pin from the side.", "Sett inn den glatte grå tappen fra siden.", "Вставьте гладкий серый штифт сбоку.", "Stecke den glatten grauen Stift von der Seite ein."]
+      - plate: spik3r-270
+        text: ["Press the pin into the crank. Keep both balls on top.", "Trykk tappen inn i veiven. Hold begge kulene øverst.", "Вставьте штифт в кривошип. Оба шарика должны быть сверху.", "Drücke den Stift in die Kurbel. Halte beide Kugeln oben."]
+      - plate: spik3r-271
+        text: ["Snap the long link onto the inner ball first. Swing its other end onto the ball by the leg.", "Klikk det lange staget på den indre kulen først. Sving den andre enden inn på kulen ved beinet.", "Защёлкните длинную тягу на внутреннем шарике. Поверните её и наденьте на шарик у ноги.", "Raste die lange Stange zuerst auf der inneren Kugel ein. Schwenke das andere Ende zur Kugel am Bein."]
+      - plate: spik3r-272
+        text: ["Snap the long link onto the inner ball first. Swing its other end onto the ball by the leg.", "Klikk det lange staget på den indre kulen først. Sving den andre enden inn på kulen ved beinet.", "Защёлкните длинную тягу на внутреннем шарике. Поверните её и наденьте на шарик у ноги.", "Raste die lange Stange zuerst auf der inneren Kugel ein. Schwenke das andere Ende zur Kugel am Bein."]
+      - plate: spik3r-273
+        text: ["Take the red block for the crank.", "Ta den røde klossen til veiven.", "Возьмите красный блок для кривошипа.", "Nimm den roten Block für die Kurbel."]
+      - plate: spik3r-274
+        text: ["Push the ball ends into the two end holes.", "Trykk kuleendene inn i de to endehullene.", "Вставьте шаровые наконечники в крайние отверстия.", "Drücke die Kugelköpfe in die beiden Endlöcher."]
+      - plate: spik3r-275
+        text: ["Insert the smooth grey pin from the side.", "Sett inn den glatte grå tappen fra siden.", "Вставьте гладкий серый штифт сбоку.", "Stecke den glatten grauen Stift von der Seite ein."]
+      - plate: spik3r-276
+        text: ["Press the pin into the crank. Keep both balls on top.", "Trykk tappen inn i veiven. Hold begge kulene øverst.", "Вставьте штифт в кривошип. Оба шарика должны быть сверху.", "Drücke den Stift in die Kurbel. Halte beide Kugeln oben."]
+      - plate: spik3r-277
+        text: ["Snap the long link onto the inner ball first. Swing its other end onto the ball by the leg.", "Klikk det lange staget på den indre kulen først. Sving den andre enden inn på kulen ved beinet.", "Защёлкните длинную тягу на внутреннем шарике. Поверните её и наденьте на шарик у ноги.", "Raste die lange Stange zuerst auf der inneren Kugel ein. Schwenke das andere Ende zur Kugel am Bein."]
+      - plate: spik3r-278
+        text: ["Snap the long link onto the inner ball first. Swing its other end onto the ball by the leg.", "Klikk det lange staget på den indre kulen først. Sving den andre enden inn på kulen ved beinet.", "Защёлкните длинную тягу на внутреннем шарике. Поверните её и наденьте на шарик у ноги.", "Raste die lange Stange zuerst auf der inneren Kugel ein. Schwenke das andere Ende zur Kugel am Bein."]
+      - plate: spik3r-279
+        text: ["Check the four outer ball joints. Turn the axle slowly by hand through one full turn. The links must move without catching.", "Sjekk de fire ytre kuleleddene. Drei akselen sakte én hel runde for hånd. Stagene skal gå fritt.", "Проверьте четыре наружных шарнира. Медленно проверните ось рукой на полный оборот. Тяги должны двигаться свободно.", "Prüfe die vier äußeren Kugelgelenke. Drehe die Achse langsam von Hand einmal ganz herum. Die Stangen müssen frei laufen."]
+      - plate: spik3r-280
+        text: ["Take a 5-hole beam for the front support.", "Ta en bjelke med 5 hull til frontstøtten.", "Возьмите балку на 5 отверстий для передней опоры.", "Nimm einen Balken mit 5 Löchern für die vordere Stütze."]
+      - plate: spik3r-281
+        text: ["Insert the black pin at the bottom.", "Sett den svarte tappen i det nederste hullet.", "Вставьте чёрный штифт в нижнее отверстие.", "Stecke den schwarzen Stift ins untere Loch."]
+      - plate: spik3r-282
+        text: ["Start the long end of the red pin from the other side. Do not push it through yet.", "Sett den lange enden av den røde tappen inn fra den andre siden. Ikke skyv den gjennom ennå.", "Вставьте длинный конец красного штифта с другой стороны. Пока не проталкивайте его насквозь.", "Stecke das lange Ende des roten Stifts von der anderen Seite ein. Schiebe es noch nicht durch."]
+      - plate: spik3r-283
+        text: ["Push the black pin into the upright beam. Tilt the support towards the front.", "Trykk den svarte tappen inn i den stående bjelken. Vipp støtten framover.", "Вставьте чёрный штифт в вертикальную балку. Наклоните опору вперёд.", "Drücke den schwarzen Stift in den stehenden Balken. Neige die Stütze nach vorn."]
+      - plate: spik3r-284
+        text: ["Take a 5-hole beam for the front support.", "Ta en bjelke med 5 hull til frontstøtten.", "Возьмите балку на 5 отверстий для передней опоры.", "Nimm einen Balken mit 5 Löchern für die vordere Stütze."]
+      - plate: spik3r-285
+        text: ["Insert the black pin at the bottom.", "Sett den svarte tappen i det nederste hullet.", "Вставьте чёрный штифт в нижнее отверстие.", "Stecke den schwarzen Stift ins untere Loch."]
+      - plate: spik3r-286
+        text: ["Start the long end of the red pin from the other side. Do not push it through yet.", "Sett den lange enden av den røde tappen inn fra den andre siden. Ikke skyv den gjennom ennå.", "Вставьте длинный конец красного штифта с другой стороны. Пока не проталкивайте его насквозь.", "Stecke das lange Ende des roten Stifts von der anderen Seite ein. Schiebe es noch nicht durch."]
+      - plate: spik3r-287
+        text: ["Push the black pin into the upright beam. Tilt the support towards the front.", "Trykk den svarte tappen inn i den stående bjelken. Vipp støtten framover.", "Вставьте чёрный штифт в вертикальную балку. Наклоните опору вперёд.", "Drücke den schwarzen Stift in den stehenden Balken. Neige die Stütze nach vorn."]
+      - plate: spik3r-288
+        text: ["Click a 25 cm cable into the large motor at the back. Its free plug goes to B later.", "Klikk en kabel på 25 cm inn i den store motoren bak. Den ledige pluggen skal i B senere.", "Подключите кабель 25 см к задней части большого мотора. Свободный штекер позже пойдёт в B.", "Stecke ein 25 cm langes Kabel hinten in den großen Motor. Der freie Stecker kommt später in B."]
+      - plate: spik3r-289
+        text: ["Lower the tail and EV3 between the four supports. Keep the cables clear of the moving legs.", "Senk halen og EV3 mellom de fire støttene. Hold kablene unna beina som beveger seg.", "Опустите хвост и блок EV3 между четырьмя опорами. Уберите кабели от движущихся ног.", "Senke Schwanz und EV3 zwischen die vier Stützen. Halte die Kabel von den beweglichen Beinen fern."]
+      - plate: spik3r-290
+        text: ["Push the two rear red pins into the grey frame.", "Skyv begge røde tappene bak inn i den grå rammen.", "Вставьте оба задних красных штифта в серую рамку.", "Drücke die beiden hinteren roten Stifte in den grauen Rahmen."]
+      - plate: spik3r-291
+        text: ["Use the lowest hole on each side of the EV3 for the front red pins. This raises the front one hole for the charging plug.", "Bruk det nederste hullet på hver side av EV3 til de fremre røde tappene. Da heves fronten ett hull slik at ladepluggen får plass.", "Вставьте передние красные штифты в самые нижние отверстия по бокам EV3. Передняя часть поднимется на одно отверстие для зарядного штекера.", "Stecke die vorderen roten Stifte beidseits ins unterste Loch am EV3. So sitzt die Vorderseite für den Ladestecker ein Loch höher."]
+      - plate: spik3r-292
+        text: ["Follow the cable from the medium motor. Click it into A.", "Følg kabelen fra den mellomstore motoren. Klikk den inn i A.", "Найдите кабель среднего мотора. Вставьте его в A до щелчка.", "Folge dem Kabel des mittleren Motors. Stecke es in A, bis es einrastet."]
+      - plate: spik3r-293
+        text: ["Connect the walking motor to B. Keep both loops away from the cranks.", "Koble gangmotoren til B. Hold begge løkkene unna veivene.", "Подключите мотор ног к B. Отведите обе петли от кривошипов.", "Verbinde den Laufmotor mit B. Halte beide Schlaufen von den Kurbeln fern."]
+      - plate: spik3r-294
+        text: ["Press the short white panel onto both black pins on the tail.", "Trykk det korte hvite panelet på begge svarte tappene på halen.", "Наденьте короткую белую панель на оба чёрных штифта хвоста.", "Drücke das kurze weiße Paneel auf beide schwarzen Stifte am Schwanz."]
+      - plate: spik3r-295
+        text: ["Hold cable A aside. Press the short white panel onto both black pins on the tail.", "Hold kabel A til side. Trykk det korte hvite panelet på begge svarte tappene på halen.", "Отведите кабель A в сторону. Наденьте короткую белую панель на оба чёрных штифта хвоста.", "Halte Kabel A zur Seite. Drücke das kurze weiße Paneel auf beide schwarzen Stifte am Schwanz."]
+      - plate: spik3r-296
+        text: ["Take a 3-hole beam.", "Ta en bjelke med 3 hull.", "Возьмите балку на 3 отверстия.", "Nimm einen Balken mit 3 Löchern."]
+      - plate: spik3r-297
+        text: ["Insert the long ends through the end holes. Leave the middle hole empty.", "Stikk de lange endene gjennom endehullene. La det midtre hullet stå tomt.", "Вставьте длинные концы в крайние отверстия. Оставьте среднее отверстие пустым.", "Stecke die langen Enden durch die Endlöcher. Lass das mittlere Loch frei."]
+      - plate: spik3r-298
+        text: ["Slide the short panel up to the black beam.", "Skyv det korte panelet inn til den svarte bjelken.", "Сдвиньте короткую панель до чёрной балки.", "Schiebe das kurze Paneel an den schwarzen Balken."]
+      - plate: spik3r-299
+        text: ["Fit the long panel on the other side.", "Fest det lange panelet på den andre siden.", "Установите длинную панель с другой стороны.", "Setze das lange Paneel auf die andere Seite."]
+      - plate: spik3r-300
+        text: ["Fit three black pins on the inside. Skip the middle hole on the long panel.", "Sett inn tre svarte tapper fra innsiden. Hopp over det midtre hullet på det lange panelet.", "Вставьте три чёрных штифта изнутри. Пропустите среднее отверстие длинной панели.", "Stecke drei schwarze Stifte von innen ein. Lass das mittlere Loch am langen Paneel frei."]
+      - plate: spik3r-301
+        text: ["Point the long tip forwards. Press all three pins into the side of the EV3.", "Vend den lange spissen framover. Trykk alle tre tappene inn i siden av EV3.", "Направьте длинный конец вперёд. Вставьте все три штифта в боковую стенку EV3.", "Richte die lange Spitze nach vorn. Drücke alle drei Stifte seitlich in den EV3."]
+      - plate: spik3r-302
+        text: ["Take a 3-hole beam.", "Ta en bjelke med 3 hull.", "Возьмите балку на 3 отверстия.", "Nimm einen Balken mit 3 Löchern."]
+      - plate: spik3r-303
+        text: ["Insert the long ends through the end holes. Leave the middle hole empty.", "Stikk de lange endene gjennom endehullene. La det midtre hullet stå tomt.", "Вставьте длинные концы в крайние отверстия. Оставьте среднее отверстие пустым.", "Stecke die langen Enden durch die Endlöcher. Lass das mittlere Loch frei."]
+      - plate: spik3r-304
+        text: ["Slide the short panel up to the black beam.", "Skyv det korte panelet inn til den svarte bjelken.", "Сдвиньте короткую панель до чёрной балки.", "Schiebe das kurze Paneel an den schwarzen Balken."]
+      - plate: spik3r-305
+        text: ["Fit the long panel on the other side.", "Fest det lange panelet på den andre siden.", "Установите длинную панель с другой стороны.", "Setze das lange Paneel auf die andere Seite."]
+      - plate: spik3r-306
+        text: ["Fit three black pins on the inside. Skip the middle hole on the long panel.", "Sett inn tre svarte tapper fra innsiden. Hopp over det midtre hullet på det lange panelet.", "Вставьте три чёрных штифта изнутри. Пропустите среднее отверстие длинной панели.", "Stecke drei schwarze Stifte von innen ein. Lass das mittlere Loch am langen Paneel frei."]
+      - plate: spik3r-307
+        text: ["Point the long tip forwards. Press all three pins into the side of the EV3.", "Vend den lange spissen framover. Trykk alle tre tappene inn i siden av EV3.", "Направьте длинный конец вперёд. Вставьте все три штифта в боковую стенку EV3.", "Richte die lange Spitze nach vorn. Drücke alle drei Stifte seitlich in den EV3."]
+      - plate: spik3r-308
+        text: ["Check the four red pins below the white panels. All four must be pushed all the way in.", "Sjekk de fire røde tappene under de hvite panelene. Alle fire skal være trykket helt inn.", "Проверьте четыре красных штифта под белыми панелями. Все четыре должны быть вставлены до конца.", "Prüfe die vier roten Stifte unter den weißen Paneelen. Alle vier müssen ganz eingedrückt sein."]
+  - title: ["Claws", "Klør", "Клешни", "Scheren"]
+    steps:
+      - plate: spik3r-309
+        text: ["Start the claw with a long bent beam.", "Begynn kloen med en lang bøyd bjelke.", "Начните клешню с длинной изогнутой балки.", "Beginne die Schere mit einem langen gebogenen Balken."]
+      - plate: spik3r-310
+        text: ["Insert the short end of the blue pin. Fit the grey axle beside it with two holes of length on the same side.", "Sett inn den korte enden av den blå tappen. Sett den grå akselen ved siden av med to hull på samme side.", "Вставьте короткий конец синего штифта. Рядом вставьте серую ось так, чтобы с той же стороны выступала длина двух отверстий.", "Stecke das kurze Ende des blauen Stifts ein. Lass die graue Achse daneben auf derselben Seite zwei Löcher weit herausragen."]
+      - plate: spik3r-311
+        text: ["Slide the shorter beam onto both ends. Bend its tip inwards.", "Skyv den korte bjelken på begge endene. Vend spissen innover.", "Наденьте короткую балку на оба конца. Направьте изгиб внутрь.", "Schiebe den kürzeren Balken über beide Enden. Die Spitze zeigt nach innen."]
+      - plate: spik3r-312
+        text: ["Centre the axle in the end hole.", "Sentrer akselen i endehullet.", "Выровняйте ось по центру крайнего отверстия.", "Richte die Achse mittig im Endloch aus."]
+      - plate: spik3r-313
+        text: ["Take a grey block for the claw joint.", "Ta en grå kloss til kloleddet.", "Возьмите серый блок для шарнира клешни.", "Nimm einen grauen Block für das Scherengelenk."]
+      - plate: spik3r-314
+        text: ["Press the ball pin into the outer hole.", "Trykk kuletappen inn i det ytre hullet.", "Вставьте шаровой штифт в крайнее отверстие.", "Drücke den Kugelstift ins äußere Loch."]
+      - plate: spik3r-315
+        text: ["Press a small wheel onto the post at the end farthest from the ball.", "Trykk et lite hjul på tappen i enden lengst fra kulen.", "Наденьте маленькое колесо на выступ на дальнем от шарика конце.", "Drücke ein kleines Rad auf den Zapfen am Ende, das am weitesten von der Kugel entfernt ist."]
+      - plate: spik3r-316
+        text: ["Press a small wheel onto the post at the end farthest from the ball.", "Trykk et lite hjul på tappen i enden lengst fra kulen.", "Наденьте маленькое колесо на выступ на дальнем от шарика конце.", "Drücke ein kleines Rad auf den Zapfen am Ende, das am weitesten von der Kugel entfernt ist."]
+      - plate: spik3r-317
+        text: ["Push the free grey pin into the beam. Point the ball towards the tip.", "Trykk den ledige grå tappen inn i bjelken. Vend kulen mot spissen.", "Вставьте свободный серый штифт в балку. Направьте шарик к кончику.", "Drücke den freien grauen Stift in den Balken. Richte die Kugel zur Spitze."]
+      - plate: spik3r-318
+        text: ["Slide the matching beam over all the ends.", "Skyv den andre bjelken over alle endene.", "Наденьте такую же балку на все концы.", "Schiebe den zweiten Balken auf alle Enden."]
+      - plate: spik3r-319
+        text: ["Push both red teeth up to the beam. Point them inwards.", "Trykk begge de røde tennene inn til bjelken. Vend dem innover.", "Прижмите оба красных зуба к балке. Направьте их внутрь.", "Schiebe beide roten Zähne an den Balken. Richte sie nach innen."]
+      - plate: spik3r-320
+        text: ["Start the claw with a long bent beam.", "Begynn kloen med en lang bøyd bjelke.", "Начните клешню с длинной изогнутой балки.", "Beginne die Schere mit einem langen gebogenen Balken."]
+      - plate: spik3r-321
+        text: ["Insert the short end of the blue pin. Fit the grey axle beside it with two holes of length on the same side.", "Sett inn den korte enden av den blå tappen. Sett den grå akselen ved siden av med to hull på samme side.", "Вставьте короткий конец синего штифта. Рядом вставьте серую ось так, чтобы с той же стороны выступала длина двух отверстий.", "Stecke das kurze Ende des blauen Stifts ein. Lass die graue Achse daneben auf derselben Seite zwei Löcher weit herausragen."]
+      - plate: spik3r-322
+        text: ["Slide the shorter beam onto both ends. Bend its tip inwards.", "Skyv den korte bjelken på begge endene. Vend spissen innover.", "Наденьте короткую балку на оба конца. Направьте изгиб внутрь.", "Schiebe den kürzeren Balken über beide Enden. Die Spitze zeigt nach innen."]
+      - plate: spik3r-323
+        text: ["Centre the axle in the end hole.", "Sentrer akselen i endehullet.", "Выровняйте ось по центру крайнего отверстия.", "Richte die Achse mittig im Endloch aus."]
+      - plate: spik3r-324
+        text: ["Take a grey block for the claw joint.", "Ta en grå kloss til kloleddet.", "Возьмите серый блок для шарнира клешни.", "Nimm einen grauen Block für das Scherengelenk."]
+      - plate: spik3r-325
+        text: ["Press the ball pin into the outer hole.", "Trykk kuletappen inn i det ytre hullet.", "Вставьте шаровой штифт в крайнее отверстие.", "Drücke den Kugelstift ins äußere Loch."]
+      - plate: spik3r-326
+        text: ["Press a small wheel onto the post at the end farthest from the ball.", "Trykk et lite hjul på tappen i enden lengst fra kulen.", "Наденьте маленькое колесо на выступ на дальнем от шарика конце.", "Drücke ein kleines Rad auf den Zapfen am Ende, das am weitesten von der Kugel entfernt ist."]
+      - plate: spik3r-327
+        text: ["Press a small wheel onto the post at the end farthest from the ball.", "Trykk et lite hjul på tappen i enden lengst fra kulen.", "Наденьте маленькое колесо на выступ на дальнем от шарика конце.", "Drücke ein kleines Rad auf den Zapfen am Ende, das am weitesten von der Kugel entfernt ist."]
+      - plate: spik3r-328
+        text: ["Push the free grey pin into the beam. Point the ball towards the tip.", "Trykk den ledige grå tappen inn i bjelken. Vend kulen mot spissen.", "Вставьте свободный серый штифт в балку. Направьте шарик к кончику.", "Drücke den freien grauen Stift in den Balken. Richte die Kugel zur Spitze."]
+      - plate: spik3r-329
+        text: ["Slide the matching beam over all the ends.", "Skyv den andre bjelken over alle endene.", "Наденьте такую же балку на все концы.", "Schiebe den zweiten Balken auf alle Enden."]
+      - plate: spik3r-330
+        text: ["Push both red teeth up to the beam. Point them inwards.", "Trykk begge de røde tennene inn til bjelken. Vend dem innover.", "Прижмите оба красных зуба к балке. Направьте их внутрь.", "Schiebe beide roten Zähne an den Balken. Richte sie nach innen."]
+      - plate: spik3r-331
+        text: ["Slip the open end of the claw around the grey block. Align all three holes.", "Skyv den åpne enden av kloen rundt den grå klossen. Rett inn alle tre hullene.", "Наденьте открытый конец клешни на серый блок. Совместите все три отверстия.", "Schiebe das offene Scherenende um den grauen Block. Richte alle drei Löcher aus."]
+      - plate: spik3r-332
+        text: ["Slip the open end of the claw around the grey block. Align all three holes.", "Skyv den åpne enden av kloen rundt den grå klossen. Rett inn alle tre hullene.", "Наденьте открытый конец клешни на серый блок. Совместите все три отверстия.", "Schiebe das offene Scherenende um den grauen Block. Richte alle drei Löcher aus."]
+      - plate: spik3r-333
+        text: ["Hold the crossbar over the claws. Align the second hole at each end with a pivot.", "Hold tverrbjelken over klørne. Rett inn det andre hullet fra hver ende mot et ledd.", "Держите поперечину над клешнями. Совместите второе отверстие с каждого края с шарниром.", "Halte den Querbalken über die Scheren. Richte das zweite Loch von jedem Ende am Gelenk aus."]
+      - plate: spik3r-334
+        text: ["Insert the stop axle from above through the bar, claw and grey block.", "Sett stoppakselen inn ovenfra gjennom bjelken, kloen og den grå klossen.", "Вставьте ось с упором сверху через поперечину, клешню и серый блок.", "Schiebe die Achse mit Anschlag von oben durch Querbalken, Schere und grauen Block."]
+      - plate: spik3r-335
+        text: ["Insert the stop axle from above through the bar, claw and grey block.", "Sett stoppakselen inn ovenfra gjennom bjelken, kloen og den grå klossen.", "Вставьте ось с упором сверху через поперечину, клешню и серый блок.", "Schiebe die Achse mit Anschlag von oben durch Querbalken, Schere und grauen Block."]
+      - plate: spik3r-336
+        text: ["Take the thin grey beam.", "Ta den tynne grå bjelken.", "Возьмите тонкую серую балку.", "Nimm den dünnen grauen Balken."]
+      - plate: spik3r-337
+        text: ["Press the two ball ends into the outer holes.", "Trykk kuleendene inn i de ytre hullene.", "Вставьте шаровые наконечники в крайние отверстия.", "Drücke die beiden Kugelköpfe in die äußeren Löcher."]
+      - plate: spik3r-338
+        text: ["Fit a cam onto the two axle ends.", "Sett en kam på de to akselendene.", "Наденьте кулачок на оба конца осей.", "Setze eine Nocke auf die beiden Achsenden."]
+      - plate: spik3r-339
+        text: ["Push the tan axle through the middle until the stud touches the beam.", "Skyv den beige akselen gjennom midten til knotten møter bjelken.", "Проденьте бежевую ось по центру до упора в балку.", "Schiebe die beige Achse durch die Mitte, bis die Noppe am Balken anliegt."]
+      - plate: spik3r-340
+        text: ["Slide the yellow half bush up to the cam.", "Skyv den gule halvbøssingen inn til kammen.", "Сдвиньте жёлтую полувтулку до кулачка.", "Schiebe die gelbe Halbbuchse bis zur Nocke."]
+      - plate: spik3r-341
+        text: ["Press the second cam against the bush. Match the shape of the first cam.", "Trykk den andre kammen mot bøssingen. Følg formen på den første kammen.", "Прижмите второй кулачок к втулке. Совместите его контур с первым.", "Drücke die zweite Nocke an die Buchse. Richte sie wie die erste aus."]
+      - plate: spik3r-342
+        text: ["Push the free end into the medium motor from the front.", "Skyv den ledige enden inn i den mellomstore motoren forfra.", "Вставьте свободный конец в средний мотор спереди.", "Drücke das freie Ende von vorn in den mittleren Motor."]
+      - plate: spik3r-343
+        text: ["Click a short link onto the two balls. Fit the inner end first.", "Klikk et kort stag på begge kulene. Fest den indre enden først.", "Защёлкните короткую тягу на обоих шариках. Начните с внутреннего конца.", "Drücke eine kurze Stange auf die beiden Kugeln. Beginne am inneren Ende."]
+      - plate: spik3r-344
+        text: ["Click a short link onto the two balls. Fit the inner end first.", "Klikk et kort stag på begge kulene. Fest den indre enden først.", "Защёлкните короткую тягу на обоих шариках. Начните с внутреннего конца.", "Drücke eine kurze Stange auf die beiden Kugeln. Beginne am inneren Ende."]
+      - plate: spik3r-345
+        text: ["With the EV3 off and the launcher empty, turn the cam gently until the red claw tips touch. Stop there. Turn it back to open the claws. The blue area shows their path.", "Med EV3 avslått og utskyteren tom dreier du kammen forsiktig til de røde klospissene møtes. Stopp der. Drei tilbake for å åpne klørne. Det blå feltet viser banen.", "Выключите EV3 и убедитесь, что пусковой механизм пуст. Осторожно поверните кулачок до касания красных концов клешней. Поверните кулачок обратно, чтобы раскрыть клешни. Голубая область показывает путь клешней.", "Schalte den EV3 aus und leere den Werfer. Drehe die Nocke vorsichtig, bis sich die roten Spitzen berühren. Halte dort an. Drehe zurück, um die Scheren zu öffnen. Die blaue Fläche zeigt ihren Weg."]
+  - title: ["Infrared sensor", "IR-sensor", "ИК-датчик", "Infrarotsensor"]
+    steps:
+      - plate: spik3r-346
+        text: ["Take the grey axle that is 5 holes long.", "Ta den grå akselen på 5 hull.", "Возьмите серую ось длиной 5 отверстий.", "Nimm die graue Achse mit 5 Löchern Länge."]
+      - plate: spik3r-347
+        text: ["Fit a yellow half bush flush with the end.", "Sett en gul halvbøssing kant i kant med enden.", "Наденьте жёлтую полувтулку вровень с концом.", "Setze eine gelbe Halbbuchse bündig ans Ende."]
+      - plate: spik3r-348
+        text: ["Slide the next half bush against the first one.", "Skyv den neste halvbøssingen mot den første.", "Сдвиньте вторую полувтулку до первой.", "Schiebe die nächste Halbbuchse an die erste."]
+      - plate: spik3r-349
+        text: ["Push the red block up to the bushes. Point its round hole backwards.", "Skyv den røde klossen inn til bøssingene. Vend det runde hullet bakover.", "Сдвиньте красный блок до втулок. Направьте круглое отверстие назад.", "Schiebe den roten Block bis an die Buchsen. Richte sein rundes Loch nach hinten."]
+      - plate: spik3r-350
+        text: ["Slide the infrared sensor against the red block. Point the socket backwards.", "Skyv IR-sensoren inn til den røde klossen. Vend kontakten bakover.", "Сдвиньте ИК-датчик до красного блока. Направьте разъём назад.", "Schiebe den Infrarotsensor an den roten Block. Richte die Buchse nach hinten."]
+      - plate: spik3r-351
+        text: ["Fit the other block against the sensor, level with the first.", "Sett den andre klossen inntil sensoren på høyde med den første.", "Придвиньте второй блок к датчику на одной высоте с первым.", "Schiebe den zweiten Block an den Sensor auf die Höhe des ersten."]
+      - plate: spik3r-352
+        text: ["Slide a yellow half bush up to the red block.", "Skyv en gul halvbøssing inn til den røde klossen.", "Сдвиньте жёлтую полувтулку до красного блока.", "Schiebe eine gelbe Halbbuchse an den roten Block."]
+      - plate: spik3r-353
+        text: ["Press the last half bush up to the other one.", "Trykk den siste halvbøssingen inn til den andre.", "Прижмите последнюю полувтулку к соседней.", "Drücke die letzte Halbbuchse an die andere."]
+      - plate: spik3r-354
+        text: ["Push a black pin up into each red block.", "Skyv en svart tapp opp i hver rød kloss.", "Вставьте снизу по чёрному штифту в каждый красный блок.", "Drücke von unten einen schwarzen Stift in jeden roten Block."]
+      - plate: spik3r-355
+        text: ["Push two black pins in from the socket side.", "Sett inn to svarte tapper fra kontaktsiden.", "Вставьте два чёрных штифта со стороны разъёма.", "Drücke zwei schwarze Stifte von der Buchsenseite ein."]
+      - plate: spik3r-356
+        text: ["Take a tall red block.", "Ta en høy rød kloss.", "Возьмите высокий красный блок.", "Nimm einen hohen roten Block."]
+      - plate: spik3r-357
+        text: ["Centre the axle in the cross hole.", "Sentrer akselen i krysshullet.", "Выровняйте ось по центру креста.", "Richte die Achse mittig im Kreuzloch aus."]
+      - plate: spik3r-358
+        text: ["Fit a white tooth against each side. Turn both tips forwards.", "Sett en hvit tann inntil hver side. Vend begge spissene framover.", "Прижмите по белому зубу с каждой стороны. Направьте оба конца вперёд.", "Setze auf jede Seite einen weißen Zahn. Richte beide Spitzen nach vorn."]
+      - plate: spik3r-359
+        text: ["Push the bottom hole onto the pin.", "Trykk det nederste hullet på tappen.", "Наденьте нижнее отверстие на штифт.", "Drücke das untere Loch auf den Stift."]
+      - plate: spik3r-360
+        text: ["Take a tall red block.", "Ta en høy rød kloss.", "Возьмите высокий красный блок.", "Nimm einen hohen roten Block."]
+      - plate: spik3r-361
+        text: ["Centre the axle in the cross hole.", "Sentrer akselen i krysshullet.", "Выровняйте ось по центру креста.", "Richte die Achse mittig im Kreuzloch aus."]
+      - plate: spik3r-362
+        text: ["Fit a white tooth against each side. Turn both tips forwards.", "Sett en hvit tann inntil hver side. Vend begge spissene framover.", "Прижмите по белому зубу с каждой стороны. Направьте оба конца вперёд.", "Setze auf jede Seite einen weißen Zahn. Richte beide Spitzen nach vorn."]
+      - plate: spik3r-363
+        text: ["Push the bottom hole onto the pin.", "Trykk det nederste hullet på tappen.", "Наденьте нижнее отверстие на штифт.", "Drücke das untere Loch auf den Stift."]
+      - plate: spik3r-364
+        text: ["Plug a 25 cm cable into the sensor before mounting it.", "Sett en kabel på 25 cm i sensoren før du fester den.", "Подключите кабель 25 см к датчику до установки.", "Stecke vor dem Einbau ein 25 cm langes Kabel in den Sensor."]
+      - plate: spik3r-365
+        text: ["Press both pins into the crossbar above the claws.", "Trykk begge tappene inn i tverrbjelken over klørne.", "Вставьте оба штифта в поперечину над клешнями.", "Drücke beide Stifte in den Querbalken über den Scheren."]
+      - plate: spik3r-366
+        text: ["Connect the sensor to port 4. Keep its loop clear of the claws and charging socket.", "Koble sensoren til port 4. Hold løkken unna klørne og ladekontakten.", "Подключите датчик к порту 4. Отведите петлю от клешней и зарядного гнезда.", "Schließe den Sensor an Anschluss 4 an. Halte die Schlaufe von den Scheren und der Ladebuchse fern."]
+      - plate: spik3r-367
+        text: ["Check the cables. The tail, legs and claws must move freely.", "Sjekk kablene. Halen, beina og klørne må kunne bevege seg fritt.", "Проверьте кабели. Хвост, ноги и клешни должны двигаться свободно.", "Prüfe die Kabel. Schwanz, Beine und Scheren müssen frei beweglich sein."]
+  - title: ["Beacon bug", "Bille med IR-sender", "Жук с маяком", "Käfer mit Infrarotsender"]
+    steps:
+      - plate: spik3r-368
+        text: ["Take the separate beacon. Fit 2 AAA batteries.", "Ta fram den løse IR-senderen. Sett inn 2 AAA-batterier.", "Возьмите отдельный маяк. Установите 2 батарейки AAA.", "Nimm den separaten Infrarotsender. Setze 2 AAA-Batterien ein."]
+      - plate: spik3r-369
+        text: ["Fit two black pins on this side of the beacon.", "Sett to svarte tapper på denne siden av IR-senderen.", "Вставьте два чёрных штифта с этой стороны маяка.", "Setze zwei schwarze Stifte auf dieser Seite des Senders ein."]
+      - plate: spik3r-370
+        text: ["Take a long dark grey axle.", "Ta en lang mørkegrå aksel.", "Возьмите длинную тёмно-серую ось.", "Nimm eine lange dunkelgraue Achse."]
+      - plate: spik3r-371
+        text: ["Fit the short beam flush with the rear end of the axle.", "Sett den korte bjelken kant i kant med bakenden av akselen.", "Наденьте короткую балку вровень с задним концом оси.", "Setze den kurzen Balken bündig ans hintere Achsende."]
+      - plate: spik3r-372
+        text: ["Slide the red block up to the beam. Point the round hole upwards.", "Skyv den røde klossen inn til bjelken. Vend det runde hullet oppover.", "Сдвиньте красный блок до балки. Направьте круглое отверстие вверх.", "Schiebe den roten Block an den Balken. Das runde Loch zeigt nach oben."]
+      - plate: spik3r-373
+        text: ["Slide a short beam up to the previous part.", "Skyv en kort bjelke inn til forrige del.", "Сдвиньте короткую балку до соседней детали.", "Schiebe einen kurzen Balken an das vorige Teil."]
+      - plate: spik3r-374
+        text: ["Slide the red block up to the beam. Point the round hole upwards.", "Skyv den røde klossen inn til bjelken. Vend det runde hullet oppover.", "Сдвиньте красный блок до балки. Направьте круглое отверстие вверх.", "Schiebe den roten Block an den Balken. Das runde Loch zeigt nach oben."]
+      - plate: spik3r-375
+        text: ["Slide a short beam up to the previous part.", "Skyv en kort bjelke inn til forrige del.", "Сдвиньте короткую балку до соседней детали.", "Schiebe einen kurzen Balken an das vorige Teil."]
+      - plate: spik3r-376
+        text: ["Slide the red bush up to the beam.", "Skyv den røde bøssingen inn til bjelken.", "Сдвиньте красную втулку до балки.", "Schiebe die rote Buchse bis an den Balken."]
+      - plate: spik3r-377
+        text: ["Press the two red blocks onto the black pins.", "Trykk begge de røde klossene på de svarte tappene.", "Наденьте оба красных блока на чёрные штифты.", "Drücke die beiden roten Blöcke auf die schwarzen Stifte."]
+      - plate: spik3r-378
+        text: ["Fit two black pins on this side of the beacon.", "Sett to svarte tapper på denne siden av IR-senderen.", "Вставьте два чёрных штифта с этой стороны маяка.", "Setze zwei schwarze Stifte auf dieser Seite des Senders ein."]
+      - plate: spik3r-379
+        text: ["Take a long dark grey axle.", "Ta en lang mørkegrå aksel.", "Возьмите длинную тёмно-серую ось.", "Nimm eine lange dunkelgraue Achse."]
+      - plate: spik3r-380
+        text: ["Fit the short beam flush with the rear end of the axle.", "Sett den korte bjelken kant i kant med bakenden av akselen.", "Наденьте короткую балку вровень с задним концом оси.", "Setze den kurzen Balken bündig ans hintere Achsende."]
+      - plate: spik3r-381
+        text: ["Slide the red block up to the beam. Point the round hole upwards.", "Skyv den røde klossen inn til bjelken. Vend det runde hullet oppover.", "Сдвиньте красный блок до балки. Направьте круглое отверстие вверх.", "Schiebe den roten Block an den Balken. Das runde Loch zeigt nach oben."]
+      - plate: spik3r-382
+        text: ["Slide a short beam up to the previous part.", "Skyv en kort bjelke inn til forrige del.", "Сдвиньте короткую балку до соседней детали.", "Schiebe einen kurzen Balken an das vorige Teil."]
+      - plate: spik3r-383
+        text: ["Slide the red block up to the beam. Point the round hole upwards.", "Skyv den røde klossen inn til bjelken. Vend det runde hullet oppover.", "Сдвиньте красный блок до балки. Направьте круглое отверстие вверх.", "Schiebe den roten Block an den Balken. Das runde Loch zeigt nach oben."]
+      - plate: spik3r-384
+        text: ["Slide a short beam up to the previous part.", "Skyv en kort bjelke inn til forrige del.", "Сдвиньте короткую балку до соседней детали.", "Schiebe einen kurzen Balken an das vorige Teil."]
+      - plate: spik3r-385
+        text: ["Slide the red bush up to the beam.", "Skyv den røde bøssingen inn til bjelken.", "Сдвиньте красную втулку до балки.", "Schiebe die rote Buchse bis an den Balken."]
+      - plate: spik3r-386
+        text: ["Press the two red blocks onto the black pins.", "Trykk begge de røde klossene på de svarte tappene.", "Наденьте оба красных блока на чёрные штифты.", "Drücke die beiden roten Blöcke auf die schwarzen Stifte."]
+      - plate: spik3r-387
+        text: ["Take a red block for the little claw.", "Ta en rød kloss til den lille kloen.", "Возьмите красный блок для маленькой клешни.", "Nimm einen roten Block für die kleine Schere."]
+      - plate: spik3r-388
+        text: ["Insert a black pin from below.", "Sett inn en svart tapp nedenfra.", "Вставьте чёрный штифт снизу.", "Drücke von unten einen schwarzen Stift ein."]
+      - plate: spik3r-389
+        text: ["Press one white claw against the red block.", "Trykk en hvit klo inn til den røde klossen.", "Прижмите белую клешню к красному блоку.", "Drücke eine weiße Schere an den roten Block."]
+      - plate: spik3r-390
+        text: ["Add the second claw. Turn the tips towards each other.", "Sett på den andre kloen. Vend spissene mot hverandre.", "Добавьте вторую клешню. Поверните кончики друг к другу.", "Stecke die zweite Schere auf. Drehe die Spitzen zueinander."]
+      - plate: spik3r-391
+        text: ["Slide the red block on until its outer face is flush with the axle tip. Leave a one-hole gap to the bush.", "Skyv den røde klossen på til utsiden flukter med akselenden. La det være ett hull mellom klossen og hylsen.", "Наденьте красный блок заподлицо с концом оси. Оставьте между блоком и втулкой зазор в одно деление.", "Schiebe den roten Verbinder bündig auf das Achsende. Lass eine Lochbreite Abstand zur Buchse."]
+      - plate: spik3r-392
+        text: ["Take a red block for the little claw.", "Ta en rød kloss til den lille kloen.", "Возьмите красный блок для маленькой клешни.", "Nimm einen roten Block für die kleine Schere."]
+      - plate: spik3r-393
+        text: ["Insert a black pin from below.", "Sett inn en svart tapp nedenfra.", "Вставьте чёрный штифт снизу.", "Drücke von unten einen schwarzen Stift ein."]
+      - plate: spik3r-394
+        text: ["Press one white claw against the red block.", "Trykk en hvit klo inn til den røde klossen.", "Прижмите белую клешню к красному блоку.", "Drücke eine weiße Schere an den roten Block."]
+      - plate: spik3r-395
+        text: ["Add the second claw. Turn the tips towards each other.", "Sett på den andre kloen. Vend spissene mot hverandre.", "Добавьте вторую клешню. Поверните кончики друг к другу.", "Stecke die zweite Schere auf. Drehe die Spitzen zueinander."]
+      - plate: spik3r-396
+        text: ["Slide the red block on until its outer face is flush with the axle tip. Leave a one-hole gap to the bush.", "Skyv den røde klossen på til utsiden flukter med akselenden. La det være ett hull mellom klossen og hylsen.", "Наденьте красный блок заподлицо с концом оси. Оставьте между блоком и втулкой зазор в одно деление.", "Schiebe den roten Verbinder bündig auf das Achsende. Lass eine Lochbreite Abstand zur Buchse."]
+      - plate: spik3r-397
+        text: ["Aim away from people and animals. Before play, lift off the white tip as one piece. Drop in one ball at a time and refit the tip.", "Sikt bort fra mennesker og dyr. Løft av den hvite spissen i ett stykke før lek. Legg i én ball om gangen og sett spissen på igjen.", "Направьте хвост в сторону от людей и животных. Перед игрой снимите белый наконечник целиком. Вложите шарики по одному и верните наконечник на место.", "Ziele nie auf Menschen oder Tiere. Ziehe vor dem Spielen die weiße Spitze am Stück ab. Lege die Kugeln einzeln ein und setze die Spitze wieder auf."]
+      - plate: spik3r-398
+        text: ["Keep the bug separate. Keep fingers away from the claws and legs.", "La billen stå for seg selv. Hold fingrene unna klør og bein.", "Жук остаётся отдельно. Не подносите пальцы к клешням и ногам.", "Lass den Käfer frei stehen. Halte die Finger von Scheren und Beinen fern."]
+  - title: ["Change the batteries", "Bytt batterier", "Замена батареек", "Batterien wechseln"]
+    steps:
+      - plate: spik3r-399
+        text: ["Switch off the EV3. Lift off the white tip. Empty the launcher and put the tip back.", "Slå av EV3. Løft av den hvite spissen. Tøm utskyteren og sett spissen på igjen.", "Выключите EV3. Снимите белый наконечник. Выньте все шарики и установите наконечник обратно.", "Schalte den EV3 aus. Ziehe die weiße Spitze ab. Leere den Werfer und stecke die Spitze wieder auf."]
+      - plate: spik3r-400
+        text: ["Hold the EV3. Pull the two front red pins out to the sides. Leave the two rear pins in place.", "Hold EV3. Trekk begge de fremre røde tappene ut til sidene. La de to bakre stå.", "Придерживайте EV3. Вытяните два передних красных штифта в стороны. Задние оставьте на месте.", "Halte den EV3 fest. Ziehe die beiden vorderen roten Stifte zur Seite heraus. Lass die hinteren stecken."]
+      - plate: spik3r-401
+        text: ["Leave the cables plugged in. Lift the EV3 with its two side panels about 4 cm off the four grey pins. Ask someone to hold it.", "La kablene stå i. Løft EV3 med sidepanelene omtrent 4 cm av de fire grå tappene. Be noen holde den.", "Оставьте кабели подключёнными. Поднимите EV3 с боковыми панелями примерно на 4 см с четырёх серых штифтов. Попросите кого-нибудь подержать его.", "Lass die Kabel eingesteckt. Hebe den EV3 mit beiden Seitenverkleidungen etwa 4 cm von den vier grauen Stiften ab. Bitte jemanden, ihn zu halten."]
+      - plate: spik3r-402
+        text: ["Release both clips and lift off the lid. Replace all six AA cells. Put everything back in reverse order.", "Løsne begge klipsene og ta av lokket. Bytt alle seks AA-batteriene. Sett alt tilbake i motsatt rekkefølge.", "Отожмите обе защёлки и снимите крышку. Замените все шесть батареек AA. Соберите всё в обратном порядке.", "Löse beide Laschen und nimm den Deckel ab. Wechsle alle sechs AA-Batterien. Baue alles in umgekehrter Reihenfolge wieder zusammen."]

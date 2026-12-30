@@ -1514,28 +1514,6 @@ r3ptar:
         - page: 87
           text: ["Mount the infrared sensor at the top. Add the side links and loop the cable loosely behind the neck.", "Fest IR-sensoren øverst. Sett på sidestagene og legg kabelen i en løs bue bak halsen.", "Закрепите ИК-датчик сверху. Добавьте боковые тяги и свободно уложите кабель за шеей.", "Setze den Infrarotsensor oben auf. Ergänze die Seitenstreben und lege das Kabel locker hinter den Hals."]
 
-spik3r:
-  credit: ["LEGO · 31313", "LEGO · 31313", "LEGO · 31313", "LEGO · 31313"]
-  chapters:
-    - title: ["Curved tail", "Buet hale", "Изогнутый хвост", "Gebogener Schwanz"]
-      steps:
-        - page: 5
-          text: ["Stand the large motor upright on the grey frame. Brace both sides with black beams.", "Sett den store motoren loddrett på den grå rammen. Støtt begge sider med svarte bjelker.", "Поставьте большой мотор вертикально на серую раму. Укрепите с двух сторон чёрными балками.", "Stelle den großen Motor aufrecht auf den grauen Rahmen. Stütze beide Seiten mit schwarzen Balken ab."]
-        - page: 13
-          text: ["Copy the angle in the side view before attaching the tail tip. Add the white panels and keep the tip empty.", "Følg vinkelen på sidebildet før du fester halespissen. Sett på de hvite platene og la spissen være tom.", "Сверьте угол с видом сбоку и прикрепите кончик хвоста. Добавьте белые панели. Оставьте наконечник пустым.", "Übernimm den Winkel aus der Seitenansicht und befestige die Schwanzspitze. Setze die weißen Platten auf und lass die Spitze leer."]
-        - page: 25
-          text: ["Join the tail to the EV3. Set this assembly aside while you build the underside.", "Fest halen til EV3-klossen. Legg denne delen til side mens du bygger undersiden.", "Прикрепите хвост к блоку EV3. Отложите узел, пока собираете нижнюю часть.", "Stecke den Schwanz an den EV3. Lege diese Einheit beiseite, während du die Unterseite baust."]
-    - title: ["Legs and pincers", "Bein og klør", "Ноги и клешни", "Beine und Scheren"]
-      steps:
-        - page: 29
-          text: ["Join the two remaining motors end to end. Fit the side connectors before adding the legs.", "Fest de to siste motorene ende mot ende. Monter sidekoblingene før du setter på beina.", "Соедините два оставшихся мотора торцами. Поставьте боковые соединители до установки ног.", "Verbinde die beiden übrigen Motoren an den Stirnseiten. Montiere die seitlichen Verbinder vor den Beinen."]
-        - page: 45
-          text: ["Build the bent legs with red tips. Make the second set as shown so the tips spread out on both sides.", "Bygg bøyde bein med røde spisser. Bygg det andre settet som vist så spissene spriker på begge sider.", "Соберите изогнутые ноги с красными концами. Второй комплект сделайте по рисунку, чтобы концы расходились по обе стороны.", "Baue die gebogenen Beine mit roten Spitzen. Baue den zweiten Satz wie gezeigt, damit die Spitzen beidseits nach außen zeigen."]
-        - page: 59
-          text: ["Compare the underside with the marked axle positions. Attach the body and run the cables clear of the legs.", "Sjekk undersiden mot de merkede akslingene. Fest kroppen og legg kablene unna beina.", "Сверьте оси снизу с отметками. Прикрепите корпус и отведите кабели от ног.", "Vergleiche die Achsen unten mit den Markierungen. Setze den Körper auf und halte die Kabel von den Beinen fern."]
-        - page: 71
-          text: ["Build the two front pincers. Mount the infrared eyes between them and build the separate beacon holder last.", "Bygg begge klørne foran. Fest IR-øynene mellom dem og bygg den løse holderen til IR-senderen til slutt.", "Соберите передние клешни. Между ними поставьте ИК-датчик. В конце соберите отдельную подставку для маяка.", "Baue beide Scheren vorn. Setze die Infrarotaugen dazwischen und baue zuletzt den separaten Halter für die Fernsteuerung."]
-
 explor3r:
   credit: ["Laurens Valk · Robotsquare", "Laurens Valk · Robotsquare", "Laurens Valk · Robotsquare", "Laurens Valk · Robotsquare"]
   chapters:
