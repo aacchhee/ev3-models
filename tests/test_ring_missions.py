@@ -87,7 +87,7 @@ class RingMissions(TestCase):
                 for gap, _ in lane.clearance:
                     # Calibrated first-entry range 60 ± 2 mm, 36 mm deep pocket.
                     self.assertTrue(5 <= 58-gap <= 62-gap <= 19)
-                self.assertLess(lane.strokes[-1], -35)
+                self.assertLess(sum(lane.strokes[-3:]), -35)
             self.assertFalse(self.run_lane(Lane(name, 200, disabled=True)).clearance)
 
     def test_single_box_at_two_distances(self):
@@ -128,13 +128,55 @@ class RingMissions(TestCase):
             for edge in edges:
                 demo = DEMOS[name]
                 inputs = dict(demo.inputs)
-                inputs[edge] = (29, [25]*9 + [60])
+                inputs[edge] = (29, [25]*9 + [60, 20, 20, 20])
                 events, status, _ = simulate(demo.lesson(), inputs=inputs, buttons=[2])
                 self.assertEqual(status[-1], Result.DONE)
                 self.assertEqual([a for mask, speed, a in moves(events) if mask == 1], [amount, amount])
                 self.assertLess(moves(events)[-1][1], 0)
-                inputs[edge] = (29, [60])
+                inputs[edge] = (29, [60, 20, 20, 20])
                 inputs[4] = (30, [2550])
                 events, _, _ = simulate(demo.lesson(), inputs=inputs, buttons=[2])
-                self.assertEqual(len(moves(events)), 1)
-                self.assertLess(moves(events)[0][1], 0)
+                self.assertEqual(len(moves(events)), 3)
+                self.assertTrue(all(speed < 0 for _, speed, _ in moves(events)))
+
+    def test_deep_border_and_uncleared_floor(self):
+        class Border(Lane):
+            def read(self, kind, port=0):
+                if kind == "reflection":
+                    return 80 if port == edge and depth + sum(self.strokes) >= 0 else 25
+                return super().read(kind, port)
+
+        for name, edge in ((CORE, 3), (TORQUE, 3), (TORQUE, 1)):
+            for depth in (50, 95, 500):
+                lane = Border(name, 2550, slip=.10)
+                self.run_lane(lane)
+                self.assertTrue(all(d < 0 for d in lane.strokes))
+                expected = 11 if depth == 500 else 8 if depth == 95 else (5 if name == TORQUE else 4)
+                self.assertEqual(len(lane.strokes), expected)
+                self.assertEqual(depth + sum(lane.strokes) >= 0, depth == 500)
+                dark = [25]*13
+                inputs = {1: (29, dark), 3: (29, dark), 4: (30, [2550])}
+                inputs[edge] = (29, [80]*len(lane.strokes) + [80 if depth == 500 else 25])
+                events, _, _ = simulate(DEMOS[name].lesson(), inputs=inputs, buttons=[2])
+                self.assertEqual(len(moves(events)), len(lane.strokes))
+                self.assertEqual(("led", 2) in events, depth == 500)
+
+    def test_one_stale_eye_and_failed_scan(self):
+        class Echoes(Lane):
+            def read(self, kind, port=0):
+                return next(streams[port]) if kind == "distance" else super().read(kind, port)
+
+        for pairs, advances in (
+                ([(180, 180)]*2, 0), ([(180, 800)]*2, 0), ([(800, 180)]*3, 0),
+                ([(210, 210), (800, 130), (130, 800)], 0),
+                ([(180, 180), (800, 160), (160, 800), (160, 160), (148, 160)], 1),
+                ([(180, 180), (800, 160), (160, 800), (160, 160), (160, 154)], 1)):
+            inputs = {2: (30, [a for a, _ in pairs]), 4: (30, [b for _, b in pairs])}
+            streams = {p: iter(seq) for p, (_, seq) in inputs.items()}
+            lane = self.run_lane(Echoes(SAM, 180))
+            self.assertAlmostEqual(lane.yaw, 0)
+            self.assertEqual(len(lane.strokes), advances)
+            events, _, _ = simulate(DEMOS[SAM].lesson(), inputs=inputs, buttons=[2])
+            turns = [e for e in events if e[0] == "step_sync" and e[4]]
+            self.assertEqual(sum(e[4]*e[5] for e in turns), 0)
+            self.assertEqual(len(moves(events))-len(turns), advances)

@@ -17,7 +17,7 @@ class FlipperCore(TestCase):
         self.assertEqual(self.play(mm=29), [])
 
     def test_edge_takes_priority_over_lift(self):
-        self.assertEqual(self.play(light=60, mm=50), [(6, -12, 86)])
+        self.assertEqual(self.play(light=60, mm=50), [(6, -12, 29)] * 11)
 
     def test_search_and_approach_are_bounded(self):
         self.assertEqual(self.play(mm=601), [(6, 10, 24)] * 4)
@@ -29,4 +29,4 @@ class FlipperCore(TestCase):
         demo = DEMOS["flipper-sumo-core"]
         events, _, _ = simulate(demo.lesson(), buttons=demo.buttons, inputs=demo.inputs)
         self.assertEqual(moves(events), [(6, 10, 24)] + [(6, 15, 26)] * 3 + [(6, 12, 8)] * 3
-                         + [(1, -10, 8), (1, -10, 7), (1, 10, 15), (6, -12, 86)])
+                         + [(1, -10, 8), (1, -10, 7), (1, 10, 15)] + [(6, -12, 29)] * 3)

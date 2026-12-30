@@ -291,7 +291,7 @@ class TripleTorque(Robot):
             Test(REFLECTION, self._sensor_port("reflection", pin, None) - 1, ">=", level)
             for pin in (self.wiring.left_edge, self.wiring.right_edge)))
 
-    @brick_method(max_iterations=39)
+    @brick_method(max_iterations=31)
     def mission(self):
         # Arm from the centre button only. Allow time to take hands away.
         running = 0
@@ -305,7 +305,7 @@ class TripleTorque(Robot):
                 self.wait(0.2)
         last = 0
         steps = 0
-        while running == 1 and steps < 38:
+        while running == 1 and steps < 30:
             steps += 1
             self.wait(0.1)
             # Read the floor first. A bad echo must never suppress escape.
@@ -345,9 +345,21 @@ class TripleTorque(Robot):
                 self.motor("A", degrees=5, speed=15)
                 self.wait(0.15)
                 self.motor("A", degrees=10, speed=-15)
-        # Lower before reversing, even if the border appears.
+        # Lower before reversing. Three short moves free the tool.
+        # Keep checking the floor until all eyes see dark or the limit is hit.
         if running == 2 or running == 3:
-            self.retreat()
+            backs = 0
+            floor = 100
+            while backs < 11 and (backs < 3 or floor >= 40):
+                backs += 1
+                self.retreat()
+                self.wait(0.1)
+                left_light = self.left_border_light()
+                right_light = self.right_border_light()
+                floor = max(left_light, right_light)
+            if floor >= 40:
+                self.led("red")
+                self.wait(2)
 
     @command
     def close_gap(self):
@@ -359,7 +371,7 @@ class TripleTorque(Robot):
 
     @command
     def retreat(self):
-        self._drive_wheels(degrees=252, speed=-12)
+        self._drive_wheels(degrees=84, speed=-12)
 
     @command
     def advance_step(self):

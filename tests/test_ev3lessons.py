@@ -134,12 +134,12 @@ class Designs(TestCase):
     def test_ring_edge_precedes_tool_and_motion(self):
         self.assertEqual(moves(replay("triple-torque").events),
                          [(6, 15, 60)] * 4 + [(6, 12, 24)] * 3 +
-                         [(1, 15, 5), (1, 15, 5), (1, -15, 10), (6, -12, 252)])
-        for a, b, mm, button, expected in ((60, 30, 100, 2, [(6, -12, 252)]),
-                                           (30, 60, 2550, 2, [(6, -12, 252)]),
+                         [(1, 15, 5), (1, 15, 5), (1, -15, 10)] + [(6, -12, 84)] * 3)
+        for a, b, mm, button, expected in ((60, 30, 100, 2, [(6, -12, 84)] * 3),
+                                           (30, 60, 2550, 2, [(6, -12, 84)] * 3),
                                            (30, 30, 2550, 2, []), (30, 30, 100, 0, []),
                                            (30, 30, 50, 2, [])):
-            inputs = {1: (29, [a]), 3: (29, [b]), 4: (30, [mm])}
+            inputs = {1: (29, [a, 20, 20, 20]), 3: (29, [b, 20, 20, 20]), 4: (30, [mm])}
             events, _, _ = simulate(e.triple_torque(), inputs=inputs, buttons=[button])
             self.assertEqual(moves(events), expected)
         events, _, _ = simulate(e.flipper_sumo(), inputs={3: (29, [60]), 4: (33, [9])})
