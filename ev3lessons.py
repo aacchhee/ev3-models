@@ -699,6 +699,7 @@ class Seesaw(CheckedMotors, Mechanism):
 class Porter(CheckedMotors, Mechanism):
     """Page 16 roller pair above its shaft at rest. Positive A lowers the left pad."""
 
+    _coupled_motion = True
     steering_motor = "A"
     crank_motor = "D"
     _motor_families = ((steering_motor, "medium"), (crank_motor, "large"))

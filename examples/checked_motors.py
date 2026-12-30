@@ -10,6 +10,18 @@ from runner import _check_timeout, run_lesson
 MOTOR_TYPES = {"large": ev.EV3_LARGE_MOTOR, "medium": ev.EV3_MEDIUM_MOTOR}
 
 
+class _CoupledLesson(_Lesson):
+    """Do not drive one axis after its supporting axis has disappeared."""
+
+    def drive(self, step, action):
+        for port, family in self.coupled:
+            kind, mode = self.p.local(), self.p.local()
+            fault = self.fault(Result.NO_MOTOR, port.bit_length())
+            self.p.emit(ev.opInput_Device, ev.GET_TYPEMODE, 0, ev.port_motor_input(port), kind, mode)
+            self.p.jump(ev.opJr_Neq8, fault, kind, MOTOR_TYPES[family])
+        super().drive(step, action)
+
+
 class CheckedMotors:
     """Compile the pinned recorder's lesson with a model-specific preflight."""
 
@@ -31,7 +43,11 @@ class CheckedMotors:
         if not actions:
             raise ValueError("add at least one action")
         _budget(actions)
-        lesson = _Lesson(actions)
+        if getattr(self, "_coupled_motion", False):
+            lesson = _CoupledLesson(actions)
+            lesson.coupled = self._checked_motor_ports()
+        else:
+            lesson = _Lesson(actions)
         p = lesson.p
         kind, mode = p.local(), p.local()
         p.emit(ev.opMove8_8, 1, ev.GVX(1))

@@ -68,6 +68,20 @@ class WalkingPrograms(TestCase):
         self.assertEqual(status[-1], Result.NO_MOTOR)
         self.assertFalse(moves(events))
 
+    def test_steering_disconnect_prevents_next_crank_pulse(self):
+        for replaced in (126, 7):
+            motors = dict(TYPES["porter"])
+
+            def beacon():
+                yield (-8, 50)
+                motors[0] = replaced
+                yield from repeat((-8, 50))
+
+            events, status, _ = simulate(DEMOS["porter"].lesson(), buttons=(2,),
+                                         motor_types=motors, inputs={4: (33, beacon())})
+            self.assertEqual(status[-1], Result.NO_MOTOR)
+            self.assertEqual(traced(events), [("A", 88)])
+
     def test_beacon_following(self):
         # Each bearing covers one complete crank turn. The roller must remain
         # on the chosen side as D turns. A button code does not select a side.
