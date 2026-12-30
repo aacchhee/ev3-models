@@ -7,7 +7,7 @@ def lesson(robot: ClassroomRobot):
     STEERING = "A"
     LEGS = "D"
     HEAD = 4
-    CHANNEL = 1
+    # Channel 1 is the default on this beacon.
     CONTACT = 88
 
     # With the cart loaded, check both contact positions by hand first.
@@ -23,8 +23,8 @@ def lesson(robot: ClassroomRobot):
     running = 1
     for step in range(16):
         if running == 1:
-            heading = robot.beacon_heading(HEAD, CHANNEL)
-            distance = robot.beacon_distance(HEAD, CHANNEL)
+            heading = robot.beacon_heading(HEAD)
+            distance = robot.beacon_distance(HEAD)
             if distance < 15 or distance > 85 or abs(heading) > 25:
                 running = 0
             else:
@@ -37,8 +37,8 @@ def lesson(robot: ClassroomRobot):
                 # The chosen roller stays down throughout the crank pulse.
                 robot.motor_to(STEERING, target, 20)
                 # Steering takes time. Check again before putting weight on a foot.
-                heading = robot.beacon_heading(HEAD, CHANNEL)
-                distance = robot.beacon_distance(HEAD, CHANNEL)
+                heading = robot.beacon_heading(HEAD)
+                distance = robot.beacon_distance(HEAD)
                 if distance < 15 or distance > 85 or abs(heading) > 25:
                     running = 0
                 else:
