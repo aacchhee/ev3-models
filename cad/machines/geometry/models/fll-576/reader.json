@@ -1,0 +1,1101 @@
+{
+  "kit": "45544",
+  "steps": [
+    {
+      "parts": {
+        "95646c01-15": 1
+      },
+      "text": [
+        "Fit the rechargeable battery or six AA cells.\nStand the EV3 upright with A–D on top and the screen towards you.",
+        "Sett inn det oppladbare batteriet eller seks AA-batterier.\nSett EV3 på høykant med A–D øverst og skjermen mot deg.",
+        "Вставьте аккумулятор или шесть батареек AA.\nПоставьте EV3 разъёмами A–D вверх и экраном к себе.",
+        "Setze den Akku oder sechs AA-Zellen ein.\nStelle den EV3 mit A–D oben und dem Bildschirm zu dir auf."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/1.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 1,
+        "6558-1": 1
+      },
+      "text": [
+        "Look at the left side.\nIn the lower row of three, put a black pin at the top and the short end of a blue pin at the bottom.",
+        "Se på venstre side.\nI den nederste rekken med tre hull setter du en svart pinne øverst og kortenden av en blå nederst.",
+        "Посмотрите на левый бок.\nВ нижнем ряду из трёх отверстий вставьте сверху чёрный штифт, а снизу короткий конец синего.",
+        "Sieh auf die linke Seite.\nStecke in der unteren Dreierreihe oben einen schwarzen Stift und unten das kurze Ende eines blauen ein."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/2.webp"
+      ]
+    },
+    {
+      "parts": {
+        "64179-71": 1
+      },
+      "text": [
+        "Press on a frame by the middle two side holes of a long edge. The frame extends towards the screen side.",
+        "Trykk på en ramme med de to midtre sidehullene i langsiden. Rammen peker mot skjermsiden.",
+        "Наденьте раму двумя средними боковыми отверстиями длинной стороны. Рама выступает в сторону экрана.",
+        "Drücke den Rahmen mit den beiden mittleren Seitenlöchern einer langen Kante auf. Er ragt zur Bildschirmseite vor."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/3.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 1
+      },
+      "text": [
+        "Put a black pin in the bottom corner below the blue one.",
+        "Sett en svart pinne i det nederste hjørnet under den blå.",
+        "Под синим штифтом вставьте в нижний угол чёрный.",
+        "Stecke einen schwarzen Stift in die untere Ecke unter dem blauen."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/4.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32316-71": 1
+      },
+      "text": [
+        "Fit a grey 5L beam over them through holes 2 and 4. One hole hangs below the frame.",
+        "Sett på en grå 5L-bjelke med hull 2 og 4. Ett hull henger under rammen.",
+        "Наденьте серую балку 5L отверстиями 2 и 4. Одно отверстие выступает снизу.",
+        "Stecke einen grauen 5L-Balken mit Loch 2 und 4 auf. Ein Loch ragt unten über."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/5.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 2
+      },
+      "text": [
+        "Put black pins in the same two positions on the other long edge.",
+        "Sett svarte pinner på de samme to stedene på den andre langsiden.",
+        "Вставьте чёрные штифты в те же места на второй длинной стороне.",
+        "Stecke schwarze Stifte an dieselben zwei Stellen der anderen Längskante."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/6.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32316-71": 1
+      },
+      "text": [
+        "Add a second grey 5L beam at the same height. Use holes 2 and 4.",
+        "Sett en grå 5L-bjelke til i samme høyde. Bruk hull 2 og 4.",
+        "На той же высоте поставьте вторую серую балку 5L. Используйте отверстия 2 и 4.",
+        "Setze einen zweiten grauen 5L-Balken auf gleicher Höhe auf. Nimm Loch 2 und 4."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/7.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 2
+      },
+      "text": [
+        "Put a black pin in each low end, pointing out.",
+        "Sett en svart pinne i hver nedre ende, vendt utover.",
+        "Вставьте в нижние концы по чёрному штифту наружу.",
+        "Stecke unten je einen schwarzen Stift nach außen ein."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/8.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32278-15": 1
+      },
+      "text": [
+        "Fit the white 15L foot. Count holes 8 and 12 from the back.",
+        "Sett på den hvite 15L-foten. Tell hull 8 og 12 bakfra.",
+        "Наденьте белую опору 15L. Сзади отсчитайте отверстия 8 и 12.",
+        "Setze den weißen 15L-Fuß auf. Zähle Loch 8 und 12 von hinten."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/9.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 1,
+        "6558-1": 1
+      },
+      "text": [
+        "Look at the right side.\nIn the lower row of three, put a black pin at the top and the short end of a blue pin at the bottom.",
+        "Se på høyre side.\nI den nederste rekken med tre hull setter du en svart pinne øverst og kortenden av en blå nederst.",
+        "Посмотрите на правый бок.\nВ нижнем ряду из трёх отверстий вставьте сверху чёрный штифт, а снизу короткий конец синего.",
+        "Sieh auf die rechte Seite.\nStecke in der unteren Dreierreihe oben einen schwarzen Stift und unten das kurze Ende eines blauen ein."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/10.webp"
+      ]
+    },
+    {
+      "parts": {
+        "64179-71": 1
+      },
+      "text": [
+        "Press on a frame by the middle two side holes of a long edge. The frame extends towards the screen side.",
+        "Trykk på en ramme med de to midtre sidehullene i langsiden. Rammen peker mot skjermsiden.",
+        "Наденьте раму двумя средними боковыми отверстиями длинной стороны. Рама выступает в сторону экрана.",
+        "Drücke den Rahmen mit den beiden mittleren Seitenlöchern einer langen Kante auf. Er ragt zur Bildschirmseite vor."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/11.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 1
+      },
+      "text": [
+        "Put a black pin in the bottom corner below the blue one.",
+        "Sett en svart pinne i det nederste hjørnet under den blå.",
+        "Под синим штифтом вставьте в нижний угол чёрный.",
+        "Stecke einen schwarzen Stift in die untere Ecke unter dem blauen."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/12.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32316-71": 1
+      },
+      "text": [
+        "Fit a grey 5L beam over them through holes 2 and 4. One hole hangs below the frame.",
+        "Sett på en grå 5L-bjelke med hull 2 og 4. Ett hull henger under rammen.",
+        "Наденьте серую балку 5L отверстиями 2 и 4. Одно отверстие выступает снизу.",
+        "Stecke einen grauen 5L-Balken mit Loch 2 und 4 auf. Ein Loch ragt unten über."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/13.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 2
+      },
+      "text": [
+        "Put black pins in the same two positions on the other long edge.",
+        "Sett svarte pinner på de samme to stedene på den andre langsiden.",
+        "Вставьте чёрные штифты в те же места на второй длинной стороне.",
+        "Stecke schwarze Stifte an dieselben zwei Stellen der anderen Längskante."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/14.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32316-71": 1
+      },
+      "text": [
+        "Add a second grey 5L beam at the same height. Use holes 2 and 4.",
+        "Sett en grå 5L-bjelke til i samme høyde. Bruk hull 2 og 4.",
+        "На той же высоте поставьте вторую серую балку 5L. Используйте отверстия 2 и 4.",
+        "Setze einen zweiten grauen 5L-Balken auf gleicher Höhe auf. Nimm Loch 2 und 4."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/15.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 2
+      },
+      "text": [
+        "Put a black pin in each low end, pointing out.",
+        "Sett en svart pinne i hver nedre ende, vendt utover.",
+        "Вставьте в нижние концы по чёрному штифту наружу.",
+        "Stecke unten je einen schwarzen Stift nach außen ein."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/16.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32278-15": 1
+      },
+      "text": [
+        "Fit the white 15L foot. Count holes 8 and 12 from the back.",
+        "Sett på den hvite 15L-foten. Tell hull 8 og 12 bakfra.",
+        "Наденьте белую опору 15L. Сзади отсчитайте отверстия 8 и 12.",
+        "Setze den weißen 15L-Fuß auf. Zähle Loch 8 und 12 von hinten."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/17.webp"
+      ]
+    },
+    {
+      "parts": {
+        "6558-1": 2
+      },
+      "text": [
+        "Face the screen. On the right, put the short ends of two blue pins in the first and last holes of the upper row of three.",
+        "Se på skjermen. På høyre side setter du kortendene av to blå pinner i første og siste hull i øvre rekke med tre hull.",
+        "Смотрите на экран. Справа вставьте короткие концы синих штифтов в крайние отверстия верхнего ряда из трёх.",
+        "Sieh auf den Bildschirm. Stecke rechts zwei blaue Stifte mit dem kurzen Ende in die äußeren Löcher der oberen Dreierreihe."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/18.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32523-0": 1
+      },
+      "text": [
+        "Slide a black 3L beam onto both pins, tight against the EV3.",
+        "Skyv en svart 3L-bjelke på begge pinnene, helt inn mot klossen.",
+        "Наденьте на оба штифта чёрную балку 3L вплотную к блоку.",
+        "Schiebe einen schwarzen 3L-Balken auf beide Stifte, dicht an den EV3."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/19.webp"
+      ]
+    },
+    {
+      "parts": {
+        "95658-15": 1
+      },
+      "text": [
+        "Hold the large motor upright, red hub on top, flat face to the front. Press it onto the two blue pins. Its cross hole is between them.",
+        "Hold den store motoren loddrett med det røde navet øverst og den flate siden framover. Trykk den på de to blå pinnene. Krysshullet er mellom dem.",
+        "Держите большой мотор вертикально, красной ступицей вверх, плоской стороной вперёд. Наденьте его на два синих штифта. Крестовое отверстие находится между ними.",
+        "Halte den großen Motor senkrecht, die rote Nabe oben, die flache Seite nach vorn. Drücke ihn auf die zwei blauen Stifte. Das Kreuzloch sitzt dazwischen."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/20.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 2
+      },
+      "text": [
+        "Turn the red hub until two round holes are level with the cross.\nPut two black pins in those holes on the side facing the EV3.",
+        "Drei det røde navet til to av de runde hullene er i høyde med krysset.\nSett to svarte pinner i disse hullene på navsiden mot EV3.",
+        "Поверните красную ступицу так, чтобы два круглых отверстия были на одной высоте с крестом.\nСо стороны блока EV3 вставьте в эти отверстия два чёрных штифта.",
+        "Drehe die rote Nabe, bis zwei ihrer runden Löcher auf der Höhe des Kreuzes sind.\nStecke zwei schwarze Stifte auf der Seite zum EV3 in diese Löcher."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/21.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 2
+      },
+      "text": [
+        "Put two black pins into the same holes from the other side.",
+        "Sett to svarte pinner i de samme hullene fra motsatt side.",
+        "В те же отверстия с другой стороны вставьте два чёрных штифта.",
+        "Stecke von der anderen Seite zwei schwarze Stifte in dieselben Löcher."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/22.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32278-15": 1
+      },
+      "text": [
+        "Build the left half on the table. Lay out a white 15L beam.",
+        "Bygg venstre halvdel på bordet. Legg frem en hvit 15L-bjelke.",
+        "Соберите левую половину на столе. Положите белую балку 15L.",
+        "Baue die linke Hälfte auf dem Tisch. Lege einen weißen 15L-Balken bereit."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/23.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 2
+      },
+      "text": [
+        "From inside, put black pins in holes 1 and 3 from the back.",
+        "Sett svarte pinner innenfra i hull 1 og 3 bakfra.",
+        "Изнутри вставьте чёрные штифты в отверстия 1 и 3 сзади.",
+        "Stecke von innen schwarze Stifte in Loch 1 und 3 von hinten."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/24.webp"
+      ]
+    },
+    {
+      "parts": {
+        "40490-71": 1
+      },
+      "text": [
+        "Fit a grey 9L beam by holes 7 and 9 from its free end.",
+        "Sett på en grå 9L-bjelke med hull 7 og 9 fra den frie enden.",
+        "Наденьте серую балку 9L отверстиями 7 и 9 от свободного конца.",
+        "Setze einen grauen 9L-Balken mit Loch 7 und 9 vom freien Ende auf."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/25.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 2
+      },
+      "text": [
+        "On the same side put black pins in holes 1 and 3 from the front of the white beam.",
+        "På samme side setter du svarte pinner i hull 1 og 3 forfra på den hvite bjelken.",
+        "С той же стороны вставьте чёрные штифты в отверстия 1 и 3 спереди белой балки.",
+        "Stecke auf derselben Seite schwarze Stifte in Loch 1 und 3 von vorne am weißen Balken."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/26.webp"
+      ]
+    },
+    {
+      "parts": {
+        "41239-71": 1
+      },
+      "text": [
+        "Fit the grey 13L beam by holes 1 and 3 from its back end.",
+        "Sett på den grå 13L-bjelken med hull 1 og 3 bakfra.",
+        "Наденьте серую балку 13L отверстиями 1 и 3 сзади.",
+        "Setze den grauen 13L-Balken mit Loch 1 und 3 von hinten auf."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/27.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 2
+      },
+      "text": [
+        "From outside put black pins in holes 7 and 9 of the 13L beam. Count from the back.",
+        "Sett svarte pinner utenfra i hull 7 og 9 på 13L-bjelken. Tell bakfra.",
+        "Снаружи вставьте чёрные штифты в отверстия 7 и 9 балки 13L. Считайте сзади.",
+        "Stecke von außen schwarze Stifte in Loch 7 und 9 des 13L-Balkens. Zähle von hinten."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/28.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32526-15": 1
+      },
+      "text": [
+        "Fit a white L beam with its corner on the rear pin. The long arm points down.",
+        "Sett på en hvit L-bjelke med hjørnet på bakerste pinne. Langarmen peker ned.",
+        "Установите белый уголок углом на задний штифт. Длинное плечо направьте вниз.",
+        "Setze einen weißen Winkel mit der Ecke auf den hinteren Stift. Der lange Arm zeigt nach unten."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/29.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 2
+      },
+      "text": [
+        "Put two more black pins in holes 10 and 12 from the back of the same beam.",
+        "Sett to svarte pinner til i hull 10 og 12 bakfra på samme bjelke.",
+        "На той же балке вставьте ещё два чёрных штифта в отверстия 10 и 12 сзади.",
+        "Stecke zwei weitere schwarze Stifte in Loch 10 und 12 desselben Balkens von hinten."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/30.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32526-15": 1
+      },
+      "text": [
+        "Fit a white L beam with its corner on the front pin. The long arm points down.",
+        "Sett på en hvit L-bjelke med hjørnet på fremste pinne. Langarmen peker ned.",
+        "Установите белый уголок углом на передний штифт. Длинное плечо направьте вниз.",
+        "Setze einen weißen Winkel mit der Ecke auf den vorderen Stift. Der lange Arm zeigt nach unten."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/31.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 2
+      },
+      "text": [
+        "From inside, put black pins in the first and fourth holes below the corner of the rear white L beam.",
+        "Sett svarte pinner innenfra i første og fjerde hull under hjørnet på den bakre hvite L-bjelken.",
+        "Изнутри вставьте чёрные штифты в первое и четвёртое отверстия ниже угла заднего белого уголка.",
+        "Stecke von innen schwarze Stifte in das erste und vierte Loch unter der Ecke des hinteren weißen Winkels."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/32.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32526-71": 1
+      },
+      "text": [
+        "Press a grey L beam onto these two pins on each half. The short arm is at the bottom and points to the front.",
+        "Trykk en grå L-bjelke på disse to pinnene på hver halvdel. Den korte armen er nederst og peker framover.",
+        "На каждой половине наденьте на эти два штифта серую угловую балку. Короткое плечо внизу и смотрит вперёд.",
+        "Drücke auf jeder Hälfte einen grauen Winkelbalken auf diese zwei Stifte. Der kurze Arm ist unten und zeigt nach vorn."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/33.webp"
+      ]
+    },
+    {
+      "parts": {
+        "6558-1": 2
+      },
+      "text": [
+        "Put the short ends of blue pins into the two free holes in the short grey arm. Leave the long ends towards you.",
+        "Sett kortendene av blå pinner i de to ledige hullene i den korte grå armen. Langendene vender mot deg.",
+        "Вставьте короткие концы синих штифтов в два свободных отверстия короткого серого плеча. Длинные концы к себе.",
+        "Stecke die kurzen Enden blauer Stifte in die beiden freien Löcher des kurzen grauen Arms. Die langen Enden zeigen zu dir."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/34.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32523-2": 1
+      },
+      "text": [
+        "Slide the green 3L beam onto the pins. Its front end lines up with the grey tip.",
+        "Skyv den grønne 3L-bjelken inn på pinnene. Fremre ende flukter med den grå spissen.",
+        "Наденьте зелёную балку 3L на штифты. Передний конец вровень с серым кончиком.",
+        "Schiebe den grünen 3L-Balken auf die Stifte. Sein vorderes Ende liegt bündig mit der grauen Spitze."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/35.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "Keep the arm level. Use holes 7 and 9 of the white beam from the back for the two hub pins.",
+        "Hold armen vannrett. Bruk hull 7 og 9 bakfra på den hvite bjelken til de to navpinnene.",
+        "Держите стрелу горизонтально. Наденьте белую балку на штифты ступицы отверстиями 7 и 9 сзади.",
+        "Halte den Arm waagerecht. Setze Loch 7 und 9 des weißen Balkens von hinten auf die beiden Nabenstifte."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/36.webp"
+      ]
+    },
+    {
+      "parts": {
+        "3708-0": 1
+      },
+      "text": [
+        "Push the 12L axle through the last hole at the back. Leave 4½L outside.",
+        "Skyv 12L-akselen gjennom bakerste hull. La 4½L stikke ut på utsiden.",
+        "Вставьте ось 12L в крайнее заднее отверстие. Оставьте 4½L снаружи.",
+        "Schiebe die 12L-Achse durch das hinterste Loch. Lass außen 4½L frei."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/37.webp"
+      ]
+    },
+    {
+      "parts": {
+        "3713-71": 1
+      },
+      "text": [
+        "Slide a bush onto the inner end up to the grey beam. Support the axle and arm on a box.",
+        "Skyv en bøssing på innsiden helt inn til den grå bjelken. Støtt akselen og armen på en eske.",
+        "Изнутри наденьте втулку вплотную к серой балке. Подоприте ось и стрелу коробкой.",
+        "Schiebe innen eine Buchse bis an den grauen Balken. Stütze Achse und Arm auf einer Schachtel ab."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/38.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32278-15": 1
+      },
+      "text": [
+        "Build the right half on the table. Reverse the sides of the white 15L beam.",
+        "Bygg høyre halvdel på bordet. Snu den hvite 15L-bjelken speilvendt.",
+        "Правую половину соберите на столе. Поверните белую балку 15L другой стороной.",
+        "Baue die rechte Hälfte auf dem Tisch. Verwende die andere Seite des weißen 15L-Balkens."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/39.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 2
+      },
+      "text": [
+        "From inside, put black pins in holes 1 and 3 from the back.",
+        "Sett svarte pinner innenfra i hull 1 og 3 bakfra.",
+        "Изнутри вставьте чёрные штифты в отверстия 1 и 3 сзади.",
+        "Stecke von innen schwarze Stifte in Loch 1 und 3 von hinten."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/40.webp"
+      ]
+    },
+    {
+      "parts": {
+        "40490-71": 1
+      },
+      "text": [
+        "Fit a grey 9L beam by holes 7 and 9 from its free end.",
+        "Sett på en grå 9L-bjelke med hull 7 og 9 fra den frie enden.",
+        "Наденьте серую балку 9L отверстиями 7 и 9 от свободного конца.",
+        "Setze einen grauen 9L-Balken mit Loch 7 und 9 vom freien Ende auf."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/41.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 2
+      },
+      "text": [
+        "On the same side put black pins in holes 1 and 3 from the front of the white beam.",
+        "På samme side setter du svarte pinner i hull 1 og 3 forfra på den hvite bjelken.",
+        "С той же стороны вставьте чёрные штифты в отверстия 1 и 3 спереди белой балки.",
+        "Stecke auf derselben Seite schwarze Stifte in Loch 1 und 3 von vorne am weißen Balken."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/42.webp"
+      ]
+    },
+    {
+      "parts": {
+        "41239-71": 1
+      },
+      "text": [
+        "Fit the grey 13L beam by holes 1 and 3 from its back end.",
+        "Sett på den grå 13L-bjelken med hull 1 og 3 bakfra.",
+        "Наденьте серую балку 13L отверстиями 1 и 3 сзади.",
+        "Setze den grauen 13L-Balken mit Loch 1 und 3 von hinten auf."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/43.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 2
+      },
+      "text": [
+        "From outside put black pins in holes 7 and 9 of the 13L beam. Count from the back.",
+        "Sett svarte pinner utenfra i hull 7 og 9 på 13L-bjelken. Tell bakfra.",
+        "Снаружи вставьте чёрные штифты в отверстия 7 и 9 балки 13L. Считайте сзади.",
+        "Stecke von außen schwarze Stifte in Loch 7 und 9 des 13L-Balkens. Zähle von hinten."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/44.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32526-15": 1
+      },
+      "text": [
+        "Fit a white L beam with its corner on the rear pin. The long arm points down.",
+        "Sett på en hvit L-bjelke med hjørnet på bakerste pinne. Langarmen peker ned.",
+        "Установите белый уголок углом на задний штифт. Длинное плечо направьте вниз.",
+        "Setze einen weißen Winkel mit der Ecke auf den hinteren Stift. Der lange Arm zeigt nach unten."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/45.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 2
+      },
+      "text": [
+        "Put two more black pins in holes 10 and 12 from the back of the same beam.",
+        "Sett to svarte pinner til i hull 10 og 12 bakfra på samme bjelke.",
+        "На той же балке вставьте ещё два чёрных штифта в отверстия 10 и 12 сзади.",
+        "Stecke zwei weitere schwarze Stifte in Loch 10 und 12 desselben Balkens von hinten."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/46.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32526-15": 1
+      },
+      "text": [
+        "Fit a white L beam with its corner on the front pin. The long arm points down.",
+        "Sett på en hvit L-bjelke med hjørnet på fremste pinne. Langarmen peker ned.",
+        "Установите белый уголок углом на передний штифт. Длинное плечо направьте вниз.",
+        "Setze einen weißen Winkel mit der Ecke auf den vorderen Stift. Der lange Arm zeigt nach unten."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/47.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 2
+      },
+      "text": [
+        "From inside, put black pins in the first and fourth holes below the corner of the rear white L beam.",
+        "Sett svarte pinner innenfra i første og fjerde hull under hjørnet på den bakre hvite L-bjelken.",
+        "Изнутри вставьте чёрные штифты в первое и четвёртое отверстия ниже угла заднего белого уголка.",
+        "Stecke von innen schwarze Stifte in das erste und vierte Loch unter der Ecke des hinteren weißen Winkels."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/48.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32526-71": 1
+      },
+      "text": [
+        "Press a grey L beam onto these two pins on each half. The short arm is at the bottom and points to the front.",
+        "Trykk en grå L-bjelke på disse to pinnene på hver halvdel. Den korte armen er nederst og peker framover.",
+        "На каждой половине наденьте на эти два штифта серую угловую балку. Короткое плечо внизу и смотрит вперёд.",
+        "Drücke auf jeder Hälfte einen grauen Winkelbalken auf diese zwei Stifte. Der kurze Arm ist unten und zeigt nach vorn."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/49.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "Keep the arm level. Use holes 7 and 9 of the white beam from the back for the two hub pins.\nGuide the rear hole onto the axle and the grey tip onto the two blue pins at the same time.",
+        "Hold armen vannrett. Bruk hull 7 og 9 bakfra på den hvite bjelken til de to navpinnene.\nFør samtidig det bakre hullet inn på akselen og den grå spissen på begge blå pinner.",
+        "Держите стрелу горизонтально. Наденьте белую балку на штифты ступицы отверстиями 7 и 9 сзади.\nОдновременно наденьте заднее отверстие на ось, а серый конец на оба синих штифта.",
+        "Halte den Arm waagerecht. Setze Loch 7 und 9 des weißen Balkens von hinten auf die beiden Nabenstifte.\nFädle gleichzeitig das hintere Loch auf die Achse und die graue Spitze auf beide blauen Stifte."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/50.webp"
+      ]
+    },
+    {
+      "parts": {
+        "3713-71": 2
+      },
+      "text": [
+        "From both ends slide bushes up to the grey beams. Centre the axle.",
+        "Skyv bøssinger inn fra begge ender helt til de grå bjelkene. Sentrer akselen.",
+        "С обоих концов наденьте втулки до серых балок. Выровняйте ось.",
+        "Schiebe von beiden Enden Buchsen bis an die grauen Balken. Richte die Achse mittig aus."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/51.webp"
+      ]
+    },
+    {
+      "parts": {
+        "56908-71": 1
+      },
+      "text": [
+        "Start a wheel on the table. The long tube will face out.",
+        "Begynn på et hjul på bordet. Det lange røret skal vende ut.",
+        "Начните собирать колесо на столе. Длинная трубка будет снаружи.",
+        "Beginne ein Rad auf dem Tisch. Das lange Rohr zeigt später nach außen."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/52.webp"
+      ]
+    },
+    {
+      "parts": {
+        "41897-0": 1
+      },
+      "text": [
+        "Stretch the tyre over the rim and seat both edges.",
+        "Tre dekket på felgen og trykk begge kantene på plass.",
+        "Натяните шину на обод и заправьте оба края.",
+        "Ziehe den Reifen auf die Felge und drücke beide Ränder fest."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/53.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "Slide it onto the empty end shown, long tube out. Support the arm.",
+        "Skyv hjulet inn på den viste enden med langt rør ut. Støtt armen.",
+        "Наденьте колесо на указанный конец длинной трубкой наружу. Поддерживайте стрелу.",
+        "Schiebe es mit dem langen Rohr nach außen auf das gezeigte Ende. Stütze den Arm."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/54.webp"
+      ]
+    },
+    {
+      "parts": {
+        "3713-71": 1
+      },
+      "text": [
+        "Secure the wheel with a bush flush with the axle end.",
+        "Fest hjulet med en bøssing i flukt med akselenden.",
+        "Закрепите колесо втулкой вровень с концом оси.",
+        "Sichere das Rad mit einer Buchse bündig am Achsende."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/55.webp"
+      ]
+    },
+    {
+      "parts": {
+        "56908-71": 1
+      },
+      "text": [
+        "Start a wheel on the table. The long tube will face out.",
+        "Begynn på et hjul på bordet. Det lange røret skal vende ut.",
+        "Начните собирать колесо на столе. Длинная трубка будет снаружи.",
+        "Beginne ein Rad auf dem Tisch. Das lange Rohr zeigt später nach außen."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/56.webp"
+      ]
+    },
+    {
+      "parts": {
+        "41897-0": 1
+      },
+      "text": [
+        "Stretch the tyre over the rim and seat both edges.",
+        "Tre dekket på felgen og trykk begge kantene på plass.",
+        "Натяните шину на обод и заправьте оба края.",
+        "Ziehe den Reifen auf die Felge und drücke beide Ränder fest."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/57.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "Slide it onto the empty end shown, long tube out. Support the arm.",
+        "Skyv hjulet inn på den viste enden med langt rør ut. Støtt armen.",
+        "Наденьте колесо на указанный конец длинной трубкой наружу. Поддерживайте стрелу.",
+        "Schiebe es mit dem langen Rohr nach außen auf das gezeigte Ende. Stütze den Arm."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/58.webp"
+      ]
+    },
+    {
+      "parts": {
+        "3713-71": 1
+      },
+      "text": [
+        "Secure the wheel with a bush flush with the axle end.",
+        "Fest hjulet med en bøssing i flukt med akselenden.",
+        "Закрепите колесо втулкой вровень с концом оси.",
+        "Sichere das Rad mit einer Buchse bündig am Achsende."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/59.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 2
+      },
+      "text": [
+        "Face the screen. On the front left white L beam insert two pins from the left, in holes 3 and 5 counting the corner as 1.",
+        "Se på skjermen. Sett to pinner fra venstre i hull 3 og 5 med hjørnet som hull 1 på fremre venstre hvite L-bjelke.",
+        "Смотрите на экран. На переднем левом белом уголке вставьте слева штифты в отверстия 3 и 5, считая угол отверстием 1.",
+        "Sieh auf den Bildschirm. Stecke links am vorderen linken weißen Winkel Stifte von links in Loch 3 und 5 von der Ecke aus, Ecke als Loch 1."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/60.webp"
+      ]
+    },
+    {
+      "parts": {
+        "99455-15": 1
+      },
+      "text": [
+        "Push the medium motor onto the pins with its socket to the left. Hold the arm level.",
+        "Trykk den mellomstore motoren på pinnene med kontakten mot venstre. Hold armen vannrett.",
+        "Наденьте средний мотор на штифты разъёмом влево. Держите стрелу горизонтально.",
+        "Drücke den mittleren Motor mit der Buchse nach links auf die Stifte. Halte den Arm waagerecht."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/61.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32523-4": 1
+      },
+      "text": [
+        "Make the red jaw on the table. Start with the red 3L beam.",
+        "Bygg den røde kjeften på bordet. Start med den røde 3L-bjelken.",
+        "Соберите красную губку на столе. Начните с красной балки 3L.",
+        "Baue die rote Backe auf dem Tisch. Beginne mit dem roten 3L-Balken."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/62.webp"
+      ]
+    },
+    {
+      "parts": {
+        "6558-1": 2
+      },
+      "text": [
+        "From the right, push the long ends of two blue pins through holes 2 and 3 from the back.",
+        "Fra høyre skyver du langendene av to blå pinner gjennom hull 2 og 3 bakfra.",
+        "Справа вставьте длинные концы двух синих штифтов в отверстия 2 и 3 сзади.",
+        "Stecke von rechts die langen Enden zweier blauer Stifte durch Loch 2 und 3 von hinten."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/63.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32140-4": 1
+      },
+      "text": [
+        "Press the short arm of the red L beam onto the left ends. Cross hole at the top, corner at the front.",
+        "Trykk den korte armen på den røde L-bjelken på venstre ender. Krysshullet opp, hjørnet foran.",
+        "Слева наденьте красный уголок коротким плечом. Крестовое отверстие сверху, угол спереди.",
+        "Setze den kurzen Arm des roten Winkels links auf. Kreuzloch oben, Ecke vorne."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/64.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32140-4": 1
+      },
+      "text": [
+        "Press a second red L beam onto the short ends of the pins. The long arms stand side by side. Both cross holes are at the top.",
+        "Trykk en rød L-bjelke til på de korte pinneendene. De lange armene står ved siden av hverandre. Begge krysshullene er øverst.",
+        "На короткие концы штифтов наденьте вторую красную угловую балку. Длинные плечи стоят рядом. Оба крестовых отверстия сверху.",
+        "Drücke einen zweiten roten Winkelbalken auf die kurzen Stiftenden. Die langen Arme stehen nebeneinander. Beide Kreuzlöcher sind oben."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/65.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "Lift the jaw between the front white arms. Line up its crosses with the motor hub. Hold it here.",
+        "Løft kjeften inn mellom de hvite armene foran. Rett inn krysshullene mot motornavet. Hold den her.",
+        "Поднимите губку между передними белыми плечами. Совместите крестовые отверстия со ступицей мотора. Придержите губку.",
+        "Hebe die Backe zwischen die vorderen weißen Arme. Richte die Kreuzlöcher auf die Motornabe aus. Halte sie hier."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/66.webp"
+      ]
+    },
+    {
+      "parts": {
+        "3713-71": 1
+      },
+      "text": [
+        "From the front, hold a bush between the red crosses. A helper can hold the jaw.",
+        "Hold en bøssing forfra mellom de røde krysshullene. Få gjerne hjelp til å holde kjeften.",
+        "Спереди поместите втулку между красными крестовыми отверстиями. Попросите помощника придержать губку.",
+        "Halte von vorne eine Buchse zwischen die roten Kreuzlöcher. Jemand kann die Backe festhalten."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/67.webp"
+      ]
+    },
+    {
+      "parts": {
+        "44294-71": 1
+      },
+      "text": [
+        "From the right push a 7L axle through the white arm, red cross, bush, second cross and white arm.\nTurn the hub to fit. Leave 1L at the right.",
+        "Fra høyre skyver du en 7L-aksel gjennom hvit arm, rødt krysshull, bøssing, neste krysshull og hvit arm.\nVri navet til det passer. La 1L stå ut til høyre.",
+        "Справа проденьте ось 7L через белое плечо, красное крестовое отверстие, втулку, второе крестовое отверстие и белое плечо.\nПоверните ступицу до совпадения. Справа оставьте 1L.",
+        "Schiebe von rechts eine 7L-Achse durch weißen Arm, rotes Kreuzloch, Buchse, zweites Kreuzloch und weißen Arm.\nDrehe die Nabe passend. Lass rechts 1L frei."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/68.webp"
+      ]
+    },
+    {
+      "parts": {
+        "3713-71": 1
+      },
+      "text": [
+        "Push a bush flush on the right. Check the red jaw can touch the green beam.",
+        "Trykk en bøssing på til den flukter på høyre side. Sjekk at den røde kjeften kan nå den grønne bjelken.",
+        "Справа наденьте втулку вровень с концом. Проверьте, что красная губка достаёт до зелёной балки.",
+        "Schiebe rechts eine Buchse bündig auf. Die rote Backe muss den grünen Balken erreichen."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/69.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "Support the arm and gently tilt it down until the white bracket meets the frame. Bring it back to level.",
+        "Støtt armen og vipp den forsiktig ned til den hvite vinkelen møter rammen. Sett den vannrett igjen.",
+        "Поддерживая стрелу, осторожно опустите её до касания белым уголком рамы. Верните в горизонтальное положение.",
+        "Stütze den Arm und neige ihn vorsichtig, bis der weiße Winkel den Rahmen berührt. Stelle ihn wieder waagerecht."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/70.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "Connect the large motor to D. Run the 25 cm lead down, then up the back of the EV3, close to the brick and clear of both tyres.",
+        "Koble den store motoren til D. Før kabelen på 25 cm ned og så opp langs baksiden av EV3, tett inntil klossen og unna dekkene.",
+        "Подключите большой мотор к D. Проведите кабель 25 см вниз и вверх по задней стороне EV3, ближе к блоку и подальше от шин.",
+        "Verbinde den großen Motor mit D. Führe das 25-cm-Kabel nach unten und dann hinten am EV3 hoch, dicht am Stein und weg von den Reifen."
+      ],
+      "cables": {
+        "11145": 1
+      },
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/71.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "Connect the medium motor to A. Leave a wide 35 cm cable loop on the left. Tilt the arm by hand to check the slack.",
+        "Koble den mellomstore motoren til A. Lag en stor løkke til venstre med kabelen på 35 cm. Vipp armen for hånd og sjekk kabelen.",
+        "Подключите средний мотор к A. Оставьте слева широкую петлю из кабеля 35 см. Наклоните стрелу рукой и проверьте запас кабеля.",
+        "Verbinde den mittleren Motor mit A. Lege das 35-cm-Kabel links in eine weite Schlaufe. Prüfe die Bewegungsfreiheit von Hand."
+      ],
+      "cables": {
+        "11146": 1
+      },
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/72.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "Start empty with both wheels on and the arm level. Keep hands clear.\nUnder Model files, choose cup.py and Open code in Brick Studio.",
+        "Start uten last med begge hjul på og armen vannrett. Hold hendene unna.\nVelg cup.py under Modellfiler og Åpne kode i Brick Studio.",
+        "Начните без груза, с обоими колёсами и горизонтальной стрелой. Уберите руки.\nВ разделе «Файлы модели» выберите cup.py и «Открыть код» в Brick Studio.",
+        "Starte ohne Last mit beiden Rädern und waagerechtem Arm. Hände weg.\nWähle unter Modelldateien cup.py und Code öffnen in Brick Studio."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/73.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "Switch off and unplug both leads at the EV3. Keep the arm level and move the loops aside.\nRelease the catches and pull the battery or AA lid straight out of the back.\nRefit it and reconnect D and A.",
+        "Slå av og koble begge kablene fra EV3. Hold armen vannrett og flytt løkkene til side.\nLøsne låsene og trekk batteriet eller AA-dekselet rett ut bak.\nSett det tilbake og koble til D og A.",
+        "Выключите питание и отсоедините оба кабеля от EV3. Держите стрелу горизонтально и отведите провода в сторону.\nОсвободите защёлки и выньте аккумулятор или крышку AA прямо назад.\nУстановите обратно и подключите D и A.",
+        "Schalte aus und ziehe beide Kabel am EV3 ab. Halte den Arm waagerecht und lege die Kabel zur Seite.\nLöse die Rasten und ziehe Akku oder AA-Deckel gerade nach hinten heraus.\nSetze ihn wieder ein und schließe D und A an."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/low-tower-crane/guide/74.webp"
+      ]
+    }
+  ]
+}

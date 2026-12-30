@@ -1,0 +1,3765 @@
+{
+  "format": "lessons",
+  "source": "model.ldr",
+  "reader": {
+    "name": "Low Tower Crane",
+    "kit": "45544",
+    "lesson": "low-tower-crane",
+    "ports": {
+      "A": "medium",
+      "D": "large"
+    },
+    "optional": "",
+    "boxed": true,
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": [
+      "Drawn by Brick Studio · Model inspired by FLLCasts · CC BY-SA 4.0 · LDraw.org (CC BY 2.0 / 4.0)",
+      "Tegnet av Brick Studio · Model inspired by FLLCasts · CC BY-SA 4.0 · LDraw.org (CC BY 2.0 / 4.0)",
+      "Иллюстрации Brick Studio · Model inspired by FLLCasts · CC BY-SA 4.0 · LDraw.org (CC BY 2.0 / 4.0)",
+      "Gezeichnet von Brick Studio · Model inspired by FLLCasts · CC BY-SA 4.0 · LDraw.org (CC BY 2.0 / 4.0)"
+    ],
+    "extra": [
+      [
+        "Change the batteries",
+        "Bytt batterier",
+        "Замена батарей",
+        "Batterien wechseln"
+      ]
+    ],
+    "leadSteps": [
+      71,
+      72
+    ],
+    "projects": [
+      "tower-cup",
+      "tower-load",
+      "tower-balance"
+    ],
+    "summary": [
+      "A motor tilts the arm while two wheels balance the gripper at the front. Feel by hand what changes with one wheel off.",
+      "En motor vipper armen mens to hjul balanserer griperen foran. Kjenn for hånd hva som endrer seg uten det ene hjulet.",
+      "Мотор наклоняет стрелу, а два колеса уравновешивают передний захват. Снимите одно колесо и рукой сравните усилие.",
+      "Ein Motor neigt den Arm und zwei Räder gleichen den Greifer vorne aus. Spüre von Hand, was sich ohne ein Rad ändert."
+    ],
+    "use": [
+      [
+        "Our own design, checked in CAD, not built yet.",
+        "Vår egen modell, kontrollert i CAD, ennå ikke bygd.",
+        "Наша разработка, проверена в САПР, ещё не собрана.",
+        "Unser eigener Entwurf, im CAD geprüft, noch nicht gebaut."
+      ],
+      [
+        "Face the screen. D on the right lowers the arm. A in front opens the red jaw. The tower stays still.",
+        "Se på skjermen. D til høyre senker armen. A foran åpner den røde kjeften. Tårnet står stille.",
+        "Смотрите на экран. D справа опускает стрелу. A спереди открывает красную губку. Башня неподвижна.",
+        "Sieh auf den Bildschirm. D rechts senkt den Arm. A vorne öffnet die rote Backe. Der Turm bleibt stehen."
+      ],
+      [
+        "Both leads are black. Colours show the routes. Use both wheels for every powered lift.",
+        "Begge kablene er svarte. Fargene viser veien. Bruk begge hjulene når motoren går.",
+        "Оба кабеля чёрные. Цвет показывает путь. При работе мотора оставляйте оба колеса.",
+        "Beide Kabel sind schwarz. Die Farben zeigen den Verlauf. Bei Motorbetrieb müssen beide Räder sitzen."
+      ],
+      [
+        "Under Model files download cup.py, load.py or balance.py. Choose Open code in Brick Studio. Transfer the file to the EV3.",
+        "Last ned cup.py, load.py eller balance.py under Modellfiler. Velg Åpne kode i Brick Studio. Overfør filen til EV3.",
+        "Скачайте cup.py, load.py или balance.py в разделе «Файлы модели». Выберите «Открыть код» в Brick Studio. Перенесите файл на EV3.",
+        "Lade cup.py, load.py oder balance.py unter Modelldateien herunter. Wähle Code öffnen in Brick Studio. Übertrage die Datei auf den EV3."
+      ]
+    ],
+    "power": [
+      "Switch off and support the crane on its side to charge from below. Pull the pack or the AA lid out of the open back between the wheels and the feet.",
+      "Slå av og støtt kranen på siden for å lade nedenfra. Ta ut batteripakken eller AA-dekselet bak, mellom hjulene og føttene.",
+      "Выключите кран и положите на бок на опору для зарядки снизу. Выньте аккумулятор или крышку AA сзади между колёсами и опорами.",
+      "Schalte den Kran aus und stütze ihn zum Laden von unten auf der Seite ab. Ziehe Akku oder AA-Deckel hinten zwischen Rädern und Füßen heraus."
+    ]
+  },
+  "cover": {
+    "refs": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      90,
+      91,
+      93,
+      94,
+      95,
+      96,
+      97,
+      99,
+      100,
+      101,
+      75,
+      76,
+      77
+    ],
+    "eye": [
+      -0.9,
+      -0.5,
+      1
+    ],
+    "routes": [
+      "D",
+      "A"
+    ]
+  },
+  "routes": {
+    "D": {
+      "colour": 1,
+      "cm": 25,
+      "from": 17,
+      "to": [
+        1,
+        "D"
+      ],
+      "points": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -140,
+          -85,
+          -59
+        ],
+        [
+          -131,
+          -65,
+          -90
+        ],
+        [
+          -111,
+          -101,
+          -131
+        ],
+        [
+          -94,
+          -169,
+          -127
+        ],
+        [
+          -47,
+          -236,
+          -122
+        ],
+        [
+          -26,
+          -306,
+          -122
+        ],
+        [
+          -27,
+          -356,
+          -89
+        ],
+        [
+          -27,
+          -360,
+          -44
+        ],
+        [
+          -27,
+          -332,
+          -18
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "A": {
+      "colour": 4,
+      "cm": 35,
+      "from": 66,
+      "to": [
+        1,
+        "A"
+      ],
+      "points": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          155,
+          -310,
+          318
+        ],
+        [
+          296,
+          -317,
+          310
+        ],
+        [
+          335,
+          -327,
+          251
+        ],
+        [
+          338,
+          -345,
+          153
+        ],
+        [
+          288,
+          -356,
+          51
+        ],
+        [
+          161,
+          -364,
+          -15
+        ],
+        [
+          87,
+          -363,
+          -18
+        ],
+        [
+          57,
+          -340,
+          -18
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "mates": {},
+  "steps": [
+    {
+      "id": "tower",
+      "refs": [
+        1
+      ],
+      "pull": [
+        [
+          [
+            1
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Fit the rechargeable battery or six AA cells.",
+          "Stand the EV3 upright with A–D on top and the screen towards you."
+        ],
+        [
+          "Sett inn det oppladbare batteriet eller seks AA-batterier.",
+          "Sett EV3 på høykant med A–D øverst og skjermen mot deg."
+        ],
+        [
+          "Вставьте аккумулятор или шесть батареек AA.",
+          "Поставьте EV3 разъёмами A–D вверх и экраном к себе."
+        ],
+        [
+          "Setze den Akku oder sechs AA-Zellen ein.",
+          "Stelle den EV3 mit A–D oben und dem Bildschirm zu dir auf."
+        ]
+      ],
+      "eye": [
+        0.56,
+        -0.44,
+        1
+      ],
+      "chapter": [
+        "Tower",
+        "Tårn",
+        "Башня",
+        "Turm"
+      ]
+    },
+    {
+      "id": "left-pins",
+      "refs": [
+        3,
+        2
+      ],
+      "pull": [
+        [
+          [
+            3,
+            2
+          ],
+          [
+            86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Look at the left side.",
+          "In the lower row of three, put a black pin at the top and the short end of a blue pin at the bottom."
+        ],
+        [
+          "Se på venstre side.",
+          "I den nederste rekken med tre hull setter du en svart pinne øverst og kortenden av en blå nederst."
+        ],
+        [
+          "Посмотрите на левый бок.",
+          "В нижнем ряду из трёх отверстий вставьте сверху чёрный штифт, а снизу короткий конец синего."
+        ],
+        [
+          "Sieh auf die linke Seite.",
+          "Stecke in der unteren Dreierreihe oben einen schwarzen Stift und unten das kurze Ende eines blauen ein."
+        ]
+      ],
+      "eye": [
+        1,
+        -0.45,
+        0.7
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 2,
+        "show": [
+          1
+        ],
+        "eye": [
+          0,
+          0,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "left-frame",
+      "refs": [
+        6
+      ],
+      "pull": [
+        [
+          [
+            6
+          ],
+          [
+            86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Press on a frame by the middle two side holes of a long edge. The frame extends towards the screen side."
+        ],
+        [
+          "Trykk på en ramme med de to midtre sidehullene i langsiden. Rammen peker mot skjermsiden."
+        ],
+        [
+          "Наденьте раму двумя средними боковыми отверстиями длинной стороны. Рама выступает в сторону экрана."
+        ],
+        [
+          "Drücke den Rahmen mit den beiden mittleren Seitenlöchern einer langen Kante auf. Er ragt zur Bildschirmseite vor."
+        ]
+      ],
+      "eye": [
+        1,
+        -0.45,
+        0.7
+      ]
+    },
+    {
+      "id": "left-back-pin",
+      "refs": [
+        91
+      ],
+      "pull": [
+        [
+          [
+            91
+          ],
+          [
+            86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Put a black pin in the bottom corner below the blue one."
+        ],
+        [
+          "Sett en svart pinne i det nederste hjørnet under den blå."
+        ],
+        [
+          "Под синим штифтом вставьте в нижний угол чёрный."
+        ],
+        [
+          "Stecke einen schwarzen Stift in die untere Ecke unter dem blauen."
+        ]
+      ],
+      "eye": [
+        1,
+        -0.45,
+        0.7
+      ]
+    },
+    {
+      "id": "left-back-post",
+      "refs": [
+        90
+      ],
+      "pull": [
+        [
+          [
+            90
+          ],
+          [
+            86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Fit a grey 5L beam over them through holes 2 and 4. One hole hangs below the frame."
+        ],
+        [
+          "Sett på en grå 5L-bjelke med hull 2 og 4. Ett hull henger under rammen."
+        ],
+        [
+          "Наденьте серую балку 5L отверстиями 2 и 4. Одно отверстие выступает снизу."
+        ],
+        [
+          "Stecke einen grauen 5L-Balken mit Loch 2 und 4 auf. Ein Loch ragt unten über."
+        ]
+      ],
+      "eye": [
+        1,
+        -0.45,
+        0.7
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 2,
+        "show": [
+          1,
+          6,
+          90
+        ],
+        "eye": [
+          0,
+          0,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "left-front-pins",
+      "refs": [
+        94,
+        95
+      ],
+      "pull": [
+        [
+          [
+            94,
+            95
+          ],
+          [
+            86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Put black pins in the same two positions on the other long edge."
+        ],
+        [
+          "Sett svarte pinner på de samme to stedene på den andre langsiden."
+        ],
+        [
+          "Вставьте чёрные штифты в те же места на второй длинной стороне."
+        ],
+        [
+          "Stecke schwarze Stifte an dieselben zwei Stellen der anderen Längskante."
+        ]
+      ],
+      "eye": [
+        1,
+        -0.45,
+        0.7
+      ]
+    },
+    {
+      "id": "left-front-post",
+      "refs": [
+        93
+      ],
+      "pull": [
+        [
+          [
+            93
+          ],
+          [
+            86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Add a second grey 5L beam at the same height. Use holes 2 and 4."
+        ],
+        [
+          "Sett en grå 5L-bjelke til i samme høyde. Bruk hull 2 og 4."
+        ],
+        [
+          "На той же высоте поставьте вторую серую балку 5L. Используйте отверстия 2 и 4."
+        ],
+        [
+          "Setze einen zweiten grauen 5L-Balken auf gleicher Höhe auf. Nimm Loch 2 und 4."
+        ]
+      ],
+      "eye": [
+        1,
+        -0.45,
+        0.7
+      ]
+    },
+    {
+      "id": "left-foot-pins",
+      "refs": [
+        8,
+        9
+      ],
+      "pull": [
+        [
+          [
+            8,
+            9
+          ],
+          [
+            86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Put a black pin in each low end, pointing out."
+        ],
+        [
+          "Sett en svart pinne i hver nedre ende, vendt utover."
+        ],
+        [
+          "Вставьте в нижние концы по чёрному штифту наружу."
+        ],
+        [
+          "Stecke unten je einen schwarzen Stift nach außen ein."
+        ]
+      ],
+      "eye": [
+        1,
+        -0.45,
+        0.7
+      ]
+    },
+    {
+      "id": "left-foot",
+      "refs": [
+        12
+      ],
+      "pull": [
+        [
+          [
+            12
+          ],
+          [
+            86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Fit the white 15L foot. Count holes 8 and 12 from the back."
+        ],
+        [
+          "Sett på den hvite 15L-foten. Tell hull 8 og 12 bakfra."
+        ],
+        [
+          "Наденьте белую опору 15L. Сзади отсчитайте отверстия 8 и 12."
+        ],
+        [
+          "Setze den weißen 15L-Fuß auf. Zähle Loch 8 und 12 von hinten."
+        ]
+      ],
+      "eye": [
+        1,
+        -0.45,
+        0.7
+      ]
+    },
+    {
+      "id": "right-pins",
+      "refs": [
+        5,
+        4
+      ],
+      "pull": [
+        [
+          [
+            5,
+            4
+          ],
+          [
+            -86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Look at the right side.",
+          "In the lower row of three, put a black pin at the top and the short end of a blue pin at the bottom."
+        ],
+        [
+          "Se på høyre side.",
+          "I den nederste rekken med tre hull setter du en svart pinne øverst og kortenden av en blå nederst."
+        ],
+        [
+          "Посмотрите на правый бок.",
+          "В нижнем ряду из трёх отверстий вставьте сверху чёрный штифт, а снизу короткий конец синего."
+        ],
+        [
+          "Sieh auf die rechte Seite.",
+          "Stecke in der unteren Dreierreihe oben einen schwarzen Stift und unten das kurze Ende eines blauen ein."
+        ]
+      ],
+      "eye": [
+        -1,
+        -0.45,
+        0.7
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 4,
+        "show": [
+          1
+        ],
+        "eye": [
+          0,
+          0,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "right-frame",
+      "refs": [
+        7
+      ],
+      "pull": [
+        [
+          [
+            7
+          ],
+          [
+            -86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Press on a frame by the middle two side holes of a long edge. The frame extends towards the screen side."
+        ],
+        [
+          "Trykk på en ramme med de to midtre sidehullene i langsiden. Rammen peker mot skjermsiden."
+        ],
+        [
+          "Наденьте раму двумя средними боковыми отверстиями длинной стороны. Рама выступает в сторону экрана."
+        ],
+        [
+          "Drücke den Rahmen mit den beiden mittleren Seitenlöchern einer langen Kante auf. Er ragt zur Bildschirmseite vor."
+        ]
+      ],
+      "eye": [
+        -1,
+        -0.45,
+        0.7
+      ]
+    },
+    {
+      "id": "right-back-pin",
+      "refs": [
+        97
+      ],
+      "pull": [
+        [
+          [
+            97
+          ],
+          [
+            -86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Put a black pin in the bottom corner below the blue one."
+        ],
+        [
+          "Sett en svart pinne i det nederste hjørnet under den blå."
+        ],
+        [
+          "Под синим штифтом вставьте в нижний угол чёрный."
+        ],
+        [
+          "Stecke einen schwarzen Stift in die untere Ecke unter dem blauen."
+        ]
+      ],
+      "eye": [
+        -1,
+        -0.45,
+        0.7
+      ]
+    },
+    {
+      "id": "right-back-post",
+      "refs": [
+        96
+      ],
+      "pull": [
+        [
+          [
+            96
+          ],
+          [
+            -86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Fit a grey 5L beam over them through holes 2 and 4. One hole hangs below the frame."
+        ],
+        [
+          "Sett på en grå 5L-bjelke med hull 2 og 4. Ett hull henger under rammen."
+        ],
+        [
+          "Наденьте серую балку 5L отверстиями 2 и 4. Одно отверстие выступает снизу."
+        ],
+        [
+          "Stecke einen grauen 5L-Balken mit Loch 2 und 4 auf. Ein Loch ragt unten über."
+        ]
+      ],
+      "eye": [
+        -1,
+        -0.45,
+        0.7
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 4,
+        "show": [
+          1,
+          7,
+          96
+        ],
+        "eye": [
+          0,
+          0,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "right-front-pins",
+      "refs": [
+        100,
+        101
+      ],
+      "pull": [
+        [
+          [
+            100,
+            101
+          ],
+          [
+            -86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Put black pins in the same two positions on the other long edge."
+        ],
+        [
+          "Sett svarte pinner på de samme to stedene på den andre langsiden."
+        ],
+        [
+          "Вставьте чёрные штифты в те же места на второй длинной стороне."
+        ],
+        [
+          "Stecke schwarze Stifte an dieselben zwei Stellen der anderen Längskante."
+        ]
+      ],
+      "eye": [
+        -1,
+        -0.45,
+        0.7
+      ]
+    },
+    {
+      "id": "right-front-post",
+      "refs": [
+        99
+      ],
+      "pull": [
+        [
+          [
+            99
+          ],
+          [
+            -86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Add a second grey 5L beam at the same height. Use holes 2 and 4."
+        ],
+        [
+          "Sett en grå 5L-bjelke til i samme høyde. Bruk hull 2 og 4."
+        ],
+        [
+          "На той же высоте поставьте вторую серую балку 5L. Используйте отверстия 2 и 4."
+        ],
+        [
+          "Setze einen zweiten grauen 5L-Balken auf gleicher Höhe auf. Nimm Loch 2 und 4."
+        ]
+      ],
+      "eye": [
+        -1,
+        -0.45,
+        0.7
+      ]
+    },
+    {
+      "id": "right-foot-pins",
+      "refs": [
+        10,
+        11
+      ],
+      "pull": [
+        [
+          [
+            10,
+            11
+          ],
+          [
+            -86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Put a black pin in each low end, pointing out."
+        ],
+        [
+          "Sett en svart pinne i hver nedre ende, vendt utover."
+        ],
+        [
+          "Вставьте в нижние концы по чёрному штифту наружу."
+        ],
+        [
+          "Stecke unten je einen schwarzen Stift nach außen ein."
+        ]
+      ],
+      "eye": [
+        -1,
+        -0.45,
+        0.7
+      ]
+    },
+    {
+      "id": "right-foot",
+      "refs": [
+        13
+      ],
+      "pull": [
+        [
+          [
+            13
+          ],
+          [
+            -86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Fit the white 15L foot. Count holes 8 and 12 from the back."
+        ],
+        [
+          "Sett på den hvite 15L-foten. Tell hull 8 og 12 bakfra."
+        ],
+        [
+          "Наденьте белую опору 15L. Сзади отсчитайте отверстия 8 и 12."
+        ],
+        [
+          "Setze den weißen 15L-Fuß auf. Zähle Loch 8 und 12 von hinten."
+        ]
+      ],
+      "eye": [
+        -1,
+        -0.45,
+        0.7
+      ]
+    },
+    {
+      "id": "lift-pins",
+      "refs": [
+        14,
+        15
+      ],
+      "pull": [
+        [
+          [
+            14,
+            15
+          ],
+          [
+            -86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Face the screen. On the right, put the short ends of two blue pins in the first and last holes of the upper row of three."
+        ],
+        [
+          "Se på skjermen. På høyre side setter du kortendene av to blå pinner i første og siste hull i øvre rekke med tre hull."
+        ],
+        [
+          "Смотрите на экран. Справа вставьте короткие концы синих штифтов в крайние отверстия верхнего ряда из трёх."
+        ],
+        [
+          "Sieh auf den Bildschirm. Stecke rechts zwei blaue Stifte mit dem kurzen Ende in die äußeren Löcher der oberen Dreierreihe."
+        ]
+      ],
+      "eye": [
+        -1,
+        -0.45,
+        0.7
+      ],
+      "chapter": [
+        "Drive",
+        "Drivverk",
+        "Привод",
+        "Antrieb"
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 14,
+        "show": [
+          1
+        ],
+        "eye": [
+          0,
+          0,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "lift-seat",
+      "refs": [
+        16
+      ],
+      "pull": [
+        [
+          [
+            16
+          ],
+          [
+            -86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Slide a black 3L beam onto both pins, tight against the EV3."
+        ],
+        [
+          "Skyv en svart 3L-bjelke på begge pinnene, helt inn mot klossen."
+        ],
+        [
+          "Наденьте на оба штифта чёрную балку 3L вплотную к блоку."
+        ],
+        [
+          "Schiebe einen schwarzen 3L-Balken auf beide Stifte, dicht an den EV3."
+        ]
+      ],
+      "eye": [
+        -1,
+        -0.45,
+        0.7
+      ]
+    },
+    {
+      "id": "drive",
+      "refs": [
+        17
+      ],
+      "pull": [
+        [
+          [
+            17
+          ],
+          [
+            -86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Hold the large motor upright, red hub on top, flat face to the front. Press it onto the two blue pins. Its cross hole is between them."
+        ],
+        [
+          "Hold den store motoren loddrett med det røde navet øverst og den flate siden framover. Trykk den på de to blå pinnene. Krysshullet er mellom dem."
+        ],
+        [
+          "Держите большой мотор вертикально, красной ступицей вверх, плоской стороной вперёд. Наденьте его на два синих штифта. Крестовое отверстие находится между ними."
+        ],
+        [
+          "Halte den großen Motor senkrecht, die rote Nabe oben, die flache Seite nach vorn. Drücke ihn auf die zwei blauen Stifte. Das Kreuzloch sitzt dazwischen."
+        ]
+      ],
+      "eye": [
+        -1,
+        -0.45,
+        0.7
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 14,
+        "show": [
+          1,
+          16,
+          17
+        ],
+        "eye": [
+          0,
+          0,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "hub-left",
+      "refs": [
+        50,
+        51
+      ],
+      "pull": [
+        [
+          [
+            50,
+            51
+          ],
+          [
+            86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Turn the red hub until two round holes are level with the cross.",
+          "Put two black pins in those holes on the side facing the EV3."
+        ],
+        [
+          "Drei det røde navet til to av de runde hullene er i høyde med krysset.",
+          "Sett to svarte pinner i disse hullene på navsiden mot EV3."
+        ],
+        [
+          "Поверните красную ступицу так, чтобы два круглых отверстия были на одной высоте с крестом.",
+          "Со стороны блока EV3 вставьте в эти отверстия два чёрных штифта."
+        ],
+        [
+          "Drehe die rote Nabe, bis zwei ihrer runden Löcher auf der Höhe des Kreuzes sind.",
+          "Stecke zwei schwarze Stifte auf der Seite zum EV3 in diese Löcher."
+        ]
+      ],
+      "eye": [
+        1,
+        -0.45,
+        0.7
+      ]
+    },
+    {
+      "id": "hub-right",
+      "refs": [
+        52,
+        53
+      ],
+      "pull": [
+        [
+          [
+            52,
+            53
+          ],
+          [
+            -86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Put two black pins into the same holes from the other side."
+        ],
+        [
+          "Sett to svarte pinner i de samme hullene fra motsatt side."
+        ],
+        [
+          "В те же отверстия с другой стороны вставьте два чёрных штифта."
+        ],
+        [
+          "Stecke von der anderen Seite zwei schwarze Stifte in dieselben Löcher."
+        ]
+      ],
+      "eye": [
+        -1,
+        -0.45,
+        0.7
+      ]
+    },
+    {
+      "id": "near-beam",
+      "refs": [
+        18
+      ],
+      "pull": [
+        [
+          [
+            18
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Build the left half on the table. Lay out a white 15L beam."
+        ],
+        [
+          "Bygg venstre halvdel på bordet. Legg frem en hvit 15L-bjelke."
+        ],
+        [
+          "Соберите левую половину на столе. Положите белую балку 15L."
+        ],
+        [
+          "Baue die linke Hälfte auf dem Tisch. Lege einen weißen 15L-Balken bereit."
+        ]
+      ],
+      "eye": [
+        -1,
+        -0.45,
+        0.7
+      ],
+      "chapter": [
+        "Left half of the arm",
+        "Venstre armhalvdel",
+        "Левая половина стрелы",
+        "Linke Armhälfte"
+      ],
+      "only": []
+    },
+    {
+      "id": "near-rear-pins",
+      "refs": [
+        20,
+        21
+      ],
+      "pull": [
+        [
+          [
+            20,
+            21
+          ],
+          [
+            -86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "From inside, put black pins in holes 1 and 3 from the back."
+        ],
+        [
+          "Sett svarte pinner innenfra i hull 1 og 3 bakfra."
+        ],
+        [
+          "Изнутри вставьте чёрные штифты в отверстия 1 и 3 сзади."
+        ],
+        [
+          "Stecke von innen schwarze Stifte in Loch 1 und 3 von hinten."
+        ]
+      ],
+      "eye": [
+        -1,
+        -0.45,
+        0.7
+      ],
+      "only": [
+        18
+      ]
+    },
+    {
+      "id": "near-rear",
+      "refs": [
+        28
+      ],
+      "pull": [
+        [
+          [
+            28
+          ],
+          [
+            -86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Fit a grey 9L beam by holes 7 and 9 from its free end."
+        ],
+        [
+          "Sett på en grå 9L-bjelke med hull 7 og 9 fra den frie enden."
+        ],
+        [
+          "Наденьте серую балку 9L отверстиями 7 и 9 от свободного конца."
+        ],
+        [
+          "Setze einen grauen 9L-Balken mit Loch 7 und 9 vom freien Ende auf."
+        ]
+      ],
+      "eye": [
+        -1,
+        -0.45,
+        0.7
+      ],
+      "only": [
+        18,
+        20,
+        21
+      ]
+    },
+    {
+      "id": "near-front-pins",
+      "refs": [
+        22,
+        23
+      ],
+      "pull": [
+        [
+          [
+            22,
+            23
+          ],
+          [
+            -86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "On the same side put black pins in holes 1 and 3 from the front of the white beam."
+        ],
+        [
+          "På samme side setter du svarte pinner i hull 1 og 3 forfra på den hvite bjelken."
+        ],
+        [
+          "С той же стороны вставьте чёрные штифты в отверстия 1 и 3 спереди белой балки."
+        ],
+        [
+          "Stecke auf derselben Seite schwarze Stifte in Loch 1 und 3 von vorne am weißen Balken."
+        ]
+      ],
+      "eye": [
+        -1,
+        -0.45,
+        0.7
+      ],
+      "only": [
+        18,
+        20,
+        21,
+        28
+      ]
+    },
+    {
+      "id": "near-front",
+      "refs": [
+        30
+      ],
+      "pull": [
+        [
+          [
+            30
+          ],
+          [
+            -86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Fit the grey 13L beam by holes 1 and 3 from its back end."
+        ],
+        [
+          "Sett på den grå 13L-bjelken med hull 1 og 3 bakfra."
+        ],
+        [
+          "Наденьте серую балку 13L отверстиями 1 и 3 сзади."
+        ],
+        [
+          "Setze den grauen 13L-Balken mit Loch 1 und 3 von hinten auf."
+        ]
+      ],
+      "eye": [
+        -1,
+        -0.45,
+        0.7
+      ],
+      "only": [
+        18,
+        20,
+        21,
+        28,
+        22,
+        23
+      ]
+    },
+    {
+      "id": "near-post-pins0",
+      "refs": [
+        32,
+        33
+      ],
+      "pull": [
+        [
+          [
+            32,
+            33
+          ],
+          [
+            86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "From outside put black pins in holes 7 and 9 of the 13L beam. Count from the back."
+        ],
+        [
+          "Sett svarte pinner utenfra i hull 7 og 9 på 13L-bjelken. Tell bakfra."
+        ],
+        [
+          "Снаружи вставьте чёрные штифты в отверстия 7 и 9 балки 13L. Считайте сзади."
+        ],
+        [
+          "Stecke von außen schwarze Stifte in Loch 7 und 9 des 13L-Balkens. Zähle von hinten."
+        ]
+      ],
+      "eye": [
+        1,
+        -0.45,
+        0.7
+      ],
+      "only": [
+        18,
+        20,
+        21,
+        28,
+        22,
+        23,
+        30
+      ]
+    },
+    {
+      "id": "near-post0",
+      "refs": [
+        40
+      ],
+      "pull": [
+        [
+          [
+            40
+          ],
+          [
+            86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Fit a white L beam with its corner on the rear pin. The long arm points down."
+        ],
+        [
+          "Sett på en hvit L-bjelke med hjørnet på bakerste pinne. Langarmen peker ned."
+        ],
+        [
+          "Установите белый уголок углом на задний штифт. Длинное плечо направьте вниз."
+        ],
+        [
+          "Setze einen weißen Winkel mit der Ecke auf den hinteren Stift. Der lange Arm zeigt nach unten."
+        ]
+      ],
+      "eye": [
+        1,
+        -0.45,
+        0.7
+      ],
+      "only": [
+        18,
+        20,
+        21,
+        28,
+        22,
+        23,
+        30,
+        32,
+        33
+      ]
+    },
+    {
+      "id": "near-post-pins1",
+      "refs": [
+        34,
+        35
+      ],
+      "pull": [
+        [
+          [
+            34,
+            35
+          ],
+          [
+            86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Put two more black pins in holes 10 and 12 from the back of the same beam."
+        ],
+        [
+          "Sett to svarte pinner til i hull 10 og 12 bakfra på samme bjelke."
+        ],
+        [
+          "На той же балке вставьте ещё два чёрных штифта в отверстия 10 и 12 сзади."
+        ],
+        [
+          "Stecke zwei weitere schwarze Stifte in Loch 10 und 12 desselben Balkens von hinten."
+        ]
+      ],
+      "eye": [
+        1,
+        -0.45,
+        0.7
+      ],
+      "only": [
+        18,
+        20,
+        21,
+        28,
+        22,
+        23,
+        30,
+        32,
+        33,
+        40
+      ]
+    },
+    {
+      "id": "near-post1",
+      "refs": [
+        41
+      ],
+      "pull": [
+        [
+          [
+            41
+          ],
+          [
+            86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Fit a white L beam with its corner on the front pin. The long arm points down."
+        ],
+        [
+          "Sett på en hvit L-bjelke med hjørnet på fremste pinne. Langarmen peker ned."
+        ],
+        [
+          "Установите белый уголок углом на передний штифт. Длинное плечо направьте вниз."
+        ],
+        [
+          "Setze einen weißen Winkel mit der Ecke auf den vorderen Stift. Der lange Arm zeigt nach unten."
+        ]
+      ],
+      "eye": [
+        1,
+        -0.45,
+        0.7
+      ],
+      "only": [
+        18,
+        20,
+        21,
+        28,
+        22,
+        23,
+        30,
+        32,
+        33,
+        40,
+        34,
+        35
+      ]
+    },
+    {
+      "id": "near-chin-pins",
+      "refs": [
+        44,
+        45
+      ],
+      "pull": [
+        [
+          [
+            44,
+            45
+          ],
+          [
+            -86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "From inside, put black pins in the first and fourth holes below the corner of the rear white L beam."
+        ],
+        [
+          "Sett svarte pinner innenfra i første og fjerde hull under hjørnet på den bakre hvite L-bjelken."
+        ],
+        [
+          "Изнутри вставьте чёрные штифты в первое и четвёртое отверстия ниже угла заднего белого уголка."
+        ],
+        [
+          "Stecke von innen schwarze Stifte in das erste und vierte Loch unter der Ecke des hinteren weißen Winkels."
+        ]
+      ],
+      "eye": [
+        -1,
+        -0.45,
+        0.7
+      ],
+      "only": [
+        18,
+        20,
+        21,
+        28,
+        22,
+        23,
+        30,
+        32,
+        33,
+        40,
+        34,
+        35,
+        41
+      ]
+    },
+    {
+      "id": "near-chin",
+      "refs": [
+        48
+      ],
+      "pull": [
+        [
+          [
+            48
+          ],
+          [
+            -86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Press a grey L beam onto these two pins on each half. The short arm is at the bottom and points to the front."
+        ],
+        [
+          "Trykk en grå L-bjelke på disse to pinnene på hver halvdel. Den korte armen er nederst og peker framover."
+        ],
+        [
+          "На каждой половине наденьте на эти два штифта серую угловую балку. Короткое плечо внизу и смотрит вперёд."
+        ],
+        [
+          "Drücke auf jeder Hälfte einen grauen Winkelbalken auf diese zwei Stifte. Der kurze Arm ist unten und zeigt nach vorn."
+        ]
+      ],
+      "eye": [
+        -1,
+        -0.45,
+        0.7
+      ],
+      "only": [
+        18,
+        20,
+        21,
+        28,
+        22,
+        23,
+        30,
+        32,
+        33,
+        40,
+        34,
+        35,
+        41,
+        44,
+        45
+      ]
+    },
+    {
+      "id": "near-pad-pins",
+      "refs": [
+        76,
+        77
+      ],
+      "pull": [
+        [
+          [
+            76,
+            77
+          ],
+          [
+            -86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Put the short ends of blue pins into the two free holes in the short grey arm. Leave the long ends towards you."
+        ],
+        [
+          "Sett kortendene av blå pinner i de to ledige hullene i den korte grå armen. Langendene vender mot deg."
+        ],
+        [
+          "Вставьте короткие концы синих штифтов в два свободных отверстия короткого серого плеча. Длинные концы к себе."
+        ],
+        [
+          "Stecke die kurzen Enden blauer Stifte in die beiden freien Löcher des kurzen grauen Arms. Die langen Enden zeigen zu dir."
+        ]
+      ],
+      "eye": [
+        -1,
+        -0.45,
+        0.7
+      ],
+      "only": [
+        18,
+        20,
+        21,
+        28,
+        22,
+        23,
+        30,
+        32,
+        33,
+        40,
+        34,
+        35,
+        41,
+        44,
+        45,
+        48
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 76,
+        "show": [
+          48
+        ],
+        "eye": [
+          0,
+          0,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "near-pad",
+      "refs": [
+        75
+      ],
+      "pull": [
+        [
+          [
+            75
+          ],
+          [
+            -86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Slide the green 3L beam onto the pins. Its front end lines up with the grey tip."
+        ],
+        [
+          "Skyv den grønne 3L-bjelken inn på pinnene. Fremre ende flukter med den grå spissen."
+        ],
+        [
+          "Наденьте зелёную балку 3L на штифты. Передний конец вровень с серым кончиком."
+        ],
+        [
+          "Schiebe den grünen 3L-Balken auf die Stifte. Sein vorderes Ende liegt bündig mit der grauen Spitze."
+        ]
+      ],
+      "eye": [
+        -1,
+        -0.45,
+        0.7
+      ],
+      "only": [
+        18,
+        20,
+        21,
+        28,
+        22,
+        23,
+        30,
+        32,
+        33,
+        40,
+        34,
+        35,
+        41,
+        44,
+        45,
+        48,
+        76,
+        77
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 76,
+        "show": [
+          48,
+          75
+        ],
+        "eye": [
+          0,
+          0,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "near-hub",
+      "refs": [],
+      "pull": [
+        [
+          [
+            18,
+            20,
+            21,
+            28,
+            22,
+            23,
+            30,
+            32,
+            33,
+            40,
+            34,
+            35,
+            41,
+            44,
+            45,
+            48,
+            76,
+            77,
+            75
+          ],
+          [
+            145,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Keep the arm level. Use holes 7 and 9 of the white beam from the back for the two hub pins."
+        ],
+        [
+          "Hold armen vannrett. Bruk hull 7 og 9 bakfra på den hvite bjelken til de to navpinnene."
+        ],
+        [
+          "Держите стрелу горизонтально. Наденьте белую балку на штифты ступицы отверстиями 7 и 9 сзади."
+        ],
+        [
+          "Halte den Arm waagerecht. Setze Loch 7 und 9 des weißen Balkens von hinten auf die beiden Nabenstifte."
+        ]
+      ],
+      "eye": [
+        1,
+        -0.45,
+        0.7
+      ],
+      "join": [
+        18,
+        20,
+        21,
+        28,
+        22,
+        23,
+        30,
+        32,
+        33,
+        40,
+        34,
+        35,
+        41,
+        44,
+        45,
+        48,
+        76,
+        77,
+        75
+      ]
+    },
+    {
+      "id": "weight-axle",
+      "refs": [
+        54
+      ],
+      "pull": [
+        [
+          [
+            54
+          ],
+          [
+            180,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Push the 12L axle through the last hole at the back. Leave 4½L outside."
+        ],
+        [
+          "Skyv 12L-akselen gjennom bakerste hull. La 4½L stikke ut på utsiden."
+        ],
+        [
+          "Вставьте ось 12L в крайнее заднее отверстие. Оставьте 4½L снаружи."
+        ],
+        [
+          "Schiebe die 12L-Achse durch das hinterste Loch. Lass außen 4½L frei."
+        ]
+      ],
+      "eye": [
+        0.8,
+        -0.5,
+        -1
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 54,
+        "show": [
+          28
+        ],
+        "eye": [
+          0,
+          0,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "middle-bush",
+      "refs": [
+        55
+      ],
+      "pull": [
+        [
+          [
+            55
+          ],
+          [
+            -166,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Slide a bush onto the inner end up to the grey beam. Support the axle and arm on a box."
+        ],
+        [
+          "Skyv en bøssing på innsiden helt inn til den grå bjelken. Støtt akselen og armen på en eske."
+        ],
+        [
+          "Изнутри наденьте втулку вплотную к серой балке. Подоприте ось и стрелу коробкой."
+        ],
+        [
+          "Schiebe innen eine Buchse bis an den grauen Balken. Stütze Achse und Arm auf einer Schachtel ab."
+        ]
+      ],
+      "eye": [
+        -0.6,
+        -0.52,
+        -1
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 54,
+        "show": [
+          28,
+          55
+        ],
+        "eye": [
+          0,
+          0,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "far-beam",
+      "refs": [
+        19
+      ],
+      "pull": [
+        [
+          [
+            19
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Build the right half on the table. Reverse the sides of the white 15L beam."
+        ],
+        [
+          "Bygg høyre halvdel på bordet. Snu den hvite 15L-bjelken speilvendt."
+        ],
+        [
+          "Правую половину соберите на столе. Поверните белую балку 15L другой стороной."
+        ],
+        [
+          "Baue die rechte Hälfte auf dem Tisch. Verwende die andere Seite des weißen 15L-Balkens."
+        ]
+      ],
+      "eye": [
+        1,
+        -0.45,
+        0.7
+      ],
+      "chapter": [
+        "Right half of the arm",
+        "Høyre armhalvdel",
+        "Правая половина стрелы",
+        "Rechte Armhälfte"
+      ],
+      "only": []
+    },
+    {
+      "id": "far-rear-pins",
+      "refs": [
+        24,
+        25
+      ],
+      "pull": [
+        [
+          [
+            24,
+            25
+          ],
+          [
+            86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "From inside, put black pins in holes 1 and 3 from the back."
+        ],
+        [
+          "Sett svarte pinner innenfra i hull 1 og 3 bakfra."
+        ],
+        [
+          "Изнутри вставьте чёрные штифты в отверстия 1 и 3 сзади."
+        ],
+        [
+          "Stecke von innen schwarze Stifte in Loch 1 und 3 von hinten."
+        ]
+      ],
+      "eye": [
+        1,
+        -0.45,
+        0.7
+      ],
+      "only": [
+        19
+      ]
+    },
+    {
+      "id": "far-rear",
+      "refs": [
+        29
+      ],
+      "pull": [
+        [
+          [
+            29
+          ],
+          [
+            86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Fit a grey 9L beam by holes 7 and 9 from its free end."
+        ],
+        [
+          "Sett på en grå 9L-bjelke med hull 7 og 9 fra den frie enden."
+        ],
+        [
+          "Наденьте серую балку 9L отверстиями 7 и 9 от свободного конца."
+        ],
+        [
+          "Setze einen grauen 9L-Balken mit Loch 7 und 9 vom freien Ende auf."
+        ]
+      ],
+      "eye": [
+        1,
+        -0.45,
+        0.7
+      ],
+      "only": [
+        19,
+        24,
+        25
+      ]
+    },
+    {
+      "id": "far-front-pins",
+      "refs": [
+        26,
+        27
+      ],
+      "pull": [
+        [
+          [
+            26,
+            27
+          ],
+          [
+            86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "On the same side put black pins in holes 1 and 3 from the front of the white beam."
+        ],
+        [
+          "På samme side setter du svarte pinner i hull 1 og 3 forfra på den hvite bjelken."
+        ],
+        [
+          "С той же стороны вставьте чёрные штифты в отверстия 1 и 3 спереди белой балки."
+        ],
+        [
+          "Stecke auf derselben Seite schwarze Stifte in Loch 1 und 3 von vorne am weißen Balken."
+        ]
+      ],
+      "eye": [
+        1,
+        -0.45,
+        0.7
+      ],
+      "only": [
+        19,
+        24,
+        25,
+        29
+      ]
+    },
+    {
+      "id": "far-front",
+      "refs": [
+        31
+      ],
+      "pull": [
+        [
+          [
+            31
+          ],
+          [
+            86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Fit the grey 13L beam by holes 1 and 3 from its back end."
+        ],
+        [
+          "Sett på den grå 13L-bjelken med hull 1 og 3 bakfra."
+        ],
+        [
+          "Наденьте серую балку 13L отверстиями 1 и 3 сзади."
+        ],
+        [
+          "Setze den grauen 13L-Balken mit Loch 1 und 3 von hinten auf."
+        ]
+      ],
+      "eye": [
+        1,
+        -0.45,
+        0.7
+      ],
+      "only": [
+        19,
+        24,
+        25,
+        29,
+        26,
+        27
+      ]
+    },
+    {
+      "id": "far-post-pins0",
+      "refs": [
+        36,
+        37
+      ],
+      "pull": [
+        [
+          [
+            36,
+            37
+          ],
+          [
+            -86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "From outside put black pins in holes 7 and 9 of the 13L beam. Count from the back."
+        ],
+        [
+          "Sett svarte pinner utenfra i hull 7 og 9 på 13L-bjelken. Tell bakfra."
+        ],
+        [
+          "Снаружи вставьте чёрные штифты в отверстия 7 и 9 балки 13L. Считайте сзади."
+        ],
+        [
+          "Stecke von außen schwarze Stifte in Loch 7 und 9 des 13L-Balkens. Zähle von hinten."
+        ]
+      ],
+      "eye": [
+        -1,
+        -0.45,
+        0.7
+      ],
+      "only": [
+        19,
+        24,
+        25,
+        29,
+        26,
+        27,
+        31
+      ]
+    },
+    {
+      "id": "far-post0",
+      "refs": [
+        42
+      ],
+      "pull": [
+        [
+          [
+            42
+          ],
+          [
+            -86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Fit a white L beam with its corner on the rear pin. The long arm points down."
+        ],
+        [
+          "Sett på en hvit L-bjelke med hjørnet på bakerste pinne. Langarmen peker ned."
+        ],
+        [
+          "Установите белый уголок углом на задний штифт. Длинное плечо направьте вниз."
+        ],
+        [
+          "Setze einen weißen Winkel mit der Ecke auf den hinteren Stift. Der lange Arm zeigt nach unten."
+        ]
+      ],
+      "eye": [
+        -1,
+        -0.45,
+        0.7
+      ],
+      "only": [
+        19,
+        24,
+        25,
+        29,
+        26,
+        27,
+        31,
+        36,
+        37
+      ]
+    },
+    {
+      "id": "far-post-pins1",
+      "refs": [
+        38,
+        39
+      ],
+      "pull": [
+        [
+          [
+            38,
+            39
+          ],
+          [
+            -86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Put two more black pins in holes 10 and 12 from the back of the same beam."
+        ],
+        [
+          "Sett to svarte pinner til i hull 10 og 12 bakfra på samme bjelke."
+        ],
+        [
+          "На той же балке вставьте ещё два чёрных штифта в отверстия 10 и 12 сзади."
+        ],
+        [
+          "Stecke zwei weitere schwarze Stifte in Loch 10 und 12 desselben Balkens von hinten."
+        ]
+      ],
+      "eye": [
+        -1,
+        -0.45,
+        0.7
+      ],
+      "only": [
+        19,
+        24,
+        25,
+        29,
+        26,
+        27,
+        31,
+        36,
+        37,
+        42
+      ]
+    },
+    {
+      "id": "far-post1",
+      "refs": [
+        43
+      ],
+      "pull": [
+        [
+          [
+            43
+          ],
+          [
+            -86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Fit a white L beam with its corner on the front pin. The long arm points down."
+        ],
+        [
+          "Sett på en hvit L-bjelke med hjørnet på fremste pinne. Langarmen peker ned."
+        ],
+        [
+          "Установите белый уголок углом на передний штифт. Длинное плечо направьте вниз."
+        ],
+        [
+          "Setze einen weißen Winkel mit der Ecke auf den vorderen Stift. Der lange Arm zeigt nach unten."
+        ]
+      ],
+      "eye": [
+        -1,
+        -0.45,
+        0.7
+      ],
+      "only": [
+        19,
+        24,
+        25,
+        29,
+        26,
+        27,
+        31,
+        36,
+        37,
+        42,
+        38,
+        39
+      ]
+    },
+    {
+      "id": "far-chin-pins",
+      "refs": [
+        46,
+        47
+      ],
+      "pull": [
+        [
+          [
+            46,
+            47
+          ],
+          [
+            86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "From inside, put black pins in the first and fourth holes below the corner of the rear white L beam."
+        ],
+        [
+          "Sett svarte pinner innenfra i første og fjerde hull under hjørnet på den bakre hvite L-bjelken."
+        ],
+        [
+          "Изнутри вставьте чёрные штифты в первое и четвёртое отверстия ниже угла заднего белого уголка."
+        ],
+        [
+          "Stecke von innen schwarze Stifte in das erste und vierte Loch unter der Ecke des hinteren weißen Winkels."
+        ]
+      ],
+      "eye": [
+        1,
+        -0.45,
+        0.7
+      ],
+      "only": [
+        19,
+        24,
+        25,
+        29,
+        26,
+        27,
+        31,
+        36,
+        37,
+        42,
+        38,
+        39,
+        43
+      ]
+    },
+    {
+      "id": "far-chin",
+      "refs": [
+        49
+      ],
+      "pull": [
+        [
+          [
+            49
+          ],
+          [
+            86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Press a grey L beam onto these two pins on each half. The short arm is at the bottom and points to the front."
+        ],
+        [
+          "Trykk en grå L-bjelke på disse to pinnene på hver halvdel. Den korte armen er nederst og peker framover."
+        ],
+        [
+          "На каждой половине наденьте на эти два штифта серую угловую балку. Короткое плечо внизу и смотрит вперёд."
+        ],
+        [
+          "Drücke auf jeder Hälfte einen grauen Winkelbalken auf diese zwei Stifte. Der kurze Arm ist unten und zeigt nach vorn."
+        ]
+      ],
+      "eye": [
+        1,
+        -0.45,
+        0.7
+      ],
+      "only": [
+        19,
+        24,
+        25,
+        29,
+        26,
+        27,
+        31,
+        36,
+        37,
+        42,
+        38,
+        39,
+        43,
+        46,
+        47
+      ]
+    },
+    {
+      "id": "far-hub",
+      "refs": [],
+      "pull": [
+        [
+          [
+            19,
+            24,
+            25,
+            29,
+            26,
+            27,
+            31,
+            36,
+            37,
+            42,
+            38,
+            39,
+            43,
+            46,
+            47,
+            49
+          ],
+          [
+            -180,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Keep the arm level. Use holes 7 and 9 of the white beam from the back for the two hub pins.",
+          "Guide the rear hole onto the axle and the grey tip onto the two blue pins at the same time."
+        ],
+        [
+          "Hold armen vannrett. Bruk hull 7 og 9 bakfra på den hvite bjelken til de to navpinnene.",
+          "Før samtidig det bakre hullet inn på akselen og den grå spissen på begge blå pinner."
+        ],
+        [
+          "Держите стрелу горизонтально. Наденьте белую балку на штифты ступицы отверстиями 7 и 9 сзади.",
+          "Одновременно наденьте заднее отверстие на ось, а серый конец на оба синих штифта."
+        ],
+        [
+          "Halte den Arm waagerecht. Setze Loch 7 und 9 des weißen Balkens von hinten auf die beiden Nabenstifte.",
+          "Fädle gleichzeitig das hintere Loch auf die Achse und die graue Spitze auf beide blauen Stifte."
+        ]
+      ],
+      "eye": [
+        -1,
+        -0.45,
+        0.7
+      ],
+      "join": [
+        19,
+        24,
+        25,
+        29,
+        26,
+        27,
+        31,
+        36,
+        37,
+        42,
+        38,
+        39,
+        43,
+        46,
+        47,
+        49
+      ]
+    },
+    {
+      "id": "inside",
+      "refs": [
+        56,
+        57
+      ],
+      "pull": [
+        [
+          [
+            56
+          ],
+          [
+            130,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            57
+          ],
+          [
+            -130,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "From both ends slide bushes up to the grey beams. Centre the axle."
+        ],
+        [
+          "Skyv bøssinger inn fra begge ender helt til de grå bjelkene. Sentrer akselen."
+        ],
+        [
+          "С обоих концов наденьте втулки до серых балок. Выровняйте ось."
+        ],
+        [
+          "Schiebe von beiden Enden Buchsen bis an die grauen Balken. Richte die Achse mittig aus."
+        ]
+      ],
+      "eye": [
+        -0.6,
+        -0.52,
+        -1
+      ],
+      "chapter": [
+        "Counterweight",
+        "Motvekt",
+        "Противовес",
+        "Gegengewicht"
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 54,
+        "show": [
+          28,
+          29,
+          55,
+          56,
+          57
+        ],
+        "eye": [
+          0,
+          0,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "upper-rim",
+      "refs": [
+        58
+      ],
+      "pull": [
+        [
+          [
+            58
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Start a wheel on the table. The long tube will face out."
+        ],
+        [
+          "Begynn på et hjul på bordet. Det lange røret skal vende ut."
+        ],
+        [
+          "Начните собирать колесо на столе. Длинная трубка будет снаружи."
+        ],
+        [
+          "Beginne ein Rad auf dem Tisch. Das lange Rohr zeigt später nach außen."
+        ]
+      ],
+      "eye": [
+        0.9,
+        -0.47,
+        -1
+      ],
+      "only": []
+    },
+    {
+      "id": "upper-tyre",
+      "refs": [
+        60
+      ],
+      "pull": [
+        [
+          [
+            60
+          ],
+          [
+            86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Stretch the tyre over the rim and seat both edges."
+        ],
+        [
+          "Tre dekket på felgen og trykk begge kantene på plass."
+        ],
+        [
+          "Натяните шину на обод и заправьте оба края."
+        ],
+        [
+          "Ziehe den Reifen auf die Felge und drücke beide Ränder fest."
+        ]
+      ],
+      "eye": [
+        0.9,
+        -0.47,
+        -1
+      ],
+      "only": [
+        58
+      ]
+    },
+    {
+      "id": "upper-wheel",
+      "refs": [],
+      "pull": [
+        [
+          [
+            58,
+            60
+          ],
+          [
+            130,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Slide it onto the empty end shown, long tube out. Support the arm."
+        ],
+        [
+          "Skyv hjulet inn på den viste enden med langt rør ut. Støtt armen."
+        ],
+        [
+          "Наденьте колесо на указанный конец длинной трубкой наружу. Поддерживайте стрелу."
+        ],
+        [
+          "Schiebe es mit dem langen Rohr nach außen auf das gezeigte Ende. Stütze den Arm."
+        ]
+      ],
+      "eye": [
+        0.9,
+        -0.47,
+        -1
+      ],
+      "join": [
+        58,
+        60
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 54,
+        "show": [
+          28,
+          29,
+          55,
+          56,
+          57,
+          58
+        ],
+        "eye": [
+          0,
+          0,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "upper-cap",
+      "refs": [
+        62
+      ],
+      "pull": [
+        [
+          [
+            62
+          ],
+          [
+            86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Secure the wheel with a bush flush with the axle end."
+        ],
+        [
+          "Fest hjulet med en bøssing i flukt med akselenden."
+        ],
+        [
+          "Закрепите колесо втулкой вровень с концом оси."
+        ],
+        [
+          "Sichere das Rad mit einer Buchse bündig am Achsende."
+        ]
+      ],
+      "eye": [
+        0.9,
+        -0.47,
+        -1
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 54,
+        "show": [
+          28,
+          29,
+          55,
+          56,
+          57,
+          58,
+          62
+        ],
+        "eye": [
+          0,
+          0,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "lower-rim",
+      "refs": [
+        59
+      ],
+      "pull": [
+        [
+          [
+            59
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Start a wheel on the table. The long tube will face out."
+        ],
+        [
+          "Begynn på et hjul på bordet. Det lange røret skal vende ut."
+        ],
+        [
+          "Начните собирать колесо на столе. Длинная трубка будет снаружи."
+        ],
+        [
+          "Beginne ein Rad auf dem Tisch. Das lange Rohr zeigt später nach außen."
+        ]
+      ],
+      "eye": [
+        -0.9,
+        -0.47,
+        -1
+      ],
+      "only": []
+    },
+    {
+      "id": "lower-tyre",
+      "refs": [
+        61
+      ],
+      "pull": [
+        [
+          [
+            61
+          ],
+          [
+            -86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Stretch the tyre over the rim and seat both edges."
+        ],
+        [
+          "Tre dekket på felgen og trykk begge kantene på plass."
+        ],
+        [
+          "Натяните шину на обод и заправьте оба края."
+        ],
+        [
+          "Ziehe den Reifen auf die Felge und drücke beide Ränder fest."
+        ]
+      ],
+      "eye": [
+        -0.9,
+        -0.47,
+        -1
+      ],
+      "only": [
+        59
+      ]
+    },
+    {
+      "id": "lower-wheel",
+      "refs": [],
+      "pull": [
+        [
+          [
+            59,
+            61
+          ],
+          [
+            -130,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Slide it onto the empty end shown, long tube out. Support the arm."
+        ],
+        [
+          "Skyv hjulet inn på den viste enden med langt rør ut. Støtt armen."
+        ],
+        [
+          "Наденьте колесо на указанный конец длинной трубкой наружу. Поддерживайте стрелу."
+        ],
+        [
+          "Schiebe es mit dem langen Rohr nach außen auf das gezeigte Ende. Stütze den Arm."
+        ]
+      ],
+      "eye": [
+        -0.9,
+        -0.47,
+        -1
+      ],
+      "join": [
+        59,
+        61
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 54,
+        "show": [
+          28,
+          29,
+          55,
+          56,
+          57,
+          59
+        ],
+        "eye": [
+          0,
+          0,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "lower-cap",
+      "refs": [
+        63
+      ],
+      "pull": [
+        [
+          [
+            63
+          ],
+          [
+            -86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Secure the wheel with a bush flush with the axle end."
+        ],
+        [
+          "Fest hjulet med en bøssing i flukt med akselenden."
+        ],
+        [
+          "Закрепите колесо втулкой вровень с концом оси."
+        ],
+        [
+          "Sichere das Rad mit einer Buchse bündig am Achsende."
+        ]
+      ],
+      "eye": [
+        -0.9,
+        -0.47,
+        -1
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 54,
+        "show": [
+          28,
+          29,
+          55,
+          56,
+          57,
+          59,
+          63
+        ],
+        "eye": [
+          0,
+          0,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "grip-pins",
+      "refs": [
+        64,
+        65
+      ],
+      "pull": [
+        [
+          [
+            64,
+            65
+          ],
+          [
+            86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Face the screen. On the front left white L beam insert two pins from the left, in holes 3 and 5 counting the corner as 1."
+        ],
+        [
+          "Se på skjermen. Sett to pinner fra venstre i hull 3 og 5 med hjørnet som hull 1 på fremre venstre hvite L-bjelke."
+        ],
+        [
+          "Смотрите на экран. На переднем левом белом уголке вставьте слева штифты в отверстия 3 и 5, считая угол отверстием 1."
+        ],
+        [
+          "Sieh auf den Bildschirm. Stecke links am vorderen linken weißen Winkel Stifte von links in Loch 3 und 5 von der Ecke aus, Ecke als Loch 1."
+        ]
+      ],
+      "eye": [
+        1,
+        -0.45,
+        0.7
+      ],
+      "chapter": [
+        "Gripper",
+        "Griper",
+        "Захват",
+        "Greifer"
+      ]
+    },
+    {
+      "id": "tool",
+      "refs": [
+        66
+      ],
+      "pull": [
+        [
+          [
+            66
+          ],
+          [
+            86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Push the medium motor onto the pins with its socket to the left. Hold the arm level."
+        ],
+        [
+          "Trykk den mellomstore motoren på pinnene med kontakten mot venstre. Hold armen vannrett."
+        ],
+        [
+          "Наденьте средний мотор на штифты разъёмом влево. Держите стрелу горизонтально."
+        ],
+        [
+          "Drücke den mittleren Motor mit der Buchse nach links auf die Stifte. Halte den Arm waagerecht."
+        ]
+      ],
+      "eye": [
+        1,
+        -0.45,
+        0.7
+      ]
+    },
+    {
+      "id": "jaw",
+      "refs": [
+        68
+      ],
+      "pull": [
+        [
+          [
+            68
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Make the red jaw on the table. Start with the red 3L beam."
+        ],
+        [
+          "Bygg den røde kjeften på bordet. Start med den røde 3L-bjelken."
+        ],
+        [
+          "Соберите красную губку на столе. Начните с красной балки 3L."
+        ],
+        [
+          "Baue die rote Backe auf dem Tisch. Beginne mit dem roten 3L-Balken."
+        ]
+      ],
+      "eye": [
+        -1,
+        -0.45,
+        0.7
+      ],
+      "only": []
+    },
+    {
+      "id": "jaw-pins",
+      "refs": [
+        69,
+        70
+      ],
+      "pull": [
+        [
+          [
+            69,
+            70
+          ],
+          [
+            -86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "From the right, push the long ends of two blue pins through holes 2 and 3 from the back."
+        ],
+        [
+          "Fra høyre skyver du langendene av to blå pinner gjennom hull 2 og 3 bakfra."
+        ],
+        [
+          "Справа вставьте длинные концы двух синих штифтов в отверстия 2 и 3 сзади."
+        ],
+        [
+          "Stecke von rechts die langen Enden zweier blauer Stifte durch Loch 2 und 3 von hinten."
+        ]
+      ],
+      "eye": [
+        -1,
+        -0.45,
+        0.7
+      ],
+      "only": [
+        68
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 69,
+        "show": [
+          68
+        ],
+        "eye": [
+          0,
+          0,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "jaw-left",
+      "refs": [
+        67
+      ],
+      "pull": [
+        [
+          [
+            67
+          ],
+          [
+            86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Press the short arm of the red L beam onto the left ends. Cross hole at the top, corner at the front."
+        ],
+        [
+          "Trykk den korte armen på den røde L-bjelken på venstre ender. Krysshullet opp, hjørnet foran."
+        ],
+        [
+          "Слева наденьте красный уголок коротким плечом. Крестовое отверстие сверху, угол спереди."
+        ],
+        [
+          "Setze den kurzen Arm des roten Winkels links auf. Kreuzloch oben, Ecke vorne."
+        ]
+      ],
+      "eye": [
+        1,
+        -0.45,
+        0.7
+      ],
+      "only": [
+        68,
+        69,
+        70
+      ]
+    },
+    {
+      "id": "jaw-right",
+      "refs": [
+        71
+      ],
+      "pull": [
+        [
+          [
+            71
+          ],
+          [
+            -86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Press a second red L beam onto the short ends of the pins. The long arms stand side by side. Both cross holes are at the top."
+        ],
+        [
+          "Trykk en rød L-bjelke til på de korte pinneendene. De lange armene står ved siden av hverandre. Begge krysshullene er øverst."
+        ],
+        [
+          "На короткие концы штифтов наденьте вторую красную угловую балку. Длинные плечи стоят рядом. Оба крестовых отверстия сверху."
+        ],
+        [
+          "Drücke einen zweiten roten Winkelbalken auf die kurzen Stiftenden. Die langen Arme stehen nebeneinander. Beide Kreuzlöcher sind oben."
+        ]
+      ],
+      "eye": [
+        -1,
+        -0.45,
+        0.7
+      ],
+      "only": [
+        68,
+        69,
+        70,
+        67
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 69,
+        "show": [
+          67,
+          68,
+          71
+        ],
+        "eye": [
+          0,
+          0,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "jaw-seat",
+      "refs": [],
+      "pull": [
+        [
+          [
+            68,
+            69,
+            70,
+            67,
+            71
+          ],
+          [
+            0,
+            86,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Lift the jaw between the front white arms. Line up its crosses with the motor hub. Hold it here."
+        ],
+        [
+          "Løft kjeften inn mellom de hvite armene foran. Rett inn krysshullene mot motornavet. Hold den her."
+        ],
+        [
+          "Поднимите губку между передними белыми плечами. Совместите крестовые отверстия со ступицей мотора. Придержите губку."
+        ],
+        [
+          "Hebe die Backe zwischen die vorderen weißen Arme. Richte die Kreuzlöcher auf die Motornabe aus. Halte sie hier."
+        ]
+      ],
+      "eye": [
+        -0.5,
+        0.56,
+        1
+      ],
+      "join": [
+        68,
+        69,
+        70,
+        67,
+        71
+      ]
+    },
+    {
+      "id": "inner-sleeve",
+      "refs": [
+        74
+      ],
+      "pull": [
+        [
+          [
+            74
+          ],
+          [
+            0,
+            0,
+            86
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "From the front, hold a bush between the red crosses. A helper can hold the jaw."
+        ],
+        [
+          "Hold en bøssing forfra mellom de røde krysshullene. Få gjerne hjelp til å holde kjeften."
+        ],
+        [
+          "Спереди поместите втулку между красными крестовыми отверстиями. Попросите помощника придержать губку."
+        ],
+        [
+          "Halte von vorne eine Buchse zwischen die roten Kreuzlöcher. Jemand kann die Backe festhalten."
+        ]
+      ],
+      "eye": [
+        -0.28,
+        0.34,
+        1
+      ]
+    },
+    {
+      "id": "grip-axle",
+      "refs": [
+        72
+      ],
+      "pull": [
+        [
+          [
+            72
+          ],
+          [
+            -175,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "From the right push a 7L axle through the white arm, red cross, bush, second cross and white arm.",
+          "Turn the hub to fit. Leave 1L at the right."
+        ],
+        [
+          "Fra høyre skyver du en 7L-aksel gjennom hvit arm, rødt krysshull, bøssing, neste krysshull og hvit arm.",
+          "Vri navet til det passer. La 1L stå ut til høyre."
+        ],
+        [
+          "Справа проденьте ось 7L через белое плечо, красное крестовое отверстие, втулку, второе крестовое отверстие и белое плечо.",
+          "Поверните ступицу до совпадения. Справа оставьте 1L."
+        ],
+        [
+          "Schiebe von rechts eine 7L-Achse durch weißen Arm, rotes Kreuzloch, Buchse, zweites Kreuzloch und weißen Arm.",
+          "Drehe die Nabe passend. Lass rechts 1L frei."
+        ]
+      ],
+      "eye": [
+        -1,
+        -0.45,
+        0.7
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 72,
+        "show": [
+          43,
+          71,
+          74,
+          67,
+          41,
+          66
+        ],
+        "eye": [
+          0,
+          0,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "axle-lock",
+      "refs": [
+        73
+      ],
+      "pull": [
+        [
+          [
+            73
+          ],
+          [
+            -86,
+            0,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "Push a bush flush on the right. Check the red jaw can touch the green beam."
+        ],
+        [
+          "Trykk en bøssing på til den flukter på høyre side. Sjekk at den røde kjeften kan nå den grønne bjelken."
+        ],
+        [
+          "Справа наденьте втулку вровень с концом. Проверьте, что красная губка достаёт до зелёной балки."
+        ],
+        [
+          "Schiebe rechts eine Buchse bündig auf. Die rote Backe muss den grünen Balken erreichen."
+        ]
+      ],
+      "eye": [
+        -1,
+        -0.45,
+        0.7
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "axis": 72,
+        "show": [
+          43,
+          71,
+          74,
+          67,
+          41,
+          66,
+          73
+        ],
+        "eye": [
+          0,
+          0,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "test",
+      "refs": [],
+      "pull": [],
+      "text": [
+        [
+          "Support the arm and gently tilt it down until the white bracket meets the frame. Bring it back to level."
+        ],
+        [
+          "Støtt armen og vipp den forsiktig ned til den hvite vinkelen møter rammen. Sett den vannrett igjen."
+        ],
+        [
+          "Поддерживая стрелу, осторожно опустите её до касания белым уголком рамы. Верните в горизонтальное положение."
+        ],
+        [
+          "Stütze den Arm und neige ihn vorsichtig, bis der weiße Winkel den Rahmen berührt. Stelle ihn wieder waagerecht."
+        ]
+      ],
+      "eye": [
+        -1,
+        -0.45,
+        0.7
+      ]
+    },
+    {
+      "id": "wire-d",
+      "refs": [],
+      "pull": [],
+      "text": [
+        [
+          "Connect the large motor to D. Run the 25 cm lead down, then up the back of the EV3, close to the brick and clear of both tyres."
+        ],
+        [
+          "Koble den store motoren til D. Før kabelen på 25 cm ned og så opp langs baksiden av EV3, tett inntil klossen og unna dekkene."
+        ],
+        [
+          "Подключите большой мотор к D. Проведите кабель 25 см вниз и вверх по задней стороне EV3, ближе к блоку и подальше от шин."
+        ],
+        [
+          "Verbinde den großen Motor mit D. Führe das 25-cm-Kabel nach unten und dann hinten am EV3 hoch, dicht am Stein und weg von den Reifen."
+        ]
+      ],
+      "eye": [
+        -0.6,
+        -0.52,
+        -1
+      ],
+      "routes": [
+        "D"
+      ],
+      "cables": {
+        "11145": 1
+      },
+      "chapter": [
+        "Cables",
+        "Kabler",
+        "Кабели",
+        "Kabel"
+      ]
+    },
+    {
+      "id": "wire-a",
+      "refs": [],
+      "pull": [],
+      "text": [
+        [
+          "Connect the medium motor to A. Leave a wide 35 cm cable loop on the left. Tilt the arm by hand to check the slack."
+        ],
+        [
+          "Koble den mellomstore motoren til A. Lag en stor løkke til venstre med kabelen på 35 cm. Vipp armen for hånd og sjekk kabelen."
+        ],
+        [
+          "Подключите средний мотор к A. Оставьте слева широкую петлю из кабеля 35 см. Наклоните стрелу рукой и проверьте запас кабеля."
+        ],
+        [
+          "Verbinde den mittleren Motor mit A. Lege das 35-cm-Kabel links in eine weite Schlaufe. Prüfe die Bewegungsfreiheit von Hand."
+        ]
+      ],
+      "eye": [
+        0.53,
+        -0.64,
+        1
+      ],
+      "routes": [
+        "D",
+        "A"
+      ],
+      "fixedRoutes": [
+        "D"
+      ],
+      "cables": {
+        "11146": 1
+      }
+    },
+    {
+      "id": "ready",
+      "refs": [],
+      "pull": [],
+      "text": [
+        [
+          "Start empty with both wheels on and the arm level. Keep hands clear.",
+          "Under Model files, choose cup.py and Open code in Brick Studio."
+        ],
+        [
+          "Start uten last med begge hjul på og armen vannrett. Hold hendene unna.",
+          "Velg cup.py under Modellfiler og Åpne kode i Brick Studio."
+        ],
+        [
+          "Начните без груза, с обоими колёсами и горизонтальной стрелой. Уберите руки.",
+          "В разделе «Файлы модели» выберите cup.py и «Открыть код» в Brick Studio."
+        ],
+        [
+          "Starte ohne Last mit beiden Rädern und waagerechtem Arm. Hände weg.",
+          "Wähle unter Modelldateien cup.py und Code öffnen in Brick Studio."
+        ]
+      ],
+      "eye": [
+        -0.83,
+        -0.55,
+        1
+      ],
+      "routes": [
+        "D",
+        "A"
+      ]
+    }
+  ],
+  "service": [
+    {
+      "id": "open-back",
+      "refs": [],
+      "pull": [],
+      "text": [
+        [
+          "Switch off and unplug both leads at the EV3. Keep the arm level and move the loops aside.",
+          "Release the catches and pull the battery or AA lid straight out of the back.",
+          "Refit it and reconnect D and A."
+        ],
+        [
+          "Slå av og koble begge kablene fra EV3. Hold armen vannrett og flytt løkkene til side.",
+          "Løsne låsene og trekk batteriet eller AA-dekselet rett ut bak.",
+          "Sett det tilbake og koble til D og A."
+        ],
+        [
+          "Выключите питание и отсоедините оба кабеля от EV3. Держите стрелу горизонтально и отведите провода в сторону.",
+          "Освободите защёлки и выньте аккумулятор или крышку AA прямо назад.",
+          "Установите обратно и подключите D и A."
+        ],
+        [
+          "Schalte aus und ziehe beide Kabel am EV3 ab. Halte den Arm waagerecht und lege die Kabel zur Seite.",
+          "Löse die Rasten und ziehe Akku oder AA-Deckel gerade nach hinten heraus.",
+          "Setze ihn wieder ein und schließe D und A an."
+        ]
+      ],
+      "eye": [
+        1,
+        -0.44,
+        -0.68
+      ],
+      "optional": 1,
+      "chapter": [
+        "Change the batteries",
+        "Bytt batterier",
+        "Замена батарей",
+        "Batterien wechseln"
+      ]
+    }
+  ]
+}
