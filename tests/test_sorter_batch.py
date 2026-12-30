@@ -116,6 +116,15 @@ class SorterBatch(TestCase):
         self.assertFalse(ports.mismatch(dict(A=8, D=7, **{"1": 16, "3": 29})))
         self.assertTrue(ports.mismatch(dict(A=8, D=7, **{"1": 29, "3": 16})))
 
+    def test_aliased_ports_stop_before_reading_or_moving(self):
+        for name, alias in [('BELT = "D"', 'BELT = "A"'), ("SCANNER = 3", "SCANNER = 1")]:
+            with self.subTest(alias=alias):
+                h = Hopper()
+                program = from_python(TEXT.replace(name, alias), wrapper_module="studio")
+                self.assertTrue(Machine(program, h).run(10)["complete"])
+                self.assertEqual(h.screen["0,0"][0], "Check ports")
+                self.assertFalse(h.strokes)
+
     def test_two_batches(self):
         for error in (-2, -1, 0, 1, 2):
             for friction in (.20, .55):
