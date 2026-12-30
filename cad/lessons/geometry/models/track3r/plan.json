@@ -13473,22 +13473,22 @@
         [
           "Slide the wheel onto the short cross end.",
           "Stop at the smooth section.",
-          "From the front, set one hole just right of the top."
+          "From the front, set the upper hole 10° left of vertical."
         ],
         [
           "Skyv hjulet på den korte kryssenden.",
           "Stopp ved den glatte delen.",
-          "Sett ett hull like til høyre for toppen sett forfra."
+          "Sett det øverste hullet 10° til venstre for loddlinjen sett forfra."
         ],
         [
           "Наденьте колесо на короткий крестовой конец.",
           "Остановитесь у гладкой части.",
-          "Если смотреть спереди, верхнее отверстие чуть правее центра."
+          "Если смотреть спереди, верхнее отверстие должно быть на 10° левее вертикали."
         ],
         [
           "Schiebe das Rad auf das kurze Kreuzende.",
           "Halte am glatten Abschnitt an.",
-          "Von vorne liegt ein Loch knapp rechts vom höchsten Punkt."
+          "Stelle das obere Loch von vorne gesehen 10° links von der Senkrechten ein."
         ]
       ],
       "only": [],
@@ -13605,16 +13605,16 @@
       ],
       "text": [
         [
-          "Seen from the front, place grey pins at 10 and 4 o’clock."
+          "From the front, fit the grey pins just before 10 and 4 o’clock."
         ],
         [
-          "Sett grå tapper ved klokken 10 og 4 sett forfra."
+          "Sett de grå tappene like før klokken 10 og 4 sett forfra."
         ],
         [
-          "Спереди серые штифты должны быть на 10 и 4 часах."
+          "Установите серые штифты чуть раньше отметок 10 и 4 на циферблате, если смотреть спереди."
         ],
         [
-          "Von vorne sitzen die grauen Stifte auf 10 und 4 Uhr."
+          "Stecke die grauen Stifte von vorne gesehen kurz vor 10 und 4 Uhr ein."
         ]
       ],
       "only": [
@@ -14180,24 +14180,24 @@
       ],
       "text": [
         [
-          "On level ground with power off, turn the top pin by hand from 5° to 15°.",
-          "If a jaw scrapes or sticks, press all pins of the arms and the claw fully in. Run no program until both jaws move freely.",
-          "Reset to 5° clockwise from vertical only with the EV3 and the remote off."
+          "Switch off the EV3 and remote. Put a strip of paper under each jaw on a flat plate.",
+          "From the front, turn the top yellow peg by hand from 10° left of vertical to vertical and back.",
+          "Both strips must slide freely throughout. If a jaw sticks, check the pins before you go on."
         ],
         [
-          "På flatt gulv med strømmen av, drei øverste tapp fra 5° til 15° for hånd.",
-          "Skraper en kjeve, eller sitter den fast? Trykk alle tappene i armene og kloen helt inn. Kjør ikke noe program før begge går fritt.",
-          "Still tilbake til 5° med klokken fra loddrett bare med EV3 og fjernkontrollen av."
+          "Slå av EV3 og fjernkontrollen. Legg en papirstrimmel under hver kjeve på en plan plate.",
+          "Se forfra. Drei øverste gule tapp for hånd fra 10° til venstre for loddlinjen til loddrett og tilbake.",
+          "Begge strimlene skal gli fritt hele veien. Sjekk tappene før du går videre hvis en kjeve sitter fast."
         ],
         [
-          "На ровном полу без питания поверните верхний штифт рукой с 5° до 15°.",
-          "Если губка трётся или заедает, вдавите до упора все штифты рычагов и клешни. Не запускайте программу, пока обе губки не ходят свободно.",
-          "Возвращайте штифт на 5° по часовой стрелке от вертикали только при выключенных EV3 и пульте."
+          "Выключите EV3 и пульт. На ровной плите подложите под каждую губку полоску бумаги.",
+          "Глядя спереди, поверните верхний жёлтый штифт рукой от отметки 10° слева от вертикали до вертикали и обратно.",
+          "Обе полоски должны свободно двигаться по всему ходу. Если губка заедает, проверьте штифты, прежде чем продолжить."
         ],
         [
-          "Drehe den oberen Stift auf ebenem Boden ohne Strom von Hand von 5° auf 15°.",
-          "Schleift oder klemmt eine Greifbacke? Drücke alle Stifte der Arme und des Greifers ganz ein. Starte kein Programm, bis beide frei laufen.",
-          "Stelle nur bei ausgeschaltetem EV3 und ausgeschalteter Fernbedienung auf 5° im Uhrzeigersinn neben der Senkrechten zurück."
+          "Schalte EV3 und Fernbedienung aus. Lege auf einer ebenen Platte unter jede Backe einen Papierstreifen.",
+          "Drehe den oberen gelben Stift von vorne von 10° links der Senkrechten von Hand bis zur Senkrechten und zurück.",
+          "Beide Streifen müssen immer frei gleiten. Klemmt eine Backe, prüfe erst die Stifte."
         ]
       ],
       "routes": [
@@ -14256,24 +14256,24 @@
       ],
       "text": [
         [
-          "Start the program with the top pin at 5° and fingers clear.",
-          "Press the top grey button on the remote at once. A turns 10° clockwise.",
-          "Press it again at once to reopen. The program ends about one second after the start."
+          "See Projects for carry.py. Start empty with the remote idle and hands clear.",
+          "Press the top grey button. The peg turns 10° to vertical. Press again to switch off the beacon.",
+          "The jaws stay closed. Hold only blue down until they reopen. Stop with the EV3 centre button."
         ],
         [
-          "Start programmet med øvre tapp på 5°. Hold fingrene unna.",
-          "Trykk straks på den øvre grå knappen på fjernkontrollen. A dreier 10° med klokken.",
-          "Trykk igjen med en gang for å åpne. Programmet slutter omtrent ett sekund etter start."
+          "Se Prosjekter for carry.py. Start med tom klo og uten å trykke på fjernkontrollen. Hold hendene unna.",
+          "Trykk på øverste grå knapp. Tappen dreier 10° til loddrett. Trykk igjen for å slå av signalet.",
+          "Kjevene holder seg lukket. Hold bare nedre blå knapp inne til de åpnes. Stopp med midtknappen på EV3."
         ],
         [
-          "Уберите пальцы. Запустите программу с верхним штифтом на 5°.",
-          "Сразу нажмите верхнюю серую кнопку пульта. A повернётся на 10° по часовой стрелке.",
-          "Тут же нажмите снова, чтобы раскрыть клешню. Программа закончится примерно через секунду после запуска."
+          "Откройте «Проекты» и найдите carry.py. Начните с пустой клешнёй. Уберите руки и отпустите все кнопки пульта.",
+          "Нажмите верхнюю серую кнопку. Штифт повернётся на 10° до вертикали. Нажмите снова, чтобы выключить маяк.",
+          "Губки останутся сжатыми. Держите только нижнюю синюю кнопку до раскрытия. Для остановки нажмите среднюю кнопку EV3."
         ],
         [
-          "Halte die Finger fern. Starte das Programm mit dem oberen Stift bei 5°.",
-          "Drücke sofort die obere graue Taste der Fernbedienung. A dreht sich 10° im Uhrzeigersinn.",
-          "Drücke zum Öffnen gleich nochmal. Das Programm endet etwa eine Sekunde nach dem Start."
+          "Sieh unter Projekte bei carry.py nach. Starte mit leerem Greifer und ohne Tastendruck auf der Fernbedienung. Hände weg.",
+          "Drücke die obere graue Taste. Der Stift dreht sich um 10° bis zur Senkrechten. Drücke erneut, um den Sender auszuschalten.",
+          "Die Backen bleiben zu. Halte nur die untere blaue Taste, bis sie sich öffnen. Stoppe mit der EV3-Mitteltaste."
         ]
       ],
       "routes": [

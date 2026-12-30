@@ -1508,7 +1508,7 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156), også kalt IR-sender
 
 1. Skyv hjulet på den korte kryssenden.
 2. Stopp ved den glatte delen.
-3. Sett ett hull like til høyre for toppen sett forfra.
+3. Sett det øverste hullet 10° til venstre for loddlinjen sett forfra.
 
 ![Trinn 136](../../studio/guides/lessons/cad-tracked/track3r-step-168.png)
 
@@ -1529,7 +1529,7 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156), også kalt IR-sender
 
 *Bygg denne delen for seg.*
 
-1. Sett grå tapper ved klokken 10 og 4 sett forfra.
+1. Sett de grå tappene like før klokken 10 og 4 sett forfra.
 
 ![Trinn 138](../../studio/guides/lessons/cad-tracked/track3r-step-170.png)
 
@@ -1598,9 +1598,9 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156), også kalt IR-sender
 
 *Sett forfra.*
 
-1. På flatt gulv med strømmen av, drei øverste tapp fra 5° til 15° for hånd.
-2. Skraper en kjeve, eller sitter den fast? Trykk alle tappene i armene og kloen helt inn. Kjør ikke noe program før begge går fritt.
-3. Still tilbake til 5° med klokken fra loddrett bare med EV3 og fjernkontrollen av.
+1. Slå av EV3 og fjernkontrollen. Legg en papirstrimmel under hver kjeve på en plan plate.
+2. Se forfra. Drei øverste gule tapp for hånd fra 10° til venstre for loddlinjen til loddrett og tilbake.
+3. Begge strimlene skal gli fritt hele veien. Sjekk tappene før du går videre hvis en kjeve sitter fast.
 
 ![Trinn 145](../../studio/guides/lessons/cad-tracked/track3r-step-177.png)
 
@@ -1618,9 +1618,9 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156), også kalt IR-sender
 
 *Sett forfra.*
 
-1. Start programmet med øvre tapp på 5°. Hold fingrene unna.
-2. Trykk straks på den øvre grå knappen på fjernkontrollen. A dreier 10° med klokken.
-3. Trykk igjen med en gang for å åpne. Programmet slutter omtrent ett sekund etter start.
+1. Se Prosjekter for carry.py. Start med tom klo og uten å trykke på fjernkontrollen. Hold hendene unna.
+2. Trykk på øverste grå knapp. Tappen dreier 10° til loddrett. Trykk igjen for å slå av signalet.
+3. Kjevene holder seg lukket. Hold bare nedre blå knapp inne til de åpnes. Stopp med midtknappen på EV3.
 
 ![Trinn 147](../../studio/guides/lessons/cad-tracked/track3r-step-179.png)
 
