@@ -1,0 +1,582 @@
+{
+  "name": "Rope Maker",
+  "kit": "45544",
+  "ports": {
+    "B": "medium",
+    "C": "large",
+    "1": "ultrasonic"
+  },
+  "lesson": "rope-maker",
+  "optional": "",
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "summary": [
+    "Twist three threads, then let a sliding motor wind them into rope.",
+    "Tvinn tre tråder og la en glidende motor slå dem til tau.",
+    "Скрутите три нити, затем подвижный мотор совьёт из них канат.",
+    "Verdrehe drei Fäden und lass den gleitenden Motor daraus ein Seil drehen."
+  ],
+  "use": [
+    [
+      "Our own design, checked in CAD and awaiting a build. Step 17 shows the whole twisting head.",
+      "Vår egen modell, kontrollert i CAD, ennå ikke bygd. Trinn 17 viser hele tvinnehodet.",
+      "Наша разработка, проверена в CAD, ещё не собрана. В шаге 17 показана вся скручивающая головка.",
+      "Unser eigener Entwurf, in CAD geprüft, noch nicht gebaut. Schritt 17 zeigt den gesamten Drehkopf."
+    ],
+    [
+      "Tie back hair. Keep sleeves and fingers away from the eyes. Press the centre button to stop. Switch off before touching the yarn. Never use the cord for lifting.",
+      "Sett opp håret. Hold ermer og fingre unna øynene. Stopp med midtknappen. Slå av før du tar på garnet. Ikke løft med tauet.",
+      "Уберите волосы, рукава и пальцы подальше от ушек. Средняя кнопка останавливает моторы. Перед касанием нити выключите питание. Не поднимайте грузы этим шнуром.",
+      "Binde die Haare zusammen. Halte Ärmel und Finger von den Ösen fern. Die Mitteltaste stoppt die Motoren. Schalte vor dem Anfassen aus. Hebe keine Lasten mit dem Seil."
+    ],
+    [
+      "Tape the four feet, sensor feet and EV3 rails to a smooth table. Leave the sled free. The cable colours show the routes. Close-ups omit other units.",
+      "Teip de fire føttene, sensorføttene og EV3-skinnene til et glatt bord. La sleden gli fritt. Fargene viser kabelveiene. Nærbilder utelater andre deler.",
+      "Закрепите лентой четыре ножки, опоры датчика и планки EV3 на гладком столе. Салазки оставьте свободными. Цвета показывают трассы кабелей. На крупных планах другие узлы скрыты.",
+      "Klebe die vier Füße, die Sensorfüße und die EV3-Schienen am glatten Tisch fest. Der Schlitten bleibt frei. Farben zeigen die Kabelwege. Nahansichten lassen andere Baugruppen weg."
+    ],
+    [
+      "Test with an adult. Before threading, check both slides and turn each empty eye by hand with power off. Use smooth yarn that slips freely through the holes.",
+      "Prøv med en voksen. Før du trer, sjekk begge glidedeler og drei de tomme øynene for hånd med strømmen av. Bruk glatt garn som glir lett gjennom hullene.",
+      "Проверяйте со взрослым. До заправки отключите питание, проверьте скольжение обеих деталей и прокрутите пустые ушки рукой. Гладкая нить должна свободно проходить в отверстия.",
+      "Teste mit einem Erwachsenen. Prüfe vor dem Einfädeln beide Gleitteile und drehe jede leere Öse bei ausgeschaltetem Gerät von Hand. Nimm glattes Garn, das leicht durch die Löcher gleitet."
+    ],
+    [
+      "Set the gap to 280 mm. Step 50 spreads the three eyes out so you can follow each colour. At each eye, pass the end around its own strand and through the loop twice, one hitch at a time. Point short tails away from the separator. At the sled, straighten all three without moving the sled before tying each separately.",
+      "Sett avstanden til 280 mm. Trinn 50 viser øynene på rad så du kan følge hver farge. Ved hvert øye fører du enden rundt egen tråd og gjennom løkken to ganger, ett halvstikk om gangen. Vend de korte endene bort fra skillehjulet. Rett ut alle tre uten å flytte sleden før du fester dem hver for seg.",
+      "Установите зазор 280 мм. В шаге 50 ушки показаны в ряд, чтобы было легче проследить каждый цвет. У каждого ушка обведите конец вокруг своей нити и проденьте в петлю. Повторите для второго полуштыка. Отведите короткие концы от разделителя. Выпрямите все три нити, не сдвигая салазки, затем привяжите каждую отдельно.",
+      "Stelle den Abstand auf 280 mm. In Schritt 50 siehst du die Ösen in einer Reihe, damit du jeder Farbe folgen kannst. Führe das Ende an jeder Öse um den eigenen Faden und durch die Schlaufe. Wiederhole das für den zweiten halben Schlag. Richte die kurzen Enden vom Trenner weg. Ziehe alle drei Fäden gerade, ohne den Schlitten zu bewegen, und knüpfe jeden einzeln fest."
+    ],
+    [
+      "Start the separator 18 mm from the sled eye. It slides much farther than the sled toward the frame. Press centre at 36 mm total sled travel from the 280 mm start, including pre-twist. Stop sooner if the shoe tips, yarn bunches or either slide sticks. Switch off before touching anything.",
+      "Sett skillehjulet 18 mm fra sledeøyet. Det glir mye lenger mot rammen enn sleden. Trykk midtknappen når sleden har gått totalt 36 mm fra starten ved 280 mm, medregnet forsnurring. Stopp før hvis foten velter, garnet klumper seg eller noe går tregt. Slå av før du rører noe.",
+      "Поставьте разделитель в 18 мм от ушка салазок. Он скользит к раме гораздо дальше салазок. Нажмите среднюю кнопку при ходе салазок 36 мм от начального зазора 280 мм с учётом скрутки нитей. При наклоне опоры, спутывании нитей или заедании остановите машину сразу. Выключите питание до касания.",
+      "Starte den Trenner 18 mm vor der Schlittenöse. Er gleitet viel weiter zum Rahmen als der Schlitten. Drücke die Mitteltaste bei 36 mm Schlittenweg ab dem Start bei 280 mm, einschließlich Vordrehen. Stoppe früher, wenn der Fuß kippt, das Garn sich staut oder ein Teil klemmt. Schalte vor jeder Berührung aus."
+    ],
+    [
+      "B twists each thread first. C then turns the other way as seen from its own eye. After stopping, switch off and tie the rope at both ends before taking it off.",
+      "B tvinner først hver tråd. C går så motsatt vei sett fra sitt eget øye. Slå av etter stopp og knyt begge tauendene før du tar tauet av.",
+      "Сначала B закручивает каждую нить. Затем C крутит в другую сторону, если смотреть со стороны его ушка. После остановки выключите питание и завяжите оба конца перед снятием.",
+      "B verdreht zuerst jeden Faden. Dann dreht C von seiner Öse aus gesehen andersherum. Schalte nach dem Stopp aus und binde vor dem Abnehmen beide Enden ab."
+    ],
+    [
+      "If the EV3 stops early, switch it off. Check the gears and slack before restarting with fresh yarn. Charge in place. For AA cells, release the tape on the rails and turn the EV3 over.",
+      "Slå av EV3-en ved tidlig stopp. Sjekk tannhjul og slakk før du starter med nytt garn. Lad på plass. For AA-batterier, løsne teipen på skinnene og snu EV3-en.",
+      "При ранней остановке выключите EV3. Проверьте шестерни и натяжение, возьмите новые нити. Заряжайте на месте. Для замены AA отклейте планки от стола и переверните блок.",
+      "Schalte bei vorzeitigem Stopp aus. Prüfe Zahnräder und Spiel vor dem Neustart mit frischem Garn. Lade am Modell. Löse für AA-Zellen das Klebeband der Schienen und drehe den EV3 um."
+    ],
+    [
+      "Download turns.py under Model files at the bottom of the page. In Brick Studio choose Open code.",
+      "Last ned turns.py fra Modellfiler nederst på siden. Velg Åpne kode i Brick Studio.",
+      "Скачайте turns.py из раздела «Файлы модели» внизу страницы. В Brick Studio выберите «Открыть код».",
+      "Lade turns.py unten unter Modelldateien herunter. Wähle in Brick Studio „Code öffnen“."
+    ],
+    [
+      "Download travel.py under Model files at the bottom of the page. In Brick Studio choose Open code.",
+      "Last ned travel.py fra Modellfiler nederst på siden. Velg Åpne kode i Brick Studio.",
+      "Скачайте travel.py из раздела «Файлы модели» внизу страницы. В Brick Studio выберите «Открыть код».",
+      "Lade travel.py unten unter Modelldateien herunter. Wähle in Brick Studio „Code öffnen“."
+    ],
+    [
+      "Download compare.py under Model files at the bottom of the page. In Brick Studio choose Open code.",
+      "Last ned compare.py fra Modellfiler nederst på siden. Velg Åpne kode i Brick Studio.",
+      "Скачайте compare.py из раздела «Файлы модели» внизу страницы. В Brick Studio выберите «Открыть код».",
+      "Lade compare.py unten unter Modelldateien herunter. Wähle in Brick Studio „Code öffnen“."
+    ],
+    [
+      "Estimates for cotton after pre-twist. Yarn diameter · length · sled turns · finished rope",
+      "Anslag for bomull etter forsnurring. Garntykkelse · lengde · sledeomdreininger · ferdig tau",
+      "Расчёт для хлопка после скрутки нитей. Диаметр · длина · обороты салазок · длина каната",
+      "Schätzung für Baumwolle nach dem Vordrehen. Garnstärke · Länge · Schlittenumdrehungen · Seillänge"
+    ],
+    [
+      "2 mm · 280 mm · 8 · ≈ 274 mm",
+      "2 mm · 280 mm · 8 · ≈ 274 mm",
+      "2 мм · 280 мм · 8 · ≈ 274 мм",
+      "2 mm · 280 mm · 8 · ≈ 274 mm"
+    ],
+    [
+      "2 mm · 280 mm · 12 · ≈ 266 mm",
+      "2 mm · 280 mm · 12 · ≈ 266 mm",
+      "2 мм · 280 мм · 12 · ≈ 266 мм",
+      "2 mm · 280 mm · 12 · ≈ 266 mm"
+    ],
+    [
+      "2 mm · 280 mm · 16 · ≈ 255 mm",
+      "2 mm · 280 mm · 16 · ≈ 255 mm",
+      "2 мм · 280 мм · 16 · ≈ 255 мм",
+      "2 mm · 280 mm · 16 · ≈ 255 mm"
+    ]
+  ],
+  "credit": [
+    "Drawn by Brick Studio, with parts from LDraw.org (CC BY 2.0, 4.0) · Les Gabiers chimériques, Nico71, Ropes and Poles",
+    "Tegnet av Brick Studio med deler fra LDraw.org (CC BY 2.0, 4.0) · Les Gabiers chimériques, Nico71, Ropes and Poles",
+    "Нарисовано Brick Studio с деталями LDraw.org (CC BY 2.0, 4.0) · Les Gabiers chimériques, Nico71, Ropes and Poles",
+    "Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Les Gabiers chimériques, Nico71, Ropes and Poles"
+  ],
+  "projects": [
+    "rope-turns",
+    "rope-travel",
+    "rope-compare"
+  ],
+  "steps": [
+    {
+      "text": [
+        "Lay an 11-hole beam flat.",
+        "Legg en bjelke med 11 hull flatt.",
+        "Положите балку с 11 отверстиями плашмя.",
+        "Lege einen Balken mit 11 Löchern flach hin."
+      ],
+      "parts": "32525-71:1"
+    },
+    {
+      "text": [
+        "From the back, fill holes 1, 3, 9 and 11 with black pins.",
+        "Sett svarte pinner i hull 1, 3, 9 og 11 bakfra.",
+        "Сзади вставьте чёрные штифты в отверстия 1, 3, 9 и 11.",
+        "Stecke schwarze Stifte von hinten in die Löcher 1, 3, 9 und 11."
+      ],
+      "parts": "2780-0:4"
+    },
+    {
+      "text": [
+        "Press both red corners on from behind.\nPoint the long arms down.",
+        "Trykk begge røde vinklene på bakfra.\nLa de lange armene peke ned.",
+        "Сзади наденьте оба красных уголка.\nНаправьте длинные плечи вниз.",
+        "Drücke beide roten Winkel von hinten auf.\nDie langen Arme zeigen nach unten."
+      ],
+      "parts": "32526-4:2"
+    },
+    {
+      "text": [
+        "From the front, put a pin in the middle of each long arm.",
+        "Sett en pinne foran i midten av hver lange arm.",
+        "Спереди вставьте по штифту в середину каждого длинного плеча.",
+        "Setze von vorn einen Stift in die Mitte jedes langen Arms."
+      ],
+      "parts": "2780-0:2"
+    },
+    {
+      "text": [
+        "Press the second 11-hole beam on from the front.",
+        "Trykk den andre bjelken med 11 hull på forfra.",
+        "Спереди наденьте вторую балку с 11 отверстиями.",
+        "Drücke den zweiten Balken mit 11 Löchern von vorn auf."
+      ],
+      "parts": "32525-71:1"
+    },
+    {
+      "text": [
+        "From the front, push the short ends into holes 2 and 10 of both bars.",
+        "Trykk kortendene inn forfra i hull 2 og 10 i begge bjelkene.",
+        "Спереди вставьте короткие концы в отверстия 2 и 10 обеих балок.",
+        "Stecke die kurzen Enden von vorn in Loch 2 und 10 beider Balken."
+      ],
+      "parts": "6558-1:4"
+    },
+    {
+      "text": [
+        "Slide both black bars on from the front.\nLeave one hole of each pin showing.",
+        "Skyv begge svarte bjelkene på forfra.\nLa én hullbredde av hver pinne stikke ut.",
+        "Спереди наденьте обе чёрные балки.\nКаждый штифт выступает на толщину одной балки.",
+        "Schiebe beide schwarzen Balken von vorn auf.\nJeder Stift steht eine Lochbreite vor."
+      ],
+      "parts": "32523-0:2"
+    },
+    {
+      "text": [
+        "Insert three 5L axles from the front.\nLeave one hole behind each beam.\nStep 9 holds them.",
+        "Skyv tre 5L-aksler inn forfra.\nLa én hullbredde stikke ut bak hver bjelke.\nTrinn 9 holder dem.",
+        "Спереди вставьте три оси 5L.\nОставьте сзади по одной ширине отверстия.\nШаг 9 закрепит их.",
+        "Schiebe drei 5L-Achsen von vorn ein.\nLass hinten je eine Lochbreite frei.\nSchritt 9 sichert sie."
+      ],
+      "parts": "32073-71:3"
+    },
+    {
+      "text": [
+        "Fit the bushes from behind, flush with the axle tips.",
+        "Sett på hylsene bakfra helt i flukt med akselspissene.",
+        "Сзади наденьте втулки заподлицо с торцами осей.",
+        "Stecke die Buchsen von hinten bündig mit den Achsenden auf."
+      ],
+      "parts": "3713-71:3"
+    },
+    {
+      "text": [
+        "Slide the 4L axle in from the front.\nLeave one hole behind the lower bar.\nHold it until step 11.",
+        "Skyv 4L-akselen inn forfra.\nLa én hullbredde stikke ut bak den nedre bjelken.\nHold til trinn 11.",
+        "Спереди вставьте ось 4L.\nОставьте сзади нижней балки одну ширину отверстия.\nПридерживайте до шага 11.",
+        "Schiebe die 4L-Achse von vorn ein.\nHinten am unteren Balken bleibt eine Lochbreite frei.\nHalte sie bis Schritt 11."
+      ],
+      "parts": "3705-0:1"
+    },
+    {
+      "text": [
+        "From the front, slide the first gear up to the bar.",
+        "Skyv det første tannhjulet inn til bjelken forfra.",
+        "Спереди надвиньте первую шестерню до балки.",
+        "Schiebe das erste Zahnrad von vorn bis zum Balken."
+      ],
+      "parts": "94925-72:1"
+    },
+    {
+      "text": [
+        "Slide the three gears on from the front up to the rear bars.\nTurn each axle until the teeth mesh.\nIn 13 leave one gear width between the bars.",
+        "Skyv de tre tannhjulene forfra inn til de bakre bjelkene.\nVri hver aksel til tennene griper inn.\nLa det være plass til ett tannhjul mellom bjelkene i 13.",
+        "Спереди надвиньте три шестерни до задних балок.\nПоверните каждую ось до зацепления зубьев.\nВ шаге 13 оставьте между балками зазор в ширину шестерни.",
+        "Schiebe die drei Zahnräder von vorn bis an die hinteren Balken.\nDrehe jede Achse, bis die Zähne greifen.\nLass in 13 zwischen den Balken eine Zahnradbreite Platz."
+      ],
+      "parts": "94925-72:3"
+    },
+    {
+      "text": [
+        "Fit both front bars over the axles and pins.\nPress against the black spacers.",
+        "Tre begge fremre bjelker over akslene og pinnene.\nTrykk mot de svarte avstandsstykkene.",
+        "Спереди наденьте балки на оси и штифты.\nПрижмите к чёрным распоркам.",
+        "Setze beide vorderen Balken auf Achsen und Stifte.\nDrücke sie bis zu den schwarzen Abstandhaltern."
+      ],
+      "parts": "32525-71:2"
+    },
+    {
+      "text": [
+        "From the front, pin both ends of each bar.\nAdd two more pins above, in holes 3 and 9.",
+        "Sett inn pinner forfra i begge ender av hver bjelke.\nSett to til øverst i hull 3 og 9.",
+        "Спереди вставьте штифты в оба конца каждой балки.\nДобавьте ещё два сверху в отверстия 3 и 9.",
+        "Stecke von vorn Stifte in beide Enden jedes Balkens.\nSetze oben zwei weitere in Loch 3 und 9."
+      ],
+      "parts": "2780-0:6"
+    },
+    {
+      "text": [
+        "Press the red corners on from the front.\nStand the frame on its four feet.",
+        "Trykk de røde vinklene på forfra.\nSett rammen på de fire føttene.",
+        "Спереди прижмите красные уголки.\nПоставьте раму на четыре ножки.",
+        "Drücke die roten Winkel von vorn auf.\nStelle den Rahmen auf seine vier Füße."
+      ],
+      "parts": "32526-4:2"
+    },
+    {
+      "text": [
+        "Push each black eye onto an axle from the front.\nLeave a hairline gap so it can turn.",
+        "Skyv et svart øye på hver aksel forfra.\nLa det være en hårfin glipe så øyet kan dreie.",
+        "Спереди наденьте чёрные ушки на оси.\nОставьте крошечный зазор для вращения.",
+        "Schiebe die schwarzen Ösen von vorn auf die Achsen.\nLass einen winzigen Spalt zum Drehen."
+      ],
+      "parts": "32013-0:3"
+    },
+    {
+      "text": [
+        "Watch from the yarn side as you turn the rear axle once.\nAll three eyes must turn once the other way.\nEase the bushes back if they rub.",
+        "Se fra garnsiden og vri bakakselen én gang.\nAlle tre øynene skal gå én gang motsatt vei.\nLøsne hylsene litt hvis de gnisser.",
+        "Смотрите со стороны нитей и поверните заднюю ось на оборот.\nВсе три ушка должны повернуться на оборот в обратную сторону.\nПри трении ослабьте втулки.",
+        "Sieh von der Fadenseite zu und drehe die hintere Achse einmal.\nAlle drei Ösen müssen sich einmal andersherum drehen.\nLockere bei Reibung die Buchsen etwas."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "From behind, put a pin on each side of the short axle.",
+        "Sett en pinne på hver side av den korte akselen bakfra.",
+        "Сзади вставьте по штифту с каждой стороны короткой оси.",
+        "Stecke von hinten je einen Stift neben die kurze Achse."
+      ],
+      "parts": "2780-0:2"
+    },
+    {
+      "text": [
+        "Bring the medium motor up from behind.\nTurn the eyes to line up its socket, then press onto both pins.",
+        "Før den mellomstore motoren inn bakfra.\nVri øynene til akselen passer, og trykk på begge pinnene.",
+        "Подведите средний мотор сзади.\nПоверните ушки до совмещения оси с гнездом и прижмите мотор к обоим штифтам.",
+        "Führe den mittleren Motor von hinten heran.\nDrehe die Ösen, bis die Achse passt, und drücke den Motor auf beide Stifte."
+      ],
+      "parts": "99455-15:1"
+    },
+    {
+      "text": [
+        "Start the sled on the table.\nLay the large motor with its red hub at the low end.",
+        "Begynn på sleden på bordet.\nLegg den store motoren med det røde navet nederst.",
+        "Начните собирать салазки на столе.\nПоложите большой мотор красной ступицей вниз к столу.",
+        "Beginne den Schlitten auf dem Tisch.\nLege den großen Motor mit der roten Nabe am unteren Ende hin."
+      ],
+      "parts": "95658-15:1"
+    },
+    {
+      "text": [
+        "Push the short ends of the blue pins into the motor from both sides.\nLeave the middle hole empty.",
+        "Trykk kortendene av de blå pinnene inn fra begge sider av motoren.\nLa midthullet stå tomt.",
+        "С обеих сторон мотора вставьте синие штифты коротким концом.\nОставьте среднее отверстие пустым.",
+        "Stecke die kurzen Enden der blauen Stifte von beiden Seiten in den Motor.\nLass das mittlere Loch frei."
+      ],
+      "parts": "6558-1:4"
+    },
+    {
+      "text": [
+        "Fit the red brackets from outside with short ends down.\nLeave one hole of blue pin showing.",
+        "Sett på de røde vinklene utenfra med kortendene ned.\nLa én hullbredde av de blå pinnene stikke ut.",
+        "Снаружи наденьте красные уголки короткими концами вниз.\nОставьте снаружи одну ширину отверстия синего штифта.",
+        "Setze die roten Winkel von außen mit dem kurzen Ende nach unten auf.\nLass die blauen Stifte eine Lochbreite vorstehen."
+      ],
+      "parts": "32140-4:2"
+    },
+    {
+      "text": [
+        "Push a black pin into each red tip from outside.",
+        "Trykk en svart pinne inn i hver røde spiss utenfra.",
+        "Снаружи вставьте чёрный штифт в конец каждого красного уголка.",
+        "Stecke von außen je einen schwarzen Stift in die roten Spitzen."
+      ],
+      "parts": "2780-0:2"
+    },
+    {
+      "text": [
+        "On the table, lay the 9-hole rails side by side.",
+        "Legg skinnene med 9 hull ved siden av hverandre på bordet.",
+        "Положите на стол рядом два полоза с 9 отверстиями.",
+        "Lege die beiden Schienen mit 9 Löchern nebeneinander auf den Tisch."
+      ],
+      "parts": "40490-71:2"
+    },
+    {
+      "text": [
+        "From the outside, insert pins in holes 1 and 3 at the same end of each rail.",
+        "Sett pinner utenfra i hull 1 og 3 i samme ende på begge skinnene.",
+        "Снаружи вставьте штифты в отверстия 1 и 3 с одного и того же конца обоих полозьев.",
+        "Setze von außen Stifte in Loch 1 und 3 am gleichen Ende beider Schienen."
+      ],
+      "parts": "2780-0:4"
+    },
+    {
+      "text": [
+        "Press the short bars on from outside.\nHold them upright until step 27.",
+        "Trykk de korte bjelkene på utenfra.\nHold dem loddrett til trinn 27.",
+        "Снаружи наденьте короткие балки.\nДержите их вертикально до шага 27.",
+        "Drücke die kurzen Balken von außen auf.\nHalte sie bis Schritt 27 senkrecht."
+      ],
+      "parts": "32523-0:4"
+    },
+    {
+      "text": [
+        "Press the runners on from both sides.\nPoint their long ends toward the red hub.\nCheck that the hub clears the table.",
+        "Trykk på meiene fra begge sider.\nLa langendene peke mot det røde navet.\nSjekk at navet går klar av bordet.",
+        "Наденьте полозья с обеих сторон.\nНаправьте длинные концы к красной ступице.\nПроверьте зазор между ней и столом.",
+        "Drücke die Kufen von beiden Seiten auf.\nRichte die langen Enden zur roten Nabe.\nPrüfe den Abstand zwischen Nabe und Tisch."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "From the side facing the three eyes, insert the 4L axle.\nLeave one hole sticking out on this side.",
+        "Sett inn 4L-akselen fra siden mot de tre øynene.\nLa én hullbredde stikke ut på denne siden.",
+        "Со стороны трёх ушек вставьте ось 4L.\nОставьте с этой стороны одну ширину отверстия.",
+        "Schiebe die 4L-Achse von der Seite der drei Ösen ein.\nLass hier eine Lochbreite herausstehen."
+      ],
+      "parts": "3705-0:1"
+    },
+    {
+      "text": [
+        "Slide the last eye onto that end.\nCheck that it turns clear of the hub.",
+        "Skyv det siste øyet på denne enden.\nSjekk at det går klar av navet.",
+        "Наденьте последнее ушко на этот конец.\nУбедитесь, что оно не задевает ступицу.",
+        "Schiebe die letzte Öse auf dieses Ende.\nPrüfe, ob sie sich frei vor der Nabe dreht."
+      ],
+      "parts": "32013-0:1"
+    },
+    {
+      "text": [
+        "Set the distance sensor on the table with its eyes toward the sled.",
+        "Sett avstandssensoren på bordet med øynene mot sleden.",
+        "Поставьте датчик расстояния на стол глазами к салазкам.",
+        "Stelle den Abstandssensor mit den Augen zum Schlitten auf den Tisch."
+      ],
+      "parts": "95652-15:1"
+    },
+    {
+      "text": [
+        "Push the long ends through the outer holes from the side shown.\nStop at the collars.",
+        "Skyv langendene gjennom de ytterste hullene fra siden som er vist.\nStopp ved kragene.",
+        "С показанной стороны вставьте длинные концы в крайние отверстия.\nДоведите до буртиков.",
+        "Stecke die langen Enden von der gezeigten Seite durch die äußeren Löcher.\nStoppe am Bund."
+      ],
+      "parts": "6558-1:2"
+    },
+    {
+      "text": [
+        "Fit a black foot from each side.\nUse holes 2 and 4.",
+        "Sett på en svart fot fra hver side.\nBruk hull 2 og 4.",
+        "С каждой стороны наденьте чёрную опору.\nИспользуйте отверстия 2 и 4.",
+        "Setze von beiden Seiten einen schwarzen Fuß auf.\nNimm Loch 2 und 4."
+      ],
+      "parts": "32316-0:2"
+    },
+    {
+      "text": [
+        "Fit the rechargeable battery or 6 AA cells.\nFace the screen up beside the yarn path.",
+        "Sett inn det oppladbare batteriet eller 6 AA-batterier.\nLegg skjermen opp ved siden av garnet.",
+        "Установите аккумулятор или 6 батареек AA.\nПоложите блок экраном вверх рядом с нитью.",
+        "Setze den Akku oder 6 AA-Zellen ein.\nLege den Baustein neben den Fadenlauf, Display nach oben."
+      ],
+      "parts": "95646-15:1"
+    },
+    {
+      "text": [
+        "Insert two black pins from each side, level with the screen.\nUse the holes nearest the ends.",
+        "Sett to svarte pinner inn fra hver side i høyde med skjermen.\nBruk hullene nærmest endene.",
+        "С каждой стороны вставьте два чёрных штифта на уровне экрана.\nВыберите крайние отверстия.",
+        "Stecke von jeder Seite zwei schwarze Stifte auf Displayhöhe ein.\nNimm die Löcher nahe den Enden."
+      ],
+      "parts": "2780-0:4"
+    },
+    {
+      "text": [
+        "Press the side rails on from outside.\nUse holes 4 and 12.",
+        "Trykk sideskinnene på utenfra.\nBruk hull 4 og 12.",
+        "Снаружи наденьте боковые планки.\nИспользуйте отверстия 4 и 12.",
+        "Drücke die Seitenschienen von außen auf.\nNimm Loch 4 und 12."
+      ],
+      "parts": "32278-71:2"
+    },
+    {
+      "text": [
+        "Take the small pulley for the travelling separator.\nTurn one round hole to the top.",
+        "Ta det lille trinsehjulet som bevegelig skillehjul.\nVend ett rundt hull opp.",
+        "Возьмите малый шкив для подвижного разделителя.\nПоверните его одним круглым отверстием вверх.",
+        "Nimm die kleine Riemenscheibe als beweglichen Trenner.\nDrehe ein rundes Loch nach oben."
+      ],
+      "parts": "4185-71:1"
+    },
+    {
+      "text": [
+        "Insert the 2L axle from the three-eye side.\nLeave one hole on that side.",
+        "Sett inn 2L-akselen fra siden med tre øyne.\nLa én hullbredde stå ut på den siden.",
+        "Вставьте ось 2L со стороны трёх ушек.\nОставьте с этой стороны одну ширину отверстия.",
+        "Schiebe die 2L-Achse von der Seite der drei Ösen ein.\nLass dort eine Lochbreite frei."
+      ],
+      "parts": "32062-4:1"
+    },
+    {
+      "text": [
+        "Fit the long bush from the three-eye side.\nFit the thin one from the sled side.",
+        "Sett den lange hylsen på fra siden med tre øyne.\nSett på den tynne fra sledesiden.",
+        "Со стороны трёх ушек наденьте длинную втулку.\nСо стороны салазок наденьте тонкую.",
+        "Stecke die lange Buchse von der Seite der drei Ösen auf.\nSetze die dünne von der Schlittenseite auf."
+      ],
+      "parts": "32123-14:1 3713-71:1"
+    },
+    {
+      "text": [
+        "Crease the 60 × 44 mm card across as shown.\nTape the two 12 mm faces together.\nLeave both 10 mm feet flat and smooth.",
+        "Brett kortet på 60 × 44 mm på tvers som vist.\nTeip sammen de to flatene på 12 mm.\nBegge føttene på 10 mm skal være flate og glatte.",
+        "Согните карточку 60 × 44 мм поперёк по схеме.\nСклейте лентой две полосы по 12 мм.\nОставьте обе лапки по 10 мм плоскими и гладкими.",
+        "Falze die Karte 60 × 44 mm wie gezeigt quer.\nKlebe die beiden 12-mm-Flächen zusammen.\nLass die beiden 10-mm-Füße flach und glatt."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Stand the pulley against the fold, top hole up.\nTape the bottom rim to the fold, axle 20 mm high.\nKeep the three marked holes open.",
+        "Sett trinsen mot bretten med øverste hull opp.\nTeip nedre kant til bretten med akselen 20 mm over bordet.\nHold de tre merkede hullene åpne.",
+        "Прислоните шкив к сгибу, верхнее отверстие сверху.\nПриклейте нижний край к сгибу, оставив ось на высоте 20 мм.\nНе закройте три отмеченных отверстия.",
+        "Stelle die Scheibe mit dem oberen Loch nach oben an den Falz.\nKlebe den unteren Rand am Falz fest, Achshöhe 20 mm.\nHalte die drei markierten Löcher frei."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Set both skids on the 130 × 100 mm card.\nLine up the eye with the front edge, 40 mm in.\nFix under both skids with thin double-sided tape.",
+        "Sett begge meiene på kortet på 130 × 100 mm.\nStill øyet på forkanten, 40 mm fra siden.\nFest under begge meiene med tynn dobbeltsidig teip.",
+        "Поставьте оба полоза на карточку 130 × 100 мм.\nСовместите ушко с передним краем в 40 мм от угла.\nЗакрепите оба полоза снизу тонкой двусторонней лентой.",
+        "Stelle beide Kufen auf die Karte 130 × 100 mm.\nRichte die Öse an der Vorderkante aus, 40 mm vom Rand.\nKlebe beide Kufen mit dünnem doppelseitigem Band fest."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Tape the card to the two black bars facing the sensor.\nKeep the bottom edge 5 mm above the table.\nAim the sensor at the card, about 25 cm away.",
+        "Teip kortet på de to svarte bjelkene mot sensoren.\nLa underkanten være 5 mm over bordet.\nRett sensoren mot kortet omtrent 25 cm unna.",
+        "Приклейте карточку к двум чёрным балкам со стороны датчика.\nОставьте 5 мм между столом и нижним краем.\nНаправьте датчик на карточку примерно в 25 см от него.",
+        "Klebe die Karte an die zwei schwarzen Balken zum Sensor hin.\nHalte die Unterkante 5 mm über dem Tisch.\nRichte den Sensor aus etwa 25 cm auf die Karte."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Set the single eye 280 mm from the three eyes.\nTape the frame feet, sensor feet and EV3 rails to the table.\nLeave the sled free.",
+        "Sett det ene øyet 280 mm fra de tre øynene.\nTeip rammeføttene, sensorføttene og EV3-skinnene til bordet.\nLa sleden være fri.",
+        "Поставьте одиночное ушко в 280 мм от трёх ушек.\nПриклейте к столу ножки рамы, опоры датчика и планки EV3.\nСалазки оставьте свободными.",
+        "Stelle die einzelne Öse 280 mm von den drei Ösen entfernt auf.\nKlebe Rahmenfüße, Sensorfüße und EV3-Schienen am Tisch fest.\nLass den Schlitten frei."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Tape the two guide strips to the table along the card.\nLeave ½ mm each side and 45 mm ahead.\nSlide the base. The target must clear both strips.",
+        "Teip de to styrelistene til bordet langs kortet.\nLa det være ½ mm på hver side og 45 mm foran.\nSkyv platen. Målkortet må gå klar av listene.",
+        "Приклейте две направляющие к столу вдоль карточки.\nОставьте по ½ мм с боков и 45 мм спереди.\nСдвиньте основание. Мишень не должна задевать планки.",
+        "Klebe beide Führungen neben der Karte am Tisch fest.\nLass je ½ mm seitlich und 45 mm nach vorn frei.\nSchiebe die Platte. Das Ziel muss über die Leisten gleiten."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "With an adult, switch off and turn all four empty eyes by hand.\nConnect the medium motor to B with 35 cm.\nLoop the lead behind the frame.",
+        "Slå av sammen med en voksen og drei alle fire tomme øyne for hånd.\nKoble den mellomstore motoren til B med 35 cm.\nLegg ledningen i en bue bak rammen.",
+        "Со взрослым отключите питание и прокрутите вручную все четыре пустых ушка.\nПодключите средний мотор к B кабелем 35 см.\nПроложите кабель дугой за рамой.",
+        "Schalte mit einem Erwachsenen aus und drehe alle vier leeren Ösen von Hand.\nVerbinde den mittleren Motor über 35 cm mit B.\nLege die Schlaufe hinter den Rahmen."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Connect the large motor to C with 50 cm.\nLeave a loop outside the EV3 so the sled slides freely.\nWith power off, check that the separator shoe slides freely.",
+        "Koble den store motoren til C med 50 cm.\nLa en løkke ligge utenfor EV3-en så sleden glir fritt.\nMed strømmen av, sjekk at foten på skillehjulet glir lett.",
+        "Подключите большой мотор к C кабелем 50 см.\nОставьте петлю снаружи блока EV3 для свободного хода салазок.\nПри выключенном питании проверьте, легко ли скользит опора разделителя.",
+        "Verbinde den großen Motor über 50 cm mit C.\nLass außen am EV3 eine Schlaufe für den Schlitten.\nPrüfe bei ausgeschaltetem EV3, ob der Fuß des Trenners leicht gleitet."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Plug the distance sensor into 1 with 35 cm.\nAim at the card on the sled.\nRun only with an adult. The separator travels much farther than the sled.",
+        "Koble avstandssensoren til 1 med 35 cm.\nSikt mot kortet på sleden.\nKjør bare med en voksen. Skillehjulet går mye lenger enn sleden.",
+        "Подключите датчик расстояния к порту 1 кабелем 35 см.\nНаправьте его на карточку на салазках.\nЗапускайте только со взрослым. Разделитель проходит гораздо дальше салазок.",
+        "Verbinde den Abstandssensor über 35 cm mit 1.\nRichte ihn auf die Karte am Schlitten.\nStarte nur mit einem Erwachsenen. Der Trenner gleitet viel weiter als der Schlitten."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Power off. Check for 36 mm of free sled travel without cable pull.\nReset to 280 mm. Set one zero at the eye and one at the target.\nPress centre at 36 mm total sled travel including pre-twist.",
+        "Slå av. Sleden må gli 36 mm uten at kabelen strammer.\nTilbake til 280 mm. Sett ett nullmerke ved øyet og ett ved kortet.\nTrykk midtknappen ved 36 mm samlet sledevei med forsnurring.",
+        "Отключите питание. Салазки должны пройти 36 мм без натяжения кабеля.\nВерните зазор 280 мм. Совместите один ноль с ушком, другой с мишенью.\nПри общем ходе салазок 36 мм с учётом скрутки нитей нажмите среднюю кнопку.",
+        "Schalte aus. Der Schlitten muss 36 mm ohne Kabelzug frei gleiten.\nZurück auf 280 mm. Lege je eine Null an die Öse und an die Zielkarte.\nDrücke die Mitteltaste bei 36 mm Schlittenweg samt Vordrehen."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Power off. Tie one colour per frame eye with two half hitches (50).\nPass each end through its marked round hole.\nPull all three through the sled eye until just straight.",
+        "Slå av. Fest én farge per rammeøye med to halvstikk (50).\nTre hver ende gjennom det merkede runde hullet.\nTre alle tre gjennom sledeøyet til de er akkurat rette.",
+        "Отключите питание. В каждом ушке рамы закрепите одну нить двумя полуштыками (50).\nПроденьте концы в отмеченные круглые отверстия.\nПротяните все нити через ушко салазок до исчезновения провиса.",
+        "Schalte aus. Knote je eine Farbe mit zwei halben Schlägen an jede Rahmenöse (50).\nFühre jedes Ende durch das markierte runde Loch.\nZiehe alle drei durch die Schlittenöse, bis sie gerade straff sind."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Still off, hitch each as in 49 with an 8 mm tail. Test each knot.\nSeparator 18 mm from sled eye. Hands off during the run.\nDownload turns.py under Model files at the bottom of the page. In Brick Studio choose Open code. See Projects.",
+        "Med strømmen av, fest hver som i 49 med 8 mm fri ende. Dra lett for å teste.\nSkillehjul 18 mm fra sledeøyet. Hold hendene unna under kjøring.\nLast ned turns.py fra Modellfiler nederst på siden. Velg Åpne kode i Brick Studio. Se Prosjekter.",
+        "Не включая питание, закрепите каждую как в 49, оставив 8 мм свободного конца. Слегка потяните для проверки.\nРазделитель в 18 мм от ушка салазок. Не касайтесь при работе.\nСкачайте turns.py из раздела «Файлы модели» внизу страницы. В Brick Studio выберите «Открыть код». Смотрите раздел «Проекты».",
+        "Strom aus. Wie in 49 knoten, 8 mm frei lassen. Zugprobe.\nTrenner 18 mm vor die Öse. Hände weg.\nLade turns.py unten unter Modelldateien herunter. Wähle in Brick Studio „Code öffnen“. Siehe Projekte."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "After both motors stop, switch off the EV3.\nWrap each rope end twice. Tie right over left, then left over right.\nTug-test both ties before untying the eyes and unthreading.",
+        "Slå av EV3 når begge motorene har stoppet.\nSurr to ganger rundt hver ende. Knyt høyre over venstre, så venstre over høyre.\nDra lett i begge knutene før du løsner trådene fra øynene og trer dem ut.",
+        "Когда оба мотора остановятся, выключите EV3.\nОбмотайте каждый конец дважды. Завяжите правый поверх левого, затем левый поверх правого.\nПроверьте оба узла натяжением, затем отвяжите нити и вытяните их из разделителя.",
+        "Schalte den EV3 aus, sobald beide Motoren stehen.\nUmwickle jedes Ende zweimal. Knote rechts über links, dann links über rechts.\nPrüfe beide Knoten durch Ziehen, bevor du die Fäden löst und ausfädelst."
+      ],
+      "parts": ""
+    }
+  ]
+}

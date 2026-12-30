@@ -355,6 +355,7 @@ desert-walker: ["Desert Walker", "Ørkenvandrer", "Пустынный ходок
 low-tower-crane: ["Low Tower Crane", "Lav tårnkran", "Низкий башенный кран", "Niedriger Turmkran"]
 role-gripper: ["Gripper", "Griper", "Захват", "Greifer"]
 role-arm: ["Arm", "Arm", "Стрела", "Arm"]
+rope-maker: ["Rope Maker","Repslager","Канатная машина","Seilmaschine"]
 chebyshev-wheelchair: ["Chebyshev Wheelchair","Tsjebysjovs rullestol","Кресло Чебышёва","Tschebyschows Rollstuhl"]
 six-foot-crawler: ["Six-foot Crawler", "Seksbeint maur", "Шестилапый муравей", "Sechsbeinige Ameise"]
 spirograph: ["Spirograph","Spirograf","Спирограф","Spirograph"]
