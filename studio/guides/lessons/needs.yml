@@ -599,3 +599,8 @@ spik3r:
 three-axis-grabber:
   sets:
     - ["2 Core Sets 45544", "2 grunnsett 45544", "2 базовых набора 45544", "2 Basis-Sets 45544"]
+trunk-lifter:
+  base:
+    - ["Core Set 45544", "Grunnsett 45544", "Базовый набор 45544", "Basis-Set 45544"]
+  cables:
+    - ["Coloured lines show black cables. Leave earlier cables plugged in, even where a drawing leaves them out.", "Fargede linjer viser svarte kabler. La kablene du har koblet til før, stå i, også når tegningen ikke viser dem.", "Цветные линии показывают чёрные кабели. Не отключайте уже подключённые кабели, даже если их нет на рисунке.", "Farbige Linien zeigen schwarze Kabel. Lass schon angeschlossene Kabel stecken, auch wenn eine Zeichnung sie weglässt."]

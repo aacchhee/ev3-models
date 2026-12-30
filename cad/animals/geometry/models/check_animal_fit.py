@@ -69,6 +69,8 @@ class Build:
         info = json.loads((folder/'steps.json').read_text('utf8'))
         if folder.name == "fll-416":
             self.camel_plan = json.loads((folder/"plan.json").read_text("utf8"))
+        if folder.name == "fll-674":
+            self.plan = json.loads((folder/"plan.json").read_text("utf8"))
         self.unit = [s.get('unit') for s in info for _ in range(s['first'],s['last']+1)]
         self.joined = {name:n for n,s in enumerate(info,1) for name in s.get('join',())}
         self.p = np.array([t[:3,3] for t in self.pose])
@@ -193,9 +195,12 @@ class Build:
                 arm = [i for i in self.all if self.unit[i]=='arms' and self.p[i,0]*sign>0]
                 self.travel(arm,[i for i in self.all if self.step[i]<self.joined['arms'] and self.unit[i]!='arms'],160*sign*X)
         if n == 674:
-            # The head goes onto the four axle ends below the first two bars.
-            head = [i for i in self.all if self.unit[i] in ('head','cheekL','cheekR','eyes')]
-            self.travel(head,[i for i in self.all if self.step[i]<self.joined['head'] and i not in head],24*Y,-320*Z)
+            # The travel of each finished subassembly is in the step plan.
+            for step in self.plan['steps']:
+                if 'join' in step:
+                    moving = [i for i in self.all if self.unit[i] == step['id']]
+                    fixed = [i for i in self.all if self.step[i] < self.joined[step['id']] and i not in moving]
+                    self.travel(moving, fixed, np.array(step['pull'][0][1]))
         if n == 715:
             # Resolve the table assemblies in their recorded order.
             for name, step in self.joined.items():
@@ -237,10 +242,12 @@ class Build:
 
         cycle = range(0,360,5)
         if n == 674:
-            # The pins in the hub, the tip with its two arms and the tusks.
-            trunk = [i for i in self.all if self.unit[i]=='trunk' or self.pid[i]=='6558' and self.p[i,1]==80
-                     or self.step[i]>self.joined['trunk'] and self.pid[i] in ('32525','32526')]
-            sector('trunk',self.find('95658')[0],-X,-24,24,trunk)
+            trunk_motor, ear_motor = self.find('95658')
+            ids = [i for step in self.plan['steps'] for i in step['refs']]
+            trunk = [k for k, i in enumerate(ids) if 75 <= i <= 78 or 100 <= i <= 112]
+            ears = [k for k, i in enumerate(ids) if i == 171 or 189 <= i <= 202 or 219 <= i <= 232]
+            sector('trunk', trunk_motor, X, -24, 24, trunk)
+            sector('ears', ear_motor, X, -32, 32, ears)
         if n == 715:
             swing, drive = self.find('95658')
             finger = [i for i in self.all if self.unit[i]=='grip' and i>self.find('99455')[0]]

@@ -105,3 +105,7 @@ three-axis-grabber:
   colour: red
   text: ["Our own design, checked in CAD, not built yet. Test the grip with soft paper first.", "Vår egen modell, kontrollert i CAD, ennå ikke bygd. Prøv grepet med mykt papir først.", "Наша разработка, проверена в САПР, ещё не собрана. Сначала проверьте захват на мягкой бумаге.", "Unser eigener Entwurf, im CAD geprüft, noch nicht gebaut. Teste den Griff zuerst mit weichem Papier."]
   models: [three-axis-grabber]
+trunk-lifter:
+  colour: red
+  text: ["Our own design, checked in CAD, not built yet. Test without a load first.", "Vår egen modell, kontrollert i CAD, ennå ikke bygd. Prøv uten last først.", "Наша разработка, проверена в САПР, ещё не собрана. Сначала проверьте без груза.", "Unser eigener Entwurf, in CAD geprüft, noch nicht gebaut. Teste zuerst ohne Last."]
+  models: [trunk-lifter]
