@@ -85,10 +85,10 @@
     },
     {
       "text": [
-        "Red hubs out.\nLay cable 4 (35 cm) flat between motors, plugs front and back.\nPress on without pinching.",
-        "Røde nav ut.\nLegg kabel 4 (35 cm) flatt mellom motorene, plugg foran og bak.\nTrykk på uten å klemme.",
-        "Красные ступицы наружу.\nУложите кабель 4 (35 см) плоско между моторами, штекеры спереди и сзади.\nНе зажмите его.",
-        "Rote Naben nach außen.\nKabel 4 (35 cm) flach dazwischen, Stecker vorn und hinten.\nBeim Aufstecken frei lassen."
+        "Red hubs out, cable 4 (35 cm) flat between motors.\nOne plug front, one back, no pinching.",
+        "Røde nav ut, kabel 4 (35 cm) flatt mellom motorene.\nEn plugg foran og en bak, uten klem.",
+        "Ступицы наружу, кабель 4 (35 см) плоско между моторами.\nШтекеры спереди и сзади, не зажмите кабель.",
+        "Naben außen, Kabel 4 (35 cm) flach zwischen den Motoren.\nStecker vorn und hinten, nichts einklemmen."
       ],
       "parts": "95658-15:2 11146-0:1",
       "detail": 1
@@ -1356,10 +1356,10 @@
     },
     {
       "text": [
-        "Swing the foot two holes forward.\nStart the top pin.\nPull down gently and swing back past the plug.",
-        "Sving foten to hull fram.\nSett i øvre pinne litt.\nTrekk lett ned og sving tilbake forbi pluggen.",
-        "Стопу на два отверстия вперёд.\nНаживите верхний штифт.\nСлегка потяните вниз и заведите за штекер.",
-        "Fuß zwei Löcher vor.\nOberen Stift ansetzen.\nSanft nach unten ziehen und am Stecker vorbei zurückschwenken."
+        "Swing the foot two holes forward and start the top pin.\nPull down gently and swing back past the plug.",
+        "Sving foten to hull fram, sett i øvre pinne litt.\nTrekk lett ned og sving tilbake forbi pluggen.",
+        "Стопу на два отверстия вперёд, наживите верхний штифт.\nСлегка потяните вниз и заведите за штекер.",
+        "Fuß zwei Löcher vor, oberen Stift ansetzen.\nSanft nach unten ziehen und am Stecker vorbei zurückschwenken."
       ],
       "parts": ""
     },
@@ -1518,10 +1518,10 @@
     },
     {
       "text": [
-        "Swing the foot two holes forward.\nStart the top pin.\nPull down gently and swing back past the plug.",
-        "Sving foten to hull fram.\nSett i øvre pinne litt.\nTrekk lett ned og sving tilbake forbi pluggen.",
-        "Стопу на два отверстия вперёд.\nНаживите верхний штифт.\nСлегка потяните вниз и заведите за штекер.",
-        "Fuß zwei Löcher vor.\nOberen Stift ansetzen.\nSanft nach unten ziehen und am Stecker vorbei zurückschwenken."
+        "Swing the foot two holes forward and start the top pin.\nPull down gently and swing back past the plug.",
+        "Sving foten to hull fram, sett i øvre pinne litt.\nTrekk lett ned og sving tilbake forbi pluggen.",
+        "Стопу на два отверстия вперёд, наживите верхний штифт.\nСлегка потяните вниз и заведите за штекер.",
+        "Fuß zwei Löcher vor, oberen Stift ansetzen.\nSanft nach unten ziehen und am Stecker vorbei zurückschwenken."
       ],
       "parts": ""
     },
@@ -1645,10 +1645,10 @@
     },
     {
       "text": [
-        "Slide in one hole high.\nPull slack in lead 4 back between motors.\nLower onto all five tips.",
-        "Før inn ett hull for høyt.\nTrekk slakk i kabel 4 bak mellom motorene.\nSenk på alle fem tappene.",
-        "Вдвиньте на отверстие выше.\nУберите слабину кабеля 4 назад между моторами.\nОпустите на пять концов.",
-        "Ein Loch höher einschieben.\nKabel 4 zwischen den Motoren zurückziehen.\nAuf alle fünf Spitzen senken."
+        "Slide in one hole high and pull slack in lead 4 back between motors.\nLower onto all five tips.",
+        "Før inn ett hull for høyt, trekk slakk i kabel 4 bak mellom motorene.\nSenk på alle fem tappene.",
+        "Вдвиньте на отверстие выше, уберите слабину кабеля 4 назад между моторами.\nОпустите на пять концов.",
+        "Ein Loch höher einschieben, Kabel 4 zwischen den Motoren zurückziehen.\nAuf alle fünf Spitzen senken."
       ],
       "parts": ""
     },

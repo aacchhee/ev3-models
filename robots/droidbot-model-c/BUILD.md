@@ -124,27 +124,23 @@ Baue das Fahrgestell ohne Aufsatz. Manche Nahansichten blenden frühere Teile un
 
 **EN**
 
-1. Red hubs out.
-2. Lay cable 4 (35 cm) flat between motors, plugs front and back.
-3. Press on without pinching.
+1. Red hubs out, cable 4 (35 cm) flat between motors.
+2. One plug front, one back, no pinching.
 
 **NB**
 
-1. Røde nav ut.
-2. Legg kabel 4 (35 cm) flatt mellom motorene, plugg foran og bak.
-3. Trykk på uten å klemme.
+1. Røde nav ut, kabel 4 (35 cm) flatt mellom motorene.
+2. En plugg foran og en bak, uten klem.
 
 **RU**
 
-1. Красные ступицы наружу.
-2. Уложите кабель 4 (35 см) плоско между моторами, штекеры спереди и сзади.
-3. Не зажмите его.
+1. Ступицы наружу, кабель 4 (35 см) плоско между моторами.
+2. Штекеры спереди и сзади, не зажмите кабель.
 
 **DE**
 
-1. Rote Naben nach außen.
-2. Kabel 4 (35 cm) flach dazwischen, Stecker vorn und hinten.
-3. Beim Aufstecken frei lassen.
+1. Naben außen, Kabel 4 (35 cm) flach zwischen den Motoren.
+2. Stecker vorn und hinten, nichts einklemmen.
 
 ### 7 / 198
 
@@ -2964,27 +2960,23 @@ Baue das Fahrgestell ohne Aufsatz. Manche Nahansichten blenden frühere Teile un
 
 **EN**
 
-1. Swing the foot two holes forward.
-2. Start the top pin.
-3. Pull down gently and swing back past the plug.
+1. Swing the foot two holes forward and start the top pin.
+2. Pull down gently and swing back past the plug.
 
 **NB**
 
-1. Sving foten to hull fram.
-2. Sett i øvre pinne litt.
-3. Trekk lett ned og sving tilbake forbi pluggen.
+1. Sving foten to hull fram, sett i øvre pinne litt.
+2. Trekk lett ned og sving tilbake forbi pluggen.
 
 **RU**
 
-1. Стопу на два отверстия вперёд.
-2. Наживите верхний штифт.
-3. Слегка потяните вниз и заведите за штекер.
+1. Стопу на два отверстия вперёд, наживите верхний штифт.
+2. Слегка потяните вниз и заведите за штекер.
 
 **DE**
 
-1. Fuß zwei Löcher vor.
-2. Oberen Stift ansetzen.
-3. Sanft nach unten ziehen und am Stecker vorbei zurückschwenken.
+1. Fuß zwei Löcher vor, oberen Stift ansetzen.
+2. Sanft nach unten ziehen und am Stecker vorbei zurückschwenken.
 
 ### 146 / 198
 
@@ -3336,27 +3328,23 @@ Baue das Fahrgestell ohne Aufsatz. Manche Nahansichten blenden frühere Teile un
 
 **EN**
 
-1. Swing the foot two holes forward.
-2. Start the top pin.
-3. Pull down gently and swing back past the plug.
+1. Swing the foot two holes forward and start the top pin.
+2. Pull down gently and swing back past the plug.
 
 **NB**
 
-1. Sving foten to hull fram.
-2. Sett i øvre pinne litt.
-3. Trekk lett ned og sving tilbake forbi pluggen.
+1. Sving foten to hull fram, sett i øvre pinne litt.
+2. Trekk lett ned og sving tilbake forbi pluggen.
 
 **RU**
 
-1. Стопу на два отверстия вперёд.
-2. Наживите верхний штифт.
-3. Слегка потяните вниз и заведите за штекер.
+1. Стопу на два отверстия вперёд, наживите верхний штифт.
+2. Слегка потяните вниз и заведите за штекер.
 
 **DE**
 
-1. Fuß zwei Löcher vor.
-2. Oberen Stift ansetzen.
-3. Sanft nach unten ziehen und am Stecker vorbei zurückschwenken.
+1. Fuß zwei Löcher vor, oberen Stift ansetzen.
+2. Sanft nach unten ziehen und am Stecker vorbei zurückschwenken.
 
 ### 164 / 198
 
@@ -3632,27 +3620,23 @@ Baue das Fahrgestell ohne Aufsatz. Manche Nahansichten blenden frühere Teile un
 
 **EN**
 
-1. Slide in one hole high.
-2. Pull slack in lead 4 back between motors.
-3. Lower onto all five tips.
+1. Slide in one hole high and pull slack in lead 4 back between motors.
+2. Lower onto all five tips.
 
 **NB**
 
-1. Før inn ett hull for høyt.
-2. Trekk slakk i kabel 4 bak mellom motorene.
-3. Senk på alle fem tappene.
+1. Før inn ett hull for høyt, trekk slakk i kabel 4 bak mellom motorene.
+2. Senk på alle fem tappene.
 
 **RU**
 
-1. Вдвиньте на отверстие выше.
-2. Уберите слабину кабеля 4 назад между моторами.
-3. Опустите на пять концов.
+1. Вдвиньте на отверстие выше, уберите слабину кабеля 4 назад между моторами.
+2. Опустите на пять концов.
 
 **DE**
 
-1. Ein Loch höher einschieben.
-2. Kabel 4 zwischen den Motoren zurückziehen.
-3. Auf alle fünf Spitzen senken.
+1. Ein Loch höher einschieben, Kabel 4 zwischen den Motoren zurückziehen.
+2. Auf alle fünf Spitzen senken.
 
 ### 178 / 198
 

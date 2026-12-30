@@ -294,7 +294,7 @@
 0 STEP
 0 // 34 | PDF 13-13 | Flip truck and axle, rear to you. Blue pin and grey axle in hole 6 from each end. Lower pivots free in grey blocks.
 0 STEP
-0 // 35 | PDF 13-13 | Straighten wheels. Fit blue crank pin in hole 5 of 13L beam from gear end. Slide beam both ways to test steering.
+0 // 35 | PDF 13-13 | Straighten wheels and fit blue crank pin in hole 5 of 13L beam from gear end. Slide beam both ways to test steering.
 0 !BRICKSTUDIO ID 112
 1 0 0 60 -50 0 0 1 0 1 0 -1 0 0 41239.dat
 0 STEP
@@ -440,7 +440,7 @@
 0 STEP
 0 // 55 | PDF 19-19 | Turn the truck right way up, with the front towards you. The two blue pins go into the end holes of the 9L beam.
 0 STEP
-0 // 56 | PDF 20-20 | Click 25 cm lead into sensor. Over front rim, down inside, under 9L, between motors. Fit rear holes to front pins.
+0 // 56 | PDF 20-20 | Click 25 cm lead into sensor – over front rim, down inside, under 9L, between motors. Fit rear holes to front pins.
 0 !BRICKSTUDIO ID 164
 1 15 0 -80 -90 -1 0 0 0 -1 0 0 0 1 95654.dat
 0 STEP
@@ -598,13 +598,13 @@
 0 STEP
 0 // 74 | PDF 24-24 | Turn the truck around and look from above. Push the four red pins outwards into the bent beams of the cab until their bushes touch the arch.
 0 STEP
-0 // 75 | PDF 25-25 | Front to you. Double pin in rear pair inside mudguard. Fit to round hole and slot at bend.
+0 // 75 | PDF 25-25 | Front to you, double pin in rear pair inside mudguard. Fit to round hole and slot at bend.
 0 !BRICKSTUDIO ID 224
 1 71 100 -52.928932 -77.071068 1 0 0 0 -0.707107 -0.707107 0 0.707107 -0.707107 32138.dat
 0 !BRICKSTUDIO ID 225
 1 15 120 -45.857864 -84.142136 -1 0 0 0 0.707107 0.707107 0 0.707107 -0.707107 61070.dat
 0 STEP
-0 // 76 | PDF 25-25 | Fit second mudguard the same way. Both slope down in front. Check clearance at both steering limits.
+0 // 76 | PDF 25-25 | Fit the other mudguard with both sloping down in front. Check clearance at both steering limits.
 0 !BRICKSTUDIO ID 226
 1 71 -100 -52.928932 -77.071068 1 0 0 0 -0.707107 -0.707107 0 0.707107 -0.707107 32138.dat
 0 !BRICKSTUDIO ID 227
@@ -670,7 +670,7 @@
 0 STEP
 0 // 81 | PDF 26-26 | The blue pins go into the panels. The grey connectors are on the inside.
 0 STEP
-0 // 82 | PDF 27-27 | Red block upright. From outside push tan axle through panel, lower hole and connector to head. Ball above from outside.
+0 // 82 | PDF 27-27 | Red block upright – push tan axle from outside through panel, lower hole and connector to head. Ball above from outside.
 0 !BRICKSTUDIO ID 253
 1 4 -80 -240 -50 1 0 0 0 0 -1 0 1 0 32184.dat
 0 !BRICKSTUDIO ID 254
@@ -702,7 +702,7 @@
 0 !BRICKSTUDIO ID 264
 1 15 0 -180 110 0 0 -1 1 0 0 0 -1 0 95646.dat
 0 STEP
-0 // 86 | PDF 28-28 | Mirror the pair. Two black pins face EV3. Opposite side, blue axle end in hole 1 and black in 3.
+0 // 86 | PDF 28-28 | Make a mirrored pair with two black pins facing EV3. Opposite side, blue axle end in hole 1 and black in 3.
 0 !BRICKSTUDIO ID 265
 1 0 -20 -80 90 0 0 -1 0 1 0 1 0 0 32140.dat
 0 !BRICKSTUDIO ID 266
@@ -726,7 +726,7 @@
 0 STEP
 0 // 87 | PDF 28-28 | Press both parts into the side of the EV3 that faces you, the one with the speaker. The two blue pins are next to each other in the middle.
 0 STEP
-0 // 88 | PDF 29-29 | Rear and screen to you. Hold sensor lead clear. Press four pins into rear of grey frame just ahead of black 9L.
+0 // 88 | PDF 29-29 | Rear and screen to you, hold sensor lead clear. Press four pins into rear of grey frame just ahead of black 9L.
 0 STEP
 0 // 89 | PDF 29-29 | Turn the front towards you. Snap each link onto the black ball below first, then onto the grey ball above.
 0 !BRICKSTUDIO ID 275
@@ -738,7 +738,7 @@
 0 STEP
 0 // 91 | PDF 31-31 | Fit 25 cm leads from front to large motors. Seen from rear, left goes under EV3 to B on right. Right rises beside it to C.
 0 STEP
-0 // 92 | PDF 32-32 | Connect 25 cm to medium motor. Under front lip of rear frame, up through gap to A. Check for rub both ways before IR.
+0 // 92 | PDF 32-32 | Connect 25 cm to medium motor – under front lip of rear frame, up through gap to A. Check for rub both ways before IR.
 0 STEP
 0 // 93 | PDF 32-32 | AA replacement only. Charge pack in place. Switch EV3 off and unplug A, B, C on right and 4 on left.
 0 STEP
@@ -750,6 +750,6 @@
 0 STEP
 0 // 97 | PDF 32-32 | Open lid. Fit six new AA cells or battery pack. Close lid.
 0 STEP
-0 // 98 | PDF 32-32 | Roof on as in 85. Sensor lead back between motors, three motor leads right. Press EV3 into frame without pinching.
+0 // 98 | PDF 32-32 | Roof on as in 85 – sensor lead back between motors, three motor leads right. Press EV3 into frame without pinching.
 0 STEP
 0 // 99 | PDF 32-32 | Snap each link onto its grey ball again. Plug in the cables as in steps 90 to 92, cable 4 on the left and cables A, B and C on the right.

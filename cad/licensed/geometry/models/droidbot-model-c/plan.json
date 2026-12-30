@@ -255,24 +255,20 @@
    ],
    "text": [
     [
-     "Red hubs out.",
-     "Lay cable 4 (35 cm) flat between motors, plugs front and back.",
-     "Press on without pinching."
+     "Red hubs out, cable 4 (35 cm) flat between motors.",
+     "One plug front, one back, no pinching."
     ],
     [
-     "Røde nav ut.",
-     "Legg kabel 4 (35 cm) flatt mellom motorene, plugg foran og bak.",
-     "Trykk på uten å klemme."
+     "Røde nav ut, kabel 4 (35 cm) flatt mellom motorene.",
+     "En plugg foran og en bak, uten klem."
     ],
     [
-     "Красные ступицы наружу.",
-     "Уложите кабель 4 (35 см) плоско между моторами, штекеры спереди и сзади.",
-     "Не зажмите его."
+     "Ступицы наружу, кабель 4 (35 см) плоско между моторами.",
+     "Штекеры спереди и сзади, не зажмите кабель."
     ],
     [
-     "Rote Naben nach außen.",
-     "Kabel 4 (35 cm) flach dazwischen, Stecker vorn und hinten.",
-     "Beim Aufstecken frei lassen."
+     "Naben außen, Kabel 4 (35 cm) flach zwischen den Motoren.",
+     "Stecker vorn und hinten, nichts einklemmen."
     ]
    ],
    "only": [
@@ -7387,23 +7383,19 @@
    "refs": [],
    "text": [
     [
-     "Swing the foot two holes forward.",
-     "Start the top pin.",
+     "Swing the foot two holes forward and start the top pin.",
      "Pull down gently and swing back past the plug."
     ],
     [
-     "Sving foten to hull fram.",
-     "Sett i øvre pinne litt.",
+     "Sving foten to hull fram, sett i øvre pinne litt.",
      "Trekk lett ned og sving tilbake forbi pluggen."
     ],
     [
-     "Стопу на два отверстия вперёд.",
-     "Наживите верхний штифт.",
+     "Стопу на два отверстия вперёд, наживите верхний штифт.",
      "Слегка потяните вниз и заведите за штекер."
     ],
     [
-     "Fuß zwei Löcher vor.",
-     "Oberen Stift ansetzen.",
+     "Fuß zwei Löcher vor, oberen Stift ansetzen.",
      "Sanft nach unten ziehen und am Stecker vorbei zurückschwenken."
     ]
    ],
@@ -8195,23 +8187,19 @@
    "refs": [],
    "text": [
     [
-     "Swing the foot two holes forward.",
-     "Start the top pin.",
+     "Swing the foot two holes forward and start the top pin.",
      "Pull down gently and swing back past the plug."
     ],
     [
-     "Sving foten to hull fram.",
-     "Sett i øvre pinne litt.",
+     "Sving foten to hull fram, sett i øvre pinne litt.",
      "Trekk lett ned og sving tilbake forbi pluggen."
     ],
     [
-     "Стопу на два отверстия вперёд.",
-     "Наживите верхний штифт.",
+     "Стопу на два отверстия вперёд, наживите верхний штифт.",
      "Слегка потяните вниз и заведите за штекер."
     ],
     [
-     "Fuß zwei Löcher vor.",
-     "Oberen Stift ansetzen.",
+     "Fuß zwei Löcher vor, oberen Stift ansetzen.",
      "Sanft nach unten ziehen und am Stecker vorbei zurückschwenken."
     ]
    ],
@@ -9064,23 +9052,19 @@
    "refs": [],
    "text": [
     [
-     "Slide in one hole high.",
-     "Pull slack in lead 4 back between motors.",
+     "Slide in one hole high and pull slack in lead 4 back between motors.",
      "Lower onto all five tips."
     ],
     [
-     "Før inn ett hull for høyt.",
-     "Trekk slakk i kabel 4 bak mellom motorene.",
+     "Før inn ett hull for høyt, trekk slakk i kabel 4 bak mellom motorene.",
      "Senk på alle fem tappene."
     ],
     [
-     "Вдвиньте на отверстие выше.",
-     "Уберите слабину кабеля 4 назад между моторами.",
+     "Вдвиньте на отверстие выше, уберите слабину кабеля 4 назад между моторами.",
      "Опустите на пять концов."
     ],
     [
-     "Ein Loch höher einschieben.",
-     "Kabel 4 zwischen den Motoren zurückziehen.",
+     "Ein Loch höher einschieben, Kabel 4 zwischen den Motoren zurückziehen.",
      "Auf alle fünf Spitzen senken."
     ]
    ],

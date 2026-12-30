@@ -337,10 +337,10 @@
   },
   {
    "text": [
-    "Straighten wheels.\nFit blue crank pin in hole 5 of 13L beam from gear end.\nSlide beam both ways to test steering.",
-    "Rett opp hjulene.\nBlå veivpinne i hull 5 i 13L-bjelken fra tannhjulene.\nSkyv begge veier og sjekk styringen.",
-    "Выровняйте колёса.\nСиний штифт кривошипа в 5-е отверстие балки 13L от шестерён.\nПроверьте поворот в обе стороны.",
-    "Räder gerade.\nBlauer Kurbelstift in Loch 5 am 13L-Träger ab Zahnradende.\nTräger zum Lenktest beidseits schieben."
+    "Straighten wheels and fit blue crank pin in hole 5 of 13L beam from gear end.\nSlide beam both ways to test steering.",
+    "Rett opp hjulene, blå veivpinne i hull 5 i 13L-bjelken fra tannhjulene.\nSkyv begge veier og sjekk styringen.",
+    "Выровняйте колёса, синий штифт кривошипа в 5-е отверстие балки 13L от шестерён.\nПроверьте поворот в обе стороны.",
+    "Räder gerade, blauer Kurbelstift in Loch 5 am 13L-Träger ab Zahnradende.\nTräger zum Lenktest beidseits schieben."
    ],
    "parts": "41239-0:1",
    "detail": 1
@@ -535,10 +535,10 @@
   },
   {
    "text": [
-    "Click 25 cm lead into sensor.\nOver front rim, down inside, under 9L, between motors.\nFit rear holes to front pins.",
-    "Klikk 25 cm kabel i sensoren.\nOver forkanten, ned inni, under 9L og mellom motorene.\nBakre hull på fremre pinner.",
-    "Защёлкните кабель 25 см.\nЧерез передний край, вниз внутри, под 9L, между моторами.\nЗадние отверстия на передние штифты.",
-    "25 cm am Sensor einrasten.\nÜber Vorderkante innen abwärts unter 9L zwischen Motoren.\nHintere Löcher auf vordere Stifte."
+    "Click 25 cm lead into sensor – over front rim, down inside, under 9L, between motors.\nFit rear holes to front pins.",
+    "Klikk 25 cm kabel i sensoren – over forkanten, ned inni, under 9L og mellom motorene.\nBakre hull på fremre pinner.",
+    "Защёлкните кабель 25 см – через передний край, вниз внутри, под 9L, между моторами.\nЗадние отверстия на передние штифты.",
+    "25 cm am Sensor einrasten – über Vorderkante innen abwärts unter 9L zwischen Motoren.\nHintere Löcher auf vordere Stifte."
    ],
    "parts": "95654-15:1 11145-0:1",
    "detail": 2
@@ -624,7 +624,7 @@
     "Build both mirrors on the table.\nThe black pins point towards each other.\nThe blue pins go in with the axle end first.",
     "Bygg begge speilene på bordet.\nDe svarte pinnene peker mot hverandre.\nDe blå pinnene settes inn med akselenden først.",
     "Соберите оба зеркала на столе.\nЧёрные штифты смотрят друг на друга.\nСиние штифты вставьте осевым концом.",
-    "Baue beide Spiegel auf dem Tisch.\nDie schwarzen Stifte zeigen zueinander.\nDie blauen Stifte kommen mit dem Achsende zuerst hinein."
+    "Beide Spiegel am Tisch bauen.\nSchwarze Stifte zueinander.\nBlaue mit Kreuzende zuerst."
    ],
    "parts": "2780-0:2 32062-4:2 32192-4:2 43093-1:2 60483-0:2",
    "detail": 3
@@ -714,20 +714,20 @@
   },
   {
    "text": [
-    "Front to you.\nDouble pin in rear pair inside mudguard.\nFit to round hole and slot at bend.",
-    "Fronten mot deg.\nDobbeltpinne i bakerste hullpar inni skjermen.\nSett i rundt hull og spor i svingen.",
-    "Перед к себе.\nДвойной штифт в заднюю пару отверстий внутри крыла.\nВставьте в отверстие и паз на изгибе.",
-    "Front zu dir.\nDoppelstift innen ins hintere Lochpaar des Kotflügels.\nIn Rundloch und Schlitz am Knick setzen."
+    "Front to you, double pin in rear pair inside mudguard.\nFit to round hole and slot at bend.",
+    "Fronten mot deg, dobbeltpinne i bakerste hullpar inni skjermen.\nSett i rundt hull og spor i svingen.",
+    "Перед к себе, двойной штифт в заднюю пару отверстий внутри крыла.\nВставьте в отверстие и паз на изгибе.",
+    "Front zu dir, Doppelstift innen ins hintere Lochpaar des Kotflügels.\nIn Rundloch und Schlitz am Knick setzen."
    ],
    "parts": "32138-71:1 61070-15:1",
    "detail": 1
   },
   {
    "text": [
-    "Fit second mudguard the same way.\nBoth slope down in front.\nCheck clearance at both steering limits.",
-    "Fest den andre likt.\nBegge heller ned foran.\nSjekk at hjulene går fritt ved fullt utslag begge veier.",
-    "Второе крыло так же.\nОба с наклоном вниз к переду.\nПри повороте до упора в обе стороны колёса не задевают крылья.",
-    "Zweiten Kotflügel ebenso ansetzen.\nBeide vorn tiefer.\nFreigang bei beiden Lenkeinschlägen prüfen."
+    "Fit the other mudguard with both sloping down in front.\nCheck clearance at both steering limits.",
+    "Fest den andre likt, begge heller ned foran.\nSjekk at hjulene går fritt ved fullt utslag begge veier.",
+    "Второе крыло так же, оба с наклоном вниз к переду.\nПри повороте до упора в обе стороны колёса не задевают крылья.",
+    "Zweiten Kotflügel ebenso ansetzen, beide vorn tiefer.\nFreigang bei beiden Lenkeinschlägen prüfen."
    ],
    "parts": "32138-71:1 61071-15:1",
    "detail": 1
@@ -782,10 +782,10 @@
   },
   {
    "text": [
-    "Red block upright.\nFrom outside push tan axle through panel, lower hole and connector to head.\nBall above from outside.",
-    "Rød kloss oppreist.\nBeige aksel utenfra gjennom panel, nedre hull og kobling til hodet.\nKule utenfra øverst.",
-    "Красный блок стоймя.\nБежевую ось снаружи сквозь панель, низ блока и муфту до головки.\nШар снаружи в верхнее отверстие.",
-    "Roter Block hochkant.\nBeige Achse von außen durch Panel, unteres Loch und Verbinder bis zum Kopf.\nKugel außen oben."
+    "Red block upright – push tan axle from outside through panel, lower hole and connector to head.\nBall above from outside.",
+    "Rød kloss oppreist – skyv beige aksel utenfra gjennom panel, nedre hull og kobling til hodet.\nKule utenfra øverst.",
+    "Красный блок стоймя – бежевую ось снаружи через панель, низ блока и муфту до упора.\nШар снаружи в верхнее отверстие.",
+    "Roter Block hochkant – beige Achse von außen durch Panel, unteres Loch und Verbinder bis Anschlag.\nKugel außen oben."
    ],
    "parts": "2736-71:2 32184-4:2 6587-28:2"
   },
@@ -818,10 +818,10 @@
   },
   {
    "text": [
-    "Mirror the pair.\nTwo black pins face EV3.\nOpposite side, blue axle end in hole 1 and black in 3.",
-    "Bygg speilvendt.\nTo svarte pinner mot EV3.\nMotsatt side, blå akselende i hull 1 og svart i 3.",
-    "Соберите зеркально.\nДва чёрных штифта к EV3.\nС другой стороны синий крест в отверстие 1, чёрный в 3.",
-    "Paar spiegelbildlich bauen.\nZwei schwarze Stifte zum EV3.\nGegenüber blaues Kreuzende in Loch 1, Schwarz in 3."
+    "Make a mirrored pair with two black pins facing EV3.\nOpposite side, blue axle end in hole 1 and black in 3.",
+    "Bygg speilvendt, to svarte pinner mot EV3.\nMotsatt side, blå akselende i hull 1 og svart i 3.",
+    "Соберите зеркально, два чёрных штифта к EV3.\nС другой стороны синий крест в отверстие 1, чёрный в 3.",
+    "Paar spiegelbildlich bauen, zwei schwarze Stifte zum EV3.\nGegenüber blaues Kreuzende in Loch 1, Schwarz in 3."
    ],
    "parts": "2780-0:6 32140-0:2 43093-1:2",
    "detail": 2
@@ -838,10 +838,10 @@
   },
   {
    "text": [
-    "Rear and screen to you.\nHold sensor lead clear.\nPress four pins into rear of grey frame just ahead of black 9L.",
-    "Bakende og skjerm mot deg.\nHold sensorkabelen unna.\nTrykk fire pinner i grå ramme bak, rett foran svart 9L.",
-    "Зад и экран к себе.\nОтведите провод датчика.\nВставьте четыре штифта сзади в серую раму перед чёрной балкой 9L.",
-    "Heck und Display zu dir.\nSensorkabel weghalten.\nVier Stifte hinten in grauen Rahmen direkt vor schwarzem 9L drücken."
+    "Rear and screen to you, hold sensor lead clear.\nPress four pins into rear of grey frame just ahead of black 9L.",
+    "Bakende og skjerm mot deg, hold sensorkabelen unna.\nTrykk fire pinner i grå ramme bak, rett foran svart 9L.",
+    "Зад и экран к себе, отведите провод датчика.\nВставьте четыре штифта сзади в серую раму перед чёрной балкой 9L.",
+    "Heck und Display zu dir, Sensorkabel weghalten.\nVier Stifte hinten in grauen Rahmen direkt vor schwarzem 9L drücken."
    ],
    "parts": "",
    "detail": 1
@@ -876,10 +876,10 @@
   },
   {
    "text": [
-    "Connect 25 cm to medium motor.\nUnder front lip of rear frame, up through gap to A.\nCheck for rub both ways before IR.",
-    "Koble 25 cm til middels motor.\nUnder forkant av bakrammen, opp i åpningen til A.\nSjekk begge svinger for gnissing før IR.",
-    "25 см к среднему мотору.\nПод передним краем задней рамы вверх через проём к A.\nДо пуска проверьте трение в обе стороны.",
-    "25 cm an mittleren Motor.\nUnter Vorderkante des Heckrahmens durch Öffnung hoch zu A.\nVor IR beide Kurven auf Reiben prüfen."
+    "Connect 25 cm to medium motor – under front lip of rear frame, up through gap to A.\nCheck for rub both ways before IR.",
+    "Koble 25 cm til middels motor – under forkant av bakrammen, opp i åpningen til A.\nSjekk begge svinger for gnissing før IR.",
+    "25 см к среднему мотору – под передним краем задней рамы вверх через проём к A.\nДо пуска проверьте трение в обе стороны.",
+    "25 cm an mittleren Motor – unter Vorderkante des Heckrahmens durch Öffnung hoch zu A.\nVor IR beide Kurven auf Reiben prüfen."
    ],
    "parts": "11145-0:1",
    "detail": 1
@@ -937,10 +937,10 @@
   },
   {
    "text": [
-    "Roof on as in 85.\nSensor lead back between motors, three motor leads right.\nPress EV3 into frame without pinching.",
-    "Tak som i 85.\nSensorkabel bak mellom motorer, tre motorkabler til høyre.\nTrykk EV3 i rammen uten å klemme kabler.",
-    "Крыша как в шаге 85.\nПровод датчика назад между моторами, три моторных вправо.\nВставьте EV3 в раму, не зажав провода.",
-    "Dach wie bei 85.\nSensorkabel zwischen Motoren nach hinten, drei Motorkabel rechts.\nEV3 ohne Einklemmen in Rahmen drücken."
+    "Roof on as in 85 – sensor lead back between motors, three motor leads right.\nPress EV3 into frame without pinching.",
+    "Tak som i 85 – sensorkabel bak mellom motorer, tre motorkabler til høyre.\nTrykk EV3 i rammen uten å klemme kabler.",
+    "Крыша как в шаге 85 – провод датчика назад между моторами, три моторных вправо.\nВставьте EV3 в раму, не зажав провода.",
+    "Dach wie bei 85 – Sensorkabel zwischen Motoren nach hinten, drei Motorkabel rechts.\nEV3 ohne Einklemmen in Rahmen drücken."
    ],
    "parts": "",
    "detail": 1,
