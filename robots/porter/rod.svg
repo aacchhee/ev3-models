@@ -37,6 +37,6 @@
 <rect x="667" y="338" width="46" height="57" rx="8" class="p"/><text x="667" y="422">40490</text>
 <rect x="612" y="262" width="46" height="133" rx="8" class="p"/><text x="612" y="422">40490</text>
 <rect x="557" y="262" width="46" height="133" rx="8" class="p"/><text x="557" y="422">60483</text>
-<path d="M670 366H560" stroke="#c59960" stroke-width="19"/><path d="M635 290H580" stroke="#176ebc" stroke-width="18"/><path class="g" d="M476 334H552"/>
+<path d="M710 366H560" stroke="#c59960" stroke-width="19"/><path d="M635 290H580" stroke="#176ebc" stroke-width="18"/><path class="g" d="M476 334H552"/>
 <text x="539" y="296">+</text><text x="539" y="372">○</text>
 </svg>
