@@ -33,6 +33,41 @@ plan, rows, frames = step_plan.load(HERE)
 parts = {key: placement(line) for key, line in rows.items()}
 
 
+def crank_pose(angle):
+    """Close the slider linkage measured from the LDraw assembly position."""
+    from scipy.spatial.transform import Rotation
+
+    centre = {i: parts[i][2][:3, 3] for i in (27, 123, 129, 133)}
+    along = centre[123] - centre[129]
+    along /= np.linalg.norm(along)
+    shaft = np.cross(parts[26][2][:3, 1], along)
+    shaft /= np.linalg.norm(shaft)
+
+    def turn(pivot, radians):
+        matrix = np.eye(4)
+        matrix[:3, :3] = Rotation.from_rotvec(shaft * radians).as_matrix()
+        matrix[:3, 3] = pivot - matrix[:3, :3] @ pivot
+        return matrix
+
+    crank = turn(centre[27], np.radians(angle))
+    hinge = (crank @ parts[133][2])[:3, 3]
+    before = centre[129] - centre[133]
+    offset = hinge - centre[129]
+    cross = offset - along * (along @ offset)
+    span = before @ before - cross @ cross
+    if span <= 0:
+        raise ValueError("Crank is beyond the reach of the link")
+    advance = along * (along @ offset + np.sqrt(span))
+    after = advance - offset
+    swing = np.arctan2(shaft @ np.cross(before, after), before @ after)
+    slide = assembly.shift(*advance)
+    transforms = {**dict.fromkeys([27, 121, 122, *range(133, 142)], crank),
+                  **dict.fromkeys(range(123, 133), slide),
+                  130: slide @ turn(centre[129], swing)}
+    return {i: (p, c, transforms[i] @ matrix if i in transforms else matrix)
+            for i, (p, c, matrix) in parts.items()}
+
+
 def tray(ids):
     """A rotating LDraw hub and its case are supplied as one motor."""
     if (26 in ids) != (27 in ids):
@@ -54,7 +89,7 @@ def reader():
 
 
 def check_assembly():
-    if len(tray(parts)) != 313:
+    if len(tray(parts)) != 315:
         raise ValueError("Unexpected piece count")
     geometry = [assembly.placed(assembly.lib.triangles(p+'.dat'),m) for p,c,m in parts.values()]
     geometry.append(assembly.placed(assembly.lib.triangles('95656.dat'),parts[307][2]@assembly.shift(0,90,0)))
@@ -364,7 +399,7 @@ def socket_panel(image, key):
     return result
 
 
-def stop_panel(image):
+def stop_panel(image, pose):
     """Paired stops at home, looking straight down the two axles.
 
     The small L-beam in front hides the bush behind it, so it is drawn as a faint shape only.
@@ -372,17 +407,69 @@ def stop_panel(image):
     result, top = beneath(image, 390)
     for j, ids in enumerate(((110, 132), (120, 124))):
         eye = [0, 0, -1 if not j else 1]
-        ends = np.array([(draw.camera(eye)@parts[i][2][:3, 3])[:2] for i in ids])
+        ends = np.array([(draw.camera(eye)@pose[i][2][:3, 3])[:2] for i in ids])
         scale, middle = 10, np.array([340, 225])
         origin = ends.mean(0) - middle/scale
         cover, behind = ([108], [109, 123, 125]) if not j else ([118], [119, 123, 131])
-        views = [draw.raster([(*parts[i], i in ids) for i in [*hidden, *behind, *ids]], eye, 680, 390, (*origin, scale), 2)[0]
+        views = [draw.raster([(*pose[i], i in ids) for i in [*hidden, *behind, *ids]], eye, 680, 390, (*origin, scale), 2)[0]
                  for hidden in ([], cover)]
         picture = Image.fromarray((.8*views[0] + .2*views[1]).astype('uint8'))
         gap(ImageDraw.Draw(picture), (ends - origin)*scale, 9*scale)
         left = 24+j*735
         result.paste(picture, (left, top))
         ImageDraw.Draw(result).rounded_rectangle((left, top, left+680, top+390), 12, outline=draw.GREEN, width=5)
+    return result
+
+
+def supplies(image):
+    """Backing template and a side elevation of the separate catch strip."""
+    result, top = beneath(image, 550)
+    p = ImageDraw.Draw(result)
+    ink, card, blue = '#243f50', '#f4d298', '#9cd6ee'
+    for a, b in [(24, 557), (585, 1439)]:
+        p.rounded_rectangle((a, top, b, top+540), 12, outline=draw.GREEN, width=5)
+
+    def label(x, y, text, size=34):
+        p.text((x, top+y), text, font=draw.F(size), fill=ink, anchor='mm')
+
+    def polygon(points, colour):
+        p.polygon([(x, top+y) for x, y in points], fill=colour, outline=ink, width=4)
+
+    def line(points, colour=ink, width=4):
+        p.line([(x, top+y) for x, y in points], fill=colour, width=width)
+
+    # 72 by 50, notch 44 by 10. Dimensions include the thickness of the tape.
+    label(290, 53, '72 × 50 × 4 mm')
+    polygon([(75, 111), (507, 111), (507, 411), (423, 411), (423, 351),
+             (159, 351), (159, 411), (75, 411)], card)
+    line([(159, 424), (159, 460), (423, 460), (423, 424)])
+    label(291, 500, '44 × 10 mm')
+    # Enlarged leading edge. The strip sits below the bed, clear of all wires.
+    x0, y0, scale = 946, 180, 4.2
+
+    def bed(x, y):
+        return x0+scale*(.938*x-.345*y), y0-scale*(.345*x+.938*y)
+
+    def block(x, y, l, h, colour):
+        polygon([bed(x, y), bed(x+l, y), bed(x+l, y+h), bed(x, y+h)], colour)
+
+    block(-77, -7, 77, 7, '#bac6cd')
+    block(-48, 0, 4, 50, card)
+    for i, colour in enumerate(('#f29f89', '#ffd574', '#b2d99a')):
+        block(-44, i*13.25, 31, 13.25, colour)
+    block(-1, 19.6, 8, 18, '#c9d2d9')
+    label(1180, 50, '300 × 96 mm')
+    def strip(x):
+        return x0+scale*x, y0+scale*(40+.18*x)
+    polygon([strip(-15), strip(108), (strip(108)[0], strip(108)[1]+10),
+             (strip(-15)[0], strip(-15)[1]+10)], blue)
+    line([(x0+12, y0), (x0+48, y0), (x0+48, strip(0)[1]), (x0+12, strip(0)[1])])
+    label(1075, 261, '40 mm')
+    line([(strip(-15)[0], 368), (strip(-15)[0], 390), (x0, 390), (x0, 368)])
+    label(913, 430, '15 mm')
+    line([(1110, 320), (1360, 365), (1360, 320), (1110, 320)], draw.GREEN)
+    label(1240, 290, '100')
+    label(1390, 340, '18', 29)
     return result
 
 
@@ -398,7 +485,7 @@ def gap(pen, centres, radius):
         tip = edge + 115*up
         pen.line([tuple(tip + 20*way), tuple(tip + 75*way)], fill=draw.GREEN, width=8)
         pen.polygon([tuple(tip), tuple(tip + 30*way + 13*up), tuple(tip + 30*way - 13*up)], fill=draw.GREEN)
-    pen.text(tuple(np.mean(edges, 0) + 165*up), '1 mm', font=draw.F(35), fill=draw.GREEN, anchor='mm')
+    pen.text(tuple(np.mean(edges, 0) + 165*up), '3 mm', font=draw.F(35), fill=draw.GREEN, anchor='mm')
 
 
 INNER_HOLES = {'fit-261': [260, 262, 261], 'fit-265': [260, 261], 'fit-272': [270, 269, 271],
@@ -467,10 +554,11 @@ def connection_panel(image, temp):
 def wiring(step):
     leads = cable_parts(step)
     wire = step['id'].startswith('wire-')
-    items = [(*parts[i],not wire) for i in plan['cover']['refs']]
+    pose = parts if wire else crank_pose(plan['homeAdvance'])
+    items = [(*pose[i],not wire) for i in plan['cover']['refs']]
     image = draw.straight(items+leads,step['eye'],1490,1120)
     if not wire:
-        return stop_panel(image)
+        return supplies(stop_panel(image, pose))
     key = step['routes'][-1]
     route = plan['routes'][key]
     colour = '#'+draw.PAL[route['colour']]
@@ -505,7 +593,8 @@ def wiring(step):
 
 def cover():
     spec = plan['cover']
-    items = [(*parts[i],True) for i in spec['refs']]
+    pose = crank_pose(plan['homeAdvance'])
+    items = [(*pose[i], True) for i in spec['refs']]
     return draw.straight(items+cable_parts(spec),spec['eye'],1500,1180)
 
 

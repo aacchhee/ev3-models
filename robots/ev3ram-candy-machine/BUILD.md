@@ -2,21 +2,21 @@
 
 [EV3 Robots and More](https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-sweet-machine/) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) · [LDraw](../../ldraw/AUTHORS.md)
 
-Design by EV3 Robots and More · © 2017 EV3 Robots and More · Redrawn by Brick Studio with smaller steps, a raised EV3, new feet and cable routes · LDraw.org (CC BY 2.0 and 4.0) · CC BY-NC-SA 4.0
+Design by EV3 Robots and More · © 2017 EV3 Robots and More · Redrawn by Brick Studio with smaller steps, a raised EV3, new feet, gate stops and cable routes · LDraw.org (CC BY 2.0 and 4.0) · CC BY-NC-SA 4.0
 
-Design av EV3 Robots and More · © 2017 EV3 Robots and More · Tegnet på nytt av Brick Studio med kortere trinn, hevet EV3, nye føtter og ny kabelføring · LDraw.org (CC BY 2.0 og 4.0) · CC BY-NC-SA 4.0
+Design av EV3 Robots and More · © 2017 EV3 Robots and More · Tegnet på nytt av Brick Studio med kortere trinn, hevet EV3, nye føtter, portstoppere og ny kabelføring · LDraw.org (CC BY 2.0 og 4.0) · CC BY-NC-SA 4.0
 
-Автор модели EV3 Robots and More · © 2017 EV3 Robots and More · Перерисовано Brick Studio. Шаги разделены, блок EV3 поднят, добавлены опоры и схемы кабелей · LDraw.org (CC BY 2.0 и 4.0) · CC BY-NC-SA 4.0
+Автор модели EV3 Robots and More · © 2017 EV3 Robots and More · Перерисовано Brick Studio. Шаги разделены, блок EV3 поднят, добавлены опоры, упоры заслонки и схемы кабелей · LDraw.org (CC BY 2.0 и 4.0) · CC BY-NC-SA 4.0
 
-Entwurf von EV3 Robots and More · © 2017 EV3 Robots and More · Neu gezeichnet von Brick Studio mit kleineren Schritten, höherem EV3, neuen Füßen und Kabelwegen · LDraw.org (CC BY 2.0 und 4.0) · CC BY-NC-SA 4.0
+Entwurf von EV3 Robots and More · © 2017 EV3 Robots and More · Neu gezeichnet von Brick Studio mit kleineren Schritten, höherem EV3, neuen Füßen, Anschlägen und Kabelwegen · LDraw.org (CC BY 2.0 und 4.0) · CC BY-NC-SA 4.0
 
-Test the empty slider first. Never turn the crank all the way round.
+With the EV3 off, set the two gaps in step 170 to 3–3.5 mm. Test empty first. Never turn the crank all the way round.
 
-Prøv sleiden uten godteri først. Ikke vri sveiven helt rundt.
+Slå av EV3 og still inn begge åpningene i trinn 170 på 3–3,5 mm. Prøv først uten godteri. Drei aldri sveiven helt rundt.
 
-Сначала проверьте ползунок без конфет. Не делайте полный оборот кривошипа.
+Выключите EV3. В шаге 170 выставьте оба зазора на 3–3,5 мм. Сначала проверьте пустой автомат. Не делайте полный оборот кривошипа.
 
-Teste den Schieber zuerst ohne Süßigkeiten. Drehe die Kurbel nie ganz herum.
+Schalte den EV3 aus. Stelle beide Abstände in Schritt 170 auf 3–3,5 mm ein. Teste zuerst ohne Bonbons. Drehe die Kurbel nie ganz herum.
 
 ### 1 / 170
 
@@ -2305,18 +2305,26 @@ Teste den Schieber zuerst ohne Süßigkeiten. Drehe die Kurbel nie ganz herum.
 **EN**
 
 1. Slide the 13L beam onto the 8L axle and blue pin together.
+2. Then slide a red block onto the axle, round hole above it.
+3. Leave 17 mm of axle free.
 
 **NB**
 
 1. Tre 13L-bjelken på både 8L-akselen og blå pinne.
+2. Tre på en rød kloss med det runde hullet over akselen.
+3. La 17 mm av akselen stikke ut.
 
 **RU**
 
 1. Наденьте балку 13L на ось 8L и синий штифт.
+2. Наденьте красный блок круглым отверстием вверх.
+3. Оставьте снаружи 17 мм оси.
 
 **DE**
 
 1. Schiebe den 13L-Balken zugleich auf 8L-Achse und blauen Stift.
+2. Schiebe einen roten Block auf die Achse, rundes Loch nach oben.
+3. Lass 17 mm der Achse frei.
 
 ### 103 / 170
 
@@ -2581,18 +2589,26 @@ Teste den Schieber zuerst ohne Süßigkeiten. Drehe die Kurbel nie ganz herum.
 **EN**
 
 1. Fit the next 13L beam over the long axle and blue pin.
+2. Then slide a red block onto the axle, round hole above it.
+3. Leave 17 mm of axle free.
 
 **NB**
 
 1. Tre 13L-bjelken på den lange akselen og blå pinne.
+2. Tre på en rød kloss med det runde hullet over akselen.
+3. La 17 mm av akselen stikke ut.
 
 **RU**
 
 1. Наденьте следующую балку 13L на длинную ось и синий штифт.
+2. Наденьте красный блок круглым отверстием вверх.
+3. Оставьте снаружи 17 мм оси.
 
 **DE**
 
 1. Stecke den nächsten 13L-Balken auf lange Achse und blauen Stift.
+2. Schiebe einen roten Block auf die Achse, rundes Loch nach oben.
+3. Lass 17 mm der Achse frei.
 
 ### 115 / 170
 
@@ -3133,25 +3149,25 @@ Teste den Schieber zuerst ohne Süßigkeiten. Drehe die Kurbel nie ganz herum.
 **EN**
 
 1. Adjust the two sliding stops to the spacing of the projecting support axles.
-2. Slide both on together.
+2. Slide both up to the red blocks.
 3. Snap the free sockets onto the two balls inside the top frame.
 
 **NB**
 
 1. Tilpass de to skyvbare stopperne til avstanden mellom støtteakslene.
-2. Tre dem på samtidig.
+2. Skyv begge inn mot de røde klossene.
 3. Trykk de frie skålene på kulene inne i topprammen.
 
 **RU**
 
 1. Раздвиньте подвижные упоры по ширине выступающих осей опор.
-2. Наденьте оба одновременно.
+2. Сдвиньте оба до красных блоков.
 3. Защёлкните свободные гнёзда на шариках внутри верхней рамы.
 
 **DE**
 
 1. Richte die Schiebeanschläge auf den Abstand der Stützachsen aus.
-2. Schiebe beide zugleich auf.
+2. Schiebe beide bis an die roten Blöcke.
 3. Drücke die freien Pfannen auf die Kugeln im oberen Rahmen.
 
 ### 138 / 170
@@ -3932,24 +3948,24 @@ Teste den Schieber zuerst ohne Süßigkeiten. Drehe die Kurbel nie ganz herum.
 
 **EN**
 
-1. With the EV3 off, leave a 1 mm gap between the red bushes at each stop.
-2. Never turn the crank all the way round.
-3. Start the program with the machine empty.
+1. Power off. Set both red bush gaps to 3–3.5 mm.
+2. Check the empty slider by hand over 50° and back. Never make a full turn.
+3. See Projects for the backing and catch strip.
 
 **NB**
 
-1. Slå av EV3 og la det være 1 mm mellom de røde hylsene ved hver stopper.
-2. Drei aldri sveiven helt rundt.
-3. Start programmet med tom automat.
+1. Slå av EV3. Still inn 3–3,5 mm mellom de røde hylsene på hver side.
+2. Prøv den tomme sleiden for hånd, 50° ut og tilbake. Drei aldri en hel runde.
+3. Se Prosjekter for bakplaten og stripen.
 
 **RU**
 
-1. Выключите EV3 и оставьте зазор 1 мм между красными втулками у каждого упора.
-2. Не делайте полный оборот кривошипа.
-3. Запустите программу с пустым автоматом.
+1. Выключите EV3. Оставьте по 3–3,5 мм между красными втулками с обеих сторон.
+2. Проверьте пустой ползунок рукой на 50° и обратно. Не делайте полный оборот.
+3. Установите пластину и полоску по разделу «Проекты».
 
 **DE**
 
-1. Lass bei ausgeschaltetem EV3 an jedem Anschlag 1 mm Abstand zwischen den roten Buchsen.
-2. Drehe die Kurbel nie ganz herum.
-3. Starte das Programm mit leerem Automaten.
+1. Schalte den EV3 aus. Lass auf beiden Seiten 3–3,5 mm Luft zwischen den roten Buchsen.
+2. Prüfe den leeren Schieber von Hand, 50° hin und zurück. Drehe nie ganz herum.
+3. Rückwand und Streifen sind unter Projekte erklärt.
