@@ -40,6 +40,16 @@ class GripperProgramTests(TestCase):
         return self.program.simulate({'remote4': drive, 'remote_4_4': claw, 'touch1': touch,
                                       'button0': [[0, 0], [stop, CENTRE]]}, seconds=seconds)
 
+    def test_no_motion_with_a_shared_socket(self):
+        text = (ROOT/'robots/gripp3r/remote.py').read_text()
+        for src, dst in [('CLAW = "A"', 'CLAW = "B"'), ('CLAW = "A"', 'CLAW = "C"'),
+                         ('TOUCH = 1', 'TOUCH = 4')]:
+            program = Lesson(from_python(text.replace(src, dst), wrapper_module='studio'))
+            self.assertTrue(program.compile().startswith(b'LEGO'))
+            data = program.simulate({'remote4': [[0, 0], [.1, 5]], 'touch1': [[0, 0], [.5, 1]]}, seconds=2)
+            self.assertFalse(moves(data, 'BC') or moves(data, 'A'))
+            self.assertTrue(data['complete'])
+
     def test_tracks_follow_channel_1(self):
         self.assertTrue(self.program.compile().startswith(b'LEGO'))
         for key, left, right in ((0, 0, 0), (1, 6, 0), (2, -6, 0), (3, 0, 6), (4, 0, -6), (5, 6, 6),
@@ -67,6 +77,14 @@ class GripperProgramTests(TestCase):
             self.assertEqual(len(moves(held, 'A')), 1)
             self.assertLess(held['angles']['B'], 24)
             self.assertEqual(held['angles']['B'], held['angles']['C'])
+
+    def test_no_return_to_approach_after_signal_loss(self):
+        for gap in (.02, .2, 1):
+            for key in (1, 3, 5, 6, 7):
+                data = self.run_with([[0, 0], [.1, 5], [1, 0], [1+gap, key]],
+                                     touch=[[0, 0], [.5, 1]], stop=4)
+                self.assertEqual(data['angles']['A'], 40)
+                self.assertEqual(moves(data, 'BC'), [[6, 6]])
 
     def test_inhibit_stuck_bouncing_and_conflicting_inputs(self):
         for drive, claw, switch in ((5, 0, 0), (0, 0, 1), (0, 1, 0),

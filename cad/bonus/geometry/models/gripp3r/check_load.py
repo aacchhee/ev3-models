@@ -15,7 +15,13 @@ def tip(m):
     a=angle+radians(m*RATIO**3)
     return xp+r*sin(a), zp+r*cos(a)
 print('40 deg from 74 mm, ideal gap', round(2*(tip(pose(74)-40)[0]-7.6),2))
-print('9 deg from 48 mm, ideal gap',round(2*(tip(pose(48)-9)[0]-7.6),2))
+# A pad high on the book bears on the same tyre as the touch sensor.
+floor=.4*claw.box[290][1][1]
+lo,hi=[.4*p for p in claw.box[311]]
+assert floor-hi[1]<76<90<floor-lo[1]
+clearance=(hi[2]-lo[2])/2+12-30
+assert clearance>3
+print('sheet to book',round(clearance,1),'mm')
 print('switch face',claw.box[545][1][2]*.4,'body',claw.box[532][1][2]*.4)
 # Rubber tyre outside radius 21.6. Shell inner width 44, outer 45.
 # The two end plates reach 32 mm either side, 22 mm from the centre.

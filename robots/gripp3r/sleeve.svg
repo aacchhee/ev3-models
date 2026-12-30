@@ -22,14 +22,16 @@
 <rect x="-96" y="-162" width="192" height="72" class="stop"/><rect x="-94" y="-162" width="27" height="72" class="pad"/><rect x="67" y="-162" width="27" height="72" class="pad"/>
 <path class="dim" d="M118 -90V-1"/><path class="dim" d="M118 -162V-90"/>
 <text x="131" y="-39">30</text><text x="131" y="-119">24</text>
-<path class="dim" d="M-104 -186H-67"/><text x="-113" y="-201">9</text>
+<path class="dim" d="M-94 -186H-67"/><text x="-92" y="-201">9</text>
 <text x="-55" y="37">64 × 60</text>
 </g>
 <path d="M24 390H1056" stroke="#a6b5c3" stroke-width="2"/>
 <text x="32" y="430" class="tag">3</text><text x="546" y="430" class="tag">4</text>
 <g transform="translate(260 523) scale(.82)">
 <use href="#block"/>
-<rect x="-192" y="-137" width="384" height="35" rx="4" fill="#93735d"/>
+<rect x="-192" y="-161" width="384" height="27" rx="4" fill="#93735d"/>
+<rect x="-40" y="-134" width="80" height="48" fill="#93735d" stroke="#593825" stroke-width="2"/>
+<path class="dim" d="M-157 -134V-86"/><text x="-202" y="-101">12</text>
 <path class="aux" d="M0 -144V190"/>
 <circle cx="-178" cy="148" r="30" class="rubber"/><circle cx="178" cy="148" r="30" class="rubber"/>
 <path class="dim" d="M-148 148H148"/><path class="go" d="M-178 111V19"/><path class="go" d="M178 111V19"/>

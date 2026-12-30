@@ -8,6 +8,8 @@ def lesson(robot: ClassroomRobot):
     CLAW = "A"
     TOUCH = 1
     EYES = 4
+    if LEFT == RIGHT or CLAW == LEFT or CLAW == RIGHT or TOUCH == EYES:
+        robot.stop("exit program")
     # Set 74 mm with the power off. Approach this mark from the open side.
     # A positive turn closes both jaws. Use the practice sleeve in PYTHON.md.
     robot.wheels(LEFT, RIGHT)
@@ -70,7 +72,11 @@ def lesson(robot: ClassroomRobot):
             state = 4
             held = 1
             robot.write("Back out", 1)
-        elif held == 0 and key == 0 and (state == 1 or state == 2 or (state == 4 and drive == 8)):
+        elif held == 0 and key == 0 and (state == 1 or
+                (state == 2 and (drive == 8 or drive == 2 or drive == 4)) or
+                (state == 4 and drive == 8)):
+            # A gap in the signal looks like released keys. Never accept
+            # either approach key again after the switch has fired.
             speed = 6
             if state == 2:
                 speed = 15
