@@ -1,0 +1,40 @@
+{
+ "power": [
+  "Best with the rechargeable battery. You charge it in the finished robot, through the socket below ports 1 to 4. 6 AA batteries also fit, but some parts must come off to change them.",
+  "Det oppladbare batteriet passer best. Du lader det i den ferdige roboten, i kontakten under port 1 til 4. 6 AA-batterier passer også, men noen deler må av når du bytter dem.",
+  "Лучше всего подходит аккумулятор. Его можно заряжать прямо в роботе через гнездо под портами 1–4. 6 батареек AA тоже подходят, но для их замены придётся снять несколько деталей.",
+  "Am besten passt der Akku. Du lädst ihn im fertigen Roboter, die Buchse liegt unter den Anschlüssen 1 bis 4. 6 AA-Batterien passen auch, aber zum Wechseln müssen einige Teile ab."
+ ],
+ "steps": [
+  {
+   "id": "release",
+   "image": "guide/196.webp",
+   "text": [
+    "Switch off the EV3. Press each latch and unplug the leads at the EV3.",
+    "Slå av EV3-en. Trykk på låsene og trekk ut kablene på EV3-en.",
+    "Выключите EV3. Нажмите на защёлки и отсоедините кабели от блока EV3.",
+    "Schalte den EV3 aus. Drücke auf die Rastnasen und ziehe die Kabel am EV3 ab."
+   ]
+  },
+  {
+   "id": "lift-off",
+   "image": "guide/197.webp",
+   "text": [
+    "Hold the plugs clear. Lift the EV3 off all four blue pins.",
+    "Hold pluggene unna. Løft EV3-en av alle fire blå pinner.",
+    "Отведите штекеры в сторону. Снимите EV3 с четырёх синих штифтов.",
+    "Halte die Stecker zur Seite. Hebe den EV3 von den vier blauen Stiften ab."
+   ]
+  },
+  {
+   "id": "lid",
+   "image": "guide/198.webp",
+   "text": [
+    "Press both tabs and lift off the lid. Replace all six AA cells.\nClose the lid and put everything back in reverse order.",
+    "Trykk på begge tappene og løft av lokket. Bytt alle seks AA-batteriene.\nLukk lokket og sett alt tilbake i motsatt rekkefølge.",
+    "Нажмите на обе защёлки и снимите крышку. Замените все шесть батареек AA.\nЗакройте крышку и соберите всё в обратном порядке.",
+    "Drücke auf beide Laschen und hebe den Deckel ab. Wechsle alle sechs AA-Batterien.\nSchließe den Deckel und baue alles in umgekehrter Reihenfolge zusammen."
+   ]
+  }
+ ]
+}

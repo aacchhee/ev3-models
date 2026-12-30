@@ -4,5 +4,6 @@
     "east3r-bunny"
   ],
   "guide": "illustrated",
-  "model": "cad/classroom/geometry/models/east3r-bunny/model.ldr"
+  "model": "cad/classroom/geometry/models/east3r-bunny/model.ldr",
+  "plan": "cad/classroom/geometry/models/east3r-bunny/plan.json"
 }
