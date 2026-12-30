@@ -8,7 +8,7 @@ HALT = 2
 
 @classroom
 def lesson(robot: ClassroomRobot):
-    # Align the head by hand with the lead slack before starting.
+    # Turn the head by hand so that the sensor looks straight ahead.
     robot.motor_stop(HEAD)
     robot.wait_button("center", "pressed")
     robot.wait_button("center", "released")
@@ -31,7 +31,7 @@ def lesson(robot: ClassroomRobot):
         if error < 0:
             sign = -1
         while running and sign * error > 2:
-            if robot.pressed(HALT) or robot.button_is("center") or abs(robot.degrees(HEAD)) > 68 or robot.timer() - start > 0.95:
+            if robot.pressed(HALT) or robot.button_is("center") or abs(robot.degrees(HEAD)) > 68 or robot.timer() - start > 2:
                 running = False
             else:
                 robot.motor_power(HEAD, 14 * sign)

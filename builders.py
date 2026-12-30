@@ -240,6 +240,9 @@ class LavaR3x(Mechanism):
                 self.step_right()
 
 
+RADAR_PORTS = {"head": "A", "light": "1", "stop": "2", "distance": "4"}
+
+
 class Ev3RamRadar(Mechanism):
     """Check the touch input with the drive stopped."""
 
@@ -251,7 +254,8 @@ class Ev3RamRadar(Mechanism):
 
 
 BUILDERS = {
-    "ev3ram-radar": Model(45544, "Radar System", Ev3RamRadar, "ev3ram-radar", {"A": "large", "1": "color", "2": "touch", "4": "ultrasonic"}),
+    "ev3ram-radar": Model(45544, "Radar System", Ev3RamRadar, "ev3ram-radar",
+                          {"A": "large", "1": "color", "2": "touch", "4": "ultrasonic"}, roles=RADAR_PORTS),
     "ev3ram-candy-machine": Model(31313, "EV3 Candy Machine", CandyMachine,
                                   "ev3ram-candy-machine", {"D": "large", "1": "touch", "4": "color"},
                                   roles=CANDY_PORTS),

@@ -1,5 +1,6 @@
 {
   "format": "lessons",
+  "source": "model.ldr",
   "reader": {
     "name": "Radar System",
     "designer": "EV3 Robots and More",
@@ -21,43 +22,58 @@
     ],
     "use": [
       [
-        "Draft. Build without power. Do not operate until the assembly and cable paths have been checked.",
-        "Utkast. Bygg uten strøm. Ikke start før montering og kabelføring er kontrollert.",
-        "Черновик. Собирайте без питания. До проверки сборки и проводов не включайте.",
-        "Entwurf. Stromlos bauen. Erst nach Prüfung von Aufbau und Kabelwegen betreiben."
+        "Motor A turns the head with the ultrasonic sensor on 4. The touch sensor on 2 stops it. The ready programs do not use the colour sensor on 1.",
+        "Motor A dreier hodet med ultralydsensoren i port 4. Trykksensoren i port 2 stopper det. De ferdige programmene bruker ikke fargesensoren i port 1.",
+        "Мотор A поворачивает головку с ультразвуковым датчиком (порт 4). Датчик касания (порт 2) останавливает её. Готовые программы не используют датчик цвета (порт 1).",
+        "Motor A dreht den Kopf mit dem Ultraschallsensor an 4. Der Berührungssensor an 2 hält ihn an. Die fertigen Programme nutzen den Farbsensor an 1 nicht."
       ],
       [
-        "Select a .py file under Model files. In Brick Studio choose Open code. Press and release the centre button to start. Press it again to stop.",
-        "Velg en .py-fil under Modellfiler. Velg Åpne kode i Brick Studio. Trykk på midtknappen og slipp for å starte. Trykk igjen for å stoppe.",
-        "Выберите файл .py в разделе «Файлы модели». В Brick Studio нажмите «Открыть код». Нажмите и отпустите центральную кнопку для запуска. Нажмите снова для остановки.",
-        "Wähle unter Modelldateien eine .py-Datei. Wähle in Brick Studio Code öffnen. Zum Start die Mitteltaste drücken und loslassen. Zum Stoppen erneut drücken."
+        "Put the robot on a table with ports 1 to 4 towards you. Turn the head by hand until the sensor looks straight ahead, away from you. Do this before every start, because the program counts from there.",
+        "Sett roboten på et bord med port 1 til 4 mot deg. Drei hodet for hånd til sensoren ser rett fram, bort fra deg. Gjør dette før hver start, for programmet teller derfra.",
+        "Поставьте робота на стол портами 1–4 к себе. Поверните головку рукой так, чтобы датчик смотрел прямо вперёд, от вас. Делайте это перед каждым запуском: программа считает углы от этого положения.",
+        "Stelle den Roboter auf einen Tisch, die Anschlüsse 1 bis 4 zu dir. Drehe den Kopf von Hand, bis der Sensor geradeaus schaut, weg von dir. Mach das vor jedem Start, denn das Programm zählt ab dort."
       ],
       [
-        "Leave the 50 cm lead in a high loop behind the head. Turn by hand from −60° to +60°. Check slack at both ends and centre the head before every start.",
-        "Legg kabelen på 50 cm i en høy bue bak hodet. Drei for hånd fra −60° til +60°. Sjekk slakk i begge ender og still hodet i midten før hver start.",
-        "Сделайте высокую петлю из провода 50 см за головкой. Вручную поверните от −60° до +60°. Проверьте запас на краях и перед каждым стартом верните в центр.",
-        "Lege das 50-cm-Kabel in einem hohen Bogen hinter den Kopf. Von Hand von −60° bis +60° drehen. Spiel an beiden Enden prüfen und vor jedem Start zentrieren."
+        "Download sweep.py, alarm.py or measure.py from Model files at the bottom of this page. Open the file in Brick Studio with Open code. Start it and press the centre button. The head turns 60° to each side and back to the middle.",
+        "Last ned sweep.py, alarm.py eller measure.py fra Modellfiler nederst på denne siden. Åpne filen i Brick Studio med Åpne kode. Start programmet og trykk på midtknappen. Hodet dreier 60° til hver side og tilbake til midten.",
+        "Скачайте sweep.py, alarm.py или measure.py: ссылка «Файлы модели» внизу этой страницы. Откройте файл в Brick Studio кнопкой «Открыть код». Запустите программу и нажмите центральную кнопку. Головка повернётся на 60° в обе стороны и вернётся в середину.",
+        "Lade sweep.py, alarm.py oder measure.py herunter, unter Modelldateien am Ende dieser Seite. Öffne die Datei in Brick Studio mit Code öffnen. Starte das Programm und drücke die Mitteltaste. Der Kopf dreht sich 60° zu jeder Seite und zurück in die Mitte."
       ],
       [
-        "sweep.py draws 13 rays. alarm.py sounds for valid readings up to 25 cm. Both return through 30° to zero after a complete scan.",
-        "sweep.py tegner 13 stråler. alarm.py gir lyd ved gyldige målinger opptil 25 cm. Begge går tilbake via 30° til null etter fullført søk.",
-        "sweep.py рисует 13 лучей. alarm.py подаёт сигнал при достоверном измерении до 25 см. После полного прохода головка вернётся через 30° к нулю.",
-        "sweep.py zeichnet 13 Strahlen. alarm.py meldet gültige Werte bis 25 cm. Nach dem Durchlauf geht es über 30° zurück auf null."
+        "sweep.py draws up to 13 lines on the screen. The picture stays for 10 seconds. A short line means that something is near. alarm.py beeps and lights up red when something is 25 cm away or nearer. measure.py shows the angle and the distance in cm.",
+        "sweep.py tegner opptil 13 streker på skjermen. Tegningen står i 10 sekunder. En kort strek betyr at noe er nær. alarm.py piper og lyser rødt når noe er 25 cm unna eller nærmere. measure.py viser vinkelen og avstanden i cm.",
+        "sweep.py рисует на экране до 13 линий. Рисунок остаётся на 10 секунд. Короткая линия означает, что предмет близко. alarm.py подаёт звуковой сигнал и включает красный свет, если до предмета 25 см или меньше. measure.py показывает угол и расстояние в см.",
+        "sweep.py zeichnet bis zu 13 Linien auf das Display. Das Bild bleibt 10 Sekunden stehen. Eine kurze Linie heißt, dass etwas nah ist. alarm.py piept und leuchtet rot, wenn etwas 25 cm entfernt oder näher ist. measure.py zeigt den Winkel und den Abstand in cm."
       ],
       [
-        "measure.py shows angle and cm. Enable recording for A (degrees), index and cm at 100 ms for 45 s. Export CSV. Keep one settled sample at each index 0–12 and discard invalid ranges.",
-        "measure.py viser vinkel og cm. Logg A (grader), index og cm hvert 100 ms i 45 s. Eksporter CSV. Ta én stabil prøve per index 0–12 og forkast ugyldige avstander.",
-        "measure.py показывает угол и см. Записывайте A (градусы), index и cm каждые 100 мс в течение 45 с. Выгрузите CSV. Оставьте по одной установившейся точке на index 0–12, исключите неверные расстояния.",
-        "measure.py zeigt Winkel und cm. A (Grad), index und cm alle 100 ms für 45 s aufzeichnen. CSV exportieren. Pro index 0–12 einen ruhigen Messpunkt wählen und ungültige Abstände streichen."
+        "To stop, hold the centre button or press the touch sensor. The head also stops if something blocks it. The screen then shows Recenter. Turn the head back to the middle by hand before the next start.",
+        "Hold midtknappen inne eller trykk på trykksensoren for å stoppe. Hodet stopper også hvis noe er i veien. Da viser skjermen Recenter. Drei hodet tilbake til midten for hånd før neste start.",
+        "Чтобы остановить головку, удерживайте центральную кнопку или нажмите датчик касания. Она остановится и сама, если что-то ей мешает. На экране появится Recenter. Перед новым запуском верните головку рукой в середину.",
+        "Zum Anhalten hältst du die Mitteltaste gedrückt oder drückst den Berührungssensor. Der Kopf hält auch an, wenn ihn etwas blockiert. Dann steht Recenter auf dem Display. Drehe den Kopf vor dem nächsten Start von Hand zurück in die Mitte."
       ],
       [
-        "Place a book 30 cm ahead. Compare the middle reading with the two beside it. Which ray sees the edge first?",
-        "Sett en bok 30 cm foran. Sammenlign midtmålet med nabomålene. Hvilken stråle finner kanten først?",
-        "Поставьте книгу в 30 см впереди. Сравните середину и соседние точки. Какой луч первым обнаружит край?",
-        "Stelle ein Buch 30 cm davor. Vergleiche die Mitte mit den beiden Nachbarwerten. Welcher Strahl erkennt zuerst die Kante?"
+        "Put a book 30 cm in front of the sensor and start sweep.py. Which line is the shortest? Move the book to the left and try again.",
+        "Sett en bok 30 cm foran sensoren og start sweep.py. Hvilken strek er kortest? Flytt boka til venstre og prøv igjen.",
+        "Поставьте книгу в 30 см перед датчиком и запустите sweep.py. Какая линия самая короткая? Передвиньте книгу влево и попробуйте снова.",
+        "Stelle ein Buch 30 cm vor den Sensor und starte sweep.py. Welche Linie ist am kürzesten? Schiebe das Buch nach links und probiere es noch einmal."
+      ],
+      [
+        "Charge the battery in the robot. For six AA batteries, follow Change the batteries.",
+        "Lad batteriet i roboten. Følg Bytt batterier for seks AA-batterier.",
+        "Заряжайте аккумулятор в роботе. Для шести батареек AA откройте раздел «Замена батареек».",
+        "Lade den Akku im Roboter. Für sechs AA-Batterien folge dem Abschnitt Batterien wechseln."
       ]
     ],
-    "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "source": "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-radar-system/",
+    "extra": [
+      [
+        "Change the batteries",
+        "Bytt batterier",
+        "Замена батареек",
+        "Batterien wechseln"
+      ]
+    ]
   },
   "cover": {
     "refs": [
@@ -130,20 +146,67 @@
       109,
       111,
       110,
-      112
+      112,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128
     ],
     "eye": [
       -1,
       -0.7,
       1.4
+    ],
+    "routes": [
+      "2",
+      "1",
+      "A",
+      "4"
     ]
   },
+  "head": [
+    28,
+    29,
+    30,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    57,
+    58,
+    59,
+    56,
+    103,
+    104,
+    105,
+    106,
+    101,
+    102,
+    79,
+    78,
+    83,
+    107,
+    113,
+    114,
+    108,
+    109,
+    111,
+    110,
+    112
+  ],
+  "finished": 58,
   "routes": {
     "2": {
-      "from": 10,
-      "to": [
-        12,
-        "2"
+      "plugs": [
+        121,
+        122
       ],
       "cm": 25,
       "points": [
@@ -154,23 +217,33 @@
         ],
         [
           -210.0,
-          -50.0,
+          -40.0,
           -156.0
         ],
         [
-          -282.49,
-          -20.07,
-          -151.31
+          -208.0,
+          -12.0,
+          -200.0
         ],
         [
-          -292.59,
-          -77.49,
-          -230.28
+          -190.0,
+          -12.0,
+          -310.0
+        ],
+        [
+          -145.0,
+          -60.0,
+          -395.0
+        ],
+        [
+          -112.0,
+          -110.0,
+          -330.0
         ],
         [
           -109.0,
           -92.0,
-          -303.14
+          -210.0
         ],
         [
           -109.0,
@@ -181,10 +254,9 @@
       "colour": 901
     },
     "1": {
-      "from": 16,
-      "to": [
-        12,
-        "1"
+      "plugs": [
+        123,
+        124
       ],
       "cm": 25,
       "points": [
@@ -195,28 +267,38 @@
         ],
         [
           -210.0,
-          -50.0,
+          -40.0,
           96.0
         ],
         [
-          -277.73,
-          -35.64,
-          35.4
+          -225.0,
+          -12.0,
+          60.0
         ],
         [
-          -264.13,
-          -44.64,
-          -121.38
+          -262.0,
+          -10.0,
+          -20.0
         ],
         [
-          -208.73,
-          -93.64,
-          -254.39
+          -275.0,
+          -20.0,
+          -120.0
+        ],
+        [
+          -262.0,
+          -60.0,
+          -215.0
+        ],
+        [
+          -200.0,
+          -95.0,
+          -250.0
         ],
         [
           -147.0,
           -92.0,
-          -180.0
+          -210.0
         ],
         [
           -147.0,
@@ -227,42 +309,61 @@
       "colour": 902
     },
     "A": {
-      "from": 21,
-      "to": [
-        12,
-        "A"
+      "plugs": [
+        125,
+        126
       ],
       "cm": 35,
       "points": [
         [
-          68.985,
+          69.0,
           -90.0,
           -74.0
         ],
         [
-          68.99,
+          69.0,
           -90.0,
-          -80.0
+          -100.0
         ],
         [
-          90.08,
-          -186.86,
-          -140.14
+          100.0,
+          -85.0,
+          -130.0
         ],
         [
-          21.08,
-          -236.19,
-          -29.66
+          148.0,
+          -70.0,
+          -90.0
         ],
         [
-          -133.92,
-          -198.86,
-          174.07
+          155.0,
+          -55.0,
+          40.0
+        ],
+        [
+          130.0,
+          -55.0,
+          180.0
+        ],
+        [
+          60.0,
+          -55.0,
+          235.0
+        ],
+        [
+          -40.0,
+          -60.0,
+          235.0
+        ],
+        [
+          -130.0,
+          -80.0,
+          190.0
         ],
         [
           -147.0,
           -92.0,
-          164.0
+          140.0
         ],
         [
           -147.0,
@@ -273,10 +374,9 @@
       "colour": 904
     },
     "4": {
-      "from": 79,
-      "to": [
-        12,
-        "4"
+      "plugs": [
+        127,
+        128
       ],
       "cm": 50,
       "points": [
@@ -288,43 +388,633 @@
         [
           10.0,
           -284.0,
-          95.0
+          130.0
         ],
         [
-          10.0,
+          8.0,
           -340.0,
-          10.0
+          0.0
         ],
         [
-          10.0,
-          -555.6206974981296,
-          -40.0
+          0.0,
+          -420.0,
+          -150.0
         ],
         [
-          40,
-          -555.6206974981296,
-          -215
+          -8.0,
+          -410.0,
+          -340.0
         ],
         [
-          20,
-          -292,
-          -315
+          -18.0,
+          -280.0,
+          -480.0
+        ],
+        [
+          -28.0,
+          -140.0,
+          -430.0
+        ],
+        [
+          -33.0,
+          -92.0,
+          -290.0
+        ],
+        [
+          -33.0,
+          -92.0,
+          -174.0
+        ]
+      ],
+      "colour": 907
+    },
+    "4-left": {
+      "plugs": [
+        128
+      ],
+      "cm": 50,
+      "points": [
+        [
+          -33.0,
+          -92.0,
+          -174.0
+        ],
+        [
+          -33.0,
+          -92.0,
+          -280.0
+        ],
+        [
+          -28.0,
+          -140.0,
+          -385.0
+        ],
+        [
+          -10.0,
+          -270.0,
+          -430.0
+        ],
+        [
+          52.0,
+          -385.0,
+          -290.0
+        ],
+        [
+          110.6,
+          -400.0,
+          -140.0
+        ],
+        [
+          108.7,
+          -329.0,
+          103.0
+        ],
+        [
+          44.6,
+          -284.0,
+          150.0
+        ],
+        [
+          22.1,
+          -284.0,
+          163.0
+        ]
+      ],
+      "colour": 907
+    },
+    "4-right": {
+      "plugs": [
+        128
+      ],
+      "cm": 50,
+      "points": [
+        [
+          -33.0,
+          -92.0,
+          -174.0
+        ],
+        [
+          -33.0,
+          -92.0,
+          -280.0
+        ],
+        [
+          -28.0,
+          -140.0,
+          -385.0
+        ],
+        [
+          -10.0,
+          -270.0,
+          -430.0
+        ],
+        [
+          -52.0,
+          -385.0,
+          -290.0
+        ],
+        [
+          -104.6,
+          -400.0,
+          -140.0
+        ],
+        [
+          -88.8,
+          -329.0,
+          103.0
+        ],
+        [
+          -24.7,
+          -284.0,
+          150.0
+        ],
+        [
+          -2.2,
+          -284.0,
+          163.0
+        ]
+      ],
+      "colour": 907
+    },
+    "A-out": {
+      "plugs": [
+        125,
+        126
+      ],
+      "moves": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          70
+        ]
+      ],
+      "cm": 35,
+      "colour": 904,
+      "points": [
+        [
+          69.0,
+          -90.0,
+          -74.0
+        ],
+        [
+          69.0,
+          -90.0,
+          -100.0
+        ],
+        [
+          100.0,
+          -85.0,
+          -130.0
+        ],
+        [
+          148.0,
+          -70.0,
+          -90.0
+        ],
+        [
+          155.0,
+          -55.0,
+          40.0
+        ],
+        [
+          130.0,
+          -55.0,
+          180.0
+        ],
+        [
+          60.0,
+          -55.0,
+          235.0
+        ],
+        [
+          -40.0,
+          -60.0,
+          235.0
+        ],
+        [
+          -135,
+          -86,
+          235
+        ],
+        [
+          -147,
+          -92,
+          214
+        ],
+        [
+          -147,
+          -92,
+          184
+        ]
+      ]
+    },
+    "4-apart": {
+      "plugs": [
+        127,
+        128
+      ],
+      "moves": [
+        [
+          130,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cm": 50,
+      "colour": 907,
+      "points": [
+        [
+          140.0,
+          -284.0,
+          156.0
+        ],
+        [
+          140.0,
+          -284.0,
+          130.0
+        ],
+        [
+          138,
+          -335,
+          10
+        ],
+        [
+          110,
+          -400,
+          -140
+        ],
+        [
+          70,
+          -390,
+          -320
+        ],
+        [
+          15,
+          -270,
+          -450
+        ],
+        [
+          -25,
+          -140,
+          -410
         ],
         [
           -33,
           -92,
-          -241
+          -290
         ],
         [
           -33,
           -92,
           -174
         ]
+      ]
+    },
+    "A-apart": {
+      "plugs": [
+        125
+      ],
+      "moves": [
+        [
+          130,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "cm": 35,
+      "colour": 904,
+      "points": [
+        [
+          199.0,
+          -90.0,
+          -74.0
+        ],
+        [
+          199.0,
+          -90.0,
+          -100.0
+        ],
+        [
+          235,
+          -60,
+          -140
+        ],
+        [
+          300,
+          -12,
+          -60
+        ],
+        [
+          310,
+          -8,
+          60
+        ],
+        [
+          285,
+          -8,
+          180
+        ],
+        [
+          285,
+          -8,
+          240
+        ]
+      ]
+    },
+    "2-in": {
+      "plugs": [
+        121,
+        122
+      ],
+      "moves": [
+        [
+          0.0,
+          46.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -46.0
+        ]
+      ],
+      "cm": 25,
+      "points": [
+        [
+          -210.0,
+          -10.0,
+          -156.0
+        ],
+        [
+          -210.0,
+          1.7,
+          -156.0
+        ],
+        [
+          -208.0,
+          15.5,
+          -200.0
+        ],
+        [
+          -190.0,
+          -12.0,
+          -310.0
+        ],
+        [
+          -145.0,
+          -60.0,
+          -395.0
+        ],
+        [
+          -112.0,
+          -110.0,
+          -333.4
+        ],
+        [
+          -109.0,
+          -92.0,
+          -246.3
+        ],
+        [
+          -109.0,
+          -92.0,
+          -220.0
+        ]
+      ],
+      "colour": 901
+    },
+    "1-in": {
+      "plugs": [
+        123,
+        124
+      ],
+      "moves": [
+        [
+          0.0,
+          46.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -46.0
+        ]
+      ],
+      "cm": 25,
+      "points": [
+        [
+          -210.0,
+          -10.0,
+          96.0
+        ],
+        [
+          -210.0,
+          1.7,
+          96.0
+        ],
+        [
+          -225.0,
+          16.7,
+          60.0
+        ],
+        [
+          -262.0,
+          -5.2,
+          -20.0
+        ],
+        [
+          -275.0,
+          -20.0,
+          -120.0
+        ],
+        [
+          -262.0,
+          -60.0,
+          -215.0
+        ],
+        [
+          -200.0,
+          -95.0,
+          -268.3
+        ],
+        [
+          -147.0,
+          -92.0,
+          -246.3
+        ],
+        [
+          -147.0,
+          -92.0,
+          -220.0
+        ]
+      ],
+      "colour": 902
+    },
+    "A-in": {
+      "plugs": [
+        125,
+        126
+      ],
+      "moves": [
+        [
+          0.0,
+          0.0,
+          -46.0
+        ],
+        [
+          0.0,
+          0.0,
+          46.0
+        ]
+      ],
+      "cm": 35,
+      "points": [
+        [
+          69.0,
+          -90.0,
+          -120.0
+        ],
+        [
+          69.0,
+          -90.0,
+          -139.0
+        ],
+        [
+          100.0,
+          -85.0,
+          -157.2
+        ],
+        [
+          148.0,
+          -70.0,
+          -99.8
+        ],
+        [
+          155.0,
+          -55.0,
+          40.0
+        ],
+        [
+          130.0,
+          -55.0,
+          180.0
+        ],
+        [
+          60.0,
+          -55.0,
+          235.0
+        ],
+        [
+          -40.0,
+          -60.0,
+          235.0
+        ],
+        [
+          -130.0,
+          -80.0,
+          214.3
+        ],
+        [
+          -147.0,
+          -92.0,
+          179.0
+        ],
+        [
+          -147.0,
+          -92.0,
+          160.0
+        ]
+      ],
+      "colour": 904
+    },
+    "4-in": {
+      "plugs": [
+        127,
+        128
+      ],
+      "moves": [
+        [
+          0.0,
+          0.0,
+          -46.0
+        ],
+        [
+          0.0,
+          0.0,
+          -46.0
+        ]
+      ],
+      "cm": 50,
+      "points": [
+        [
+          10.0,
+          -284.0,
+          110.0
+        ],
+        [
+          10.0,
+          -284.0,
+          91.0
+        ],
+        [
+          8.0,
+          -340.0,
+          -0.7
+        ],
+        [
+          0.0,
+          -420.0,
+          -150.0
+        ],
+        [
+          -8.0,
+          -410.0,
+          -340.0
+        ],
+        [
+          -18.0,
+          -280.0,
+          -480.0
+        ],
+        [
+          -28.0,
+          -140.0,
+          -430.0
+        ],
+        [
+          -33.0,
+          -92.0,
+          -304.6
+        ],
+        [
+          -33.0,
+          -92.0,
+          -220.0
+        ]
       ],
       "colour": 907
     }
   },
-  "source": "model.ldr",
+  "routeEnds": {
+    "4-left": "1 0 9.9876 -283.991 169.962 -0.5 0 0.866 0 1 0 -0.866 0 -0.5 933c01.dat",
+    "4-right": "1 0 9.9732 -283.991 170.03 -0.5 0 -0.866 0 1 0 0.866 0 -0.5 933c01.dat",
+    "A-apart": "1 0 285 -8 240 1 0 0 0 -1 0 0 0 -1 933c01.dat"
+  },
   "steps": [
     {
       "id": "fit-21",
@@ -368,18 +1058,6 @@
         -0.7,
         1.4
       ],
-      "pull": [
-        [
-          [
-            22
-          ],
-          [
-            -90.0,
-            0.0,
-            0.0
-          ]
-        ]
-      ],
       "text": [
         [
           "Slide the 3L beam between the mounting ears."
@@ -392,6 +1070,25 @@
         ],
         [
           "Schiebe den 3L-Balken zwischen die Laschen."
+        ]
+      ],
+      "slide": [
+        [
+          [
+            22
+          ],
+          [
+            -90,
+            0,
+            0
+          ],
+          [
+            [
+              0,
+              -90,
+              10
+            ]
+          ]
         ]
       ]
     },
@@ -742,16 +1439,20 @@
       "pull": [],
       "text": [
         [
-          "Match the coloured parts to the picture."
+          "Now build the top bar.",
+          "Start with this black 7L beam."
         ],
         [
-          "Legg de fargede delene som vist."
+          "Nå bygger du toppbjelken.",
+          "Begynn med denne svarte 7L-bjelken."
         ],
         [
-          "Расположите цветные детали по рисунку."
+          "Теперь соберите верхнюю планку.",
+          "Начните с этой чёрной балки 7L."
         ],
         [
-          "Lege die farbigen Teile wie im Bild an."
+          "Jetzt baust du die obere Leiste.",
+          "Beginne mit diesem schwarzen 7L-Balken."
         ]
       ],
       "only": []
@@ -1317,16 +2018,20 @@
       ],
       "text": [
         [
-          "Insert the short ends into the EV3. Leave 2L out."
+          "Push the short ends into the EV3.",
+          "The long ends stay outside."
         ],
         [
-          "Sett de korte endene i EV3. La 2L stikke ut."
+          "Trykk de korte endene inn i EV3.",
+          "De lange endene blir stående utenfor."
         ],
         [
-          "Вставьте короткие концы в EV3. Оставьте 2L."
+          "Вставьте короткие концы в EV3.",
+          "Длинные концы остаются снаружи."
         ],
         [
-          "Stecke die kurzen Enden in den EV3. Lass 2L herausragen."
+          "Stecke die kurzen Enden in den EV3.",
+          "Die langen Enden bleiben draußen."
         ]
       ],
       "only": [
@@ -1430,8 +2135,8 @@
         16
       ],
       "eye": [
-        -1.0,
-        -0.7,
+        -0.4,
+        -0.6,
         1.4
       ],
       "pull": [
@@ -1440,9 +2145,9 @@
             16
           ],
           [
-            -90.0,
-            0.0,
-            0.0
+            -130,
+            0,
+            0
           ]
         ]
       ],
@@ -1528,16 +2233,20 @@
       ],
       "text": [
         [
-          "Insert the short ends into the EV3. Leave 2L out."
+          "Push the short ends into the EV3.",
+          "The long ends stay outside."
         ],
         [
-          "Sett de korte endene i EV3. La 2L stikke ut."
+          "Trykk de korte endene inn i EV3.",
+          "De lange endene blir stående utenfor."
         ],
         [
-          "Вставьте короткие концы в EV3. Оставьте 2L."
+          "Вставьте короткие концы в EV3.",
+          "Длинные концы остаются снаружи."
         ],
         [
-          "Stecke die kurzen Enden in den EV3. Lass 2L herausragen."
+          "Stecke die kurzen Enden in den EV3.",
+          "Die langen Enden bleiben draußen."
         ]
       ],
       "only": [
@@ -2392,16 +3101,20 @@
       "pull": [],
       "text": [
         [
-          "Match the coloured parts to the picture."
+          "Now build the spacer for the head.",
+          "Start with this black 3L beam."
         ],
         [
-          "Legg de fargede delene som vist."
+          "Nå bygger du avstandsstykket til hodet.",
+          "Begynn med denne svarte 3L-bjelken."
         ],
         [
-          "Расположите цветные детали по рисунку."
+          "Теперь соберите проставку для головки.",
+          "Начните с этой чёрной балки 3L."
         ],
         [
-          "Lege die farbigen Teile wie im Bild an."
+          "Jetzt baust du das Zwischenstück für den Kopf.",
+          "Beginne mit diesem schwarzen 3L-Balken."
         ]
       ],
       "only": []
@@ -2870,36 +3583,48 @@
         79
       ],
       "eye": [
-        -1.0,
-        -0.7,
-        1.4
+        -1,
+        -0.6,
+        0.55
       ],
-      "pull": [
+      "text": [
+        [
+          "Hold the sensor against the grey frame, eyes to the front.",
+          "It is loose. Keep holding it until step 49."
+        ],
+        [
+          "Hold sensoren mot den grå rammen med øynene fram.",
+          "Den er løs. Hold den helt til trinn 49."
+        ],
+        [
+          "Приставьте датчик к серой раме глазами вперёд.",
+          "Он не закреплён. Держите его до шага 49."
+        ],
+        [
+          "Halte den Sensor an den grauen Rahmen, Augen nach vorne.",
+          "Er ist noch lose. Halte ihn bis Schritt 49 fest."
+        ]
+      ],
+      "slide": [
         [
           [
             79
           ],
           [
-            0.0,
-            0.0,
-            90.0
+            0,
+            0,
+            110
+          ],
+          [
+            [
+              10,
+              -330,
+              165
+            ]
           ]
         ]
       ],
-      "text": [
-        [
-          "Fit from the front."
-        ],
-        [
-          "Sett inn fra forsiden."
-        ],
-        [
-          "Вставьте спереди."
-        ],
-        [
-          "Von vorne einsetzen."
-        ]
-      ]
+      "over": true
     },
     {
       "id": "fit-78",
@@ -2908,19 +3633,44 @@
         83
       ],
       "eye": [
-        -1.0,
-        -0.7,
-        1.4
+        -1,
+        -1.1,
+        0.8
       ],
-      "pull": [
+      "text": [
+        [
+          "Put a black beam on each side of the middle ear of the sensor.",
+          "They are loose too. Line up all the holes."
+        ],
+        [
+          "Sett en svart bjelke på hver side av det midterste festet på sensoren.",
+          "De er også løse. Rett inn alle hullene."
+        ],
+        [
+          "Приставьте чёрные балки по обе стороны от среднего ушка датчика.",
+          "Они тоже не закреплены. Совместите все отверстия."
+        ],
+        [
+          "Setze links und rechts neben die mittlere Lasche des Sensors je einen schwarzen Balken.",
+          "Auch sie sind lose. Richte alle Löcher aus."
+        ]
+      ],
+      "slide": [
         [
           [
             78
           ],
           [
-            0.0,
-            0.0,
-            90.0
+            0,
+            0,
+            110
+          ],
+          [
+            [
+              30,
+              -330,
+              161
+            ]
           ]
         ],
         [
@@ -2928,26 +3678,20 @@
             83
           ],
           [
-            0.0,
-            0.0,
-            90.0
+            0,
+            0,
+            110
+          ],
+          [
+            [
+              -10,
+              -330,
+              161
+            ]
           ]
         ]
       ],
-      "text": [
-        [
-          "Fit from the front."
-        ],
-        [
-          "Sett inn fra forsiden."
-        ],
-        [
-          "Вставьте спереди."
-        ],
-        [
-          "Von vorne einsetzen."
-        ]
-      ]
+      "over": true
     },
     {
       "id": "fit-107",
@@ -2973,16 +3717,24 @@
       ],
       "text": [
         [
-          "Fit from the left."
+          "Push the axle through all five holes.",
+          "The same length sticks out on both sides.",
+          "Now the axle holds the sensor."
         ],
         [
-          "Sett inn fra venstre."
+          "Skyv akslingen gjennom alle fem hullene.",
+          "Den stikker like langt ut på begge sider.",
+          "Nå holder akslingen sensoren."
         ],
         [
-          "Вставьте слева."
+          "Проденьте ось через все пять отверстий.",
+          "Она выступает одинаково с обеих сторон.",
+          "Теперь датчик держится на оси."
         ],
         [
-          "Von links einsetzen."
+          "Schiebe die Achse durch alle fünf Löcher.",
+          "Sie steht auf beiden Seiten gleich weit heraus.",
+          "Jetzt hält die Achse den Sensor."
         ]
       ],
       "detail": {
@@ -3012,19 +3764,44 @@
         114
       ],
       "eye": [
-        -1.0,
-        -0.7,
-        1.4
+        -1,
+        -1.1,
+        0.8
       ],
-      "pull": [
+      "text": [
+        [
+          "Hold the two red bushes between the beams.",
+          "They are loose until the next axle goes through."
+        ],
+        [
+          "Hold de to røde bøssingene mellom bjelkene.",
+          "De er løse til neste aksling går gjennom."
+        ],
+        [
+          "Держите две красные втулки между балками.",
+          "Они не закреплены, пока не вставлена следующая ось."
+        ],
+        [
+          "Halte die zwei roten Buchsen zwischen die Balken.",
+          "Sie sind lose, bis die nächste Achse hindurchgeht."
+        ]
+      ],
+      "slide": [
         [
           [
             113
           ],
           [
-            0.0,
-            0.0,
-            90.0
+            0,
+            0,
+            90
+          ],
+          [
+            [
+              -30,
+              -330,
+              201
+            ]
           ]
         ],
         [
@@ -3032,26 +3809,20 @@
             114
           ],
           [
-            0.0,
-            0.0,
-            90.0
+            0,
+            0,
+            90
+          ],
+          [
+            [
+              50,
+              -330,
+              201
+            ]
           ]
         ]
       ],
-      "text": [
-        [
-          "Fit from the front."
-        ],
-        [
-          "Sett inn fra forsiden."
-        ],
-        [
-          "Вставьте спереди."
-        ],
-        [
-          "Von vorne einsetzen."
-        ]
-      ]
+      "over": true
     },
     {
       "id": "fit-108",
@@ -3077,16 +3848,20 @@
       ],
       "text": [
         [
-          "Fit from the left."
+          "Push the second axle through the beams, the bushes and the sensor.",
+          "Both axles can still slide until step 53."
         ],
         [
-          "Sett inn fra venstre."
+          "Skyv den andre akslingen gjennom bjelkene, bøssingene og sensoren.",
+          "Begge akslingene kan ennå gli fram til trinn 53."
         ],
         [
-          "Вставьте слева."
+          "Проденьте вторую ось через балки, втулки и датчик.",
+          "До шага 53 обе оси ещё могут сдвинуться."
         ],
         [
-          "Von links einsetzen."
+          "Schiebe die zweite Achse durch Balken, Buchsen und Sensor.",
+          "Beide Achsen können bis Schritt 53 noch verrutschen."
         ]
       ],
       "detail": {
@@ -3145,16 +3920,20 @@
       ],
       "text": [
         [
-          "Fit from the left."
+          "Push a half bush onto each axle end.",
+          "Hold the other ends so that the axles stay in the middle."
         ],
         [
-          "Sett inn fra venstre."
+          "Skyv en halv bøssing inn på hver akselende.",
+          "Hold imot på den andre siden så akslingene blir i midten."
         ],
         [
-          "Вставьте слева."
+          "Наденьте на концы осей по половинной втулке.",
+          "Придерживайте оси с другой стороны, чтобы они не сдвинулись."
         ],
         [
-          "Von links einsetzen."
+          "Schiebe auf jedes Achsende eine halbe Buchse.",
+          "Halte auf der anderen Seite dagegen, damit die Achsen in der Mitte bleiben."
         ]
       ],
       "detail": {
@@ -3214,16 +3993,20 @@
       ],
       "text": [
         [
-          "Fit from the right."
+          "Push the last two half bushes on.",
+          "Now nothing in the head can slip out."
         ],
         [
-          "Sett inn fra høyre."
+          "Skyv på de to siste halve bøssingene.",
+          "Nå kan ingenting i hodet gli ut."
         ],
         [
-          "Вставьте справа."
+          "Наденьте две последние половинные втулки.",
+          "Теперь детали головки не выпадут."
         ],
         [
-          "Von rechts einsetzen."
+          "Schiebe die letzten zwei halben Buchsen auf.",
+          "Jetzt kann im Kopf nichts mehr herausrutschen."
         ]
       ],
       "detail": {
@@ -3251,29 +4034,39 @@
     },
     {
       "id": "lead-2",
-      "refs": [],
-      "eye": [
-        -1.0,
-        -0.7,
-        1.4
+      "refs": [
+        121,
+        122
       ],
-      "pull": [],
+      "eye": [
+        -0.8,
+        -0.75,
+        -1.1
+      ],
       "text": [
         [
-          "25 cm to 2. Keep the latch clear."
+          "25 cm · Touch sensor → 2",
+          "The socket of the sensor is underneath. Tip the robot a little.",
+          "Push every plug in until it clicks."
         ],
         [
-          "25 cm til 2. Hold låsefliken fri."
+          "25 cm · Trykksensor → 2",
+          "Kontakten på sensoren er på undersiden. Vipp roboten litt.",
+          "Skyv hver plugg inn til den klikker."
         ],
         [
-          "Кабель 25 см в порт 2. Оставьте доступ к защёлке."
+          "25 см · Датчик касания → 2",
+          "Разъём датчика находится снизу. Немного наклоните робота.",
+          "Вставляйте каждый штекер до щелчка."
         ],
         [
-          "25 cm an 2. Lass die Rastnase frei."
+          "25 cm · Berührungssensor → 2",
+          "Die Buchse am Sensor ist unten. Kippe den Roboter etwas.",
+          "Schiebe jeden Stecker hinein, bis er klickt."
         ]
       ],
       "routes": [
-        "2"
+        "2-in"
       ],
       "fixedRoutes": [],
       "cables": {
@@ -3284,69 +4077,171 @@
         "Kabler",
         "Кабели",
         "Kabel"
+      ],
+      "slide": [
+        [
+          [
+            121
+          ],
+          [
+            0.0,
+            46.0,
+            0.0
+          ],
+          [
+            [
+              -210.0,
+              -72.0,
+              -154.0
+            ]
+          ]
+        ],
+        [
+          [
+            122
+          ],
+          [
+            0.0,
+            0.0,
+            -46.0
+          ],
+          [
+            [
+              -109.0,
+              -90.0,
+              -158.0
+            ]
+          ]
+        ]
+      ],
+      "second": [
+        -1,
+        0.75,
+        -0.45
       ]
     },
     {
       "id": "lead-1",
-      "refs": [],
-      "eye": [
-        -1.0,
-        -0.7,
-        1.4
+      "refs": [
+        123,
+        124
       ],
-      "pull": [],
+      "eye": [
+        -1,
+        -0.75,
+        -0.8
+      ],
       "text": [
         [
-          "25 cm to 1. Keep the latch clear."
+          "25 cm · Colour sensor → 1",
+          "This socket is underneath too.",
+          "Lead the cable around the outside of the touch sensor."
         ],
         [
-          "25 cm til 1. Hold låsefliken fri."
+          "25 cm · Fargesensor → 1",
+          "Denne kontakten er også på undersiden.",
+          "Før kabelen rundt utsiden av trykksensoren."
         ],
         [
-          "Кабель 25 см в порт 1. Оставьте доступ к защёлке."
+          "25 см · Датчик цвета → 1",
+          "Этот разъём тоже снизу.",
+          "Проведите кабель снаружи вокруг датчика касания."
         ],
         [
-          "25 cm an 1. Lass die Rastnase frei."
+          "25 cm · Farbsensor → 1",
+          "Auch diese Buchse ist unten.",
+          "Führe das Kabel außen um den Berührungssensor herum."
         ]
       ],
       "routes": [
         "2",
-        "1"
+        "1-in"
       ],
       "fixedRoutes": [
         "2"
       ],
       "cables": {
         "11145": 1
-      }
+      },
+      "slide": [
+        [
+          [
+            123
+          ],
+          [
+            0.0,
+            46.0,
+            0.0
+          ],
+          [
+            [
+              -210.0,
+              -72.0,
+              94.0
+            ]
+          ]
+        ],
+        [
+          [
+            124
+          ],
+          [
+            0.0,
+            0.0,
+            -46.0
+          ],
+          [
+            [
+              -147.0,
+              -90.0,
+              -158.0
+            ]
+          ]
+        ]
+      ],
+      "second": [
+        -1,
+        0.75,
+        0.45
+      ]
     },
     {
       "id": "lead-a",
-      "refs": [],
+      "refs": [
+        125,
+        126
+      ],
       "eye": [
         -1.0,
         -0.7,
         1.4
       ],
-      "pull": [],
       "text": [
         [
-          "35 cm to A. Keep the latch clear."
+          "35 cm · Motor → A",
+          "Start at the back of the motor. Go along its right side and around its front.",
+          "Keep the cable low, clear of the screen and the head."
         ],
         [
-          "35 cm til A. Hold låsefliken fri."
+          "35 cm · Motor → A",
+          "Start bak på motoren. Gå langs høyre side og rundt foran.",
+          "Hold kabelen lavt, unna skjermen og hodet."
         ],
         [
-          "Кабель 35 см в порт A. Оставьте доступ к защёлке."
+          "35 см · Мотор → A",
+          "Начните сзади мотора. Проведите кабель вдоль его правого бока и вокруг передней стороны.",
+          "Ведите кабель низко, не закрывая экран и не задевая головку."
         ],
         [
-          "35 cm an A. Lass die Rastnase frei."
+          "35 cm · Motor → A",
+          "Beginne hinten am Motor. Führe das Kabel rechts am Motor entlang und vorne herum.",
+          "Halte das Kabel niedrig, weg von Display und Kopf."
         ]
       ],
       "routes": [
         "2",
         "1",
-        "A"
+        "A-in"
       ],
       "fixedRoutes": [
         "2",
@@ -3354,36 +4249,87 @@
       ],
       "cables": {
         "11146": 1
-      }
+      },
+      "slide": [
+        [
+          [
+            125
+          ],
+          [
+            0.0,
+            0.0,
+            -46.0
+          ],
+          [
+            [
+              67.0,
+              -90.0,
+              -58.0
+            ]
+          ]
+        ],
+        [
+          [
+            126
+          ],
+          [
+            0.0,
+            0.0,
+            46.0
+          ],
+          [
+            [
+              -147.0,
+              -90.0,
+              98.0
+            ]
+          ]
+        ]
+      ],
+      "second": [
+        1,
+        -0.6,
+        -0.9
+      ]
     },
     {
       "id": "lead-4",
-      "refs": [],
-      "eye": [
-        -1.0,
-        -0.7,
-        1.4
+      "refs": [
+        127,
+        128
       ],
-      "pull": [],
+      "eye": [
+        -0.5,
+        -0.75,
+        -1.1
+      ],
       "text": [
         [
-          "50 cm → 4. Centre the head. Leave a tall loop behind it. Check both limits by hand."
+          "50 cm · Ultrasonic sensor → 4",
+          "Turn the head so that the sensor looks straight ahead.",
+          "Let the cable stand in a high loop behind the head."
         ],
         [
-          "50 cm → 4. Still hodet i midten. La kabelen gå i en høy bue bak. Prøv begge ytterstillingene for hånd."
+          "50 cm · Ultralydsensor → 4",
+          "Drei hodet så sensoren ser rett fram.",
+          "La kabelen stå i en høy bue bak hodet."
         ],
         [
-          "50 см → 4. Поставьте головку в центр. Оставьте сзади высокую петлю. Проверьте оба края вручную."
+          "50 см · Ультразвуковой датчик → 4",
+          "Поверните головку так, чтобы датчик смотрел прямо вперёд.",
+          "Пусть кабель стоит высокой петлёй за головкой."
         ],
         [
-          "50 cm → 4. Kopf zentrieren. Kabel in hohem Bogen nach hinten legen. Beide Endlagen von Hand prüfen."
+          "50 cm · Ultraschallsensor → 4",
+          "Drehe den Kopf, bis der Sensor geradeaus schaut.",
+          "Lass das Kabel in einem hohen Bogen hinter dem Kopf stehen."
         ]
       ],
       "routes": [
         "2",
         "1",
         "A",
-        "4"
+        "4-in"
       ],
       "fixedRoutes": [
         "2",
@@ -3392,7 +4338,533 @@
       ],
       "cables": {
         "11147": 1
-      }
+      },
+      "slide": [
+        [
+          [
+            127
+          ],
+          [
+            0.0,
+            0.0,
+            -46.0
+          ],
+          [
+            [
+              10.0,
+              -286.0,
+              172.0
+            ]
+          ]
+        ],
+        [
+          [
+            128
+          ],
+          [
+            0.0,
+            0.0,
+            -46.0
+          ],
+          [
+            [
+              -33.0,
+              -90.0,
+              -158.0
+            ]
+          ]
+        ]
+      ],
+      "second": [
+        0.55,
+        -0.45,
+        -1.2
+      ]
+    },
+    {
+      "id": "limits",
+      "refs": [],
+      "text": [
+        [
+          "Keep the EV3 off. Turn the head slowly by hand to both sides, as in the pictures.",
+          "The cable must stay loose and must not catch anywhere.",
+          "Turn the head back to the middle."
+        ],
+        [
+          "Ha EV3 avslått. Drei hodet sakte for hånd til begge sider, som på bildene.",
+          "Kabelen skal være slakk og ikke henge seg fast.",
+          "Drei hodet tilbake til midten."
+        ],
+        [
+          "EV3 должен быть выключен. Медленно поверните головку рукой в обе стороны, как на рисунках.",
+          "Кабель не должен натягиваться и за что-нибудь цепляться.",
+          "Верните головку в середину."
+        ],
+        [
+          "Lass den EV3 aus. Drehe den Kopf langsam von Hand zu beiden Seiten, wie auf den Bildern.",
+          "Das Kabel muss locker bleiben und darf nirgends hängen bleiben.",
+          "Drehe den Kopf zurück in die Mitte."
+        ]
+      ],
+      "eye": [
+        -0.35,
+        -0.8,
+        -1.1
+      ],
+      "routes": [
+        "2",
+        "1",
+        "A"
+      ],
+      "fixedRoutes": [
+        "2",
+        "1",
+        "A"
+      ]
+    },
+    {
+      "id": "release-a",
+      "refs": [],
+      "text": [
+        [
+          "Only for AA batteries. The rechargeable battery is charged in the finished robot.",
+          "Switch the EV3 off. Press the catch at port A and pull out the plug.",
+          "The other three cables stay in."
+        ],
+        [
+          "Bare for AA-batterier. Det oppladbare batteriet lades i den ferdige roboten.",
+          "Slå av EV3. Trykk inn låsen ved port A og trekk ut pluggen.",
+          "De tre andre kablene blir sittende."
+        ],
+        [
+          "Только для батареек AA. Аккумулятор заряжается в собранном роботе.",
+          "Выключите EV3. Нажмите на защёлку у порта A и выньте штекер.",
+          "Остальные три кабеля не отключайте."
+        ],
+        [
+          "Nur für AA-Batterien. Der Akku wird im fertigen Roboter geladen.",
+          "Schalte den EV3 aus. Drücke die Rastnase an Anschluss A und ziehe den Stecker heraus.",
+          "Die anderen drei Kabel bleiben stecken."
+        ]
+      ],
+      "eye": [
+        -1,
+        -0.8,
+        1.2
+      ],
+      "optional": 1,
+      "off": [
+        [
+          [
+            126
+          ],
+          [
+            0,
+            0,
+            70
+          ],
+          [
+            [
+              -147,
+              -112,
+              130
+            ]
+          ]
+        ]
+      ],
+      "routes": [
+        "2",
+        "1",
+        "4",
+        "A-out"
+      ],
+      "fixedRoutes": [
+        "2",
+        "1",
+        "4"
+      ],
+      "chapter": [
+        "Change the batteries",
+        "Bytt batterier",
+        "Замена батареек",
+        "Batterien wechseln"
+      ]
+    },
+    {
+      "id": "part-halves",
+      "refs": [],
+      "text": [
+        [
+          "Hold the EV3. Pull the motor half straight off to the side.",
+          "It comes off two blue axle ends at the top and two black pins at the bottom.",
+          "Cable 4 is long enough and stays in."
+        ],
+        [
+          "Hold EV3. Trekk motordelen rett ut til siden.",
+          "Den løsner fra to blå akselender øverst og to svarte pinner nederst.",
+          "Kabel 4 er lang nok og blir sittende."
+        ],
+        [
+          "Держите EV3. Снимите половину с мотором прямо в сторону.",
+          "Она сойдёт с двух синих концов осей вверху и двух чёрных штифтов внизу.",
+          "Кабель 4 достаточно длинный, не отключайте его."
+        ],
+        [
+          "Halte den EV3 fest. Ziehe die Motorhälfte gerade zur Seite ab.",
+          "Sie löst sich oben von zwei blauen Achsenden und unten von zwei schwarzen Stiften.",
+          "Kabel 4 ist lang genug und bleibt stecken."
+        ]
+      ],
+      "eye": [
+        0.3,
+        -0.9,
+        1.4
+      ],
+      "optional": 1,
+      "off": [
+        [
+          [
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            43,
+            44,
+            45,
+            42,
+            31,
+            32,
+            35,
+            34,
+            33,
+            28,
+            29,
+            30,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            57,
+            58,
+            59,
+            56,
+            103,
+            104,
+            105,
+            106,
+            101,
+            102,
+            79,
+            78,
+            83,
+            107,
+            113,
+            114,
+            108,
+            109,
+            111,
+            110,
+            112,
+            125,
+            127
+          ],
+          [
+            130,
+            0,
+            0
+          ],
+          []
+        ]
+      ],
+      "routes": [
+        "2",
+        "1",
+        "A-apart",
+        "4-apart"
+      ],
+      "fixedRoutes": [
+        "2",
+        "1"
+      ],
+      "second": [
+        -0.25,
+        -1,
+        -1.1
+      ],
+      "arrows": [
+        [
+          [
+            20,
+            -110,
+            -70
+          ],
+          [
+            95,
+            -110,
+            -70
+          ]
+        ],
+        [
+          [
+            20,
+            -110,
+            -110
+          ],
+          [
+            95,
+            -110,
+            -110
+          ]
+        ],
+        [
+          [
+            20,
+            -10,
+            110
+          ],
+          [
+            95,
+            -10,
+            110
+          ]
+        ],
+        [
+          [
+            20,
+            -10,
+            150
+          ],
+          [
+            95,
+            -10,
+            150
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "frame-off",
+      "refs": [],
+      "text": [
+        [
+          "Lay the EV3 on its screen at the edge of the table. Both sensors hang over the edge.",
+          "Pull off the grey frame and the black beam.",
+          "Cable 4 is not drawn here."
+        ],
+        [
+          "Legg EV3 på skjermen ved bordkanten. Begge sensorene henger utenfor kanten.",
+          "Trekk av den grå rammen og den svarte bjelken.",
+          "Kabel 4 er ikke tegnet her."
+        ],
+        [
+          "Положите EV3 экраном вниз у края стола. Оба датчика свисают за край.",
+          "Снимите серую раму и чёрную балку.",
+          "Кабель 4 здесь не показан."
+        ],
+        [
+          "Lege den EV3 mit dem Display nach unten an die Tischkante. Beide Sensoren hängen über die Kante.",
+          "Ziehe den grauen Rahmen und den schwarzen Balken ab.",
+          "Kabel 4 ist hier nicht gezeichnet."
+        ]
+      ],
+      "eye": [
+        -0.9,
+        1.1,
+        1.2
+      ],
+      "optional": 1,
+      "flip": true,
+      "off": [
+        [
+          [
+            48,
+            46,
+            47
+          ],
+          [
+            0,
+            90,
+            0
+          ],
+          [
+            [
+              -30,
+              8,
+              90
+            ],
+            [
+              -70,
+              8,
+              90
+            ],
+            [
+              -110,
+              8,
+              90
+            ],
+            [
+              -150,
+              8,
+              90
+            ]
+          ]
+        ],
+        [
+          [
+            1
+          ],
+          [
+            0,
+            90,
+            0
+          ],
+          [
+            [
+              -30,
+              8,
+              -150
+            ],
+            [
+              -150,
+              8,
+              -150
+            ]
+          ]
+        ]
+      ],
+      "away": [
+        128
+      ],
+      "routes": [
+        "2",
+        "1"
+      ],
+      "fixedRoutes": [
+        "2",
+        "1"
+      ]
+    },
+    {
+      "id": "lid",
+      "refs": [],
+      "text": [
+        [
+          "Press in both catches. Lift off the battery lid.",
+          "Only the EV3 is drawn here."
+        ],
+        [
+          "Trykk inn begge låsene. Løft av batterilokket.",
+          "Her er bare EV3 tegnet."
+        ],
+        [
+          "Нажмите на обе защёлки. Снимите крышку батарейного отсека.",
+          "Здесь показан только EV3."
+        ],
+        [
+          "Drücke beide Rastnasen ein. Hebe den Batteriedeckel ab.",
+          "Hier ist nur der EV3 gezeichnet."
+        ]
+      ],
+      "eye": [
+        -1,
+        -0.8,
+        1.4
+      ],
+      "draw": [
+        12
+      ],
+      "optional": 1
+    },
+    {
+      "id": "remove-aa",
+      "refs": [],
+      "text": [
+        [
+          "Take out all six batteries."
+        ],
+        [
+          "Ta ut alle seks batteriene."
+        ],
+        [
+          "Выньте все шесть батареек."
+        ],
+        [
+          "Nimm alle sechs Batterien heraus."
+        ]
+      ],
+      "eye": [
+        -1,
+        -0.8,
+        1.4
+      ],
+      "draw": [
+        12
+      ],
+      "optional": 1
+    },
+    {
+      "id": "replace-aa",
+      "refs": [],
+      "text": [
+        [
+          "Put in six new batteries. Match + and − with the picture."
+        ],
+        [
+          "Sett inn seks nye batterier. Snu + og − som på bildet."
+        ],
+        [
+          "Вставьте шесть новых батареек. Соблюдайте + и −, как на рисунке."
+        ],
+        [
+          "Lege sechs neue Batterien ein. Achte auf + und − wie im Bild."
+        ]
+      ],
+      "eye": [
+        -1,
+        -0.8,
+        1.4
+      ],
+      "draw": [
+        12
+      ],
+      "optional": 1
+    },
+    {
+      "id": "close-lid",
+      "refs": [],
+      "text": [
+        [
+          "Click the lid shut.",
+          "Then everything goes back in reverse order: frame and beam, motor half, plug A."
+        ],
+        [
+          "Klikk lokket på plass.",
+          "Sett så alt tilbake i omvendt rekkefølge: ramme og bjelke, motordel, plugg A."
+        ],
+        [
+          "Закройте крышку до щелчка.",
+          "Затем соберите всё в обратном порядке: рама и балка, половина с мотором, штекер A."
+        ],
+        [
+          "Klicke den Deckel zu.",
+          "Dann kommt alles in umgekehrter Reihenfolge zurück: Rahmen und Balken, Motorhälfte, Stecker A."
+        ]
+      ],
+      "eye": [
+        -1,
+        -0.8,
+        1.4
+      ],
+      "draw": [
+        12
+      ],
+      "optional": 1
     }
   ]
 }

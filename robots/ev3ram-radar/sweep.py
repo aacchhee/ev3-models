@@ -8,7 +8,7 @@ HALT = 2
 
 @classroom
 def lesson(robot: ClassroomRobot):
-    # Align the head by hand with the lead slack before starting.
+    # Turn the head by hand so that the sensor looks straight ahead.
     robot.motor_stop(HEAD)
     robot.wait_button("center", "pressed")
     robot.wait_button("center", "released")
@@ -29,7 +29,7 @@ def lesson(robot: ClassroomRobot):
         if error < 0:
             sign = -1
         while running and sign * error > 2:
-            if robot.pressed(HALT) or robot.button_is("center") or abs(robot.degrees(HEAD)) > 68 or robot.timer() - start > 0.95:
+            if robot.pressed(HALT) or robot.button_is("center") or abs(robot.degrees(HEAD)) > 68 or robot.timer() - start > 2:
                 running = False
             else:
                 robot.motor_power(HEAD, 14 * sign)
@@ -44,14 +44,16 @@ def lesson(robot: ClassroomRobot):
             cm = robot.distance(RANGE, "cm")
             if cm >= 3 and cm < 250:
                 radius = min(110, cm)
-                x = 89 + radius * robot.math("sin", angle) * 0.85
-                y = 124 - radius * robot.math("cos", angle)
+                # Plus degrees turn the head to your left.
+                x = round(89 - radius * robot.math("sin", angle) * 0.85)
+                y = round(124 - radius * robot.math("cos", angle))
                 robot.line(89, 124, x, y)
         index = index + 1
     robot.motor_stop(HEAD)
     if not running:
         robot.write("Recenter", 1)
-    robot.wait(3)
+    # Time to look at the picture.
+    robot.wait(10)
 
 
 if __name__ == "__main__":
