@@ -3,7 +3,7 @@
 from examples.community import rover_lesson
 from models import Ev3rstorm, Explor3r, Gripp3r, R3ptar, Spik3r
 from robot import brick_lesson, command
-from robotsquare import Dinor3x, Ev3d4
+from robotsquare import Dinor3x
 
 
 def tracks(robot):
@@ -37,7 +37,7 @@ claw = rover_lesson("track3r-claw", tracks, max_iterations=10)
 spinner = rover_lesson("track3r-spinner", tracks, max_iterations=10)
 hammer = rover_lesson("track3r-hammer", tracks, max_iterations=10)
 ball = rover_lesson("track3r-ball", tracks, max_iterations=10)
-droid = brick_lesson(tracks, robot=Ev3d4, max_iterations=10)
+droid = rover_lesson("ev3d4", tracks, max_iterations=10)
 
 
 @brick_lesson(robot=Explor3r, max_iterations=12)

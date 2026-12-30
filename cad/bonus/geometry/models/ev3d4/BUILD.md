@@ -2618,43 +2618,43 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 [PDF 104](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=104)
 
-**EN** · The close-up hides the head. Release the latches on A, B and C. Pull the motor plugs out of the EV3 and lay them to the sides.
+**EN** · Lay the robot on its back. Hold the frame and pull the EV3 about three studs straight off the six black pins. Cables A, B and C stay plugged in and the pins stay in the frame.
 
-**NB** · Nærbildet skjuler hodet. Trykk på låsetappene på A, B og C. Trekk motorpluggene ut av EV3 og legg dem til siden.
+**NB** · Legg roboten på ryggen. Hold i rammen og trekk EV3 omtrent tre knotter rett ut fra de seks svarte pinnene. Kablene A, B og C blir sittende i EV3 og pinnene i rammen.
 
-**RU** · На крупном плане голова скрыта. Нажмите на защёлки штекеров A, B и C. Выньте их из блока EV3 и отведите в стороны.
+**RU** · Положите робота на спину. Придерживая раму, снимите блок EV3 прямо с шести чёрных штифтов и отведите его примерно на три шага. Кабели A, B и C остаются подключёнными, а штифты остаются в раме.
 
-**DE** · Die Nahansicht blendet den Kopf aus. Drücke die Laschen an A, B und C. Ziehe die Motorstecker aus dem EV3 und lege sie zur Seite.
+**DE** · Lege den Roboter auf den Rücken. Halte den Rahmen fest und ziehe den EV3 etwa drei Noppen gerade von den sechs schwarzen Stiften ab. Die Kabel A, B und C bleiben eingesteckt und die Stifte im Rahmen.
 
 ![EV3D4 · 166](steps/ev3d4-166.png)
-
-![EV3D4 · 166a](steps/ev3d4-166a.png)
 
 ## 167 / 168
 
 [PDF 104](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=104)
 
-**EN** · Lay the robot on its back. Hold the frame and lift the EV3 straight off the six black pins. Leave the pins in the frame.
+**EN** · Hold the EV3 in front of the robot. Press the latches on A, B and C and pull out the three motor plugs.
 
-**NB** · Legg roboten på ryggen. Hold i rammen og løft EV3-en rett av de seks svarte pinnene. La pinnene sitte i rammen.
+**NB** · Hold EV3 foran roboten. Trykk på låsetappene på A, B og C, og trekk ut de tre motorpluggene.
 
-**RU** · Положите робота на спину. Придерживая раму, снимите блок EV3 прямо с шести чёрных штифтов. Оставьте штифты в раме.
+**RU** · Держите блок EV3 перед роботом. Нажмите на защёлки штекеров A, B и C и выньте все три из блока.
 
-**DE** · Lege den Roboter auf den Rücken. Halte den Rahmen fest und ziehe den EV3 gerade von den sechs schwarzen Stiften ab. Lass die Stifte im Rahmen.
+**DE** · Halte den EV3 vor den Roboter. Drücke die Laschen an A, B und C und ziehe die drei Motorstecker heraus.
 
 ![EV3D4 · 167](steps/ev3d4-167.png)
+
+![EV3D4 · 167a](steps/ev3d4-167a.png)
 
 ## 168 / 168
 
 [PDF 104](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=104)
 
-**EN** · For AA cells, open the lid and replace all six. Snap the lid shut. Refit the EV3 and cables as in steps 89, 90 and 127.
+**EN** · For AA cells, open the lid, replace all six and snap it shut. Plug in A, B and C as in step 90, then press the EV3 onto its six pins. Plug in 1, 3 and 4 last, as in step 127.
 
-**NB** · Bruker du AA-batterier, åpner du lokket og bytter alle seks. Lukk lokket. Sett EV3 og kablene på igjen som i trinn 89, 90 og 127.
+**NB** · Bruker du AA-batterier, åpner du lokket, bytter alle seks og lukker det igjen. Koble til A, B og C som i trinn 90, og trykk så EV3 på de seks pinnene. Koble til 1, 3 og 4 til slutt, som i trinn 127.
 
-**RU** · Если у вас батарейки AA, откройте крышку и замените все шесть. Закройте крышку. Верните EV3 и кабели на место по шагам 89, 90 и 127.
+**RU** · Если у вас батарейки AA, откройте крышку, замените все шесть и закройте её. Подключите A, B и C, как в шаге 90, а затем наденьте блок EV3 на шесть штифтов. Последними подключите 1, 3 и 4, как в шаге 127.
 
-**DE** · Für AA-Batterien öffnest du den Deckel und tauschst alle sechs aus. Schließe den Deckel. Setze den EV3 und die Kabel wie in den Schritten 89, 90 und 127 ein.
+**DE** · Für AA-Batterien öffnest du den Deckel, tauschst alle sechs aus und schließt ihn wieder. Stecke A, B und C wie in Schritt 90 ein und drücke den EV3 dann auf die sechs Stifte. Stecke zuletzt 1, 3 und 4 ein, wie in Schritt 127.
 
 ![EV3D4 · 168](steps/ev3d4-168.png)
 

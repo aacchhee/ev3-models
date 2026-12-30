@@ -66,7 +66,9 @@ class Dinor3x(Robot):
         self.motor("A", degrees=45, speed=-15)
 
 
-class Ev3d4(Robot):
+class Ev3d4(FrontFirst):
+    """The display and the sensors are the front. C drives the left wheel by calculation."""
+
     def __init__(self):
         super().__init__("CB")
 

@@ -36,7 +36,7 @@ centered mechanisms. Motor release does not hold a suspended load.
 | [EV3MEG](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf) · Martijn Boogaarts | `ev3meg` · C+B wheels, 3 color, 4 IR | Follow a light boundary at target 45. Stop at proximity 25 or lower. The log includes the proposed turn even on the last, inhibited sample. |
 | [KRAZ3](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf) · Marc-André Bazergui | `kraz3` · C+B tracks, A wag, 1 touch, 3 color, 4 IR | Red or touch inhibits key 5 travel and key 9 wag. Key 5 drives forward, toward the display side and the infrared sensor. By calculation forward power is negative. |
 
-On `robodoz3r`, `bobb3e` and `kraz3` a positive speed drives the end with the infrared
+On `robodoz3r`, `bobb3e`, `kraz3` and `ev3d4` a positive speed drives the end with the infrared
 sensor first in `go()`, `move()`, `drive_straight()`, `remote_step()` and the `drive_until`
 commands. Plain `drive()` and `motors()` keep the motors' own direction, so forward is
 negative there.

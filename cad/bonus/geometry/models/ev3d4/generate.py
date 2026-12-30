@@ -77,13 +77,13 @@ def charging_view():
             for port, _, _, arrows, tags, _ in leads:
                 if not arrows:
                     continue
-                end = "brick" if n in (90, 127, 165, 166) else "device"
+                end = "brick" if n in (90, 127, 165, 167) else "device"
                 pose = self.seat(rows[self.table[port][end]], port if end == "brick" else None)
                 axis = pose[:3, 2]
                 side = pose[:3, 1] * (-21 if end == "brick" else 21)
                 if n in (48, 74):
                     side = np.array([21 if port == "B" else -21, 0., 0.])
-                elif n in (90, 166) and eye is not None and abs(eye[0]) < .4:
+                elif n in (90, 167) and eye is not None and abs(eye[0]) < .4:
                     side = 21 * pose[:3, 1] + np.array([14., 0., 0.])
                 base = pose[:3, 3] + side
                 arrow = [(base + axis * offset).tolist() for offset in (40, 3)]

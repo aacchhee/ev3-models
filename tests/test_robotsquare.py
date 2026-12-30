@@ -70,14 +70,14 @@ class BonusBuilds(TestCase):
     def test_forward_is_toward_the_infrared_sensor(self):
         """A large motor turns its hub about its own -x axis. LDraw's y points down."""
         # BOBB3E has one pair of gears between motor and track. Its left motor is B when you
-        # stand behind the screen, C is the left motor of the other two.
-        for name, meshes, left in (("bobb3e", 1, "B"), ("robodoz3r", 0, "C"), ("kraz3", 0, "C")):
+        # stand behind the screen, C is the left motor of the others.
+        for name, meshes, left in (("bobb3e", 1, "B"), ("robodoz3r", 0, "C"), ("kraz3", 0, "C"), ("ev3d4", 0, "C")):
             with self.subTest(robot=name):
                 rows = [line.split() for line in (CAD / name / "model.ldr").read_text(encoding="utf8").splitlines()]
                 def placed(part):
                     return [[float(v) for v in row[2:14]] for row in rows if row[:1] == ["1"] and row[14] == part]
                 (sensor,), motors = placed("95654.dat"), placed("95658.dat")
-                self.assertEqual(sorted(motor[0] for motor in motors), [-60, 60])
+                self.assertEqual(sorted(motor[0] for motor in motors), [-140, 140] if name == "ev3d4" else [-60, 60])
                 looks = -sensor[11]  # The lenses are on the -z side of the part.
                 for motor in motors:
                     rolls = motor[3] * (-1) ** meshes
