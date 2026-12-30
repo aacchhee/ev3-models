@@ -962,19 +962,23 @@
    "text": [
     [
      "Lay two white 15-hole beams side by side.",
-     "Push black pins into holes 5, 8 and 12 of each one, counted from the front."
+     "Push black pins into holes 5, 8 and 12 of each one, counted from the front.",
+     "The parts list covers both copies."
     ],
     [
      "Legg to hvite bjelker med 15 hull ved siden av hverandre.",
-     "Skyv svarte pinner inn i hull 5, 8 og 12 på hver av dem, regnet forfra."
+     "Skyv svarte pinner inn i hull 5, 8 og 12 på hver av dem, regnet forfra.",
+     "Delelisten gjelder begge til sammen."
     ],
     [
      "Положите рядом две белые балки на 15 отверстий.",
-     "В каждую вставьте чёрные штифты: в отверстия 5, 8 и 12, считая спереди."
+     "В каждую вставьте чёрные штифты: в отверстия 5, 8 и 12, считая спереди.",
+     "Детали указаны на обе сборки вместе."
     ],
     [
      "Lege zwei weiße 15-Loch-Balken nebeneinander.",
-     "Stecke in jeden schwarze Stifte: in die Löcher 5, 8 und 12, von vorn gezählt."
+     "Stecke in jeden schwarze Stifte: in die Löcher 5, 8 und 12, von vorn gezählt.",
+     "Die Teileliste gilt für beide zusammen."
     ]
    ]
   },
@@ -1647,22 +1651,22 @@
     [
      "The robot needs two equal feet. Build them side by side: do every step twice.",
      "Push two black pins into each long side of a grey 5 × 7 frame.",
-     "Use the first and the last of the three holes that face outwards."
+     "Use the first and the last of the three holes that face outwards. The parts list covers both copies."
     ],
     [
      "Roboten trenger to like føtter. Bygg dem ved siden av hverandre: Gjør hvert trinn to ganger.",
      "Skyv to svarte pinner inn i hver langside av en grå ramme på 5 × 7 hull.",
-     "Bruk det første og det siste av de tre hullene som vender utover."
+     "Bruk det første og det siste av de tre hullene som vender utover. Delelisten gjelder begge til sammen."
     ],
     [
      "Роботу нужны две одинаковые стопы. Собирайте их рядом: каждый шаг делайте дважды.",
      "В каждую длинную сторону серой рамы 5 × 7 вставьте два чёрных штифта.",
-     "Нужны первое и последнее из трёх отверстий, которые смотрят наружу."
+     "Нужны первое и последнее из трёх отверстий, которые смотрят наружу. Детали указаны на обе сборки вместе."
     ],
     [
      "Der Roboter braucht zwei gleiche Füße. Baue sie nebeneinander: Mache jeden Schritt zweimal.",
      "Stecke in jede lange Seite eines grauen Rahmens 5 × 7 zwei schwarze Stifte.",
-     "Nimm das erste und das letzte der drei Löcher, die nach außen zeigen."
+     "Nimm das erste und das letzte der drei Löcher, die nach außen zeigen. Die Teileliste gilt für beide zusammen."
     ]
    ]
   },
@@ -1789,7 +1793,8 @@
     0.346,
     -0.574,
     0.742
-   ]
+   ],
+   "secondWhole": true
   },
   {
    "id": "sole-three",
@@ -3097,19 +3102,23 @@
    "text": [
     [
      "Press a small grey wheel onto the black pin.",
-     "Do this on both legs."
+     "Do this on both legs.",
+     "Either face of the wheel can point out. Check that both wheels turn freely."
     ],
     [
      "Trykk et lite grått hjul på den svarte pinnen.",
-     "Gjør dette på begge beina."
+     "Gjør dette på begge beina.",
+     "Begge sider av hjulet kan vende ut. Sjekk at begge hjulene går fritt."
     ],
     [
      "Наденьте на чёрный штифт маленькое серое колесо.",
-     "Сделайте так на обеих ногах."
+     "Сделайте так на обеих ногах.",
+     "Колесо можно ставить любой стороной наружу. Оба колеса должны свободно вращаться."
     ],
     [
      "Drücke ein kleines graues Rad auf den schwarzen Stift.",
-     "Mache das an beiden Beinen."
+     "Mache das an beiden Beinen.",
+     "Beide Radseiten dürfen nach außen zeigen. Prüfe, ob beide Räder frei drehen."
     ]
    ],
    "second": [
@@ -3856,22 +3865,22 @@
     [
      "Slide the black pin with a hole across onto the axle, up to the straight connector.",
      "Turn it so that it points the same way as the round hole in the straight connector.",
-     "Do this on both bars. No such pin? Use a grey bush (3713). By calculation, the bar also holds with its two other black pins."
+     "On both bars use 15100 as shown, or replace both with grey bushes (3713). The detail shows the bush option."
     ],
     [
      "Skyv den svarte pinnen med tverrhull inn på akslingen, helt inn til den rette koblingen.",
      "Vri den slik at den peker samme vei som det runde hullet i den rette koblingen.",
-     "Gjør dette på begge stengene. Har du ikke pinnen, bruk en grå bøssing (3713). Etter beregningen holder stangen også med de to andre svarte pinnene."
+     "Bruk 15100 på begge stengene som vist, eller bytt begge med grå bøssinger (3713). Utsnittet viser bøssingen."
     ],
     [
      "Наденьте на ось чёрный штифт с поперечным отверстием вплотную к прямому соединителю.",
      "Поверните его так, чтобы он смотрел туда же, куда круглое отверстие прямого соединителя.",
-     "Сделайте так на обеих планках. Нет такого штифта? Возьмите серую втулку (3713). По расчёту планка держится и на двух других чёрных штифтах."
+     "На обеих планках используйте 15100 или замените оба штифта серыми втулками (3713). На врезке показан вариант со втулкой."
     ],
     [
      "Schiebe den schwarzen Stift mit Querloch auf die Achse, bis an den geraden Verbinder.",
      "Drehe ihn so, dass er in dieselbe Richtung zeigt wie das runde Loch im geraden Verbinder.",
-     "Mache das an beiden Stangen. Kein solcher Stift da? Nimm eine graue Buchse (3713). Nach der Berechnung hält die Stange auch mit den zwei anderen schwarzen Stiften."
+     "Nimm an beiden Stangen 15100 wie gezeigt oder ersetze beide durch graue Buchsen (3713). Das Detail zeigt die Buchse."
     ]
    ]
   },
@@ -3958,20 +3967,20 @@
    ],
    "text": [
     [
-     "Push a black pin into the round hole of each straight connector, so that all three black pins point the same way.",
-     "Do this on both bars."
+     "On each bar put one black pin into each straight connector. Point both pins the same way.",
+     "With 15100 all three pins line up. With 3713 only the two outer pins stick out."
     ],
     [
-     "Skyv en svart pinne inn i det runde hullet i hver av de to rette koblingene, slik at alle tre svarte pinner peker samme vei.",
-     "Gjør dette på begge stengene."
+     "Sett en svart pinne i hver rette kobling på begge stengene. La pinnene peke samme vei.",
+     "Med 15100 står tre pinner på rad. Med 3713 stikker bare de to ytterste pinnene ut."
     ],
     [
-     "В круглое отверстие каждого прямого соединителя вставьте чёрный штифт так, чтобы все три чёрных штифта смотрели в одну сторону.",
-     "Сделайте так на обеих планках."
+     "Вставьте по чёрному штифту в каждый прямой соединитель обеих планок. Направьте штифты в одну сторону.",
+     "С 15100 в ряд стоят три штифта. С 3713 выступают только два крайних штифта."
     ],
     [
-     "Stecke in das runde Loch jedes geraden Verbinders einen schwarzen Stift, sodass alle drei schwarzen Stifte in dieselbe Richtung zeigen.",
-     "Mache das an beiden Stangen."
+     "Stecke an jeder Stange einen schwarzen Stift in jeden geraden Verbinder. Beide Stifte zeigen in dieselbe Richtung.",
+     "Mit 15100 stehen drei Stifte in einer Reihe. Mit 3713 stehen nur die beiden äußeren Stifte vor."
     ]
    ]
   },
@@ -4136,16 +4145,20 @@
    ],
    "text": [
     [
-     "Press one bar onto the inner side of each foot's upper frame with its three black pins."
+     "Fit one bar at a time. Hold the upper frame of one foot and press the bar onto its inner side.",
+     "Use three pins with 15100. With 3713 use the two outer pins and leave the middle hole empty. Check both bars sit tight."
     ],
     [
-     "Trykk en stang på innsiden av den øvre rammen på hver fot med de tre svarte pinnene."
+     "Fest én stang om gangen. Hold i den øvre rammen på én fot og trykk stangen på innsiden.",
+     "Bruk tre pinner med 15100. Med 3713 bruker du de to ytterste pinnene og lar midthullet stå tomt. Sjekk at begge stengene sitter fast."
     ],
     [
-     "Прижмите по одной планке тремя чёрными штифтами к внутренней стороне верхней рамы каждой стопы."
+     "Ставьте планки по одной. Придержите верхнюю рамку одной стопы и прижмите планку с внутренней стороны.",
+     "С 15100 вставьте три штифта. С 3713 вставьте только крайние два, среднее отверстие оставьте пустым. Проверьте крепление обеих планок."
     ],
     [
-     "Drücke je eine Stange mit ihren drei schwarzen Stiften innen an den oberen Rahmen jedes Fußes."
+     "Montiere eine Stange nach der anderen. Halte den oberen Rahmen eines Fußes und drücke die Stange an die Innenseite.",
+     "Mit 15100 nimmst du drei Stifte. Mit 3713 nimmst du die beiden äußeren und lässt das mittlere Loch frei. Prüfe beide Stangen auf festen Sitz."
     ]
    ],
    "second": [
@@ -4188,19 +4201,23 @@
    "text": [
     [
      "Now build four inner legs. Push two black pins into the long side of a grey L-beam: one at the corner and one two holes above it.",
-     "Make two like the left one and two like the right one."
+     "Make two like the left one and two like the right one.",
+     "The parts list covers all four legs."
     ],
     [
      "Nå bygger du fire indre bein. Skyv to svarte pinner inn i langsiden på en grå L-bjelke: en i hjørnet og en to hull over.",
-     "Lag to som den til venstre og to som den til høyre."
+     "Lag to som den til venstre og to som den til høyre.",
+     "Delelisten gjelder alle fire beina til sammen."
     ],
     [
      "Теперь соберите четыре внутренние ноги. В длинную сторону серой Г-образной балки вставьте два чёрных штифта: один в углу, другой на два отверстия выше.",
-     "Две соберите как левую на рисунке, две как правую."
+     "Две соберите как левую на рисунке, две как правую.",
+     "Детали указаны на все четыре ноги вместе."
     ],
     [
      "Baue jetzt vier innere Beine. Stecke zwei schwarze Stifte in die lange Seite eines grauen L-Balkens: einen an der Ecke und einen zwei Löcher darüber.",
-     "Baue zwei wie das linke und zwei wie das rechte."
+     "Baue zwei wie das linke und zwei wie das rechte.",
+     "Die Teileliste gilt für alle vier Beine zusammen."
     ]
    ]
   },
@@ -4982,16 +4999,20 @@
    ],
    "text": [
     [
-     "Press the infrared sensor onto these two pins. It looks forward and down."
+     "Press the infrared sensor onto these two pins. It looks forward and down.",
+     "Fit the sensor even if you skip its cable in steps 84 and 88."
     ],
     [
-     "Trykk den infrarøde sensoren på disse to pinnene. Den ser fremover og ned."
+     "Trykk den infrarøde sensoren på disse to pinnene. Den ser fremover og ned.",
+     "Monter sensoren selv om du hopper over kabelen i trinn 84 og 88."
     ],
     [
-     "Наденьте на эти два штифта инфракрасный датчик. Он смотрит вперёд и вниз."
+     "Наденьте на эти два штифта инфракрасный датчик. Он смотрит вперёд и вниз.",
+     "Установите датчик, даже если пропустите подключение кабеля на шагах 84 и 88."
     ],
     [
-     "Drücke den Infrarotsensor auf diese zwei Stifte. Er schaut nach vorn und unten."
+     "Drücke den Infrarotsensor auf diese zwei Stifte. Er schaut nach vorn und unten.",
+     "Montiere den Sensor auch dann, wenn du sein Kabel in den Schritten 84 und 88 weglässt."
     ]
    ]
   },
@@ -5384,20 +5405,24 @@
    ],
    "text": [
     [
-     "Keep both cables clear of the legs and gears.",
-     "See Projects for the pads and the walking test."
+     "Keep all cables clear of legs and gears.",
+     "See Projects for the pads and the walking test.",
+     "The detail shows both soles from below. Arrows show the easy sliding direction of the four inner pads."
     ],
     [
-     "Pass på at kablene går klar av beina og tannhjulene.",
-     "Se Prosjekter for putene og gangprøven."
+     "Hold kablene unna bein og tannhjul.",
+     "Se Prosjekter for putene og gangprøven.",
+     "Utsnittet viser sålene nedenfra. Pilene viser hvilken vei de fire indre putene glir lett."
     ],
     [
-     "Кабели не должны задевать ноги и шестерни.",
-     "Накладки и проверка ходьбы описаны в разделе «Проекты»."
+     "Держите кабели подальше от ног и шестерён.",
+     "Накладки и проверка ходьбы описаны в разделе «Проекты».",
+     "На врезке подошвы снизу. Стрелки показывают направление лёгкого скольжения четырёх внутренних накладок."
     ],
     [
-     "Halte beide Kabel von den Beinen und Zahnrädern fern.",
-     "Siehe Projekte für die Pads und den Lauftest."
+     "Halte Kabel von Beinen und Zahnrädern fern.",
+     "Siehe Projekte für die Pads und den Lauftest.",
+     "Das Detail zeigt beide Sohlen von unten. Die Pfeile zeigen die leichte Gleitrichtung der vier inneren Pads."
     ]
    ],
    "routes": [
