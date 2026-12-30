@@ -22,7 +22,7 @@ A tall two-wheel rover with a steel ball under its ultrasonic sensor.
 
 Prefer the rechargeable pack. To charge it in place, switch off the EV3, rest the rover on its motors and plug in below ports 1–4. To change six backup AAs, move both motors and wheels back together.
 
-The nose is the front. In the Movement block for the left and right motor, choose B, C and ↑− (negative motor speed). A plus speed in the Movement blocks then drives nose first.
+The nose is the front. In the Movement block for the left and right motor, choose B, C and ↑− (negative motor speed). A plus speed in the Movement blocks then drives nose first. Motors blocks always use the motor’s own direction.
 
 Start slowly because a sudden start can lift the nose.
 
@@ -40,7 +40,7 @@ En høy tohjulsrover med en stålkule under ultralydsensoren.
 
 Bruk helst det oppladbare batteriet. Lad det på roveren ved å slå av EV3-en, legge roveren på motorene og koble til laderen under portene 1–4. Flytt motorer og hjul bakover samlet for å bytte de seks AA-batteriene.
 
-Nesen er foran. Velg B, C og ↑− (negativ motorfart) i blokken for venstre og høyre motor under Bevegelse. Med plussfart kjører roveren da framover i blokkene under Bevegelse.
+Nesen er foran. Velg B, C og ↑− (negativ motorfart) i blokken for venstre og høyre motor under Bevegelse. Med plussfart kjører roveren da framover i blokkene under Bevegelse. Blokkene i Motorer bruker alltid motorens egen retning.
 
 Start forsiktig, for en brå start kan løfte nesen.
 
@@ -58,7 +58,7 @@ Slå av EV3-en og legg roveren på motorene for å lade batteripakken. Bruk den 
 
 Лучше использовать аккумулятор. Чтобы зарядить его на ровере, выключите EV3, положите ровер на моторы и подключите зарядное устройство под портами 1–4. Для замены шести запасных батареек AA отодвиньте оба мотора с колёсами назад.
 
-Нос спереди. В блоке «Движение» для левого и правого мотора выберите B, C и ↑− (минус на моторах). Тогда при положительной скорости в блоках «Движение» ровер едет вперёд.
+Нос спереди. В блоке «Движение» для левого и правого мотора выберите B, C и ↑− (минус на моторах). Тогда при положительной скорости в блоках «Движение» ровер едет вперёд. В блоках «Моторы» всегда действует собственное направление мотора.
 
 Трогайтесь плавно, чтобы нос не поднялся.
 
@@ -76,7 +76,7 @@ Ein hoher Rover mit zwei Rädern und einer Stahlkugel unter dem Ultraschallsenso
 
 Nimm am besten den Akku. Um ihn am Rover zu laden, schalte den EV3 aus, lege den Rover auf die Motoren und schließe das Ladegerät unter den Anschlüssen 1–4 an. Schiebe zum Wechsel der sechs AA-Batterien beide Motoren samt Rädern zurück.
 
-Die Nase ist vorn. Wähle im Block für den linken und rechten Motor unter Bewegung B, C und ↑− (negative Motordrehzahl). Mit positivem Tempo fährt der Rover in den Blöcken unter Bewegung dann vorwärts.
+Die Nase ist vorn. Wähle im Block für den linken und rechten Motor unter Bewegung B, C und ↑− (negative Motordrehzahl). Mit positivem Tempo fährt der Rover in den Blöcken unter Bewegung dann vorwärts. Die Blöcke unter Motoren verwenden immer die eigene Drehrichtung des Motors.
 
 Fahre langsam an, da ein ruckartiger Start die Nase anheben kann.
 

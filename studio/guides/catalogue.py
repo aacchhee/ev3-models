@@ -50,6 +50,7 @@ def sources():
     base = "https://mindcuber.com/mindcub3r/MindCub3r-"
     add("mindcub3r", "MindCuber", "David Gilday", base + "v1p0.pdf",
         modules={"45544": base + "Ed-v1p1.pdf"})
+    add("ev3ram-radar", "EV3 Robots and More", "EV3 Robots and More", "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-radar-system/")
     add("ev3ram-candy-machine", "EV3 Robots and More", "EV3 Robots and More",
         "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-sweet-machine/")
     add("droidbot-model-c", "FLL Tutorials", "Sanjay and Arvind Seshan / FLL Tutorials",
@@ -125,7 +126,7 @@ def catalogue():
                 profile["roles"] = {str(port): name for name, port in roles.items()}
                 if set(profile["roles"]) != set(profile["ports"]):
                     raise ValueError(f"Check named roles for {profile['id']}")
-            if cls.chassis == "differential":
+            if cls.chassis == "differential" or cls.ratio < 0:  # DINOR3X steers with its left and right legs.
                 profile["drive"] = ["ABCD"[mask.bit_length()-1] for mask in cls()._ports]
             if cls.ratio < 0:  # Minus on the drive motors goes forward. Brick Studio suggests that in its wheels block.
                 profile["front"] = "minus"

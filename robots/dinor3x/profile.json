@@ -18,6 +18,10 @@
         "1": "touch"
       },
       "optional": "",
+      "drive": [
+        "B",
+        "C"
+      ],
       "front": "minus"
     }
   ]
