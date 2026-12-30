@@ -1,0 +1,704 @@
+{
+  "name": "Radar System",
+  "designer": "EV3 Robots and More",
+  "kit": 45544,
+  "lesson": "ev3ram-radar",
+  "ports": {
+    "A": "large",
+    "1": "color",
+    "2": "touch",
+    "4": "ultrasonic"
+  },
+  "optional": "",
+  "boxed": true,
+  "credit": [
+    "© 2014-2020 EV3 robots and more · © EV3 Robots and More · 2016 · Redrawn by Brick Studio. Core head on two bent beams. · LDraw.org CC BY 2.0 / 4.0 · CC BY-NC-SA 4.0",
+    "© 2014-2020 EV3 robots and more · © EV3 Robots and More · 2016 · Tegnet på nytt av Brick Studio. To vinkelbjelker bærer sensoren. · LDraw.org CC BY 2.0 / 4.0 · CC BY-NC-SA 4.0",
+    "© 2014-2020 EV3 robots and more · © EV3 Robots and More · 2016 · Перерисовано Brick Studio. Датчик на двух угловых балках. · LDraw.org CC BY 2.0 / 4.0 · CC BY-NC-SA 4.0",
+    "© 2014-2020 EV3 robots and more · © EV3 Robots and More · 2016 · Neu gezeichnet von Brick Studio. Zwei Winkelbalken tragen den Sensor. · LDraw.org CC BY 2.0 / 4.0 · CC BY-NC-SA 4.0"
+  ],
+  "use": [
+    [
+      "Motor A turns the head with the ultrasonic sensor on 4. The touch sensor on 2 stops it. The ready programs do not use the colour sensor on 1.",
+      "Motor A dreier hodet med ultralydsensoren i port 4. Trykksensoren i port 2 stopper det. De ferdige programmene bruker ikke fargesensoren i port 1.",
+      "Мотор A поворачивает головку с ультразвуковым датчиком (порт 4). Датчик касания (порт 2) останавливает её. Готовые программы не используют датчик цвета (порт 1).",
+      "Motor A dreht den Kopf mit dem Ultraschallsensor an 4. Der Berührungssensor an 2 hält ihn an. Die fertigen Programme nutzen den Farbsensor an 1 nicht."
+    ],
+    [
+      "Put the robot on a table with ports 1 to 4 towards you. Turn the head by hand until the sensor looks straight ahead, away from you. Do this before every start, because the program counts from there.",
+      "Sett roboten på et bord med port 1 til 4 mot deg. Drei hodet for hånd til sensoren ser rett fram, bort fra deg. Gjør dette før hver start, for programmet teller derfra.",
+      "Поставьте робота на стол портами 1–4 к себе. Поверните головку рукой так, чтобы датчик смотрел прямо вперёд, от вас. Делайте это перед каждым запуском: программа считает углы от этого положения.",
+      "Stelle den Roboter auf einen Tisch, die Anschlüsse 1 bis 4 zu dir. Drehe den Kopf von Hand, bis der Sensor geradeaus schaut, weg von dir. Mach das vor jedem Start, denn das Programm zählt ab dort."
+    ],
+    [
+      "Download sweep.py, alarm.py or measure.py from Model files at the bottom of this page. Open the file in Brick Studio with Open code. Start it and press the centre button. The head turns 60° to each side and back to the middle.",
+      "Last ned sweep.py, alarm.py eller measure.py fra Modellfiler nederst på denne siden. Åpne filen i Brick Studio med Åpne kode. Start programmet og trykk på midtknappen. Hodet dreier 60° til hver side og tilbake til midten.",
+      "Скачайте sweep.py, alarm.py или measure.py: ссылка «Файлы модели» внизу этой страницы. Откройте файл в Brick Studio кнопкой «Открыть код». Запустите программу и нажмите центральную кнопку. Головка повернётся на 60° в обе стороны и вернётся в середину.",
+      "Lade sweep.py, alarm.py oder measure.py herunter, unter Modelldateien am Ende dieser Seite. Öffne die Datei in Brick Studio mit Code öffnen. Starte das Programm und drücke die Mitteltaste. Der Kopf dreht sich 60° zu jeder Seite und zurück in die Mitte."
+    ],
+    [
+      "sweep.py draws up to 13 lines on the screen. The picture stays for 10 seconds. A short line means that something is near. alarm.py beeps and lights up red when something is 25 cm away or nearer. measure.py shows the angle and the distance in cm.",
+      "sweep.py tegner opptil 13 streker på skjermen. Tegningen står i 10 sekunder. En kort strek betyr at noe er nær. alarm.py piper og lyser rødt når noe er 25 cm unna eller nærmere. measure.py viser vinkelen og avstanden i cm.",
+      "sweep.py рисует на экране до 13 линий. Рисунок остаётся на 10 секунд. Короткая линия означает, что предмет близко. alarm.py подаёт звуковой сигнал и включает красный свет, если до предмета 25 см или меньше. measure.py показывает угол и расстояние в см.",
+      "sweep.py zeichnet bis zu 13 Linien auf das Display. Das Bild bleibt 10 Sekunden stehen. Eine kurze Linie heißt, dass etwas nah ist. alarm.py piept und leuchtet rot, wenn etwas 25 cm entfernt oder näher ist. measure.py zeigt den Winkel und den Abstand in cm."
+    ],
+    [
+      "To stop, hold the centre button or press the touch sensor. The head also stops if something blocks it. The screen then shows Recenter. Turn the head back to the middle by hand before the next start.",
+      "Hold midtknappen inne eller trykk på trykksensoren for å stoppe. Hodet stopper også hvis noe er i veien. Da viser skjermen Recenter. Drei hodet tilbake til midten for hånd før neste start.",
+      "Чтобы остановить головку, удерживайте центральную кнопку или нажмите датчик касания. Она остановится и сама, если что-то ей мешает. На экране появится Recenter. Перед новым запуском верните головку рукой в середину.",
+      "Zum Anhalten hältst du die Mitteltaste gedrückt oder drückst den Berührungssensor. Der Kopf hält auch an, wenn ihn etwas blockiert. Dann steht Recenter auf dem Display. Drehe den Kopf vor dem nächsten Start von Hand zurück in die Mitte."
+    ],
+    [
+      "Put a book 30 cm in front of the sensor and start sweep.py. Which line is the shortest? Move the book to the left and try again.",
+      "Sett en bok 30 cm foran sensoren og start sweep.py. Hvilken strek er kortest? Flytt boka til venstre og prøv igjen.",
+      "Поставьте книгу в 30 см перед датчиком и запустите sweep.py. Какая линия самая короткая? Передвиньте книгу влево и попробуйте снова.",
+      "Stelle ein Buch 30 cm vor den Sensor und starte sweep.py. Welche Linie ist am kürzesten? Schiebe das Buch nach links und probiere es noch einmal."
+    ],
+    [
+      "Charge the battery in the robot. For six AA batteries, follow Change the batteries.",
+      "Lad batteriet i roboten. Følg Bytt batterier for seks AA-batterier.",
+      "Заряжайте аккумулятор в роботе. Для шести батареек AA откройте раздел «Замена батареек».",
+      "Lade den Akku im Roboter. Für sechs AA-Batterien folge dem Abschnitt Batterien wechseln."
+    ]
+  ],
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "source": "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-radar-system/",
+  "extra": [
+    [
+      "Change the batteries",
+      "Bytt batterier",
+      "Замена батареек",
+      "Batterien wechseln"
+    ]
+  ],
+  "steps": [
+    {
+      "text": [
+        "Lay motor A on its side.",
+        "Legg motor A på siden.",
+        "Положите мотор A на бок.",
+        "Lege Motor A auf die Seite."
+      ],
+      "parts": "95658-71:1"
+    },
+    {
+      "text": [
+        "Slide the 3L beam between the mounting ears.",
+        "Skyv 3L-bjelken mellom festene.",
+        "Вставьте балку 3L между проушинами.",
+        "Schiebe den 3L-Balken zwischen die Laschen."
+      ],
+      "parts": "32523-0:1"
+    },
+    {
+      "text": [
+        "Push both long ends through the lower ears.",
+        "Skyv de lange endene gjennom de nedre festene.",
+        "Проденьте длинные концы через нижние проушины.",
+        "Stecke die langen Enden durch die unteren Laschen."
+      ],
+      "parts": "6558-1:2",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit from below.",
+        "Sett inn fra undersiden.",
+        "Вставьте снизу.",
+        "Von unten einsetzen."
+      ],
+      "parts": "32525-4:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit from below.",
+        "Sett inn fra undersiden.",
+        "Вставьте снизу.",
+        "Von unten einsetzen."
+      ],
+      "parts": "48989-71:2"
+    },
+    {
+      "text": [
+        "Fit from below.",
+        "Sett inn fra undersiden.",
+        "Вставьте снизу.",
+        "Von unten einsetzen."
+      ],
+      "parts": "48989-71:2"
+    },
+    {
+      "text": [
+        "Fit from the left.",
+        "Sett inn fra venstre.",
+        "Вставьте слева.",
+        "Von links einsetzen."
+      ],
+      "parts": "32525-4:1"
+    },
+    {
+      "text": [
+        "Fit from the right.",
+        "Sett inn fra høyre.",
+        "Вставьте справа.",
+        "Von rechts einsetzen."
+      ],
+      "parts": "32525-4:1"
+    },
+    {
+      "text": [
+        "Fit from above.",
+        "Sett inn fra oversiden.",
+        "Вставьте сверху.",
+        "Von oben einsetzen."
+      ],
+      "parts": "2780-0:2"
+    },
+    {
+      "text": [
+        "Now build the top bar.\nStart with this black 7L beam.",
+        "Nå bygger du toppbjelken.\nBegynn med denne svarte 7L-bjelken.",
+        "Теперь соберите верхнюю планку.\nНачните с этой чёрной балки 7L.",
+        "Jetzt baust du die obere Leiste.\nBeginne mit diesem schwarzen 7L-Balken."
+      ],
+      "parts": "32524-0:1"
+    },
+    {
+      "text": [
+        "Fit from below.",
+        "Sett inn fra undersiden.",
+        "Вставьте снизу.",
+        "Von unten einsetzen."
+      ],
+      "parts": "2780-0:1"
+    },
+    {
+      "text": [
+        "Fit from below.",
+        "Sett inn fra undersiden.",
+        "Вставьте снизу.",
+        "Von unten einsetzen."
+      ],
+      "parts": "32184-4:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Lower the top bar onto both black pins.",
+        "Senk bjelken på begge svarte pinner.",
+        "Опустите планку на оба чёрных штифта.",
+        "Senke die Leiste auf beide schwarzen Stifte."
+      ],
+      "parts": "",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit the rechargeable pack or six AA cells first.",
+        "Sett inn batteripakken eller seks AA-batterier først.",
+        "Сначала вставьте аккумулятор или шесть батареек AA.",
+        "Setze zuerst den Akku oder sechs AA-Zellen ein."
+      ],
+      "parts": "95646-15:1"
+    },
+    {
+      "text": [
+        "Fit from below.",
+        "Sett inn fra undersiden.",
+        "Вставьте снизу.",
+        "Von unten einsetzen."
+      ],
+      "parts": "2780-0:2"
+    },
+    {
+      "text": [
+        "Fit from below.",
+        "Sett inn fra undersiden.",
+        "Вставьте снизу.",
+        "Von unten einsetzen."
+      ],
+      "parts": "2780-0:2"
+    },
+    {
+      "text": [
+        "Fit from below.",
+        "Sett inn fra undersiden.",
+        "Вставьте снизу.",
+        "Von unten einsetzen."
+      ],
+      "parts": "64179-71:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit from below.",
+        "Sett inn fra undersiden.",
+        "Вставьте снизу.",
+        "Von unten einsetzen."
+      ],
+      "parts": "2780-0:2"
+    },
+    {
+      "text": [
+        "Fit from below.",
+        "Sett inn fra undersiden.",
+        "Вставьте снизу.",
+        "Von unten einsetzen."
+      ],
+      "parts": "32524-0:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit from the right.",
+        "Sett inn fra høyre.",
+        "Вставьте справа.",
+        "Von rechts einsetzen."
+      ],
+      "parts": "2780-0:2"
+    },
+    {
+      "text": [
+        "Push the short ends into the EV3.\nThe long ends stay outside.",
+        "Trykk de korte endene inn i EV3.\nDe lange endene blir stående utenfor.",
+        "Вставьте короткие концы в EV3.\nДлинные концы остаются снаружи.",
+        "Stecke die kurzen Enden in den EV3.\nDie langen Enden bleiben draußen."
+      ],
+      "parts": "6558-1:2",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit from the left.",
+        "Sett inn fra venstre.",
+        "Вставьте слева.",
+        "Von links einsetzen."
+      ],
+      "parts": "32523-0:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit from the left.",
+        "Sett inn fra venstre.",
+        "Вставьте слева.",
+        "Von links einsetzen."
+      ],
+      "parts": "95650-71:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Push the short ends into the EV3.\nThe long ends stay outside.",
+        "Trykk de korte endene inn i EV3.\nDe lange endene blir stående utenfor.",
+        "Вставьте короткие концы в EV3.\nДлинные концы остаются снаружи.",
+        "Stecke die kurzen Enden in den EV3.\nDie langen Enden bleiben draußen."
+      ],
+      "parts": "6558-1:2",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit from the left.",
+        "Sett inn fra venstre.",
+        "Вставьте слева.",
+        "Von links einsetzen."
+      ],
+      "parts": "32524-0:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit from the left.",
+        "Sett inn fra venstre.",
+        "Вставьте слева.",
+        "Von links einsetzen."
+      ],
+      "parts": "95648-71:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit from the left.",
+        "Sett inn fra venstre.",
+        "Вставьте слева.",
+        "Von links einsetzen."
+      ],
+      "parts": "3673-71:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit from the left.",
+        "Sett inn fra venstre.",
+        "Вставьте слева.",
+        "Von links einsetzen."
+      ],
+      "parts": "42003-4:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit from the right.",
+        "Sett inn fra høyre.",
+        "Вставьте справа.",
+        "Von rechts einsetzen."
+      ],
+      "parts": "43093-1:2",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Align two lower pins and two upper axle ends. Slide the halves together.",
+        "Rett inn to pinner nederst og to akselender øverst. Skyv halvdelene sammen.",
+        "Совместите два нижних штифта и два верхних конца осей. Соедините половины.",
+        "Richte unten zwei Stifte und oben zwei Achsenden aus. Schiebe die Hälften zusammen."
+      ],
+      "parts": "",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit from above.",
+        "Sett inn fra oversiden.",
+        "Вставьте сверху.",
+        "Von oben einsetzen."
+      ],
+      "parts": "6558-1:2",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit from above.",
+        "Sett inn fra oversiden.",
+        "Вставьте сверху.",
+        "Von oben einsetzen."
+      ],
+      "parts": "32523-0:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit from above.",
+        "Sett inn fra oversiden.",
+        "Вставьте сверху.",
+        "Von oben einsetzen."
+      ],
+      "parts": "32316-0:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit from above.",
+        "Sett inn fra oversiden.",
+        "Вставьте сверху.",
+        "Von oben einsetzen."
+      ],
+      "parts": "2780-0:2"
+    },
+    {
+      "text": [
+        "Fit from above.",
+        "Sett inn fra oversiden.",
+        "Вставьте сверху.",
+        "Von oben einsetzen."
+      ],
+      "parts": "32316-0:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit from above.",
+        "Sett inn fra oversiden.",
+        "Вставьте сверху.",
+        "Von oben einsetzen."
+      ],
+      "parts": "2780-0:1 6558-1:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Now build the spacer for the head.\nStart with this black 3L beam.",
+        "Nå bygger du avstandsstykket til hodet.\nBegynn med denne svarte 3L-bjelken.",
+        "Теперь соберите проставку для головки.\nНачните с этой чёрной балки 3L.",
+        "Jetzt baust du das Zwischenstück für den Kopf.\nBeginne mit diesem schwarzen 3L-Balken."
+      ],
+      "parts": "32523-0:1"
+    },
+    {
+      "text": [
+        "Fit from above.",
+        "Sett inn fra oversiden.",
+        "Вставьте сверху.",
+        "Von oben einsetzen."
+      ],
+      "parts": "6558-1:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Press the end holes onto both pins.",
+        "Trykk endehullene på begge pinnene.",
+        "Наденьте крайние отверстия на штифты.",
+        "Drücke die Endlöcher auf beide Stifte."
+      ],
+      "parts": "",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit from above.",
+        "Sett inn fra oversiden.",
+        "Вставьте сверху.",
+        "Von oben einsetzen."
+      ],
+      "parts": "32523-0:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit from above.",
+        "Sett inn fra oversiden.",
+        "Вставьте сверху.",
+        "Von oben einsetzen."
+      ],
+      "parts": "2780-0:1"
+    },
+    {
+      "text": [
+        "Fit from above.",
+        "Sett inn fra oversiden.",
+        "Вставьте сверху.",
+        "Von oben einsetzen."
+      ],
+      "parts": "64178-71:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit from the left.",
+        "Sett inn fra venstre.",
+        "Вставьте слева.",
+        "Von links einsetzen."
+      ],
+      "parts": "2780-0:2"
+    },
+    {
+      "text": [
+        "Fit from the right.",
+        "Sett inn fra høyre.",
+        "Вставьте справа.",
+        "Von rechts einsetzen."
+      ],
+      "parts": "2780-0:2"
+    },
+    {
+      "text": [
+        "Fit from the left.",
+        "Sett inn fra venstre.",
+        "Вставьте слева.",
+        "Von links einsetzen."
+      ],
+      "parts": "32526-0:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Fit from the right.",
+        "Sett inn fra høyre.",
+        "Вставьте справа.",
+        "Von rechts einsetzen."
+      ],
+      "parts": "32526-0:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Hold the sensor against the grey frame, eyes to the front.\nIt is loose. Keep holding it until step 49.",
+        "Hold sensoren mot den grå rammen med øynene fram.\nDen er løs. Hold den helt til trinn 49.",
+        "Приставьте датчик к серой раме глазами вперёд.\nОн не закреплён. Держите его до шага 49.",
+        "Halte den Sensor an den grauen Rahmen, Augen nach vorne.\nEr ist noch lose. Halte ihn bis Schritt 49 fest."
+      ],
+      "parts": "95652-71:1"
+    },
+    {
+      "text": [
+        "Put a black beam on each side of the middle ear of the sensor.\nThey are loose too. Line up all the holes.",
+        "Sett en svart bjelke på hver side av det midterste festet på sensoren.\nDe er også løse. Rett inn alle hullene.",
+        "Приставьте чёрные балки по обе стороны от среднего ушка датчика.\nОни тоже не закреплены. Совместите все отверстия.",
+        "Setze links und rechts neben die mittlere Lasche des Sensors je einen schwarzen Balken.\nAuch sie sind lose. Richte alle Löcher aus."
+      ],
+      "parts": "32523-0:2"
+    },
+    {
+      "text": [
+        "Push the axle through all seven holes.\nThe same length sticks out on both sides.\nNow the axle holds the sensor.",
+        "Skyv akslingen gjennom alle sju hullene.\nDen stikker like langt ut på begge sider.\nNå holder akslingen sensoren.",
+        "Проденьте ось через все семь отверстий.\nОна выступает одинаково с обеих сторон.\nТеперь датчик держится на оси.",
+        "Schiebe die Achse durch alle sieben Löcher.\nSie steht auf beiden Seiten gleich weit heraus.\nJetzt hält die Achse den Sensor."
+      ],
+      "parts": "3707-0:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Hold the two red bushes between the beams.\nThey are loose until the next axle goes through.",
+        "Hold de to røde bøssingene mellom bjelkene.\nDe er løse til neste aksling går gjennom.",
+        "Держите две красные втулки между балками.\nОни не закреплены, пока не вставлена следующая ось.",
+        "Halte die zwei roten Buchsen zwischen die Balken.\nSie sind lose, bis die nächste Achse hindurchgeht."
+      ],
+      "parts": "3713-4:2"
+    },
+    {
+      "text": [
+        "Push the second axle through the beams, the bushes and the sensor.\nBoth axles can still slide until step 53.",
+        "Skyv den andre akslingen gjennom bjelkene, bøssingene og sensoren.\nBegge akslingene kan ennå gli fram til trinn 53.",
+        "Проденьте вторую ось через балки, втулки и датчик.\nДо шага 53 обе оси ещё могут сдвинуться.",
+        "Schiebe die zweite Achse durch Balken, Buchsen und Sensor.\nBeide Achsen können bis Schritt 53 noch verrutschen."
+      ],
+      "parts": "3707-0:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Push a half bush onto each axle end.\nHold the other ends so that the axles stay in the middle.",
+        "Skyv en halv bøssing inn på hver akselende.\nHold imot på den andre siden så akslingene blir i midten.",
+        "Наденьте на концы осей по половинной втулке.\nПридерживайте оси с другой стороны, чтобы они не сдвинулись.",
+        "Schiebe auf jedes Achsende eine halbe Buchse.\nHalte auf der anderen Seite dagegen, damit die Achsen in der Mitte bleiben."
+      ],
+      "parts": "32123a-14:2",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Push the last two half bushes on.\nNow nothing in the head can slip out.",
+        "Skyv på de to siste halve bøssingene.\nNå kan ingenting i hodet gli ut.",
+        "Наденьте две последние половинные втулки.\nТеперь детали головки не выпадут.",
+        "Schiebe die letzten zwei halben Buchsen auf.\nJetzt kann im Kopf nichts mehr herausrutschen."
+      ],
+      "parts": "32123a-14:2",
+      "detail": 1
+    },
+    {
+      "text": [
+        "25 cm · Touch sensor → 2\nThe socket of the sensor is underneath. Tip the robot a little.\nPush every plug in until it clicks.",
+        "25 cm · Trykksensor → 2\nKontakten på sensoren er på undersiden. Vipp roboten litt.\nSkyv hver plugg inn til den klikker.",
+        "25 см · Датчик касания → 2\nРазъём датчика находится снизу. Немного наклоните робота.\nВставляйте каждый штекер до щелчка.",
+        "25 cm · Berührungssensor → 2\nDie Buchse am Sensor ist unten. Kippe den Roboter etwas.\nSchiebe jeden Stecker hinein, bis er klickt."
+      ],
+      "parts": "11145-0:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "25 cm · Colour sensor → 1\nThis socket is underneath too.\nLead the cable around the outside of the touch sensor.",
+        "25 cm · Fargesensor → 1\nDenne kontakten er også på undersiden.\nFør kabelen rundt utsiden av trykksensoren.",
+        "25 см · Датчик цвета → 1\nЭтот разъём тоже снизу.\nПроведите кабель снаружи вокруг датчика касания.",
+        "25 cm · Farbsensor → 1\nAuch diese Buchse ist unten.\nFühre das Kabel außen um den Berührungssensor herum."
+      ],
+      "parts": "11145-0:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "35 cm · Motor → A\nStart at the back of the motor. Go along its right side and around its front.\nKeep the cable low, clear of the screen and the head.",
+        "35 cm · Motor → A\nStart bak på motoren. Gå langs høyre side og rundt foran.\nHold kabelen lavt, unna skjermen og hodet.",
+        "35 см · Мотор → A\nНачните сзади мотора. Проведите кабель вдоль его правого бока и вокруг передней стороны.\nВедите кабель низко, не закрывая экран и не задевая головку.",
+        "35 cm · Motor → A\nBeginne hinten am Motor. Führe das Kabel rechts am Motor entlang und vorne herum.\nHalte das Kabel niedrig, weg von Display und Kopf."
+      ],
+      "parts": "11146-0:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "50 cm · Ultrasonic sensor → 4\nTurn the head so that the sensor looks straight ahead.\nLet the cable stand in a high loop behind the head.",
+        "50 cm · Ultralydsensor → 4\nDrei hodet så sensoren ser rett fram.\nLa kabelen stå i en høy bue bak hodet.",
+        "50 см · Ультразвуковой датчик → 4\nПоверните головку так, чтобы датчик смотрел прямо вперёд.\nПусть кабель стоит высокой петлёй за головкой.",
+        "50 cm · Ultraschallsensor → 4\nDrehe den Kopf, bis der Sensor geradeaus schaut.\nLass das Kabel in einem hohen Bogen hinter dem Kopf stehen."
+      ],
+      "parts": "11147-0:1",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Keep the EV3 off. Turn the head slowly by hand to both sides, as in the pictures.\nThe cable must stay loose and must not catch anywhere.\nTurn the head back to the middle.",
+        "Ha EV3 avslått. Drei hodet sakte for hånd til begge sider, som på bildene.\nKabelen skal være slakk og ikke henge seg fast.\nDrei hodet tilbake til midten.",
+        "EV3 должен быть выключен. Медленно поверните головку рукой в обе стороны, как на рисунках.\nКабель не должен натягиваться и за что-нибудь цепляться.\nВерните головку в середину.",
+        "Lass den EV3 aus. Drehe den Kopf langsam von Hand zu beiden Seiten, wie auf den Bildern.\nDas Kabel muss locker bleiben und darf nirgends hängen bleiben.\nDrehe den Kopf zurück in die Mitte."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Only for AA batteries. The rechargeable battery is charged in the finished robot.\nSwitch the EV3 off. Press the catch at port A and pull out the plug.\nThe other three cables stay in.",
+        "Bare for AA-batterier. Det oppladbare batteriet lades i den ferdige roboten.\nSlå av EV3. Trykk inn låsen ved port A og trekk ut pluggen.\nDe tre andre kablene blir sittende.",
+        "Только для батареек AA. Аккумулятор заряжается в собранном роботе.\nВыключите EV3. Нажмите на защёлку у порта A и выньте штекер.\nОстальные три кабеля не отключайте.",
+        "Nur für AA-Batterien. Der Akku wird im fertigen Roboter geladen.\nSchalte den EV3 aus. Drücke die Rastnase an Anschluss A und ziehe den Stecker heraus.\nDie anderen drei Kabel bleiben stecken."
+      ],
+      "parts": "",
+      "optional": 1
+    },
+    {
+      "text": [
+        "Hold the EV3. Pull the motor half straight off to the side.\nIt comes off two blue axle ends at the top and two black pins at the bottom.\nCable 4 is long enough and stays in.",
+        "Hold EV3. Trekk motordelen rett ut til siden.\nDen løsner fra to blå akselender øverst og to svarte pinner nederst.\nKabel 4 er lang nok og blir sittende.",
+        "Держите EV3. Снимите половину с мотором прямо в сторону.\nОна сойдёт с двух синих концов осей вверху и двух чёрных штифтов внизу.\nКабель 4 достаточно длинный, не отключайте его.",
+        "Halte den EV3 fest. Ziehe die Motorhälfte gerade zur Seite ab.\nSie löst sich oben von zwei blauen Achsenden und unten von zwei schwarzen Stiften.\nKabel 4 ist lang genug und bleibt stecken."
+      ],
+      "parts": "",
+      "detail": 1,
+      "optional": 1
+    },
+    {
+      "text": [
+        "Lay the EV3 on its screen at the edge of the table. Both sensors hang over the edge.\nPull off the grey frame and the black beam.\nCable 4 is not drawn here.",
+        "Legg EV3 på skjermen ved bordkanten. Begge sensorene henger utenfor kanten.\nTrekk av den grå rammen og den svarte bjelken.\nKabel 4 er ikke tegnet her.",
+        "Положите EV3 экраном вниз у края стола. Оба датчика свисают за край.\nСнимите серую раму и чёрную балку.\nКабель 4 здесь не показан.",
+        "Lege den EV3 mit dem Display nach unten an die Tischkante. Beide Sensoren hängen über die Kante.\nZiehe den grauen Rahmen und den schwarzen Balken ab.\nKabel 4 ist hier nicht gezeichnet."
+      ],
+      "parts": "",
+      "optional": 1
+    },
+    {
+      "text": [
+        "Press in both catches. Lift off the battery lid.\nOnly the EV3 is drawn here.",
+        "Trykk inn begge låsene. Løft av batterilokket.\nHer er bare EV3 tegnet.",
+        "Нажмите на обе защёлки. Снимите крышку батарейного отсека.\nЗдесь показан только EV3.",
+        "Drücke beide Rastnasen ein. Hebe den Batteriedeckel ab.\nHier ist nur der EV3 gezeichnet."
+      ],
+      "parts": "",
+      "optional": 1
+    },
+    {
+      "text": [
+        "Take out all six batteries.",
+        "Ta ut alle seks batteriene.",
+        "Выньте все шесть батареек.",
+        "Nimm alle sechs Batterien heraus."
+      ],
+      "parts": "",
+      "optional": 1
+    },
+    {
+      "text": [
+        "Put in six new batteries. Match + and − with the picture.",
+        "Sett inn seks nye batterier. Snu + og − som på bildet.",
+        "Вставьте шесть новых батареек. Соблюдайте + и −, как на рисунке.",
+        "Lege sechs neue Batterien ein. Achte auf + und − wie im Bild."
+      ],
+      "parts": "",
+      "optional": 1
+    },
+    {
+      "text": [
+        "Click the lid shut.\nThen everything goes back in reverse order: frame and beam, motor half, plug A.",
+        "Klikk lokket på plass.\nSett så alt tilbake i omvendt rekkefølge: ramme og bjelke, motordel, plugg A.",
+        "Закройте крышку до щелчка.\nЗатем соберите всё в обратном порядке: рама и балка, половина с мотором, штекер A.",
+        "Klicke den Deckel zu.\nDann kommt alles in umgekehrter Reihenfolge zurück: Rahmen und Balken, Motorhälfte, Stecker A."
+      ],
+      "parts": "",
+      "optional": 1
+    }
+  ]
+}

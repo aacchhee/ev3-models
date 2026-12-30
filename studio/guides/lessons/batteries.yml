@@ -78,3 +78,8 @@ charging:
   upright-rover-core: ["To charge the battery, switch off the EV3 and rest the rover on its motors.", "Slå av EV3-en og legg roveren på motorene når du skal lade batteriet.", "Для зарядки аккумулятора выключите EV3 и положите ровер на моторы.", "Schalte zum Laden des Akkus den EV3 aus und lege den Rover auf die Motoren."]
 # Added when the rechargeable battery fits and Home Set 31313 is the only base set.
 home: ["The rechargeable battery (95656) is not in set 31313.", "Det oppladbare batteriet (95656) følger ikke med sett 31313.", "Аккумулятор (95656) в набор 31313 не входит.", "Der Akku (95656) liegt dem Set 31313 nicht bei."]
+ev3ram-radar:
+  text:
+    - ["Best with the rechargeable battery. You charge it in the finished robot, through the socket below ports 1 to 4.", "Det oppladbare batteriet passer best. Du lader det i den ferdige roboten, i kontakten under port 1 til 4.", "Лучше всего подходит аккумулятор. Его можно заряжать прямо в роботе через гнездо под портами 1–4.", "Am besten passt der Akku. Du lädst ihn im fertigen Roboter, die Buchse liegt unter den Anschlüssen 1 bis 4."]
+    - ["6 AA batteries also fit. To change them, pull the motor half off as shown in Change the batteries. Three cables stay in.", "6 AA-batterier passer også. Når du skal bytte dem, trekker du av motordelen som vist i Bytt batterier. Tre kabler blir sittende.", "6 батареек AA тоже подходят. Для замены снимите половину с мотором, как показано в разделе «Замена батареек». Три кабеля отключать не нужно.", "6 AA-Batterien passen auch. Zum Wechseln ziehst du die Motorhälfte ab, wie unter Batterien wechseln gezeigt. Drei Kabel bleiben stecken."]
+  robots: [ev3ram-radar]

@@ -51,6 +51,7 @@
 | [Quadcopter](../../robots/quadcopter) | [Seshan brothers](https://ev3lessons.com/RobotDesigns/instructions/Quadcopter.pdf) | `quadcopter` |
 | [R3PTAR](../../robots/r3ptar) | [LEGO](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_R3PTAR.pdf) · [YouTube](https://www.youtube.com/watch?v=TA2F30RhipU) | `r3ptar` |
 | [RAC3R](../../robots/rac3r) | [Laurens Valk](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf) | `rac3r` |
+| [Radar System](../../robots/ev3ram-radar) | [EV3 Robots and More](https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-radar-system/) | `ev3ram-radar` |
 | [Raised-load Cart](../../robots/raised-load-cart) | Brick Studio · [Fllcasts](https://www.fllcasts.com/materials/360-inertia-bot-lego-mindstorms-robot-with-a-large-inertia-cargo) | `raised-load-cart` |
 | [ROBODOZ3R](../../robots/robodoz3r) | [Mark Crosbie, Philippe “Philo” Hurbain](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf) · [YouTube](https://www.youtube.com/watch?v=zO1199WfaQQ) | `robodoz3r` |
 | [Robot Arm H25](../../robots/robot-arm) | [LEGO](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us) · [YouTube](https://www.youtube.com/watch?v=derDp3yYQyI) | `robot-arm` |

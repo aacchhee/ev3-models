@@ -532,6 +532,15 @@ flipper-sumo-core:
     - ["For remote control, build the Home Set 31313 version.", "Bygg versjonen for Home-sett 31313 for å bruke fjernkontroll.", "Для управления с пульта соберите модель из домашнего набора 31313.", "Für die Fernbedienung baue die Version für das Home-Set 31313."]
   fit:
     - ["Use the rechargeable pack first. You can charge it in place. For 6 AA cells, follow steps 102–112 with a helper. Leave cable 4 connected.", "Bruk helst batteripakken. Du kan lade den på plass. For 6 AA-batterier følger du trinn 102–112 med en hjelper. La kabel 4 stå i.", "Лучше взять аккумулятор. Его можно заряжать на месте. Для 6 батареек AA выполните шаги 102–112 вдвоём. Оставьте кабель 4 подключённым.", "Nimm am besten den Akku. Du kannst ihn im Modell laden. Für 6 AA-Batterien macht ihr die Schritte 102–112 zu zweit. Lasst Kabel 4 angeschlossen."]
+ev3ram-radar:
+  base:
+    - ["Core Set 45544", "Grunnsett 45544", "Базовый набор 45544", "Basis-Set 45544"]
+  cables:
+    - ["2, 1 · 25 cm, A · 35 cm, 4 · 50 cm", "2, 1 · 25 cm, A · 35 cm, 4 · 50 cm", "2, 1 · 25 см, A · 35 см, 4 · 50 см", "2, 1 · 25 cm, A · 35 cm, 4 · 50 cm"]
+    - ["The coloured lines show black cables. Press each plug in until it clicks.", "De fargede linjene viser svarte kabler. Trykk inn hver plugg til den klikker.", "Цветные линии обозначают чёрные кабели. Вставляйте штекеры до щелчка.", "Die farbigen Linien zeigen schwarze Kabel. Drücke jeden Stecker ein, bis er einrastet."]
+  details:
+    - ["Fit the rechargeable battery first. Six AA batteries also fit.", "Sett først i det oppladbare batteriet. Det er også plass til seks AA-batterier.", "Сначала установите аккумулятор. Подойдут и шесть батареек AA.", "Setze zuerst den Akku ein. Sechs AA-Batterien passen auch."]
+    - ["The original from the Home Set has side panels. This version uses only the Core Set and has none.", "Originalen fra Home-settet har sidepaneler. Denne versjonen bruker bare Grunnsettet og har ingen.", "У оригинала из домашнего набора есть боковые панели. Эта версия собирается только из базового набора, и панелей в ней нет.", "Das Original aus dem Home-Set hat Seitenverkleidungen. Diese Version braucht nur das Basis-Set und hat keine."]
 spik3r:
   base:
     - ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
