@@ -34,7 +34,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Flipper Sumo](robots/flipper-sumo) | Illustrated | [LDraw](cad/lessons/geometry/models/flipper-sumo/model.ldr) |
 | [Flipper Sumo Core](robots/flipper-sumo-core) | Illustrated | [LDraw](cad/lessons/geometry/models/flipper-sumo-core/model.ldr) |
 | [Four-wheel Sumo](robots/four-wheel-sumo) | Illustrated | [LDraw](cad/lessons/geometry/models/four-wheel-sumo/model.ldr) |
-| [GRIPP3R](robots/gripp3r) | Original guide only | — |
+| [GRIPP3R](robots/gripp3r) | Illustrated | [LDraw](cad/bonus/geometry/models/gripp3r/model.ldr) |
 | [Gyro Boy](robots/gyro-boy) | Illustrated | [LDraw](cad/rovers/geometry/models/gyro-boy/model.ldr) |
 | [HOMI3](robots/homi3) | Illustrated | — |
 | [I'm Possible Too](robots/im-possible-too) | Illustrated | [LDraw](cad/lessons/geometry/models/im-possible-too/model.ldr) |
@@ -51,6 +51,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Quadcopter](robots/quadcopter) | Illustrated | [LDraw](cad/classroom/geometry/models/quadcopter/model.ldr) |
 | [R3PTAR](robots/r3ptar) | Illustrated | [LDraw](cad/bonus/geometry/models/r3ptar/model.ldr) |
 | [RAC3R](robots/rac3r) | Illustrated | [LDraw](cad/bonus/geometry/models/rac3r/model.ldr) |
+| [Radar System](robots/ev3ram-radar) | Illustrated | [LDraw](cad/licensed/geometry/models/ev3ram-radar/model.ldr) |
 | [Raised-load Cart](robots/raised-load-cart) | Illustrated | [LDraw](cad/vehicles/geometry/models/fll-360/model.ldr) |
 | [ROBODOZ3R](robots/robodoz3r) | Illustrated | [LDraw](cad/bonus/geometry/models/robodoz3r/model.ldr) |
 | [Robot Arm H25](robots/robot-arm) | Illustrated | [LDraw](cad/education/geometry/models/robot-arm/model.ldr) |
