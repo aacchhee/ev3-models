@@ -12,6 +12,21 @@ sources:
   balance: ["Robotsquare","https://robotsquare.com/2014/07/01/tutorial-ev3-self-balancing-robot/"]
 
 activities:
+  sample-level:
+    name: ["Four corners", "Fire hjørner", "Четыре угла", "Vier Ecken"]
+    setup: ["Work with power off at 55–58.", "Jobb med strømmen av i 55–58.", "Отключи питание на шагах 55–58.", "Arbeite in 55–58 ohne Strom."]
+    task: ["Place the box first on the stops, then on the 12 mm block. Test each corner with a slip of paper.", "Sett esken først på stopperne og så på 12 mm klossen. Prøv med papir i hvert hjørne.", "Поставь коробку на упоры, затем на брусок 12 мм. Подложи по очереди полоску бумаги на каждый упор.", "Setz die Schachtel erst auf die Anschläge, dann auf den 12-mm-Block. Prüfe jede Ecke mit einem Papierstreifen."]
+    check: ["Paper catches at all four stops first. With the block it slides free.", "Papiret sitter først fast på alle fire stoppere. Med klossen glir det fritt.", "Сначала бумага зажата на каждом упоре. На бруске она свободно скользит.", "Erst klemmt das Papier an allen Anschlägen. Mit dem Block gleitet es frei."]
+  sample-compare:
+    name: ["Loaded height", "Høyde under last", "Высота под нагрузкой", "Höhe unter Last"]
+    setup: ["Download height.py under Model files at the bottom of the page. In Brick Studio choose Open code.", "Last ned height.py fra Modellfiler nederst på siden. Velg Åpne kode i Brick Studio.", "Скачайте height.py из раздела «Файлы модели» внизу страницы. В Brick Studio выберите «Открыть код».", "Lade height.py unten unter Modelldateien herunter. Wähle in Brick Studio „Code öffnen“."]
+    task: ["Follow 55–63. Record both readings for each sample.", "Følg 55–63. Skriv ned begge målingene for hver prøve.", "Выполни 55–63. Запиши оба показания для каждой пробы.", "Folge 55–63. Notiere beide Werte jeder Probe."]
+    check: ["Pairs must agree within 3 mm and the averages differ by at least 16 mm. Do the heights match your prediction?", "Hvert par må stemme innen 3 mm og gjennomsnittene må avvike minst 16 mm. Gjettet du rett?", "Внутри пары разница до 3 мм, между средними не менее 16 мм. Что получилось?", "Die Werte jedes Paars dürfen höchstens 3 mm abweichen. Zwischen den Mittelwerten müssen mindestens 16 mm liegen. Stimmt deine Vermutung?"]
+  sample-swap:
+    name: ["Swap the labels", "Bytt navn", "Поменяй метки", "Namen tauschen"]
+    setup: ["Download height.py under Model files at the bottom of the page. In Brick Studio choose Open code.", "Last ned height.py fra Modellfiler nederst på siden. Velg Åpne kode i Brick Studio.", "Скачайте height.py из раздела «Файлы модели» внизу страницы. В Brick Studio выберите «Открыть код».", "Lade height.py unten unter Modelldateien herunter. Wähle in Brick Studio „Code öffnen“."]
+    task: ["Let the foam recover fully. Swap A and B and run 59–63 again with the same box.", "La skummet rette seg helt ut. Bytt A og B og gjenta 59–63 med samme eske.", "Подожди, пока поролон расправится. Поменяй A и B местами и повтори 59–63 с той же коробкой.", "Warte, bis der Schaum wieder hochkommt. Vertausche A und B und wiederhole 59–63 mit derselben Schachtel."]
+    check: ["The same physical sample should win under its new name. Check for tilt if it does not.", "Den samme prøven skal vinne med nytt navn. Sjekk om esken heller hvis det ikke stemmer.", "Тот же образец должен быть толще под новой меткой. Иначе проверь наклон.", "Dieselbe Probe sollte unter dem neuen Namen gewinnen. Prüfe sonst die Neigung."]
   claw-gap:
     name: ["The paper test", "Papirprøven", "Проверка бумагой", "Die Papierprobe"]
     setup: ["Use a flat plate with the EV3 and remote off. See step 145.", "Bruk en plan plate med EV3 og fjernkontrollen av. Se trinn 145.", "Выключите EV3 и пульт. Возьмите ровную плиту, как на шаге 145.", "Schalte EV3 und Fernbedienung aus und nimm eine ebene Platte wie in Schritt 145."]

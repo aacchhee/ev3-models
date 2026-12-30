@@ -92,7 +92,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Roost3r](robots/roost3r) | Illustrated | [LDraw](cad/classroom/geometry/models/roost3r/model.ldr) |
 | [Rudolph the Reindeer](robots/ev3ram-rudolph) | Illustrated | [LDraw](cad/licensed/geometry/models/ev3ram-rudolph/model.ldr) |
 | [SamBot](robots/sambot) | Illustrated | [LDraw](cad/lessons/geometry/models/sambot/model.ldr) |
-| [Sample Lab](robots/sample-lab) | Work in progress | [LDraw](cad/machines/geometry/models/fll-748/model.ldr) |
+| [Sample Lab](robots/sample-lab) | Illustrated | [LDraw](cad/machines/geometry/models/fll-748/model.ldr) |
 | [Seesaw](robots/seesaw) | Illustrated | [LDraw](cad/lessons/geometry/models/seesaw/model.ldr) |
 | [SH3LL Game](robots/sh3ll-game) | Illustrated | [LDraw](cad/bonus/geometry/models/sh3ll-game/model.ldr) |
 | [Short Reach](robots/short-reach) | Work in progress | [LDraw](cad/machines/geometry/models/fll-976/model.ldr) |

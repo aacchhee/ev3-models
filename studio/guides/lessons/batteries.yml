@@ -98,3 +98,8 @@ ev3ram-radar:
     - ["Best with the rechargeable battery. You charge it in the finished robot, through the socket below ports 1 to 4.", "Det oppladbare batteriet passer best. Du lader det i den ferdige roboten, i kontakten under port 1 til 4.", "Лучше всего подходит аккумулятор. Его можно заряжать прямо в роботе через гнездо под портами 1–4.", "Am besten passt der Akku. Du lädst ihn im fertigen Roboter, die Buchse liegt unter den Anschlüssen 1 bis 4."]
     - ["6 AA batteries also fit. To change them, pull the motor half off as shown in Change the batteries. Three cables stay in.", "6 AA-batterier passer også. Når du skal bytte dem, trekker du av motordelen som vist i Bytt batterier. Tre kabler blir sittende.", "6 батареек AA тоже подходят. Для замены снимите половину с мотором, как показано в разделе «Замена батареек». Три кабеля отключать не нужно.", "6 AA-Batterien passen auch. Zum Wechseln ziehst du die Motorhälfte ab, wie unter Batterien wechseln gezeigt. Drei Kabel bleiben stecken."]
   robots: [ev3ram-radar]
+sample_lab:
+  text:
+    - ["Charge the pack under ports 1 to 4.", "Lad batteriet under portene 1 til 4.", "Заряжай аккумулятор под портами 1–4.", "Lade den Akku unter den Anschlüssen 1 bis 4."]
+    - ["Six AA cells also fit. Unplug the lead and turn the EV3 over.", "Seks AA-batterier passer også. Trekk ut kabelen og snu EV3.", "Подойдут и шесть батареек AA. Отсоедини кабель и переверни EV3.", "Auch sechs AA-Zellen passen. Zieh das Kabel ab und dreh den EV3 um."]
+  robots: [sample-lab]

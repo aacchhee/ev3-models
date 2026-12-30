@@ -1,6 +1,7 @@
 """A finite offline challenge for each additional build."""
 
 from builders import (
+    SampleLab,
     ChebyshevWalker,
     ChebyshevWheelchair,
     Spirograph,
@@ -187,7 +188,17 @@ def ev3ram_never_ending_game_core(r):
         r.wait(0.1)
 
 
+@brick_lesson(robot=SampleLab)
+def sample_lab_echo(r):
+    if r.distance_mm(4) < 165:
+        r.signal_echo()
+    else:
+        r.wait(0.1)
+
+
 def cases(demo):
+    yield "sample-lab", demo(sample_lab_echo, "https://www.fllcasts.com/materials/748-laboratory-a-lego-mindstorms-ev3-experiment-robot",
+                           "Fit the loaded 12 mm gauge and check for green below 165 mm", {4: (30, [152])})
     yield "ev3ram-radar", demo(ev3ram_radar, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-radar-system/", "Show a green light for the touch input", {2: (16, [1])})
     yield "ev3ram-never-ending-game-core", demo(ev3ram_never_ending_game_core, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-never-ending-game/", "Show a green light for the touch input", {1: (16, [1])})
     yield "ev3ram-never-ending-game", demo(ev3ram_never_ending_game, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-never-ending-game/", "Show a green light for the touch input", {1: (16, [1])})

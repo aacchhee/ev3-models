@@ -1929,19 +1929,19 @@
       ],
       "text": [
         [
-          "Push the axle through both white corners and the middle sensor hole.",
+          "Push the axle through both grey tips, white corners and the middle sensor hole.",
           "Keep the ends flush."
         ],
         [
-          "Skyv akselen gjennom begge hvite hjørner og det midterste sensorhullet.",
+          "Skyv akselen gjennom de grå endene, de hvite hjørnene og det midterste sensorhullet.",
           "La endene ligge i flukt."
         ],
         [
-          "Продень ось через оба белых угла и среднее отверстие датчика.",
+          "Продень ось через серые концы, белые углы и среднее отверстие датчика.",
           "Выровняй концы заподлицо."
         ],
         [
-          "Schieb die Achse durch beide weißen Ecken und das mittlere Sensorloch.",
+          "Schieb die Achse durch die grauen Enden, weißen Ecken und das mittlere Sensorloch.",
           "Beide Enden schließen bündig ab."
         ]
       ],
@@ -1956,7 +1956,7 @@
             59
           ],
           [
-            85,
+            150,
             0,
             0
           ]
@@ -2534,9 +2534,436 @@
           "Leg die Schlaufe nach rechts. Unter den Augen bleibt alles frei."
         ]
       ]
+    },
+    {
+      "id": "centre",
+      "refs": [],
+      "pull": [],
+      "eye": [
+        0.5,
+        -0.26,
+        -1
+      ],
+      "text": [
+        [
+          "On a flat table tape all four white feet down.",
+          "Mark the point below the middle of the eyes on paper.",
+          "Tape the paper down."
+        ],
+        [
+          "Teip alle fire hvite føtter til et plant bord.",
+          "Merk punktet under midten mellom øynene på papir.",
+          "Teip arket fast."
+        ],
+        [
+          "Приклей четыре белые опоры к ровному столу.",
+          "На бумаге отметь точку под серединой между глазами.",
+          "Приклей лист к столу."
+        ],
+        [
+          "Kleb alle vier weißen Füße auf dem ebenen Tisch fest.",
+          "Markiere auf Papier den Punkt unter der Mitte zwischen den Augen.",
+          "Kleb das Papier fest."
+        ]
+      ],
+      "whole": true
+    },
+    {
+      "id": "stops",
+      "refs": [],
+      "pull": [],
+      "eye": [
+        0.5,
+        -0.26,
+        -1
+      ],
+      "text": [
+        [
+          "Draw centred squares of 60 and 96 mm.",
+          "Fix a hard 10 × 10 mm stop, 6 mm high, inside each outer corner.",
+          "Leave the middle clear."
+        ],
+        [
+          "Tegn kvadrater på 60 og 96 mm med samme sentrum.",
+          "Fest en hard stopp på 10 × 10 mm, 6 mm høy, rett innenfor hvert ytre hjørne.",
+          "La midten stå fri."
+        ],
+        [
+          "Начерти вокруг точки квадраты со сторонами 60 и 96 мм.",
+          "Внутри каждого внешнего угла закрепи твёрдый упор 10 × 10 мм высотой 6 мм.",
+          "Оставь центр свободным."
+        ],
+        [
+          "Zeichne mittig Quadrate mit 60 und 96 mm Seitenlänge.",
+          "Befestige an jeder äußeren Ecke innen einen harten Anschlag, 10 × 10 mm und 6 mm hoch.",
+          "Die Mitte bleibt frei."
+        ]
+      ],
+      "whole": true
+    },
+    {
+      "id": "weight",
+      "refs": [],
+      "pull": [],
+      "eye": [
+        0.5,
+        -0.26,
+        -1
+      ],
+      "text": [
+        [
+          "Use a flat, stiff box 96 × 96 × 20 mm.",
+          "An adult tapes weights inside, centred, for 100 ± 1 g with the lid.",
+          "Close it. Check that it rests flat on all four stops."
+        ],
+        [
+          "Bruk en flat, stiv eske, 96 × 96 × 20 mm.",
+          "En voksen teiper vekter midt inni, til 100 ± 1 g med lokk.",
+          "Lukk esken. Sjekk at den hviler flatt på alle fire stoppene."
+        ],
+        [
+          "Возьми жёсткую плоскую коробку 96 × 96 × 20 мм.",
+          "Взрослый закрепляет грузы в центре внутри. Масса с крышкой 100 ± 1 г.",
+          "Закрой коробку. Проверь опору на все четыре упора."
+        ],
+        [
+          "Nimm eine feste flache Schachtel, 96 × 96 × 20 mm.",
+          "Ein Erwachsener klebt mittig Gewichte hinein. Mit Deckel 100 ± 1 g.",
+          "Schließen und flachen Sitz auf allen vier Anschlägen prüfen."
+        ]
+      ],
+      "whole": true
+    },
+    {
+      "id": "gauges",
+      "refs": [],
+      "pull": [],
+      "eye": [
+        0.5,
+        -0.26,
+        -1
+      ],
+      "text": [
+        [
+          "Prepare two hard 60 mm squares, 12 and 36 mm high.",
+          "Check both with callipers.",
+          "Label two 60 mm foam squares A and B. Use 16 and 40 mm heights."
+        ],
+        [
+          "Lag to harde kvadrater på 60 mm, 12 og 36 mm høye.",
+          "Sjekk begge med skyvelære.",
+          "Merk to 60 mm skumkvadrater A og B. Bruk høydene 16 og 40 mm."
+        ],
+        [
+          "Подготовь два твёрдых квадрата 60 мм высотой 12 и 36 мм.",
+          "Проверь оба штангенциркулем.",
+          "Квадраты поролона 60 мм высотой 16 и 40 мм обозначь A и B."
+        ],
+        [
+          "Bereite zwei feste Quadrate mit 60 mm Seitenlänge vor, 12 und 36 mm hoch.",
+          "Prüfe beide mit der Schieblehre.",
+          "Markiere zwei 60-mm-Schaumquadrate, 16 und 40 mm hoch, mit A und B."
+        ]
+      ],
+      "whole": true
+    },
+    {
+      "id": "program",
+      "refs": [],
+      "pull": [],
+      "eye": [
+        0.5,
+        -0.26,
+        -1
+      ],
+      "text": [
+        [
+          "Get height.py from Model files below.",
+          "In Brick Studio choose Open code and start it.",
+          "Centre cancels. Each prompt waits one minute."
+        ],
+        [
+          "Hent height.py fra Modellfiler nederst.",
+          "Velg Åpne kode i Brick Studio og start.",
+          "Midtknappen avbryter. Du har ett minutt per valg."
+        ],
+        [
+          "Внизу в «Файлах модели» возьми height.py.",
+          "В Brick Studio выбери «Открыть код» и запусти.",
+          "Центр отменяет. На каждый выбор даётся минута."
+        ],
+        [
+          "Hol height.py unten bei Modelldateien.",
+          "Wähle in Brick Studio „Code öffnen“ und starte.",
+          "Die Mitte bricht ab. Pro Abfrage hast du eine Minute."
+        ]
+      ],
+      "whole": true
+    },
+    {
+      "id": "calibrate",
+      "refs": [],
+      "pull": [],
+      "eye": [
+        0.5,
+        -0.26,
+        -1
+      ],
+      "text": [
+        [
+          "Centre the 12 mm block. Lower the box gently onto it.",
+          "Check all corners clear the stops. Hands away, tap Right.",
+          "When asked, repeat with the 36 mm block instead."
+        ],
+        [
+          "Legg 12 mm klossen i midten. Senk esken forsiktig på den.",
+          "Sjekk klaring over alle stoppene. Hendene unna, trykk høyre.",
+          "Bytt til 36 mm klossen når skjermen ber om det og gjenta."
+        ],
+        [
+          "Поставь в центр брусок 12 мм. Плавно опусти на него коробку.",
+          "Проверь зазоры над всеми упорами. Убери руки и нажми вправо.",
+          "По запросу замени брусок на 36 мм и повтори."
+        ],
+        [
+          "Leg den 12-mm-Block mittig auf. Senk die Schachtel sanft darauf.",
+          "Prüfe den Abstand zu allen Anschlägen. Hände weg, rechts drücken.",
+          "Auf Aufforderung mit dem 36-mm-Block wiederholen."
+        ]
+      ],
+      "whole": true
+    },
+    {
+      "id": "first",
+      "refs": [],
+      "pull": [],
+      "eye": [
+        0.5,
+        -0.26,
+        -1
+      ],
+      "text": [
+        [
+          "Replace the block with A. Lower the box flat.",
+          "If it tilts or touches a stop, cancel.",
+          "Otherwise let go and tap Right at once. Stand back for six seconds."
+        ],
+        [
+          "Bytt klossen med A. Senk esken flatt.",
+          "Avbryt hvis esken heller eller treffer en stopp.",
+          "Ellers slipp og trykk høyre straks. Tre tilbake i seks sekunder."
+        ],
+        [
+          "Замени брусок на A. Опусти коробку ровно.",
+          "При наклоне или касании упора отмени опыт.",
+          "Иначе отпусти коробку и сразу нажми вправо. Отойди на шесть секунд."
+        ],
+        [
+          "Nimm statt des Blocks A. Senk die Schachtel waagerecht ab.",
+          "Bei Schieflage oder Kontakt mit einem Anschlag abbrechen.",
+          "Sonst loslassen und sofort rechts drücken. Sechs Sekunden zurücktreten."
+        ]
+      ],
+      "whole": true
+    },
+    {
+      "id": "repeat",
+      "refs": [],
+      "pull": [],
+      "eye": [
+        0.5,
+        -0.26,
+        -1
+      ],
+      "text": [
+        [
+          "Note the loaded height in mm.",
+          "Repeat 61 for B, then A and B again as shown.",
+          "Lift off the box between samples."
+        ],
+        [
+          "Skriv ned høyden under belastning i mm.",
+          "Gjenta 61 for B, så for A og B igjen som vist.",
+          "Løft av esken mellom prøvene."
+        ],
+        [
+          "Запиши высоту под нагрузкой в мм.",
+          "Повтори 61 для B, затем снова для A и B по подсказке.",
+          "Между пробами снимай коробку."
+        ],
+        [
+          "Notiere die Höhe unter Last in mm.",
+          "Wiederhole 61 für B, dann nochmals für A und B wie angezeigt.",
+          "Heb die Schachtel dazwischen ab."
+        ]
+      ],
+      "whole": true
+    },
+    {
+      "id": "verify",
+      "refs": [],
+      "pull": [],
+      "eye": [
+        0.5,
+        -0.26,
+        -1
+      ],
+      "text": [
+        [
+          "Check the 12 mm block once more as in 60.",
+          "Read the two averages. Which sample is thicker under 100 g?",
+          "Remove the box."
+        ],
+        [
+          "Sjekk 12 mm klossen igjen som i 60.",
+          "Les de to gjennomsnittene. Hvilken prøve er tykkest under 100 g?",
+          "Ta av esken."
+        ],
+        [
+          "Ещё раз проверь брусок 12 мм как в 60.",
+          "Сравни два средних значения. Что толще под грузом 100 г?",
+          "Сними коробку."
+        ],
+        [
+          "Prüfe noch einmal den 12-mm-Block wie in 60.",
+          "Lies die beiden Mittelwerte ab. Welche Probe ist unter 100 g dicker?",
+          "Nimm die Schachtel ab."
+        ]
+      ],
+      "whole": true
+    },
+    {
+      "id": "reject",
+      "refs": [],
+      "pull": [],
+      "eye": [
+        0.5,
+        -0.26,
+        -1
+      ],
+      "text": [
+        [
+          "No pair of readings? Leave the result blank.",
+          "Check the tower, load and level surface.",
+          "After the foam recovers, repeat 59–63 with A and B swapped."
+        ],
+        [
+          "Ingen tallpar? La resultatet stå tomt.",
+          "Sjekk tårnet, vekten og at underlaget er plant.",
+          "Når skummet retter seg, gjenta 59–63 med A og B byttet om."
+        ],
+        [
+          "Нет пары значений? Оставь результат пустым.",
+          "Проверь башню, груз и ровность стола.",
+          "Когда поролон расправится, поменяй A и B местами и повтори 59–63."
+        ],
+        [
+          "Kein Wertepaar? Lass das Ergebnis offen.",
+          "Prüfe Turm, Last und ebenen Stand.",
+          "Wenn der Schaum zurückfedert, vertausche A und B und wiederhole 59–63."
+        ]
+      ],
+      "whole": true
+    },
+    {
+      "id": "open-pack",
+      "refs": [],
+      "pull": [],
+      "eye": [
+        0.5,
+        -0.26,
+        -1
+      ],
+      "text": [
+        [
+          "Switch off. Unplug 4 and turn the EV3 over.",
+          "Pull off both grey feet with their pins.",
+          "Press the catches and lift the pack."
+        ],
+        [
+          "Slå av. Trekk ut 4 og snu EV3.",
+          "Ta av begge grå føtter med pinnene.",
+          "Trykk inn låsene og løft pakken."
+        ],
+        [
+          "Выключи питание. Отключи 4 и переверни EV3.",
+          "Сними обе серые опоры со штифтами.",
+          "Сожми защёлки и подними аккумулятор."
+        ],
+        [
+          "Schalte aus. Zieh 4 ab und dreh den EV3 um.",
+          "Zieh die beiden grauen Füße mit Stiften ab.",
+          "Drück die Rasten und heb den Akku heraus."
+        ]
+      ],
+      "whole": true,
+      "optional": 1
+    },
+    {
+      "id": "cells",
+      "refs": [],
+      "pull": [],
+      "eye": [
+        0.5,
+        -0.26,
+        -1
+      ],
+      "text": [
+        [
+          "Fit the charged pack as in 49 or six AA cells following + and −.",
+          "Hook the lid over the cells and click it shut.",
+          "Repeat 50–54 and check the marks at 55–56."
+        ],
+        [
+          "Sett i ladet pakke som i 49 eller seks AA-batterier etter + og −.",
+          "Hekt på lokket over batteriene og lukk det.",
+          "Gjenta 50–54 og sjekk merkene fra 55–56."
+        ],
+        [
+          "Установи заряженный аккумулятор как в 49 или шесть батареек AA по знакам + и −.",
+          "Зацепи и защёлкни крышку над батарейками.",
+          "Повтори 50–54 и проверь метки из 55–56."
+        ],
+        [
+          "Setz den geladenen Akku wie in 49 oder sechs AA-Zellen nach + und − ein.",
+          "Häng den Deckel über den Zellen ein und drück ihn zu.",
+          "Wiederhole 50–54 und prüfe die Markierungen aus 55–56."
+        ]
+      ],
+      "whole": true,
+      "optional": 1
     }
   ],
-  "drawing": {},
+  "drawing": {
+    "lock": {
+      "section": {
+        "axle": 59,
+        "parts": [
+          22,
+          25,
+          58,
+          50,
+          47
+        ],
+        "covered": [
+          25,
+          58,
+          50
+        ],
+        "eye": [
+          0,
+          0,
+          -1
+        ],
+        "hideBack": true,
+        "size": [
+          804,
+          492
+        ],
+        "scale": 6
+      }
+    }
+  },
   "cover": {
     "refs": [
       1,
@@ -2682,18 +3109,43 @@
       "4": "ultrasonic"
     },
     "summary": [
-      "...",
-      "...",
-      "...",
-      "..."
+      "How thick is the foam under 100 g? The eyes measure the height of a box on top.",
+      "Hvor tykt er skummet under 100 g? Øynene måler høyden på en eske oppå.",
+      "Какова толщина поролона под грузом 100 г? Глаза измеряют высоту коробки сверху.",
+      "Wie dick ist der Schaum unter 100 g? Die Augen messen die Höhe der Schachtel darauf."
     ],
-    "use": [],
+    "use": [
+      [
+        "Work with an adult. Use dry, flat foam that recovers quickly. Keep the box level. Stop if it touches a corner stop.",
+        "Jobb med en voksen. Bruk tørt, flatt skum som spretter raskt tilbake. Hold esken vannrett. Stopp hvis den berører en hjørnestopp.",
+        "Работай со взрослым. Возьми сухой ровный поролон, который быстро расправляется. Держи коробку горизонтально. При касании упора остановись.",
+        "Arbeite mit einem Erwachsenen. Nimm trockenen, ebenen, schnell rückfedernden Schaum. Halte die Schachtel waagerecht. Bei Kontakt mit einem Anschlag abbrechen."
+      ],
+      [
+        "Download height.py under Model files at the bottom of the page. In Brick Studio choose Open code.",
+        "Last ned height.py fra Modellfiler nederst på siden. Velg Åpne kode i Brick Studio.",
+        "Скачайте height.py из раздела «Файлы модели» внизу страницы. В Brick Studio выберите «Открыть код».",
+        "Lade height.py unten unter Modelldateien herunter. Wähle in Brick Studio „Code öffnen“."
+      ]
+    ],
     "credit": [
-      "Model inspired by Fllcasts",
-      "Model inspired by Fllcasts",
-      "Model inspired by Fllcasts",
-      "Model inspired by Fllcasts"
+      "Drawn by Brick Studio, with parts from LDraw.org (CC BY 2.0, 4.0) · Model inspired by Fllcasts",
+      "Tegnet av Brick Studio med deler fra LDraw.org (CC BY 2.0, 4.0) · Model inspired by Fllcasts",
+      "Нарисовано Brick Studio с деталями LDraw.org (CC BY 2.0, 4.0) · Model inspired by Fllcasts",
+      "Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Model inspired by Fllcasts"
     ],
-    "projects": []
+    "projects": [
+      "sample-level",
+      "sample-compare",
+      "sample-swap"
+    ],
+    "extra": [
+      [
+        "Change the batteries",
+        "Bytt batterier",
+        "Замена батарей",
+        "Batterien wechseln"
+      ]
+    ]
   }
 }
