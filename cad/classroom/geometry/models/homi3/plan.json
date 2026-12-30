@@ -26,12 +26,6 @@
         "Замена батареек",
         "Batterien wechseln"
       ]
-    ],
-    "leadSteps": [
-      74,
-      75,
-      76,
-      77
     ]
   },
   "steps": [
@@ -2781,7 +2775,7 @@
           "Установите обе балки с пятью отверстиями, вставив по штифту с каждого конца."
         ],
         [
-          "Bringe beide Balken mit fünf Löchern an. Setze an jedem Ende einen Stift ein."
+          "Setze beide Fünferbalken mit je einem Stift an den Enden auf."
         ]
       ],
       "pull": [
@@ -3872,7 +3866,7 @@
           "Наденьте четыре красные стопорные втулки на стойки так, чтобы штифты смотрели вверх."
         ],
         [
-          "Stecke vier rote Anschlagbuchsen auf die Stützen. Die Stifte zeigen nach oben."
+          "Stecke vier rote Stiftbuchsen von oben auf die Stützen."
         ]
       ],
       "pull": [
@@ -4669,7 +4663,7 @@
       "text": [
         [
           "Blue marks the 25 cm lead from the middle motor to A.",
-          "Loop it outside the brace. Keep the gear free."
+          "Loop it outside the brace, clear of the gear."
         ],
         [
           "Blått viser kabelen på 25 cm fra midtmotoren til A.",
@@ -4843,9 +4837,9 @@
         [
           "1",
           [
-            -83,
-            -230,
-            -287
+            -66,
+            -237,
+            -284
           ],
           64,
           -55,
@@ -4962,24 +4956,24 @@
       "refs": [],
       "text": [
         [
-          "Lift the EV3 straight up. Hold the four posts down.",
+          "Lift the EV3 straight off the four posts.",
           "Change the pack or six AA cells and close both catches.",
-          "Refit in reverse order. Check the leads again."
+          "Refit in reverse order and check the leads."
         ],
         [
-          "Løft EV3 rett opp. Hold de fire støttene nede.",
+          "Løft EV3 rett opp fra de fire støttene.",
           "Bytt batteripakken eller seks AA-batterier og lukk begge låsene.",
-          "Sett alt tilbake i motsatt rekkefølge. Sjekk kablene."
+          "Sett alt tilbake i motsatt rekkefølge og sjekk kablene."
         ],
         [
-          "Подними EV3, придерживая четыре стойки.",
-          "Замени аккумулятор или шесть батареек AA. Закрой обе защёлки.",
-          "Собери в обратном порядке. Проверь кабели."
+          "Подними EV3 прямо вверх с четырёх стоек.",
+          "Замени аккумулятор или шесть батареек AA и закрой обе защёлки.",
+          "Собери в обратном порядке и проверь кабели."
         ],
         [
-          "Hebe den EV3 gerade hoch. Halte die vier Stützen unten.",
-          "Wechsle den Akku oder sechs AA-Batterien. Schließe beide Riegel.",
-          "Baue alles in umgekehrter Reihenfolge an. Prüfe die Kabel."
+          "Hebe den EV3 senkrecht von den vier Stützen ab.",
+          "Wechsle Akku oder sechs AA-Batterien und schließe beide Riegel.",
+          "Baue alles in umgekehrter Reihenfolge ein und prüfe die Kabel."
         ]
       ],
       "pull": [],
@@ -5135,33 +5129,38 @@
       "points": [
         [
           -154,
-          -116,
-          100
+          -108,
+          99
         ],
         [
-          -179,
-          -135,
-          64
+          -163,
+          -131,
+          49
         ],
         [
-          -168,
-          -125,
-          -45
+          -165,
+          -126,
+          -50
         ],
         [
-          -164,
-          -143,
-          -155
+          -175,
+          -123,
+          -153
         ],
         [
-          -144,
-          -182,
-          -231
+          -152,
+          -169,
+          -230
         ],
         [
-          -83,
-          -230,
-          -287
+          -93,
+          -219,
+          -283
+        ],
+        [
+          -66,
+          -237,
+          -284
         ]
       ]
     }

@@ -32,7 +32,7 @@ def check(library):
     rows = model(library, HERE / 'model.ldr')
     steps = json.loads((HERE / 'plan.json').read_text(encoding="utf8"))["steps"]
     order = [i for s in steps for i in s["refs"]]
-    assert len(rows) == len(order) == 226 and rows[-1][0] == sum(bool(s["refs"]) for s in steps)
+    assert len(rows) == len(order) == 226 and rows[-1][0] == max(i for i,s in enumerate(steps,1) if s["refs"])
     assert sorted(order) == list(range(1, 227))
     assert Counter(p for _, p, _ in rows)["32525.dat"] == 4
     by_id = dict(zip(order, rows, strict=True))

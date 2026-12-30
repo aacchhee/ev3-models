@@ -22,3 +22,11 @@ python tools/routine-check/battery.py "$H/model.ldr"
 ```
 
 Outputs are numbered WebP views, cover.webp and model.json in robots/homi3/guide. At steps 8–15, 24–30, 35–42 and 47–57, work on the loose assemblies until the joining view. Cable traces identify the plugs. The leads themselves are black.
+
+## Working height
+
+The drive tyres reach 54 LDraw units below the axle. The rear roller reaches the same plane 280 units behind. The rail and colour sensor housings end at 30, leaving 9.6 mm on a flat board. For a conservative fit check allow 2 mm tyre compression, 0.5 mm axle play, 1 mm frame droop and 0.5 mm raised tape. Even at a front corner 150 units ahead and 210 to one side, the loss from two loaded wheels is at most 2.5 × (1 + 150/280) = 3.84 mm. The extreme roll case with one wheel unloaded loses less there, since 210/160 < 1 + 150/280. This leaves 4.26 mm. The two roller cheeks reach 49 units below the axle and have just 2 mm of clearance. Check them on the actual board. Avoid ridges and joints.
+
+The ground check assumes both battery masses stay within that compression allowance. Measure the actual black and white readings under the fitted battery. A different floor or tyre can change the contrast. Allow at least 25 points. The 20° pulses give at most 7.54 mm per outer wheel before slip. B is left and C right when facing the gear end. A bright spot steers right toward black, a dark spot left toward white. The Studio files use negative for left. The Python profile uses positive for left. Keep the wheel order unchanged.
+
+The nominal paths with both keyed ends are 23.90 cm (A), 31.90 cm (B), 30.53 cm (C) and 24.33 cm (1). Let slack bow out above the wheels. Keep the loop from B above the lead from 1. Check that neither is taut and that the charger and USB plug can be inserted without pushing a cable against the wheel.

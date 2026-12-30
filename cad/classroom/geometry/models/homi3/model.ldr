@@ -23,11 +23,15 @@
 0 !BRICKSTUDIO ID 5
 1 72 -130 0 0 1 0 0 0 1 0 0 0 1 55013.dat
 0 STEP
+0 first-motor
+0 STEP
 0 second-hub
 0 !BRICKSTUDIO ID 6
 1 15 80 0 0 1 0 0 0 1 0 0 0 1 95658.dat
 0 !BRICKSTUDIO ID 9
 1 72 130 0 0 -1 0 0 0 1 0 0 0 -1 55013.dat
+0 STEP
+0 second-motor
 0 STEP
 0 back-pins
 0 !BRICKSTUDIO ID 11
@@ -104,6 +108,8 @@
 1 0 100 10 -340 0 1 0 1 0 0 0 0 -1 2780.dat
 0 !BRICKSTUDIO ID 39
 1 1 90 0 -320 1 0 0 0 1 0 0 0 1 43093.dat
+0 STEP
+0 join-tail
 0 STEP
 0 tail-lock
 0 !BRICKSTUDIO ID 35
@@ -235,6 +241,8 @@
 0 !BRICKSTUDIO ID 90
 1 0 200 10 -300 0 1 0 1 0 0 0 0 -1 2780.dat
 0 STEP
+0 rail-ends
+0 STEP
 0 rail-lock
 0 !BRICKSTUDIO ID 77
 1 0 -120 20 -120 0 0 -1 0 1 0 1 0 0 32526.dat
@@ -303,6 +311,8 @@
 0 !BRICKSTUDIO ID 116
 1 4 0 20 70 0 0 1 0 -1 0 1 0 0 32062.dat
 0 STEP
+0 join-centre
+0 STEP
 0 bridge
 0 !BRICKSTUDIO ID 117
 1 0 0 0 140 0 0 1 0 1 0 -1 0 0 32524.dat
@@ -330,6 +340,8 @@
 1 0 -120 -20 140 0 0 1 0 1 0 -1 0 0 40490.dat
 0 !BRICKSTUDIO ID 130
 1 0 120 -20 140 0 0 1 0 1 0 -1 0 0 40490.dat
+0 STEP
+0 bridge-on
 0 STEP
 0 back-bends
 0 !BRICKSTUDIO ID 127
@@ -475,6 +487,8 @@
 0 !BRICKSTUDIO ID 185
 1 71 0 -204 68 1 0 0 0 0.8 0.6 0 -0.6 0.8 44294.dat
 0 STEP
+0 tool-seat
+0 STEP
 0 rear-posts
 0 !BRICKSTUDIO ID 187
 1 4 -60 -120 -240 1 0 0 0 0 1 0 -1 0 3713.dat
@@ -504,6 +518,8 @@
 1 4 60 -160 -240 0 1 0 -1 0 0 0 0 1 32054.dat
 0 !BRICKSTUDIO ID 197
 1 4 40 -160 0 0 1 0 -1 0 0 0 0 1 32054.dat
+0 STEP
+0 post-seat
 0 STEP
 0 brick
 0 !BRICKSTUDIO ID 198
@@ -545,6 +561,8 @@
 0 !BRICKSTUDIO ID 212
 1 0 -200 -10 -240 0 1 0 1 0 0 0 0 -1 2780.dat
 0 STEP
+0 first-trim
+0 STEP
 0 second-panel
 0 !BRICKSTUDIO ID 213
 1 15 200 -20 -160 -1 0 0 0 1 0 0 0 -1 64391.dat
@@ -565,6 +583,8 @@
 0 !BRICKSTUDIO ID 220
 1 0 200 -10 -240 0 1 0 1 0 0 0 0 -1 2780.dat
 0 STEP
+0 second-trim
+0 STEP
 0 lens
 0 !BRICKSTUDIO ID 221
 1 15 -200 -40 100 0 -1 0 0 0 -1 1 0 0 95650.dat
@@ -580,3 +600,21 @@
 1 1 -200 -10 120 0 -1 0 -1 0 0 0 0 -1 43093.dat
 0 !BRICKSTUDIO ID 226
 1 1 -200 -10 80 0 -1 0 -1 0 0 0 0 -1 43093.dat
+0 STEP
+0 floor
+0 STEP
+0 lead-a
+0 STEP
+0 lead-b
+0 STEP
+0 lead-c
+0 STEP
+0 lead-1
+0 STEP
+0 ready
+0 STEP
+0 disconnect
+0 STEP
+0 release
+0 STEP
+0 lift
