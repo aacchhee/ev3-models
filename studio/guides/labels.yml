@@ -342,3 +342,6 @@ wireRudolphD: ["Right front leg", "Høyre forbein", "Правая передня
 wireRudolphB: ["Head", "Hode", "Голова", "Kopf"]
 wireRudolph1: ["Nose", "Nese", "Нос", "Nase"]
 wireRudolph4: ["Remote", "Fjernkontroll", "Пульт", "Fernbedienung"]
+low-tower-crane: ["Low Tower Crane", "Lav tårnkran", "Низкий башенный кран", "Niedriger Turmkran"]
+role-gripper: ["Gripper", "Griper", "Захват", "Greifer"]
+role-arm: ["Arm", "Arm", "Стрела", "Arm"]

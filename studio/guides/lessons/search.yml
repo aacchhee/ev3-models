@@ -3,7 +3,7 @@
 - words: sumo сумо
   robots: [simple-sugo, triple-torque, sambot, flipper-sumo, four-wheel-sumo]
 - words: grip grab claw griper gripeklo gripe захват клешня greifen greifer
-  robots: [robot-arm, gripp3r]
+  robots: [robot-arm, gripp3r, low-tower-crane]
 - words: lift fork løfte gaffel поднимать вилы heben gabel
   robots: [bobb3e, driving-bas3, triple-torque, flipper-sumo]
 - words: animal dyr животное животные tier tiere

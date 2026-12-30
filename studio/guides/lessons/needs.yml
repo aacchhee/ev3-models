@@ -497,3 +497,10 @@ flipper-sumo-core:
     - ["For remote control, build the Home Set 31313 version.", "Bygg versjonen for Home-sett 31313 for å bruke fjernkontroll.", "Для управления с пульта соберите модель из домашнего набора 31313.", "Für die Fernbedienung baue die Version für das Home-Set 31313."]
   fit:
     - ["Use the rechargeable pack first. You can charge it in place. For 6 AA cells, follow steps 102–112 with a helper. Leave cable 4 connected.", "Bruk helst batteripakken. Du kan lade den på plass. For 6 AA-batterier følger du trinn 102–112 med en hjelper. La kabel 4 stå i.", "Лучше взять аккумулятор. Его можно заряжать на месте. Для 6 батареек AA выполните шаги 102–112 вдвоём. Оставьте кабель 4 подключённым.", "Nimm am besten den Akku. Du kannst ihn im Modell laden. Für 6 AA-Batterien macht ihr die Schritte 102–112 zu zweit. Lasst Kabel 4 angeschlossen."]
+low-tower-crane:
+  base:
+    - ["Core Set 45544", "Grunnsett 45544", "Базовый набор 45544", "Grundset 45544"]
+  cables:
+    - ["One 25 cm lead and one 35 cm lead. Both are black.", "Én kabel på 25 cm og én på 35 cm. Begge er svarte.", "Чёрные кабели 25 см и 35 см, по одному.", "Ein 25-cm-Kabel und ein 35-cm-Kabel, beide schwarz."]
+  materials:
+    - ["Tiny empty paper cup with a paper handle, up to 4 g. A low box about 5 cm high.", "Liten tom pappkopp med papirhank, høyst 4 g. En eske på omtrent 5 cm.", "Пустой бумажный стаканчик с бумажной ручкой до 4 г. Коробка высотой около 5 см.", "Kleiner leerer Pappbecher mit Papierhenkel, höchstens 4 g. Schachtel von etwa 5 cm Höhe."]
