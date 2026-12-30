@@ -4,6 +4,8 @@ Illustrated
 
 [LDraw model](../../cad/bonus/geometry/models/mr-b3am/model.ldr)
 
+[Step plan](../../cad/bonus/geometry/models/mr-b3am/plan.json) · [Editing instructions](../../STEP-PLANS.md)
+
 [Build notes](../../cad/bonus/geometry/models/mr-b3am/BUILD.md)
 
 Source · [Kenneth R. Madsen](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf) · [YouTube](https://www.youtube.com/watch?v=cHqcVDHtjHk)
