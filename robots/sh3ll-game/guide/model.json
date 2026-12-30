@@ -857,38 +857,38 @@
   },
   {
    "text": [
-    "Fit the long blue pin in the middle of the short arm, short end first.\nAdd a black pin beside the bend.",
-    "Sett den lange blå pinnen i midten av den korte armen med kort ende først.\nSett en svart pinne ved knekken.",
-    "Вставь длинный синий штифт коротким концом в середину короткого плеча.\nВставь чёрный штифт у изгиба.",
-    "Stecke den langen blauen Stift mit dem kurzen Ende in die Mitte des kurzen Arms.\nSetze einen schwarzen Stift neben den Knick."
+    "Push the short end of the long blue pin into the middle hole of the short arm.\nPut a black pin at the bend.",
+    "Sett den korte enden av den lange blå pinnen i det midterste hullet på den korte armen.\nSett en svart pinne i knekken.",
+    "Вставьте длинный синий штифт коротким концом в среднее отверстие короткого плеча.\nВставьте чёрный штифт в отверстие на сгибе.",
+    "Stecke das kurze Ende des langen blauen Stifts ins mittlere Loch des kurzen Arms.\nSetze einen schwarzen Stift in den Knick."
    ],
-   "parts": "2780-0:1 32009-0:1 6558-1:1"
+   "parts": "2780-0:1 32271-0:1 6558-1:1"
   },
   {
    "text": [
-    "Press a 3-hole beam onto both pins.",
-    "Trykk en bjelke med 3 hull på begge pinnene.",
-    "Надень балку на 3 отверстия на оба штифта.",
-    "Drücke einen 3er-Balken auf beide Stifte."
+    "Press a 3-hole beam onto both pins.\nPush a black pin into its free hole from the side where the blue pin sticks out.",
+    "Trykk en bjelke med tre hull på begge pinnene.\nSett en svart pinne i det ledige hullet fra siden der den blå pinnen stikker ut.",
+    "Наденьте балку с тремя отверстиями на оба штифта.\nВставьте чёрный штифт в свободное отверстие со стороны выступающего синего конца.",
+    "Drücke einen Träger mit drei Löchern auf beide Stifte.\nStecke einen schwarzen Stift von der Seite mit dem vorstehenden blauen Ende ins freie Loch."
    ],
-   "parts": "32523-0:1",
-   "detail": 1
+   "parts": "2780-0:1 32523-0:1",
+   "detail": 2
   },
   {
    "text": [
-    "Use two blue axle pins.\nInsert the cross end at the bottom and the round end just below the bend.",
-    "Bruk to blå akselpinner.\nSett kryssenden nederst og den runde enden rett under knekken.",
-    "Возьми два синих штифта с осью.\nВнизу вставь крестовый конец, у изгиба круглый.",
-    "Nimm zwei blaue Achsstifte.\nStecke unten das Kreuzende ein und direkt unter dem Knick das runde Ende."
+    "Push the cross end of a blue axle pin into the bottom cross hole.\nPut the round end of the other in the fifth hole from the bottom.",
+    "Sett korsenden av en blå akselpinne i det nederste krysshullet.\nSett den runde enden av den andre i det femte hullet nedenfra.",
+    "Вставьте синий штифт с полуосью крестообразным концом в нижнее крестообразное отверстие.\nВставьте второй круглым концом в пятое отверстие снизу.",
+    "Stecke das Kreuzende eines blauen Achsstifts ins unterste Kreuzloch.\nStecke das runde Ende des anderen ins fünfte Loch von unten."
    ],
    "parts": "43093-1:2"
   },
   {
    "text": [
-    "Hold a tall panel beside the beam.\nTuck its bottom edge under the blue pin.\nHold the panel until you join it to the upright in step 97.",
-    "Hold et høyt panel ved siden av bjelken.\nFør den nedre kanten under den blå pinnen.\nHold panelet til du fester det til stolpen i trinn 97.",
-    "Приложи высокую панель к балке.\nЗаведи нижний край под синий штифт.\nПридерживай панель, пока не прикрепишь её к стойке на шаге 97.",
-    "Halte die hohe Verkleidung neben den Balken.\nSchiebe den unteren Rand unter den blauen Stift.\nHalte das Paneel fest, bis du es in Schritt 97 am Pfosten befestigst."
+    "Hold the tall panel against the outside of the beam.\nHold the panel until you join it to the upright in step 97.",
+    "Hold det høye panelet mot utsiden av bjelken.\nHold panelet til du fester det til stolpen i trinn 97.",
+    "Прижмите высокую панель к балке снаружи.\nПридерживай панель, пока не прикрепишь её к стойке на шаге 97.",
+    "Halte das hohe Paneel außen an den Träger.\nHalte das Paneel fest, bis du es in Schritt 97 am Pfosten befestigst."
    ],
    "parts": "64393-15:1"
   },
@@ -912,48 +912,48 @@
   },
   {
    "text": [
-    "Press the other double-bent beam onto all four pins.\nMatch the cross holes to the blue cross ends.",
-    "Trykk den andre dobbeltknekte bjelken på de fire pinnene.\nRett krysshullene mot de blå akselendene.",
-    "Надень вторую балку с двумя изгибами на четыре штифта.\nСовмести крестовые отверстия с синими концами осей.",
-    "Drücke den zweiten Doppelknickbalken auf die vier Stifte.\nRichte die Kreuzlöcher an den blauen Achsenden aus."
+    "Press the double-bent beam onto all four pins.\nMatch the cross holes to the blue cross ends.",
+    "Trykk den dobbeltknekte bjelken på alle fire pinnene.\nRett krysshullene mot de blå akselendene.",
+    "Наденьте балку с двумя изгибами на все четыре штифта.\nСовместите крестообразные отверстия с синими концами осей.",
+    "Drücke den doppelt geknickten Träger auf alle vier Stifte.\nRichte die Kreuzlöcher an den blauen Achsenden aus."
    ],
    "parts": "32009-0:1",
    "detail": 1
   },
   {
    "text": [
-    "Fit the long blue pin in the middle of the short arm, short end first.\nAdd a black pin beside the bend.",
-    "Sett den lange blå pinnen i midten av den korte armen med kort ende først.\nSett en svart pinne ved knekken.",
-    "Вставь длинный синий штифт коротким концом в середину короткого плеча.\nВставь чёрный штифт у изгиба.",
-    "Stecke den langen blauen Stift mit dem kurzen Ende in die Mitte des kurzen Arms.\nSetze einen schwarzen Stift neben den Knick."
+    "Push the short end of the long blue pin into the middle hole of the short arm.\nPut a black pin at the bend.",
+    "Sett den korte enden av den lange blå pinnen i det midterste hullet på den korte armen.\nSett en svart pinne i knekken.",
+    "Вставьте длинный синий штифт коротким концом в среднее отверстие короткого плеча.\nВставьте чёрный штифт в отверстие на сгибе.",
+    "Stecke das kurze Ende des langen blauen Stifts ins mittlere Loch des kurzen Arms.\nSetze einen schwarzen Stift in den Knick."
    ],
-   "parts": "2780-0:1 32009-0:1 6558-1:1"
+   "parts": "2780-0:1 32271-0:1 6558-1:1"
   },
   {
    "text": [
-    "Press a 3-hole beam onto both pins.",
-    "Trykk en bjelke med 3 hull på begge pinnene.",
-    "Надень балку на 3 отверстия на оба штифта.",
-    "Drücke einen 3er-Balken auf beide Stifte."
+    "Press a 3-hole beam onto both pins.\nPush a black pin into its free hole from the side where the blue pin sticks out.",
+    "Trykk en bjelke med tre hull på begge pinnene.\nSett en svart pinne i det ledige hullet fra siden der den blå pinnen stikker ut.",
+    "Наденьте балку с тремя отверстиями на оба штифта.\nВставьте чёрный штифт в свободное отверстие со стороны выступающего синего конца.",
+    "Drücke einen Träger mit drei Löchern auf beide Stifte.\nStecke einen schwarzen Stift von der Seite mit dem vorstehenden blauen Ende ins freie Loch."
    ],
-   "parts": "32523-0:1",
-   "detail": 1
+   "parts": "2780-0:1 32523-0:1",
+   "detail": 2
   },
   {
    "text": [
-    "Use two blue axle pins.\nInsert the cross end at the bottom and the round end just below the bend.",
-    "Bruk to blå akselpinner.\nSett kryssenden nederst og den runde enden rett under knekken.",
-    "Возьми два синих штифта с осью.\nВнизу вставь крестовый конец, у изгиба круглый.",
-    "Nimm zwei blaue Achsstifte.\nStecke unten das Kreuzende ein und direkt unter dem Knick das runde Ende."
+    "Push the cross end of a blue axle pin into the bottom cross hole.\nPut the round end of the other in the fifth hole from the bottom.",
+    "Sett korsenden av en blå akselpinne i det nederste krysshullet.\nSett den runde enden av den andre i det femte hullet nedenfra.",
+    "Вставьте синий штифт с полуосью крестообразным концом в нижнее крестообразное отверстие.\nВставьте второй круглым концом в пятое отверстие снизу.",
+    "Stecke das Kreuzende eines blauen Achsstifts ins unterste Kreuzloch.\nStecke das runde Ende des anderen ins fünfte Loch von unten."
    ],
    "parts": "43093-1:2"
   },
   {
    "text": [
-    "Hold a tall panel beside the beam.\nTuck its bottom edge under the blue pin.\nHold the panel until you join it to the upright in step 104.",
-    "Hold et høyt panel ved siden av bjelken.\nFør den nedre kanten under den blå pinnen.\nHold panelet til du fester det til stolpen i trinn 104.",
-    "Приложи высокую панель к балке.\nЗаведи нижний край под синий штифт.\nПридерживай панель, пока не прикрепишь её к стойке на шаге 104.",
-    "Halte die hohe Verkleidung neben den Balken.\nSchiebe den unteren Rand unter den blauen Stift.\nHalte das Paneel fest, bis du es in Schritt 104 am Pfosten befestigst."
+    "Hold the tall panel against the outside of the beam.\nHold the panel until you join it to the upright in step 104.",
+    "Hold det høye panelet mot utsiden av bjelken.\nHold panelet til du fester det til stolpen i trinn 104.",
+    "Прижмите высокую панель к балке снаружи.\nПридерживай панель, пока не прикрепишь её к стойке на шаге 104.",
+    "Halte das hohe Paneel außen an den Träger.\nHalte das Paneel fest, bis du es in Schritt 104 am Pfosten befestigst."
    ],
    "parts": "64681-15:1"
   },
@@ -977,10 +977,10 @@
   },
   {
    "text": [
-    "Press the other double-bent beam onto all four pins.\nMatch the cross holes to the blue cross ends.",
-    "Trykk den andre dobbeltknekte bjelken på de fire pinnene.\nRett krysshullene mot de blå akselendene.",
-    "Надень вторую балку с двумя изгибами на четыре штифта.\nСовмести крестовые отверстия с синими концами осей.",
-    "Drücke den zweiten Doppelknickbalken auf die vier Stifte.\nRichte die Kreuzlöcher an den blauen Achsenden aus."
+    "Press the double-bent beam onto all four pins.\nMatch the cross holes to the blue cross ends.",
+    "Trykk den dobbeltknekte bjelken på alle fire pinnene.\nRett krysshullene mot de blå akselendene.",
+    "Наденьте балку с двумя изгибами на все четыре штифта.\nСовместите крестообразные отверстия с синими концами осей.",
+    "Drücke den doppelt geknickten Träger auf alle vier Stifte.\nRichte die Kreuzlöcher an den blauen Achsenden aus."
    ],
    "parts": "32009-0:1",
    "detail": 1
@@ -996,20 +996,20 @@
   },
   {
    "text": [
-    "Count along the side from the end with ports A to D.\nInsert the blue pin in the third hole beside the screen.",
-    "Tell langs siden fra enden med port A til D.\nSkyv den blå pinnen inn i det tredje hullet ved skjermen.",
-    "Считай вдоль боковой стороны от разъёмов A–D.\nВставь синий штифт в третье отверстие у экрана.",
-    "Zähle an der Seite vom Ende mit den Anschlüssen A bis D aus.\nSchiebe den blauen Stift ins dritte Loch neben dem Display."
+    "Count from the end with ports 1 to 4.\nPress the blue pin into the second side hole and the black pin into the third.",
+    "Tell fra enden med portene 1 til 4.\nTrykk den blå pinnen inn i det andre hullet på siden og den svarte i det tredje.",
+    "Считайте от края с портами 1–4.\nВставьте синий штифт во второе боковое отверстие, а чёрный в третье.",
+    "Zähle vom Ende mit den Anschlüssen 1 bis 4.\nDrücke den blauen Stift ins zweite Seitenloch und den schwarzen ins dritte."
    ],
    "parts": "",
    "detail": 1
   },
   {
    "text": [
-    "Count along the side from the end with ports A to D.\nInsert the blue pin in the third hole beside the screen.",
-    "Tell langs siden fra enden med port A til D.\nSkyv den blå pinnen inn i det tredje hullet ved skjermen.",
-    "Считай вдоль боковой стороны от разъёмов A–D.\nВставь синий штифт в третье отверстие у экрана.",
-    "Zähle an der Seite vom Ende mit den Anschlüssen A bis D aus.\nSchiebe den blauen Stift ins dritte Loch neben dem Display."
+    "Count from the end with ports 1 to 4.\nPress the blue pin into the second side hole and the black pin into the third.",
+    "Tell fra enden med portene 1 til 4.\nTrykk den blå pinnen inn i det andre hullet på siden og den svarte i det tredje.",
+    "Считайте от края с портами 1–4.\nВставьте синий штифт во второе боковое отверстие, а чёрный в третье.",
+    "Zähle vom Ende mit den Anschlüssen 1 bis 4.\nDrücke den blauen Stift ins zweite Seitenloch und den schwarzen ins dritte."
    ],
    "parts": "",
    "detail": 1
@@ -1026,7 +1026,7 @@
   },
   {
    "text": [
-    "Lower both towers.\nFit the beam on three black pins and the panels on the rear pins.\nPress all four grey pins into place.",
+    "Lower both supports.\nFit the beam on three black pins and the panels on the rear pins.\nPress all four grey pins into place.",
     "Senk begge støttene.\nSett bjelken på tre svarte pinner og panelene på de bakre pinnene.\nTrykk alle fire grå pinner på plass.",
     "Опусти обе стойки.\nНадень балку на три чёрных штифта, а панели на задние штифты.\nВставь все четыре серых штифта.",
     "Senke beide Stützen ab.\nSetze den Balken auf drei schwarze Stifte und die Verkleidungen auf die hinteren Stifte.\nDrücke alle vier grauen Stifte fest."
@@ -1036,10 +1036,10 @@
   },
   {
    "text": [
-    "Set the screen about 23° above horizontal.\nKeep the charging socket clear above the beam.",
-    "Vipp skjermen omtrent 23° opp fra vannrett.\nHold ladekontakten fri over bjelken.",
-    "Наклони экран примерно на 23° к горизонтали.\nОставь разъём зарядки свободным над балкой.",
-    "Neige das Display um etwa 23° zur Waagerechten.\nHalte die Ladebuchse über dem Balken frei."
+    "Check that both pins on each side hold the screen at about 37° above horizontal.\nKeep the charging socket clear.",
+    "Sjekk at begge pinnene på hver side holder skjermen omtrent 37° over vannrett.\nHold ladekontakten fri.",
+    "Проверьте, что два штифта с каждой стороны удерживают экран под углом около 37° к горизонтали.\nОставьте разъём зарядки свободным.",
+    "Prüfe, ob beide Stifte auf jeder Seite das Display etwa 37° über der Waagerechten halten.\nLass die Ladebuchse frei."
    ],
    "parts": ""
   },
@@ -1075,7 +1075,7 @@
   },
   {
    "text": [
-    "Run the infrared cable inside the upright to port 4.\nKeep it clear of the claw.",
+    "Run the infrared cable inside the support to port 4.\nKeep it clear of the claw.",
     "Før kabelen fra den infrarøde sensoren innenfor støtten til port 4.\nHold den unna kloen.",
     "Проведи кабель инфракрасного датчика с внутренней стороны стойки к порту 4.\nНе задевай захват.",
     "Führe das Infrarotkabel innen an der Stütze zu Anschluss 4.\nHalte es vom Greifer fern."
@@ -1425,30 +1425,30 @@
   },
   {
    "text": [
-    "Lift the towers slightly as you tip the EV3 up.\nTurn until the battery faces back.",
-    "Løft støttene litt mens du vipper EV3-klossen opp.\nVipp til batteriet vender bakover.",
-    "Слегка приподними стойки и поверни EV3 вверх.\nБатарейный отсек должен смотреть назад.",
-    "Hebe die Stützen beim Kippen des EV3 leicht an.\nKippe ihn, bis das Batteriefach nach hinten zeigt."
+    "Leave the EV3 fixed to its supports.\nMove all five loose plugs away from the battery.",
+    "La EV3-klossen sitte på støttene.\nFlytt alle fem løse plugger vekk fra batteriet.",
+    "Оставьте EV3 на стойках.\nОтведите все пять свободных штекеров от батарейного отсека.",
+    "Lass den EV3 an den Stützen befestigt.\nHalte alle fünf losen Stecker vom Batteriefach fern."
    ],
    "parts": "",
    "optional": 1
   },
   {
    "text": [
-    "Release the clips.\nReplace the rechargeable pack or change all six AA cells.\nSnap the pack or lid shut.",
-    "Løsne låsene.\nBytt det oppladbare batteriet eller alle seks AA-batteriene.\nKlikk batteriet eller lokket på plass.",
-    "Отожми защёлки.\nЗамени аккумулятор или все шесть батареек AA.\nЗащёлкни аккумулятор или крышку.",
-    "Löse die Laschen.\nWechsle den Akku oder alle sechs AA-Batterien.\nRaste den Akku oder Deckel ein."
+    "Release the clips and pull the pack or lid straight away from the back of the EV3.\nReplace the pack or all six AA cells.",
+    "Løsne låsene og trekk batteriet eller lokket rett ut fra baksiden av EV3-klossen.\nBytt batteripakken eller alle seks AA-batteriene.",
+    "Отожмите защёлки и снимите аккумулятор или крышку перпендикулярно задней стенке EV3.\nЗамените аккумулятор или все шесть батареек AA.",
+    "Löse die Laschen und ziehe den Akku oder Deckel gerade von der Rückseite des EV3 ab.\nWechsle den Akku oder alle sechs AA-Batterien."
    ],
    "parts": "",
    "optional": 1
   },
   {
    "text": [
-    "Lift the towers slightly as you tip the EV3 back to 23°.\nPress the towers down again.",
-    "Løft støttene litt mens du vipper EV3-klossen tilbake til 23°.\nTrykk støttene ned igjen.",
-    "Слегка приподними стойки и верни EV3 под углом 23°.\nСнова прижми стойки.",
-    "Hebe die Stützen beim Zurückkippen des EV3 auf 23° leicht an.\nDrücke die Stützen wieder fest."
+    "Keep the cables clear.\nPress the pack or lid into place until both clips click.",
+    "Hold kablene unna.\nTrykk batteripakken eller lokket på plass til begge låsene klikker.",
+    "Отведите провода в сторону.\nПрижмите аккумулятор или крышку до щелчка обеих защёлок.",
+    "Halte die Kabel frei.\nDrücke den Akku oder Deckel fest, bis beide Laschen einrasten."
    ],
    "parts": "",
    "optional": 1
