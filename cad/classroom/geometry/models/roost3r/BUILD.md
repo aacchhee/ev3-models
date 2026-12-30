@@ -547,7 +547,7 @@ Verzahne das kleine Zahnrad mit dem großen. Drehe dazu die mittlere Achse.
 Slide the lower gear onto the tan axle. Put the two round holes directly below the two outer cross holes of the top gear.
 Stop beside the black beam. Let the gear turn freely.
 
-Skyv det nederste tannhjulet på den beige akslingen. Plasser de to runde hullene rett under de to ytre krysshullene i det øverste tannhjulet.
+Skyv det nederste tannhjulet på den lysebrune akselen. Plasser de to runde hullene rett under de to ytre krysshullene i det øverste tannhjulet.
 Stopp ved den svarte bjelken. Tannhjulet må kunne dreie fritt.
 
 Наденьте нижнюю шестерню на бежевую ось. Расположите два круглых отверстия прямо под крайними крестовыми отверстиями верхней шестерни.
@@ -601,7 +601,7 @@ Verzahne das kleine Zahnrad mit dem großen. Drehe dazu die mittlere Achse.
 Slide the lower gear onto the tan axle. Put the two round holes directly below the two outer cross holes of the top gear.
 Stop beside the black beam. Let the gear turn freely.
 
-Skyv det nederste tannhjulet på den beige akslingen. Plasser de to runde hullene rett under de to ytre krysshullene i det øverste tannhjulet.
+Skyv det nederste tannhjulet på den lysebrune akselen. Plasser de to runde hullene rett under de to ytre krysshullene i det øverste tannhjulet.
 Stopp ved den svarte bjelken. Tannhjulet må kunne dreie fritt.
 
 Наденьте нижнюю шестерню на бежевую ось. Расположите два круглых отверстия прямо под крайними крестовыми отверстиями верхней шестерни.
@@ -1419,24 +1419,28 @@ Drücke die schwarzen Stifte ein.
 ### 106
 
 Press in the black pins.
+The two front forks still tip. Hold them upright until the EV3 is on.
 
 Trykk inn de svarte pinnene.
+De to fremre gaflene kan ennå vippe. Hold dem oppreist til EV3-en er på plass.
 
 Вставьте чёрные штифты.
+Две передние вилки ещё качаются. Держите их ровно, пока не установите EV3.
 
 Drücke die schwarzen Stifte ein.
+Die beiden vorderen Gabeln kippen noch. Halte sie aufrecht, bis der EV3 sitzt.
 
 ![106](../../../../../robots/roost3r/guide/106.webp)
 
 ### 107
 
-Raise the EV3 one hole for the battery. Add a black beam on each pair of pins.
+Add a black beam on each pair of pins. The beams raise the EV3 one hole for the battery.
 
-Løft EV3-en ett hull for batteriet. Sett en svart bjelke på hvert pinnepar.
+Sett en svart bjelke på hvert pinnepar. Bjelkene løfter EV3-en ett hull for batteriet.
 
-Поднимите блок EV3 на одно отверстие для батареи. Наденьте чёрную балку на каждую пару штифтов.
+Наденьте чёрную балку на каждую пару штифтов. Балки поднимут блок EV3 на одно отверстие для батареи.
 
-Setze den EV3 für den Akku ein Loch höher. Stecke auf jedes Stiftpaar einen schwarzen Balken.
+Stecke auf jedes Stiftpaar einen schwarzen Balken. Die Balken heben den EV3 für den Akku um ein Loch an.
 
 ![107](../../../../../robots/roost3r/guide/107.webp)
 
@@ -1480,15 +1484,19 @@ Drücke die schwarzen Stifte ein.
 
 With the EV3 off, fit the charged pack or insert six AA cells and close the lid.
 Point ports 1 to 4 towards the sensor. Press the EV3 down on all six pins.
+Hold the two front forks upright as you do so. Step 114 locks them.
 
 Slå av EV3 og sett inn det oppladede batteriet eller seks AA-batterier med lokket på.
 Vend portene 1 til 4 mot sensoren. Trykk EV3-en ned på alle seks pinnene.
+Hold de to fremre gaflene oppreist imens. Trinn 114 låser dem.
 
 Выключите EV3. Установите заряженный аккумулятор или вставьте шесть батареек AA и закройте крышку.
 Поверните EV3 портами 1–4 к датчику. Насадите блок на все шесть штифтов.
+При этом держите две передние вилки ровно. Их закрепит шаг 114.
 
 Schalte den EV3 aus. Setze den geladenen Akku ein oder lege sechs AA-Batterien ein und schließe den Deckel.
 Richte die Anschlüsse 1 bis 4 zum Sensor aus. Drücke den EV3 auf alle sechs Stifte.
+Halte dabei die beiden vorderen Gabeln aufrecht. Schritt 114 sichert sie.
 
 ![111](../../../../../robots/roost3r/guide/111.webp)
 
@@ -1634,7 +1642,7 @@ Skyv den grå akslingen opp gjennom krysshullet i den grå klossen. La ett hull 
 
 Проденьте серую ось снизу через крестовое отверстие серого блока. Оставьте над этим плечом одно деление, а под ним три.
 
-Schiebe die graue Achse von unten durch das Kreuzloch des grauen Verbinders. Lass über diesem Arm eine Lochbreite und darunter drei herausragen.
+Schiebe die graue Achse von unten durch das Kreuzloch des grauen Blocks. Lass über diesem Arm eine Lochbreite und darunter drei herausragen.
 
 ![121](../../../../../robots/roost3r/guide/121.webp)
 
@@ -2032,7 +2040,7 @@ Find the second hole from the bottom on both 9L neck beams. It lines up with the
 Get two red bushes ready, one for each gap.
 
 Finn det andre hullet nedenfra på begge 9L-bjelkene i halsen. Det er på linje med det nederste krysshullet i midtbjelken.
-Legg to røde hylser klare, én til hvert mellomrom.
+Legg to røde bøssinger klare, én til hvert mellomrom.
 
 Найдите второе отверстие снизу на обеих балках шеи 9L. Оно на одной оси с нижним крестовым отверстием средней балки.
 Подготовьте две красные втулки, по одной для каждого промежутка.
@@ -2049,8 +2057,8 @@ Lege zwei rote Buchsen bereit, eine für jede Lücke.
 Stop just before each gap. Set a red bush in the gap and align the cross hole.
 Slide the axle through. After the second bush, push to the stop.
 
-Stopp rett før hvert mellomrom. Sett en rød hylse i mellomrommet og rett inn krysshullet.
-Skyv akslingen gjennom. Etter den andre hylsen skyver du helt inn.
+Stopp rett før hvert mellomrom. Sett en rød bøssing i mellomrommet og rett inn krysshullet.
+Skyv akslingen gjennom. Etter den andre bøssingen skyver du helt inn.
 
 Остановитесь перед каждым промежутком. Вставьте в него красную втулку и совместите крестовое отверстие.
 Проденьте ось через втулку. После второй втулки вставьте ось до упора.
@@ -2114,7 +2122,7 @@ Befestige den grauen Block am anderen Ende. Lass ein Loch zwischen den Stiften f
 
 ### 159
 
-Press the long beam onto the side of the EV3. Keep the lead below the beam.
+Press the long beam onto the side of the EV3. Keep the cable below the beam.
 
 Trykk den lange bjelken på siden av EV3-en. Hold kabelen under bjelken.
 
@@ -2164,7 +2172,7 @@ Befestige den grauen Block am anderen Ende. Lass ein Loch zwischen den Stiften f
 
 ### 163
 
-Press the long beam onto the side of the EV3. Keep the lead below the beam.
+Press the long beam onto the side of the EV3. Keep the cable below the beam.
 
 Trykk den lange bjelken på siden av EV3-en. Hold kabelen under bjelken.
 
@@ -2944,13 +2952,13 @@ Drücke die Klinge in den roten Verbinder.
 
 ### 224
 
-Press the two long panels onto the grey pin from opposite sides. Tilt the blade slightly away from the EV3.
+Press the two long panels onto the grey pin from opposite sides.
 
-Trykk de to lange panelene på den grå pinnen fra hver sin side. Vipp bladet litt ut fra EV3-en.
+Trykk de to lange panelene på den grå pinnen fra hver sin side.
 
-Наденьте две длинные панели на серый штифт с двух сторон. Слегка отклоните лезвие от блока EV3.
+Наденьте две длинные панели на серый штифт с двух сторон.
 
-Drücke die beiden langen Verkleidungen von beiden Seiten auf den grauen Stift. Neige die Klinge etwas vom EV3 weg.
+Drücke die beiden langen Verkleidungen von beiden Seiten auf den grauen Stift.
 
 ![224](../../../../../robots/roost3r/guide/224.webp)
 
@@ -2986,7 +2994,7 @@ Trykk de to tappene på den grå klossen opp i de to ytterste hullene på det ko
 
 Вставьте два выступа серого блока снизу в крайние отверстия короткой панели.
 
-Drücke die beiden Zapfen des grauen Verbinders von unten in die beiden äußeren Löcher der kurzen Verkleidung.
+Drücke die beiden Zapfen des grauen Blocks von unten in die beiden äußeren Löcher der kurzen Verkleidung.
 
 ![227](../../../../../robots/roost3r/guide/227.webp)
 
@@ -3016,13 +3024,17 @@ Richte alle sechs Stifte aus und drücke die Flügelhälften zusammen.
 
 ### 230
 
-Press the wing onto both blue pins. Check the blade points towards the tail.
+Press the wing onto both blue pins.
+The blade points towards the tail. Tilt it slightly away from the EV3.
 
-Trykk vingen på begge de blå pinnene. Sjekk at bladet peker mot halen.
+Trykk vingen på begge de blå pinnene.
+Bladet peker mot halen. Vipp det litt ut fra EV3-en.
 
-Наденьте крыло на оба синих штифта. Направьте лезвие к хвосту.
+Наденьте крыло на оба синих штифта.
+Лезвие направлено к хвосту. Слегка отклоните его от блока EV3.
 
-Drücke den Flügel auf beide blauen Stifte. Die Klinge zeigt zum Schwanz.
+Drücke den Flügel auf beide blauen Stifte.
+Die Klinge zeigt zum Schwanz. Neige sie etwas vom EV3 weg.
 
 ![230](../../../../../robots/roost3r/guide/230.webp)
 
@@ -3082,13 +3094,13 @@ Drücke die Klinge in den roten Verbinder.
 
 ### 235
 
-Press the two long panels onto the grey pin from opposite sides. Tilt the blade slightly away from the EV3.
+Press the two long panels onto the grey pin from opposite sides.
 
-Trykk de to lange panelene på den grå pinnen fra hver sin side. Vipp bladet litt ut fra EV3-en.
+Trykk de to lange panelene på den grå pinnen fra hver sin side.
 
-Наденьте две длинные панели на серый штифт с двух сторон. Слегка отклоните лезвие от блока EV3.
+Наденьте две длинные панели на серый штифт с двух сторон.
 
-Drücke die beiden langen Verkleidungen von beiden Seiten auf den grauen Stift. Neige die Klinge etwas vom EV3 weg.
+Drücke die beiden langen Verkleidungen von beiden Seiten auf den grauen Stift.
 
 ![235](../../../../../robots/roost3r/guide/235.webp)
 
@@ -3124,7 +3136,7 @@ Trykk de to tappene på den grå klossen opp i de to ytterste hullene på det ko
 
 Вставьте два выступа серого блока снизу в крайние отверстия короткой панели.
 
-Drücke die beiden Zapfen des grauen Verbinders von unten in die beiden äußeren Löcher der kurzen Verkleidung.
+Drücke die beiden Zapfen des grauen Blocks von unten in die beiden äußeren Löcher der kurzen Verkleidung.
 
 ![238](../../../../../robots/roost3r/guide/238.webp)
 
@@ -3154,13 +3166,21 @@ Richte alle sechs Stifte aus und drücke die Flügelhälften zusammen.
 
 ### 241
 
-Press the wing onto both blue pins. Check the blade points towards the tail.
+Guide cable 4 around the front tip.
+Press the wing onto both blue pins.
+The blade points towards the tail. Tilt it slightly away from the EV3.
 
-Trykk vingen på begge de blå pinnene. Sjekk at bladet peker mot halen.
+Før kabel 4 rundt spissen foran.
+Trykk vingen på begge de blå pinnene.
+Bladet peker mot halen. Vipp det litt ut fra EV3-en.
 
-Наденьте крыло на оба синих штифта. Направьте лезвие к хвосту.
+Обведите кабель 4 вокруг переднего конца крыла.
+Наденьте крыло на оба синих штифта.
+Лезвие направлено к хвосту. Слегка отклоните его от блока EV3.
 
-Drücke den Flügel auf beide blauen Stifte. Die Klinge zeigt zum Schwanz.
+Führe Kabel 4 um die vordere Spitze.
+Drücke den Flügel auf beide blauen Stifte.
+Die Klinge zeigt zum Schwanz. Neige sie etwas vom EV3 weg.
 
 ![241](../../../../../robots/roost3r/guide/241.webp)
 
@@ -3168,49 +3188,49 @@ Drücke den Flügel auf beide blauen Stifte. Die Klinge zeigt zum Schwanz.
 
 ### 242
 
-Switch off the EV3. Press the latch on B and pull out the plug. Leave 4 connected.
-Wings and tail hidden here. Leave them on.
+Switch off the EV3. At the large motor, press the latch of cable B and pull out the plug.
+Leave the other end in B and cable 4 plugged in.
 
-Slå av EV3-en. Trykk på låsen på B og trekk ut pluggen. La 4 stå i.
-Vinger og hale er skjult her. La dem sitte på.
+Slå av EV3-en. Trykk på låsen på kabel B ved den store motoren, og trekk ut pluggen.
+La den andre enden stå i B, og la kabel 4 stå i.
 
-Выключите блок EV3. Нажмите защёлку B и выньте штекер. Оставьте 4 подключённым.
-Крылья и хвост скрыты. Не снимайте их.
+Выключите блок EV3. У большого мотора нажмите защёлку кабеля B и выньте штекер.
+Другой конец оставьте в порту B. Кабель 4 не отключайте.
 
-Schalte den EV3 aus. Drücke die Rastnase an B und ziehe den Stecker heraus. Lass 4 eingesteckt.
-Flügel und Schwanz sind hier ausgeblendet. Lass sie dran.
+Schalte den EV3 aus. Drücke am großen Motor die Rastnase von Kabel B und ziehe den Stecker heraus.
+Lass das andere Ende in B und Kabel 4 eingesteckt.
 
 ![242](../../../../../robots/roost3r/guide/242.webp)
 
 ### 243
 
 Hold the EV3 and tail together. Lift them about seven holes straight up.
-Feed the loop of cable 4 upwards. Do not pull on it.
+Cable B comes along. Feed the loop of cable 4 upwards. Do not pull on it.
 
 Hold EV3-en og halen sammen. Løft dem omtrent sju hull rett opp.
-Før løkken på kabel 4 oppover. Ikke dra i kabelen.
+Kabel B følger med. Før løkken på kabel 4 oppover. Ikke dra i kabelen.
 
-Придерживайте блок EV3 и хвост вместе. Поднимите их примерно на семь отверстий.
-Направляйте петлю кабеля 4 вверх. Не тяните за кабель.
+Придерживайте блок EV3 и хвост вместе. Поднимите их прямо вверх примерно на семь отверстий.
+Кабель B поднимается вместе с ними. Направляйте петлю кабеля 4 вверх. Не тяните за кабель.
 
 Halte EV3 und Schwanz zusammen. Hebe sie etwa sieben Löcher gerade hoch.
-Führe die Schlaufe von Kabel 4 nach oben. Ziehe nicht am Kabel.
+Kabel B geht mit. Führe die Schlaufe von Kabel 4 nach oben. Ziehe nicht am Kabel.
 
 ![243](../../../../../robots/roost3r/guide/243.webp)
 
 ### 244
 
 Support the EV3. Press the latch and pull the plug out of 4.
-Wings and tail hidden here. Leave them on.
+Everything else on the EV3 is hidden here. Leave it on.
 
 Støtt EV3-en. Trykk på låsen og trekk pluggen ut av 4.
-Vinger og hale er skjult her. La dem sitte på.
+Alt annet på EV3-en er skjult her. La det sitte på.
 
 Придерживая блок EV3, нажмите защёлку и выньте штекер из порта 4.
-Крылья и хвост скрыты. Не снимайте их.
+Остальные детали на блоке EV3 здесь не показаны. Не снимайте их.
 
 Stütze den EV3 ab. Drücke die Rastnase und ziehe den Stecker aus Anschluss 4.
-Flügel und Schwanz sind hier ausgeblendet. Lass sie dran.
+Alles andere am EV3 ist hier ausgeblendet. Lass es dran.
 
 ![244](../../../../../robots/roost3r/guide/244.webp)
 
@@ -3218,14 +3238,18 @@ Flügel und Schwanz sind hier ausgeblendet. Lass sie dran.
 
 Press both tabs and lift off the lid. Replace all six AA cells.
 Close the lid and put everything back in reverse order.
+Everything else on the EV3 is hidden here. Leave it on.
 
 Trykk på begge tappene og løft av lokket. Bytt alle seks AA-batteriene.
 Lukk lokket og sett alt tilbake i motsatt rekkefølge.
+Alt annet på EV3-en er skjult her. La det sitte på.
 
 Нажмите на обе защёлки и снимите крышку. Замените все шесть батареек AA.
 Закройте крышку и соберите всё в обратном порядке.
+Остальные детали на блоке EV3 здесь не показаны. Не снимайте их.
 
 Drücke auf beide Laschen und hebe den Deckel ab. Wechsle alle sechs AA-Batterien.
 Schließe den Deckel und baue alles in umgekehrter Reihenfolge zusammen.
+Alles andere am EV3 ist hier ausgeblendet. Lass es dran.
 
 ![245](../../../../../robots/roost3r/guide/245.webp)

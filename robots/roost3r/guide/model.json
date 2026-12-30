@@ -438,7 +438,7 @@
   {
    "text": [
     "Slide the lower gear onto the tan axle. Put the two round holes directly below the two outer cross holes of the top gear.\nStop beside the black beam. Let the gear turn freely.",
-    "Skyv det nederste tannhjulet på den beige akslingen. Plasser de to runde hullene rett under de to ytre krysshullene i det øverste tannhjulet.\nStopp ved den svarte bjelken. Tannhjulet må kunne dreie fritt.",
+    "Skyv det nederste tannhjulet på den lysebrune akselen. Plasser de to runde hullene rett under de to ytre krysshullene i det øverste tannhjulet.\nStopp ved den svarte bjelken. Tannhjulet må kunne dreie fritt.",
     "Наденьте нижнюю шестерню на бежевую ось. Расположите два круглых отверстия прямо под крайними крестовыми отверстиями верхней шестерни.\nОстановитесь у чёрной балки. Шестерня должна вращаться свободно.",
     "Schiebe das untere Zahnrad auf die beige Achse. Die beiden runden Löcher liegen direkt unter den äußeren Kreuzlöchern des oberen Zahnrads.\nHalte am schwarzen Balken an. Das Zahnrad muss frei laufen."
    ],
@@ -471,7 +471,7 @@
   {
    "text": [
     "Slide the lower gear onto the tan axle. Put the two round holes directly below the two outer cross holes of the top gear.\nStop beside the black beam. Let the gear turn freely.",
-    "Skyv det nederste tannhjulet på den beige akslingen. Plasser de to runde hullene rett under de to ytre krysshullene i det øverste tannhjulet.\nStopp ved den svarte bjelken. Tannhjulet må kunne dreie fritt.",
+    "Skyv det nederste tannhjulet på den lysebrune akselen. Plasser de to runde hullene rett under de to ytre krysshullene i det øverste tannhjulet.\nStopp ved den svarte bjelken. Tannhjulet må kunne dreie fritt.",
     "Наденьте нижнюю шестерню на бежевую ось. Расположите два круглых отверстия прямо под крайними крестовыми отверстиями верхней шестерни.\nОстановитесь у чёрной балки. Шестерня должна вращаться свободно.",
     "Schiebe das untere Zahnrad auf die beige Achse. Die beiden runden Löcher liegen direkt unter den äußeren Kreuzlöchern des oberen Zahnrads.\nHalte am schwarzen Balken an. Das Zahnrad muss frei laufen."
    ],
@@ -1117,20 +1117,20 @@
   },
   {
    "text": [
-    "Press in the black pins.",
-    "Trykk inn de svarte pinnene.",
-    "Вставьте чёрные штифты.",
-    "Drücke die schwarzen Stifte ein."
+    "Press in the black pins.\nThe two front forks still tip. Hold them upright until the EV3 is on.",
+    "Trykk inn de svarte pinnene.\nDe to fremre gaflene kan ennå vippe. Hold dem oppreist til EV3-en er på plass.",
+    "Вставьте чёрные штифты.\nДве передние вилки ещё качаются. Держите их ровно, пока не установите EV3.",
+    "Drücke die schwarzen Stifte ein.\nDie beiden vorderen Gabeln kippen noch. Halte sie aufrecht, bis der EV3 sitzt."
    ],
    "parts": "2780-0:2",
    "page": 89
   },
   {
    "text": [
-    "Raise the EV3 one hole for the battery. Add a black beam on each pair of pins.",
-    "Løft EV3-en ett hull for batteriet. Sett en svart bjelke på hvert pinnepar.",
-    "Поднимите блок EV3 на одно отверстие для батареи. Наденьте чёрную балку на каждую пару штифтов.",
-    "Setze den EV3 für den Akku ein Loch höher. Stecke auf jedes Stiftpaar einen schwarzen Balken."
+    "Add a black beam on each pair of pins. The beams raise the EV3 one hole for the battery.",
+    "Sett en svart bjelke på hvert pinnepar. Bjelkene løfter EV3-en ett hull for batteriet.",
+    "Наденьте чёрную балку на каждую пару штифтов. Балки поднимут блок EV3 на одно отверстие для батареи.",
+    "Stecke auf jedes Stiftpaar einen schwarzen Balken. Die Balken heben den EV3 für den Akku um ein Loch an."
    ],
    "parts": "32523-0:2",
    "page": 90
@@ -1167,10 +1167,10 @@
   },
   {
    "text": [
-    "With the EV3 off, fit the charged pack or insert six AA cells and close the lid.\nPoint ports 1 to 4 towards the sensor. Press the EV3 down on all six pins.",
-    "Slå av EV3 og sett inn det oppladede batteriet eller seks AA-batterier med lokket på.\nVend portene 1 til 4 mot sensoren. Trykk EV3-en ned på alle seks pinnene.",
-    "Выключите EV3. Установите заряженный аккумулятор или вставьте шесть батареек AA и закройте крышку.\nПоверните EV3 портами 1–4 к датчику. Насадите блок на все шесть штифтов.",
-    "Schalte den EV3 aus. Setze den geladenen Akku ein oder lege sechs AA-Batterien ein und schließe den Deckel.\nRichte die Anschlüsse 1 bis 4 zum Sensor aus. Drücke den EV3 auf alle sechs Stifte."
+    "With the EV3 off, fit the charged pack or insert six AA cells and close the lid.\nPoint ports 1 to 4 towards the sensor. Press the EV3 down on all six pins.\nHold the two front forks upright as you do so. Step 114 locks them.",
+    "Slå av EV3 og sett inn det oppladede batteriet eller seks AA-batterier med lokket på.\nVend portene 1 til 4 mot sensoren. Trykk EV3-en ned på alle seks pinnene.\nHold de to fremre gaflene oppreist imens. Trinn 114 låser dem.",
+    "Выключите EV3. Установите заряженный аккумулятор или вставьте шесть батареек AA и закройте крышку.\nПоверните EV3 портами 1–4 к датчику. Насадите блок на все шесть штифтов.\nПри этом держите две передние вилки ровно. Их закрепит шаг 114.",
+    "Schalte den EV3 aus. Setze den geladenen Akku ein oder lege sechs AA-Batterien ein und schließe den Deckel.\nRichte die Anschlüsse 1 bis 4 zum Sensor aus. Drücke den EV3 auf alle sechs Stifte.\nHalte dabei die beiden vorderen Gabeln aufrecht. Schritt 114 sichert sie."
    ],
    "parts": "95646-15:1",
    "page": 92
@@ -1277,7 +1277,7 @@
     "Push the grey axle up through the cross hole in the grey block. Leave one hole above this arm and three below.",
     "Skyv den grå akslingen opp gjennom krysshullet i den grå klossen. La ett hull stikke opp over denne armen og tre ned under den.",
     "Проденьте серую ось снизу через крестовое отверстие серого блока. Оставьте над этим плечом одно деление, а под ним три.",
-    "Schiebe die graue Achse von unten durch das Kreuzloch des grauen Verbinders. Lass über diesem Arm eine Lochbreite und darunter drei herausragen."
+    "Schiebe die graue Achse von unten durch das Kreuzloch des grauen Blocks. Lass über diesem Arm eine Lochbreite und darunter drei herausragen."
    ],
    "parts": "32073-71:1",
    "page": 104,
@@ -1603,7 +1603,7 @@
   {
    "text": [
     "Find the second hole from the bottom on both 9L neck beams. It lines up with the lower cross hole of the middle beam.\nGet two red bushes ready, one for each gap.",
-    "Finn det andre hullet nedenfra på begge 9L-bjelkene i halsen. Det er på linje med det nederste krysshullet i midtbjelken.\nLegg to røde hylser klare, én til hvert mellomrom.",
+    "Finn det andre hullet nedenfra på begge 9L-bjelkene i halsen. Det er på linje med det nederste krysshullet i midtbjelken.\nLegg to røde bøssinger klare, én til hvert mellomrom.",
     "Найдите второе отверстие снизу на обеих балках шеи 9L. Оно на одной оси с нижним крестовым отверстием средней балки.\nПодготовьте две красные втулки, по одной для каждого промежутка.",
     "Suche bei beiden 9L-Halsbalken das zweite Loch von unten. Es liegt auf Höhe des unteren Kreuzlochs im mittleren Balken.\nLege zwei rote Buchsen bereit, eine für jede Lücke."
    ],
@@ -1614,7 +1614,7 @@
   {
    "text": [
     "Stop just before each gap. Set a red bush in the gap and align the cross hole.\nSlide the axle through. After the second bush, push to the stop.",
-    "Stopp rett før hvert mellomrom. Sett en rød hylse i mellomrommet og rett inn krysshullet.\nSkyv akslingen gjennom. Etter den andre hylsen skyver du helt inn.",
+    "Stopp rett før hvert mellomrom. Sett en rød bøssing i mellomrommet og rett inn krysshullet.\nSkyv akslingen gjennom. Etter den andre bøssingen skyver du helt inn.",
     "Остановитесь перед каждым промежутком. Вставьте в него красную втулку и совместите крестовое отверстие.\nПроденьте ось через втулку. После второй втулки вставьте ось до упора.",
     "Halte direkt vor jeder Lücke an. Setze eine rote Buchse in die Lücke und richte das Kreuzloch aus.\nSchiebe die Achse hindurch. Schiebe sie nach der zweiten Buchse bis zum Anschlag ein."
    ],
@@ -1665,7 +1665,7 @@
   },
   {
    "text": [
-    "Press the long beam onto the side of the EV3. Keep the lead below the beam.",
+    "Press the long beam onto the side of the EV3. Keep the cable below the beam.",
     "Trykk den lange bjelken på siden av EV3-en. Hold kabelen under bjelken.",
     "Прикрепите длинную балку сбоку к EV3. Оставьте кабель под балкой.",
     "Drücke den langen Balken an die Seite des EV3. Halte das Kabel unter dem Balken."
@@ -1706,7 +1706,7 @@
   },
   {
    "text": [
-    "Press the long beam onto the side of the EV3. Keep the lead below the beam.",
+    "Press the long beam onto the side of the EV3. Keep the cable below the beam.",
     "Trykk den lange bjelken på siden av EV3-en. Hold kabelen under bjelken.",
     "Прикрепите длинную балку сбоку к EV3. Оставьте кабель под балкой.",
     "Drücke den langen Balken an die Seite des EV3. Halte das Kabel unter dem Balken."
@@ -2340,10 +2340,10 @@
   },
   {
    "text": [
-    "Press the two long panels onto the grey pin from opposite sides. Tilt the blade slightly away from the EV3.",
-    "Trykk de to lange panelene på den grå pinnen fra hver sin side. Vipp bladet litt ut fra EV3-en.",
-    "Наденьте две длинные панели на серый штифт с двух сторон. Слегка отклоните лезвие от блока EV3.",
-    "Drücke die beiden langen Verkleidungen von beiden Seiten auf den grauen Stift. Neige die Klinge etwas vom EV3 weg."
+    "Press the two long panels onto the grey pin from opposite sides.",
+    "Trykk de to lange panelene på den grå pinnen fra hver sin side.",
+    "Наденьте две длинные панели на серый штифт с двух сторон.",
+    "Drücke die beiden langen Verkleidungen von beiden Seiten auf den grauen Stift."
    ],
    "parts": "64393-15:1 64681-15:1",
    "page": 177
@@ -2373,7 +2373,7 @@
     "Push the two posts of the grey block up into the two outer holes of the short panel.",
     "Trykk de to tappene på den grå klossen opp i de to ytterste hullene på det korte panelet.",
     "Вставьте два выступа серого блока снизу в крайние отверстия короткой панели.",
-    "Drücke die beiden Zapfen des grauen Verbinders von unten in die beiden äußeren Löcher der kurzen Verkleidung."
+    "Drücke die beiden Zapfen des grauen Blocks von unten in die beiden äußeren Löcher der kurzen Verkleidung."
    ],
    "parts": "48989-71:1",
    "page": 176
@@ -2400,10 +2400,10 @@
   },
   {
    "text": [
-    "Press the wing onto both blue pins. Check the blade points towards the tail.",
-    "Trykk vingen på begge de blå pinnene. Sjekk at bladet peker mot halen.",
-    "Наденьте крыло на оба синих штифта. Направьте лезвие к хвосту.",
-    "Drücke den Flügel auf beide blauen Stifte. Die Klinge zeigt zum Schwanz."
+    "Press the wing onto both blue pins.\nThe blade points towards the tail. Tilt it slightly away from the EV3.",
+    "Trykk vingen på begge de blå pinnene.\nBladet peker mot halen. Vipp det litt ut fra EV3-en.",
+    "Наденьте крыло на оба синих штифта.\nЛезвие направлено к хвосту. Слегка отклоните его от блока EV3.",
+    "Drücke den Flügel auf beide blauen Stifte.\nDie Klinge zeigt zum Schwanz. Neige sie etwas vom EV3 weg."
    ],
    "parts": "",
    "page": 178
@@ -2453,10 +2453,10 @@
   },
   {
    "text": [
-    "Press the two long panels onto the grey pin from opposite sides. Tilt the blade slightly away from the EV3.",
-    "Trykk de to lange panelene på den grå pinnen fra hver sin side. Vipp bladet litt ut fra EV3-en.",
-    "Наденьте две длинные панели на серый штифт с двух сторон. Слегка отклоните лезвие от блока EV3.",
-    "Drücke die beiden langen Verkleidungen von beiden Seiten auf den grauen Stift. Neige die Klinge etwas vom EV3 weg."
+    "Press the two long panels onto the grey pin from opposite sides.",
+    "Trykk de to lange panelene på den grå pinnen fra hver sin side.",
+    "Наденьте две длинные панели на серый штифт с двух сторон.",
+    "Drücke die beiden langen Verkleidungen von beiden Seiten auf den grauen Stift."
    ],
    "parts": "64681-15:1 64393-15:1",
    "page": 182
@@ -2486,7 +2486,7 @@
     "Push the two posts of the grey block up into the two outer holes of the short panel.",
     "Trykk de to tappene på den grå klossen opp i de to ytterste hullene på det korte panelet.",
     "Вставьте два выступа серого блока снизу в крайние отверстия короткой панели.",
-    "Drücke die beiden Zapfen des grauen Verbinders von unten in die beiden äußeren Löcher der kurzen Verkleidung."
+    "Drücke die beiden Zapfen des grauen Blocks von unten in die beiden äußeren Löcher der kurzen Verkleidung."
    ],
    "parts": "48989-71:1",
    "page": 181
@@ -2513,50 +2513,50 @@
   },
   {
    "text": [
-    "Press the wing onto both blue pins. Check the blade points towards the tail.",
-    "Trykk vingen på begge de blå pinnene. Sjekk at bladet peker mot halen.",
-    "Наденьте крыло на оба синих штифта. Направьте лезвие к хвосту.",
-    "Drücke den Flügel auf beide blauen Stifte. Die Klinge zeigt zum Schwanz."
+    "Guide cable 4 around the front tip.\nPress the wing onto both blue pins.\nThe blade points towards the tail. Tilt it slightly away from the EV3.",
+    "Før kabel 4 rundt spissen foran.\nTrykk vingen på begge de blå pinnene.\nBladet peker mot halen. Vipp det litt ut fra EV3-en.",
+    "Обведите кабель 4 вокруг переднего конца крыла.\nНаденьте крыло на оба синих штифта.\nЛезвие направлено к хвосту. Слегка отклоните его от блока EV3.",
+    "Führe Kabel 4 um die vordere Spitze.\nDrücke den Flügel auf beide blauen Stifte.\nDie Klinge zeigt zum Schwanz. Neige sie etwas vom EV3 weg."
    ],
    "parts": "",
    "page": 184
   },
   {
    "text": [
-    "Switch off the EV3. Press the latch on B and pull out the plug. Leave 4 connected.\nWings and tail hidden here. Leave them on.",
-    "Slå av EV3-en. Trykk på låsen på B og trekk ut pluggen. La 4 stå i.\nVinger og hale er skjult her. La dem sitte på.",
-    "Выключите блок EV3. Нажмите защёлку B и выньте штекер. Оставьте 4 подключённым.\nКрылья и хвост скрыты. Не снимайте их.",
-    "Schalte den EV3 aus. Drücke die Rastnase an B und ziehe den Stecker heraus. Lass 4 eingesteckt.\nFlügel und Schwanz sind hier ausgeblendet. Lass sie dran."
+    "Switch off the EV3. At the large motor, press the latch of cable B and pull out the plug.\nLeave the other end in B and cable 4 plugged in.",
+    "Slå av EV3-en. Trykk på låsen på kabel B ved den store motoren, og trekk ut pluggen.\nLa den andre enden stå i B, og la kabel 4 stå i.",
+    "Выключите блок EV3. У большого мотора нажмите защёлку кабеля B и выньте штекер.\nДругой конец оставьте в порту B. Кабель 4 не отключайте.",
+    "Schalte den EV3 aus. Drücke am großen Motor die Rastnase von Kabel B und ziehe den Stecker heraus.\nLass das andere Ende in B und Kabel 4 eingesteckt."
    ],
    "parts": "",
    "optional": 1
   },
   {
    "text": [
-    "Hold the EV3 and tail together. Lift them about seven holes straight up.\nFeed the loop of cable 4 upwards. Do not pull on it.",
-    "Hold EV3-en og halen sammen. Løft dem omtrent sju hull rett opp.\nFør løkken på kabel 4 oppover. Ikke dra i kabelen.",
-    "Придерживайте блок EV3 и хвост вместе. Поднимите их примерно на семь отверстий.\nНаправляйте петлю кабеля 4 вверх. Не тяните за кабель.",
-    "Halte EV3 und Schwanz zusammen. Hebe sie etwa sieben Löcher gerade hoch.\nFühre die Schlaufe von Kabel 4 nach oben. Ziehe nicht am Kabel."
+    "Hold the EV3 and tail together. Lift them about seven holes straight up.\nCable B comes along. Feed the loop of cable 4 upwards. Do not pull on it.",
+    "Hold EV3-en og halen sammen. Løft dem omtrent sju hull rett opp.\nKabel B følger med. Før løkken på kabel 4 oppover. Ikke dra i kabelen.",
+    "Придерживайте блок EV3 и хвост вместе. Поднимите их прямо вверх примерно на семь отверстий.\nКабель B поднимается вместе с ними. Направляйте петлю кабеля 4 вверх. Не тяните за кабель.",
+    "Halte EV3 und Schwanz zusammen. Hebe sie etwa sieben Löcher gerade hoch.\nKabel B geht mit. Führe die Schlaufe von Kabel 4 nach oben. Ziehe nicht am Kabel."
    ],
    "parts": "",
    "optional": 1
   },
   {
    "text": [
-    "Support the EV3. Press the latch and pull the plug out of 4.\nWings and tail hidden here. Leave them on.",
-    "Støtt EV3-en. Trykk på låsen og trekk pluggen ut av 4.\nVinger og hale er skjult her. La dem sitte på.",
-    "Придерживая блок EV3, нажмите защёлку и выньте штекер из порта 4.\nКрылья и хвост скрыты. Не снимайте их.",
-    "Stütze den EV3 ab. Drücke die Rastnase und ziehe den Stecker aus Anschluss 4.\nFlügel und Schwanz sind hier ausgeblendet. Lass sie dran."
+    "Support the EV3. Press the latch and pull the plug out of 4.\nEverything else on the EV3 is hidden here. Leave it on.",
+    "Støtt EV3-en. Trykk på låsen og trekk pluggen ut av 4.\nAlt annet på EV3-en er skjult her. La det sitte på.",
+    "Придерживая блок EV3, нажмите защёлку и выньте штекер из порта 4.\nОстальные детали на блоке EV3 здесь не показаны. Не снимайте их.",
+    "Stütze den EV3 ab. Drücke die Rastnase und ziehe den Stecker aus Anschluss 4.\nAlles andere am EV3 ist hier ausgeblendet. Lass es dran."
    ],
    "parts": "",
    "optional": 1
   },
   {
    "text": [
-    "Press both tabs and lift off the lid. Replace all six AA cells.\nClose the lid and put everything back in reverse order.",
-    "Trykk på begge tappene og løft av lokket. Bytt alle seks AA-batteriene.\nLukk lokket og sett alt tilbake i motsatt rekkefølge.",
-    "Нажмите на обе защёлки и снимите крышку. Замените все шесть батареек AA.\nЗакройте крышку и соберите всё в обратном порядке.",
-    "Drücke auf beide Laschen und hebe den Deckel ab. Wechsle alle sechs AA-Batterien.\nSchließe den Deckel und baue alles in umgekehrter Reihenfolge zusammen."
+    "Press both tabs and lift off the lid. Replace all six AA cells.\nClose the lid and put everything back in reverse order.\nEverything else on the EV3 is hidden here. Leave it on.",
+    "Trykk på begge tappene og løft av lokket. Bytt alle seks AA-batteriene.\nLukk lokket og sett alt tilbake i motsatt rekkefølge.\nAlt annet på EV3-en er skjult her. La det sitte på.",
+    "Нажмите на обе защёлки и снимите крышку. Замените все шесть батареек AA.\nЗакройте крышку и соберите всё в обратном порядке.\nОстальные детали на блоке EV3 здесь не показаны. Не снимайте их.",
+    "Drücke auf beide Laschen und hebe den Deckel ab. Wechsle alle sechs AA-Batterien.\nSchließe den Deckel und baue alles in umgekehrter Reihenfolge zusammen.\nAlles andere am EV3 ist hier ausgeblendet. Lass es dran."
    ],
    "parts": "",
    "optional": 1

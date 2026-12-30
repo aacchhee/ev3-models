@@ -429,7 +429,7 @@ STANDARD_MODELS = {
     "ev3rstorm": Model(31313, "EV3RSTORM", Ev3rstorm, "storm",
                        {**TRACKS, "1": "touch", "3": "color"}),
     "r3ptar": Model(31313, "R3PTAR", R3ptar, "snake", BODY),
-    "spik3r": Model(31313, "SPIK3R", Spik3r, "scorpion", {**BODY, "1": "touch"}),
+    "spik3r": Model(31313, "SPIK3R", Spik3r, "scorpion", {**BODY, "1": "touch"}, "1"),
 }
 
 
