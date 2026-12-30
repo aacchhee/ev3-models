@@ -639,7 +639,7 @@ function showCredits(course) {
   else if (shareAlike) credit=info.credit[locale];
   else if (legoDesigner) credit=info.designer+' · LEGO · '+t('redrawnGuide');
   else if (info?.own && !info.license) credit=t('ownCredit');
-  else credit=info ? info.credit[locale].replace(/ · CC BY-NC-SA 4\.0$/,'') : t('credits');
+  else credit=info ? info.credit[locale].replace(/ · CC BY-NC-SA 4\.0(?= · |$)/,'') : t('credits');
 
   // Copyright ends the original byline. Changes to the guide stay outside the link.
   let byline=credit;

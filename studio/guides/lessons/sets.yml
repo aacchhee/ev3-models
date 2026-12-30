@@ -38,15 +38,18 @@ nxt-camp-bot: more
 nxt-driving-base: more
 nxt-rov3r: more
 nxtbot: more
+ev3rstorm: home
 plott3r: home
 porter: home-plus
 puppy: core
 quadcopter: two
+r3ptar: home
 rac3r: home
 robodoz3r: home
 robot-arm: core
 roost3r: home
 sambot: more
+spik3r: home
 seesaw: two
 simple-sugo: core-plus
 simple-sugo-standard: core
@@ -65,4 +68,5 @@ ev3ram-candy-machine: home
 ev3ram-card-dispenser: home
 ev3ram-card-shuffler: home
 ev3ram-clock-2: home-plus
+ev3ram-rudolph: home-plus
 flipper-sumo-core: core
