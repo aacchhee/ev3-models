@@ -15,6 +15,7 @@ ROOT = HERE.parents[4]
 sys.path[:0] = [str(ROOT / loc) for loc in ('cad', 'cad/variants', 'tools/hole-marks', 'tools')]
 import assembly
 import step_plan
+from lead_tray import add_leads
 import draw
 import keyed_leads as lead
 import pull
@@ -444,6 +445,13 @@ def plate(index, temp):
     finally:
         draw.raster = previous
     print(index,step['id'],draw.REPORT.get(index),flush=True)
+    if step['id'] == 'drives':
+        # The lead is picked together with the motors and plugged in later.
+        # Append its own counted tray after the motor thumbnails.
+        spec = {'leadTrays': {'drives': [plan['routes']['4']['cm'], 1]}}
+        label = add_leads(Image.new('RGB', (580, 132), 'white'), index, spec,
+                          {'id': 'drives', 'refs': []})
+        image.paste(label.crop((110, 0, 580, 132)), (300, 6))
     if step['id'] == 'nose-join':
         return approach(image, frame)
     if 'detail' in step:

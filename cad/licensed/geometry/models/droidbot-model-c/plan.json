@@ -952,16 +952,16 @@
    "refs": [],
    "text": [
     [
-     "Face the six small holes towards the motor."
+     "Turn the wide, flat spokes outwards."
     ],
     [
-     "Vend de seks små hullene mot motoren."
+     "Vend de brede, flate eikene utover."
     ],
     [
-     "Поверните сторону с шестью маленькими отверстиями к мотору."
+     "Поверните колесо широкими плоскими спицами наружу."
     ],
     [
-     "Die sechs kleinen Löcher zeigen zum Motor."
+     "Drehe die breiten, flachen Speichen nach außen."
     ]
    ],
    "only": [
@@ -1329,16 +1329,16 @@
    "refs": [],
    "text": [
     [
-     "Face the six small holes towards the motor."
+     "Turn the wide, flat spokes outwards."
     ],
     [
-     "Vend de seks små hullene mot motoren."
+     "Vend de brede, flate eikene utover."
     ],
     [
-     "Поверните сторону с шестью маленькими отверстиями к мотору."
+     "Поверните колесо широкими плоскими спицами наружу."
     ],
     [
-     "Die sechs kleinen Löcher zeigen zum Motor."
+     "Drehe die breiten, flachen Speichen nach außen."
     ]
    ],
    "only": [
@@ -10277,24 +10277,24 @@
    "refs": [],
    "text": [
     [
-     "Download dock.py from Model files at the bottom of this page. Open it in Brick Studio with Open code.",
-     "Place a light box 5 cm in front of the bumper. Leave both red sockets empty.",
-     "Start the program on the real EV3. Tap the centre button at “Press center”."
+     "Open dock.py from Model files below with Open code in Brick Studio.",
+     "Test the box as in PYTHON.md. Set it 5 cm ahead of the bumper. Leave both red sockets empty.",
+     "Run on the EV3. Tap centre at “Press center”."
     ],
     [
-     "Last ned dock.py fra Modellfiler nederst på denne siden. Åpne filen i Brick Studio med Åpne kode.",
-     "Sett en lett eske 5 cm foran støtfangeren. La begge de røde uttakene stå tomme.",
-     "Start programmet på den ekte EV3-en. Trykk kort på midtknappen når du ser «Press center»."
+     "Åpne dock.py fra Modellfiler nederst med Åpne kode i Brick Studio.",
+     "Test esken som i PYTHON.md. Sett den 5 cm foran støtfangeren. La begge røde uttak stå tomme.",
+     "Kjør på EV3. Trykk kort på midtknappen ved «Press center»."
     ],
     [
-     "Скачайте dock.py: ссылка «Файлы модели» внизу этой страницы. Откройте файл в Brick Studio кнопкой «Открыть код».",
-     "Поставьте лёгкую коробку в 5 см перед бампером. Оставьте красные гнёзда пустыми.",
-     "Запустите программу на настоящем EV3. При надписи «Press center» коротко нажмите центральную кнопку."
+     "Внизу в разделе «Файлы модели» возьмите dock.py. В Brick Studio выберите «Открыть код».",
+     "Проверьте коробку по PYTHON.md. Поставьте её в 5 см перед бампером. Оба красных гнезда оставьте пустыми.",
+     "Запустите на EV3. При «Press center» нажмите и отпустите центральную кнопку."
     ],
     [
-     "Lade dock.py herunter, unter Modelldateien am Ende dieser Seite. Öffne die Datei in Brick Studio mit Code öffnen.",
-     "Stelle einen leichten Karton 5 cm vor die Stoßstange. Lass beide roten Aufnahmen frei.",
-     "Starte das Programm auf dem echten EV3. Drücke bei „Press center“ kurz die Mitteltaste."
+     "Öffne dock.py aus Modelldateien unten in Brick Studio mit Code öffnen.",
+     "Prüfe den Karton wie in PYTHON.md. Stelle ihn 5 cm vor die Stoßstange. Lass beide roten Aufnahmen frei.",
+     "Starte auf dem EV3. Drücke bei „Press center“ kurz die Mitteltaste."
     ]
    ],
    "routes": [
@@ -11267,7 +11267,7 @@
     1,
     "C"
    ],
-   "colour": 2
+   "colour": 903
   },
   "D": {
    "points": [
