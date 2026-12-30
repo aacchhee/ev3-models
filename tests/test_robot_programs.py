@@ -63,6 +63,16 @@ class GripperProgramTests(TestCase):
         twice = self.run_with(touch=[[0, 0], [.5, 1], [1.2, 0], [1.6, 1]], stop=3)
         self.assertAlmostEqual(twice['angles']['A'], 60, delta=4)
 
+    def test_the_tracks_wait_for_the_drive_keys_after_a_press(self):
+        press = [[0, 0], [1, 1]]
+        held = self.run_with(5, touch=press, stop=4)
+        halt = self.run_with([[0, 5], [1, 0]], touch=press, stop=4)
+        self.assertAlmostEqual(held['angles']['B'], halt['angles']['B'], delta=5)
+        again = self.run_with([[0, 5], [2, 0], [2.5, 5]], touch=press, stop=4)
+        self.assertGreater(again['angles']['B'], held['angles']['B'] + 100)
+        # Without a press by the load the robot keeps driving.
+        self.assertGreater(self.run_with(5, stop=4)['angles']['B'], held['angles']['B'] + 300)
+
 
 class SnakeProgramTests(TestCase):
     program = lesson('r3ptar/remote.py')

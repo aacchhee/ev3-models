@@ -113,10 +113,10 @@
   },
   {
    "text": [
-    "Slide the gear against the half bush.",
-    "Skyv tannhjulet mot halvbøssingen.",
-    "Сдвиньте шестерню до полувтулки.",
-    "Schiebe das Zahnrad bis zur Halbbuchse."
+    "Teeth towards the yellow half bush.\nSlide the gear right up to it.",
+    "Tennene mot den gule halvbøssingen.\nSkyv tannhjulet helt inntil.",
+    "Зубьями к жёлтой полувтулке.\nСдвиньте шестерню вплотную.",
+    "Zähne zur gelben Halbbuchse.\nSchiebe das Zahnrad ganz heran."
    ],
    "parts": "6589-19:1",
    "page": 6
@@ -597,7 +597,7 @@
     "Push the axle in from below.\nHold the jaw until the top axle is in.",
     "Skyv akslingen inn nedenfra.\nHold kloa til øvre aksling er på plass.",
     "Вставьте ось снизу.\nДержите захват до установки верхней оси.",
-    "Schiebe die Achse von unten hinein.\nHalte die Greifbacke bis die obere Achse sitzt."
+    "Schiebe die Achse von unten hinein.\nHalte die Greifbacke, bis die obere Achse sitzt."
    ],
    "parts": "4519-71:1",
    "page": 17
@@ -607,7 +607,7 @@
     "Slip the gear between the top two beams.\nTurn it to mesh with the other gear.",
     "Skyv hjulet mellom de to øverste bjelkene.\nVri det i inngrep med det andre hjulet.",
     "Вставьте колесо между двумя верхними балками.\nПоверните его до сцепления с другим колесом.",
-    "Schiebe das Rad zwischen die oberen beiden Balken.\nDrehe es bis es ins andere Rad greift."
+    "Schiebe das Rad zwischen die oberen beiden Balken.\nDrehe es, bis es ins andere Rad greift."
    ],
    "parts": "32072-0:1",
    "page": 18
@@ -699,7 +699,7 @@
     "Push the axle in from below.\nHold the jaw until the top axle is in.",
     "Skyv akslingen inn nedenfra.\nHold kloa til øvre aksling er på plass.",
     "Вставьте ось снизу.\nДержите захват до установки верхней оси.",
-    "Schiebe die Achse von unten hinein.\nHalte die Greifbacke bis die obere Achse sitzt."
+    "Schiebe die Achse von unten hinein.\nHalte die Greifbacke, bis die obere Achse sitzt."
    ],
    "parts": "4519-71:1",
    "page": 20
@@ -709,7 +709,7 @@
     "Slip the gear between the top two beams.\nTurn it to mesh with the other gear.",
     "Skyv hjulet mellom de to øverste bjelkene.\nVri det i inngrep med det andre hjulet.",
     "Вставьте колесо между двумя верхними балками.\nПоверните его до сцепления с другим колесом.",
-    "Schiebe das Rad zwischen die oberen beiden Balken.\nDrehe es bis es ins andere Rad greift."
+    "Schiebe das Rad zwischen die oberen beiden Balken.\nDrehe es, bis es ins andere Rad greift."
    ],
    "parts": "32072-0:1",
    "page": 21
@@ -1659,10 +1659,10 @@
   },
   {
    "text": [
-    "Lower the EV3 and chest together between the hinges. Keep ports A to D at the top.\nHold them until the two red pins go in next.",
-    "Senk EV3 og brystet sammen mellom hengslene med portene A til D øverst.\nHold delene til begge røde pinner er på plass i neste trinn.",
-    "Опустите EV3 вместе с нагрудником между шарнирами портами A–D вверх.\nПридерживайте детали до установки двух красных штифтов на следующем шаге.",
-    "Senke den EV3 mit der Brustplatte zwischen die Scharniere. Die Anschlüsse A bis D zeigen nach oben.\nHalte beides fest, bis im nächsten Schritt die beiden roten Stifte sitzen."
+    "Lower the EV3 and chest together between the hinges. Keep ports A to D at the top.\nHold them while the two red pins go in next.",
+    "Senk EV3 og brystet sammen mellom hengslene. Hold portene A til D øverst.\nHold delene mens begge de røde pinnene settes inn i neste trinn.",
+    "Опустите EV3 вместе с нагрудником между шарнирами. Порты A–D держите сверху.\nПридерживайте детали, пока вставляете два красных штифта на следующем шаге.",
+    "Senke den EV3 mit dem Bruststück zwischen die Scharniere. Die Anschlüsse A bis D zeigen nach oben.\nHalte beides fest, während du im nächsten Schritt die beiden roten Stifte einsetzt."
    ],
    "parts": "",
    "detail": 1,
@@ -1670,10 +1670,10 @@
   },
   {
    "text": [
-    "For battery clearance, use the holes one position closer to the battery than on LEGO page 51.\nFit both red hinge pins.",
-    "Bruk hullene ett trinn nærmere batteriet enn på LEGO-side 51 for å gi det plass.\nSett inn begge røde hengselpinner.",
-    "Чтобы поместился аккумулятор, выберите отверстия на одно деление ближе к нему, чем на странице 51 LEGO.\nВставьте оба красных штифта шарниров.",
-    "Für den Akku nimm die Löcher eine Position näher am Batteriefach als auf LEGO-Seite 51.\nSetze beide roten Scharnierstifte ein."
+    "For battery clearance, use the holes one position closer to the battery than on LEGO page 51.\nFit both red hinge pins.\nHold the EV3. It still tips until step 167.",
+    "Bruk hullene ett trinn nærmere batteriet enn på LEGO-side 51 for å gi det plass.\nSett inn begge røde hengselpinner.\nHold EV3 fast. Den kan vippe helt til trinn 167.",
+    "Чтобы поместился аккумулятор, выберите отверстия на одно деление ближе к нему, чем на странице 51 LEGO.\nВставьте оба красных штифта шарниров.\nПридерживайте EV3. До шага 167 он ещё может наклониться.",
+    "Für den Akku nimm die Löcher eine Position näher am Batteriefach als auf LEGO-Seite 51.\nSetze beide roten Scharnierstifte ein.\nHalte den EV3 fest. Er kann bis Schritt 167 noch kippen."
    ],
    "parts": "32054-4:2",
    "detail": 1,
@@ -2927,7 +2927,7 @@
    "text": [
     "Press the axle through both beams until flush.",
     "Skyv akslingen gjennom begge bjelkene til enden flukter.",
-    "Вставьте ось до конца через обе балки.",
+    "Вставьте ось через обе балки вровень с краем.",
     "Drücke die Achse bündig durch beide Balken."
    ],
    "parts": "4519-71:1",
@@ -3753,7 +3753,7 @@
     "Plug a 35 cm cable into the touch sensor.\nFrom behind, run it outside the left arm and above the track.",
     "Sett en 35 cm kabel i trykksensoren.\nSett bakfra fører du kabelen utenfor venstre arm og over beltet.",
     "Вставьте кабель 35 см в датчик касания.\nЕсли смотреть сзади, проложите кабель снаружи левой руки над гусеницей.",
-    "Stecke ein 35 cm langes Kabel in den Berührungssensor.\nFühre das Kabel von hinten gesehen außen am linken Arm über der Raupe entlang."
+    "Stecke ein 35 cm langes Kabel in den Berührungssensor.\nFühre das Kabel von hinten gesehen außen am linken Arm über der Kette entlang."
    ],
    "parts": "11146-0:1",
    "detail": 1,
@@ -3764,7 +3764,7 @@
     "Click the free end into port 1.\nKeep the cable clear of both jaws, gears and tracks.",
     "Klikk den frie enden inn i port 1.\nHold kabelen unna begge klørne, tannhjulene og beltene.",
     "Вставьте свободный конец в порт 1 до щелчка.\nУбедитесь, что кабель не задевает захват, шестерни и гусеницы.",
-    "Lass das freie Ende in Anschluss 1 einrasten.\nHalte das Kabel von beiden Greifarmen, Zahnrädern und Raupen fern."
+    "Lass das freie Ende in Anschluss 1 einrasten.\nHalte das Kabel von beiden Greifarmen, Zahnrädern und Ketten fern."
    ],
    "parts": "",
    "detail": 1,
@@ -3848,10 +3848,10 @@
   },
   {
    "text": [
-    "For the rechargeable pack, press both tabs.\nLift a little and slide towards ports 1 to 4.\nFit the new pack in place of the lid.",
-    "For det oppladbare batteriet, trykk inn begge tappene.\nLøft litt og skyv mot portene 1 til 4.\nSett inn det nye batteriet i stedet for lokket.",
-    "У аккумулятора нажмите оба фиксатора.\nПриподнимите и сдвиньте его к портам 1–4.\nВставьте новый аккумулятор вместо крышки.",
-    "Drücke beim Akku beide Laschen.\nHebe ihn etwas an und schiebe ihn zu den Anschlüssen 1 bis 4.\nSetze den neuen Akku anstelle des Deckels ein."
+    "For the rechargeable pack, press both tabs.\nLift the pack straight out, about 2 cm. Only then slide it towards ports 1 to 4.\nPut the new pack straight in.",
+    "For det oppladbare batteriet, trykk inn begge tappene.\nLøft batteriet rett ut, omtrent 2 cm. Skyv det først da mot portene 1 til 4.\nSett det nye batteriet rett inn.",
+    "У аккумулятора нажмите оба фиксатора.\nВытяните его прямо наружу примерно на 2 см. Только потом сдвиньте к портам 1–4.\nВставьте новый аккумулятор так же прямо.",
+    "Drücke beim Akku beide Laschen.\nHebe den Akku etwa 2 cm gerade heraus. Schiebe ihn erst dann zu den Anschlüssen 1 bis 4.\nSetze den neuen Akku gerade ein."
    ],
    "parts": "",
    "optional": 1

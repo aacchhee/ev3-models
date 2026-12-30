@@ -238,9 +238,12 @@ def build(folder, dest, only, geometry, render):
                 spot = lambda y, z: (np.array(at) + np.reshape(turn, (3, 3)) @ [0, y, z]).tolist()
                 display = rows.copy()
                 display[b] = ['99141c01', colour, at, turn]
-                part = '99143' if label == 'battery-lid' else '95656'
+                part, path = '99143', [(94, 0), (114, 0), (164, -84), (54+way, -84)]
+                if label == 'battery-pack':
+                    # It reaches 17 mm into the brick, so it comes out 2 cm before it moves aside.
+                    part, path = '95656', [(94, 0), (119, 0), (144, 0), (152, -14), (174, -70), (54+way, -84)]
                 vivid.append([part, 71, spot(90+way, -84), turn])
-                arrows = [[spot(94, 0), spot(114, 0), spot(164, -84), spot(54+way, -84)]]
+                arrows = [[spot(*point) for point in path]]
             begin = base + len(step['refs']) if not shifted else base
             marks, hidden = [], set()
             if not pivot and (not step.get('optional') and not step.get('routes') or step.get('join')):
@@ -272,8 +275,8 @@ def build(folder, dest, only, geometry, render):
                           [[85, -232, -230], [85, -110, -230]]]
             if focus is not None:
                 lines = [lines[focus]]
-                if label == 'battery-touch':
-                    # Keep the arrowhead in the gap, clear of the plug.
+                if label == 'touch-wire' or unplug:
+                    # Keep the arrowhead in the gap, clear of the plug or the socket.
                     start, end = lines[0]
                     lines = [[start, (.25*np.array(start) + .75*np.array(end)).tolist()]]
                 tags = [(letter, position, 0) for letter, position, k in tags if k == focus]

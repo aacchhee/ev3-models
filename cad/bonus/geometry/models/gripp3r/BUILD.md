@@ -10,6 +10,8 @@ Use [model.ldr](model.ldr) for part positions and [plan.json](plan.json) for ste
 
 Count each segmented rubber belt as one part. The touch sensor also counts as one. Its housing 99385c01 and captive button 99386 are drawn separately to show the red button released. The button slides inside its housing without a pin. A static connection graph can report it as a loose part. The four tyres around the load are a stretch fit.
 
+The tan bevel gear on the claw motor has its teeth towards the yellow half bush, as on LEGO page 6. [check_claw.py](check_claw.py) turns the motor from fully open to fully closed, about 160 degrees, and looks for parts in the way. `--step 1` checks every degree.
+
 ## Rebuilding the pictures
 
 From the repository root use Python 3.12, NumPy 2.3.5, SciPy 1.17.0, Pillow 13.0.0, Open3D CPU 0.19.0, Node.js 24.22.3 and DejaVu Sans. Start with empty output directories.
@@ -22,6 +24,7 @@ python "$model/generate.py" --images --only 1 2 --output build/gripp3r-sample
 python "$model/generate.py" --images --check --output build/gripp3r
 python "$model/site.py" build/gripp3r build/gripp3r-guide
 diff -qr build/gripp3r-guide robots/gripp3r/guide
+python "$model/check_claw.py"
 python tools/routine-check/battery.py "$model/model.ldr"
 python tools/routine-check/routine.py "$model/model.ldr" build/gripp3r/reader.json --sets 31313 --library ldraw/used-parts.zip
 python ldraw/check.py cad
