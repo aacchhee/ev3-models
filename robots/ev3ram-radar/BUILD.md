@@ -1197,25 +1197,25 @@ Motor A dreht den Kopf mit dem Ultraschallsensor an 4. Der Berührungssensor an 
 **EN**
 
 1. 35 cm · Motor → A
-2. Start at the back of the motor. Go along its right side and around its front.
+2. Start at the back of the motor. Go along the side away from the EV3 and around the front.
 3. Keep the cable low, clear of the screen and the head.
 
 **NB**
 
 1. 35 cm · Motor → A
-2. Start bak på motoren. Gå langs høyre side og rundt foran.
+2. Start bak på motoren. Gå langs siden som vender bort fra EV3, og rundt foran.
 3. Hold kabelen lavt, unna skjermen og hodet.
 
 **RU**
 
 1. 35 см · Мотор → A
-2. Начните сзади мотора. Проведите кабель вдоль его правого бока и вокруг передней стороны.
+2. Начните сзади мотора. Проведите кабель вдоль дальней от EV3 стороны и вокруг передней.
 3. Ведите кабель низко, не закрывая экран и не задевая головку.
 
 **DE**
 
 1. 35 cm · Motor → A
-2. Beginne hinten am Motor. Führe das Kabel rechts am Motor entlang und vorne herum.
+2. Beginne hinten am Motor. Führe das Kabel an der Seite entlang, die vom EV3 weg zeigt, und vorne herum.
 3. Halte das Kabel niedrig, weg von Display und Kopf.
 
 ### 57 / 65

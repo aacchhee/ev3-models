@@ -126,7 +126,7 @@ def catalogue():
                 profile["roles"] = {str(port): name for name, port in roles.items()}
                 if set(profile["roles"]) != set(profile["ports"]):
                     raise ValueError(f"Check named roles for {profile['id']}")
-            if cls.chassis == "differential":
+            if cls.chassis == "differential" or cls.ratio < 0:  # DINOR3X steers with its left and right legs.
                 profile["drive"] = ["ABCD"[mask.bit_length()-1] for mask in cls()._ports]
             if cls.ratio < 0:  # Minus on the drive motors goes forward. Brick Studio suggests that in its wheels block.
                 profile["front"] = "minus"

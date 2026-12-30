@@ -602,10 +602,10 @@
     },
     {
       "text": [
-        "35 cm · Motor → A\nStart at the back of the motor. Go along its right side and around its front.\nKeep the cable low, clear of the screen and the head.",
-        "35 cm · Motor → A\nStart bak på motoren. Gå langs høyre side og rundt foran.\nHold kabelen lavt, unna skjermen og hodet.",
-        "35 см · Мотор → A\nНачните сзади мотора. Проведите кабель вдоль его правого бока и вокруг передней стороны.\nВедите кабель низко, не закрывая экран и не задевая головку.",
-        "35 cm · Motor → A\nBeginne hinten am Motor. Führe das Kabel rechts am Motor entlang und vorne herum.\nHalte das Kabel niedrig, weg von Display und Kopf."
+        "35 cm · Motor → A\nStart at the back of the motor. Go along the side away from the EV3 and around the front.\nKeep the cable low, clear of the screen and the head.",
+        "35 cm · Motor → A\nStart bak på motoren. Gå langs siden som vender bort fra EV3, og rundt foran.\nHold kabelen lavt, unna skjermen og hodet.",
+        "35 см · Мотор → A\nНачните сзади мотора. Проведите кабель вдоль дальней от EV3 стороны и вокруг передней.\nВедите кабель низко, не закрывая экран и не задевая головку.",
+        "35 cm · Motor → A\nBeginne hinten am Motor. Führe das Kabel an der Seite entlang, die vom EV3 weg zeigt, und vorne herum.\nHalte das Kabel niedrig, weg von Display und Kopf."
       ],
       "parts": "11146-0:1",
       "detail": 1
