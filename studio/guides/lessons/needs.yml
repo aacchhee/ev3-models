@@ -365,3 +365,15 @@ egg-decorator-core:
   details:
     - ["Use one 35 cm cable and two 25 cm cables. Colours help you trace the black cables.", "Bruk én kabel på 35 cm og to på 25 cm. Fargene hjelper deg å følge de svarte kablene.", "Нужны один кабель 35 см и два по 25 см. Цвета помогают проследить путь чёрных кабелей.", "Nimm ein Kabel mit 35 cm und zwei mit 25 cm. Die Farben zeigen den Verlauf der schwarzen Kabel."]
     - ["Take the egg out before you tip or carry the machine.", "Ta ut egget før du vipper eller bærer maskinen.", "Прежде чем наклонить или перенести машину, выньте яйцо.", "Nimm das Ei heraus, bevor du die Maschine kippst oder trägst."]
+ev3ram-card-shuffler:
+  base:
+    - ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
+  materials:
+    - ["Playing cards, 63 × 88 mm", "Spillekort, 63 × 88 mm", "Игральные карты 63 × 88 мм", "Spielkarten, 63 × 88 mm"]
+  cables:
+    - ["A · 25 cm, D · 50 cm, 4 · 35 cm", "A · 25 cm, D · 50 cm, 4 · 35 cm", "A · 25 cm, D · 50 cm, 4 · 35 cm", "A · 25 cm, D · 50 cm, 4 · 35 cm"]
+    - ["The coloured lines show black cables. Press each plug in until it clicks.", "De fargede linjene viser svarte kabler. Trykk inn hver plugg til den klikker.", "Цветные линии обозначают чёрные кабели. Вставляйте штекеры до щелчка.", "Die farbigen Linien zeigen schwarze Kabel. Drücke jeden Stecker ein, bis er einrastet."]
+  details:
+    - ["Fit the rechargeable battery first. Six AA cells also fit.", "Sett først i det oppladbare batteriet. Det er også plass til seks AA-batterier.", "Сначала установите аккумулятор. Подойдут и шесть батареек AA.", "Setze zuerst den Akku ein. Sechs AA-Batterien passen auch."]
+    - ["Charge the battery in place. For six AA cells, follow Change the batteries.", "Lad batteriet i roboten. Følg Bytt batterier for seks AA-batterier.", "Заряжайте аккумулятор на месте. Для шести батареек AA откройте раздел «Замена батареек».", "Lade den Akku im Modell. Für sechs AA-Zellen folge dem Abschnitt Batterien wechseln."]
+    - ["For an AA change, hold both rails down and lift the EV3 off all four pins.", "Når du bytter AA-batterier, hold begge skinnene nede og løft EV3 av alle fire stiftene.", "Для замены батареек AA прижмите обе направляющие и снимите EV3 со всех четырёх штифтов.", "Halte beim AA-Wechsel beide Schienen unten und hebe den EV3 von allen vier Stiften ab."]

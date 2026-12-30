@@ -310,3 +310,7 @@ wireEgg: ["Egg rotation", "Eggrotasjon", "Вращение яйца", "Eidrehung
 wirePen: ["Pen lift", "Tusjløft", "Подъём фломастера", "Stifthub"]
 wireSweep: ["Pen arm", "Tusjarm", "Рычаг фломастера", "Stiftarm"]
 egg-decorator-core: ["Egg Decorator Core", "Eggdekoratør Core", "Раскраска яиц Core", "Eiermaler Core"]
+ev3ram-card-shuffler: ["EV3 Card Shuffler", "EV3 Kortblander", "EV3 Тасовщик карт", "EV3 Kartenmischer"]
+wireCardShufflerA: ["Left feeder", "Venstre mater", "Левый механизм подачи", "Linker Einzug"]
+wireCardShufflerD: ["Right feeder", "Høyre mater", "Правый механизм подачи", "Rechter Einzug"]
+wireCardShuffler4: ["Skip a turn", "Hopp over en tur", "Пропуск хода", "Zug überspringen"]

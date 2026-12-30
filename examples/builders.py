@@ -1,5 +1,6 @@
 """A finite offline challenge for each additional build."""
 
+from builders import CardShuffler
 from builders import EggDecorator, EggDecoratorCore, FormulaEV3, LavaR3x, Sk3tchBot, Snatch3r
 from robot import brick_lesson
 
@@ -68,7 +69,17 @@ def walk(r):
         r.look(-15)
 
 
+@brick_lesson(robot=CardShuffler)
+def shuffle_cards(r):
+    while not r.button(2):
+        r.wait(0.05)
+    for _ in range(2):
+        r.alternate()
+
+
 def cases(demo):
+    yield "ev3ram-card-shuffler", demo(shuffle_cards, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-card-shuffler/",
+                                 "Alternate the rollers twice", buttons=(2,))
     book = "https://robotsquare.com/books/ev3discovery/"
     yield "egg-decorator-core", demo(three_dots, "https://www.youtube.com/watch?v=1yc62Ku6-4I",
                                       "Draw three dots one eighth of a turn apart", buttons=(2,))

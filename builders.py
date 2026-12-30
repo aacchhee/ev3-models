@@ -6,6 +6,17 @@ from robot import Robot, _PORTS, brick_method, command
 from robotsquare import Rac3r
 
 
+SHUFFLER_PORTS = {"left_feed": "A", "right_feed": "D", "pause": "4"}
+
+
+class CardShuffler(Mechanism):
+
+    @command
+    def alternate(self):
+        for side in ("left_feed", "right_feed"):
+            self.motor(SHUFFLER_PORTS[side], degrees=245, speed=-15)
+
+
 CORE_PORTS = {"egg": "A", "pen": "B", "arm": "C"}
 
 
@@ -151,6 +162,8 @@ class LavaR3x(Mechanism):
 
 
 BUILDERS = {
+    "ev3ram-card-shuffler": Model(31313, "EV3 Card Shuffler", CardShuffler, "ev3ram-card-shuffler",
+                                  {"A": "large", "D": "large", "4": "touch"}, roles=SHUFFLER_PORTS),
     "egg-decorator-core": Model(45544, "Egg Decorator Core", EggDecoratorCore,
                                 "egg-decorator-core", {"A": "large", "B": "medium", "C": "large"},
                                 roles=CORE_PORTS),

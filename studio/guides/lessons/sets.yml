@@ -52,3 +52,4 @@ upright-rover-core: core
 raised-load-cart: core
 passive-scoop: core
 egg-decorator-core: core
+ev3ram-card-shuffler: home
