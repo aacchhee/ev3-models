@@ -8,6 +8,8 @@ Illustrated
 
 [Build notes](../../cad/bonus/geometry/models/ev3d4/BUILD.md)
 
+[Python example, simulation and changing ports](PYTHON.md)
+
 Source · [Vassilis Chryssanthakopoulos](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf) · [YouTube](https://www.youtube.com/watch?v=LOcPcsER4_w)
 
 [Python profiles](profile.json) · `ev3d4`

@@ -84,7 +84,7 @@ def charging_view():
                 if n in (48, 74):
                     side = np.array([21 if port == "B" else -21, 0., 0.])
                 elif n in (90, 167) and eye is not None and abs(eye[0]) < .4:
-                    side = 21 * pose[:3, 1] + np.array([14., 0., 0.])
+                    side = 21 * pose[:3, 1]
                 base = pose[:3, 3] + side
                 arrow = [(base + axis * offset).tolist() for offset in (40, 3)]
                 arrows[0] = arrow[::-1] if off else arrow
@@ -113,6 +113,24 @@ def colour_routes():
     cables.Leads = RoutedLeads
 
 
+def slide_in():
+    """Step 120: the block goes in sideways under the short arm of the L beam, then down into the panels."""
+    plain = bonus.pull
+    up, aside = np.array([0., -.88523, .46515]), np.array([0., -.46515, -.88523])
+
+    def pull(library, rows, moves, names=None):
+        moved, arrows = plain(library, rows, moves, names)
+        if len(moves) == 1 and len(moves[0][0]) == 1 and rows[k := moves[0][0][0]][0] == "48989" and abs(
+                np.dot(moves[0][1], up) - 80) < .1:
+            # Its pins clear the holes from 18 LDU. The arm of the beam leaves room up to 21.
+            moved[k][2] = (np.array(rows[k][2]) + 19*up + 70*aside).tolist()
+            arrows = [[(np.array(end) + 22*up + 52*aside).tolist(), (np.array(end) + 22*up).tolist(), end]
+                      for _, end in arrows]
+        return moved, arrows
+
+    bonus.pull = pull
+
+
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--render", type=Path, required=True, metavar="LIBRARY_DIR")
@@ -123,6 +141,7 @@ if __name__ == "__main__":
     bonus.Library = GearLibrary
     charging_view()
     colour_routes()
+    slide_in()
     with TemporaryDirectory() as temp:
         bonus.generate(HERE.name, Path(temp), options.render, options.check,
                        options.draft.resolve() if options.draft else None, options.pictures)

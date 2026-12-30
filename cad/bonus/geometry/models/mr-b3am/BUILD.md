@@ -1802,13 +1802,13 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 [PDF 85](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=85)
 
-**EN** · Leave the red pins halfway in. Lower the EV3 between the beams from the front, screen at the top.
+**EN** · Leave the red pins halfway in. Lower the EV3 between the beams from the front, screen at the top. Hold the EV3 there. Step 123 locks it.
 
-**NB** · La de røde pinnene sitte halvveis inne. Senk EV3 mellom bjelkene forfra, med skjermen øverst.
+**NB** · La de røde pinnene sitte halvveis inne. Senk EV3 mellom bjelkene forfra, med skjermen øverst. Hold EV3 der. Trinn 123 låser den.
 
-**RU** · Оставьте красные штифты вставленными наполовину. Опустите блок EV3 между балками спереди, экраном вверх.
+**RU** · Оставьте красные штифты вставленными наполовину. Опустите блок EV3 между балками спереди, экраном вверх. Придерживайте блок EV3 на месте. Шаг 123 закрепит его.
 
-**DE** · Lass die roten Stifte halb eingesteckt. Setze den EV3 von vorn zwischen die Träger, Bildschirm oben.
+**DE** · Lass die roten Stifte halb eingesteckt. Setze den EV3 von vorn zwischen die Träger, Bildschirm oben. Halte den EV3 dort fest. Schritt 123 sichert ihn.
 
 ![MR. B3AM (MR-B3AM) · 122](steps/mr-b3am-122.png)
 
@@ -1880,13 +1880,13 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 [PDF 88](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=88)
 
-**EN** · Your MR B3AM is ready. Check both cables from the back. Download measure.py from Model files at the bottom of this page. Open it in Brick Studio with Open code and start it. Hold the end of a red or white beam with at least seven holes against the rear tyres. Press the centre button and read the number of holes.
+**EN** · Your robot is ready. Check both cables from the back. Download measure.py from Model files at the bottom of this page. Open it in Brick Studio with Open code and start it. Hold the end of the red 11L beam that is left over against the rear tyres. Press the centre button and read the number of holes.
 
-**NB** · Din MR B3AM er ferdig. Sjekk begge kablene bakfra. Last ned measure.py fra Modellfiler nederst på denne siden. Åpne filen i Brick Studio med Åpne kode, og start programmet. Hold enden av en rød eller hvit bjelke med minst sju hull mot dekkene bak. Trykk på midtknappen og les av antall hull.
+**NB** · Roboten din er ferdig. Sjekk begge kablene bakfra. Last ned measure.py fra Modellfiler nederst på denne siden. Åpne filen i Brick Studio med Åpne kode, og start programmet. Hold enden av den røde 11L-bjelken som er til overs, mot dekkene bak. Trykk på midtknappen og les av antall hull.
 
-**RU** · Ваш MR B3AM готов. Проверьте оба кабеля сзади. Скачайте measure.py: ссылка «Файлы модели» внизу этой страницы. Откройте файл в Brick Studio кнопкой «Открыть код» и запустите программу. Приставьте к задним шинам конец красной или белой балки, в которой не меньше семи отверстий. Нажмите центральную кнопку и прочитайте число отверстий.
+**RU** · Ваш робот готов. Проверьте оба кабеля сзади. Скачайте measure.py: ссылка «Файлы модели» внизу этой страницы. Откройте файл в Brick Studio кнопкой «Открыть код» и запустите программу. Приставьте к задним шинам конец оставшейся красной балки 11L. Нажмите центральную кнопку и прочитайте число отверстий.
 
-**DE** · Dein MR B3AM ist fertig. Prüfe beide Kabel von hinten. Lade measure.py herunter, unter Modelldateien am Ende dieser Seite. Öffne die Datei in Brick Studio mit Code öffnen und starte das Programm. Halte das Ende eines roten oder weißen Trägers mit mindestens sieben Löchern an die hinteren Reifen. Drücke die Mitteltaste und lies die Zahl der Löcher ab.
+**DE** · Dein Roboter ist fertig. Prüfe beide Kabel von hinten. Lade measure.py herunter, unter Modelldateien am Ende dieser Seite. Öffne die Datei in Brick Studio mit Code öffnen und starte das Programm. Halte das Ende des übrigen roten 11L-Trägers an die hinteren Reifen. Drücke die Mitteltaste und lies die Zahl der Löcher ab.
 
 ![MR. B3AM (MR-B3AM) · 127](steps/mr-b3am-127.png)
 
@@ -1914,7 +1914,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 **EN** · Hold the EV3. Pull each red pin back one hole. Leave all four pins in the black beams.
 
-**NB** · Hold EV3 fast. Trekk hver røde pinne ett hull tilbake. La alle fire sitte i de svarte bjelkene.
+**NB** · Hold EV3 fast. Trekk hver rød pinne ett hull tilbake. La alle fire sitte i de svarte bjelkene.
 
 **RU** · Придерживайте блок EV3. Оттяните каждый красный штифт на одно отверстие. Оставьте все четыре в чёрных балках.
 

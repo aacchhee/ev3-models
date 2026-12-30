@@ -7,7 +7,8 @@ def lesson(robot: ClassroomRobot):
     LIGHT = 3
     BRIGHT = 40
 
-    # Hold a red or white beam with at least seven holes against the rear tyres.
+    # Hold the red 11L beam against the rear tyres. Other beams need at least seven holes.
+    # Black ones need a strip of white paper on the side that faces the EV3.
     robot.clear()
     robot.write("Beam at the back", 1)
     robot.write("Press centre", 2)

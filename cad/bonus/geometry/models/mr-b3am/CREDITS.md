@@ -1,4 +1,4 @@
-# MR B3AM
+# MR. B3AM
 
 Design by Kenneth R. Madsen
 

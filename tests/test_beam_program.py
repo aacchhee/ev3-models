@@ -1,4 +1,4 @@
-"""Offline checks for the beam counter of MR B3AM."""
+"""Offline checks for the beam counter of MR. B3AM."""
 from pathlib import Path
 from unittest import TestCase
 

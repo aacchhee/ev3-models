@@ -1904,13 +1904,13 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 [PDF 97](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=97) · 1 × `48989:71`
 
-**EN** · Turn the head around. Press a grey block with four pins between the panels into their inner holes. Push the neck guard with the two free holes of this block onto the long blue pins of the frame.
+**EN** · Slide a grey block with four pins under the short arm of the L beam, then press it down into the inner holes of the panels. Turn the head around. Push the neck guard with the two free holes of this block onto the long blue pins of the frame.
 
-**NB** · Snu hodet. Trykk en grå blokk med fire pinner i de innerste hullene i panelene, mellom panelene. Skyv nakkevernet på de lange blå pinnene i rammen med de to ledige hullene i denne blokken.
+**NB** · Skyv en grå blokk med fire pinner inn under den korte armen på L-bjelken, og trykk den så ned i de innerste hullene i panelene. Snu hodet. Skyv nakkevernet på de lange blå pinnene i rammen med de to ledige hullene i denne blokken.
 
-**RU** · Поверните голову другой стороной. Вставьте между панелями в их внутренние отверстия серый блок с четырьмя штифтами. Наденьте защиту шеи двумя свободными отверстиями этого блока на длинные синие штифты рамы.
+**RU** · Заведите серый блок с четырьмя штифтами под короткое плечо Г-образной балки, затем вдавите его во внутренние отверстия панелей. Поверните голову другой стороной. Наденьте защиту шеи двумя свободными отверстиями этого блока на длинные синие штифты рамы.
 
-**DE** · Drehe den Kopf um. Drücke zwischen den Verkleidungen einen grauen Block mit vier Stiften in ihre inneren Löcher. Schiebe den Nackenschutz mit den zwei freien Löchern dieses Blocks auf die langen blauen Stifte des Rahmens.
+**DE** · Schiebe einen grauen Block mit vier Stiften unter den kurzen Arm des L-Trägers und drücke ihn dann in die inneren Löcher der Verkleidungen. Drehe den Kopf um. Schiebe den Nackenschutz mit den zwei freien Löchern dieses Blocks auf die langen blauen Stifte des Rahmens.
 
 ![EV3D4 · 120](steps/ev3d4-120.png)
 

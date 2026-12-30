@@ -924,7 +924,7 @@
 0 !BRICKSTUDIO ID 335
 1 0 0 -265.569511 383.550628 0 0 1 -0.465153 0.88523 0 -0.88523 -0.465153 0 32523.dat
 0 STEP
-0 // 120 | PDF 97-97 | Turn the head around. Press a grey block with four pins between the panels into their inner holes. Push the neck guard with the two free holes of this block onto the long blue pins of the frame.
+0 // 120 | PDF 97-97 | Slide a grey block with four pins under the short arm of the L beam, then press it down into the inner holes of the panels. Turn the head around. Push the neck guard with the two free holes of this block onto the long blue pins of the frame.
 0 !BRICKSTUDIO ID 336
 1 71 0 -310.281783 384.452162 0 1 0 0.465153 0 0.88523 0.88523 0 -0.465153 48989.dat
 0 STEP

@@ -934,7 +934,7 @@
 0 !BRICKSTUDIO ID 344
 1 15 320 -56 -208 0 -1 0 0.6 0 -0.8 0.8 0 0.6 64393.dat
 0 STEP
-0 // 122 | PDF 85-85 | Leave the red pins halfway in. Lower the EV3 between the beams from the front, screen at the top.
+0 // 122 | PDF 85-85 | Leave the red pins halfway in. Lower the EV3 between the beams from the front, screen at the top. Hold the EV3 there. Step 123 locks it.
 0 STEP
 0 // 123 | PDF 85-85 | Push the red pins into all four corner holes of the EV3.
 0 STEP
@@ -944,7 +944,7 @@
 0 STEP
 0 // 126 | PDF 88-88 | Feed a loose beam in from the back and turn a wheel by hand. The tyres should grip it and the guides should let it pass. Push short beams along with the next one.
 0 STEP
-0 // 127 | PDF 88-88 | Your MR B3AM is ready. Check both cables from the back. Download measure.py from Model files at the bottom of this page. Open it in Brick Studio with Open code and start it. Hold the end of a red or white beam with at least seven holes against the rear tyres. Press the centre button and read the number of holes.
+0 // 127 | PDF 88-88 | Your robot is ready. Check both cables from the back. Download measure.py from Model files at the bottom of this page. Open it in Brick Studio with Open code and start it. Hold the end of the red 11L beam that is left over against the rear tyres. Press the centre button and read the number of holes.
 0 STEP
 0 // 128 | PDF 88-88 | Only for AA batteries. Switch off the EV3. Unplug A at the top. Tilt the robot back and unplug 3 below.
 0 STEP

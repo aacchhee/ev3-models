@@ -1,10 +1,10 @@
 {
  "designer": "Kenneth R. Madsen",
  "credit": [
-  "© 2013 Kenneth R. Madsen for The LEGO Group. Redrawn by Brick Studio. Added the half bush shown on page 53, fitted the panels earlier and split the guide insertion into stages. New checks, wiring and battery access. LDraw.org · CC BY 2.0 / 4.0.",
-  "© 2013 Kenneth R. Madsen for The LEGO Group. Tegnet på nytt av Brick Studio. La til den halve bøssingen fra side 53, monterte panelene tidligere og delte opp innsettingen av føringen. Nye kontroller, kabling og tilgang til batteriet. LDraw.org · CC BY 2.0 / 4.0.",
-  "© 2013 Kenneth R. Madsen для LEGO Group. Новые рисунки Brick Studio. Добавлена полувтулка со страницы 53, панели ставятся раньше, направляющая устанавливается поэтапно. Новые проверки, прокладка проводов и доступ к батарее. LDraw.org · CC BY 2.0 / 4.0.",
-  "© 2013 Kenneth R. Madsen für die LEGO Gruppe. Neu gezeichnet von Brick Studio. Die Halbbuchse von Seite 53 ist ergänzt. Die Seitenwände werden früher montiert und die Führung schrittweise eingesetzt. Neue Kontrollen, Kabelführung und Batteriezugang. LDraw.org · CC BY 2.0 / 4.0."
+  "© 2013 Kenneth R. Madsen for The LEGO Group. Redrawn by Brick Studio. Added the half bush shown on page 53, fitted the panels earlier and split the guide insertion into stages. New checks, wiring and battery access. LDraw.org · CC BY 2.0 / 4.0.",
+  "© 2013 Kenneth R. Madsen for The LEGO Group. Tegnet på nytt av Brick Studio. La til den halve bøssingen fra side 53, monterte panelene tidligere og delte opp innsettingen av føringen. Nye kontroller, kabling og tilgang til batteriet. LDraw.org · CC BY 2.0 / 4.0.",
+  "© 2013 Kenneth R. Madsen для LEGO Group. Новые рисунки Brick Studio. Добавлена полувтулка со страницы 53, панели ставятся раньше, направляющая устанавливается поэтапно. Новые проверки, прокладка проводов и доступ к батарее. LDraw.org · CC BY 2.0 / 4.0.",
+  "© 2013 Kenneth R. Madsen für die LEGO Gruppe. Neu gezeichnet von Brick Studio. Die Halbbuchse von Seite 53 ist ergänzt. Die Seitenwände werden früher montiert und die Führung schrittweise eingesetzt. Neue Kontrollen, Kabelführung und Batteriezugang. LDraw.org · CC BY 2.0 / 4.0."
  ],
  "extra": [
   [
@@ -1142,10 +1142,10 @@
   },
   {
    "text": [
-    "Leave the red pins halfway in.\nLower the EV3 between the beams from the front, screen at the top.",
-    "La de røde pinnene sitte halvveis inne.\nSenk EV3 mellom bjelkene forfra, med skjermen øverst.",
-    "Оставьте красные штифты вставленными наполовину.\nОпустите блок EV3 между балками спереди, экраном вверх.",
-    "Lass die roten Stifte halb eingesteckt.\nSetze den EV3 von vorn zwischen die Träger, Bildschirm oben."
+    "Leave the red pins halfway in.\nLower the EV3 between the beams from the front, screen at the top.\nHold the EV3 there.\nStep 123 locks it.",
+    "La de røde pinnene sitte halvveis inne.\nSenk EV3 mellom bjelkene forfra, med skjermen øverst.\nHold EV3 der.\nTrinn 123 låser den.",
+    "Оставьте красные штифты вставленными наполовину.\nОпустите блок EV3 между балками спереди, экраном вверх.\nПридерживайте блок EV3 на месте.\nШаг 123 закрепит его.",
+    "Lass die roten Stifte halb eingesteckt.\nSetze den EV3 von vorn zwischen die Träger, Bildschirm oben.\nHalte den EV3 dort fest.\nSchritt 123 sichert ihn."
    ],
    "parts": "",
    "detail": 1
@@ -1191,10 +1191,10 @@
   },
   {
    "text": [
-    "Your MR B3AM is ready.\nCheck both cables from the back.\nDownload measure.py from Model files at the bottom of this page.\nOpen it in Brick Studio with Open code and start it.\nHold the end of a red or white beam with at least seven holes against the rear tyres.\nPress the centre button and read the number of holes.",
-    "Din MR B3AM er ferdig.\nSjekk begge kablene bakfra.\nLast ned measure.py fra Modellfiler nederst på denne siden.\nÅpne filen i Brick Studio med Åpne kode, og start programmet.\nHold enden av en rød eller hvit bjelke med minst sju hull mot dekkene bak.\nTrykk på midtknappen og les av antall hull.",
-    "Ваш MR B3AM готов.\nПроверьте оба кабеля сзади.\nСкачайте measure.py: ссылка «Файлы модели» внизу этой страницы.\nОткройте файл в Brick Studio кнопкой «Открыть код» и запустите программу.\nПриставьте к задним шинам конец красной или белой балки, в которой не меньше семи отверстий.\nНажмите центральную кнопку и прочитайте число отверстий.",
-    "Dein MR B3AM ist fertig.\nPrüfe beide Kabel von hinten.\nLade measure.py herunter, unter Modelldateien am Ende dieser Seite.\nÖffne die Datei in Brick Studio mit Code öffnen und starte das Programm.\nHalte das Ende eines roten oder weißen Trägers mit mindestens sieben Löchern an die hinteren Reifen.\nDrücke die Mitteltaste und lies die Zahl der Löcher ab."
+    "Your robot is ready.\nCheck both cables from the back.\nDownload measure.py from Model files at the bottom of this page.\nOpen it in Brick Studio with Open code and start it.\nHold the end of the red 11L beam that is left over against the rear tyres.\nPress the centre button and read the number of holes.",
+    "Roboten din er ferdig.\nSjekk begge kablene bakfra.\nLast ned measure.py fra Modellfiler nederst på denne siden.\nÅpne filen i Brick Studio med Åpne kode, og start programmet.\nHold enden av den røde 11L-bjelken som er til overs, mot dekkene bak.\nTrykk på midtknappen og les av antall hull.",
+    "Ваш робот готов.\nПроверьте оба кабеля сзади.\nСкачайте measure.py: ссылка «Файлы модели» внизу этой страницы.\nОткройте файл в Brick Studio кнопкой «Открыть код» и запустите программу.\nПриставьте к задним шинам конец оставшейся красной балки 11L.\nНажмите центральную кнопку и прочитайте число отверстий.",
+    "Dein Roboter ist fertig.\nPrüfe beide Kabel von hinten.\nLade measure.py herunter, unter Modelldateien am Ende dieser Seite.\nÖffne die Datei in Brick Studio mit Code öffnen und starte das Programm.\nHalte das Ende des übrigen roten 11L-Trägers an die hinteren Reifen.\nDrücke die Mitteltaste und lies die Zahl der Löcher ab."
    ],
    "parts": "",
    "detail": 1
@@ -1213,7 +1213,7 @@
   {
    "text": [
     "Hold the EV3.\nPull each red pin back one hole.\nLeave all four pins in the black beams.",
-    "Hold EV3 fast.\nTrekk hver røde pinne ett hull tilbake.\nLa alle fire sitte i de svarte bjelkene.",
+    "Hold EV3 fast.\nTrekk hver rød pinne ett hull tilbake.\nLa alle fire sitte i de svarte bjelkene.",
     "Придерживайте блок EV3.\nОттяните каждый красный штифт на одно отверстие.\nОставьте все четыре в чёрных балках.",
     "Halte den EV3 fest.\nZiehe jeden roten Stift ein Loch zurück.\nLass alle vier in den schwarzen Trägern."
    ],
