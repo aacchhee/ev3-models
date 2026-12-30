@@ -574,13 +574,13 @@ LEGO MINDSTORMS EV3 · 31313 · Lasse S. Lauesen · [PDF](https://www.lego.com/c
 
 [PDF 30](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf#page=30)
 
-**EN** · Slide the corner of the L beam onto the rear axle on the right side. Hole 6 of the 9L beam, counted from the grey pin, goes onto the tan crank pin. Hold the rocker on until the leg in step 57 locks it.
+**EN** · Slide the corner of the L beam onto the rear axle on the right side. Hole 6 of the 9L beam, counted from the grey pin, goes onto the tan crank pin. The rocker is loose until step 57.
 
-**NB** · Skyv hjørnet på L-bjelken inn på den bakre akselen på høyre side. Hull 6 i 9L-bjelken, talt fra den grå pinnen, går på den beige sveivpinnen. Hold vippen på plass til beinet låser den i trinn 57.
+**NB** · Skyv hjørnet på L-bjelken inn på den bakre akselen på høyre side. Hull 6 i 9L-bjelken, talt fra den grå pinnen, går på den beige sveivpinnen. Vippen sitter løst til trinn 57.
 
-**RU** · Наденьте угол Г-образной балки на заднюю ось с правой стороны. Отверстие 6 балки 9L, считая от серого штифта, надевается на бежевый палец кривошипа. Придерживайте рычаг, пока на шаге 57 его не закрепит нога.
+**RU** · Наденьте угол Г-образной балки на заднюю ось с правой стороны. Отверстие 6 балки 9L, считая от серого штифта, надевается на бежевый палец кривошипа. Рычаг держится свободно до шага 57.
 
-**DE** · Schiebe die Ecke des L-Trägers auf die hintere Achse der rechten Seite. Loch 6 des 9L-Trägers, vom grauen Stift aus gezählt, kommt auf den beigen Kurbelstift. Halte die Schwinge fest, bis das Bein sie in Schritt 57 sichert.
+**DE** · Schiebe die Ecke des L-Trägers auf die hintere Achse der rechten Seite. Loch 6 des 9L-Trägers, vom grauen Stift aus gezählt, kommt auf den beigen Kurbelstift. Die Schwinge sitzt bis Schritt 57 locker.
 
 ![DINOR3X · 38](steps/dinor3x-38.png)
 
@@ -2390,13 +2390,13 @@ LEGO MINDSTORMS EV3 · 31313 · Lasse S. Lauesen · [PDF](https://www.lego.com/c
 
 [PDF 124](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf#page=124) · 1 × `64391:15` · 1 × `64683:15`
 
-**EN** · Turn the model around. Press a short white panel onto each red pin at the top of the grey frame. Tilt the tips up slightly to clear the plugs in 1 and 4.
+**EN** · Turn the model around. Press a short white panel onto each red pin at the top of the grey frame. Tilt the tips down slightly, so that the wide ends clear the plugs in 1 and 4.
 
-**NB** · Snu modellen. Trykk et kort hvitt panel på hver røde pinne øverst på den grå rammen. Vipp spissene litt opp så pluggene i 1 og 4 går fri.
+**NB** · Snu modellen. Trykk et kort hvitt panel på hver røde pinne øverst på den grå rammen. Vipp spissene litt ned, så de brede endene går fri av pluggene i 1 og 4.
 
-**RU** · Поверните модель. Наденьте короткие белые панели на красные штифты вверху серой рамы. Слегка приподнимите концы панелей, чтобы они не касались штекеров в портах 1 и 4.
+**RU** · Поверните модель. Наденьте короткие белые панели на красные штифты вверху серой рамы. Слегка опустите острые концы панелей, чтобы широкие концы не касались штекеров в портах 1 и 4.
 
-**DE** · Drehe das Modell um. Drücke oben am grauen Rahmen eine kurze weiße Verkleidung auf jeden roten Stift. Hebe die Spitzen leicht an, damit sie die Stecker in 1 und 4 freilassen.
+**DE** · Drehe das Modell um. Drücke oben am grauen Rahmen eine kurze weiße Verkleidung auf jeden roten Stift. Neige die Spitzen leicht nach unten, damit die breiten Enden die Stecker in 1 und 4 freilassen.
 
 ![DINOR3X · 157](steps/dinor3x-157.png)
 
