@@ -193,3 +193,39 @@ class InkTests(TestCase):
         repeat = Paper(mass=6,barrel=8.3)
         self.assertEqual(self.plot("orbit",repeat),"Lift pen")
         self.assertTrue(repeat.matches())
+
+    def test_layer_marks_and_drag(self):
+        # Two anchors opposite each other, one on each side of a diameter.
+        # Treat adhesive strength as an input, not an observed material value.
+        load = .05 * 21 + .1
+        self.assertGreater(2 * .03 * 20, load)
+        self.assertLess(2 * .02 * 20, load)
+        self.assertGreater(23 - 17.28 - 1.6 - .78 - 1, 2)
+        for hub, card, sheet in [(0, 0, 0), (5, 5, 5), (0, 2, 2), (0, 0, 2)]:
+            def offset(angle, radius):
+                return abs(2 * radius * math.sin(math.radians(angle) / 2))
+            self.assertEqual(offset(card - hub, 21) > .5, hub != card)
+            self.assertEqual(offset(sheet - card, 26) > .5, sheet != card)
+        for ratio in (.98, 1.):
+            paper = Paper(table=ratio, gap=8.3, barrel=8.1, mass=6)
+            self.assertEqual(self.plot("clover", paper), "Lift pen")
+            self.assertEqual(paper.matches(), ratio == 1.)
+
+    def test_outer_stays(self):
+        import json
+        model = json.loads((ROOT / "cad/plan.json").read_text())
+        positions = {}
+        for row in (ROOT / "cad/model.ldr").read_text().splitlines():
+            if row.startswith("0 !BRICKSTUDIO ID "):
+                key = int(row.split()[-1])
+            if row.startswith("1 "):
+                positions[key] = tuple(map(float, row.split()[2:5]))
+        for suffix, free in (("a", 4), ("d", 12)):
+            steps = {s["id"]: [positions[k] for k in s["refs"]] for s in model["steps"]}
+            x,y,z = steps["long-tie-"+suffix][0]
+            for step in ("blocks", "support-ring", "lock-tie"):
+                for a,b,c in steps[step+"-"+suffix]:
+                    self.assertEqual((a,c), (x,z))
+            self.assertEqual(y+120, steps["blocks-"+suffix][-1][1]+10)
+            self.assertEqual((steps["lock-tie-"+suffix][0][1]-5-y+120)*.4, free)
+            self.assertGreater(math.pi**2 * 1000 * math.pi * 3**4 / (64*56**2), 12)
