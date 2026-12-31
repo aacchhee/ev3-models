@@ -60,6 +60,7 @@
 | [RAC3R](../../robots/rac3r) | [Laurens Valk](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf) | `rac3r` |
 | [Radar System](../../robots/ev3ram-radar) | [EV3 Robots and More](https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-radar-system/) | `ev3ram-radar` |
 | [Raised-load Cart](../../robots/raised-load-cart) | Brick Studio · [Fllcasts](https://www.fllcasts.com/materials/360-inertia-bot-lego-mindstorms-robot-with-a-large-inertia-cargo) | `raised-load-cart` |
+| [Relay Rover](../../robots/relay-rover) | Brick Studio · [Fllcasts](https://www.fllcasts.com/materials/626-umjaho-the-relay-line-following-robot-built-with-lego-mindstorms-ev3) | `relay-rover` |
 | [ROBODOZ3R](../../robots/robodoz3r) | [Mark Crosbie, Philippe “Philo” Hurbain](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf) · [YouTube](https://www.youtube.com/watch?v=zO1199WfaQQ) | `robodoz3r` |
 | [Robot Arm H25](../../robots/robot-arm) | [LEGO](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us) · [YouTube](https://www.youtube.com/watch?v=derDp3yYQyI) | `robot-arm` |
 | [Robot Educator](../../robots/driving-base) | [LEGO](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc8481dd2666822ff/5f8801e3f4f4cf0fa39d2fef/ev3-rem-driving-base.pdf?locale=en-us) · [YouTube](https://www.youtube.com/watch?v=V-G9_qiH7Qc) | `driving-base` |

@@ -1,8 +1,22 @@
 # Relay Rover
 
-Work in progress
+Illustrated
+
+[Illustrated building instructions · EN / NB / RU / DE](BUILD.md)
 
 [LDraw model](../../cad/vehicles/geometry/models/fll-626/model.ldr)
+
+[Step plan](../../cad/vehicles/geometry/models/fll-626/plan.json) · [Editing instructions](../../STEP-PLANS.md)
+
+[Parts and cables](PARTS.md)
+
+[Python example, simulation and changing ports](PYTHON.md)
+
+Source · Brick Studio · [Fllcasts](https://www.fllcasts.com/materials/626-umjaho-the-relay-line-following-robot-built-with-lego-mindstorms-ev3)
+
+[Python profiles](profile.json) · `relay-rover`
+
+[Report a problem](https://github.com/aacchhee/ev3-models/issues/new?title=%5Brelay-rover%5D%20&body=https://github.com/aacchhee/ev3-models/tree/main/robots/relay-rover)
 
 [Step descriptions and parts](guide/model.json)
 
@@ -49,3 +63,12 @@ Work in progress
 [Step 39](guide/39.webp)
 [Step 40](guide/40.webp)
 [Step 41](guide/41.webp)
+[Step 42](guide/42.webp)
+[Step 43](guide/43.webp)
+[Step 44](guide/44.webp)
+[Step 45](guide/45.webp)
+
+## Change the batteries · Bytt batterier · Замена батарей · Batterien wechseln
+
+[2.1](guide/46.webp)
+[2.2](guide/47.webp)

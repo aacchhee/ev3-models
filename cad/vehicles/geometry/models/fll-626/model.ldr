@@ -1,188 +1,300 @@
 0 Relay Rover
 0 Name: model.ldr
 0 Author: Brick Studio
-0 Our own design. Model inspired by Fllcasts.
-0 // You need the sets 45544 and 45560. Fit the battery first. Lay the EV3 down with the display up and ports 1–4 towards you. This is the back of the robot. Left and right are as you see them from here.
+0 // Model inspired by Fllcasts
+0 // https://www.fllcasts.com/materials/626-umjaho-the-relay-line-following-robot-built-with-lego-mindstorms-ev3
+0 // brick
+0 !BRICKSTUDIO ID 1
 1 15 0 0 0 -1 0 0 0 1 0 0 0 -1 95646.dat
 0 STEP
-0 // Hang a grey 3×5 angle on the far row of holes on each side of the brick. The long legs run towards you, one hole below the top row. Join each angle to the vertical row with two black pins.
+0 // brackets
+0 !BRICKSTUDIO ID 2
 1 71 -100 20 0 0 -1 0 -1 0 0 0 0 -1 32526.dat
+0 !BRICKSTUDIO ID 3
 1 0 -90 0 -80 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 4
 1 0 -90 20 -80 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 5
 1 71 100 20 0 0 -1 0 -1 0 0 0 0 -1 32526.dat
+0 !BRICKSTUDIO ID 6
 1 0 90 0 -80 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 7
 1 0 90 20 -80 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // Use the long leg of each grey angle. Push a blue 3L pin, short end first, into hole 2 from the bend. Push a grey 3L axle into hole 3.
+0 // seat-pins
+0 !BRICKSTUDIO ID 8
 1 1 -120 20 -60 -1 0 0 0 1 0 0 0 -1 6558.dat
+0 !BRICKSTUDIO ID 9
 1 71 -120 20 -40 -1 0 0 0 1 0 0 0 -1 4519.dat
+0 !BRICKSTUDIO ID 10
 1 1 120 20 -60 1 0 0 0 1 0 0 0 1 6558.dat
+0 !BRICKSTUDIO ID 11
 1 71 120 20 -40 1 0 0 0 1 0 0 0 1 4519.dat
 0 STEP
-0 // On each side, slide a dark three-hole block onto the pin and the axle. Its cross hole points up beside the bend. One stud of the pin and one of the axle stay free on the outside.
+0 // links
+0 !BRICKSTUDIO ID 12
 1 72 -120 20 -60 0 0 1 1 0 0 0 1 0 42003.dat
+0 !BRICKSTUDIO ID 13
 1 72 120 20 -60 0 0 1 1 0 0 0 1 0 42003.dat
 0 STEP
-0 // Bring in both large motors from the sides, cable sockets towards you. Use the small tab above each red hub. Its first round hole goes onto the blue pin, its middle cross hole onto the grey axle. Both hubs must stand on one line.
+0 // motors
+0 !BRICKSTUDIO ID 14
 1 15 -140 80 -100 -1 0 0 0 1 0 0 0 -1 95658.dat
+0 !BRICKSTUDIO ID 15
 1 15 140 80 -100 -1 0 0 0 1 0 0 0 -1 95658.dat
 0 STEP
-0 // Push black pins into holes 1, 2, 14 and 15 of the white 15L beam, from the side that faces the motors. Press the beam onto the upper rear holes of both motors. A plug must still fit into both motor sockets.
+0 // brace
+0 !BRICKSTUDIO ID 16
 1 15 0 -20 120 0 0 1 1 0 0 0 1 0 32278.dat
+0 !BRICKSTUDIO ID 17
 1 0 -140 -20 110 0 1 0 0 0 1 1 0 0 2780.dat
+0 !BRICKSTUDIO ID 18
 1 0 -120 -20 110 0 1 0 0 0 1 1 0 0 2780.dat
+0 !BRICKSTUDIO ID 19
 1 0 120 -20 110 0 1 0 0 0 1 1 0 0 2780.dat
+0 !BRICKSTUDIO ID 20
 1 0 140 -20 110 0 1 0 0 0 1 1 0 0 2780.dat
 0 STEP
-0 // Turn the robot upside down. Press a black pin from outside into the lower tab of each motor, in the hole nearest the socket. Press the cross end of a blue axle pin into the next hole. Press a dark three-hole block onto both pins.
+0 // feet
+0 !BRICKSTUDIO ID 21
 1 72 -180 80 60 0 0 1 1 0 0 0 1 0 42003.dat
+0 !BRICKSTUDIO ID 22
 1 1 -170 80 60 1 0 0 0 1 0 0 0 1 43093.dat
+0 !BRICKSTUDIO ID 23
 1 0 -170 80 80 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 24
 1 72 180 80 60 0 0 1 1 0 0 0 1 0 42003.dat
+0 !BRICKSTUDIO ID 25
 1 1 170 80 60 -1 0 0 0 1 0 0 0 -1 43093.dat
+0 !BRICKSTUDIO ID 26
 1 0 170 80 80 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // Push a red 2L axle into the free cross hole of each dark block until one stud still sticks out.
+0 // feet-axles
+0 !BRICKSTUDIO ID 27
 1 4 -180 90 40 0 1 0 1 0 0 0 0 -1 32062.dat
+0 !BRICKSTUDIO ID 28
 1 4 180 90 40 0 1 0 1 0 0 0 0 -1 32062.dat
 0 STEP
-0 // Work on the underside of the EV3 at ports 1–4. Push the round end of a blue axle pin into the innermost hole on the left and on the right.
+0 // rear-pins
+0 !BRICKSTUDIO ID 29
 1 1 -20 90 120 0 1 0 1 0 0 0 0 -1 43093.dat
+0 !BRICKSTUDIO ID 30
 1 1 20 90 120 0 1 0 1 0 0 0 0 -1 43093.dat
 0 STEP
-0 // Lay two white double bends on the underside as mirror images, long legs across the brick. Press the cross hole at one end onto the blue pin and the cross hole at the other end onto the red axle.
+0 // cradle
+0 !BRICKSTUDIO ID 31
 1 15 -180 100 120 0 0 -1 0 -1 0 -1 0 0 32009.dat
+0 !BRICKSTUDIO ID 32
 1 15 180 100 120 0 0 1 0 1 0 -1 0 0 32009.dat
 0 STEP
-0 // Push a blue 3L pin, long end first, through each white bend into the outer hole of the EV3. One stud of the pin stays free.
+0 // cradle-pins
+0 !BRICKSTUDIO ID 33
 1 1 -60 100 120 0 1 0 -1 0 0 0 0 1 6558.dat
+0 !BRICKSTUDIO ID 34
 1 1 60 100 120 0 1 0 -1 0 0 0 0 1 6558.dat
 0 STEP
-0 // Build two mirror-image blocks on the table. Push a black pin into the middle hole of a dark three-hole block. Press the round hole of a grey cross block onto it, so that both cross holes lie above each other.
+0 // castor-block
+0 !BRICKSTUDIO ID 35
 1 72 -60 120 140 1 0 0 0 0 1 0 -1 0 42003.dat
+0 !BRICKSTUDIO ID 36
 1 0 -60 110 140 0 1 0 1 0 0 0 0 -1 2780.dat
+0 !BRICKSTUDIO ID 37
 1 71 -60 100 160 1 0 0 0 0 1 0 -1 0 6536.dat
+0 STEP
+0 // castor-pegs
+0 !BRICKSTUDIO ID 41
+1 1 -50 120 160 -1 0 0 0 1 0 0 0 -1 43093.dat
+0 !BRICKSTUDIO ID 42
+1 1 -50 100 160 -1 0 0 0 1 0 0 0 -1 43093.dat
+0 STEP
+0 // castor-angle
+0 !BRICKSTUDIO ID 45
+1 15 -40 80 240 0 1 0 1 0 0 0 0 -1 32526.dat
+0 STEP
+0 // castor-beam
+0 !BRICKSTUDIO ID 47
+1 71 -20 80 260 0 -1 0 1 0 0 0 0 1 32524.dat
+0 !BRICKSTUDIO ID 48
+1 0 -30 80 200 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 49
+1 0 -30 80 240 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // bearing
+0 !BRICKSTUDIO ID 53
+1 72 0 120 240 0 1 0 0 0 -1 -1 0 0 92911.dat
+0 !BRICKSTUDIO ID 54
+1 1 0 80 220 1 0 0 0 1 0 0 0 1 6558.dat
+0 !BRICKSTUDIO ID 55
+1 1 0 80 260 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // switch
+0 !BRICKSTUDIO ID 56
+1 15 0 80 300 -1 0 0 0 1 0 0 0 -1 95648.dat
+0 !BRICKSTUDIO ID 57
+1 71 0 80 300 1 0 0 0 1 0 0 0 1 4519.dat
+0 !BRICKSTUDIO ID 58
+1 1 0 80 320 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // other-castor-block
+0 !BRICKSTUDIO ID 38
 1 72 60 120 140 1 0 0 0 0 1 0 -1 0 42003.dat
+0 !BRICKSTUDIO ID 39
 1 0 60 110 140 0 1 0 1 0 0 0 0 -1 2780.dat
+0 !BRICKSTUDIO ID 40
 1 71 60 100 160 1 0 0 0 0 1 0 -1 0 6536.dat
 0 STEP
-0 // Push a blue axle pin into each cross hole. The round ends point to the other block.
-1 1 -50 120 160 -1 0 0 0 1 0 0 0 -1 43093.dat
-1 1 -50 100 160 -1 0 0 0 1 0 0 0 -1 43093.dat
+0 // other-castor-pegs
+0 !BRICKSTUDIO ID 43
 1 1 50 120 160 1 0 0 0 1 0 0 0 1 43093.dat
+0 !BRICKSTUDIO ID 44
 1 1 50 100 160 1 0 0 0 1 0 0 0 1 43093.dat
 0 STEP
-0 // Take two white 3×5 angles. Press the two lower holes of each short leg onto the two round blue ends of one block.
-1 15 -40 80 240 0 1 0 1 0 0 0 0 -1 32526.dat
+0 // other-castor-angle
+0 !BRICKSTUDIO ID 46
 1 15 40 80 240 0 1 0 1 0 0 0 0 -1 32526.dat
 0 STEP
-0 // Pin a grey 7L beam to the inner side of the long leg of each white 3×5 angle. Use black pins in holes 1 and 3, counted from the bend. The grey beams face each other. Keep the two sides apart.
-1 71 -20 80 220 0 -1 0 1 0 0 0 0 1 32524.dat
-1 0 -30 80 160 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -30 80 200 1 0 0 0 1 0 0 0 1 2780.dat
-1 71 20 80 220 0 -1 0 1 0 0 0 0 1 32524.dat
-1 0 30 80 160 1 0 0 0 1 0 0 0 1 2780.dat
+0 // other-castor-beam
+0 !BRICKSTUDIO ID 50
+1 71 20 80 260 0 -1 0 1 0 0 0 0 1 32524.dat
+0 !BRICKSTUDIO ID 51
 1 0 30 80 200 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 52
+1 0 30 80 240 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // Take only the right side, seen from behind. Push the short ends of two blue 3L pins into holes 2 and 4 of its grey 7L beam, counted from the bend. Slide the ball socket onto the long ends, opening down.
-1 72 0 120 200 0 1 0 0 0 -1 -1 0 0 92911.dat
-1 1 0 80 180 1 0 0 0 1 0 0 0 1 6558.dat
-1 1 0 80 220 1 0 0 0 1 0 0 0 1 6558.dat
+0 // close-support
 0 STEP
-0 // On the same beam, push a grey 3L axle into hole 6 and the short end of a blue 3L pin into hole 7. Slide the touch sensor on with its red button towards you.
-1 15 0 80 260 -1 0 0 0 1 0 0 0 -1 95648.dat
-1 71 0 80 260 1 0 0 0 1 0 0 0 1 4519.dat
-1 1 0 80 280 1 0 0 0 1 0 0 0 1 6558.dat
+0 // ball
+0 !BRICKSTUDIO ID 59
+1 494 0 120 240 1 0 0 0 1 0 0 0 1 99948.dat
 0 STEP
-0 // Press the left side onto all four tips.
+0 // rear
 0 STEP
-0 // Press the steel ball in from below until it clicks. It must roll freely.
-1 494 0 120 200 1 0 0 0 1 0 0 0 1 99948.dat
+0 // touch-lead
 0 STEP
-0 // Set the whole rear unit onto the underside of the EV3. The free round hole of each dark block goes onto a blue tip.
+0 // button
+0 !BRICKSTUDIO ID 60
+1 4 0 40 380 0 1 0 0 0 1 1 0 0 32062.dat
+0 !BRICKSTUDIO ID 61
+1 72 0 20 390 0 0 1 0 -1 0 1 0 0 42003.dat
 0 STEP
-0 // Turn the robot the right way up. Plug a 25 cm cable from the touch sensor into port 1.
+0 // grips
+0 !BRICKSTUDIO ID 62
+1 71 0 0 390 1 0 0 0 1 0 0 0 1 4519.dat
+0 !BRICKSTUDIO ID 63
+1 4 -30 0 390 0 0 1 0 1 0 -1 0 0 59443.dat
+0 !BRICKSTUDIO ID 64
+1 4 30 0 390 0 0 1 0 1 0 -1 0 0 59443.dat
+0 !BRICKSTUDIO ID 65
+1 71 0 20 390 1 0 0 0 1 0 0 0 1 4519.dat
+0 !BRICKSTUDIO ID 66
+1 4 -30 20 390 0 0 1 0 1 0 -1 0 0 59443.dat
+0 !BRICKSTUDIO ID 67
+1 4 30 20 390 0 0 1 0 1 0 -1 0 0 59443.dat
 0 STEP
-0 // Build the bumper. Push a red 2L axle into the red button. Press the cross hole of a dark three-hole block onto the axle, round holes above the axle.
-1 4 0 40 340 0 1 0 0 0 1 1 0 0 32062.dat
-1 72 0 20 350 0 0 1 0 -1 0 1 0 0 42003.dat
+0 // press-test
 0 STEP
-0 // Push a grey 3L axle through each round hole and press a red joiner onto each end. The joiners touch the dark block.
-1 71 0 0 350 1 0 0 0 1 0 0 0 1 4519.dat
-1 4 -30 0 350 0 0 1 0 1 0 -1 0 0 59443.dat
-1 4 30 0 350 0 0 1 0 1 0 -1 0 0 59443.dat
-1 71 0 20 350 1 0 0 0 1 0 0 0 1 4519.dat
-1 4 -30 20 350 0 0 1 0 1 0 -1 0 0 59443.dat
-1 4 30 20 350 0 0 1 0 1 0 -1 0 0 59443.dat
-0 STEP
-0 // Press the bumper by hand. The button must spring back each time. Press its left and its right end too.
-0 STEP
-0 // Turn the front of the robot towards you. On each side, push the cross end of a blue axle pin down into the upright cross hole beside the brick.
+0 // front-pins
+0 !BRICKSTUDIO ID 68
 1 1 -120 10 -80 0 1 0 1 0 0 0 0 -1 43093.dat
+0 !BRICKSTUDIO ID 69
 1 1 120 10 -80 0 1 0 1 0 0 0 0 -1 43093.dat
 0 STEP
-0 // Lay a white double bend flat on each blue pin, with the second hole from the end of its long leg. The short legs point forwards and inwards.
+0 // arms
+0 !BRICKSTUDIO ID 70
 1 15 -120 0 -220 1 0 0 0 -1 0 0 0 -1 32009.dat
+0 !BRICKSTUDIO ID 71
 1 15 120 0 -220 -1 0 0 0 1 0 0 0 -1 32009.dat
 0 STEP
-0 // Join the two bends with a grey 13L beam across their elbows and a grey 9L beam across the short legs. Use black pins in the end holes of the 13L and in holes 2 and 8 of the 9L. Leave the middle holes empty.
+0 // bridges
+0 !BRICKSTUDIO ID 72
 1 71 0 -20 -180 0 0 1 0 1 0 -1 0 0 41239.dat
+0 !BRICKSTUDIO ID 73
 1 0 -120 -10 -180 0 1 0 1 0 0 0 0 -1 2780.dat
+0 !BRICKSTUDIO ID 74
 1 0 120 -10 -180 0 1 0 1 0 0 0 0 -1 2780.dat
+0 !BRICKSTUDIO ID 75
 1 71 0 -20 -220 0 0 1 0 1 0 -1 0 0 40490.dat
+0 !BRICKSTUDIO ID 76
 1 0 -60 -10 -220 0 1 0 1 0 0 0 0 -1 2780.dat
+0 !BRICKSTUDIO ID 77
 1 0 60 -10 -220 0 1 0 1 0 0 0 0 -1 2780.dat
 0 STEP
-0 // Plug in the motors now with 25 cm cables, the sensor holder will cover the ports. Seen from behind, the left motor goes to port B and the right motor to port C. If one cable is too tight, use the second 35 cm cable.
+0 // drives
 0 STEP
-0 // Start the colour sensor holder on the table, seen from the front. Take the grey 3×5 angle for its left side, short leg on top. Push the short ends of two blue 3L pins into the two outer holes of this short leg.
-1 71 -20 80 -220 0 -1 0 0 0 -1 1 0 0 32526.dat
+0 // colour-angle
+0 !BRICKSTUDIO ID 78
+1 15 -20 80 -220 0 -1 0 0 0 -1 1 0 0 32526.dat
+0 !BRICKSTUDIO ID 79
 1 1 0 0 -180 1 0 0 0 1 0 0 0 1 6558.dat
+0 !BRICKSTUDIO ID 80
 1 1 0 0 -220 1 0 0 0 1 0 0 0 1 6558.dat
 0 STEP
-0 // Slide the grey four-pin block onto the long ends, two pegs up. The long leg will hang down at the front.
+0 // colour-block
+0 !BRICKSTUDIO ID 81
 1 71 0 0 -200 -1 0 0 0 0 1 0 1 0 48989.dat
 0 STEP
-0 // Push two more short blue ends into the middle and bottom holes of the long leg. Slide on the colour sensor, lens down, body to the front. Press the second grey 3×5 angle onto all four long ends.
-1 71 20 80 -220 0 -1 0 0 0 -1 1 0 0 32526.dat
+0 // colour-eye
+0 !BRICKSTUDIO ID 82
+1 15 20 80 -220 0 -1 0 0 0 -1 1 0 0 32526.dat
+0 !BRICKSTUDIO ID 83
 1 15 0 60 -220 1 0 0 0 0 -1 0 1 0 95650.dat
+0 !BRICKSTUDIO ID 84
 1 1 0 40 -220 1 0 0 0 1 0 0 0 1 6558.dat
+0 !BRICKSTUDIO ID 85
 1 1 0 80 -220 1 0 0 0 1 0 0 0 1 6558.dat
 0 STEP
-0 // Press the two upper pegs from below into the middle holes of the two crossbars.
+0 // mount-eye
 0 STEP
-0 // Plug a 35 cm cable from the colour sensor into port 3. Lead it back beside the display, away from the lens.
+0 // colour-lead
 0 STEP
-0 // Build two mirror-image masts on the table. Take a grey elbow block, two pegs down and its three-hole leg up. Push a blue axle pin, round end first, into the lowest hole of this leg and a black pin into its top hole.
+0 // uprights
+0 !BRICKSTUDIO ID 86
 1 71 -40 -40 -220 1 0 0 0 1 0 0 0 1 55615.dat
-1 1 -30 -40 -220 1 0 0 0 1 0 0 0 1 43093.dat
+0 !BRICKSTUDIO ID 87
+1 0 -30 -40 -220 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 88
 1 0 -30 -80 -220 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 89
 1 71 40 -40 -220 1 0 0 0 1 0 0 0 1 55615.dat
-1 1 30 -40 -220 -1 0 0 0 1 0 0 0 -1 43093.dat
+0 !BRICKSTUDIO ID 90
+1 0 30 -40 -220 -1 0 0 0 1 0 0 0 -1 2780.dat
+0 !BRICKSTUDIO ID 91
 1 0 30 -80 -220 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // Press the long leg of a white double bend onto both pins of each mast. Its cross hole at the end goes onto the blue pin. The short leg is on top and points forward.
-1 15 -20 -200 -220 0 1 0 0 0 -1 -1 0 0 32009.dat
-1 15 20 -200 -220 0 1 0 0 0 -1 -1 0 0 32009.dat
+0 // tips
+0 !BRICKSTUDIO ID 92
+1 4 -20 -100 -220 0 -1 0 0 0 1 1 0 0 32140.dat
+0 !BRICKSTUDIO ID 93
+1 4 20 -100 -220 0 -1 0 0 0 1 1 0 0 32140.dat
 0 STEP
-0 // Press each mast down onto both crossbars, two holes to the left and right of the middle. The white bends face each other.
+0 // mount-masts
 0 STEP
-0 // Hold the ultrasonic sensor between the two tips, both openings forward, cable socket to the back. Push a grey 3L axle through the cross hole of one tip, the middle hole of the sensor and the other tip. The sensor cannot turn.
-1 71 0 -200 -300 1 0 0 0 1 0 0 0 1 4519.dat
-1 15 0 -200 -300 1 0 0 0 1 0 0 0 1 95652.dat
+0 // receiver
+0 !BRICKSTUDIO ID 94
+1 71 0 -100 -220 1 0 0 0 1 0 0 0 1 4519.dat
+0 !BRICKSTUDIO ID 95
+1 15 0 -100 -220 1 0 0 0 1 0 0 0 1 95652.dat
 0 STEP
-0 // Plug a 50 cm cable from the sensor into port 4 and tie the slack to a mast.
+0 // sonar-lead
 0 STEP
-0 // Push a black 6L axle through each red hub from outside until it is flush on the inside. Slide a grey bush onto each axle up to the hub.
+0 // drive-axles
+0 !BRICKSTUDIO ID 96
 1 0 -170 80 -100 1 0 0 0 1 0 0 0 1 3706.dat
+0 !BRICKSTUDIO ID 97
 1 71 -180 80 -100 0 0 -1 0 1 0 1 0 0 3713.dat
+0 !BRICKSTUDIO ID 98
 1 0 170 80 -100 1 0 0 0 1 0 0 0 1 3706.dat
+0 !BRICKSTUDIO ID 99
 1 71 180 80 -100 0 0 1 0 1 0 -1 0 0 3713.dat
 0 STEP
-0 // Press a 56 mm tyre onto each six-spoke rim. Push the wheels on, deep side out, until they stop at the bush.
+0 // wheels
+0 !BRICKSTUDIO ID 100
 1 71 -210 80 -100 0 0 -1 0 1 0 1 0 0 56908.dat
+0 !BRICKSTUDIO ID 101
 1 0 -210 80 -100 0 0 1 0 1 0 -1 0 0 41897.dat
+0 !BRICKSTUDIO ID 102
 1 71 210 80 -100 0 0 1 0 1 0 -1 0 0 56908.dat
+0 !BRICKSTUDIO ID 103
 1 0 210 80 -100 0 0 1 0 1 0 -1 0 0 41897.dat
 0 STEP
-0 // Turn both wheels and the steel ball by hand. The colour sensor must sit about 9 to 10 mm above the floor. Check that no cable touches a tyre or the floor. Lift the robot by the motors, not by the bumper.
+0 // free-test

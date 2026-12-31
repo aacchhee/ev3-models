@@ -622,3 +622,11 @@ trunk-lifter:
     - ["Core Set 45544", "Grunnsett 45544", "Базовый набор 45544", "Basis-Set 45544"]
   cables:
     - ["Coloured lines show black cables. Leave earlier cables plugged in, even where a drawing leaves them out.", "Fargede linjer viser svarte kabler. La kablene du har koblet til før, stå i, også når tegningen ikke viser dem.", "Цветные линии показывают чёрные кабели. Не отключайте уже подключённые кабели, даже если их нет на рисунке.", "Farbige Linien zeigen schwarze Kabel. Lass schon angeschlossene Kabel stecken, auch wenn eine Zeichnung sie weglässt."]
+relay-rover:
+  base:
+    - ["Core Set 45544", "Grunnsett 45544", "Базовый набор 45544", "Basis-Set 45544"]
+  materials:
+    - ["For the game, add dark tape, two cards, a paper baton and another parked robot.", "Til leken trenger du mørk teip, to kartongplater, en papirstafettpinne og en annen parkert robot.", "Для игры нужны тёмная лента, две картонки, бумажная палочка и второй неподвижный робот.", "Für das Spiel brauchst du dunkles Klebeband, zwei Karten, einen Papierstab und einen zweiten geparkten Roboter."]
+    - ["See lane.svg and PYTHON.md in Model files. Keep hands and moving objects out of the beam.", "Se lane.svg og PYTHON.md i Modellfiler. Hold hender og ting i bevegelse unna lydstrålen.", "См. lane.svg и PYTHON.md в файлах модели. Держите руки и движущиеся предметы вне луча.", "Sieh dir lane.svg und PYTHON.md in den Modelldateien an. Halte Hände und bewegte Gegenstände aus dem Schallkegel."]
+  cables:
+    - ["Coloured lines show black cables. Leave earlier cables plugged in, even where a drawing leaves them out.", "Fargede linjer viser svarte kabler. La kablene du har koblet til før, stå i, også når tegningen ikke viser dem.", "Цветные линии показывают чёрные кабели. Не отключайте уже подключённые кабели, даже если их нет на рисунке.", "Farbige Linien zeigen schwarze Kabel. Lass schon angeschlossene Kabel stecken, auch wenn eine Zeichnung sie weglässt."]

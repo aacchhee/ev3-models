@@ -1,5 +1,9 @@
 {
   "name": "Relay Rover",
-  "guide": "work-in-progress",
-  "model": "cad/vehicles/geometry/models/fll-626/model.ldr"
+  "guide": "illustrated",
+  "model": "cad/vehicles/geometry/models/fll-626/model.ldr",
+  "api": [
+    "relay-rover"
+  ],
+  "inspiration": "fll-626"
 }

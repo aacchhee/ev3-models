@@ -83,7 +83,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [RAC3R](robots/rac3r) | Illustrated | [LDraw](cad/bonus/geometry/models/rac3r/model.ldr) |
 | [Radar System](robots/ev3ram-radar) | Illustrated | [LDraw](cad/licensed/geometry/models/ev3ram-radar/model.ldr) |
 | [Raised-load Cart](robots/raised-load-cart) | Illustrated | [LDraw](cad/vehicles/geometry/models/fll-360/model.ldr) |
-| [Relay Rover](robots/relay-rover) | Work in progress | [LDraw](cad/vehicles/geometry/models/fll-626/model.ldr) |
+| [Relay Rover](robots/relay-rover) | Illustrated | [LDraw](cad/vehicles/geometry/models/fll-626/model.ldr) |
 | [ROBODOZ3R](robots/robodoz3r) | Illustrated | [LDraw](cad/bonus/geometry/models/robodoz3r/model.ldr) |
 | [Robot Arm H25](robots/robot-arm) | Illustrated | [LDraw](cad/education/geometry/models/robot-arm/model.ldr) |
 | [Robot Educator](robots/driving-base) | Illustrated | [LDraw](cad/education/geometry/models/driving-base/model.ldr) |
