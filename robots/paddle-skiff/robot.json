@@ -1,5 +1,9 @@
 {
   "name": "Paddle Skiff",
-  "guide": "work-in-progress",
-  "model": "cad/chassis/geometry/models/fll-747/model.ldr"
+  "guide": "illustrated",
+  "model": "cad/chassis/geometry/models/fll-747/model.ldr",
+  "api": [
+    "paddle-skiff"
+  ],
+  "inspiration": "fll-747"
 }

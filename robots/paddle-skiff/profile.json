@@ -1,0 +1,31 @@
+{
+  "id": "paddle-skiff",
+  "group": "Brick Studio",
+  "author": "Brick Studio",
+  "url": "https://www.fllcasts.com/materials/747-gen-lego-mindstorms-ev3-pedalo-robot",
+  "kind": "ownModel",
+  "profiles": [
+    {
+      "id": "paddle-skiff",
+      "name": "Paddle Skiff",
+      "kit": 45544,
+      "lesson": "paddle-skiff",
+      "ports": {
+        "B": "large",
+        "C": "large",
+        "2": "gyro"
+      },
+      "optional": "",
+      "roles": {
+        "B": "left",
+        "C": "right",
+        "2": "gyro"
+      },
+      "drive": [
+        "B",
+        "C"
+      ],
+      "front": "minus"
+    }
+  ]
+}

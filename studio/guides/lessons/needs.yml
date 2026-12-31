@@ -622,6 +622,14 @@ trunk-lifter:
     - ["Core Set 45544", "Grunnsett 45544", "Базовый набор 45544", "Basis-Set 45544"]
   cables:
     - ["Coloured lines show black cables. Leave earlier cables plugged in, even where a drawing leaves them out.", "Fargede linjer viser svarte kabler. La kablene du har koblet til før, stå i, også når tegningen ikke viser dem.", "Цветные линии показывают чёрные кабели. Не отключайте уже подключённые кабели, даже если их нет на рисунке.", "Farbige Linien zeigen schwarze Kabel. Lass schon angeschlossene Kabel stecken, auch wenn eine Zeichnung sie weglässt."]
+paddle-skiff:
+  base:
+    - ["Core Set 45544", "Grunnsett 45544", "Базовый набор 45544", "Basis-Set 45544"]
+  materials:
+    - ["Add a thin non-slip strip, paper and a ruler.", "Bruk en tynn sklisikker strimmel, papir og linjal.", "Для опыта нужны тонкая нескользящая полоска, бумага и линейка.", "Nimm einen dünnen Antirutschstreifen, Papier und ein Lineal."]
+    - ["If the gyro drifts more than 1° in five seconds, restart the EV3 with the boat still.", "Hvis gyrovinkelen endres mer enn 1° på fem sekunder, start EV3 på nytt med båten i ro.", "Если за пять секунд угол меняется больше чем на 1°, перезапустите EV3, не двигая лодку.", "Schwankt der Gyrowert in fünf Sekunden um mehr als 1°, starte den EV3 bei ruhendem Boot neu."]
+  cables:
+    - ["Coloured lines show black cables. Leave earlier cables plugged in, even where a drawing leaves them out.", "Fargede linjer viser svarte kabler. La kablene du har koblet til før, stå i, også når tegningen ikke viser dem.", "Цветные линии показывают чёрные кабели. Не отключайте уже подключённые кабели, даже если их нет на рисунке.", "Farbige Linien zeigen schwarze Kabel. Lass schon angeschlossene Kabel stecken, auch wenn eine Zeichnung sie weglässt."]
 relay-rover:
   base:
     - ["Core Set 45544", "Grunnsett 45544", "Базовый набор 45544", "Basis-Set 45544"]

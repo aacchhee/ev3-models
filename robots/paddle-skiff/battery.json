@@ -1,0 +1,90 @@
+{
+  "power": [
+    "Charge below ports 1–4. To change the pack or six backup AA cells, remove the yellow cable clip, unplug the three leads at the EV3 and lift the brick.",
+    "Lad under portene 1–4. For å bytte batteriet eller seks AA-batterier tar du av den gule kabelklemmen, trekker ut tre kabler på EV3 og løfter klossen.",
+    "Заряжайте через гнездо под портами 1–4. Для замены аккумулятора или шести батареек AA снимите жёлтый зажим, отсоедините три кабеля от EV3 и поднимите блок.",
+    "Lade unter den Anschlüssen 1–4. Zum Wechseln von Akku oder sechs AA-Zellen nimm die gelbe Kabelklemme ab, ziehe die drei Kabel am EV3 ab und hebe ihn an."
+  ],
+  "steps": [
+    {
+      "id": "free-lead",
+      "text": [
+        "Switch off and disconnect the charger.\nPull only the yellow 3L clip out to the right.\nLift the cable out between the pins.",
+        "Slå av og koble fra laderen.\nTrekk bare den gule 3L-klemmen ut mot høyre.\nLøft kabelen ut mellom pinnene.",
+        "Выключите питание и отсоедините зарядный кабель.\nСнимите вправо только жёлтую балку 3L.\nВыньте кабель между штифтами.",
+        "Schalte aus und ziehe das Ladekabel ab.\nZiehe nur die gelbe 3L-Klemme nach rechts ab.\nNimm das Kabel zwischen den Stiften heraus."
+      ],
+      "image": "battery/1.webp"
+    },
+    {
+      "id": "unplug",
+      "text": [
+        "Release the latches and unplug 2, B and C at the EV3.\nLeave the other ends plugged in and lay the leads back over the motors.",
+        "Trykk på låsene og trekk ut 2, B og C ved EV3.\nLa de andre endene stå i og legg kablene bakover over motorene.",
+        "Нажмите защёлки и выньте штекеры 2, B и C из EV3.\nДругие концы оставьте подключёнными и отложите кабели назад поверх моторов.",
+        "Drücke die Rastnasen und ziehe 2, B und C am EV3 ab.\nLass die anderen Enden eingesteckt und lege die Kabel über die Motoren nach hinten."
+      ],
+      "image": "battery/2.webp"
+    },
+    {
+      "id": "lift-brick",
+      "text": [
+        "Hold down both grey bridges.\nLift the EV3 straight up from the four blue tips.",
+        "Hold begge grå broer nede.\nLøft EV3 rett opp fra de fire blå tuppene.",
+        "Придерживайте обе серые перемычки.\nПоднимите EV3 строго вверх с четырёх синих концов.",
+        "Halte beide grauen Brücken fest.\nHebe den EV3 gerade von den vier blauen Spitzen ab."
+      ],
+      "image": "battery/3.webp"
+    },
+    {
+      "id": "open-pack",
+      "text": [
+        "Turn the brick over.\nPress both catches and remove the pack or the AA lid.",
+        "Snu klossen.\nTrykk på begge låsene og ta ut batteriet eller AA-lokket.",
+        "Переверните блок.\nНажмите обе защёлки и снимите аккумулятор или крышку AA.",
+        "Drehe den Stein um.\nDrücke beide Laschen und nimm Akku oder AA-Deckel ab."
+      ],
+      "image": "battery/4.webp"
+    },
+    {
+      "id": "change-pack",
+      "text": [
+        "Fit a charged pack or six matching AA cells by the + and − marks.\nHook in the pack or lid and check both catches click shut.",
+        "Sett inn et ladet batteri eller seks like AA-batterier etter + og −.\nHekt inn batteriet eller lokket og sjekk at begge låsene klikker på plass.",
+        "Вставьте заряженный аккумулятор или шесть одинаковых батареек AA по отметкам + и −.\nЗацепите аккумулятор или крышку и прижмите обе защёлки до щелчка.",
+        "Setze einen geladenen Akku oder sechs gleiche AA-Zellen nach + und − ein.\nHake Akku oder Deckel ein und prüfe, ob beide Laschen einrasten."
+      ],
+      "image": "battery/5.webp"
+    },
+    {
+      "id": "refit-brick",
+      "text": [
+        "Point ports A–D towards the motors.\nSeat the EV3 on the four blue tips as in step 22.",
+        "Vend portene A–D mot motorene.\nSett EV3 på de fire blå tuppene som i trinn 22.",
+        "Направьте порты A–D к моторам.\nУстановите EV3 на четыре синих конца, как на шаге 22.",
+        "Drehe die Anschlüsse A–D zu den Motoren.\nDrücke den EV3 wie in Schritt 22 auf die vier blauen Spitzen."
+      ],
+      "image": "battery/6.webp"
+    },
+    {
+      "id": "reconnect",
+      "text": [
+        "From the rear, connect left to B, right to C and gyro to 2.\nAll three latches face up at the EV3.",
+        "Sett bakfra kobler du venstre til B, høyre til C og gyrosensoren til 2.\nAlle tre låsene vender opp ved EV3.",
+        "Если смотреть сзади, подключите левый мотор к B, правый к C, гиродатчик к 2.\nНа EV3 все три защёлки сверху.",
+        "Von hinten gesehen kommt links an B, rechts an C und der Gyrosensor an 2.\nAm EV3 zeigen alle drei Rastnasen nach oben."
+      ],
+      "image": "battery/7.webp"
+    },
+    {
+      "id": "secure-lead",
+      "text": [
+        "Pass the gyro cable between the pins and press the clip back on.\nTurn the wheels by hand and check the cables stay clear.",
+        "Legg gyrokabelen mellom pinnene og trykk klemmen på plass.\nDrei hjulene for hånd og sjekk at kablene går klar.",
+        "Проложите кабель гиродатчика между штифтами и верните зажим.\nПрокрутите колёса рукой и проверьте, что они не задевают кабели.",
+        "Lege das Gyrokabel zwischen die Stifte und drücke die Klemme wieder auf.\nDrehe die Räder von Hand und prüfe, ob die Kabel frei bleiben."
+      ],
+      "image": "battery/8.webp"
+    }
+  ]
+}

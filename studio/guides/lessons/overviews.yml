@@ -341,6 +341,10 @@ trunk-lifter:
   - ["The motor under the eyes lifts the trunk. A paper loop fits through the tip.", "Motoren under øynene løfter snabelen. En papirløkke passer gjennom spissen.", "Мотор под глазами поднимает хобот. Через кончик можно продеть бумажную петлю.", "Der Motor unter den Augen hebt den Rüssel. Eine Papierschlaufe passt durch die Spitze."]
   - ["The motor on the forehead waves both ears on one axle.", "Motoren i pannen vifter med begge ørene på samme aksel.", "Мотор на лбу поворачивает оба уха на одной оси.", "Der Motor an der Stirn bewegt beide Ohren auf einer Achse."]
   - ["The eyes measure distance. The elephant can wait for a moving book.", "Øynene måler avstand. Elefanten kan vente til en bok flytter seg.", "Глаза измеряют расстояние. Слон может ждать, пока книга сдвинется.", "Die Augen messen den Abstand. Der Elefant kann warten, bis sich ein Buch bewegt."]
+paddle-skiff:
+  - ["Two paddle wheels turn the skiff on dry land.", "To skovlhjul snur båten på land.", "Два гребных колеса поворачивают лодку на суше.", "Zwei Schaufelräder drehen das Boot an Land."]
+  - ["The front runners slide while the red feet grip.", "Meiene foran glir mens de røde føttene får feste.", "Передние полозья скользят, а красные опоры цепляются за коврик.", "Die Kufen vorn gleiten, während die roten Füße greifen."]
+  - ["The rear gyro measures the turn and the way back.", "Gyrosensoren bak måler svingen og veien tilbake.", "Гиродатчик сзади измеряет поворот и возврат.", "Der Gyrosensor hinten misst die Drehung und den Rückweg."]
 relay-rover:
   - ["Keep the left edge of the black stripe under the colour sensor.", "Hold venstre kant av den svarte stripen under fargesensoren.", "Держите левый край чёрной полосы под датчиком цвета.", "Halte den linken Rand des schwarzen Streifens unter dem Farbsensor."]
   - ["Two motors turn the wheels at different speeds to follow the edge.", "To motorer dreier hjulene med ulik fart for å følge kanten.", "Два мотора крутят колёса с разной скоростью, чтобы следовать вдоль края.", "Zwei Motoren drehen die Räder unterschiedlich schnell, um der Kante zu folgen."]
