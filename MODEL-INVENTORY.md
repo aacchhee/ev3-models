@@ -12,7 +12,6 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Braill3 Mk2](robots/jander-braill3-mk2) | Candidate | [LDraw](cad/licensed/geometry/models/jander-braill3-mk2/model.ldr) |
 | [Chebyshev Walker](robots/chebyshev-walker) | Illustrated | [LDraw](robots/chebyshev-walker/cad/model.ldr) |
 | [Chebyshev Wheelchair](robots/chebyshev-wheelchair) | Illustrated | [LDraw](robots/chebyshev-wheelchair/cad/model.ldr) |
-| [Coin Pusher](robots/ev3ram-coin-pusher) | Illustrated | [LDraw](cad/licensed/geometry/models/ev3ram-coin-pusher/model.ldr) |
 | [Color Sorter](robots/color-sorter) | Illustrated | [LDraw](cad/rovers/geometry/models/color-sorter/model.ldr) |
 | [Compact Bot](robots/compact-bot) | Illustrated | [LDraw](cad/lessons/geometry/models/compact-bot/model.ldr) |
 | [Compact Maze Rover](robots/compact-maze-rover) | Work in progress | [LDraw](cad/vehicles/geometry/models/fll-393/model.ldr) |
