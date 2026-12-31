@@ -116,7 +116,7 @@ class RockerTests(TestCase):
 
     def test_loaded(self):
         for v in (6.6, 7.5, 9):
-            for start in (29.5, 30.5):
+            for start in (29.5, 30, 30.5):
                 for play in (0, .5):
                     rig, screen = self.exercise(voltage=v, start=start, play=play)
                     self.assertIn("Press + reset", screen, (v,start,play,rig.curve))
@@ -124,7 +124,7 @@ class RockerTests(TestCase):
                     self.assertGreaterEqual(int(rig.screen["0,10"][0]), 5)
                     self.assertEqual(rig.screen["0,20"][0], "Check 28 mm")
                     self.assertEqual(rig.transitions, ["down","up"])
-                    self.assertLessEqual(abs(rig.position["A"]), 2)
+                    self.assertLessEqual(abs(rig.position["A"]), .6)
                     self.assertGreater(min(a for a,d,f in rig.curve), 15)
                     self.assertLess(max(f for a,d,f in rig.curve), 1.962)
 

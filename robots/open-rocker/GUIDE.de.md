@@ -443,9 +443,9 @@ Lade press.py unten unter Modelldateien herunter. Wähle in Brick Studio „Code
 
 ![51](guide/51.webp)
 
-1. Achte auf einen Druck und vollständige Rückkehr ohne Anschlag.
-2. Lies Press + reset und den Winkel ab.
-3. Schalte aus, zieh A an beiden Enden ab und wiederhole vor jedem Lauf ab 42.
+1. Achte auf einmaliges Drücken und ganzes Loslassen vor den Anschlägen.
+2. Lies Press + reset und den größten Winkel. Prüfe die Achse bei 28 mm.
+3. Schalte aus. Zieh A an beiden Enden ab. Beginne jedes Mal bei 42.
 
 ## Batterien wechseln
 

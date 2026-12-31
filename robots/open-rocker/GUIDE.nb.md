@@ -443,9 +443,9 @@ Last ned press.py fra Modellfiler nederst på siden. Velg Åpne kode i Brick Stu
 
 ![51](guide/51.webp)
 
-1. Se etter ett trykk og full retur uten at armen treffer stopperne.
-2. Les Press + reset og vinkelen.
-3. Slå av, trekk ut begge ender av A og gjenta fra 42 før ny kjøring.
+1. Se etter ett trykk og at knappen går helt ut før armen når stopperne.
+2. Les Press + reset og største vinkel. Sjekk akselen ved 28 mm.
+3. Slå av. Trekk ut A i begge ender. Gjenta fra 42 før hver tur.
 
 ## Bytt batterier
 

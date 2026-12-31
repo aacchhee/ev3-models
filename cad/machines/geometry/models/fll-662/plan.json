@@ -2034,24 +2034,24 @@
       ],
       "text": [
         [
-          "Look for one press and full release before the arm touches the stops.",
-          "Read Press + reset and the angle.",
-          "Switch off, unplug A at both ends and repeat from 42 before another run."
+          "Look for one press and full release clear of the stops.",
+          "Read Press + reset and the peak angle. Check the axle at 28 mm.",
+          "Switch off. Unplug A at both ends. Repeat from 42 before each run."
         ],
         [
-          "Se etter ett trykk og full retur uten at armen treffer stopperne.",
-          "Les Press + reset og vinkelen.",
-          "Slå av, trekk ut begge ender av A og gjenta fra 42 før ny kjøring."
+          "Se etter ett trykk og at knappen går helt ut før armen når stopperne.",
+          "Les Press + reset og største vinkel. Sjekk akselen ved 28 mm.",
+          "Slå av. Trekk ut A i begge ender. Gjenta fra 42 før hver tur."
         ],
         [
-          "Проверь одно нажатие и полный возврат без касания упоров.",
-          "Прочти Press + reset и угол.",
-          "Выключи питание, отключи A с двух концов и перед новым пуском повтори с шага 42."
+          "Проверь одно нажатие и полное отпускание без касания упоров.",
+          "Прочти Press + reset и наибольший угол. Проверь ось у отметки 28 мм.",
+          "Выключи питание. Отсоедини A с обоих концов. Начинай каждый раз с 42."
         ],
         [
-          "Achte auf einen Druck und vollständige Rückkehr ohne Anschlag.",
-          "Lies Press + reset und den Winkel ab.",
-          "Schalte aus, zieh A an beiden Enden ab und wiederhole vor jedem Lauf ab 42."
+          "Achte auf einmaliges Drücken und ganzes Loslassen vor den Anschlägen.",
+          "Lies Press + reset und den größten Winkel. Prüfe die Achse bei 28 mm.",
+          "Schalte aus. Zieh A an beiden Enden ab. Beginne jedes Mal bei 42."
         ]
       ],
       "whole": true

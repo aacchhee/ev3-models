@@ -80,7 +80,7 @@ def lesson(robot: ClassroomRobot):
             elif released:
                 safe = False
                 message = "Check switch"
-            if pos <= 1:
+            if pos <= 0:
                 stage = 2
         if safe and stage < 2:
             if stuck >= 6:
@@ -140,7 +140,7 @@ def lesson(robot: ClassroomRobot):
             if robot.pressed(SWITCH) or not released:
                 safe = False
                 message = "Free switch"
-            if abs(robot.degrees(ARM)) > 2 or robot.button_is("center", "pressed"):
+            if abs(robot.degrees(ARM)) > 1 or robot.button_is("center", "pressed"):
                 safe = False
                 message = "Check home"
     robot.clear()

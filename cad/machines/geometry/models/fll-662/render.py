@@ -106,8 +106,9 @@ def panel(kind):
         label(190,340,"RIGHT",green)
         label(190,415,"1 ×",ink)
     if kind=="return":
-        label(168,340,"Down",red)
-        label(168,415,"Open",green)
+        block((12,236,337,469),"#ecf3da")
+        for row,word in enumerate(["Press + reset","9","Check 28 mm"]):
+            p.text((174,284+68*row),word,font=v.draw.F(32),anchor="mm",fill=ink)
     if kind in ['hand','tap','return']:
         label(196,704,'19 mm',red)
         p.line((282,704,435,704),red,4)

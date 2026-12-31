@@ -443,9 +443,9 @@ Download press.py under Model files at the bottom of the page. In Brick Studio c
 
 ![51](guide/51.webp)
 
-1. Look for one press and full release before the arm touches the stops.
-2. Read Press + reset and the angle.
-3. Switch off, unplug A at both ends and repeat from 42 before another run.
+1. Look for one press and full release clear of the stops.
+2. Read Press + reset and the peak angle. Check the axle at 28 mm.
+3. Switch off. Unplug A at both ends. Repeat from 42 before each run.
 
 ## Change the batteries
 
