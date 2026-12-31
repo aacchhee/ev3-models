@@ -20,9 +20,9 @@
 
 A motor tilts the arm while two wheels balance the gripper at the front. Feel by hand what changes with one wheel off.
 
-- D raises the arm. Support and lower the empty arm by hand.
+- For trials by hand. Leave both motor leads unplugged at the EV3. The motor lift was tried only in the simulator.
 - The red gate keeps the paper handle on two grey shelves.
-- The wheels pull the rear down and help lift the cup. Keep both on whenever the motors run.
+- The wheels pull the rear down and balance the cup. Keep both on, except to feel the difference by hand.
 
 Switch off and support the crane on its side to charge from below. Pull the pack or the AA lid out of the open back between the wheels and the feet.
 
@@ -30,7 +30,7 @@ Our own design, checked in CAD, not built yet.
 
 A moves the red gate. Negative D lifts the arm. Keep both wheels on.
 
-Both leads are black. Colours show the routes. Use both wheels for every powered lift.
+Both leads are black. Colours show the routes. Keep the plugs out of the EV3.
 
 Hand trial only. Power off. Unplug both motors. Fit both wheels. Keep out of the arc. Get an adult to help.
 
@@ -66,9 +66,9 @@ Expect two landings and six fault stops. Without a gate stop the plain simulator
 
 En motor vipper armen mens to hjul balanserer griperen foran. Kjenn for hånd hva som endrer seg uten det ene hjulet.
 
-- D løfter armen. Støtt og senk den tomme armen for hånd.
+- For prøver for hånd. La begge motorkablene være koblet fra EV3. Motorløftet er bare prøvd i simulatoren.
 - Den røde porten holder papirhanken på to grå hyller.
-- Hjulene trekker bakenden ned og hjelper til med å løfte koppen. Ha begge på når motorene går.
+- Hjulene trekker bakenden ned og balanserer koppen. Ha begge på, unntatt når du vil kjenne forskjellen for hånd.
 
 Slå av og støtt kranen på siden for å lade nedenfra. Ta ut batteripakken eller AA-dekselet bak, mellom hjulene og føttene.
 
@@ -76,7 +76,7 @@ Vår egen modell, kontrollert i CAD, ennå ikke bygd.
 
 A beveger den røde porten. Negativ D løfter armen. Behold begge hjulene.
 
-Begge kablene er svarte. Fargene viser veien. Bruk begge hjulene når motoren går.
+Begge kablene er svarte. Fargene viser veien. La pluggene være ute av EV3.
 
 Bare håndprøve. Slå av, koble fra begge motorer og sett på begge hjul. Hold avstand og be en voksen hjelpe.
 
@@ -112,9 +112,9 @@ Vent to landinger og seks feilstopp. Uten stopp for porten viser enkel simulator
 
 Мотор наклоняет стрелу, а два колеса уравновешивают передний захват. Снимите одно колесо и рукой сравните усилие.
 
-- D поднимает стрелу. Поддержи пустую стрелу и опусти её рукой.
+- Для проверок рукой. Оба кабеля моторов держи отключёнными от EV3. Подъём мотором проверен только в симуляторе.
 - Красная заслонка удерживает бумажную ручку на двух серых полках.
-- Колёса тянут заднюю часть вниз и помогают поднимать стаканчик. При работе моторов нужны оба колеса.
+- Колёса тянут заднюю часть вниз и уравновешивают стаканчик. Оставь оба, кроме проверки разницы рукой.
 
 Выключите кран и положите на бок на опору для зарядки снизу. Выньте аккумулятор или крышку AA сзади между колёсами и опорами.
 
@@ -122,7 +122,7 @@ Vent to landinger og seks feilstopp. Uten stopp for porten viser enkel simulator
 
 A двигает красную заслонку. Минус на D поднимает стрелу. Оставь оба колеса.
 
-Оба кабеля чёрные. Цвет показывает путь. При работе мотора оставляйте оба колеса.
+Оба кабеля чёрные. Цвет показывает путь. Не вставляйте штекеры в EV3.
 
 Ручная проверка. Выключи питание и отключи оба мотора. Поставь оба колеса. Не стой под стрелой. Позови взрослого.
 
@@ -158,9 +158,9 @@ python cad/machines/geometry/models/fll-576/trial.py
 
 Ein Motor neigt den Arm und zwei Räder gleichen den Greifer vorne aus. Spüre von Hand, was sich ohne ein Rad ändert.
 
-- D hebt den Arm. Leeren Arm abstützen und von Hand senken.
+- Für Versuche von Hand. Beide Motorkabel bleiben am EV3 abgesteckt. Der Hub mit Motor wurde nur im Simulator erprobt.
 - Das rote Tor hält den Papierhenkel auf zwei grauen Auflagen.
-- Die Räder ziehen das hintere Ende nach unten und helfen beim Heben. Bei Motorbetrieb müssen beide Räder dranbleiben.
+- Die Räder ziehen das Heck nach unten und gleichen den Becher aus. Lass beide dran, außer beim Fühlen des Unterschieds von Hand.
 
 Schalte den Kran aus und stütze ihn zum Laden von unten auf der Seite ab. Ziehe Akku oder AA-Deckel hinten zwischen Rädern und Füßen heraus.
 
@@ -168,7 +168,7 @@ Unser eigener Entwurf, im CAD geprüft, noch nicht gebaut.
 
 A bewegt das rote Tor. D hebt bei negativer Drehung. Beide Räder bleiben dran.
 
-Beide Kabel sind schwarz. Die Farben zeigen den Verlauf. Bei Motorbetrieb müssen beide Räder sitzen.
+Beide Kabel sind schwarz. Die Farben zeigen den Verlauf. Die Stecker bleiben aus dem EV3 heraus.
 
 Handprobe. Ausschalten, beide Motoren abstecken und beide Räder aufsetzen. Hebebereich meiden. Erwachsene helfen.
 

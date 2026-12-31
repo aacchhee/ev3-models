@@ -27,6 +27,10 @@ def lesson(robot: ClassroomRobot):
     previous = 0
     step = 0
     hits = 0
+    # A motor may start late. Lengthen the pulse until the wheels turn.
+    pulse = 0.06
+    asked = 0
+    was = 0
     while step < 64 and good == 1:
         rear = robot.degrees(DRIVE)
         front = robot.degrees(STEER)
@@ -50,11 +54,17 @@ def lesson(robot: ClassroomRobot):
                 good = 0
             hits = 0
         previous = rear
+        if asked != 0 and (front - was) * asked < 2 and pulse < 0.18:
+            pulse += 0.03
+        asked = 0
+        was = front
         if good == 1:
             if front < target - 1:
-                robot.motor_at(STEER, 0.06, "seconds", 3)
+                asked = 1
+                robot.motor_at(STEER, pulse, "seconds", 3)
             elif front > target + 1:
-                robot.motor_at(STEER, 0.06, "seconds", -3)
+                asked = -1
+                robot.motor_at(STEER, pulse, "seconds", -3)
             else:
                 robot.wait(0.16)
         step += 1

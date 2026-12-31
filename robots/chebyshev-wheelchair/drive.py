@@ -93,7 +93,11 @@ def lesson(robot: ClassroomRobot):
             safe = False
         if left < -4 or right < -4 or left > end_left + 6 or right > end_right + 6:
             safe = False
-        if now - stamp >= 0.35:
+        # The turn starts slowly. Give a sticking hand time to come free.
+        pause = 0.5
+        if turning:
+            pause = 1
+        if now - stamp >= pause:
             if left < end_left - 1 and left - old_left < 2:
                 safe = False
             if (turning or right < 359) and right < end_right - 1 and right - old_right < 2:

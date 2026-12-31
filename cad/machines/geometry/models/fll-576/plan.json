@@ -55,10 +55,10 @@
         "A bewegt das rote Tor. D hebt bei negativer Drehung. Beide Räder bleiben dran."
       ],
       [
-        "Both leads are black. Colours show the routes. Use both wheels for every powered lift.",
-        "Begge kablene er svarte. Fargene viser veien. Bruk begge hjulene når motoren går.",
-        "Оба кабеля чёрные. Цвет показывает путь. При работе мотора оставляйте оба колеса.",
-        "Beide Kabel sind schwarz. Die Farben zeigen den Verlauf. Bei Motorbetrieb müssen beide Räder sitzen."
+        "Both leads are black. Colours show the routes. Keep the plugs out of the EV3.",
+        "Begge kablene er svarte. Fargene viser veien. La pluggene være ute av EV3.",
+        "Оба кабеля чёрные. Цвет показывает путь. Не вставляйте штекеры в EV3.",
+        "Beide Kabel sind schwarz. Die Farben zeigen den Verlauf. Die Stecker bleiben aus dem EV3 heraus."
       ],
       [
         "Hand trial only. Power off. Unplug both motors. Fit both wheels. Keep out of the arc. Get an adult to help.",

@@ -59,11 +59,12 @@ exec(compile(body, "bends.py", "exec"), sandbox)
 
 
 class Car:
-    def __init__(self, steer=2.7, rate=133, slip=.15, play=1, gain=.75, drift=.3, fault=None):
+    def __init__(self, steer=2.7, rate=133, slip=.15, play=1, gain=.75, drift=.3, late=0, fault=None):
         self.a = self.b = self.v = self.elapsed = 0
         self.display = 0
         self.increment, self.rate = steer, rate
         self.slip, self.play, self.gain, self.drift = slip, play, gain, drift
+        self.late = late
         self.fault, self.reverse = fault, False
         self.bends, self.length = [0., 0.], [0., 0.]
         self.readings, self.path = 0, 0
@@ -121,8 +122,8 @@ class Car:
             assert not self.v and abs(self.a) < 1.51 and speed == 13
             self.reverse = True
             return
-        assert self.v < 0 and self.b <= -2 and amount == .06 and abs(speed) == 3
-        da = self.increment * speed / 3
+        assert self.v < 0 and self.b <= -2 and 0 < amount < .22 and abs(speed) == 3
+        da = self.increment * speed / 3 * max(0, amount - self.late) / .06
         if self.fault == "stuck":
             da = 0
         if self.fault == "overshoot":
@@ -141,7 +142,7 @@ class Car:
 angles = []
 paths = []
 for settings in product((1.5, 1.95, 2.3, 2.7, 2.95), (81, 109, 133, 160),
-                        (0, .25), (0, 1.5), (.65, 1), (-.4, 0, .4)):
+                        (0, .25), (0, 1.5), (.65, 1), (-.4, 0, .4), (0, .03, .06, .1)):
     car = Car(*settings)
     sandbox["lesson"](car)
     assert car.display >= 3

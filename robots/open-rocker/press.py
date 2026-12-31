@@ -34,13 +34,15 @@ def lesson(robot: ClassroomRobot):
     peak = 0
     last = 0
     stuck = 0
+    # A motor may start late. Lengthen the tap until the arm moves.
+    tap = 0.006
     touched = False
     released = False
     # Approach in braked taps. Never push on for a missing contact.
     while safe and stage < 2:
         pos = -robot.degrees(ARM)
         down = robot.pressed(SWITCH)
-        if robot.button_is("center", "pressed") or robot.timer() > 5:
+        if robot.button_is("center", "pressed") or robot.timer() > 10:
             safe = False
             message = "Stopped"
         elif pos < -2 or pos > 13:
@@ -62,7 +64,7 @@ def lesson(robot: ClassroomRobot):
                         if not robot.pressed(SWITCH) or travel < 5 or travel > 13:
                             safe = False
                             message = "Check switch"
-                        if robot.button_is("center", "pressed") or robot.timer() > 5:
+                        if robot.button_is("center", "pressed") or robot.timer() > 10:
                             safe = False
                             message = "Stopped"
                     if safe:
@@ -83,7 +85,7 @@ def lesson(robot: ClassroomRobot):
             if pos <= 0:
                 stage = 2
         if safe and stage < 2:
-            if stuck >= 6:
+            if stuck >= 6 and tap > 0.12:
                 safe = False
                 message = "No motion"
             else:
@@ -92,7 +94,7 @@ def lesson(robot: ClassroomRobot):
                     robot.motor_power(ARM, -22)
                 else:
                     robot.motor_power(ARM, 18)
-                robot.wait(0.006)
+                robot.wait(tap)
                 robot.motor_stop(ARM)
                 # Check contact as soon as the brake goes on and throughout settling.
                 touched = False
@@ -128,6 +130,8 @@ def lesson(robot: ClassroomRobot):
                 pos = -robot.degrees(ARM)
                 if pos == last:
                     stuck = stuck + 1
+                    if tap <= 0.12:
+                        tap = tap + 0.004
                 else:
                     stuck = 0
                 if stage == 0 and pos < last or stage == 1 and pos > last:

@@ -29,23 +29,28 @@ def lesson(robot: ClassroomRobot):
         count = 0
         old = 0
         stuck = 0
-        while count < 25 and stage < 3:
+        # A motor may start late. Lengthen the pulse until the skiff turns.
+        extra = 0
+        while count < 34 and stage < 3:
             count += 1
             yaw = robot.angle(GYRO) - zero
             error = yaw - target
             if (error < -2 or error > 2) and yaw == old:
                 stuck += 1
+                if extra < 0.2:
+                    extra += 0.04
             else:
                 stuck = 0
             old = yaw
-            if yaw < -32 or yaw > 32 or stuck >= 4:
-                count = 25
+            if yaw < -32 or yaw > 32 or stuck >= 7:
+                count = 34
             elif error >= -2 and error <= 2:
                 stable += 1
                 robot.wait(0.12)
                 if stable == 3:
                     stage += 1
                     stable = 0
+                    old = 99
                     if stage == 1:
                         target = 12
                         robot.write("Turn 12", 2)
@@ -55,13 +60,13 @@ def lesson(robot: ClassroomRobot):
             else:
                 stable = 0
                 if error > 5:
-                    robot.drive(seconds=0.08, speed=10, turn=200)
+                    robot.drive(seconds=0.08 + extra, speed=10, turn=200)
                 elif error < -5:
-                    robot.drive(seconds=0.08, speed=10, turn=-200)
+                    robot.drive(seconds=0.08 + extra, speed=10, turn=-200)
                 elif error > 0:
-                    robot.drive(seconds=0.05, speed=7, turn=200)
+                    robot.drive(seconds=0.05 + extra, speed=7, turn=200)
                 else:
-                    robot.drive(seconds=0.05, speed=7, turn=-200)
+                    robot.drive(seconds=0.05 + extra, speed=7, turn=-200)
                 robot.wait(0.12)
     if stage == 3:
         robot.write("Back at zero", 4)
