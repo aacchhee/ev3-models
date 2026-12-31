@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="1470" viewBox="0 0 1160 1470">
+<title>Low Tower Crane · 73 · Andrey Chesnokov · CC BY-SA 4.0</title>
+<rect width="1160" height="680" fill="white"/>
+<g font-family="DejaVu Sans,sans-serif" text-anchor="middle" fill="#17394c" font-size="23">
+<text x="47" y="45">73</text><text x="262" y="45">18 × 5 × 5 mm</text>
+<g stroke="#18394c" stroke-width="2">
+<path d="M92 115H188V184H92Z M284 115H380V184H284Z" fill="#a1afbf"/>
+<rect x="128" y="54" width="216" height="60" rx="4" fill="#ffc251"/>
+<rect x="218" y="115" width="36" height="142" fill="#ffc251"/>
+<path d="M188 192V235M284 192V235M188 215H284 M128 278H344L322 409H150Z M128 278L218 246H254L344 278" fill="#fff4da"/>
+<path d="M385 115H414M385 409H414M399 115V409 M128 423V460M344 423V460 M128 445H344" fill="none"/>
+<path d="M549 245H842" stroke-dasharray="7 7"/>
+<circle cx="644" cy="245" r="10" fill="#c44236"/>
+<path d="M644 245V63L802 154Z" fill="#ffefca"/>
+<path d="M644 164A81 81 0 0 1 714 204" stroke-width="3" fill="none"/>
+<rect x="929" y="65" width="44" height="210" fill="#a4b2c2"/>
+<rect x="929" y="232" width="145" height="43" fill="#a4b2c2"/>
+<rect x="982" y="189" width="84" height="42" fill="#ffc251"/>
+<path d="M1117 320V173H1017M1030 162L1017 173L1030 184M1117 173L1106 186M1117 173L1128 186" stroke="#067969" stroke-width="4" fill="none"/>
+<rect x="509" y="345" width="237" height="54" rx="8" fill="#e8edf4"/>
+<circle cx="626" cy="415" r="16" fill="#318c81"/>
+<path d="M612 432H640V454L654 467H640V479L654 492H640V504L654 517H640V529L654 542H640V568H612Z" fill="#b0c5cf"/>
+<path d="M601 595V448H612V590H651V559H667V595Z" fill="#48667b"/>
+<path d="M703 522L653 520L701 553Z" fill="#ffbd48"/>
+<circle cx="697" cy="534" r="5"/>
+<path d="M583 597H734M576 579V415M566 426L576 415L586 426" stroke-width="4" fill="none"/>
+<path d="M818 598H1106L1106 526Z" fill="#ffc251"/>
+<rect x="836" y="507" width="266" height="17" fill="#057b71"/>
+<path d="M910 417H1028L1013 506H925Z" fill="#fff4da"/>
+<path d="M910 416L958 399L954 379L978 351L966 325 M1028 416L958 399" stroke="#d99a2e" stroke-width="4" fill="none"/>
+<path d="M1106 613H1000M1015 603L1000 613L1015 623" stroke-width="3" fill="none"/>
+</g>
+<text x="236" y="207">8</text><text x="278" y="249">3</text><text x="456" y="260">115</text><text x="237" y="475">30 mm</text>
+<text x="232" y="540">A · 60° → 0°</text><text x="232" y="584">D · 0° → −15° / −10°</text><text x="232" y="632">&lt; 4 g</text>
+<text x="706" y="156">60°</text><text x="642" y="281">A</text><text x="965" y="305">96 ← 116</text>
+<text x="628" y="380">A</text><text x="523" y="502">112</text><text x="526" y="529">–170</text>
+<text x="630" y="640">≤ 1 mm · ≥ 2 N</text><text x="951" y="653">5–65 mm</text>
+</g><rect x="0" y="680" width="1160" height="450" fill="white"/>
+<g stroke="#25384a" stroke-width="2.5" fill="none">
+<path d="M35 1050H574 M620 1050H1118M590 720V1090" stroke="#7997a7"/>
+<path d="M74 754H450V778H74Z" fill="#eee"/>
+<circle cx="95" cy="754" r="25" fill="#d2d7df"/>
+<path d="M295 742H425V826H295Z" fill="#eee"/>
+<path d="M358 788V832H321" stroke="#878e99" stroke-width="13"/>
+<path d="M326 819H338V831H326Z M332 831V970" fill="#ffcd46" stroke="#c69217"/>
+<path d="M339 832L364 810L359 771" stroke="#b93128" stroke-width="8"/>
+<path d="M294 974H370L361 1049H303Z M294 974L332 948L370 974" fill="#fff3c4"/>
+<path d="M410 856H428V1049H410Z" fill="#49a28f"/>
+<circle cx="419" cy="841" r="14" fill="#49a28f"/>
+<path d="M95 712V690M419 735V690M95 704H419M95 826V895M332 868V895M95 882H332M444 827H551M500 827V1050" stroke-dasharray="8,5"/>
+<path d="M655 778H1059V827H655Z" fill="#e3e8eb"/>
+<circle cx="926" cy="841" r="14" fill="#49a28f"/>
+<path d="M917 856H935V1049H917Z" fill="#49a28f"/>
+<path d="M747 830H825V850H747Z M786 850V977" stroke="#b88209" fill="#ffcd46"/>
+<path d="M748 974H824L816 1049H757Z" fill="#fff3c4"/>
+<path d="M786 778V700M926 778V700M786 720H926M881 890H970M895 876V911M957 876V911" stroke-dasharray="8,5"/>
+</g>
+<g font-family="sans-serif" font-size="22" text-anchor="middle" fill="#18394c">
+<text x="95" y="761">D</text><text x="397" y="776">A</text><text x="250" y="732">130 mm</text>
+<text x="214" y="873">96 mm</text><text x="505" y="925" transform="rotate(-90 505 925)">112 mm</text>
+<text x="856" y="710">56 mm</text><text x="926" y="936">&lt; 26 mm</text>
+<text x="856" y="810">A</text><text x="581" y="1101">0–0.05 N · 210 g × 60 s · ≤ 1 mm</text>
+</g><rect x="0" y="1120" width="1160" height="350" fill="white"/>
+<g font-family="DejaVu Sans,sans-serif" text-anchor="middle" fill="#17394c" font-size="24">
+<path d="M30 1140H1130M535 1160V1440" stroke="#c7d6db" stroke-width="2"/>
+<path d="M105 1365H447V1380H105Z M105 1415H447V1430H105Z" fill="#65798d"/>
+<path d="M204 1288H345L320 1365H229Z" fill="#fff4da" stroke="#17394c" stroke-width="3"/>
+<path d="M271 1196C239 1234 314 1249 271 1287" stroke="#c18a1b" stroke-width="9" fill="none"/>
+<path d="M222 1173H320V1196H222Z" fill="#ffc251" stroke="#17394c" stroke-width="2"/>
+<g fill="none" stroke="#067969" stroke-width="5">
+<path d="M99 1415V1365M85 1381L99 1365L113 1381"/>
+<path d="M736 1290L728 1269L907 1193L948 1290M929 1280L948 1290L954 1270"/>
+</g>
+<text x="55" y="1400">+12</text><text x="408" y="1240">18–20 mm</text>
+<path d="M597 1368L866 1254L878 1281L609 1395Z" fill="#a1afbf" stroke="#17394c" stroke-width="2"/>
+<path d="M704 1290L747 1272L755 1298L712 1316Z" fill="#ffc251" stroke="#17394c" stroke-width="2"/>
+<path d="M912 1300L955 1282L963 1308L920 1326Z" fill="#ffc251" stroke="#17394c" stroke-width="2"/>
+<text x="652" y="1269">2 mm</text><text x="789" y="1202">20 mm</text>
+<text x="854" y="1423">8°–23°</text><text x="279" y="1166">①</text><text x="1058" y="1212">②</text>
+</g></svg>

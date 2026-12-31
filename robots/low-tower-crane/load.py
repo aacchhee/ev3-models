@@ -7,128 +7,165 @@ ARM = "D"
 
 @classroom
 def lesson(robot: ClassroomRobot):
-    # Begin empty, with two wheels, arm level and red jaw hanging down.
+    # The paired port declaration rejects duplicate motor assignments.
+    robot.wheels(JAW, ARM)
+    # Begin level on the one-way support. Set A 60 degrees from closed.
+    robot.motor_stop(JAW)
+    robot.motor_stop(ARM)
+    robot.motor_brake(ARM, "brake")
+    robot.motor_brake(JAW, "brake")
+    robot.reset_degrees(JAW)
+    robot.reset_degrees(ARM)
     ready = True
-    robot.clear()
-    robot.write("Stand clear", 1)
-
-    # Approach gently. A missing stop cancels the rest of the run.
-    if ready:
-        robot.reset_degrees(JAW)
-        robot.reset_timer()
-        still = 0
-        robot.motor_start_at(JAW, -5)
-        while still < 2 and abs(robot.degrees(JAW)) < 46 and robot.timer() < 1.25:
-            before = robot.degrees(JAW)
-            robot.wait(0.08)
-            if abs(robot.degrees(JAW) - before) < 1:
-                still = still + 1
-            else:
-                still = 0
-        robot.motor_stop(JAW)
-        ready = still == 2
-        robot.reset_degrees(JAW)
-
-    if ready and robot.degrees(JAW) < 38:
-        robot.reset_timer()
-        moving = True
-        robot.motor_start_at(JAW, 5)
-        while moving and robot.degrees(JAW) < 38 and robot.timer() < 0.95:
-            previous = robot.degrees(JAW)
-            robot.wait(0.04)
-            # A motor needs a moment to start. After that, no turning means something blocks it.
-            moving = robot.timer() < 0.3 or robot.degrees(JAW) != previous
-        robot.motor_stop(JAW)
-        ready = abs(robot.degrees(JAW) - 38) <= 5
-
-    # Approach gently. A missing stop cancels the rest of the run.
-    if ready:
-        robot.reset_degrees(ARM)
-        robot.reset_timer()
-        still = 0
-        robot.motor_start_at(ARM, 6)
-        while still < 2 and abs(robot.degrees(ARM)) < 65 and robot.timer() < 1.65:
-            before = robot.degrees(ARM)
-            robot.wait(0.08)
-            if abs(robot.degrees(ARM) - before) < 1:
-                still = still + 1
-            else:
-                still = 0
-        robot.motor_stop(ARM)
-        ready = still == 2 and robot.degrees(ARM) >= 34
-        if ready:
-            robot.reset_degrees(ARM)
-
-    if ready and robot.degrees(ARM) > -21:
-        robot.reset_timer()
-        moving = True
-        robot.motor_start_at(ARM, -7)
-        while moving and robot.degrees(ARM) > -21 and robot.timer() < 0.55:
-            previous = robot.degrees(ARM)
-            robot.wait(0.04)
-            moving = robot.timer() < 0.3 or robot.degrees(ARM) != previous
-        robot.motor_stop(ARM)
-        ready = abs(robot.degrees(ARM) - -21) <= 5
 
     if ready:
         robot.clear()
-        robot.write("Up to load", 1)
+        robot.write("Bar in? up", 1)
+        robot.led("orange")
         robot.reset_timer()
-        while robot.button_is("up", "released") and robot.timer() < 12:
-            robot.wait(0.05)
-        ready = robot.button_is("up", "pressed")
+        fresh = False
+        pressed = False
+        while ready and not pressed and robot.timer() < 25:
+            if not (abs(robot.degrees(ARM)) <= 1 and abs(robot.degrees(JAW)) <= 1) or robot.button_is("left"):
+                ready = False
+            if robot.button_is("up", "released"):
+                fresh = True
+            elif fresh:
+                pressed = True
+            robot.wait(0.04)
+        while ready and robot.button_is("up") and robot.timer() < 25:
+            ready = abs(robot.degrees(ARM)) <= 1 and abs(robot.degrees(JAW)) <= 1 and not robot.button_is("left")
+            robot.wait(0.04)
+        if not (pressed and robot.timer() < 25 and robot.button_is("up", "released")):
+            ready = False
+        if not (abs(robot.degrees(ARM)) <= 1 and abs(robot.degrees(JAW)) <= 1 and not robot.button_is("left")):
+            ready = False
 
-    # Grip a soft paper handle. Brake on contact, never keep pushing.
+    # Only a stop nearly a full stroke from the gauge can close the gate.
+    if ready:
+        robot.clear()
+        robot.write("Closing", 1)
+        robot.led("off")
+        robot.reset_timer()
+        still = 0
+        while ready and still < 2 and robot.timer() < 3:
+            before = robot.degrees(JAW)
+            if robot.button_is("left") or abs(robot.degrees(ARM)) > 1 or before < -64:
+                ready = False
+            else:
+                robot.motor_at(JAW, 0.11, "seconds", -5)
+                after = robot.degrees(JAW)
+                ready = after >= -64 and after <= before + 1
+                if before == after and robot.timer() > 0.45:
+                    still = still + 1
+                else:
+                    still = 0
+        robot.motor_stop(JAW)
+        shut = robot.degrees(JAW)
+        if not (still == 2 and shut >= -63 and shut <= -57):
+            ready = False
+
+    if ready:
+        robot.clear()
+        robot.write("Seated? right", 1)
+        robot.led("orange")
+        robot.reset_timer()
+        fresh = False
+        pressed = False
+        while ready and not pressed and robot.timer() < 25:
+            if not (abs(robot.degrees(ARM)) <= 1 and abs(robot.degrees(JAW) - shut) <= 2) or robot.button_is("left"):
+                ready = False
+            if robot.button_is("right", "released"):
+                fresh = True
+            elif fresh:
+                pressed = True
+            robot.wait(0.04)
+        while ready and robot.button_is("right") and robot.timer() < 25:
+            ready = abs(robot.degrees(ARM)) <= 1 and abs(robot.degrees(JAW) - shut) <= 2 and not robot.button_is("left")
+            robot.wait(0.04)
+        if not (pressed and robot.timer() < 25 and robot.button_is("right", "released")):
+            ready = False
+        if not (abs(robot.degrees(ARM)) <= 1 and abs(robot.degrees(JAW) - shut) <= 2 and not robot.button_is("left")):
+            ready = False
+
     if ready:
         robot.clear()
         robot.write("Lifting", 1)
-        robot.wait(0.6)
+        robot.led("off")
         robot.reset_timer()
-        moving = True
-        robot.motor_start_at(JAW, -5)
-        while moving and robot.degrees(JAW) > 2 and robot.timer() < 0.95:
-            previous = robot.degrees(JAW)
-            robot.wait(0.04)
-            moving = robot.timer() < 0.3 or robot.degrees(JAW) < previous
-        robot.motor_stop(JAW)
-        ready = robot.degrees(JAW) <= 16
-
-    if ready and robot.degrees(ARM) > -55:
-        robot.reset_timer()
-        moving = True
-        robot.motor_start_at(ARM, -7)
-        while moving and robot.degrees(ARM) > -55 and robot.timer() < 0.9:
-            previous = robot.degrees(ARM)
-            robot.wait(0.04)
-            moving = robot.timer() < 0.3 or robot.degrees(ARM) != previous
+        while ready and robot.degrees(ARM) > -10 and robot.timer() < 1.4:
+            before = robot.degrees(ARM)
+            if abs(robot.degrees(JAW) - shut) > 2 or robot.button_is("left") or before > 1:
+                ready = False
+            else:
+                robot.motor_at(ARM, 0.09, "seconds", -4)
+                after = robot.degrees(ARM)
+                ready = after <= before + 1 and after >= -21
+                if after >= before and robot.timer() > 0.45:
+                    ready = False
         robot.motor_stop(ARM)
-        ready = abs(robot.degrees(ARM) - -55) <= 5
-
+        raised = robot.degrees(ARM)
+        if not (raised <= -10 and raised >= -21):
+            ready = False
     if ready:
         robot.clear()
-        robot.write("Down to unload", 1)
-        robot.reset_timer()
-        while robot.button_is("down", "released") and robot.timer() < 12:
-            robot.wait(0.05)
-        ready = robot.button_is("down", "pressed")
-
-    if ready and robot.degrees(JAW) < 38:
-        robot.reset_timer()
-        moving = True
-        robot.motor_start_at(JAW, 5)
-        while moving and robot.degrees(JAW) < 38 and robot.timer() < 1.05:
-            previous = robot.degrees(JAW)
+        robot.write("Check catch", 1)
+        for check in range(50):
+            if abs(robot.degrees(ARM) - raised) > 2 or abs(robot.degrees(JAW) - shut) > 2:
+                ready = False
+            if robot.button_is("left"):
+                ready = False
             robot.wait(0.04)
-            moving = robot.timer() < 0.3 or robot.degrees(JAW) != previous
-        robot.motor_stop(JAW)
-        ready = abs(robot.degrees(JAW) - 38) <= 5
 
     if ready:
         robot.clear()
-        robot.write("Unloaded", 1)
-        robot.wait(1)
+        robot.write("On tray? down", 1)
+        robot.led("orange")
+        robot.reset_timer()
+        fresh = False
+        pressed = False
+        while ready and not pressed and robot.timer() < 40:
+            if not (abs(robot.degrees(ARM) - raised) <= 2 and abs(robot.degrees(JAW) - shut) <= 2) or robot.button_is("left"):
+                ready = False
+            if robot.button_is("down", "released"):
+                fresh = True
+            elif fresh:
+                pressed = True
+            robot.wait(0.04)
+        while ready and robot.button_is("down") and robot.timer() < 40:
+            ready = abs(robot.degrees(ARM) - raised) <= 2 and abs(robot.degrees(JAW) - shut) <= 2 and not robot.button_is("left")
+            robot.wait(0.04)
+        if not (pressed and robot.timer() < 40 and robot.button_is("down", "released")):
+            ready = False
+        if not (abs(robot.degrees(ARM) - raised) <= 2 and abs(robot.degrees(JAW) - shut) <= 2 and not robot.button_is("left")):
+            ready = False
+
+    if ready:
+        robot.clear()
+        robot.write("Opening", 1)
+        robot.led("off")
+        robot.reset_timer()
+        while ready and robot.degrees(JAW) - shut < 60 and robot.timer() < 2.8:
+            if abs(robot.degrees(ARM) - raised) > 2 or robot.button_is("left"):
+                ready = False
+            else:
+                robot.motor_at(JAW, 0.11, "seconds", 5)
+        robot.motor_stop(JAW)
+        if not (robot.degrees(JAW) - shut >= 60 and robot.degrees(JAW) - shut <= 74):
+            ready = False
+        if not (abs(robot.degrees(ARM) - raised) <= 2 and not robot.button_is("left")):
+            ready = False
     robot.motor_stop(JAW)
     robot.motor_stop(ARM)
+    robot.clear()
+    if ready:
+        robot.led("orange")
+        robot.write("Check tray", 1)
+    else:
+        robot.led("red")
+        robot.write("Support arm", 1)
+        robot.write("Check motors", 2)
+    robot.wait(1)
 
 
 if __name__ == "__main__":
