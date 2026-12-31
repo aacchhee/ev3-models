@@ -85,3 +85,7 @@ incomplete:
   colour: white
   text: ["We have a program and only short notes for this robot. Build it from the original guide.", "Vi har et program og bare korte notater til denne roboten. Bygg den etter originalveiledningen.", "Для этого робота у нас есть программа и только короткие подсказки. Собирайте по оригинальной инструкции.", "Für diesen Roboter haben wir ein Programm und nur kurze Hinweise. Baue ihn nach der Originalanleitung."]
   models: [balanc3r, balanc3r-remote, domabot, egg-decorator, explor3r, explor3r-remote]
+geared-mantis:
+  colour: red
+  text: ["Our own design, checked in CAD, not built yet. Test the grip with soft paper first.", "Vår egen modell, kontrollert i CAD, ennå ikke bygd. Prøv grepet med mykt papir først.", "Наша разработка, проверена в САПР, ещё не собрана. Сначала проверьте захват на мягкой бумаге.", "Unser eigener Entwurf, im CAD geprüft, noch nicht gebaut. Teste den Griff zuerst mit weichem Papier."]
+  models: [geared-mantis]

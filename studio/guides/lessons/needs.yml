@@ -584,6 +584,11 @@ ev3ram-radar:
   details:
     - ["Fit the rechargeable battery first. Six AA batteries also fit.", "Sett først i det oppladbare batteriet. Det er også plass til seks AA-batterier.", "Сначала установите аккумулятор. Подойдут и шесть батареек AA.", "Setze zuerst den Akku ein. Sechs AA-Batterien passen auch."]
     - ["The original from the Home Set has side panels. This version uses only the Core Set and has none.", "Originalen fra Home-settet har sidepaneler. Denne versjonen bruker bare Grunnsettet og har ingen.", "У оригинала из домашнего набора есть боковые панели. Эта версия собирается только из базового набора, и панелей в ней нет.", "Das Original aus dem Home-Set hat Seitenverkleidungen. Diese Version braucht nur das Basis-Set und hat keine."]
+geared-mantis:
+  base:
+    - ["Core Set 45544", "Grunnsett 45544", "Базовый набор 45544", "Basis-Set 45544"]
+  cables:
+    - ["Coloured lines show black cables. Leave earlier cables plugged in, even where a drawing leaves them out.", "Fargede linjer viser svarte kabler. La kablene du har koblet til før, stå i, også når tegningen ikke viser dem.", "Цветные линии показывают чёрные кабели. Не отключайте уже подключённые кабели, даже если их нет на рисунке.", "Farbige Linien zeigen schwarze Kabel. Lass schon angeschlossene Kabel stecken, auch wenn eine Zeichnung sie weglässt."]
 low-tower-crane:
   base:
     - ["Core Set 45544", "Grunnsett 45544", "Базовый набор 45544", "Grundset 45544"]

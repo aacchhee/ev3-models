@@ -131,6 +131,11 @@ def vehicle_steps(source, guide):
             lines.extend([f"**{lang}**", ""])
             lines.extend(f"{i}. {text}" for i, text in enumerate(caption.splitlines(), 1))
             lines.append("")
+    if robot == "geared-mantis":
+        lines.extend(["Guide redesign and drawings: Andrey Chesnokov", "",
+                      "Ny veiledning og tegninger: Andrey Chesnokov", "",
+                      "Переработка инструкции и рисунки: Andrey Chesnokov", "",
+                      "Überarbeitung der Anleitung und Zeichnungen: Andrey Chesnokov", ""])
     for credit in guide["credit"]:
         lines.extend([credit, ""])
     return lines

@@ -1,0 +1,32 @@
+{
+  "id": "geared-mantis",
+  "group": "Brick Studio",
+  "author": "Brick Studio",
+  "url": "https://www.fllcasts.com/materials/680-mantissa-a-lego-mindstorms-ev3-mantis-robot",
+  "kind": "ownModel",
+  "profiles": [
+    {
+      "id": "geared-mantis",
+      "name": "Geared Mantis",
+      "kit": 45544,
+      "lesson": "geared-mantis",
+      "ports": {
+        "A": "medium",
+        "B": "large",
+        "C": "large",
+        "4": "ultrasonic"
+      },
+      "optional": "",
+      "roles": {
+        "C": "left",
+        "B": "right",
+        "A": "arms",
+        "4": "ultrasonic"
+      },
+      "drive": [
+        "C",
+        "B"
+      ]
+    }
+  ]
+}
