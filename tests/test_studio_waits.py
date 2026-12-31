@@ -51,10 +51,13 @@ class RoundTiming(TestCase):
         # BOBB3E, ROBODOZ3R and KRAZ3 drive sensor end first. DINOR3X opens its
         # jaw at minus power. RAC3R recentres on release.
         # SPIK3R checks shaft positions and limits consecutive IR requests.
-        self.assertEqual(digest.hexdigest(), "21e2e09825c2eb7046e5e2b245485c953e61e814f48677e3a8596fa0a7f5cbc5")
+        # Porter uses encoder corrections and watches SEEK during motion.
+        self.assertEqual(digest.hexdigest(), "8e439578941115b5c2b9ae813e2c77d9f2fa09da49cbc3eb6bf0073f7a0bf86f")
         # key 4 in dinosaur can just display a prompt. A new key 9 in
         # the remaining three can just change the LED. These really can poll.
-        self.assertEqual(warned, ["dinosaur", "droid", "tracker", "web"])
+        # Porter waits 200 ms on every repeat. Only the exit pass skips the wait.
+        # The syntax check cannot infer Porter’s 52–68 degree lower and upper bounds.
+        self.assertEqual(warned, ["dinosaur", "droid", "porter", "porter", "tracker", "web"])
 
     def test_recorded_commands_and_continue(self):
         @brick_lesson(robot=TimedRobot, max_iterations=500)

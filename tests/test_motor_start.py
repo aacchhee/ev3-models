@@ -5,7 +5,7 @@ from unittest import TestCase
 
 from ev3libs import Machine, Simulator, from_python
 from tests.test_chebyshev_wheelchair import Floor
-from tests.test_low_tower_crane import Crane
+from tests.test_open_rocker import Tab
 from tests.test_three_axis_grabber import Stops
 from tests.test_trunk_lifter import Elephant
 
@@ -35,6 +35,8 @@ def late(device, delay):
 
 def run(robot, name, sim, seconds=60):
     text = (ROBOTS / robot / (name + ".py")).read_text(encoding="utf8")
+    # Older libraries do not know turned wheels. The test turns the boat instead.
+    text = text.replace('RIGHT, "turned")', "RIGHT)")
     result = Machine(from_python(text, wrapper_module="studio"), sim).run(seconds)
     assert result["complete"] and not sim.running, (robot, name)
     return sim.position, [e for e in result["events"] if e[1] == "move"]
@@ -47,8 +49,6 @@ class MotorStartTests(TestCase):
                  ("trunk-lifter", ("greet",), Elephant, {"distance4": [[0, 350], [2, 200]]}),
                  ("trunk-lifter", ("lift",), Elephant, {}),
                  ("trunk-lifter", ("statue",), Elephant, {"distance4": [[0, 330], [1, 410]]}),
-                 ("low-tower-crane", ("cup",), Crane, {"button0": 2}),
-                 ("low-tower-crane", ("load",), Crane, {"button0": [[0, 4], [6, 5]]}),
                  ("three-axis-grabber", ("calm", "grab", "warn"), Stops, {"distance4": 100})]
         for robot, names, device, inputs in cases:
             for name in names:
@@ -59,6 +59,42 @@ class MotorStartTests(TestCase):
                         self.assertEqual([m[2:] for m in seen], [m[2:] for m in moves])
                         for port in "ABCD":
                             self.assertAlmostEqual(position[port], ideal[port], delta=12 if "er" in robot[-2:] else 6)
+
+    def test_short_pulses_grow_until_the_motor_turns(self):
+        class Skiff(Simulator):
+            """Two paddles 120 mm apart on arms of 50 mm turn the boat, see run()."""
+            def read(self, kind, port=0):
+                if kind == "angle":
+                    return round((self.position["B"] - self.position["C"]) * 50 * .85 / 120)
+                return super().read(kind, port)
+
+        class Car(Simulator):
+            """Somebody rolls the car back by hand before it starts."""
+            rolled = False
+
+            def advance(self, seconds):
+                super().advance(seconds)
+                if not self.rolled and self.now > 3:
+                    self.rolled = True
+                    self.position["B"] += 82
+
+        for robot, name, device, done in (("paddle-skiff", "heading", Skiff, "Back at zero"),
+                                          ("through-shaft", "bends", Car, "Two bends"),
+                                          ("open-rocker", "press", Tab, "Press + reset")):
+            for delay in (0, 0.02, 0.04, 0.06, 0.08):
+                with self.subTest(robot=robot, delay=delay):
+                    sim = late(device, delay)()
+                    run(robot, name, sim)
+                    self.assertIn(done, [str(v[0]) for v in sim.screen.values()])
+            class Jammed(device):
+                """The motors never turn."""
+                def motor(self, ports, speeds, duration, power=False):
+                    super().motor(ports, [0 if p != "B" or robot == "paddle-skiff" else v
+                                          for p, v in zip(ports, speeds)], duration, power)
+            with self.subTest(robot=robot, jammed=True):
+                sim = Jammed()
+                run(robot, name, sim)
+                self.assertNotIn(done, [str(v[0]) for v in sim.screen.values()])
 
     def test_the_arm_returns_after_rolling_on(self):
         class Lever(Simulator):

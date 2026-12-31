@@ -56,12 +56,12 @@ class Designs(TestCase):
         self.assertEqual([m[0] for m in moves(simulate(tilt)[0])], [2, 2, 2, 2, 4, 4, 4, 4])
 
     def test_single_remote_sample_and_idle(self):
-        for name in ("wytch3", "porter", "flipper-sumo"):
+        for name in ("wytch3", "flipper-sumo"):
             self.assertFalse(moves(replay(name, keys=[0]).events))
             with self.assertRaisesRegex(ValueError, "one remote"):
                 replay(name, keys=[5, 9])
-        self.assertEqual(moves(replay("porter", keys=[9]).events), [(1, 15, 15), (1, -15, 15)])
-        self.assertEqual(moves(replay("porter", keys=[5]).events), [(8, 15, 90)])
+        with self.assertRaisesRegex(ValueError, "remote-control"):
+            replay("porter", keys=[5])
         self.assertEqual(moves(replay("flipper-sumo", keys=[5]).events), [(6, 15, 45)])
 
     def test_balance_of_mixer_and_no_motor_commands(self):
