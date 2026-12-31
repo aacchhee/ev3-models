@@ -488,10 +488,10 @@
         "32526-71": 1
       },
       "text": [
-        "Press a grey L beam onto these two pins on each half. The short arm is at the bottom and points to the front.",
-        "Trykk en grå L-bjelke på disse to pinnene på hver halvdel. Den korte armen er nederst og peker framover.",
-        "На каждой половине наденьте на эти два штифта серую угловую балку. Короткое плечо внизу и смотрит вперёд.",
-        "Drücke auf jeder Hälfte einen grauen Winkelbalken auf diese zwei Stifte. Der kurze Arm ist unten und zeigt nach vorn."
+        "Press one grey L beam onto these two pins. The short arm points forward at the bottom.",
+        "Trykk én grå L-bjelke på disse to pinnene. Den korte armen skal nederst og peke framover.",
+        "Надень одну серую Г-балку на эти два штифта. Короткое плечо внизу смотрит вперёд.",
+        "Einen grauen L-Balken auf diese zwei Stifte drücken. Der kurze Schenkel zeigt unten nach vorn."
       ],
       "cables": {},
       "pictures": [
@@ -503,10 +503,10 @@
         "6558-1": 2
       },
       "text": [
-        "Put the short ends of blue pins into the two free holes in the short grey arm. Leave the long ends towards you.",
-        "Sett kortendene av blå pinner i de to ledige hullene i den korte grå armen. Langendene vender mot deg.",
-        "Вставьте короткие концы синих штифтов в два свободных отверстия короткого серого плеча. Длинные концы к себе.",
-        "Stecke die kurzen Enden blauer Stifte in die beiden freien Löcher des kurzen grauen Arms. Die langen Enden zeigen zu dir."
+        "Put the short blue ends into the second and third holes down the upright grey arm. Leave the horizontal shelf clear.",
+        "Sett de korte blå endene i andre og tredje hull ovenfra i det loddrette grå beinet. La hyllen være fri.",
+        "Вставь короткие синие концы во второе и третье отверстия сверху вертикальной серой стойки. Оставь полку свободной.",
+        "Kurze blaue Enden von oben gezählt in Loch zwei und drei des senkrechten grauen Schenkels stecken. Ablage frei lassen."
       ],
       "cables": {},
       "pictures": [
@@ -518,10 +518,10 @@
         "32523-2": 1
       },
       "text": [
-        "Slide the green 3L beam onto the pins. Its front end lines up with the grey tip.",
-        "Skyv den grønne 3L-bjelken inn på pinnene. Fremre ende flukter med den grå spissen.",
-        "Наденьте зелёную балку 3L на штифты. Передний конец вровень с серым кончиком.",
-        "Schiebe den grünen 3L-Balken auf die Stifte. Sein vorderes Ende liegt bündig mit der grauen Spitze."
+        "Fit the green 3L beam upright over the blue pins. Its bottom hole stays free.",
+        "Sett den grønne 3L-bjelken loddrett over de blå pinnene. La nederste hull stå tomt.",
+        "Надень зелёную балку 3L вертикально на синие штифты. Оставь нижнее отверстие пустым.",
+        "Grünen 3L-Balken senkrecht auf die blauen Stifte setzen. Unteres Loch frei lassen."
       ],
       "cables": {},
       "pictures": [
@@ -726,10 +726,10 @@
         "32526-71": 1
       },
       "text": [
-        "Press a grey L beam onto these two pins on each half. The short arm is at the bottom and points to the front.",
-        "Trykk en grå L-bjelke på disse to pinnene på hver halvdel. Den korte armen er nederst og peker framover.",
-        "На каждой половине наденьте на эти два штифта серую угловую балку. Короткое плечо внизу и смотрит вперёд.",
-        "Drücke auf jeder Hälfte einen grauen Winkelbalken auf diese zwei Stifte. Der kurze Arm ist unten und zeigt nach vorn."
+        "Press one grey L beam onto these two pins. The short arm points forward at the bottom.",
+        "Trykk én grå L-bjelke på disse to pinnene. Den korte armen skal nederst og peke framover.",
+        "Надень одну серую Г-балку на эти два штифта. Короткое плечо внизу смотрит вперёд.",
+        "Einen grauen L-Balken auf diese zwei Stifte drücken. Der kurze Schenkel zeigt unten nach vorn."
       ],
       "cables": {},
       "pictures": [
@@ -754,10 +754,10 @@
         "3713-71": 2
       },
       "text": [
-        "From both ends slide bushes up to the grey beams. Centre the axle.",
-        "Skyv bøssinger inn fra begge ender helt til de grå bjelkene. Sentrer akselen.",
-        "С обоих концов наденьте втулки до серых балок. Выровняйте ось.",
-        "Schiebe von beiden Enden Buchsen bis an die grauen Balken. Richte die Achse mittig aus."
+        "Centre the axle. Slide the two bushes against the grey beams. Leave equal lengths free.",
+        "Sentrer akselen. Skyv hylsene mot de grå bjelkene. Like mye aksel stikker ut på hver side.",
+        "Выровняй ось по центру. Сдвинь втулки до серых балок. Концы должны выступать поровну.",
+        "Achse mittig ausrichten. Beide Buchsen an die grauen Balken schieben. Beide Enden stehen gleich weit vor."
       ],
       "cables": {},
       "pictures": [
@@ -797,10 +797,10 @@
     {
       "parts": {},
       "text": [
-        "Slide it onto the empty end shown, long tube out. Support the arm.",
-        "Skyv hjulet inn på den viste enden med langt rør ut. Støtt armen.",
-        "Наденьте колесо на указанный конец длинной трубкой наружу. Поддерживайте стрелу.",
-        "Schiebe es mit dem langen Rohr nach außen auf das gezeigte Ende. Stütze den Arm."
+        "Hold the arm. Point the long tube of the rim outwards. Slide the wheel up to the inner bush.",
+        "Støtt armen. Vend det lange røret på felgen utover. Skyv hjulet inntil den indre hylsen.",
+        "Поддержи стрелу. Направь длинную трубку диска наружу. Сдвинь колесо до внутренней втулки.",
+        "Arm stützen. Das lange Rohr der Felge zeigt nach außen. Rad bis zur inneren Buchse schieben."
       ],
       "cables": {},
       "pictures": [
@@ -812,10 +812,10 @@
         "3713-71": 1
       },
       "text": [
-        "Secure the wheel with a bush flush with the axle end.",
-        "Fest hjulet med en bøssing i flukt med akselenden.",
-        "Закрепите колесо втулкой вровень с концом оси.",
-        "Sichere das Rad mit einer Buchse bündig am Achsende."
+        "Slide the outer bush against the hub. Leave about 4 mm of axle showing. Check that the wheel cannot slide sideways.",
+        "Skyv den ytre hylsen inntil navet. La ca. 4 mm av akselen stikke ut. Hjulet skal ikke gli sidelengs.",
+        "Прижми наружную втулку к ступице. Оставь снаружи около 4 мм оси. Колесо не должно смещаться вбок.",
+        "Äußere Buchse an die Nabe schieben. Etwa 4 mm Achse stehen vor. Das Rad darf nicht seitlich rutschen."
       ],
       "cables": {},
       "pictures": [
@@ -855,10 +855,10 @@
     {
       "parts": {},
       "text": [
-        "Slide it onto the empty end shown, long tube out. Support the arm.",
-        "Skyv hjulet inn på den viste enden med langt rør ut. Støtt armen.",
-        "Наденьте колесо на указанный конец длинной трубкой наружу. Поддерживайте стрелу.",
-        "Schiebe es mit dem langen Rohr nach außen auf das gezeigte Ende. Stütze den Arm."
+        "Hold the arm. Point the long tube of the rim outwards. Slide the wheel up to the inner bush.",
+        "Støtt armen. Vend det lange røret på felgen utover. Skyv hjulet inntil den indre hylsen.",
+        "Поддержи стрелу. Направь длинную трубку диска наружу. Сдвинь колесо до внутренней втулки.",
+        "Arm stützen. Das lange Rohr der Felge zeigt nach außen. Rad bis zur inneren Buchse schieben."
       ],
       "cables": {},
       "pictures": [
@@ -870,10 +870,10 @@
         "3713-71": 1
       },
       "text": [
-        "Secure the wheel with a bush flush with the axle end.",
-        "Fest hjulet med en bøssing i flukt med akselenden.",
-        "Закрепите колесо втулкой вровень с концом оси.",
-        "Sichere das Rad mit einer Buchse bündig am Achsende."
+        "Slide the outer bush against the hub. Leave about 4 mm of axle showing. Check that the wheel cannot slide sideways.",
+        "Skyv den ytre hylsen inntil navet. La ca. 4 mm av akselen stikke ut. Hjulet skal ikke gli sidelengs.",
+        "Прижми наружную втулку к ступице. Оставь снаружи около 4 мм оси. Колесо не должно смещаться вбок.",
+        "Äußere Buchse an die Nabe schieben. Etwa 4 mm Achse stehen vor. Das Rad darf nicht seitlich rutschen."
       ],
       "cables": {},
       "pictures": [
@@ -1018,10 +1018,10 @@
         "3713-71": 1
       },
       "text": [
-        "Push a bush flush on the right. Check the red jaw can touch the green beam.",
-        "Trykk en bøssing på til den flukter på høyre side. Sjekk at den røde kjeften kan nå den grønne bjelken.",
-        "Справа наденьте втулку вровень с концом. Проверьте, что красная губка достаёт до зелёной балки.",
-        "Schiebe rechts eine Buchse bündig auf. Die rote Backe muss den grünen Balken erreichen."
+        "Press the right bush flush. The picture shows the gate partly open. Turn gently until both red sides meet the grey tips.",
+        "Trykk høyre hylse i flukt. Bildet viser porten litt åpen. Drei forsiktig til begge røde sider når de grå spissene.",
+        "Надень правую втулку заподлицо. На рисунке створка приоткрыта. Поверни до касания обеих красных сторон с серыми концами.",
+        "Rechte Buchse bündig aufschieben. Das Bild zeigt die halb offene Klappe. Vorsichtig drehen bis beide roten Seiten die grauen Spitzen berühren."
       ],
       "cables": {},
       "pictures": [
@@ -1059,10 +1059,10 @@
     {
       "parts": {},
       "text": [
-        "Connect the medium motor to A. Leave a wide 35 cm cable loop on the left. Tilt the arm by hand to check the slack.",
-        "Koble den mellomstore motoren til A. Lag en stor løkke til venstre med kabelen på 35 cm. Vipp armen for hånd og sjekk kabelen.",
-        "Подключите средний мотор к A. Оставьте слева широкую петлю из кабеля 35 см. Наклоните стрелу рукой и проверьте запас кабеля.",
-        "Verbinde den mittleren Motor mit A. Lege das 35-cm-Kabel links in eine weite Schlaufe. Prüfe die Bewegungsfreiheit von Hand."
+        "With power off route the 35 cm lead to A in a wide left loop. Check slack at level and unplug both motors before tilting.",
+        "Med strømmen av legger du 35 cm kabel til A i en vid løkke til venstre. Sjekk slakk med vannrett arm og trekk ut begge motorer før vipping.",
+        "При выключенном питании проведи кабель 35 см к A широкой петлёй слева. Проверь запас при горизонтальной стреле и отключи оба мотора перед наклоном.",
+        "Strom aus. 35-cm-Kabel links in weitem Bogen zu A legen. Bei waagerechtem Arm Spiel prüfen und vor dem Kippen beide Motoren abstecken."
       ],
       "cables": {
         "11146": 1
@@ -1074,10 +1074,10 @@
     {
       "parts": {},
       "text": [
-        "Start empty with both wheels on and the arm level. Keep hands clear.\nUnder Model files, choose cup.py and Open code in Brick Studio.",
-        "Start uten last med begge hjul på og armen vannrett. Hold hendene unna.\nVelg cup.py under Modellfiler og Åpne kode i Brick Studio.",
-        "Начните без груза, с обоими колёсами и горизонтальной стрелой. Уберите руки.\nВ разделе «Файлы модели» выберите cup.py и «Открыть код» в Brick Studio.",
-        "Starte ohne Last mit beiden Rädern und waagerechtem Arm. Hände weg.\nWähle unter Modelldateien cup.py und Code öffnen in Brick Studio."
+        "Support the arm at level. Leave A and D unplugged for hand checks.\nSee the 60° gauge, handle and stand under Model files in PYTHON.md.",
+        "Støtt armen vannrett. La A og D være frakoblet ved håndprøve.\nSe malen på 60°, hanken og stativet i PYTHON.md under Modellfiler.",
+        "Подопри стрелу горизонтально. Для ручной проверки отключи A и D.\nСм. шаблон 60°, ручку и опору в PYTHON.md в файлах модели.",
+        "Arm waagerecht stützen. Für den Handtest A und D abstecken.\n60°-Schablone, Henkel und Stütze in PYTHON.md unter Modelldateien ansehen."
       ],
       "cables": {},
       "pictures": [
@@ -1087,10 +1087,10 @@
     {
       "parts": {},
       "text": [
-        "Switch off and unplug both leads at the EV3. Keep the arm level and move the loops aside.\nRelease the catches and pull the battery or AA lid straight out of the back.\nRefit it and reconnect D and A.",
-        "Slå av og koble begge kablene fra EV3. Hold armen vannrett og flytt løkkene til side.\nLøsne låsene og trekk batteriet eller AA-dekselet rett ut bak.\nSett det tilbake og koble til D og A.",
-        "Выключите питание и отсоедините оба кабеля от EV3. Держите стрелу горизонтально и отведите провода в сторону.\nОсвободите защёлки и выньте аккумулятор или крышку AA прямо назад.\nУстановите обратно и подключите D и A.",
-        "Schalte aus und ziehe beide Kabel am EV3 ab. Halte den Arm waagerecht und lege die Kabel zur Seite.\nLöse die Rasten und ziehe Akku oder AA-Deckel gerade nach hinten heraus.\nSetze ihn wieder ein und schließe D und A an."
+        "Switch off and unplug both leads at the EV3. Keep the arm level and move the loops aside.\nRelease the catches and pull the battery or AA lid straight out of the back.\nRefit it. Leave D and A unplugged.",
+        "Slå av og koble begge kablene fra EV3. Hold armen vannrett og flytt løkkene til side.\nLøsne låsene og trekk batteriet eller AA-dekselet rett ut bak.\nSett det tilbake. La D og A være frakoblet.",
+        "Выключите питание и отсоедините оба кабеля от EV3. Держите стрелу горизонтально и отведите провода в сторону.\nОсвободите защёлки и выньте аккумулятор или крышку AA прямо назад.\nУстановите обратно. D и A оставьте отключёнными.",
+        "Schalte aus und ziehe beide Kabel am EV3 ab. Halte den Arm waagerecht und lege die Kabel zur Seite.\nLöse die Rasten und ziehe Akku oder AA-Deckel gerade nach hinten heraus.\nSetze ihn wieder ein. Lass D und A abgesteckt."
       ],
       "cables": {},
       "pictures": [

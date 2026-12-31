@@ -90,23 +90,23 @@ Page 4 of the author's guide.
 
 **EN**
 
-1. Hold the grey frame behind the motor, one hole too far out.
-2. Move it forward. Then slide it inwards onto the pins.
+1. Start one hole outwards, behind the motor as in detail 1.
+2. Move forwards, then slide inwards onto both pins.
 
 **NB**
 
-1. Hold den grå rammen bak motoren, ett hull for langt ut.
-2. Flytt den fremover. Skyv den så innover på pinnene.
+1. Start ett hull utover, bak motoren som i detalj 1.
+2. Før rammen frem, så innover på begge pinnene.
 
 **RU**
 
-1. Поднесите серую раму к мотору сзади, на одно отверстие дальше наружу, чем нужно.
-2. Подвиньте её вперёд, а затем внутрь, на штифты.
+1. Начните на одно отверстие дальше от центра, позади мотора, как на рисунке 1.
+2. Сдвиньте рамку вперёд, затем к центру на оба штифта.
 
 **DE**
 
-1. Halte den grauen Rahmen hinter den Motor, ein Loch zu weit außen.
-2. Schiebe ihn nach vorn und dann nach innen auf die Stifte.
+1. Beginne ein Loch weiter außen hinter dem Motor wie in Detail 1.
+2. Schiebe den Rahmen vor und dann nach innen auf beide Stifte.
 
 64179-71 × 1
 
@@ -170,19 +170,23 @@ Page 5 of the author's guide.
 
 **EN**
 
-1. Slide the second grey frame on in the same way.
+1. Start one hole outwards, behind the motor as in detail 1.
+2. Move forwards, then slide inwards onto both pins.
 
 **NB**
 
-1. Skyv på den andre grå rammen på samme måte.
+1. Start ett hull utover, bak motoren som i detalj 1.
+2. Før rammen frem, så innover på begge pinnene.
 
 **RU**
 
-1. Так же наденьте вторую серую раму.
+1. Начните на одно отверстие дальше от центра, позади мотора, как на рисунке 1.
+2. Сдвиньте рамку вперёд, затем к центру на оба штифта.
 
 **DE**
 
-1. Schiebe den zweiten grauen Rahmen genauso auf.
+1. Beginne ein Loch weiter außen hinter dem Motor wie in Detail 1.
+2. Schiebe den Rahmen vor und dann nach innen auf beide Stifte.
 
 64179-71 × 1
 
@@ -1132,19 +1136,23 @@ Page 33 of the author's guide.
 
 **EN**
 
-1. Set eight orange brick separators on it side by side, with the thin ends forward.
+1. Keep the brick hollow side up. Press the first separator’s two studs into one end, thin tip forward.
+2. Fit seven more side by side.
 
 **NB**
 
-1. Sett åtte oransje klossdelere på den ved siden av hverandre, med de tynne endene fremover.
+1. Hold klossen med hulrommet opp. Trykk de to knottene på den første klossdeleren inn i den ene enden, med spissen frem.
+2. Sett sju til ved siden av.
 
 **RU**
 
-1. Поставьте на него рядом восемь оранжевых разделителей деталей тонкими концами вперёд.
+1. Держите кирпичик полостью вверх. У одного края вдавите два шипа первого разделителя в кирпичик. Тонкий конец направьте вперёд.
+2. Рядом установите ещё семь.
 
 **DE**
 
-1. Setze acht orange Steinetrenner nebeneinander darauf, die dünnen Enden nach vorn.
+1. Halte den Stein mit der hohlen Seite nach oben. Drücke die zwei Noppen des ersten Trenners an einem Ende hinein, Spitze nach vorn.
+2. Setze sieben weitere daneben.
 
 96874-25 × 8
 
@@ -1762,25 +1770,25 @@ Page 50 of the author's guide.
 
 **EN**
 
-1. Connect any extra cable to A first. All clips face the scoop.
+1. Only for your own program, connect A first as in detail 4. Latches face the scoop.
 2. From behind, use 25 cm cables from the left motor to B and the right to C.
 3. Colours identify the cables. Cross them above the EV3 with C closer to you.
 
 **NB**
 
-1. Sett eventuell ekstrakabel i A først. Alle klipsene peker mot skuffen.
+1. Bare for eget program, koble til A først som i detalj 4. Klipsene vender mot skuffen.
 2. Koble med 25 cm lange kabler fra venstre motor til B og fra høyre til C, sett bakfra.
 3. Fargene skiller kablene. Kryss dem over EV3 med C nærmest deg.
 
 **RU**
 
-1. Сначала подключите дополнительный кабель к A, если он есть. Все защёлки направлены к ковшу.
+1. Только для своей программы сначала подключите A, как на рисунке 4. Защёлки направьте к ковшу.
 2. Если смотреть сзади, проведите кабели по 25 см от левого мотора к B и от правого к C.
 3. Кабели выделены цветом. Перекрестите их над EV3, оставив C ближе к себе.
 
 **DE**
 
-1. Schließe das Zusatzkabel, falls vorhanden, zuerst an A an. Alle Rastnasen zeigen zur Schaufel.
+1. Nur für dein eigenes Programm zuerst A wie in Detail 4 anschließen. Rastnasen zur Schaufel.
 2. Verbinde von hinten gesehen den linken Motor mit B und den rechten mit C über 25-cm-Kabel.
 3. Farben kennzeichnen die Kabel. Kreuze sie über dem EV3 mit C näher bei dir.
 

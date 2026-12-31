@@ -20,9 +20,17 @@ Removable classroom addition. Use flat, dry, marked cards. Stop with Back on a j
 
 Align its top with the tyre tops using a straightedge. Keep both tyres free.
 
-**3b** Tape two stiff 40 × 12 mm strips outside the rail ends. Carry them forward to the axle line. Across their ends tape a rigid 100 × 15 mm vertical strip with a straight, smooth lower edge directly over the axle. Trim the ends clear of the EV3 and wires. Nothing attaches to the tyres.
+**3b · ①** Before taping the 100 × 15 mm gate, fold the top 3 mm towards the exit at a right angle. Keep the 12 mm face straight.
 
-**4** Set the slot to 0.42 ± 0.03 mm above **both** tyres. Use one card plus a 0.12 mm paper shim, then take the shim out. One card must slide when the wheels turn by hand, two together must stop. Check through one full revolution. The narrow runner supports the back, the tyres carry the front. If one side slips or the gate bends, stop and realign. Load the bottom card first, its leading short edge 1 mm beyond the gate. Rest the next edge against the gate. Line up the long edges with the rails to within 0.5 mm over 88 mm. No weight or hand pressure.
+**3b · ②** Tape two stiff 40 × 12 mm strips outside the rail ends. Carry them forward to the axle line. Across their ends tape the folded gate with a straight, smooth lower edge directly over the axle. Trim the ends clear of the EV3 and wires. Nothing attaches to the tyres.
+
+**3c** Wrap the tape at both top corners back onto the outside of the two side strips. Keep it clear of the slot. Mark across each joint and each runner foot with pencil.
+
+**4a** Set the slot to 0.42 ± 0.03 mm above **both** tyres. Use one card plus a 0.12 mm paper shim, then take the shim out. One card must slide when the wheels turn by hand, two together must stop. Check through one full revolution. The narrow runner supports the back, the tyres carry the front. If one side slips or the gate bends, stop and realign.
+
+**4b** Empty the tray and take out any cards left at the gate. Check the marks with an adult and measure the gap again. If a mark moved or the gate bowed, refit it before switching on.
+
+**4c** Load the bottom card first, its leading short edge 1 mm beyond the gate. Rest the next edge against the gate. Line up the long edges with the rails to within 0.5 mm over 88 mm. No weight or hand pressure. Leave the wheels still from now until launch.
 
 **B · Fit A twice.** Both gates face the tray. Keep the slot ends clear of the EV3. Face touch 4, with A on your left and D on your right. Mark the two pairs A1, A2 and D1, D2, 1 underneath. Open [lesson.py](lesson.py) in Brick Studio. Start and press Centre. Expect four separate drops A1, D1, A2, D2. This is a fixed interleave. Holding 4 from the start skips only A1’s first turn, giving D1, A1, D2. Release for a full turn before pressing again.
 
@@ -38,9 +46,17 @@ Avtakbart tillegg. Bruk flate, tørre, merkede kort. Trykk på Tilbake ved stopp
 
 La den slutte 12 mm bak akslingen. Bruk linjal og få toppen på høyde med begge dekkene.
 
-**3b** La dekkene gå fritt. Teip to stive strimler på 40 × 12 mm utenpå endene av skinnene. Før dem fram til akslingen. Teip en stiv, loddrett stripe på 100 × 15 mm på tvers. Den glatte, rette underkanten skal stå rett over akslingen. Klipp til endene så de går klar av EV3 og ledninger. Ikke teip på dekkene.
+**3b · ①** Før du teiper fast sperra på 100 × 15 mm, brett de øverste 3 mm rett ut mot utløpet. Hold flaten på 12 mm rett.
 
-**4** Lag en åpning på 0,42 ± 0,03 mm over begge dekkene. Legg ett kort og 0,12 mm papir imellom, ta så ut papiret. Drei hjulene en hel runde for hånd. Ett kort skal passere, to sammen skal stoppe. Stripa bærer bakkanten, dekkene bærer forkanten. Rett opp hvis én side glipper eller sperren bøyer seg. Før det nederste kortet 1 mm forbi sperren med kortsiden først. Sett neste kort mot sperren. Rett langsidene langs skinnene med høyst 0,5 mm avvik på 88 mm. Ikke legg vekt på kortene eller trykk med hånden.
+**3b · ②** La dekkene gå fritt. Teip to stive strimler på 40 × 12 mm utenpå endene av skinnene. Før dem fram til akslingen. Teip den brettede sperra på tvers. Den glatte, rette underkanten skal stå rett over akslingen. Klipp til endene så de går klar av EV3 og ledninger. Ikke teip på dekkene.
+
+**3c** Brett teipen rundt begge øvre hjørner og tilbake på utsiden av sidestrimlene. Hold åpningen fri. Sett blyantstreker på tvers av hvert skjøtested og ved hver støttefot.
+
+**4a** Lag en åpning på 0,42 ± 0,03 mm over begge dekkene. Legg ett kort og 0,12 mm papir imellom, ta så ut papiret. Drei hjulene en hel runde for hånd. Ett kort skal passere, to sammen skal stoppe. Stripa bærer bakkanten, dekkene bærer forkanten. Rett opp hvis én side glipper eller sperren bøyer seg.
+
+**4b** Tøm skålen og ta ut eventuelle kort ved sperra. Sjekk merkene med en voksen og mål åpningen igjen. Fest delene på nytt før start hvis en strek flyttet seg eller sperra bøyde seg.
+
+**4c** Før det nederste kortet 1 mm forbi sperren med kortsiden først. Sett neste kort mot sperren. Rett langsidene langs skinnene med høyst 0,5 mm avvik på 88 mm. Ikke legg vekt på kortene eller trykk med hånden. La hjulene stå i ro helt til start.
 
 **B · Lag A to ganger.** Begge sperrene vender mot brettet og går klar av EV3. Stå foran trykksensor 4 med A til venstre og D til høyre. Merk parene A1, A2 og D1, D2 med 1 nederst. Åpne [lesson.py](lesson.py) i Brick Studio. Start og trykk på midtknappen. Kortene skal falle ett om gangen i fast rekkefølge A1, D1, A2, D2. Holder du 4 fra start, står A over første tur. Da får du D1, A1, D2. Slipp i en hel tur før du trykker igjen.
 
@@ -56,9 +72,17 @@ La den slutte 12 mm bak akslingen. Bruk linjal og få toppen på høyde med begg
 
 Её конец должен быть за 12 мм до оси. Линейкой выставьте верх вровень с вершинами обеих шин.
 
-**3b** Не задевайте шины. Приклейте снаружи к концам направляющих две жёсткие полоски 40 × 12 мм. Продлите их до оси. Поперёк закрепите жёсткую вертикальную планку 100 × 15 мм гладкой ровной кромкой вниз прямо над осью. Подрежьте концы, чтобы не задеть EV3 и провода. Не приклеивайте ничего к шинам.
+**3b · ①** Перед креплением заслонки 100 × 15 мм отогните верхние 3 мм под прямым углом к выходу. Сохраните плоскость нижних 12 мм.
 
-**4** Зазор над обеими шинами должен быть 0,42 ± 0,03 мм. Вставьте карту с листом бумаги толщиной 0,12 мм, затем уберите бумагу. Проверните колёса рукой на полный оборот. Одна карта должна проходить, две вместе должны задерживаться. Задний край лежит на полоске, передний на шинах. При пробуксовке с одной стороны или изгибе планки поправьте крепление. Нижнюю карту заведите короткой стороной на 1 мм за планку. Следующую уприте в планку. Выровняйте длинные стороны по направляющим с отклонением до 0,5 мм на 88 мм. Не придавливайте карты.
+**3b · ②** Не задевайте шины. Приклейте снаружи к концам направляющих две жёсткие полоски 40 × 12 мм. Продлите их до оси. Поперёк закрепите согнутую заслонку гладкой ровной кромкой вниз прямо над осью. Подрежьте концы, чтобы не задеть EV3 и провода. Не приклеивайте ничего к шинам.
+
+**3c** Оберните ленту вокруг обоих верхних углов и приклейте снаружи к боковым полоскам. Оставьте щель свободной. Карандашом проведите риски поперёк стыков и у каждой ножки опоры.
+
+**4a** Зазор над обеими шинами должен быть 0,42 ± 0,03 мм. Вставьте карту с листом бумаги толщиной 0,12 мм, затем уберите бумагу. Проверните колёса рукой на полный оборот. Одна карта должна проходить, две вместе должны задерживаться. Задний край лежит на полоске, передний на шинах. При пробуксовке с одной стороны или изгибе планки поправьте крепление.
+
+**4b** Освободите лоток и уберите оставшиеся карты от заслонки. Вместе со взрослым проверьте риски и снова измерьте зазор. При сдвиге риски или прогибе заслонки закрепите детали заново до включения.
+
+**4c** Нижнюю карту заведите короткой стороной на 1 мм за планку. Следующую уприте в планку. Выровняйте длинные стороны по направляющим с отклонением до 0,5 мм на 88 мм. Не придавливайте карты. Больше не вращайте колёса до запуска.
 
 **B · Сделайте две детали A.** Оба ограничителя направлены к поддону и не задевают EV3. Встаньте перед датчиком касания 4, A слева, D справа. Отметьте пары A1, A2 и D1, D2, единицы снизу. Откройте [lesson.py](lesson.py) в Brick Studio. Запустите и нажмите центральную кнопку. Карты должны падать по одной в постоянном порядке A1, D1, A2, D2. Удерживая 4 со старта, вы пропустите только первый ход A, получится D1, A1, D2. Отпустите на целый ход перед повторным нажатием.
 
@@ -74,8 +98,16 @@ Abnehmbare Ergänzung. Nimm flache, trockene, markierte Karten. Drücke bei Stau
 
 Sie endet 12 mm auf der Magazinseite der Achse. Richte die Oberseite mit einem Lineal auf Reifenhöhe aus.
 
-**3b** Beide Reifen müssen frei laufen. Klebe außen an die Schienenenden zwei steife Streifen von 40 × 12 mm bis zur Achse. Klebe quer einen steifen, senkrechten Streifen von 100 × 15 mm mit gerader, glatter Unterkante genau über die Achse. Kürze die Enden passend zu EV3 und Kabeln. Klebe nichts auf die Reifen.
+**3b · ①** Falte vor dem Ankleben die oberen 3 mm der Sperre von 100 × 15 mm rechtwinklig zum Auslauf. Lass die 12 mm hohe Fläche gerade.
 
-**4** Stelle den Spalt über beiden Reifen auf 0,42 ± 0,03 mm ein. Lege eine Karte und 0,12 mm Papier unter, dann ziehe das Papier heraus. Drehe die Räder von Hand eine Umdrehung. Eine Karte muss durchpassen, zwei zusammen müssen hängen bleiben. Die Bahn stützt die Karten hinten, die Reifen tragen sie vorn. Bei einseitigem Schlupf oder einer verbogenen Sperre neu ausrichten. Schiebe die unterste Karte mit der kurzen Seite 1 mm unter der Sperre durch. Lege die nächste an die Sperre. Richte die Längsseiten an den Schienen aus, höchstens 0,5 mm Abweichung auf 88 mm. Keine Gewichte, kein Druck von Hand.
+**3b · ②** Beide Reifen müssen frei laufen. Klebe außen an die Schienenenden zwei steife Streifen von 40 × 12 mm bis zur Achse. Klebe quer die gefaltete Sperre mit gerader, glatter Unterkante genau über die Achse. Kürze die Enden passend zu EV3 und Kabeln. Klebe nichts auf die Reifen.
+
+**3c** Lege das Klebeband an beiden oberen Ecken nach hinten um die Seitenstreifen und klebe es außen fest. Halte den Schlitz frei. Ziehe Bleistiftstriche über die Verbindungen und an jedem Stützfuß.
+
+**4a** Stelle den Spalt über beiden Reifen auf 0,42 ± 0,03 mm ein. Lege eine Karte und 0,12 mm Papier unter, dann ziehe das Papier heraus. Drehe die Räder von Hand eine Umdrehung. Eine Karte muss durchpassen, zwei zusammen müssen hängen bleiben. Die Bahn stützt die Karten hinten, die Reifen tragen sie vorn. Bei einseitigem Schlupf oder einer verbogenen Sperre neu ausrichten.
+
+**4b** Leere die Schale und entferne alle Karten an der Sperre. Prüfe die Striche mit einem Erwachsenen und miss den Spalt erneut. Hat sich ein Strich verschoben oder die Sperre verbogen, befestige die Teile vor dem Einschalten neu.
+
+**4c** Schiebe die unterste Karte mit der kurzen Seite 1 mm unter der Sperre durch. Lege die nächste an die Sperre. Richte die Längsseiten an den Schienen aus, höchstens 0,5 mm Abweichung auf 88 mm. Keine Gewichte, kein Druck von Hand. Lass die Räder bis zum Start stehen.
 
 **B · Baue A zweimal.** Beide Sperren zeigen zum Fach und bleiben vom EV3 frei. Blicke auf Berührungssensor 4, A links und D rechts. Markiere die Paare A1, A2 und D1, D2, jeweils 1 unten. Öffne [lesson.py](lesson.py) in Brick Studio. Starte und drücke die Mitteltaste. Vier Karten fallen einzeln in fester Reihenfolge A1, D1, A2, D2. Halte 4 ab Start, dann entfällt nur der erste Zug von A. Es folgen D1, A1, D2. Lass vor dem nächsten Drücken einen ganzen Zug los.

@@ -6,9 +6,13 @@
 
 **Medium · Middels · Средне · Mittel** · 73 steps
 
-1 × LEGO MINDSTORMS Education EV3 · 45544 · No extra parts · Ingen ekstra deler · Дополнительные детали не нужны · Keine Zusatzteile
+1 × LEGO MINDSTORMS Education EV3 · 45544
 
 [Fllcasts](https://www.fllcasts.com/materials/576-cron-lego-mindstorms-ev3-crane) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [LDraw](../../ldraw/AUTHORS.md) · [Credits](../../cad/machines/geometry/models/fll-576/CREDITS.md)
+
+[Cup and support · Kopp og støtte · Стакан и опора · Becher und Stütze](PYTHON.md)
+
+![73](lift.svg)
 
 🟡 **EN** · Our instructions are complete and passed all checks and independent reviews. Nobody has built this version from them yet.
 
@@ -16,19 +20,45 @@
 
 A motor tilts the arm while two wheels balance the gripper at the front. Feel by hand what changes with one wheel off.
 
-- The EV3 is the tower. D lifts and lowers the arm. The gripper travels in an arc.
-- A swings the red jaw towards the green beam to pinch a folded paper handle.
-- The wheels pull the rear down and help lift the cup. Keep both on whenever the motors run.
+- For trials by hand. Leave both motor leads unplugged at the EV3. The motor lift was tried only in the simulator.
+- The red gate keeps the paper handle on two grey shelves.
+- The wheels pull the rear down and balance the cup. Keep both on, except to feel the difference by hand.
 
 Switch off and support the crane on its side to charge from below. Pull the pack or the AA lid out of the open back between the wheels and the feet.
 
 Our own design, checked in CAD, not built yet.
 
-Face the screen. D on the right lowers the arm. A in front opens the red jaw. The tower stays still.
+A moves the red gate. Negative D lifts the arm. Keep both wheels on.
 
-Both leads are black. Colours show the routes. Use both wheels for every powered lift.
+Both leads are black. Colours show the routes. Keep the plugs out of the EV3.
 
-Under Model files download cup.py, load.py or balance.py. Choose Open code in Brick Studio. Transfer the file to the EV3.
+Hand trial only. Power off. Unplug both motors. Fit both wheels. Keep out of the arc. Get an adult to help.
+
+Clamp a roller stand 130 mm ahead of D, 56 mm inwards from the jaw centre. Width under 26 mm. At level the roller touches A at 112 mm.
+
+Use a pawl with 1 mm pitch or less. Test 112–170 mm travel away from the crane. A spring scale must show 0–0.05 N upward force.
+
+Test just the stand with 210 g at all heights for a minute. Reject more than 1 mm settlement or any creep. Never put this mass on the crane.
+
+Open the gate 60° from the empty stop. Check by hand up to 23° lift. Support the arm before resetting the pawl.
+
+Make a 30 mm paper cup under 4 g with a stiff 18 × 5 × 5 mm bar. Centre the 3 mm neck underneath. Base to bar underside 115 mm. Test just the handle at 12 g for a minute. Keep at least 80 mm of the neck flexible.
+
+Use long tongs. Raise the bar centre to 116 mm high and 116 mm ahead of D. Slide back to 96 mm and rest on both shelves. Compare empty and loaded stops. Reject a pinch or any difference.
+
+Raise the arm by hand. Slide a 60 × 60 mm tray in from the side with a 25 cm handle. Lift it level on a wedge from 5 to 65 mm until the base rests flat with 6–8 mm slack. Lock the wedge.
+
+When the gate is fully open, unplug both motors. Raise the tray another 12 mm and lock it. Check 18–20 mm of slack. Keep the base flat.
+
+Use tongs. Lift the bar 2 mm off both shelves. Slide it 20 mm parallel to them towards the mouth. Lower it between the tips. Stop if the neck tightens or the cup moves.
+
+Support cup and arm if anything slips. Open only on the tray. Remove the bar with tongs and take the cup away before lowering the supported arm by hand.
+
+Simulation only. Check A and D are different. Open code shows the program. Run the following command in the models folder with ev3libs installed. It adds the gate stop and presses the keys.
+
+python cad/machines/geometry/models/fll-576/trial.py
+
+Expect two landings and six fault stops. Without a gate stop the plain simulator stops red too.
 
 🟡 **NB** · Veiledningen vår er komplett og har bestått alle kontroller og uavhengige gjennomganger. Ingen har bygd denne versjonen etter den ennå.
 
@@ -36,19 +66,45 @@ Under Model files download cup.py, load.py or balance.py. Choose Open code in Br
 
 En motor vipper armen mens to hjul balanserer griperen foran. Kjenn for hånd hva som endrer seg uten det ene hjulet.
 
-- EV3 er tårnet. D hever og senker armen. Griperen følger en bue.
-- A svinger den røde kjeften mot den grønne bjelken for å gripe en brettet papirhank.
-- Hjulene trekker bakenden ned og hjelper til med å løfte koppen. Ha begge på når motorene går.
+- For prøver for hånd. La begge motorkablene være koblet fra EV3. Motorløftet er bare prøvd i simulatoren.
+- Den røde porten holder papirhanken på to grå hyller.
+- Hjulene trekker bakenden ned og balanserer koppen. Ha begge på, unntatt når du vil kjenne forskjellen for hånd.
 
 Slå av og støtt kranen på siden for å lade nedenfra. Ta ut batteripakken eller AA-dekselet bak, mellom hjulene og føttene.
 
 Vår egen modell, kontrollert i CAD, ennå ikke bygd.
 
-Se på skjermen. D til høyre senker armen. A foran åpner den røde kjeften. Tårnet står stille.
+A beveger den røde porten. Negativ D løfter armen. Behold begge hjulene.
 
-Begge kablene er svarte. Fargene viser veien. Bruk begge hjulene når motoren går.
+Begge kablene er svarte. Fargene viser veien. La pluggene være ute av EV3.
 
-Last ned cup.py, load.py eller balance.py under Modellfiler. Velg Åpne kode i Brick Studio. Overfør filen til EV3.
+Bare håndprøve. Slå av, koble fra begge motorer og sett på begge hjul. Hold avstand og be en voksen hjelpe.
+
+Fest rullestøtten 130 mm foran D og 56 mm innover fra midten av kjeven. Bredde under 26 mm. Rullen berører A ved 112 mm med vannrett arm.
+
+Bruk sperre med trinn på høyst 1 mm. Test 112–170 mm uten kranen. En fjærvekt skal vise 0–0,05 N oppover.
+
+Test kun stativet med 210 g i alle høyder i ett minutt. Stopp ved mer enn 1 mm fall eller videre sig. Aldri bruk denne vekten på kranen.
+
+Åpne porten 60° fra tomt stopp. Sjekk opptil 23° løft for hånd. Støtt armen før du løser ut sperren.
+
+Lag en 30 mm papirkopp under 4 g med fast tverrstykke 18 × 5 × 5 mm. Fest en 3 mm bred hals midt under. Fra bunn til undersiden er det 115 mm. Test hanken alene med 12 g i ett minutt. Minst 80 mm av halsen må være bøyelig.
+
+Bruk lang tang. Løft midten til 116 mm høyde og 116 mm foran D. Skyv tilbake til 96 mm og legg på begge hyllene. Sammenlign stopp med og uten last. Stopp ved klem eller ulik stilling.
+
+Løft armen for hånd. Skyv et brett 60 × 60 mm inn fra siden med 25 cm håndtak. Hev vannrett med kile fra 5 til 65 mm til bunnen står flatt med 6–8 mm slakk. Lås kilen.
+
+Når porten er helt åpen, koble fra begge motorer. Hev brettet 12 mm til og lås det. Sjekk 18–20 mm slakk. Hele bunnen skal stå flatt.
+
+Bruk tang. Løft tverrstykket 2 mm fra begge hyller. Skyv det 20 mm parallelt med dem mot åpningen. Senk mellom spissene. Stopp hvis halsen strammes eller koppen flytter seg.
+
+Støtt kopp og arm hvis noe glipper. Åpne bare på brettet. Fjern hanken med tang og ta bort koppen før du senker den støttede armen for hånd.
+
+Bare simulering. A og D må være ulike. Åpne kode viser programmet. Kjør kommandoen i modellmappen med ev3libs installert. Den legger til stopp og trykker på knappene.
+
+python cad/machines/geometry/models/fll-576/trial.py
+
+Vent to landinger og seks feilstopp. Uten stopp for porten viser enkel simulator også rødt.
 
 🟡 **RU** · Наша инструкция полная и прошла все проверки, включая независимую. По ней ещё никто не собирал эту версию.
 
@@ -56,19 +112,45 @@ Last ned cup.py, load.py eller balance.py under Modellfiler. Velg Åpne kode i B
 
 Мотор наклоняет стрелу, а два колеса уравновешивают передний захват. Снимите одно колесо и рукой сравните усилие.
 
-- Блок EV3 служит башней. Мотор D поднимает и опускает стрелу. Захват движется по дуге.
-- Мотор A поворачивает красную губку к зелёной балке и зажимает сложенную бумажную ручку.
-- Колёса тянут заднюю часть вниз и помогают поднимать стаканчик. При работе моторов нужны оба колеса.
+- Для проверок рукой. Оба кабеля моторов держи отключёнными от EV3. Подъём мотором проверен только в симуляторе.
+- Красная заслонка удерживает бумажную ручку на двух серых полках.
+- Колёса тянут заднюю часть вниз и уравновешивают стаканчик. Оставь оба, кроме проверки разницы рукой.
 
 Выключите кран и положите на бок на опору для зарядки снизу. Выньте аккумулятор или крышку AA сзади между колёсами и опорами.
 
 Наша разработка, проверена в САПР, ещё не собрана.
 
-Смотрите на экран. D справа опускает стрелу. A спереди открывает красную губку. Башня неподвижна.
+A двигает красную заслонку. Минус на D поднимает стрелу. Оставь оба колеса.
 
-Оба кабеля чёрные. Цвет показывает путь. При работе мотора оставляйте оба колеса.
+Оба кабеля чёрные. Цвет показывает путь. Не вставляйте штекеры в EV3.
 
-Скачайте cup.py, load.py или balance.py в разделе «Файлы модели». Выберите «Открыть код» в Brick Studio. Перенесите файл на EV3.
+Ручная проверка. Выключи питание и отключи оба мотора. Поставь оба колеса. Не стой под стрелой. Позови взрослого.
+
+Закрепи стойку на 130 мм впереди D и 56 мм к центру от середины захвата. Ширина до 26 мм. При горизонтальной стреле ролик касается A на высоте 112 мм.
+
+Шаг стопора до 1 мм. Отдельно от крана проверь ход 112–170 мм. Усилие вверх по динамометру 0–0,05 Н.
+
+Испытай только стойку грузом 210 г по минуте на всех высотах. Допуск 1 мм без дальнейшего сползания. На кран этот груз не ставь.
+
+Открой створку на 60° от упора без груза. Вручную проверь подъём до 23°. Поддержи стрелу перед снятием стопора.
+
+Сделай бумажный стаканчик 30 мм легче 4 г с жёсткой планкой 18 × 5 × 5 мм. Подклей шейку шириной 3 мм по центру снизу. От дна до низа планки 115 мм. Отдельно испытай ручку грузом 12 г минуту. Оставь не меньше 80 мм гибкой ленты.
+
+Длинными щипцами подними центр планки на высоту 116 мм в 116 мм перед D. Сдвинь к башне до 96 мм и положи на обе полки. Сравни упор с грузом и без. При зажиме или разнице остановись.
+
+Подними стрелу рукой. Сбоку подведи площадку 60 × 60 мм ручкой 25 см. Подними клином в пределах 5–65 мм без наклона до полной опоры дна с провисом 6–8 мм. Зафиксируй клин.
+
+Полностью открой ворота и отключи оба мотора. Подними площадку ещё на 12 мм и закрепи. Проверь провис 18–20 мм. Всё дно стоит ровно.
+
+Щипцами приподними планку на 2 мм над полками. Сдвинь её на 20 мм параллельно им к выходу. Опусти между концами. Остановись, если подвес натянулся или стаканчик сдвинулся.
+
+При срыве поддержи стаканчик и стрелу. Открывай только на площадке. Вынь планку щипцами и убери стаканчик. Придерживая стрелу, опусти её вручную.
+
+Только симуляция. Проверь, что A и D различны. «Открыть код» показывает программу. Выполни команду в папке моделей с установленной ev3libs. Она добавляет упор и нажимает кнопки.
+
+python cad/machines/geometry/models/fll-576/trial.py
+
+Ожидай две посадки и шесть остановок при сбоях. Обычный симулятор без упора тоже остановится с красным сигналом.
 
 🟡 **DE** · Unsere Anleitung ist vollständig und hat alle Prüfungen einschließlich der unabhängigen Begutachtung bestanden. Noch hat niemand diese Version danach gebaut.
 
@@ -76,19 +158,45 @@ Last ned cup.py, load.py eller balance.py under Modellfiler. Velg Åpne kode i B
 
 Ein Motor neigt den Arm und zwei Räder gleichen den Greifer vorne aus. Spüre von Hand, was sich ohne ein Rad ändert.
 
-- Der EV3 ist der Turm. D hebt und senkt den Arm. Der Greifer bewegt sich auf einem Bogen.
-- A schwenkt die rote Backe zum grünen Balken und klemmt den gefalteten Papierhenkel ein.
-- Die Räder ziehen das hintere Ende nach unten und helfen beim Heben. Bei Motorbetrieb müssen beide Räder dranbleiben.
+- Für Versuche von Hand. Beide Motorkabel bleiben am EV3 abgesteckt. Der Hub mit Motor wurde nur im Simulator erprobt.
+- Das rote Tor hält den Papierhenkel auf zwei grauen Auflagen.
+- Die Räder ziehen das Heck nach unten und gleichen den Becher aus. Lass beide dran, außer beim Fühlen des Unterschieds von Hand.
 
 Schalte den Kran aus und stütze ihn zum Laden von unten auf der Seite ab. Ziehe Akku oder AA-Deckel hinten zwischen Rädern und Füßen heraus.
 
 Unser eigener Entwurf, im CAD geprüft, noch nicht gebaut.
 
-Sieh auf den Bildschirm. D rechts senkt den Arm. A vorne öffnet die rote Backe. Der Turm bleibt stehen.
+A bewegt das rote Tor. D hebt bei negativer Drehung. Beide Räder bleiben dran.
 
-Beide Kabel sind schwarz. Die Farben zeigen den Verlauf. Bei Motorbetrieb müssen beide Räder sitzen.
+Beide Kabel sind schwarz. Die Farben zeigen den Verlauf. Die Stecker bleiben aus dem EV3 heraus.
 
-Lade cup.py, load.py oder balance.py unter Modelldateien herunter. Wähle Code öffnen in Brick Studio. Übertrage die Datei auf den EV3.
+Handprobe. Ausschalten, beide Motoren abstecken und beide Räder aufsetzen. Hebebereich meiden. Erwachsene helfen.
+
+Rollenstütze 130 mm vor D und 56 mm von der Greifermitte nach innen festklemmen. Unter 26 mm breit. Bei waagerechtem Arm berührt die Rolle A bei 112 mm.
+
+Sperrklinke mit höchstens 1 mm Teilung verwenden. Hub von 112 bis 170 mm getrennt vom Kran prüfen. Federwaage soll 0–0,05 N nach oben zeigen.
+
+Nur die Stütze in allen Höhen eine Minute mit 210 g prüfen. Höchstens 1 mm Absinken ohne Nachrutschen. Dieses Gewicht nie an den Kran hängen.
+
+Klappe vom leeren Anschlag aus 60° öffnen. Bis 23° Hub von Hand prüfen. Vor dem Lösen der Sperre Arm abstützen.
+
+30-mm-Papierbecher unter 4 g mit steifem Steg 18 × 5 × 5 mm falten. 3 mm breiten Hals mittig darunter befestigen. Boden bis Stegunterseite 115 mm. Nur Griff eine Minute mit 12 g prüfen. Mindestens 80 mm des Halses müssen biegsam bleiben.
+
+Mit langer Zange Stegmitte auf 116 mm Höhe und 116 mm vor D heben. Auf 96 mm zurückschieben und auf beide Ablagen legen. Anschlag mit und ohne Last vergleichen. Bei Klemmen oder Unterschied abbrechen.
+
+Arm von Hand heben. Platte 60 × 60 mm mit 25 cm Griff seitlich einschieben. Mit Keil waagerecht zwischen 5 und 65 mm anheben bis der Boden flach steht und der Hals 6–8 mm Spiel hat. Keil sichern.
+
+Bei ganz offenem Tor beide Motoren abstecken. Platte weitere 12 mm anheben und sichern. 18–20 mm Spiel prüfen. Boden flach halten.
+
+Steg mit Zange 2 mm von den Ablagen abheben. 20 mm parallel dazu zur Öffnung schieben. Zwischen den Spitzen absenken. Bei Zug am Hals oder Bewegung des Bechers stoppen.
+
+Bei Rutschen Becher und Arm stützen. Erst auf der Platte öffnen. Steg mit Zange lösen und Becher entfernen. Abgestützten Arm von Hand senken.
+
+Nur Simulation. A und D müssen verschieden sein. Code öffnen zeigt das Programm. Befehl im Modellordner mit installiertem ev3libs ausführen. Er ergänzt Anschlag und Tastendrücke.
+
+python cad/machines/geometry/models/fll-576/trial.py
+
+Zwei Landungen und sechs Fehlerstopps erwarten. Ohne Anschlag stoppt auch der einfache Simulator mit Rot.
 
 ## 1 · Build · Bygg · Сборка · Bauen
 
@@ -888,19 +996,19 @@ Lade cup.py, load.py oder balance.py unter Modelldateien herunter. Wähle Code �
 
 **EN**
 
-1. Press a grey L beam onto these two pins on each half. The short arm is at the bottom and points to the front.
+1. Press one grey L beam onto these two pins. The short arm points forward at the bottom.
 
 **NB**
 
-1. Trykk en grå L-bjelke på disse to pinnene på hver halvdel. Den korte armen er nederst og peker framover.
+1. Trykk én grå L-bjelke på disse to pinnene. Den korte armen skal nederst og peke framover.
 
 **RU**
 
-1. На каждой половине наденьте на эти два штифта серую угловую балку. Короткое плечо внизу и смотрит вперёд.
+1. Надень одну серую Г-балку на эти два штифта. Короткое плечо внизу смотрит вперёд.
 
 **DE**
 
-1. Drücke auf jeder Hälfte einen grauen Winkelbalken auf diese zwei Stifte. Der kurze Arm ist unten und zeigt nach vorn.
+1. Einen grauen L-Balken auf diese zwei Stifte drücken. Der kurze Schenkel zeigt unten nach vorn.
 
 ### 34 / 73
 
@@ -912,19 +1020,19 @@ Lade cup.py, load.py oder balance.py unter Modelldateien herunter. Wähle Code �
 
 **EN**
 
-1. Put the short ends of blue pins into the two free holes in the short grey arm. Leave the long ends towards you.
+1. Put the short blue ends into the second and third holes down the upright grey arm. Leave the horizontal shelf clear.
 
 **NB**
 
-1. Sett kortendene av blå pinner i de to ledige hullene i den korte grå armen. Langendene vender mot deg.
+1. Sett de korte blå endene i andre og tredje hull ovenfra i det loddrette grå beinet. La hyllen være fri.
 
 **RU**
 
-1. Вставьте короткие концы синих штифтов в два свободных отверстия короткого серого плеча. Длинные концы к себе.
+1. Вставь короткие синие концы во второе и третье отверстия сверху вертикальной серой стойки. Оставь полку свободной.
 
 **DE**
 
-1. Stecke die kurzen Enden blauer Stifte in die beiden freien Löcher des kurzen grauen Arms. Die langen Enden zeigen zu dir.
+1. Kurze blaue Enden von oben gezählt in Loch zwei und drei des senkrechten grauen Schenkels stecken. Ablage frei lassen.
 
 ### 35 / 73
 
@@ -936,19 +1044,19 @@ Lade cup.py, load.py oder balance.py unter Modelldateien herunter. Wähle Code �
 
 **EN**
 
-1. Slide the green 3L beam onto the pins. Its front end lines up with the grey tip.
+1. Fit the green 3L beam upright over the blue pins. Its bottom hole stays free.
 
 **NB**
 
-1. Skyv den grønne 3L-bjelken inn på pinnene. Fremre ende flukter med den grå spissen.
+1. Sett den grønne 3L-bjelken loddrett over de blå pinnene. La nederste hull stå tomt.
 
 **RU**
 
-1. Наденьте зелёную балку 3L на штифты. Передний конец вровень с серым кончиком.
+1. Надень зелёную балку 3L вертикально на синие штифты. Оставь нижнее отверстие пустым.
 
 **DE**
 
-1. Schiebe den grünen 3L-Balken auf die Stifte. Sein vorderes Ende liegt bündig mit der grauen Spitze.
+1. Grünen 3L-Balken senkrecht auf die blauen Stifte setzen. Unteres Loch frei lassen.
 
 ### 36 / 73
 
@@ -1269,19 +1377,19 @@ Lade cup.py, load.py oder balance.py unter Modelldateien herunter. Wähle Code �
 
 **EN**
 
-1. Press a grey L beam onto these two pins on each half. The short arm is at the bottom and points to the front.
+1. Press one grey L beam onto these two pins. The short arm points forward at the bottom.
 
 **NB**
 
-1. Trykk en grå L-bjelke på disse to pinnene på hver halvdel. Den korte armen er nederst og peker framover.
+1. Trykk én grå L-bjelke på disse to pinnene. Den korte armen skal nederst og peke framover.
 
 **RU**
 
-1. На каждой половине наденьте на эти два штифта серую угловую балку. Короткое плечо внизу и смотрит вперёд.
+1. Надень одну серую Г-балку на эти два штифта. Короткое плечо внизу смотрит вперёд.
 
 **DE**
 
-1. Drücke auf jeder Hälfte einen grauen Winkelbalken auf diese zwei Stifte. Der kurze Arm ist unten und zeigt nach vorn.
+1. Einen grauen L-Balken auf diese zwei Stifte drücken. Der kurze Schenkel zeigt unten nach vorn.
 
 ### 50 / 73
 
@@ -1318,19 +1426,19 @@ Lade cup.py, load.py oder balance.py unter Modelldateien herunter. Wähle Code �
 
 **EN**
 
-1. From both ends slide bushes up to the grey beams. Centre the axle.
+1. Centre the axle. Slide the two bushes against the grey beams. Leave equal lengths free.
 
 **NB**
 
-1. Skyv bøssinger inn fra begge ender helt til de grå bjelkene. Sentrer akselen.
+1. Sentrer akselen. Skyv hylsene mot de grå bjelkene. Like mye aksel stikker ut på hver side.
 
 **RU**
 
-1. С обоих концов наденьте втулки до серых балок. Выровняйте ось.
+1. Выровняй ось по центру. Сдвинь втулки до серых балок. Концы должны выступать поровну.
 
 **DE**
 
-1. Schiebe von beiden Enden Buchsen bis an die grauen Balken. Richte die Achse mittig aus.
+1. Achse mittig ausrichten. Beide Buchsen an die grauen Balken schieben. Beide Enden stehen gleich weit vor.
 
 ### 52 / 73
 
@@ -1387,19 +1495,19 @@ Lade cup.py, load.py oder balance.py unter Modelldateien herunter. Wähle Code �
 
 **EN**
 
-1. Slide it onto the empty end shown, long tube out. Support the arm.
+1. Hold the arm. Point the long tube of the rim outwards. Slide the wheel up to the inner bush.
 
 **NB**
 
-1. Skyv hjulet inn på den viste enden med langt rør ut. Støtt armen.
+1. Støtt armen. Vend det lange røret på felgen utover. Skyv hjulet inntil den indre hylsen.
 
 **RU**
 
-1. Наденьте колесо на указанный конец длинной трубкой наружу. Поддерживайте стрелу.
+1. Поддержи стрелу. Направь длинную трубку диска наружу. Сдвинь колесо до внутренней втулки.
 
 **DE**
 
-1. Schiebe es mit dem langen Rohr nach außen auf das gezeigte Ende. Stütze den Arm.
+1. Arm stützen. Das lange Rohr der Felge zeigt nach außen. Rad bis zur inneren Buchse schieben.
 
 ### 55 / 73
 
@@ -1411,19 +1519,19 @@ Lade cup.py, load.py oder balance.py unter Modelldateien herunter. Wähle Code �
 
 **EN**
 
-1. Secure the wheel with a bush flush with the axle end.
+1. Slide the outer bush against the hub. Leave about 4 mm of axle showing. Check that the wheel cannot slide sideways.
 
 **NB**
 
-1. Fest hjulet med en bøssing i flukt med akselenden.
+1. Skyv den ytre hylsen inntil navet. La ca. 4 mm av akselen stikke ut. Hjulet skal ikke gli sidelengs.
 
 **RU**
 
-1. Закрепите колесо втулкой вровень с концом оси.
+1. Прижми наружную втулку к ступице. Оставь снаружи около 4 мм оси. Колесо не должно смещаться вбок.
 
 **DE**
 
-1. Sichere das Rad mit einer Buchse bündig am Achsende.
+1. Äußere Buchse an die Nabe schieben. Etwa 4 mm Achse stehen vor. Das Rad darf nicht seitlich rutschen.
 
 ### 56 / 73
 
@@ -1480,19 +1588,19 @@ Lade cup.py, load.py oder balance.py unter Modelldateien herunter. Wähle Code �
 
 **EN**
 
-1. Slide it onto the empty end shown, long tube out. Support the arm.
+1. Hold the arm. Point the long tube of the rim outwards. Slide the wheel up to the inner bush.
 
 **NB**
 
-1. Skyv hjulet inn på den viste enden med langt rør ut. Støtt armen.
+1. Støtt armen. Vend det lange røret på felgen utover. Skyv hjulet inntil den indre hylsen.
 
 **RU**
 
-1. Наденьте колесо на указанный конец длинной трубкой наружу. Поддерживайте стрелу.
+1. Поддержи стрелу. Направь длинную трубку диска наружу. Сдвинь колесо до внутренней втулки.
 
 **DE**
 
-1. Schiebe es mit dem langen Rohr nach außen auf das gezeigte Ende. Stütze den Arm.
+1. Arm stützen. Das lange Rohr der Felge zeigt nach außen. Rad bis zur inneren Buchse schieben.
 
 ### 59 / 73
 
@@ -1504,19 +1612,19 @@ Lade cup.py, load.py oder balance.py unter Modelldateien herunter. Wähle Code �
 
 **EN**
 
-1. Secure the wheel with a bush flush with the axle end.
+1. Slide the outer bush against the hub. Leave about 4 mm of axle showing. Check that the wheel cannot slide sideways.
 
 **NB**
 
-1. Fest hjulet med en bøssing i flukt med akselenden.
+1. Skyv den ytre hylsen inntil navet. La ca. 4 mm av akselen stikke ut. Hjulet skal ikke gli sidelengs.
 
 **RU**
 
-1. Закрепите колесо втулкой вровень с концом оси.
+1. Прижми наружную втулку к ступице. Оставь снаружи около 4 мм оси. Колесо не должно смещаться вбок.
 
 **DE**
 
-1. Sichere das Rad mit einer Buchse bündig am Achsende.
+1. Äußere Buchse an die Nabe schieben. Etwa 4 mm Achse stehen vor. Das Rad darf nicht seitlich rutschen.
 
 ### 60 / 73
 
@@ -1745,19 +1853,19 @@ Lade cup.py, load.py oder balance.py unter Modelldateien herunter. Wähle Code �
 
 **EN**
 
-1. Push a bush flush on the right. Check the red jaw can touch the green beam.
+1. Press the right bush flush. The picture shows the gate partly open. Turn gently until both red sides meet the grey tips.
 
 **NB**
 
-1. Trykk en bøssing på til den flukter på høyre side. Sjekk at den røde kjeften kan nå den grønne bjelken.
+1. Trykk høyre hylse i flukt. Bildet viser porten litt åpen. Drei forsiktig til begge røde sider når de grå spissene.
 
 **RU**
 
-1. Справа наденьте втулку вровень с концом. Проверьте, что красная губка достаёт до зелёной балки.
+1. Надень правую втулку заподлицо. На рисунке створка приоткрыта. Поверни до касания обеих красных сторон с серыми концами.
 
 **DE**
 
-1. Schiebe rechts eine Buchse bündig auf. Die rote Backe muss den grünen Balken erreichen.
+1. Rechte Buchse bündig aufschieben. Das Bild zeigt die halb offene Klappe. Vorsichtig drehen bis beide roten Seiten die grauen Spitzen berühren.
 
 ### 70 / 73
 
@@ -1822,25 +1930,25 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 
 **EN**
 
-1. Connect the medium motor to A. Leave a wide 35 cm cable loop on the left. Tilt the arm by hand to check the slack.
+1. With power off route the 35 cm lead to A in a wide left loop. Check slack at level and unplug both motors before tilting.
 
 The real cables are black. The colours show their routes.
 
 **NB**
 
-1. Koble den mellomstore motoren til A. Lag en stor løkke til venstre med kabelen på 35 cm. Vipp armen for hånd og sjekk kabelen.
+1. Med strømmen av legger du 35 cm kabel til A i en vid løkke til venstre. Sjekk slakk med vannrett arm og trekk ut begge motorer før vipping.
 
 Kablene er svarte. Fargene viser hvor kablene skal gå.
 
 **RU**
 
-1. Подключите средний мотор к A. Оставьте слева широкую петлю из кабеля 35 см. Наклоните стрелу рукой и проверьте запас кабеля.
+1. При выключенном питании проведи кабель 35 см к A широкой петлёй слева. Проверь запас при горизонтальной стреле и отключи оба мотора перед наклоном.
 
 Все кабели чёрные. Цвета показывают, как их проложить.
 
 **DE**
 
-1. Verbinde den mittleren Motor mit A. Lege das 35-cm-Kabel links in eine weite Schlaufe. Prüfe die Bewegungsfreiheit von Hand.
+1. Strom aus. 35-cm-Kabel links in weitem Bogen zu A legen. Bei waagerechtem Arm Spiel prüfen und vor dem Kippen beide Motoren abstecken.
 
 Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 
@@ -1851,23 +1959,23 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 
 **EN**
 
-1. Start empty with both wheels on and the arm level. Keep hands clear.
-2. Under Model files, choose cup.py and Open code in Brick Studio.
+1. Support the arm at level. Leave A and D unplugged for hand checks.
+2. See the 60° gauge, handle and stand under Model files in PYTHON.md.
 
 **NB**
 
-1. Start uten last med begge hjul på og armen vannrett. Hold hendene unna.
-2. Velg cup.py under Modellfiler og Åpne kode i Brick Studio.
+1. Støtt armen vannrett. La A og D være frakoblet ved håndprøve.
+2. Se malen på 60°, hanken og stativet i PYTHON.md under Modellfiler.
 
 **RU**
 
-1. Начните без груза, с обоими колёсами и горизонтальной стрелой. Уберите руки.
-2. В разделе «Файлы модели» выберите cup.py и «Открыть код» в Brick Studio.
+1. Подопри стрелу горизонтально. Для ручной проверки отключи A и D.
+2. См. шаблон 60°, ручку и опору в PYTHON.md в файлах модели.
 
 **DE**
 
-1. Starte ohne Last mit beiden Rädern und waagerechtem Arm. Hände weg.
-2. Wähle unter Modelldateien cup.py und Code öffnen in Brick Studio.
+1. Arm waagerecht stützen. Für den Handtest A und D abstecken.
+2. 60°-Schablone, Henkel und Stütze in PYTHON.md unter Modelldateien ansehen.
 
 ## 2 · Change the batteries · Bytt batterier · Замена батарей · Batterien wechseln
 
@@ -1879,25 +1987,25 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 
 1. Switch off and unplug both leads at the EV3. Keep the arm level and move the loops aside.
 2. Release the catches and pull the battery or AA lid straight out of the back.
-3. Refit it and reconnect D and A.
+3. Refit it. Leave D and A unplugged.
 
 **NB**
 
 1. Slå av og koble begge kablene fra EV3. Hold armen vannrett og flytt løkkene til side.
 2. Løsne låsene og trekk batteriet eller AA-dekselet rett ut bak.
-3. Sett det tilbake og koble til D og A.
+3. Sett det tilbake. La D og A være frakoblet.
 
 **RU**
 
 1. Выключите питание и отсоедините оба кабеля от EV3. Держите стрелу горизонтально и отведите провода в сторону.
 2. Освободите защёлки и выньте аккумулятор или крышку AA прямо назад.
-3. Установите обратно и подключите D и A.
+3. Установите обратно. D и A оставьте отключёнными.
 
 **DE**
 
 1. Schalte aus und ziehe beide Kabel am EV3 ab. Halte den Arm waagerecht und lege die Kabel zur Seite.
 2. Löse die Rasten und ziehe Akku oder AA-Deckel gerade nach hinten heraus.
-3. Setze ihn wieder ein und schließe D und A an.
+3. Setze ihn wieder ein. Lass D und A abgesteckt.
 
 Drawn by Brick Studio · Model inspired by FLLCasts · CC BY-SA 4.0 · LDraw.org (CC BY 2.0 / 4.0)
 

@@ -12,17 +12,26 @@ def lesson(robot: ClassroomRobot):
     rate = 45
     robot.motor_stop(DRIVE)
     safe = True
+    trial = False
     if GYRO == RANGE or RANGE == HALT or GYRO == HALT:
         safe = False
         robot.write("Separate ports")
     else:
-        robot.write("Flat? RIGHT")
+        robot.write("Flat? L test R go")
         # Require release, a fresh selection and release again.
         arming = 0
         while safe and arming < 3:
             if robot.button_is("center", "pressed") or robot.pressed(HALT):
                 safe = False
-            if robot.button_is("right", "pressed"):
+            if robot.button_is("left", "pressed"):
+                if arming == 1:
+                    trial = True
+                    arming = 2
+                elif arming == 2 and not trial:
+                    safe = False
+            elif robot.button_is("right", "pressed"):
+                if arming == 2 and trial:
+                    safe = False
                 if arming == 1:
                     arming = 2
             else:
@@ -36,6 +45,9 @@ def lesson(robot: ClassroomRobot):
         robot.write("STOP red or OK")
     cycles = 3
     target = cycles * 360
+    if trial:
+        target = 90
+        rate = 30
     if stride_mm <= 0 or cycles < 1 or cycles > 5 or rate < 30 or rate > 45:
         safe = False
     position = 0
@@ -49,7 +61,7 @@ def lesson(robot: ClassroomRobot):
         robot.wait(0.02)
     robot.reset_degrees(DRIVE)
     robot.reset_timer()
-    while safe and position < target - 1:
+    while safe and position < target:
         now = robot.timer()
         position = robot.degrees(DRIVE)
         if now > 62 or position < -4 or position > 1805:
@@ -65,14 +77,14 @@ def lesson(robot: ClassroomRobot):
         if expected > target:
             expected = target
         duty = robot.round((expected - position) * 3)
-        if expected == target and position < target - 1:
+        if expected == target and position < target:
             if finish < 28:
                 finish = finish + 2
             if duty < finish:
                 duty = finish
         if duty > 48:
             duty = 48
-        if safe and position < target - 1:
+        if safe and position < target:
             if duty > 0:
                 robot.motor_power(DRIVE, duty)
             else:
@@ -84,6 +96,8 @@ def lesson(robot: ClassroomRobot):
     else:
         robot.write("Stopped mm", 2)
     robot.write(robot.round(position * stride_mm / 360), 3)
+    robot.write("Motor deg", 6)
+    robot.write(position, 7)
     robot.wait(3)
 
 

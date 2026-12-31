@@ -56,7 +56,7 @@ def lesson(robot: ClassroomRobot):
             robot.write("Keep still", 1)
     robot.reset_degrees(DRIVE)
     robot.reset_timer()
-    while safe and position < target - 1:
+    while safe and position < target:
         now = robot.timer()
         position = robot.degrees(DRIVE)
         if now > 62 or position < -4 or position > 1805:
@@ -79,14 +79,14 @@ def lesson(robot: ClassroomRobot):
         if expected > target:
             expected = target
         duty = robot.round((expected - position) * 3)
-        if expected == target and position < target - 1:
+        if expected == target and position < target:
             if finish < 28:
                 finish = finish + 2
             if duty < finish:
                 duty = finish
         if duty > 48:
             duty = 48
-        if safe and position < target - 1:
+        if safe and position < target:
             if duty > 0:
                 robot.motor_power(DRIVE, duty)
             else:

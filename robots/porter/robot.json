@@ -3,5 +3,6 @@
   "api": [
     "porter"
   ],
-  "guide": "illustrated"
+  "guide": "illustrated",
+  "model": "cad/classroom/geometry/models/porter/model.ldr"
 }

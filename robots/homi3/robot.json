@@ -4,5 +4,7 @@
     "homi3"
   ],
   "guide": "illustrated",
-  "fitted": "A"
+  "model": "cad/classroom/geometry/models/homi3/model.ldr",
+  "fitted": "A",
+  "plan": "cad/classroom/geometry/models/homi3/plan.json"
 }

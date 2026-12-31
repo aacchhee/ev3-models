@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="890" viewBox="0 0 1080 890">
+<title>GRIPP3R · 186 · mm</title>
+<defs>
+<style>text{font:600 24px sans-serif;fill:#183243}.tag{font:bold 30px sans-serif;fill:#006e70}.stop{fill:#234863}.pad{fill:#efaa30}.rubber{fill:#37434f;stroke:#192a38;stroke-width:2}.dim{stroke:#007673;stroke-width:3;fill:none;marker-start:url(#start);marker-end:url(#end)}.go{stroke:#007673;stroke-width:4;fill:none;marker-end:url(#end)}.aux{stroke:#7d969f;stroke-width:2;stroke-dasharray:6 6;fill:none}</style>
+<marker id="end" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto"><path fill="#007673" d="M0 0L6 3 0 6Z"/></marker>
+<marker id="start" markerWidth="6" markerHeight="6" refX="0" refY="3" orient="auto"><path fill="#007673" d="M6 0L0 3 6 6Z"/></marker>
+<g id="block"><circle r="86" class="rubber"/><rect x="-88" y="-88" width="176" height="176" stroke="#9aaab4" stroke-width="4" fill="none"/><rect x="-128" y="-94" width="256" height="6" class="stop"/><rect x="-128" y="88" width="256" height="6" class="stop"/><rect x="-126" y="-80" width="36" height="160" class="pad"/><rect x="90" y="-80" width="36" height="160" class="pad"/></g>
+</defs>
+<rect width="1080" height="890" fill="#f7f9fb" rx="20"/>
+<text x="32" y="43" class="tag">1</text>
+<use href="#block" x="226" y="205"/>
+<path class="dim" d="M98 71H354"/><text x="209" y="54">64</text>
+<path class="dim" d="M68 117V293"/><text x="23" y="210">44</text>
+<path class="dim" d="M138 331H314"/><text x="188" y="363">44</text>
+<path class="dim" d="M390 125V285"/><text x="404" y="211">40</text>
+<text x="179" y="215" style="fill:white">Ø43.2</text>
+<text x="539" y="43" class="tag">2</text>
+<g transform="translate(759 335)">
+<rect x="-96" y="-3" width="192" height="5" fill="#637586"/>
+<path stroke="#7c98a8" stroke-width="15" d="M-37 -10V-295M37 -10V-295"/>
+<rect x="-36" y="-24" width="24" height="21" fill="#52809b"/><rect x="12" y="-24" width="24" height="21" fill="#52809b"/>
+<g class="rubber" transform="translate(0 -24)"><rect x="-65" y="-65" width="130" height="62" rx="11"/><rect x="-65" y="-130" width="130" height="65" rx="11"/><rect x="-65" y="-195" width="130" height="65" rx="11"/><rect x="-65" y="-260" width="130" height="65" rx="11"/></g>
+<rect x="-96" y="-162" width="192" height="72" class="stop"/><rect x="-94" y="-162" width="27" height="72" class="pad"/><rect x="67" y="-162" width="27" height="72" class="pad"/>
+<path class="dim" d="M118 -90V-1"/><path class="dim" d="M118 -162V-90"/>
+<text x="131" y="-39">30</text><text x="131" y="-119">24</text>
+<path class="aux" d="M-94 -165V-201M-67 -165V-201"/>
+<path class="go" d="M-155 -186H-94"/><path class="go" d="M-7 -186H-67"/>
+<text x="-89" y="-207">9</text>
+<text x="-55" y="37">64 × 60</text>
+</g>
+<path d="M24 390H1056" stroke="#a6b5c3" stroke-width="2"/>
+<text x="32" y="430" class="tag">3</text><text x="546" y="430" class="tag">4</text>
+<g transform="translate(260 523) scale(.82)">
+<use href="#block"/>
+<rect x="-192" y="-161" width="384" height="27" rx="4" fill="#93735d"/>
+<rect x="-40" y="-134" width="80" height="48" fill="#93735d" stroke="#593825" stroke-width="2"/>
+<path class="dim" d="M-157 -134V-86"/><text x="-202" y="-101">12</text>
+<path class="aux" d="M0 -144V190"/>
+<circle cx="-178" cy="148" r="30" class="rubber"/><circle cx="178" cy="148" r="30" class="rubber"/>
+<path class="dim" d="M-148 148H148"/><path class="go" d="M-178 111V19"/><path class="go" d="M178 111V19"/>
+</g>
+<text x="243" y="681">74</text>
+<g transform="translate(815 519)">
+<use href="#block"/>
+<circle cx="-134" cy="22" r="30" class="rubber"/><circle cx="134" cy="22" r="30" class="rubber"/>
+<path class="go" d="M-212 22H-169"/><path class="go" d="M212 22H169"/>
+<path d="M-102 34V151M102 34V151" class="aux"/>
+<path class="dim" d="M-102 138H102"/>
+</g><text x="776" y="689">50–55</text>
+<path d="M24 714H1056" stroke="#a6b5c3" stroke-width="2"/>
+<text x="32" y="762" class="tag">5</text>
+<rect x="198" y="753" width="684" height="90" rx="7" fill="#dee8ea"/>
+<path d="M260 735V861M820 735V861M540 731V867" fill="none" stroke="#183243" stroke-width="4"/>
+<rect x="514" y="722" width="52" height="24" rx="3" fill="#d33d35"/>
+<circle cx="216" cy="800" r="43" class="rubber"/><circle cx="864" cy="800" r="43" class="rubber"/>
+<path class="dim" d="M265 817H535"/><path class="dim" d="M545 817H815"/>
+<text x="364" y="793">≥ 35</text><text x="651" y="793">≥ 35</text>
+</svg>

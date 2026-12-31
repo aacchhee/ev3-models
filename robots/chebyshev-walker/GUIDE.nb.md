@@ -6,7 +6,7 @@
 
 ![45544](guide/cover.webp)
 
-🔴 ? · 151 trinn · [304 + 4](PARTS.md)
+🔴 ? · 151 trinn · [308 + 4](PARTS.md)
 
 Vår egen modell, kontrollert i CAD, ennå ikke bygd. Trinn 145 viser én mekanisme for seg.
 
@@ -20,13 +20,13 @@ Til distance.py trenger du en linjal på 500 mm og et kamera.
 
 Øynene på 2 peker framover. Den store motoren på B driver bakakslingen. Gyroen på 1 måler sidehelling.
 
-Prøv først uten last. I trinn 144 bærer de lave føttene rammen mens det andre paret svinger. Stopp hvis tærne subber.
+Prøv uten kopp. I 144 holder du ankelen og vipper på tåen. Ved klikk trykker du inn de to blå ankelpinnene og den grå kryssakselen på nytt. Hvis det skraper, sjekk at begge korte armer peker opp. Prøv for hånd før du kobler til B.
 
 Slå av før lading. Kontakten er under port 1–4. Hold kablene unna. Se 152–154 for å bytte batteripakke eller seks AA-batterier.
 
 ![λ](guide/145.webp)
 
-- For hver halve runde overtar det andre fotparet vekten. Se føttene passere under batteriet.
+- Flyttes vekten til det andre fotparet hver halve omdreining? Se tærne passere under batteriet.
 
 - Det siste hullet går 64 mm nesten rett. De svarte beina flytter banen ned til gulvet.
 
@@ -754,12 +754,15 @@ Tegnet av Brick Studio med deler fra LDraw.org (CC BY 2.0, 4.0) · P. L. Chebysh
 
 ## 85 / 151
 
-<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **6×** 2780
+<img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **4×** 6558
+
+<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
 
 ![85](guide/85.webp)
 
-1. Snu siden.
-2. Bruk hull 1, 3 og 5 nedenfra på begge grå skjøtestykker.
+1. Snu siden. Tell nedenfra på begge grå forlengelsene.
+2. Trykk en svart pinne i hull 1.
+3. Sett blå pinner i 3 og 5, lang ende først gjennom begge bjelkene.
 
 ## 86 / 151
 
@@ -785,16 +788,16 @@ Tegnet av Brick Studio med deler fra LDraw.org (CC BY 2.0, 4.0) · P. L. Chebysh
 
 ![88](guide/88.webp)
 
-1. Bruk hull 1 og 5 på 13L bjelken regnet fra hælen.
+1. Tell hull 2 og 6 på en 13L-bjelke fra hælen ytterst. Trykk dem på pinnene.
 
 ## 89 / 151
 
-<img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **4×** 6558
+<img src="../../studio/guides/own/parts/3673-71.webp" width="73" alt="3673"> **4×** 3673
 
 ![89](guide/89.webp)
 
-1. Tell hull 2, 3, 5 og 6 fra tåen.
-2. Sett inn kortendene fra innsiden.
+1. Tell fra den innerste tåen nå.
+2. Trykk glatte grå pinner i hull 2, 3, 4 og 5.
 
 ## 90 / 151
 
@@ -807,12 +810,14 @@ Tegnet av Brick Studio med deler fra LDraw.org (CC BY 2.0, 4.0) · P. L. Chebysh
 
 ## 91 / 151
 
-<img src="../../studio/guides/own/parts/41239-72.webp" width="73" alt="41239"> **1×** 41239 <img src="../../studio/guides/length-13.svg" width="25" alt="13">
+<img src="../../studio/guides/own/parts/32271-71.webp" width="73" alt="32271"> **1×** 32271
+
+<img src="../../studio/guides/own/parts/4519-71.webp" width="73" alt="4519"> **1×** 4519 <img src="../../studio/guides/length-3.svg" width="25" alt="3">
 
 ![91](guide/91.webp)
 
-1. Lukk sålen med den andre 13L bjelken.
-2. Trykk alle seks festene helt sammen.
+1. Trykk vinkelbjelken på hælpinnene med kort ende opp.
+2. Før en 3L-aksel gjennom krysset og sålen. Endene skal flukte.
 
 ## 92 / 151
 
@@ -829,16 +834,16 @@ Tegnet av Brick Studio med deler fra LDraw.org (CC BY 2.0, 4.0) · P. L. Chebysh
 
 ![93](guide/93.webp)
 
-1. Bruk hull 1 og 5 på 13L bjelken regnet fra hælen.
+1. Tell hull 2 og 6 på en 13L-bjelke fra hælen ytterst. Trykk dem på pinnene.
 
 ## 94 / 151
 
-<img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **4×** 6558
+<img src="../../studio/guides/own/parts/3673-71.webp" width="73" alt="3673"> **4×** 3673
 
 ![94](guide/94.webp)
 
-1. Tell hull 2, 3, 5 og 6 fra tåen.
-2. Sett inn kortendene fra innsiden.
+1. Tell fra den innerste tåen nå.
+2. Trykk glatte grå pinner i hull 2, 3, 4 og 5.
 
 ## 95 / 151
 
@@ -851,12 +856,14 @@ Tegnet av Brick Studio med deler fra LDraw.org (CC BY 2.0, 4.0) · P. L. Chebysh
 
 ## 96 / 151
 
-<img src="../../studio/guides/own/parts/41239-72.webp" width="73" alt="41239"> **1×** 41239 <img src="../../studio/guides/length-13.svg" width="25" alt="13">
+<img src="../../studio/guides/own/parts/32271-71.webp" width="73" alt="32271"> **1×** 32271
+
+<img src="../../studio/guides/own/parts/4519-71.webp" width="73" alt="4519"> **1×** 4519 <img src="../../studio/guides/length-3.svg" width="25" alt="3">
 
 ![96](guide/96.webp)
 
-1. Lukk sålen med den andre 13L bjelken.
-2. Trykk alle seks festene helt sammen.
+1. Trykk vinkelbjelken på hælpinnene med kort ende opp.
+2. Før en 3L-aksel gjennom krysset og sålen. Endene skal flukte.
 3. Be noen holde de tre akslene i ro i motsatt ende når du setter på siden.
 
 ## 97 / 151
@@ -1149,12 +1156,15 @@ Tegnet av Brick Studio med deler fra LDraw.org (CC BY 2.0, 4.0) · P. L. Chebysh
 
 ## 130 / 151
 
-<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **6×** 2780
+<img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **4×** 6558
+
+<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
 
 ![130](guide/130.webp)
 
-1. Snu siden.
-2. Bruk hull 1, 3 og 5 nedenfra på begge grå skjøtestykker.
+1. Snu siden. Tell nedenfra på begge grå forlengelsene.
+2. Trykk en svart pinne i hull 1.
+3. Sett blå pinner i 3 og 5, lang ende først gjennom begge bjelkene.
 
 ## 131 / 151
 
@@ -1180,16 +1190,16 @@ Tegnet av Brick Studio med deler fra LDraw.org (CC BY 2.0, 4.0) · P. L. Chebysh
 
 ![133](guide/133.webp)
 
-1. Bruk hull 1 og 5 på 13L bjelken regnet fra hælen.
+1. Tell hull 2 og 6 på en 13L-bjelke fra hælen ytterst. Trykk dem på pinnene.
 
 ## 134 / 151
 
-<img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **4×** 6558
+<img src="../../studio/guides/own/parts/3673-71.webp" width="73" alt="3673"> **4×** 3673
 
 ![134](guide/134.webp)
 
-1. Tell hull 2, 3, 5 og 6 fra tåen.
-2. Sett inn kortendene fra innsiden.
+1. Tell fra den innerste tåen nå.
+2. Trykk glatte grå pinner i hull 2, 3, 4 og 5.
 
 ## 135 / 151
 
@@ -1202,12 +1212,14 @@ Tegnet av Brick Studio med deler fra LDraw.org (CC BY 2.0, 4.0) · P. L. Chebysh
 
 ## 136 / 151
 
-<img src="../../studio/guides/own/parts/41239-72.webp" width="73" alt="41239"> **1×** 41239 <img src="../../studio/guides/length-13.svg" width="25" alt="13">
+<img src="../../studio/guides/own/parts/32271-71.webp" width="73" alt="32271"> **1×** 32271
+
+<img src="../../studio/guides/own/parts/4519-71.webp" width="73" alt="4519"> **1×** 4519 <img src="../../studio/guides/length-3.svg" width="25" alt="3">
 
 ![136](guide/136.webp)
 
-1. Lukk sålen med den andre 13L bjelken.
-2. Trykk alle seks festene helt sammen.
+1. Trykk vinkelbjelken på hælpinnene med kort ende opp.
+2. Før en 3L-aksel gjennom krysset og sålen. Endene skal flukte.
 
 ## 137 / 151
 
@@ -1224,16 +1236,16 @@ Tegnet av Brick Studio med deler fra LDraw.org (CC BY 2.0, 4.0) · P. L. Chebysh
 
 ![138](guide/138.webp)
 
-1. Bruk hull 1 og 5 på 13L bjelken regnet fra hælen.
+1. Tell hull 2 og 6 på en 13L-bjelke fra hælen ytterst. Trykk dem på pinnene.
 
 ## 139 / 151
 
-<img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **4×** 6558
+<img src="../../studio/guides/own/parts/3673-71.webp" width="73" alt="3673"> **4×** 3673
 
 ![139](guide/139.webp)
 
-1. Tell hull 2, 3, 5 og 6 fra tåen.
-2. Sett inn kortendene fra innsiden.
+1. Tell fra den innerste tåen nå.
+2. Trykk glatte grå pinner i hull 2, 3, 4 og 5.
 
 ## 140 / 151
 
@@ -1246,12 +1258,14 @@ Tegnet av Brick Studio med deler fra LDraw.org (CC BY 2.0, 4.0) · P. L. Chebysh
 
 ## 141 / 151
 
-<img src="../../studio/guides/own/parts/41239-72.webp" width="73" alt="41239"> **1×** 41239 <img src="../../studio/guides/length-13.svg" width="25" alt="13">
+<img src="../../studio/guides/own/parts/32271-71.webp" width="73" alt="32271"> **1×** 32271
+
+<img src="../../studio/guides/own/parts/4519-71.webp" width="73" alt="4519"> **1×** 4519 <img src="../../studio/guides/length-3.svg" width="25" alt="3">
 
 ![141](guide/141.webp)
 
-1. Lukk sålen med den andre 13L bjelken.
-2. Trykk alle seks festene helt sammen.
+1. Trykk vinkelbjelken på hælpinnene med kort ende opp.
+2. Før en 3L-aksel gjennom krysset og sålen. Endene skal flukte.
 3. Be noen holde de tre akslene i ro i motsatt ende når du setter på siden.
 
 ## 142 / 151
@@ -1275,9 +1289,9 @@ Tegnet av Brick Studio med deler fra LDraw.org (CC BY 2.0, 4.0) · P. L. Chebysh
 
 ![144](guide/144.webp)
 
-1. Slå av. Sjekk at kabelen sitter fast. Drei én runde for hånd med støtte og så én med full vekt.
-2. Sjekk begge skift. Føttene må gå klar av hverandre og EV3.
-3. Stopp hvis et bein vrir seg, en bøssing flytter seg eller en fot hekter.
+1. Strøm av. Sjekk kabelen. Drei for hånd én runde i lufta, så på gulvet.
+2. Se begge skiftene. Føttene må gå klar av hverandre og EV3.
+3. Ved vridning eller stopp, sett pinnene og tverrakselen inn igjen.
 
 ## 145 / 151
 
@@ -1329,9 +1343,9 @@ Tegnet av Brick Studio med deler fra LDraw.org (CC BY 2.0, 4.0) · P. L. Chebysh
 
 ![151](guide/151.webp)
 
-1. Last ned distance.py fra Modellfiler nederst på siden. Velg Åpne kode i Brick Studio.
-2. Øynene peker framover. Sjekk retningen med beina løftet.
-3. Trykk og slipp høyre pil (peker ned). Hold hendene unna. Rød stopper.
+1. Kjør distance.py på flatt, fritt gulv uten kopp.
+2. Hendene unna. Trykk venstre (opp) for en kvart runde.
+3. Bakover eller fast? Trykk rødt. Ikke start igjen. Bare ved framgang går du til nullstilling i Prosjekter.
 
 [Meld fra om et problem](https://github.com/aacchhee/ev3-models/issues/new?title=Chebyshev-Walker)
 
@@ -1366,7 +1380,7 @@ Tegnet av Brick Studio med deler fra LDraw.org (CC BY 2.0, 4.0) · P. L. Chebysh
 
 Last ned distance.py fra Modellfiler nederst på siden. Velg Åpne kode i Brick Studio.
 
-Legg en 500 mm linjal ved siden av. Trykk og slipp høyre. Film to turer uten støtte med tre runder hver. Se etter glidning mens det andre paret er oppe. Skill det fra kort gnissing ved skiftet.
+Bare hvis øynene gikk framover, slå av og trekk ut B. Løft føttene. Sett begge sveivene ved skjermen bakover og de to andre mot øynene. Koble til B. På gulvet starter du distance.py på nytt og trykker høyre. Film to frie turer ved en 500 mm linjal.
 
 Sjekk seks skift og minst 300 mm målt ved samme rammepinne hver gang. Ideelt 384 mm. Gjenta 144 med friksjonsteip og ta den av hvis en fot hekter. Del veien på tre for stride_mm.
 

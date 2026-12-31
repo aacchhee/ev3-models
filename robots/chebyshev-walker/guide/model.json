@@ -36,10 +36,10 @@
       "Die Augen an 2 zeigen nach vorn. Der große Motor an B treibt die hintere Achse an. Gyro 1 misst die seitliche Neigung."
     ],
     [
-      "Try the unloaded walk first. In step 144 the low feet carry the frame while the opposite pair swings. Stop if the toes scrape.",
-      "Prøv først uten last. I trinn 144 bærer de lave føttene rammen mens det andre paret svinger. Stopp hvis tærne subber.",
-      "Начните без груза. На шаге 144 одна пара стоп держит раму, пока другая движется. Остановитесь, если носки цепляются.",
-      "Teste zuerst ohne Last. In Schritt 144 trägt ein Fußpaar das Gestell, während das andere schwingt. Stoppe bei schleifenden Spitzen."
+      "Try without the cup. In 144 hold each ankle and rock the toe. If it clicks, seat both blue ankle pins and the grey cross axle again. If it scrapes, check that both short arms point up. Repeat by hand before plugging in B.",
+      "Prøv uten kopp. I 144 holder du ankelen og vipper på tåen. Ved klikk trykker du inn de to blå ankelpinnene og den grå kryssakselen på nytt. Hvis det skraper, sjekk at begge korte armer peker opp. Prøv for hånd før du kobler til B.",
+      "Начните без стаканчика. В шаге 144 придержите лодыжку и покачайте носок. Если он щёлкает, прижмите оба синих штифта лодыжки и серую ось. Если задевает, проверьте, что короткие плечи смотрят вверх. До подключения B повторите проверку вручную.",
+      "Versuche es ohne Becher. Halte in Schritt 144 den Knöchel und wackle an der Spitze. Bei einem Klicken drücke die beiden blauen Stifte und die graue Kreuzachse nach. Prüfe bei Schleifen, ob die kurzen Arme nach oben zeigen. Teste von Hand, bevor du B anschließt."
     ],
     [
       "Switch off before charging. The socket is below ports 1–4. Hold the loops clear. To swap the pack or six AA cells see 152–154.",
@@ -844,12 +844,12 @@
     },
     {
       "text": [
-        "Turn the side over.\nUse holes 1, 3 and 5 from the bottom on both grey extensions.",
-        "Snu siden.\nBruk hull 1, 3 og 5 nedenfra på begge grå skjøtestykker.",
-        "Переверните боковину.\nНа серых балках используйте отверстия 1, 3 и 5 снизу.",
-        "Drehe die Seite um.\nNimm an beiden grauen Balken von unten Loch 1, 3 und 5."
+        "Turn the side over. Count up from the bottom on both grey extensions.\nPush a black pin into hole 1.\nFit blue pins in 3 and 5, long ends first through both beams.",
+        "Snu siden. Tell nedenfra på begge grå forlengelsene.\nTrykk en svart pinne i hull 1.\nSett blå pinner i 3 og 5, lang ende først gjennom begge bjelkene.",
+        "Переверните боковину. Считайте снизу на обеих серых балках.\nВставьте чёрный штифт в отверстие 1.\nВ отверстия 3 и 5 вставьте синие штифты длинным концом через обе балки.",
+        "Wende die Seite. Zähle an beiden grauen Verlängerungen von unten.\nStecke einen schwarzen Stift in Loch 1.\nDrücke blaue Stifte in 3 und 5, langes Ende zuerst durch beide Balken."
       ],
-      "parts": "2780-0:6"
+      "parts": "6558-1:4 2780-0:2"
     },
     {
       "text": [
@@ -871,21 +871,21 @@
     },
     {
       "text": [
-        "Fit holes 1 and 5 of a 13L beam, counting from the heel.",
-        "Bruk hull 1 og 5 på 13L bjelken regnet fra hælen.",
-        "Используйте отверстия 1 и 5 балки 13L от пятки.",
-        "Nimm Loch 1 und 5 des 13L Balkens von der Ferse aus."
+        "From the outer heel count holes 2 and 6 of a 13L beam. Press them onto the pins.",
+        "Tell hull 2 og 6 på en 13L-bjelke fra hælen ytterst. Trykk dem på pinnene.",
+        "От внешней пятки отсчитайте отверстия 2 и 6 на балке 13L. Наденьте их на штифты.",
+        "Zähle am 13L-Balken von der äußeren Ferse ab Loch 2 und 6. Drücke sie auf die Stifte."
       ],
       "parts": "41239-72:1"
     },
     {
       "text": [
-        "From the toe count holes 2, 3, 5 and 6.\nInsert short ends from inside.",
-        "Tell hull 2, 3, 5 og 6 fra tåen.\nSett inn kortendene fra innsiden.",
-        "От носка отсчитайте отверстия 2, 3, 5 и 6.\nВставьте короткие концы с внутренней стороны.",
-        "Zähle von der Spitze Loch 2, 3, 5 und 6.\nStecke von innen die kurzen Enden ein."
+        "Count from the inner toe this time.\nPush smooth grey pins into holes 2, 3, 4 and 5.",
+        "Tell fra den innerste tåen nå.\nTrykk glatte grå pinner i hull 2, 3, 4 og 5.",
+        "Теперь считайте от внутреннего носка.\nВставьте гладкие серые штифты в отверстия 2, 3, 4 и 5.",
+        "Zähle diesmal von der inneren Spitze.\nStecke glatte graue Stifte in die Löcher 2, 3, 4 und 5."
       ],
-      "parts": "6558-1:4"
+      "parts": "3673-71:4"
     },
     {
       "text": [
@@ -898,12 +898,12 @@
     },
     {
       "text": [
-        "Close the sole with the other 13L beam.\nPress all six joins flat.",
-        "Lukk sålen med den andre 13L bjelken.\nTrykk alle seks festene helt sammen.",
-        "Закройте подошву второй балкой 13L.\nПлотно прижмите все шесть соединений.",
-        "Schließe die Sohle mit dem zweiten 13L Balken.\nDrücke alle sechs Stellen fest zusammen."
+        "Fit the bent beam over both heel pins, short end up.\nPass a 3L axle through the cross and sole, ends flush.",
+        "Trykk vinkelbjelken på hælpinnene med kort ende opp.\nFør en 3L-aksel gjennom krysset og sålen. Endene skal flukte.",
+        "Наденьте угловую балку на штифты пятки коротким плечом вверх.\nВставьте ось 3L через крест в подошву заподлицо.",
+        "Setze den Winkelbalken auf die Fersenstifte, kurzes Ende nach oben.\nSchiebe die 3L-Achse bündig durch Kreuz und Sohle."
       ],
-      "parts": "41239-72:1"
+      "parts": "32271-71:1 4519-71:1"
     },
     {
       "text": [
@@ -916,21 +916,21 @@
     },
     {
       "text": [
-        "Fit holes 1 and 5 of a 13L beam, counting from the heel.",
-        "Bruk hull 1 og 5 på 13L bjelken regnet fra hælen.",
-        "Используйте отверстия 1 и 5 балки 13L от пятки.",
-        "Nimm Loch 1 und 5 des 13L Balkens von der Ferse aus."
+        "From the outer heel count holes 2 and 6 of a 13L beam. Press them onto the pins.",
+        "Tell hull 2 og 6 på en 13L-bjelke fra hælen ytterst. Trykk dem på pinnene.",
+        "От внешней пятки отсчитайте отверстия 2 и 6 на балке 13L. Наденьте их на штифты.",
+        "Zähle am 13L-Balken von der äußeren Ferse ab Loch 2 und 6. Drücke sie auf die Stifte."
       ],
       "parts": "41239-72:1"
     },
     {
       "text": [
-        "From the toe count holes 2, 3, 5 and 6.\nInsert short ends from inside.",
-        "Tell hull 2, 3, 5 og 6 fra tåen.\nSett inn kortendene fra innsiden.",
-        "От носка отсчитайте отверстия 2, 3, 5 и 6.\nВставьте короткие концы с внутренней стороны.",
-        "Zähle von der Spitze Loch 2, 3, 5 und 6.\nStecke von innen die kurzen Enden ein."
+        "Count from the inner toe this time.\nPush smooth grey pins into holes 2, 3, 4 and 5.",
+        "Tell fra den innerste tåen nå.\nTrykk glatte grå pinner i hull 2, 3, 4 og 5.",
+        "Теперь считайте от внутреннего носка.\nВставьте гладкие серые штифты в отверстия 2, 3, 4 и 5.",
+        "Zähle diesmal von der inneren Spitze.\nStecke glatte graue Stifte in die Löcher 2, 3, 4 und 5."
       ],
-      "parts": "6558-1:4"
+      "parts": "3673-71:4"
     },
     {
       "text": [
@@ -943,12 +943,12 @@
     },
     {
       "text": [
-        "Close the sole with the other 13L beam.\nPress all six joins flat.\nAsk a helper to hold the far ends of all three shafts steady for the join.",
-        "Lukk sålen med den andre 13L bjelken.\nTrykk alle seks festene helt sammen.\nBe noen holde de tre akslene i ro i motsatt ende når du setter på siden.",
-        "Закройте подошву второй балкой 13L.\nПлотно прижмите все шесть соединений.\nПопросите помощника придержать дальние концы трёх осей при установке боковины.",
-        "Schließe die Sohle mit dem zweiten 13L Balken.\nDrücke alle sechs Stellen fest zusammen.\nBitte jemanden, die drei Achsen beim Ansetzen am anderen Ende festzuhalten."
+        "Fit the bent beam over both heel pins, short end up.\nPass a 3L axle through the cross and sole, ends flush.\nAsk a helper to hold the far ends of all three shafts steady for the join.",
+        "Trykk vinkelbjelken på hælpinnene med kort ende opp.\nFør en 3L-aksel gjennom krysset og sålen. Endene skal flukte.\nBe noen holde de tre akslene i ro i motsatt ende når du setter på siden.",
+        "Наденьте угловую балку на штифты пятки коротким плечом вверх.\nВставьте ось 3L через крест в подошву заподлицо.\nПопросите помощника придержать дальние концы трёх осей при установке боковины.",
+        "Setze den Winkelbalken auf die Fersenstifte, kurzes Ende nach oben.\nSchiebe die 3L-Achse bündig durch Kreuz und Sohle.\nBitte jemanden, die drei Achsen beim Ansetzen am anderen Ende festzuhalten."
       ],
-      "parts": "41239-72:1"
+      "parts": "32271-71:1 4519-71:1"
     },
     {
       "text": [
@@ -1249,12 +1249,12 @@
     },
     {
       "text": [
-        "Turn the side over.\nUse holes 1, 3 and 5 from the bottom on both grey extensions.",
-        "Snu siden.\nBruk hull 1, 3 og 5 nedenfra på begge grå skjøtestykker.",
-        "Переверните боковину.\nНа серых балках используйте отверстия 1, 3 и 5 снизу.",
-        "Drehe die Seite um.\nNimm an beiden grauen Balken von unten Loch 1, 3 und 5."
+        "Turn the side over. Count up from the bottom on both grey extensions.\nPush a black pin into hole 1.\nFit blue pins in 3 and 5, long ends first through both beams.",
+        "Snu siden. Tell nedenfra på begge grå forlengelsene.\nTrykk en svart pinne i hull 1.\nSett blå pinner i 3 og 5, lang ende først gjennom begge bjelkene.",
+        "Переверните боковину. Считайте снизу на обеих серых балках.\nВставьте чёрный штифт в отверстие 1.\nВ отверстия 3 и 5 вставьте синие штифты длинным концом через обе балки.",
+        "Wende die Seite. Zähle an beiden grauen Verlängerungen von unten.\nStecke einen schwarzen Stift in Loch 1.\nDrücke blaue Stifte in 3 und 5, langes Ende zuerst durch beide Balken."
       ],
-      "parts": "2780-0:6"
+      "parts": "6558-1:4 2780-0:2"
     },
     {
       "text": [
@@ -1276,21 +1276,21 @@
     },
     {
       "text": [
-        "Fit holes 1 and 5 of a 13L beam, counting from the heel.",
-        "Bruk hull 1 og 5 på 13L bjelken regnet fra hælen.",
-        "Используйте отверстия 1 и 5 балки 13L от пятки.",
-        "Nimm Loch 1 und 5 des 13L Balkens von der Ferse aus."
+        "From the outer heel count holes 2 and 6 of a 13L beam. Press them onto the pins.",
+        "Tell hull 2 og 6 på en 13L-bjelke fra hælen ytterst. Trykk dem på pinnene.",
+        "От внешней пятки отсчитайте отверстия 2 и 6 на балке 13L. Наденьте их на штифты.",
+        "Zähle am 13L-Balken von der äußeren Ferse ab Loch 2 und 6. Drücke sie auf die Stifte."
       ],
       "parts": "41239-72:1"
     },
     {
       "text": [
-        "From the toe count holes 2, 3, 5 and 6.\nInsert short ends from inside.",
-        "Tell hull 2, 3, 5 og 6 fra tåen.\nSett inn kortendene fra innsiden.",
-        "От носка отсчитайте отверстия 2, 3, 5 и 6.\nВставьте короткие концы с внутренней стороны.",
-        "Zähle von der Spitze Loch 2, 3, 5 und 6.\nStecke von innen die kurzen Enden ein."
+        "Count from the inner toe this time.\nPush smooth grey pins into holes 2, 3, 4 and 5.",
+        "Tell fra den innerste tåen nå.\nTrykk glatte grå pinner i hull 2, 3, 4 og 5.",
+        "Теперь считайте от внутреннего носка.\nВставьте гладкие серые штифты в отверстия 2, 3, 4 и 5.",
+        "Zähle diesmal von der inneren Spitze.\nStecke glatte graue Stifte in die Löcher 2, 3, 4 und 5."
       ],
-      "parts": "6558-1:4"
+      "parts": "3673-71:4"
     },
     {
       "text": [
@@ -1303,12 +1303,12 @@
     },
     {
       "text": [
-        "Close the sole with the other 13L beam.\nPress all six joins flat.",
-        "Lukk sålen med den andre 13L bjelken.\nTrykk alle seks festene helt sammen.",
-        "Закройте подошву второй балкой 13L.\nПлотно прижмите все шесть соединений.",
-        "Schließe die Sohle mit dem zweiten 13L Balken.\nDrücke alle sechs Stellen fest zusammen."
+        "Fit the bent beam over both heel pins, short end up.\nPass a 3L axle through the cross and sole, ends flush.",
+        "Trykk vinkelbjelken på hælpinnene med kort ende opp.\nFør en 3L-aksel gjennom krysset og sålen. Endene skal flukte.",
+        "Наденьте угловую балку на штифты пятки коротким плечом вверх.\nВставьте ось 3L через крест в подошву заподлицо.",
+        "Setze den Winkelbalken auf die Fersenstifte, kurzes Ende nach oben.\nSchiebe die 3L-Achse bündig durch Kreuz und Sohle."
       ],
-      "parts": "41239-72:1"
+      "parts": "32271-71:1 4519-71:1"
     },
     {
       "text": [
@@ -1321,21 +1321,21 @@
     },
     {
       "text": [
-        "Fit holes 1 and 5 of a 13L beam, counting from the heel.",
-        "Bruk hull 1 og 5 på 13L bjelken regnet fra hælen.",
-        "Используйте отверстия 1 и 5 балки 13L от пятки.",
-        "Nimm Loch 1 und 5 des 13L Balkens von der Ferse aus."
+        "From the outer heel count holes 2 and 6 of a 13L beam. Press them onto the pins.",
+        "Tell hull 2 og 6 på en 13L-bjelke fra hælen ytterst. Trykk dem på pinnene.",
+        "От внешней пятки отсчитайте отверстия 2 и 6 на балке 13L. Наденьте их на штифты.",
+        "Zähle am 13L-Balken von der äußeren Ferse ab Loch 2 und 6. Drücke sie auf die Stifte."
       ],
       "parts": "41239-72:1"
     },
     {
       "text": [
-        "From the toe count holes 2, 3, 5 and 6.\nInsert short ends from inside.",
-        "Tell hull 2, 3, 5 og 6 fra tåen.\nSett inn kortendene fra innsiden.",
-        "От носка отсчитайте отверстия 2, 3, 5 и 6.\nВставьте короткие концы с внутренней стороны.",
-        "Zähle von der Spitze Loch 2, 3, 5 und 6.\nStecke von innen die kurzen Enden ein."
+        "Count from the inner toe this time.\nPush smooth grey pins into holes 2, 3, 4 and 5.",
+        "Tell fra den innerste tåen nå.\nTrykk glatte grå pinner i hull 2, 3, 4 og 5.",
+        "Теперь считайте от внутреннего носка.\nВставьте гладкие серые штифты в отверстия 2, 3, 4 и 5.",
+        "Zähle diesmal von der inneren Spitze.\nStecke glatte graue Stifte in die Löcher 2, 3, 4 und 5."
       ],
-      "parts": "6558-1:4"
+      "parts": "3673-71:4"
     },
     {
       "text": [
@@ -1348,12 +1348,12 @@
     },
     {
       "text": [
-        "Close the sole with the other 13L beam.\nPress all six joins flat.\nAsk a helper to hold the far ends of all three shafts steady for the join.",
-        "Lukk sålen med den andre 13L bjelken.\nTrykk alle seks festene helt sammen.\nBe noen holde de tre akslene i ro i motsatt ende når du setter på siden.",
-        "Закройте подошву второй балкой 13L.\nПлотно прижмите все шесть соединений.\nПопросите помощника придержать дальние концы трёх осей при установке боковины.",
-        "Schließe die Sohle mit dem zweiten 13L Balken.\nDrücke alle sechs Stellen fest zusammen.\nBitte jemanden, die drei Achsen beim Ansetzen am anderen Ende festzuhalten."
+        "Fit the bent beam over both heel pins, short end up.\nPass a 3L axle through the cross and sole, ends flush.\nAsk a helper to hold the far ends of all three shafts steady for the join.",
+        "Trykk vinkelbjelken på hælpinnene med kort ende opp.\nFør en 3L-aksel gjennom krysset og sålen. Endene skal flukte.\nBe noen holde de tre akslene i ro i motsatt ende når du setter på siden.",
+        "Наденьте угловую балку на штифты пятки коротким плечом вверх.\nВставьте ось 3L через крест в подошву заподлицо.\nПопросите помощника придержать дальние концы трёх осей при установке боковины.",
+        "Setze den Winkelbalken auf die Fersenstifte, kurzes Ende nach oben.\nSchiebe die 3L-Achse bündig durch Kreuz und Sohle.\nBitte jemanden, die drei Achsen beim Ansetzen am anderen Ende festzuhalten."
       ],
-      "parts": "41239-72:1"
+      "parts": "32271-71:1 4519-71:1"
     },
     {
       "text": [
@@ -1375,10 +1375,10 @@
     },
     {
       "text": [
-        "Power off. Check the lead is secure. Turn one full cycle by hand, first supported and then under load.\nCheck both exchanges. The feet must clear each other and the EV3.\nStop if a post twists, a bush moves or a foot catches.",
-        "Slå av. Sjekk at kabelen sitter fast. Drei én runde for hånd med støtte og så én med full vekt.\nSjekk begge skift. Føttene må gå klar av hverandre og EV3.\nStopp hvis et bein vrir seg, en bøssing flytter seg eller en fot hekter.",
-        "Выключите питание. Проверьте крепление провода. Проверните вручную на весу и под нагрузкой по полному обороту.\nПроверьте обе смены опоры. Стопы не задевают друг друга и EV3.\nОстановитесь при скручивании стойки, сдвиге втулки или зацепе стопы.",
-        "Strom aus. Prüfe den festen Sitz des Kabels. Drehe von Hand je eine Runde, erst abgestützt, dann unter Last.\nPrüfe beide Wechsel. Die Füße müssen aneinander und am EV3 vorbeikommen.\nStopp, wenn sich eine Stütze verdreht, eine Buchse rutscht oder ein Fuß hakt."
+        "Power off. Check the lead. Turn by hand once in the air, then on the floor.\nWatch both exchanges. Feet must clear each other and the EV3.\nIf they catch or twist, reseat the pins and cross axle.",
+        "Strøm av. Sjekk kabelen. Drei for hånd én runde i lufta, så på gulvet.\nSe begge skiftene. Føttene må gå klar av hverandre og EV3.\nVed vridning eller stopp, sett pinnene og tverrakselen inn igjen.",
+        "Отключи питание. Проверь кабель. Вручную сделай оборот на весу, потом на полу.\nПроверь обе смены опоры. Стопы не задевают друг друга и EV3.\nЕсли цепляются или разворачиваются, вставь штифты и поперечную ось заново.",
+        "Strom aus. Prüfe das Kabel. Dreh von Hand einmal angehoben und einmal am Boden.\nPrüfe beide Wechsel. Die Füße dürfen weder einander noch den EV3 berühren.\nBei Klemmen oder Verdrehen Stifte und Querachse neu einsetzen."
       ],
       "parts": ""
     },
@@ -1438,10 +1438,10 @@
     },
     {
       "text": [
-        "Download distance.py under Model files at the bottom of the page. In Brick Studio choose Open code.\nThe eyes face forward. Check direction with the feet lifted.\nPress and release Right (points down). Hands clear. Red stops.",
-        "Last ned distance.py fra Modellfiler nederst på siden. Velg Åpne kode i Brick Studio.\nØynene peker framover. Sjekk retningen med beina løftet.\nTrykk og slipp høyre pil (peker ned). Hold hendene unna. Rød stopper.",
-        "Скачайте distance.py из раздела «Файлы модели» внизу страницы. В Brick Studio выберите «Открыть код».\nГлаза смотрят вперёд. Проверьте направление на весу.\nНажмите и отпустите правую стрелку (смотрит вниз). Уберите руки. Стоп красной кнопкой.",
-        "Lade distance.py unten unter Modelldateien herunter. Wähle in Brick Studio „Code öffnen“.\nDie Augen zeigen nach vorn. Prüfe die Richtung mit angehobenen Füßen.\nDrücke Rechts (zeigt nach unten) und lass los. Hände weg. Rot stoppt."
+        "Run distance.py on a clear level floor without the cup.\nHands clear. Tap Left (up) for a quarter turn.\nBackwards or stuck? Press red. Do not restart. Only after forward travel, reset as in Projects.",
+        "Kjør distance.py på flatt, fritt gulv uten kopp.\nHendene unna. Trykk venstre (opp) for en kvart runde.\nBakover eller fast? Trykk rødt. Ikke start igjen. Bare ved framgang går du til nullstilling i Prosjekter.",
+        "Запусти distance.py на свободном ровном полу без стаканчика.\nУбери руки. Нажми влево (вверх) для четверти оборота.\nЗастрял или пошёл назад? Нажми красную кнопку. Не перезапускай. Только после движения вперёд переходи к настройке в проектах.",
+        "Starte distance.py auf ebenem, freiem Boden ohne Becher.\nHände weg. Drück links (oben) für eine Vierteldrehung.\nRückwärts oder fest? Drück Rot. Kein Neustart. Nur bei Vorwärtsfahrt weiter zum Zurücksetzen in den Projekten."
       ],
       "parts": ""
     },

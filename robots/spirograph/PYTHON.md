@@ -4,9 +4,9 @@ Download [clover.py](clover.py), [rosette.py](rosette.py), [orbit.py](orbit.py),
 
 Look from the large motor cables towards the paper. The higher left crank is A, the lower right crank D and the medium paper drive C. Edit LEFT, RIGHT and TABLE if you change ports. Keep one motor per port. A repeated letter displays “Stopped” before any motor gets power. The compiler requires one motor letter from A to D per role.
 
-1. Follow steps 60–64 with both crank pins one pitch forward from the crosses, parallel to the rails. Keep the pen out.
+1. Follow steps 62–63 and 80–84 with both crank pins one pitch forward from the crosses, parallel to the rails. Keep the pen out.
 2. Run one file. The screen shows the reduced numbers, in left, right, table order, and 420 line segments. Wait for “Ready? RIGHT”. Set the pen in the square without pushing down. Keep clear and press and release right. Hold centre during drawing to abort.
-3. Lift the pen when the motors stop. If the display says “Stopped”, unplug, check that the shafts and pen are free and reset the starting pose before another run. For a repeat, switch off and unplug, fit fresh centred paper and reset both pins parallel to the rails. Reject gaps, slipping paper or a closure error wider than one nib. A thick spot at the start or end can mean the pen sat too long.
+3. Lift the pen when the motors stop. If the display says “Stopped”, unplug, check that the shafts and pen are free and reset the starting pose before another run. For a repeat, switch off and unplug, fit fresh centred paper and reset both pins parallel to the rails. With power off, look for a break in the pencil line and check the mark under the card against the same gear tooth. Reject either shift. Replace the loose tape and repeat the free-turn check. Reject gaps, slipping paper or a closure error wider than one nib. A thick spot at the start or end can mean the pen sat too long.
 
 | File | Left | Right | Table |
 |---|---:|---:|---:|

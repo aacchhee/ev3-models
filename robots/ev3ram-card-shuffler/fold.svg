@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="279" viewBox="0 0 880 279">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="523" viewBox="0 0 880 523">
 <title>3a · mm</title>
-<rect width="880" height="279" fill="white"/>
+<rect width="880" height="523" fill="white"/>
 <g fill="#1b374d" font-family="sans-serif" font-size="19">
 <text x="16" y="29">3a · mm</text><text x="115" y="29">71 / 66</text><text x="360" y="29">35 / 29</text><text x="585" y="29">2 × 12</text>
 <path fill="#657786" d="M40 196H100V249H180V196H240V267H40Z M296 196H356V201H436V196H496V267H296Z"/>
@@ -11,4 +11,18 @@
 <path d="M546 52H839" stroke="#1661ac" stroke-width="9"/><path d="M641 190H623V62H674V190H656M734 190H716V62H777V190H759" stroke="#c06a21" stroke-width="5" fill="none"/>
 <path d="M580 197H842" stroke="#657786" stroke-width="10"/><path d="M622 193H641M656 193H675M715 193H734M759 193H778" stroke="#008152" stroke-width="4"/>
 <text x="537" y="121">≈ 18</text><text x="644" y="108">5</text><text x="741" y="108">6</text><text x="626" y="230">2</text><text x="761" y="230">2</text>
+<rect x="0" y="278" width="880" height="245" fill="#fff"/>
+<path d="M16 280H864" stroke="#bfd1db" stroke-width="2"/>
+<text x="16" y="311">3b · mm</text><text x="513" y="311">3c</text>
+<rect x="40" y="358" width="223" height="96" rx="2" fill="#fae1bf" stroke="#914411" stroke-width="2"/>
+<path d="M40 377H263" stroke="#914411" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="134" y="345">100</text><text x="274" y="373">3</text><text x="274" y="425">12</text>
+<path d="M391 458V348H421" stroke="#b95a10" stroke-width="8" fill="none"/>
+<path d="M397 370H418V391" stroke="#526575" fill="none" stroke-width="2"/>
+<path d="M323 467H454" stroke="#1661ac" stroke-width="4"/><path d="M476 467L452 456V478Z" fill="#1661ac"/>
+<path d="M575 341V432H790V341" stroke="#657786" fill="none" stroke-width="12"/>
+<rect x="559" y="432" width="247" height="24" fill="#fae1bf" stroke="#914411" stroke-width="2"/>
+<path d="M575 388V445H617M790 388V445H748" stroke="#008152" stroke-width="12" fill="none"/>
+<path d="M560 404H590M775 404H805M600 427V463M765 427V463" stroke="#14294d" stroke-width="3"/>
+<path d="M683 344V478" stroke="#1661ac" stroke-width="4"/><path d="M683 496L671 474H695Z" fill="#1661ac"/>
 </g></svg>
