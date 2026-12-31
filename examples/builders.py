@@ -204,7 +204,7 @@ def cases(demo):
                                  "Tilt the antlers and return to the starting angle", buttons=(2,))
     book = "https://robotsquare.com/books/ev3discovery/"
     yield "chebyshev-walker", demo(check_crank, "https://en.tcheb.ru/plantigrade-machine/",
-                                  "Check the crank with the feet clear", buttons=(3,))
+                                  "Set the walker on a clear level floor. Keep hands away", buttons=(3,))
     yield "chebyshev-wheelchair", demo(check_hands, "https://en.tcheb.ru/wheelchair/",
                                   "Hold the wheels clear for the hand test")
     yield "spirograph", demo(check_table_turn, "https://www.bartneck.de/2017/07/18/easy-lego-mindstorms-spirograph/",

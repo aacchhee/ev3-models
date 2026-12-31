@@ -380,7 +380,7 @@ WALKER_PORTS = {"crank": "B", "gyro": "1", "eyes": "2", "halt": "3"}
 
 
 class ChebyshevWalker(Mechanism):
-    """Move the suspended linkage slowly with the feet clear."""
+    """Make a short movement with the walker on a clear level floor."""
 
     @command
     def test_crank(self):

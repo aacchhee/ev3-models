@@ -6,7 +6,7 @@
 
 ![45544](guide/cover.webp)
 
-🔴 ? · 151 Schritte · [304 + 4](PARTS.md)
+🔴 ? · 151 Schritte · [308 + 4](PARTS.md)
 
 Unser eigener Entwurf, in CAD geprüft, noch nicht gebaut. Schritt 145 zeigt ein einzelnes Getriebe.
 
@@ -20,13 +20,13 @@ Für distance.py brauchst du ein 500-mm-Lineal und eine Kamera.
 
 Die Augen an 2 zeigen nach vorn. Der große Motor an B treibt die hintere Achse an. Gyro 1 misst die seitliche Neigung.
 
-Teste zuerst ohne Last. In Schritt 144 trägt ein Fußpaar das Gestell, während das andere schwingt. Stoppe bei schleifenden Spitzen.
+Versuche es ohne Becher. Halte in Schritt 144 den Knöchel und wackle an der Spitze. Bei einem Klicken drücke die beiden blauen Stifte und die graue Kreuzachse nach. Prüfe bei Schleifen, ob die kurzen Arme nach oben zeigen. Teste von Hand, bevor du B anschließt.
 
 Vor dem Laden ausschalten. Die Buchse liegt unter 1–4. Halte Kabel fern. Zum Wechseln von Akku oder sechs AA-Zellen siehe 152–154.
 
 ![λ](guide/145.webp)
 
-- Alle halbe Umdrehung übernimmt das andere Fußpaar die Last. Schau unter dem Akku zu.
+- Wechselt das Gewicht jede halbe Umdrehung auf das andere Fußpaar? Beobachte die Spitzen unter dem Akku.
 
 - Das letzte Loch läuft 64 mm fast gerade. Die schwarzen Beine übertragen diese Bahn auf den Boden.
 
@@ -754,12 +754,15 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · P. L. C
 
 ## 85 / 151
 
-<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **6×** 2780
+<img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **4×** 6558
+
+<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
 
 ![85](guide/85.webp)
 
-1. Drehe die Seite um.
-2. Nimm an beiden grauen Balken von unten Loch 1, 3 und 5.
+1. Wende die Seite. Zähle an beiden grauen Verlängerungen von unten.
+2. Stecke einen schwarzen Stift in Loch 1.
+3. Drücke blaue Stifte in 3 und 5, langes Ende zuerst durch beide Balken.
 
 ## 86 / 151
 
@@ -785,16 +788,16 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · P. L. C
 
 ![88](guide/88.webp)
 
-1. Nimm Loch 1 und 5 des 13L Balkens von der Ferse aus.
+1. Zähle am 13L-Balken von der äußeren Ferse ab Loch 2 und 6. Drücke sie auf die Stifte.
 
 ## 89 / 151
 
-<img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **4×** 6558
+<img src="../../studio/guides/own/parts/3673-71.webp" width="73" alt="3673"> **4×** 3673
 
 ![89](guide/89.webp)
 
-1. Zähle von der Spitze Loch 2, 3, 5 und 6.
-2. Stecke von innen die kurzen Enden ein.
+1. Zähle diesmal von der inneren Spitze.
+2. Stecke glatte graue Stifte in die Löcher 2, 3, 4 und 5.
 
 ## 90 / 151
 
@@ -807,12 +810,14 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · P. L. C
 
 ## 91 / 151
 
-<img src="../../studio/guides/own/parts/41239-72.webp" width="73" alt="41239"> **1×** 41239 <img src="../../studio/guides/length-13.svg" width="25" alt="13">
+<img src="../../studio/guides/own/parts/32271-71.webp" width="73" alt="32271"> **1×** 32271
+
+<img src="../../studio/guides/own/parts/4519-71.webp" width="73" alt="4519"> **1×** 4519 <img src="../../studio/guides/length-3.svg" width="25" alt="3">
 
 ![91](guide/91.webp)
 
-1. Schließe die Sohle mit dem zweiten 13L Balken.
-2. Drücke alle sechs Stellen fest zusammen.
+1. Setze den Winkelbalken auf die Fersenstifte, kurzes Ende nach oben.
+2. Schiebe die 3L-Achse bündig durch Kreuz und Sohle.
 
 ## 92 / 151
 
@@ -829,16 +834,16 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · P. L. C
 
 ![93](guide/93.webp)
 
-1. Nimm Loch 1 und 5 des 13L Balkens von der Ferse aus.
+1. Zähle am 13L-Balken von der äußeren Ferse ab Loch 2 und 6. Drücke sie auf die Stifte.
 
 ## 94 / 151
 
-<img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **4×** 6558
+<img src="../../studio/guides/own/parts/3673-71.webp" width="73" alt="3673"> **4×** 3673
 
 ![94](guide/94.webp)
 
-1. Zähle von der Spitze Loch 2, 3, 5 und 6.
-2. Stecke von innen die kurzen Enden ein.
+1. Zähle diesmal von der inneren Spitze.
+2. Stecke glatte graue Stifte in die Löcher 2, 3, 4 und 5.
 
 ## 95 / 151
 
@@ -851,12 +856,14 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · P. L. C
 
 ## 96 / 151
 
-<img src="../../studio/guides/own/parts/41239-72.webp" width="73" alt="41239"> **1×** 41239 <img src="../../studio/guides/length-13.svg" width="25" alt="13">
+<img src="../../studio/guides/own/parts/32271-71.webp" width="73" alt="32271"> **1×** 32271
+
+<img src="../../studio/guides/own/parts/4519-71.webp" width="73" alt="4519"> **1×** 4519 <img src="../../studio/guides/length-3.svg" width="25" alt="3">
 
 ![96](guide/96.webp)
 
-1. Schließe die Sohle mit dem zweiten 13L Balken.
-2. Drücke alle sechs Stellen fest zusammen.
+1. Setze den Winkelbalken auf die Fersenstifte, kurzes Ende nach oben.
+2. Schiebe die 3L-Achse bündig durch Kreuz und Sohle.
 3. Bitte jemanden, die drei Achsen beim Ansetzen am anderen Ende festzuhalten.
 
 ## 97 / 151
@@ -1149,12 +1156,15 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · P. L. C
 
 ## 130 / 151
 
-<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **6×** 2780
+<img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **4×** 6558
+
+<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
 
 ![130](guide/130.webp)
 
-1. Drehe die Seite um.
-2. Nimm an beiden grauen Balken von unten Loch 1, 3 und 5.
+1. Wende die Seite. Zähle an beiden grauen Verlängerungen von unten.
+2. Stecke einen schwarzen Stift in Loch 1.
+3. Drücke blaue Stifte in 3 und 5, langes Ende zuerst durch beide Balken.
 
 ## 131 / 151
 
@@ -1180,16 +1190,16 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · P. L. C
 
 ![133](guide/133.webp)
 
-1. Nimm Loch 1 und 5 des 13L Balkens von der Ferse aus.
+1. Zähle am 13L-Balken von der äußeren Ferse ab Loch 2 und 6. Drücke sie auf die Stifte.
 
 ## 134 / 151
 
-<img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **4×** 6558
+<img src="../../studio/guides/own/parts/3673-71.webp" width="73" alt="3673"> **4×** 3673
 
 ![134](guide/134.webp)
 
-1. Zähle von der Spitze Loch 2, 3, 5 und 6.
-2. Stecke von innen die kurzen Enden ein.
+1. Zähle diesmal von der inneren Spitze.
+2. Stecke glatte graue Stifte in die Löcher 2, 3, 4 und 5.
 
 ## 135 / 151
 
@@ -1202,12 +1212,14 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · P. L. C
 
 ## 136 / 151
 
-<img src="../../studio/guides/own/parts/41239-72.webp" width="73" alt="41239"> **1×** 41239 <img src="../../studio/guides/length-13.svg" width="25" alt="13">
+<img src="../../studio/guides/own/parts/32271-71.webp" width="73" alt="32271"> **1×** 32271
+
+<img src="../../studio/guides/own/parts/4519-71.webp" width="73" alt="4519"> **1×** 4519 <img src="../../studio/guides/length-3.svg" width="25" alt="3">
 
 ![136](guide/136.webp)
 
-1. Schließe die Sohle mit dem zweiten 13L Balken.
-2. Drücke alle sechs Stellen fest zusammen.
+1. Setze den Winkelbalken auf die Fersenstifte, kurzes Ende nach oben.
+2. Schiebe die 3L-Achse bündig durch Kreuz und Sohle.
 
 ## 137 / 151
 
@@ -1224,16 +1236,16 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · P. L. C
 
 ![138](guide/138.webp)
 
-1. Nimm Loch 1 und 5 des 13L Balkens von der Ferse aus.
+1. Zähle am 13L-Balken von der äußeren Ferse ab Loch 2 und 6. Drücke sie auf die Stifte.
 
 ## 139 / 151
 
-<img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **4×** 6558
+<img src="../../studio/guides/own/parts/3673-71.webp" width="73" alt="3673"> **4×** 3673
 
 ![139](guide/139.webp)
 
-1. Zähle von der Spitze Loch 2, 3, 5 und 6.
-2. Stecke von innen die kurzen Enden ein.
+1. Zähle diesmal von der inneren Spitze.
+2. Stecke glatte graue Stifte in die Löcher 2, 3, 4 und 5.
 
 ## 140 / 151
 
@@ -1246,12 +1258,14 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · P. L. C
 
 ## 141 / 151
 
-<img src="../../studio/guides/own/parts/41239-72.webp" width="73" alt="41239"> **1×** 41239 <img src="../../studio/guides/length-13.svg" width="25" alt="13">
+<img src="../../studio/guides/own/parts/32271-71.webp" width="73" alt="32271"> **1×** 32271
+
+<img src="../../studio/guides/own/parts/4519-71.webp" width="73" alt="4519"> **1×** 4519 <img src="../../studio/guides/length-3.svg" width="25" alt="3">
 
 ![141](guide/141.webp)
 
-1. Schließe die Sohle mit dem zweiten 13L Balken.
-2. Drücke alle sechs Stellen fest zusammen.
+1. Setze den Winkelbalken auf die Fersenstifte, kurzes Ende nach oben.
+2. Schiebe die 3L-Achse bündig durch Kreuz und Sohle.
 3. Bitte jemanden, die drei Achsen beim Ansetzen am anderen Ende festzuhalten.
 
 ## 142 / 151
@@ -1275,9 +1289,9 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · P. L. C
 
 ![144](guide/144.webp)
 
-1. Strom aus. Prüfe den festen Sitz des Kabels. Drehe von Hand je eine Runde, erst abgestützt, dann unter Last.
-2. Prüfe beide Wechsel. Die Füße müssen aneinander und am EV3 vorbeikommen.
-3. Stopp, wenn sich eine Stütze verdreht, eine Buchse rutscht oder ein Fuß hakt.
+1. Strom aus. Prüfe das Kabel. Dreh von Hand einmal angehoben und einmal am Boden.
+2. Prüfe beide Wechsel. Die Füße dürfen weder einander noch den EV3 berühren.
+3. Bei Klemmen oder Verdrehen Stifte und Querachse neu einsetzen.
 
 ## 145 / 151
 
@@ -1329,9 +1343,9 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · P. L. C
 
 ![151](guide/151.webp)
 
-1. Lade distance.py unten unter Modelldateien herunter. Wähle in Brick Studio „Code öffnen“.
-2. Die Augen zeigen nach vorn. Prüfe die Richtung mit angehobenen Füßen.
-3. Drücke Rechts (zeigt nach unten) und lass los. Hände weg. Rot stoppt.
+1. Starte distance.py auf ebenem, freiem Boden ohne Becher.
+2. Hände weg. Drück links (oben) für eine Vierteldrehung.
+3. Rückwärts oder fest? Drück Rot. Kein Neustart. Nur bei Vorwärtsfahrt weiter zum Zurücksetzen in den Projekten.
 
 [Problem melden](https://github.com/aacchhee/ev3-models/issues/new?title=Chebyshev-Walker)
 
@@ -1366,7 +1380,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · P. L. C
 
 Lade distance.py unten unter Modelldateien herunter. Wähle in Brick Studio „Code öffnen“.
 
-Lege ein 500 mm langes Lineal daneben. Drücke Rechts und lass los. Filme zwei freie Läufe mit je drei Umdrehungen. Rutscht ein Fuß bei angehobenem Gegenpaar? Achte getrennt auf kurzes Reiben beim Wechsel.
+Nur wenn die Augen vorwärts liefen, schalte aus und zieh B ab. Heb die Füße an. Stell die Kurbeln am Bildschirm nach hinten und die beiden anderen zu den Augen. Schließ B an. Am Boden distance.py neu starten und rechts drücken. Filme zwei freie Läufe neben einem 500-mm-Lineal.
 
 Prüfe jedes Mal sechs Wechsel und mindestens 300 mm am selben Rahmenpin. Ideal sind 384 mm. Wiederhole 144 mit Haftband und entferne es, wenn ein Fuß hakt. Teile den Weg für stride_mm durch drei.
 

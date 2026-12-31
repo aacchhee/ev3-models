@@ -43,11 +43,20 @@ class WalkerTests(TestCase):
 
     def test_cycles(self):
         for name, count in (("distance", 3), ("cup", 2)):
-            self.assertAlmostEqual(self.walk(name), count * 360, delta=2)
+            angle = self.walk(name)
+            self.assertGreaterEqual(angle, count * 360)
+            self.assertLess(angle, count * 360 + 2)
         # A distant wall with slow progress exercises the five-turn cap.
         approach = [[second, 980 - 5 * second] for second in range(50)]
         self.assertAlmostEqual(self.walk("obstacle", distance2=approach), 1800, delta=2)
         self.assertLess(self.walk("obstacle", distance2=400), 185)
+
+    def test_quarter_turn_on_floor(self):
+        keys = [[.1, 1], [.3, 0]]
+        self.assertAlmostEqual(self.walk("distance", button0=keys), 90, delta=2)
+        self.assertEqual(self.walk("distance", button0=keys, touch3=[[.5, 1]]), 0)
+        self.assertLess(self.walk("distance", button0=keys + [[2, 2]]), 30)
+        self.assertEqual(self.walk("distance", button0=[[0, 1],[1, 0],[2, 2]]), 0)
 
     def test_stops(self):
         self.assertLess(self.walk("distance", button0=[[.1, 3], [.3, 0], [1, 2]]), 40)
@@ -109,7 +118,7 @@ class LoadedFloor(FullTrace):
         super().__init__({"button0": [[.1, 3], [.3, 0]]})
         self.slip, self.bias, self.drift = slip, bias, drift
         self.roll, self.drag, self.stuck, self.fault = roll, drag, stuck, fault
-        self.twist = 104 * tan(radians(tilt))
+        self.twist = 96 * tan(radians(tilt))
         self.speed = self.mm = self.scuff = self.planted = self.peak = 0
         self.weight = 1
         self.changes = 0
@@ -141,7 +150,7 @@ class LoadedFloor(FullTrace):
         right, left = foot(new), foot(new + 180)
         dr, dl = (right - foot(old)).real, (left - foot(old + 180)).real
         height = (right - left).imag + self.bias
-        if abs(right.real - left.real) <= 24:
+        if abs(right.real - left.real) <= 16 + 2 * 96 * tan(radians(.25)):
             self.gap = min(self.gap, abs(height) - 8 - self.twist)
         weight = min(1, max(0, .5 + height / (2 * .5)))
         self.changes += (weight >= .5) != (self.weight >= .5)
@@ -173,9 +182,23 @@ class WalkingOutputTests(TestCase):
             self.assertGreater(floor.scuff, 0)
             self.assertGreater(floor.planted, 0)
             self.assertFalse(floor.running)
-        # A 2.3 degree local bend can defeat the gap. Never force this case.
+        # The new toes can pass with an adverse 2.3 degree relative lean.
         floor, _ = run_walk("distance", tilt=2.3)
+        self.assertGreater(floor.gap, 1)
+        floor, _ = run_walk("distance", tilt=3.4)
         self.assertLess(floor.gap, 0)
+
+    def test_clearance_envelope(self):
+        # A quarter degree of yaw at each ankle widens the envelope.
+        for width, span, lower, upper in [(24,104,3.70,3.75), (16,96,5.14,5.18)]:
+            separation = [foot(i/100) - foot(i/100+180) for i in range(36001)]
+            gap = min(abs(pair.imag)-8 for pair in separation
+                      if abs(pair.real) <= width + 2*span*tan(radians(.25)))
+            self.assertTrue(lower <= gap <= upper)
+            if width == 16:
+                self.assertGreater(gap - span*tan(radians(2.3)) - .35, .9)
+            else:
+                self.assertLess(gap - span*tan(radians(2.3)), 0)
 
     def test_wall_and_cup(self):
         floor, result = run_walk("obstacle")
