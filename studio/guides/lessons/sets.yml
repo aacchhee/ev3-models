@@ -63,6 +63,9 @@ triple-torque: core-plus
 wytch3: home
 upright-rover-core: core
 raised-load-cart: core
+paddle-skiff: core
+relay-rover: core
+through-shaft: core
 passive-scoop: core
 egg-decorator-core: core
 ev3ram-candy-machine: home
@@ -76,9 +79,14 @@ ev3ram-never-ending-game: home
 ev3ram-never-ending-game-core: core
 ev3ram-radar: core
 chebyshev-walker: two
+geared-mantis: core
 low-tower-crane: core
+one-motor-rover: core
+rope-maker: core
 chebyshev-wheelchair: core
 six-foot-crawler: core
 spirograph: core
 three-axis-grabber: two
 trunk-lifter: core
+open-rocker: core
+sample-lab: core

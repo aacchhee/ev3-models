@@ -85,6 +85,10 @@ def vehicle_steps(source, guide):
              "No extra parts · Ingen ekstra deler · Дополнительные детали не нужны · Keine Zusatzteile", "",
              f"[Fllcasts]({source['url']}) · [CC BY-SA 4.0]({guide['license']}) · "
              f"[LDraw](../../ldraw/AUTHORS.md) · [Credits](../../{credits.as_posix()})", ""]
+    if robot == "low-tower-crane":
+        lines[8] = f"{quantity} × LEGO MINDSTORMS Education EV3 · {kit}"
+        lines.extend(["[Cup and support · Kopp og støtte · Стакан и опора · Becher und Stütze](PYTHON.md)",
+                      "", "![73](lift.svg)", ""])
     languages = ("EN", "NB", "RU", "DE")
     labels = (GUIDES / "labels.yml").read_text(encoding="utf8").splitlines()
     wire_key = json.loads(next(row.split(": ", 1)[1] for row in labels if row.startswith("leadPaths: ")))
@@ -127,6 +131,11 @@ def vehicle_steps(source, guide):
             lines.extend([f"**{lang}**", ""])
             lines.extend(f"{i}. {text}" for i, text in enumerate(caption.splitlines(), 1))
             lines.append("")
+    if robot == "geared-mantis":
+        lines.extend(["Guide redesign and drawings: Andrey Chesnokov", "",
+                      "Ny veiledning og tegninger: Andrey Chesnokov", "",
+                      "Переработка инструкции и рисунки: Andrey Chesnokov", "",
+                      "Überarbeitung der Anleitung und Zeichnungen: Andrey Chesnokov", ""])
     for credit in guide["credit"]:
         lines.extend([credit, ""])
     return lines

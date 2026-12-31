@@ -1092,7 +1092,8 @@ function about(steps) {
   const unchecked=colourOf(version)==='red';
   el('facts').replaceChildren(node('span',facts.join(' · ')),...unchecked ? [] : [versionMark(version,true)]);
   el('unchecked').hidden=!unchecked;
-  el('unchecked').textContent=t('unchecked');
+  // A trial is complete and checked. Its own sentence says what is still open.
+  el('unchecked').textContent=status[version]==='trial' ? reasons.trial.text[locale] : t('unchecked');
   el('shortNotes').hidden=!onlyNotes();
   el('shortNotes').textContent=onlyNotes() ? reasons[status[version]].text[locale] : '';
   const rows=whole && (overviews[version] || overviews[guide]) || [];

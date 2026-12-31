@@ -71,10 +71,16 @@ def sources():
         "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-rudolpf-the-rendeer/")
     add("chebyshev-walker", "Brick Studio", "Brick Studio",
         "https://en.tcheb.ru/plantigrade-machine/", "ownModel")
+    add("rope-maker", "Brick Studio", "Brick Studio",
+        "https://ropesandpoles.blogspot.com/2016/12/lego-machines-to-make-rope.html", "ownModel")
+    add("one-motor-rover", "Brick Studio", "Brick Studio",
+        "https://rebrickable.com/mocs/MOC-35999/Will_Heredia/single-motor-line-follower-with-ev3/", "ownModel")
     add("chebyshev-wheelchair", "Brick Studio", "Brick Studio",
         "https://en.tcheb.ru/wheelchair/", "ownModel")
     add("spirograph", "Brick Studio", "Brick Studio",
         "https://www.bartneck.de/2017/07/18/easy-lego-mindstorms-spirograph/", "ownModel")
+    add("sample-lab", "Brick Studio", "Brick Studio", entries["fll-748"]["url"], "ownModel")
+    add("open-rocker", "Brick Studio", "Brick Studio", entries["fll-662"]["url"], "ownModel")
     # Independent designs have their own API and drawings. Link the inspiration
     # without inheriting its profile, wiring or instruction licence.
     for key in sorted(PROFILES):

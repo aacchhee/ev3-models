@@ -9,7 +9,7 @@ both:
   text:
     - ["Best with the rechargeable battery. You charge it in the finished robot, through the socket below ports 1 to 4.", "Det oppladbare batteriet passer best. Du lader det i den ferdige roboten, i kontakten under port 1 til 4.", "Лучше всего подходит аккумулятор. Его можно заряжать прямо в роботе через гнездо под портами 1–4.", "Am besten passt der Akku. Du lädst ihn im fertigen Roboter, die Buchse liegt unter den Anschlüssen 1 bis 4."]
     - ["6 AA batteries also fit, but some parts must come off to change them.", "6 AA-batterier passer også, men noen deler må av når du bytter dem.", "6 батареек AA тоже подходят, но для их замены придётся снять несколько деталей.", "6 AA-Batterien passen auch, aber zum Wechseln müssen einige Teile ab."]
-  robots: [cor3, homi3, wytch3, rac3r, bobb3e, plott3r, sambot, discovery, endeavour, droidbot-2, compact-bot, color-sorter, gyro-boy, robot-arm, driving-base, puppy, droidbot-jr, enterprise, upright-rover-core, raised-load-cart, passive-scoop, cyberbot, flipper-sumo, four-wheel-sumo, nxt-driving-base, nxt-camp-bot, nxtbot, el3ctric-guitar, ev3ram-clock-2, kraz3, dinor3x, ev3meg, wack3m, ev3ram-card-shuffler, ev3ram-rudolph, roost3r, driving-bas3, spik3r, desert-walker, six-foot-crawler, three-axis-grabber, trunk-lifter, chebyshev-walker, chebyshev-wheelchair, spirograph]
+  robots: [cor3, homi3, wytch3, rac3r, bobb3e, plott3r, sambot, discovery, endeavour, droidbot-2, compact-bot, color-sorter, gyro-boy, robot-arm, driving-base, puppy, droidbot-jr, enterprise, upright-rover-core, raised-load-cart, passive-scoop, cyberbot, flipper-sumo, four-wheel-sumo, nxt-driving-base, nxt-camp-bot, nxtbot, el3ctric-guitar, ev3ram-clock-2, kraz3, dinor3x, ev3meg, wack3m, ev3ram-card-shuffler, ev3ram-rudolph, roost3r, driving-bas3, spik3r, desert-walker, six-foot-crawler, three-axis-grabber, trunk-lifter, chebyshev-walker, chebyshev-wheelchair, porter, geared-mantis, paddle-skiff, through-shaft, one-motor-rover]
 gripp3r:
   text:
     - ["Use the rechargeable battery. You can charge it in the finished robot.", "Bruk det oppladbare batteriet. Du kan lade det i den ferdige roboten.", "Используйте аккумулятор. Его можно зарядить прямо в собранном роботе.", "Nimm den Akku. Du kannst ihn im fertigen Roboter laden."]
@@ -45,7 +45,7 @@ open:
   text:
     - ["Best with the rechargeable battery. You charge it in the finished robot, through the socket below ports 1 to 4.", "Det oppladbare batteriet passer best. Du lader det i den ferdige roboten, i kontakten under port 1 til 4.", "Лучше всего подходит аккумулятор. Его можно заряжать прямо в роботе через гнездо под портами 1–4.", "Am besten passt der Akku. Du lädst ihn im fertigen Roboter, die Buchse liegt unter den Anschlüssen 1 bis 4."]
     - ["6 AA batteries also fit. The battery lid stays free.", "6 AA-batterier passer også. Batterilokket er lett å komme til.", "6 батареек AA тоже подходят. Крышка батарейного отсека остаётся свободной.", "6 AA-Batterien passen auch. Der Batteriedeckel bleibt frei zugänglich."]
-  robots: [simple-sugo, droidbot-model-c, low-tower-crane]
+  robots: [simple-sugo, droidbot-model-c, low-tower-crane, rope-maker]
 shell:
   text:
     - ["Best with the rechargeable battery. You charge it in the finished robot, through the socket below ports 1 to 4.", "Det oppladbare batteriet passer best. Du lader det i den ferdige roboten, i kontakten under port 1 til 4.", "Лучше всего подходит аккумулятор. Его можно заряжать прямо в роботе через гнездо под портами 1–4.", "Am besten passt der Akku. Du lädst ihn im fertigen Roboter, die Buchse liegt unter den Anschlüssen 1 bis 4."]
@@ -56,6 +56,11 @@ candy:
     - ["Use the rechargeable battery. Charge it in the machine below ports 1 to 4.", "Bruk det oppladbare batteriet. Lad det i automaten under port 1 til 4.", "Используйте аккумулятор. Заряжайте его прямо в автомате через гнездо под портами 1–4.", "Nimm den Akku. Lade ihn im Automaten über die Buchse unter den Anschlüssen 1 bis 4."]
     - ["6 AA batteries also fit. Empty the machine and tip it on its side to open the lid.", "6 AA-batterier passer også. Tøm automaten og legg den på siden for å åpne lokket.", "Подойдут и 6 батареек AA. Чтобы открыть крышку, опустошите автомат и положите его на бок.", "Auch 6 AA-Batterien passen. Leere den Automaten und lege ihn zum Öffnen des Deckels auf die Seite."]
   robots: [ev3ram-candy-machine]
+plotter:
+  text:
+    - ["Use the rechargeable pack first. Charge it below ports 1 to 4.", "Bruk helst det oppladbare batteriet. Lad under portene 1 til 4.", "Лучше взять аккумулятор. Заряжай его под портами 1–4.", "Nimm am besten den Akku. Lade ihn unter den Anschlüssen 1 bis 4."]
+    - ["Change the pack or six AA cells from underneath in steps 86–87.", "Bytt batteriet eller seks AA-batterier nedenfra i trinn 86–87.", "Замени аккумулятор или шесть батареек AA снизу по шагам 86–87.", "Wechsle den Akku oder sechs AA-Zellen von unten in den Schritten 86–87."]
+  robots: [spirograph]
 under:
   text:
     - ["Best with the rechargeable battery. You charge it in the finished robot, through the socket below ports 1 to 4.", "Det oppladbare batteriet passer best. Du lader det i den ferdige roboten, i kontakten under port 1 til 4.", "Лучше всего подходит аккумулятор. Его можно заряжать прямо в роботе через гнездо под портами 1–4.", "Am besten passt der Akku. Du lädst ihn im fertigen Roboter, die Buchse liegt unter den Anschlüssen 1 bis 4."]
@@ -70,10 +75,6 @@ show:
   text:
     - ["You can build it and show it without batteries. The program on the EV3 needs them. The rechargeable battery and 6 AA batteries both fit.", "Du kan bygge den og vise den fram uten batterier. Programmet på EV3 trenger dem. Både det oppladbare batteriet og 6 AA-batterier passer.", "Собрать и показывать модель можно без батареек. Они нужны для программы на EV3. Подходят и аккумулятор, и 6 батареек AA.", "Zum Bauen und Zeigen brauchst du keine Batterien. Das Programm auf dem EV3 braucht welche. Der Akku und 6 AA-Batterien passen beide."]
   robots: [quadcopter]
-aa:
-  text:
-    - ["6 AA batteries. The rechargeable battery is too deep here.", "6 AA-batterier. Det oppladbare batteriet er for dypt her.", "6 батареек AA. Аккумулятор здесь слишком глубокий.", "6 AA-Batterien. Der Akku ist hier zu tief."]
-  robots: [porter]
 # What to do first on this robot before the charging plug goes in.
 charging:
   droidbot-model-c: ["Plug the charger through the gap between the two grey beams on the numbered side.", "Sett ladepluggen i åpningen mellom de to grå bjelkene på siden med tall.", "Вставьте штекер зарядки между двумя серыми балками со стороны цифр.", "Stecke den Ladestecker auf der Zahlenseite zwischen die beiden grauen Balken."]
@@ -98,3 +99,17 @@ ev3ram-radar:
     - ["Best with the rechargeable battery. You charge it in the finished robot, through the socket below ports 1 to 4.", "Det oppladbare batteriet passer best. Du lader det i den ferdige roboten, i kontakten under port 1 til 4.", "Лучше всего подходит аккумулятор. Его можно заряжать прямо в роботе через гнездо под портами 1–4.", "Am besten passt der Akku. Du lädst ihn im fertigen Roboter, die Buchse liegt unter den Anschlüssen 1 bis 4."]
     - ["6 AA batteries also fit. To change them, pull the motor half off as shown in Change the batteries. Three cables stay in.", "6 AA-batterier passer også. Når du skal bytte dem, trekker du av motordelen som vist i Bytt batterier. Tre kabler blir sittende.", "6 батареек AA тоже подходят. Для замены снимите половину с мотором, как показано в разделе «Замена батареек». Три кабеля отключать не нужно.", "6 AA-Batterien passen auch. Zum Wechseln ziehst du die Motorhälfte ab, wie unter Batterien wechseln gezeigt. Drei Kabel bleiben stecken."]
   robots: [ev3ram-radar]
+open_rocker:
+  text:
+    - ["Charge the pack under ports 1 to 4.", "Lad batteriet under portene 1 til 4.", "Заряжай аккумулятор под портами 1–4.", "Lade den Akku unter den Anschlüssen 1 bis 4."]
+    - ["Six AA cells also fit. Unplug both leads and turn the EV3 over.", "Seks AA-batterier passer også. Trekk ut begge kablene og snu EV3.", "Подойдут и шесть батареек AA. Отсоедини оба кабеля и переверни EV3.", "Auch sechs AA-Zellen passen. Zieh beide Kabel ab und dreh den EV3 um."]
+  robots: [open-rocker]
+relay-rover:
+  text:
+    - ["Charge the pack below ports 1–4 with the rover assembled. You can also change six AA cells from below.", "Lad batteriet under portene 1–4 mens bilen er satt sammen. Du kan også bytte seks AA-batterier fra undersiden.", "Заряжайте аккумулятор через гнездо под портами 1–4 без разборки. Шесть батареек AA можно сменить снизу.", "Lade den Akku am fertigen Wagen unter den Anschlüssen 1–4. Auch die sechs AA-Zellen kannst du von unten wechseln."]
+  robots: [relay-rover]
+sample_lab:
+  text:
+    - ["Charge the pack under ports 1 to 4.", "Lad batteriet under portene 1 til 4.", "Заряжай аккумулятор под портами 1–4.", "Lade den Akku unter den Anschlüssen 1 bis 4."]
+    - ["Six AA cells also fit. Unplug the lead and turn the EV3 over.", "Seks AA-batterier passer også. Trekk ut kabelen og snu EV3.", "Подойдут и шесть батареек AA. Отсоедини кабель и переверни EV3.", "Auch sechs AA-Zellen passen. Zieh das Kabel ab und dreh den EV3 um."]
+  robots: [sample-lab]
