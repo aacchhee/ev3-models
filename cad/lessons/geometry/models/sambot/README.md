@@ -3,7 +3,7 @@
 The 16 reference groups in [BUILD.md](BUILD.md) use the placements in
 [model.ldr](model.ldr). The reader uses [plan.json](plan.json) and the finer
 order in [STEPS.md](STEPS.md). The part numbers in the plan count type 1 lines
-of the model from 1. Keep those numbers and the first 67 reader steps stable.
+of the model from 1. Keep the existing placement numbers when extending the model. In the legacy plan move each entry in stepIds together with its step. The routine export pairs each name with its step. Check the IDs with sambot_reader.py --check.
 
 Run from the repository root with the drawing dependencies. The cable views
 also use the C++17 rasterizer in the Discovery folder and the standard
@@ -15,9 +15,10 @@ S=cad/lessons/geometry/models/sambot
 P=studio/guides/lessons/cad-tracked
 python "$S/assemble.py"
 python tools/prepare_drawings.py
-python "$S/../buildsteps.py" sambot --draw build/lib --only 37-41,45-49,51-54,56-57,60-61,63,65
+python "$S/../buildsteps.py" sambot --draw build/lib --only 4,7,37-41,43,45-49,51-54,56-57,60-61,63,65
 python "$S/sambot_depth.py"
 python "$S/sambot_views.py" --arm "$S/steps/sambot-step-38.png" --output "$S/steps"
+python "$S/sambot_views.py" --only 4 7 43 --output "$S/steps"
 mv "$S"/steps/sambot-step-*.png "$P/"
 python "$S/sambot_views.py"
 python "$S/sambot_views.py" --references

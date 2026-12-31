@@ -1,5 +1,11 @@
 # SamBot
 
+[Build in 71 illustrated steps · EN / NB / RU / DE](STEPS.md)
+
+The groups below link the drawings to the designer’s pages. Follow the short steps above for assembly and battery access.
+
+# SamBot
+
 Anderson Harayashiki Moreira · [PDF](https://ev3lessons.com/RobotDesigns/instructions/SamBot.pdf) · [LDraw](model.ldr) · [Source notes](CREDITS.md)
 
 **EN** · Start with loose parts. Earlier parts appear pale. Check the original for hidden joints and wiring. This model has not been physically tested.
