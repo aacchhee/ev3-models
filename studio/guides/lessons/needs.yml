@@ -375,7 +375,7 @@ sambot:
   wheels:
     - ["2 rims (56145) and 2 low-profile tyres (55978)", "2 felger (56145) og 2 lave dekk (55978)", "2 диска (56145) и 2 низкопрофильные шины (55978)", "2 Felgen (56145) und 2 flache Reifen (55978)"]
   scoop:
-    - ["8 orange brick separators and 3 weights", "8 oransje klossdelere og 3 lodd", "8 оранжевых разделителей и 3 груза", "8 orangefarbene Steinetrenner und 3 Gewichte"]
+    - ["8 orange brick separators and 3 weighted bricks with plate bottoms, 2 × 6 × 2 (73090b)", "8 oransje klossdelere og 3 vektklosser med plate under, 2 × 6 × 2 (73090b)", "8 оранжевых разделителей и 3 утяжелённых кубика с пластиной снизу, 2 × 6 × 2 (73090b)", "8 orangefarbene Steinetrenner und 3 Gewichtssteine mit Bodenplatte, 2 × 6 × 2 (73090b)"]
     - ["4 Technic bricks (1 × 16)", "4 Technic-klosser (1 × 16)", "4 кирпичика Technic (1 × 16)", "4 Technic-Steine (1 × 16)"]
     - ["4 plates (2 × 4) and 1 plate (6 × 12)", "4 plater (2 × 4) og 1 plate (6 × 12)", "4 пластины (2 × 4) и 1 пластина (6 × 12)", "4 Platten (2 × 4) und 1 Platte (6 × 12)"]
   options:
