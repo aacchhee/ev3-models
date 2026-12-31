@@ -54,8 +54,10 @@ def lesson(robot: ClassroomRobot):
                 good = 0
             hits = 0
         previous = rear
-        if asked != 0 and (front - was) * asked < 2 and pulse < 0.18:
+        if asked != 0 and (front - was) * asked < 1 and pulse < 0.18:
             pulse += 0.03
+        elif asked != 0 and (front - was) * asked > 3 and pulse > 0.06:
+            pulse -= 0.03
         asked = 0
         was = front
         if good == 1:

@@ -3903,22 +3903,22 @@
         [
           "Switch off and unplug both leads at the EV3. Keep the arm level and move the loops aside.",
           "Release the catches and pull the battery or AA lid straight out of the back.",
-          "Refit it and reconnect D and A."
+          "Refit it. Leave D and A unplugged."
         ],
         [
           "Slå av og koble begge kablene fra EV3. Hold armen vannrett og flytt løkkene til side.",
           "Løsne låsene og trekk batteriet eller AA-dekselet rett ut bak.",
-          "Sett det tilbake og koble til D og A."
+          "Sett det tilbake. La D og A være frakoblet."
         ],
         [
           "Выключите питание и отсоедините оба кабеля от EV3. Держите стрелу горизонтально и отведите провода в сторону.",
           "Освободите защёлки и выньте аккумулятор или крышку AA прямо назад.",
-          "Установите обратно и подключите D и A."
+          "Установите обратно. D и A оставьте отключёнными."
         ],
         [
           "Schalte aus und ziehe beide Kabel am EV3 ab. Halte den Arm waagerecht und lege die Kabel zur Seite.",
           "Löse die Rasten und ziehe Akku oder AA-Deckel gerade nach hinten heraus.",
-          "Setze ihn wieder ein und schließe D und A an."
+          "Setze ihn wieder ein. Lass D und A abgesteckt."
         ]
       ],
       "eye": [

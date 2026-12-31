@@ -1987,25 +1987,25 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 
 1. Switch off and unplug both leads at the EV3. Keep the arm level and move the loops aside.
 2. Release the catches and pull the battery or AA lid straight out of the back.
-3. Refit it and reconnect D and A.
+3. Refit it. Leave D and A unplugged.
 
 **NB**
 
 1. Slå av og koble begge kablene fra EV3. Hold armen vannrett og flytt løkkene til side.
 2. Løsne låsene og trekk batteriet eller AA-dekselet rett ut bak.
-3. Sett det tilbake og koble til D og A.
+3. Sett det tilbake. La D og A være frakoblet.
 
 **RU**
 
 1. Выключите питание и отсоедините оба кабеля от EV3. Держите стрелу горизонтально и отведите провода в сторону.
 2. Освободите защёлки и выньте аккумулятор или крышку AA прямо назад.
-3. Установите обратно и подключите D и A.
+3. Установите обратно. D и A оставьте отключёнными.
 
 **DE**
 
 1. Schalte aus und ziehe beide Kabel am EV3 ab. Halte den Arm waagerecht und lege die Kabel zur Seite.
 2. Löse die Rasten und ziehe Akku oder AA-Deckel gerade nach hinten heraus.
-3. Setze ihn wieder ein und schließe D und A an.
+3. Setze ihn wieder ein. Lass D und A abgesteckt.
 
 Drawn by Brick Studio · Model inspired by FLLCasts · CC BY-SA 4.0 · LDraw.org (CC BY 2.0 / 4.0)
 
