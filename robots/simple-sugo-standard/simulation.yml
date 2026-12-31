@@ -1,0 +1,15 @@
+# Reviewed model inputs: f7202c76f64e79739f1794f85ebdafd6aa6da5c6a0afe9d973b196728e790fa1
+# In model.ldr the 41897 tyres are centred at x = ±180 LDU (144 mm apart).
+# BUILD.md steps 34–36 add the right sensor. See profile.json for left and right.
+# Estimate offsets from the 95650 lenses in base.ldr and limit the 95652
+# range origin to 80 mm (about 84 mm in the model).
+simple-sugo-standard:
+  ports: BC
+  sign: 1
+  diameter: 56
+  spacing: 144
+  sensors: [color, '', color, ultrasonic]
+  colorOrder: [3, 1]
+  rangeOffset: 80
+  colorOffset: 64
+  colorSpacing: 112

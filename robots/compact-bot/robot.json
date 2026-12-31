@@ -1,4 +1,5 @@
 {
+  "simulation": true,
   "name": "Compact Bot",
   "api": [
     "compact-bot"

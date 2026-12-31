@@ -89,3 +89,18 @@ On **shutdown soon** or **shutdown now**, immediately save and push work from ev
 - **Shutdown now** interrupts running work immediately. Do not wait for reviews, renders or tests. Preserve partial results and mark interrupted checks as unfinished.
 
 For both commands, update the brief and push again for any changes since the first snapshot. Include the base revision, last completed step, open issues, evidence, interrupted work and exact next action. Report any unsynced files. On resumption read the latest private brief first and restore in an isolated checkout before continuing.
+
+## Refresh the simulator when a model changes
+
+The worker changing a drive, sensor, attachment, model file or port assignment
+owns the update of `robots/<id>/simulation.yml` in the same change. Re-read the
+current 3D assembly and wiring, regenerate the affected values, check the
+front, gearing and left/right order and rerun a straight drive and a mirrored
+turn. Keep estimates explicit. A new supported differential-drive model needs
+a profile beside its guide. See [the profile format](SIMULATION.md).
+
+After checking the values, run `python tools/simulation.py --reviewed <id>`
+and commit the refreshed file. Run `python tools/simulation.py` to check the
+whole set. The digest detects stale inputs. It cannot verify a measurement.
+An independent reviewer compares the changed profile with the model before
+promotion. Update Studio's model pin after the model changes are reviewed.

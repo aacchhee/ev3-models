@@ -1,0 +1,13 @@
+# Reviewed model inputs: dfe92e44a1c31207668fa79e8a68b591ef09b165ec7d24199fa0325264694930
+# In model.ldr the 41897 tyres are centred at x = ±150 LDU (120 mm apart).
+# Combine the optional sensor modules in profile.json. Estimate positions
+# from the 95650 and 95652 in the color-down and ultrasonic assemblies.
+driving-base:
+  ports: BC
+  sign: 1
+  diameter: 56
+  spacing: 120
+  sensors: [touch, gyro, color, ultrasonic]
+  rangeOffset: 52
+  colorOffset: 76
+  sideOffset: 56

@@ -1,0 +1,10 @@
+# Reviewed model inputs: fc6a9dd8541c09de4e7090583436328d267d030ab629a158dd3e4ce7c1cb049c
+# In model.ldr the 44309 tyres span 108 LDU in diameter. Their centres
+# are at x = -190 and 110 LDU. BUILD.md and profile.json put the left
+# motor on B and the right motor on C. Both drive the wheels directly.
+nxt-camp-bot:
+  ports: BC
+  sign: 1
+  diameter: 43.2
+  spacing: 120
+  sensors: ['', '', '', '']

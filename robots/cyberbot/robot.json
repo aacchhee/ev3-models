@@ -1,4 +1,5 @@
 {
+  "simulation": true,
   "name": "CyberBot",
   "api": [
     "cyberbot"

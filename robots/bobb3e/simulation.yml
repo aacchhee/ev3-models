@@ -1,0 +1,15 @@
+# Reviewed model inputs: f8f6bc484a76aa15a2db44ad5131dcfc69046cebf19028245f86554e277fb810
+# Forks forward, B on the left. See profile.json and tests/test_robotsquare.py.
+# In model.ldr the 12-tooth motor gear drives a 20-tooth gear on each side.
+# Step 23 places the belts at x = ±160 LDU. The drawn segments span 8 mm
+# on the straight and 30° around a rim. Estimate the equivalent diameter
+# as 12 × 8 mm / pi. Actual belt travel and slip have not been measured.
+# The 95654 lens sits about 10 mm ahead of the midpoint between the rims.
+bobb3e:
+  ports: BC
+  sign: -1
+  diameter: 30.56
+  spacing: 128
+  sensors: ['', '', '', infrared]
+  driveRatio: 0.6
+  rangeOffset: 10

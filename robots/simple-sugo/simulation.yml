@@ -1,0 +1,15 @@
+# Reviewed model inputs: 8e8539d9ea6624cac5daa70aec1bb66e4ba1e5b23e60fde86df6b3d98697d051
+# Original classroom preset for the author's guide. See profile.json for wiring.
+# The class exercise wires A on the left and D on the right, as in the API.
+# Check actual wiring, which can differ in the original photographs.
+# cad/variants/simple-sugo-standard/base.ldr has tyre centres at ±180 LDU
+# and lens centres at ±140 LDU, 160 LDU ahead of the axle.
+simple-sugo:
+  ports: AD
+  sign: 1
+  diameter: 56
+  spacing: 144
+  sensors: [color, '', '', color]
+  colorOrder: [4, 1]
+  colorOffset: 64
+  colorSpacing: 112
