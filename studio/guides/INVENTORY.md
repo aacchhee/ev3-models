@@ -68,6 +68,7 @@
 | [Roost3r](../../robots/roost3r) | [Ahmad Sahar](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf) | `roost3r` |
 | [Rudolph the Reindeer](../../robots/ev3ram-rudolph) | [EV3 Robots and More](https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-rudolpf-the-rendeer/) | `ev3ram-rudolph` |
 | [SamBot](../../robots/sambot) | [Anderson Harayashiki Moreira](https://ev3lessons.com/RobotDesigns/instructions/SamBot.pdf) | `sambot` |
+| [Sample Lab](../../robots/sample-lab) | [Brick Studio](https://www.fllcasts.com/materials/748-laboratory-a-lego-mindstorms-ev3-experiment-robot) | `sample-lab` |
 | [Seesaw](../../robots/seesaw) | [Young-jun Yi](https://ev3lessons.com/RobotDesigns/instructions/Seesaw.pdf) | `seesaw` |
 | [SH3LL Game](../../robots/sh3ll-game) | [Ricardo Oliveira](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf) | `sh3ll-game` |
 | [Simple SuGo Bot](../../robots/simple-sugo) | [Phil Malone](https://ev3lessons.com/RobotDesigns/instructions/EV3SuGo.pdf) · [YouTube](https://www.youtube.com/watch?v=WTfB839J_Ew) | `simple-sugo` |

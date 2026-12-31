@@ -1,195 +1,226 @@
 0 Sample Lab
-0 Name: model.ldr
 0 Author: Brick Studio
+0 !LICENSE CC BY-SA 4.0
 0 // Model inspired by Fllcasts.
-0 // You need sets 45544 and 45560, two 25 cm cables and one 50 cm cable. Left and right are seen from the rear. Lay three beams across: white 15L at the rear, grey 11L, white 15L in front. Their right ends are in line.
-1 15 -40 0 -200 0 0 1 0 1 0 -1 0 0 32278.dat
-1 15 -40 0 40 0 0 1 0 1 0 -1 0 0 32278.dat
-1 71 0 0 -120 0 0 1 0 1 0 -1 0 0 32525.dat
+0 !BRICKSTUDIO ID 1
+1 15 -40 -80 300 0 1 0 0 0 1 1 0 0 32526.dat
 0 STEP
-0 // Count from the left. Push black pins into holes 7 and 15 of both white beams and holes 3 and 11 of the grey one. Press two white 15L beams lengthwise onto the pins with holes 3, 7 and 15, counted from the rear.
-1 0 -60 -10 -200 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 100 -10 -200 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 -60 -10 -120 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 100 -10 -120 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 -60 -10 40 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 100 -10 40 0 -1 0 1 0 0 0 0 1 2780.dat
-1 15 -60 -20 -100 1 0 0 0 1 0 0 0 1 32278.dat
-1 15 100 -20 -100 1 0 0 0 1 0 0 0 1 32278.dat
+0 !BRICKSTUDIO ID 2
+1 0 -30 0 300 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 3
+1 0 -30 0 340 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 4
+1 0 -30 -20 300 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 5
+1 0 -30 -60 300 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // Count from the left. Push black pins into holes 2 and 4 of both white crossbars, for the EV3. Push black pins into holes 9 and 11 of the rear white crossbar and holes 5 and 7 of the grey one, for the motor.
-1 0 -160 -10 -200 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 -120 -10 -200 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 -160 -10 40 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 -120 -10 40 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 -20 -10 -200 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 20 -10 -200 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 -20 -10 -120 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 20 -10 -120 0 -1 0 1 0 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 6
+1 15 -20 0 300 0 -1 0 1 0 0 0 0 1 32278.dat
 0 STEP
-0 // Lay three more crossbars in front: grey 13L, grey 13L, grey 11L. The first lies two holes in front of the white crossbar, the others four holes further each time. The picture shows their places from left to right.
-1 71 80 0 80 0 0 1 0 1 0 -1 0 0 41239.dat
-1 71 80 0 160 0 0 1 0 1 0 -1 0 0 41239.dat
-1 71 0 0 240 0 0 1 0 1 0 -1 0 0 32525.dat
+0 !BRICKSTUDIO ID 7
+1 15 -20 -160 300 0 -1 0 0 0 -1 1 0 0 32278.dat
 0 STEP
-0 // Count from the left. Push black pins into holes 8 and 12 of the front white crossbar and holes 1 and 5 of both 13L beams. Push black pins into holes 4 and 8 of the front 11L beam. The pins form two straight rows.
-1 0 -40 -10 40 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 40 -10 40 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 -40 -10 80 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 40 -10 80 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 -40 -10 160 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 40 -10 160 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 -40 -10 240 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 40 -10 240 0 -1 0 1 0 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 8
+1 0 -30 -260 300 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 9
+1 0 -30 -300 300 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // Press two white 15L beams lengthwise onto the two rows of pins. Count from the rear. Holes 4, 6, 10 and 14 go onto the pins.
-1 15 -40 -20 120 1 0 0 0 1 0 0 0 1 32278.dat
-1 15 40 -20 120 1 0 0 0 1 0 0 0 1 32278.dat
+0 !BRICKSTUDIO ID 10
+1 71 -40 -300 300 0 -1 0 0 0 -1 1 0 0 32524.dat
 0 STEP
-0 // Stand two grey 5 × 7 frames across on the four pins between the rear beams, long side down. The lower edge has three holes. Use the left one and the middle one. Push black pins into the same two holes of the upper edges.
-1 71 20 -60 -200 0 0 1 1 0 0 0 1 0 64179.dat
-1 71 20 -60 -120 0 0 1 1 0 0 0 1 0 64179.dat
-1 0 -20 -110 -200 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 20 -110 -200 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 -20 -110 -120 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 20 -110 -120 0 -1 0 1 0 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 11
+1 0 -30 -320 300 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 12
+1 0 -30 -360 300 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // Take the large motor. Plug a 25 cm cable into it from below. Hold the motor upright, the red hub on top, the side with two forks to the front.
-1 15 0 -320 -100 1 0 0 0 0 -1 0 1 0 95658.dat
+0 !BRICKSTUDIO ID 13
+1 4 -20 -420 300 0 -1 0 0 0 -1 1 0 0 32525.dat
 0 STEP
-0 // Lead the free end of the cable down between the two frames and out to the rear through the rear frame. Press the motor onto the four pins with the outer holes of both lower rows.
+0 !BRICKSTUDIO ID 14
+1 0 -30 -480 300 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 15
+1 0 -30 -520 300 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // Turn the red hub until two round holes are level with the cross. Hold a red 3L beam on each side. Push long blue pins, long end first, through its end holes into the two round holes. Each pin sticks out 1L.
-1 1 40 -320 -120 -1 0 0 0 1 0 0 0 -1 6558.dat
-1 1 40 -320 -80 -1 0 0 0 1 0 0 0 -1 6558.dat
-1 1 -40 -320 -120 1 0 0 0 1 0 0 0 1 6558.dat
-1 1 -40 -320 -80 1 0 0 0 1 0 0 0 1 6558.dat
-1 4 40 -320 -100 0 1 0 -1 0 0 0 0 1 32523.dat
-1 4 -40 -320 -100 0 1 0 -1 0 0 0 0 1 32523.dat
+0 !BRICKSTUDIO ID 16
+1 15 -40 -460 300 0 -1 0 0 0 -1 1 0 0 32526.dat
 0 STEP
-0 // Take a grey 5 × 7 frame. The outer face of each long side has three holes. Push black pins from outside into the first and the last.
-1 71 0 -320 100 1 0 0 0 1 0 0 0 1 64179.dat
-1 0 50 -320 60 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 50 -320 140 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -50 -320 60 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -50 -320 140 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 17
+1 0 -30 -540 300 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 18
+1 0 -30 -540 340 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // Hold the frame level in front of the red hub. Press a white 15L beam on from each side. Counted from the rear, holes 1 and 3 go onto the blue pins, holes 10 and 14 onto the frame pins. This is the arm.
-1 15 60 -320 20 0 1 0 -1 0 0 0 0 1 32278.dat
-1 15 -60 -320 20 0 1 0 -1 0 0 0 0 1 32278.dat
+0 !BRICKSTUDIO ID 19
+1 4 -20 -540 240 0 -1 0 1 0 0 0 0 1 32525.dat
 0 STEP
-0 // Push a black 8L axle through hole 2 of both white beams and through the hub. Slide a yellow half bush onto each end, tight against the beams.
-1 0 0 -320 -100 1 0 0 0 1 0 0 0 1 3707.dat
-1 14 75 -320 -100 0 0 1 0 1 0 -1 0 0 32123a.dat
-1 14 -75 -320 -100 0 0 1 0 1 0 -1 0 0 32123a.dat
+0 !BRICKSTUDIO ID 20
+1 0 -30 -540 160 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 21
+1 0 -30 -540 200 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // Build the button unit on the table. Push the short end of a long blue pin into hole 3 of a grey 7L beam, counted from the bottom. Slide the lower hole of the touch sensor onto it, red button up.
-1 71 -20 -100 160 0 1 0 0 0 1 1 0 0 32524.dat
-1 1 0 -80 160 1 0 0 0 1 0 0 0 1 6558.dat
-1 15 0 -100 160 -1 0 0 0 0 1 0 1 0 95648.dat
+0 !BRICKSTUDIO ID 22
+1 71 -40 -540 120 0 -1 0 1 0 0 0 0 1 40490.dat
 0 STEP
-0 // Press a second grey 7L beam onto the blue pin, level with the first one. Push a grey 3L axle through the middle holes of both beams and the sensor.
-1 71 20 -100 160 0 1 0 0 0 1 1 0 0 32524.dat
-1 71 0 -100 160 1 0 0 0 1 0 0 0 1 4519.dat
+0 !BRICKSTUDIO ID 23
+1 0 -30 -540 80 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 24
+1 0 -30 -540 120 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // Plug a 25 cm cable into the touch sensor. Push black pins from outside into the first and the last hole of both 7L beams.
-1 0 30 -160 160 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 30 -40 160 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -30 -160 160 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -30 -40 160 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 25
+1 15 -20 -540 120 0 -1 0 -1 0 0 0 0 -1 32526.dat
 0 STEP
-0 // Take two white 15L beams and hold them upright. Push black pins from outside into holes 2 and 4 from the bottom. These are the posts of the tower.
-1 15 20 -240 240 0 1 0 0 0 1 1 0 0 32278.dat
-1 15 -20 -240 240 0 1 0 0 0 1 1 0 0 32278.dat
-1 0 30 -160 240 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 30 -120 240 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -30 -160 240 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -30 -120 240 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 51
+1 1 0 -120 300 1 0 0 0 1 0 0 0 1 6558.dat
+0 !BRICKSTUDIO ID 52
+1 1 0 -160 300 1 0 0 0 1 0 0 0 1 6558.dat
 0 STEP
-0 // Hold the posts in front of the touch sensor. Press an upright grey 5 × 7 frame on from each side. At the rear, its first and last hole go onto the 7L beams. At the front, its two upper holes go onto the posts.
-1 71 40 -100 200 0 1 0 0 0 1 1 0 0 64179.dat
-1 71 -40 -100 200 0 1 0 0 0 1 1 0 0 64179.dat
+0 !BRICKSTUDIO ID 53
+1 0 0 -140 300 0 -1 0 0 0 -1 1 0 0 32523.dat
 0 STEP
-0 // On the two front beams of the base, count from the rear. Push black pins from above into holes 11 and 13 of both.
-1 0 -40 -30 180 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 40 -30 180 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 -40 -30 220 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 40 -30 220 0 -1 0 1 0 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 54
+1 1 0 -400 300 1 0 0 0 1 0 0 0 1 6558.dat
+0 !BRICKSTUDIO ID 55
+1 1 0 -440 300 1 0 0 0 1 0 0 0 1 6558.dat
 0 STEP
-0 // Move the foot of the tower in under the arm from the front. Set it onto the pins with the two outer holes under each frame. The red button is now under the arm.
+0 !BRICKSTUDIO ID 56
+1 0 0 -420 300 0 -1 0 0 0 -1 1 0 0 32523.dat
 0 STEP
-0 // Build the upper posts on the table. Hold two white 15L beams upright. Push black pins from outside into holes 1 and 3 from the bottom. Press a grey 7L beam onto each pair with its top hole and hole 5 from the bottom.
-1 15 20 -540 240 0 1 0 0 0 1 1 0 0 32278.dat
-1 15 -20 -540 240 0 1 0 0 0 1 1 0 0 32278.dat
-1 0 30 -440 240 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 30 -400 240 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -30 -440 240 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -30 -400 240 1 0 0 0 1 0 0 0 1 2780.dat
-1 71 40 -380 240 0 1 0 0 0 1 1 0 0 32524.dat
-1 71 -40 -380 240 0 1 0 0 0 1 1 0 0 32524.dat
+0 !BRICKSTUDIO ID 57
+1 1 0 -560 40 1 0 0 0 1 0 0 0 1 6558.dat
 0 STEP
-0 // Count from the top. Push black pins from outside into holes 1 and 3 of both lower posts. Press on the upper posts from outside with holes 2 and 4 of their 7L beams, counted from the bottom. The white beams meet end to end.
-1 0 30 -380 240 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 30 -340 240 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -30 -380 240 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -30 -340 240 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 58
+1 15 0 -540 40 1 0 0 0 0 -1 0 1 0 95652.dat
 0 STEP
-0 // Build the sensor head on the table. Push the short end of a long blue pin into the short arm of a white L beam, in the hole next to the corner. Slide on the ultrasonic sensor, eyes down.
-1 15 -20 -660 220 0 -1 0 -1 0 0 0 0 -1 32526.dat
-1 1 0 -680 140 1 0 0 0 1 0 0 0 1 6558.dat
-1 15 0 -660 140 1 0 0 0 0 -1 0 1 0 95652.dat
+0 !BRICKSTUDIO ID 26
+1 15 40 -80 300 0 1 0 0 0 1 1 0 0 32526.dat
 0 STEP
-0 // Press a second white L beam onto the blue pin, turned the same way as the first one. Push a grey 3L axle through both corner holes and the sensor.
-1 15 20 -660 220 0 -1 0 -1 0 0 0 0 -1 32526.dat
-1 71 0 -660 140 1 0 0 0 1 0 0 0 1 4519.dat
+0 !BRICKSTUDIO ID 27
+1 0 30 0 300 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 28
+1 0 30 0 340 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 29
+1 0 30 -20 300 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 30
+1 0 30 -60 300 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // Take two more white L beams, one for each side of the tower. Push black pins from inside into holes 3 and 5 of the long arms, counted from the corner.
-1 15 40 -660 160 0 -1 0 1 0 0 0 0 1 32526.dat
-1 15 -40 -660 160 0 -1 0 1 0 0 0 0 1 32526.dat
-1 0 30 -660 160 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 30 -660 200 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -30 -660 160 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -30 -660 200 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 31
+1 15 20 0 300 0 -1 0 1 0 0 0 0 1 32278.dat
 0 STEP
-0 // Push black pins from outside into holes 2 and 4 of both tower posts, counted from the top.
-1 0 30 -660 240 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 30 -620 240 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -30 -660 240 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -30 -620 240 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 32
+1 15 20 -160 300 0 -1 0 0 0 -1 1 0 0 32278.dat
 0 STEP
-0 // Hold the sensor head behind the tower. From each side, press on a white L beam, its short arm down. Its two pins go into holes 2 and 4 of the head beams, counted from the sensor.
+0 !BRICKSTUDIO ID 33
+1 0 30 -260 300 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 34
+1 0 30 -300 300 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // Build the clip on the two grey 13L beams. Count from the right. Push black pins into hole 6 of both and hole 2 of the rear one. Push a long blue pin, short end first, into hole 2 of the front one.
-1 0 100 -10 80 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 100 -10 160 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 180 -10 80 0 -1 0 1 0 0 0 0 1 2780.dat
-1 1 180 -20 160 0 1 0 -1 0 0 0 0 1 6558.dat
+0 !BRICKSTUDIO ID 35
+1 71 40 -300 300 0 -1 0 0 0 -1 1 0 0 32524.dat
 0 STEP
-0 // Press two grey 5L beams lengthwise onto the pins with their end holes. The blue pin sticks out on top.
-1 71 100 -20 120 1 0 0 0 1 0 0 0 1 32316.dat
-1 71 180 -20 120 1 0 0 0 1 0 0 0 1 32316.dat
+0 !BRICKSTUDIO ID 36
+1 0 30 -320 300 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 37
+1 0 30 -360 300 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // Count both 5L beams from the rear. Push black pins into hole 2 of both and hole 4 of the left one. Press a grey 7L beam across onto the two pins in holes 2, with its holes 1 and 5 from the left.
-1 0 100 -30 100 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 180 -30 100 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 100 -30 140 0 -1 0 1 0 0 0 0 1 2780.dat
-1 71 160 -40 100 0 0 1 0 1 0 -1 0 0 32524.dat
+0 !BRICKSTUDIO ID 38
+1 4 20 -420 300 0 -1 0 0 0 -1 1 0 0 32525.dat
 0 STEP
-0 // Build the lever on the table. Take a grey 9L beam and count from the left. Push black pins from above into holes 7 and 9. Press a red 3L beam onto them as a grip.
-1 71 180 -40 140 0 0 1 0 1 0 -1 0 0 40490.dat
-1 0 220 -50 140 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 260 -50 140 0 -1 0 1 0 0 0 0 1 2780.dat
-1 4 240 -60 140 0 0 1 0 1 0 -1 0 0 32523.dat
+0 !BRICKSTUDIO ID 39
+1 0 30 -480 300 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 40
+1 0 30 -520 300 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // Press hole 1 of the lever onto the free black pin. Push the grip to the rear to close the clip. On the way back, the blue pin stops the lever.
+0 !BRICKSTUDIO ID 41
+1 15 40 -460 300 0 -1 0 0 0 -1 1 0 0 32526.dat
 0 STEP
-0 // Put the battery into the EV3. Turn the screen up and ports 1–4 to the front. Press the EV3 onto the four free pins beside the motor. They go into the outer holes of the three-hole rows next to the motor.
-1 15 -180 -100 -80 -1 0 0 0 1 0 0 0 -1 95646c01.dat
+0 !BRICKSTUDIO ID 42
+1 0 30 -540 300 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 43
+1 0 30 -540 340 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // Look from the rear. Plug the cable of the large motor into port A. Lay its spare length flat under the motor.
+0 !BRICKSTUDIO ID 44
+1 4 20 -540 240 0 -1 0 1 0 0 0 0 1 32525.dat
 0 STEP
-0 // Look from the front. Plug the cable of the touch sensor into port 1.
+0 !BRICKSTUDIO ID 45
+1 0 30 -540 160 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 46
+1 0 30 -540 200 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // Plug the 50 cm cable into the top of the ultrasonic sensor. Lead it over the top of the tower and down in front of it. Plug it into port 4. No cable may touch the arm.
+0 !BRICKSTUDIO ID 47
+1 71 40 -540 120 0 -1 0 1 0 0 0 0 1 40490.dat
 0 STEP
-0 // Swing the arm up by hand until it stands upright. The ultrasonic sensor now looks straight down onto the button. Swing the arm down again until it presses the button.
+0 !BRICKSTUDIO ID 48
+1 0 30 -540 80 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 49
+1 0 30 -540 120 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 !BRICKSTUDIO ID 50
+1 15 20 -540 120 0 -1 0 -1 0 0 0 0 -1 32526.dat
+0 STEP
+0 STEP
+0 !BRICKSTUDIO ID 59
+1 71 0 -540 40 1 0 0 0 1 0 0 0 1 32073.dat
+0 STEP
+0 !BRICKSTUDIO ID 60
+1 71 0 0 160 1 0 0 0 1 0 0 0 1 60485.dat
+0 STEP
+0 !BRICKSTUDIO ID 61
+1 71 0 0 440 1 0 0 0 1 0 0 0 1 60485.dat
+0 STEP
+0 !BRICKSTUDIO ID 62
+1 71 -40 0 160 0 0 1 0 1 0 -1 0 0 3713.dat
+0 !BRICKSTUDIO ID 63
+1 71 -40 0 440 0 0 1 0 1 0 -1 0 0 3713.dat
+0 STEP
+0 !BRICKSTUDIO ID 64
+1 15 -60 0 300 0 -1 0 1 0 0 0 0 1 32278.dat
+0 STEP
+0 !BRICKSTUDIO ID 65
+1 71 -80 0 160 0 0 1 0 1 0 -1 0 0 3713.dat
+0 !BRICKSTUDIO ID 66
+1 71 -80 0 440 0 0 1 0 1 0 -1 0 0 3713.dat
+0 STEP
+0 !BRICKSTUDIO ID 67
+1 71 40 0 160 0 0 1 0 1 0 -1 0 0 3713.dat
+0 !BRICKSTUDIO ID 68
+1 71 40 0 440 0 0 1 0 1 0 -1 0 0 3713.dat
+0 STEP
+0 !BRICKSTUDIO ID 69
+1 15 60 0 300 0 -1 0 1 0 0 0 0 1 32278.dat
+0 STEP
+0 !BRICKSTUDIO ID 70
+1 71 80 0 160 0 0 1 0 1 0 -1 0 0 3713.dat
+0 !BRICKSTUDIO ID 71
+1 71 80 0 440 0 0 1 0 1 0 -1 0 0 3713.dat
+0 STEP
+0 !BRICKSTUDIO ID 72
+1 15 320 -101 80 1 0 0 0 1 0 0 0 1 95646c01.dat
+0 STEP
+0 !BRICKSTUDIO ID 73
+1 0 260 -11 200 0 -1 0 1 0 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 74
+1 0 380 -11 200 0 -1 0 1 0 0 0 0 1 2780.dat
+0 STEP
+0 !BRICKSTUDIO ID 75
+1 71 320 -1 200 0 0 1 0 1 0 -1 0 0 32524.dat
+0 STEP
+0 !BRICKSTUDIO ID 76
+1 0 260 -11 -40 0 -1 0 1 0 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 77
+1 0 380 -11 -40 0 -1 0 1 0 0 0 0 1 2780.dat
+0 STEP
+0 !BRICKSTUDIO ID 78
+1 71 320 -1 -40 0 0 1 0 1 0 -1 0 0 32524.dat
+0 STEP
+0 STEP
+0 STEP
+0 STEP
+0 STEP
+0 STEP
+0 STEP
+0 STEP
+0 STEP
+0 STEP
+0 STEP
+0 STEP
+0 STEP
+0 STEP

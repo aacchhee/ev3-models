@@ -414,7 +414,24 @@ class Spirograph(Mechanism):
         self.motor(SPIRO_PORTS["table"], degrees=60, speed=8)
 
 
+class SampleLab(Mechanism):
+    """Check the echo from the loaded reference plate."""
+
+    def motor(self, *args, **kwargs):
+        raise ValueError("this measuring bench has no motors")
+
+    def stop_all(self):
+        raise ValueError("this measuring bench has no motors")
+
+    @command
+    def signal_echo(self):
+        self.led("green")
+        self.wait(0.15)
+        self.led("off")
+
+
 BUILDERS = {
+    "sample-lab": Model(45544, "Sample Lab", SampleLab, "sample-lab", {"4":"ultrasonic"}),
     "ev3ram-radar": Model(45544, "Radar System", Ev3RamRadar, "ev3ram-radar",
                           {"A": "large", "1": "color", "2": "touch", "4": "ultrasonic"}, roles=RADAR_PORTS),
     "ev3ram-never-ending-game-core": Model(45544, "Never Ending Game · Core", Ev3RamNeverEndingGameCore, "ev3ram-never-ending-game-core", {"A": "medium", "1": "touch"}),

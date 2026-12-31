@@ -103,3 +103,8 @@ relay-rover:
   text:
     - ["Charge the pack below ports 1–4 with the rover assembled. You can also change six AA cells from below.", "Lad batteriet under portene 1–4 mens bilen er satt sammen. Du kan også bytte seks AA-batterier fra undersiden.", "Заряжайте аккумулятор через гнездо под портами 1–4 без разборки. Шесть батареек AA можно сменить снизу.", "Lade den Akku am fertigen Wagen unter den Anschlüssen 1–4. Auch die sechs AA-Zellen kannst du von unten wechseln."]
   robots: [relay-rover]
+sample_lab:
+  text:
+    - ["Charge the pack under ports 1 to 4.", "Lad batteriet under portene 1 til 4.", "Заряжай аккумулятор под портами 1–4.", "Lade den Akku unter den Anschlüssen 1 bis 4."]
+    - ["Six AA cells also fit. Unplug the lead and turn the EV3 over.", "Seks AA-batterier passer også. Trekk ut kabelen og snu EV3.", "Подойдут и шесть батареек AA. Отсоедини кабель и переверни EV3.", "Auch sechs AA-Zellen passen. Zieh das Kabel ab und dreh den EV3 um."]
+  robots: [sample-lab]
