@@ -1,0 +1,8 @@
+{
+  "name": "Open Rocker",
+  "guide": "illustrated",
+  "model": "cad/machines/geometry/models/fll-662/model.ldr",
+  "api": [
+    "open-rocker"
+  ]
+}
