@@ -1,0 +1,13 @@
+# Reviewed model inputs: 0363212b4a51ec5b61c0fc09596e780edd6c675f13944f6c52c611c964096e7d
+# Use the colour sensor option in BUILD.md and option.ldr, wired as
+# in profile.json. The 55976 tyres span 142 LDU in diameter and sit
+# about 304.5 LDU apart. Estimate sensor offsets from the 95650 lenses
+# and 95652 transducers, centring the range beam.
+cyberbot:
+  ports: BC
+  sign: 1
+  diameter: 56.8
+  spacing: 121.8
+  sensors: [touch, '', color, ultrasonic]
+  rangeOffset: 60
+  colorOffset: 88

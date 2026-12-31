@@ -1,0 +1,14 @@
+# Reviewed model inputs: faa705be4844c67c8d24a7d48fdd61752eab21e04ded259ff2bc8b98ec85fb38
+# CREDITS.md and profile.json put C on the left, with the infrared
+# sensor leading at negative motor speed. In model.ldr the 56145 rims
+# sit at z = ±220 LDU. Estimate travel from the 53992 belt drawing,
+# about twelve 8 mm pitches per turn, ignoring slip. The 95654 lens
+# sits about 134 mm ahead of the track midpoint. The simulated range
+# origin stops at 80 mm.
+wytch3:
+  ports: CB
+  sign: -1
+  diameter: 30.56
+  spacing: 176
+  sensors: ['', '', '', infrared]
+  rangeOffset: 80

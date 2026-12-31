@@ -1,4 +1,5 @@
 {
+  "simulation": true,
   "name": "NXT Camp Bot",
   "api": [
     "nxt-camp-bot"

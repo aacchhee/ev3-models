@@ -1,4 +1,5 @@
 {
+  "simulation": true,
   "name": "Robot Educator",
   "youtube": "https://www.youtube.com/watch?v=V-G9_qiH7Qc",
   "api": [

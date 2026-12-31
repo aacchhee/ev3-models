@@ -1,4 +1,5 @@
 {
+  "simulation": true,
   "name": "DroidBot 2.0",
   "api": [
     "droidbot-2"

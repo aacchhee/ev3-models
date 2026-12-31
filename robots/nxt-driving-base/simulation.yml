@@ -1,0 +1,10 @@
+# Reviewed model inputs: 5dc684a203c416f1b992217738d3d80e7e17c6ff9d1723e953a78cdd38932a9a
+# In model.ldr the 55976 tyre treads span 142 LDU in diameter and
+# their centres sit at x = ±155 LDU. Use the unloaded tread diameter.
+# BUILD.md and profile.json put the left motor on B and the right on C.
+nxt-driving-base:
+  ports: BC
+  sign: 1
+  diameter: 56.8
+  spacing: 124
+  sensors: ['', '', '', '']

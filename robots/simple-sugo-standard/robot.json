@@ -1,4 +1,5 @@
 {
+  "simulation": true,
   "name": "Simple SuGO with standard parts",
   "api": ["simple-sugo-standard"],
   "boxedGuide": true,
