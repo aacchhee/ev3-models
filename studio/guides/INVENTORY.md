@@ -8,6 +8,7 @@
 | [BOBB3E](../../robots/bobb3e) | [Kenneth R. Madsen](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf) · [YouTube](https://www.youtube.com/watch?v=DZeCm7LZRc4) | `bobb3e` |
 | [Chebyshev Walker](../../robots/chebyshev-walker) | [Brick Studio](https://en.tcheb.ru/plantigrade-machine/) | `chebyshev-walker` |
 | [Chebyshev Wheelchair](../../robots/chebyshev-wheelchair) | [Brick Studio](https://en.tcheb.ru/wheelchair/) | `chebyshev-wheelchair` |
+| [Coin Pusher](../../robots/ev3ram-coin-pusher) | [EV3 Robots and More](https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-coin-pusher/) | `ev3ram-coin-pusher` |
 | [Color Sorter](../../robots/color-sorter) | [LEGO](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us) · [YouTube](https://www.youtube.com/watch?v=PQcxRmU_dY8) | `color-sorter` |
 | [Compact Bot](../../robots/compact-bot) | [Brian Wheeler](https://ev3lessons.com/RobotDesigns/instructions/compact-bot_ball-caster.lxf) | `compact-bot` |
 | [COR3](../../robots/cor3) | [Michael Buss Andersen](https://ev3lessons.com/RobotDesigns/instructions/COR3.pdf) · [YouTube](https://www.youtube.com/watch?v=WeGljInfG8w) | `cor3` |
@@ -51,6 +52,7 @@
 | [NXT Driving Base](../../robots/nxt-driving-base) | [Muhannad Al-Khodari](https://ev3lessons.com/RobotDesigns/instructions/NXTBase.pdf) | `nxt-driving-base` |
 | [NXT Rov3r](../../robots/nxt-rov3r) | [Ahmad Sahar](https://ev3lessons.com/RobotDesigns/instructions/NXTRov3r.pdf) | `nxt-rov3r` |
 | [NXTBot](../../robots/nxtbot) | [Tim, Team Cassapeia](https://ev3lessons.com/RobotDesigns/instructions/NXTBot.lxf) | `nxtbot` |
+| [Open Rocker](../../robots/open-rocker) | [Brick Studio](https://www.fllcasts.com/materials/662-iftx-a-useless-machine-built-from-lego-mindstorms-ev3) | `open-rocker` |
 | [Paddle Skiff](../../robots/paddle-skiff) | Brick Studio · [Fllcasts](https://www.fllcasts.com/materials/747-gen-lego-mindstorms-ev3-pedalo-robot) | `paddle-skiff` |
 | [Passive Scoop](../../robots/passive-scoop) | Brick Studio · [Fllcasts](https://www.fllcasts.com/materials/363-simple-catch-bot-lego-mindstorms-robot-for-catching-objects) | `passive-scoop` |
 | [PLOTT3R](../../robots/plott3r) | [Ralph Hempel](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf) · [YouTube](https://www.youtube.com/watch?v=ixobQ1VvOUk) | `plott3r` |

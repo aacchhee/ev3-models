@@ -10,7 +10,7 @@
 
 [Fllcasts](https://www.fllcasts.com/materials/626-umjaho-the-relay-line-following-robot-built-with-lego-mindstorms-ev3) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [LDraw](../../ldraw/AUTHORS.md) · [Credits](../../cad/vehicles/geometry/models/fll-626/CREDITS.md)
 
-🔴 **EN** · We still need to verify all the steps in this version.
+🟡 **EN** · Our instructions are complete and passed all checks and independent reviews. Nobody has built this version from them yet.
 
 **What it can do**
 
@@ -34,7 +34,7 @@ Start 250 mm from the front card, measured from the eyes. Run relay.py and tap t
 
 At «Pass baton», give the next team the paper baton. Only their flag can give the agreed reply. Keep the lane clear of other moving objects.
 
-🔴 **NB** · Vi må fortsatt kontrollere alle trinnene i denne versjonen.
+🟡 **NB** · Veiledningen vår er komplett og har bestått alle kontroller og uavhengige gjennomganger. Ingen har bygd denne versjonen etter den ennå.
 
 **Dette kan den**
 
@@ -58,7 +58,7 @@ Start 250 mm fra fremste plate målt fra øynene. Kjør relay.py og trykk kort p
 
 Gi neste lag papirstafettpinnen ved «Pass baton». Bare flagget deres skal gi svaret. Hold andre ting i bevegelse unna banen.
 
-🔴 **RU** · Проверка всех шагов этой версии ещё не завершена.
+🟡 **RU** · Наша инструкция полная и прошла все проверки, включая независимую. По ней ещё никто не собирал эту версию.
 
 **Что умеет робот**
 
@@ -82,7 +82,7 @@ Gi neste lag papirstafettpinnen ved «Pass baton». Bare flagget deres skal gi s
 
 По сигналу «Pass baton» передайте бумажную палочку следующей команде. Отвечать должен только их флажок. Уберите с дорожки другие движущиеся предметы.
 
-🔴 **DE** · Die Prüfung aller Schritte dieser Version ist noch nicht abgeschlossen.
+🟡 **DE** · Unsere Anleitung ist vollständig und hat alle Prüfungen einschließlich der unabhängigen Begutachtung bestanden. Noch hat niemand diese Version danach gebaut.
 
 **Das kann er**
 

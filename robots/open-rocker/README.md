@@ -12,6 +12,8 @@ Illustrated
 
 [Parts and cables](PARTS.md)
 
+[Python example, simulation and changing ports](PYTHON.md)
+
 Source · [Brick Studio](https://www.fllcasts.com/materials/662-iftx-a-useless-machine-built-from-lego-mindstorms-ev3)
 
 [Python profiles](profile.json) · `open-rocker`

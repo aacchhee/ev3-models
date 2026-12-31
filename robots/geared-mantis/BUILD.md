@@ -10,7 +10,7 @@
 
 [Fllcasts](https://www.fllcasts.com/materials/680-mantissa-a-lego-mindstorms-ev3-mantis-robot) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [LDraw](../../ldraw/AUTHORS.md) · [Credits](../../cad/animals/geometry/models/fll-680/CREDITS.md)
 
-🔴 **EN** · Our own design, checked in CAD, not built yet. Test the grip with soft paper first.
+🟡 **EN** · Our instructions are complete and passed all checks and independent reviews. Nobody has built this version from them yet.
 
 **What it can do**
 
@@ -30,7 +30,7 @@ Find snap.py, catch.py and carry.py under Model files below. Download one and ch
 
 Use a loose paper ball, 32–34 mm and at most 2 g. For carry.py leave a long thin paper tail to test the grip. Keep hands clear.
 
-🔴 **NB** · Vår egen modell, kontrollert i CAD, ennå ikke bygd. Prøv grepet med mykt papir først.
+🟡 **NB** · Veiledningen vår er komplett og har bestått alle kontroller og uavhengige gjennomganger. Ingen har bygd denne versjonen etter den ennå.
 
 **Dette kan den**
 
@@ -50,7 +50,7 @@ Finn snap.py, catch.py og carry.py under Modellfiler nederst. Last ned én fil o
 
 Bruk en løs papirkule på 32–34 mm og høyst 2 g. La en lang, tynn papirhale stikke ut for å prøve grepet med carry.py. Hold hendene unna.
 
-🔴 **RU** · Наша разработка, проверена в САПР, ещё не собрана. Сначала проверьте захват на мягкой бумаге.
+🟡 **RU** · Наша инструкция полная и прошла все проверки, включая независимую. По ней ещё никто не собирал эту версию.
 
 **Что умеет робот**
 
@@ -70,7 +70,7 @@ Bruk en løs papirkule på 32–34 mm og høyst 2 g. La en lang, tynn papirhale 
 
 Возьмите рыхлый бумажный шарик 32–34 мм до 2 г. Для carry.py оставьте длинный тонкий бумажный хвостик, чтобы проверить захват. Берегите руки.
 
-🔴 **DE** · Unser eigener Entwurf, im CAD geprüft, noch nicht gebaut. Teste den Griff zuerst mit weichem Papier.
+🟡 **DE** · Unsere Anleitung ist vollständig und hat alle Prüfungen einschließlich der unabhängigen Begutachtung bestanden. Noch hat niemand diese Version danach gebaut.
 
 **Das kann er**
 

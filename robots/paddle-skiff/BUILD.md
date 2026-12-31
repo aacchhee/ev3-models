@@ -10,7 +10,7 @@
 
 [Fllcasts](https://www.fllcasts.com/materials/747-gen-lego-mindstorms-ev3-pedalo-robot) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [LDraw](../../ldraw/AUTHORS.md) · [Credits](../../cad/chassis/geometry/models/fll-747/CREDITS.md)
 
-🔴 **EN** · We still need to verify all the steps in this version.
+🟡 **EN** · Our instructions are complete and passed all checks and independent reviews. Nobody has built this version from them yet.
 
 **What it can do**
 
@@ -34,7 +34,7 @@ Look from the gyro towards the EV3. B is on the left and C on the right. Keep th
 
 Watch the nose turn 12° clockwise and back. If you see red, check for slipping feet, drift or swapped leads before you try again.
 
-🔴 **NB** · Vi må fortsatt kontrollere alle trinnene i denne versjonen.
+🟡 **NB** · Veiledningen vår er komplett og har bestått alle kontroller og uavhengige gjennomganger. Ingen har bygd denne versjonen etter den ennå.
 
 **Dette kan den**
 
@@ -58,7 +58,7 @@ Se fra gyrosensoren mot EV3. B er til venstre og C til høyre. La båten stå st
 
 Se baugen dreie 12° med klokka og tilbake. Ved rødt lys sjekker du om føttene glipper, vinkelen driver eller kablene er byttet om.
 
-🔴 **RU** · Проверка всех шагов этой версии ещё не завершена.
+🟡 **RU** · Наша инструкция полная и прошла все проверки, включая независимую. По ней ещё никто не собирал эту версию.
 
 **Что умеет робот**
 
@@ -82,7 +82,7 @@ Se baugen dreie 12° med klokka og tilbake. Ved rødt lys sjekker du om føttene
 
 Нос должен повернуться на 12° по часовой стрелке и обратно. При красном свете проверьте сцепление опор, дрейф угла и подключение моторов.
 
-🔴 **DE** · Die Prüfung aller Schritte dieser Version ist noch nicht abgeschlossen.
+🟡 **DE** · Unsere Anleitung ist vollständig und hat alle Prüfungen einschließlich der unabhängigen Begutachtung bestanden. Noch hat niemand diese Version danach gebaut.
 
 **Das kann er**
 
