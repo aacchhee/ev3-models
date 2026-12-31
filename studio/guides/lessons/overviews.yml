@@ -9,7 +9,7 @@ cor3:
   - ["It turns on the spot, because a steel ball holds up the back.","Den snur på stedet fordi en stålkule bærer bakenden.","Он разворачивается на месте: сзади его держит стальной шарик.","Er dreht auf der Stelle, denn hinten trägt ihn eine Stahlkugel."]
 homi3:
   - ["Rails all the way round protect the wheels from bumps.","Skinner hele veien rundt beskytter hjulene mot støt.","Рама со всех сторон защищает колёса от ударов.","Schienen rundherum schützen die Räder vor Stößen."]
-  - ["A geared motor in the middle is ready for a lift or an arm.","En motor med tannhjul i midten er klar for en heis eller en arm.","Мотор с шестернями в центре готов поднимать груз или двигать руку.","Ein Motor mit Zahnrädern in der Mitte ist bereit für einen Lift oder einen Arm."]
+  - ["The medium motor turns an empty shaft through two bevel gears. Leave it unloaded.", "Den mellomstore motoren dreier en tom aksel med to vinkelgir. La den gå uten last.", "Средний мотор вращает свободную ось через две конические шестерни. Не нагружай её.", "Der mittlere Motor dreht eine freie Achse über zwei Kegelräder. Lass sie unbelastet."]
   - ["The colour sensor looks down and finds lines on the floor.","Fargesensoren ser ned og finner linjer på gulvet.","Датчик цвета смотрит вниз и находит линии на полу.","Der Farbsensor schaut nach unten und findet Linien auf dem Boden."]
 simple-sugo:
   - ["Two colour sensors spot the white edge before the robot leaves the ring.","To fargesensorer ser den hvite kanten før roboten kjører ut av ringen.","Два датчика цвета замечают белый край раньше, чем робот выедет с ринга.","Zwei Farbsensoren sehen den weißen Rand, bevor der Roboter den Ring verlässt."]
