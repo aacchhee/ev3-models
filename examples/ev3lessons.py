@@ -377,14 +377,55 @@ def seesaw(robot):
             robot.rock_once()
 
 
-@brick_lesson(robot=build.Porter)
+@brick_lesson(robot=build.Porter, max_iterations=24)
 def porter(robot):
-    key = robot.remote(4)
-    robot.log(key)
-    if key == 5:
-        robot.step()
-    elif key == 9:
-        robot.steer_barrow()
+    # Accept a launch press or a new press. Require release before motion.
+    robot.led("orange")
+    arm = 0
+    ticks = 0
+    while arm < 2 and ticks < 24:
+        ticks += 1
+        if robot.button(2):
+            arm = 1
+        elif arm == 1:
+            arm = 2
+        if arm < 2:
+            robot.wait(0.2)
+    if arm == 2:
+        robot.led("green")
+        robot.wait(1)
+        robot.reset_motor_angle("A")
+        robot.reset_motor_angle("D")
+        side = 0
+        steps = 0
+        while steps < 24:
+            heading, distance = robot.beacon()
+            if distance < 15 or distance > 85:
+                break
+            target = 0
+            # Drag only on the forward stroke of the opposite foot.
+            if heading < -4 and steps % 6 == 4:
+                target = 1
+            elif heading > 4 and steps % 6 == 1:
+                target = -1
+            # A neutral phase always separates the two contact phases.
+            if target != side:
+                if target == 1:
+                    robot.motor_to("A", 87, speed=20, tolerance=2)
+                elif target == -1:
+                    robot.motor_to("A", -87, speed=20, tolerance=2)
+                else:
+                    robot.motor_to("A", 0, speed=20, tolerance=2)
+            side = target
+            check, present = robot.beacon()
+            if present < 15 or present > 85:
+                break
+            # Correct encoder error instead of accumulating it over 24 moves.
+            remaining = robot.motor_angle("D") + (steps + 1) * 60
+            if remaining < 52 or remaining > 68:
+                break
+            robot.drive(degrees=remaining, speed=-20)
+            steps += 1
 
 
 @brick_lesson(robot=build.ImPossibleToo)

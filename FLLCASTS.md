@@ -2,7 +2,7 @@
 
 This draft maps **138 material numbers** from the public
 [FLLCasts EV3 index](https://www.fllcasts.com/materials?tag=ev3) to
-45 new Python exercises and the existing DINOR3X program. The numbers
+48 new Python exercises and the existing DINOR3X program. The numbers
 identify source entries. Related versions and repeated designs can share
 an exercise. Every exercise works offline with fixed synthetic inputs.
 
@@ -125,7 +125,8 @@ The repository contains no third-party build files or programs.
 | `fll-line` | Motion | [414 Led Line Follower](https://www.fllcasts.com/materials/414-led-simple-lego-mindstorms-ev3-line-following-robot) |
 | `fll-relay` | Motion | [626 Umjaho](https://www.fllcasts.com/materials/626-umjaho-the-relay-line-following-robot-built-with-lego-mindstorms-ev3) |
 | `fll-dual` | Motion | [69 WRO Elementary](https://www.fllcasts.com/materials/69-wro-robot-2014-elementary) |
-| `fll-gyro` | Motion | [747 Gen](https://www.fllcasts.com/materials/747-gen-lego-mindstorms-ev3-pedalo-robot) · [750 Barco](https://www.fllcasts.com/materials/750-barco-lego-mindstorms-ev3-sailboat-robot) · [794 Competition Light Gyro](https://www.fllcasts.com/materials/794-ev3-competition-robot-light-and-gyro-sensor) |
+| `fll-paddle` | Motion | [747 Gen](https://www.fllcasts.com/materials/747-gen-lego-mindstorms-ev3-pedalo-robot) |
+| `fll-gyro` | Motion | [750 Barco](https://www.fllcasts.com/materials/750-barco-lego-mindstorms-ev3-sailboat-robot) · [794 Competition Light Gyro](https://www.fllcasts.com/materials/794-ev3-competition-robot-light-and-gyro-sensor) |
 | `fll-light-gyro` | Motion | [773 Robotics Supreme](https://www.fllcasts.com/materials/773-robotics-supreme-lego-mindstorms-ev3-yacht-robot) |
 | `fll-turtle` | Motion | [393 Maze Runner](https://www.fllcasts.com/materials/393-maze-runner-lego-mindstorms-robot-for-maze-runs) · [639 Turtle](https://www.fllcasts.com/materials/639-turtle-the-direction-following-turtle-robot-built-with-lego-mindstorms-ev3) |
 | `fll-reverse` | Motion | [77 Frankenstein](https://www.fllcasts.com/materials/77-frankenstein-lego-robot-with-motors-in-opposite-directions) · [361 Strange Bot](https://www.fllcasts.com/materials/361-strange-bot-lego-robot-with-two-motors-in-reverse-direction) |
@@ -136,7 +137,9 @@ The repository contains no third-party build files or programs.
 | `fll-ring` | Motion | [345 Sumo Competition](https://www.fllcasts.com/materials/345-sumo-competition-robot-from-lego-mindstorms-ev3) · [591 Squmo](https://www.fllcasts.com/materials/591-squmo-lego-mindstorms-ev3-short-square-sumo-robot) · [951 Chester](https://www.fllcasts.com/materials/951-chester-3-kilograms-sumo-monstrosity-robot) |
 | `fll-track-tool` | Motion | [365 MotoCar](https://www.fllcasts.com/materials/365-motocar-bot-lego-mindstorms-robot-that-is-kind-of-like-a-forklift) · [413 Dotty](https://www.fllcasts.com/materials/413-dotty-lego-mindstorms-ev3-kicking-robot) · [442 New Spy](https://www.fllcasts.com/materials/442-the-new-spy-lego-mindstorms-ev3-humanoid-robot) · [577 Arnold](https://www.fllcasts.com/materials/577-arnold-a-lego-mindstorms-ev3-dump-truck) |
 | `fll-rack` | Motion | [403 Boomer](https://www.fllcasts.com/materials/403-boomer-car-with-two-driving-large-motors-built-with-lego-mindstorms-ev3) · [461 Clank](https://www.fllcasts.com/materials/461-clank-lego-ev3-ammo-truck) · [625 Comet](https://www.fllcasts.com/materials/625-comet-a-lego-mindstorms-ev3-formula-1-racing-car) |
-| `fll-car` | Motion | [404 Small Boomer](https://www.fllcasts.com/materials/404-small-boomer-lego-mindstorms-car-with-two-wheel-drive-with-one-large-motor) · [430 Mack](https://www.fllcasts.com/materials/430-mack-truck-built-from-lego-mindstorms-ev3) · [642 SkiD00](https://www.fllcasts.com/materials/642-skid00-the-lego-mindstorms-ev3-snowmobile-robot) · [676 Capa](https://www.fllcasts.com/materials/676-capa-a-lego-mindstorms-ev3-hammer-shark-robot) |
+| `fll-trail` | Motion | [642 SkiD00](https://www.fllcasts.com/materials/642-skid00-the-lego-mindstorms-ev3-snowmobile-robot) |
+| `fll-shaft` | Motion | [404 Small Boomer](https://www.fllcasts.com/materials/404-small-boomer-lego-mindstorms-car-with-two-wheel-drive-with-one-large-motor) |
+| `fll-car` | Motion | [430 Mack](https://www.fllcasts.com/materials/430-mack-truck-built-from-lego-mindstorms-ev3) · [676 Capa](https://www.fllcasts.com/materials/676-capa-a-lego-mindstorms-ev3-hammer-shark-robot) |
 | `fll-car` | Motion | [860 Mack](https://www.fllcasts.com/materials/860-mack-truck-built-from-lego-mindstorms-ev3) |
 | `fll-diff` | Motion | [405 Francesco](https://www.fllcasts.com/materials/405-francesco-simple-lego-ev3-car-with-differential-rear-wheel-drive) · [861 Francesco 2](https://www.fllcasts.com/materials/861-francesco-2-simple-lego-ev3-car-with-differential-rear-wheel-drive) |
 | `fll-small-car` | Motion | [383 Dwell](https://www.fllcasts.com/materials/383-dwell-lego-mindstorms-ev3-car-with-a-medium-motor) |

@@ -380,14 +380,42 @@ WALKER_PORTS = {"crank": "B", "gyro": "1", "eyes": "2", "halt": "3"}
 
 
 class ChebyshevWalker(Mechanism):
-    """Move the suspended linkage slowly with the feet clear."""
+    """Make a short movement with the walker on a clear level floor."""
 
     @command
     def test_crank(self):
         self.motor(WALKER_PORTS["crank"], seconds=0.25, speed=6)
 
 
-CHAIR_PORTS = {"left_motor": "C", "right_motor": "B", "eyes": "2"}
+ROPE_PORTS = {"head": "B", "sled": "C", "range_sensor": "1"}
+
+
+class RopeMaker(Mechanism):
+    """With no yarn fitted, check one eye at a time."""
+
+    @command
+    def test_head(self):
+        self.motor(ROPE_PORTS["head"], seconds=0.3, speed=12)
+
+    @command
+    def test_sled(self):
+        self.motor(ROPE_PORTS["sled"], seconds=0.3, speed=12)
+
+
+ROVER_PORTS = {"selector": "B", "heading": "2", "floor": "3"}
+
+
+class OneMotorRover(Mechanism):
+    """Reverse to advance the other wheel."""
+
+    @command
+    def try_selector(self):
+        self.motor(ROVER_PORTS["selector"], degrees=165, speed=15)
+        self.wait(0.15)
+        self.motor(ROVER_PORTS["selector"], degrees=165, speed=-15)
+
+
+CHAIR_PORTS = {"left_motor": "C", "right_motor": "B", "eyes": "2", "gyro": "3"}
 
 
 class ChebyshevWheelchair(Robot):
@@ -414,15 +442,47 @@ class Spirograph(Mechanism):
         self.motor(SPIRO_PORTS["table"], degrees=60, speed=8)
 
 
+class SampleLab(Mechanism):
+    """Check the echo from the loaded reference plate."""
+
+    def motor(self, *args, **kwargs):
+        raise ValueError("this measuring bench has no motors")
+
+    def stop_all(self):
+        raise ValueError("this measuring bench has no motors")
+
+    @command
+    def signal_echo(self):
+        self.led("green")
+        self.wait(0.15)
+        self.led("off")
+
+
+class OpenRocker(Mechanism):
+    """Check the switch with the motor lead disconnected."""
+
+    @command
+    def signal_contact(self):
+        self.led("green")
+        self.wait(0.15)
+        self.led("off")
+
+
 BUILDERS = {
+    "sample-lab": Model(45544, "Sample Lab", SampleLab, "sample-lab", {"4":"ultrasonic"}),
+    "open-rocker": Model(45544, "Open Rocker", OpenRocker, "open-rocker", {"A":"large", "1":"touch"}),
     "ev3ram-radar": Model(45544, "Radar System", Ev3RamRadar, "ev3ram-radar",
                           {"A": "large", "1": "color", "2": "touch", "4": "ultrasonic"}, roles=RADAR_PORTS),
     "ev3ram-never-ending-game-core": Model(45544, "Never Ending Game · Core", Ev3RamNeverEndingGameCore, "ev3ram-never-ending-game-core", {"A": "medium", "1": "touch"}),
     "ev3ram-never-ending-game": Model(31313, "Never Ending Game", Ev3RamNeverEndingGame, "ev3ram-never-ending-game", {"A": "medium", "1": "touch"}),
     "chebyshev-walker": Model("2 × 45544", "Chebyshev Walker", ChebyshevWalker, "chebyshev-walker",
                               {"B": "large", "1": "gyro", "2": "ultrasonic", "3": "touch"}, roles=WALKER_PORTS),
+    "rope-maker": Model(45544, "Rope Maker", RopeMaker, "rope-maker",
+                        {"B": "medium", "C": "large", "1": "ultrasonic"}, roles=ROPE_PORTS),
+    "one-motor-rover": Model(45544, "One-motor Rover", OneMotorRover, "one-motor-rover",
+                             {"B": "large", "2": "gyro", "3": "color"}, roles=ROVER_PORTS),
     "chebyshev-wheelchair": Model(45544, "Chebyshev Wheelchair", ChebyshevWheelchair, "chebyshev-wheelchair",
-                              {"B": "large", "C": "large", "2": "ultrasonic"}, roles=CHAIR_PORTS),
+                              {"B": "large", "C": "large", "2": "ultrasonic", "3": "gyro"}, roles=CHAIR_PORTS),
     "spirograph": Model(45544, "Spirograph", Spirograph, "spirograph",
                         {"A": "large", "D": "large", "C": "medium"}, roles=SPIRO_PORTS),
     "ev3ram-candy-machine": Model(31313, "EV3 Candy Machine", CandyMachine,

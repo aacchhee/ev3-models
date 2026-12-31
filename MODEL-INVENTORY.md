@@ -37,9 +37,10 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Flipper Sumo](robots/flipper-sumo) | Illustrated | [LDraw](cad/lessons/geometry/models/flipper-sumo/model.ldr) |
 | [Flipper Sumo Core](robots/flipper-sumo-core) | Illustrated | [LDraw](cad/lessons/geometry/models/flipper-sumo-core/model.ldr) |
 | [Four-wheel Sumo](robots/four-wheel-sumo) | Illustrated | [LDraw](cad/lessons/geometry/models/four-wheel-sumo/model.ldr) |
+| [Geared Mantis](robots/geared-mantis) | Illustrated | [LDraw](cad/animals/geometry/models/fll-680/model.ldr) |
 | [GRIPP3R](robots/gripp3r) | Illustrated | [LDraw](cad/bonus/geometry/models/gripp3r/model.ldr) |
 | [Gyro Boy](robots/gyro-boy) | Illustrated | [LDraw](cad/rovers/geometry/models/gyro-boy/model.ldr) |
-| [HOMI3](robots/homi3) | Illustrated | — |
+| [HOMI3](robots/homi3) | Illustrated | [LDraw](cad/classroom/geometry/models/homi3/model.ldr) |
 | [I'm Possible Too](robots/im-possible-too) | Illustrated | [LDraw](cad/lessons/geometry/models/im-possible-too/model.ldr) |
 | [KRAZ3](robots/kraz3) | Illustrated | [LDraw](cad/bonus/geometry/models/kraz3/model.ldr) |
 | [Low Tower Crane](robots/low-tower-crane) | Illustrated | [LDraw](cad/machines/geometry/models/fll-576/model.ldr) |
@@ -50,21 +51,27 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [NXT Driving Base](robots/nxt-driving-base) | Illustrated | [LDraw](cad/lessons/geometry/models/nxt-driving-base/model.ldr) |
 | [NXT Rov3r](robots/nxt-rov3r) | Illustrated | — |
 | [NXTBot](robots/nxtbot) | Illustrated | [LDraw](cad/lessons/geometry/models/nxtbot/model.ldr) |
+| [One-motor Rover](robots/one-motor-rover) | Illustrated | [LDraw](robots/one-motor-rover/cad/model.ldr) |
+| [Open Rocker](robots/open-rocker) | Illustrated | [LDraw](cad/machines/geometry/models/fll-662/model.ldr) |
+| [Paddle Skiff](robots/paddle-skiff) | Illustrated | [LDraw](cad/chassis/geometry/models/fll-747/model.ldr) |
 | [Passive Scoop](robots/passive-scoop) | Illustrated | [LDraw](cad/vehicles/geometry/models/fll-363/model.ldr) |
 | [PLOTT3R](robots/plott3r) | Illustrated | [LDraw](cad/bonus/geometry/models/plott3r/model.ldr) |
-| [Porter Robot](robots/porter) | Illustrated | — |
+| [Porter Robot](robots/porter) | Illustrated | [LDraw](cad/classroom/geometry/models/porter/model.ldr) |
 | [Puppy](robots/puppy) | Illustrated | [LDraw](cad/rovers/geometry/models/puppy/model.ldr) |
 | [Quadcopter](robots/quadcopter) | Illustrated | [LDraw](cad/classroom/geometry/models/quadcopter/model.ldr) |
 | [R3PTAR](robots/r3ptar) | Illustrated | [LDraw](cad/bonus/geometry/models/r3ptar/model.ldr) |
 | [RAC3R](robots/rac3r) | Illustrated | [LDraw](cad/bonus/geometry/models/rac3r/model.ldr) |
 | [Radar System](robots/ev3ram-radar) | Illustrated | [LDraw](cad/licensed/geometry/models/ev3ram-radar/model.ldr) |
 | [Raised-load Cart](robots/raised-load-cart) | Illustrated | [LDraw](cad/vehicles/geometry/models/fll-360/model.ldr) |
+| [Relay Rover](robots/relay-rover) | Illustrated | [LDraw](cad/vehicles/geometry/models/fll-626/model.ldr) |
 | [ROBODOZ3R](robots/robodoz3r) | Illustrated | [LDraw](cad/bonus/geometry/models/robodoz3r/model.ldr) |
 | [Robot Arm H25](robots/robot-arm) | Illustrated | [LDraw](cad/education/geometry/models/robot-arm/model.ldr) |
 | [Robot Educator](robots/driving-base) | Illustrated | [LDraw](cad/education/geometry/models/driving-base/model.ldr) |
 | [Roost3r](robots/roost3r) | Illustrated | [LDraw](cad/classroom/geometry/models/roost3r/model.ldr) |
+| [Rope Maker](robots/rope-maker) | Illustrated | [LDraw](robots/rope-maker/cad/model.ldr) |
 | [Rudolph the Reindeer](robots/ev3ram-rudolph) | Illustrated | [LDraw](cad/licensed/geometry/models/ev3ram-rudolph/model.ldr) |
 | [SamBot](robots/sambot) | Illustrated | [LDraw](cad/lessons/geometry/models/sambot/model.ldr) |
+| [Sample Lab](robots/sample-lab) | Illustrated | [LDraw](cad/machines/geometry/models/fll-748/model.ldr) |
 | [Seesaw](robots/seesaw) | Illustrated | [LDraw](cad/lessons/geometry/models/seesaw/model.ldr) |
 | [SH3LL Game](robots/sh3ll-game) | Illustrated | [LDraw](cad/bonus/geometry/models/sh3ll-game/model.ldr) |
 | [Simple SuGo Bot](robots/simple-sugo) | Illustrated | — |
@@ -73,6 +80,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [SPIK3R](robots/spik3r) | Illustrated | [LDraw](cad/bonus/geometry/models/spik3r/model.ldr) |
 | [Spirograph](robots/spirograph) | Illustrated | [LDraw](robots/spirograph/cad/model.ldr) |
 | [Three-axis Grabber](robots/three-axis-grabber) | Illustrated | [LDraw](cad/animals/geometry/models/fll-715/model.ldr) |
+| [Through Shaft](robots/through-shaft) | Illustrated | [LDraw](cad/chassis/geometry/models/fll-404/model.ldr) |
 | [TRACK3R](robots/track3r) | Illustrated | [LDraw](cad/lessons/geometry/models/track3r/model.ldr) |
 | [Triple Torque](robots/triple-torque) | Illustrated | [LDraw](cad/lessons/geometry/models/triple-torque/model.ldr) |
 | [Trunk Lifter](robots/trunk-lifter) | Illustrated | [LDraw](cad/animals/geometry/models/fll-674/model.ldr) |

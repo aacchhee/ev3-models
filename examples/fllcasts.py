@@ -82,15 +82,61 @@ def line(robot):
 
 
 def relay(robot):
-    if robot.pressed(1):
-        for _ in range(5):
-            mm = robot.distance_mm(4)
-            light = robot.reflection(3)
-            robot.log(mm, light)
-            if mm <= 200 or mm == 2550:
-                robot.show("Pass baton")
-                break
-            robot.drive(0.15, speed=15, turn=max(-55, min(55, 45 - light)))
+    # The receiver lifts a flag 60 mm in front of a second reflecting face.
+    # Only the moving flag can acknowledge a stopped runner.
+    if robot.pressed():
+        robot.wait(0.4)
+        start = robot.distance_mm()
+        if start < 220 or start > 390 or robot.pressed():
+            robot.show("Check start")
+        else:
+            last = start
+            lost = 0
+            arrived = 0
+            hops = 0
+            while hops < 30:
+                hops = hops + 1
+                mm = robot.distance_mm()
+                light = robot.reflection()
+                robot.log(mm, light)
+                if mm < 120 or mm > last + 18 or mm < last - 35:
+                    break
+                if light < 22 or light > 68:
+                    lost = lost + 1
+                else:
+                    lost = 0
+                if lost >= 4:
+                    break
+                if mm <= 180:
+                    robot.wait(0.18)
+                    rest = robot.distance_mm()
+                    if abs(rest - mm) <= 8 and start - rest >= 35:
+                        arrived = rest
+                    break
+                last = mm
+                robot.drive(0.12, speed=14, turn=max(-55, min(55, 2 * (45 - light))))
+            if arrived == 0:
+                robot.show("No runner")
+            else:
+                robot.show("Lift flag")
+                votes = 0
+                tries = 0
+                while tries < 30:
+                    tries = tries + 1
+                    robot.wait(0.1)
+                    gap = robot.distance_mm() - arrived
+                    if gap < -12 or gap > 75:
+                        break
+                    if gap >= 45:
+                        votes = votes + 1
+                    else:
+                        votes = 0
+                    if votes >= 3:
+                        break
+                if votes == 3:
+                    robot.show("Pass baton")
+                else:
+                    robot.show("No reply")
     else:
         robot.show("Waiting")
 
@@ -114,6 +160,62 @@ def gyro(robot):
             robot.show("Check heading", angle)
             break
         robot.drive(0.15, speed=15, turn=angle)
+
+
+def paddle(robot):
+    # Both shafts point backwards. Positive yaw is clockwise. With
+    # negative speed a positive error needs a left turn.
+    first = robot.angle()
+    robot.wait(0.4)
+    zero = robot.angle()
+    if abs(zero - first) > 1:
+        robot.show("Keep still")
+    else:
+        target = 0
+        stage = 0
+        stable = 0
+        count = 0
+        old = 0
+        stuck = 0
+        while count < 25:
+            count = count + 1
+            yaw = robot.angle() - zero
+            error = yaw - target
+            robot.log(target, yaw)
+            if abs(error) > 2 and abs(yaw - old) < 1:
+                stuck = stuck + 1
+            else:
+                stuck = 0
+            old = yaw
+            if abs(yaw) > 32 or stuck >= 4:
+                break
+            if abs(error) <= 2:
+                stable = stable + 1
+                robot.wait(0.12)
+                if stable == 3:
+                    stage = stage + 1
+                    stable = 0
+                    if stage == 1:
+                        target = 12
+                    elif stage == 2:
+                        target = 0
+                    else:
+                        break
+            else:
+                stable = 0
+                if error > 5:
+                    robot.pivot(1)
+                elif error < -5:
+                    robot.pivot(-1)
+                elif error > 0:
+                    robot.trim(1)
+                else:
+                    robot.trim(-1)
+                robot.wait(0.12)
+        if stage == 3:
+            robot.show("Back at zero")
+        else:
+            robot.show("Check heading")
 
 
 def light_gyro(robot):
@@ -205,6 +307,53 @@ def car(robot):
         robot.test_steering()
     elif robot.button(1):
         robot.roll()
+
+
+def rolling(robot):
+    # Logical A is the steering encoder, B the propulsion encoder.
+    # The physical sockets are selected on the model. Start straight.
+    robot.mark()
+    robot.advance()
+    last = 0
+    valid = 1
+    ticks = 0
+    hits = 0
+    while ticks < 32:
+        wheel = robot.motor_angle("B")
+        angle = robot.motor_angle("A")
+        goal = 0
+        if ticks < 11:
+            goal = 8
+        elif ticks >= 16 and ticks < 27:
+            goal = -8
+        robot.log(wheel, angle, goal)
+        if abs(wheel - last) < 1 or abs(wheel - last) > 86 or abs(angle) > 11:
+            valid = 0
+            break
+        if abs(angle - goal) <= 1:
+            hits = hits + 1
+        if ticks == 10 or ticks == 26:
+            if hits < 5:
+                valid = 0
+                break
+            hits = 0
+        if ticks == 15:
+            hits = 0
+            if abs(angle) > 2:
+                valid = 0
+                break
+        last = wheel
+        if angle < goal - 1:
+            robot.adjust(1)
+        elif angle > goal + 1:
+            robot.adjust(-1)
+        else:
+            robot.coast_forward()
+        ticks = ticks + 1
+    if valid == 1 and abs(robot.motor_angle("A")) <= 2:
+        robot.back_out()
+    else:
+        robot.show("Check axles")
 
 
 def bike(robot):
@@ -416,6 +565,25 @@ def gesture(robot):
         robot.led("off")
 
 
+def steering_samples(key):
+    """Synthetic, signed encoder steps at 20 ms polls for a rolling S."""
+    elapsed = 0
+    angle = 0
+    direction = -1 if key == "shaft" else 1
+    samples = []
+    for tick in range(-1, 33):
+        goal = 8 if 0 <= tick < 11 else -8 if 16 <= tick < 27 else 0
+        correction = 4 if goal > angle else -4 if goal < angle else 0
+        duration = 140 if tick < 0 else 400 if tick == 32 else 60 if correction else 320
+        for _ in range(duration // 20):
+            elapsed += 20
+            samples.append((elapsed, "B", direction * (-3 if tick == 32 else 3)))
+        if correction:
+            samples.append((elapsed, "A", correction))
+            angle += correction
+    return tuple(samples)
+
+
 def cases(demo):
     """Pair each shared exercise with a reproducible offline input sequence."""
     enter = (2,)
@@ -435,8 +603,13 @@ def cases(demo):
             {1: (29, (25,)), 3: (29, (35,)), 4: (29, (75,))}),
         "line": (line, "Follow a single edge", {3: floor}),
         "relay": (relay, "Start by touch, follow an edge and hand off",
-            {1: (16, (100,)), 3: floor, 4: echoes}),
+            {1: (16, (100, 0)), 3: floor,
+             4: (30, (225, 223, 214, 205, 196, 187, 178, 177, 177, 237, 236, 237))}),
         "dual": (dual, "Check for a mark on either side", edges),
+        "paddle": (paddle, "Check zero, turn twelve degrees and return",
+            {2: (32, (0, 0, 5, 1, 0, 0, 0, 5, 10, 12, 12, 12, 7, 2, 0, 0))}),
+        "trail": (rolling, "Check the skis under drive in both directions", None),
+        "shaft": (rolling, "Steer only while rolling", None),
         "gyro": (gyro, "Bounded heading corrections", {2: heading}),
         "light-gyro": (light_gyro, "Check yaw while following a line",
             {2: heading, 3: floor}),
@@ -480,6 +653,8 @@ def cases(demo):
         "gesture": (gesture, "Silent gesture cue on the panel", None, enter),
     }
     for key, (body, description, inputs, *buttons) in exercises.items():
-        lesson = brick_lesson(body, robot=FAMILIES[key].robot)
+        lesson = brick_lesson(body, robot=FAMILIES[key].robot,
+                              max_iterations=25 if key == "paddle" else 32 if key in ("relay", "trail", "shaft") else 100)
+        travel = steering_samples(key) if key in ("shaft", "trail") else ()
         yield "fll-" + key, demo(lesson, "https://www.fllcasts.com/materials?tag=ev3",
-                                 description, inputs, *buttons)
+                                 description, inputs, *buttons, encoder_travel=travel)

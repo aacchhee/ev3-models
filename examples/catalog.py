@@ -8,7 +8,7 @@ from examples import classroom as c, community, control, core, cube, interface a
 from examples import ev3lessons as el
 from examples import builders, fllcasts
 from examples import robotsquare as sq
-from examples.encoder_samples import scorpion_travel, sorter_travel
+from examples.encoder_samples import porter_travel, scorpion_travel, sorter_travel
 from models import ARM_BASE_SWITCH, ARM_ELBOW_REFERENCE
 from robot import Robot
 
@@ -54,8 +54,11 @@ def balance_inputs(keys):
 
 
 DEMOS = {
-    **{module.MODEL.lesson: Demo(community.rover_lesson(module.MODEL.lesson, module.example),
-                                str(module.MODEL.kit), module.DESCRIPTION, module.INPUTS)
+    **{module.MODEL.lesson: Demo(
+            community.rover_lesson(module.MODEL.lesson, module.example,
+                                   max_iterations=getattr(module, "MAX_ITERATIONS", community.MOTION_LIMIT)),
+            str(module.MODEL.kit), module.DESCRIPTION, module.INPUTS,
+            encoder_travel=getattr(module, "ENCODER_TRAVEL", ()))
        for module in VEHICLES},
     **dict(builders.cases(Demo)),
     **dict(fllcasts.cases(Demo)),
@@ -118,7 +121,9 @@ DEMOS = {
                        buttons=(1, 0, 3, 0, 0, 5, 0, 0, 0, 4)),
     "wytch3": Demo(el.wytch3, EV3L, "Twirl on the beacon key", ir((9,))),
     "seesaw": Demo(el.seesaw, EV3L, "Alternate two riders", buttons=(2,)),
-    "porter": Demo(el.porter, EV3L, "Step or steer the empty barrow", ir((5,))),
+    "porter": Demo(el.porter, EV3L, "Follow the beacon with the EV3 aboard",
+                   ir(((-12, 45),) * 20 + ((0, 42),) * 18 + ((12, 40),) * 20 + ((0, 38),) * 18), buttons=(2,),
+                   encoder_travel=porter_travel()),
     "im-possible-too": Demo(el.im_possible_too, EV3L, "Five cycles on directional pads", buttons=(2,)),
     "roost3r": Demo(el.roost3r, EV3L, "Advance the linkage on proximity", ir((20,))),
     "east3r-bunny": Demo(el.east3r_bunny, EV3L, "Twitch and flex on Enter", buttons=(2,)),

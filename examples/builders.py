@@ -1,12 +1,10 @@
 """A finite offline challenge for each additional build."""
 
 from builders import (
-    ChebyshevWalker,
-    ChebyshevWheelchair,
-    Spirograph,
-    CandyMachine, CardDispenser, CardShuffler, ClockTwo, DroidBotModelC, EggDecorator,
-    EggDecoratorCore, Ev3RamNeverEndingGame, Ev3RamNeverEndingGameCore, Ev3RamRadar, FormulaEV3,
-    LavaR3x, Rudolph, Sk3tchBot, Snatch3r)
+    CandyMachine, CardDispenser, CardShuffler, ChebyshevWalker, ChebyshevWheelchair, ClockTwo,
+    DroidBotModelC, EggDecorator, EggDecoratorCore, Ev3RamNeverEndingGame,
+    Ev3RamNeverEndingGameCore, Ev3RamRadar, FormulaEV3, LavaR3x, OneMotorRover, OpenRocker,
+    RopeMaker, Rudolph, SampleLab, Sk3tchBot, Snatch3r, Spirograph)
 from robot import brick_lesson
 
 
@@ -14,6 +12,18 @@ from robot import brick_lesson
 def check_crank(r):
     if r.button(3):
         r.test_crank()
+
+
+@brick_lesson(robot=RopeMaker)
+def empty_eyes(r):
+    if r.button(3):
+        r.test_head()
+        r.test_sled()
+
+
+@brick_lesson(robot=OneMotorRover)
+def check_selector(r):
+    r.try_selector()
 
 
 @brick_lesson(robot=ChebyshevWheelchair)
@@ -187,7 +197,27 @@ def ev3ram_never_ending_game_core(r):
         r.wait(0.1)
 
 
+@brick_lesson(robot=SampleLab)
+def sample_lab_echo(r):
+    if r.distance_mm(4) < 165:
+        r.signal_echo()
+    else:
+        r.wait(0.1)
+
+
+@brick_lesson(robot=OpenRocker)
+def open_rocker_contact(r):
+    if r.pressed(1):
+        r.signal_contact()
+    else:
+        r.wait(0.1)
+
+
 def cases(demo):
+    yield "sample-lab", demo(sample_lab_echo, "https://www.fllcasts.com/materials/748-laboratory-a-lego-mindstorms-ev3-experiment-robot",
+                           "Fit the loaded 12 mm gauge and check for green below 165 mm", {4: (30, [152])})
+    yield "open-rocker", demo(open_rocker_contact, "https://www.fllcasts.com/materials/662-iftx-a-useless-machine-built-from-lego-mindstorms-ev3",
+                           "Unplug the motor. Check for green when the switch closes", {1: (16, [1])})
     yield "ev3ram-radar", demo(ev3ram_radar, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-radar-system/", "Show a green light for the touch input", {2: (16, [1])})
     yield "ev3ram-never-ending-game-core", demo(ev3ram_never_ending_game_core, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-never-ending-game/", "Show a green light for the touch input", {1: (16, [1])})
     yield "ev3ram-never-ending-game", demo(ev3ram_never_ending_game, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-never-ending-game/", "Show a green light for the touch input", {1: (16, [1])})
@@ -204,7 +234,11 @@ def cases(demo):
                                  "Tilt the antlers and return to the starting angle", buttons=(2,))
     book = "https://robotsquare.com/books/ev3discovery/"
     yield "chebyshev-walker", demo(check_crank, "https://en.tcheb.ru/plantigrade-machine/",
-                                  "Check the crank with the feet clear", buttons=(3,))
+                                  "Set the walker on a clear level floor. Keep hands away", buttons=(3,))
+    yield "rope-maker", demo(empty_eyes, "https://ropesandpoles.blogspot.com/2016/12/lego-machines-to-make-rope.html",
+                             "Test the empty eyes with the right button", buttons=(3,))
+    yield "one-motor-rover", demo(check_selector, "https://rebrickable.com/mocs/MOC-35999/Will_Heredia/single-motor-line-follower-with-ev3/",
+                                  "Hold the wheels clear for the selector test")
     yield "chebyshev-wheelchair", demo(check_hands, "https://en.tcheb.ru/wheelchair/",
                                   "Hold the wheels clear for the hand test")
     yield "spirograph", demo(check_table_turn, "https://www.bartneck.de/2017/07/18/easy-lego-mindstorms-spirograph/",
