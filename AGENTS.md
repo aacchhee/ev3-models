@@ -38,7 +38,7 @@ Read [BUILDING-GUIDE-RULES.md](BUILDING-GUIDE-RULES.md) in full before drawing, 
 
 ## Releasing guides
 
-- A guide update needs a short check only. The unit tests and the inventory check pass, the site builds, and every guide opens and pages through. See [Brick Studio](https://github.com/aacchhee/brickstudio/blob/main/AGENTS.md#checks-and-publishing). Its full website tests run by hand, before app releases and after larger changes to the editor or the library.
+- A guide update needs a short check only. The unit tests and the inventory check pass, the site builds, and every guide opens and pages through. See [Brick Studio](https://github.com/aacchhee/brickstudio/blob/main/AGENTS.md#checks-and-publishing). Its medium and full tests are for changes to the editor, the library and the apps. A guide update does not start them.
 - Release robots as they get ready, several at a time. No robot waits for another.
 - Only a serious fault holds a robot back, one that makes a child build something wrong, get stuck or be unsafe. It holds back that one robot, not its group.
 - Minor errors do not hold back, restart or repeat anything. Put them on the list of small points for that robot. One sweep repairs them together.
