@@ -1,0 +1,21 @@
+{
+  "id": "rope-maker",
+  "group": "Brick Studio",
+  "author": "Brick Studio",
+  "url": "https://ropesandpoles.blogspot.com/2016/12/lego-machines-to-make-rope.html",
+  "kind": "ownModel",
+  "profiles": [
+    {
+      "id": "rope-maker",
+      "name": "Rope Maker",
+      "kit": 45544,
+      "lesson": "rope-maker",
+      "ports": {
+        "B": "medium",
+        "C": "large",
+        "1": "ultrasonic"
+      },
+      "optional": ""
+    }
+  ]
+}

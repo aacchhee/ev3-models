@@ -387,6 +387,21 @@ class ChebyshevWalker(Mechanism):
         self.motor(WALKER_PORTS["crank"], seconds=0.25, speed=6)
 
 
+ROPE_PORTS = {"head": "B", "sled": "C", "range_sensor": "1"}
+
+
+class RopeMaker(Mechanism):
+    """With no yarn fitted, check one eye at a time."""
+
+    @command
+    def test_head(self):
+        self.motor(ROPE_PORTS["head"], seconds=0.3, speed=12)
+
+    @command
+    def test_sled(self):
+        self.motor(ROPE_PORTS["sled"], seconds=0.3, speed=12)
+
+
 CHAIR_PORTS = {"left_motor": "C", "right_motor": "B", "eyes": "2", "gyro": "3"}
 
 
@@ -449,6 +464,8 @@ BUILDERS = {
     "ev3ram-never-ending-game": Model(31313, "Never Ending Game", Ev3RamNeverEndingGame, "ev3ram-never-ending-game", {"A": "medium", "1": "touch"}),
     "chebyshev-walker": Model("2 × 45544", "Chebyshev Walker", ChebyshevWalker, "chebyshev-walker",
                               {"B": "large", "1": "gyro", "2": "ultrasonic", "3": "touch"}, roles=WALKER_PORTS),
+    "rope-maker": Model(45544, "Rope Maker", RopeMaker, "rope-maker",
+                        {"B": "medium", "C": "large", "1": "ultrasonic"}, roles=ROPE_PORTS),
     "chebyshev-wheelchair": Model(45544, "Chebyshev Wheelchair", ChebyshevWheelchair, "chebyshev-wheelchair",
                               {"B": "large", "C": "large", "2": "ultrasonic", "3": "gyro"}, roles=CHAIR_PORTS),
     "spirograph": Model(45544, "Spirograph", Spirograph, "spirograph",

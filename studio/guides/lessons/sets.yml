@@ -81,6 +81,7 @@ ev3ram-radar: core
 chebyshev-walker: two
 geared-mantis: core
 low-tower-crane: core
+rope-maker: core
 chebyshev-wheelchair: core
 six-foot-crawler: core
 spirograph: core

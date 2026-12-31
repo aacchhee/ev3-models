@@ -45,7 +45,7 @@ open:
   text:
     - ["Best with the rechargeable battery. You charge it in the finished robot, through the socket below ports 1 to 4.", "Det oppladbare batteriet passer best. Du lader det i den ferdige roboten, i kontakten under port 1 til 4.", "Лучше всего подходит аккумулятор. Его можно заряжать прямо в роботе через гнездо под портами 1–4.", "Am besten passt der Akku. Du lädst ihn im fertigen Roboter, die Buchse liegt unter den Anschlüssen 1 bis 4."]
     - ["6 AA batteries also fit. The battery lid stays free.", "6 AA-batterier passer også. Batterilokket er lett å komme til.", "6 батареек AA тоже подходят. Крышка батарейного отсека остаётся свободной.", "6 AA-Batterien passen auch. Der Batteriedeckel bleibt frei zugänglich."]
-  robots: [simple-sugo, droidbot-model-c, low-tower-crane]
+  robots: [simple-sugo, droidbot-model-c, low-tower-crane, rope-maker]
 shell:
   text:
     - ["Best with the rechargeable battery. You charge it in the finished robot, through the socket below ports 1 to 4.", "Det oppladbare batteriet passer best. Du lader det i den ferdige roboten, i kontakten under port 1 til 4.", "Лучше всего подходит аккумулятор. Его можно заряжать прямо в роботе через гнездо под портами 1–4.", "Am besten passt der Akku. Du lädst ihn im fertigen Roboter, die Buchse liegt unter den Anschlüssen 1 bis 4."]

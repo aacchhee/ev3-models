@@ -1,0 +1,6 @@
+{
+  "name": "Rope Maker",
+  "api": ["rope-maker"],
+  "guide": "illustrated",
+  "model": "robots/rope-maker/cad/model.ldr"
+}
