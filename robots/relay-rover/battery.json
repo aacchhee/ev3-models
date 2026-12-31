@@ -1,0 +1,30 @@
+{
+  "power": [
+    "Charge the pack below ports 1–4 with the rover assembled. You can also change six AA cells from below.",
+    "Lad batteriet under portene 1–4 mens bilen er satt sammen. Du kan også bytte seks AA-batterier fra undersiden.",
+    "Заряжайте аккумулятор через гнездо под портами 1–4 без разборки. Шесть батареек AA можно сменить снизу.",
+    "Lade den Akku am fertigen Wagen unter den Anschlüssen 1–4. Auch die sechs AA-Zellen kannst du von unten wechseln."
+  ],
+  "steps": [
+    {
+      "id": "release-pack",
+      "text": [
+        "Switch off and unplug the charger.\nAsk a helper to hold both motors, underside towards you.\nPress the two catches and lift out the pack or lid.",
+        "Slå av og ta ut ladekabelen.\nBe en hjelper holde begge motorene med undersiden mot deg.\nTrykk på begge låsene og løft ut batteriet eller lokket.",
+        "Выключите питание и отсоедините зарядный кабель.\nПопросите помощника держать машину за оба мотора днищем к вам.\nНажмите на обе защёлки и выньте аккумулятор или крышку.",
+        "Schalte aus und ziehe das Ladekabel ab.\nLass jemanden beide Motoren halten, Unterseite zu dir.\nDrücke beide Laschen und hebe Akku oder Deckel ab."
+      ],
+      "image": "battery/1.webp"
+    },
+    {
+      "id": "fit-pack",
+      "text": [
+        "Use the charged pack or insert six matching AA cells by the + and − marks.\nHook in the pack or lid opposite the catches and click it shut.\nCheck both catches and roll the ball by hand.",
+        "Bruk det ladede batteriet eller sett inn seks like AA-batterier etter + og −.\nHekt fast batteriet eller lokket på motsatt side av låsene og trykk til det klikker.\nSjekk begge låsene og rull kula for hånd.",
+        "Возьмите заряженный аккумулятор или установите шесть одинаковых батареек AA по отметкам + и −.\nЗацепите аккумулятор или крышку напротив защёлок и прижмите до щелчка.\nПроверьте обе защёлки и прокрутите шарик рукой.",
+        "Nimm den geladenen Akku oder lege sechs gleiche AA-Zellen nach + und − ein.\nHake Akku oder Deckel gegenüber den Laschen ein und drücke das gewählte Teil fest, bis es einrastet.\nPrüfe beide Laschen und drehe die Kugel von Hand."
+      ],
+      "image": "battery/2.webp"
+    }
+  ]
+}
