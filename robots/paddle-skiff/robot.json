@@ -1,0 +1,9 @@
+{
+  "name": "Paddle Skiff",
+  "guide": "illustrated",
+  "model": "cad/chassis/geometry/models/fll-747/model.ldr",
+  "api": [
+    "paddle-skiff"
+  ],
+  "inspiration": "fll-747"
+}

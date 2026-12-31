@@ -1,0 +1,25 @@
+{
+ "name": "Paddle Skiff",
+ "sets": [
+  "45544"
+ ],
+ "extra_parts": [],
+ "from_expansion_set": [],
+ "overview": [
+  "Two paddle wheels turn the skiff on dry land.\nThe front runners slide while the red feet grip.\nThe rear gyro measures the turn and the way back.",
+  "To skovlhjul snur båten på land.\nMeiene foran glir mens de røde føttene får feste.\nGyrosensoren bak måler svingen og veien tilbake.",
+  "Два гребных колеса поворачивают лодку на суше.\nПередние полозья скользят, а красные опоры цепляются за коврик.\nГиродатчик сзади измеряет поворот и возврат.",
+  "Zwei Schaufelräder drehen das Boot an Land.\nDie Kufen vorn gleiten, während die roten Füße greifen.\nDer Gyrosensor hinten misst die Drehung und den Rückweg."
+ ],
+ "before_you_start": [
+  "Download heading.py from Model files at the bottom of the page and choose Open code in Brick Studio.\nThe nose is the EV3 end. For the wheels choose B, C and ↑− so that minus goes forwards.\nKeep the skiff dry. Use a hard smooth floor away from edges. Lay a flat non-slip strip 300 × 120 mm, at most 1 mm thick, under both paddle wheels.\nCentre one red foot of each wheel on the strip. Both black shoes must slide on the bare floor. Keep a metre free all round.\nLook from the gyro towards the EV3. B is on the left and C on the right. Keep the skiff still while switching on and starting heading.py.\nWatch the nose turn 12° clockwise and back. If you see red, check for slipping feet, drift or swapped leads before you try again.",
+  "Last ned heading.py fra Modellfiler nederst på siden og velg Åpne kode i Brick Studio.\nEV3 er i baugen. Velg B, C og ↑− for hjulene slik at minus går fremover.\nHold båten tørr. Bruk et hardt, glatt gulv langt fra kanter. Legg en flat, sklisikker strimmel på 300 × 120 mm, høyst 1 mm tykk, under begge skovlhjulene.\nSett én rød fot på hvert hjul midt på strimmelen. Begge svarte sko skal gli på bart gulv. Ha en meter fri plass rundt.\nSe fra gyrosensoren mot EV3. B er til venstre og C til høyre. La båten stå stille når du slår på og starter heading.py.\nSe baugen dreie 12° med klokka og tilbake. Ved rødt lys sjekker du om føttene glipper, vinkelen driver eller kablene er byttet om.",
+  "Скачайте heading.py в разделе «Файлы модели» внизу страницы и выберите «Открыть код» в Brick Studio.\nНос со стороны EV3. Для колёс выберите B, C и ↑−, чтобы минус означал движение вперёд.\nНе мочите лодку. Выберите гладкий твёрдый пол вдали от краёв. Подложите под оба колеса нескользящую полоску 300 × 120 мм толщиной до 1 мм.\nПоставьте по одной красной опоре каждого колеса на середину полоски. Обе чёрные накладки должны скользить по голому полу. Освободите метр со всех сторон.\nСмотрите от гиродатчика к EV3. B слева, C справа. Не трогайте лодку при включении и запуске heading.py.\nНос должен повернуться на 12° по часовой стрелке и обратно. При красном свете проверьте сцепление опор, дрейф угла и подключение моторов.",
+  "Lade heading.py unten auf der Seite unter Modelldateien herunter und wähle in Brick Studio „Code öffnen“.\nVorn ist der EV3. Wähle für die Räder B, C und ↑−, damit Minus vorwärts fährt.\nHalte das Boot trocken. Wähle glatten, harten Boden fern von Kanten. Lege einen flachen Antirutschstreifen von 300 × 120 mm und höchstens 1 mm Dicke unter beide Schaufelräder.\nStelle je einen roten Fuß beider Räder mittig auf den Streifen. Beide schwarzen Schuhe müssen auf dem blanken Boden gleiten. Lass ringsum einen Meter frei.\nBlicke vom Gyrosensor zum EV3. B liegt links und C rechts. Lass das Boot beim Einschalten und beim Start von heading.py ruhig stehen.\nDer Bug dreht sich 12° im Uhrzeigersinn und zurück. Prüfe bei Rot, ob die Füße rutschen, der Winkel wandert oder die Kabel vertauscht sind."
+ ],
+ "pictures": [
+  "front.png",
+  "back.png"
+ ],
+ "credit": "Model inspired by Fllcasts"
+}
