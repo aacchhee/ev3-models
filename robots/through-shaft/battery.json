@@ -1,0 +1,70 @@
+{
+  "power": [
+    "Charge under ports 1–4. For a pack or six AA cells take the EV3 off the two bars.",
+    "Lad under portene 1–4. Løft EV3 av de to bjelkene for å bytte batteriet eller seks AA-celler.",
+    "Разъём зарядки под портами 1–4. Для замены аккумулятора или шести батареек AA снимите EV3 с двух балок.",
+    "Lade unter den Anschlüssen 1–4. Hebe den EV3 für den Akku oder sechs AA-Zellen von den beiden Balken."
+  ],
+  "steps": [
+    {
+      "id": "unplug",
+      "text": [
+        "Switch off and remove the charger.\nPress the latches and unplug A and B at the EV3 only.",
+        "Slå av og koble fra laderen.\nTrykk på låsene og koble fra A og B bare ved EV3.",
+        "Выключите питание и отсоедините зарядное устройство.\nНажмите защёлки и выньте штекеры A и B только из блока EV3.",
+        "Schalte aus und ziehe das Ladekabel ab.\nDrücke die Rasten und ziehe A und B nur am EV3 ab."
+      ],
+      "image": "battery/2.webp"
+    },
+    {
+      "id": "lift-brick",
+      "text": [
+        "Hold both crossbars down.\nLift the EV3 evenly off the four pins.",
+        "Hold begge tverrbjelkene nede.\nLøft EV3 jevnt av de fire pinnene.",
+        "Придерживайте обе поперечные балки.\nРовно поднимите EV3 с четырёх штифтов.",
+        "Halte beide Querbalken fest.\nHebe den EV3 gleichmäßig von den vier Stiften ab."
+      ],
+      "image": "battery/3.webp"
+    },
+    {
+      "id": "open-pack",
+      "text": [
+        "Turn the brick over.\nPress both catches and remove the pack or the AA lid.",
+        "Snu klossen.\nTrykk på begge låsene og ta ut batteriet eller AA-lokket.",
+        "Переверните блок.\nНажмите обе защёлки и снимите аккумулятор или крышку AA.",
+        "Drehe den Stein um.\nDrücke beide Laschen und nimm Akku oder AA-Deckel ab."
+      ],
+      "image": "battery/4.webp"
+    },
+    {
+      "id": "change-pack",
+      "text": [
+        "Fit a charged pack or six matching AA cells by the + and − marks.\nHook in the pack or lid and check both catches click shut.",
+        "Sett inn et ladet batteri eller seks like AA-batterier etter + og −.\nHekt inn batteriet eller lokket og sjekk at begge låsene klikker på plass.",
+        "Вставьте заряженный аккумулятор или шесть одинаковых батареек AA по отметкам + и −.\nЗацепите аккумулятор или крышку и прижмите обе защёлки до щелчка.",
+        "Setze einen geladenen Akku oder sechs gleiche AA-Zellen nach + und − ein.\nHake Akku oder Deckel ein und prüfe, ob beide Laschen einrasten."
+      ],
+      "image": "battery/5.webp"
+    },
+    {
+      "id": "refit-brick",
+      "text": [
+        "Point A–D towards the steering motor.\nSeat the EV3 on all four pins.",
+        "Vend A–D mot styremotoren.\nTrykk EV3 ned på alle fire pinnene.",
+        "Поверните A–D к рулевому мотору.\nПосадите EV3 на все четыре штифта.",
+        "Richte A–D zum Lenkmotor.\nDrücke den EV3 auf alle vier Stifte."
+      ],
+      "image": "battery/6.webp"
+    },
+    {
+      "id": "reconnect",
+      "text": [
+        "Connect the steering motor to A and the large motor to B.\nCheck both catches click and no cable drags.",
+        "Koble styremotoren til A og den store motoren til B.\nSjekk at låsene klikker og kablene ikke sleper.",
+        "Подключите рулевой мотор к A, большой мотор к B.\nПроверьте щелчок обеих защёлок и убедитесь, что кабели не волочатся.",
+        "Verbinde den Lenkmotor mit A und den großen Motor mit B.\nBeide Rasten müssen einrasten und die Kabel frei bleiben."
+      ],
+      "image": "battery/7.webp"
+    }
+  ]
+}

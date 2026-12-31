@@ -65,6 +65,7 @@ upright-rover-core: core
 raised-load-cart: core
 paddle-skiff: core
 relay-rover: core
+through-shaft: core
 passive-scoop: core
 egg-decorator-core: core
 ev3ram-candy-machine: home
