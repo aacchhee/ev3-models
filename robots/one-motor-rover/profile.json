@@ -1,0 +1,21 @@
+{
+  "id": "one-motor-rover",
+  "group": "Brick Studio",
+  "author": "Brick Studio",
+  "url": "https://rebrickable.com/mocs/MOC-35999/Will_Heredia/single-motor-line-follower-with-ev3/",
+  "kind": "ownModel",
+  "profiles": [
+    {
+      "id": "one-motor-rover",
+      "name": "One-motor Rover",
+      "kit": 45544,
+      "lesson": "one-motor-rover",
+      "ports": {
+        "B": "large",
+        "2": "gyro",
+        "3": "color"
+      },
+      "optional": ""
+    }
+  ]
+}

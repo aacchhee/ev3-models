@@ -366,6 +366,7 @@ geared-mantis: ["Geared Mantis", "Kneler med tannhjul", "Богомол с ше�
 low-tower-crane: ["Low Tower Crane", "Lav tårnkran", "Низкий башенный кран", "Niedriger Turmkran"]
 role-gripper: ["Gripper", "Griper", "Захват", "Greifer"]
 role-arm: ["Arm", "Arm", "Стрела", "Arm"]
+one-motor-rover: ["One-motor Rover","Rover med én motor","Вездеход с одним мотором","Rover mit einem Motor"]
 rope-maker: ["Rope Maker","Repslager","Канатная машина","Seilmaschine"]
 chebyshev-wheelchair: ["Chebyshev Wheelchair","Tsjebysjovs rullestol","Кресло Чебышёва","Tschebyschows Rollstuhl"]
 six-foot-crawler: ["Six-foot Crawler", "Seksbeint maur", "Шестилапый муравей", "Sechsbeinige Ameise"]

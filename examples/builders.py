@@ -3,8 +3,8 @@
 from builders import (
     CandyMachine, CardDispenser, CardShuffler, ChebyshevWalker, ChebyshevWheelchair, ClockTwo,
     DroidBotModelC, EggDecorator, EggDecoratorCore, Ev3RamNeverEndingGame,
-    Ev3RamNeverEndingGameCore, Ev3RamRadar, FormulaEV3, LavaR3x, OpenRocker, RopeMaker, Rudolph,
-    SampleLab, Sk3tchBot, Snatch3r, Spirograph)
+    Ev3RamNeverEndingGameCore, Ev3RamRadar, FormulaEV3, LavaR3x, OneMotorRover, OpenRocker,
+    RopeMaker, Rudolph, SampleLab, Sk3tchBot, Snatch3r, Spirograph)
 from robot import brick_lesson
 
 
@@ -19,6 +19,11 @@ def empty_eyes(r):
     if r.button(3):
         r.test_head()
         r.test_sled()
+
+
+@brick_lesson(robot=OneMotorRover)
+def check_selector(r):
+    r.try_selector()
 
 
 @brick_lesson(robot=ChebyshevWheelchair)
@@ -232,6 +237,8 @@ def cases(demo):
                                   "Set the walker on a clear level floor. Keep hands away", buttons=(3,))
     yield "rope-maker", demo(empty_eyes, "https://ropesandpoles.blogspot.com/2016/12/lego-machines-to-make-rope.html",
                              "Test the empty eyes with the right button", buttons=(3,))
+    yield "one-motor-rover", demo(check_selector, "https://rebrickable.com/mocs/MOC-35999/Will_Heredia/single-motor-line-follower-with-ev3/",
+                                  "Hold the wheels clear for the selector test")
     yield "chebyshev-wheelchair", demo(check_hands, "https://en.tcheb.ru/wheelchair/",
                                   "Hold the wheels clear for the hand test")
     yield "spirograph", demo(check_table_turn, "https://www.bartneck.de/2017/07/18/easy-lego-mindstorms-spirograph/",

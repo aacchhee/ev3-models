@@ -1,0 +1,6 @@
+{
+  "name": "One-motor Rover",
+  "api": ["one-motor-rover"],
+  "guide": "illustrated",
+  "model": "robots/one-motor-rover/cad/model.ldr"
+}

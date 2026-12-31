@@ -402,6 +402,19 @@ class RopeMaker(Mechanism):
         self.motor(ROPE_PORTS["sled"], seconds=0.3, speed=12)
 
 
+ROVER_PORTS = {"selector": "B", "heading": "2", "floor": "3"}
+
+
+class OneMotorRover(Mechanism):
+    """Reverse to advance the other wheel."""
+
+    @command
+    def try_selector(self):
+        self.motor(ROVER_PORTS["selector"], degrees=165, speed=15)
+        self.wait(0.15)
+        self.motor(ROVER_PORTS["selector"], degrees=165, speed=-15)
+
+
 CHAIR_PORTS = {"left_motor": "C", "right_motor": "B", "eyes": "2", "gyro": "3"}
 
 
@@ -466,6 +479,8 @@ BUILDERS = {
                               {"B": "large", "1": "gyro", "2": "ultrasonic", "3": "touch"}, roles=WALKER_PORTS),
     "rope-maker": Model(45544, "Rope Maker", RopeMaker, "rope-maker",
                         {"B": "medium", "C": "large", "1": "ultrasonic"}, roles=ROPE_PORTS),
+    "one-motor-rover": Model(45544, "One-motor Rover", OneMotorRover, "one-motor-rover",
+                             {"B": "large", "2": "gyro", "3": "color"}, roles=ROVER_PORTS),
     "chebyshev-wheelchair": Model(45544, "Chebyshev Wheelchair", ChebyshevWheelchair, "chebyshev-wheelchair",
                               {"B": "large", "C": "large", "2": "ultrasonic", "3": "gyro"}, roles=CHAIR_PORTS),
     "spirograph": Model(45544, "Spirograph", Spirograph, "spirograph",
