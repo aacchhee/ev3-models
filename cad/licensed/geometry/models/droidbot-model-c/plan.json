@@ -948,16 +948,20 @@
    "refs": [],
    "text": [
     [
-     "Turn the wide, flat spokes outwards."
+     "Turn the wide, flat spokes outwards.",
+     "Slide the rim up to the bush without squeezing it."
     ],
     [
-     "Vend de brede, flate eikene utover."
+     "Vend de brede, flate eikene utover.",
+     "Skyv felgen inn til bøssingen uten å klemme den."
     ],
     [
-     "Поверните колесо широкими плоскими спицами наружу."
+     "Поверните колесо широкими плоскими спицами наружу.",
+     "Сдвиньте диск до втулки, не зажимая её."
     ],
     [
-     "Drehe die breiten, flachen Speichen nach außen."
+     "Drehe die breiten, flachen Speichen nach außen.",
+     "Schiebe die Felge bis zur Buchse, ohne sie einzuklemmen."
     ]
    ],
    "only": [
@@ -1325,16 +1329,20 @@
    "refs": [],
    "text": [
     [
-     "Turn the wide, flat spokes outwards."
+     "Turn the wide, flat spokes outwards.",
+     "Slide the rim up to the bush without squeezing it."
     ],
     [
-     "Vend de brede, flate eikene utover."
+     "Vend de brede, flate eikene utover.",
+     "Skyv felgen inn til bøssingen uten å klemme den."
     ],
     [
-     "Поверните колесо широкими плоскими спицами наружу."
+     "Поверните колесо широкими плоскими спицами наружу.",
+     "Сдвиньте диск до втулки, не зажимая её."
     ],
     [
-     "Drehe die breiten, flachen Speichen nach außen."
+     "Drehe die breiten, flachen Speichen nach außen.",
+     "Schiebe die Felge bis zur Buchse, ohne sie einzuklemmen."
     ]
    ],
    "only": [
@@ -9173,16 +9181,20 @@
    ],
    "text": [
     [
-     "Use the top and bottom holes. Push both axles into the black connectors."
+     "Use the top and bottom holes. Push both axles into the black connectors.",
+     "The numbers count the layers each axle crosses. Four above, five below."
     ],
     [
-     "Bruk øverste og nederste hull. Skyv begge akslingene inn i de svarte koblingene."
+     "Bruk øverste og nederste hull. Skyv begge akslingene inn i de svarte koblingene.",
+     "Tallene viser lagene hver aksel går gjennom. Fire oppe, fem nede."
     ],
     [
-     "Вставьте обе оси через верхнее и нижнее отверстия в чёрные соединители."
+     "Вставьте обе оси через верхнее и нижнее отверстия в чёрные соединители.",
+     "Цифры показывают слои на пути каждой оси. Четыре сверху, пять снизу."
     ],
     [
-     "Nimm das obere und untere Loch. Schiebe beide Achsen in die schwarzen Verbinder."
+     "Nimm das obere und untere Loch. Schiebe beide Achsen in die schwarzen Verbinder.",
+     "Die Zahlen zeigen die Schichten auf dem Weg jeder Achse. Oben vier, unten fünf."
     ]
    ],
    "pull": [
@@ -9240,16 +9252,20 @@
    ],
    "text": [
     [
-     "Use the top and bottom holes. Push both axles into the black connectors."
+     "Use the top and bottom holes. Push both axles into the black connectors.",
+     "The numbers count the layers each axle crosses. Four above, five below."
     ],
     [
-     "Bruk øverste og nederste hull. Skyv begge akslingene inn i de svarte koblingene."
+     "Bruk øverste og nederste hull. Skyv begge akslingene inn i de svarte koblingene.",
+     "Tallene viser lagene hver aksel går gjennom. Fire oppe, fem nede."
     ],
     [
-     "Вставьте обе оси через верхнее и нижнее отверстия в чёрные соединители."
+     "Вставьте обе оси через верхнее и нижнее отверстия в чёрные соединители.",
+     "Цифры показывают слои на пути каждой оси. Четыре сверху, пять снизу."
     ],
     [
-     "Nimm das obere und untere Loch. Schiebe beide Achsen in die schwarzen Verbinder."
+     "Nimm das obere und untere Loch. Schiebe beide Achsen in die schwarzen Verbinder.",
+     "Die Zahlen zeigen die Schichten auf dem Weg jeder Achse. Oben vier, unten fünf."
     ]
    ],
    "pull": [
@@ -9599,16 +9615,20 @@
    ],
    "text": [
     [
-     "Press the dark block onto the axle."
+     "Fit the dark block flush with the axle tip.",
+     "With the button released, leave 4 mm between the block and the grey eye."
     ],
     [
-     "Trykk den mørke klossen på akslingen."
+     "Sett den mørke klossen i flukt med akselenden.",
+     "La det være 4 mm mellom klossen og det grå øyet når knappen er sluppet."
     ],
     [
-     "Наденьте тёмный блок на ось."
+     "Наденьте тёмный блок вровень с концом оси.",
+     "При отпущенной кнопке оставьте 4 мм между блоком и серой проушиной."
     ],
     [
-     "Stecke den dunklen Block auf die Achse."
+     "Setze den dunklen Block bündig auf das Achsende.",
+     "Bei freiem Taster bleiben 4 mm zwischen Block und grauer Öse."
     ]
    ],
    "pull": [
@@ -9644,7 +9664,22 @@
     211,
     212,
     213
-   ]
+   ],
+   "detail": {
+    "kind": "orientation",
+    "shaft": 212,
+    "parts": [
+     197,
+     212,
+     213
+    ],
+    "eye": [
+     0,
+     0,
+     1
+    ],
+    "width": 88
+   }
   },
   {
    "id": "button-pins",
@@ -9711,16 +9746,20 @@
    ],
    "text": [
     [
-     "Fit the black beams. Press and release the bumper."
+     "Fit the black beams. Press and release the bumper.",
+     "If it sticks, restore the 4 mm gap in step 185."
     ],
     [
-     "Fest de svarte bjelkene. Trykk inn støtfangeren og slipp."
+     "Fest de svarte bjelkene. Trykk inn støtfangeren og slipp.",
+     "Hvis den sitter fast, sjekk gapet på 4 mm i trinn 185."
     ],
     [
-     "Установите чёрные балки. Нажмите и отпустите бампер."
+     "Установите чёрные балки. Нажмите и отпустите бампер.",
+     "Если бампер заедает, восстановите зазор 4 мм из шага 185."
     ],
     [
-     "Setze die schwarzen Balken auf. Drücke die Stoßstange und lass sie los."
+     "Setze die schwarzen Balken auf. Drücke die Stoßstange und lass sie los.",
+     "Klemmt sie, stelle den Abstand von 4 mm aus Schritt 185 wieder her."
     ]
    ],
    "pull": [

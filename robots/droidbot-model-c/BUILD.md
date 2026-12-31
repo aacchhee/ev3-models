@@ -433,18 +433,22 @@ Baue das Fahrgestell ohne Aufsatz. Manche Nahansichten blenden frühere Teile un
 **EN**
 
 1. Turn the wide, flat spokes outwards.
+2. Slide the rim up to the bush without squeezing it.
 
 **NB**
 
 1. Vend de brede, flate eikene utover.
+2. Skyv felgen inn til bøssingen uten å klemme den.
 
 **RU**
 
 1. Поверните колесо широкими плоскими спицами наружу.
+2. Сдвиньте диск до втулки, не зажимая её.
 
 **DE**
 
 1. Drehe die breiten, flachen Speichen nach außen.
+2. Schiebe die Felge bis zur Buchse, ohne sie einzuklemmen.
 
 ### 22 / 198
 
@@ -593,18 +597,22 @@ Baue das Fahrgestell ohne Aufsatz. Manche Nahansichten blenden frühere Teile un
 **EN**
 
 1. Turn the wide, flat spokes outwards.
+2. Slide the rim up to the bush without squeezing it.
 
 **NB**
 
 1. Vend de brede, flate eikene utover.
+2. Skyv felgen inn til bøssingen uten å klemme den.
 
 **RU**
 
 1. Поверните колесо широкими плоскими спицами наружу.
+2. Сдвиньте диск до втулки, не зажимая её.
 
 **DE**
 
 1. Drehe die breiten, flachen Speichen nach außen.
+2. Schiebe die Felge bis zur Buchse, ohne sie einzuklemmen.
 
 ### 30 / 198
 
@@ -3645,18 +3653,22 @@ Baue das Fahrgestell ohne Aufsatz. Manche Nahansichten blenden frühere Teile un
 **EN**
 
 1. Use the top and bottom holes. Push both axles into the black connectors.
+2. The numbers count the layers each axle crosses. Four above, five below.
 
 **NB**
 
 1. Bruk øverste og nederste hull. Skyv begge akslingene inn i de svarte koblingene.
+2. Tallene viser lagene hver aksel går gjennom. Fire oppe, fem nede.
 
 **RU**
 
 1. Вставьте обе оси через верхнее и нижнее отверстия в чёрные соединители.
+2. Цифры показывают слои на пути каждой оси. Четыре сверху, пять снизу.
 
 **DE**
 
 1. Nimm das obere und untere Loch. Schiebe beide Achsen in die schwarzen Verbinder.
+2. Die Zahlen zeigen die Schichten auf dem Weg jeder Achse. Oben vier, unten fünf.
 
 ### 179 / 198
 
@@ -3665,18 +3677,22 @@ Baue das Fahrgestell ohne Aufsatz. Manche Nahansichten blenden frühere Teile un
 **EN**
 
 1. Use the top and bottom holes. Push both axles into the black connectors.
+2. The numbers count the layers each axle crosses. Four above, five below.
 
 **NB**
 
 1. Bruk øverste og nederste hull. Skyv begge akslingene inn i de svarte koblingene.
+2. Tallene viser lagene hver aksel går gjennom. Fire oppe, fem nede.
 
 **RU**
 
 1. Вставьте обе оси через верхнее и нижнее отверстия в чёрные соединители.
+2. Цифры показывают слои на пути каждой оси. Четыре сверху, пять снизу.
 
 **DE**
 
 1. Nimm das obere und untere Loch. Schiebe beide Achsen in die schwarzen Verbinder.
+2. Die Zahlen zeigen die Schichten auf dem Weg jeder Achse. Oben vier, unten fünf.
 
 ### 180 / 198
 
@@ -3788,19 +3804,23 @@ Baue das Fahrgestell ohne Aufsatz. Manche Nahansichten blenden frühere Teile un
 
 **EN**
 
-1. Press the dark block onto the axle.
+1. Fit the dark block flush with the axle tip.
+2. With the button released, leave 4 mm between the block and the grey eye.
 
 **NB**
 
-1. Trykk den mørke klossen på akslingen.
+1. Sett den mørke klossen i flukt med akselenden.
+2. La det være 4 mm mellom klossen og det grå øyet når knappen er sluppet.
 
 **RU**
 
-1. Наденьте тёмный блок на ось.
+1. Наденьте тёмный блок вровень с концом оси.
+2. При отпущенной кнопке оставьте 4 мм между блоком и серой проушиной.
 
 **DE**
 
-1. Stecke den dunklen Block auf die Achse.
+1. Setze den dunklen Block bündig auf das Achsende.
+2. Bei freiem Taster bleiben 4 mm zwischen Block und grauer Öse.
 
 ### 186 / 198
 
@@ -3829,18 +3849,22 @@ Baue das Fahrgestell ohne Aufsatz. Manche Nahansichten blenden frühere Teile un
 **EN**
 
 1. Fit the black beams. Press and release the bumper.
+2. If it sticks, restore the 4 mm gap in step 185.
 
 **NB**
 
 1. Fest de svarte bjelkene. Trykk inn støtfangeren og slipp.
+2. Hvis den sitter fast, sjekk gapet på 4 mm i trinn 185.
 
 **RU**
 
 1. Установите чёрные балки. Нажмите и отпустите бампер.
+2. Если бампер заедает, восстановите зазор 4 мм из шага 185.
 
 **DE**
 
 1. Setze die schwarzen Balken auf. Drücke die Stoßstange und lass sie los.
+2. Klemmt sie, stelle den Abstand von 4 mm aus Schritt 185 wieder her.
 
 ### 188 / 198
 
