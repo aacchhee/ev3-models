@@ -1,0 +1,8 @@
+{
+  "name": "Sample Lab",
+  "guide": "illustrated",
+  "model": "cad/machines/geometry/models/fll-748/model.ldr",
+  "api": [
+    "sample-lab"
+  ]
+}

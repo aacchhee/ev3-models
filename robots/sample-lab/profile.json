@@ -1,0 +1,19 @@
+{
+  "id": "sample-lab",
+  "group": "Brick Studio",
+  "author": "Brick Studio",
+  "url": "https://www.fllcasts.com/materials/748-laboratory-a-lego-mindstorms-ev3-experiment-robot",
+  "kind": "ownModel",
+  "profiles": [
+    {
+      "id": "sample-lab",
+      "name": "Sample Lab",
+      "kit": 45544,
+      "lesson": "sample-lab",
+      "ports": {
+        "4": "ultrasonic"
+      },
+      "optional": ""
+    }
+  ]
+}
