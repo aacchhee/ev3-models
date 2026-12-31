@@ -86,4 +86,5 @@ six-foot-crawler: core
 spirograph: core
 three-axis-grabber: two
 trunk-lifter: core
+open-rocker: core
 sample-lab: core

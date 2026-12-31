@@ -69,7 +69,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Open Axle](robots/open-axle) | Work in progress | [LDraw](cad/chassis/geometry/models/fll-383/model.ldr) |
 | [Open Bed](robots/open-bed) | Work in progress | [LDraw](cad/chassis/geometry/models/fll-430/model.ldr) |
 | [Open Differential](robots/open-differential) | Work in progress | [LDraw](cad/chassis/geometry/models/fll-405/model.ldr) |
-| [Open Rocker](robots/open-rocker) | Work in progress | [LDraw](cad/machines/geometry/models/fll-662/model.ldr) |
+| [Open Rocker](robots/open-rocker) | Illustrated | [LDraw](cad/machines/geometry/models/fll-662/model.ldr) |
 | [Open-frame Drive](robots/open-frame-drive) | Work in progress | [LDraw](cad/vehicles/geometry/models/fll-394/model.ldr) |
 | [Paddle Skiff](robots/paddle-skiff) | Illustrated | [LDraw](cad/chassis/geometry/models/fll-747/model.ldr) |
 | [Passive Scoop](robots/passive-scoop) | Illustrated | [LDraw](cad/vehicles/geometry/models/fll-363/model.ldr) |

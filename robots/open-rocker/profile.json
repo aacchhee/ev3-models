@@ -1,0 +1,20 @@
+{
+  "id": "open-rocker",
+  "group": "Brick Studio",
+  "author": "Brick Studio",
+  "url": "https://www.fllcasts.com/materials/662-iftx-a-useless-machine-built-from-lego-mindstorms-ev3",
+  "kind": "ownModel",
+  "profiles": [
+    {
+      "id": "open-rocker",
+      "name": "Open Rocker",
+      "kit": 45544,
+      "lesson": "open-rocker",
+      "ports": {
+        "A": "large",
+        "1": "touch"
+      },
+      "optional": ""
+    }
+  ]
+}

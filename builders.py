@@ -430,8 +430,19 @@ class SampleLab(Mechanism):
         self.led("off")
 
 
+class OpenRocker(Mechanism):
+    """Check the switch with the motor lead disconnected."""
+
+    @command
+    def signal_contact(self):
+        self.led("green")
+        self.wait(0.15)
+        self.led("off")
+
+
 BUILDERS = {
     "sample-lab": Model(45544, "Sample Lab", SampleLab, "sample-lab", {"4":"ultrasonic"}),
+    "open-rocker": Model(45544, "Open Rocker", OpenRocker, "open-rocker", {"A":"large", "1":"touch"}),
     "ev3ram-radar": Model(45544, "Radar System", Ev3RamRadar, "ev3ram-radar",
                           {"A": "large", "1": "color", "2": "touch", "4": "ultrasonic"}, roles=RADAR_PORTS),
     "ev3ram-never-ending-game-core": Model(45544, "Never Ending Game · Core", Ev3RamNeverEndingGameCore, "ev3ram-never-ending-game-core", {"A": "medium", "1": "touch"}),
