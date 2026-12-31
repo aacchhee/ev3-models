@@ -1,0 +1,502 @@
+[
+  {
+    "id": "left-motor",
+    "first": 1,
+    "last": 1
+  },
+  {
+    "id": "left-shaft",
+    "first": 2,
+    "last": 2
+  },
+  {
+    "id": "left-inner-stop",
+    "first": 3,
+    "last": 3
+  },
+  {
+    "id": "left-rib",
+    "first": 4,
+    "last": 5
+  },
+  {
+    "id": "left-rail",
+    "first": 6,
+    "last": 6
+  },
+  {
+    "id": "left-black",
+    "first": 7,
+    "last": 10
+  },
+  {
+    "id": "left-blue",
+    "first": 11,
+    "last": 11
+  },
+  {
+    "id": "left-blocks",
+    "first": 12,
+    "last": 14
+  },
+  {
+    "id": "left-keys",
+    "first": 15,
+    "last": 17
+  },
+  {
+    "id": "left-upright",
+    "first": 18,
+    "last": 18
+  },
+  {
+    "id": "left-high-pin",
+    "first": 19,
+    "last": 19
+  },
+  {
+    "id": "left-support",
+    "first": 20,
+    "last": 20
+  },
+  {
+    "id": "right-motor",
+    "first": 21,
+    "last": 21
+  },
+  {
+    "id": "right-shaft",
+    "first": 22,
+    "last": 22
+  },
+  {
+    "id": "right-inner-stop",
+    "first": 23,
+    "last": 23
+  },
+  {
+    "id": "right-rib",
+    "first": 24,
+    "last": 25
+  },
+  {
+    "id": "right-rail",
+    "first": 26,
+    "last": 26
+  },
+  {
+    "id": "right-black",
+    "first": 27,
+    "last": 30
+  },
+  {
+    "id": "right-blue",
+    "first": 31,
+    "last": 31
+  },
+  {
+    "id": "right-blocks",
+    "first": 32,
+    "last": 34
+  },
+  {
+    "id": "right-keys",
+    "first": 35,
+    "last": 37
+  },
+  {
+    "id": "right-upright",
+    "first": 38,
+    "last": 38
+  },
+  {
+    "id": "right-high-pin",
+    "first": 39,
+    "last": 39
+  },
+  {
+    "id": "right-support",
+    "first": 40,
+    "last": 40
+  },
+  {
+    "id": "front-tie",
+    "first": 41,
+    "last": 41
+  },
+  {
+    "id": "cross-ties",
+    "first": 42,
+    "last": 43
+  },
+  {
+    "id": "skid-pins",
+    "first": 44,
+    "last": 47
+  },
+  {
+    "id": "skid-tie",
+    "first": 48,
+    "last": 48
+  },
+  {
+    "id": "skids",
+    "first": 49,
+    "last": 50
+  },
+  {
+    "id": "back-pins",
+    "first": 51,
+    "last": 52
+  },
+  {
+    "id": "back-blocks",
+    "first": 53,
+    "last": 54
+  },
+  {
+    "id": "shelf-pins",
+    "first": 55,
+    "last": 58
+  },
+  {
+    "id": "shelf",
+    "first": 59,
+    "last": 60
+  },
+  {
+    "id": "brick-pins",
+    "first": 61,
+    "last": 64
+  },
+  {
+    "id": "wheel-spacers",
+    "first": 65,
+    "last": 66
+  },
+  {
+    "id": "tyres",
+    "first": 67,
+    "last": 70
+  },
+  {
+    "id": "wheels",
+    "first": 71,
+    "last": 70
+  },
+  {
+    "id": "wheel-stops",
+    "first": 71,
+    "last": 72
+  },
+  {
+    "id": "right-elbow",
+    "first": 73,
+    "last": 73,
+    "unit": "arms"
+  },
+  {
+    "id": "right-elbow-pins",
+    "first": 74,
+    "last": 75,
+    "unit": "arms"
+  },
+  {
+    "id": "right-reach",
+    "first": 76,
+    "last": 76,
+    "unit": "arms"
+  },
+  {
+    "id": "right-teeth",
+    "first": 77,
+    "last": 78,
+    "unit": "arms"
+  },
+  {
+    "id": "right-caps",
+    "first": 79,
+    "last": 80,
+    "unit": "arms"
+  },
+  {
+    "id": "right-collars",
+    "first": 81,
+    "last": 82,
+    "unit": "arms"
+  },
+  {
+    "id": "right-pad",
+    "first": 83,
+    "last": 83,
+    "unit": "arms"
+  },
+  {
+    "id": "right-grip",
+    "first": 84,
+    "last": 84,
+    "unit": "arms"
+  },
+  {
+    "id": "left-elbow",
+    "first": 85,
+    "last": 85,
+    "unit": "arms"
+  },
+  {
+    "id": "left-elbow-pins",
+    "first": 86,
+    "last": 87,
+    "unit": "arms"
+  },
+  {
+    "id": "left-reach",
+    "first": 88,
+    "last": 88,
+    "unit": "arms"
+  },
+  {
+    "id": "left-teeth",
+    "first": 89,
+    "last": 90,
+    "unit": "arms"
+  },
+  {
+    "id": "left-caps",
+    "first": 91,
+    "last": 92,
+    "unit": "arms"
+  },
+  {
+    "id": "left-collars",
+    "first": 93,
+    "last": 94,
+    "unit": "arms"
+  },
+  {
+    "id": "left-pad",
+    "first": 95,
+    "last": 95,
+    "unit": "arms"
+  },
+  {
+    "id": "left-grip",
+    "first": 96,
+    "last": 96,
+    "unit": "arms"
+  },
+  {
+    "id": "shafts",
+    "first": 97,
+    "last": 98,
+    "unit": "gears"
+  },
+  {
+    "id": "short-gear",
+    "first": 99,
+    "last": 99,
+    "unit": "gears"
+  },
+  {
+    "id": "shaft-cap",
+    "first": 100,
+    "last": 100,
+    "unit": "gears"
+  },
+  {
+    "id": "drive-gear",
+    "first": 101,
+    "last": 101,
+    "unit": "gears"
+  },
+  {
+    "id": "mesh",
+    "first": 102,
+    "last": 101,
+    "join": [
+      "gears"
+    ]
+  },
+  {
+    "id": "right-seat",
+    "first": 102,
+    "last": 101
+  },
+  {
+    "id": "left-seat",
+    "first": 102,
+    "last": 101,
+    "join": [
+      "arms"
+    ]
+  },
+  {
+    "id": "retain",
+    "first": 102,
+    "last": 103
+  },
+  {
+    "id": "gear-test",
+    "first": 104,
+    "last": 103
+  },
+  {
+    "id": "neck-motor",
+    "first": 104,
+    "last": 104,
+    "unit": "mast"
+  },
+  {
+    "id": "neck-pins",
+    "first": 105,
+    "last": 108,
+    "unit": "mast"
+  },
+  {
+    "id": "right-post",
+    "first": 109,
+    "last": 109,
+    "unit": "mast"
+  },
+  {
+    "id": "post-pins",
+    "first": 110,
+    "last": 112,
+    "unit": "mast"
+  },
+  {
+    "id": "post-block",
+    "first": 113,
+    "last": 114,
+    "unit": "mast"
+  },
+  {
+    "id": "cheek-pin",
+    "first": 115,
+    "last": 115,
+    "unit": "mast"
+  },
+  {
+    "id": "cheek",
+    "first": 116,
+    "last": 116,
+    "unit": "mast"
+  },
+  {
+    "id": "eye-pin",
+    "first": 117,
+    "last": 117,
+    "unit": "mast"
+  },
+  {
+    "id": "eyes",
+    "first": 118,
+    "last": 118,
+    "unit": "mast"
+  },
+  {
+    "id": "left-cheek",
+    "first": 119,
+    "last": 119,
+    "unit": "mast"
+  },
+  {
+    "id": "left-cheek-pin",
+    "first": 120,
+    "last": 120,
+    "unit": "mast"
+  },
+  {
+    "id": "left-post",
+    "first": 121,
+    "last": 121,
+    "unit": "mast"
+  },
+  {
+    "id": "ankle",
+    "first": 122,
+    "last": 122,
+    "unit": "mast"
+  },
+  {
+    "id": "foot",
+    "first": 123,
+    "last": 123,
+    "unit": "mast"
+  },
+  {
+    "id": "close-neck",
+    "first": 124,
+    "last": 123
+  },
+  {
+    "id": "lock-neck",
+    "first": 124,
+    "last": 124,
+    "unit": "mast"
+  },
+  {
+    "id": "head-stops",
+    "first": 125,
+    "last": 126,
+    "unit": "mast"
+  },
+  {
+    "id": "neck-anchors",
+    "first": 127,
+    "last": 128
+  },
+  {
+    "id": "lower-neck",
+    "first": 129,
+    "last": 128,
+    "join": [
+      "mast"
+    ]
+  },
+  {
+    "id": "battery",
+    "first": 129,
+    "last": 129
+  },
+  {
+    "id": "brick",
+    "first": 130,
+    "last": 129
+  },
+  {
+    "id": "brace-pins",
+    "first": 130,
+    "last": 131
+  },
+  {
+    "id": "brace",
+    "first": 132,
+    "last": 132
+  },
+  {
+    "id": "wire-a",
+    "first": 133,
+    "last": 132
+  },
+  {
+    "id": "wire-4",
+    "first": 133,
+    "last": 132
+  },
+  {
+    "id": "wire-b",
+    "first": 133,
+    "last": 132
+  },
+  {
+    "id": "wire-c",
+    "first": 133,
+    "last": 132
+  },
+  {
+    "id": "ready",
+    "first": 133,
+    "last": 132
+  }
+]
