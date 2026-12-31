@@ -17,9 +17,9 @@ Fit the charged pack first. The small wheels go in front. Count holes from the r
 
 Clear 2 m by 1 m of smooth dry floor. Keep hands and hair clear. Press Back to stop.
 
-Centre the front wheels before every start. Run bends.py from Projects and stand to the side. B must roll before A turns.
+Centre the front wheels and start bends.py on the EV3. On Back 4 cm roll the car back 4 cm by hand within 5 s. Let go and stand clear.
 
-Mark the starting direction beside the wheels. Start the file on the EV3. It moves after one second. Watch the front beam from the side. Keep both hands off the lane.
+The motors stay off for the hand roll. Only the rear shaft should turn. After Stand clear you have three seconds before the car moves. On Check A B switch off and check the cables. A goes to steering and B to the rear wheels. Mark the start 4 cm behind the car before each try.
 
 Look for two opposite bends and a short reverse. Stop if the car chatters, twists or shows Check wheels. Switch off and check both axles and the steering shaft.
 
@@ -35,9 +35,9 @@ Sett inn det ladede batteriet først. Småhjulene er foran. Tell hull bakfra hvi
 
 Rydd 2 × 1 m på tørt, glatt gulv. Hold hender og hår unna. Trykk Tilbake for å stoppe.
 
-Rett opp forhjulene før hver start. Kjør bends.py fra Prosjekter og stå til siden. B må rulle før A svinger.
+Rett opp forhjulene og start bends.py på EV3. Ved Back 4 cm triller du bilen 4 cm bakover for hånd innen 5 s. Slipp og gå til siden.
 
-Merk startretningen ved hjulene. Start filen på EV3. Bilen kjører etter ett sekund. Se på fremre bjelke fra siden. Hold hendene unna banen.
+Motorene står av mens du triller. Bare bakakselen skal dreie av motorakslene. Etter Stand clear har du tre sekunder før bilen kjører. Ved Check A B slå av og sjekk kablene. A styrer og B driver bakhjulene. Merk starten 4 cm bak bilen før hvert forsøk.
 
 Se etter to motsatte svinger og en kort rygging. Stopp ved skrangling, vridning eller Check wheels. Slå av og sjekk begge aksler og styreakselen.
 
@@ -53,9 +53,9 @@ Two bends betyr at akselverdiene stemte. Sjekk at bilen faktisk svingte begge ve
 
 Освободите 2 × 1 м сухого гладкого пола. Уберите руки и волосы. Для остановки нажмите «Назад».
 
-Ставьте передние колёса прямо перед каждым стартом. Запустите bends.py по инструкции в проектах и встаньте сбоку. B должен катиться до поворота A.
+Выставьте передние колёса прямо и запустите bends.py на EV3. При надписи Back 4 cm за 5 с откатите машину рукой на 4 см назад. Отпустите и отойдите.
 
-Отметьте начальное направление рядом с колёсами. Запустите файл на EV3. Через секунду машина поедет. Следите за передней балкой сбоку. Уберите руки с дорожки.
+Пока вы катите машину, моторы выключены. Из валов моторов должен вращаться только задний. После Stand clear до начала движения три секунды. При Check A B выключите питание и проверьте провода. A управляет рулём, B крутит задние колёса. Каждый раз отмечайте старт в 4 см позади машины.
 
 Проверьте два противоположных поворота и короткий задний ход. При треске, перекосе или Check wheels остановитесь. Выключите питание и проверьте оси колёс и руля.
 
@@ -71,9 +71,9 @@ Setze zuerst den geladenen Akku ein. Die kleinen Räder sind vorn. Zähle die L�
 
 Räume 2 × 1 m glatten trockenen Boden frei. Halte Hände und Haare fern. Drücke zum Anhalten Zurück.
 
-Richte vor jeder Fahrt die Vorderräder gerade aus. Starte bends.py wie in den Projekten und bleib an der Seite. B muss rollen, bevor A lenkt.
+Stelle die Vorderräder gerade und starte bends.py auf dem EV3. Bei Back 4 cm rolle das Auto von Hand binnen 5 s um 4 cm zurück. Lass los und tritt zur Seite.
 
-Markiere die Startrichtung neben den Rädern. Starte die Datei auf dem EV3. Nach einer Sekunde fährt das Auto los. Beobachte den vorderen Balken von der Seite. Halte die Hände von der Bahn fern.
+Beim Rollen von Hand bleiben die Motoren aus. Nur die hintere Motorachse soll sich drehen. Nach Stand clear hast du drei Sekunden bis zur Fahrt. Bei Check A B schalte aus und prüfe die Kabel. A lenkt und B treibt die Hinterräder an. Markiere den Start vor jedem Versuch 4 cm hinter dem Auto.
 
 Achte auf zwei Gegenkurven und eine kurze Rückfahrt. Halte bei Rattern, Verwindung oder Check wheels an. Schalte aus und prüfe Radachsen und Lenkachse.
 

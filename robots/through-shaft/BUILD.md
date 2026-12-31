@@ -26,7 +26,7 @@ Fit the charged pack first. The small wheels go in front. Count holes from the r
 
 Clear 2 m by 1 m of smooth dry floor. Keep hands and hair clear. Press Back to stop.
 
-Centre the front wheels before every start. Run bends.py from Projects and stand to the side. B must roll before A turns.
+Centre the front wheels and start bends.py on the EV3. On Back 4 cm roll the car back 4 cm by hand within 5 s. Let go and stand clear.
 
 Look for two opposite bends and a short reverse. Stop if the car chatters, twists or shows Check wheels. Switch off and check both axles and the steering shaft.
 
@@ -46,7 +46,7 @@ Sett inn det ladede batteriet først. Småhjulene er foran. Tell hull bakfra hvi
 
 Rydd 2 × 1 m på tørt, glatt gulv. Hold hender og hår unna. Trykk Tilbake for å stoppe.
 
-Rett opp forhjulene før hver start. Kjør bends.py fra Prosjekter og stå til siden. B må rulle før A svinger.
+Rett opp forhjulene og start bends.py på EV3. Ved Back 4 cm triller du bilen 4 cm bakover for hånd innen 5 s. Slipp og gå til siden.
 
 Se etter to motsatte svinger og en kort rygging. Stopp ved skrangling, vridning eller Check wheels. Slå av og sjekk begge aksler og styreakselen.
 
@@ -66,7 +66,7 @@ Se etter to motsatte svinger og en kort rygging. Stopp ved skrangling, vridning 
 
 Освободите 2 × 1 м сухого гладкого пола. Уберите руки и волосы. Для остановки нажмите «Назад».
 
-Ставьте передние колёса прямо перед каждым стартом. Запустите bends.py по инструкции в проектах и встаньте сбоку. B должен катиться до поворота A.
+Выставьте передние колёса прямо и запустите bends.py на EV3. При надписи Back 4 cm за 5 с откатите машину рукой на 4 см назад. Отпустите и отойдите.
 
 Проверьте два противоположных поворота и короткий задний ход. При треске, перекосе или Check wheels остановитесь. Выключите питание и проверьте оси колёс и руля.
 
@@ -86,7 +86,7 @@ Setze zuerst den geladenen Akku ein. Die kleinen Räder sind vorn. Zähle die L�
 
 Räume 2 × 1 m glatten trockenen Boden frei. Halte Hände und Haare fern. Drücke zum Anhalten Zurück.
 
-Richte vor jeder Fahrt die Vorderräder gerade aus. Starte bends.py wie in den Projekten und bleib an der Seite. B muss rollen, bevor A lenkt.
+Stelle die Vorderräder gerade und starte bends.py auf dem EV3. Bei Back 4 cm rolle das Auto von Hand binnen 5 s um 4 cm zurück. Lass los und tritt zur Seite.
 
 Achte auf zwei Gegenkurven und eine kurze Rückfahrt. Halte bei Rattern, Verwindung oder Check wheels an. Schalte aus und prüfe Radachsen und Lenkachse.
 

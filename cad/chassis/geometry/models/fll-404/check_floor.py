@@ -9,13 +9,46 @@ from studio.api import compiled, lesson
 SOURCE = (Path(__file__).resolve().parents[5] / "robots/through-shaft/bends.py").read_text()
 program = lesson(dict(source=SOURCE))
 _, image, ports = compiled(program)
-simulation = program.simulate({}, 20)
-assert simulation["complete"]
-events = simulation["events"]
-assert events[-1][2] == "Two bends"
-assert events[1][1:5] == ["move", "B", [-13], None]
-assert events[2][0] - events[1][0] > .17
-assert not any(e[1:3] == ["stop", "B"] for e in events[2:-5])
+# A stationary model or a crossed plug must never command a motor.
+from ev3libs.machine import Machine, Simulator
+
+
+class Push(Simulator):
+    def __init__(self, moved, angle, settle=0):
+        super().__init__()
+        self.push = moved, angle, settle
+
+    def read(self, kind, port=0):
+        result = super().read(kind, port)
+        if kind == "degrees" and self.now > 2:
+            rear, front, settle = self.push
+            result += rear + (settle if self.now > 6 else 0) if port == "B" else front
+        return result
+
+
+def trial(device, project=program):
+    simulation = Machine(project.program, device).run(30)
+    assert simulation["complete"]
+    return simulation["events"]
+
+
+for offset in (45, 82, 135):
+    events = trial(Push(offset, 0))
+    assert events[-1][2] == "Two bends"
+    moves = [e for e in events if e[1] == "move"]
+    assert moves[0][1:5] == ["move", "B", [-13], None] and moves[0][0] >= 8
+    assert moves[1][0] - moves[0][0] > .17
+    assert not any(e[1:3] == ["stop", "B"] for e in events[:-5])
+for motion in [(0, 0), (0, 82), (82, 82), (-82, 0), (44, 0), (136, 0),
+               (82, 2), (82, -2), (82, 0, 3), (82, 0, -3)]:
+    events = trial(Push(*motion))
+    assert events[-1][2] == "Check A B" and not any(e[1] == "move" for e in events)
+for source in [SOURCE.replace('STEER = "A"', 'STEER = "B"'),
+               SOURCE.replace('DRIVE = "B"', 'DRIVE = "A"')]:
+    duplicate = lesson(dict(source=source))
+    compiled(duplicate)
+    assert not any(e[1] == "move" for e in trial(Push(82, 0), duplicate))
+
 
 # Simulate the same function body with a test double. Skip imports and Studio decoration.
 body = ast.parse(SOURCE)
@@ -28,6 +61,7 @@ exec(compile(body, "bends.py", "exec"), sandbox)
 class Car:
     def __init__(self, steer=2.7, rate=133, slip=.15, play=1, gain=.75, drift=.3, fault=None):
         self.a = self.b = self.v = self.elapsed = 0
+        self.display = 0
         self.increment, self.rate = steer, rate
         self.slip, self.play, self.gain, self.drift = slip, play, gain, drift
         self.fault, self.reverse = fault, False
@@ -41,6 +75,8 @@ class Car:
 
     def reset_degrees(self, port):
         assert not self.v
+        if port == "B":
+            self.b = 0
 
     def motor_brake(self, port, mode):
         assert port == "A" and mode == "hold"
@@ -52,6 +88,8 @@ class Car:
     def degrees(self, port):
         if port == "A":
             return round(self.a)
+        if not self.v:
+            return round(self.b)
         self.readings += 1
         if self.fault == "leap" and self.readings == 5:
             return -180
@@ -59,9 +97,13 @@ class Car:
 
     def wait(self, duration):
         if not self.v:
+            if self.message == "Back 4 cm":
+                self.b = 82
             self.display += duration
             return
         self.elapsed += duration
+        if self.fault == "last" and self.readings == 64:
+            return
         if self.fault == "jam" or (self.fault == "late" and self.readings > 25):
             return
         db = self.v * duration
@@ -109,10 +151,10 @@ for settings in product((1.5, 1.95, 2.3, 2.7, 2.95), (81, 109, 133, 160),
         assert abs(angle) > 2 * abs(car.drift) * dx / 100
         angles.append(abs(angle))
     paths.append(car.path)
-for fault in ("jam", "late", "wrong", "leap", "stuck", "overshoot", "backwards"):
+for fault in ("jam", "last", "late", "wrong", "leap", "stuck", "overshoot", "backwards"):
     car = Car(fault=fault)
     sandbox["lesson"](car)
     assert car.display >= 3
     assert not car.v and not car.reverse and car.message == "Check wheels", fault
-print(len(image), "bytes,", len(paths), "floor cases and seven faults")
+print(len(image), "bytes,", len(paths), "floor cases, 12 start faults and eight drive faults")
 print("mm", min(paths), max(paths), "degrees", min(angles), max(angles))
