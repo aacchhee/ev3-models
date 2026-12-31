@@ -39,6 +39,10 @@ class Trace(Simulator):
         self.trace.append([self.now, *event])
 
     def read(self, kind, port=0):
+        if kind == "button" and not hasattr(self, "opening"):
+            self.opening = {k: v[0] for k, v in self.screen.items()}
+        if kind == "angle":
+            return round(math.degrees((travel(-self.position["C"])-travel(-self.position["B"]))/88))
         if kind == "distance" and self.inputs.get("wall"):
             return round(self.inputs.get("start",700) - travel(-self.position["C"]))
         if kind == "degrees" and port == "B" and self.inputs.get("jam"):
@@ -49,7 +53,7 @@ class Trace(Simulator):
 class ChairTests(TestCase):
     def test_roles(self):
         cls = PROFILES[KEY].configure(left_motor="A", right_motor="D", eyes=4)
-        self.assertEqual(cls.profile.wiring, {"A": "large", "D": "large", "4": "ultrasonic"})
+        self.assertEqual(cls.profile.wiring, {"A": "large", "D": "large", "4": "ultrasonic", "3": "gyro"})
         self.assertEqual(snippet(cls, ["r.test_hands()"]).motor_mask, 9)
         self.assertEqual(cls.ratio, -1)
         with self.assertRaises(ValueError):
@@ -66,6 +70,20 @@ class ChairTests(TestCase):
             self.assertEqual(events[-1][1], "stop")
             self.assertTrue(all(-40 <= e[3][0] < 0 for e in events if e[1] == "power"))
         return sim
+
+    def test_short_floor_trial(self):
+        trace = [[.12, 1], [.28, 0]]
+        sim = self.ride("drive", button0=trace)
+        self.assertEqual(sim.opening["0,0"], "Test LEFT")
+        self.assertEqual(sim.opening["0,10"], "Run RIGHT")
+        self.assertEqual(sim.screen["0,0"][0], "Forward?")
+        self.assertEqual(sim.screen["0,10"][0], "Reset 123-130")
+        for port in "CB":
+            self.assertAlmostEqual(-sim.position[port], 55, delta=2)
+            self.assertGreater(travel(-sim.position[port]), 41)
+        for inputs in (dict(jam=True, button0=trace), dict(button0=trace + [[1.6, 2]])):
+            fault = self.ride("drive", **inputs)
+            self.assertLess(max(map(abs, fault.position.values())), 40)
 
     def test_angles(self):
         for name, left, right in [("drive", 360, 720), ("wall", 1080, 1080), ("smooth", 720, 720)]:
@@ -123,6 +141,10 @@ class Floor(Trace):
         super().motor(ports, effective, duration, power)
 
     def read(self, kind, port=0):
+        if kind == "angle":
+            if self.drag > .68 or self.inputs.get("frozen"):
+                return 0
+            return round(math.degrees((self.contact.get("C",0)-self.contact.get("B",0))/88))
         if kind == "distance":
             return round(self.wall - sum(self.contact.values())/2)
         return super().read(kind, port)
@@ -140,9 +162,9 @@ class Floor(Trace):
             self.tracks.append((self.now,self.contact["C"],self.contact["B"]))
 
     def drive_ok(self):
-        # Track 88, ball 104 mm aft, 0.4 tyre friction, 0.9 kg, centre 58 mm aft.
-        traction = 0.4*0.9*9.81*(104-58)/208
-        if self.drag*113 > traction*88 or self.restart is None:
+        # Track 88, ball 128 mm aft, 0.4 tyre friction, 0.9 kg, centre 58 mm aft.
+        traction = 0.4*0.9*9.81*(128-58)/256
+        if self.drag*135.35 > traction*88 or self.restart is None:
             return False
         _, inside, outside = self.tracks[-1]
         straight = next((l+r)/2 for t,l,r in self.tracks if t >= self.at_index)
@@ -164,9 +186,21 @@ class LoadedChair(TestCase):
             floor = Floor(700, losses=load)
             self.assertIn("L / R degrees", self.run_chair("drive",floor))
             self.assertTrue(floor.drive_ok())
-        for floor in (Floor(700,slip=1),Floor(700,drag=1.1)):
-            self.assertIn("L / R degrees", self.run_chair("drive",floor))
+        for floor in (Floor(700,slip=1),Floor(700,drag=1.1),Floor(700,slip=.16)):
+            self.assertIn("Drive fault", self.run_chair("drive",floor))
             self.assertFalse(floor.drive_ok())
+
+    def test_loaded_yaw(self):
+        for loss in (0,.03,.06):
+            floor = Floor(700, slip=loss, phase=1.3, losses=(5,6), drag=.55)
+            self.assertIn("L / R degrees", self.run_chair("drive",floor))
+            self.assertTrue(floor.drive_ok())
+            self.assertAlmostEqual(-floor.position["C"],360,delta=3)
+            self.assertAlmostEqual(-floor.position["B"],720,delta=3)
+        floor = Floor(700)
+        floor.inputs["frozen"] = True
+        self.assertIn("Drive fault", self.run_chair("drive",floor))
+        self.assertLess(-floor.position["B"],455)
 
     def test_wall_and_ripple(self):
         from statistics import median

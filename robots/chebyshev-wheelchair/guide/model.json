@@ -7,13 +7,14 @@
   "ports": {
     "B": "large",
     "C": "large",
-    "2": "ultrasonic"
+    "2": "ultrasonic",
+    "3": "gyro"
   },
   "summary": [
-    "The same kind of linkage gives the Walker a nearly straight step and this rider a nearly circular hand path.",
-    "Samme type ledd gir gåmaskinen et nesten rett skritt og førerens hånd en nesten rund bane.",
-    "Та же схема рычагов у стопохода даёт почти прямой шаг, а здесь рука движется почти по кругу.",
-    "Das gleiche Gelenkprinzip führt den Fuß des Läufers fast gerade und die Hand der Figur fast im Kreis."
+    "The Walker uses this linkage for a nearly straight step. Here the hand traces a rounded triangle.",
+    "Gåmaskinen bruker dette leddet til et nesten rett skritt. Her tegner hånden en trekant med runde hjørner.",
+    "У стопохода такой механизм даёт почти прямой шаг. Здесь рука описывает треугольник со скруглёнными углами.",
+    "Beim Läufer führt das Gelenk zu einem fast geraden Schritt. Hier zeichnet die Hand ein abgerundetes Dreieck."
   ],
   "use": [
     [
@@ -35,16 +36,16 @@
       "Die lange graue Strebe bleibt fest. Die kurze rote Kurbel dreht die Hand und beugt den Ellbogen. Das Rad dreht sich andersherum."
     ],
     [
-      "The eyes on 2 face forward. From the seat, C is the left arm and B the right. Start with both black wheel cranks pointing forward. Check direction with the wheels raised first.",
-      "Øynene på 2 ser fram. Sett fra setet er C venstre arm og B høyre. Start med begge svarte hjulsveivene rett fram. Sjekk retningen først med hjulene løftet.",
-      "Глаза на порту 2 смотрят вперёд. С места водителя C слева, B справа. Оба чёрных кривошипа колёс направьте вперёд. Сначала проверьте направление на весу.",
-      "Die Augen an 2 sehen nach vorn. Vom Sitz aus ist C links und B rechts. Richte beide schwarzen Radkurbeln nach vorn. Prüfe zuerst mit angehobenen Rädern die Richtung."
+      "Eyes on 2, gyro on 3. From the seat C drives the left arm, B the right. Use both guides at 123–130 before each run. Remove them before powering up. On a clear floor tap Left in drive.py. The tyre tops must move towards the eyes. Centre stops.",
+      "Øyne på 2 og gyro på 3. Fra setet driver C venstre arm og B høyre. Bruk begge støttene i 123–130 før hver tur. Fjern dem før du slår på. Trykk venstre i drive.py på et ryddig gulv. Toppen av dekkene skal gå mot øynene. Midtknappen stopper.",
+      "Глаза на 2, гиродатчик на 3. Со стороны седока C ведёт левую руку, B правую. Перед каждым пуском проверьте обе опоры по шагам 123–130. Уберите их до включения. На свободном полу в drive.py нажмите влево. Верх шин должен идти к глазам. Стоп — центр.",
+      "Augen an 2, Kreisel an 3. Vom Sitz aus bewegt C den linken Arm, B den rechten. Nutze beide Lehren in 123–130 vor jeder Fahrt. Entferne sie vor dem Einschalten. Auf freiem Boden in drive.py links drücken. Die Reifen müssen sich oben zu den Augen bewegen. Die Mitte stoppt."
     ],
     [
-      "Charge in place below ports 1–4. To change the pack or six AA cells lift off the EV3 as in steps 121–122.",
-      "Lad under port 1–4 uten å ta av EV3. Løft av EV3 som i trinn 121–122 for å bytte pakken eller seks AA-batterier.",
-      "Заряжайте через гнездо под портами 1–4. Для замены аккумулятора или шести батареек AA снимите EV3 по шагам 121–122.",
-      "Lade unter den Anschlüssen 1–4 direkt am Modell. Zum Wechseln des Akkus oder der sechs AA-Zellen hebe den EV3 wie in Schritt 121–122 ab."
+      "Charge in place below ports 1–4. To change the pack or six AA cells lift off the EV3 as in steps 132–133.",
+      "Lad under port 1–4 uten å ta av EV3. Løft av EV3 som i trinn 132–133 for å bytte pakken eller seks AA-batterier.",
+      "Заряжайте через гнездо под портами 1–4. Для замены аккумулятора или шести батареек AA снимите EV3 по шагам 132–133.",
+      "Lade unter den Anschlüssen 1–4 direkt am Modell. Zum Wechseln des Akkus oder der sechs AA-Zellen hebe den EV3 wie in Schritt 132–133 ab."
     ],
     [
       "Download drive.py under Model files at the bottom of the page. In Brick Studio choose Open code.",
@@ -258,10 +259,10 @@
     },
     {
       "text": [
-        "Fit the 5L beam at the front and the 9L beam at the rear.\nLeave one empty hole between them.",
-        "Sett 5L bjelken foran og 9L bjelken bak.\nLa ett hull stå ledig mellom dem.",
-        "Установите балку 5L спереди и 9L сзади.\nОставьте между ними одно свободное отверстие.",
-        "Setze den 5L Balken vorn und den 9L Balken hinten auf.\nLass ein Loch dazwischen frei."
+        "Fit the 5L beam at the front.\nPress holes 1 and 2 of the grey 9L beam onto the rear pins. The beam sticks out behind.",
+        "Sett 5L-bjelken foran.\nTrykk hull 1 og 2 på den grå 9L-bjelken over de bakre pinnene. Bjelken stikker ut bak.",
+        "Установите балку 5L спереди.\nНаденьте отверстия 1 и 2 серой балки 9L на задние штифты. Балка выступает назад.",
+        "Setze vorne den 5L-Balken ein.\nDrücke Loch 1 und 2 des grauen 9L-Balkens auf die hinteren Stifte. Der Balken ragt hinten heraus."
       ],
       "parts": "32316-0:1 40490-71:1"
     },
@@ -303,10 +304,10 @@
     },
     {
       "text": [
-        "Fit the 5L beam at the front and the 9L beam at the rear.\nLeave one empty hole between them.",
-        "Sett 5L bjelken foran og 9L bjelken bak.\nLa ett hull stå ledig mellom dem.",
-        "Установите балку 5L спереди и 9L сзади.\nОставьте между ними одно свободное отверстие.",
-        "Setze den 5L Balken vorn und den 9L Balken hinten auf.\nLass ein Loch dazwischen frei."
+        "Fit the 5L beam at the front.\nPress holes 1 and 2 of the grey 9L beam onto the rear pins. The beam sticks out behind.",
+        "Sett 5L-bjelken foran.\nTrykk hull 1 og 2 på den grå 9L-bjelken over de bakre pinnene. Bjelken stikker ut bak.",
+        "Установите балку 5L спереди.\nНаденьте отверстия 1 и 2 серой балки 9L на задние штифты. Балка выступает назад.",
+        "Setze vorne den 5L-Balken ein.\nDrücke Loch 1 und 2 des grauen 9L-Balkens auf die hinteren Stifte. Der Balken ragt hinten heraus."
       ],
       "parts": "32316-0:1 40490-71:1"
     },
@@ -330,12 +331,12 @@
     },
     {
       "text": [
-        "Lower one 3L beam from above on each side.\nHold both until step 29.",
-        "Senk en 3L bjelke ovenfra på hver side.\nHold begge til trinn 29.",
-        "Опустите сверху по одной балке 3L с каждой стороны.\nПридержите обе до шага 29.",
-        "Setze auf jeder Seite einen 3L Balken von oben ein.\nHalte beide bis Schritt 29."
+        "Lower two black 3L beams on each side of the cup.\nKeep all four in place until 29.",
+        "Sett to svarte 3L-bjelker på hver side av koppen.\nHold alle fire på plass til 29.",
+        "Опустите по две чёрные балки 3L с каждой стороны гнезда.\nПридерживайте все четыре до шага 29.",
+        "Senke auf jeder Seite der Schale zwei schwarze 3L-Balken ab.\nHalte alle vier bis 29 fest."
       ],
-      "parts": "32523-0:2"
+      "parts": "32523-0:4"
     },
     {
       "text": [
@@ -620,7 +621,7 @@
       "text": [
         "Slide the black tubes on from outside through their middle holes, up to the brace.\nLeave two and a half hole widths outside.\nHold them until the bushes at 81.",
         "Skyv de svarte hylsene inn utenfra med midthullet mot staget.\nLa to og en halv hullbredde stå utenfor.\nHold dem til bøssingene i 81.",
-        "Надень чёрные втулки снаружи средними отверстиями до распорки.\nОставьте снаружи два с половиной шага.\nПридерживай до установки втулок на шаге 81.",
+        "Наденьте чёрные втулки снаружи средними отверстиями до распорки.\nОставьте снаружи два с половиной шага.\nПридерживайте до установки втулок на шаге 81.",
         "Schieb die schwarzen Hülsen von außen mit dem Mittelloch bis zur Strebe.\nLass außen zweieinhalb Lochbreiten frei.\nHalte sie bis zu den Buchsen in 81."
       ],
       "parts": "32034-0:2"
@@ -890,7 +891,7 @@
       "text": [
         "Slide the black tubes on from outside through their middle holes, up to the brace.\nLeave two and a half hole widths outside.\nHold them until the bushes at 111.",
         "Skyv de svarte hylsene inn utenfra med midthullet mot staget.\nLa to og en halv hullbredde stå utenfor.\nHold dem til bøssingene i 111.",
-        "Надень чёрные втулки снаружи средними отверстиями до распорки.\nОставьте снаружи два с половиной шага.\nПридерживай до установки втулок на шаге 111.",
+        "Наденьте чёрные втулки снаружи средними отверстиями до распорки.\nОставьте снаружи два с половиной шага.\nПридерживайте до установки втулок на шаге 111.",
         "Schieb die schwarzen Hülsen von außen mit dem Mittelloch bis zur Strebe.\nLass außen zweieinhalb Lochbreiten frei.\nHalte sie bis zu den Buchsen in 111."
       ],
       "parts": "32034-0:2"
@@ -1131,6 +1132,24 @@
     },
     {
       "text": [
+        "Turn to the back.\nPress two black pins into the top holes of the two grey posts.",
+        "Snu til baksiden.\nTrykk to svarte pinner inn i de øverste hullene på de grå stolpene.",
+        "Поверните спинкой к себе.\nВставьте два чёрных штифта в верхние отверстия серых стоек.",
+        "Drehe den Stuhl um.\nStecke zwei schwarze Stifte in die obersten Löcher der grauen Pfosten."
+      ],
+      "parts": "2780-0:2"
+    },
+    {
+      "text": [
+        "Press the gyro onto the pins from behind.\nIts socket faces the rider’s left.",
+        "Trykk gyroen på pinnene bakfra.\nKontakten peker mot førerens venstre side.",
+        "Прижмите гиродатчик к штифтам сзади.\nРазъём направлен влево от седока.",
+        "Drücke den Kreisel von hinten auf die Stifte.\nDie Buchse zeigt nach links aus Sicht der Figur."
+      ],
+      "parts": "99380-15:1"
+    },
+    {
+      "text": [
         "Keep power off. The colours mark routes with the rider and wheels hidden.\nConnect the eyes to 2 with 25 cm.\nPass above the left rail under the motor and clear of the tyre.",
         "Slå av strømmen. Fargene viser kablene uten fører og hjul.\nKoble øynene til 2 med 25 cm.\nFør kabelen over venstre bjelke under motoren, klar av dekket.",
         "Питание выключено. Цветом показаны провода без водителя и колёс.\nПодключите глаза к порту 2 проводом 25 см.\nПроведите над левой балкой под мотором вдали от шины.",
@@ -1158,29 +1177,110 @@
     },
     {
       "text": [
-        "Point both black wheel cranks level and forward.\nDownload drive.py under Model files below. Choose Open code in Brick Studio.\nRun on the floor. Hands clear. Right starts, centre stops.",
-        "Rett begge svarte hjulsveiver vannrett frem.\nLast ned drive.py under Modellfiler nederst. Velg Åpne kode i Brick Studio.\nKjør på gulvet. Hold hendene unna. Høyre starter, midten stopper.",
-        "Поставьте оба чёрных кривошипа колёс горизонтально вперёд.\nСкачайте drive.py внизу из раздела «Файлы модели». В Brick Studio выберите «Открыть код».\nЗапустите на полу. Уберите руки. Вправо — пуск, центр — стоп.",
-        "Richte beide schwarzen Radkurbeln waagerecht nach vorn.\nLade unten bei Modelldateien drive.py herunter. Wähle in Brick Studio Code öffnen.\nAuf dem Boden starten. Hände weg. Rechts startet, Mitte stoppt."
+        "Connect the gyro to 3 with a 35 cm cable.\nFollow green down the back. Tape slack to the fixed backrest, clear of elbows and screen.",
+        "Koble gyroen til 3 med en 35 cm kabel.\nFølg grønt ned ryggen. Teip slakken til ryggstøtten unna albuer og skjerm.",
+        "Подключите гиродатчик к порту 3 проводом 35 см.\nСледуйте зелёной линии по спинке. Закрепите петлю на спинке вдали от локтей и экрана.",
+        "Verbinde den Kreisel mit 3, Kabel 35 cm.\nFolge Grün am Rücken. Klebe die Schlaufe an der Lehne fest, fern von Ellbogen und Anzeige."
       ],
       "parts": ""
     },
     {
       "text": [
-        "Change the batteries. Switch off and release the tape.\nUnplug 2, B and C at the EV3 by their latches.",
-        "Bytt batteriene. Slå av og løsne teipen.\nTrykk inn låsene og trekk ut 2, B og C ved EV3.",
-        "Замена батареек. Выключите питание и снимите ленту.\nНажмите защёлки и отсоедините 2, B и C от EV3.",
-        "Batterien wechseln. Schalte aus und löse das Band.\nDrücke die Rastnasen und ziehe 2, B und C am EV3 ab."
+        "Make two removable guides.\nLay two black 3L beams flat on the table.",
+        "Lag to løse støtter.\nLegg to svarte 3L-bjelker flatt på bordet.",
+        "Соберите две съёмные опоры.\nПоложите две чёрные балки 3L плашмя на стол.",
+        "Baue zwei abnehmbare Lehren.\nLege zwei schwarze 3L-Balken flach hin."
+      ],
+      "parts": "32523-0:2"
+    },
+    {
+      "text": [
+        "Press black pins down into both ends of each beam.\nLeave the middle holes open.",
+        "Trykk svarte pinner ned i begge ender av hver bjelke.\nLa midthullene være åpne.",
+        "Вставьте сверху чёрные штифты по краям обеих балок.\nСредние отверстия оставьте свободными.",
+        "Drücke schwarze Stifte von oben in beide Enden jedes Balkens.\nLass die Mitte frei."
+      ],
+      "parts": "2780-0:4"
+    },
+    {
+      "text": [
+        "Push a black 3L beam down over each pair.\nBoth stacks are two beams high.",
+        "Trykk en svart 3L-bjelke ned på hvert par.\nBegge stablene er to bjelker høye.",
+        "Прижмите по чёрной балке 3L к каждой паре.\nВ каждой стопке две балки.",
+        "Drücke je einen schwarzen 3L-Balken auf jedes Paar.\nJeder Stapel ist zwei Balken hoch."
+      ],
+      "parts": "32523-0:2"
+    },
+    {
+      "text": [
+        "Take two black 4L axles for the guides.",
+        "Ta to svarte 4L-aksler til støttene.",
+        "Возьмите две чёрные оси 4L для опор.",
+        "Nimm zwei schwarze 4L-Achsen für die Lehren."
+      ],
+      "parts": "3705-0:2"
+    },
+    {
+      "text": [
+        "Press a yellow half bush flush with one end of each axle.",
+        "Trykk en gul halvforing helt ut til enden på hver aksel.",
+        "Прижмите по жёлтой полувтулке заподлицо с одним концом каждой оси.",
+        "Schiebe je eine gelbe Halbbuchse bündig auf ein Achsende."
+      ],
+      "parts": "32123-14:2"
+    },
+    {
+      "text": [
+        "Power off. Lift the rear ball on 3 mm of card.\nTurn both black cranks towards the eyes.\nSlide one stack under each crank, rear hole below the wheel axle.",
+        "Slå av. Legg 3 mm kartong under kula.\nDrei begge svarte sveiver mot øynene.\nSkyv en støtte under hver sveiv med bakerste hull under hjulakselen.",
+        "Выключите питание. Подложите под шарик картон толщиной 3 мм.\nПоверните оба чёрных кривошипа к глазам.\nПодведите опоры под кривошипы задним отверстием под ось колеса.",
+        "Schalte aus. Lege 3 mm Pappe unter die Kugel.\nDrehe beide schwarzen Kurbeln zu den Augen.\nSchiebe je einen Stapel unter eine Kurbel, hinteres Loch unter der Radachse."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Lower both 4L axles through the middle holes of the cranks into the stacks.\nYellow ends up. Both must slide straight in together.\nIf one tilts, turn that wheel a little. Never force it.",
+        "Før begge 4L-akslene ned gjennom midthullene i sveivene og inn i støttene.\nGult opp. Begge må gli rett inn samtidig.\nHvis en heller, drei litt på hjulet uten å bruke makt.",
+        "Опустите оси 4L через средние отверстия кривошипов в опоры.\nЖёлтые концы сверху. Обе оси должны стоять прямо.\nПри наклоне слегка поверните колесо. Не давите.",
+        "Senke beide 4L-Achsen durch die Mittellöcher der Kurbeln in die Stapel.\nGelb oben. Beide müssen gleichzeitig gerade sitzen.\nBei Schräglage drehe das Rad ein wenig. Keine Gewalt."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Pull both yellow handles up and out.\nRemove both stacks and the card without rolling the tyres.\nCheck before each run. Never start with the guides fitted.",
+        "Trekk begge gule håndtak opp og ut.\nTa vekk støttene og kartongen uten å rulle hjulene.\nSjekk før hver tur. Start aldri med støttene på.",
+        "Вытяните обе жёлтые ручки вверх.\nУберите опоры и картон, не прокручивая колёса.\nПроверяйте перед каждым пуском. Не запускайте с опорами.",
+        "Ziehe beide gelben Griffe nach oben heraus.\nEntferne Stapel und Pappe, ohne die Räder zu drehen.\nPrüfe vor jeder Fahrt. Starte nie mit Lehren."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Download drive.py under Model files below. Choose Open code in Brick Studio.\nOn a clear floor tap Left. Both tyre tops must move towards the eyes. Centre stops.\nBackwards or stuck? Stop. Only after a good test reset as in Projects.",
+        "Last ned drive.py under Modellfiler nederst. Velg Åpne kode i Brick Studio.\nTrykk venstre på fritt gulv. Toppen av begge dekk skal gå mot øynene. Midtknappen stopper.\nBakover eller fast? Stopp. Bare etter en god prøve gjør du klart som i Prosjekter.",
+        "Скачайте drive.py внизу из раздела «Файлы модели». В Brick Studio выберите «Открыть код».\nНа свободном полу нажмите влево. Верх обеих шин должен идти к глазам. Стоп — центр.\nНазад или застряли? Остановитесь. Лишь после удачной пробы повторите настройку как в проектах.",
+        "Lade unten bei Modelldateien drive.py herunter. Wähle in Brick Studio Code öffnen.\nAuf freiem Boden links drücken. Beide Reifen müssen oben zu den Augen laufen. Die Mitte stoppt.\nRückwärts oder fest? Stopp. Nur nach erfolgreicher Probe wie in den Projekten zurücksetzen."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Change the batteries. Switch off and release the tape.\nUnplug 3, 2, B and C at the EV3 by their latches.",
+        "Bytt batteriene. Slå av og løsne teipen.\nTrykk inn låsene og trekk ut 3, 2, B og C ved EV3.",
+        "Замена батареек. Выключите питание и снимите ленту.\nНажмите защёлки и отсоедините 3, 2, B и C от EV3.",
+        "Batterien wechseln. Schalte aus und löse das Band.\nDrücke die Rastnasen und ziehe 3, 2, B und C am EV3 ab."
       ],
       "parts": "",
       "optional": 1
     },
     {
       "text": [
-        "Lift the EV3 two holes off the pins and pull it out backwards.\nChange the batteries and close the cover.\nRepeat steps 116–119.",
-        "Løft EV3 to hull opp fra pinnene og trekk den ut bakover.\nBytt batterier og lukk dekselet.\nGjenta trinn 116–119.",
-        "Поднимите EV3 на два шага со штифтов и вытяните назад.\nЗамените батареи и закройте крышку.\nПовторите шаги 116–119.",
-        "Hebe den EV3 zwei Lochbreiten von den Pins und ziehe ihn nach hinten heraus.\nWechsle die Batterien und schließe den Deckel.\nWiederhole Schritt 116–119."
+        "Lift the EV3 two holes off the pins and pull it out backwards.\nChange the batteries and close the cover.\nReinstall as in 116. Leave the gyro on. Repeat 119–122 and 128–131.",
+        "Løft EV3 to hull opp fra pinnene og trekk den ut bakover.\nBytt batterier og lukk dekselet.\nMonter som i 116. La gyroen sitte. Gjenta 119–122 og 128–131.",
+        "Поднимите EV3 на два шага со штифтов и вытяните назад.\nЗамените батареи и закройте крышку.\nУстановите блок как в 116. Гиродатчик не снимайте. Повторите 119–122 и 128–131.",
+        "Hebe den EV3 zwei Lochbreiten von den Pins und ziehe ihn nach hinten heraus.\nWechsle die Batterien und schließe den Deckel.\nWie in 116 einbauen. Lass den Kreisel montiert. Wiederhole 119–122 und 128–131."
       ],
       "parts": "",
       "optional": 1

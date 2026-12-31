@@ -13,7 +13,8 @@
       "ports": {
         "B": "large",
         "C": "large",
-        "2": "ultrasonic"
+        "2": "ultrasonic",
+        "3": "gyro"
       },
       "optional": "",
       "drive": [

@@ -387,7 +387,7 @@ class ChebyshevWalker(Mechanism):
         self.motor(WALKER_PORTS["crank"], seconds=0.25, speed=6)
 
 
-CHAIR_PORTS = {"left_motor": "C", "right_motor": "B", "eyes": "2"}
+CHAIR_PORTS = {"left_motor": "C", "right_motor": "B", "eyes": "2", "gyro": "3"}
 
 
 class ChebyshevWheelchair(Robot):
@@ -422,7 +422,7 @@ BUILDERS = {
     "chebyshev-walker": Model("2 × 45544", "Chebyshev Walker", ChebyshevWalker, "chebyshev-walker",
                               {"B": "large", "1": "gyro", "2": "ultrasonic", "3": "touch"}, roles=WALKER_PORTS),
     "chebyshev-wheelchair": Model(45544, "Chebyshev Wheelchair", ChebyshevWheelchair, "chebyshev-wheelchair",
-                              {"B": "large", "C": "large", "2": "ultrasonic"}, roles=CHAIR_PORTS),
+                              {"B": "large", "C": "large", "2": "ultrasonic", "3": "gyro"}, roles=CHAIR_PORTS),
     "spirograph": Model(45544, "Spirograph", Spirograph, "spirograph",
                         {"A": "large", "D": "large", "C": "medium"}, roles=SPIRO_PORTS),
     "ev3ram-candy-machine": Model(31313, "EV3 Candy Machine", CandyMachine,
