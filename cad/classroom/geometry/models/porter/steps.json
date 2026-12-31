@@ -608,10 +608,10 @@
       126
     ],
     "text": [
-      "Start the cart separately. Insert four pins on each side of the EV3.",
-      "Begynn å bygge vognen for seg. Sett fire pinner på hver side av EV3-klossen.",
-      "Начните собирать тележку отдельно. Вставьте по четыре штифта с каждой стороны блока EV3.",
-      "Beginne mit dem separaten Bau des Wagens. Stecke auf jeder Seite des EV3-Steins vier Stifte ein."
+      "Fit the rechargeable pack or six AA cells. Insert four pins on each side of the EV3.",
+      "Sett inn det oppladbare batteriet eller seks AA-batterier. Sett fire pinner på hver side av EV3.",
+      "Установите аккумулятор или шесть батареек AA. Вставьте по четыре штифта с каждой стороны EV3.",
+      "Setze den Akku oder sechs AA-Batterien ein. Stecke auf jeder Seite des EV3 vier Stifte ein."
     ],
     "first": 30
   },
@@ -695,13 +695,14 @@
       121,
       122,
       134,
-      135
+      135,
+      234
     ],
     "text": [
-      "Turn the cart over. Insert four pins in the holes below the numbered inputs.",
-      "Snu vognen. Sett fire pinner i hullene under de nummererte inngangene.",
-      "Переверните тележку. Вставьте четыре штифта в отверстия под пронумерованными входами.",
-      "Drehe den Wagen um. Stecke vier Stifte in die Löcher unter den nummerierten Eingängen."
+      "Under ports 1–4, fit four blue 3L pins short end first. Press a 7L beam onto holes 1, 3, 5 and 7. Leave one hole length showing.",
+      "Under portene 1–4 setter du inn fire blå 3L-pinner med kortenden først. Trykk på en 7L-bjelke med hull 1, 3, 5 og 7. La én hulllengde stikke ut.",
+      "Под портами 1–4 вставьте четыре синих штифта 3L коротким концом. Наденьте балку 7L отверстиями 1, 3, 5 и 7. Оставьте снаружи по одному делению.",
+      "Setze unter den Anschlüssen 1–4 vier blaue 3L-Stifte mit dem kurzen Ende ein. Drücke einen 7L-Balken mit den Löchern 1, 3, 5 und 7 darauf. Lass eine Lochlänge frei."
     ],
     "first": 30
   },
@@ -939,10 +940,10 @@
       191
     ],
     "text": [
-      "Seat the upper shafts in the grey connectors. Prepare both red stops at the tray pivots.",
-      "Sett de øvre akslene i de grå koblingsstykkene. Gjør klar begge de røde stopperne ved brettets dreiepunkter.",
-      "Вставьте верхние оси в серые соединители. Подготовьте оба красных упора у шарниров лотка.",
-      "Setze die oberen Achsen in die grauen Verbinder ein. Bereite beide roten Anschläge an den Drehpunkten der Ladefläche vor."
+      "Seat the shafts in the grey connectors. Hold the red bushes ready. For the beacon, skip the tray. Go to 50.",
+      "Sett akslene i de grå koblingene. Ha de røde bøssingene klare. For senderen, hopp over brettet og gå til 50.",
+      "Вставьте оси в серые соединители. Приготовьте красные втулки. Для маяка пропустите лоток и перейдите к шагу 50.",
+      "Setze die Achsen in die grauen Verbinder. Halte die roten Buchsen bereit. Für den Sender lasse die Schale weg und gehe zu 50."
     ]
   },
   {
@@ -1047,10 +1048,10 @@
       190
     ],
     "text": [
-      "Fit both pivot axles before lowering the tray. The hidden stops are inferred.",
-      "Sett inn begge dreieakslene før du senker brettet. Plasseringen av de skjulte stopperne er anslått.",
-      "Вставьте обе оси шарниров, прежде чем опускать лоток. Расположение скрытых упоров показано предположительно.",
-      "Setze beide Drehachsen ein, bevor du die Ladefläche absenkst. Die Lage der verdeckten Anschläge ist geschätzt."
+      "Slide both 5L axles through the supports and red bushes. Leave 8 mm protruding inside each bush. For the beacon, go to 51 without the tray.",
+      "Skyv begge 5L-akslene gjennom støttene og de røde bøssingene. La 8 mm stikke ut innenfor hver bøssing. For senderen, gå til 51 uten brettet.",
+      "Проведите обе оси 5L сквозь опоры и красные втулки. Концы должны выступать внутрь на 8 мм. Для маяка переходите к шагу 51 без лотка.",
+      "Schiebe beide 5L-Achsen durch die Stützen und roten Buchsen. Lass sie innen je 8 mm überstehen. Für den Sender gehe ohne Schale zu 51."
     ]
   },
   {

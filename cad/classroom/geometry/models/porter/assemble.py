@@ -19,6 +19,10 @@ def tilt(code, degrees):
 
 
 def part(number, color, x, y, z, orientation='xyz'):
+    # Raise the EV3 above the complete axle unit by one beam.
+    index = len(placements) + 1
+    if 138 <= index <= 174 or 217 <= index <= 220:
+        y += 20
     matrix = basis(orientation) if isinstance(orientation, str) else orientation
     # Incline the entire cart as one rigid assembly, as in the side view on page 17.
     c, s = cos(radians(-15)), sin(radians(-15))
@@ -191,7 +195,7 @@ for s in (-1, 1):
     part(32034, red, s*60, -180, 580, 'yzx')
     part(6536, red, s*120, -180, 580, 'xyz')
     for x in (20,60):
-        part(2780, black, s*x, -10, 580, 'yxZ')
+        part(6558, blue, s*x, 0, 580, 'yxZ')
 part(32073, grey, 0, -180, 580)
 part(4519, grey, 0, -140, 580)
 
@@ -288,11 +292,13 @@ for s in (1, -1):
     pin(43093, blue, s*50, -320, 80)
 part(6558, blue, 0, head_y - 20*d, head_z + 20*c, 'XyZ')
 
+part(32524, black, 0, 0, 580, "Zyx")
+
 # Keep the ordered placement numbers independent of the viewpoint and caption.
 # They refer to the parts emitted above, starting with the large motor at number 1.
 steps = json.loads(Path(__file__).with_name("steps.json").read_text(encoding="utf8"))
-assert len(placements) == 233 and len(steps) == 52
-assert sorted(i for step in steps for i in step["placements"]) == list(range(1, 234))
+assert len(placements) == 234 and len(steps) == 52
+assert sorted(i for step in steps for i in step["placements"]) == list(range(1, 235))
 for stage, step in enumerate(steps, 1):
     assert len(step["text"]) == 4 and all(s.strip() for s in step["text"])
     if stage > 1:

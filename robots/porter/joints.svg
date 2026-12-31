@@ -23,7 +23,7 @@
 <path d="M561 74V260L462 260ZM714 74V260L813 260Z" fill="none" stroke="#647e92" stroke-width="17" stroke-linejoin="round"/>
 <path d="M528 147H747M485 260H790" stroke="#192e43" stroke-width="8"/>
 <g class="stop"><rect x="533" y="130" width="19" height="34"/><rect x="723" y="130" width="19" height="34"/><rect x="533" y="243" width="19" height="34"/><rect x="723" y="243" width="19" height="34"/></g>
-<path d="M466 147H518"/><path class="go" d="M809 147H754"/><path class="go" d="M431 260H477"/><path class="go" d="M844 260H799" class="go"/>
+<path class="go" d="M466 147H518"/><path class="go" d="M809 147H754"/><path class="go" d="M431 260H477"/><path class="go" d="M844 260H799"/>
 <text x="391" y="153">5L</text><text x="391" y="266">7L</text><text x="558" y="307">4 × 3713</text>
 <text x="18" y="371" class="b">44–50 · 2 × 5L</text>
 <g transform="translate(80 407)"><use href="#pivot"/><rect x="173" y="-23" width="42" height="68" fill="#71889d"/><path class="go" d="M0 21H-48"/><path class="go" d="M194 -30V-65"/><text x="-19" y="80">8 mm</text></g>

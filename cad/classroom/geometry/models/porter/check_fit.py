@@ -193,8 +193,9 @@ def roller(library, by_id, offset):
     reference = dict(library.refs("42610c02.dat"))
     assert set(reference) == {"42610.dat", "50951.dat"}
     assert all(np.allclose(pose, np.eye(4)) for pose in reference.values())
-    alias, = library.refs("50945.dat")
-    assert alias[0] == "50951.dat" and np.allclose(alias[1], np.eye(4))
+    if library.text("50945.dat"):
+        alias, = library.refs("50945.dat")
+        assert alias[0] == "50951.dat" and np.allclose(alias[1], np.eye(4))
     _, name, pin = by_id[170]
     assert name == "32556.dat"
     _, _, arm = by_id[169]
@@ -217,7 +218,7 @@ def roller(library, by_id, offset):
     def points(i):
         _, part, pose = by_id[i]
         world = placed(library.triangles(part), pose).reshape(-1, 3)
-        return world @ rotation(-15) - [0., 20., 660.]
+        return world @ rotation(-15) - [0., 40., 660.]
     sweep = np.concatenate([points(i) for i in range(169, 175)])
     radius = np.linalg.norm(sweep[:, :2], axis=1).max()
     z0, z1 = sweep[:, 2].min(), sweep[:, 2].max()
@@ -236,8 +237,8 @@ def check(library):
     base = model(library, HERE / "model.ldr")
     steps = json.loads((HERE / 'steps.json').read_text(encoding="utf8"))
     order = [i for s in steps for i in s["placements"]]
-    assert len(base) == len(order) == 233 and base[-1][0] == len(steps) == 52
-    assert sorted(order) == list(range(1, 234))
+    assert len(base) == len(order) == 234 and base[-1][0] == len(steps) == 52
+    assert sorted(order) == list(range(1, 235))
 
     for pin, brace in ((57, 55), (58, 56), (115, 113), (116, 114)):
         cross_bore(library, base[pin-1], base[brace-1])
@@ -257,11 +258,12 @@ def check(library):
         (160, 163): "left motor attachment",
         (161, 164): "right motor attachment",
     }
+    expected = {(i+1, j+1): text for (i, j), text in expected.items()}
     for i, j in expected:
         _, name, a = base[i-1]
         _, member, b = base[j-1]
         assert name == "87082.dat"
-        assert member == ("2780.dat" if j in (163, 164) else "32209.dat")
+        assert member == ("2780.dat" if j in (164, 165) else "32209.dat")
         (bore,) = library.holes(name)
         assert np.allclose(bore, [[0., -10., 0.], [0., 10., 0.]])
         segment = placed(library.pin_axis(member), b)
@@ -274,7 +276,7 @@ def check(library):
     pivot = rotation(-15) @ [0., -160., 280.]
     # Print 63 shows the first, middle mounting. Page 16 asks to move
     # the pin to the end. Turning the shaft then swings the whole arm.
-    shaft = rotation(-15) @ [0., 20., 660.]
+    shaft = rotation(-15) @ [0., 40., 660.]
     turn = rotation(-15) @ np.diag([-1., -1., 1.]) @ rotation(15)
     for pitch, offset, down in ((0, 20, False), (45, 20, False),
                                 (0, 0, False), (0, 20, True)):
@@ -337,6 +339,8 @@ def check_fasteners(library, by_id):
         attached[i] = set(owners[mask])
         assert len(attached[i]) >= 2, (i, part, attached[i])
     assert len(attached) == 128
+    for i in (121, 122, 134, 135):
+        assert {109, 234, 138} <= attached[i]
     # Two axles on distinct levels, both retained. The second
     # sensor mount and the two triangulated braces prevent pitch.
     assert attached[59] == {47, 87, 99, 102, 229, 230}

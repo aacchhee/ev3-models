@@ -478,13 +478,13 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 ## 30 / 52
 
-**EN** · Start the cart separately. Insert four pins on each side of the EV3.
+**EN** · Fit the rechargeable pack or six AA cells. Insert four pins on each side of the EV3.
 
-**NB** · Begynn å bygge vognen for seg. Sett fire pinner på hver side av EV3-klossen.
+**NB** · Sett inn det oppladbare batteriet eller seks AA-batterier. Sett fire pinner på hver side av EV3.
 
-**RU** · Начните собирать тележку отдельно. Вставьте по четыре штифта с каждой стороны блока EV3.
+**RU** · Установите аккумулятор или шесть батареек AA. Вставьте по четыре штифта с каждой стороны EV3.
 
-**DE** · Beginne mit dem separaten Bau des Wagens. Stecke auf jeder Seite des EV3-Steins vier Stifte ein.
+**DE** · Setze den Akku oder sechs AA-Batterien ein. Stecke auf jeder Seite des EV3 vier Stifte ein.
 
 1 × `95646` · 6 × `2780` · 2 × `43093`
 
@@ -542,15 +542,15 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 ## 34 / 52
 
-**EN** · Turn the cart over. Insert four pins in the holes below the numbered inputs.
+**EN** · Under ports 1–4, fit four blue 3L pins short end first. Press a 7L beam onto holes 1, 3, 5 and 7. Leave one hole length showing.
 
-**NB** · Snu vognen. Sett fire pinner i hullene under de nummererte inngangene.
+**NB** · Under portene 1–4 setter du inn fire blå 3L-pinner med kortenden først. Trykk på en 7L-bjelke med hull 1, 3, 5 og 7. La én hulllengde stikke ut.
 
-**RU** · Переверните тележку. Вставьте четыре штифта в отверстия под пронумерованными входами.
+**RU** · Под портами 1–4 вставьте четыре синих штифта 3L коротким концом. Наденьте балку 7L отверстиями 1, 3, 5 и 7. Оставьте снаружи по одному делению.
 
-**DE** · Drehe den Wagen um. Stecke vier Stifte in die Löcher unter den nummerierten Eingängen.
+**DE** · Setze unter den Anschlüssen 1–4 vier blaue 3L-Stifte mit dem kurzen Ende ein. Drücke einen 7L-Balken mit den Löchern 1, 3, 5 und 7 darauf. Lass eine Lochlänge frei.
 
-4 × `2780`
+4 × `6558` · 1 × `32524`
 
 ![Porter Robot · 34](steps/porter-reference-34.png)
 
@@ -718,13 +718,13 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 ## 45 / 52
 
-**EN** · Seat the upper shafts in the grey connectors. Prepare both red stops at the tray pivots.
+**EN** · Seat the shafts in the grey connectors. Hold the red bushes ready. For the beacon, skip the tray. Go to 50.
 
-**NB** · Sett de øvre akslene i de grå koblingsstykkene. Gjør klar begge de røde stopperne ved brettets dreiepunkter.
+**NB** · Sett akslene i de grå koblingene. Ha de røde bøssingene klare. For senderen, hopp over brettet og gå til 50.
 
-**RU** · Вставьте верхние оси в серые соединители. Подготовьте оба красных упора у шарниров лотка.
+**RU** · Вставьте оси в серые соединители. Приготовьте красные втулки. Для маяка пропустите лоток и перейдите к шагу 50.
 
-**DE** · Setze die oberen Achsen in die grauen Verbinder ein. Bereite beide roten Anschläge an den Drehpunkten der Ladefläche vor.
+**DE** · Setze die Achsen in die grauen Verbinder. Halte die roten Buchsen bereit. Für den Sender lasse die Schale weg und gehe zu 50.
 
 2 × `32013` · 2 × `3713`
 
@@ -798,15 +798,17 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 ## 50 / 52
 
-**EN** · Fit both pivot axles before lowering the tray. The hidden stops are inferred.
+**EN** · Slide both 5L axles through the supports and red bushes. Leave 8 mm protruding inside each bush. For the beacon, go to 51 without the tray.
 
-**NB** · Sett inn begge dreieakslene før du senker brettet. Plasseringen av de skjulte stopperne er anslått.
+**NB** · Skyv begge 5L-akslene gjennom støttene og de røde bøssingene. La 8 mm stikke ut innenfor hver bøssing. For senderen, gå til 51 uten brettet.
 
-**RU** · Вставьте обе оси шарниров, прежде чем опускать лоток. Расположение скрытых упоров показано предположительно.
+**RU** · Проведите обе оси 5L сквозь опоры и красные втулки. Концы должны выступать внутрь на 8 мм. Для маяка переходите к шагу 51 без лотка.
 
-**DE** · Setze beide Drehachsen ein, bevor du die Ladefläche absenkst. Die Lage der verdeckten Anschläge ist geschätzt.
+**DE** · Schiebe beide 5L-Achsen durch die Stützen und roten Buchsen. Lass sie innen je 8 mm überstehen. Für den Sender gehe ohne Schale zu 51.
 
 2 × `32073`
+
+![50 · 2 × 5L · 8 mm](../../../../../robots/porter/porter-pivots.png)
 
 ![Porter Robot · 50](steps/porter-reference-50.png)
 
@@ -839,6 +841,8 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 **DE** · Montiere das zweite Rad. Vergleiche die angehobene Rolle und die Seitenansicht bei ausgeschalteter Stromversorgung mit den Abbildungen auf Seite 17.
 
 1 × `56145` · 1 × `44309`
+
+![A · D · 4](../../../../../robots/porter/porter-ends.png)
 
 ![Porter Robot · 52](steps/porter-reference-52.png)
 
