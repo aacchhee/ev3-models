@@ -273,7 +273,7 @@ class Build:
             # Each arm turns with its gear axle, the bushes under the beam hold it.
             jaw = [i for i in self.all if self.unit[i] in ('gears','arms') or self.pid[i]=='3713' and self.step[i]==self.joined['arms']+1]
             left = {i for i in jaw if self.p[i,0]<0}
-            near, far = (next(i for i in jaw if self.unit[i]=='gears' and self.pid[i]==k) for k in ('3706','32073'))
+            near, far = (next(i for i in jaw if self.unit[i]=='gears' and self.pid[i]==k) for k in ('44294','32073'))
             def swing(i,a):
                 hand = 1 if i in left else -1
                 return turn(self.pose[i],hand*Y,self.p[near if hand>0 else far],a)

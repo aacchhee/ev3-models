@@ -34,6 +34,7 @@
 | [Flipper Sumo](../../robots/flipper-sumo) | [David Luders](https://ev3lessons.com/RobotDesigns/instructions/Flipper.lxf) | `flipper-sumo` |
 | [Flipper Sumo Core](../../robots/flipper-sumo-core) | [David Luders](https://ev3lessons.com/RobotDesigns/instructions/Flipper.lxf) | `flipper-sumo-core` |
 | [Four-wheel Sumo](../../robots/four-wheel-sumo) | [Sam Last](https://ev3lessons.com/RobotDesigns/instructions/4WheelDriveSumoBot.lxf) | `four-wheel-sumo` |
+| [Geared Mantis](../../robots/geared-mantis) | Brick Studio · [Fllcasts](https://www.fllcasts.com/materials/680-mantissa-a-lego-mindstorms-ev3-mantis-robot) | `geared-mantis` |
 | [GRIPP3R](../../robots/gripp3r) | [LEGO](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_GRIPP3R.pdf) · [YouTube](https://www.youtube.com/watch?v=Sw4kAmHrsZ0) | `gripp3r` |
 | [Gyro Boy](../../robots/gyro-boy) | [LEGO](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us) · [YouTube](https://www.youtube.com/watch?v=P6b60zf1g18) | `gyro-boy` |
 | [HOMI3](../../robots/homi3) | [Markus Böge](https://ev3lessons.com/RobotDesigns/instructions/HOMI.pdf) | `homi3` |

@@ -45,7 +45,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Four-wheel Sumo](robots/four-wheel-sumo) | Illustrated | [LDraw](cad/lessons/geometry/models/four-wheel-sumo/model.ldr) |
 | [Frame Clock](robots/frame-clock) | Work in progress | [LDraw](cad/machines/geometry/models/fll-978/model.ldr) |
 | [Frame Clock, core + one extra frame](robots/frame-clock-home) | Work in progress | [LDraw](cad/variants/frame-clock-home/model.ldr) |
-| [Geared Mantis](robots/geared-mantis) | Work in progress | [LDraw](cad/animals/geometry/models/fll-680/model.ldr) |
+| [Geared Mantis](robots/geared-mantis) | Illustrated | [LDraw](cad/animals/geometry/models/fll-680/model.ldr) |
 | [Geared Rim Rover](robots/geared-rim-rover) | Work in progress | [LDraw](cad/rovers/geometry/models/fll-412/model.ldr) |
 | [GRIPP3R](robots/gripp3r) | Original guide only | [LDraw](cad/rovers/geometry/models/gripp3r/model.ldr) |
 | [Gyro Boy](robots/gyro-boy) | Illustrated | [LDraw](cad/rovers/geometry/models/gyro-boy/model.ldr) |
