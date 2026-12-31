@@ -8,57 +8,106 @@ def lesson(robot: ClassroomRobot):
     CLAW = "A"
     TOUCH = 1
     EYES = 4
-    SPEED = 25
-
-    # Set a 48 mm gap between the rollers before you start. The touch sensor must be out.
-    # Channel 1 drives. A plus speed drives the claw first.
-    # Channel 4 moves the claw while you hold a red button. A plus speed closes it.
     robot.wheels(LEFT, RIGHT)
-    robot.led("green")
-    robot.write("Centre: stop", 1)
+    if LEFT == RIGHT or CLAW == LEFT or CLAW == RIGHT or TOUCH == EYES:
+        robot.stop("exit program")
+    # Set 74 mm with the power off. Approach this mark from the open side.
+    # A positive turn closes both jaws. Use the practice sleeve in PYTHON.md.
+    robot.led("orange")
+    robot.write("74 mm / keys off", 1)
+    robot.write("Hold Centre: stop", 2)
     robot.wait_button("center", "released")
-    touched = 1
-    hold = 0
-    while robot.button_is("center", "released"):
-        key = robot.remote(EYES, 1)
-        left = 0
-        right = 0
-        if key == 1 or key == 5 or key == 6:
-            left = SPEED
-        if key == 2 or key == 7 or key == 8:
-            left = 0 - SPEED
-        if key == 3 or key == 5 or key == 7:
-            right = SPEED
-        if key == 4 or key == 6 or key == 8:
-            right = 0 - SPEED
-        if left == 0 and right == 0:
+    robot.reset_degrees(CLAW)
+    robot.reset_timer()
+    state = 0
+    held = 1
+    previous = 0
+    target = 0
+    safe = 1
+    while safe == 1 and robot.button_is("center", "released") and robot.timer() < 120:
+        drive = robot.remote(EYES, 1)
+        key = robot.remote(EYES, 4)
+        contact = robot.pressed(TOUCH, "pressed")
+        if abs(robot.degrees(CLAW) - target) > 3:
+            safe = 0
+        elif state == 0:
+            if contact:
+                safe = 0
+            elif drive == 0 and key == 0:
+                state = 1
+                held = 0
+                robot.led("green")
+        elif state == 1 and (contact or key == 1):
+            # Brake the tracks before checking for a bounce. An empty test
+            # stroke is allowed only at rest. Neither key can keep closing.
             robot.stop_moving()
-            hold = 0
-        elif hold == 0:
-            robot.start_tank(left, right)
-        claw = robot.remote(EYES, 4)
-        if claw == 1:
-            robot.motor_start_at(CLAW, 10)
-        elif claw == 2:
-            robot.motor_start_at(CLAW, -10)
-        else:
-            robot.motor_stop(CLAW)
-        # A new press by the load stops the robot and closes the claw a little.
-        # The tracks then wait until you let go of the drive buttons.
-        if robot.pressed(TOUCH, "pressed"):
-            if touched == 0:
-                hold = 1
+            previous = 0
+            robot.wait(0.03)
+            held = 1
+            if contact and robot.pressed(TOUCH, "released"):
+                safe = 0
+            elif not contact and drive != 0:
+                safe = 0
+            else:
+                target = 40
+                robot.motor_to(CLAW, target, 12)
+                if abs(robot.degrees(CLAW) - target) > 3:
+                    safe = 0
+                elif contact:
+                    state = 2
+                else:
+                    state = 3
+                robot.write("Keys off", 1)
+        elif drive == 0 and key == 0:
+            robot.stop_moving()
+            previous = 0
+            held = 0
+        elif held == 0 and key == 2 and drive == 0 and (state == 2 or state == 3):
+            robot.stop_moving()
+            previous = 0
+            target = -4
+            robot.motor_to(CLAW, target, 12)
+            if abs(robot.degrees(CLAW) - target) > 3:
+                safe = 0
+            state = 4
+            held = 1
+            robot.write("Back out", 1)
+        elif held == 0 and key == 0 and (state == 1 or
+                (state == 2 and (drive == 8 or drive == 2 or drive == 4)) or
+                (state == 4 and drive == 8)):
+            # A gap in the signal looks like released keys. Never accept
+            # either approach key again after the switch has fired.
+            speed = 6
+            if state == 2:
+                speed = 15
+            left = 0
+            right = 0
+            if drive == 1 or drive == 5 or drive == 6:
+                left = speed
+            if drive == 2 or drive == 7 or drive == 8:
+                left = 0 - speed
+            if drive == 3 or drive == 5 or drive == 7:
+                right = speed
+            if drive == 4 or drive == 6 or drive == 8:
+                right = 0 - speed
+            # One stopped track makes a gentler turn than a spin in place.
+            if left * right < 0 or (left == 0 and right == 0):
                 robot.stop_moving()
-                robot.motor_start_at(CLAW, 10)
-                robot.wait(0.3)
-                robot.motor_stop(CLAW)
-            touched = 1
+                previous = 0
+            elif drive != previous:
+                robot.start_tank(left, right)
+                previous = drive
         else:
-            touched = 0
-        robot.wait(0.05)
+            robot.stop_moving()
+            previous = 0
+        robot.wait(0.02)
     robot.stop_moving()
     robot.motor_stop(CLAW)
-    robot.led("off")
+    if safe == 0:
+        robot.led("red")
+        robot.write("Check gap / switch", 1)
+    else:
+        robot.led("off")
 
 
 if __name__ == "__main__":

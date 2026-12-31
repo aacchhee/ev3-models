@@ -154,7 +154,7 @@ color-sorter:
   - ["A touch sensor at the end tells the belt where it starts.","En trykksensor i enden forteller beltet hvor det starter.","Датчик касания на краю показывает ленте её начальное положение.","Ein Berührungssensor am Ende zeigt dem Band seine Startposition."]
 gripp3r:
   - ["On channel 1 you control the two large motors that drive the tracks.", "På kanal 1 styrer du de to store motorene som driver beltene.", "На канале 1 вы управляете двумя большими моторами гусениц.", "Auf Kanal 1 steuerst du die beiden großen Kettenmotoren."]
-  - ["Switch to channel 4 to open or close the claw.", "Bytt til kanal 4 for å åpne eller lukke kloa.", "Переключитесь на канал 4, чтобы открыть или закрыть захват.", "Wechsle zu Kanal 4, um die Klaue zu öffnen oder zu schließen."]
+  - ["Channel 4 tests the empty claw and releases the tower.", "Kanal 4 prøver den tomme kloa og slipper tårnet.", "На канале 4 проверьте пустой захват и отпустите башню.", "Auf Kanal 4 prüfst du die leere Klaue und gibst den Turm frei."]
   - ["We moved the touch sensor to the front crossbeam so a new press by the load closes the claw once.", "Vi flyttet trykksensoren til den fremre tverrbjelken slik at et nytt trykk fra lasten lukker kloa én gang.", "Мы перенесли датчик касания на переднюю поперечину. При новом нажатии груза захват закрывается один раз.", "Wir haben den Berührungssensor an den vorderen Querbalken versetzt. Ein neuer Druck der Last schließt die Klaue einmal."]
 gyro-boy:
   - ["It stands on only two wheels, and a gyro senses which way it tips.","Den står på bare to hjul, og en gyro merker hvilken vei den vipper.","Он стоит всего на двух колёсах, а гироскоп чувствует, куда он наклоняется.","Er steht auf nur zwei Rädern, und ein Gyro spürt, wohin er kippt."]
