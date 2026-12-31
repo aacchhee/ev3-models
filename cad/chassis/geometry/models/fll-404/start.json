@@ -1,0 +1,25 @@
+{
+ "name": "Through Shaft",
+ "sets": [
+  "45544"
+ ],
+ "extra_parts": [],
+ "from_expansion_set": [],
+ "overview": [
+  "The car follows a wide S and backs up.\nThe rear shaft drives two large wheels together.\nThe small front wheels roll separately as the upright shaft turns.",
+  "Bilen kjører i en vid S og rygger.\nBakakselen driver to store hjul sammen.\nDe små forhjulene ruller hver for seg når den stående akselen dreier.",
+  "Машина проезжает широкую букву S и сдаёт назад.\nЗадняя ось ведёт два больших колеса вместе.\nМаленькие передние колёса катятся независимо при повороте вертикальной оси.",
+  "Das Auto fährt ein weites S und setzt zurück.\nDie hintere Achse treibt zwei große Räder gemeinsam an.\nDie kleinen Vorderräder rollen einzeln, wenn sich die Lenkachse dreht."
+ ],
+ "before_you_start": [
+  "Fit the charged pack first. The small wheels go in front. Count holes from the rear unless the step says otherwise.\nClear 2 m by 1 m of smooth dry floor. Keep hands and hair clear. Press Back to stop.\nCentre the front wheels and start bends.py on the EV3. On Back 4 cm roll the car back 4 cm by hand within 5 s. Let go and stand clear.\nLook for two opposite bends and a short reverse. Stop if the car chatters, twists or shows Check wheels. Switch off and check both axles and the steering shaft.",
+  "Sett inn det ladede batteriet først. Småhjulene er foran. Tell hull bakfra hvis ikke annet står i trinnet.\nRydd 2 × 1 m på tørt, glatt gulv. Hold hender og hår unna. Trykk Tilbake for å stoppe.\nRett opp forhjulene og start bends.py på EV3. Ved Back 4 cm triller du bilen 4 cm bakover for hånd innen 5 s. Slipp og gå til siden.\nSe etter to motsatte svinger og en kort rygging. Stopp ved skrangling, vridning eller Check wheels. Slå av og sjekk begge aksler og styreakselen.",
+  "Сначала установите заряженный аккумулятор. Маленькие колёса спереди. Считайте отверстия сзади, если не указано иначе.\nОсвободите 2 × 1 м сухого гладкого пола. Уберите руки и волосы. Для остановки нажмите «Назад».\nВыставьте передние колёса прямо и запустите bends.py на EV3. При надписи Back 4 cm за 5 с откатите машину рукой на 4 см назад. Отпустите и отойдите.\nПроверьте два противоположных поворота и короткий задний ход. При треске, перекосе или Check wheels остановитесь. Выключите питание и проверьте оси колёс и руля.",
+  "Setze zuerst den geladenen Akku ein. Die kleinen Räder sind vorn. Zähle die Löcher von hinten, falls im Schritt nichts anderes steht.\nRäume 2 × 1 m glatten trockenen Boden frei. Halte Hände und Haare fern. Drücke zum Anhalten Zurück.\nStelle die Vorderräder gerade und starte bends.py auf dem EV3. Bei Back 4 cm rolle das Auto von Hand binnen 5 s um 4 cm zurück. Lass los und tritt zur Seite.\nAchte auf zwei Gegenkurven und eine kurze Rückfahrt. Halte bei Rattern, Verwindung oder Check wheels an. Schalte aus und prüfe Radachsen und Lenkachse."
+ ],
+ "pictures": [
+  "front.png",
+  "back.png"
+ ],
+ "credit": "Model inspired by Fllcasts"
+}
