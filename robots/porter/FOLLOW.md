@@ -10,11 +10,15 @@
 
 ![7–8 · 17–18 · 23–29 · 44–50](joints.svg)
 
+![50 · 2 × 5L · 8 mm](porter-pivots.png)
+
 ![42 · A · 52 · D](setup.svg)
 
 ![52](porter-ready.png)
 
 ![A · D · 4](leads.svg)
+
+![A · D · 4](porter-ends.png)
 
 ![EV3](porter-sockets.png)
 
@@ -48,11 +52,13 @@ Take A (25 cm, medium) down inside the rail. Clip it into the rear-facing socket
 
 Stick a soft foam disc (12 mm across, 4 mm thick) on the outside of each small hub. Centre it over the pin. Under each foot bridge the two black beams with a firm rubber sole, 22 mm across, 20 mm along and 6 mm thick including tape. Start 10 mm ahead of the rear blue pin centre. Both toes face the cart. Use removable tape. Reject loose pads.
 
+Ask an adult for two flat, stiff plastic plates, 22 × 20 × 1.5 mm with smooth edges. Put one between each foot and its rubber. Use 4.5 mm for rubber and tape together. Keep the 6 mm beyond the last hole flat under load. Mark the wheel axle and check progress after a whole crank turn. The first step can go backwards.
+
 Power off. Rollers up, both cranks parallel to the long red handles. Looking towards the cart, the right crank points back and the left forward. Test A at ±87° by hand. Turn D once at each limit. The lower pad must rub without lifting a wheel. Reset to the drawing. Clear a metre. Channel 1 at head height, 60 cm ahead.
 
 Use Model files → follow.py → Open code only to simulate. It checks between moves. For powered use, install Python, ev3-libs and ev3-models on a computer as in the READMEs. Run the command above in the models folder. Transfer Porter.rbf with the LEGO EV3 Memory Browser.
 
-Start Porter. On orange, press and release Centre within 4 s. If already held, release it. On green, move clear within 1 s. Press Back for any fault. The EV3 checks during each stroke. A missing reading stops the run. A flicker shorter than a fresh reading may be invisible. Mark the axle. Reject travel over 7 cm after switch-off. Switch off before resetting.
+Start Porter. On orange, hold Centre for half a second and release within 4 s. If already held, release it. On green, move clear within 1 s. Press Back for any fault. The EV3 checks during each stroke. A missing reading stops the run. A flicker shorter than a fresh reading may be invisible. Mark the axle. Reject travel over 7 cm after switch-off. Switch off before resetting.
 
 ## NB
 
@@ -72,11 +78,13 @@ Før A (25 cm, mellomstor) ned på innsiden av skinnen og inn i kontakten som ve
 
 Fest en myk skumskive (12 mm i diameter, 4 mm tykk) midt over pinnen utenpå hvert lite nav. Fest en fast gummisåle under begge svarte bjelker på hver fot. Den skal være 22 mm bred, 20 mm lang og 6 mm tykk med teip. Begynn 10 mm foran midten av den bakre blå pinnen. Tærne peker mot vogna. Bruk avtakbar teip. Stopp hvis noe løsner.
 
+Be en voksen om to stive plastplater på 22 × 20 × 1,5 mm med glatte kanter. Legg én mellom hver fot og gummien. Bruk 4,5 mm til gummi og teip til sammen. De 6 mm foran siste hull skal holde seg flate under belastning. Merk hjulakselen og sjekk fremdriften etter en hel omdreining. Første skritt kan gå bakover.
+
 Slå av. Ruller opp, sveivene parallelt med de lange røde håndtakene. Se mot vogna. Høyre sveiv peker bakover, venstre fremover. Prøv A ved ±87° for hånd. Drei D én runde på hver side. Den nedre puten skal subbe uten at et hjul løftes. Still tilbake som vist. Rydd en meter. Kanal 1 i hodehøyde, 60 cm foran.
 
 Bruk Modellfiler → follow.py → Åpne kode bare til simulering. Den sjekker mellom bevegelsene. For kjøring, installer Python, ev3-libs og ev3-models på en datamaskin som i README. Kjør kommandoen over i modellmappen. Overfør Porter.rbf med LEGO EV3 Memory Browser.
 
-Start Porter. Ved oransje lys, trykk og slipp midtknappen innen 4 s. Holder du den inne, bare slipp. Ved grønt lys, trekk hånden unna innen 1 s. Trykk Tilbake ved feil. EV3 sjekker under hvert skritt. Én manglende måling stanser turen. Et kortere blink kan gå ubemerket. Merk akslingen. Stopp forsøket hvis den går mer enn 7 cm etter at senderen slås av. Slå av før nullstilling.
+Start Porter. Ved oransje lys, hold midtknappen inne i et halvt sekund og slipp innen 4 s. Holder du den inne, bare slipp. Ved grønt lys, trekk hånden unna innen 1 s. Trykk Tilbake ved feil. EV3 sjekker under hvert skritt. Én manglende måling stanser turen. Et kortere blink kan gå ubemerket. Merk akslingen. Stopp forsøket hvis den går mer enn 7 cm etter at senderen slås av. Slå av før nullstilling.
 
 ## RU
 
@@ -96,11 +104,13 @@ Start Porter. Ved oransje lys, trykk og slipp midtknappen innen 4 s. Holder du d
 
 Приклейте снаружи каждой маленькой ступицы мягкий диск диаметром 12 мм и толщиной 4 мм. Центр над штифтом. Под обе чёрные балки каждой стопы приклейте плотную резину шириной 22 мм, длиной 20 мм и толщиной 6 мм вместе со съёмной лентой. Начните в 10 мм перед центром заднего синего штифта. Носки направлены к тележке. Проверьте крепление.
 
+Попросите взрослого подготовить две жёсткие пластиковые пластинки 22 × 20 × 1,5 мм с гладкими краями. Вставьте по одной между стопой и резиной. На резину и ленту вместе оставьте 4,5 мм. Последние 6 мм за крайним отверстием не должны загибаться под нагрузкой. Отметьте ось колёс и проверьте продвижение после полного оборота кривошипа. Первый шаг может быть назад.
+
 Выключите питание. Ролики вверх, кривошипы параллельны длинным красным ручкам. Смотрите на тележку. Правый кривошип направлен назад, левый вперёд. Поверните A рукой на ±87°. В каждом положении проверните D на оборот. Нижний диск трётся, колёса не поднимаются. Верните в показанное положение. Освободите метр пути. Канал 1 на высоте головы, в 60 см впереди.
 
 Файлы модели → follow.py → Открыть код — только для симуляции. Проверка между движениями. Для запуска установите на компьютере Python, ev3-libs и ev3-models по README. Выполните команду выше в папке моделей. Перенесите Porter.rbf через LEGO EV3 Memory Browser.
 
-Запустите Porter. При оранжевом свете за 4 с нажмите и отпустите среднюю кнопку. Если держите её, просто отпустите. При зелёном свете уберите руку за 1 с. При сбое нажмите «Назад». EV3 проверяет сигнал во время шага. Пропуск показания останавливает робота. Очень короткое мигание может остаться незамеченным. Отметьте ось. Если после отключения маяка она прошла больше 7 см, прекратите опыт. Перед сбросом выключите питание.
+Запустите Porter. При оранжевом свете удерживайте среднюю кнопку полсекунды и отпустите в течение 4 с. Если держите её, просто отпустите. При зелёном свете уберите руку за 1 с. При сбое нажмите «Назад». EV3 проверяет сигнал во время шага. Пропуск показания останавливает робота. Очень короткое мигание может остаться незамеченным. Отметьте ось. Если после отключения маяка она прошла больше 7 см, прекратите опыт. Перед сбросом выключите питание.
 
 ## DE
 
@@ -120,8 +130,10 @@ Führe A (25 cm, mittel) innen am Holm nach unten in die nach hinten gerichtete 
 
 Klebe außen mittig über den Stift jeder kleinen Nabe eine weiche Schaumstoffscheibe (Ø 12 mm, 4 mm dick). Klebe unter beide schwarzen Balken jedes Fußes eine feste Gummisohle. Breite 22 mm, Länge 20 mm, mit ablösbarem Klebeband 6 mm dick. Beginne 10 mm vor der Mitte des hinteren blauen Stifts. Die Zehen zeigen zum Wagen. Prüfe den Halt.
 
+Bitte einen Erwachsenen um zwei steife Kunststoffplatten von 22 × 20 × 1,5 mm mit glatten Kanten. Lege je eine zwischen Fuß und Gummi. Nimm für Gummi und Klebeband zusammen 4,5 mm. Die 6 mm vor dem letzten Loch müssen unter Last flach bleiben. Markiere die Radachse und prüfe den Fortschritt nach einer vollen Kurbelumdrehung. Der erste Schritt kann rückwärts gehen.
+
 Strom aus. Rollen oben, Kurbeln parallel zu den langen roten Griffen. Blick zum Wagen. Rechte Kurbel nach hinten, linke nach vorn. Prüfe A von Hand bei ±87°. Drehe D auf jeder Seite einmal herum. Die untere Scheibe muss reiben, ohne dass ein Rad abhebt. Stelle alles wie gezeigt zurück. Halte einen Meter frei. Kanal 1 auf Kopfhöhe, 60 cm voraus.
 
 Modelldateien → follow.py → Code öffnen nur zum Simulieren. Es prüft zwischen den Bewegungen. Installiere zum Fahren Python, ev3-libs und ev3-models am Computer nach README. Führe den Befehl oben im Modellordner aus. Übertrage Porter.rbf mit dem LEGO EV3 Memory Browser.
 
-Starte Porter. Bei Orange drücke die Mitteltaste und lasse sie binnen 4 s los. Hältst du sie schon, lasse sie los. Bei Grün nimm die Hand binnen 1 s weg. Bei Fehler Zurück drücken. Der EV3 prüft während jedes Schritts. Ein fehlender Messwert stoppt die Fahrt. Ein kürzerer Aussetzer kann unbemerkt bleiben. Markiere die Achse. Brich ab, wenn sie nach Abschalten der Bake mehr als 7 cm fährt. Vor dem Zurücksetzen ausschalten.
+Starte Porter. Bei Orange halte die Mitteltaste eine halbe Sekunde und lasse sie binnen 4 s los. Hältst du sie schon, lasse sie los. Bei Grün nimm die Hand binnen 1 s weg. Bei Fehler Zurück drücken. Der EV3 prüft während jedes Schritts. Ein fehlender Messwert stoppt die Fahrt. Ein kürzerer Aussetzer kann unbemerkt bleiben. Markiere die Achse. Brich ab, wenn sie nach Abschalten der Bake mehr als 7 cm fährt. Vor dem Zurücksetzen ausschalten.

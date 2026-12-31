@@ -2,7 +2,7 @@
 <title>Porter · EV3 · A / D / 4</title>
 <defs>
  <style>text{font:600 24px sans-serif;fill:#183247}.wire{fill:none;stroke-width:10;stroke-linecap:round;stroke-linejoin:round}.rail{stroke:#c23f32;stroke-width:17}.tie{stroke:#283c4e;stroke-width:9}.hole{fill:#263644}</style>
- <g id="socket"><rect width="34" height="28" rx="4" fill="#203345"/><path d="M3 6H31V21H25V25H16V21H3Z" fill="#fff"/></g>
+ <g id="socket"><rect width="34" height="28" rx="4" fill="#203345"/><path d="M3 6H31V25H15V21H3Z" fill="#fff"/></g>
 </defs>
 <rect width="1080" height="785" rx="16" fill="#f5f8fa"/>
 <rect x="50" y="210" width="181" height="180" rx="32" fill="#a9b8c8"/>
@@ -34,7 +34,7 @@
 <path d="M226 533L276 545H320" fill="none" stroke="#db8a12" stroke-width="8"/>
 <path d="M350 571H421L407 560M421 571L407 581" stroke="#006b68" stroke-width="5" fill="none"/>
 <rect x="442" y="536" width="94" height="68" rx="6" class="hole"/>
-<path d="M460 551H480V542H500V551H518V591H460Z" fill="white"/>
+<path d="M460 551H485V542H518V591H460Z" fill="white"/>
 <text x="665" y="580">A</text><text x="828" y="580">D</text><text x="975" y="580">4</text>
 <rect x="605" y="549" width="37" height="41" fill="#00736b"/><rect x="769" y="549" width="37" height="41" fill="#1565b8"/><rect x="918" y="549" width="37" height="41" fill="#aa4f0a"/>
 <path d="M33 618H1047" stroke="#a5b5c1" stroke-width="2"/>

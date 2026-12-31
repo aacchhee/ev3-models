@@ -307,6 +307,7 @@ porter:
   parts:
     - ["For the beacon build add 3 bushes (3713), 12 in total.", "Til oppsettet med IR-sender trenger du 3 ekstra bøssinger (3713), 12 i alt.", "Для сборки с маяком нужны ещё 3 втулки (3713), всего 12.", "Für den Senderaufbau brauchst du 3 zusätzliche Buchsen (3713), insgesamt 12."]
     - ["For step 34 use four blue 3L pins and one 7L beam. See FOLLOW.md for two soles and two foam discs.", "Bruk fire blå 3L-pinner og én 7L-bjelke i trinn 34. Se FOLLOW.md for to såler og to skumskiver.", "Для шага 34 нужны четыре синих штифта 3L и балка 7L. Две подошвы и два диска показаны в FOLLOW.md.", "Für Schritt 34 brauchst du vier blaue 3L-Stifte und einen 7L-Balken. Zwei Sohlen und zwei Schaumstoffscheiben stehen in FOLLOW.md."]
+    - ["For each 6 mm sole include a stiff plastic backing 1.5 mm thick.", "Bruk en stiv plastplate på 1,5 mm i hver såle på 6 mm.", "В каждую подошву толщиной 6 мм добавьте жёсткую пластиковую пластинку толщиной 1,5 мм.", "Nimm für jede 6 mm dicke Sohle eine steife Kunststoffplatte von 1,5 mm als Einlage."]
   source:
     - ["Core Set 45544 has all three axles and the extra bushes. See FOLLOW.md in Model files for the beacon build.", "Grunnsett 45544 har alle tre akslingene og ekstra bøssinger. Se FOLLOW.md i Modellfiler for oppsettet med IR-sender.", "В базовом наборе 45544 есть все три оси и дополнительные втулки. Для маяка см. FOLLOW.md в файлах модели.", "Das Basisset 45544 enthält alle drei Achsen und die zusätzlichen Buchsen. Siehe FOLLOW.md unter Modelldateien für den Senderaufbau."]
   code:

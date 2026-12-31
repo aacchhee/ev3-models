@@ -808,6 +808,8 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 2 × `32073`
 
+![50 · 2 × 5L · 8 mm](../../../../../robots/porter/porter-pivots.png)
+
 ![Porter Robot · 50](steps/porter-reference-50.png)
 
 [Porter Robot · 15](../../../../../studio/guides/lessons/ev3lessons/porter/15.webp) · [PDF 15](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=15)
@@ -839,6 +841,8 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 **DE** · Montiere das zweite Rad. Vergleiche die angehobene Rolle und die Seitenansicht bei ausgeschalteter Stromversorgung mit den Abbildungen auf Seite 17.
 
 1 × `56145` · 1 × `44309`
+
+![A · D · 4](../../../../../robots/porter/porter-ends.png)
 
 ![Porter Robot · 52](steps/porter-reference-52.png)
 
