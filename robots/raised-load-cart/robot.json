@@ -1,4 +1,5 @@
 {
+  "simulation": true,
   "name": "Raised-load Cart",
   "api": [
     "raised-load-cart"

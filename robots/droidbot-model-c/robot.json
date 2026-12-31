@@ -1,4 +1,5 @@
 {
+  "simulation": true,
   "name": "DroidBot Model C",
   "guide": "illustrated",
   "model": "cad/licensed/geometry/models/droidbot-model-c/model.ldr",

@@ -1,4 +1,5 @@
 {
+  "simulation": true,
   "name": "NXT Driving Base",
   "api": [
     "nxt-driving-base"

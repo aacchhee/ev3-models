@@ -1,4 +1,5 @@
 {
+  "simulation": true,
   "name": "Flipper Sumo",
   "api": [
     "flipper-sumo"

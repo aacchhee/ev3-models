@@ -1,0 +1,14 @@
+# Reviewed model inputs: 16a20b59491c3bf29567e68b76e0900cc1d8c44a784dc43c86d56fc64e923e83
+# In model.ldr the 41897 tyres are at z = ±130 LDU. Model C drives
+# towards its bumper at negative motor speed (builders.py, MODEL_C_PORTS).
+# The 95650 lens midpoints trail the drive axle by about 112 mm and
+# sit 112 mm apart.
+droidbot-model-c:
+  ports: BC
+  sign: -1
+  diameter: 56
+  spacing: 104
+  sensors: [color, gyro, color, touch]
+  colorOrder: [1, 3]
+  colorOffset: -112
+  colorSpacing: 112
