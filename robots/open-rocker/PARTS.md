@@ -1,8 +1,10 @@
-# 45544 · 52 + 2
+# 45544 · 64 + 2
 
-<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **14×** 2780
+<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **18×** 2780
 
 <img src="../../studio/guides/own/parts/32073-71.webp" width="73" alt="32073"> **2×** 32073 <img src="../../studio/guides/length-5.svg" width="25" alt="5">
+
+<img src="../../studio/guides/own/parts/32123-14.webp" width="73" alt="32123"> **8×** 32123
 
 <img src="../../studio/guides/own/parts/32140-4.webp" width="73" alt="32140"> **3×** 32140
 

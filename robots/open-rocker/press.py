@@ -14,7 +14,10 @@ def lesson(robot: ClassroomRobot):
     message = "Stopped"
     robot.reset_timer()
     while safe and ready < 3:
-        if robot.button_is("center", "pressed") or robot.timer() >= 30:
+        if robot.timer() >= 30:
+            safe = False
+            message = "Not started"
+        elif robot.button_is("center", "pressed"):
             safe = False
         elif robot.pressed(SWITCH):
             safe = False
@@ -34,8 +37,9 @@ def lesson(robot: ClassroomRobot):
     peak = 0
     last = 0
     stuck = 0
-    # A motor may start late. Lengthen the tap until the arm moves.
-    tap = 0.006
+    # Qualify a delayed start only at the unloaded reference.
+    slow_start = False
+    moved = False
     touched = False
     released = False
     # Approach in braked taps. Never push on for a missing contact.
@@ -85,19 +89,67 @@ def lesson(robot: ClassroomRobot):
             if pos <= 0:
                 stage = 2
         if safe and stage < 2:
-            if stuck >= 6 and tap > 0.12:
+            if stuck >= 3:
                 safe = False
                 message = "No motion"
             else:
+                # Compute each tap anew, including the first one after release.
                 last = pos
+                tap = 0.006 + stuck * 0.001
+                if stage == 0 and pos >= 10:
+                    tap = 0.006
+                if stage == 1 and pos <= 2:
+                    tap = 0.006
+                if stage == 0 and pos == 0 and stuck == 2 and peak == 0:
+                    slow_start = True
+                monitor = slow_start or moved and stuck == 2
+                timeout = 0.035
+                if slow_start:
+                    timeout = 0.10
+                if monitor:
+                    tap = 0.003
+                touched = False
+                began = robot.timer()
                 if stage == 0:
                     robot.motor_power(ARM, -22)
                 else:
-                    robot.motor_power(ARM, 18)
+                    robot.motor_power(ARM, 11)
                 robot.wait(tap)
+                # Stay powered across startup latency only while the shaft is still.
+                # Brake on the first change of angle, contact or stop request.
+                waiting = monitor
+                if waiting:
+                    for probe in range(51):
+                        if waiting:
+                            # Preserve this sample even if the brake changes the switch.
+                            contact = robot.pressed(SWITCH)
+                            if stage == 0 and contact:
+                                touched = True
+                            if stage == 1 and not contact:
+                                released = True
+                            if stage == 1 and released and contact:
+                                # A second closure is a fault even if it ends while braking.
+                                robot.motor_stop(ARM)
+                                waiting = False
+                                safe = False
+                                message = "Check switch"
+                            elif robot.button_is("center", "pressed"):
+                                robot.motor_stop(ARM)
+                                waiting = False
+                                safe = False
+                                message = "Stopped"
+                            elif robot.timer() - began >= timeout:
+                                robot.motor_stop(ARM)
+                                waiting = False
+                                safe = False
+                                message = "No motion"
+                            elif contact != down or -robot.degrees(ARM) != last:
+                                robot.motor_stop(ARM)
+                                waiting = False
+                            else:
+                                robot.wait(0.002)
                 robot.motor_stop(ARM)
                 # Check contact as soon as the brake goes on and throughout settling.
-                touched = False
                 for tick in range(17):
                     if tick > 0:
                         robot.wait(0.005)
@@ -128,11 +180,10 @@ def lesson(robot: ClassroomRobot):
                         safe = False
                         message = "Check switch"
                 pos = -robot.degrees(ARM)
-                if pos == last:
+                if pos == last and not (stage == 1 and down and released and stuck == 2):
                     stuck = stuck + 1
-                    if tap <= 0.12:
-                        tap = tap + 0.004
                 else:
+                    moved = True
                     stuck = 0
                 if stage == 0 and pos < last or stage == 1 and pos > last:
                     safe = False
@@ -144,7 +195,10 @@ def lesson(robot: ClassroomRobot):
             if robot.pressed(SWITCH) or not released:
                 safe = False
                 message = "Free switch"
-            if abs(robot.degrees(ARM)) > 1 or robot.button_is("center", "pressed"):
+            if robot.button_is("center", "pressed"):
+                safe = False
+                message = "Stopped"
+            elif safe and abs(robot.degrees(ARM)) > 1:
                 safe = False
                 message = "Check home"
     robot.clear()

@@ -99,7 +99,7 @@ class RockerTests(TestCase):
     def test_input(self):
         for name in ("check", "press"):
             self.assertTrue(Lesson(load(name)).compile().startswith(b"LEGO"))
-        sim = Simulator({"touch1":[[.2,1],[.6,0],[1,1],[1.5,0],[2,1],[3,0]]})
+        sim = Simulator({"touch1":[[.2,1],[.6,0],[1.3,1],[1.8,0],[2.5,1],[3,0]], "button0":[[.9,3],[1,0],[2.1,3],[2.2,0],[3.3,3],[3.4,0]]})
         result = Machine(load("check"),sim).run(10)
         self.assertTrue(result["complete"])
         self.assertEqual(result["variables"]["count"], 3)
@@ -113,6 +113,22 @@ class RockerTests(TestCase):
             self.assertEqual(result["variables"]["count"], 0)
             if signal[0][0] == 0:
                 self.assertEqual(sim.screen["0,20"][0], "Down")
+
+    def test_pencil_reversals_and_prompt(self):
+        for signal, keys, outcome in [
+            ([[1,1],[1.16,0],[1.24,1],[1.7,0]], [], "Check switch"),
+            ([[1,1],[1.16,0],[1.30,1],[1.7,0]], [], "Check switch"),
+            ([[1,1],[1.04,0],[1.12,1],[1.7,0]], [], "Check switch"),
+            ([[1,1],[1.7,0]], [[.5,3],[2,0],[3,2]], "Stopped"),
+            ([[1,1],[1.7,0]], [], "Time out"),
+            ([[0,1]], [], "Start free"),
+        ]:
+            sim = Simulator({"touch1":signal,"button0":keys or [[0,0]]})
+            result = Machine(load("check"),sim).run(97)
+            self.assertTrue(result["complete"])
+            self.assertEqual(result["variables"]["count"], 0)
+            self.assertEqual(sim.screen["0,50"][0], outcome)
+            self.assertFalse(any(e[1]=="power" for e in result["events"]))
 
     def test_loaded(self):
         for v in (6.6, 7.5, 9):
@@ -138,6 +154,162 @@ class RockerTests(TestCase):
                 self.assertFalse(rig.curve)
             if rig.curve:
                 self.assertGreater(min(a for a,d,f in rig.curve), 14)
+
+    def test_short_taps(self):
+        class Probe(Tab):
+            def __init__(self, freeze=0):
+                super().__init__()
+                self.freeze = freeze
+                self.pulses = []
+                self.zeroed = False
+
+            def read(self, kind, port=0):
+                # Reset reads the shaft once. Freeze the offset only afterwards.
+                if self.freeze and kind == "degrees":
+                    if not self.zeroed:
+                        self.zeroed = True
+                        return 0
+                    return -self.freeze
+                return super().read(kind, port)
+
+            def advance(self, seconds):
+                drive = self.running.get("A", (0,))[0]
+                if drive:
+                    self.pulses.append((drive, seconds))
+                super().advance(seconds)
+                if self.freeze:
+                    self.position["A"] = -self.freeze
+                    self.closed = False
+
+        for freeze in (1, 7, 10, 11):
+            rig = Probe(freeze)
+            run = Machine(load("press"), rig).run(45)
+            self.assertTrue(run["complete"])
+            self.assertFalse(rig.running)
+            self.assertEqual(rig.screen["0,0"][0], "No motion")
+            self.assertLessEqual(len(rig.pulses), 3)
+            self.assertLessEqual(sum(t for _, t in rig.pulses), .0211)
+            self.assertTrue(all(d < 0 and t <= .0081 for d, t in rig.pulses))
+        rig = Probe()
+        Machine(load("press"), rig).run(45)
+        self.assertEqual(rig.screen["0,0"][0], "Press + reset")
+        self.assertAlmostEqual(next(t for d, t in rig.pulses if d > 0), .006)
+        self.assertAlmostEqual(rig.pulses[-1][1], .006)
+
+    def test_stalled_start_and_lost_feedback(self):
+        class Still(Tab):
+            powered = 0
+            def advance(self, seconds):
+                if self.running:
+                    self.powered += seconds
+                super().advance(seconds)
+
+            def read(self, kind, port=0):
+                return 0 if kind == "degrees" else super().read(kind, port)
+
+        for fault in ("blocked", ""):
+            rig = Still(fault=fault)
+            run = Machine(load("press"), rig).run(45)
+            self.assertTrue(run["complete"])
+            self.assertFalse(rig.running)
+            self.assertLessEqual(rig.powered, .115)
+            self.assertNotEqual(rig.screen["0,0"][0], "Press + reset")
+            if fault:
+                self.assertEqual(rig.screen["0,0"][0], "No motion")
+            else:
+                self.assertEqual(rig.transitions, ["down"])
+                self.assertGreater(min(a for a,d,f in rig.curve), 17)
+
+    def test_feedback_at_every_delayed_start(self):
+        from tests.test_motor_start import late
+        for delay in (.01, .02, .04, .06, .08):
+            with self.subTest(delay=delay):
+                rig = late(Tab, delay)()
+                run = Machine(load("press"), rig).run(45)
+                self.assertTrue(run["complete"])
+                self.assertFalse(rig.running)
+                self.assertEqual(rig.transitions, ["down", "up"])
+                self.assertEqual(rig.screen["0,0"][0], "Press + reset")
+                self.assertLess(abs(rig.position["A"]), 1)
+                self.assertGreater(min(a for a,d,f in rig.curve), 17)
+
+    def test_only_a_prelaunch_timeout_can_skip_alignment(self):
+        waiting, message = self.exercise(held=True)
+        self.assertIn("Not started", message)
+        self.assertFalse(waiting.curve)
+        moving, message = self.exercise(stop=.55)
+        self.assertTrue(moving.curve)
+        self.assertNotIn("Not started", message)
+        self.assertNotIn("Press + reset", message)
+
+    def test_contact_during_powered_probe(self):
+        from tests.test_motor_start import late
+
+        class Flicker(late(Tab, .02)):
+            seen = False
+            repeat = False
+            def read(self, kind, port=0):
+                if kind == "touch" and not self.seen and self.running:
+                    v = self.running["A"][0]
+                    if self.approach and v < 0 and self.position["A"] <= -7:
+                        self.seen = True
+                        return 1
+                    if not self.approach and v > 0 and self.closed:
+                        self.seen = True
+                        return 0
+                return super().read(kind, port)
+
+            def motor(self, ports, speeds, duration, power=False):
+                if self.seen:
+                    self.repeat = True
+                super().motor(ports, speeds, duration, power)
+
+        for approach in (True, False):
+            rig = Flicker()
+            rig.approach = approach
+            result = Machine(load("press"), rig).run(45)
+            self.assertTrue(result["complete"])
+            self.assertTrue(rig.seen)
+            self.assertFalse(rig.repeat)
+            self.assertFalse(rig.running)
+            self.assertEqual(rig.screen["0,0"][0], "Check switch")
+
+    def test_reclosure_during_return_power(self):
+        from tests.test_motor_start import late
+
+        for delay in (.01, .02, .04, .08):
+            class Reclose(late(Tab, delay)):
+                opened = False
+                seen = False
+                restarted = False
+
+                def read(self, kind, port=0):
+                    state = super().read(kind, port)
+                    if kind == "touch":
+                        if self.opened and self.running.get("A", (0,))[0] > 0:
+                            self.seen = True
+                            return 1
+                        if self.seen and self.persistent:
+                            return 1
+                        if self.transitions and not state:
+                            self.opened = True
+                    return state
+
+                def motor(self, ports, speeds, duration, power=False):
+                    if self.seen:
+                        self.restarted = True
+                    super().motor(ports, speeds, duration, power)
+
+            for persistent in (False, True):
+                with self.subTest(delay=delay, persistent=persistent):
+                    rig = Reclose()
+                    rig.persistent = persistent
+                    result = Machine(load("press"), rig).run(45)
+                    self.assertTrue(result["complete"])
+                    self.assertTrue(rig.seen)
+                    self.assertFalse(rig.restarted)
+                    self.assertFalse(rig.running)
+                    self.assertEqual(rig.screen["0,0"][0], "Check switch")
 
     def test_rebound_under_brake(self):
         class Bounce(Tab):
