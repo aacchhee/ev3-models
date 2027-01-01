@@ -59,6 +59,8 @@ def lesson(robot: ClassroomRobot):
     end_left = 1080
     end_right = 1080
     while safe and (left < end_left - 1 or right < end_right - 1):
+        robot.motor_stop(LEFT)
+        robot.motor_stop(RIGHT)
         now = robot.timer()
         left = 0 - robot.degrees(LEFT)
         right = 0 - robot.degrees(RIGHT)
@@ -89,7 +91,11 @@ def lesson(robot: ClassroomRobot):
         # A frozen, receding or implausible echo cannot certify a clear path.
         if safe and reference == 0:
             reference = gap
-            start_gap = gap
+            # Set the eyes 500 mm from the wall with a ruler.
+            start_gap = min(500, gap)
+            if gap < 470 or gap > 530:
+                echo_fault = True
+                safe = False
         # 0.50 mm/degree exceeds average travel. Retain 100 mm for
         # linkage ripple, stopping distance and space in front of the eyes.
         if safe and (left * 0.5 + 100 >= start_gap or right * 0.5 + 100 >= start_gap):

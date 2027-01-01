@@ -1,6 +1,8 @@
 # Chebyshev Wheelchair
 
-One 45544, 175 moving and fixed pieces, 12 pieces for removable tools, three 25 cm leads and one 35 cm lead. One pitch is 8 mm. In the drawing +z points forward and +y down. In the side plane (z,y), take the axle A = (0,0), rocker pin D = (7,−4), motor C = (3,−11) and wheel crank pin B = 2(cos θ, sin θ).
+One 45544, 176 moving and fixed pieces, 12 pieces for removable tools, three 25 cm leads and one 35 cm lead. One pitch is 8 mm. In the drawing +z points forward and +y down. In the side plane (z,y), take the axle A = (0,0), rocker pin D = (7,−4), motor C = (3,−11) and wheel crank pin B = 2(cos θ, sin θ).
+
+The white 3 × 5 bend fixes a right angle between holes 4 and 8 of the rear upright and the two holes at level 8. Two straight crossbars could rack together. A 1.5° lean shifts the motor centre by 11 × 8 × sin(1.5°) = 2.30 mm, enough to change the two half-turn distances. Seat all five pins before loading the frame.
 
 ## From a wheel angle to the hand
 
@@ -14,15 +16,15 @@ CQ and QT are separate two-pitch links. For r = |T−C| in pitches the red crank
 
 The upper arm pivots on a fixed axle at S = (−9,−19). Its lower end E is the lower, rearward intersection of circles of radii 8 and 10 around S and T. The elbow pin joins E to the red forearm. The long tan grip pin passes through the black link, long rod and red forearm. The shoulder to grip distance runs from 11.97 to 15.88 pitches, inside the allowable interval 2–18. The elbow angle varies from 82.6° to 123.4°. The grey diagonal on the inside braces the shoulder. It stays fixed.
 
-A 0.1° sweep gives continuous opposite rotation with wheel to motor speed ratio −3.276 to −0.651. One wheel turn is 56π mm. One extra outside turn with an 88 mm track gives 56π/88 radians, about 115°. At the fast phase small shaft errors matter. One degree of input slack alone could allow about 1.6 mm at the tyre. At steps 84 and 114 turn the short red crank slowly through both extremes. Watch the elbow, grip and crank tips. Repeat after fitting the leads.
+A 0.1° sweep gives continuous opposite rotation with wheel to motor speed ratio −3.276 to −0.651. One wheel turn is 56π mm. One extra outside turn with an 88 mm track gives 56π/88 radians, about 115°. At the fast phase small shaft errors matter. One degree of input slack alone could allow about 1.6 mm at the tyre. At steps 74 and 104 turn the short red crank slowly through both extremes. Watch the elbow, grip and crank tips. Repeat after fitting the leads.
 
 ## Compare speeds
 
-The software interpolates φ(0) − φ(θ) at 15° wheel intervals for the second revolution. Maximum ideal rolling error from interpolation is about 0.56 mm. At a 45°/s target wheel rate the motor reaches about 69°/s. Over the first two seconds with constant motor speed expect about 39 and 19 mm, then about 22 and 22 mm at constant wheel speed. Start with both wheel cranks level and forward. Compare repeated readings because the echo timing, bearing play, tyres and motor response vary.
+The software interpolates φ(0) − φ(θ) at 15° wheel intervals for the second revolution. Maximum ideal rolling error from interpolation is about 0.56 mm. At a 45°/s target wheel rate the motor reaches about 69°/s. Over the first four seconds with constant motor speed expect about 57 and 41 mm in two equal windows, then about 44 and 44 mm at constant wheel speed. Start with both wheel cranks level and forward. Compare repeated readings because the echo timing, bearing play, tyres and motor response vary.
 
 ## Balance and leads
 
-A 1° sweep of the moving meshes found contacts at the fitted joints and motor hubs. The moving layers lie at 7, 8, 9 and 10 pitches from the centreline. The forearm covers the handle from the outside. The upper arm and main rod share a layer and remain over eight pitches apart at their centrelines. The first three leads use about 20.5 cm on 2, 16.2 cm on B and 20.5 cm on C including plug allowances. The gyro on 3 uses 30.67 cm including the plug ends, leaving 4.33 cm spare. The mounted sensor faces up with its socket to the rider’s left. Keep the motor loops behind the elbows and tape slack to the fixed body away from the charging groove, latch tabs and display. Open bends as far as the spare length permits. Check for rubbing through a complete turn.
+A 1° sweep of the moving meshes found contacts at the fitted joints and motor hubs. The moving layers lie at 7, 8, 9 and 10 pitches from the centreline. The forearm covers the handle from the outside. The upper arm and main rod share a layer and remain over eight pitches apart at their centrelines. The first three leads use about 20.5 cm on 2, 24.2 cm on B and 20.5 cm on C including plug allowances. The gyro on 3 uses 30.67 cm including the plug ends, leaving 4.33 cm spare. The mounted sensor faces up with its socket to the rider’s left. Keep the motor loops behind the elbows and tape slack to the fixed body away from the charging groove, latch tabs and display. The B diagram shows the loose loop, leaving about 8 mm adjustment. Open bends as far as the spare length permits. Check for rubbing through a complete turn.
 
 The wheel centres stand 28 mm above the floor. The steel ball radius is 9 mm. Its centre is 16 mm down and 128 mm aft of the front axle. The nominal pitch is about 1.34°. A temporary 3 mm shim below the ball levels the wheel cranks on hard tyres. With power off fit both 4L handles down through the central vertical pin holes on the two 32184 cranks into the paired 3L guides below. Both stacks are 16 mm high, noses towards the ultrasonic sensor. Put the rear holes directly below the main wheel axles. The two vertical gauges then intersect the cranks 8 mm forward of each axle. A reversed crank misses its gauge by 16 mm. A tool inserted at 10° instead of vertical shifts by 2.82 mm across 16 mm. Even with 0.4 mm total lateral play that is too far. Clearance of 0.4 mm alone allows about 1.4° and 0.5 mm tyre compression changes pitch by 0.22°. Check both handles stand square. Remove both and both guides before moving the wheels. The model includes these temporary parts in the locked position at 129. Steps 131–133 and the cover omit them.
 
@@ -49,3 +51,8 @@ python tools/routine-check/battery.py robots/chebyshev-wheelchair/cad/model.ldr
 ```
 
 For battery service follow 132–133. Release the leads, lift the EV3 just over the pins, then pull it backwards. Both power options clear the frame on this path. See [drawing terms](../../../DRAWINGS.md).
+
+
+At 45°/s a split after two seconds falls at 90° of ideal wheel rotation on the compensated turn. A degree of shaft error there costs about 0.46 mm versus 1.55 mm at 45°. Use the same four seconds on each turn. Brake before the range read. The wall run starts from a measured 500 mm and rejects an initial echo outside 470–530 mm.
+
+During the turn C can settle at 358–366° after ten readings at the forward index. Only B is driven. Its own encoder and gyro progress are checked. The acceptance interval is 104–123° of actual yaw. With 15% lost travel the ideal 114.55° becomes 97.37°. Rolling the inside wheel forward reduces yaw further. A fault is expected there. Test sideways rolling before power since the ball travels 128/44 times as far sideways as forward in a pivot.
