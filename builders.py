@@ -478,6 +478,37 @@ class HandWheel(Mechanism):
         raise ValueError("there are no connected motors")
 
 
+STAIR_PORTS = {"crank": "A", "gate": "1"}
+
+
+class BallStaircase(Mechanism):
+    """Try the four steps with an empty track."""
+
+    @command
+    def try_crank(self):
+        self.motor(STAIR_PORTS["crank"], degrees=45, speed=7)
+
+
+class Ev3RamCoinPusher(Mechanism):
+    """Check the touch input with the drive stopped."""
+
+    @command
+    def signal_switch(self):
+        self.led("green")
+        self.wait(0.15)
+        self.led("off")
+
+
+class Ev3RamTableTennis(Mechanism):
+    """Check the touch input with the drive stopped."""
+
+    @command
+    def signal_switch(self):
+        self.led("green")
+        self.wait(0.15)
+        self.led("off")
+
+
 BUILDERS = {
     "paper-scanner": Model(45544, "Paper scanner", Mechanism, "paper-scanner", {"1": "touch", "2": "ultrasonic", "3": "color", "C": "large", "B": "large"}),
     "light-follower": Model(45544, "Light follower", Mechanism, "light-follower", {"1": "touch", "3": "color", "B": "large", "C": "large"}),
@@ -485,6 +516,8 @@ BUILDERS = {
     "wave-driver": Model(45544, "Hand wave driver", HandWheel, "wave-driver", {}),
     "sorting-carousel": Model(45544, "Sorting carousel", Mechanism, "sorting-carousel", {"3": "color", "C": "large"}),
     "farmers-ferry": Model(45544, "Farmer’s ferry", Mechanism, "farmers-ferry", {"B": "large", "C": "large", "1": "touch", "2": "touch", "3": "color"}),
+    "ball-staircase": Model(45544, "Ball Staircase", BallStaircase, "ball-staircase",
+                             {"A": "large", "1": "color"}, roles=STAIR_PORTS),
     "sample-lab": Model(45544, "Sample Lab", SampleLab, "sample-lab", {"4":"ultrasonic"}),
     "open-rocker": Model(45544, "Open Rocker", OpenRocker, "open-rocker", {"A":"large", "1":"touch"}),
     "ev3ram-radar": Model(45544, "Radar System", Ev3RamRadar, "ev3ram-radar",
@@ -501,6 +534,8 @@ BUILDERS = {
                               {"B": "large", "C": "large", "2": "ultrasonic", "3": "gyro"}, roles=CHAIR_PORTS),
     "spirograph": Model(45544, "Spirograph", Spirograph, "spirograph",
                         {"A": "large", "D": "large", "C": "medium"}, roles=SPIRO_PORTS),
+    "ev3ram-coin-pusher": Model(31313, "Coin Pusher", Ev3RamCoinPusher, "ev3ram-coin-pusher", {"D": "medium", "1": "color", "2": "touch"}),
+    "ev3ram-table-tennis": Model(31313, "Table Tennis Robot 1.0", Ev3RamTableTennis, "ev3ram-table-tennis", {"A": "large", "B": "medium", "D": "large", "1": "touch", "4": "infrared"}),
     "ev3ram-candy-machine": Model(31313, "EV3 Candy Machine", CandyMachine,
                                   "ev3ram-candy-machine", {"D": "large", "1": "touch", "4": "color"},
                                   roles=CANDY_PORTS),

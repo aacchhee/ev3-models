@@ -1,11 +1,17 @@
 """A finite offline challenge for each additional build."""
 
 from builders import (
-    CandyMachine, CardDispenser, CardShuffler, ChebyshevWalker, ChebyshevWheelchair, ClockTwo,
-    DroidBotModelC, EggDecorator, EggDecoratorCore, Ev3RamNeverEndingGame,
-    Ev3RamNeverEndingGameCore, Ev3RamRadar, FormulaEV3, LavaR3x, OneMotorRover, OpenRocker,
+    BallStaircase, CandyMachine, CardDispenser, CardShuffler, ChebyshevWalker,
+    ChebyshevWheelchair, ClockTwo, DroidBotModelC, EggDecorator, EggDecoratorCore,
+    Ev3RamCoinPusher, Ev3RamNeverEndingGame, Ev3RamNeverEndingGameCore, Ev3RamRadar,
+    Ev3RamTableTennis, FormulaEV3, HandWheel, LavaR3x, Mechanism, OneMotorRover, OpenRocker,
     RopeMaker, Rudolph, SampleLab, Sk3tchBot, Snatch3r, Spirograph)
 from robot import brick_lesson
+
+
+@brick_lesson(robot=BallStaircase)
+def check_stair_crank(r):
+    r.try_crank()
 
 
 @brick_lesson(robot=ChebyshevWalker)
@@ -213,18 +219,12 @@ def open_rocker_contact(r):
         r.wait(0.1)
 
 
-from builders import Mechanism
-
-
 @brick_lesson(robot=Mechanism)
 def check_paper_scanner(r):
     if r.button(3):
         r.led("green")
     r.wait(0.2)
     r.led("off")
-
-
-from builders import Mechanism
 
 
 @brick_lesson(robot=Mechanism)
@@ -235,18 +235,12 @@ def check_light_follower(r):
     r.led("off")
 
 
-from builders import Mechanism
-
-
 @brick_lesson(robot=Mechanism)
 def check_paper_conveyor(r):
     if r.button(3):
         r.led("green")
     r.wait(0.2)
     r.led("off")
-
-
-from builders import HandWheel
 
 
 @brick_lesson(robot=HandWheel)
@@ -257,18 +251,12 @@ def check_wave_driver(r):
     r.led("off")
 
 
-from builders import Mechanism
-
-
 @brick_lesson(robot=Mechanism)
 def check_sorting_carousel(r):
     if r.button(3):
         r.led("green")
     r.wait(0.2)
     r.led("off")
-
-
-from builders import Mechanism
 
 
 @brick_lesson(robot=Mechanism)
@@ -279,6 +267,22 @@ def check_farmers_ferry(r):
     r.led("off")
 
 
+@brick_lesson(robot=Ev3RamCoinPusher)
+def ev3ram_coin_pusher(r):
+    if r.pressed(2):
+        r.signal_switch()
+    else:
+        r.wait(0.1)
+
+
+@brick_lesson(robot=Ev3RamTableTennis)
+def ev3ram_table_tennis(r):
+    if r.pressed(1):
+        r.signal_switch()
+    else:
+        r.wait(0.1)
+
+
 def cases(demo):
     yield "paper-scanner", demo(check_paper_scanner, "https://github.com/aacchhee/ev3-models/tree/main/robots/paper-scanner", "Check the centre button without moving the mechanism")
     yield "light-follower", demo(check_light_follower, "https://github.com/aacchhee/ev3-models/tree/main/robots/light-follower", "Check the centre button without moving the mechanism")
@@ -286,6 +290,8 @@ def cases(demo):
     yield "wave-driver", demo(check_wave_driver, "https://github.com/aacchhee/ev3-models/tree/main/robots/wave-driver", "Check the centre button without moving the mechanism")
     yield "sorting-carousel", demo(check_sorting_carousel, "https://github.com/aacchhee/ev3-models/tree/main/robots/sorting-carousel", "Check the centre button without moving the mechanism")
     yield "farmers-ferry", demo(check_farmers_ferry, "https://github.com/aacchhee/ev3-models/tree/main/robots/farmers-ferry", "Check the centre button without moving the mechanism")
+    yield "ball-staircase", demo(check_stair_crank, "https://github.com/aacchhee/ev3-models/tree/main/robots/ball-staircase",
+                                  "Take the marble out before the crank test")
     yield "sample-lab", demo(sample_lab_echo, "https://www.fllcasts.com/materials/748-laboratory-a-lego-mindstorms-ev3-experiment-robot",
                            "Fit the loaded 12 mm gauge and check for green below 165 mm", {4: (30, [152])})
     yield "open-rocker", demo(open_rocker_contact, "https://www.fllcasts.com/materials/662-iftx-a-useless-machine-built-from-lego-mindstorms-ev3",
@@ -293,11 +299,13 @@ def cases(demo):
     yield "ev3ram-radar", demo(ev3ram_radar, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-radar-system/", "Show a green light for the touch input", {2: (16, [1])})
     yield "ev3ram-never-ending-game-core", demo(ev3ram_never_ending_game_core, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-never-ending-game/", "Show a green light for the touch input", {1: (16, [1])})
     yield "ev3ram-never-ending-game", demo(ev3ram_never_ending_game, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-never-ending-game/", "Show a green light for the touch input", {1: (16, [1])})
+    yield "ev3ram-coin-pusher", demo(ev3ram_coin_pusher, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-coin-pusher/", "Show a green light for the touch input", {2: (16, [1])})
+    yield "ev3ram-table-tennis", demo(ev3ram_table_tennis, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-tabel-tennis-robot/", "Show a green light for the touch input", {1: (16, [1])})
     yield "ev3ram-clock-2", demo(fifty_seconds, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-clock-2-0/",
                                  "Advance the hands by 50 seconds", buttons=(2,))
     yield "droidbot-model-c", demo(test_sockets, "https://flltutorials.com/en/robotgame/building/one%20kit%20build/2018/06/18/DroidBot-Model-C.html",
                                 "Dock at 5 cm, back off and turn both empty sockets",
-                                {4: (16, [0] * 23 + [100, 0, 0, 0])}, buttons=(2, 0))
+                                {4: (16, [0] * 23 + [100, 100, 0, 0, 0])}, buttons=(2, 0))
     yield "ev3ram-card-dispenser", demo(deal, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-card-dispenser/",
                                        "Feed two cards and centre the chute", {1: (29, [60, 55]), 2: (16, [0, 0])}, (2,))
     yield "ev3ram-card-shuffler", demo(shuffle_cards, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-card-shuffler/",

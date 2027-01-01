@@ -5,9 +5,11 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | Robot | Instructions | CAD |
 |---|---|---|
 | [BALANC3R](robots/balanc3r) | Original guide only | — |
+| [Ball Staircase](robots/ball-staircase) | Illustrated | [LDraw](robots/ball-staircase/cad/model.ldr) |
 | [BOBB3E](robots/bobb3e) | Illustrated | [LDraw](cad/bonus/geometry/models/bobb3e/model.ldr) |
 | [Chebyshev Walker](robots/chebyshev-walker) | Illustrated | [LDraw](robots/chebyshev-walker/cad/model.ldr) |
 | [Chebyshev Wheelchair](robots/chebyshev-wheelchair) | Illustrated | [LDraw](robots/chebyshev-wheelchair/cad/model.ldr) |
+| [Coin Pusher](robots/ev3ram-coin-pusher) | Illustrated | [LDraw](cad/licensed/geometry/models/ev3ram-coin-pusher/model.ldr) |
 | [Color Sorter](robots/color-sorter) | Illustrated | [LDraw](cad/rovers/geometry/models/color-sorter/model.ldr) |
 | [Compact Bot](robots/compact-bot) | Illustrated | [LDraw](cad/lessons/geometry/models/compact-bot/model.ldr) |
 | [COR3](robots/cor3) | Illustrated | [LDraw](cad/classroom/geometry/models/cor3/model.ldr) |
@@ -85,11 +87,14 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Sorting carousel](robots/sorting-carousel) | Illustrated | [LDraw](cad/variants/sorting-carousel/models/sorting-carousel/model.ldr) |
 | [SPIK3R](robots/spik3r) | Illustrated | [LDraw](cad/bonus/geometry/models/spik3r/model.ldr) |
 | [Spirograph](robots/spirograph) | Illustrated | [LDraw](robots/spirograph/cad/model.ldr) |
+| [Table Tennis Robot 1.0](robots/ev3ram-table-tennis) | Illustrated | [LDraw](cad/licensed/geometry/models/ev3ram-table-tennis/model.ldr) |
 | [Three-axis Grabber](robots/three-axis-grabber) | Illustrated | [LDraw](cad/animals/geometry/models/fll-715/model.ldr) |
 | [Through Shaft](robots/through-shaft) | Illustrated | [LDraw](cad/chassis/geometry/models/fll-404/model.ldr) |
 | [TRACK3R](robots/track3r) | Illustrated | [LDraw](cad/lessons/geometry/models/track3r/model.ldr) |
 | [Triple Torque](robots/triple-torque) | Illustrated | [LDraw](cad/lessons/geometry/models/triple-torque/model.ldr) |
 | [Trunk Lifter](robots/trunk-lifter) | Illustrated | [LDraw](cad/animals/geometry/models/fll-674/model.ldr) |
+| [Twin Ball Collector](robots/twin-ball-collector) | Illustrated | [LDraw](cad/machines/geometry/models/fll-159/model.ldr) |
+| [Twin Trail](robots/twin-trail) | Illustrated | [LDraw](cad/chassis/geometry/models/fll-642/model.ldr) |
 | [Upright Rover, one core set](robots/upright-rover-core) | Illustrated | [LDraw](cad/variants/upright-rover-core/model.ldr) |
 | [WACK3M](robots/wack3m) | Illustrated | [LDraw](cad/bonus/geometry/models/wack3m/model.ldr) |
 | [Wytch3](robots/wytch3) | Illustrated | [LDraw](cad/classroom/geometry/models/wytch3/model.ldr) |
