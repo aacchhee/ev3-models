@@ -1,11 +1,17 @@
 """A finite offline challenge for each additional build."""
 
 from builders import (
+    BallStaircase,
     CandyMachine, CardDispenser, CardShuffler, ChebyshevWalker, ChebyshevWheelchair, ClockTwo,
     DroidBotModelC, EggDecorator, EggDecoratorCore, Ev3RamNeverEndingGame,
     Ev3RamNeverEndingGameCore, Ev3RamRadar, FormulaEV3, LavaR3x, OneMotorRover, OpenRocker,
     RopeMaker, Rudolph, SampleLab, Sk3tchBot, Snatch3r, Spirograph)
 from robot import brick_lesson
+
+
+@brick_lesson(robot=BallStaircase)
+def check_stair_crank(r):
+    r.try_crank()
 
 
 @brick_lesson(robot=ChebyshevWalker)
@@ -286,6 +292,8 @@ def cases(demo):
     yield "wave-driver", demo(check_wave_driver, "https://github.com/aacchhee/ev3-models/tree/main/robots/wave-driver", "Check the centre button without moving the mechanism")
     yield "sorting-carousel", demo(check_sorting_carousel, "https://github.com/aacchhee/ev3-models/tree/main/robots/sorting-carousel", "Check the centre button without moving the mechanism")
     yield "farmers-ferry", demo(check_farmers_ferry, "https://github.com/aacchhee/ev3-models/tree/main/robots/farmers-ferry", "Check the centre button without moving the mechanism")
+    yield "ball-staircase", demo(check_stair_crank, "https://github.com/aacchhee/ev3-models/tree/main/robots/ball-staircase",
+                                  "Take the marble out before the crank test")
     yield "sample-lab", demo(sample_lab_echo, "https://www.fllcasts.com/materials/748-laboratory-a-lego-mindstorms-ev3-experiment-robot",
                            "Fit the loaded 12 mm gauge and check for green below 165 mm", {4: (30, [152])})
     yield "open-rocker", demo(open_rocker_contact, "https://www.fllcasts.com/materials/662-iftx-a-useless-machine-built-from-lego-mindstorms-ev3",

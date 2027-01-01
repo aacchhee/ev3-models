@@ -492,6 +492,17 @@ class HandWheel(Mechanism):
         raise ValueError("there are no connected motors")
 
 
+STAIR_PORTS = {"crank": "A", "gate": "1"}
+
+
+class BallStaircase(Mechanism):
+    """Try the four steps with an empty track."""
+
+    @command
+    def try_crank(self):
+        self.motor(STAIR_PORTS["crank"], degrees=45, speed=7)
+
+
 BUILDERS = {
     "paper-scanner": Model(45544, "Paper scanner", Mechanism, "paper-scanner", {"1": "touch", "2": "ultrasonic", "3": "color", "C": "large", "B": "large"}),
     "light-follower": Model(45544, "Light follower", Mechanism, "light-follower", {"1": "touch", "3": "color", "B": "large", "C": "large"}),
@@ -499,6 +510,8 @@ BUILDERS = {
     "wave-driver": Model(45544, "Hand wave driver", HandWheel, "wave-driver", {}),
     "sorting-carousel": Model(45544, "Sorting carousel", Mechanism, "sorting-carousel", {"3": "color", "C": "large"}),
     "farmers-ferry": Model(45544, "Farmer’s ferry", Mechanism, "farmers-ferry", {"B": "large", "C": "large", "1": "touch", "2": "touch", "3": "color"}),
+    "ball-staircase": Model(45544, "Ball Staircase", BallStaircase, "ball-staircase",
+                             {"A": "large", "1": "color"}, roles=STAIR_PORTS),
     "sample-lab": Model(45544, "Sample Lab", SampleLab, "sample-lab", {"4":"ultrasonic"}),
     "open-rocker": Model(45544, "Open Rocker", OpenRocker, "open-rocker", {"A":"large", "1":"touch"}),
     "ev3ram-radar": Model(45544, "Radar System", Ev3RamRadar, "ev3ram-radar",

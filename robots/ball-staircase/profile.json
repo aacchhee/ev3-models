@@ -1,0 +1,20 @@
+{
+  "id": "ball-staircase",
+  "group": "Brick Studio",
+  "author": "Brick Studio",
+  "url": "https://github.com/aacchhee/ev3-models/tree/main/robots/ball-staircase",
+  "kind": "ownModel",
+  "profiles": [
+    {
+      "id": "ball-staircase",
+      "name": "Ball Staircase",
+      "kit": 45544,
+      "lesson": "ball-staircase",
+      "ports": {
+        "A": "large",
+        "1": "color"
+      },
+      "optional": ""
+    }
+  ]
+}

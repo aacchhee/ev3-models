@@ -41,6 +41,8 @@ def sources():
     for number, url in re.findall(r"\[(\d+) [^\]]+\]\((https://[^)]+)\)",
                                   (ROOT / "FLLCASTS.md").read_text(encoding="utf-8")):
         add("fll-" + number, "FLLCasts", "FLLCasts", url, "subscription")
+    add("ball-staircase", "Brick Studio", "Brick Studio",
+        "https://github.com/aacchhee/ev3-models/tree/main/robots/ball-staircase", "ownModel")
     for key in ("formula-ev3", "sk3tchbot", "snatch3r", "lava-r3x"):
         add(key, "Robotsquare", "Laurens Valk", "https://robotsquare.com/books/ev3discovery/", "book")
     add("explor3r", "Robotsquare", "Laurens Valk",

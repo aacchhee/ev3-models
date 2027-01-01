@@ -36,7 +36,7 @@ raised:
 review-pending:
   colour: red
   text: ["We still need to verify all the steps in this version.", "Vi må fortsatt kontrollere alle trinnene i denne versjonen.", "Проверка всех шагов этой версии ещё не завершена.", "Die Prüfung aller Schritte dieser Version ist noch nicht abgeschlossen."]
-  models: [twin-trail, twin-ball-collector]
+  models: [twin-trail, twin-ball-collector, ball-staircase]
 trial:
   colour: red
   text: ["The steps are complete, but this mechanism is new and only worked out on the computer. Build it as a test. It may not work as planned yet.", "Trinnene er komplette, men mekanismen er ny og bare prøvd på datamaskinen. Bygg den som en prøve. Den virker kanskje ikke som planlagt ennå.", "Все шаги готовы, но механизм новый и проверен только на компьютере. Собирайте его как пробу. Возможно, он пока работает не так, как задумано.", "Die Schritte sind vollständig, aber der Mechanismus ist neu und nur am Computer erprobt. Baue ihn als Versuch. Vielleicht läuft er noch nicht wie geplant."]

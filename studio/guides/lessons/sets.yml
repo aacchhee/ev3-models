@@ -91,6 +91,7 @@ three-axis-grabber: two
 trunk-lifter: core
 open-rocker: core
 sample-lab: core
+ball-staircase: core
 paper-scanner: core-plus
 light-follower: core-plus
 paper-conveyor: core-plus

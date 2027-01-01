@@ -5,6 +5,7 @@
 | Robot | Designer and source | Profile IDs |
 |---|---|---|
 | [BALANC3R](../../robots/balanc3r) | [Laurens Valk](https://robotsquare.com/2014/06/23/tutorial-building-balanc3r/) · [YouTube](https://www.youtube.com/watch?v=P6b60zf1g18) | `balanc3r`, `balanc3r-remote` |
+| [Ball Staircase](../../robots/ball-staircase) | [Brick Studio](https://github.com/aacchhee/ev3-models/tree/main/robots/ball-staircase) | `ball-staircase` |
 | [BOBB3E](../../robots/bobb3e) | [Kenneth R. Madsen](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf) · [YouTube](https://www.youtube.com/watch?v=DZeCm7LZRc4) | `bobb3e` |
 | [Chebyshev Walker](../../robots/chebyshev-walker) | [Brick Studio](https://en.tcheb.ru/plantigrade-machine/) | `chebyshev-walker` |
 | [Chebyshev Wheelchair](../../robots/chebyshev-wheelchair) | [Brick Studio](https://en.tcheb.ru/wheelchair/) | `chebyshev-wheelchair` |

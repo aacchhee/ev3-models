@@ -1,0 +1,6 @@
+{
+  "name": "Ball Staircase",
+  "api": ["ball-staircase"],
+  "guide": "illustrated",
+  "model": "robots/ball-staircase/cad/model.ldr"
+}

@@ -384,6 +384,7 @@ paddle-skiff: ["Paddle Skiff", "Skovlbåt", "Гребная лодка", "Schauf
 relay-rover: ["Relay Rover", "Stafettbil", "Эстафетная машина", "Staffelwagen"]
 sample-lab: ["Sample Lab", "Sample Lab", "Sample Lab", "Sample Lab"]
 through-shaft: ["Through Shaft", "Gjennomgående aksel", "Сквозная ось", "Durchgehende Achse"]
+ball-staircase: ["Ball Staircase","Kuletrapp","Лестница для шарика","Kugeltreppe"]
 paper-scanner: ["Paper scanner", "Papirskanner", "Сканер бумаги", "Papierscanner"]
 light-follower: ["Light follower", "Lysfølger", "Поиск света", "Lichtfolger"]
 paper-conveyor: ["Paper conveyor", "Transportbånd", "Бумажный конвейер", "Papierförderband"]
