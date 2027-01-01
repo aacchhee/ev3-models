@@ -22,6 +22,7 @@ class Bench(Simulator):
         self.echo[3] -= error
         self.echo[4] -= error
         self.echo[5] += error
+        self.swap = a == 40
         self.fault = fault
         self.count = 0
         self.labels = []
@@ -32,9 +33,17 @@ class Bench(Simulator):
                 return 3
             if self.fault == 'cancel' and self.now > 2:
                 return 2
-            return 3 if .2 < self.now % .95 < .46 else 0
+            if self.fault == 'long' and self.now > .2:
+                return 3
+            key = 1 if self.swap and self.count == 0 else 3
+            return key if .2 < self.now % .95 < .46 else 0
         if kind == 'distance':
             phase, k = divmod(self.count, 15)
+            if phase in (2,3,4,5):
+                if self.screen["0,20"][0] != "Read ruler":
+                    raise AssertionError("Helper cue missing during sample")
+            elif "Read ruler" in [v[0] for v in self.screen.values()]:
+                raise AssertionError("Ruler cue on calibration")
             if not k:
                 self.labels.append((self.screen["0,0"][0], self.screen["0,10"][0]))
             self.count += 1
@@ -61,7 +70,17 @@ class Thickness(TestCase):
         if len(bench.labels) == 7:
             names = ["12 mm block", "36 mm block", "Sample A", "Sample B",
                      "Sample A", "Sample B", "12 mm block"]
-            self.assertEqual(bench.labels, [(label, "Load 100 g") for label in names])
+            shown = [e[2] for e in result["events"] if e[1] == "write"]
+            self.assertEqual([v for v in shown if v in names], names)
+            cues = [(e[0], e[2]) for e in result["events"]
+                    if e[1] == "write" and e[2] in ("Ruler ready","Read ruler")]
+            self.assertEqual([label for _,label in cues], ["Ruler ready","Read ruler"]*4)
+            for (ready,_),(read,_) in zip(cues[::2],cues[1::2]):
+                self.assertAlmostEqual(read-ready, 5, delta=.05)
+            self.assertEqual(bench.labels, [("Keep clear", "Wait for lift")] * 7)
+            self.assertEqual(shown.count("Last A mm"), 2)
+            self.assertEqual(shown.count("Last B mm"), 2)
+            self.assertIn("Lift box", shown)
         if any("thicker" in str(t) for t in bench.screen.values()):
             self.assertEqual(bench.screen["0,0"][0], "100 g / mm")
         self.assertFalse(any(e[1] == 'power' for e in result['events']))
@@ -83,6 +102,7 @@ class Thickness(TestCase):
                               ([30, 31], "B thicker")]:
             for flip in [False, True]:
                 bench = Bench()
+                bench.swap = flip
                 first, second = ([14, 14], pair) if not flip else (pair, [14, 14])
                 bench.echo = [164-h for h in (12, 36, first[0], second[0], first[1], second[1], 12)]
                 result = Machine(program, bench).run(135)
@@ -105,6 +125,33 @@ class Thickness(TestCase):
         result = Machine(from_python(SOURCE.read_text(), wrapper_module="studio"), bench).run(135)
         self.assertTrue(result["complete"])
         self.assertEqual(bench.count, 45)
+        self.assertEqual(bench.screen["0,0"][0], "Stopped")
+
+    def test_impossible_thickness(self):
+        program = from_python(SOURCE.read_text(), wrapper_module="studio")
+        for flip in (True, False):
+            bench = Bench()
+            bench.swap = flip
+            bench.echo = [152,128,150,126,150,126,152] if flip else [152,128,126,150,126,150,152]
+            result = Machine(program, bench).run(135)
+            self.assertTrue(result["complete"])
+            self.assertEqual(bench.screen["0,0"][0], "Check height")
+            self.assertFalse(any("thicker" in str(v) for v in bench.screen.values()))
+
+    def test_held_after_start(self):
+        out, _ = self.exercise(fault="long")
+        self.assertIn("Tap briefly", out)
+
+    def test_centre_in_final_pause(self):
+        class Last(Bench):
+            def read(self, kind, port=0):
+                if self.count == 105 and kind == "button":
+                    return 2
+                return super().read(kind, port)
+        bench = Last()
+        result = Machine(from_python(SOURCE.read_text(), wrapper_module="studio"), bench).run(135)
+        self.assertTrue(result["complete"])
+        self.assertEqual(bench.count, 105)
         self.assertEqual(bench.screen["0,0"][0], "Stopped")
 
     def test_reject(self):

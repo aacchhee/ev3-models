@@ -424,7 +424,7 @@
             16
           ],
           [
-            -62,
+            -148,
             0,
             0
           ]
@@ -467,7 +467,7 @@
             18
           ],
           [
-            60,
+            112,
             0,
             0
           ]
@@ -508,7 +508,7 @@
             19
           ],
           [
-            62,
+            148,
             0,
             0
           ]
@@ -551,7 +551,7 @@
             21
           ],
           [
-            -60,
+            -112,
             0,
             0
           ]
@@ -592,7 +592,7 @@
             22
           ],
           [
-            -62,
+            -148,
             0,
             0
           ]
@@ -635,7 +635,7 @@
             24
           ],
           [
-            60,
+            112,
             0,
             0
           ]
@@ -676,7 +676,7 @@
             25
           ],
           [
-            62,
+            225,
             0,
             0
           ]
@@ -719,7 +719,7 @@
             52
           ],
           [
-            72,
+            112,
             0,
             0
           ]
@@ -760,7 +760,7 @@
             53
           ],
           [
-            64,
+            148,
             0,
             0
           ]
@@ -803,7 +803,7 @@
             55
           ],
           [
-            72,
+            112,
             0,
             0
           ]
@@ -840,7 +840,7 @@
             56
           ],
           [
-            64,
+            148,
             0,
             0
           ]
@@ -882,47 +882,6 @@
           ],
           [
             72,
-            0,
-            0
-          ]
-        ]
-      ]
-    },
-    {
-      "id": "eyes",
-      "refs": [
-        58
-      ],
-      "text": [
-        [
-          "Slide the sensor onto the pin, eyes towards the foot.",
-          "Line its middle hole up with the corner."
-        ],
-        [
-          "Skyv sensoren på pinnen med øynene mot foten.",
-          "Rett inn hullet i midten mot hjørnet."
-        ],
-        [
-          "Надень датчик на штифт глазами к опоре.",
-          "Совмести среднее отверстие с углом."
-        ],
-        [
-          "Schieb den Sensor mit den Augen zum Fuß auf den Stift.",
-          "Richte sein mittleres Loch an der Ecke aus."
-        ]
-      ],
-      "eye": [
-        1,
-        -0.33,
-        -0.42
-      ],
-      "pull": [
-        [
-          [
-            58
-          ],
-          [
-            145,
             0,
             0
           ]
@@ -1051,7 +1010,7 @@
             31
           ],
           [
-            -60,
+            -124,
             0,
             0
           ]
@@ -1420,7 +1379,7 @@
             41
           ],
           [
-            62,
+            148,
             0,
             0
           ]
@@ -1480,7 +1439,7 @@
             43
           ],
           [
-            -60,
+            -112,
             0,
             0
           ]
@@ -1539,7 +1498,7 @@
             44
           ],
           [
-            -62,
+            -148,
             0,
             0
           ]
@@ -1602,7 +1561,7 @@
             46
           ],
           [
-            60,
+            112,
             0,
             0
           ]
@@ -1664,7 +1623,7 @@
             47
           ],
           [
-            62,
+            148,
             0,
             0
           ]
@@ -1730,7 +1689,7 @@
             49
           ],
           [
-            -60,
+            -112,
             0,
             0
           ]
@@ -1795,7 +1754,7 @@
             50
           ],
           [
-            -62,
+            -225,
             0,
             0
           ]
@@ -1829,28 +1788,73 @@
       ]
     },
     {
+      "id": "eyes",
+      "refs": [
+        58
+      ],
+      "text": [
+        [
+          "Lay the left side on a book at least 10 mm thick. Let the top overhang.",
+          "Slide the sensor onto the pin. Eyes towards the foot.",
+          "Line the middle hole up with the corner. Support until 40."
+        ],
+        [
+          "Legg venstre side på en bok minst 10 mm tykk. La toppen stikke utenfor.",
+          "Skyv sensoren på pinnen. Øynene mot foten.",
+          "Rett inn midthullet etter hjørnet. Støtt til 40."
+        ],
+        [
+          "Положи левую сторону на книгу толщиной от 10 мм. Верх выступает за край.",
+          "Надень датчик на штифт глазами к основанию.",
+          "Совмести среднее отверстие с углом. Поддерживай до шага 40."
+        ],
+        [
+          "Leg die linke Seite auf ein mindestens 10 mm dickes Buch. Lass das obere Ende überstehen.",
+          "Schiebe den Sensor auf den Stift. Augen zum Fuß.",
+          "Mittleres Loch an der Ecke ausrichten. Bis 40 stützen."
+        ]
+      ],
+      "eye": [
+        1,
+        -0.33,
+        -0.42
+      ],
+      "pull": [
+        [
+          [
+            58
+          ],
+          [
+            145,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
       "id": "close",
       "refs": [],
       "text": [
         [
-          "Keep the left side flat on the table.",
-          "Have a helper line up all five blue tips with the right side.",
-          "Press both sides together evenly."
+          "Lay the left side flat on a book at least 10 mm thick. Eyes over the edge.",
+          "Have a helper support the grey beam and sensor.",
+          "Align all five blue tips. Press the right side on evenly."
         ],
         [
-          "La venstre side ligge flatt.",
-          "Be noen hjelpe med å rette inn alle fem blå spisser mot høyre side.",
-          "Trykk begge sidene jevnt sammen."
+          "Legg venstre side på en minst 10 mm tykk bok. Øynene utenfor kanten.",
+          "Få hjelp til å støtte den grå bjelken og sensoren.",
+          "Rett inn fem blå tupper. Trykk høyre side jevnt på."
         ],
         [
-          "Оставь левую сторону на столе.",
-          "С помощником совмести все пять синих концов с правой стороной.",
-          "Равномерно прижми обе стороны друг к другу."
+          "Положи левую сторону на книгу толщиной от 10 мм. Глаза за краем.",
+          "Пусть помощник держит серую балку и датчик.",
+          "Совмести пять синих концов. Ровно прижми правую сторону."
         ],
         [
-          "Lass die linke Seite flach liegen.",
-          "Richtet zu zweit alle fünf blauen Spitzen an der rechten Seite aus.",
-          "Drückt die Seiten gleichmäßig zusammen."
+          "Lege die linke Seite auf ein mindestens 10 mm dickes Buch. Augen über den Rand.",
+          "Ein Helfer stützt den grauen Balken und den Sensor.",
+          "Fünf blaue Spitzen ausrichten. Rechte Seite gleichmäßig aufdrücken."
         ]
       ],
       "eye": [
@@ -1929,20 +1933,24 @@
       ],
       "text": [
         [
-          "Push the axle through both grey tips, white corners and the middle sensor hole.",
-          "Keep the ends flush."
+          "Slide through both grey tips, white corners and the middle sensor hole.",
+          "If it catches halfway, turn gently to fit the cross.",
+          "Both ends flush."
         ],
         [
-          "Skyv akselen gjennom de grå endene, de hvite hjørnene og det midterste sensorhullet.",
-          "La endene ligge i flukt."
+          "Skyv gjennom grå ender, hvite hjørner og midthullet i sensoren.",
+          "Stopper akselen halvveis, drei den forsiktig til den passer i krysset.",
+          "Endene skal ligge i flukt."
         ],
         [
-          "Продень ось через серые концы, белые углы и среднее отверстие датчика.",
-          "Выровняй концы заподлицо."
+          "Вставь ось через серые концы, белые углы и среднее отверстие датчика.",
+          "Если застрянет на полпути, слегка поверни до совпадения с крестом.",
+          "Оба конца заподлицо."
         ],
         [
-          "Schieb die Achse durch die grauen Enden, weißen Ecken und das mittlere Sensorloch.",
-          "Beide Enden schließen bündig ab."
+          "Durch graue Enden, weiße Ecken und mittleres Sensorloch schieben.",
+          "Klemmt die Achse auf halbem Weg, sanft bis ins Kreuz drehen.",
+          "Beide Enden bündig."
         ]
       ],
       "eye": [
@@ -1964,120 +1972,90 @@
       ]
     },
     {
-      "id": "front-rod",
+      "id": "base-axles",
       "refs": [
-        60
-      ],
-      "text": [
-        [
-          "Slide a grey axle through both front holes of the feet.",
-          "Centre it."
-        ],
-        [
-          "Stikk en grå aksel gjennom de to fremste hullene i føttene.",
-          "Sentrer den."
-        ],
-        [
-          "Продень серую ось через передние отверстия обеих опор.",
-          "Выровняй концы."
-        ],
-        [
-          "Schieb eine graue Achse durch beide vorderen Fußlöcher.",
-          "Richte sie mittig aus."
-        ]
-      ],
-      "eye": [
-        1,
-        -0.42,
-        -0.44
-      ],
-      "pull": [
-        [
-          [
-            60
-          ],
-          [
-            176,
-            0,
-            0
-          ]
-        ]
-      ]
-    },
-    {
-      "id": "rear-rod",
-      "refs": [
+        60,
         61
       ],
       "text": [
         [
-          "Centre the second axle in the rear holes."
+          "Leave the tower on the book.",
+          "Lay two grey 9L axles side by side on the table."
         ],
         [
-          "Sentrer den andre akselen i de bakerste hullene."
+          "La tårnet ligge på boka.",
+          "Legg to grå 9L-aksler ved siden av hverandre på bordet."
         ],
         [
-          "Продень вторую ось через задние отверстия и выровняй концы."
+          "Оставьте башню на книге.",
+          "На столе положите рядом две серые оси 9L."
         ],
         [
-          "Setz die zweite Achse mittig in die hinteren Löcher."
+          "Lass den Turm auf dem Buch liegen.",
+          "Leg zwei graue 9L-Achsen nebeneinander auf den Tisch."
         ]
       ],
       "eye": [
-        1,
-        -0.42,
-        0.44
+        0.55,
+        -1,
+        -0.24
       ],
       "pull": [
         [
           [
+            60,
             61
           ],
           [
-            176,
+            0,
             0,
             0
           ]
         ]
-      ]
+      ],
+      "only": []
     },
     {
-      "id": "left-rings",
+      "id": "outer-bushes",
       "refs": [
-        62,
-        63
+        65,
+        66
       ],
       "text": [
         [
-          "From the left push both rings against the white foot."
+          "Fit a grey bush flush with the left end of each axle."
         ],
         [
-          "Skyv begge ringene mot den hvite foten fra venstre."
+          "Sett en grå hylse i flukt med venstre ende av hver aksel."
         ],
         [
-          "Слева надень оба кольца до белой опоры."
+          "На левый конец каждой оси наденьте серую втулку вровень с торцом."
         ],
         [
-          "Schieb von links beide Ringe bis zum weißen Fuß."
+          "Steck eine graue Buchse bündig auf jedes linke Ende."
         ]
       ],
       "eye": [
+        -0.53,
         -1,
-        -0.52,
-        -0.37
+        -0.27
       ],
       "pull": [
         [
           [
-            62,
-            63
+            65,
+            66
           ],
           [
-            -95,
+            -58,
             0,
             0
           ]
         ]
+      ],
+      "only": [
+        60,
+        61
       ]
     },
     {
@@ -2087,22 +2065,26 @@
       ],
       "text": [
         [
-          "Push the two end holes over both axles together."
+          "Slide the white rail on from the right.",
+          "Use the two end holes. Stop at the grey bushes."
         ],
         [
-          "Skyv begge endehullene på akslene samtidig."
+          "Tre den hvite skinnen på fra høyre.",
+          "Bruk de to ytterste hullene. Stopp ved de grå hylsene."
         ],
         [
-          "Надень крайние отверстия на обе оси одновременно."
+          "Наденьте белую балку справа.",
+          "Используйте крайние отверстия. Доведите до серых втулок."
         ],
         [
-          "Schieb beide Endlöcher gleichzeitig auf die Achsen."
+          "Schieb die weiße Schiene von rechts auf.",
+          "Nimm die beiden Endlöcher. Schieb bis zu den grauen Buchsen."
         ]
       ],
       "eye": [
+        0.52,
         -1,
-        -0.33,
-        -0.42
+        -0.31
       ],
       "pull": [
         [
@@ -2110,50 +2092,121 @@
             64
           ],
           [
-            -68,
+            221,
             0,
             0
           ]
         ]
+      ],
+      "only": [
+        60,
+        61,
+        65,
+        66
       ]
     },
     {
-      "id": "left-stops",
+      "id": "inner-bushes",
       "refs": [
-        65,
-        66
+        62,
+        63
       ],
       "text": [
         [
-          "Slide a ring onto each left end. Leave the ends flush."
+          "Push two more bushes onto the axles from the right, up to the rail."
         ],
         [
-          "Sett en ring på hver venstre ende. La endene ligge i flukt."
+          "Skyv to hylser til inn fra høyre helt inntil skinnen."
         ],
         [
-          "Слева на каждый конец надень кольцо заподлицо."
+          "Справа наденьте ещё две втулки и прижмите к балке."
         ],
         [
-          "Schieb links je einen Ring bündig auf jedes Ende."
+          "Schieb zwei weitere Buchsen von rechts bis an die Schiene."
         ]
       ],
       "eye": [
+        0.5,
         -1,
-        -0.33,
-        -0.42
+        -0.23
       ],
       "pull": [
         [
           [
-            65,
-            66
+            62,
+            63
           ],
           [
-            -62,
+            201,
             0,
             0
           ]
         ]
+      ],
+      "only": [
+        60,
+        61,
+        65,
+        66,
+        64
+      ]
+    },
+    {
+      "id": "fit-base",
+      "refs": [],
+      "text": [
+        [
+          "Have a helper lift the tower off the book.",
+          "Push both axles through the end holes of both feet from the left.",
+          "Stop at the bushes. Leave three hole widths on the right."
+        ],
+        [
+          "Få hjelp til å løfte tårnet av boka.",
+          "Skyv begge akslene fra venstre gjennom endehullene i begge føttene.",
+          "Stopp ved hylsene. La tre hullbredder stikke ut til høyre."
+        ],
+        [
+          "Помощник приподнимает башню над книгой.",
+          "Проденьте обе оси слева в крайние отверстия обеих опор.",
+          "Доведите до втулок. Справа остаётся по три деления."
+        ],
+        [
+          "Lass den Turm vom Buch heben.",
+          "Schieb beide Achsen von links durch die Endlöcher beider Füße.",
+          "Bis zu den Buchsen schieben. Rechts bleiben drei Lochbreiten frei."
+        ]
+      ],
+      "eye": [
+        -0.7,
+        -0.55,
+        -0.48
+      ],
+      "pull": [
+        [
+          [
+            60,
+            61,
+            65,
+            66,
+            64,
+            62,
+            63
+          ],
+          [
+            -193,
+            0,
+            0
+          ]
+        ]
+      ],
+      "join": [
+        60,
+        61,
+        65,
+        66,
+        64,
+        62,
+        63
       ]
     },
     {
@@ -2518,20 +2571,24 @@
       "pull": [],
       "text": [
         [
-          "Connect the eyes to 4 with 50 cm.",
-          "Leave the loop to the right, clear of the space below the eyes."
+          "Support the eyes from below as you plug in the 50 cm lead.",
+          "Connect to 4. Follow the purple path.",
+          "Loop to the right. Leave the space under the eyes clear."
         ],
         [
-          "Koble øynene til 4 med 50 cm.",
-          "La løkken gå mot høyre, utenfor området under øynene."
+          "Støtt øynene nedenfra mens du setter i kabelen på 50 cm.",
+          "Koble til 4. Følg den lilla streken.",
+          "Legg løkken til høyre. Hold det fritt under øynene."
         ],
         [
-          "Кабелем 50 см подключи глаза к 4.",
-          "Отведи петлю вправо из-под глаз."
+          "Поддержи глаза снизу и вставь кабель 50 см.",
+          "Подключи его к 4 по фиолетовой линии.",
+          "Петля справа. Под глазами оставь место свободным."
         ],
         [
-          "Schließ die Augen mit 50 cm an 4 an.",
-          "Leg die Schlaufe nach rechts. Unter den Augen bleibt alles frei."
+          "Stütze die Augen von unten, wenn du das 50-cm-Kabel einsteckst.",
+          "Schließe es an 4 an. Folge der violetten Linie.",
+          "Schlaufe nach rechts. Halte den Platz unter den Augen frei."
         ]
       ]
     },
@@ -2546,24 +2603,24 @@
       ],
       "text": [
         [
-          "On a flat table tape all four white feet down.",
-          "Mark the point below the middle of the eyes on paper.",
-          "Tape the paper down."
+          "Tape paper and all four white feet to a level table.",
+          "Find the middle of the front axle.",
+          "Mark 64 mm straight forward at right angles. The cross is below the eyes."
         ],
         [
-          "Teip alle fire hvite føtter til et plant bord.",
-          "Merk punktet under midten mellom øynene på papir.",
-          "Teip arket fast."
+          "Teip papir og alle fire hvite føtter til et plant bord.",
+          "Finn midten av fremre aksel.",
+          "Mål 64 mm rett fram i rett vinkel. Sett kryss under øynene."
         ],
         [
-          "Приклей четыре белые опоры к ровному столу.",
-          "На бумаге отметь точку под серединой между глазами.",
-          "Приклей лист к столу."
+          "Приклей бумагу и четыре белые опоры к ровному столу.",
+          "Найди середину передней оси.",
+          "Отмерь от неё 64 мм вперёд под прямым углом. Крестик будет под глазами."
         ],
         [
-          "Kleb alle vier weißen Füße auf dem ebenen Tisch fest.",
-          "Markiere auf Papier den Punkt unter der Mitte zwischen den Augen.",
-          "Kleb das Papier fest."
+          "Klebe Papier und alle vier weißen Füße auf einen ebenen Tisch.",
+          "Finde die Mitte der Vorderachse.",
+          "Miss 64 mm im rechten Winkel nach vorn. Das Kreuz liegt unter den Augen."
         ]
       ],
       "whole": true
@@ -2645,24 +2702,24 @@
       ],
       "text": [
         [
-          "Prepare two hard 60 mm squares, 12 and 36 mm high.",
-          "Check both with callipers.",
-          "Label two 60 mm foam squares A and B. Use 16 and 40 mm heights."
+          "Hard squares 60 mm. Check heights 12 and 36 mm with callipers.",
+          "Try both edges of the scale. See Projects → Four corners.",
+          "Foam squares 60 mm. Mark A and B. Heights 16 and 40 mm."
         ],
         [
-          "Lag to harde kvadrater på 60 mm, 12 og 36 mm høye.",
-          "Sjekk begge med skyvelære.",
-          "Merk to 60 mm skumkvadrater A og B. Bruk høydene 16 og 40 mm."
+          "Harde kvadrater 60 mm. Sjekk 12 og 36 mm høyde med skyvelære.",
+          "Prøv begge kantene på målekortet. Se Prosjekter → Fire hjørner.",
+          "Skumkvadrater 60 mm. Merk A og B. Høyder 16 og 40 mm."
         ],
         [
-          "Подготовь два твёрдых квадрата 60 мм высотой 12 и 36 мм.",
-          "Проверь оба штангенциркулем.",
-          "Квадраты поролона 60 мм высотой 16 и 40 мм обозначь A и B."
+          "Твёрдые квадраты 60 мм. Проверь высоту 12 и 36 мм штангенциркулем.",
+          "Проверь обе шкалы. См. «Проекты» → «Четыре угла».",
+          "Квадраты поролона 60 мм. Пометь A и B. Высота 16 и 40 мм."
         ],
         [
-          "Bereite zwei feste Quadrate mit 60 mm Seitenlänge vor, 12 und 36 mm hoch.",
-          "Prüfe beide mit der Schieblehre.",
-          "Markiere zwei 60-mm-Schaumquadrate, 16 und 40 mm hoch, mit A und B."
+          "Feste Quadrate 60 mm. Höhen 12 und 36 mm mit Messschieber prüfen.",
+          "Prüfe beide Messkanten. Siehe Projekte → Vier Ecken.",
+          "Schaumquadrate 60 mm. A und B markieren. Höhen 16 und 40 mm."
         ]
       ],
       "whole": true
@@ -2678,24 +2735,24 @@
       ],
       "text": [
         [
-          "Get height.py from Model files below.",
-          "In Brick Studio choose Open code and start it.",
-          "Centre cancels. Each prompt waits one minute."
+          "Model files below → height.py. Brick Studio → Open code. Run.",
+          "1 min per prompt. Centre cancels. Tap ¼ s on release.",
+          "No Keep clear? Cancel. Lift off. Let foam recover. Restart. Never tap twice."
         ],
         [
-          "Hent height.py fra Modellfiler nederst.",
-          "Velg Åpne kode i Brick Studio og start.",
-          "Midtknappen avbryter. Du har ett minutt per valg."
+          "Modellfiler nederst → height.py. Brick Studio → Åpne kode. Kjør.",
+          "1 min per svar. Midten avbryter. Trykk ¼ s når du slipper.",
+          "Ingen Keep clear? Avbryt. Løft av. La skummet rette seg. Start på nytt. Aldri to trykk."
         ],
         [
-          "Внизу в «Файлах модели» возьми height.py.",
-          "В Brick Studio выбери «Открыть код» и запусти.",
-          "Центр отменяет. На каждый выбор даётся минута."
+          "Файлы модели внизу → height.py. Brick Studio → Открыть код. Пуск.",
+          "Минута на ответ. Центр отменяет. Отпуская груз, нажми на ¼ с.",
+          "Нет Keep clear? Отмени. Сними груз. Дай пене расправиться. Начни заново. Без двойных нажатий."
         ],
         [
-          "Hol height.py unten bei Modelldateien.",
-          "Wähle in Brick Studio „Code öffnen“ und starte.",
-          "Die Mitte bricht ab. Pro Abfrage hast du eine Minute."
+          "Modelldateien unten → height.py. Brick Studio → Code öffnen. Start.",
+          "1 min je Antwort. Mitte bricht ab. Beim Loslassen ¼ s drücken.",
+          "Kein Keep clear? Abbrechen. Abheben. Schaum erholen lassen. Neustart. Kein Doppeldruck."
         ]
       ],
       "whole": true
@@ -2711,24 +2768,24 @@
       ],
       "text": [
         [
-          "Centre the 12 mm block. Lower the box gently onto it.",
-          "Check all corners clear the stops. Hands away, tap Right.",
-          "When asked, repeat with the 36 mm block instead."
+          "Centre 12 mm. Lower the box flat. Corners clear of stops?",
+          "First tap only. Right if A started at 16 mm. Left if A started at 40.",
+          "Wait for Lift. Repeat with 36 mm. Use Right from now on."
         ],
         [
-          "Legg 12 mm klossen i midten. Senk esken forsiktig på den.",
-          "Sjekk klaring over alle stoppene. Hendene unna, trykk høyre.",
-          "Bytt til 36 mm klossen når skjermen ber om det og gjenta."
+          "Sentrer 12 mm. Senk esken plant. Alle hjørner fri?",
+          "Kun første trykk. Høyre hvis A var 16 mm, venstre hvis A var 40.",
+          "Vent på Lift. Gjenta med 36 mm. Bruk høyre heretter."
         ],
         [
-          "Поставь в центр брусок 12 мм. Плавно опусти на него коробку.",
-          "Проверь зазоры над всеми упорами. Убери руки и нажми вправо.",
-          "По запросу замени брусок на 36 мм и повтори."
+          "Блок 12 мм по центру. Опусти коробку ровно. Углы над упорами?",
+          "Первое нажатие. Вправо, если до нагрузки A было 16 мм. Влево, если 40.",
+          "Дождись Lift. Повтори с 36 мм. Дальше всегда вправо."
         ],
         [
-          "Leg den 12-mm-Block mittig auf. Senk die Schachtel sanft darauf.",
-          "Prüfe den Abstand zu allen Anschlägen. Hände weg, rechts drücken.",
-          "Auf Aufforderung mit dem 36-mm-Block wiederholen."
+          "12 mm mittig. Schachtel eben aufsetzen. Alle Ecken frei?",
+          "Nur beim ersten Druck. Rechts bei ursprünglich 16 mm für A, links bei 40.",
+          "Auf Lift warten. Wiederhole mit 36 mm. Ab jetzt immer rechts."
         ]
       ],
       "whole": true
@@ -2744,24 +2801,24 @@
       ],
       "text": [
         [
-          "Replace the block with A. Lower the box flat.",
-          "If it tilts or touches a stop, cancel.",
-          "Otherwise let go and tap Right at once. Stand back for six seconds."
+          "Centre A. Helper stands the scale at left. Zero on paper. Leave a gap.",
+          "Lower gently. Release and tap Right together. Ruler ready for 5 s.",
+          "Call Read ruler. Read the bottom edge now. Missed it, tilted or on a stop? Cancel."
         ],
         [
-          "Bytt klossen med A. Senk esken flatt.",
-          "Avbryt hvis esken heller eller treffer en stopp.",
-          "Ellers slipp og trykk høyre straks. Tre tilbake i seks sekunder."
+          "Legg A i midten. Hjelperen setter målekortet til venstre. Null på arket. La det være et mellomrom.",
+          "Senk rolig. Slipp og trykk høyre samtidig. Ruler ready i 5 s.",
+          "Si fra ved Read ruler. Les av underkanten nå. For sent, skjevt eller på en stopper? Avbryt."
         ],
         [
-          "Замени брусок на A. Опусти коробку ровно.",
-          "При наклоне или касании упора отмени опыт.",
-          "Иначе отпусти коробку и сразу нажми вправо. Отойди на шесть секунд."
+          "Положите A по центру. Помощник ставит шкалу слева. Ноль на бумаге. Оставьте зазор.",
+          "Плавно опустите. Отпустите и нажмите вправо одновременно. Ruler ready на 5 с.",
+          "Скажите «Read ruler» по сигналу. Сразу считайте высоту нижнего края. Опоздали, перекос или касание упора? Отмена."
         ],
         [
-          "Nimm statt des Blocks A. Senk die Schachtel waagerecht ab.",
-          "Bei Schieflage oder Kontakt mit einem Anschlag abbrechen.",
-          "Sonst loslassen und sofort rechts drücken. Sechs Sekunden zurücktreten."
+          "Lege A mittig hin. Helfer stellt die Skala links auf. Null auf dem Papier. Abstand halten.",
+          "Sanft absenken. Zugleich loslassen und rechts tippen. Ruler ready für 5 s.",
+          "Bei Read ruler laut vorlesen. Unterkante sofort ablesen. Zu spät, schief oder am Anschlag? Abbrechen."
         ]
       ],
       "whole": true
@@ -2777,24 +2834,24 @@
       ],
       "text": [
         [
-          "Note the loaded height in mm.",
-          "Repeat 61 for B, then A and B again as shown.",
-          "Lift off the box between samples."
+          "At Lift remove the box. Compare Last A or Last B with the ruler.",
+          "Cancel for over 3 mm difference, height above start or below 10 mm.",
+          "Repeat 61 for B, A, B. Let each sample spring back before reuse."
         ],
         [
-          "Skriv ned høyden under belastning i mm.",
-          "Gjenta 61 for B, så for A og B igjen som vist.",
-          "Løft av esken mellom prøvene."
+          "Ved Lift, løft av boksen. Sjekk Last A eller Last B mot linjalen.",
+          "Avbryt ved over 3 mm avvik, høyde over start eller under 10 mm.",
+          "Gjenta 61 med B, A, B. Vent til prøven har fått tilbake høyden før ny bruk."
         ],
         [
-          "Запиши высоту под нагрузкой в мм.",
-          "Повтори 61 для B, затем снова для A и B по подсказке.",
-          "Между пробами снимай коробку."
+          "При Lift снимите коробку. Сверьте Last A или Last B с линейкой.",
+          "Отмена при разнице больше 3 мм, высоте выше исходной или ниже 10 мм.",
+          "Повторите 61 для B, A, B. Каждый раз дайте образцу восстановиться."
         ],
         [
-          "Notiere die Höhe unter Last in mm.",
-          "Wiederhole 61 für B, dann nochmals für A und B wie angezeigt.",
-          "Heb die Schachtel dazwischen ab."
+          "Bei Lift Box abheben. Last A oder Last B mit dem Lineal vergleichen.",
+          "Bei über 3 mm Unterschied, über Ausgangshöhe oder unter 10 mm abbrechen.",
+          "61 mit B, A, B wiederholen. Vor jeder Wiederholung vollständig zurückfedern lassen."
         ]
       ],
       "whole": true
@@ -2810,24 +2867,24 @@
       ],
       "text": [
         [
-          "Check the 12 mm block once more as in 60.",
-          "Read the two averages. Which sample is thicker under 100 g?",
-          "Remove the box."
+          "Check 12 mm again with Right. At Lift remove the box.",
+          "The two A readings must agree within 3 mm. So must the two B readings.",
+          "Compare the averages. Too close means less than 16 mm apart."
         ],
         [
-          "Sjekk 12 mm klossen igjen som i 60.",
-          "Les de to gjennomsnittene. Hvilken prøve er tykkest under 100 g?",
-          "Ta av esken."
+          "Prøv 12 mm igjen med høyre. Løft av esken ved Lift.",
+          "De to A-målene må være innen 3 mm av hverandre. Det samme gjelder B.",
+          "Sammenlign snittene. Too close betyr under 16 mm forskjell."
         ],
         [
-          "Ещё раз проверь брусок 12 мм как в 60.",
-          "Сравни два средних значения. Что толще под грузом 100 г?",
-          "Сними коробку."
+          "Ещё раз 12 мм, вправо. На Lift сними коробку.",
+          "Два отсчёта A должны различаться не более чем на 3 мм. То же для B.",
+          "Сравни средние. Too close означает разницу меньше 16 мм."
         ],
         [
-          "Prüfe noch einmal den 12-mm-Block wie in 60.",
-          "Lies die beiden Mittelwerte ab. Welche Probe ist unter 100 g dicker?",
-          "Nimm die Schachtel ab."
+          "12 mm mit rechts erneut prüfen. Bei Lift die Schachtel abnehmen.",
+          "Die beiden A-Werte dürfen höchstens 3 mm auseinanderliegen. Ebenso die B-Werte.",
+          "Vergleiche die Mittelwerte. Too close heißt weniger als 16 mm Unterschied."
         ]
       ],
       "whole": true
@@ -2843,24 +2900,24 @@
       ],
       "text": [
         [
-          "No pair of readings? Leave the result blank.",
-          "Check the tower, load and level surface.",
-          "After the foam recovers, repeat 59–63 with A and B swapped."
+          "No pair? Check level, echoes and 100 g. Under 10 mm? Use firmer foam of the same height.",
+          "Too close on the ruler too? Record it. Try firmer 40 mm foam.",
+          "Let it recover. Repeat from 59. Swap labels and choose the new A height at 60."
         ],
         [
-          "Ingen tallpar? La resultatet stå tomt.",
-          "Sjekk tårnet, vekten og at underlaget er plant.",
-          "Når skummet retter seg, gjenta 59–63 med A og B byttet om."
+          "Ingen par? Sjekk vater, ekko og 100 g. Under 10 mm? Bruk fastere skum i samme høyde.",
+          "Too close på linjalen også? Skriv det ned. Prøv fastere skum på 40 mm.",
+          "La skummet hente seg inn. Gjenta fra 59. Bytt merker og velg ny A-høyde i 60."
         ],
         [
-          "Нет пары значений? Оставь результат пустым.",
-          "Проверь башню, груз и ровность стола.",
-          "Когда поролон расправится, поменяй A и B местами и повтори 59–63."
+          "Нет пары? Проверь уровень, эхо и 100 г. Ниже 10 мм? Возьми более жёсткий поролон той же высоты.",
+          "И по линейке Too close? Запиши это. Попробуй более жёсткий образец 40 мм.",
+          "Дай образцам расправиться. Повтори с 59. Поменяй метки и выбери новую высоту A в 60."
         ],
         [
-          "Kein Wertepaar? Lass das Ergebnis offen.",
-          "Prüfe Turm, Last und ebenen Stand.",
-          "Wenn der Schaum zurückfedert, vertausche A und B und wiederhole 59–63."
+          "Kein Paar? Prüfe Lage, Echo und 100 g. Unter 10 mm? Nimm festeren Schaum gleicher Höhe.",
+          "Auch am Lineal zu knapp? Schreib es auf. Probiere festeren Schaum mit 40 mm Höhe.",
+          "Lass ihn sich erholen. Wiederhole ab 59. Tausche die Etiketten und wähle in 60 die neue Höhe für A."
         ]
       ],
       "whole": true
@@ -2878,22 +2935,22 @@
         [
           "Switch off. Unplug 4 and turn the EV3 over.",
           "Pull off both grey feet with their pins.",
-          "Press the catches and lift the pack."
+          "Press the catches. Lift out the pack or remove the AA lid and old cells."
         ],
         [
           "Slå av. Trekk ut 4 og snu EV3.",
           "Ta av begge grå føtter med pinnene.",
-          "Trykk inn låsene og løft pakken."
+          "Trykk inn låsene. Ta ut pakken eller fjern AA-lokket og de gamle batteriene."
         ],
         [
           "Выключи питание. Отключи 4 и переверни EV3.",
           "Сними обе серые опоры со штифтами.",
-          "Сожми защёлки и подними аккумулятор."
+          "Нажми защёлки. Вынь аккумулятор или сними крышку и вынь старые батарейки AA."
         ],
         [
           "Schalte aus. Zieh 4 ab und dreh den EV3 um.",
           "Zieh die beiden grauen Füße mit Stiften ab.",
-          "Drück die Rasten und heb den Akku heraus."
+          "Rasten drücken. Akku herausheben oder AA-Deckel und alte Zellen entfernen."
         ]
       ],
       "whole": true,
@@ -3116,10 +3173,16 @@
     ],
     "use": [
       [
-        "Work with an adult. Use dry, flat foam that recovers quickly. Keep the box level. Stop if it touches a corner stop.",
-        "Jobb med en voksen. Bruk tørt, flatt skum som spretter raskt tilbake. Hold esken vannrett. Stopp hvis den berører en hjørnestopp.",
-        "Работай со взрослым. Возьми сухой ровный поролон, который быстро расправляется. Держи коробку горизонтально. При касании упора остановись.",
-        "Arbeite mit einem Erwachsenen. Nimm trockenen, ebenen, schnell rückfedernden Schaum. Halte die Schachtel waagerecht. Bei Kontakt mit einem Anschlag abbrechen."
+        "Work with an adult. Use dry flat foam. Before reusing a piece check it has returned to its starting height. Check all four corners each time. Cancel for tilt, contact with a stop or a reading below 10 mm.",
+        "Jobb med en voksen. Bruk tørt, flatt skum. Sjekk at høyden er tilbake før ny bruk. Sjekk alle fire hjørner hver gang. Avbryt ved helling, kontakt med en stopper eller under 10 mm.",
+        "Работайте со взрослым. Берите сухую ровную пену. Перед повтором проверьте, что высота восстановилась. Каждый раз проверяйте все четыре угла. При наклоне, касании упора или высоте ниже 10 мм отмените опыт.",
+        "Mit einem Erwachsenen arbeiten. Trockenen, flachen Schaum nehmen. Vor dem nächsten Versuch die Ausgangshöhe prüfen. Jedes Mal alle vier Ecken prüfen. Bei Schieflage, Kontakt mit einem Anschlag oder unter 10 mm abbrechen."
+      ],
+      [
+        "Check echo means no useful distance. Unsteady means the readings spread more than 3 mm. Moved means the 12 mm block changed by more than 2 mm. Check height means a reading below 10 mm or more than 3 mm over the selected starting height. Stop if the ruler disagrees. Start again from the first block after any failure.",
+        "Check echo betyr at avstanden mangler eller er feil. Unsteady betyr over 3 mm spredning. Moved betyr at målet for 12 mm endret seg mer enn 2 mm. Check height betyr under 10 mm eller mer enn 3 mm over valgt starthøyde. Stopp hvis linjalen viser noe annet. Start fra første kloss etter feil.",
+        "Check echo — неверное расстояние. Unsteady — разброс больше 3 мм. Moved — показания блока 12 мм изменились больше чем на 2 мм. Check height — высота меньше 10 мм или превышает выбранную исходную больше чем на 3 мм. Сверь с линейкой. При ошибке повтори с первого блока.",
+        "Check echo bedeutet fehlender oder falscher Abstand. Unsteady bedeutet mehr als 3 mm Streuung. Moved bedeutet mehr als 2 mm Änderung beim 12-mm-Block. Check height bedeutet unter 10 mm oder mehr als 3 mm über der gewählten Starthöhe. Bei Widerspruch zum Lineal abbrechen. Nach jedem Fehler beim ersten Block neu beginnen."
       ],
       [
         "Download height.py under Model files at the bottom of the page. In Brick Studio choose Open code.",

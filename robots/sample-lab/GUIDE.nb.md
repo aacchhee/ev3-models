@@ -10,12 +10,15 @@
 
 Hvor tykt er skummet under 100 g? Øynene måler høyden på en eske oppå.
 
-Ett sett 45544 og en 50 cm kabel. Papir, blyant, linjal, papirteip, kjøkkenvekt, skyvelære og fire harde stoppere på 10 × 10 × 6 mm.
+Ett sett 45544 og en 50 cm kabel.
+Papir, blyant, linjal, papirteip, kjøkkenvekt, skyvelære og fire harde stoppere på 10 × 10 × 6 mm. Ta med en flat bok på minst 10 mm. Bruk stiv papp til esken og flatt tre til klosser og stoppere. Legg til side stiv kartong, 22 × 42 mm. Be en voksen klippe den med saks.
 En stiv eske med lokk, 96 × 96 × 20 mm. Fest flate vekter inni til 100 ± 1 g totalt. To 60 mm kvadratiske klosser med høyde 12 og 36 mm innen 0,25 mm. To 60 mm kvadrater av fjærende skum, 16 og 40 mm høye.
 
 Sammenlign to kjente høyder først. Mål hver prøve to ganger og sjekk den lave klossen igjen.
 
-Jobb med en voksen. Bruk tørt, flatt skum som spretter raskt tilbake. Hold esken vannrett. Stopp hvis den berører en hjørnestopp.
+Jobb med en voksen. Bruk tørt, flatt skum. Sjekk at høyden er tilbake før ny bruk. Sjekk alle fire hjørner hver gang. Avbryt ved helling, kontakt med en stopper eller under 10 mm.
+
+Check echo betyr at avstanden mangler eller er feil. Unsteady betyr over 3 mm spredning. Moved betyr at målet for 12 mm endret seg mer enn 2 mm. Check height betyr under 10 mm eller mer enn 3 mm over valgt starthøyde. Stopp hvis linjalen viser noe annet. Start fra første kloss etter feil.
 
 Last ned height.py fra Modellfiler nederst på siden. Velg Åpne kode i Brick Studio.
 
@@ -208,30 +211,29 @@ Last ned height.py fra Modellfiler nederst på siden. Velg Åpne kode i Brick St
 
 ## 22 / 66
 
-<img src="../../studio/guides/own/parts/95652-15.webp" width="73" alt="95652"> **1×** 95652
-
-![22](guide/22.webp)
-
-1. Skyv sensoren på pinnen med øynene mot foten.
-2. Rett inn hullet i midten mot hjørnet.
-
-## 23 / 66
-
 <img src="../../studio/guides/own/parts/32526-15.webp" width="73" alt="32526"> **1×** 32526
 
-![23](guide/23.webp)
+![22](guide/22.webp)
 
 1. Bygg høyre side for seg, speilvendt.
 2. Den lange armen peker opp og den korte bakover.
 
-## 24 / 66
+## 23 / 66
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **4×** 2780
 
-![24](guide/24.webp)
+![23](guide/23.webp)
 
 1. Start i hjørnet. Fyll hull 1, 2 og 4 oppover.
 2. Fyll også det siste hullet bak.
+
+## 24 / 66
+
+<img src="../../studio/guides/own/parts/32278-15.webp" width="73" alt="32278"> **1×** 32278 <img src="../../studio/guides/length-15.svg" width="25" alt="15">
+
+![24](guide/24.webp)
+
+1. Tell forfra. Sett hull 8 og 10 på de to nederste pinnene.
 
 ## 25 / 66
 
@@ -239,132 +241,134 @@ Last ned height.py fra Modellfiler nederst på siden. Velg Åpne kode i Brick St
 
 ![25](guide/25.webp)
 
-1. Tell forfra. Sett hull 8 og 10 på de to nederste pinnene.
-
-## 26 / 66
-
-<img src="../../studio/guides/own/parts/32278-15.webp" width="73" alt="32278"> **1×** 32278 <img src="../../studio/guides/length-15.svg" width="25" alt="15">
-
-![26](guide/26.webp)
-
 1. Tell nedenfra. Sett hull 1 og 3 på de ledige pinnene.
 2. De to lange bjelkene danner en T.
 
-## 27 / 66
+## 26 / 66
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
 
-![27](guide/27.webp)
+![26](guide/26.webp)
 
 1. Snu siden.
 2. Sett pinner i hull 1 og 3 fra toppen av stolpen.
 
-## 28 / 66
+## 27 / 66
 
 <img src="../../studio/guides/own/parts/32524-71.webp" width="73" alt="32524"> **1×** 32524 <img src="../../studio/guides/length-7.svg" width="25" alt="7">
 
-![28](guide/28.webp)
+![27](guide/27.webp)
 
 1. Bruk hull 2 og 4 i den grå bjelken nedenfra.
 2. La tre hull stikke opp over stolpen.
 
-## 29 / 66
+## 28 / 66
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
 
-![29](guide/29.webp)
+![28](guide/28.webp)
 
 1. Snu siden.
 2. Fyll det første og det tredje hullet over stolpen.
 
-## 30 / 66
+## 29 / 66
 
 <img src="../../studio/guides/own/parts/32525-4.webp" width="73" alt="32525"> **1×** 32525 <img src="../../studio/guides/length-11.svg" width="25" alt="11">
 
-![30](guide/30.webp)
+![29](guide/29.webp)
 
 1. Sett hull 1 og 3 nedenfra i den røde bjelken på pinnene.
 2. Hold stolpen rett.
 
-## 31 / 66
+## 30 / 66
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
 
-![31](guide/31.webp)
+![30](guide/30.webp)
 
 1. Snu siden.
 2. Fyll hull 1 og 3 fra toppen av den røde bjelken.
 
-## 32 / 66
+## 31 / 66
 
 <img src="../../studio/guides/own/parts/32526-15.webp" width="73" alt="32526"> **1×** 32526
 
-![32](guide/32.webp)
+![31](guide/31.webp)
 
 1. La den korte armen peke bakover.
 2. Tell ned fra hjørnet og sett på hull 2 og 4.
 
-## 33 / 66
+## 32 / 66
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
 
-![33](guide/33.webp)
+![32](guide/32.webp)
 
 1. Snu siden.
 2. Sett en pinne i hjørnet og en i bakenden.
 
-## 34 / 66
+## 33 / 66
 
 <img src="../../studio/guides/own/parts/32525-4.webp" width="73" alt="32525"> **1×** 32525 <img src="../../studio/guides/length-11.svg" width="25" alt="11">
 
-![34](guide/34.webp)
+![33](guide/33.webp)
 
 1. Sett på hull 1 og 3 bakfra.
 2. Den lange enden peker fremover.
 
-## 35 / 66
+## 34 / 66
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
 
-![35](guide/35.webp)
+![34](guide/34.webp)
 
 1. Snu siden.
 2. Tell forfra og fyll hull 2 og 4.
 
-## 36 / 66
+## 35 / 66
 
 <img src="../../studio/guides/own/parts/40490-71.webp" width="73" alt="40490"> **1×** 40490 <img src="../../studio/guides/length-9.svg" width="25" alt="9">
 
-![36](guide/36.webp)
+![35](guide/35.webp)
 
 1. Bruk hull 1 og 3 bakfra.
 2. La fem hull stikke frem foran den røde bjelken.
 
-## 37 / 66
+## 36 / 66
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
 
-![37](guide/37.webp)
+![36](guide/36.webp)
 
 1. Snu siden.
 2. Fyll hull 3 og 5 forfra.
 
-## 38 / 66
+## 37 / 66
 
 <img src="../../studio/guides/own/parts/32526-15.webp" width="73" alt="32526"> **1×** 32526
 
-![38](guide/38.webp)
+![37](guide/37.webp)
 
 1. La den korte armen peke opp foran.
 2. Tell fra hjørnet og sett på hull 3 og 5.
+
+## 38 / 66
+
+<img src="../../studio/guides/own/parts/95652-15.webp" width="73" alt="95652"> **1×** 95652
+
+![38](guide/38.webp)
+
+1. Legg venstre side på en bok minst 10 mm tykk. La toppen stikke utenfor.
+2. Skyv sensoren på pinnen. Øynene mot foten.
+3. Rett inn midthullet etter hjørnet. Støtt til 40.
 
 ## 39 / 66
 
 ![39](guide/39.webp)
 
-1. La venstre side ligge flatt.
-2. Be noen hjelpe med å rette inn alle fem blå spisser mot høyre side.
-3. Trykk begge sidene jevnt sammen.
+1. Legg venstre side på en minst 10 mm tykk bok. Øynene utenfor kanten.
+2. Få hjelp til å støtte den grå bjelken og sensoren.
+3. Rett inn fem blå tupper. Trykk høyre side jevnt på.
 
 ## 40 / 66
 
@@ -372,49 +376,51 @@ Last ned height.py fra Modellfiler nederst på siden. Velg Åpne kode i Brick St
 
 ![40](guide/40.webp)
 
-1. Skyv akselen gjennom de grå endene, de hvite hjørnene og det midterste sensorhullet.
-2. La endene ligge i flukt.
+1. Skyv gjennom grå ender, hvite hjørner og midthullet i sensoren.
+2. Stopper akselen halvveis, drei den forsiktig til den passer i krysset.
+3. Endene skal ligge i flukt.
 
 ## 41 / 66
 
-<img src="../../studio/guides/own/parts/60485-71.webp" width="73" alt="60485"> **1×** 60485 <img src="../../studio/guides/length-9.svg" width="25" alt="9">
+<img src="../../studio/guides/own/parts/60485-71.webp" width="73" alt="60485"> **2×** 60485 <img src="../../studio/guides/length-9.svg" width="25" alt="9">
 
 ![41](guide/41.webp)
 
-1. Stikk en grå aksel gjennom de to fremste hullene i føttene.
-2. Sentrer den.
+1. La tårnet ligge på boka.
+2. Legg to grå 9L-aksler ved siden av hverandre på bordet.
 
 ## 42 / 66
 
-<img src="../../studio/guides/own/parts/60485-71.webp" width="73" alt="60485"> **1×** 60485 <img src="../../studio/guides/length-9.svg" width="25" alt="9">
+<img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **2×** 3713
 
 ![42](guide/42.webp)
 
-1. Sentrer den andre akselen i de bakerste hullene.
+1. Sett en grå hylse i flukt med venstre ende av hver aksel.
 
 ## 43 / 66
 
-<img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **2×** 3713
+<img src="../../studio/guides/own/parts/32278-15.webp" width="73" alt="32278"> **1×** 32278 <img src="../../studio/guides/length-15.svg" width="25" alt="15">
 
 ![43](guide/43.webp)
 
-1. Skyv begge ringene mot den hvite foten fra venstre.
+1. Tre den hvite skinnen på fra høyre.
+2. Bruk de to ytterste hullene. Stopp ved de grå hylsene.
 
 ## 44 / 66
 
-<img src="../../studio/guides/own/parts/32278-15.webp" width="73" alt="32278"> **1×** 32278 <img src="../../studio/guides/length-15.svg" width="25" alt="15">
+<img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **2×** 3713
 
 ![44](guide/44.webp)
 
-1. Skyv begge endehullene på akslene samtidig.
+1. Skyv to hylser til inn fra høyre helt inntil skinnen.
 
 ## 45 / 66
 
-<img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **2×** 3713
-
 ![45](guide/45.webp)
 
-1. Sett en ring på hver venstre ende. La endene ligge i flukt.
+1. Få hjelp til å løfte tårnet av boka.
+2. Skyv begge akslene fra venstre gjennom endehullene i begge føttene.
+3. Stopp ved hylsene. La tre hullbredder stikke ut til høyre.
 
 ## 46 / 66
 
@@ -489,16 +495,17 @@ Last ned height.py fra Modellfiler nederst på siden. Velg Åpne kode i Brick St
 
 ![54](guide/54.webp)
 
-1. Koble øynene til 4 med 50 cm.
-2. La løkken gå mot høyre, utenfor området under øynene.
+1. Støtt øynene nedenfra mens du setter i kabelen på 50 cm.
+2. Koble til 4. Følg den lilla streken.
+3. Legg løkken til høyre. Hold det fritt under øynene.
 
 ## 55 / 66
 
 ![55](guide/55.webp)
 
-1. Teip alle fire hvite føtter til et plant bord.
-2. Merk punktet under midten mellom øynene på papir.
-3. Teip arket fast.
+1. Teip papir og alle fire hvite føtter til et plant bord.
+2. Finn midten av fremre aksel.
+3. Mål 64 mm rett fram i rett vinkel. Sett kryss under øynene.
 
 ## 56 / 66
 
@@ -520,57 +527,57 @@ Last ned height.py fra Modellfiler nederst på siden. Velg Åpne kode i Brick St
 
 ![58](guide/58.webp)
 
-1. Lag to harde kvadrater på 60 mm, 12 og 36 mm høye.
-2. Sjekk begge med skyvelære.
-3. Merk to 60 mm skumkvadrater A og B. Bruk høydene 16 og 40 mm.
+1. Harde kvadrater 60 mm. Sjekk 12 og 36 mm høyde med skyvelære.
+2. Prøv begge kantene på målekortet. Se Prosjekter → Fire hjørner.
+3. Skumkvadrater 60 mm. Merk A og B. Høyder 16 og 40 mm.
 
 ## 59 / 66
 
 ![59](guide/59.webp)
 
-1. Hent height.py fra Modellfiler nederst.
-2. Velg Åpne kode i Brick Studio og start.
-3. Midtknappen avbryter. Du har ett minutt per valg.
+1. Modellfiler nederst → height.py. Brick Studio → Åpne kode. Kjør.
+2. 1 min per svar. Midten avbryter. Trykk ¼ s når du slipper.
+3. Ingen Keep clear? Avbryt. Løft av. La skummet rette seg. Start på nytt. Aldri to trykk.
 
 ## 60 / 66
 
 ![60](guide/60.webp)
 
-1. Legg 12 mm klossen i midten. Senk esken forsiktig på den.
-2. Sjekk klaring over alle stoppene. Hendene unna, trykk høyre.
-3. Bytt til 36 mm klossen når skjermen ber om det og gjenta.
+1. Sentrer 12 mm. Senk esken plant. Alle hjørner fri?
+2. Kun første trykk. Høyre hvis A var 16 mm, venstre hvis A var 40.
+3. Vent på Lift. Gjenta med 36 mm. Bruk høyre heretter.
 
 ## 61 / 66
 
 ![61](guide/61.webp)
 
-1. Bytt klossen med A. Senk esken flatt.
-2. Avbryt hvis esken heller eller treffer en stopp.
-3. Ellers slipp og trykk høyre straks. Tre tilbake i seks sekunder.
+1. Legg A i midten. Hjelperen setter målekortet til venstre. Null på arket. La det være et mellomrom.
+2. Senk rolig. Slipp og trykk høyre samtidig. Ruler ready i 5 s.
+3. Si fra ved Read ruler. Les av underkanten nå. For sent, skjevt eller på en stopper? Avbryt.
 
 ## 62 / 66
 
 ![62](guide/62.webp)
 
-1. Skriv ned høyden under belastning i mm.
-2. Gjenta 61 for B, så for A og B igjen som vist.
-3. Løft av esken mellom prøvene.
+1. Ved Lift, løft av boksen. Sjekk Last A eller Last B mot linjalen.
+2. Avbryt ved over 3 mm avvik, høyde over start eller under 10 mm.
+3. Gjenta 61 med B, A, B. Vent til prøven har fått tilbake høyden før ny bruk.
 
 ## 63 / 66
 
 ![63](guide/63.webp)
 
-1. Sjekk 12 mm klossen igjen som i 60.
-2. Les de to gjennomsnittene. Hvilken prøve er tykkest under 100 g?
-3. Ta av esken.
+1. Prøv 12 mm igjen med høyre. Løft av esken ved Lift.
+2. De to A-målene må være innen 3 mm av hverandre. Det samme gjelder B.
+3. Sammenlign snittene. Too close betyr under 16 mm forskjell.
 
 ## 64 / 66
 
 ![64](guide/64.webp)
 
-1. Ingen tallpar? La resultatet stå tomt.
-2. Sjekk tårnet, vekten og at underlaget er plant.
-3. Når skummet retter seg, gjenta 59–63 med A og B byttet om.
+1. Ingen par? Sjekk vater, ekko og 100 g. Under 10 mm? Bruk fastere skum i samme høyde.
+2. Too close på linjalen også? Skriv det ned. Prøv fastere skum på 40 mm.
+3. La skummet hente seg inn. Gjenta fra 59. Bytt merker og velg ny A-høyde i 60.
 
 ## Bytt batterier
 
@@ -580,7 +587,7 @@ Last ned height.py fra Modellfiler nederst på siden. Velg Åpne kode i Brick St
 
 1. Slå av. Trekk ut 4 og snu EV3.
 2. Ta av begge grå føtter med pinnene.
-3. Trykk inn låsene og løft pakken.
+3. Trykk inn låsene. Ta ut pakken eller fjern AA-lokket og de gamle batteriene.
 
 ## 66 / 66
 
@@ -598,7 +605,7 @@ Jobb med strømmen av i 55–58.
 
 Sett esken først på stopperne og så på 12 mm klossen. Prøv med papir i hvert hjørne.
 
-Papiret sitter først fast på alle fire stoppere. Med klossen glir det fritt.
+Papiret skal sitte fast ved alle fire stoppene og gli fritt med en kloss. Klipp et stivt kort på 22 × 42 mm med en voksen. Kopier millimeter fra en linjal langs to kanter fra samme hjørne. Merk begge sider. Sett null på papiret til venstre med avstand til esken. Les av underkanten. Still den korte kanten loddrett for klossen på 12 mm og skummet på 16 mm. Snu og vend kortet for klossen på 36 mm og skummet på 40 mm, også etter navnebytte. Stikker kortet over lokket, avbryt og prøv igjen med den korte kanten loddrett.
 
 ### Høyde under last
 
@@ -612,8 +619,12 @@ Hvert par må stemme innen 3 mm og gjennomsnittene må avvike minst 16 mm. Gjett
 
 Last ned height.py fra Modellfiler nederst på siden. Velg Åpne kode i Brick Studio.
 
-La skummet rette seg helt ut. Bytt A og B og gjenta 59–63 med samme eske.
+La skummet få formen tilbake. Bytt A og B. Gjenta 59–63 med samme eske. Ved første kloss trykker du venstre hvis A nå starter på 40 mm. Bruk så høyre.
 
 Den samme prøven skal vinne med nytt navn. Sjekk om esken heller hvis det ikke stemmer.
+
+## Modellfiler
+
+[height.py](height.py) · [SOURCES](../../cad/machines/geometry/models/fll-748/SOURCES.md)
 
 Tegnet av Brick Studio med deler fra LDraw.org (CC BY 2.0, 4.0) · Model inspired by Fllcasts · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)

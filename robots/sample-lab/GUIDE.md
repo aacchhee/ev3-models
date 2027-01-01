@@ -10,12 +10,15 @@
 
 How thick is the foam under 100 g? The eyes measure the height of a box on top.
 
-One Core Set 45544 and a 50 cm lead. Paper, pencil, ruler, paper tape, kitchen scale, callipers and four hard stops 10 × 10 × 6 mm.
+One Core Set 45544 and a 50 cm lead.
+Paper, pencil, ruler, paper tape, kitchen scale, callipers and four hard stops 10 × 10 × 6 mm. Add a flat book at least 10 mm thick. Use a stiff card box and flat wood for blocks and stops. Set aside stiff card, 22 × 42 mm. Ask an adult to cut it with scissors.
 A stiff lidded box 96 × 96 × 20 mm. Secure flat weights inside for 100 ± 1 g in all. Two 60 mm square blocks 12 and 36 mm high within 0.25 mm. Two 60 mm squares of springy foam 16 and 40 mm high.
 
 Compare two known heights first. Measure each sample twice, then check the low block again.
 
-Work with an adult. Use dry, flat foam that recovers quickly. Keep the box level. Stop if it touches a corner stop.
+Work with an adult. Use dry flat foam. Before reusing a piece check it has returned to its starting height. Check all four corners each time. Cancel for tilt, contact with a stop or a reading below 10 mm.
+
+Check echo means no useful distance. Unsteady means the readings spread more than 3 mm. Moved means the 12 mm block changed by more than 2 mm. Check height means a reading below 10 mm or more than 3 mm over the selected starting height. Stop if the ruler disagrees. Start again from the first block after any failure.
 
 Download height.py under Model files at the bottom of the page. In Brick Studio choose Open code.
 
@@ -208,30 +211,29 @@ Download height.py under Model files at the bottom of the page. In Brick Studio 
 
 ## 22 / 66
 
-<img src="../../studio/guides/own/parts/95652-15.webp" width="73" alt="95652"> **1×** 95652
-
-![22](guide/22.webp)
-
-1. Slide the sensor onto the pin, eyes towards the foot.
-2. Line its middle hole up with the corner.
-
-## 23 / 66
-
 <img src="../../studio/guides/own/parts/32526-15.webp" width="73" alt="32526"> **1×** 32526
 
-![23](guide/23.webp)
+![22](guide/22.webp)
 
 1. Build the right side separately as a mirror image.
 2. The long limb points up. The short one points back.
 
-## 24 / 66
+## 23 / 66
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **4×** 2780
 
-![24](guide/24.webp)
+![23](guide/23.webp)
 
 1. Start at the corner. Fill holes 1, 2 and 4 going up.
 2. Fill the last hole at the back too.
+
+## 24 / 66
+
+<img src="../../studio/guides/own/parts/32278-15.webp" width="73" alt="32278"> **1×** 32278 <img src="../../studio/guides/length-15.svg" width="25" alt="15">
+
+![24](guide/24.webp)
+
+1. Count from the front. Fit holes 8 and 10 onto the two bottom pins.
 
 ## 25 / 66
 
@@ -239,132 +241,134 @@ Download height.py under Model files at the bottom of the page. In Brick Studio 
 
 ![25](guide/25.webp)
 
-1. Count from the front. Fit holes 8 and 10 onto the two bottom pins.
-
-## 26 / 66
-
-<img src="../../studio/guides/own/parts/32278-15.webp" width="73" alt="32278"> **1×** 32278 <img src="../../studio/guides/length-15.svg" width="25" alt="15">
-
-![26](guide/26.webp)
-
 1. Count from the bottom. Fit holes 1 and 3 on the free pins.
 2. The two long beams form a T.
 
-## 27 / 66
+## 26 / 66
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
 
-![27](guide/27.webp)
+![26](guide/26.webp)
 
 1. Turn the side over.
 2. Push pins into holes 1 and 3 from the top of the post.
 
-## 28 / 66
+## 27 / 66
 
 <img src="../../studio/guides/own/parts/32524-71.webp" width="73" alt="32524"> **1×** 32524 <img src="../../studio/guides/length-7.svg" width="25" alt="7">
 
-![28](guide/28.webp)
+![27](guide/27.webp)
 
 1. Fit holes 2 and 4 of the grey beam from the bottom.
 2. Leave three holes above the post.
 
-## 29 / 66
+## 28 / 66
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
 
-![29](guide/29.webp)
+![28](guide/28.webp)
 
 1. Turn the side over.
 2. Fill the first and third holes above the post.
 
-## 30 / 66
+## 29 / 66
 
 <img src="../../studio/guides/own/parts/32525-4.webp" width="73" alt="32525"> **1×** 32525 <img src="../../studio/guides/length-11.svg" width="25" alt="11">
 
-![30](guide/30.webp)
+![29](guide/29.webp)
 
 1. Push holes 1 and 3 of the red beam from the bottom onto these pins.
 2. Keep the post straight.
 
-## 31 / 66
+## 30 / 66
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
 
-![31](guide/31.webp)
+![30](guide/30.webp)
 
 1. Turn the side over.
 2. Fill holes 1 and 3 from the top of the red beam.
 
-## 32 / 66
+## 31 / 66
 
 <img src="../../studio/guides/own/parts/32526-15.webp" width="73" alt="32526"> **1×** 32526
 
-![32](guide/32.webp)
+![31](guide/31.webp)
 
 1. Point the short limb back.
 2. Count down from the corner and fit holes 2 and 4.
 
-## 33 / 66
+## 32 / 66
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
 
-![33](guide/33.webp)
+![32](guide/32.webp)
 
 1. Turn the side over.
 2. Fit one pin in the corner and one at the back end.
 
-## 34 / 66
+## 33 / 66
 
 <img src="../../studio/guides/own/parts/32525-4.webp" width="73" alt="32525"> **1×** 32525 <img src="../../studio/guides/length-11.svg" width="25" alt="11">
 
-![34](guide/34.webp)
+![33](guide/33.webp)
 
 1. Fit holes 1 and 3 from the back.
 2. The long end points forward.
 
-## 35 / 66
+## 34 / 66
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
 
-![35](guide/35.webp)
+![34](guide/34.webp)
 
 1. Turn the side over.
 2. Count from the front. Fill holes 2 and 4.
 
-## 36 / 66
+## 35 / 66
 
 <img src="../../studio/guides/own/parts/40490-71.webp" width="73" alt="40490"> **1×** 40490 <img src="../../studio/guides/length-9.svg" width="25" alt="9">
 
-![36](guide/36.webp)
+![35](guide/35.webp)
 
 1. Use holes 1 and 3 from the back.
 2. Leave five holes ahead of the red beam.
 
-## 37 / 66
+## 36 / 66
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
 
-![37](guide/37.webp)
+![36](guide/36.webp)
 
 1. Turn the side over.
 2. Fill holes 3 and 5 from the front.
 
-## 38 / 66
+## 37 / 66
 
 <img src="../../studio/guides/own/parts/32526-15.webp" width="73" alt="32526"> **1×** 32526
 
-![38](guide/38.webp)
+![37](guide/37.webp)
 
 1. Point the short limb up at the front.
 2. Count from the corner. Fit holes 3 and 5.
+
+## 38 / 66
+
+<img src="../../studio/guides/own/parts/95652-15.webp" width="73" alt="95652"> **1×** 95652
+
+![38](guide/38.webp)
+
+1. Lay the left side on a book at least 10 mm thick. Let the top overhang.
+2. Slide the sensor onto the pin. Eyes towards the foot.
+3. Line the middle hole up with the corner. Support until 40.
 
 ## 39 / 66
 
 ![39](guide/39.webp)
 
-1. Keep the left side flat on the table.
-2. Have a helper line up all five blue tips with the right side.
-3. Press both sides together evenly.
+1. Lay the left side flat on a book at least 10 mm thick. Eyes over the edge.
+2. Have a helper support the grey beam and sensor.
+3. Align all five blue tips. Press the right side on evenly.
 
 ## 40 / 66
 
@@ -372,49 +376,51 @@ Download height.py under Model files at the bottom of the page. In Brick Studio 
 
 ![40](guide/40.webp)
 
-1. Push the axle through both grey tips, white corners and the middle sensor hole.
-2. Keep the ends flush.
+1. Slide through both grey tips, white corners and the middle sensor hole.
+2. If it catches halfway, turn gently to fit the cross.
+3. Both ends flush.
 
 ## 41 / 66
 
-<img src="../../studio/guides/own/parts/60485-71.webp" width="73" alt="60485"> **1×** 60485 <img src="../../studio/guides/length-9.svg" width="25" alt="9">
+<img src="../../studio/guides/own/parts/60485-71.webp" width="73" alt="60485"> **2×** 60485 <img src="../../studio/guides/length-9.svg" width="25" alt="9">
 
 ![41](guide/41.webp)
 
-1. Slide a grey axle through both front holes of the feet.
-2. Centre it.
+1. Leave the tower on the book.
+2. Lay two grey 9L axles side by side on the table.
 
 ## 42 / 66
 
-<img src="../../studio/guides/own/parts/60485-71.webp" width="73" alt="60485"> **1×** 60485 <img src="../../studio/guides/length-9.svg" width="25" alt="9">
+<img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **2×** 3713
 
 ![42](guide/42.webp)
 
-1. Centre the second axle in the rear holes.
+1. Fit a grey bush flush with the left end of each axle.
 
 ## 43 / 66
 
-<img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **2×** 3713
+<img src="../../studio/guides/own/parts/32278-15.webp" width="73" alt="32278"> **1×** 32278 <img src="../../studio/guides/length-15.svg" width="25" alt="15">
 
 ![43](guide/43.webp)
 
-1. From the left push both rings against the white foot.
+1. Slide the white rail on from the right.
+2. Use the two end holes. Stop at the grey bushes.
 
 ## 44 / 66
 
-<img src="../../studio/guides/own/parts/32278-15.webp" width="73" alt="32278"> **1×** 32278 <img src="../../studio/guides/length-15.svg" width="25" alt="15">
+<img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **2×** 3713
 
 ![44](guide/44.webp)
 
-1. Push the two end holes over both axles together.
+1. Push two more bushes onto the axles from the right, up to the rail.
 
 ## 45 / 66
 
-<img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **2×** 3713
-
 ![45](guide/45.webp)
 
-1. Slide a ring onto each left end. Leave the ends flush.
+1. Have a helper lift the tower off the book.
+2. Push both axles through the end holes of both feet from the left.
+3. Stop at the bushes. Leave three hole widths on the right.
 
 ## 46 / 66
 
@@ -489,16 +495,17 @@ Download height.py under Model files at the bottom of the page. In Brick Studio 
 
 ![54](guide/54.webp)
 
-1. Connect the eyes to 4 with 50 cm.
-2. Leave the loop to the right, clear of the space below the eyes.
+1. Support the eyes from below as you plug in the 50 cm lead.
+2. Connect to 4. Follow the purple path.
+3. Loop to the right. Leave the space under the eyes clear.
 
 ## 55 / 66
 
 ![55](guide/55.webp)
 
-1. On a flat table tape all four white feet down.
-2. Mark the point below the middle of the eyes on paper.
-3. Tape the paper down.
+1. Tape paper and all four white feet to a level table.
+2. Find the middle of the front axle.
+3. Mark 64 mm straight forward at right angles. The cross is below the eyes.
 
 ## 56 / 66
 
@@ -520,57 +527,57 @@ Download height.py under Model files at the bottom of the page. In Brick Studio 
 
 ![58](guide/58.webp)
 
-1. Prepare two hard 60 mm squares, 12 and 36 mm high.
-2. Check both with callipers.
-3. Label two 60 mm foam squares A and B. Use 16 and 40 mm heights.
+1. Hard squares 60 mm. Check heights 12 and 36 mm with callipers.
+2. Try both edges of the scale. See Projects → Four corners.
+3. Foam squares 60 mm. Mark A and B. Heights 16 and 40 mm.
 
 ## 59 / 66
 
 ![59](guide/59.webp)
 
-1. Get height.py from Model files below.
-2. In Brick Studio choose Open code and start it.
-3. Centre cancels. Each prompt waits one minute.
+1. Model files below → height.py. Brick Studio → Open code. Run.
+2. 1 min per prompt. Centre cancels. Tap ¼ s on release.
+3. No Keep clear? Cancel. Lift off. Let foam recover. Restart. Never tap twice.
 
 ## 60 / 66
 
 ![60](guide/60.webp)
 
-1. Centre the 12 mm block. Lower the box gently onto it.
-2. Check all corners clear the stops. Hands away, tap Right.
-3. When asked, repeat with the 36 mm block instead.
+1. Centre 12 mm. Lower the box flat. Corners clear of stops?
+2. First tap only. Right if A started at 16 mm. Left if A started at 40.
+3. Wait for Lift. Repeat with 36 mm. Use Right from now on.
 
 ## 61 / 66
 
 ![61](guide/61.webp)
 
-1. Replace the block with A. Lower the box flat.
-2. If it tilts or touches a stop, cancel.
-3. Otherwise let go and tap Right at once. Stand back for six seconds.
+1. Centre A. Helper stands the scale at left. Zero on paper. Leave a gap.
+2. Lower gently. Release and tap Right together. Ruler ready for 5 s.
+3. Call Read ruler. Read the bottom edge now. Missed it, tilted or on a stop? Cancel.
 
 ## 62 / 66
 
 ![62](guide/62.webp)
 
-1. Note the loaded height in mm.
-2. Repeat 61 for B, then A and B again as shown.
-3. Lift off the box between samples.
+1. At Lift remove the box. Compare Last A or Last B with the ruler.
+2. Cancel for over 3 mm difference, height above start or below 10 mm.
+3. Repeat 61 for B, A, B. Let each sample spring back before reuse.
 
 ## 63 / 66
 
 ![63](guide/63.webp)
 
-1. Check the 12 mm block once more as in 60.
-2. Read the two averages. Which sample is thicker under 100 g?
-3. Remove the box.
+1. Check 12 mm again with Right. At Lift remove the box.
+2. The two A readings must agree within 3 mm. So must the two B readings.
+3. Compare the averages. Too close means less than 16 mm apart.
 
 ## 64 / 66
 
 ![64](guide/64.webp)
 
-1. No pair of readings? Leave the result blank.
-2. Check the tower, load and level surface.
-3. After the foam recovers, repeat 59–63 with A and B swapped.
+1. No pair? Check level, echoes and 100 g. Under 10 mm? Use firmer foam of the same height.
+2. Too close on the ruler too? Record it. Try firmer 40 mm foam.
+3. Let it recover. Repeat from 59. Swap labels and choose the new A height at 60.
 
 ## Change the batteries
 
@@ -580,7 +587,7 @@ Download height.py under Model files at the bottom of the page. In Brick Studio 
 
 1. Switch off. Unplug 4 and turn the EV3 over.
 2. Pull off both grey feet with their pins.
-3. Press the catches and lift the pack.
+3. Press the catches. Lift out the pack or remove the AA lid and old cells.
 
 ## 66 / 66
 
@@ -598,7 +605,7 @@ Work with power off at 55–58.
 
 Place the box first on the stops, then on the 12 mm block. Test each corner with a slip of paper.
 
-Paper catches at all four stops first. With the block it slides free.
+Paper must catch at all four stops and slide free with a block. With an adult cut a stiff card 22 × 42 mm. Copy millimetres from a ruler along two edges from the same corner. Mark both faces. Set zero on the paper to the left, clear of the box. Read the bottom edge. Stand the short edge up for the 12 mm block and the 16 mm foam. Turn and flip the card for the 36 mm block and the 40 mm foam, even after swapping labels. If the card rises above the lid, cancel and retry with the short edge up.
 
 ### Loaded height
 
@@ -612,8 +619,12 @@ Pairs must agree within 3 mm and the averages differ by at least 16 mm. Do the h
 
 Download height.py under Model files at the bottom of the page. In Brick Studio choose Open code.
 
-Let the foam recover fully. Swap A and B and run 59–63 again with the same box.
+Let the foam recover. Swap A and B. Repeat 59–63 with the same box. At the first block tap Left if A now starts at 40 mm. Then use Right.
 
 The same physical sample should win under its new name. Check for tilt if it does not.
+
+## Model files
+
+[height.py](height.py) · [SOURCES](../../cad/machines/geometry/models/fll-748/SOURCES.md)
 
 Drawn by Brick Studio, with parts from LDraw.org (CC BY 2.0, 4.0) · Model inspired by Fllcasts · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
