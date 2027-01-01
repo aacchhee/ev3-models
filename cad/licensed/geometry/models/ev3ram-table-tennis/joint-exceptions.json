@@ -1,0 +1,38 @@
+[
+ {
+  "model": "ev3ram-table-tennis/model.ldr",
+  "finding": "solid-plastic",
+  "placements": [
+   12,
+   13
+  ],
+  "reason": "ID 149 enters the open cross socket of stop bush 148. The 32054 bore spans local X = −30 to −10 LDU. Tip X = -10.500 LDU, maximum axis error 0.001 LDU. The nominal pin core extends through that empty socket."
+ },
+ {
+  "model": "ev3ram-table-tennis/model.ldr",
+  "finding": "solid-plastic",
+  "placements": [
+   14,
+   15
+  ],
+  "reason": "ID 192 enters the open cross socket of stop bush 191. The 32054 bore spans local X = −30 to −10 LDU. Tip X = -10.500 LDU, maximum axis error 0.001 LDU. The nominal pin core extends through that empty socket."
+ },
+ {
+  "model": "ev3ram-table-tennis/model.ldr",
+  "finding": "solid-plastic",
+  "placements": [
+   326,
+   313
+  ],
+  "reason": "ID 311 enters the open cross socket of stop bush 310. The 32054 bore spans local X = −30 to −10 LDU. Tip X = -10.500 LDU, maximum axis error 0.001 LDU. The nominal pin core extends through that empty socket."
+ },
+ {
+  "model": "ev3ram-table-tennis/model.ldr",
+  "finding": "solid-plastic",
+  "placements": [
+   327,
+   323
+  ],
+  "reason": "ID 327 enters the open cross socket of stop bush 326. The 32054 bore spans local X = −30 to −10 LDU. Tip X = -10.500 LDU, maximum axis error 0.002 LDU. The nominal pin core extends through that empty socket."
+ }
+]

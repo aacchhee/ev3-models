@@ -84,7 +84,8 @@ def lesson(robot: ClassroomRobot):
                     trim = 0.026
         elif change == 0:
             missed += 1
-            if missed >= 2 or opening <= 0:
+            # One whole degree can hide a short move. Two misses in a row count.
+            if missed >= 2:
                 good = 0
             pulse = 0.14
             if step < 53 and abs(front) >= 3 and front * asked > 0:

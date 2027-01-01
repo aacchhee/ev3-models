@@ -18,10 +18,10 @@ def feedback(steer, rate):
     rows = [(t, "A", 0), (t, "B", round(b))]
     sections = []
     for tick in range(32):
-        target = 8 if tick < 11 else -8 if 16 <= tick < 27 else 0
+        target = 9 if tick < 11 else -9 if 16 <= tick < 27 else 0
         d = target - round(a)
-        sign = 1 if d > 1 else -1 if d < -1 else 0
-        duration = 60 if sign else 460
+        sign = 1 if d > 3 else -1 if d < -3 else 0
+        duration = 140 if sign else 460
         t += duration
         before = a
         a += sign * steer
@@ -44,7 +44,7 @@ def run(rows):
 def test():
     cases = 0
     min_yaw, max_yaw, min_run, max_run = 1000, 0, 1000, 0
-    for increment, voltage, drag in product((1.65, 1.9, 2.25, 2.5, 2.7, 2.9), (6.4, 7.8, 9.2), (.75, 1)):
+    for increment, voltage, drag in product((1.8, 2.7, 3.6, 4.5, 5.4, 6.3), (6.4, 7.8, 9.2), (.75, 1)):
         rate = 170 * 6 * DRIVE / 100 * min(1, voltage / 7.8) * drag
         samples, curve = feedback(increment, rate)
         events = run(samples)
@@ -53,17 +53,17 @@ def test():
             raise AssertionError('moves[-1][2:4] == (2, -DRIVE)')
         expect = [(2, DRIVE, 140)]
         for target, sign, _, _ in curve:
-            expect.append((2, DRIVE, 60 if sign else 460))
+            expect.append((2, DRIVE, 140 if sign else 460))
             if sign:
-                expect.append((1, sign * 3, 60))
+                expect.append((1, sign * 3, 140))
         expect.append((2, -DRIVE, 400))
         if not ([(e[2], e[3], e[5]) for e in moves] == expect):
             raise AssertionError('[(e[2], e[3], e[5]) for e in moves] == expect')
         if not (all(e[7] == 1 for e in moves)):
             raise AssertionError('all(e[7] == 1 for e in moves)')
         for slip, play, bias, gain in product((0, .25), (0, 1.5), (-.4, 0, .4), (.65, 1)):
-            bends = {8: 0., -8: 0.}
-            travel = {8: 0., -8: 0.}
+            bends = {9: 0., -9: 0.}
+            travel = {9: 0., -9: 0.}
             length = .14 * abs(rate) * MM_PER_TURN / 360 * (1-slip)
             for target, sign, angle, step in curve:
                 dx = abs(step) / 360 * MM_PER_TURN * (1-slip)
@@ -82,7 +82,7 @@ def test():
             cases += 1
 
     # Sudden loss, excessive shaft changes, stalled steering, reversed A and absent propulsion.
-    nominal, _ = feedback(2.7, DRIVE * 9)
+    nominal, _ = feedback(4.5, DRIVE * 9)
     for failure in ([(0, "A", 0), (0, "B", 0)], [(0, "A", 0)] + [r for r in nominal if r[1] == "B"],
                     [r for r in nominal if r[0] < 400], nominal + [(400, "A", 15)], nominal + [(400, "B", 120)],
                     [(t, p, -v if p == "A" else v) for t, p, v in nominal]):

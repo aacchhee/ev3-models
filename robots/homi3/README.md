@@ -101,3 +101,4 @@ Source · [Markus Böge](https://ev3lessons.com/RobotDesigns/instructions/HOMI.p
 [Step 79](guide/79.webp)
 [Step 80](guide/80.webp)
 [Step 81](guide/81.webp)
+[Step 82](guide/82.webp)

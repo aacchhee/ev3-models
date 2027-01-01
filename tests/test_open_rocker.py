@@ -212,7 +212,7 @@ class RockerTests(TestCase):
             run = Machine(load("press"), rig).run(45)
             self.assertTrue(run["complete"])
             self.assertFalse(rig.running)
-            self.assertLessEqual(rig.powered, .115)
+            self.assertLessEqual(rig.powered, .155)
             self.assertNotEqual(rig.screen["0,0"][0], "Press + reset")
             if fault:
                 self.assertEqual(rig.screen["0,0"][0], "No motion")

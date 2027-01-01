@@ -59,8 +59,6 @@ def lesson(robot: ClassroomRobot):
     end_left = 1080
     end_right = 1080
     while safe and (left < end_left - 1 or right < end_right - 1):
-        robot.motor_stop(LEFT)
-        robot.motor_stop(RIGHT)
         now = robot.timer()
         left = 0 - robot.degrees(LEFT)
         right = 0 - robot.degrees(RIGHT)

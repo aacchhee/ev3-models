@@ -9,6 +9,7 @@
 | [BOBB3E](../../robots/bobb3e) | [Kenneth R. Madsen](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf) · [YouTube](https://www.youtube.com/watch?v=DZeCm7LZRc4) | `bobb3e` |
 | [Chebyshev Walker](../../robots/chebyshev-walker) | [Brick Studio](https://en.tcheb.ru/plantigrade-machine/) | `chebyshev-walker` |
 | [Chebyshev Wheelchair](../../robots/chebyshev-wheelchair) | [Brick Studio](https://en.tcheb.ru/wheelchair/) | `chebyshev-wheelchair` |
+| [Coin Pusher](../../robots/ev3ram-coin-pusher) | [EV3 Robots and More](https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-coin-pusher/) | `ev3ram-coin-pusher` |
 | [Color Sorter](../../robots/color-sorter) | [LEGO](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us) · [YouTube](https://www.youtube.com/watch?v=PQcxRmU_dY8) | `color-sorter` |
 | [Compact Bot](../../robots/compact-bot) | [Brian Wheeler](https://ev3lessons.com/RobotDesigns/instructions/compact-bot_ball-caster.lxf) | `compact-bot` |
 | [COR3](../../robots/cor3) | [Michael Buss Andersen](https://ev3lessons.com/RobotDesigns/instructions/COR3.pdf) · [YouTube](https://www.youtube.com/watch?v=WeGljInfG8w) | `cor3` |
@@ -86,11 +87,13 @@
 | [Sorting carousel](../../robots/sorting-carousel) | [Brick Studio](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us) | `sorting-carousel` |
 | [SPIK3R](../../robots/spik3r) | [LEGO](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf) · [YouTube](https://www.youtube.com/watch?v=U1-bemOiQwo) | `spik3r` |
 | [Spirograph](../../robots/spirograph) | [Brick Studio](https://www.bartneck.de/2017/07/18/easy-lego-mindstorms-spirograph/) | `spirograph` |
+| [Table Tennis Robot 1.0](../../robots/ev3ram-table-tennis) | [EV3 Robots and More](https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-tabel-tennis-robot/) | `ev3ram-table-tennis` |
 | [Three-axis Grabber](../../robots/three-axis-grabber) | Brick Studio · [Fllcasts](https://www.fllcasts.com/materials/715-antares-a-simple-lego-mindstorms-ev3-scorpion-robot) | `three-axis-grabber` |
 | [Through Shaft](../../robots/through-shaft) | Brick Studio · [Fllcasts](https://www.fllcasts.com/materials/404-small-boomer-lego-mindstorms-car-with-two-wheel-drive-with-one-large-motor) | `through-shaft` |
 | [TRACK3R](../../robots/track3r) | [LEGO](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_TRACK3R.pdf) · [YouTube](https://www.youtube.com/watch?v=gxCQ3Chke2U) | `track3r`, `track3r-ball`, `track3r-claw`, `track3r-hammer`, `track3r-spinner` |
 | [Triple Torque](../../robots/triple-torque) | [David Luders](https://ev3lessons.com/RobotDesigns/instructions/TripleTorqueBattlebot.lxf) | `triple-torque` |
 | [Trunk Lifter](../../robots/trunk-lifter) | Brick Studio · [Fllcasts](https://www.fllcasts.com/materials/674-elephant-lego-mindstorms-ev3-robot-that-looks-like-an-elephant) | `trunk-lifter` |
+| [Twin Ball Collector](../../robots/twin-ball-collector) | Brick Studio · [Fllcasts](https://www.fllcasts.com/materials/159-wro-better-robot-for-collecting-ping-pong-balls) | `twin-ball-collector` |
 | [Twin Trail](../../robots/twin-trail) | Brick Studio · [Fllcasts](https://www.fllcasts.com/materials/642-skid00-the-lego-mindstorms-ev3-snowmobile-robot) | `twin-trail` |
 | [Upright Rover, one core set](../../robots/upright-rover-core) | Brick Studio · [Fllcasts](https://www.fllcasts.com/materials/377-space-explorer-lego-mindstorms-robot-for-exploring-the-space) | `upright-rover-core` |
 | [WACK3M](../../robots/wack3m) | [Martyn Boogaarts](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf) · [YouTube](https://www.youtube.com/watch?v=Imvu4S8AM2w) | `wack3m` |

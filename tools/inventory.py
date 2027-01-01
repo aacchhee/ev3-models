@@ -22,6 +22,10 @@ def illustrated_steps(name, source, guide, *, accessories=False):
              f"[{terms}]({guide['license']}) · [LDraw](../../ldraw/AUTHORS.md)", ""]
     for credit in guide["credit"]:
         lines.extend([credit, ""])
+    if guide.get("lesson") in ("ev3ram-coin-pusher", "ev3ram-table-tennis"):
+        lines += ["[All details and battery steps](index.html) · [Alle detaljer og batteribytte](nb.html) · "
+                  "[Все детали и замена батарей](ru.html) · [Alle Details und Batteriewechsel](de.html)", "",
+                  "Guide redesign and drawings: Andrey Chesnokov", "", "![Overview](guide/cover.webp)", ""]
     for translated in guide["use"][:1]:
         for note in translated:
             lines.extend([note, ""])

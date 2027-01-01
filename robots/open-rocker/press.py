@@ -103,9 +103,9 @@ def lesson(robot: ClassroomRobot):
                 if stage == 0 and pos == 0 and stuck == 2 and peak == 0:
                     slow_start = True
                 monitor = slow_start or moved and stuck == 2
-                timeout = 0.035
-                if slow_start:
-                    timeout = 0.10
+                # A healthy motor can need 0.1 s to start. The brake still goes on
+                # with the first degree.
+                timeout = 0.14
                 if monitor:
                     tap = 0.003
                 touched = False
@@ -119,7 +119,7 @@ def lesson(robot: ClassroomRobot):
                 # Brake on the first change of angle, contact or stop request.
                 waiting = monitor
                 if waiting:
-                    for probe in range(51):
+                    for probe in range(72):
                         if waiting:
                             # Preserve this sample even if the brake changes the switch.
                             contact = robot.pressed(SWITCH)

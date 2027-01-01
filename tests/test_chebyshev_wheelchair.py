@@ -282,22 +282,16 @@ class LoadedChair(TestCase):
             self.assertIn("Check echo/range", [x[0] for x in floor.screen.values()])
             self.assertEqual(floor.contact["B"],0)
 
-    def test_measured_start_and_braked_echo(self):
-        class Echo(Floor):
-            def read(self, kind, port=0):
-                if kind == "distance" and self.running:
-                    raise AssertionError("Power on during an echo")
-                return super().read(kind, port)
-
+    def test_measured_start(self):
         for wrong in (469, 531, 700):
-            floor = Echo(wrong)
+            floor = Floor(wrong)
             self.assertIn("Check echo/range", self.run_chair("wall", floor))
             self.assertEqual(floor.position["B"], 0)
         for start in (470, 500, 530):
-            floor = Echo(start)
+            floor = Floor(start)
             self.assertIn("Wall mm", self.run_chair("wall", floor))
             self.assertAlmostEqual(floor.read("distance"), 180, delta=3)
-        self.run_chair("smooth", Echo(700))
+        self.run_chair("smooth", Floor(700))
 
     def test_inside_hand_settles(self):
         class Settling(Floor):

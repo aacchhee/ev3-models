@@ -69,30 +69,16 @@ class DroidBotModelC(Robot):
             hit = 0
             for _ in range(8):
                 if self.pressed():
-                    hit = 2
+                    hit = 1
                     break
                 self.drive(degrees=10, speed=10)
             if not hit:
-                for _ in range(8):
-                    if self.pressed():
-                        hit = 2
-                        break
-                    self.drive(degrees=2, speed=6)
-            if not hit:
-                for _ in range(10):
+                for _ in range(18):
                     if self.pressed():
                         hit = 1
                         break
                     self.drive(degrees=2, speed=6)
-            if not hit and self.pressed():
-                hit = 1
-            if hit == 1:
-                self.wait(0.08)
-                if not self.pressed():
-                    hit = 2
-            if hit == 2:
-                self.show("Check bumper")
-            elif hit == 1:
+            if hit or self.pressed():
                 self.drive(degrees=24, speed=-10)
                 blocked = self.pressed()
                 self.wait(0.15)
@@ -503,6 +489,26 @@ class BallStaircase(Mechanism):
         self.motor(STAIR_PORTS["crank"], degrees=45, speed=7)
 
 
+class Ev3RamCoinPusher(Mechanism):
+    """Check the touch input with the drive stopped."""
+
+    @command
+    def signal_switch(self):
+        self.led("green")
+        self.wait(0.15)
+        self.led("off")
+
+
+class Ev3RamTableTennis(Mechanism):
+    """Check the touch input with the drive stopped."""
+
+    @command
+    def signal_switch(self):
+        self.led("green")
+        self.wait(0.15)
+        self.led("off")
+
+
 BUILDERS = {
     "paper-scanner": Model(45544, "Paper scanner", Mechanism, "paper-scanner", {"1": "touch", "2": "ultrasonic", "3": "color", "C": "large", "B": "large"}),
     "light-follower": Model(45544, "Light follower", Mechanism, "light-follower", {"1": "touch", "3": "color", "B": "large", "C": "large"}),
@@ -528,6 +534,8 @@ BUILDERS = {
                               {"B": "large", "C": "large", "2": "ultrasonic", "3": "gyro"}, roles=CHAIR_PORTS),
     "spirograph": Model(45544, "Spirograph", Spirograph, "spirograph",
                         {"A": "large", "D": "large", "C": "medium"}, roles=SPIRO_PORTS),
+    "ev3ram-coin-pusher": Model(31313, "Coin Pusher", Ev3RamCoinPusher, "ev3ram-coin-pusher", {"D": "medium", "1": "color", "2": "touch"}),
+    "ev3ram-table-tennis": Model(31313, "Table Tennis Robot 1.0", Ev3RamTableTennis, "ev3ram-table-tennis", {"A": "large", "B": "medium", "D": "large", "1": "touch", "4": "infrared"}),
     "ev3ram-candy-machine": Model(31313, "EV3 Candy Machine", CandyMachine,
                                   "ev3ram-candy-machine", {"D": "large", "1": "touch", "4": "color"},
                                   roles=CANDY_PORTS),

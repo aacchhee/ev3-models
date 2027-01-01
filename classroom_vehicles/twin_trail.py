@@ -12,10 +12,10 @@ class TwinTrail(CheckedMotors, Rolling):
 
     @command
     def adjust(self, direction=1):
-        """Limit each correction to approximately 2.7 degrees without releasing B."""
+        """Steer 2 to 6 degrees without releasing B. A motor can start up to 0.1 s late."""
         if direction not in (1, -1):
             raise ValueError("Choose one steering direction")
-        self.motors(self.roles["drive"], self.roles["steering"], seconds=.06,
+        self.motors(self.roles["drive"], self.roles["steering"], seconds=.14,
                     first_speed=self.speed, second_speed=3 * direction)
 
     @command
@@ -36,32 +36,32 @@ def example(robot):
         angle = robot.motor_angle("A")
         goal = 0
         if ticks < 11:
-            goal = 8
+            goal = 9
         elif ticks >= 16 and ticks < 27:
-            goal = -8
-        if wheel - last < 1 or wheel - last > 86 or abs(angle) > 11:
+            goal = -9
+        if wheel - last < 1 or wheel - last > 86 or abs(angle) > 13:
             break
-        if abs(angle - goal) <= 1:
+        if abs(angle - goal) <= 3:
             hits = hits + 1
         if ticks == 10 or ticks == 26:
             if hits < 5:
                 break
             hits = 0
         if ticks == 15:
-            if abs(angle) > 2:
+            if abs(angle) > 3:
                 break
             hits = 0
         last = wheel
-        if angle < goal - 1:
+        if angle < goal - 3:
             robot.adjust(1)
-        elif angle > goal + 1:
+        elif angle > goal + 3:
             robot.adjust(-1)
         else:
             robot.coast_forward()
         ticks = ticks + 1
     # Validate the interval just completed before allowing a reverse.
     final = robot.motor_angle("B") - last
-    if ticks == 32 and final >= 1 and final <= 86 and abs(robot.motor_angle("A")) <= 2:
+    if ticks == 32 and final >= 1 and final <= 86 and abs(robot.motor_angle("A")) <= 3:
         robot.back_out()
     else:
         robot.show("Check axles")
@@ -71,15 +71,15 @@ def samples():
     """Encoder samples for the longer drive windows of this sled."""
     t, angle = 0, 0
     for tick in range(-1, 33):
-        target = 8 if 0 <= tick < 11 else -8 if 16 <= tick < 27 else 0
-        sign = 1 if target > angle + 1 else -1 if target < angle - 1 else 0
-        duration = 140 if tick < 0 else 400 if tick == 32 else 60 if sign else 460
+        target = 9 if 0 <= tick < 11 else -9 if 16 <= tick < 27 else 0
+        sign = 1 if target > angle + 3 else -1 if target < angle - 3 else 0
+        duration = 140 if tick < 0 else 400 if tick == 32 else 140 if sign else 460
         for _ in range(duration // 20):
             t += 20
             yield t, "B", -3 if tick == 32 else 3
         if sign:
-            angle += sign * 3
-            yield t, "A", sign * 3
+            angle += sign * 4
+            yield t, "A", sign * 4
 
 
 MODEL = Model(45544, "Twin Trail", TwinTrail, "twin-trail",

@@ -567,6 +567,13 @@ desert-walker:
     - ["Core Set 45544", "Grunnsett 45544", "Базовый набор 45544", "Basis-Set 45544"]
   cables:
     - ["Coloured lines show black cables. Leave earlier cables plugged in, even where a drawing leaves them out.", "Fargede linjer viser svarte kabler. La kablene du har koblet til før, stå i, også når tegningen ikke viser dem.", "Цветные линии показывают чёрные кабели. Не отключайте уже подключённые кабели, даже если их нет на рисунке.", "Farbige Linien zeigen schwarze Kabel. Lass schon angeschlossene Kabel stecken, auch wenn eine Zeichnung sie weglässt."]
+ev3ram-coin-pusher:
+  base:
+    - ["31313", "31313", "31313", "31313"]
+  cables:
+    - ["35 cm → D, 35 cm → 1, 50 cm → 2", "35 cm → D, 35 cm → 1, 50 cm → 2", "35 cm → D, 35 cm → 1, 50 cm → 2", "35 cm → D, 35 cm → 1, 50 cm → 2"]
+  details:
+    - ["For the game: paper, tape, a tray and five white card disks, 15 mm across and 3 mm thick, one with a coloured edge. An adult cuts them. Never use money.", "Til spillet: papir, teip, et brett og fem hvite pappbrikker, 15 mm brede og 3 mm tykke, én med farget kant. En voksen skjærer dem ut. Bruk aldri penger.", "Для игры: бумага, лента, лоток и пять белых картонных дисков диаметром 15 мм и толщиной 3 мм, у одного цветной край. Вырезает взрослый. Настоящие деньги не используйте.", "Für das Spiel: Papier, Klebeband, eine Schale und fünf weiße Pappscheiben, 15 mm breit und 3 mm dick, eine mit farbigem Rand. Ein Erwachsener schneidet sie aus. Nie Geld verwenden."]
 ev3ram-never-ending-game:
   base:
     - ["31313", "31313", "31313", "31313"]
@@ -586,6 +593,13 @@ ev3ram-radar:
   details:
     - ["Fit the rechargeable battery first. Six AA batteries also fit.", "Sett først i det oppladbare batteriet. Det er også plass til seks AA-batterier.", "Сначала установите аккумулятор. Подойдут и шесть батареек AA.", "Setze zuerst den Akku ein. Sechs AA-Batterien passen auch."]
     - ["The original from the Home Set has side panels. This version uses only the Core Set and has none.", "Originalen fra Home-settet har sidepaneler. Denne versjonen bruker bare Grunnsettet og har ingen.", "У оригинала из домашнего набора есть боковые панели. Эта версия собирается только из базового набора, и панелей в ней нет.", "Das Original aus dem Home-Set hat Seitenverkleidungen. Diese Version braucht nur das Basis-Set und hat keine."]
+ev3ram-table-tennis:
+  base:
+    - ["31313", "31313", "31313", "31313"]
+  cables:
+    - ["35 cm → A, 25 cm → B, 35 cm → D, 25 cm → 1, 50 cm → 4", "35 cm → A, 25 cm → B, 35 cm → D, 25 cm → 1, 50 cm → 4", "35 cm → A, 25 cm → B, 35 cm → D, 25 cm → 1, 50 cm → 4", "35 cm → A, 25 cm → B, 35 cm → D, 25 cm → 1, 50 cm → 4"]
+  details:
+    - ["For the game: one 40 mm ball, 1 mm card, tape, a board, blocks, straps, a padded box with a lid and a stiff clear hood, 540 × 260 × 420 mm inside. An adult prepares them. Projects says how.", "Til spillet: én ball på 40 mm, kartong på 1 mm, teip, en plate, klosser, stropper, en polstret kasse med lokk og et stivt gjennomsiktig deksel, 540 × 260 × 420 mm innvendig. En voksen gjør alt klart. Se Prosjekter.", "Для игры: один мяч 40 мм, картон 1 мм, лента, доска, бруски, ремни, мягкая внутри коробка с крышкой и жёсткий прозрачный кожух, внутри 540 × 260 × 420 мм. Всё готовит взрослый, см. «Проекты».", "Für das Spiel: ein Ball von 40 mm, 1 mm Karton, Klebeband, ein Brett, Klötze, Gurte, ein gepolsterter Kasten mit Deckel und eine steife klare Haube, innen 540 × 260 × 420 mm. Ein Erwachsener bereitet alles vor, siehe Projekte."]
 geared-mantis:
   base:
     - ["Core Set 45544", "Grunnsett 45544", "Базовый набор 45544", "Basis-Set 45544"]

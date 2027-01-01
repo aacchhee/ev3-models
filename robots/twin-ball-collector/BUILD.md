@@ -10,7 +10,7 @@
 
 [Fllcasts](https://www.fllcasts.com/materials/159-wro-better-robot-for-collecting-ping-pong-balls) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [LDraw](../../ldraw/AUTHORS.md) · [Credits](../../cad/machines/geometry/models/fll-159/CREDITS.md)
 
-🔴 **EN** · We still need to verify all the steps in this version.
+🟡 **EN** · Our instructions are complete and passed all checks and independent reviews. Nobody has built this version from them yet.
 
 **What it can do**
 
@@ -40,7 +40,7 @@ For simulation choose Model files and Open code in Brick Studio. Start with coll
 
 Check the open angle and two balls. Confirm two inside. At Both held? after reversing look behind the red feet. Tap Centre only if both balls stayed there. Next check both at the rear beam. The EV3 cannot count. Hold Left for a missing ball. Reset by hand with power off.
 
-🔴 **NB** · Vi må fortsatt kontrollere alle trinnene i denne versjonen.
+🟡 **NB** · Veiledningen vår er komplett og har bestått alle kontroller og uavhengige gjennomganger. Ingen har bygd denne versjonen etter den ennå.
 
 **Dette kan den**
 
@@ -70,7 +70,7 @@ For simulering velg Modellfiler og Åpne kode i Brick Studio. Begynn med collect
 
 Sjekk åpningsvinkelen og to baller. Bekreft to inne. Ved «Both held?» etter rygging ser du bak de røde føttene. Trykk på midten bare hvis begge ble der. Sjekk så begge ved bakbjelken. EV3 kan ikke telle. Hold venstre knapp inne hvis en mangler. Slå av og still tilbake for hånd.
 
-🔴 **RU** · Проверка всех шагов этой версии ещё не завершена.
+🟡 **RU** · Наша инструкция полная и прошла все проверки, включая независимую. По ней ещё никто не собирал эту версию.
 
 **Что умеет робот**
 
@@ -100,7 +100,7 @@ Sjekk åpningsvinkelen og to baller. Bekreft to inne. Ved «Both held?» etter r
 
 Проверьте угол открытия и два мяча. Подтвердите, что оба внутри. На «Both held?» после заднего хода посмотрите за красные лапки. Нажмите среднюю кнопку, только если там остались оба мяча. Затем проверьте оба у задней балки. EV3 не умеет считать. Если мяча нет, держите левую кнопку. Выключите питание и верните всё вручную.
 
-🔴 **DE** · Die Prüfung aller Schritte dieser Version ist noch nicht abgeschlossen.
+🟡 **DE** · Unsere Anleitung ist vollständig und hat alle Prüfungen einschließlich der unabhängigen Begutachtung bestanden. Noch hat niemand diese Version danach gebaut.
 
 **Das kann er**
 

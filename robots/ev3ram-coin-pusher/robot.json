@@ -1,0 +1,9 @@
+{
+ "name": "Coin Pusher",
+ "guide": "illustrated",
+ "model": "cad/licensed/geometry/models/ev3ram-coin-pusher/model.ldr",
+ "api": [
+  "ev3ram-coin-pusher"
+ ],
+ "boxedGuide": true
+}

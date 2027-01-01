@@ -7,11 +7,13 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [BALANC3R](robots/balanc3r) | Original guide only | [LDraw](cad/projects/geometry/models/balanc3r/model.ldr) |
 | [Ball Caster Rover](robots/ball-caster-rover) | Work in progress | [LDraw](cad/rovers/geometry/models/fll-370/model.ldr) |
 | [Ball Ramp Carrier](robots/ball-ramp-carrier) | Work in progress | [LDraw](cad/machines/geometry/models/fll-17/model.ldr) |
+| [Ball Staircase](robots/ball-staircase) | Illustrated | [LDraw](robots/ball-staircase/cad/model.ldr) |
 | [Bevel-wing Bird](robots/bevel-wing-bird) | Work in progress | [LDraw](cad/animals/geometry/models/fll-646/model.ldr) |
 | [BOBB3E](robots/bobb3e) | Illustrated | [LDraw](cad/bonus/geometry/models/bobb3e/model.ldr) |
 | [Braill3 Mk2](robots/jander-braill3-mk2) | Candidate | [LDraw](cad/licensed/geometry/models/jander-braill3-mk2/model.ldr) |
 | [Chebyshev Walker](robots/chebyshev-walker) | Illustrated | [LDraw](robots/chebyshev-walker/cad/model.ldr) |
 | [Chebyshev Wheelchair](robots/chebyshev-wheelchair) | Illustrated | [LDraw](robots/chebyshev-wheelchair/cad/model.ldr) |
+| [Coin Pusher](robots/ev3ram-coin-pusher) | Illustrated | [LDraw](cad/licensed/geometry/models/ev3ram-coin-pusher/model.ldr) |
 | [Color Sorter](robots/color-sorter) | Illustrated | [LDraw](cad/rovers/geometry/models/color-sorter/model.ldr) |
 | [Compact Bot](robots/compact-bot) | Illustrated | [LDraw](cad/lessons/geometry/models/compact-bot/model.ldr) |
 | [Compact Maze Rover](robots/compact-maze-rover) | Work in progress | [LDraw](cad/vehicles/geometry/models/fll-393/model.ldr) |
@@ -111,6 +113,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Sorting carousel](robots/sorting-carousel) | Illustrated | [LDraw](cad/variants/sorting-carousel/models/sorting-carousel/model.ldr) |
 | [SPIK3R](robots/spik3r) | Illustrated | [LDraw](cad/bonus/geometry/models/spik3r/model.ldr) |
 | [Spirograph](robots/spirograph) | Illustrated | [LDraw](robots/spirograph/cad/model.ldr) |
+| [Table Tennis Robot 1.0](robots/ev3ram-table-tennis) | Illustrated | [LDraw](cad/licensed/geometry/models/ev3ram-table-tennis/model.ldr) |
 | [Three Arm](robots/three-arm) | Work in progress | [LDraw](cad/chassis/geometry/models/fll-625/model.ldr) |
 | [Three-axis Grabber](robots/three-axis-grabber) | Illustrated | [LDraw](cad/animals/geometry/models/fll-715/model.ldr) |
 | [Three-finger Collector](robots/three-finger-collector) | Work in progress | [LDraw](cad/vehicles/geometry/models/fll-429/model.ldr) |

@@ -75,10 +75,12 @@ ev3ram-clock-2: home-plus
 ev3ram-rudolph: home-plus
 flipper-sumo-core: core
 desert-walker: core
+ev3ram-coin-pusher: home
 ev3ram-never-ending-game: home
 ev3ram-never-ending-game-core: core
 ev3ram-radar: core
 chebyshev-walker: two
+ev3ram-table-tennis: home
 geared-mantis: core
 low-tower-crane: core
 one-motor-rover: core

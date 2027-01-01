@@ -10,7 +10,7 @@
 
 [Fllcasts](https://www.fllcasts.com/materials/642-skid00-the-lego-mindstorms-ev3-snowmobile-robot) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [LDraw](../../ldraw/AUTHORS.md) · [Credits](../../cad/chassis/geometry/models/fll-642/CREDITS.md)
 
-🔴 **EN** · We still need to verify all the steps in this version.
+🟡 **EN** · Our instructions are complete and passed all checks and independent reviews. Nobody has built this version from them yet.
 
 **What it can do**
 
@@ -30,7 +30,7 @@ Centre the skis before every run. Follow PYTHON.md to build and load TwinTrail.r
 
 Watch for two opposite bends and a short reverse. If you see Check axles, switch off. Check the tracks, steering and plugs before trying again.
 
-🔴 **NB** · Vi må fortsatt kontrollere alle trinnene i denne versjonen.
+🟡 **NB** · Veiledningen vår er komplett og har bestått alle kontroller og uavhengige gjennomganger. Ingen har bygd denne versjonen etter den ennå.
 
 **Dette kan den**
 
@@ -50,7 +50,7 @@ Rett opp skiene før hver tur. Følg PYTHON.md for å lage og laste inn TwinTrai
 
 Se etter to motsatte svinger og en kort rygging. Slå av ved Check axles. Sjekk belter, styring og plugger før neste forsøk.
 
-🔴 **RU** · Проверка всех шагов этой версии ещё не завершена.
+🟡 **RU** · Наша инструкция полная и прошла все проверки, включая независимую. По ней ещё никто не собирал эту версию.
 
 **Что умеет робот**
 
@@ -70,7 +70,7 @@ Se etter to motsatte svinger og en kort rygging. Slå av ved Check axles. Sjekk 
 
 Следите за поворотами в обе стороны и коротким задним ходом. При Check axles выключите питание. Проверьте гусеницы, руль и штекеры перед повтором.
 
-🔴 **DE** · Die Prüfung aller Schritte dieser Version ist noch nicht abgeschlossen.
+🟡 **DE** · Unsere Anleitung ist vollständig und hat alle Prüfungen einschließlich der unabhängigen Begutachtung bestanden. Noch hat niemand diese Version danach gebaut.
 
 **Das kann er**
 

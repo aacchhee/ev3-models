@@ -298,7 +298,7 @@ Guide redesign and drawings by Andrey Chesnokov
 
 1. Lower one black beam at a time from above. Advance both axles after each beam.
 2. Push through the left rail. Leave one hole width at each end.
-3. Keep the rails level until 87.
+3. Keep the rails level until 93.
 
 ## 30 / 133
 

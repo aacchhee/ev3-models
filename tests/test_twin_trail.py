@@ -18,7 +18,7 @@ class TwinTrailTest(unittest.TestCase):
         for j, move in enumerate(moves):
             self.assertEqual(move[7], 1)
             if move[2] == 1:
-                self.assertEqual(moves[j-1][2:6], (2, 16, 0, 60))
+                self.assertEqual(moves[j-1][2:6], (2, 16, 0, 140))
                 self.assertEqual(abs(move[3]), 3)
 
     def test_swap_and_reversed_b_stop_before_steering(self):
