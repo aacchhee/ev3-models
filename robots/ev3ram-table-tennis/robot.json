@@ -1,0 +1,9 @@
+{
+ "name": "Table Tennis Robot 1.0",
+ "guide": "illustrated",
+ "model": "cad/licensed/geometry/models/ev3ram-table-tennis/model.ldr",
+ "api": [
+  "ev3ram-table-tennis"
+ ],
+ "boxedGuide": true
+}

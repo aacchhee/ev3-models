@@ -1,0 +1,3530 @@
+{
+ "name": "Table Tennis Robot 1.0",
+ "designer": "EV3 Robots and More",
+ "kit": 31313,
+ "lesson": "ev3ram-table-tennis",
+ "ports": {
+  "A": "large",
+  "B": "medium",
+  "D": "large",
+  "1": "touch",
+  "4": "infrared"
+ },
+ "optional": "",
+ "boxed": true,
+ "credit": [
+  "© 2014-2020 EV3 robots and more · EV3 Robots and More · Redrawn by Brick Studio. New feet, outlet, build order and wiring. · LDraw.org CC BY 2.0 / 4.0 · CC BY-NC-SA 4.0",
+  "© 2014-2020 EV3 robots and more · EV3 Robots and More · Tegnet på nytt av Brick Studio. Nye føtter, utløp, byggetrinn og kabelføring. · LDraw.org CC BY 2.0 / 4.0 · CC BY-NC-SA 4.0",
+  "© 2014-2020 EV3 robots and more · EV3 Robots and More · Перерисовано Brick Studio. Изменены опоры, выход, порядок сборки и проводка. · LDraw.org CC BY 2.0 / 4.0 · CC BY-NC-SA 4.0",
+  "© 2014-2020 EV3 robots and more · EV3 Robots and More · Neu gezeichnet von Brick Studio. Neue Füße, neuer Auslass, geänderte Bauschritte und Kabelführung. · LDraw.org CC BY 2.0 / 4.0 · CC BY-NC-SA 4.0"
+ ],
+ "use": [
+  [
+   "Home 31313. Never aim at a face. Unplug all motors for assembly. Use one 40 mm ball, 1 mm card, tape, board, blocks, straps and a closed padded box. Play needs an adult and a clear guard. Fit the battery pack first or six AA cells. Short game with 292 pieces and five leads. Skip 185–188 and 253–329 together. Ignore the empty tower in later pictures. Keep both supports, straps, closed box and guard.",
+   "Home 31313. Sikt aldri mot ansiktet. Koble fra motorene under bygging. Bruk én ball på 40 mm, kartong på 1 mm, teip, plate, klosser, stropper og en lukket polstret kasse. Spillet krever en voksen og gjennomsiktig deksel. Sett inn batteripakken først eller seks AA-batterier. Kort spill med 292 deler og fem kabler. Hopp over både 185–188 og 253–329. Se bort fra det tomme tårnet på senere bilder. Behold begge støttene, stroppene, den lukkede kassen og vernet.",
+   "Home 31313. Никогда не цельтесь в лицо. При сборке отключите моторы. Нужны мяч 40 мм, картон 1 мм, скотч, доска, бруски, ремни и закрытый ящик с мягкой обивкой. Играйте со взрослым под прозрачным кожухом. Сначала установите аккумулятор или шесть AA. Короткий вариант игры, 292 детали и пять кабелей. Пропустите оба участка, 185–188 и 253–329. Не обращайте внимания на пустую башню на следующих рисунках. Сохраните обе опоры, ремни, закрытый ящик и кожух.",
+   "Home 31313. Nie auf ein Gesicht zielen. Motoren beim Bau abstecken. Nimm einen Ball von 40 mm, Karton von 1 mm, Klebeband, Brett, Klötze, Gurte und einen geschlossenen gepolsterten Kasten. Spiele nur mit einem Erwachsenen und klarer Schutzhaube. Zuerst Akku oder sechs AA einsetzen. Kurzversion mit 292 Teilen und fünf Kabeln. Überspringt 185–188 und 253–329 zusammen. Lasst den leeren Turm auf späteren Bildern außer Acht. Beide Stützen, Gurte, geschlossene Kiste und Haube bleiben."
+  ],
+  [
+   "Before 176 make a U from stiff card. Front 22 × 16 mm. Two 16 mm high sides reach 94.7 mm back from the front face, 16 mm apart inside. Centre over the gear. Tape each side to the front of one black upright from 167 and 169. The grey frames stay clear. Check the gear turns freely. Tape a 76 × 18 mm strip on top and one below, starting behind the pad. Leave the rear open.",
+   "Før 176 lag en U av stiv kartong. Front 22 × 16 mm. To sider, 16 mm høye, går 94,7 mm bakover fra frontflaten. Fri bredde 16 mm. Sentrer over tannhjulet. Teip hver side foran på ett svart loddrett stag fra 167 og 169. La de grå rammene være fri. Sjekk at tannhjulet går fritt. Teip en remse på 76 × 18 mm over og en under, fra baksiden av puten. La det stå åpent bak.",
+   "До шага 176 сделайте П-образную деталь из жёсткого картона. Перед 22 × 16 мм. Бока высотой 16 мм идут на 94,7 мм назад от передней плоскости. Просвет 16 мм. Выставьте по центру шестерни. Закрепите каждый бок скотчем спереди на одной из чёрных стоек из 167 и 169. Серые рамы оставьте свободными. Проверьте вращение шестерни. Сверху и снизу приклейте по полоске 76 × 18 мм от накладки назад. Сзади оставьте открытым.",
+   "Baue vor 176 ein U aus steifem Karton. Front 22 × 16 mm. Zwei 16 mm hohe Seiten reichen ab Vorderfläche 94,7 mm zurück. Innenabstand 16 mm. Mittig über das Zahnrad setzen. Klebe jede Seite vorn an eine schwarze Stütze aus 167 und 169. Lass die grauen Rahmen frei. Prüfe den freien Lauf des Zahnrads. Klebe oben und unten je einen 76 × 18 mm Streifen direkt hinter die Platte. Hinten offen lassen."
+  ],
+  [
+   "Power off. Centre B. Keep D as in step 120. Mark the pad fully back. Match the box to the head slope. Shim both rails. Cut a 32 × 28 mm slot 5 mm behind the mark. Set a 42 × 50 × 89 mm block on the bare floor. Centre it under the pad. Leave 19 mm each side. Mark both sides. Tape the two lower sides to the bare floor. Keep the well clear. Tape the shelf flat on it, 2 mm behind and 20 mm below the pad centre. Fold up 20 mm sides for 48 mm inside. Use a box 88 mm wide inside. Latch the lid at least 45 mm above pad centre. Line the sides, floor and end beyond the lip with 10 mm pads. Leave at least 68 mm across. Leave 100 mm ahead and 80 mm below clear.",
+   "Slå av. Sentrer B. La D stå som i trinn 120. Merk platen helt bak. Vipp kassen som hodet. Bygg under begge skinnene. Skjær en åpning på 32 × 28 mm 5 mm bak merket. Sett en kloss på 42 × 50 × 89 mm på bar bunn. Sentrer klossen under platen med 19 mm på hver side. Merk begge sider. Teip begge langsidene nederst til den bare bunnen. Hold fangrommet fritt. Teip hyllen flatt på den, 2 mm bak og 20 mm under midten av platen. Brett opp 20 mm kanter med 48 mm mellom. Bruk en kasse med 88 mm innvendig bredde. Lås lokket minst 45 mm over midten av platen. Legg 10 mm polstring langs sidene, på bunnen og på endeveggen etter kanten. La minst 68 mm være fri i bredden. La 100 mm fremover og 80 mm ned være fri.",
+   "Выключите питание. Выровняйте B. Оставьте D как в шаге 120. Отметьте крайнее заднее положение площадки. Наклоните ящик как головку. Подоприте обе рейки. На 5 мм позади отметки вырежьте окно 32 × 28 мм. На голое дно поставьте брусок 42 × 50 × 89 мм. Поставьте брусок по центру под площадкой. Оставьте по 19 мм с боков. Отметьте края. Приклейте низ обеих боковых сторон лентой ко дну. Не закройте лунку. Приклейте полку плашмя, на 2 мм позади и на 20 мм ниже центра площадки. Загните борта высотой 20 мм. Между ними 48 мм. Ширина ящика внутри 88 мм. Закрепите крышку не ниже 45 мм над центром площадки. За краем полки покройте стенки и дно мягким слоем 10 мм. Оставьте по ширине не менее 68 мм. Оставьте свободными 100 мм вперёд и 80 мм вниз.",
+   "Strom aus. B mittig, D wie in Schritt 120. Markiere die Platte ganz hinten. Neige den Kasten wie den Kopf. Unterlege beide Schienen. Schneide 5 mm hinter der Marke eine Öffnung von 32 × 28 mm aus. Stelle einen Block von 42 × 50 × 89 mm auf den blanken Boden. Stelle den Block mittig unter die Platte. Lass auf jeder Seite 19 mm frei. Markiere beide Seiten. Klebe sie unten am blanken Boden fest. Halte die Mulde frei. Klebe die Ablage flach darauf, 2 mm hinter und 20 mm unter der Plattenmitte. Falte 20 mm hohe Ränder mit 48 mm Abstand. Nimm einen innen 88 mm breiten Kasten. Verriegle den Deckel mindestens 45 mm über der Plattenmitte. Polstere Seiten, Boden und Stirnwand hinter der Kante mit 10 mm. Lass mindestens 68 mm Breite frei. Lass 100 mm nach vorn und 80 mm nach unten frei."
+  ],
+  [
+   "Keep motors unplugged. Turn A slowly by hand, empty. Require 2 mm air all round the slot, 31 mm travel and return to the mark. Stop for any rub or rock. At rest lift the whole lid. Set one ball against the pad. Latch the lid. Turn once. Check the catch. Take the ball out. Turn the seam and repeat. After any shift, refit empty. Never aim at a face.",
+   "Hold motorene frakoblet. Drei A sakte for hånd uten ball. Krev 2 mm klaring rundt åpningen, 31 mm vandring og retur til merket. Stopp ved gnissing eller vipping. Løft hele lokket når alt står stille. Legg én ball mot platen. Lås lokket. Drei én runde. Sjekk fangsten. Ta ut ballen. Vri sømmen og gjenta. Juster på nytt uten ball hvis noe flytter seg. Sikt aldri mot ansiktet.",
+   "Моторы отключены. Медленно проверните A рукой без мяча. Нужны зазор 2 мм по всему окну, ход 31 мм и возврат к метке. Остановитесь при трении или качании. После остановки снимите крышку целиком. Положите один мяч вплотную к площадке. Закройте защёлку. Сделайте оборот. Проверьте улов. Выньте мяч, поверните шов и повторите. После любого сдвига настройте заново без мяча. Никогда не цельтесь в лицо.",
+   "Motoren abgesteckt lassen. Drehe A leer langsam von Hand. Prüfe 2 mm Luft rund um den Schlitz, 31 mm Hub und Rückkehr zur Marke. Bei Reiben oder Wackeln anhalten. Nimm im Stillstand den ganzen Deckel ab. Lege einen Ball an die Platte. Verriegle den Deckel. Drehe einmal. Prüfe den Fang. Nimm den Ball heraus. Drehe die Naht und wiederhole den Versuch. Nach jeder Verschiebung leer neu ausrichten. Nie auf ein Gesicht zielen."
+  ],
+  [
+   "In Model files below, choose single.py and Open code. After both hand catches an adult takes switch 1 outside. Try the rigid clear hood over the rest. Inside at least 540 × 260 × 420 mm. Leave B and D unplugged. Keep the lead free. Lift off the hood for connection. With power off connect 1, 4 and A. First test empty. Check that releasing 1 stops A. Stop if anything shifts or binds.",
+   "Velg single.py i Modellfiler nederst og Åpne kode. Etter to fangster for hånd tar en voksen bryter 1 ut. Prøv det stive gjennomsiktige dekselet over resten. Minst 540 × 260 × 420 mm innvendig. La B og D være frakoblet. Hold kabelen fri. Løft av dekselet før tilkobling. Koble til 1, 4 og A med strømmen av. Prøv først uten ball. Sjekk at A stopper når du slipper 1. Stopp ved forskyvning eller motstand.",
+   "Внизу в файлах модели выберите single.py и «Открыть код». После двух ручных проб взрослый выводит кнопку 1 наружу. Примерьте жёсткий прозрачный кожух поверх остального механизма. Внутри не менее 540 × 260 × 420 мм. B и D отключены. Не зажмите провод. Перед подключением снимите кожух. При выключенном питании подключите 1, 4 и A. Сначала без мяча проверьте остановку A при отпускании 1. При сдвиге или заедании остановитесь.",
+   "Wähle unten unter Modelldateien single.py und Code öffnen. Nach zwei Fängen von Hand legt ein Erwachsener Taster 1 nach außen. Setze die feste klare Haube zur Probe über den Rest. Innen mindestens 540 × 260 × 420 mm. B und D bleiben abgesteckt. Kabel frei lassen. Nimm die Haube zum Anschließen ab. Bei ausgeschaltetem Gerät 1, 4 und A anschließen. Erst leer prüfen, ob A beim Loslassen von 1 anhält. Bei Verschiebung oder Klemmen stoppen."
+  ],
+  [
+   "Release Centre at startup. At Tap Centre press and release it again. The adult has 10 s in total. Keep 1 free. A missed or stuck key ends in red. Channel 1 can cancel only after the 2.2 s wait. Secure the hood to the board. Wait about 2.2 s for Close guard. Only then, within 44 s, tap 1 for 0.2 s. Wait for green and Hold 1. Within 14 s hold 1 until orange. Release to stop. Never rely on the remote. Wait for the program to end and all motion to stop before uncovering. Check between pulses only. Keep 1 released to stop. Short signals can be missed.",
+   "Slipp midtknappen ved start. Ved Tap Centre trykk og slipp den på nytt. Den voksne har 10 s i alt. La 1 være fri. Manglende trykk eller fast knapp gir rødt. Kanal 1 kan først avbryte etter 2,2 s. Fest dekselet til platen. Vent ca. 2,2 s til du ser Close guard. Først da, innen 44 s, trykk på 1 i 0,2 s. Vent på grønt og Hold 1. Innen 14 s holder du 1 til oransje. Slipp for å stoppe. Ikke stol på fjernkontrollen. Vent til programmet er ferdig og alt står stille før du åpner. Kontroll bare mellom pulsene. Hold 1 sluppet for å stoppe. Korte signaler kan overses.",
+   "При запуске отпустите центральную кнопку. При Tap Centre нажмите и отпустите её заново. У взрослого есть всего 10 с. Не трогайте 1. Без нажатия или при зажатой кнопке загорится красный. Канал 1 отменяет ход только после паузы 2,2 с. Закрепите кожух на доске. Дождитесь надписи Close guard через 2,2 с. Только после этого в течение 44 с нажмите 1 на 0,2 с. Ждите зелёный свет и надпись Hold 1. В течение 14 с зажмите 1 до оранжевого. Отпустите для остановки. Не полагайтесь на пульт. До снятия кожуха дождитесь конца программы и полной остановки. Проверка только между импульсами. Для остановки отпустите 1 и не нажимайте снова. Короткие сигналы можно пропустить.",
+   "Lass die Mitteltaste beim Start los. Drücke sie bei Tap Centre erneut und lass sie los. Der Erwachsene hat insgesamt 10 s. Lass 1 frei. Fehlt der Druck oder klemmt die Taste, leuchtet Rot. Kanal 1 kann erst nach 2,2 s abbrechen. Befestige die Haube am Brett. Warte etwa 2,2 s auf Close guard. Erst dann innerhalb von 44 s Taster 1 für 0,2 s drücken. Warte auf Grün und Hold 1. Halte innerhalb von 14 s die 1 bis Orange. Zum Stoppen loslassen. Verlass dich nie auf die Fernbedienung. Erst nach Programmende und Stillstand die Haube abnehmen. Abfrage nur zwischen den Impulsen. Halte 1 zum Stoppen losgelassen. Kurze Signale können unbemerkt bleiben."
+  ],
+  [
+   "On red or orange release 1. Wait outside until the program ends and all movement stops. Only the adult removes the hood to reach the controls. Switch off and unplug A before touching the head, opening the box or loading. Adult resets with power off and A unplugged. Return to the mark. Load one ball through the lid. Latch it. Repeat the full setup each turn. One point for a ball in the well and the pad back on its mark. Turn the seam. Can you get two in a row? On red stop and check everything empty. Never aim at a face. Before each reload check the block marks. Refit if it moved.",
+   "Slipp 1 ved rødt eller oransje lys. Vent utenfor til programmet er ferdig og alt står stille. Bare en voksen tar av vernet for å nå knappene. Slå av og koble fra A før du tar på hodet, åpner kassen eller legger i en ball. En voksen slår av og kobler fra A. Gå tilbake til merket. Legg én ball inn gjennom lokket. Lås det. Gjenta hele oppsettet hver gang. Ett poeng for ball i bunnen og platen tilbake på merket. Snu sømmen. Klarer du to på rad? Ved rødt stopp og sjekk alt uten ball. Sikt aldri mot ansiktet. Sjekk merkene før hver ny ball. Fest klossen på nytt hvis den har flyttet seg.",
+   "При красном или оранжевом свете отпусти 1. Оставайся снаружи до конца программы и полной остановки. Только взрослый снимает кожух для доступа к кнопкам. Выключи питание и отсоедини A, прежде чем касаться головки, открывать коробку или загружать мяч. Взрослый выключает питание и отключает A. Верните площадку к метке. Положите один мяч через крышку. Закройте защёлку. Каждый раз повторяйте всю подготовку. Мяч внизу и площадка на метке дают одно очко. Поверните шов. Получится два подряд? При красном свете остановитесь и всё проверьте без мяча. Никогда не цельтесь в лицо. Перед каждой загрузкой проверьте отметки. Если брусок сдвинулся, закрепите его заново.",
+   "Lass 1 bei Rot oder Orange los. Warte draußen bis zum Programmende und Stillstand. Nur ein Erwachsener hebt die Haube für den Zugang zu den Tasten ab. Schalte aus und ziehe A ab, bevor du den Kopf berührst, die Kiste öffnest oder den Ball einlegst. Ein Erwachsener schaltet aus und steckt A ab. Zur Marke zurückdrehen. Einen Ball durch den Deckel einlegen. Deckel verriegeln. Vor jeder Runde alles neu einrichten. Ein Punkt für einen Ball unten und die Platte an der Marke. Drehe die Naht. Schaffst du zwei in Folge? Bei Rot stoppen und alles leer prüfen. Nie auf ein Gesicht zielen. Prüfe vor jedem Nachladen die Markierungen. Befestige den Block neu, wenn er sich bewegt hat."
+  ]
+ ],
+ "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "steps": [
+  {
+   "text": [
+    "Start with the small cross block. The outlet is the front. Left and right are as seen from behind.",
+    "Start med den lille kryssblokken. Utløpet er foran. Venstre og høyre er sett bakfra.",
+    "Начните с малого блока. Выход спереди. Левая и правая стороны даны при взгляде сзади.",
+    "Beginne mit dem kleinen Kreuzverbinder. Der Auslass ist vorn. Links und rechts gelten von hinten gesehen."
+   ],
+   "parts": "6536-4:1",
+   "chapter": [
+    "Pivot and base",
+    "Dreieledd og sokkel",
+    "Шарнир и основание",
+    "Drehpunkt und Sockel"
+   ]
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "6558-1:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "32140-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "32140-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the rear.\nHold the block between the two angles until step 7.",
+    "Sett inn bakfra.\nHold blokken mellom vinklene til trinn 7.",
+    "Установите сзади.\nДержите блок между угольниками до шага 7.",
+    "Von hinten einsetzen.\nHalte den Verbinder bis Schritt 7 zwischen den Winkeln."
+   ],
+   "parts": "42003-4:1"
+  },
+  {
+   "text": [
+    "Fit from the right.\nCentre the 5L axle across both angles.",
+    "Sett inn fra høyre.\nSentrer 5L-akselen i begge vinklene.",
+    "Установите справа.\nВыровняйте ось 5L по центру обоих угольников.",
+    "Von rechts einsetzen.\nZentriere die 5L-Achse in den beiden Winkeln."
+   ],
+   "parts": "32073-71:1",
+   "detail": 2
+  },
+  {
+   "text": [
+    "Fit from the left.\nCentre the 5L axle across both angles.",
+    "Sett inn fra venstre.\nSentrer 5L-akselen i begge vinklene.",
+    "Установите слева.\nВыровняйте ось 5L по центру обоих угольников.",
+    "Von links einsetzen.\nZentriere die 5L-Achse in den beiden Winkeln."
+   ],
+   "parts": "32073-71:1",
+   "detail": 2
+  },
+  {
+   "text": [
+    "Fit from above.\nRest the frame over the bracket. Support both until pinned.",
+    "Sett inn ovenfra.\nLegg rammen over holderen. Støtt begge til de er festet.",
+    "Установите сверху.\nУложите раму на держатель. Поддерживайте обе части до фиксации.",
+    "Von oben einsetzen.\nLege den Rahmen über die Halterung. Halte beide bis zum Verstiften fest."
+   ],
+   "parts": "64179-71:1"
+  },
+  {
+   "text": [
+    "Fit from below.\nHold B upright with its socket underneath. Keep the output centred.\nHold the frame, bracket and motor together until the first pins are seated.",
+    "Sett inn nedenfra.\nHold B loddrett med kontakten under. Sentrer utgangen.\nHold rammen, festet og motoren sammen til de første pinnene sitter.",
+    "Установите снизу.\nДержите B вертикально разъёмом вниз. Совместите ось по центру.\nДержите раму, опору и мотор вместе до установки первых штифтов.",
+    "Von unten einsetzen.\nHalte B aufrecht, Buchse unten. Richte den Abtrieb mittig aus.\nHalte Rahmen, Halter und Motor bis zum Sitz der ersten Stifte zusammen."
+   ],
+   "parts": "99455-71:1"
+  },
+  {
+   "text": [
+    "Fit from the left.\nRound end first, up to the bush.",
+    "Sett inn fra venstre.\nRund ende først, inn til hylsen.",
+    "Установите слева.\nКруглым концом вперёд, до втулки.",
+    "Von links einsetzen.\nRundes Ende zuerst bis zur Buchse einstecken."
+   ],
+   "parts": "32054-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.\nRound end first, up to the bush.",
+    "Sett inn fra høyre.\nRund ende først, inn til hylsen.",
+    "Установите справа.\nКруглым концом вперёд, до втулки.",
+    "Von rechts einsetzen.\nRundes Ende zuerst bis zur Buchse einstecken."
+   ],
+   "parts": "32054-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.\nRound end first. Leave the pin slightly out for the axle. The bush is part of the pin.\nThe depth picture shows the fit after 13.",
+    "Sett inn fra venstre.\nRund ende først. La pinnen stå litt ut for akslingen. Bøssingen er en del av pinnen.\nDybdebildet viser resultatet etter 13.",
+    "Установите слева.\nСначала круглый конец. Оставьте штифт чуть выдвинутым для оси. Втулка — часть штифта.\nГлубина показана после шага 13.",
+    "Von links einsetzen.\nRundes Ende zuerst. Lass den Stift für die Achse etwas vorstehen. Die Buchse gehört zum Stift.\nDie Tiefe gilt nach Schritt 13."
+   ],
+   "parts": "32054-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.\nInsert the 2L axle into the cross socket, then seat the pin. Leave 1L outside.",
+    "Sett inn fra venstre.\nSett 2L-akselen i krysshullet og trykk inn pinnen. La 1L stikke ut.",
+    "Установите слева.\nВставьте ось 2L в крестообразное гнездо и прижмите штифт. Оставьте снаружи 1L.",
+    "Von links einsetzen.\nStecke die 2L-Achse ins Kreuzloch und drücke den Stift fest. Lass 1L herausstehen."
+   ],
+   "parts": "32062-4:1",
+   "detail": 2
+  },
+  {
+   "text": [
+    "Fit from the right.\nRound end first. Leave the pin slightly out for the axle. The bush is part of the pin.\nThe depth picture shows the fit after 15.",
+    "Sett inn fra høyre.\nRund ende først. La pinnen stå litt ut for akslingen. Bøssingen er en del av pinnen.\nDybdebildet viser resultatet etter 15.",
+    "Установите справа.\nСначала круглый конец. Оставьте штифт чуть выдвинутым для оси. Втулка — часть штифта.\nГлубина показана после шага 15.",
+    "Von rechts einsetzen.\nRundes Ende zuerst. Lass den Stift für die Achse etwas vorstehen. Die Buchse gehört zum Stift.\nDie Tiefe gilt nach Schritt 15."
+   ],
+   "parts": "32054-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.\nInsert the 2L axle into the cross socket, then seat the pin. Leave 1L outside.",
+    "Sett inn fra høyre.\nSett 2L-akselen i krysshullet og trykk inn pinnen. La 1L stikke ut.",
+    "Установите справа.\nВставьте ось 2L в крестообразное гнездо и прижмите штифт. Оставьте снаружи 1L.",
+    "Von rechts einsetzen.\nStecke die 2L-Achse ins Kreuzloch und drücke den Stift fest. Lass 1L herausstehen."
+   ],
+   "parts": "32062-4:1",
+   "detail": 2
+  },
+  {
+   "text": [
+    "Fit from the left.\nRound end first, up to the bush.",
+    "Sett inn fra venstre.\nRund ende først, inn til hylsen.",
+    "Установите слева.\nКруглым концом вперёд, до втулки.",
+    "Von links einsetzen.\nRundes Ende zuerst bis zur Buchse einstecken."
+   ],
+   "parts": "32054-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.\nRound end first, up to the bush.",
+    "Sett inn fra høyre.\nRund ende først, inn til hylsen.",
+    "Установите справа.\nКруглым концом вперёд, до втулки.",
+    "Von rechts einsetzen.\nRundes Ende zuerst bis zur Buchse einstecken."
+   ],
+   "parts": "32054-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "41669-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "41669-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from below.",
+    "Sett inn nedenfra.",
+    "Установите снизу.",
+    "Von unten einsetzen."
+   ],
+   "parts": "43093-1:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from below.",
+    "Sett inn nedenfra.",
+    "Установите снизу.",
+    "Von unten einsetzen."
+   ],
+   "parts": "32184-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from below.",
+    "Sett inn nedenfra.",
+    "Установите снизу.",
+    "Von unten einsetzen."
+   ],
+   "parts": "2780-0:1"
+  },
+  {
+   "text": [
+    "Fit from below.",
+    "Sett inn nedenfra.",
+    "Установите снизу.",
+    "Von unten einsetzen."
+   ],
+   "parts": "2780-0:1"
+  },
+  {
+   "text": [
+    "Fit from below.",
+    "Sett inn nedenfra.",
+    "Установите снизу.",
+    "Von unten einsetzen."
+   ],
+   "parts": "6536-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from below.",
+    "Sett inn nedenfra.",
+    "Установите снизу.",
+    "Von unten einsetzen."
+   ],
+   "parts": "6536-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the front.",
+    "Sett inn forfra.",
+    "Установите спереди.",
+    "Von vorn einsetzen."
+   ],
+   "parts": "32062-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the front.",
+    "Sett inn forfra.",
+    "Установите спереди.",
+    "Von vorn einsetzen."
+   ],
+   "parts": "32062-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the rear.\nHold the block while fitting the pin in step 29.",
+    "Sett inn bakfra.\nHold blokken til pinnen er satt i i trinn 29.",
+    "Установите сзади.\nДержите блок до установки штифта на шаге 29.",
+    "Von hinten einsetzen.\nHalte den Verbinder zum Einsetzen des Stifts in Schritt 29 fest."
+   ],
+   "parts": "42003-4:1"
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "6558-1:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "32009-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "32073-71:1",
+   "detail": 2
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "32009-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.\nStart the 6L axle. Leave the inner tip free for the half bush.",
+    "Sett inn fra venstre.\nSett inn 6L-akselen. Hold den indre enden fri for halvhylsen.",
+    "Установите слева.\nВведите ось 6L. Внутренний конец нужен для полувтулки.",
+    "Von links einsetzen.\nSetze die 6L-Achse ein. Halte das innere Ende für die halbe Buchse frei."
+   ],
+   "parts": "3706-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.\nSlip the half bush onto the inner end.",
+    "Sett inn fra høyre.\nSkyv halvhylsen på den indre enden.",
+    "Установите справа.\nНаденьте полувтулку на внутренний конец.",
+    "Von rechts einsetzen.\nSchiebe die halbe Buchse auf das innere Ende."
+   ],
+   "parts": "32123-14:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.\nPush the axle into the joiner up to the centre stop.",
+    "Sett inn fra høyre.\nSkyv akselen inn i skjøten til midtstoppen.",
+    "Установите справа.\nВведите ось в соединитель до центрального упора.",
+    "Von rechts einsetzen.\nSchiebe die Achse bis zum mittleren Anschlag in den Verbinder."
+   ],
+   "parts": "59443-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the rear.\nHold the second half bush at the open end of the joiner.",
+    "Sett inn bakfra.\nHold den andre halvhylsen mot den åpne enden av skjøten.",
+    "Установите сзади.\nПрижмите вторую полувтулку к открытому торцу соединителя.",
+    "Von hinten einsetzen.\nHalte die zweite halbe Buchse an das offene Ende des Verbinders."
+   ],
+   "parts": "32123-14:1"
+  },
+  {
+   "text": [
+    "Fit from the right.\nGo through the half bush to the centre stop.",
+    "Sett inn fra høyre.\nFør akselen gjennom halvhylsen til midtstoppen.",
+    "Установите справа.\nПройдите через полувтулку до упора в центре.",
+    "Von rechts einsetzen.\nFühre die Achse durch die halbe Buchse bis zum mittleren Anschlag."
+   ],
+   "parts": "3706-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "32009-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.\nStart the 6L axle. Leave the inner tip free for the half bush.",
+    "Sett inn fra venstre.\nSett inn 6L-akselen. Hold den indre enden fri for halvhylsen.",
+    "Установите слева.\nВведите ось 6L. Внутренний конец нужен для полувтулки.",
+    "Von links einsetzen.\nSetze die 6L-Achse ein. Halte das innere Ende für die halbe Buchse frei."
+   ],
+   "parts": "3706-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.\nSlip the half bush onto the inner end.",
+    "Sett inn fra høyre.\nSkyv halvhylsen på den indre enden.",
+    "Установите справа.\nНаденьте полувтулку на внутренний конец.",
+    "Von rechts einsetzen.\nSchiebe die halbe Buchse auf das innere Ende."
+   ],
+   "parts": "32123-14:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.\nPush the axle into the joiner up to the centre stop.",
+    "Sett inn fra høyre.\nSkyv akselen inn i skjøten til midtstoppen.",
+    "Установите справа.\nВведите ось в соединитель до центрального упора.",
+    "Von rechts einsetzen.\nSchiebe die Achse bis zum mittleren Anschlag in den Verbinder."
+   ],
+   "parts": "59443-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the front.\nHold the second half bush at the open end of the joiner.",
+    "Sett inn forfra.\nHold den andre halvhylsen mot den åpne enden av skjøten.",
+    "Установите спереди.\nПрижмите вторую полувтулку к открытому торцу соединителя.",
+    "Von vorn einsetzen.\nHalte die zweite halbe Buchse an das offene Ende des Verbinders."
+   ],
+   "parts": "32123-14:1"
+  },
+  {
+   "text": [
+    "Fit from the right.\nGo through the half bush to the centre stop.",
+    "Sett inn fra høyre.\nFør akselen gjennom halvhylsen til midtstoppen.",
+    "Установите справа.\nПройдите через полувтулку до упора в центре.",
+    "Von rechts einsetzen.\nFühre die Achse durch die halbe Buchse bis zum mittleren Anschlag."
+   ],
+   "parts": "3706-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "32009-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "2780-0:2"
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "64683-15:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "2780-0:2"
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "64391-15:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "42003-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "42003-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "6590-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "6590-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "32123-14:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "32123-14:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "32123-14:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "32123-14:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "41239-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "41239-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.\nKeep the round holes vertical for the runners.",
+    "Sett inn fra venstre.\nHold de runde hullene loddrett til meiene.",
+    "Установите слева.\nКруглые отверстия под полозья должны быть вертикальными.",
+    "Von links einsetzen.\nDie runden Löcher für die Kufen stehen senkrecht."
+   ],
+   "parts": "42003-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.\nKeep the round holes vertical for the runners.",
+    "Sett inn fra høyre.\nHold de runde hullene loddrett til meiene.",
+    "Установите справа.\nКруглые отверстия под полозья должны быть вертикальными.",
+    "Von rechts einsetzen.\nDie runden Löcher für die Kufen stehen senkrecht."
+   ],
+   "parts": "42003-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.\nKeep the round holes vertical for the runners.",
+    "Sett inn fra venstre.\nHold de runde hullene loddrett til meiene.",
+    "Установите слева.\nКруглые отверстия под полозья должны быть вертикальными.",
+    "Von links einsetzen.\nDie runden Löcher für die Kufen stehen senkrecht."
+   ],
+   "parts": "42003-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.\nKeep the round holes vertical for the runners.",
+    "Sett inn fra høyre.\nHold de runde hullene loddrett til meiene.",
+    "Установите справа.\nКруглые отверстия под полозья должны быть вертикальными.",
+    "Von rechts einsetzen.\nDie runden Löcher für die Kufen stehen senkrecht."
+   ],
+   "parts": "42003-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from below.",
+    "Sett inn nedenfra.",
+    "Установите снизу.",
+    "Von unten einsetzen."
+   ],
+   "parts": "2780-0:2"
+  },
+  {
+   "text": [
+    "Fit from below.",
+    "Sett inn nedenfra.",
+    "Установите снизу.",
+    "Von unten einsetzen."
+   ],
+   "parts": "2780-0:2"
+  },
+  {
+   "text": [
+    "Fit from below.\nSeat the 11L runner on all four pins.",
+    "Sett inn nedenfra.\nTrykk 11L-meien på alle fire pinnene.",
+    "Установите снизу.\nНасадите полоз 11L на все четыре штифта.",
+    "Von unten einsetzen.\nDrücke die 11L-Kufe auf alle vier Stifte."
+   ],
+   "parts": "32525-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from below.",
+    "Sett inn nedenfra.",
+    "Установите снизу.",
+    "Von unten einsetzen."
+   ],
+   "parts": "2780-0:2"
+  },
+  {
+   "text": [
+    "Fit from below.",
+    "Sett inn nedenfra.",
+    "Установите снизу.",
+    "Von unten einsetzen."
+   ],
+   "parts": "2780-0:2"
+  },
+  {
+   "text": [
+    "Fit from below.\nSeat the 11L runner on all four pins.",
+    "Sett inn nedenfra.\nTrykk 11L-meien på alle fire pinnene.",
+    "Установите снизу.\nНасадите полоз 11L на все четыре штифта.",
+    "Von unten einsetzen.\nDrücke die 11L-Kufe auf alle vier Stifte."
+   ],
+   "parts": "32525-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn ovenfra.",
+    "Установите сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "2780-0:2"
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn ovenfra.",
+    "Установите сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "6558-1:2",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.\nLower the 13L rail onto the pins. Keep its rear end free.",
+    "Sett inn ovenfra.\nSenk 13L-skinnen ned på pinnene. Hold bakenden fri.",
+    "Установите сверху.\nОпустите планку 13L на штифты. Оставьте задний конец свободным.",
+    "Von oben einsetzen.\nSetze die 13L-Schiene auf die Stifte. Lass das hintere Ende frei."
+   ],
+   "parts": "41239-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.\nLower the 13L rail onto the pins. Keep its rear end free.",
+    "Sett inn ovenfra.\nSenk 13L-skinnen ned på pinnene. Hold bakenden fri.",
+    "Установите сверху.\nОпустите планку 13L на штифты. Оставьте задний конец свободным.",
+    "Von oben einsetzen.\nSetze die 13L-Schiene auf die Stifte. Lass das hintere Ende frei."
+   ],
+   "parts": "41239-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from below.",
+    "Sett inn nedenfra.",
+    "Установите снизу.",
+    "Von unten einsetzen."
+   ],
+   "parts": "6558-1:2",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from below.",
+    "Sett inn nedenfra.",
+    "Установите снизу.",
+    "Von unten einsetzen."
+   ],
+   "parts": "42610-71:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from below.",
+    "Sett inn nedenfra.",
+    "Установите снизу.",
+    "Von unten einsetzen."
+   ],
+   "parts": "42610-71:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from below.\nHold the 5L beam under the rear of the rail for the next pins.",
+    "Sett inn nedenfra.\nHold 5L-bjelken under bakenden av skinnen til pinnene er på plass.",
+    "Установите снизу.\nПридерживайте балку 5L под задним концом планки до установки штифтов.",
+    "Von unten einsetzen.\nHalte den 5L-Balken für die nächsten Stifte unter das hintere Ende der Schiene."
+   ],
+   "parts": "32316-0:1"
+  },
+  {
+   "text": [
+    "Fit from below.",
+    "Sett inn nedenfra.",
+    "Установите снизу.",
+    "Von unten einsetzen."
+   ],
+   "parts": "6558-1:2",
+   "detail": 2
+  },
+  {
+   "text": [
+    "Fit from below.\nPress the 3L foot onto both exposed ends.",
+    "Sett inn nedenfra.\nTrykk 3L-foten på begge endene.",
+    "Установите снизу.\nНасадите опору 3L на оба выступающих конца.",
+    "Von unten einsetzen.\nDrücke den 3L-Fuß auf beide freien Enden."
+   ],
+   "parts": "32523-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from below.\nHold the 5L beam under the rear of the rail for the next pins.",
+    "Sett inn nedenfra.\nHold 5L-bjelken under bakenden av skinnen til pinnene er på plass.",
+    "Установите снизу.\nПридерживайте балку 5L под задним концом планки до установки штифтов.",
+    "Von unten einsetzen.\nHalte den 5L-Balken für die nächsten Stifte unter das hintere Ende der Schiene."
+   ],
+   "parts": "32316-0:1"
+  },
+  {
+   "text": [
+    "Fit from below.",
+    "Sett inn nedenfra.",
+    "Установите снизу.",
+    "Von unten einsetzen."
+   ],
+   "parts": "6558-1:2",
+   "detail": 2
+  },
+  {
+   "text": [
+    "Fit from below.\nPress the 3L foot onto both exposed ends.",
+    "Sett inn nedenfra.\nTrykk 3L-foten på begge endene.",
+    "Установите снизу.\nНасадите опору 3L на оба выступающих конца.",
+    "Von unten einsetzen.\nDrücke den 3L-Fuß auf beide freien Enden."
+   ],
+   "parts": "32523-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit the rechargeable battery first, or six AA cells and the cover. Lower the EV3 onto all four pins.\nThe lift view is for battery changes.",
+    "Sett inn batteripakken først, eller seks AA-batterier med lokk. Senk EV3 ned på alle fire pinnene.\nBildet med løft gjelder batteribytte.",
+    "Сначала установите аккумулятор или шесть батареек AA с крышкой. Опустите EV3 на все четыре штифта.\nСнятие показано для замены батарей.",
+    "Setze zuerst den Akku oder sechs AA-Zellen mit Deckel ein. Senke den EV3 auf alle vier Stifte.\nDie Abbildung zum Abheben zeigt den Batteriewechsel."
+   ],
+   "parts": "95646-15:1",
+   "detail": 5
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "2780-0:2"
+  },
+  {
+   "text": [
+    "Fit from the left.\nKeep the red button and socket accessible.",
+    "Sett inn fra venstre.\nHold den røde knappen og kontakten fri.",
+    "Установите слева.\nОставьте свободный доступ к красной кнопке и разъёму.",
+    "Von links einsetzen.\nHalte den roten Taster und die Buchse frei."
+   ],
+   "parts": "95648-71:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Build the lower drive on the table. Use one complete large motor D. Keep the red hub attached.",
+    "Bygg nedre drivverk på bordet. Bruk én hel stor motor D. La det røde navet sitte på.",
+    "Соберите нижний привод на столе. Возьмите целый большой мотор D. Оставьте красную ступицу на месте.",
+    "Baue den unteren Antrieb auf dem Tisch. Nimm einen ganzen großen Motor D. Die rote Nabe bleibt am Motor."
+   ],
+   "parts": "95658-71:1",
+   "chapter": [
+    "Lower drive",
+    "Nedre drivverk",
+    "Нижний привод",
+    "Unterer Antrieb"
+   ]
+  },
+  {
+   "text": [
+    "Fit from the rear.\nHold the block for the axle in step 87.",
+    "Sett inn bakfra.\nHold blokken til akselen i trinn 87.",
+    "Установите сзади.\nУдерживайте блок для оси на шаге 87.",
+    "Von hinten einsetzen.\nHalte den Verbinder für die Achse in Schritt 87 fest."
+   ],
+   "parts": "32184-4:1"
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "4519-71:1",
+   "detail": 2
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "2780-0:1"
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "2780-0:1"
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "32523-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "32523-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "2780-0:1"
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "2780-0:1"
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "6558-1:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "6558-1:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the front.\nHold the short beam in line for the axle in step 98.",
+    "Sett inn forfra.\nHold den korte bjelken på linje til akselen i trinn 98.",
+    "Установите спереди.\nУдерживайте короткую балку до установки оси на шаге 98.",
+    "Von vorn einsetzen.\nHalte den kurzen Balken für die Achse in Schritt 98 in einer Linie."
+   ],
+   "parts": "32523-0:1"
+  },
+  {
+   "text": [
+    "Fit from the front.\nHold the short beam in line for the axle in step 98.",
+    "Sett inn forfra.\nHold den korte bjelken på linje til akselen i trinn 98.",
+    "Установите спереди.\nУдерживайте короткую балку до установки оси на шаге 98.",
+    "Von vorn einsetzen.\nHalte den kurzen Balken für die Achse in Schritt 98 in einer Linie."
+   ],
+   "parts": "32523-0:1"
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "4519-71:1",
+   "detail": 2
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "6558-1:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "6558-1:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "2780-0:1"
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "2780-0:1"
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "32526-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "32526-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the rear.\nSupport the frame below D. Keep it level until step 110.",
+    "Sett inn bakfra.\nStøtt rammen under D. Hold den vannrett til trinn 110.",
+    "Установите сзади.\nПодоприте раму под D. Сохраняйте её горизонтальное положение до шага 110.",
+    "Von hinten einsetzen.\nStütze den Rahmen unter D ab. Halte ihn bis Schritt 110 waagerecht."
+   ],
+   "parts": "64179-71:1"
+  },
+  {
+   "text": [
+    "Fit from below.\nLine up the block for the stopped axles. Support it on the table.",
+    "Sett inn nedenfra.\nRett inn blokken for akslene med stopp. Støtt den på bordet.",
+    "Установите снизу.\nВыровняйте блок под оси с упором. Обоприте его на стол.",
+    "Von unten einsetzen.\nRichte den Verbinder für die Achsen mit Anschlag aus. Stütze ihn auf dem Tisch ab."
+   ],
+   "parts": "32184-4:1"
+  },
+  {
+   "text": [
+    "Fit from below.\nLine up the block for the stopped axles. Support it on the table.",
+    "Sett inn nedenfra.\nRett inn blokken for akslene med stopp. Støtt den på bordet.",
+    "Установите снизу.\nВыровняйте блок под оси с упором. Обоприте его на стол.",
+    "Von unten einsetzen.\nRichte den Verbinder für die Achsen mit Anschlag aus. Stütze ihn auf dem Tisch ab."
+   ],
+   "parts": "32184-4:1"
+  },
+  {
+   "text": [
+    "Fit from below.\nLine up the block for the stopped axles. Support it on the table.",
+    "Sett inn nedenfra.\nRett inn blokken for akslene med stopp. Støtt den på bordet.",
+    "Установите снизу.\nВыровняйте блок под оси с упором. Обоприте его на стол.",
+    "Von unten einsetzen.\nRichte den Verbinder für die Achsen mit Anschlag aus. Stütze ihn auf dem Tisch ab."
+   ],
+   "parts": "32184-4:1"
+  },
+  {
+   "text": [
+    "Fit from the rear.\nThread the axle through to its stop.",
+    "Sett inn bakfra.\nFør akselen inn til stoppen.",
+    "Установите сзади.\nВставьте ось до упора.",
+    "Von hinten einsetzen.\nFühre die Achse bis zum Anschlag ein."
+   ],
+   "parts": "87083-72:1",
+   "detail": 2
+  },
+  {
+   "text": [
+    "Fit from the rear.\nThread the axle through to its stop.",
+    "Sett inn bakfra.\nFør akselen inn til stoppen.",
+    "Установите сзади.\nВставьте ось до упора.",
+    "Von hinten einsetzen.\nFühre die Achse bis zum Anschlag ein."
+   ],
+   "parts": "87083-72:1",
+   "detail": 2
+  },
+  {
+   "text": [
+    "Fit from below.\nLeave 1L projecting below to mate with B.",
+    "Sett inn nedenfra.\nLa 1L stikke ned mot B.",
+    "Установите снизу.\nОставьте снизу 1L для соединения с B.",
+    "Von unten einsetzen.\nLass 1L nach unten für B herausstehen."
+   ],
+   "parts": "4519-71:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "2780-0:2"
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "2780-0:1"
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "32316-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "2780-0:2"
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "2780-0:1"
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "32316-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "2780-0:1"
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "2780-0:1"
+  },
+  {
+   "text": [
+    "Fit from the left.\nWith D unplugged, turn its hub until a hole is one stud forward and slightly above centre. Insert the tan pivot.",
+    "Sett inn fra venstre.\nMed D frakoblet, drei navet til et hull står én tapp foran og litt over midten. Sett inn den lysebrune pinnen.",
+    "Установите слева.\nПри отключённом D поверните ступицу так, чтобы отверстие было на шаг впереди и чуть выше центра. Вставьте бежевый штифт.",
+    "Von links einsetzen.\nDrehe die stromlose Nabe D, bis ein Loch eine Noppe vor und knapp über der Mitte liegt. Setze den beigen Stift ein."
+   ],
+   "parts": "32556-19:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.\nUse the same offset hole on the opposite side. Keep both ends equally long.",
+    "Sett inn fra høyre.\nBruk samme forskjøvede hull på motsatt side. La begge endene stikke like langt ut.",
+    "Установите справа.\nИспользуйте то же смещённое отверстие с другой стороны. Выровняйте выступающие концы.",
+    "Von rechts einsetzen.\nNimm auf der Gegenseite dasselbe versetzte Loch. Beide Enden stehen gleich weit vor."
+   ],
+   "parts": "32556-19:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Build the upper unit on the table with one complete large motor A. Leave the hub attached.",
+    "Bygg øvre enhet på bordet med én hel stor motor A. La navet sitte på.",
+    "Соберите верхний узел на столе с целым большим мотором A. Оставьте ступицу на месте.",
+    "Baue das Oberteil auf dem Tisch mit einem ganzen großen Motor A. Die Nabe bleibt am Motor."
+   ],
+   "parts": "95658-71:1",
+   "chapter": [
+    "Carriage",
+    "Sleide",
+    "Каретка",
+    "Schlitten"
+   ]
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "4519-71:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "32184-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "32184-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "6558-1:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the rear.\nHold sensor 4 until step 128. Keep both eyes clear.",
+    "Sett inn bakfra.\nHold sensor 4 til trinn 128. Hold begge øynene frie.",
+    "Установите сзади.\nПридерживайте датчик 4 до шага 128. Оба окна должны быть открыты.",
+    "Von hinten einsetzen.\nHalte Sensor 4 bis Schritt 128. Beide Augen bleiben frei."
+   ],
+   "parts": "95654-71:1"
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "4519-71:1",
+   "detail": 2
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "6558-1:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "32523-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "32523-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "6558-1:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "6558-1:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "32184-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "32184-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from below.",
+    "Sett inn nedenfra.",
+    "Установите снизу.",
+    "Von unten einsetzen."
+   ],
+   "parts": "43093-1:2",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from below.",
+    "Sett inn nedenfra.",
+    "Установите снизу.",
+    "Von unten einsetzen."
+   ],
+   "parts": "43093-1:2",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "2780-0:1"
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "2780-0:1"
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "6536-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "6536-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from below.",
+    "Sett inn nedenfra.",
+    "Установите снизу.",
+    "Von unten einsetzen."
+   ],
+   "parts": "43093-1:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from below.",
+    "Sett inn nedenfra.",
+    "Установите снизу.",
+    "Von unten einsetzen."
+   ],
+   "parts": "43093-1:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from below.",
+    "Sett inn nedenfra.",
+    "Установите снизу.",
+    "Von unten einsetzen."
+   ],
+   "parts": "40490-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from below.",
+    "Sett inn nedenfra.",
+    "Установите снизу.",
+    "Von unten einsetzen."
+   ],
+   "parts": "40490-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the front.\nSupport the crossbeam until both long pins are fitted.",
+    "Sett inn forfra.\nStøtt tverrbjelken til begge lange pinner er satt inn.",
+    "Установите спереди.\nПридерживайте поперечину до установки обоих длинных штифтов.",
+    "Von vorn einsetzen.\nStütze den Querbalken, bis beide langen Stifte sitzen."
+   ],
+   "parts": "32524-0:1"
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn ovenfra.",
+    "Установите сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "6558-1:1",
+   "detail": 2
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn ovenfra.",
+    "Установите сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "6558-1:1",
+   "detail": 2
+  },
+  {
+   "text": [
+    "Fit from above.\nHold in line for the stopped axle.",
+    "Sett inn ovenfra.\nHold på linje med akselen med stopp.",
+    "Установите сверху.\nДержите на одной линии с осью с упором.",
+    "Von oben einsetzen.\nHalte das Teil in einer Linie mit der Achse mit Anschlag."
+   ],
+   "parts": "60483-0:1"
+  },
+  {
+   "text": [
+    "Fit from above.\nHold in line for the stopped axle.",
+    "Sett inn ovenfra.\nHold på linje med akselen med stopp.",
+    "Установите сверху.\nДержите на одной линии с осью с упором.",
+    "Von oben einsetzen.\nHalte das Teil in einer Linie mit der Achse mit Anschlag."
+   ],
+   "parts": "60483-0:1"
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn ovenfra.",
+    "Установите сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "60483-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn ovenfra.",
+    "Установите сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "60483-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from below.\nThread the axle through to its stop.",
+    "Sett inn nedenfra.\nFør akselen inn til stoppen.",
+    "Установите снизу.\nВставьте ось до упора.",
+    "Von unten einsetzen.\nFühre die Achse bis zum Anschlag ein."
+   ],
+   "parts": "87083-72:1",
+   "detail": 2
+  },
+  {
+   "text": [
+    "Fit from below.\nThread the axle through to its stop.",
+    "Sett inn nedenfra.\nFør akselen inn til stoppen.",
+    "Установите снизу.\nВставьте ось до упора.",
+    "Von unten einsetzen.\nFühre die Achse bis zum Anschlag ein."
+   ],
+   "parts": "87083-72:1",
+   "detail": 2
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn ovenfra.",
+    "Установите сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "6536-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn ovenfra.",
+    "Установите сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "6536-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.\nDisconnect A. Align the two pins on a diameter sloping down towards the rear.",
+    "Sett inn fra venstre.\nKoble fra A. Still de to pinnene på en linje som heller nedover bakover.",
+    "Установите слева.\nОтключите A. Выставьте два штифта по диаметру с наклоном вниз к задней части.",
+    "Von links einsetzen.\nTrenne A vom Strom. Richte beide Stifte auf einem nach hinten abfallenden Durchmesser aus."
+   ],
+   "parts": "2780-0:2",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.\nCentre the 5L crank on both pins. Both cranks must be parallel.",
+    "Sett inn fra venstre.\nSentrer 5L-veiven på begge pinnene. Veivene skal være parallelle.",
+    "Установите слева.\nВыровняйте кривошип 5L по центру двух штифтов. Оба кривошипа должны быть параллельны.",
+    "Von links einsetzen.\nSetze die 5L-Kurbel mittig auf beide Stifte. Beide Kurbeln müssen parallel stehen."
+   ],
+   "parts": "32316-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.\nDisconnect A. Align the two pins on a diameter sloping down towards the rear.",
+    "Sett inn fra høyre.\nKoble fra A. Still de to pinnene på en linje som heller nedover bakover.",
+    "Установите справа.\nОтключите A. Выставьте два штифта по диаметру с наклоном вниз к задней части.",
+    "Von rechts einsetzen.\nTrenne A vom Strom. Richte beide Stifte auf einem nach hinten abfallenden Durchmesser aus."
+   ],
+   "parts": "2780-0:2",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.\nCentre the 5L crank on both pins. Both cranks must be parallel.",
+    "Sett inn fra høyre.\nSentrer 5L-veiven på begge pinnene. Veivene skal være parallelle.",
+    "Установите справа.\nВыровняйте кривошип 5L по центру двух штифтов. Оба кривошипа должны быть параллельны.",
+    "Von rechts einsetzen.\nSetze die 5L-Kurbel mittig auf beide Stifte. Beide Kurbeln müssen parallel stehen."
+   ],
+   "parts": "32316-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.\nUse the rear end of the crank.",
+    "Sett inn fra venstre.\nBruk den bakre enden av veiven.",
+    "Установите слева.\nИспользуйте задний конец кривошипа.",
+    "Von links einsetzen.\nNimm das hintere Ende der Kurbel."
+   ],
+   "parts": "3673-71:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.\nUse the rear end of the crank.",
+    "Sett inn fra høyre.\nBruk den bakre enden av veiven.",
+    "Установите справа.\nИспользуйте задний конец кривошипа.",
+    "Von rechts einsetzen.\nNimm das hintere Ende der Kurbel."
+   ],
+   "parts": "3673-71:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Build the carriage on the table. Start with the upper long frame.",
+    "Bygg sleiden på bordet. Begynn med den øvre lange rammen.",
+    "Соберите каретку на столе. Начните с верхней длинной рамы.",
+    "Baue den Schlitten auf dem Tisch. Beginne mit dem oberen langen Rahmen."
+   ],
+   "parts": "64178-71:1"
+  },
+  {
+   "text": [
+    "Fit from below.\nSeat both double-ended connectors underneath before closing the frames.",
+    "Sett inn nedenfra.\nSett begge de dobbeltsidige koblingene under før rammene lukkes.",
+    "Установите снизу.\nСнизу установите оба двусторонних соединителя до замыкания рам.",
+    "Von unten einsetzen.\nSetze beide Doppelverbinder unten ein, bevor du die Rahmen schließt."
+   ],
+   "parts": "48989-71:2"
+  },
+  {
+   "text": [
+    "Fit from below.\nPress the second frame onto all downward pins together.",
+    "Sett inn nedenfra.\nTrykk den andre rammen på alle pinnene samtidig.",
+    "Установите снизу.\nОдновременно насадите вторую раму на все нижние штифты.",
+    "Von unten einsetzen.\nDrücke den zweiten Rahmen gleichzeitig auf alle nach unten zeigenden Stifte."
+   ],
+   "parts": "64178-71:1"
+  },
+  {
+   "text": [
+    "Bring each pin in through the open front. Push outwards from inside to the collar.\nThe next picture shows the sideways move.",
+    "Før hver pinne inn gjennom den åpne fronten. Skyv utover fra innsiden til kragen.\nNeste bilde viser sidebevegelsen.",
+    "Заведите каждый штифт спереди. Нажмите изнутри наружу до буртика.\nНа следующем рисунке показан сдвиг вбок.",
+    "Führe jeden Stift von vorn in die Öffnung. Drücke ihn von innen bis zum Bund nach außen.\nDas nächste Bild zeigt die seitliche Bewegung."
+   ],
+   "parts": "2780-0:2",
+   "detail": 2
+  },
+  {
+   "text": [
+    "Enter at the open front. Slide the upright outwards onto both pins. Keep the centre slot clear.\nThe next picture shows the sideways move.",
+    "Før inn forfra. Skyv stolpen utover på begge pinnene. Hold spalten i midten åpen.\nNeste bilde viser sidebevegelsen.",
+    "Заведите стойку спереди. Насадите её изнутри на оба штифта. Оставьте свободный паз по центру.\nНа следующем рисунке показан сдвиг вбок.",
+    "Führe den Steg von vorn ein. Schiebe ihn nach außen auf beide Stifte. Der mittlere Schlitz bleibt frei.\nDas nächste Bild zeigt die seitliche Bewegung."
+   ],
+   "parts": "32523-0:1",
+   "detail": 2
+  },
+  {
+   "text": [
+    "Bring each pin in through the open front. Push outwards from inside to the collar.\nThe next picture shows the sideways move.",
+    "Før hver pinne inn gjennom den åpne fronten. Skyv utover fra innsiden til kragen.\nNeste bilde viser sidebevegelsen.",
+    "Заведите каждый штифт спереди. Нажмите изнутри наружу до буртика.\nНа следующем рисунке показан сдвиг вбок.",
+    "Führe jeden Stift von vorn in die Öffnung. Drücke ihn von innen bis zum Bund nach außen.\nDas nächste Bild zeigt die seitliche Bewegung."
+   ],
+   "parts": "2780-0:2",
+   "detail": 2
+  },
+  {
+   "text": [
+    "Enter at the open front. Slide the upright outwards onto both pins. Keep the centre slot clear.\nThe next picture shows the sideways move.",
+    "Før inn forfra. Skyv stolpen utover på begge pinnene. Hold spalten i midten åpen.\nNeste bilde viser sidebevegelsen.",
+    "Заведите стойку спереди. Насадите её изнутри на оба штифта. Оставьте свободный паз по центру.\nНа следующем рисунке показан сдвиг вбок.",
+    "Führe den Steg von vorn ein. Schiebe ihn nach außen auf beide Stifte. Der mittlere Schlitz bleibt frei.\nDas nächste Bild zeigt die seitliche Bewegung."
+   ],
+   "parts": "32523-0:1",
+   "detail": 2
+  },
+  {
+   "text": [
+    "Fit from the front.\nSlide the gear between the uprights. Hold its cross hole level with both centre holes.",
+    "Sett inn forfra.\nSkyv tannhjulet mellom stolpene. Hold krysshullet på linje med midthullene.",
+    "Установите спереди.\nВведите шестерню между стойками. Совместите крестообразное отверстие с центральными отверстиями стоек.",
+    "Von vorn einsetzen.\nSchiebe das Zahnrad zwischen die Stege. Richte das Kreuzloch an beiden mittleren Löchern aus."
+   ],
+   "parts": "32269-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.\nThread the 5L axle through both uprights and the gear. Leave 1L at each end.",
+    "Sett inn fra høyre.\nFør 5L-akselen gjennom begge stolpene og tannhjulet. La 1L stikke ut på hver side.",
+    "Установите справа.\nПроденьте ось 5L через обе стойки и шестерню. Оставьте по 1L с каждой стороны.",
+    "Von rechts einsetzen.\nFühre die 5L-Achse durch beide Stege und das Zahnrad. Lass an jedem Ende 1L frei."
+   ],
+   "parts": "32073-71:1",
+   "detail": 2
+  },
+  {
+   "text": [
+    "Fit from the right.\nSupport both loose connectors until the shafts and walls lock them in 183–184 and 198–199.",
+    "Sett inn fra høyre.\nHold begge løse koblinger til akslene og veggene låser dem i 183–184 og 198–199.",
+    "Установите справа.\nПридерживайте оба свободных соединителя до установки осей и стенок на шагах 183–184 и 198–199.",
+    "Von rechts einsetzen.\nHalte beide losen Verbinder, bis Achsen und Wände sie in 183–184 und 198–199 sichern."
+   ],
+   "parts": "60483-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.\nSupport both loose connectors until the shafts and walls lock them in 183–184 and 198–199.",
+    "Sett inn fra venstre.\nHold begge løse koblinger til akslene og veggene låser dem i 183–184 og 198–199.",
+    "Установите слева.\nПридерживайте оба свободных соединителя до установки осей и стенок на шагах 183–184 и 198–199.",
+    "Von links einsetzen.\nHalte beide losen Verbinder, bis Achsen und Wände sie in 183–184 und 198–199 sichern."
+   ],
+   "parts": "60483-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "3673-71:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "3673-71:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Make the card fork first, see Projects. Fold 2 mm tape tabs onto the front faces of the black uprights from 167 and 169. Fit the inner tabs before closing the fork.\nKeep both grey frames free. Check that the gear turns.\nInsert from the front. Support the slider until both rods are on.",
+    "Lag først kartonggaffelen, se Prosjekter. Brett 2 mm brede teipfliker mot forsiden av de svarte stolpene fra 167 og 169. Fest flikene på innsiden før du lukker gaffelen.\nHold begge grå rammer fri. Sjekk at tannhjulet kan dreie.\nSkyv inn forfra. Støtt sleiden til begge stengene sitter på.",
+    "Сначала сделайте вилку из картона, см. «Проекты». Загните по 2 мм ленты на передние грани чёрных стоек из 167 и 169. Сначала приклейте ленту изнутри, затем закройте вилку.\nОставьте обе серые рамы свободными. Проверьте, что шестерня вращается.\nВставьте спереди. Держите ползун до установки обеих тяг.",
+    "Zuerst die Kartongabel basteln, siehe Projekte. Je 2 mm Klebeband auf die Vorderseiten der schwarzen Stützen aus 167 und 169 falten. Erst innen kleben, dann die Gabel schließen.\nHalte beide grauen Rahmen frei. Prüfe, ob sich das Zahnrad dreht.\nSchiebe den Schlitten von vorne ein. Stütze ihn, bis beide Stangen sitzen."
+   ],
+   "parts": "",
+   "detail": 2
+  },
+  {
+   "text": [
+    "Fit from the left.\nConnect the crank to the carriage with the end holes of the 7L rod.\nA helper holds the carriage level until both bridges in 215 and 224 are seated.",
+    "Sett inn fra venstre.\nKoble veiven til sleiden med endehullene i 7L-stangen.\nEn hjelper holder vognen vannrett til begge broene i 215 og 224 sitter.",
+    "Установите слева.\nСоедините кривошип с кареткой через крайние отверстия тяги 7L.\nПомощник держит каретку ровно до установки обеих перемычек на шагах 215 и 224.",
+    "Von links einsetzen.\nVerbinde die Kurbel durch die Endlöcher der 7L-Stange mit dem Schlitten.\nEine zweite Person hält den Schlitten waagerecht, bis die Brücken aus 215 und 224 sitzen."
+   ],
+   "parts": "32524-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.\nConnect the crank to the carriage with the end holes of the 7L rod.\nA helper holds the carriage level until both bridges in 215 and 224 are seated.",
+    "Sett inn fra høyre.\nKoble veiven til sleiden med endehullene i 7L-stangen.\nEn hjelper holder vognen vannrett til begge broene i 215 og 224 sitter.",
+    "Установите справа.\nСоедините кривошип с кареткой через крайние отверстия тяги 7L.\nПомощник держит каретку ровно до установки обеих перемычек на шагах 215 и 224.",
+    "Von rechts einsetzen.\nVerbinde die Kurbel durch die Endlöcher der 7L-Stange mit dem Schlitten.\nEine zweite Person hält den Schlitten waagerecht, bis die Brücken aus 215 und 224 sitzen."
+   ],
+   "parts": "32524-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from below.",
+    "Sett inn nedenfra.",
+    "Установите снизу.",
+    "Von unten einsetzen."
+   ],
+   "parts": "2780-0:1"
+  },
+  {
+   "text": [
+    "Fit from below.",
+    "Sett inn nedenfra.",
+    "Установите снизу.",
+    "Von unten einsetzen."
+   ],
+   "parts": "2780-0:1"
+  },
+  {
+   "text": [
+    "Fit from below.",
+    "Sett inn nedenfra.",
+    "Установите снизу.",
+    "Von unten einsetzen."
+   ],
+   "parts": "40490-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from below.",
+    "Sett inn nedenfra.",
+    "Установите снизу.",
+    "Von unten einsetzen."
+   ],
+   "parts": "40490-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.\nThread the axle through to its stop.",
+    "Sett inn ovenfra.\nFør akselen inn til stoppen.",
+    "Установите сверху.\nВставьте ось до упора.",
+    "Von oben einsetzen.\nFühre die Achse bis zum Anschlag ein."
+   ],
+   "parts": "55013-72:1",
+   "detail": 2
+  },
+  {
+   "text": [
+    "Fit from above.\nThread the axle through to its stop.",
+    "Sett inn ovenfra.\nFør akselen inn til stoppen.",
+    "Установите сверху.\nВставьте ось до упора.",
+    "Von oben einsetzen.\nFühre die Achse bis zum Anschlag ein."
+   ],
+   "parts": "55013-72:1",
+   "detail": 2
+  },
+  {
+   "text": [
+    "Short game? Go to 189 now. After 252 go to 330.\nFit from the front.",
+    "Kort spill? Gå til 189 nå. Etter 252 går du til 330.\nSett inn forfra.",
+    "Короткая игра? Сразу к шагу 189. После 252 перейдите к 330.\nУстановите спереди.",
+    "Kurzversion? Weiter bei 189. Nach 252 geht es bei 330 weiter.\nVon vorn einsetzen."
+   ],
+   "parts": "2780-0:1"
+  },
+  {
+   "text": [
+    "Fit from the front.",
+    "Sett inn forfra.",
+    "Установите спереди.",
+    "Von vorn einsetzen."
+   ],
+   "parts": "2780-0:1"
+  },
+  {
+   "text": [
+    "Fit from the front.",
+    "Sett inn forfra.",
+    "Установите спереди.",
+    "Von vorn einsetzen."
+   ],
+   "parts": "32034-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the front.",
+    "Sett inn forfra.",
+    "Установите спереди.",
+    "Von vorn einsetzen."
+   ],
+   "parts": "32034-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn ovenfra.",
+    "Установите сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "2780-0:1"
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn ovenfra.",
+    "Установите сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "2780-0:1"
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn ovenfra.",
+    "Установите сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "32524-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn ovenfra.",
+    "Установите сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "6558-1:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn ovenfra.",
+    "Установите сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "6558-1:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn ovenfra.",
+    "Установите сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "32316-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn ovenfra.",
+    "Установите сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "32524-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from below.\nPoint the short bend away from the ball channel. Match the cross holes.",
+    "Sett inn nedenfra.\nVend den korte bøyen bort fra ballbanen. Rett inn krysshullene.",
+    "Установите снизу.\nНаправьте короткий изгиб наружу от канала. Совместите крестообразные отверстия.",
+    "Von unten einsetzen.\nRichte das kurze Ende vom Ballkanal weg. Bringe die Kreuzlöcher zur Deckung."
+   ],
+   "parts": "32271-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from below.\nPoint the short bend away from the ball channel. Match the cross holes.",
+    "Sett inn nedenfra.\nVend den korte bøyen bort fra ballbanen. Rett inn krysshullene.",
+    "Установите снизу.\nНаправьте короткий изгиб наружу от канала. Совместите крестообразные отверстия.",
+    "Von unten einsetzen.\nRichte das kurze Ende vom Ballkanal weg. Bringe die Kreuzlöcher zur Deckung."
+   ],
+   "parts": "32271-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from below.\nPoint the short bend away from the ball channel. Match the cross holes.",
+    "Sett inn nedenfra.\nVend den korte bøyen bort fra ballbanen. Rett inn krysshullene.",
+    "Установите снизу.\nНаправьте короткий изгиб наружу от канала. Совместите крестообразные отверстия.",
+    "Von unten einsetzen.\nRichte das kurze Ende vom Ballkanal weg. Bringe die Kreuzlöcher zur Deckung."
+   ],
+   "parts": "32271-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from below.\nPoint the short bend away from the ball channel. Match the cross holes.",
+    "Sett inn nedenfra.\nVend den korte bøyen bort fra ballbanen. Rett inn krysshullene.",
+    "Установите снизу.\nНаправьте короткий изгиб наружу от канала. Совместите крестообразные отверстия.",
+    "Von unten einsetzen.\nRichte das kurze Ende vom Ballkanal weg. Bringe die Kreuzlöcher zur Deckung."
+   ],
+   "parts": "32271-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from below.\nPoint the short bend away from the ball channel. Match the cross holes.",
+    "Sett inn nedenfra.\nVend den korte bøyen bort fra ballbanen. Rett inn krysshullene.",
+    "Установите снизу.\nНаправьте короткий изгиб наружу от канала. Совместите крестообразные отверстия.",
+    "Von unten einsetzen.\nRichte das kurze Ende vom Ballkanal weg. Bringe die Kreuzlöcher zur Deckung."
+   ],
+   "parts": "32271-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from below.\nPoint the short bend away from the ball channel. Match the cross holes.",
+    "Sett inn nedenfra.\nVend den korte bøyen bort fra ballbanen. Rett inn krysshullene.",
+    "Установите снизу.\nНаправьте короткий изгиб наружу от канала. Совместите крестообразные отверстия.",
+    "Von unten einsetzen.\nRichte das kurze Ende vom Ballkanal weg. Bringe die Kreuzlöcher zur Deckung."
+   ],
+   "parts": "32271-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from below.\nTurn the 3L axle to match the three angled cross holes. Finish flush.",
+    "Sett inn nedenfra.\nDrei 3L-akselen så den passer i de tre skrå krysshullene. Sett den helt i flukt.",
+    "Установите снизу.\nПоверните ось 3L по трём наклонным крестообразным отверстиям. Вставьте заподлицо.",
+    "Von unten einsetzen.\nDrehe die 3L-Achse passend zu den drei schrägen Kreuzlöchern. Schiebe sie bündig ein."
+   ],
+   "parts": "4519-71:1",
+   "detail": 2
+  },
+  {
+   "text": [
+    "Fit from above.\nTurn the 3L axle to match the three angled cross holes. Finish flush.",
+    "Sett inn ovenfra.\nDrei 3L-akselen så den passer i de tre skrå krysshullene. Sett den helt i flukt.",
+    "Установите сверху.\nПоверните ось 3L по трём наклонным крестообразным отверстиям. Вставьте заподлицо.",
+    "Von oben einsetzen.\nDrehe die 3L-Achse passend zu den drei schrägen Kreuzlöchern. Schiebe sie bündig ein."
+   ],
+   "parts": "4519-71:1",
+   "detail": 2
+  },
+  {
+   "text": [
+    "Fit from below.",
+    "Sett inn nedenfra.",
+    "Установите снизу.",
+    "Von unten einsetzen."
+   ],
+   "parts": "32524-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from below.",
+    "Sett inn nedenfra.",
+    "Установите снизу.",
+    "Von unten einsetzen."
+   ],
+   "parts": "2780-0:2"
+  },
+  {
+   "text": [
+    "Fit from below.",
+    "Sett inn nedenfra.",
+    "Установите снизу.",
+    "Von unten einsetzen."
+   ],
+   "parts": "2780-0:2"
+  },
+  {
+   "text": [
+    "Build this bridge on the table. Set the angled beam as shown.",
+    "Bygg denne broen på bordet. Legg vinkelbjelken som vist.",
+    "Соберите мостик на столе. Положите уголок как на рисунке.",
+    "Baue diese Brücke auf dem Tisch. Lege den Winkelbalken wie gezeigt hin."
+   ],
+   "parts": "32140-0:1"
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn ovenfra.",
+    "Установите сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "43093-1:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn ovenfra.",
+    "Установите сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "2780-0:1"
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn ovenfra.",
+    "Установите сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "40490-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from below.",
+    "Sett inn nedenfra.",
+    "Установите снизу.",
+    "Von unten einsetzen."
+   ],
+   "parts": "2780-0:2"
+  },
+  {
+   "text": [
+    "Fit from below.",
+    "Sett inn nedenfra.",
+    "Установите снизу.",
+    "Von unten einsetzen."
+   ],
+   "parts": "42003-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from below.",
+    "Sett inn nedenfra.",
+    "Установите снизу.",
+    "Von unten einsetzen."
+   ],
+   "parts": "43093-1:2",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from below.",
+    "Sett inn nedenfra.",
+    "Установите снизу.",
+    "Von unten einsetzen."
+   ],
+   "parts": "32184-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from below.\nLine up both pins before pressing the bridge home.",
+    "Sett inn nedenfra.\nRett inn begge pinnene før du trykker broen på plass.",
+    "Установите снизу.\nСовместите оба штифта и прижмите мостик.",
+    "Von unten einsetzen.\nRichte beide Stifte aus und drücke die Brücke fest."
+   ],
+   "parts": "",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Build this bridge on the table. Set the angled beam as shown.",
+    "Bygg denne broen på bordet. Legg vinkelbjelken som vist.",
+    "Соберите мостик на столе. Положите уголок как на рисунке.",
+    "Baue diese Brücke auf dem Tisch. Lege den Winkelbalken wie gezeigt hin."
+   ],
+   "parts": "32140-0:1"
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn ovenfra.",
+    "Установите сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "43093-1:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn ovenfra.",
+    "Установите сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "2780-0:1"
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn ovenfra.",
+    "Установите сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "40490-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from below.",
+    "Sett inn nedenfra.",
+    "Установите снизу.",
+    "Von unten einsetzen."
+   ],
+   "parts": "2780-0:2"
+  },
+  {
+   "text": [
+    "Fit from below.",
+    "Sett inn nedenfra.",
+    "Установите снизу.",
+    "Von unten einsetzen."
+   ],
+   "parts": "42003-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from below.",
+    "Sett inn nedenfra.",
+    "Установите снизу.",
+    "Von unten einsetzen."
+   ],
+   "parts": "43093-1:2",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from below.",
+    "Sett inn nedenfra.",
+    "Установите снизу.",
+    "Von unten einsetzen."
+   ],
+   "parts": "32184-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from below.\nLine up both pins before pressing the bridge home.",
+    "Sett inn nedenfra.\nRett inn begge pinnene før du trykker broen på plass.",
+    "Установите снизу.\nСовместите оба штифта и прижмите мостик.",
+    "Von unten einsetzen.\nRichte beide Stifte aus und drücke die Brücke fest."
+   ],
+   "parts": "",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from below.",
+    "Sett inn nedenfra.",
+    "Установите снизу.",
+    "Von unten einsetzen."
+   ],
+   "parts": "6590-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from below.",
+    "Sett inn nedenfra.",
+    "Установите снизу.",
+    "Von unten einsetzen."
+   ],
+   "parts": "6590-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from below.",
+    "Sett inn nedenfra.",
+    "Установите снизу.",
+    "Von unten einsetzen."
+   ],
+   "parts": "43093-1:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from below.",
+    "Sett inn nedenfra.",
+    "Установите снизу.",
+    "Von unten einsetzen."
+   ],
+   "parts": "43093-1:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from below.",
+    "Sett inn nedenfra.",
+    "Установите снизу.",
+    "Von unten einsetzen."
+   ],
+   "parts": "2780-0:1"
+  },
+  {
+   "text": [
+    "Fit from below.",
+    "Sett inn nedenfra.",
+    "Установите снизу.",
+    "Von unten einsetzen."
+   ],
+   "parts": "2780-0:1"
+  },
+  {
+   "text": [
+    "Fit from below.",
+    "Sett inn nedenfra.",
+    "Установите снизу.",
+    "Von unten einsetzen."
+   ],
+   "parts": "32140-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from below.",
+    "Sett inn nedenfra.",
+    "Установите снизу.",
+    "Von unten einsetzen."
+   ],
+   "parts": "32140-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Build the bottom guide on the table. Begin with the end connector.",
+    "Bygg bunnføringen på bordet. Start med endestykket.",
+    "Соберите нижнюю направляющую на столе. Начните с концевого соединителя.",
+    "Baue die untere Führung auf dem Tisch. Beginne mit dem Endverbinder."
+   ],
+   "parts": "32039-71:1"
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "32073-71:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.\nPoint the short bend down, away from the ball.",
+    "Sett inn fra høyre.\nLa den korte bøyen peke ned fra ballen.",
+    "Установите справа.\nНаправьте короткий изгиб вниз от мяча.",
+    "Von rechts einsetzen.\nRichte das kurze Ende nach unten vom Ball weg."
+   ],
+   "parts": "32271-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "6590-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.\nPoint the short bend down, away from the ball.",
+    "Sett inn fra høyre.\nLa den korte bøyen peke ned fra ballen.",
+    "Установите справа.\nНаправьте короткий изгиб вниз от мяча.",
+    "Von rechts einsetzen.\nRichte das kurze Ende nach unten vom Ball weg."
+   ],
+   "parts": "32271-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "32039-71:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "43093-1:2",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "43093-1:2",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "32184-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "32184-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn ovenfra.",
+    "Установите сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "2780-0:2"
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn ovenfra.",
+    "Установите сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "32316-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from below.\nLift the bottom guide onto the exposed shafts. Check both bends point down.",
+    "Sett inn nedenfra.\nLøft bunnføringen inn på akslene. Sjekk at begge bøyene peker ned.",
+    "Установите снизу.\nПоднимите нижнюю направляющую на выступающие оси. Оба изгиба должны смотреть вниз.",
+    "Von unten einsetzen.\nHebe die untere Führung auf die freien Achsen. Beide kurzen Enden zeigen nach unten."
+   ],
+   "parts": "",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "32062-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "32062-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "32271-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "32271-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "2780-0:1"
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "43093-1:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "64391-15:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "If you skipped 185–188, go straight to 330. Leave the top open.\nCount from the outlet along the black 9L beam. Press into holes 3 and 5 from above.\nLeave the tower empty. Load through the box lid at 347.",
+    "Hoppet du over 185–188? Gå rett til 330. La toppen stå åpen.\nTell fra utløpet langs den svarte 9L-bjelken. Trykk ned i hull 3 og 5.\nLa tårnet stå tomt. Legg ballen inn gjennom lokket i 347.",
+    "Если вы пропустили 185–188, перейдите сразу к 330. Оставьте верх открытым.\nСчитайте от выхода по чёрной балке 9L. Вставьте сверху в отверстия 3 и 5.\nОставьте башню пустой. Кладите мяч через крышку ящика в шаге 347.",
+    "Habt ihr 185–188 ausgelassen? Geht direkt zu 330. Lasst die Oberseite offen.\nZähle vom Auslass am schwarzen 9L-Balken. Drücke von oben in Loch 3 und 5.\nLass den Turm leer. Lege den Ball durch den Deckel bei 347 ein."
+   ],
+   "parts": "48989-71:1",
+   "chapter": [
+    "Ball guide",
+    "Ballføring",
+    "Направляющая",
+    "Ballführung"
+   ]
+  },
+  {
+   "text": [
+    "Count from the outlet along the black 9L beam. Press into holes 3 and 5 from above.",
+    "Tell fra utløpet langs den svarte 9L-bjelken. Trykk ned i hull 3 og 5.",
+    "Считайте от выхода по чёрной балке 9L. Вставьте сверху в отверстия 3 и 5.",
+    "Zähle vom Auslass am schwarzen 9L-Balken. Drücke von oben in Loch 3 und 5."
+   ],
+   "parts": "48989-71:1"
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn ovenfra.",
+    "Установите сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "32523-0:1"
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn ovenfra.",
+    "Установите сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "32523-0:1"
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "2780-0:2"
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "2780-0:2"
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "64681-15:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "64393-15:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn ovenfra.",
+    "Установите сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "48989-71:1"
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn ovenfra.",
+    "Установите сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "48989-71:1"
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn ovenfra.",
+    "Установите сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "2780-0:1"
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn ovenfra.",
+    "Установите сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "2780-0:1"
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn ovenfra.",
+    "Установите сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "60484-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn ovenfra.",
+    "Установите сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "60484-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn ovenfra.",
+    "Установите сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "2780-0:1"
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn ovenfra.",
+    "Установите сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "2780-0:1"
+  },
+  {
+   "text": [
+    "Build this corner on the table. Start with the elbow.",
+    "Bygg dette hjørnet på bordet. Begynn med vinkelstykket.",
+    "Соберите этот угол на столе. Начните с углового соединителя.",
+    "Baue diese Ecke auf dem Tisch. Beginne mit dem Winkelverbinder."
+   ],
+   "parts": "32013-4:1"
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "32062-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "32009-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn ovenfra.",
+    "Установите сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Build this corner on the table. Start with the elbow.",
+    "Bygg dette hjørnet på bordet. Begynn med vinkelstykket.",
+    "Соберите этот угол на столе. Начните с углового соединителя.",
+    "Baue diese Ecke auf dem Tisch. Beginne mit dem Winkelverbinder."
+   ],
+   "parts": "32013-4:1"
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "32062-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "32009-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn ovenfra.",
+    "Установите сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "43093-1:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "43093-1:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "32192-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "32192-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Follow the sloping axis in the drawing.",
+    "Følg den skrå aksen på tegningen.",
+    "Следуйте наклону оси на рисунке.",
+    "Folge der schrägen Achse im Bild."
+   ],
+   "parts": "32062-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Follow the sloping axis in the drawing.",
+    "Følg den skrå aksen på tegningen.",
+    "Следуйте наклону оси на рисунке.",
+    "Folge der schrägen Achse im Bild."
+   ],
+   "parts": "32062-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Follow the sloping axis in the drawing.",
+    "Følg den skrå aksen på tegningen.",
+    "Следуйте наклону оси на рисунке.",
+    "Folge der schrägen Achse im Bild."
+   ],
+   "parts": "32192-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Follow the sloping axis in the drawing.",
+    "Følg den skrå aksen på tegningen.",
+    "Следуйте наклону оси на рисунке.",
+    "Folge der schrägen Achse im Bild."
+   ],
+   "parts": "32192-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn ovenfra.",
+    "Установите сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "44294-71:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn ovenfra.",
+    "Установите сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "6590-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn ovenfra.",
+    "Установите сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "42003-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn ovenfra.",
+    "Установите сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "32013-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "32073-71:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "32271-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "32271-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "32013-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the rear.\nHold the bush and connector in line for the axle in step 295.",
+    "Sett inn bakfra.\nHold hylsen og koblingen på linje til akselen i trinn 295.",
+    "Установите сзади.\nСовместите втулку и соединитель под ось шага 295.",
+    "Von hinten einsetzen.\nHalte Buchse und Verbinder für die Achse in Schritt 295 in einer Linie."
+   ],
+   "parts": "6590-4:1"
+  },
+  {
+   "text": [
+    "Fit from the right.\nHold the bush and connector in line for the axle in step 295.",
+    "Sett inn fra høyre.\nHold hylsen og koblingen på linje til akselen i trinn 295.",
+    "Установите справа.\nСовместите втулку и соединитель под ось шага 295.",
+    "Von rechts einsetzen.\nHalte Buchse und Verbinder für die Achse in Schritt 295 in einer Linie."
+   ],
+   "parts": "42003-4:1"
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn ovenfra.",
+    "Установите сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "44294-71:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn ovenfra.",
+    "Установите сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "41678-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.",
+    "Sett inn ovenfra.",
+    "Установите сверху.",
+    "Von oben einsetzen."
+   ],
+   "parts": "41678-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from above.\nPut the cross socket over the exposed axle. The round pin points up.",
+    "Sett inn ovenfra.\nSkyv krysshullet over den frie akselen. Den runde pinnen peker opp.",
+    "Установите сверху.\nНаденьте крестообразное гнездо на выступающую ось. Круглый штифт направлен вверх.",
+    "Von oben einsetzen.\nStecke die Kreuzbuchse auf die freie Achse. Der runde Stift zeigt nach oben."
+   ],
+   "parts": "32054-4:1",
+   "detail": 2
+  },
+  {
+   "text": [
+    "Fit from above.\nPut the cross socket over the exposed axle. The round pin points up.",
+    "Sett inn ovenfra.\nSkyv krysshullet over den frie akselen. Den runde pinnen peker opp.",
+    "Установите сверху.\nНаденьте крестообразное гнездо на выступающую ось. Круглый штифт направлен вверх.",
+    "Von oben einsetzen.\nStecke die Kreuzbuchse auf die freie Achse. Der runde Stift zeigt nach oben."
+   ],
+   "parts": "32054-4:1",
+   "detail": 2
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "2780-0:2"
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "2780-0:2"
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "42003-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "42003-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the front.",
+    "Sett inn forfra.",
+    "Установите спереди.",
+    "Von vorn einsetzen."
+   ],
+   "parts": "43093-1:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the front.",
+    "Sett inn forfra.",
+    "Установите спереди.",
+    "Von vorn einsetzen."
+   ],
+   "parts": "43093-1:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the front.",
+    "Sett inn forfra.",
+    "Установите спереди.",
+    "Von vorn einsetzen."
+   ],
+   "parts": "32009-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the front.",
+    "Sett inn forfra.",
+    "Установите спереди.",
+    "Von vorn einsetzen."
+   ],
+   "parts": "32009-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the front.",
+    "Sett inn forfra.",
+    "Установите спереди.",
+    "Von vorn einsetzen."
+   ],
+   "parts": "3706-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the front.",
+    "Sett inn forfra.",
+    "Установите спереди.",
+    "Von vorn einsetzen."
+   ],
+   "parts": "3706-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the front.",
+    "Sett inn forfra.",
+    "Установите спереди.",
+    "Von vorn einsetzen."
+   ],
+   "parts": "32009-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the front.",
+    "Sett inn forfra.",
+    "Установите спереди.",
+    "Von vorn einsetzen."
+   ],
+   "parts": "32009-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the front.",
+    "Sett inn forfra.",
+    "Установите спереди.",
+    "Von vorn einsetzen."
+   ],
+   "parts": "43093-1:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the front.",
+    "Sett inn forfra.",
+    "Установите спереди.",
+    "Von vorn einsetzen."
+   ],
+   "parts": "43093-1:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the front.",
+    "Sett inn forfra.",
+    "Установите спереди.",
+    "Von vorn einsetzen."
+   ],
+   "parts": "2780-0:1"
+  },
+  {
+   "text": [
+    "Fit from the front.",
+    "Sett inn forfra.",
+    "Установите спереди.",
+    "Von vorn einsetzen."
+   ],
+   "parts": "2780-0:1"
+  },
+  {
+   "text": [
+    "Fit from the front.",
+    "Sett inn forfra.",
+    "Установите спереди.",
+    "Von vorn einsetzen."
+   ],
+   "parts": "32316-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the front.",
+    "Sett inn forfra.",
+    "Установите спереди.",
+    "Von vorn einsetzen."
+   ],
+   "parts": "32316-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the front.",
+    "Sett inn forfra.",
+    "Установите спереди.",
+    "Von vorn einsetzen."
+   ],
+   "parts": "2780-0:1"
+  },
+  {
+   "text": [
+    "Fit from the front.",
+    "Sett inn forfra.",
+    "Установите спереди.",
+    "Von vorn einsetzen."
+   ],
+   "parts": "2780-0:1"
+  },
+  {
+   "text": [
+    "Fit from the front.",
+    "Sett inn forfra.",
+    "Установите спереди.",
+    "Von vorn einsetzen."
+   ],
+   "parts": "60483-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the front.",
+    "Sett inn forfra.",
+    "Установите спереди.",
+    "Von vorn einsetzen."
+   ],
+   "parts": "60483-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the rear.",
+    "Sett inn bakfra.",
+    "Установите сзади.",
+    "Von hinten einsetzen."
+   ],
+   "parts": "4519-71:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the rear.",
+    "Sett inn bakfra.",
+    "Установите сзади.",
+    "Von hinten einsetzen."
+   ],
+   "parts": "4519-71:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the rear.",
+    "Sett inn bakfra.",
+    "Установите сзади.",
+    "Von hinten einsetzen."
+   ],
+   "parts": "32184-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the rear.",
+    "Sett inn bakfra.",
+    "Установите сзади.",
+    "Von hinten einsetzen."
+   ],
+   "parts": "32184-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the rear.",
+    "Sett inn bakfra.",
+    "Установите сзади.",
+    "Von hinten einsetzen."
+   ],
+   "parts": "32184-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the rear.",
+    "Sett inn bakfra.",
+    "Установите сзади.",
+    "Von hinten einsetzen."
+   ],
+   "parts": "32184-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "From the rear, push the 3L axle through the lower sockets of both red connectors.\nLeave 1L at the front. Keep clear of the angled red arm in front.",
+    "Skyv 3L-akselen bakfra gjennom de nederste hullene i begge røde koblinger.\nLa 1L stikke ut foran. Unngå den skrå røde armen foran.",
+    "Сзади вставьте ось 3L в нижние гнёзда обеих красных деталей.\nОставьте 1L спереди. Не заденьте наклонный красный рычаг спереди.",
+    "Schiebe die 3L-Achse von hinten durch die unteren Öffnungen beider roten Verbinder.\nLass vorn 1L herausragen. Halte Abstand zum schrägen roten Arm vorn."
+   ],
+   "parts": "4519-71:1",
+   "detail": 2
+  },
+  {
+   "text": [
+    "From the rear, push the 3L axle through the lower sockets of both red connectors.\nLeave 1L at the front. Keep clear of the angled red arm in front.\nLeave the tower empty. Load through the box lid at 347.",
+    "Skyv 3L-akselen bakfra gjennom de nederste hullene i begge røde koblinger.\nLa 1L stikke ut foran. Unngå den skrå røde armen foran.\nLa tårnet stå tomt. Legg ballen inn gjennom lokket i 347.",
+    "Сзади вставьте ось 3L в нижние гнёзда обеих красных деталей.\nОставьте 1L спереди. Не заденьте наклонный красный рычаг спереди.\nОставьте башню пустой. Кладите мяч через крышку ящика в шаге 347.",
+    "Schiebe die 3L-Achse von hinten durch die unteren Öffnungen beider roten Verbinder.\nLass vorn 1L herausragen. Halte Abstand zum schrägen roten Arm vorn.\nLass den Turm leer. Lege den Ball durch den Deckel bei 347 ein."
+   ],
+   "parts": "4519-71:1",
+   "detail": 2
+  },
+  {
+   "text": [
+    "On both builds check that the rails stay parallel. Stop if either twists or lifts.\nSupport the upper unit above D. A second person must hold it until both rods and side brackets are fitted.",
+    "På begge versjoner skal skinnene være parallelle. Stopp hvis en skinne vrir seg eller løfter seg.\nStøtt den øvre enheten over D. En annen person må holde til begge stenger og sidefester er montert.",
+    "В обоих вариантах направляющие должны быть параллельны. Остановитесь, если одна из них перекосится или поднимется.\nРасположите верхний узел над D. Помощник держит его до установки обеих тяг и боковых креплений.",
+    "Bei beiden Varianten müssen die Schienen parallel bleiben. Stoppt, wenn sich eine verdreht oder hebt.\nStütze das Oberteil über D ab. Eine zweite Person hält es bis zum Einbau beider Stangen und Seitenhalter."
+   ],
+   "parts": "",
+   "chapter": [
+    "Pitch links",
+    "Vinkelstag",
+    "Тяги наклона",
+    "Neigestangen"
+   ],
+   "detail": 2
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "2780-0:1"
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "2780-0:1"
+  },
+  {
+   "text": [
+    "Fit from the left.\nPut the end holes of the 9L rod over both pivots without bending it.",
+    "Sett inn fra venstre.\nTre endehullene i 9L-stangen på begge tappene uten å bøye stangen.",
+    "Установите слева.\nНаденьте крайние отверстия тяги 9L на оба шарнира, не сгибая тягу.",
+    "Von links einsetzen.\nSetze die Endlöcher der 9L-Stange ohne Biegen auf beide Zapfen."
+   ],
+   "parts": "40490-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.\nPut the end holes of the 9L rod over both pivots without bending it.",
+    "Sett inn fra høyre.\nTre endehullene i 9L-stangen på begge tappene uten å bøye stangen.",
+    "Установите справа.\nНаденьте крайние отверстия тяги 9L на оба шарнира, не сгибая тягу.",
+    "Von rechts einsetzen.\nSetze die Endlöcher der 9L-Stange ohne Biegen auf beide Zapfen."
+   ],
+   "parts": "40490-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.\nFit the round end first. The axle end faces out.",
+    "Sett inn fra høyre.\nSett den runde enden inn først. Akselenden peker ut.",
+    "Установите справа.\nВставьте круглым концом вперёд. Конец с крестом смотрит наружу.",
+    "Von rechts einsetzen.\nStecke zuerst das runde Ende ein. Das Achsende zeigt nach außen."
+   ],
+   "parts": "43093-1:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.\nFit the round end first. The axle end faces out.",
+    "Sett inn fra venstre.\nSett den runde enden inn først. Akselenden peker ut.",
+    "Установите слева.\nВставьте круглым концом вперёд. Конец с крестом смотрит наружу.",
+    "Von links einsetzen.\nStecke zuerst das runde Ende ein. Das Achsende zeigt nach außen."
+   ],
+   "parts": "43093-1:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "32009-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "32009-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "32062-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "32062-4:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "60483-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "60483-0:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "2780-0:2"
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "2780-0:2"
+  },
+  {
+   "text": [
+    "Fit from the left.",
+    "Sett inn fra venstre.",
+    "Установите слева.",
+    "Von links einsetzen."
+   ],
+   "parts": "64393-15:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Fit from the right.",
+    "Sett inn fra høyre.",
+    "Установите справа.",
+    "Von rechts einsetzen."
+   ],
+   "parts": "64681-15:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Make the supports, the shelf and the box first, see Projects. Together, lower the head shaft onto B. Secure the base. Keep all motors unplugged.\nSupport the head. Centre B. Set D as in step 120. Turn A by hand. Mark the pad face fully back.\nMeasure back from the mark. Posts at 57 mm. One 3 mm strap per stack at 56 mm under the trim. Check the mark again. Never aim at a face.",
+    "Lag først støttene, hyllen og kassen, se Prosjekter. Senk akselen på hodet ned i B sammen. Fest basen. La alle motorkablene være frakoblet.\nStøtt hodet. Sentrer B. Still D som i trinn 120. Drei A for hånd. Merk av forsiden av platen når den står lengst bak.\nMål bakover fra merket. Støtter ved 57 mm. Én 3 mm rem per stabel ved 56 mm under panelet. Sjekk merket igjen. Sikt aldri mot ansiktet.",
+    "Сначала сделайте опоры, полку и ящик, см. «Проекты». Вместе опустите ось головки в B. Закрепите основание. Не подключайте моторы.\nПоддержите головку. Выровняйте B. Поставьте D как в шаге 120. Поверните A рукой. Отметьте переднюю грань толкателя в крайнем заднем положении.\nОтмеряйте назад от метки. Опоры на 57 мм. На 56 мм обведите каждую стопку лентой 3 мм под панелью. Проверьте метку. Никогда не цельтесь в лицо.",
+    "Baut zuerst die Stützen, die Ablage und den Kasten, siehe Projekte. Senkt die Kopfachse gemeinsam in B. Befestigt die Grundplatte. Lasst die Motorkabel ab.\nStützt den Kopf. Stellt B mittig und D wie in Schritt 120. Dreht A von Hand. Markiert die Vorderkante der Platte ganz hinten.\nMesst von der Marke nach hinten. Stützen bei 57 mm. Bei 56 mm je ein 3 mm breiter Gurt pro Stapel unter der Blende. Prüft die Marke. Zielt nie auf ein Gesicht."
+   ],
+   "parts": "",
+   "detail": 3
+  },
+  {
+   "text": [
+    "The cover shows no leads. Colours trace their paths. Only an adult connects A, 1 and 4 for play. See 351.\nA, 35 cm from the upper motor. Keep both latches and the slider clear.\nKeep the first two bends on the tilting head. Leave the long run free to flex.",
+    "Forsiden viser ingen kabler. Fargene viser rutene. Bare en voksen kobler til A, 1 og 4 for spill. Se 351.\nA, 35 cm fra øvre motor. Hold begge låsene og sleiden fri.\nLa de to første bøyene følge det vippbare hodet. La den lange delen bøye seg fritt.",
+    "На обложке проводов нет. Цвета показывают их пути. Для игры только взрослый подключает A, 1 и 4. См. 351.\nA, 35 см от верхнего мотора. Оставьте свободными обе защёлки и каретку.\nПервые два изгиба должны двигаться с наклонной головкой. Оставьте длинный участок свободным.",
+    "Das Titelbild zeigt keine Kabel. Farben zeigen die Wege. Nur Erwachsene schließen A, 1 und 4 zum Spiel an. Siehe 351.\nA, 35 cm vom oberen Motor. Halte beide Rasten und den Schlitten frei.\nBeide ersten Biegungen folgen dem schwenkbaren Kopf. Lass den langen Abschnitt frei beweglich."
+   ],
+   "parts": "11146-0:1",
+   "chapter": [
+    "Leads",
+    "Kabler",
+    "Кабели",
+    "Kabel"
+   ],
+   "detail": 3
+  },
+  {
+   "text": [
+    "B, 25 cm from the upright motor. Leave it disconnected.\nThe socket faces down. The cable curves above the runners with its latch clear.",
+    "B, 25 cm fra stående motor. La den være frakoblet.\nKontakten vender ned. Ledningen buer over meiene med låsen fri.",
+    "B, 25 см от вертикального мотора. Не подключайте его.\nРазъём направлен вниз. Кабель огибает полозья сверху, защёлка свободна.",
+    "B, 25 cm vom stehenden Motor. Lass ihn ausgesteckt.\nDie Buchse zeigt nach unten. Das Kabel verläuft über den Kufen mit freier Rastnase."
+   ],
+   "parts": "11145-0:1",
+   "detail": 4
+  },
+  {
+   "text": [
+    "D, 35 cm from the lower large motor. Leave it disconnected.\nThe loop stays outside the links with both latches clear.",
+    "D, 35 cm fra den nedre store motoren. La den være frakoblet.\nSløyfen ligger utenfor stagene med begge låsene fri.",
+    "D, 35 см от нижнего большого мотора. Не подключайте его.\nПетля проходит снаружи тяг, защёлки свободны.",
+    "D, 35 cm vom unteren großen Motor. Lass ihn ausgesteckt.\nDie Schlaufe liegt außerhalb der Stangen. Beide Rasten bleiben frei."
+   ],
+   "parts": "11146-0:1",
+   "detail": 3
+  },
+  {
+   "text": [
+    "25 cm to input 1. The picture shows storage.\nFor play remove the switch from 84 with both pins. Set it outside the cover.",
+    "25 cm til inngang 1. Bildet viser oppbevaring.\nTil spill tar du av bryteren fra 84 med begge pinnene. Legg den utenfor dekselet.",
+    "25 см ко входу 1. На рисунке положение для хранения.\nДля игры снимите кнопку из шага 84 с обоими штифтами. Оставьте снаружи кожуха.",
+    "25 cm an Eingang 1. Das Bild zeigt die Parkposition.\nZum Spielen nimm den Taster aus 84 mit beiden Stiften ab. Lege ihn außerhalb der Haube ab."
+   ],
+   "parts": "11145-0:1",
+   "detail": 4
+  },
+  {
+   "text": [
+    "50 cm from the infrared sensor to 4. Leave slack for tilt. Keep both latches and the sensor windows clear.\nPlease report any problem with its step number.",
+    "50 cm fra IR-sensoren til 4. Gi slakk ved vipping. Hold begge låseflikene og sensorvinduene frie.\nMeld fra om problemer med trinnnummer.",
+    "50 см от ИК-датчика к 4. Оставьте запас для наклона. Не закрывайте защёлки и окна датчика.\nСообщите о проблемах, указав номер шага.",
+    "50 cm vom Infrarotsensor an 4. Lass Spiel für die Neigung. Halte beide Rastnasen und die Sensorfenster frei.\nBitte melde Probleme mit der Schrittnummer."
+   ],
+   "parts": "11147-0:1",
+   "detail": 3
+  }
+ ]
+}
