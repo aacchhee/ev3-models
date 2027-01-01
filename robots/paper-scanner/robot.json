@@ -1,0 +1,8 @@
+{
+  "name": "Paper scanner",
+  "guide": "illustrated",
+  "model": "cad/variants/paper-scanner/models/paper-scanner/model.ldr",
+  "api": [
+    "paper-scanner"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "paper-scanner",
+  "group": "Brick Studio",
+  "author": "Brick Studio",
+  "url": "https://javiercordero.info/software/ev3-image-scanner/",
+  "kind": "ownModel",
+  "profiles": [
+    {
+      "id": "paper-scanner",
+      "name": "Paper scanner",
+      "kit": 45544,
+      "lesson": "paper-scanner",
+      "ports": {
+        "1": "touch",
+        "2": "ultrasonic",
+        "3": "color",
+        "C": "large",
+        "B": "large"
+      },
+      "optional": ""
+    }
+  ]
+}
