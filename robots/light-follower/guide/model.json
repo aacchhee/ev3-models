@@ -1212,20 +1212,20 @@
     },
     {
       "text": [
-        "1. Power off. Plug into 3 and keep the loop outside the gears.\n2. Support the head and check free travel by hand.\n3. Tape a scale to each fixed side and a pointer to each moving side.\nCentre scales on the pivots. Pointers go on the turntable and head. Mark level 0° and mark + where hand tilt increases B.",
-        "1. Slå av. Koble til 3 og hold løkken utenfor tannhjulene.\n2. Støtt hodet og prøv hele bevegelsen for hånd.\n3. Teip en gradskive på hver faste del og en viser på hver bevegelige del.\nSentrer skivene på aksene. Fest visere på dreiefot og hode. Merk vannrett 0° og + der B øker ved håndvipp.",
-        "1. Выключите питание. Подключите 3, петлю отведите от шестерён.\n2. Поддерживая головку, проверьте ход вручную.\n3. На неподвижных частях закрепите шкалы, на подвижных стрелки.\nЦентры шкал на осях, стрелки на поворотном столе и головке. Отметьте горизонталь 0° и знаком + наклон, при котором B растёт.",
-        "1. Ausschalten. 3 anschließen und Schlaufe von Zahnrädern fernhalten.\n2. Kopf stützen und Weg von Hand prüfen.\n3. An den festen Teilen je eine Skala, an den bewegten je einen Zeiger ankleben.\nSkalen auf den Achsen zentrieren. Zeiger an Drehteller und Kopf. Waagerecht 0° markieren und + dort, wo B beim Kippen steigt."
+        "1. Power off. Plug into 3 and keep the loop outside the gears.\n2. Support the head and check free travel by hand.\n3. Tape a scale to each fixed side and a pointer to each moving side.\nCentre scales on the pivots. Pointers go on the turntable and head.",
+        "1. Slå av. Koble til 3 og hold løkken utenfor tannhjulene.\n2. Støtt hodet og prøv hele bevegelsen for hånd.\n3. Teip en gradskive på hver faste del og en viser på hver bevegelige del.\nSentrer skivene på aksene. Fest visere på dreiefot og hode.",
+        "1. Выключите питание. Подключите 3, петлю отведите от шестерён.\n2. Поддерживая головку, проверьте ход вручную.\n3. На неподвижных частях закрепите шкалы, на подвижных стрелки.\nЦентры шкал на осях, стрелки на поворотном столе и головке.",
+        "1. Ausschalten. 3 anschließen und Schlaufe von Zahnrädern fernhalten.\n2. Kopf stützen und Weg von Hand prüfen.\n3. An den festen Teilen je eine Skala, an den bewegten je einen Zeiger ankleben.\nSkalen auf den Achsen zentrieren. Zeiger an Drehteller und Kopf."
       ],
       "parts": "",
       "detail": 2
     },
     {
       "text": [
-        "1. Record only. Hold the lens face vertical. Mark zero when 1 first changes from released to pressed.\n2. Turn away 5°. Expect 1 released and C down 15°. Stop otherwise.\n3. Check both tilts ±40° at 5° and 125°. Follow Projects for each recording.\nScale 5°, 65° straight ahead, 125° gives α = −60°, 0°, +60°. Check +5° on B per degree of positive tilt.",
-        "1. Bare registrer. Hold linseflaten loddrett. Merk null idet 1 går fra ute til inne.\n2. Drei 5° bort. Sjekk at 1 er ute og C har gått ned 15°. Stopp ellers.\n3. Prøv ±40° ved 5° og 125°. Følg Prosjekter for hvert opptak.\n5°, 65° rett fram og 125° gir α = −60°, 0°, +60°. Sjekk +5° på B per grad positiv vipp.",
-        "1. Только запись. Держите окно вертикально. Ноль при первом срабатывании 1 из свободного положения.\n2. Отведите на 5°. Кнопка отпущена, изменение C −15°. Иначе стоп.\n3. Проверьте ±40° при 5° и 125°. Для каждой записи смотрите проекты.\nШкала 5°, 65° прямо, 125° даёт α = −60°, 0°, +60°. Проверьте +5° по B на градус положительного наклона.",
-        "1. Nur aufzeichnen. Sensorfläche senkrecht halten. Erstes Schalten von 1 aus freier Lage als Null markieren.\n2. 5° wegdrehen. 1 muss frei sein, C um 15° sinken. Sonst stoppen.\n3. ±40° bei 5° und 125° prüfen. Für jede Aufnahme Projekte folgen.\n5°, 65° geradeaus, 125° ergeben α = −60°, 0°, +60°. Je Grad positiver Neigung B +5° prüfen."
+        "1. Record only. Hold the lens face vertical. Mark zero when 1 first changes from released to pressed. Mark level 0° and mark + where hand tilt increases B.\n2. Turn away 5°. Expect 1 released and C down 15°. Stop otherwise.\n3. Check both tilts ±40° at 5° and 125°. Follow Projects for each recording.\nScale 5°, 65° straight ahead, 125° gives α = −60°, 0°, +60°. Check +5° on B per degree of positive tilt.",
+        "1. Bare registrer. Hold linseflaten loddrett. Merk null idet 1 går fra ute til inne. Merk vannrett 0° og + der B øker ved håndvipp.\n2. Drei 5° bort. Sjekk at 1 er ute og C har gått ned 15°. Stopp ellers.\n3. Prøv ±40° ved 5° og 125°. Følg Prosjekter for hvert opptak.\n5°, 65° rett fram og 125° gir α = −60°, 0°, +60°. Sjekk +5° på B per grad positiv vipp.",
+        "1. Только запись. Держите окно вертикально. Ноль при первом срабатывании 1 из свободного положения. Отметьте горизонталь 0° и знаком + наклон, при котором B растёт.\n2. Отведите на 5°. Кнопка отпущена, изменение C −15°. Иначе стоп.\n3. Проверьте ±40° при 5° и 125°. Для каждой записи смотрите проекты.\nШкала 5°, 65° прямо, 125° даёт α = −60°, 0°, +60°. Проверьте +5° по B на градус положительного наклона.",
+        "1. Nur aufzeichnen. Sensorfläche senkrecht halten. Erstes Schalten von 1 aus freier Lage als Null markieren. Waagerecht 0° markieren und + dort, wo B beim Kippen steigt.\n2. 5° wegdrehen. 1 muss frei sein, C um 15° sinken. Sonst stoppen.\n3. ±40° bei 5° und 125° prüfen. Für jede Aufnahme Projekte folgen.\n5°, 65° geradeaus, 125° ergeben α = −60°, 0°, +60°. Je Grad positiver Neigung B +5° prüfen."
       ],
       "parts": "",
       "detail": 2

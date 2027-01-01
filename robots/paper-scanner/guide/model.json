@@ -185,10 +185,10 @@
     {
       "parts": "32140-4:1 2780-0:2 3673-71:1 4519-71:1",
       "text": [
-        "Fit the red angle with the short pins.\nSlide the grey 3L axle into the cross hole until the ends are flush.\nPass it through the end hole of the 13L runner while a partner holds the spacer.",
-        "Fest den røde vinkelen med de korte pinnene.\nSkyv den grå 3L-akslingen gjennom krysshullet til endene ligger plant.\nFør den gjennom endehullet i 13L-skinnen mens en annen holder mellomstykket.",
-        "Закрепите красный уголок короткими штифтами.\nВставьте серую ось 3L в крестовое отверстие заподлицо.\nПроведите её через крайнее отверстие рейки 13L, пока напарник держит планку.",
-        "Befestige den roten Winkel mit den kurzen Stiften.\nStecke die graue 3L-Achse bündig durch das Kreuzloch.\nDurch das Endloch der 13L-Schiene führen. Zweite Person hält das Zwischenstück."
+        "1. Fit the red angle with the short pins. Have a partner hold the layers.\n2. Push the grey 3L axle through the angle, green spacer and end hole of the 13L runner until flush.",
+        "1. Fest den røde vinkelen med korte pinner. La en annen holde lagene sammen.\n2. Skyv den grå 3L-akselen gjennom vinkelen, det grønne mellomstykket og endehullet på 13L-skinnen til endene flukter.",
+        "1. Закрепите красный уголок короткими штифтами. Напарник придерживает детали.\n2. Вставьте серую ось 3L через уголок, зелёную планку и крайнее отверстие рейки 13L заподлицо.",
+        "1. Roten Winkel mit kurzen Stiften anbringen. Zweite Person hält die Teile zusammen.\n2. Graue 3L-Achse durch Winkel, grünes Zwischenstück und Endloch der 13L-Schiene bündig einschieben."
       ],
       "detail": 2
     },
@@ -292,10 +292,10 @@
     {
       "parts": "32140-4:1 2780-0:2 3673-71:1 4519-71:1",
       "text": [
-        "Fit the red angle with the short pins.\nSlide the grey 3L axle into the cross hole until the ends are flush.\nPass it through the end hole of the 13L runner while a partner holds the spacer.",
-        "Fest den røde vinkelen med de korte pinnene.\nSkyv den grå 3L-akslingen gjennom krysshullet til endene ligger plant.\nFør den gjennom endehullet i 13L-skinnen mens en annen holder mellomstykket.",
-        "Закрепите красный уголок короткими штифтами.\nВставьте серую ось 3L в крестовое отверстие заподлицо.\nПроведите её через крайнее отверстие рейки 13L, пока напарник держит планку.",
-        "Befestige den roten Winkel mit den kurzen Stiften.\nStecke die graue 3L-Achse bündig durch das Kreuzloch.\nDurch das Endloch der 13L-Schiene führen. Zweite Person hält das Zwischenstück."
+        "1. Fit the red angle with the short pins. Have a partner hold the layers.\n2. Push the grey 3L axle through the angle, green spacer and end hole of the 13L runner until flush.",
+        "1. Fest den røde vinkelen med korte pinner. La en annen holde lagene sammen.\n2. Skyv den grå 3L-akselen gjennom vinkelen, det grønne mellomstykket og endehullet på 13L-skinnen til endene flukter.",
+        "1. Закрепите красный уголок короткими штифтами. Напарник придерживает детали.\n2. Вставьте серую ось 3L через уголок, зелёную планку и крайнее отверстие рейки 13L заподлицо.",
+        "1. Roten Winkel mit kurzen Stiften anbringen. Zweite Person hält die Teile zusammen.\n2. Graue 3L-Achse durch Winkel, grünes Zwischenstück und Endloch der 13L-Schiene bündig einschieben."
       ],
       "detail": 1
     },
@@ -709,6 +709,12 @@
       "Nach 68 festen glatten Karton 210 × 254 × 0,5 mm mittig auf beide Rampen legen. Beginn 48 mm vor der Walzenachse. Außenkante waagerecht auf festen Stapeln etwa 97 mm hoch abstützen. Linse bis Papier 7–8 mm. Bei Durchhang oder Reibung stoppen."
     ],
     [
+      "Mark both sides of the card at sheet length minus 50 mm from the axle (247 mm for A4). Extend both marks onto fixed tape tabs outside the paper before loading.",
+      "Merk begge sider av kartongen i en avstand fra akselen lik arklengden minus 50 mm (247 mm for A4). Forleng begge merkene på faste teipfliker utenfor arket før innlegging.",
+      "От оси отложите по краям картона длину листа минус 50 мм (247 мм для A4). Перед загрузкой продлите обе метки на выступающие за лист закреплённые полоски ленты.",
+      "An beiden Seiten des Kartons Blattlänge minus 50 mm ab Achse markieren (247 mm für A4). Beide Marken vor dem Einlegen auf feste Klebestreifen neben dem Blatt verlängern."
+    ],
+    [
       "Use Record only. With motors idle, move B away from switch 1 and feed C forward by 10 mm each. Expect about +102° each. Check black and white on 3. Return to electrical closure on 1. Mark this point and back off 4 mm. Verify 1 is released.",
       "Velg Bare registrer. Med motorene i ro flytter dere B bort fra bryter 1 og C i materetningen, begge 10 mm. Vent omtrent +102° på hver. Prøv svart og hvitt på 3. Gå tilbake til 1 skifter verdi. Merk punktet og trekk 4 mm tilbake. Sjekk at 1 er ute.",
       "В режиме записи без запуска вручную сдвиньте B от кнопки и C вперёд на 10 мм. Ожидайте около +102° на каждой оси. Проверьте чёрное и белое на 3. Вернитесь до смены значения 1. Отметьте точку, отступите 4 мм и проверьте отпускание.",
@@ -719,6 +725,12 @@
       "Før hvert forsøk, også etter Tilbake, stiller dere B for hånd 4 mm fra første elektriske kontakt. Sjekk at 1 er ute.",
       "Перед каждой попыткой, в том числе после отмены, вручную верните B на 4 мм от первого срабатывания. Проверьте, что 1 отпущена.",
       "Vor jedem Versuch, auch nach Zurück, B von Hand auf 4 mm Abstand zum ersten Schaltpunkt stellen. Prüfen, dass 1 frei ist."
+    ],
+    [
+      "First do two feed tests. Press Back at the prompt. If both corners stop consistently 2 mm short, add 2 to tillegg. Subtract any excess instead. Keep 3–20 mm. Reload and check again. Stop for skew, slip or reverse travel.",
+      "Prøv matingen to ganger først. Trykk Tilbake ved meldingen. Stopper begge hjørnene hver gang 2 mm for tidlig, øk tillegg med 2. Trekk fra hvis arket går for langt. Hold tillegg innen 3–20 mm. Legg inn på nytt og sjekk. Stopp ved skjevhet, sluring eller feil retning.",
+      "Дважды проверьте подачу, выходя по запросу кнопкой Назад. При постоянной недодаче 2 мм с обеих сторон прибавьте 2 к tillegg. Избыток вычтите. Пределы 3–20 мм. Загрузите снова и проверьте. При перекосе, скольжении или обратном ходе остановитесь.",
+      "Zweimal beim Hinweis mit Zurück abbrechen. Fehlen an beiden Ecken jedes Mal 2 mm, tillegg um 2 erhöhen. Überschuss abziehen. Bereich 3–20 mm. Neu einlegen und prüfen. Bei Schieflauf, Schlupf oder falscher Richtung stoppen."
     ],
     [
       "Before starting, place the sheet face up against both tyres. Keep 2 clear. At the bottom open Model files → A1_B2.py → Open code. Choose Run code and record.",
@@ -733,16 +745,10 @@
       "A1_B2.py · B° C° 3 (%) row col ready · 25 ms × 300 s · ohne Ereignisse"
     ],
     [
-      "Mark both sides of the card at sheet length minus 50 mm from the axle (247 mm for A4). Centre within 8 s. After feed compare both trailing corners, not the hidden ticks. Right within 10 s only if both are within 1 mm. Otherwise Back. Extend both marks onto fixed tape tabs outside the paper before loading.",
-      "Merk begge sider av kartongen i en avstand fra akselen lik arklengden minus 50 mm (247 mm for A4). Trykk og slipp midt innen 8 s. Etter mating sjekker dere de to bakre hjørnene. Trykk og slipp høyre innen 10 s bare hvis begge treffer innen 1 mm. Ellers Tilbake. Forleng begge merkene på faste teipfliker utenfor arket før innlegging.",
-      "От оси отложите по краям картона длину листа минус 50 мм (247 мм для A4). Нажмите и отпустите центр за 8 с. После подачи сверьте оба задних угла. Нажмите и отпустите правую за 10 с только при отклонениях до 1 мм. Иначе Назад. Перед загрузкой продлите обе метки на выступающие за лист закреплённые полоски ленты.",
-      "An beiden Seiten des Kartons Blattlänge minus 50 mm ab Achse markieren (247 mm für A4). Mitte binnen 8 s drücken und loslassen. Nach Einzug beide hinteren Ecken prüfen. Rechts binnen 10 s drücken und loslassen, nur wenn beide auf 1 mm stimmen. Sonst Zurück. Beide Marken vor dem Einlegen auf feste Klebestreifen neben dem Blatt verlängern."
-    ],
-    [
-      "First do two feed tests. Press Back at the prompt. If both corners stop consistently 2 mm short, add 2 to tillegg. Subtract any excess instead. Keep 3–20 mm. Reload and check again. Stop for skew, slip or reverse travel.",
-      "Prøv matingen to ganger først. Trykk Tilbake ved meldingen. Stopper begge hjørnene hver gang 2 mm for tidlig, øk tillegg med 2. Trekk fra hvis arket går for langt. Hold tillegg innen 3–20 mm. Legg inn på nytt og sjekk. Stopp ved skjevhet, sluring eller feil retning.",
-      "Дважды проверьте подачу, выходя по запросу кнопкой Назад. При постоянной недодаче 2 мм с обеих сторон прибавьте 2 к tillegg. Избыток вычтите. Пределы 3–20 мм. Загрузите снова и проверьте. При перекосе, скольжении или обратном ходе остановитесь.",
-      "Zweimal beim Hinweis mit Zurück abbrechen. Fehlen an beiden Ecken jedes Mal 2 mm, tillegg um 2 erhöhen. Überschuss abziehen. Bereich 3–20 mm. Neu einlegen und prüfen. Bei Schieflauf, Schlupf oder falscher Richtung stoppen."
+      "Centre within 8 s. After feed compare both trailing corners, not the hidden ticks. Right within 10 s only if both are within 1 mm. Otherwise Back.",
+      "Trykk og slipp midt innen 8 s. Etter mating sjekker dere de to bakre hjørnene. Trykk og slipp høyre innen 10 s bare hvis begge treffer innen 1 mm. Ellers Tilbake.",
+      "Нажмите и отпустите центр за 8 с. После подачи сверьте оба задних угла. Нажмите и отпустите правую за 10 с только при отклонениях до 1 мм. Иначе Назад.",
+      "Mitte binnen 8 s drücken und loslassen. Nach Einzug beide hinteren Ecken prüfen. Rechts binnen 10 s drücken und loslassen, nur wenn beide auf 1 mm stimmen. Sonst Zurück."
     ],
     [
       "Save the full CSV. Require 121 points and at least two final rows with v_ready = 2.",
