@@ -79,9 +79,44 @@ class Remote(TestCase):
         self.assertTrue(all(truck.stopped[p] == "brake" for p in "ABC"))
         return result
 
+    def test_staggered_buttons_take_the_pair_before_turn_or_trim(self):
+        for first, pair in ((1, 5), (3, 5), (2, 8), (4, 8)):
+            for gap in (.04, .08, .12):
+                with self.subTest(first=first, gap=gap):
+                    truck = Truck([[0, 0], [.30, first], [.30 + gap, pair], [1.5, 0]], stop=3)
+                    self.run_truck(truck)
+                    self.assertEqual(len(truck.legs), 1)
+                    stop, b, c, angle, _, _ = truck.legs[0]
+                    self.assertAlmostEqual(stop, 1.5, delta=.025)
+                    self.assertEqual(b, c)
+                    self.assertGreater(b if pair == 5 else -b, 100)
+                    self.assertEqual(angle, 0)
+                    self.assertEqual(truck.position["A"], 0)
+
     def test_studio_file_compiles(self):
         compiled = Lesson(PROGRAM).compile()
         self.assertTrue(compiled.startswith(b"LEGO"))
+
+    def test_steering_motor_on_either_rear_port_inhibits_motion(self):
+        _, required = Lesson(PROGRAM).robot().compile_with_ports()
+        self.assertIsNone(required.mismatch({"A": 8, "B": 7, "C": 7, "4": 33}))
+        for swapped in "BC":
+            fitted = {"A": 7, "B": 7, "C": 7, "4": 33, swapped: 8}
+            self.assertIsNotNone(required.mismatch(fitted))
+
+    def test_brake_monitors_leave_the_spare_port_free(self):
+        for steering in "AD":
+            for left, right in ("BC", "CB"):
+                text = SOURCE.read_text(encoding="utf8")
+                for name, old, new in (("STEERING", "A", steering), ("LEFT", "B", left), ("RIGHT", "C", right)):
+                    text = text.replace(f'{name} = "{old}"', f'{name} = "{new}"')
+                lesson = Lesson(from_python(text, wrapper_module="studio"))
+                _, scan = lesson.robot().compile_with_ports()
+                fitted = dict.fromkeys("ABCD1234", 126)
+                fitted.update({steering: 8, left: 7, right: 7, "4": 33})
+                self.assertIsNone(scan.mismatch(fitted))
+                for required in (steering, left, right, "4"):
+                    self.assertIsNotNone(scan.mismatch({**fitted, required: 126}))
 
     def test_port_changes_and_duplicate_motor_inhibit(self):
         source = SOURCE.read_text(encoding="utf8")

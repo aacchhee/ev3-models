@@ -6,8 +6,10 @@ from unittest import TestCase
 from ev3libs import Machine, Simulator, from_python
 from tests.test_chebyshev_wheelchair import Floor
 from tests.test_open_rocker import Tab
+from tests.test_play_disks import Disks
 from tests.test_three_axis_grabber import Stops
 from tests.test_trunk_lifter import Elephant
+from tests.test_twin_ball_collector import Floor as Lanes
 
 ROBOTS = Path(__file__).resolve().parents[1] / "robots"
 
@@ -154,3 +156,18 @@ class MotorStartTests(TestCase):
                 run("chebyshev-wheelchair", name, sim)
                 shown = [str(v[0]) for v in sim.screen.values()]
                 self.assertNotIn("Drive fault", shown)
+
+    def test_healthy_robots_finish_with_late_motors(self):
+        for delay in (0.03, 0.06, 0.1):
+            with self.subTest(delay=delay):
+                for name in ("collect", "carry", "retain"):
+                    lanes = late(Lanes, delay)()
+                    run("twin-ball-collector", name, lanes, 130)
+                    self.assertEqual(lanes.light, "orange", name)
+                for name, gap in (("wall", 500), ("smooth", 700)):
+                    chair = late(Floor, delay)(gap)
+                    run("chebyshev-wheelchair", name, chair)
+                    self.assertNotIn("Drive fault", [row[0] for row in chair.screen.values()])
+                disks = Disks((.8, .5), lag=delay)
+                run("ev3ram-coin-pusher", "push", disks, 110)
+                self.assertEqual(disks.received, ["marked"])

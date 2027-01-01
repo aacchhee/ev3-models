@@ -76,9 +76,51 @@ class LowTowerCraneTests(TestCase):
                     self.assertFalse(sim.on_tray)
                     if fault not in ("slip","drop","tray"):
                         self.assertLess(sim.high,1)
-                    self.assertEqual(sim.lost, fault=="slip")
+                    self.assertFalse(sim.lost)
+                    if fault == "slip":
+                        self.assertTrue(sim.pin_load and sim.locked and sim.gate)
                     if fault=="tray":
                         self.assertTrue(sim.gate)
+
+    def test_each_pulse(self):
+        for name in self.jobs:
+            for rate in (.7,1.25):
+                for delay in (0,.04,.08):
+                    for mass in (2,4):
+                        with self.subTest(name=name, rate=rate, delay=delay, mass=mass):
+                            sim=Lift(rate=rate,mass=mass,pulse_delay=delay,settlement=.85)
+                            self.assertIn("Check tray",self.trial(name,sim))
+                            self.assertTrue(sim.on_tray and not sim.lost)
+                            self.assertAlmostEqual(sim.slide_loss,.85)
+                            self.assertLess(sim.cup_loss,1)
+                            self.assertTrue(sim.extract() and sim.pinned_open)
+
+    def test_locks_and_clearance(self):
+        for name in self.jobs:
+            for fault in ("no_lock","no_pin","creep","rebound","jamopen","backopen","backslide"):
+                with self.subTest(name=name,fault=fault):
+                    sim=Lift(fault=fault)
+                    screen=self.trial(name,sim)
+                    self.assertFalse(sim.extract() or sim.lost)
+                    self.assertEqual(sim.on_tray,fault not in ("no_lock","creep"))
+                    if fault not in ("no_pin","rebound"):
+                        self.assertIn("Support arm",screen)
+                    if fault in ("jamopen","backopen"):
+                        self.assertTrue(sim.gate)
+                        self.assertIn(sim.open_pulses,range(1,5))
+                        if fault == "backopen":
+                            self.assertGreater(sim.open_peak, sim.position["A"])
+                        else:
+                            self.assertEqual(sim.open_peak, sim.position["A"])
+            for movement in (-2,2):
+                sim=Lift()
+                self.assertIn("Check tray",self.trial(name,sim))
+                sim.position["D"] += movement
+                self.assertFalse(sim.extract())
+            sim=Lift(settlement=1.01)
+            self.assertIn("Support arm",self.trial(name,sim))
+            self.assertFalse(sim.on_tray or sim.extract())
+            self.assertTrue(sim.locked and sim.gate)
 
     def test_extraction(self):
         self.assertLess(Lift.withdrawal(23,6),0)
@@ -99,7 +141,19 @@ class LowTowerCraneTests(TestCase):
         self.assertGreater((18-8)/2-1-1,2)
         for deg in range(8,24):
             a=radians(deg)
-            self.assertGreater(96*sin(a)+36*(1-cos(a))-3,10)
+            self.assertGreater(94.1*sin(a)+36.4*(1-cos(a))-3,10)
+
+    def test_stationary_tray(self):
+        for neck in (80, 82, 84):
+            self.assertGreater(Lift.entry(6.5, neck=neck), 2)
+            self.assertLess(Lift.entry(0, neck=neck), 0)
+        for i in range(231):
+            angle = i / 10
+            self.assertGreater(Lift.edge(angle), 8.5)
+            self.assertLess(5 + Lift.rise(angle) + 20, 62)
+        self.assertLess(Lift.edge(15, 15), 0)
+        self.assertGreater(67.5 - 63, 4)
+        self.assertGreater(63 - 59.6, 3)
 
     def test_hand_only(self):
         for buttons in (0, [(0, 3), (6, 1)], [(0, 1), (10, 3)]):

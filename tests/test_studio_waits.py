@@ -52,7 +52,7 @@ class RoundTiming(TestCase):
         # jaw at minus power. RAC3R recentres on release.
         # SPIK3R checks shaft positions and limits consecutive IR requests.
         # Porter uses encoder corrections and watches SEEK during motion.
-        self.assertEqual(digest.hexdigest(), "7853651890bfa9611d02957306e9b684d78005b92926eb8ab0e347b2010cdf58")
+        self.assertEqual(digest.hexdigest(), "66b39b9fbe83050abdb67d8f987e8fb8d4ec41872930ff48553cee48da2f252b")
         # key 4 in dinosaur can just display a prompt. A new key 9 in
         # the remaining three can just change the LED. These really can poll.
         # Porter waits 200 ms on every repeat. Only the exit pass skips the wait.

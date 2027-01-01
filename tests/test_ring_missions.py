@@ -96,9 +96,11 @@ class RingMissions(TestCase):
                 with self.subTest(distance=distance, bearing=bearing):
                     lane = self.run_lane(Lane(SAM, distance, bearing=bearing, slip=.08))
                     self.assertAlmostEqual(lane.yaw, bearing, delta=.1)
-                    self.assertTrue(32 <= lane.distance <= 40)
-                    self.assertGreater(lane.forward, distance-41)
-                    self.assertGreater(44-lane.distance, 3)  # scoop overlap
+                    self.assertTrue(53 <= lane.distance <= 60)
+                    self.assertGreater(lane.forward, distance-61)
+                    self.assertGreater(64-lane.distance, 3)  # scoop overlap
+                    # Nearest wire 9 mm behind the tips. Allow 8 mm of range bias.
+                    self.assertGreater(lane.distance - 52 + 9, 9)
                     self.assertEqual(self.run_lane(Lane(SAM, distance, bearing, disabled=True)).forward, 0)
 
     def test_no_arm_no_motion(self):
