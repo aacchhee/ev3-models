@@ -18,6 +18,8 @@ Sett trykksensoren nærmest deg. A er til venstre og D til høyre.
 
 Stelle den Berührungssensor zu dir. A ist links, D rechts.
 
+[FEED.md](FEED.md)
+
 ### 1 / 228
 
 ![1](guide/1.webp)
@@ -182,6 +184,8 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 
 ![9](guide/9.webp)
 
+![9 · 1](guide/9-d.webp)
+
 **EN**
 
 1. Push the red axle halfway in.
@@ -345,6 +349,8 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 ### 17 / 228
 
 ![17](guide/17.webp)
+
+![17 · 1](guide/17-d.webp)
 
 **EN**
 
@@ -646,6 +652,8 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 
 ![32](guide/32.webp)
 
+![32 · 1](guide/32-d.webp)
+
 **EN**
 
 1. Push the pin in halfway.
@@ -725,6 +733,8 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 ### 36 / 228
 
 ![36](guide/36.webp)
+
+![36 · 1](guide/36-d.webp)
 
 **EN**
 
@@ -850,6 +860,8 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 
 ![42](guide/42.webp)
 
+![42 · 1](guide/42-d.webp)
+
 **EN**
 
 1. Start on the far side in the main picture.
@@ -914,6 +926,8 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 
 ![45](guide/45.webp)
 
+![45 · 1](guide/45-d.webp)
+
 **EN**
 
 1. Start on the far side in the main picture.
@@ -937,6 +951,8 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 ### 46 / 228
 
 ![46](guide/46.webp)
+
+![46 · 1](guide/46-d.webp)
 
 **EN**
 
@@ -982,6 +998,8 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 
 ![48](guide/48.webp)
 
+![48 · 1](guide/48-d.webp)
+
 **EN**
 
 1. Start on the far side in the main picture.
@@ -1005,6 +1023,8 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 ### 49 / 228
 
 ![49](guide/49.webp)
+
+![49 · 1](guide/49-d.webp)
 
 **EN**
 
@@ -1150,6 +1170,8 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 
 ![56](guide/56.webp)
 
+![56 · 1](guide/56-d.webp)
+
 **EN**
 
 1. 1 × Connector 1
@@ -1169,6 +1191,8 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 ### 57 / 228
 
 ![57](guide/57.webp)
+
+![57 · 1](guide/57-d.webp)
 
 **EN**
 
@@ -1193,6 +1217,8 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 ### 58 / 228
 
 ![58](guide/58.webp)
+
+![58 · 1](guide/58-d.webp)
 
 **EN**
 
@@ -1237,6 +1263,8 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 ### 60 / 228
 
 ![60](guide/60.webp)
+
+![60 · 1](guide/60-d.webp)
 
 **EN**
 
@@ -1286,6 +1314,8 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 
 ![62](guide/62.webp)
 
+![62 · 1](guide/62-d.webp)
+
 **EN**
 
 1. Bring the completed floor under the motor. Seat the two black pins from the T beam in the motor housing.
@@ -1305,6 +1335,8 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 ### 63 / 228
 
 ![63](guide/63.webp)
+
+![63 · 1](guide/63-d.webp)
 
 **EN**
 
@@ -1414,6 +1446,8 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 
 ![68](guide/68.webp)
 
+![68 · 1](guide/68-d.webp)
+
 **EN**
 
 1. Start on the far side in the main picture.
@@ -1437,6 +1471,10 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 ### 69 / 228
 
 ![69](guide/69.webp)
+
+![69 · 1](guide/69-d.webp)
+
+![69 · 2](guide/69-d2.webp)
 
 **EN**
 
@@ -1462,6 +1500,10 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 
 ![70](guide/70.webp)
 
+![70 · 1](guide/70-d.webp)
+
+![70 · 2](guide/70-d2.webp)
+
 **EN**
 
 1. Centre the axle in the red hub.
@@ -1481,6 +1523,10 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 ### 71 / 228
 
 ![71](guide/71.webp)
+
+![71 · 1](guide/71-d.webp)
+
+![71 · 2](guide/71-d2.webp)
 
 **EN**
 
@@ -1545,6 +1591,10 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 ### 74 / 228
 
 ![74](guide/74.webp)
+
+![74 · 1](guide/74-d.webp)
+
+![74 · 2](guide/74-d2.webp)
 
 **EN**
 
@@ -1794,6 +1844,8 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 
 ![86](guide/86.webp)
 
+![86 · 1](guide/86-d.webp)
+
 **EN**
 
 1. Push the red axle halfway in.
@@ -1957,6 +2009,8 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 ### 94 / 228
 
 ![94](guide/94.webp)
+
+![94 · 1](guide/94-d.webp)
 
 **EN**
 
@@ -2258,6 +2312,8 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 
 ![109](guide/109.webp)
 
+![109 · 1](guide/109-d.webp)
+
 **EN**
 
 1. Push the pin in halfway.
@@ -2337,6 +2393,8 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 ### 113 / 228
 
 ![113](guide/113.webp)
+
+![113 · 1](guide/113-d.webp)
 
 **EN**
 
@@ -2461,6 +2519,8 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 ### 119 / 228
 
 ![119](guide/119.webp)
+
+![119 · 1](guide/119-d.webp)
 
 **EN**
 
@@ -2666,6 +2726,8 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 
 ![129](guide/129.webp)
 
+![129 · 1](guide/129-d.webp)
+
 **EN**
 
 1. Start on the far side in the main picture.
@@ -2750,6 +2812,8 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 
 ![133](guide/133.webp)
 
+![133 · 1](guide/133-d.webp)
+
 **EN**
 
 1. 1 × Connector 1
@@ -2769,6 +2833,8 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 ### 134 / 228
 
 ![134](guide/134.webp)
+
+![134 · 1](guide/134-d.webp)
 
 **EN**
 
@@ -2793,6 +2859,8 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 ### 135 / 228
 
 ![135](guide/135.webp)
+
+![135 · 1](guide/135-d.webp)
 
 **EN**
 
@@ -2837,6 +2905,8 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 ### 137 / 228
 
 ![137](guide/137.webp)
+
+![137 · 1](guide/137-d.webp)
 
 **EN**
 
@@ -2886,6 +2956,8 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 
 ![139](guide/139.webp)
 
+![139 · 1](guide/139-d.webp)
+
 **EN**
 
 1. Bring the completed floor under the motor. Seat the two black pins from the T beam in the motor housing.
@@ -2905,6 +2977,8 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 ### 140 / 228
 
 ![140](guide/140.webp)
+
+![140 · 1](guide/140-d.webp)
 
 **EN**
 
@@ -3014,6 +3088,8 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 
 ![145](guide/145.webp)
 
+![145 · 1](guide/145-d.webp)
+
 **EN**
 
 1. Start on the far side in the main picture.
@@ -3037,6 +3113,10 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 ### 146 / 228
 
 ![146](guide/146.webp)
+
+![146 · 1](guide/146-d.webp)
+
+![146 · 2](guide/146-d2.webp)
 
 **EN**
 
@@ -3062,6 +3142,10 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 
 ![147](guide/147.webp)
 
+![147 · 1](guide/147-d.webp)
+
+![147 · 2](guide/147-d2.webp)
+
 **EN**
 
 1. Centre the axle in the red hub.
@@ -3081,6 +3165,10 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 ### 148 / 228
 
 ![148](guide/148.webp)
+
+![148 · 1](guide/148-d.webp)
+
+![148 · 2](guide/148-d2.webp)
 
 **EN**
 
@@ -3145,6 +3233,10 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 ### 151 / 228
 
 ![151](guide/151.webp)
+
+![151 · 1](guide/151-d.webp)
+
+![151 · 2](guide/151-d2.webp)
 
 **EN**
 
@@ -3374,6 +3466,8 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 
 ![162](guide/162.webp)
 
+![162 · 1](guide/162-d.webp)
+
 **EN**
 
 1. Push the 5L axle through the bent beam only.
@@ -3397,6 +3491,8 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 ### 163 / 228
 
 ![163](guide/163.webp)
+
+![163 · 1](guide/163-d.webp)
 
 **EN**
 
@@ -3702,6 +3798,8 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 
 ![178](guide/178.webp)
 
+![178 · 1](guide/178-d.webp)
+
 **EN**
 
 1. Slide the red bush in from the tray side between the tyres.
@@ -3725,6 +3823,8 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 ### 179 / 228
 
 ![179](guide/179.webp)
+
+![179 · 1](guide/179-d.webp)
 
 **EN**
 
@@ -3786,6 +3886,8 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 
 ![182](guide/182.webp)
 
+![182 · 1](guide/182-d.webp)
+
 **EN**
 
 1. 1 × Touch sensor
@@ -3805,6 +3907,8 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 ### 183 / 228
 
 ![183](guide/183.webp)
+
+![183 · 1](guide/183-d.webp)
 
 **EN**
 
@@ -3829,6 +3933,8 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 ### 184 / 228
 
 ![184](guide/184.webp)
+
+![184 · 1](guide/184-d.webp)
 
 **EN**
 
@@ -3990,6 +4096,8 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 
 ![192](guide/192.webp)
 
+![192 · 1](guide/192-d.webp)
+
 **EN**
 
 1. Tip the model to see the two open frames from below.
@@ -4018,6 +4126,8 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 
 ![193](guide/193.webp)
 
+![193 · 1](guide/193-d.webp)
+
 **EN**
 
 1. 1 × Beam 3L
@@ -4037,6 +4147,8 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 ### 194 / 228
 
 ![194](guide/194.webp)
+
+![194 · 1](guide/194-d.webp)
 
 **EN**
 
@@ -4222,6 +4334,8 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 
 ![202](guide/202.webp)
 
+![202 · 1](guide/202-d.webp)
+
 **EN**
 
 1. Start from above.
@@ -4265,6 +4379,8 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 ### 204 / 228
 
 ![204](guide/204.webp)
+
+![204 · 1](guide/204-d.webp)
 
 **EN**
 
@@ -4310,6 +4426,8 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 
 ![206](guide/206.webp)
 
+![206 · 1](guide/206-d.webp)
+
 **EN**
 
 1. Push both pins in halfway.
@@ -4350,6 +4468,8 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 
 ![208](guide/208.webp)
 
+![208 · 1](guide/208-d.webp)
+
 **EN**
 
 1. Start underneath.
@@ -4374,6 +4494,8 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 
 ![209](guide/209.webp)
 
+![209 · 1](guide/209-d.webp)
+
 **EN**
 
 1. Start underneath.
@@ -4397,6 +4519,8 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 ### 210 / 228
 
 ![210](guide/210.webp)
+
+![210 · 1](guide/210-d.webp)
 
 **EN**
 
@@ -4502,6 +4626,8 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 
 ![215](guide/215.webp)
 
+![215 · 1](guide/215-d.webp)
+
 **EN**
 
 1. Fit the rechargeable pack or six AA cells first.
@@ -4562,6 +4688,10 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 
 ![218](guide/218.webp)
 
+![218 · 1](guide/218-d.webp)
+
+![218 · 2](guide/218-d2.webp)
+
 **EN**
 
 1. 25 cm · Left feeder → A
@@ -4581,6 +4711,10 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 ### 219 / 228
 
 ![219](guide/219.webp)
+
+![219 · 1](guide/219-d.webp)
+
+![219 · 2](guide/219-d2.webp)
 
 **EN**
 
@@ -4602,35 +4736,43 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 
 ![220](guide/220.webp)
 
+![220 · 1](guide/220-d.webp)
+
+![220 · 2](guide/220-d2.webp)
+
+![220 · 3](guide/220-d3.webp)
+
 **EN**
 
-1. 35 cm · Touch sensor → 4
-2. Tip the frame to reach the socket.
-3. Set upright. Model files below → FEED.md. Fit both gates. Open code → lesson.py.
+1. Switch off and tip the frame to reach the touch sensor.
+2. Connect the touch sensor to port 4 with the 35 cm lead.
+3. Stand it upright. See Projects for the port check, FEED.md and lesson.py.
 
 **NB**
 
-1. 35 cm · Trykksensor → 4
-2. Vipp rammen for å nå kontakten.
-3. Sett opp modellen. Modellfiler nederst → FEED.md. Monter begge sperrene. Åpne kode → lesson.py.
+1. Slå av og vipp rammen slik at du når trykksensoren.
+2. Koble trykksensoren til port 4 med kabelen på 35 cm.
+3. Sett den opp igjen. Se Prosjekter for portkontrollen, FEED.md og lesson.py.
 
 **RU**
 
-1. 35 см · Датчик касания → 4
-2. Наклоните раму, чтобы добраться до разъёма.
-3. Поставьте прямо. Файлы модели внизу → FEED.md. Поставьте обе заслонки. Открыть код → lesson.py.
+1. Выключите питание и наклоните раму, чтобы добраться до датчика касания.
+2. Соедините датчик касания с портом 4 кабелем 35 см.
+3. Поставьте модель на основание. В разделе «Проекты» найдите проверку портов, FEED.md и lesson.py.
 
 **DE**
 
-1. 35 cm · Berührungssensor → 4
-2. Kippe den Rahmen, damit du die Buchse erreichst.
-3. Stelle das Modell auf. Modelldateien unten → FEED.md. Montiere beide Sperren. Code öffnen → lesson.py.
+1. Schalte aus und kippe den Rahmen, um den Berührungssensor zu erreichen.
+2. Verbinde den Berührungssensor über das 35-cm-Kabel mit Anschluss 4.
+3. Stelle das Modell aufrecht hin. Unter Projekte findest du die Anschlussprüfung, FEED.md und lesson.py.
 
 ## Change the batteries · Bytt batterier · Замена батареек · Batterien wechseln
 
 ### 221 / 228
 
 ![221](guide/221.webp)
+
+![221 · 1](guide/221-d.webp)
 
 **EN**
 
@@ -4660,6 +4802,8 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 
 ![222](guide/222.webp)
 
+![222 · 1](guide/222-d.webp)
+
 **EN**
 
 1. Press the catch. Unplug D at the EV3 only.
@@ -4684,6 +4828,8 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 
 ![223](guide/223.webp)
 
+![223 · 1](guide/223-d.webp)
+
 **EN**
 
 1. Press the catch. Unplug A at the EV3 only.
@@ -4707,6 +4853,8 @@ Stelle den Berührungssensor zu dir. A ist links, D rechts.
 ### 224 / 228
 
 ![224](guide/224.webp)
+
+![224 · 1](guide/224-d.webp)
 
 **EN**
 

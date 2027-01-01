@@ -46,12 +46,16 @@ def save(image, destination, reader):
 
 def views(step):
     """The secondary camera and section go into separate reader slots."""
+    return standard_views(step) + {"plug-a": 1, "plug-d": 1, "plug-4": 2}.get(step["id"], 0)
+
+
+def standard_views(step):
     return sum(bool(step.get(k)) for k in ("second", "turned", "detail"))
 
 
 def separate(image, step, number, destination, reader):
     """Separate the lossless panels along the 3 px grey divider from buildsteps.beside."""
-    count = views(step)
+    count = standard_views(step)
     if not count:
         return image
     pixels = np.asarray(image)

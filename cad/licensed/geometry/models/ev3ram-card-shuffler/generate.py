@@ -187,12 +187,24 @@ def main():
             print("Guide, images and credits agree")
             return
         file.write_text(json.dumps(data, ensure_ascii=False, indent=2)+"\n", encoding="utf8")
+    def page(source, n):
+        step = steps[n-1]
+        box.page(source, n, step, data, out / f"{n}.webp")
+        if step["id"] in {"plug-a", "plug-d", "plug-4"}:
+            import finish
+            indexed = {k+1: v for k, v in parts.items()}
+            port = step["id"][-1].upper()
+            detail = finish.device(port, indexed, plan["routes"][port])
+            box.save(detail, out / f"{n}-d2.webp", data)
+            if port == "4":
+                box.save(finish.loaded(plan, indexed), out / f"{n}-d3.webp", data)
+
     if a.package:
         scratch = ROOT / "build" / HERE.name
         if not selections or "cover" in selections:
             box.page(scratch / "cover.png", "cover", {}, data, out / "cover.webp")
         for n, filename, *_ in jobs:
-            box.page(scratch / filename, n, steps[n-1], data, out / f"{n}.webp")
+            page(scratch / filename, n)
         return
     if not a.render:
         return
@@ -221,7 +233,7 @@ def main():
         for n, filename, *_ in batch:
             if steps[n-1]["id"] in {"lid", "close-lid"}:
                 service_picture(src, out / filename, steps[n-1]["id"] == "lid")
-            webp(out / filename, n)
+            page(out / filename, n)
 
 
 if __name__ == "__main__":
