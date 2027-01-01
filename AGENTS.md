@@ -1,5 +1,7 @@
 # Working on EV3 models
 
+Generally choose efficient, pragmatic approaches over bombproof, overengineered ones.
+
 Start with a small, dependable classroom set. Prioritise the Education Core Set 45544, its API, accurate drawings and clear instructions. Keep independent drawing review, software tests and actual build feedback separate. Never infer a successful physical test from a simulation.
 
 ## Read and maintain the model inventory
