@@ -75,6 +75,10 @@ Keep internal reports, private source material, unpublished artwork and tooling 
 
 Keep original names for our own designs distinct from their inspirations. Preserve the credit “Model inspired by Fllcasts” where applicable. Use CC BY-SA 4.0 for our independently created drawings. Apply the source terms to adaptations, including CC BY-NC-SA 4.0 where required. Preserve design, source and LDraw credits. See DRAWINGS.md. Our original software uses GPL-3.0-or-later.
 
+## Briefs for long assignments
+
+Save the full text of a long assignment as `checkpoints/<task>/BRIEF.md` in the project's private GitHub repository. Start the work with a short prompt that names the repository and the brief. Read the brief in full first, keep `PROGRESS.md` beside it and resume from both. To change a running assignment, change the brief. Independent reviewers get a neutral brief of their own.
+
 ## Regular GitHub checkpoints
 
 Every worker must push a recoverable checkpoint for each substantial task. Start with the base revision and scope. Push the first useful changes immediately, then at each milestone and **at least every 10 minutes while unsaved work accumulates**, whichever comes first. Push before long builds, renders, reviews, waits or handoffs and as soon as costly results arrive. Skip empty commits. Never wait for a shutdown request.
